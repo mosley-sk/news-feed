@@ -5,9 +5,9 @@ Writes data/YYYY/MM/DD/candidates.md (Tokyo date). No AI: it groups the same sto
 by several outlets, scores each story, and keeps the top few per section.
 
 Scoring, in short:
-  - News: more independent outlets on the same story = more important.
-  - Research (journal, preprint, lab): items no news outlet has picked up are flagged
-    UNDER-RADAR; journals score above lab releases, which score above preprints.
+  - The more independent outlets carry the same story, the higher it scores.
+  - Research items (journal, preprint, lab) score by source type: journals above lab
+    releases above preprints, plus a bonus when news outlets also cover them.
   - Keyword boosts and mutes from interests.yaml.
 """
 import json
@@ -145,7 +145,7 @@ def main() -> int:
     out = [f"# Candidates — {today:%Y-%m-%d} (Tokyo) — last {HOURS}h",
            f"# {total} items collected, {len(items)} after mutes, {len(clusters)} distinct stories; "
            f"top stories per section below.",
-           "# Line: score | kinds | n sources: names | title | link  (UNDER-RADAR = research no news outlet has covered)",
+           "# Line: score | kinds | n sources: names | published | title | link",
            "# '>' lines are the feed's own summary, trimmed; 'also:' are other outlets' links.", ""]
     kept = 0
     for section, quota in QUOTA.items():
@@ -155,11 +155,10 @@ def main() -> int:
         out.append(f"## {section} ({len(by_section[section])} stories)")
         for s in rows:
             ld = s["lead"]
-            flag = " | UNDER-RADAR" if s["underRadar"] else ""
             pub = (ld.get("published") or "")[:10]
             names = "; ".join(s["sources"][:4]) + (f" +{len(s['sources']) - 4}" if len(s["sources"]) > 4 else "")
             out.append(f"- {s['score']:.1f} | {','.join(s['kinds'])} | {len(s['sources'])} sources: {names}"
-                       f"{flag} | {pub} | {ld['title']} | {ld['link']}")
+                       f" | {pub} | {ld['title']} | {ld['link']}")
             summ = (ld.get("summary") or "").strip()
             if summ:
                 summ = summ if len(summ) <= SUMMARY_CHARS else summ[:SUMMARY_CHARS].rsplit(" ", 1)[0] + "…"

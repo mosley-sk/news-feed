@@ -1,6 +1,6 @@
 # Candidates — 2026-12-09 (Tokyo) — last 24h
 # 2730 items collected, 2689 after mutes, 2434 distinct stories; top stories per section below.
-# Line: score | kinds | n sources: names | title | link  (UNDER-RADAR = research no news outlet has covered)
+# Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed; 'also:' are other outlets' links.
 
 ## world (227 stories)
@@ -84,7 +84,7 @@
   also: https://openai.com/index/openai-aws-reinvent-2026
 - 6.0 | blog | 1 sources: Simon Willison | 2026-12-05 | datasette-llm 0.2a0 | https://simonwillison.net/2026/Dec/5/datasette-llm/
   > Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm…
-- 5.5 | preprint | 1 sources: arXiv cs.RO (robotics) | UNDER-RADAR | 2026-12-08 | ERIBench: A Comprehensive Benchmark for Embodied Reference Interaction in Human-Robot Scenarios | https://arxiv.org/abs/2612.08034
+- 5.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-08 | ERIBench: A Comprehensive Benchmark for Embodied Reference Interaction in Human-Robot Scenarios | https://arxiv.org/abs/2612.08034
   > With the remarkable advancements in Multimodal Large Language Models (MLLMs) in perception and generation, utilizing them as the central "brain" for embodied agents has emerged as…
 - 5.0 | blog | 1 sources: Google DeepMind blog | 2026-11-23 | Finding faster quantum algorithms with agents and formal verification | https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/
   > Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.
@@ -100,9 +100,9 @@
 - 4.5 | blog | 2 sources: OpenAI news; Simon Willison | 2026-12-05 | Quoting Joint statement from OpenAI and Anthropic | https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/
   > In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The…
   also: https://openai.com/index/joint-statement-recent-advances-cryptography https://openai.com/index/joint-statement-post-quantum-cryptography
-- 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | UNDER-RADAR | 2026-12-08 | Modular Geometric Complementary Filtering of Distributed IMUs and Deformation Observation for a Flexible Link | https://arxiv.org/abs/2612.08051
+- 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-08 | Modular Geometric Complementary Filtering of Distributed IMUs and Deformation Observation for a Flexible Link | https://arxiv.org/abs/2612.08051
   > Model-based control of flexible manipulators uses the link attitude, twist and deformation; joint encoders measure the joint motion but not the deformation. This paper develops a…
-- 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | UNDER-RADAR | 2026-12-08 | Co-Retargeting Body and Motion for Modular Robots from Cross-Morphology Demonstrations | https://arxiv.org/abs/2612.08684
+- 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-08 | Co-Retargeting Body and Motion for Modular Robots from Cross-Morphology Demonstrations | https://arxiv.org/abs/2612.08684
   > We present a new co-retargeting framework that uses cross-morphology expert demonstrations to jointly design the configuration and motion of a modular robot. Given a task scene,…
 - 4.0 | news | 1 sources: Wired | 2026-12-06 | Akai MPC Sample Review: I Made a Beat in 5 Minutes | https://www.wired.com/review/akai-mpc-sample/
   > After two months with this sampler, it’s the one I’d recommend to anyone who wants to make beats with something other than their laptop.
@@ -114,70 +114,70 @@
   > Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they…
 
 ## science (316 stories)
-- 7.0 | institute | 1 sources: MIT News (research) | UNDER-RADAR | 2026-12-07 | Timely, far-reaching theta waves help organize cognition, study shows | https://news.mit.edu/2026/timely-far-reaching-theta-waves-help-organize-cognition-1207
+- 7.0 | institute | 1 sources: MIT News (research) | 2026-12-07 | Timely, far-reaching theta waves help organize cognition, study shows | https://news.mit.edu/2026/timely-far-reaching-theta-waves-help-organize-cognition-1207
   > Measuring brain cell activity and brain waves during a task, neuroscientists found “theta” frequency waves dynamically sculpted processes associated with cognition.
-- 7.0 | institute | 1 sources: MIT News (research) | UNDER-RADAR | 2026-11-13 | Waves that clear waste from the brain during sleep are impaired in older adults | https://news.mit.edu/2026/waste-clearing-waves-in-brain-during-sleep-are-impaired-in-older-adults-1113
+- 7.0 | institute | 1 sources: MIT News (research) | 2026-11-13 | Waves that clear waste from the brain during sleep are impaired in older adults | https://news.mit.edu/2026/waste-clearing-waves-in-brain-during-sleep-are-impaired-in-older-adults-1113
   > Researchers now hope to investigate whether increasing the flow of cerebrospinal fluid during sleep could improve brain health.
-- 5.5 | journal | 1 sources: Nature | UNDER-RADAR | 2026-12-07 | Modular, portable, high-end microscopy inside and outside the lab | https://www.nature.com/articles/s41586-026-11504-5
+- 5.5 | journal | 1 sources: Nature | 2026-12-07 | Modular, portable, high-end microscopy inside and outside the lab | https://www.nature.com/articles/s41586-026-11504-5
   > Nature, Published online: 07 December 2026; doi:10.1038/s41586-026-11504-5 Modular, portable, high-end microscopy inside and outside the lab
-- 5.5 | journal | 1 sources: Science Advances | UNDER-RADAR | 2026-12-02 | Modular assembly and repair of biohybrid machines using force-enhanced skeletal muscle actuators | https://www.science.org/doi/abs/10.1126/sciadv.aeg6317?af=R
+- 5.5 | journal | 1 sources: Science Advances | 2026-12-02 | Modular assembly and repair of biohybrid machines using force-enhanced skeletal muscle actuators | https://www.science.org/doi/abs/10.1126/sciadv.aeg6317?af=R
   > Science Advances, Volume 12, Issue 49, December 2026.
-- 5.5 | journal | 1 sources: Science Advances | UNDER-RADAR | 2026-12-02 | Soft-pneumatic single-wavelength modulation of water waves for fluidic logic | https://www.science.org/doi/abs/10.1126/sciadv.aei5869?af=R
+- 5.5 | journal | 1 sources: Science Advances | 2026-12-02 | Soft-pneumatic single-wavelength modulation of water waves for fluidic logic | https://www.science.org/doi/abs/10.1126/sciadv.aei5869?af=R
   > Science Advances, Volume 12, Issue 49, December 2026.
 - 5.5 | news | 2 sources: ScienceDaily top technology; ScienceDaily top science | 2026-12-09 | Astronomers may have finally solved a 50-year-old mystery of the Sun | https://www.sciencedaily.com/releases/2026/12/261207182448.htm
   > Scientists have discovered that hidden sound waves may help explain why the Sun’s outer atmosphere becomes mysteriously hotter farther from its surface. These waves appear to work…
   also: https://www.sciencedaily.com/releases/2026/11/261129014730.htm
-- 4.5 | journal | 1 sources: Nature | UNDER-RADAR | 2026-12-07 | Daily briefing: How to create an unpoppable bubble | https://www.nature.com/articles/d41586-026-04011-0
+- 4.5 | journal | 1 sources: Nature | 2026-12-07 | Daily briefing: How to create an unpoppable bubble | https://www.nature.com/articles/d41586-026-04011-0
   > Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-04011-0 A vibrating surface keeps bubbles stable for days. Plus, OpenAI has claimed to have disproved the last…
-- 4.5 | journal | 1 sources: Nature | UNDER-RADAR | 2026-12-07 | This doctor is fighting the deadliest Ebola outbreak on record | https://www.nature.com/articles/d41586-026-03735-3
+- 4.5 | journal | 1 sources: Nature | 2026-12-07 | This doctor is fighting the deadliest Ebola outbreak on record | https://www.nature.com/articles/d41586-026-03735-3
   > Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03735-3 Marie-Roseline Darnycka Bélizaire is part of Nature’s 10, a list of people who shaped science in 2026.
-- 4.5 | journal | 1 sources: Nature | UNDER-RADAR | 2026-12-07 | Cancer vaccines: how to achieve access for all | https://www.nature.com/articles/d41586-026-03966-4
+- 4.5 | journal | 1 sources: Nature | 2026-12-07 | Cancer vaccines: how to achieve access for all | https://www.nature.com/articles/d41586-026-03966-4
   > Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03966-4 Astonishing results for a personalized melanoma vaccine could signal a new era for cancer medicine. But…
-- 4.5 | journal | 1 sources: Nature | UNDER-RADAR | 2026-12-07 | The vaccine champion who filled a science void left by the US government | https://www.nature.com/articles/d41586-026-03738-0
+- 4.5 | journal | 1 sources: Nature | 2026-12-07 | The vaccine champion who filled a science void left by the US government | https://www.nature.com/articles/d41586-026-03738-0
   > Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03738-0 Michael Osterholm is part of Nature’s 10, a list of people who shaped science in 2026.
 
 ## physics (113 stories)
-- 5.5 | journal | 1 sources: Physical Review Letters | UNDER-RADAR | 2026-12-07 | Winding Charge Density Wave: Intertwining of Structural Chirality and Phase Topology of Electronic Order | http://link.aps.org/doi/10.1103/1r92-yzsm
+- 5.5 | journal | 1 sources: Physical Review Letters | 2026-12-07 | Winding Charge Density Wave: Intertwining of Structural Chirality and Phase Topology of Electronic Order | http://link.aps.org/doi/10.1103/1r92-yzsm
   > Author(s): Shun Asano and Youichi Yanase We propose a class of chiral charge density waves (CDWs), dubbed winding CDWs, that exhibit macroscopic chirality despite a single…
-- 5.5 | journal | 1 sources: Physical Review Letters | UNDER-RADAR | 2026-12-04 | How Governing Equations Shape the Wave Scattering at Temporal Interfaces | http://link.aps.org/doi/10.1103/hmzs-tcqj
+- 5.5 | journal | 1 sources: Physical Review Letters | 2026-12-04 | How Governing Equations Shape the Wave Scattering at Temporal Interfaces | http://link.aps.org/doi/10.1103/hmzs-tcqj
   > Author(s): Zhaohui Dong, Xianfeng Chen, and Luqi Yuan Temporal photonics has been a vividly developing field in recent years. Despite its intriguing progresses, less attention are…
-- 5.5 | journal | 1 sources: Physical Review Letters | UNDER-RADAR | 2026-12-04 | Universal Right-Hand Chirality of Evanescent Vector Fields | http://link.aps.org/doi/10.1103/x1vs-n287
+- 5.5 | journal | 1 sources: Physical Review Letters | 2026-12-04 | Universal Right-Hand Chirality of Evanescent Vector Fields | http://link.aps.org/doi/10.1103/x1vs-n287
   > Author(s): Yilin Qing, Ji Zou, Yi-Pu Wang, Gerrit E. W. Bauer, and Tao Yu A new universal right-hand rule for source-free evanescent waves unifies spin-momentum locking phenomena…
-- 4.5 | journal | 1 sources: Physical Review Letters | UNDER-RADAR | 2026-12-07 | Search for $H→c\overline{c}$ and Measurement of $H→b\overline{b}$ in Vector-Boson Fusion Production with the ATLAS Detector | http://link.aps.org/doi/10.1103/6jm3-jyrl
+- 4.5 | journal | 1 sources: Physical Review Letters | 2026-12-07 | Search for $H→c\overline{c}$ and Measurement of $H→b\overline{b}$ in Vector-Boson Fusion Production with the ATLAS Detector | http://link.aps.org/doi/10.1103/6jm3-jyrl
   > Author(s): G. Aad et al. (ATLAS Collaboration) The first search for standard model (SM) Higgs bosons decaying into a charm quark-antiquark pair ($H→c\overline{c}$) via…
-- 4.5 | journal | 1 sources: Physical Review Letters | UNDER-RADAR | 2026-12-04 | Observation of Fano Suppression in Scattering Resonances of Bosonic Erbium Atoms | http://link.aps.org/doi/10.1103/yslh-q2xh
+- 4.5 | journal | 1 sources: Physical Review Letters | 2026-12-04 | Observation of Fano Suppression in Scattering Resonances of Bosonic Erbium Atoms | http://link.aps.org/doi/10.1103/yslh-q2xh
   > Author(s): L. Lafforgue, N. P. Mehta, J. J. A. Houwman, F. Claude, S. T. Rittenhouse, F. Ferlaino, and M. J. Mark Understanding the collisional properties of particles in the…
 
 ## materials (65 stories)
-- 4.5 | journal | 1 sources: Nature Materials | UNDER-RADAR | 2026-12-07 | Cu-ion implantation enables reversible anionic redox of Li 2 CO 3 and Li 2 SO 4 as lithium battery cathodes | https://www.nature.com/articles/s41563-026-02818-w
+- 4.5 | journal | 1 sources: Nature Materials | 2026-12-07 | Cu-ion implantation enables reversible anionic redox of Li 2 CO 3 and Li 2 SO 4 as lithium battery cathodes | https://www.nature.com/articles/s41563-026-02818-w
   > Nature Materials, Published online: 07 December 2026; doi:10.1038/s41563-026-02818-w Layered cathodes offer high energy but contain expensive Ni and Co. Here Cu-ion implantation…
-- 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | UNDER-RADAR | 2026-12-08 | DFT Study on the Electronic Structure and Optical Properties of Orthorhombic Perovskite CsPbBr3 Doped with I and Cl | https://arxiv.org/abs/2612.08092
+- 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-08 | DFT Study on the Electronic Structure and Optical Properties of Orthorhombic Perovskite CsPbBr3 Doped with I and Cl | https://arxiv.org/abs/2612.08092
   > CsPbBr3 is one of the active elements used in solar energy. This paper presents the results of studying the structural, electronic, and optical properties of orthorhombic CsPbBr3…
-- 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | UNDER-RADAR | 2026-12-08 | Polyconvex functions with AI tools | https://arxiv.org/abs/2612.09144
+- 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-08 | Polyconvex functions with AI tools | https://arxiv.org/abs/2612.09144
   > The seminal work of Ball (1976) shows that polyconvex stored energy functions with suitable growth are sufficient for existence of solutions to the boundary value problems in…
-- 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | UNDER-RADAR | 2026-12-08 | The Autonomous Research Compiler for Physics-Verified Device Design | https://arxiv.org/abs/2612.08604
+- 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-08 | The Autonomous Research Compiler for Physics-Verified Device Design | https://arxiv.org/abs/2612.08604
   > The Autonomous Research Compiler (ARC) compiles 1,388,735 full-text scientific papers into 5,550,692 typed device graphs and runs a physics-verified closed research loop over…
 
 ## biology (104 stories)
-- 6.5 | preprint | 1 sources: bioRxiv bioengineering | UNDER-RADAR | 2026-12-04 | Multi-modular human-derived assembloids as a scalable platform for modelling inter-regional network dynamics | https://www.biorxiv.org/content/10.64898/2026.12.02.770733v1?rss=1
+- 6.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-04 | Multi-modular human-derived assembloids as a scalable platform for modelling inter-regional network dynamics | https://www.biorxiv.org/content/10.64898/2026.12.02.770733v1?rss=1
   > The brain is organized into interconnected neuronal networks, whose communication is essential for brain function and is often altered in neurological disorders. How these…
-- 4.5 | journal | 1 sources: eLife | UNDER-RADAR | 2026-12-08 | Effects of knockdown of autophagy pathway genes on Caenorhabditis elegans longevity are highly condition-dependent | https://elifesciences.org/articles/110620
+- 4.5 | journal | 1 sources: eLife | 2026-12-08 | Effects of knockdown of autophagy pathway genes on Caenorhabditis elegans longevity are highly condition-dependent | https://elifesciences.org/articles/110620
   > Autophagy is proposed to protect against aging by clearing damaged cellular constituents. In line with this, several life-extending interventions in model organisms show some…
-- 4.5 | journal | 1 sources: eLife | UNDER-RADAR | 2026-12-07 | Automated behavioral profiling reveals baseline phenotypes in marmosets | https://elifesciences.org/articles/103586
+- 4.5 | journal | 1 sources: eLife | 2026-12-07 | Automated behavioral profiling reveals baseline phenotypes in marmosets | https://elifesciences.org/articles/103586
   > Recent advances in genetic engineering have accelerated the production of nonhuman primate models for brain disorders. To use these models for preclinical drug testing, behavioral…
-- 4.5 | journal | 1 sources: eLife | UNDER-RADAR | 2026-12-04 | TBRS-associated DNMT3A mutations de-repress cortical interneuron differentiation to disrupt neuronal network function | https://elifesciences.org/articles/111056
+- 4.5 | journal | 1 sources: eLife | 2026-12-04 | TBRS-associated DNMT3A mutations de-repress cortical interneuron differentiation to disrupt neuronal network function | https://elifesciences.org/articles/111056
   > Pathogenic mutations in DNMT3A cause Tatton-BrownRahman Syndrome (TBRS), a disorder characterized by somatic overgrowth of multiple tissues, including the brain, and intellectual…
-- 4.5 | journal | 1 sources: eLife | UNDER-RADAR | 2026-12-03 | Auditory cortical feedback signals are modulated during songbird courtship | https://elifesciences.org/articles/91769
+- 4.5 | journal | 1 sources: eLife | 2026-12-03 | Auditory cortical feedback signals are modulated during songbird courtship | https://elifesciences.org/articles/91769
   > Auditory feedback is important for vocal learning and control, but it remains unclear how the presence of an audience affects neural representations of self-produced sounds. Here,…
-- 4.5 | journal | 1 sources: eLife | UNDER-RADAR | 2026-12-03 | WNKs regulate mouse behavior and alter central nervous system glucose uptake and insulin signaling | https://elifesciences.org/articles/100097
+- 4.5 | journal | 1 sources: eLife | 2026-12-03 | WNKs regulate mouse behavior and alter central nervous system glucose uptake and insulin signaling | https://elifesciences.org/articles/100097
   > Certain areas of the brain involved in episodic memory and behavior, such as the hippocampus, express high levels of insulin receptors and glucose transporter-4 (GLUT4), and are…
 
 ## health (177 stories)
-- 6.5 | journal | 1 sources: The Lancet | UNDER-RADAR | 2026-11-04 | [Comment] Inclusion of pregnant and lactating women in the Tumaini vaccine efficacy trial: a landmark advance | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02155-0/fulltext?rss=yes
+- 6.5 | journal | 1 sources: The Lancet | 2026-11-04 | [Comment] Inclusion of pregnant and lactating women in the Tumaini vaccine efficacy trial: a landmark advance | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02155-0/fulltext?rss=yes
   > The Tumaini trial protocol (NCT07842107) developed by the National Institute of Biomedical Research of the Democratic Republic of the Congo and partners to evaluate the efficacy…
-- 6.5 | journal | 1 sources: The Lancet | UNDER-RADAR | 2026-12-05 | [Correspondence] Consolidating institutions without consolidating the room | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02287-7/fulltext?rss=yes
+- 6.5 | journal | 1 sources: The Lancet | 2026-12-05 | [Correspondence] Consolidating institutions without consolidating the room | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02287-7/fulltext?rss=yes
   > The Accra Reset High-Level Panel's report, presented at the UN General Assembly in September, 2026, proposes that Gavi, the Vaccine Alliance, the Global Fund, the Global Financing…
-- 6.5 | journal | 1 sources: The Lancet | UNDER-RADAR | 2026-12-05 | [Correspondence] LatAm-FINGERS: from evidence to equitable implementation – Authors' reply | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02288-9/fulltext?rss=yes
+- 6.5 | journal | 1 sources: The Lancet | 2026-12-05 | [Correspondence] LatAm-FINGERS: from evidence to equitable implementation – Authors' reply | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02288-9/fulltext?rss=yes
   > We thank Barbosa and colleagues for their thoughtful comments on LatAm-FINGERS1 and agree that translating efficacy into equitable access is an essential next challenge. However,…
   also: https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01992-6/fulltext?rss=yes
 - 6.0 | official | 1 sources: WHO news | 2020-07-15 | More than 150 countries engaged in COVID-19 vaccine global access facility | https://www.who.int/news/item/15-07-2020-more-than-150-countries-engaged-in-covid-19-vaccine-global-access-facility
@@ -187,23 +187,23 @@
   > WHO and UNICEF call for immediate efforts to vaccinate all children as new data shows that, before the COVID-19 pandemic, vaccine coverage stalled at 85 per cent for nearly a…
 - 6.0 | official | 1 sources: WHO news | 2020-05-22 | At least 80 million children under one at risk of diseases such as diphtheria, measles and polio as COVID-19 disrupts routine vaccination efforts, warn Gavi, WHO and UNICEF | https://www.who.int/news/item/22-05-2020-at-least-80-million-children-under-one-at-risk-of-diseases-such-as-diphtheria-measles-and-polio-as-covid-19-disrupts-routine-vaccination-efforts-warn-gavi-who-and-unicef
   > COVID 19 is disrupting life-saving immunization services around the world, putting millions of children – in rich and poor countries alike – at risk of diseases like diphtheria,…
-- 4.5 | journal | 1 sources: NEJM | UNDER-RADAR | 2026-10-21 | Retatrutide Once Weekly for Treatment of Obstructive Sleep Apnea | https://www.nejm.org/doi/full/10.1056/NEJMoa2611477?af=R&rss=currentIssue
+- 4.5 | journal | 1 sources: NEJM | 2026-10-21 | Retatrutide Once Weekly for Treatment of Obstructive Sleep Apnea | https://www.nejm.org/doi/full/10.1056/NEJMoa2611477?af=R&rss=currentIssue
   > New England Journal of Medicine, Ahead of Print.
   also: https://www.nejm.org/doi/full/10.1056/NEJMoa2610676?af=R&rss=currentIssue
-- 4.5 | journal | 1 sources: The Lancet | UNDER-RADAR | 2026-11-24 | [Editorial] Sexual and reproductive health: beyond the headlines | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02353-6/fulltext?rss=yes
+- 4.5 | journal | 1 sources: The Lancet | 2026-11-24 | [Editorial] Sexual and reproductive health: beyond the headlines | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02353-6/fulltext?rss=yes
   > Media reporting on the latest findings from the National Surveys of Sexual Attitudes and Lifestyles (Natsal-4), published today in The Lancet, is likely to focus on one trend:…
   also: https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02340-8/fulltext?rss=yes https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02118-5/fulltext?rss=yes
 
 ## energy (125 stories)
-- 7.5 | journal | 1 sources: Joule | UNDER-RADAR | 2026-11-17 | Metal-oxo clusters stabilize electron-selective interfaces for efficient perovskite solar cells | https://www.cell.com/joule/fulltext/S2542-4351(26)00421-6?rss=yes
+- 7.5 | journal | 1 sources: Joule | 2026-11-17 | Metal-oxo clusters stabilize electron-selective interfaces for efficient perovskite solar cells | https://www.cell.com/joule/fulltext/S2542-4351(26)00421-6?rss=yes
   > Efficient perovskite photovoltaics require durable interfaces compatible with scalable manufacturing. Solution-processable metal-oxo clusters combine robust inorganic frameworks…
-- 4.5 | journal | 1 sources: Joule | UNDER-RADAR | 2026-12-08 | A glocalized battery circular economy amidst the EU black mass export ban | https://www.cell.com/joule/fulltext/S2542-4351(26)00467-8?rss=yes
+- 4.5 | journal | 1 sources: Joule | 2026-12-08 | A glocalized battery circular economy amidst the EU black mass export ban | https://www.cell.com/joule/fulltext/S2542-4351(26)00467-8?rss=yes
   > The upcoming EU export restriction on battery black mass aims to secure regional critical minerals but risks fragmenting global circular value chains. To address this challenge, a…
-- 4.5 | journal | 1 sources: Joule | UNDER-RADAR | 2026-12-07 | Benchmarking wafer-scale perovskite/silicon tandems | https://www.cell.com/joule/fulltext/S2542-4351(26)00434-4?rss=yes
+- 4.5 | journal | 1 sources: Joule | 2026-12-07 | Benchmarking wafer-scale perovskite/silicon tandems | https://www.cell.com/joule/fulltext/S2542-4351(26)00434-4?rss=yes
   > Perovskite/silicon tandem photovoltaics are nearing commercial wafer-scale manufacturing, but inconsistent measurement protocols can distort reported performance. This commentary…
-- 4.5 | journal | 1 sources: Joule | UNDER-RADAR | 2026-12-04 | Dual-precursor engineering enables ultrastable high-loading LiFe0.4Mn0.6PO4 cathodes through chemo-mechanical regulation | https://www.cell.com/joule/fulltext/S2542-4351(26)00438-1?rss=yes
+- 4.5 | journal | 1 sources: Joule | 2026-12-04 | Dual-precursor engineering enables ultrastable high-loading LiFe0.4Mn0.6PO4 cathodes through chemo-mechanical regulation | https://www.cell.com/joule/fulltext/S2542-4351(26)00438-1?rss=yes
   > High-energy lithium-ion batteries need cathodes that combine high capacity, fast charging, and long-term stability. This work shows that carefully adding two complementary…
-- 4.5 | journal | 1 sources: Joule | UNDER-RADAR | 2026-12-03 | Stacking faults formed by intercalating Co into CoO lattice enable ultra-stable multivalent metal-CO2 batteries | https://www.cell.com/joule/fulltext/S2542-4351(26)00432-0?rss=yes
+- 4.5 | journal | 1 sources: Joule | 2026-12-03 | Stacking faults formed by intercalating Co into CoO lattice enable ultra-stable multivalent metal-CO2 batteries | https://www.cell.com/joule/fulltext/S2542-4351(26)00432-0?rss=yes
   > Rechargeable metal-CO2 batteries can combine energy storage with CO2 utilization, but stable carbonate products often make the process difficult to reverse. Liu et al. show that…
 
 ## space (113 stories)
@@ -218,17 +218,17 @@
 - 4.0 | institute,news | 2 sources: The Planetary Society; ESA top news | 2026-11-23 | Hera’s Didymos asteroid in eclipse | https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-didymos-asteroid-in-eclipse
   > A solar eclipse in deep space, shown in this early view of the Didymos binary asteroids from the European Space Agency’s Hera mission for planetary defence. The smaller Dimorphos…
   also: https://www.planetary.org/articles/heras-first-close-up-images-of-didymos-and-dimorphos https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2
-- 4.0 | institute | 1 sources: ESA top news | UNDER-RADAR | 2026-12-01 | Hera Assemble! 10 ways we made ESA's asteroid mission | https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-assemble-10-ways-we-made-esa-s-asteroid-mission
+- 4.0 | institute | 1 sources: ESA top news | 2026-12-01 | Hera Assemble! 10 ways we made ESA's asteroid mission | https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-assemble-10-ways-we-made-esa-s-asteroid-mission
   > Space missions are the last word in ‘form follows function’. Why then did the European Space Agency’s Hera spacecraft – extending human presence far beyond the limits of astronaut…
 
 ## audio (40 stories)
-- 6.5 | preprint | 1 sources: arXiv cs.SD (sound) | UNDER-RADAR | 2026-12-08 | SONATINE: Spatial Audio Understanding via Tool-Integrated Reasoning in Audio LLMs | https://arxiv.org/abs/2612.10637
+- 6.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-08 | SONATINE: Spatial Audio Understanding via Tool-Integrated Reasoning in Audio LLMs | https://arxiv.org/abs/2612.10637
   > Most general-purpose Audio Large Language Models (Audio LLMs) accept only single-channel audio and therefore cannot use inter-channel spatial cues. Existing approaches to spatial…
-- 4.5 | preprint | 1 sources: arXiv cs.SD (sound) | UNDER-RADAR | 2026-12-08 | Mnemotif: Theme-Centric Cognitive Augmentation for Agentic Melody Development in DAWs | https://arxiv.org/abs/2612.09442
+- 4.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-08 | Mnemotif: Theme-Centric Cognitive Augmentation for Agentic Melody Development in DAWs | https://arxiv.org/abs/2612.09442
   > In human-agent cooperative music production, delegated lead-melody development requires creative judgment beyond edit execution. Mnemotif implements theme-centric cognitive…
-- 4.5 | preprint | 1 sources: arXiv cs.SD (sound) | UNDER-RADAR | 2026-12-08 | SplatSound: Synchronized Audio-Visual Scenes with 3D Gaussian Splatting | https://arxiv.org/abs/2612.08116
+- 4.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-08 | SplatSound: Synchronized Audio-Visual Scenes with 3D Gaussian Splatting | https://arxiv.org/abs/2612.08116
   > 3D Gaussian Splatting (3DGS) reconstructs photorealistic scenes from ordinary video but does not provide spatial audio. Rendering moving sound sources in reconstructed…
-- 4.5 | preprint | 1 sources: arXiv cs.SD (sound) | UNDER-RADAR | 2026-12-08 | Omni-H3-AV: Scaling Universal Audio-Video Restoration to Infinite Horizons | https://arxiv.org/abs/2612.10365
+- 4.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-08 | Omni-H3-AV: Scaling Universal Audio-Video Restoration to Infinite Horizons | https://arxiv.org/abs/2612.10365
   > Unified audio-video restoration faces conflicting failure modes: modern multi-degradation footage suffers blurred typography and over-warmed whites, whereas century-old archival…
 
 ## music (247 stories)

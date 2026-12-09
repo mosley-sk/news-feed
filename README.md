@@ -20,8 +20,8 @@ data/status.json               whether each feed worked on the last run, with th
 ```
 
 `candidates.md` is made without AI: the same story from several outlets is grouped into one line
-with an outlet count; news scores higher the more outlets cover it; research that no news outlet has
-covered is flagged UNDER-RADAR; [`interests.yaml`](interests.yaml) adds keyword boosts and mutes.
+with an outlet count; stories score higher the more outlets cover them; research scores by source
+type (journal, lab, preprint); [`interests.yaml`](interests.yaml) adds keyword boosts and mutes.
 
 The per-section `.md` files are the cheap input for analysis: one section for one day is a few
 kilobytes, so an AI can read exactly the slice it needs. `items.jsonl` has the summaries when
