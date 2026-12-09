@@ -1,4 +1,4 @@
-# japan — 2026-12-09 (Tokyo) — 233 items
+# japan — 2026-12-09 (Tokyo) — 234 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-11-09 | Principal Figures of Financial Institutions (Oct.) | http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2610.pdf
@@ -229,6 +229,7 @@
 - news | The Japan Times | 2026-12-09 | Two men found dead in suspected shooting at dental clinic in Hiroshima | https://www.japantimes.co.jp/news/2026/12/09/japan/crime-legal/hiroshima-dental-clinic-shooting/
 - news | The Japan Times | 2026-12-09 | Russia buys Chinese deep-sea robots with potential military use | https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/russia-chinese-deep-sea-robots/
 - news | The Japan Times | 2026-12-09 | Disinformation dogs Duterte’s ICC crimes against humanity trial | https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/crime-legal/disinformation-duterte-icc-trial/
+- news | The Japan Times | 2026-12-09 | Coe says World Athletics must maximize potential when Dentsu deal ends | https://www.japantimes.co.jp/sports/2026/12/09/more-sports/coe-world-athletics-dentsu/
 - news | The Japan Times | 2026-12-09 | McLaren appealing Lando Norris penalty that cost F1 team millions | https://www.japantimes.co.jp/sports/2026/12/09/more-sports/mclaren-appeals-norris-penalty/
 - news | The Japan Times | 2026-12-09 | China’s producer prices ease for first time in four months | https://www.japantimes.co.jp/business/2026/12/09/china-producer-price-ease/
 - news | The Japan Times | 2026-12-09 | LDP lawmakers call for five-year ¥86 trillion defense spending plan | https://www.japantimes.co.jp/news/2026/12/09/japan/politics/japan-ldp-lawmakers-defense-spending/

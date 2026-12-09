@@ -1,4 +1,4 @@
-# science — 2026-12-09 (Tokyo) — 366 items
+# science — 2026-12-09 (Tokyo) — 369 items
 # kind | source | published | title | link
 
 - institute | MIT News (research) | 2026-11-09 | A single AI model simulates the behavior of many substances, from sliding sand to folding proteins | https://news.mit.edu/2026/single-ai-model-simulates-many-substances-behavior-1109
@@ -344,6 +344,9 @@
 - news | ScienceDaily top science | 2026-12-08 | Tiny grains of sand could reveal what Mars was like billions of years ago | https://www.sciencedaily.com/releases/2026/12/261202080918.htm
 - news | ScienceDaily top science | 2026-12-08 | Your brain has a hidden filter that helps decide which memories to keep | https://www.sciencedaily.com/releases/2026/12/261202080920.htm
 - news | ScienceDaily top science | 2026-12-08 | Saturn’s icy moon may be making alien life easier to find | https://www.sciencedaily.com/releases/2026/12/261207182459.htm
+- news | ScienceDaily top science | 2026-12-09 | The universe’s ghostliest particles expose a hidden limit of quantum physics | https://www.sciencedaily.com/releases/2026/12/261207182505.htm
+- news | ScienceDaily top science | 2026-12-09 | Astronomers may have finally solved a 50-year-old mystery of the Sun | https://www.sciencedaily.com/releases/2026/12/261207182448.htm
+- news | ScienceDaily top science | 2026-12-09 | Man starts seeing his cat’s eyes on human faces after brain surgery | https://www.sciencedaily.com/releases/2026/12/261208005142.htm
 - news | ScienceDaily top technology | 2026-11-26 | Deep beneath Australia, hidden caves could unlock the secrets of alien worlds | https://www.sciencedaily.com/releases/2026/11/261124055901.htm
 - news | ScienceDaily top technology | 2026-11-27 | Harvard’s tiny UV light chip could help shrink quantum computers | https://www.sciencedaily.com/releases/2026/11/261126063333.htm
 - news | ScienceDaily top technology | 2026-11-27 | Scientists identify two ages when children may be most vulnerable to screen time | https://www.sciencedaily.com/releases/2026/11/261126033220.htm

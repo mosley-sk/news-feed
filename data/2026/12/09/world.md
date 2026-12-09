@@ -1,4 +1,4 @@
-# world — 2026-12-09 (Tokyo) — 265 items
+# world — 2026-12-09 (Tokyo) — 266 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-08 | Carney silent on attending Modi’s Toronto rally amid Sikh-Canadian concerns | https://www.aljazeera.com/economy/2026/12/8/carney-silent-on-attending-modis-toronto-rally-amid-sikh-canadian-concerns?traffic_source=rss
@@ -236,6 +236,7 @@
 - news | The Guardian World | 2026-12-09 | Tasmanian salmon farms granted emergency permit for florfenicol to manage disease | https://www.theguardian.com/australia-news/2026/dec/09/tasmanian-salmon-farms-antibiotic-florfenicol-emergency-permit
 - news | The Guardian World | 2026-12-09 | Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh | https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia
 - news | The Guardian World | 2026-12-09 | Alan Jones’s graphic texts about alleged victim’s genitals were not ‘just meaningless banter’, prosecutor says | https://www.theguardian.com/australia-news/2026/dec/09/alan-jones-trial-graphic-texts-genitals-ntwnfb
+- news | The Guardian World | 2026-12-09 | New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules | https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz
 - official | UN News | 2026-12-03 | UN Water Conference: UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’ | https://news.un.org/feed/view/en/story/2026/12/1168929
 - official | UN News | 2026-12-03 | Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank | https://news.un.org/feed/view/en/story/2026/12/1168928
 - official | UN News | 2026-12-04 | ‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food | https://news.un.org/feed/view/en/story/2026/12/1168936

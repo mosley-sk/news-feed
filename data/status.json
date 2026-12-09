@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-09T04:42:59.010916+00:00",
- "newItems": 298,
- "feeds": 107,
- "failing": 2,
+ "updated": "2026-12-09T04:48:31.425766+00:00",
+ "newItems": 6,
+ "feeds": 105,
+ "failing": 0,
  "results": [
   {
    "id": "bbc-world",
@@ -659,7 +659,7 @@
    "section": "biology",
    "url": "https://elifesciences.org/rss/recent.xml",
    "ok": true,
-   "entries": 100,
+   "entries": 50,
    "kept": 40,
    "error": null,
    "http": 200
@@ -830,17 +830,6 @@
    "http": 200
   },
   {
-   "id": "nasa-science",
-   "name": "NASA Science",
-   "section": "space",
-   "url": "https://science.nasa.gov/feed/",
-   "ok": false,
-   "entries": 0,
-   "kept": 0,
-   "error": "no entries (<unknown>:8:45: not well-formed (invalid token))",
-   "http": 200
-  },
-  {
    "id": "esa-top",
    "name": "ESA top news",
    "section": "space",
@@ -850,17 +839,6 @@
    "kept": 15,
    "error": null,
    "http": 200
-  },
-  {
-   "id": "esa-science",
-   "name": "ESA Space Science",
-   "section": "space",
-   "url": "https://www.esa.int/rssfeed/Our_Activities/Space_Science",
-   "ok": false,
-   "entries": 0,
-   "kept": 0,
-   "error": "HTTP 404",
-   "http": 404
   },
   {
    "id": "spacenews",

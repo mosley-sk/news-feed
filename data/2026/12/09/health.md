@@ -1,4 +1,4 @@
-# health — 2026-12-09 (Tokyo) — 220 items
+# health — 2026-12-09 (Tokyo) — 221 items
 # kind | source | published | title | link
 
 - news | Medical Xpress | 2026-12-08 | Pregnant mother's blood glucose linked to placenta weight and risk of preeclampsia | https://medicalxpress.com/news/2026-12-pregnant-mother-blood-glucose-linked.html
@@ -124,6 +124,7 @@
 - news | ScienceDaily top health | 2026-12-07 | Ancient grain packed with iron reveals surprising gut health benefits | https://www.sciencedaily.com/releases/2026/12/261201200735.htm
 - news | ScienceDaily top health | 2026-12-08 | “Zombie cells” reveal a hidden weakness that could help fight aging | https://www.sciencedaily.com/releases/2026/12/261207182508.htm
 - news | ScienceDaily top health | 2026-12-08 | People with dementia who carry extra weight may live longer | https://www.sciencedaily.com/releases/2026/12/261202080925.htm
+- news | ScienceDaily top health | 2026-12-09 | Taking fish oil? A simple switch could help you absorb 25% more omega-3s | https://www.sciencedaily.com/releases/2026/12/261208005149.htm
 - journal | The Lancet | 2026-09-29 | [Clinical Rounds] A trembling detour to the diagnosis of encephalitis: a neuroborreliosis case report | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01501-1/fulltext?rss=yes
 - journal | The Lancet | 2026-10-11 | [Health Policy] Strengthening health systems to prioritise, provide care, and prevent osteoarthritis: a roadmap for global health policy | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01700-9/fulltext?rss=yes
 - journal | The Lancet | 2026-11-04 | [Comment] Inclusion of pregnant and lactating women in the Tumaini vaccine efficacy trial: a landmark advance | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02155-0/fulltext?rss=yes
