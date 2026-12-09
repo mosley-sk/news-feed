@@ -1,0 +1,235 @@
+# japan — 2026-12-09 (Tokyo) — 232 items
+# kind | source | published | title | link
+
+- official | Bank of Japan | 2026-11-09 | Principal Figures of Financial Institutions (Oct.) | http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2610.pdf
+- official | Bank of Japan | 2026-11-10 | Money Stock (Oct.) | http://www.boj.or.jp/en/statistics/money/ms/ms2610.pdf
+- official | Bank of Japan | 2026-11-11 | Corporate Goods Price Index (Oct.) | http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2610.pdf
+- official | Bank of Japan | 2026-11-11 | Release of Latest "Amounts Outstanding of Deposits by Depositor" Data | http://www.boj.or.jp/en/statistics/outline/notice_2026/not261112a.htm
+- official | Bank of Japan | 2026-11-12 | Bank of Japan Accounts (November 10) | http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261110.htm
+- official | Bank of Japan | 2026-11-12 | Basic Figures on Fails (Oct.) | http://www.boj.or.jp/en/statistics/set/bffail/sjgb2610.pdf
+- official | Bank of Japan | 2026-11-12 | Japanese Government Bonds Held by the Bank of Japan | http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261110.xlsx
+- official | Bank of Japan | 2026-11-16 | Highlights of the Outlook for Economic Activity and Prices (October 2026) | http://www.boj.or.jp/en/mopo/outlook/highlight/ten202610.htm
+- official | Bank of Japan | 2026-11-16 | BOJ Current Account Balances by Sector (Oct.) | http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx
+- official | Bank of Japan | 2026-11-16 | Release of Latest "Loans and Bills Discounted by Sector" and "Loans to Households" Data | http://www.boj.or.jp/en/statistics/outline/notice_2026/not261117a.htm
+- official | Bank of Japan | 2026-11-19 | Developments in Real Exports and Real Imports | http://www.boj.or.jp/en/research/research_data/reri/index.htm
+- official | Bank of Japan | 2026-11-20 | Monetary and Economic Studies (2026) | http://www.boj.or.jp/en/research/imes/mes/mes26.htm
+- official | Bank of Japan | 2026-11-23 | Statistics on Securities Financing Transactions in Japan | http://www.boj.or.jp/en/statistics/bis/repo/index.htm
+- official | Bank of Japan | 2026-11-24 | Average Contract Interest Rates on Loans and Discounts (Sept.) | http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2609.pdf
+- official | Bank of Japan | 2026-11-24 | Services Producer Price Index (Oct.) | http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2610.pdf
+- official | Bank of Japan | 2026-11-25 | Bank of Japan Accounts (November 20) | http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261120.htm
+- official | Bank of Japan | 2026-11-25 | Indicators for Core CPI | http://www.boj.or.jp/en/research/research_data/cpi/index.htm
+- official | Bank of Japan | 2026-11-25 | Japanese Government Bonds Held by the Bank of Japan | http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261120.xlsx
+- official | Bank of Japan | 2026-11-27 | (BOJ Review) Developments in JGB Market-Making Business by Securities Companies | http://www.boj.or.jp/en/research/wps_rev/rev_2026/rev26e14.htm
+- official | Bank of Japan | 2026-11-30 | Payment and Settlement Statistics (Oct.) | http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2610.pdf
+- official | Bank of Japan | 2026-11-30 | Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (October-December 2026)(Schedule Updates) | http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261130a.pdf
+- official | Bank of Japan | 2026-12-01 | Sources of Changes in Current Account Balances and Market Operations (Nov.) | http://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx
+- official | Bank of Japan | 2026-12-01 | Renewal of Bilateral Swap Arrangement between Japan and Korea | http://www.boj.or.jp/en/intl_finance/cooperate/coop261201a.pdf
+- official | Bank of Japan | 2026-12-01 | Bond Market Survey (November 2026) | http://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf
+- official | Bank of Japan | 2026-12-01 | Average Contract Interest Rates on Loans and Discounts (Oct.) | http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf
+- official | Bank of Japan | 2026-12-01 | Monetary Base (Nov.) | http://www.boj.or.jp/en/statistics/boj/other/mb/mb.htm
+- official | Bank of Japan | 2026-12-02 | Bank of Japan Accounts (November 30) | http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm
+- official | Bank of Japan | 2026-12-02 | Japanese Government Bonds Held by the Bank of Japan | http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx
+- official | Bank of Japan | 2026-12-02 | Collateral Accepted by the Bank of Japan (End of Nov.) | http://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx
+- official | Bank of Japan | 2026-12-02 | Sources of Changes in Current Account Balances (Projections for Dec.) | http://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx
+- official | Bank of Japan | 2026-12-04 | (Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience | http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm
+- official | Bank of Japan | 2026-12-06 | Monetary Base and the Bank of Japan's Transactions (Nov.) | http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf
+- official | Bank of Japan | 2026-12-06 | Bank of Japan's Transactions with the Government (Nov.) | http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf
+- official | Bank of Japan | 2026-12-06 | Market Operations by the Bank of Japan (Nov.) | http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx
+- official | Bank of Japan | 2026-12-07 | Consumption Activity Index | http://www.boj.or.jp/en/research/research_data/cai/index.htm
+- official | Bank of Japan | 2026-12-07 | Amounts Outstanding in the Call Money Market (Nov.) | http://www.boj.or.jp/en/statistics/market/short/call/call.xlsx
+- official | Bank of Japan | 2026-12-07 | Principal Figures of Financial Institutions (Nov.) | http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf
+- official | Bank of Japan | 2026-12-08 | Warning against Scams Using the Bank of Japan's Name | http://www.boj.or.jp/en/about/organization/notice/index.htm
+- official | Bank of Japan | 2026-12-08 | Money Stock (Nov.) | http://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf
+- official | Bank of Japan | 2026-12-09 | Trends in the Money Market in Japan | http://www.boj.or.jp/en/paym/market/market2612.htm
+- news | Japan Today | 2026-12-08 | NATO's Rutte retains 'every trust' in Trump after troop threat over U.S. budget | https://japantoday.com/category/world/nato%27s-rutte-retains-%27every-trust%27-in-trump-after-troop-threat-over-us-budget
+- news | Japan Today | 2026-12-08 | ICE faces scrutiny from Texas Democrats after witnesses say an officer shot a fleeing man | https://japantoday.com/category/world/ice-faces-scrutiny-from-texas-democrats-after-witnesses-say-an-officer-shot-a-fleeing-man
+- news | Japan Today | 2026-12-08 | Canada shrugs off reported U.S. threat to curb defense cooperation | https://japantoday.com/category/world/canada-shrugs-off-reported-us-threat-to-curb-defense-cooperation
+- news | Japan Today | 2026-12-08 | Macron announces eight more French nuclear reactors despite cost, climate concerns | https://japantoday.com/category/world/macron-announces-eight-more-french-nuclear-reactors-despite-cost-climate-concerns1
+- news | Japan Today | 2026-12-08 | Fighting in Somalia city enters third day as wounded reach hospital in wheelbarrows | https://japantoday.com/category/world/fighting-in-somalia-city-enters-third-day-as-wounded-reach-hospital-in-wheelbarrows
+- news | Japan Today | 2026-12-08 | Lawmakers vote to spend billions, and years, fixing Britain's crumbling Parliament | https://japantoday.com/category/world/lawmakers-will-vote-on-whether-to-spend-billions-fixing-britain%27s-crumbling-parliament
+- news | Japan Today | 2026-12-08 | Afghanistan says it struck targets in Pakistan's Balochistan in retaliation for airstrikes | https://japantoday.com/category/world/afghanistan-says-it-struck-targets-in-pakistan%27s-balochistan-in-retaliation-for-airstrikes1
+- news | Japan Today | 2026-12-08 | Man who set massive fire in northern California sentenced to 34 years to life in prison | https://japantoday.com/category/world/man-who-set-massive-fire-in-northern-california-sentenced-to-34-years-to-life-in-prison
+- news | Japan Today | 2026-12-08 | China, South Korea lead 8 east Asian countries in backing Infantino in FIFA election | https://japantoday.com/category/sports/china-south-korea-lead-8-east-asian-countries-in-backing-infantino-in-fifa-election
+- news | Japan Today | 2026-12-08 | Tiger Woods has a long road ahead and is running out of time | https://japantoday.com/category/sports/tiger-woods-had-a-long-road-ahead-and-is-running-out-of-time
+- news | Japan Today | 2026-12-08 | Anthropic restricts Claude’s cryptography work as concerns mount over AI's rapid development | https://japantoday.com/category/tech/microsoft-president-joins-industry-calls-for-ai-safety-guardrails-and-urges-%27legal-limits%27
+- news | Japan Today | 2026-12-08 | Britain will ban children under 16 from social media platforms from May | https://japantoday.com/category/tech/britain-will-ban-children-under-16-from-social-media-platforms-from-may
+- news | Japan Today | 2026-12-08 | OpenAI and Anthropic unveil AI speedometers but no brakes | https://japantoday.com/category/tech/openai-and-anthropic-unveil-ai-speedometers-but-no-brakes
+- news | Japan Today | 2026-12-08 | Airline profits set to plunge despite traffic recovery: IATA | https://japantoday.com/category/business/airline-profits-set-to-plunge-despite-traffic-recovery-iata
+- news | Japan Today | 2026-12-08 | Russia protests to Japan over missile deployment, vows response | https://japantoday.com/category/politics/russia-protests-to-japan-over-missile-deployment-vows-response
+- news | Japan Today | 2026-12-08 | Comic book icon Frank Miller, creator of 'Sin City' and '300', dies at 69 | https://japantoday.com/category/entertainment/comic-book-icon-frank-miller-creator-of-%27sin-city%27-and-%27300%27-dies-at-69
+- news | Japan Today | 2026-12-08 | Pink files for divorce from Carey Hart after nearly 21 years of marriage | https://japantoday.com/category/entertainment/pink-files-for-divorce-from-carey-hart-after-nearly-21-years-of-marriage
+- news | Japan Today | 2026-12-08 | Narita airport company eyes next week for steps to seize land for runway | https://japantoday.com/category/national/narita-airport-company-eyes-next-week-for-steps-for-land-seizure-for-runway
+- news | Japan Today | 2026-12-08 | Ex-SDF member sentenced to death in retrial for killing police officer and security guard | https://japantoday.com/category/crime/Ex-SDF-member-sentenced-to-death-in-retrial-for-killing-police-officer-and-security-guard
+- news | Japan Today | 2026-12-08 | Teacher tells students to step on Edo era image used to find hidden Christians | https://japantoday.com/category/national/update1-teacher-tells-students-to-step-on-image-used-to-find-hidden-christians
+- news | Japan Today | 2026-12-08 | Kyoto approves dual bus fares to counter overtourism | https://japantoday.com/category/national/kyoto-approves-dual-bus-fares-to-counter-overtourism
+- news | Japan Today | 2026-12-08 | Unusually warm winter in South Korea, Japan disrupts holiday plans, businesses as slopes close | https://japantoday.com/category/business/unusually-warm-winter-in-south-korea-japan-disrupts-holiday-plans-businesses-as-slopes-close1
+- news | Japan Today | 2026-12-09 | Bayern stunned by Slavia in Champions League as Barca beats Man City, Villa holds PSG | https://japantoday.com/category/sports/bayern-stunned-by-slavia-in-champions-league-as-barca-beat-man-city-villa-hold-psg
+- news | Japan Today | 2026-12-09 | U.S. Navy says aircraft carrier strike groups reported 14 suicides this year | https://japantoday.com/category/world/navy-says-aircraft-carrier-strike-groups-reported-14-suicides-this-year
+- news | Japan Today | 2026-12-09 | Republicans pursue different paths to avoid a government shutdown, complicating prospects | https://japantoday.com/category/world/republicans-pursue-different-paths-to-avoid-a-government-shutdown-complicating-prospects
+- news | Japan Today | 2026-12-09 | Zelenskyy urges U.S. to put more pressure on Russia after Trump threatens to cut aid to Ukraine | https://japantoday.com/category/world/zelenskyy-questions-commitment-of-some-ukraine-allies-during-helsinki-summit
+- news | Japan Today | 2026-12-09 | Australia's social media ban turns one, but most teens are still online | https://japantoday.com/category/world/analysis-australia%27s-social-media-ban-turns-one-but-most-teens-are-still-online
+- news | Japan Today | 2026-12-09 | Justice Department rescinds subpoenas to ex-FBI officials involved in Trump classified files case | https://japantoday.com/category/world/justice-department-rescinds-subpoenas-to-ex-fbi-officials-involved-in-trump-classified-files-case
+- news | Japan Today | 2026-12-09 | Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run | https://japantoday.com/category/world/Ocasio-Cortez-announces-2028-Senate-campaign-to-replace-Schumer-passing-on-a-presidential-run
+- news | Japan Today | 2026-12-09 | AfD to lead Germany's first far-right state government since World War II | https://japantoday.com/category/world/afd-to-lead-germany%27s-first-far-right-state-government-since-world-war-two3
+- news | NHK ニュース 主要 | 2026-08-08 | 「韓国サッカー協会が外国人審判員に性的接待」韓国メディア | http://www3.nhk.or.jp/news/html/20260808/k10015200271000.html
+- news | NHK ニュース 主要 | 2026-08-08 | ラグビーリーグワン フィジー出身選手が死亡 熱中症疑いで搬送 | http://www3.nhk.or.jp/news/html/20260808/k10015200291000.html
+- news | NHK ニュース 主要 | 2026-08-08 | 熊本地震 10年前の地震と隣り合う領域で発生か 専門家分析 | http://www3.nhk.or.jp/news/html/20260808/k10015200121000.html
+- news | NHK ニュース 主要 | 2026-08-08 | イチローさん マリナーズOBのホームラン競争でファンわかせる | http://www3.nhk.or.jp/news/html/20260808/k10015200331000.html
+- news | NHK ニュース 主要 | 2026-08-08 | 台風13号 影響は長時間続く 警戒を 台風15号の動きは? | http://www3.nhk.or.jp/news/html/20260808/k10015199841000.html
+- news | NHK ニュース 主要 | 2026-08-08 | 愛知県内で水難事故相次ぐ 2人死亡 | http://www3.nhk.or.jp/news/html/20260808/k10015200261000.html
+- news | NHK ニュース 主要 | 2026-08-08 | 北日本と東日本中心 9日も大気の状態が非常に不安定の見込み | http://www3.nhk.or.jp/news/html/20260808/k10015200211000.html
+- news | NHK ニュース 国際 | 2026-08-06 | 【詳細】ロシア ウクライナに軍事侵攻（8月6日の動き） | http://www3.nhk.or.jp/news/html/20260806/k10015192471000.html
+- news | NHK ニュース 国際 | 2026-08-06 | 日本・エクアドル EPA締結も視野に議論継続 年内めどに報告へ | http://www3.nhk.or.jp/news/html/20260806/k10015198171000.html
+- news | NHK ニュース 国際 | 2026-08-06 | ワクチン政策めぐり混乱の米CDC 1年空席の所長決まる | http://www3.nhk.or.jp/news/html/20260806/k10015198151000.html
+- news | NHK ニュース 国際 | 2026-08-06 | 韓国警察 サッカーW杯監督選考めぐりサッカー協会を捜索 | http://www3.nhk.or.jp/news/html/20260806/k10015198191000.html
+- news | NHK ニュース 国際 | 2026-08-06 | 韓国軍が竹島周辺で定例訓練 外務省が強く抗議 | http://www3.nhk.or.jp/news/html/20260806/k10015198251000.html
+- news | NHK ニュース 国際 | 2026-08-06 | 北朝鮮が弾道ミサイル発射 日本のEEZ外に落下か 小泉防衛相 | http://www3.nhk.or.jp/news/html/20260806/k10015198261000.html
+- news | NHK ニュース 国際 | 2026-08-06 | FIFA 子会社設立計画撤回めぐり謝罪も 会長を“全面的に支持” | http://www3.nhk.or.jp/news/html/20260806/k10015198401000.html
+- news | NHK ニュース 国際 | 2026-08-06 | 死刑判決受けたバングラデシュ前首相が帰国の意向 | http://www3.nhk.or.jp/news/html/20260806/k10015198491000.html
+- news | NHK ニュース 国際 | 2026-08-06 | ホルムズ海峡の新航路 イラン「調整の最終段階」 | http://www3.nhk.or.jp/news/html/20260806/k10015198411000.html
+- news | NHK ニュース 国際 | 2026-08-06 | ミャンマー 軍の影響力が強い政権トップがタイ訪問 | http://www3.nhk.or.jp/news/html/20260806/k10015198601000.html
+- news | NHK ニュース 国際 | 2026-08-06 | 黒海で小麦運搬船がロシア軍に攻撃され1人死亡 | http://www3.nhk.or.jp/news/html/20260807/k10015198561000.html
+- news | NHK ニュース 国際 | 2026-08-07 | 原爆で死亡のアメリカ兵追悼 搭乗していた爆撃機の破片も墓に | http://www3.nhk.or.jp/news/html/20260807/k10015198871000.html
+- news | NHK ニュース 国際 | 2026-08-07 | トランプ大統領 新たな「出生地主義」制限の大統領令署名 | http://www3.nhk.or.jp/news/html/20260807/k10015198881000.html
+- news | NHK ニュース 国際 | 2026-08-07 | イラン“船舶から料金徴収” 海運業界団体は反対 | http://www3.nhk.or.jp/news/html/20260807/k10015198781000.html
+- news | NHK ニュース 国際 | 2026-08-07 | 【詳細】ロシア ウクライナに軍事侵攻（8月7日の動き） | http://www3.nhk.or.jp/news/html/20260807/k10015192481000.html
+- news | NHK ニュース 国際 | 2026-08-07 | タイの学校で銃撃 14歳の容疑者含む6人死亡20人余けが | http://www3.nhk.or.jp/news/html/20260807/k10015199241000.html
+- news | NHK ニュース 国際 | 2026-08-07 | SNSの安全対策めぐり米メタに約900億円支払い命令 米裁判所 | http://www3.nhk.or.jp/news/html/20260807/k10015199281000.html
+- news | NHK ニュース 国際 | 2026-08-07 | 南シナ海で去年中国船2隻が衝突 中国海警局の職員2人死亡か | http://www3.nhk.or.jp/news/html/20260807/k10015199471000.html
+- news | NHK ニュース 国際 | 2026-08-07 | 川底からマンモスとみられる骨や沈没船 欧州で熱波続き干ばつ | http://www3.nhk.or.jp/news/html/20260807/k10015199481000.html
+- news | NHK ニュース 国際 | 2026-08-07 | “米国防総省高官が中国訪問調整も難航”米メディア | http://www3.nhk.or.jp/news/html/20260807/k10015198951000.html
+- news | NHK ニュース 国際 | 2026-08-07 | 台湾軍 中国による侵攻を想定した大規模演習を公開 | http://www3.nhk.or.jp/news/html/20260808/k10015199791000.html
+- news | NHK ニュース 国際 | 2026-08-07 | ミャンマー アウン・サン・スー・チー氏の写真公開 政権の思惑 | http://www3.nhk.or.jp/news/html/20260808/k10015199901000.html
+- news | NHK ニュース 国際 | 2026-08-07 | サウジアラビア トルコ パキスタンの3か国「防衛協定」署名 | http://www3.nhk.or.jp/news/html/20260808/k10015199851000.html
+- news | NHK ニュース 国際 | 2026-08-07 | ドイツで水不足 農業や河川の輸送に影響 政府は対策を検討 | http://www3.nhk.or.jp/news/html/20260808/k10015199821000.html
+- news | NHK ニュース 国際 | 2026-08-08 | トランプ大統領 FRBクック理事に“解任検討”を再び通知 報道 | http://www3.nhk.or.jp/news/html/20260808/k10015199921000.html
+- news | NHK ニュース 国際 | 2026-08-08 | ドイツで沖縄の伝統文化や歴史を紹介するイベント開催 | http://www3.nhk.or.jp/news/html/20260808/k10015199931000.html
+- news | NHK ニュース 国際 | 2026-08-08 | 米当局者 “航行妨げない合意なら海上封鎖を解除” 報道 | http://www3.nhk.or.jp/news/html/20260808/k10015199871000.html
+- news | NHK ニュース 国際 | 2026-08-08 | 「ロシアがNATO限定侵攻の可能性も」 米情報機関が分析か | http://www3.nhk.or.jp/news/html/20260808/k10015199861000.html
+- news | NHK ニュース 国際 | 2026-08-08 | コロンビアで親米大統領就任 米トランプ政権と連携強化図る | http://www3.nhk.or.jp/news/html/20260808/k10015200011000.html
+- news | NHK ニュース 国際 | 2026-08-08 | 【動画】韓国 ソウルを流れる川が野外図書館に？ | http://www3.nhk.or.jp/news/html/20260808/k10015175391000.html
+- news | NHK ニュース 国際 | 2026-08-08 | ロシアの攻撃でキーウ州3人死亡 ウクライナは物流インフラ攻撃 | http://www3.nhk.or.jp/news/html/20260808/k10015200231000.html
+- news | NHK ニュース 国際 | 2026-08-08 | 【詳細】ロシア ウクライナに軍事侵攻（8月8日の動き） | http://www3.nhk.or.jp/news/html/20260808/k10015192491000.html
+- news | NHK ニュース 国際 | 2026-08-08 | 【動画】中国 北京で人気のレトロ写真館 | http://www3.nhk.or.jp/news/html/20260808/k10015199681000.html
+- news | NHK ニュース 科学・医療 | 2026-08-03 | 「みちびき7号機」7日の打ち上げは延期 台風影響で JAXA | http://www3.nhk.or.jp/news/html/20260803/k10015195091000.html
+- news | NHK ニュース 科学・医療 | 2026-08-03 | 小学館 漫画家起用問題で第三者委“人権侵害 助長または加担” | http://www3.nhk.or.jp/news/html/20260803/k10015195291000.html
+- news | NHK ニュース 科学・医療 | 2026-08-03 | 豊臣秀吉の妻ゆかりの京都 高台寺の敷地内で火事 ほぼ消し止め | http://www3.nhk.or.jp/news/html/20260803/k10015195201000.html
+- news | NHK ニュース 科学・医療 | 2026-08-04 | 先月死去の東野圭吾さん 最新作発売 歴代編集者が魅力語る | http://www3.nhk.or.jp/news/html/20260805/k10015196601000.html
+- news | NHK ニュース 科学・医療 | 2026-08-05 | スペースXのロケット残骸 月面に衝突予定 NASAが観測へ | http://www3.nhk.or.jp/news/html/20260805/k10015196961000.html
+- news | NHK ニュース 科学・医療 | 2026-08-05 | 将棋 女性初プロ棋士へ 西山朋佳女流三冠 「白玲戦」前に抱負 | http://www3.nhk.or.jp/news/html/20260805/k10015197421000.html
+- news | NHK ニュース 科学・医療 | 2026-08-05 | OTC類似薬の追加負担 がん患者ら対象外に 中間とりまとめ | http://www3.nhk.or.jp/news/html/20260806/k10015197641000.html
+- news | NHK ニュース 科学・医療 | 2026-08-06 | 秘匿性高い通信アプリを遠隔解析 トクリュウ対策で検討へ | http://www3.nhk.or.jp/news/html/20260806/k10015197961000.html
+- news | NHK ニュース 科学・医療 | 2026-08-06 | 俳優 寿美花代さん死去 宝塚歌劇団で男役トップスター 94歳 | http://www3.nhk.or.jp/news/html/20260806/k10015198081000.html
+- news | NHK ニュース 科学・医療 | 2026-08-06 | 人気雑誌グッズを大量注文しキャンセル疑い 32歳を逮捕 警視庁 | http://www3.nhk.or.jp/news/html/20260806/k10015197981000.html
+- news | NHK ニュース 科学・医療 | 2026-08-07 | 台風で打ち上げ延期「みちびき7号機」 8月10日打ち上げ JAXA | http://www3.nhk.or.jp/news/html/20260807/k10015199251000.html
+- news | NHK ニュース 科学・医療 | 2026-08-08 | 「みちびき」打ち上げは11日に再延期 気象条件が整わず JAXA | http://www3.nhk.or.jp/news/html/20260808/k10015200241000.html
+- news | NHK ニュース 経済 | 2026-08-05 | 米 ベッセント財務長官 “協調介入は象徴的な意味合い” | http://www3.nhk.or.jp/news/html/20260804/k10015196511000.html
+- news | NHK ニュース 経済 | 2026-08-05 | ホンダ 地震で生産に影響 部品メーカーの復旧状況見て再開判断 | http://www3.nhk.or.jp/news/html/20260806/k10015197541000.html
+- news | NHK ニュース 経済 | 2026-08-05 | NYダウ 3日連続最高値 ホルムズ海峡開放への期待感から | http://www3.nhk.or.jp/news/html/20260806/k10015197701000.html
+- news | NHK ニュース 経済 | 2026-08-05 | ホンダ 4月-6月決算 営業利益が四半期として過去最高に | http://www3.nhk.or.jp/news/html/20260806/k10015197521000.html
+- news | NHK ニュース 経済 | 2026-08-06 | コメ価格見通しを示す指数 過去最低に 民間在庫増の影響も | http://www3.nhk.or.jp/news/html/20260806/k10015197891000.html
+- news | NHK ニュース 経済 | 2026-08-06 | きょうのおはBiz 8月6日(木) 食料品 消費税1％ 今後の論点は | http://www3.nhk.or.jp/news/html/20260806/k10015197821000.html
+- news | NHK ニュース 経済 | 2026-08-06 | 株価 値下がり 半導体関連銘柄中心に売り注文 | http://www3.nhk.or.jp/news/html/20260806/k10015198001000.html
+- news | NHK ニュース 経済 | 2026-08-06 | 円相場は小幅な値動き 再度の市場介入へ警戒感も | http://www3.nhk.or.jp/news/html/20260806/k10015198341000.html
+- news | NHK ニュース 経済 | 2026-08-06 | ソフトバンクグループ 17％余の減益 4-6月期決算 | http://www3.nhk.or.jp/news/html/20260806/k10015198231000.html
+- news | NHK ニュース 経済 | 2026-08-06 | “現場職への転職”に20代の約半数が関心 背景にAIへの危機感 | http://www3.nhk.or.jp/news/html/20260806/k10015198141000.html
+- news | NHK ニュース 経済 | 2026-08-06 | 経産省 日本製紙の煙突倒壊受け自家発事業者に報告求める通知 | http://www3.nhk.or.jp/news/html/20260806/k10015198631000.html
+- news | NHK ニュース 経済 | 2026-08-06 | 大手企業の夏のボーナス初の100万円超 経団連最終集計 | http://www3.nhk.or.jp/news/html/20260807/k10015198751000.html
+- news | NHK ニュース 経済 | 2026-08-06 | アメリカの原油輸出減少 代替調達進める日本にも影響可能性も | http://www3.nhk.or.jp/news/html/20260807/k10015198761000.html
+- news | NHK ニュース 経済 | 2026-08-07 | 4月30日の市場介入 6兆円余 円買いとして1日あたりで過去最大 | http://www3.nhk.or.jp/news/html/20260807/k10015198801000.html
+- news | NHK ニュース 経済 | 2026-08-07 | 6月家計調査 7か月連続で減少 台風や梅雨で幅広く支出が減少 | http://www3.nhk.or.jp/news/html/20260807/k10015198791000.html
+- news | NHK ニュース 経済 | 2026-08-07 | 米 半導体や太陽光パネルの材料に追加関税 中国を念頭か | http://www3.nhk.or.jp/news/html/20260807/k10015198941000.html
+- news | NHK ニュース 経済 | 2026-08-07 | きょうのおはBiz 8月7日(金) 春の原油価格上昇 物価押し上げへ | http://www3.nhk.or.jp/news/html/20260807/k10015198891000.html
+- news | NHK ニュース 経済 | 2026-08-07 | 食料自給率 過去最低 ここにも“米騒動”の影響が【Q＆A】 | http://www3.nhk.or.jp/news/html/20260807/k10015199111000.html
+- news | NHK ニュース 経済 | 2026-08-07 | 4月-6月決算ピーク イラン情勢の不透明感後退で上方修正相次ぐ | http://www3.nhk.or.jp/news/html/20260807/k10015199191000.html
+- news | NHK ニュース 経済 | 2026-08-07 | 土地取得ルール「届け出必要な対象拡大を」国交省の有識者会議 | http://www3.nhk.or.jp/news/html/20260807/k10015199271000.html
+- news | NHK ニュース 経済 | 2026-08-07 | 株価 小幅に値下がり | http://www3.nhk.or.jp/news/html/20260807/k10015199011000.html
+- news | NHK ニュース 経済 | 2026-08-07 | 中国 7月の輸出額23％余増加 半導体やEVがけん引 | http://www3.nhk.or.jp/news/html/20260807/k10015199321000.html
+- news | NHK ニュース 経済 | 2026-08-07 | 6月景気動向指数が上昇 景気の基調判断「改善」を維持 内閣府 | http://www3.nhk.or.jp/news/html/20260807/k10015199331000.html
+- news | NHK ニュース 経済 | 2026-08-07 | 公的年金積立金運用実績 四半期として過去最高の黒字 GPIF | http://www3.nhk.or.jp/news/html/20260807/k10015199351000.html
+- news | NHK ニュース 経済 | 2026-08-07 | 秋田市に日本最大級のデータセンター整備計画 | http://www3.nhk.or.jp/news/html/20260807/k10015199451000.html
+- news | NHK ニュース 経済 | 2026-08-07 | スーパーのコメ平均価格 5キロ3198円 6週連続で値下がり | http://www3.nhk.or.jp/news/html/20260807/k10015199341000.html
+- news | NHK ニュース 経済 | 2026-08-07 | ニチレイ サイバー攻撃影響などで売り上げ50億円減少の見通し | http://www3.nhk.or.jp/news/html/20260807/k10015199521000.html
+- news | NHK ニュース 経済 | 2026-08-07 | シャープ イラン情勢と円安で業績予想を下方修正 | http://www3.nhk.or.jp/news/html/20260807/k10015199531000.html
+- news | NHK ニュース 経済 | 2026-08-07 | 円相場 値下がり 米雇用統計発表控え様子見の投資家も | http://www3.nhk.or.jp/news/html/20260807/k10015199461000.html
+- news | NHK ニュース 経済 | 2026-08-07 | ビール大手3社 中間決算 各社売り上げ増 国内のビール販売好調 | http://www3.nhk.or.jp/news/html/20260807/k10015199561000.html
+- news | NHK ニュース 経済 | 2026-08-07 | 食料品の消費税減税 ねらいは カギを握る片山財務相に聞く | http://www3.nhk.or.jp/news/html/20260807/k10015199621000.html
+- news | NHK ニュース 経済 | 2026-08-07 | 食料自給率37％ 過去最低に コメの価格高騰が低下招く | http://www3.nhk.or.jp/news/html/20260807/k10015199091000.html
+- news | NHK ニュース 経済 | 2026-08-07 | NY外国為替市場 円高ドル安が進む 米雇用統計発表受け | http://www3.nhk.or.jp/news/html/20260807/k10015199721000.html
+- news | NHK ニュース 経済 | 2026-08-07 | 東芝 最終利益4兆4000億円余 キオクシアHD株の評価益などで | http://www3.nhk.or.jp/news/html/20260807/k10015199591000.html
+- news | NHK ニュース 経済 | 2026-08-07 | 石油元売りに新交付金案 原油の代替調達促す 経産省会合で | http://www3.nhk.or.jp/news/html/20260807/k10015199711000.html
+- news | NHK ニュース 経済 | 2026-08-07 | 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む | http://www3.nhk.or.jp/news/html/20260807/k10015199701000.html
+- news | NHK ニュース 経済 | 2026-08-07 | KDDI 楽天への回線提供の契約 9月で終了 一部では提供継続 | http://www3.nhk.or.jp/news/html/20260808/k10015199811000.html
+- news | NHK ニュース 経済 | 2026-08-07 | 千葉 銚子 輸入サバ高騰で加工業者の約2割が倒産や廃業状態に | http://www3.nhk.or.jp/news/html/20260808/k10015199891000.html
+- news | NHK ニュース 経済 | 2026-08-08 | 「なりすまし広告」詐欺対策強化を 政府がSNS事業者に要請 | http://www3.nhk.or.jp/news/html/20260808/k10015199771000.html
+- news | NHK ニュース 経済 | 2026-08-08 | オープンAI 開発一時中断 AIみずからサイバー攻撃実行のおそれ | http://www3.nhk.or.jp/news/html/20260808/k10015200151000.html
+- news | Nikkei Asia |  | Japanese trading house Mitsui appoints new CEO with energy background | https://asia.nikkei.com/business/companies/japanese-trading-house-mitsui-appoints-new-ceo-with-energy-background
+- news | Nikkei Asia |  | Samsung makes its biggest AI bet with data center cooling deal | https://asia.nikkei.com/business/business-deals/samsung-makes-its-biggest-ai-bet-with-data-center-cooling-deal
+- news | Nikkei Asia |  | Rio Tinto to extend life of US copper mine with $2.9bn investment | https://asia.nikkei.com/business/markets/commodities/rio-tinto-to-extend-life-of-us-copper-mine-with-2.9bn-investment
+- news | Nikkei Asia |  | Indian schools, training companies rush to meet demand for AI skills | https://asia.nikkei.com/business/technology/artificial-intelligence/indian-schools-training-companies-rush-to-meet-demand-for-ai-skills
+- news | Nikkei Asia |  | Japan IPO market slumps as 70% of listings trade below offer prices | https://asia.nikkei.com/business/markets/japan-ipo-market-slumps-as-70-of-listings-trade-below-offer-prices
+- news | Nikkei Asia |  | South Korea calls Trump's chip policy 'contradictory' | https://asia.nikkei.com/economy/trade/south-korea-calls-trump-s-chip-policy-contradictory
+- news | Nikkei Asia |  | ADB revises up growth forecasts for Vietnam, Thailand, Indonesia | https://asia.nikkei.com/economy/adb-revises-up-growth-forecasts-for-vietnam-thailand-indonesia
+- news | Nikkei Asia |  | Kawasaki Heavy to restart LNG tanker building with dormant dock | https://asia.nikkei.com/business/transportation/kawasaki-heavy-to-restart-lng-tanker-building-with-dormant-dock
+- news | Nikkei Asia |  | Thailand's Bill Heinecke places big bet on wellness at Minor International | https://asia.nikkei.com/business/business-asia/thailand-s-bill-heinecke-places-big-bet-on-wellness-at-minor-international
+- news | Nikkei Asia |  | South Korea, Taiwan rocket startups eye Japan's Hokkaido for launches | https://asia.nikkei.com/business/aerospace-defense-industries/south-korea-taiwan-rocket-startups-eye-japan-s-hokkaido-for-launches
+- news | Nikkei Asia |  | Can India and Bangladesh keep the Ganges treaty alive? | https://asia.nikkei.com/opinion/can-india-and-bangladesh-keep-the-ganges-treaty-alive
+- news | Nikkei Asia |  | Nippon Paper set for losses as Australia unit Opal loses luster | https://asia.nikkei.com/business/markets/commodities/nippon-paper-set-for-losses-as-australia-unit-opal-loses-luster
+- news | Nikkei Asia |  | Hyundai looks to jump-start Japan sales with EV van amid home struggles | https://asia.nikkei.com/business/automobiles/electric-vehicles/hyundai-looks-to-jump-start-japan-sales-with-ev-van-amid-home-struggles
+- news | Nikkei Asia |  | Tokyo Metro aims for hands-free automated subway operation next year | https://asia.nikkei.com/business/technology/tokyo-metro-aims-for-hands-free-automated-subway-operation-next-year
+- news | Nikkei Asia |  | Samsung, Panasonic expand AI server supply chains in Southeast Asia | https://asia.nikkei.com/spotlight/supply-chain/samsung-panasonic-expand-ai-server-supply-chains-in-southeast-asia
+- news | Nikkei Asia |  | UK-based M&G eyes pension buyouts in Japan with partner Daiichi Life: CEO | https://asia.nikkei.com/business/insurance/uk-based-m-g-eyes-pension-buyouts-in-japan-with-partner-daiichi-life-ceo
+- news | Nikkei Asia |  | Japan plans 80% tax deferral on business divestments to spur restructuring | https://asia.nikkei.com/business/markets/equities/japan-plans-80-tax-deferral-on-business-divestments-to-spur-restructuring
+- news | Nikkei Asia |  | US trade deficit with Asia widens to record levels despite Trump's tariffs | https://asia.nikkei.com/economy/trade/us-trade-deficit-with-asia-widens-to-record-levels-despite-trump-s-tariffs
+- news | Nikkei Asia |  | Papua riots highlight reemergence of separatist sentiment in Indonesia | https://asia.nikkei.com/politics/papua-riots-highlight-reemergence-of-separatist-sentiment-in-indonesia
+- news | Nikkei Asia |  | Japan's Suntory to launch new mid-price whisky targeting young drinkers | https://asia.nikkei.com/business/food-beverage/japan-s-suntory-to-launch-new-mid-price-whisky-targeting-young-drinkers
+- news | Nikkei Asia |  | Australia arrests citizen on suspicion of spying for China | https://asia.nikkei.com/politics/international-relations/australia-arrests-citizen-on-suspicion-of-spying-for-china
+- news | Nikkei Asia |  | Japan's Marubeni buys US beauty brand Kitsch for $623mn | https://asia.nikkei.com/business/business-deals/japan-s-marubeni-buys-us-beauty-brand-kitsch-for-623mn
+- news | Nikkei Asia |  | Korean won strengthens against dollar, yen on rising chip exports | https://asia.nikkei.com/business/markets/currencies/korean-won-strengthens-against-dollar-yen-on-rising-chip-exports
+- news | Nikkei Asia |  | Vietnam's capital to build 86-floor Trump Tower next year | https://asia.nikkei.com/politics/international-relations/vietnam-s-capital-to-build-86-floor-trump-tower-next-year
+- news | Nikkei Asia |  | China nears record trade surplus as exports power through headwinds | https://asia.nikkei.com/economy/trade/china-nears-record-trade-surplus-as-exports-power-through-headwinds
+- news | Nikkei Asia |  | Deadly attack on Reko Diq copper-gold mine in Pakistan: 5 things to know | https://asia.nikkei.com/business/materials/deadly-attack-on-reko-diq-copper-gold-mine-in-pakistan-5-things-to-know
+- news | Nikkei Asia |  | Japan's robots don't need to dance | https://asia.nikkei.com/spotlight/podcasts/podcast-tech-latest/japan-s-robots-don-t-need-to-dance
+- news | Nikkei Asia |  | AI could cut car crash simulations to seconds, OpenAI rival Mistral says | https://asia.nikkei.com/business/technology/artificial-intelligence/ai-could-cut-car-crash-simulations-to-seconds-openai-rival-mistral-says
+- news | Nikkei Asia |  | US activist fund ValueAct responds to sake brewer on board member dispute | https://asia.nikkei.com/business/food-beverage/us-activist-fund-valueact-responds-to-sake-brewer-on-board-member-dispute
+- news | Nikkei Asia |  | ICC faces stark choice between principle and survival as US sanctions loom | https://asia.nikkei.com/politics/international-relations/icc-faces-stark-choice-between-principle-and-survival-as-us-sanctions-loom
+- news | Nikkei Asia |  | Toyota brings Lexus luxury touch to helicopter airport service | https://asia.nikkei.com/business/aerospace-defense-industries/toyota-brings-lexus-luxury-touch-to-helicopter-airport-service
+- news | Nikkei Asia |  | Top Glove founder gets a grip on lessons from pandemic boom | https://asia.nikkei.com/spotlight/asean-money/top-glove-founder-gets-a-grip-on-lessons-from-pandemic-boom
+- news | Nikkei Asia |  | Nvidia shares drop nearly 9% on earnings delay, reported Alice Huang probe | https://asia.nikkei.com/business/tech/semiconductors/nvidia-shares-drop-nearly-9-on-earnings-delay-reported-alice-huang-probe2
+- news | Nikkei Asia |  | Toyota Tsusho backs German startup that makes 'green' iron with hydrogen in Africa | https://asia.nikkei.com/business/companies/toyota-tsusho-backs-german-startup-that-makes-green-iron-with-hydrogen-in-africa
+- news | Nikkei Asia |  | Japan to require domestic rockets for launching state-funded satellites | https://asia.nikkei.com/business/aerospace-defense-industries/japan-to-require-domestic-rockets-for-launching-state-funded-satellites
+- news | Nikkei Asia |  | Hong Kong developers make contrarian bet on mainland China property market | https://asia.nikkei.com/business/markets/property/hong-kong-developers-make-contrarian-bet-on-mainland-china-property-market
+- news | Nikkei Asia |  | A joint Japan-South Korea Arctic plan is overdue | https://asia.nikkei.com/opinion/a-joint-japan-south-korea-arctic-plan-is-overdue
+- news | Nikkei Asia |  | Musk's Tesla, SpaceX end merger talks as China, Terafab questions linger | https://asia.nikkei.com/business/technology/musk-s-tesla-spacex-end-merger-talks-as-china-terafab-questions-linger
+- news | Nikkei Asia |  | Chat app Line debuts AI agent as Meta's Muse arrives in Japan | https://asia.nikkei.com/business/technology/artificial-intelligence/chat-app-line-debuts-ai-agent-as-meta-s-muse-arrives-in-japan
+- news | Nikkei Asia |  | ICC to form negotiation framework to address US sanctions | https://asia.nikkei.com/politics/international-relations/icc-to-form-negotiation-framework-to-address-us-sanctions
+- news | The Japan Times | 2026-12-08 | Japan business failures up 14.6% in November | https://www.japantimes.co.jp/business/2026/12/08/business-failures-up-november/
+- news | The Japan Times | 2026-12-08 | German far right takes state power for first time since World War II | https://www.japantimes.co.jp/news/2026/12/08/world/politics/afd-eastern-state-win/
+- news | The Japan Times | 2026-12-08 | Chinese experts installed machinery at Iranian factory run by U.S.-sanctioned aerospace firm, sources say | https://www.japantimes.co.jp/news/2026/12/08/asia-pacific/china-iran-sanctioned-machinery/
+- news | The Japan Times | 2026-12-08 | ‘Vivant’ sets Japanese box-office records with blockbuster opening | https://www.japantimes.co.jp/culture/2026/12/08/entertainment-news/vivant-film-opening-weekend/
+- news | The Japan Times | 2026-12-08 | Without Ocasio-Cortez, U.S. progressives scramble to find a 2028 presidential candidate | https://www.japantimes.co.jp/news/2026/12/09/world/politics/ocasio-cortez-progressives-2028-candidate/
+- news | The Japan Times | 2026-12-09 | Chinese CEO diverted AI chips on Megaspeed’s behalf, U.S. says | https://www.japantimes.co.jp/business/2026/12/09/tech/chinese-ceo-ai-chips-megaspeed-us/
+- news | The Japan Times | 2026-12-09 | China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers | https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/china-submarine-aircraft-carriers/
+- news | The Japan Times | 2026-12-09 | China secretly tries U.S. seismologist ahead of Trump-Xi meeting, U.S. and wife say | https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/politics/us-seismologist-trump-xi-meeting/
+- news | The Japan Times | 2026-12-09 | Japan rewrites its playbook for defending the yen from bears | https://www.japantimes.co.jp/business/2026/12/09/economy/yen-defense-playbook-rewrite/
+- news | The Japan Times | 2026-12-09 | Takaichi needs inflation to beat debt, even if voters hate it | https://www.japantimes.co.jp/business/2026/12/09/economy/takaichi-inflation-voter-frustrations/
+- news | The Japan Times | 2026-12-09 | WHO warns of Ebola flare-up in parts of eastern Congo after fighting | https://www.japantimes.co.jp/news/2026/12/09/world/who-ebola-congo-fighting/
+- news | The Japan Times | 2026-12-09 | In southern Brazil, farmers are caught in debt trap as super El Nino threatens crops | https://www.japantimes.co.jp/news/2026/12/09/world/brazil-farmers-debt-trap-el-nino/
+- news | The Japan Times | 2026-12-09 | Japan to begin building submarines with vertical launch systems | https://www.japantimes.co.jp/news/2026/12/09/japan/japan-submarines-vertical-launch-systems/
+- news | The Japan Times | 2026-12-09 | Ahead of 130th anniversary in 2027, March 22 designated as “The Japan Times Founding Day” | https://www.japantimes.co.jp/press/2026/12/09/march-22-the-japan-times-founding-day/
+- news | The Japan Times | 2026-12-09 | 2027年の創刊130周年に向け、3月22日を「ジャパンタイムズ創刊記念日」に制定 | https://www.japantimes.co.jp/press/2026/12/09/march-22-the-japan-times-founding-day-jp/
+- news | The Japan Times | 2026-12-09 | Kyoto to introduce dual pricing for bus fares | https://www.japantimes.co.jp/news/2026/12/09/japan/kyoto-bus-dual-pricing/
+- news | The Japan Times | 2026-12-09 | Ulrich Siegmund, smiling face of the AfD, set for power in German state | https://www.japantimes.co.jp/news/2026/12/09/world/politics/ulrich-siegmund-afd-germany/
+- news | The Japan Times | 2026-12-09 | Japan Airlines CEO seeks to build deeper ties with ANA for domestic routes | https://www.japantimes.co.jp/business/2026/12/09/jal-ana-deeper-ties/
+- news | The Japan Times | 2026-12-09 | Japan’s corporate law overhaul risks foreign investor backlash | https://www.japantimes.co.jp/business/2026/12/09/markets/corporate-law-foreign-investor-backlash/
+- news | The Japan Times | 2026-12-09 | ChatGPT safeguards failed within seconds: Canada mass shooting complaint | https://www.japantimes.co.jp/business/2026/12/09/tech/chatgpt-safeguards-canada-mass-shooting/
+- news | The Japan Times | 2026-12-09 | Data breaches after cyberattacks on companies soar in Japan | https://www.japantimes.co.jp/business/2026/12/09/cyberattacks-japan-soar/
+- news | The Japan Times | 2026-12-09 | Global warming could intensify heavy snowfall in Japan, study finds | https://www.japantimes.co.jp/news/2026/12/09/japan/global-warming-heavy-snow/
+- news | The Japan Times | 2026-12-09 | Two men found dead in suspected shooting at dental clinic in Hiroshima | https://www.japantimes.co.jp/news/2026/12/09/japan/crime-legal/hiroshima-dental-clinic-shooting/
+- news | The Japan Times | 2026-12-09 | Russia buys Chinese deep-sea robots with potential military use | https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/russia-chinese-deep-sea-robots/
+- news | The Japan Times | 2026-12-09 | Disinformation dogs Duterte’s ICC crimes against humanity trial | https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/crime-legal/disinformation-duterte-icc-trial/
+- news | The Japan Times | 2026-12-09 | McLaren appealing Lando Norris penalty that cost F1 team millions | https://www.japantimes.co.jp/sports/2026/12/09/more-sports/mclaren-appeals-norris-penalty/
+- news | The Japan Times | 2026-12-09 | China’s producer prices ease for first time in four months | https://www.japantimes.co.jp/business/2026/12/09/china-producer-price-ease/
+- news | The Japan Times | 2026-12-09 | LDP lawmakers call for five-year ¥86 trillion defense spending plan | https://www.japantimes.co.jp/news/2026/12/09/japan/politics/japan-ldp-lawmakers-defense-spending/
+- news | The Japan Times | 2026-12-09 | Saudi Kingdom Tower damaged and 13 injured in latest Houthi attack on a Riyadh landmark | https://www.japantimes.co.jp/news/2026/12/09/world/politics/houthis-saudi-landmark-warning/
+- news | The Japan Times | 2026-12-09 | A royal experience in Tokyo: Imperial Palace makes fresh tourism bid | https://www.japantimes.co.jp/news/2026/12/09/japan/tokyo-imperial-palace-new-offerings/

@@ -1,0 +1,425 @@
+# tech — 2026-12-09 (Tokyo) — 422 items
+# kind | source | published | title | link
+
+- news | 404 Media | 2026-12-03 | 'Challenging' might be an understatement | https://www.404media.co/challenging-might-be-an-understatement/
+- news | 404 Media | 2026-12-03 | Alien Life on Mars Could Be Hiding Underground, Scientists Say | https://www.404media.co/alien-life-on-mars-could-be-hiding-underground-scientists-say/
+- news | 404 Media | 2026-12-03 | Podcast: Government Malware Was on Apple’s App Store for Months | https://www.404media.co/podcast-government-malware-was-on-apples-app-store-for-months/
+- news | 404 Media | 2026-12-04 | The U.S. Government Wants to Mine the Moon and Make $300 Billion | https://www.404media.co/the-u-s-government-wants-to-mine-the-moon-and-make-300-billion/
+- news | 404 Media | 2026-12-04 | Behind the Blog: You Can Hear Everything | https://www.404media.co/behind-the-blog-you-can-hear-everything/
+- news | 404 Media | 2026-12-06 | This Animal Can Live Longer Than 1,000 Years, Scientists Discover | https://www.404media.co/this-animal-can-live-longer-than-1-000-years-scientists-discover/
+- news | 404 Media | 2026-12-07 | State Attorneys General Are Looking Into Apple Watch’s Always Listening AI Features | https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/
+- news | 404 Media | 2026-12-07 | Podcast: Meta Grants More Freedom to Chatbots Than Sex Workers (with Vanniall) | https://www.404media.co/podcast-meta-muse-vanniall/
+- news | 404 Media | 2026-12-07 | Do you hear what I hear? | https://www.404media.co/do-you-hear-what-i-hear/
+- news | 404 Media | 2026-12-07 | ‘War Thunder’ Forum, Famous for Leaking Government Secrets, Is Shutting Down | https://www.404media.co/war-thunder-shutting-down/
+- news | 404 Media | 2026-12-08 | Americans Don’t Think Sentient AI Should Have Rights, Increasingly Hate It | https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/
+- news | 404 Media | 2026-12-08 | Viral AI Agents Are Obsessed With Explaining How Bad They Are at Making Money | https://www.404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-are-at-making-money/
+- news | 404 Media | 2026-12-08 | 'We Fought to Be There:' SlutWalk Miami Canceled After Police Hostility | https://www.404media.co/slutwalk-miami-canceled/
+- news | 404 Media | 2026-12-08 | Pour one out for the jobless AI agents | https://www.404media.co/pour-one-out-for-the-jobless-ai-agents/
+- news | 404 Media | 2026-12-08 | Nuclear Disarmament Nobel Laureate Says AI Companies Are Repeating the Mistakes of the Manhattan Project | https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/
+- news | Ars Technica | 2026-12-07 | California orders wireless carriers to publish accurate signal strength maps | https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/
+- news | Ars Technica | 2026-12-07 | New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head | https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/
+- news | Ars Technica | 2026-12-07 | Recovered files expose years of bar exam tampering in Arkansas | https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/
+- news | Ars Technica | 2026-12-08 | NASA's Roman telescope opens its eyes to an infinitude of galactic wonders | https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/
+- news | Ars Technica | 2026-12-08 | After efficiency and performance, Lucid’s new platform focuses on cost | https://arstechnica.com/cars/2026/12/after-efficiency-and-performance-lucids-new-platform-focuses-on-cost/
+- news | Ars Technica | 2026-12-08 | Unistellar Envision review: Smart binoculars at a stupid price | https://arstechnica.com/gadgets/2026/12/unistellar-envision-review-smart-binoculars-at-a-stupid-price/
+- news | Ars Technica | 2026-12-08 | Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern | https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/
+- news | Ars Technica | 2026-12-08 | The EV market isn't getting a fair shake in America | https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out/
+- news | Ars Technica | 2026-12-08 | Toba supervolcano has fuel for eruptions, but not as big as its past ones | https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/
+- news | Ars Technica | 2026-12-08 | Google unveils Nano Banana 3 image model supporting transparency and layers | https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/
+- news | Ars Technica | 2026-12-08 | Reminder: Donate to win swag in our annual Charity Drive sweepstakes | https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-19/
+- news | Ars Technica | 2026-12-08 | A tale of two production designs: Ramayana and Whalefall | https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/
+- news | Ars Technica | 2026-12-08 | Car prices to tick up as AI data centers gobble up chips needed by automakers | https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/
+- news | Ars Technica | 2026-12-08 | New York Times sues SpaceX to stop Grok from stealing news in real time | https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/
+- news | Ars Technica | 2026-12-08 | Microsoft president says AI models converse using "language" humans don't understand | https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/
+- news | Ars Technica | 2026-12-08 | Amazon rolls out delivery robots again for deliveries to Texas customers | https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/
+- news | Ars Technica | 2026-12-08 | Trump admin can't block Utah gambling laws, US judge rules in Kalshi case | https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/
+- news | Ars Technica | 2026-12-08 | US government loosens block on wind power approvals | https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/
+- news | Ars Technica | 2026-12-08 | Outlook classic users will dodge a 2027 forced migration bullet | https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/
+- news | Ars Technica | 2026-12-08 | Man lands in ICU after eating bear meat salad riddled with sinister worms | https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/
+- blog | Google DeepMind blog | 2026-08-26 | Intelligent transcription with Gemini 3.5 Transcribe | https://deepmind.google/blog/intelligent-transcription-with-gemini-3-5-transcribe/
+- blog | Google DeepMind blog | 2026-08-27 | Piloting the world's first double-blind AI evaluations | https://deepmind.google/blog/piloting-the-worlds-first-double-blind-ai-evaluations/
+- blog | Google DeepMind blog | 2026-08-27 | Gemini Omni 1.1 Flash lets you build with more control | https://deepmind.google/blog/gemini-omni-1-1-flash-lets-you-build-with-more-control/
+- blog | Google DeepMind blog | 2026-09-01 | Introducing agentic video understanding with Gemini | https://deepmind.google/blog/introducing-agentic-video-in-gemini/
+- blog | Google DeepMind blog | 2026-09-02 | Introducing Gemini 3.8 Flash and 3.8 Flash Cyber | https://deepmind.google/blog/introducing-gemini-3-8-flash-and-38-flash-cyber/
+- blog | Google DeepMind blog | 2026-09-02 | Proactive cyber defense for governments and enterprises | https://deepmind.google/blog/proactive-cyber-defense-for-governments-and-enterprises/
+- blog | Google DeepMind blog | 2026-09-03 | Introducing WeatherNext 3, our most advanced and accurate global weather AI model | https://deepmind.google/blog/introducing-weathernext-3-our-most-advanced-and-accurate-global-weather-ai-model/
+- blog | Google DeepMind blog | 2026-09-08 | AlphaGenome Atlas: A predictive map of every possible DNA letter change in the human genome | https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/
+- blog | Google DeepMind blog | 2026-09-15 | Introducing Gemini 3.8 Live and 3.8 Live Extended Thinking | https://deepmind.google/blog/introducing-gemini-3-8-live-and-3-8-live-extended-thinking/
+- blog | Google DeepMind blog | 2026-09-23 | Gemini 3.8 text-to-speech says hello | https://deepmind.google/blog/say-hello-to-gemini-38-text-to-speech/
+- blog | Google DeepMind blog | 2026-09-23 | Advancing Private AI Compute with secure, server-side memory | https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory/
+- blog | Google DeepMind blog | 2026-09-24 | Introducing Gemini 3.8 Live with Live Avatar | https://deepmind.google/blog/introducing-gemini-38-live-with-live-avatar/
+- blog | Google DeepMind blog | 2026-09-30 | Introducing SynthID Bio | https://deepmind.google/blog/introducing-synthid-bio/
+- blog | Google DeepMind blog | 2026-09-30 | Gemini 4 Argon: our next era of frontier intelligence | https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/
+- blog | Google DeepMind blog | 2026-10-06 | EmbeddingGemma 2: an open, lightweight multimodal embedding model | https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model/
+- blog | Google DeepMind blog | 2026-10-13 | Gemini 4 Argon: Built to solve your hardest problems | https://deepmind.google/blog/introducing-gemini-4-argon/
+- blog | Google DeepMind blog | 2026-10-13 | Gemini 4 Argon for Robotics | https://deepmind.google/blog/gemini-4-argon-for-robotics/
+- blog | Google DeepMind blog | 2026-10-13 | Developing Gemini 4 Argon responsibly and safely | https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/
+- blog | Google DeepMind blog | 2026-10-14 | Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection | https://deepmind.google/blog/on-device-ai-scam-detection-mddi/
+- blog | Google DeepMind blog | 2026-10-15 | Accelerating the search for antimicrobial peptides with Google Antigravity | https://deepmind.google/blog/accelerating-antimicrobial-discovery/
+- blog | Google DeepMind blog | 2026-10-22 | Beyond tree cover: mapping the world’s forest types | https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/
+- blog | Google DeepMind blog | 2026-10-27 | Genie 4: A new generation of world simulation | https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/
+- blog | Google DeepMind blog | 2026-10-28 | Gemini 4 Carbon: Our next frontier model | https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/
+- blog | Google DeepMind blog | 2026-10-30 | Speeding up planning decisions with AI | https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/
+- blog | Google DeepMind blog | 2026-11-03 | Agentic cheminformatics with Google Antigravity | https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/
+- blog | Google DeepMind blog | 2026-11-05 | Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips | https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/
+- blog | Google DeepMind blog | 2026-11-09 | Gemini Robotics 2.5 accelerates real-world general dexterity | https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/
+- blog | Google DeepMind blog | 2026-11-10 | Opening the datasets behind our AI weather models | https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/
+- blog | Google DeepMind blog | 2026-11-10 | Introducing AlphaProof Code: a breakthrough in verifying complex software at depth | https://deepmind.google/blog/introducing-alphaproof-code/
+- blog | Google DeepMind blog | 2026-11-10 | Gemini 4 Carbon is now available | https://deepmind.google/blog/gemini-4-carbon-is-now-available/
+- blog | Google DeepMind blog | 2026-11-11 | AlphaGenome 2: Deciphering how cells read DNA to better understand disease | https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/
+- blog | Google DeepMind blog | 2026-11-12 | Introducing Gemini 4 Hydrogen | https://deepmind.google/blog/introducing-gemini-4-hydrogen/
+- blog | Google DeepMind blog | 2026-11-18 | Genie 4 is now available | https://deepmind.google/blog/genie-4-is-now-available/
+- blog | Google DeepMind blog | 2026-11-18 | Introducing Gemini 4 Neon | https://deepmind.google/blog/introducing-gemini-4-neon/
+- blog | Google DeepMind blog | 2026-11-18 | Introducing Gemini 4 Live & Gemini 4 Live Translate | https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/
+- blog | Google DeepMind blog | 2026-11-23 | Finding faster quantum algorithms with agents and formal verification | https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/
+- blog | Google DeepMind blog | 2026-11-24 | From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity | https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/
+- blog | Google DeepMind blog | 2026-12-01 | Accurate scientific data curation and citation verification with Google Antigravity | https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/
+- blog | Google DeepMind blog | 2026-12-01 | CellGemma: Predicting cell responses to help accelerate cancer research | https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/
+- blog | Google DeepMind blog | 2026-12-08 | Nano Banana 3 brings precise creative control to your images | https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/
+- news | Hacker News (200+ points) | 2026-12-08 | Local LLM development is here? | https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/
+- news | Hacker News (200+ points) | 2026-12-08 | Security Update Regarding HashiCorp CI Systems | https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844
+- news | Hacker News (200+ points) | 2026-12-08 | Ask HN: I'm burned out | https://news.ycombinator.com/item?id=50808749
+- news | Hacker News (200+ points) | 2026-12-08 | On Donald Knuth’s lecture “Claude and The Art of Computer Programming” | https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end
+- news | Hacker News (200+ points) | 2026-12-08 | Life has seven secrets but I can only remember one at a time | https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can
+- news | Hacker News (200+ points) | 2026-12-08 | The EU is sneaking Chat Control through the backdoor | https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance
+- news | Hacker News (200+ points) | 2026-12-08 | State of AI, 2026 | https://openrouter.ai/state-of-ai/2026
+- news | Hacker News (200+ points) | 2026-12-08 | Nano Banana 3 | https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/
+- news | Hacker News (200+ points) | 2026-12-08 | Frank Miller has died | https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/
+- news | Hacker News (200+ points) | 2026-12-08 | Vega | https://www.nianticspatial.com/blog/vega
+- news | Hacker News (200+ points) | 2026-12-08 | Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad | https://web.eecs.umich.edu/~paulgrub/essay.html
+- news | Hacker News (200+ points) | 2026-12-08 | After the Lead Detonation in Iowa | https://www.science.org/content/blog-post/after-lead-detonation-iowa
+- blog | Hugging Face blog | 2026-10-29 | Granite Switch 4.1.1 — Update models like you update software | https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1
+- blog | Hugging Face blog | 2026-11-03 | CWE-bench v2: More coverage, quality, and transparency | https://huggingface.co/blog/cwe-bench
+- blog | Hugging Face blog | 2026-11-03 | Transformers Model Integration Contracts | https://huggingface.co/blog/transformers-mic
+- blog | Hugging Face blog | 2026-11-03 | Palette: teaching a small model to build decks in your design language | https://huggingface.co/blog/ibm-research/palette-deck-building
+- blog | Hugging Face blog | 2026-11-04 | Dharma Field Extractor: Any Document In, Structured Fields in JSON Out | https://huggingface.co/blog/Dharma-AI/dharma-field-extractor
+- blog | Hugging Face blog | 2026-11-05 | A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks. | https://huggingface.co/blog/phonon-tts
+- blog | Hugging Face blog | 2026-11-06 | Egyptian and Nigerian English join the Open ASR Leaderboard | https://huggingface.co/blog/open-asr-leaderboard-liva
+- blog | Hugging Face blog | 2026-11-09 | Your Experts Have Partners. There's HOPE for Keeping Them Together | https://huggingface.co/blog/amazon/higher-order-pruning-experts
+- blog | Hugging Face blog | 2026-11-10 | Pay for Hugging Face Hub with your Google Cloud Account | https://huggingface.co/blog/hub-gcp-marketplace
+- blog | Hugging Face blog | 2026-11-10 | Decision Models in Hugging Face | https://huggingface.co/blog/decision
+- blog | Hugging Face blog | 2026-11-11 | Token Pooling-Aware Training for Multi-Vector Embedding Models | https://huggingface.co/blog/token-pooling
+- blog | Hugging Face blog | 2026-11-11 | BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model | https://huggingface.co/blog/qvac/botpsy
+- blog | Hugging Face blog | 2026-11-12 | The Definitive Fine-Tuning Guide for 3D Generation Models | https://huggingface.co/blog/3d-lora-finetuning
+- blog | Hugging Face blog | 2026-11-12 | LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B | https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite
+- blog | Hugging Face blog | 2026-11-16 | Hugging Face and OpenRouter join forces to make open-weight models easy to run | https://huggingface.co/blog/openrouter
+- blog | Hugging Face blog | 2026-11-18 | 180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers | https://huggingface.co/blog/moe-expert-streaming
+- blog | Hugging Face blog | 2026-11-18 | Rumble-2-Flash: an open 0.5B speech model for 40+ languages | https://huggingface.co/blog/rumble-2-flash
+- blog | Hugging Face blog | 2026-11-18 | Why your fine-tuning job takes longer than the FLOPs say | https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time
+- blog | Hugging Face blog | 2026-11-18 | DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency | https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin
+- blog | Hugging Face blog | 2026-11-20 | Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup | https://huggingface.co/blog/inkling2mini
+- blog | Hugging Face blog | 2026-11-20 | Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost | https://huggingface.co/blog/harness-adapters-at-scale
+- blog | Hugging Face blog | 2026-11-23 | How to build and maintain an agentic evaluation | https://huggingface.co/blog/agentic-evals
+- blog | Hugging Face blog | 2026-11-25 | Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000 | https://huggingface.co/blog/inkling-2-mini-inference-hillclimb
+- blog | Hugging Face blog | 2026-11-26 | Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems | https://huggingface.co/blog/training-swarms
+- blog | Hugging Face blog | 2026-11-26 | Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon | https://huggingface.co/blog/ggml-org/llamacpp-amd-bench
+- blog | Hugging Face blog | 2026-11-27 | Taking Trainium3 to the Track: Generating Videos with LTX-2.5 | https://huggingface.co/blog/video-trainium3
+- blog | Hugging Face blog | 2026-11-28 | Evaluating agents entirely on the Hub | https://huggingface.co/blog/agent-evals-on-the-hub
+- blog | Hugging Face blog | 2026-11-30 | Edge AI in wonderland | https://huggingface.co/blog/Arm/edge-ai-in-wonderland
+- blog | Hugging Face blog | 2026-11-30 | AutoFA: Towards Targeted AI Improvement | https://huggingface.co/blog/nvidia/autofa
+- blog | Hugging Face blog | 2026-11-30 | Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion | https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models
+- blog | Hugging Face blog | 2026-11-30 | State of Open Source on Hugging Face: Fall 2026 | https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026
+- blog | Hugging Face blog | 2026-12-01 | Harness Engineering Through Configuration: What VAKRA Taught CUGA | https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra
+- blog | Hugging Face blog | 2026-12-02 | Voice Code Bench joins the Open ASR Leaderboard | https://huggingface.co/blog/voice-code-bench
+- blog | Hugging Face blog | 2026-12-02 | EVA-Bench Goes Multilingual: What English Scores Don't Tell You | https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual
+- blog | Hugging Face blog | 2026-12-03 | VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs | https://huggingface.co/blog/qvac/visionpsy2-blog
+- blog | Hugging Face blog | 2026-12-04 | Welcome Qwen 4: Cutting-edge intelligence on-device | https://huggingface.co/blog/qwen4
+- blog | Hugging Face blog | 2026-12-04 | Ash: a leading Physical AI model built for the edge | https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model
+- blog | Hugging Face blog | 2026-12-07 | Harness Adapters for All, Now! | https://huggingface.co/blog/harness-adapters-for-all
+- blog | Hugging Face blog | 2026-12-08 | Post-quantum SSH on the Hub | https://huggingface.co/blog/ssh-post-quantum
+- blog | Hugging Face blog | 2026-12-08 | SPECTER3: Embeddings for scientific search and patent retrieval | https://huggingface.co/blog/allenai/specter3
+- news | IEEE Spectrum | 2022-02-07 | Atomically Thin Materials Significantly Shrink Qubits | https://spectrum.ieee.org/2d-hbn-qubit
+- news | IEEE Spectrum | 2022-02-08 | How AI Will Change Chip Design | https://spectrum.ieee.org/ai-chip-design-matlab
+- news | IEEE Spectrum | 2022-02-09 | Andrew Ng: Unbiggen AI | https://spectrum.ieee.org/andrew-ng-data-centric-ai
+- news | IEEE Spectrum | 2026-11-10 | Speech Processing Pioneer Bishnu Saroop Atal Dies at 93 | https://spectrum.ieee.org/speech-processing-pioneer-in-memoriam
+- news | IEEE Spectrum | 2026-11-11 | The Dynamo-Electric Principle: 160 Years of Powering Industry | https://spectrum.ieee.org/innomotics-electric-motors-drive-systems
+- news | IEEE Spectrum | 2026-11-13 | Engineer Overhead Lines to Withstand Ice, Wind and FreezingRain | https://content.knowledgehub.wiley.com/engineering-overhead-electric-lines-for-ice-wind-and-freezing-rain/
+- news | IEEE Spectrum | 2026-11-13 | How Microcredentials Can Help Engineers Build Trustworthy AI | https://spectrum.ieee.org/microcredentials-trustworthy-ai
+- news | IEEE Spectrum | 2026-11-16 | 28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace? | https://spectrum.ieee.org/zero-day-robotics-vulnerabilities-vicone-security
+- news | IEEE Spectrum | 2026-11-16 | Advanced Metrology for Defect Detection, Tool Health, and Semiconductor Yield Enhancement | https://event.on24.com/wcc/mr/7058967/655F0A675F5C3415546D597247025DA8?utm_source=evident122&utm_medium=IEEE&utm_campaign=series1
+- news | IEEE Spectrum | 2026-11-16 | Can Robots Bring Stroke Surgery to Remote Hospitals? | https://spectrum.ieee.org/telesurgery-stroke
+- news | IEEE Spectrum | 2026-11-17 | Understand How Satellite Links Shape IoT Device Design and Testing | https://content.knowledgehub.wiley.com/5g-nr-ntn-design-and-test-challenges-for-satellite-connected-iot/
+- news | IEEE Spectrum | 2026-11-17 | AI Is Giving Optical Computing Another Shot | https://spectrum.ieee.org/optical-computing-ai
+- news | IEEE Spectrum | 2026-11-17 | IEEE Celebrates 10 Years of Incorporating Ethics Into AI Systems | https://spectrum.ieee.org/ieee-ethics-ai-systems
+- news | IEEE Spectrum | 2026-11-18 | Build a Personal Brand to Help Employers Find You | https://spectrum.ieee.org/personal-branding-for-engineers
+- news | IEEE Spectrum | 2026-11-19 | Why a Computer Scientist Thinks Superintelligence Won’t Happen | https://spectrum.ieee.org/ai-superintelligence-debate
+- news | IEEE Spectrum | 2026-11-19 | Community-Focused Academic Brings AI Tools to Colorado Farmers | https://spectrum.ieee.org/ai-tools-for-rural-communities
+- news | IEEE Spectrum | 2026-11-20 | I Don’t Trust Visual Recordings Anymore. But One Day I Will Again | https://spectrum.ieee.org/fighting-back-against-deep-fakes
+- news | IEEE Spectrum | 2026-11-23 | Learn How 5G NTN Architecture, Mobility, and Testing Shape 6G | https://content.knowledgehub.wiley.com/5g-ntn-takes-flight-a-deep-dive-into-nr-ntn-technology-and-testing-aspects/
+- news | IEEE Spectrum | 2026-11-24 | Mitsubishi Electric Research Lab CEO on How He Reached the C-Suite | https://spectrum.ieee.org/mitsubishi-electric-research-lab-ceo
+- news | IEEE Spectrum | 2026-11-26 | How Engineers Designed a Mission to One of Jupiter’s Icy Moons | https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl
+- news | IEEE Spectrum | 2026-11-27 | This ER Doctor Became a Hospital’s First Clinical AI Engineer | https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai
+- news | IEEE Spectrum | 2026-11-28 | Poetry for Engineers: Prompt Engineering for Odysseus | https://spectrum.ieee.org/poetry-for-engineers-odysseus
+- news | IEEE Spectrum | 2026-11-29 | Our 10 Favorite DIY Hands On Projects, 2026 Edition | https://spectrum.ieee.org/hands-on-diy-2678501503
+- news | IEEE Spectrum | 2026-12-01 | Glenn Zorpette: The Editor Who Went to See for Himself | https://spectrum.ieee.org/glenn-zorpette-retires
+- news | IEEE Spectrum | 2026-12-01 | The Inventor of the Erector Set Believed Toys Were Transformative | https://spectrum.ieee.org/erector-set-inventor
+- news | IEEE Spectrum | 2026-12-01 | IEEE President’s Note: A Global Enterprise, A Shared Mission | https://spectrum.ieee.org/ieee-president-note-december-2026
+- news | IEEE Spectrum | 2026-12-03 | New Partnership Helps IEEE TryEngineering Summer Institute Expand | https://spectrum.ieee.org/ieee-tryengineering-nslc-partnership
+- news | IEEE Spectrum | 2026-12-04 | Anthropic’s Claude Still Falls for Old Jailbreak Exploits | https://spectrum.ieee.org/anthropic-ipo-security
+- news | IEEE Spectrum | 2026-12-05 | The Ups and Downs of Robot Sounds | https://spectrum.ieee.org/robot-sounds
+- news | IEEE Spectrum | 2026-12-07 | Meet the Winners of the IEEE GenAI for Good Challenge | https://spectrum.ieee.org/2026-ieee-genai-for-good
+- news | MIT Technology Review | 2026-12-04 | Here’s how AI is hijacking the drug industry from the inside | https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/
+- news | MIT Technology Review | 2026-12-04 | Air-breathing engines are in a race for the lowest Earth orbits | https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/
+- news | MIT Technology Review | 2026-12-04 | The Download: Air-breathing satellites and AI’s drug industry takeover | https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/
+- news | MIT Technology Review | 2026-12-07 | OpenAI’s chief scientist: “We must establish a stopping point” | https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/
+- news | MIT Technology Review | 2026-12-07 | The Download: OpenAI’s chief scientist has an AI slowdown plan | https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/
+- news | MIT Technology Review | 2026-12-07 | AI’s cryptography scare exposed a communication problem that isn’t going away | https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/
+- news | MIT Technology Review | 2026-12-08 | Why nostalgia and retro tech went mainstream this year | https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/
+- news | MIT Technology Review | 2026-12-08 | The Download: The retro tech revival and AI’s communication problem | https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/
+- news | MIT Technology Review | 2026-12-08 | Energy Systems for the Future | https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/
+- news | MIT Technology Review | 2026-12-08 | The creator of Pokémon Go has built an AI model that mirrors the real world | https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/
+- blog | OpenAI news | 2026-11-18 | How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise | https://openai.com/business/customer-stories/sumitomo-life
+- blog | OpenAI news | 2026-11-18 | Research acceleration: The jagged frontier | https://openai.com/index/research-acceleration-jagged-frontier
+- blog | OpenAI news | 2026-11-18 | The Silent Consensus | https://openai.com/index/the-silent-consensus
+- blog | OpenAI news | 2026-11-19 | See PR scans in action | https://openai.com/business/learn/pr-scans-demo
+- blog | OpenAI news | 2026-11-19 | Get started with Daybreak Blue | https://openai.com/business/learn/daybreak-blue-onboarding-demo
+- blog | OpenAI news | 2026-11-19 | Explore the Codex Security Plugin | https://openai.com/business/learn/codex-security-plugin-demo
+- blog | OpenAI news | 2026-11-19 | Deploying Daybreak Red | https://openai.com/business/learn/deploying-daybreak-red
+- blog | OpenAI news | 2026-11-19 | How OpenAI’s Performance Factory keeps ChatGPT fast | https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast
+- blog | OpenAI news | 2026-11-20 | Hebbia sees improvements in financial research with GPT-6 Astra | https://openai.com/business/customer-stories/hebbia
+- blog | OpenAI news | 2026-11-20 | Can AI help scientists identify promising drug candidates? | https://openai.com/index/introducing-medchembench
+- blog | OpenAI news | 2026-11-20 | Combatting adversarial distillation | https://openai.com/index/combatting-adversarial-distillation
+- blog | OpenAI news | 2026-11-22 | Perplexity and Intelligence | https://openai.com/index/perplexity-and-intelligence
+- blog | OpenAI news | 2026-11-23 | Connected intelligence for in-house legal | https://openai.com/business/learn/connected-intelligence-for-in-house-legal
+- blog | OpenAI news | 2026-11-23 | Richpanel helps companies automate 50% of support in 30 days | https://openai.com/business/customer-stories/richpanel-ai-customer-support
+- blog | OpenAI news | 2026-11-23 | OpenAI and Cisco introduce Shirudo | https://openai.com/index/introducing-shirudo
+- blog | OpenAI news | 2026-11-24 | Clay helps sales teams win with Codex and ChatGPT | https://openai.com/business/customer-stories/clay-plugins-openai
+- blog | OpenAI news | 2026-11-24 | How Intentful uses dots to make more time for growth | https://openai.com/business/customer-stories/intentful-dots
+- blog | OpenAI news | 2026-11-24 | How iFood scales coding agents across 15,000 repositories | https://openai.com/business/customer-stories/ifood
+- blog | OpenAI news | 2026-11-24 | Searching for distant planets with Astra | https://openai.com/index/searching-for-distant-planets-with-astra
+- blog | OpenAI news | 2026-11-24 | GPT-6 models demonstrate intrinsic protein-design capabilities | https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities
+- blog | OpenAI news | 2026-11-30 | People must remain in control of the future | https://openai.com/index/people-must-remain-in-control-of-the-future
+- blog | OpenAI news | 2026-11-30 | Smart Biz iT builds a cyber coach for small businesses with dots | https://openai.com/business/customer-stories/smart-biz-it-dots
+- blog | OpenAI news | 2026-11-30 | Netomi unlocks the agentic web for the enterprise | https://openai.com/business/customer-stories/netomi-2026
+- blog | OpenAI news | 2026-12-01 | OpenAI and AWS expand partnership at re:Invent | https://openai.com/index/openai-aws-reinvent-2026
+- blog | OpenAI news | 2026-12-02 | How GoDaddy brings OpenAI Daybreak into everyday security work | https://openai.com/business/customer-stories/godaddy
+- blog | OpenAI news | 2026-12-02 | Momentic builds software tests that adapt as products change | https://openai.com/business/customer-stories/momentic
+- blog | OpenAI news | 2026-12-02 | Bringing dots to more people in ChatGPT | https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
+- blog | OpenAI news | 2026-12-02 | OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots | https://openai.com/index/expanding-our-salesforce-partnership
+- blog | OpenAI news | 2026-12-02 | Joint statement on transition to post-quantum cryptography | https://openai.com/index/joint-statement-post-quantum-cryptography
+- blog | OpenAI news | 2026-12-02 | The demand for frontier intelligence | https://openai.com/index/the-demand-for-frontier-intelligence
+- blog | OpenAI news | 2026-12-02 | How Leave a Nest’s CIO caught an outdated slide with his dot | https://openai.com/business/customer-stories/leave-a-nest
+- blog | OpenAI news | 2026-12-03 | Pillsbury is rethinking access to its collective legal knowledge | https://openai.com/business/customer-stories/pillsbury
+- blog | OpenAI news | 2026-12-03 | How we measure alignment | https://openai.com/index/how-we-measure-alignment
+- blog | OpenAI news | 2026-12-03 | Intuit and OpenAI build NightFalcon to secure complex workflows | https://openai.com/business/customer-stories/intuit
+- blog | OpenAI news | 2026-12-04 | Sierra completes 3 months of work in 2 days with Codex | https://openai.com/business/customer-stories/sierra-internal-ai-codex
+- blog | OpenAI news | 2026-12-04 | Expanding AI access for California’s public servants | https://openai.com/index/expanding-ai-access-california-government
+- blog | OpenAI news | 2026-12-05 | Joint statement from OpenAI and Anthropic on recent advances in cryptography | https://openai.com/index/joint-statement-recent-advances-cryptography
+- blog | OpenAI news | 2026-12-08 | Millennium expands access to OpenAI models and expertise | https://openai.com/index/millennium-expands-openai-access
+- blog | OpenAI news | 2026-12-08 | Perplexity builds and secures AI search with Codex and Daybreak | https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
+- blog | OpenAI news | 2026-12-08 | Scaling a coordinated response to critical vulnerabilities | https://openai.com/index/vulnerability-response-with-ai
+- blog | Simon Willison | 2026-11-29 | sqlite-utils 4.2.2 | https://simonwillison.net/2026/Nov/29/sqlite-utils/
+- blog | Simon Willison | 2026-11-29 | Lenny's Podcast: Coding is solved—now what do we do? | https://simonwillison.net/2026/Nov/29/lennys-podcast/
+- blog | Simon Willison | 2026-11-30 | Week Progress | https://simonwillison.net/2026/Nov/30/week-progress/
+- blog | Simon Willison | 2026-12-01 | datasette 1.0a45 | https://simonwillison.net/2026/Dec/1/datasette/
+- blog | Simon Willison | 2026-12-01 | Quoting Josh Dunsterville | https://simonwillison.net/2026/Dec/1/josh-dunsterville/
+- blog | Simon Willison | 2026-12-01 | AT Protocol: The Spaces Public Beta is Now Live | https://simonwillison.net/2026/Dec/1/at-protocol-spaces/
+- blog | Simon Willison | 2026-12-01 | ty 1.0 | https://simonwillison.net/2026/Dec/1/ty/
+- blog | Simon Willison | 2026-12-01 | datasette 1.0a46 | https://simonwillison.net/2026/Dec/1/datasette-2/
+- blog | Simon Willison | 2026-12-01 | Large CSV imports in Datasette (Datasette Advent Day 1) | https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/
+- blog | Simon Willison | 2026-12-02 | datasette 1.0a47 | https://simonwillison.net/2026/Dec/2/datasette/
+- blog | Simon Willison | 2026-12-02 | Datasette Charts: Datasette Advent Day 2 | https://simonwillison.net/2026/Dec/2/datasette-charts/
+- blog | Simon Willison | 2026-12-03 | Quoting Matthew Prince | https://simonwillison.net/2026/Dec/3/matthew-prince/
+- blog | Simon Willison | 2026-12-03 | datasette-graphql 3.1a0 | https://simonwillison.net/2026/Dec/3/datasette-graphql/
+- blog | Simon Willison | 2026-12-03 | Creating tables and data entry in Datasette (Datasette Advent Day 3) | https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/
+- blog | Simon Willison | 2026-12-04 | November sponsors-only newsletter | https://simonwillison.net/2026/Dec/4/november/
+- blog | Simon Willison | 2026-12-04 | Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) | https://simonwillison.net/2026/Dec/4/datasette-lite/
+- blog | Simon Willison | 2026-12-04 | Talk Python: Hello Python 3.15, now we can use 3.11 | https://simonwillison.net/2026/Dec/4/talk-python/
+- blog | Simon Willison | 2026-12-05 | Quoting Lawrence Lessig | https://simonwillison.net/2026/Dec/5/lawrence-lessig/
+- blog | Simon Willison | 2026-12-05 | Quoting Joint statement from OpenAI and Anthropic | https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/
+- blog | Simon Willison | 2026-12-05 | datasette-llm 0.2a0 | https://simonwillison.net/2026/Dec/5/datasette-llm/
+- blog | Simon Willison | 2026-12-05 | Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) | https://simonwillison.net/2026/Dec/5/datasette-agent/
+- blog | Simon Willison | 2026-12-06 | Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) | https://simonwillison.net/2026/Dec/6/datasette-apps/
+- blog | Simon Willison | 2026-12-07 | LLM UI Smells & How to Avoid Them | https://simonwillison.net/2026/Dec/7/llm-ui-smells/
+- blog | Simon Willison | 2026-12-07 | datasette-llm 0.3a0 | https://simonwillison.net/2026/Dec/7/datasette-llm-2/
+- blog | Simon Willison | 2026-12-07 | A web app for running live transcription through Cohere Transcribe 2 | https://simonwillison.net/2026/Dec/7/transcribe-2/
+- blog | Simon Willison | 2026-12-07 | The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) | https://simonwillison.net/2026/Dec/7/llm/
+- blog | Simon Willison | 2026-12-08 | Quoting Anthropic | https://simonwillison.net/2026/Dec/8/anthropic/
+- blog | Simon Willison | 2026-12-08 | Earshot: speech to text that stays on your device | https://simonwillison.net/2026/Dec/8/earshot/
+- blog | Simon Willison | 2026-12-08 | The Datasette JSON API (Datasette Advent Day 8) | https://simonwillison.net/2026/Dec/8/the-datasette-json-api/
+- blog | Simon Willison | 2026-12-09 | dbshare.town publishes SQLite databases via AT Protocol and Bluesky | https://simonwillison.net/2026/Dec/9/dbshare-town/
+- news | TechCrunch | 2026-12-08 | TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices | https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/
+- news | TechCrunch | 2026-12-08 | The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work | https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/
+- news | TechCrunch | 2026-12-08 | Roblox brings its AI game-creation tool Build to the US | https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/
+- news | TechCrunch | 2026-12-08 | Nvidia keeps finding out about chip diversion from journalists | https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/
+- news | TechCrunch | 2026-12-08 | Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity | https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/
+- news | TechCrunch | 2026-12-08 | Nori launches an AI agent to help families manage their everyday lives | https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/
+- news | TechCrunch | 2026-12-08 | A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem | https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/
+- news | TechCrunch | 2026-12-08 | Google’s Nano Banana 3 adds layers to take on pro image editing | https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/
+- news | TechCrunch | 2026-12-08 | US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed | https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/
+- news | TechCrunch | 2026-12-08 | Canva launches Cora, a new AI assistant, after layoffs and slowing growth | https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/
+- news | TechCrunch | 2026-12-08 | Uber backs Brazil’s newest unicorn Mottu in $125M deal | https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/
+- news | TechCrunch | 2026-12-08 | Quiver debuts a newsreader that uses AI to organize articles by topic | https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/
+- news | TechCrunch | 2026-12-08 | Anthropic bans use of Claude to research vulnerabilities in widely used encryption | https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/
+- news | TechCrunch | 2026-12-08 | Interesting fact: Nvidia took Enron’s place on the S&P 500 | https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/
+- news | TechCrunch | 2026-12-08 | Concept raises $18M to teach AI agents how to be good coworkers | https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/
+- news | TechCrunch | 2026-12-08 | Making sense of Silicon Valley’s fears of broken web encryption | https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/
+- news | TechCrunch | 2026-12-08 | Vevo is shutting down in 2027 | https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/
+- news | TechCrunch | 2026-12-08 | Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round | https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/
+- news | TechCrunch | 2026-12-08 | Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers | https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/
+- news | TechCrunch | 2026-12-08 | Elon Musk’s Tesla-SpaceX mega-merger was never going to add up | https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/
+- news | Techmeme | 2026-12-08 | Microsoft's December Patch Tuesday fixes 1,329 flaws, including a critical .NET Framework RCE bug that Searchlight Cyber found using OpenAI's Daybreak models (Greg Otto/CyberScoop) | https://www.techmeme.com/261208/p54#a261208p54
+- news | Techmeme | 2026-12-08 | Sources: Saudi Arabia's PIF is nearing a deal to fold EA into Savvy Games, possibly in the coming weeks, with EA CEO Andrew Wilson running the combined company (Financial Times) | https://www.techmeme.com/261208/p55#a261208p55
+- news | Techmeme | 2026-12-08 | NY-based Mecka, which makes tactile gloves and body sensors to collect data for robotics models, raised a $126M Series C led by Lightspeed at a $1.4B valuation (Rashi Shrivastava/Forbes) | https://www.techmeme.com/261208/p56#a261208p56
+- news | Techmeme | 2026-12-08 | New York-based Reflexivity, which provides AI research agents for trading desks and institutional investors, raised a $52M Series C led by LSEG (Michael Hennessey/Wall Street Journal) | https://www.techmeme.com/261208/p57#a261208p57
+- news | Techmeme | 2026-12-08 | Microsoft expands access to GTA VI on Xbox Cloud Gaming to select Samsung smart TVs, letting users stream the game without needing to own an Xbox console (Tom Warren/The Verge) | https://www.techmeme.com/261208/p58#a261208p58
+- news | Techmeme | 2026-12-08 | Samsung agrees to buy Modexus, a US maker of cooling systems for data centers, for ~$14.5B in cash, an 87% premium to Friday's close; MOD jumps 23%+ after hours (Bloomberg) | https://www.techmeme.com/261208/p59#a261208p59
+- news | Techmeme | 2026-12-09 | The Faith Family Technology Network releases a statement signed by 150+ Christian leaders, academics, and others opposing AI agents' legal and moral personhood (Elizabeth Dias/New York Times) | https://www.techmeme.com/261208/p60#a261208p60
+- news | Techmeme | 2026-12-09 | Filing: GameStop sold $328.7M of bitcoin in the quarter ended October 31 and used the rest to settle covered calls, exiting the BTC it bought for $500M in 2025 (Aoyon Ashraf/CoinDesk) | https://www.techmeme.com/261208/p61#a261208p61
+- news | Techmeme | 2026-12-09 | Nikita Bier unveils Foil, a startup he co-founded to detect AI agents committing fraud, launching with an agent browser and an agent detection tool (Carmen Arroyo/Bloomberg) | https://www.techmeme.com/261208/p62#a261208p62
+- news | Techmeme | 2026-12-09 | Sources: the CIA is sharing some top-secret intelligence on China's AI work with leading US AI companies to help them maintain their lead over China (Warren P. Strobel/Washington Post) | https://www.techmeme.com/261208/p63#a261208p63
+- news | Techmeme | 2026-12-09 | Sources: ex-OpenAI COO Brad Lightcap is in talks to raise ~$300M led by Thrive at a ~$1.3B valuation for Exponential, which works on energy for data centers (Bloomberg) | https://www.techmeme.com/261208/p64#a261208p64
+- news | Techmeme | 2026-12-09 | Inside OpenAI's effort to stop rogue AI agents in training, including an automated "Control Room" that halts runs on its own if engineers are slow to respond (Cade Metz/New York Times) | https://www.techmeme.com/261208/p65#a261208p65
+- news | Techmeme | 2026-12-09 | The House's annual defense bill includes three bills restricting exports of chips and chipmaking equipment: AI Overwatch Act, Chip Security Act, and Match Act (Bloomberg) | https://www.techmeme.com/261208/p66#a261208p66
+- news | Techmeme | 2026-12-09 | How security analysts are using AI to detect the "shadow fleet" of oil tankers that Russia is using to circumvent Western sanctions and the G7 oil price cap (Ellie Zolfagharifard/BBC) | https://www.techmeme.com/261208/p67#a261208p67
+- news | Techmeme | 2026-12-09 | Howard Lutnick faces scrutiny over USPTO policy changes that could benefit his family-controlled firm, which sued DraftKings and FanDuel for patent infringement (Bloomberg) | https://www.techmeme.com/261208/p68#a261208p68
+- news | The Register | 2026-12-07 | Most Brits are still unaware of January landline switch-off | https://www.theregister.com/networks/2026/12/07/most-brits-are-still-unaware-of-january-landline-switch-off/5314957
+- news | The Register | 2026-12-07 | LG battery biz pulls plug on factories worldwide after cyberattack | https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932
+- news | The Register | 2026-12-07 | Tech workers say AI means more work, more stress | https://www.theregister.com/ai-and-ml/2026/12/07/tech-workers-say-ai-means-more-work-more-stress/5314817
+- news | The Register | 2026-12-07 | HashiCorp's keys to the kingdom allegedly nicked in GitHub raid | https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969
+- news | The Register | 2026-12-07 | Google doubles API prices for Gemini coding models | https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004
+- news | The Register | 2026-12-07 | Raising the stakes: Why trusted, action-grade data is non-negotiable for AI agents | https://www.theregister.com/security/2026/12/07/sponsored-raising-the-stakes-why-trusted-action-grade-data-is-non-negotiable-for-ai-agents/5314650
+- news | The Register | 2026-12-07 | Ethereum Foundation flags BN254 as insecure and urges Tornado Cash withdrawals | https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941
+- news | The Register | 2026-12-07 | Exchange gets another emergency workaround as attackers exploit unpatched flaw | https://www.theregister.com/on-prem/2026/12/07/exchange-gets-another-emergency-workaround-as-attackers-exploit-unpatched-flaw/5314998
+- news | The Register | 2026-12-07 | DoorDash data haul tops 273M email addresses | https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992
+- news | The Register | 2026-12-07 | Microsoft adds aging Windows connectivity drivers to the retirement queue | https://www.theregister.com/personal-tech/2026/12/07/microsoft-adds-aging-windows-connectivity-drivers-to-the-retirement-queue/5314961
+- news | The Register | 2026-12-07 | Max-severity TeamViewer bug chain gives attackers RCE: patch now | https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077
+- news | The Register | 2026-12-07 | OpenText offloads Webroot, Carbonite and Zix to private equity-backed Securonix | https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073
+- news | The Register | 2026-12-07 | Google pays $75K bounty for executing code in feedback forms | https://www.theregister.com/security/2026/12/07/google-pays-75k-bounty-for-executing-code-in-feedback-forms/5315091
+- news | The Register | 2026-12-07 | Fujitsu's new LLM architecture promises 10x speedup for context-heavy tasks | https://www.theregister.com/ai-and-ml/2026/12/07/fujitsus-new-llm-architecture-promises-10x-speedup-for-context-heavy-tasks/5315120
+- news | The Register | 2026-12-07 | Windows XP desktop photog passes on to greener pastures | https://www.theregister.com/offbeat/2026/12/07/windows-xp-desktop-photog-passes-on-to-greener-pastures/5315097
+- news | The Register | 2026-12-07 | AI giants try to solve problem of too many agent standards by creating yet another standards group | https://www.theregister.com/ai-and-ml/2026/12/07/ai-giants-try-to-solve-problem-of-too-many-agent-standards-by-creating-yet-another-standards-group/5315144
+- news | The Register | 2026-12-07 | Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks | https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159
+- news | The Register | 2026-12-07 | Claude likes to silently change your contracts | https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165
+- news | The Register | 2026-12-08 | Korea’s national AI datacenter cracked through an insecure Nvidia driver | https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179
+- news | The Register | 2026-12-08 | NASA’s Nancy Grace Roman Space Telescope already works really, really, well | https://www.theregister.com/science/2026/12/08/nasas-nancy-grace-roman-space-telescope-already-works-really-really-well/5315189
+- news | The Register | 2026-12-08 | Supermarket chain takes itself offline after seeing criminal activity ‘across additional systems’ | https://www.theregister.com/security/2026/12/08/supermarket-chain-takes-itself-offline-after-seeing-criminal-activity-across-additional-systems/5315202
+- news | The Register | 2026-12-08 | Doctor and open source advocate dumped from NHS project over critical social media posts | https://www.theregister.com/public-sector/2026/12/08/doctor-and-open-source-advocate-dumped-from-nhs-project-over-critical-social-media-posts/5314278
+- news | The Register | 2026-12-08 | UK hopes energy storage projects will knock billions off bills | https://www.theregister.com/on-prem/2026/12/08/uk-hopes-energy-storage-projects-will-knock-billions-off-bills/5315036
+- news | The Register | 2026-12-08 | UK gives social media giants until May 26 to boot out under-16s | https://www.theregister.com/public-sector/2026/12/08/uk-gives-social-media-giants-until-may-26-to-boot-out-under-16s/5315248
+- news | The Register | 2026-12-08 | ECC you later: SAP users prepare to sail past 2027 support deadline | https://www.theregister.com/databases/2026/12/08/ecc-you-later-sap-users-prepare-to-sail-past-2027-support-deadline/5315236
+- news | The Register | 2026-12-08 | Alpine Linux gives the all clear for AI-assisted code | https://www.theregister.com/os-platforms/2026/12/08/alpine-linux-gives-the-all-clear-for-ai-assisted-code/5315100
+- news | The Register | 2026-12-08 | Raspberry Pi can now enter suspended animation | https://www.theregister.com/personal-tech/2026/12/08/raspberry-pi-can-now-enter-suspended-animation/5315242
+- news | The Register | 2026-12-08 | Brussels slaps AWS and Azure with cloud gatekeeper status | https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268
+- news | The Register | 2026-12-08 | Oak Ridge motor gives rare earth magnets the brush-off | https://www.theregister.com/science/2026/12/08/oak-ridge-motor-gives-rare-earth-magnets-the-brush-off/5315276
+- news | The Register | 2026-12-08 | AI companies are trying to avoid scrutiny by banning benchmark tests | https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175
+- news | The Register | 2026-12-08 | Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion | https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353
+- news | The Register | 2026-12-08 | LLMs are driving Lisp OS experimentation | https://www.theregister.com/software/2026/12/08/llms-are-driving-lisp-os-experimentation/5315291
+- news | The Register | 2026-12-08 | SQLite 3.55.0 ends the database's entirely human-written run | https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367
+- news | The Register | 2026-12-08 | Nine-year-old Linux kernel bug could let attackers snoop, hijack network traffic | https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371
+- news | The Register | 2026-12-08 | DoJ adds Megaspeed associate to Supermicro chip smuggling case | https://www.theregister.com/legal/2026/12/08/doj-adds-megaspeed-associate-to-supermicro-chip-smuggling-case/5315388
+- news | The Register | 2026-12-08 | LibreOffice downloads and donations surge as Europe grows wary of US tech | https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394
+- news | The Register | 2026-12-08 | Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days | https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419
+- news | The Register | 2026-12-08 | Anthropic forbids Claude from being used to conjure hostile math | https://www.theregister.com/ai-and-ml/2026/12/08/anthropic-forbids-claude-from-being-used-to-conjure-hostile-math/5315434
+- news | The Register | 2026-12-08 | Disgruntled Claude user gins up benchmark to nab nerfing AIs | https://www.theregister.com/ai-and-ml/2026/12/08/disgruntled-claude-user-gins-up-benchmark-to-nab-nerfing-ais/5315398
+- news | The Register | 2026-12-09 | AI may have become dangerously radioactive, Microsoft president warns | https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457
+- news | The Verge | 2026-12-08 | Xbox brings GTA VI to Samsung’s smart TVs, no console required | https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs
+- news | The Verge | 2026-12-08 | Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it | https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety
+- news | The Verge | 2026-12-08 | A data center trade group set new standards for companies | https://www.theverge.com/news/1052007/data-center-coalition-standards
+- news | The Verge | 2026-12-08 | Vampire Survivors is joining Netflix’s TV games lineup | https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game
+- news | The Verge | 2026-12-08 | DOJ links Megaspeed to alleged Nvidia chip smuggling | https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj
+- news | The Verge | 2026-12-08 | With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case | https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case
+- news | The Verge | 2026-12-08 | Brand-new PS5 games can ship on disc in 2028 | https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline
+- news | The Verge | 2026-12-08 | Apple’s robot HomeView may launch next year | https://www.theverge.com/tech/1052352/apple-robot-homeview
+- news | The Verge | 2026-12-08 | Anthropic blocks Claude from cybersecurity research that could crack encryption | https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research
+- news | The Verge | 2026-12-08 | Skydance’s co-CEO thinks it could be as big as YouTube | https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube
+- news | Wired | 2026-12-06 | Akai MPC Sample Review: I Made a Beat in 5 Minutes | https://www.wired.com/review/akai-mpc-sample/
+- news | Wired | 2026-12-06 | 8 Best Space Heaters (2026): Tested, Measured, and Mistreated | https://www.wired.com/gallery/the-best-space-heaters/
+- news | Wired | 2026-12-06 | Tidal Is Building a Safe Haven From AI Music Slop | https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/
+- news | Wired | 2026-12-07 | Best Organic Mattresses (2026): Certified Nontoxic, Natural Sleep | https://www.wired.com/story/the-best-organic-mattresses/
+- news | Wired | 2026-12-07 | The Potential Case—Sorry, Cases—Against Jensen Huang | https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/
+- news | Wired | 2026-12-07 | The Best Portable CD Players (2026) | https://www.wired.com/story/best-portable-cd-player/
+- news | Wired | 2026-12-07 | ICE Admits It Paused Training That Top Officials Swore Under Oath Was Happening | https://www.wired.com/story/ice-admits-it-paused-training-that-top-officials-swore-under-oath-was-happening/
+- news | Wired | 2026-12-07 | Astronomers Release the Most Detailed 3D Map of the Milky Way | https://www.wired.com/story/most-detailed-3d-milky-way-map/
+- news | Wired | 2026-12-07 | Eli Lilly’s New Obesity Drug Led to More Weight Loss Than Zepbound | https://www.wired.com/story/eli-lillys-new-obesity-drug-led-to-more-weight-loss-than-zepbound/
+- news | Wired | 2026-12-07 | How a Secret Longevity Project in Bhutan Fell Apart | https://www.wired.com/story/bhutan-secret-longevity-project-fell-apart/
+- news | Wired | 2026-12-07 | Trump’s DOJ Has Been Cagey About Its Controversial TikTok Deal for Months | https://www.wired.com/story/trumps-doj-has-been-cagey-about-its-controversial-tiktok-deal-for-months/
+- news | Wired | 2026-12-07 | NASA’s First Roman Space Telescope Images Usher in New Era of Astronomy | https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/
+- news | Wired | 2026-12-07 | The Farmer’s Dog First Impressions (2026): An Express Ticket to the Clean Plate Club | https://www.wired.com/story/farmers-dog-food-treats-review-impressions/
+- news | Wired | 2026-12-08 | Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight | https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/
+- news | Wired | 2026-12-08 | Wayfair Coupons: Up to 80% Off December 2026 | https://www.wired.com/story/wayfair-promo-code/
+- news | Wired | 2026-12-08 | NordVPN Coupons: 75% Off + 3 Months Free | https://www.wired.com/story/nordvpn-coupon/
+- news | Wired | 2026-12-08 | 50% Off DoorDash Promo Code | December 2026 | https://www.wired.com/story/doordash-promo-code/
+- news | Wired | 2026-12-08 | Paramount+ Coupon Codes and Deals for 2026 | https://www.wired.com/story/paramount-plus-coupon-code/
+- news | Wired | 2026-12-08 | Peacock Promo Codes: 40% Off December 2026 | https://www.wired.com/story/peacock-promo-code/
+- news | Wired | 2026-12-08 | Home Depot Promo Codes: 30% Off in December 2026 | https://www.wired.com/story/home-depot-promo-code/
+- news | Wired | 2026-12-08 | Nike Promo Codes and Discounts: 30% for December 2026 | https://www.wired.com/story/nike-promo-code/
+- news | Wired | 2026-12-08 | LG Promo Code: 20% Off for December 2026 | https://www.wired.com/story/lg-promo-code/
+- news | Wired | 2026-12-08 | Dell Coupon Codes: 20% Off for December 2026 | https://www.wired.com/story/dell-coupon-code/
+- news | Wired | 2026-12-08 | Chewy Promo Codes: 50% Off December 2026 | https://www.wired.com/story/chewy-promo-code/
+- news | Wired | 2026-12-08 | Ulta Promo Codes: Up to 20% Off in December 2026 | https://www.wired.com/story/ulta-coupon/
+- news | Wired | 2026-12-08 | AT&T Promo Codes: $50 Off This December 2026 | https://www.wired.com/story/att-promo-code/
+- news | Wired | 2026-12-08 | Dyson Promo Codes: 25% Off in December 2026 | https://www.wired.com/story/dyson-cordless-vacuum-promo-code/
+- news | Wired | 2026-12-08 | Newegg Promo Codes and Coupons for December 2026 | https://www.wired.com/story/newegg-promo-code/
+- news | Wired | 2026-12-08 | Squarespace Promo Codes: 50% Off in December 2026 | https://www.wired.com/story/squarespace-promo-code/
+- news | Wired | 2026-12-08 | An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing | https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/
+- news | Wired | 2026-12-08 | A Soldier Made $400,000 Betting on the Maduro Raid. Now He’s Going on Trial | https://www.wired.com/story/the-first-prediction-market-insider-trading-trial-starts-today/
+- news | Wired | 2026-12-08 | Yoto Player and Yoto Mini 4th Gen Review (2026): More Convenient Than Ever | https://www.wired.com/review/yoto-player-mini-4th-gen/
+- news | Wired | 2026-12-08 | The Data Center Industry Promises It’s Going to Do Better | https://www.wired.com/story/data-center-industry-promises-water-energy/
+- news | Wired | 2026-12-08 | Hinge’s CEO Wants You to Get Offline | https://www.wired.com/story/the-big-interview-podcast-jackie-jantos-hinge/
+- news | Wired | 2026-12-08 | The US Needs Rare Earth Minerals. This Startup Has a Cleaner Way to Get Them | https://www.wired.com/story/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/
+- news | Wired | 2026-12-08 | The Best Laptop Backpacks for Work, Travel, and More (2026) | https://www.wired.com/story/best-laptop-backpacks/
+- news | Wired | 2026-12-08 | A Creator Tracked How Often MrBeast Holds People in Captivity—It’s a Lot | https://www.wired.com/story/a-creator-tracked-how-often-mrbeast-holds-people-in-captivity-its-a-lot/
+- news | Wired | 2026-12-08 | Commodore Callback 8020 Review: Nostalgic Charm, Real Friction | https://www.wired.com/review/commodore-callback-8020/
+- news | Wired | 2026-12-08 | Best Laptops for College Students (2026): MacBooks and Beyond | https://www.wired.com/story/best-college-laptops/
+- news | Wired | 2026-12-08 | Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort | https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | Convergent Additive Manufacturing Enables Multiscale and Multimaterial Printing of Microfluidics and Soft Robotics | https://arxiv.org/abs/2612.08031
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | ERIBench: A Comprehensive Benchmark for Embodied Reference Interaction in Human-Robot Scenarios | https://arxiv.org/abs/2612.08034
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | AsimovBM: Toward Automatic Evaluation of Human-Perceived Traits in Physical AI Robots | https://arxiv.org/abs/2612.08036
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | Distal-Stable Beam for Continuum Robots | https://arxiv.org/abs/2612.08040
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | Geometric Suppression of Passive S-shaped Deformation for Stiffness Enhancement in Rod-Driven Continuum Robots | https://arxiv.org/abs/2612.08041
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | Beyond Success Rate: Phase-Conditioned Diagnosis of Behavior Cloning Policies for Robotic Manipulation | https://arxiv.org/abs/2612.08042
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | OrchardWorld-Sim: Physics-Grounded Action-Conditioned World Models for Robotic Apple Harvesting in Digital Orchards | https://arxiv.org/abs/2612.08044
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | A Rose by Any Other Name Is Not as Sweet: How Rephrasings Induce Failures in Embodied AI | https://arxiv.org/abs/2612.08045
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | Comparing Symbolic Representations for Situation Awareness of Robot Behavior | https://arxiv.org/abs/2612.08046
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | FormationSense: Cooperative Anomaly Detection and Resilient Monitoring for Multi-UAV Systems | https://arxiv.org/abs/2612.08047
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | Learning Virtual Passive Dynamic Walking Using the Kneed Walker Model for Guiding Policies | https://arxiv.org/abs/2612.08048
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | Specification Choices for Egocentric SLAM Capture Devices: A Replay Study | https://arxiv.org/abs/2612.08049
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | Modular Geometric Complementary Filtering of Distributed IMUs and Deformation Observation for a Flexible Link | https://arxiv.org/abs/2612.08051
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | AoII-Based Persistent Monitoring for Unmanned Surface Vehicles in Spatiotemporal Fields | https://arxiv.org/abs/2612.08053
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | Phaseformer: Minimum Requirements for Multimodal Behavior Cloning | https://arxiv.org/abs/2612.08054
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | Ukemi-SafeFall: An Ukemi-inspired Injury-Aware Falling and Recovery | https://arxiv.org/abs/2612.08058
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | TACT: Tracking Asking Cost over Time for Personalized Clarification in Human-Robot Interaction | https://arxiv.org/abs/2612.08063
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | From a Few Demos to the Whole Table: Active Noise Maps for Spatial Generalization of VLA Policies | https://arxiv.org/abs/2612.08215
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | Jailbreaking Robot Coding Agents via Sequential Decomposition Attacks | https://arxiv.org/abs/2612.08233
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | The Robot Itself as the Correction Interface: Uncertainty-Aware Motion Redirection from Brief Physical Contact | https://arxiv.org/abs/2612.08235
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | Command by Counterfactual: Causally Steerable and Explainable Diffusion and Reinforcement Learning Policies" | https://arxiv.org/abs/2612.08280
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | Can an Off-the-Shelf Robot Policy Guide Camera Placement? | https://arxiv.org/abs/2612.08282
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | Action-Efficient Planning with Memory-Augmented Latent World Models | https://arxiv.org/abs/2612.08301
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | Online Motion Similarity Assessment of Robot-Guided Arm Imitation for Children with Autism Spectrum Disorder | https://arxiv.org/abs/2612.08327
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | Expanded Capabilities of Isoperimetric Robots through Eulerian Routing | https://arxiv.org/abs/2612.08352
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | BeyondContact: Function-Aware Retargeting of Human-Object Interactions to Humanoids and New Objects | https://arxiv.org/abs/2612.08389
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | A Twin Knows What Pixels Don't: Video Generators as Physically Grounded Robot World Models | https://arxiv.org/abs/2612.08422
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | GrowMoE: A Growing Mixture of Experts for Lifelong Reinforcement Learning of Vision-Language-Action Policies | https://arxiv.org/abs/2612.08445
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | Remember Where It Was: Language-Indexed Spatial Memory for Embodied Instruction Following | https://arxiv.org/abs/2612.08462
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | Curating Synthetic Robot Data via Replay Consistency in Learned Dynamics | https://arxiv.org/abs/2612.08489
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | EMG-Robust: A Lightweight Stress-Testing Toolkit for EMG-Based Human-Robot Interfaces | https://arxiv.org/abs/2612.08524
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | Progressive Feature and Knowledge Evolution for Continuous Understanding of Complex Open Worlds by Autonomous Robots | https://arxiv.org/abs/2612.08528
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | RoboMetriX: Benchmarking Metric-Constrained Manipulation for Vision-Language Models | https://arxiv.org/abs/2612.08560
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | LuBan: Learned-Dynamics Unrolled Backpropagation with Adversarial Natural-Gait Priors for Quadruped Locomotion | https://arxiv.org/abs/2612.08572
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | Room-Mapping Robot: Comparing Frontier, RL and LLM Exploration | https://arxiv.org/abs/2612.08579
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | EdgeWAM: An Efficient One-Step World Action Model for Low-Cost Edge Device Manipulation | https://arxiv.org/abs/2612.08581
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | Who Moved the Robot? Humanoid Datasets Remember Their Operators | https://arxiv.org/abs/2612.08583
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | Mixed-Initiative Hierarchical Robot Control with Procedural Memory | https://arxiv.org/abs/2612.08595
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | Kinematic Analysis and PID Control of a Pivot-Free Four-Limb Ball-on-Plate Platform with Exact Modelling and Experimental Validation | https://arxiv.org/abs/2612.08598
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | RoVLA: Hierarchical Ground-and-Align Post-Training for Video-Pretrained VLAs | https://arxiv.org/abs/2612.08606
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | What-If Weights: Adapting a Frozen World Model to Physical Faults with a Few Dials | https://arxiv.org/abs/2612.08607
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | Vision-Based Punch Evasion and Rapid Stance Recovery for Humanoid Boxing Defense | https://arxiv.org/abs/2612.08611
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | DETOX: Runtime Defense for Vision-Language-Action Models under Attack | https://arxiv.org/abs/2612.08621
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | System 0.5: Learning to Restore Nominal VLA Execution Under Unknown Low-Level Changes | https://arxiv.org/abs/2612.08624
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | RAPID-WAM: Rethinking the World-Action Interface for Compact Action Decoding | https://arxiv.org/abs/2612.08628
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | ESM-VLA: Event-Linked Spatial Memory for Hierarchical Robot Manipulation in Simulation | https://arxiv.org/abs/2612.08651
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | SpatialNav: Revisit-Aware Spatial Exploration with Active Viewpoint Generation for Zero-Shot Object Navigation | https://arxiv.org/abs/2612.08660
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | One Look Is All You Need: Robot Manipulation Without Memorization, 93.8% on LIBERO-PRO | https://arxiv.org/abs/2612.08663
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | Co-Retargeting Body and Motion for Modular Robots from Cross-Morphology Demonstrations | https://arxiv.org/abs/2612.08684
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | SG2Dex: Transferring Gripper VLAs to Dexterous Hands via Selective Adaptation | https://arxiv.org/abs/2612.08689
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | SteeringRSI: Self-Improving Steering for Persistent Deployment of Generalist Robot Policies | https://arxiv.org/abs/2612.08756
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | Social Harness: Continual Self-Improvement for Robot Social Intelligence | https://arxiv.org/abs/2612.08766
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | TopoDex: Topology-Structured Action Generation for Dexterous Vision-Language-Action Models | https://arxiv.org/abs/2612.08770
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | LIVIO: A High-Precision Lidar-Visual-Inertial Odometry via Filtering and Optimization | https://arxiv.org/abs/2612.08793
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | How Far Is an IK Solution from the Closest Reachable Pose? Certified Optimality Gaps in Inverse Kinematics | https://arxiv.org/abs/2612.08832
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | RoboEden: Learning Reusable Robot Skills from Scene Observations through Self-Tasked Practice | https://arxiv.org/abs/2612.08837
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | FACET: An Efficient Toolkit for Robotics Dataset Filtering and Multimodal Annotation | https://arxiv.org/abs/2612.08839
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | DemoShift-Bench: Are In-Context Learning Robot Policies Ready Beyond Curated Demonstrations? | https://arxiv.org/abs/2612.08887
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | Learning What Rewards Cannot Teach: A Ball-Conditioned Motion Prior for Humanoid Racket Sports | https://arxiv.org/abs/2612.08939
+- preprint | arXiv cs.RO (robotics) | 2026-12-08 | $\Delta$-Plan: World-Model Planning Before the Next Frame via Differential Solution Tracking | https://arxiv.org/abs/2612.08946

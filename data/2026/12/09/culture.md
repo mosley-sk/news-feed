@@ -1,0 +1,67 @@
+# culture — 2026-12-09 (Tokyo) — 64 items
+# kind | source | published | title | link
+
+- news | Know Your Meme news | 2025-03-26 | Elon Musk Gets Ratioed By The Official 'Assassin's Creed' Account On X After Calling Streamer Hasan Piker 'A Fraud' | https://knowyourmeme.com/news/fraud-gamer-elon-musk-gets-roasted-by-the-official-assassins-creed-x-account-after-calling-hasan-piker-a-sell-out
+- news | Know Your Meme news | 2025-04-16 | Tiffany Fong Allegedly Did Reject Elon Musk And Some Think It's Why He's Replacing Twitter DMs With 'XChat' | https://knowyourmeme.com/news/tiffany-fong-allegedly-did-reject-elon-musk-and-some-think-its-why-hes-replacing-twitter-dms-with-xchat
+- news | Know Your Meme news | 2025-04-25 | 4chan Is Back Online, Days After The Infamous Hack That Leaked Its 'Janitors' Emails | https://knowyourmeme.com/news/4chan-is-back-online-days-after-the-infamous-april-2025-hack-that-leaked-its-janitors-emails
+- news | Know Your Meme news | 2025-04-29 | People Are Refusing To Be Normal About A Supposedly 'New' Mugshot Of The Inspiration Behind The 'Chudjak' Meme | https://knowyourmeme.com/news/patrick-crusius-mugshot-sparks-chudjak-glow-up-memes-as-internet-reacts-to-el-paso-shooters-new-photo
+- news | Mashable | 2026-12-08 | The top 10 most-followed Instagram accounts | https://mashable.com/article/most-followed-instagram-accounts
+- news | Mashable | 2026-12-08 | The content creators with the most TikTok followers — see the top 10 | https://mashable.com/article/most-tiktok-followers
+- news | Mashable | 2026-12-08 | Looksmaxxing and goth baddies top Pornhubs 2026 trends | https://mashable.com/life/pornhub-year-in-review-trends-2026
+- news | Mashable | 2026-12-08 | Score 20% off a Magic: The Gathering Marvel Super Heroes Play Booster Box | https://mashable.com/life/dec-8-magic-the-gathering-marvel-super-heroes-play-booster-box-deal
+- news | Mashable | 2026-12-08 | Brita has turned its unhinged mascots into $29.99 blind-box plushies: How to buy | https://mashable.com/life/brita-plushie-blind-box-how-to-buy
+- news | Mashable | 2026-12-08 | McDonald’s has dropped a ‘Home Alone’ holiday meal: How to claim free collectible socks and pizza-flavored fries | https://mashable.com/life/mcdonalds-home-alone-meal-collectibles-free-how-to-claim
+- news | Mashable | 2026-12-08 | Hurry to Woot for refurbished SanDisk storage thats actually affordable | https://mashable.com/tech/dec-8-woot-sandisk-deal
+- news | Mashable | 2026-12-08 | Top Twitch streamers by follower count: See the list. | https://mashable.com/article/top-twitch-streamers-list
+- news | Mashable | 2026-12-08 | The JBL Charge 6, our favorite Bluetooth speaker, is still at its Black Friday discount | https://mashable.com/tech/dec-8-jbl-charge-6-deal
+- news | Mashable | 2026-12-08 | Reddit will predict your age to check if youre a teen | https://mashable.com/tech/reddit-teen-safeguards-age-prediction-model
+- news | Mashable | 2026-12-08 | The Magic: The Gathering The Hobbit Play Booster Box just dropped to a new low — now under $125 | https://mashable.com/life/dec-8-magic-the-gathering-hobbit-play-booster-box-deal
+- news | Mashable | 2026-12-08 | Stanleys iconic Quencher tumbler is 50% off on Amazon ahead of Christmas | https://mashable.com/life/dec-8-stanley-quencher-h20-flowstate-tumbler-deal
+- news | Mashable | 2026-12-08 | Starbucks is dropping Year of the Goat, matcha, and Valentine’s Day merch: First look | https://mashable.com/life/starbucks-winter-2027-merch-lunar-new-year-matcha-how-to-buy
+- news | Mashable | 2026-12-08 | The Weeknd XO Edition Be@Rbrick Audios collab just launched: How to buy | https://mashable.com/tech/dec-8-xo-be-at-brick-audio-launch
+- news | Mashable | 2026-12-08 | Wendy’s is bundling mystery retro knit hats with its Holiday Box — how to collect all 4 designs | https://mashable.com/life/wendys-holiday-box-2026-retro-knit-hats-how-to-claim
+- news | Mashable | 2026-12-08 | Casetifys Hello Kitty Y2K collection just added new charms, cases, and bling: Where to buy | https://mashable.com/tech/casetify-hello-kitty-y2k-collection-2-how-to-buy
+- news | Mashable | 2026-12-08 | How to watch Barcelona vs. Manchester City online for free | https://mashable.com/entertainment/barcelona-manchester-city-champions-league-2026-live-stream-for-free
+- news | Mashable | 2026-12-08 | The Pokémon TCG 30th Celebration Elite Trainer Box is back in stock at Amazon: Shop for $145 | https://mashable.com/life/dec-8-pokemon-tcg-30th-celebration-elite-trainer-box-deal
+- news | Mashable | 2026-12-08 | How to preorder the Panini GTAVI: Sports Trading Card Collection | https://mashable.com/life/dec-8-gta-6-sports-trading-card-collection-preorder
+- news | Mashable | 2026-12-08 | Learn more about your favorite books from Colleen Hoover and Taylor Jenkins Reid with Kindle Author Notes | https://mashable.com/tech/kindle-author-notes-feature
+- news | Mashable | 2026-12-08 | Amazons Thank my Driver is back: A free way to tip your driver $5 | https://mashable.com/life/dec-8-amazon-thank-my-driver-deal
+- news | Mashable | 2026-12-08 | DoorDash cyberattack: How to check if your data was exposed | https://mashable.com/tech/doordash-cyberattack-how-to-check-if-data-exposed
+- news | Mashable | 2026-12-08 | Kai Cenat is taking over Amazon — and it could be worth $125 million | https://mashable.com/life/kai-cenat-amazon-deal-twitch-prime-video-marvel
+- news | Mashable | 2026-12-08 | The Apple Watch SE 3 is on sale for just $199 in the lead-up to Christmas | https://mashable.com/tech/dec-8-apple-watch-se-3-deal
+- news | Mashable | 2026-12-08 | Listen up: Apple AirPods Pro 3 are back down to $149 | https://mashable.com/tech/dec-8-apple-airpods-pro-3-deal
+- news | Mashable | 2026-12-08 | Google doubles Gemini API rates as AI-assisted coding costs surge | https://mashable.com/tech/google-doubles-gemini-api-rates-as-ai-assisted-coding-costs-surge
+- news | Mashable | 2026-12-08 | I found a very giftable limited-edition Dyson Airstrait in stock and on sale for $101 off | https://mashable.com/tech/dec-8-dyson-airstrait-deal
+- news | Mashable | 2026-12-08 | Inside Bubble House, where K-pops parasocial relationships go IRL | https://mashable.com/life/bubble-house-nyc-kpop-parasocial-relationships-go-irl
+- news | Mashable | 2026-12-08 | GTA 6 hides a rare, free car you can completely miss in Chapter 3 | https://mashable.com/entertainment/gta-grand-theft-auto-6-pink-growler-rare-free-car-chapter-3
+- news | Mashable | 2026-12-08 | Vevo is shutting down. What happens to its music videos on YouTube? | https://mashable.com/tech/vevo-shutting-down-youtube-music-videos
+- news | Mashable | 2026-12-08 | The messy Call Her Daddy breakup is getting a Netflix movie. Lets rewind. | https://mashable.com/life/call-her-daddy-breakup-sofia-franklyn-netflix-movie
+- news | Mashable | 2026-12-08 | The smart time to buy Windows 11 Pro is when it’s just $9.97 | https://mashable.com/tech/dec-8-microsoft-windows-11-pro-1
+- news | Mashable | 2026-12-08 | A major TeamViewer vulnerability could let hackers take over computers | https://mashable.com/tech/major-teamviewer-vulnerability-could-let-hackers-take-over-computers
+- news | Mashable | 2026-12-08 | This extended Cyber Monday deal brings over 50 AI models together for $40 | https://mashable.com/tech/dec-8-askanymodel-ai-pro-plan-lifetime-subscription
+- news | Mashable | 2026-12-09 | Excerpts of school shooters conversations with ChatGPT released | https://mashable.com/tech/school-shooter-conversations-chatgpt-released
+- news | Mashable | 2026-12-09 | NYT Connections Sports Edition today: Hints and answers for December 9, 2026 | https://mashable.com/entertainment/nyt-connections-sports-edition-hint-answer-today-december-9-2026
+- news | Mashable | 2026-12-09 | NYT Connections hints today: Meanings for each word for Dec. 9, 2026 | https://mashable.com/entertainment/nyt-connections-hints-meanings-december-9-2026
+- news | Mashable | 2026-12-09 | NYT Connections hints today: Clues, answers for December 9, 2026 | https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-9-2026
+- news | Mashable | 2026-12-09 | NYT Strands hints, answers for December 9, 2026 | https://mashable.com/entertainment/strands-nyt-hint-december-9-2026
+- news | Mashable | 2026-12-09 | Wordle today: Answer, hints for December 9, 2026 | https://mashable.com/entertainment/wordle-today-answer-december-9-2026
+- news | Polygon | 2026-12-08 | Black Eagle warehouse safe code location in GTA 6 | https://www.polygon.com/gta-6-black-eagle-warehouse-safe-code-location/
+- news | Polygon | 2026-12-08 | GTA 6’s Biggest Secret Yet Is Tied to a Brand-New Song on Its Techno Station | https://www.polygon.com/gta-6-rhythm-of-the-night-circoloco-mystery/
+- news | Polygon | 2026-12-08 | Back 4 Blood 2 Leaks on Steam Ahead of The Game Awards | https://www.polygon.com/back-4-blood-2-steam-leak/
+- news | Polygon | 2026-12-08 | Ridley Scott’s Sci-Fi Flop Is Suddenly a Certified Streaming Hit on Disney Plus | https://www.polygon.com/ridley-scott-the-dog-stars-streaming-success-disney-plus-december-2026/
+- news | Polygon | 2026-12-08 | Star Trek vs. Star Wars Is About To Become a Reality in Magic: The Gathering | https://www.polygon.com/magic-the-gathering-star-trek-vs-star-wars/
+- news | Polygon | 2026-12-08 | All facial hair magazine locations for Jason in GTA 6 | https://www.polygon.com/gta-6-jason-facial-hair-magazine-locations-all/
+- news | Polygon | 2026-12-08 | Netflix's New Military Thriller Officially Becomes Massive Streaming Hit Against All Odds | https://www.polygon.com/trinity-netflix-streaming-success-december-2026/
+- news | Polygon | 2026-12-08 | PlayStation Officially Sets Final Deadline for Physical Game Discs | https://www.polygon.com/sony-ps5-physical-discs-ending-deadline/
+- news | Polygon | 2026-12-08 | Where to find bulletproof cars in GTA 6 | https://www.polygon.com/gta-6-bulletproof-cars-how-to-get/
+- news | Polygon | 2026-12-08 | All active Petit Planet codes list | https://www.polygon.com/petit-planet-codes-list-redeem-how-to/
+- news | Rolling Stone | 2026-12-08 | Vevo Is Ending Operations, but the Music Videos Will Remain | https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/
+- news | Rolling Stone | 2026-12-08 | Where to Watch ‘Alan Jackson: The Last Show’ Streaming Online Free | https://www.rollingstone.com/tv-movies/tv-movie-news/watch-alan-jackson-last-show-concert-streaming-online-free-1235672263/
+- news | Rolling Stone | 2026-12-08 | Watch Jim James Get Intimate at Tiny New York Show | https://www.rollingstone.com/music/music-news/jim-james-dave-eggers-soho-sessions-1235671144/
+- news | Rolling Stone | 2026-12-08 | The 50+ Best Gifts for Wives, According to a Wife Who Gets Paid to Shop | https://www.rollingstone.com/product-recommendations/gift-guide/best-christmas-gifts-for-wives-2026-1235652877/
+- news | Rolling Stone | 2026-12-08 | Where to Stream the Rock & Roll Hall of Fame Induction Ceremony Online | https://www.rollingstone.com/tv-movies/tv-movie-news/stream-rock-and-roll-hall-of-fame-induction-ceremony-2026-1235671549/
+- news | Rolling Stone | 2026-12-08 | NewJeans to Return as a Duo With a New Album in 2027 | https://www.rollingstone.com/music/music-news/newjeans-duo-new-album-2027-1235672456/
+- news | Rolling Stone | 2026-12-08 | Michelle Yeoh Donates $25,000 to Family of Man Killed in New York Subway Beating | https://www.rollingstone.com/tv-movies/tv-movie-news/michelle-yeoh-donation-jacky-liang-subway-beating-death-1235672530/
+- news | Rolling Stone | 2026-12-09 | Dana White Says Obama ‘Gave It to Me’ After Offensive UFC White House Moment | https://www.rollingstone.com/politics/politics-news/dana-white-obama-response-ufc-white-house-fight-1235672622/
+- news | Rolling Stone | 2026-12-09 | Obama Lists Beyoncé, Don Toliver, Tinashe, and Bruce Springsteen Among Top Songs of the Year | https://www.rollingstone.com/music/music-news/obama-2026-favorite-music-beyonce-don-toliver-springsteen-1235672617/
+- news | Rolling Stone | 2026-12-09 | Chris Brown and Housekeeper Mauled in Dog Attack Settle After $9.5 Million Judgement | https://www.rollingstone.com/music/music-news/chris-brown-housekeeper-dog-attack-settlement-1235672637/

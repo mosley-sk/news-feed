@@ -1,0 +1,268 @@
+# world — 2026-12-09 (Tokyo) — 265 items
+# kind | source | published | title | link
+
+- news | Al Jazeera | 2026-12-08 | Carney silent on attending Modi’s Toronto rally amid Sikh-Canadian concerns | https://www.aljazeera.com/economy/2026/12/8/carney-silent-on-attending-modis-toronto-rally-amid-sikh-canadian-concerns?traffic_source=rss
+- news | Al Jazeera | 2026-12-08 | French government faces no-confidence vote over budget provision | https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision?traffic_source=rss
+- news | Al Jazeera | 2026-12-08 | Why France is betting billions on nuclear power amid Europe’s energy crisis | https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis?traffic_source=rss
+- news | Al Jazeera | 2026-12-08 | Beijing residents react to NYC subway killing of Chinese immigrant | https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss
+- news | Al Jazeera | 2026-12-08 | Who’s the CEO allegedly working to divert Nvidia AI chips to China? | https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss
+- news | Al Jazeera | 2026-12-08 | Pro-Palestine activist smashes windows at factory supplying arms to Israel | https://www.aljazeera.com/video/newsfeed/2026/12/8/pro-palestine-activist-smashes-windows-at-factory-supplying-arms-to-israel?traffic_source=rss
+- news | Al Jazeera | 2026-12-08 | National Guard patrols added to NYC subway after Chinese man fatally beaten | https://www.aljazeera.com/news/2026/12/8/national-guard-patrols-added-to-nyc-subway-after-chinese-man-fatally-beaten?traffic_source=rss
+- news | Al Jazeera | 2026-12-08 | Raphinha hands Barcelona 2-1 Champions League win over Manchester City | https://www.aljazeera.com/sports/2026/12/8/raphinha-hands-barcelona-champions-league-win-over-man-city?traffic_source=rss
+- news | Al Jazeera | 2026-12-08 | What happens next as Senate fails to block Trump’s US-Saudi nuclear deal? | https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss
+- news | Al Jazeera | 2026-12-08 | Slavia Prague stun Bayern Munich in 5-3 Champions League win in Germany | https://www.aljazeera.com/sports/2026/12/8/slavia-prague-stun-bayern-munich-in-5-3-champions-league-win-in-germany?traffic_source=rss
+- news | Al Jazeera | 2026-12-09 | Iran war live: US tightens sanctions; 13 wounded in attack on Riyadh tower | https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss
+- news | Al Jazeera | 2026-12-09 | Ports, gold and power: Inside the UAE’s expanding role in Africa | https://www.aljazeera.com/news/2026/12/9/ports-gold-and-power-inside-the-uaes-expanding-role-in-africa?traffic_source=rss
+- news | Al Jazeera | 2026-12-09 | Nigeria decentralises police in bid to counter armed violence | https://www.aljazeera.com/news/2026/12/9/nigeria-decentralises-police-in-bid-to-counter-armed-violence?traffic_source=rss
+- news | Al Jazeera | 2026-12-09 | Batman and Sin City comic book writer Frank Miller dies at 69 | https://www.aljazeera.com/news/2026/12/9/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69?traffic_source=rss
+- news | Al Jazeera | 2026-12-09 | Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles | https://www.aljazeera.com/video/newsfeed/2026/12/9/blast-rocks-riyadh-as-saudi-arabia-intercepts-houthi-missiles?traffic_source=rss
+- news | Al Jazeera | 2026-12-09 | Rights groups slam US strikes on alleged drug boats as ‘mass murder’ | https://www.aljazeera.com/news/2026/12/9/rights-groups-slam-us-strikes-on-alleged-drug-boats-as-mass-murder?traffic_source=rss
+- news | Al Jazeera | 2026-12-09 | Syria lights night sky with joy two years after Assad overthrow | https://www.aljazeera.com/video/newsfeed/2026/12/9/syria-lights-night-sky-with-joy-two-years-after-assad-overthrow?traffic_source=rss
+- news | Al Jazeera | 2026-12-09 | Manchester United survive Leipzig onslaught to earn Champions League point | https://www.aljazeera.com/sports/2026/12/9/manchester-united-survive-leipzig-onslaught-to-earn-champions-league-point?traffic_source=rss
+- news | Al Jazeera | 2026-12-09 | PSG endure one of their ‘worst matches’ says Luis Enrique after Villa draw | https://www.aljazeera.com/sports/2026/12/9/psg-endure-one-of-their-worst-matches-says-luis-enrique-after-villa-draw?traffic_source=rss
+- news | Al Jazeera | 2026-12-09 | US says Iran’s economic collapse in ‘acceleration phase’ | https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss
+- news | Al Jazeera | 2026-12-09 | Brazilian crime boss expelled by Bolivia after hospital shootout | https://www.aljazeera.com/video/newsfeed/2026/12/9/brazilian-crime-boss-expelled-by-bolivia-after-hospital-shootout?traffic_source=rss
+- news | Al Jazeera | 2026-12-09 | Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13 | https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss
+- news | Al Jazeera | 2026-12-09 | An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions | https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss
+- news | Al Jazeera | 2026-12-09 | US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements | https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss
+- news | Al Jazeera | 2026-12-09 | AI is ‘slipping beyond our control’, top Microsoft executive warns | https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss
+- news | BBC Asia | 2026-12-03 | China seeks to regulate relationships between humans and robots | https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss
+- news | BBC Asia | 2026-12-03 | The Taliban didn't ban the use of women's names - but it's complicated | https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss
+- news | BBC Asia | 2026-12-04 | Starlink says it has cleared security requirements for India launch | https://www.bbc.co.uk/news/articles/cklyewwqz4peo?at_medium=RSS&at_campaign=rss
+- news | BBC Asia | 2026-12-04 | She spent millions on her ex-husband and his family - then they brutally killed her | https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss
+- news | BBC Asia | 2026-12-05 | Highway tunnel fire in China kills 26, state media reports | https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss
+- news | BBC Asia | 2026-12-07 | Search for MH370 plane which vanished 12 years ago resumes as families cling to hope | https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss
+- news | BBC Asia | 2026-12-07 | New 23-hour-a-day Wall Street trading kicks off | https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss
+- news | BBC Asia | 2026-12-08 | Foreign investors return to India but its economy faces fresh challenges | https://www.bbc.co.uk/news/articles/cmqx5l2q3r3do?at_medium=RSS&at_campaign=rss
+- news | BBC Asia | 2026-12-08 | Australia police arrest accountant accused of spying for China | https://www.bbc.co.uk/news/articles/c6qx5ln2prvno?at_medium=RSS&at_campaign=rss
+- news | BBC Asia | 2026-12-08 | NewJeans to return as duo after bruising battle with record label | https://www.bbc.co.uk/news/articles/cmq5vpdw4ne9o?at_medium=RSS&at_campaign=rss
+- news | BBC Asia | 2026-12-08 | Thailand in diplomatic tug-of-war after detaining Myanmar rebel commander | https://www.bbc.co.uk/news/articles/cwm2mpn7lg32o?at_medium=RSS&at_campaign=rss
+- news | BBC Asia | 2026-12-08 | How fake news sparked Indonesian Papua's deadliest riots in more than a decade | https://www.bbc.co.uk/news/articles/cmx2xl14p1kpo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-06 | BBC speaks to journalist who witnessed Fort Hood firing squad execution | https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-06 | One year on from Bondi Beach shooting, Australia remembers | https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-06 | Watch: Destruction as tornadoes hit southern US states | https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-06 | What hurdles remain for Eisenkot to become Israel's next PM? | https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-07 | India wants to be a chip powerhouse. What's standing in its way? | https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-07 | What do Australian teenagers think of the social media ban one year on? | https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-07 | Belgian murderer swaps clothes with daughter to escape prison | https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-07 | Israel is on the verge of a new government. What next? | https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-07 | White House uses $300m in settlement funds for Trump's DC projects | https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-07 | Snubs and surprises from this year's Golden Globe nominations | https://www.bbc.co.uk/news/videos/crq8lw1p87y4o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-07 | Nasa publishes first images of the Universe from new space telescope | https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-08 | Indigenous deaths in custody jump to record level in Australia | https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-08 | Can Nigeria's opposition unite to stop Tinubu from winning a second term? | https://www.bbc.co.uk/news/articles/cr4gn871pj57o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-08 | North Koreans told to use app to donate for warships | https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-08 | Two years after Assad, optimism gives way to realism in Syria | https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-08 | Zimbabwe brings home remains of 12 ancestors from UK | https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-08 | We earn $290,000 - how our seesaw marriage has helped our careers | https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-08 | Kenya court declares $2.5bn US health deal unconstitutional | https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-08 | Nvidia made 'non-public' agreement with China, top lawyer tells Congress | https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-08 | Retail giant Woolworths and Australia Post hit by suspected cyber-attacks | https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-08 | Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down | https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-08 | Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder | https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-08 | French right-winger Lisnard shakes up presidential race and challenges front-runners | https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-08 | Ethiopian athlete Frehiwot Gesese found killed at home | https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-08 | Far right takes power in German state for first time since World War Two | https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-08 | Estonia questions whether Nato ready to fend off Russian threat by 2030 | https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-08 | World on borrowed time with AI safety, Microsoft warns | https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-08 | Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China | https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-08 | Batman and Daredevil comic book author Frank Miller dies at 69 | https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-08 | What we know about New York subway killing of chef Liang Jie Cai | https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-09 | Alexandria Ocasio-Cortez to run for Senate in 2028 | https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss
+- news | DW World | 2026-12-07 | Germany-China diplomacy stuck on trade tensions, Russia support | https://www.dw.com/en/germany-china-diplomacy-stuck-on-trade-tensions-russia-support/a-80158989?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-07 | Taliban crackdown forces Afghan women into informal jobs | https://www.dw.com/en/taliban-crackdown-forces-afghan-women-into-informal-jobs/a-80159131?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-07 | Will Balochistan militancy harm Pakistan's foreign investment push? | https://www.dw.com/en/will-balochistan-militancy-harm-pakistan-s-foreign-investment-push/a-80161468?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-08 | UK youth social media ban set to start in May | https://www.dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-08 | Australian police charge accountant with spying for China | https://www.dw.com/en/australian-police-charge-accountant-with-spying-for-china/a-80164690?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-08 | Pakistan attacks Afghan site after terror attack on mine project | https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-08 | Serbia: Muted presidential race after a political earthquake | https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-08 | What Barrow's third term means for Gambia | https://www.dw.com/en/what-barrow-s-third-term-means-for-gambia/a-80168897?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-08 | Germany treads carefully in 'de-risking' China partnership | https://www.dw.com/en/germany-treads-carefully-in-de-risking-china-partnership/a-80169369?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-08 | Is the North Korea-Russia alliance on the rocks? | https://www.dw.com/en/is-the-north-korea-russia-alliance-on-the-rocks/a-80170149?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-08 | Senegal: Is Russia intentionally forging a political crisis in Dakar? | https://www.dw.com/en/senegal-is-russia-intentionally-forging-a-political-crisis-in-dakar/a-80168993?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-08 | Chaotic Hezbollah protests in Beirut: Another Lebanese civil war? | https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-09 | Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported | https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-world-4025-rdf
+- news | France 24 | 2026-12-08 | 'Extremist' AfD to lead Germany's first far-right state government since World War II | https://www.france24.com/en/video/20261208-extremist-afd-to-lead-germany-s-first-far-right-state-government-since-world-war-ii
+- news | France 24 | 2026-12-08 | Mexico president announces minimum wage hike of 10.5% | https://www.france24.com/en/video/20261208-mexico-president-announces-minimum-wage-hike-of-10-5
+- news | France 24 | 2026-12-08 | Two years after Assad's fall: Inside Syria's political transition | https://www.france24.com/en/video/20261208-two-years-after-assad-s-fall-inside-syria-s-political-transition
+- news | France 24 | 2026-12-08 | Syrians brave winter cold to celebrate two years since Assad's fall | https://www.france24.com/en/video/20261208-syrians-brave-winter-cold-to-celebrate-two-years-since-assad-s-fall
+- news | France 24 | 2026-12-08 | Alexandria Ocasio-Cortez announces run for US Senate | https://www.france24.com/en/video/20261208-alexandria-ocasio-cortez-announces-run-for-us-senate
+- news | France 24 | 2026-12-08 | Far-right AfD takes power in German state: Europe shifting to the far right? | https://www.france24.com/en/video/20261208-far-right-afd-takes-power-in-german-state-europe-shifting-to-the-far-right
+- news | France 24 | 2026-12-08 | Govt refers weapons case to top court as Hezbollah seeks ‘renegotiation of entire power structure’ | https://www.france24.com/en/govt-refers-weapons-case-to-top-court-as-hezbollah-seeks-renegotiation-of-entire-power-structure
+- news | France 24 | 2026-12-08 | Prolific comic book artist and filmmaker Frank Miller dies at 69 | https://www.france24.com/en/culture/20261208-prolific-comic-book-artist-and-filmmaker-frank-miller-dies-age-69
+- news | France 24 | 2026-12-08 | Hezbollah calls for nationwide strike as President Aoun vows to pursue explosives case | https://www.france24.com/en/middle-east/20261208-hezbollah-calls-for-nationwide-strike-as-president-aoun-vows-to-pursue-explosives-case
+- news | France 24 | 2026-12-08 | AfD forms Germany's first far-right state govt since World War II | https://www.france24.com/en/afd-forms-germany-s-first-far-right-state-govt-since-world-war-ii
+- news | France 24 | 2026-12-08 | How to rebuild Syria? Still all to do two years after the fall of Assad | https://www.france24.com/en/tv-shows/the-debate/20261208-how-to-rebuild-syria-still-all-to-do-two-years-after-the-fall-of-assad
+- news | France 24 | 2026-12-08 | Protests in Magdeburg as AfD's Siegmund wins Saxony-Anhalt state premiership | https://www.france24.com/en/protests-in-magdeburg-as-afd-s-siegmund-wins-saxony-anhalt-state-premiership
+- news | France 24 | 2026-12-08 | UNHCR launches campaign to improve refugees' access to higher education | https://www.france24.com/en/video/20261208-unhcr-launches-campaign-to-improve-refugees-access-to-higher-education
+- news | France 24 | 2026-12-08 | Satellite images show Russian military infrastructure build-up on Finnish border | https://www.france24.com/en/satellite-images-show-russian-military-infrastructure-build-up-on-finnish-border
+- news | France 24 | 2026-12-08 | Trump appears to forget midterm elections have already happened | https://www.france24.com/en/tv-shows/truth-or-fake/20261208-trump-appears-to-forget-midterm-elections-have-already-happened
+- news | France 24 | 2026-12-08 | Ukraine's Zelensky urges US pressure on Russia as Trump threatens more funding cuts | https://www.france24.com/en/ukraine-s-zelensky-urges-us-pressure-on-russia-as-trump-threatens-more-funding-cuts
+- news | France 24 | 2026-12-08 | AfD embraces 'good old times' of GDR: 'Quite ironic' far-right seeks to 'capture' Soviet nostalgia | https://www.france24.com/en/tv-shows/spotlight/20261208-afd-embraces-good-old-times-of-gdr-quite-ironic-far-right-seeks-to-capture-soviet-nostalgia
+- news | France 24 | 2026-12-08 | 'A test of the health and of the resilience of German democracy' | https://www.france24.com/en/a-test-of-the-health-and-of-the-resilience-of-german-democracy
+- news | France 24 | 2026-12-08 | 'A test of the health and of the resilience of German democracy' | https://www.france24.com/en/tv-shows/a-propos/20261208-a-test-of-the-health-and-of-the-resilience-of-german-democracy
+- news | France 24 | 2026-12-08 | US indicts Chinese man for diverting Nvidia chips to China on behalf of Megaspeed | https://www.france24.com/en/tv-shows/business/20261208-us-indicts-chinese-man-for-diverting-nvidia-chips-to-china-on-behalf-of-megaspeed
+- news | France 24 | 2026-12-08 | Plateau attack victims say security forces didn't help | https://www.france24.com/en/plateau-attack-s-victims-say-security-forces-didn-t-help
+- news | France 24 | 2026-12-08 | Live: Hezbollah supporters clash with police in Beirut over explosives case | https://www.france24.com/en/middle-east/20261208-live-hezbollah-supporters-clash-with-police-in-beirut-over-explosives-case
+- news | France 24 | 2026-12-09 | Afghanistan launches retaliatory strikes on Pakistan as conflict intensifies | https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies
+- news | France 24 | 2026-12-09 | PSG tied with Aston Villa as Barca beat Man City in Champions League | https://www.france24.com/en/sport/20261209-psg-tied-with-aston-villa-as-barca-beat-man-city-in-champions-league
+- news | NPR World | 2026-12-07 | Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection | https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz
+- news | NPR World | 2026-12-07 | Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears | https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears
+- news | NPR World | 2026-12-07 | As Germany's far-right AfD prepares to govern its first state, resistance is growing | https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund
+- news | NPR World | 2026-12-08 | UAE trained Colombian mercenaries to fight Sudan's RSF militia, report finds | https://www.npr.org/2026/12/08/nx-s1-6068163/uae-trained-colombian-mercenaries-to-fight-sudans-rsf-militia-report-finds
+- news | NPR World | 2026-12-08 | SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch | https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors
+- news | NPR World | 2026-12-08 | A far-right party will lead a German state for the first time since the Nazi era | https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party
+- news | NPR World | 2026-12-08 | Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute | https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute
+- news | NPR World | 2026-12-08 | 'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza | https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers
+- news | NPR World | 2026-12-08 | New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv | https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv
+- news | NPR World | 2026-12-09 | It's the first study to gauge what actually happened with HIV deaths after USAID cuts | https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia
+- news | New York Times World | 2026-12-07 | The Americans Who Believe They’ll Find a Better Life in Russia | https://www.nytimes.com/2026/12/07/world/europe/american-immigrants-russia.html
+- news | New York Times World | 2026-12-07 | Want a Pet but Don’t Have the Space or Money? China Has a Rental App for That. | https://www.nytimes.com/2026/12/07/world/asia/china-pet-rental-app.html
+- news | New York Times World | 2026-12-07 | El Niño Is Here, and It’s Brutal | https://www.nytimes.com/2026/12/07/podcasts/the-daily/el-nino-weather-peru-carlifornia.html
+- news | New York Times World | 2026-12-07 | The Hottest Destination Wedding of 2027: Stonehenge | https://www.nytimes.com/2026/12/07/world/europe/stonehenge-weddings-uk.html
+- news | New York Times World | 2026-12-07 | History Shows Eisenkot Shouldn’t Celebrate Until His New Government Is Voted In | https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-government-history-peres.html
+- news | New York Times World | 2026-12-07 | Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu | https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html
+- news | New York Times World | 2026-12-07 | When Will Israel’s New Government Take Office? It’s Complicated. | https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html
+- news | New York Times World | 2026-12-08 | Spasms of Political Violence Test Venezuelan Claims of New Era | https://www.nytimes.com/2026/12/07/world/americas/venezuela-human-rights.html
+- news | New York Times World | 2026-12-08 | British Drone Makers Reach for the Sky and Get Tangled in Red Tape | https://www.nytimes.com/2026/12/07/world/europe/uk-drone-manufacturers-defense-weapons.html
+- news | New York Times World | 2026-12-08 | A New Israeli Government? | https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html
+- news | New York Times World | 2026-12-08 | Who is Ulrich Siegmund? | https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/ulrich-siegmund-saxony-anhalt
+- news | New York Times World | 2026-12-08 | In Indonesia, Criticizing the Government Is Getting Dangerous | https://www.nytimes.com/2026/12/08/world/asia/indonesia-dissent-protests.html
+- news | New York Times World | 2026-12-08 | Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry? | https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html
+- news | New York Times World | 2026-12-08 | How A.I. Is Transforming Schools in China | https://www.nytimes.com/video/world/asia/100000011215193/china-schools-ai-changes.html
+- news | New York Times World | 2026-12-08 | Here’s the latest. | https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/heres-the-latest
+- news | New York Times World | 2026-12-08 | U.S. Plans to Oust Canadian Military From Key American-Led Exercises | https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html
+- news | New York Times World | 2026-12-08 | The Far Right Took Power in Saxony-Anhalt. This Is Its Plan. | https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html
+- news | New York Times World | 2026-12-08 | Why Israel’s Emerging Government Appears Fragile | https://www.nytimes.com/video/world/middleeast/100000011289970/israel-government-eisenkot-coalition.html
+- news | New York Times World | 2026-12-08 | Far Right Takes Power in a German State for First Time Since 1945: What to Know | https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html
+- news | New York Times World | 2026-12-08 | The Deadly Business of Fishing in Yemen | https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html
+- news | New York Times World | 2026-12-08 | Woman Escapes Prison by Swapping Clothes With Her Teen Daughter | https://www.nytimes.com/2026/12/07/world/europe/daughter-swap-prison-escape-belgium.html
+- news | New York Times World | 2026-12-08 | AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II | https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html
+- news | New York Times World | 2026-12-08 | Is There Life Beyond Earth? | https://www.nytimes.com/2026/12/07/science/evolution-life-planets.html
+- news | New York Times World | 2026-12-08 | Migrants Deported to Third Countries Report Abuse and Trauma, Study Finds | https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-trauma.html
+- news | New York Times World | 2026-12-08 | Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party | https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html
+- news | New York Times World | 2026-12-08 | Two Deadly Train Attacks, Two Different Responses From Beijing | https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html
+- news | New York Times World | 2026-12-08 | Sustainable Shopping Tips | https://www.nytimes.com/2026/12/08/climate/sustainable-shopping-tips.html
+- news | New York Times World | 2026-12-08 | Far-Right Party to Govern Part of Germany for 1st Time Since 1945 | https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right
+- news | New York Times World | 2026-12-08 | K-Pop Group NewJeans to Return as a Duo After Feud With Label | https://www.nytimes.com/2026/12/08/world/asia/kpop-newjeans-comeback-duo-ador.html
+- news | New York Times World | 2026-12-08 | A.I. Encryption Alarm Bells | https://www.nytimes.com/2026/12/08/world/ai-encryption-germany-aoc.html
+- news | New York Times World | 2026-12-08 | One Family’s Story, Reported 2,000 Miles Apart | https://www.nytimes.com/2026/12/08/insider/building-collapse-brookyln-guatemala.html
+- news | New York Times World | 2026-12-08 | Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue | https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html
+- news | New York Times World | 2026-12-08 | Kenyan High Court Voids Health Deal With U.S. | https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html
+- news | New York Times World | 2026-12-08 | Australian Arrested on Suspicion of Collecting Information for China | https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html
+- news | New York Times World | 2026-12-08 | Girl, 7, Receives U.K.’s Top Civilian Honor for Bravery in Southport Attack | https://www.nytimes.com/2026/12/08/world/europe/southport-attack-george-cross-awarded.html
+- news | New York Times World | 2026-12-08 | U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China | https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html
+- news | New York Times World | 2026-12-09 | Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower | https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html
+- news | New York Times World | 2026-12-09 | Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say | https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html
+- news | New York Times World | 2026-12-09 | Solange Alexandre, Rare Woman to Lead French Resistance Unit, Dies at 104 | https://www.nytimes.com/2026/12/08/world/solange-alexandre-dead.html
+- news | New York Times World | 2026-12-09 | Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing | https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html
+- news | The Economist: The world this week | 2026-09-20 | Cover Story newsletter: Can the AI arms race be stopped? | https://www.economist.com/the-world-this-week/2026/09/20/cover-story-newsletter-can-the-ai-arms-race-be-stopped
+- news | The Economist: The world this week | 2026-09-24 | Cartoon: The evolution of modern warfare | https://www.economist.com/the-world-this-week/2026/09/24/cartoon-the-evolution-of-modern-warfare
+- news | The Economist: The world this week | 2026-09-24 | Business | https://www.economist.com/the-world-this-week/2026/09/24/business
+- news | The Economist: The world this week | 2026-09-24 | Politics | https://www.economist.com/the-world-this-week/2026/09/24/politics
+- news | The Economist: The world this week | 2026-10-01 | Business | https://www.economist.com/the-world-this-week/2026/10/01/business
+- news | The Economist: The world this week | 2026-10-01 | Politics | https://www.economist.com/the-world-this-week/2026/10/01/politics
+- news | The Economist: The world this week | 2026-10-01 | Cartoon: Democracy v autocracy | https://www.economist.com/the-world-this-week/2026/10/01/cartoon-democracy-v-autocracy
+- news | The Economist: The world this week | 2026-10-08 | Business | https://www.economist.com/the-world-this-week/2026/10/08/business
+- news | The Economist: The world this week | 2026-10-08 | Cartoon: America’s gargantuan debt | https://www.economist.com/the-world-this-week/2026/10/08/cartoon-americas-gargantuan-debt
+- news | The Economist: The world this week | 2026-10-08 | Politics | https://www.economist.com/the-world-this-week/2026/10/08/politics
+- news | The Economist: The world this week | 2026-10-15 | Cartoon: AI tsunami | https://www.economist.com/the-world-this-week/2026/10/15/cartoon-ai-tsunami
+- news | The Economist: The world this week | 2026-10-15 | Politics | https://www.economist.com/the-world-this-week/2026/10/15/politics
+- news | The Economist: The world this week | 2026-10-15 | Business | https://www.economist.com/the-world-this-week/2026/10/15/business
+- news | The Economist: The world this week | 2026-10-22 | Cartoon: France’s clean up | https://www.economist.com/the-world-this-week/2026/10/22/cartoon-frances-clean-up
+- news | The Economist: The world this week | 2026-10-22 | Business | https://www.economist.com/the-world-this-week/2026/10/22/business
+- news | The Economist: The world this week | 2026-10-22 | Politics | https://www.economist.com/the-world-this-week/2026/10/22/politics
+- news | The Economist: The world this week | 2026-10-24 | Cover Story newsletter: The agony of liberal Europe | https://www.economist.com/the-world-this-week/2026/10/24/cover-story-newsletter-the-agony-of-liberal-europe
+- news | The Economist: The world this week | 2026-10-29 | Cartoon: Israel’s election | https://www.economist.com/the-world-this-week/2026/10/29/cartoon-israels-election
+- news | The Economist: The world this week | 2026-10-29 | Business | https://www.economist.com/the-world-this-week/2026/10/29/business
+- news | The Economist: The world this week | 2026-10-29 | Politics | https://www.economist.com/the-world-this-week/2026/10/29/politics
+- news | The Economist: The world this week | 2026-10-31 | Cover Story newsletter: The Americans changing politics for the better | https://www.economist.com/the-world-this-week/2026/10/31/cover-story-newsletter-the-americans-changing-politics-for-the-better
+- news | The Economist: The world this week | 2026-11-05 | Business | https://www.economist.com/the-world-this-week/2026/11/05/business
+- news | The Economist: The world this week | 2026-11-05 | Cartoon: The results of the midterms | https://www.economist.com/the-world-this-week/2026/11/05/cartoon-the-results-of-the-midterms
+- news | The Economist: The world this week | 2026-11-05 | Politics | https://www.economist.com/the-world-this-week/2026/11/05/politics
+- news | The Economist: The world this week | 2026-11-09 | Cover Story newsletter: Wipeout | https://www.economist.com/the-world-this-week/2026/11/09/cover-story-newsletter-wipeout
+- news | The Economist: The world this week | 2026-11-12 | Cartoon: The misadventures of Jensen Huang | https://www.economist.com/the-world-this-week/2026/11/12/cartoon-the-misadventures-of-jensen-huang
+- news | The Economist: The world this week | 2026-11-12 | Business | https://www.economist.com/the-world-this-week/2026/11/12/business
+- news | The Economist: The world this week | 2026-11-12 | Politics | https://www.economist.com/the-world-this-week/2026/11/12/politics
+- news | The Economist: The world this week | 2026-11-13 | Cover Story newsletter: An AI crash, or a bull in the bath? | https://www.economist.com/the-world-this-week/2026/11/13/cover-story-newsletter-an-ai-crash-or-a-bull-in-the-bath
+- news | The Economist: The world this week | 2026-11-19 | Business | https://www.economist.com/the-world-this-week/2026/11/19/business
+- news | The Economist: The world this week | 2026-11-19 | Politics | https://www.economist.com/the-world-this-week/2026/11/19/politics
+- news | The Economist: The world this week | 2026-11-19 | Cartoon: The meeting of Donald Trump, Xi Jinping and Vladimir Putin | https://www.economist.com/the-world-this-week/2026/11/19/cartoon-the-meeting-of-donald-trump-xi-jinping-and-vladimir-putin
+- news | The Economist: The world this week | 2026-11-23 | Cover Story newsletter: Axis of malice | https://www.economist.com/the-world-this-week/2026/11/23/cover-story-newsletter-axis-of-malice
+- news | The Economist: The world this week | 2026-11-26 | Business | https://www.economist.com/the-world-this-week/2026/11/26/business
+- news | The Economist: The world this week | 2026-11-26 | Cartoon: Donald Trump helps Jensen Huang retake the wheel at Nvidia | https://www.economist.com/the-world-this-week/2026/11/26/cartoon-donald-trump-helps-jensen-huang-retake-the-wheel-at-nvidia
+- news | The Economist: The world this week | 2026-11-26 | Politics | https://www.economist.com/the-world-this-week/2026/11/26/politics
+- news | The Economist: The world this week | 2026-11-30 | Cover Story newsletter: Robots will have a staggering economic impact | https://www.economist.com/the-world-this-week/2026/11/30/cover-story-newsletter-robots-will-have-a-staggering-economic-impact
+- news | The Economist: The world this week | 2026-12-03 | Cartoon: Jensen Huang before Congress | https://www.economist.com/the-world-this-week/2026/12/03/cartoon-jensen-huang-before-congress
+- news | The Economist: The world this week | 2026-12-03 | Politics | https://www.economist.com/the-world-this-week/2026/12/03/politics
+- news | The Economist: The world this week | 2026-12-03 | Business | https://www.economist.com/the-world-this-week/2026/12/03/business
+- news | The Guardian World | 2026-12-03 | Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process | https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles
+- news | The Guardian World | 2026-12-03 | Detention of Nigerian journalists under cyberstalking law prompts outrage | https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo
+- news | The Guardian World | 2026-12-04 | Arrest of wildlife reserve head sparks debate over conservation in Kenya | https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe
+- news | The Guardian World | 2026-12-05 | Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana | https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot
+- news | The Guardian World | 2026-12-06 | Tiger’s zoo escape in India prompts search using drones, commandos … and goats | https://www.theguardian.com/world/2026/dec/06/india-tiger-zoo-escape-search-drones-commandos-goats-tamil-nadu-arignar-anna
+- news | The Guardian World | 2026-12-06 | UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling | https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling
+- news | The Guardian World | 2026-12-06 | Former soldier named as Australian hostage killed by militants in Pakistan mine | https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack
+- news | The Guardian World | 2026-12-06 | Indian divorce ruling raises fears of bigamy prosecutions among UK diaspora | https://www.theguardian.com/lifeandstyle/2026/dec/06/indian-courts-foreign-divorce-decree-bigamy-fears-diaspora-uk
+- news | The Guardian World | 2026-12-07 | ‘Black people are on the outskirts’: map project reveals racial segregation in Brazil | https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil
+- news | The Guardian World | 2026-12-07 | Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida | https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida
+- news | The Guardian World | 2026-12-07 | Severe weather in Gaza damages more than 100,000 tents sheltering displaced Palestinians | https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents
+- news | The Guardian World | 2026-12-08 | Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper | https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper
+- news | The Guardian World | 2026-12-08 | Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island | https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia
+- news | The Guardian World | 2026-12-08 | ‘Please don’t get angry’: South Korea’s banks struggle to keep up with demand for free calendars | https://www.theguardian.com/world/2026/dec/08/south-korea-banks-free-calendars
+- news | The Guardian World | 2026-12-08 | ‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen | https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen
+- news | The Guardian World | 2026-12-08 | What Modi’s divisive new electoral map means for India’s weakened democracy | https://www.theguardian.com/world/2026/dec/07/this-is-india-narendra-modi-hindu-delimitation-electoral-changes
+- news | The Guardian World | 2026-12-08 | Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese | https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese
+- news | The Guardian World | 2026-12-08 | ‘Renting is impossible’: Australian retirees feel the squeeze as super lags behind rent hikes | https://www.theguardian.com/australia-news/2026/dec/09/renting-superannuation-super-rent-hikes-retirement-housing
+- news | The Guardian World | 2026-12-08 | Audi clashes with unions over plans to cut 12,500 jobs to compete with rivals | https://www.theguardian.com/business/2026/dec/08/audi-unions-carmaker-job-cuts-china-rivals
+- news | The Guardian World | 2026-12-08 | Far-right politician elected as German state premier for first time since 1945 | https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt
+- news | The Guardian World | 2026-12-08 | German migrant organisations call for protection as far-right premier elected | https://www.theguardian.com/world/2026/dec/08/german-migrant-organisations-call-for-protection-as-far-right-premier-elected-saxony-anhalt
+- news | The Guardian World | 2026-12-08 | Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened | https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates
+- news | The Guardian World | 2026-12-08 | Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains | https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections
+- news | The Guardian World | 2026-12-08 | Rome opens ruins of gladiator training school to the public after €3.5m restoration | https://www.theguardian.com/world/2026/dec/08/rome-opens-ancient-gladiator-training-school-public-restoration-ludus-magnus
+- news | The Guardian World | 2026-12-08 | Eisenkot drafts deal with ultra-orthodox party in bid for ‘Jewish majority’ in Israeli parliament | https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel
+- news | The Guardian World | 2026-12-08 | After years of fires, leaks, power cuts and mice, Westminster still awaits its revamp | https://www.theguardian.com/uk-news/2026/dec/08/fires-leaks-power-cuts-mice-westminster-awaits-revamp
+- news | The Guardian World | 2026-12-08 | Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed | https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china
+- news | The Guardian World | 2026-12-08 | Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat | https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia
+- news | The Guardian World | 2026-12-08 | PM’s plan for care overhaul in England will not fix system, official review to say | https://www.theguardian.com/society/2026/dec/08/pms-plan-for-care-overhaul-in-england-will-not-fix-system-official-review-to-say
+- news | The Guardian World | 2026-12-08 | Three teenage boys arrested on suspicion of murder after woman hit by brick thrown at Teesside bus | https://www.theguardian.com/uk-news/2026/dec/08/three-teenage-boys-arrested-on-suspicion-of-after-woman-hit-by-brick-thrown-at-teesside-bus
+- news | The Guardian World | 2026-12-09 | Christmas retail jobs in UK ‘could be at risk from employment reforms’ | https://www.theguardian.com/business/2026/dec/09/uk-christmas-retail-jobs-at-risk-employment-reforms
+- news | The Guardian World | 2026-12-09 | Up to 44,000 students are at universities facing closure, spending watchdog warns | https://www.theguardian.com/education/2026/dec/09/thousands-of-students-at-universities-at-risk-of-closure-says-watchdog
+- news | The Guardian World | 2026-12-09 | Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails | https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia
+- news | The Guardian World | 2026-12-09 | Bleeding from heavy periods responsible for nearly 35,000 hospitalisations in Australia in a single year, new report reveals | https://www.theguardian.com/society/2026/dec/09/heavy-periods-responsible-for-nearly-35000-hospitalisations-in-australia-in-a-single-year-new-report-reveals
+- news | The Guardian World | 2026-12-09 | ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack | https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting
+- news | The Guardian World | 2026-12-09 | Australian man accused of murdering Thai teenager to take stand after chaotic day in court | https://www.theguardian.com/world/2026/dec/09/australian-simon-carman-thailand-suitcase-murder-trial-tunchanok-donhomla-ntwnfb
+- news | The Guardian World | 2026-12-09 | Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week | https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month
+- news | The Guardian World | 2026-12-09 | Tasmanian salmon farms granted emergency permit for florfenicol to manage disease | https://www.theguardian.com/australia-news/2026/dec/09/tasmanian-salmon-farms-antibiotic-florfenicol-emergency-permit
+- news | The Guardian World | 2026-12-09 | Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh | https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia
+- news | The Guardian World | 2026-12-09 | Alan Jones’s graphic texts about alleged victim’s genitals were not ‘just meaningless banter’, prosecutor says | https://www.theguardian.com/australia-news/2026/dec/09/alan-jones-trial-graphic-texts-genitals-ntwnfb
+- official | UN News | 2026-12-03 | UN Water Conference: UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’ | https://news.un.org/feed/view/en/story/2026/12/1168929
+- official | UN News | 2026-12-03 | Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank | https://news.un.org/feed/view/en/story/2026/12/1168928
+- official | UN News | 2026-12-04 | ‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food | https://news.un.org/feed/view/en/story/2026/12/1168936
+- official | UN News | 2026-12-04 | Gaza: Suspected meningitis cases quadruple | https://news.un.org/feed/view/en/story/2026/12/1168934
+- official | UN News | 2026-12-04 | Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis | https://news.un.org/feed/view/en/story/2026/12/1168932
+- official | UN News | 2026-12-04 | Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award | https://news.un.org/feed/view/en/story/2026/12/1168931
+- official | UN News | 2026-12-04 | Born amid the floods of Gaza: UN calls for removal of aid barriers | https://news.un.org/feed/view/en/story/2026/12/1168930
+- official | UN News | 2026-12-05 | Indonesia: HIV treatment coverage jumps by nearly 50 per cent | https://news.un.org/feed/view/en/story/2026/12/1168940
+- official | UN News | 2026-12-05 | World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert | https://news.un.org/feed/view/en/story/2026/12/1168938
+- official | UN News | 2026-12-05 | ‘Paralysed’ Security Council stalls UN chief selection | https://news.un.org/feed/view/en/story/2026/12/1168937
+- official | UN News | 2026-12-06 | Malawi: From surviving child marriage to running a business | https://news.un.org/feed/view/en/story/2026/12/1168939
+- official | UN News | 2026-12-06 | When harmony crosses borders | https://news.un.org/feed/view/en/story/2026/12/1168942
+- official | UN News | 2026-12-06 | Deadly fighting derails Ebola response in DR Congo | https://news.un.org/feed/view/en/story/2026/12/1168941
+- official | UN News | 2026-12-07 | World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan | https://news.un.org/feed/view/en/story/2026/12/1168951
+- official | UN News | 2026-12-07 | Security Council LIVE: Updates on Iran’s nuclear programme | https://news.un.org/feed/view/en/story/2026/12/1168949
+- official | UN News | 2026-12-07 | General Assembly reaffirms support for UNRWA and warns against dismantling agency | https://news.un.org/feed/view/en/story/2026/12/1168950
+- official | UN News | 2026-12-07 | Live: Myanmar crisis in the spotlight | https://news.un.org/feed/view/en/story/2026/12/1168947
+- official | UN News | 2026-12-07 | Lebanon: Two years after conflict, return is not recovery for displaced families | https://news.un.org/feed/view/en/story/2026/12/1168946
+- official | UN News | 2026-12-07 | DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence | https://news.un.org/feed/view/en/story/2026/12/1168945
+- official | UN News | 2026-12-07 | Guterres: International humanitarian law under serious attack worldwide | https://news.un.org/feed/view/en/story/2026/12/1168944
+- official | UN News | 2026-12-07 | Humanitarians seek $37 billion for aid operations in 2027 | https://news.un.org/feed/view/en/story/2026/12/1168943
+- official | UN News | 2026-12-08 | Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns | https://news.un.org/feed/view/en/story/2026/12/1168963
+- official | UN News | 2026-12-08 | Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal | https://news.un.org/feed/view/en/story/2026/12/1168962
+- official | UN News | 2026-12-08 | Nearly 4 million Syrians return home two years after political transition | https://news.un.org/feed/view/en/story/2026/12/1168961
+- official | UN News | 2026-12-08 | Ebola patients treated under gunfire as violence threatens DR Congo response | https://news.un.org/feed/view/en/story/2026/12/1168959
+- official | UN News | 2026-12-08 | Security Council LIVE: Tackling drug trafficking in Africa | https://news.un.org/feed/view/en/story/2026/12/1168958
+- official | UN News | 2026-12-08 | Drone strikes force children underground as Ukraine enters ‘deadliest winter’ | https://news.un.org/feed/view/en/story/2026/12/1168957
+- official | UN News | 2026-12-08 | World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terrorist attacks in Pakistan | https://news.un.org/feed/view/en/story/2026/12/1168955
+- official | UN News | 2026-12-08 | Aiming Higher initiative increases education opportunities for young refugees | https://news.un.org/feed/view/en/story/2026/12/1168954
+- official | UN News | 2026-12-08 | ‘Water is life’: From Guterres to Youssou N’Dour, Abu Dhabi conference opens with a call to act | https://news.un.org/feed/view/en/story/2026/12/1168952

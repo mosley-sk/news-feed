@@ -1,0 +1,131 @@
+# energy — 2026-12-09 (Tokyo) — 128 items
+# kind | source | published | title | link
+
+- news | Canary Media | 2026-11-17 | Google bets on superhot geothermal to power Oregon data centers | https://www.canarymedia.com/articles/geothermal/google-superhot-geothermal-oregon-data-centers
+- news | Canary Media | 2026-11-17 | Power sector emissions set to fall in US amid lower coal use | https://www.canarymedia.com/articles/fossil-fuels/us-power-sector-emissions-fall-coal
+- news | Canary Media | 2026-11-18 | New net-zero community will become Michigan’s first virtual power plant | https://www.canarymedia.com/articles/virtual-power-plants/new-net-zero-community-michigan-vpp
+- news | Canary Media | 2026-11-19 | Wisconsin’s new Dem trifecta could be a boon for clean energy | https://www.canarymedia.com/articles/politics/wisconsin-dem-trifecta-clean-energy
+- news | Canary Media | 2026-11-19 | Massachusetts pilot program offers free batteries and extra cash | https://www.canarymedia.com/articles/batteries/massachusetts-pilot-program-free-batteries
+- news | Canary Media | 2026-11-19 | How solar and storage are powering a new era of American manufacturing | https://www.canarymedia.com/articles/sponsored/how-solar-and-storage-are-powering-a-new-era-of-american-manufacturing
+- news | Canary Media | 2026-11-19 | How would Becerra’s solar Power Hour actually work? | https://www.canarymedia.com/articles/politics/becerra-solar-power-hour
+- news | Canary Media | 2026-11-20 | It’s official: 2026 is the year of lost solar in North Carolina | https://www.canarymedia.com/articles/solar/2026-year-of-lost-solar-north-carolina
+- news | Canary Media | 2026-11-20 | It’s another banner year for batteries in the US | https://www.canarymedia.com/articles/batteries/another-banner-year-us-energy-storage-installations
+- news | Canary Media | 2026-11-20 | Senate OKs permitting bill that would boost clean and dirty energy | https://www.canarymedia.com/articles/clean-energy/senate-oks-permitting-bill-that-would-boost-clean-and-dirty-energy
+- news | Canary Media | 2026-11-20 | New York awards ports $230M in repurposed offshore wind grants | https://www.canarymedia.com/articles/offshore-wind/new-york-ports-get-230m-boost-for-offshore-wind-other-industries
+- news | Canary Media | 2026-11-20 | Trump EPA keeps trying to kill Solar for All despite court losses | https://www.canarymedia.com/articles/solar/trump-epa-solar-for-all
+- news | Canary Media | 2026-11-20 | Why tribal rights have become key to the energy permitting debate | https://www.canarymedia.com/articles/land-use/tribal-rights-energy-permitting-debate
+- news | Canary Media | 2026-11-23 | Want 24/7 clean power for data centers? Try giant heat batteries. | https://www.canarymedia.com/articles/batteries/24-7-clean-power-giant-heat-batteries
+- news | Canary Media | 2026-11-23 | Ohio OKs gas plant for data centers despite local voter backlash | https://www.canarymedia.com/articles/data-centers/ohio-oks-gas-plant-for-data-centers
+- news | Canary Media | 2026-11-23 | RE+ was huge this year. Here are 3 solar innovations that stood out. | https://www.canarymedia.com/articles/solar/re-convention-solar-innovations
+- news | Canary Media | 2026-11-24 | North Carolina utility regulators punt on clean transition tariff — again | https://www.canarymedia.com/articles/clean-energy/north-carolina-clean-transition-tariff-punt
+- news | Canary Media | 2026-11-25 | These Maine heat-pump owners will get discounted power this winter | https://www.canarymedia.com/articles/heat-pumps/maine-heat-pump-winter-discount
+- news | Canary Media | 2026-11-25 | Uber drivers are flocking to EVs amid high gas prices | https://www.canarymedia.com/articles/electric-vehicles/uber-drivers-flocking-to-evs
+- news | Canary Media | 2026-11-27 | Solar is coming for the No. 2 spot on China’s grid | https://www.canarymedia.com/articles/solar/solar-no-2-china-grid
+- news | Canary Media | 2026-11-30 | Americans are mad at utilities, but public-power measures keep failing | https://www.canarymedia.com/articles/utilities/public-power-ballot-measures-challenges
+- news | Canary Media | 2026-11-30 | Record oil prices boost heat pumps in New England | https://www.canarymedia.com/articles/heat-pumps/record-oil-prices-heat-pumps-new-england
+- news | Canary Media | 2026-12-01 | Illinois launches $104M initiative to decarbonize river and lake ports | https://www.canarymedia.com/articles/sea-transport/illinois-initiative-decarbonize-ports
+- news | Canary Media | 2026-12-01 | Big-building decarbonization laws are producing results | https://www.canarymedia.com/articles/carbon-free-buildings/big-building-decarbonization-laws-results
+- news | Canary Media | 2026-12-01 | Major energy permitting reform bill clears Congress | https://www.canarymedia.com/articles/policy-regulation/major-energy-permitting-reform-bill-clears-congress
+- news | Canary Media | 2026-12-02 | These AI tools could help get clean power onto the grid faster | https://www.canarymedia.com/articles/transmission/ai-tools-clean-power-grid
+- news | Canary Media | 2026-12-02 | Time is running out for Massachusetts’ big energy affordability bill | https://www.canarymedia.com/articles/affordability/time-running-out-massachusetts-energy-affordability-bill
+- news | Canary Media | 2026-12-02 | This US startup is testing its novel carbon-capture system in Canada | https://www.canarymedia.com/articles/carbon-capture/startup-testing-carbon-capture-in-canada
+- news | Canary Media | 2026-12-02 | Transmission lines are the big winner of new permitting reform bill | https://www.canarymedia.com/articles/transmission/transmission-lines-winner-permitting-reform-bill
+- news | Canary Media | 2026-12-02 | In rare reversal, Idaho county overturns ban on clean energy | https://www.canarymedia.com/articles/clean-energy/idaho-county-overturns-clean-energy-ban
+- news | Canary Media | 2026-12-03 | Washington will push homeowners to install heat pumps when ACs break | https://www.canarymedia.com/articles/heat-pumps/washington-will-push-homeowners-to-install-heat-pumps-when-acs-break
+- news | Canary Media | 2026-12-03 | Why are California regulators rubber-stamping utility rate hikes? | https://www.canarymedia.com/articles/utilities/california-regulators-rubberstamping-rate-hikes
+- news | Canary Media | 2026-12-03 | New permitting reform law could boost geothermal power plants | https://www.canarymedia.com/articles/geothermal/new-permitting-reform-geothermal-projects
+- news | Canary Media | 2026-12-03 | How America’s solar industry is reacting as big new tariffs set in | https://www.canarymedia.com/articles/solar/america-solar-industry-new-tariffs
+- news | Canary Media | 2026-12-04 | The US is bad at building big power lines. That might change. | https://www.canarymedia.com/articles/transmission/us-bad-building-power-lines-permitting-reforms-baaja
+- news | Canary Media | 2026-12-04 | Trump signed the permitting bill into law. Here’s what’s next. | https://www.canarymedia.com/articles/politics/permitting-bill-baaja-federal-regulation
+- news | Canary Media | 2026-12-07 | TerraPower's novel reactor is a big test for the nuclear revival | https://www.canarymedia.com/articles/nuclear/terrapower-novel-reactor-nuclear-revival
+- news | Canary Media | 2026-12-07 | New England’s offshore wind dreams stalled. Can Canada help? | https://www.canarymedia.com/articles/offshore-wind/canada-offshore-wind-development
+- news | Canary Media | 2026-12-08 | Can North Carolina Democrats make progress on affordable clean energy? | https://www.canarymedia.com/articles/politics/north-carolina-democrats-clean-energy
+- news | Canary Media | 2026-12-08 | Global solar growth slumped this year — but the boom isn’t over | https://www.canarymedia.com/articles/solar/global-solar-growth-slumped
+- news | Electrek | 2026-12-04 | Elon Musk admits millions of Tesla HW3 cars shipped with a defective chip | https://electrek.co/2026/12/04/musk-admits-tesla-hw3-chip-defect-millions/
+- news | Electrek | 2026-12-04 | 5 long-range EVs, one charge — Which goes the farthest? [Video] | https://electrek.co/2026/12/04/5-long-range-evs-one-charge-which-goes-farthest-video/
+- news | Electrek | 2026-12-04 | MOD Christmas e-bike Sale drops Easy 3 cruiser to $2,159 low, EcoFlow PowerPulse EV charger new $549 low in flash sale, more | https://electrek.co/2026/12/04/mod-christmas-e-bike-sale-easy-3-cruiser-ecoflow-flash-sale-more/
+- news | Electrek | 2026-12-04 | Podcast: Elon Musk makes Tesla lawyers nervous at shareholders’ meeting | https://electrek.co/2026/12/04/podcast-elon-musk-makes-tesla-lawyers-nervous-at-shareholders-meeting/
+- news | Electrek | 2026-12-04 | Colorado’s largest solar farm is now online | https://electrek.co/2026/12/04/colorados-largest-solar-farm-is-now-online/
+- news | Electrek | 2026-12-04 | Samsung SDI ships its first US-made LFP batteries from its Stellantis plant | https://electrek.co/2026/12/04/samsung-sdi-ships-its-first-us-made-lfp-batteries-from-its-stellantis-plant/
+- news | Electrek | 2026-12-05 | Port of Oakland gets a new charging depot – and 300 Tesla Semis to go with it | https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it/
+- news | Electrek | 2026-12-05 | More battery-powered locomotives headed to Union Pacific yards in 2027 | https://electrek.co/2026/12/05/more-battery-powered-locomotives-headed-to-union-pacific-yards-in-2027/
+- news | Electrek | 2026-12-05 | Why NYC is trying to ban street-legal e-bikes | https://electrek.co/2026/12/05/why-nyc-is-trying-to-ban-street-legal-e-bikes/
+- news | Electrek | 2026-12-05 | Forbidden fruit: Buick hybrid minivan gets 738 hp, 250 mile electric-only range | https://electrek.co/2026/12/05/forbidden-fruit-buick-hybrid-minivan-gets-738-hp-250-mile-electric-only-range/
+- news | Electrek | 2026-12-05 | Xpeng puts a bullish price on its consumer humanoid robots | https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/
+- news | Electrek | 2026-12-06 | Why I’d rather have a 45 lb e-bike than a 100-mile e-bike | https://electrek.co/2026/12/06/why-id-rather-have-a-45-lb-e-bike-than-a-100-mile-e-bike/
+- news | Electrek | 2026-12-06 | Tesla now markets SpaceX’s Starlink to owners with a $99 Mini deal | https://electrek.co/2026/12/06/tesla-spacex-starlink-mini-owner-offer/
+- news | Electrek | 2026-12-06 | E-quipment highlight: Einride reveals Level 4 autonomous snow tank | https://electrek.co/2026/12/06/e-quipment-highlight-einride-reveals-level-4-autonomous-snow-tank/
+- news | Electrek | 2026-12-07 | New GM patent extends winter range by using brakes to heat the cabin | https://electrek.co/2026/12/06/new-gm-patent-extends-winter-range-by-using-brakes-to-heat-the-cabin/
+- news | Electrek | 2026-12-07 | First Drive: Lucid’s 1070hp Gravity GT-S is a gorgeous supercar family hauler | https://electrek.co/2026/12/07/first-drive-lucids-1070hp-gravity-gt-s-is-a-gorgeous-supercar-family-hauler/
+- news | Electrek | 2026-12-07 | Don’t miss out on Climate XChange’s huge EV giveaway in its 11th Annual Raffle | https://electrek.co/2026/12/07/dont-miss-out-on-climate-xchanges-huge-ev-giveaway-in-its-11th-annual-raffle/
+- news | Electrek | 2026-12-07 | Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse | https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/
+- news | Electrek | 2026-12-07 | Volkswagen’s first EV on the SSP platform won’t be the Golf after all, but there’s more to it | https://electrek.co/2026/12/07/volkswagens-first-ev-ssp-wont-be-golf-after-all/
+- news | Electrek | 2026-12-07 | Tesla’s ‘Full Self-Driving’ goes viral in China after launch but for the wrong reasons | https://electrek.co/2026/12/07/tesla-fsd-china-debut-pillars-red-lights-lawyers/
+- news | Electrek | 2026-12-07 | Bad day for big oil as big EVs save Fortescue 500,000 gallons of diesel PER DAY | https://electrek.co/2026/12/07/bad-day-for-big-oil-as-big-evs-save-fortescue-500000-gallons-of-diesel-per-day/
+- news | Electrek | 2026-12-07 | BMW’s new i3 beats nearly every other EV with 468 miles of EPA range — except this one | https://electrek.co/2026/12/07/bmw-i3-beats-nearly-every-other-ev-with-468-miles-of-epa-range/
+- news | Electrek | 2026-12-07 | These 10 EVs have had the biggest price cuts over the past year | https://electrek.co/2026/12/07/10-evs-biggest-price-cuts-over-past-year/
+- news | Electrek | 2026-12-07 | Bluetti Christmas Sale: 900Wh Na(Sodium) power station exclusive $759, Aventon e-bikes from $1,699 for December, more | https://electrek.co/2026/12/07/bluetti-christmas-sale-900wh-nasodium-power-station-aventon-e-bikes-holiday-sale-more/
+- news | Electrek | 2026-12-07 | BYD proves its Flash Charging tech is a game-changer, even with a frozen EV at -22°F [Video] | https://electrek.co/2026/12/07/byd-proves-flash-charging-game-changer-22-f-video/
+- news | Electrek | 2026-12-07 | House votes this week on 15-year ban on Chinese cars, even US-built ones | https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/
+- news | Electrek | 2026-12-07 | BMW is ditching the iX for something much better | https://electrek.co/2026/12/07/bmw-ditching-ix-for-something-much-better/
+- news | Electrek | 2026-12-07 | Britain backs 12 big batteries and a pumped hydro comeback | https://electrek.co/2026/12/07/britain-backs-12-big-batteries-and-a-pumped-hydro-comeback/
+- news | Electrek | 2026-12-08 | US solar just hit 300 GW. It could double in five years. | https://electrek.co/2026/12/07/us-solar-just-hit-300-gw-it-could-double-in-five-years/
+- news | Electrek | 2026-12-08 | Nice: Santa set to deliver gifts in a custom electric semi truck | https://electrek.co/2026/12/08/nice-santa-set-to-deliver-gifts-in-a-custom-electric-semi-truck/
+- news | Electrek | 2026-12-08 | Tesla flirts with Airstream on an electric RV, but don’t hold your breath | https://electrek.co/2026/12/08/tesla-airstream-electric-rv-robovan-musk/
+- news | Electrek | 2026-12-08 | Ferrari CEO says Luce’s launch colors led to the design backlash | https://electrek.co/2026/12/08/ferrari-ceo-luce-ev-wrong-color-launch/
+- news | Electrek | 2026-12-08 | Toyota’s first extended-range EV is almost here, and it’s called the Highlander 9X | https://electrek.co/2026/12/08/toyota-readies-highlander-9x-first-extended-range-ev/
+- news | Electrek | 2026-12-08 | StepRanger Pro 60V review: This electric utility cart is way more useful (and fun!) than I expected | https://electrek.co/2026/12/08/stepranger-pro-60v-review-this-electric-utility-cart-is-way-more-useful-and-fun-than-i-expected/
+- news | Electrek | 2026-12-08 | The Lexus TZ is on sale for under $65,000, but the long-range version costs more | https://electrek.co/2026/12/08/lexus-tz-on-sale-under-65000-long-range-version-costs-more/
+- news | Electrek | 2026-12-08 | EcoFlow Christmas Sale offers 50% power station discounts + bonus savings from $229, Lectric e-bikes up to $822 off, Segway, more | https://electrek.co/2026/12/08/ecoflow-christmas-sale-power-station-lectric-e-bikes-segway-more/
+- news | Electrek | 2026-12-08 | IONNA brings discounted charging and Plug & Charge to Stellantis EVs | https://electrek.co/2026/12/08/ionna-brings-discounted-charging-plug-charge-stellantis-evs/
+- news | Electrek | 2026-12-08 | Tesla’s 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y | https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/
+- news | Electrek | 2026-12-08 | Mitsubishi’s new EV is even more expensive to lease than a Tesla Model Y | https://electrek.co/2026/12/08/mitsubishis-new-ev-more-expensive-lease-than-tesla-model-y/
+- news | Electrek | 2026-12-09 | Tesla’s 4680 battery chief exits as cells hold back vehicle production | https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/
+- journal | Joule | 2026-08-26 | Impact of silicon substrate topography on sequentially evaporated perovskite film growth | https://www.cell.com/joule/fulltext/S2542-4351(26)00330-2?rss=yes
+- journal | Joule | 2026-08-26 | CsCl seed layer homogenizes co-evaporated perovskite growth for high-efficiency, fully textured perovskite-silicon tandem solar cells | https://www.cell.com/joule/fulltext/S2542-4351(26)00329-6?rss=yes
+- journal | Joule | 2026-08-31 | Insertion-dominated anion redox in high-capacity amorphous sulfide cathodes for solid-state batteries | https://www.cell.com/joule/fulltext/S2542-4351(26)00333-8?rss=yes
+- journal | Joule | 2026-09-03 | Achieving 27.35% efficiency in perovskite-organic tandem solar cells by improving near-infrared absorption with a low-band-gap acceptor | https://www.cell.com/joule/fulltext/S2542-4351(26)00354-5?rss=yes
+- journal | Joule | 2026-09-09 | Buried-interface healing and durability enhancement in perovskite solar cells via fluorinated ionic molecules | https://www.cell.com/joule/fulltext/S2542-4351(26)00355-7?rss=yes
+- journal | Joule | 2026-09-10 | Stress-coupled lithium transport in all-solid-state batteries | https://www.cell.com/joule/fulltext/S2542-4351(26)00364-8?rss=yes
+- journal | Joule | 2026-09-11 | Submerged solar harvesting with wide-band-gap perovskites for autonomous underwater energy systems | https://www.cell.com/joule/fulltext/S2542-4351(26)00356-9?rss=yes
+- journal | Joule | 2026-09-16 | Dual-pseudohalide engineering suppresses halide segregation in wide-band-gap perovskites | https://www.cell.com/joule/fulltext/S2542-4351(26)00353-3?rss=yes
+- journal | Joule | 2026-09-17 | Disentangling degradation of non-fullerene organic solar cells operated in air | https://www.cell.com/joule/fulltext/S2542-4351(26)00365-X?rss=yes
+- journal | Joule | 2026-09-23 | Non-bonding orbital programming enables ruthenium oxides for robust and economical proton exchange membrane water electrolysis | https://www.cell.com/joule/fulltext/S2542-4351(26)00366-1?rss=yes
+- journal | Joule | 2026-10-01 | Designing for effective heat transfer in a solid thermal energy storage system | https://www.cell.com/joule/fulltext/S2542-4351(26)00368-5?rss=yes
+- journal | Joule | 2026-10-01 | Toward a future space-based, highly scalable AI infrastructure system design | https://www.cell.com/joule/fulltext/S2542-4351(26)00362-4?rss=yes
+- journal | Joule | 2026-10-06 | Mechanical atomic-scale defects enable stable Ni-rich single-crystal cathodes | https://www.cell.com/joule/fulltext/S2542-4351(26)00370-3?rss=yes
+- journal | Joule | 2026-10-12 | Cost effectiveness of synthetic fuel and CO2 removal for net-zero aviation | https://www.cell.com/joule/fulltext/S2542-4351(26)00391-0?rss=yes
+- journal | Joule | 2026-10-12 | High-frequency inductively heated molten salt bubbling beds for methane pyrolysis | https://www.cell.com/joule/fulltext/S2542-4351(26)00388-0?rss=yes
+- journal | Joule | 2026-10-21 | Chloride-mediated SAM locking via ligand-exchange reaction enables 18.8% active-area efficiency and stable organic solar modules | https://www.cell.com/joule/fulltext/S2542-4351(26)00393-4?rss=yes
+- journal | Joule | 2026-10-21 | Singlet fission and triplet transfer to a metal halide perovskite absorber | https://www.cell.com/joule/fulltext/S2542-4351(26)00389-2?rss=yes
+- journal | Joule | 2026-10-26 | Regulating carrier transport and oxychloride interphase formation by increasing configurational complexity in solid-state halide electrolytes | https://www.cell.com/joule/fulltext/S2542-4351(26)00397-1?rss=yes
+- journal | Joule | 2026-10-29 | Reporting guidelines of stretchable solar cells toward standardized evaluation | https://www.cell.com/joule/fulltext/S2542-4351(26)00399-5?rss=yes
+- journal | Joule | 2026-11-03 | High efficiency through light management in semitransparent perovskite-organic tandem modules for window-integrated photovoltaics | https://www.cell.com/joule/fulltext/S2542-4351(26)00401-0?rss=yes
+- journal | Joule | 2026-11-04 | Why sulfur stays present but inaccessible in practical lithium-sulfur pouch cells | https://www.cell.com/joule/fulltext/S2542-4351(26)00400-9?rss=yes
+- journal | Joule | 2026-11-05 | Engineering a borate-rich interphase for highly stable all-solid-state sodium batteries | https://www.cell.com/joule/fulltext/S2542-4351(26)00402-2?rss=yes
+- journal | Joule | 2026-11-10 | Boundary density predicts catalyst-layer utilization in membrane-electrode assemblies | https://www.cell.com/joule/fulltext/S2542-4351(26)00403-4?rss=yes
+- journal | Joule | 2026-11-13 | Dynamics of excess renewable energy and implications for its potential use | https://www.cell.com/joule/fulltext/S2542-4351(26)00367-3?rss=yes
+- journal | Joule | 2026-11-17 | Metal-oxo clusters stabilize electron-selective interfaces for efficient perovskite solar cells | https://www.cell.com/joule/fulltext/S2542-4351(26)00421-6?rss=yes
+- journal | Joule | 2026-11-19 | Precise regulation of iridium electronic state reversely stabilizes cobalt oxide for practical proton-exchange membrane electrolysis | https://www.cell.com/joule/fulltext/S2542-4351(26)00430-7?rss=yes
+- journal | Joule | 2026-11-19 | Preorganized electrolyte reduction chemistry enables lithium-ion batteries under extreme conditions | https://www.cell.com/joule/fulltext/S2542-4351(26)00428-9?rss=yes
+- journal | Joule | 2026-11-23 | Interfacial redox mediation enables efficient, stable wide-bandgap perovskites for perovskite-organic tandem solar cells | https://www.cell.com/joule/fulltext/S2542-4351(26)00398-3?rss=yes
+- journal | Joule | 2026-11-25 | Localization of micron-scale lithium polysulfide-rich phases causes anode heterogeneity in lean-electrolyte lithium–sulfur batteries | https://www.cell.com/joule/fulltext/S2542-4351(26)00431-9?rss=yes
+- journal | Joule | 2026-11-27 | Dynamic stress release via a mechano-photoisomerizable molecule for robust flexible perovskite/organic tandem solar cells | https://www.cell.com/joule/fulltext/S2542-4351(26)00436-8?rss=yes
+- journal | Joule | 2026-11-27 | Reconciling the surface and bulk oxygen vacancies in ITO for efficient inverted perovskite solar cells | https://www.cell.com/joule/fulltext/S2542-4351(26)00433-2?rss=yes
+- journal | Joule | 2026-11-30 | Hydride-ion batteries integrate electricity and hydrogen storage | https://www.cell.com/joule/fulltext/S2542-4351(26)00429-0?rss=yes
+- journal | Joule | 2026-12-01 | Solar cell efficiency tables: Version 69 | https://www.cell.com/joule/fulltext/S2542-4351(26)00437-X?rss=yes
+- journal | Joule | 2026-12-01 | Two-step pure-phase perovskite crystallization guided by hard-soft-acid-base theory for efficient HTL-free carbon-based perovskite solar cells | https://www.cell.com/joule/fulltext/S2542-4351(26)00435-6?rss=yes
+- journal | Joule | 2026-12-03 | Stacking faults formed by intercalating Co into CoO lattice enable ultra-stable multivalent metal-CO2 batteries | https://www.cell.com/joule/fulltext/S2542-4351(26)00432-0?rss=yes
+- journal | Joule | 2026-12-04 | Dual-precursor engineering enables ultrastable high-loading LiFe0.4Mn0.6PO4 cathodes through chemo-mechanical regulation | https://www.cell.com/joule/fulltext/S2542-4351(26)00438-1?rss=yes
+- journal | Joule | 2026-12-04 | Cascading failures and system splits in decarbonized European power systems | https://www.cell.com/joule/fulltext/S2542-4351(26)00426-5?rss=yes
+- journal | Joule | 2026-12-07 | Benchmarking wafer-scale perovskite/silicon tandems | https://www.cell.com/joule/fulltext/S2542-4351(26)00434-4?rss=yes
+- journal | Joule | 2026-12-08 | A glocalized battery circular economy amidst the EU black mass export ban | https://www.cell.com/joule/fulltext/S2542-4351(26)00467-8?rss=yes
+- journal | Joule | 2026-12-08 | Repurposing waste heat as a flexibility asset in future energy systems | https://www.cell.com/joule/fulltext/S2542-4351(26)00465-4?rss=yes
+- journal | Nature Energy | 2026-11-23 | Contouring mitigates voiding at the lithium/ceramic electrolyte interface on discharging solid-state batteries | https://www.nature.com/articles/s41560-026-02172-w
+- journal | Nature Energy | 2026-11-27 | Molecular locking of lithium ions for improved efficiency and stability of perovskite solar cells | https://www.nature.com/articles/s41560-026-02173-9
+- journal | Nature Energy | 2026-11-27 | Regulation of proton transference for stable and efficient reactive capture of CO 2 from air | https://www.nature.com/articles/s41560-026-02158-8
+- journal | Nature Energy | 2026-11-30 | Ion pinning in kilogram-scale n-type bismuth telluride for efficient and stable thermoelectric power generation | https://www.nature.com/articles/s41560-026-02167-7
+- journal | Nature Energy | 2026-12-02 | Orienting molecular dipoles at soft interfaces | https://www.nature.com/articles/s41560-026-02170-y
+- journal | Nature Energy | 2026-12-02 | Texture engineering of layered dielectrics via mixed stackings for high-efficiency capacitive energy storage | https://www.nature.com/articles/s41560-026-02165-9
+- journal | Nature Energy | 2026-12-03 | Diagnosing and overcoming performance limits of composite electrodes in all-solid-state batteries through particle-packing theory | https://www.nature.com/articles/s41560-026-02168-6
+- journal | Nature Energy | 2026-12-08 | Stabilizing interstitial silver enables scalable bismuth telluride power generation | https://www.nature.com/articles/s41560-026-02166-8

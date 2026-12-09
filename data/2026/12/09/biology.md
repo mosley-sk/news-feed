@@ -1,0 +1,46 @@
+# biology — 2026-12-09 (Tokyo) — 43 items
+# kind | source | published | title | link
+
+- journal | Cell Reports | 2026-11-20 | DNA methylation profiling of human brain in posttraumatic stress and major depressive disorders indicate specific molecular features | https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01349-5?rss=yes
+- journal | Cell Reports | 2026-11-25 | Restoring neuronal CD47 alleviates microglia dependent synaptic loss and memory decline in diet-induced obesity mice | https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01439-7?rss=yes
+- journal | Cell Reports | 2026-11-25 | CD47 checkpoint dysfunction in metabolic-associated cognitive impairment | https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01432-4?rss=yes
+- journal | eLife | 2026-11-25 | Correction: Tissue-specific O -GlcNAcylation profiling identifies substrates in translational machinery in Drosophila mushroom body contributing to olfactory learning | https://elifesciences.org/articles/113814
+- journal | eLife | 2026-11-26 | Temperature-based MHC class I multimer peptide exchange for human HLA-A, -B, and -C | https://elifesciences.org/articles/105580
+- journal | eLife | 2026-11-26 | SPEx enables compartment-resolved proteomics via expansion microscopy–guided microdissection | https://elifesciences.org/articles/111393
+- journal | eLife | 2026-11-26 | Hippocampal representations differentiate reactive and anticipatory responses during foraging under threat | https://elifesciences.org/articles/111762
+- journal | eLife | 2026-11-27 | Direct lineage conversion of postnatal mouse cortical astrocytes to oligodendrocyte lineage cells | https://elifesciences.org/articles/98632
+- journal | eLife | 2026-11-27 | Investigation of disease-relevant lysine acetylation sites in α-synuclein enabled by non-canonical amino acid mutagenesis | https://elifesciences.org/articles/109043
+- journal | eLife | 2026-11-30 | Autonomic reflex plasticity associates with SUDEP susceptibility in a murine model with hyperreactive stress circuits | https://elifesciences.org/articles/111303
+- journal | eLife | 2026-11-30 | Staphylococcus aureus counters organic acid anion-mediated inhibition of peptidoglycan cross-linking through robust alanine racemase activity | https://elifesciences.org/articles/95389
+- journal | eLife | 2026-11-30 | Asymmetric neural entrainment at resonance frequencies underlies unilateral spatial neglect | https://elifesciences.org/articles/107993
+- journal | eLife | 2026-11-30 | Identifying novel estrogenic mitochondrial targets in hypothalamic proopiomelanocortin neurons by chemoproteomics | https://elifesciences.org/articles/111731
+- journal | eLife | 2026-12-01 | A functional influence based circuit motif that constrains the set of plausible algorithms of cortical function | https://elifesciences.org/articles/110827
+- journal | eLife | 2026-12-02 | Neural representation of associative threat learning in pulvinar divisions, lateral geniculate nucleus, and mediodorsal thalamus in humans | https://elifesciences.org/articles/108043
+- journal | eLife | 2026-12-02 | Super compensatory substitutions restore protein function and confer mutational robustness | https://elifesciences.org/articles/112072
+- journal | eLife | 2026-12-02 | A nanoscale atlas of extracellular vesicles and particles in Drosophila olfactory sensilla | https://elifesciences.org/articles/112252
+- journal | eLife | 2026-12-02 | The time course of neural activity predictive of self-initiated movement | https://elifesciences.org/articles/109913
+- journal | eLife | 2026-12-02 | Analysis of RNA processing directly from spatial transcriptomics data reveals previously unknown regulation | https://elifesciences.org/articles/87211
+- journal | eLife | 2026-12-02 | Microsaccades track shifting but not necessarily maintaining covert visual-spatial attention | https://elifesciences.org/articles/108798
+- journal | eLife | 2026-12-02 | Individual taste preferences predict cortical taste dynamics but are modified by experience | https://elifesciences.org/articles/110155
+- journal | eLife | 2026-12-03 | Coordinated beak–tongue mechanics enable dexterous seed manipulation in songbirds | https://elifesciences.org/articles/111607
+- journal | eLife | 2026-12-03 | Targeted and random mutagenesis of cassava brown streak disease susceptibility factors reveal molecular determinants of disease severity | https://elifesciences.org/articles/106494
+- journal | eLife | 2026-12-03 | A targeted bispecific TGFBR2 antagonist antibody demonstrates cell selectivity and enhanced potency on human fibroblasts | https://elifesciences.org/articles/112654
+- journal | eLife | 2026-12-03 | Human giant GTPase GVIN1 forms an antimicrobial coatomer around the intracellular bacterial pathogen Burkholderia thailandensis | https://elifesciences.org/articles/106896
+- journal | eLife | 2026-12-03 | Auditory cortical feedback signals are modulated during songbird courtship | https://elifesciences.org/articles/91769
+- journal | eLife | 2026-12-03 | WNKs regulate mouse behavior and alter central nervous system glucose uptake and insulin signaling | https://elifesciences.org/articles/100097
+- journal | eLife | 2026-12-04 | TBRS-associated DNMT3A mutations de-repress cortical interneuron differentiation to disrupt neuronal network function | https://elifesciences.org/articles/111056
+- journal | eLife | 2026-12-04 | Multi-nodal regulation of olfactory dishabituation in Drosophila | https://elifesciences.org/articles/106322
+- journal | eLife | 2026-12-04 | Massively parallel polyribosome profiling reveals translation defects of human disease-relevant UTR mutations | https://elifesciences.org/articles/98814
+- journal | eLife | 2026-12-04 | A genetic toolkit for stable transgenesis in the anaerobic gut parasite Blastocystis ST7-B | https://elifesciences.org/articles/111816
+- journal | eLife | 2026-12-07 | Neural mechanisms of willed attention control | https://elifesciences.org/articles/110199
+- journal | eLife | 2026-12-07 | Cryo-electron microscopy reveals the dynamic conformational landscapes that underlie RNA function | https://elifesciences.org/articles/112306
+- journal | eLife | 2026-12-07 | Designing biochemical circuits with tree search | https://elifesciences.org/articles/106497
+- journal | eLife | 2026-12-07 | Automated behavioral profiling reveals baseline phenotypes in marmosets | https://elifesciences.org/articles/103586
+- journal | eLife | 2026-12-07 | What is the future of UK research culture? | https://elifesciences.org/articles/113750
+- journal | eLife | 2026-12-07 | Tracking maternal proteins reveals organelle recycling through the residual body in Toxoplasma gondii | https://elifesciences.org/articles/108685
+- journal | eLife | 2026-12-08 | Evolutionary remodeling of non-canonical ORF translation in mammals | https://elifesciences.org/articles/109128
+- journal | eLife | 2026-12-08 | Macrophages drive inguinal fat pad and lymph node remodelling in response to peripheral inflammation | https://elifesciences.org/articles/110836
+- journal | eLife | 2026-12-08 | Working memory guides perceptual decisions through fast capture and slow drift | https://elifesciences.org/articles/110055
+- journal | eLife | 2026-12-08 | Phylogenetic mosaic of an arms race with asymmetrical sexual conflict and its macroevolutionary consequences in a lineage of small water striders | https://elifesciences.org/articles/112129
+- journal | eLife | 2026-12-08 | A stress-responsive morphogenetic program coordinates uterine luminal remodeling during early pregnancy | https://elifesciences.org/articles/110844
+- journal | eLife | 2026-12-08 | Effects of knockdown of autophagy pathway genes on Caenorhabditis elegans longevity are highly condition-dependent | https://elifesciences.org/articles/110620

@@ -1,0 +1,50 @@
+# other — 2026-12-09 (Tokyo) — 47 items
+# kind | source | published | title | link
+
+- news | Aeon essays | 2026-11-19 | At least it remembers | https://aeon.co/essays/what-would-parenting-by-ai-look-like
+- news | Aeon essays | 2026-11-19 | Wunderkammer | https://aeon.co/videos/how-curiosity-cabinets-paved-the-way-for-modern-museums
+- news | Aeon essays | 2026-11-20 | My grandmother was a seal | https://aeon.co/essays/do-you-have-a-selkie-or-a-seal-in-the-family
+- news | Aeon essays | 2026-11-23 | A colossal oscillation | https://aeon.co/essays/what-can-we-learn-from-the-past-experience-of-el-nino
+- news | Aeon essays | 2026-11-23 | The wind and the song: the treachery of AI | https://aeon.co/videos/what-does-it-mean-when-humans-and-technology-become-indistinguishable
+- news | Aeon essays | 2026-11-24 | Is mental illness universal? | https://aeon.co/essays/are-mental-illnesses-universal-or-are-they-culturally-specific
+- news | Aeon essays | 2026-11-25 | The passing | https://aeon.co/videos/a-veterinarian-helps-cindy-say-goodbye-to-fiona-her-17-year-old-dog
+- news | Aeon essays | 2026-11-26 | The pretendian wars | https://aeon.co/essays/falsely-claiming-indigenous-identity-is-a-grave-form-of-theft
+- news | Aeon essays | 2026-11-26 | Lina Ghotmeh: archaeology of the future | https://aeon.co/videos/a-lebanese-architects-mission-to-build-structures-that-heal
+- news | Aeon essays | 2026-11-27 | The energy of thought | https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something
+- news | Aeon essays | 2026-11-30 | Striving blind and raw | https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation
+- news | Aeon essays | 2026-11-30 | Cricket, grasshopper and beetle jumps | https://aeon.co/videos/in-slo-mo-grasshopper-leaps-are-a-thing-of-rare-biological-beauty
+- news | Aeon essays | 2026-12-01 | What was coding? | https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too
+- news | Aeon essays | 2026-12-02 | Gold man | https://aeon.co/videos/staying-gold-is-a-blessing-and-a-burden-for-a-local-celebrity-in-india
+- news | Aeon essays | 2026-12-03 | Should women be kings? | https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well
+- news | Aeon essays | 2026-12-03 | A people’s history of cement | https://aeon.co/videos/truth-and-local-legend-blur-in-this-portrait-of-a-cement-boomtown
+- news | Aeon essays | 2026-12-04 | When I vanished | https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind
+- news | Aeon essays | 2026-12-07 | Permission to belong | https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative
+- news | Aeon essays | 2026-12-07 | The roots weaver | https://aeon.co/videos/dexterity-yields-beauty-in-the-ancient-indigenous-art-of-grass-weaving
+- news | Aeon essays | 2026-12-08 | The whole of capitalism | https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role
+- news | Atlas Obscura | 2024-12-03 | Nectar Soda | https://www.atlasobscura.com/foods/nectar-soda
+- news | Atlas Obscura | 2026-03-30 | Joan’s Crunchy Strawberry Shortcakes | https://www.atlasobscura.com/foods/joans-strawberry-short-cakes
+- news | Atlas Obscura | 2026-04-09 | Leigh’s Favorite Oatmeal Chocolate Chip Cookies | https://www.atlasobscura.com/foods/leighs-favorite-oatmeal-chocolate-chip-cookies
+- news | Atlas Obscura | 2026-11-10 | Check Out the Playlist for Our New Book | https://www.atlasobscura.com/articles/check-out-the-playlist-for-our-new-book
+- news | Atlas Obscura | 2026-11-19 | Podcast: Exploring Alberta’s Rich History in Fiction | https://www.atlasobscura.com/articles/podcast-exploring-alberta-s-rich-history-in-fiction
+- news | Atlas Obscura | 2026-11-19 | Podcast: Exploring the Unexpected in Alberta | https://www.atlasobscura.com/articles/podcast-exploring-the-unexpected-in-alberta-will-ferguson
+- news | Atlas Obscura | 2026-11-19 | Andrew Phung’s Favorite Calgary Spots | https://www.atlasobscura.com/articles/podcast-andrew-phung-favorite-calgary-spots
+- news | Atlas Obscura | 2026-11-23 | The Future of Techno Is Being Forged in Monterrey | https://www.atlasobscura.com/articles/mexico-foundry-electronic-music-festival
+- news | Atlas Obscura | 2026-11-29 | Bigfoot Footprint Records Released: Here’s What We Know | https://www.atlasobscura.com/articles/bigfoot-footprint-records-released-here-s-what-we-know
+- news | Atlas Obscura | 2026-11-30 | Written by the Wild: How Alberta Inspired Some of Our Time’s Greatest Stories | https://www.atlasobscura.com/articles/podcast-alberta-written-by-the-wild
+- news | Atlas Obscura | 2026-11-30 | Chasing Auroras in Northern Alberta | https://www.atlasobscura.com/articles/chasing-auroras-in-northern-alberta
+- news | Atlas Obscura | 2026-12-01 | 13 Retro Diners Serving Up Classic Americana | https://www.atlasobscura.com/articles/retro-diners-classic-americana
+- news | Atlas Obscura | 2026-12-02 | Discover Prague’s Hidden Secrets | https://www.atlasobscura.com/articles/discover-prague-hidden-secrets
+- news | Atlas Obscura | 2026-12-05 | The Top 10 New Place Pages of 2026 | https://www.atlasobscura.com/articles/the-top-10-new-place-pages-of-2026
+- news | Atlas Obscura | 2026-12-07 | Sri Lankathilake Rajamaha Viharaya in Daulagala, Sri Lanka | https://www.atlasobscura.com/places/sri-lankathilake-rajamaha-viharaya
+- news | Atlas Obscura | 2026-12-07 | Museum of the Metropolitan Cathedral of Athens in Athens, Greece | https://www.atlasobscura.com/places/museum-of-the-metropolitan-cathedral-of-athens
+- news | Atlas Obscura | 2026-12-07 | The Dovecote Inn in Laxton, England | https://www.atlasobscura.com/places/laxton-pinfold-and-the-dovecote-inn
+- news | Atlas Obscura | 2026-12-07 | Holy Chapel of Evangelist Luke at Ippokrateio Hospital in Athens, Greece | https://www.atlasobscura.com/places/holy-chapel-of-evangelist-luke-at-ippokrateio-hospital
+- news | Atlas Obscura | 2026-12-07 | Marsden Lime Kilns in Sunderland, England | https://www.atlasobscura.com/places/marsden-lime-kilns
+- news | Atlas Obscura | 2026-12-07 | Marsden Grotto and Marsden Rock in South Shields, England | https://www.atlasobscura.com/places/marsden-rock
+- news | Atlas Obscura | 2026-12-07 | Poprad Deportation Memorial in Poprad, Slovakia | https://www.atlasobscura.com/places/poprad-deportation-memorial
+- news | Atlas Obscura | 2026-12-07 | 38 Oxley Road in Singapore, Singapore | https://www.atlasobscura.com/places/38-oxley-road
+- news | Atlas Obscura | 2026-12-08 | 7 Real-Life Christmas Movie Locations You Can Visit | https://www.atlasobscura.com/articles/real-life-chrismas-movie-locations-to-visit
+- news | Atlas Obscura | 2026-12-08 | Domus Municipalis in Bragança, Portugal | https://www.atlasobscura.com/places/domus-municipalis
+- news | Atlas Obscura | 2026-12-08 | Sean Connery Bust in Tallinn, Estonia | https://www.atlasobscura.com/places/sean-connery-bust
+- news | Atlas Obscura | 2026-12-08 | Giant Novelty Adirondack Chairs in Bar Harbor, Maine | https://www.atlasobscura.com/places/giant-novelty-adirondack-chairs-of-bar-harbor
+- news | Atlas Obscura | 2026-12-08 | Chapel of St. Dismas in Zagreb, Croatia | https://www.atlasobscura.com/places/chapel-of-st-dismas
