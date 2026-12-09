@@ -37,6 +37,8 @@ jobs:
 
       - name: Rank the last 24 hours into candidates.md
         run: python scripts/rank.py
+        env:
+          INTERESTS_YAML: ${{ secrets.INTERESTS_YAML }}
 
       - name: Commit new items
         run: |

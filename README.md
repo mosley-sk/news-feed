@@ -21,7 +21,9 @@ data/status.json               whether each feed worked on the last run, with th
 
 `candidates.md` is made without AI: the same story from several outlets is grouped into one line
 with an outlet count; stories score higher the more outlets cover them; research scores by source
-type (journal, lab, preprint); [`interests.yaml`](interests.yaml) adds keyword boosts and mutes.
+type (journal, lab, preprint); a private keyword list adds boosts and mutes. The list is stored in the
+repo secret `INTERESTS_YAML` (Settings → Secrets and variables → Actions), not in the public files;
+for local runs, put it in a git-ignored `interests.yaml`.
 
 The per-section `.md` files are the cheap input for analysis: one section for one day is a few
 kilobytes, so an AI can read exactly the slice it needs. `items.jsonl` has the summaries when

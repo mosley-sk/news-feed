@@ -110,8 +110,8 @@ def fetch(feed: dict) -> tuple[dict, list[dict]]:
     for e in entries:
         link = (e.get("link") or "").strip()
         title = clean(e.get("title", ""))
-        if not link or not title:
-            continue
+        if not link or not title or not link.lower().startswith(("https://", "http://")):
+            continue  # skip items without a normal web link (e.g. javascript: or data: URLs)
         summary, announce = arxiv_fix(clean(e.get("summary", "") or e.get("description", "")))
         if announce and announce.startswith("replace"):
             continue  # arXiv revisions of older papers

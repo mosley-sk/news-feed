@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
 <title>News feed</title>
 <style>
   :root{--bg:#f7f6f2;--ink:#1d1d1b;--mute:#6b6a65;--line:#dedbd2;--card:#fff;--acc:#2f5d8a;
@@ -104,11 +105,12 @@ function filtered(){
     (!q || (it.title + " " + it.summary + " " + it.source).toLowerCase().includes(q)));
 }
 
+const safeUrl = u => /^https?:\/\//i.test(String(u || "")) ? u : "#";
 function card(it){
   const isNew = S.lastVisit && it.firstSeen > S.lastVisit;
   const pub = it.published ? `published ${shortDate(it.published)}` : "";
   return `<article class="${isNew ? "new" : ""}">
-    <h3><a href="${esc(it.link)}" target="_blank" rel="noopener">${esc(it.title)}</a></h3>
+    <h3><a href="${esc(safeUrl(it.link))}" target="_blank" rel="noopener">${esc(it.title)}</a></h3>
     <div class="src"><span class="badge b-${esc(it.kind)}">${esc(KINDS[it.kind] || it.kind)}</span>
       <span>${esc(it.source)}</span>${pub ? `<span>· ${pub}</span>` : ""}
       ${it.authors && it.authors.length ? `<span>· ${esc(it.authors.join(", "))}</span>` : ""}

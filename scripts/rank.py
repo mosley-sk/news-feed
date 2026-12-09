@@ -8,9 +8,10 @@ Scoring, in short:
   - The more independent outlets carry the same story, the higher it scores.
   - Research items (journal, preprint, lab) score by source type: journals above lab
     releases above preprints, plus a bonus when news outlets also cover them.
-  - Keyword boosts and mutes from interests.yaml.
+  - Keyword boosts and mutes from the INTERESTS_YAML secret (or a local interests.yaml).
 """
 import json
+import os
 import re
 import sys
 from collections import Counter, defaultdict
@@ -83,7 +84,15 @@ def compile_boosts(cfg):
 
 
 def main() -> int:
-    cfg = yaml.safe_load((ROOT / "interests.yaml").read_text(encoding="utf-8")) or {}
+    # Keyword list: from the INTERESTS_YAML repo secret (kept out of the public repo),
+    # else a local interests.yaml (git-ignored), else no boosts or mutes.
+    raw = os.environ.get("INTERESTS_YAML", "").strip()
+    local = ROOT / "interests.yaml"
+    if not raw and local.exists():
+        raw = local.read_text(encoding="utf-8")
+    cfg = (yaml.safe_load(raw) if raw else None) or {}
+    print("interests:", "secret" if os.environ.get("INTERESTS_YAML", "").strip()
+          else ("local file" if local.exists() else "none (no keyword boosts)"))
     boosts = compile_boosts(cfg)
     mutes = [m.lower() for m in cfg.get("mute", [])]
 
