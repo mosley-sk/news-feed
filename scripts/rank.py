@@ -23,7 +23,9 @@ ROOT = Path(__file__).resolve().parent.parent
 JST = timezone(timedelta(hours=9))
 NOW = datetime.now(timezone.utc)
 HOURS = 24
-SUMMARY_CHARS = 180
+SUMMARY_LONG = 400   # summary length for the top stories in each section
+SUMMARY_SHORT = 160  # for the rest
+LONG_PER_SECTION = 5
 SIM = 0.3            # token overlap needed to treat two items as the same story
 
 QUOTA = {"world": 12, "japan": 10, "markets": 10, "tech": 14, "science": 10, "physics": 5,
@@ -146,22 +148,24 @@ def main() -> int:
            f"# {total} items collected, {len(items)} after mutes, {len(clusters)} distinct stories; "
            f"top stories per section below.",
            "# Line: score | kinds | n sources: names | published | title | link",
-           "# '>' lines are the feed's own summary, trimmed; 'also:' are other outlets' links.", ""]
+           "# '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.",
+           "# Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.", ""]
     kept = 0
     for section, quota in QUOTA.items():
         rows = sorted(by_section.get(section, []), key=lambda s: -s["score"])[:quota]
         if not rows:
             continue
         out.append(f"## {section} ({len(by_section[section])} stories)")
-        for s in rows:
+        for pos, s in enumerate(rows):
             ld = s["lead"]
+            limit = SUMMARY_LONG if pos < LONG_PER_SECTION else SUMMARY_SHORT
             pub = (ld.get("published") or "")[:10]
             names = "; ".join(s["sources"][:4]) + (f" +{len(s['sources']) - 4}" if len(s["sources"]) > 4 else "")
             out.append(f"- {s['score']:.1f} | {','.join(s['kinds'])} | {len(s['sources'])} sources: {names}"
                        f" | {pub} | {ld['title']} | {ld['link']}")
             summ = (ld.get("summary") or "").strip()
             if summ:
-                summ = summ if len(summ) <= SUMMARY_CHARS else summ[:SUMMARY_CHARS].rsplit(" ", 1)[0] + "…"
+                summ = summ if len(summ) <= limit else summ[:limit].rsplit(" ", 1)[0] + "…"
                 out.append(f"  > {summ}")
             if s["alt"]:
                 out.append(f"  also: {' '.join(s['alt'])}")
