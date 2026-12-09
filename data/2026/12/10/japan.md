@@ -1,9 +1,50 @@
-# japan — 2026-12-10 (Tokyo) — 7 items
+# japan — 2026-12-10 (Tokyo) — 48 items
 # kind | source | published | title | link
 
+- news | Japan Today | 2026-12-09 | Why were troupe of Japan's 'sexy actresses' turned away from Hong Kong? | https://japantoday.com/category/features/kuchikomi/why-were-troupe-of-japan%27s-%27sexy-actresses%27-turned-away-from-hong-kong
+- news | Japan Today | 2026-12-09 | Santa Schwarzenegger | https://japantoday.com/category/picture-of-the-day/santa-schwarzenegger
+- news | Japan Today | 2026-12-09 | Rubio calls Zelenskyy 'ungrateful' and offers grim view of talks on Russia-Ukraine war | https://japantoday.com/category/world/Rubio-calls-Zelenskyy-%27ungrateful%27-and-offers-grim-view-of-talks-on-Russia-Ukraine-war
+- news | Japan Today | 2026-12-09 | U.S. House votes to avert shutdown as Senate struggles to align on strategy | https://japantoday.com/category/world/us-house-votes-to-avert-shutdown-as-senate-struggles-to-align-on-strategy
+- news | Japan Today | 2026-12-09 | FBI Director Kash Patel made unannounced visit to Russia in recent days, AP sources say | https://japantoday.com/category/world/fbi-director-kash-patel-made-unannounced-visit-to-russia-in-recent-days-ap-sources-say
+- news | Japan Today | 2026-12-09 | U.S. plans space weapon test in 2027, Air Force chief says | https://japantoday.com/category/world/us-plans-space-weapon-test-in-2027-air-force-chief-says3
+- news | Japan Today | 2026-12-09 | North Korea resumes missile tests, days after leader Kim's visit to China | https://japantoday.com/category/world/south-korea-says-north-korea-launched-an-unidentified-projectile-toward-the-sea
+- news | Japan Today | 2026-12-09 | Germany's AfD offers to meet Holocaust survivor who said party's rise was 'beginning of the end' | https://japantoday.com/category/world/germany%27s-afd-offers-to-meet-holocaust-survivor-who-said-party%27s-rise-was-%27beginning-of-the-end%27
+- news | Japan Today | 2026-12-09 | Gunmen kidnap at least 25 students, kill teacher in Nigeria | https://japantoday.com/category/world/gunmen-kidnap-at-least-25-students-kill-teacher-in-nigeria%27s-kogi
+- news | Japan Today | 2026-12-09 | Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs | https://japantoday.com/category/world/hundreds-flee-critical-crossroads-in-haiti-as-forces-intensify-attack-on-gangs
+- news | Japan Today | 2026-12-09 | Australia hits TikTok with first fine over social media ban | https://japantoday.com/category/world/australia-hits-tiktok-with-first-fine-over-social-media-ban1
+- news | Japan Today | 2026-12-09 | Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million | https://japantoday.com/category/world/princess-diana%E2%80%99s-iconic-black-%E2%80%98revenge-dress%E2%80%99-sells-at-auction-for-7.2-million
+- news | Japan Today | 2026-12-09 | VAR made two key errors against Man City in draw with Arsenal, Premier League says | https://japantoday.com/category/sports/var-made-two-key-errors-against-man-city-in-draw-with-arsenal-premier-league-says
+- news | Japan Today | 2026-12-09 | Fury and Joshua trade insults ahead of heavyweight clash | https://japantoday.com/category/sports/fury-and-joshua-trade-insults-ahead-of-heavyweight-clash
+- news | Japan Today | 2026-12-09 | FIBA presses ahead with Basketball World Cup in Qatar despite U.S. travel warning | https://japantoday.com/category/sports/fiba-presses-ahead-with-basketball-world-cup-in-qatar-despite-us-travel-warning
+- news | Japan Today | 2026-12-09 | Australia's most populous state bans smart glasses in public schools | https://japantoday.com/category/tech/australia%27s-most-populous-state-bans-smart-glasses-in-public-schools
+- news | Japan Today | 2026-12-09 | Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure | https://japantoday.com/category/business/trump-reportedly-emails-federal-reserve-governors-directly-to-press-for-lower-interest-rates
+- news | Japan Today | 2026-12-09 | Spotify to lay off 400 employees; more cuts possible in 2027 | https://japantoday.com/category/business/spotify-to-lay-off-400-employees-more-cuts-possible-in-2027
+- news | Japan Today | 2026-12-09 | What are you watching? Check out some holiday TV and movie traditions around the world | https://japantoday.com/category/entertainment/what-are-you-watching-check-out-some-holiday-tv-and-movie-traditions-around-the-world1
+- news | Japan Today | 2026-12-09 | BTS tops Billboard's tour chart with record $586.3 million | https://japantoday.com/category/entertainment/bts-tops-billboard%27s-tour-chart-with-record-586.3-million
+- news | Japan Today | 2026-12-09 | U.S. film archive adds '9 to 5,' 'Coming to America' and 'Blair Witch Project' | https://japantoday.com/category/entertainment/us-film-archive-adds-%279-to-5-%27-%27coming-to-america%27-and-%27blair-witch-project%27
+- news | Japan Today | 2026-12-09 | Student called 'cockroach' by teacher seeks ¥5 mil in damages | https://japantoday.com/category/national/student-called-cockroach-by-teacher-seeks-5-mil.-yen-in-damages
+- news | Japan Today | 2026-12-09 | Mass oyster deaths hit Hiroshima for 2nd straight year | https://japantoday.com/category/national/update1-mass-oyster-deaths-hit-hiroshima-for-2nd-straight-year-japan-agency
+- news | Japan Today | 2026-12-09 | Takaichi's ¥1.21 mil makeup spending stirs questions about political funds use | https://japantoday.com/category/politics/japan-pm%27s-7-500-makeup-spending-stirs-questions-about-political-funds-use
+- news | Japan Today | 2026-12-09 | Moscow court orders Japanese journalist accused of spying to remain in custody | https://japantoday.com/category/politics/moscow-court-orders-japanese-journalist-accused-of-spying-to-remain-in-custody
+- news | Japan Today | 2026-12-09 | Diet session extension seen as inevitable over consumption tax cut bill delay | https://japantoday.com/category/politics/diet-session-extension-seen-as-inevitable-within-japan%27s-ruling-party
+- news | Japan Today | 2026-12-09 | System outage disrupts more than 100 flights in Japan, Hong Kong | https://japantoday.com/category/national/system-outage-disrupts-flights-in-japan-hong-kong
+- news | Japan Today | 2026-12-09 | Man gets 15 years for firebomb attack outside LDP headquarters | https://japantoday.com/category/crime/man-gets-15-years-for-firebomb-attack-outside-ruling-party-hq
 - news | Nikkei Asia |  | Takaichi's 'there-and-back' diplomacy leaves little room for detours | https://asia.nikkei.com/politics/international-relations/takaichi-s-there-and-back-diplomacy-leaves-little-room-for-detours
 - news | Nikkei Asia |  | 'Made in EU' incentives to hit Toyota suppliers in Turkey | https://asia.nikkei.com/business/automobiles/made-in-eu-incentives-to-hit-toyota-suppliers-in-turkey2
 - news | Nikkei Asia |  | Australia hits TikTok with first penalty under teen social media ban | https://asia.nikkei.com/business/technology/australia-hits-tiktok-with-first-penalty-under-teen-social-media-ban
+- news | Nikkei Asia |  | Toyota and Japan peers risk losing R&D ground to BYD, Tesla | https://asia.nikkei.com/business/automobiles/toyota-and-japan-peers-risk-losing-r-d-ground-to-byd-tesla
+- news | Nikkei Asia |  | Japan's Kirin, Mercari hit by leak of AI chats from US platform Notion | https://asia.nikkei.com/business/technology/artificial-intelligence/japan-s-kirin-mercari-hit-by-leak-of-ai-chats-from-us-platform-notion
+- news | Nikkei Asia |  | Yen hits 4-month low against dollar after Fed rate hike | https://asia.nikkei.com/business/markets/currencies/yen-hits-4-month-low-against-dollar-after-fed-rate-hike
+- news | Nikkei Asia |  | US-focused Japan family office eyes AI, consumer investments at home | https://asia.nikkei.com/business/markets/wealth-management/us-focused-japan-family-office-eyes-ai-consumer-investments-at-home
+- news | Nikkei Asia |  | The case for bringing back Japan-South Korea-China trilateral summits | https://asia.nikkei.com/opinion/the-case-for-bringing-back-japan-south-korea-china-trilateral-summits
+- news | Nikkei Asia |  | Tokyo Stock Exchange eyes after-hours trading to follow US, Asian markets | https://asia.nikkei.com/business/markets/tokyo-stock-exchange-eyes-after-hours-trading-to-follow-us-asian-markets
+- news | Nikkei Asia |  | Singapore maker of portable water purifiers wins Nikkei Asia Award | https://asia.nikkei.com/spotlight/nikkei-asia-award/singapore-maker-of-portable-water-purifiers-wins-nikkei-asia-award
+- news | Nikkei Asia |  | Japan drone supply chain takes root in nation's automaking hub | https://asia.nikkei.com/business/aerospace-defense-industries/japan-drone-supply-chain-takes-root-in-nation-s-automaking-hub
+- news | Nikkei Asia |  | Chinese robot developers stumble despite fancy dance moves | https://asia.nikkei.com/business/technology/chinese-robot-developers-stumble-despite-fancy-dance-moves
+- news | Nikkei Asia |  | Analysis: A dark horse emerges for China's top leadership team | https://asia.nikkei.com/editor-s-picks/china-up-close/analysis-a-dark-horse-emerges-for-china-s-top-leadership-team
+- news | Nikkei Asia |  | US keeps defense spending pressure on Japan, eyeing China's rise | https://asia.nikkei.com/politics/defense/us-keeps-defense-spending-pressure-on-japan-eyeing-china-s-rise
+- news | Nikkei Asia |  | US, Chinese AI models commit fraud to hit targets in business simulation | https://asia.nikkei.com/business/technology/artificial-intelligence/us-chinese-ai-models-commit-fraud-to-hit-targets-in-business-simulation
+- news | Nikkei Asia |  | Kioxia, other Japan firms issue more ADRs to cash in on AI trade | https://asia.nikkei.com/business/markets/equities/kioxia-other-japan-firms-issue-more-adrs-to-cash-in-on-ai-trade
 - news | The Japan Times | 2026-12-09 | Top court rejects retrial for 1992 Fukuoka double-murder case | https://www.japantimes.co.jp/news/2026/12/09/japan/crime-legal/fukuoka-double-murder-court/
 - news | The Japan Times | 2026-12-09 | Fukushima town evacuation order to be lifted by end of fiscal 2027 | https://www.japantimes.co.jp/news/2026/12/09/japan/namie-fukushima-evacuation-order/
 - news | The Japan Times | 2026-12-09 | Japan’s M&A boom has further to run, Aozora Bank CEO says | https://www.japantimes.co.jp/business/2026/12/09/mergers-acquisitions-boom-aozora/

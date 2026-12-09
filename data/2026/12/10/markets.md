@@ -1,7 +1,8 @@
-# markets — 2026-12-10 (Tokyo) — 41 items
+# markets — 2026-12-10 (Tokyo) — 78 items
 # kind | source | published | title | link
 
 - news | CNBC Economy | 2026-12-09 | Liesman: Fed's Warsh is set to defy Trump on rates…again | https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html
+- news | CNBC Economy | 2026-12-09 | Here is what changed in the new Fed statement | https://www.cnbc.com/2026/12/09/fed-decision-redline.html
 - news | CNBC Top News | 2026-12-08 | Congressional Republicans race to pass stock trading ban before Democrats take power | https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html
 - news | CNBC Top News | 2026-12-09 | Children with galactosemia saw gains from a potential treatment that fell short of FDA approval. Now they can't access it | https://www.cnbc.com/2026/12/09/families-found-hope-in-a-rare-disease-drug-now-they-cant-access-it.html
 - news | CNBC Top News | 2026-12-09 | Weekly mortgage demand stalls ahead of Fed interest rate decision | https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html
@@ -23,6 +24,30 @@
 - news | CNBC Top News | 2026-12-09 | Buy this 'early mover' in post-quantum security on increased cyberattacks, says Deutsche Bank | https://www.cnbc.com/2026/12/09/buy-this-early-mover-in-post-quantum-security-says-deutsche-bank.html
 - news | CNBC Top News | 2026-12-09 | Some students still can’t apply for college financial aid after a cybersecurity incident | https://www.cnbc.com/2026/12/09/css-profile-outage-financial-aid.html
 - news | CNBC Top News | 2026-12-09 | House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks | https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html
+- news | CNBC Top News | 2026-12-09 | Alger’s Dan Chung is long AI despite sell-off. What he’s betting on in 2027 | https://www.cnbc.com/2026/12/09/dan-chungs-ai-stock-picks-anthropic-tsmc-and-more.html
+- news | CNBC Top News | 2026-12-09 | Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams | https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html
+- news | CNBC Top News | 2026-12-09 | House advances government shutdown patch, as Senate mulls dueling proposal | https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html
+- news | CNBC Top News | 2026-12-09 | Tax-loss selling is adding to the pain for these stocks. It could be a buying opportunity | https://www.cnbc.com/2026/12/09/tax-loss-selling-stocks-evercore-says-could-rebound-.html
+- news | CNBC Top News | 2026-12-09 | Fed raises rates: What it means for your credit cards, mortgages, car loans and savings | https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html
+- news | CNBC Top News | 2026-12-09 | Nvidia prioritized growth over governance. Now it's paying the price | https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html
+- news | CNBC Top News | 2026-12-09 | The Fed comes out more hawkish — plus, we're making 2 price target hikes | https://www.cnbc.com/investingclub/2026/12/09/the-fed-comes-out-more-hawkish-plus-were-making-2-price-target-hikes.html
+- news | CNBC Top News | 2026-12-09 | Federal hemp ban puts THC drinks, brewers and farmers in limbo | https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html
+- news | CNBC Top News | 2026-12-09 | Rubio warns Venezuela opposition against cancelling U.S. oil deals | https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html
+- news | CNBC Top News | 2026-12-09 | Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings | https://www.cnbc.com/2026/12/09/options-action-live-trading-fed-nvidia-10-q-broadcom-earnings.html
+- news | CNBC Top News | 2026-12-09 | How Lowe's plans to gain more market share in a slow housing market | https://www.cnbc.com/2026/12/09/lowes-market-share-home-improvement.html
+- news | CNBC Top News | 2026-12-09 | DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead | https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html
+- news | CNBC Top News | 2026-12-09 | AI chip export controls added to defense bill with days before possible shutdown | https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html
+- news | CNBC Top News | 2026-12-09 | Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say | https://www.cnbc.com/2026/12/09/trump-tariffs-canada-tourism-congress.html
+- news | CNBC Top News | 2026-12-09 | House passes bill to ban Chinese vehicles in the U.S. through at least 2042 | https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html
+- news | CNBC Top News | 2026-12-09 | Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245% | https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html
+- news | CNBC Top News | 2026-12-09 | The closely watched CPI inflation report will be released Thursday. Here's what to expect | https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html
+- news | CNBC Top News | 2026-12-09 | OpenAI announces ChatGPT interventions to limit potentially harmful situations | https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html
+- news | CNBC Top News | 2026-12-09 | Here are the five key takeaways from the Fed rate decision and Warsh's press conference | https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html
+- news | CNBC Top News | 2026-12-09 | Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests | https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html
+- news | CNBC Top News | 2026-12-09 | Nvidia files delayed 10-Q report after missing last week’s deadline | https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html
+- official | ECB press | 2026-12-09 | Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography | https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html
+- official | Federal Reserve press releases | 2026-12-09 | Federal Reserve issues FOMC statement | https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
+- official | Federal Reserve press releases | 2026-12-09 | Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting | https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm
 - news | MarketWatch Top Stories | 2026-12-09 | Has inflation peaked? This bond giant says yes. | https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-09 | The surprise loser of the Nvidia scandal could be Europe’s most valuable company | https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-09 | My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice? | https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories
@@ -31,6 +56,13 @@
 - news | MarketWatch Top Stories | 2026-12-09 | I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30? | https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-09 | I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage? | https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-09 | The affordability crisis is barreling down on retirees. Here’s what might help. | https://www.marketwatch.com/story/the-affordability-crisis-is-barreling-down-on-retirees-heres-what-might-help-2e0c0dc7?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-09 | Microsoft’s stock is having its worst day since February. Here’s why. | https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-09 | COVID cases are spiking as a new ‘perijove’ variant looks ‘primed to infect more people’ | https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-09 | Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn’t caught on to yet | https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-09 | The Fed brings a knife to the inflation fight: It sees as many as three rate hikes next year | https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-09 | Micron’s stock leads S&P 500 gainers as it rebounds from a bruising selloff | https://www.marketwatch.com/story/microns-stock-is-bouncing-back-from-a-bruising-selloff-3a6e5089?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-09 | Microsoft security chief says frontier AI labs won’t win the cybersecurity battle | https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-09 | Broadcom’s stock rises as the chip maker expects revenue to double | https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-09 | Investors Are Fleeing the Hottest AI Stocks—and the Selloff Is Getting Worse | https://www.wsj.com/business/investors-are-fleeing-the-hottest-ai-stocksand-the-selloff-is-getting-worse-6ca1a19f?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-09 | This Successful Index Is Due for Another Run | https://www.wsj.com/finance/stocks/this-successful-index-is-due-for-another-run-1bdecd87?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-09 | Seeking Clues in the Projections of Central-Bank Officials | https://www.wsj.com/finance/investing/seeking-clues-in-the-projections-of-central-bank-officials-519071dd?mod=rss_markets_main
@@ -42,3 +74,8 @@
 - news | WSJ Markets | 2026-12-09 | Melrose Industries Considering $11.44 Billion Takeover Proposal From Advent | https://www.wsj.com/business/melrose-considering-11-44-billion-takeover-proposal-from-advent-4ae9ae18?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-09 | Natural Gas Higher Even With Weaker Fundamentals | https://www.wsj.com/finance/commodities-futures/natural-gas-higher-even-with-weaker-fundamentals-10a4bae9?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-09 | Opinion | Closing the Racial Gap in Accredited Investing | https://www.wsj.com/opinion/closing-the-racial-gap-in-accredited-investing-37a159b3?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-09 | Apollo Elevates John Zito in CEO Succession Plan | https://www.wsj.com/finance/apollo-elevates-john-zito-in-ceo-succession-plan-31d955bc?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-09 | Tech, Media & Telecom Roundup: Market Talk | https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-168191db?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-09 | U.S. Treasury Yields Choppy After Fed Rate Hike | https://www.wsj.com/economy/central-banking/u-s-treasury-yields-fall-ahead-of-anticipated-25-basis-point-fed-interest-rate-hike-ab2ac4f0?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-09 | Fed Hikes Rates | https://www.wsj.com/finance/investing/fed-hikes-rates-6afa9e35?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-09 | U.S. Stocks Little Changed After Fed Hikes Rates, Hints at More Increases | https://www.wsj.com/finance/investing/u-s-stocks-little-changed-after-fed-hikes-rates-hints-at-more-increases-c5af6992?mod=rss_markets_main

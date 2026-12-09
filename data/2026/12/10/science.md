@@ -1,7 +1,9 @@
-# science — 2026-12-10 (Tokyo) — 41 items
+# science — 2026-12-10 (Tokyo) — 158 items
 # kind | source | published | title | link
 
 - institute | MIT News (research) | 2026-12-09 | How a soil microbe defends itself in a toxin-filled environment | https://news.mit.edu/2026/how-soil-microbe-defends-itself-toxin-filled-environment-1209
+- institute | MIT News (research) | 2026-12-09 | An AI sensor can tell from thin air when someone is taking an antidepressant | https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209
+- institute | MIT News (research) | 2026-12-09 | A new protocol “purifies” qubits to preserve their fragile states | https://news.mit.edu/2026/new-protocol-purifies-qubits-to-preserve-their-fragile-states-1209
 - institute | NIST news | 2026-12-09 | NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment | https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks
 - journal | Nature | 2026-12-08 | Daily briefing: Meet the people who shaped science in 2026 | https://www.nature.com/articles/d41586-026-04027-6
 - journal | Nature | 2026-12-09 | Breakthrough ‘metalens’ tech could transform medicine — and your phone | https://www.nature.com/articles/d41586-026-03962-8
@@ -11,13 +13,56 @@
 - journal | Nature | 2026-12-09 | Sperm ‘scissors’ help explain why mitochondria don’t have dad’s DNA | https://www.nature.com/articles/d41586-026-04004-z
 - journal | Nature | 2026-12-09 | The Patch Man | https://www.nature.com/articles/d41586-026-03528-8
 - journal | Nature | 2026-12-09 | Why some scientists leave the lab for finance | https://www.nature.com/articles/d41586-026-03460-x
+- journal | Nature | 2026-12-09 | Cut marks and a smashed skull reveal evidence of ancient elephant butchery | https://www.nature.com/articles/d41586-026-04029-4
+- journal | Nature | 2026-12-09 | Ancient DNA traces the origins of European dog breeds | https://www.nature.com/articles/d41586-026-03619-6
+- journal | Nature | 2026-12-09 | These are the top wild creatures living in people’s homes | https://www.nature.com/articles/d41586-026-03996-y
+- journal | Nature | 2026-12-09 | Author Correction: Domain-alteration chimeras rewire oncogenic complexes in prostate cancer | https://www.nature.com/articles/s41586-026-11492-6
+- journal | Nature | 2026-12-09 | Global warming will weaken ocean currents — could this make Europe colder? | https://www.nature.com/articles/d41586-026-03617-8
+- journal | Nature | 2026-12-09 | Peak crisis for Cuban science as power cuts bite | https://www.nature.com/articles/d41586-026-03457-6
+- journal | Nature | 2026-12-09 | Breakthrough in self-assembly process could usher in next-generation displays | https://www.nature.com/articles/d41586-026-03688-7
+- journal | Nature | 2026-12-09 | The Milky Way is blowing ‘superbubbles’ — vast map pinpoints dozens of them | https://www.nature.com/articles/d41586-026-03997-x
+- journal | Nature | 2026-12-09 | Quantum-photonic circuits made at chip size by combining materials | https://www.nature.com/articles/d41586-026-03933-z
+- journal | Nature | 2026-12-09 | Elephant carcass sheds light on early human tool-making and diet | https://www.nature.com/articles/d41586-026-03698-5
+- journal | Nature | 2026-12-09 | Superbubble breakout shapes the Milky Way and the Radcliffe Wave | https://www.nature.com/articles/s41586-026-11364-z
+- journal | Nature | 2026-12-09 | Lineages leading to European dog breeds diverged by the high Middle Ages | https://www.nature.com/articles/s41586-026-11383-w
+- journal | Nature | 2026-12-09 | Paralogue screens reveal RNF19A–RNF19B as redundant suppressors of tumour immunity | https://www.nature.com/articles/s41586-026-11404-8
+- journal | Nature | 2026-12-09 | Young donor extracellular vesicles enhance mRNA vaccination in aged mice | https://www.nature.com/articles/s41586-026-11131-0
+- journal | Nature | 2026-12-09 | Age-dependent cGAS–STING activation impairs microglial amyloid clearance | https://www.nature.com/articles/s41586-026-11362-1
+- journal | Nature | 2026-12-09 | Rapid global growth and intensification of dengue since 1990 | https://www.nature.com/articles/s41586-026-11419-1
+- journal | Nature | 2026-12-09 | Perovskite/silicon tandem solar modules for automotive photovoltaics | https://www.nature.com/articles/s41586-026-11296-8
+- journal | Nature | 2026-12-09 | Microscopic light-emitting diode integration by fluidic self-assembly | https://www.nature.com/articles/s41586-026-11402-w
+- journal | Nature | 2026-12-09 | Collateral mutagenesis funnels varied DNA damage types into signature SBS5 | https://www.nature.com/articles/s41586-026-11407-5
+- journal | Nature | 2026-12-09 | The safety and scalability trade-off over 20 years of autonomous driving | https://www.nature.com/articles/s41586-026-11374-x
+- journal | Nature | 2026-12-09 | Diffusion-limited redox catalysis in covalently constrained protein interfaces | https://www.nature.com/articles/s41586-026-11414-6
+- journal | Nature | 2026-12-09 | The oldest known elephant butchery event | https://www.nature.com/articles/s41586-026-11386-7
+- journal | Nature | 2026-12-09 | Phosphatidylethanolamine lipids secreted by CD8 + T cells mediate cytotoxic immunity | https://www.nature.com/articles/s41586-026-11400-y
+- journal | Nature | 2026-12-09 | The contribution of animal pollinators to world crops | https://www.nature.com/articles/s41586-026-11389-4
+- journal | Nature | 2026-12-09 | Electric and magnetic multipoles in g -wave altermagnet CrSb | https://www.nature.com/articles/s41586-026-11344-3
+- journal | Nature | 2026-12-09 | Multiscale wrinkling and folding dynamics in epithelial shells | https://www.nature.com/articles/s41586-026-11377-8
+- journal | Nature | 2026-12-09 | Polo-like kinase 3 restricts HIV-1 translation in resting CD4 + T cells | https://www.nature.com/articles/s41586-026-11412-8
+- journal | Nature | 2026-12-09 | Trans -branching controls polyubiquitin chain signalling in DNA replication | https://www.nature.com/articles/s41586-026-11384-9
+- journal | Nature | 2026-12-09 | Ordered Pyrin inflammasome assembly is licensed by regulated condensation | https://www.nature.com/articles/s41586-026-11408-4
+- journal | Nature | 2026-12-09 | FGF induces reversible oligodendrocyte disease states and myelin damage | https://www.nature.com/articles/s41586-026-11415-5
+- journal | Nature | 2026-12-09 | Attosecond interferometry of electron recollision in solutions | https://www.nature.com/articles/s41586-026-11387-6
+- journal | Nature | 2026-12-09 | Bridging the surgical gap in an FDA IDE transcontinental telesurgery trial | https://www.nature.com/articles/s41586-026-11441-3
 - journal | Nature Communications | 2026-12-09 | Synergizing strength and ductility via graded interfaces in machine-learning-selected eutectic alloys | https://www.nature.com/articles/s41467-026-80769-1
 - journal | Nature Communications | 2026-12-09 | Asymmetric synthesis of P -chiral phosphonates through copper(I)-catalyzed allylation | https://www.nature.com/articles/s41467-026-79983-8
 - journal | Nature Communications | 2026-12-09 | Multiple routes to red-shifted chlorophyll d -based photosynthesis | https://www.nature.com/articles/s41467-026-80215-2
+- journal | Nature Communications | 2026-12-09 | Dual inhibition of radical generation enables durable diatomic catalysts for acidic oxygen reduction | https://www.nature.com/articles/s41467-026-80100-y
 - news | New Scientist | 2026-12-09 | Don’t miss this bleak but inspiring documentary about the dangers of PFAS | https://www.newscientist.com/article/2601056-dont-miss-this-bleak-but-inspiring-documentary-about-the-dangers-of-pfas/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-09 | Birds that sing before dawn tend to be more promiscuous | https://www.newscientist.com/article/2603502-birds-that-sing-before-dawn-tend-to-be-more-promiscuous/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-09 | Early humans may have feasted on elephants 2.6 million years ago | https://www.newscientist.com/article/2603075-ancient-hominins-may-have-been-feasting-on-elephants-2-6-million-years-ago/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-09 | Are the bizarre multiplying grains in kefir a new kind of life? | https://www.newscientist.com/article/2591289-are-the-bizarre-multiplying-grains-in-kefir-a-new-kind-of-life/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-09 | Fruit fly maggots may be a vital part of wine-making | https://www.newscientist.com/article/2603572-fruit-fly-maggots-may-be-a-vital-part-of-winemaking/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-09 | Twisteddoodles on safety labels for gifts | https://www.newscientist.com/article/2603561-twisteddoodles-on-safety-labels-for-gifts/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-09 | Tom Gauld on a mysterious scientific gathering | https://www.newscientist.com/article/2603541-tom-gauld-on-a-mysterious-scientific-gathering/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-09 | AI companies aren’t to blame for the issues with encryption | https://www.newscientist.com/article/2603105-ai-companies-arent-to-blame-for-the-issues-with-encryption/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-09 | Is a cat-based warning system for earthquakes the future of seismology? | https://www.newscientist.com/article/2602790-feedback-1045/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-09 | This week’s new questions | https://www.newscientist.com/article/2602788-this-weeks-new-questions-375/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-09 | Why do we like images in black and white, but not other colour pairs? Part 2 | https://www.newscientist.com/article/2602786-why-do-we-like-images-in-black-and-white-but-not-other-colour-pairs-part-2/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-09 | Which senses are not experienced in dreams? | https://www.newscientist.com/article/2602785-which-senses-are-not-experienced-in-dreams/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-09 | What is the advantage of eggs over live births? | https://www.newscientist.com/article/2602784-what-is-the-advantage-of-eggs-over-live-births/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-09 | These illuminating books explore our misconceptions about biological sex | https://www.newscientist.com/article/2602780-these-illuminating-books-explore-our-misconceptions-about-biological-sex/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | Phys.org | 2026-12-09 | Helical defects in human RNA help control where RNA-editing enzymes bind | https://phys.org/news/2026-12-helical-defects-human-rna-enzymes.html
 - news | Phys.org | 2026-12-09 | Glass frog dads adjust their paternal care as clutch numbers rise | https://phys.org/news/2026-12-glass-frog-dads-adjust-paternal.html
 - news | Phys.org | 2026-12-09 | Immigrant and refugee children enjoy school lunches but face cultural and language barriers | https://phys.org/news/2026-12-immigrant-refugee-children-enjoy-school.html
@@ -36,7 +81,79 @@
 - news | Phys.org | 2026-12-09 | Simpler artificial enzyme nearly matches nature's speed at breaking down a damaging molecule | https://phys.org/news/2026-12-simpler-artificial-enzyme-nature-molecule.html
 - news | Phys.org | 2026-12-09 | UV-powered treatment breaks down two 'forever chemicals' in water at room temperature | https://phys.org/news/2026-12-uv-powered-treatment-chemicals-room.html
 - news | Phys.org | 2026-12-09 | RNA splicing research could transform the diagnosis and treatment of disease | https://phys.org/news/2026-12-rna-splicing-diagnosis-treatment-disease.html
+- news | Phys.org | 2026-12-09 | Why countries that rejected cluster munitions ban are acting like they signed it | https://phys.org/news/2026-12-countries-cluster-munitions.html
+- news | Phys.org | 2026-12-09 | Quantum entanglement between free electrons and photons generated for the first time | https://phys.org/news/2026-12-quantum-entanglement-free-electrons-photons.html
+- news | Phys.org | 2026-12-09 | Like humans, some baboons may enjoy learning | https://phys.org/news/2026-12-humans-baboons-enjoy.html
+- news | Phys.org | 2026-12-09 | I need a hero: Evaluating a 100-year-old framework for heroism | https://phys.org/news/2026-12-hero-year-framework-heroism.html
+- news | Phys.org | 2026-12-09 | Simply restoring biodiversity won't make ecosystems healthier, say researchers | https://phys.org/news/2026-12-simply-biodiversity-wont-ecosystems-healthier.html
+- news | Phys.org | 2026-12-09 | Caught red-handed! Neanderthals processed animal hides with red ocher at least 51,000 years ago | https://phys.org/news/2026-12-caught-red-neanderthals-animal-ocher.html
+- news | Phys.org | 2026-12-09 | Human settlement has lastingly transformed island ecosystems | https://phys.org/news/2026-12-human-settlement-island-ecosystems.html
+- news | Phys.org | 2026-12-09 | When switching off the lights isn't enough: The many ways households respond to energy price shocks | https://phys.org/news/2026-12-isnt-ways-households-energy-price.html
+- news | Phys.org | 2026-12-09 | The magic in the mundane: Children's everyday interaction powers word learning | https://phys.org/news/2026-12-magic-mundane-children-everyday-interaction.html
+- news | Phys.org | 2026-12-09 | Scientists provide in vivo evidence for the two-step substrate loading of box C/D snoRNPs | https://phys.org/news/2026-12-scientists-vivo-evidence-substrate-cd.html
+- news | Phys.org | 2026-12-09 | Citation 'sleeping beauties' turn up across science, patents and law | https://phys.org/news/2026-12-citation-beauties-science-patents-law.html
+- news | Phys.org | 2026-12-09 | The remarkable longevity of a Canadian wolf may offer lessons in how humans and wolves can coexist | https://phys.org/news/2026-12-remarkable-longevity-canadian-wolf-lessons.html
+- news | Phys.org | 2026-12-09 | Tracking ultrafast electrons with light and table salt | https://phys.org/news/2026-12-tracking-ultrafast-electrons-table-salt.html
+- news | Phys.org | 2026-12-09 | One form of a mineral that may carry water deep into Earth has about half the predicted seismic anisotropy | https://phys.org/news/2026-12-mineral-deep-earth-seismic-anisotropy.html
+- news | Phys.org | 2026-12-09 | What were the true origins of life on Earth? Lab experiment backs a protein-first explanation | https://phys.org/news/2026-12-true-life-earth-lab-protein.html
+- news | Phys.org | 2026-12-09 | Researchers take wild yeast beer from small batches to brewery tanks | https://phys.org/news/2026-12-wild-yeast-beer-small-batches.html
+- news | Phys.org | 2026-12-09 | How proteins know where to land on DNA, from viruses to human cells | https://phys.org/news/2026-12-proteins-dna-viruses-human-cells.html
+- news | Phys.org | 2026-12-09 | Pollinators increase the yield of nearly 90% of crops, study finds | https://phys.org/news/2026-12-pollinators-yield-crops.html
+- news | Phys.org | 2026-12-09 | Photosynthetic protein factories share striking family likeness | https://phys.org/news/2026-12-photosynthetic-protein-factories-family.html
+- news | Phys.org | 2026-12-09 | Loneliness and bullying among challenges facing children with additional needs in elementary schools | https://phys.org/news/2026-12-loneliness-bullying-children-additional-elementary.html
+- news | Phys.org | 2026-12-09 | Doubling the genome can help animals survive extreme environmental stress | https://phys.org/news/2026-12-genome-animals-survive-extreme-environmental.html
+- news | Phys.org | 2026-12-09 | No shopping around: We humans are more like foragers | https://phys.org/news/2026-12-humans-foragers.html
+- news | Phys.org | 2026-12-09 | How a soil microbe defends itself in a toxin-filled environment | https://phys.org/news/2026-12-soil-microbe-defends-toxin-environment.html
+- news | Phys.org | 2026-12-09 | Online review research shifts from broad questions of trust to what makes reviews credible | https://phys.org/news/2026-12-online-shifts-broad-credible.html
+- news | Phys.org | 2026-12-09 | Heat plus high humidity may have negative health impacts on bumble bees | https://phys.org/news/2026-12-high-humidity-negative-health-impacts.html
+- news | Phys.org | 2026-12-09 | DNA rewrites the history of dogs: The roots of modern breeds trace back to the Middle Ages | https://phys.org/news/2026-12-dna-rewrites-history-dogs-roots.html
+- news | Phys.org | 2026-12-09 | NIR single-photon sources created at preselected locations mark a new step toward quantum communication | https://phys.org/news/2026-12-nir-photon-sources-preselected-quantum.html
+- news | Phys.org | 2026-12-09 | Radio telescopes catch plasma clumps colliding in a black hole jet | https://phys.org/news/2026-12-radio-telescopes-plasma-clumps-colliding.html
+- news | Phys.org | 2026-12-09 | Human-AI teams strike the best balance of creativity and variety in story experiment | https://phys.org/news/2026-12-human-ai-teams-creativity-variety.html
+- news | Phys.org | 2026-12-09 | tRNA deficiency causes thermo-sensitive genic male sterility in rice | https://phys.org/news/2026-12-trna-deficiency-thermo-sensitive-genic.html
+- news | Quanta Magazine | 2026-12-09 | AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem | https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/
+- news | Science (news) | 2026-12-09 | Math teacher heads to Congress—with former students as part of his team | https://www.science.org/content/article/math-teacher-heads-congress-former-students-part-his-team
+- news | Science (news) | 2026-12-09 | A new way to monitor the atmosphere takes flight | https://www.science.org/content/article/new-way-monitor-atmosphere-takes-flight
+- news | Science (news) | 2026-12-09 | New far-right state government could shake up German research | https://www.science.org/content/article/new-far-right-state-government-could-shake-german-research
 - news | Science (news) | 2026-12-09 | Small brains, big skills: How human ancestors butchered an elephant nearly 3 million years ago | https://www.science.org/content/article/small-brains-big-skills-how-human-ancestors-butchered-elephant-nearly-3-million-years
+- journal | Science Advances | 2026-12-09 | Chemical diversity promotes ecosystem function in freshwater ecosystems | https://www.science.org/doi/abs/10.1126/sciadv.aef1933?af=R
+- journal | Science Advances | 2026-12-09 | Engineered amphiregulin promotes tissue healing via dual regenerative and immunomodulatory actions in tissue-resident nonimmune cells | https://www.science.org/doi/abs/10.1126/sciadv.aef5465?af=R
+- journal | Science Advances | 2026-12-09 | Context-dependent motor choice feedback underlying decision-related signals in sensory cortices | https://www.science.org/doi/abs/10.1126/sciadv.aeg0525?af=R
+- journal | Science Advances | 2026-12-09 | CI chondrite carbonates record redox-controlled fluid evolution | https://www.science.org/doi/abs/10.1126/sciadv.aeg2831?af=R
+- journal | Science Advances | 2026-12-09 | Conditioned pain modulation recruits the descending pain modulatory system to inhibit spinal activity | https://www.science.org/doi/abs/10.1126/sciadv.aeh0608?af=R
+- journal | Science Advances | 2026-12-09 | Enhanced light-matter coupling and nonlinearities of moiré excitons from a bound state in the continuum | https://www.science.org/doi/abs/10.1126/sciadv.aeh1594?af=R
+- journal | Science Advances | 2026-12-09 | HOXA9 reinforces chromatin boundary insulation to maintain leukemia-associated genome architecture | https://www.science.org/doi/abs/10.1126/sciadv.aeh2302?af=R
+- journal | Science Advances | 2026-12-09 | An evolutionarily conserved genetic program patterns root ground tissue across angiosperms | https://www.science.org/doi/abs/10.1126/sciadv.aeh5091?af=R
+- journal | Science Advances | 2026-12-09 | Effects of cholesterol modulation on cisplatin-induced hearing loss | https://www.science.org/doi/abs/10.1126/sciadv.aeh5764?af=R
+- journal | Science Advances | 2026-12-09 | Beyond distance: Mobility neural embeddings reveal visible and invisible barriers in urban space | https://www.science.org/doi/abs/10.1126/sciadv.aeh6518?af=R
+- journal | Science Advances | 2026-12-09 | A chemical landscape of fear shapes genotype-specific diel vertical migration in Daphnia | https://www.science.org/doi/abs/10.1126/sciadv.aeh9906?af=R
+- journal | Science Advances | 2026-12-09 | LHb epoxyeicosatrienoic acid deficiency links plasma lipids to microglial-driven negative affect in alcohol withdrawal | https://www.science.org/doi/abs/10.1126/sciadv.aei2597?af=R
+- journal | Science Advances | 2026-12-09 | Mechanical remodeling of the cellulose network controls growth direction in plant cells | https://www.science.org/doi/abs/10.1126/sciadv.aei4655?af=R
+- journal | Science Advances | 2026-12-09 | NINJ1 mediates lysis of Mycobacterium tuberculosis–infected human macrophages | https://www.science.org/doi/abs/10.1126/sciadv.aei8773?af=R
+- journal | Science Advances | 2026-12-09 | Millisecond rescue of transient metastable ozone in alkaline water oxidation | https://www.science.org/doi/abs/10.1126/sciadv.aei9281?af=R
+- journal | Science Advances | 2026-12-09 | Mechanics-tailored optical fiber knots enable cross-talk–suppressed intelligent tactile interfaces | https://www.science.org/doi/abs/10.1126/sciadv.aej0055?af=R
+- journal | Science Advances | 2026-12-09 | Direct evidence for ochre-assisted hide processing by northern Neanderthals | https://www.science.org/doi/abs/10.1126/sciadv.aej0132?af=R
+- journal | Science Advances | 2026-12-09 | Hydrogen-bond configurational entropy modulation enables kinetic–thermodynamic synergy for low-temperature aqueous K-ion batteries | https://www.science.org/doi/abs/10.1126/sciadv.aej0320?af=R
+- journal | Science Advances | 2026-12-09 | Extracellular fluid viscosity regulates cancer cell invasion via KCC4-dependent signaling | https://www.science.org/doi/abs/10.1126/sciadv.aej1667?af=R
+- journal | Science Advances | 2026-12-09 | Clinically compatible piezoelectric gauze for self-powered active wound healing | https://www.science.org/doi/abs/10.1126/sciadv.aej3957?af=R
+- journal | Science Advances | 2026-12-09 | Faces and bodies are increasingly integrated along the visual hierarchy in humans and deep neural networks | https://www.science.org/doi/abs/10.1126/sciadv.aej4230?af=R
+- journal | Science Advances | 2026-12-09 | A two-year 3D prediction of ENSO using physically constrained deep learning with climate-mode interactions | https://www.science.org/doi/abs/10.1126/sciadv.aej4669?af=R
+- journal | Science Advances | 2026-12-09 | Continental assembly intensified desert nitrogen depletion during the Phanerozoic | https://www.science.org/doi/abs/10.1126/sciadv.aek2452?af=R
+- journal | Science Advances | 2026-12-09 | Magnetosensitivity of amphibian morphological pigmentation is light and eye dependent and consistent with the radical pair mechanism | https://www.science.org/doi/abs/10.1126/sciadv.aek3185?af=R
+- journal | Science Advances | 2026-12-09 | Spatial liquid-metal programming in single fibers for junction-free electronic textiles | https://www.science.org/doi/abs/10.1126/sciadv.aek3971?af=R
+- journal | Science Advances | 2026-12-09 | Endocrine engineering generates superprecocious surrogate recipients for rapid generation turnover | https://www.science.org/doi/abs/10.1126/sciadv.aek4466?af=R
+- journal | Science Advances | 2026-12-09 | Toward high-resolution hyperpolarized NMR on benchtops | https://www.science.org/doi/abs/10.1126/sciadv.aek9992?af=R
+- journal | Science Advances | 2026-12-09 | Cyclodextrin-scaffolded covalent organic framework membranes for efficient desalination | https://www.science.org/doi/abs/10.1126/sciadv.aek9997?af=R
+- journal | Science Advances | 2026-12-09 | Turnover structures of an alkyne substrate-bound nitrogenase | https://www.science.org/doi/abs/10.1126/sciadv.ael2117?af=R
+- journal | Science Advances | 2026-12-09 | A microcircuit model for initiation and reward-dependent termination of hippocampal replay | https://www.science.org/doi/abs/10.1126/sciadv.aef4346?af=R
+- journal | Science Advances | 2026-12-09 | Hydration-shell dynamics of sodium and water in anisotropic gelatin hydrogels revealed by quadrupolar NMR and molecular dynamics | https://www.science.org/doi/abs/10.1126/sciadv.aej5063?af=R
+- journal | Science Advances | 2026-12-09 | Electrically tunable interfacial thermal conduction via electronic structure engineering in Au/Bi1-xSbx topological insulators | https://www.science.org/doi/abs/10.1126/sciadv.aej2523?af=R
+- journal | Science Advances | 2026-12-09 | Adaptive peritumoral inhibitory GABAergic circuitry restrains glioblastoma progression through tumor-cell GABABR signaling | https://www.science.org/doi/abs/10.1126/sciadv.aed9754?af=R
+- journal | Science Advances | 2026-12-09 | Strain patterning of flexomagnetism | https://www.science.org/doi/abs/10.1126/sciadv.aeg7141?af=R
+- journal | Science Advances | 2026-12-09 | In vitro dormancy models improve ability to predict treatment response in severe marmoset tuberculosis lesions | https://www.science.org/doi/abs/10.1126/sciadv.aei7802?af=R
+- journal | Science Advances | 2026-12-09 | Structural basis and spectral engineering of the nonvisual mosquito opsin OPN3 for optogenetic control | https://www.science.org/doi/abs/10.1126/sciadv.aei1951?af=R
+- journal | Science Advances | 2026-12-09 | An HDAC6-SSAT2 axis couples lysine salvage to acetylation-dependent protein degradation | https://www.science.org/doi/abs/10.1126/sciadv.aek2475?af=R
+- journal | Science Advances | 2026-12-09 | Fear the smell: Calculating survival risk in lake ecosystems | https://www.science.org/doi/abs/10.1126/sciadv.aeo3711?af=R
 - news | ScienceDaily top science | 2026-12-09 | James Webb reveals the surprisingly rocky past of giant gas planets | https://www.sciencedaily.com/releases/2026/12/261207182456.htm
 - news | ScienceDaily top science | 2026-12-09 | Mysterious snake collected in 1965 turns out to be an entirely new species | https://www.sciencedaily.com/releases/2026/12/261207182458.htm
 - news | ScienceDaily top science | 2026-12-09 | Meat-eating dinosaurs may have eaten very differently than we thought | https://www.sciencedaily.com/releases/2026/12/261207182501.htm

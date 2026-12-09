@@ -1,4 +1,4 @@
-# culture — 2026-12-10 (Tokyo) — 52 items
+# culture — 2026-12-10 (Tokyo) — 92 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-09 | The 9 best dating apps for women in 2026, tested and ranked | https://mashable.com/roundup/best-dating-apps-women-2026-tested-ranked
@@ -34,6 +34,26 @@
 - news | Mashable | 2026-12-09 | Netflix Pride and Prejudice creator irks Austen fans with Wickham hot take | https://mashable.com/entertainment/pride-and-prejudice-wickham-dolly-alderton-threads
 - news | Mashable | 2026-12-09 | Upgrade your WFH lunch game: Save 40% on CHEF iQ smart cooking appliances with voucher code | https://mashable.com/tech/dec-9-chef-iq-holidays-deal
 - news | Mashable | 2026-12-09 | Build an unbeatable deck with this discounted Pokémon TCG Mega Evolution—Chaos Rising Booster Display | https://mashable.com/life/dec-9-pokemon-tcg-mega-evolution-chaos-rising-booster-display-deal
+- news | Mashable | 2026-12-09 | Target has select Lego sets for 40% off today only — but theyre selling out fast | https://mashable.com/life/dec-9-target-lego-deal-of-the-day
+- news | Mashable | 2026-12-09 | Starbucks is giving away 9,900 Glass Bearista Ornaments for free: How to claim | https://mashable.com/life/starbucks-for-life-2026-free-glass-bearista-ornament-how-to-claim
+- news | Mashable | 2026-12-09 | The Bluetti Elite 200 mini is designed for home power backup, and its on sale for over $130 off | https://mashable.com/tech/dec-9-bluetti-elite-200-mini-deal
+- news | Mashable | 2026-12-09 | Amazon is giving out free $30 credits for spoiling your pets — how to claim yours | https://mashable.com/life/dec-9-pet-products-amazon-credit-deal
+- news | Mashable | 2026-12-09 | Build your own Rick and Morty Butter Bot for the holidays for 20% off | https://mashable.com/life/dec-9-rick-and-morty-butter-bot-deal
+- news | Mashable | 2026-12-09 | Headspace is offering 30% off gift subscriptions starting Dec. 15 | https://mashable.com/life/dec-9-headspace-deal
+- news | Mashable | 2026-12-09 | GTA 6 Update 930.087.001: Everything that was fixed on Dec. 8 | https://mashable.com/tech/gta-grand-theft-auto-6-patch-notes-december-8
+- news | Mashable | 2026-12-09 | Krispy Kreme’s $1 Original Glazed dozen is back: How to claim with promo code | https://mashable.com/life/krispy-kreme-day-of-the-dozens-1-dollar-glazed-dozen-promo-code
+- news | Mashable | 2026-12-09 | GTA 6 has a deeply disturbing chapter 2 mission hidden in plain sight | https://mashable.com/entertainment/gta-grand-theft-auto-6-missing-tourists-mission-chapter-2
+- news | Mashable | 2026-12-09 | Is Outlook down? Microsoft reports Outlook outage, email errors. | https://mashable.com/tech/microsoft-outlook-outage-dec-9
+- news | Mashable | 2026-12-09 | Just hours left to snag Beats Studio Pro on sale for under $130 | https://mashable.com/tech/dec-9-beats-studio-pro-deal
+- news | Mashable | 2026-12-09 | Bravoholics, assemble! How to shop Targets exclusive Bravo collection presale | https://mashable.com/life/dec-9-target-bravo-collection-presale-how-to-buy
+- news | Mashable | 2026-12-09 | LELOs Cyber Monday sale ends in 20 hours — shop now to get 50% off, plus a free toy | https://mashable.com/life/dec-9-lelo-cyber-monday-sale
+- news | Mashable | 2026-12-09 | Microsofts warning about secret AI language neuralese is less scary than it sounds | https://mashable.com/tech/microsoft-warns-ai-communicating-in-secret-language
+- news | Mashable | 2026-12-09 | iOS 27.3 leak reveals ChatGPT, Claude could be coming to Apple HomeView soon | https://mashable.com/tech/ios-27-3-leak-reveals-chatgpt-claude-coming-to-apple-homeview
+- news | Mashable | 2026-12-09 | Spaceballs sequel trailer perfectly parodies Dune | https://mashable.com/entertainment/spaceballs-the-new-one-trailer-dune
+- news | Mashable | 2026-12-09 | New guardrails for violent conversations with ChatGPT | https://mashable.com/tech/chatgpt-violent-chat-interventions-openai
+- news | Mashable | 2026-12-09 | Dropout turns prank calls into a game show with Spam Likely | https://mashable.com/entertainment/dropout-spam-likely-trailer
+- news | Mashable | 2026-12-09 | A $54 lobster salad has sparked a surprisingly heated debate about manners | https://mashable.com/life/nicky-hilton-nanny-lobster-salad-internet-debate
+- news | Mashable | 2026-12-09 | Facebook is testing out a Repost button like Instagram | https://mashable.com/tech/facebook-is-testing-out-a-repost-button
 - news | Polygon | 2026-12-09 | The Status of Every 2025 Game Awards Reveal, One Year Later | https://www.polygon.com/game-awards-2025-every-announcement-one-year-later/
 - news | Polygon | 2026-12-09 | Sonic the Hedgehog 4 Gets First Official Trailer With a Surprise Time-Travel Twist | https://www.polygon.com/sonic-the-hedgehog-4-trailer-metal-sonic-sonic-cd/
 - news | Polygon | 2026-12-09 | Should you buy Eddie's NFT in GTA 6? | https://www.polygon.com/gta-6-nft-eddie-acosta-say-yes-to-yield-should-you-buy-grand-theft-auto/
@@ -44,6 +64,16 @@
 - news | Polygon | 2026-12-09 | Coyote vs. Acme Officially Sets New Streaming Home on Paramount Plus | https://www.polygon.com/coyote-vs-acme-streaming-release-date-paramount-plus/
 - news | Polygon | 2026-12-09 | Persona 6 Shows Signs of Life Days Before Rumored Game Awards Reveal | https://www.polygon.com/persona-6-steam-update-the-game-awards-2026-reveal-rumor/
 - news | Polygon | 2026-12-09 | Frank Alvarez is a Gamer Dad - Pokemon is for Kids | https://www.polygon.com/video/frank-alvarez-is-a-gamer-dad-pokemon-is-for-kids/
+- news | Polygon | 2026-12-09 | Cyberpunk 2077's Latest Update Finally Gives Modders Their Credit | https://www.polygon.com/cyberpunk-2077-cd-projekt-red-adds-modders-to-credits/
+- news | Polygon | 2026-12-09 | Marathon Officially Resurges on Steam as Fans Rave About New Update | https://www.polygon.com/marathon-50k-players-symbiosis-update/
+- news | Polygon | 2026-12-09 | All Vice Beach standout vehicles in GTA 6 | https://www.polygon.com/gta-6-standout-vehicles-vice-beach-locations-list-grand-theft-auto/
+- news | Polygon | 2026-12-09 | What time does the Silksong Sea of Sorrow DLC release in your time zone? | https://www.polygon.com/silksong-sea-of-sorrow-dlc-release-time-est-pst/
+- news | Polygon | 2026-12-09 | Dazzling Decorations Habitat Dex list for Pokémon Pokopia DLC | https://www.polygon.com/pokemon-pokopia-dazzling-decorations-dlc-habitat-dex-list-requirements/
+- news | Polygon | 2026-12-09 | Amazon’s Mass Effect Series Officially Locks In Multi-Season Plan | https://www.polygon.com/mass-effect-amazon-tv-show-two-seasons-greg-rucka/
+- news | Polygon | 2026-12-09 | All cooking recipes and skill upgrades in Pokémon Pokopia | https://www.polygon.com/pokemon-pokopia-cooking-recipes-skill-upgrades-ingredients/
+- news | Polygon | 2026-12-09 | 3 Reasons Final Fantasy 17 Won't Show Up at The Game Awards 2026 | https://www.polygon.com/final-fantasy-17-game-awards-tga-2026/
+- news | Polygon | 2026-12-09 | 2025's $960 Million Gaming Blockbuster Is Officially Leaving Peacock | https://www.polygon.com/minecraft-movie-streaming-leaving-peacock-december-2026/
+- news | Polygon | 2026-12-09 | Steam Officially Makes 9/10 Wild West Shooter Free to Keep Forever | https://www.polygon.com/call-of-juarez-gunslinger-free-steam-december-2026/
 - news | Rolling Stone | 2026-12-09 | The 25 Best Country and Americana Albums of 2026 | https://www.rollingstone.com/music/music-country-lists/best-country-albums-of-2026-1235657585/
 - news | Rolling Stone | 2026-12-09 | Michael McDonald Can’t Believe He’s Part of ‘GTA VI’: ‘Closest Thing to a Hit I’ve Had in a While’ | https://www.rollingstone.com/music/music-features/michael-mcdonald-interview-song-in-grand-theft-auto-game-1235672177/
 - news | Rolling Stone | 2026-12-09 | ‘Avengers: Doomsday’ Directors: Pretty, Pretty Please Don’t Spoil Our Movie | https://www.rollingstone.com/tv-movies/tv-movie-news/avengers-doomsday-directors-dont-spoil-movie-1235672694/
@@ -53,3 +83,13 @@
 - news | Rolling Stone | 2026-12-09 | AOC Isn’t Running for President. Progressives Shouldn’t Despair | https://www.rollingstone.com/politics/politics-features/aoc-president-progressives-1235672704/
 - news | Rolling Stone | 2026-12-09 | Library of Congress Adds ‘Avengers,’ ‘Moulin Rouge,’ ‘9 to 5’ to National Film Registry | https://www.rollingstone.com/tv-movies/tv-movie-news/national-film-registry-avengers-stand-by-me-9-to-5-1235672714/
 - news | Rolling Stone | 2026-12-09 | Remember Beatle Boots? Paul McCartney Toasts the Footwear Phenomenon in ‘Chelsea Boots’ Video | https://www.rollingstone.com/music/music-news/paul-mccartney-chelsea-boots-music-video-1235672716/
+- news | Rolling Stone | 2026-12-09 | New Doc Exposes Goal of Andrew Tate’s War Room: ‘Penetrating the Elite’ | https://www.rollingstone.com/culture/culture-features/andrew-tate-toxic-empire-documentary-1235664410/
+- news | Rolling Stone | 2026-12-09 | Journey Drummer Deen Castronovo Leaves Band: ‘Music Will Always Be a Part of My Life’ | https://www.rollingstone.com/music/music-news/journey-drummer-deen-castronovo-leaves-band-1235672824/
+- news | Rolling Stone | 2026-12-09 | Andrew Tate Hit With New Charges by British Prosecutors | https://www.rollingstone.com/culture/culture-news/andrew-tate-new-charges-manosphere-influencer-uk-courts-1235672893/
+- news | Rolling Stone | 2026-12-09 | They Bought Fyre Fest as a Joke. Now It’s a Real Festival Again | https://www.rollingstone.com/music/music-news/fyre-festival-returns-new-owners-fiji-2027-1235672773/
+- news | Rolling Stone | 2026-12-09 | Princess Diana’s ‘Revenge Dress’ Fetches $5.8 Million at Auction | https://www.rollingstone.com/culture/culture-news/princess-diana-revenge-dress-auction-1235672872/
+- news | Rolling Stone | 2026-12-09 | Melissa McCarthy to Be Honored With Golden Globes’ Carol Burnett Award | https://www.rollingstone.com/tv-movies/tv-movie-news/melissa-mccarthy-golden-globes-carol-burnett-award-1235672920/
+- news | Rolling Stone | 2026-12-09 | Ben Affleck, Matt Damon, Food Network Team for Dunkin’ Donuts Series | https://www.rollingstone.com/tv-movies/tv-movie-news/ben-affleck-matt-damon-dunkin-donuts-series-food-network-1235672908/
+- news | Rolling Stone | 2026-12-09 | See Rick Moranis’ Hilarious Return to the Screen in ‘Spaceballs: The New One’ Trailer | https://www.rollingstone.com/tv-movies/tv-movie-news/spaceballs-the-new-one-trailer-rick-moranis-mel-brooks-1235672977/
+- news | Rolling Stone | 2026-12-09 | Comics Legend Grant Morrison Explains How Frank Miller Changed Pop Culture | https://www.rollingstone.com/tv-movies/tv-movie-features/frank-miller-death-grant-morrison-interview-batman-1235672997/
+- news | Rolling Stone | 2026-12-09 | Katseye’s Sophia Laforteza Details Return to Stage: ‘I Can’t Wait to See Your Beautiful Faces’ | https://www.rollingstone.com/music/music-news/katseye-sophia-laforteza-return-to-stage-lollapalooza-india-1235672981/

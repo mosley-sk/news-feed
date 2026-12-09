@@ -1,9 +1,11 @@
-# biology — 2026-12-10 (Tokyo) — 28 items
+# biology — 2026-12-10 (Tokyo) — 49 items
 # kind | source | published | title | link
 
 - preprint | bioRxiv bioengineering | 2026-12-09 | DynamicsNet: A generalizable neural network for estimating human motion dynamics from kinematics across daily and athletic activities | https://www.biorxiv.org/content/10.64898/2026.12.05.771653v1?rss=1
 - preprint | bioRxiv bioengineering | 2026-12-09 | Quantitative phase imaging beyond 1 mm in bulk tissue with near-infrared scanning-qOBM and optical clearing | https://www.biorxiv.org/content/10.64898/2026.12.05.771620v1?rss=1
 - preprint | bioRxiv bioengineering | 2026-12-09 | Efficient search brings accessible protein design to the laptop | https://www.biorxiv.org/content/10.64898/2026.12.06.771165v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-09 | PhyloCodon learns evolutionary constraints on synonymous codon choice | https://www.biorxiv.org/content/10.64898/2026.12.06.771670v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-09 | Modular Engineering of Saccharomyces boulardii toward Programmable Immunotherapy | https://www.biorxiv.org/content/10.64898/2026.12.05.771087v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-09 | Functional connectome individuality manifests as hierarchical expression and idiosyncratic fingerprints | https://www.biorxiv.org/content/10.64898/2026.12.01.770674v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-09 | Differential associations of human dopamine D1 and D2 receptors with working memory and episodic long-term memory | https://www.biorxiv.org/content/10.64898/2026.12.07.772030v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-09 | The loss of neutrophils leads to cognitive impairment in female mice after stroke | https://www.biorxiv.org/content/10.64898/2026.12.07.771938v1?rss=1
@@ -29,3 +31,22 @@
 - preprint | bioRxiv neuroscience | 2026-12-09 | Aging shifts hippocampal synapse phagocytosis from astrocytes to microglia | https://www.biorxiv.org/content/10.64898/2026.12.05.771603v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-09 | Delay-compensated distributed coordination across brain areas reconciles functional specialization and brain-wide representations | https://www.biorxiv.org/content/10.64898/2026.12.06.771751v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-09 | Gaming or practice? A lifespan study of a hidden-object game | https://www.biorxiv.org/content/10.64898/2026.12.05.771643v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Macrophage-mediated neuroinvasion by Francisella tularensis elicits neuroinflammation and behavioral alterations | https://www.biorxiv.org/content/10.64898/2026.12.07.772106v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Shared Slow-Wave State Coding with Distinct Traveling-Wave Reorganization Across Three Anesthetic Conditions in Non-human Primates | https://www.biorxiv.org/content/10.64898/2026.12.08.772141v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Acute effects of psilocybin on serotonin-enriched functional connectivity in the human brain | https://www.biorxiv.org/content/10.64898/2026.12.08.772457v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Activating and inhibitory phosphorylation of glycogen synthase kinase-3 in the Tg2576 mouse model of Alzheimer's disease | https://www.biorxiv.org/content/10.64898/2026.12.07.772094v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Adult-onset Purkinje cell degeneration drives progressive ataxia, tremor, and dystonia with regional vulnerability in mice | https://www.biorxiv.org/content/10.64898/2026.12.07.772019v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Astrocytes constrain neuronal ensembles encoding sensory modalities | https://www.biorxiv.org/content/10.64898/2026.12.07.772021v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | SPP1-high microglia track lower astrocytic synaptic gene expression in schizophrenia | https://www.biorxiv.org/content/10.64898/2026.12.07.772110v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Spatial characterization of immune cell rewiring by TLR 7-targeting nanoparticle immunotherapy underlying response and resistance in glioma models | https://www.biorxiv.org/content/10.64898/2026.12.08.772389v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Whose outcome and how reliable: Dissociating agency and reliability in the perception of action outcomes | https://www.biorxiv.org/content/10.64898/2026.12.06.771463v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Decoding neural dynamics of respiratory interoception | https://www.biorxiv.org/content/10.64898/2026.12.07.771891v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | A mechanistic model for neuronal regulation of arteriolar blood flow in the mouse brain | https://www.biorxiv.org/content/10.64898/2026.12.07.771951v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Unsupervised Neuronal Matching with Spontaneous Neuronal Activity | https://www.biorxiv.org/content/10.64898/2026.12.07.771768v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Geometric content of visual form representations across development. | https://www.biorxiv.org/content/10.64898/2026.12.07.771867v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Higher-order statistics enable the perceptual separation of concurrent sound textures | https://www.biorxiv.org/content/10.64898/2026.12.07.772067v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | A standardized anatomical atlas of human brain ultrasound | https://www.biorxiv.org/content/10.64898/2026.12.07.770001v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Endothelial chemokine decoy ACKR1 mitigates no-reflow by suppressing inflammatory microthrombosis in ischemic stroke | https://www.biorxiv.org/content/10.64898/2026.12.07.772119v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Striatal Morpho-Electric Diversity Transcends Dopamine D1/D2 Receptor Identity | https://www.biorxiv.org/content/10.64898/2026.12.07.772122v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Beta-frequency subthalamic deep brain stimulation enhances cortical beta oscillations, slows responses and improves response control | https://www.biorxiv.org/content/10.64898/2026.12.08.772193v1?rss=1
+- journal | eLife | 2026-12-09 | Neurotrophin-3 produced by motor neurons non-cell autonomously regulates the development of pre-motor interneurons in the mouse developing spinal cord | https://elifesciences.org/articles/110788

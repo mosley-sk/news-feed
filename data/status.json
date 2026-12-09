@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T16:24:06.632967+00:00",
- "newItems": 466,
+ "updated": "2026-12-09T21:52:11.651705+00:00",
+ "newItems": 536,
  "feeds": 105,
  "failing": 0,
  "results": [
@@ -10,8 +10,8 @@
    "section": "world",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "entries": 36,
-   "kept": 36,
+   "entries": 37,
+   "kept": 37,
    "error": null,
    "http": 200
   },
@@ -43,7 +43,7 @@
    "section": "world",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
    "ok": true,
-   "entries": 57,
+   "entries": 56,
    "kept": 40,
    "error": null,
    "http": 200
@@ -384,8 +384,8 @@
    "section": "tech",
    "url": "https://hnrss.org/frontpage?points=200",
    "ok": true,
-   "entries": 17,
-   "kept": 17,
+   "entries": 10,
+   "kept": 10,
    "error": null,
    "http": 200
   },
@@ -406,7 +406,7 @@
    "section": "tech",
    "url": "https://openai.com/news/rss.xml",
    "ok": true,
-   "entries": 1451,
+   "entries": 1453,
    "kept": 40,
    "error": null,
    "http": 200
@@ -428,7 +428,7 @@
    "section": "tech",
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
-   "entries": 931,
+   "entries": 932,
    "kept": 40,
    "error": null,
    "http": 200
@@ -483,8 +483,8 @@
    "section": "science",
    "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
    "ok": true,
-   "entries": 80,
-   "kept": 40,
+   "entries": 38,
+   "kept": 38,
    "error": null,
    "http": 200
   },
@@ -659,7 +659,7 @@
    "section": "biology",
    "url": "https://elifesciences.org/rss/recent.xml",
    "ok": true,
-   "entries": 50,
+   "entries": 100,
    "kept": 40,
    "error": null,
    "http": 200
@@ -846,8 +846,8 @@
    "section": "space",
    "url": "https://spacenews.com/feed/",
    "ok": true,
-   "entries": 12,
-   "kept": 12,
+   "entries": 13,
+   "kept": 13,
    "error": null,
    "http": 200
   },
