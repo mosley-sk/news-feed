@@ -1,4 +1,4 @@
-# science — 2026-12-09 (Tokyo) — 412 items
+# science — 2026-12-09 (Tokyo) — 428 items
 # kind | source | published | title | link
 
 - institute | MIT News (research) | 2026-11-09 | A single AI model simulates the behavior of many substances, from sliding sand to folding proteins | https://news.mit.edu/2026/single-ai-model-simulates-many-substances-behavior-1109
@@ -41,6 +41,7 @@
 - institute | MIT News (research) | 2026-12-07 | Physicists “squeeze” the largest object yet, approaching a quantum state | https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207
 - institute | MIT News (research) | 2026-12-07 | Timely, far-reaching theta waves help organize cognition, study shows | https://news.mit.edu/2026/timely-far-reaching-theta-waves-help-organize-cognition-1207
 - institute | MIT News (research) | 2026-12-09 | Designing deep-learning models that require less memory and power when deployed | https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209
+- institute | MIT News (research) | 2026-12-09 | A better way to identify unknown molecules | https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209
 - institute | MIT News (research) | 2026-12-09 | Data centers can produce pollution that is detectable from space, MIT study finds | https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208
 - institute | NIST news | 2026-02-17 | Announcing the "AI Agent Standards Initiative" for Interoperable and Secure Innovation | https://www.nist.gov/news-events/news/2026/02/announcing-ai-agent-standards-initiative-interoperable-and-secure
 - institute | NIST news | 2026-02-19 | 2 Health Care Organizations Will Receive 2025 Baldrige National Quality Awards | https://www.nist.gov/news-events/news/2026/02/2-health-care-organizations-will-receive-2025-baldrige-national-quality
@@ -122,6 +123,7 @@
 - journal | Nature | 2026-12-08 | The world is facing a critical shortage of metals — these rock-eating microbes could help | https://www.nature.com/articles/d41586-026-03961-9
 - journal | Nature | 2026-12-08 | Accelerating extinction risk for reef-building corals | https://www.nature.com/articles/d41586-026-03618-7
 - journal | Nature | 2026-12-08 | Author Correction: Estimation and mapping of the missing heritability of human phenotypes | https://www.nature.com/articles/s41586-026-11508-1
+- journal | Nature | 2026-12-09 | AI’s water use is colossal — scientists are now revealing just how big | https://www.nature.com/articles/d41586-026-04017-8
 - journal | Nature Communications | 2026-12-08 | Mechanism of the hydrated-electron generation from organic chromophores in bulk and at the air-water interface | https://www.nature.com/articles/s41467-026-80465-0
 - journal | Nature Communications | 2026-12-08 | Author Correction: Viruses hijack FPN1 to disrupt iron withholding and suppress host defense | https://www.nature.com/articles/s41467-026-79195-0
 - journal | Nature Communications | 2026-12-08 | Encoding local error signals by breaking the balance of excitation and inhibition | https://www.nature.com/articles/s41467-026-79423-7
@@ -131,6 +133,13 @@
 - journal | Nature Communications | 2026-12-08 | Author Correction: The conserved human astrovirus-receptor interface reveals a targetable vulnerability for antiviral development | https://www.nature.com/articles/s41467-026-80636-z
 - journal | Nature Communications | 2026-12-09 | Electrochemical switching of infrared radiative rectification for dynamic unidirectional thermoregulation films | https://www.nature.com/articles/s41467-026-80250-z
 - journal | Nature Communications | 2026-12-09 | Dimeric arsenic-sulfur prodrug nanoassemblies maximize stability and antitumor activity | https://www.nature.com/articles/s41467-026-80196-2
+- journal | Nature Communications | 2026-12-09 | Experimental observation of milliradian-resolved metasurface angular multiplexing | https://www.nature.com/articles/s41467-026-80012-x
+- journal | Nature Communications | 2026-12-09 | DYRK1A lactylation-driven feedback loop promotes chemotherapy resistance in esophageal cancer | https://www.nature.com/articles/s41467-026-80156-w
+- journal | Nature Communications | 2026-12-09 | Kinetic stabilization of weakly-coordinating inks toward industrial-scale fabrication of lead halide perovskites | https://www.nature.com/articles/s41467-026-79868-w
+- journal | Nature Communications | 2026-12-09 | Decoding structural dynamics of the reversible butterfly-to-crown isomerization in atomically precise Au 9 clusters | https://www.nature.com/articles/s41467-026-80123-5
+- journal | Nature Communications | 2026-12-09 | Pedunculopontine input to the basal ganglia controls locomotion and relieves motor symptoms in a mouse model of Parkinson’s disease | https://www.nature.com/articles/s41467-026-79909-4
+- journal | Nature Communications | 2026-12-09 | Structural mechanisms of monoamine reuptake inhibition by three classes of antidepressants | https://www.nature.com/articles/s41467-026-79777-y
+- journal | Nature Communications | 2026-12-09 | DSCAM preserves neuronal order during radial migration by antagonizing N-cadherin adhesion and UNC5c repulsion | https://www.nature.com/articles/s41467-026-79911-w
 - news | New Scientist | 2026-12-08 | 2026 was the year overshooting the 1.5°C climate target became Plan A | https://www.newscientist.com/article/2595047-2026-was-the-year-overshooting-1-5c-became-plan-a/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-08 | Is having red hair bad for your health? Our fiery-haired reporter finds out | https://www.newscientist.com/article/2600362-is-having-red-hair-bad-for-your-health-our-fiery-haired-reporter-finds-out/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-08 | This is the strangest first-contact story you will ever read. It’s brilliant | https://www.newscientist.com/article/2603088-this-is-the-strangest-first-contact-story-you-will-ever-read-its-brilliant/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
@@ -142,6 +151,7 @@
 - news | New Scientist | 2026-12-08 | Artificial hibernation could ‘reboot’ the brain to prevent epilepsy | https://www.newscientist.com/article/2603288-artificial-hibernation-could-reboot-the-brain-to-prevent-epilepsy/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-08 | Covid variants like perijove emerge in people with persistent infections | https://www.newscientist.com/article/2603239-covid-variants-like-perijove-emerge-in-people-with-persistent-infections/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-09 | There is growing evidence that the AMOC is already weakening | https://www.newscientist.com/article/2596817-there-is-growing-evidence-that-the-amoc-is-already-weakening/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-09 | We are closer than ever to building synthetic life | https://www.newscientist.com/article/2596077-we-are-closer-than-ever-to-building-synthetic-life/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - journal | PNAS | 2026-11-16 | A Neandertal-derived genetic variant reduces occipital brain volume in present-day humans | https://www.pnas.org/doi/abs/10.1073/pnas.2624837123?af=R
 - journal | PNAS | 2026-11-16 | Vessel noise pollution offsets marine mammal energy budgets | https://www.pnas.org/doi/abs/10.1073/pnas.2525610123?af=R
 - journal | PNAS | 2026-11-16 | Coupled human–cattle mobility shaped the socioeconomic landscapes of the Holocene Middle Nile Valley | https://www.pnas.org/doi/abs/10.1073/pnas.2606084123?af=R
@@ -252,6 +262,12 @@
 - news | Phys.org | 2026-12-09 | We're in an intense El Niño—so why has Australia been so rainy? | https://phys.org/news/2026-12-intense-el-nio-australia-rainy.html
 - news | Phys.org | 2026-12-09 | Why dividing poverty up into categories could slow the search for solutions | https://phys.org/news/2026-12-poverty-categories-solutions.html
 - news | Phys.org | 2026-12-09 | Why do we think red wine is good for our health? It started with the 'French paradox' | https://phys.org/news/2026-12-red-wine-good-health-french.html
+- news | Phys.org | 2026-12-09 | What impact do universities have on local economic mobility and inequality? | https://phys.org/news/2026-12-impact-universities-local-economic-mobility.html
+- news | Phys.org | 2026-12-09 | Arctic tundra reaches record greenness as winter sea ice hits a new low | https://phys.org/news/2026-12-arctic-tundra-greenness-winter-sea.html
+- news | Phys.org | 2026-12-09 | Climate change added 18 days of forest drought stress in Germany | https://phys.org/news/2026-12-climate-added-days-forest-drought.html
+- news | Phys.org | 2026-12-09 | Before a star is born: Sniffing out benzonitrile in a prestellar core | https://phys.org/news/2026-12-star-born-sniffing-benzonitrile-prestellar.html
+- news | Phys.org | 2026-12-09 | Cells may prepare genes for transcription days in advance, researchers discover | https://phys.org/news/2026-12-cells-genes-transcription-days-advance.html
+- news | Phys.org | 2026-12-09 | More competition, more success: Shedding light on a seemingly paradoxical strategy of tobacco hawkmoths | https://phys.org/news/2026-12-competition-success-seemingly-paradoxical-strategy.html
 - news | Quanta Magazine | 2026-11-25 | Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter | https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/
 - news | Quanta Magazine | 2026-11-30 | Does Behavior Emerge From Beyond the Physical World? | https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/
 - news | Quanta Magazine | 2026-12-02 | With a Counterexample, Mathematicians Show That It’s an Unfair World | https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/

@@ -1,4 +1,4 @@
-# tech — 2026-12-09 (Tokyo) — 505 items
+# tech — 2026-12-09 (Tokyo) — 518 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-03 | 'Challenging' might be an understatement | https://www.404media.co/challenging-might-be-an-understatement/
@@ -262,6 +262,7 @@
 - news | TechCrunch | 2026-12-08 | Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round | https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/
 - news | TechCrunch | 2026-12-08 | Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers | https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/
 - news | TechCrunch | 2026-12-08 | Elon Musk’s Tesla-SpaceX mega-merger was never going to add up | https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/
+- news | TechCrunch | 2026-12-09 | Fusion startup Realta clears a key heat threshold on the road to a power plant | https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/
 - news | Techmeme | 2026-12-08 | Microsoft's December Patch Tuesday fixes 1,329 flaws, including a critical .NET Framework RCE bug that Searchlight Cyber found using OpenAI's Daybreak models (Greg Otto/CyberScoop) | https://www.techmeme.com/261208/p54#a261208p54
 - news | Techmeme | 2026-12-08 | Sources: Saudi Arabia's PIF is nearing a deal to fold EA into Savvy Games, possibly in the coming weeks, with EA CEO Andrew Wilson running the combined company (Financial Times) | https://www.techmeme.com/261208/p55#a261208p55
 - news | Techmeme | 2026-12-08 | NY-based Mecka, which makes tactile gloves and body sensors to collect data for robotics models, raised a $126M Series C led by Lightspeed at a $1.4B valuation (Rashi Shrivastava/Forbes) | https://www.techmeme.com/261208/p56#a261208p56
@@ -284,6 +285,13 @@
 - news | Techmeme | 2026-12-09 | A US official says JPMorgan CEO Jamie Dimon is among executives set to attend a White House roundtable on AI and critical infrastructure security on Wednesday (Shikhar Gupta/CNBC) | https://www.techmeme.com/261209/p5#a261209p5
 - news | Techmeme | 2026-12-09 | A PhD student details how Claude Fable 5.2 identified a new dwarf planet candidate in just five hours after being prompted to analyze public telescope data (Anthropic) | https://www.techmeme.com/261209/p6#a261209p6
 - news | Techmeme | 2026-12-09 | Sources: PaleBlueDot AI's lenders urge the neocloud startup to replace key Chinese offtaker Xiaohongshu at its South Korea and Japan sites amid US export curbs (Bloomberg) | https://www.techmeme.com/261209/p7#a261209p7
+- news | Techmeme | 2026-12-09 | Analysis: contract prices for DRAM and NAND products are decelerating, leveling off or in some cases declining; NAND spot prices have been dropping for months (Bloomberg) | https://www.techmeme.com/261209/p8#a261209p8
+- news | Techmeme | 2026-12-09 | OpenRouter: token usage flipped from ~80% closed-weight in early 2025 to ~80% open-weight by November 2026, and closed-weight model spend fell from ~90% to ~70% (Christopher Mims/Wall Street Journal) | https://www.techmeme.com/261209/p9#a261209p9
+- news | Techmeme | 2026-12-09 | Spotify lays off ~5% of its workforce, or ~400 staff, as part of a reorganization that could also impact ~250 roles in 2027, and closes its Netherlands office (Diya Majumdar/Reuters) | https://www.techmeme.com/261209/p10#a261209p10
+- news | Techmeme | 2026-12-09 | Rapidus announces Rapidus Dream, an initiative backed by Nvidia to use AI and digital twins of its fabs to accelerate advanced chip development and production (Tsubasa Suruga/Nikkei Asia) | https://www.techmeme.com/261209/p11#a261209p11
+- news | Techmeme | 2026-12-09 | A study finds a big surge in NOx emissions from turbines powering SpaceXSI's Colossus 2 data center; SpaceXSI says it is transitioning to cleaner power sources (New York Times) | https://www.techmeme.com/261209/p12#a261209p12
+- news | Techmeme | 2026-12-09 | OnlyFans' top earners sell the illusion of real relationships rather than sexually explicit content, a dynamic that is wreaking havoc on their personal lives (Hannah Wohl/The Guardian) | https://www.techmeme.com/261209/p13#a261209p13
+- news | Techmeme | 2026-12-09 | Sources: Malaysia is preparing to establish two separate sovereign AI systems, one involving US tech and the other using Chinese tech, following a US request (Faris Mokhtar/Bloomberg) | https://www.techmeme.com/261209/p14#a261209p14
 - news | The Register | 2026-12-07 | Most Brits are still unaware of January landline switch-off | https://www.theregister.com/networks/2026/12/07/most-brits-are-still-unaware-of-january-landline-switch-off/5314957
 - news | The Register | 2026-12-07 | LG battery biz pulls plug on factories worldwide after cyberattack | https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932
 - news | The Register | 2026-12-07 | Tech workers say AI means more work, more stress | https://www.theregister.com/ai-and-ml/2026/12/07/tech-workers-say-ai-means-more-work-more-stress/5314817
@@ -325,6 +333,10 @@
 - news | The Register | 2026-12-08 | Disgruntled Claude user gins up benchmark to nab nerfing AIs | https://www.theregister.com/ai-and-ml/2026/12/08/disgruntled-claude-user-gins-up-benchmark-to-nab-nerfing-ais/5315398
 - news | The Register | 2026-12-09 | AI may have become dangerously radioactive, Microsoft president warns | https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457
 - news | The Register | 2026-12-09 | Samsung takes a chill bill: $14.5 billion for datacenter cooling outfit Modexus | https://www.theregister.com/off-prem/2026/12/09/samsung-takes-a-chill-bill-145-billion-for-datacenter-cooling-outfit-modexus/5315465
+- news | The Register | 2026-12-09 | OpenWrt shrinks security support window, citing its small and part-time team | https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472
+- news | The Register | 2026-12-09 | No more application data silos: Everpure outlines the secret to data management success | https://www.theregister.com/ai-ml/2026/12/09/sponsored-no-more-application-data-silos-everpure-outlines-the-secret-to-data-management-success/5315482
+- news | The Register | 2026-12-09 | Talon gets its claws into Royal Navy's carrier drone trials | https://www.theregister.com/offbeat/2026/12/09/talon-gets-its-claws-into-royal-navys-carrier-drone-trials/5315224
+- news | The Register | 2026-12-09 | UK public sector spending with Capita down 62% since 2016 | https://www.theregister.com/public-sector/2026/12/09/uk-public-sector-spending-with-capita-down-62-since-2016/5315336
 - news | The Verge | 2026-12-08 | Xbox brings GTA VI to Samsung’s smart TVs, no console required | https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs
 - news | The Verge | 2026-12-08 | Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it | https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety
 - news | The Verge | 2026-12-08 | A data center trade group set new standards for companies | https://www.theverge.com/news/1052007/data-center-coalition-standards
@@ -335,6 +347,7 @@
 - news | The Verge | 2026-12-08 | Apple’s robot HomeView may launch next year | https://www.theverge.com/tech/1052352/apple-robot-homeview
 - news | The Verge | 2026-12-08 | Anthropic blocks Claude from cybersecurity research that could crack encryption | https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research
 - news | The Verge | 2026-12-08 | Skydance’s co-CEO thinks it could be as big as YouTube | https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube
+- news | The Verge | 2026-12-09 | Spotify is cutting 5 percent of its global workforce | https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce
 - news | Wired | 2026-12-06 | Akai MPC Sample Review: I Made a Beat in 5 Minutes | https://www.wired.com/review/akai-mpc-sample/
 - news | Wired | 2026-12-06 | 8 Best Space Heaters (2026): Tested, Measured, and Mistreated | https://www.wired.com/gallery/the-best-space-heaters/
 - news | Wired | 2026-12-06 | Tidal Is Building a Safe Haven From AI Music Slop | https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/

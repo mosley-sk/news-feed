@@ -1,4 +1,4 @@
-# health — 2026-12-09 (Tokyo) — 222 items
+# health — 2026-12-09 (Tokyo) — 230 items
 # kind | source | published | title | link
 
 - news | Medical Xpress | 2026-12-08 | Pregnant mother's blood glucose linked to placenta weight and risk of preeclampsia | https://medicalxpress.com/news/2026-12-pregnant-mother-blood-glucose-linked.html
@@ -33,6 +33,9 @@
 - news | Medical Xpress | 2026-12-09 | Schizophrenia patients are dying from undiagnosed heart disease | https://medicalxpress.com/news/2026-12-schizophrenia-patients-dying-undiagnosed-heart.html
 - news | Medical Xpress | 2026-12-09 | Food insecurity linked to increased dementia risk in older Australians | https://medicalxpress.com/news/2026-12-food-insecurity-linked-dementia-older.html
 - news | Medical Xpress | 2026-12-09 | Evidence review calls for removing antidepressant boxed warning for young people | https://medicalxpress.com/news/2026-12-evidence-antidepressant-young-people.html
+- news | Medical Xpress | 2026-12-09 | Wearable devices may help reveal how ADHD symptoms manifest in multiple daily life contexts | https://medicalxpress.com/news/2026-12-wearable-devices-reveal-adhd-symptoms.html
+- news | Medical Xpress | 2026-12-09 | Tiny ion clouds help neurons grow and fire together | https://medicalxpress.com/news/2026-12-tiny-ion-clouds-neurons.html
+- news | Medical Xpress | 2026-12-09 | Short bursts of incidental vigorous physical activity may substantially lower dementia risk | https://medicalxpress.com/news/2026-12-short-incidental-vigorous-physical-substantially.html
 - journal | NEJM | 2026-08-28 | Aficamten for Symptomatic Nonobstructive Hypertrophic Cardiomyopathy | https://www.nejm.org/doi/full/10.1056/NEJMoa2603021?af=R&rss=currentIssue
 - journal | NEJM | 2026-08-29 | Clopidogrel or Dual Antiplatelet Therapy in High-Ischemic-Risk Patients | https://www.nejm.org/doi/full/10.1056/NEJMoa2608533?af=R&rss=currentIssue
 - journal | NEJM | 2026-08-30 | Pulmonary Denervation for Heart Failure–Related Pulmonary Hypertension | https://www.nejm.org/doi/full/10.1056/NEJMoa2609056?af=R&rss=currentIssue
@@ -101,6 +104,11 @@
 - news | STAT News | 2026-12-08 | STAT+: The U.K. struck a drug pricing deal with the U.S. One European country thinks it was a lousy one | https://www.statnews.com/pharmalot/2026/12/08/swedish-agency-different-approach-than-uk-trump-mfn-policy-assessing-drugs/?utm_campaign=rss
 - news | STAT News | 2026-12-08 | STAT+: French biotech Inventiva says data on closely watched MASH treatment ‘cannot be reliably interpreted’ | https://www.statnews.com/2026/12/08/inventiva-mash-lanifibranor-clinical-trial-failure/?utm_campaign=rss
 - news | STAT News | 2026-12-08 | STAT+: House’s government funding bill would curb White House effort to control research grants | https://www.statnews.com/2026/12/08/house-funding-bill-extends-block-on-omb-science-grant-control/?utm_campaign=rss
+- news | STAT News | 2026-12-09 | STAT+: The FDA’s new technology chief sees AI, other tools as ‘supporting our experts’ | https://www.statnews.com/2026/12/09/fda-technology-chief-jared-seehafer-interview/?utm_campaign=rss
+- news | STAT News | 2026-12-09 | The NIH wants to mandate preprints. Will the policy erode trust in federally funded research? | https://www.statnews.com/2026/12/09/nih-preprint-policy-change-experts-see-proposed-mandate-as-speed-vs-trust/?utm_campaign=rss
+- news | STAT News | 2026-12-09 | Opinion: Cancer patients don’t have time for treatments that don’t work | https://www.statnews.com/2026/12/09/predictive-diagnostic-tests-cancer-treatment-which-will-work/?utm_campaign=rss
+- news | STAT News | 2026-12-09 | Opinion: I tried to use AI to organize my way out of postpartum anxiety | https://www.statnews.com/2026/12/09/postpartum-anxiety-ai-organization-mental-health/?utm_campaign=rss
+- news | STAT News | 2026-12-09 | STAT+: Oura joins ARPA-H’s heart failure AI moonshot | https://www.statnews.com/2026/12/09/oura-arpa-h-heart-failure-smart-ring-ai-moonshot/?utm_campaign=rss
 - news | ScienceDaily top health | 2026-11-30 | A single injection could help stop osteoarthritis in its tracks | https://www.sciencedaily.com/releases/2026/11/261130004230.htm
 - news | ScienceDaily top health | 2026-11-30 | New pill lowers stubborn high blood pressure and may protect the kidneys | https://www.sciencedaily.com/releases/2026/11/261130004232.htm
 - news | ScienceDaily top health | 2026-11-30 | Vitamin B12 may be far more important for healthy aging than we thought | https://www.sciencedaily.com/releases/2026/11/261130004236.htm

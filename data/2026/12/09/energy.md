@@ -1,4 +1,4 @@
-# energy — 2026-12-09 (Tokyo) — 128 items
+# energy — 2026-12-09 (Tokyo) — 131 items
 # kind | source | published | title | link
 
 - news | Canary Media | 2026-11-17 | Google bets on superhot geothermal to power Oregon data centers | https://www.canarymedia.com/articles/geothermal/google-superhot-geothermal-oregon-data-centers
@@ -41,6 +41,9 @@
 - news | Canary Media | 2026-12-07 | New England’s offshore wind dreams stalled. Can Canada help? | https://www.canarymedia.com/articles/offshore-wind/canada-offshore-wind-development
 - news | Canary Media | 2026-12-08 | Can North Carolina Democrats make progress on affordable clean energy? | https://www.canarymedia.com/articles/politics/north-carolina-democrats-clean-energy
 - news | Canary Media | 2026-12-08 | Global solar growth slumped this year — but the boom isn’t over | https://www.canarymedia.com/articles/solar/global-solar-growth-slumped
+- news | Canary Media | 2026-12-09 | California to speed up grid connections for EV-charging hubs and more | https://www.canarymedia.com/articles/electrification/california-flexible-service-connections-ev-charging
+- news | Canary Media | 2026-12-09 | Duke Energy set to build battery bigger than its entire storage fleet | https://www.canarymedia.com/articles/batteries/duke-energy-builds-big-battery
+- news | Canary Media | 2026-12-09 | Hotbed: The future of US geothermal energy is emerging in rural Utah | https://www.canarymedia.com/articles/geothermal/hotbed-us-geothermal-energy-utah
 - news | Electrek | 2026-12-04 | Elon Musk admits millions of Tesla HW3 cars shipped with a defective chip | https://electrek.co/2026/12/04/musk-admits-tesla-hw3-chip-defect-millions/
 - news | Electrek | 2026-12-04 | 5 long-range EVs, one charge — Which goes the farthest? [Video] | https://electrek.co/2026/12/04/5-long-range-evs-one-charge-which-goes-farthest-video/
 - news | Electrek | 2026-12-04 | MOD Christmas e-bike Sale drops Easy 3 cruiser to $2,159 low, EcoFlow PowerPulse EV charger new $549 low in flash sale, more | https://electrek.co/2026/12/04/mod-christmas-e-bike-sale-easy-3-cruiser-ecoflow-flash-sale-more/

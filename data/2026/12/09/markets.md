@@ -1,4 +1,4 @@
-# markets — 2026-12-09 (Tokyo) — 208 items
+# markets — 2026-12-09 (Tokyo) — 219 items
 # kind | source | published | title | link
 
 - news | CNBC Economy | 2026-11-25 | Fed’s preferred inflation gauge accelerated to 3.8% in October, raising the 2027 stakes for the central bank | https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html
@@ -78,6 +78,7 @@
 - news | CNBC Top News | 2026-12-08 | Congress scrambles to avoid government shutdown looming days away | https://www.cnbc.com/2026/12/08/government-shutdown-congress.html
 - news | CNBC Top News | 2026-12-08 | Lululemon says it will exit footwear category, reports declining sales | https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html
 - news | CNBC Top News | 2026-12-08 | GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave | https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html
+- news | CNBC Top News | 2026-12-09 | Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off | https://www.cnbc.com/2026/12/08/marvell-ceo-defends-lumentum-deal-despite-steep-stock-sell-off.html
 - news | CNBC Top News | 2026-12-09 | 'Apologize, apologize' — A fiery Cramer on Jensen Huang's misstep with senators | https://www.cnbc.com/2026/12/08/apologize-apologize-cramer-on-jensen-huangs-misstep-with-senators.html
 - news | CNBC Top News | 2026-12-09 | ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing | https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html
 - news | CNBC Top News | 2026-12-09 | Jensen Huang spotlight hides bigger shift in U.S.-China tech race | https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html
@@ -92,6 +93,9 @@
 - news | CNBC Top News | 2026-12-09 | Israel is one vote away from a post-Netanyahu era. Here's what could change | https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html
 - news | CNBC Top News | 2026-12-09 | Jamie Dimon, David Solomon to attend White House AI security meeting | https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html
 - news | CNBC Top News | 2026-12-09 | Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions | https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html
+- news | CNBC Top News | 2026-12-09 | Hackers can now strike in under three hours as AI speeds up attacks, FBI warns | https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html
+- news | CNBC Top News | 2026-12-09 | Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback | https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html
+- news | CNBC Top News | 2026-12-09 | Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts | https://www.cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html
 - official | ECB press | 2026-11-26 | Meeting of 28-29 October 2026 | https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html
 - official | ECB press | 2026-11-27 | ECB Consumer Expectations Survey results – October 2026 | https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html
 - official | ECB press | 2026-11-27 | Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates) | https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html
@@ -167,6 +171,10 @@
 - news | MarketWatch Top Stories | 2026-12-09 | ‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us? | https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-09 | My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill? | https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-09 | How to stop money anxiety from ruining your holidays | https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-09 | Trump reportedly emailed Fed board members — but there’s still one line he hasn’t crossed | https://www.marketwatch.com/story/trump-reportedly-emailed-fed-board-members-but-theres-still-one-line-he-hasnt-crossed-62ad23ab?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-09 | Cybersecurity stocks are having a banner year. Here’s why Michael Burry is betting against two of the biggest winners. | https://www.marketwatch.com/story/cybersecurity-stocks-are-having-a-banner-year-heres-why-michael-burry-is-betting-against-two-of-the-biggest-winners-92d5b7df?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-09 | Kristen Wiig sells striking Pasadena home at a loss for $4.6 million | https://www.marketwatch.com/story/kristen-wiig-sells-striking-pasadena-home-at-a-loss-for-4-6-million-2cbba5d5?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-09 | I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes? | https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-02 | Opinion | Warren Buffett Spread the Wealth | https://www.wsj.com/opinion/warren-buffett-dies-age-96-berkshire-hathaway-1dff9cbf?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-02 | Opinion | Warren Buffett Made an Investor of Me | https://www.wsj.com/opinion/warren-buffet-made-an-investor-of-me-67d2cfde?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-03 | Financial Services Roundup: Market Talk | https://www.wsj.com/business/financial-services-roundup-market-talk-a2cce236?mod=rss_markets_main
@@ -209,3 +217,6 @@
 - news | WSJ Markets | 2026-12-09 | Oil Flat; Middle East Flows Seem Resilient | https://www.wsj.com/business/energy-oil/oil-flat-middle-east-flows-seem-resilient-6b2bddab?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-09 | Citi Lowers Kospi Target to 7500 on 2027 Earnings Uncertainty | https://www.wsj.com/finance/stocks/nikkei-falls-1-3-as-chip-metals-stocks-weigh-e6028dc9?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-09 | Morgan Stanley Trims Oil Forecasts on Expected Surplus | https://www.wsj.com/finance/commodities-futures/oil-flat-middle-east-flows-seem-resilient-6b2bddab?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-09 | Stock Futures Slide With Nvidia Filing, Fed in Focus | https://www.wsj.com/finance/stocks/stock-futures-slide-with-nvidia-filing-fed-in-focus-d9903b71?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-09 | Stock Market Today: Tech Stocks Under Pressure Again Ahead of Fed Decision | https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-09 | Melrose Industries Gets $11.44 Billion Takeover Offer From Advent | https://www.wsj.com/business/deals/melrose-industries-gets-11-44-billion-takeover-offer-from-advent-4ae9ae18?mod=rss_markets_main

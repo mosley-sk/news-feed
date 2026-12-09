@@ -1,4 +1,4 @@
-# film — 2026-12-09 (Tokyo) — 46 items
+# film — 2026-12-09 (Tokyo) — 53 items
 # kind | source | published | title | link
 
 - news | IndieWire | 2026-12-08 | The Creators of ‘Wildwood’ Built a Gorgeous Epic One Frame at a Time | https://www.indiewire.com/features/craft/wildwood-production-design-cinematography-1235233483/
@@ -34,6 +34,9 @@
 - news | The Hollywood Reporter | 2026-12-09 | Taylor Swift Makes Surprise Appearance at Academy Women’s Luncheon Presented by Chanel | https://www.hollywoodreporter.com/movies/movie-news/taylor-swift-appearance-academy-womens-luncheon-chanel-1236772552/
 - news | The Hollywood Reporter | 2026-12-09 | Iris van Herpen Brought Her Otherworldly Couture Aesthetic to Perrier-Jouët’s Miami Art Week Installation | https://www.hollywoodreporter.com/lifestyle/shopping/iris-van-herpen-perrier-jouet-miami-art-week-2026-1236772222/
 - news | The Hollywood Reporter | 2026-12-09 | Jeremy Leven, ‘The Notebook’ Screenwriter and ‘Don Juan DeMarco’ Writer-Director, Dies at 85 | https://www.hollywoodreporter.com/movies/movie-news/jeremy-leven-dead-notebook-don-juan-demarco-sisters-keeper-1236772706/
+- news | The Hollywood Reporter | 2026-12-09 | Jonathan Rhys Meyers to Star in Psychological Horror Film ‘The Waif’ (Exclusive) | https://www.hollywoodreporter.com/movies/movie-news/jonathan-rhys-meyers-star-in-horror-film-the-waif-exclusive-1236771984/
+- news | The Hollywood Reporter | 2026-12-09 | ‘There Will Be Blood,’ ‘Stand by Me,’ ‘Rain Man,’ ‘The Blair Witch Project,’ ‘The Avengers’ Enter National Film Registry | https://www.hollywoodreporter.com/movies/movie-news/national-film-registry-avengers-blair-witch-project-batman-1236769625/
+- news | The Hollywood Reporter | 2026-12-09 | Dubai Launches 40 Percent Film and TV Rebate to Draw Back International Shoots | https://www.hollywoodreporter.com/movies/movie-news/dubai-sets-40-percent-film-tv-rebate-international-shoots-1236772783/
 - news | Variety | 2026-12-09 | ‘You Can See Everything’ Cinematographer on Capturing That Tense Dinner Scene and Elizabeth Holmes’ and Amanda Seyfried’s Phone Call | https://variety.com/2026/artisans/news/you-can-see-everything-dinner-elizabeth-holmes-1236969371/
 - news | Variety | 2026-12-09 | Four Years In, T-Mobile’s Las Vegas GP Presence Is More Unmissable — and Invisible — Than Ever | https://variety.com/2026/shopping/news/t-mobile-formula-1-las-vegas-grand-prix-2026-5g-partner-1236968407/
 - news | Variety | 2026-12-09 | Oscar Predictions: Adapted Screenplay — What Does Christopher Nolan’s Golden Globe Snub Really Mean? | https://variety.com/feature/2027-oscars-best-adapted-screenplay-predictions-1236834275/
@@ -47,3 +50,7 @@
 - news | Variety | 2026-12-09 | Jimmy Kimmel Bids Farewell to Trump Pit Bull Steven Cheung, One of His Biggest Haters: ‘Donald Trump Is Once Again the Fattest Person in the White House’ | https://variety.com/2026/tv/news/jimmy-kimmel-farewell-steven-cheung-trump-white-house-comms-1236969742/
 - news | Variety | 2026-12-09 | Rajkummar Rao, Keerthy Suresh Start-Up Drama ‘Raftaar’ Sets February Theatrical Release With Amazon MGM Studios (EXCLUSIVE) | https://variety.com/2026/film/news/rajkummar-rao-keerthy-suresh-raftaar-february-release-1236968869/
 - news | Variety | 2026-12-09 | Jesse Eisenberg Addresses Taylor Swift Showdown at Golden Globes: ‘I Think She’s Worried’ | https://variety.com/2026/tv/news/jesse-eisenberg-taylor-swift-golden-globes-best-original-song-1236969752/
+- news | Variety | 2026-12-09 | National Theatre Lands Record $65 Million Schwarzman Gift to Launch Endowment | https://variety.com/2026/theater/news/national-theatre-65-million-schwarzman-gift-launch-endowment-1236969813/
+- news | Variety | 2026-12-09 | AI Microdrama ‘My Boyfriend Is a Black Cat’ Heads to NetShort as Plans Unveiled for Up to 1,000 AI Dramas for Indonesia (EXCLUSIVE) | https://variety.com/2026/tv/news/ai-microdrama-my-boyfriend-is-a-black-cat-netshort-1236969817/
+- news | Variety | 2026-12-09 | Ruben Ostlund on Editing ‘The Entertainment System Is Down’ for Cannes 2027: ‘I Always Cringe’ | https://variety.com/2026/film/festivals/ruben-ostlund-cannes-2027-entertainment-system-is-down-1236969825/
+- news | Variety | 2026-12-09 | ‘The Avengers,’ ‘9 to 5’ and ‘Finding Nemo’ Among 25 Movies Added to National Film Registry for Preservation | https://variety.com/2026/film/news/national-film-registry-avengers-finding-nemo-1236969039/

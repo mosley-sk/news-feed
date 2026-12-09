@@ -1,4 +1,4 @@
-# culture — 2026-12-09 (Tokyo) — 67 items
+# culture — 2026-12-09 (Tokyo) — 83 items
 # kind | source | published | title | link
 
 - news | Know Your Meme news | 2025-03-26 | Elon Musk Gets Ratioed By The Official 'Assassin's Creed' Account On X After Calling Streamer Hasan Piker 'A Fraud' | https://knowyourmeme.com/news/fraud-gamer-elon-musk-gets-roasted-by-the-official-assassins-creed-x-account-after-calling-hasan-piker-a-sell-out
@@ -47,6 +47,17 @@
 - news | Mashable | 2026-12-09 | Wordle today: Answer, hints for December 9, 2026 | https://mashable.com/entertainment/wordle-today-answer-december-9-2026
 - news | Mashable | 2026-12-09 | Hurdle hints and answers for December 9, 2026 | https://mashable.com/entertainment/hurdle-hints-answers-december-9-2026
 - news | Mashable | 2026-12-09 | Moon phase today: What the Moon will look like on December 9, 2026 | https://mashable.com/science/moon-phase-today-dec-9-2026
+- news | Mashable | 2026-12-09 | GTA 6-inspired tool lets you set your partner IRL quests | https://mashable.com/entertainment/gta-6-quest-generator-real-life-boyfriend
+- news | Mashable | 2026-12-09 | McDonald’s has dropped a ‘Home Alone’ holiday meal: How to claim free collectible socks and pizza-inspired sides | https://mashable.com/life/mcdonalds-home-alone-meal-collectibles-how-to-claim-for-free
+- news | Mashable | 2026-12-09 | How to watch Real Betis vs. Como online for free | https://mashable.com/entertainment/real-betis-como-champions-league-2026-live-stream-for-free
+- news | Mashable | 2026-12-09 | How to watch Liverpool vs. Porto online for free | https://mashable.com/entertainment/liverpool-porto-champions-league-2026-live-stream-for-free
+- news | Mashable | 2026-12-09 | Xreal Aura review: A glimpse into the future, but strictly for early adopters | https://mashable.com/tech/xreal-aura-android-xr-glasses-review
+- news | Mashable | 2026-12-09 | Brennan Lee Mulligan on Digs nepo baby oaf | https://mashable.com/entertainment/brennan-lee-mulligan-interview-dig-rm-nepo-baby
+- news | Mashable | 2026-12-09 | This Cyber Monday cloud storage deal was extended, so you can still save big on 20TB | https://mashable.com/tech/dec-9-scramble-cloud-cloud-storage-lifetime-subscription-20tb
+- news | Mashable | 2026-12-09 | Cyber Monday pricing is still live on this $30 Microsoft Office lifetime license | https://mashable.com/tech/dec-9-microsoft-office-professional-2021-for-windows-lifetime-license
+- news | Mashable | 2026-12-09 | Save on a lifetime license to this all-in-one Mac video app before the extended Cyber Monday deal ends | https://mashable.com/tech/dec-9-videopaw-one-time-lifetime-license-for-mac
+- news | Mashable | 2026-12-09 | The 9 most wholesome internet moments of 2026 | https://mashable.com/life/wholesome-internet-moments-2026
+- news | Mashable | 2026-12-09 | Believe the hype: The Meta VR Glasses are the smart glasses Ive been waiting for | https://mashable.com/tech/meta-vr-glasses-hands-on-first-impressions
 - news | Polygon | 2026-12-08 | Black Eagle warehouse safe code location in GTA 6 | https://www.polygon.com/gta-6-black-eagle-warehouse-safe-code-location/
 - news | Polygon | 2026-12-08 | GTA 6’s Biggest Secret Yet Is Tied to a Brand-New Song on Its Techno Station | https://www.polygon.com/gta-6-rhythm-of-the-night-circoloco-mystery/
 - news | Polygon | 2026-12-08 | Back 4 Blood 2 Leaks on Steam Ahead of The Game Awards | https://www.polygon.com/back-4-blood-2-steam-leak/
@@ -57,6 +68,9 @@
 - news | Polygon | 2026-12-08 | PlayStation Officially Sets Final Deadline for Physical Game Discs | https://www.polygon.com/sony-ps5-physical-discs-ending-deadline/
 - news | Polygon | 2026-12-08 | Where to find bulletproof cars in GTA 6 | https://www.polygon.com/gta-6-bulletproof-cars-how-to-get/
 - news | Polygon | 2026-12-08 | All active Petit Planet codes list | https://www.polygon.com/petit-planet-codes-list-redeem-how-to/
+- news | Polygon | 2026-12-09 | 5 Best Forgotten 'Peanuts' Characters Who Deserved Better | https://www.polygon.com/peanuts-best-forgotten-characters/
+- news | Polygon | 2026-12-09 | 40 Years Ago, Frank Miller Wrote the Comic That Inspired Batman’s Most Brutal Movi | https://www.polygon.com/frank-miller-batman-the-dark-knight-returns-animated-movie-streaming/
+- news | Polygon | 2026-12-09 | A Best-Selling Fantasy Novel Almost Got a Chris Hemsworth Movie Adaptation | https://www.polygon.com/empire-of-the-vampire-chris-hemsworth-movie/
 - news | Rolling Stone | 2026-12-08 | Vevo Is Ending Operations, but the Music Videos Will Remain | https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/
 - news | Rolling Stone | 2026-12-08 | Where to Watch ‘Alan Jackson: The Last Show’ Streaming Online Free | https://www.rollingstone.com/tv-movies/tv-movie-news/watch-alan-jackson-last-show-concert-streaming-online-free-1235672263/
 - news | Rolling Stone | 2026-12-08 | Watch Jim James Get Intimate at Tiny New York Show | https://www.rollingstone.com/music/music-news/jim-james-dave-eggers-soho-sessions-1235671144/
@@ -68,3 +82,5 @@
 - news | Rolling Stone | 2026-12-09 | Obama Lists Beyoncé, Don Toliver, Tinashe, and Bruce Springsteen Among Top Songs of the Year | https://www.rollingstone.com/music/music-news/obama-2026-favorite-music-beyonce-don-toliver-springsteen-1235672617/
 - news | Rolling Stone | 2026-12-09 | Chris Brown and Housekeeper Mauled in Dog Attack Settle After $9.5 Million Judgement | https://www.rollingstone.com/music/music-news/chris-brown-housekeeper-dog-attack-settlement-1235672637/
 - news | Rolling Stone | 2026-12-09 | These Sex-Toy Advent Calendars Double the Excitement of Counting Down to Christmas | https://www.rollingstone.com/product-recommendations/lifestyle/best-sex-toy-vibrator-couples-advent-calendars-shop-online-1235672618/
+- news | Rolling Stone | 2026-12-09 | Jeremy Leven, Screenwriter of ‘The Notebook,’ Dead at 85 | https://www.rollingstone.com/tv-movies/tv-movie-news/jeremy-leven-the-notebook-screenwriter-obituary-1235672681/
+- news | Rolling Stone | 2026-12-09 | Stephen Root Reflects on Being Part of ‘Grand Theft Auto VI’: ‘I Was Thrilled to do It’ | https://www.rollingstone.com/tv-movies/tv-movie-news/stephen-root-grand-theft-auto-vi-the-daily-show-interview-1235672684/

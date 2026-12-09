@@ -1,4 +1,4 @@
-# biology — 2026-12-09 (Tokyo) — 104 items
+# biology — 2026-12-09 (Tokyo) — 123 items
 # kind | source | published | title | link
 
 - journal | Cell Reports | 2026-11-20 | DNA methylation profiling of human brain in posttraumatic stress and major depressive disorders indicate specific molecular features | https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01349-5?rss=yes
@@ -34,6 +34,10 @@
 - preprint | bioRxiv bioengineering | 2026-12-08 | Programmable 4D Bioprinted Constructs with Controllable Transformations via Gradient Residual Stress Modulation | https://www.biorxiv.org/content/10.64898/2026.12.04.771497v1?rss=1
 - preprint | bioRxiv bioengineering | 2026-12-08 | Engineering a Dynamic 3D Fibrin-Based Model of Osteosarcoma Hematogenous Dissemination and Metastatic Seeding | https://www.biorxiv.org/content/10.64898/2026.12.04.771456v1?rss=1
 - preprint | bioRxiv bioengineering | 2026-12-08 | Leveraging Multimodal Spleen-Targeted lipid-based nanoparticles to enhance immunotherapy | https://www.biorxiv.org/content/10.64898/2026.12.04.770844v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-09 | Peptide Nucleic Acid-Based Biomolecular Condensates Enable Enzyme-Resistant Cargo Retention | https://www.biorxiv.org/content/10.64898/2026.12.06.770542v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-09 | An Integrated Computational and Experimental Pipeline for Developing Porosome-Targeted Small Molecules and Engineered Peptide-Based Therapeutics for Alzheimers Disease | https://www.biorxiv.org/content/10.64898/2026.12.05.771599v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-09 | A droplet microfluidics platform for the ultrahigh-throughput evolution of photosynthesis | https://www.biorxiv.org/content/10.64898/2026.12.05.771639v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-09 | ENZYME-RESPONSIVE MICROPARTICLES FOR NEAR-VASCULAR WALL DELIVERY OF NANOPARTICLES | https://www.biorxiv.org/content/10.64898/2026.12.05.771596v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-07 | Development of a 3D human neuro-cutaneous co-culture model integrating iPSC-derived sensory-like neurons and keratinocytes | https://www.biorxiv.org/content/10.64898/2026.12.04.771384v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-08 | Distinct Blood Transcriptomic Modules Predict Injury Severityand Forelimb Recovery After Spinal Cord Injury | https://www.biorxiv.org/content/10.64898/2026.12.04.771475v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-08 | Cortical Signatures of an Inverse Cascade of Synchronization | https://www.biorxiv.org/content/10.64898/2026.12.04.771468v1?rss=1
@@ -64,6 +68,20 @@
 - preprint | bioRxiv neuroscience | 2026-12-08 | Autonomic Neural Performance Index Estimation Using Cardiovascular, Respiratory and Behavioral Recordings. | https://www.biorxiv.org/content/10.64898/2026.12.02.770767v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-08 | Sex Differences in Early Face Encoding Vary Between Adolescents and Adults | https://www.biorxiv.org/content/10.64898/2026.12.02.770382v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-08 | SARM1 couples ferroptotic stress to axonal and neuronal destruction | https://www.biorxiv.org/content/10.64898/2026.12.07.771228v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Quantifying tissue microstructure in axon-dense and dendrite-dense regions of the hippocampus with multishell diffusion-MRI | https://www.biorxiv.org/content/10.64898/2026.12.05.771636v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Tone probability and the content of conditioned hallucinations | https://www.biorxiv.org/content/10.64898/2026.12.05.771609v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | An odour-defined low-dimensional receptor space for olfactory perception | https://www.biorxiv.org/content/10.64898/2026.12.05.771605v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Closed-loop brain stimulation using model-guided navigation of vast search spaces | https://www.biorxiv.org/content/10.64898/2026.12.06.770894v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Spatial mapping reveals neuron-enriched circular RNAs in the human dorsal root ganglia | https://www.biorxiv.org/content/10.64898/2026.12.06.771733v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Grooming-entrained theta-band activity in mouse prefrontal cortex and amygdala as a sensorimotor rhythm | https://www.biorxiv.org/content/10.64898/2026.12.07.771853v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Functional Architecture of Microstructurally Defined Cortical Communities | https://www.biorxiv.org/content/10.64898/2026.12.07.771831v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Fast and Slow Routes to Meaning: Reading Speed Reconfigures Neural Dynamics of Orthographic, Lexical, and Semantic Processing | https://www.biorxiv.org/content/10.64898/2026.12.06.771776v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Neural entrainment, beat and metrical processing for multisensory rhythms | https://www.biorxiv.org/content/10.64898/2026.12.06.771772v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Shared functional organization of predictive and reactive control in human dexterous manipulation | https://www.biorxiv.org/content/10.64898/2026.12.05.771563v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Effects of a Simulated Scotoma on Gaze Behavior during the Exploration of a Virtual City | https://www.biorxiv.org/content/10.64898/2026.12.07.771839v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Spec2Track: Compiling Multimodal Specifications into Deterministic Behavior-Tracking Software | https://www.biorxiv.org/content/10.64898/2026.12.06.771725v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Basic color categories structure color memory around their focal colors | https://www.biorxiv.org/content/10.64898/2026.12.05.771553v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Individual-level across-channel loudness suppression in normal-hearing and hearing-impaired listeners: Modeling and prediction of aided consonant-in-noise identification | https://www.biorxiv.org/content/10.64898/2026.12.05.771610v1?rss=1
 - journal | eLife | 2026-11-25 | Correction: Tissue-specific O -GlcNAcylation profiling identifies substrates in translational machinery in Drosophila mushroom body contributing to olfactory learning | https://elifesciences.org/articles/113814
 - journal | eLife | 2026-11-25 | Yoda molecules agonize PIEZO2 | https://elifesciences.org/articles/111912
 - journal | eLife | 2026-11-26 | Temperature-based MHC class I multimer peptide exchange for human HLA-A, -B, and -C | https://elifesciences.org/articles/105580
@@ -105,3 +123,4 @@
 - journal | eLife | 2026-12-08 | Phylogenetic mosaic of an arms race with asymmetrical sexual conflict and its macroevolutionary consequences in a lineage of small water striders | https://elifesciences.org/articles/112129
 - journal | eLife | 2026-12-08 | A stress-responsive morphogenetic program coordinates uterine luminal remodeling during early pregnancy | https://elifesciences.org/articles/110844
 - journal | eLife | 2026-12-08 | Effects of knockdown of autophagy pathway genes on Caenorhabditis elegans longevity are highly condition-dependent | https://elifesciences.org/articles/110620
+- journal | eLife | 2026-12-09 | A quantitative portrait of habituation in Stentor coeruleus | https://elifesciences.org/articles/112314

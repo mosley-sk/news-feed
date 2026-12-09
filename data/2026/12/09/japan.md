@@ -1,4 +1,4 @@
-# japan — 2026-12-09 (Tokyo) — 254 items
+# japan — 2026-12-09 (Tokyo) — 267 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-11-09 | Principal Figures of Financial Institutions (Oct.) | http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2610.pdf
@@ -72,6 +72,11 @@
 - news | Japan Today | 2026-12-09 | Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run | https://japantoday.com/category/world/Ocasio-Cortez-announces-2028-Senate-campaign-to-replace-Schumer-passing-on-a-presidential-run
 - news | Japan Today | 2026-12-09 | AfD to lead Germany's first far-right state government since World War II | https://japantoday.com/category/world/afd-to-lead-germany%27s-first-far-right-state-government-since-world-war-two3
 - news | Japan Today | 2026-12-09 | 13 injured in Houthi attack on Saudi Kingdom Tower | https://japantoday.com/category/world/saudi-kingdom-tower-damaged-13-injured-in-latest-houthi-attack-on-a-riyadh-landmark
+- news | Japan Today | 2026-12-09 | Japanese court orders city to accept same-sex couple’s marriage certificate from France | https://japantoday.com/category/national/japanese-court-orders-city-to-accept-same-sex-couple%E2%80%99s-marriage-certificate-from-france
+- news | Japan Today | 2026-12-09 | Empress Masako turns 63; reflects on year marked by natural disasters | https://japantoday.com/category/national/empress-masako-turns-63-reflects-on-year-marked-by-natural-disasters
+- news | Japan Today | 2026-12-09 | Woman arrested on suspicion of strangling sister to death in Iwate Prefecture | https://japantoday.com/category/crime/woman-arrested-on-suspicion-of-strangling-sister-to-death-in-iwate-prefecture
+- news | Japan Today | 2026-12-09 | Second death in 8 days takes place at same station in Tokyo as woman is struck by train | https://japantoday.com/category/national/second-death-in-8-days-takes-place-at-same-station-in-tokyo-as-woman-is-struck-by-train
+- news | Japan Today | 2026-12-09 | Two dead in shooting at Hiroshima dental clinic | https://japantoday.com/category/crime/2-dead-in-shooting-at-Hiroshima-dental-clinic
 - news | NHK ニュース 主要 | 2026-08-08 | 「韓国サッカー協会が外国人審判員に性的接待」韓国メディア | http://www3.nhk.or.jp/news/html/20260808/k10015200271000.html
 - news | NHK ニュース 主要 | 2026-08-08 | ラグビーリーグワン フィジー出身選手が死亡 熱中症疑いで搬送 | http://www3.nhk.or.jp/news/html/20260808/k10015200291000.html
 - news | NHK ニュース 主要 | 2026-08-08 | 熊本地震 10年前の地震と隣り合う領域で発生か 専門家分析 | http://www3.nhk.or.jp/news/html/20260808/k10015200121000.html
@@ -210,6 +215,8 @@
 - news | Nikkei Asia |  | Malaysia's US-backed AI cloud raises tech sovereignty concerns | https://asia.nikkei.com/business/technology/artificial-intelligence/malaysia-s-us-backed-ai-cloud-raises-tech-sovereignty-concerns2
 - news | Nikkei Asia |  | Apple Pay launches in Pakistan as US tech giant expands reach | https://asia.nikkei.com/business/technology/apple-pay-launches-in-pakistan-as-us-tech-giant-expands-reach
 - news | Nikkei Asia |  | China battles economic pessimism as deflationary pressure persists | https://asia.nikkei.com/economy/china-battles-economic-pessimism-as-deflationary-pressure-persists
+- news | Nikkei Asia |  | Google strikes hydro deal with TEPCO, Sumitomo for Japan data centers | https://asia.nikkei.com/business/energy/google-strikes-hydro-deal-with-tepco-sumitomo-for-japan-data-centers
+- news | Nikkei Asia |  | Japan's JX Advanced Metals to invest in Rwandan tungsten miner | https://asia.nikkei.com/spotlight/supply-chain/japan-s-jx-advanced-metals-to-invest-in-rwandan-tungsten-miner2
 - news | The Japan Times | 2026-12-08 | Japan business failures up 14.6% in November | https://www.japantimes.co.jp/business/2026/12/08/business-failures-up-november/
 - news | The Japan Times | 2026-12-08 | German far right takes state power for first time since World War II | https://www.japantimes.co.jp/news/2026/12/08/world/politics/afd-eastern-state-win/
 - news | The Japan Times | 2026-12-08 | Chinese experts installed machinery at Iranian factory run by U.S.-sanctioned aerospace firm, sources say | https://www.japantimes.co.jp/news/2026/12/08/asia-pacific/china-iran-sanctioned-machinery/
@@ -255,3 +262,9 @@
 - news | The Japan Times | 2026-12-09 | JR East to introduce self-driving trains by 2035 | https://www.japantimes.co.jp/business/2026/12/09/companies/jr-east-driverless-trains/
 - news | The Japan Times | 2026-12-09 | U.S. calls on Congo to do more as it halts contributions to Ebola hazard bonuses | https://www.japantimes.co.jp/news/2026/12/09/world/politics/us-ebola-hazard-bonuses-drc/
 - news | The Japan Times | 2026-12-09 | Daft Punk’s Thomas Bangalter to curate Kyotophonie music festival | https://www.japantimes.co.jp/culture/2026/12/09/music/kyotophonie-music-festival-thomas-bangalter/
+- news | The Japan Times | 2026-12-09 | Man gets 15 years for attacks on LDP headquarters and Prime Minister’s Office | https://www.japantimes.co.jp/news/2026/12/09/japan/crime-legal/prime-minister-office-attack-ruling/
+- news | The Japan Times | 2026-12-09 | Rapidus developing digital twin for Chitose semiconductor plant | https://www.japantimes.co.jp/business/2026/12/09/companies/koike-rapidus-semicon/
+- news | The Japan Times | 2026-12-09 | CDP seeks reunification with DRP by year’s end | https://www.japantimes.co.jp/news/2026/12/09/japan/politics/cdp-drp-merger/
+- news | The Japan Times | 2026-12-09 | System failures disrupt flights at multiple airports in Japan | https://www.japantimes.co.jp/news/2026/12/09/japan/jal-ana-system-glitch/
+- news | The Japan Times | 2026-12-09 | Hamaoka nuclear plant safety screenings could face lengthy delay | https://www.japantimes.co.jp/news/2026/12/09/japan/hamaoka-nuclear-plant-safety-delays/
+- news | The Japan Times | 2026-12-09 | North Korea launches ‘multiple’ short-range ballistic missiles | https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/north-korea-missile-japan-december/

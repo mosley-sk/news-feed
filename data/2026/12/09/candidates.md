@@ -1,10 +1,10 @@
 # Candidates — 2026-12-09 (Tokyo) — last 24h
-# 3110 items collected, 3059 after mutes, 2749 distinct stories; top stories per section below.
+# 3294 items collected, 3238 after mutes, 2910 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (245 stories)
+## world (286 stories)
 - 13.5 | news | 6 sources: BBC World; The Guardian World; New York Times World; NPR World +2 | 2026-12-08 | Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened | https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates
   > German chancellor insists ‘liberal democracy is strong’ as AfD’s Ulrich Siegmund elected state premier in Saxony-Anhalt Far-right politician elected as German state premier for first time since 1945 Berlin correspondent As well as the protests taking place outside the parliament building in Magdeburg, there have been disturbances inside the chamber, with a member of the far-left Die Linke party…
   also: https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html
@@ -14,11 +14,14 @@
 - 7.5 | news | 4 sources: The Guardian World; France 24; The Japan Times; The Verge | 2026-12-08 | Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed | https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china
   > DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia’s technology to China The US Department of Justice announced charges on Tuesday against three people it accused of conspiring to illegally divert computer servers to China that featured Nvidia’s technology. One of the men charged, a Chinese executive, was allegedly working on behalf of Megaspeed, the…
   also: https://www.france24.com/en/tv-shows/business/20261208-us-indicts-chinese-man-for-diverting-nvidia-chips-to-china-on-behalf-of-megaspeed https://www.japantimes.co.jp/business/2026/12/09/tech/chinese-ceo-ai-chips-megaspeed-us/
+- 6.0 | news | 3 sources: Al Jazeera; France 24; The Japan Times | 2026-12-09 | North Korea launches ballistic missiles towards sea, Seoul's military says | https://www.france24.com/en/asia-pacific/20261209-north-korea-launches-suspected-missile-towards-sea-seoul-military-says
+  > North Korea fired multiple ballistic missiles towards the sea, South Korea's military said Wednesday, just days after Pyongyang's leader Kim Jong-un made his first state visit to China. Japan's Prime Minister’s Office earlier said North Korea fired a suspected missile but did not provide further details.
+  also: https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea?traffic_source=rss https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/north-korea-missile-japan-december/
 - 5.5 | news | 2 sources: France 24; Japan Today | 2026-12-08 | 'Extremist' AfD to lead Germany's first far-right state government since World War II | https://www.france24.com/en/video/20261208-extremist-afd-to-lead-germany-s-first-far-right-state-government-since-world-war-ii
   > Germany's far-right AfD party took power in one of Germany's 16 federal states ​on Tuesday for the first time since the end of World War Two, in what Chancellor Friedrich Merz described as a "profound turning point" for the country. The anti-immigration AfD has been designated as a "confirmed right-wing extremist" organisation in Saxony-Anhalt by the state's chapter of Germany's BfV security…
   also: https://japantoday.com/category/world/afd-to-lead-germany%27s-first-far-right-state-government-since-world-war-two3
 - 4.5 | news | 2 sources: BBC World; New York Times World | 2026-12-08 | U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China | https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html
-  > An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.
+  > An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia’s chief executive’s…
   also: https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss
 - 4.5 | news | 2 sources: The Guardian World; The Japan Times | 2026-12-08 | Far-right politician elected as German state premier for first time since 1945 | https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt
   > Chancellor Friedrich Merz calls election of AfD’s Ulrich Siegmund in Saxony-Anhalt a ‘profound turning point’ The far right is to head a German state for the…
@@ -38,11 +41,8 @@
 - 4.0 | news | 3 sources: BBC World; France 24; Japan Today | 2026-12-08 | Alexandria Ocasio-Cortez announces run for US Senate | https://www.france24.com/en/video/20261208-alexandria-ocasio-cortez-announces-run-for-us-senate
   > Alexandria Ocasio-Cortez, the popular, progressive Democrat known as AOC, has announced she will run for the US Senate in 2028, seeking to succeed Senate…
   also: https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss https://japantoday.com/category/world/Ocasio-Cortez-announces-2028-Senate-campaign-to-replace-Schumer-passing-on-a-presidential-run
-- 4.0 | official | 1 sources: UN News | 2026-12-06 | Deadly fighting derails Ebola response in DR Congo | https://news.un.org/feed/view/en/story/2026/12/1168941
-  > Two aid drivers were killed by armed groups in overnight attacks amid a rash of escalating violence in the eastern Democratic Republic of the Congo (DRC) that…
-  also: https://news.un.org/feed/view/en/story/2026/12/1168959
 
-## japan (226 stories)
+## japan (236 stories)
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-09 | Japan rewrites its playbook for defending the yen from bears | https://www.japantimes.co.jp/business/2026/12/09/economy/yen-defense-playbook-rewrite/
   > Tokyo has spent a record ¥27 trillion this year propping up its beleaguered currency, but it's not just the scale of its intervention that's changed.
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-08 | Warning against Scams Using the Bank of Japan's Name | http://www.boj.or.jp/en/about/organization/notice/index.htm
@@ -61,7 +61,7 @@
   > U.S. Immigration and Customs Enforcement has been largely silent about last week's shooting in San Antonio of a Honduran man who his family and lawyers say was…
 - 4.0 | news | 1 sources: Nikkei Asia |  | UK-based M&G eyes pension buyouts in Japan with partner Daiichi Life: CEO | https://asia.nikkei.com/business/insurance/uk-based-m-g-eyes-pension-buyouts-in-japan-with-partner-daiichi-life-ceo
 
-## markets (190 stories)
+## markets (201 stories)
 - 6.0 | news | 1 sources: CNBC Economy | 2026-11-30 | Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations | https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html
   > Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.
 - 4.5 | news | 2 sources: CNBC Top News; TechCrunch | 2026-12-08 | New York Times sues Musk's SpaceXSI for copyright infringement over AI training | https://www.cnbc.com/2026/12/08/new-york-times-sues-spacexsi-for-copyright-infringement-over-ai-training.html
@@ -80,7 +80,7 @@
 - 4.0 | official | 1 sources: Federal Reserve press releases | 2026-11-20 | Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances | https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm
 - 4.0 | official | 1 sources: Federal Reserve press releases | 2026-11-12 | Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services | https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm
 
-## tech (453 stories)
+## tech (466 stories)
 - 6.0 | blog | 1 sources: OpenAI news | 2026-12-02 | OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots | https://openai.com/index/expanding-our-salesforce-partnership
   > OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.
   also: https://openai.com/index/openai-aws-reinvent-2026
@@ -115,7 +115,7 @@
 - 4.0 | news | 1 sources: Wired | 2026-12-06 | Akai MPC Sample Review: I Made a Beat in 5 Minutes | https://www.wired.com/review/akai-mpc-sample/
   > After two months with this sampler, it’s the one I’d recommend to anyone who wants to make beats with something other than their laptop.
 
-## science (319 stories)
+## science (335 stories)
 - 7.5 | journal | 1 sources: PNAS | 2026-11-30 | 25 years of COMPASS: Histone H3K4 methylation-dependent and -independent functions in gene expression, development, and disease | https://www.pnas.org/doi/abs/10.1073/pnas.2631231123?af=R
   > Proceedings of the National Academy of Sciences, Volume 123, Issue 49, December 2026. SignificanceThe Complex of Proteins Associated with Set1 (COMPASS) family of enzymes is a central regulator of gene expression, development, and cell identity through histone H3 lysine 4 (H3K4) methylation with emerging catalytic and catalytic independent ...
   also: https://www.pnas.org/doi/abs/10.1073/iti4926123?af=R https://www.pnas.org/doi/abs/10.1073/pnas.2527001123?af=R
@@ -161,9 +161,11 @@
 - 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-08 | The Autonomous Research Compiler for Physics-Verified Device Design | https://arxiv.org/abs/2612.08604
   > The Autonomous Research Compiler (ARC) compiles 1,388,735 full-text scientific papers into 5,550,692 typed device graphs and runs a physics-verified closed research loop over them. Functional devices such as field-effect sensors, water electrolyzers, batteries, solar cells, and adsorption beds are coupled multi-component assemblies whose literature interleaves multiple devices, controls, and test…
 
-## biology (104 stories)
+## biology (123 stories)
 - 6.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-04 | Multi-modular human-derived assembloids as a scalable platform for modelling inter-regional network dynamics | https://www.biorxiv.org/content/10.64898/2026.12.02.770733v1?rss=1
   > The brain is organized into interconnected neuronal networks, whose communication is essential for brain function and is often altered in neurological disorders. How these neuronal networks organize their activity and communicate depends on multiple interacting factors, including their architecture and cellular composition. Human in vitro models, particularly brain organoid-based assembloids,…
+- 6.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-09 | Individual-level across-channel loudness suppression in normal-hearing and hearing-impaired listeners: Modeling and prediction of aided consonant-in-noise identification | https://www.biorxiv.org/content/10.64898/2026.12.05.771610v1?rss=1
+  > Listeners with similar pure-tone audiograms vary widely in broadband loudness summation and aided speech-in-noise performance. Recent loudness modeling shows that accounting for mid-bandwidth loudness depression requires across-channel suppression beyond peripheral compression, but it remains unknown whether this mechanism varies substantially across individuals with hearing loss. The current…
 - 4.5 | journal | 1 sources: eLife | 2026-12-08 | Effects of knockdown of autophagy pathway genes on Caenorhabditis elegans longevity are highly condition-dependent | https://elifesciences.org/articles/110620
   > Autophagy is proposed to protect against aging by clearing damaged cellular constituents. In line with this, several life-extending interventions in model organisms show some degree of autophagy dependence. In Caenorhabditis elegans , inhibiting autophagy can shorten, lengthen, or have no effect on lifespan. Differences between published findings likely reflect variability in experimental…
 - 4.5 | journal | 1 sources: eLife | 2026-12-07 | Automated behavioral profiling reveals baseline phenotypes in marmosets | https://elifesciences.org/articles/103586
@@ -171,11 +173,9 @@
 - 4.5 | journal | 1 sources: eLife | 2026-12-04 | TBRS-associated DNMT3A mutations de-repress cortical interneuron differentiation to disrupt neuronal network function | https://elifesciences.org/articles/111056
   > Pathogenic mutations in DNMT3A cause Tatton-BrownRahman Syndrome (TBRS), a disorder characterized by somatic overgrowth of multiple tissues, including the brain, and intellectual disability (together, OGID). Here, we investigated TBRS etiology using new human pluripotent stem cell models, modeling varying levels of TBRS-associated loss of DNMT3A function. We identified lineage-specific overgrowth…
 - 4.5 | journal | 1 sources: eLife | 2026-12-03 | Auditory cortical feedback signals are modulated during songbird courtship | https://elifesciences.org/articles/91769
-  > Auditory feedback is important for vocal learning and control, but it remains unclear how the presence of an audience affects neural representations of self-produced sounds. Here, we recorded neural activity from the auditory pallium in zebra finches practicing singing alone and directing courtship songs to females. We first discovered that many auditory neurons changed their singing-related…
-- 4.5 | journal | 1 sources: eLife | 2026-12-03 | WNKs regulate mouse behavior and alter central nervous system glucose uptake and insulin signaling | https://elifesciences.org/articles/100097
-  > Certain areas of the brain involved in episodic memory and behavior, such as the hippocampus, express high levels of insulin receptors and glucose…
+  > Auditory feedback is important for vocal learning and control, but it remains unclear how the presence of an audience affects neural representations of…
 
-## health (178 stories)
+## health (186 stories)
 - 6.5 | journal | 1 sources: The Lancet | 2026-11-04 | [Comment] Inclusion of pregnant and lactating women in the Tumaini vaccine efficacy trial: a landmark advance | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02155-0/fulltext?rss=yes
   > The Tumaini trial protocol (NCT07842107) developed by the National Institute of Biomedical Research of the Democratic Republic of the Congo and partners to evaluate the efficacy of vaccines against Bundibugyo virus (BDBV) includes pregnant and lactating women. This trial represents a groundbreaking ethical and public health advance for two reasons: (1) it addresses the substantial threat of…
 - 6.5 | journal | 1 sources: The Lancet | 2026-12-05 | [Correspondence] Consolidating institutions without consolidating the room | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02287-7/fulltext?rss=yes
@@ -197,7 +197,7 @@
   > Media reporting on the latest findings from the National Surveys of Sexual Attitudes and Lifestyles (Natsal-4), published today in The Lancet, is likely to…
   also: https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02340-8/fulltext?rss=yes https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02118-5/fulltext?rss=yes
 
-## energy (125 stories)
+## energy (128 stories)
 - 7.5 | journal | 1 sources: Joule | 2026-11-17 | Metal-oxo clusters stabilize electron-selective interfaces for efficient perovskite solar cells | https://www.cell.com/joule/fulltext/S2542-4351(26)00421-6?rss=yes
   > Efficient perovskite photovoltaics require durable interfaces compatible with scalable manufacturing. Solution-processable metal-oxo clusters combine robust inorganic frameworks with tunable organic components to enhance charge extraction and suppress ion migration. Complementary clusters stabilize both interfaces of the electron-transport layer, enabling a certified efficiency of 26.7% and…
 - 4.5 | journal | 1 sources: Joule | 2026-12-08 | A glocalized battery circular economy amidst the EU black mass export ban | https://www.cell.com/joule/fulltext/S2542-4351(26)00467-8?rss=yes
@@ -234,7 +234,7 @@
 - 4.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-08 | Omni-H3-AV: Scaling Universal Audio-Video Restoration to Infinite Horizons | https://arxiv.org/abs/2612.10365
   > Unified audio-video restoration faces conflicting failure modes: modern multi-degradation footage suffers blurred typography and over-warmed whites, whereas century-old archival cinema suffers chunk-boundary color flashes and speech enhancers that erase musical accompaniment. Naive unification breaks because text classifier-free guidance drifts chromatically, long bidirectional attention exhausts…
 
-## music (256 stories)
+## music (278 stories)
 - 8.5 | news | 4 sources: Gearnews; Rekkerd; MusicTech; KVR Audio top stories | 2026-12-08 | Bitwig Studio 6.2 Enters Public Beta with Event Modulators, Stem Separation and ARA 2 | https://www.kvraudio.com/news/bitwig-studio-6-2-enters-public-beta-with-event-modulators-stem-separation-and-ara-2-70440?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70440
   > Bitwig has opened the public beta of Bitwig Studio 6.2 . The update introduces Event Modulators, which let individual notes and audio events modulate parameters on their track. It also adds offline stem separation, stem mixing and export, ARA 2 support in the Arranger, and Track Presets. Event Modulators The new Modulation tool in the Detail Editor Panel lets users assign modulation directly from…
   also: https://www.gearnews.com/bitwig-studio-6-studio/ https://rekkerd.org/bitwig-studio-6-2-with-event-modulators-now-available-in-beta/
@@ -260,16 +260,17 @@
 - 5.5 | news | 2 sources: Rekkerd; KVR Audio top stories | 2026-12-08 | MeldaProduction releases version 18: MReverbDesigner, MResonanceKiller, CLAP and Windows on ARM | https://www.kvraudio.com/news/meldaproduction-releases-version-18-mreverbdesigner-mresonancekiller-clap-and-windows-on-arm-70407?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70407
   > MeldaProduction has released version 18 of its plugins. The free update adds two new plugins, MReverbDesigner and MResonanceKiller , a new default interface…
   also: https://rekkerd.org/meldaproduction-v18-mresonancekiller-and-mreverbdesigner-clap-support-more/
+- 5.5 | news | 2 sources: Rekkerd; KVR Audio instruments news | 2026-12-09 | Audio Oddities releases Radio Ranger - free theremin-style instrument played with the pitch and mod wheels (AU & VST3) | https://www.kvraudio.com/news/audio-oddities-releases-radio-ranger---free-theremin-style-instrument-played-with-the-pitch-and-mod-wheels-au-and-vst3-70420?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70420
+  > Audio Oddities , the plugin brand of Stockholm-based Super Bon , has released Radio Ranger , a free theremin-style instrument for Mac and Windows that is…
+  also: https://rekkerd.org/free-radio-ranger-theremin-inside-a-space-radio-by-audio-oddities/
 - 5.5 | news | 2 sources: Rekkerd; KVR Audio top stories | 2026-12-06 | VG Trumpet releases VG French Horn Virtual Instrument (VST2, VST3 & AU) | https://www.kvraudio.com/news/vg-trumpet-releases-vg-french-horn-virtual-instrument-vst2-vst3-and-au-70398?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70398
   > VG Trumpet has released VG French Horn , a sampled French horn virtual instrument for players of wind controllers, breath controllers and MIDI keyboards. The…
   also: https://rekkerd.org/vgtrumpet-releases-vg-french-horn-virtual-instrument/
 - 5.5 | news | 2 sources: Rekkerd; MusicTech | 2026-12-07 | KORG launches SQ-1 mkII compact step sequencer | https://rekkerd.org/korg-launches-sq-1-mkii-compact-step-sequencer/
   > KORG has announced the release of a compact 2 x 8-step sequencer that builds on the original SQ-1 with the addition of MIDI IN, Transpose, Custom Scale, and…
   also: https://musictech.com/news/gear/korg-sq-1-mkii/
-- 4.0 | news | 1 sources: MusicRadar | 2026-12-08 | “Let this be our Christmas gift to the musicians around the globe!”: KV331 Audio is giving away SynthMaster 2 for free until December 14 | https://www.musicradar.com/music-tech/let-this-be-our-christmas-gift-to-the-musicians-around-the-globe-kv331-audio-is-giving-away-synthmaster-2-for-free-until-december-14
-  > The semi-modular soft synth is usually priced at $49
 
-## culture (55 stories)
+## culture (65 stories)
 - 3.0 | news | 1 sources: Mashable | 2026-12-09 | Moon phase today: What the Moon will look like on December 9, 2026 | https://mashable.com/science/moon-phase-today-dec-9-2026
   > See the Moon phase expected for December 9, 2026 as well as when the next Full Moon is expected.
 - 2.5 | news | 2 sources: Rolling Stone; The Hollywood Reporter | 2026-12-08 | Where to Watch 2026 Rock & Roll Hall of Fame Induction Ceremony Live Online | https://www.hollywoodreporter.com/tv/tv-news/watch-rock-and-roll-hall-of-fame-induction-ceremony-free-2026-1236772305/
@@ -284,10 +285,10 @@
 - 1.0 | news | 1 sources: Know Your Meme news | 2025-03-26 | Elon Musk Gets Ratioed By The Official 'Assassin's Creed' Account On X After Calling Streamer Hasan Piker 'A Fraud' | https://knowyourmeme.com/news/fraud-gamer-elon-musk-gets-roasted-by-the-official-assassins-creed-x-account-after-calling-hasan-piker-a-sell-out
   > Elon Musk's attempt to clown on Twitch streamer Hasan Piker for playing Assassin's Creed: Shadows backfired after the official X account for Ubisoft's…
 
-## film (41 stories)
-- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-09 | Jeremy Leven, ‘The Notebook’ and ‘My Sister’s Keeper’ Screenwriter, Dies at 85 | https://variety.com/2026/film/people-news/jeremy-leven-dead-the-notebook-screenwriter-1236969685/
+## film (48 stories)
+- 4.0 | news | 3 sources: Variety; The Hollywood Reporter; Rolling Stone | 2026-12-09 | Jeremy Leven, ‘The Notebook’ and ‘My Sister’s Keeper’ Screenwriter, Dies at 85 | https://variety.com/2026/film/people-news/jeremy-leven-dead-the-notebook-screenwriter-1236969685/
   > Jeremy Leven, the screenwriter behind Hollywood hits like “The Notebook” and the director of “Don Juan DeMarco,” died of prostate cancer on Tuesday in New York City. He was 85. Leven got his start in the industry in 1985, adapting his novel “Creator,” about a scientist attempting to bring his deceased wife back to life […]
-  also: https://www.hollywoodreporter.com/movies/movie-news/jeremy-leven-dead-notebook-don-juan-demarco-sisters-keeper-1236772706/
+  also: https://www.hollywoodreporter.com/movies/movie-news/jeremy-leven-dead-notebook-don-juan-demarco-sisters-keeper-1236772706/ https://www.rollingstone.com/tv-movies/tv-movie-news/jeremy-leven-the-notebook-screenwriter-obituary-1235672681/
 - 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-09 | Taylor Swift Makes Surprise Appearance at Academy and Chanel Women’s Luncheon in Los Angeles | https://variety.com/2026/film/columns/taylor-swift-surprise-appearance-academy-chanel-womens-luncheon-1236969465/
   > Taylor Swift made a surprise appearance at the Academy and Chanel Women’s Luncheon on Tuesday. The event, held at the Academy Museum in Los Angeles, is considered a campaign stop for award-season contenders. Many of the 150 attendees are voting members of the Academy. Swift is an Oscar nominee favorite for her “Toy Story 5” […]
   also: https://www.hollywoodreporter.com/movies/movie-news/taylor-swift-appearance-academy-womens-luncheon-chanel-1236772552/
@@ -300,7 +301,7 @@
 - 1.0 | news | 1 sources: Variety | 2026-12-09 | Ranveer Singh’s ‘Dhurandhar The Revenge,’ ‘Pritam and Pedro’ Top IMDb’s Most Popular Indian Movies and Series of 2026 (EXCLUSIVE) | https://variety.com/2026/film/news/dhurandhar-revenge-pritam-pedro-top-imdb-india-2026-lists-1236967514/
   > Ranveer Singh’s “Dhurandhar The Revenge” has been named the most popular Indian movie of 2026 by IMDb, with “Pritam and Pedro,” Rajkumar Hirani’s first streaming series, taking first place among Indian series in the Amazon-owned database’s year-end rankings. Both lists draw on traffic from the more than 250 million people who visit IMDb worldwide each […]
 
-## other (42 stories)
+## other (43 stories)
 - 3.0 | news | 1 sources: Atlas Obscura | 2026-11-19 | Andrew Phung’s Favorite Calgary Spots | https://www.atlasobscura.com/articles/podcast-andrew-phung-favorite-calgary-spots
   > Listen and subscribe on Apple Podcasts , Spotify , and all major podcast apps. Andrew Phung: My friend and I were in Calgary at the same time, and I was like, “Yo, let me take you out for dinner.” And I remember getting to his hotel, and he’s like, “How’d you get here so fast?” I’m like, “It’s Calgary. There’s not that much traffic.” He’s blown away. And we went to this restaurant, CHARCUT , get…
 - 1.0 | news | 1 sources: Atlas Obscura | 2026-12-08 | Chapel of St. Dismas in Zagreb, Croatia | https://www.atlasobscura.com/places/chapel-of-st-dismas

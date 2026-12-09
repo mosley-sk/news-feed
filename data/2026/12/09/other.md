@@ -1,4 +1,4 @@
-# other — 2026-12-09 (Tokyo) — 48 items
+# other — 2026-12-09 (Tokyo) — 49 items
 # kind | source | published | title | link
 
 - news | Aeon essays | 2026-11-19 | At least it remembers | https://aeon.co/essays/what-would-parenting-by-ai-look-like
@@ -44,6 +44,7 @@
 - news | Atlas Obscura | 2026-12-07 | Poprad Deportation Memorial in Poprad, Slovakia | https://www.atlasobscura.com/places/poprad-deportation-memorial
 - news | Atlas Obscura | 2026-12-07 | 38 Oxley Road in Singapore, Singapore | https://www.atlasobscura.com/places/38-oxley-road
 - news | Atlas Obscura | 2026-12-07 | Darwen Steam Tram Reversing Triangle in Darwen, England | https://www.atlasobscura.com/places/darwen-steam-tram-reversing-triangle
+- news | Atlas Obscura | 2026-12-07 | The Waterfall of Kvarnbyn Mölndal in Mölndal, Sweden | https://www.atlasobscura.com/places/the-waterfall-of-kvarnbyn-molndal
 - news | Atlas Obscura | 2026-12-08 | 7 Real-Life Christmas Movie Locations You Can Visit | https://www.atlasobscura.com/articles/real-life-chrismas-movie-locations-to-visit
 - news | Atlas Obscura | 2026-12-08 | Domus Municipalis in Bragança, Portugal | https://www.atlasobscura.com/places/domus-municipalis
 - news | Atlas Obscura | 2026-12-08 | Sean Connery Bust in Tallinn, Estonia | https://www.atlasobscura.com/places/sean-connery-bust

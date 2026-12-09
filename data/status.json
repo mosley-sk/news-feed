@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T07:25:59.675555+00:00",
- "newItems": 380,
+ "updated": "2026-12-09T10:29:41.378247+00:00",
+ "newItems": 184,
  "feeds": 105,
  "failing": 0,
  "results": [
@@ -10,8 +10,8 @@
    "section": "world",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "entries": 31,
-   "kept": 31,
+   "entries": 34,
+   "kept": 34,
    "error": null,
    "http": 200
   },
@@ -21,8 +21,8 @@
    "section": "world",
    "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
    "ok": true,
-   "entries": 17,
-   "kept": 17,
+   "entries": 16,
+   "kept": 16,
    "error": null,
    "http": 200
   },
@@ -43,7 +43,7 @@
    "section": "world",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
    "ok": true,
-   "entries": 57,
+   "entries": 56,
    "kept": 40,
    "error": null,
    "http": 200
@@ -384,8 +384,8 @@
    "section": "tech",
    "url": "https://hnrss.org/frontpage?points=200",
    "ok": true,
-   "entries": 13,
-   "kept": 13,
+   "entries": 11,
+   "kept": 11,
    "error": null,
    "http": 200
   },
@@ -494,7 +494,7 @@
    "section": "science",
    "url": "https://www.pnas.org/action/showFeed?type=etoc&feed=rss&jc=pnas",
    "ok": true,
-   "entries": 86,
+   "entries": 84,
    "kept": 40,
    "error": null,
    "http": 200
