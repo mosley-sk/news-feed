@@ -1,0 +1,180 @@
+#!/usr/bin/env python3
+"""Turn the last 24 hours of collected items into a short, ranked candidates list.
+
+Writes data/YYYY/MM/DD/candidates.md (Tokyo date). No AI: it groups the same story reported
+by several outlets, scores each story, and keeps the top few per section.
+
+Scoring, in short:
+  - News: more independent outlets on the same story = more important.
+  - Research (journal, preprint, lab): items no news outlet has picked up are flagged
+    UNDER-RADAR; journals score above lab releases, which score above preprints.
+  - Keyword boosts and mutes from interests.yaml.
+"""
+import json
+import re
+import sys
+from collections import Counter, defaultdict
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+JST = timezone(timedelta(hours=9))
+NOW = datetime.now(timezone.utc)
+HOURS = 24
+SUMMARY_CHARS = 180
+SIM = 0.3            # token overlap needed to treat two items as the same story
+
+QUOTA = {"world": 12, "japan": 10, "markets": 10, "tech": 14, "science": 10, "physics": 5,
+         "materials": 4, "biology": 6, "health": 8, "energy": 5, "space": 5, "audio": 4,
+         "music": 12, "culture": 6, "film": 5, "other": 4}
+NEWS_KINDS = {"news", "official", "blog"}
+RESEARCH_BASE = {"journal": 2.5, "institute": 2.0, "preprint": 1.5}
+STOP = set("""a an the and or but of to in on at for from by with as is are was were be been being
+this that these those it its into over after before about than then new says said say will would
+can could may might more most how why what when who which where amid via vs not no up out just
+first year years week day days time report reports study finds""".split())
+
+
+def day_dir(d):
+    return ROOT / "data" / f"{d:%Y}" / f"{d:%m}" / f"{d:%d}"
+
+
+def read_jsonl(path):
+    if not path.exists():
+        return []
+    rows = []
+    for line in path.read_text(encoding="utf-8").splitlines():
+        try:
+            rows.append(json.loads(line))
+        except json.JSONDecodeError:
+            pass
+    return rows
+
+
+def tokens(item):
+    title = item["title"]
+    if item.get("lang") == "ja":
+        s = re.sub(r"[\s\W_]+", "", title)
+        return {s[i:i + 2] for i in range(len(s) - 1)}
+    words = re.findall(r"[a-z0-9][a-z0-9'\-]+", title.lower())
+    tk = {w for w in words if w not in STOP and len(w) > 2}
+    # Add proper names from the start of the summary (people, places, organisations),
+    # which stay the same when outlets word their headlines differently.
+    head = " ".join((item.get("summary") or "").split()[:40])
+    names = re.findall(r"\b[A-Z][a-zA-Z\-]{2,}\b", head)
+    tk |= {n.lower() for n in names if n.lower() not in STOP}
+    return tk
+
+
+def compile_boosts(cfg):
+    out = []
+    for group in cfg.get("boost", []):
+        pats = []
+        for term in group["terms"]:
+            t = re.escape(term)
+            # Whole-word match for latin terms; plain substring for Japanese.
+            pats.append(t if re.search(r"[^\x00-\x7f]", term) else rf"(?<![A-Za-z0-9]){t}(?![A-Za-z0-9])")
+        out.append((group["weight"], re.compile("|".join(pats), re.I)))
+    return out
+
+
+def main() -> int:
+    cfg = yaml.safe_load((ROOT / "interests.yaml").read_text(encoding="utf-8")) or {}
+    boosts = compile_boosts(cfg)
+    mutes = [m.lower() for m in cfg.get("mute", [])]
+
+    today = NOW.astimezone(JST).date()
+    cutoff = (NOW - timedelta(hours=HOURS)).isoformat()
+    items = [it for d in (today, today - timedelta(days=1))
+             for it in read_jsonl(day_dir(d) / "items.jsonl") if it.get("firstSeen", "") >= cutoff]
+    total = len(items)
+    items = [it for it in items if not any(m in it["title"].lower() for m in mutes)]
+
+    # Group the same story: greedy clustering on title-token overlap, using an inverted index.
+    clusters, index = [], defaultdict(set)
+    for it in items:
+        tk = tokens(it)
+        best, best_sim = None, 0.0
+        if len(tk) >= 3:
+            counts = Counter(c for t in tk for c in index[t])
+            for cid, shared in counts.most_common(15):
+                if shared < 3:
+                    break
+                ctk = clusters[cid]["tokens"]
+                sim = shared / len(tk | ctk)
+                if sim > best_sim:
+                    best, best_sim = cid, sim
+        if best is not None and best_sim >= SIM:
+            clusters[best]["items"].append(it)
+        else:
+            cid = len(clusters)
+            clusters.append({"tokens": tk, "items": [it]})
+            for t in tk:
+                index[t].add(cid)
+
+    scored = []
+    for c in clusters:
+        its = c["items"]
+        kinds = {it["kind"] for it in its}
+        sources = list(dict.fromkeys(it["source"] for it in its))
+        news_sources = {it["source"] for it in its if it["kind"] in NEWS_KINDS}
+        research = [it for it in its if it["kind"] in RESEARCH_BASE]
+        under_radar = bool(research) and not news_sources
+        if under_radar:
+            score = max(RESEARCH_BASE[it["kind"]] for it in research)
+        else:
+            score = 1.0 + 1.5 * (len(news_sources) - 1) + (1.0 if "official" in kinds else 0.0)
+            if research:
+                score += 1.0  # a story with a paper behind it
+        text = " ".join(it["title"] + " " + (it.get("summary") or "") for it in its)
+        score += min(6, sum(w for w, rx in boosts if rx.search(text)))
+        # Lead item: prefer the primary source (journal/official/institute), else the longest summary.
+        rank = {"journal": 0, "official": 1, "institute": 2, "preprint": 3, "news": 4, "blog": 5}
+        lead = sorted(its, key=lambda it: (rank.get(it["kind"], 9), -len(it.get("summary") or "")))[0]
+        section = Counter(it["section"] for it in its).most_common(1)[0][0]
+        scored.append({"score": score, "section": section, "lead": lead, "sources": sources,
+                       "kinds": sorted(kinds), "underRadar": under_radar,
+                       "alt": [it["link"] for it in its if it["link"] != lead["link"]][:2]})
+
+    by_section = defaultdict(list)
+    for s in scored:
+        by_section[s["section"]].append(s)
+
+    out = [f"# Candidates — {today:%Y-%m-%d} (Tokyo) — last {HOURS}h",
+           f"# {total} items collected, {len(items)} after mutes, {len(clusters)} distinct stories; "
+           f"top stories per section below.",
+           "# Line: score | kinds | n sources: names | title | link  (UNDER-RADAR = research no news outlet has covered)",
+           "# '>' lines are the feed's own summary, trimmed; 'also:' are other outlets' links.", ""]
+    kept = 0
+    for section, quota in QUOTA.items():
+        rows = sorted(by_section.get(section, []), key=lambda s: -s["score"])[:quota]
+        if not rows:
+            continue
+        out.append(f"## {section} ({len(by_section[section])} stories)")
+        for s in rows:
+            ld = s["lead"]
+            flag = " | UNDER-RADAR" if s["underRadar"] else ""
+            pub = (ld.get("published") or "")[:10]
+            names = "; ".join(s["sources"][:4]) + (f" +{len(s['sources']) - 4}" if len(s["sources"]) > 4 else "")
+            out.append(f"- {s['score']:.1f} | {','.join(s['kinds'])} | {len(s['sources'])} sources: {names}"
+                       f"{flag} | {pub} | {ld['title']} | {ld['link']}")
+            summ = (ld.get("summary") or "").strip()
+            if summ:
+                summ = summ if len(summ) <= SUMMARY_CHARS else summ[:SUMMARY_CHARS].rsplit(" ", 1)[0] + "…"
+                out.append(f"  > {summ}")
+            if s["alt"]:
+                out.append(f"  also: {' '.join(s['alt'])}")
+            kept += 1
+        out.append("")
+
+    folder = day_dir(today)
+    folder.mkdir(parents=True, exist_ok=True)
+    (folder / "candidates.md").write_text("\n".join(out), encoding="utf-8")
+    print(f"candidates: {kept} stories from {len(clusters)} ({total} items) -> {folder / 'candidates.md'}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

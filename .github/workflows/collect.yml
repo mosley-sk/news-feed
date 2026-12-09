@@ -35,6 +35,9 @@ jobs:
       - name: Collect feeds and build the page
         run: python scripts/collect.py --site _site
 
+      - name: Rank the last 24 hours into candidates.md
+        run: python scripts/rank.py
+
       - name: Commit new items
         run: |
           git config user.name "news-feed-bot"

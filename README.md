@@ -14,8 +14,14 @@ data/YYYY/MM/DD/items.jsonl    every item first seen that day (Tokyo date), one 
                                title, link, summary (up to 600 chars), authors, published, doi,
                                source, section, kind (news/journal/preprint/institute/official/blog), lang
 data/YYYY/MM/DD/<section>.md   the same items as one line each: kind | source | published | title | link
+data/YYYY/MM/DD/candidates.md  the last 24 hours ranked into ~120 top stories across all sections
+                               (rebuilt every run by scripts/rank.py; the Morning Hub brief reads this)
 data/status.json               whether each feed worked on the last run, with the error if not
 ```
+
+`candidates.md` is made without AI: the same story from several outlets is grouped into one line
+with an outlet count; news scores higher the more outlets cover it; research that no news outlet has
+covered is flagged UNDER-RADAR; [`interests.yaml`](interests.yaml) adds keyword boosts and mutes.
 
 The per-section `.md` files are the cheap input for analysis: one section for one day is a few
 kilobytes, so an AI can read exactly the slice it needs. `items.jsonl` has the summaries when

@@ -1,0 +1,37 @@
+# Used by scripts/rank.py to score items for the daily candidates list.
+# Edit freely: weights add to an item's score when any pattern appears in its title or summary
+# (case-insensitive; plain words match whole words, so "AI" won't match "said").
+
+boost:
+  # Audio, music production and plugins
+  - {weight: 3, terms: [audio plugin, plugin, VST, VST3, CLAP, AU plugin, JSFX, REAPER, DAW, DSP, synth, synthesizer, sampler, mixing, mastering, loudness, spatial audio, Dolby Atmos, MIDI, modular, Eurorack, Akai, Ableton, Logic Pro, Pro Tools, Bitwig, Cubase, Native Instruments, Arturia, Roland, Korg, Yamaha, Behringer, Universal Audio, Waves, iZotope, FabFilter]}
+  - {weight: 2, terms: [AI music, music generation, Suno, Udio, music copyright, royalties, streaming payouts, Spotify, sample clearance]}
+  # Japan, as it affects a long-term foreign resident and global markets
+  - {weight: 3, terms: [Bank of Japan, BOJ, yen, JGB, residence card, visa, permanent residency, immigration, foreign residents, My Number, health insurance, pension, consumption tax, 在留, 永住, 外国人, マイナンバー, 年金, 日銀, 円安, 円高]}
+  # Markets and the economy (news, not a price board)
+  - {weight: 2, terms: [Federal Reserve, Fed, FOMC, rate cut, rate hike, inflation, CPI, jobs report, payrolls, recession, Treasury yields, bond market, tariff, earnings, Nvidia, S&P 500, Nasdaq, intervention]}
+  # AI and computing
+  - {weight: 2, terms: [Anthropic, Claude, OpenAI, Gemini, DeepMind, LLM, language model, AI agent, agents, open-weight, open source model, AI safety, AI regulation, chip export, TSMC, quantum computer, cryptography, post-quantum]}
+  # Science and health areas of interest
+  - {weight: 2, terms: [battery, solid-state, fusion, superconduct, perovskite, neuroscience, brain, hearing, auditory, tinnitus, cochlear, sleep, longevity, aging, dementia, Alzheimer, gene therapy, CRISPR, clinical trial, vaccine, exoplanet, telescope, asteroid, Mars, Moon]}
+  # Big-picture security and safety
+  - {weight: 2, terms: [ceasefire, invasion, missile, sanctions, Taiwan, North Korea, earthquake, tsunami, typhoon, outbreak, pandemic, evacuation]}
+
+mute:
+  # Patterns that drop an item from the candidates list (case-insensitive substrings).
+  - "% off"
+  - "deal of the day"
+  - "deals:"
+  - "black friday"
+  - "cyber monday"
+  - "giveaway"
+  - "best buy"
+  - "gift guide"
+  - "horoscope"
+  - "crossword"
+  - "wordle"
+  - "quiz:"
+  - "podcast:"
+  - "live updates"
+  - "live:"
+  - "sponsored"
