@@ -1,0 +1,55 @@
+# culture — 2026-12-10 (Tokyo) — 52 items
+# kind | source | published | title | link
+
+- news | Mashable | 2026-12-09 | The 9 best dating apps for women in 2026, tested and ranked | https://mashable.com/roundup/best-dating-apps-women-2026-tested-ranked
+- news | Mashable | 2026-12-09 | How to watch Arsenal vs. Real Madrid online for free | https://mashable.com/entertainment/arsenal-real-madrid-champions-league-2026-live-stream-for-free
+- news | Mashable | 2026-12-09 | Zelda Switch 2 restock: Live restock updates at Walmart, Target, and Best Buy (Dec. 9) | https://mashable.com/tech/zelda-nintendo-switch-2-restock-tracker-where-to-buy
+- news | Mashable | 2026-12-09 | Brevilles Bambino espresso machine is back to its lowest price at Amazon — save $50 before Christmas | https://mashable.com/tech/dec-9-breville-bambino-espresso-machine-deal
+- news | Mashable | 2026-12-09 | Hydro Flasks Micro bottle is on sale in time for Christmas: Save $5.72 | https://mashable.com/life/dec-9-hydro-flask-micro-deal
+- news | Mashable | 2026-12-09 | Daily Shows Desi Lydic mocks Trump for making Kennedy Center Honors speech all about him | https://mashable.com/entertainment/daily-show-desi-lydic-trump-kennedy-center-honors-speech
+- news | Mashable | 2026-12-09 | The Motorola Razr Fold is free right now with this wild T-Mobile deal: How to qualify | https://mashable.com/tech/dec-9-free-motorola-razr-fold-tmobile-deal
+- news | Mashable | 2026-12-09 | The perfect stocking stuffer just went on sale: Save $8.01 on Hotdot rechargeable hand warmers | https://mashable.com/life/dec-9-hotdot-hand-warmers-deal
+- news | Mashable | 2026-12-09 | The DJI Osmo Pocket 3 Creator Combo has dropped to a new low — save $163 at Amazon | https://mashable.com/tech/dec-9-dji-osmo-pocket-3-bundle-deal
+- news | Mashable | 2026-12-09 | Spotify to lay off 5 percent of its workforce, at least 400 people | https://mashable.com/tech/spotify-layoffs-staff-cuts
+- news | Mashable | 2026-12-09 | The Pokémon TCG Mega Forces Tins are close to their all-time low price on Amazon — save nearly $15 | https://mashable.com/life/dec-9-pokemon-tcg-mega-forces-tin-deal
+- news | Mashable | 2026-12-09 | Amazon just expanded same-day grocery delivery to 3,000+ U.S. cities: How it works | https://mashable.com/life/amazon-grocery-launch-how-it-works
+- news | Mashable | 2026-12-09 | Seth Meyers slams Trump for his use of TikTok $400 million settlement | https://mashable.com/entertainment/seth-meyers-trump-tiktok-settlement-money
+- news | Mashable | 2026-12-09 | Magic: The Gathering Nauctis The Sunken Realm Booster Display Box preorders are under market price — save almost $30 | https://mashable.com/life/dec-9-magic-the-gathering-nauctis-the-sunken-realm-booster-display-box
+- news | Mashable | 2026-12-09 | Upgrade to 4K streaming before Christmas: Save over $60 on the Roku Ultra at Amazon | https://mashable.com/tech/dec-9-roku-ultra-deal
+- news | Mashable | 2026-12-09 | You can now play GTA 6 on Samsung TVs without a console | https://mashable.com/entertainment/gta-6-samsung-smart-tv-xbox-cloud-gaming
+- news | Mashable | 2026-12-09 | BTS’s Suga just dropped limited-edition Loop Switch earplugs ahead of world tour: Where to buy | https://mashable.com/tech/bts-suga-loop-switch-earplugs-limited-edition-price-where-to-buy
+- news | Mashable | 2026-12-09 | AI matchmaker from Hinge founder launches in New York | https://mashable.com/life/overtone-ai-matchmaker-hinge-justin-mcleod-launches-in-new-york
+- news | Mashable | 2026-12-09 | Hinge officially launches new, lower-priced subscription tier | https://mashable.com/life/hingeone-new-subscription-tier-from-hinge
+- news | Mashable | 2026-12-09 | Krillion answers today: One in a Krillion questions, answers for Dec. 9, 2026 | https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-9-2026
+- news | Mashable | 2026-12-09 | LG’s 39-inch UltraGear evo 5K2K OLED gaming monitor drops to its lowest-ever price — save over $600 | https://mashable.com/tech/dec-9-lg-ultragear-evo-curved-gaming-monitor-deal
+- news | Mashable | 2026-12-09 | A24s Slayground trailer teases a messed-up horror mystery | https://mashable.com/entertainment/slayground-trailer-a24
+- news | Mashable | 2026-12-09 | The Pokémon TCG 30th Celebration Ultra-Premium Collection is back in stock at Amazon: Shop for $454.99 | https://mashable.com/life/dec-9-pokemon-tcg-30th-celebration-ultra-premium-collection-deal
+- news | Mashable | 2026-12-09 | Burger King is opening a giant Snoopy Doghouse pop-up in NYC: How to reserve a spot and claim free Snoopy beanies | https://mashable.com/life/burger-king-peanuts-holiday-table-pop-up-snoopy-beanie-how-to-book
+- news | Mashable | 2026-12-09 | Need a New Years date? Check out the best dating apps for LGBTQ women. | https://mashable.com/roundup/best-dating-apps-for-lesbians
+- news | Mashable | 2026-12-09 | Magic: The Gathering is officially getting a Star Wars crossover: Watch epic launch video of multi-year collab | https://mashable.com/life/star-wars-magic-the-gathering-2027-launch-video
+- news | Mashable | 2026-12-09 | Its cuffing season — here are the best dating apps for serious relationships | https://mashable.com/roundup/best-dating-apps-for-serious-relationships
+- news | Mashable | 2026-12-09 | How to watch Palmeiras vs. Toluca online for free | https://mashable.com/entertainment/palmeiras-toluca-fifa-intercontinental-cup-2026-live-stream-for-free
+- news | Mashable | 2026-12-09 | Anker just launched the Sleep Earbuds 4 and Amazon orders come with a free speaker | https://mashable.com/tech/dec-9-anker-sleep-earbuds-4-deal
+- news | Mashable | 2026-12-09 | The Pokémon TCG: 30th Celebration Mini Tin is 26% off at Amazon right now | https://mashable.com/entertainment/dec-9-pokemon-mini-tin-deal
+- news | Mashable | 2026-12-09 | Netflix Pride and Prejudice creator irks Austen fans with Wickham hot take | https://mashable.com/entertainment/pride-and-prejudice-wickham-dolly-alderton-threads
+- news | Mashable | 2026-12-09 | Upgrade your WFH lunch game: Save 40% on CHEF iQ smart cooking appliances with voucher code | https://mashable.com/tech/dec-9-chef-iq-holidays-deal
+- news | Mashable | 2026-12-09 | Build an unbeatable deck with this discounted Pokémon TCG Mega Evolution—Chaos Rising Booster Display | https://mashable.com/life/dec-9-pokemon-tcg-mega-evolution-chaos-rising-booster-display-deal
+- news | Polygon | 2026-12-09 | The Status of Every 2025 Game Awards Reveal, One Year Later | https://www.polygon.com/game-awards-2025-every-announcement-one-year-later/
+- news | Polygon | 2026-12-09 | Sonic the Hedgehog 4 Gets First Official Trailer With a Surprise Time-Travel Twist | https://www.polygon.com/sonic-the-hedgehog-4-trailer-metal-sonic-sonic-cd/
+- news | Polygon | 2026-12-09 | Should you buy Eddie's NFT in GTA 6? | https://www.polygon.com/gta-6-nft-eddie-acosta-say-yes-to-yield-should-you-buy-grand-theft-auto/
+- news | Polygon | 2026-12-09 | Injustice 3 Leak Points to Big Fighting Game Reveal at The Game Awards | https://www.polygon.com/injustice-3-leaks-netherrealm-studios-dc-the-game-awards-2026/
+- news | Polygon | 2026-12-09 | Magic's Biggest Pauper Event Keeps Breaking Records | https://www.polygon.com/magic-mtg-pauper-paupergeddon-eternal-edition-weekend-decks-results/
+- news | Polygon | 2026-12-09 | Should you kill or spare Kyle in GTA 6? | https://www.polygon.com/gta-6-kill-or-spare-kyle-mckittrick-hulk/
+- news | Polygon | 2026-12-09 | Chatfield Storage & Logistics safe code location in GTA 6 | https://www.polygon.com/gta-6-chatfield-storage-logistics-safe-code-location-grand-theft-auto/
+- news | Polygon | 2026-12-09 | Coyote vs. Acme Officially Sets New Streaming Home on Paramount Plus | https://www.polygon.com/coyote-vs-acme-streaming-release-date-paramount-plus/
+- news | Polygon | 2026-12-09 | Persona 6 Shows Signs of Life Days Before Rumored Game Awards Reveal | https://www.polygon.com/persona-6-steam-update-the-game-awards-2026-reveal-rumor/
+- news | Polygon | 2026-12-09 | Frank Alvarez is a Gamer Dad - Pokemon is for Kids | https://www.polygon.com/video/frank-alvarez-is-a-gamer-dad-pokemon-is-for-kids/
+- news | Rolling Stone | 2026-12-09 | The 25 Best Country and Americana Albums of 2026 | https://www.rollingstone.com/music/music-country-lists/best-country-albums-of-2026-1235657585/
+- news | Rolling Stone | 2026-12-09 | Michael McDonald Can’t Believe He’s Part of ‘GTA VI’: ‘Closest Thing to a Hit I’ve Had in a While’ | https://www.rollingstone.com/music/music-features/michael-mcdonald-interview-song-in-grand-theft-auto-game-1235672177/
+- news | Rolling Stone | 2026-12-09 | ‘Avengers: Doomsday’ Directors: Pretty, Pretty Please Don’t Spoil Our Movie | https://www.rollingstone.com/tv-movies/tv-movie-news/avengers-doomsday-directors-dont-spoil-movie-1235672694/
+- news | Rolling Stone | 2026-12-09 | The Grammys’ Best New Artist Category Is Anyone’s Game This Year | https://www.rollingstone.com/music/music-features/2027-grammys-best-new-artist-predictions-ella-langley-geese-1235670096/
+- news | Rolling Stone | 2026-12-09 | What Surprises Are in Store in the 2027 Grammys’ Best Rap Album Contest? | https://www.rollingstone.com/music/music-features/2027-grammys-best-rap-album-predictions-1235671348/
+- news | Rolling Stone | 2026-12-09 | All Bets Are on Rosalía in the Record of the Year Grammys Race | https://www.rollingstone.com/music/music-features/2027-grammys-predictions-record-of-the-year-1235672448/
+- news | Rolling Stone | 2026-12-09 | AOC Isn’t Running for President. Progressives Shouldn’t Despair | https://www.rollingstone.com/politics/politics-features/aoc-president-progressives-1235672704/
+- news | Rolling Stone | 2026-12-09 | Library of Congress Adds ‘Avengers,’ ‘Moulin Rouge,’ ‘9 to 5’ to National Film Registry | https://www.rollingstone.com/tv-movies/tv-movie-news/national-film-registry-avengers-stand-by-me-9-to-5-1235672714/
+- news | Rolling Stone | 2026-12-09 | Remember Beatle Boots? Paul McCartney Toasts the Footwear Phenomenon in ‘Chelsea Boots’ Video | https://www.rollingstone.com/music/music-news/paul-mccartney-chelsea-boots-music-video-1235672716/

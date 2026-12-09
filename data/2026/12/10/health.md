@@ -1,0 +1,37 @@
+# health — 2026-12-10 (Tokyo) — 34 items
+# kind | source | published | title | link
+
+- news | Medical Xpress | 2026-12-09 | Heat, rain drive surge in dengue in Bangladesh | https://medicalxpress.com/news/2026-12-surge-dengue-bangladesh.html
+- news | Medical Xpress | 2026-12-09 | Older adults with mild depressive symptoms adhere to blueberry powder intervention | https://medicalxpress.com/news/2026-12-older-adults-mild-depressive-symptoms.html
+- news | Medical Xpress | 2026-12-09 | New study explores how age-related muscle decline affects multitasking | https://medicalxpress.com/news/2026-12-explores-age-muscle-decline-affects.html
+- news | Medical Xpress | 2026-12-09 | High humidity exposes hidden health risks in hospital air conditioning | https://medicalxpress.com/news/2026-12-high-humidity-exposes-hidden-health.html
+- news | Medical Xpress | 2026-12-09 | Who controls what AI learns from surgery? Surgeons call for shared oversight | https://medicalxpress.com/news/2026-12-ai-surgery-surgeons-oversight.html
+- news | Medical Xpress | 2026-12-09 | AI model may improve treatment selection for intermediate-risk, HR-positive, HER2-negative breast cancer | https://medicalxpress.com/news/2026-12-ai-treatment-intermediate-hr-positive.html
+- news | Medical Xpress | 2026-12-09 | Skipping anthracycline-based chemoimmunotherapy may be an option for some patients with triple-negative breast cancer | https://medicalxpress.com/news/2026-12-anthracycline-based-chemoimmunotherapy-option-patients.html
+- news | Medical Xpress | 2026-12-09 | Local brain environments, sex differences dictate where lasting damage takes hold during multiple sclerosis | https://medicalxpress.com/news/2026-12-local-brain-environments-sex-differences.html
+- news | Medical Xpress | 2026-12-09 | Nearly half of Arab Gulf university students report symptoms of depression, anxiety or stress | https://medicalxpress.com/news/2026-12-arab-gulf-university-students-symptoms.html
+- news | Medical Xpress | 2026-12-09 | What does the new definition of ultraprocessed foods mean? An expert explains | https://medicalxpress.com/news/2026-12-definition-ultraprocessed-foods-expert.html
+- news | Medical Xpress | 2026-12-09 | New study reveals why a medical VR investment of about $1 billion struggled to scale | https://medicalxpress.com/news/2026-12-reveals-medical-vr-investment-billion.html
+- news | Medical Xpress | 2026-12-09 | 'Don't eat me' signal from cell-surface protein can contribute to lung fibrosis | https://medicalxpress.com/news/2026-12-dont-cell-surface-protein-contribute.html
+- news | Medical Xpress | 2026-12-09 | Study links some ultraprocessed foods to faster aging | https://medicalxpress.com/news/2026-12-links-ultraprocessed-foods-faster-aging.html
+- news | Medical Xpress | 2026-12-09 | What counts as ultraprocessed food? Even nutrition researchers agree it's not always clear | https://medicalxpress.com/news/2026-12-ultraprocessed-food-nutrition.html
+- news | Medical Xpress | 2026-12-09 | Genetic testing can provide fast answers for babies with epilepsy | https://medicalxpress.com/news/2026-12-genetic-fast-babies-epilepsy.html
+- news | Medical Xpress | 2026-12-09 | Menopause symptoms could start earlier than most women think | https://medicalxpress.com/news/2026-12-menopause-symptoms-earlier-women.html
+- news | Medical Xpress | 2026-12-09 | When 'swole' becomes the new normal: Exposure to muscular bodies changes young men's perceptions | https://medicalxpress.com/news/2026-12-swole-exposure-muscular-bodies-young.html
+- news | Medical Xpress | 2026-12-09 | AI could help spot cybersecurity gaps in at-home medical monitoring | https://medicalxpress.com/news/2026-12-ai-cybersecurity-gaps-home-medical.html
+- news | Medical Xpress | 2026-12-09 | 3-year medical school graduates are as ready for residency as 4-year peers, reports suggest | https://medicalxpress.com/news/2026-12-year-medical-school-ready-residency.html
+- news | Medical Xpress | 2026-12-09 | 'Disorder builds order': Scientists reveal how immune proteins assemble to activate inflammation | https://medicalxpress.com/news/2026-12-disorder-scientists-reveal-immune-proteins.html
+- news | Medical Xpress | 2026-12-09 | Some diets might help manage Crohn's disease, but evidence lacking for ulcerative colitis | https://medicalxpress.com/news/2026-12-diets-crohn-disease-evidence-lacking.html
+- news | Medical Xpress | 2026-12-09 | Engineers discover promising approach to help aging people better respond to vaccines | https://medicalxpress.com/news/2026-12-approach-aging-people-vaccines.html
+- news | Medical Xpress | 2026-12-09 | Younger Australians are drinking less while older generations face increasing alcohol harms | https://medicalxpress.com/news/2026-12-younger-australians-older-generations-alcohol.html
+- news | Medical Xpress | 2026-12-09 | Wildfire risks reach 9 in 10 U.S. nursing homes, climate study finds | https://medicalxpress.com/news/2026-12-wildfire-nursing-homes-climate.html
+- news | Medical Xpress | 2026-12-09 | New research identifies emotional impact of inherited retinal diseases | https://medicalxpress.com/news/2026-12-emotional-impact-inherited-retinal-diseases.html
+- journal | Nature Medicine | 2026-12-09 | A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial | https://www.nature.com/articles/s41591-026-04765-0
+- news | STAT News | 2026-12-09 | Journal editors: Diabetes Association CEO must go | https://www.statnews.com/2026/12/09/health-news-journal-editors-say-diabetes-association-ceo-must-go/?utm_campaign=rss
+- news | STAT News | 2026-12-09 | STAT+: Pharmalittle: We’re reading about a Tennessee PBM law, Swedish pushback against Trump, and more | https://www.statnews.com/pharmalot/2026/12/09/pbm-law-in-tennessee-swedish-pushback-against-trump-policy/?utm_campaign=rss
+- news | STAT News | 2026-12-09 | STAT+: The case for slowing down health AI, and other takeaways the Machine Learning for Health symposium | https://www.statnews.com/2026/12/09/machine-learning-conferences-neurips-ml4h-ai-prognosis/?utm_campaign=rss
+- news | STAT News | 2026-12-09 | Earlier measles vaccination recommended for infants traveling near outbreaks | https://www.statnews.com/2026/12/09/early-measles-vaccine-infants-new-recommendation-aap/?utm_campaign=rss
+- news | STAT News | 2026-12-09 | STAT+: Data issues thwart plans for closely watched MASH drug | https://www.statnews.com/2026/12/09/biotech-news-data-issues-thwart-plans-for-closely-watched-mash-drug/?utm_campaign=rss
+- news | ScienceDaily top health | 2026-12-09 | Breakthrough drug reverses signs of skin aging and dramatically speeds healing | https://www.sciencedaily.com/releases/2026/12/261209014531.htm
+- news | ScienceDaily top health | 2026-12-09 | Popular salty snacks linked to 32% higher risk of chronic bowel disease | https://www.sciencedaily.com/releases/2026/12/261208005144.htm
+- preprint | medRxiv (all) | 2026-12-09 | Processing Pipelines for Tracking Longitudinal -FDG PET Decline in Neurodegenerative Dementias | https://www.medrxiv.org/content/10.64898/2026.12.07.26369791v1?rss=1

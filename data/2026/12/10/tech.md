@@ -1,0 +1,71 @@
+# tech — 2026-12-10 (Tokyo) — 68 items
+# kind | source | published | title | link
+
+- news | 404 Media | 2026-12-09 | How Elon Musk and Starlink Hired Lobbyists to Pressure South Africa to Change Its Black Economic Empowerment Laws | https://www.404media.co/how-elon-musk-and-starlink-hired-lobbyists-to-pressure-south-africa-to-change-its-black-economic-empowerment-laws/
+- news | 404 Media | 2026-12-09 | This Is the Air Force AI Presentation That Caused a National Freakout | https://www.404media.co/this-is-the-air-force-ai-presentation-that-caused-a-national-freakout/
+- news | Ars Technica | 2026-12-09 | Vinyl in 2026: The state of an unlikely music-industry survivor | https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/
+- news | Ars Technica | 2026-12-09 | A soldier made $400,000 betting on Maduro raid. Now he’s going on trial. | https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/
+- news | Ars Technica | 2026-12-09 | Chiding EPA, scientists say it’s clear climate change impacts health | https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/
+- news | Hacker News (200+ points) | 2026-12-05 | Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256 | https://twitter.com/paulmillr/status/2129049156719427881
+- news | Hacker News (200+ points) | 2026-12-05 | Why did big pharmaceutical companies abandon antibiotics? | https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies
+- news | Hacker News (200+ points) | 2026-12-06 | The 10 Levels of Shader Math | https://fragcoord.xyz/t/tf1bv2g5
+- news | Hacker News (200+ points) | 2026-12-08 | The New Autodidacts | https://yalereview.org/article/charlie-tyson-new-autodidacts
+- news | Hacker News (200+ points) | 2026-12-08 | I am curious about the anti-AI motivations | https://twitter.com/ID_AA_Carmack/status/2130364067005251907
+- news | Hacker News (200+ points) | 2026-12-08 | Cloudflare CLI (cf) 1.0 is now generally available | https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/
+- news | Hacker News (200+ points) | 2026-12-09 | Kodak Revives Microfilm for Long-Term Records Preservation | https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/
+- news | Hacker News (200+ points) | 2026-12-09 | Why are we taking AI executives seriously? | https://news.ycombinator.com/item?id=50822944
+- blog | Hugging Face blog | 2026-12-09 | Can Your Agent's Memory Find the Answer? Introducing recall-eval | https://huggingface.co/blog/recall-eval
+- news | IEEE Spectrum | 2026-12-09 | New Data Center Demos an Energy-Saving Mode | https://spectrum.ieee.org/aurora-energy-flexible-data-center
+- news | MIT Technology Review | 2026-12-09 | The Download: AI maps the world, and reverse game theory | https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/
+- news | MIT Technology Review | 2026-12-09 | Fraud prevention as a catalyst for growth | https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/
+- news | MIT Technology Review | 2026-12-09 | A landmark report forecast AI doom by 2030. We checked if it’s on track | https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/
+- blog | OpenAI news | 2026-12-09 | How Mazda and OpenAI are rethinking automotive design with Astra | https://openai.com/index/mazda-openai-automotive-design-astra
+- blog | Simon Willison | 2026-12-07 | Datasette release notes to Markdown | https://simonwillison.net/2026/Dec/7/datasette-release-notes/
+- news | TechCrunch | 2026-12-09 | Reflection Robotics’ new model aims to one-shot electronics manufacturing | https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/
+- news | TechCrunch | 2026-12-09 | Spotify lays off 400 people as part of broad restructuring exercise | https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/
+- news | TechCrunch | 2026-12-09 | This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too | https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/
+- news | TechCrunch | 2026-12-09 | Rivian’s answer to Tesla FSD will unlock another $250M investment from Uber | https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/
+- news | TechCrunch | 2026-12-09 | Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work | https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/
+- news | TechCrunch | 2026-12-09 | AgentPhone raises $4.5M to give AI agents their own phone numbers | https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/
+- news | Techmeme | 2026-12-09 | The UK government launches its National Cyber Action Plan, setting a voluntary baseline for organizations to adopt basic security measures, after delays (Alexander Martin/The Record) | https://www.techmeme.com/261209/p18#a261209p18
+- news | Techmeme | 2026-12-09 | The EU General Court rules against Meta in its challenge to a privacy order that barred it from using some user data to target Facebook and Instagram ads (Samuel Stolton/Bloomberg) | https://www.techmeme.com/261209/p19#a261209p19
+- news | Techmeme | 2026-12-09 | Australia's eSafety Commissioner fines TikTok AU$364K for failing to provide documents about its under-16 social media ban compliance, the first under the law (BBC) | https://www.techmeme.com/261209/p20#a261209p20
+- news | Techmeme | 2026-12-09 | Survey: 71% of Americans view President Trump's intervention to reinstate Jensen Huang as inappropriate, with only 14% believing Huang should have returned (Washington Post) | https://www.techmeme.com/261209/p21#a261209p21
+- news | Techmeme | 2026-12-09 | Google Quantum AI signs its first commercial on-premises quantum deal with MIT to build, deploy, and support a state-of-the-art system at MIT's Cambridge lab (Hartmut Neven/Google) | https://www.techmeme.com/261209/p22#a261209p22
+- news | Techmeme | 2026-12-09 | Apple challenges the EU's $2B antitrust fine over App Store anti-steering rules for music streaming services at EU's General Court, calling it "unprecedented" (Edith Hancock/Wall Street Journal) | https://www.techmeme.com/261209/p23#a261209p23
+- news | Techmeme | 2026-12-09 | AI agent search engine Exa raised a $500M Series D led by Menlo Ventures at a $7B valuation, after raising a $250M Series C at a $2.2B valuation in May 2026 (Morgan Chittum/Fortune) | https://www.techmeme.com/261209/p24#a261209p24
+- news | Techmeme | 2026-12-09 | ASML warns the US' MATCH Act will trigger knock-on effects across the chip ecosystem; CFO Roger Dassen says it could help China develop its domestic industry (Bloomberg) | https://www.techmeme.com/261209/p25#a261209p25
+- news | Techmeme | 2026-12-09 | Modular data center startup Giga Energy, a former bitcoin miner, raised a $465M Series B, with $155M in equity led by CIV, a source says at a $1.93B valuation (Rebecca Torrence/Bloomberg) | https://www.techmeme.com/261209/p26#a261209p26
+- news | Techmeme | 2026-12-09 | Sources: US officials are scrutinizing the role of AWS and Microsoft in facilitating Chinese entities' access to advanced Nvidia-powered servers and AI models (Tim Culpan/Culpium) | https://www.techmeme.com/261209/p27#a261209p27
+- news | Techmeme | 2026-12-09 | Megaspeed says Chinese businessman Shuwei Shao, whom the DOJ accused of working with the company to divert Nvidia servers to China, has never been an employee (Reuters) | https://www.techmeme.com/261209/p28#a261209p28
+- news | Techmeme | 2026-12-09 | Amazon Bee Eclipse review: the $100 card-sized AI notetaker offers good advice based on conversations, but can't save original audio due to privacy safeguards (Natalie Lung/Bloomberg) | https://www.techmeme.com/261209/p29#a261209p29
+- news | Techmeme | 2026-12-09 | Rivian unveils the D2, a purpose-built robotaxi based on its R2 SUV, and plans to deploy 10K on Uber's network, starting in San Francisco and Miami in 2028 (Andrew J. Hawkins/The Verge) | https://www.techmeme.com/261209/p30#a261209p30
+- news | Techmeme | 2026-12-09 | Google Cloud rolls out Gemini agent globally to Workspace and launches customizable, avatar-equipped AI coworker agents called minis to handle recurring tasks (Ina Fried/Axios) | https://www.techmeme.com/261209/p31#a261209p31
+- news | Techmeme | 2026-12-09 | Survey: 52% of Americans expect AI to negatively impact the environment over the next 20 years, up from 25% in 2024; ~50% expect negative impacts on K-12 (Pew Research Center) | https://www.techmeme.com/261209/p32#a261209p32
+- news | The Register | 2026-12-09 | UK plans new powers to keep suspected hackers on a tight leash | https://www.theregister.com/security/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/5315534
+- news | The Register | 2026-12-09 | This elevator is headed for a kernel panic | https://www.theregister.com/offbeat/2026/12/09/this-elevator-is-headed-for-a-kernel-panic/5315064
+- news | The Register | 2026-12-09 | Microsoft issues a hotpatch for a hotpatch on the same day | https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494
+- news | The Register | 2026-12-09 | Cloudflare hikes R2 storage prices 23%, keeps egress free | https://www.theregister.com/saas/2026/12/09/cloudflare-hikes-r2-storage-prices-23-keeps-egress-free/5315545
+- news | The Register | 2026-12-09 | US satellites sneak a peek inside China's secretive spaceplane | https://www.theregister.com/offbeat/2026/12/09/us-satellites-sneak-a-peek-inside-chinas-secretive-spaceplane/5315575
+- news | The Register | 2026-12-09 | SMS blaster operator busted after phishing texts hit the cops who pulled him over | https://www.theregister.com/cyber-crime/2026/12/09/sms-blaster-operator-busted-after-phishing-texts-hit-the-cops-who-pulled-him-over/5315603
+- news | The Register | 2026-12-09 | Scale Across the New Era of AI Networking | https://www.theregister.com/networks/2026/12/09/sponsored-scale-across-the-new-era-of-ai-networking/5314742
+- news | The Verge | 2026-12-09 | Rivian’s new point-to-point driving assistant surprised me with its confidence | https://www.theverge.com/transportation/1052410/rivian-point-to-point-hands-free-driving-test-drive
+- news | The Verge | 2026-12-09 | Great, now OLED owners have to worry about edge rot, too | https://www.theverge.com/tech/1052468/oled-edge-rot-rtings-longevity-test
+- news | The Verge | 2026-12-09 | Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network | https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv
+- news | The Verge | 2026-12-09 | Spotify added a new catalog of unlimited audiobooks | https://www.theverge.com/tech/1052759/spotify-unlimited-listening-catalog-audiobooks-plus-subscribers
+- news | The Verge | 2026-12-09 | Vevo is shutting down | https://www.theverge.com/entertainment/1052757/vevo-shutting-down-2027
+- news | The Verge | 2026-12-09 | Google is rolling out its Gemini AI agent for work | https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis
+- news | The Verge | 2026-12-09 | What we predict will happen in 2027 | https://www.theverge.com/video/1052441/2027-predictions-tech-car-buttons-ai-home-robots-auracast
+- news | The Verge | 2026-12-09 | Ferrari’s CEO blames the Luce’s paint job for design backlash | https://www.theverge.com/transportation/1052817/ferrari-ceo-luce-blue
+- news | The Verge | 2026-12-09 | Microsoft is on a mission to improve PC gaming with Windows | https://www.theverge.com/tech/1052717/microsoft-windows-pc-gaming-improvements-2027
+- news | The Verge | 2026-12-09 | The Verge’s guide to the best gifts under $100 | https://www.theverge.com/gadgets/1028004/best-gifts-under-100-2026
+- news | Wired | 2026-12-09 | Lectric Xpedition 2.0 Electric Cargo Bike Review: Unmatched Value | https://www.wired.com/review/lectric-xpedition2/
+- news | Wired | 2026-12-09 | Meet the Alleged Left-Wing ‘Terror Group’ No One Has Heard Of | https://www.wired.com/story/turtle-island-liberation-front-antifa-terrorism-bomb-plot/
+- news | Wired | 2026-12-09 | AirPods Pro 3 Are Still at Their Black Friday Price | https://www.wired.com/story/apple-airpods-pro-3-deal-december-2026/
+- news | Wired | 2026-12-09 | The Ex-Bot Saved Me From Hitting Up My Ex—and Annoying My Friends | https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/
+- news | Wired | 2026-12-09 | He Was Trapped in a Scam Compound. Now He’s an Award-Winning Scam Fighter | https://www.wired.com/story/he-was-trapped-in-a-scam-compound-now-hes-an-award-winning-scam-fighter/
+- news | Wired | 2026-12-09 | New York Is Using AI to Clean Up ‘Policy Sludge’ | https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/
+- news | Wired | 2026-12-09 | The Best Motorola Phones, From Signature 27 to Razr (2026) | https://www.wired.com/story/best-motorola-phones/
+- news | Wired | 2026-12-09 | The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded | https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/
+- news | Wired | 2026-12-09 | Amazon Bee Eclipse Review: AI Notetaking Assistant | https://www.wired.com/review/amazon-bee-eclipse/
+- news | Wired | 2026-12-09 | The UK Plans to Arm Police With £120 Million Worth of Weapons | https://www.wired.com/story/the-uk-plans-to-arm-police-with-120-million-pounds-worth-of-weapons/

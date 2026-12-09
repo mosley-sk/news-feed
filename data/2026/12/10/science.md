@@ -1,0 +1,44 @@
+# science — 2026-12-10 (Tokyo) — 41 items
+# kind | source | published | title | link
+
+- institute | MIT News (research) | 2026-12-09 | How a soil microbe defends itself in a toxin-filled environment | https://news.mit.edu/2026/how-soil-microbe-defends-itself-toxin-filled-environment-1209
+- institute | NIST news | 2026-12-09 | NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment | https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks
+- journal | Nature | 2026-12-08 | Daily briefing: Meet the people who shaped science in 2026 | https://www.nature.com/articles/d41586-026-04027-6
+- journal | Nature | 2026-12-09 | Breakthrough ‘metalens’ tech could transform medicine — and your phone | https://www.nature.com/articles/d41586-026-03962-8
+- journal | Nature | 2026-12-09 | China is the global leader in clinical trials — and it’s changing what drugs get made | https://www.nature.com/articles/d41586-026-03918-y
+- journal | Nature | 2026-12-09 | Humanoid robots have achieved a surgical first — what comes next? | https://www.nature.com/articles/d41586-026-03786-6
+- journal | Nature | 2026-12-09 | ‘There’s a lot of fear’: inside the AI shake-up of computer-science education | https://www.nature.com/articles/d41586-026-03956-6
+- journal | Nature | 2026-12-09 | Sperm ‘scissors’ help explain why mitochondria don’t have dad’s DNA | https://www.nature.com/articles/d41586-026-04004-z
+- journal | Nature | 2026-12-09 | The Patch Man | https://www.nature.com/articles/d41586-026-03528-8
+- journal | Nature | 2026-12-09 | Why some scientists leave the lab for finance | https://www.nature.com/articles/d41586-026-03460-x
+- journal | Nature Communications | 2026-12-09 | Synergizing strength and ductility via graded interfaces in machine-learning-selected eutectic alloys | https://www.nature.com/articles/s41467-026-80769-1
+- journal | Nature Communications | 2026-12-09 | Asymmetric synthesis of P -chiral phosphonates through copper(I)-catalyzed allylation | https://www.nature.com/articles/s41467-026-79983-8
+- journal | Nature Communications | 2026-12-09 | Multiple routes to red-shifted chlorophyll d -based photosynthesis | https://www.nature.com/articles/s41467-026-80215-2
+- news | New Scientist | 2026-12-09 | Don’t miss this bleak but inspiring documentary about the dangers of PFAS | https://www.newscientist.com/article/2601056-dont-miss-this-bleak-but-inspiring-documentary-about-the-dangers-of-pfas/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-09 | Birds that sing before dawn tend to be more promiscuous | https://www.newscientist.com/article/2603502-birds-that-sing-before-dawn-tend-to-be-more-promiscuous/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-09 | Early humans may have feasted on elephants 2.6 million years ago | https://www.newscientist.com/article/2603075-ancient-hominins-may-have-been-feasting-on-elephants-2-6-million-years-ago/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-09 | Are the bizarre multiplying grains in kefir a new kind of life? | https://www.newscientist.com/article/2591289-are-the-bizarre-multiplying-grains-in-kefir-a-new-kind-of-life/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | Phys.org | 2026-12-09 | Helical defects in human RNA help control where RNA-editing enzymes bind | https://phys.org/news/2026-12-helical-defects-human-rna-enzymes.html
+- news | Phys.org | 2026-12-09 | Glass frog dads adjust their paternal care as clutch numbers rise | https://phys.org/news/2026-12-glass-frog-dads-adjust-paternal.html
+- news | Phys.org | 2026-12-09 | Immigrant and refugee children enjoy school lunches but face cultural and language barriers | https://phys.org/news/2026-12-immigrant-refugee-children-enjoy-school.html
+- news | Phys.org | 2026-12-09 | America's changing low-skilled immigrant workforce raises questions about economic stability, study finds | https://phys.org/news/2026-12-america-skilled-immigrant-workforce-economic.html
+- news | Phys.org | 2026-12-09 | Overcoming corrosion and interfacial barriers essential to developing magnesium batteries | https://phys.org/news/2026-12-corrosion-interfacial-barriers-essential-magnesium.html
+- news | Phys.org | 2026-12-09 | Parents and teens disagree on social media regulation | https://phys.org/news/2026-12-parents-teens-social-media.html
+- news | Phys.org | 2026-12-09 | AHR activation boosts metabolism but blunts microbe capture in human immune cells | https://phys.org/news/2026-12-ahr-boosts-metabolism-blunts-microbe.html
+- news | Phys.org | 2026-12-09 | In a star nursery close to Earth, astronomers detect signs of three newborn moons | https://phys.org/news/2026-12-star-nursery-earth-astronomers-newborn.html
+- news | Phys.org | 2026-12-09 | Exploring augmented reality for young math learners | https://phys.org/news/2026-12-exploring-augmented-reality-young-math.html
+- news | Phys.org | 2026-12-09 | Life in the thin skin of the oceans: An artificial sea helps reveal what happens where ocean meets air | https://phys.org/news/2026-12-life-thin-skin-oceans-artificial.html
+- news | Phys.org | 2026-12-09 | Forever chemicals found in adhesive bandages | https://phys.org/news/2026-12-chemicals-adhesive-bandages.html
+- news | Phys.org | 2026-12-09 | Generative AI decodes structural fingerprints in quantum materials | https://phys.org/news/2026-12-generative-ai-decodes-fingerprints-quantum.html
+- news | Phys.org | 2026-12-09 | Most of Europe continues to warm despite a weaker Atlantic current | https://phys.org/news/2026-12-europe-weaker-atlantic-current.html
+- news | Phys.org | 2026-12-09 | Staying in touch with new hires may help employers curb first-day ghosting | https://phys.org/news/2026-12-staying-hires-employers-curb-day.html
+- news | Phys.org | 2026-12-09 | Scientists discover how living tissues wrinkle and learn to control it | https://phys.org/news/2026-12-scientists-tissues-wrinkle.html
+- news | Phys.org | 2026-12-09 | Simpler artificial enzyme nearly matches nature's speed at breaking down a damaging molecule | https://phys.org/news/2026-12-simpler-artificial-enzyme-nature-molecule.html
+- news | Phys.org | 2026-12-09 | UV-powered treatment breaks down two 'forever chemicals' in water at room temperature | https://phys.org/news/2026-12-uv-powered-treatment-chemicals-room.html
+- news | Phys.org | 2026-12-09 | RNA splicing research could transform the diagnosis and treatment of disease | https://phys.org/news/2026-12-rna-splicing-diagnosis-treatment-disease.html
+- news | Science (news) | 2026-12-09 | Small brains, big skills: How human ancestors butchered an elephant nearly 3 million years ago | https://www.science.org/content/article/small-brains-big-skills-how-human-ancestors-butchered-elephant-nearly-3-million-years
+- news | ScienceDaily top science | 2026-12-09 | James Webb reveals the surprisingly rocky past of giant gas planets | https://www.sciencedaily.com/releases/2026/12/261207182456.htm
+- news | ScienceDaily top science | 2026-12-09 | Mysterious snake collected in 1965 turns out to be an entirely new species | https://www.sciencedaily.com/releases/2026/12/261207182458.htm
+- news | ScienceDaily top science | 2026-12-09 | Meat-eating dinosaurs may have eaten very differently than we thought | https://www.sciencedaily.com/releases/2026/12/261207182501.htm
+- news | ScienceDaily top science | 2026-12-09 | One earthquake can trigger another thousands of miles away. Now we may know why | https://www.sciencedaily.com/releases/2026/12/261208005146.htm
+- news | ScienceDaily top technology | 2026-12-09 | A tiny chip creates new colors of light and cracks a longstanding physics problem | https://www.sciencedaily.com/releases/2026/12/261208005203.htm

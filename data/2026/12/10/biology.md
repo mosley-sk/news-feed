@@ -1,0 +1,31 @@
+# biology — 2026-12-10 (Tokyo) — 28 items
+# kind | source | published | title | link
+
+- preprint | bioRxiv bioengineering | 2026-12-09 | DynamicsNet: A generalizable neural network for estimating human motion dynamics from kinematics across daily and athletic activities | https://www.biorxiv.org/content/10.64898/2026.12.05.771653v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-09 | Quantitative phase imaging beyond 1 mm in bulk tissue with near-infrared scanning-qOBM and optical clearing | https://www.biorxiv.org/content/10.64898/2026.12.05.771620v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-09 | Efficient search brings accessible protein design to the laptop | https://www.biorxiv.org/content/10.64898/2026.12.06.771165v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Functional connectome individuality manifests as hierarchical expression and idiosyncratic fingerprints | https://www.biorxiv.org/content/10.64898/2026.12.01.770674v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Differential associations of human dopamine D1 and D2 receptors with working memory and episodic long-term memory | https://www.biorxiv.org/content/10.64898/2026.12.07.772030v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | The loss of neutrophils leads to cognitive impairment in female mice after stroke | https://www.biorxiv.org/content/10.64898/2026.12.07.771938v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Gut-derived sphingolipids buffer neurodevelopmental wiring errors | https://www.biorxiv.org/content/10.64898/2026.12.07.772049v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Lateral Habenula Activity Shifts from Fentanyl Taking to Punishment During Self-Administration Under Escalating Shock | https://www.biorxiv.org/content/10.64898/2026.12.07.772037v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Genetically defined dopamine neuron subpopulations differentially modulate movement across timescales | https://www.biorxiv.org/content/10.64898/2026.12.07.771975v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Mid-level visual statistics, not semantic embeddings,are the right target for EEG image retrieval. | https://www.biorxiv.org/content/10.64898/2026.12.06.771692v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Insulin recruits prefrontal processes implicated in dietary regulation | https://www.biorxiv.org/content/10.64898/2026.12.07.771932v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Astrocytic remodeling and sex-dependent glutamatergic adaptations in the prefrontal cortex and nucleus accumbens in a preclinical model of persistent inflammatory pain | https://www.biorxiv.org/content/10.64898/2026.12.07.771994v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Melanopsin provides the principal signal for reflexive squinting to bright light in humans | https://www.biorxiv.org/content/10.64898/2026.12.07.771999v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | TfR-shuttling of Aβ antibodies enhances recruitment of microglia to parenchymal amyloid plaques | https://www.biorxiv.org/content/10.64898/2026.12.07.771569v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Adaptive cortical encoding of degraded naturalistic speech under simulated hearing loss | https://www.biorxiv.org/content/10.64898/2026.12.06.771707v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Myeloid TREM2 links lipid handling to lesion containment and recovery after spinal cord injury | https://www.biorxiv.org/content/10.64898/2026.12.07.771993v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Opposing opioid actions in parallel brainstem circuits dissociate analgesia and reinforcement | https://www.biorxiv.org/content/10.64898/2026.12.06.771750v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Mammary gland mechanosensory neurons required for oxytocin-dependent milk letdown | https://www.biorxiv.org/content/10.64898/2026.12.07.771913v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Mapping neuroanatomical heterogeneity in alcohol use disorder to assess whether structural variation is discrete or continuous | https://www.biorxiv.org/content/10.64898/2026.12.06.771389v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Cyclin-dependent kinase 4 regulates hypothalamic myelin integrity, implicating Olig2-associated transcriptional programs including myelin lipid pathways in mice | https://www.biorxiv.org/content/10.64898/2026.12.07.771861v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Motor cortex shapes sensorimotor and cognitive signals in a primary somatosensory nucleus | https://www.biorxiv.org/content/10.64898/2026.12.05.771614v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Trajectory reorientation reflects the dynamics underlying motor-cognitive modulation in working memory | https://www.biorxiv.org/content/10.64898/2026.12.05.771615v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Transcranial magnetic stimulation evokes a late response after the motor-evoked potential in relaxed hand muscle | https://www.biorxiv.org/content/10.64898/2026.12.06.770775v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Population geometry underlying context-dependent vocal flexibility in primate prefrontal cortex | https://www.biorxiv.org/content/10.64898/2026.12.07.771847v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Neural representations of binaural processing covary with speech-in-noise performance across the ecological range of interaural time differences | https://www.biorxiv.org/content/10.64898/2026.12.06.771736v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Aging shifts hippocampal synapse phagocytosis from astrocytes to microglia | https://www.biorxiv.org/content/10.64898/2026.12.05.771603v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Delay-compensated distributed coordination across brain areas reconciles functional specialization and brain-wide representations | https://www.biorxiv.org/content/10.64898/2026.12.06.771751v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Gaming or practice? A lifespan study of a hidden-object game | https://www.biorxiv.org/content/10.64898/2026.12.05.771643v1?rss=1

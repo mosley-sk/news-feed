@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T10:29:41.378247+00:00",
- "newItems": 184,
+ "updated": "2026-12-09T16:24:06.632967+00:00",
+ "newItems": 466,
  "feeds": 105,
  "failing": 0,
  "results": [
@@ -10,8 +10,8 @@
    "section": "world",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "entries": 34,
-   "kept": 34,
+   "entries": 36,
+   "kept": 36,
    "error": null,
    "http": 200
   },
@@ -21,8 +21,8 @@
    "section": "world",
    "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
    "ok": true,
-   "entries": 16,
-   "kept": 16,
+   "entries": 17,
+   "kept": 17,
    "error": null,
    "http": 200
   },
@@ -43,7 +43,7 @@
    "section": "world",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
    "ok": true,
-   "entries": 56,
+   "entries": 57,
    "kept": 40,
    "error": null,
    "http": 200
@@ -76,8 +76,8 @@
    "section": "world",
    "url": "https://rss.dw.com/rdf/rss-en-world",
    "ok": true,
-   "entries": 13,
-   "kept": 13,
+   "entries": 12,
+   "kept": 12,
    "error": null,
    "http": 200
   },
@@ -384,8 +384,8 @@
    "section": "tech",
    "url": "https://hnrss.org/frontpage?points=200",
    "ok": true,
-   "entries": 11,
-   "kept": 11,
+   "entries": 17,
+   "kept": 17,
    "error": null,
    "http": 200
   },
@@ -406,7 +406,7 @@
    "section": "tech",
    "url": "https://openai.com/news/rss.xml",
    "ok": true,
-   "entries": 1450,
+   "entries": 1451,
    "kept": 40,
    "error": null,
    "http": 200
@@ -428,7 +428,7 @@
    "section": "tech",
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
-   "entries": 930,
+   "entries": 931,
    "kept": 40,
    "error": null,
    "http": 200
@@ -659,7 +659,7 @@
    "section": "biology",
    "url": "https://elifesciences.org/rss/recent.xml",
    "ok": true,
-   "entries": 100,
+   "entries": 50,
    "kept": 40,
    "error": null,
    "http": 200
