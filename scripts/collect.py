@@ -35,7 +35,6 @@ PAGE_SUMMARY = 220       # characters of summary sent to the page
 DEFAULT_MAX = 40         # items per feed per run unless the feed sets `max`
 TIMEOUT = 30
 UA = "news-feed/1.0 (+https://github.com/mosley-sk/news-feed; personal RSS reader)"
-
 SECTIONS = ["world", "japan", "markets", "tech", "science", "physics", "materials", "biology",
             "health", "energy", "space", "audio", "music", "culture", "film", "other"]
 

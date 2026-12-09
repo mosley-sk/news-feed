@@ -39,10 +39,8 @@ feeds:
   - {id: mw-top,          name: MarketWatch Top Stories, section: markets, kind: news, url: "https://feeds.content.dowjones.io/public/rss/mw_topstories"}
   - {id: mw-pulse,        name: MarketWatch Market Pulse, section: markets, kind: news, url: "https://feeds.content.dowjones.io/public/rss/mw_marketpulse"}
   - {id: wsj-markets,     name: WSJ Markets,          section: markets, kind: news, url: "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"}
-  - {id: yahoo-finance,   name: Yahoo Finance,        section: markets, kind: news, url: "https://finance.yahoo.com/news/rssindex"}
   - {id: fed-press,       name: Federal Reserve press releases, section: markets, kind: official, url: "https://www.federalreserve.gov/feeds/press_all.xml"}
   - {id: ecb-press,       name: ECB press,            section: markets, kind: official, url: "https://www.ecb.europa.eu/rss/press.html"}
-  - {id: bls-latest,      name: US BLS latest releases, section: markets, kind: official, url: "https://www.bls.gov/feed/bls_latest.rss"}
 
   # ── Tech & AI ────────────────────────────────────────────────────────────
   - {id: ars,             name: Ars Technica,         section: tech, kind: news, url: "https://feeds.arstechnica.com/arstechnica/index"}
@@ -59,7 +57,6 @@ feeds:
   - {id: deepmind,        name: Google DeepMind blog, section: tech, kind: blog, url: "https://deepmind.google/blog/rss.xml"}
   - {id: huggingface,     name: Hugging Face blog,    section: tech, kind: blog, url: "https://huggingface.co/blog/feed.xml"}
   - {id: simonw,          name: Simon Willison,       section: tech, kind: blog, url: "https://simonwillison.net/atom/everything/"}
-  - {id: import-ai,       name: Import AI,            section: tech, kind: blog, url: "https://importai.substack.com/feed"}
   - {id: arxiv-cs-ro,     name: "arXiv cs.RO (robotics)", section: tech, kind: preprint, url: "https://rss.arxiv.org/rss/cs.RO", max: 60}
 
   # ── Science: general and multi-field ─────────────────────────────────────
@@ -72,10 +69,10 @@ feeds:
   - {id: newscientist,    name: New Scientist,        section: science, kind: news, url: "https://www.newscientist.com/feed/home/"}
   - {id: sciencedaily,    name: ScienceDaily top science, section: science, kind: news, url: "https://www.sciencedaily.com/rss/top/science.xml"}
   - {id: physorg,         name: Phys.org,             section: science, kind: news, url: "https://phys.org/rss-feed/", max: 60}
-  - {id: eurekalert-tech, name: "EurekAlert! technology & engineering", section: science, kind: news, url: "https://www.eurekalert.org/rss/technology_engineering.xml"}
+  - {id: sciencedaily-tech, name: ScienceDaily top technology, section: science, kind: news, url: "https://www.sciencedaily.com/rss/top/technology.xml"}
   - {id: nist,            name: NIST news,            section: science, kind: institute, url: "https://www.nist.gov/news-events/news/rss.xml"}
   - {id: mit-research,    name: MIT News (research),  section: science, kind: institute, url: "https://news.mit.edu/rss/research"}
-  - {id: riken,           name: RIKEN research news,  section: science, kind: institute, url: "https://www.riken.jp/en/news_pubs/research_news/rss/"}
+  - {id: riken,           name: RIKEN research news,  section: science, kind: institute, url: "https://www.riken.jp/en/feed/press_feed/"}
 
   # ── Physics & materials ──────────────────────────────────────────────────
   - {id: prl,             name: Physical Review Letters, section: physics, kind: journal, url: "https://feeds.aps.org/rss/recent/prl.xml"}
@@ -87,8 +84,8 @@ feeds:
   # ── Biology & neuroscience ───────────────────────────────────────────────
   - {id: elife,           name: eLife,                section: biology, kind: journal, url: "https://elifesciences.org/rss/recent.xml"}
   - {id: cell-reports,    name: Cell Reports,         section: biology, kind: journal, url: "https://www.cell.com/cell-reports/inpress.rss"}
-  - {id: biorxiv-neuro,   name: "bioRxiv neuroscience", section: biology, kind: preprint, url: "https://connect.biorxiv.org/biorxiv_xml/neuroscience", max: 60}
-  - {id: biorxiv-bioeng,  name: "bioRxiv bioengineering", section: biology, kind: preprint, url: "https://connect.biorxiv.org/biorxiv_xml/bioengineering"}
+  - {id: biorxiv-neuro,   name: "bioRxiv neuroscience", section: biology, kind: preprint, url: "https://connect.biorxiv.org/biorxiv_xml.php?subject=neuroscience", max: 60}
+  - {id: biorxiv-bioeng,  name: "bioRxiv bioengineering", section: biology, kind: preprint, url: "https://connect.biorxiv.org/biorxiv_xml.php?subject=bioengineering+synthetic_biology"}
 
   # ── Health & medicine ────────────────────────────────────────────────────
   - {id: stat,            name: STAT News,            section: health, kind: news, url: "https://www.statnews.com/feed/"}
@@ -96,10 +93,9 @@ feeds:
   - {id: who-news,        name: WHO news,             section: health, kind: official, url: "https://www.who.int/rss-feeds/news-english.xml"}
   - {id: nejm,            name: NEJM,                 section: health, kind: journal, url: "https://www.nejm.org/action/showFeed?jc=nejm&type=etoc&feed=rss"}
   - {id: lancet,          name: The Lancet,           section: health, kind: journal, url: "https://www.thelancet.com/rssfeed/lancet_current.xml"}
-  - {id: bmj,             name: The BMJ,              section: health, kind: journal, url: "https://www.bmj.com/rss/recent.xml"}
   - {id: nature-medicine, name: Nature Medicine,      section: health, kind: journal, url: "https://www.nature.com/nm.rss"}
-  - {id: eurekalert-med,  name: "EurekAlert! health & medicine", section: health, kind: news, url: "https://www.eurekalert.org/rss/health_medicine.xml"}
-  - {id: medrxiv,         name: "medRxiv (all)",      section: health, kind: preprint, url: "https://connect.medrxiv.org/medrxiv_xml/all_subjects", max: 60}
+  - {id: sciencedaily-health, name: ScienceDaily top health, section: health, kind: news, url: "https://www.sciencedaily.com/rss/top/health.xml"}
+  - {id: medrxiv,         name: "medRxiv (all)",      section: health, kind: preprint, url: "https://connect.medrxiv.org/medrxiv_xml.php?subject=all", max: 60}
 
   # ── Energy & engineering ─────────────────────────────────────────────────
   - {id: joule,           name: Joule,                section: energy, kind: journal, url: "https://www.cell.com/joule/inpress.rss"}
@@ -109,6 +105,7 @@ feeds:
 
   # ── Space ────────────────────────────────────────────────────────────────
   - {id: nasa-science,    name: NASA Science,         section: space, kind: institute, url: "https://science.nasa.gov/feed/"}
+  - {id: esa-top,         name: ESA top news,         section: space, kind: institute, url: "https://www.esa.int/rssfeed/TopNews"}
   - {id: esa-science,     name: ESA Space Science,    section: space, kind: institute, url: "https://www.esa.int/rssfeed/Our_Activities/Space_Science"}
   - {id: spacenews,       name: SpaceNews,            section: space, kind: news, url: "https://spacenews.com/feed/"}
   - {id: spacecom,        name: Space.com,            section: space, kind: news, url: "https://www.space.com/feeds/all"}
@@ -124,7 +121,10 @@ feeds:
   - {id: synthanatomy,    name: Synth Anatomy,        section: music, kind: news, url: "https://synthanatomy.com/feed"}
   - {id: cdm,             name: CDM (Create Digital Music), section: music, kind: news, url: "https://cdm.link/feed/"}
   - {id: gearnews,        name: Gearnews,             section: music, kind: news, url: "https://www.gearnews.com/feed/"}
-  - {id: kvr,             name: KVR Audio news,       section: music, kind: news, url: "https://www.kvraudio.com/rss/kvr_news.rss"}
+  - {id: kvr-top,         name: KVR Audio top stories, section: music, kind: news, url: "https://www.kvraudio.com/rss/kvr_news_top.rss"}
+  - {id: kvr-effects,     name: KVR Audio effects news, section: music, kind: news, url: "https://www.kvraudio.com/rss/kvr_news_effects.rss"}
+  - {id: kvr-instruments, name: KVR Audio instruments news, section: music, kind: news, url: "https://www.kvraudio.com/rss/kvr_news_instruments.rss"}
+  - {id: kvr-newindb,     name: KVR new plugins & apps, section: music, kind: news, url: "https://www.kvraudio.com/rss/kvr_latestindb.rss"}
   - {id: rekkerd,         name: Rekkerd,              section: music, kind: news, url: "https://rekkerd.org/feed/"}
   - {id: bpb,             name: Bedroom Producers Blog, section: music, kind: news, url: "https://bedroomproducersblog.com/feed/"}
   - {id: musictech,       name: MusicTech,            section: music, kind: news, url: "https://musictech.com/feed/"}
@@ -136,14 +136,12 @@ feeds:
   - {id: polygon,         name: Polygon,              section: culture, kind: news, url: "https://www.polygon.com/rss/index.xml"}
   - {id: rollingstone,    name: Rolling Stone,        section: culture, kind: news, url: "https://www.rollingstone.com/feed/"}
   - {id: mashable,        name: Mashable,             section: culture, kind: news, url: "https://mashable.com/feeds/rss/all"}
-  - {id: reddit-popular,  name: "Reddit r/popular (top today)", section: culture, kind: news, url: "https://www.reddit.com/r/popular/top/.rss?t=day"}
 
   # ── Film ─────────────────────────────────────────────────────────────────
   - {id: variety,         name: Variety,              section: film, kind: news, url: "https://variety.com/feed/"}
   - {id: indiewire,       name: IndieWire,            section: film, kind: news, url: "https://www.indiewire.com/feed/"}
   - {id: thr,             name: The Hollywood Reporter, section: film, kind: news, url: "https://www.hollywoodreporter.com/feed/"}
   - {id: ebert,           name: RogerEbert.com reviews, section: film, kind: news, url: "https://www.rogerebert.com/feed"}
-  - {id: eiga,            name: "映画.com ニュース",     section: film, kind: news, lang: ja, url: "https://eiga.com/rss/news/"}
 
   # ── Outside the usual ────────────────────────────────────────────────────
   - {id: atlas-obscura,   name: Atlas Obscura,        section: other, kind: news, url: "https://www.atlasobscura.com/feeds/latest"}
