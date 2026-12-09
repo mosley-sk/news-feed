@@ -104,9 +104,9 @@ feeds:
   - {id: canary,          name: Canary Media,         section: energy, kind: news, url: "https://www.canarymedia.com/rss.rss"}
 
   # ── Space ────────────────────────────────────────────────────────────────
-  - {id: nasa-science,    name: NASA Science,         section: space, kind: institute, url: "https://science.nasa.gov/feed/"}
+  - {id: nasa-science,   enabled: false,    name: NASA Science,         section: space, kind: institute, url: "https://science.nasa.gov/feed/"}
   - {id: esa-top,         name: ESA top news,         section: space, kind: institute, url: "https://www.esa.int/rssfeed/TopNews"}
-  - {id: esa-science,     name: ESA Space Science,    section: space, kind: institute, url: "https://www.esa.int/rssfeed/Our_Activities/Space_Science"}
+  - {id: esa-science,    enabled: false,     name: ESA Space Science,    section: space, kind: institute, url: "https://www.esa.int/rssfeed/Our_Activities/Space_Science"}
   - {id: spacenews,       name: SpaceNews,            section: space, kind: news, url: "https://spacenews.com/feed/"}
   - {id: spacecom,        name: Space.com,            section: space, kind: news, url: "https://www.space.com/feeds/all"}
   - {id: planetary,       name: The Planetary Society, section: space, kind: news, url: "https://www.planetary.org/rss/articles"}
