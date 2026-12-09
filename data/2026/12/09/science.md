@@ -1,4 +1,4 @@
-# science — 2026-12-09 (Tokyo) — 303 items
+# science — 2026-12-09 (Tokyo) — 366 items
 # kind | source | published | title | link
 
 - institute | MIT News (research) | 2026-11-09 | A single AI model simulates the behavior of many substances, from sliding sand to folding proteins | https://news.mit.edu/2026/single-ai-model-simulates-many-substances-behavior-1109
@@ -214,6 +214,46 @@
 - news | Quanta Magazine | 2026-12-02 | With a Counterexample, Mathematicians Show That It’s an Unfair World | https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/
 - news | Quanta Magazine | 2026-12-04 | ‘They Should Be Dead’: How Snow Insects Survive Freezing Temps | https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/
 - news | Quanta Magazine | 2026-12-07 | What Can We Learn From the Absurdity of Boltzmann Brains? | https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/
+- institute | RIKEN research news | 2026-02-11 | Unravelling the mysteries of glycosylation | https://www.riken.jp/en/news_pubs/research_news/rr/20260212_2/index.html
+- institute | RIKEN research news | 2026-02-15 | Pros and cons of pesticides and fertilizers in real-world mandarin orange farms | https://www.riken.jp/en/news_pubs/research_news/pr/2025/20251224_1/index.html
+- institute | RIKEN research news | 2026-02-16 | Less noise, more gain for quantum computers | https://www.riken.jp/en/news_pubs/research_news/rr/20260217_1/index.html
+- institute | RIKEN research news | 2026-02-17 | Machine-learned biomarker identifies those at high risk for liver cancer | https://www.riken.jp/en/news_pubs/research_news/pr/2026/20260218_2/index.html
+- institute | RIKEN research news | 2026-02-25 | How RNA binding selectivity arises from disordered regions | https://www.riken.jp/en/news_pubs/research_news/rr/20260226_1/index.html
+- institute | RIKEN research news | 2026-03-04 | Pond creature exposes a parallel track for RNA processing | https://www.riken.jp/en/news_pubs/research_news/rr/20260305_2/index.html
+- institute | RIKEN research news | 2026-03-04 | Piecing together parasitic plant pathways | https://www.riken.jp/en/news_pubs/research_news/rr/20260305_1/index.html
+- institute | RIKEN research news | 2026-03-10 | Multi-metallic clusters selectively manipulate strong molecular skeletons | https://www.riken.jp/en/news_pubs/research_news/rr/20260311_2/index.html
+- institute | RIKEN research news | 2026-03-10 | Taking the pressure off aging chromosomes during meiosis | https://www.riken.jp/en/news_pubs/research_news/rr/20260311_1/index.html
+- institute | RIKEN research news | 2026-03-16 | SPring‑8-II will transform the way we do science | https://www.riken.jp/en/news_pubs/research_news/rr/20260317_1/index.html
+- institute | RIKEN research news | 2026-03-17 | Liquid biopsy that can distinguish between similar enzymes | https://www.riken.jp/en/news_pubs/research_news/rr/20260318_2/index.html
+- institute | RIKEN research news | 2026-03-17 | Building cellular skeletons in a dish | https://www.riken.jp/en/news_pubs/research_news/rr/20260318_1/index.html
+- institute | RIKEN research news | 2026-03-23 | A catalyst-free way to add boron to arenes | https://www.riken.jp/en/news_pubs/research_news/rr/20260324_2/index.html
+- institute | RIKEN research news | 2026-03-23 | Synthetic cellular communications system illuminates embryonic development | https://www.riken.jp/en/news_pubs/research_news/rr/20260324_1/index.html
+- institute | RIKEN research news | 2026-03-25 | Smart yarn that tracks muscle activity in the body | https://www.riken.jp/en/news_pubs/research_news/rr/20260326_1/index.html
+- institute | RIKEN research news | 2026-03-31 | What causes a molecular motor to spin? | https://www.riken.jp/en/news_pubs/research_news/rr/20260401_2/index.html
+- institute | RIKEN research news | 2026-03-31 | Dual twists unlock chirality switching | https://www.riken.jp/en/news_pubs/research_news/rr/20260401_1/index.html
+- institute | RIKEN research news | 2026-04-07 | The math of extreme electron beams interacting with particles | https://www.riken.jp/en/news_pubs/research_news/rr/20260408_1/index.html
+- institute | RIKEN research news | 2026-04-08 | How microbes grow when multiple resources are limited | https://www.riken.jp/en/news_pubs/research_news/rr/20260409_1/index.html
+- institute | RIKEN research news | 2026-04-14 | Catalyzing the production of useful biocompounds | https://www.riken.jp/en/news_pubs/research_news/rr/20260415_1/index.html
+- institute | RIKEN research news | 2026-04-23 | BRCA gene mutations now implicated in thyroid, bladder, skin, and head and neck cancer | https://www.riken.jp/en/news_pubs/research_news/pr/2026/20260415_1/index.html
+- institute | RIKEN research news | 2026-04-23 | How to make dark modes briefly bright | https://www.riken.jp/en/news_pubs/research_news/rr/20260424_2/index.html
+- institute | RIKEN research news | 2026-04-23 | A robust method for realizing nonreciprocal synchronization of phonons | https://www.riken.jp/en/news_pubs/research_news/rr/20260424_1/index.html
+- institute | RIKEN research news | 2026-04-30 | How energy is transferred in photosynthetic bacteria | https://www.riken.jp/en/news_pubs/research_news/rr/20260501_1/index.html
+- institute | RIKEN research news | 2026-05-12 | Long-overlooked gene for deglycosylating enzyme in fish embryo has been revealed | https://www.riken.jp/en/news_pubs/research_news/rr/20260513_2/index.html
+- institute | RIKEN research news | 2026-05-12 | Quantum geometry lens shines new light on solids | https://www.riken.jp/en/news_pubs/research_news/rr/20260513_1/index.html
+- institute | RIKEN research news | 2026-05-20 | Theoretical predictions of unusual nonlinear thermoelectric effect confirmed | https://www.riken.jp/en/news_pubs/research_news/rr/20260521_2/index.html
+- institute | RIKEN research news | 2026-05-20 | Uncovering the link between epigenetic modifications and chromatin structure | https://www.riken.jp/en/news_pubs/research_news/rr/20260521_1/index.html
+- institute | RIKEN research news | 2026-05-25 | Discovery of a p -wave magnet in a metal | https://www.riken.jp/en/news_pubs/research_news/rr/20260526_1/index.html
+- institute | RIKEN research news | 2026-06-11 | Real-time compression of scientific data with over 8,000-time reduction opens a new paradigm | https://www.riken.jp/en/news_pubs/research_news/pr/2026/20260403_1/index.html
+- institute | RIKEN research news | 2026-06-24 | A magnetic field that kills superconductivity can also bring it back | https://www.riken.jp/en/news_pubs/research_news/pr/2026/20260625_1/index.html
+- institute | RIKEN research news | 2026-07-21 | AI for Science: Breaking the boundaries of what science can achieve | https://www.riken.jp/en/news_pubs/research_news/closeup/2026/20260722_1/index.html
+- institute | RIKEN research news | 2026-07-23 | Universal patterns govern global fertility decline | https://www.riken.jp/en/news_pubs/research_news/pr/2026/20260717_1/index.html
+- institute | RIKEN research news | 2026-08-06 | Satiety games: it’s nutrient quantity, not quality for gut cell turnover | https://www.riken.jp/en/news_pubs/research_news/pr/2026/20260804_2/index.html
+- institute | RIKEN research news | 2026-08-06 | A giant bleb for cell-kind: artificial cells reveal how living cells take shape | https://www.riken.jp/en/news_pubs/research_news/pr/2026/20260730_1/index.html
+- institute | RIKEN research news | 2026-08-11 | New biomedical tech: self-healing hydrogel with electrical polarization | https://www.riken.jp/en/news_pubs/research_news/pr/2026/20260807_2/index.html
+- institute | RIKEN research news | 2026-08-27 | The wisdom of the egg cell | https://www.riken.jp/en/news_pubs/research_news/closeup/2026/20260828_1/index.html
+- institute | RIKEN research news | 2026-09-02 | Shedding light on “microbial dark matter” | https://www.riken.jp/en/news_pubs/research_news/closeup/2026/20260904_1/index.html
+- institute | RIKEN research news | 2026-10-15 | A path toward larger quantum processors | https://www.riken.jp/en/news_pubs/research_news/pr/2026/20261015_2/index.html
+- institute | RIKEN research news | 2026-10-28 | Cancer cells killed with their own carbon monoxide | https://www.riken.jp/en/news_pubs/research_news/pr/2026/20260929_2/index.html
 - news | Science (news) | 2026-12-04 | Europe’s long-awaited rules for a ‘single market for research’ get lukewarm welcome | https://www.science.org/content/article/europe-s-long-awaited-rules-single-market-research-get-lukewarm-welcome
 - news | Science (news) | 2026-12-04 | A good shake makes bubbles unpoppable, engineers discover | https://www.science.org/content/article/good-shake-makes-bubbles-unpoppable-engineers-discover
 - news | Science (news) | 2026-12-07 | A workhorse of quantum computing gets a long-overdue makeover | https://www.science.org/content/article/workhorse-quantum-computing-gets-long-overdue-makeover
@@ -304,3 +344,26 @@
 - news | ScienceDaily top science | 2026-12-08 | Tiny grains of sand could reveal what Mars was like billions of years ago | https://www.sciencedaily.com/releases/2026/12/261202080918.htm
 - news | ScienceDaily top science | 2026-12-08 | Your brain has a hidden filter that helps decide which memories to keep | https://www.sciencedaily.com/releases/2026/12/261202080920.htm
 - news | ScienceDaily top science | 2026-12-08 | Saturn’s icy moon may be making alien life easier to find | https://www.sciencedaily.com/releases/2026/12/261207182459.htm
+- news | ScienceDaily top technology | 2026-11-26 | Deep beneath Australia, hidden caves could unlock the secrets of alien worlds | https://www.sciencedaily.com/releases/2026/11/261124055901.htm
+- news | ScienceDaily top technology | 2026-11-27 | Harvard’s tiny UV light chip could help shrink quantum computers | https://www.sciencedaily.com/releases/2026/11/261126063333.htm
+- news | ScienceDaily top technology | 2026-11-27 | Scientists identify two ages when children may be most vulnerable to screen time | https://www.sciencedaily.com/releases/2026/11/261126033220.htm
+- news | ScienceDaily top technology | 2026-11-27 | Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil | https://www.sciencedaily.com/releases/2026/11/261126033501.htm
+- news | ScienceDaily top technology | 2026-11-28 | James Webb discovers a nearly pristine galaxy from 13 billion years ago | https://www.sciencedaily.com/releases/2026/11/261126063322.htm
+- news | ScienceDaily top technology | 2026-11-28 | Scientists create stunning, non-fading paint without a single pigment | https://www.sciencedaily.com/releases/2026/11/261127203630.htm
+- news | ScienceDaily top technology | 2026-11-29 | Black hole collisions may obey a surprisingly simple law of nature | https://www.sciencedaily.com/releases/2026/11/261126063330.htm
+- news | ScienceDaily top technology | 2026-11-29 | Scientists uncover hidden fingerprints of light that could unlock future quantum technologies | https://www.sciencedaily.com/releases/2026/11/261127203628.htm
+- news | ScienceDaily top technology | 2026-11-29 | Ice at Mars’ north pole is far cleaner than scientists thought | https://www.sciencedaily.com/releases/2026/11/261127203631.htm
+- news | ScienceDaily top technology | 2026-11-29 | Tiny vibrations hidden in airplane wings could slash fuel consumption | https://www.sciencedaily.com/releases/2026/11/261127203633.htm
+- news | ScienceDaily top technology | 2026-12-01 | Princeton scientists build a computer with living brain cells that could transform AI | https://www.sciencedaily.com/releases/2026/11/261128193125.htm
+- news | ScienceDaily top technology | 2026-12-01 | A tiny electronic device that learns like the brain could transform AI | https://www.sciencedaily.com/releases/2026/11/261129014725.htm
+- news | ScienceDaily top technology | 2026-12-01 | A forgotten World War II invention inspires “super ice” that rivals concrete in strength | https://www.sciencedaily.com/releases/2026/11/261129014726.htm
+- news | ScienceDaily top technology | 2026-12-02 | Yale scientists develop brain-computer interface that lets you play video games with your mind | https://www.sciencedaily.com/releases/2026/11/261128193140.htm
+- news | ScienceDaily top technology | 2026-12-02 | AI reveals why deadly brain cancer may be so difficult to stop | https://www.sciencedaily.com/releases/2026/11/261129014723.htm
+- news | ScienceDaily top technology | 2026-12-02 | NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean | https://www.sciencedaily.com/releases/2026/11/261129061048.htm
+- news | ScienceDaily top technology | 2026-12-02 | The Milky Way appears to stare back at Earth in a stunning cosmic illusion | https://www.sciencedaily.com/releases/2026/11/261129061045.htm
+- news | ScienceDaily top technology | 2026-12-03 | Galileo may have built a remarkable telescope that history forgot | https://www.sciencedaily.com/releases/2026/11/261129061051.htm
+- news | ScienceDaily top technology | 2026-12-03 | Oxford scientists discover a material that breaks a fundamental rule of solar energy | https://www.sciencedaily.com/releases/2026/12/261202080901.htm
+- news | ScienceDaily top technology | 2026-12-03 | Scientists may have finally solved a 50-year-old mystery about nitrogen | https://www.sciencedaily.com/releases/2026/11/261129014730.htm
+- news | ScienceDaily top technology | 2026-12-04 | Light reveals the invisible flaws in next-generation semiconductors | https://www.sciencedaily.com/releases/2026/12/261201010141.htm
+- news | ScienceDaily top technology | 2026-12-05 | MIT scientists reveal the hidden death toll of America’s data centers | https://www.sciencedaily.com/releases/2026/11/261130075012.htm
+- news | ScienceDaily top technology | 2026-12-08 | AI reveals a hidden weakness in the deadliest form of brain cancer | https://www.sciencedaily.com/releases/2026/12/261202080923.htm

@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-09T04:39:13.803760+00:00",
- "newItems": 2426,
- "feeds": 109,
- "failing": 15,
+ "updated": "2026-12-09T04:42:59.010916+00:00",
+ "newItems": 298,
+ "feeds": 107,
+ "failing": 2,
  "results": [
   {
    "id": "bbc-world",
@@ -269,17 +269,6 @@
    "http": 200
   },
   {
-   "id": "yahoo-finance",
-   "name": "Yahoo Finance",
-   "section": "markets",
-   "url": "https://finance.yahoo.com/news/rssindex",
-   "ok": false,
-   "entries": 0,
-   "kept": 0,
-   "error": "HTTP 404",
-   "http": 404
-  },
-  {
    "id": "fed-press",
    "name": "Federal Reserve press releases",
    "section": "markets",
@@ -300,17 +289,6 @@
    "kept": 15,
    "error": null,
    "http": 200
-  },
-  {
-   "id": "bls-latest",
-   "name": "US BLS latest releases",
-   "section": "markets",
-   "url": "https://www.bls.gov/feed/bls_latest.rss",
-   "ok": false,
-   "entries": 0,
-   "kept": 0,
-   "error": "HTTP 403",
-   "http": 403
   },
   {
    "id": "ars",
@@ -467,17 +445,6 @@
    "http": 200
   },
   {
-   "id": "import-ai",
-   "name": "Import AI",
-   "section": "tech",
-   "url": "https://importai.substack.com/feed",
-   "ok": false,
-   "entries": 0,
-   "kept": 0,
-   "error": "HTTP 403",
-   "http": 403
-  },
-  {
    "id": "arxiv-cs-ro",
    "name": "arXiv cs.RO (robotics)",
    "section": "tech",
@@ -588,15 +555,15 @@
    "http": 200
   },
   {
-   "id": "eurekalert-tech",
-   "name": "EurekAlert! technology & engineering",
+   "id": "sciencedaily-tech",
+   "name": "ScienceDaily top technology",
    "section": "science",
-   "url": "https://www.eurekalert.org/rss/technology_engineering.xml",
-   "ok": false,
-   "entries": 0,
-   "kept": 0,
-   "error": "HTTP 404",
-   "http": 404
+   "url": "https://www.sciencedaily.com/rss/top/technology.xml",
+   "ok": true,
+   "entries": 60,
+   "kept": 40,
+   "error": null,
+   "http": 200
   },
   {
    "id": "nist",
@@ -624,12 +591,12 @@
    "id": "riken",
    "name": "RIKEN research news",
    "section": "science",
-   "url": "https://www.riken.jp/en/news_pubs/research_news/rss/",
-   "ok": false,
-   "entries": 0,
-   "kept": 0,
-   "error": "HTTP 404",
-   "http": 404
+   "url": "https://www.riken.jp/en/feed/press_feed/",
+   "ok": true,
+   "entries": 50,
+   "kept": 40,
+   "error": null,
+   "http": 200
   },
   {
    "id": "prl",
@@ -692,7 +659,7 @@
    "section": "biology",
    "url": "https://elifesciences.org/rss/recent.xml",
    "ok": true,
-   "entries": 50,
+   "entries": 100,
    "kept": 40,
    "error": null,
    "http": 200
@@ -712,23 +679,23 @@
    "id": "biorxiv-neuro",
    "name": "bioRxiv neuroscience",
    "section": "biology",
-   "url": "https://connect.biorxiv.org/biorxiv_xml/neuroscience",
-   "ok": false,
-   "entries": 0,
-   "kept": 0,
-   "error": "HTTP 404",
-   "http": 404
+   "url": "https://connect.biorxiv.org/biorxiv_xml.php?subject=neuroscience",
+   "ok": true,
+   "entries": 30,
+   "kept": 30,
+   "error": null,
+   "http": 200
   },
   {
    "id": "biorxiv-bioeng",
    "name": "bioRxiv bioengineering",
    "section": "biology",
-   "url": "https://connect.biorxiv.org/biorxiv_xml/bioengineering",
-   "ok": false,
-   "entries": 0,
-   "kept": 0,
-   "error": "HTTP 404",
-   "http": 404
+   "url": "https://connect.biorxiv.org/biorxiv_xml.php?subject=bioengineering+synthetic_biology",
+   "ok": true,
+   "entries": 30,
+   "kept": 30,
+   "error": null,
+   "http": 200
   },
   {
    "id": "stat",
@@ -786,17 +753,6 @@
    "http": 200
   },
   {
-   "id": "bmj",
-   "name": "The BMJ",
-   "section": "health",
-   "url": "https://www.bmj.com/rss/recent.xml",
-   "ok": false,
-   "entries": 0,
-   "kept": 0,
-   "error": "HTTP 404",
-   "http": 404
-  },
-  {
    "id": "nature-medicine",
    "name": "Nature Medicine",
    "section": "health",
@@ -808,26 +764,26 @@
    "http": 200
   },
   {
-   "id": "eurekalert-med",
-   "name": "EurekAlert! health & medicine",
+   "id": "sciencedaily-health",
+   "name": "ScienceDaily top health",
    "section": "health",
-   "url": "https://www.eurekalert.org/rss/health_medicine.xml",
-   "ok": false,
-   "entries": 0,
-   "kept": 0,
-   "error": "HTTP 404",
-   "http": 404
+   "url": "https://www.sciencedaily.com/rss/top/health.xml",
+   "ok": true,
+   "entries": 60,
+   "kept": 40,
+   "error": null,
+   "http": 200
   },
   {
    "id": "medrxiv",
    "name": "medRxiv (all)",
    "section": "health",
-   "url": "https://connect.medrxiv.org/medrxiv_xml/all_subjects",
-   "ok": false,
-   "entries": 0,
-   "kept": 0,
-   "error": "HTTP 404",
-   "http": 404
+   "url": "https://connect.medrxiv.org/medrxiv_xml.php?subject=all",
+   "ok": true,
+   "entries": 30,
+   "kept": 30,
+   "error": null,
+   "http": 200
   },
   {
    "id": "joule",
@@ -882,6 +838,17 @@
    "entries": 0,
    "kept": 0,
    "error": "no entries (<unknown>:8:45: not well-formed (invalid token))",
+   "http": 200
+  },
+  {
+   "id": "esa-top",
+   "name": "ESA top news",
+   "section": "space",
+   "url": "https://www.esa.int/rssfeed/TopNews",
+   "ok": true,
+   "entries": 15,
+   "kept": 15,
+   "error": null,
    "http": 200
   },
   {
@@ -1006,15 +973,48 @@
    "http": 200
   },
   {
-   "id": "kvr",
-   "name": "KVR Audio news",
+   "id": "kvr-top",
+   "name": "KVR Audio top stories",
    "section": "music",
-   "url": "https://www.kvraudio.com/rss/kvr_news.rss",
-   "ok": false,
-   "entries": 0,
-   "kept": 0,
-   "error": "HTTP 404",
-   "http": 404
+   "url": "https://www.kvraudio.com/rss/kvr_news_top.rss",
+   "ok": true,
+   "entries": 30,
+   "kept": 30,
+   "error": null,
+   "http": 200
+  },
+  {
+   "id": "kvr-effects",
+   "name": "KVR Audio effects news",
+   "section": "music",
+   "url": "https://www.kvraudio.com/rss/kvr_news_effects.rss",
+   "ok": true,
+   "entries": 30,
+   "kept": 30,
+   "error": null,
+   "http": 200
+  },
+  {
+   "id": "kvr-instruments",
+   "name": "KVR Audio instruments news",
+   "section": "music",
+   "url": "https://www.kvraudio.com/rss/kvr_news_instruments.rss",
+   "ok": true,
+   "entries": 30,
+   "kept": 30,
+   "error": null,
+   "http": 200
+  },
+  {
+   "id": "kvr-newindb",
+   "name": "KVR new plugins & apps",
+   "section": "music",
+   "url": "https://www.kvraudio.com/rss/kvr_latestindb.rss",
+   "ok": true,
+   "entries": 60,
+   "kept": 40,
+   "error": null,
+   "http": 200
   },
   {
    "id": "rekkerd",
@@ -1116,17 +1116,6 @@
    "http": 200
   },
   {
-   "id": "reddit-popular",
-   "name": "Reddit r/popular (top today)",
-   "section": "culture",
-   "url": "https://www.reddit.com/r/popular/top/.rss?t=day",
-   "ok": false,
-   "entries": 0,
-   "kept": 0,
-   "error": "HTTP 404",
-   "http": 404
-  },
-  {
    "id": "variety",
    "name": "Variety",
    "section": "film",
@@ -1169,17 +1158,6 @@
    "kept": 10,
    "error": null,
    "http": 200
-  },
-  {
-   "id": "eiga",
-   "name": "映画.com ニュース",
-   "section": "film",
-   "url": "https://eiga.com/rss/news/",
-   "ok": false,
-   "entries": 0,
-   "kept": 0,
-   "error": "HTTP 403",
-   "http": 403
   },
   {
    "id": "atlas-obscura",

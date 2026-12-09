@@ -1,6 +1,21 @@
-# space — 2026-12-09 (Tokyo) — 118 items
+# space — 2026-12-09 (Tokyo) — 133 items
 # kind | source | published | title | link
 
+- institute | ESA top news | 2026-11-18 | Seven-spacecraft observatory to study plasma universe | https://www.esa.int/articles/about-us/directorates/science/seven-spacecraft-observatory-to-study-plasma-universe
+- institute | ESA top news | 2026-11-19 | Watch live: Hera’s first images of post-impact asteroid Dimorphos | https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/watch-live-hera-s-first-images-of-post-impact-asteroid-dimorphos
+- institute | ESA top news | 2026-11-19 | Rain breaks up Earth’s natural sunshades | https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/earthcare/rain-breaks-up-earth-s-natural-sunshades
+- institute | ESA top news | 2026-11-23 | Hera’s Didymos asteroid in eclipse | https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-didymos-asteroid-in-eclipse
+- institute | ESA top news | 2026-11-23 | BepiColombo safely in Mercury orbit despite unexpected challenge | https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge
+- institute | ESA top news | 2026-11-24 | Euclid breaks own quasar record by 40 million years | https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-breaks-own-quasar-record-by-40-million-years
+- institute | ESA top news | 2026-11-25 | Hera reveals stadium-sized asteroid crater from spacecraft impact | https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact
+- institute | ESA top news | 2026-11-26 | Watch live: Gaia releases its largest-ever goldmine of cosmic data | https://www.esa.int/articles/about-us/directorates/science/gaia/watch-live-gaia-releases-its-largest-ever-goldmine-of-cosmic-data
+- institute | ESA top news | 2026-11-26 | Ozone hole one of the largest in decades | https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/sentinel-5p/ozone-hole-one-of-the-largest-in-decades
+- institute | ESA top news | 2026-12-01 | Hera Assemble! 10 ways we made ESA's asteroid mission | https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-assemble-10-ways-we-made-esa-s-asteroid-mission
+- institute | ESA top news | 2026-12-02 | Gaia unveils two-billion-star map of our galaxy and beyond | https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond
+- institute | ESA top news | 2026-12-02 | Swarm unveils the impacts of different geomagnetic storms | https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/swarm/swarm-unveils-the-impacts-of-different-geomagnetic-storms
+- institute | ESA top news | 2026-12-03 | Hera’s asteroid shows its crater face | https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2
+- institute | ESA top news | 2026-12-04 | BepiColombo orbiters to separate on 9–10 December | https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december
+- institute | ESA top news | 2026-12-08 | First images from Roman space telescope unveiled | https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled
 - news | Space.com | 2026-12-03 | 'Voltron' movie gets its 1st teaser trailer, packed with giant mechs, '80s nostalgia, and Henry Cavill (video) | https://www.space.com/entertainment/space-movies-shows/voltron-movie-gets-its-1st-teaser-trailer-packed-with-giant-mechs-80s-nostalgia-and-henry-cavill-video
 - news | Space.com | 2026-12-03 | Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn | https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn
 - news | Space.com | 2026-12-03 | On this day in space! Dec. 3, 2014: Japan launches Hayabusa2 to grab samples of asteroid Ryugu and return them to Earth | https://www.space.com/space-exploration/on-this-day-in-space-december-3-2026

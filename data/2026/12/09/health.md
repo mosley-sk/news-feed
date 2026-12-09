@@ -1,4 +1,4 @@
-# health — 2026-12-09 (Tokyo) — 165 items
+# health — 2026-12-09 (Tokyo) — 220 items
 # kind | source | published | title | link
 
 - news | Medical Xpress | 2026-12-08 | Pregnant mother's blood glucose linked to placenta weight and risk of preeclampsia | https://medicalxpress.com/news/2026-12-pregnant-mother-blood-glucose-linked.html
@@ -31,6 +31,7 @@
 - news | Medical Xpress | 2026-12-09 | Scientists once dismissed these body parts as useless—now they're finding out what they do | https://medicalxpress.com/news/2026-12-scientists-dismissed-body-useless-theyre.html
 - news | Medical Xpress | 2026-12-09 | New York single-payer plan would cut health spending by nearly $45 billion annually, according to new analysis | https://medicalxpress.com/news/2026-12-york-payer-health-billion-annually.html
 - news | Medical Xpress | 2026-12-09 | Schizophrenia patients are dying from undiagnosed heart disease | https://medicalxpress.com/news/2026-12-schizophrenia-patients-dying-undiagnosed-heart.html
+- news | Medical Xpress | 2026-12-09 | Food insecurity linked to increased dementia risk in older Australians | https://medicalxpress.com/news/2026-12-food-insecurity-linked-dementia-older.html
 - journal | NEJM | 2026-08-28 | Aficamten for Symptomatic Nonobstructive Hypertrophic Cardiomyopathy | https://www.nejm.org/doi/full/10.1056/NEJMoa2603021?af=R&rss=currentIssue
 - journal | NEJM | 2026-08-29 | Clopidogrel or Dual Antiplatelet Therapy in High-Ischemic-Risk Patients | https://www.nejm.org/doi/full/10.1056/NEJMoa2608533?af=R&rss=currentIssue
 - journal | NEJM | 2026-08-30 | Pulmonary Denervation for Heart Failure–Related Pulmonary Hypertension | https://www.nejm.org/doi/full/10.1056/NEJMoa2609056?af=R&rss=currentIssue
@@ -99,6 +100,30 @@
 - news | STAT News | 2026-12-08 | STAT+: The U.K. struck a drug pricing deal with the U.S. One European country thinks it was a lousy one | https://www.statnews.com/pharmalot/2026/12/08/swedish-agency-different-approach-than-uk-trump-mfn-policy-assessing-drugs/?utm_campaign=rss
 - news | STAT News | 2026-12-08 | STAT+: French biotech Inventiva says data on closely watched MASH treatment ‘cannot be reliably interpreted’ | https://www.statnews.com/2026/12/08/inventiva-mash-lanifibranor-clinical-trial-failure/?utm_campaign=rss
 - news | STAT News | 2026-12-08 | STAT+: House’s government funding bill would curb White House effort to control research grants | https://www.statnews.com/2026/12/08/house-funding-bill-extends-block-on-omb-science-grant-control/?utm_campaign=rss
+- news | ScienceDaily top health | 2026-11-30 | A single injection could help stop osteoarthritis in its tracks | https://www.sciencedaily.com/releases/2026/11/261130004230.htm
+- news | ScienceDaily top health | 2026-11-30 | New pill lowers stubborn high blood pressure and may protect the kidneys | https://www.sciencedaily.com/releases/2026/11/261130004232.htm
+- news | ScienceDaily top health | 2026-11-30 | Vitamin B12 may be far more important for healthy aging than we thought | https://www.sciencedaily.com/releases/2026/11/261130004236.htm
+- news | ScienceDaily top health | 2026-12-01 | Scientists discover how Viagra may help stop cancer from spreading | https://www.sciencedaily.com/releases/2026/11/261130004245.htm
+- news | ScienceDaily top health | 2026-12-02 | Popular artificial sweetener contains a chemical that can break apart human DNA | https://www.sciencedaily.com/releases/2026/12/261202040211.htm
+- news | ScienceDaily top health | 2026-12-02 | A common vitamin could help fight fatty liver disease at its roots | https://www.sciencedaily.com/releases/2026/11/261130220647.htm
+- news | ScienceDaily top health | 2026-12-03 | Popular brain-boosting supplement ingredient linked to shorter lifespan in men | https://www.sciencedaily.com/releases/2026/11/261130220504.htm
+- news | ScienceDaily top health | 2026-12-03 | This popular fermented food could help flush nanoplastics from your body | https://www.sciencedaily.com/releases/2026/12/261202040834.htm
+- news | ScienceDaily top health | 2026-12-03 | A nutrient found in red meat and fitness supplements may fuel inflammation | https://www.sciencedaily.com/releases/2026/11/261130004239.htm
+- news | ScienceDaily top health | 2026-12-05 | Scientists discover a hidden backup power system inside the heart | https://www.sciencedaily.com/releases/2026/12/261201005907.htm
+- news | ScienceDaily top health | 2026-12-05 | People who live to 100 share a surprising gut bacteria trait | https://www.sciencedaily.com/releases/2026/12/261202080902.htm
+- news | ScienceDaily top health | 2026-12-05 | Popular dairy alternatives could leave you short on four essential nutrients | https://www.sciencedaily.com/releases/2026/12/261201200723.htm
+- news | ScienceDaily top health | 2026-12-05 | Scientists discover a hidden world of microbial activity on your skin | https://www.sciencedaily.com/releases/2026/12/261201005914.htm
+- news | ScienceDaily top health | 2026-12-05 | A hidden and potentially curable cause of high blood pressure may affect millions | https://www.sciencedaily.com/releases/2026/12/261203012630.htm
+- news | ScienceDaily top health | 2026-12-06 | Scientists discover a hidden way to control blood sugar without insulin | https://www.sciencedaily.com/releases/2026/11/261130075007.htm
+- news | ScienceDaily top health | 2026-12-07 | Diabetes drug reveals a surprising way to protect against heart attacks and strokes | https://www.sciencedaily.com/releases/2026/12/261201010143.htm
+- news | ScienceDaily top health | 2026-12-07 | Keto diets may trigger weight loss for all the wrong reasons | https://www.sciencedaily.com/releases/2026/12/261201200718.htm
+- news | ScienceDaily top health | 2026-12-07 | Diabetes study reveals the hidden cost of keeping blood sugar too steady | https://www.sciencedaily.com/releases/2026/12/261203012936.htm
+- news | ScienceDaily top health | 2026-12-07 | Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70% | https://www.sciencedaily.com/releases/2026/12/261201005928.htm
+- news | ScienceDaily top health | 2026-12-07 | Scientists discover a surprising source of protein we’ve been throwing away | https://www.sciencedaily.com/releases/2026/12/261201200740.htm
+- news | ScienceDaily top health | 2026-12-07 | This little-known green fruit could help lower blood pressure | https://www.sciencedaily.com/releases/2026/12/261201200729.htm
+- news | ScienceDaily top health | 2026-12-07 | Ancient grain packed with iron reveals surprising gut health benefits | https://www.sciencedaily.com/releases/2026/12/261201200735.htm
+- news | ScienceDaily top health | 2026-12-08 | “Zombie cells” reveal a hidden weakness that could help fight aging | https://www.sciencedaily.com/releases/2026/12/261207182508.htm
+- news | ScienceDaily top health | 2026-12-08 | People with dementia who carry extra weight may live longer | https://www.sciencedaily.com/releases/2026/12/261202080925.htm
 - journal | The Lancet | 2026-09-29 | [Clinical Rounds] A trembling detour to the diagnosis of encephalitis: a neuroborreliosis case report | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01501-1/fulltext?rss=yes
 - journal | The Lancet | 2026-10-11 | [Health Policy] Strengthening health systems to prioritise, provide care, and prevent osteoarthritis: a roadmap for global health policy | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01700-9/fulltext?rss=yes
 - journal | The Lancet | 2026-11-04 | [Comment] Inclusion of pregnant and lactating women in the Tumaini vaccine efficacy trial: a landmark advance | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02155-0/fulltext?rss=yes
@@ -166,3 +191,33 @@
 - official | WHO news | 2020-09-28 | Global partnership to make available 120 million affordable, quality COVID-19 rapid tests for low- and middle-income countries | https://www.who.int/news/item/28-09-2020-global-partnership-to-make-available-120-million-affordable-quality-covid-19-rapid-tests-for-low--and-middle-income-countries
 - official | WHO news | 2020-10-06 | COVID-19 disrupting mental health services in most countries, WHO survey | https://www.who.int/news/item/05-10-2020-covid-19-disrupting-mental-health-services-in-most-countries-who-survey
 - official | WHO news | 2026-10-10 | New WHO technical package to help countries improve health data for COVID-19 response and beyond | https://www.who.int/news/item/27-08-2020-new-who-technical-package-health-data-for-covid-19-response
+- preprint | medRxiv (all) | 2026-12-08 | Accurate imputation of a clinically relevant haptoglobin structural variant from existing whole genome sequencing and array data | https://www.medrxiv.org/content/10.64898/2026.12.07.26369869v1?rss=1
+- preprint | medRxiv (all) | 2026-12-08 | Genetic clustering links birth weight-associated loci to distinct childhood growth patterns and later-life cardiometabolic diseases | https://www.medrxiv.org/content/10.64898/2026.12.07.26369818v1?rss=1
+- preprint | medRxiv (all) | 2026-12-08 | Hypertensive Disorders of Pregnancy in a Community-Based Cohort of Black Mothers: Incidence, Onset Timing, and Blood Pressure Trajectories | https://www.medrxiv.org/content/10.64898/2026.12.07.26369871v1?rss=1
+- preprint | medRxiv (all) | 2026-12-08 | Plasma Proteomic Profiles and Incident Aneurysmal Subarachnoid Hemorrhage: A Competing-Risk Screening Analysis of the UK Biobank | https://www.medrxiv.org/content/10.64898/2026.12.07.26369893v1?rss=1
+- preprint | medRxiv (all) | 2026-12-08 | Midlife Insomnia, Suvorexant Treatment, and Risk of Dementia and Mild Cognitive Impairment: Sex-Specific Associations with Time to ADRD Diagnosis | https://www.medrxiv.org/content/10.64898/2026.12.07.26369776v1?rss=1
+- preprint | medRxiv (all) | 2026-12-08 | Fast α-synuclein seeding kinetics and amyloid-β co-pathology predict accelerated cognitive decline in Parkinson's Disease: A Cross-Sectional and Longitudinal Analysis | https://www.medrxiv.org/content/10.64898/2026.12.07.26369817v1?rss=1
+- preprint | medRxiv (all) | 2026-12-08 | PPP2R5D-related parkinsonism: results from a large global multi-ancestry analysis | https://www.medrxiv.org/content/10.64898/2026.12.08.26368981v1?rss=1
+- preprint | medRxiv (all) | 2026-12-08 | Digital surveillance of influenza-like illness using online search trends: A nationwide cross-validation study with primary health care syndromic data | https://www.medrxiv.org/content/10.64898/2026.12.07.26369824v1?rss=1
+- preprint | medRxiv (all) | 2026-12-08 | Avoiding the call, checking the screen: exploring the relationship between problematic smartphone use and telephone anxiety | https://www.medrxiv.org/content/10.64898/2026.12.07.26368841v1?rss=1
+- preprint | medRxiv (all) | 2026-12-08 | Ketamine Induced Malleability of the Default Mode Network in Depression | https://www.medrxiv.org/content/10.64898/2026.12.07.26369849v1?rss=1
+- preprint | medRxiv (all) | 2026-12-08 | Neurofunctional and Behavioral Responses to Acute Ketamine in Depression During Emotional Face-Matching Task-Based fMRI | https://www.medrxiv.org/content/10.64898/2026.12.08.26369864v1?rss=1
+- preprint | medRxiv (all) | 2026-12-08 | Locally Aggressive Fibro-Osseous Tumour of Bone: an MDM2-non-amplified mimic of low-grade central osteosarcoma | https://www.medrxiv.org/content/10.64898/2026.12.07.26369607v1?rss=1
+- preprint | medRxiv (all) | 2026-12-08 | Social isolation and loneliness are linked to metabolomic ageing and cardiometabolic risk | https://www.medrxiv.org/content/10.64898/2026.12.07.26369866v1?rss=1
+- preprint | medRxiv (all) | 2026-12-08 | Feasibility of Comprehensive Metabolic Profiling in Algerian Patients with Colorectal Cancer: A Cross-Sectional Study | https://www.medrxiv.org/content/10.64898/2026.12.07.26369881v1?rss=1
+- preprint | medRxiv (all) | 2026-12-08 | Early-Pregnancy Metal Mixtures and Maternal DNA Methylation-Based Aging in Late Pregnancy | https://www.medrxiv.org/content/10.64898/2026.12.07.26369703v1?rss=1
+- preprint | medRxiv (all) | 2026-12-08 | Peanut Consumption, Circulating Metabolites, and Coronary Heart Disease: A Two-stage Prospective Metabolomic Study among Multi-ethnic Populations | https://www.medrxiv.org/content/10.64898/2026.12.07.26369883v1?rss=1
+- preprint | medRxiv (all) | 2026-12-08 | Increased plasma acyl ghrelin/LEAP2 ratio with low-calorie diet without/with Endobarrier device insertion in obesity/diabetes predicts weight regain | https://www.medrxiv.org/content/10.64898/2026.12.07.26368752v1?rss=1
+- preprint | medRxiv (all) | 2026-12-08 | Men are not spared: hypothyroidism and osteoporosis in Werner syndrome | https://www.medrxiv.org/content/10.64898/2026.12.07.26369792v1?rss=1
+- preprint | medRxiv (all) | 2026-12-08 | CardioWeave: Multimodal Longitudinal Learning from Electrocardiograms and Echocardiograms for Cardiovascular Phenotyping | https://www.medrxiv.org/content/10.64898/2026.12.07.26369841v1?rss=1
+- preprint | medRxiv (all) | 2026-12-08 | Hospital-Level Generalisability of ICU Delirium Prediction: Retrospective External Validation Study | https://www.medrxiv.org/content/10.64898/2026.12.07.26369892v1?rss=1
+- preprint | medRxiv (all) | 2026-12-08 | seropredictor: an open-source tool for the joint estimation of antibody kinetics and time-since-infection from serological data | https://www.medrxiv.org/content/10.64898/2026.12.07.26369621v1?rss=1
+- preprint | medRxiv (all) | 2026-12-08 | Prioritizing Implementation Strategies to Improve TB Demand, Access, and Care-seeking in High-Burden Settings: A Multi-Phase Approach Combining AI-Simulated Consultation with Global Stakeholder Engagement | https://www.medrxiv.org/content/10.64898/2026.12.07.26369867v1?rss=1
+- preprint | medRxiv (all) | 2026-12-08 | Younger age at diagnosis and Excess of High-risk disease in World Trade Center-exposed Multiple Myeloma | https://www.medrxiv.org/content/10.64898/2026.12.07.26369879v1?rss=1
+- preprint | medRxiv (all) | 2026-12-08 | OnEdge-Net: A Pre-Deployment Quantization-Triage Safety Audit and Feasibility Study for Edge Pneumonia Screening in Low-Resource Clinical Settings | https://www.medrxiv.org/content/10.64898/2026.12.07.26369821v1?rss=1
+- preprint | medRxiv (all) | 2026-12-08 | A scalable pipeline for extracting structured phenotype metadata using large language models with few-shot prompting | https://www.medrxiv.org/content/10.64898/2026.11.05.26367376v1?rss=1
+- preprint | medRxiv (all) | 2026-12-08 | From the computer lab to the clinic: a packaging approach for lifecycle management of AI clinical decision support tools | https://www.medrxiv.org/content/10.64898/2026.12.07.26369834v1?rss=1
+- preprint | medRxiv (all) | 2026-12-08 | Observed-count-dependent cutoffs in PS4-LRCalc can misassign ACMG/AMP PS4 evidence strength | https://www.medrxiv.org/content/10.64898/2026.12.01.26369372v1?rss=1
+- preprint | medRxiv (all) | 2026-12-08 | Cochlear Wavefield Tomography | https://www.medrxiv.org/content/10.64898/2026.12.06.26369781v1?rss=1
+- preprint | medRxiv (all) | 2026-12-08 | AI-driven ambispective analysis and constrained optimization of phase 3 oncology trial eligibility using historical protocols and real-world patient data | https://www.medrxiv.org/content/10.64898/2026.12.07.26369707v1?rss=1
+- preprint | medRxiv (all) | 2026-12-08 | Outformer: inferring outdoor time from wearables at scale | https://www.medrxiv.org/content/10.64898/2026.12.07.26369843v1?rss=1

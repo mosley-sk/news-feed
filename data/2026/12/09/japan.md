@@ -1,4 +1,4 @@
-# japan — 2026-12-09 (Tokyo) — 232 items
+# japan — 2026-12-09 (Tokyo) — 233 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-11-09 | Principal Figures of Financial Institutions (Oct.) | http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2610.pdf
@@ -203,6 +203,7 @@
 - news | Nikkei Asia |  | Musk's Tesla, SpaceX end merger talks as China, Terafab questions linger | https://asia.nikkei.com/business/technology/musk-s-tesla-spacex-end-merger-talks-as-china-terafab-questions-linger
 - news | Nikkei Asia |  | Chat app Line debuts AI agent as Meta's Muse arrives in Japan | https://asia.nikkei.com/business/technology/artificial-intelligence/chat-app-line-debuts-ai-agent-as-meta-s-muse-arrives-in-japan
 - news | Nikkei Asia |  | ICC to form negotiation framework to address US sanctions | https://asia.nikkei.com/politics/international-relations/icc-to-form-negotiation-framework-to-address-us-sanctions
+- news | Nikkei Asia |  | Thai auto industry hunts Middle East trade deals to revive exports | https://asia.nikkei.com/business/automobiles/thai-auto-industry-hunts-middle-east-trade-deals-to-revive-exports
 - news | The Japan Times | 2026-12-08 | Japan business failures up 14.6% in November | https://www.japantimes.co.jp/business/2026/12/08/business-failures-up-november/
 - news | The Japan Times | 2026-12-08 | German far right takes state power for first time since World War II | https://www.japantimes.co.jp/news/2026/12/08/world/politics/afd-eastern-state-win/
 - news | The Japan Times | 2026-12-08 | Chinese experts installed machinery at Iranian factory run by U.S.-sanctioned aerospace firm, sources say | https://www.japantimes.co.jp/news/2026/12/08/asia-pacific/china-iran-sanctioned-machinery/
