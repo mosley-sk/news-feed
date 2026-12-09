@@ -1,4 +1,4 @@
-# health — 2026-12-09 (Tokyo) — 221 items
+# health — 2026-12-09 (Tokyo) — 222 items
 # kind | source | published | title | link
 
 - news | Medical Xpress | 2026-12-08 | Pregnant mother's blood glucose linked to placenta weight and risk of preeclampsia | https://medicalxpress.com/news/2026-12-pregnant-mother-blood-glucose-linked.html
@@ -32,6 +32,7 @@
 - news | Medical Xpress | 2026-12-09 | New York single-payer plan would cut health spending by nearly $45 billion annually, according to new analysis | https://medicalxpress.com/news/2026-12-york-payer-health-billion-annually.html
 - news | Medical Xpress | 2026-12-09 | Schizophrenia patients are dying from undiagnosed heart disease | https://medicalxpress.com/news/2026-12-schizophrenia-patients-dying-undiagnosed-heart.html
 - news | Medical Xpress | 2026-12-09 | Food insecurity linked to increased dementia risk in older Australians | https://medicalxpress.com/news/2026-12-food-insecurity-linked-dementia-older.html
+- news | Medical Xpress | 2026-12-09 | Evidence review calls for removing antidepressant boxed warning for young people | https://medicalxpress.com/news/2026-12-evidence-antidepressant-young-people.html
 - journal | NEJM | 2026-08-28 | Aficamten for Symptomatic Nonobstructive Hypertrophic Cardiomyopathy | https://www.nejm.org/doi/full/10.1056/NEJMoa2603021?af=R&rss=currentIssue
 - journal | NEJM | 2026-08-29 | Clopidogrel or Dual Antiplatelet Therapy in High-Ischemic-Risk Patients | https://www.nejm.org/doi/full/10.1056/NEJMoa2608533?af=R&rss=currentIssue
 - journal | NEJM | 2026-08-30 | Pulmonary Denervation for Heart Failure–Related Pulmonary Hypertension | https://www.nejm.org/doi/full/10.1056/NEJMoa2609056?af=R&rss=currentIssue

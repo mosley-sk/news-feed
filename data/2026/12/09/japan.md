@@ -1,4 +1,4 @@
-# japan — 2026-12-09 (Tokyo) — 234 items
+# japan — 2026-12-09 (Tokyo) — 254 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-11-09 | Principal Figures of Financial Institutions (Oct.) | http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2610.pdf
@@ -71,6 +71,7 @@
 - news | Japan Today | 2026-12-09 | Justice Department rescinds subpoenas to ex-FBI officials involved in Trump classified files case | https://japantoday.com/category/world/justice-department-rescinds-subpoenas-to-ex-fbi-officials-involved-in-trump-classified-files-case
 - news | Japan Today | 2026-12-09 | Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run | https://japantoday.com/category/world/Ocasio-Cortez-announces-2028-Senate-campaign-to-replace-Schumer-passing-on-a-presidential-run
 - news | Japan Today | 2026-12-09 | AfD to lead Germany's first far-right state government since World War II | https://japantoday.com/category/world/afd-to-lead-germany%27s-first-far-right-state-government-since-world-war-two3
+- news | Japan Today | 2026-12-09 | 13 injured in Houthi attack on Saudi Kingdom Tower | https://japantoday.com/category/world/saudi-kingdom-tower-damaged-13-injured-in-latest-houthi-attack-on-a-riyadh-landmark
 - news | NHK ニュース 主要 | 2026-08-08 | 「韓国サッカー協会が外国人審判員に性的接待」韓国メディア | http://www3.nhk.or.jp/news/html/20260808/k10015200271000.html
 - news | NHK ニュース 主要 | 2026-08-08 | ラグビーリーグワン フィジー出身選手が死亡 熱中症疑いで搬送 | http://www3.nhk.or.jp/news/html/20260808/k10015200291000.html
 - news | NHK ニュース 主要 | 2026-08-08 | 熊本地震 10年前の地震と隣り合う領域で発生か 専門家分析 | http://www3.nhk.or.jp/news/html/20260808/k10015200121000.html
@@ -204,6 +205,11 @@
 - news | Nikkei Asia |  | Chat app Line debuts AI agent as Meta's Muse arrives in Japan | https://asia.nikkei.com/business/technology/artificial-intelligence/chat-app-line-debuts-ai-agent-as-meta-s-muse-arrives-in-japan
 - news | Nikkei Asia |  | ICC to form negotiation framework to address US sanctions | https://asia.nikkei.com/politics/international-relations/icc-to-form-negotiation-framework-to-address-us-sanctions
 - news | Nikkei Asia |  | Thai auto industry hunts Middle East trade deals to revive exports | https://asia.nikkei.com/business/automobiles/thai-auto-industry-hunts-middle-east-trade-deals-to-revive-exports
+- news | Nikkei Asia |  | Japan's Rapidus taps Nvidia to speed up chipmaking | https://asia.nikkei.com/business/tech/semiconductors/japan-s-rapidus-taps-nvidia-to-speed-up-chipmaking
+- news | Nikkei Asia |  | Japan Airlines and ANA domestic flights delayed by airport system glitches | https://asia.nikkei.com/business/transportation/japan-airlines-and-ana-domestic-flights-delayed-by-airport-system-glitches
+- news | Nikkei Asia |  | Malaysia's US-backed AI cloud raises tech sovereignty concerns | https://asia.nikkei.com/business/technology/artificial-intelligence/malaysia-s-us-backed-ai-cloud-raises-tech-sovereignty-concerns2
+- news | Nikkei Asia |  | Apple Pay launches in Pakistan as US tech giant expands reach | https://asia.nikkei.com/business/technology/apple-pay-launches-in-pakistan-as-us-tech-giant-expands-reach
+- news | Nikkei Asia |  | China battles economic pessimism as deflationary pressure persists | https://asia.nikkei.com/economy/china-battles-economic-pessimism-as-deflationary-pressure-persists
 - news | The Japan Times | 2026-12-08 | Japan business failures up 14.6% in November | https://www.japantimes.co.jp/business/2026/12/08/business-failures-up-november/
 - news | The Japan Times | 2026-12-08 | German far right takes state power for first time since World War II | https://www.japantimes.co.jp/news/2026/12/08/world/politics/afd-eastern-state-win/
 - news | The Japan Times | 2026-12-08 | Chinese experts installed machinery at Iranian factory run by U.S.-sanctioned aerospace firm, sources say | https://www.japantimes.co.jp/news/2026/12/08/asia-pacific/china-iran-sanctioned-machinery/
@@ -226,12 +232,26 @@
 - news | The Japan Times | 2026-12-09 | ChatGPT safeguards failed within seconds: Canada mass shooting complaint | https://www.japantimes.co.jp/business/2026/12/09/tech/chatgpt-safeguards-canada-mass-shooting/
 - news | The Japan Times | 2026-12-09 | Data breaches after cyberattacks on companies soar in Japan | https://www.japantimes.co.jp/business/2026/12/09/cyberattacks-japan-soar/
 - news | The Japan Times | 2026-12-09 | Global warming could intensify heavy snowfall in Japan, study finds | https://www.japantimes.co.jp/news/2026/12/09/japan/global-warming-heavy-snow/
+- news | The Japan Times | 2026-12-09 | Global warming could intensify heavy snowfall in Japan, study finds | https://www.japantimes.co.jp/environment/2026/12/09/climate-change/global-warming-heavy-snow/
 - news | The Japan Times | 2026-12-09 | Two men found dead in suspected shooting at dental clinic in Hiroshima | https://www.japantimes.co.jp/news/2026/12/09/japan/crime-legal/hiroshima-dental-clinic-shooting/
 - news | The Japan Times | 2026-12-09 | Russia buys Chinese deep-sea robots with potential military use | https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/russia-chinese-deep-sea-robots/
 - news | The Japan Times | 2026-12-09 | Disinformation dogs Duterte’s ICC crimes against humanity trial | https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/crime-legal/disinformation-duterte-icc-trial/
+- news | The Japan Times | 2026-12-09 | Slavia hits five at Bayern to end 19-year Champions League wait | https://www.japantimes.co.jp/sports/2026/12/09/soccer/slavia-bayern-champions-league/
 - news | The Japan Times | 2026-12-09 | Coe says World Athletics must maximize potential when Dentsu deal ends | https://www.japantimes.co.jp/sports/2026/12/09/more-sports/coe-world-athletics-dentsu/
 - news | The Japan Times | 2026-12-09 | McLaren appealing Lando Norris penalty that cost F1 team millions | https://www.japantimes.co.jp/sports/2026/12/09/more-sports/mclaren-appeals-norris-penalty/
 - news | The Japan Times | 2026-12-09 | China’s producer prices ease for first time in four months | https://www.japantimes.co.jp/business/2026/12/09/china-producer-price-ease/
 - news | The Japan Times | 2026-12-09 | LDP lawmakers call for five-year ¥86 trillion defense spending plan | https://www.japantimes.co.jp/news/2026/12/09/japan/politics/japan-ldp-lawmakers-defense-spending/
 - news | The Japan Times | 2026-12-09 | Saudi Kingdom Tower damaged and 13 injured in latest Houthi attack on a Riyadh landmark | https://www.japantimes.co.jp/news/2026/12/09/world/politics/houthis-saudi-landmark-warning/
 - news | The Japan Times | 2026-12-09 | A royal experience in Tokyo: Imperial Palace makes fresh tourism bid | https://www.japantimes.co.jp/news/2026/12/09/japan/tokyo-imperial-palace-new-offerings/
+- news | The Japan Times | 2026-12-09 | Russian court rejects Hokkaido Shimbun journalist’s appeal against detention | https://www.japantimes.co.jp/news/2026/12/09/japan/politics/imai-detention/
+- news | The Japan Times | 2026-12-09 | Who will defend the Arab Gulf states against Iran — and how? | https://www.japantimes.co.jp/commentary/2026/12/09/japan/defending-arab-states-iran/
+- news | The Japan Times | 2026-12-09 | Empress Masako prays for swift recovery in disaster-affected areas as she turns 63 | https://www.japantimes.co.jp/news/2026/12/09/japan/empress-masako-turns-63/
+- news | The Japan Times | 2026-12-09 | Graying Japan ponders changing its definition of ‘elderly’ | https://www.japantimes.co.jp/news/2026/12/09/japan/society/japan-older-people-age-classification/
+- news | The Japan Times | 2026-12-09 | KKR, Blackstone lead race for Tepco assets in landmark foreign-backed power deal: sources | https://www.japantimes.co.jp/business/2026/12/09/companies/tepco-foreign-ownership-deal/
+- news | The Japan Times | 2026-12-09 | Wembanyama and Tatum set up Spurs-Celtics NBA Cup final showdown | https://www.japantimes.co.jp/sports/2026/12/09/basketball/nba/spurs-celtics-nba-cup-semifinals/
+- news | The Japan Times | 2026-12-09 | Australia says strong-arming social media firms is starting to work | https://www.japantimes.co.jp/business/2026/12/09/tech/australia-social-media-firms/
+- news | The Japan Times | 2026-12-09 | Rising Mongolian stars offer glimpse of sumo’s future | https://www.japantimes.co.jp/sports/2026/12/09/sumo/future-mongolian-sumo-stars/
+- news | The Japan Times | 2026-12-09 | South Korea’s ruling party moves to impeach top judge over martial law fallout | https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/politics/south-korea-impeach-judge-martial-law/
+- news | The Japan Times | 2026-12-09 | JR East to introduce self-driving trains by 2035 | https://www.japantimes.co.jp/business/2026/12/09/companies/jr-east-driverless-trains/
+- news | The Japan Times | 2026-12-09 | U.S. calls on Congo to do more as it halts contributions to Ebola hazard bonuses | https://www.japantimes.co.jp/news/2026/12/09/world/politics/us-ebola-hazard-bonuses-drc/
+- news | The Japan Times | 2026-12-09 | Daft Punk’s Thomas Bangalter to curate Kyotophonie music festival | https://www.japantimes.co.jp/culture/2026/12/09/music/kyotophonie-music-festival-thomas-bangalter/

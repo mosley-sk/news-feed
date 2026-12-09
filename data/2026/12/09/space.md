@@ -1,4 +1,4 @@
-# space — 2026-12-09 (Tokyo) — 133 items
+# space — 2026-12-09 (Tokyo) — 150 items
 # kind | source | published | title | link
 
 - institute | ESA top news | 2026-11-18 | Seven-spacecraft observatory to study plasma universe | https://www.esa.int/articles/about-us/directorates/science/seven-spacecraft-observatory-to-study-plasma-universe
@@ -134,3 +134,20 @@
 - preprint | arXiv astro-ph.EP (planets) | 2026-12-08 | Numerical Simulation of a High-contrast Imaging Coronagraph Based on Pupil Apodization and Phase Corrections | https://arxiv.org/abs/2612.10558
 - preprint | arXiv astro-ph.EP (planets) | 2026-12-08 | On the history of meteor research at the Tashkent Astronomical Observatory | https://arxiv.org/abs/2612.11074
 - preprint | arXiv astro-ph.EP (planets) | 2026-12-08 | Enhanced dynamical modeling of low-energy science orbits in the Saturnian multi-moon system | https://arxiv.org/abs/2612.11278
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-09 | Bending, Bouncing, and Breaking of Warped Accretion Disks | https://arxiv.org/abs/2612.11895
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-09 | Locally global simulations of the convective overstability | https://arxiv.org/abs/2612.11907
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-09 | The Lunar Underground eXplorer (LUX) Mission Concept | https://arxiv.org/abs/2612.11968
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-09 | TFAW survey III: EPIC 212700926, a co-orbital candidate system from K2 | https://arxiv.org/abs/2612.13025
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-09 | PDS70: A Scaled Version of the Early Solar System | https://arxiv.org/abs/2612.13102
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-09 | Planet formation in binaries | https://arxiv.org/abs/2612.13281
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-09 | Atmospheric hydrogen and carbon monoxide sinks as potential biosignatures on Mars | https://arxiv.org/abs/2612.13446
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-09 | To be or not to be a Planet: multi-wavelength verification of deep desert Neptunes | https://arxiv.org/abs/2612.13499
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-09 | Averting `Gravity': Launch Control and the Limits of Collision Avoidance in Low Earth Orbit Operations | https://arxiv.org/abs/2611.23607
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-09 | Orbit-Aware Spatial Modeling for Satellite Networks: From Points to Orbits | https://arxiv.org/abs/2612.11793
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-09 | The singular magnetostrophic limit of rotating magnetoconvection: asymptotic theory and simulations | https://arxiv.org/abs/2612.11988
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-09 | The Pressure-dependent Weather on the Cold, Planetary-mass Companion, Ross 458c | https://arxiv.org/abs/2612.12190
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-09 | Probing the inner disks of previously unresolved Herbig stars with near-infrared interferometry | https://arxiv.org/abs/2612.12413
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-09 | Energetic particles accelerated via turbulent magnetic reconnection in protoplanetary discs -- II. Feedback on chemistry and observables | https://arxiv.org/abs/2612.13288
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-09 | Revisiting the inner disk of DI Cha A with VLTI/MATISSE: The inner gap and hot dust distribution | https://arxiv.org/abs/2612.13420
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-09 | Solving the Herbig lifetime problem with replenishment and suppressed mm-continuum emission | https://arxiv.org/abs/2612.13527
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-09 | Giants in Motion: Dynamic Percolation and Broadcasting in Interacting Mobile Geometric Graphs | https://arxiv.org/abs/2612.13635

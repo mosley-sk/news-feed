@@ -1,4 +1,4 @@
-# film — 2026-12-09 (Tokyo) — 42 items
+# film — 2026-12-09 (Tokyo) — 46 items
 # kind | source | published | title | link
 
 - news | IndieWire | 2026-12-08 | The Creators of ‘Wildwood’ Built a Gorgeous Epic One Frame at a Time | https://www.indiewire.com/features/craft/wildwood-production-design-cinematography-1235233483/
@@ -33,6 +33,7 @@
 - news | The Hollywood Reporter | 2026-12-09 | Maggie Gyllenhaal Breaks Silence on ‘The Bride’ Box Office Bomb: “A Spectacular Financial Failure” | https://www.hollywoodreporter.com/movies/movie-news/maggie-gyllenhaal-reacts-the-bride-box-office-flop-1236772473/
 - news | The Hollywood Reporter | 2026-12-09 | Taylor Swift Makes Surprise Appearance at Academy Women’s Luncheon Presented by Chanel | https://www.hollywoodreporter.com/movies/movie-news/taylor-swift-appearance-academy-womens-luncheon-chanel-1236772552/
 - news | The Hollywood Reporter | 2026-12-09 | Iris van Herpen Brought Her Otherworldly Couture Aesthetic to Perrier-Jouët’s Miami Art Week Installation | https://www.hollywoodreporter.com/lifestyle/shopping/iris-van-herpen-perrier-jouet-miami-art-week-2026-1236772222/
+- news | The Hollywood Reporter | 2026-12-09 | Jeremy Leven, ‘The Notebook’ Screenwriter and ‘Don Juan DeMarco’ Writer-Director, Dies at 85 | https://www.hollywoodreporter.com/movies/movie-news/jeremy-leven-dead-notebook-don-juan-demarco-sisters-keeper-1236772706/
 - news | Variety | 2026-12-09 | ‘You Can See Everything’ Cinematographer on Capturing That Tense Dinner Scene and Elizabeth Holmes’ and Amanda Seyfried’s Phone Call | https://variety.com/2026/artisans/news/you-can-see-everything-dinner-elizabeth-holmes-1236969371/
 - news | Variety | 2026-12-09 | Four Years In, T-Mobile’s Las Vegas GP Presence Is More Unmissable — and Invisible — Than Ever | https://variety.com/2026/shopping/news/t-mobile-formula-1-las-vegas-grand-prix-2026-5g-partner-1236968407/
 - news | Variety | 2026-12-09 | Oscar Predictions: Adapted Screenplay — What Does Christopher Nolan’s Golden Globe Snub Really Mean? | https://variety.com/feature/2027-oscars-best-adapted-screenplay-predictions-1236834275/
@@ -43,3 +44,6 @@
 - news | Variety | 2026-12-09 | ‘Ghost of Tsushima Legends’ Anime Drops Action-Packed Trailer, Adds Kappei Yamaguchi to Cast (TV News Roundup) | https://variety.com/2026/tv/news/tv-news-roundup-dec-7-2026-1236968333/
 - news | Variety | 2026-12-09 | ‘NCIS: Origins’ Season 3 to Conclude with Cote De Pablo’s Return as Ziva David | https://variety.com/2026/tv/news/ncis-origins-season-3-cote-de-pablos-return-ziva-1236969730/
 - news | Variety | 2026-12-09 | Ranveer Singh’s ‘Dhurandhar The Revenge,’ ‘Pritam and Pedro’ Top IMDb’s Most Popular Indian Movies and Series of 2026 (EXCLUSIVE) | https://variety.com/2026/film/news/dhurandhar-revenge-pritam-pedro-top-imdb-india-2026-lists-1236967514/
+- news | Variety | 2026-12-09 | Jimmy Kimmel Bids Farewell to Trump Pit Bull Steven Cheung, One of His Biggest Haters: ‘Donald Trump Is Once Again the Fattest Person in the White House’ | https://variety.com/2026/tv/news/jimmy-kimmel-farewell-steven-cheung-trump-white-house-comms-1236969742/
+- news | Variety | 2026-12-09 | Rajkummar Rao, Keerthy Suresh Start-Up Drama ‘Raftaar’ Sets February Theatrical Release With Amazon MGM Studios (EXCLUSIVE) | https://variety.com/2026/film/news/rajkummar-rao-keerthy-suresh-raftaar-february-release-1236968869/
+- news | Variety | 2026-12-09 | Jesse Eisenberg Addresses Taylor Swift Showdown at Golden Globes: ‘I Think She’s Worried’ | https://variety.com/2026/tv/news/jesse-eisenberg-taylor-swift-golden-globes-best-original-song-1236969752/

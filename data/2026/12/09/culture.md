@@ -1,4 +1,4 @@
-# culture — 2026-12-09 (Tokyo) — 64 items
+# culture — 2026-12-09 (Tokyo) — 67 items
 # kind | source | published | title | link
 
 - news | Know Your Meme news | 2025-03-26 | Elon Musk Gets Ratioed By The Official 'Assassin's Creed' Account On X After Calling Streamer Hasan Piker 'A Fraud' | https://knowyourmeme.com/news/fraud-gamer-elon-musk-gets-roasted-by-the-official-assassins-creed-x-account-after-calling-hasan-piker-a-sell-out
@@ -45,6 +45,8 @@
 - news | Mashable | 2026-12-09 | NYT Connections hints today: Clues, answers for December 9, 2026 | https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-9-2026
 - news | Mashable | 2026-12-09 | NYT Strands hints, answers for December 9, 2026 | https://mashable.com/entertainment/strands-nyt-hint-december-9-2026
 - news | Mashable | 2026-12-09 | Wordle today: Answer, hints for December 9, 2026 | https://mashable.com/entertainment/wordle-today-answer-december-9-2026
+- news | Mashable | 2026-12-09 | Hurdle hints and answers for December 9, 2026 | https://mashable.com/entertainment/hurdle-hints-answers-december-9-2026
+- news | Mashable | 2026-12-09 | Moon phase today: What the Moon will look like on December 9, 2026 | https://mashable.com/science/moon-phase-today-dec-9-2026
 - news | Polygon | 2026-12-08 | Black Eagle warehouse safe code location in GTA 6 | https://www.polygon.com/gta-6-black-eagle-warehouse-safe-code-location/
 - news | Polygon | 2026-12-08 | GTA 6’s Biggest Secret Yet Is Tied to a Brand-New Song on Its Techno Station | https://www.polygon.com/gta-6-rhythm-of-the-night-circoloco-mystery/
 - news | Polygon | 2026-12-08 | Back 4 Blood 2 Leaks on Steam Ahead of The Game Awards | https://www.polygon.com/back-4-blood-2-steam-leak/
@@ -65,3 +67,4 @@
 - news | Rolling Stone | 2026-12-09 | Dana White Says Obama ‘Gave It to Me’ After Offensive UFC White House Moment | https://www.rollingstone.com/politics/politics-news/dana-white-obama-response-ufc-white-house-fight-1235672622/
 - news | Rolling Stone | 2026-12-09 | Obama Lists Beyoncé, Don Toliver, Tinashe, and Bruce Springsteen Among Top Songs of the Year | https://www.rollingstone.com/music/music-news/obama-2026-favorite-music-beyonce-don-toliver-springsteen-1235672617/
 - news | Rolling Stone | 2026-12-09 | Chris Brown and Housekeeper Mauled in Dog Attack Settle After $9.5 Million Judgement | https://www.rollingstone.com/music/music-news/chris-brown-housekeeper-dog-attack-settlement-1235672637/
+- news | Rolling Stone | 2026-12-09 | These Sex-Toy Advent Calendars Double the Excitement of Counting Down to Christmas | https://www.rollingstone.com/product-recommendations/lifestyle/best-sex-toy-vibrator-couples-advent-calendars-shop-online-1235672618/

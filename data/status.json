@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T04:48:31.425766+00:00",
- "newItems": 6,
+ "updated": "2026-12-09T07:25:59.675555+00:00",
+ "newItems": 380,
  "feeds": 105,
  "failing": 0,
  "results": [
@@ -384,8 +384,8 @@
    "section": "tech",
    "url": "https://hnrss.org/frontpage?points=200",
    "ok": true,
-   "entries": 12,
-   "kept": 12,
+   "entries": 13,
+   "kept": 13,
    "error": null,
    "http": 200
   },
@@ -450,7 +450,7 @@
    "section": "tech",
    "url": "https://rss.arxiv.org/rss/cs.RO",
    "ok": true,
-   "entries": 335,
+   "entries": 165,
    "kept": 60,
    "error": null,
    "http": 200
@@ -494,7 +494,7 @@
    "section": "science",
    "url": "https://www.pnas.org/action/showFeed?type=etoc&feed=rss&jc=pnas",
    "ok": true,
-   "entries": 84,
+   "entries": 86,
    "kept": 40,
    "error": null,
    "http": 200
@@ -615,8 +615,8 @@
    "section": "physics",
    "url": "https://rss.arxiv.org/rss/physics.app-ph",
    "ok": true,
-   "entries": 23,
-   "kept": 16,
+   "entries": 11,
+   "kept": 10,
    "error": null,
    "http": 200
   },
@@ -626,7 +626,7 @@
    "section": "physics",
    "url": "https://rss.arxiv.org/rss/quant-ph",
    "ok": true,
-   "entries": 286,
+   "entries": 179,
    "kept": 60,
    "error": null,
    "http": 200
@@ -648,8 +648,8 @@
    "section": "materials",
    "url": "https://rss.arxiv.org/rss/cond-mat.mtrl-sci",
    "ok": true,
-   "entries": 109,
-   "kept": 60,
+   "entries": 78,
+   "kept": 55,
    "error": null,
    "http": 200
   },
@@ -659,7 +659,7 @@
    "section": "biology",
    "url": "https://elifesciences.org/rss/recent.xml",
    "ok": true,
-   "entries": 50,
+   "entries": 100,
    "kept": 40,
    "error": null,
    "http": 200
@@ -879,8 +879,8 @@
    "section": "space",
    "url": "https://rss.arxiv.org/rss/astro-ph.EP",
    "ok": true,
-   "entries": 33,
-   "kept": 27,
+   "entries": 19,
+   "kept": 17,
    "error": null,
    "http": 200
   },
@@ -890,8 +890,8 @@
    "section": "audio",
    "url": "https://rss.arxiv.org/rss/eess.AS",
    "ok": true,
-   "entries": 18,
-   "kept": 9,
+   "entries": 11,
+   "kept": 6,
    "error": null,
    "http": 200
   },
@@ -901,8 +901,8 @@
    "section": "audio",
    "url": "https://rss.arxiv.org/rss/cs.SD",
    "ok": true,
-   "entries": 50,
-   "kept": 35,
+   "entries": 36,
+   "kept": 27,
    "error": null,
    "http": 200
   },

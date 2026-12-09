@@ -1,4 +1,4 @@
-# markets — 2026-12-09 (Tokyo) — 202 items
+# markets — 2026-12-09 (Tokyo) — 208 items
 # kind | source | published | title | link
 
 - news | CNBC Economy | 2026-11-25 | Fed’s preferred inflation gauge accelerated to 3.8% in October, raising the 2027 stakes for the central bank | https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html
@@ -88,6 +88,10 @@
 - news | CNBC Top News | 2026-12-09 | Stock futures slip as traders await Fed interest rate decision: Live updates | https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html
 - news | CNBC Top News | 2026-12-09 | Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business | https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html
 - news | CNBC Top News | 2026-12-09 | Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges | https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html
+- news | CNBC Top News | 2026-12-09 | Citi sharply lowers target for this key AI-trade-driven index — and it still offers over 40% upside | https://www.cnbc.com/2026/12/09/citi-kospi-target-ai-chips.html
+- news | CNBC Top News | 2026-12-09 | Israel is one vote away from a post-Netanyahu era. Here's what could change | https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html
+- news | CNBC Top News | 2026-12-09 | Jamie Dimon, David Solomon to attend White House AI security meeting | https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html
+- news | CNBC Top News | 2026-12-09 | Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions | https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html
 - official | ECB press | 2026-11-26 | Meeting of 28-29 October 2026 | https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html
 - official | ECB press | 2026-11-27 | ECB Consumer Expectations Survey results – October 2026 | https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html
 - official | ECB press | 2026-11-27 | Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates) | https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html
@@ -186,6 +190,7 @@
 - news | WSJ Markets | 2026-12-08 | Will Warsh Backstop the Market? | https://www.wsj.com/finance/investing/will-warsh-backstop-the-market-5befacec?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-08 | Fed Chairman Warsh’s Strategy of Saying Less | https://www.wsj.com/finance/investing/fed-chairman-warshs-strategy-of-saying-less-7a8e73f2?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-08 | Gold Can Glitter Again, but Be Careful What You Wish For | https://www.wsj.com/finance/stocks/gold-can-glitter-again-but-be-careful-what-you-wish-for-ff01a45b?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-08 | Nvidia Shares Rise as Investors Embrace Extended Trading | https://www.wsj.com/finance/stocks/nvidia-shares-rise-as-investors-embrace-extended-trading-0f1b14fc?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-08 | Qatar Blames Iran for LNG Tanker Attack as Gulf Shipping Risks Mount | https://www.wsj.com/world/middle-east/qatar-blames-iran-for-lng-tanker-attack-as-gulf-shipping-risks-mount-1369036b?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-08 | Stocks Gain as Tesla Continues Slide | https://www.wsj.com/finance/stocks/nasdaq-futures-rise-as-ai-trade-steadies-9c00a546?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-08 | Trend Colder Lifts Natural Gas | https://www.wsj.com/finance/commodities-futures/natural-gas-bounces-on-short-covering-6e38c77d?mod=rss_markets_main
@@ -203,3 +208,4 @@
 - news | WSJ Markets | 2026-12-09 | Gold Prices Fall Ahead of Fed Decision | https://www.wsj.com/finance/investing/gold-prices-fall-ahead-of-fed-decision-8525bc87?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-09 | Oil Flat; Middle East Flows Seem Resilient | https://www.wsj.com/business/energy-oil/oil-flat-middle-east-flows-seem-resilient-6b2bddab?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-09 | Citi Lowers Kospi Target to 7500 on 2027 Earnings Uncertainty | https://www.wsj.com/finance/stocks/nikkei-falls-1-3-as-chip-metals-stocks-weigh-e6028dc9?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-09 | Morgan Stanley Trims Oil Forecasts on Expected Surplus | https://www.wsj.com/finance/commodities-futures/oil-flat-middle-east-flows-seem-resilient-6b2bddab?mod=rss_markets_main

@@ -1,4 +1,4 @@
-# audio — 2026-12-09 (Tokyo) — 40 items
+# audio — 2026-12-09 (Tokyo) — 71 items
 # kind | source | published | title | link
 
 - preprint | arXiv cs.SD (sound) | 2026-12-08 | Do We Need Autoregression for Token-Based Speech Enhancement? | https://arxiv.org/abs/2612.08104
@@ -32,6 +32,31 @@
 - preprint | arXiv cs.SD (sound) | 2026-12-08 | Which Sounds Should Be Seen? Class-Conditional Audio-Visual Pre-Screening for Speech and Music Models | https://arxiv.org/abs/2612.10622
 - preprint | arXiv cs.SD (sound) | 2026-12-08 | Equal {\epsilon}, Unequal Exposure: Re-identification Disparities in LDP for Music | https://arxiv.org/abs/2612.11144
 - preprint | arXiv cs.SD (sound) | 2026-12-08 | OmniDeBERTa: Replacing Modality Towers with One Efficient Encoder that Embeds, Decides and Writes across Text, Images and Speech | https://arxiv.org/abs/2612.11176
+- preprint | arXiv cs.SD (sound) | 2026-12-09 | SWORD: Word-Level Fusion of Enhancement Variants for Noise-Robust Semantic Speech Transmission | https://arxiv.org/abs/2612.11801
+- preprint | arXiv cs.SD (sound) | 2026-12-09 | ECO: Evidence-Centric Optimization for Robust Reasoning under Joint Audio-Visual Corruption | https://arxiv.org/abs/2612.11808
+- preprint | arXiv cs.SD (sound) | 2026-12-09 | On the Compression Signatures of Musical Audio | https://arxiv.org/abs/2612.11811
+- preprint | arXiv cs.SD (sound) | 2026-12-09 | Active Speaker Detection in Crowded Collaborative Classroom Environments | https://arxiv.org/abs/2612.11818
+- preprint | arXiv cs.SD (sound) | 2026-12-09 | SkyAudio-V1: Full-Scene Audio Understanding, Generation, and Editing | https://arxiv.org/abs/2612.11830
+- preprint | arXiv cs.SD (sound) | 2026-12-09 | PianoPoet: Unifying Piano Transcription and Rendering via Autoregressive Modeling | https://arxiv.org/abs/2612.11981
+- preprint | arXiv cs.SD (sound) | 2026-12-09 | Beyond Mel-Spectrograms: Continuous Codec Latents as Acoustic Targets for Alignment-Free Flow-Matching TTS | https://arxiv.org/abs/2612.12071
+- preprint | arXiv cs.SD (sound) | 2026-12-09 | Conversation FM: Tuning into Any Conversation in Acoustic Spaces | https://arxiv.org/abs/2612.12241
+- preprint | arXiv cs.SD (sound) | 2026-12-09 | StripeAttn: Continuous Temporal Stripes for Training-Free Sparse Attention in Joint Audio-Video Generation | https://arxiv.org/abs/2612.12344
+- preprint | arXiv cs.SD (sound) | 2026-12-09 | Quantum-inspired media data processing | https://arxiv.org/abs/2612.12603
+- preprint | arXiv cs.SD (sound) | 2026-12-09 | Multimodal Keyword Spotting: The UZH-CL Submission to the MISP 2026 Challenge | https://arxiv.org/abs/2612.12641
+- preprint | arXiv cs.SD (sound) | 2026-12-09 | Which Mandarin Speakers Should Validate a Dialect Detector? Estimating Local False Alarms at a Fixed Recall | https://arxiv.org/abs/2612.12657
+- preprint | arXiv cs.SD (sound) | 2026-12-09 | Beyond Hard Transcripts: A Continuous Interface to Pre-trained TTS for Dysarthric Speech Reconstruction | https://arxiv.org/abs/2612.12745
+- preprint | arXiv cs.SD (sound) | 2026-12-09 | Sounding Stage: Developing an Inhabitable Augmented Painting through Embodied Interaction | https://arxiv.org/abs/2612.13008
+- preprint | arXiv cs.SD (sound) | 2026-12-09 | BiggerGeoSound: Scaling and Rethinking Bioacoustic Cross-View Geo-Localization | https://arxiv.org/abs/2612.13078
+- preprint | arXiv cs.SD (sound) | 2026-12-09 | JyutFit: Measuring Tone-Melody Fit in Cantopop Beyond the 0243 Ladder | https://arxiv.org/abs/2612.13132
+- preprint | arXiv cs.SD (sound) | 2026-12-09 | MultiCover: Cross-Cultural and Cross-Instrumental Music Cover Generation | https://arxiv.org/abs/2612.13366
+- preprint | arXiv cs.SD (sound) | 2026-12-09 | Not All Audio Counts: Diagnosing and Mitigating the Speech-Nonspeech Gap in Large Audio-Language Models | https://arxiv.org/abs/2612.13543
+- preprint | arXiv cs.SD (sound) | 2026-12-09 | fihrIA-ASR: State-of-the-Art Speech Recognition and Semantic Evaluation for Moroccan Darija | https://arxiv.org/abs/2612.11785
+- preprint | arXiv cs.SD (sound) | 2026-12-09 | Cekura Bench: Benchmarking Realtime Voice Agents Under Cue-Anchored Perturbations | https://arxiv.org/abs/2612.12131
+- preprint | arXiv cs.SD (sound) | 2026-12-09 | Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model | https://arxiv.org/abs/2612.12517
+- preprint | arXiv cs.SD (sound) | 2026-12-09 | cbias: A Unified Toolkit for Benchmarking Contextual Biasing in ASR | https://arxiv.org/abs/2612.12661
+- preprint | arXiv cs.SD (sound) | 2026-12-09 | Beyond Intelligibility: Minute-Long Lip-to-Speech | https://arxiv.org/abs/2612.12748
+- preprint | arXiv cs.SD (sound) | 2026-12-09 | Estimation of Dense Pinna Landmarks from 3D Head Meshes | https://arxiv.org/abs/2612.12910
+- preprint | arXiv cs.SD (sound) | 2026-12-09 | AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent | https://arxiv.org/abs/2612.13684
 - preprint | arXiv eess.AS (audio & speech) | 2026-12-08 | HalluFDB: Benchmarking Hallucinations and Interactive Behavior in Full-Duplex Models | https://arxiv.org/abs/2612.08536
 - preprint | arXiv eess.AS (audio & speech) | 2026-12-08 | Mocktail2Vec: Speech Pretraining Without Isolated Sources | https://arxiv.org/abs/2612.09175
 - preprint | arXiv eess.AS (audio & speech) | 2026-12-08 | RoomSFX: Compositional Video-to-Audio Generation with Vision-Grounded Room Impulse Responses and Editable Stems | https://arxiv.org/abs/2612.09564
@@ -41,3 +66,9 @@
 - preprint | arXiv eess.AS (audio & speech) | 2026-12-08 | RailVaani: An Optimized Bilingual ASR Pipeline for Entity-Rich Railway Announcements | https://arxiv.org/abs/2612.08004
 - preprint | arXiv eess.AS (audio & speech) | 2026-12-08 | Exact Delay EFIM and Cutting-Plane Peak-Sidelobe Control for OFDM-ISAC Power Allocation | https://arxiv.org/abs/2612.08062
 - preprint | arXiv eess.AS (audio & speech) | 2026-12-08 | Roger? Probabilistic Certificates for Safety-Critical ATC Speech Recognition | https://arxiv.org/abs/2612.10157
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-09 | Towards Scalable Speech Quality Assessment with Natural Language Reasoning and Descriptions | https://arxiv.org/abs/2612.12166
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-09 | Listen, Look Up, Learn: Towards Recursively Self-Improving Automatic Speech Recognition | https://arxiv.org/abs/2612.12673
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-09 | A Lightweight Voice Activity Detection Model for Scene-Aware Cochlear Implant Processing | https://arxiv.org/abs/2612.12977
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-09 | UpBeat: Learning to Move Without Looking Ahead for Streaming Co-Speech Motion Generation | https://arxiv.org/abs/2612.12298
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-09 | Does Bias Jump at the Modality Boundary in LLM-based ASR? | https://arxiv.org/abs/2612.12426
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-09 | Ermis Voice: Listening and Turn-Boundary Control for CPU-Based Telephone Voice Agents | https://arxiv.org/abs/2612.12906

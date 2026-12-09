@@ -1,4 +1,4 @@
-# world — 2026-12-09 (Tokyo) — 266 items
+# world — 2026-12-09 (Tokyo) — 288 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-08 | Carney silent on attending Modi’s Toronto rally amid Sikh-Canadian concerns | https://www.aljazeera.com/economy/2026/12/8/carney-silent-on-attending-modis-toronto-rally-amid-sikh-canadian-concerns?traffic_source=rss
@@ -26,6 +26,16 @@
 - news | Al Jazeera | 2026-12-09 | An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions | https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss
 - news | Al Jazeera | 2026-12-09 | US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements | https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss
 - news | Al Jazeera | 2026-12-09 | AI is ‘slipping beyond our control’, top Microsoft executive warns | https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss
+- news | Al Jazeera | 2026-12-09 | Protests hit Canada over bill to speed major projects | https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects?traffic_source=rss
+- news | Al Jazeera | 2026-12-09 | EU set to unveil ‘kill switch’ in case of trade war with China | https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss
+- news | Al Jazeera | 2026-12-09 | Nancy Pelosi bids farewell to the House | https://www.aljazeera.com/video/newsfeed/2026/12/9/nancy-pelosi-bids-farewell-to-the-house?traffic_source=rss
+- news | Al Jazeera | 2026-12-09 | Boxing clever with the chessboxers of London | https://www.aljazeera.com/video/newsfeed/2026/12/9/boxing-clever-with-the-chessboxers-of-london?traffic_source=rss
+- news | Al Jazeera | 2026-12-09 | Can the Gulf achieve digital sovereignty without digital resilience? | https://www.aljazeera.com/opinions/2026/12/9/can-the-gulf-achieve-digital-sovereignty-without-digital-resilience?traffic_source=rss
+- news | Al Jazeera | 2026-12-09 | Lebanon protests live: Hezbollah supporters block roads in Beirut, Bekaa | https://www.aljazeera.com/news/liveblog/2026/12/9/lebanon-live-pro-hezbollah-protesters-block-roads-after-calls-for-shutdown?traffic_source=rss
+- news | Al Jazeera | 2026-12-09 | Ex-footballer Robinho granted day release from prison during rape sentence | https://www.aljazeera.com/sports/2026/12/9/ex-footballer-robinho-granted-day-release-from-prison-during-rape-sentence?traffic_source=rss
+- news | Al Jazeera | 2026-12-09 | South Korea’s governing party files motion to impeach chief justice | https://www.aljazeera.com/news/2026/12/9/south-koreas-governing-party-files-motion-to-impeach-chief-justice?traffic_source=rss
+- news | Al Jazeera | 2026-12-09 | Spanish commentator apologises after racist remarks allegation about Gukesh | https://www.aljazeera.com/sports/2026/12/9/chesscom-spanish-commentator-racist-remark-gukesh-dommaraju-india-world-championship?traffic_source=rss
+- news | Al Jazeera | 2026-12-09 | Hezbollah calls for nationwide strike as Lebanon protests escalate | https://www.aljazeera.com/video/newsfeed/2026/12/9/hezbollah-calls-for-nationwide-strike-as-lebanon-protests-escalate-3?traffic_source=rss
 - news | BBC Asia | 2026-12-03 | China seeks to regulate relationships between humans and robots | https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-03 | The Taliban didn't ban the use of women's names - but it's complicated | https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-04 | Starlink says it has cleared security requirements for India launch | https://www.bbc.co.uk/news/articles/cklyewwqz4peo?at_medium=RSS&at_campaign=rss
@@ -81,6 +91,7 @@
 - news | DW World | 2026-12-08 | Is the North Korea-Russia alliance on the rocks? | https://www.dw.com/en/is-the-north-korea-russia-alliance-on-the-rocks/a-80170149?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-08 | Senegal: Is Russia intentionally forging a political crisis in Dakar? | https://www.dw.com/en/senegal-is-russia-intentionally-forging-a-political-crisis-in-dakar/a-80168993?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-08 | Chaotic Hezbollah protests in Beirut: Another Lebanese civil war? | https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-08 | President Steinmeier's Middle East farewell tour: A focus on diplomacy | https://www.dw.com/en/president-steinmeier-s-middle-east-farewell-tour-a-focus-on-diplomacy/a-80172365?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-09 | Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported | https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-08 | 'Extremist' AfD to lead Germany's first far-right state government since World War II | https://www.france24.com/en/video/20261208-extremist-afd-to-lead-germany-s-first-far-right-state-government-since-world-war-ii
 - news | France 24 | 2026-12-08 | Mexico president announces minimum wage hike of 10.5% | https://www.france24.com/en/video/20261208-mexico-president-announces-minimum-wage-hike-of-10-5
@@ -106,6 +117,8 @@
 - news | France 24 | 2026-12-08 | Live: Hezbollah supporters clash with police in Beirut over explosives case | https://www.france24.com/en/middle-east/20261208-live-hezbollah-supporters-clash-with-police-in-beirut-over-explosives-case
 - news | France 24 | 2026-12-09 | Afghanistan launches retaliatory strikes on Pakistan as conflict intensifies | https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies
 - news | France 24 | 2026-12-09 | PSG tied with Aston Villa as Barca beat Man City in Champions League | https://www.france24.com/en/sport/20261209-psg-tied-with-aston-villa-as-barca-beat-man-city-in-champions-league
+- news | France 24 | 2026-12-09 | Champions League: Paris Saint-Germain salvage draw at Aston Villa | https://www.france24.com/en/tv-shows/sports/20261209-champions-league-paris-saint-germain-salvage-draw-at-aston-villa
+- news | France 24 | 2026-12-09 | Deadly attacks on journalists fall globally as France sees surges in violence | https://www.france24.com/en/france/20261209-deadly-attacks-on-journalists-fall-globally-as-france-sees-surges-in-violence-rsf-says
 - news | NPR World | 2026-12-07 | Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection | https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz
 - news | NPR World | 2026-12-07 | Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears | https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears
 - news | NPR World | 2026-12-07 | As Germany's far-right AfD prepares to govern its first state, resistance is growing | https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund
@@ -116,6 +129,7 @@
 - news | NPR World | 2026-12-08 | 'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza | https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers
 - news | NPR World | 2026-12-08 | New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv | https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv
 - news | NPR World | 2026-12-09 | It's the first study to gauge what actually happened with HIV deaths after USAID cuts | https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia
+- news | NPR World | 2026-12-09 | House panel says CIA interfered with findings about 'Havana syndrome' | https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome
 - news | New York Times World | 2026-12-07 | The Americans Who Believe They’ll Find a Better Life in Russia | https://www.nytimes.com/2026/12/07/world/europe/american-immigrants-russia.html
 - news | New York Times World | 2026-12-07 | Want a Pet but Don’t Have the Space or Money? China Has a Rental App for That. | https://www.nytimes.com/2026/12/07/world/asia/china-pet-rental-app.html
 - news | New York Times World | 2026-12-07 | El Niño Is Here, and It’s Brutal | https://www.nytimes.com/2026/12/07/podcasts/the-daily/el-nino-weather-peru-carlifornia.html
@@ -237,6 +251,14 @@
 - news | The Guardian World | 2026-12-09 | Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh | https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia
 - news | The Guardian World | 2026-12-09 | Alan Jones’s graphic texts about alleged victim’s genitals were not ‘just meaningless banter’, prosecutor says | https://www.theguardian.com/australia-news/2026/dec/09/alan-jones-trial-graphic-texts-genitals-ntwnfb
 - news | The Guardian World | 2026-12-09 | New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules | https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz
+- news | The Guardian World | 2026-12-09 | UK climate adviser says she has ‘real worry’ ministers will weaken pledges | https://www.theguardian.com/environment/2026/dec/09/uk-climate-adviser-says-she-has-real-worry-ministers-will-weaken-pledges
+- news | The Guardian World | 2026-12-09 | Nine influencer ads on TikTok promoting AI study tools banned over exam claims | https://www.theguardian.com/technology/2026/dec/09/nine-influencer-ads-on-tiktok-promoting-ai-study-tools-banned-over-exam-claims
+- news | The Guardian World | 2026-12-09 | CIA downplayed Havana syndrome medical findings, House committee report finds | https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia
+- news | The Guardian World | 2026-12-09 | Australia’s top Google searches of 2026 laid bare: Fifa, the Epstein files, negative gearing and GTA VI | https://www.theguardian.com/technology/2026/dec/09/australia-top-google-search-year-in-searches-2026
+- news | The Guardian World | 2026-12-09 | Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister | https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate
+- news | The Guardian World | 2026-12-09 | ‘Extremist’ Polish group accused of ‘witch-hunt’ against abortion and LGBTQ rights groups in Africa | https://www.theguardian.com/global-development/2026/dec/09/polish-religious-conservative-africa-tanzania-ordo-iuris-lgbtq-abortion-sexual-reproductive-rights
+- news | The Guardian World | 2026-12-09 | Elephants deployed as part of massive hunt for man-eating tiger that escaped zoo in India | https://www.theguardian.com/world/2026/dec/09/elephants-deployed-as-part-of-massive-hunt-for-man-eating-tiger-that-escaped-zoo-in-india
+- news | The Guardian World | 2026-12-09 | Priti Patel accuses Marine Le Pen of spreading ‘toxic rhetoric’ | https://www.theguardian.com/politics/2026/dec/09/priti-patel-accuses-marine-le-pen-of-spreading-toxic-rhetoric
 - official | UN News | 2026-12-03 | UN Water Conference: UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’ | https://news.un.org/feed/view/en/story/2026/12/1168929
 - official | UN News | 2026-12-03 | Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank | https://news.un.org/feed/view/en/story/2026/12/1168928
 - official | UN News | 2026-12-04 | ‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food | https://news.un.org/feed/view/en/story/2026/12/1168936

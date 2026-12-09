@@ -1,4 +1,4 @@
-# science — 2026-12-09 (Tokyo) — 369 items
+# science — 2026-12-09 (Tokyo) — 412 items
 # kind | source | published | title | link
 
 - institute | MIT News (research) | 2026-11-09 | A single AI model simulates the behavior of many substances, from sliding sand to folding proteins | https://news.mit.edu/2026/single-ai-model-simulates-many-substances-behavior-1109
@@ -40,6 +40,7 @@
 - institute | MIT News (research) | 2026-12-03 | How working toward climate goals might affect housing affordability | https://news.mit.edu/2026/how-working-toward-climate-goals-might-affect-housing-affordability-1203
 - institute | MIT News (research) | 2026-12-07 | Physicists “squeeze” the largest object yet, approaching a quantum state | https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207
 - institute | MIT News (research) | 2026-12-07 | Timely, far-reaching theta waves help organize cognition, study shows | https://news.mit.edu/2026/timely-far-reaching-theta-waves-help-organize-cognition-1207
+- institute | MIT News (research) | 2026-12-09 | Designing deep-learning models that require less memory and power when deployed | https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209
 - institute | MIT News (research) | 2026-12-09 | Data centers can produce pollution that is detectable from space, MIT study finds | https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208
 - institute | NIST news | 2026-02-17 | Announcing the "AI Agent Standards Initiative" for Interoperable and Secure Innovation | https://www.nist.gov/news-events/news/2026/02/announcing-ai-agent-standards-initiative-interoperable-and-secure
 - institute | NIST news | 2026-02-19 | 2 Health Care Organizations Will Receive 2025 Baldrige National Quality Awards | https://www.nist.gov/news-events/news/2026/02/2-health-care-organizations-will-receive-2025-baldrige-national-quality
@@ -129,6 +130,7 @@
 - journal | Nature Communications | 2026-12-08 | Publisher Correction: Baseline radiographic and microbiologic predictors of treatment outcomes in a shortened all-oral regimen for MDR/RR-TB | https://www.nature.com/articles/s41467-026-80501-z
 - journal | Nature Communications | 2026-12-08 | Author Correction: The conserved human astrovirus-receptor interface reveals a targetable vulnerability for antiviral development | https://www.nature.com/articles/s41467-026-80636-z
 - journal | Nature Communications | 2026-12-09 | Electrochemical switching of infrared radiative rectification for dynamic unidirectional thermoregulation films | https://www.nature.com/articles/s41467-026-80250-z
+- journal | Nature Communications | 2026-12-09 | Dimeric arsenic-sulfur prodrug nanoassemblies maximize stability and antitumor activity | https://www.nature.com/articles/s41467-026-80196-2
 - news | New Scientist | 2026-12-08 | 2026 was the year overshooting the 1.5°C climate target became Plan A | https://www.newscientist.com/article/2595047-2026-was-the-year-overshooting-1-5c-became-plan-a/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-08 | Is having red hair bad for your health? Our fiery-haired reporter finds out | https://www.newscientist.com/article/2600362-is-having-red-hair-bad-for-your-health-our-fiery-haired-reporter-finds-out/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-08 | This is the strangest first-contact story you will ever read. It’s brilliant | https://www.newscientist.com/article/2603088-this-is-the-strangest-first-contact-story-you-will-ever-read-its-brilliant/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
@@ -139,8 +141,48 @@
 - news | New Scientist | 2026-12-08 | Mathematician reports eight ‘career-defining’ AI-assisted solutions | https://www.newscientist.com/article/2603171-mathematician-reports-eight-career-defining-ai-assisted-solutions/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-08 | Artificial hibernation could ‘reboot’ the brain to prevent epilepsy | https://www.newscientist.com/article/2603288-artificial-hibernation-could-reboot-the-brain-to-prevent-epilepsy/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-08 | Covid variants like perijove emerge in people with persistent infections | https://www.newscientist.com/article/2603239-covid-variants-like-perijove-emerge-in-people-with-persistent-infections/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-09 | There is growing evidence that the AMOC is already weakening | https://www.newscientist.com/article/2596817-there-is-growing-evidence-that-the-amoc-is-already-weakening/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- journal | PNAS | 2026-11-16 | A Neandertal-derived genetic variant reduces occipital brain volume in present-day humans | https://www.pnas.org/doi/abs/10.1073/pnas.2624837123?af=R
+- journal | PNAS | 2026-11-16 | Vessel noise pollution offsets marine mammal energy budgets | https://www.pnas.org/doi/abs/10.1073/pnas.2525610123?af=R
+- journal | PNAS | 2026-11-16 | Coupled human–cattle mobility shaped the socioeconomic landscapes of the Holocene Middle Nile Valley | https://www.pnas.org/doi/abs/10.1073/pnas.2606084123?af=R
 - journal | PNAS | 2026-11-20 | Windblown dunes are born in sand at the brink of transport | https://www.pnas.org/doi/abs/10.1073/pnas.2613085123?af=R
+- journal | PNAS | 2026-11-20 | The microbial world of male reproduction | https://www.pnas.org/doi/abs/10.1073/pnas.2615606123?af=R
+- journal | PNAS | 2026-11-23 | Promises and pitfalls of community moderation on social media | https://www.pnas.org/doi/abs/10.1073/pnas.2518033123?af=R
+- journal | PNAS | 2026-11-23 | A decavalent Group B streptococcal biosynthetic conjugate vaccine provides functional immunity to all known serotypes | https://www.pnas.org/doi/abs/10.1073/pnas.2629165123?af=R
+- journal | PNAS | 2026-11-23 | Conditions for runaway ruptures during reservoir operations: Magnitude–frequency distribution implications and application to Groningen | https://www.pnas.org/doi/abs/10.1073/pnas.2625955123?af=R
+- journal | PNAS | 2026-11-23 | Human retinal capillary network analysis using vascular interconnectivity optical coherence tomography angiography | https://www.pnas.org/doi/abs/10.1073/pnas.2616213123?af=R
+- journal | PNAS | 2026-11-23 | Senescence markers diverge in space, timing, and phenotypic relevance during skin aging in mice | https://www.pnas.org/doi/abs/10.1073/pnas.2609131123?af=R
+- journal | PNAS | 2026-11-23 | Influence of noninertial dynamics on static quantum resource theories | https://www.pnas.org/doi/abs/10.1073/pnas.2609412123?af=R
+- journal | PNAS | 2026-11-23 | Inactivation of the RB1 and PTPN14 tumor suppressors cooperatively enables the lifespan extension activity of the human papillomavirus E7 oncoprotein | https://www.pnas.org/doi/abs/10.1073/pnas.2629175123?af=R
+- journal | PNAS | 2026-11-23 | Rethinking broad diet breadth as a sign of scarcity: A 50,000-y record of subsistence from northwestern Australia | https://www.pnas.org/doi/abs/10.1073/pnas.2619837123?af=R
+- journal | PNAS | 2026-11-23 | Humans show limited ability to distinguish human-authored from AI-generated political content on social media | https://www.pnas.org/doi/abs/10.1073/pnas.2534309123?af=R
+- journal | PNAS | 2026-11-23 | Isotope evidence for changing methane sources at high northern latitudes | https://www.pnas.org/doi/abs/10.1073/pnas.2532176123?af=R
+- journal | PNAS | 2026-11-23 | Tumor cell–intrinsic E47 functions as a critical suppressor in antitumor immunity via the FBXL2–PD-L1 axis | https://www.pnas.org/doi/abs/10.1073/pnas.2622184123?af=R
+- journal | PNAS | 2026-11-23 | Wnts are endothelial cell–derived PKD1/PKD2-dependent autocrine/paracrine vasodilators | https://www.pnas.org/doi/abs/10.1073/pnas.2617034123?af=R
+- journal | PNAS | 2026-11-23 | Rural outdoor air pollution exceeds urban levels in the Delhi megacity region | https://www.pnas.org/doi/abs/10.1073/pnas.2526851123?af=R
+- journal | PNAS | 2026-11-23 | Leishmania cytochrome bc1 complex inhibition has potential for shortening leishmaniasis treatment duration | https://www.pnas.org/doi/abs/10.1073/pnas.2622005123?af=R
+- journal | PNAS | 2026-11-23 | NSP1–SAMD9L interactions govern murine rotavirus host range restriction in vivo | https://www.pnas.org/doi/abs/10.1073/pnas.2621203123?af=R
+- journal | PNAS | 2026-11-23 | Reducing belief in conspiracy theories as they unfold using large language models | https://www.pnas.org/doi/abs/10.1073/pnas.2628011123?af=R
+- journal | PNAS | 2026-11-23 | Topological validation of generated scientific images | https://www.pnas.org/doi/abs/10.1073/pnas.2622414123?af=R
+- journal | PNAS | 2026-11-23 | Protein spherical nucleic acids enable multivalent display of TLR9 agonists for enhanced cancer immunotherapy | https://www.pnas.org/doi/abs/10.1073/pnas.2626827123?af=R
+- journal | PNAS | 2026-11-23 | A chromatin biology assessment of AlphaFold3 | https://www.pnas.org/doi/abs/10.1073/pnas.2621340123?af=R
+- journal | PNAS | 2026-11-23 | Phase coding supports neuronal replication and enables combinatorial problem solving | https://www.pnas.org/doi/abs/10.1073/pnas.2617434123?af=R
+- journal | PNAS | 2026-11-23 | Gammaherpesvirus infection drives genotype-dependent virus-specific T cell responses in the CNS prior to autoimmune neuroinflammation | https://www.pnas.org/doi/abs/10.1073/pnas.2606486123?af=R
+- journal | PNAS | 2026-11-23 | Structural and biochemical impact of clinically relevant constitutively active parathyroid hormone receptor 1 mutations | https://www.pnas.org/doi/abs/10.1073/pnas.2602869123?af=R
+- journal | PNAS | 2026-11-23 | Unsupervised Bayesian neural networks enable inference of complex epidemiological and macroevolutionary processes | https://www.pnas.org/doi/abs/10.1073/pnas.2603996123?af=R
+- journal | PNAS | 2026-11-24 | Structural basis of plastid Mg2+ transport by the magnesium channel MGT10 in Arabidopsis | https://www.pnas.org/doi/abs/10.1073/pnas.2633248123?af=R
+- journal | PNAS | 2026-11-24 | Immunometabolic basis of glutamine supplementation as a potential host-directed therapy for tuberculosis | https://www.pnas.org/doi/abs/10.1073/pnas.2601703123?af=R
+- journal | PNAS | 2026-11-24 | Interploidy massively increases meiotic crossovers in pericentromeric recombination deserts | https://www.pnas.org/doi/abs/10.1073/pnas.2616611123?af=R
+- journal | PNAS | 2026-11-24 | PRMT5 licenses AARS1-dependent histone lactylation to amplify microglial glycolytic reprogramming in neuropathic pain | https://www.pnas.org/doi/abs/10.1073/pnas.2618955123?af=R
+- journal | PNAS | 2026-11-24 | Quantifying (de)mixing of disordered proteins in molecular dynamics simulations | https://www.pnas.org/doi/abs/10.1073/pnas.2607496123?af=R
+- journal | PNAS | 2026-11-24 | Evidence for patterns of colonization risk in the nationwide hospitalized patient network in France | https://www.pnas.org/doi/abs/10.1073/pnas.2608506123?af=R
+- journal | PNAS | 2026-11-24 | Gap test–inspired crack-parallel tension tests of fracture of soft-knitted polymer composites simulated by microplane triads | https://www.pnas.org/doi/abs/10.1073/pnas.2620941123?af=R
+- journal | PNAS | 2026-11-24 | Cognitive diversity and majority rule | https://www.pnas.org/doi/abs/10.1073/pnas.2608826123?af=R
+- journal | PNAS | 2026-11-24 | Precursor-engineered lithiation kinetics enable low-temperature synthesis of Li–Ni–O positive electrode materials | https://www.pnas.org/doi/abs/10.1073/pnas.2607890123?af=R
+- journal | PNAS | 2026-11-24 | Ctf4 chaperones parental histones to preserve epigenetic memory | https://www.pnas.org/doi/abs/10.1073/pnas.2634538123?af=R
+- journal | PNAS | 2026-11-24 | Soil contamination and acidification jointly increased cereal cadmium and dietary exposure over four decades | https://www.pnas.org/doi/abs/10.1073/pnas.2617419123?af=R
 - journal | PNAS | 2026-11-25 | Unlocking the unparalleled paleoclimate record of Antarctic blue ice areas | https://www.pnas.org/doi/abs/10.1073/pnas.2603650123?af=R
+- journal | PNAS | 2026-11-25 | What makes ultraprocessed food unhealthy? Scientists are starting to get a better idea | https://www.pnas.org/doi/abs/10.1073/pnas.2640180123?af=R
 - journal | PNAS | 2026-11-30 | Directed, Brownian, and motor-enhanced random motion: Three facets of intracellular transport | https://www.pnas.org/doi/abs/10.1073/pnas.2527001123?af=R
 - journal | PNAS | 2026-11-30 | 25 years of COMPASS: Histone H3K4 methylation-dependent and -independent functions in gene expression, development, and disease | https://www.pnas.org/doi/abs/10.1073/pnas.2631231123?af=R
 - journal | PNAS | 2026-11-30 | Models and metrics are not enough: How data marketplaces can help close the biodiversity information gap | https://www.pnas.org/doi/abs/10.1073/pnas.2611401123?af=R
@@ -178,6 +220,7 @@
 - journal | PNAS | 2026-12-01 | Molecular basis of the evolutionary shift in an Hsp70 client-binding preference | https://www.pnas.org/doi/abs/10.1073/pnas.2627040123?af=R
 - journal | PNAS | 2026-12-01 | Common Era temperature variability for two seasons in Tasmania, southern Australia | https://www.pnas.org/doi/abs/10.1073/pnas.2529053123?af=R
 - journal | PNAS | 2026-12-01 | Measuring developmental information encoded by a dynamical landscape | https://www.pnas.org/doi/abs/10.1073/pnas.2604964123?af=R
+- journal | PNAS | 2026-12-01 | In This Issue | https://www.pnas.org/doi/abs/10.1073/iti4826123?af=R
 - journal | PNAS | 2026-12-08 | In This Issue | https://www.pnas.org/doi/abs/10.1073/iti4926123?af=R
 - news | Phys.org | 2026-12-08 | Improved measurement of rare kaon decay at CERN | https://phys.org/news/2026-12-rare-kaon-decay-cern.html
 - news | Phys.org | 2026-12-08 | Pairing two nickel catalysts lets chemists join more kinds of carbon building blocks | https://phys.org/news/2026-12-pairing-nickel-catalysts-chemists-kinds.html

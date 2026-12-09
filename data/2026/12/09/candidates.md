@@ -1,14 +1,14 @@
 # Candidates — 2026-12-09 (Tokyo) — last 24h
-# 2730 items collected, 2689 after mutes, 2434 distinct stories; top stories per section below.
+# 3110 items collected, 3059 after mutes, 2749 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (227 stories)
+## world (245 stories)
 - 13.5 | news | 6 sources: BBC World; The Guardian World; New York Times World; NPR World +2 | 2026-12-08 | Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened | https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates
   > German chancellor insists ‘liberal democracy is strong’ as AfD’s Ulrich Siegmund elected state premier in Saxony-Anhalt Far-right politician elected as German state premier for first time since 1945 Berlin correspondent As well as the protests taking place outside the parliament building in Magdeburg, there have been disturbances inside the chamber, with a member of the far-left Die Linke party…
   also: https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html
-- 9.0 | news | 5 sources: The Guardian World; New York Times World; Al Jazeera; DW World +1 | 2026-12-09 | Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh | https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia
+- 12.0 | news | 7 sources: The Guardian World; New York Times World; Al Jazeera; DW World +3 | 2026-12-09 | Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh | https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia
   > Thirteen people were injured in the attack, which is the third strike on a major skyscraper in the Saudi capital in a week Saudi Arabia’s Kingdom Tower, a skyscraper famous for its bottle-opener-shaped inverted arch, was damaged in a Houthi attack in yet another strike by the Iran-aligned ⁠group on a Saudi landmark. Thirteen people ⁠were injured when a ​projectile launched by Yemen’s Houthis…
   also: https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss
 - 7.5 | news | 4 sources: The Guardian World; France 24; The Japan Times; The Verge | 2026-12-08 | Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed | https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china
@@ -29,6 +29,9 @@
 - 4.5 | news | 2 sources: Al Jazeera; CNBC Finance | 2026-12-02 | Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips | https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html
   > Jensen Huang's return as Nvidia CEO demonstrates that the U.S.-China artificial intelligence race is not just about semiconductors, but tech talent too.
   also: https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss
+- 4.5 | news | 2 sources: The Guardian World; NPR World | 2026-12-09 | CIA downplayed Havana syndrome medical findings, House committee report finds | https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia
+  > House committee’s declassified report found spy agency told medical experts to avoid using the term ‘brain injury’ but leaves unanswered the questions of the…
+  also: https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome
 - 4.0 | news | 3 sources: BBC World; Al Jazeera; Japan Today | 2026-12-08 | Comic book icon Frank Miller, creator of 'Sin City' and '300', dies at 69 | https://japantoday.com/category/entertainment/comic-book-icon-frank-miller-creator-of-%27sin-city%27-and-%27300%27-dies-at-69
   > Frank Miller, the prolific and influential comic book artist and filmmaker who was a creative force behind such hard-edged favorites as “300,” “Sin City” and…
   also: https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/9/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69?traffic_source=rss
@@ -38,10 +41,8 @@
 - 4.0 | official | 1 sources: UN News | 2026-12-06 | Deadly fighting derails Ebola response in DR Congo | https://news.un.org/feed/view/en/story/2026/12/1168941
   > Two aid drivers were killed by armed groups in overnight attacks amid a rash of escalating violence in the eastern Democratic Republic of the Congo (DRC) that…
   also: https://news.un.org/feed/view/en/story/2026/12/1168959
-- 4.0 | official | 1 sources: UN News | 2026-12-08 | Drone strikes force children underground as Ukraine enters ‘deadliest winter’ | https://news.un.org/feed/view/en/story/2026/12/1168957
-  > Children in Ukraine are facing their deadliest winter yet since Russia’s full-scale invasion in 2022, with intensifying drone attacks, strikes on energy…
 
-## japan (208 stories)
+## japan (226 stories)
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-09 | Japan rewrites its playbook for defending the yen from bears | https://www.japantimes.co.jp/business/2026/12/09/economy/yen-defense-playbook-rewrite/
   > Tokyo has spent a record ¥27 trillion this year propping up its beleaguered currency, but it's not just the scale of its intervention that's changed.
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-08 | Warning against Scams Using the Bank of Japan's Name | http://www.boj.or.jp/en/about/organization/notice/index.htm
@@ -60,7 +61,7 @@
   > U.S. Immigration and Customs Enforcement has been largely silent about last week's shooting in San Antonio of a Honduran man who his family and lawyers say was…
 - 4.0 | news | 1 sources: Nikkei Asia |  | UK-based M&G eyes pension buyouts in Japan with partner Daiichi Life: CEO | https://asia.nikkei.com/business/insurance/uk-based-m-g-eyes-pension-buyouts-in-japan-with-partner-daiichi-life-ceo
 
-## markets (185 stories)
+## markets (190 stories)
 - 6.0 | news | 1 sources: CNBC Economy | 2026-11-30 | Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations | https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html
   > Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.
 - 4.5 | news | 2 sources: CNBC Top News; TechCrunch | 2026-12-08 | New York Times sues Musk's SpaceXSI for copyright infringement over AI training | https://www.cnbc.com/2026/12/08/new-york-times-sues-spacexsi-for-copyright-infringement-over-ai-training.html
@@ -79,7 +80,7 @@
 - 4.0 | official | 1 sources: Federal Reserve press releases | 2026-11-20 | Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances | https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm
 - 4.0 | official | 1 sources: Federal Reserve press releases | 2026-11-12 | Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services | https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm
 
-## tech (382 stories)
+## tech (453 stories)
 - 6.0 | blog | 1 sources: OpenAI news | 2026-12-02 | OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots | https://openai.com/index/expanding-our-salesforce-partnership
   > OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.
   also: https://openai.com/index/openai-aws-reinvent-2026
@@ -89,6 +90,8 @@
   > With the remarkable advancements in Multimodal Large Language Models (MLLMs) in perception and generation, utilizing them as the central "brain" for embodied agents has emerged as a promising paradigm toward General Artificial Intelligence. While existing evaluation frameworks demonstrate the robust performance of MLLMs across non-interactive embodied tasks, they overlook the critical scenario of…
 - 5.0 | blog | 1 sources: Google DeepMind blog | 2026-11-23 | Finding faster quantum algorithms with agents and formal verification | https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/
   > Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.
+- 5.0 | news | 1 sources: Techmeme | 2026-12-09 | A PhD student details how Claude Fable 5.2 identified a new dwarf planet candidate in just five hours after being prompted to analyze public telescope data (Anthropic) | https://www.techmeme.com/261209/p6#a261209p6
+  > Anthropic : A PhD student details how Claude Fable 5.2 identified a new dwarf planet candidate in just five hours after being prompted to analyze public telescope data — Over the past three decades, astronomers have confirmed the discovery of more than 6,000 planets, but all of them are exoplanets, orbiting other stars.
 - 4.5 | news | 2 sources: Ars Technica; TechCrunch | 2026-12-08 | Google’s Nano Banana 3 adds layers to take on pro image editing | https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/
   > The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.
   also: https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/
@@ -105,16 +108,17 @@
   > Model-based control of flexible manipulators uses the link attitude, twist and deformation; joint encoders measure the joint motion but not the deformation.…
 - 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-08 | Co-Retargeting Body and Motion for Modular Robots from Cross-Morphology Demonstrations | https://arxiv.org/abs/2612.08684
   > We present a new co-retargeting framework that uses cross-morphology expert demonstrations to jointly design the configuration and motion of a modular robot.…
+- 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-09 | Toward Snake-Like Magnetic Microrobots: Fabrication and Assembly of Rigid-Jointed and Compliant Modular Chains | https://arxiv.org/abs/2612.12058
+  > Snake-like magnetic microrobots composed of interconnected magnetic modules offer potential for shape reconfiguration and navigation in confined environments,…
+- 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-09 | Enhancing Shower Independence Through Pseudo-Static Balancing and Accessible Tactile Controls | https://arxiv.org/abs/2612.12329
+  > Showering is often one of the first Activities of Daily Living (ADLs) to become difficult following age-related decline, injury, or mobility impairment. This…
 - 4.0 | news | 1 sources: Wired | 2026-12-06 | Akai MPC Sample Review: I Made a Beat in 5 Minutes | https://www.wired.com/review/akai-mpc-sample/
   > After two months with this sampler, it’s the one I’d recommend to anyone who wants to make beats with something other than their laptop.
-- 4.0 | blog | 1 sources: OpenAI news | 2026-11-19 | Explore the Codex Security Plugin | https://openai.com/business/learn/codex-security-plugin-demo
-  > Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.
-- 4.0 | blog | 1 sources: Simon Willison | 2026-12-06 | Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) | https://simonwillison.net/2026/Dec/6/datasette-apps/
-  > Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live…
-- 4.0 | blog | 1 sources: Simon Willison | 2026-12-03 | datasette-graphql 3.1a0 | https://simonwillison.net/2026/Dec/3/datasette-graphql/
-  > Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the…
 
-## science (316 stories)
+## science (319 stories)
+- 7.5 | journal | 1 sources: PNAS | 2026-11-30 | 25 years of COMPASS: Histone H3K4 methylation-dependent and -independent functions in gene expression, development, and disease | https://www.pnas.org/doi/abs/10.1073/pnas.2631231123?af=R
+  > Proceedings of the National Academy of Sciences, Volume 123, Issue 49, December 2026. SignificanceThe Complex of Proteins Associated with Set1 (COMPASS) family of enzymes is a central regulator of gene expression, development, and cell identity through histone H3 lysine 4 (H3K4) methylation with emerging catalytic and catalytic independent ...
+  also: https://www.pnas.org/doi/abs/10.1073/iti4926123?af=R https://www.pnas.org/doi/abs/10.1073/pnas.2527001123?af=R
 - 7.0 | institute | 1 sources: MIT News (research) | 2026-12-07 | Timely, far-reaching theta waves help organize cognition, study shows | https://news.mit.edu/2026/timely-far-reaching-theta-waves-help-organize-cognition-1207
   > Measuring brain cell activity and brain waves during a task, neuroscientists found “theta” frequency waves dynamically sculpted processes associated with cognition.
 - 7.0 | institute | 1 sources: MIT News (research) | 2026-11-13 | Waves that clear waste from the brain during sleep are impaired in older adults | https://news.mit.edu/2026/waste-clearing-waves-in-brain-during-sleep-are-impaired-in-older-adults-1113
@@ -134,22 +138,20 @@
   > Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03735-3 Marie-Roseline Darnycka Bélizaire is part of Nature’s 10, a list of people who…
 - 4.5 | journal | 1 sources: Nature | 2026-12-07 | Cancer vaccines: how to achieve access for all | https://www.nature.com/articles/d41586-026-03966-4
   > Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03966-4 Astonishing results for a personalized melanoma vaccine could signal a new era for…
-- 4.5 | journal | 1 sources: Nature | 2026-12-07 | The vaccine champion who filled a science void left by the US government | https://www.nature.com/articles/d41586-026-03738-0
-  > Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03738-0 Michael Osterholm is part of Nature’s 10, a list of people who shaped science in…
 
-## physics (113 stories)
+## physics (198 stories)
 - 5.5 | journal | 1 sources: Physical Review Letters | 2026-12-07 | Winding Charge Density Wave: Intertwining of Structural Chirality and Phase Topology of Electronic Order | http://link.aps.org/doi/10.1103/1r92-yzsm
   > Author(s): Shun Asano and Youichi Yanase We propose a class of chiral charge density waves (CDWs), dubbed winding CDWs, that exhibit macroscopic chirality despite a single ordering wave vector. In screw-symmetric chiral crystals, chiral phonons drive a Peierls instability that selects a definite crystal angular momentum channel, thereby en… [Phys. Rev. Lett. 137, 246401] Published Mon Dec 07, 2026
 - 5.5 | journal | 1 sources: Physical Review Letters | 2026-12-04 | How Governing Equations Shape the Wave Scattering at Temporal Interfaces | http://link.aps.org/doi/10.1103/hmzs-tcqj
   > Author(s): Zhaohui Dong, Xianfeng Chen, and Luqi Yuan Temporal photonics has been a vividly developing field in recent years. Despite its intriguing progresses, less attention are paid on the role of governing equations in a time-varying system. Here, we study the scattering of waves at temporal interfaces under two kinds of governing equations form di… [Phys. Rev. Lett. 137, 236603] Published…
 - 5.5 | journal | 1 sources: Physical Review Letters | 2026-12-04 | Universal Right-Hand Chirality of Evanescent Vector Fields | http://link.aps.org/doi/10.1103/x1vs-n287
   > Author(s): Yilin Qing, Ji Zou, Yi-Pu Wang, Gerrit E. W. Bauer, and Tao Yu A new universal right-hand rule for source-free evanescent waves unifies spin-momentum locking phenomena across multiple physics disciplines, establishing a tool for designing tunable chiral devices. [Phys. Rev. Lett. 137, 236907] Published Fri Dec 04, 2026
-- 4.5 | journal | 1 sources: Physical Review Letters | 2026-12-07 | Search for $H→c\overline{c}$ and Measurement of $H→b\overline{b}$ in Vector-Boson Fusion Production with the ATLAS Detector | http://link.aps.org/doi/10.1103/6jm3-jyrl
-  > Author(s): G. Aad et al. (ATLAS Collaboration) The first search for standard model (SM) Higgs bosons decaying into a charm quark-antiquark pair ($H→c\overline{c}$) via vector-boson fusion (VBF) production at the Large Hadron Collider is presented. The datasets used correspond to integrated luminosities of 37.5 and $51.5\text{ }\text{ }{\mathrm{f… [Phys. Rev. Lett. 137, 241801] Published Mon Dec…
-- 4.5 | journal | 1 sources: Physical Review Letters | 2026-12-04 | Observation of Fano Suppression in Scattering Resonances of Bosonic Erbium Atoms | http://link.aps.org/doi/10.1103/yslh-q2xh
-  > Author(s): L. Lafforgue, N. P. Mehta, J. J. A. Houwman, F. Claude, S. T. Rittenhouse, F. Ferlaino, and M. J. Mark Understanding the collisional properties of particles in the presence of strong couplings between scattering channels is of high interest for many systems. A prime example are magnetic lanthanides featuring many valence electrons, which show signs of quantum chaos in their…
+- 5.5 | journal | 1 sources: Physical Review Letters | 2026-12-08 | Modeling Direct Waves in Binary Black Hole Ringdowns | http://link.aps.org/doi/10.1103/xftt-2n6t
+  > Author(s): Richard Dyer, Adrian Ka-Wai Chung, and Christopher J. Moore Direct waves, prompt signals propagating from a plunging object to the observer, exist alongside quasinormal modes in binary black hole ringdown. It has been suggested that the properties of the direct wave are related to the event horizon; this simplifies modeling the direct wave and suggests the p… [Phys. Rev. Lett. 137,…
+- 5.5 | journal | 1 sources: Physical Review Letters | 2026-12-08 | High-Harmonic Electrically Driven Spin Resonance by Quantum Spin Torques | http://link.aps.org/doi/10.1103/jblf-8l39
+  > Author(s): Richard Schlitz, Stepan Kovarik, Jose Reina-Gálvez, Aishwarya Vishwakarma, Dominic Ruckert, Nicolás Lorente, Christoph Wolf, Pietro Gambardella, and Sebastian Stepanow Nonlinear driving of electron spin resonance (ESR) is key to frequency mixing and up-conversion processes involving spin dynamics. Here, we demonstrate second- and third-harmonic driving of a single spin in a pentacene…
 
-## materials (65 stories)
+## materials (117 stories)
 - 4.5 | journal | 1 sources: Nature Materials | 2026-12-07 | Cu-ion implantation enables reversible anionic redox of Li 2 CO 3 and Li 2 SO 4 as lithium battery cathodes | https://www.nature.com/articles/s41563-026-02818-w
   > Nature Materials, Published online: 07 December 2026; doi:10.1038/s41563-026-02818-w Layered cathodes offer high energy but contain expensive Ni and Co. Here Cu-ion implantation activates reversible anionic redox in Li2CO3 and Li2SO4, enabling inexpensive lithium salts as high-energy cathodes with extended cycling.
 - 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-08 | DFT Study on the Electronic Structure and Optical Properties of Orthorhombic Perovskite CsPbBr3 Doped with I and Cl | https://arxiv.org/abs/2612.08092
@@ -173,7 +175,7 @@
 - 4.5 | journal | 1 sources: eLife | 2026-12-03 | WNKs regulate mouse behavior and alter central nervous system glucose uptake and insulin signaling | https://elifesciences.org/articles/100097
   > Certain areas of the brain involved in episodic memory and behavior, such as the hippocampus, express high levels of insulin receptors and glucose…
 
-## health (177 stories)
+## health (178 stories)
 - 6.5 | journal | 1 sources: The Lancet | 2026-11-04 | [Comment] Inclusion of pregnant and lactating women in the Tumaini vaccine efficacy trial: a landmark advance | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02155-0/fulltext?rss=yes
   > The Tumaini trial protocol (NCT07842107) developed by the National Institute of Biomedical Research of the Democratic Republic of the Congo and partners to evaluate the efficacy of vaccines against Bundibugyo virus (BDBV) includes pregnant and lactating women. This trial represents a groundbreaking ethical and public health advance for two reasons: (1) it addresses the substantial threat of…
 - 6.5 | journal | 1 sources: The Lancet | 2026-12-05 | [Correspondence] Consolidating institutions without consolidating the room | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02287-7/fulltext?rss=yes
@@ -207,7 +209,7 @@
 - 4.5 | journal | 1 sources: Joule | 2026-12-03 | Stacking faults formed by intercalating Co into CoO lattice enable ultra-stable multivalent metal-CO2 batteries | https://www.cell.com/joule/fulltext/S2542-4351(26)00432-0?rss=yes
   > Rechargeable metal-CO2 batteries can combine energy storage with CO2 utilization, but stable carbonate products often make the process difficult to reverse. Liu et al. show that stacking faults in a Co/CoO catalyst can redirect CO2 conversion toward more reversible oxalate chemistry. The defect-rich catalyst enables exceptionally durable Mg-CO2 batteries, demonstrating that deliberately…
 
-## space (113 stories)
+## space (130 stories)
 - 11.5 | institute,journal,news | 8 sources: BBC World; Wired; The Register; Nature +4 | 2026-12-07 | Stunning first images from NASA’s Roman telescope bring some astronomers to tears | https://www.nature.com/articles/d41586-026-03928-w
   > Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03928-w The Nancy Grace Roman Space Telescope will soon begin hunting for exoplanets and mapping the Universe to better understand dark matter.
   also: https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/
@@ -222,7 +224,7 @@
 - 4.0 | institute | 1 sources: ESA top news | 2026-12-01 | Hera Assemble! 10 ways we made ESA's asteroid mission | https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-assemble-10-ways-we-made-esa-s-asteroid-mission
   > Space missions are the last word in ‘form follows function’. Why then did the European Space Agency’s Hera spacecraft – extending human presence far beyond the limits of astronaut survivability, to a binary asteroid system millions of kilometres from Earth – end up taking the shape it did?
 
-## audio (40 stories)
+## audio (70 stories)
 - 6.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-08 | SONATINE: Spatial Audio Understanding via Tool-Integrated Reasoning in Audio LLMs | https://arxiv.org/abs/2612.10637
   > Most general-purpose Audio Large Language Models (Audio LLMs) accept only single-channel audio and therefore cannot use inter-channel spatial cues. Existing approaches to spatial audio understanding internalize these cues by feeding dense features extracted from multichannel First-Order Ambisonics (FOA) recordings into the model, at a potential cost to general audio understanding. Spatial…
 - 4.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-08 | Mnemotif: Theme-Centric Cognitive Augmentation for Agentic Melody Development in DAWs | https://arxiv.org/abs/2612.09442
@@ -232,7 +234,7 @@
 - 4.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-08 | Omni-H3-AV: Scaling Universal Audio-Video Restoration to Infinite Horizons | https://arxiv.org/abs/2612.10365
   > Unified audio-video restoration faces conflicting failure modes: modern multi-degradation footage suffers blurred typography and over-warmed whites, whereas century-old archival cinema suffers chunk-boundary color flashes and speech enhancers that erase musical accompaniment. Naive unification breaks because text classifier-free guidance drifts chromatically, long bidirectional attention exhausts…
 
-## music (247 stories)
+## music (256 stories)
 - 8.5 | news | 4 sources: Gearnews; Rekkerd; MusicTech; KVR Audio top stories | 2026-12-08 | Bitwig Studio 6.2 Enters Public Beta with Event Modulators, Stem Separation and ARA 2 | https://www.kvraudio.com/news/bitwig-studio-6-2-enters-public-beta-with-event-modulators-stem-separation-and-ara-2-70440?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70440
   > Bitwig has opened the public beta of Bitwig Studio 6.2 . The update introduces Event Modulators, which let individual notes and audio events modulate parameters on their track. It also adds offline stem separation, stem mixing and export, ARA 2 support in the Arranger, and Track Presets. Event Modulators The new Modulation tool in the Detail Editor Panel lets users assign modulation directly from…
   also: https://www.gearnews.com/bitwig-studio-6-studio/ https://rekkerd.org/bitwig-studio-6-2-with-event-modulators-now-available-in-beta/
@@ -267,7 +269,9 @@
 - 4.0 | news | 1 sources: MusicRadar | 2026-12-08 | “Let this be our Christmas gift to the musicians around the globe!”: KV331 Audio is giving away SynthMaster 2 for free until December 14 | https://www.musicradar.com/music-tech/let-this-be-our-christmas-gift-to-the-musicians-around-the-globe-kv331-audio-is-giving-away-synthmaster-2-for-free-until-december-14
   > The semi-modular soft synth is usually priced at $49
 
-## culture (53 stories)
+## culture (55 stories)
+- 3.0 | news | 1 sources: Mashable | 2026-12-09 | Moon phase today: What the Moon will look like on December 9, 2026 | https://mashable.com/science/moon-phase-today-dec-9-2026
+  > See the Moon phase expected for December 9, 2026 as well as when the next Full Moon is expected.
 - 2.5 | news | 2 sources: Rolling Stone; The Hollywood Reporter | 2026-12-08 | Where to Watch 2026 Rock & Roll Hall of Fame Induction Ceremony Live Online | https://www.hollywoodreporter.com/tv/tv-news/watch-rock-and-roll-hall-of-fame-induction-ceremony-free-2026-1236772305/
   > The three-hour televised special features performances and tributes honoring this year's Inductees: Phil Collins, Billy Idol, Oasis, Wu-Tang Clan, Iron Maiden, Celia Cruz, Rick Rubin and more.
   also: https://www.rollingstone.com/tv-movies/tv-movie-news/stream-rock-and-roll-hall-of-fame-induction-ceremony-2026-1235671549/
@@ -278,11 +282,12 @@
 - 1.0 | news | 1 sources: Know Your Meme news | 2025-04-16 | Tiffany Fong Allegedly Did Reject Elon Musk And Some Think It's Why He's Replacing Twitter DMs With 'XChat' | https://knowyourmeme.com/news/tiffany-fong-allegedly-did-reject-elon-musk-and-some-think-its-why-hes-replacing-twitter-dms-with-xchat
   > A new article by the Wall Street Journal has unveiled spicy allegations levied against Mr. Musk by his most controversial baby mama, Ashley St. Clair.
 - 1.0 | news | 1 sources: Know Your Meme news | 2025-03-26 | Elon Musk Gets Ratioed By The Official 'Assassin's Creed' Account On X After Calling Streamer Hasan Piker 'A Fraud' | https://knowyourmeme.com/news/fraud-gamer-elon-musk-gets-roasted-by-the-official-assassins-creed-x-account-after-calling-hasan-piker-a-sell-out
-  > Elon Musk's attempt to clown on Twitch streamer Hasan Piker for playing Assassin's Creed: Shadows backfired after the official X account for Ubisoft's Assassin's Creed brought up his Path of Exile 2 fraud gamer controversy.
-- 1.0 | news | 1 sources: Polygon | 2026-12-08 | All active Petit Planet codes list | https://www.polygon.com/petit-planet-codes-list-redeem-how-to/
-  > Petit Planet codes give you free currency like Sea Whistles and Lucasprouts. These are all the active Petit Planet codes and how to redeem them
+  > Elon Musk's attempt to clown on Twitch streamer Hasan Piker for playing Assassin's Creed: Shadows backfired after the official X account for Ubisoft's…
 
-## film (38 stories)
+## film (41 stories)
+- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-09 | Jeremy Leven, ‘The Notebook’ and ‘My Sister’s Keeper’ Screenwriter, Dies at 85 | https://variety.com/2026/film/people-news/jeremy-leven-dead-the-notebook-screenwriter-1236969685/
+  > Jeremy Leven, the screenwriter behind Hollywood hits like “The Notebook” and the director of “Don Juan DeMarco,” died of prostate cancer on Tuesday in New York City. He was 85. Leven got his start in the industry in 1985, adapting his novel “Creator,” about a scientist attempting to bring his deceased wife back to life […]
+  also: https://www.hollywoodreporter.com/movies/movie-news/jeremy-leven-dead-notebook-don-juan-demarco-sisters-keeper-1236772706/
 - 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-09 | Taylor Swift Makes Surprise Appearance at Academy and Chanel Women’s Luncheon in Los Angeles | https://variety.com/2026/film/columns/taylor-swift-surprise-appearance-academy-chanel-womens-luncheon-1236969465/
   > Taylor Swift made a surprise appearance at the Academy and Chanel Women’s Luncheon on Tuesday. The event, held at the Academy Museum in Los Angeles, is considered a campaign stop for award-season contenders. Many of the 150 attendees are voting members of the Academy. Swift is an Oscar nominee favorite for her “Toy Story 5” […]
   also: https://www.hollywoodreporter.com/movies/movie-news/taylor-swift-appearance-academy-womens-luncheon-chanel-1236772552/
@@ -294,10 +299,8 @@
   also: https://www.indiewire.com/news/general-news/matt-reeves-warner-bros-production-deal-1235234625/
 - 1.0 | news | 1 sources: Variety | 2026-12-09 | Ranveer Singh’s ‘Dhurandhar The Revenge,’ ‘Pritam and Pedro’ Top IMDb’s Most Popular Indian Movies and Series of 2026 (EXCLUSIVE) | https://variety.com/2026/film/news/dhurandhar-revenge-pritam-pedro-top-imdb-india-2026-lists-1236967514/
   > Ranveer Singh’s “Dhurandhar The Revenge” has been named the most popular Indian movie of 2026 by IMDb, with “Pritam and Pedro,” Rajkumar Hirani’s first streaming series, taking first place among Indian series in the Amazon-owned database’s year-end rankings. Both lists draw on traffic from the more than 250 million people who visit IMDb worldwide each […]
-- 1.0 | news | 1 sources: Variety | 2026-12-09 | ‘NCIS: Origins’ Season 3 to Conclude with Cote De Pablo’s Return as Ziva David | https://variety.com/2026/tv/news/ncis-origins-season-3-cote-de-pablos-return-ziva-1236969730/
-  > Cote de Pablo is the latest “NCIS” star to return to the show’s prequel, “NCIS: Origins.” CBS has announced that Pablo will reprise her role as Ziva David in the final two episodes of the show’s third season, airing Jan. 12 and Jan. 19 on the network and streaming on Paramount+. Pablo’s return reunited her […]
 
-## other (41 stories)
+## other (42 stories)
 - 3.0 | news | 1 sources: Atlas Obscura | 2026-11-19 | Andrew Phung’s Favorite Calgary Spots | https://www.atlasobscura.com/articles/podcast-andrew-phung-favorite-calgary-spots
   > Listen and subscribe on Apple Podcasts , Spotify , and all major podcast apps. Andrew Phung: My friend and I were in Calgary at the same time, and I was like, “Yo, let me take you out for dinner.” And I remember getting to his hotel, and he’s like, “How’d you get here so fast?” I’m like, “It’s Calgary. There’s not that much traffic.” He’s blown away. And we went to this restaurant, CHARCUT , get…
 - 1.0 | news | 1 sources: Atlas Obscura | 2026-12-08 | Chapel of St. Dismas in Zagreb, Croatia | https://www.atlasobscura.com/places/chapel-of-st-dismas

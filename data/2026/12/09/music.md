@@ -1,4 +1,4 @@
-# music — 2026-12-09 (Tokyo) — 277 items
+# music — 2026-12-09 (Tokyo) — 287 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-03 | Veles Audio’s FREE Feedback Emulator guitar plugin now supports macOS | https://bedroomproducersblog.com/2026/12/03/veles-audios-feedback-emulator/
@@ -36,6 +36,8 @@
 - news | Gearnews | 2026-12-08 | Bitwig Studio 6.2 Enters Public Beta! | https://www.gearnews.com/bitwig-studio-6-studio/
 - news | Gearnews | 2026-12-08 | Tokyo Dawn Labs, Sound Radix plugins and WA Triaz: Get up to 70% off these plugin deals! | https://www.gearnews.com/tokyo-dawn-labs-plugin-deals/
 - news | Gearnews | 2026-12-08 | Guitar Journal: Custom Shop Godzilla & More! | https://www.gearnews.com/guitar-journal-custom-shop-godzilla-more/
+- news | Gearnews | 2026-12-09 | Torso Electronics S4 14 GB: Now With More Than 3 Times the Storage | https://www.gearnews.com/torso-electronics-s4-synth/
+- news | Gearnews | 2026-12-09 | Roland FANTOM-0 Update 1.50 Adds New Effects, Supports More DAWs | https://www.gearnews.com/roland-fantom-0-synth/
 - news | KVR Audio effects news | 2026-12-04 | PhotonDSP releases 3D GammaDelay and 3D WideEngine | https://www.kvraudio.com/news/photondsp-releases-3d-gammadelay-and-3d-wideengine-70376?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70376
 - news | KVR Audio effects news | 2026-12-04 | Big Man Labs Holiday Sale - 26% Off All Plug-ins | https://www.kvraudio.com/news/big-man-labs-holiday-sale---26-off-all-plug-ins-70375?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70375
 - news | KVR Audio effects news | 2026-12-04 | PhotonDSP offers 60% off 3D GammaDelay and 3D WideEngine | https://www.kvraudio.com/news/photondsp-offers-60-off-3d-gammadelay-and-3d-wideengine-70377?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70377
@@ -139,6 +141,10 @@
 - news | KVR new plugins & apps | 2026-12-09 | Tensorpunk VAELIS | https://www.kvraudio.com/product/vaelis-by-tensorpunk?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=41967
 - news | KVR new plugins & apps | 2026-12-09 | Music Pro MIDI Enhancer 3.0 | https://www.kvraudio.com/product/midi-enhancer-3-0-by-music-pro?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=41968
 - news | KVR new plugins & apps | 2026-12-09 | Creative Solutions Digital TORK | https://www.kvraudio.com/product/tork-by-creative-solutions-digital?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=41969
+- news | KVR new plugins & apps | 2026-12-09 | THE DESTROYER THE CROCKER | https://www.kvraudio.com/product/the-crocker-by-the-destroyer?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=41970
+- news | KVR new plugins & apps | 2026-12-09 | ZEN AUDIO Z-LIMITER ML | https://www.kvraudio.com/product/z-limiter-ml-by-zen-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=41971
+- news | KVR new plugins & apps | 2026-12-09 | ZEN AUDIO Z-LIMITER TL | https://www.kvraudio.com/product/z-limiter-tl-by-zen-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=41972
+- news | KVR new plugins & apps | 2026-12-09 | KlixStrix SubClip Pro | https://www.kvraudio.com/product/subclip-pro-by-klixstrix?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=41973
 - news | Music Business Worldwide | 2026-12-08 | After ADOR contract battle, just two of NewJeans’ five members to return with new album in 2027. Minji turns to acting, Hanni goes solo and Danielle is out | https://www.musicbusinessworldwide.com/after-ador-contract-battle-just-two-of-newjeans-five-members-to-return-with-new-album-in-2027-minji-turns-to-acting-hanni-goes-solo-and-danielle-is-out/
 - news | Music Business Worldwide | 2026-12-08 | Mariah Carey and co-defendants awarded $596,000 in legal fees after defeating $20M ‘All I Want for Christmas Is You’ lawsuit | https://www.musicbusinessworldwide.com/mariah-carey-and-co-defendants-awarded-596000-in-legal-fees-after-defeating-20m-all-i-want-for-christmas-is-you-lawsuit/
 - news | Music Business Worldwide | 2026-12-08 | UK’s Ivors songwriter awards bar works containing AI-generated material, replacing 90% human-authorship rule | https://www.musicbusinessworldwide.com/uks-ivors-songwriter-awards-bar-works-containing-ai-generated-material-replacing-90-human-authorship-rule/
@@ -228,6 +234,10 @@
 - news | Pitchfork album reviews | 2026-12-08 | GOOD DOPE SELL ITSELF | https://pitchfork.com/reviews/albums/belly-gang-kushington-good-dope-sell-itself/
 - news | Pitchfork album reviews | 2026-12-08 | I Love My Computer, All My Friends Are Inside It | https://pitchfork.com/reviews/albums/ninajirachi-i-love-my-computer-all-my-friends-are-inside-it/
 - news | Pitchfork album reviews | 2026-12-08 | Babylon | https://pitchfork.com/reviews/albums/rockie-rode-babylon/
+- news | Pitchfork album reviews | 2026-12-09 | Gentlewoman | https://pitchfork.com/reviews/albums/cleo-sol-gentlewoman/
+- news | Pitchfork album reviews | 2026-12-09 | 3500 | https://pitchfork.com/reviews/albums/polo-perks-3500/
+- news | Pitchfork album reviews | 2026-12-09 | Occam XIII, Occam River XI, Occam V | https://pitchfork.com/reviews/albums/eliane-radigue-occam-xiii-occam-river-xi-occam-v/
+- news | Pitchfork album reviews | 2026-12-09 | Shy Occult / Laters EP | https://pitchfork.com/reviews/albums/burial-shy-occult-laters-ep/
 - news | Rekkerd | 2026-12-07 | Save 30% on LEWITT Space Replicator virtual acoustic spaces plugin | https://rekkerd.org/lewitt-space-replicator-virtual-acoustic-spaces-plugin-on-sale/
 - news | Rekkerd | 2026-12-07 | End of Year Sale: Save up to 50% on Reason+, Reason 14 Complete and more | https://rekkerd.org/reason-studios-end-of-year-sale/
 - news | Rekkerd | 2026-12-07 | KV331 Audio Winter Sale: Save up to 60% on synths & expansions | https://rekkerd.org/kv331-audio-winter-sale-synthmaster-synthesizer-expansions-bundles/
