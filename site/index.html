@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>News feed</title>
+<style>
+  :root{--bg:#f7f6f2;--ink:#1d1d1b;--mute:#6b6a65;--line:#dedbd2;--card:#fff;--acc:#2f5d8a;
+        --journal:#2e7d4f;--preprint:#b5651d;--institute:#2f5d8a;--news:#7a5c99}
+  @media (prefers-color-scheme:dark){:root{--bg:#161615;--ink:#ecebe6;--mute:#9b9a94;--line:#2e2d2a;--card:#1f1f1d;--acc:#7fb0e0}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Hiragino Sans",sans-serif}
+  header{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 16px}
+  @media (max-width:640px){header{position:static}}
+  .wrap{max-width:860px;margin:0 auto}
+  h1{font-size:20px;margin:0 0 2px}
+  .meta{color:var(--mute);font-size:13px}
+  .controls{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;align-items:center}
+  input[type=search]{flex:1 1 220px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font-size:15px}
+  .chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:4px 11px;font-size:13px;cursor:pointer}
+  .chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .row{display:flex;flex-wrap:wrap;gap:6px;width:100%}
+  main{padding:8px 16px 60px}
+  h2.day{font-size:14px;color:var(--mute);margin:22px 0 6px;font-weight:600;letter-spacing:.02em}
+  article{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:11px 13px;margin:8px 0}
+  article.new{border-left:4px solid var(--acc)}
+  article h3{font-size:16px;margin:0 0 4px;line-height:1.35}
+  article h3 a{color:var(--ink);text-decoration:none}
+  article h3 a:hover{text-decoration:underline}
+  .src{font-size:13px;color:var(--mute);display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+  .badge{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;padding:1px 6px;border-radius:4px;color:#fff}
+  .b-journal{background:var(--journal)}.b-preprint{background:var(--preprint)}.b-institute{background:var(--institute)}.b-news{background:var(--news)}.b-official{background:#5a6b3a}.b-blog{background:#8a4f6b}
+  details{margin-top:6px;font-size:14px}
+  summary{cursor:pointer;color:var(--mute)}
+  .star{margin-left:auto;background:none;border:0;font-size:18px;cursor:pointer;color:var(--mute);padding:0 2px}
+  .star.on{color:#d4a017}
+  .bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:14px 0 0}
+  button.act{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:6px 12px;cursor:pointer;font-size:14px}
+  .empty{color:var(--mute);padding:30px 0;text-align:center}
+  footer{color:var(--mute);font-size:13px;margin-top:30px}
+  footer a{color:var(--acc)}
+  .bad{color:#c0392b}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>News feed</h1>
+  <div class="meta" id="meta">Loading…</div>
+  <div class="controls">
+    <input type="search" id="q" placeholder="Search titles and summaries" lang="en">
+    <button class="chip" id="onlyNew" title="Items added since your last visit">New only</button>
+    <button class="chip" id="onlyStar" title="Your shortlist">★ Shortlist</button>
+  </div>
+  <div class="controls"><div class="row" id="cats"></div></div>
+  <div class="controls"><div class="row" id="kinds"></div></div>
+</div></header>
+
+<main><div class="wrap">
+  <div class="bar" id="shortbar" hidden>
+    <span id="shortcount"></span>
+    <button class="act" id="copy">Copy shortlist for Claude</button>
+    <button class="act" id="clear">Clear shortlist</button>
+  </div>
+  <div id="list"></div>
+  <div class="bar"><button class="act" id="more" hidden>Show more</button></div>
+  <footer id="foot"></footer>
+</div></main>
+
+<script>
+const CATS = {world:"World",japan:"Japan",markets:"Markets",tech:"Tech & AI",science:"Science",physics:"Physics",
+  materials:"Materials",biology:"Biology & neuro",health:"Health",energy:"Energy",space:"Space",audio:"Audio research",
+  music:"Music & gear",culture:"Culture",film:"Film",other:"Other"};
+const KINDS = {news:"News",journal:"Journal",preprint:"Preprint",institute:"Lab / institute",official:"Official",blog:"Blog"};
+const PAGE = 150;
+
+// Per-browser storage: shortlist and last-visit time. Wrapped so a blocked storage never breaks the page.
+const store = {
+  get(k, d){ try{ const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); }catch(e){ return d; } },
+  set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+};
+
+const S = {items:[], cats:new Set(), kinds:new Set(), q:"", onlyNew:false, onlyStar:false, shown:PAGE,
+  stars: store.get("newsfeed.stars", {}), lastVisit: store.get("newsfeed.lastVisit", null)};
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const day = iso => { const d = new Date(iso); return isNaN(d) ? "Unknown date" :
+  d.toLocaleDateString(undefined,{weekday:"short",year:"numeric",month:"short",day:"numeric"}); };
+const shortDate = iso => { if(!iso) return ""; const d = new Date(iso); return isNaN(d) ? esc(iso).slice(0,10) :
+  d.toLocaleDateString(undefined,{month:"short",day:"numeric"}); };
+
+function chips(el, map, set){
+  el.innerHTML = Object.entries(map).map(([k,v]) => `<button class="chip" data-k="${k}">${v}</button>`).join("");
+  el.onclick = e => { const b = e.target.closest(".chip"); if(!b) return;
+    const k = b.dataset.k; set.has(k) ? set.delete(k) : set.add(k); b.classList.toggle("on"); S.shown = PAGE; render(); };
+}
+
+function filtered(){
+  const q = S.q.toLowerCase();
+  return S.items.filter(it =>
+    (!S.cats.size || S.cats.has(it.section)) &&
+    (!S.kinds.size || S.kinds.has(it.kind)) &&
+    (!S.onlyStar || S.stars[it.id]) &&
+    (!S.onlyNew || (S.lastVisit && it.firstSeen > S.lastVisit)) &&
+    (!q || (it.title + " " + it.summary + " " + it.source).toLowerCase().includes(q)));
+}
+
+function card(it){
+  const isNew = S.lastVisit && it.firstSeen > S.lastVisit;
+  const pub = it.published ? `published ${shortDate(it.published)}` : "";
+  return `<article class="${isNew ? "new" : ""}">
+    <h3><a href="${esc(it.link)}" target="_blank" rel="noopener">${esc(it.title)}</a></h3>
+    <div class="src"><span class="badge b-${esc(it.kind)}">${esc(KINDS[it.kind] || it.kind)}</span>
+      <span>${esc(it.source)}</span>${pub ? `<span>· ${pub}</span>` : ""}
+      ${it.authors && it.authors.length ? `<span>· ${esc(it.authors.join(", "))}</span>` : ""}
+      <button class="star ${S.stars[it.id] ? "on" : ""}" data-id="${esc(it.id)}" title="Add to shortlist">★</button></div>
+    ${it.summary ? `<details><summary>Summary</summary><p>${esc(it.summary)}</p></details>` : ""}
+  </article>`;
+}
+
+function render(){
+  const list = filtered();
+  const shown = list.slice(0, S.shown);
+  let html = "", lastDay = "";
+  for(const it of shown){
+    const d = day(it.firstSeen);
+    if(d !== lastDay){ html += `<h2 class="day">${esc(d)}</h2>`; lastDay = d; }
+    html += card(it);
+  }
+  document.getElementById("list").innerHTML = html || `<div class="empty">Nothing matches these filters.</div>`;
+  document.getElementById("more").hidden = list.length <= S.shown;
+  const n = Object.keys(S.stars).length;
+  document.getElementById("shortbar").hidden = !n;
+  document.getElementById("shortcount").textContent = `${n} in shortlist`;
+  document.getElementById("onlyStar").classList.toggle("on", S.onlyStar);
+  document.getElementById("onlyNew").classList.toggle("on", S.onlyNew);
+}
+
+document.getElementById("list").onclick = e => {
+  const b = e.target.closest(".star"); if(!b) return;
+  const it = S.items.find(x => x.id === b.dataset.id); if(!it) return;
+  if(S.stars[it.id]) delete S.stars[it.id];
+  else S.stars[it.id] = {title: it.title, link: it.link, source: it.source, kind: it.kind, published: it.published};
+  store.set("newsfeed.stars", S.stars); render();
+};
+document.getElementById("q").oninput = e => { S.q = e.target.value; S.shown = PAGE; render(); };
+document.getElementById("onlyNew").onclick = () => { S.onlyNew = !S.onlyNew; S.shown = PAGE; render(); };
+document.getElementById("onlyStar").onclick = () => { S.onlyStar = !S.onlyStar; S.shown = PAGE; render(); };
+document.getElementById("more").onclick = () => { S.shown += PAGE; render(); };
+document.getElementById("clear").onclick = () => { if(confirmClear()){ S.stars = {}; store.set("newsfeed.stars", {}); render(); } };
+function confirmClear(){ const b = document.getElementById("clear");
+  if(b.dataset.armed){ delete b.dataset.armed; b.textContent = "Clear shortlist"; return true; }
+  b.dataset.armed = "1"; b.textContent = "Tap again to clear"; setTimeout(() => { delete b.dataset.armed; b.textContent = "Clear shortlist"; }, 3000); return false; }
+document.getElementById("copy").onclick = async () => {
+  const lines = Object.values(S.stars).map(s => `- ${s.title} (${s.source}, ${KINDS[s.kind] || s.kind}${s.published ? ", " + String(s.published).slice(0,10) : ""})\n  ${s.link}`);
+  const text = "Please analyse these items: for each, what happened or was found, why it matters, limitations or missing context, the kind of source (peer-reviewed, preprint, press release, news, company claim), an evidence rating and any conflicts of interest.\n\n" + lines.join("\n");
+  const btn = document.getElementById("copy");
+  try{ await navigator.clipboard.writeText(text); btn.textContent = "Copied"; }
+  catch(e){ const ta = document.createElement("textarea"); ta.value = text; document.body.appendChild(ta); ta.select();
+    try{ document.execCommand("copy"); btn.textContent = "Copied"; }catch(_){ btn.textContent = "Copy failed"; } ta.remove(); }
+  setTimeout(() => btn.textContent = "Copy shortlist for Claude", 2000);
+};
+
+async function load(){
+  try{
+    const [latest, status] = await Promise.all([
+      fetch("data/latest.json", {cache:"no-cache"}).then(r => r.json()),
+      fetch("data/status.json", {cache:"no-cache"}).then(r => r.json()).catch(() => null)]);
+    S.items = latest.items || [];
+    const upd = new Date(latest.updated);
+    const nNew = S.lastVisit ? S.items.filter(it => it.firstSeen > S.lastVisit).length : 0;
+    document.getElementById("meta").textContent =
+      `${S.items.length} items from the last ${latest.windowDays} days · updated ${upd.toLocaleString()}` +
+      (S.lastVisit ? ` · ${nNew} new since your last visit` : "");
+    if(status){
+      const bad = status.results.filter(f => !f.ok);
+      document.getElementById("foot").innerHTML = `${status.results.length} feeds, ` +
+        (bad.length ? `<span class="bad">${bad.length} failing: ${bad.map(f => esc(f.name)).join(", ")}</span>` : "all working") +
+        ` · <a href="data/status.json">feed status</a> · <a href="https://github.com/mosley-sk/news-feed">source &amp; feed list</a>`;
+    }
+    render();
+    store.set("newsfeed.lastVisit", latest.updated);
+  }catch(e){
+    document.getElementById("meta").textContent = "Couldn't load the feed data yet. The first collection run may not have finished.";
+  }
+}
+chips(document.getElementById("cats"), CATS, S.cats);
+chips(document.getElementById("kinds"), KINDS, S.kinds);
+load();
+</script>
+</body>
+</html>

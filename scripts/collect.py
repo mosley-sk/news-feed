@@ -1,0 +1,247 @@
+#!/usr/bin/env python3
+"""Collect news and research feeds into small daily text files, and build the reading page.
+
+Committed to the repo (the permanent, analysable record):
+  data/YYYY/MM/DD/items.jsonl     every item first seen that day (Tokyo date), one JSON object per line
+  data/YYYY/MM/DD/<section>.md    the same day's items as compact one-line text, one file per section
+  data/status.json                whether each feed worked on the last run
+
+Built for GitHub Pages only (not committed; rebuilt every run):
+  <site>/index.html, <site>/data/latest.json (last WINDOW_DAYS days), <site>/data/status.json
+
+Usage: python scripts/collect.py [--site _site]
+"""
+import argparse
+import hashlib
+import html
+import json
+import re
+import shutil
+import sys
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+import feedparser
+import requests
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+JST = timezone(timedelta(hours=9))
+WINDOW_DAYS = 5          # days shown on the reading page
+DEDUP_DAYS = 30          # days of history checked for repeats
+ARCHIVE_SUMMARY = 600    # characters of summary kept in the archive
+PAGE_SUMMARY = 220       # characters of summary sent to the page
+DEFAULT_MAX = 40         # items per feed per run unless the feed sets `max`
+TIMEOUT = 30
+UA = "news-feed/1.0 (+https://github.com/mosley-sk/news-feed; personal RSS reader)"
+
+SECTIONS = ["world", "japan", "markets", "tech", "science", "physics", "materials", "biology",
+            "health", "energy", "space", "audio", "music", "culture", "film", "other"]
+
+NOW = datetime.now(timezone.utc)
+
+
+def day_dir(d) -> Path:
+    return ROOT / "data" / f"{d:%Y}" / f"{d:%m}" / f"{d:%d}"
+
+
+def clean(text: str) -> str:
+    text = re.sub(r"<[^>]+>", " ", text or "")
+    text = html.unescape(text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def trim(text: str, n: int) -> str:
+    if len(text) <= n:
+        return text
+    return text[:n].rsplit(" ", 1)[0] + "…"
+
+
+def entry_date(e) -> str | None:
+    for key in ("published_parsed", "updated_parsed", "created_parsed"):
+        t = e.get(key)
+        if t:
+            try:
+                return datetime(*t[:6], tzinfo=timezone.utc).isoformat()
+            except (TypeError, ValueError):
+                pass
+    for key in ("dc_date", "prism_coverdate", "prism_publicationdate"):
+        if e.get(key):
+            return str(e[key])
+    return None
+
+
+def arxiv_fix(summary: str) -> tuple[str, str | None]:
+    """arXiv descriptions start with 'arXiv:ID Announce Type: new Abstract: ...'."""
+    m = re.match(r"arXiv:\S+\s+Announce Type:\s*(\S+)\s+Abstract:\s*(.*)", summary, re.S)
+    return (m.group(2), m.group(1)) if m else (summary, None)
+
+
+def doi_of(e) -> str | None:
+    for key in ("prism_doi", "dc_identifier"):
+        v = e.get(key)
+        if v and "10." in str(v):
+            return str(v).replace("doi:", "").strip()
+    m = re.search(r"(10\.\d{4,9}/[^\s?#]+)", e.get("link", ""))
+    return m.group(1) if m else None
+
+
+def fetch(feed: dict) -> tuple[dict, list[dict]]:
+    status = {"id": feed["id"], "name": feed["name"], "section": feed["section"], "url": feed["url"],
+              "ok": False, "entries": 0, "kept": 0, "error": None}
+    try:
+        r = requests.get(feed["url"], headers={"User-Agent": UA}, timeout=TIMEOUT)
+        status["http"] = r.status_code
+        if r.status_code >= 400:
+            status["error"] = f"HTTP {r.status_code}"
+            return status, []
+        parsed = feedparser.parse(r.content)
+    except Exception as exc:
+        status["error"] = f"{type(exc).__name__}: {exc}"[:200]
+        return status, []
+
+    entries = parsed.entries or []
+    status["entries"] = len(entries)
+    if not entries:
+        status["error"] = "no entries" + (f" ({parsed.bozo_exception})"[:150] if parsed.bozo else "")
+        return status, []
+
+    items, cap = [], feed.get("max", DEFAULT_MAX)
+    for e in entries:
+        link = (e.get("link") or "").strip()
+        title = clean(e.get("title", ""))
+        if not link or not title:
+            continue
+        summary, announce = arxiv_fix(clean(e.get("summary", "") or e.get("description", "")))
+        if announce and announce.startswith("replace"):
+            continue  # arXiv revisions of older papers
+        if summary == title:
+            summary = ""
+        authors = [clean(a.get("name", "")) for a in e.get("authors", []) if a.get("name")]
+        if not authors and e.get("author"):
+            authors = [clean(e["author"])]
+        items.append({
+            "id": hashlib.sha1(link.encode()).hexdigest()[:16],
+            "title": title,
+            "link": link,
+            "summary": trim(summary, ARCHIVE_SUMMARY),
+            "authors": authors[:3] + (["et al."] if len(authors) > 3 else []),
+            "published": entry_date(e),
+            "doi": doi_of(e),
+            "feed": feed["id"],
+            "source": feed["name"],
+            "section": feed["section"],
+            "kind": feed["kind"],
+            "lang": feed.get("lang", "en"),
+        })
+        if len(items) >= cap:
+            break
+    status["ok"] = True
+    status["kept"] = len(items)
+    return status, items
+
+
+def read_jsonl(path: Path) -> list[dict]:
+    if not path.exists():
+        return []
+    out = []
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if line.strip():
+            try:
+                out.append(json.loads(line))
+            except json.JSONDecodeError:
+                pass
+    return out
+
+
+def write_section_texts(d, items: list[dict]) -> None:
+    """One compact text file per section for the day: cheap to read for later analysis."""
+    folder = day_dir(d)
+    by_section: dict[str, list[dict]] = {}
+    for it in items:
+        by_section.setdefault(it["section"], []).append(it)
+    for section, rows in by_section.items():
+        rows.sort(key=lambda it: (it["source"], it.get("published") or ""))
+        lines = [f"# {section} — {d:%Y-%m-%d} (Tokyo) — {len(rows)} items",
+                 "# kind | source | published | title | link", ""]
+        for it in rows:
+            pub = (it.get("published") or "")[:10]
+            lines.append(f"- {it['kind']} | {it['source']} | {pub} | {it['title']} | {it['link']}")
+        (folder / f"{section}.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--site", help="folder to build the reading page into (for GitHub Pages)")
+    args = ap.parse_args()
+
+    feeds = [f for f in yaml.safe_load((ROOT / "feeds.yaml").read_text(encoding="utf-8"))["feeds"]
+             if f.get("enabled", True)]
+    bad_sections = {f["id"]: f["section"] for f in feeds if f["section"] not in SECTIONS}
+    if bad_sections:
+        print(f"Unknown sections in feeds.yaml: {bad_sections}")
+        return 1
+
+    today = NOW.astimezone(JST).date()
+    history = {d: read_jsonl(day_dir(d) / "items.jsonl")
+               for d in (today - timedelta(days=i) for i in range(DEDUP_DAYS))}
+    seen = {it["id"] for items in history.values() for it in items}
+
+    with ThreadPoolExecutor(max_workers=10) as pool:
+        results = list(pool.map(fetch, feeds))
+
+    new_items = []
+    for _, items in results:
+        for it in items:
+            if it["id"] in seen:
+                continue
+            seen.add(it["id"])
+            it["firstSeen"] = NOW.isoformat()
+            new_items.append(it)
+
+    if new_items:
+        folder = day_dir(today)
+        folder.mkdir(parents=True, exist_ok=True)
+        with (folder / "items.jsonl").open("a", encoding="utf-8") as fh:
+            for it in new_items:
+                fh.write(json.dumps(it, ensure_ascii=False) + "\n")
+        history[today] = history.get(today, []) + new_items
+        write_section_texts(today, history[today])
+
+    statuses = [s for s, _ in results]
+    status_doc = {"updated": NOW.isoformat(), "newItems": len(new_items),
+                  "feeds": len(feeds), "failing": sum(not s["ok"] for s in statuses), "results": statuses}
+    (ROOT / "data").mkdir(exist_ok=True)
+    (ROOT / "data" / "status.json").write_text(json.dumps(status_doc, ensure_ascii=False, indent=1),
+                                               encoding="utf-8")
+
+    if args.site:
+        site = Path(args.site)
+        if not site.is_absolute():
+            site = ROOT / site
+        shutil.rmtree(site, ignore_errors=True)
+        (site / "data").mkdir(parents=True)
+        shutil.copy(ROOT / "site" / "index.html", site / "index.html")
+        window = []
+        for i in range(WINDOW_DAYS):
+            for it in history.get(today - timedelta(days=i), []):
+                page_it = {k: it.get(k) for k in ("id", "title", "link", "published", "source",
+                                                   "section", "kind", "lang", "firstSeen", "authors")}
+                page_it["summary"] = trim(it.get("summary", ""), PAGE_SUMMARY)
+                window.append(page_it)
+        window.sort(key=lambda it: it.get("firstSeen", ""), reverse=True)
+        (site / "data" / "latest.json").write_text(
+            json.dumps({"updated": NOW.isoformat(), "windowDays": WINDOW_DAYS, "count": len(window),
+                        "items": window}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        shutil.copy(ROOT / "data" / "status.json", site / "data" / "status.json")
+
+    print(f"{len(feeds)} feeds, {len(new_items)} new items, {status_doc['failing']} failing")
+    for s in statuses:
+        if not s["ok"]:
+            print(f"  FAIL {s['id']}: {s['error']}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

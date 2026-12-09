@@ -1,0 +1,42 @@
+# news-feed
+
+A free, AI-free news and research collector. A GitHub Actions job reads about 110 RSS feeds
+every 6 hours, saves every new item as plain text, and publishes a reading page with GitHub Pages.
+AI is used only afterwards, on text I choose, for analysis.
+
+Sections: world, Japan, markets, tech & AI, science (general, physics, materials, biology,
+health, energy, space), audio research, music & gear, culture, film, and other.
+
+## Where the text lives
+
+```
+data/YYYY/MM/DD/items.jsonl    every item first seen that day (Tokyo date), one JSON object per line:
+                               title, link, summary (up to 600 chars), authors, published, doi,
+                               source, section, kind (news/journal/preprint/institute/official/blog), lang
+data/YYYY/MM/DD/<section>.md   the same items as one line each: kind | source | published | title | link
+data/status.json               whether each feed worked on the last run, with the error if not
+```
+
+The per-section `.md` files are the cheap input for analysis: one section for one day is a few
+kilobytes, so an AI can read exactly the slice it needs. `items.jsonl` has the summaries when
+more detail is wanted.
+
+Summaries are the short descriptions the feeds publish, trimmed; every item links to the original.
+
+## Reading page
+
+GitHub Pages (Settings → Pages → Source: GitHub Actions) serves `site/index.html` with the last
+5 days of items. Filter by section and source type, search, see what's new since the last visit,
+star items into a shortlist, and copy the shortlist as a ready-made analysis request.
+The page data is rebuilt on every run and is not committed, so the repo only grows by the daily text files.
+
+## Changing feeds
+
+Edit [`feeds.yaml`](feeds.yaml). Each feed needs `id`, `name`, `url`, `section` and `kind`
+(`lang: ja` for Japanese sources). `max` caps items per feed per run (default 40);
+`enabled: false` pauses a feed. After the next run, `data/status.json` shows whether it worked.
+
+## Running it
+
+Actions tab → **Collect feeds** → **Run workflow**, or locally:
+`pip install -r requirements.txt && python scripts/collect.py --site _site`.
