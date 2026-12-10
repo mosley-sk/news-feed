@@ -1,4 +1,32 @@
-# biology — 2026-12-11 (Tokyo) — 1 items
+# biology — 2026-12-11 (Tokyo) — 29 items
 # kind | source | published | title | link
 
+- preprint | bioRxiv bioengineering | 2026-12-10 | Engineering a generalist biosensor for medium-chain oleochemicals | https://www.biorxiv.org/content/10.64898/2026.12.07.771908v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-10 | Synthetic 3' Untranslated Regions Derived from Endogenous Motifs Enhance Protein Expression in Mammalian Cells | https://www.biorxiv.org/content/10.64898/2026.12.08.770166v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-10 | Composition Without Grammar: Next-Token Models Miss Regulatory Structure in Bacterial DNA | https://www.biorxiv.org/content/10.64898/2026.12.07.771825v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-10 | Rationally Designed Targeted Degraders of Cyclin T1 Constrain Transcription Elongation and Cause Tumour Cell Apoptosis | https://www.biorxiv.org/content/10.64898/2026.12.07.771840v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-10 | Tandem gene architecture enables recurrent dosage adaptation during adaptive laboratory evolution | https://www.biorxiv.org/content/10.64898/2026.12.06.771790v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | Posttraumatic stress disorder is associated with reduced behavioural and physiological adaptation to changes in threat controllability and predictability | https://www.biorxiv.org/content/10.64898/2026.12.08.772160v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | A testosterone regulated gene program sets neuronal excitable states | https://www.biorxiv.org/content/10.64898/2026.12.08.772073v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | Modulation of low repeat timing-dependent LTP at CA1 pyramidal cell synapses by endogenously released catecholamines along the longitudinal axis of the mouse hippocampus | https://www.biorxiv.org/content/10.64898/2026.12.08.772284v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | A Spinal Circuit Safeguarding Urinary Continence | https://www.biorxiv.org/content/10.64898/2026.12.08.772205v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | Hippocampal Slow Theta Tracks Successful Cue-Guided Associative Memory Retrieval | https://www.biorxiv.org/content/10.64898/2026.12.07.771995v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | In vivo transcytosis reporter validates protein shuttle transport across the blood-brain barrier | https://www.biorxiv.org/content/10.64898/2026.12.08.771314v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | Understanding to what extent machine learning models for motor imagery decoding base their predictions on trustworthy neurophysiological markers | https://www.biorxiv.org/content/10.64898/2026.12.08.770144v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | Brain neuroinflammation is associated with a reduction in GABAergic neurons and neuronal hyperactivity in a zebrafish model of sepsis-associated encephalopathy. | https://www.biorxiv.org/content/10.64898/2026.12.08.772172v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | PILOT: Calibration-free online SSVEP decoding at unseen frequencies with population stimulus priors | https://www.biorxiv.org/content/10.64898/2026.12.07.772147v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | Local neuronal firing in the human pulvinar shapes cortical responses to thalamic stimulation | https://www.biorxiv.org/content/10.64898/2026.12.09.771575v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | Eye movements predict object encoding quality and link it to alpha/beta oscillations | https://www.biorxiv.org/content/10.64898/2026.12.08.772207v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | From in silico drug prediction to in vitro evaluation: Vorinostat modulates disease-associated phenotypes in Cockayne syndrome patient-derived brain organoids. | https://www.biorxiv.org/content/10.64898/2026.12.08.772280v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | Whole-brain spatiotemporal mapping of microglia-associated neuroinflammation | https://www.biorxiv.org/content/10.64898/2026.12.08.772157v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | Excitatory and inhibitory spike timing dependent plasticity shape motif evolution and computations in recurrent networks | https://www.biorxiv.org/content/10.64898/2026.12.07.772138v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | Neuronal dense-core vesicles contain and deliver trans-synaptic organizers | https://www.biorxiv.org/content/10.64898/2026.12.08.771371v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | Expanded Inhibitory Signaling Shapes Neuronal Activity in a Human Cortical Organoid Model of Down Syndrome | https://www.biorxiv.org/content/10.64898/2026.12.09.772670v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | Seeing time's arrow: A cerebello-cortical network distinct from duration timing in humans | https://www.biorxiv.org/content/10.64898/2026.12.09.771980v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | A Central Serotonergic Circuit Gates Social Auditory Integration and Promotes Social Behavior | https://www.biorxiv.org/content/10.64898/2026.12.08.772331v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | Reelin regulates subtype-specific dendritic remodeling and connectivity of bipolar cells in the developing mouse retina | https://www.biorxiv.org/content/10.64898/2026.12.08.772262v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | Temporal gating of neurogenesis by a fetal circadian clock | https://www.biorxiv.org/content/10.64898/2026.12.09.772552v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | Neural implementation of conceptual convergence in face-to-face dialogue | https://www.biorxiv.org/content/10.64898/2026.12.09.767635v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | Changes in visual attention towards landmarks during navigation with simulated peripheral vision loss | https://www.biorxiv.org/content/10.64898/2026.12.08.772186v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | DMT and breathwork have a shared neurophenomenology | https://www.biorxiv.org/content/10.64898/2026.12.08.772223v1?rss=1
 - journal | eLife | 2026-12-10 | d- Serine suppresses one-carbon metabolism by competing with mitochondrial l- serine transport | https://elifesciences.org/articles/108562

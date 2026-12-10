@@ -1,4 +1,4 @@
-# science — 2026-12-11 (Tokyo) — 52 items
+# science — 2026-12-11 (Tokyo) — 94 items
 # kind | source | published | title | link
 
 - journal | Nature | 2026-12-09 | Daily briefing: How much water does AI really consume? | https://www.nature.com/articles/d41586-026-04049-0
@@ -8,18 +8,28 @@
 - journal | Nature | 2026-12-10 | Know your Santa Claws from your ski jumps? Take Nature ’s festive science quiz | https://www.nature.com/articles/d41586-026-03855-w
 - journal | Nature | 2026-12-10 | Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers | https://www.nature.com/articles/s41586-026-11471-x
 - journal | Nature | 2026-12-10 | Author Correction: Food systems transformation would reshape global agriculture | https://www.nature.com/articles/s41586-026-11529-w
+- journal | Nature | 2026-12-10 | This ‘immortal’ jellyfish can escape death — now biologists know how | https://www.nature.com/articles/d41586-026-04041-8
+- journal | Nature | 2026-12-10 | What’s a Nobel prize really worth? | https://www.nature.com/articles/d41586-026-03850-1
+- journal | Nature | 2026-12-10 | AI researchers’ big fear: being responsible for a technology they do not control | https://www.nature.com/articles/d41586-026-04063-2
+- journal | Nature | 2026-12-10 | What the world’s fastest growing bacteria are teaching biologists about evolution | https://www.nature.com/articles/d41586-026-04030-x
+- journal | Nature | 2026-12-10 | New AlphaFold model maps hidden chemical signals in cells | https://www.nature.com/articles/d41586-026-04042-7
 - journal | Nature Communications | 2026-12-10 | Intrabody-guided synapse proteomics defines pyramidal neuron input architecture and remodeling in disease | https://www.nature.com/articles/s41467-026-79927-2
 - journal | Nature Communications | 2026-12-10 | Structure and active site configuration of the hovlinc ribozyme | https://www.nature.com/articles/s41467-026-80050-5
 - journal | Nature Communications | 2026-12-10 | Stochastic co-assembly of two major pilins expands the structural diversity of archaeal type IV pili | https://www.nature.com/articles/s41467-026-80225-0
 - journal | Nature Communications | 2026-12-10 | Scalable hetero-atom substitution strategy enables two-Li cooperative diffusion for high-rate lithium metal batteries | https://www.nature.com/articles/s41467-026-80312-2
 - journal | Nature Communications | 2026-12-10 | Engineering charge extraction through two-dimensional overlayers in BiVO 4 photoanodes | https://www.nature.com/articles/s41467-026-80053-2
 - journal | Nature Communications | 2026-12-10 | Scalp EEG predicts intracranial brain activity in humans | https://www.nature.com/articles/s41467-026-80628-z
+- journal | Nature Communications | 2026-12-10 | Listening to disorder: acoustic physical unclonable functions for audio-enabled secure authentication | https://www.nature.com/articles/s41467-026-80173-9
+- journal | Nature Communications | 2026-12-10 | Dynamic interlayer stretching and angstrom-scale confinement in a 2D Co-MOF for enhanced Fenton-like catalysis | https://www.nature.com/articles/s41467-026-80107-5
 - news | New Scientist | 2026-12-10 | Quantum stopwatch could be powered by chaos | https://www.newscientist.com/article/2602767-quantum-stopwatch-could-be-powered-by-chaos/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-10 | Older people who socialise with children live longer – even if they’re not relatives | https://www.newscientist.com/article/2603706-older-people-who-socialise-with-children-live-longer-even-if-theyre-not-relatives/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-10 | The most amazing space photos of 2026 | https://www.newscientist.com/article/2601796-the-most-amazing-space-photos-of-2026/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-10 | 2027 will be the hottest year on record by a wide margin | https://www.newscientist.com/article/2601595-2027-will-be-the-hottest-year-on-record-by-a-wide-margin/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-10 | Astronomers have found something weird at the edge of our solar system | https://www.newscientist.com/article/2603644-astronomers-have-found-something-weird-at-the-edge-of-our-solar-system/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-10 | BMI and waist size changing in opposite directions may be a red flag | https://www.newscientist.com/article/2603401-bmi-and-waist-size-changing-in-opposite-directions-may-be-a-red-flag/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-10 | The great xenon paradox that has puzzled scientists for decades | https://www.newscientist.com/article/2590417-the-great-xenon-paradox-that-has-puzzled-scientists-for-decades/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-10 | Could open AI models be made illegal due to the risks to cryptography? | https://www.newscientist.com/article/2603997-could-open-ai-models-be-made-illegal-due-to-the-risks-to-cryptography/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-10 | The Milky Way might not collide with the Andromeda galaxy, after all | https://www.newscientist.com/article/2603862-the-milky-way-might-not-collide-with-the-andromeda-galaxy-after-all/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | Phys.org | 2026-12-10 | Riding the Kuroshio: Small robotic boat tracks seafloor shifts to the centimeter | https://phys.org/news/2026-12-kuroshio-small-robotic-boat-tracks.html
 - news | Phys.org | 2026-12-10 | Training in nonviolent action and peacebuilding reduces state repression in Sudan | https://phys.org/news/2026-12-nonviolent-action-peacebuilding-state-repression.html
 - news | Phys.org | 2026-12-10 | Rare Idaho crocodilian fossils reveal ancient links between continents | https://phys.org/news/2026-12-rare-idaho-crocodilian-fossils-reveal.html
@@ -44,7 +54,39 @@
 - news | Phys.org | 2026-12-10 | Mathematical model could make food distribution to vulnerable families fairer | https://phys.org/news/2026-12-mathematical-food-vulnerable-families-fairer.html
 - news | Phys.org | 2026-12-10 | Global food supplies at risk as land degradation and water crises converge, UN warns | https://phys.org/news/2026-12-global-food-degradation-crises-converge.html
 - news | Phys.org | 2026-12-10 | How did the cicada 13- and 17-year life cycles diverge? | https://phys.org/news/2026-12-cicada-year-life-diverge.html
+- news | Phys.org | 2026-12-10 | Wildlife crime: DNA evidence could help catch traffickers and protect native species | https://phys.org/news/2026-12-wildlife-crime-dna-evidence-traffickers.html
+- news | Phys.org | 2026-12-10 | How nature creates patterns that seem to defy Newton's third law | https://phys.org/news/2026-12-nature-patterns-defy-newton-law.html
+- news | Phys.org | 2026-12-10 | Europe's extreme summer cost France far more than the damage suggests | https://phys.org/news/2026-12-europe-extreme-summer-france.html
+- news | Phys.org | 2026-12-10 | A new protocol 'purifies' qubits to preserve their fragile states | https://phys.org/news/2026-12-protocol-purifies-qubits-fragile-states.html
+- news | Phys.org | 2026-12-10 | From grassy to fruity and floral: How brewing yeast changes the aroma of pea whey | https://phys.org/news/2026-12-grassy-fruity-floral-brewing-yeast.html
+- news | Phys.org | 2026-12-10 | How long does it take for a tree to become 'native'? Nature restoration in Devon pushes boundaries | https://phys.org/news/2026-12-tree-native-nature-devon-boundaries.html
+- news | Phys.org | 2026-12-10 | Secret Santa: The best gifts to buy, according to economics | https://phys.org/news/2026-12-secret-santa-gifts-buy-economics.html
+- news | Phys.org | 2026-12-10 | Beyond publication: Maximizing the societal value of research | https://phys.org/news/2026-12-maximizing-societal.html
+- news | Phys.org | 2026-12-10 | Face-biting fights: Fossil shows Spinosaurus survived repeated battles with rivals | https://phys.org/news/2026-12-fossil-spinosaurus-survived-rivals.html
+- news | Phys.org | 2026-12-10 | Pollution drives Brazil octopus to seek shelter in cans, bottles | https://phys.org/news/2026-12-pollution-brazil-octopus-cans-bottles.html
+- news | Phys.org | 2026-12-10 | Delayed color change may keep a fish population from splitting into separate species | https://phys.org/news/2026-12-delayed-fish-population-species.html
+- news | Phys.org | 2026-12-10 | A sustainable systems guide for speeding up solutions to climate change, other global crises | https://phys.org/news/2026-12-sustainable-solutions-climate-global-crises.html
+- news | Phys.org | 2026-12-10 | Molecular mechanism by which plants sense carbon dioxide revealed | https://phys.org/news/2026-12-molecular-mechanism-carbon-dioxide-revealed.html
+- news | Phys.org | 2026-12-10 | Decades of Yukon data show how red squirrels make up for shorter lives | https://phys.org/news/2026-12-decades-yukon-red-squirrels-shorter.html
+- news | Phys.org | 2026-12-10 | Q&A: Want to give this holiday season? Here's how to make the biggest impact | https://phys.org/news/2026-12-qa-holiday-season-biggest-impact.html
+- news | Phys.org | 2026-12-10 | The ABCs of academia and business collaboration | https://phys.org/news/2026-12-abcs-academia-business-collaboration.html
+- news | Phys.org | 2026-12-10 | Beyond destruction: How images of human suffering shape perceptions of war | https://phys.org/news/2026-12-destruction-images-human-perceptions-war.html
+- news | Phys.org | 2026-12-10 | Fish fins offer clues to how limbs got distinct upper and lower sides | https://phys.org/news/2026-12-fish-fins-clues-limbs-distinct.html
+- news | Phys.org | 2026-12-10 | Virus capable of destroying citrus canker bacteria identified in Brazil | https://phys.org/news/2026-12-virus-capable-destroying-citrus-canker.html
+- news | Phys.org | 2026-12-10 | Unprecedented permafrost landslides in the Northwest Territories: New clues to what triggered them | https://phys.org/news/2026-12-unprecedented-permafrost-landslides-northwest-territories.html
+- news | Phys.org | 2026-12-10 | Event cameras capture fast biological processes with less data | https://phys.org/news/2026-12-event-cameras-capture-fast-biological.html
+- news | Phys.org | 2026-12-10 | Do we need to rethink zero-alcohol product marketing? | https://phys.org/news/2026-12-rethink-alcohol-product.html
+- news | Phys.org | 2026-12-10 | How well do African countries support nature? A new UN index puts Benin second in the world | https://phys.org/news/2026-12-african-countries-nature-index-benin.html
+- news | Phys.org | 2026-12-10 | Rudolph isn't the only deer that glows: White-tailed deer glow under UV light | https://phys.org/news/2026-12-rudolph-isnt-deer-white-tailed.html
+- news | Phys.org | 2026-12-10 | Growing food on the moon and Mars could be harder than expected | https://phys.org/news/2026-12-food-moon-mars-harder.html
+- news | Phys.org | 2026-12-10 | Electron microscope produces images of an object the electrons have never seen using trick of quantum entanglement | https://phys.org/news/2026-12-electron-microscope-images-electrons-quantum.html
+- news | Phys.org | 2026-12-10 | New drone-based electromagnetic system detects hidden landslide hazards | https://phys.org/news/2026-12-drone-based-electromagnetic-hidden-landslide.html
+- news | Phys.org | 2026-12-10 | Mosaic nanoparticle vaccines show broad protection against coronaviruses | https://phys.org/news/2026-12-mosaic-nanoparticle-vaccines-broad-coronaviruses.html
+- news | Phys.org | 2026-12-10 | Entrepreneurs with 'foreign' names are choosing anonymity | https://phys.org/news/2026-12-entrepreneurs-foreign-anonymity.html
+- news | Phys.org | 2026-12-10 | Heat waves cause billions in economic damage—much of it out of sight | https://phys.org/news/2026-12-billions-economic-sight.html
 - news | Science (news) | 2026-12-09 | Small brains, big skills: How human ancestors butchered an elephant 2.6 million years ago | https://www.science.org/content/article/small-brains-big-skills-how-human-ancestors-butchered-elephant-2-6-million-years-ago
+- news | Science (news) | 2026-12-10 | Can injections of mitochondria combat aging and disease? Bold idea faces skepticism | https://www.science.org/content/article/can-injections-mitochondria-combat-aging-and-disease-bold-idea-faces-skepticism
+- news | Science (news) | 2026-12-10 | Did the 1977 ‘Russian flu’ really kill 700,000 people? | https://www.science.org/content/article/did-1977-russian-flu-really-kill-700-000-people
 - news | ScienceDaily top science | 2026-12-10 | AI uncovers hidden Ozempic side effects in 400,000 Reddit posts | https://www.sciencedaily.com/releases/2026/12/261209015451.htm
 - news | ScienceDaily top science | 2026-12-10 | Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench | https://www.sciencedaily.com/releases/2026/12/261208005148.htm
 - news | ScienceDaily top science | 2026-12-10 | A popular superfood could help fight vitamin B12 deficiency | https://www.sciencedaily.com/releases/2026/12/261209014632.htm

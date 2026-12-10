@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T15:16:23.531248+00:00",
- "newItems": 445,
+ "updated": "2026-12-10T20:48:33.749412+00:00",
+ "newItems": 411,
  "feeds": 105,
  "failing": 0,
  "results": [
@@ -43,7 +43,7 @@
    "section": "world",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
    "ok": true,
-   "entries": 56,
+   "entries": 54,
    "kept": 40,
    "error": null,
    "http": 200
@@ -384,8 +384,8 @@
    "section": "tech",
    "url": "https://hnrss.org/frontpage?points=200",
    "ok": true,
-   "entries": 13,
-   "kept": 13,
+   "entries": 9,
+   "kept": 9,
    "error": null,
    "http": 200
   },
@@ -428,7 +428,7 @@
    "section": "tech",
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
-   "entries": 933,
+   "entries": 935,
    "kept": 40,
    "error": null,
    "http": 200
@@ -846,8 +846,8 @@
    "section": "space",
    "url": "https://spacenews.com/feed/",
    "ok": true,
-   "entries": 13,
-   "kept": 13,
+   "entries": 14,
+   "kept": 14,
    "error": null,
    "http": 200
   },

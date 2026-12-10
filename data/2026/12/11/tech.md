@@ -1,17 +1,37 @@
-# tech — 2026-12-11 (Tokyo) — 55 items
+# tech — 2026-12-11 (Tokyo) — 112 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-10 | West Virginia Is Building America's Data-Center Dystopia | https://www.404media.co/west-virginia-is-building-americas-data-center-dystopia/
+- news | 404 Media | 2026-12-10 | Scientists Investigate Meaning of ;) and :3 In Study with Hundreds of People | https://www.404media.co/emoticon-study-kaomojis/
+- news | 404 Media | 2026-12-10 | Data Center Country | https://www.404media.co/data-center-country/
+- news | 404 Media | 2026-12-10 | PSA: 404 Media Hoodies & DOOM Code Shirts Back in Stock | https://www.404media.co/psa-404-media-hoodies-doom-code-shirts-back-in-stock/
+- news | 404 Media | 2026-12-10 | The Horsemen of the Attention Economy Apocalypse Want You Hooked on an Endless AI Slop Scroll | https://www.404media.co/perfect-intelligent-media/
+- news | 404 Media | 2026-12-10 | TIME's Person of the Year Is a Piracy Kingpin | https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/
 - news | Ars Technica | 2026-12-10 | Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog | https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/
+- news | Ars Technica | 2026-12-10 | The US needs rare earth minerals. This startup has a cleaner way to get them. | https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/
+- news | Ars Technica | 2026-12-10 | The 2027 Rivian R2 more than lives up to the hype | https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year/
+- news | Ars Technica | 2026-12-10 | Gemini Notebook upgrade promises 93% fewer hallucinations | https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/
+- news | Ars Technica | 2026-12-10 | Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser | https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/
+- news | Ars Technica | 2026-12-10 | Polymarket sues Utah, says gambling ban violates First Amendment speech rights | https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/
+- news | Ars Technica | 2026-12-10 | Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says. | https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/
 - blog | Google DeepMind blog | 2026-12-10 | AlphaFold Kinome: Mapping the internal wiring of the cell | https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
+- blog | Google DeepMind blog | 2026-12-10 | Accurate, robust transcription for real-world audio | https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/
+- news | Hacker News (200+ points) | 2026-12-07 | Raspberry Pi 5 sees suspend to RAM support | https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/
 - news | Hacker News (200+ points) | 2026-12-08 | Surviving the RAMpocalypse: swap, zram and zswap on Linux | https://blog.bosscher.ch/posts/linux_memory_hierarchy/
 - news | Hacker News (200+ points) | 2026-12-10 | Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation | https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW
 - news | Hacker News (200+ points) | 2026-12-10 | Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6) | https://www.fortiguard.com/psirt/FG-IR-26-290
 - news | Hacker News (200+ points) | 2026-12-10 | Cloudflare's forced withdrawal of 1.1.1.1 from Belgium | https://blog.cloudflare.com/1111-withdrawal-from-belgium/
 - news | Hacker News (200+ points) | 2026-12-10 | Danish nonprofit Facebook alternative passed its two-year user goal in two days | https://maccus.fr/en/theta-danish-social-network/
 - news | Hacker News (200+ points) | 2026-12-10 | GitHub Sponsors took a $1k fee on a $1k donation | https://hyperknot.com/blog/github-sponsors-fee-bug/
+- news | Hacker News (200+ points) | 2026-12-10 | Qwen-SVG | https://github.com/QwenLM/Qwen-SVG
+- news | Hacker News (200+ points) | 2026-12-10 | Gemini Transcribe 1 | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
+- news | Hacker News (200+ points) | 2026-12-10 | DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO | https://maccus.fr/en/deepseek-ipo-250-billion/
 - blog | Hugging Face blog | 2026-12-10 | Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations | https://huggingface.co/blog/evaleval-eu-ai-office
+- blog | Hugging Face blog | 2026-12-10 | Phonon TTS now speaks 15 languages | https://huggingface.co/blog/phonon-15-languages
+- blog | Hugging Face blog | 2026-12-10 | Accelerating Color’s beta development with open models | https://huggingface.co/blog/color-speech
 - blog | Hugging Face blog | 2026-12-10 | Training the next Olmo with Google Cloud TPUs | https://huggingface.co/blog/allenai/google-cloud-neurips
+- blog | Hugging Face blog | 2026-12-10 | The Open Data Behind Nemotron Models | https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models
+- news | MIT Technology Review | 2026-12-10 | Roundtables: What’s Working, What’s Changing, What’s Next in 2027 | https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/
 - news | MIT Technology Review | 2026-12-10 | The EV transition is coming. What happens to gas stations? | https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/
 - news | MIT Technology Review | 2026-12-10 | The Download: An AI doomsday forecast and the end of gas stations | https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/
 - blog | OpenAI news | 2026-12-10 | Honoring human rights defenders | https://openai.com/index/honoring-human-rights-defenders
@@ -21,6 +41,13 @@
 - news | TechCrunch | 2026-12-10 | Government immigration systems around the world exposed millions of people’s passports and travel data | https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/
 - news | TechCrunch | 2026-12-10 | Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers | https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/
 - news | TechCrunch | 2026-12-10 | Nscale’s Anthropic data center on hold as Nvidia’s austerity bites | https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/
+- news | TechCrunch | 2026-12-10 | Sunflower’s AI email app is designed to make your inbox a calmer place | https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/
+- news | TechCrunch | 2026-12-10 | Meta adds paid plan to Edits with more storage and higher AI limits | https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/
+- news | TechCrunch | 2026-12-10 | Muse now integrates with Adobe, HubSpot, and more business platforms | https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/
+- news | TechCrunch | 2026-12-10 | Instinct brings its AI agent to Google Messages with RCS support | https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/
+- news | TechCrunch | 2026-12-10 | Google updates its shopping protocol to let users buy directly from YouTube ads | https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/
+- news | TechCrunch | 2026-12-10 | Gemini in Chrome can now automatically apply saved AI skills | https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/
+- news | TechCrunch | 2026-12-10 | Allstate’s website is down again, while agents complain of continued outages | https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/
 - news | Techmeme | 2026-12-10 | Jensen Huang is set to appear before the House Permanent Select Committee on Intelligence for a closed-door hearing on Thursday, his third hearing in two weeks (David McCabe/New York Times) | https://www.techmeme.com/261210/p14#a261210p14
 - news | Techmeme | 2026-12-10 | A look at the NSA's history with encryption after the agency's AI warnings; companies should look past the NSA's advice to the options cryptographers trust most (Christopher Soghoian) | https://www.techmeme.com/261210/p15#a261210p15
 - news | Techmeme | 2026-12-10 | Amazon SVP Panos Panay says the company plans "a whole slew of new devices" over the coming years, including a push into mobile AI gadgets "for sure" in 2027 (Mark Gurman/Bloomberg) | https://www.techmeme.com/261210/p16#a261210p16
@@ -36,17 +63,44 @@
 - news | Techmeme | 2026-12-10 | EU governments and lawmakers reach a deal establishing a common legislative framework for the digital euro, ahead of a 12-month trial planned for H2 2027 (Bloomberg) | https://www.techmeme.com/261210/p26#a261210p26
 - news | Techmeme | 2026-12-10 | US national security officials warn frontier AI labs are developing potentially dangerous models in loosely secured Bay Area offices; some call them "reckless" (Axios) | https://www.techmeme.com/261210/p27#a261210p27
 - news | Techmeme | 2026-12-10 | The UK AISI releases drafts of its first three frontier AI best practices: monitor high-risk internal deployments, disclose R&D automation, and document risks (AI Security Institute) | https://www.techmeme.com/261210/p28#a261210p28
+- news | Techmeme | 2026-12-10 | Meta launches a $4.99/month Plus subscription for video editing app Edits, with 200GB of storage and higher AI usage, and a free Cloud tier with 10GB of storage (Aisha Malik/TechCrunch) | https://www.techmeme.com/261210/p34#a261210p34
+- news | Techmeme | 2026-12-10 | Sources: two US Cyber Command networks, used for internal purposes, were recently hacked by a foreign adversary; DoD took all software development work offline (NBC News) | https://www.techmeme.com/261210/p35#a261210p35
+- news | Techmeme | 2026-12-10 | Apple rolls out iPhone purchases with Managed Financing, starting with South Africa, including a Restricted Mode that blocks most apps if users miss a payment (Andrew Orr/AppleInsider) | https://www.techmeme.com/261210/p36#a261210p36
+- news | Techmeme | 2026-12-10 | Trump appears to confirm that the US will get a ~$10B fee from TikTok's US investors for the US' role in brokering the deal; sources: only $2.5B was paid so far (Dan Primack/Axios) | https://www.techmeme.com/261210/p37#a261210p37
+- news | Techmeme | 2026-12-10 | Google launches Gemini Transcribe 1 and Transcribe Live 1, using a new naming system for Gemini Audio, with higher accuracy and support for ~1,000 custom terms (Google) | https://www.techmeme.com/261210/p38#a261210p38
+- news | Techmeme | 2026-12-10 | Sources: the US Air Force restricted access to its software delivery platform, after AI startup American Intelligence said the platform uses Chinese-made code (Reuters) | https://www.techmeme.com/261210/p39#a261210p39
+- news | Techmeme | 2026-12-10 | Jensen Huang tells Congress that Nvidia plans to retain ownership of systems supplied to regional clouds, rather than sell them, giving it visibility into users (Michael Acton/Financial Times) | https://www.techmeme.com/261210/p40#a261210p40
+- news | Techmeme | 2026-12-10 | Jensen Huang tells the Intelligence Committee his affair and device handling "reflected poor judgment about security", and admits he held security clearances (CNBC) | https://www.techmeme.com/261210/p41#a261210p41
+- news | Techmeme | 2026-12-10 | Anthropic's Claude Duet agent exits research preview and is now available with no waitlist in over 150 countries for Pro, Max, Ultra, and Team subscribers (Claude) | https://www.techmeme.com/261210/p42#a261210p42
+- news | Techmeme | 2026-12-10 | Affirm wins FDIC approval for an industrial bank to take deposits and originate loans, set to open in July 2027; rivals Klarna and Block already have banks (MacKenzie Sigalos/CNBC) | https://www.techmeme.com/261210/p43#a261210p43
+- news | Techmeme | 2026-12-10 | Runlayer, which makes tools to monitor AI agents, raised a $90M Series B led by Iconiq at an $850M post-money valuation, bringing its total funding to $132M+ (Aaron Holmes/The Information) | https://www.techmeme.com/261210/p44#a261210p44
+- news | Techmeme | 2026-12-10 | Sources: Nscale is holding talks on urgently raising capital, including the option of selling its flagship West Virginia site, as its $35B IPO is delayed (Financial Times) | https://www.techmeme.com/261210/p45#a261210p45
+- news | Techmeme | 2026-12-10 | ZaiNar, which turns wireless networks into 3D spatial sensors for robots, raised a $190M Series A2 at a $3.5B post-money valuation, up from $1B+ in February (Chris Metinko/Axios) | https://www.techmeme.com/261210/p46#a261210p46
+- news | Techmeme | 2026-12-10 | Apple releases HomeView 27.3, adding support for third-party "conversational apps", which include AI chatbot apps like ChatGPT, Claude, and Gemini (Ryan Christoffel/9to5Mac) | https://www.techmeme.com/261210/p47#a261210p47
+- news | Techmeme | 2026-12-10 | Nasdaq plans to launch Latitude ATS, a trading venue for tokenized stocks, in Q2 2027; Cboe explores bringing its listed ETFs and stocks on chain with Ondo (Tanaya Macheel/CNBC) | https://www.techmeme.com/261210/p48#a261210p48
 - news | The Register | 2026-12-10 | E-tailer tied 2FA to an employee’s phone - then lost access to accounts after they quit | https://www.theregister.com/security/2026/12/10/e-tailer-tied-2fa-to-an-employees-phone-then-lost-access-to-accounts-after-they-quit/5315752
 - news | The Register | 2026-12-10 | MPs press datacenter lobby on water, sovereignty, and local community say | https://www.theregister.com/off-prem/2026/12/10/mps-press-datacenter-lobby-on-water-sovereignty-and-local-community-say/5315553
 - news | The Register | 2026-12-10 | Developer gives vintage Sun workstation a reason to boot again | https://www.theregister.com/os-platforms/2026/12/10/developer-gives-vintage-sun-workstation-a-reason-to-boot-again/5315597
 - news | The Register | 2026-12-10 | Next stop – the famous Dutch town of Aptio Setup Utility | https://www.theregister.com/offbeat/2026/12/10/next-stop-the-famous-dutch-town-of-aptio-setup-utility/5315280
 - news | The Register | 2026-12-10 | Panmnesia taps One Stop Systems to offer relief from RAMpocalypse with network-attached memory | https://www.theregister.com/systems/2026/12/10/panmnesia-taps-one-stop-systems-to-offer-relief-from-rampocalypse-with-network-attached-memory/5315726
+- news | The Register | 2026-12-10 | Frontier AI agents keep mum about past indiscretions | https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839
+- news | The Register | 2026-12-10 | Cisco Secure Email Gateway remote code execution vuln under active exploit, says CISA | https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861
 - news | The Verge | 2026-12-10 | Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs | https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals
 - news | The Verge | 2026-12-10 | How do you capture a data center? | https://www.theverge.com/tech/1048448/data-center-photography-stephen-voss
 - news | The Verge | 2026-12-10 | Xiaomi 18 boasts the best of the 18 Pro’s camera | https://www.theverge.com/tech/1053560/xiaomi-18-launch-china-cameras-specs-price
 - news | The Verge | 2026-12-10 | I wore Google’s trendy new AI glasses for a week | https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on
 - news | The Verge | 2026-12-10 | You can now ask Gemini for Home to remember things you might forget | https://www.theverge.com/tech/1053563/google-gemini-for-home-assistant-remember-saved-info
 - news | The Verge | 2026-12-10 | The Verge’s 2026 holiday gift guide for travelers | https://www.theverge.com/gadgets/1021917/best-gifts-for-travelers-2026
+- news | The Verge | 2026-12-10 | Logitech’s Pro X2 Superstrike is a great PC gaming gift that’s $50 off | https://www.theverge.com/gadgets/1053642/logitech-superstrike-mouse-pebblebee-hoto-deal-sale
+- news | The Verge | 2026-12-10 | YouTube’s new hub is all about books | https://www.theverge.com/streaming/1053585/youtube-books-section-launch
+- news | The Verge | 2026-12-10 | Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time | https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps
+- news | The Verge | 2026-12-10 | FCC Chair Brendan Carr indicates more China tech bans are coming | https://www.theverge.com/policy/1053752/fcc-brendan-carr-china-bans
+- news | The Verge | 2026-12-10 | Sony’s XM4C headphones are cheaper now than they were on Black Friday | https://www.theverge.com/gadgets/1053471/sony-wh-1000xm4c-noise-canceling-headphones-deal-sale
+- news | The Verge | 2026-12-10 | Cryptography for normies | https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai
+- news | The Verge | 2026-12-10 | Microsoft’s 25th anniversary Xbox Series X is available by invite again | https://www.theverge.com/gadgets/1053737/xbox-series-x-x25-25th-anniversary-translucent-console-invite-restock-availability
+- news | The Verge | 2026-12-10 | The Verge’s 2026 holiday gift guide for moms | https://www.theverge.com/gadgets/1021621/best-gifts-for-mom-2026
+- news | The Verge | 2026-12-10 | Google’s new Gemini transcription models are built right into the app | https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model
+- news | The Verge | 2026-12-10 | The FCC has failed to whack DJI’s latest mole | https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban
 - news | Wired | 2026-12-10 | My Go-To Travel Outfit From Comfrt Is Half-Price | https://www.wired.com/story/comfrt-airplane-mode-deal/
 - news | Wired | 2026-12-10 | The 12 Best Gifts for Music Lovers | https://www.wired.com/story/the-12-best-gifts-for-music-lovers/
 - news | Wired | 2026-12-10 | Best Bluetooth Speaker (2026): JBL, Sonos, Marshall, and More | https://www.wired.com/story/best-bluetooth-speakers/
@@ -56,3 +110,6 @@
 - news | Wired | 2026-12-10 | The Best Last-Minute Gifts You Can Get Delivered in Hours, Not Days | https://www.wired.com/gallery/uber-eats-last-minute-gifts/
 - news | Wired | 2026-12-10 | AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps | https://www.wired.com/story/flora-ai-ivy-agent/
 - news | Wired | 2026-12-10 | Warby Parker and Gentle Monster Intelligent Eyewear Review: Google Lens on Your Face | https://www.wired.com/review/warby-parker-and-gentle-monster-intelligent-eyewear-samsung-google/
+- news | Wired | 2026-12-10 | Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans | https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/
+- news | Wired | 2026-12-10 | Is Nvidia Too Big to Fail? | https://www.wired.com/story/uncanny-valley-podcast-is-nvidia-too-big-to-fail/
+- news | Wired | 2026-12-10 | The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model | https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/

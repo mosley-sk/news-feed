@@ -1,4 +1,4 @@
-# world — 2026-12-11 (Tokyo) — 105 items
+# world — 2026-12-11 (Tokyo) — 178 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-10 | Nvidia cuts Jensen Huang’s salary to $1: How will he get by? | https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by?traffic_source=rss
@@ -26,6 +26,31 @@
 - news | Al Jazeera | 2026-12-10 | Putin refuses to give timeline for ending Ukraine war | https://www.aljazeera.com/video/newsfeed/2026/12/10/putin-refuses-to-give-timeline-for-ending-ukraine-war?traffic_source=rss
 - news | Al Jazeera | 2026-12-10 | Why has Egypt raised petrol prices by 10 percent again? | https://www.aljazeera.com/news/2026/12/10/why-has-egypt-raised-petrol-prices-by-10-percent-again?traffic_source=rss
 - news | Al Jazeera | 2026-12-10 | Swedish academic deported by France, rejected by the UK: ‘It’s ridiculous’ | https://www.aljazeera.com/news/2026/12/10/swedish-academic-deported-by-france-rejected-by-the-uk-its-ridiculous?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | Deadly Russian air strike hits northern Ukraine shopping centre | https://www.aljazeera.com/video/newsfeed/2026/12/10/deadly-russian-air-strike-hits-northern-ukraine-shopping-centre?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | CENTCOM chief’s secret note shows how badly US got Iran war planning wrong | https://www.aljazeera.com/news-analysis/2026/12/10/centcom-chiefs-secret-note-reveals-how-us-got-iran-war-planning-all-wrong?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | UK blocks visitor visas for Eritreans over refusal to ‘take back’ deportees | https://www.aljazeera.com/news/2026/12/10/uk-blocks-visitor-visas-for-eritreans-over-refusal-to-take-back-deportees?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | Navi Pillay receives 2026 Nobel Peace Prize for human rights work | https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-sv-navi-pillay-nobel-peace-prize?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | Iran closes some schools to save energy as Rubio defends US pressure | https://www.aljazeera.com/news/2026/12/10/iran-closes-some-schools-to-save-energy-as-rubio-defends-us-pressure?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | Trump says US will extend trade truce with China | https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | Trump says Eisenkot will ‘be excellent’ shortly before Israeli govt vote | https://www.aljazeera.com/news/2026/12/10/trump-says-eisenkot-will-be-excellent-shortly-before-israeli-govt-vote?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | AfD leader joins talks with state premiers for first time | https://www.aljazeera.com/video/newsfeed/2026/12/10/afd-leader-joins-talks-with-state-premiers-for-first-time?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | Eisenkot addresses Knesset ahead of confidence vote to unseat Netanyahu | https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | Trump signs new US crime orders after fatal beating of Chinese immigrant | https://www.aljazeera.com/news/2026/12/10/trump-signs-new-us-crime-orders-after-fatal-beating-of-chinese-immigrant?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | What happens if the UN is left without a leader? | https://www.aljazeera.com/opinions/2026/12/10/what-happens-if-the-un-is-left-without-a-leader?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | ‘Gap is being filled’: Canada’s Carney to launch foreign spy service | https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | Gulf economies signal ‘business as usual’ despite regional storm clouds | https://www.aljazeera.com/news/2026/12/10/gulf-economies-signal-business-as-usual-despite-regional-storm-clouds?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | Hundreds of Papuans protest in Indonesia, call for independence referendum | https://www.aljazeera.com/news/2026/12/10/hundreds-of-papuans-protest-in-indonesia-call-for-independence-referendum?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | What’s the impact of renewed violence in Somalia? | https://www.aljazeera.com/video/inside-story/2026/12/10/whats-the-impact-of-renewed-violence-in-somalia?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | How an expired surveillance law became a defining fight in US Congress | https://www.aljazeera.com/news/2026/12/10/how-an-expired-surveillance-law-became-a-defining-fight-in-us-congress?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | Residents of Saddam Hussein’s birthplace return home after long Iraq exile | https://www.aljazeera.com/news/2026/12/10/residents-of-saddam-husseins-birthplace-return-home-after-long-iraq-exile?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | Putin’s year-end news conference: What are the key takeaways? | https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | Trump speaks to Xi about murder of Chinese immigrant on NYC subway | https://www.aljazeera.com/video/newsfeed/2026/12/10/trump-speaks-to-xi-about-murder-of-chinese-immigrant-on-nyc-subway?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | UK considers extending BBC licence fee to streaming-only viewers | https://www.aljazeera.com/video/newsfeed/2026/12/10/uk-considers-extending-bbc-licence-fee-to-streaming-only-viewers?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | Palestinian teenager buried after Israel returns body held for a year | https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-sv-palestinian-teenager-body-returned-israel-west-bank?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | Women in Yemen face growing hardship as war rages on | https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu | https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | Who is Israel’s new prime minister, Gadi Eisenkot? | https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | Sindarov beats Gukesh to become world chess champion | https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-clip-javokhir-sindarov-world-chess-champion?traffic_source=rss
 - news | BBC Asia | 2026-12-10 | As Canada welcomes Indian PM Modi, Sikh activists say they feel abandoned | https://www.bbc.co.uk/news/articles/cry8623g8208o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-10 | Militarised and fractured: 20 years of Mexico's drug war | https://www.bbc.co.uk/news/articles/ck4gn8yd39qpo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-10 | Elephants join search for Indian tiger on the loose for six days | https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss
@@ -36,7 +61,12 @@
 - news | BBC World | 2026-12-10 | Data of 1.7 million passengers stolen in Singapore Changi airport hack | https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-10 | ChatGPT spots man is having stroke in chat about tech support | https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-10 | Nigeria demands justice after citizen is shot dead by South African police | https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-10 | Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end | https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-10 | New York City Mayor Mamdani apologised for response to subway attack, community leaders say | https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-10 | How much crime is there on the New York City subway? | https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-10 | Canada has been quietly building its first ever foreign spy service, Carney says | https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-10 | Ukrainian strike on Russian city of Taganrog kills 14, authorities say | https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-10 | AI firms want Australia to change copyright laws - artists are crying foul | https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-10 | What role did ChatGPT play in Canadian school shooting? | https://www.dw.com/en/what-role-did-chatgpt-play-in-canadian-school-shooting/a-80184856?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-10 | How Russia's war against Ukraine is changing life in Kaliningrad | https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-10 | EU reaches key agreement on digital euro | https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-world-4025-rdf
@@ -66,7 +96,25 @@
 - news | France 24 | 2026-12-10 | Spanish police suspect Morocco government role in Ceuta border surge | https://www.france24.com/en/europe/20261210-spanish-police-suspect-morocco-government-role-in-ceuta-border-surge
 - news | France 24 | 2026-12-10 | As sexual tourism grows, Japanese lawmakers seek to change prostitution law | https://www.france24.com/en/tv-shows/focus/20261210-as-sexual-tourism-grows-japanese-lawmakers-seek-to-change-prostitution-law
 - news | France 24 | 2026-12-10 | 'Perhaps the most polluted place on Earth': Greenpeace Africa on Ghana's Agbogbloshie | https://www.france24.com/en/tv-shows/perspective/20261210-perhaps-the-most-polluted-place-on-earth-greenpeace-africa-on-ghana-s-agbogbloshie
+- news | France 24 | 2026-12-10 | Star soprano Pretty Yende on opera, fashion and life's many seasons | https://www.france24.com/en/tv-shows/arts24/20261210-star-soprano-pretty-yende-on-opera-fashion-and-life-s-many-seasons
+- news | France 24 | 2026-12-10 | REPLAY: S. African judge Navi Pillay receives Nobel Peace Prize in Oslo | https://www.france24.com/en/video/20261210-replay-s-african-judge-navi-pillay-receives-nobel-peace-prize-in-oslo
+- news | France 24 | 2026-12-10 | The Little Black Dress: From shopgirls, to Coco Chanel, to Diana's revenge | https://www.france24.com/en/tv-shows/entre-nous/20261210-the-little-black-dress-from-shopgirls-to-coco-chanel-to-diana-s-revenge
+- news | France 24 | 2026-12-10 | Israel: 'Strange coalition of different ideologies and political outlooks across political spectrum' | https://www.france24.com/en/israel-strange-coalition-of-different-ideologies-and-political-outlooks-across-political-spectrum
+- news | France 24 | 2026-12-10 | France hard-left leader faces fresh antisemitism allegations | https://www.france24.com/en/video/20261210-france-hard-left-leader-faces-fresh-antisemitism-allegations
+- news | France 24 | 2026-12-10 | Fighting shows no sign of subsiding in Ethiopia's Tigray and Amhara regions | https://www.france24.com/en/video/20261210-fighting-shows-no-sign-of-subsiding-in-ethiopia-s-tigray-and-amhara-regions
+- news | France 24 | 2026-12-10 | Putin takes questions on Ukraine war at annual press conference and phone-in | https://www.france24.com/en/video/20261210-putin-takes-questions-on-ukraine-war-at-annual-press-conference-and-phone-in
+- news | France 24 | 2026-12-10 | Europe weighs renewed cooperation with Niger, Mali and Burkina Faso | https://www.france24.com/en/video/20261210-europe-weighs-renewed-cooperation-with-niger-mali-and-burkina-faso
+- news | France 24 | 2026-12-10 | Israel: 'Secular, religious, Jews, Arabs, ultra-Orthodox, left & right-wingers all sitting together' | https://www.france24.com/en/secular-religious-jews-arabs-ultra-orthodox-left-and-right-wingers-all-sitting-together
+- news | France 24 | 2026-12-10 | Nobel Peace Prize laureate Pillay says living through apartheid taught her change is possible | https://www.france24.com/en/video/20261210-nobel-peace-prize-laureate-pillay-says-living-through-apartheid-taught-her-change-is-possible
+- news | France 24 | 2026-12-10 | Putin declines to give timeline to end Ukraine war at annual end-of-year news conference | https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference
+- news | France 24 | 2026-12-10 | Artificial Intelligence: World entering ‘new age’ of warfare, says Macron | https://www.france24.com/en/video/20261210-artificial-intelligence-world-entering-new-age-of-warfare-says-macron
+- news | France 24 | 2026-12-10 | REPLAY: Israel’s Eisenkot addresses Knesset ahead of vote on new govt | https://www.france24.com/en/video/20261210-replay-israel-s-eisenkot-addresses-knesset-ahead-of-vote-on-new-govt
+- news | France 24 | 2026-12-10 | Small, fast and cheap: Why Russia's new weapons pose a growing threat to Ukraine | https://www.france24.com/en/tv-shows/the-observers/20261210-small-fast-cheap-russia-new-weapons-growing-threat-ukraine
+- news | France 24 | 2026-12-10 | ACROSS AFRICA | New Jack City's Mario Van Peebles tours the Old Continent | https://www.france24.com/en/across-africa-new-jack-city-s-mario-van-peebles-tours-the-old-continent
+- news | France 24 | 2026-12-10 | New era for Israel? Eisenkot's bid to break with the Netanyahu years | https://www.france24.com/en/tv-shows/the-debate/20261210-new-era-for-israel-eisenkot-s-bid-to-break-with-the-netanyahu-years
+- news | France 24 | 2026-12-10 | Iran war: Elon Musk’s Starlink found in Iranian military hands, FRANCE 24 reveals | https://www.france24.com/en/tv-shows/truth-or-fake/20261210-iran-war-elon-musk-s-starlink-found-in-iranian-military-hands-france-24-reveals
 - news | NPR World | 2026-12-09 | The world's billionaires are getting richer. What does that mean for everyone else? | https://www.npr.org/2026/12/09/nx-s1-6069618/global-billionaires-wealth-ubs-report-2026
+- news | NPR World | 2026-12-10 | Why Princess Diana's beloved revenge dress sold for $7.2 million | https://www.npr.org/2026/12/10/nx-s1-6070767/princess-diana-revenge-dress-auction-sothebys
 - news | NPR World | 2026-12-10 | What to know about Israel's new government | https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government
 - news | NPR World | 2026-12-10 | GOP leaders at odds on how to fund government. And, Israel to swear in a new government | https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel
 - news | NPR World | 2026-12-10 | Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference | https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference
@@ -85,6 +133,15 @@
 - news | New York Times World | 2026-12-10 | Here’s the latest. | https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/heres-the-latest
 - news | New York Times World | 2026-12-10 | Who could be in the new Israeli government? | https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/israel-new-government-coalition-who
 - news | New York Times World | 2026-12-10 | Live Updates: Israel’s Parliament to Vote on New Government That Would Oust Netanyahu | https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government
+- news | New York Times World | 2026-12-10 | Hunt for an Escaped Tiger Transfixes India | https://www.nytimes.com/2026/12/10/world/asia/tiger-south-india-search.html
+- news | New York Times World | 2026-12-10 | Danish Network Coerced the Man It Pranked in TV Show, Inquiry Finds | https://www.nytimes.com/2026/12/10/world/europe/denmark-bullying-rasmus-show.html
+- news | New York Times World | 2026-12-10 | Lawmaker From Netanyahu’s Party Calls on Him to Resign | https://www.nytimes.com/2026/12/10/world/middleeast/lawmaker-from-netanyahus-party-calls-on-him-to-resign.html
+- news | New York Times World | 2026-12-10 | Oscillating between vitriol and pathos, Netanyahu delivers what may be his last speech as prime minister. | https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/oscillating-between-vitriol-and-pathos-netanyahu-delivers-what-may-be-his-last-speech-as-prime-minister
+- news | New York Times World | 2026-12-10 | Yair Golan Could Replace Itamar Ben-Gvir in Israel’s New Government | https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-eisenkot-golan.html
+- news | New York Times World | 2026-12-10 | Canada Will Create Its First Foreign Spy Agency, Carney Says | https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html
+- news | New York Times World | 2026-12-10 | Twin Drone Attacks in Colombia Signal Growing Targeting of Cities | https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html
+- news | New York Times World | 2026-12-10 | The Year’s Best Performances | https://www.nytimes.com/2026/12/10/world/the-best-performances-2026-gadi-eisenkot.html
+- news | New York Times World | 2026-12-10 | Read Gadi Eisenkot’s Speech to Israel’s Parliament | https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html
 - news | The Economist: The world this week | 2026-12-10 | Cartoon: Donald Trump’s ballroom | https://www.economist.com/the-world-this-week/2026/12/10/cartoon-donald-trumps-ballroom
 - news | The Economist: The world this week | 2026-12-10 | Business | https://www.economist.com/the-world-this-week/2026/12/10/business
 - news | The Economist: The world this week | 2026-12-10 | Politics | https://www.economist.com/the-world-this-week/2026/12/10/politics
@@ -103,6 +160,22 @@
 - news | The Guardian World | 2026-12-10 | Dolly Alderton rumoured to be adapting Jane Austen’s Emma after Pride and Prejudice success | https://www.theguardian.com/books/2026/dec/10/dolly-alderton-rumour-adapting-jane-austen-emma
 - news | The Guardian World | 2026-12-10 | Israel’s parliament to vote on new government with Eisenkot poised to replace Netanyahu as PM – live | https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates
 - news | The Guardian World | 2026-12-10 | BBC warns MPs of ‘spiral of decline’ without new funding deal | https://www.theguardian.com/media/2026/dec/10/bbc-warns-mps-of-spiral-of-decline-without-new-funding-deal
+- news | The Guardian World | 2026-12-10 | Palestine Action activists’ sentencing corrupts the definition of terrorism, court told | https://www.theguardian.com/uk-news/2026/dec/10/palestine-action-activists-sentencing-corrupts-the-definition-of-terrorism-court-told
+- news | The Guardian World | 2026-12-10 | Man who slapped French billionaire says: ‘Je ne regrette rien’ | https://www.theguardian.com/world/2026/dec/10/michel-bosio-regret-nothing-slapped-french-billionaire-vincent-bollore
+- news | The Guardian World | 2026-12-10 | AfD’s Ulrich Siegmund joins Germany’s 16 state leaders at meeting led by Merz | https://www.theguardian.com/world/2026/dec/10/afd-ulrich-siegmund-germany-state-leaders-meeting-merz
+- news | The Guardian World | 2026-12-10 | Healey refuses to pledge public sector pay rises in line with inflation next year | https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year
+- news | The Guardian World | 2026-12-10 | France to spend €100bn on nuclear power as EDF gives projects green light | https://www.theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light
+- news | The Guardian World | 2026-12-10 | Foreign prison officers in England and Wales to keep jobs as government steps in | https://www.theguardian.com/society/2026/dec/10/overseas-prison-officers-england-wales-keep-jobs
+- news | The Guardian World | 2026-12-10 | Mosquitoes more attracted to ‘less responsible’ people at festivals, study says | https://www.theguardian.com/environment/2026/dec/10/mosquitoes-more-attracted-less-responsible-festivals-beer-bed
+- news | The Guardian World | 2026-12-10 | Simeon Barclay wins Turner prize with exploration of masculinity, memory and M62 | https://www.theguardian.com/artanddesign/2026/dec/10/simeon-barclay-wins-turner-prize
+- news | The Guardian World | 2026-12-10 | US ends temporary protected status for eligible Lebanese people | https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended
+- news | The Guardian World | 2026-12-10 | Canada launches first foreign spy agency ‘to determine own destiny’ | https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency
+- news | The Guardian World | 2026-12-10 | Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed | https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed
+- news | The Guardian World | 2026-12-10 | After three decades and two comebacks, is this the end of Netanyahu’s political career? | https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics
+- news | The Guardian World | 2026-12-10 | Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu | https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu
 - official | UN News | 2026-12-10 | Myanmar: Families turn to opium cultivation as poverty and displacement deepen | https://news.un.org/feed/view/en/story/2026/12/1168973
 - official | UN News | 2026-12-10 | ‘Stand with children’: UNICEF launches $7.63 billion appeal for 2027 | https://news.un.org/feed/view/en/story/2026/12/1168972
 - official | UN News | 2026-12-10 | ‘You can be anyone you want to be’: Forced to marry at 14, Malawian woman reclaims her future | https://news.un.org/feed/view/en/story/2026/12/1168960
+- official | UN News | 2026-12-10 | South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties | https://news.un.org/feed/view/en/story/2026/12/1168980
+- official | UN News | 2026-12-10 | ‘A minister of water without water’: UN conference closes with call for action, not just talk | https://news.un.org/feed/view/en/story/2026/12/1168977
+- official | UN News | 2026-12-10 | Security Council LIVE: Afghanistan in the spotlight | https://news.un.org/feed/view/en/story/2026/12/1168975

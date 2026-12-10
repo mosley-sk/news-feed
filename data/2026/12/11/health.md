@@ -1,4 +1,4 @@
-# health — 2026-12-11 (Tokyo) — 36 items
+# health — 2026-12-11 (Tokyo) — 71 items
 # kind | source | published | title | link
 
 - news | Medical Xpress | 2026-12-10 | New skin map could hold the key to curative eczema and psoriasis treatments | https://medicalxpress.com/news/2026-12-skin-key-curative-eczema-psoriasis.html
@@ -24,6 +24,36 @@
 - news | Medical Xpress | 2026-12-10 | Major depressive disorder: A break between the heart and the brain | https://medicalxpress.com/news/2026-12-major-depressive-disorder-heart-brain.html
 - news | Medical Xpress | 2026-12-10 | Pharmacists asked more questions—few customers referred for care | https://medicalxpress.com/news/2026-12-pharmacists-customers.html
 - news | Medical Xpress | 2026-12-10 | Study finds calcineurin inhibitors reduce proteinuria in genetic podocytopathies | https://medicalxpress.com/news/2026-12-calcineurin-inhibitors-proteinuria-genetic-podocytopathies.html
+- news | Medical Xpress | 2026-12-10 | Clinical trial tests deep brain stimulation for speech, cognitive function in Parkinson's disease | https://medicalxpress.com/news/2026-12-clinical-trial-deep-brain-speech.html
+- news | Medical Xpress | 2026-12-10 | One-time gene therapy treatment could reduce need for daily medication in children living with HIV | https://medicalxpress.com/news/2026-12-gene-therapy-treatment-daily-medication.html
+- news | Medical Xpress | 2026-12-10 | Why scary movies make your heart race | https://medicalxpress.com/news/2026-12-scary-movies-heart.html
+- news | Medical Xpress | 2026-12-10 | Study links maternal diet to offspring's long-term gut and brain health | https://medicalxpress.com/news/2026-12-links-maternal-diet-offspring-term.html
+- news | Medical Xpress | 2026-12-10 | Pregnancy boosts resting metabolism by 16% | https://medicalxpress.com/news/2026-12-pregnancy-boosts-resting-metabolism.html
+- news | Medical Xpress | 2026-12-10 | New study uncovers potential weakness in drug-resistant myeloma | https://medicalxpress.com/news/2026-12-uncovers-potential-weakness-drug-resistant.html
+- news | Medical Xpress | 2026-12-10 | The supply challenge behind cancer theranostics | https://medicalxpress.com/news/2026-12-cancer-theranostics.html
+- news | Medical Xpress | 2026-12-10 | Pill designed to remove radioactive metals well tolerated in first human trial | https://medicalxpress.com/news/2026-12-pill-radioactive-metals-tolerated-human.html
+- news | Medical Xpress | 2026-12-10 | Optimism about digital health is rising, but fewer health care professionals see benefits in practice, research reveals | https://medicalxpress.com/news/2026-12-optimism-digital-health-professionals-benefits.html
+- news | Medical Xpress | 2026-12-10 | Why a common virus raises nose cancer risk in some people: Study offers clues | https://medicalxpress.com/news/2026-12-common-virus-nose-cancer-people.html
+- news | Medical Xpress | 2026-12-10 | One in every 20 pregnant women in England experience serious illness or complications—with widening inequalities | https://medicalxpress.com/news/2026-12-pregnant-women-england-illness-complications.html
+- news | Medical Xpress | 2026-12-10 | Parkinson's has a hidden side: Can brain cells help us decode it? | https://medicalxpress.com/news/2026-12-parkinson-hidden-side-brain-cells.html
+- news | Medical Xpress | 2026-12-10 | Posts about alcohol-free beverages could make young adults want to drink | https://medicalxpress.com/news/2026-12-alcohol-free-beverages-young-adults.html
+- news | Medical Xpress | 2026-12-10 | Chronic diabetic foot wounds may cycle indefinitely through healing stages | https://medicalxpress.com/news/2026-12-chronic-diabetic-foot-wounds-indefinitely.html
+- news | Medical Xpress | 2026-12-10 | Daily experiences and neighborhood conditions show distinct links to mental and cardiometabolic health | https://medicalxpress.com/news/2026-12-daily-neighborhood-conditions-distinct-links.html
+- news | Medical Xpress | 2026-12-10 | Your family health history could help protect your future | https://medicalxpress.com/news/2026-12-family-health-history-future.html
+- news | Medical Xpress | 2026-12-10 | Guideline update reveals men and women have different cardiovascular disease risk factors | https://medicalxpress.com/news/2026-12-guideline-reveals-men-women-cardiovascular.html
+- news | Medical Xpress | 2026-12-10 | Individual neurons may track best options in real time as brain tackles complex problems | https://medicalxpress.com/news/2026-12-individual-neurons-track-options-real.html
+- news | Medical Xpress | 2026-12-10 | Updated guideline emphasizes primary prevention of heart disease, stroke across the life course | https://medicalxpress.com/news/2026-12-guideline-emphasizes-primary-heart-disease.html
+- news | Medical Xpress | 2026-12-10 | Partying hard may lead to more mosquito bites | https://medicalxpress.com/news/2026-12-partying-hard-mosquito.html
+- news | Medical Xpress | 2026-12-10 | Excess weight can worsen prostate cancer surgery outcomes | https://medicalxpress.com/news/2026-12-excess-weight-worsen-prostate-cancer.html
+- news | Medical Xpress | 2026-12-10 | Map of brain's 'dimmer switches' could chart a path to better mental health treatments | https://medicalxpress.com/news/2026-12-brain-dimmer-path-mental-health.html
+- news | Medical Xpress | 2026-12-10 | Study offers new clues to who is improving in suicide treatment and who needs more help | https://medicalxpress.com/news/2026-12-clues-suicide-treatment.html
+- news | Medical Xpress | 2026-12-10 | The brain's balancing act may explain how it rewires itself as it learns | https://medicalxpress.com/news/2026-12-brain-rewires.html
+- news | Medical Xpress | 2026-12-10 | Study: AI can connect people to much-needed HIV health care | https://medicalxpress.com/news/2026-12-ai-people-hiv-health.html
+- news | Medical Xpress | 2026-12-10 | Umbilical cord milking shows no clear benefit against death or brain injury in newborns needing resuscitation | https://medicalxpress.com/news/2026-12-umbilical-cord-benefit-death-brain.html
+- news | Medical Xpress | 2026-12-10 | New standard improves meta-analyses of event-time data | https://medicalxpress.com/news/2026-12-standard-meta-analyses-event.html
+- news | Medical Xpress | 2026-12-10 | Drug works against brain tumors in HER2-low patients | https://medicalxpress.com/news/2026-12-drug-brain-tumors-her2-patients.html
+- news | Medical Xpress | 2026-12-10 | Genetic prediction tools may fail some ancestry groups | https://medicalxpress.com/news/2026-12-genetic-tools-ancestry-groups.html
+- news | Medical Xpress | 2026-12-10 | Why support matters after a stroke or serious heart event | https://medicalxpress.com/news/2026-12-heart-event.html
 - journal | Nature Medicine | 2026-12-10 | Targeting inflammation to intercept lung precancers | https://www.nature.com/articles/s41591-026-04753-4
 - journal | Nature Medicine | 2026-12-10 | IL-1β-neutralizing antibody canakinumab for lung precancer interception: phase 2 Can-Prevent-Lung trial interim results | https://www.nature.com/articles/s41591-026-04780-1
 - journal | Nature Medicine | 2026-12-10 | Single-cell and spatial transcriptomic atlas of skin pathological niches | https://www.nature.com/articles/s41591-026-04738-3
@@ -32,8 +62,13 @@
 - news | STAT News | 2026-12-10 | STAT+: Pharmalittle: We’re reading about Sanofi R&D cuts, a Novartis CAR-T controversy, and more | https://www.statnews.com/pharmalot/2026/12/10/sanofi-cutting-research-programs-novartis-car-t-controversy/?utm_campaign=rss
 - news | STAT News | 2026-12-10 | STAT+: Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers | https://www.statnews.com/2026/12/10/ai-regulation-jared-seehafer-interview-glp1-marketing-health-tech/?utm_campaign=rss
 - news | STAT News | 2026-12-10 | STAT+: Voyager Therapeutics’ Alzheimer’s drug fails amid tau momentum | https://www.statnews.com/2026/12/10/voyager-therapeutics-alzheimers-drug-fails-amid-tau-momentum/?utm_campaign=rss
+- news | STAT News | 2026-12-10 | STAT+: Biotech’s year of magical thinking held paradoxes and volatility | https://www.statnews.com/2026/12/10/biotechs-year-of-magical-thinking-held-paradoxes-and-volatility/?utm_campaign=rss
+- news | STAT News | 2026-12-10 | STAT+: Democrats to target insurance execs | https://www.statnews.com/2026/12/10/democrats-health-insurer-hearings-medicare-for-all-government-shutdown/?utm_campaign=rss
+- news | STAT News | 2026-12-10 | STAT+: Warren Buffett called health care an economic ‘tapeworm.’ He couldn’t stop it | https://www.statnews.com/2026/12/10/warren-buffett-healthcare-costs-joint-project-dimon-bezos-haven/?utm_campaign=rss
+- news | STAT News | 2026-12-10 | Preventing heart disease means acting across a lifetime, guidelines say in a major shift | https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/?utm_campaign=rss
 - news | ScienceDaily top health | 2026-12-10 | Scientists discover a hidden switch that could shut down arthritis pain | https://www.sciencedaily.com/releases/2026/12/261209060255.htm
 - news | ScienceDaily top health | 2026-12-10 | Tiny magnets implanted in muscles could make prosthetic hands feel real | https://www.sciencedaily.com/releases/2026/12/261208005152.htm
 - news | ScienceDaily top health | 2026-12-10 | The secret to better brain stimulation may be all in the timing | https://www.sciencedaily.com/releases/2026/12/261208005153.htm
 - news | ScienceDaily top health | 2026-12-10 | Scientists link popular childhood foods to anxiety, aggression, and hyperactivity | https://www.sciencedaily.com/releases/2026/12/261208005155.htm
 - news | ScienceDaily top health | 2026-12-10 | Scientists discover a way to kill cancer cells by making them consume more sugar | https://www.sciencedaily.com/releases/2026/12/261209060300.htm
+- preprint | medRxiv (all) | 2026-12-10 | AI facial phenotyping informs variant classification in syndromic inborn errors of immunity | https://www.medrxiv.org/content/10.64898/2026.12.08.26369484v1?rss=1

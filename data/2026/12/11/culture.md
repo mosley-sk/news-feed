@@ -1,4 +1,4 @@
-# culture — 2026-12-11 (Tokyo) — 47 items
+# culture — 2026-12-11 (Tokyo) — 88 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-10 | Is ChatGPT down? What OpenAI has confirmed | https://mashable.com/tech/chatgpt-down-openai-confirms-issues
@@ -28,11 +28,32 @@
 - news | Mashable | 2026-12-10 | Last chance to pick up Sony WH-CH730N headphones at Black Friday price — save over $80 | https://mashable.com/tech/dec-10-sony-wh-ch730n-headphones-deal
 - news | Mashable | 2026-12-10 | The Lego Pokémon Smart Play: Charizard vs. Jolteon Ultimate Battle is down to its best-ever price — save $23.99 | https://mashable.com/life/dec-10-lego-pokemon-smart-play-charizard-vs-jolteon-ultimate-battle-deal
 - news | Mashable | 2026-12-10 | Magic: The Gatherings Secrets of Strixhaven Play Booster Box is well under market price — save $30 | https://mashable.com/life/dec-10-magic-the-gathering-secrets-of-strixhaven-play-booster-box-deal
+- news | Mashable | 2026-12-10 | I found the best way to watch the NFL (and its not the main broadcast) | https://mashable.com/climate-change/why-prime-vision-is-the-best-way-to-watch-football
 - news | Mashable | 2026-12-10 | Amazon has launched a huge flash sale with cheap stocking stuffers: Shop deals starting at $0.10 | https://mashable.com/tech/amazon-flash-sale-stocking-stuffers-2026
 - news | Mashable | 2026-12-10 | A24s The Land of Nod trailer finds a town plagued by night terrors | https://mashable.com/entertainment/a24-the-land-of-nod-trailer
 - news | Mashable | 2026-12-10 | Ads turn chatbot transcripts with kids into alarming videos | https://mashable.com/tech/ai-chatbot-child-safety-video
 - news | Mashable | 2026-12-10 | Pokémon’s Plushpalooza is back with plushies, squishmallows, and sitting cuties: See the lineup | https://mashable.com/life/pokemon-plushpalooza-2026-plushies-squishmallows-sitting-cuties-how-to
 - news | Mashable | 2026-12-10 | The latest Paramount+ streaming deal is better than Black Friday: How to save 50% with code | https://mashable.com/climate-change/dec-10-paramount-plus-streaming-deal
+- news | Mashable | 2026-12-10 | Bose QuietComfort Ultra 2nd Gen headphones are $100 off on Amazon — matches Black Friday discount | https://mashable.com/tech/dec-10-bose-quietcomfort-ultra-2nd-gen-deal
+- news | Mashable | 2026-12-10 | The Kodak PixPro FZ45 digital camera is on sale for under $95, and it arrives before Christmas | https://mashable.com/tech/dec-10-kodak-pixpro-fx45-deal
+- news | Mashable | 2026-12-10 | This Hisense 75-inch U8 ULED 4K TV is marked down to its best price of 2026: Save $798 at Amazon | https://mashable.com/tech/dec-10-hisense-75-inch-u8-uled-4k-tv-deal
+- news | Mashable | 2026-12-10 | The Ninja Luxe Café hits its lowest price of 2026: Save $230 with Amazons end-of-year deal | https://mashable.com/life/dec-10-ninja-cafe-luxe-coffee-machine-deal
+- news | Mashable | 2026-12-10 | Serial killer boyfriends and collectible books: What well be reading in 2027, according to Amazon | https://mashable.com/life/amazon-books-reading-trends-2027
+- news | Mashable | 2026-12-10 | Apple iPhone settlement: Youre running out of time to file a claim | https://mashable.com/tech/apple-iphone-settlement-deadline-siri-ai
+- news | Mashable | 2026-12-10 | Pokémon TCG Pitch Black booster bundles are 25% off in Amazons year-end sale: Save over $17 | https://mashable.com/life/dec-10-pokemon-pitch-black-booster-bundle-deal
+- news | Mashable | 2026-12-10 | The Pokémon TCG 30th Celebration Poster Collection is under $41 on Amazon (19% off) | https://mashable.com/life/dec-10-pokemon-tcg-30th-celebration-poster-collection-deal
+- news | Mashable | 2026-12-10 | A Knight of the Seven Kingdoms Season 2 teaser promises more adorable bickering between Dunk and Egg | https://mashable.com/entertainment/a-knight-of-the-seven-kingdoms-season-2-teaser
+- news | Mashable | 2026-12-10 | Alert the press: We found the Sony XM4C headphones for even cheaper than Black Friday | https://mashable.com/tech/dec-10-sony-xm4c-headphones-deal
+- news | Mashable | 2026-12-10 | T-Mobile is giving away the Apple iPhone for free — how to claim | https://mashable.com/tech/free-apple-iphone-deal
+- news | Mashable | 2026-12-10 | YouTube now supports 3D video uploads for Apple users | https://mashable.com/tech/youtube-support-3d-videos-iphone-apple-vision-pro-headsets
+- news | Mashable | 2026-12-10 | Sharks colorful new hair dryer has a funky, travel-friendly design thats made to go viral | https://mashable.com/travel/shark-jet-dual-voltage-travel-hair-dryer-announcement-price
+- news | Mashable | 2026-12-10 | YouTube enters a new chapter with a dedicated Books hub | https://mashable.com/life/youtube-books-hub
+- news | Mashable | 2026-12-10 | The Pokémon TCG 30th Celebration Binder Collection is over $10 off at Amazon: Shop now before it sells out | https://mashable.com/life/dec-10-pokemon-30th-celebration-binder-collection-deal
+- news | Mashable | 2026-12-10 | Horny holiday alert: A Heated Rivalry Christmas movie is coming to theaters | https://mashable.com/entertainment/heated-rivalry-christmas-special
+- news | Mashable | 2026-12-10 | Time names Anthropic CEO Dario Amodei its 2026 Person of the Year. Why? | https://mashable.com/tech/dario-amodei-time-person-of-the-year-2026
+- news | Mashable | 2026-12-10 | Apple just got a patent for an all-glass iPhone design | https://mashable.com/tech/apple-patent-all-glass-iphone-design
+- news | Mashable | 2026-12-10 | Threads is getting its own version of Close Friends | https://mashable.com/life/threads-friends-close-friends-how-it-works
+- news | Mashable | 2026-12-10 | The iPhone Duo might be back in stock, just in time for the holiday season | https://mashable.com/tech/iphone-duo-back-in-stock-holiday-season
 - news | Polygon | 2026-12-10 | Control Resonant’s Biggest Update Yet Is Officially Here — and It’s Free | https://www.polygon.com/control-resonant-big-update-free-demo/
 - news | Polygon | 2026-12-10 | Dune: Part Three Debuts With the Lowest Review Scores in the Trilogy | https://www.polygon.com/dune-part-three-lowest-critic-reviews/
 - news | Polygon | 2026-12-10 | Did Rahul Kohli give the best game performance of the year? | https://www.polygon.com/video/did-rahul-kohli-give-the-best-game-performance-of-the-year/
@@ -43,8 +64,28 @@
 - news | Polygon | 2026-12-10 | Dazzling Decorations Pokédex and available Pokémon in Pokémon Pokopia | https://www.polygon.com/pokemon-pokopia-dazzling-decorations-dlc-pokedex-list-specialty/
 - news | Polygon | 2026-12-10 | Should you help Mattia in GTA 6? | https://www.polygon.com/gta-6-mattia-help-or-refuse-shoot-spare/
 - news | Polygon | 2026-12-10 | Avengers: Doomsday Officially Confirms Another Returning Hero Days Before Release | https://www.polygon.com/avengers-doomsday-ms-marvel-return-announced/
+- news | Polygon | 2026-12-10 | Where to find the Horizon Stadium in Forza Horizon 6 | https://www.polygon.com/forza-horizon-6-fh6-horizon-stadium-location/
+- news | Polygon | 2026-12-10 | GTA 6 Is About to Enter an Elite Club as Sales Hit 60 Million | https://www.polygon.com/grand-theft-auto-6-60-million-units-sold/
+- news | Polygon | 2026-12-10 | Autumn Takashiro region treasure hunt location in Forza Horizon 6 | https://www.polygon.com/forza-horizon-6-fh6-treasure-hunt-location/
+- news | Polygon | 2026-12-10 | Critical Role’s Live-Action Movie Will Tell an All-New Story, Travis Willingham Exclusively Confirms | https://www.polygon.com/critical-role-live-action-movie-original-story-exandria/
+- news | Polygon | 2026-12-10 | Liam McIntyre on doing WHAT in mocap?! | https://www.polygon.com/video/liam-mcintyre-on-doing-what-in-mocap/
+- news | Polygon | 2026-12-10 | Magic's Star Wars Crossover Needs a Commander Deck With This Iconic Villain | https://www.polygon.com/mtg-star-wars-magic-the-gathering-thrawn/
+- news | Polygon | 2026-12-10 | Should you kill or spare Felipe in GTA 6? | https://www.polygon.com/gta-6-should-you-kill-spare-felipe-bad-driver/
+- news | Polygon | 2026-12-10 | The Mummy Officially Gets a New Release Before Book of the Dead | https://www.polygon.com/mummy-raise-the-dead-announced/
+- news | Polygon | 2026-12-10 | Brandon Sanderson’s The Fires of December Ending Explained: Who Is the Prophet and What’s Next for the Cosmere? | https://www.polygon.com/brandon-sanderson-fires-of-december-ending-explained-cosmere/
+- news | Polygon | 2026-12-10 | GTA 6's Best Chapter Is the One Players Don’t Want to Finish | https://www.polygon.com/gta-6-chapter-3-2-im-not-leaving-trend-tiktok-reddit-gameplay-changes/
 - news | Rolling Stone | 2026-12-10 | How ‘Plumped’ Exposes America’s Obsession With Lip Filler | https://www.rollingstone.com/tv-movies/tv-movie-features/plumped-lip-filler-rolling-stone-films-1235646090/
 - news | Rolling Stone | 2026-12-10 | Troye Sivan Says Lifestyle Brand Side Venture Made Him Realize He’s ‘Quite Type A’ | https://www.rollingstone.com/product-recommendations/lifestyle/troye-sivan-canva-tsu-lange-yor-campaign-video-watch-1235672912/
 - news | Rolling Stone | 2026-12-10 | Judge Rejects Luigi Mangione ‘Double Jeopardy’ Request, Sets New Trial Date | https://www.rollingstone.com/culture/culture-news/luigi-mangione-double-jeopardy-judge-trial-1235673360/
 - news | Rolling Stone | 2026-12-10 | How Olivia Rodrigo Got Louder Than Ever in 2026 | https://www.rollingstone.com/music/music-features/olivia-rodrigo-album-unraveled-tour-daisy-chain-interview-1235671526/
 - news | Rolling Stone | 2026-12-10 | Grupo Frontera Launches Texas Festival Featuring Carín León, Yandel, and More | https://www.rollingstone.com/music/music-latin/grupo-frontera-el-cruce-festival-carin-leon-yandel-1235673340/
+- news | Rolling Stone | 2026-12-10 | The Best Movie Performances of 2026 | https://www.rollingstone.com/tv-movies/tv-movie-lists/best-movie-performances-2026-1235663912/
+- news | Rolling Stone | 2026-12-10 | Trump Brushes Off Signing New Epstein Files Bill: ‘Time Wasted’ | https://www.rollingstone.com/politics/politics-news/trump-brushes-off-signing-epstein-transparency-act-1235673408/
+- news | Rolling Stone | 2026-12-10 | ‘Heated Rivalry’ Christmas Movie to Heat Up Theaters Next Year | https://www.rollingstone.com/tv-movies/tv-movie-news/heated-rivalry-presents-a-kingfisher-christmas-movie-1235673411/
+- news | Rolling Stone | 2026-12-10 | SXSW Music Announces Class of 2027 Program Showcasing Emerging Artists | https://www.rollingstone.com/music/music-news/sxsw-music-class-of-2027-program-emerging-artists-1235673375/
+- news | Rolling Stone | 2026-12-10 | Fantastic Cat Want to Take You on Their Carnival Ride | https://www.rollingstone.com/music/music-features/fantastic-cat-interview-cat-out-of-hell-1235673416/
+- news | Rolling Stone | 2026-12-10 | BTS’ SUGA’s Buzzy New Loop Earplugs Are Still in Stock (for Now) | https://www.rollingstone.com/product-recommendations/lifestyle/bts-suga-loop-earplugs-where-to-buy-online-in-stock-1235673551/
+- news | Rolling Stone | 2026-12-10 | Charli XCX Looks Back on 2026 (and Razzes John Summit) | https://www.rollingstone.com/music/music-news/charli-xcx-2026-wuthering-heights-music-fashion-film-essay-1235673518/
+- news | Rolling Stone | 2026-12-10 | Mariah Carey Is the Only Woman to Sing the National Anthem Twice at Super Bowl. Watch Her First | https://www.rollingstone.com/music/music-features/mariah-carey-national-anthem-super-bowl-twice-1235673607/
+- news | Rolling Stone | 2026-12-10 | Olivia Dean Brings ‘The Art of Loving’ to NPR’s Tiny Desk | https://www.rollingstone.com/music/music-news/olivia-dean-npr-tiny-desk-1235673685/
+- news | Rolling Stone | 2026-12-10 | James Cameron to Direct Two Movies for Skydance and Develop Other TV and Film Projects | https://www.rollingstone.com/tv-movies/tv-movie-news/james-cameron-skydance-deal-1235673764/
