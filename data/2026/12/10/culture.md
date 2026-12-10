@@ -1,4 +1,4 @@
-# culture — 2026-12-10 (Tokyo) — 115 items
+# culture — 2026-12-10 (Tokyo) — 128 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-09 | The 9 best dating apps for women in 2026, tested and ranked | https://mashable.com/roundup/best-dating-apps-women-2026-tested-ranked
@@ -61,6 +61,12 @@
 - news | Mashable | 2026-12-10 | NYT Connections hints today: Clues, answers for December 10, 2026 | https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-10-2026
 - news | Mashable | 2026-12-10 | NYT Strands hints, answers for December 10, 2026 | https://mashable.com/entertainment/strands-nyt-hint-december-10-2026
 - news | Mashable | 2026-12-10 | Wordle today: Answer, hints for December 10, 2026 | https://mashable.com/entertainment/wordle-today-answer-december-10-2026
+- news | Mashable | 2026-12-10 | Hurdle hints and answers for December 10, 2026 | https://mashable.com/entertainment/hurdle-hints-answers-december-10-2026
+- news | Mashable | 2026-12-10 | Moon phase today: What the Moon will look like on December 10, 2026 | https://mashable.com/science/moon-phase-today-dec-10-2026
+- news | Mashable | 2026-12-10 | Nvidia cuts CEO Jensen Huangs pay to $1 | https://mashable.com/tech/nvidia-jensen-huang-pay-cut-1-dollar
+- news | Mashable | 2026-12-10 | How much does eharmony cost and what do you get for your money | https://mashable.com/life/what-eharmony-costs-and-what-you-get-for-your-money
+- news | Mashable | 2026-12-10 | PlayStation Wrap-Up 2026 has arrived. Heres how to get yours. | https://mashable.com/entertainment/playstation-wrap-up-2026-how-to
+- news | Mashable | 2026-12-10 | Krillion answers today: One in a Krillion questions, answers for Dec. 10, 2026 | https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-10-2026
 - news | Polygon | 2026-12-09 | The Status of Every 2025 Game Awards Reveal, One Year Later | https://www.polygon.com/game-awards-2025-every-announcement-one-year-later/
 - news | Polygon | 2026-12-09 | Sonic the Hedgehog 4 Gets First Official Trailer With a Surprise Time-Travel Twist | https://www.polygon.com/sonic-the-hedgehog-4-trailer-metal-sonic-sonic-cd/
 - news | Polygon | 2026-12-09 | Should you buy Eddie's NFT in GTA 6? | https://www.polygon.com/gta-6-nft-eddie-acosta-say-yes-to-yield-should-you-buy-grand-theft-auto/
@@ -87,6 +93,9 @@
 - news | Polygon | 2026-12-09 | Inscryption Creator Reveals Spiritual Sequel Steam Release in April 2027 | https://www.polygon.com/inscryption-sequel-pony-island-2-release-date-2027/
 - news | Polygon | 2026-12-10 | The moment Mandy went viral... - GTA 6 | https://www.polygon.com/video/the-moment-mandy-went-viral-gta-6/
 - news | Polygon | 2026-12-10 | 10 Most Iconic Green Cards in Magic: The Gathering History | https://www.polygon.com/mtg-best-green-cards-magic-the-gathering/
+- news | Polygon | 2026-12-10 | Batman: The Dark Knight Returns, Sin City, and 5 Other Essential Frank Miller Comics | https://www.polygon.com/frank-miller-best-comics/
+- news | Polygon | 2026-12-10 | 5 Greatest ‘Far Side’ Comics About Heaven and Hell | https://www.polygon.com/far-side-best-comics-about-heaven-and-hell/
+- news | Polygon | 2026-12-10 | Angelina Jolie’s ’90s Cyberpunk Cult Classic Is Now on Prime Video | https://www.polygon.com/new-on-prime-video-december-2026-hackers/
 - news | Rolling Stone | 2026-12-09 | The 25 Best Country and Americana Albums of 2026 | https://www.rollingstone.com/music/music-country-lists/best-country-albums-of-2026-1235657585/
 - news | Rolling Stone | 2026-12-09 | Michael McDonald Can’t Believe He’s Part of ‘GTA VI’: ‘Closest Thing to a Hit I’ve Had in a While’ | https://www.rollingstone.com/music/music-features/michael-mcdonald-interview-song-in-grand-theft-auto-game-1235672177/
 - news | Rolling Stone | 2026-12-09 | ‘Avengers: Doomsday’ Directors: Pretty, Pretty Please Don’t Spoil Our Movie | https://www.rollingstone.com/tv-movies/tv-movie-news/avengers-doomsday-directors-dont-spoil-movie-1235672694/
@@ -116,3 +125,7 @@
 - news | Rolling Stone | 2026-12-10 | Aaron Carter’s Son to Receive $850,000 in Lawsuit Over Xanax Prescriptions | https://www.rollingstone.com/music/music-news/aaron-carter-son-princeton-settlement-xanax-prescriptions-1235673116/
 - news | Rolling Stone | 2026-12-10 | Randy Newman Performs a Song About Taylor Swift at Secret Show in Los Angeles | https://www.rollingstone.com/music/music-news/randy-newman-taylor-swift-song-secret-show-los-angeles-1235673220/
 - news | Rolling Stone | 2026-12-10 | Olivia Dean Copyright Battle With Bill Withers Publisher Reaches Tentative Settlement | https://www.rollingstone.com/music/music-news/olivia-dean-copyright-battle-bill-withers-publisher-1235673257/
+- news | Rolling Stone | 2026-12-10 | Paul McCartney Calls Kevin Godley ‘Not Only a Friend but a Supremely Creative Artist’ in Heartfelt Tribute | https://www.rollingstone.com/music/music-news/paul-mccartney-kevin-godley-tribute-1235673319/
+- news | Rolling Stone | 2026-12-10 | Phoebe Bridgers Team Ups With Punch Brothers for ‘Kill Me’ on ‘Kimmel’ | https://www.rollingstone.com/music/music-news/phoebe-bridgers-punch-brothers-kill-me-live-kimmel-1235673326/
+- news | Rolling Stone | 2026-12-10 | Jimmy Kimmel Says He Wanted to Retire Seven Years Ago, But Trump Spurred Him to Stay | https://www.rollingstone.com/tv-movies/tv-movie-news/jimmy-kimmel-david-letterman-retirement-donald-trump-1235673329/
+- news | Rolling Stone | 2026-12-10 | Robert Pattinson Says It’s ‘Extraordinarily Exciting’ to be Making a James Bond Movie | https://www.rollingstone.com/tv-movies/tv-movie-news/robert-pattinson-james-bond-interview-dune-part-three-1235673333/

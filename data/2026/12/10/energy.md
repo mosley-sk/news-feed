@@ -1,7 +1,9 @@
-# energy — 2026-12-10 (Tokyo) — 16 items
+# energy — 2026-12-10 (Tokyo) — 18 items
 # kind | source | published | title | link
 
 - news | Canary Media | 2026-12-09 | New York governor is finally about to make a call on balcony solar bill | https://www.canarymedia.com/articles/balcony-solar/new-york-governor-balcony-solar-bill
+- news | Canary Media | 2026-12-10 | East Coast states are searching for the way forward on offshore wind | https://www.canarymedia.com/articles/offshore-wind/east-coast-states-forward-offshore-wind
+- news | Canary Media | 2026-12-10 | Connectivity: The hidden ingredient in energy storage success | https://www.canarymedia.com/articles/sponsored/connectivity-the-hidden-ingredient-in-energy-storage-success
 - news | Electrek | 2026-12-09 | E-bikes make great holiday gifts for teens, but here’s what parents should know first | https://electrek.co/2026/12/09/e-bikes-make-great-holiday-gifts-for-teens-but-heres-what-parents-should-know-first/
 - news | Electrek | 2026-12-09 | Woolworths goes green with 41 new electric delivery vans | https://electrek.co/2026/12/09/woolworths-goes-green-with-41-new-electric-delivery-vans/
 - news | Electrek | 2026-12-09 | The country where a third of all motorcycles sold are electric | https://electrek.co/2026/12/09/the-country-where-a-third-of-all-motorcycles-sold-are-electric/

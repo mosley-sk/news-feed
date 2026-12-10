@@ -1,9 +1,11 @@
-# science — 2026-12-10 (Tokyo) — 189 items
+# science — 2026-12-10 (Tokyo) — 203 items
 # kind | source | published | title | link
 
 - institute | MIT News (research) | 2026-12-09 | How a soil microbe defends itself in a toxin-filled environment | https://news.mit.edu/2026/how-soil-microbe-defends-itself-toxin-filled-environment-1209
 - institute | MIT News (research) | 2026-12-09 | An AI sensor can tell from thin air when someone is taking an antidepressant | https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209
 - institute | MIT News (research) | 2026-12-09 | A new protocol “purifies” qubits to preserve their fragile states | https://news.mit.edu/2026/new-protocol-purifies-qubits-to-preserve-their-fragile-states-1209
+- institute | MIT News (research) | 2026-12-10 | Reasoning system guides LLMs to choose the best problem-solving strategy | https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210
+- institute | MIT News (research) | 2026-12-10 | No GPS? No problem. | https://news.mit.edu/2026/no-gps-no-problem-1210
 - institute | NIST news | 2026-12-09 | NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment | https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks
 - journal | Nature | 2026-12-08 | Daily briefing: Meet the people who shaped science in 2026 | https://www.nature.com/articles/d41586-026-04027-6
 - journal | Nature | 2026-12-09 | Breakthrough ‘metalens’ tech could transform medicine — and your phone | https://www.nature.com/articles/d41586-026-03962-8
@@ -49,6 +51,10 @@
 - journal | Nature Communications | 2026-12-09 | Asymmetric synthesis of P -chiral phosphonates through copper(I)-catalyzed allylation | https://www.nature.com/articles/s41467-026-79983-8
 - journal | Nature Communications | 2026-12-09 | Multiple routes to red-shifted chlorophyll d -based photosynthesis | https://www.nature.com/articles/s41467-026-80215-2
 - journal | Nature Communications | 2026-12-09 | Dual inhibition of radical generation enables durable diatomic catalysts for acidic oxygen reduction | https://www.nature.com/articles/s41467-026-80100-y
+- journal | Nature Communications | 2026-12-10 | Dynamic resource allocation orchestrates physical simulation in the human brain | https://www.nature.com/articles/s41467-026-79835-5
+- journal | Nature Communications | 2026-12-10 | Accelerated investigation of complex reaction cascades via programmable aerosol chemistry coupled to online mass spectrometry | https://www.nature.com/articles/s41467-026-80262-9
+- journal | Nature Communications | 2026-12-10 | hnRNP H1-Mediated Recruitment of Influenza Virus mRNAs to the Nuclear Export Pathway | https://www.nature.com/articles/s41467-026-80060-3
+- journal | Nature Communications | 2026-12-10 | Workload composition smooths aggregate power demand but leaves short-horizon ramping elevated in AI data centers | https://www.nature.com/articles/s41467-026-79665-5
 - news | New Scientist | 2026-12-09 | Don’t miss this bleak but inspiring documentary about the dangers of PFAS | https://www.newscientist.com/article/2601056-dont-miss-this-bleak-but-inspiring-documentary-about-the-dangers-of-pfas/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-09 | Birds that sing before dawn tend to be more promiscuous | https://www.newscientist.com/article/2603502-birds-that-sing-before-dawn-tend-to-be-more-promiscuous/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-09 | Early humans may have feasted on elephants 2.6 million years ago | https://www.newscientist.com/article/2603075-ancient-hominins-may-have-been-feasting-on-elephants-2-6-million-years-ago/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
@@ -63,6 +69,7 @@
 - news | New Scientist | 2026-12-09 | Which senses are not experienced in dreams? | https://www.newscientist.com/article/2602785-which-senses-are-not-experienced-in-dreams/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-09 | What is the advantage of eggs over live births? | https://www.newscientist.com/article/2602784-what-is-the-advantage-of-eggs-over-live-births/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-09 | These illuminating books explore our misconceptions about biological sex | https://www.newscientist.com/article/2602780-these-illuminating-books-explore-our-misconceptions-about-biological-sex/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-10 | How tracking tags are helping uncover threats to endangered hammerhead sharks | https://www.newscientist.com/article/2600676-tracking-sharks-in-the-galapagos-helps-uncover-threats-to-endangered-species/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | Phys.org | 2026-12-09 | Helical defects in human RNA help control where RNA-editing enzymes bind | https://phys.org/news/2026-12-helical-defects-human-rna-enzymes.html
 - news | Phys.org | 2026-12-09 | Glass frog dads adjust their paternal care as clutch numbers rise | https://phys.org/news/2026-12-glass-frog-dads-adjust-paternal.html
 - news | Phys.org | 2026-12-09 | Immigrant and refugee children enjoy school lunches but face cultural and language barriers | https://phys.org/news/2026-12-immigrant-refugee-children-enjoy-school.html
@@ -141,6 +148,13 @@
 - news | Phys.org | 2026-12-10 | NASA's EXCITE balloon mission ready for Antarctic flight | https://phys.org/news/2026-12-nasa-balloon-mission-ready-antarctic.html
 - news | Phys.org | 2026-12-10 | Crowding history controls collective mechanics and muscle formation in myoblasts | https://phys.org/news/2026-12-crowding-history-mechanics-muscle-formation.html
 - news | Phys.org | 2026-12-10 | Researchers develop atmospheric-pressure process to produce plastic feedstock from sawdust | https://phys.org/news/2026-12-atmospheric-pressure-plastic-feedstock-sawdust.html
+- news | Phys.org | 2026-12-10 | Knowledge gaps may jeopardize nature conservation | https://phys.org/news/2026-12-knowledge-gaps-jeopardize-nature.html
+- news | Phys.org | 2026-12-10 | New absorber unlocks high-performance mid-infrared lasers | https://phys.org/news/2026-12-absorber-high-mid-infrared-lasers.html
+- news | Phys.org | 2026-12-10 | Report: Logistics costs stay near multiyear highs after holiday rush | https://phys.org/news/2026-12-logistics-stay-multiyear-highs-holiday.html
+- news | Phys.org | 2026-12-10 | Nose or no nose? Science finds the answer to what makes effective emoticons | https://phys.org/news/2026-12-nose-science-effective-emoticons.html
+- news | Phys.org | 2026-12-10 | 270-million-year-old skull holds earliest fossil evidence of land animals hearing airborne sound | https://phys.org/news/2026-12-million-year-skull-earliest-fossil.html
+- news | Phys.org | 2026-12-10 | Gas found in youngest 'dead' galaxy deepens mystery of why it stopped forming stars | https://phys.org/news/2026-12-gas-youngest-dead-galaxy-deepens.html
+- news | Phys.org | 2026-12-10 | Longhorn beetle genome reveals gene clusters that could help the pest switch host trees | https://phys.org/news/2026-12-longhorn-beetle-genome-reveals-gene.html
 - news | Quanta Magazine | 2026-12-09 | AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem | https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/
 - institute | RIKEN research news | 2026-12-08 | Ultrathin film enables stretchable, breathable connections for wearable electronics | https://www.riken.jp/en/news_pubs/research_news/pr/2026/20260919_1/index.html
 - news | Science (news) | 2026-12-09 | Math teacher heads to Congress—with former students as part of his team | https://www.science.org/content/article/math-teacher-heads-congress-former-students-part-his-team

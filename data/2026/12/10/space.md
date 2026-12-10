@@ -1,4 +1,4 @@
-# space — 2026-12-10 (Tokyo) — 15 items
+# space — 2026-12-10 (Tokyo) — 32 items
 # kind | source | published | title | link
 
 - institute | ESA top news | 2026-12-08 | Deep space first: Hera asteroid mission learns to fly itself | https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself
@@ -16,3 +16,20 @@
 - news | SpaceNews | 2026-12-09 | AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale | https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/
 - news | SpaceNews | 2026-12-09 | Finding the gaps in space situational awareness | https://spacenews.com/finding-the-gaps-in-space-situational-awareness/
 - news | The Planetary Society | 2026-12-09 | CORA+: A Solar System shadow-tracker | https://www.planetary.org/articles/cora-a-solar-system-shadow-tracker
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-10 | Comment on "No Significant Rotation of the Spiral Structure in the IM Lup Protoplanetary Disk" | https://arxiv.org/abs/2612.13800
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-10 | The Hot Neptune Initiative (HONEI) V: Three Hot Neptune Systems with Imaged Stellar Companions | https://arxiv.org/abs/2612.13831
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-10 | TESS Reveals the Scaling Between Planet Size and Stellar Mass at the Extremes of the Main Sequence | https://arxiv.org/abs/2612.13843
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-10 | Euclid: Asteroid and comet detections from the Euclid Ecliptic Survey | https://arxiv.org/abs/2612.13845
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-10 | Storms are Brewing in Orion: Substellar Dipper Candidates in the Orion Nebula Cluster | https://arxiv.org/abs/2612.13870
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-10 | Storms are Brewing in Orion: Survival of Exomoon Atmospheres Exposed to External Photoevaporation and Supernovae in the Orion Nebula Cluster | https://arxiv.org/abs/2612.13871
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-10 | Storms are Brewing in Orion: Nineteen Years of Imaging Confirms ONC Membership for the Candidate Exomoon Host STORM 58 | https://arxiv.org/abs/2612.13874
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-10 | Storms are Brewing in Orion: multiple candidate exomoons transiting the super-Jupiter STORM 58 | https://arxiv.org/abs/2612.13875
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-10 | Storms are Brewing in Orion: Discovery of Multiple Candidate Occultations around Super Jupiter STORM 58 | https://arxiv.org/abs/2612.13876
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-10 | Storms are Brewing in Orion: JWST Reveals Substellar Variability, Flares, Dippers, and Transiting Exomoon Candidates | https://arxiv.org/abs/2612.13877
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-10 | Iceline Enrichment and Shadow-Induced Cold Traps in Jupiter's Circumplanetary Disk | https://arxiv.org/abs/2612.14767
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-10 | Sub-Solar $^{12}$CO/$^{13}$CO ratio detected in the atmosphere of YSES 1 b with GRAVITY at VLTI | https://arxiv.org/abs/2612.15195
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-10 | Nearly coplanar orbits of giant planets with periods between one month and a century, from Gaia DR4 and Hipparcos | https://arxiv.org/abs/2612.15394
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-10 | An Excess of Gaia Giant Planets in Systems of Small Inner Planets | https://arxiv.org/abs/2612.15481
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-10 | Probing Planets Around Fast Radio Burst Sources through Diffraction | https://arxiv.org/abs/2612.14589
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-10 | 3D Model Spectra of White Dwarfs Accreting Planetary Debris | https://arxiv.org/abs/2612.14858
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-10 | Storms are Brewing in Orion: The First Near-Infrared Catalog of Flaring Substellar Objects in the Orion Nebula Cluster | https://arxiv.org/abs/2612.15026

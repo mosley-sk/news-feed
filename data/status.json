@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10T03:15:04.045217+00:00",
- "newItems": 263,
+ "updated": "2026-12-10T09:37:04.095940+00:00",
+ "newItems": 497,
  "feeds": 105,
- "failing": 0,
+ "failing": 1,
  "results": [
   {
    "id": "bbc-world",
@@ -10,8 +10,8 @@
    "section": "world",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "entries": 37,
-   "kept": 37,
+   "entries": 39,
+   "kept": 39,
    "error": null,
    "http": 200
   },
@@ -43,7 +43,7 @@
    "section": "world",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
    "ok": true,
-   "entries": 56,
+   "entries": 54,
    "kept": 40,
    "error": null,
    "http": 200
@@ -76,8 +76,8 @@
    "section": "world",
    "url": "https://rss.dw.com/rdf/rss-en-world",
    "ok": true,
-   "entries": 12,
-   "kept": 12,
+   "entries": 13,
+   "kept": 13,
    "error": null,
    "http": 200
   },
@@ -86,11 +86,11 @@
    "name": "France 24",
    "section": "world",
    "url": "https://www.france24.com/en/rss",
-   "ok": true,
-   "entries": 24,
-   "kept": 24,
-   "error": null,
-   "http": 200
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "error": "HTTP 403",
+   "http": 403
   },
   {
    "id": "un-news",
@@ -197,7 +197,7 @@
    "section": "japan",
    "url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
    "ok": true,
-   "entries": 47,
+   "entries": 48,
    "kept": 40,
    "error": null,
    "http": 200
@@ -384,8 +384,8 @@
    "section": "tech",
    "url": "https://hnrss.org/frontpage?points=200",
    "ok": true,
-   "entries": 9,
-   "kept": 9,
+   "entries": 14,
+   "kept": 14,
    "error": null,
    "http": 200
   },
@@ -450,7 +450,7 @@
    "section": "tech",
    "url": "https://rss.arxiv.org/rss/cs.RO",
    "ok": true,
-   "entries": 165,
+   "entries": 149,
    "kept": 60,
    "error": null,
    "http": 200
@@ -615,8 +615,8 @@
    "section": "physics",
    "url": "https://rss.arxiv.org/rss/physics.app-ph",
    "ok": true,
-   "entries": 11,
-   "kept": 10,
+   "entries": 16,
+   "kept": 13,
    "error": null,
    "http": 200
   },
@@ -626,7 +626,7 @@
    "section": "physics",
    "url": "https://rss.arxiv.org/rss/quant-ph",
    "ok": true,
-   "entries": 179,
+   "entries": 157,
    "kept": 60,
    "error": null,
    "http": 200
@@ -648,8 +648,8 @@
    "section": "materials",
    "url": "https://rss.arxiv.org/rss/cond-mat.mtrl-sci",
    "ok": true,
-   "entries": 78,
-   "kept": 55,
+   "entries": 64,
+   "kept": 47,
    "error": null,
    "http": 200
   },
@@ -736,7 +736,7 @@
    "section": "health",
    "url": "https://www.nejm.org/action/showFeed?jc=nejm&type=etoc&feed=rss",
    "ok": true,
-   "entries": 58,
+   "entries": 49,
    "kept": 40,
    "error": null,
    "http": 200
@@ -879,7 +879,7 @@
    "section": "space",
    "url": "https://rss.arxiv.org/rss/astro-ph.EP",
    "ok": true,
-   "entries": 19,
+   "entries": 26,
    "kept": 17,
    "error": null,
    "http": 200
@@ -890,8 +890,8 @@
    "section": "audio",
    "url": "https://rss.arxiv.org/rss/eess.AS",
    "ok": true,
-   "entries": 11,
-   "kept": 6,
+   "entries": 18,
+   "kept": 11,
    "error": null,
    "http": 200
   },
@@ -901,8 +901,8 @@
    "section": "audio",
    "url": "https://rss.arxiv.org/rss/cs.SD",
    "ok": true,
-   "entries": 36,
-   "kept": 27,
+   "entries": 31,
+   "kept": 22,
    "error": null,
    "http": 200
   },

@@ -1,9 +1,10 @@
-# japan — 2026-12-10 (Tokyo) — 82 items
+# japan — 2026-12-10 (Tokyo) — 110 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-12-09 | Corporate Goods Price Index (Nov.) | http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf
 - official | Bank of Japan | 2026-12-10 | (Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach | http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm
 - official | Bank of Japan | 2026-12-10 | (Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases | http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm
+- official | Bank of Japan | 2026-12-10 | Basic Figures on Fails (Nov.) | http://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf
 - news | Japan Today | 2026-12-09 | Why were troupe of Japan's 'sexy actresses' turned away from Hong Kong? | https://japantoday.com/category/features/kuchikomi/why-were-troupe-of-japan%27s-%27sexy-actresses%27-turned-away-from-hong-kong
 - news | Japan Today | 2026-12-09 | Santa Schwarzenegger | https://japantoday.com/category/picture-of-the-day/santa-schwarzenegger
 - news | Japan Today | 2026-12-09 | Rubio calls Zelenskyy 'ungrateful' and offers grim view of talks on Russia-Ukraine war | https://japantoday.com/category/world/Rubio-calls-Zelenskyy-%27ungrateful%27-and-offers-grim-view-of-talks-on-Russia-Ukraine-war
@@ -37,6 +38,10 @@
 - news | Japan Today | 2026-12-10 | Real Madrid downs Arsenal to reach Champions League last 16; Liverpool beaten | https://japantoday.com/category/sports/real-madrid-down-arsenal-to-reach-champions-league-last-16-liverpool-beaten
 - news | Japan Today | 2026-12-10 | Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock | https://japantoday.com/category/business/nvidia-boss-jensen-huang-agrees-to-1-salary-forfeits-189-million-in-stock
 - news | Japan Today | 2026-12-10 | FBI director Patel traveled to Moscow and met Russian officials, Blanche confirms | https://japantoday.com/category/world/us-fbi-director-patel-traveled-to-russia-and-met-russian-officials-blanche-confirms
+- news | Japan Today | 2026-12-10 | Australia calls for global response to wave of AI-fueled hacks | https://japantoday.com/category/world/australia-calls-for-global-response-to-wave-of-ai-fuelled-hacks1
+- news | Japan Today | 2026-12-10 | Shibuya Ward in Tokyo cancels New Year's Eve countdown event at station | https://japantoday.com/category/national/shibuya-ward-in-tokyo-cancels-new-year%27s-eve-countdown-event
+- news | Japan Today | 2026-12-10 | Man gets 30 years in prison for robbery-murder in Yokohama in 2024 | https://japantoday.com/category/crime/man-gets-30-years-in-prison-for-robbery-murder-in-yokohama-in-2024
+- news | Japan Today | 2026-12-10 | 6-year-old boy dies after apparently falling from 8th floor of Yokohama apartment building | https://japantoday.com/category/national/6-year-old-boy-dies-after-apparently-falling-from-8th-floor-of-yokohama-apartment-building
 - news | Nikkei Asia |  | Takaichi's 'there-and-back' diplomacy leaves little room for detours | https://asia.nikkei.com/politics/international-relations/takaichi-s-there-and-back-diplomacy-leaves-little-room-for-detours
 - news | Nikkei Asia |  | 'Made in EU' incentives to hit Toyota suppliers in Turkey | https://asia.nikkei.com/business/automobiles/made-in-eu-incentives-to-hit-toyota-suppliers-in-turkey2
 - news | Nikkei Asia |  | Australia hits TikTok with first penalty under teen social media ban | https://asia.nikkei.com/business/technology/australia-hits-tiktok-with-first-penalty-under-teen-social-media-ban
@@ -61,6 +66,12 @@
 - news | Nikkei Asia |  | EU-Thai trade deal nears, with tuna, sugar, rice in final discussions | https://asia.nikkei.com/economy/trade/eu-thai-trade-deal-nears-with-tuna-sugar-rice-in-final-discussions
 - news | Nikkei Asia |  | Nvidia cuts Jensen Huang's salary to $1 after reinstatement | https://asia.nikkei.com/business/tech/semiconductors/nvidia-cuts-jensen-huang-s-salary-to-1-after-reinstatement
 - news | Nikkei Asia |  | US moves to block Chinese automakers from market through 2042 | https://asia.nikkei.com/business/automobiles/us-moves-to-block-chinese-automakers-from-market-through-2042
+- news | Nikkei Asia |  | Cactus and chips is TSMC's Arizona special dish | https://asia.nikkei.com/techasia/cactus-and-chips-is-tsmc-s-arizona-special-dish
+- news | Nikkei Asia |  | Japan industrial gas supplier Air Water to get $600m investment from Itochu | https://asia.nikkei.com/business/business-deals/japan-industrial-gas-supplier-air-water-to-get-600m-investment-from-itochu
+- news | Nikkei Asia |  | BOJ to raise policy rate to 1.5%, poised to continue hikes in 2027 | https://asia.nikkei.com/economy/bank-of-japan/boj-to-raise-policy-rate-to-1.5-poised-to-continue-hikes-in-2027
+- news | Nikkei Asia |  | Thai AI startup led by grandson of CP tycoon eyes mid-2027 IPO | https://asia.nikkei.com/business/startups/thai-ai-startup-led-by-grandson-of-cp-tycoon-eyes-mid-2027-ipo
+- news | Nikkei Asia |  | Another failing Indian airline? SpiceJet struggles with no savior in sight | https://asia.nikkei.com/business/transportation/another-failing-indian-airline-spicejet-struggles-with-no-savior-in-sight
+- news | Nikkei Asia |  | Vietnam trial highlights effort to prevent scam centers from taking root | https://asia.nikkei.com/spotlight/society/crime/vietnam-trial-highlights-effort-to-prevent-scam-centers-from-taking-root
 - news | The Japan Times | 2026-12-09 | Top court rejects retrial for 1992 Fukuoka double-murder case | https://www.japantimes.co.jp/news/2026/12/09/japan/crime-legal/fukuoka-double-murder-court/
 - news | The Japan Times | 2026-12-09 | Fukushima town evacuation order to be lifted by end of fiscal 2027 | https://www.japantimes.co.jp/news/2026/12/09/japan/namie-fukushima-evacuation-order/
 - news | The Japan Times | 2026-12-09 | Japan’s M&A boom has further to run, Aozora Bank CEO says | https://www.japantimes.co.jp/business/2026/12/09/mergers-acquisitions-boom-aozora/
@@ -83,3 +94,20 @@
 - news | The Japan Times | 2026-12-10 | Suspect and victim in Hiroshima dental clinic shooting identified | https://www.japantimes.co.jp/news/2026/12/10/japan/crime-legal/hiroshima-dental-clinic-shooting-men-identified/
 - news | The Japan Times | 2026-12-10 | J-pop’s idol renaissance reached a peak in 2026 | https://www.japantimes.co.jp/culture/2026/12/10/music/2026-music-review-idol-culture/
 - news | The Japan Times | 2026-12-10 | Australia’s social media ban turns one, but most teens are still online | https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/society/australia-social-media-ban-teens-online/
+- news | The Japan Times | 2026-12-10 | Australia fears China tested missile for WMD, government documents show | https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/politics/australia-china-missile-weapon-destruction/
+- news | The Japan Times | 2026-12-10 | Supreme Court could hand down its unified same-sex marriage ruling in spring | https://www.japantimes.co.jp/news/2026/12/10/japan/top-court-same-sex-ruling-spring/
+- news | The Japan Times | 2026-12-10 | Japan to stick with Eddie Jones as coach through 2027 Rugby World Cup | https://www.japantimes.co.jp/sports/2026/12/10/more-sports/eddie-jones-brave-blossoms/
+- news | The Japan Times | 2026-12-10 | FIFPRO highlights glaring disparities in women’s soccer ahead of 2027 World Cup | https://www.japantimes.co.jp/sports/2026/12/10/soccer/fifpro-womens-soccer-gulf/
+- news | The Japan Times | 2026-12-10 | Humanoid robot soldier wows China air show, but combat use may be years away | https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/humanoid-robot-soldier-china-air-show/
+- news | The Japan Times | 2026-12-10 | Fatal GSDF private training exercise believed to have lasted four days | https://www.japantimes.co.jp/news/2026/12/10/japan/crime-legal/sdf-officer-death/
+- news | The Japan Times | 2026-12-10 | When China turns healthcare into a weapon | https://www.japantimes.co.jp/commentary/2026/12/10/world/china-healthcare-weapon/
+- news | The Japan Times | 2026-12-10 | Russia extends Hokkaido Shimbun journalist’s detention | https://www.japantimes.co.jp/news/2026/12/10/japan/politics/imai-detention-russia/
+- news | The Japan Times | 2026-12-10 | Nvidia warns of ‘material’ fines tied to Taiwan chip flows | https://www.japantimes.co.jp/business/2026/12/10/tech/nvidia-material-fines-taiwan-chip/
+- news | The Japan Times | 2026-12-10 | Vietnam opens its biggest defense fair to seek bigger role in arms supply chains | https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/science-health/vietnam-defense-arms-supply-chains/
+- news | The Japan Times | 2026-12-10 | UAE’s Nusseibeh gains ground in race to become U.N. chief despite Sudan concerns | https://www.japantimes.co.jp/news/2026/12/10/world/politics/uae-nusseibeh-un-chief-sudan/
+- news | The Japan Times | 2026-12-10 | Will larger cash payments really encourage couples to have a third child? | https://www.japantimes.co.jp/news/2026/12/10/japan/society/third-child-payment-policy/
+- news | The Japan Times | 2026-12-10 | The challenges awaiting Israel’s Eisenkot if he ousts Netanyahu | https://www.japantimes.co.jp/news/2026/12/10/world/politics/israel-eisenkot-challenges-netanyahu/
+- news | The Japan Times | 2026-12-10 | What you need to know about the new land acquisitions bill | https://www.japantimes.co.jp/news/2026/12/10/japan/politics/land-acquisition-bill-explainer/
+- news | The Japan Times | 2026-12-10 | Why Australia’s corporate giants make juicy targets for hackers | https://www.japantimes.co.jp/business/2026/12/10/companies/australia-corporate-hacker-targets/
+- news | The Japan Times | 2026-12-10 | North Korea fires multiple ballistic missiles, Seoul military says | https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/north-korea-missiles-seoul-military/
+- news | The Japan Times | 2026-12-10 | Why a Filipino single mother bet her future on Japan’s safety net | https://www.japantimes.co.jp/community/2026/12/10/our-lives/foreign-single-parents-support-systems/

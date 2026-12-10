@@ -1,4 +1,4 @@
-# tech — 2026-12-10 (Tokyo) — 171 items
+# tech — 2026-12-10 (Tokyo) — 275 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-09 | How Elon Musk and Starlink Hired Lobbyists to Pressure South Africa to Change Its Black Economic Empowerment Laws | https://www.404media.co/how-elon-musk-and-starlink-hired-lobbyists-to-pressure-south-africa-to-change-its-black-economic-empowerment-laws/
@@ -27,18 +27,26 @@
 - news | Hacker News (200+ points) | 2026-12-08 | Cloudflare CLI (cf) 1.0 is now generally available | https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/
 - news | Hacker News (200+ points) | 2026-12-09 | Kodak Revives Microfilm for Long-Term Records Preservation | https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/
 - news | Hacker News (200+ points) | 2026-12-09 | Ask HN: What are the best resources/examples for writing well? | https://news.ycombinator.com/item?id=50820868
+- news | Hacker News (200+ points) | 2026-12-09 | SwiftCrossUI | https://swiftcrossui.dev
 - news | Hacker News (200+ points) | 2026-12-09 | Why are we taking AI executives seriously? | https://news.ycombinator.com/item?id=50822944
 - news | Hacker News (200+ points) | 2026-12-09 | Theta – A foundation model trained on neural network weights directly | https://weightspacelabs.ai/theta/
 - news | Hacker News (200+ points) | 2026-12-09 | HashiCorp has identified unauthorized access to HCP Terraform | https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844
 - news | Hacker News (200+ points) | 2026-12-09 | Solitaire shows ads on Windows 11, charges $19.99 a year to remove them | https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/
 - news | Hacker News (200+ points) | 2026-12-09 | The internet needs new locks. Don't let NSA pick them | https://soghoian.net/blog/internet-needs-new-locks/
+- news | Hacker News (200+ points) | 2026-12-09 | Proofs for Free | https://elm-lang.org/news/proofs-for-free
 - news | Hacker News (200+ points) | 2026-12-09 | Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges | https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges
 - news | Hacker News (200+ points) | 2026-12-09 | Anthropic CEO Approved Torrenting Pirated Books for AI Training | https://twitter.com/i/trending/2130681329087906197
+- news | Hacker News (200+ points) | 2026-12-09 | GPUI Has Its Own Repository | https://zed.dev/blog/gpui-own-repository
+- news | Hacker News (200+ points) | 2026-12-09 | .NET Framework flaw lets unauthenticated attackers run code | https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce
 - news | Hacker News (200+ points) | 2026-12-09 | After Oakland installed classroom air purifiers, kids missed less school | https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/
 - news | Hacker News (200+ points) | 2026-12-09 | Olo – A whole desktop for Linux, in the spirit of BeOS | https://olo-desktop.com/
+- news | Hacker News (200+ points) | 2026-12-10 | Meta's Universal Brain Model: one encoder for five brain devices, 113k hours | https://github.com/facebookresearch/universal-brain
+- news | Hacker News (200+ points) | 2026-12-10 | A bill to provide for federal oversight of frontier AI [pdf] | https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
+- news | Hacker News (200+ points) | 2026-12-10 | Run iOS 27 as an App on Android | https://github.com/tiann/iDroid
 - blog | Hugging Face blog | 2026-12-09 | Can Your Agent's Memory Find the Answer? Introducing recall-eval | https://huggingface.co/blog/recall-eval
 - blog | Hugging Face blog | 2026-12-09 | Agents That Wake Up: How CUGA Listens, Acts and Reports Back | https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up
 - blog | Hugging Face blog | 2026-12-09 | What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10) | https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx
+- blog | Hugging Face blog | 2026-12-10 | QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU | https://huggingface.co/blog/qvac/transcribepsy2
 - news | IEEE Spectrum | 2026-12-09 | New Data Center Demos an Energy-Saving Mode | https://spectrum.ieee.org/aurora-energy-flexible-data-center
 - news | IEEE Spectrum | 2026-12-09 | How to Future-Proof Careers in the Age of AI | https://spectrum.ieee.org/future-proof-careers-ai
 - news | MIT Technology Review | 2026-12-09 | The Download: AI maps the world, and reverse game theory | https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/
@@ -51,6 +59,8 @@
 - blog | Simon Willison | 2026-12-09 | datasette-llama-server 0.1a0 | https://simonwillison.net/2026/Dec/9/datasette-llama-server/
 - blog | Simon Willison | 2026-12-09 | datasette-llama-server-mac 1.1.1a0 | https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/
 - blog | Simon Willison | 2026-12-09 | Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) | https://simonwillison.net/2026/Dec/9/running-local-llms/
+- blog | Simon Willison | 2026-12-10 | PSF Fundraiser campaign for 2026 | https://simonwillison.net/2026/Dec/10/donate/
+- blog | Simon Willison | 2026-12-10 | Quoting Claude Model 4 | https://simonwillison.net/2026/Dec/10/claude-model-4/
 - news | TechCrunch | 2026-12-09 | Reflection Robotics’ new model aims to one-shot electronics manufacturing | https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/
 - news | TechCrunch | 2026-12-09 | Spotify lays off 400 people as part of broad restructuring exercise | https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/
 - news | TechCrunch | 2026-12-09 | This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too | https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/
@@ -115,6 +125,21 @@
 - news | Techmeme | 2026-12-10 | AI startup Magic says it laid off about a third of its staff and turned down a $10B valuation to pivot to alignment research; it was valued at $2.75B last year (Stephen Council/Business Insider) | https://www.techmeme.com/261209/p55#a261209p55
 - news | Techmeme | 2026-12-10 | Senator Josh Hawley introduces legislation imposing a one-year moratorium on data center construction, the first one introduced by a Republican senator (Amanda Silberling/TechCrunch) | https://www.techmeme.com/261209/p56#a261209p56
 - news | Techmeme | 2026-12-10 | A US official says 17+ states' unemployment sites have been hit by AI-enabled attacks since December 4, with at least seven states taking their portals offline (Geoff Mulvihill/Associated Press) | https://www.techmeme.com/261209/p57#a261209p57
+- news | Techmeme | 2026-12-10 | Lawsuit: a former Supermicro employee says he was fired in 2023 after raising concerns about the sale of Nvidia chip-equipped equipment to a Chinese university (Gretchen Morgenson/NBC News) | https://www.techmeme.com/261209/p60#a261209p60
+- news | Techmeme | 2026-12-10 | Xage, which provides identity security in critical environments, raised a $65M Series C led by GI Partners with participation from Piva, SAIC, Aramco, and more (Chris Metinko/Axios) | https://www.techmeme.com/261209/p61#a261209p61
+- news | Techmeme | 2026-12-10 | World Mechanics, an AI lab and public benefit corporation focused on interpretability for physical AI models, launches with a $30M pre-seed led by a16z (Tim Fernholz/TechCrunch) | https://www.techmeme.com/261209/p62#a261209p62
+- news | Techmeme | 2026-12-10 | NextDC says it is in talks with potential suitors and is seeking a $6.1B+ valuation, after Goodman Group and Digital Realty raised their combined stake to 19.9% (Keira Wright/Bloomberg) | https://www.techmeme.com/261209/p63#a261209p63
+- news | Techmeme | 2026-12-10 | Researchers say attackers are exploiting NemesIIS, a critical Microsoft IIS flaw disclosed Tuesday; Huntress: 1,500+ servers at 1,400+ orgs have been impacted (David Jones/Cybersecurity Dive) | https://www.techmeme.com/261209/p64#a261209p64
+- news | Techmeme | 2026-12-10 | An OpenAI analysis of 0.1% of ChatGPT queries finds that power users and complex coding requests substantially drive up average water and energy used in a query (Molly Taft/Wired) | https://www.techmeme.com/261209/p65#a261209p65
+- news | Techmeme | 2026-12-10 | Mattel says it has no AI toys in development, amid safety concerns; Mattel announced a collaboration with OpenAI in June 2025 to create AI-powered products (Jared Perlo/NBC News) | https://www.techmeme.com/261209/p66#a261209p66
+- news | Techmeme | 2026-12-10 | Australia eSafety Commissioner survey: more children aged 10 to 15 reported accessing eight of the 10 restricted platforms after the under-16 social media ban (Angus Whitley/Bloomberg) | https://www.techmeme.com/261210/p1#a261210p1
+- news | Techmeme | 2026-12-10 | Auterion, which develops software and avionics for autonomous systems including drone swarms, raised a $150M Series C led by Valor Equity at a $1.75B valuation (Sylvia Pfeifer/Financial Times) | https://www.techmeme.com/261210/p2#a261210p2
+- news | Techmeme | 2026-12-10 | Some Chinese companies are exploring ways to rent access to Nvidia AI chips in the US to bypass tighter US export rules on remote access from Southeast Asia (Wall Street Journal) | https://www.techmeme.com/261210/p3#a261210p3
+- news | Techmeme | 2026-12-10 | NYC Mayor Zohran Mamdani and the City Council reach a deal on the Delivery Protection Act, a bill to regulate Amazon's hiring of delivery workers in the city (New York Times) | https://www.techmeme.com/261210/p4#a261210p4
+- news | Techmeme | 2026-12-10 | EU Employment Commissioner Roxana Mînzatu says companies should not delegate HR processes to AI without human oversight as the EC prepares workplace AI rules (Barbara Moens/Financial Times) | https://www.techmeme.com/261210/p5#a261210p5
+- news | Techmeme | 2026-12-10 | Bengaluru-based Oolka, which develops a personal finance AI agent, raised a $45M Series B led by Bessemer, with Prosus, Accel, Lightspeed, and Z47 participating (Harsh Upadhyay/Entrackr) | https://www.techmeme.com/261210/p6#a261210p6
+- news | Techmeme | 2026-12-10 | Nvidia's stock rally after Jensen Huang's reinstatement was driven by Trump's backing rather than Huang's return, as gains faded during congressional hearings (Robert Armstrong/Financial Times) | https://www.techmeme.com/261210/p7#a261210p7
+- news | Techmeme | 2026-12-10 | Anthropic finds that Claude models can learn some misaligned behaviors from their pretraining data and that standard post-training doesn't reliably remove them (Anthropic) | https://www.techmeme.com/261210/p8#a261210p8
 - news | The Register | 2026-12-09 | UK plans new powers to keep suspected hackers on a tight leash | https://www.theregister.com/security/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/5315534
 - news | The Register | 2026-12-09 | This elevator is headed for a kernel panic | https://www.theregister.com/offbeat/2026/12/09/this-elevator-is-headed-for-a-kernel-panic/5315064
 - news | The Register | 2026-12-09 | Microsoft issues a hotpatch for a hotpatch on the same day | https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494
@@ -133,6 +158,10 @@
 - news | The Register | 2026-12-09 | From space, cloud computing looks like cloud polluting | https://www.theregister.com/ai-and-ml/2026/12/09/from-space-cloud-computing-looks-like-cloud-polluting/5315712
 - news | The Register | 2026-12-10 | Nvidia blames ransomware gang's leak on third-party supplier | https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739
 - news | The Register | 2026-12-10 | Australian minister likens cyberattacks to wildfires: manageable but inevitable | https://www.theregister.com/security/2026/12/10/australian-minister-likens-cyberattacks-to-wildfires-manageable-but-inevitable/5315760
+- news | The Register | 2026-12-10 | Jensen Huang kissed $189 million goodbye when he quit as CEO, embraced $1 salary to return | https://www.theregister.com/legal/2026/12/10/jensen-huang-kissed-189-million-goodbye-when-he-quit-as-ceo-embraced-1-salary-to-return/5315772
+- news | The Register | 2026-12-10 | Broadcom thinks AI labs can’t afford to run GPUs, because custom chips are more efficient | https://www.theregister.com/systems/2026/12/10/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-chips-are-more-efficient/5315779
+- news | The Register | 2026-12-10 | Open weight models have caught up with Anthropic Mythos, which was supposed to be the end of cybersecurity | https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745
+- news | The Register | 2026-12-10 | UK public sector's annual Microsoft bill tops £2B | https://www.theregister.com/public-sector/2026/12/10/uk-public-sectors-annual-microsoft-bill-tops-2b/5315526
 - news | The Verge | 2026-12-09 | Rivian’s new point-to-point driving assistant surprised me with its confidence | https://www.theverge.com/transportation/1052410/rivian-point-to-point-hands-free-driving-test-drive
 - news | The Verge | 2026-12-09 | Great, now OLED owners have to worry about edge rot, too | https://www.theverge.com/tech/1052468/oled-edge-rot-rtings-longevity-test
 - news | The Verge | 2026-12-09 | Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network | https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv
@@ -156,6 +185,7 @@
 - news | The Verge | 2026-12-09 | Dune: Part Three ends the trilogy in breathtaking form | https://www.theverge.com/entertainment/1052942/dune-part-three-review
 - news | The Verge | 2026-12-09 | OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others | https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations
 - news | The Verge | 2026-12-10 | House House confirms it pulled Untitled Goose Game from Xbox | https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott
+- news | The Verge | 2026-12-10 | Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out | https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered
 - news | Wired | 2026-12-09 | Lectric Xpedition 2.0 Electric Cargo Bike Review: Unmatched Value | https://www.wired.com/review/lectric-xpedition2/
 - news | Wired | 2026-12-09 | Meet the Alleged Left-Wing ‘Terror Group’ No One Has Heard Of | https://www.wired.com/story/turtle-island-liberation-front-antifa-terrorism-bomb-plot/
 - news | Wired | 2026-12-09 | AirPods Pro 3 Are Still at Their Black Friday Price | https://www.wired.com/story/apple-airpods-pro-3-deal-december-2026/
@@ -172,3 +202,77 @@
 - news | Wired | 2026-12-09 | ‘Dune: Part Three’ Review: This Movie Offers Plenty of Vibes—and Not Much Else | https://www.wired.com/story/dune-part-three-offers-plenty-of-vibes-and-not-much-else/
 - news | Wired | 2026-12-09 | Howard Lutnick Is About to Sit in the Hot Seat | https://www.wired.com/story/howard-lutnick-is-about-to-sit-in-the-hot-seat/
 - news | Wired | 2026-12-09 | Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal | https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/
+- news | Wired | 2026-12-10 | Sam's Club Promo Codes and Membership Deals for December 2026 | https://www.wired.com/story/sams-club-coupon/
+- news | Wired | 2026-12-10 | Naturepedic Promo Codes: Get 20% Off Plus Free Pillows | https://www.wired.com/story/naturepedic-promo-code/
+- news | Wired | 2026-12-10 | Lovehoney Coupon Offers: 70% Off | https://www.wired.com/story/lovehoney-discount-code/
+- news | Wired | 2026-12-10 | Ruggable Discount Code: 30% Off Rugs | December 2026 | https://www.wired.com/story/ruggable-discount-code/
+- news | Wired | 2026-12-10 | Factor Promo Code: 50% Off Off Meal Prep | https://www.wired.com/story/factor-promo-code/
+- news | Wired | 2026-12-10 | Vivid Seats Promo Codes and Deals: Get 10% Off | https://www.wired.com/story/vivid-seats-promo-code/
+- news | Wired | 2026-12-10 | T-Mobile Promo Codes: 25% Off | December 2026 | https://www.wired.com/story/t-mobile-business-promo-code/
+- news | Wired | 2026-12-10 | SelectBlinds Promo Codes & Coupons: 10% Off | https://www.wired.com/story/select-blinds-promo-code/
+- news | Wired | 2026-12-10 | Chirp Discount Codes: 67% Off | https://www.wired.com/story/chirp-discount-code/
+- news | Wired | 2026-12-10 | Barkbox Promo Codes and Discounts: Up to 50% Off | https://www.wired.com/story/barkbox-promo-code/
+- news | Wired | 2026-12-10 | Breville Promo Code: $700 Off | December 2026 | https://www.wired.com/story/breville-promo-code/
+- news | Wired | 2026-12-10 | Visible Promo Codes and Coupons for December 2026 | https://www.wired.com/story/visible-promo-code/
+- news | Wired | 2026-12-10 | An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing | https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/
+- news | Wired | 2026-12-10 | The Passport Data of World Leaders Was Exposed by Flaws in Border Systems | https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | Contact-Centric Intelligence for Physical AI: Action-Dependent Perception, Embodied Learning, and Predictive Robotic Manipulation | https://arxiv.org/abs/2612.13773
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | Designing a Rigid-Panel Robot Mouth for Animation and Practical Effects | https://arxiv.org/abs/2612.13795
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations | https://arxiv.org/abs/2612.13810
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | C-WARP: Confidence-Aware World-Action-Reward Prediction for Long-Range Visual Servoing on Nonholonomic Robots | https://arxiv.org/abs/2612.13812
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | Ranking Is Not Deciding: Anytime Regret Guarantees for Robot Policy Deployment | https://arxiv.org/abs/2612.13815
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | Agentic Progress Estimation for Robotic Tasks | https://arxiv.org/abs/2612.13848
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | EgoExoWM: Agent-Environment Factorization for World Models | https://arxiv.org/abs/2612.13857
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | HARP: Hindsight Reflection Autonomously Improves Robot Policies | https://arxiv.org/abs/2612.13865
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | Proprioceptive Generalist Humanoid Skateboarding Trick Lines Distilled from Reference-Free Specialist RL Trick Policies | https://arxiv.org/abs/2612.13867
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | Dynamism of a Trajectory: Encoding Coarse Intent into the Source of Flow-Matching Policies | https://arxiv.org/abs/2612.13884
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs | https://arxiv.org/abs/2612.13899
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | Scalable Rollout Generation for Generative Driving Simulators | https://arxiv.org/abs/2612.13933
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | Asking Only When Necessary: Selective Human Intervention for Lab-Protocol-Aware VLA Adaptation | https://arxiv.org/abs/2612.14004
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | Targeted Identification of Spatially Varying Mechanical Parameters in Deformable Linear Objects | https://arxiv.org/abs/2612.14008
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | RobotDLSS: Sim-to-Real Rendering from Reference Images | https://arxiv.org/abs/2612.14021
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | GPS-VLA: Grounded Perceptual and Symbolic Memory for Vision-Language-Action Models | https://arxiv.org/abs/2612.14078
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | SoLO: Single-lookahead Latent Humanoid cOntroller for Robust Trajectory Tracking | https://arxiv.org/abs/2612.14127
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | Gaia-VLA: A Geometric Spatial-Adaptive Vision-Language-Action Model | https://arxiv.org/abs/2612.14139
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | From a Rider's Manual to Riding Like a Pro: Skill-Retaining Reinforcement Learning for a Humanoid on a Self-Balancing Wheel | https://arxiv.org/abs/2612.14151
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | Social touch from a humanoid robot can modulate medial frontal negativity | https://arxiv.org/abs/2612.14267
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | TACT: Tactile Adaptive Control by Tuning Generative Noise for Dexterous Hands | https://arxiv.org/abs/2612.14276
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | SLA-TriMix: A RoboSynChallenge Technical Report | https://arxiv.org/abs/2612.14281
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | The Missing Data for Human-Interactive Physical Intelligence: Wearable-Free Human Real2Sim2Real | https://arxiv.org/abs/2612.14294
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | WOLF: Monocular Visual-Wheel Odometry with SE(3)-Lifted Wheel Motion using Foundation Model-based Ground Surface Estimation | https://arxiv.org/abs/2612.14306
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | When and What to Query in Robot Task Planning under Partial Observability | https://arxiv.org/abs/2612.14322
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | Improving Obstacle Avoidance in NoMaD: Training-Free and Expert-Guided Fine-Tuning | https://arxiv.org/abs/2612.14329
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | Investigating the Impact of Robot Degree of Redundancy on Learning from Demonstration | https://arxiv.org/abs/2612.14345
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | Balanced Population Evolution for Coordinated Teamplay in Multi-Agent Robot Soccer | https://arxiv.org/abs/2612.14348
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | Bind-and-Reconstruct Post-Training for VLA In-Context Learning | https://arxiv.org/abs/2612.14355
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | Principal Policy Refinement | https://arxiv.org/abs/2612.14365
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | MobileRUA: An Agent Framework for Household Mobile Manipulation | https://arxiv.org/abs/2612.14377
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | Dataset as Policy: Generalizing Dexterity through Agentic Composition | https://arxiv.org/abs/2612.14378
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | RoboMemo: Semantic-Guided Online Memory for Long-Horizon Vision-Language-Action Policies | https://arxiv.org/abs/2612.14388
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | Physical-Action Distillation: Learning VLA Policies from Heterogeneous Black-Box Teachers | https://arxiv.org/abs/2612.14407
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | Large Language Models Can Edit Robot Policies in Weight Space | https://arxiv.org/abs/2612.14417
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | NablaEngine: Efficient Differentiable Simulation with Exact Gradients of Convex Soft-Contact Dynamics for Robotics | https://arxiv.org/abs/2612.14423
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | Dynamics-Supervised Continuous Action Learning | https://arxiv.org/abs/2612.14443
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | EXSM: A Compiled Physical Self-Model Framework for Embodied Foundation Models | https://arxiv.org/abs/2612.14455
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | Hierarchical Central Pattern Generators for Zero-Shot Multi-Task Transfer of Evolved Morphologies and Controllers | https://arxiv.org/abs/2612.14470
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | Beyond Physiological Feedback: A Closed-Loop Heart-Rate-Adaptive Humanoid Robot Pacer for Exercise Regulation | https://arxiv.org/abs/2612.14487
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | ViewLA: Recovering Frozen VLA Performance through Active Camera Control | https://arxiv.org/abs/2612.14488
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | PRUDENT-Nav: A Deliberative Harness for Reliable Lifelong Embodied Navigation | https://arxiv.org/abs/2612.14496
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | Gaze-Aware VLMs for Object Grounding in Human-Robot Interaction | https://arxiv.org/abs/2612.14553
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | ESIMoF: Embodied Safety-Informed Motion Filtering for Robot Manipulators | https://arxiv.org/abs/2612.14562
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | Wait and Go: Emergent Social Navigation Learned from Unrendered Crowds | https://arxiv.org/abs/2612.14572
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | GeoAct: Explicit Geometric Action Decoding for Vision-Language-Action Models | https://arxiv.org/abs/2612.14599
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | Unified Grasp Planning: Feasibility-Aware Refinement for Dexterous Grasping | https://arxiv.org/abs/2612.14616
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | DexCoRe: Hand-Only Dexterous Retargeting from Offline Hand--Object Interactions | https://arxiv.org/abs/2612.14623
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | GromBorg: Navigation Performance of Terrestrial Cyborg Cockroach in Real-World Terrains | https://arxiv.org/abs/2612.14641
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | Conceptual Design and Mathematical Modelling of a Novel 2-DOF Electromagnetic Actuator with Linear I/O Relationship | https://arxiv.org/abs/2612.14654
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners | https://arxiv.org/abs/2612.14682
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | FlashVLA: Wiener-Gated Asynchronous Event-VLA for High-Speed, Extreme Low-Light, and 3D Dynamic Manipulation | https://arxiv.org/abs/2612.14717
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | Expert-Inversion Priors: Where Frozen Flow-Matching Policies Should Begin | https://arxiv.org/abs/2612.14764
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | Tube Certified Motion Planning with Bounded Disturbances via Graphs of Convex Sets | https://arxiv.org/abs/2612.14810
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | CoMo-WM: Conservation-Structured Hybrid World Models for Free-Floating Coupled Manipulation | https://arxiv.org/abs/2612.14830
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | PAD-WAM: Predict As Needed in World Action Model | https://arxiv.org/abs/2612.14844
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | FairACT: Evaluating Demographic Fairness in Vision-Language-Action Models | https://arxiv.org/abs/2612.14847
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | PRESAGE: Predictive RErouting for Safe Action GEneration | https://arxiv.org/abs/2612.14886
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | MT-RWM: A Multi-Terrain Robotic World Model for Sample-Efficient Training of Quadrupedal Locomotion Policies | https://arxiv.org/abs/2612.14899
+- preprint | arXiv cs.RO (robotics) | 2026-12-10 | SpecRUA: Speculative Robot-Use Agents | https://arxiv.org/abs/2612.14929

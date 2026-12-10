@@ -1,4 +1,4 @@
-# film — 2026-12-10 (Tokyo) — 81 items
+# film — 2026-12-10 (Tokyo) — 94 items
 # kind | source | published | title | link
 
 - news | IndieWire | 2026-12-09 | Meet the ‘Cliff Booth’ Verdusco Brothers, Whose Secret Audition with a ‘Pulp Fiction’ Scene Led to Hundreds of Takes with David Fincher | https://www.indiewire.com/features/interviews/cliff-booth-verdusco-brothers-matt-groove-jb-tadena-1235234463/
@@ -20,6 +20,7 @@
 - news | IndieWire | 2026-12-09 | ‘In the Mouth’ Review: A Charming Black-and-White Oddity Makes a Respectable Case for Agoraphobia | https://www.indiewire.com/criticism/movies/in-the-mouth-movie-review-1235234861/
 - news | IndieWire | 2026-12-09 | Damon Albarn Had ‘Given Up’ on Being a Film Composer Until Luca Guadagnino Offered Him ‘Artificial’ | https://www.indiewire.com/awards/consider-this/damon-albarn-interview-artificial-score-1235234933/
 - news | IndieWire | 2026-12-10 | The ‘Michael’ Sound Mixer’s Months of Research Culminated in a Box of Microphones — Watch | https://www.indiewire.com/features/craft/michael-sound-mixer-craft-roundtables-1235234953/
+- news | IndieWire | 2026-12-10 | ‘The Murder of JonBenét Ramsey’ Review: Netflix’s Bleak True-Crime Retelling Is as Senseless as Reality | https://www.indiewire.com/criticism/shows/murder-of-jonbenet-ramsey-review-netflix-series-1235234351/
 - news | RogerEbert.com reviews | 2026-12-09 | The Ten Best Films of 2026 | https://www.rogerebert.com/features/the-ten-best-films-of-2026
 - news | RogerEbert.com reviews | 2026-12-09 | Sundance Announces 2027 Program, First in Boulder | https://www.rogerebert.com/festivals/sundance-announces-2027-program-first-in-boulder
 - news | The Hollywood Reporter | 2026-12-09 | ‘Dreamgirls’ Broadway Revival Sets 2027 Dates | https://www.hollywoodreporter.com/lifestyle/arts/dreamgirls-broadway-revival-2027-dates-1236772640/
@@ -52,6 +53,9 @@
 - news | The Hollywood Reporter | 2026-12-10 | Kodak Brings Back Microfilm As AI Scrambles Cybersecurity | https://www.hollywoodreporter.com/business/business-news/kodak-microfilm-ai-cybersecurity-1236773488/
 - news | The Hollywood Reporter | 2026-12-10 | Cameron Diaz Is Feeling the Fashion Pressure Ahead of ‘Shrek 5’ Press Tour With Zendaya | https://www.hollywoodreporter.com/movies/movie-news/cameron-diaz-fashion-pressure-zendaya-shrek-5-press-tour-1236773350/
 - news | The Hollywood Reporter | 2026-12-10 | D4vd Wrongful Death Civil Case Dismissed by Slain Teen’s Family | https://www.hollywoodreporter.com/news/general-news/d4vd-wrongful-death-lawsuit-dismissed-by-family-1236773616/
+- news | The Hollywood Reporter | 2026-12-10 | Zach Braff Breaks Down ‘Scrubs’ Season 2 Finale and the Meaning(s) of Its Final Scene | https://www.hollywoodreporter.com/tv/tv-features/scrubs-season-2-finale-zach-braff-jd-elliot-1236773638/
+- news | The Hollywood Reporter | 2026-12-10 | ‘The Murder of JonBenét Ramsey’ Review: Melissa McCarthy and Clive Owen Are Wasted in Netflix’s Timid and Tedious True Crime Miniseries | https://www.hollywoodreporter.com/tv/tv-reviews/the-murder-of-jonbenet-ramsey-review-netflix-1236773017/
+- news | The Hollywood Reporter | 2026-12-10 | ‘Black Doves’ Renewed for Season 3 at Netflix | https://www.hollywoodreporter.com/tv/tv-news/black-doves-season-3-renewed-keira-knightley-netflix-series-1236773689/
 - news | Variety | 2026-12-09 | ‘Sonic the Hedgehog 4’ Trailer: Amy Rose Joins the Team as They Travel Through Time and Fight Metal Sonic | https://variety.com/2026/film/news/sonic-hedgehog-4-trailer-amy-rose-metal-sonic-time-travel-1236968688/
 - news | Variety | 2026-12-09 | Americans Were Already Worried About AI. New Data Shows Some Fears Nearly Doubled Within Two Years | https://variety.com/2026/digital/news/pew-research-data-ai-americans-fear-2026-1236969741/
 - news | Variety | 2026-12-09 | Melissa McCarthy to Receive the Golden Globes’ 2027 Carol Burnett Award | https://variety.com/2026/tv/news/melissa-mccarthy-golden-globes-carol-burnett-award-1236969648/
@@ -82,3 +86,12 @@
 - news | Variety | 2026-12-10 | ‘Wheel of Fortune’ Contestant Breaks Holiday Record With Over $300,000 and Seven-Game Win Streak | https://variety.com/2026/tv/news/wheel-of-fortune-contestant-holiday-record-win-streak-1236970807/
 - news | Variety | 2026-12-10 | ‘Chicago Med’ Pays Tribute to Marlyne Barrett in First Episode Following Her Death | https://variety.com/2026/tv/news/chicago-med-tribute-marlyne-barrett-death-1236970887/
 - news | Variety | 2026-12-10 | Robert Downey Jr. Would ‘Rip’ Up ‘Iron Man’ Script Pages and Shout ‘This Is S—,’ Recalls Gwyneth Paltrow: We ‘Did a Lot of Improvising’ | https://variety.com/2026/film/news/robert-downey-jr-iron-man-script-yell-gwyneth-paltrow-1236970977/
+- news | Variety | 2026-12-10 | TPEC Changes Name, Extends Membership Beyond TV Publicity | https://variety.com/2026/tv/news/tpec-changes-name-extends-membership-awards-1236970968/
+- news | Variety | 2026-12-10 | Nathan Fielder and Jennifer Lawrence Have a Wild Conversation About the Crucifixion of Jesus and Elizabeth Holmes: ‘Do You Feel Like You Have the Devil in You?’ | https://variety.com/2026/film/news/nathan-fielder-jennifer-lawrence-wild-conversation-elizabeth-holmes-jesus-christ-1236970988/
+- news | Variety | 2026-12-10 | Kajol on ‘Kabhi Khushi Kabhie Gham’ at 25, Shah Rukh Khan and Why She’s Holding Out for a Comedy: ‘I’m Choosing, Getting Pickier and Pickier’ | https://variety.com/2026/film/news/kajol-on-kabhi-khushi-kabhie-gham-25-shah-rukh-khan-1236969964/
+- news | Variety | 2026-12-10 | ‘Werwulf’ First Reactions: Robert Eggers’ Latest Is the ‘Most Evil,’ ‘Gruesome’ Film of the Year With a ‘Bone-Chilling Performance’ From Aaron Taylor-Johnson | https://variety.com/2026/film/news/werwulf-first-reactions-robert-eggers-horror-movie-1236969622/
+- news | Variety | 2026-12-10 | Rita Moreno Admits She Was ‘Jealous’ of Ariana DeBose’s Success After Playing Anita in ‘West Side Story’ Because She ‘Couldn’t Get a Job’ After Her Oscar Win | https://variety.com/2026/film/news/rita-moreno-arianna-debose-anita-west-side-story-oscar-win-1236971000/
+- news | Variety | 2026-12-10 | Ranbir Kapoor, Vicky Kaushal Become Romantic Rivals Over Alia Bhatt in Sanjay Leela Bhansali’s Spectacular ‘Love & War’ Trailer (EXCLUSIVE) | https://variety.com/2026/film/news/ranbir-kapoor-alia-bhatt-vicky-kaushal-sanjay-leela-bhansali-love-and-war-trailer-1236971065/
+- news | Variety | 2026-12-10 | ‘The Murder of JonBenét Ramsey’ Review: Netflix True Crime Series Traps Melissa McCarthy in an Airless Reenactment | https://variety.com/2026/tv/reviews/the-murder-of-jonbenet-ramsey-review-netflix-1236970424/
+- news | Variety | 2026-12-10 | ‘Makkal Kaavalan’ Star Manikandan Speaks Out as India’s Censor Board Restores Ambedkar Name: ‘A Reflection of the Casteism That Prevails in Society’ (EXCLUSIVE) | https://variety.com/2026/film/news/makkal-kaavalan-star-india-censor-board-restoring-ambedkar-name-1236971080/
+- news | Variety | 2026-12-10 | ‘Black Doves’ Renewed for Season 3 at Netflix | https://variety.com/2026/tv/global/black-doves-renewed-season-3-at-netflix-1236970094/

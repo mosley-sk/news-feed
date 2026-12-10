@@ -1,4 +1,4 @@
-# health — 2026-12-10 (Tokyo) — 138 items
+# health — 2026-12-10 (Tokyo) — 174 items
 # kind | source | published | title | link
 
 - news | Medical Xpress | 2026-12-09 | Heat, rain drive surge in dengue in Bangladesh | https://medicalxpress.com/news/2026-12-surge-dengue-bangladesh.html
@@ -84,6 +84,33 @@
 - news | Medical Xpress | 2026-12-10 | Abdominal organ transplant recipients show better sepsis survival | https://medicalxpress.com/news/2026-12-abdominal-transplant-recipients-sepsis-survival.html
 - news | Medical Xpress | 2026-12-10 | New research examines use of glucose monitors by people without diabetes | https://medicalxpress.com/news/2026-12-glucose-people-diabetes.html
 - news | Medical Xpress | 2026-12-10 | Check your pantry: Berry cereals from 11 brands recalled over choking risk | https://medicalxpress.com/news/2026-12-pantry-berry-cereals-brands-recalled.html
+- news | Medical Xpress | 2026-12-10 | Extroverted young people tend to maintain a healthier lifestyle at university | https://medicalxpress.com/news/2026-12-extroverted-young-people-tend-healthier.html
+- news | Medical Xpress | 2026-12-10 | The link between ADHD and educational pathways varies across social environments | https://medicalxpress.com/news/2026-12-link-adhd-pathways-varies-social.html
+- news | Medical Xpress | 2026-12-10 | FDA approves Gazyva for adults with systemic lupus erythematosus | https://medicalxpress.com/news/2026-12-fda-gazyva-adults-lupus-erythematosus.html
+- news | Medical Xpress | 2026-12-10 | From single cells to molecular types of tumors: New open dataset to advance breast cancer research | https://medicalxpress.com/news/2026-12-cells-molecular-tumors-dataset-advance.html
+- news | Medical Xpress | 2026-12-10 | AI models identify coronaviruses, paramyxoviruses in novel bat hosts | https://medicalxpress.com/news/2026-12-ai-coronaviruses-paramyxoviruses-hosts.html
+- news | Medical Xpress | 2026-12-10 | Malaria cases and deaths rose in 2025 as funding gaps persisted, WHO says | https://medicalxpress.com/news/2026-12-malaria-cases-deaths-rose-funding.html
+- journal | NEJM | 2026-10-22 | Sibeprenlimab in IgA Nephropathy — Final Phase 3 Trial Analysis | https://www.nejm.org/doi/full/10.1056/NEJMoa2609127?af=R&rss=currentIssue
+- journal | NEJM | 2026-11-07 | Discontinuing Statins in Older Adults without Cardiovascular Disease | https://www.nejm.org/doi/full/10.1056/NEJMoa2606634?af=R&rss=currentIssue
+- journal | NEJM | 2026-11-11 | Intismeran Autogene plus Pembrolizumab for Resected Stage IIB to IV Melanoma | https://www.nejm.org/doi/full/10.1056/NEJMoa2609762?af=R&rss=currentIssue
+- journal | NEJM | 2026-11-16 | Semaglutide for the Treatment of Obesity in Children 6 to <12 Years of Age | https://www.nejm.org/doi/full/10.1056/NEJMoa2604058?af=R&rss=currentIssue
+- journal | NEJM | 2026-11-25 | Giredestrant in the Treatment of ER-Positive, HER2-Negative Early Breast Cancer | https://www.nejm.org/doi/full/10.1056/NEJMoa2608669?af=R&rss=currentIssue
+- journal | NEJM | 2026-11-25 | Selective Estrogen Receptor Degraders for Early-Stage ER-Positive Breast Cancer — Dawn of a New Era? | https://www.nejm.org/doi/full/10.1056/NEJMe2613377?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-05 | Chemical Ocular Injury from Acid | https://www.nejm.org/doi/full/10.1056/NEJMicm2609707?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-05 | Bring Back the Storytellers | https://www.nejm.org/doi/full/10.1056/NEJMp2610481?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-05 | Covering Clinical Trial Costs — Challenging Proposed Boundaries | https://www.nejm.org/doi/full/10.1056/NEJMp2612545?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-05 | Beyond a Single Tragedy — Rethinking Postpartum Care in the United States | https://www.nejm.org/doi/full/10.1056/NEJMp2613252?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-09 | Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer | https://www.nejm.org/doi/full/10.1056/NEJMoa2611997?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-09 | Coronary-Artery Bypass Grafting | https://www.nejm.org/doi/full/10.1056/NEJMra2516382?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-09 | In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia | https://www.nejm.org/doi/full/10.1056/NEJMc2612946?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-09 | Functional Coronary Angiography in STEMI | https://www.nejm.org/doi/full/10.1056/NEJMc2613283?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-09 | Blue Diaper Syndrome, Absorptive Hypercalciuria, and ACE2 Variants | https://www.nejm.org/doi/full/10.1056/NEJMc2602781?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-09 | Early Clinical Manifestations of IEC-HS after CAR T-Cell Therapy | https://www.nejm.org/doi/full/10.1056/NEJMc2613590?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-09 | The Valve before the Stent — Sequencing Coronary Revascularization and TAVI | https://www.nejm.org/doi/full/10.1056/NEJMe2612574?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-09 | Mitigating Toxic Effects of CAR T-Cell Therapy for Autoimmune Disease | https://www.nejm.org/doi/full/10.1056/NEJMe2612937?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-09 | Perioperative Enfortumab Vedotin in Bladder Cancer | https://www.nejm.org/doi/full/10.1056/NEJMe2613109?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-09 | Mature Cystic Teratoma of the Ovary | https://www.nejm.org/doi/full/10.1056/NEJMicm2611291?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-09 | Case 35-2026: A 76-Year-Old Woman with Vertigo and a Left Atrial Mass | https://www.nejm.org/doi/full/10.1056/NEJMcpc2603188?af=R&rss=currentIssue
 - journal | Nature Medicine | 2026-12-09 | A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial | https://www.nature.com/articles/s41591-026-04765-0
 - news | STAT News | 2026-12-09 | Journal editors: Diabetes Association CEO must go | https://www.statnews.com/2026/12/09/health-news-journal-editors-say-diabetes-association-ceo-must-go/?utm_campaign=rss
 - news | STAT News | 2026-12-09 | STAT+: Pharmalittle: We’re reading about a Tennessee PBM law, Swedish pushback against Trump, and more | https://www.statnews.com/pharmalot/2026/12/09/pbm-law-in-tennessee-swedish-pushback-against-trump-policy/?utm_campaign=rss
@@ -95,6 +122,10 @@
 - news | STAT News | 2026-12-09 | STAT+: Democrats plan to highlight health insurers’ flaws as they press for ‘Medicare for All’ | https://www.statnews.com/2026/12/09/sanders-wyden-medicare-for-all-hearings-insurance-ceo/?utm_campaign=rss
 - news | STAT News | 2026-12-09 | STAT+: White House, FDA, and state officials wrestle with ‘puzzle’ of health AI oversight | https://www.statnews.com/2026/12/09/white-house-fda-state-officials-wrestle-over-health-ai-oversight/?utm_campaign=rss
 - news | STAT News | 2026-12-09 | STAT+: Trump administration wants the Supreme Court to review Oregon drug pricing transparency law | https://www.statnews.com/pharmalot/2026/12/09/trump-administration-wants-supreme-court-to-review-oregon-drug-pricing-transparency-law/?utm_campaign=rss
+- news | STAT News | 2026-12-10 | Opinion: A chronic pain condition upended my life. It also made me lose the plot | https://www.statnews.com/2026/12/10/why-chronic-pain-is-so-hard-to-talk-about/?utm_campaign=rss
+- news | STAT News | 2026-12-10 | Alzheimer’s research success brings ‘hope’ to Down syndrome community | https://www.statnews.com/2026/12/10/alzheimers-research-success-brings-hope-down-syndrome-community/?utm_campaign=rss
+- news | STAT News | 2026-12-10 | Opinion: STAT+: Combined B.S./M.D. programs trap teenagers who aren’t ready to commit to medicine | https://www.statnews.com/2026/12/10/combined-bs-md-programs-commitment-medicine-mistake/?utm_campaign=rss
+- news | STAT News | 2026-12-10 | STAT+: In a first, mouse embryos were grown entirely outside the womb until organs began forming | https://www.statnews.com/2026/12/10/lab-grown-mouse-embryos-organ-development-scientific-first/?utm_campaign=rss
 - news | ScienceDaily top health | 2026-12-09 | Breakthrough drug reverses signs of skin aging and dramatically speeds healing | https://www.sciencedaily.com/releases/2026/12/261209014531.htm
 - news | ScienceDaily top health | 2026-12-09 | Popular salty snacks linked to 32% higher risk of chronic bowel disease | https://www.sciencedaily.com/releases/2026/12/261208005144.htm
 - preprint | medRxiv (all) | 2026-12-09 | Processing Pipelines for Tracking Longitudinal -FDG PET Decline in Neurodegenerative Dementias | https://www.medrxiv.org/content/10.64898/2026.12.07.26369791v1?rss=1
@@ -139,3 +170,8 @@
 - preprint | medRxiv (all) | 2026-12-09 | Middle Meningeal Artery Collaterals in Moyamoya Disease: Posterior Cerebral Artery Involvement and Cortical Infarction | https://www.medrxiv.org/content/10.64898/2026.12.08.26370012v1?rss=1
 - preprint | medRxiv (all) | 2026-12-09 | Virtual reality relaxation and stress management for psychiatric wards: An iterative mixed-methods co-development study with patients, clinicians, and a health technology company | https://www.medrxiv.org/content/10.64898/2026.12.08.26369669v1?rss=1
 - preprint | medRxiv (all) | 2026-12-09 | Quantity, Timing, and Variability in Physical Activity and Sleep as Predictors of Depression in the Context of Autistic and Non-Autistic Adults | https://www.medrxiv.org/content/10.64898/2026.12.08.26369982v1?rss=1
+- preprint | medRxiv (all) | 2026-12-09 | Mortality from tropical diseases in Peru, 2017-2026: a nationwide study of death certificates | https://www.medrxiv.org/content/10.64898/2026.12.08.26369940v1?rss=1
+- preprint | medRxiv (all) | 2026-12-09 | HIV control in an era of severe resource constraints: a multi-model analysis of the minimum package needed to sustain HIV incidence reductions across epidemiological settings in sub-Saharan Africa | https://www.medrxiv.org/content/10.64898/2026.12.08.26369934v1?rss=1
+- preprint | medRxiv (all) | 2026-12-09 | Peer Navigation to Prevent Engagement Failure for Youth with HIV: A Randomized Clinical Trial | https://www.medrxiv.org/content/10.64898/2026.12.08.26369936v1?rss=1
+- preprint | medRxiv (all) | 2026-12-09 | Non-O ABO Blood Group and Risk of Chronic Thromboembolic Pulmonary Hypertension: A Two-Stage Case-Control Genome-Wide Association and Mendelian Randomization Study in Han Chinese | https://www.medrxiv.org/content/10.64898/2026.12.08.26370011v1?rss=1
+- preprint | medRxiv (all) | 2026-12-09 | Maintaining HIV control in an era of severe funding uncertainty: multi-model cost-effectiveness analyses of HIV treatment and prevention scenarios in eight sub-Saharan African countries | https://www.medrxiv.org/content/10.64898/2026.12.08.26369933v1?rss=1

@@ -1,4 +1,4 @@
-# markets — 2026-12-10 (Tokyo) — 103 items
+# markets — 2026-12-10 (Tokyo) — 119 items
 # kind | source | published | title | link
 
 - news | CNBC Economy | 2026-12-09 | Liesman: Fed's Warsh is set to defy Trump on rates…again | https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html
@@ -56,7 +56,19 @@
 - news | CNBC Top News | 2026-12-10 | Nasdaq futures tumble 1.7%, reversing earlier gains, as traders assess Fed's hawkish rate outlook: Live updates | https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html
 - news | CNBC Top News | 2026-12-10 | This hair loss stock is up 600% since its IPO. Here's why Cramer sees more upside | https://www.cnbc.com/2026/12/09/this-stock-is-up-600percent-since-its-ipo-why-cramer-sees-more-upside.html
 - news | CNBC Top News | 2026-12-10 | Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary | https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html
+- news | CNBC Top News | 2026-12-10 | U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says | https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html
+- news | CNBC Top News | 2026-12-10 | Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record | https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html
+- news | CNBC Top News | 2026-12-10 | Unemployment insurance websites down in several US states after suspected cyberattack | https://www.cnbc.com/2026/12/10/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack.html
+- news | CNBC Top News | 2026-12-10 | Gold is heading for its worst year since 2013 with market looking for a bottom | https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html
+- news | CNBC Top News | 2026-12-10 | Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network | https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html
+- news | CNBC Top News | 2026-12-10 | TSMC’s November sales jump as AI chip demand stays strong | https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html
+- news | CNBC Top News | 2026-12-10 | Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them? | https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html
+- news | CNBC Top News | 2026-12-10 | Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips | https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html
+- news | CNBC Top News | 2026-12-10 | Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap | https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html
+- news | CNBC Top News | 2026-12-10 | Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly? | https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html
+- news | CNBC Top News | 2026-12-10 | Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war | https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html
 - official | ECB press | 2026-12-09 | Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography | https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html
+- official | ECB press | 2026-12-10 | Frank Elderson: Interview with Milano Finanza | https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html
 - official | Federal Reserve press releases | 2026-12-09 | Federal Reserve issues FOMC statement | https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
 - official | Federal Reserve press releases | 2026-12-09 | Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting | https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm
 - news | MarketWatch Top Stories | 2026-12-09 | Has inflation peaked? This bond giant says yes. | https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories
@@ -104,3 +116,7 @@
 - news | WSJ Markets | 2026-12-10 | Oil Falls as Market Assesses Supply Outlook Against Geopolitical Tensions | https://www.wsj.com/finance/commodities-futures/oil-falls-as-market-assesses-supply-outlook-against-geopolitical-tensions-ad165846?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-10 | Asian Stock Markets Rise Post-Fed as AI Gains | https://www.wsj.com/finance/stocks/asian-stock-markets-rise-post-fed-as-ai-gains-cff3033f?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-10 | Gold Prices Fall Amid Inflation Concerns | https://www.wsj.com/finance/commodities-futures/gold-prices-fall-amid-inflation-concerns-4a6ffd3f?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-10 | Gold Could Gain Up to 20% Next Year, Industry Body Says | https://www.wsj.com/finance/commodities-futures/gold-could-gain-up-to-20-next-year-industry-body-says-8590be4c?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-10 | Eurozone Bond Yields Fall, Euro Retreats After Fed Rate Hike | https://www.wsj.com/finance/treasury-yields-near-5-seen-compelling-6683dfaa?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-10 | European TTF Gas Rises But LNG Supply Concerns Ease | https://www.wsj.com/finance/commodities-futures/european-ttf-gas-rises-but-lng-supply-concerns-ease-ded71900?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-10 | U.A.E. Combines Dubai, Abu Dhabi Stock Indices in New Benchmark | https://www.wsj.com/finance/stocks/u-a-e-combines-dubai-abu-dhabi-stock-indices-in-new-benchmark-47de48ba?mod=rss_markets_main

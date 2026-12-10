@@ -1,4 +1,4 @@
-# biology — 2026-12-10 (Tokyo) — 49 items
+# biology — 2026-12-10 (Tokyo) — 50 items
 # kind | source | published | title | link
 
 - preprint | bioRxiv bioengineering | 2026-12-09 | DynamicsNet: A generalizable neural network for estimating human motion dynamics from kinematics across daily and athletic activities | https://www.biorxiv.org/content/10.64898/2026.12.05.771653v1?rss=1
@@ -49,4 +49,5 @@
 - preprint | bioRxiv neuroscience | 2026-12-09 | Endothelial chemokine decoy ACKR1 mitigates no-reflow by suppressing inflammatory microthrombosis in ischemic stroke | https://www.biorxiv.org/content/10.64898/2026.12.07.772119v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-09 | Striatal Morpho-Electric Diversity Transcends Dopamine D1/D2 Receptor Identity | https://www.biorxiv.org/content/10.64898/2026.12.07.772122v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-09 | Beta-frequency subthalamic deep brain stimulation enhances cortical beta oscillations, slows responses and improves response control | https://www.biorxiv.org/content/10.64898/2026.12.08.772193v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-09 | Hunger-dependent serotonergic modulation of odor attraction in Drosophila larvae | https://www.biorxiv.org/content/10.64898/2026.12.09.772498v1?rss=1
 - journal | eLife | 2026-12-09 | Neurotrophin-3 produced by motor neurons non-cell autonomously regulates the development of pre-motor interneurons in the mouse developing spinal cord | https://elifesciences.org/articles/110788

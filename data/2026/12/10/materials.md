@@ -1,5 +1,47 @@
-# materials — 2026-12-10 (Tokyo) — 2 items
+# materials — 2026-12-10 (Tokyo) — 44 items
 # kind | source | published | title | link
 
 - journal | Nature Materials | 2026-12-09 | Unexpected lithium-ion clusters | https://www.nature.com/articles/s41563-026-02835-9
 - journal | Nature Materials | 2026-12-09 | Dense ion clouds in supramolecular biomaterials boost neuronal development and neurotransmission | https://www.nature.com/articles/s41563-026-02812-2
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Interpretable Machine Learning and First-Principles Design of Single-Atom MXene Electrocatalysts for Selective Methane-to-Methanol Conversion | https://arxiv.org/abs/2612.13789
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Vapor Growth of Lead-Free Inorganic Perovskite Nanowires for near-infrared Optical Lasing | https://arxiv.org/abs/2612.13911
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Diagonalization-Free, Sum-over-Bands $GW$ Calculations with Quasiquadratic Scaling | https://arxiv.org/abs/2612.13968
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Moisture-Driven Corrosion of Ni--Cr Alloys in MgCl$_2$--NaCl Molten Salts: A Coupled Reaction--Diffusion Phase-Field Study | https://arxiv.org/abs/2612.13993
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Ferroelectric control of topological charges in charged nodal surfaces | https://arxiv.org/abs/2612.14196
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | A large language model mined database of defect levels in semiconductors | https://arxiv.org/abs/2612.14243
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Theory of STM-Induced Hydrogen Desorption from Diamond | https://arxiv.org/abs/2612.14339
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Extended Ligand $\pi$-Conjugation Enables Strong Interlayer Electronic Coupling in Two-Dimensional Metal-Organic Frameworks | https://arxiv.org/abs/2612.14352
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Composition and Size Control of Magnetic Ordering in Ni-Co-Cu Alloys and Nanoparticles | https://arxiv.org/abs/2612.14460
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Finite-Temperature Potential Energy Surfaces for Universal Machine Learning Interatomic Potentials | https://arxiv.org/abs/2612.14588
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Powder-averaged spin-flip SANS from helical magnetic structures | https://arxiv.org/abs/2612.14721
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Dependence of characteristics of alloyed nanocrystalline Cu films on the choice of alloying metal (Zr, Ta, W) | https://arxiv.org/abs/2612.14739
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Conditions for the growth of high-quality Ti-Al-N films by atom-by-atom growth simulations | https://arxiv.org/abs/2612.14783
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | VQViP: An Integrated Platform for Structure Visualization, Analysis, and Plotting of VASP and Quantum ESPRESSO Calculations | https://arxiv.org/abs/2612.14814
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Monte Carlo simulations of skyrmion formation and stability in edge-engineered $\mathrm{NiI_2}$ nanoflakes | https://arxiv.org/abs/2612.14842
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Microscopic Origin of Avoided Crossings and Tunable Spin Hall Response in Bilayer Altermagnet Ni2I4 | https://arxiv.org/abs/2612.14883
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Twist-assisted optical resolution of magnetic polymorphs in 2D antiferromagnet CrSBr | https://arxiv.org/abs/2612.14913
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | AI-Guided Discovery of Magnetism in a Trinuclear Fe2Ni Metal-Organic Framework | https://arxiv.org/abs/2612.14927
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Large-Area Interlayer Domain Formation in 3R-MoS$_2$ by Gold-Assisted Exfoliation: Towards Scalable Moir\'e Engineering | https://arxiv.org/abs/2612.14940
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | SPADE: Budgeted Cross-Modal Retrieval for Raman-Guided Discovery of Two-Dimensional Crystals | https://arxiv.org/abs/2612.15010
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Linking Nanoscale Interlayer Structure to Macroscopic Adhesion for Metal-Polymer Interface Design | https://arxiv.org/abs/2612.15011
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | How much of a simulated obstacle strength is the simulation? Setup bias in molecular dynamics of dislocation defect interactions in tungsten | https://arxiv.org/abs/2612.15024
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Fluence-Controlled Reversal of Coherent Interlayer Sliding in a Polar Weyl Semimetal | https://arxiv.org/abs/2612.15039
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Magnetocrystalline anisotropy and N\'eel vector reorientation driven by first-order spin-orbit splitting in p-type altermagnetic $\alpha$-MnTe | https://arxiv.org/abs/2612.15045
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Aluminium, slip planarity, and notch fatigue performance in Ti alloys | https://arxiv.org/abs/2612.15053
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Origin of Negative Thermal Expansion in Metal-Organic Framework 5 beyond the Quasi-Harmonic Approximation | https://arxiv.org/abs/2612.15071
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | When Does the Plasmon-Pole Approximation Work in GW? Insights from Doped and Defective Diamond | https://arxiv.org/abs/2612.15269
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Same accuracy, different physics? Model multiplicity in machine-learned structure-property relations | https://arxiv.org/abs/2612.15341
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Thermal collapse and dynamical narrowing of a Th-229 nuclear clock transition in Calcium Fluoride | https://arxiv.org/abs/2612.15403
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | \item Line-shaped heater reduces the dimensionality of heat flow | https://arxiv.org/abs/2612.15416
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Multiscale magnetometry reveals ferrimagnetism in single-crystalline flakes of a two-dimensional metal-organic framework | https://arxiv.org/abs/2612.15430
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Ion-stimulated mycelium growth enhances bond strength for bio-hybrid systems | https://arxiv.org/abs/2612.13741
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Quantum Dots as Electrostatic Nanoprobes for Functional Imaging of the Tumor Microenvironment Using the Quantum-Confined Stark Effect | https://arxiv.org/abs/2612.13746
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Molecular Crystal Structure Functions for Dark Matter Detectors | https://arxiv.org/abs/2612.13829
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Observation of superlubric sliding ferroelectricity | https://arxiv.org/abs/2612.13844
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Exchange dictates the phase diagram of twisted bilayer MoTe2 | https://arxiv.org/abs/2612.13881
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Inverse Faraday and inverse Cotton-Mouton effects in nonrelativistic magnets: Spin and orbital responses with spin point group analysis | https://arxiv.org/abs/2612.14115
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Tunable Band Gap and Spin Transport in Heterogeneous Armchair Nanotubes through Rashba Spin-Orbit Coupling | https://arxiv.org/abs/2612.14513
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Phase-inversion Duality in the Percolating Metal-Insulator Transition of a Correlated Oxide | https://arxiv.org/abs/2612.14668
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Hindered Translation Dominates Entropy Changes in Laser-Induced Temperature-Jump Measurements at Pt(111) Electrodes | https://arxiv.org/abs/2612.15054
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Simulations of Vapor-Liquid and Adsorption Equilibria using Machine Learned Interatomic Potentials | https://arxiv.org/abs/2612.15193
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-10 | Linear Scaling computation of Wannier functions: Applications to amorphous silicon, amorphous silica and Born effective charges | https://arxiv.org/abs/2612.15205
