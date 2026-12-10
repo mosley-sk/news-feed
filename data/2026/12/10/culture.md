@@ -1,4 +1,4 @@
-# culture — 2026-12-10 (Tokyo) — 92 items
+# culture — 2026-12-10 (Tokyo) — 115 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-09 | The 9 best dating apps for women in 2026, tested and ranked | https://mashable.com/roundup/best-dating-apps-women-2026-tested-ranked
@@ -54,6 +54,13 @@
 - news | Mashable | 2026-12-09 | Dropout turns prank calls into a game show with Spam Likely | https://mashable.com/entertainment/dropout-spam-likely-trailer
 - news | Mashable | 2026-12-09 | A $54 lobster salad has sparked a surprisingly heated debate about manners | https://mashable.com/life/nicky-hilton-nanny-lobster-salad-internet-debate
 - news | Mashable | 2026-12-09 | Facebook is testing out a Repost button like Instagram | https://mashable.com/tech/facebook-is-testing-out-a-repost-button
+- news | Mashable | 2026-12-09 | GTA 6 online mode could launch in summer 2027 or later | https://mashable.com/entertainment/gta-grand-theft-auto-6-online-release-date-delayed-summer-2027
+- news | Mashable | 2026-12-10 | Mormon apostle tells followers, AI cannot create God’ | https://mashable.com/tech/mormon-apostle-ai-cannot-create-god
+- news | Mashable | 2026-12-10 | Google unveils Nano Banana 3, its latest AI image generation model | https://mashable.com/tech/google-nano-banana-3-launch-ai-image-generator
+- news | Mashable | 2026-12-10 | NYT Connections hints today: Meanings for each word for Dec. 10, 2026 | https://mashable.com/entertainment/nyt-connections-hints-meanings-december-10-2026
+- news | Mashable | 2026-12-10 | NYT Connections hints today: Clues, answers for December 10, 2026 | https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-10-2026
+- news | Mashable | 2026-12-10 | NYT Strands hints, answers for December 10, 2026 | https://mashable.com/entertainment/strands-nyt-hint-december-10-2026
+- news | Mashable | 2026-12-10 | Wordle today: Answer, hints for December 10, 2026 | https://mashable.com/entertainment/wordle-today-answer-december-10-2026
 - news | Polygon | 2026-12-09 | The Status of Every 2025 Game Awards Reveal, One Year Later | https://www.polygon.com/game-awards-2025-every-announcement-one-year-later/
 - news | Polygon | 2026-12-09 | Sonic the Hedgehog 4 Gets First Official Trailer With a Surprise Time-Travel Twist | https://www.polygon.com/sonic-the-hedgehog-4-trailer-metal-sonic-sonic-cd/
 - news | Polygon | 2026-12-09 | Should you buy Eddie's NFT in GTA 6? | https://www.polygon.com/gta-6-nft-eddie-acosta-say-yes-to-yield-should-you-buy-grand-theft-auto/
@@ -74,6 +81,12 @@
 - news | Polygon | 2026-12-09 | 3 Reasons Final Fantasy 17 Won't Show Up at The Game Awards 2026 | https://www.polygon.com/final-fantasy-17-game-awards-tga-2026/
 - news | Polygon | 2026-12-09 | 2025's $960 Million Gaming Blockbuster Is Officially Leaving Peacock | https://www.polygon.com/minecraft-movie-streaming-leaving-peacock-december-2026/
 - news | Polygon | 2026-12-09 | Steam Officially Makes 9/10 Wild West Shooter Free to Keep Forever | https://www.polygon.com/call-of-juarez-gunslinger-free-steam-december-2026/
+- news | Polygon | 2026-12-09 | Avengers: Doomsday Directors Make Official Spoiler Plea to Fans Ahead of Release | https://www.polygon.com/avengers-doomsday-spoilers-russo-brothers-marvel/
+- news | Polygon | 2026-12-09 | Goodbye Star Wars, the Greatest Sci-Fi Trilogy of All Time Has Officially Arrived | https://www.polygon.com/dune-part-3-review/
+- news | Polygon | 2026-12-09 | All outfits and how to unlock them in Pokémon Pokopia | https://www.polygon.com/pokemon-pokopia-outfits-cosmetics-hair-unlock-locations/
+- news | Polygon | 2026-12-09 | Inscryption Creator Reveals Spiritual Sequel Steam Release in April 2027 | https://www.polygon.com/inscryption-sequel-pony-island-2-release-date-2027/
+- news | Polygon | 2026-12-10 | The moment Mandy went viral... - GTA 6 | https://www.polygon.com/video/the-moment-mandy-went-viral-gta-6/
+- news | Polygon | 2026-12-10 | 10 Most Iconic Green Cards in Magic: The Gathering History | https://www.polygon.com/mtg-best-green-cards-magic-the-gathering/
 - news | Rolling Stone | 2026-12-09 | The 25 Best Country and Americana Albums of 2026 | https://www.rollingstone.com/music/music-country-lists/best-country-albums-of-2026-1235657585/
 - news | Rolling Stone | 2026-12-09 | Michael McDonald Can’t Believe He’s Part of ‘GTA VI’: ‘Closest Thing to a Hit I’ve Had in a While’ | https://www.rollingstone.com/music/music-features/michael-mcdonald-interview-song-in-grand-theft-auto-game-1235672177/
 - news | Rolling Stone | 2026-12-09 | ‘Avengers: Doomsday’ Directors: Pretty, Pretty Please Don’t Spoil Our Movie | https://www.rollingstone.com/tv-movies/tv-movie-news/avengers-doomsday-directors-dont-spoil-movie-1235672694/
@@ -93,3 +106,13 @@
 - news | Rolling Stone | 2026-12-09 | See Rick Moranis’ Hilarious Return to the Screen in ‘Spaceballs: The New One’ Trailer | https://www.rollingstone.com/tv-movies/tv-movie-news/spaceballs-the-new-one-trailer-rick-moranis-mel-brooks-1235672977/
 - news | Rolling Stone | 2026-12-09 | Comics Legend Grant Morrison Explains How Frank Miller Changed Pop Culture | https://www.rollingstone.com/tv-movies/tv-movie-features/frank-miller-death-grant-morrison-interview-batman-1235672997/
 - news | Rolling Stone | 2026-12-09 | Katseye’s Sophia Laforteza Details Return to Stage: ‘I Can’t Wait to See Your Beautiful Faces’ | https://www.rollingstone.com/music/music-news/katseye-sophia-laforteza-return-to-stage-lollapalooza-india-1235672981/
+- news | Rolling Stone | 2026-12-09 | The Best Dolby Atmos Soundbars for Low-Pro, Premium Sound | https://www.rollingstone.com/product-recommendations/tech/best-dolby-atmos-soundbars-2-1235672133/
+- news | Rolling Stone | 2026-12-09 | David Lynch Estate Gives Blessing to ‘Twin Peaks’ Video Game | https://www.rollingstone.com/tv-movies/tv-movie-news/david-lynch-estate-twin-peaks-the-game-1235673088/
+- news | Rolling Stone | 2026-12-09 | Ellie Goulding Withdraws Lawsuit Against Former Managers Over Live Nation Ties | https://www.rollingstone.com/music/music-news/ellie-goulding-withdraws-lawsuit-against-former-managers-1235672991/
+- news | Rolling Stone | 2026-12-09 | Billy Strings, Julie Andrews Documentaries Set to Premiere at Sundance Film Festival | https://www.rollingstone.com/music/music-news/sundance-music-docs-bruce-julie-billy-strings-film-1235673200/
+- news | Rolling Stone | 2026-12-09 | The Best Entry Level Home Theater Projectors | https://www.rollingstone.com/product-recommendations/electronics/best-projectors-under-500-dollars-1045326/
+- news | Rolling Stone | 2026-12-09 | Flu or Covid? These At-Home Tests Tell You What You’ve Got Before You Head Out for the Holidays | https://www.rollingstone.com/product-recommendations/lifestyle/flu-vs-covid-19-variant-home-test-kit-reviews-buy-online-1235672648/
+- news | Rolling Stone | 2026-12-10 | Sonos’ Best Speakers Are Still Discounted Post Black Friday — Save Up to $100 | https://www.rollingstone.com/product-recommendations/tech/best-sonos-deals-1329581/
+- news | Rolling Stone | 2026-12-10 | Aaron Carter’s Son to Receive $850,000 in Lawsuit Over Xanax Prescriptions | https://www.rollingstone.com/music/music-news/aaron-carter-son-princeton-settlement-xanax-prescriptions-1235673116/
+- news | Rolling Stone | 2026-12-10 | Randy Newman Performs a Song About Taylor Swift at Secret Show in Los Angeles | https://www.rollingstone.com/music/music-news/randy-newman-taylor-swift-song-secret-show-los-angeles-1235673220/
+- news | Rolling Stone | 2026-12-10 | Olivia Dean Copyright Battle With Bill Withers Publisher Reaches Tentative Settlement | https://www.rollingstone.com/music/music-news/olivia-dean-copyright-battle-bill-withers-publisher-1235673257/

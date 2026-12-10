@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T21:52:11.651705+00:00",
- "newItems": 536,
+ "updated": "2026-12-10T03:15:04.045217+00:00",
+ "newItems": 263,
  "feeds": 105,
  "failing": 0,
  "results": [
@@ -197,7 +197,7 @@
    "section": "japan",
    "url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
    "ok": true,
-   "entries": 44,
+   "entries": 47,
    "kept": 40,
    "error": null,
    "http": 200
@@ -384,8 +384,8 @@
    "section": "tech",
    "url": "https://hnrss.org/frontpage?points=200",
    "ok": true,
-   "entries": 10,
-   "kept": 10,
+   "entries": 9,
+   "kept": 9,
    "error": null,
    "http": 200
   },

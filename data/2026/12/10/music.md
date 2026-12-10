@@ -1,4 +1,4 @@
-# music — 2026-12-10 (Tokyo) — 101 items
+# music — 2026-12-10 (Tokyo) — 107 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-09 | Sinevibes turns wind turbulence into a FREE effect with Drift v3 | https://bedroomproducersblog.com/2026/12/09/sinevibes-drift-free/
@@ -6,6 +6,7 @@
 - news | Bedroom Producers Blog | 2026-12-09 | ToneGrid packs NAM captures, pedals, and VST3 hosting into a FREE guitar rig | https://bedroomproducersblog.com/2026/12/09/tonegrid-guitar-rig/
 - news | Bedroom Producers Blog | 2026-12-09 | Sound Dust’s naive Test Drive is a FREE tape-layered instrument for Kontakt | https://bedroomproducersblog.com/2026/12/09/sound-dusts-naive-test-drive/
 - news | CDM (Create Digital Music) | 2026-12-09 | Take a meditative trip with Pooja B’s solo debut — and listen to her on diversity | https://cdm.link/pooja-b-solo-debut/
+- news | CDM (Create Digital Music) | 2026-12-09 | Otherworldly undulating winds in Sinevibes Drift plug-in — free | https://cdm.link/sinevibes-drift-plug-in-free/
 - news | Gearnews | 2026-12-09 | Endorphin.es Pacific Dream Amplifier: An ocean of ambient | https://www.gearnews.com/endorphin-es-pacific-dream-amplifier-synth/
 - news | Gearnews | 2026-12-09 | VANIX at the Disco – Sounds and Presets | https://www.gearnews.com/vanix-at-the-disco-sounds-presets-synths/
 - news | Gearnews | 2026-12-09 | Forgotten Studio Effects That Deserve a Comeback | https://www.gearnews.com/forgotten-studio-effects/
@@ -70,6 +71,8 @@
 - news | KVR new plugins & apps | 2026-12-09 | Weird Software Company Weird Clipper | https://www.kvraudio.com/product/weird-clipper-by-weird-software-company?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42028
 - news | KVR new plugins & apps | 2026-12-09 | Weird Software Company Weird Preset Transfer | https://www.kvraudio.com/product/weird-preset-transfer-by-weird-software-company?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42029
 - news | KVR new plugins & apps | 2026-12-09 | NoiseAsh Heater 3 | https://www.kvraudio.com/product/heater-3-by-noiseash?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42030
+- news | KVR new plugins & apps | 2026-12-10 | Tuneform Wavebash | https://www.kvraudio.com/product/wavebash-by-tuneform?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42032
+- news | KVR new plugins & apps | 2026-12-10 | Jeremy Wentworth JW-Plugins | https://www.kvraudio.com/product/jw-plugins-by-jeremy-wentworth?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42033
 - news | Music Business Worldwide | 2026-12-09 | Spotify cuts around 400 jobs – approximately 5% of its global workforce | https://www.musicbusinessworldwide.com/spotify-cuts-around-400-jobs-approximately-5-of-its-global-workforce/
 - news | Music Business Worldwide | 2026-12-09 | Suno asks court to dismiss Jason Isbell and The Chicks’ expanded class action, claiming it would create a ‘shadow state law IP regime’ | https://www.musicbusinessworldwide.com/suno-asks-court-to-dismiss-jason-isbell-and-the-chicks-expanded-class-action-claiming-it-would-create-a-shadow-state-law-ip-regime/
 - news | Music Business Worldwide | 2026-12-09 | Colombia moves toward 19% VAT on concert tickets over $60 – Live Nation’s Ticketmaster and OCESA warn demand could fall by up to 30% | https://www.musicbusinessworldwide.com/colombia-moves-toward-19-vat-on-concert-tickets-over-60-live-nations-ticketmaster-and-ocesa-warn-demand-could-fall-by-up-to-30/
@@ -77,6 +80,7 @@
 - news | Music Business Worldwide | 2026-12-09 | AI turned streaming fraud into an industry. The fix starts at the upload gate. | https://www.musicbusinessworldwide.com/ai-turned-streaming-fraud-into-an-industry-the-fix-starts-at-the-upload-gate/
 - news | Music Business Worldwide | 2026-12-09 | Symphonic expands in India, hiring ex-Orchard and Saregama exec Vijay Kadam as Senior Director of Label Development and A&R | https://www.musicbusinessworldwide.com/symphonic-expands-in-india-hiring-ex-orchard-and-saregama-exec-vijay-kadam-as-senior-director-of-label-development-and-ar/
 - news | Music Business Worldwide | 2026-12-09 | UMPG, Concord, and ABKCO file third amended complaint in $3B lawsuit against Anthropic and its CEO | https://www.musicbusinessworldwide.com/umpg-concord-and-abkco-file-third-amended-complaint-in-3b-lawsuit-against-anthropic-and-its-ceo/
+- news | Music Business Worldwide | 2026-12-10 | Merlin promotes Marta de la Hoz to VP, Reporting, Insights and Business Analytics | https://www.musicbusinessworldwide.com/merlin-promotes-marta-de-la-hoz-to-vp-reporting-insights-and-business-analytics/
 - news | MusicRadar | 2026-12-09 | Caroline Guitar Company reinvents the harmonic percolator – and it is not just for noise rock | https://www.musicradar.com/guitars/caroline-guitar-company-parks-and-wreck-pedal
 - news | MusicRadar | 2026-12-09 | “Human artistry should be elevated”: The Ivors, Youtube and others announce moves to bolster human creativity | https://www.musicradar.com/music-industry/the-ivors-youtube-and-others-announce-moves-to-bolster-human-creativity-in-a-world-drowning-in-ai-slop
 - news | MusicRadar | 2026-12-09 | “Sonically capable and decent value”: Donner DAM1000 review | https://www.musicradar.com/music-tech/mixers/donner-dam1000-review
@@ -87,6 +91,7 @@
 - news | MusicRadar | 2026-12-09 | "He said, ‘They don’t need me’”: Bon Iver recalls the time he didn’t quite get to play with Prince | https://www.musicradar.com/artists/singers-songwriters/bon-iver-recalls-the-time-he-didnt-quite-get-to-play-with-prince-prince-just-leaned-into-him-and-said-they-got-it-they-dont-need-me
 - news | MusicRadar | 2026-12-09 | Behringer brings back the vintage drum machine behind Jean-Michel Jarre's Oxygène and Aphex Twin's Minipops 67 | https://www.musicradar.com/music-tech/behringer-brings-back-the-vintage-drum-machine-behind-jean-michel-jarres-oxygene-and-aphex-twins-minipops-67
 - news | MusicRadar | 2026-12-09 | Levi Seacer Jr on the musical knowledge behind Prince’s pop genius | https://www.musicradar.com/artists/levi-seacer-jr-on-the-musical-knowledge-behind-prince-pop-genius
+- news | MusicRadar | 2026-12-10 | “I have zero qualms about the performance of the Katana 15 HX for music production”: MSI Katana 15 HX B14WFK review | https://www.musicradar.com/music-tech/laptops-computers/msi-katana-15-hx-review
 - news | Rekkerd | 2026-12-09 | BOOM ONE Update 27-01: Granular designs, snowmobile & ambiences | https://rekkerd.org/boom-one-update-27-01-granular-designs-snowmobile-ambiences/
 - news | Rekkerd | 2026-12-09 | Synapse Audio updates DUNE 3 software synthesizer to v3.7 | https://rekkerd.org/synapse-audio-updates-dune-3-software-synthesizer-to-v3-7/
 - news | Rekkerd | 2026-12-09 | Pastel – Funky House DNA sample pack by Loopmasters | https://rekkerd.org/pastel-funky-house-dna-sample-pack-by-loopmasters/
@@ -102,3 +107,4 @@
 - news | Synth Anatomy | 2026-12-09 | Roland FANTOM-0 synth workstations: firmware 1.5 brings new features | https://synthanatomy.com/2026/12/roland-fantom-0-the-mighty-fantom-engine-in-a-portable-budget-format.html
 - news | Synth Anatomy | 2026-12-09 | Behringer BMX, the hybrid sampling drum machine is available now worldwide: again in Europe | https://synthanatomy.com/2026/12/behringer-bmx-a-hybrid-sampling-drum-machine-with-cloned-oberheim-dmx-core.html
 - news | Synth Anatomy | 2026-12-09 | Erica Synths Bullfrog Mix: four-channel performance mixer with built-in FXs | https://synthanatomy.com/2026/12/erica-synths-bullfrog-mix-4-channel-performance-mixer-with-built-in-fxs.html
+- news | Synth Anatomy | 2026-12-09 | Sinevibes Drift v3: the free wind turbulence simulator FX plugin gets a major update | https://synthanatomy.com/2026/12/sinevibes-drift-v3-the-free-wind-turbulence-simulator-fx-plugin-gets-a-major-update.html

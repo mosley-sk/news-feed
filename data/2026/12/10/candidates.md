@@ -1,10 +1,10 @@
 # Candidates — 2026-12-10 (Tokyo) — last 24h
-# 4296 items collected, 4225 after mutes, 3788 distinct stories; top stories per section below.
+# 4559 items collected, 4484 after mutes, 4009 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (403 stories)
+## world (435 stories)
 - 10.5 | news | 6 sources: New York Times World; Al Jazeera; The Japan Times; Japan Today +2 | 2026-12-09 | Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say | https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html
   > The attack on Kingdom Tower was the latest in a string of recent strikes on the nation’s capital, underscoring the ability of the Iran-backed rebels in Yemen to hit deep inside Saudi Arabia.
   also: https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss https://www.japantimes.co.jp/news/2026/12/09/world/politics/houthis-saudi-landmark-warning/
@@ -26,9 +26,9 @@
 - 6.0 | news | 3 sources: Al Jazeera; France 24; The Japan Times | 2026-12-09 | North Korea launches ballistic missiles towards sea, Seoul's military says | https://www.france24.com/en/asia-pacific/20261209-north-korea-launches-suspected-missile-towards-sea-seoul-military-says
   > North Korea fired multiple ballistic missiles towards the sea, South Korea's military said Wednesday, just days after Pyongyang's leader Kim Jong-un made his…
   also: https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea?traffic_source=rss https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/north-korea-missile-japan-december/
-- 5.5 | news | 4 sources: France 24; BBC World; Japan Today; Rolling Stone | 2026-12-09 | Princess Diana's 'revenge dress' goes up for auction | https://www.france24.com/en/video/20261209-princess-diana-s-revenge-dress-goes-up-for-auction
-  > It is an iconic dress that became a symbol of heartbreak, scandal, and revenge. Princess Diana's black evening gown, dubbed the 'Revenge Dress', is going up…
-  also: https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss https://japantoday.com/category/world/princess-diana%E2%80%99s-iconic-black-%E2%80%98revenge-dress%E2%80%99-sells-at-auction-for-7.2-million
+- 5.5 | news | 4 sources: France 24; BBC World; Japan Today; Rolling Stone | 2026-12-09 | Diana's 'revenge dress' sells for record $5.8 mn at New York auction | https://www.france24.com/en/video/20261209-diana-s-revenge-dress-sells-for-record-5-8-mn-at-new-york-auction
+  > Princess Diana's famous "revenge dress" that she wore on the evening that then-Prince Charles made a public admission of adultery sold for $5.8 million…
+  also: https://www.france24.com/en/video/20261209-princess-diana-s-revenge-dress-goes-up-for-auction https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss
 - 5.5 | news | 2 sources: France 24; Japan Today | 2026-12-08 | 'Extremist' AfD to lead Germany's first far-right state government since World War II | https://www.france24.com/en/video/20261208-extremist-afd-to-lead-germany-s-first-far-right-state-government-since-world-war-ii
   > Germany's far-right AfD party took power in one of Germany's 16 federal states ​on Tuesday for the first time since the end of World War Two, in what…
   also: https://japantoday.com/category/world/afd-to-lead-germany%27s-first-far-right-state-government-since-world-war-two3
@@ -42,13 +42,16 @@
   > Jensen Huang's return as Nvidia CEO demonstrates that the U.S.-China artificial intelligence race is not just about semiconductors, but tech talent too.
   also: https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss
 
-## japan (277 stories)
+## japan (307 stories)
 - 7.0 | news | 5 sources: BBC World; Nikkei Asia; Techmeme; Japan Today +1 | 2026-12-09 | Australia's eSafety Commissioner fines TikTok AU$364K for failing to provide documents about its under-16 social media ban compliance, the first under the law (BBC) | https://www.techmeme.com/261209/p20#a261209p20
   > BBC : Australia's eSafety Commissioner fines TikTok AU$364K for failing to provide documents about its under-16 social media ban compliance, the first under the law — TikTok has become the first company to be fined for alleged offences linked to Australia's social media ban for under-16s.
   also: https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss https://asia.nikkei.com/business/technology/australia-hits-tiktok-with-first-penalty-under-teen-social-media-ban
 - 6.0 | news | 1 sources: Nikkei Asia |  | Yen hits 4-month low against dollar after Fed rate hike | https://asia.nikkei.com/business/markets/currencies/yen-hits-4-month-low-against-dollar-after-fed-rate-hike
+- 6.0 | news | 1 sources: The Japan Times | 2026-12-10 | Yen reaches weakest level since July as Fed hikes interest rates | https://www.japantimes.co.jp/business/2026/12/10/yen-slumps-july-level/
+  > The U.S. Federal Reserve also signaled that further monetary-policy tightening is likely next year.
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-09 | Japan rewrites its playbook for defending the yen from bears | https://www.japantimes.co.jp/business/2026/12/09/economy/yen-defense-playbook-rewrite/
   > Tokyo has spent a record ¥27 trillion this year propping up its beleaguered currency, but it's not just the scale of its intervention that's changed.
+- 5.0 | official | 1 sources: Bank of Japan | 2026-12-10 | (Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases | http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-08 | Warning against Scams Using the Bank of Japan's Name | http://www.boj.or.jp/en/about/organization/notice/index.htm
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-06 | Monetary Base and the Bank of Japan's Transactions (Nov.) | http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf
   also: http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf http://www.boj.or.jp/en/statistics/boj/other/mb/mb.htm
@@ -58,11 +61,8 @@
   also: http://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-02 | Japanese Government Bonds Held by the Bank of Japan | http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx
   also: http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261120.xlsx http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261110.xlsx
-- 5.0 | official | 1 sources: Bank of Japan | 2026-12-02 | Bank of Japan Accounts (November 30) | http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm
-  also: http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261120.htm http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261110.htm
-- 5.0 | official | 1 sources: Bank of Japan | 2026-11-27 | (BOJ Review) Developments in JGB Market-Making Business by Securities Companies | http://www.boj.or.jp/en/research/wps_rev/rev_2026/rev26e14.htm
 
-## markets (270 stories)
+## markets (291 stories)
 - 6.0 | news | 1 sources: CNBC Economy | 2026-11-30 | Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations | https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html
   > Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.
 - 5.5 | news,official | 2 sources: CNBC Economy; Federal Reserve press releases | 2026-11-18 | Minutes of the Federal Open Market Committee, October 27-28, 2026 | https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm
@@ -71,6 +71,12 @@
   > Nvidia CEO Jensen Huang is due to appear before the House Intelligence Committee on Thursday for a closed-door, classified hearing.
 - 5.0 | news | 1 sources: CNBC Top News | 2026-12-09 | AI chip export controls added to defense bill with days before possible shutdown | https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html
   > The push to impose new export controls comes on the heels of a ballooning Nvidia scandal, in which CEO Jensen Huang had an affair with an alleged Chinese spy.
+- 4.5 | news | 2 sources: CNBC Top News; WSJ Markets | 2026-12-08 | U.S. Stocks Up Ahead of Fed Decision | https://www.wsj.com/finance/stocks/u-s-stocks-up-ahead-of-fed-decision-d6270cb5?mod=rss_markets_main
+  > U.S. stocks rose ahead of Wednesday’s Federal Reserve decision, as traders awaited signals from the central bank and artificial-intelligence bellwether Nvidia.
+  also: https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html
+- 4.5 | news | 2 sources: WSJ Markets; France 24 | 2026-12-09 | Federal Reserve defies Trump with second rate hike | https://www.france24.com/en/federal-reserve-defies-trump-with-second-rate-hike
+  > The US Federal Reserve has defied President Donald Trump, and raised its key interest rate for the second time this year, to 4-4.25%. The central bank is…
+  also: https://www.wsj.com/economy/central-banking/u-s-treasury-yields-fall-ahead-of-anticipated-25-basis-point-fed-interest-rate-hike-ab2ac4f0?mod=rss_markets_main https://www.wsj.com/economy/central-banking/u-s-treasury-yields-little-changed-as-market-ponders-feds-rate-path-beyond-expected-hike-2eca4ee6?mod=rss_markets_main
 - 4.5 | news | 2 sources: CNBC Top News; TechCrunch | 2026-12-08 | New York Times sues Musk's SpaceXSI for copyright infringement over AI training | https://www.cnbc.com/2026/12/08/new-york-times-sues-spacexsi-for-copyright-infringement-over-ai-training.html
   > The lawsuit requested billions of dollars in damages, claiming SpaceXSI infringes the Times' copyrights and diverts its web traffic to Grok.
   also: https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/
@@ -78,21 +84,27 @@
   also: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm
 - 4.0 | official | 1 sources: Federal Reserve press releases | 2026-12-09 | Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting | https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm
 - 4.0 | official | 1 sources: ECB press | 2026-12-09 | Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography | https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html
-- 4.0 | news | 1 sources: CNBC Economy | 2026-12-01 | Trump’s immigration crackdown is slowing the economy and shrinking the population, report says | https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html
-  > U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.
-- 4.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-09 | My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill? | https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories
-  > “Between my pension and Social Security, we have an income of about $7,600 a month.”
 
-## tech (593 stories)
+## tech (624 stories)
+- 6.0 | news | 3 sources: The Verge; The Register; The Hollywood Reporter | 2026-12-09 | Kodak brings back microfilm as a backup against digital data loss | https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss
+  > Kodak announced it's making microfilm products again, betting government agencies, universities, and libraries will want analog backups of their data following a wave of tech outages, cyberattacks, and widespread concern about the security of cryptography algorithms used to secure data in the wake of quantum computing and AI advancements. It said in a press release […]
+  also: https://www.theregister.com/off-prem/2026/12/09/kodak-brings-microfilm-back-into-the-picture/5315609 https://www.hollywoodreporter.com/business/business-news/kodak-microfilm-ai-cybersecurity-1236773488/
+- 6.0 | blog | 1 sources: Simon Willison | 2026-12-09 | datasette-llama-server 0.1a0 | https://simonwillison.net/2026/Dec/9/datasette-llama-server/
+  > Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provides HTTP API endpoints for loading new models and checking on the server status... which enabled this new Datasette…
+- 6.0 | news | 3 sources: Mashable; Ars Technica; TechCrunch | 2026-12-08 | Google’s Nano Banana 3 adds layers to take on pro image editing | https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/
+  > The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.
+  also: https://mashable.com/tech/google-nano-banana-3-launch-ai-image-generator https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/
 - 6.0 | blog | 1 sources: OpenAI news | 2026-12-02 | OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots | https://openai.com/index/expanding-our-salesforce-partnership
   > OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.
   also: https://openai.com/index/openai-aws-reinvent-2026
 - 6.0 | blog | 1 sources: Simon Willison | 2026-12-05 | datasette-llm 0.2a0 | https://simonwillison.net/2026/Dec/5/datasette-llm/
   > Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but…
 - 5.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-08 | ERIBench: A Comprehensive Benchmark for Embodied Reference Interaction in Human-Robot Scenarios | https://arxiv.org/abs/2612.08034
-  > With the remarkable advancements in Multimodal Large Language Models (MLLMs) in perception and generation, utilizing them as the central "brain" for embodied agents has emerged as a promising paradigm toward General Artificial Intelligence. While existing evaluation frameworks demonstrate the robust performance of MLLMs across non-interactive embodied tasks, they overlook the critical scenario of…
+  > With the remarkable advancements in Multimodal Large Language Models (MLLMs) in perception and generation, utilizing them as the central "brain" for embodied…
 - 5.0 | news | 1 sources: Techmeme | 2026-12-09 | Brain Co., which helps insurers, real estate firms, governments, and others incorporate AI, raised a $150M Series B led by Kleiner Perkins at a $1B valuation (Nick Lichtenberg/Fortune) | https://www.techmeme.com/261209/p38#a261209p38
-  > Nick Lichtenberg / Fortune : Brain Co., which helps insurers, real estate firms, governments, and others incorporate AI, raised a $150M Series B led by Kleiner Perkins at a $1B valuation — Ilya Fushman says he can ask ChatGPT, Claude or Gemini to write an investment memo for an early-stage company, “and frankly, it'll do a better job than me.
+  > Nick Lichtenberg / Fortune : Brain Co., which helps insurers, real estate firms, governments, and others incorporate AI, raised a $150M Series B led by Kleiner…
+- 5.0 | news | 1 sources: Techmeme | 2026-12-10 | 10-Q: Nvidia says it is reviewing deliveries of export-controlled chips in Taiwan involving an unidentified customer, and potential fines "could be material" (Wired) | https://www.techmeme.com/261209/p54#a261209p54
+  > Wired : 10-Q: Nvidia says it is reviewing deliveries of export-controlled chips in Taiwan involving an unidentified customer, and potential fines “could be…
 - 5.0 | blog | 1 sources: Google DeepMind blog | 2026-11-23 | Finding faster quantum algorithms with agents and formal verification | https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/
   > Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.
 - 5.0 | news | 1 sources: Techmeme | 2026-12-09 | A PhD student details how Claude Fable 5.2 identified a new dwarf planet candidate in just five hours after being prompted to analyze public telescope data (Anthropic) | https://www.techmeme.com/261209/p6#a261209p6
@@ -100,28 +112,17 @@
 - 4.5 | news | 2 sources: The Verge; The Economist: The world this week | 2026-12-09 | Just how shady is Trump’s Nvidia stock? | https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia
   > In late November, the stock market rallied immediately after Jensen Huang was reappointed as CEO of Nvidia - and so, likely, did President Donald Trump's…
   also: https://www.economist.com/the-world-this-week/2026/11/26/cartoon-donald-trump-helps-jensen-huang-retake-the-wheel-at-nvidia
-- 4.5 | news | 2 sources: The Verge; The Register | 2026-12-09 | Kodak brings back microfilm as a backup against digital data loss | https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss
-  > Kodak announced it's making microfilm products again, betting government agencies, universities, and libraries will want analog backups of their data following…
-  also: https://www.theregister.com/off-prem/2026/12/09/kodak-brings-microfilm-back-into-the-picture/5315609
 - 4.5 | news | 2 sources: TechCrunch; Techmeme | 2026-12-09 | Apple says ChatGPT was the most downloaded free iPhone app in the US for the second year in a row, followed by Gemini, TikTok, WhatsApp, Google, and Threads (Aisha Malik/TechCrunch) | https://www.techmeme.com/261209/p45#a261209p45
   > Aisha Malik / TechCrunch : Apple says ChatGPT was the most downloaded free iPhone app in the US for the second year in a row, followed by Gemini, TikTok,…
   also: https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/
-- 4.5 | news | 2 sources: Ars Technica; TechCrunch | 2026-12-08 | Google’s Nano Banana 3 adds layers to take on pro image editing | https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/
-  > The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.
-  also: https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/
 - 4.5 | news | 2 sources: The Verge; TechCrunch | 2026-12-08 | Anthropic blocks Claude from cybersecurity research that could crack encryption | https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research
   > Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement,…
   also: https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/
 - 4.5 | news | 2 sources: The Register; Mashable | 2026-12-07 | Google doubles API prices for Gemini coding models | https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004
   > Carbon and Argon launch discounts expire, with Flash users facing the same jump in January
   also: https://mashable.com/tech/google-doubles-gemini-api-rates-as-ai-assisted-coding-costs-surge
-- 4.5 | blog | 2 sources: OpenAI news; Simon Willison | 2026-12-05 | Quoting Joint statement from OpenAI and Anthropic | https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/
-  > In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects…
-  also: https://openai.com/index/joint-statement-recent-advances-cryptography https://openai.com/index/joint-statement-post-quantum-cryptography
-- 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-08 | Modular Geometric Complementary Filtering of Distributed IMUs and Deformation Observation for a Flexible Link | https://arxiv.org/abs/2612.08051
-  > Model-based control of flexible manipulators uses the link attitude, twist and deformation; joint encoders measure the joint motion but not the deformation.…
 
-## science (468 stories)
+## science (497 stories)
 - 7.5 | journal | 1 sources: PNAS | 2026-11-30 | 25 years of COMPASS: Histone H3K4 methylation-dependent and -independent functions in gene expression, development, and disease | https://www.pnas.org/doi/abs/10.1073/pnas.2631231123?af=R
   > Proceedings of the National Academy of Sciences, Volume 123, Issue 49, December 2026. SignificanceThe Complex of Proteins Associated with Set1 (COMPASS) family of enzymes is a central regulator of gene expression, development, and cell identity through histone H3 lysine 4 (H3K4) methylation with emerging catalytic and catalytic independent ...
   also: https://www.pnas.org/doi/abs/10.1073/iti4926123?af=R https://www.pnas.org/doi/abs/10.1073/pnas.2527001123?af=R
@@ -183,7 +184,7 @@
 - 4.5 | journal | 1 sources: eLife | 2026-12-04 | TBRS-associated DNMT3A mutations de-repress cortical interneuron differentiation to disrupt neuronal network function | https://elifesciences.org/articles/111056
   > Pathogenic mutations in DNMT3A cause Tatton-BrownRahman Syndrome (TBRS), a disorder characterized by somatic overgrowth of multiple tissues, including the…
 
-## health (284 stories)
+## health (323 stories)
 - 6.5 | journal | 1 sources: The Lancet | 2026-11-04 | [Comment] Inclusion of pregnant and lactating women in the Tumaini vaccine efficacy trial: a landmark advance | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02155-0/fulltext?rss=yes
   > The Tumaini trial protocol (NCT07842107) developed by the National Institute of Biomedical Research of the Democratic Republic of the Congo and partners to evaluate the efficacy of vaccines against Bundibugyo virus (BDBV) includes pregnant and lactating women. This trial represents a groundbreaking ethical and public health advance for two reasons: (1) it addresses the substantial threat of…
 - 6.5 | journal | 1 sources: The Lancet | 2026-12-05 | [Correspondence] Consolidating institutions without consolidating the room | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02287-7/fulltext?rss=yes
@@ -203,7 +204,7 @@
 - 4.5 | journal | 1 sources: Nature Medicine | 2026-12-09 | A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial | https://www.nature.com/articles/s41591-026-04765-0
   > Nature Medicine, Published online: 09 December 2026; doi:10.1038/s41591-026-04765-0 In a randomized physician-assistance trial, a newly developed large…
 
-## energy (140 stories)
+## energy (142 stories)
 - 7.5 | journal | 1 sources: Joule | 2026-11-17 | Metal-oxo clusters stabilize electron-selective interfaces for efficient perovskite solar cells | https://www.cell.com/joule/fulltext/S2542-4351(26)00421-6?rss=yes
   > Efficient perovskite photovoltaics require durable interfaces compatible with scalable manufacturing. Solution-processable metal-oxo clusters combine robust inorganic frameworks with tunable organic components to enhance charge extraction and suppress ion migration. Complementary clusters stabilize both interfaces of the electron-transport layer, enabling a certified efficiency of 26.7% and…
 - 4.5 | journal | 1 sources: Joule | 2026-12-08 | A glocalized battery circular economy amidst the EU black mass export ban | https://www.cell.com/joule/fulltext/S2542-4351(26)00467-8?rss=yes
@@ -215,20 +216,21 @@
 - 4.5 | journal | 1 sources: Joule | 2026-12-03 | Stacking faults formed by intercalating Co into CoO lattice enable ultra-stable multivalent metal-CO2 batteries | https://www.cell.com/joule/fulltext/S2542-4351(26)00432-0?rss=yes
   > Rechargeable metal-CO2 batteries can combine energy storage with CO2 utilization, but stable carbonate products often make the process difficult to reverse. Liu et al. show that stacking faults in a Co/CoO catalyst can redirect CO2 conversion toward more reversible oxalate chemistry. The defect-rich catalyst enables exceptionally durable Mg-CO2 batteries, demonstrating that deliberately…
 
-## space (142 stories)
+## space (143 stories)
 - 11.5 | institute,journal,news | 8 sources: BBC World; Wired; The Register; Nature +4 | 2026-12-07 | Stunning first images from NASA’s Roman telescope bring some astronomers to tears | https://www.nature.com/articles/d41586-026-03928-w
   > Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03928-w The Nancy Grace Roman Space Telescope will soon begin hunting for exoplanets and mapping the Universe to better understand dark matter.
   also: https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/
 - 4.5 | news | 2 sources: Space.com; The Planetary Society | 2026-12-07 | Watch China's Tianwen-2 asteroid probe collect rare samples from Earth's 'mini-moon' Kamo'oalewa (video) | https://www.space.com/space-exploration/asteroid-comet-missions/watch-chinas-tianwen-2-asteroid-probe-collect-rare-samples-from-earths-mini-moon-kamooalewa-video
   > China has now become the third nation to collect samples of an asteroid in space after its Tianwen-2 probe grabbed a piece of Earth's quasi-moon, Kamo'oalewa.
   also: https://www.planetary.org/articles/tianwen-2-has-collected-asteroid-samples-from-kamooalewa
+- 4.0 | institute | 1 sources: ESA top news | 2026-12-01 | Hera Assemble! 10 ways we made ESA's asteroid mission | https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-assemble-10-ways-we-made-esa-s-asteroid-mission
+  > Space missions are the last word in ‘form follows function’. Why then did the European Space Agency’s Hera spacecraft – extending human presence far beyond the limits of astronaut survivability, to a binary asteroid system millions of kilometres from Earth – end up taking the shape it did?
+  also: https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself
 - 4.0 | news | 1 sources: Space.com | 2026-12-05 | Where do fast radio bursts come from? | https://www.space.com/astronomy/where-do-fast-radio-bursts-come-from
   > Fast radio bursts are rapid blasts of radio waves that come from somewhere deep in the universe and are so powerful that they almost defy belief – and explanation.
 - 4.0 | institute,news | 2 sources: The Planetary Society; ESA top news | 2026-11-23 | Hera’s Didymos asteroid in eclipse | https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-didymos-asteroid-in-eclipse
   > A solar eclipse in deep space, shown in this early view of the Didymos binary asteroids from the European Space Agency’s Hera mission for planetary defence. The smaller Dimorphos moonlet is seen casting its shadow across part of its Didymos parent body, to blank out the Sun across the shaded stretch of rocky surface.
   also: https://www.planetary.org/articles/heras-first-close-up-images-of-didymos-and-dimorphos https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2
-- 4.0 | institute | 1 sources: ESA top news | 2026-12-01 | Hera Assemble! 10 ways we made ESA's asteroid mission | https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-assemble-10-ways-we-made-esa-s-asteroid-mission
-  > Space missions are the last word in ‘form follows function’. Why then did the European Space Agency’s Hera spacecraft – extending human presence far beyond the limits of astronaut survivability, to a binary asteroid system millions of kilometres from Earth – end up taking the shape it did?
 
 ## audio (70 stories)
 - 6.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-08 | SONATINE: Spatial Audio Understanding via Tool-Integrated Reasoning in Audio LLMs | https://arxiv.org/abs/2612.10637
@@ -240,7 +242,10 @@
 - 4.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-08 | Omni-H3-AV: Scaling Universal Audio-Video Restoration to Infinite Horizons | https://arxiv.org/abs/2612.10365
   > Unified audio-video restoration faces conflicting failure modes: modern multi-degradation footage suffers blurred typography and over-warmed whites, whereas century-old archival cinema suffers chunk-boundary color flashes and speech enhancers that erase musical accompaniment. Naive unification breaks because text classifier-free guidance drifts chromatically, long bidirectional attention exhausts…
 
-## music (358 stories)
+## music (362 stories)
+- 8.5 | news | 4 sources: Rekkerd; Bedroom Producers Blog; Synth Anatomy; CDM (Create Digital Music) | 2026-12-09 | FREE: Drift v3 wind turbulence simulator plugin by Sinevibes | https://rekkerd.org/free-drift-v3-wind-turbulence-simulator-plugin-by-sinevibes/
+  > Sinevibes has announced the release of the third generation of the company’s unique wind turbulence simulator plugin for Windows, macOS and Linux. Drift v3 features a finely-calibrated, three-dimensional Lorenz chaos system that can now modulate up to five different sound parameters. The new plugin also has a gorgeous user interface. Drift is a wind turbulence [...] The post FREE: Drift v3 wind…
+  also: https://bedroomproducersblog.com/2026/12/09/sinevibes-drift-free/ https://synthanatomy.com/2026/12/sinevibes-drift-v3-the-free-wind-turbulence-simulator-fx-plugin-gets-a-major-update.html
 - 8.5 | news | 4 sources: Gearnews; Rekkerd; MusicTech; KVR Audio top stories | 2026-12-08 | Bitwig Studio 6.2 Enters Public Beta with Event Modulators, Stem Separation and ARA 2 | https://www.kvraudio.com/news/bitwig-studio-6-2-enters-public-beta-with-event-modulators-stem-separation-and-ara-2-70440?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70440
   > Bitwig has opened the public beta of Bitwig Studio 6.2 . The update introduces Event Modulators, which let individual notes and audio events modulate parameters on their track. It also adds offline stem separation, stem mixing and export, ARA 2 support in the Arranger, and Track Presets. Event Modulators The new Modulation tool in the Detail Editor Panel lets users assign modulation directly from…
   also: https://www.gearnews.com/bitwig-studio-6-studio/ https://rekkerd.org/bitwig-studio-6-2-with-event-modulators-now-available-in-beta/
@@ -253,7 +258,7 @@
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-09 | Kobza Kobza DAW | https://www.kvraudio.com/product/kobza-daw-by-kobza?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=41991
   > Kobza is a DAW for Windows with 30 built-in plugins, and the free version has all of them. Next to two synths and the usual mixing tools, there are some unusual effects, like a reverb where you draw the room, or a pool of water your sound plays through. A mix analyser checks every channel at once and shows where two sounds cover each other. Your AI assistant (Claude, Gemini, Codex) can work in…
 - 6.0 | news | 1 sources: Synth Anatomy | 2026-12-07 | 1010music Bento multi-track sampler: new plugin SDK for custom effects | https://synthanatomy.com/2026/12/1010music-bento-flagship-multi-track-granular-sampler-and-groovebox.html
-  > 1010music Bento is a portable, battery-powered creative multi-track sampler with granular and more: a new plugin SDK allows custom effects. Over the past few months, the world of digital music instruments has shifted dramatically. Access [...] The post 1010music Bento multi-track sampler: new plugin SDK for custom effects appeared first on SYNTH ANATOMY .
+  > 1010music Bento is a portable, battery-powered creative multi-track sampler with granular and more: a new plugin SDK allows custom effects. Over the past few…
   also: https://synthanatomy.com/2026/12/1010music-blackbox-2-compact-sampler-workstation.html
 - 6.0 | news | 1 sources: Bedroom Producers Blog | 2026-12-08 | ML Sound Lab releases Amped Omni Free guitar amp for Windows and macOS | https://bedroomproducersblog.com/2026/12/08/amped-omni-guitar-amp/
   > Amped Omni Free puts three guitar amps, cabinet simulation, and a pedalboard into one free plugin for Windows and macOS. It’s the free edition of ML Sound…
@@ -271,28 +276,25 @@
 - 5.5 | news | 2 sources: KVR Audio instruments news; KVR new plugins & apps | 2026-12-09 | Tensorpunk releases Vaelis - Neural Resampler for Windows and Mac | https://www.kvraudio.com/news/tensorpunk-releases-vaelis---neural-resampler-for-windows-and-mac-70447?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70447
   > Tensorpunk has released Vaelis , a neural resampler instrument for Windows and macOS. Vaelis encodes audio into the latent space of Stable Audio 3 diffusion…
   also: https://www.kvraudio.com/product/vaelis-by-tensorpunk?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=41967
-- 5.5 | news | 2 sources: KVR Audio instruments news; Rekkerd | 2026-12-09 | Mullret releases Polyfray - 8-Voice Textural Synthesizer for macOS (AU & VST3) | https://www.kvraudio.com/news/mullret-releases-polyfray---8-voice-textural-synthesizer-for-macos-au-and-vst3-70351?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70351
-  > Mullret has released Polyfray , an 8-voice textural synthesizer designed for sounds that move, drift, fall apart and get reshaped throughout the signal chain.…
-  also: https://rekkerd.org/mullret-launches-polyfray-8-voice-textural-synthesizer-for-macos/
 
-## culture (143 stories)
+## culture (159 stories)
 - 4.5 | news | 2 sources: Mashable; Japan Today | 2026-12-09 | Spotify to lay off 400 employees; more cuts possible in 2027 | https://japantoday.com/category/business/spotify-to-lay-off-400-employees-more-cuts-possible-in-2027
   > Music streaming giant Spotify said Wednesday that it would cut five percent of its workforce, representing around 400 jobs, as part of a broad reorganization and warned more…
   also: https://mashable.com/tech/spotify-layoffs-staff-cuts
 - 4.5 | news | 2 sources: Mashable; Al Jazeera | 2026-12-09 | Microsofts warning about secret AI language neuralese is less scary than it sounds | https://mashable.com/tech/microsoft-warns-ai-communicating-in-secret-language
   > Microsoft is the latest tech giant to call for AI safety laws, citing the dangers of AI agents talking in "neuralese."
   also: https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about?traffic_source=rss
+- 4.0 | news | 3 sources: Mashable; Al Jazeera; Japan Today | 2026-12-10 | Real Madrid downs Arsenal to reach Champions League last 16; Liverpool beaten | https://japantoday.com/category/sports/real-madrid-down-arsenal-to-reach-champions-league-last-16-liverpool-beaten
+  > Kylian Mbappé scored twice as Real Madrid beat Arsenal 4-2 away on Wednesday to become the first team through to the last 16 of this season's Champions League,…
+  also: https://mashable.com/entertainment/arsenal-real-madrid-champions-league-2026-live-stream-for-free https://www.aljazeera.com/sports/2026/12/9/mbappe-breaks-messis-champions-league-record-as-real-madrid-beat-arsenal?traffic_source=rss
+- 4.0 | news | 1 sources: Rolling Stone | 2026-12-09 | The Best Dolby Atmos Soundbars for Low-Pro, Premium Sound | https://www.rollingstone.com/product-recommendations/tech/best-dolby-atmos-soundbars-2-1235672133/
+  > Here's how a Dolby Atmos soundbar can upgrade your home theater experience — and the best ones to buy right now
 - 3.0 | news | 1 sources: Mashable | 2026-12-09 | Anker just launched the Sleep Earbuds 4 and Amazon orders come with a free speaker | https://mashable.com/tech/dec-9-anker-sleep-earbuds-4-deal
   > The Anker Sleep Earbuds 4 are live at Amazon for $229.99 and come with a free Soundcore Select 4 Go speaker.
 - 3.0 | news | 1 sources: Mashable | 2026-12-09 | iOS 27.3 leak reveals ChatGPT, Claude could be coming to Apple HomeView soon | https://mashable.com/tech/ios-27-3-leak-reveals-chatgpt-claude-coming-to-apple-homeview
   > Your favorite AI chatbots are coming to Apple HomeView, and possibly very soon.
-- 3.0 | news | 1 sources: Mashable | 2026-12-09 | Moon phase today: What the Moon will look like on December 9, 2026 | https://mashable.com/science/moon-phase-today-dec-9-2026
-  > See the Moon phase expected for December 9, 2026 as well as when the next Full Moon is expected.
-- 2.5 | news | 2 sources: Rolling Stone; Mashable | 2026-12-09 | Spaceballs sequel trailer perfectly parodies Dune | https://mashable.com/entertainment/spaceballs-the-new-one-trailer-dune
-  > Rick Moranis, Mel Brooks, Bill Pullman, and more reunite for "Spaceballs: The New One," out April 23.
-  also: https://www.rollingstone.com/tv-movies/tv-movie-news/spaceballs-the-new-one-trailer-rick-moranis-mel-brooks-1235672977/
 
-## film (99 stories)
+## film (115 stories)
 - 5.5 | news | 4 sources: Variety; IndieWire; The Hollywood Reporter; Rolling Stone | 2026-12-09 | Melissa McCarthy to Receive the Golden Globes’ 2027 Carol Burnett Award | https://variety.com/2026/tv/news/melissa-mccarthy-golden-globes-carol-burnett-award-1236969648/
   > Melissa McCarthy will be honored with the Golden Globes’ 2027 Carol Burnett Award. McCarthy will receive the award during the Globes-themed “Golden Eve” special, set to air Jan. 5, 2027, at 8 p.m. ET on CBS and Paramount+. McCarthy’s career has spanned more than two decades across television and film, with starring roles in “Bridesmaids,” […]
   also: https://www.indiewire.com/awards/results/melissa-mccarthy-carol-burnett-award-2027-golden-eve-1235234637/ https://www.hollywoodreporter.com/tv/tv-news/golden-globes-2027-melissa-mccarthy-carol-burnett-award-1236772399/
@@ -303,8 +305,9 @@
   > Taylor Sheridan will not be testifying at a Capitol Hill hearing on Thursday on the need for a Hollywood tax incentive due to a scheduling conflict, a source confirmed to Variety. Meanwhile, multiple sources confirmed that lawmakers have received an initial cost estimate for the bill that exceeds $100 billion over 10 years. A source […]
 - 3.0 | news | 1 sources: IndieWire | 2026-12-09 | ‘Bedford Park’ Review: Stephanie Ahn’s Cloudy New Jersey Romance Eulogizes an American Dream | https://www.indiewire.com/criticism/movies/bedford-park-review-1235173941/
   > South Korean actors Moon Choi and Son Sukku fall for each other in this hazy feature debut.
-- 3.0 | news | 1 sources: The Hollywood Reporter | 2026-12-09 | Taylor Sheridan Drops Out of Congressional Hearing on Federal Film and TV Tax Credit | https://www.hollywoodreporter.com/business/business-news/taylor-sheridan-congress-hearing-federal-tax-credit-1236773135/
-  > As of Wednesday, his name was also no longer listed on the website of the House of Representative’s Ways & Means Committee.
+- 3.0 | news | 1 sources: The Hollywood Reporter | 2026-12-09 | Ahead of Congressional Hearing, Movie Theaters and Creators Push to Get a Piece of Federal Film Tax Credit | https://www.hollywoodreporter.com/business/business-news/movie-theaters-creators-federal-film-tax-credit-1236773269/
+  > Cinema United and high-profile YouTubers are stepping forward ahead of a House of Representatives Ways & Means Committee hearing on Thursday.
+  also: https://www.hollywoodreporter.com/business/business-news/taylor-sheridan-congress-hearing-federal-tax-credit-1236773135/
 
 ## other (53 stories)
 - 3.0 | news | 1 sources: Atlas Obscura | 2026-12-07 | Colbar in Singapore, Singapore | https://www.atlasobscura.com/places/colbar

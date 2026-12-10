@@ -1,4 +1,4 @@
-# science — 2026-12-10 (Tokyo) — 158 items
+# science — 2026-12-10 (Tokyo) — 189 items
 # kind | source | published | title | link
 
 - institute | MIT News (research) | 2026-12-09 | How a soil microbe defends itself in a toxin-filled environment | https://news.mit.edu/2026/how-soil-microbe-defends-itself-toxin-filled-environment-1209
@@ -111,7 +111,38 @@
 - news | Phys.org | 2026-12-09 | Radio telescopes catch plasma clumps colliding in a black hole jet | https://phys.org/news/2026-12-radio-telescopes-plasma-clumps-colliding.html
 - news | Phys.org | 2026-12-09 | Human-AI teams strike the best balance of creativity and variety in story experiment | https://phys.org/news/2026-12-human-ai-teams-creativity-variety.html
 - news | Phys.org | 2026-12-09 | tRNA deficiency causes thermo-sensitive genic male sterility in rice | https://phys.org/news/2026-12-trna-deficiency-thermo-sensitive-genic.html
+- news | Phys.org | 2026-12-09 | AI predicts how molecules break apart to identify unknown compounds | https://phys.org/news/2026-12-ai-molecules-unknown-compounds.html
+- news | Phys.org | 2026-12-09 | Unlocking a decade of data from fusion energy experiments with machine learning | https://phys.org/news/2026-12-decade-fusion-energy-machine.html
+- news | Phys.org | 2026-12-09 | How chemistry learns, competes and passes ideas on | https://phys.org/news/2026-12-chemistry-ideas.html
+- news | Phys.org | 2026-12-09 | Lipid tail shape determines how fats affect cellular stress | https://phys.org/news/2026-12-lipid-tail-fats-affect-cellular.html
+- news | Phys.org | 2026-12-09 | Oxide fragments that weaken impact-bonded metal can also strengthen it | https://phys.org/news/2026-12-oxide-fragments-weaken-impact-bonded.html
+- news | Phys.org | 2026-12-09 | Europa Clipper snaps Earth images on way to Jupiter's icy moon | https://phys.org/news/2026-12-europa-clipper-snaps-earth-images.html
+- news | Phys.org | 2026-12-09 | Chandra confirms record-breaking black hole pair | https://phys.org/news/2026-12-chandra-black-hole-pair.html
+- news | Phys.org | 2026-12-09 | Antarctica's highest mountains traced to Texas | https://phys.org/news/2026-12-antarctica-highest-mountains-texas.html
+- news | Phys.org | 2026-12-09 | When AI isn't sure: Mapping the uncertainty of electron microscopy AI in 3D | https://phys.org/news/2026-12-ai-isnt-uncertainty-electron-microscopy.html
+- news | Phys.org | 2026-12-09 | New transfer method brings graphene electronics closer to large-scale manufacturing | https://phys.org/news/2026-12-method-graphene-electronics-closer-large.html
+- news | Phys.org | 2026-12-09 | Stacked nanosheets produce laser-like emission at ultralow power | https://phys.org/news/2026-12-stacked-nanosheets-laser-emission-ultralow.html
+- news | Phys.org | 2026-12-09 | Federal cuts severely disrupted Great Lakes research and monitoring | https://phys.org/news/2026-12-federal-severely-disrupted-great-lakes.html
+- news | Phys.org | 2026-12-09 | The importance of fly larvae in winemaking | https://phys.org/news/2026-12-importance-fly-larvae-winemaking.html
+- news | Phys.org | 2026-12-10 | Sleep hacks have kept people awake for centuries, global study suggests | https://phys.org/news/2026-12-hacks-people-centuries-global.html
+- news | Phys.org | 2026-12-10 | King penguin genome offers insights into wildlife adaptation to climate change | https://phys.org/news/2026-12-king-penguin-genome-insights-wildlife.html
+- news | Phys.org | 2026-12-10 | What 800 years of coastal change can tell us about Britain's future | https://phys.org/news/2026-12-years-coastal-britain-future.html
+- news | Phys.org | 2026-12-10 | How ancient 'jumping genes' gave proteins new abilities | https://phys.org/news/2026-12-ancient-genes-gave-proteins-abilities.html
+- news | Phys.org | 2026-12-10 | Rogue moons: The next frontier of habitability? | https://phys.org/news/2026-12-rogue-moons-frontier-habitability.html
+- news | Phys.org | 2026-12-10 | Nationwide deer study could aid conservation, wildlife crime investigations and disease research | https://phys.org/news/2026-12-nationwide-deer-aid-wildlife-crime.html
+- news | Phys.org | 2026-12-10 | Researchers paint roses without pigments: Hot air makes the colors more vivid | https://phys.org/news/2026-12-roses-pigments-hot-air-vivid.html
+- news | Phys.org | 2026-12-10 | Just in time for the holidays, study explores pros and cons of 'returnless partial refunds' when you buy online | https://phys.org/news/2026-12-holidays-explores-pros-cons-returnless.html
+- news | Phys.org | 2026-12-10 | Moroccan meteorite hints at how water-bearing asteroids formed their own heavy carbon | https://phys.org/news/2026-12-moroccan-meteorite-hints-asteroids-heavy.html
+- news | Phys.org | 2026-12-10 | The Ph.D. that took more than 50 years: Graduate completes study of ancient Greek money | https://phys.org/news/2026-12-phd-years-ancient-greek-money.html
+- news | Phys.org | 2026-12-10 | Webb survey spots unexpected flares on young worlds and three possible moons | https://phys.org/news/2026-12-webb-survey-unexpected-flares-young.html
+- news | Phys.org | 2026-12-10 | AI chatbots may just give political advice we want to hear, study finds | https://phys.org/news/2026-12-ai-chatbots-political-advice.html
+- news | Phys.org | 2026-12-10 | Team identifies factors controlling charge separation in an H₂ evolution photocatalyst | https://phys.org/news/2026-12-team-factors-evolution-photocatalyst.html
+- news | Phys.org | 2026-12-10 | When the pressure is on: Honors students examine the science behind peak performance | https://phys.org/news/2026-12-pressure-honors-students-science-peak.html
+- news | Phys.org | 2026-12-10 | NASA's EXCITE balloon mission ready for Antarctic flight | https://phys.org/news/2026-12-nasa-balloon-mission-ready-antarctic.html
+- news | Phys.org | 2026-12-10 | Crowding history controls collective mechanics and muscle formation in myoblasts | https://phys.org/news/2026-12-crowding-history-mechanics-muscle-formation.html
+- news | Phys.org | 2026-12-10 | Researchers develop atmospheric-pressure process to produce plastic feedstock from sawdust | https://phys.org/news/2026-12-atmospheric-pressure-plastic-feedstock-sawdust.html
 - news | Quanta Magazine | 2026-12-09 | AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem | https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/
+- institute | RIKEN research news | 2026-12-08 | Ultrathin film enables stretchable, breathable connections for wearable electronics | https://www.riken.jp/en/news_pubs/research_news/pr/2026/20260919_1/index.html
 - news | Science (news) | 2026-12-09 | Math teacher heads to Congress—with former students as part of his team | https://www.science.org/content/article/math-teacher-heads-congress-former-students-part-his-team
 - news | Science (news) | 2026-12-09 | A new way to monitor the atmosphere takes flight | https://www.science.org/content/article/new-way-monitor-atmosphere-takes-flight
 - news | Science (news) | 2026-12-09 | New far-right state government could shake up German research | https://www.science.org/content/article/new-far-right-state-government-could-shake-german-research

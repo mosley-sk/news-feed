@@ -1,6 +1,9 @@
-# japan — 2026-12-10 (Tokyo) — 48 items
+# japan — 2026-12-10 (Tokyo) — 82 items
 # kind | source | published | title | link
 
+- official | Bank of Japan | 2026-12-09 | Corporate Goods Price Index (Nov.) | http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf
+- official | Bank of Japan | 2026-12-10 | (Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach | http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm
+- official | Bank of Japan | 2026-12-10 | (Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases | http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm
 - news | Japan Today | 2026-12-09 | Why were troupe of Japan's 'sexy actresses' turned away from Hong Kong? | https://japantoday.com/category/features/kuchikomi/why-were-troupe-of-japan%27s-%27sexy-actresses%27-turned-away-from-hong-kong
 - news | Japan Today | 2026-12-09 | Santa Schwarzenegger | https://japantoday.com/category/picture-of-the-day/santa-schwarzenegger
 - news | Japan Today | 2026-12-09 | Rubio calls Zelenskyy 'ungrateful' and offers grim view of talks on Russia-Ukraine war | https://japantoday.com/category/world/Rubio-calls-Zelenskyy-%27ungrateful%27-and-offers-grim-view-of-talks-on-Russia-Ukraine-war
@@ -29,6 +32,11 @@
 - news | Japan Today | 2026-12-09 | Diet session extension seen as inevitable over consumption tax cut bill delay | https://japantoday.com/category/politics/diet-session-extension-seen-as-inevitable-within-japan%27s-ruling-party
 - news | Japan Today | 2026-12-09 | System outage disrupts more than 100 flights in Japan, Hong Kong | https://japantoday.com/category/national/system-outage-disrupts-flights-in-japan-hong-kong
 - news | Japan Today | 2026-12-09 | Man gets 15 years for firebomb attack outside LDP headquarters | https://japantoday.com/category/crime/man-gets-15-years-for-firebomb-attack-outside-ruling-party-hq
+- news | Japan Today | 2026-12-10 | Canada unveils new foreign policy to cut U.S. reliance | https://japantoday.com/category/world/canada-unveils-new-foreign-policy-to-cut-us-reliance-building-on-carney%E2%80%99s-davos-speech
+- news | Japan Today | 2026-12-10 | It's raining stuffed animals in the Champions League as Betis fans carry out holiday tradition | https://japantoday.com/category/sports/it%27s-raining-stuffed-animals-in-the-champions-league-as-betis-fans-carry-out-holiday-tradition
+- news | Japan Today | 2026-12-10 | Real Madrid downs Arsenal to reach Champions League last 16; Liverpool beaten | https://japantoday.com/category/sports/real-madrid-down-arsenal-to-reach-champions-league-last-16-liverpool-beaten
+- news | Japan Today | 2026-12-10 | Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock | https://japantoday.com/category/business/nvidia-boss-jensen-huang-agrees-to-1-salary-forfeits-189-million-in-stock
+- news | Japan Today | 2026-12-10 | FBI director Patel traveled to Moscow and met Russian officials, Blanche confirms | https://japantoday.com/category/world/us-fbi-director-patel-traveled-to-russia-and-met-russian-officials-blanche-confirms
 - news | Nikkei Asia |  | Takaichi's 'there-and-back' diplomacy leaves little room for detours | https://asia.nikkei.com/politics/international-relations/takaichi-s-there-and-back-diplomacy-leaves-little-room-for-detours
 - news | Nikkei Asia |  | 'Made in EU' incentives to hit Toyota suppliers in Turkey | https://asia.nikkei.com/business/automobiles/made-in-eu-incentives-to-hit-toyota-suppliers-in-turkey2
 - news | Nikkei Asia |  | Australia hits TikTok with first penalty under teen social media ban | https://asia.nikkei.com/business/technology/australia-hits-tiktok-with-first-penalty-under-teen-social-media-ban
@@ -45,7 +53,33 @@
 - news | Nikkei Asia |  | US keeps defense spending pressure on Japan, eyeing China's rise | https://asia.nikkei.com/politics/defense/us-keeps-defense-spending-pressure-on-japan-eyeing-china-s-rise
 - news | Nikkei Asia |  | US, Chinese AI models commit fraud to hit targets in business simulation | https://asia.nikkei.com/business/technology/artificial-intelligence/us-chinese-ai-models-commit-fraud-to-hit-targets-in-business-simulation
 - news | Nikkei Asia |  | Kioxia, other Japan firms issue more ADRs to cash in on AI trade | https://asia.nikkei.com/business/markets/equities/kioxia-other-japan-firms-issue-more-adrs-to-cash-in-on-ai-trade
+- news | Nikkei Asia |  | Honda taps 49-year-old as new CEO to boost software, match China's speed | https://asia.nikkei.com/business/automobiles/honda-taps-49-year-old-as-new-ceo-to-boost-software-match-china-s-speed
+- news | Nikkei Asia |  | Auto suppliers flock to India as last hope after souring on Chinese market | https://asia.nikkei.com/business/automobiles/auto-suppliers-flock-to-india-as-last-hope-after-souring-on-chinese-market
+- news | Nikkei Asia |  | Facebook whistleblower warns of AI dangers in social media | https://asia.nikkei.com/editor-s-picks/interview/facebook-whistleblower-warns-of-ai-dangers-in-social-media
+- news | Nikkei Asia |  | Can we fix social media? | https://asia.nikkei.com/video/can-we-fix-social-media
+- news | Nikkei Asia |  | Japan 2027 property transactions set to match 2026 record | https://asia.nikkei.com/business/markets/property/japan-2027-property-transactions-set-to-match-2026-record
+- news | Nikkei Asia |  | EU-Thai trade deal nears, with tuna, sugar, rice in final discussions | https://asia.nikkei.com/economy/trade/eu-thai-trade-deal-nears-with-tuna-sugar-rice-in-final-discussions
+- news | Nikkei Asia |  | Nvidia cuts Jensen Huang's salary to $1 after reinstatement | https://asia.nikkei.com/business/tech/semiconductors/nvidia-cuts-jensen-huang-s-salary-to-1-after-reinstatement
+- news | Nikkei Asia |  | US moves to block Chinese automakers from market through 2042 | https://asia.nikkei.com/business/automobiles/us-moves-to-block-chinese-automakers-from-market-through-2042
 - news | The Japan Times | 2026-12-09 | Top court rejects retrial for 1992 Fukuoka double-murder case | https://www.japantimes.co.jp/news/2026/12/09/japan/crime-legal/fukuoka-double-murder-court/
 - news | The Japan Times | 2026-12-09 | Fukushima town evacuation order to be lifted by end of fiscal 2027 | https://www.japantimes.co.jp/news/2026/12/09/japan/namie-fukushima-evacuation-order/
 - news | The Japan Times | 2026-12-09 | Japan’s M&A boom has further to run, Aozora Bank CEO says | https://www.japantimes.co.jp/business/2026/12/09/mergers-acquisitions-boom-aozora/
 - news | The Japan Times | 2026-12-09 | Pentagon official meets Japanese counterpart as defense spending talks heat up | https://www.japantimes.co.jp/news/2026/12/09/japan/politics/japan-us-defense-talks/
+- news | The Japan Times | 2026-12-09 | Beirut road closures widen as Hezbollah supporters keep up pressure | https://www.japantimes.co.jp/news/2026/12/10/world/beirut-road-closures-hezbollah/
+- news | The Japan Times | 2026-12-10 | FBI director goes to Russia in latest high-level U.S. visit | https://www.japantimes.co.jp/news/2026/12/10/world/politics/fbi-director-russia-visit/
+- news | The Japan Times | 2026-12-10 | Fed raises rates and sees more hikes coming; Warsh says inflation too high | https://www.japantimes.co.jp/business/2026/12/10/economy/fed-rate-hikes-warsh-inflation/
+- news | The Japan Times | 2026-12-10 | Israel’s Eisenkot set to oust Netanyahu after sealing deal with religious party | https://www.japantimes.co.jp/news/2026/12/10/world/politics/israel-eisenkot-netanyahu-religious-party/
+- news | The Japan Times | 2026-12-10 | Supreme Court might allow Trump ‘third country’ deportations but may set limits | https://www.japantimes.co.jp/news/2026/12/10/world/politics/supreme-court-trump-third-country-deportations/
+- news | The Japan Times | 2026-12-10 | Yen reaches weakest level since July as Fed hikes interest rates | https://www.japantimes.co.jp/business/2026/12/10/yen-slumps-july-level/
+- news | The Japan Times | 2026-12-10 | Greenland leader says U.S. must rebuild trust as base talks begin | https://www.japantimes.co.jp/news/2026/12/10/world/politics/greenland-leader-us-base-trust/
+- news | The Japan Times | 2026-12-10 | Honda replaces CEO following $2.6 billion loss on electric cars | https://www.japantimes.co.jp/business/2026/12/10/companies/honda-ceo-replace/
+- news | The Japan Times | 2026-12-10 | FIBA praises NBA for driving new basketball investment in Europe | https://www.japantimes.co.jp/sports/2026/12/10/basketball/fiba-praises-nba-interest-europe/
+- news | The Japan Times | 2026-12-10 | EU targets China and U.S. with robust new trade defense powers | https://www.japantimes.co.jp/business/2026/12/10/eu-china-us-trade-defense/
+- news | The Japan Times | 2026-12-10 | Flight disruptions affecting thousands ease as check-in systems restored | https://www.japantimes.co.jp/news/2026/12/10/japan/flight-disruptions-ease/
+- news | The Japan Times | 2026-12-10 | U.S. Congress backs more money for military, drops plan on Israel ties | https://www.japantimes.co.jp/news/2026/12/10/world/politics/us-congress-military-israel-ties/
+- news | The Japan Times | 2026-12-10 | U.S. House passes ban on Chinese cars in move to shield U.S. industry | https://www.japantimes.co.jp/business/2026/12/10/companies/us-house-ban-chinese-cars/
+- news | The Japan Times | 2026-12-10 | Tyson Fury and Anthony Joshua trade insults ahead of ‘Battle of Britain’ | https://www.japantimes.co.jp/sports/2026/12/10/more-sports/joshua-fury-news-conference-barbs/
+- news | The Japan Times | 2026-12-10 | Howie B finds a new creative frontier in Japan’s emerging AI-assisted music scene | https://www.japantimes.co.jp/culture/2026/12/10/music/howie-b-qxqx-ai/
+- news | The Japan Times | 2026-12-10 | Suspect and victim in Hiroshima dental clinic shooting identified | https://www.japantimes.co.jp/news/2026/12/10/japan/crime-legal/hiroshima-dental-clinic-shooting-men-identified/
+- news | The Japan Times | 2026-12-10 | J-pop’s idol renaissance reached a peak in 2026 | https://www.japantimes.co.jp/culture/2026/12/10/music/2026-music-review-idol-culture/
+- news | The Japan Times | 2026-12-10 | Australia’s social media ban turns one, but most teens are still online | https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/society/australia-social-media-ban-teens-online/

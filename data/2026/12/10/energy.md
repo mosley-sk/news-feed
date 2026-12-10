@@ -1,4 +1,4 @@
-# energy — 2026-12-10 (Tokyo) — 14 items
+# energy — 2026-12-10 (Tokyo) — 16 items
 # kind | source | published | title | link
 
 - news | Canary Media | 2026-12-09 | New York governor is finally about to make a call on balcony solar bill | https://www.canarymedia.com/articles/balcony-solar/new-york-governor-balcony-solar-bill
@@ -15,3 +15,5 @@
 - news | Electrek | 2026-12-09 | Hyundai’s hydrogen EV drove 912 miles straight, beating Toyota’s world record | https://electrek.co/2026/12/09/hyundais-hydrogen-ev-drove-912-miles-straight-beating-toyotas-world-record/
 - news | Electrek | 2026-12-09 | EVE claims insane 100C battery cell that charges in 36 seconds | https://electrek.co/2026/12/09/eve-energy-100c-battery-cell-36-second-charge/
 - news | Electrek | 2026-12-09 | Mumbai just launched a flying electric ferry that could cut 2-hour trips to 20 minutes | https://electrek.co/2026/12/09/mumbai-just-launched-a-flying-electric-ferry-that-could-cut-2-hour-trips-to-20-minutes/
+- news | Electrek | 2026-12-09 | Volkswagen turned its compact electric SUV into a pint-sized minivan | https://electrek.co/2026/12/09/volkswagen-turns-compact-electric-suv-into-pint-sized-minivan/
+- news | Electrek | 2026-12-10 | Global EV sales hit a 2026 high as plug-in hybrids stumble | https://electrek.co/2026/12/09/global-ev-sales-hit-a-2026-high-as-plug-in-hybrids-stumble/

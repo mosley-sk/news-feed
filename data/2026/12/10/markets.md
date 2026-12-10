@@ -1,4 +1,4 @@
-# markets — 2026-12-10 (Tokyo) — 78 items
+# markets — 2026-12-10 (Tokyo) — 103 items
 # kind | source | published | title | link
 
 - news | CNBC Economy | 2026-12-09 | Liesman: Fed's Warsh is set to defy Trump on rates…again | https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html
@@ -45,6 +45,17 @@
 - news | CNBC Top News | 2026-12-09 | Here are the five key takeaways from the Fed rate decision and Warsh's press conference | https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html
 - news | CNBC Top News | 2026-12-09 | Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests | https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html
 - news | CNBC Top News | 2026-12-09 | Nvidia files delayed 10-Q report after missing last week’s deadline | https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html
+- news | CNBC Top News | 2026-12-09 | Principal outage: What to know as some customers can't access funds | https://www.cnbc.com/2026/12/09/principal-outage-account-access.html
+- news | CNBC Top News | 2026-12-09 | Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors | https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html
+- news | CNBC Top News | 2026-12-09 | Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why | https://www.cnbc.com/2026/12/09/cramer-the-feds-rate-hikes-are-worth-the-short-term-pain-heres-why.html
+- news | CNBC Top News | 2026-12-09 | House advances bill to curb congressional stock trading, with few legislative days left | https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html
+- news | CNBC Top News | 2026-12-09 | IBM to show off its quantum progress as cyberattacks rekindle interest in Big Blue | https://www.cnbc.com/2026/12/09/ibm-quantum-day-post-quantum-security.html
+- news | CNBC Top News | 2026-12-10 | Thursday's big stock stories: What’s likely to move the market in the next trading session | https://www.cnbc.com/2026/12/09/thursdays-big-stock-stories-whats-likely-to-move-the-market.html
+- news | CNBC Top News | 2026-12-10 | Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India | https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html
+- news | CNBC Top News | 2026-12-10 | Trump administration revokes American Bar Association's role accrediting law schools in escalating feud | https://www.cnbc.com/2026/12/10/trump-american-bar-association-accrediting-law-schools.html
+- news | CNBC Top News | 2026-12-10 | Nasdaq futures tumble 1.7%, reversing earlier gains, as traders assess Fed's hawkish rate outlook: Live updates | https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html
+- news | CNBC Top News | 2026-12-10 | This hair loss stock is up 600% since its IPO. Here's why Cramer sees more upside | https://www.cnbc.com/2026/12/09/this-stock-is-up-600percent-since-its-ipo-why-cramer-sees-more-upside.html
+- news | CNBC Top News | 2026-12-10 | Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary | https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html
 - official | ECB press | 2026-12-09 | Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography | https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html
 - official | Federal Reserve press releases | 2026-12-09 | Federal Reserve issues FOMC statement | https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
 - official | Federal Reserve press releases | 2026-12-09 | Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting | https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm
@@ -63,6 +74,11 @@
 - news | MarketWatch Top Stories | 2026-12-09 | Micron’s stock leads S&P 500 gainers as it rebounds from a bruising selloff | https://www.marketwatch.com/story/microns-stock-is-bouncing-back-from-a-bruising-selloff-3a6e5089?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-09 | Microsoft security chief says frontier AI labs won’t win the cybersecurity battle | https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-09 | Broadcom’s stock rises as the chip maker expects revenue to double | https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-09 | More dads are using paternity leave to save their families thousands of dollars — but they still have to win the ‘boss lottery’ | https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-09 | Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on | https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-09 | Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’ | https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-10 | Adobe’s stock falls as weak outlook adds to the software sector’s gloom | https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-10 | Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q | https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-09 | Investors Are Fleeing the Hottest AI Stocks—and the Selloff Is Getting Worse | https://www.wsj.com/business/investors-are-fleeing-the-hottest-ai-stocksand-the-selloff-is-getting-worse-6ca1a19f?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-09 | This Successful Index Is Due for Another Run | https://www.wsj.com/finance/stocks/this-successful-index-is-due-for-another-run-1bdecd87?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-09 | Seeking Clues in the Projections of Central-Bank Officials | https://www.wsj.com/finance/investing/seeking-clues-in-the-projections-of-central-bank-officials-519071dd?mod=rss_markets_main
@@ -79,3 +95,12 @@
 - news | WSJ Markets | 2026-12-09 | U.S. Treasury Yields Choppy After Fed Rate Hike | https://www.wsj.com/economy/central-banking/u-s-treasury-yields-fall-ahead-of-anticipated-25-basis-point-fed-interest-rate-hike-ab2ac4f0?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-09 | Fed Hikes Rates | https://www.wsj.com/finance/investing/fed-hikes-rates-6afa9e35?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-09 | U.S. Stocks Little Changed After Fed Hikes Rates, Hints at More Increases | https://www.wsj.com/finance/investing/u-s-stocks-little-changed-after-fed-hikes-rates-hints-at-more-increases-c5af6992?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-09 | Financial Services Roundup: Market Talk | https://www.wsj.com/business/financial-services-roundup-market-talk-3e6a4ae0?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-09 | Fed’s Hawkish Message Sends Stocks on Roller-Coaster Ride | https://www.wsj.com/finance/stocks/feds-hawkish-message-sends-stocks-on-roller-coaster-ride-e19e5f9b?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-09 | Fed Signals a Longer Inflation Fight With Another Rate Hike | https://www.wsj.com/politics/policy/fed-signals-a-longer-inflation-fight-with-another-rate-hike-cfb29070?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-10 | Nikkei Rises 1.4%, Led by Chip Stocks | https://www.wsj.com/finance/stocks/nikkei-rises-1-4-led-by-chip-stocks-d0c448b8?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-10 | Too Early to Bet Against the Dollar | https://www.wsj.com/finance/currencies/too-early-to-bet-against-the-dollar-a585c677?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-10 | A JPMorgan Veteran Who Clashed With Dimon Is Leaving With a $115 Million Bonus | https://www.wsj.com/finance/banking/a-jpmorgan-veteran-who-clashed-with-dimon-is-leaving-with-a-115-million-bonus-e535137a?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-10 | Oil Falls as Market Assesses Supply Outlook Against Geopolitical Tensions | https://www.wsj.com/finance/commodities-futures/oil-falls-as-market-assesses-supply-outlook-against-geopolitical-tensions-ad165846?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-10 | Asian Stock Markets Rise Post-Fed as AI Gains | https://www.wsj.com/finance/stocks/asian-stock-markets-rise-post-fed-as-ai-gains-cff3033f?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-10 | Gold Prices Fall Amid Inflation Concerns | https://www.wsj.com/finance/commodities-futures/gold-prices-fall-amid-inflation-concerns-4a6ffd3f?mod=rss_markets_main

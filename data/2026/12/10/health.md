@@ -1,4 +1,4 @@
-# health — 2026-12-10 (Tokyo) — 99 items
+# health — 2026-12-10 (Tokyo) — 138 items
 # kind | source | published | title | link
 
 - news | Medical Xpress | 2026-12-09 | Heat, rain drive surge in dengue in Bangladesh | https://medicalxpress.com/news/2026-12-surge-dengue-bangladesh.html
@@ -56,6 +56,34 @@
 - news | Medical Xpress | 2026-12-09 | Newly identified colon protectors could help treat inflammatory bowel disease | https://medicalxpress.com/news/2026-12-newly-colon-protectors-inflammatory-bowel.html
 - news | Medical Xpress | 2026-12-09 | High costs of advanced melanoma highlight the need for early sun safety | https://medicalxpress.com/news/2026-12-high-advanced-melanoma-highlight-early.html
 - news | Medical Xpress | 2026-12-09 | Weight-loss injection could be complementary treatment for high blood pressure in people with obesity | https://medicalxpress.com/news/2026-12-weight-loss-complementary-treatment-high.html
+- news | Medical Xpress | 2026-12-09 | Structured exercise may reduce atrial fibrillation burden | https://medicalxpress.com/news/2026-12-atrial-fibrillation-burden.html
+- news | Medical Xpress | 2026-12-09 | Companion animals offer emotional support but do not necessarily make us happier | https://medicalxpress.com/news/2026-12-companion-animals-emotional-necessarily-happier.html
+- news | Medical Xpress | 2026-12-09 | Infection risk elevated with systemic biologic therapy for noninfectious uveitis | https://medicalxpress.com/news/2026-12-infection-elevated-biologic-therapy-noninfectious.html
+- news | Medical Xpress | 2026-12-09 | Taking preventive statins in middle age offers health benefits for up to 30 years, follow-up study finds | https://medicalxpress.com/news/2026-12-statins-middle-age-health-benefits.html
+- news | Medical Xpress | 2026-12-09 | Study sets benchmarks to help spot problematic digital media use in kids | https://medicalxpress.com/news/2026-12-benchmarks-problematic-digital-media-kids.html
+- news | Medical Xpress | 2026-12-09 | New AI tool could help tackle inequalities in breast cancer screening and ease pressure on radiologists | https://medicalxpress.com/news/2026-12-ai-tool-tackle-inequalities-breast.html
+- news | Medical Xpress | 2026-12-09 | Tracing the spread of the fungal pathogen Candidozyma auris in Germany | https://medicalxpress.com/news/2026-12-fungal-pathogen-candidozyma-auris-germany.html
+- news | Medical Xpress | 2026-12-09 | Fatty acids change immune cell behavior in tumors, study suggests | https://medicalxpress.com/news/2026-12-fatty-acids-immune-cell-behavior.html
+- news | Medical Xpress | 2026-12-09 | Sugar molecule improves quality of 'living drugs' in models of infections and cancers | https://medicalxpress.com/news/2026-12-sugar-molecule-quality-drugs-infections.html
+- news | Medical Xpress | 2026-12-09 | Organized risk-based prostate cancer screening viable across Europe, finds new research | https://medicalxpress.com/news/2026-12-based-prostate-cancer-screening-viable.html
+- news | Medical Xpress | 2026-12-09 | How age-related blood mutations can quietly drive inflammation and cancer risk | https://medicalxpress.com/news/2026-12-age-blood-mutations-quietly-inflammation.html
+- news | Medical Xpress | 2026-12-09 | New laser-free method enables rapid detection of PKU biomarkers | https://medicalxpress.com/news/2026-12-laser-free-method-enables-rapid.html
+- news | Medical Xpress | 2026-12-09 | Most consent forms give patients false hope in cancer drug trials, investigation finds | https://medicalxpress.com/news/2026-12-consent-patients-false-cancer-drug.html
+- news | Medical Xpress | 2026-12-09 | People taking antipsychotics need better support to manage weight gain, study finds | https://medicalxpress.com/news/2026-12-people-antipsychotics-weight-gain.html
+- news | Medical Xpress | 2026-12-10 | Imaging study reveals insights into the biology of newly diagnosed metastatic ER+ breast cancer | https://medicalxpress.com/news/2026-12-imaging-reveals-insights-biology-newly.html
+- news | Medical Xpress | 2026-12-10 | Consistency with dietary basics is better than risky supplements to achieve fitness goals, nutritionists advise | https://medicalxpress.com/news/2026-12-dietary-basics-risky-supplements-goals.html
+- news | Medical Xpress | 2026-12-10 | AI analysis of body composition can gauge fitness of heart patients | https://medicalxpress.com/news/2026-12-ai-analysis-body-composition-gauge.html
+- news | Medical Xpress | 2026-12-10 | Q&A: How to keep your health and fitness New Year's resolutions | https://medicalxpress.com/news/2026-12-qa-health-year-resolutions.html
+- news | Medical Xpress | 2026-12-10 | Deep-learning tool could speed the search for treatments for genetic diseases | https://medicalxpress.com/news/2026-12-deep-tool-treatments-genetic-diseases.html
+- news | Medical Xpress | 2026-12-10 | Maternal RSV vaccine offers the most protection against hospitalization in infants' first 90 days, studies find | https://medicalxpress.com/news/2026-12-maternal-rsv-vaccine-hospitalization-infants.html
+- news | Medical Xpress | 2026-12-10 | First-line antibody–drug conjugate outperforms chemotherapy for triple-negative breast cancer in clinical trial | https://medicalxpress.com/news/2026-12-line-antibodydrug-conjugate-outperforms-chemotherapy.html
+- news | Medical Xpress | 2026-12-10 | Compound helps restore bone health in older mice | https://medicalxpress.com/news/2026-12-compound-bone-health-older-mice.html
+- news | Medical Xpress | 2026-12-10 | Grief, hormones and heat: What people with autoimmune diseases say affects their flare-ups | https://medicalxpress.com/news/2026-12-grief-hormones-people-autoimmune-diseases.html
+- news | Medical Xpress | 2026-12-10 | Patients experience delays getting their antiseizure medications | https://medicalxpress.com/news/2026-12-patients-delays-antiseizure-medications.html
+- news | Medical Xpress | 2026-12-10 | A rare presentation of a common viral infection linked to severe hearing loss in woman treated for autoimmune diseases | https://medicalxpress.com/news/2026-12-rare-common-viral-infection-linked.html
+- news | Medical Xpress | 2026-12-10 | Abdominal organ transplant recipients show better sepsis survival | https://medicalxpress.com/news/2026-12-abdominal-transplant-recipients-sepsis-survival.html
+- news | Medical Xpress | 2026-12-10 | New research examines use of glucose monitors by people without diabetes | https://medicalxpress.com/news/2026-12-glucose-people-diabetes.html
+- news | Medical Xpress | 2026-12-10 | Check your pantry: Berry cereals from 11 brands recalled over choking risk | https://medicalxpress.com/news/2026-12-pantry-berry-cereals-brands-recalled.html
 - journal | Nature Medicine | 2026-12-09 | A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial | https://www.nature.com/articles/s41591-026-04765-0
 - news | STAT News | 2026-12-09 | Journal editors: Diabetes Association CEO must go | https://www.statnews.com/2026/12/09/health-news-journal-editors-say-diabetes-association-ceo-must-go/?utm_campaign=rss
 - news | STAT News | 2026-12-09 | STAT+: Pharmalittle: We’re reading about a Tennessee PBM law, Swedish pushback against Trump, and more | https://www.statnews.com/pharmalot/2026/12/09/pbm-law-in-tennessee-swedish-pushback-against-trump-policy/?utm_campaign=rss
@@ -100,3 +128,14 @@
 - preprint | medRxiv (all) | 2026-12-09 | Laundered Deaths: Reverse Causation, Estimands and the Implausible Hazard of Stopping GLP-1 Receptor Agonists | https://www.medrxiv.org/content/10.64898/2026.12.08.26369977v1?rss=1
 - preprint | medRxiv (all) | 2026-12-09 | Innate-like mucosal-associated invariant T cell activation and enhanced granzyme B effector potential characterise pediatric dengue infection | https://www.medrxiv.org/content/10.64898/2026.12.08.26369931v1?rss=1
 - preprint | medRxiv (all) | 2026-12-09 | A Multimuscle Surface EMG Study Relating Perceived Fatigue and Clinician-Rated Muscle Tightness During Isometric Contraction | https://www.medrxiv.org/content/10.64898/2026.12.09.26368929v1?rss=1
+- preprint | medRxiv (all) | 2026-12-09 | How to measure physical activity in daily life? Comparing Garmin smartwatch data with self-reported Ecological Momentary Assessment | https://www.medrxiv.org/content/10.64898/2026.12.08.26370005v1?rss=1
+- preprint | medRxiv (all) | 2026-12-09 | Toward implementation of broadly neutralizing antibodies for HIV prevention | https://www.medrxiv.org/content/10.64898/2026.12.08.26369968v1?rss=1
+- preprint | medRxiv (all) | 2026-12-09 | Body mass index as a predictor of HIV acquisition: post-hoc analysis of data from three HIV prevention trials | https://www.medrxiv.org/content/10.64898/2026.12.08.26369973v1?rss=1
+- preprint | medRxiv (all) | 2026-12-09 | Somatic XBP1 variants and the XBP1s reading frame in B-cell acute lymphoblastic leukemia | https://www.medrxiv.org/content/10.64898/2026.12.08.26369981v1?rss=1
+- preprint | medRxiv (all) | 2026-12-09 | What occupations do registered nurses hold? A cross-sectional study of linked register and census data in England and Wales | https://www.medrxiv.org/content/10.64898/2026.12.08.26369966v1?rss=1
+- preprint | medRxiv (all) | 2026-12-09 | Evaluating Screening and DoxyPEP Interventions for Syphilis-HIV Co-infection in Men Who Have Sex with Men in Los Angeles County | https://www.medrxiv.org/content/10.64898/2026.12.08.26369935v1?rss=1
+- preprint | medRxiv (all) | 2026-12-09 | Whole-genome sequencing in a diverse US cohort expands the genetic architecture of alcohol use disorder | https://www.medrxiv.org/content/10.64898/2026.12.08.26369971v1?rss=1
+- preprint | medRxiv (all) | 2026-12-09 | Genetic dissection of primary open-angle glaucoma in East Asians using GWAS-by-subtraction reveals distinct cellular and regulatory architecture | https://www.medrxiv.org/content/10.64898/2026.12.08.26369924v1?rss=1
+- preprint | medRxiv (all) | 2026-12-09 | Middle Meningeal Artery Collaterals in Moyamoya Disease: Posterior Cerebral Artery Involvement and Cortical Infarction | https://www.medrxiv.org/content/10.64898/2026.12.08.26370012v1?rss=1
+- preprint | medRxiv (all) | 2026-12-09 | Virtual reality relaxation and stress management for psychiatric wards: An iterative mixed-methods co-development study with patients, clinicians, and a health technology company | https://www.medrxiv.org/content/10.64898/2026.12.08.26369669v1?rss=1
+- preprint | medRxiv (all) | 2026-12-09 | Quantity, Timing, and Variability in Physical Activity and Sleep as Predictors of Depression in the Context of Autistic and Non-Autistic Adults | https://www.medrxiv.org/content/10.64898/2026.12.08.26369982v1?rss=1
