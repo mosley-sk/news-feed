@@ -1,4 +1,4 @@
-# health — 2026-12-11 (Tokyo) — 71 items
+# health — 2026-12-11 (Tokyo) — 83 items
 # kind | source | published | title | link
 
 - news | Medical Xpress | 2026-12-10 | New skin map could hold the key to curative eczema and psoriasis treatments | https://medicalxpress.com/news/2026-12-skin-key-curative-eczema-psoriasis.html
@@ -54,6 +54,18 @@
 - news | Medical Xpress | 2026-12-10 | Drug works against brain tumors in HER2-low patients | https://medicalxpress.com/news/2026-12-drug-brain-tumors-her2-patients.html
 - news | Medical Xpress | 2026-12-10 | Genetic prediction tools may fail some ancestry groups | https://medicalxpress.com/news/2026-12-genetic-tools-ancestry-groups.html
 - news | Medical Xpress | 2026-12-10 | Why support matters after a stroke or serious heart event | https://medicalxpress.com/news/2026-12-heart-event.html
+- news | Medical Xpress | 2026-12-10 | Twin study suggests relationship between hormonal contraception and depression symptoms varies by age | https://medicalxpress.com/news/2026-12-twin-relationship-hormonal-contraception-depression.html
+- news | Medical Xpress | 2026-12-10 | International report on ADHD summarizes what researchers know today | https://medicalxpress.com/news/2026-12-international-adhd-today.html
+- news | Medical Xpress | 2026-12-10 | Digital treatment tools may not serve patients with multiple chronic conditions | https://medicalxpress.com/news/2026-12-digital-treatment-tools-patients-multiple.html
+- news | Medical Xpress | 2026-12-10 | Some less common respiratory viruses more often lead to hospitalization than SARS-CoV-2 in nursing homes | https://medicalxpress.com/news/2026-12-common-respiratory-viruses-hospitalization-sars.html
+- news | Medical Xpress | 2026-12-10 | Large sleep apnea genetics study uncovers risk factors beyond body weight | https://medicalxpress.com/news/2026-12-large-apnea-genetics-uncovers-factors.html
+- news | Medical Xpress | 2026-12-10 | AI models outperform human graders for predicting glaucoma status | https://medicalxpress.com/news/2026-12-ai-outperform-human-graders-glaucoma.html
+- news | Medical Xpress | 2026-12-10 | Biopsies detect significant prostate cancer in roughly half of patients tested 18 months after focal therapy | https://medicalxpress.com/news/2026-12-biopsies-significant-prostate-cancer-roughly.html
+- news | Medical Xpress | 2026-12-10 | Does the body remember lost weight? Inflammation in fat regained by former bariatric patients | https://medicalxpress.com/news/2026-12-body-lost-weight-inflammation-fat.html
+- news | Medical Xpress | 2026-12-10 | Phase 2 trial results lead to FDA approval of new brain cancer treatment | https://medicalxpress.com/news/2026-12-phase-trial-results-fda-brain.html
+- news | Medical Xpress | 2026-12-10 | 'Super peas' uncover new link between gut microbiome and appetite control | https://medicalxpress.com/news/2026-12-super-peas-uncover-link-gut.html
+- news | Medical Xpress | 2026-12-10 | A symphony against diabetes: Two molecular pathways unite to safeguard insulin-producing cells | https://medicalxpress.com/news/2026-12-symphony-diabetes-molecular-pathways-safeguard.html
+- news | Medical Xpress | 2026-12-10 | Robot holds probe steadier than human operators in optical tissue scans | https://medicalxpress.com/news/2026-12-robot-probe-steadier-human-optical.html
 - journal | Nature Medicine | 2026-12-10 | Targeting inflammation to intercept lung precancers | https://www.nature.com/articles/s41591-026-04753-4
 - journal | Nature Medicine | 2026-12-10 | IL-1β-neutralizing antibody canakinumab for lung precancer interception: phase 2 Can-Prevent-Lung trial interim results | https://www.nature.com/articles/s41591-026-04780-1
 - journal | Nature Medicine | 2026-12-10 | Single-cell and spatial transcriptomic atlas of skin pathological niches | https://www.nature.com/articles/s41591-026-04738-3

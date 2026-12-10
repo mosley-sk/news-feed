@@ -1,4 +1,4 @@
-# energy — 2026-12-11 (Tokyo) — 12 items
+# energy — 2026-12-11 (Tokyo) — 15 items
 # kind | source | published | title | link
 
 - news | Canary Media | 2026-12-10 | Republicans go after California’s clean ports rules | https://www.canarymedia.com/articles/sea-transport/republicans-go-after-clean-port-rules
@@ -13,3 +13,6 @@
 - news | Electrek | 2026-12-10 | Heybike offers up to $858 Christmas e-bike savings + exclusive lows from $799, Anker SoloCam E42 4K solar camera/kits, more | https://electrek.co/2026/12/10/heybike-christmas-sale-e-bike-anker-solocam-e42-4k-solar-camera-more/
 - news | Electrek | 2026-12-10 | House passes bill to make cars more expensive, hasten US auto’s demise | https://electrek.co/2026/12/10/house-passes-bill-to-make-cars-more-expensive-hasten-us-autos-demise/
 - news | Electrek | 2026-12-10 | BMW’s new i3 is getting a wagon sibling — Here’s an early look | https://electrek.co/2026/12/10/bmws-new-i3-getting-wagon-sibling-early-look/
+- news | Electrek | 2026-12-10 | This new no-defrost heat pump can heat down to −31F (−35C) | https://electrek.co/2026/12/10/this-new-no-defrost-heat-pump-can-heat-down-to-%e2%88%9231f-%e2%88%9235c/
+- news | Electrek | 2026-12-10 | BYD is overhauling the Dolphin with ‘cutting-edge’ technology | https://electrek.co/2026/12/10/byd-overhauling-dolphin-with-cutting-edge-technology/
+- news | Electrek | 2026-12-10 | US wind power jumped 9.4% – here’s what to expect in 2027 | https://electrek.co/2026/12/10/us-wind-power-jumped-9-4-percent-what-to-expect-in-2027/

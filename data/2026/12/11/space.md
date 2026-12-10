@@ -1,4 +1,4 @@
-# space — 2026-12-11 (Tokyo) — 10 items
+# space — 2026-12-11 (Tokyo) — 15 items
 # kind | source | published | title | link
 
 - institute | ESA top news | 2026-12-10 | Arrival: BepiColombo becomes first two-spacecraft mission at Mercury | https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury
@@ -8,6 +8,11 @@
 - news | Space.com | 2026-12-10 | Monster solar storms may be triggered by colliding sunspots, study suggests | https://www.space.com/astronomy/sun/monster-solar-storms-may-be-triggered-by-colliding-sunspots-study-suggests
 - news | Space.com | 2026-12-10 | James Webb Space Telescope discovers some planets might flare like stars: 'We're seeing a lot of things that we've never seen before' | https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-discovers-some-planets-might-flare-like-stars-were-seeing-a-lot-of-things-that-weve-never-seen-before
 - news | Space.com | 2026-12-10 | Is Canon’s mirrorless video camera a stellar choice for astrophotography? | https://www.space.com/stargazing/skywatching-kit/is-canons-mirrorless-video-camera-a-stellar-choice-for-astrophotography
+- news | Space.com | 2026-12-10 | 'Galileo' the Musical: Neil deGrasse Tyson says 'I wept' during emotional telescope scene | https://www.space.com/entertainment/galileo-the-musical-neil-degrasse-tyson-says-i-wept-during-emotional-telescope-scene
+- news | Space.com | 2026-12-10 | On this day in space! Dec. 10, 1977: The Soviet Union launches the 1st long-duration crewed spaceflight to the Salyut 6 space station | https://www.space.com/space-exploration/on-this-day-in-space-december-10-2026
+- news | Space.com | 2026-12-10 | 10,000 Starship launches per year? Audacious cadence won't affect air travel, SpaceX says | https://www.space.com/space-exploration/launches-spacecraft/10-000-starship-launches-per-year-audacious-cadence-wont-affect-air-travel-spacex-says
+- news | Space.com | 2026-12-10 | The mystery of a distant 'dead' galaxy deepens as its cause of death is called into question | https://www.space.com/astronomy/galaxies/the-mystery-of-a-distant-dead-galaxy-deepens-as-its-cause-of-death-is-called-into-question
+- news | Space.com | 2026-12-10 | 'Spaceballs: The New One': 20 movie references and callbacks we spotted in the hilarious new trailer | https://www.space.com/entertainment/space-movies-shows/spaceballs-the-new-one-20-movie-references-and-callbacks-we-spotted-in-the-hilarious-new-trailer
 - news | SpaceNews | 2026-12-10 | A new test for Space Force acquisition | https://spacenews.com/a-new-test-for-space-force-acquisition/
 - news | SpaceNews | 2026-12-10 | Space Force targets budget and procurement rules in next phase of reforms | https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/
 - news | The Planetary Society | 2026-12-10 | A late push for a NASA Authorization, and why it matters for science | https://www.planetary.org/articles/a-late-push-for-a-nasa-authorization-and-why-it-matters-for-science

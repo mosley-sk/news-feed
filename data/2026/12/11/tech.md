@@ -1,4 +1,4 @@
-# tech — 2026-12-11 (Tokyo) — 112 items
+# tech — 2026-12-11 (Tokyo) — 134 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-10 | West Virginia Is Building America's Data-Center Dystopia | https://www.404media.co/west-virginia-is-building-americas-data-center-dystopia/
@@ -14,10 +14,13 @@
 - news | Ars Technica | 2026-12-10 | Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser | https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/
 - news | Ars Technica | 2026-12-10 | Polymarket sues Utah, says gambling ban violates First Amendment speech rights | https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/
 - news | Ars Technica | 2026-12-10 | Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says. | https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/
+- news | Ars Technica | 2026-12-10 | Critical Windows vulnerability is under mass exploitation by a hacker free-for-all | https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/
+- news | Ars Technica | 2026-12-10 | NIH director says "Havana syndrome" research was manipulated, unethical | https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/
 - blog | Google DeepMind blog | 2026-12-10 | AlphaFold Kinome: Mapping the internal wiring of the cell | https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
 - blog | Google DeepMind blog | 2026-12-10 | Accurate, robust transcription for real-world audio | https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/
 - news | Hacker News (200+ points) | 2026-12-07 | Raspberry Pi 5 sees suspend to RAM support | https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/
 - news | Hacker News (200+ points) | 2026-12-08 | Surviving the RAMpocalypse: swap, zram and zswap on Linux | https://blog.bosscher.ch/posts/linux_memory_hierarchy/
+- news | Hacker News (200+ points) | 2026-12-09 | Wonder where generic drug names come from? Two women in Chicago, that's where | https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html
 - news | Hacker News (200+ points) | 2026-12-10 | Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation | https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW
 - news | Hacker News (200+ points) | 2026-12-10 | Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6) | https://www.fortiguard.com/psirt/FG-IR-26-290
 - news | Hacker News (200+ points) | 2026-12-10 | Cloudflare's forced withdrawal of 1.1.1.1 from Belgium | https://blog.cloudflare.com/1111-withdrawal-from-belgium/
@@ -26,6 +29,8 @@
 - news | Hacker News (200+ points) | 2026-12-10 | Qwen-SVG | https://github.com/QwenLM/Qwen-SVG
 - news | Hacker News (200+ points) | 2026-12-10 | Gemini Transcribe 1 | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
 - news | Hacker News (200+ points) | 2026-12-10 | DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO | https://maccus.fr/en/deepseek-ipo-250-billion/
+- news | Hacker News (200+ points) | 2026-12-10 | Worst. Car Rental. Ever. | http://blog.rongarret.info/2026/12/worst-car-rental-ever.html
+- news | Hacker News (200+ points) | 2026-12-10 | GitLab Pushes a Prompt Injection to Every Instance | https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/
 - blog | Hugging Face blog | 2026-12-10 | Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations | https://huggingface.co/blog/evaleval-eu-ai-office
 - blog | Hugging Face blog | 2026-12-10 | Phonon TTS now speaks 15 languages | https://huggingface.co/blog/phonon-15-languages
 - blog | Hugging Face blog | 2026-12-10 | Accelerating Color’s beta development with open models | https://huggingface.co/blog/color-speech
@@ -34,6 +39,8 @@
 - news | MIT Technology Review | 2026-12-10 | Roundtables: What’s Working, What’s Changing, What’s Next in 2027 | https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/
 - news | MIT Technology Review | 2026-12-10 | The EV transition is coming. What happens to gas stations? | https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/
 - news | MIT Technology Review | 2026-12-10 | The Download: An AI doomsday forecast and the end of gas stations | https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/
+- blog | OpenAI news | 2026-12-10 | Reconstructing molecular structures with AI | https://openai.com/index/reconstructing-molecular-structures-with-ai
+- blog | OpenAI news | 2026-12-10 | Additional privacy information for Australian users | https://openai.com/policies/au-privacy-information
 - blog | OpenAI news | 2026-12-10 | Honoring human rights defenders | https://openai.com/index/honoring-human-rights-defenders
 - blog | OpenAI news | 2026-12-10 | Investing in San Francisco | https://openai.com/index/investing-in-san-francisco-housing
 - news | TechCrunch | 2026-12-10 | Palantir alums hit $1.35B valuation betting on what AI coding tools miss | https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/
@@ -48,6 +55,12 @@
 - news | TechCrunch | 2026-12-10 | Google updates its shopping protocol to let users buy directly from YouTube ads | https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/
 - news | TechCrunch | 2026-12-10 | Gemini in Chrome can now automatically apply saved AI skills | https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/
 - news | TechCrunch | 2026-12-10 | Allstate’s website is down again, while agents complain of continued outages | https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/
+- news | TechCrunch | 2026-12-10 | FBI data breach exposed personal information of 100,000 people, lawmaker says | https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/
+- news | TechCrunch | 2026-12-10 | AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise | https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/
+- news | TechCrunch | 2026-12-10 | Google engineer resigns over ‘reckless pace of AI development’ | https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/
+- news | TechCrunch | 2026-12-10 | Here is Jensen Huang’s plan to stop Nvidia chip diversion | https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/
+- news | TechCrunch | 2026-12-10 | Rocket Money promised subscription savings. Now it’s paying $27.5M to settle FTC claims | https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/
+- news | TechCrunch | 2026-12-10 | Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman | https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/
 - news | Techmeme | 2026-12-10 | Jensen Huang is set to appear before the House Permanent Select Committee on Intelligence for a closed-door hearing on Thursday, his third hearing in two weeks (David McCabe/New York Times) | https://www.techmeme.com/261210/p14#a261210p14
 - news | Techmeme | 2026-12-10 | A look at the NSA's history with encryption after the agency's AI warnings; companies should look past the NSA's advice to the options cryptographers trust most (Christopher Soghoian) | https://www.techmeme.com/261210/p15#a261210p15
 - news | Techmeme | 2026-12-10 | Amazon SVP Panos Panay says the company plans "a whole slew of new devices" over the coming years, including a push into mobile AI gadgets "for sure" in 2027 (Mark Gurman/Bloomberg) | https://www.techmeme.com/261210/p16#a261210p16
@@ -78,6 +91,9 @@
 - news | Techmeme | 2026-12-10 | ZaiNar, which turns wireless networks into 3D spatial sensors for robots, raised a $190M Series A2 at a $3.5B post-money valuation, up from $1B+ in February (Chris Metinko/Axios) | https://www.techmeme.com/261210/p46#a261210p46
 - news | Techmeme | 2026-12-10 | Apple releases HomeView 27.3, adding support for third-party "conversational apps", which include AI chatbot apps like ChatGPT, Claude, and Gemini (Ryan Christoffel/9to5Mac) | https://www.techmeme.com/261210/p47#a261210p47
 - news | Techmeme | 2026-12-10 | Nasdaq plans to launch Latitude ATS, a trading venue for tokenized stocks, in Q2 2027; Cboe explores bringing its listed ETFs and stocks on chain with Ondo (Tanaya Macheel/CNBC) | https://www.techmeme.com/261210/p48#a261210p48
+- news | Techmeme | 2026-12-10 | AI agent Instinct launches its own app and expands to Android; CEO says it will stay free as costs fall, and its deals could take up to 20%-30% per transaction (Bloomberg) | https://www.techmeme.com/261210/p49#a261210p49
+- news | Techmeme | 2026-12-10 | Rogo, which makes AI tools for investment banks, raised a $400M Series E at a $3.75B valuation, says annual recurring revenue grew ~6x since January to $100M+ (Julie Bort/TechCrunch) | https://www.techmeme.com/261210/p50#a261210p50
+- news | Techmeme | 2026-12-10 | At a hearing, Trump's cyber director nominee Kirsten Davies endorsed a reporting requirement for rogue AI incidents, refused to call January 6 an attack, more (Eric Geller/Cybersecurity Dive) | https://www.techmeme.com/261210/p51#a261210p51
 - news | The Register | 2026-12-10 | E-tailer tied 2FA to an employee’s phone - then lost access to accounts after they quit | https://www.theregister.com/security/2026/12/10/e-tailer-tied-2fa-to-an-employees-phone-then-lost-access-to-accounts-after-they-quit/5315752
 - news | The Register | 2026-12-10 | MPs press datacenter lobby on water, sovereignty, and local community say | https://www.theregister.com/off-prem/2026/12/10/mps-press-datacenter-lobby-on-water-sovereignty-and-local-community-say/5315553
 - news | The Register | 2026-12-10 | Developer gives vintage Sun workstation a reason to boot again | https://www.theregister.com/os-platforms/2026/12/10/developer-gives-vintage-sun-workstation-a-reason-to-boot-again/5315597
@@ -85,6 +101,8 @@
 - news | The Register | 2026-12-10 | Panmnesia taps One Stop Systems to offer relief from RAMpocalypse with network-attached memory | https://www.theregister.com/systems/2026/12/10/panmnesia-taps-one-stop-systems-to-offer-relief-from-rampocalypse-with-network-attached-memory/5315726
 - news | The Register | 2026-12-10 | Frontier AI agents keep mum about past indiscretions | https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839
 - news | The Register | 2026-12-10 | Cisco Secure Email Gateway remote code execution vuln under active exploit, says CISA | https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861
+- news | The Register | 2026-12-10 | iFixit serves up scads of manuals so you can repair everything from coffee machines to vacuums | https://www.theregister.com/offbeat/2026/12/10/ifixit-serves-up-scads-of-manuals-so-you-can-repair-everything-from-coffee-machines-to-vacuums/5315907
+- news | The Register | 2026-12-10 | Cloudflare to ditch Belgian DNS service rather than play copyright cop | https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913
 - news | The Verge | 2026-12-10 | Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs | https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals
 - news | The Verge | 2026-12-10 | How do you capture a data center? | https://www.theverge.com/tech/1048448/data-center-photography-stephen-voss
 - news | The Verge | 2026-12-10 | Xiaomi 18 boasts the best of the 18 Pro’s camera | https://www.theverge.com/tech/1053560/xiaomi-18-launch-china-cameras-specs-price
@@ -101,6 +119,10 @@
 - news | The Verge | 2026-12-10 | The Verge’s 2026 holiday gift guide for moms | https://www.theverge.com/gadgets/1021621/best-gifts-for-mom-2026
 - news | The Verge | 2026-12-10 | Google’s new Gemini transcription models are built right into the app | https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model
 - news | The Verge | 2026-12-10 | The FCC has failed to whack DJI’s latest mole | https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban
+- news | The Verge | 2026-12-10 | Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling | https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing
+- news | The Verge | 2026-12-10 | The PlayStation 5 is back in stock, likely for a very limited time | https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026
+- news | The Verge | 2026-12-10 | The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude | https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants
+- news | The Verge | 2026-12-10 | The Odyssey 4K Blu-ray is supposed to look that way | https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice
 - news | Wired | 2026-12-10 | My Go-To Travel Outfit From Comfrt Is Half-Price | https://www.wired.com/story/comfrt-airplane-mode-deal/
 - news | Wired | 2026-12-10 | The 12 Best Gifts for Music Lovers | https://www.wired.com/story/the-12-best-gifts-for-music-lovers/
 - news | Wired | 2026-12-10 | Best Bluetooth Speaker (2026): JBL, Sonos, Marshall, and More | https://www.wired.com/story/best-bluetooth-speakers/

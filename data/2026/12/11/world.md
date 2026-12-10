@@ -1,4 +1,4 @@
-# world — 2026-12-11 (Tokyo) — 178 items
+# world — 2026-12-11 (Tokyo) — 202 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-10 | Nvidia cuts Jensen Huang’s salary to $1: How will he get by? | https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by?traffic_source=rss
@@ -51,7 +51,14 @@
 - news | Al Jazeera | 2026-12-10 | Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu | https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss
 - news | Al Jazeera | 2026-12-10 | Who is Israel’s new prime minister, Gadi Eisenkot? | https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss
 - news | Al Jazeera | 2026-12-10 | Sindarov beats Gukesh to become world chess champion | https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-clip-javokhir-sindarov-world-chess-champion?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | Gadi Eisenkot wins vote to become new prime minister of Israel | https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | US ends temporary legal status for Lebanon despite ongoing Israeli invasion | https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | US Muslim group demands federal probe after emailed threats sent to mosques | https://www.aljazeera.com/news/2026/12/10/us-muslim-group-demands-federal-probe-after-emailed-threats-sent-to-mosques?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | Gadi Eisenkot sworn in as Israel’s next prime minister | https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize | https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | Why is the UK blocking visitor visas for Eritreans? | https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss
 - news | BBC Asia | 2026-12-10 | As Canada welcomes Indian PM Modi, Sikh activists say they feel abandoned | https://www.bbc.co.uk/news/articles/cry8623g8208o?at_medium=RSS&at_campaign=rss
+- news | BBC Asia | 2026-12-10 | Huang says Nvidia will overhaul chip sales model amid smuggling concerns | https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-10 | Militarised and fractured: 20 years of Mexico's drug war | https://www.bbc.co.uk/news/articles/ck4gn8yd39qpo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-10 | Elephants join search for Indian tiger on the loose for six days | https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-10 | Bodies fed to crocodiles by Ecuadorean drug gang, say officials | https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss
@@ -67,6 +74,8 @@
 - news | BBC World | 2026-12-10 | Canada has been quietly building its first ever foreign spy service, Carney says | https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-10 | Ukrainian strike on Russian city of Taganrog kills 14, authorities say | https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-10 | AI firms want Australia to change copyright laws - artists are crying foul | https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-10 | Buyer of Princess Diana's $5.8m 'revenge dress' revealed | https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-10 | Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote | https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-10 | What role did ChatGPT play in Canadian school shooting? | https://www.dw.com/en/what-role-did-chatgpt-play-in-canadian-school-shooting/a-80184856?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-10 | How Russia's war against Ukraine is changing life in Kaliningrad | https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-10 | EU reaches key agreement on digital euro | https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-world-4025-rdf
@@ -113,6 +122,15 @@
 - news | France 24 | 2026-12-10 | ACROSS AFRICA | New Jack City's Mario Van Peebles tours the Old Continent | https://www.france24.com/en/across-africa-new-jack-city-s-mario-van-peebles-tours-the-old-continent
 - news | France 24 | 2026-12-10 | New era for Israel? Eisenkot's bid to break with the Netanyahu years | https://www.france24.com/en/tv-shows/the-debate/20261210-new-era-for-israel-eisenkot-s-bid-to-break-with-the-netanyahu-years
 - news | France 24 | 2026-12-10 | Iran war: Elon Musk’s Starlink found in Iranian military hands, FRANCE 24 reveals | https://www.france24.com/en/tv-shows/truth-or-fake/20261210-iran-war-elon-musk-s-starlink-found-in-iranian-military-hands-france-24-reveals
+- news | France 24 | 2026-12-10 | Benjamin Netanyahu, Israel's longest serving prime minister, ousted by newcomer Eisenkot | https://www.france24.com/en/middle-east/20261210-benjamin-netanyahu-israel-s-longest-serving-prime-minister-ousted-by-newcomer
+- news | France 24 | 2026-12-10 | Israel parliament approves Eisenkot as prime minister, ousting Netanyahu | https://www.france24.com/en/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu
+- news | France 24 | 2026-12-10 | 'Putin under increasing fiscal, political, social, and economic pressure back home' | https://www.france24.com/en/putin-is-under-increasing-fiscal-political-social-economic-pressure-back-home
+- news | France 24 | 2026-12-10 | Israel's economy poised for post-Netanyahu era | https://www.france24.com/en/israel-s-economy-poised-for-post-netanyahu-era
+- news | France 24 | 2026-12-10 | Sudan RSF chief says three and a half year war isn't his fault | https://www.france24.com/en/sudan-rsf-chief-says-three-and-a-half-year-war-isn-t-his-fault
+- news | France 24 | 2026-12-10 | Nvidia unveils AI chip supply overhaul to stop China diversion | https://www.france24.com/en/nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion
+- news | France 24 | 2026-12-10 | Nvidia unveils AI chip supply overhaul to stop China diversion | https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion
+- news | France 24 | 2026-12-10 | Nvidia case a 'counterintelligence catastrophe': US lawmaker | https://www.france24.com/en/nvidia-case-a-counterintelligence-catastrophe-us-lawmaker
+- news | France 24 | 2026-12-10 | 'A sense of pride in Blackness and a sense of common purpose among Black people on the rise' | https://www.france24.com/en/tv-shows/spotlight/20261210-a-sense-of-pride-in-blackness-and-a-sense-of-common-purpose-among-black-people-on-the-rise
 - news | NPR World | 2026-12-09 | The world's billionaires are getting richer. What does that mean for everyone else? | https://www.npr.org/2026/12/09/nx-s1-6069618/global-billionaires-wealth-ubs-report-2026
 - news | NPR World | 2026-12-10 | Why Princess Diana's beloved revenge dress sold for $7.2 million | https://www.npr.org/2026/12/10/nx-s1-6070767/princess-diana-revenge-dress-auction-sothebys
 - news | NPR World | 2026-12-10 | What to know about Israel's new government | https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government
@@ -142,6 +160,10 @@
 - news | New York Times World | 2026-12-10 | Twin Drone Attacks in Colombia Signal Growing Targeting of Cities | https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html
 - news | New York Times World | 2026-12-10 | The Year’s Best Performances | https://www.nytimes.com/2026/12/10/world/the-best-performances-2026-gadi-eisenkot.html
 - news | New York Times World | 2026-12-10 | Read Gadi Eisenkot’s Speech to Israel’s Parliament | https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html
+- news | New York Times World | 2026-12-10 | Here are some of the challenges Eisenkot’s minority government will face. | https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/here-are-some-of-the-challenges-eisenkots-minority-government-will-face
+- news | New York Times World | 2026-12-10 | Netanyahu Is No Longer Israel’s Leader. His Campaign to Return Has Already Started. | https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/netanyahu-israel-prime-minister
+- news | New York Times World | 2026-12-10 | Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister | https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html
+- news | New York Times World | 2026-12-10 | Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term | https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html
 - news | The Economist: The world this week | 2026-12-10 | Cartoon: Donald Trump’s ballroom | https://www.economist.com/the-world-this-week/2026/12/10/cartoon-donald-trumps-ballroom
 - news | The Economist: The world this week | 2026-12-10 | Business | https://www.economist.com/the-world-this-week/2026/12/10/business
 - news | The Economist: The world this week | 2026-12-10 | Politics | https://www.economist.com/the-world-this-week/2026/12/10/politics
@@ -173,6 +195,8 @@
 - news | The Guardian World | 2026-12-10 | Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed | https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed
 - news | The Guardian World | 2026-12-10 | After three decades and two comebacks, is this the end of Netanyahu’s political career? | https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics
 - news | The Guardian World | 2026-12-10 | Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu | https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu
+- news | The Guardian World | 2026-12-10 | Jim Chalmers announces cuts to infrastructure, NDIS and home battery programs as part of $13bn in Myefo savings | https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings
+- news | The Guardian World | 2026-12-10 | Thomas Markle, Meghan’s father, pleads not guilty to child sexual abuse material charges | https://www.theguardian.com/us-news/2026/dec/10/thomas-markle-meghan-plea
 - official | UN News | 2026-12-10 | Myanmar: Families turn to opium cultivation as poverty and displacement deepen | https://news.un.org/feed/view/en/story/2026/12/1168973
 - official | UN News | 2026-12-10 | ‘Stand with children’: UNICEF launches $7.63 billion appeal for 2027 | https://news.un.org/feed/view/en/story/2026/12/1168972
 - official | UN News | 2026-12-10 | ‘You can be anyone you want to be’: Forced to marry at 14, Malawian woman reclaims her future | https://news.un.org/feed/view/en/story/2026/12/1168960

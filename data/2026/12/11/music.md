@@ -1,4 +1,4 @@
-# music — 2026-12-11 (Tokyo) — 109 items
+# music — 2026-12-11 (Tokyo) — 113 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-10 | D’Orchestra is a FREE sampled Crumar string machine for Windows and macOS | https://bedroomproducersblog.com/2026/12/10/dorchestra-crumar-string-machine/
@@ -75,6 +75,9 @@
 - news | KVR new plugins & apps | 2026-12-10 | Michi71 Donald SH1010 | https://www.kvraudio.com/product/donald-sh1010-by-michi71?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42134
 - news | KVR new plugins & apps | 2026-12-10 | CatAudio Phoenix | https://www.kvraudio.com/product/phoenix-by-cataudio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42135
 - news | KVR new plugins & apps | 2026-12-10 | Afroplug Dub FX | https://www.kvraudio.com/product/dub-fx-by-afroplug?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42136
+- news | KVR new plugins & apps | 2026-12-10 | Hollywood Audio Design Angelica | https://www.kvraudio.com/product/angelica-by-hollywood-audio-design?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42137
+- news | KVR new plugins & apps | 2026-12-10 | Quasi Audio 11aGAIN | https://www.kvraudio.com/product/11again-by-quasi-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42138
+- news | KVR new plugins & apps | 2026-12-10 | Quasi Audio Newt 250 | https://www.kvraudio.com/product/newt-250-by-quasi-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42139
 - news | Music Business Worldwide | 2026-12-10 | LANDR opens Fair Trade AI licensing program to artists on any distributor, offering $10 per-track advances | https://www.musicbusinessworldwide.com/landr-opens-fair-trade-ai-licensing-program-to-artists-on-any-distributor-offering-10-per-track-advances/
 - news | Music Business Worldwide | 2026-12-10 | Latin music party giant BRESH Global hires ex-AEG Presents exec Ian Ruzal-Bron to lead North America and Asia | https://www.musicbusinessworldwide.com/latin-music-party-giant-bresh-global-hires-ex-aeg-presents-exec-ian-ruzal-bron-to-lead-north-america-and-asia/
 - news | Music Business Worldwide | 2026-12-10 | Ellie Goulding drops lawsuit against former managers Ben Mawson and Ed Millett | https://www.musicbusinessworldwide.com/ellie-goulding-drops-lawsuit-against-former-managers-ben-mawson-and-ed-millett/
@@ -110,3 +113,4 @@
 - news | Synth Anatomy | 2026-12-10 | Waldorf Blofeld Orange: the final edition of a modern classic Synthesizer | https://synthanatomy.com/2026/12/waldorf-blofeld-orange-the-final-edition-of-a-modern-classic-synthesizer.html
 - news | Synth Anatomy | 2026-12-10 | Drizzlet Hygrostat: create your own custom Beads texture synth module in your browser | https://synthanatomy.com/2026/12/drizzlet-hygrostat-create-your-own-custom-beads-texture-synth-module-in-your-browser.html
 - news | Synth Anatomy | 2026-12-10 | Tiptop Audio ART: the smart way to create polyphony in Eurorack: save 40% OFF for a limited time | https://synthanatomy.com/2026/12/tiptop-audio-art-the-smart-way-to-create-polyphony-in-eurorack-is-now-available.html
+- news | Synth Anatomy | 2026-12-10 | Laboratory Ø Carousel: a digital round-robin polysynth | https://synthanatomy.com/2026/12/laboratory-o-carousel-a-digital-round-robin-polysynth.html

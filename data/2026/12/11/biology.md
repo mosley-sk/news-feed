@@ -1,4 +1,4 @@
-# biology — 2026-12-11 (Tokyo) — 29 items
+# biology — 2026-12-11 (Tokyo) — 36 items
 # kind | source | published | title | link
 
 - preprint | bioRxiv bioengineering | 2026-12-10 | Engineering a generalist biosensor for medium-chain oleochemicals | https://www.biorxiv.org/content/10.64898/2026.12.07.771908v1?rss=1
@@ -6,6 +6,10 @@
 - preprint | bioRxiv bioengineering | 2026-12-10 | Composition Without Grammar: Next-Token Models Miss Regulatory Structure in Bacterial DNA | https://www.biorxiv.org/content/10.64898/2026.12.07.771825v1?rss=1
 - preprint | bioRxiv bioengineering | 2026-12-10 | Rationally Designed Targeted Degraders of Cyclin T1 Constrain Transcription Elongation and Cause Tumour Cell Apoptosis | https://www.biorxiv.org/content/10.64898/2026.12.07.771840v1?rss=1
 - preprint | bioRxiv bioengineering | 2026-12-10 | Tandem gene architecture enables recurrent dosage adaptation during adaptive laboratory evolution | https://www.biorxiv.org/content/10.64898/2026.12.06.771790v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-10 | DREAM: Doppler Ridges Enhancement and Accumulation Mapping for Ultrasound Imaging of Small Vessels | https://www.biorxiv.org/content/10.64898/2026.12.08.772153v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-10 | A lumbar spine-inspired multibody framework for sequential motion and passive dynamic stability: the stability-spot and buckling hypotheses | https://www.biorxiv.org/content/10.64898/2026.12.08.772351v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-10 | Multidimensional Modeling of Lymphatic Waveforms Links Transport Dysfunction to Tissue Remodeling in Lymphedema | https://www.biorxiv.org/content/10.64898/2026.12.07.772108v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-10 | EasyClone-Dh: Establishing Debaryomyces hansenii as a Chassis for Synthetic Biology and Industrial Bioproduction | https://www.biorxiv.org/content/10.64898/2026.12.08.772188v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-10 | Posttraumatic stress disorder is associated with reduced behavioural and physiological adaptation to changes in threat controllability and predictability | https://www.biorxiv.org/content/10.64898/2026.12.08.772160v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-10 | A testosterone regulated gene program sets neuronal excitable states | https://www.biorxiv.org/content/10.64898/2026.12.08.772073v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-10 | Modulation of low repeat timing-dependent LTP at CA1 pyramidal cell synapses by endogenously released catecholamines along the longitudinal axis of the mouse hippocampus | https://www.biorxiv.org/content/10.64898/2026.12.08.772284v1?rss=1
@@ -29,4 +33,7 @@
 - preprint | bioRxiv neuroscience | 2026-12-10 | Neural implementation of conceptual convergence in face-to-face dialogue | https://www.biorxiv.org/content/10.64898/2026.12.09.767635v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-10 | Changes in visual attention towards landmarks during navigation with simulated peripheral vision loss | https://www.biorxiv.org/content/10.64898/2026.12.08.772186v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-10 | DMT and breathwork have a shared neurophenomenology | https://www.biorxiv.org/content/10.64898/2026.12.08.772223v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | Information-guided neuronal sampling for efficient prediction of brain hemodynamics | https://www.biorxiv.org/content/10.64898/2026.12.08.772120v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | A mnemonic circuit links mating to fatherhood | https://www.biorxiv.org/content/10.64898/2026.12.08.772378v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | TMEM230, a putative gene linked to Parkinson's disease, encodes a Golgi complex-resident protein that regulates Golgi morphology and dopaminergic neurodegeneration | https://www.biorxiv.org/content/10.64898/2026.12.08.772317v1?rss=1
 - journal | eLife | 2026-12-10 | d- Serine suppresses one-carbon metabolism by competing with mitochondrial l- serine transport | https://elifesciences.org/articles/108562

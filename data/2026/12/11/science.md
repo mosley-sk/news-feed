@@ -1,6 +1,7 @@
-# science — 2026-12-11 (Tokyo) — 94 items
+# science — 2026-12-11 (Tokyo) — 120 items
 # kind | source | published | title | link
 
+- institute | MIT News (research) | 2026-12-10 | Sophia Henneberg and Shu-Heng Shao receive Department of Energy Early Career Awards | https://news.mit.edu/2026/sophia-henneberg-shu-heng-shao-receive-doe-early-career-awards-1210
 - journal | Nature | 2026-12-09 | Daily briefing: How much water does AI really consume? | https://www.nature.com/articles/d41586-026-04049-0
 - journal | Nature | 2026-12-10 | The maggot makes the Malbec | https://www.nature.com/articles/d41586-026-03991-3
 - journal | Nature | 2026-12-10 | How to spot a sham scientific society — and protect your reputation | https://www.nature.com/articles/d41586-026-03758-w
@@ -13,6 +14,7 @@
 - journal | Nature | 2026-12-10 | AI researchers’ big fear: being responsible for a technology they do not control | https://www.nature.com/articles/d41586-026-04063-2
 - journal | Nature | 2026-12-10 | What the world’s fastest growing bacteria are teaching biologists about evolution | https://www.nature.com/articles/d41586-026-04030-x
 - journal | Nature | 2026-12-10 | New AlphaFold model maps hidden chemical signals in cells | https://www.nature.com/articles/d41586-026-04042-7
+- journal | Nature | 2026-12-10 | Brains co-opted by cancer can unleash damage across the body | https://www.nature.com/articles/d41586-026-04009-8
 - journal | Nature Communications | 2026-12-10 | Intrabody-guided synapse proteomics defines pyramidal neuron input architecture and remodeling in disease | https://www.nature.com/articles/s41467-026-79927-2
 - journal | Nature Communications | 2026-12-10 | Structure and active site configuration of the hovlinc ribozyme | https://www.nature.com/articles/s41467-026-80050-5
 - journal | Nature Communications | 2026-12-10 | Stochastic co-assembly of two major pilins expands the structural diversity of archaeal type IV pili | https://www.nature.com/articles/s41467-026-80225-0
@@ -84,9 +86,33 @@
 - news | Phys.org | 2026-12-10 | Mosaic nanoparticle vaccines show broad protection against coronaviruses | https://phys.org/news/2026-12-mosaic-nanoparticle-vaccines-broad-coronaviruses.html
 - news | Phys.org | 2026-12-10 | Entrepreneurs with 'foreign' names are choosing anonymity | https://phys.org/news/2026-12-entrepreneurs-foreign-anonymity.html
 - news | Phys.org | 2026-12-10 | Heat waves cause billions in economic damage—much of it out of sight | https://phys.org/news/2026-12-billions-economic-sight.html
+- news | Phys.org | 2026-12-10 | Deep-sea footage reveals anglerfish in unexpected places, from new waters to greater depths | https://phys.org/news/2026-12-deep-sea-footage-reveals-anglerfish.html
+- news | Phys.org | 2026-12-10 | Spotted hyenas aren't scary. They're intelligent and have complex social bonds | https://phys.org/news/2026-12-hyenas-scary-theyre-intelligent-complex.html
+- news | Phys.org | 2026-12-10 | Geese on grass: Diet clues emerge from GPS-equipped backpacks | https://phys.org/news/2026-12-geese-grass-diet-clues-emerge.html
+- news | Phys.org | 2026-12-10 | Deep-space first: Hera asteroid mission learns to fly itself | https://phys.org/news/2026-12-deep-space-hera-asteroid-mission.html
+- news | Phys.org | 2026-12-10 | How a mud bacterium uses electron pathways to break down oil pollutants | https://phys.org/news/2026-12-mud-bacterium-electron-pathways-oil.html
+- news | Phys.org | 2026-12-10 | New robot tech finds platypus DNA in waterways | https://phys.org/news/2026-12-robot-tech-platypus-dna-waterways.html
+- news | Phys.org | 2026-12-10 | Silicon-related semiconductor shows unusual quantum effects | https://phys.org/news/2026-12-silicon-semiconductor-unusual-quantum-effects.html
+- news | Phys.org | 2026-12-10 | Simulations test rover teamwork ahead of lunar missions | https://phys.org/news/2026-12-simulations-rover-teamwork-lunar-missions.html
+- news | Phys.org | 2026-12-10 | A common chemical mechanism helps explain why all living things give off heat | https://phys.org/news/2026-12-common-chemical-mechanism.html
+- news | Phys.org | 2026-12-10 | Closing an airport could generate more than €1 billion in local property values | https://phys.org/news/2026-12-airport-generate-billion-local-property.html
+- news | Phys.org | 2026-12-10 | New findings help explain how plants match growth to their sugar supply | https://phys.org/news/2026-12-growth-sugar.html
+- news | Phys.org | 2026-12-10 | How tsunamis redraw coastlines, rivers and borders | https://phys.org/news/2026-12-tsunamis-redraw-coastlines-rivers-borders.html
+- news | Phys.org | 2026-12-10 | Multitasking enzyme allows cells to rescue a nutrient we can only get from food | https://phys.org/news/2026-12-multitasking-enzyme-cells-nutrient-food.html
+- news | Phys.org | 2026-12-10 | AlphaFold Database to integrate kinase data | https://phys.org/news/2026-12-alphafold-database-kinase.html
+- news | Phys.org | 2026-12-10 | Why industry still needs the skills of human mathematicians, despite AI | https://phys.org/news/2026-12-industry-skills-human-mathematicians-ai.html
+- news | Phys.org | 2026-12-10 | More than 50 meters of Phoenician wall and two new defensive towers uncovered at La Fonteta in Spain | https://phys.org/news/2026-12-meters-phoenician-wall-defensive-towers.html
+- news | Phys.org | 2026-12-10 | Greater gliders are the 'canaries in the coal mine' for Australia's forests | https://phys.org/news/2026-12-greater-gliders-canaries-coal-australia.html
+- news | Phys.org | 2026-12-10 | Perfume recreated by researchers using ancient techniques enters the world's largest fragrance archive | https://phys.org/news/2026-12-perfume-recreated-ancient-techniques-world.html
+- news | Phys.org | 2026-12-10 | The surface qubit: New quantum sensor gets closer to its targets | https://phys.org/news/2026-12-surface-qubit-quantum-sensor-closer.html
+- news | Phys.org | 2026-12-10 | Malaria changed us more profoundly than we thought: The impact of malaria on early human populations | https://phys.org/news/2026-12-malaria-profoundly-thought-impact-early.html
+- news | Phys.org | 2026-12-10 | Why some galaxies in the Spiderweb protocluster may have stopped forming stars in the early universe | https://phys.org/news/2026-12-galaxies-spiderweb-protocluster-stars-early.html
+- news | Phys.org | 2026-12-10 | Credible food waste messages influence hotel guests | https://phys.org/news/2026-12-credible-food-messages-hotel-guests.html
 - news | Science (news) | 2026-12-09 | Small brains, big skills: How human ancestors butchered an elephant 2.6 million years ago | https://www.science.org/content/article/small-brains-big-skills-how-human-ancestors-butchered-elephant-2-6-million-years-ago
 - news | Science (news) | 2026-12-10 | Can injections of mitochondria combat aging and disease? Bold idea faces skepticism | https://www.science.org/content/article/can-injections-mitochondria-combat-aging-and-disease-bold-idea-faces-skepticism
 - news | Science (news) | 2026-12-10 | Did the 1977 ‘Russian flu’ really kill 700,000 people? | https://www.science.org/content/article/did-1977-russian-flu-really-kill-700-000-people
+- news | Science (news) | 2026-12-10 | New telescope data complicate search for life on Saturn’s moon | https://www.science.org/content/article/new-telescope-data-complicate-search-life-saturn-s-moon
+- news | Science (news) | 2026-12-10 | Dough! Blobs unearthed in the Amazon reveal residents made bread hundreds of years ago | https://www.science.org/content/article/dough-blobs-unearthed-amazon-reveal-residents-made-bread-hundreds-years-ago
 - news | ScienceDaily top science | 2026-12-10 | AI uncovers hidden Ozempic side effects in 400,000 Reddit posts | https://www.sciencedaily.com/releases/2026/12/261209015451.htm
 - news | ScienceDaily top science | 2026-12-10 | Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench | https://www.sciencedaily.com/releases/2026/12/261208005148.htm
 - news | ScienceDaily top science | 2026-12-10 | A popular superfood could help fight vitamin B12 deficiency | https://www.sciencedaily.com/releases/2026/12/261209014632.htm
