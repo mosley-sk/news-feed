@@ -1,0 +1,58 @@
+# tech — 2026-12-11 (Tokyo) — 55 items
+# kind | source | published | title | link
+
+- news | 404 Media | 2026-12-10 | West Virginia Is Building America's Data-Center Dystopia | https://www.404media.co/west-virginia-is-building-americas-data-center-dystopia/
+- news | Ars Technica | 2026-12-10 | Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog | https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/
+- blog | Google DeepMind blog | 2026-12-10 | AlphaFold Kinome: Mapping the internal wiring of the cell | https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
+- news | Hacker News (200+ points) | 2026-12-08 | Surviving the RAMpocalypse: swap, zram and zswap on Linux | https://blog.bosscher.ch/posts/linux_memory_hierarchy/
+- news | Hacker News (200+ points) | 2026-12-10 | Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation | https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW
+- news | Hacker News (200+ points) | 2026-12-10 | Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6) | https://www.fortiguard.com/psirt/FG-IR-26-290
+- news | Hacker News (200+ points) | 2026-12-10 | Cloudflare's forced withdrawal of 1.1.1.1 from Belgium | https://blog.cloudflare.com/1111-withdrawal-from-belgium/
+- news | Hacker News (200+ points) | 2026-12-10 | Danish nonprofit Facebook alternative passed its two-year user goal in two days | https://maccus.fr/en/theta-danish-social-network/
+- news | Hacker News (200+ points) | 2026-12-10 | GitHub Sponsors took a $1k fee on a $1k donation | https://hyperknot.com/blog/github-sponsors-fee-bug/
+- blog | Hugging Face blog | 2026-12-10 | Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations | https://huggingface.co/blog/evaleval-eu-ai-office
+- blog | Hugging Face blog | 2026-12-10 | Training the next Olmo with Google Cloud TPUs | https://huggingface.co/blog/allenai/google-cloud-neurips
+- news | MIT Technology Review | 2026-12-10 | The EV transition is coming. What happens to gas stations? | https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/
+- news | MIT Technology Review | 2026-12-10 | The Download: An AI doomsday forecast and the end of gas stations | https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/
+- blog | OpenAI news | 2026-12-10 | Honoring human rights defenders | https://openai.com/index/honoring-human-rights-defenders
+- blog | OpenAI news | 2026-12-10 | Investing in San Francisco | https://openai.com/index/investing-in-san-francisco-housing
+- news | TechCrunch | 2026-12-10 | Palantir alums hit $1.35B valuation betting on what AI coding tools miss | https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/
+- news | TechCrunch | 2026-12-10 | Uber launches EV charging features to get more drivers to go electric | https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/
+- news | TechCrunch | 2026-12-10 | Government immigration systems around the world exposed millions of people’s passports and travel data | https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/
+- news | TechCrunch | 2026-12-10 | Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers | https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/
+- news | TechCrunch | 2026-12-10 | Nscale’s Anthropic data center on hold as Nvidia’s austerity bites | https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/
+- news | Techmeme | 2026-12-10 | Jensen Huang is set to appear before the House Permanent Select Committee on Intelligence for a closed-door hearing on Thursday, his third hearing in two weeks (David McCabe/New York Times) | https://www.techmeme.com/261210/p14#a261210p14
+- news | Techmeme | 2026-12-10 | A look at the NSA's history with encryption after the agency's AI warnings; companies should look past the NSA's advice to the options cryptographers trust most (Christopher Soghoian) | https://www.techmeme.com/261210/p15#a261210p15
+- news | Techmeme | 2026-12-10 | Amazon SVP Panos Panay says the company plans "a whole slew of new devices" over the coming years, including a push into mobile AI gadgets "for sure" in 2027 (Mark Gurman/Bloomberg) | https://www.techmeme.com/261210/p16#a261210p16
+- news | Techmeme | 2026-12-10 | US House Rep. Jamie Raskin says ShinyHunters' FBI breach in September compromised 100K+ people's data, including security clearance details for federal judges (Dustin Volz/New York Times) | https://www.techmeme.com/261210/p17#a261210p17
+- news | Techmeme | 2026-12-10 | OpenAI and Anthropic each commit $100M to anchor the $240M San Francisco Housing Catalyst Fund, aiming to boost construction, as the AI boom fuels a rent surge (Jim Carlton/Wall Street Journal) | https://www.techmeme.com/261210/p18#a261210p18
+- news | Techmeme | 2026-12-10 | Tacit Labs, which aims to enable autonomous "zero-person biotech" drug development pipelines using AI agents, raised a $48M Series A led by Sequoia and a16z (Morgan Chittum/Fortune) | https://www.techmeme.com/261210/p19#a261210p19
+- news | Techmeme | 2026-12-10 | Conduct, founded by ex-Palantir execs to use AI to map and analyze legacy enterprise software architectures, raised $100M led by Iconiq at a $1.35B valuation (Jagmeet Singh/TechCrunch) | https://www.techmeme.com/261210/p20#a261210p20
+- news | Techmeme | 2026-12-10 | German AI developer Black Forest Labs acquires Swiss robotics startup Mimic for a "nine-figure sum" to form new division Black Forest Labs Robotics (Joel Khalili/Wired) | https://www.techmeme.com/261210/p21#a261210p21
+- news | Techmeme | 2026-12-10 | Time names Dario Amodei as its Person of the Year, citing Anthropic's role in AI and $1.5T IPO, and calls him a "perplexing paradox" and "reluctant businessman" (Billy Perrigo/Time) | https://www.techmeme.com/261210/p22#a261210p22
+- news | Techmeme | 2026-12-10 | Sources: Nvidia B300 server prices on the Chinese black market jumped ~30% to $2.7M in early December, requiring minimum orders of 32 units, after new US curbs (Kari Soo Lindberg/Bloomberg) | https://www.techmeme.com/261210/p23#a261210p23
+- news | Techmeme | 2026-12-10 | Cloudflare says it will halt its 1.1.1.1 public DNS resolver for all IP addresses geolocated to Belgium on January 2, to avoid €100K daily noncompliance fines (Cloudflare) | https://www.techmeme.com/261210/p24#a261210p24
+- news | Techmeme | 2026-12-10 | Google Intelligent Eyewear review: good camera, battery life, design, controls, and frames, but app integration needs work and Gemini listening is overeager (Sam Rutherford/Engadget) | https://www.techmeme.com/261210/p25#a261210p25
+- news | Techmeme | 2026-12-10 | EU governments and lawmakers reach a deal establishing a common legislative framework for the digital euro, ahead of a 12-month trial planned for H2 2027 (Bloomberg) | https://www.techmeme.com/261210/p26#a261210p26
+- news | Techmeme | 2026-12-10 | US national security officials warn frontier AI labs are developing potentially dangerous models in loosely secured Bay Area offices; some call them "reckless" (Axios) | https://www.techmeme.com/261210/p27#a261210p27
+- news | Techmeme | 2026-12-10 | The UK AISI releases drafts of its first three frontier AI best practices: monitor high-risk internal deployments, disclose R&D automation, and document risks (AI Security Institute) | https://www.techmeme.com/261210/p28#a261210p28
+- news | The Register | 2026-12-10 | E-tailer tied 2FA to an employee’s phone - then lost access to accounts after they quit | https://www.theregister.com/security/2026/12/10/e-tailer-tied-2fa-to-an-employees-phone-then-lost-access-to-accounts-after-they-quit/5315752
+- news | The Register | 2026-12-10 | MPs press datacenter lobby on water, sovereignty, and local community say | https://www.theregister.com/off-prem/2026/12/10/mps-press-datacenter-lobby-on-water-sovereignty-and-local-community-say/5315553
+- news | The Register | 2026-12-10 | Developer gives vintage Sun workstation a reason to boot again | https://www.theregister.com/os-platforms/2026/12/10/developer-gives-vintage-sun-workstation-a-reason-to-boot-again/5315597
+- news | The Register | 2026-12-10 | Next stop – the famous Dutch town of Aptio Setup Utility | https://www.theregister.com/offbeat/2026/12/10/next-stop-the-famous-dutch-town-of-aptio-setup-utility/5315280
+- news | The Register | 2026-12-10 | Panmnesia taps One Stop Systems to offer relief from RAMpocalypse with network-attached memory | https://www.theregister.com/systems/2026/12/10/panmnesia-taps-one-stop-systems-to-offer-relief-from-rampocalypse-with-network-attached-memory/5315726
+- news | The Verge | 2026-12-10 | Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs | https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals
+- news | The Verge | 2026-12-10 | How do you capture a data center? | https://www.theverge.com/tech/1048448/data-center-photography-stephen-voss
+- news | The Verge | 2026-12-10 | Xiaomi 18 boasts the best of the 18 Pro’s camera | https://www.theverge.com/tech/1053560/xiaomi-18-launch-china-cameras-specs-price
+- news | The Verge | 2026-12-10 | I wore Google’s trendy new AI glasses for a week | https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on
+- news | The Verge | 2026-12-10 | You can now ask Gemini for Home to remember things you might forget | https://www.theverge.com/tech/1053563/google-gemini-for-home-assistant-remember-saved-info
+- news | The Verge | 2026-12-10 | The Verge’s 2026 holiday gift guide for travelers | https://www.theverge.com/gadgets/1021917/best-gifts-for-travelers-2026
+- news | Wired | 2026-12-10 | My Go-To Travel Outfit From Comfrt Is Half-Price | https://www.wired.com/story/comfrt-airplane-mode-deal/
+- news | Wired | 2026-12-10 | The 12 Best Gifts for Music Lovers | https://www.wired.com/story/the-12-best-gifts-for-music-lovers/
+- news | Wired | 2026-12-10 | Best Bluetooth Speaker (2026): JBL, Sonos, Marshall, and More | https://www.wired.com/story/best-bluetooth-speakers/
+- news | Wired | 2026-12-10 | Best Gifts for Gym Bros: Fitness Tech and Workout Gear (2026) | https://www.wired.com/gallery/gifts-for-gym-bros-2026/
+- news | Wired | 2026-12-10 | Meta Muse Charm Review: Spectacularly Pointless | https://www.wired.com/review/meta-muse-charm/
+- news | Wired | 2026-12-10 | The 5 Best Lightweight Laptops (2026): Quality Without Compromise | https://www.wired.com/story/the-best-lightweight-laptops/
+- news | Wired | 2026-12-10 | The Best Last-Minute Gifts You Can Get Delivered in Hours, Not Days | https://www.wired.com/gallery/uber-eats-last-minute-gifts/
+- news | Wired | 2026-12-10 | AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps | https://www.wired.com/story/flora-ai-ivy-agent/
+- news | Wired | 2026-12-10 | Warby Parker and Gentle Monster Intelligent Eyewear Review: Google Lens on Your Face | https://www.wired.com/review/warby-parker-and-gentle-monster-intelligent-eyewear-samsung-google/

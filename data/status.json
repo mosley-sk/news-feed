@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10T09:37:04.095940+00:00",
- "newItems": 497,
+ "updated": "2026-12-10T15:16:23.531248+00:00",
+ "newItems": 445,
  "feeds": 105,
- "failing": 1,
+ "failing": 0,
  "results": [
   {
    "id": "bbc-world",
@@ -10,8 +10,8 @@
    "section": "world",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "entries": 39,
-   "kept": 39,
+   "entries": 35,
+   "kept": 35,
    "error": null,
    "http": 200
   },
@@ -43,7 +43,7 @@
    "section": "world",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
    "ok": true,
-   "entries": 54,
+   "entries": 56,
    "kept": 40,
    "error": null,
    "http": 200
@@ -76,8 +76,8 @@
    "section": "world",
    "url": "https://rss.dw.com/rdf/rss-en-world",
    "ok": true,
-   "entries": 13,
-   "kept": 13,
+   "entries": 11,
+   "kept": 11,
    "error": null,
    "http": 200
   },
@@ -86,11 +86,11 @@
    "name": "France 24",
    "section": "world",
    "url": "https://www.france24.com/en/rss",
-   "ok": false,
-   "entries": 0,
-   "kept": 0,
-   "error": "HTTP 403",
-   "http": 403
+   "ok": true,
+   "entries": 24,
+   "kept": 24,
+   "error": null,
+   "http": 200
   },
   {
    "id": "un-news",
@@ -384,8 +384,8 @@
    "section": "tech",
    "url": "https://hnrss.org/frontpage?points=200",
    "ok": true,
-   "entries": 14,
-   "kept": 14,
+   "entries": 13,
+   "kept": 13,
    "error": null,
    "http": 200
   },
@@ -406,7 +406,7 @@
    "section": "tech",
    "url": "https://openai.com/news/rss.xml",
    "ok": true,
-   "entries": 1453,
+   "entries": 1455,
    "kept": 40,
    "error": null,
    "http": 200
@@ -428,7 +428,7 @@
    "section": "tech",
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
-   "entries": 932,
+   "entries": 933,
    "kept": 40,
    "error": null,
    "http": 200

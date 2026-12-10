@@ -1,0 +1,39 @@
+# health — 2026-12-11 (Tokyo) — 36 items
+# kind | source | published | title | link
+
+- news | Medical Xpress | 2026-12-10 | New skin map could hold the key to curative eczema and psoriasis treatments | https://medicalxpress.com/news/2026-12-skin-key-curative-eczema-psoriasis.html
+- news | Medical Xpress | 2026-12-10 | Cells with cancer-driving DNA circles adjust copy numbers to home in on growth 'sweet spot' | https://medicalxpress.com/news/2026-12-cells-cancer-dna-circles-adjust.html
+- news | Medical Xpress | 2026-12-10 | AI and radiologists do best when each helps the other | https://medicalxpress.com/news/2026-12-ai-radiologists.html
+- news | Medical Xpress | 2026-12-10 | Study identifies IL-1 inflammatory pathway linked to early lung cancer development | https://medicalxpress.com/news/2026-12-il-inflammatory-pathway-linked-early.html
+- news | Medical Xpress | 2026-12-10 | Nanobody platform targets and degrades multiple receptors on cancer cells | https://medicalxpress.com/news/2026-12-nanobody-platform-degrades-multiple-receptors.html
+- news | Medical Xpress | 2026-12-10 | Young mice become caregivers overnight due to speedy brain remodeling | https://medicalxpress.com/news/2026-12-young-mice-caregivers-overnight-due.html
+- news | Medical Xpress | 2026-12-10 | With measles spreading, US pediatricians advise vaccinating more babies early | https://medicalxpress.com/news/2026-12-measles-pediatricians-vaccinating-babies-early.html
+- news | Medical Xpress | 2026-12-10 | Vaccine allocation could have narrowed COVID mortality gap between the sexes | https://medicalxpress.com/news/2026-12-vaccine-allocation-narrowed-covid-mortality.html
+- news | Medical Xpress | 2026-12-10 | Changing minds about alcohol may reduce heavy drinking | https://medicalxpress.com/news/2026-12-minds-alcohol-heavy.html
+- news | Medical Xpress | 2026-12-10 | 1 in 8 women may experience persistent pain 2 months after vaginal delivery, new study finds | https://medicalxpress.com/news/2026-12-women-persistent-pain-months-vaginal.html
+- news | Medical Xpress | 2026-12-10 | Axillary dissection may be safely omitted in breast cancer patients with micrometastases after neoadjuvant chemotherapy | https://medicalxpress.com/news/2026-12-axillary-safely-omitted-breast-cancer.html
+- news | Medical Xpress | 2026-12-10 | MRI may help identify which patients with early-stage breast cancer can skip radiotherapy after surgery | https://medicalxpress.com/news/2026-12-mri-patients-early-stage-breast.html
+- news | Medical Xpress | 2026-12-10 | Patients with eye strokes less likely to get brain scans than those with mini-strokes | https://medicalxpress.com/news/2026-12-patients-eye-brain-scans-mini.html
+- news | Medical Xpress | 2026-12-10 | Some women with early-stage HER2-positive breast cancer may skip surgery if no disease is detectable after treatment | https://medicalxpress.com/news/2026-12-women-early-stage-her2-positive.html
+- news | Medical Xpress | 2026-12-10 | 5 dead in India Nipah virus outbreak | https://medicalxpress.com/news/2026-12-dead-india-nipah-virus-outbreak.html
+- news | Medical Xpress | 2026-12-10 | New obesity criteria reveal a link between obesity and higher dementia risk in older adults | https://medicalxpress.com/news/2026-12-obesity-criteria-reveal-link-higher.html
+- news | Medical Xpress | 2026-12-10 | Viruses easily travel from bathroom to other household areas, new study demonstrates | https://medicalxpress.com/news/2026-12-viruses-easily-bathroom-household-areas.html
+- news | Medical Xpress | 2026-12-10 | Nicotine withdrawal is tough: How to handle cravings, crankiness and weight gain | https://medicalxpress.com/news/2026-12-nicotine-tough-cravings-crankiness-weight.html
+- news | Medical Xpress | 2026-12-10 | AI may refine chemotherapy decisions in early-stage breast cancer | https://medicalxpress.com/news/2026-12-ai-refine-chemotherapy-decisions-early.html
+- news | Medical Xpress | 2026-12-10 | Tiny self-powered capsule breaks down alcohol in the gut before it enters the bloodstream | https://medicalxpress.com/news/2026-12-tiny-powered-capsule-alcohol-gut.html
+- news | Medical Xpress | 2026-12-10 | Major depressive disorder: A break between the heart and the brain | https://medicalxpress.com/news/2026-12-major-depressive-disorder-heart-brain.html
+- news | Medical Xpress | 2026-12-10 | Pharmacists asked more questions—few customers referred for care | https://medicalxpress.com/news/2026-12-pharmacists-customers.html
+- news | Medical Xpress | 2026-12-10 | Study finds calcineurin inhibitors reduce proteinuria in genetic podocytopathies | https://medicalxpress.com/news/2026-12-calcineurin-inhibitors-proteinuria-genetic-podocytopathies.html
+- journal | Nature Medicine | 2026-12-10 | Targeting inflammation to intercept lung precancers | https://www.nature.com/articles/s41591-026-04753-4
+- journal | Nature Medicine | 2026-12-10 | IL-1β-neutralizing antibody canakinumab for lung precancer interception: phase 2 Can-Prevent-Lung trial interim results | https://www.nature.com/articles/s41591-026-04780-1
+- journal | Nature Medicine | 2026-12-10 | Single-cell and spatial transcriptomic atlas of skin pathological niches | https://www.nature.com/articles/s41591-026-04738-3
+- news | STAT News | 2026-12-10 | STAT+: A nontraditional outlook for biotech in 2027 | https://www.statnews.com/2026/12/10/biotech-outlook-2027-clinical-trials-to-watch/?utm_campaign=rss
+- news | STAT News | 2026-12-10 | How AI could reshape IVF treatments | https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/?utm_campaign=rss
+- news | STAT News | 2026-12-10 | STAT+: Pharmalittle: We’re reading about Sanofi R&D cuts, a Novartis CAR-T controversy, and more | https://www.statnews.com/pharmalot/2026/12/10/sanofi-cutting-research-programs-novartis-car-t-controversy/?utm_campaign=rss
+- news | STAT News | 2026-12-10 | STAT+: Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers | https://www.statnews.com/2026/12/10/ai-regulation-jared-seehafer-interview-glp1-marketing-health-tech/?utm_campaign=rss
+- news | STAT News | 2026-12-10 | STAT+: Voyager Therapeutics’ Alzheimer’s drug fails amid tau momentum | https://www.statnews.com/2026/12/10/voyager-therapeutics-alzheimers-drug-fails-amid-tau-momentum/?utm_campaign=rss
+- news | ScienceDaily top health | 2026-12-10 | Scientists discover a hidden switch that could shut down arthritis pain | https://www.sciencedaily.com/releases/2026/12/261209060255.htm
+- news | ScienceDaily top health | 2026-12-10 | Tiny magnets implanted in muscles could make prosthetic hands feel real | https://www.sciencedaily.com/releases/2026/12/261208005152.htm
+- news | ScienceDaily top health | 2026-12-10 | The secret to better brain stimulation may be all in the timing | https://www.sciencedaily.com/releases/2026/12/261208005153.htm
+- news | ScienceDaily top health | 2026-12-10 | Scientists link popular childhood foods to anxiety, aggression, and hyperactivity | https://www.sciencedaily.com/releases/2026/12/261208005155.htm
+- news | ScienceDaily top health | 2026-12-10 | Scientists discover a way to kill cancer cells by making them consume more sugar | https://www.sciencedaily.com/releases/2026/12/261209060300.htm

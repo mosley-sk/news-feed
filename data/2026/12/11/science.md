@@ -1,0 +1,55 @@
+# science — 2026-12-11 (Tokyo) — 52 items
+# kind | source | published | title | link
+
+- journal | Nature | 2026-12-09 | Daily briefing: How much water does AI really consume? | https://www.nature.com/articles/d41586-026-04049-0
+- journal | Nature | 2026-12-10 | The maggot makes the Malbec | https://www.nature.com/articles/d41586-026-03991-3
+- journal | Nature | 2026-12-10 | How to spot a sham scientific society — and protect your reputation | https://www.nature.com/articles/d41586-026-03758-w
+- journal | Nature | 2026-12-10 | I work with an astronaut on Earth-bound research — perhaps you could, too | https://www.nature.com/articles/d41586-026-04034-7
+- journal | Nature | 2026-12-10 | Know your Santa Claws from your ski jumps? Take Nature ’s festive science quiz | https://www.nature.com/articles/d41586-026-03855-w
+- journal | Nature | 2026-12-10 | Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers | https://www.nature.com/articles/s41586-026-11471-x
+- journal | Nature | 2026-12-10 | Author Correction: Food systems transformation would reshape global agriculture | https://www.nature.com/articles/s41586-026-11529-w
+- journal | Nature Communications | 2026-12-10 | Intrabody-guided synapse proteomics defines pyramidal neuron input architecture and remodeling in disease | https://www.nature.com/articles/s41467-026-79927-2
+- journal | Nature Communications | 2026-12-10 | Structure and active site configuration of the hovlinc ribozyme | https://www.nature.com/articles/s41467-026-80050-5
+- journal | Nature Communications | 2026-12-10 | Stochastic co-assembly of two major pilins expands the structural diversity of archaeal type IV pili | https://www.nature.com/articles/s41467-026-80225-0
+- journal | Nature Communications | 2026-12-10 | Scalable hetero-atom substitution strategy enables two-Li cooperative diffusion for high-rate lithium metal batteries | https://www.nature.com/articles/s41467-026-80312-2
+- journal | Nature Communications | 2026-12-10 | Engineering charge extraction through two-dimensional overlayers in BiVO 4 photoanodes | https://www.nature.com/articles/s41467-026-80053-2
+- journal | Nature Communications | 2026-12-10 | Scalp EEG predicts intracranial brain activity in humans | https://www.nature.com/articles/s41467-026-80628-z
+- news | New Scientist | 2026-12-10 | Quantum stopwatch could be powered by chaos | https://www.newscientist.com/article/2602767-quantum-stopwatch-could-be-powered-by-chaos/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-10 | Older people who socialise with children live longer – even if they’re not relatives | https://www.newscientist.com/article/2603706-older-people-who-socialise-with-children-live-longer-even-if-theyre-not-relatives/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-10 | The most amazing space photos of 2026 | https://www.newscientist.com/article/2601796-the-most-amazing-space-photos-of-2026/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-10 | 2027 will be the hottest year on record by a wide margin | https://www.newscientist.com/article/2601595-2027-will-be-the-hottest-year-on-record-by-a-wide-margin/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-10 | Astronomers have found something weird at the edge of our solar system | https://www.newscientist.com/article/2603644-astronomers-have-found-something-weird-at-the-edge-of-our-solar-system/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-10 | BMI and waist size changing in opposite directions may be a red flag | https://www.newscientist.com/article/2603401-bmi-and-waist-size-changing-in-opposite-directions-may-be-a-red-flag/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | Phys.org | 2026-12-10 | Riding the Kuroshio: Small robotic boat tracks seafloor shifts to the centimeter | https://phys.org/news/2026-12-kuroshio-small-robotic-boat-tracks.html
+- news | Phys.org | 2026-12-10 | Training in nonviolent action and peacebuilding reduces state repression in Sudan | https://phys.org/news/2026-12-nonviolent-action-peacebuilding-state-repression.html
+- news | Phys.org | 2026-12-10 | Rare Idaho crocodilian fossils reveal ancient links between continents | https://phys.org/news/2026-12-rare-idaho-crocodilian-fossils-reveal.html
+- news | Phys.org | 2026-12-10 | Risk to 'degree credibility' as UK students lean on AI | https://phys.org/news/2026-12-degree-credibility-uk-students-ai.html
+- news | Phys.org | 2026-12-10 | Atomic clocks in space could detect gravitational waves that current observatories miss | https://phys.org/news/2026-12-atomic-clocks-space-gravitational-current.html
+- news | Phys.org | 2026-12-10 | Record November temps hit 1 billion people: Copernicus data | https://phys.org/news/2026-12-november-temps-billion-people-copernicus.html
+- news | Phys.org | 2026-12-10 | Massive galaxy groups stifle the flow of star-forming gas to their nearby, isolated neighbors | https://phys.org/news/2026-12-massive-galaxy-groups-stifle-star.html
+- news | Phys.org | 2026-12-10 | Warning labels did little to blunt the pull of coordinated AI comments | https://phys.org/news/2026-12-blunt-ai-comments.html
+- news | Phys.org | 2026-12-10 | 2027 'very likely' to be hottest on record: UK weather agency | https://phys.org/news/2026-12-hottest-uk-weather-agency.html
+- news | Phys.org | 2026-12-10 | Urban woodlice are less resilient than their rural counterparts | https://phys.org/news/2026-12-urban-woodlice-resilient-rural-counterparts.html
+- news | Phys.org | 2026-12-10 | A lensed little red dot reveals a black hole wrapped in layers of gas | https://phys.org/news/2026-12-lensed-red-dot-reveals-black.html
+- news | Phys.org | 2026-12-10 | Pets are most common among parents of young children, but young childless owners prioritize them more | https://phys.org/news/2026-12-pets-common-parents-young-children.html
+- news | Phys.org | 2026-12-10 | Anger at tax dodgers boosts compliance | https://phys.org/news/2026-12-anger-tax-dodgers-boosts-compliance.html
+- news | Phys.org | 2026-12-10 | More than 92% of the climate refugia identified in central Chile lie outside protected areas | https://phys.org/news/2026-12-climate-refugia-central-chile-areas.html
+- news | Phys.org | 2026-12-10 | Integrated quantum memory crosses the 90% efficiency benchmark | https://phys.org/news/2026-12-quantum-memory-efficiency-benchmark.html
+- news | Phys.org | 2026-12-10 | New research shows how teams can disagree without damaging relationships | https://phys.org/news/2026-12-teams-relationships.html
+- news | Phys.org | 2026-12-10 | Finding the greenhouse ventilation sweet spot for cucumber crops | https://phys.org/news/2026-12-greenhouse-ventilation-sweet-cucumber-crops.html
+- news | Phys.org | 2026-12-10 | Weak magnetic fields trigger visible changes in frog tadpoles, study finds | https://phys.org/news/2026-12-weak-magnetic-fields-trigger-visible.html
+- news | Phys.org | 2026-12-10 | Indonesia wildfires burned over 3.5 million hectares: Monitor | https://phys.org/news/2026-12-indonesia-wildfires-million-hectares.html
+- news | Phys.org | 2026-12-10 | Translanguaging practices: Strengthening students' motivation to learn languages beyond English | https://phys.org/news/2026-12-translanguaging-students-languages-english.html
+- news | Phys.org | 2026-12-10 | Beetle battles over carrion offer clues to why females have horns | https://phys.org/news/2026-12-beetle-carrion-clues-females-horns.html
+- news | Phys.org | 2026-12-10 | Mathematical model could make food distribution to vulnerable families fairer | https://phys.org/news/2026-12-mathematical-food-vulnerable-families-fairer.html
+- news | Phys.org | 2026-12-10 | Global food supplies at risk as land degradation and water crises converge, UN warns | https://phys.org/news/2026-12-global-food-degradation-crises-converge.html
+- news | Phys.org | 2026-12-10 | How did the cicada 13- and 17-year life cycles diverge? | https://phys.org/news/2026-12-cicada-year-life-diverge.html
+- news | Science (news) | 2026-12-09 | Small brains, big skills: How human ancestors butchered an elephant 2.6 million years ago | https://www.science.org/content/article/small-brains-big-skills-how-human-ancestors-butchered-elephant-2-6-million-years-ago
+- news | ScienceDaily top science | 2026-12-10 | AI uncovers hidden Ozempic side effects in 400,000 Reddit posts | https://www.sciencedaily.com/releases/2026/12/261209015451.htm
+- news | ScienceDaily top science | 2026-12-10 | Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench | https://www.sciencedaily.com/releases/2026/12/261208005148.htm
+- news | ScienceDaily top science | 2026-12-10 | A popular superfood could help fight vitamin B12 deficiency | https://www.sciencedaily.com/releases/2026/12/261209014632.htm
+- news | ScienceDaily top science | 2026-12-10 | NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth | https://www.sciencedaily.com/releases/2026/12/261209235641.htm
+- news | ScienceDaily top science | 2026-12-10 | Our obsession with perfect sleep may be what’s keeping us awake | https://www.sciencedaily.com/releases/2026/12/261209235634.htm
+- news | ScienceDaily top science | 2026-12-10 | Astronomers discover the first known “disappearing planet” | https://www.sciencedaily.com/releases/2026/12/261209060225.htm
+- news | ScienceDaily top technology | 2026-12-10 | The next big weight-loss drug is already raising unexpected safety questions | https://www.sciencedaily.com/releases/2026/12/261209060250.htm
+- news | ScienceDaily top technology | 2026-12-10 | Modern cars emit less pollution, but their exhaust holds a toxic surprise | https://www.sciencedaily.com/releases/2026/12/261209235651.htm

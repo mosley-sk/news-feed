@@ -1,0 +1,50 @@
+# culture — 2026-12-11 (Tokyo) — 47 items
+# kind | source | published | title | link
+
+- news | Mashable | 2026-12-10 | Is ChatGPT down? What OpenAI has confirmed | https://mashable.com/tech/chatgpt-down-openai-confirms-issues
+- news | Mashable | 2026-12-10 | GlassesUSA and BONBONWHIMS have launched a customizable collection of Y2K-inspired glasses: How to buy | https://mashable.com/life/dec-10-bonbomwhims-glasses-usa-y2k-collection
+- news | Mashable | 2026-12-10 | I need to talk about Pride and Prejudices flushing toilet | https://mashable.com/entertainment/pride-and-prejudice-netflix-toilet
+- news | Mashable | 2026-12-10 | NASA has just one working orbiter over Mars. Now what? | https://mashable.com/science/mars-odyssey-orbiter-mission-ends
+- news | Mashable | 2026-12-10 | How to watch Vikings vs. Patriots in the NFL online for free | https://mashable.com/climate-change/vikings-patriots-2026-nfl-live-stream-for-free
+- news | Mashable | 2026-12-10 | Extended Cyber Monday savings bring 3 years of Surfshark VPN down to $84 | https://mashable.com/tech/dec-10-surfshark-vpn-starter-plan
+- news | Mashable | 2026-12-10 | Cyber Monday extended — get 1TB of cloud storage for life with this $130 iCloud alternative | https://mashable.com/tech/dec-10-koofr-cloud-storage-plans-lifetime-subscription-1tb
+- news | Mashable | 2026-12-10 | Whats new to streaming this week? (Dec. 11, 2026) | https://mashable.com/entertainment/new-to-streaming-december-11
+- news | Mashable | 2026-12-10 | David Letterman steals Jimmy Kimmels desk in chaotic interview | https://mashable.com/entertainment/david-letterman-jimmy-kimmel-interview
+- news | Mashable | 2026-12-10 | Want a 4K camera drone without paying DJI prices? The Ruko F11PRO 2 is over $100 off at Amazon. | https://mashable.com/tech/dec-10-best-ruko-drone-deal
+- news | Mashable | 2026-12-10 | The Dyson Supersonic Nural hits a new low price at Amazon: Last chance to save $117 before Christmas | https://mashable.com/tech/dec-10-dyson-supersonic-nural-deal
+- news | Mashable | 2026-12-10 | A new Crest Whitening Strips deal just dropped: How to save $13 on Amazon | https://mashable.com/life/dec-10-best-crest-whitening-strips-deal
+- news | Mashable | 2026-12-10 | Winter is here: Prepare for power outages with $209.02 off the Bluetti Elite 100 V2 | https://mashable.com/tech/dec-10-best-bluetti-elite-100-v2-power-station-deal
+- news | Mashable | 2026-12-10 | Zelda Switch 2 restock: Live restock updates at Walmart, Target, and Best Buy (Dec. 10) | https://mashable.com/tech/zelda-switch-2-where-to-buy-restock-tracker
+- news | Mashable | 2026-12-10 | Pokémon TCG Phantasmal Flames Booster Bundles are back under market price at Amazon — save almost $15 | https://mashable.com/life/dec-10-pokemon-tcg-mega-evolution-phantasmal-flames-booster-bundle-deal
+- news | Mashable | 2026-12-10 | AI companies arent prepared for the worst case scenario, according to experts | https://mashable.com/tech/ai-safety-report-claude-chatgpt-grok
+- news | Mashable | 2026-12-10 | Jimmy Kimmel reacts to missing attachments in the Epstein files | https://mashable.com/entertainment/jimmy-kimmel-missing-epstein-files
+- news | Mashable | 2026-12-10 | TurboTax is back to its Black Friday pricing: Save up to 40% on Amazon | https://mashable.com/tech/dec-10-best-intuit-turbo-tax-deals
+- news | Mashable | 2026-12-10 | The 10 best hookup apps of 2026: I swiped until my thumb hurt | https://mashable.com/roundup/best-hookup-apps-2026
+- news | Mashable | 2026-12-10 | Need more Nintendo Switch storage? Amazons knocked $57.50 off the Samsung P9 Express microSDXC card. | https://mashable.com/tech/dec-10-best-samsung-p9-express-microsdxc-512gb-deal
+- news | Mashable | 2026-12-10 | The Pokémon TCG Charizard ex Special Collection is close to market price on Amazon — save over $10 | https://mashable.com/life/dec-10-pokemon-tcg-charizard-ex-special-collection-deal
+- news | Mashable | 2026-12-10 | Daily Show host Ronnie Chieng reacts to Trump attempting to intervene on interest rates | https://mashable.com/entertainment/daily-show-ronny-chieng-trump-interest-rates
+- news | Mashable | 2026-12-10 | GTA 6 has a creepy side quest straight out of The X-Files | https://mashable.com/climate-change/gta-6-alien-abduction-ufo-side-quest
+- news | Mashable | 2026-12-10 | Burger King has launched a Peanuts holiday menu: How to claim viral Snoopy beanies and collectible toys | https://mashable.com/life/burger-king-peanuts-holiday-menu-collectibles-how-to-claim-free
+- news | Mashable | 2026-12-10 | Last chance to pick up Sony WH-CH730N headphones at Black Friday price — save over $80 | https://mashable.com/tech/dec-10-sony-wh-ch730n-headphones-deal
+- news | Mashable | 2026-12-10 | The Lego Pokémon Smart Play: Charizard vs. Jolteon Ultimate Battle is down to its best-ever price — save $23.99 | https://mashable.com/life/dec-10-lego-pokemon-smart-play-charizard-vs-jolteon-ultimate-battle-deal
+- news | Mashable | 2026-12-10 | Magic: The Gatherings Secrets of Strixhaven Play Booster Box is well under market price — save $30 | https://mashable.com/life/dec-10-magic-the-gathering-secrets-of-strixhaven-play-booster-box-deal
+- news | Mashable | 2026-12-10 | Amazon has launched a huge flash sale with cheap stocking stuffers: Shop deals starting at $0.10 | https://mashable.com/tech/amazon-flash-sale-stocking-stuffers-2026
+- news | Mashable | 2026-12-10 | A24s The Land of Nod trailer finds a town plagued by night terrors | https://mashable.com/entertainment/a24-the-land-of-nod-trailer
+- news | Mashable | 2026-12-10 | Ads turn chatbot transcripts with kids into alarming videos | https://mashable.com/tech/ai-chatbot-child-safety-video
+- news | Mashable | 2026-12-10 | Pokémon’s Plushpalooza is back with plushies, squishmallows, and sitting cuties: See the lineup | https://mashable.com/life/pokemon-plushpalooza-2026-plushies-squishmallows-sitting-cuties-how-to
+- news | Mashable | 2026-12-10 | The latest Paramount+ streaming deal is better than Black Friday: How to save 50% with code | https://mashable.com/climate-change/dec-10-paramount-plus-streaming-deal
+- news | Polygon | 2026-12-10 | Control Resonant’s Biggest Update Yet Is Officially Here — and It’s Free | https://www.polygon.com/control-resonant-big-update-free-demo/
+- news | Polygon | 2026-12-10 | Dune: Part Three Debuts With the Lowest Review Scores in the Trilogy | https://www.polygon.com/dune-part-three-lowest-critic-reviews/
+- news | Polygon | 2026-12-10 | Did Rahul Kohli give the best game performance of the year? | https://www.polygon.com/video/did-rahul-kohli-give-the-best-game-performance-of-the-year/
+- news | Polygon | 2026-12-10 | New Trailer for Apple’s Neuromancer Hides a Secret Alternate Reality Game | https://www.polygon.com/apple-neuromancer-trailer-secret-arg-game/
+- news | Polygon | 2026-12-10 | 10 Game Awards Announcement Predictions, Ranked from Least to Most Likely | https://www.polygon.com/game-awards-announcement-predictions/
+- news | Polygon | 2026-12-10 | How Drifloon's Dream Islands work in Pokémon Pokopia | https://www.polygon.com/pokemon-pokopia-dream-islands-drifloon-dolls/
+- news | Polygon | 2026-12-10 | How to unlock all legendary and mythical Pokémon in Pokémon Pokopia | https://www.polygon.com/pokemon-pokopia-legendary-mythical-how-to-find-unlock/
+- news | Polygon | 2026-12-10 | Dazzling Decorations Pokédex and available Pokémon in Pokémon Pokopia | https://www.polygon.com/pokemon-pokopia-dazzling-decorations-dlc-pokedex-list-specialty/
+- news | Polygon | 2026-12-10 | Should you help Mattia in GTA 6? | https://www.polygon.com/gta-6-mattia-help-or-refuse-shoot-spare/
+- news | Polygon | 2026-12-10 | Avengers: Doomsday Officially Confirms Another Returning Hero Days Before Release | https://www.polygon.com/avengers-doomsday-ms-marvel-return-announced/
+- news | Rolling Stone | 2026-12-10 | How ‘Plumped’ Exposes America’s Obsession With Lip Filler | https://www.rollingstone.com/tv-movies/tv-movie-features/plumped-lip-filler-rolling-stone-films-1235646090/
+- news | Rolling Stone | 2026-12-10 | Troye Sivan Says Lifestyle Brand Side Venture Made Him Realize He’s ‘Quite Type A’ | https://www.rollingstone.com/product-recommendations/lifestyle/troye-sivan-canva-tsu-lange-yor-campaign-video-watch-1235672912/
+- news | Rolling Stone | 2026-12-10 | Judge Rejects Luigi Mangione ‘Double Jeopardy’ Request, Sets New Trial Date | https://www.rollingstone.com/culture/culture-news/luigi-mangione-double-jeopardy-judge-trial-1235673360/
+- news | Rolling Stone | 2026-12-10 | How Olivia Rodrigo Got Louder Than Ever in 2026 | https://www.rollingstone.com/music/music-features/olivia-rodrigo-album-unraveled-tour-daisy-chain-interview-1235671526/
+- news | Rolling Stone | 2026-12-10 | Grupo Frontera Launches Texas Festival Featuring Carín León, Yandel, and More | https://www.rollingstone.com/music/music-latin/grupo-frontera-el-cruce-festival-carin-leon-yandel-1235673340/
