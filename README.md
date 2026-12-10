@@ -1,7 +1,7 @@
 # news-feed
 
 A free, AI-free news and research collector. A GitHub Actions job reads about 110 RSS feeds
-every 6 hours, saves every new item as plain text, and publishes a reading page with GitHub Pages.
+on a six-hour full cycle and hourly core-news cycle, saves every new item as plain text, and publishes a reading page with GitHub Pages.
 AI is used only afterwards, on text I choose, for analysis.
 
 Sections: world, Japan, markets, tech & AI, science (general, physics, materials, biology,
@@ -48,3 +48,9 @@ Edit [`feeds.yaml`](feeds.yaml). Each feed needs `id`, `name`, `url`, `section` 
 
 Actions tab → **Collect feeds** → **Run workflow**, or locally:
 `pip install -r requirements.txt && python scripts/collect.py --site _site`.
+
+## Neutral News Brief discovery pilot
+
+`data/editorial-candidates.json` is the latest rolling 24-hour neutral discovery snapshot, also saved under `data/YYYY/MM/DD/`. It contains ranked and recent (three-hour) candidates by section, firstSeen/lastSeen and original source publication timestamps, URLs, source names and collection timestamp. No personal interests are used. Existing personal `candidates.md` scoring is unchanged. Scores and clusters are discovery heuristics, not evidence of truth or independent corroboration. Verify all selected claims; use targeted web search for gaps or stale feeds.
+
+`data/status.json` adds `collectionMode`, `lastFullCollection`, `checkedFeeds`, and per-feed `checkedAt`. Overall freshness does not imply every feed was checked. Full collections remain six-hourly; intermediate runs collect world, Japan, markets, tech, music and audio. Manual workflow dispatch runs a full collection. Actual GitHub scheduling delays are possible. Market quote verification remains separate. The consumer must fall back if snapshots are missing, invalid, stale or incomplete.

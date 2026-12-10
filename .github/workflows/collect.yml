@@ -2,7 +2,8 @@ name: Collect feeds
 
 on:
   schedule:
-    - cron: "31 1,7,13,19 * * *"   # every 6 hours: 04:31, 10:31, 16:31, 22:31 Tokyo. 04:31 feeds the 06:23 brief with ~2h margin, since GitHub often starts scheduled runs late
+    - cron: "31 1,7,13,19 * * *" # Full collection every six hours
+    - cron: "11 0,2,3,4,5,6,8,9,10,11,12,14,15,16,17,18,20,21,22,23 * * *" # Core news between full runs
   workflow_dispatch: {}
 
 permissions:
@@ -33,12 +34,22 @@ jobs:
       - run: pip install -r requirements.txt
 
       - name: Collect feeds and build the page
-        run: python scripts/collect.py --site _site
+        env:
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          if [ "$SCHEDULE" = "11 0,2,3,4,5,6,8,9,10,11,12,14,15,16,17,18,20,21,22,23 * * *" ]; then
+            python scripts/collect.py --core --site _site
+          else
+            python scripts/collect.py --site _site
+          fi
 
       - name: Rank the last 24 hours into candidates.md
         run: python scripts/rank.py
         env:
           INTERESTS_YAML: ${{ secrets.INTERESTS_YAML }}
+
+      - name: Build neutral editorial candidates
+        run: python scripts/editorial.py
 
       - name: Commit new items
         run: |

@@ -173,6 +173,7 @@ def write_section_texts(d, items: list[dict]) -> None:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--site", help="folder to build the reading page into (for GitHub Pages)")
+    ap.add_argument("--core", action="store_true", help="Collect time-sensitive editorial sections only")
     args = ap.parse_args()
 
     feeds = [f for f in yaml.safe_load((ROOT / "feeds.yaml").read_text(encoding="utf-8"))["feeds"]
@@ -187,8 +188,12 @@ def main() -> int:
                for d in (today - timedelta(days=i) for i in range(DEDUP_DAYS))}
     seen = {it["id"] for items in history.values() for it in items}
 
+    core_sections = {"world", "japan", "markets", "tech", "music", "audio"}
+    selected = [f for f in feeds if not args.core or f["section"] in core_sections]
+    status_path = ROOT / "data" / "status.json"
+    prior = json.loads(status_path.read_text(encoding="utf-8")) if args.core and status_path.exists() else {}
     with ThreadPoolExecutor(max_workers=10) as pool:
-        results = list(pool.map(fetch, feeds))
+        results = list(pool.map(fetch, selected))
 
     new_items = []
     for _, items in results:
@@ -208,9 +213,21 @@ def main() -> int:
         history[today] = history.get(today, []) + new_items
         write_section_texts(today, history[today])
 
-    statuses = [s for s, _ in results]
+    previous = {s["id"]: dict(s, checkedAt=s.get("checkedAt") or prior.get("updated"))
+                for s in prior.get("results", [])}
+    current = {s["id"]: dict(s, checkedAt=NOW.isoformat()) for s, _ in results}
+    statuses = []
+    for f in feeds:
+        s = current.get(f["id"]) or previous.get(f["id"])
+        if s is None:
+            s = {"id": f["id"], "name": f["name"], "section": f["section"], "url": f["url"],
+                 "ok": False, "entries": 0, "kept": 0, "checkedAt": None, "error": "not yet checked"}
+        statuses.append(s)
     status_doc = {"updated": NOW.isoformat(), "newItems": len(new_items),
-                  "feeds": len(feeds), "failing": sum(not s["ok"] for s in statuses), "results": statuses}
+                  "collectionMode": "core" if args.core else "full",
+                  "lastFullCollection": (prior.get("lastFullCollection") or (prior.get("updated") if not prior.get("collectionMode") else None)) if args.core else NOW.isoformat(),
+                  "checkedFeeds": len(selected), "feeds": len(feeds),
+                  "failing": sum(not s["ok"] for s in statuses), "results": statuses}
     (ROOT / "data").mkdir(exist_ok=True)
     (ROOT / "data" / "status.json").write_text(json.dumps(status_doc, ensure_ascii=False, indent=1),
                                                encoding="utf-8")
