@@ -2,7 +2,7 @@ name: Collect feeds
 
 on:
   schedule:
-    - cron: "47 2,8,14,20 * * *"   # every 6 hours: 05:47, 11:47, 17:47, 23:47 Tokyo (05:47 feeds the 06:23 brief)
+    - cron: "31 1,7,13,19 * * *"   # every 6 hours: 04:31, 10:31, 16:31, 22:31 Tokyo. 04:31 feeds the 06:23 brief with ~2h margin, since GitHub often starts scheduled runs late
   workflow_dispatch: {}
 
 permissions:
