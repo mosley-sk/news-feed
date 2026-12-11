@@ -1,4 +1,4 @@
-# markets — 2026-12-11 (Tokyo) — 99 items
+# markets — 2026-12-11 (Tokyo) — 101 items
 # kind | source | published | title | link
 
 - news | CNBC Economy | 2026-12-10 | Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows | https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html
@@ -56,6 +56,8 @@
 - news | CNBC Top News | 2026-12-11 | Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs | https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html
 - news | CNBC Top News | 2026-12-11 | Costco keeps its comeback alive, and we’re raising our price target after a solid quarter | https://www.cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html
 - news | CNBC Top News | 2026-12-11 | Megaspeed disavowed indicted Chinese exec, but records show business dealings | https://www.cnbc.com/2026/12/11/megaspeed-disavowed-indicted-chinese-exec-but-records-show-business-dealings.html
+- news | CNBC Top News | 2026-12-11 | Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation | https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html
+- news | CNBC Top News | 2026-12-11 | U.S. House advances resolution to halt Iran war as government shutdown looms | https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html
 - official | Federal Reserve press releases | 2026-12-10 | Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system | https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm
 - news | MarketWatch Top Stories | 2026-12-10 | ‘I work full-time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover? | https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-10 | ‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do? | https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories

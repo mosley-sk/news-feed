@@ -1,4 +1,4 @@
-# music — 2026-12-11 (Tokyo) — 121 items
+# music — 2026-12-11 (Tokyo) — 127 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-10 | D’Orchestra is a FREE sampled Crumar string machine for Windows and macOS | https://bedroomproducersblog.com/2026/12/10/dorchestra-crumar-string-machine/
@@ -85,6 +85,7 @@
 - news | KVR new plugins & apps | 2026-12-11 | CMSP Audio Echo Bravo | https://www.kvraudio.com/product/echo-bravo-by-cmsp-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42142
 - news | KVR new plugins & apps | 2026-12-11 | CMSP Audio NIFD | https://www.kvraudio.com/product/nifd-by-cmsp-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42143
 - news | KVR new plugins & apps | 2026-12-11 | Alyssa Bloom Music Binaural Beat Maker | https://www.kvraudio.com/product/binaural-beat-maker-by-alyssa-bloom-music?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42144
+- news | KVR new plugins & apps | 2026-12-11 | The Freequency Bloomer: Pollen | https://www.kvraudio.com/product/bloomer-pollen-by-the-freequency?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42145
 - news | Music Business Worldwide | 2026-12-10 | LANDR opens Fair Trade AI licensing program to artists on any distributor, offering $10 per-track advances | https://www.musicbusinessworldwide.com/landr-opens-fair-trade-ai-licensing-program-to-artists-on-any-distributor-offering-10-per-track-advances/
 - news | Music Business Worldwide | 2026-12-10 | Latin music party giant BRESH Global hires ex-AEG Presents exec Ian Ruzal-Bron to lead North America and Asia | https://www.musicbusinessworldwide.com/latin-music-party-giant-bresh-global-hires-ex-aeg-presents-exec-ian-ruzal-bron-to-lead-north-america-and-asia/
 - news | Music Business Worldwide | 2026-12-10 | Ellie Goulding drops lawsuit against former managers Ben Mawson and Ed Millett | https://www.musicbusinessworldwide.com/ellie-goulding-drops-lawsuit-against-former-managers-ben-mawson-and-ed-millett/
@@ -98,6 +99,10 @@
 - news | MusicRadar | 2026-12-10 | “Ferocious fun”: Odeholm Audio Slam Amp Review | https://www.musicradar.com/music-tech/plugins/odeholm-audio-slam-amp
 - news | MusicTech | 2026-12-10 | Universal Audio is now letting LUNA users create and share their own custom tools for its flagship DAW | https://musictech.com/news/gear/universal-audio-ua-universe/
 - news | MusicTech | 2026-12-10 | SL Studio, Sfoor Labs’ all-in-one music workspace, launches on iPhone, iPad and Mac | https://musictech.com/news/gear/sl-studio-sfoor-labs/
+- news | Pitchfork album reviews | 2026-12-11 | Impossible Moose | https://pitchfork.com/reviews/albums/cute-door-impossible-moose/
+- news | Pitchfork album reviews | 2026-12-11 | Furthermore | https://pitchfork.com/reviews/albums/team-dresch-furthermore/
+- news | Pitchfork album reviews | 2026-12-11 | Concern and Simplicity Volume 1: Original Recordings, 1981–1986 | https://pitchfork.com/reviews/albums/lotti-tauber-concern-and-simplicity-volume-1-original-recordings-1981-1986/
+- news | Pitchfork album reviews | 2026-12-11 | pb band live 25 at power station | https://pitchfork.com/reviews/albums/panda-bear-pb-band-live-25-at-power-station/
 - news | Rekkerd | 2026-12-10 | Buy 2 Waves Audio plugins and get 2 FREE for a limited time | https://rekkerd.org/buy-any-2-waves-plugins-and-get-2-free-for-a-limited-time/
 - news | Rekkerd | 2026-12-10 | FeelYourSound updates free SongEngine to v1.10.0, adds new sogwriting features | https://rekkerd.org/feelyoursound-updates-free-songengine-to-v1-10-0-adds-new-sogwriting-features/
 - news | Rekkerd | 2026-12-10 | Darcy Polley releases 80s Keys Vol. 1 sample & MIDI pack | https://rekkerd.org/darcy-polley-releases-80s-keys-vol-1-sample-midi-pack/
@@ -122,3 +127,4 @@
 - news | Synth Anatomy | 2026-12-10 | Drizzlet Hygrostat: create your own custom Beads texture synth module in your browser | https://synthanatomy.com/2026/12/drizzlet-hygrostat-create-your-own-custom-beads-texture-synth-module-in-your-browser.html
 - news | Synth Anatomy | 2026-12-10 | Tiptop Audio ART: the smart way to create polyphony in Eurorack: save 40% OFF for a limited time | https://synthanatomy.com/2026/12/tiptop-audio-art-the-smart-way-to-create-polyphony-in-eurorack-is-now-available.html
 - news | Synth Anatomy | 2026-12-10 | Laboratory Ø Carousel: a digital round-robin polysynth | https://synthanatomy.com/2026/12/laboratory-o-carousel-a-digital-round-robin-polysynth.html
+- news | Synth Anatomy | 2026-12-11 | CRUX: a flagship multi-engine Synthesizer for iOS and macOS | https://synthanatomy.com/2026/12/crux-a-flagship-multi-engine-synthesizer-for-ios-and-macos.html

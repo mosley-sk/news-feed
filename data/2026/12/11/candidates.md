@@ -1,10 +1,10 @@
 # Candidates — 2026-12-11 (Tokyo) — last 24h
-# 1769 items collected, 1730 after mutes, 1556 distinct stories; top stories per section below.
+# 1894 items collected, 1854 after mutes, 1677 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (230 stories)
+## world (251 stories)
 - 12.5 | news | 6 sources: Al Jazeera; New York Times World; France 24; CNBC Top News +2 | 2026-12-10 | Israel's economy poised for post-Netanyahu era | https://www.france24.com/en/israel-s-economy-poised-for-post-netanyahu-era
   > Israel's economy is set for a new chapter, as new Prime Minister Gadi Eisenkot puts an end to Benjamin Netanyahu's years in power. GDP growth has proved resilient, although Eisenkot has warned the country's growing diplomatic isolation could hamper its economy. Also in the show - Nvidia CEO Jensen Huang apologizes for his 'poor judgement about security' in a third Congressional hearing, and…
   also: https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss
@@ -39,7 +39,7 @@
 - 4.0 | news | 1 sources: New York Times World | 2026-12-10 | U.K. Bans Travel Visas for Eritreans Over Deportation Dispute | https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html
   > The visa ban is the first that Britain has imposed on an entire country. A cabinet minister said the African nation had refused to take back failed asylum…
 
-## japan (90 stories)
+## japan (99 stories)
 - 5.5 | news | 4 sources: Japan Today; Rolling Stone; The Hollywood Reporter; BBC World | 2026-12-10 | Don McLean, who wrote the masterpiece eulogy 'American Pie,' dies at 81 | https://japantoday.com/category/entertainment/don-mclean-who-wrote-the-masterpiece-eulogy-%27american-pie-%27-dies-at-81
   > Don McLean, the singer-songwriter whose eulogy for the American dream set on the “day the music died” in the song “American Pie” became a nostalgic anthem for generations,…
   also: https://www.rollingstone.com/music/music-news/don-mclean-american-pie-singer-songwriter-dead-obituary-1235673836/ https://www.hollywoodreporter.com/music/music-news/don-mclean-dead-american-pie-singer-1236774294/
@@ -62,7 +62,7 @@
   > Thursday's launches came just a day after a similar set of missiles were fired by Pyongyang.
   also: https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/north-korea-missiles-seoul-military/
 
-## markets (111 stories)
+## markets (113 stories)
 - 6.5 | news | 2 sources: CNBC Top News; The Verge | 2026-12-10 | Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling | https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing
   > Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will "retain ownership" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. "Had […]
   also: https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html
@@ -86,7 +86,7 @@
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-10 | As Congress grills Nvidia’s CEO, these lawmakers are estimated to be the biggest owners of the company’s stock | https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832?mod=mw_rss_topstories
   > Some U.S. representatives and senators have holdings worth millions of dollars in the chip company.
 
-## tech (234 stories)
+## tech (299 stories)
 - 5.0 | news | 1 sources: TechCrunch | 2026-12-10 | Nscale’s Anthropic data center on hold as Nvidia’s austerity bites | https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/
   > Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.
 - 5.0 | news | 1 sources: Techmeme | 2026-12-10 | Google Intelligent Eyewear review: good camera, battery life, design, controls, and frames, but app integration needs work and Gemini listening is overeager (Sam Rutherford/Engadget) | https://www.techmeme.com/261210/p25#a261210p25
@@ -97,25 +97,26 @@
   > This week on “Uncanny Valley,” we discuss the fallout of Jensen Huang’s congressional hearings, the sudden focus on post-quantum encryption, and the new ban on hemp-derived THC products.
 - 5.0 | news | 1 sources: Techmeme | 2026-12-10 | Runlayer, which makes tools to monitor AI agents, raised a $90M Series B led by Iconiq at an $850M post-money valuation, bringing its total funding to $132M+ (Aaron Holmes/The Information) | https://www.techmeme.com/261210/p44#a261210p44
   > Aaron Holmes / The Information : Runlayer, which makes tools to monitor AI agents, raised a $90M Series B led by Iconiq at an $850M post-money valuation, bringing its total funding to $132M+ — A little over a year ago, I started hearing a refrain from IT executives: their companies' employees were asking AI agents …
+- 4.5 | news | 2 sources: 404 Media; BBC World | 2026-12-10 | TIME's Person of the Year Is a Piracy Kingpin | https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/
+  > At both OpenAI and Anthropic, Dario Amodei was personally involved in illegally torrenting millions of books and papers.
+  also: https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss
 - 4.5 | news | 2 sources: TechCrunch; Techmeme | 2026-12-11 | Jeff Klingner, a Google engineer for 14 years, resigned from his role because he was "alarmed about the reckless pace of AI development" at the company (Rebecca Bellan/TechCrunch) | https://www.techmeme.com/261210/p54#a261210p54
   > Rebecca Bellan / TechCrunch : Jeff Klingner, a Google engineer for 14 years, resigned from his role because he was “alarmed about the reckless pace of AI…
   also: https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/
+- 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-11 | Modular Information Contracts for Robotic Construction Tasks | https://arxiv.org/abs/2612.16512
+  > Integrating heterogeneous robots into construction workflows requires connecting construction information with robot-specific capabilities, tasks, and…
 - 4.0 | news | 1 sources: TechCrunch | 2026-12-10 | Government immigration systems around the world exposed millions of people’s passports and travel data | https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/
   > A security researcher found several countries' immigration systems exposed to the web. The bugs, now fixed, spilled millions of people's records online.
 - 4.0 | news | 1 sources: The Verge | 2026-12-11 | Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards | https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards
   > Big Walk games studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser had a message for the crowd that received…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-10 | CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs | https://arxiv.org/abs/2612.13899
-  > Coding agents can now program robots by iteratively developing code in simulation and delivering a standalone program that runs without the agent in the loop.…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-10 | Asking Only When Necessary: Selective Human Intervention for Lab-Protocol-Aware VLA Adaptation | https://arxiv.org/abs/2612.14004
-  > Self-driving laboratories (SDLs) aim to reduce human effort through robotic automation, yet laboratory operation often involves site-specific safety protocols…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-10 | Gaia-VLA: A Geometric Spatial-Adaptive Vision-Language-Action Model | https://arxiv.org/abs/2612.14139
-  > Vision-language-action (VLA) models have shown strong performance in robotic manipulation, but their performance can degrade when camera viewpoints and object…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-10 | Social touch from a humanoid robot can modulate medial frontal negativity | https://arxiv.org/abs/2612.14267
-  > This study explored the emotional effects of social touch in human-robot interaction (HRI) by examining participants' responses to the Ultimatum Game (UG).…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-10 | Improving Obstacle Avoidance in NoMaD: Training-Free and Expert-Guided Fine-Tuning | https://arxiv.org/abs/2612.14329
-  > We investigate obstacle avoidance in NoMaD, a goal-conditioned visual navigation policy, through closed-loop driving experiments in CARLA. While NoMaD reliably…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-10 | Principal Policy Refinement | https://arxiv.org/abs/2612.14365
-  > Robot policy refinement aims at improving a selected behavioral quality of a pretrained policy while retaining its other useful features. As excessive…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-11 | OOD-Aware Joint Prediction and Planning for Autonomous Driving with Contrastive Learning and Reconstruction-Based Filtering | https://arxiv.org/abs/2612.15629
+  > Data-driven approaches demonstrate significant potential in comprehending complex traffic scenarios and endowing driving with advanced intelligence. However,…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-11 | FoosBench: A Real-Robot Adversarial Benchmark | https://arxiv.org/abs/2612.15836
+  > Can vision-language-action (VLA) models act effectively in dynamic and strategic environments under real-time constraints? We present FoosBench, a benchmark…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-11 | Prompt2Fly: An LLM and Vision-Language Behavior Tree Framework for Autonomous Aerial Transportation | https://arxiv.org/abs/2612.15907
+  > Aerial robots are versatile platforms for efficient package transportation in safety-critical scenarios, but reliable long-horizon mission execution requires…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-11 | Spatially-Grounded Lifelong Memory for Safe Task Planning of Embodied Agents | https://arxiv.org/abs/2612.16165
+  > Embodied agents operating in open-world environments require lifelong learning capabilities to accumulate knowledge and accomplish a stream of diverse tasks…
 
 ## science (162 stories)
 - 4.5 | journal | 1 sources: Nature Communications | 2026-12-10 | Intrabody-guided synapse proteomics defines pyramidal neuron input architecture and remodeling in disease | https://www.nature.com/articles/s41467-026-79927-2
@@ -218,17 +219,17 @@
 - 3.0 | news | 1 sources: Space.com | 2026-12-10 | The Geminid meteor shower is a cosmic mystery — and its days may be numbered | https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-is-a-cosmic-mystery-and-its-days-may-be-numbered
   > Unlike most meteor showers, the Geminids originate from an asteroid rather than a comet. But how did they form, and how much longer will they grace our skies?
 
-## audio (26 stories)
+## audio (44 stories)
+- 4.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-11 | SRDF: A Benchmark for Stereo Reconstruction Deepfake Detection | https://arxiv.org/abs/2612.17016
+  > Mono-to-stereo (M2S) systems can reconstruct spatial audio from genuine mono speech, creating a forensic threat in which speech content remains authentic while its spatial provenance is generatively altered. Existing audio deepfake benchmarks largely focus on monaural synthesis and overlook the authenticity of inter-channel spatial relationships. To address this gap, we introduce SRDF, a paired…
 - 4.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-10 | Target-Conditioned Spatial Audio Reasoning in Multi-Event Scenes | https://arxiv.org/abs/2612.14905
   > Large audio-language models (LALMs) have advanced rapidly in semantic audio understanding, but still struggle to reason about the spatial properties of queried sound events under interference, especially in multi-event binaural mixtures. Acoustic scenes often contain a variable number of interfering events, making full-scene decomposition difficult. We therefore study target-conditioned spatial…
 - 4.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-10 | CARLAcoustics: An Open-Source, Modular Approach to Dynamic Acoustic Generation for the CARLA Simulator | https://arxiv.org/abs/2612.14923
   > Driving simulators model visual rendering and dynamics in detail, yet vehicle and traffic acoustics remain largely absent. Because Car Learning to Act (CARLA) lacks native audio, researchers must run silent simulations or maintain custom engine forks. We present CARLAcoustics, a modular client-side framework that adds dynamic vehicle and environmental audio to CARLA via its Python application…
 - 4.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-10 | A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation | https://arxiv.org/abs/2612.13797
   > Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limited. This study presents a developer-conducted comparison of NeuralSound and Moises using all 50 recordings from the MUSDB18-HQ test set in a two-stem vocals/accompaniment setting. Both services processed identical, unmodified…
-- 3.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-10 | Qwen-Audio-3.1-Captioner Technical Report | https://arxiv.org/abs/2612.14740
-  > We present Qwen-Audio-3.1-Captioner, an audio-language model that produces dense, structured captions for long-form real-world audio. Given an input audio, the model generates a single JSON description organized into five keys: speaker-attributed speech segments with language, intonation, and other paralinguistic attributes, including non-verbal vocalizations; sound-event segments with tags and…
 
-## music (123 stories)
+## music (129 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-10 | Black Octopus Sound Midnight Rollers by Imaginate Sound | https://www.kvraudio.com/product/midnight-rollers-by-imaginate-sound-by-black-octopus-sound?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42095
   > Black Octopus Sound and Imaginate Sound have released Midnight Rollers - a collection of Samples and Serum 2 Presets - ideal for Deep, Dark Drum and Bass. What's inside: 100% Royalty Free Sounds. Cleared for: Spotify, Youtube, Soundcloud, Record Label Releases. 1.11 GB Total Size. 678 Total Files. 110 Synth Loops 36 Lead Loops. 25 Key Loops. 20 Arp Loops. 20 Pad Loops. 9 Pluck Loops. 97 Synth One…
 - 5.5 | news | 2 sources: Synth Anatomy; Gearnews | 2026-12-10 | Waldorf Blofeld Orange: the final edition of a modern classic Synthesizer | https://synthanatomy.com/2026/12/waldorf-blofeld-orange-the-final-edition-of-a-modern-classic-synthesizer.html

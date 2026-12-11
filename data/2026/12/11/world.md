@@ -1,4 +1,4 @@
-# world — 2026-12-11 (Tokyo) — 236 items
+# world — 2026-12-11 (Tokyo) — 260 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-10 | Nvidia cuts Jensen Huang’s salary to $1: How will he get by? | https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by?traffic_source=rss
@@ -71,6 +71,15 @@
 - news | Al Jazeera | 2026-12-11 | Salman Rushdi attacker gets 10 more years for aiding Hezbollah | https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss
 - news | Al Jazeera | 2026-12-11 | Netanyahu is out. So what’s next for Palestinians? | https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians?traffic_source=rss
 - news | Al Jazeera | 2026-12-11 | Thai prime minister survives no-confidence vote | https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | US House votes again to end war on Iran, with support of four Republicans | https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Anthropic says ‘catastrophic’ AI risks have grown since last assessment | https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Will the US government shut down? Here’s what to know | https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Can Eisenkot match Netanyahu’s closeness to Trump? | https://www.aljazeera.com/video/newsfeed/2026/12/11/can-eisenkot-match-netanyahus-closeness-to?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Sudanese find refuge in Chad again as war upturns West Darfur | https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Jerusalem bakers struggle to keep traditional bread heritage alive | https://www.aljazeera.com/features/2026/12/11/jerusalem-bakers-struggle-to-keep-traditional-bread-heritage-alive?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Can a government-backed telecoms company weaken Yemen’s Houthis? | https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Lebanese army launch flares as pro-Hezbollah protests enter 10th day | https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Modi’s Canada visit signals sharp break from Trudeau-era tensions | https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions?traffic_source=rss
 - news | BBC Asia | 2026-12-10 | As Canada welcomes Indian PM Modi, Sikh activists say they feel abandoned | https://www.bbc.co.uk/news/articles/cry8623g8208o?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-10 | Huang says Nvidia will overhaul chip sales model amid smuggling concerns | https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-10 | 'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef | https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss
@@ -94,12 +103,18 @@
 - news | BBC World | 2026-12-10 | Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote | https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-10 | Looking back at the career of American Pie singer Don McLean | https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-11 | Gadi Eisenkot is Israel's new PM – how could it change the country? | https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-11 | India-Bangladesh water treaty set to expire with no deal in sight | https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-11 | Watch: BBC inside court as Thomas Markle pleads not guilty | https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-11 | Anthony Albanese reassures Australians after high profile cyber attacks | https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-11 | Cyclone lashes Maldives after triggering floods in Sri Lanka | https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-11 | Who is Time Person of The Year Dario Amodei? | https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-11 | Africa's $10bn startup boom in question as firms close shop | https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-10 | What role did ChatGPT play in Canadian school shooting? | https://www.dw.com/en/what-role-did-chatgpt-play-in-canadian-school-shooting/a-80184856?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-10 | How Russia's war against Ukraine is changing life in Kaliningrad | https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-10 | EU reaches key agreement on digital euro | https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-10 | How China's WTO membership changed global trade forever | https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-10 | Can India's rare earth industry challenge China's dominance? | https://www.dw.com/en/can-india-s-rare-earth-industry-challenge-china-s-dominance/a-80191198?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-11 | Ursula von der Leyen rules out third term as EU chief | https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-10 | Kash Patel made unannounced trip to Moscow, the first by an FBI director since 2013 | https://www.france24.com/en/europe/20261210-kash-patel-made-unannounced-trip-to-moscow-the-first-by-an-fbi-director-since-2013
 - news | France 24 | 2026-12-10 | AI heralds 'new age' in warfare, Macron tells France's top military brass | https://www.france24.com/en/france/20261210-live-macron-to-give-strategic-address-marking-anniversary-of-french-military-academy
 - news | France 24 | 2026-12-10 | 🔴 Live: Russia ready to work with next French president, says Putin | https://www.france24.com/en/europe/20261210-live-putin-gives-annual-year-end-news-conference-as-ukraine-war-drags-on
@@ -152,6 +167,7 @@
 - news | France 24 | 2026-12-10 | 'A sense of pride in Blackness and a sense of common purpose among Black people on the rise' | https://www.france24.com/en/tv-shows/spotlight/20261210-a-sense-of-pride-in-blackness-and-a-sense-of-common-purpose-among-black-people-on-the-rise
 - news | France 24 | 2026-12-10 | Lisnard casts himself as ‘antidote to extremes’ in French presidential race | https://www.france24.com/en/europe/20261210-lisnard-casts-himself-as-antidote-to-extremes-in-french-presidential-race
 - news | France 24 | 2026-12-11 | Nvidia's Huang pledges new safeguards to prevent chip smuggling to China | https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china
+- news | France 24 | 2026-12-11 | Live: French FM calls on China to help avoid Ukraine war escalation | https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation
 - news | NPR World | 2026-12-09 | The world's billionaires are getting richer. What does that mean for everyone else? | https://www.npr.org/2026/12/09/nx-s1-6069618/global-billionaires-wealth-ubs-report-2026
 - news | NPR World | 2026-12-10 | Why Princess Diana's beloved revenge dress sold for $7.2 million | https://www.npr.org/2026/12/10/nx-s1-6070767/princess-diana-revenge-dress-auction-sothebys
 - news | NPR World | 2026-12-10 | What to know about Israel's new government | https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government
@@ -190,6 +206,8 @@
 - news | New York Times World | 2026-12-10 | Palestinians React to New Israeli Government and Netanyahu’s Ouster | https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html
 - news | New York Times World | 2026-12-11 | Eisenkot hopes to heal Israel. His opponents seem bent on sowing division. | https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-hopes-to-heal-israel-his-opponents-seem-bent-on-sowing-division
 - news | New York Times World | 2026-12-11 | Congressional Democrats greet the new Israeli government with measured hope, and silence. | https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/congressional-democrats-greet-the-new-israeli-government-with-measured-hope-and-silence
+- news | New York Times World | 2026-12-11 | Israel’s Eisenkot Plans a Sharp Course Change. He’ll Need to Work Fast. | https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html
+- news | New York Times World | 2026-12-11 | Italy’s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way | https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html
 - news | The Economist: The world this week | 2026-12-10 | Cartoon: Donald Trump’s ballroom | https://www.economist.com/the-world-this-week/2026/12/10/cartoon-donald-trumps-ballroom
 - news | The Economist: The world this week | 2026-12-10 | Business | https://www.economist.com/the-world-this-week/2026/12/10/business
 - news | The Economist: The world this week | 2026-12-10 | Politics | https://www.economist.com/the-world-this-week/2026/12/10/politics
@@ -228,6 +246,12 @@
 - news | The Guardian World | 2026-12-11 | Revealed: Woolworths cyber-attack far greater than reported, hitting CCTV and hot food systems | https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff
 - news | The Guardian World | 2026-12-11 | CFMEU witness denies feeling intimidated by Mick Gatto’s presence at Big Build inquiry | https://www.theguardian.com/australia-news/2026/dec/11/cfmeu-witness-denies-feeling-intimidated-mick-gatto-big-build-royal-commission-ntwnfb
 - news | The Guardian World | 2026-12-11 | Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government – latest news | https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates
+- news | The Guardian World | 2026-12-11 | Myefo was never going to break Australia’s cost-of-living crisis – but does that mean Jim Chalmers has failed? | https://www.theguardian.com/australia-news/2026/dec/11/myefo-inflation-jim-chalmers-mid-year-budget-cost-of-living-australia
+- news | The Guardian World | 2026-12-11 | Plain cakes and fewer parties: Santa tightens his belt in Japan amid surging prices | https://www.theguardian.com/world/2026/dec/11/japan-inflation-surging-prices-food-costs-christmas
+- news | The Guardian World | 2026-12-11 | Burnham expected to be drawn into battle over new UN secretary general | https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae
+- news | The Guardian World | 2026-12-11 | Fossil fuel industry banned from recruitment fairs at one in eight UK universities | https://www.theguardian.com/education/2026/dec/11/fossil-fuel-industry-recruitment-fairs-uk-universities
+- news | The Guardian World | 2026-12-11 | ‘Extraordinary’ manuscript find suggests Shakespeare was being quoted even in his day | https://www.theguardian.com/culture/2026/dec/11/extraordinary-manuscript-find-suggests-shakespeare-was-being-quoted-even-in-his-day
+- news | The Guardian World | 2026-12-11 | Figs and night-time gardening in vogue as climate heats up, says RHS | https://www.theguardian.com/environment/2026/dec/11/figs-night-time-gardening-climate-heats-royal-horticultural-society
 - official | UN News | 2026-12-10 | Myanmar: Families turn to opium cultivation as poverty and displacement deepen | https://news.un.org/feed/view/en/story/2026/12/1168973
 - official | UN News | 2026-12-10 | ‘Stand with children’: UNICEF launches $7.63 billion appeal for 2027 | https://news.un.org/feed/view/en/story/2026/12/1168972
 - official | UN News | 2026-12-10 | ‘You can be anyone you want to be’: Forced to marry at 14, Malawian woman reclaims her future | https://news.un.org/feed/view/en/story/2026/12/1168960

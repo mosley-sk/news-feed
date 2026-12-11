@@ -1,6 +1,7 @@
-# japan — 2026-12-11 (Tokyo) — 82 items
+# japan — 2026-12-11 (Tokyo) — 91 items
 # kind | source | published | title | link
 
+- official | Bank of Japan | 2026-12-11 | Semiannual Report on Currency and Monetary Control (Summary) | http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm
 - news | Japan Today | 2026-12-10 | North Korea performs ballistic missile tests for 2nd consecutive day | https://japantoday.com/category/world/north-korea-launches-an-unidentified-projectile-toward-the-sea-seoul-says
 - news | Japan Today | 2026-12-10 | Humanoid robot soldier wows China air show, but combat use may be years away | https://japantoday.com/category/features/opinions/analysis-humanoid-robot-soldier-wows-china-air-show-but-combat-use-may-be-years-away1
 - news | Japan Today | 2026-12-10 | Muji now sells canned cocktails, and mocktail versions of them too | https://japantoday.com/category/features/food/muji-now-sells-canned-cocktails-in-japan-and-mocktail-versions-of-them-too
@@ -55,6 +56,9 @@
 - news | Nikkei Asia |  | Japan food price hikes move forward ahead of consumption tax cut | https://asia.nikkei.com/business/food-beverage/japan-food-price-hikes-move-forward-ahead-of-consumption-tax-cut
 - news | Nikkei Asia |  | EU aims new trade tools at China as critics doubt effectiveness | https://asia.nikkei.com/economy/trade/eu-aims-new-trade-tools-at-china-as-critics-doubt-effectiveness
 - news | Nikkei Asia |  | In Focus: August's flood disasters force detours for Nepal's EV imports | https://asia.nikkei.com/photos/in-focus-august-s-flood-disasters-force-detours-for-nepal-s-ev-imports
+- news | Nikkei Asia |  | Kazakhstan's plan for a 'new Singapore' slowly takes shape | https://asia.nikkei.com/location/central-asia/kazakhstan/kazakhstan-s-plan-for-a-new-singapore-slowly-takes-shape
+- news | Nikkei Asia |  | TSMC housewives turn entrepreneurs in Arizona makeover | https://asia.nikkei.com/business/technology/tsmc-housewives-turn-entrepreneurs-in-arizona-makeover
+- news | Nikkei Asia |  | Cool Japan Fund's closure leaves Southeast Asian startups lamenting loss | https://asia.nikkei.com/business/startups/cool-japan-fund-s-closure-leaves-southeast-asian-startups-lamenting-loss
 - news | The Japan Times | 2026-12-10 | Russia’s clownish ‘transcript’ of a fake U.K.-France phone call isn’t funny | https://www.japantimes.co.jp/commentary/2026/12/10/world/russias-fake-uk-france-phone-call/
 - news | The Japan Times | 2026-12-10 | Tokyo police raid homes of Myanmar protesters | https://www.japantimes.co.jp/news/2026/12/10/japan/crime-legal/myanmar-protesters-tokyo-raid/
 - news | The Japan Times | 2026-12-10 | Undeclared income of wealthy totals ¥110.4 billion in Japan | https://www.japantimes.co.jp/news/2026/12/10/japan/undeclared-income-wealthy/
@@ -83,3 +87,8 @@
 - news | The Japan Times | 2026-12-11 | Confidential births at Kumamoto hospital reach 89 over five years | https://www.japantimes.co.jp/news/2026/12/11/japan/society/kumamoto-confidential-births/
 - news | The Japan Times | 2026-12-11 | Olympic champion Imane Khelif nearly left boxing due to gender controversy | https://www.japantimes.co.jp/sports/2026/12/11/more-sports/imane-khelif-turning-pro/
 - news | The Japan Times | 2026-12-11 | Takahisa Zeze wants ‘Sukiyaki’ to be a beacon of peace | https://www.japantimes.co.jp/culture/2026/12/11/film/sukiyaki-takahisa-zeze-interview/
+- news | The Japan Times | 2026-12-11 | Former UFC fighters charged over involvement in fight-rigging scheme | https://www.japantimes.co.jp/sports/2026/12/11/more-sports/ufc-match-fixing-charged/
+- news | The Japan Times | 2026-12-11 | More municipalities turn to central government teams for help tackling local challenges | https://www.japantimes.co.jp/news/2026/12/11/japan/society/municipalities-local-challenges/
+- news | The Japan Times | 2026-12-11 | Second body found in Miyagi identified as 19-year-old woman | https://www.japantimes.co.jp/news/2026/12/11/japan/crime-legal/miyagi-mountains-second-body/
+- news | The Japan Times | 2026-12-11 | Canada to launch foreign intel service, Carney says | https://www.japantimes.co.jp/news/2026/12/11/world/canada-foreign-spy-agency/
+- news | The Japan Times | 2026-12-11 | AfD premier challenges Germany’s ‘firewall’ against far right | https://www.japantimes.co.jp/news/2026/12/11/world/politics/afd-challenges-german-firewall/
