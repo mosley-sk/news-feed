@@ -1,6 +1,32 @@
-# japan — 2026-12-12 (Tokyo) — 10 items
+# japan — 2026-12-12 (Tokyo) — 37 items
 # kind | source | published | title | link
 
+- news | Japan Today | 2026-12-11 | Trump invites Israel's Eisenkot to the White House as both sides seek to mend ties | https://japantoday.com/category/world/world-leaders-congratulate-israel%E2%80%99s-new-prime-minister-as-challenges-loom-on-his-first-day-in-office
+- news | Japan Today | 2026-12-11 | Trump loyalist Laura Loomer escalates attacks on Vance as he eyes White House run | https://japantoday.com/category/world/trump-loyalist-laura-loomer-escalates-attacks-on-vance-as-he-eyes-white-house-run
+- news | Japan Today | 2026-12-11 | U.S. Senate tees up vote to avert shutdown, but daylight saving time dispute threatens delay | https://japantoday.com/category/world/us-senate-tees-up-vote-to-avert-shutdown-but-daylight-saving-time-dispute-threatens-delay
+- news | Japan Today | 2026-12-11 | Pope Leo urges Catholic leaders to cooperate with civil authorities in abuse cases | https://japantoday.com/category/world/pope-urges-catholic-leaders-to-cooperate-with-civil-authorities-in-abuse-cases1
+- news | Japan Today | 2026-12-11 | Appeals court rules Pentagon can’t punish Mark Kelly for urging troops to refuse illegal orders | https://japantoday.com/category/world/court-rules-pentagon-lacks-authority-to-punish-senator-for-video-calling-to-troops
+- news | Japan Today | 2026-12-11 | South Africa urges G20 nations to challenge its U.S. summit exclusion | https://japantoday.com/category/world/south-africa-urges-g20-nations-to-challenge-its-us-summit-exclusion
+- news | Japan Today | 2026-12-11 | Infantino rival Tashima says that FIFA facing 'final crossroads' | https://japantoday.com/category/sports/infantino-rival-tashima-says-that-fifa-facing-%27final-crossroads%27
+- news | Japan Today | 2026-12-11 | Arteta seeks answers to Arsenal struggles; Man Utd in basement battle | https://japantoday.com/category/sports/arteta-seeks-answers-to-arsenal-struggles-man-utd-basement-battle
+- news | Japan Today | 2026-12-11 | Burnham discloses 54 possible meetings tied to Manchester City during mayoral tenure | https://japantoday.com/category/sports/burnham-discloses-54-possible-meetings-tied-to-manchester-city-during-mayoral-tenure
+- news | Japan Today | 2026-12-11 | Netflix wins U.S. broadcast rights to the 2030 and 2034 Men's World Cups | https://japantoday.com/category/sports/netflix-wins-u.s.-broadcast-rights-to-the-2030-and-2034-men%27s-world-cups-ap-sources-say
+- news | Japan Today | 2026-12-11 | 2027 Women's World Cup draw sets up major group clashes: US vs Sweden, Germany vs Norway | https://japantoday.com/category/sports/women%27s-world-cup-draw-set-to-take-place-in-rio-as-attention-turns-to-growth-of-the-sport
+- news | Japan Today | 2026-12-11 | Zverev and Rybakina named World Tennis champions of the year | https://japantoday.com/category/sports/zverev-and-rybakina-named-world-tennis-champions-of-the-year
+- news | Japan Today | 2026-12-11 | American skater Ilia Malinin wins 4th straight Grand Prix Final title to equal Yuzuru Hanyu | https://japantoday.com/category/sports/american-skater-ilia-malinin-wins-4th-straight-grand-prix-final-title-to-equal-yuzuru-hanyu
+- news | Japan Today | 2026-12-11 | An's badminton history bid ends in shock defeat and tears | https://japantoday.com/category/sports/an%27s-badminton-history-bid-ends-in-shock-defeat-and-tears
+- news | Japan Today | 2026-12-11 | New Zealand takes a 4-run 1st-innings lead after Day 3 in series-opening cricket test vs Australia | https://japantoday.com/category/sports/nicholls-hits-a-test-century-against-australia-and-new-zealand-reaches-207-4-at-lunch-on-day-3
+- news | Japan Today | 2026-12-11 | Nvidia stock boost from the return of Jensen Huang is short-lived and just about gone | https://japantoday.com/category/business/nvidia%27s-stock-bounce-fades-under-congressional-scrutiny-legal-risks
+- news | Japan Today | 2026-12-11 | Suntory to resume domestic drink shipments after cyberattack | https://japantoday.com/category/business/suntory-halts-domestic-shipments-after-cyberattack-to-resume-them-sat.
+- news | Japan Today | 2026-12-11 | Japan sets record ¥66.3 tril defense plan as U.S. presses allies for more | https://japantoday.com/category/politics/japan-sets-410-billion-defence-plan-as-us-presses-allies-for-more1
+- news | Japan Today | 2026-12-11 | Food consumption tax cut bill voted down by upper house panel | https://japantoday.com/category/politics/update1-japan-food-consumption-tax-cut-bill-voted-down-by-upper-house-panel
+- news | Japan Today | 2026-12-11 | Baby monkey Punch, global internet sensation, dies in Japan | https://japantoday.com/category/national/baby-monkey-punch-global-internet-sensation-dies-in-japan
+- news | Japan Today | 2026-12-11 | Nagoya court orders gov't to pay damages over death of detained Sri Lankan | https://japantoday.com/category/crime/Nagoya-court-orders-gov%27t-to-pay-damages-over-death-of-detained-Sri-Lankan
+- news | Japan Today | 2026-12-11 | Surface-to-surface counterstrike missile system deployed to 2nd Japan site | https://japantoday.com/category/national/update1-surface-to-surface-counterstrike-missile-system-deployed-to-2nd-japan-site
+- news | Japan Today | 2026-12-11 | 3 missing after small aircraft crashes off western Japan | https://japantoday.com/category/national/update1-small-aircraft-confirmed-to-have-crashed-off-western-japan-3-missing
+- news | Japan Today | 2026-12-11 | 2nd body found in Miyagi mountains identified as missing 19-year-old woman | https://japantoday.com/category/crime/2nd-body-found-in-northeast-japan-identified-as-missing-19-yr-old-woman
+- news | Japan Today | 2026-12-11 | Japan not liable for accidents in U.S. nuclear project it finances, trade minister says | https://japantoday.com/category/politics/japan-not-liable-for-accidents-in-us-nuclear-project-it-finances-trade-minister-says
+- news | Japan Today | 2026-12-11 | Putin agrees to holiday ceasefire in Ukraine | https://japantoday.com/category/world/russia%27s-putin-agrees-to-a-holiday-ceasefire-in-ukraine
 - news | Nikkei Asia |  | Japan ramps 5-year defense budget to $413bn under dual US, China pressure | https://asia.nikkei.com/politics/defense/japan-ramps-5-year-defense-budget-to-413bn-under-dual-us-china-pressure
 - news | Nikkei Asia |  | Japan Tobacco seeks to buy Imperial Brands with Marlboro owner Altria | https://asia.nikkei.com/business/business-deals/japan-tobacco-seeks-to-buy-imperial-brands-with-marlboro-owner-altria
 - news | Nikkei Asia |  | Chinese demand for Tokyo condos drops on tougher Japan visa rules | https://asia.nikkei.com/business/markets/property/chinese-demand-for-tokyo-condos-drops-on-tougher-japan-visa-rules
@@ -10,4 +36,5 @@
 - news | Nikkei Asia |  | Japan tightens controls on purchases of security-sensitive land | https://asia.nikkei.com/politics/defense/japan-tightens-controls-on-purchases-of-security-sensitive-land
 - news | Nikkei Asia |  | AI boom lifts Japan's unicorn pipeline to record 19 companies | https://asia.nikkei.com/business/technology/artificial-intelligence/ai-boom-lifts-japan-s-unicorn-pipeline-to-record-19-companies
 - news | Nikkei Asia |  | Toyota risks emissions fines if excluded from EU incentives for EVs | https://asia.nikkei.com/business/automobiles/toyota-risks-emissions-fines-if-excluded-from-eu-incentives-for-evs
+- news | Nikkei Asia |  | China's industrial edge blocks Southeast Asia's growth path | https://asia.nikkei.com/spotlight/big-in-asia/china-s-industrial-edge-blocks-southeast-asia-s-growth-path
 - news | The Japan Times | 2026-12-11 | ‘Grand Theft Auto VI’ caps record-breaking run with top Game Awards win | https://www.japantimes.co.jp/culture/2026/12/12/entertainment-news/game-awards-gta6/

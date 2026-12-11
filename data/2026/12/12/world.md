@@ -1,4 +1,4 @@
-# world — 2026-12-12 (Tokyo) — 103 items
+# world — 2026-12-12 (Tokyo) — 106 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-11 | Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power | https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss
@@ -41,6 +41,8 @@
 - news | Al Jazeera | 2026-12-11 | UK PM Burnham details 54 Man City events after criticism of links to club | https://www.aljazeera.com/sports/2026/12/11/uk-pm-burnham-details-54-man-city-events-after-criticism-of-links-to-club?traffic_source=rss
 - news | Al Jazeera | 2026-12-11 | Can Gadi Eisenkot deliver political change in Israel? | https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss
 - news | Al Jazeera | 2026-12-11 | Police responding to reported shooting at Milwaukee Islamic centre | https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal | https://www.aljazeera.com/sports/2026/12/11/netflix-wins-us-broadcasting-rights-for-world-cup-as-fox-loses-deal?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Why India’s Modi visit to Canada is dividing the diaspora | https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss
 - news | BBC World | 2026-12-11 | What to know about the new US ban on popular hemp products | https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-11 | God, drugs and rock 'n' roll - the true meaning of Don McLean's American Pie | https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-11 | Children allowed to keep gold jewellery worth €28,000 found in German woods | https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss
@@ -81,6 +83,7 @@
 - news | France 24 | 2026-12-11 | Shooting at Milwaukee Islamic Center appears to have 'multiple victims', says mayor's office | https://www.france24.com/en/americas/20261211-shooting-at-milwaukee-islamic-center-appears-to-have-multiple-victims-says-mayor-s-office
 - news | NPR World | 2026-12-11 | Indonesia elects new vice president as authorities probe alleged plot | https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot
 - news | NPR World | 2026-12-11 | Guggenheim Abu Dhabi opens, casting a light on global pop art | https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art
+- news | NPR World | 2026-12-11 | Trump set to meet Xi for the fourth time this year at G20 summit | https://www.npr.org/2026/12/11/nx-s1-6069882/trump-set-to-meet-xi-for-the-fourth-time-this-year-at-g20-summit
 - news | New York Times World | 2026-12-11 | Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile | https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html
 - news | New York Times World | 2026-12-11 | Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders | https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html
 - news | New York Times World | 2026-12-11 | Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves | https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html

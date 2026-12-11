@@ -1,4 +1,4 @@
-# tech — 2026-12-12 (Tokyo) — 80 items
+# tech — 2026-12-12 (Tokyo) — 88 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-11 | Podcast: The New Apple Watch Will Record Everyone, All the Time | https://www.404media.co/podcast-the-new-apple-watch-will-record-everyone-all-the-time/
@@ -25,6 +25,7 @@
 - news | Hacker News (200+ points) | 2026-12-11 | France24 Proves Iran Is Using Starlink to Target U.S. Troops | https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/
 - news | Hacker News (200+ points) | 2026-12-11 | Claude suspected I was removing DRM from Kindle books (I own) & shut itself down | https://twitter.com/jcenters/status/2131159012800626885
 - news | Hacker News (200+ points) | 2026-12-11 | Revealed: UK Police Are Using Phone-Extraction Technology Against Activists | https://zeteo.uk/p/revealed-how-uk-police-use-phone
+- news | Hacker News (200+ points) | 2026-12-11 | MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead | https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/
 - news | Hacker News (200+ points) | 2026-12-11 | GPT-6.3 Astra | https://openai.com/index/introducing-gpt-6-3-astra/
 - news | IEEE Spectrum | 2026-12-11 | Humans Have Rights. Machines Do Not | https://spectrum.ieee.org/human-vs-machine-rights
 - news | IEEE Spectrum | 2026-12-11 | A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom | https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria
@@ -37,6 +38,7 @@
 - news | TechCrunch | 2026-12-11 | SpaceX-inspired heat pump startup raises $320M to cool data centers | https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/
 - news | TechCrunch | 2026-12-11 | Threads gets its own version of Instagram’s ‘Close Friends’ | https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/
 - news | TechCrunch | 2026-12-11 | Anthropic co-founder Tom Brown is giving kids a piece of the AI boom | https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/
+- news | TechCrunch | 2026-12-11 | SpaceX is building a 64-foot wall around its data center. Will it stop complaints? | https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/
 - news | Techmeme | 2026-12-11 | The FDIC approves a final rule implementing the GENIUS Act, creating a pathway for agency-supervised banks to issue payment stablecoins through subsidiaries (Danny Park/The Block) | https://www.techmeme.com/261211/p10#a261211p10
 - news | Techmeme | 2026-12-11 | Volkswagen plans to develop custom chips to power functions like driver assistance, turning a factory in Dresden, Germany into a semiconductor research hub (William Wilkes/Bloomberg) | https://www.techmeme.com/261211/p11#a261211p11
 - news | Techmeme | 2026-12-11 | Anthropic's Risk Report update: misalignment risk is still "low" but has risen as its more capable "Model 7" is harder to assess, AI R&D risk is now "uncertain" (Anthropic) | https://www.techmeme.com/261211/p12#a261211p12
@@ -55,11 +57,16 @@
 - news | Techmeme | 2026-12-11 | Anthropic co-founder and Chief Compute Officer Tom Brown says he and his wife will give their personal Anthropic shares to ~20M US children via Trump Accounts (Axios) | https://www.techmeme.com/261211/p25#a261211p25
 - news | Techmeme | 2026-12-11 | GitHub confirms hackers took limited enterprise customer data in a May breach and says they copied ~4,300 internal repos, ~500 more than first reported (Eduard Kovacs/SecurityWeek) | https://www.techmeme.com/261211/p26#a261211p26
 - news | Techmeme | 2026-12-11 | Sources: lawmakers sought billions for the NSA after AI and encryption briefings rattled them; the House's stopgap bill gives DOD $2B for cybersecurity and AI (Politico) | https://www.techmeme.com/261211/p27#a261211p27
+- news | Techmeme | 2026-12-11 | Artificial Analysis says GPT-6.3 Astra ranks second on its Intelligence Index, a single point behind Claude Fable 5.2 at ~4x lower cost per task (Artificial Analysis) | https://www.techmeme.com/261211/p28#a261211p28
+- news | Techmeme | 2026-12-11 | OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement (OpenAI) | https://www.techmeme.com/261211/p29#a261211p29
+- news | Techmeme | 2026-12-11 | The US Commerce Department imposes export restrictions on quantum computing software and equipment, including large-scale helium refrigeration systems (Maggie Eastland/Bloomberg) | https://www.techmeme.com/261211/p30#a261211p30
 - news | The Register | 2026-12-11 | VIP passports exposed by Swiss cheese border security | https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083
 - news | The Register | 2026-12-11 | ShinyHunters FBI data raid affected 100,000+ people, congressman reveals | https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143
 - news | The Register | 2026-12-11 | Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle | https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033
 - news | The Register | 2026-12-11 | Ellison blames hospital differences as lawmakers grill Oracle over $17B VA deal hike | https://www.theregister.com/public-sector/2026/12/11/ellison-blames-hospital-differences-as-lawmakers-grill-oracle-over-17b-va-deal-hike/5316155
 - news | The Register | 2026-12-11 | GitHub 'deeply sorry' after 'billing bug' slices large fees from one-time donations to open source maintainers | https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149
+- news | The Register | 2026-12-11 | GitLab caught prompt-injecting its users with instructions to use its tools, follow rules | https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189
+- news | The Register | 2026-12-11 | Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS | https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222
 - news | The Verge | 2026-12-11 | Everything looks like GTA VI now | https://www.theverge.com/entertainment/1054067/gta-6-real-world
 - news | The Verge | 2026-12-11 | Android Auto’s big redesign is starting to roll out | https://www.theverge.com/tech/1054724/android-auto-redesign-beta
 - news | The Verge | 2026-12-11 | Nintendo game cartridges just joined the vibe-coding party thanks to Epilogue | https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam
@@ -77,6 +84,7 @@
 - news | The Verge | 2026-12-11 | Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy | https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy
 - news | The Verge | 2026-12-11 | The Verge’s 2026 holiday gift guide | https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026
 - news | The Verge | 2026-12-11 | Resident Evil Requiem is half off for the first time for a few more hours | https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox
+- news | The Verge | 2026-12-11 | Matic is making a robot with arms | https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser
 - news | Wired | 2026-12-11 | Aura’s Holiday Sale (2026): A Perfect Last-Minute Gift | https://www.wired.com/story/aura-frames-holiday-sale-12-2026/
 - news | Wired | 2026-12-11 | It’s Time for Nvidia to Grow Up—For Better or Worse | https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/
 - news | Wired | 2026-12-11 | What Counts As a Measles Death? | https://www.wired.com/story/what-counts-as-a-measles-death/
