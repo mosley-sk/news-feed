@@ -1,4 +1,4 @@
-# music — 2026-12-12 (Tokyo) — 20 items
+# music — 2026-12-12 (Tokyo) — 21 items
 # kind | source | published | title | link
 
 - news | KVR Audio effects news | 2026-12-10 | Fovea Acoustics releases Macula - vocal chain plug-in for Windows and macOS | https://www.kvraudio.com/news/fovea-acoustics-releases-macula---vocal-chain-plug-in-for-windows-and-macos-70483?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70483
@@ -16,6 +16,7 @@
 - news | KVR Audio instruments news | 2026-12-10 | Big Fish Audio Christmas Sale - Up To 70% Off | https://www.kvraudio.com/news/big-fish-audio-christmas-sale---up-to-70-off-70506?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70506
 - news | KVR Audio top stories | 2026-12-11 | Audiomodern releases free Filterstep 2 for iPad | https://www.kvraudio.com/news/audiomodern-releases-free-filterstep-2-for-ipad-70516?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70516
 - news | KVR new plugins & apps | 2026-12-11 | Kobza Kobza Verb | https://www.kvraudio.com/product/kobza-verb-by-kobza?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42153
+- news | KVR new plugins & apps | 2026-12-11 | Fracture Sounds Blueprint: String Chords | https://www.kvraudio.com/product/blueprint-string-chords-by-fracture-sounds?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42155
 - news | MusicRadar | 2026-12-11 | Justice have no idea how many hours of music they created for GTA VI | https://www.musicradar.com/artists/producers-engineers/justice-have-no-idea-how-many-hours-of-music-they-created-for-gta-vi
 - news | Rekkerd | 2026-12-11 | Panorama Audio Labs releases Panomatrix multiband matrix processor | https://rekkerd.org/panorama-audio-labs-releases-panomatrix-multiband-matrix-processor/
 - news | Rekkerd | 2026-12-11 | MFKNE launches loop-based DAW for macOS | https://rekkerd.org/mfkne-launches-loop-based-daw-for-macos/

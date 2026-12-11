@@ -1,4 +1,4 @@
-# markets — 2026-12-12 (Tokyo) — 13 items
+# markets — 2026-12-12 (Tokyo) — 18 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-11 | Jim Cramer's top 10 things to watch in the stock market Friday | https://www.cnbc.com/investingclub/2026/12/11/jim-cramers-top-10-things-to-watch-in-the-stock-market-friday.html
@@ -7,10 +7,15 @@
 - news | CNBC Top News | 2026-12-11 | Senate set to take up funding bill, hours before government shutdown deadline | https://www.cnbc.com/2026/12/11/government-shutdown-senate.html
 - news | CNBC Top News | 2026-12-11 | Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says | https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html
 - news | CNBC Top News | 2026-12-11 | Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider | https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html
+- news | CNBC Top News | 2026-12-11 | Value investing has a huge lead over growth stocks in 2026 market. Is there still time to make a shift? | https://www.cnbc.com/2026/12/11/value-growth-stocks-investing.html
+- news | CNBC Top News | 2026-12-11 | The S&P 500 just had its worst day of 2026 by one measure. What it means for investors | https://www.cnbc.com/2026/12/11/sp-500-market-breadth-selloff.html
 - news | MarketWatch Top Stories | 2026-12-11 | I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right? | https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-11 | Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders bet on end to Iran war | https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-11 | ‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this? | https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-11 | Your boss is buying lunch. Is it rude to order a $54 lobster salad? | https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-11 | Trump Media’s shareholders are about to vote on its fusion merger. Democrats are gearing up to scrutinize the deal. | https://www.marketwatch.com/story/trump-medias-shareholders-are-about-to-vote-on-its-fusion-merger-democrats-are-gearing-up-to-scrutinize-the-deal-a153f104?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-11 | I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it? | https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-11 | Should I start tax-loss harvesting and sell my mutual funds by Dec. 31? My financial adviser says yes. | https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-11 | A Fraudster Used Insurance Agents to Sell a $50 Million Ponzi Scheme | https://www.wsj.com/finance/investing/a-fraudster-used-insurance-agents-to-sell-a-50-million-ponzi-scheme-cb032801?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-11 | Natural Gas Pushes Over $4/mmBtu Ahead of January | https://www.wsj.com/finance/commodities-futures/natural-gas-pushes-over-4-mmbtu-ahead-of-january-c86224cc?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-11 | Tokenization Takes Center Stage in Abu Dhabi Amid Crypto Turmoil | https://www.wsj.com/finance/currencies/tokenization-takes-center-stage-in-abu-dhabi-amid-crypto-turmoil-306e96a4?mod=rss_markets_main
