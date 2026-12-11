@@ -1,4 +1,4 @@
-# markets — 2026-12-11 (Tokyo) — 109 items
+# markets — 2026-12-11 (Tokyo) — 122 items
 # kind | source | published | title | link
 
 - news | CNBC Economy | 2026-12-10 | Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows | https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html
@@ -62,6 +62,11 @@
 - news | CNBC Top News | 2026-12-11 | Forward-deployed engineers: The six-figure AI job companies can’t fill | https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html
 - news | CNBC Top News | 2026-12-11 | Quantumania: How quantum computers work and why they could threaten digital security | https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html
 - news | CNBC Top News | 2026-12-11 | Indian investors pull out from domestic stock market as foreign capital makes record comeback | https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html
+- news | CNBC Top News | 2026-12-11 | Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks | https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html
+- news | CNBC Top News | 2026-12-11 | IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery | https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html
+- news | CNBC Top News | 2026-12-11 | Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds | https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html
+- news | CNBC Top News | 2026-12-11 | ‘Tis the season for cord adding. Why are some TV viewers plugging back in now? | https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html
+- news | CNBC Top News | 2026-12-11 | Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates | https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html
 - official | Federal Reserve press releases | 2026-12-10 | Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system | https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm
 - news | MarketWatch Top Stories | 2026-12-10 | ‘I work full-time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover? | https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-10 | ‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do? | https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories
@@ -85,6 +90,10 @@
 - news | MarketWatch Top Stories | 2026-12-10 | Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out | https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-11 | GameStop’s stock drops 13% after the company floats more than double its share count | https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-11 | Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns | https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-11 | My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it. | https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-11 | Chris Pratt and Katherine Schwarzenegger sell Pacific Palisades mansion for $17 million | https://www.marketwatch.com/story/chris-pratt-and-katherine-schwarzenegger-sell-pacific-palisades-mansion-for-17-million-920d8825?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-11 | The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow | https://www.marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-11 | Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans | https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-10 | Stock Market Today: Dow Drops 800 Points After November Inflation Remains High | https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-10 | AI Selloff Creates Opportunity in Uranium Stocks | https://www.wsj.com/finance/investing/ai-selloff-creates-opportunity-in-uranium-stocks-d3a83d19?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-10 | The Fed’s New Headache: Cooling a Boom Without Triggering a Bust | https://www.wsj.com/world/the-feds-new-headache-cooling-a-boom-without-triggering-a-bust-b16b5633?mod=rss_markets_main
@@ -110,3 +119,7 @@
 - news | WSJ Markets | 2026-12-11 | Long-Dated U.S. Treasury Yields Hit Two-Week Low | https://www.wsj.com/economy/long-dated-u-s-treasury-yields-hit-two-week-low-225cc53a?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-11 | Bitcoin Below $47,000 as Fed Rate Hike Sends Risk Assets Tumbling | https://www.wsj.com/finance/currencies/bitcoin-below-47-000-as-fed-rate-hike-sends-risk-assets-tumbling-282c01e9?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-11 | Nasdaq Futures Down as Stock Market Selloff Set to Continue | https://www.wsj.com/finance/stocks/nasdaq-futures-down-as-stock-market-selloff-set-to-continue-4929e23b?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-11 | Stock Market News Today: Broad Selloff Reverberates Around the World | https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-11 | What Past CEO Scandals Say About Nvidia’s Future | https://www.wsj.com/finance/stocks/what-past-ceo-scandals-say-about-nvidias-future-57456f3e?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-11 | Alarm Bells are Ringing in the AI Ecosystem | https://www.wsj.com/finance/investing/alarm-bells-are-ringing-in-the-ai-ecosystem-d1746ce1?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-11 | The CEO Is a Total Dork. That’s Good. | https://www.wsj.com/finance/investing/the-ceo-is-a-total-dork-thats-good-264a75b3?mod=rss_markets_main

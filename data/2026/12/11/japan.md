@@ -1,4 +1,4 @@
-# japan — 2026-12-11 (Tokyo) — 155 items
+# japan — 2026-12-11 (Tokyo) — 160 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-11-12 | Basic Figures on Fails (Oct.) | https://www.boj.or.jp/en/statistics/set/bffail/sjgb2610.pdf
@@ -111,6 +111,7 @@
 - news | Nikkei Asia |  | Itochu-led Japan group to buy Singapore shipper, eyeing ammonia | https://asia.nikkei.com/business/business-deals/itochu-led-japan-group-to-buy-singapore-shipper-eyeing-ammonia
 - news | Nikkei Asia |  | India's tech hub courts Japanese chip investment at Semicon event | https://asia.nikkei.com/business/tech/semiconductors/india-s-tech-hub-courts-japanese-chip-investment-at-semicon-event
 - news | Nikkei Asia |  | Kazakhstan's plan for a 'new Singapore' slowly takes shape | https://asia.nikkei.com/economy/kazakhstan-s-plan-for-a-new-singapore-slowly-takes-shape2
+- news | Nikkei Asia |  | Japan Tobacco to make takeover bid for Imperial Brands with Marlboro owner | https://asia.nikkei.com/business/business-deals/japan-tobacco-to-make-takeover-bid-for-imperial-brands-with-marlboro-owner
 - news | The Japan Times | 2026-12-10 | Russia’s clownish ‘transcript’ of a fake U.K.-France phone call isn’t funny | https://www.japantimes.co.jp/commentary/2026/12/10/world/russias-fake-uk-france-phone-call/
 - news | The Japan Times | 2026-12-10 | Tokyo police raid homes of Myanmar protesters | https://www.japantimes.co.jp/news/2026/12/10/japan/crime-legal/myanmar-protesters-tokyo-raid/
 - news | The Japan Times | 2026-12-10 | Undeclared income of wealthy totals ¥110.4 billion in Japan | https://www.japantimes.co.jp/news/2026/12/10/japan/undeclared-income-wealthy/
@@ -138,6 +139,8 @@
 - news | The Japan Times | 2026-12-11 | BOJ watchers expect rate hikes in both December and March | https://www.japantimes.co.jp/business/2026/12/11/economy/boj-rate-hikes-december-march/
 - news | The Japan Times | 2026-12-11 | Confidential births at Kumamoto hospital reach 89 over five years | https://www.japantimes.co.jp/news/2026/12/11/japan/society/kumamoto-confidential-births/
 - news | The Japan Times | 2026-12-11 | Olympic champion Imane Khelif nearly left boxing due to gender controversy | https://www.japantimes.co.jp/sports/2026/12/11/more-sports/imane-khelif-turning-pro/
+- news | The Japan Times | 2026-12-11 | ‘Peak Trump’ demands more of us all | https://www.japantimes.co.jp/editorials/2026/12/11/peak-trump/
+- news | The Japan Times | 2026-12-11 | Keeping kids off social media is harder than banning it | https://www.japantimes.co.jp/commentary/2026/12/11/worlds-first-social-media-ban/
 - news | The Japan Times | 2026-12-11 | Takahisa Zeze wants ‘Sukiyaki’ to be a beacon of peace | https://www.japantimes.co.jp/culture/2026/12/11/film/sukiyaki-takahisa-zeze-interview/
 - news | The Japan Times | 2026-12-11 | Former UFC fighters charged over involvement in fight-rigging scheme | https://www.japantimes.co.jp/sports/2026/12/11/more-sports/ufc-match-fixing-charged/
 - news | The Japan Times | 2026-12-11 | More municipalities turn to central government teams for help tackling local challenges | https://www.japantimes.co.jp/news/2026/12/11/japan/society/municipalities-local-challenges/
@@ -146,6 +149,7 @@
 - news | The Japan Times | 2026-12-11 | AfD premier challenges Germany’s ‘firewall’ against far right | https://www.japantimes.co.jp/news/2026/12/11/world/politics/afd-challenges-german-firewall/
 - news | The Japan Times | 2026-12-11 | Formula One teams look ahead to 2027 after eventful 2026 campaign | https://www.japantimes.co.jp/sports/2026/12/11/more-sports/formula-drivers-reflect-2026/
 - news | The Japan Times | 2026-12-11 | Yen weakens and Nikkei 225 falls after U.S. rate increase | https://www.japantimes.co.jp/business/2026/12/11/markets/yen-nikkei-markets/
+- news | The Japan Times | 2026-12-11 | America needs South Korea to rebuild shipyards, but its own policies stand in the way | https://www.japantimes.co.jp/commentary/2026/12/11/world/us-needs-south-korea-shipyards/
 - news | The Japan Times | 2026-12-11 | GSDF officer who died in ‘private training’ may have been beaten while restrained | https://www.japantimes.co.jp/news/2026/12/11/japan/crime-legal/gsdf-restrained/
 - news | The Japan Times | 2026-12-11 | Special fraud cases hit record high in Japan in 2025 | https://www.japantimes.co.jp/news/2026/12/11/japan/crime-legal/special-fraud-white-paper/
 - news | The Japan Times | 2026-12-11 | Soai and Kagan receive 2026 Nobel Prize in chemistry | https://www.japantimes.co.jp/news/2026/12/11/japan/science-health/soai-nobel-ceremony/
@@ -156,3 +160,4 @@
 - news | The Japan Times | 2026-12-11 | Parliament set for extension as time runs out for debate on seat-cut bill | https://www.japantimes.co.jp/news/2026/12/11/japan/politics/parliament-extension/
 - news | The Japan Times | 2026-12-11 | Nagoya court awards damages in lawsuit over detained Sri Lankan woman’s death | https://www.japantimes.co.jp/news/2026/12/11/japan/crime-legal/sri-lankan-detainee-death-ruling/
 - news | The Japan Times | 2026-12-11 | Rakuten Securities offers ¥2,000 to some customers affected by recent data breach | https://www.japantimes.co.jp/business/2026/12/11/companies/rakuten-securities-press-conference/
+- news | The Japan Times | 2026-12-11 | Punch the viral monkey dies at the age of 1 | https://www.japantimes.co.jp/news/2026/12/11/japan/punch-monkey-dies/

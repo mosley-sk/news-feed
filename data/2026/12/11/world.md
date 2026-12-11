@@ -1,4 +1,4 @@
-# world — 2026-12-11 (Tokyo) — 304 items
+# world — 2026-12-11 (Tokyo) — 326 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-10 | Nvidia cuts Jensen Huang’s salary to $1: How will he get by? | https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by?traffic_source=rss
@@ -89,6 +89,13 @@
 - news | Al Jazeera | 2026-12-11 | Fury vs Joshua: Unhyped and years late, but ‘huge’ fight is finally here | https://www.aljazeera.com/sports/2026/12/11/tyson-fury-vs-anthony-joshua-preview-british-boxing-heavyweight-bout?traffic_source=rss
 - news | Al Jazeera | 2026-12-11 | Who’s who in Israeli Prime Minister Gadi Eisenkot’s new cabinet? | https://www.aljazeera.com/news/2026/12/11/whos-who-in-israeli-prime-minister-gadi-eisenkots-new-cabinet?traffic_source=rss
 - news | Al Jazeera | 2026-12-11 | Infantino’s presidency rival Tashima says FIFA faces ‘final crossroads’ | https://www.aljazeera.com/sports/2026/12/11/infantinos-presidency-rival-tashima-says-fifa-facing-final-crossroads?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Colombia’s president declares 20 FARC rebels killed in gang camp strike | https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Jazz’s Keyonte George sinks Lakers in final second thriller – NBA roundup | https://www.aljazeera.com/sports/2026/12/11/jazzs-keyonte-george-sinks-lakers-in-final-second-of-nba-thriller?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Reframing Morocco: Fatna’s Story | https://www.aljazeera.com/video/witness/2026/12/11/reframing-morocco-fatnas-story?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Russian strikes kill at least 15, target key infrastructure across Ukraine | https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | In Gaza, I dream of tomatoes and baby clothes | https://www.aljazeera.com/features/longform/2026/12/11/in-gaza-i-dream-of-tomatoes-and-baby-clothes?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know | https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Sections of huge medieval church are unearthed in Sudan | https://www.aljazeera.com/video/newsfeed/2026/12/11/sections-of-huge-medieval-church-are-unearthed-in-sudan?traffic_source=rss
 - news | BBC Asia | 2026-12-10 | As Canada welcomes Indian PM Modi, Sikh activists say they feel abandoned | https://www.bbc.co.uk/news/articles/cry8623g8208o?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-10 | Huang says Nvidia will overhaul chip sales model amid smuggling concerns | https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-10 | 'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef | https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss
@@ -130,6 +137,7 @@
 - news | DW World | 2026-12-10 | How China's WTO membership changed global trade forever | https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-10 | Can India's rare earth industry challenge China's dominance? | https://www.dw.com/en/can-india-s-rare-earth-industry-challenge-china-s-dominance/a-80191198?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-11 | Ursula von der Leyen rules out third term as EU chief | https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-11 | What is a US government shutdown? | https://www.dw.com/en/what-is-a-us-government-shutdown/a-71119963?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-10 | Kash Patel made unannounced trip to Moscow, the first by an FBI director since 2013 | https://www.france24.com/en/europe/20261210-kash-patel-made-unannounced-trip-to-moscow-the-first-by-an-fbi-director-since-2013
 - news | France 24 | 2026-12-10 | AI heralds 'new age' in warfare, Macron tells France's top military brass | https://www.france24.com/en/france/20261210-live-macron-to-give-strategic-address-marking-anniversary-of-french-military-academy
 - news | France 24 | 2026-12-10 | 🔴 Live: Russia ready to work with next French president, says Putin | https://www.france24.com/en/europe/20261210-live-putin-gives-annual-year-end-news-conference-as-ukraine-war-drags-on
@@ -190,6 +198,11 @@
 - news | France 24 | 2026-12-11 | French clubs enjoy an unbeaten night in Europe | https://www.france24.com/en/tv-shows/sports/20261211-french-clubs-enjoy-an-unbeaten-night-in-europe
 - news | France 24 | 2026-12-11 | Afghan polio vaccine drive at risk as new ban hits women | https://www.france24.com/en/live-news/20261211-afghan-polio-vaccine-drive-at-risk-as-new-ban-hits-women
 - news | France 24 | 2026-12-11 | Taliban ban on Afghan women polio vaccine workers poses ‘serious’ health risk | https://www.france24.com/en/asia-pacific/20261211-taliban-ban-on-afghan-women-polio-vaccine-workers-poses-serious-health-risk
+- news | France 24 | 2026-12-11 | Bye Bye Bibi: Gadi Eisenkot becomes Israel's new prime minister | https://www.france24.com/en/tv-shows/press-review/20261211-bye-bye-bibi-gadi-eisenkot-becomes-israel-s-new-prime-minister
+- news | France 24 | 2026-12-11 | Gadi Eisenkot becomes Israel’s prime minister, unseating Benjamin Netanyahu | https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu
+- news | France 24 | 2026-12-11 | French PM Lecornu set to survive no-confidence votes with far right support | https://www.france24.com/en/video/20261211-french-pm-lecornu-set-to-survive-no-confidence-votes-with-far-right-support
+- news | France 24 | 2026-12-11 | French PM likely to survive confidence votes, then ram budget through parliament | https://www.france24.com/en/video/20261211-french-pm-likely-to-survive-confidence-votes-then-ram-budget-through-parliament
+- news | France 24 | 2026-12-11 | Huge medieval church unearthed in Sudan after centuries | https://www.france24.com/en/video/20261211-huge-medieval-church-unearthed-in-sudan-after-centuries
 - news | NPR World | 2026-12-09 | The world's billionaires are getting richer. What does that mean for everyone else? | https://www.npr.org/2026/12/09/nx-s1-6069618/global-billionaires-wealth-ubs-report-2026
 - news | NPR World | 2026-12-10 | Why Princess Diana's beloved revenge dress sold for $7.2 million | https://www.npr.org/2026/12/10/nx-s1-6070767/princess-diana-revenge-dress-auction-sothebys
 - news | NPR World | 2026-12-10 | What to know about Israel's new government | https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government
@@ -237,6 +250,14 @@
 - news | New York Times World | 2026-12-11 | Xi’s Trump Card: Play Nice With the President and Tune Out Washington | https://www.nytimes.com/2026/12/11/world/asia/xi-trump-china-g20-miami.html
 - news | New York Times World | 2026-12-11 | India and Britain Are in a Standoff Over Scotch. Here’s a Taste. | https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html
 - news | New York Times World | 2026-12-11 | Punch, the Lonely Monkey Who Won Global Fame, Has Died | https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html
+- news | New York Times World | 2026-12-11 | The Trump Ally Who Helped Bring MAGA to Latin America | https://www.nytimes.com/2026/12/11/world/americas/fernando-cerimedo-trump-latin-america.html
+- news | New York Times World | 2026-12-11 | Anarchy in the U.K. … and Everywhere Else | https://www.nytimes.com/2026/12/11/arts/music/punk-50th-anniversary.html
+- news | New York Times World | 2026-12-11 | Carrier Snails Actively Choose What to Collect, a New Study Suggests | https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html
+- news | New York Times World | 2026-12-11 | Eisenkot’s Fragile Minority Government Will Face Challenges | https://www.nytimes.com/2026/12/10/world/middleeast/here-are-some-of-the-challenges-eisenkots-minority-government-will-face.html
+- news | New York Times World | 2026-12-11 | Former Ukraine Army Chief Says the West Is Unready for Peril From Russia | https://www.nytimes.com/2026/12/11/world/europe/ukraine-syrskyi-interview-russia.html
+- news | New York Times World | 2026-12-11 | Eisenkot Chairs First Cabinet Meeting After Ousting Netanyahu | https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html
+- news | New York Times World | 2026-12-11 | Who Are the Leaders of Germany’s 1st Far-Right State Government Since 1945? | https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers.html
+- news | New York Times World | 2026-12-11 | Kenyan Mother Returns Home After Saudi Court Overturns Lashing Sentence | https://www.nytimes.com/2026/12/11/world/middleeast/saudi-arabia-lashing-kenyan-woman.html
 - news | The Economist: The world this week | 2026-12-10 | Cartoon: Donald Trump’s ballroom | https://www.economist.com/the-world-this-week/2026/12/10/cartoon-donald-trumps-ballroom
 - news | The Economist: The world this week | 2026-12-10 | Business | https://www.economist.com/the-world-this-week/2026/12/10/business
 - news | The Economist: The world this week | 2026-12-10 | Politics | https://www.economist.com/the-world-this-week/2026/12/10/politics
@@ -296,6 +317,7 @@
 - news | The Guardian World | 2026-12-11 | BAE Systems wins £3.9bn deal with RAF weeks after revealing job cut plans | https://www.theguardian.com/business/2026/dec/11/bae-systems-wins-deal-with-raf-weeks-after-revealing-job-cut-plans
 - news | The Guardian World | 2026-12-11 | Tropical cyclone in Indian Ocean makes meteorological history | https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history
 - news | The Guardian World | 2026-12-11 | Passport details of Blair, Johnson, Macron and royals including Harry and Meghan reportedly exposed in hack – UK politics live | https://www.theguardian.com/politics/live/2026/dec/11/world-leaders-passport-details-exposed-uk-politics-man-city-andy-burnham-latest-news-updates
+- news | The Guardian World | 2026-12-11 | Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan | https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan
 - official | UN News | 2026-12-10 | Myanmar: Families turn to opium cultivation as poverty and displacement deepen | https://news.un.org/feed/view/en/story/2026/12/1168973
 - official | UN News | 2026-12-10 | ‘Stand with children’: UNICEF launches $7.63 billion appeal for 2027 | https://news.un.org/feed/view/en/story/2026/12/1168972
 - official | UN News | 2026-12-10 | ‘You can be anyone you want to be’: Forced to marry at 14, Malawian woman reclaims her future | https://news.un.org/feed/view/en/story/2026/12/1168960

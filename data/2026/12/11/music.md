@@ -1,4 +1,4 @@
-# music — 2026-12-11 (Tokyo) — 144 items
+# music — 2026-12-11 (Tokyo) — 154 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-10 | D’Orchestra is a FREE sampled Crumar string machine for Windows and macOS | https://bedroomproducersblog.com/2026/12/10/dorchestra-crumar-string-machine/
@@ -96,6 +96,7 @@
 - news | KVR new plugins & apps | 2026-12-11 | 4kapas Soulflip | https://www.kvraudio.com/product/soulflip-by-4kapas?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42147
 - news | KVR new plugins & apps | 2026-12-11 | HN Sounds MIX POLISH | https://www.kvraudio.com/product/mix-polish-by-hn-sounds?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42148
 - news | KVR new plugins & apps | 2026-12-11 | Afroplug Afroplug FX Collection | https://www.kvraudio.com/product/afroplug-fx-collection-by-afroplug?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42149
+- news | KVR new plugins & apps | 2026-12-11 | SpaceKidLabs ALIAS | https://www.kvraudio.com/product/alias-by-spacekidlabs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42150
 - news | Music Business Worldwide | 2026-12-10 | LANDR opens Fair Trade AI licensing program to artists on any distributor, offering $10 per-track advances | https://www.musicbusinessworldwide.com/landr-opens-fair-trade-ai-licensing-program-to-artists-on-any-distributor-offering-10-per-track-advances/
 - news | Music Business Worldwide | 2026-12-10 | Latin music party giant BRESH Global hires ex-AEG Presents exec Ian Ruzal-Bron to lead North America and Asia | https://www.musicbusinessworldwide.com/latin-music-party-giant-bresh-global-hires-ex-aeg-presents-exec-ian-ruzal-bron-to-lead-north-america-and-asia/
 - news | Music Business Worldwide | 2026-12-10 | Ellie Goulding drops lawsuit against former managers Ben Mawson and Ed Millett | https://www.musicbusinessworldwide.com/ellie-goulding-drops-lawsuit-against-former-managers-ben-mawson-and-ed-millett/
@@ -108,6 +109,10 @@
 - news | MusicRadar | 2026-12-10 | “She’s really a very nice person": Randy Newman has written a song about his duet with Taylor Swift | https://www.musicradar.com/artists/randy-newman-has-written-a-song-about-his-moment-in-the-spotlight-with-taylor-swift-and-she-was-in-the-audience-when-he-performed-it-for-the-first-time-shes-really-a-very-nice-person-ill-tell-you-if-she-isnt-she-fooled-me
 - news | MusicRadar | 2026-12-10 | “Ferocious fun”: Odeholm Audio Slam Amp Review | https://www.musicradar.com/music-tech/plugins/odeholm-audio-slam-amp
 - news | MusicRadar | 2026-12-11 | Don McLean, American Pie and Vincent singer-songwriter, dies aged 81 | https://www.musicradar.com/artists/singers-songwriters/don-mclean-dies-aged-81
+- news | MusicRadar | 2026-12-11 | From yacht rock to Regulate: the Michael McDonald classic that became a hip-hop sample for the ages | https://www.musicradar.com/artists/from-yacht-rock-to-regulate-the-michael-mcdonald-classic-that-became-a-hip-hop-sample-for-the-ages
+- news | MusicRadar | 2026-12-11 | Quizzy Like Sunday Morning: It's MusicRadar's Quiz of the Week #34! | https://www.musicradar.com/artists/bands/quizzy-like-sunday-morning-its-musicradars-quiz-of-the-week-34
+- news | MusicRadar | 2026-12-11 | “We want the best for you”: Journey confirm Deen Castronovo’s departure, and confirm new drummer | https://www.musicradar.com/artists/bands/we-want-the-best-for-you-your-health-and-your-family-journey-confirm-deen-castronovos-departure-and-confirm-new-drummer
+- news | MusicRadar | 2026-12-11 | Ride take us back to the making of their life-affirming shoegaze classic Leave Them All Behind | https://www.musicradar.com/artists/ride-take-us-back-to-the-making-of-their-shoegaze-classic-leave-them-all-behind-simon-gallup-from-the-cure-came-up-to-me-and-said-oh-i-must-stop-copying-your-basslines
 - news | MusicTech | 2026-12-10 | Universal Audio is now letting LUNA users create and share their own custom tools for its flagship DAW | https://musictech.com/news/gear/universal-audio-ua-universe/
 - news | MusicTech | 2026-12-10 | SL Studio, Sfoor Labs’ all-in-one music workspace, launches on iPhone, iPad and Mac | https://musictech.com/news/gear/sl-studio-sfoor-labs/
 - news | Pitchfork album reviews | 2026-12-11 | Impossible Moose | https://pitchfork.com/reviews/albums/cute-door-impossible-moose/
@@ -139,6 +144,11 @@
 - news | Rekkerd | 2026-12-11 | Graindad granular effect by Sugar Bytes on sale at 64% OFF | https://rekkerd.org/sugar-bytes-graindad-granular-effect-plugin-sale/
 - news | Rekkerd | 2026-12-11 | Plughugger releases Ghosts in RAM soundset for Omnisphere 3 | https://rekkerd.org/plughugger-releases-ghosts-in-ram-soundset-for-omnisphere-3/
 - news | Rekkerd | 2026-12-11 | Triple Spiral Audio releases The Spirit of Winter for Soundbox | https://rekkerd.org/triple-spiral-audio-releases-the-spirit-of-winter-for-soundbox/
+- news | Rekkerd | 2026-12-11 | Vibseek updates Vibseek Studio sample & project discovery app to v1.0.0 | https://rekkerd.org/vibseek-updates-vibseek-studio-sample-project-discovery-app-to-v1-0-0/
+- news | Rekkerd | 2026-12-11 | Soundbank.Studio releases Monsta Fields: Aftertouch Vol. 1 for MicroMonsta 2 | https://rekkerd.org/soundbank-studio-releases-monsta-fields-aftertouch-vol-1-for-micromonsta-2/
+- news | Rekkerd | 2026-12-11 | Save 77% on Vintage Keys Essentials Bundle by Roland | https://rekkerd.org/roland-vintage-keys-essentials-synthesizer-plugin-bundle-on-sale/
+- news | Rekkerd | 2026-12-11 | Sampleson releases Stretchable infinite sustain cinematic piano | https://rekkerd.org/sampleson-releases-stretchable-infinite-sustain-cinematic-piano/
+- news | Rekkerd | 2026-12-11 | Opaque Sound releases Emeraldz Bundle by mattvalentine | https://rekkerd.org/opaque-sound-releases-emeraldz-bundle-by-mattvalentine/
 - news | Synth Anatomy | 2026-12-10 | Audiomodern Filterstep 2: free rhythmic filter plugin evolves into a multi-FX | https://synthanatomy.com/2026/12/audiomodern-filterstep-2-0-free-rhythmic-filter-plugin-evolves-into-a-multi-fx.html
 - news | Synth Anatomy | 2026-12-10 | Waldorf Blofeld Orange: the final edition of a modern classic Synthesizer | https://synthanatomy.com/2026/12/waldorf-blofeld-orange-the-final-edition-of-a-modern-classic-synthesizer.html
 - news | Synth Anatomy | 2026-12-10 | Drizzlet Hygrostat: create your own custom Beads texture synth module in your browser | https://synthanatomy.com/2026/12/drizzlet-hygrostat-create-your-own-custom-beads-texture-synth-module-in-your-browser.html
