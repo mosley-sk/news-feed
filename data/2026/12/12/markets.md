@@ -1,4 +1,4 @@
-# markets — 2026-12-12 (Tokyo) — 51 items
+# markets — 2026-12-12 (Tokyo) — 53 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-11-21 | Inside California’s modern-day gold rush, where miners can bring in millions | https://www.cnbc.com/california-mining-modern-gold-rush/
@@ -27,6 +27,7 @@
 - news | CNBC Top News | 2026-12-11 | U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue | https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html
 - news | CNBC Top News | 2026-12-11 | OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model | https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html
 - news | CNBC Top News | 2026-12-11 | Meta soars in a tough week for the market. What's going right there | https://www.cnbc.com/investingclub/2026/12/11/meta-soars-in-a-tough-week-for-the-market-whats-going-right-there.html
+- news | CNBC Top News | 2026-12-11 | More inflation data, AI earnings next week as hopes of a year-end rally dim | https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html
 - official | Federal Reserve press releases | 2026-12-11 | Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank | https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm
 - news | MarketWatch Top Stories | 2026-12-11 | I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right? | https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-11 | Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders bet on end to Iran war | https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories
@@ -46,6 +47,7 @@
 - news | MarketWatch Top Stories | 2026-12-11 | What made the Fed change its tune on inflation — and start talking tough about raising rates | https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-11 | Is it time to take Buffett’s advice to ‘be greedy’ while tech and AI fears run high? | https://www.marketwatch.com/story/is-it-time-to-take-buffetts-advice-to-be-greedy-while-tech-and-ai-fears-run-high-2c37e412?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-11 | Finfluencer Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds | https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-11 | Nvidia’s Jensen Huang frustrates Congress again. Is there a way Washington can oust him? | https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-11 | A Fraudster Used Insurance Agents to Sell a $50 Million Ponzi Scheme | https://www.wsj.com/finance/investing/a-fraudster-used-insurance-agents-to-sell-a-50-million-ponzi-scheme-cb032801?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-11 | Natural Gas Pushes Over $4/mmBtu Ahead of January | https://www.wsj.com/finance/commodities-futures/natural-gas-pushes-over-4-mmbtu-ahead-of-january-c86224cc?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-11 | Tokenization Takes Center Stage in Abu Dhabi Amid Crypto Turmoil | https://www.wsj.com/finance/currencies/tokenization-takes-center-stage-in-abu-dhabi-amid-crypto-turmoil-306e96a4?mod=rss_markets_main

@@ -1,4 +1,4 @@
-# tech — 2026-12-12 (Tokyo) — 66 items
+# tech — 2026-12-12 (Tokyo) — 80 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-11 | Podcast: The New Apple Watch Will Record Everyone, All the Time | https://www.404media.co/podcast-the-new-apple-watch-will-record-everyone-all-the-time/
@@ -10,6 +10,8 @@
 - news | Ars Technica | 2026-12-11 | myQ revises terms of service after seeking “irrevocable” rights to users’ footage | https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/
 - news | Ars Technica | 2026-12-11 | Trump FCC repeal of TV ownership cap to take effect as court denies stay request | https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/
 - news | Ars Technica | 2026-12-11 | Rise of US delivery drones spurs record noise complaints, DIY flight trackers | https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/
+- news | Ars Technica | 2026-12-11 | CDC finally reports all measles deaths after RFK Jr. deleted some from data | https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/
+- news | Ars Technica | 2026-12-11 | Voyager 1 stopped communicating, so NASA tried turning it off and on again | https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/
 - blog | Google DeepMind blog | 2026-12-11 | Easing power grid congestion | https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
 - news | Hacker News (200+ points) | 2026-12-11 | How to Make Real Pixel Art Games with AI | https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai
 - news | Hacker News (200+ points) | 2026-12-11 | Compromising Global Passport, Visa and Immigration Systems | https://eaton-works.com/2026/12/10/god-mode-at-the-border/
@@ -20,12 +22,15 @@
 - news | Hacker News (200+ points) | 2026-12-11 | HashiCorp hasn't updated about the breach since 44 hours | https://twitter.com/GergelyOrosz/status/2131369752366821563
 - news | Hacker News (200+ points) | 2026-12-11 | Radius | https://earendil.com/posts/radius/
 - news | Hacker News (200+ points) | 2026-12-11 | Stop the STOP CSAM Act | https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/
+- news | Hacker News (200+ points) | 2026-12-11 | France24 Proves Iran Is Using Starlink to Target U.S. Troops | https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/
 - news | Hacker News (200+ points) | 2026-12-11 | Claude suspected I was removing DRM from Kindle books (I own) & shut itself down | https://twitter.com/jcenters/status/2131159012800626885
 - news | Hacker News (200+ points) | 2026-12-11 | Revealed: UK Police Are Using Phone-Extraction Technology Against Activists | https://zeteo.uk/p/revealed-how-uk-police-use-phone
+- news | Hacker News (200+ points) | 2026-12-11 | GPT-6.3 Astra | https://openai.com/index/introducing-gpt-6-3-astra/
 - news | IEEE Spectrum | 2026-12-11 | Humans Have Rights. Machines Do Not | https://spectrum.ieee.org/human-vs-machine-rights
 - news | IEEE Spectrum | 2026-12-11 | A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom | https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria
 - news | MIT Technology Review | 2026-12-11 | Why dim software factories are the way forward | https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/
 - blog | OpenAI news | 2026-12-11 | How Mozilla used GPT-6 Cyber to find 146 Firefox bugs | https://openai.com/business/customer-stories/mozilla-firefox-security
+- blog | OpenAI news | 2026-12-11 | Introducing GPT‑6.3 Astra | https://openai.com/index/introducing-gpt-6-3-astra
 - news | TechCrunch | 2026-12-10 | StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4 | https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/
 - news | TechCrunch | 2026-12-11 | Jensen Huang had another bad day in Congress | https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/
 - news | TechCrunch | 2026-12-11 | Sex, drugs, and security clearances: The trouble with nationalizing AI | https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/
@@ -45,6 +50,11 @@
 - news | Techmeme | 2026-12-11 | OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement (OpenAI) | https://www.techmeme.com/261211/p20#a261211p20
 - news | Techmeme | 2026-12-11 | OpenAI says GPT-6.3 Astra can natively process audio and video together instead of as still images and transcripts, making video faster and cheaper to analyze (Emma Roth/The Verge) | https://www.techmeme.com/261211/p21#a261211p21
 - news | Techmeme | 2026-12-11 | GPT-6.3 Astra introduces a persistent mode in Codex and the Responses API, which OpenAI says lets it work independently for hours, sometimes more than a day (Zac Hall/9to5Mac) | https://www.techmeme.com/261211/p22#a261211p22
+- news | Techmeme | 2026-12-11 | GPT-6.3 Astra matches 6.2 Astra's API rates at $8/1M input and $40/1M output tokens, with a 25% speed boost and 3x the usage for Plus, Pro, and Business users (Carl Franzen/VentureBeat) | https://www.techmeme.com/261211/p23#a261211p23
+- news | Techmeme | 2026-12-11 | Anthropic study that includes "Model 7" data: absent more pacing, AI will likely far surpass the best humans at most cognitive tasks by the end of 2028 (Anthropic) | https://www.techmeme.com/261211/p24#a261211p24
+- news | Techmeme | 2026-12-11 | Anthropic co-founder and Chief Compute Officer Tom Brown says he and his wife will give their personal Anthropic shares to ~20M US children via Trump Accounts (Axios) | https://www.techmeme.com/261211/p25#a261211p25
+- news | Techmeme | 2026-12-11 | GitHub confirms hackers took limited enterprise customer data in a May breach and says they copied ~4,300 internal repos, ~500 more than first reported (Eduard Kovacs/SecurityWeek) | https://www.techmeme.com/261211/p26#a261211p26
+- news | Techmeme | 2026-12-11 | Sources: lawmakers sought billions for the NSA after AI and encryption briefings rattled them; the House's stopgap bill gives DOD $2B for cybersecurity and AI (Politico) | https://www.techmeme.com/261211/p27#a261211p27
 - news | The Register | 2026-12-11 | VIP passports exposed by Swiss cheese border security | https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083
 - news | The Register | 2026-12-11 | ShinyHunters FBI data raid affected 100,000+ people, congressman reveals | https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143
 - news | The Register | 2026-12-11 | Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle | https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033
@@ -64,6 +74,10 @@
 - news | The Verge | 2026-12-11 | This is Microsoft’s new Windows 11 wallpaper | https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper
 - news | The Verge | 2026-12-11 | OpenAI says GPT-6.3 Astra now natively understands video and audio | https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra
 - news | The Verge | 2026-12-11 | Amazon’s newest Kindles just received their first big discount | https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale
+- news | The Verge | 2026-12-11 | Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy | https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy
+- news | The Verge | 2026-12-11 | The Verge’s 2026 holiday gift guide | https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026
+- news | The Verge | 2026-12-11 | Resident Evil Requiem is half off for the first time for a few more hours | https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox
 - news | Wired | 2026-12-11 | Aura’s Holiday Sale (2026): A Perfect Last-Minute Gift | https://www.wired.com/story/aura-frames-holiday-sale-12-2026/
 - news | Wired | 2026-12-11 | It’s Time for Nvidia to Grow Up—For Better or Worse | https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/
 - news | Wired | 2026-12-11 | What Counts As a Measles Death? | https://www.wired.com/story/what-counts-as-a-measles-death/
+- news | Wired | 2026-12-11 | Here’s How to Observe the Andromeda Galaxy This Weekend | https://www.wired.com/story/heres-how-to-observe-the-andromeda-galaxy-this-weekend/

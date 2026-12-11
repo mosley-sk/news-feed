@@ -1,4 +1,4 @@
-# culture — 2026-12-12 (Tokyo) — 37 items
+# culture — 2026-12-12 (Tokyo) — 76 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-11 | NYT Connections hints today: Meanings for each word for Dec. 11, 2026 | https://mashable.com/entertainment/nyt-connections-hints-meanings-december-11-2026
@@ -24,6 +24,25 @@
 - news | Mashable | 2026-12-11 | Score $100 off the Sonos Beam Gen 2 at Amazon before Christmas | https://mashable.com/tech/dec-11-sonos-beam-gen-2-deal
 - news | Mashable | 2026-12-11 | The new Echo Time is 50% off at Amazon before Christmas. Save $100 now. | https://mashable.com/tech/dec-11-amazon-echo-time-deal
 - news | Mashable | 2026-12-11 | Score Keurigs K-Mini Mate Plus coffee maker at its lowest-ever price at Amazon | https://mashable.com/life/dec-11-keurig-k-mini-mate-plus-coffee-maker-deal
+- news | Mashable | 2026-12-11 | The newly released Bose Sport Open earbuds are now $50 cheaper | https://mashable.com/tech/dec-11-bose-sport-open-earbuds-deal
+- news | Mashable | 2026-12-11 | The newest Echo Show 8 is 50% off at Amazon right now, and it ships before Christmas | https://mashable.com/tech/dec-11-echo-show-8-deal
+- news | Mashable | 2026-12-11 | Colemans 6-person Skydome tent is on sale for its lowest price of the year: Save $55 on Amazon | https://mashable.com/life/dec-11-coleman-6-person-skydome-camping-tent-deal
+- news | Mashable | 2026-12-11 | I tried BLK, the dating app for Black singles. I’d rather use Hinge. | https://mashable.com/life/blk-dating-app-review
+- news | Mashable | 2026-12-11 | Keep the lights on and save $300 with this deal on the Anker Solix S2000 power station | https://mashable.com/tech/dec-11-anker-solix-s2000-portable-power-station-deal
+- news | Mashable | 2026-12-11 | The Nex Playground is under $200 for the first time all year, but the deal is fleeting | https://mashable.com/tech/dec-11-nex-playground-deal
+- news | Mashable | 2026-12-11 | How did Punch the monkey die? What we know and the questions that remain. | https://mashable.com/life/how-punch-the-monkey-died-cause-memorial
+- news | Mashable | 2026-12-11 | iPhone Duo test passes 1 million folds: How it compares to other foldables | https://mashable.com/tech/iphone-duo-1-million-folds-how-it-compares-samsung-motorola
+- news | Mashable | 2026-12-11 | How to get the most out of GTA 6s secret Dog Island | https://mashable.com/entertainment/gta-6-cool-dog-island-how-to-go-there
+- news | Mashable | 2026-12-11 | YouTube has new app icons. How to change yours. | https://mashable.com/tech/youtube-customizable-app-icons
+- news | Mashable | 2026-12-11 | Agent00 is taking his Twitch chat courtside for the NBA Cup final | https://mashable.com/life/agent00-nba-cup-final-twitch-stream
+- news | Mashable | 2026-12-11 | Starbucks is giving out a free drink when you buy $50 in gift cards on Dec. 12 | https://mashable.com/life/dec-11-starbucks-gift-card-free-drink-deal
+- news | Mashable | 2026-12-11 | PETA criticizes zoo after Punch the monkeys death, says captivity isnt cute | https://mashable.com/life/punch-monkey-death-peta-statement
+- news | Mashable | 2026-12-11 | This slim 4.5-foot pre-lit Christmas tree is 26% off at Amazon right now | https://mashable.com/life/dec-11-national-tree-company-christmas-tree-deal
+- news | Mashable | 2026-12-11 | Our favorite Dyson Supersonic dupe is on sale for under $100: Save 30% on the sleek Laifen Swift | https://mashable.com/tech/dec-11-laifen-swift-hair-dryer-deal
+- news | Mashable | 2026-12-11 | Traveling for the holidays? This Samsonite backpack is on sale for its lowest price of the season — save 30%. | https://mashable.com/travel/dec-11-samsonsite-travel-backpack-deal
+- news | Mashable | 2026-12-11 | How to watch the star-studded Children of Blood and Bone red carpet show | https://mashable.com/entertainment/children-of-blood-and-bone-red-carpet-livestream
+- news | Mashable | 2026-12-11 | At least 17 state unemployment websites hacked: What you need to know | https://mashable.com/tech/unemployment-benefits-hack-what-to-know
+- news | Mashable | 2026-12-11 | The Grand Theft Auto VI: Original Score is out now: Start streaming | https://mashable.com/entertainment/gta-grand-theft-auto-6-justice-original-soundtrack-spotify-apple-music
 - news | Polygon | 2026-12-11 | James Cameron signs deal with Skydance to make two 'event-scale' movies | https://www.polygon.com/james-cameron-signs-deal-with-skydance-to-make-two/
 - news | Polygon | 2026-12-11 | Dungeons & Dragons' Best Setting Finally Gets the Spotlight in Official Show's New Season | https://www.polygon.com/dnd-dungeon-masters-new-campaign-baldurs-gate-icewind-dale-astarion-laezel/
 - news | Polygon | 2026-12-11 | Nic Cage’s Unnerving 'Silence of the Lambs' Riff Officially Arrives on Netflix | https://www.polygon.com/longlegs-streaming-netflix-nicolas-cage/
@@ -33,8 +52,28 @@
 - news | Polygon | 2026-12-11 | The Game Awards Is in Its Sweep Era | https://www.polygon.com/the-game-awards-goty-sweep-gta-6-clair-obscur/
 - news | Polygon | 2026-12-11 | Honkai Star Rail version 4.8 livestream codes | https://www.polygon.com/honkai-star-rail-version-4-8-livestream-codes-redeem/
 - news | Polygon | 2026-12-11 | All Neighbors and favorite gifts in Petit Planet | https://www.polygon.com/petit-planet-all-neighbors-list-best-favorite-gifts/
+- news | Polygon | 2026-12-11 | Travis Willingham teases the Critical Role movie! | https://www.polygon.com/video/travis-willingham-teases-the-critical-role-movie/
+- news | Polygon | 2026-12-11 | Should you start in the Hexia or Taffeh Galaxy in Petit Planet? | https://www.polygon.com/petit-planet-hexia-taffeh-galaxy-which-to-pick/
+- news | Polygon | 2026-12-11 | Critical Role’s Long-Awaited Video Game Is More Than a Dream: ‘We’re Deep in the Laboratory' | https://www.polygon.com/critical-role-video-game-update-adhoc-studio-dispatch/
+- news | Polygon | 2026-12-11 | GTA 6's Jason and Lucia Dating IRL Rumors Are Getting Harder To Ignore | https://www.polygon.com/gta-6-are-jason-lucia-dating-manni-perez-dylan-rourke-tga-2026/
+- news | Polygon | 2026-12-11 | Pokémon Pokopia 'Delibird's Gift Swap' event guide | https://www.polygon.com/pokemon-pokopia-delibirds-gift-swap-event-christmas-holiday/
+- news | Polygon | 2026-12-11 | Event Habitat Dex and Pokédex list in Pokémon Pokopia | https://www.polygon.com/pokemon-pokopia-event-habitat-dex-pokedex-list-requirements-unlock/
+- news | Polygon | 2026-12-11 | The Game Awards Reveals Traded an Exciting Future for a Glorious Past | https://www.polygon.com/patch-notes-game-awards-2026-reveals-nostalgia/
+- news | Polygon | 2026-12-11 | 25 beginner's tips to thrive in Path of Exile 2 | https://www.polygon.com/path-of-exile-2-poe2-beginners-tips-tricks-guide/
+- news | Polygon | 2026-12-11 | How to trade in Path of Exile 2 | https://www.polygon.com/path-exile-2-guide/492850/trade-how-to-market-sell-value-poe2/
+- news | Polygon | 2026-12-11 | GTA 6 Players Can Officially Get a DSLR Camera In-Game, Here's How | https://www.polygon.com/gta-6-dslr-camera-how-to-get-grand-theft-auto/
 - news | Rolling Stone | 2026-12-11 | The 26 Best Hip-Hop Albums of 2026 | https://www.rollingstone.com/music/music-lists/best-hip-hop-albums-2026-1235671778/
 - news | Rolling Stone | 2026-12-11 | ’NSync Felt ‘Lied to’ When Justin Timberlake Went Solo — And More Takeaways From Docuseries | https://www.rollingstone.com/music/music-features/justin-timberlake-britney-spears-takeaways-docu-series-1235671003/
 - news | Rolling Stone | 2026-12-11 | EJ Jones is Reinterpreting Soul Music for Gen Z, One Viral Hit at a Time | https://www.rollingstone.com/music/music-features/ej-jones-soul-singer-interview-new-music-1235670990/
 - news | Rolling Stone | 2026-12-11 | Hear the Weeknd and Justice’s ‘GTA VI’ Song ‘My Only Vice’ Outside of Vice City | https://www.rollingstone.com/music/music-news/the-weeknd-justice-gta-vi-song-my-only-vice-1235674269/
 - news | Rolling Stone | 2026-12-11 | There’s Already a Documentary About the 2026 Blue Wave | https://www.rollingstone.com/politics/politics-features/2026-blue-wave-documentary-1235673730/
+- news | Rolling Stone | 2026-12-11 | MrBeast Took ‘Beast Games’ to the Colosseum. Some Officials Are Pissed | https://www.rollingstone.com/culture/culture-news/mrbeast-rome-colosseum-1235674247/
+- news | Rolling Stone | 2026-12-11 | See Brandi Carlile Cover the ‘Friends’ Theme Song on ‘NBC 100’ Special | https://www.rollingstone.com/music/music-news/brandi-carlile-covers-friends-theme-ill-be-there-for-you-1235674371/
+- news | Rolling Stone | 2026-12-11 | ‘Secret Level’ Dedicating Season 2 Episode to ‘Pong’ | https://www.rollingstone.com/tv-movies/tv-movie-news/secret-level-season-2-pong-episode-1235674398/
+- news | Rolling Stone | 2026-12-11 | Is Julianne Moore’s ‘Worst’ Performance Her Best Performance Ever? | https://www.rollingstone.com/tv-movies/tv-movie-reviews/julianne-moore-the-debut-review-1235670789/
+- news | Rolling Stone | 2026-12-11 | ‘Today’ Intruder Pleads Guilty to Hate Crime in Craig Melvin Confrontation | https://www.rollingstone.com/tv-movies/tv-movie-news/today-show-intruder-pleads-guilty-1235674444/
+- news | Rolling Stone | 2026-12-11 | Dead Man’s Bones Reflect on Aging on New Ballad ‘Blue Light’ | https://www.rollingstone.com/music/music-news/dead-mans-bones-new-song-blue-light-ryan-gosling-1235674499/
+- news | Rolling Stone | 2026-12-11 | Here’s Where You Can Find Tickets to Ella Langley’s ‘Dandelion’ Tour | https://www.rollingstone.com/product-recommendations/tickets/ella-langley-dandelion-tour-tickets-buy-online-2027-1235568761/
+- news | Rolling Stone | 2026-12-11 | Cher Drops California Conservatorship Bid for Elijah Blue Allman | https://www.rollingstone.com/music/music-news/cher-drops-conservatorship-bid-for-elijah-blue-allman-1235674495/
+- news | Rolling Stone | 2026-12-11 | The Best Computer and Desktop Speakers, Tested | https://www.rollingstone.com/product-recommendations/tech/best-desktop-computer-speakers-1235627254/
+- news | Rolling Stone | 2026-12-11 | The Best Gifts for Siblings, According to a Big Brother & Professional Shopper | https://www.rollingstone.com/product-recommendations/gift-guide/best-christmas-gifts-for-siblings-brothers-sisters-2026-1235674464/

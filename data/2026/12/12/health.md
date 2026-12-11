@@ -1,4 +1,4 @@
-# health — 2026-12-12 (Tokyo) — 37 items
+# health — 2026-12-12 (Tokyo) — 72 items
 # kind | source | published | title | link
 
 - news | Medical Xpress | 2026-12-11 | Confirmed Ebola cases in Democratic Republic of Congo top 13,000: Authorities | https://medicalxpress.com/news/2026-12-ebola-cases-democratic-republic-congo.html
@@ -22,8 +22,40 @@
 - news | Medical Xpress | 2026-12-11 | Slowly digestible diet helps reduce muscle loss in mice with kidney dysfunction | https://medicalxpress.com/news/2026-12-slowly-digestible-diet-muscle-loss.html
 - news | Medical Xpress | 2026-12-11 | Immune system attacks beneficial gut bacteria in IBD patients | https://medicalxpress.com/news/2026-12-immune-beneficial-gut-bacteria-ibd.html
 - news | Medical Xpress | 2026-12-11 | U.S. teens continue to abstain from drug use at historically high levels, annual survey finds | https://medicalxpress.com/news/2026-12-teens-abstain-drug-historically-high.html
+- news | Medical Xpress | 2026-12-11 | Where postpartum care falls short | https://medicalxpress.com/news/2026-12-postpartum-falls-short.html
+- news | Medical Xpress | 2026-12-11 | Certain transplant recipients may benefit from measles immunity screening | https://medicalxpress.com/news/2026-12-transplant-recipients-benefit-measles-immunity.html
+- news | Medical Xpress | 2026-12-11 | FAPI PET outperforms CT in detecting peritoneal tumors in ovarian cancer patients | https://medicalxpress.com/news/2026-12-fapi-pet-outperforms-ct-peritoneal.html
+- news | Medical Xpress | 2026-12-11 | Kidney chip mimics urine flow to reveal signs of polycystic kidney disease | https://medicalxpress.com/news/2026-12-kidney-chip-mimics-urine-reveal.html
+- news | Medical Xpress | 2026-12-11 | How the brain learns without forgetting: A model points to dendritic branches | https://medicalxpress.com/news/2026-12-brain-dendritic.html
+- news | Medical Xpress | 2026-12-11 | Largest number of drinks consumed on a single day serves as a brief tool for identifying alcohol use disorder | https://medicalxpress.com/news/2026-12-largest-consumed-day-tool-alcohol.html
+- news | Medical Xpress | 2026-12-11 | Molecular alterations associated with Alzheimer's disease identified in the blood of people with Down syndrome | https://medicalxpress.com/news/2026-12-molecular-alzheimer-disease-blood-people.html
+- news | Medical Xpress | 2026-12-11 | Offloading memories into technology can delete them from your brain: Why this might help with your to‑do list | https://medicalxpress.com/news/2026-12-offloading-memories-technology-delete-brain.html
+- news | Medical Xpress | 2026-12-11 | A key protein opens new avenues for amyotrophic lateral sclerosis research | https://medicalxpress.com/news/2026-12-key-protein-avenues-amyotrophic-lateral.html
+- news | Medical Xpress | 2026-12-11 | Do babies know how to sleep? Or do we need to teach them? | https://medicalxpress.com/news/2026-12-babies.html
+- news | Medical Xpress | 2026-12-11 | Cellular aging and inflammation may play a role in the loosening of joint prostheses | https://medicalxpress.com/news/2026-12-cellular-aging-inflammation-play-role.html
+- news | Medical Xpress | 2026-12-11 | Whole or skim? The science of milk fat is more complex than we thought | https://medicalxpress.com/news/2026-12-skim-science-fat-complex-thought.html
+- news | Medical Xpress | 2026-12-11 | Strengthening brain connectivity may help people with PTSD move beyond trauma | https://medicalxpress.com/news/2026-12-brain-people-ptsd-trauma.html
+- news | Medical Xpress | 2026-12-11 | From skeletons to seat belts: Metaphors can influence attitudes toward vaccination | https://medicalxpress.com/news/2026-12-skeletons-seat-belts-metaphors-attitudes.html
+- news | Medical Xpress | 2026-12-11 | What listening to Taylor Swift's music can teach us about how to avoid cancer misinformation | https://medicalxpress.com/news/2026-12-taylor-swift-music-cancer-misinformation.html
+- news | Medical Xpress | 2026-12-11 | Dopamine spikes are linked to time feeling shorter | https://medicalxpress.com/news/2026-12-dopamine-spikes-linked-shorter.html
+- news | Medical Xpress | 2026-12-11 | GTA 6: Could video games be helping to normalize steroid use? | https://medicalxpress.com/news/2026-12-gta-video-games-steroid.html
+- news | Medical Xpress | 2026-12-11 | Immune cell clusters may explain success of cancer-fighting viruses for brain tumors | https://medicalxpress.com/news/2026-12-immune-cell-clusters-success-cancer.html
+- news | Medical Xpress | 2026-12-11 | Protein made with trace dietary mineral acts as switch to resolve gut inflammation | https://medicalxpress.com/news/2026-12-protein-dietary-mineral-gut-inflammation.html
+- news | Medical Xpress | 2026-12-11 | Solar geoengineering linked to predicted suicide rate increases | https://medicalxpress.com/news/2026-12-solar-geoengineering-linked-suicide.html
+- news | Medical Xpress | 2026-12-11 | Less binge drinking, higher alcohol death rates: What helps explain the gap for lower-income drinkers? | https://medicalxpress.com/news/2026-12-binge-higher-alcohol-death-gap.html
+- news | Medical Xpress | 2026-12-11 | New clues to chronic lung inflammation in cystic fibrosis point to a possible aerosol treatment | https://medicalxpress.com/news/2026-12-clues-chronic-lung-inflammation-cystic.html
+- news | Medical Xpress | 2026-12-11 | Discovery could prevent harmful artery narrowing after heart surgery | https://medicalxpress.com/news/2026-12-discovery-artery-narrowing-heart-surgery.html
+- news | Medical Xpress | 2026-12-11 | Why Lewy body dementia is more difficult to diagnose in women | https://medicalxpress.com/news/2026-12-lewy-body-dementia-difficult-women.html
+- news | Medical Xpress | 2026-12-11 | Applying aviation lessons to safer AI in medicine | https://medicalxpress.com/news/2026-12-aviation-lessons-safer-ai-medicine.html
+- news | Medical Xpress | 2026-12-11 | Q&A: Researcher discusses statistical methods for studying what health data cannot show directly | https://medicalxpress.com/news/2026-12-qa-discusses-statistical-methods-health.html
+- news | Medical Xpress | 2026-12-11 | High school senior uncovers hidden bias in AI models for brain cancer | https://medicalxpress.com/news/2026-12-high-school-senior-uncovers-hidden.html
+- news | Medical Xpress | 2026-12-11 | Kansas law enforcement faces challenges in responding to substance use disorder | https://medicalxpress.com/news/2026-12-kansas-law-substance-disorder.html
+- news | Medical Xpress | 2026-12-11 | 3 in 4 US adults agree that flu shots protect against severe influenza | https://medicalxpress.com/news/2026-12-adults-flu-shots-severe-influenza.html
+- news | Medical Xpress | 2026-12-11 | Neurology academy creates guidance designed to regain trust in science, medicine | https://medicalxpress.com/news/2026-12-neurology-academy-guidance-regain-science.html
 - journal | Nature Medicine | 2026-12-11 | Author Correction: Immune impacts of fire smoke exposure | https://www.nature.com/articles/s41591-026-04840-6
 - journal | Nature Medicine | 2026-12-11 | Accuracy and clinical utility of near-point-of-care blood tests for predicting incident tuberculosis in exposed contacts in high-burden settings | https://www.nature.com/articles/s41591-026-04766-z
+- journal | Nature Medicine | 2026-12-11 | Delivering on the promise of cancer vaccines | https://www.nature.com/articles/s41591-026-04827-3
+- journal | Nature Medicine | 2026-12-11 | Multiomic determinants of adjuvant abemaciclib benefit in HR+, HER2− early breast cancer in the monarchE trial | https://www.nature.com/articles/s41591-026-04841-5
 - news | STAT News | 2026-12-11 | Scientists are plotting a post-Trump comeback. Can they agree on their own ‘Project 2029’? | https://www.statnews.com/2026/12/11/project-2029-science-policy-reform-plan-under-development/?utm_campaign=rss
 - news | STAT News | 2026-12-11 | Opinion: Proposed changes to hypermobile Ehlers-Danlos syndrome diagnosis are another slap in the face to patients | https://www.statnews.com/2026/12/11/hypermobile-ehlers-danlos-syndrome-heds-rename-research-advocacy/?utm_campaign=rss
 - news | STAT News | 2026-12-11 | Opinion: The EPA is abdicating its responsibility to protect children from toxic exposures | https://www.statnews.com/2026/12/11/epa-childrens-health-parents-pollution-policy/?utm_campaign=rss
@@ -34,6 +66,9 @@
 - news | STAT News | 2026-12-11 | A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future | https://www.statnews.com/2026/12/11/novartis-ceo-vas-narasimhan-interview-readout-loud-podcast/?utm_campaign=rss
 - news | STAT News | 2026-12-11 | STAT+: Pharmalittle: We’re reading about U.K. pharma rebates, Novo Nordisk leadership changes, and more | https://www.statnews.com/pharmalot/2026/12/11/uk-pharma-rebates-novo-nordisk-leadership-changes/?utm_campaign=rss
 - news | STAT News | 2026-12-11 | STAT+: Up and down the ladder: The latest comings and goings | https://www.statnews.com/pharmalot/2026/12/11/pharma-biotech-up-down-the-ladder-jobs/?utm_campaign=rss
+- news | STAT News | 2026-12-11 | STAT+: BioNTech’s deal with founders’ new startup falls apart | https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/?utm_campaign=rss
+- news | STAT News | 2026-12-11 | STAT+: NIH to study Ozempic as long Covid treatment | https://www.statnews.com/2026/12/11/biotech-news-nih-will-study-ozempic-as-long-covid-treatment/?utm_campaign=rss
+- news | STAT News | 2026-12-11 | CDC measles death tally now matches what’s been reported by states | https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss
 - news | ScienceDaily top health | 2026-12-11 | This simple weekly habit is linked to up to 67% lower dementia risk | https://www.sciencedaily.com/releases/2026/12/261209060303.htm
 - news | ScienceDaily top health | 2026-12-11 | A seemingly obvious way to reverse cognitive decline just failed a major test | https://www.sciencedaily.com/releases/2026/12/261209060246.htm
 - news | ScienceDaily top health | 2026-12-11 | A simple pill could dramatically improve recovery after a stroke | https://www.sciencedaily.com/releases/2026/12/261209060232.htm

@@ -1,17 +1,28 @@
-# science — 2026-12-12 (Tokyo) — 41 items
+# science — 2026-12-12 (Tokyo) — 107 items
 # kind | source | published | title | link
 
+- institute | MIT News (research) | 2026-12-11 | From Earth, a new view of the universe | https://news.mit.edu/2026/from-earth-new-view-of-universe-1211
 - journal | Nature | 2026-12-11 | Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes | https://www.nature.com/articles/d41586-026-03914-2
 - journal | Nature | 2026-12-11 | The last famous astronaut | https://www.nature.com/articles/d41586-026-03530-0
 - journal | Nature | 2026-12-11 | ‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming | https://www.nature.com/articles/d41586-026-04061-4
+- journal | Nature | 2026-12-11 | Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide | https://www.nature.com/articles/s41586-026-11528-x
+- journal | Nature | 2026-12-11 | How humpback whales beat the heat in tropical waters | https://www.nature.com/articles/d41586-026-03995-z
+- journal | Nature | 2026-12-11 | Briefing Chat: Live from the world’s biggest AI conference | https://www.nature.com/articles/d41586-026-04071-2
+- journal | Nature | 2026-12-11 | Surge in delayed grant renewals at NIH linked to political screening | https://www.nature.com/articles/d41586-026-04062-3
+- journal | Nature | 2026-12-11 | Tracking microplastics in wild ecosystems | https://www.nature.com/articles/d41586-026-03691-y
 - journal | Nature Communications | 2026-12-11 | Reciprocal dependence between heterochromatic silencing factors promotes pollen germination under heat stress | https://www.nature.com/articles/s41467-026-80446-3
 - journal | Nature Communications | 2026-12-11 | Rptor /mTORC1 controls cortical size and promotes postnatal cell-type-specific neuronal survival | https://www.nature.com/articles/s41467-026-80500-0
 - journal | Nature Communications | 2026-12-11 | Human iPSC models reveal APOE4 -induced microglial remodeling and extracellular vesicle dysregulation in AD pathogenesis | https://www.nature.com/articles/s41467-026-80651-0
 - journal | Nature Communications | 2026-12-11 | Scalable intensification of CO 2 -to-methanol conversion in polymeric membrane reactors | https://www.nature.com/articles/s41467-026-80449-0
 - journal | Nature Communications | 2026-12-11 | Non-perturbative THz nonlinearities unlock symmetry-forbidden harmonic generation | https://www.nature.com/articles/s41467-026-79974-9
+- journal | Nature Communications | 2026-12-11 | Effects of iron combined with prebiotics or lactoferrin on anaemia and the gut microbiome in Kenyan infants: a randomized controlled trial | https://www.nature.com/articles/s41467-026-80092-9
+- journal | Nature Communications | 2026-12-11 | Capacitive hysteresis in (Bi 0.5 Na 0.5 )TiO 3 -based relaxor ferroelectric ceramics | https://www.nature.com/articles/s41467-026-80149-9
 - news | New Scientist | 2026-12-11 | Royal Society winner Kit Chapman on what the alchemists did for science | https://www.newscientist.com/article/2604043-royal-society-winner-kit-chapman-on-what-the-alchemists-did-for-science/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-11 | Negligence or cover up? Solving the mystery of Europe’s missing supernova | https://www.newscientist.com/article/2590719-negligence-or-cover-up-solving-the-mystery-of-europes-missing-supernova/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-11 | Could Dune’s thousand-year religious propaganda programme ever really work? | https://www.newscientist.com/article/2604050-the-real-world-precedents-of-dunes-bene-gesserit-religious-propaganda-programme/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-11 | Fusion reactor in China smashes duration power record | https://www.newscientist.com/article/2603880-fusion-reactor-in-china-smashes-duration-power-record/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-11 | Rare mutation in man with exceptional memory boosts recall when engineered into mice | https://www.newscientist.com/article/2604124-rare-mutation-in-man-with-exceptional-memory-boosts-recall-when-engineered-into-mice/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-11 | Over-exercising may accelerate ageing across multiple organs | https://www.newscientist.com/article/2604139-over-exercising-may-accelerate-ageing-across-multiple-organs/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | Phys.org | 2026-12-11 | El Niño remains dangerous, but meteorologists are split on whether it's strongest on record | https://phys.org/news/2026-12-el-nio-dangerous-meteorologists-strongest.html
 - news | Phys.org | 2026-12-11 | In rare cosmic pairing, a white dwarf's companion was likely a brown dwarf from the start | https://phys.org/news/2026-12-rare-cosmic-pairing-white-dwarf.html
 - news | Phys.org | 2026-12-11 | A chemical strategy for controlling magnetic orientation in solid-state materials | https://phys.org/news/2026-12-chemical-strategy-magnetic-solid-state.html
@@ -36,6 +47,61 @@
 - news | Phys.org | 2026-12-11 | Particle accelerator test points to simpler cooling for future machines | https://phys.org/news/2026-12-particle-simpler-cooling-future-machines.html
 - news | Phys.org | 2026-12-11 | Forget the light bulb moment: Study shows why great ideas are built through trial and error | https://phys.org/news/2026-12-bulb-moment-great-ideas-built.html
 - news | Phys.org | 2026-12-11 | Two-faced 'Janus' gel helps zinc batteries last longer by keeping water where it helps | https://phys.org/news/2026-12-janus-gel-zinc-batteries-longer.html
+- news | Phys.org | 2026-12-11 | A severe heat wave—and more bleaching—likely for the Great Barrier Reef | https://phys.org/news/2026-12-severe-great-barrier-reef.html
+- news | Phys.org | 2026-12-11 | Tracing the ocean's energy reveals clues about climate modeling discrepancy | https://phys.org/news/2026-12-ocean-energy-reveals-clues-climate.html
+- news | Phys.org | 2026-12-11 | Surface reaction explains why olivine locks away CO₂ faster than models predicted | https://phys.org/news/2026-12-surface-reaction-olivine-faster.html
+- news | Phys.org | 2026-12-11 | How to respond to your child's meltdown in public | https://phys.org/news/2026-12-child-meltdown.html
+- news | Phys.org | 2026-12-11 | Why do meteor showers happen at the same time every year? | https://phys.org/news/2026-12-meteor-showers-year.html
+- news | Phys.org | 2026-12-11 | Can kids learn about democracy and citizenship at school? Insights from Liberia on what's possible | https://phys.org/news/2026-12-kids-democracy-citizenship-school-insights.html
+- news | Phys.org | 2026-12-11 | Why some billionaires promise to give it all—or nearly all—away | https://phys.org/news/2026-12-billionaires.html
+- news | Phys.org | 2026-12-11 | Once mistaken for fungi, buried loaves reveal Indigenous breadmaking in the Amazon rainforest | https://phys.org/news/2026-12-mistaken-fungi-loaves-reveal-indigenous.html
+- news | Phys.org | 2026-12-11 | 25 years of Italian data reveal how local terrain shapes climate extremes | https://phys.org/news/2026-12-years-italian-reveal-local-terrain.html
+- news | Phys.org | 2026-12-11 | Older LGBTQ+ people face twice the risk of abuse—prevention should be a priority | https://phys.org/news/2026-12-older-lgbtq-people-abuse-priority.html
+- news | Phys.org | 2026-12-11 | Mass atrocities don't just happen—this new model shows which countries are most at risk | https://phys.org/news/2026-12-mass-atrocities-dont-countries.html
+- news | Phys.org | 2026-12-11 | A single genetic difference influences how female prairie voles respond to strangers | https://phys.org/news/2026-12-genetic-difference-female-prairie-voles.html
+- news | Phys.org | 2026-12-11 | How does bird flu spread to mammals? A molecular clue to how new variants emerge | https://phys.org/news/2026-12-bird-flu-mammals-molecular-clue.html
+- news | Phys.org | 2026-12-11 | Shifts in airflow sculpt dunes and skins in drying droplets | https://phys.org/news/2026-12-shifts-airflow-sculpt-dunes-skins.html
+- news | Phys.org | 2026-12-11 | Changing behavior: Experience matters more than intention | https://phys.org/news/2026-12-behavior-intention.html
+- news | Phys.org | 2026-12-11 | First estimates reveal how much warming could push Antarctica's largest ice shelves past tipping points | https://phys.org/news/2026-12-reveal-antarctica-largest-ice-shelves.html
+- news | Phys.org | 2026-12-11 | Jordan Peterson linked casual sex to dark personality traits—psychologists assess the claim | https://phys.org/news/2026-12-jordan-peterson-linked-casual-sex.html
+- news | Phys.org | 2026-12-11 | Wild worms reveal how collective behavior evolves | https://phys.org/news/2026-12-wild-worms-reveal-behavior-evolves.html
+- news | Phys.org | 2026-12-11 | Conducting DNA 'crash tests' reveals new transcriptional mechanisms | https://phys.org/news/2026-12-dna-reveals-transcriptional-mechanisms.html
+- news | Phys.org | 2026-12-11 | Survey finds high levels of ammonia, phosphates and nitrates across streams in Cambridge | https://phys.org/news/2026-12-survey-high-ammonia-phosphates-nitrates.html
+- news | Phys.org | 2026-12-11 | A narrow view of technology risks overlooking valuable skills | https://phys.org/news/2026-12-narrow-view-technology-overlooking-valuable.html
+- news | Phys.org | 2026-12-11 | Pressure pushes nickelate superconductivity close to liquid nitrogen's boiling point | https://phys.org/news/2026-12-pressure-nickelate-superconductivity-liquid-nitrogen.html
+- news | Phys.org | 2026-12-11 | Hornbills swallow fruit other birds can't, helping Asia's tropical forests regrow | https://phys.org/news/2026-12-hornbills-swallow-fruit-birds-asia.html
+- news | Phys.org | 2026-12-11 | Mars can help us better understand how the Earth's atmosphere functions | https://phys.org/news/2026-12-mars-earth-atmosphere-functions.html
+- news | Phys.org | 2026-12-11 | Children grow up in an unequal world—and that leaves its mark | https://phys.org/news/2026-12-children-unequal-world.html
+- news | Phys.org | 2026-12-11 | Ancient toothed whale fossil reveals new clues to how dolphins evolved | https://phys.org/news/2026-12-ancient-toothed-whale-fossil-reveals.html
+- news | Phys.org | 2026-12-11 | In Ghana, canoes double as ocean observatories | https://phys.org/news/2026-12-ghana-canoes-ocean-observatories.html
+- news | Phys.org | 2026-12-11 | Chaotic quantum systems could make the most precise stopwatches | https://phys.org/news/2026-12-chaotic-quantum-precise-stopwatches.html
+- news | Phys.org | 2026-12-11 | Electrons gain a speed limit as simulated graphene cools below 10 kelvin | https://phys.org/news/2026-12-electrons-gain-limit-simulated-graphene.html
+- news | Phys.org | 2026-12-11 | Antiferromagnetic orders show distinct ultrafast spin dynamics under laser excitation | https://phys.org/news/2026-12-antiferromagnetic-distinct-ultrafast-dynamics-laser.html
+- news | Quanta Magazine | 2026-12-11 | The AI Avalanche Continues to Sweep Over Math | https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/
+- news | Science (news) | 2026-12-11 | The early evolution of flight took a twisty path | https://www.science.org/content/article/early-evolution-flight-took-twisty-path
+- news | Science (news) | 2026-12-11 | Trigger for Earth’s greatest mass extinction may be buried in the mantle | https://www.science.org/content/article/trigger-earth-s-greatest-mass-extinction-may-be-buried-mantle
+- news | Science (news) | 2026-12-11 | DNA hidden in stalagmite may lead to new way to date ancient genetic material | https://www.science.org/content/article/dna-hidden-stalagmite-may-lead-new-way-date-ancient-genetic-material
+- journal | Science Advances | 2026-12-11 | Selenoprotein W promotes Rac1-mTOR–dependent cyclooxygenase-1 expression in macrophages during resolution of inflammation | https://www.science.org/doi/abs/10.1126/sciadv.adw8641?af=R
+- journal | Science Advances | 2026-12-11 | Regulation of plasma membrane tension through hydrostatic pressure and actin protrusion forces | https://www.science.org/doi/abs/10.1126/sciadv.adx9258?af=R
+- journal | Science Advances | 2026-12-11 | Spatial proteomics reveals mechanisms of cell-intrinsic tryptophan metabolism controlling ovarian cancer survival | https://www.science.org/doi/abs/10.1126/sciadv.aeb7781?af=R
+- journal | Science Advances | 2026-12-11 | A stable coin-sized helicopter design with sufficient lift for autonomy | https://www.science.org/doi/abs/10.1126/sciadv.aed1031?af=R
+- journal | Science Advances | 2026-12-11 | Neo-interaction of mutant KRAS with Janus kinase 1 | https://www.science.org/doi/abs/10.1126/sciadv.aed7152?af=R
+- journal | Science Advances | 2026-12-11 | Turbulence weakens aerosol-size effects on cloud droplet size distribution and optical properties | https://www.science.org/doi/abs/10.1126/sciadv.aee9858?af=R
+- journal | Science Advances | 2026-12-11 | Converting coherence into work with a cyclic quantum engine | https://www.science.org/doi/abs/10.1126/sciadv.aef9880?af=R
+- journal | Science Advances | 2026-12-11 | Physical context shapes morphogen patterning in human neuroepithelial organoids | https://www.science.org/doi/abs/10.1126/sciadv.aeg4680?af=R
+- journal | Science Advances | 2026-12-11 | Evidence for natural selection shaping the evolution of collective behavior among global Caenorhabditis elegans populations | https://www.science.org/doi/abs/10.1126/sciadv.aeg7656?af=R
+- journal | Science Advances | 2026-12-11 | Intensified intramonthly-scale thermal volatility in lakes | https://www.science.org/doi/abs/10.1126/sciadv.aeg7799?af=R
+- journal | Science Advances | 2026-12-11 | A data-driven framework for rethinking global biodiversity hotspots | https://www.science.org/doi/abs/10.1126/sciadv.aeg8389?af=R
+- journal | Science Advances | 2026-12-11 | Wearable-informed generative digital avatars predict task-conditioned post-stroke locomotion | https://www.science.org/doi/abs/10.1126/sciadv.aeh3739?af=R
+- journal | Science Advances | 2026-12-11 | The gluconeogenic enzyme PCK1 promotes tumor growth by suppressing oxidative stress through Nrf2 up-regulation | https://www.science.org/doi/abs/10.1126/sciadv.aeh6231?af=R
+- journal | Science Advances | 2026-12-11 | Wireless pericellular electrostimulation promotes spinal cord regeneration via a cell-adaptable magnetoelectric hydrogel biointerface | https://www.science.org/doi/abs/10.1126/sciadv.aeh7110?af=R
+- journal | Science Advances | 2026-12-11 | Early multisource ancestry formation in the Himalayas revealed by ancient genomes from Ladakh | https://www.science.org/doi/abs/10.1126/sciadv.aeh9008?af=R
+- journal | Science Advances | 2026-12-11 | Transcription termination safeguards quiescent chromatin for faithful cell-cycle reentry | https://www.science.org/doi/abs/10.1126/sciadv.aei0720?af=R
+- journal | Science Advances | 2026-12-11 | Single-cell atlas of basal and learning-induced transcriptional dynamics underlying hippocampal aging and memory decline | https://www.science.org/doi/abs/10.1126/sciadv.aei2799?af=R
+- journal | Science Advances | 2026-12-11 | Reconfigurable single-ring photonic molecule on lithium niobate | https://www.science.org/doi/abs/10.1126/sciadv.aei7986?af=R
+- journal | Science Advances | 2026-12-11 | A new class of high-power high-brightness vacuum-ultraviolet lasers between 100 and 150 nm | https://www.science.org/doi/abs/10.1126/sciadv.aei9798?af=R
+- journal | Science Advances | 2026-12-11 | CD1a-mediated presentation of canonical microbial peptides to T cells | https://www.science.org/doi/abs/10.1126/sciadv.aej2373?af=R
+- journal | Science Advances | 2026-12-11 | Extracellular salicylic acid activates immune signaling through cell-surface receptors | https://www.science.org/doi/abs/10.1126/sciadv.aej3565?af=R
 - news | ScienceDaily top science | 2026-12-11 | The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour | https://www.sciencedaily.com/releases/2026/12/261210215139.htm
 - news | ScienceDaily top science | 2026-12-11 | Earth may owe its existence to giant magnetic storms on dying stars | https://www.sciencedaily.com/releases/2026/12/261210215145.htm
 - news | ScienceDaily top science | 2026-12-11 | AI beats humans at creative writing but has one surprising weakness | https://www.sciencedaily.com/releases/2026/12/261209235637.htm

@@ -1,10 +1,10 @@
 # Candidates — 2026-12-12 (Tokyo) — last 24h
-# 1894 items collected, 1850 after mutes, 1701 distinct stories; top stories per section below.
+# 2154 items collected, 2104 after mutes, 1937 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (265 stories)
+## world (280 stories)
 - 18.5 | news | 10 sources: CNBC Top News; Al Jazeera; France 24; The Guardian World +6 | 2026-12-11 | Gadi Eisenkot becomes Israel’s prime minister, unseating Benjamin Netanyahu | https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu
   > Gadi Eisenkot, a retired general, became Israel's new prime minister Thursday after winning a narrow confidence vote in parliament to form a new government, sending Benjamin Netanyahu into the opposition and disbanding the most nationalist government in Israeli history. Eisenkot told a sometimes raucous parliament he would “heal the wounds” at home and abroad after years of turmoil. He must lead…
   also: https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html https://www.aljazeera.com/video/newsfeed/2026/12/11/palestinians-in-gaza-sceptical-of-change-under-new-pm-eisenkot?traffic_source=rss
@@ -57,17 +57,17 @@
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-02 | Bank of Japan Accounts (November 30) | https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm
   also: https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261120.htm
 
-## markets (146 stories)
+## markets (148 stories)
 - 6.5 | news | 2 sources: CNBC Top News; The Verge | 2026-12-10 | Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling | https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing
   > Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will "retain ownership" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. "Had […]
-  also: https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html
+  also: https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html
+- 6.0 | news | 3 sources: CNBC Top News; MarketWatch Top Stories; Techmeme | 2026-12-11 | Anthropic co-founder and Chief Compute Officer Tom Brown says he and his wife will give their personal Anthropic shares to ~20M US children via Trump Accounts (Axios) | https://www.techmeme.com/261211/p25#a261211p25
+  > Axios : Anthropic co-founder and Chief Compute Officer Tom Brown says he and his wife will give their personal Anthropic shares to ~20M US children via Trump Accounts — Anthropic co-founder and chief compute officer Tom Brown and his wife will gift their personal Anthropic shares to some 20 million American children via Trump Accounts.
+  also: https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html https://www.marketwatch.com/story/millions-of-anthropic-shares-are-set-to-land-in-trump-accounts-following-spacexs-lead-d9a58258?mod=mw_rss_topstories
 - 5.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-10 | A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction | https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories
   > Nscale announced it would be delaying construction of a major data center in West Virginia.
 - 5.0 | news | 1 sources: CNBC Top News | 2026-12-10 | White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing | https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html
   > Newly obtained correspondence shows the White House refusing to provide Fed Governor Lisa Cook with relevant evidence ahead of her Monday hearing.
-- 4.5 | news | 2 sources: CNBC Top News; MarketWatch Top Stories | 2026-12-11 | Millions of Anthropic shares are set to land in ‘Trump accounts,’ following SpaceX’s lead | https://www.marketwatch.com/story/millions-of-anthropic-shares-are-set-to-land-in-trump-accounts-following-spacexs-lead-d9a58258?mod=mw_rss_topstories
-  > Anthropic co-founder Tom Brown said he and his wife would give some of their stock to nearly 20 million American children through the tax-deferred investment accounts.
-  also: https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html
 - 4.5 | news | 2 sources: MarketWatch Top Stories; TechCrunch | 2026-12-10 | Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more | https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories
   > Huang’s prepared remarks for House appearance reveal plans for a system that “would have addressed the diversion concerns raised about Megaspeed” had they been in place earlier.
   also: https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/
@@ -76,12 +76,12 @@
 - 4.0 | official | 1 sources: Federal Reserve press releases | 2026-12-11 | Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank | https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm
 - 4.0 | news | 1 sources: WSJ Markets | 2026-12-11 | Yen Hovers Above 161 as Katayama Reiterates FX Stance | https://www.wsj.com/finance/currencies/japan-might-tap-fed-facility-to-defend-yen-e9c942d6?mod=rss_markets_main
   > The yen is little moved after the latest comments from Japanese Finance Minister Katayama, who reiterated that Tokyo is ready to intervene when needed.
-- 3.0 | news | 1 sources: CNBC Top News | 2026-12-11 | Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says | https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html
-  > House Intelligence Committee member Rep. Josh Gottheimer said he was concerned about Nvidia's chips being in compliance with U.S. export controls.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-11 | Jim Cramer's top 10 things to watch in the stock market Friday | https://www.cnbc.com/investingclub/2026/12/11/jim-cramers-top-10-things-to-watch-in-the-stock-market-friday.html
   > Futures mixed this morning after the S&P 500 and Nasdaq each sank more than 3% yesterday.
+- 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-11 | Trump Media’s shareholders are about to vote on its fusion merger. Democrats are gearing up to scrutinize the deal. | https://www.marketwatch.com/story/trump-medias-shareholders-are-about-to-vote-on-its-fusion-merger-democrats-are-gearing-up-to-scrutinize-the-deal-a153f104?mod=mw_rss_topstories
+  > Truth Social’s parent company on Monday will hold a shareholder vote on a merger with a nuclear-fusion company.
 
-## tech (256 stories)
+## tech (267 stories)
 - 7.0 | news | 3 sources: The Verge; Variety; Al Jazeera | 2026-12-11 | Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’ | https://variety.com/2026/gaming/news/xbox-responds-big-walk-boycott-game-awards-1236972256/
   > Xbox owner Microsoft has responded to a call for a boycott against the company, which was made by a developer behind hit indie game “Big Walk” during an acceptance speech at The Game Awards Thursday. “We respect the right of creators and players to express their views,” a Microsoft spokesperson said in a statement to […]
   also: https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards https://www.aljazeera.com/video/newsfeed/2026/12/11/free-palestine-gaming-award-winner-calls-for-xbox-boycott?traffic_source=rss
@@ -116,9 +116,11 @@
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-11 | Prompt2Fly: An LLM and Vision-Language Behavior Tree Framework for Autonomous Aerial Transportation | https://arxiv.org/abs/2612.15907
   > Aerial robots are versatile platforms for efficient package transportation in safety-critical scenarios, but reliable long-horizon mission execution requires…
 
-## science (149 stories)
+## science (210 stories)
 - 4.5 | journal | 1 sources: Nature | 2026-12-11 | ‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming | https://www.nature.com/articles/d41586-026-04061-4
   > Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04061-4 Anthropic’s chief scientist Jared Kaplan talks about the company’s focus on biomedical research — and how the firm never planned to ‘solve’ mathematics.
+- 4.5 | journal | 1 sources: Science Advances | 2026-12-11 | Single-cell atlas of basal and learning-induced transcriptional dynamics underlying hippocampal aging and memory decline | https://www.science.org/doi/abs/10.1126/sciadv.aei2799?af=R
+  > Science Advances, Volume 12, Issue 50, December 2026.
 - 4.5 | journal | 1 sources: Nature | 2026-12-10 | What’s a Nobel prize really worth? | https://www.nature.com/articles/d41586-026-03850-1
   > Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03850-1 Inflation, taxation and adjustments by the Nobel Foundation mean that science’s most famous prize is not always as valuable as it seems.
 - 4.5 | journal | 1 sources: Nature | 2026-12-10 | Brains co-opted by cancer can unleash damage across the body | https://www.nature.com/articles/d41586-026-04009-8
@@ -126,18 +128,17 @@
 - 4.5 | journal | 1 sources: Nature Communications | 2026-12-11 | ER fusogens maintain membrane reservoir to ensure brain function | https://www.nature.com/articles/s41467-026-80142-2
   > Nature Communications, Published online: 11 December 2026; doi:10.1038/s41467-026-80142-2 Why would the endoplasmic reticulum (ER) need to become a web of membranes? Hu and colleagues report that the ER fusogen ATL, by generating the network, allows lipid synthesis sufficient to support cerebellar development and synaptic transmission.
   also: https://www.nature.com/articles/s41467-026-80304-2
+- 4.0 | news | 3 sources: Phys.org; Mashable; Al Jazeera | 2026-12-11 | Baby monkey Punch, global internet sensation, dies in Japan | https://phys.org/news/2026-12-baby-monkey-global-internet-sensation.html
+  > Punch, a Japanese baby monkey who became a global online sensation for clutching a soft toy, has died, officials said Friday.
+  also: https://mashable.com/life/punch-the-monkey-died https://www.aljazeera.com/video/newsfeed/2026/12/11/punch-the-monkey-dies-in-japanese-zoo?traffic_source=rss
+- 4.0 | institute | 1 sources: MIT News (research) | 2026-12-11 | From Earth, a new view of the universe | https://news.mit.edu/2026/from-earth-new-view-of-universe-1211
+  > With National Science Foundation support, MIT researchers are adapting fusion experiments to investigate stellar reactions and improve understanding of how…
 - 4.0 | news | 1 sources: Phys.org | 2026-12-10 | Heat waves cause billions in economic damage—much of it out of sight | https://phys.org/news/2026-12-billions-economic-sight.html
-  > Flooded homes, collapsed bridges and damaged roads provide some of the most dramatic images of extreme weather. But some of the most devastating consequences of climate change are less visible, occurring inside our buildings, across our infrastructure and, increasingly, through the loss of human life.
+  > Flooded homes, collapsed bridges and damaged roads provide some of the most dramatic images of extreme weather. But some of the most devastating consequences…
 - 3.0 | news | 1 sources: ScienceDaily top science | 2026-12-11 | The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour | https://www.sciencedaily.com/releases/2026/12/261210215139.htm
   > The Geminid meteor shower is set to light up the night sky on December 13–14, with up to 50 meteors per hour and little interference from the Moon. Unlike most…
 - 3.0 | news | 1 sources: ScienceDaily top science | 2026-12-11 | Cannabis may be ruining your sleep without you even realizing it | https://www.sciencedaily.com/releases/2026/12/261209235648.htm
   > Cannabis may be doing more harm than good for sleep, according to a decades-long study that linked marijuana use to more fragmented and less efficient sleep.…
-- 3.0 | news | 1 sources: Phys.org | 2026-12-11 | Two-faced 'Janus' gel helps zinc batteries last longer by keeping water where it helps | https://phys.org/news/2026-12-janus-gel-zinc-batteries-longer.html
-  > Water has two faces inside a battery. At the cathode (+), it acts as a "tonic" that boosts performance, but at the anode (−), it becomes a "poison" that eats…
-- 3.0 | news | 1 sources: Phys.org | 2026-12-11 | Rock patterns on moon reveal hidden history, scientists find | https://phys.org/news/2026-12-patterns-moon-reveal-hidden-history.html
-  > NASA scientists studied how rocks are distributed across the moon's nearside lava plains to figure out what that pattern could reveal about a region's geologic…
-- 3.0 | news | 1 sources: Phys.org | 2026-12-11 | Japanese pickle waste has probiotic effects on broiler chicks | https://phys.org/news/2026-12-japanese-pickle-probiotic-effects-broiler.html
-  > Broiler chicks fed commercial chicken feed supplemented with 1% Hiroshimana old pickle (HOP) consume less feed but gain about as much weight as chicks fed…
 
 ## physics (85 stories)
 - 4.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-11 | QuantumBenchPhase: A quantum simulation and benchmarking library for generating phase diagrams | https://arxiv.org/abs/2612.15933
@@ -161,24 +162,26 @@
 - 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-11 | Quantification of ionic losses in perovskite solar cells by experimentally determining the "ion-free" voltage | https://arxiv.org/abs/2612.16765
   > Lead halide perovskites are mixed ionic-electronic conductors, and their mobile ions remain a critical concern for the development of commercial perovskite solar cells (PSCs). Ionic accumulation is often considered to play an important role when analyzing the source of power conversion efficiency (PCE) losses, either initially after fabrication or with degradation during operation, and device…
 
-## biology (59 stories)
+## biology (92 stories)
 - 6.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-10 | A modular wearable platform for simultaneous biochemical, biophotonic, and bioelectronic sensing | https://www.biorxiv.org/content/10.64898/2026.12.08.772381v1?rss=1
   > Multimodal sensing is necessary for wearable health research, but designing dedicated electronics, hardware and software for each study repeatedly consumes researchers' resources. One modular platform solves this problem. Here we report Mentaid v2, a wearable platform that combines biochemical, biophotonic and bioelectronic sensing for health applications. Its 40 mm by 40 mm battery-powered…
+- 4.5 | journal | 1 sources: eLife | 2026-12-11 | A quantitative framework dissects collective heat avoidance in Drosophila melanogaster | https://elifesciences.org/articles/108515
+  > Understanding how animals rely on sensory cues to navigate their world is essential to both neuroscience and the design of bio-inspired robots. Here, we investigate heat avoidance in Drosophila by combining a two-choice, temperature-controlled arena with deep-learning-based multi-fly tracking and statistical, machine-learning, and computational modeling tools. By decomposing avoidance behavior…
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-11 | CRISPR-Mediated Allele-Selective Excision of Mutant HTT in Huntington's Disease | https://www.biorxiv.org/content/10.64898/2026.12.09.772545v1?rss=1
   > Huntington's disease (HD) is caused by a polyglutamine (CAG) repeat expansion in the HTT gene, and affected individuals are nearly always heterozygous. Wild-type huntingtin is required for axonal transport, autophagy, transcriptional regulation, and BDNF production, so a therapy that lowers both alleles risks removing an essential protein. Mutant allele-selective editing strategies avoid that…
-- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-10 | A testosterone regulated gene program sets neuronal excitable states | https://www.biorxiv.org/content/10.64898/2026.12.08.772073v1?rss=1
-  > The steroid hormone testosterone modulates behavior and mood, and is neuroprotective. It signals directly through androgen receptor (AR), as well as indirectly through estrogen receptor alpha (ER), following its enzymatic conversion to 17{beta}-estradiol. AR and ER are hormone-regulated transcription factors, yet the genes regulated by testosterone in the brain remain largely uncharacterized.…
-- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-10 | Modulation of low repeat timing-dependent LTP at CA1 pyramidal cell synapses by endogenously released catecholamines along the longitudinal axis of the mouse hippocampus | https://www.biorxiv.org/content/10.64898/2026.12.08.772284v1?rss=1
-  > Dopamine shapes reward and punishment induced learning in the mammalian brain and regulates LTP at Schaffer collateral-CA1 synapses of the hippocampus that is involved in these learning processes. Spike timing-dependent plasticity (STDP) paradigms at SC-CA1 synapses are due to their short duration and action potential firing patterns considered as physiological stimulus for the induction of…
-- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-10 | A Spinal Circuit Safeguarding Urinary Continence | https://www.biorxiv.org/content/10.64898/2026.12.08.772205v1?rss=1
-  > Urinary continence is actively maintained: as the bladder fills, spinal circuits must prevent leakage until brain centers initiate voiding. The identity of the spinal neurons that safeguard continence remains unknown. Here we generated an atlas of cell types and neuronal subtypes in the lumbosacral spinal cord, a region that controls bladder, bowel, and sexual function. By integrating this atlas…
-- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-10 | In vivo transcytosis reporter validates protein shuttle transport across the blood-brain barrier | https://www.biorxiv.org/content/10.64898/2026.12.08.771314v1?rss=1
-  > Background Validation of transcytosis across the blood-brain barrier (BBB) requires evidence of brain exposure after peripheral administration in vivo.…
+- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-11 | Brain state-dependent reorganization of cortex-wide tactile responses in Shank3 mutant mice | https://www.biorxiv.org/content/10.64898/2026.12.10.772831v1?rss=1
+  > Individuals with autism spectrum disorder (ASD) can be either over- or under-responsive to touch, yet the neural basis of this heterogeneity is poorly understood. Tactile symptoms are particularly common in Phelan-McDermid syndrome (PMS), caused by haploinsufficiency of the synaptic gene SHANK3.Studies in Shank3-mutant mice have focused on local cortical circuits, leaving cortex-wide dynamics and…
+- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-11 | Brain-intrinsic innate inflammation engages glia but spares neuronal excitability | https://www.biorxiv.org/content/10.64898/2026.12.09.772537v1?rss=1
+  > Inflammation is widely held to promote seizures, but in vivo the brain's own innate immune response is intertwined with signals from the circulation, so whether this response can alter neuronal excitability by itself is unknown. Here we isolated this intrinsic response in mouse hippocampal slice cultures, which retain their resident glia but lack blood flow and circulating immune cells, by…
+- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-11 | Altered neural connectivity of phonatory and articulatory control during speech in Parkinson's disease | https://www.biorxiv.org/content/10.64898/2026.12.10.772869v1?rss=1
+  > Background: Parkinson's disease disrupts auditory-motor integration during speech. Behavioral studies suggest phonatory and articulatory control are impaired…
 
-## health (165 stories)
+## health (199 stories)
 - 6.5 | news | 2 sources: Medical Xpress; Al Jazeera | 2026-12-11 | Confirmed Ebola cases in Democratic Republic of Congo top 13,000: Authorities | https://medicalxpress.com/news/2026-12-ebola-cases-democratic-republic-congo.html
   > The worst Ebola outbreak in the Democratic Republic of Congo has reached a new milestone with more than 13,000 cases, according to health data released overnight on Friday.
   also: https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas?traffic_source=rss
+- 4.5 | journal | 1 sources: Nature Medicine | 2026-12-11 | Delivering on the promise of cancer vaccines | https://www.nature.com/articles/s41591-026-04827-3
+  > Nature Medicine, Published online: 11 December 2026; doi:10.1038/s41591-026-04827-3 Recent results of a personalized neoantigen mRNA vaccine trial are invigorating cancer immunotherapy, but successful deployment and expansion of therapeutic vaccines to other tumor types will require more data and clear communication with patients.
 - 4.5 | journal | 1 sources: The Lancet | 2026-11-19 | [Comment] Seasonal mass vaccination for malaria control in west Africa | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01870-2/fulltext?rss=yes
   > For over a decade, progress towards the elimination of malaria has slowed and funding has become constrained, creating an urgent need to layer available interventions to maximise impact. Recent advancements in malaria prevention include WHO's adoption of seasonal malaria chemoprevention (SMC) and prequalification of two malaria vaccines—RTS,S/ASO1 (RTS,S) and R21/Matrix-M (R21)—for use in young…
 - 4.5 | journal | 1 sources: The Lancet | 2026-11-19 | [Articles] Seasonal mass vaccination with R21/Matrix-M against malaria in The Gambia and Burkina Faso: an open-label, cluster-randomised, controlled trial | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01562-X/fulltext?rss=yes
@@ -191,23 +194,21 @@
   > Background: Circulating proteins may provide insight into biological pathways underlying individual differences in cognitive function and their relationship…
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-10 | Recombinant zoster vaccine and the risk of epilepsy in older adults | https://www.medrxiv.org/content/10.64898/2026.12.09.26369918v1?rss=1
   > The United States replaced the live zoster vaccine with the recombinant vaccine in 2017. Natural experiments of this transition have associated the recombinant…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-10 | Comparative Predictive Performance of 39 Multi-System Biomarkers/Indices for Incident Cardiovascular Disease: A Multi-Cohort Analysis | https://www.medrxiv.org/content/10.64898/2026.12.09.26369975v1?rss=1
-  > Abstract: Objective: To identify reliable biomarkers for early cardiovascular disease (CVD) risk assessment and prevention. Methods: Data (2002-2022) were…
 
-## energy (17 stories)
+## energy (25 stories)
 - 4.5 | news | 2 sources: Electrek; CNBC Top News | 2026-12-11 | Nissan invests $1.4 billion in US factories — and not a single EV | https://electrek.co/2026/12/11/nissan-1-4-billion-us-manufacturing-investment-no-evs/
   > Not one battery-electric vehicle made the cut in Nissan’s new $1.4 billion US manufacturing plan. The money goes to gas engines, hybrids, and V6 trucks and SUVs at its plants in Tennessee and Mississippi. The headline product is a V6-powered Xterra, built in Canton, Mississippi. That’s the same factory Nissan once picked to be the heart of its American EV production. more…
   also: https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html
+- 4.5 | journal | 1 sources: Joule | 2026-12-11 | A rapid and scalable observable for battery capacity loss detection enabled by symmetric bipolar pulse perturbations | https://www.cell.com/joule/fulltext/S2542-4351(26)00442-3?rss=yes
+  > Rapid assessment of capacity loss is essential for sustainable battery system operation but remains challenging. This study identifies a physically interpretable observable from symmetric bipolar current pulses that enables capacity-loss detection across diverse fresh and retired lithium-ion batteries within minutes using standard electrical measurements.
+- 4.5 | journal | 1 sources: Joule | 2026-12-11 | Facilitating Martian atmosphere direct splitting via light-steered selective oxygen vacancies engineering | https://www.cell.com/joule/fulltext/S2542-4351(26)00440-X?rss=yes
+  > Direct splitting of the CO2-rich Martian atmosphere enables in situ co-production of fuel and oxygen on Mars, yet practical deployment is hindered by low production rate and high operation temperature. Gao et al. report a light-steered selective oxygen-vacancy engineering strategy that achieves high CO yields exceeding the thermodynamic equilibrium limit under simulated Martian conditions.…
 - 3.0 | news | 1 sources: Electrek | 2026-12-11 | CN takes delivery of its first-ever 2.7 MWh Wabtec electric switcher locomotive | https://electrek.co/2026/12/11/cn-takes-delivery-of-its-first-ever-2-7-mwh-wabtec-electric-switcher-locomotive/
   > Canadian National (CN) became the latest North American railroad operator to bring battery power to its freight operations, after taking delivery of its first-ever Wabtec FLXdrive electric switcher earlier this week. more…
 - 3.0 | news | 1 sources: Canary Media | 2026-12-11 | EVs are winning in Europe, thanks to high gas prices | https://www.canarymedia.com/articles/electric-vehicles/evs-winning-europe-gas-prices-rise
   > See more from Canary Media’s ​“Chart of the Week” column . Electric cars are catching on around the world — and the tech just hit a major milestone in Europe. Battery-electric cars outsold purely gasoline-fueled cars in the European Union between November 2025 and October 2026, according to data from think tank…
-- 2.5 | journal | 1 sources: Joule | 2026-12-11 | Cost effectiveness of synthetic fuel and CO2 removal for net-zero aviation | https://www.cell.com/joule/fulltext/S2542-4351(26)00482-4?rss=yes
-  > (Joule 11, 102707; March 17, 2027)
-- 1.0 | news | 1 sources: Electrek | 2026-12-11 | Where no man has gone before: Sandvik underground drill has a robot captain | https://electrek.co/2026/12/11/where-no-man-has-gone-before-sandvik-underground-drill-has-a-robot-captain/
-  > Built to showcases how AI, electrification, and digital connectivity can work together as part of an intelligent, mine-wide operating system to improve safety and productivity, this new electric drill rig concept from Sandvik promises a look into the future of surface drilling. more…
 
-## space (39 stories)
+## space (44 stories)
 - 4.0 | institute | 1 sources: ESA top news | 2026-12-11 | Hera’s asteroids glimpsed in alignment | https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment
   > Two asteroids seem to become one in these latest images from the European Space Agency’s Hera mission for planetary defence. The 151-m-diameter Dimorphos moonlet appears like a mound on the surface of the 730-m diameter Didymos asteroid it orbits around – but in fact the pair are a kilometre apart from each other in space.
 - 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-11 | Deep H$\alpha$ Imaging Survey of IC 348 with the Hubble Space Telescope: II. Demographics of Accreting Protoplanets on Wide Orbits | https://arxiv.org/abs/2612.15691
@@ -229,7 +230,7 @@
 - 1.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-11 | ML Model to Identify Neurological, Respiratory, Voice, and Mood Disorders from Voice Signals | https://arxiv.org/abs/2612.15981
   > Machine learning models offer advancements and streamlining of medical diagnose by providing a cost efficient, noninvasive way to detect and diagnose an individual for Neurological, Respiratory, Voice, and Mood Disorders. This study investigates whether a speech-based model can use acoustic biomarkers in such a way to detect and pre-screen speakers for broad clinical categories. We use the…
 
-## music (128 stories)
+## music (133 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-11 | BangerLoops Chems - Afrobeats Loops | https://www.kvraudio.com/product/chems---afrobeats-loops-by-bangerloops?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42162
   > Chems - Afrobeats Loops is a 240+ file, 100% royalty-free Afrobeats and Afro-fusion sample pack from BangerLoops. Mixed, EQ'd, and ready to drag-and-drop or customize in any DAW, Chems delivers guitars, brass, keys, groovy drums, percussion, and atmospheric vocals & harmonies for modern Afrobeats and Afro-Pop production. What's Included (240+ Files): - 140x WAV Loops (melodies, guitars, brass,…
 - 6.0 | news | 1 sources: KVR Audio effects news | 2026-12-10 | ivoschi updates MidiBro 2 to v2.3 - AI assistant control via MCP | https://www.kvraudio.com/news/ivoschi-updates-midibro-2-to-v2-3---ai-assistant-control-via-mcp-70504?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70504
@@ -260,7 +261,10 @@
 - 4.0 | news | 1 sources: Rekkerd | 2026-12-11 | Panorama Audio Labs releases Panomatrix multiband matrix processor | https://rekkerd.org/panorama-audio-labs-releases-panomatrix-multiband-matrix-processor/
   > Panorama Audio Labs has announced the launch of a first in mastering-grade multiband matrix processing. Engineers can now turn traditional mid-side and…
 
-## culture (104 stories)
+## culture (139 stories)
+- 5.5 | news | 2 sources: Mashable; The Hollywood Reporter | 2026-12-11 | Jimmy Kimmel Calls Trump the “Biggest, Fattest Hypocrite” Over Mar-a-Lago’s Foreign Worker Hiring | https://www.hollywoodreporter.com/news/politics-news/jimmy-kimmel-trump-hypocrite-mar-a-lago-foreign-workers-1236774997/
+  > "He didn't even hire his wife from America," the late-night host said after a report that Trump's Florida clubs are seeking 179 seasonal visa workers.
+  also: https://mashable.com/entertainment/jimmy-kimmel-trump
 - 4.5 | news | 2 sources: Mashable; Japan Today | 2026-12-10 | Time names Anthropic CEO Dario Amodei as Person of the Year | https://japantoday.com/category/tech/time-names-anthropic-ceo-dario-amodei-as-person-of-the-year1
   > Time magazine on Thursday named Anthropic chief executive Dario Amodei as its Person of the Year, heralding the tech entrepreneur as "author of this dizzying moment" in rapidly…
   also: https://mashable.com/tech/dario-amodei-time-person-of-the-year-2026
@@ -268,34 +272,30 @@
   > The ESA-JAXA Bepicolombo team celebrates the separation of the two spacecraft at Mercury with the mission's first image of the closest planet to the sun.
 - 3.0 | news | 1 sources: Mashable | 2026-12-11 | The best internet moments of 2026, from moon joy to GTA 6 | https://mashable.com/life/best-internet-moments-2026-gta-6
   > The memes, trends, and cultural moments that took over the internet in 2026.
+- 3.0 | news | 1 sources: Rolling Stone | 2026-12-11 | Dead Man’s Bones Reflect on Aging on New Ballad ‘Blue Light’ | https://www.rollingstone.com/music/music-news/dead-mans-bones-new-song-blue-light-ryan-gosling-1235674499/
+  > Ryan Gosling and Zach Shields share second new song after surprise return following 17-year hiatus
 - 3.0 | news | 1 sources: Rolling Stone | 2026-12-10 | The Best Movie Performances of 2026 | https://www.rollingstone.com/tv-movies/tv-movie-lists/best-movie-performances-2026-1235663912/
   > From terminally ill Shakespearean actors and CIA agents to a sorceress with a chip on her shoulder — these were the turns that left us gobsmacked this year
-- 3.0 | news | 1 sources: Mashable | 2026-12-10 | Serial killer boyfriends and collectible books: What well be reading in 2027, according to Amazon | https://mashable.com/life/amazon-books-reading-trends-2027
-  > Amazon's 2027 reading predictions include serial killer love interests, collectible book editions, sticker therapy, and a growing fascination with brain science.
-- 3.0 | news | 1 sources: Mashable | 2026-12-11 | Moon phase today: What the Moon will look like on December 11, 2026 | https://mashable.com/science/moon-phase-today-dec-11-2026
-  > See the Moon phase expected for December 11, 2026 as well as when the next Full Moon is expected.
 
-## film (97 stories)
+## film (121 stories)
 - 4.0 | news | 3 sources: Variety; The Hollywood Reporter; Music Business Worldwide | 2026-12-11 | Universal Music Group, Temasek Set $800 Million Joint Venture to Buy Greater China Catalogs | https://variety.com/2026/music/news/universal-music-temasek-800-million-greater-china-music-venture-1236972298/
   > Universal Music Group and Singapore investment giant Temasek are teaming up on a joint venture, expected to launch with $800 million in equity, that will acquire music catalogs from Greater China and the Chinese diaspora. The venture, to be called Strait Music, was unveiled on Friday. The two partners expect to make a combined initial […]
   also: https://www.hollywoodreporter.com/business/business-news/universal-music-group-temasek-invest-china-music-catalogs-1236774718/ https://www.musicbusinessworldwide.com/universal-music-group-and-temasek-to-form-800m-joint-venture-to-invest-in-music-catalogs-from-greater-china/
+- 4.0 | news | 1 sources: The Hollywood Reporter | 2026-12-11 | ‘In Waves’: How a Graphic Memoir of Love and Loss Became an Animated Heartbreaker | https://www.hollywoodreporter.com/movies/movie-features/in-waves-aj-dungo-graphic-memoir-animated-netflix-movie-1236774699/
+  > Director Phuong Mai Nguyen and author AJ Dungo on the home videos that shaped the movie, letting go of such a personal story and the scene that left Dungo in pieces.
+- 3.0 | news | 1 sources: The Hollywood Reporter | 2026-12-11 | Ike Barinholtz on His Elon Musk Portrayal in ‘Artificial’ and Possible Response From the Billionaire: “A Year From Now, I Might Be in Some Underwater Gulag” | https://www.hollywoodreporter.com/movies/movie-news/ike-barinholtz-elon-musk-portrayal-artificial-response-1236774927/
+  > Barinholtz stars alongside Andrew Garfield, Yura Borisov and Monica Barbaro in Luca Guadagnino's exploration of OpenAI.
 - 3.0 | news | 1 sources: Variety | 2026-12-10 | Hou Hsiao-hsien Cinematographer Mark Lee Ping-bing on the Director’s Alzheimer’s, His Own ‘Goodbye South, Goodbye’ Regrade and a Possible 2027 Ang Lee Shoot | https://variety.com/2026/film/festivals/hou-hsiao-hsien-dp-directors-alzheimers-next-ang-lee-film-1236971621/
   > Revered cinematographer Mark Lee Ping-bing often checks on Hou Hsiao-hsien, his longtime collaborator and lifelong friend. The Taiwanese auteur behind “A City of Sadness” and “The Assassin” retired after his family announced in 2023 that he had been diagnosed with Alzheimer’s disease. “Of course, [we know] he’s not going to get better – we’re always […]
 - 3.0 | news | 1 sources: Variety | 2026-12-10 | ‘Wild Horse Nine’ Cinematographer Ben Davis Breaks Down the Film’s Intimate and Emotional Ending | https://variety.com/2026/artisans/news/wild-horse-nine-cinematographer-breaks-down-ending-1236971424/
   > SPOILER ALERT: This story discusses major plot points, including the ending for “Wild Horse Nine,” currently playing in theaters. Martin McDonagh’s “Wild Horse Nine” is a film about isolation and regret. Shortly before the 1973 Chilean coup, CIA agents Chris (John Malkovich) and Lee (Sam Rockwell) are dispatched from Santiago to Easter Island by their […]
-- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-11 | Paolo Sorrentino Returning to TV With Netflix Series Based on ‘Everybody’s Right,’ His Novel About a Charismatic, Cocaine-Addled Pop Star | https://variety.com/2026/tv/global/paolo-sorrentino-netflix-series-everybodys-right-novel-1236972277/
-  > Ten years after making a splash with an American pontiff played by Jude Law in “The Young Pope,” Paolo Sorrentino is returning to TV storytelling. This time, the Oscar-winning Italian auteur is going back to his roots with a Netflix show that will bring to the screen Tony Pagoda, a cocaine-addicted Neapolitan pop singer who […]
-  also: https://www.hollywoodreporter.com/tv/tv-news/paolo-sorrentino-returns-to-tv-with-new-netflix-series-1236774692/
-- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-10 | Colin Farrell to Star in Prime Video’s A24 Adaptation of Hit Novel ‘We Begin at the End’ (EXCLUSIVE) | https://variety.com/2026/tv/news/colin-farrell-prime-video-we-begin-at-the-end-adaptation-1236971066/
-  > Colin Farrell has signed on to star in “We Begin at the End,” a new drama from A24 that has landed at Prime Video, which won a competitive bidding war for the property. The series is based on the novel by Chris Whitaker, and comes from David E. Kelley and Boo Killebrew, who co-wrote the […]
-  also: https://www.hollywoodreporter.com/tv/tv-news/colin-farrell-we-begin-at-the-end-series-prime-video-a24-1236774172/
 
-## other (5 stories)
+## other (8 stories)
 - 1.0 | news | 1 sources: Atlas Obscura | 2026-12-11 | Hong Kong Railway Museum in Hong Kong | https://www.atlasobscura.com/places/hong-kong-railway-museum
   > When passing between Tai Po Market and Tai Wo stations on the MTR's East Rail line, passengers might notice several older trains and carriages off to the side on a separate piece of track. These retired pieces of rolling stock are part of the exhibits at the Hong Kong Railway Museum, which occupies the former Tai Po Market train station. The beautiful main station building was completed in 1913…
 - 1.0 | news | 1 sources: Aeon essays | 2026-12-11 | The vindication of Ernst Mach? | https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us
   > Is physics meant to describe reality – or only what we observe? His explosive quarrel with Max Planck may finally be settled - by Katharine Mullen Read on Aeon
-- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-10 | Light Circus Nevada Neon Museum in Reno, Nevada | https://www.atlasobscura.com/places/light-circus-nevada-neon-museum
-  > Reno has a wonderful new museum showcasing the neon sign collection of Will Durham. It is located on the bottom floor of the National Bowling Stadium. This collection has so much historical and cultural importance to a changing Nevada. For those who've lived here, many of the signs are like seeing old friends after a long time away. But even if you're visiting, the signs are a reminder of a lost…
-- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-10 | The Black Madonna of Marija Bistrica in Marija Bistrica, Croatia | https://www.atlasobscura.com/places/the-black-madonna-of-marija-bistrica
-  > The statue that draws pilgrims to Marija Bistrica was once hidden inside the very church where it is now venerated. Carved from wood in the late 15th century, it depicts the Virgin Mary holding the infant Jesus. It originally stood at a shrine on nearby Vinski Vrh. According to the sanctuary’s account, the statue was brought to the parish church in 1545 and hidden there to protect it from Ottoman…
+- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-11 | Museu da Fábrica da Baleia do Boqueirão in Santa Cruz das Flores, Portugal | https://www.atlasobscura.com/places/museu-da-fabrica-da-baleia-do-boqueirao
+  > This museum gives you the history of the industry as well as the stories of the people involved in both Portuguese and English. There is a lifesize sperm whale mid-process in front of the building to give you a perspective of the giants these hunters were after. All of the equipment used in the factory is still there as are replicas of boats. The stories link the island of Flores with other…
+- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-11 | Tikaboo Valley in Nevada | https://www.atlasobscura.com/places/tikaboo-valley
+  > Along a dusty desert backroad in southern Nevada lies the convergence zone of two diverging species of yuccas. Tikaboo Valley is the sole meeting point of eastern and western Joshua trees. Western Joshua trees ( yucca brevifolia ), like those in Joshua Tree National Park, are found in the Mojave Desert regions of eastern California and western Nevada. Eastern Joshua trees ( yucca jaegeriana ) are…

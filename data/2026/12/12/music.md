@@ -1,4 +1,4 @@
-# music — 2026-12-12 (Tokyo) — 48 items
+# music — 2026-12-12 (Tokyo) — 53 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-11 | LUME is a FREE visualizer for whatever your computer is playing | https://bedroomproducersblog.com/2026/12/11/imaginando-lume/
@@ -30,7 +30,10 @@
 - news | KVR new plugins & apps | 2026-12-11 | BangerLoops Chems - Afrobeats Loops | https://www.kvraudio.com/product/chems---afrobeats-loops-by-bangerloops?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42162
 - news | KVR new plugins & apps | 2026-12-11 | Libre Wave Concert Harp | https://www.kvraudio.com/product/concert-harp-by-libre-wave?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42163
 - news | KVR new plugins & apps | 2026-12-11 | Mulula VGM Loops/Lovac Beat Cava Vaco:The Brazilian cavaquinho, physically modelled | https://www.kvraudio.com/product/cava-vaco-the-brazilian-cavaquinho-physically-modelled-by-mulula-vgm-loops-lovac-beat?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42164
+- news | KVR new plugins & apps | 2026-12-11 | Saint Mike DSP OLIS | https://www.kvraudio.com/product/olis-by-saint-mike-dsp?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42165
+- news | KVR new plugins & apps | 2026-12-11 | 88th Street Super Bubble Bass | https://www.kvraudio.com/product/super-bubble-bass-by-88th-street?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42167
 - news | Music Business Worldwide | 2026-12-11 | Universal Music Group and Temasek to form $800m joint venture to invest in music catalogs from Greater China | https://www.musicbusinessworldwide.com/universal-music-group-and-temasek-to-form-800m-joint-venture-to-invest-in-music-catalogs-from-greater-china/
+- news | Music Business Worldwide | 2026-12-11 | From Universal Music’s $800m China gambit to Vevo’s shock shutdown… it’s MBW’s Weekly Round-Up | https://www.musicbusinessworldwide.com/from-universal-musics-800m-china-gambit-to-vevos-shock-shutdown-its-mbws-weekly-round-up/
 - news | MusicRadar | 2026-12-11 | Justice have no idea how many hours of music they created for GTA VI | https://www.musicradar.com/artists/producers-engineers/justice-have-no-idea-how-many-hours-of-music-they-created-for-gta-vi
 - news | MusicRadar | 2026-12-11 | “I like to work in my house”: Richie Sambora extols the virtues of recording an album in his kitchen | https://www.musicradar.com/artists/guitarists/when-we-would-work-at-capitol-records-i-would-put-a-shirt-and-tie-on-every-day-now-i-like-to-work-in-my-house-richie-sambora-extols-the-virtues-of-recording-an-album-in-his-kitchen
 - news | MusicRadar | 2026-12-11 | QOTSA’s Troy Van Leeuwen on why he loves a battle-scarred guitar: “I can’t have anything nice” | https://www.musicradar.com/artists/troy-van-leeuwen-on-why-he-likes-a-guitar-with-scars
@@ -49,3 +52,5 @@
 - news | Rekkerd | 2026-12-11 | A2D Sound releases AXIS stereo widener effect plugin | https://rekkerd.org/a2d-sound-releases-axis-stereo-widener-effect-plugin/
 - news | Rekkerd | 2026-12-11 | EastWest Hollywood Fantasy Orchestra on sale for $129 USD | https://rekkerd.org/eastwest-hollywood-fantasy-orchestra-on-sale/
 - news | Rekkerd | 2026-12-11 | Save 80% on Smash & Thrash Bundle by Solid State Logic | https://rekkerd.org/smash-thrash-bundle-by-solid-state-logic-on-sale/
+- news | Rekkerd | 2026-12-11 | Vyray 2 per-band space reverb effect plugin by Monosounds | https://rekkerd.org/vyray-2-per-band-space-reverb-effect-plugin-by-monosounds/
+- news | Synth Anatomy | 2026-12-11 | AudioThing Patchyard packs 15 years of DSP experience in a modular synth | https://synthanatomy.com/2026/12/audiothing-patchyard-packs-15-years-of-dsp-experience-in-a-modular-synth.html

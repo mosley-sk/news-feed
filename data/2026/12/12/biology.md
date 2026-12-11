@@ -1,8 +1,41 @@
-# biology — 2026-12-12 (Tokyo) — 5 items
+# biology — 2026-12-12 (Tokyo) — 38 items
 # kind | source | published | title | link
 
+- preprint | bioRxiv bioengineering | 2026-12-11 | Comparison of antibody-targeted and cancer cell membrane-coated nanoparticles for doxorubicin delivery to triple-negative breast cancer | https://www.biorxiv.org/content/10.64898/2026.12.10.772908v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-11 | Time-lapse holotomography links organoid growth to changes in detected nuclear volume | https://www.biorxiv.org/content/10.64898/2026.12.06.767049v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-11 | Optimized method for deriving regionally discrete neuromesodermal progenitors with trilineage potential from human pluripotent stem cells | https://www.biorxiv.org/content/10.64898/2026.12.09.772575v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-11 | Human bone marrow assembloids sustain hematopoietic progenitors within a dynamic stromal-vascular niche | https://www.biorxiv.org/content/10.64898/2026.12.09.772260v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-11 | RNA Hexamer Motifs Promote RNA-Binding Protein-Mediated Nuclear Shuttling of Oligonucleotide Therapeutics | https://www.biorxiv.org/content/10.64898/2026.12.09.772657v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-11 | Performance is not function: Quantifying functional capacity as divergence from an optimal null agent | https://www.biorxiv.org/content/10.64898/2026.12.09.772557v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-11 | CRISPR-Mediated Allele-Selective Excision of Mutant HTT in Huntington's Disease | https://www.biorxiv.org/content/10.64898/2026.12.09.772545v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-11 | The spatio-cellular architecture of the human and mouse caudal brainstem | https://www.biorxiv.org/content/10.64898/2026.12.08.772248v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | Tissue-adaptive silicon-grown microneedles enable minimally invasive bidirectional intracortical interfacing | https://www.biorxiv.org/content/10.64898/2026.12.10.772786v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | Brain state-dependent reorganization of cortex-wide tactile responses in Shank3 mutant mice | https://www.biorxiv.org/content/10.64898/2026.12.10.772831v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | Brain-intrinsic innate inflammation engages glia but spares neuronal excitability | https://www.biorxiv.org/content/10.64898/2026.12.09.772537v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | Altered neural connectivity of phonatory and articulatory control during speech in Parkinson's disease | https://www.biorxiv.org/content/10.64898/2026.12.10.772869v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | Single-cell regulatory networks reveal convergent transcriptional mechanisms in Parkinson's and Alzheimer's disease | https://www.biorxiv.org/content/10.64898/2026.12.10.772530v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | Aging Enhances Oculo-Neural Coupling During Speech Processing Under Competing Speech | https://www.biorxiv.org/content/10.64898/2026.12.10.772887v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | High-level visual surprise withdraws top-down inhibition within higher visual cortex and increases gain in V1 | https://www.biorxiv.org/content/10.64898/2026.12.10.772830v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | A non-canonical role for the BH3-only protein BIK in human neuronal differentiation and morphogenesis | https://www.biorxiv.org/content/10.64898/2026.12.10.773125v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | Rapid reshaping of mosquito olfactory circuits during specialization on human hosts | https://www.biorxiv.org/content/10.64898/2026.12.09.772626v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | Sex-dependent timing of tactile recovery after ischemic stroke | https://www.biorxiv.org/content/10.64898/2026.12.09.772744v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | Paired single nucleus multiome analysis identifies disrupted cis-regulatory networks in the substantia nigra of donors with Parkinsons Disease and Lewy Body Dementia | https://www.biorxiv.org/content/10.64898/2026.12.08.772279v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | Myeloid HIF1α Orchestrates Immunometabolic Reprogramming and Promotes Peripheral Nerve Regeneration | https://www.biorxiv.org/content/10.64898/2026.12.09.772699v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | Cell-type-specific mitochondrial proteomes and exceptional mtDNA longevity in the adult mouse brain | https://www.biorxiv.org/content/10.64898/2026.12.10.773132v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | Studying Individual Patterns in Attentional Shifts Using Steady-State Visual Evoked Potentials and Their Relations to Mental Health | https://www.biorxiv.org/content/10.64898/2026.12.09.772622v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | One size does not fit all: Characterizing the effects of multi-echo and multiband imaging on corticostriatal responses to reward | https://www.biorxiv.org/content/10.64898/2026.12.09.772760v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | Impact of Host Genetic Background on HIV-1 Induced Vacuolar Myelopathy in Transgenic Mice | https://www.biorxiv.org/content/10.64898/2026.12.09.770243v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | Cross-session Neural Data Augmentation using Demixed Principal Component Analysis for Population Decoding | https://www.biorxiv.org/content/10.64898/2026.12.09.772559v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | Structured Compression of Narrative Memory through Extractive Selection and Heterogeneous Chunking | https://www.biorxiv.org/content/10.64898/2026.12.09.772721v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | Periodic and aperiodic EEG components differentially link tosubjective mind-wandering | https://www.biorxiv.org/content/10.64898/2026.12.09.772507v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | RescueNet: A Forward-Consistent Single-Cell Framework for Alzheimers Disease Drug Repurposing | https://www.biorxiv.org/content/10.64898/2026.12.04.771423v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | Cortical neurons occupy a fractional-order continuum around the perceptron limit | https://www.biorxiv.org/content/10.64898/2026.12.09.772695v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | Autophagy deficiency aggravates tau pathology and leads to formation of tau fibrils, atrophies and memory impairment | https://www.biorxiv.org/content/10.64898/2026.12.09.772512v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | Juvenile social isolation fragments social interaction and shortens nucleus accumbens dopamine responses after regrouping in mice | https://www.biorxiv.org/content/10.64898/2026.12.09.772628v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | A theory of dynamic inference under biological constraint explains neural error patterns during spatial navigation | https://www.biorxiv.org/content/10.64898/2026.12.09.772636v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | Targeting astrocytic TGF-β signaling ameliorates age-associated metabolic dysfunction and Alzheimer's disease-like pathology | https://www.biorxiv.org/content/10.64898/2026.12.09.772592v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | Enhanced RA signaling promotes macrocephaly in kmt2e zebrafish mutants | https://www.biorxiv.org/content/10.64898/2026.12.10.772939v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | Human brain organoids display sleep-like slow-wave activity modulated by cholinergic stimulation | https://www.biorxiv.org/content/10.64898/2026.12.09.772604v1?rss=1
 - journal | eLife | 2026-12-11 | What young scientists need in an age of unimaginable technology | https://elifesciences.org/articles/113938
 - journal | eLife | 2026-12-11 | GM-CSF regulates conserved ILC-like transcriptional states and myeloid signaling during ulceration in Crohn’s disease | https://elifesciences.org/articles/110437
+- journal | eLife | 2026-12-11 | A quantitative framework dissects collective heat avoidance in Drosophila melanogaster | https://elifesciences.org/articles/108515
