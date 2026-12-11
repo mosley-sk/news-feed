@@ -1,4 +1,4 @@
-# japan — 2026-12-11 (Tokyo) — 153 items
+# japan — 2026-12-11 (Tokyo) — 155 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-11-12 | Basic Figures on Fails (Oct.) | https://www.boj.or.jp/en/statistics/set/bffail/sjgb2610.pdf
@@ -109,6 +109,8 @@
 - news | Nikkei Asia |  | Changi Airport data breach raises risks beyond flight operations | https://asia.nikkei.com/business/transportation/changi-airport-data-breach-raises-risks-beyond-flight-operations
 - news | Nikkei Asia |  | I was wrong: Japan now needs nuclear-powered submarines | https://asia.nikkei.com/opinion/i-was-wrong-japan-now-needs-nuclear-powered-submarines
 - news | Nikkei Asia |  | Itochu-led Japan group to buy Singapore shipper, eyeing ammonia | https://asia.nikkei.com/business/business-deals/itochu-led-japan-group-to-buy-singapore-shipper-eyeing-ammonia
+- news | Nikkei Asia |  | India's tech hub courts Japanese chip investment at Semicon event | https://asia.nikkei.com/business/tech/semiconductors/india-s-tech-hub-courts-japanese-chip-investment-at-semicon-event
+- news | Nikkei Asia |  | Kazakhstan's plan for a 'new Singapore' slowly takes shape | https://asia.nikkei.com/economy/kazakhstan-s-plan-for-a-new-singapore-slowly-takes-shape2
 - news | The Japan Times | 2026-12-10 | Russia’s clownish ‘transcript’ of a fake U.K.-France phone call isn’t funny | https://www.japantimes.co.jp/commentary/2026/12/10/world/russias-fake-uk-france-phone-call/
 - news | The Japan Times | 2026-12-10 | Tokyo police raid homes of Myanmar protesters | https://www.japantimes.co.jp/news/2026/12/10/japan/crime-legal/myanmar-protesters-tokyo-raid/
 - news | The Japan Times | 2026-12-10 | Undeclared income of wealthy totals ¥110.4 billion in Japan | https://www.japantimes.co.jp/news/2026/12/10/japan/undeclared-income-wealthy/

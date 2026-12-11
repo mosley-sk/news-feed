@@ -1,4 +1,4 @@
-# markets — 2026-12-11 (Tokyo) — 107 items
+# markets — 2026-12-11 (Tokyo) — 109 items
 # kind | source | published | title | link
 
 - news | CNBC Economy | 2026-12-10 | Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows | https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html
@@ -84,6 +84,7 @@
 - news | MarketWatch Top Stories | 2026-12-10 | Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal? | https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-10 | Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out | https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-11 | GameStop’s stock drops 13% after the company floats more than double its share count | https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-11 | Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns | https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-10 | Stock Market Today: Dow Drops 800 Points After November Inflation Remains High | https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-10 | AI Selloff Creates Opportunity in Uranium Stocks | https://www.wsj.com/finance/investing/ai-selloff-creates-opportunity-in-uranium-stocks-d3a83d19?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-10 | The Fed’s New Headache: Cooling a Boom Without Triggering a Bust | https://www.wsj.com/world/the-feds-new-headache-cooling-a-boom-without-triggering-a-bust-b16b5633?mod=rss_markets_main
@@ -108,3 +109,4 @@
 - news | WSJ Markets | 2026-12-11 | Yen Hovers Above 161 as Katayama Reiterates FX Stance | https://www.wsj.com/finance/currencies/japan-might-tap-fed-facility-to-defend-yen-e9c942d6?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-11 | Long-Dated U.S. Treasury Yields Hit Two-Week Low | https://www.wsj.com/economy/long-dated-u-s-treasury-yields-hit-two-week-low-225cc53a?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-11 | Bitcoin Below $47,000 as Fed Rate Hike Sends Risk Assets Tumbling | https://www.wsj.com/finance/currencies/bitcoin-below-47-000-as-fed-rate-hike-sends-risk-assets-tumbling-282c01e9?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-11 | Nasdaq Futures Down as Stock Market Selloff Set to Continue | https://www.wsj.com/finance/stocks/nasdaq-futures-down-as-stock-market-selloff-set-to-continue-4929e23b?mod=rss_markets_main

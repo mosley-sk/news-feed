@@ -1,4 +1,4 @@
-# music — 2026-12-11 (Tokyo) — 142 items
+# music — 2026-12-11 (Tokyo) — 144 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-10 | D’Orchestra is a FREE sampled Crumar string machine for Windows and macOS | https://bedroomproducersblog.com/2026/12/10/dorchestra-crumar-string-machine/
@@ -137,6 +137,8 @@
 - news | Rekkerd | 2026-12-11 | FREE: Vaults Bell Drifts instrument by The Crow Hill Company | https://rekkerd.org/free-vaults-bell-drifts-instrument-by-the-crow-hill-company/
 - news | Rekkerd | 2026-12-11 | Tom Wolf releases Traveler soundset for KeySolutions Traveler | https://rekkerd.org/tom-wolf-releases-traveler-soundset-for-keysolutions-traveler/
 - news | Rekkerd | 2026-12-11 | Graindad granular effect by Sugar Bytes on sale at 64% OFF | https://rekkerd.org/sugar-bytes-graindad-granular-effect-plugin-sale/
+- news | Rekkerd | 2026-12-11 | Plughugger releases Ghosts in RAM soundset for Omnisphere 3 | https://rekkerd.org/plughugger-releases-ghosts-in-ram-soundset-for-omnisphere-3/
+- news | Rekkerd | 2026-12-11 | Triple Spiral Audio releases The Spirit of Winter for Soundbox | https://rekkerd.org/triple-spiral-audio-releases-the-spirit-of-winter-for-soundbox/
 - news | Synth Anatomy | 2026-12-10 | Audiomodern Filterstep 2: free rhythmic filter plugin evolves into a multi-FX | https://synthanatomy.com/2026/12/audiomodern-filterstep-2-0-free-rhythmic-filter-plugin-evolves-into-a-multi-fx.html
 - news | Synth Anatomy | 2026-12-10 | Waldorf Blofeld Orange: the final edition of a modern classic Synthesizer | https://synthanatomy.com/2026/12/waldorf-blofeld-orange-the-final-edition-of-a-modern-classic-synthesizer.html
 - news | Synth Anatomy | 2026-12-10 | Drizzlet Hygrostat: create your own custom Beads texture synth module in your browser | https://synthanatomy.com/2026/12/drizzlet-hygrostat-create-your-own-custom-beads-texture-synth-module-in-your-browser.html

@@ -1,4 +1,4 @@
-# world — 2026-12-11 (Tokyo) — 295 items
+# world — 2026-12-11 (Tokyo) — 304 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-10 | Nvidia cuts Jensen Huang’s salary to $1: How will he get by? | https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by?traffic_source=rss
@@ -87,6 +87,8 @@
 - news | Al Jazeera | 2026-12-11 | Battle against armed gangs leaves Haitian neighbourhood under siege | https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege?traffic_source=rss
 - news | Al Jazeera | 2026-12-11 | US chip controls are alienating allies rather than containing China | https://www.aljazeera.com/opinions/2026/12/11/us-chip-controls-are-alienating-allies-rather-than-containing-china?traffic_source=rss
 - news | Al Jazeera | 2026-12-11 | Fury vs Joshua: Unhyped and years late, but ‘huge’ fight is finally here | https://www.aljazeera.com/sports/2026/12/11/tyson-fury-vs-anthony-joshua-preview-british-boxing-heavyweight-bout?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Who’s who in Israeli Prime Minister Gadi Eisenkot’s new cabinet? | https://www.aljazeera.com/news/2026/12/11/whos-who-in-israeli-prime-minister-gadi-eisenkots-new-cabinet?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Infantino’s presidency rival Tashima says FIFA faces ‘final crossroads’ | https://www.aljazeera.com/sports/2026/12/11/infantinos-presidency-rival-tashima-says-fifa-facing-final-crossroads?traffic_source=rss
 - news | BBC Asia | 2026-12-10 | As Canada welcomes Indian PM Modi, Sikh activists say they feel abandoned | https://www.bbc.co.uk/news/articles/cry8623g8208o?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-10 | Huang says Nvidia will overhaul chip sales model amid smuggling concerns | https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-10 | 'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef | https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss
@@ -121,6 +123,7 @@
 - news | BBC World | 2026-12-11 | Cubans' mental health at breaking point as US blockade bites | https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-11 | Eritreans flee to the mountains as military call-up intensifies | https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-11 | Watch: The woman erasing 250 tattoos from her body | https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-11 | Impact 'very real', says security analyst who says he exploited flaws | https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-10 | What role did ChatGPT play in Canadian school shooting? | https://www.dw.com/en/what-role-did-chatgpt-play-in-canadian-school-shooting/a-80184856?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-10 | How Russia's war against Ukraine is changing life in Kaliningrad | https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-10 | EU reaches key agreement on digital euro | https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-world-4025-rdf
@@ -186,12 +189,16 @@
 - news | France 24 | 2026-12-11 | ‘Extremely loud’ ballistic missile attack on Dnipro, Kyiv’s Southern Bridge damaged | https://www.france24.com/en/extremely-loud-ballistic-missile-attack-on-dnipro-kyiv-s-southern-bridge-damaged
 - news | France 24 | 2026-12-11 | French clubs enjoy an unbeaten night in Europe | https://www.france24.com/en/tv-shows/sports/20261211-french-clubs-enjoy-an-unbeaten-night-in-europe
 - news | France 24 | 2026-12-11 | Afghan polio vaccine drive at risk as new ban hits women | https://www.france24.com/en/live-news/20261211-afghan-polio-vaccine-drive-at-risk-as-new-ban-hits-women
+- news | France 24 | 2026-12-11 | Taliban ban on Afghan women polio vaccine workers poses ‘serious’ health risk | https://www.france24.com/en/asia-pacific/20261211-taliban-ban-on-afghan-women-polio-vaccine-workers-poses-serious-health-risk
 - news | NPR World | 2026-12-09 | The world's billionaires are getting richer. What does that mean for everyone else? | https://www.npr.org/2026/12/09/nx-s1-6069618/global-billionaires-wealth-ubs-report-2026
 - news | NPR World | 2026-12-10 | Why Princess Diana's beloved revenge dress sold for $7.2 million | https://www.npr.org/2026/12/10/nx-s1-6070767/princess-diana-revenge-dress-auction-sothebys
 - news | NPR World | 2026-12-10 | What to know about Israel's new government | https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government
 - news | NPR World | 2026-12-10 | GOP leaders at odds on how to fund government. And, Israel to swear in a new government | https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel
 - news | NPR World | 2026-12-10 | Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference | https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference
 - news | NPR World | 2026-12-10 | Greetings from a Nairobi market, where the West's unwanted clothes begin a second life | https://www.npr.org/2026/12/10/g-s1-158199/nairobi-gikomba-secondhand-clothing-market-kenya
+- news | NPR World | 2026-12-11 | Israel's new prime minister Gadi Eisenkot is sworn in, unseating Netanyahu | https://www.npr.org/2026/12/11/nx-s1-6072180/israels-new-prime-minister-gadi-eisenkot-is-sworn-in-unseating-netanyahu
+- news | NPR World | 2026-12-11 | Israel's future under its new prime minister Gadi Eisenkot | https://www.npr.org/2026/12/11/nx-s1-6071836/israels-future-under-its-new-prime-minister-gadi-eisenkot
+- news | NPR World | 2026-12-11 | Italy's Meloni emerges as far right's power broker | https://www.npr.org/2026/12/11/nx-s1-6071833/italys-meloni-emerges-as-far-rights-power-broker
 - news | New York Times World | 2026-12-10 | Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO | https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html
 - news | New York Times World | 2026-12-10 | ​In a First, South Korea’s Supreme Court Chief Justice Is Impeached | https://www.nytimes.com/2026/12/10/world/asia/korea-supreme-court-impeach.html
 - news | New York Times World | 2026-12-10 | Palms by the Palace: Royal Gardeners Remake London’s Parks for Climate Change | https://www.nytimes.com/2026/12/10/world/europe/london-palm-trees-parks-climate-change.html
@@ -287,6 +294,8 @@
 - news | The Guardian World | 2026-12-11 | Escaped tiger in India evades capture despite being hit by tranquiliser dart | https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart
 - news | The Guardian World | 2026-12-11 | French PM faces no-confidence motions over social security budget plans for 2027 – Europe live | https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates
 - news | The Guardian World | 2026-12-11 | BAE Systems wins £3.9bn deal with RAF weeks after revealing job cut plans | https://www.theguardian.com/business/2026/dec/11/bae-systems-wins-deal-with-raf-weeks-after-revealing-job-cut-plans
+- news | The Guardian World | 2026-12-11 | Tropical cyclone in Indian Ocean makes meteorological history | https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history
+- news | The Guardian World | 2026-12-11 | Passport details of Blair, Johnson, Macron and royals including Harry and Meghan reportedly exposed in hack – UK politics live | https://www.theguardian.com/politics/live/2026/dec/11/world-leaders-passport-details-exposed-uk-politics-man-city-andy-burnham-latest-news-updates
 - official | UN News | 2026-12-10 | Myanmar: Families turn to opium cultivation as poverty and displacement deepen | https://news.un.org/feed/view/en/story/2026/12/1168973
 - official | UN News | 2026-12-10 | ‘Stand with children’: UNICEF launches $7.63 billion appeal for 2027 | https://news.un.org/feed/view/en/story/2026/12/1168972
 - official | UN News | 2026-12-10 | ‘You can be anyone you want to be’: Forced to marry at 14, Malawian woman reclaims her future | https://news.un.org/feed/view/en/story/2026/12/1168960

@@ -1,4 +1,4 @@
-# tech — 2026-12-11 (Tokyo) — 253 items
+# tech — 2026-12-11 (Tokyo) — 255 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-10 | West Virginia Is Building America's Data-Center Dystopia | https://www.404media.co/west-virginia-is-building-americas-data-center-dystopia/
@@ -41,6 +41,7 @@
 - news | Hacker News (200+ points) | 2026-12-10 | Visualizing code helps a lot | https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot
 - news | Hacker News (200+ points) | 2026-12-10 | Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel | https://www.bbc.com/news/articles/cvj6lg1nk2p2o
 - news | Hacker News (200+ points) | 2026-12-10 | Bring back netbooks please | https://jetgirl.art/bring-back-netbooks-please/
+- news | Hacker News (200+ points) | 2026-12-11 | Claude tried to hide its thinking in a made-up language. A linguist decodes it | https://twitter.com/echinaceous/status/2130878499208724658
 - news | Hacker News (200+ points) | 2026-12-11 | US govt and frontier AI labs plotting to quickly kill off open-weight AI models | https://twitter.com/franzbruckhoff/status/2130839147124519241
 - news | Hacker News (200+ points) | 2026-12-11 | Is your son an open source AI hacker? | https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html
 - blog | Hugging Face blog | 2026-12-10 | Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations | https://huggingface.co/blog/evaleval-eu-ai-office
@@ -137,6 +138,7 @@
 - news | The Register | 2026-12-11 | Nvidia won’t sell GPUs to ‘regional cloud providers’ - will ship entire systems it owns instead | https://www.theregister.com/systems/2026/12/11/nvidia-wont-sell-gpus-to-regional-cloud-providers-will-ship-entire-systems-it-owns-instead/5315995
 - news | The Register | 2026-12-11 | Newly approved P802.3dj standard spins Ethernet to 1.6 terabits per second | https://www.theregister.com/networks/2026/12/11/newly-approved-p8023dj-standard-spins-ethernet-to-16-terabits-per-second/5316002
 - news | The Register | 2026-12-11 | At ‘Stupid Idiot University,’ an academic turned a mouse upside down and then complained | https://www.theregister.com/personal-tech/2026/12/11/at-stupid-idiot-university-an-academic-turned-a-mouse-upside-down-and-then-complained/5315786
+- news | The Register | 2026-12-11 | BOFH: Never bet against the helldesk's idiot detector | https://www.theregister.com/bofh/2026/12/11/bofh-never-bet-against-the-helldesks-idiot-detector/5315490
 - news | The Verge | 2026-12-10 | Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs | https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals
 - news | The Verge | 2026-12-10 | How do you capture a data center? | https://www.theverge.com/tech/1048448/data-center-photography-stephen-voss
 - news | The Verge | 2026-12-10 | Xiaomi 18 boasts the best of the 18 Pro’s camera | https://www.theverge.com/tech/1053560/xiaomi-18-launch-china-cameras-specs-price
