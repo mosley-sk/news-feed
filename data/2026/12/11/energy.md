@@ -1,7 +1,8 @@
-# energy — 2026-12-11 (Tokyo) — 15 items
+# energy — 2026-12-11 (Tokyo) — 16 items
 # kind | source | published | title | link
 
 - news | Canary Media | 2026-12-10 | Republicans go after California’s clean ports rules | https://www.canarymedia.com/articles/sea-transport/republicans-go-after-clean-port-rules
+- news | Canary Media | 2026-12-10 | First-of-a-kind geothermal heating network to expand in Massachusetts | https://www.canarymedia.com/articles/geothermal/framingham-massachusetts-geothermal-heating-cooling-network-expansion
 - news | Electrek | 2026-12-10 | Uber EV drivers can now fast-charge without leaving the app | https://electrek.co/2026/12/10/uber-ev-drivers-can-now-fast-charge-without-leaving-the-app/
 - news | Electrek | 2026-12-10 | Harley-Davidson’s electric motorcycle company LiveWire just filed for bankruptcy, but there’s more | https://electrek.co/2026/12/10/harley-davidsons-electric-motorcycle-company-livewire-just-filed-for-bankruptcy-but-theres-more/
 - news | Electrek | 2026-12-10 | Renault to sell Geely, Zeekr, and Lynk & Co cars in Brazil, Korea, Argentina | https://electrek.co/2026/12/10/renault-geely-zeekr-lynk-co-distribution-brazil-korea-argentina/

@@ -1,4 +1,4 @@
-# science — 2026-12-11 (Tokyo) — 120 items
+# science — 2026-12-11 (Tokyo) — 148 items
 # kind | source | published | title | link
 
 - institute | MIT News (research) | 2026-12-10 | Sophia Henneberg and Shu-Heng Shao receive Department of Energy Early Career Awards | https://news.mit.edu/2026/sophia-henneberg-shu-heng-shao-receive-doe-early-career-awards-1210
@@ -32,6 +32,7 @@
 - news | New Scientist | 2026-12-10 | The great xenon paradox that has puzzled scientists for decades | https://www.newscientist.com/article/2590417-the-great-xenon-paradox-that-has-puzzled-scientists-for-decades/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-10 | Could open AI models be made illegal due to the risks to cryptography? | https://www.newscientist.com/article/2603997-could-open-ai-models-be-made-illegal-due-to-the-risks-to-cryptography/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-10 | The Milky Way might not collide with the Andromeda galaxy, after all | https://www.newscientist.com/article/2603862-the-milky-way-might-not-collide-with-the-andromeda-galaxy-after-all/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-10 | Humpback whales use their huge fins as radiators to avoid overheating | https://www.newscientist.com/article/2603452-humpback-whales-use-their-huge-fins-as-radiators-to-avoid-overheating/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | Phys.org | 2026-12-10 | Riding the Kuroshio: Small robotic boat tracks seafloor shifts to the centimeter | https://phys.org/news/2026-12-kuroshio-small-robotic-boat-tracks.html
 - news | Phys.org | 2026-12-10 | Training in nonviolent action and peacebuilding reduces state repression in Sudan | https://phys.org/news/2026-12-nonviolent-action-peacebuilding-state-repression.html
 - news | Phys.org | 2026-12-10 | Rare Idaho crocodilian fossils reveal ancient links between continents | https://phys.org/news/2026-12-rare-idaho-crocodilian-fossils-reveal.html
@@ -108,11 +109,38 @@
 - news | Phys.org | 2026-12-10 | Malaria changed us more profoundly than we thought: The impact of malaria on early human populations | https://phys.org/news/2026-12-malaria-profoundly-thought-impact-early.html
 - news | Phys.org | 2026-12-10 | Why some galaxies in the Spiderweb protocluster may have stopped forming stars in the early universe | https://phys.org/news/2026-12-galaxies-spiderweb-protocluster-stars-early.html
 - news | Phys.org | 2026-12-10 | Credible food waste messages influence hotel guests | https://phys.org/news/2026-12-credible-food-messages-hotel-guests.html
+- news | Phys.org | 2026-12-10 | Detecting pre-collapse seismic signals for Nepal's deadly August flood | https://phys.org/news/2026-12-pre-collapse-seismic-nepal-deadly.html
+- news | Phys.org | 2026-12-10 | New maps show one of last great caribou migrations under pressure in northern Québec | https://phys.org/news/2026-12-great-caribou-migrations-pressure-northern.html
+- news | Phys.org | 2026-12-10 | Humpback whales avoid overheating in Hawaiʻi thanks to colossal fin radiators | https://phys.org/news/2026-12-humpback-whales-overheating-hawaii-colossal.html
+- news | Phys.org | 2026-12-10 | Audio database for studying babies' communication | https://phys.org/news/2026-12-audio-database-babies-communication.html
+- news | Phys.org | 2026-12-10 | Targeted changes between an enzyme's subunits can rewire its regulation | https://phys.org/news/2026-12-enzyme-subunits-rewire.html
+- news | Phys.org | 2026-12-10 | Employees who chase a rival boost their own performance but quietly cost their organization | https://phys.org/news/2026-12-employees-rival-boost-quietly.html
+- news | Phys.org | 2026-12-10 | Signal amplification and software sharpen results for more sustainable magnetic resonance | https://phys.org/news/2026-12-amplification-software-sharpen-results-sustainable.html
+- news | Phys.org | 2026-12-10 | Pretreatment strategy helps antibiotics overcome bacterial biofilm defenses | https://phys.org/news/2026-12-pretreatment-strategy-antibiotics-bacterial-biofilm.html
+- news | Phys.org | 2026-12-10 | Communication across team boundaries boosts customer satisfaction | https://phys.org/news/2026-12-communication-team-boundaries-boosts-customer.html
+- news | Phys.org | 2026-12-10 | Firing harpoons into a moon crater could build a giant radio telescope | https://phys.org/news/2026-12-harpoons-moon-crater-giant-radio.html
+- news | Phys.org | 2026-12-11 | Astronomers discover dark matter–dominated galaxy at the end of an unusual galactic trail | https://phys.org/news/2026-12-astronomers-dark-matterdominated-galaxy-unusual.html
+- news | Phys.org | 2026-12-11 | Your phone is recapping your year. But who decides what mattered? | https://phys.org/news/2026-12-recapping-year.html
+- news | Phys.org | 2026-12-11 | Wildfires could finally come with a forecast | https://phys.org/news/2026-12-wildfires.html
+- news | Phys.org | 2026-12-11 | Women's or men's soccer? Spectators struggle to tell them apart without visual cues | https://phys.org/news/2026-12-women-men-soccer-spectators-struggle.html
+- news | Phys.org | 2026-12-11 | Mistakes in DNA repair and copying may explain a widespread mutation pattern | https://phys.org/news/2026-12-dna-widespread-mutation-pattern.html
+- news | Phys.org | 2026-12-11 | A busier highway could endanger healthy toad populations in British Columbia, research shows | https://phys.org/news/2026-12-busier-highway-endanger-healthy-toad.html
+- news | Phys.org | 2026-12-11 | X-rays reveal how a protein senses light by slowly unfolding | https://phys.org/news/2026-12-rays-reveal-protein-slowly-unfolding.html
+- news | Phys.org | 2026-12-11 | Hope is the thing with hooves—Arabian oryx takes another step on the road to recovery | https://phys.org/news/2026-12-hooves-arabian-oryx-road-recovery.html
+- news | Phys.org | 2026-12-11 | NASA upgrades weather models for weeks, months ahead | https://phys.org/news/2026-12-nasa-weather-weeks-months.html
+- news | Phys.org | 2026-12-11 | AI-powered shopping could change how businesses win and keep customers | https://phys.org/news/2026-12-ai-powered-businesses-customers.html
+- news | Phys.org | 2026-12-11 | Enigmatic planetary nebulae remain key to Milky Way's chemical enrichment | https://phys.org/news/2026-12-enigmatic-planetary-nebulae-key-milky.html
+- news | Phys.org | 2026-12-11 | Scientists identify unfamiliar seaweed species in San Diego waters | https://phys.org/news/2026-12-scientists-unfamiliar-seaweed-species-san.html
+- news | Phys.org | 2026-12-11 | Electron microscopy reveals how spiral grooves emerge on chiral gold nanoparticles | https://phys.org/news/2026-12-electron-microscopy-reveals-spiral-grooves.html
+- news | Phys.org | 2026-12-11 | NASA's IMAP takes its turn in the spotlight, reveals new structures in the heliosphere | https://phys.org/news/2026-12-nasa-imap-spotlight-reveals-heliosphere.html
 - news | Science (news) | 2026-12-09 | Small brains, big skills: How human ancestors butchered an elephant 2.6 million years ago | https://www.science.org/content/article/small-brains-big-skills-how-human-ancestors-butchered-elephant-2-6-million-years-ago
 - news | Science (news) | 2026-12-10 | Can injections of mitochondria combat aging and disease? Bold idea faces skepticism | https://www.science.org/content/article/can-injections-mitochondria-combat-aging-and-disease-bold-idea-faces-skepticism
 - news | Science (news) | 2026-12-10 | Did the 1977 ‘Russian flu’ really kill 700,000 people? | https://www.science.org/content/article/did-1977-russian-flu-really-kill-700-000-people
 - news | Science (news) | 2026-12-10 | New telescope data complicate search for life on Saturn’s moon | https://www.science.org/content/article/new-telescope-data-complicate-search-life-saturn-s-moon
 - news | Science (news) | 2026-12-10 | Dough! Blobs unearthed in the Amazon reveal residents made bread hundreds of years ago | https://www.science.org/content/article/dough-blobs-unearthed-amazon-reveal-residents-made-bread-hundreds-years-ago
+- news | Science (news) | 2026-12-10 | Simple, cheap treatment cuts cholera risk in children | https://www.science.org/content/article/simple-cheap-treatment-cuts-cholera-risk-children
+- news | Science (news) | 2026-12-10 | Crackdown on flimsy health survey papers makes a dent | https://www.science.org/content/article/crackdown-flimsy-health-survey-papers-makes-dent
+- news | Science (news) | 2026-12-10 | Many more victims of nuclear tests in French Polynesia set to receive compensation | https://www.science.org/content/article/many-more-victims-nuclear-tests-french-polynesia-set-receive-compensation
 - news | ScienceDaily top science | 2026-12-10 | AI uncovers hidden Ozempic side effects in 400,000 Reddit posts | https://www.sciencedaily.com/releases/2026/12/261209015451.htm
 - news | ScienceDaily top science | 2026-12-10 | Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench | https://www.sciencedaily.com/releases/2026/12/261208005148.htm
 - news | ScienceDaily top science | 2026-12-10 | A popular superfood could help fight vitamin B12 deficiency | https://www.sciencedaily.com/releases/2026/12/261209014632.htm

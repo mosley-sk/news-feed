@@ -1,4 +1,4 @@
-# tech — 2026-12-11 (Tokyo) — 146 items
+# tech — 2026-12-11 (Tokyo) — 157 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-10 | West Virginia Is Building America's Data-Center Dystopia | https://www.404media.co/west-virginia-is-building-americas-data-center-dystopia/
@@ -29,11 +29,14 @@
 - news | Hacker News (200+ points) | 2026-12-10 | Qwen-SVG | https://github.com/QwenLM/Qwen-SVG
 - news | Hacker News (200+ points) | 2026-12-10 | Gemini Transcribe 1 | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
 - news | Hacker News (200+ points) | 2026-12-10 | Private equity is making pet care worse, vets and owners say | https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care
+- news | Hacker News (200+ points) | 2026-12-10 | Evangelion UI | https://www.ff.bio/ui/evangelion
 - news | Hacker News (200+ points) | 2026-12-10 | DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO | https://maccus.fr/en/deepseek-ipo-250-billion/
+- news | Hacker News (200+ points) | 2026-12-10 | The vulnerability flood is 40 years of technical debt [pdf] | https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf
 - news | Hacker News (200+ points) | 2026-12-10 | Worst. Car Rental. Ever. | http://blog.rongarret.info/2026/12/worst-car-rental-ever.html
 - news | Hacker News (200+ points) | 2026-12-10 | Attention really is all you need | https://nickalexander.org/attention-really-is-all-you-need.html
 - news | Hacker News (200+ points) | 2026-12-10 | GitLab Pushes a Prompt Injection to Every Instance | https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/
 - news | Hacker News (200+ points) | 2026-12-10 | Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel | https://www.bbc.com/news/articles/cvj6lg1nk2p2o
+- news | Hacker News (200+ points) | 2026-12-10 | Bring back netbooks please | https://jetgirl.art/bring-back-netbooks-please/
 - blog | Hugging Face blog | 2026-12-10 | Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations | https://huggingface.co/blog/evaleval-eu-ai-office
 - blog | Hugging Face blog | 2026-12-10 | Phonon TTS now speaks 15 languages | https://huggingface.co/blog/phonon-15-languages
 - blog | Hugging Face blog | 2026-12-10 | Accelerating Color’s beta development with open models | https://huggingface.co/blog/color-speech
@@ -68,6 +71,7 @@
 - news | TechCrunch | 2026-12-10 | Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman | https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/
 - news | TechCrunch | 2026-12-10 | StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4 | https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/
 - news | TechCrunch | 2026-12-10 | It shouldn’t be this easy to launch an online smear campaign | https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/
+- news | TechCrunch | 2026-12-11 | Nvidia’s stock gives back its Huang bump entirely | https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/
 - news | Techmeme | 2026-12-10 | Jensen Huang is set to appear before the House Permanent Select Committee on Intelligence for a closed-door hearing on Thursday, his third hearing in two weeks (David McCabe/New York Times) | https://www.techmeme.com/261210/p14#a261210p14
 - news | Techmeme | 2026-12-10 | A look at the NSA's history with encryption after the agency's AI warnings; companies should look past the NSA's advice to the options cryptographers trust most (Christopher Soghoian) | https://www.techmeme.com/261210/p15#a261210p15
 - news | Techmeme | 2026-12-10 | Amazon SVP Panos Panay says the company plans "a whole slew of new devices" over the coming years, including a push into mobile AI gadgets "for sure" in 2027 (Mark Gurman/Bloomberg) | https://www.techmeme.com/261210/p16#a261210p16
@@ -102,6 +106,9 @@
 - news | Techmeme | 2026-12-10 | Rogo, which makes AI tools for investment banks, raised a $400M Series E at a $3.75B valuation, says annual recurring revenue grew ~6x since January to $100M+ (Julie Bort/TechCrunch) | https://www.techmeme.com/261210/p50#a261210p50
 - news | Techmeme | 2026-12-10 | At a hearing, Trump's cyber director nominee Kirsten Davies endorsed a reporting requirement for rogue AI incidents, refused to call January 6 an attack, more (Eric Geller/Cybersecurity Dive) | https://www.techmeme.com/261210/p51#a261210p51
 - news | Techmeme | 2026-12-10 | OpenAI hires longtime Uber marketing exec Georgie Jeffreys as CMO, reporting to corporate affairs chief Jill Hazelbaker, who joined from Uber in early December (Mark Stenberg/Adweek) | https://www.techmeme.com/261210/p52#a261210p52
+- news | Techmeme | 2026-12-11 | Sources: Plaid has hired bankers for an IPO that could come in Q1 2027 and could seek a valuation of around $15B or more, up from $8B earlier this year (Wall Street Journal) | https://www.techmeme.com/261210/p53#a261210p53
+- news | Techmeme | 2026-12-11 | Jeff Klingner, a Google engineer for 14 years, resigned from his role because he was "alarmed about the reckless pace of AI development" at the company (Rebecca Bellan/TechCrunch) | https://www.techmeme.com/261210/p54#a261210p54
+- news | Techmeme | 2026-12-11 | Rowan says it is pausing work on its Texas data center, part of a $4.2B buildout leased to a major US tech firm, while a state-ordered audit delays grid hookup (Naureen S Malik/Bloomberg) | https://www.techmeme.com/261210/p55#a261210p55
 - news | The Register | 2026-12-10 | E-tailer tied 2FA to an employee’s phone - then lost access to accounts after they quit | https://www.theregister.com/security/2026/12/10/e-tailer-tied-2fa-to-an-employees-phone-then-lost-access-to-accounts-after-they-quit/5315752
 - news | The Register | 2026-12-10 | MPs press datacenter lobby on water, sovereignty, and local community say | https://www.theregister.com/off-prem/2026/12/10/mps-press-datacenter-lobby-on-water-sovereignty-and-local-community-say/5315553
 - news | The Register | 2026-12-10 | Developer gives vintage Sun workstation a reason to boot again | https://www.theregister.com/os-platforms/2026/12/10/developer-gives-vintage-sun-workstation-a-reason-to-boot-again/5315597
@@ -133,6 +140,10 @@
 - news | The Verge | 2026-12-10 | The PlayStation 5 is back in stock, likely for a very limited time | https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026
 - news | The Verge | 2026-12-10 | The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude | https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants
 - news | The Verge | 2026-12-10 | The Odyssey 4K Blu-ray is supposed to look that way | https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice
+- news | The Verge | 2026-12-11 | The Game Awards 2026: All the biggest news and trailers | https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements
+- news | The Verge | 2026-12-11 | The next BioShock is a new shooter called Memento Mori | https://www.theverge.com/games/1054313/bioshock-memento-mori-remake
+- news | The Verge | 2026-12-11 | Fallout season 3 streams in the summer | https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video
+- news | The Verge | 2026-12-11 | Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards | https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards
 - news | Wired | 2026-12-10 | My Go-To Travel Outfit From Comfrt Is Half-Price | https://www.wired.com/story/comfrt-airplane-mode-deal/
 - news | Wired | 2026-12-10 | The 12 Best Gifts for Music Lovers | https://www.wired.com/story/the-12-best-gifts-for-music-lovers/
 - news | Wired | 2026-12-10 | Best Bluetooth Speaker (2026): JBL, Sonos, Marshall, and More | https://www.wired.com/story/best-bluetooth-speakers/

@@ -1,4 +1,4 @@
-# japan — 2026-12-11 (Tokyo) — 58 items
+# japan — 2026-12-11 (Tokyo) — 79 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-10 | North Korea performs ballistic missile tests for 2nd consecutive day | https://japantoday.com/category/world/north-korea-launches-an-unidentified-projectile-toward-the-sea-seoul-says
@@ -28,6 +28,8 @@
 - news | Japan Today | 2026-12-10 | Don McLean, who wrote the masterpiece eulogy 'American Pie,' dies at 81 | https://japantoday.com/category/entertainment/don-mclean-who-wrote-the-masterpiece-eulogy-%27american-pie-%27-dies-at-81
 - news | Japan Today | 2026-12-10 | Ex-SDF member gets 11 years for stabbing woman who spurned him | https://japantoday.com/category/crime/ex-member-of-japan%27s-armed-forces-gets-11-years-over-2025-stabbing
 - news | Japan Today | 2026-12-10 | Bournemouth made to wait for Europa League last-16 place; Milan cruises | https://japantoday.com/category/sports/bournemouth-made-to-wait-for-europa-league-last-16-place-milan-cruise
+- news | Japan Today | 2026-12-11 | Defense policy bill would block Trump’s ‘Department of War’ rebranding and push for Iran war details | https://japantoday.com/category/world/defense-policy-bill-would-block-trump%E2%80%99s-%E2%80%98department-of-war%E2%80%99-rebranding-and-push-for-iran-war-details
+- news | Japan Today | 2026-12-11 | Australia says cyber threats 'accelerated' by AI after major hacks | https://japantoday.com/category/world/australia-says-cyber-threats-%27accelerated%27-by-ai-after-major-hacks
 - news | Nikkei Asia |  | US Congress crafts chip bills while keeping up the heat on Nvidia's Huang | https://asia.nikkei.com/business/technology/artificial-intelligence/us-congress-crafts-chip-bills-while-keeping-up-the-heat-on-nvidia-s-huang
 - news | Nikkei Asia |  | China says domestic demand, employment are top 2027 priorities | https://asia.nikkei.com/economy/china-says-domestic-demand-employment-are-top-2027-priorities
 - news | Nikkei Asia |  | Mitsui Fudosan to launch quantum industry networking hub in Tokyo | https://asia.nikkei.com/business/markets/property/mitsui-fudosan-to-launch-quantum-industry-networking-hub-in-tokyo
@@ -47,6 +49,11 @@
 - news | Nikkei Asia |  | Murata turns tiny capacitors into big profits for latest bet on AI | https://asia.nikkei.com/spotlight/supply-chain/murata-turns-tiny-capacitors-into-big-profits-for-latest-bet-on-ai
 - news | Nikkei Asia |  | Nvidia's Huang unveils chip sales overhaul amid congressional pressure | https://asia.nikkei.com/business/tech/semiconductors/nvidia-s-huang-unveils-chip-sales-overhaul-amid-congressional-pressure
 - news | Nikkei Asia |  | Japan eyes new EV tax starting at around $25 a year | https://asia.nikkei.com/business/automobiles/electric-vehicles/japan-eyes-new-ev-tax-starting-at-around-25-a-year
+- news | Nikkei Asia |  | 25 years on, China's WTO accession fuels debate as its trade surplus swells | https://asia.nikkei.com/economy/trade/25-years-on-china-s-wto-accession-fuels-debate-as-its-trade-surplus-swells
+- news | Nikkei Asia |  | Asian stocks, currencies fall amid Fed hawkishness, AI concerns | https://asia.nikkei.com/business/markets/asian-stocks-currencies-fall-amid-fed-hawkishness-ai-concerns
+- news | Nikkei Asia |  | China's Li Auto goes to Europe to take on Audi, BMW and Mercedes-Benz | https://asia.nikkei.com/spotlight/electric-cars-in-china/china-s-li-auto-goes-to-europe-to-take-on-audi-bmw-and-mercedes-benz
+- news | Nikkei Asia |  | Japan food price hikes move forward ahead of consumption tax cut | https://asia.nikkei.com/business/food-beverage/japan-food-price-hikes-move-forward-ahead-of-consumption-tax-cut
+- news | Nikkei Asia |  | EU aims new trade tools at China as critics doubt effectiveness | https://asia.nikkei.com/economy/trade/eu-aims-new-trade-tools-at-china-as-critics-doubt-effectiveness
 - news | The Japan Times | 2026-12-10 | Russia’s clownish ‘transcript’ of a fake U.K.-France phone call isn’t funny | https://www.japantimes.co.jp/commentary/2026/12/10/world/russias-fake-uk-france-phone-call/
 - news | The Japan Times | 2026-12-10 | Tokyo police raid homes of Myanmar protesters | https://www.japantimes.co.jp/news/2026/12/10/japan/crime-legal/myanmar-protesters-tokyo-raid/
 - news | The Japan Times | 2026-12-10 | Undeclared income of wealthy totals ¥110.4 billion in Japan | https://www.japantimes.co.jp/news/2026/12/10/japan/undeclared-income-wealthy/
@@ -59,3 +66,17 @@
 - news | The Japan Times | 2026-12-10 | Japan’s same-sex marriage advocates pin hopes on Supreme Court | https://www.japantimes.co.jp/news/2026/12/10/japan/society/japan-same-sex-marriage-hopes/
 - news | The Japan Times | 2026-12-10 | Putin doubles down on Ukraine war aims as Russians ask when it will end | https://www.japantimes.co.jp/news/2026/12/10/world/russia-ukraine-war-aims/
 - news | The Japan Times | 2026-12-10 | Israel’s Eisenkot unseats Netanyahu as PM after hard-fought vote | https://www.japantimes.co.jp/news/2026/12/11/world/politics/eisenkot-unseats-netanyahu/
+- news | The Japan Times | 2026-12-11 | A depopulating Niigata pinned its hopes on art. Has it worked? | https://www.japantimes.co.jp/culture/2026/12/11/art/echigo-tsumari-art-depopulation-tourism/
+- news | The Japan Times | 2026-12-11 | The challenges awaiting Gadi Eisenkot, Israel’s new leader | https://www.japantimes.co.jp/news/2026/12/11/world/politics/eisenkot-challenges/
+- news | The Japan Times | 2026-12-11 | Huang vows to tighten control of Nvidia chips to fight smuggling | https://www.japantimes.co.jp/business/2026/12/11/companies/nvidia-chip-curbs-smuggling/
+- news | The Japan Times | 2026-12-11 | Trump says U.S. will extend its trade truce with China | https://www.japantimes.co.jp/business/2026/12/11/markets/trump-china-trade-truce/
+- news | The Japan Times | 2026-12-11 | Nvidia’s Huang voices regret for ‘poor judgment’ on security | https://www.japantimes.co.jp/news/2026/12/11/world/politics/jensen-huang-poor-judgment/
+- news | The Japan Times | 2026-12-11 | Takeda CEO says narcolepsy drug is off to strong start in U.S. | https://www.japantimes.co.jp/business/2026/12/11/companies/takeda-ceo-narcolepsy-drug/
+- news | The Japan Times | 2026-12-11 | China’s Starlink rival likely to miss deadline for Brazil debut | https://www.japantimes.co.jp/business/2026/12/11/companies/china-starlink-rival/
+- news | The Japan Times | 2026-12-11 | Japanese foodies are giving in to their guilty pleasures | https://www.japantimes.co.jp/life/2026/12/11/language/guilty-pleasure-japanese-language/
+- news | The Japan Times | 2026-12-11 | DeepSeek weighs $250 billion IPO valuation, sources say | https://www.japantimes.co.jp/business/2026/12/11/companies/deepseek-ipo-valuation/
+- news | The Japan Times | 2026-12-11 | Man’s Atherton steps up Japan AI bets as fear drives others out | https://www.japantimes.co.jp/business/2026/12/11/companies/man-group-ai-stocks-japan/
+- news | The Japan Times | 2026-12-11 | Japanese women shine alongside Ilia Malinin at Grand Prix Final | https://www.japantimes.co.jp/sports/2026/12/11/more-sports/grand-prix-final-japanese-women/
+- news | The Japan Times | 2026-12-11 | El Nino rains flood coastal Ecuador, causing deaths and property losses | https://www.japantimes.co.jp/environment/2026/12/11/climate-change/ecuador-flood-el-nino/
+- news | The Japan Times | 2026-12-11 | BOJ watchers expect rate hikes in both December and March | https://www.japantimes.co.jp/business/2026/12/11/economy/boj-rate-hikes-december-march/
+- news | The Japan Times | 2026-12-11 | Confidential births at Kumamoto hospital reach 89 over five years | https://www.japantimes.co.jp/news/2026/12/11/japan/society/kumamoto-confidential-births/

@@ -1,4 +1,4 @@
-# world — 2026-12-11 (Tokyo) — 216 items
+# world — 2026-12-11 (Tokyo) — 235 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-10 | Nvidia cuts Jensen Huang’s salary to $1: How will he get by? | https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by?traffic_source=rss
@@ -61,6 +61,15 @@
 - news | Al Jazeera | 2026-12-10 | Trump awarded honorary FBI agent title despite felony convictions | https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_trump-awarded-honorary-fbi-agent-title-101226?traffic_source=rss
 - news | Al Jazeera | 2026-12-10 | Raging floods deluge parts of northeast Afghanistan | https://www.aljazeera.com/video/newsfeed/2026/12/10/raging-floods-deluge-parts-of-northeast-afghanistan?traffic_source=rss
 - news | Al Jazeera | 2026-12-11 | Iran war live: Tehran closes some schools to save energy as shortages hit | https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Kenya’s femicide crisis: When home is no longer safe | https://www.aljazeera.com/news/2026/12/11/kenyas-femicide-crisis-when-home-is-no-longer-safe?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | World reacts as Gadi Eisenkot prepares to lead Israel | https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Israel’s new PM Eisenkot holds first cabinet meeting | https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_israeli-pm-eisenkot-holds-first-cabinet-meeting-101226?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Nvidia’s Huang announces new safeguards to prevent chip transfers to China | https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Uzbekistan’s Javokhir Sindarov wins World Chess Championship at 21 | https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | US lawmakers blast Nvidia CEO after classified hearing | https://www.aljazeera.com/video/newsfeed/2026/12/11/us-lawmakers-blast-nvidia-ceo-after-classified-hearing?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | US, South Korea agree to resume nuclear submarine and fuel talks | https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Salman Rushdi attacker gets 10 more years for aiding Hezbollah | https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Netanyahu is out. So what’s next for Palestinians? | https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians?traffic_source=rss
 - news | BBC Asia | 2026-12-10 | As Canada welcomes Indian PM Modi, Sikh activists say they feel abandoned | https://www.bbc.co.uk/news/articles/cry8623g8208o?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-10 | Huang says Nvidia will overhaul chip sales model amid smuggling concerns | https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-10 | 'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef | https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss
@@ -80,8 +89,11 @@
 - news | BBC World | 2026-12-10 | Ukrainian strike on Russian city of Taganrog kills 14, authorities say | https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-10 | AI firms want Australia to change copyright laws - artists are crying foul | https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-10 | Buyer of Princess Diana's $5.8m 'revenge dress' revealed | https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-10 | Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses | https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-10 | Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote | https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-10 | Looking back at the career of American Pie singer Don McLean | https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-11 | Gadi Eisenkot is Israel's new PM – how could it change the country? | https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-11 | Watch: BBC inside court as Thomas Markle pleads not guilty | https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-10 | What role did ChatGPT play in Canadian school shooting? | https://www.dw.com/en/what-role-did-chatgpt-play-in-canadian-school-shooting/a-80184856?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-10 | How Russia's war against Ukraine is changing life in Kaliningrad | https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-10 | EU reaches key agreement on digital euro | https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-world-4025-rdf
@@ -138,6 +150,7 @@
 - news | France 24 | 2026-12-10 | Nvidia case a 'counterintelligence catastrophe': US lawmaker | https://www.france24.com/en/nvidia-case-a-counterintelligence-catastrophe-us-lawmaker
 - news | France 24 | 2026-12-10 | 'A sense of pride in Blackness and a sense of common purpose among Black people on the rise' | https://www.france24.com/en/tv-shows/spotlight/20261210-a-sense-of-pride-in-blackness-and-a-sense-of-common-purpose-among-black-people-on-the-rise
 - news | France 24 | 2026-12-10 | Lisnard casts himself as ‘antidote to extremes’ in French presidential race | https://www.france24.com/en/europe/20261210-lisnard-casts-himself-as-antidote-to-extremes-in-french-presidential-race
+- news | France 24 | 2026-12-11 | Nvidia's Huang pledges new safeguards to prevent chip smuggling to China | https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china
 - news | NPR World | 2026-12-09 | The world's billionaires are getting richer. What does that mean for everyone else? | https://www.npr.org/2026/12/09/nx-s1-6069618/global-billionaires-wealth-ubs-report-2026
 - news | NPR World | 2026-12-10 | Why Princess Diana's beloved revenge dress sold for $7.2 million | https://www.npr.org/2026/12/10/nx-s1-6070767/princess-diana-revenge-dress-auction-sothebys
 - news | NPR World | 2026-12-10 | What to know about Israel's new government | https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government
@@ -174,6 +187,8 @@
 - news | New York Times World | 2026-12-10 | Itamar Ben-Gvir pulled Israel to the far right. He’s out, but his influence lingers. | https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/itamar-ben-gvir-pulled-israel-to-the-far-right-hes-out-but-his-influence-lingers
 - news | New York Times World | 2026-12-10 | Thomas Markle Sr. Pleads Not Guilty in Child Sex Abuse Material Case | https://www.nytimes.com/2026/12/10/us/meghan-markle-father-child-sexual-abuse-hearing.html
 - news | New York Times World | 2026-12-10 | Palestinians React to New Israeli Government and Netanyahu’s Ouster | https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html
+- news | New York Times World | 2026-12-11 | Eisenkot hopes to heal Israel. His opponents seem bent on sowing division. | https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-hopes-to-heal-israel-his-opponents-seem-bent-on-sowing-division
+- news | New York Times World | 2026-12-11 | Congressional Democrats greet the new Israeli government with measured hope, and silence. | https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/congressional-democrats-greet-the-new-israeli-government-with-measured-hope-and-silence
 - news | The Economist: The world this week | 2026-12-10 | Cartoon: Donald Trump’s ballroom | https://www.economist.com/the-world-this-week/2026/12/10/cartoon-donald-trumps-ballroom
 - news | The Economist: The world this week | 2026-12-10 | Business | https://www.economist.com/the-world-this-week/2026/12/10/business
 - news | The Economist: The world this week | 2026-12-10 | Politics | https://www.economist.com/the-world-this-week/2026/12/10/politics
@@ -208,6 +223,10 @@
 - news | The Guardian World | 2026-12-10 | Jim Chalmers announces cuts to infrastructure, NDIS and home battery programs as part of $13bn in Myefo savings | https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings
 - news | The Guardian World | 2026-12-10 | Thomas Markle, Meghan’s father, pleads not guilty to child sexual abuse material charges | https://www.theguardian.com/us-news/2026/dec/10/thomas-markle-meghan-plea
 - news | The Guardian World | 2026-12-10 | Australian attorney general’s department hit by cyber-attack as Woolworths remains offline | https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline
+- news | The Guardian World | 2026-12-11 | Cost of Palantir’s NHS data contract triples to £570m | https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office
+- news | The Guardian World | 2026-12-11 | Revealed: Woolworths cyber-attack far greater than reported, hitting CCTV and hot food systems | https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff
+- news | The Guardian World | 2026-12-11 | CFMEU witness denies feeling intimidated by Mick Gatto’s presence at Big Build inquiry | https://www.theguardian.com/australia-news/2026/dec/11/cfmeu-witness-denies-feeling-intimidated-mick-gatto-big-build-royal-commission-ntwnfb
+- news | The Guardian World | 2026-12-11 | Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government – latest news | https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates
 - official | UN News | 2026-12-10 | Myanmar: Families turn to opium cultivation as poverty and displacement deepen | https://news.un.org/feed/view/en/story/2026/12/1168973
 - official | UN News | 2026-12-10 | ‘Stand with children’: UNICEF launches $7.63 billion appeal for 2027 | https://news.un.org/feed/view/en/story/2026/12/1168972
 - official | UN News | 2026-12-10 | ‘You can be anyone you want to be’: Forced to marry at 14, Malawian woman reclaims her future | https://news.un.org/feed/view/en/story/2026/12/1168960

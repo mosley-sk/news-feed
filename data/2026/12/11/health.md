@@ -1,4 +1,4 @@
-# health — 2026-12-11 (Tokyo) — 83 items
+# health — 2026-12-11 (Tokyo) — 135 items
 # kind | source | published | title | link
 
 - news | Medical Xpress | 2026-12-10 | New skin map could hold the key to curative eczema and psoriasis treatments | https://medicalxpress.com/news/2026-12-skin-key-curative-eczema-psoriasis.html
@@ -66,6 +66,20 @@
 - news | Medical Xpress | 2026-12-10 | 'Super peas' uncover new link between gut microbiome and appetite control | https://medicalxpress.com/news/2026-12-super-peas-uncover-link-gut.html
 - news | Medical Xpress | 2026-12-10 | A symphony against diabetes: Two molecular pathways unite to safeguard insulin-producing cells | https://medicalxpress.com/news/2026-12-symphony-diabetes-molecular-pathways-safeguard.html
 - news | Medical Xpress | 2026-12-10 | Robot holds probe steadier than human operators in optical tissue scans | https://medicalxpress.com/news/2026-12-robot-probe-steadier-human-optical.html
+- news | Medical Xpress | 2026-12-10 | Nearly 30% of US adolescents and young adults spend 9 or more hours a day on screens for entertainment | https://medicalxpress.com/news/2026-12-adolescents-young-adults-hours-day.html
+- news | Medical Xpress | 2026-12-10 | Who am I now? How chronic pain shapes a young person's sense of self | https://medicalxpress.com/news/2026-12-chronic-pain-young-person.html
+- news | Medical Xpress | 2026-12-10 | Common drugs promote cell death pathway that could be utilized to overcome radiation resistance | https://medicalxpress.com/news/2026-12-common-drugs-cell-death-pathway.html
+- news | Medical Xpress | 2026-12-10 | Scientists establish new vivax malaria research model to accelerate development of vaccines and treatments | https://medicalxpress.com/news/2026-12-scientists-vivax-malaria-vaccines-treatments.html
+- news | Medical Xpress | 2026-12-10 | Brain stimulation combined with nutrition education reduces food cravings in women with obesity | https://medicalxpress.com/news/2026-12-brain-combined-nutrition-food-cravings.html
+- news | Medical Xpress | 2026-12-10 | Childhood obesity threatens the long‑term health of younger generations—and it's on the rise around the world | https://medicalxpress.com/news/2026-12-childhood-obesity-threatens-longterm-health.html
+- news | Medical Xpress | 2026-12-11 | Our immune systems remember viruses, but we can still get infected again | https://medicalxpress.com/news/2026-12-immune-viruses-infected.html
+- news | Medical Xpress | 2026-12-11 | A new potential therapeutic target to understand and treat a rare leukodystrophy | https://medicalxpress.com/news/2026-12-potential-therapeutic-rare-leukodystrophy.html
+- news | Medical Xpress | 2026-12-11 | AI scribes are coming to your hospital bedside, raising questions about privacy, accuracy and consent | https://medicalxpress.com/news/2026-12-ai-scribes-hospital-bedside-privacy.html
+- news | Medical Xpress | 2026-12-11 | The toll of adversity in childhood is already apparent by age 8, research shows | https://medicalxpress.com/news/2026-12-toll-adversity-childhood-apparent-age.html
+- news | Medical Xpress | 2026-12-11 | Six changes families can make to help kids move more | https://medicalxpress.com/news/2026-12-families-kids.html
+- news | Medical Xpress | 2026-12-11 | WHO warns 'fragile' progress against malaria could be lost | https://medicalxpress.com/news/2026-12-fragile-malaria-lost.html
+- news | Medical Xpress | 2026-12-11 | Emergency departments rarely prescribe alcohol use disorder medications, study finds | https://medicalxpress.com/news/2026-12-emergency-departments-rarely-alcohol-disorder.html
+- news | Medical Xpress | 2026-12-11 | Q&A: What happens when local anesthesia enters the bloodstream? | https://medicalxpress.com/news/2026-12-qa-local-anesthesia-bloodstream.html
 - journal | Nature Medicine | 2026-12-10 | Targeting inflammation to intercept lung precancers | https://www.nature.com/articles/s41591-026-04753-4
 - journal | Nature Medicine | 2026-12-10 | IL-1β-neutralizing antibody canakinumab for lung precancer interception: phase 2 Can-Prevent-Lung trial interim results | https://www.nature.com/articles/s41591-026-04780-1
 - journal | Nature Medicine | 2026-12-10 | Single-cell and spatial transcriptomic atlas of skin pathological niches | https://www.nature.com/articles/s41591-026-04738-3
@@ -78,9 +92,47 @@
 - news | STAT News | 2026-12-10 | STAT+: Democrats to target insurance execs | https://www.statnews.com/2026/12/10/democrats-health-insurer-hearings-medicare-for-all-government-shutdown/?utm_campaign=rss
 - news | STAT News | 2026-12-10 | STAT+: Warren Buffett called health care an economic ‘tapeworm.’ He couldn’t stop it | https://www.statnews.com/2026/12/10/warren-buffett-healthcare-costs-joint-project-dimon-bezos-haven/?utm_campaign=rss
 - news | STAT News | 2026-12-10 | Preventing heart disease means acting across a lifetime, guidelines say in a major shift | https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/?utm_campaign=rss
+- news | STAT News | 2026-12-10 | STAT+: Massachusetts watchdog demands UnitedHealth, other firms rein in health spending | https://www.statnews.com/2026/12/10/massachusetts-health-care-cost-regulator-targets-bcbs-unitedhealthcare/?utm_campaign=rss
 - news | ScienceDaily top health | 2026-12-10 | Scientists discover a hidden switch that could shut down arthritis pain | https://www.sciencedaily.com/releases/2026/12/261209060255.htm
 - news | ScienceDaily top health | 2026-12-10 | Tiny magnets implanted in muscles could make prosthetic hands feel real | https://www.sciencedaily.com/releases/2026/12/261208005152.htm
 - news | ScienceDaily top health | 2026-12-10 | The secret to better brain stimulation may be all in the timing | https://www.sciencedaily.com/releases/2026/12/261208005153.htm
 - news | ScienceDaily top health | 2026-12-10 | Scientists link popular childhood foods to anxiety, aggression, and hyperactivity | https://www.sciencedaily.com/releases/2026/12/261208005155.htm
 - news | ScienceDaily top health | 2026-12-10 | Scientists discover a way to kill cancer cells by making them consume more sugar | https://www.sciencedaily.com/releases/2026/12/261209060300.htm
+- journal | The Lancet | 2026-09-18 | [Lecture] Precision prevention and early detection: framework for a new clinical cancer control pathway | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01669-7/fulltext?rss=yes
+- journal | The Lancet | 2026-11-04 | [Articles] Preparing for responsive management versus renal dialysis in older people living with kidney failure and frailty or multimorbidity in the UK (Prepare for Kidney Care): a two-arm, superiority, parallel-group, open-label, pragmatic, phase 3, individually randomised controlled trial | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01818-0/fulltext?rss=yes
+- journal | The Lancet | 2026-11-06 | [Comment] Preparing for dialysis when dialysis might never begin? | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02004-0/fulltext?rss=yes
+- journal | The Lancet | 2026-11-09 | [Articles] Cardiovascular outcomes with survodutide in adults with obesity at increased cardiovascular risk (SYNCHRONIZE-CVOT): a double-blind, randomised, placebo-controlled, phase 3 trial | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02140-9/fulltext?rss=yes
+- journal | The Lancet | 2026-11-19 | [Comment] Seasonal mass vaccination for malaria control in west Africa | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01870-2/fulltext?rss=yes
+- journal | The Lancet | 2026-11-19 | [Articles] Seasonal mass vaccination with R21/Matrix-M against malaria in The Gambia and Burkina Faso: an open-label, cluster-randomised, controlled trial | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01562-X/fulltext?rss=yes
+- journal | The Lancet | 2026-11-19 | [Review] Spontaneous coronary artery dissection: implications for women's health, clinical care, and future research | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01485-6/fulltext?rss=yes
+- journal | The Lancet | 2026-12-01 | [Comment] Lula's victory is a defeat for neofascism and a guarantee for democracy and the universal right to health | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02350-0/fulltext?rss=yes
+- journal | The Lancet | 2026-12-12 | [Editorial] Health and science after the US midterm elections | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02505-5/fulltext?rss=yes
+- journal | The Lancet | 2026-12-12 | [Comment] Survodutide and the heart: cardiovascular safety established but MACE reduction unproven | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02309-3/fulltext?rss=yes
+- journal | The Lancet | 2026-12-12 | [Comment] Offline: How to defeat diabetes | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02506-7/fulltext?rss=yes
+- journal | The Lancet | 2026-12-12 | [World Report] Newly empowered US Democrats target health care | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02507-9/fulltext?rss=yes
+- journal | The Lancet | 2026-12-12 | [World Report] The neglect of Rocky Mountain spotted fever | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02508-0/fulltext?rss=yes
+- journal | The Lancet | 2026-12-12 | [Perspectives] Margaret Kruk: a health systems thinker | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02462-1/fulltext?rss=yes
+- journal | The Lancet | 2026-12-12 | [Perspectives] Fascism and the political determinants of health | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02463-3/fulltext?rss=yes
+- journal | The Lancet | 2026-12-12 | [Perspectives] Critical interculturality: an Indigenous Yanomami woman with fever in Brazil | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02464-5/fulltext?rss=yes
+- journal | The Lancet | 2026-12-12 | [Obituary] Nathaniel Pierce | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02465-7/fulltext?rss=yes
+- journal | The Lancet | 2026-12-12 | [Correspondence] WHO Disability Health Equity Network: road to 2030 and beyond | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02367-6/fulltext?rss=yes
+- journal | The Lancet | 2026-12-12 | [Correspondence] Drug-related deaths in Scotland: more urgency required | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02369-X/fulltext?rss=yes
+- journal | The Lancet | 2026-12-12 | [Correspondence] Greece is getting its doctors back. Now what? | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02371-8/fulltext?rss=yes
+- journal | The Lancet | 2026-12-12 | [Correspondence] HIV as an overlooked modifier of sickle cell disease | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02120-3/fulltext?rss=yes
+- journal | The Lancet | 2026-12-12 | [Correspondence] HIV as an overlooked modifier of sickle cell disease – Authors' reply | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02339-1/fulltext?rss=yes
+- journal | The Lancet | 2026-12-12 | [Correspondence] The RATE trial: anticoagulation during ECMO | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01993-8/fulltext?rss=yes
+- journal | The Lancet | 2026-12-12 | [Correspondence] The RATE trial: anticoagulation during ECMO | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01994-X/fulltext?rss=yes
+- journal | The Lancet | 2026-12-12 | [Correspondence] The RATE trial: anticoagulation during ECMO – Authors' reply | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02289-0/fulltext?rss=yes
+- journal | The Lancet | 2026-12-12 | [Department of Error] Department of Error | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02467-0/fulltext?rss=yes
+- journal | The Lancet | 2026-12-12 | [Department of Error] Department of Error | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02468-2/fulltext?rss=yes
+- journal | The Lancet | 2026-12-12 | [Department of Error] Department of Error | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02469-4/fulltext?rss=yes
+- journal | The Lancet | 2026-12-12 | [Department of Error] Department of Error | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02470-0/fulltext?rss=yes
 - preprint | medRxiv (all) | 2026-12-10 | AI facial phenotyping informs variant classification in syndromic inborn errors of immunity | https://www.medrxiv.org/content/10.64898/2026.12.08.26369484v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | Integrating UK Biobank proteomics and Mendelian randomisation to investigate cognitive function and Alzheimer's disease | https://www.medrxiv.org/content/10.64898/2026.12.09.26370035v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | Low likelihood smallpox became endemic in Australia following initial epidemic in 1789 | https://www.medrxiv.org/content/10.64898/2026.12.09.26370028v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | Recombinant zoster vaccine and the risk of epilepsy in older adults | https://www.medrxiv.org/content/10.64898/2026.12.09.26369918v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | Comparative Predictive Performance of 39 Multi-System Biomarkers/Indices for Incident Cardiovascular Disease: A Multi-Cohort Analysis | https://www.medrxiv.org/content/10.64898/2026.12.09.26369975v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | Cardiac Myosin Inhibitors are Associated with Higher Coronary Flow Reserve in Patients with Hypertrophic Cardiomyopathy: An Exercise and Vasodilator Stress Study | https://www.medrxiv.org/content/10.64898/2026.12.08.26369995v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | Effectiveness of typhoid conjugate vaccine among children after national introduction in Malawi: a test-negative design study | https://www.medrxiv.org/content/10.64898/2026.12.09.26370017v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | Depression liability has a shared psychiatric and an adiposity-linked somatic component: a cross-system Mendelian randomisation phenome map | https://www.medrxiv.org/content/10.64898/2026.12.09.26370030v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | Genome-wide phasing in routine diagnostic samples using long-read sequencing | https://www.medrxiv.org/content/10.64898/2026.12.08.26369809v1?rss=1

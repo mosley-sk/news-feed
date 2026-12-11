@@ -1,4 +1,4 @@
-# biology — 2026-12-11 (Tokyo) — 36 items
+# biology — 2026-12-11 (Tokyo) — 54 items
 # kind | source | published | title | link
 
 - preprint | bioRxiv bioengineering | 2026-12-10 | Engineering a generalist biosensor for medium-chain oleochemicals | https://www.biorxiv.org/content/10.64898/2026.12.07.771908v1?rss=1
@@ -10,6 +10,11 @@
 - preprint | bioRxiv bioengineering | 2026-12-10 | A lumbar spine-inspired multibody framework for sequential motion and passive dynamic stability: the stability-spot and buckling hypotheses | https://www.biorxiv.org/content/10.64898/2026.12.08.772351v1?rss=1
 - preprint | bioRxiv bioengineering | 2026-12-10 | Multidimensional Modeling of Lymphatic Waveforms Links Transport Dysfunction to Tissue Remodeling in Lymphedema | https://www.biorxiv.org/content/10.64898/2026.12.07.772108v1?rss=1
 - preprint | bioRxiv bioengineering | 2026-12-10 | EasyClone-Dh: Establishing Debaryomyces hansenii as a Chassis for Synthetic Biology and Industrial Bioproduction | https://www.biorxiv.org/content/10.64898/2026.12.08.772188v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-10 | Inert decoy lipid nanoparticles for safer RNA therapies | https://www.biorxiv.org/content/10.64898/2026.12.08.772329v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-10 | An Accessible PDMS-Based iPSC-Derived Endothelial Flow Platform for Evaluating Vascular Responses Under Physiological Shear Stress | https://www.biorxiv.org/content/10.64898/2026.12.09.772516v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-10 | Optical Assessment of Egg Nutritional Content from Carotenoid Green-Light Spectroscopy | https://www.biorxiv.org/content/10.64898/2026.12.08.771730v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-10 | A modular wearable platform for simultaneous biochemical, biophotonic, and bioelectronic sensing | https://www.biorxiv.org/content/10.64898/2026.12.08.772381v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-10 | From In Silico to In Vitro: Modelling a Direct Current Stimulation System for Motoneuron Cultures | https://www.biorxiv.org/content/10.64898/2026.12.08.771979v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-10 | Posttraumatic stress disorder is associated with reduced behavioural and physiological adaptation to changes in threat controllability and predictability | https://www.biorxiv.org/content/10.64898/2026.12.08.772160v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-10 | A testosterone regulated gene program sets neuronal excitable states | https://www.biorxiv.org/content/10.64898/2026.12.08.772073v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-10 | Modulation of low repeat timing-dependent LTP at CA1 pyramidal cell synapses by endogenously released catecholamines along the longitudinal axis of the mouse hippocampus | https://www.biorxiv.org/content/10.64898/2026.12.08.772284v1?rss=1
@@ -36,4 +41,17 @@
 - preprint | bioRxiv neuroscience | 2026-12-10 | Information-guided neuronal sampling for efficient prediction of brain hemodynamics | https://www.biorxiv.org/content/10.64898/2026.12.08.772120v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-10 | A mnemonic circuit links mating to fatherhood | https://www.biorxiv.org/content/10.64898/2026.12.08.772378v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-10 | TMEM230, a putative gene linked to Parkinson's disease, encodes a Golgi complex-resident protein that regulates Golgi morphology and dopaminergic neurodegeneration | https://www.biorxiv.org/content/10.64898/2026.12.08.772317v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | Parallel disinhibitory and inhibitory circuits control aversive stimulus-evoked cortical activity | https://www.biorxiv.org/content/10.64898/2026.12.08.772422v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | Acute stress alters dorsal anterior cingulate GABA dynamics: an interleaved 7T fMRS-fMRI study | https://www.biorxiv.org/content/10.64898/2026.12.09.772572v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | Site-specific TMS-evoked EEG responses across the face, hand, and leg areas of the primary motor cortex | https://www.biorxiv.org/content/10.64898/2026.12.08.772405v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | Proteomics identifies plasma FAM177A1 and immune mediators as potential disease biomarkers for patients diagnosed with FAM177A1-Related Disorder | https://www.biorxiv.org/content/10.64898/2026.12.09.772594v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | Firing of human dorsal root ganglion neurons driven by voltage-dependent calcium channels | https://www.biorxiv.org/content/10.64898/2026.12.08.772340v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | Differential consequences of ageing in the enteric and central nervous system | https://www.biorxiv.org/content/10.64898/2026.12.08.772365v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | Fewer but more effective spikes during a cortical rhythm in primates | https://www.biorxiv.org/content/10.64898/2026.12.09.772377v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | Cell-type-specific reorganization of striatal neuronal ensemble dynamics in the Parkinsonian state | https://www.biorxiv.org/content/10.64898/2026.12.08.766895v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | fMRS World Model | https://www.biorxiv.org/content/10.64898/2026.12.08.772357v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | Functional Analysis and Structural Modeling of the aNeurexin1 - Neuroligin3 Complex at Mouse Hippocampal GABAergic Synapses | https://www.biorxiv.org/content/10.64898/2026.12.08.772291v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | A Compact Surface Proteomic Code for Neuronal Identity and Retinal Connectivity | https://www.biorxiv.org/content/10.64898/2026.12.08.772311v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | Brain Specializations for Reading Music and Words: A 7-Tesla fMRI Study in Musicians and Non-Musicians | https://www.biorxiv.org/content/10.64898/2026.12.08.771195v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | Auditory neurofeedback enables bidirectional comodulation of two cortical rhythms in freely-moving mice | https://www.biorxiv.org/content/10.64898/2026.12.08.772451v1?rss=1
 - journal | eLife | 2026-12-10 | d- Serine suppresses one-carbon metabolism by competing with mitochondrial l- serine transport | https://elifesciences.org/articles/108562

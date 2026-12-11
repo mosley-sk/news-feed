@@ -1,4 +1,4 @@
-# culture — 2026-12-11 (Tokyo) — 93 items
+# culture — 2026-12-11 (Tokyo) — 109 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-10 | Is ChatGPT down? What OpenAI has confirmed | https://mashable.com/tech/chatgpt-down-openai-confirms-issues
@@ -55,6 +55,7 @@
 - news | Mashable | 2026-12-10 | Threads is getting its own version of Close Friends | https://mashable.com/life/threads-friends-close-friends-how-it-works
 - news | Mashable | 2026-12-10 | The iPhone Duo might be back in stock, just in time for the holiday season | https://mashable.com/tech/iphone-duo-back-in-stock-holiday-season
 - news | Mashable | 2026-12-10 | How to watch The Game Awards 2026 live: GTA 6 leads with 9 nominations | https://mashable.com/life/gta6-leads-game-awards-nominations-how-to-watch
+- news | Mashable | 2026-12-10 | There’s still time to gift piano lessons for just $35 with this extended Cyber Monday deal | https://mashable.com/life/dec-10-the-adult-piano-method
 - news | Polygon | 2026-12-10 | Control Resonant’s Biggest Update Yet Is Officially Here — and It’s Free | https://www.polygon.com/control-resonant-big-update-free-demo/
 - news | Polygon | 2026-12-10 | Dune: Part Three Debuts With the Lowest Review Scores in the Trilogy | https://www.polygon.com/dune-part-three-lowest-critic-reviews/
 - news | Polygon | 2026-12-10 | Did Rahul Kohli give the best game performance of the year? | https://www.polygon.com/video/did-rahul-kohli-give-the-best-game-performance-of-the-year/
@@ -76,6 +77,16 @@
 - news | Polygon | 2026-12-10 | Brandon Sanderson’s The Fires of December Ending Explained: Who Is the Prophet and What’s Next for the Cosmere? | https://www.polygon.com/brandon-sanderson-fires-of-december-ending-explained-cosmere/
 - news | Polygon | 2026-12-10 | GTA 6's Best Chapter Is the One Players Don’t Want to Finish | https://www.polygon.com/gta-6-chapter-3-2-im-not-leaving-trend-tiktok-reddit-gameplay-changes/
 - news | Polygon | 2026-12-10 | All kitty litter lab locations in GTA 6 | https://www.polygon.com/gta-6-kitty-litter-lab-locations/
+- news | Polygon | 2026-12-11 | Mass Effect Alternative Exodus Officially Releases Massive Free Demo | https://www.polygon.com/exodus-demo-release-date/
+- news | Polygon | 2026-12-11 | Fallout Season 3 Officially Gets First Teaser and Release Window | https://www.polygon.com/fallout-season-3-teaser-release-date/
+- news | Polygon | 2026-12-11 | The Duskbloods Sets Official 2027 Release Date With Revealing New Trailer | https://www.polygon.com/the-duskbloods-new-release-date-nintendo-switch-2-2027/
+- news | Polygon | 2026-12-11 | Fortnite Reveals Final Fantasy 7 Remake Collab at The Game Awards | https://www.polygon.com/fortnite-final-fantasy-7-remake-series-collab-sephiroth-skin-reveal/
+- news | Polygon | 2026-12-11 | Resident Evil Creator's New Studio Debuts Three Horror Games at The Game Awards 2026 | https://www.polygon.com/shinji-mikami-unbound-new-announcements-game-awards-2026/
+- news | Polygon | 2026-12-11 | Forza Horizon Successor Clutch Locks in Its Release Date | https://www.polygon.com/clutch-release-date-announcement/
+- news | Polygon | 2026-12-11 | The Simpsons: Hit and Run Remaster Officially Announced at The Game Awards | https://www.polygon.com/the-simpsons-hit-and-run-remaster-announcement/
+- news | Polygon | 2026-12-11 | 2027's Tomb Raider Remake Officially Gets a Brand-New Character and Storyline | https://www.polygon.com/tomb-raider-legacy-of-atlantis-croft-manor-story-trailer/
+- news | Polygon | 2026-12-11 | Spyro’s Open-World Comeback Is ‘One of the More Difficult Games You Could Make’ | https://www.polygon.com/spyro-a-realm-beyond-release-date-interview/
+- news | Polygon | 2026-12-11 | Back 4 Blood 2 Officially Revealed and Coming in 2027 | https://www.polygon.com/back-4-blood-2-announced-turtle-rock-studios/
 - news | Rolling Stone | 2026-12-10 | How ‘Plumped’ Exposes America’s Obsession With Lip Filler | https://www.rollingstone.com/tv-movies/tv-movie-features/plumped-lip-filler-rolling-stone-films-1235646090/
 - news | Rolling Stone | 2026-12-10 | Troye Sivan Says Lifestyle Brand Side Venture Made Him Realize He’s ‘Quite Type A’ | https://www.rollingstone.com/product-recommendations/lifestyle/troye-sivan-canva-tsu-lange-yor-campaign-video-watch-1235672912/
 - news | Rolling Stone | 2026-12-10 | Judge Rejects Luigi Mangione ‘Double Jeopardy’ Request, Sets New Trial Date | https://www.rollingstone.com/culture/culture-news/luigi-mangione-double-jeopardy-judge-trial-1235673360/
@@ -94,3 +105,8 @@
 - news | Rolling Stone | 2026-12-10 | Benjamin Netanyahu Toppled as Israeli Prime Minister | https://www.rollingstone.com/politics/politics-news/benjamin-netanyahu-ousted-israel-gadi-eisenkot-1235673802/
 - news | Rolling Stone | 2026-12-10 | Don McLean, ‘American Pie’ Singer-Songwriter, Dead at 81 | https://www.rollingstone.com/music/music-news/don-mclean-american-pie-singer-songwriter-dead-obituary-1235673836/
 - news | Rolling Stone | 2026-12-10 | How to Watch ‘NBC100: The Live Celebration’ Online Without Cable for Free | https://www.rollingstone.com/tv-movies/tv-movie-news/where-to-watch-nbc-100-the-live-celebration-online-free-stream-1235672932/
+- news | Rolling Stone | 2026-12-10 | Slash to Auction Guitars From His Vault for Mental Health Charities | https://www.rollingstone.com/music/music-news/slash-auction-guitars-mental-health-charities-1235673993/
+- news | Rolling Stone | 2026-12-11 | Where to Stream the Four-Part Justin Timberlake Documentary | https://www.rollingstone.com/tv-movies/tv-movie-news/where-to-watch-justin-timberlake-documentary-apple-tv-1235673619/
+- news | Rolling Stone | 2026-12-11 | Ariana Grande’s ‘Eternal Sunshine’ Tour Doc Lands on Streaming — Here’s How to Watch | https://www.rollingstone.com/tv-movies/tv-movie-news/where-to-watch-ariana-grande-eternal-sunshine-documentary-1235673852/
+- news | Rolling Stone | 2026-12-11 | John Mayer Announces His Father’s Death at 99: ‘I Miss Him Already’ | https://www.rollingstone.com/music/music-news/john-mayer-father-richard-mayer-death-1235674113/
+- news | Rolling Stone | 2026-12-11 | Justin Timberlake Says Finding Out Britney Spears Cheated ‘Stunted’ Him | https://www.rollingstone.com/music/music-news/justin-timberlake-britney-spears-breakup-cheating-1235673516/

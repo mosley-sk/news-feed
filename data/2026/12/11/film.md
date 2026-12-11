@@ -1,4 +1,4 @@
-# film — 2026-12-11 (Tokyo) — 77 items
+# film — 2026-12-11 (Tokyo) — 93 items
 # kind | source | published | title | link
 
 - news | IndieWire | 2026-12-10 | Understanding Diversity on TV in the Streaming Age Has Never Been More Complex | https://www.indiewire.com/news/general-news/understanding-diversity-tv-streaming-age-more-complex-ucla-1235234481/
@@ -48,6 +48,12 @@
 - news | The Hollywood Reporter | 2026-12-10 | Actor Kelsey Grammer Says Financially Struggling Americans Should “Move” or “Get a Second Job” | https://www.hollywoodreporter.com/news/general-news/kelsey-grammer-move-second-job-struggling-americans-1236774326/
 - news | The Hollywood Reporter | 2026-12-10 | Oprah Winfrey, Jennifer Lopez and Noah Wyle Toast Brunello Cucinelli at Chateau Marmont Dinner | https://www.hollywoodreporter.com/lifestyle/lifestyle-news/oprah-winfrey-jennifer-lopez-brunello-cucinelli-dinner-1236773690/
 - news | The Hollywood Reporter | 2026-12-10 | Streaming Ratings: ‘Hunting Wives’ Shoots Back Onto Charts With Season 2 Premiere | https://www.hollywoodreporter.com/tv/tv-news/streaming-ratings-nov-23-29-2026-1236774375/
+- news | The Hollywood Reporter | 2026-12-10 | The Sisters Helping Guide Next Era of Hollywood’s Favored Luxury Fashion House Brunello Cucinelli | https://www.hollywoodreporter.com/lifestyle/style/brunello-cucinelli-sisters-camilla-carolina-interview-1236773363/
+- news | The Hollywood Reporter | 2026-12-10 | TelevisaUnivision Shake Up: Juan Pablo Newman Named New CEO as Daniel Alegre Exits | https://www.hollywoodreporter.com/business/business-news/televisaunivision-juan-pablo-newman-new-ceo-1236774452/
+- news | The Hollywood Reporter | 2026-12-11 | Is Dario Amodei the Worst Time Person of the Year Choice in Recent Memory or Just the Weirdest? | https://www.hollywoodreporter.com/news/general-news/dario-amodei-time-person-of-the-year-won-read-cover-1236774376/
+- news | The Hollywood Reporter | 2026-12-11 | Lola Blankets x Rare Beauty: Selena Gomez’s Favorite Throw Meets Her Signature Blush Shades | https://www.hollywoodreporter.com/lifestyle/shopping/rare-beauty-lola-blankets-discount-code-2026-selena-gomez-collab-1236774325/
+- news | The Hollywood Reporter | 2026-12-11 | Alec Baldwin Says Americans Must Become “One Among Many” in a Global World | https://www.hollywoodreporter.com/movies/movie-news/alec-baldwin-global-world-tribeca-lisboa-trump-1236774507/
+- news | The Hollywood Reporter | 2026-12-11 | Ava DuVernay on Her New Trump-Inspired Doc ‘14th,’ the Roots of Her Social Conscience and the Decade Since #OscarsSoWhite | https://www.hollywoodreporter.com/movies/movie-news/ava-duvernay-awards-chatter-pod-14th-oscars-so-white-1236766115/
 - news | Variety | 2026-12-10 | Derek Jarman Documentary ‘Queer Edward II’ Acquired by Janus Films and Curzon Ahead of Sundance (EXCLUSIVE) | https://variety.com/2026/film/news/derek-jarman-queer-edward-ii-acquired-janus-films-curzon-1236971056/
 - news | Variety | 2026-12-10 | Scream Queens Inde Navarrette and Jessica Lange Go Deep on ‘Obsession’ and What Happens After Your Breakout Role: ‘I Was Dismissed as a No-Talent Dumb Blonde’ | https://variety.com/2026/film/features/inde-navarrette-jessica-lange-obsession-breakout-roles-1236966512/
 - news | Variety | 2026-12-10 | Rotterdam Film Festival to Open With ‘Candy Kings’ and Close With ‘Rita and Wil’ | https://variety.com/2026/film/global/rotterdam-film-festival-candy-kings-rita-and-wil-1236971217/
@@ -78,3 +84,13 @@
 - news | Variety | 2026-12-10 | Oscar Predictions: Critics Can’t Agree on Best Picture, but ‘The Odyssey’ Is Building the Season’s Broadest Coalition Ahead of Shortlist Voting Deadline | https://variety.com/lists/2027-oscars-predictions/
 - news | Variety | 2026-12-10 | Daniel Radcliffe Told HBO’s ‘Harry Potter’ Actor Dominic McLaughlin to ‘Be Nice to the Crew’: ’They’re Very Important People’ | https://variety.com/2026/tv/news/daniel-radcliffe-hbo-harry-potter-dominic-mclaughlin-letter-1236971773/
 - news | Variety | 2026-12-10 | Warner Bros. TV, CBS Studios Reveal New Organizational Structures and Shared Hubs in Several Departments | https://variety.com/2026/tv/news/warner-bros-tv-cbs-studios-new-exec-structure-shared-hubs-1236971747/
+- news | Variety | 2026-12-11 | ‘The Office’ Cast Reunites on Stage for First Time in 13 Years at NBC100 | https://variety.com/2026/tv/news/the-office-cast-reunites-1236970781/
+- news | Variety | 2026-12-11 | ‘Fallout’ Season 3 Teaser Debuts at Game Awards, Series to Return in Summer 2027 | https://variety.com/2026/tv/news/fallout-season-3-teaser-release-summer-2027-1236971984/
+- news | Variety | 2026-12-11 | ‘Parks and Recreation’ Cast Reunites With Li’l Sebastian for NBC’s 100th Anniversary: ‘The Greatest Star in NBC History’ | https://variety.com/2026/tv/news/parks-and-recreation-cast-reunites-nbc-100-lil-sebastian-1236969319/
+- news | Variety | 2026-12-11 | Janet Jackson Defends Justin Timberlake, 22 Years After Super Bowl Incident: ‘He Was Treated Unfairly’ and ‘Is Still Going Through It’ | https://variety.com/2026/music/news/janet-jackson-defends-justin-timberlake-apple-documentary-super-bowl-1236971660/
+- news | Variety | 2026-12-11 | ‘The Lord of the Rings: Legolas’ Video Game in the Works From Crystal Dynamics | https://variety.com/2026/gaming/news/the-lord-of-the-rings-legolas-video-game-1236972096/
+- news | Variety | 2026-12-11 | ’30 Rock’ Reunion: Jack McBrayer and Tracy Morgan Slam Dr. Oz During ‘NBC100’ Live Show | https://variety.com/2026/tv/news/30-rock-reunion-jack-mcbrayer-tracy-morgan-nbc100-1236969299/
+- news | Variety | 2026-12-11 | David Letterman and Conan O’Brien Team Up to Grill NBC: Working Here ‘Was Like “Game of Thrones.” So Great Until the End’ | https://variety.com/2026/tv/news/david-letterman-conan-obrien-grill-nbc-1236972091/
+- news | Variety | 2026-12-11 | Michael J. Fox Reunites With ‘Family Ties’ Cast 37 Years After Series Finale, Earns Standing Ovation at NBC100 | https://variety.com/2026/tv/news/michael-j-fox-family-ties-reunion-nbc100-1236970635/
+- news | Variety | 2026-12-11 | ‘It Takes Two’ Video Game Sequel Coming in 2028 | https://variety.com/2026/gaming/news/it-takes-two-sequel-game-1236972144/
+- news | Variety | 2026-12-11 | Post Malone Developing Strategy Video Game Featuring Cybernetic Cowboys | https://variety.com/2026/gaming/news/post-malone-video-game-sundown-1236971830/

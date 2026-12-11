@@ -1,4 +1,4 @@
-# music — 2026-12-11 (Tokyo) — 116 items
+# music — 2026-12-11 (Tokyo) — 121 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-10 | D’Orchestra is a FREE sampled Crumar string machine for Windows and macOS | https://bedroomproducersblog.com/2026/12/10/dorchestra-crumar-string-machine/
@@ -81,6 +81,10 @@
 - news | KVR new plugins & apps | 2026-12-10 | Quasi Audio 11aGAIN | https://www.kvraudio.com/product/11again-by-quasi-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42138
 - news | KVR new plugins & apps | 2026-12-10 | Quasi Audio Newt 250 | https://www.kvraudio.com/product/newt-250-by-quasi-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42139
 - news | KVR new plugins & apps | 2026-12-10 | The Freequency Bloomer: Petals | https://www.kvraudio.com/product/bloomer-petals-by-the-freequency?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42140
+- news | KVR new plugins & apps | 2026-12-11 | CMSP Audio I II III | https://www.kvraudio.com/product/i-ii-iii-by-cmsp-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42141
+- news | KVR new plugins & apps | 2026-12-11 | CMSP Audio Echo Bravo | https://www.kvraudio.com/product/echo-bravo-by-cmsp-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42142
+- news | KVR new plugins & apps | 2026-12-11 | CMSP Audio NIFD | https://www.kvraudio.com/product/nifd-by-cmsp-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42143
+- news | KVR new plugins & apps | 2026-12-11 | Alyssa Bloom Music Binaural Beat Maker | https://www.kvraudio.com/product/binaural-beat-maker-by-alyssa-bloom-music?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42144
 - news | Music Business Worldwide | 2026-12-10 | LANDR opens Fair Trade AI licensing program to artists on any distributor, offering $10 per-track advances | https://www.musicbusinessworldwide.com/landr-opens-fair-trade-ai-licensing-program-to-artists-on-any-distributor-offering-10-per-track-advances/
 - news | Music Business Worldwide | 2026-12-10 | Latin music party giant BRESH Global hires ex-AEG Presents exec Ian Ruzal-Bron to lead North America and Asia | https://www.musicbusinessworldwide.com/latin-music-party-giant-bresh-global-hires-ex-aeg-presents-exec-ian-ruzal-bron-to-lead-north-america-and-asia/
 - news | Music Business Worldwide | 2026-12-10 | Ellie Goulding drops lawsuit against former managers Ben Mawson and Ed Millett | https://www.musicbusinessworldwide.com/ellie-goulding-drops-lawsuit-against-former-managers-ben-mawson-and-ed-millett/
@@ -88,6 +92,7 @@
 - news | Music Business Worldwide | 2026-12-10 | Live Nation and C3 Presents to build 6,000-capacity Longhorn Live arena next to Austin’s Moody Center | https://www.musicbusinessworldwide.com/live-nation-and-c3-presents-to-build-6000-capacity-longhorn-live-arena-next-to-austins-moody-center/
 - news | Music Business Worldwide | 2026-12-10 | Warner’s ADA promotes Catherine Nicholls to GM of ANZ, hires ex-Believe exec Mashannoad Rinthamat to lead Southeast Asia | https://www.musicbusinessworldwide.com/warners-ada-promotes-catherine-nicholls-to-gm-of-anz-hires-ex-believe-exec-mashannoad-rinthamat-to-lead-southeast-asia/
 - news | Music Business Worldwide | 2026-12-10 | MusiCares expands Resilience on the Road initiative for touring professionals, as Irving Azoff, Marty Hom and Coran Capshaw lead advisory group | https://www.musicbusinessworldwide.com/musicares-expands-resilience-on-the-road-initiative-for-touring-professionals-as-irving-azoff-marty-hom-and-coran-capshaw-lead-advisory-group/
+- news | Music Business Worldwide | 2026-12-11 | Coachella owner AEG explores IPO at potential $20 billion valuation (report) | https://www.musicbusinessworldwide.com/coachella-owner-aeg-explores-ipo-at-potential-20-billion-valuation-report/
 - news | MusicRadar | 2026-12-10 | Slash is auctioning off more than a dozen stage-played guitars for charity | https://www.musicradar.com/artists/slash-charitybuzz-guitar-auction-for-mental-health-charities
 - news | MusicRadar | 2026-12-10 | “She’s really a very nice person": Randy Newman has written a song about his duet with Taylor Swift | https://www.musicradar.com/artists/randy-newman-has-written-a-song-about-his-moment-in-the-spotlight-with-taylor-swift-and-she-was-in-the-audience-when-he-performed-it-for-the-first-time-shes-really-a-very-nice-person-ill-tell-you-if-she-isnt-she-fooled-me
 - news | MusicRadar | 2026-12-10 | “Ferocious fun”: Odeholm Audio Slam Amp Review | https://www.musicradar.com/music-tech/plugins/odeholm-audio-slam-amp
