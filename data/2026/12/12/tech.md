@@ -1,4 +1,4 @@
-# tech — 2026-12-12 (Tokyo) — 88 items
+# tech — 2026-12-12 (Tokyo) — 103 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-11 | Podcast: The New Apple Watch Will Record Everyone, All the Time | https://www.404media.co/podcast-the-new-apple-watch-will-record-everyone-all-the-time/
@@ -12,6 +12,10 @@
 - news | Ars Technica | 2026-12-11 | Rise of US delivery drones spurs record noise complaints, DIY flight trackers | https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/
 - news | Ars Technica | 2026-12-11 | CDC finally reports all measles deaths after RFK Jr. deleted some from data | https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/
 - news | Ars Technica | 2026-12-11 | Voyager 1 stopped communicating, so NASA tried turning it off and on again | https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/
+- news | Ars Technica | 2026-12-11 | VMware now requires “entitlement-verified logins” to access support articles | https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/
+- news | Ars Technica | 2026-12-11 | Ars is looking to hire a senior AI reporter—apply if that's you! | https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/
+- news | Ars Technica | 2026-12-11 | Discord is ditching Electron for a new Rust-based client | https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/
+- news | Ars Technica | 2026-12-11 | As medical bills crush Americans, healthcare CEOs take home $4.3B: Report | https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/
 - blog | Google DeepMind blog | 2026-12-11 | Easing power grid congestion | https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
 - news | Hacker News (200+ points) | 2026-12-11 | How to Make Real Pixel Art Games with AI | https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai
 - news | Hacker News (200+ points) | 2026-12-11 | Compromising Global Passport, Visa and Immigration Systems | https://eaton-works.com/2026/12/10/god-mode-at-the-border/
@@ -26,7 +30,9 @@
 - news | Hacker News (200+ points) | 2026-12-11 | Claude suspected I was removing DRM from Kindle books (I own) & shut itself down | https://twitter.com/jcenters/status/2131159012800626885
 - news | Hacker News (200+ points) | 2026-12-11 | Revealed: UK Police Are Using Phone-Extraction Technology Against Activists | https://zeteo.uk/p/revealed-how-uk-police-use-phone
 - news | Hacker News (200+ points) | 2026-12-11 | MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead | https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/
+- news | Hacker News (200+ points) | 2026-12-11 | Jank is being renamed to ClojureNative | https://jank-lang.org/blog/2026-12-11-clojurenative/
 - news | Hacker News (200+ points) | 2026-12-11 | GPT-6.3 Astra | https://openai.com/index/introducing-gpt-6-3-astra/
+- news | Hacker News (200+ points) | 2026-12-11 | IBM banning communications about HashiCorp incident | https://twitter.com/GergelyOrosz/status/2131474363119800642
 - news | IEEE Spectrum | 2026-12-11 | Humans Have Rights. Machines Do Not | https://spectrum.ieee.org/human-vs-machine-rights
 - news | IEEE Spectrum | 2026-12-11 | A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom | https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria
 - news | MIT Technology Review | 2026-12-11 | Why dim software factories are the way forward | https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/
@@ -60,6 +66,12 @@
 - news | Techmeme | 2026-12-11 | Artificial Analysis says GPT-6.3 Astra ranks second on its Intelligence Index, a single point behind Claude Fable 5.2 at ~4x lower cost per task (Artificial Analysis) | https://www.techmeme.com/261211/p28#a261211p28
 - news | Techmeme | 2026-12-11 | OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement (OpenAI) | https://www.techmeme.com/261211/p29#a261211p29
 - news | Techmeme | 2026-12-11 | The US Commerce Department imposes export restrictions on quantum computing software and equipment, including large-scale helium refrigeration systems (Maggie Eastland/Bloomberg) | https://www.techmeme.com/261211/p30#a261211p30
+- news | Techmeme | 2026-12-11 | A stopgap funding bill has a provision giving Trump the power to appoint the US Copyright Office director, paving the way for an AI-friendly copyright policy (Reuters) | https://www.techmeme.com/261211/p31#a261211p31
+- news | Techmeme | 2026-12-11 | Cryptography researchers urge Anthropic and OpenAI to provide the cryptography community with access to advanced models under narrow safeguards against misuse (Adam Kovac/Scientific American) | https://www.techmeme.com/261211/p32#a261211p32
+- news | Techmeme | 2026-12-11 | Source: OpenAI is telling people in the IPO industry that it is optimistic it can go public in H1 2027, using Anthropic's market cap as a "comparable" (Katie Roof/Business Insider) | https://www.techmeme.com/261211/p33#a261211p33
+- news | Techmeme | 2026-12-11 | Source: Howard Lutnick privately told senators to blame Scott Bessent for oversight lapses that let Nvidia chips reach China, ahead of next week's hearing (Wall Street Journal) | https://www.techmeme.com/261211/p34#a261211p34
+- news | Techmeme | 2026-12-11 | Maryland Governor Wes Moore declares a state of emergency, saying a "coordinated, AI driven" cyberattack had caused outages in its unemployment benefits system (New York Times) | https://www.techmeme.com/261211/p35#a261211p35
+- news | Techmeme | 2026-12-11 | Source: the White House is reviewing a plan for tech companies to fund an independent institute that would set AI safety standards and assess company practices (John Hewitt Jones/Politico) | https://www.techmeme.com/261211/p36#a261211p36
 - news | The Register | 2026-12-11 | VIP passports exposed by Swiss cheese border security | https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083
 - news | The Register | 2026-12-11 | ShinyHunters FBI data raid affected 100,000+ people, congressman reveals | https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143
 - news | The Register | 2026-12-11 | Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle | https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033
@@ -67,6 +79,8 @@
 - news | The Register | 2026-12-11 | GitHub 'deeply sorry' after 'billing bug' slices large fees from one-time donations to open source maintainers | https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149
 - news | The Register | 2026-12-11 | GitLab caught prompt-injecting its users with instructions to use its tools, follow rules | https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189
 - news | The Register | 2026-12-11 | Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS | https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222
+- news | The Register | 2026-12-11 | Crypto-wizards beg OpenAI and Anthropic for access to latest super-models | https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228
+- news | The Register | 2026-12-11 | Meta, Nvidia team up to juice PyTorch training performance for Muse | https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245
 - news | The Verge | 2026-12-11 | Everything looks like GTA VI now | https://www.theverge.com/entertainment/1054067/gta-6-real-world
 - news | The Verge | 2026-12-11 | Android Auto’s big redesign is starting to roll out | https://www.theverge.com/tech/1054724/android-auto-redesign-beta
 - news | The Verge | 2026-12-11 | Nintendo game cartridges just joined the vibe-coding party thanks to Epilogue | https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam
@@ -85,6 +99,7 @@
 - news | The Verge | 2026-12-11 | The Verge’s 2026 holiday gift guide | https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026
 - news | The Verge | 2026-12-11 | Resident Evil Requiem is half off for the first time for a few more hours | https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox
 - news | The Verge | 2026-12-11 | Matic is making a robot with arms | https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser
+- news | The Verge | 2026-12-11 | The best microSD Express card for the Switch 2 is the cheapest one you can find | https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy
 - news | Wired | 2026-12-11 | Aura’s Holiday Sale (2026): A Perfect Last-Minute Gift | https://www.wired.com/story/aura-frames-holiday-sale-12-2026/
 - news | Wired | 2026-12-11 | It’s Time for Nvidia to Grow Up—For Better or Worse | https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/
 - news | Wired | 2026-12-11 | What Counts As a Measles Death? | https://www.wired.com/story/what-counts-as-a-measles-death/

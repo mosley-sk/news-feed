@@ -1,4 +1,4 @@
-# world — 2026-12-12 (Tokyo) — 106 items
+# world — 2026-12-12 (Tokyo) — 123 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-11 | Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power | https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss
@@ -43,9 +43,16 @@
 - news | Al Jazeera | 2026-12-11 | Police responding to reported shooting at Milwaukee Islamic centre | https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss
 - news | Al Jazeera | 2026-12-11 | Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal | https://www.aljazeera.com/sports/2026/12/11/netflix-wins-us-broadcasting-rights-for-world-cup-as-fox-loses-deal?traffic_source=rss
 - news | Al Jazeera | 2026-12-11 | Why India’s Modi visit to Canada is dividing the diaspora | https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Mamdani welcomes Netanyahu’s exit, calls for end to Gaza genocide | https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-clip-mamdani-netanyahu-israel-gaza?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Police swarm scene of Milwaukee mosque shooting | https://www.aljazeera.com/video/newsfeed/2026/12/11/police-swarm-scene-of-milwaukee-mosque-shooting?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia | https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire | https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Outside Modi rally in Canada, Sikh protesters demand accountability | https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability?traffic_source=rss
 - news | BBC World | 2026-12-11 | What to know about the new US ban on popular hemp products | https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-11 | God, drugs and rock 'n' roll - the true meaning of Don McLean's American Pie | https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-11 | Children allowed to keep gold jewellery worth €28,000 found in German woods | https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-11 | Harry, Meghan and ex-PMs' passports appear to have been exposed in breach | https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-11 | Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires | https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-11 | Myanmar genocide ruling exposes limits of international law | https://www.dw.com/en/myanmar-genocide-ruling-exposes-limits-of-international-law/a-80200070?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-11 | How strong is Hamas in Gaza after years of war? | https://www.dw.com/en/how-strong-is-hamas-in-gaza-after-years-of-war/a-80191879?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-11 | How Indian migration patterns are shaped by gender | https://www.dw.com/en/how-indian-migration-patterns-are-shaped-by-gender/a-80202034?maca=en-rss-en-world-4025-rdf
@@ -81,14 +88,18 @@
 - news | France 24 | 2026-12-11 | Choosing the UN's 'final boss' | https://www.france24.com/en/tv-shows/spotlight/20261211-choosing-the-un-s-final-boss
 - news | France 24 | 2026-12-11 | The growing might of the radical right, Putin’s “Blinkers” & The Eisenkot Era. | https://www.france24.com/en/tv-shows/the-world-this-week/20261211-the-growing-might-of-the-radical-right-putin-s-blinkers-the-eisenkot-era
 - news | France 24 | 2026-12-11 | Shooting at Milwaukee Islamic Center appears to have 'multiple victims', says mayor's office | https://www.france24.com/en/americas/20261211-shooting-at-milwaukee-islamic-center-appears-to-have-multiple-victims-says-mayor-s-office
+- news | France 24 | 2026-12-11 | HRW urges probe into alleged war crimes in Tigray | https://www.france24.com/en/tv-shows/eye-on-africa/20261211-hrw-urges-probe-into-alleged-war-crimes-in-tigray
+- news | France 24 | 2026-12-11 | Zelensky says proposed holiday ceasefires an opportunity to 'negotiate a lasting peace' | https://www.france24.com/en/europe/20261211-zelensky-says-proposed-holiday-ceasefires-an-opportunity-to-negotiate-a-lasting-peace
 - news | NPR World | 2026-12-11 | Indonesia elects new vice president as authorities probe alleged plot | https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot
 - news | NPR World | 2026-12-11 | Guggenheim Abu Dhabi opens, casting a light on global pop art | https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art
 - news | NPR World | 2026-12-11 | Trump set to meet Xi for the fourth time this year at G20 summit | https://www.npr.org/2026/12/11/nx-s1-6069882/trump-set-to-meet-xi-for-the-fourth-time-this-year-at-g20-summit
+- news | NPR World | 2026-12-11 | U.S. draw sets up Sweden showdown at 2027 Women's World Cup | https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027
 - news | New York Times World | 2026-12-11 | Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile | https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html
 - news | New York Times World | 2026-12-11 | Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders | https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html
 - news | New York Times World | 2026-12-11 | Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves | https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html
 - news | New York Times World | 2026-12-11 | India’s Prime Minister to Visit Canada and the U.S. | https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html
 - news | New York Times World | 2026-12-11 | Putin Says Trump Freed Russian State News Journalist Held by ICE | https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html
+- news | New York Times World | 2026-12-11 | Archaeologists Uncover Rare Details Inside Ancient Nubian Church | https://www.nytimes.com/2026/12/11/world/africa/ancient-church-sudan.html
 - news | The Economist: The world this week | 2026-12-11 | Cover Story newsletter: How Putin’s war is wrecking Russia | https://www.economist.com/the-world-this-week/2026/12/11/cover-story-newsletter-how-putins-war-is-wrecking-russia
 - news | The Guardian World | 2026-12-11 | ‘Disgraceful’: Thames Water has spent £438m on fighting temporary nationalisation | https://www.theguardian.com/business/2026/dec/11/thames-water-fighting-temporary-nationalisation-legal-fees
 - news | The Guardian World | 2026-12-11 | Thomas Meaney leaves Granta after three and a half years as editor | https://www.theguardian.com/books/2026/dec/11/thomas-meaney-leaves-granta-after-three-and-a-half-years-as-editor
@@ -106,4 +117,10 @@
 - news | The Guardian World | 2026-12-11 | No 10 publishes Man City dossier outlining Burnham’s meetings with club – latest updates | https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates
 - news | The Guardian World | 2026-12-11 | Ryanair data breach exposes details of half a million passengers | https://www.theguardian.com/business/2026/dec/11/ryanair-data-breach-exposes-details-of-half-a-million-passengers
 - news | The Guardian World | 2026-12-11 | A-level and GCSE exams could feature more multiple-choice questions | https://www.theguardian.com/education/2026/dec/11/a-level-gcse-exams-multiple-choice-questions
+- news | The Guardian World | 2026-12-11 | Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM | https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm
 - official | UN News | 2026-12-11 | Ukraine: WHO delivers trauma kits amid spike in casualties | https://news.un.org/feed/view/en/story/2026/12/1168984
+- official | UN News | 2026-12-11 | ‘The world can change’: Children take centre stage as UNICEF turns 80 | https://news.un.org/feed/view/en/story/2026/12/1168992
+- official | UN News | 2026-12-11 | World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack | https://news.un.org/feed/view/en/story/2026/12/1168993
+- official | UN News | 2026-12-11 | Security Council LIVE: Syria’s fragile progress | https://news.un.org/feed/view/en/story/2026/12/1168990
+- official | UN News | 2026-12-11 | DR Congo: Ebola cases top 13,000 as fighting hampers response | https://news.un.org/feed/view/en/story/2026/12/1168991
+- official | UN News | 2026-12-11 | Security Council LIVE: Armed violence wreaking havoc in Central Africa | https://news.un.org/feed/view/en/story/2026/12/1168985

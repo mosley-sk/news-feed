@@ -1,4 +1,4 @@
-# japan — 2026-12-12 (Tokyo) — 37 items
+# japan — 2026-12-12 (Tokyo) — 42 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-11 | Trump invites Israel's Eisenkot to the White House as both sides seek to mend ties | https://japantoday.com/category/world/world-leaders-congratulate-israel%E2%80%99s-new-prime-minister-as-challenges-loom-on-his-first-day-in-office
@@ -27,6 +27,7 @@
 - news | Japan Today | 2026-12-11 | 2nd body found in Miyagi mountains identified as missing 19-year-old woman | https://japantoday.com/category/crime/2nd-body-found-in-northeast-japan-identified-as-missing-19-yr-old-woman
 - news | Japan Today | 2026-12-11 | Japan not liable for accidents in U.S. nuclear project it finances, trade minister says | https://japantoday.com/category/politics/japan-not-liable-for-accidents-in-us-nuclear-project-it-finances-trade-minister-says
 - news | Japan Today | 2026-12-11 | Putin agrees to holiday ceasefire in Ukraine | https://japantoday.com/category/world/russia%27s-putin-agrees-to-a-holiday-ceasefire-in-ukraine
+- news | Japan Today | 2026-12-11 | Two dead as gunman opens fire at Milwaukee Islamic center | https://japantoday.com/category/world/two-dead-as-gunman-opens-fire-at-milwaukee-islamic-center-media-reports-say
 - news | Nikkei Asia |  | Japan ramps 5-year defense budget to $413bn under dual US, China pressure | https://asia.nikkei.com/politics/defense/japan-ramps-5-year-defense-budget-to-413bn-under-dual-us-china-pressure
 - news | Nikkei Asia |  | Japan Tobacco seeks to buy Imperial Brands with Marlboro owner Altria | https://asia.nikkei.com/business/business-deals/japan-tobacco-seeks-to-buy-imperial-brands-with-marlboro-owner-altria
 - news | Nikkei Asia |  | Chinese demand for Tokyo condos drops on tougher Japan visa rules | https://asia.nikkei.com/business/markets/property/chinese-demand-for-tokyo-condos-drops-on-tougher-japan-visa-rules
@@ -37,4 +38,8 @@
 - news | Nikkei Asia |  | AI boom lifts Japan's unicorn pipeline to record 19 companies | https://asia.nikkei.com/business/technology/artificial-intelligence/ai-boom-lifts-japan-s-unicorn-pipeline-to-record-19-companies
 - news | Nikkei Asia |  | Toyota risks emissions fines if excluded from EU incentives for EVs | https://asia.nikkei.com/business/automobiles/toyota-risks-emissions-fines-if-excluded-from-eu-incentives-for-evs
 - news | Nikkei Asia |  | China's industrial edge blocks Southeast Asia's growth path | https://asia.nikkei.com/spotlight/big-in-asia/china-s-industrial-edge-blocks-southeast-asia-s-growth-path
+- news | Nikkei Asia |  | Japan's social support for foreigners lags as rules tighten | https://asia.nikkei.com/spotlight/japan-immigration/japan-s-social-support-for-foreigners-lags-as-rules-tighten
+- news | Nikkei Asia |  | Okinawa's Junglia theme park to offer annual pass to boost attendance | https://asia.nikkei.com/business/travel-leisure/okinawa-s-junglia-theme-park-to-offer-annual-pass-to-boost-attendance
 - news | The Japan Times | 2026-12-11 | ‘Grand Theft Auto VI’ caps record-breaking run with top Game Awards win | https://www.japantimes.co.jp/culture/2026/12/12/entertainment-news/game-awards-gta6/
+- news | The Japan Times | 2026-12-11 | Even in active Japan, sitting is costing the country billions | https://www.japantimes.co.jp/life/2026/12/12/lifestyle/sitting-health-sedentary-lifestyle-effects-japan/
+- news | The Japan Times | 2026-12-11 | In Japan, the wrapping is as important as the gift itself | https://www.japantimes.co.jp/life/2026/12/12/lifestyle/gift-wrapping-japan-presents-christmas-shopping-furoshiki/

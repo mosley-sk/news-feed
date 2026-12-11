@@ -1,8 +1,9 @@
-# music — 2026-12-12 (Tokyo) — 53 items
+# music — 2026-12-12 (Tokyo) — 57 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-11 | LUME is a FREE visualizer for whatever your computer is playing | https://bedroomproducersblog.com/2026/12/11/imaginando-lume/
 - news | Bedroom Producers Blog | 2026-12-11 | Best Free Plugins of 2026: vote and win IK Multimedia iLoud Micro Monitor 2 | https://bedroomproducersblog.com/2026/12/11/best-free-plugins-of-2026/
+- news | CDM (Create Digital Music) | 2026-12-11 | Unexpected joys of Euclidean rhythms and Pam’s Pro Workout, with Dots | https://cdm.link/dots-do-rhythms-with-pam/
 - news | Gearnews | 2026-12-11 | Marmite Guitars: 5 Fugly Guitars That Are Actually Good | https://www.gearnews.com/marmite-guitars-5-fugly-that-are-actually-good/
 - news | Gearnews | 2026-12-11 | Best New Synth Gifts Under $200 | https://www.gearnews.com/best-new-synth-gifts-synth/
 - news | KVR Audio effects news | 2026-12-10 | Fovea Acoustics releases Macula - vocal chain plug-in for Windows and macOS | https://www.kvraudio.com/news/fovea-acoustics-releases-macula---vocal-chain-plug-in-for-windows-and-macos-70483?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70483
@@ -32,6 +33,9 @@
 - news | KVR new plugins & apps | 2026-12-11 | Mulula VGM Loops/Lovac Beat Cava Vaco:The Brazilian cavaquinho, physically modelled | https://www.kvraudio.com/product/cava-vaco-the-brazilian-cavaquinho-physically-modelled-by-mulula-vgm-loops-lovac-beat?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42164
 - news | KVR new plugins & apps | 2026-12-11 | Saint Mike DSP OLIS | https://www.kvraudio.com/product/olis-by-saint-mike-dsp?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42165
 - news | KVR new plugins & apps | 2026-12-11 | 88th Street Super Bubble Bass | https://www.kvraudio.com/product/super-bubble-bass-by-88th-street?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42167
+- news | KVR new plugins & apps | 2026-12-11 | Lemur Audio Columbus | https://www.kvraudio.com/product/columbus-by-lemur-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42168
+- news | KVR new plugins & apps | 2026-12-11 | Lemur Audio ExciteMe | https://www.kvraudio.com/product/exciteme-by-lemur-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42169
+- news | KVR new plugins & apps | 2026-12-11 | MaGeSY DSP ENGiNEER MiniDisc (MD) Plugin | https://www.kvraudio.com/product/minidisc-md-plugin-by-magesy-dsp-engineer?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42180
 - news | Music Business Worldwide | 2026-12-11 | Universal Music Group and Temasek to form $800m joint venture to invest in music catalogs from Greater China | https://www.musicbusinessworldwide.com/universal-music-group-and-temasek-to-form-800m-joint-venture-to-invest-in-music-catalogs-from-greater-china/
 - news | Music Business Worldwide | 2026-12-11 | From Universal Music’s $800m China gambit to Vevo’s shock shutdown… it’s MBW’s Weekly Round-Up | https://www.musicbusinessworldwide.com/from-universal-musics-800m-china-gambit-to-vevos-shock-shutdown-its-mbws-weekly-round-up/
 - news | MusicRadar | 2026-12-11 | Justice have no idea how many hours of music they created for GTA VI | https://www.musicradar.com/artists/producers-engineers/justice-have-no-idea-how-many-hours-of-music-they-created-for-gta-vi

@@ -1,4 +1,4 @@
-# markets — 2026-12-12 (Tokyo) — 56 items
+# markets — 2026-12-12 (Tokyo) — 64 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-11-21 | Inside California’s modern-day gold rush, where miners can bring in millions | https://www.cnbc.com/california-mining-modern-gold-rush/
@@ -27,8 +27,12 @@
 - news | CNBC Top News | 2026-12-11 | U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue | https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html
 - news | CNBC Top News | 2026-12-11 | OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model | https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html
 - news | CNBC Top News | 2026-12-11 | Meta soars in a tough week for the market. What's going right there | https://www.cnbc.com/investingclub/2026/12/11/meta-soars-in-a-tough-week-for-the-market-whats-going-right-there.html
+- news | CNBC Top News | 2026-12-11 | All-time high 200,000-point offer: Here are 5 ways to get $1,500+ in value from your Hilton credit card bonus and benefits | https://www.cnbc.com/select/how-to-get-value-from-a-hilton-card/
 - news | CNBC Top News | 2026-12-11 | On an otherwise quiet Friday for stocks, someone is buying 'Armageddon' calls on VIX | https://www.cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html
 - news | CNBC Top News | 2026-12-11 | More inflation data, AI earnings next week as hopes of a year-end rally dim | https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html
+- news | CNBC Top News | 2026-12-11 | FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity | https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html
+- news | CNBC Top News | 2026-12-11 | Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada | https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html
+- news | CNBC Top News | 2026-12-11 | Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens | https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html
 - official | Federal Reserve press releases | 2026-12-11 | Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank | https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm
 - news | MarketWatch Top Stories | 2026-12-11 | I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right? | https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-11 | Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders bet on end to Iran war | https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories
@@ -51,9 +55,13 @@
 - news | MarketWatch Top Stories | 2026-12-11 | Nvidia’s Jensen Huang frustrates Congress again. Is there a way Washington can oust him? | https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-11 | The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began | https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-11 | Is the money in my 401(k) safe? What to know as Principal Financial locks people out of their retirement accounts. | https://www.marketwatch.com/story/is-the-money-in-my-401-k-safe-what-to-know-as-principal-financial-locks-people-out-of-their-retirement-accounts-2af5770d?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-11 | The 10-year Treasury yield is falling fast in December as investors flip between relief and fear | https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-11 | 19 stocks that were up at least 5% as the S&P 500 sank this week | https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-11 | A Fraudster Used Insurance Agents to Sell a $50 Million Ponzi Scheme | https://www.wsj.com/finance/investing/a-fraudster-used-insurance-agents-to-sell-a-50-million-ponzi-scheme-cb032801?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-11 | Natural Gas Pushes Over $4/mmBtu Ahead of January | https://www.wsj.com/finance/commodities-futures/natural-gas-pushes-over-4-mmbtu-ahead-of-january-c86224cc?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-11 | Tokenization Takes Center Stage in Abu Dhabi Amid Crypto Turmoil | https://www.wsj.com/finance/currencies/tokenization-takes-center-stage-in-abu-dhabi-amid-crypto-turmoil-306e96a4?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-11 | Icahn Enterprises Bondholders Split Into Factions Ahead of Debt Showdown | https://www.wsj.com/pro/bankruptcy/icahn-enterprises-bondholders-split-into-factions-ahead-of-debt-showdown-9ef612d6?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-11 | Oil Tumbles Amid Broader Risk-Off Mood, Supply Outlook | https://www.wsj.com/business/energy-oil/oil-tumbles-amid-broader-risk-off-mood-supply-outlook-5d2fd3b0?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-11 | A Giant 401(k) Provider’s Tech Outage Has Blocked Customer Access for Nine Days | https://www.wsj.com/finance/investing/principal-financial-outage-401k-customers-d49cfe51?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-11 | Stocks Stabilize After Big Drop | https://www.wsj.com/finance/stocks/stocks-stabilize-after-big-drop-3bda7056?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-11 | U.S. Stocks Mixed as Major Indexes Slide for the Week | https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-major-indexes-slide-for-the-week-430c7b4f?mod=rss_markets_main
