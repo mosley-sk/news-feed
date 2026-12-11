@@ -1,13 +1,13 @@
 # Candidates — 2026-12-12 (Tokyo) — last 24h
-# 1730 items collected, 1686 after mutes, 1559 distinct stories; top stories per section below.
+# 1799 items collected, 1755 after mutes, 1618 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (224 stories)
-- 18.5 | news | 10 sources: CNBC Top News; The Guardian World; New York Times World; Al Jazeera +6 | 2026-12-11 | Gadi Eisenkot becomes Israel’s prime minister, unseating Benjamin Netanyahu | https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu
+## world (232 stories)
+- 18.5 | news | 10 sources: CNBC Top News; Al Jazeera; The Guardian World; New York Times World +6 | 2026-12-11 | Gadi Eisenkot becomes Israel’s prime minister, unseating Benjamin Netanyahu | https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu
   > Gadi Eisenkot, a retired general, became Israel's new prime minister Thursday after winning a narrow confidence vote in parliament to form a new government, sending Benjamin Netanyahu into the opposition and disbanding the most nationalist government in Israeli history. Eisenkot told a sometimes raucous parliament he would “heal the wounds” at home and abroad after years of turmoil. He must lead…
-  also: https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu
+  also: https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html https://www.aljazeera.com/video/newsfeed/2026/12/11/palestinians-in-gaza-sceptical-of-change-under-new-pm-eisenkot?traffic_source=rss
 - 8.0 | news | 3 sources: BBC Asia; France 24; Nikkei Asia | 2026-12-10 | Nvidia unveils AI chip supply overhaul to stop China diversion | https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion
   > Nvidia chief Jensen Huang pledged Thursday to overhaul how the US chip giant supplies advanced AI systems to cloud providers, saying it would retain ownership of the equipment to prevent sensitive technology being diverted to China. "Compliance alone is not enough," Huang said in a statement prepared for a closed-door congressional intelligence hearing, announcing that Nvidia would introduce a…
   also: https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss https://www.france24.com/en/nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion
@@ -38,7 +38,7 @@
   > President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed…
   also: https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference
 
-## japan (128 stories)
+## japan (133 stories)
 - 7.0 | news | 5 sources: Japan Today; Rolling Stone; The Hollywood Reporter; BBC World +1 | 2026-12-10 | Don McLean, who wrote the masterpiece eulogy 'American Pie,' dies at 81 | https://japantoday.com/category/entertainment/don-mclean-who-wrote-the-masterpiece-eulogy-%27american-pie-%27-dies-at-81
   > Don McLean, the singer-songwriter whose eulogy for the American dream set on the “day the music died” in the song “American Pie” became a nostalgic anthem for generations,…
   also: https://www.rollingstone.com/music/music-news/don-mclean-american-pie-singer-songwriter-dead-obituary-1235673836/ https://www.hollywoodreporter.com/music/music-news/don-mclean-dead-american-pie-singer-1236774294/
@@ -58,31 +58,31 @@
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-02 | Bank of Japan Accounts (November 30) | https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm
   also: https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261120.htm
 
-## markets (114 stories)
+## markets (129 stories)
 - 6.5 | news | 2 sources: CNBC Top News; The Verge | 2026-12-10 | Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling | https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing
   > Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will "retain ownership" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. "Had […]
-  also: https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html
+  also: https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html
 - 5.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-10 | A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction | https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories
   > Nscale announced it would be delaying construction of a major data center in West Virginia.
 - 5.0 | news | 1 sources: CNBC Top News | 2026-12-10 | White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing | https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html
   > Newly obtained correspondence shows the White House refusing to provide Fed Governor Lisa Cook with relevant evidence ahead of her Monday hearing.
+- 4.5 | news | 2 sources: CNBC Top News; MarketWatch Top Stories | 2026-12-11 | Millions of Anthropic shares are set to land in ‘Trump accounts,’ following SpaceX’s lead | https://www.marketwatch.com/story/millions-of-anthropic-shares-are-set-to-land-in-trump-accounts-following-spacexs-lead-d9a58258?mod=mw_rss_topstories
+  > Anthropic co-founder Tom Brown said he and his wife would give some of their stock to nearly 20 million American children through the tax-deferred investment accounts.
+  also: https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html
 - 4.5 | news | 2 sources: MarketWatch Top Stories; TechCrunch | 2026-12-10 | Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more | https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories
   > Huang’s prepared remarks for House appearance reveal plans for a system that “would have addressed the diversion concerns raised about Megaspeed” had they been in place earlier.
   also: https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/
+- 4.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-11 | Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now | https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories
+  > At least 29 states and the District of Columbia will delay work requirements for Medicaid coverage, getting more time to sort through administrative burdens…
+- 4.0 | official | 1 sources: Federal Reserve press releases | 2026-12-11 | Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank | https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm
 - 4.0 | news | 1 sources: WSJ Markets | 2026-12-11 | Yen Hovers Above 161 as Katayama Reiterates FX Stance | https://www.wsj.com/finance/currencies/japan-might-tap-fed-facility-to-defend-yen-e9c942d6?mod=rss_markets_main
   > The yen is little moved after the latest comments from Japanese Finance Minister Katayama, who reiterated that Tokyo is ready to intervene when needed.
-- 3.0 | news | 1 sources: CNBC Top News | 2026-12-11 | Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says | https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html
-  > House Intelligence Committee member Rep. Josh Gottheimer said he was concerned about Nvidia's chips being in compliance with U.S. export controls.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-11 | Jim Cramer's top 10 things to watch in the stock market Friday | https://www.cnbc.com/investingclub/2026/12/11/jim-cramers-top-10-things-to-watch-in-the-stock-market-friday.html
   > Futures mixed this morning after the S&P 500 and Nasdaq each sank more than 3% yesterday.
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-11 | Trump Media’s shareholders are about to vote on its fusion merger. Democrats are gearing up to scrutinize the deal. | https://www.marketwatch.com/story/trump-medias-shareholders-are-about-to-vote-on-its-fusion-merger-democrats-are-gearing-up-to-scrutinize-the-deal-a153f104?mod=mw_rss_topstories
   > Truth Social’s parent company on Monday will hold a shareholder vote on a merger with a nuclear-fusion company.
-- 3.0 | news | 1 sources: WSJ Markets | 2026-12-11 | A Fraudster Used Insurance Agents to Sell a $50 Million Ponzi Scheme | https://www.wsj.com/finance/investing/a-fraudster-used-insurance-agents-to-sell-a-50-million-ponzi-scheme-cb032801?mod=rss_markets_main
-  > Investment scams often rely on the trust salespeople build up with their neighbors.
-- 3.0 | news | 1 sources: CNBC Top News | 2026-12-11 | The S&P 500 just had its worst day of 2026 by one measure. What it means for investors | https://www.cnbc.com/2026/12/11/sp-500-market-breadth-selloff.html
-  > Just 29 S&P 500 stocks were left in positive territory after Thursday's massive rout.
 
-## tech (214 stories)
+## tech (231 stories)
 - 7.0 | news | 3 sources: The Verge; Variety; Al Jazeera | 2026-12-11 | Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’ | https://variety.com/2026/gaming/news/xbox-responds-big-walk-boycott-game-awards-1236972256/
   > Xbox owner Microsoft has responded to a call for a boycott against the company, which was made by a developer behind hit indie game “Big Walk” during an acceptance speech at The Game Awards Thursday. “We respect the right of creators and players to express their views,” a Microsoft spokesperson said in a statement to […]
   also: https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards https://www.aljazeera.com/video/newsfeed/2026/12/11/free-palestine-gaming-award-winner-calls-for-xbox-boycott?traffic_source=rss
@@ -229,7 +229,9 @@
 - 1.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-11 | ML Model to Identify Neurological, Respiratory, Voice, and Mood Disorders from Voice Signals | https://arxiv.org/abs/2612.15981
   > Machine learning models offer advancements and streamlining of medical diagnose by providing a cost efficient, noninvasive way to detect and diagnose an individual for Neurological, Respiratory, Voice, and Mood Disorders. This study investigates whether a speech-based model can use acoustic biomarkers in such a way to detect and pre-screen speakers for broad clinical categories. We use the…
 
-## music (106 stories)
+## music (120 stories)
+- 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-11 | BangerLoops Chems - Afrobeats Loops | https://www.kvraudio.com/product/chems---afrobeats-loops-by-bangerloops?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42162
+  > Chems - Afrobeats Loops is a 240+ file, 100% royalty-free Afrobeats and Afro-fusion sample pack from BangerLoops. Mixed, EQ'd, and ready to drag-and-drop or customize in any DAW, Chems delivers guitars, brass, keys, groovy drums, percussion, and atmospheric vocals & harmonies for modern Afrobeats and Afro-Pop production. What's Included (240+ Files): - 140x WAV Loops (melodies, guitars, brass,…
 - 6.0 | news | 1 sources: KVR Audio effects news | 2026-12-10 | ivoschi updates MidiBro 2 to v2.3 - AI assistant control via MCP | https://www.kvraudio.com/news/ivoschi-updates-midibro-2-to-v2-3---ai-assistant-control-via-mcp-70504?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70504
   > ivoschi has updated MidiBro 2 to version 2.3. The update adds an MCP interface, so Claude or ChatGPT/Codex can control the MIDI file browser with plain-language requests. New in MidiBro 2.3 "AI Assistants" tab: connect Claude or ChatGPT/Codex with one click. AI assistants can now: Find hooks, create chords, transform rhythms, split files, set up drum mappings and transpose files into a key. Batch…
 - 5.5 | news | 2 sources: KVR Audio instruments news; KVR new plugins & apps | 2026-12-10 | Northtribe Productions releases Syllasyn | https://www.kvraudio.com/news/northtribe-productions-releases-syllasyn-70503?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70503
@@ -242,7 +244,7 @@
   > The Crow Hill Company has introduced its latest Vaults series instrument. Right in time for the holiday season, Bell Drifts delivers a flurry of magical bells. Imagine occasional hits followed by quick bursts of the same notes. When combined either by playing chords or by the layering of instruments. A unique an beguiling texture is [...] The post FREE: Vaults Bell Drifts instrument by The Crow…
   also: https://bedroomproducersblog.com/2026/12/11/crow-hill-bell-drifts/
 - 5.5 | news | 2 sources: KVR Audio instruments news; KVR new plugins & apps | 2026-12-11 | Amilo Collide | https://www.kvraudio.com/product/collide-by-amilo?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42151
-  > Collide by Amilo is a chord instrument. Pick a key and press one of seven pads: you get a chord that fits. Press the next pad and every voice slides to its new note instead of jumping, while the screen draws each voice as a line. You set how long the glide takes, its curve, and whether the voices leave together or one after another. What is inside: - 7 chord pads, always in key, major or minor,…
+  > Collide by Amilo is a chord instrument. Pick a key and press one of seven pads: you get a chord that fits. Press the next pad and every voice slides to its new…
   also: https://www.kvraudio.com/news/amilo-releases-collide---gliding-chord-instrument-70517?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70517
 - 4.0 | news | 1 sources: KVR Audio top stories | 2026-12-11 | Audiomodern releases free Filterstep 2 for iPad | https://www.kvraudio.com/news/audiomodern-releases-free-filterstep-2-for-ipad-70516?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70516
   > Audiomodern has released Filterstep 2 for iPad , a free creative motion filter with five sequencing modes, custom filter curves and independent stereo…
@@ -254,10 +256,9 @@
   > MFKNE has announced the release of a loop-based DAW built for making and remixing tracks from loops and whole songs. A loop plays in the project tempo the…
 - 4.0 | news | 1 sources: Rekkerd | 2026-12-11 | Panorama Audio Labs releases Panomatrix multiband matrix processor | https://rekkerd.org/panorama-audio-labs-releases-panomatrix-multiband-matrix-processor/
   > Panorama Audio Labs has announced the launch of a first in mastering-grade multiband matrix processing. Engineers can now turn traditional mid-side and…
-- 4.0 | news | 1 sources: MusicRadar | 2026-12-10 | “Ferocious fun”: Odeholm Audio Slam Amp Review | https://www.musicradar.com/music-tech/plugins/odeholm-audio-slam-amp
-  > Odeholm Audio’s first signature plugin sees it pairing with Slaughter To Prevail guitarist Jack Simmons for a breakdown-primed amp sim that goes for the jugular
-- 4.0 | news | 1 sources: Synth Anatomy | 2026-12-10 | Drizzlet Hygrostat: create your own custom Beads texture synth module in your browser | https://synthanatomy.com/2026/12/drizzlet-hygrostat-create-your-own-custom-beads-texture-synth-module-in-your-browser.html
-  > Drizzlet Hygrostat is a new web-based editor that lets you create a custom Mutable Instruments Beads texture synth right in your browser. This summer, Rubato…
+- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-11 | Paraflex Audio Paraflex DX | https://www.kvraudio.com/product/paraflex-dx-by-paraflex-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42161
+  > Even, clean dialogue, as it plays . Put DX on a dialogue track and it brings every line to one speech level, carries room tone across the cuts, turns noise and…
+  also: https://www.kvraudio.com/product/confluence-by-paraflex-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42160
 
 ## culture (105 stories)
 - 4.5 | news | 2 sources: Mashable; Japan Today | 2026-12-10 | Time names Anthropic CEO Dario Amodei as Person of the Year | https://japantoday.com/category/tech/time-names-anthropic-ceo-dario-amodei-as-person-of-the-year1
@@ -275,6 +276,9 @@
   > See the Moon phase expected for December 11, 2026 as well as when the next Full Moon is expected.
 
 ## film (97 stories)
+- 4.0 | news | 3 sources: Variety; The Hollywood Reporter; Music Business Worldwide | 2026-12-11 | Universal Music Group, Temasek Set $800 Million Joint Venture to Buy Greater China Catalogs | https://variety.com/2026/music/news/universal-music-temasek-800-million-greater-china-music-venture-1236972298/
+  > Universal Music Group and Singapore investment giant Temasek are teaming up on a joint venture, expected to launch with $800 million in equity, that will acquire music catalogs from Greater China and the Chinese diaspora. The venture, to be called Strait Music, was unveiled on Friday. The two partners expect to make a combined initial […]
+  also: https://www.hollywoodreporter.com/business/business-news/universal-music-group-temasek-invest-china-music-catalogs-1236774718/ https://www.musicbusinessworldwide.com/universal-music-group-and-temasek-to-form-800m-joint-venture-to-invest-in-music-catalogs-from-greater-china/
 - 3.0 | news | 1 sources: Variety | 2026-12-10 | Hou Hsiao-hsien Cinematographer Mark Lee Ping-bing on the Director’s Alzheimer’s, His Own ‘Goodbye South, Goodbye’ Regrade and a Possible 2027 Ang Lee Shoot | https://variety.com/2026/film/festivals/hou-hsiao-hsien-dp-directors-alzheimers-next-ang-lee-film-1236971621/
   > Revered cinematographer Mark Lee Ping-bing often checks on Hou Hsiao-hsien, his longtime collaborator and lifelong friend. The Taiwanese auteur behind “A City of Sadness” and “The Assassin” retired after his family announced in 2023 that he had been diagnosed with Alzheimer’s disease. “Of course, [we know] he’s not going to get better – we’re always […]
 - 3.0 | news | 1 sources: Variety | 2026-12-10 | ‘Wild Horse Nine’ Cinematographer Ben Davis Breaks Down the Film’s Intimate and Emotional Ending | https://variety.com/2026/artisans/news/wild-horse-nine-cinematographer-breaks-down-ending-1236971424/
@@ -282,9 +286,6 @@
 - 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-11 | Paolo Sorrentino Returning to TV With Netflix Series Based on ‘Everybody’s Right,’ His Novel About a Charismatic, Cocaine-Addled Pop Star | https://variety.com/2026/tv/global/paolo-sorrentino-netflix-series-everybodys-right-novel-1236972277/
   > Ten years after making a splash with an American pontiff played by Jude Law in “The Young Pope,” Paolo Sorrentino is returning to TV storytelling. This time, the Oscar-winning Italian auteur is going back to his roots with a Netflix show that will bring to the screen Tony Pagoda, a cocaine-addicted Neapolitan pop singer who […]
   also: https://www.hollywoodreporter.com/tv/tv-news/paolo-sorrentino-returns-to-tv-with-new-netflix-series-1236774692/
-- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-11 | Universal Music Group, Temasek Set $800 Million Joint Venture to Buy Greater China Catalogs | https://variety.com/2026/music/news/universal-music-temasek-800-million-greater-china-music-venture-1236972298/
-  > Universal Music Group and Singapore investment giant Temasek are teaming up on a joint venture, expected to launch with $800 million in equity, that will acquire music catalogs from Greater China and the Chinese diaspora. The venture, to be called Strait Music, was unveiled on Friday. The two partners expect to make a combined initial […]
-  also: https://www.hollywoodreporter.com/business/business-news/universal-music-group-temasek-invest-china-music-catalogs-1236774718/
 - 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-10 | Colin Farrell to Star in Prime Video’s A24 Adaptation of Hit Novel ‘We Begin at the End’ (EXCLUSIVE) | https://variety.com/2026/tv/news/colin-farrell-prime-video-we-begin-at-the-end-adaptation-1236971066/
   > Colin Farrell has signed on to star in “We Begin at the End,” a new drama from A24 that has landed at Prime Video, which won a competitive bidding war for the property. The series is based on the novel by Chris Whitaker, and comes from David E. Kelley and Boo Killebrew, who co-wrote the […]
   also: https://www.hollywoodreporter.com/tv/tv-news/colin-farrell-we-begin-at-the-end-series-prime-video-a24-1236774172/

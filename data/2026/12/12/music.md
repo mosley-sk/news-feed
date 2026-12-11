@@ -1,6 +1,7 @@
-# music — 2026-12-12 (Tokyo) — 21 items
+# music — 2026-12-12 (Tokyo) — 38 items
 # kind | source | published | title | link
 
+- news | Gearnews | 2026-12-11 | Marmite Guitars: 5 Fugly Guitars That Are Actually Good | https://www.gearnews.com/marmite-guitars-5-fugly-that-are-actually-good/
 - news | KVR Audio effects news | 2026-12-10 | Fovea Acoustics releases Macula - vocal chain plug-in for Windows and macOS | https://www.kvraudio.com/news/fovea-acoustics-releases-macula---vocal-chain-plug-in-for-windows-and-macos-70483?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70483
 - news | KVR Audio effects news | 2026-12-10 | AdHd Audio Tools updates Leveling Tool to v1.4.2 | https://www.kvraudio.com/news/adhd-audio-tools-updates-leveling-tool-to-v1-4-2-70485?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70485
 - news | KVR Audio effects news | 2026-12-10 | Wild Surmise releases Zen Autopan+ - a gesture-controlled autopan plug-in | https://www.kvraudio.com/news/wild-surmise-releases-zen-autopan-and---a-gesture-controlled-autopan-plug-in-70486?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70486
@@ -17,8 +18,24 @@
 - news | KVR Audio top stories | 2026-12-11 | Audiomodern releases free Filterstep 2 for iPad | https://www.kvraudio.com/news/audiomodern-releases-free-filterstep-2-for-ipad-70516?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70516
 - news | KVR new plugins & apps | 2026-12-11 | Kobza Kobza Verb | https://www.kvraudio.com/product/kobza-verb-by-kobza?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42153
 - news | KVR new plugins & apps | 2026-12-11 | Fracture Sounds Blueprint: String Chords | https://www.kvraudio.com/product/blueprint-string-chords-by-fracture-sounds?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42155
+- news | KVR new plugins & apps | 2026-12-11 | BangerLoops MAKEIT | https://www.kvraudio.com/product/makeit-by-bangerloops?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42156
+- news | KVR new plugins & apps | 2026-12-11 | Bluezone Corporation Cyberpunk UI | https://www.kvraudio.com/product/cyberpunk-ui-by-bluezone-corporation?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42157
+- news | KVR new plugins & apps | 2026-12-11 | ZenSound Zebra 3 Pulse | https://www.kvraudio.com/product/zebra-3-pulse-by-zensound?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42158
+- news | KVR new plugins & apps | 2026-12-11 | Paraflex Audio Afterglow | https://www.kvraudio.com/product/afterglow-by-paraflex-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42159
+- news | KVR new plugins & apps | 2026-12-11 | Paraflex Audio Confluence | https://www.kvraudio.com/product/confluence-by-paraflex-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42160
+- news | KVR new plugins & apps | 2026-12-11 | Paraflex Audio Paraflex DX | https://www.kvraudio.com/product/paraflex-dx-by-paraflex-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42161
+- news | KVR new plugins & apps | 2026-12-11 | BangerLoops Chems - Afrobeats Loops | https://www.kvraudio.com/product/chems---afrobeats-loops-by-bangerloops?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42162
+- news | Music Business Worldwide | 2026-12-11 | Universal Music Group and Temasek to form $800m joint venture to invest in music catalogs from Greater China | https://www.musicbusinessworldwide.com/universal-music-group-and-temasek-to-form-800m-joint-venture-to-invest-in-music-catalogs-from-greater-china/
 - news | MusicRadar | 2026-12-11 | Justice have no idea how many hours of music they created for GTA VI | https://www.musicradar.com/artists/producers-engineers/justice-have-no-idea-how-many-hours-of-music-they-created-for-gta-vi
+- news | MusicRadar | 2026-12-11 | “I like to work in my house”: Richie Sambora extols the virtues of recording an album in his kitchen | https://www.musicradar.com/artists/guitarists/when-we-would-work-at-capitol-records-i-would-put-a-shirt-and-tie-on-every-day-now-i-like-to-work-in-my-house-richie-sambora-extols-the-virtues-of-recording-an-album-in-his-kitchen
+- news | MusicRadar | 2026-12-11 | QOTSA’s Troy Van Leeuwen on why he loves a battle-scarred guitar: “I can’t have anything nice” | https://www.musicradar.com/artists/troy-van-leeuwen-on-why-he-likes-a-guitar-with-scars
+- news | MusicRadar | 2026-12-11 | The most affordable option for adventures in ambient guitar? Meet the Klowra Posthaze Infinite Ensemble | https://www.musicradar.com/guitars/klowra-posthaze-infinite-ensemble
+- news | MusicTech | 2026-12-11 | As major labels bend the knee to Suno and ElevenLabs, indie labels fight for their rights | https://musictech.com/features/interviews/indie-labels-ai-music-licensing/
 - news | Rekkerd | 2026-12-11 | Panorama Audio Labs releases Panomatrix multiband matrix processor | https://rekkerd.org/panorama-audio-labs-releases-panomatrix-multiband-matrix-processor/
 - news | Rekkerd | 2026-12-11 | MFKNE launches loop-based DAW for macOS | https://rekkerd.org/mfkne-launches-loop-based-daw-for-macos/
 - news | Rekkerd | 2026-12-11 | SoundMorph launches SPARK 2 electrical sound effects library | https://rekkerd.org/soundmorph-launches-spark-2-electrical-sound-effects-library/
 - news | Rekkerd | 2026-12-11 | W.A. Production PsychoPan effect plugin on sale at 70% OFF | https://rekkerd.org/wa-production-psychopan-3d-depth-and-positioning-effect-plugin/
+- news | Rekkerd | 2026-12-11 | Save 75% on Epic Cinematic Bundle X3 for Kontakt by Hollywood Audio Design | https://rekkerd.org/epic-cinematic-bundle-x3-for-kontakt-by-hollywood-audio-design-on-sale/
+- news | Rekkerd | 2026-12-11 | Low End Candy releases Garbage multiband distortion plugin | https://rekkerd.org/low-end-candy-releases-garbage-multiband-distortion-plugin/
+- news | Rekkerd | 2026-12-11 | SSL Greatest Hits Bundle: Channel Strip 2, G3 MultiBusComp & FlexVerb for $49 USD | https://rekkerd.org/ssl-greatest-hits-bundle-channel-strip-2-g3-multibuscomp-flexverb-for-49-usd/
+- news | Rekkerd | 2026-12-11 | Universal Audio UAD Pick 5x Bundle on sale for $59 USD | https://rekkerd.org/universal-audio-uad-pick-5x-bundle-on-sale/

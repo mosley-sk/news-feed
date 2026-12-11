@@ -1,20 +1,41 @@
-# tech — 2026-12-12 (Tokyo) — 17 items
+# tech — 2026-12-12 (Tokyo) — 38 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-11 | Podcast: The New Apple Watch Will Record Everyone, All the Time | https://www.404media.co/podcast-the-new-apple-watch-will-record-everyone-all-the-time/
+- news | Ars Technica | 2026-12-11 | We may have spotted the first exomoons | https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/
+- news | Ars Technica | 2026-12-11 | Want to avoid mosquito bites? Skip the beer and sleep alone. | https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/
 - blog | Google DeepMind blog | 2026-12-11 | Easing power grid congestion | https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
 - news | Hacker News (200+ points) | 2026-12-11 | How to Make Real Pixel Art Games with AI | https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai
 - news | Hacker News (200+ points) | 2026-12-11 | Compromising Global Passport, Visa and Immigration Systems | https://eaton-works.com/2026/12/10/god-mode-at-the-border/
 - news | Hacker News (200+ points) | 2026-12-11 | OpenFace – a permanent archive for open-source AI models | https://openface.co/
+- news | Hacker News (200+ points) | 2026-12-11 | Don McLean has died | https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/
 - news | Hacker News (200+ points) | 2026-12-11 | Whoops We All Relied on Microsoft and Got Burned Again | https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/
+- news | Hacker News (200+ points) | 2026-12-11 | Stop the STOP CSAM Act | https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/
 - news | IEEE Spectrum | 2026-12-11 | Humans Have Rights. Machines Do Not | https://spectrum.ieee.org/human-vs-machine-rights
+- blog | OpenAI news | 2026-12-11 | How Mozilla used GPT-6 Cyber to find 146 Firefox bugs | https://openai.com/business/customer-stories/mozilla-firefox-security
+- news | TechCrunch | 2026-12-10 | StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4 | https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/
+- news | TechCrunch | 2026-12-11 | Jensen Huang had another bad day in Congress | https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/
+- news | TechCrunch | 2026-12-11 | Sex, drugs, and security clearances: The trouble with nationalizing AI | https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/
+- news | TechCrunch | 2026-12-11 | SpaceX-inspired heat pump startup raises $320M to cool data centers | https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/
 - news | Techmeme | 2026-12-11 | The FDIC approves a final rule implementing the GENIUS Act, creating a pathway for agency-supervised banks to issue payment stablecoins through subsidiaries (Danny Park/The Block) | https://www.techmeme.com/261211/p10#a261211p10
 - news | Techmeme | 2026-12-11 | Volkswagen plans to develop custom chips to power functions like driver assistance, turning a factory in Dresden, Germany into a semiconductor research hub (William Wilkes/Bloomberg) | https://www.techmeme.com/261211/p11#a261211p11
 - news | Techmeme | 2026-12-11 | Anthropic's Risk Report update: misalignment risk is still "low" but has risen as its more capable "Model 7" is harder to assess, AI R&D risk is now "uncertain" (Anthropic) | https://www.techmeme.com/261211/p12#a261211p12
+- news | Techmeme | 2026-12-11 | Google puts TensorFlow into maintenance mode with version 2.22 and recommends Keras 3, JAX, or TorchTPU, which runs PyTorch on TPUs, for new generative AI work (Joab Jackson/The Register) | https://www.techmeme.com/261211/p13#a261211p13
+- news | Techmeme | 2026-12-11 | HashiCorp suspends its HCP Terraform cloud service after unauthorized access, days after restricting new releases over malicious activity in its build systems (Sinisa Markovic/Help Net Security) | https://www.techmeme.com/261211/p14#a261211p14
+- news | Techmeme | 2026-12-11 | Perfect, which lets users scroll personalized AI shopping videos generated in real time, faces backlash; it raised a $70M seed from Index, Sequoia, and others (Business Insider) | https://www.techmeme.com/261211/p15#a261211p15
 - news | The Register | 2026-12-11 | VIP passports exposed by Swiss cheese border security | https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083
+- news | The Register | 2026-12-11 | ShinyHunters FBI data raid affected 100,000+ people, congressman reveals | https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143
+- news | The Register | 2026-12-11 | Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle | https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033
+- news | The Register | 2026-12-11 | Ellison blames hospital differences as lawmakers grill Oracle over $17B VA deal hike | https://www.theregister.com/public-sector/2026/12/11/ellison-blames-hospital-differences-as-lawmakers-grill-oracle-over-17b-va-deal-hike/5316155
+- news | The Register | 2026-12-11 | GitHub 'deeply sorry' after 'billing bug' slices large fees from one-time donations to open source maintainers | https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149
 - news | The Verge | 2026-12-11 | Everything looks like GTA VI now | https://www.theverge.com/entertainment/1054067/gta-6-real-world
 - news | The Verge | 2026-12-11 | Android Auto’s big redesign is starting to roll out | https://www.theverge.com/tech/1054724/android-auto-redesign-beta
 - news | The Verge | 2026-12-11 | Nintendo game cartridges just joined the vibe-coding party thanks to Epilogue | https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam
 - news | The Verge | 2026-12-11 | The minimalist phones are starting to figure it out | https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore
 - news | The Verge | 2026-12-11 | Marvel’s Wolverine for PS5 is half off for the next several hours | https://www.theverge.com/gadgets/1054737/marvel-wolverine-playstation-5-deal-sale
+- news | The Verge | 2026-12-11 | The Alexa Photo Frame is a great gift now that it’s nearly 50 percent off | https://www.theverge.com/gadgets/1054043/amazon-alexa-photo-frame-govee-floor-lamp-3-deal-sale
+- news | The Verge | 2026-12-11 | Researcher accessed Sam Altman, Bill Gates, and world leaders’ passports after uncovering border control flaws | https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws
+- news | The Verge | 2026-12-11 | Sneaking a warrantless wiretapping extension into Congress failed — for now | https://www.theverge.com/policy/1053262/fisa-section-702-ndaa
 - news | Wired | 2026-12-11 | Aura’s Holiday Sale (2026): A Perfect Last-Minute Gift | https://www.wired.com/story/aura-frames-holiday-sale-12-2026/
+- news | Wired | 2026-12-11 | It’s Time for Nvidia to Grow Up—For Better or Worse | https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/
+- news | Wired | 2026-12-11 | What Counts As a Measles Death? | https://www.wired.com/story/what-counts-as-a-measles-death/

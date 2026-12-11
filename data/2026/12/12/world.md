@@ -1,4 +1,4 @@
-# world — 2026-12-12 (Tokyo) — 37 items
+# world — 2026-12-12 (Tokyo) — 47 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-11 | Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power | https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss
@@ -13,12 +13,18 @@
 - news | Al Jazeera | 2026-12-11 | DR Congo Ebola cases top 13,000 as insecurity plagues affected areas | https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas?traffic_source=rss
 - news | Al Jazeera | 2026-12-11 | Al Jazeera reports from scene of suspected Kyiv car bomb | https://www.aljazeera.com/video/newsfeed/2026/12/11/al-jazeera-reports-from-scene-of-suspected-kyiv-car-bomb?traffic_source=rss
 - news | Al Jazeera | 2026-12-11 | Indonesia picks agriculture minister Amran Sulaiman as new vice president | https://www.aljazeera.com/news/2026/12/11/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Jerusalem Daily: Eisenkot Takes Power in Israel | https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_yt-dnrbltn-261211-takieddiner-jerusalem_daily-111226?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Palestinians in Gaza sceptical of change under new PM Eisenkot | https://www.aljazeera.com/video/newsfeed/2026/12/11/palestinians-in-gaza-sceptical-of-change-under-new-pm-eisenkot?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Walking a fine line: Hezbollah and government positions harden in Lebanon | https://www.aljazeera.com/news/2026/12/11/hezbollah-government-lebanon-positions-harden?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Russia’s Lavrov: West has been ‘absolutely hypocritical’ on Ukraine | https://www.aljazeera.com/video/the-bottom-line/2026/12/11/russias-lavrov-west-has-been-absolutely-hypocritical-on-ukraine?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | After Ocasio-Cortez passes on White House, what do US progressives do now? | https://www.aljazeera.com/news/2026/12/11/after-ocasio-cortez-passes-on-white-house-what-do-us-progressives-do-now?traffic_source=rss
 - news | BBC World | 2026-12-11 | What to know about the new US ban on popular hemp products | https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-11 | God, drugs and rock 'n' roll - the true meaning of Don McLean's American Pie | https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-11 | Children allowed to keep gold jewellery worth €28,000 found in German woods | https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-11 | Myanmar genocide ruling exposes limits of international law | https://www.dw.com/en/myanmar-genocide-ruling-exposes-limits-of-international-law/a-80200070?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-11 | How strong is Hamas in Gaza after years of war? | https://www.dw.com/en/how-strong-is-hamas-in-gaza-after-years-of-war/a-80191879?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-11 | How Indian migration patterns are shaped by gender | https://www.dw.com/en/how-indian-migration-patterns-are-shaped-by-gender/a-80202034?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-11 | EU's delayed budget showdown puts Ukraine support in 'limbo' | https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-11 | Egypt's quiet sexual revolution | https://www.france24.com/en/tv-shows/the-51/20261211-egypt-s-quiet-sexual-revolution
 - news | France 24 | 2026-12-11 | Iran declares another new public holiday as authorities fight energy shortages | https://www.france24.com/en/middle-east/20261211-iran-declares-new-public-holiday-to-save-energy-as-war-exacerbates-shortages
 - news | France 24 | 2026-12-11 | What could Eisenkot’s new government mean for Palestinian territories? | https://www.france24.com/en/middle-east/20261211-what-could-eisenkot-new-government-mean-for-palestinian-territories
@@ -31,10 +37,14 @@
 - news | France 24 | 2026-12-11 | Author Salman Rushdie’s attacker gets 10 extra years prison time | https://www.france24.com/en/video/20261211-author-salman-rushdie-s-attacker-gets-10-extra-years-prison-time
 - news | France 24 | 2026-12-11 | Fight against Haitian gangs causes hundreds to flee their homes | https://www.france24.com/en/video/20261211-fight-against-haitian-gangs-causes-hundreds-to-flee-their-homes
 - news | NPR World | 2026-12-11 | Indonesia elects new vice president as authorities probe alleged plot | https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot
+- news | New York Times World | 2026-12-11 | Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders | https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html
 - news | The Guardian World | 2026-12-11 | ‘Disgraceful’: Thames Water has spent £438m on fighting temporary nationalisation | https://www.theguardian.com/business/2026/dec/11/thames-water-fighting-temporary-nationalisation-legal-fees
 - news | The Guardian World | 2026-12-11 | Thomas Meaney leaves Granta after three and a half years as editor | https://www.theguardian.com/books/2026/dec/11/thomas-meaney-leaves-granta-after-three-and-a-half-years-as-editor
 - news | The Guardian World | 2026-12-11 | B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack | https://www.theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack
 - news | The Guardian World | 2026-12-11 | Police issue ‘romance fraud’ warning after two sisters cheated elderly man | https://www.theguardian.com/uk-news/2026/dec/11/police-romance-fraud-warning-sisters-cheat-elderly-man
 - news | The Guardian World | 2026-12-11 | Burnham says those with ‘agenda’ are behind BBC funding attacks and all options still on table | https://www.theguardian.com/media/2026/dec/11/andy-burnham-insists-all-funding-options-for-bbc-remain-on-the-table
 - news | The Guardian World | 2026-12-11 | Price of supermarket Christmas dinner slashed to £1 as chains accused of ‘race to bottom’ | https://www.theguardian.com/business/2026/dec/11/uk-supermarket-christmas-dinner-price-cost-turkey-aldi
+- news | The Guardian World | 2026-12-11 | Bird that has fathered up to 70 chicks becomes oldest tit on record in UK | https://www.theguardian.com/environment/2026/dec/11/marsh-tit-bird-becomes-oldest-tit-on-record-uk
+- news | The Guardian World | 2026-12-11 | William the Conqueror’s thigh bone to be unearthed for his 1,000th birthday | https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday
+- news | The Guardian World | 2026-12-11 | Germany’s Christian Democrats vote to expel member for taking role under AfD state leader | https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader
 - official | UN News | 2026-12-11 | Ukraine: WHO delivers trauma kits amid spike in casualties | https://news.un.org/feed/view/en/story/2026/12/1168984
