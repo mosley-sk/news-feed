@@ -1,0 +1,36 @@
+# materials — 2026-12-11 (Tokyo) — 33 items
+# kind | source | published | title | link
+
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-11 | Exchange-tunable nonreciprocal surface acoustic waves in synthetic antiferromagnets | https://arxiv.org/abs/2612.15613
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-11 | The impact of electron doping on the magnetotransport of half-metallic Ca2-xLaxMnRuO6 double-perovskites | https://arxiv.org/abs/2612.15814
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-11 | Skin formation in ferroelectrics, relaxors, and related materials | https://arxiv.org/abs/2612.15819
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-11 | Stochastic Self-Energies for Thousands of Electrons: A Unified Framework from the Two-Particle Correlation Function | https://arxiv.org/abs/2612.15881
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-11 | High-temperature oxidation behavior of neutron-irradiated tungsten in an 80% Ar-20% O2 gas mixture | https://arxiv.org/abs/2612.15904
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-11 | TurboMACE: Fast and Memory-Efficient Inference for MACE Interatomic Potentials | https://arxiv.org/abs/2612.15932
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-11 | Large electrostrain ~ 1% in thin polycrystalline BaTiO3 piezoceramic without defect dipoles | https://arxiv.org/abs/2612.16008
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-11 | Efficient Kohn-Sham Inversion for Solids | https://arxiv.org/abs/2612.16019
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-11 | Experimental Bias-tunable Thermal Rectification in an Al/Mo/n-Si Schottky Heterostructure | https://arxiv.org/abs/2612.16164
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-11 | Topological altermagnetism in K$_3$Fe$_2$Se$_4$ | https://arxiv.org/abs/2612.16170
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-11 | Stress Field Reconstruction and Optimal Sensor Placement for Sparse EDXRD Measurements | https://arxiv.org/abs/2612.16190
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-11 | Epitaxial Synthesis of a Complex Cubic Phase of FeMn | https://arxiv.org/abs/2612.16308
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-11 | Small-angle scattering by ordered mesoporous materials | https://arxiv.org/abs/2612.16312
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-11 | {\em Ab Initio} Many Body Perturbation Theory of Electrons and Phonons with Cubic Anharmonicity | https://arxiv.org/abs/2612.16327
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-11 | Mechanical and Structural Properties of Ultra-Low-Density Silica Aerogels Prepared by a Thermally Assisted One-Step TMOS Route | https://arxiv.org/abs/2612.16396
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-11 | Symmetry-driven Multipiezo Effect with Five Coexisting Responses in Janus Cr2XYO Altermagnets | https://arxiv.org/abs/2612.16484
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-11 | Multifunctional Synaptic Learning and Neuromorphic Computing Using Sol-Gel-Derived VO$_2$-Based Memristive Devices | https://arxiv.org/abs/2612.16514
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-11 | Cooperative optical probing of magnetic polymorphism in A-type layered antiferromagnets | https://arxiv.org/abs/2612.16598
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-11 | Quantification of ionic losses in perovskite solar cells by experimentally determining the "ion-free" voltage | https://arxiv.org/abs/2612.16765
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-11 | Charge and spin Hall viscosities of light-driven monolayer jacutingaite Pt$_2$HgSe$_3$: Dirac-mass resolution beyond the Hall conductivity | https://arxiv.org/abs/2612.16970
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-11 | All-Optical Physical Reservoir Computing Across Nine Decades of Time Enabled by Hybrid Perovskite Opto-Ionics | https://arxiv.org/abs/2612.17082
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-11 | Field-induced shift and broadening of the superconducting transition in strained epitaxial V/Pd bilayers | https://arxiv.org/abs/2612.17190
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-11 | MatterGen2: Inverse design of inorganic materials with up to 100 atoms | https://arxiv.org/abs/2612.17224
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-11 | Metallic Thermoelectrics: Scattering back to the metal age | https://arxiv.org/abs/2612.17268
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-11 | Breakdown of Snell's law with spatially dispersive materials | https://arxiv.org/abs/2612.15540
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-11 | ReForge: LLM-Guided Redesign of High-Strength Steels for Lower Raw-Material Cost | https://arxiv.org/abs/2612.15802
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-11 | Polymer Dynamics in Low-$cis$ Polybutadiene Probed by Diamagnetic Muon Spin Relaxation: Molecular Weight Dependence | https://arxiv.org/abs/2612.16162
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-11 | Alloy Engineering of Chiral-Anomaly Transport Signatures into a Group-IV Semiconductor | https://arxiv.org/abs/2612.16474
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-11 | The geometry of Kohn-Sham convergence: An exact Hubbard triangle case study | https://arxiv.org/abs/2612.16848
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-11 | Tailoring Ultrafast Optothermal and Surface Plasmon Polariton Regimes in Nickel via Double-Pulse Femtosecond Excitation and Neural Surrogate Modelling | https://arxiv.org/abs/2612.17102
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-11 | Quasi-one-dimensional adsorbate-induced refaceting and plasmon evolution mediated by gold atomic wires on Si(775) | https://arxiv.org/abs/2612.17105
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-11 | Geomechanical Behavior of Low-Modulus Epoxy Mortar for Wellbore Sealing: Extreme Plastic Flow and Constitutive Modeling | https://arxiv.org/abs/2612.17130
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-11 | Nanocavity-enabled anti-Stokes initialisation of trions in quantum dots | https://arxiv.org/abs/2612.17341

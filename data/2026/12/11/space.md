@@ -1,4 +1,4 @@
-# space — 2026-12-11 (Tokyo) — 15 items
+# space — 2026-12-11 (Tokyo) — 36 items
 # kind | source | published | title | link
 
 - institute | ESA top news | 2026-12-10 | Arrival: BepiColombo becomes first two-spacecraft mission at Mercury | https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury
@@ -16,3 +16,24 @@
 - news | SpaceNews | 2026-12-10 | A new test for Space Force acquisition | https://spacenews.com/a-new-test-for-space-force-acquisition/
 - news | SpaceNews | 2026-12-10 | Space Force targets budget and procurement rules in next phase of reforms | https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/
 - news | The Planetary Society | 2026-12-10 | A late push for a NASA Authorization, and why it matters for science | https://www.planetary.org/articles/a-late-push-for-a-nasa-authorization-and-why-it-matters-for-science
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-11 | Tidal Rejuvenation: Recent High-Eccentricity Migration as the Origin of WASP-107 b's Inflated Radius Today | https://arxiv.org/abs/2612.15650
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-11 | On the Trail of Near-Earth Objects in Rubin Early Data Preview 2 and Beyond | https://arxiv.org/abs/2612.15651
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-11 | Deep H$\alpha$ Imaging Survey of IC 348 with the Hubble Space Telescope: II. Demographics of Accreting Protoplanets on Wide Orbits | https://arxiv.org/abs/2612.15691
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-11 | Quantifying Geological and Environmental Associations in Europa's Near-Infrared Spectrum | https://arxiv.org/abs/2612.15726
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-11 | Gaia Data Release 4: The Exoplanet Candidate Catalogue | https://arxiv.org/abs/2612.15775
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-11 | Characterization of the anisotropic dust activity of interstellar comet 3I/ATLAS | https://arxiv.org/abs/2612.16048
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-11 | Comet C/2022 E3 (ZTF) After Perihelion: Dust Production and Ice Sublimation | https://arxiv.org/abs/2612.16194
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-11 | Origin of Venus' Clouds Investigated with a Cloud Microphysics Model | https://arxiv.org/abs/2612.16500
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-11 | Modeling scattered and thermal emission light curves of exoplanets with Saturn-like rings: Implications for direct-imaging detection | https://arxiv.org/abs/2612.16517
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-11 | Debris Tracing, Evolution, and Target Flux Assessment for Multiple LEO Satellite Fragmentations Considering Secondary Separation | https://arxiv.org/abs/2612.16610
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-11 | Do We Witness a Twilight of the Kreutz Sungrazer System? | https://arxiv.org/abs/2612.17113
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-11 | Storms are Brewing in Orion: A First Look at Variability Results from a Sample of Young Substellar Worlds | https://arxiv.org/abs/2612.17150
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-11 | The Circumbinary Disk of HD 34700A: III. Methanol and formaldehyde line detections | https://arxiv.org/abs/2612.17295
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-11 | How Pressure Bump Morphology Dictates Planet Formation Efficiency in Protoplanetary Disks | https://arxiv.org/abs/2612.17332
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-11 | Detection of the aromatic molecule benzonitrile towards an accreting prestellar core | https://arxiv.org/abs/2612.15667
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-11 | The Rubin Observatory and the emerging moral economy of data abundance | https://arxiv.org/abs/2612.15671
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-11 | The GAPS Programme at TNG - LXXXIV. Determining stellar abundance ratios as diagnostics of exoplanet characterisation | https://arxiv.org/abs/2612.15672
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-11 | The evolving inner discs of two FUor objects with optical interferometry | https://arxiv.org/abs/2612.16662
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-11 | The Brightest Self-Lensing Binaries Identified with Gaia DR4 and TESS | https://arxiv.org/abs/2612.16695
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-11 | Wide ultracool companions to white dwarfs in Euclid DR1 | https://arxiv.org/abs/2612.17138
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-11 | Unlocking HST's Stellar Treasure Trove: Long-term Near-infrared Spectral Variability of TRAPPIST-1 Suggests Evolving Stellar Activity | https://arxiv.org/abs/2612.17311

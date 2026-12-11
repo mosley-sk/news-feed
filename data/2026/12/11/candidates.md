@@ -1,10 +1,10 @@
 # Candidates — 2026-12-11 (Tokyo) — last 24h
-# 2000 items collected, 1945 after mutes, 1752 distinct stories; top stories per section below.
+# 2271 items collected, 2214 after mutes, 2006 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (265 stories)
+## world (283 stories)
 - 12.5 | news | 6 sources: Al Jazeera; New York Times World; France 24; CNBC Top News +2 | 2026-12-10 | Israel's economy poised for post-Netanyahu era | https://www.france24.com/en/israel-s-economy-poised-for-post-netanyahu-era
   > Israel's economy is set for a new chapter, as new Prime Minister Gadi Eisenkot puts an end to Benjamin Netanyahu's years in power. GDP growth has proved resilient, although Eisenkot has warned the country's growing diplomatic isolation could hamper its economy. Also in the show - Nvidia CEO Jensen Huang apologizes for his 'poor judgement about security' in a third Congressional hearing, and…
   also: https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss
@@ -39,7 +39,7 @@
 - 4.0 | news | 1 sources: New York Times World | 2026-12-10 | U.K. Bans Travel Visas for Eritreans Over Deportation Dispute | https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html
   > The visa ban is the first that Britain has imposed on an entire country. A cabinet minister said the African nation had refused to take back failed asylum…
 
-## japan (140 stories)
+## japan (149 stories)
 - 7.0 | news | 5 sources: Japan Today; Rolling Stone; The Hollywood Reporter; BBC World +1 | 2026-12-10 | Don McLean, who wrote the masterpiece eulogy 'American Pie,' dies at 81 | https://japantoday.com/category/entertainment/don-mclean-who-wrote-the-masterpiece-eulogy-%27american-pie-%27-dies-at-81
   > Don McLean, the singer-songwriter whose eulogy for the American dream set on the “day the music died” in the song “American Pie” became a nostalgic anthem for generations,…
   also: https://www.rollingstone.com/music/music-news/don-mclean-american-pie-singer-songwriter-dead-obituary-1235673836/ https://www.hollywoodreporter.com/music/music-news/don-mclean-dead-american-pie-singer-1236774294/
@@ -59,7 +59,7 @@
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-02 | Bank of Japan Accounts (November 30) | https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm
   also: https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261120.htm
 
-## markets (116 stories)
+## markets (118 stories)
 - 6.5 | news | 2 sources: CNBC Top News; The Verge | 2026-12-10 | Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling | https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing
   > Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will "retain ownership" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. "Had […]
   also: https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html
@@ -83,7 +83,10 @@
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-10 | As Congress grills Nvidia’s CEO, these lawmakers are estimated to be the biggest owners of the company’s stock | https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832?mod=mw_rss_topstories
   > Some U.S. representatives and senators have holdings worth millions of dollars in the chip company.
 
-## tech (307 stories)
+## tech (311 stories)
+- 5.5 | news | 2 sources: The Verge; Variety | 2026-12-11 | Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’ | https://variety.com/2026/gaming/news/xbox-responds-big-walk-boycott-game-awards-1236972256/
+  > Xbox owner Microsoft has responded to a call for a boycott against the company, which was made by a developer behind hit indie game “Big Walk” during an acceptance speech at The Game Awards Thursday. “We respect the right of creators and players to express their views,” a Microsoft spokesperson said in a statement to […]
+  also: https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards
 - 5.0 | news | 1 sources: TechCrunch | 2026-12-10 | Nscale’s Anthropic data center on hold as Nvidia’s austerity bites | https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/
   > Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.
 - 5.0 | news | 1 sources: Techmeme | 2026-12-10 | Google Intelligent Eyewear review: good camera, battery life, design, controls, and frames, but app integration needs work and Gemini listening is overeager (Sam Rutherford/Engadget) | https://www.techmeme.com/261210/p25#a261210p25
@@ -93,13 +96,18 @@
 - 5.0 | news | 1 sources: Wired | 2026-12-10 | Is Nvidia Too Big to Fail? | https://www.wired.com/story/uncanny-valley-podcast-is-nvidia-too-big-to-fail/
   > This week on “Uncanny Valley,” we discuss the fallout of Jensen Huang’s congressional hearings, the sudden focus on post-quantum encryption, and the new ban on hemp-derived THC products.
 - 5.0 | news | 1 sources: Techmeme | 2026-12-10 | Runlayer, which makes tools to monitor AI agents, raised a $90M Series B led by Iconiq at an $850M post-money valuation, bringing its total funding to $132M+ (Aaron Holmes/The Information) | https://www.techmeme.com/261210/p44#a261210p44
-  > Aaron Holmes / The Information : Runlayer, which makes tools to monitor AI agents, raised a $90M Series B led by Iconiq at an $850M post-money valuation, bringing its total funding to $132M+ — A little over a year ago, I started hearing a refrain from IT executives: their companies' employees were asking AI agents …
+  > Aaron Holmes / The Information : Runlayer, which makes tools to monitor AI agents, raised a $90M Series B led by Iconiq at an $850M post-money valuation,…
+- 5.0 | news | 1 sources: Techmeme | 2026-12-11 | TSMC's expansion in Arizona, from a $12B commitment in 2020 to $265B, is drawing interest from tech, finance, retail, and other investors in the Phoenix area (Cheng Ting-Fang/Nikkei Asia) | https://www.techmeme.com/261211/p3#a261211p3
+  > Cheng Ting-Fang / Nikkei Asia : TSMC's expansion in Arizona, from a $12B commitment in 2020 to $265B, is drawing interest from tech, finance, retail, and other…
 - 4.5 | news | 2 sources: 404 Media; BBC World | 2026-12-10 | TIME's Person of the Year Is a Piracy Kingpin | https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/
   > At both OpenAI and Anthropic, Dario Amodei was personally involved in illegally torrenting millions of books and papers.
   also: https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss
 - 4.5 | news | 2 sources: TechCrunch; Techmeme | 2026-12-11 | Jeff Klingner, a Google engineer for 14 years, resigned from his role because he was "alarmed about the reckless pace of AI development" at the company (Rebecca Bellan/TechCrunch) | https://www.techmeme.com/261210/p54#a261210p54
   > Rebecca Bellan / TechCrunch : Jeff Klingner, a Google engineer for 14 years, resigned from his role because he was “alarmed about the reckless pace of AI…
   also: https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/
+- 4.5 | news | 2 sources: Wired; Al Jazeera | 2026-12-11 | The Nvidia Scandal Is Derailing the Debate Over US Chip Controls on China | https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/
+  > Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.
+  also: https://www.aljazeera.com/opinions/2026/12/11/us-chip-controls-are-alienating-allies-rather-than-containing-china?traffic_source=rss
 - 4.5 | news | 2 sources: TechCrunch; CNBC Top News | 2026-12-11 | Nvidia’s stock gives back its Huang bump entirely | https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/
   > Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.
   also: https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html
@@ -107,16 +115,10 @@
   > Integrating heterogeneous robots into construction workflows requires connecting construction information with robot-specific capabilities, tasks, and…
 - 4.0 | news | 1 sources: TechCrunch | 2026-12-10 | Government immigration systems around the world exposed millions of people’s passports and travel data | https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/
   > A security researcher found several countries' immigration systems exposed to the web. The bugs, now fixed, spilled millions of people's records online.
-- 4.0 | news | 1 sources: The Verge | 2026-12-11 | Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards | https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards
-  > Big Walk games studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser had a message for the crowd that received…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-11 | OOD-Aware Joint Prediction and Planning for Autonomous Driving with Contrastive Learning and Reconstruction-Based Filtering | https://arxiv.org/abs/2612.15629
   > Data-driven approaches demonstrate significant potential in comprehending complex traffic scenarios and endowing driving with advanced intelligence. However,…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-11 | FoosBench: A Real-Robot Adversarial Benchmark | https://arxiv.org/abs/2612.15836
-  > Can vision-language-action (VLA) models act effectively in dynamic and strategic environments under real-time constraints? We present FoosBench, a benchmark…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-11 | Prompt2Fly: An LLM and Vision-Language Behavior Tree Framework for Autonomous Aerial Transportation | https://arxiv.org/abs/2612.15907
-  > Aerial robots are versatile platforms for efficient package transportation in safety-critical scenarios, but reliable long-horizon mission execution requires…
 
-## science (162 stories)
+## science (174 stories)
 - 4.5 | journal | 1 sources: Nature Communications | 2026-12-10 | Intrabody-guided synapse proteomics defines pyramidal neuron input architecture and remodeling in disease | https://www.nature.com/articles/s41467-026-79927-2
   > Nature Communications, Published online: 10 December 2026; doi:10.1038/s41467-026-79927-2 Dascenco et al. develop a method to map proteins at nerve cell connections, revealing distinct molecular profiles of inputs to hippocampal neurons and early changes in synaptic protein composition in a mouse model of Alzheimer’s disease.
 - 4.5 | journal | 1 sources: Nature Communications | 2026-12-10 | Scalp EEG predicts intracranial brain activity in humans | https://www.nature.com/articles/s41467-026-80628-z
@@ -125,8 +127,11 @@
   > Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03850-1 Inflation, taxation and adjustments by the Nobel Foundation mean that science’s most famous prize is not always as valuable as it seems.
 - 4.5 | journal | 1 sources: Nature | 2026-12-10 | Brains co-opted by cancer can unleash damage across the body | https://www.nature.com/articles/d41586-026-04009-8
   > Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04009-8 A single mutation sparks tumour–brain communication that helps cancer to grow.
+- 4.5 | journal | 1 sources: Nature Communications | 2026-12-11 | ER fusogens maintain membrane reservoir to ensure brain function | https://www.nature.com/articles/s41467-026-80142-2
+  > Nature Communications, Published online: 11 December 2026; doi:10.1038/s41467-026-80142-2 Why would the endoplasmic reticulum (ER) need to become a web of membranes? Hu and colleagues report that the ER fusogen ATL, by generating the network, allows lipid synthesis sufficient to support cerebellar development and synaptic transmission.
+  also: https://www.nature.com/articles/s41467-026-80304-2
 - 4.5 | journal | 1 sources: Nature Communications | 2026-12-10 | Dynamic resource allocation orchestrates physical simulation in the human brain | https://www.nature.com/articles/s41467-026-79835-5
-  > Nature Communications, Published online: 10 December 2026; doi:10.1038/s41467-026-79835-5 The study reveals how the brain predicts physical events by simulating object dynamics, combining real-time tracking with early prediction to efficiently allocate cognitive resources.
+  > Nature Communications, Published online: 10 December 2026; doi:10.1038/s41467-026-79835-5 The study reveals how the brain predicts physical events by…
 - 4.0 | news | 1 sources: Phys.org | 2026-12-10 | Atomic clocks in space could detect gravitational waves that current observatories miss | https://phys.org/news/2026-12-atomic-clocks-space-gravitational-current.html
   > Microwave atomic clocks were once the world's best timekeepers and are still used to define the second to a precision of 1 part in 10 million billion—16…
 - 4.0 | news | 1 sources: Phys.org | 2026-12-10 | Heat waves cause billions in economic damage—much of it out of sight | https://phys.org/news/2026-12-billions-economic-sight.html
@@ -135,32 +140,30 @@
   > A view of Earth setting behind the moon, a dazzling solar eclipse and a stunning close-up of the sun are some of the year's photographic highlights from…
 - 3.0 | news | 1 sources: New Scientist | 2026-12-10 | Older people who socialise with children live longer – even if they’re not relatives | https://www.newscientist.com/article/2603706-older-people-who-socialise-with-children-live-longer-even-if-theyre-not-relatives/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
   > Interacting with children seems to improve our longevity, perhaps by encouraging physical activity or by being cognitively stimulating
-- 3.0 | news | 1 sources: ScienceDaily top science | 2026-12-10 | Our obsession with perfect sleep may be what’s keeping us awake | https://www.sciencedaily.com/releases/2026/12/261209235634.htm
-  > A fascinating exploration of 3,000 years of sleep history uncovers bizarre remedies, dangerous treatments, and surprising myths that challenge our assumptions…
 
-## physics (81 stories)
+## physics (165 stories)
+- 4.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-11 | QuantumBenchPhase: A quantum simulation and benchmarking library for generating phase diagrams | https://arxiv.org/abs/2612.15933
+  > Application-oriented quantum benchmarking increasingly centers on Hamiltonians rather than hardware metrics, but a Hamiltonian alone is not a benchmark: it must be mapped, swept across a parameter family, executed, and reduced to an observable. We argue that phase diagrams organize this workflow, asking whether a method reproduces the shape of an entire parameterized family, including any…
+- 4.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-11 | EnsembleCut: A Hierarchical Execution Framework for Resource-Constrained Heterogeneous Quantum Ensembles | https://arxiv.org/abs/2612.16842
+  > Near-term noisy intermediate-scale quantum (NISQ) processors are constrained by limited qubit capacity, connectivity, and coherence, preventing the execution of large quantum neural networks (QNNs) on a single device. Meanwhile, chiplet-based quantum architectures are becoming practical, as exemplified by Rigetti's modular multi-chip quantum processors. This work presents EnsembleCut, a…
 - 4.5 | preprint | 1 sources: arXiv physics.app-ph | 2026-12-10 | Coherent Pump-Probe Imaging of Contact Defects Using Unknown Pump-Induced Contact Modulation | https://arxiv.org/abs/2612.14780
   > This paper presents a coherent pump-probe imaging approach for detecting and localizing contact defects under monochromatic and random pumping. Low-frequency vibrations (the pump) induce time-varying contact conditions at the defect, thereby modulating the scattering of ultrasonic guided waves (the probes) interacting with it. Using these probe signals, we introduce a differential matrix and show…
 - 4.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-10 | Distance-preserving surface code lattice surgery with $d$ intermodule Bell pairs | https://arxiv.org/abs/2612.14126
   > Modular surface-code processors require logical interfaces that tolerate noisy quantum links without demanding an impractical supply of intermodule entanglement. Teleporting every seam-crossing gate of a conventional distance-$d$ lattice-surgery merge preserves distance but consumes $2d-1$ Bell pairs per syndrome round. Bell-measurement surgery lowers this cost to $d$ Bell pairs on a square…
 - 4.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-10 | Quantum Simulation of Wave Propagation in Heterogeneous Media: Logarithmic Gate Counts per Time-step on General Hardware Topology | https://arxiv.org/abs/2612.15363
   > Solving partial differential equations is a leading scientific application envisioned for quantum computing. For problems modeled by wave equations, waves often propagate in heterogeneous media, where variations in wave speed prevents the quantum Fourier transform from diagonalizing the wave operator. A finite-difference discretization gives a sparse Hamiltonian in the position basis, but its…
-- 3.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-10 | Accelerating research through human-AI collaboration: A case study in quantum foundations | https://arxiv.org/abs/2612.13799
-  > Science is entering a new era, shaped by the interaction between researchers and artificial intelligence (AI) agents acting as assistants. This interaction opens new possibilities for scientific inquiry, as AI tools become increasingly capable of addressing complex research tasks. In mathematics and theoretical physics, this makes a particular resource more valuable than ever: well-motivated,…
-- 3.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-10 | Contextuality suffices for quantum computation with noncontextual ancillas | https://arxiv.org/abs/2612.13818
-  > What makes a quantum computer more powerful than a classical one? Contextuality -- the incompatibility of quantum mechanics with certain hidden-variable theories -- is a leading candidate. For qudits of odd prime dimension, Howard et al. showed that contextuality with respect to stabilizer measurements is necessary for universal quantum computation with magic states. Whether it is also sufficient…
 
-## materials (42 stories)
+## materials (75 stories)
+- 4.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-11 | Exchange-tunable nonreciprocal surface acoustic waves in synthetic antiferromagnets | https://arxiv.org/abs/2612.15613
+  > We investigate nonreciprocal surface acoustic wave (SAW) propagation in synthetic antiferromagnets (SAFs) consisting of CoFeB/Ru/CoFeB trilayers, in which the interlayer exchange coupling between the ferromagnetic layers is controlled by the Ru spacer thickness. SAW transmission measurements reveal that both the resonance field and linewidth depend on the SAW propagation direction. Calculations…
 - 4.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-10 | VQViP: An Integrated Platform for Structure Visualization, Analysis, and Plotting of VASP and Quantum ESPRESSO Calculations | https://arxiv.org/abs/2612.14814
   > VQViP is an integrated graphical platform developed for atomic structure Visualization, computational data analysis, and scientific Plotting of VASP and Quantum ESPRESSO calculations. The software employs a modular architecture that separates computational data extraction and numerical processing from graphical representation, enabling independent post-processing without requiring the original…
-- 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-10 | Vapor Growth of Lead-Free Inorganic Perovskite Nanowires for near-infrared Optical Lasing | https://arxiv.org/abs/2612.13911
-  > One-dimensional metal-halide perovskite nanowires (NW) are attractive for optoelectronic applications because their anisotropic low-dimensional geometry can provide optical confinement, waveguiding, and nanoscale cavity behavior. While lead-based perovskite NWs have been widely synthesized, tin-based perovskite NWs remain comparatively less studied. Here, we report a two-step chemical vapor…
-- 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-10 | A large language model mined database of defect levels in semiconductors | https://arxiv.org/abs/2612.14243
-  > Point defects can supply charge carriers or trap them in semiconductors. However, published defect levels are difficult to compare because studies use different calculation methods, band gaps, energy references, and defect labels. Here, we present \texttt{DefectLevelDB}, a database of 32,118 defect levels from 1,256 papers for 446 semiconductors, including 1,712 experimental levels. Each record…
-- 1.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-10 | Interpretable Machine Learning and First-Principles Design of Single-Atom MXene Electrocatalysts for Selective Methane-to-Methanol Conversion | https://arxiv.org/abs/2612.13789
-  > The direct conversion of methane to methanol under mild conditions remains challenging owing to the stability of the C--H bond and the susceptibility of methanol to overoxidation. Here, we combine density functional theory (DFT) with interpretable symbolic regression (SISSO) to develop a predictive framework for methane oxidation over transition-metal single atoms supported on Mo$_2$CT$_2$ and…
+- 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-11 | Experimental Bias-tunable Thermal Rectification in an Al/Mo/n-Si Schottky Heterostructure | https://arxiv.org/abs/2612.16164
+  > Controlling direction-dependent heat transport in solid-state heterostructures can be useful for thermal rectification or bias-tunable thermal management. Here, direction-dependent thermal transport was examined in an Al/Mo/n-Si Schottky junction. The structure consisted of an approximately 3 {\mu}m thick Al layer and an approximately 300 nm Mo layer deposited on a 0.5 mm thick n-type Si wafer.…
+- 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-11 | Multifunctional Synaptic Learning and Neuromorphic Computing Using Sol-Gel-Derived VO$_2$-Based Memristive Devices | https://arxiv.org/abs/2612.16514
+  > Neuromorphic devices with the ability to mimic synaptic plasticity and associative learning of the human brain offer promising opportunities for design and fabrication of artificial intelligence-based hardware system. In this work, Ag/VO$_2$/Si devices are investigated for resistive switching and neuromorphic applications where VO$_2$ thin-films were grown using sol-gel route. The device exhibits…
 
-## biology (55 stories)
+## biology (56 stories)
 - 6.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-10 | A modular wearable platform for simultaneous biochemical, biophotonic, and bioelectronic sensing | https://www.biorxiv.org/content/10.64898/2026.12.08.772381v1?rss=1
   > Multimodal sensing is necessary for wearable health research, but designing dedicated electronics, hardware and software for each study repeatedly consumes researchers' resources. One modular platform solves this problem. Here we report Mentaid v2, a wearable platform that combines biochemical, biophotonic and bioelectronic sensing for health applications. Its 40 mm by 40 mm battery-powered…
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-10 | A testosterone regulated gene program sets neuronal excitable states | https://www.biorxiv.org/content/10.64898/2026.12.08.772073v1?rss=1
@@ -174,7 +177,7 @@
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-10 | Understanding to what extent machine learning models for motor imagery decoding base their predictions on trustworthy neurophysiological markers | https://www.biorxiv.org/content/10.64898/2026.12.08.770144v1?rss=1
   > Objective: To quantify the extent to which machine learning decoders for motor imagery (MI) brain-computer interfaces (BCIs) rely on canonical sensorimotor…
 
-## health (152 stories)
+## health (184 stories)
 - 7.0 | news | 1 sources: Medical Xpress | 2026-12-10 | Vaccine allocation could have narrowed COVID mortality gap between the sexes | https://medicalxpress.com/news/2026-12-vaccine-allocation-narrowed-covid-mortality.html
   > Men faced higher mortality risks in the early waves of the pandemic. A quantitative analysis by researchers at Eötvös Loránd University (ELTE) suggests that vaccine allocation accounting for those risks could have reduced disparities, with trade-offs depending on the equality goal.
 - 5.5 | preprint | 1 sources: medRxiv (all) | 2026-12-09 | Peer Navigation to Prevent Engagement Failure for Youth with HIV: A Randomized Clinical Trial | https://www.medrxiv.org/content/10.64898/2026.12.08.26369936v1?rss=1
@@ -193,29 +196,29 @@
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-10 | Integrating UK Biobank proteomics and Mendelian randomisation to investigate cognitive function and Alzheimer's disease | https://www.medrxiv.org/content/10.64898/2026.12.09.26370035v1?rss=1
   > Background: Circulating proteins may provide insight into biological pathways underlying individual differences in cognitive function and their relationship…
 
-## energy (17 stories)
+## energy (20 stories)
 - 3.0 | news | 1 sources: Electrek | 2026-12-10 | Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock | https://electrek.co/2026/12/10/elon-musk-spacex-wouldnt-pay-up-tesla-tsla-stock/
   > Tesla (TSLA) stock closed at $364.70 on Tuesday, just 2.6% higher than on the same day five years ago. Over those five years, the S&P 500 gained 54%. And the one buyer with every reason to pay up for Tesla, Elon Musk’s own SpaceX, just walked away rather than pay much of a premium for it. more…
+- 3.0 | news | 1 sources: Canary Media | 2026-12-11 | EVs are winning in Europe, thanks to high gas prices | https://www.canarymedia.com/articles/electric-vehicles/evs-winning-europe-gas-prices-rise
+  > See more from Canary Media’s ​“Chart of the Week” column . Electric cars are catching on around the world — and the tech just hit a major milestone in Europe. Battery-electric cars outsold purely gasoline-fueled cars in the European Union between November 2025 and October 2026, according to data from think tank…
+- 2.5 | journal | 1 sources: Joule | 2026-12-11 | Cost effectiveness of synthetic fuel and CO2 removal for net-zero aviation | https://www.cell.com/joule/fulltext/S2542-4351(26)00482-4?rss=yes
+  > (Joule 11, 102707; March 17, 2027)
 - 1.0 | news | 1 sources: Electrek | 2026-12-10 | Meet the Geely E5, the first affordable Chinese EV coming to Canada in 2027 | https://electrek.co/2026/12/10/geely-e5-canada-2027-affordable-chinese-ev/
   > Geely has finally picked its first car for Canada, and it’s the E5, a compact electric SUV that starts at 97,800 yuan (about US$14,500) in China and is one of the Chinese automaker’s best-selling EVs. Geely Auto Canada confirmed the 2027 Geely E5 this morning, two months after it announced its Canadian entry without naming a single model. Price, range and dealers are still under wraps until 2027.…
 - 1.0 | news | 1 sources: Electrek | 2026-12-10 | Renault to sell Geely, Zeekr, and Lynk & Co cars in Brazil, Korea, Argentina | https://electrek.co/2026/12/10/renault-geely-zeekr-lynk-co-distribution-brazil-korea-argentina/
   > Renault Group is about to start selling three more Chinese car brands. Under new agreements with Geely Auto Group announced today , Renault’s operations will distribute Zeekr and Lynk & Co in Brazil, Geely-branded cars in South Korea, and Geely’s electrified lineup in Argentina. It’s the latest step in a partnership that already has Renault building Geely cars in Brazil and selling Geely-platform…
-- 1.0 | news | 1 sources: Electrek | 2026-12-10 | Uber EV drivers can now fast-charge without leaving the app | https://electrek.co/2026/12/10/uber-ev-drivers-can-now-fast-charge-without-leaving-the-app/
-  > Uber EV drivers in Los Angeles, San Francisco, and San Diego can now find a DC fast charger, start a session, and pay for it right in the Uber Driver app – and Electrify America is the first network to join Charge with Uber. more…
-- 1.0 | news | 1 sources: Electrek | 2026-12-10 | BMW’s new i3 is getting a wagon sibling — Here’s an early look | https://electrek.co/2026/12/10/bmws-new-i3-getting-wagon-sibling-early-look/
-  > The new BMW i3 sedan already offers more range than nearly any other EV, ultra-fast charging, and BMW’s Neue Klasse tech. Soon, it will get a wagon sibling. more…
 
-## space (28 stories)
+## space (49 stories)
 - 4.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-10 | 3D Model Spectra of White Dwarfs Accreting Planetary Debris | https://arxiv.org/abs/2612.14858
   > Metal-polluted white dwarf atmospheres enable the inference of the bulk chemical composition of rocky exoplanetary debris. However, current studies using one dimensional (1D) model atmospheres based on the mixing-length theory may not accurately reproduce the detailed line profiles of accreted metals, due to their simplified treatment of convection. In this work, we present the first…
-- 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-10 | The Hot Neptune Initiative (HONEI) V: Three Hot Neptune Systems with Imaged Stellar Companions | https://arxiv.org/abs/2612.13831
-  > Hot Neptune planets occupy a scarce but valuable portion of the exoplanet census. These intrinsically rare planets offer insights into the birth environments of close-in planets, as they are too massive to lose atmospheres to thermal escape, yet not massive enough to erase natal obliquity. Here, we announce the confirmation of three hot Neptunes: TOI-1264~A~b, TOI-1491~A~b, and TOI-1701~A~b. We…
-- 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-10 | Euclid: Asteroid and comet detections from the Euclid Ecliptic Survey | https://arxiv.org/abs/2612.13845
-  > Euclid spent a week in December 2023 observing the asteroid-rich ecliptic, which the Euclid Wide Survey avoids. We used the 149 visits of the Euclid Ecliptic Survey to test a StreakDet-based detection pipeline optimised on simulated images. In raw images we reduced ourselves, the pipeline detects the streaks of moving objects and links those from three or four exposures of a visit into a…
-- 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-10 | Sub-Solar $^{12}$CO/$^{13}$CO ratio detected in the atmosphere of YSES 1 b with GRAVITY at VLTI | https://arxiv.org/abs/2612.15195
-  > Chemistry has the potential to unravel the diversity of exoplanets by linking their observed compositions to the physical and chemical conditions under which they formed and evolved within protoplanetary disks. Recent detections of rare isotopologs in exoplanetary atmospheres offer a new diagnostic that has long been used to study the physical and chemical evolution of star-forming regions. We…
-- 3.0 | news | 1 sources: Space.com | 2026-12-10 | The Geminid meteor shower is a cosmic mystery — and its days may be numbered | https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-is-a-cosmic-mystery-and-its-days-may-be-numbered
-  > Unlike most meteor showers, the Geminids originate from an asteroid rather than a comet. But how did they form, and how much longer will they grace our skies?
+- 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-11 | Deep H$\alpha$ Imaging Survey of IC 348 with the Hubble Space Telescope: II. Demographics of Accreting Protoplanets on Wide Orbits | https://arxiv.org/abs/2612.15691
+  > Traditional direct imaging surveys are limited by their reliance on thermal emission, potentially biasing our understanding of planet demographics at wide separations if a substantial fraction of giant planets lose energy during accretion and form with low temperatures and luminosities. Strong H$\alpha$ emission from young accreting planets can overcome this limitation. This approach provides an…
+- 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-11 | Quantifying Geological and Environmental Associations in Europa's Near-Infrared Spectrum | https://arxiv.org/abs/2612.15726
+  > Europa's icy surface provides a potential record of exchange with its underlying ocean. Interpreting this record requires distinguishing subsurface supply from the effects of irradiation and local surface conditions. We develop a quantitative framework that recovers the dominant spectral variability and its spatial distribution directly from observations and quantifies its associations with…
+- 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-11 | Gaia Data Release 4: The Exoplanet Candidate Catalogue | https://arxiv.org/abs/2612.15775
+  > Exoplanetary science has long been awaiting for key contributions to exoplanet demographics from high-precision astrometry with the Gaia mission. Leveraging 66 months of Gaia data utilized to produce the Data Release 4 (DR4) archive, we present a large catalogue of candidate exoplanets and illustrate some aspects of its impact in the field based on investigations of its information content,…
+- 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-11 | Characterization of the anisotropic dust activity of interstellar comet 3I/ATLAS | https://arxiv.org/abs/2612.16048
+  > We constrain the activity geometry of the interstellar comet 3I/ATLAS by combining high-resolution Hubble Space Telescope imaging with multi-epoch Zwicky Transient Facility observations and forward dust-dynamical modeling. The isotropic models explored here fail to reproduce the observed sunward structure, which is better matched by anisotropic emission from a rotating nucleus. Under the adopted…
 
 ## audio (44 stories)
 - 4.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-11 | SRDF: A Benchmark for Stereo Reconstruction Deepfake Detection | https://arxiv.org/abs/2612.17016
@@ -227,7 +230,7 @@
 - 4.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-10 | A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation | https://arxiv.org/abs/2612.13797
   > Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limited. This study presents a developer-conducted comparison of NeuralSound and Moises using all 50 recordings from the MUSDB18-HQ test set in a two-stem vocals/accompaniment setting. Both services processed identical, unmodified…
 
-## music (138 stories)
+## music (142 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-10 | Black Octopus Sound Midnight Rollers by Imaginate Sound | https://www.kvraudio.com/product/midnight-rollers-by-imaginate-sound-by-black-octopus-sound?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42095
   > Black Octopus Sound and Imaginate Sound have released Midnight Rollers - a collection of Samples and Serum 2 Presets - ideal for Deep, Dark Drum and Bass. What's inside: 100% Royalty Free Sounds. Cleared for: Spotify, Youtube, Soundcloud, Record Label Releases. 1.11 GB Total Size. 678 Total Files. 110 Synth Loops 36 Lead Loops. 25 Key Loops. 20 Arp Loops. 20 Pad Loops. 9 Pluck Loops. 97 Synth One…
 - 5.5 | news | 2 sources: Synth Anatomy; Gearnews | 2026-12-10 | Waldorf Blofeld Orange: the final edition of a modern classic Synthesizer | https://synthanatomy.com/2026/12/waldorf-blofeld-orange-the-final-edition-of-a-modern-classic-synthesizer.html
@@ -259,7 +262,7 @@
 - 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-10 | ACAS Tools releases Snarl Growl Bass Synth and updates free Zen Pan to v1.1 | https://www.kvraudio.com/news/acas-tools-releases-snarl-growl-bass-synth-and-updates-free-zen-pan-to-v1-1-70480?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70480
   > ACAS Tools has released Snarl , a growl and wobble bass synthesizer for dubstep and riddim. Snarl puts a full growl chain in one instrument. An FM wavetable…
 
-## culture (101 stories)
+## culture (119 stories)
 - 3.0 | news | 1 sources: Mashable | 2026-12-10 | NASA has just one working orbiter over Mars. Now what? | https://mashable.com/science/mars-odyssey-orbiter-mission-ends
   > NASA's Mars Odyssey is dead, following technical problems that exhausted its fuel, making it the second orbiter loss this year.
 - 3.0 | news | 1 sources: Mashable | 2026-12-10 | Is ChatGPT down? What OpenAI has confirmed | https://mashable.com/tech/chatgpt-down-openai-confirms-issues
@@ -268,13 +271,14 @@
   > From terminally ill Shakespearean actors and CIA agents to a sorceress with a chip on her shoulder — these were the turns that left us gobsmacked this year
 - 3.0 | news | 1 sources: Mashable | 2026-12-10 | Serial killer boyfriends and collectible books: What well be reading in 2027, according to Amazon | https://mashable.com/life/amazon-books-reading-trends-2027
   > Amazon's 2027 reading predictions include serial killer love interests, collectible book editions, sticker therapy, and a growing fascination with brain science.
-- 3.0 | news | 1 sources: Mashable | 2026-12-10 | Moon phase today: What the Moon will look like on December 10, 2026 | https://mashable.com/science/moon-phase-today-dec-10-2026
-  > See the Moon phase expected for December 10, 2026 as well as when the next Full Moon is expected.
+- 3.0 | news | 1 sources: Mashable | 2026-12-11 | Moon phase today: What the Moon will look like on December 11, 2026 | https://mashable.com/science/moon-phase-today-dec-11-2026
+  > See the Moon phase expected for December 11, 2026 as well as when the next Full Moon is expected.
+  also: https://mashable.com/science/moon-phase-today-dec-10-2026
 - 2.5 | news | 2 sources: Rolling Stone; Variety | 2026-12-10 | How to Watch NBC’s 100th Anniversary Special Live Online | https://variety.com/2026/shopping/news/how-to-watch-nbc-anniversary-special-reunions-live-online-1236971610/
   > From “The Office” and “30 Rock” to “ER” and “Saturday Night Live,” some of the biggest stars in television history will come together Thursday night to…
   also: https://www.rollingstone.com/tv-movies/tv-movie-news/where-to-watch-nbc-100-the-live-celebration-online-free-stream-1235672932/
 
-## film (98 stories)
+## film (111 stories)
 - 6.0 | news | 3 sources: The Hollywood Reporter; Mashable; Japan Today | 2026-12-10 | Time names Anthropic CEO Dario Amodei as Person of the Year | https://japantoday.com/category/tech/time-names-anthropic-ceo-dario-amodei-as-person-of-the-year1
   > Time magazine on Thursday named Anthropic chief executive Dario Amodei as its Person of the Year, heralding the tech entrepreneur as "author of this dizzying moment" in rapidly…
   also: https://www.hollywoodreporter.com/news/general-news/time-2026-person-of-the-year-anthropic-ceo-dario-amodei-1236773743/ https://mashable.com/tech/dario-amodei-time-person-of-the-year-2026

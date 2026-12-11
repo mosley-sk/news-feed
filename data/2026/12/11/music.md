@@ -1,4 +1,4 @@
-# music — 2026-12-11 (Tokyo) — 137 items
+# music — 2026-12-11 (Tokyo) — 142 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-10 | D’Orchestra is a FREE sampled Crumar string machine for Windows and macOS | https://bedroomproducersblog.com/2026/12/10/dorchestra-crumar-string-machine/
@@ -95,6 +95,7 @@
 - news | KVR new plugins & apps | 2026-12-11 | hirokutsu VectorGlide | https://www.kvraudio.com/product/vectorglide-by-hirokutsu?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42146
 - news | KVR new plugins & apps | 2026-12-11 | 4kapas Soulflip | https://www.kvraudio.com/product/soulflip-by-4kapas?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42147
 - news | KVR new plugins & apps | 2026-12-11 | HN Sounds MIX POLISH | https://www.kvraudio.com/product/mix-polish-by-hn-sounds?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42148
+- news | KVR new plugins & apps | 2026-12-11 | Afroplug Afroplug FX Collection | https://www.kvraudio.com/product/afroplug-fx-collection-by-afroplug?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42149
 - news | Music Business Worldwide | 2026-12-10 | LANDR opens Fair Trade AI licensing program to artists on any distributor, offering $10 per-track advances | https://www.musicbusinessworldwide.com/landr-opens-fair-trade-ai-licensing-program-to-artists-on-any-distributor-offering-10-per-track-advances/
 - news | Music Business Worldwide | 2026-12-10 | Latin music party giant BRESH Global hires ex-AEG Presents exec Ian Ruzal-Bron to lead North America and Asia | https://www.musicbusinessworldwide.com/latin-music-party-giant-bresh-global-hires-ex-aeg-presents-exec-ian-ruzal-bron-to-lead-north-america-and-asia/
 - news | Music Business Worldwide | 2026-12-10 | Ellie Goulding drops lawsuit against former managers Ben Mawson and Ed Millett | https://www.musicbusinessworldwide.com/ellie-goulding-drops-lawsuit-against-former-managers-ben-mawson-and-ed-millett/
@@ -132,6 +133,10 @@
 - news | Rekkerd | 2026-12-10 | UVI Synth Anthology 5 hardware synth collection on sale for $89 USD | https://rekkerd.org/uvi-synth-anthology-hardware-synth-collection-sale/
 - news | Rekkerd | 2026-12-10 | Sonora Cinematic releases Vespro Cinematic Pipe Organ for Soundbox | https://rekkerd.org/sonora-cinematic-releases-vespro-cinematic-pipe-organ-for-soundbox/
 - news | Rekkerd | 2026-12-10 | PSP Audioware brings back N2O semi-modular multi-effect plugin | https://rekkerd.org/psp-audioware-brings-back-n2o-semi-modular-multi-effect-plugin/
+- news | Rekkerd | 2026-12-11 | EastWest LO-FI virtual instrument on sale for $39 USD | https://rekkerd.org/eastwest-lo-fi-virtual-instrument-on-sale/
+- news | Rekkerd | 2026-12-11 | FREE: Vaults Bell Drifts instrument by The Crow Hill Company | https://rekkerd.org/free-vaults-bell-drifts-instrument-by-the-crow-hill-company/
+- news | Rekkerd | 2026-12-11 | Tom Wolf releases Traveler soundset for KeySolutions Traveler | https://rekkerd.org/tom-wolf-releases-traveler-soundset-for-keysolutions-traveler/
+- news | Rekkerd | 2026-12-11 | Graindad granular effect by Sugar Bytes on sale at 64% OFF | https://rekkerd.org/sugar-bytes-graindad-granular-effect-plugin-sale/
 - news | Synth Anatomy | 2026-12-10 | Audiomodern Filterstep 2: free rhythmic filter plugin evolves into a multi-FX | https://synthanatomy.com/2026/12/audiomodern-filterstep-2-0-free-rhythmic-filter-plugin-evolves-into-a-multi-fx.html
 - news | Synth Anatomy | 2026-12-10 | Waldorf Blofeld Orange: the final edition of a modern classic Synthesizer | https://synthanatomy.com/2026/12/waldorf-blofeld-orange-the-final-edition-of-a-modern-classic-synthesizer.html
 - news | Synth Anatomy | 2026-12-10 | Drizzlet Hygrostat: create your own custom Beads texture synth module in your browser | https://synthanatomy.com/2026/12/drizzlet-hygrostat-create-your-own-custom-beads-texture-synth-module-in-your-browser.html

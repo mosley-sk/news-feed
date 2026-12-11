@@ -1,4 +1,4 @@
-# japan — 2026-12-11 (Tokyo) — 144 items
+# japan — 2026-12-11 (Tokyo) — 153 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-11-12 | Basic Figures on Fails (Oct.) | https://www.boj.or.jp/en/statistics/set/bffail/sjgb2610.pdf
@@ -105,6 +105,10 @@
 - news | Nikkei Asia |  | Cool Japan Fund's closure leaves Southeast Asian startups lamenting loss | https://asia.nikkei.com/business/startups/cool-japan-fund-s-closure-leaves-southeast-asian-startups-lamenting-loss
 - news | Nikkei Asia |  | Editor's Choice: In the age of AI, human intelligence matters most | https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-in-the-age-of-ai-human-intelligence-matters-most
 - news | Nikkei Asia |  | Fyre Festival seeks funding support for planned revamp in Fiji | https://asia.nikkei.com/business/media-entertainment/fyre-festival-seeks-funding-support-for-planned-revamp-in-fiji
+- news | Nikkei Asia |  | Indonesia's top assembly names Agriculture Minister Sulaiman as new VP | https://asia.nikkei.com/politics/indonesia-s-top-assembly-names-agriculture-minister-sulaiman-as-new-vp
+- news | Nikkei Asia |  | Changi Airport data breach raises risks beyond flight operations | https://asia.nikkei.com/business/transportation/changi-airport-data-breach-raises-risks-beyond-flight-operations
+- news | Nikkei Asia |  | I was wrong: Japan now needs nuclear-powered submarines | https://asia.nikkei.com/opinion/i-was-wrong-japan-now-needs-nuclear-powered-submarines
+- news | Nikkei Asia |  | Itochu-led Japan group to buy Singapore shipper, eyeing ammonia | https://asia.nikkei.com/business/business-deals/itochu-led-japan-group-to-buy-singapore-shipper-eyeing-ammonia
 - news | The Japan Times | 2026-12-10 | Russia’s clownish ‘transcript’ of a fake U.K.-France phone call isn’t funny | https://www.japantimes.co.jp/commentary/2026/12/10/world/russias-fake-uk-france-phone-call/
 - news | The Japan Times | 2026-12-10 | Tokyo police raid homes of Myanmar protesters | https://www.japantimes.co.jp/news/2026/12/10/japan/crime-legal/myanmar-protesters-tokyo-raid/
 - news | The Japan Times | 2026-12-10 | Undeclared income of wealthy totals ¥110.4 billion in Japan | https://www.japantimes.co.jp/news/2026/12/10/japan/undeclared-income-wealthy/
@@ -144,4 +148,9 @@
 - news | The Japan Times | 2026-12-11 | Special fraud cases hit record high in Japan in 2025 | https://www.japantimes.co.jp/news/2026/12/11/japan/crime-legal/special-fraud-white-paper/
 - news | The Japan Times | 2026-12-11 | Soai and Kagan receive 2026 Nobel Prize in chemistry | https://www.japantimes.co.jp/news/2026/12/11/japan/science-health/soai-nobel-ceremony/
 - news | The Japan Times | 2026-12-11 | Kintetsu Liners investigating former All Black Akira Ioane over violent altercation | https://www.japantimes.co.jp/sports/2026/12/11/more-sports/akira-ioane-investigation-street-violence/
+- news | The Japan Times | 2026-12-11 | CDP and Democratic Reform Party to hold reunification talks | https://www.japantimes.co.jp/news/2026/12/11/japan/politics/cdp-drp-reunification-talks/
 - news | The Japan Times | 2026-12-11 | Vikings grind out 10-9 win over Patriots in defensive struggle | https://www.japantimes.co.jp/sports/2026/12/11/more-sports/vikings-hold-off-patriots/
+- news | The Japan Times | 2026-12-11 | Upper House committee likely to reject bill to cut consumption tax | https://www.japantimes.co.jp/news/2026/12/11/japan/politics/tax-bill-voted-down-committee/
+- news | The Japan Times | 2026-12-11 | Parliament set for extension as time runs out for debate on seat-cut bill | https://www.japantimes.co.jp/news/2026/12/11/japan/politics/parliament-extension/
+- news | The Japan Times | 2026-12-11 | Nagoya court awards damages in lawsuit over detained Sri Lankan woman’s death | https://www.japantimes.co.jp/news/2026/12/11/japan/crime-legal/sri-lankan-detainee-death-ruling/
+- news | The Japan Times | 2026-12-11 | Rakuten Securities offers ¥2,000 to some customers affected by recent data breach | https://www.japantimes.co.jp/business/2026/12/11/companies/rakuten-securities-press-conference/

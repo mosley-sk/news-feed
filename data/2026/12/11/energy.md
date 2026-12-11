@@ -1,8 +1,10 @@
-# energy — 2026-12-11 (Tokyo) — 16 items
+# energy — 2026-12-11 (Tokyo) — 19 items
 # kind | source | published | title | link
 
 - news | Canary Media | 2026-12-10 | Republicans go after California’s clean ports rules | https://www.canarymedia.com/articles/sea-transport/republicans-go-after-clean-port-rules
 - news | Canary Media | 2026-12-10 | First-of-a-kind geothermal heating network to expand in Massachusetts | https://www.canarymedia.com/articles/geothermal/framingham-massachusetts-geothermal-heating-cooling-network-expansion
+- news | Canary Media | 2026-12-11 | Virtual power plants may finally take off under new permitting law | https://www.canarymedia.com/articles/virtual-power-plants/vpps-new-permitting-law
+- news | Canary Media | 2026-12-11 | EVs are winning in Europe, thanks to high gas prices | https://www.canarymedia.com/articles/electric-vehicles/evs-winning-europe-gas-prices-rise
 - news | Electrek | 2026-12-10 | Uber EV drivers can now fast-charge without leaving the app | https://electrek.co/2026/12/10/uber-ev-drivers-can-now-fast-charge-without-leaving-the-app/
 - news | Electrek | 2026-12-10 | Harley-Davidson’s electric motorcycle company LiveWire just filed for bankruptcy, but there’s more | https://electrek.co/2026/12/10/harley-davidsons-electric-motorcycle-company-livewire-just-filed-for-bankruptcy-but-theres-more/
 - news | Electrek | 2026-12-10 | Renault to sell Geely, Zeekr, and Lynk & Co cars in Brazil, Korea, Argentina | https://electrek.co/2026/12/10/renault-geely-zeekr-lynk-co-distribution-brazil-korea-argentina/
@@ -17,3 +19,4 @@
 - news | Electrek | 2026-12-10 | This new no-defrost heat pump can heat down to −31F (−35C) | https://electrek.co/2026/12/10/this-new-no-defrost-heat-pump-can-heat-down-to-%e2%88%9231f-%e2%88%9235c/
 - news | Electrek | 2026-12-10 | BYD is overhauling the Dolphin with ‘cutting-edge’ technology | https://electrek.co/2026/12/10/byd-overhauling-dolphin-with-cutting-edge-technology/
 - news | Electrek | 2026-12-10 | US wind power jumped 9.4% – here’s what to expect in 2027 | https://electrek.co/2026/12/10/us-wind-power-jumped-9-4-percent-what-to-expect-in-2027/
+- journal | Joule | 2026-12-11 | Cost effectiveness of synthetic fuel and CO2 removal for net-zero aviation | https://www.cell.com/joule/fulltext/S2542-4351(26)00482-4?rss=yes

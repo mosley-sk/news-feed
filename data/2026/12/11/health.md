@@ -1,4 +1,4 @@
-# health — 2026-12-11 (Tokyo) — 135 items
+# health — 2026-12-11 (Tokyo) — 167 items
 # kind | source | published | title | link
 
 - news | Medical Xpress | 2026-12-10 | New skin map could hold the key to curative eczema and psoriasis treatments | https://medicalxpress.com/news/2026-12-skin-key-curative-eczema-psoriasis.html
@@ -80,6 +80,8 @@
 - news | Medical Xpress | 2026-12-11 | WHO warns 'fragile' progress against malaria could be lost | https://medicalxpress.com/news/2026-12-fragile-malaria-lost.html
 - news | Medical Xpress | 2026-12-11 | Emergency departments rarely prescribe alcohol use disorder medications, study finds | https://medicalxpress.com/news/2026-12-emergency-departments-rarely-alcohol-disorder.html
 - news | Medical Xpress | 2026-12-11 | Q&A: What happens when local anesthesia enters the bloodstream? | https://medicalxpress.com/news/2026-12-qa-local-anesthesia-bloodstream.html
+- news | Medical Xpress | 2026-12-11 | Study examines behavioral and neurophysiological indices of inhibitory control in amateur soccer players | https://medicalxpress.com/news/2026-12-behavioral-neurophysiological-indices-inhibitory-amateur.html
+- news | Medical Xpress | 2026-12-11 | Widely used pancreatic cancer biomarker may actually help deadly cancer spread | https://medicalxpress.com/news/2026-12-widely-pancreatic-cancer-biomarker-deadly.html
 - journal | Nature Medicine | 2026-12-10 | Targeting inflammation to intercept lung precancers | https://www.nature.com/articles/s41591-026-04753-4
 - journal | Nature Medicine | 2026-12-10 | IL-1β-neutralizing antibody canakinumab for lung precancer interception: phase 2 Can-Prevent-Lung trial interim results | https://www.nature.com/articles/s41591-026-04780-1
 - journal | Nature Medicine | 2026-12-10 | Single-cell and spatial transcriptomic atlas of skin pathological niches | https://www.nature.com/articles/s41591-026-04738-3
@@ -136,3 +138,33 @@
 - preprint | medRxiv (all) | 2026-12-10 | Effectiveness of typhoid conjugate vaccine among children after national introduction in Malawi: a test-negative design study | https://www.medrxiv.org/content/10.64898/2026.12.09.26370017v1?rss=1
 - preprint | medRxiv (all) | 2026-12-10 | Depression liability has a shared psychiatric and an adiposity-linked somatic component: a cross-system Mendelian randomisation phenome map | https://www.medrxiv.org/content/10.64898/2026.12.09.26370030v1?rss=1
 - preprint | medRxiv (all) | 2026-12-10 | Genome-wide phasing in routine diagnostic samples using long-read sequencing | https://www.medrxiv.org/content/10.64898/2026.12.08.26369809v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | Ground truth comparison of connectivity methods reveals contradictory directions of seizure propagation | https://www.medrxiv.org/content/10.64898/2026.12.08.26369911v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | Nationwide metagenomic characterization of shared and catchment-specific wastewater resistomes in Sweden | https://www.medrxiv.org/content/10.64898/2026.12.09.26370027v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | Carrageenan-enabled Dynamic Multiphase Reaction System for One-pot RPA-CRISPR Detection of Respiratory Co-infections at Point-of-need | https://www.medrxiv.org/content/10.64898/2026.12.09.26369901v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | Evaluation of Automated Nucleic Acid Amplification Assays for Direct Detection of Mycobacterium abscessus and Mycobacterium kansasii: A Prospective Multicenter Study | https://www.medrxiv.org/content/10.64898/2026.12.09.26370087v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | Cumulative antibiotic burden before CAR T-cell therapy is associated with inferior outcomes and immune toxicity | https://www.medrxiv.org/content/10.64898/2026.12.08.26369980v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | From a call to a claim: structural and functional resolution of MECOM-rearranged myeloid neoplasms | https://www.medrxiv.org/content/10.64898/2026.12.08.26368777v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | Normative Multi-Featural Profiling of Time Series in Focal Epilepsy | https://www.medrxiv.org/content/10.64898/2026.12.08.26369910v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | Developing confidence and competence using self-directed clinical skills reiterative practice in undergraduate medical education. | https://www.medrxiv.org/content/10.64898/2026.12.09.26369956v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | Community Health Worker Deployment, Home Visits, and Child Survival: Experimental Evidence per Population Served per CHW | https://www.medrxiv.org/content/10.64898/2026.12.08.26369984v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | Longitudinal multimodal neural and behavioral monitoring in psychiatric disorders | https://www.medrxiv.org/content/10.64898/2026.12.10.26369886v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | Mega-analysis of cortical folding asymmetries associated with hallucinations in schizophrenia spectrum disorder via the ENIGMA consortium | https://www.medrxiv.org/content/10.64898/2026.12.09.26370026v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | Investigating the Effects of Schizophrenia and Nicotine Use on Interoceptive Sensibility: Examining the Multi-Dimensional Assessment of Interoceptive Awareness | https://www.medrxiv.org/content/10.64898/2026.12.09.26369683v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | Claims-based algorithms to identify non-arteritic anterior ischemic optic neuropathy: A validation study in the FDA Sentinel Real-World Evidence Data Enterprise (RWE-DE) | https://www.medrxiv.org/content/10.64898/2026.12.09.26369972v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | The Rhythm Evaluation for AntiCoagulaTion with Continuous Monitoring of Atrial Fibrillation (REACT-AF) Trial: Design and Rationale | https://www.medrxiv.org/content/10.64898/2026.12.09.26370094v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | Epigenomic restriction of the drug target FGFR4 in human heart muscle | https://www.medrxiv.org/content/10.64898/2026.12.08.26370006v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | Low-Frequency Components of Skin Nerve Activity and Parasympathetic Influence | https://www.medrxiv.org/content/10.64898/2026.12.09.26370096v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | Automated aortic kinematic quantification from echocardiograms of pediatric patients with Marfan Syndrome | https://www.medrxiv.org/content/10.64898/2026.12.08.26370000v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | Metabolite availability mediates immune regulation by sex hormones | https://www.medrxiv.org/content/10.64898/2026.12.09.26368870v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | malariafwd: a genetically explicit forward simulator of Plasmodium vivax transmission with known parasite genealogies | https://www.medrxiv.org/content/10.64898/2026.12.09.26370038v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | Lucky bamboo (Dracaena sanderiana) infusion as an oviposition attractant for Aedes aegypti and Aedes albopictus in a low-cost ovitrap: laboratory screening and paired household field evaluation in Hanoi, Vietnam | https://www.medrxiv.org/content/10.64898/2026.12.09.26370057v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | Extreme wet-bulb temperatures and healthcare service resilience in Malawi: historical associations and future projections | https://www.medrxiv.org/content/10.64898/2026.12.09.26370053v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | BEYOND STATISTICAL VALIDITY: EVALUATING THE CLINICAL PLAUSIBILITY OF SYNTHETIC HEALTHCARE DATA USING CLINICAL ESSENTIAL RELATIONSHIPS AND CLINICAL CHIMERA RULES | https://www.medrxiv.org/content/10.64898/2026.12.09.26369775v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | BioJudge-Stress: Gold-Anchored Stress Tests of Small LLM Verifiers for Biomedical Question Answering | https://www.medrxiv.org/content/10.64898/2026.12.08.26369979v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | Simple linear models match automated machine learning and a tabular foundation model for detecting cognitive impairment from routine clinical data | https://www.medrxiv.org/content/10.64898/2026.12.09.26370043v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | Prioritizing patients by baseline gene expression across diseases: Promise and limitations | https://www.medrxiv.org/content/10.64898/2026.12.09.26370075v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | Heritability enrichment testing for individual regulatory elements and small SNP sets | https://www.medrxiv.org/content/10.64898/2026.12.08.26370002v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | Approximating full sample likelihoods from case-control rare variant summary statistics | https://www.medrxiv.org/content/10.64898/2026.12.08.26369872v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | X chromosome-wide association studies of autoimmune diseases highlight immune pathways and a potential role for X inactivation escape | https://www.medrxiv.org/content/10.64898/2026.12.09.26370040v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | Clinicogenomic and Fragmentomic Characterization of TP53 Y220C Mutations in a Pan-Cancer Liquid Biopsy Cohort | https://www.medrxiv.org/content/10.64898/2026.12.10.26369563v1?rss=1
+- preprint | medRxiv (all) | 2026-12-10 | A 1D Ultrasound Database for Predictive Analytics of Fetal Health | https://www.medrxiv.org/content/10.64898/2026.12.08.26369983v1?rss=1

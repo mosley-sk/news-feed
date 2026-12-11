@@ -1,4 +1,4 @@
-# biology — 2026-12-11 (Tokyo) — 54 items
+# biology — 2026-12-11 (Tokyo) — 55 items
 # kind | source | published | title | link
 
 - preprint | bioRxiv bioengineering | 2026-12-10 | Engineering a generalist biosensor for medium-chain oleochemicals | https://www.biorxiv.org/content/10.64898/2026.12.07.771908v1?rss=1
@@ -54,4 +54,5 @@
 - preprint | bioRxiv neuroscience | 2026-12-10 | A Compact Surface Proteomic Code for Neuronal Identity and Retinal Connectivity | https://www.biorxiv.org/content/10.64898/2026.12.08.772311v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-10 | Brain Specializations for Reading Music and Words: A 7-Tesla fMRI Study in Musicians and Non-Musicians | https://www.biorxiv.org/content/10.64898/2026.12.08.771195v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-10 | Auditory neurofeedback enables bidirectional comodulation of two cortical rhythms in freely-moving mice | https://www.biorxiv.org/content/10.64898/2026.12.08.772451v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-10 | Deep source imaging with OP-MEG: leveraging flexible sensor placement and advanced forward models | https://www.biorxiv.org/content/10.64898/2026.12.09.772511v1?rss=1
 - journal | eLife | 2026-12-10 | d- Serine suppresses one-carbon metabolism by competing with mitochondrial l- serine transport | https://elifesciences.org/articles/108562

@@ -1,4 +1,4 @@
-# tech — 2026-12-11 (Tokyo) — 248 items
+# tech — 2026-12-11 (Tokyo) — 253 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-10 | West Virginia Is Building America's Data-Center Dystopia | https://www.404media.co/west-virginia-is-building-americas-data-center-dystopia/
@@ -26,6 +26,7 @@
 - news | Hacker News (200+ points) | 2026-12-10 | Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6) | https://www.fortiguard.com/psirt/FG-IR-26-290
 - news | Hacker News (200+ points) | 2026-12-10 | Cloudflare's forced withdrawal of 1.1.1.1 from Belgium | https://blog.cloudflare.com/1111-withdrawal-from-belgium/
 - news | Hacker News (200+ points) | 2026-12-10 | Danish nonprofit Facebook alternative passed its two-year user goal in two days | https://maccus.fr/en/theta-danish-social-network/
+- news | Hacker News (200+ points) | 2026-12-10 | New Danish social network Theta reaches 86k users in two days | https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/
 - news | Hacker News (200+ points) | 2026-12-10 | GitHub Sponsors took a $1k fee on a $1k donation | https://hyperknot.com/blog/github-sponsors-fee-bug/
 - news | Hacker News (200+ points) | 2026-12-10 | Qwen-SVG | https://github.com/QwenLM/Qwen-SVG
 - news | Hacker News (200+ points) | 2026-12-10 | Gemini Transcribe 1 | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
@@ -56,6 +57,7 @@
 - blog | OpenAI news | 2026-12-10 | Investing in San Francisco | https://openai.com/index/investing-in-san-francisco-housing
 - blog | Simon Willison | 2026-12-10 | sqlite-utils 4.3 | https://simonwillison.net/2026/Dec/10/sqlite-utils/
 - blog | Simon Willison | 2026-12-10 | sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) | https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/
+- blog | Simon Willison | 2026-12-11 | Unpatched critical vulnerabilities in orjson | https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/
 - news | TechCrunch | 2026-12-10 | Palantir alums hit $1.35B valuation betting on what AI coding tools miss | https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/
 - news | TechCrunch | 2026-12-10 | Uber launches EV charging features to get more drivers to go electric | https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/
 - news | TechCrunch | 2026-12-10 | Government immigration systems around the world exposed millions of people’s passports and travel data | https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/
@@ -119,6 +121,7 @@
 - news | Techmeme | 2026-12-11 | Letter: Indian officials back away from requiring messaging apps to adopt SIM binding, urging them to roll out automatic account linking to SIM cards (Reuters) | https://www.techmeme.com/261210/p56#a261210p56
 - news | Techmeme | 2026-12-11 | The US House adds the STOP CSAM Act to the must-pass National Defense Authorization Act, potentially forcing cloud services to scan encrypted files and images (Matthew Green/@matthew_d_green) | https://www.techmeme.com/261211/p1#a261211p1
 - news | Techmeme | 2026-12-11 | A look at growing data center protests in India, threatening $200B+ in planned investments by the Ambani and Adani families, Google, Amazon, and others (Bloomberg) | https://www.techmeme.com/261211/p2#a261211p2
+- news | Techmeme | 2026-12-11 | TSMC's expansion in Arizona, from a $12B commitment in 2020 to $265B, is drawing interest from tech, finance, retail, and other investors in the Phoenix area (Cheng Ting-Fang/Nikkei Asia) | https://www.techmeme.com/261211/p3#a261211p3
 - news | The Register | 2026-12-10 | E-tailer tied 2FA to an employee’s phone - then lost access to accounts after they quit | https://www.theregister.com/security/2026/12/10/e-tailer-tied-2fa-to-an-employees-phone-then-lost-access-to-accounts-after-they-quit/5315752
 - news | The Register | 2026-12-10 | MPs press datacenter lobby on water, sovereignty, and local community say | https://www.theregister.com/off-prem/2026/12/10/mps-press-datacenter-lobby-on-water-sovereignty-and-local-community-say/5315553
 - news | The Register | 2026-12-10 | Developer gives vintage Sun workstation a reason to boot again | https://www.theregister.com/os-platforms/2026/12/10/developer-gives-vintage-sun-workstation-a-reason-to-boot-again/5315597
@@ -133,6 +136,7 @@
 - news | The Register | 2026-12-11 | Internet Society warns US ban on carrier RETN ‘threatens the open internet’ | https://www.theregister.com/networks/2026/12/11/internet-society-warns-us-ban-on-carrier-retn-threatens-the-open-internet/5315987
 - news | The Register | 2026-12-11 | Nvidia won’t sell GPUs to ‘regional cloud providers’ - will ship entire systems it owns instead | https://www.theregister.com/systems/2026/12/11/nvidia-wont-sell-gpus-to-regional-cloud-providers-will-ship-entire-systems-it-owns-instead/5315995
 - news | The Register | 2026-12-11 | Newly approved P802.3dj standard spins Ethernet to 1.6 terabits per second | https://www.theregister.com/networks/2026/12/11/newly-approved-p8023dj-standard-spins-ethernet-to-16-terabits-per-second/5316002
+- news | The Register | 2026-12-11 | At ‘Stupid Idiot University,’ an academic turned a mouse upside down and then complained | https://www.theregister.com/personal-tech/2026/12/11/at-stupid-idiot-university-an-academic-turned-a-mouse-upside-down-and-then-complained/5315786
 - news | The Verge | 2026-12-10 | Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs | https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals
 - news | The Verge | 2026-12-10 | How do you capture a data center? | https://www.theverge.com/tech/1048448/data-center-photography-stephen-voss
 - news | The Verge | 2026-12-10 | Xiaomi 18 boasts the best of the 18 Pro’s camera | https://www.theverge.com/tech/1053560/xiaomi-18-launch-china-cameras-specs-price
@@ -157,6 +161,7 @@
 - news | The Verge | 2026-12-11 | The next BioShock is a new shooter called Memento Mori | https://www.theverge.com/games/1054313/bioshock-memento-mori-remake
 - news | The Verge | 2026-12-11 | Fallout season 3 streams in the summer | https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video
 - news | The Verge | 2026-12-11 | Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards | https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards
+- news | The Verge | 2026-12-11 | After outcry, Chamberlain decides it doesn’t own your data | https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property
 - news | Wired | 2026-12-10 | My Go-To Travel Outfit From Comfrt Is Half-Price | https://www.wired.com/story/comfrt-airplane-mode-deal/
 - news | Wired | 2026-12-10 | The 12 Best Gifts for Music Lovers | https://www.wired.com/story/the-12-best-gifts-for-music-lovers/
 - news | Wired | 2026-12-10 | Best Bluetooth Speaker (2026): JBL, Sonos, Marshall, and More | https://www.wired.com/story/best-bluetooth-speakers/

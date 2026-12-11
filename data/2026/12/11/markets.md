@@ -1,4 +1,4 @@
-# markets — 2026-12-11 (Tokyo) — 105 items
+# markets — 2026-12-11 (Tokyo) — 107 items
 # kind | source | published | title | link
 
 - news | CNBC Economy | 2026-12-10 | Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows | https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html
@@ -59,6 +59,7 @@
 - news | CNBC Top News | 2026-12-11 | Megaspeed disavowed indicted Chinese exec, but records show business dealings | https://www.cnbc.com/2026/12/11/megaspeed-disavowed-indicted-chinese-exec-but-records-show-business-dealings.html
 - news | CNBC Top News | 2026-12-11 | Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation | https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html
 - news | CNBC Top News | 2026-12-11 | U.S. House advances resolution to halt Iran war as government shutdown looms | https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html
+- news | CNBC Top News | 2026-12-11 | Forward-deployed engineers: The six-figure AI job companies can’t fill | https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html
 - news | CNBC Top News | 2026-12-11 | Quantumania: How quantum computers work and why they could threaten digital security | https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html
 - news | CNBC Top News | 2026-12-11 | Indian investors pull out from domestic stock market as foreign capital makes record comeback | https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html
 - official | Federal Reserve press releases | 2026-12-10 | Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system | https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm
@@ -106,3 +107,4 @@
 - news | WSJ Markets | 2026-12-11 | Asian Markets Slide as Tech Selloff, Fed Concerns Weigh | https://www.wsj.com/finance/stocks/asian-markets-slide-as-tech-selloff-fed-concerns-weigh-f11019a0?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-11 | Yen Hovers Above 161 as Katayama Reiterates FX Stance | https://www.wsj.com/finance/currencies/japan-might-tap-fed-facility-to-defend-yen-e9c942d6?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-11 | Long-Dated U.S. Treasury Yields Hit Two-Week Low | https://www.wsj.com/economy/long-dated-u-s-treasury-yields-hit-two-week-low-225cc53a?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-11 | Bitcoin Below $47,000 as Fed Rate Hike Sends Risk Assets Tumbling | https://www.wsj.com/finance/currencies/bitcoin-below-47-000-as-fed-rate-hike-sends-risk-assets-tumbling-282c01e9?mod=rss_markets_main

@@ -1,4 +1,4 @@
-# science — 2026-12-11 (Tokyo) — 148 items
+# science — 2026-12-11 (Tokyo) — 161 items
 # kind | source | published | title | link
 
 - institute | MIT News (research) | 2026-12-10 | Sophia Henneberg and Shu-Heng Shao receive Department of Energy Early Career Awards | https://news.mit.edu/2026/sophia-henneberg-shu-heng-shao-receive-doe-early-career-awards-1210
@@ -23,6 +23,14 @@
 - journal | Nature Communications | 2026-12-10 | Scalp EEG predicts intracranial brain activity in humans | https://www.nature.com/articles/s41467-026-80628-z
 - journal | Nature Communications | 2026-12-10 | Listening to disorder: acoustic physical unclonable functions for audio-enabled secure authentication | https://www.nature.com/articles/s41467-026-80173-9
 - journal | Nature Communications | 2026-12-10 | Dynamic interlayer stretching and angstrom-scale confinement in a 2D Co-MOF for enhanced Fenton-like catalysis | https://www.nature.com/articles/s41467-026-80107-5
+- journal | Nature Communications | 2026-12-11 | ER fusogens maintain membrane reservoir to ensure brain function | https://www.nature.com/articles/s41467-026-80142-2
+- journal | Nature Communications | 2026-12-11 | HTLV-1c infection and pulmonary disease is defined by chronic T-cell activation and high expression of TIM-3 | https://www.nature.com/articles/s41467-026-80373-3
+- journal | Nature Communications | 2026-12-11 | Hepatocyte SERPINE2 attenuates hepatic ischemia-reperfusion injury through E2F1-TRIM28-mediated NRF2 stabilization | https://www.nature.com/articles/s41467-026-79762-5
+- journal | Nature Communications | 2026-12-11 | Unlocking bacterial cellulose functionalisation: comparative genetic and co-culture strategies in Komagataeibacter | https://www.nature.com/articles/s41467-026-80209-0
+- journal | Nature Communications | 2026-12-11 | A flexible coordination network that separates the methanol-toluene azeotrope by cooperative pore-opening and sieving | https://www.nature.com/articles/s41467-026-80018-5
+- journal | Nature Communications | 2026-12-11 | Catalytic degradation of circulating targets with FcRn-mediated cycling LYTACs | https://www.nature.com/articles/s41467-026-80287-0
+- journal | Nature Communications | 2026-12-11 | Scattering-induced mode chirality in ring resonators | https://www.nature.com/articles/s41467-026-79768-z
+- journal | Nature Communications | 2026-12-11 | Catalytic Function of an Intrinsically Disordered Protein | https://www.nature.com/articles/s41467-026-80304-2
 - news | New Scientist | 2026-12-10 | Quantum stopwatch could be powered by chaos | https://www.newscientist.com/article/2602767-quantum-stopwatch-could-be-powered-by-chaos/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-10 | Older people who socialise with children live longer – even if they’re not relatives | https://www.newscientist.com/article/2603706-older-people-who-socialise-with-children-live-longer-even-if-theyre-not-relatives/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-10 | The most amazing space photos of 2026 | https://www.newscientist.com/article/2601796-the-most-amazing-space-photos-of-2026/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
@@ -33,6 +41,9 @@
 - news | New Scientist | 2026-12-10 | Could open AI models be made illegal due to the risks to cryptography? | https://www.newscientist.com/article/2603997-could-open-ai-models-be-made-illegal-due-to-the-risks-to-cryptography/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-10 | The Milky Way might not collide with the Andromeda galaxy, after all | https://www.newscientist.com/article/2603862-the-milky-way-might-not-collide-with-the-andromeda-galaxy-after-all/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-10 | Humpback whales use their huge fins as radiators to avoid overheating | https://www.newscientist.com/article/2603452-humpback-whales-use-their-huge-fins-as-radiators-to-avoid-overheating/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-11 | Spectacular Geminid meteor shower will peak in intensity this weekend | https://www.newscientist.com/article/2603658-spectacular-geminid-meteor-shower-will-peak-in-intensity-this-weekend/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-11 | Dark matter may have finally been detected this year | https://www.newscientist.com/article/2593996-dark-matter-may-have-finally-been-detected-this-year/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-11 | Your favourite movies give away a lot about your personality | https://www.newscientist.com/article/2604028-your-favourite-movies-give-away-a-lot-about-your-personality/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | Phys.org | 2026-12-10 | Riding the Kuroshio: Small robotic boat tracks seafloor shifts to the centimeter | https://phys.org/news/2026-12-kuroshio-small-robotic-boat-tracks.html
 - news | Phys.org | 2026-12-10 | Training in nonviolent action and peacebuilding reduces state repression in Sudan | https://phys.org/news/2026-12-nonviolent-action-peacebuilding-state-repression.html
 - news | Phys.org | 2026-12-10 | Rare Idaho crocodilian fossils reveal ancient links between continents | https://phys.org/news/2026-12-rare-idaho-crocodilian-fossils-reveal.html
@@ -133,6 +144,8 @@
 - news | Phys.org | 2026-12-11 | Scientists identify unfamiliar seaweed species in San Diego waters | https://phys.org/news/2026-12-scientists-unfamiliar-seaweed-species-san.html
 - news | Phys.org | 2026-12-11 | Electron microscopy reveals how spiral grooves emerge on chiral gold nanoparticles | https://phys.org/news/2026-12-electron-microscopy-reveals-spiral-grooves.html
 - news | Phys.org | 2026-12-11 | NASA's IMAP takes its turn in the spotlight, reveals new structures in the heliosphere | https://phys.org/news/2026-12-nasa-imap-spotlight-reveals-heliosphere.html
+- news | Phys.org | 2026-12-11 | NASA's space station research advances future moon, Mars infrastructure | https://phys.org/news/2026-12-nasa-space-station-advances-future.html
+- news | Phys.org | 2026-12-11 | Irrigating green spaces and saving drinking water | https://phys.org/news/2026-12-irrigating-green-spaces.html
 - news | Science (news) | 2026-12-09 | Small brains, big skills: How human ancestors butchered an elephant 2.6 million years ago | https://www.science.org/content/article/small-brains-big-skills-how-human-ancestors-butchered-elephant-2-6-million-years-ago
 - news | Science (news) | 2026-12-10 | Can injections of mitochondria combat aging and disease? Bold idea faces skepticism | https://www.science.org/content/article/can-injections-mitochondria-combat-aging-and-disease-bold-idea-faces-skepticism
 - news | Science (news) | 2026-12-10 | Did the 1977 ‘Russian flu’ really kill 700,000 people? | https://www.science.org/content/article/did-1977-russian-flu-really-kill-700-000-people

@@ -1,4 +1,4 @@
-# world — 2026-12-11 (Tokyo) — 275 items
+# world — 2026-12-11 (Tokyo) — 295 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-10 | Nvidia cuts Jensen Huang’s salary to $1: How will he get by? | https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by?traffic_source=rss
@@ -81,6 +81,12 @@
 - news | Al Jazeera | 2026-12-11 | Lebanese army launch flares as pro-Hezbollah protests enter 10th day | https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss
 - news | Al Jazeera | 2026-12-11 | Modi’s Canada visit signals sharp break from Trudeau-era tensions | https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions?traffic_source=rss
 - news | Al Jazeera | 2026-12-11 | Thousands of migrant children were detained in Europe, some alone | https://www.aljazeera.com/news/2026/12/11/migrant-children-detained-in-europe?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Spain braces for the return of exiled separatist leader Carles Puigdemont | https://www.aljazeera.com/news/2026/12/11/spain-braces-for-the-return-of-exiled-separatist-leader-carles-puigdemont?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Asia’s stock markets plunge as AI, interest rate fears rattle investors | https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | ‘Seven minutes to paralysis’: UK defence tech chief’s warning of AI attacks | https://www.aljazeera.com/news/2026/12/11/seven-minutes-to-paralysis-uk-defence-tech-chiefs-warning-of-ai-attacks?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Battle against armed gangs leaves Haitian neighbourhood under siege | https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | US chip controls are alienating allies rather than containing China | https://www.aljazeera.com/opinions/2026/12/11/us-chip-controls-are-alienating-allies-rather-than-containing-china?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Fury vs Joshua: Unhyped and years late, but ‘huge’ fight is finally here | https://www.aljazeera.com/sports/2026/12/11/tyson-fury-vs-anthony-joshua-preview-british-boxing-heavyweight-bout?traffic_source=rss
 - news | BBC Asia | 2026-12-10 | As Canada welcomes Indian PM Modi, Sikh activists say they feel abandoned | https://www.bbc.co.uk/news/articles/cry8623g8208o?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-10 | Huang says Nvidia will overhaul chip sales model amid smuggling concerns | https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-10 | 'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef | https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss
@@ -113,6 +119,8 @@
 - news | BBC World | 2026-12-11 | Who is Time Person of The Year Dario Amodei? | https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-11 | Africa's $10bn startup boom in question as firms close shop | https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-11 | Cubans' mental health at breaking point as US blockade bites | https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-11 | Eritreans flee to the mountains as military call-up intensifies | https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-11 | Watch: The woman erasing 250 tattoos from her body | https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-10 | What role did ChatGPT play in Canadian school shooting? | https://www.dw.com/en/what-role-did-chatgpt-play-in-canadian-school-shooting/a-80184856?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-10 | How Russia's war against Ukraine is changing life in Kaliningrad | https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-10 | EU reaches key agreement on digital euro | https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-world-4025-rdf
@@ -174,6 +182,10 @@
 - news | France 24 | 2026-12-11 | Live: French FM calls on China to help avoid Ukraine war escalation | https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation
 - news | France 24 | 2026-12-11 | Unearthed medieval church sheds light on Sudan's Christian kingdoms of Nubia | https://www.france24.com/en/africa/20261211-unearthed-medieval-church-sheds-light-on-sudan-s-christian-kingdoms-of-nubia
 - news | France 24 | 2026-12-11 | French PM faces confidence vote amid a bid to ram through 2027 budget | https://www.france24.com/en/france/20261211-french-pm-faces-confidence-vote-amid-a-bid-to-ram-through-2027-budget
+- news | France 24 | 2026-12-11 | Escaped Indian tiger beats drones, elephants, tranquiliser to become internet sensation | https://www.france24.com/en/asia-pacific/20261211-drones-darts-elephants-runaway-india-tiger-evades-capture
+- news | France 24 | 2026-12-11 | ‘Extremely loud’ ballistic missile attack on Dnipro, Kyiv’s Southern Bridge damaged | https://www.france24.com/en/extremely-loud-ballistic-missile-attack-on-dnipro-kyiv-s-southern-bridge-damaged
+- news | France 24 | 2026-12-11 | French clubs enjoy an unbeaten night in Europe | https://www.france24.com/en/tv-shows/sports/20261211-french-clubs-enjoy-an-unbeaten-night-in-europe
+- news | France 24 | 2026-12-11 | Afghan polio vaccine drive at risk as new ban hits women | https://www.france24.com/en/live-news/20261211-afghan-polio-vaccine-drive-at-risk-as-new-ban-hits-women
 - news | NPR World | 2026-12-09 | The world's billionaires are getting richer. What does that mean for everyone else? | https://www.npr.org/2026/12/09/nx-s1-6069618/global-billionaires-wealth-ubs-report-2026
 - news | NPR World | 2026-12-10 | Why Princess Diana's beloved revenge dress sold for $7.2 million | https://www.npr.org/2026/12/10/nx-s1-6070767/princess-diana-revenge-dress-auction-sothebys
 - news | NPR World | 2026-12-10 | What to know about Israel's new government | https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government
@@ -215,6 +227,9 @@
 - news | New York Times World | 2026-12-11 | Israel’s Eisenkot Plans a Sharp Course Change. He’ll Need to Work Fast. | https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html
 - news | New York Times World | 2026-12-11 | Italy’s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way | https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html
 - news | New York Times World | 2026-12-11 | Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government | https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html
+- news | New York Times World | 2026-12-11 | Xi’s Trump Card: Play Nice With the President and Tune Out Washington | https://www.nytimes.com/2026/12/11/world/asia/xi-trump-china-g20-miami.html
+- news | New York Times World | 2026-12-11 | India and Britain Are in a Standoff Over Scotch. Here’s a Taste. | https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html
+- news | New York Times World | 2026-12-11 | Punch, the Lonely Monkey Who Won Global Fame, Has Died | https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html
 - news | The Economist: The world this week | 2026-12-10 | Cartoon: Donald Trump’s ballroom | https://www.economist.com/the-world-this-week/2026/12/10/cartoon-donald-trumps-ballroom
 - news | The Economist: The world this week | 2026-12-10 | Business | https://www.economist.com/the-world-this-week/2026/12/10/business
 - news | The Economist: The world this week | 2026-12-10 | Politics | https://www.economist.com/the-world-this-week/2026/12/10/politics
@@ -267,6 +282,11 @@
 - news | The Guardian World | 2026-12-11 | ‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot | https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change
 - news | The Guardian World | 2026-12-11 | The NSW Liberals are cash-strapped and depleted but can ‘Kell-yeah’ stick? | https://www.theguardian.com/australia-news/2026/dec/11/nsw-liberals-kellie-sloane-coalition-state-election-polls
 - news | The Guardian World | 2026-12-11 | UK economy stalled in October as consumers faced higher energy costs | https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs
+- news | The Guardian World | 2026-12-11 | At least 200 UK shopping centres need major redevelopment, experts say | https://www.theguardian.com/business/2026/dec/11/at-least-200-uk-shopping-centres-need-major-redevelopment-experts-say
+- news | The Guardian World | 2026-12-11 | UK urgently investigating claims passport details of royals and ex-PMs have been exposed | https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed
+- news | The Guardian World | 2026-12-11 | Escaped tiger in India evades capture despite being hit by tranquiliser dart | https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart
+- news | The Guardian World | 2026-12-11 | French PM faces no-confidence motions over social security budget plans for 2027 – Europe live | https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates
+- news | The Guardian World | 2026-12-11 | BAE Systems wins £3.9bn deal with RAF weeks after revealing job cut plans | https://www.theguardian.com/business/2026/dec/11/bae-systems-wins-deal-with-raf-weeks-after-revealing-job-cut-plans
 - official | UN News | 2026-12-10 | Myanmar: Families turn to opium cultivation as poverty and displacement deepen | https://news.un.org/feed/view/en/story/2026/12/1168973
 - official | UN News | 2026-12-10 | ‘Stand with children’: UNICEF launches $7.63 billion appeal for 2027 | https://news.un.org/feed/view/en/story/2026/12/1168972
 - official | UN News | 2026-12-10 | ‘You can be anyone you want to be’: Forced to marry at 14, Malawian woman reclaims her future | https://news.un.org/feed/view/en/story/2026/12/1168960

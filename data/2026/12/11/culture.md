@@ -1,4 +1,4 @@
-# culture — 2026-12-11 (Tokyo) — 109 items
+# culture — 2026-12-11 (Tokyo) — 134 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-10 | Is ChatGPT down? What OpenAI has confirmed | https://mashable.com/tech/chatgpt-down-openai-confirms-issues
@@ -56,6 +56,16 @@
 - news | Mashable | 2026-12-10 | The iPhone Duo might be back in stock, just in time for the holiday season | https://mashable.com/tech/iphone-duo-back-in-stock-holiday-season
 - news | Mashable | 2026-12-10 | How to watch The Game Awards 2026 live: GTA 6 leads with 9 nominations | https://mashable.com/life/gta6-leads-game-awards-nominations-how-to-watch
 - news | Mashable | 2026-12-10 | There’s still time to gift piano lessons for just $35 with this extended Cyber Monday deal | https://mashable.com/life/dec-10-the-adult-piano-method
+- news | Mashable | 2026-12-11 | NYT Connections hints today: Clues, answers for December 11, 2026 | https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-11-2026
+- news | Mashable | 2026-12-11 | NYT Strands hints, answers for December 11, 2026 | https://mashable.com/entertainment/strands-nyt-hint-december-11-2026
+- news | Mashable | 2026-12-11 | Wordle today: Answer, hints for December 11, 2026 | https://mashable.com/entertainment/wordle-today-answer-december-11-2026
+- news | Mashable | 2026-12-11 | Hurdle hints and answers for December 11, 2026 | https://mashable.com/entertainment/hurdle-hints-answers-december-11-2026
+- news | Mashable | 2026-12-11 | Moon phase today: What the Moon will look like on December 11, 2026 | https://mashable.com/science/moon-phase-today-dec-11-2026
+- news | Mashable | 2026-12-11 | The best smart electric toothbrush is on sale for a new record-low price: Save 47% with an Amazon coupon | https://mashable.com/tech/dec-11-oral-b-io-series-5-rechargeable-electric-toothbrush-deal
+- news | Mashable | 2026-12-11 | Krillion answers today: One in a Krillion questions, answers for Dec. 11, 2026 | https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-11-2026
+- news | Mashable | 2026-12-11 | Preorders for Pokémon TCGs Flowing Fists Elite Trainer Boxes are already on sale at Walmart | https://mashable.com/life/dec-11-pokemon-tcg-flowing-fists-elite-trainer-box-preorder-deal-walmart
+- news | Mashable | 2026-12-11 | Magic: The Gatherings Foundations Beginner Box is half off at Amazon while stock lasts | https://mashable.com/life/dec-11-magic-the-gathering-foundations-beginner-box-deal
+- news | Mashable | 2026-12-11 | The Google Pixel 11 is $200 off at Amazon in all four colorways | https://mashable.com/tech/dec-11-google-pixel-11-watch-deal-amazon
 - news | Polygon | 2026-12-10 | Control Resonant’s Biggest Update Yet Is Officially Here — and It’s Free | https://www.polygon.com/control-resonant-big-update-free-demo/
 - news | Polygon | 2026-12-10 | Dune: Part Three Debuts With the Lowest Review Scores in the Trilogy | https://www.polygon.com/dune-part-three-lowest-critic-reviews/
 - news | Polygon | 2026-12-10 | Did Rahul Kohli give the best game performance of the year? | https://www.polygon.com/video/did-rahul-kohli-give-the-best-game-performance-of-the-year/
@@ -87,6 +97,16 @@
 - news | Polygon | 2026-12-11 | 2027's Tomb Raider Remake Officially Gets a Brand-New Character and Storyline | https://www.polygon.com/tomb-raider-legacy-of-atlantis-croft-manor-story-trailer/
 - news | Polygon | 2026-12-11 | Spyro’s Open-World Comeback Is ‘One of the More Difficult Games You Could Make’ | https://www.polygon.com/spyro-a-realm-beyond-release-date-interview/
 - news | Polygon | 2026-12-11 | Back 4 Blood 2 Officially Revealed and Coming in 2027 | https://www.polygon.com/back-4-blood-2-announced-turtle-rock-studios/
+- news | Polygon | 2026-12-11 | Injustice 3 Officially Revealed With All the DC Heroes Fans Asked For | https://www.polygon.com/injustice-3-revealed-batman-versus-superman/
+- news | Polygon | 2026-12-11 | Star Wars: Knights of the Old Republic Remake Gets Official Reveal After Numerous Leaks | https://www.polygon.com/star-wars-knights-of-the-old-republic-remake-the-game-awards-2026/
+- news | Polygon | 2026-12-11 | Resident Evil Veronica Game Awards Trailer Shows Off Claire Redfield's Island Nightmare | https://www.polygon.com/resident-evil-veronica-tga-trailer/
+- news | Polygon | 2026-12-11 | Dawnfire Creator Wants an RPG to Save the Games Industry | https://www.polygon.com/dawnfire-game-release/
+- news | Polygon | 2026-12-11 | 'GTA 6' wins Game of the Year in near sweep at The Game Awards | https://www.polygon.com/gta-6-game-awards-2026-wins-categories-goty-best-direction-narrative/
+- news | Polygon | 2026-12-11 | Ace Attorney 7 Is Real, and It Just Got a Teaser Trailer at The Game Awards | https://www.polygon.com/ace-attorney-7-next-chapter-trailer-game-awards/
+- news | Polygon | 2026-12-11 | 25 Years Later, Tom Cruise’s Strangest Sci-Fi Thriller Still Feels Like a Fever Dream | https://www.polygon.com/vanilla-sky-tom-cruise-25-years/
+- news | Polygon | 2026-12-11 | TGA Making Doja Cat Announce a 'GTA 6' Award Was Kinda Cruel | https://www.polygon.com/doja-cat-the-game-awards-gta-6/
+- news | Polygon | 2026-12-11 | Garfield’s 12 Best Christmas Comics, From Sweet to Savage | https://www.polygon.com/garfield-best-funniest-holiday-comics-for-the-12-days-of-christmas/
+- news | Polygon | 2026-12-11 | Sydney Sweeney’s Extremely R-Rated 131-Minute Thriller Is Officially Streaming on HBO | https://www.polygon.com/sydney-sweeney-erotic-thriller-the-housemaid-streaming-hbo-max/
 - news | Rolling Stone | 2026-12-10 | How ‘Plumped’ Exposes America’s Obsession With Lip Filler | https://www.rollingstone.com/tv-movies/tv-movie-features/plumped-lip-filler-rolling-stone-films-1235646090/
 - news | Rolling Stone | 2026-12-10 | Troye Sivan Says Lifestyle Brand Side Venture Made Him Realize He’s ‘Quite Type A’ | https://www.rollingstone.com/product-recommendations/lifestyle/troye-sivan-canva-tsu-lange-yor-campaign-video-watch-1235672912/
 - news | Rolling Stone | 2026-12-10 | Judge Rejects Luigi Mangione ‘Double Jeopardy’ Request, Sets New Trial Date | https://www.rollingstone.com/culture/culture-news/luigi-mangione-double-jeopardy-judge-trial-1235673360/
@@ -110,3 +130,8 @@
 - news | Rolling Stone | 2026-12-11 | Ariana Grande’s ‘Eternal Sunshine’ Tour Doc Lands on Streaming — Here’s How to Watch | https://www.rollingstone.com/tv-movies/tv-movie-news/where-to-watch-ariana-grande-eternal-sunshine-documentary-1235673852/
 - news | Rolling Stone | 2026-12-11 | John Mayer Announces His Father’s Death at 99: ‘I Miss Him Already’ | https://www.rollingstone.com/music/music-news/john-mayer-father-richard-mayer-death-1235674113/
 - news | Rolling Stone | 2026-12-11 | Justin Timberlake Says Finding Out Britney Spears Cheated ‘Stunted’ Him | https://www.rollingstone.com/music/music-news/justin-timberlake-britney-spears-breakup-cheating-1235673516/
+- news | Rolling Stone | 2026-12-11 | Janet Jackson Defends Justin Timberlake, Says They Were ‘Treated Unfairly’ After Super Bowl | https://www.rollingstone.com/music/music-news/justin-timberlake-janet-jackson-super-bowl-timberlake-doc-1235673827/
+- news | Rolling Stone | 2026-12-11 | Watch Lady Gaga Make Her Bloodthirsty Debut in ‘The Witcher 4’ Game Trailer | https://www.rollingstone.com/culture/rs-gaming/lady-gaga-the-witcher-4-game-video-trailer-aurelia-1235674180/
+- news | Rolling Stone | 2026-12-11 | Milo Ventimiglia Remembers Hayden Panettiere After ‘Shocking’ Death: ‘Beautiful Soul’ | https://www.rollingstone.com/tv-movies/tv-movie-news/milo-ventimiglia-hayden-panettieres-tribute-heroes-nbc-100-1235674201/
+- news | Rolling Stone | 2026-12-11 | Watch ‘The Office’ Cast Reunite on Stage for the First Time in 13 Years | https://www.rollingstone.com/tv-movies/tv-movie-news/the-office-cast-reunion-nbc-100-steve-carrell-1235674207/
+- news | Rolling Stone | 2026-12-11 | Imagine Dragons Team Up With Lil Baby on Superman-Inspired Single ‘Don’t Forget Where You Came From’ | https://www.rollingstone.com/music/music-news/imagine-dragons-lil-baby-dont-forget-where-you-came-from-1235674214/
