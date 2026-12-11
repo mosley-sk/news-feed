@@ -1,4 +1,4 @@
-# world — 2026-12-11 (Tokyo) — 326 items
+# world — 2026-12-11 (Tokyo) — 351 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-10 | Nvidia cuts Jensen Huang’s salary to $1: How will he get by? | https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by?traffic_source=rss
@@ -96,6 +96,13 @@
 - news | Al Jazeera | 2026-12-11 | In Gaza, I dream of tomatoes and baby clothes | https://www.aljazeera.com/features/longform/2026/12/11/in-gaza-i-dream-of-tomatoes-and-baby-clothes?traffic_source=rss
 - news | Al Jazeera | 2026-12-11 | Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know | https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss
 - news | Al Jazeera | 2026-12-11 | Sections of huge medieval church are unearthed in Sudan | https://www.aljazeera.com/video/newsfeed/2026/12/11/sections-of-huge-medieval-church-are-unearthed-in-sudan?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Unseated Israeli PM Netanyahu calls for protests against Eisenkot | https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Rise of Eisenkot, Israel’s first Mizrahi premier, not an ‘Obama moment’ | https://www.aljazeera.com/news/2026/12/11/rise-of-eisenkot-israels-first-mizrahi-premier-not-an-obama-moment?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | ‘The swearing-in was ugly’: Can Eisenkot transform Netanyahu’s Israel? | https://www.aljazeera.com/news/2026/12/11/the-swearing-in-was-ugly-can-eisenkot-transform-netanyahus-israel?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | ‘Free Palestine’: Gaming award winner calls for Xbox boycott | https://www.aljazeera.com/video/newsfeed/2026/12/11/free-palestine-gaming-award-winner-calls-for-xbox-boycott?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Israel did not commit genocide alone: Complicity demands consequences | https://www.aljazeera.com/opinions/2026/12/11/israel-did-not-commit-genocide-alone-complicity-demands-consequences?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Fighting escalates in Yemen as Houthi restrictions on besieged Taiz tighten | https://www.aljazeera.com/news/2026/12/11/fighting-escalates-in-yemen-as-houthi-restrictions-on-besieged-taiz-tighten?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | China shows armed humanoid robots: Are these the soldiers of tomorrow? | https://www.aljazeera.com/news/2026/12/11/china-shows-armed-humanoid-robots-are-these-the-soldiers-of-tomorrow?traffic_source=rss
 - news | BBC Asia | 2026-12-10 | As Canada welcomes Indian PM Modi, Sikh activists say they feel abandoned | https://www.bbc.co.uk/news/articles/cry8623g8208o?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-10 | Huang says Nvidia will overhaul chip sales model amid smuggling concerns | https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-10 | 'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef | https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss
@@ -120,6 +127,7 @@
 - news | BBC World | 2026-12-10 | Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote | https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-10 | Watch: Eisenkot is Israel's new PM, so what now for Netanyahu? | https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-10 | Looking back at the career of American Pie singer Don McLean | https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-10 | Men posing as hockey players for US visas admit never playing hockey, Pakistan police say | https://www.bbc.co.uk/news/articles/cmwy50qyqydzo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-11 | Gadi Eisenkot is Israel's new PM – how could it change the country? | https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-11 | India-Bangladesh water treaty set to expire with no deal in sight | https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-11 | Watch: BBC inside court as Thomas Markle pleads not guilty | https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss
@@ -131,6 +139,9 @@
 - news | BBC World | 2026-12-11 | Eritreans flee to the mountains as military call-up intensifies | https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-11 | Watch: The woman erasing 250 tattoos from her body | https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-11 | Impact 'very real', says security analyst who says he exploited flaws | https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-11 | 'No siren, no warning': At scene of Kyiv car bomb attack | https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-11 | Punch, the internet-famous monkey, dies aged one at Japanese zoo | https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-11 | Car bomb kills three senior Ukrainian military figures in centre of Kyiv | https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-10 | What role did ChatGPT play in Canadian school shooting? | https://www.dw.com/en/what-role-did-chatgpt-play-in-canadian-school-shooting/a-80184856?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-10 | How Russia's war against Ukraine is changing life in Kaliningrad | https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-10 | EU reaches key agreement on digital euro | https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-world-4025-rdf
@@ -138,6 +149,7 @@
 - news | DW World | 2026-12-10 | Can India's rare earth industry challenge China's dominance? | https://www.dw.com/en/can-india-s-rare-earth-industry-challenge-china-s-dominance/a-80191198?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-11 | Ursula von der Leyen rules out third term as EU chief | https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-11 | What is a US government shutdown? | https://www.dw.com/en/what-is-a-us-government-shutdown/a-71119963?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-11 | What does China want to achieve at Trump's G20 summit? | https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-10 | Kash Patel made unannounced trip to Moscow, the first by an FBI director since 2013 | https://www.france24.com/en/europe/20261210-kash-patel-made-unannounced-trip-to-moscow-the-first-by-an-fbi-director-since-2013
 - news | France 24 | 2026-12-10 | AI heralds 'new age' in warfare, Macron tells France's top military brass | https://www.france24.com/en/france/20261210-live-macron-to-give-strategic-address-marking-anniversary-of-french-military-academy
 - news | France 24 | 2026-12-10 | 🔴 Live: Russia ready to work with next French president, says Putin | https://www.france24.com/en/europe/20261210-live-putin-gives-annual-year-end-news-conference-as-ukraine-war-drags-on
@@ -203,6 +215,9 @@
 - news | France 24 | 2026-12-11 | French PM Lecornu set to survive no-confidence votes with far right support | https://www.france24.com/en/video/20261211-french-pm-lecornu-set-to-survive-no-confidence-votes-with-far-right-support
 - news | France 24 | 2026-12-11 | French PM likely to survive confidence votes, then ram budget through parliament | https://www.france24.com/en/video/20261211-french-pm-likely-to-survive-confidence-votes-then-ram-budget-through-parliament
 - news | France 24 | 2026-12-11 | Huge medieval church unearthed in Sudan after centuries | https://www.france24.com/en/video/20261211-huge-medieval-church-unearthed-in-sudan-after-centuries
+- news | France 24 | 2026-12-11 | French PM survives no-confidence votes as far right declines to topple govt | https://www.france24.com/en/video/20261211-french-pm-survives-no-confidence-votes-as-far-right-declines-to-topple-govt
+- news | France 24 | 2026-12-11 | Israel: Tel Aviv erupts in joy as Gadi Eisenkot becomes new PM | https://www.france24.com/en/video/20261211-israel-tel-aviv-erupts-in-joy-as-gadi-eisenkot-becomes-new-pm
+- news | France 24 | 2026-12-11 | Chasing the crown: The Philippines' beauty pageant obsession | https://www.france24.com/en/tv-shows/reporters/20261211-chasing-the-crown-the-philippines-beauty-pageant-obsession
 - news | NPR World | 2026-12-09 | The world's billionaires are getting richer. What does that mean for everyone else? | https://www.npr.org/2026/12/09/nx-s1-6069618/global-billionaires-wealth-ubs-report-2026
 - news | NPR World | 2026-12-10 | Why Princess Diana's beloved revenge dress sold for $7.2 million | https://www.npr.org/2026/12/10/nx-s1-6070767/princess-diana-revenge-dress-auction-sothebys
 - news | NPR World | 2026-12-10 | What to know about Israel's new government | https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government
@@ -212,6 +227,7 @@
 - news | NPR World | 2026-12-11 | Israel's new prime minister Gadi Eisenkot is sworn in, unseating Netanyahu | https://www.npr.org/2026/12/11/nx-s1-6072180/israels-new-prime-minister-gadi-eisenkot-is-sworn-in-unseating-netanyahu
 - news | NPR World | 2026-12-11 | Israel's future under its new prime minister Gadi Eisenkot | https://www.npr.org/2026/12/11/nx-s1-6071836/israels-future-under-its-new-prime-minister-gadi-eisenkot
 - news | NPR World | 2026-12-11 | Italy's Meloni emerges as far right's power broker | https://www.npr.org/2026/12/11/nx-s1-6071833/italys-meloni-emerges-as-far-rights-power-broker
+- news | NPR World | 2026-12-11 | Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death | https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation
 - news | New York Times World | 2026-12-10 | Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO | https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html
 - news | New York Times World | 2026-12-10 | ​In a First, South Korea’s Supreme Court Chief Justice Is Impeached | https://www.nytimes.com/2026/12/10/world/asia/korea-supreme-court-impeach.html
 - news | New York Times World | 2026-12-10 | Palms by the Palace: Royal Gardeners Remake London’s Parks for Climate Change | https://www.nytimes.com/2026/12/10/world/europe/london-palm-trees-parks-climate-change.html
@@ -258,6 +274,8 @@
 - news | New York Times World | 2026-12-11 | Eisenkot Chairs First Cabinet Meeting After Ousting Netanyahu | https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html
 - news | New York Times World | 2026-12-11 | Who Are the Leaders of Germany’s 1st Far-Right State Government Since 1945? | https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers.html
 - news | New York Times World | 2026-12-11 | Kenyan Mother Returns Home After Saudi Court Overturns Lashing Sentence | https://www.nytimes.com/2026/12/11/world/middleeast/saudi-arabia-lashing-kenyan-woman.html
+- news | New York Times World | 2026-12-11 | What to Know About the U.S. Blockade of Cuba | https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html
+- news | New York Times World | 2026-12-11 | Car Bomb Explodes in Kyiv, a New Type of Attack in Ukraine’s Capital | https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html
 - news | The Economist: The world this week | 2026-12-10 | Cartoon: Donald Trump’s ballroom | https://www.economist.com/the-world-this-week/2026/12/10/cartoon-donald-trumps-ballroom
 - news | The Economist: The world this week | 2026-12-10 | Business | https://www.economist.com/the-world-this-week/2026/12/10/business
 - news | The Economist: The world this week | 2026-12-10 | Politics | https://www.economist.com/the-world-this-week/2026/12/10/politics
@@ -318,6 +336,13 @@
 - news | The Guardian World | 2026-12-11 | Tropical cyclone in Indian Ocean makes meteorological history | https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history
 - news | The Guardian World | 2026-12-11 | Passport details of Blair, Johnson, Macron and royals including Harry and Meghan reportedly exposed in hack – UK politics live | https://www.theguardian.com/politics/live/2026/dec/11/world-leaders-passport-details-exposed-uk-politics-man-city-andy-burnham-latest-news-updates
 - news | The Guardian World | 2026-12-11 | Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan | https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan
+- news | The Guardian World | 2026-12-11 | Eritrea condemns UK’s visa ban after clash over migrant returns | https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns
+- news | The Guardian World | 2026-12-11 | ‘Remorse? For what?’: podcaster James English sentenced to community work for attacking pregnant woman | https://www.theguardian.com/uk-news/2026/dec/11/podcaster-james-english-convicted-attacking-pregnant-ex-partner-domestic-abuse
+- news | The Guardian World | 2026-12-11 | US shipped more than half a billion in cash to Venezuela after Maduro seizure | https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions
+- news | The Guardian World | 2026-12-11 | Reform’s leader on Bolton council calls disabled resident a ‘scrounger’ | https://www.theguardian.com/politics/2026/dec/11/reforms-leader-on-bolton-council-calls-disabled-resident-a-scrounger
+- news | The Guardian World | 2026-12-11 | Four killed and one injured in suspected car bombing in central Kyiv | https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine
+- news | The Guardian World | 2026-12-11 | Two new rival films reflect enduring fascination with Audrey Hepburn | https://www.theguardian.com/film/2026/dec/11/new-rival-audrey-hepburn-films-dinner-with-audrey-golightly
+- news | The Guardian World | 2026-12-11 | French journalist accused of making up visit to North Korea for new book | https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon
 - official | UN News | 2026-12-10 | Myanmar: Families turn to opium cultivation as poverty and displacement deepen | https://news.un.org/feed/view/en/story/2026/12/1168973
 - official | UN News | 2026-12-10 | ‘Stand with children’: UNICEF launches $7.63 billion appeal for 2027 | https://news.un.org/feed/view/en/story/2026/12/1168972
 - official | UN News | 2026-12-10 | ‘You can be anyone you want to be’: Forced to marry at 14, Malawian woman reclaims her future | https://news.un.org/feed/view/en/story/2026/12/1168960

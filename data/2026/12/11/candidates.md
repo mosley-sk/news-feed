@@ -1,10 +1,10 @@
 # Candidates — 2026-12-11 (Tokyo) — last 24h
-# 1852 items collected, 1806 after mutes, 1672 distinct stories; top stories per section below.
+# 1922 items collected, 1876 after mutes, 1732 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (262 stories)
+## world (285 stories)
 - 14.0 | news | 7 sources: Al Jazeera; New York Times World; France 24; CNBC Top News +3 | 2026-12-10 | Israel's economy poised for post-Netanyahu era | https://www.france24.com/en/israel-s-economy-poised-for-post-netanyahu-era
   > Israel's economy is set for a new chapter, as new Prime Minister Gadi Eisenkot puts an end to Benjamin Netanyahu's years in power. GDP growth has proved resilient, although Eisenkot has warned the country's growing diplomatic isolation could hamper its economy. Also in the show - Nvidia CEO Jensen Huang apologizes for his 'poor judgement about security' in a third Congressional hearing, and…
   also: https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss
@@ -14,11 +14,13 @@
 - 6.5 | news | 2 sources: France 24; Al Jazeera | 2026-12-10 | US lawmakers to grill Nvidia CEO in classified intelligence briefing | https://www.france24.com/en/video/20261210-us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing
   > Nvidia CEO Jensen Huang will face another grilling from lawmakers on Thursday, this time in a classified setting, deepening scrutiny of his affair with a Chinese businesswoman whose former firm is being investigated for smuggling Nvidia chips to China. Jensen Huang has been at the center of a scandal engulfing the chipmaker, following ​revelations he had an ‌affair with Alice Huang, an executive…
   also: https://www.aljazeera.com/video/newsfeed/2026/12/11/us-lawmakers-blast-nvidia-ceo-after-classified-hearing?traffic_source=rss
+- 6.0 | news | 1 sources: The Guardian World | 2026-12-11 | French journalist accused of making up visit to North Korea for new book | https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon
+  > Anne-Isabelle Tollet faces scrutiny over account of running in Pyongyang marathon after experts cast doubt on trip A French journalist is facing scrutiny after claims that her new book about travelling to North Korea to participate in the Pyongyang marathon is a false account and that she did not actually go to the country. Anne-Isabelle Tollet, who has worked for the TV news channel France 24,…
 - 5.5 | news | 4 sources: The Guardian World; France 24; New York Times World; The Japan Times | 2026-12-10 | Israel’s parliament to vote on new government with Eisenkot poised to replace Netanyahu as PM – live | https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates
   > The Knesset will vote at 8.30pm local time. If it passes, the new government will be sworn in immediately Donald Trump has voiced his confidence in Gadi Eisenkot, telling reporters he believes “he’ll do a great job”. While he stressed that Eisenkot’s position has not been officially announced yet, he said: “Looks like it’s right at the final stage.” Avigdor Liberman, as defence minister and…
   also: https://www.france24.com/en/video/20261210-israeli-parliament-set-to-vote-on-eisenkot-coalition-government https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html
 - 5.0 | news | 1 sources: The Guardian World | 2026-12-10 | Jim Chalmers announces cuts to infrastructure, NDIS and home battery programs as part of $13bn in Myefo savings | https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings
-  > Treasurer says fighting inflation is ‘primary focus’ as he unveils austere midyear budget that prioritises cuts over additional cost of living assistance Myefo 2026 live updates Get our daily political email , free app or daily news podcast Jim Chalmers will delay infrastructure and defence spending into the 2030s, trim home battery subsidies, and move to further curtail disability support as…
+  > Treasurer says fighting inflation is ‘primary focus’ as he unveils austere midyear budget that prioritises cuts over additional cost of living assistance Myefo…
 - 4.5 | news | 2 sources: New York Times World; France 24 | 2026-12-10 | Sudan RSF chief says three and a half year war isn't his fault | https://www.france24.com/en/sudan-rsf-chief-says-three-and-a-half-year-war-isn-t-his-fault
   > In tonight's programme, the Nobel Peace Prize winner South-Africa's Navi Pillay slammed both the United States and Russia for their "disgraceful" attacks on…
   also: https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html
@@ -36,10 +38,8 @@
   also: https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia?traffic_source=rss
 - 4.0 | news | 1 sources: The Guardian World | 2026-12-10 | Australian court overturns denial of visa for Palestinian woman seeking medical care after Gaza bombing | https://www.theguardian.com/australia-news/2026/dec/11/palestinian-medecins-sans-frontieres-worker-australian-visa-medical-treatment-ntwnfb
   > Decision not to give Médecins Sans Frontières worker visa did not adequately consider her strong reason to go home after treatment, court says Get our breaking…
-- 4.0 | news | 1 sources: New York Times World | 2026-12-10 | U.K. Bans Travel Visas for Eritreans Over Deportation Dispute | https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html
-  > The visa ban is the first that Britain has imposed on an entire country. A cabinet minister said the African nation had refused to take back failed asylum…
 
-## japan (135 stories)
+## japan (137 stories)
 - 7.0 | news | 5 sources: Japan Today; Rolling Stone; The Hollywood Reporter; BBC World +1 | 2026-12-10 | Don McLean, who wrote the masterpiece eulogy 'American Pie,' dies at 81 | https://japantoday.com/category/entertainment/don-mclean-who-wrote-the-masterpiece-eulogy-%27american-pie-%27-dies-at-81
   > Don McLean, the singer-songwriter whose eulogy for the American dream set on the “day the music died” in the song “American Pie” became a nostalgic anthem for generations,…
   also: https://www.rollingstone.com/music/music-news/don-mclean-american-pie-singer-songwriter-dead-obituary-1235673836/ https://www.hollywoodreporter.com/music/music-news/don-mclean-dead-american-pie-singer-1236774294/
@@ -59,7 +59,7 @@
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-02 | Bank of Japan Accounts (November 30) | https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm
   also: https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261120.htm
 
-## markets (118 stories)
+## markets (129 stories)
 - 6.5 | news | 2 sources: CNBC Top News; The Verge | 2026-12-10 | Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling | https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing
   > Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will "retain ownership" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. "Had […]
   also: https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html
@@ -83,10 +83,10 @@
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-10 | As Congress grills Nvidia’s CEO, these lawmakers are estimated to be the biggest owners of the company’s stock | https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832?mod=mw_rss_topstories
   > Some U.S. representatives and senators have holdings worth millions of dollars in the chip company.
 
-## tech (235 stories)
-- 5.5 | news | 2 sources: The Verge; Variety | 2026-12-11 | Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’ | https://variety.com/2026/gaming/news/xbox-responds-big-walk-boycott-game-awards-1236972256/
+## tech (251 stories)
+- 7.0 | news | 3 sources: The Verge; Variety; Al Jazeera | 2026-12-11 | Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’ | https://variety.com/2026/gaming/news/xbox-responds-big-walk-boycott-game-awards-1236972256/
   > Xbox owner Microsoft has responded to a call for a boycott against the company, which was made by a developer behind hit indie game “Big Walk” during an acceptance speech at The Game Awards Thursday. “We respect the right of creators and players to express their views,” a Microsoft spokesperson said in a statement to […]
-  also: https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards
+  also: https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards https://www.aljazeera.com/video/newsfeed/2026/12/11/free-palestine-gaming-award-winner-calls-for-xbox-boycott?traffic_source=rss
 - 5.0 | news | 1 sources: TechCrunch | 2026-12-10 | Nscale’s Anthropic data center on hold as Nvidia’s austerity bites | https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/
   > Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.
 - 5.0 | news | 1 sources: Techmeme | 2026-12-10 | Google Intelligent Eyewear review: good camera, battery life, design, controls, and frames, but app integration needs work and Gemini listening is overeager (Sam Rutherford/Engadget) | https://www.techmeme.com/261210/p25#a261210p25
@@ -229,9 +229,11 @@
 - 1.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-11 | ML Model to Identify Neurological, Respiratory, Voice, and Mood Disorders from Voice Signals | https://arxiv.org/abs/2612.15981
   > Machine learning models offer advancements and streamlining of medical diagnose by providing a cost efficient, noninvasive way to detect and diagnose an individual for Neurological, Respiratory, Voice, and Mood Disorders. This study investigates whether a speech-based model can use acoustic biomarkers in such a way to detect and pre-screen speakers for broad clinical categories. We use the…
 
-## music (137 stories)
+## music (145 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-10 | Black Octopus Sound Midnight Rollers by Imaginate Sound | https://www.kvraudio.com/product/midnight-rollers-by-imaginate-sound-by-black-octopus-sound?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42095
   > Black Octopus Sound and Imaginate Sound have released Midnight Rollers - a collection of Samples and Serum 2 Presets - ideal for Deep, Dark Drum and Bass. What's inside: 100% Royalty Free Sounds. Cleared for: Spotify, Youtube, Soundcloud, Record Label Releases. 1.11 GB Total Size. 678 Total Files. 110 Synth Loops 36 Lead Loops. 25 Key Loops. 20 Arp Loops. 20 Pad Loops. 9 Pluck Loops. 97 Synth One…
+- 6.0 | news | 1 sources: KVR Audio effects news | 2026-12-10 | ivoschi updates MidiBro 2 to v2.3 - AI assistant control via MCP | https://www.kvraudio.com/news/ivoschi-updates-midibro-2-to-v2-3---ai-assistant-control-via-mcp-70504?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70504
+  > ivoschi has updated MidiBro 2 to version 2.3. The update adds an MCP interface, so Claude or ChatGPT/Codex can control the MIDI file browser with plain-language requests. New in MidiBro 2.3 "AI Assistants" tab: connect Claude or ChatGPT/Codex with one click. AI assistants can now: Find hooks, create chords, transform rhythms, split files, set up drum mappings and transpose files into a key. Batch…
 - 5.5 | news | 2 sources: Synth Anatomy; Gearnews | 2026-12-10 | Waldorf Blofeld Orange: the final edition of a modern classic Synthesizer | https://synthanatomy.com/2026/12/waldorf-blofeld-orange-the-final-edition-of-a-modern-classic-synthesizer.html
   > Blofeld Orange: Waldorf bids farewell to its digital Synthesizer—a modern classic—with a final edition for the desktop and keyboard versions. The 2000s were a decade in which virtual analog synthesizers were a major topic. Notable [...] The post Waldorf Blofeld Orange: the final edition of a modern classic Synthesizer appeared first on SYNTH ANATOMY .
   also: https://www.gearnews.com/waldorf-blofeld-final-orange-edition-synth/
@@ -242,11 +244,17 @@
   > NoiseWorks has released VoiceAssist 2.0 , the second major version of its vocal and dialogue editing plug-in. Version 2.0 redesigns the interface, makes the Clean module faster at cleaning up badly recorded audio, and adds a reworked bandwidth extension that restores dull or thin recordings. Redesigned Interface Every module now has its own lane under the waveform, gain change or spectral view of…
   also: https://rekkerd.org/noiseworks-updates-voiceassist-vocal-and-dialogue-editing-plugin-to-v2-0/
 - 5.5 | news | 2 sources: Rekkerd; KVR Audio top stories | 2026-12-10 | Overloud releases Studio Sessions III for REmatrix | https://www.kvraudio.com/news/overloud-releases-studio-sessions-iii-for-rematrix-70495?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70495
-  > Overloud has released Studio Sessions III , a new IR library for its REmatrix convolution reverb. To mark the release, Studio Sessions Free is available at no cost until December 31, 2026. Studio Sessions III The third volume in the Studio Sessions series adds captures from hardware including the Quantec Room Simulator, Eventide H3000 and AMS RMX16. It has 200 impulse responses and 128 presets…
+  > Overloud has released Studio Sessions III , a new IR library for its REmatrix convolution reverb. To mark the release, Studio Sessions Free is available at no…
   also: https://rekkerd.org/overloud-releases-studio-sessions-iii-for-rematrix-brings-back-studio-sessions-free/
 - 5.5 | news | 2 sources: KVR Audio top stories; KVR new plugins & apps | 2026-12-10 | MidiDigger MIDI DIGGER | https://www.kvraudio.com/product/midi-digger-by-mididigger?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42125
   > MIDI Digger is an add-on for Universal Audio's LUNA that turns your own MIDI library into a source of loops. It scans your MIDI files, splits them into…
   also: https://www.kvraudio.com/news/universal-audio-launches-ua-universe-public-beta-for-luna-70497?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70497
+- 5.5 | news | 2 sources: Rekkerd; Bedroom Producers Blog | 2026-12-11 | FREE: Vaults Bell Drifts instrument by The Crow Hill Company | https://rekkerd.org/free-vaults-bell-drifts-instrument-by-the-crow-hill-company/
+  > The Crow Hill Company has introduced its latest Vaults series instrument. Right in time for the holiday season, Bell Drifts delivers a flurry of magical bells.…
+  also: https://bedroomproducersblog.com/2026/12/11/crow-hill-bell-drifts/
+- 5.5 | news | 2 sources: KVR Audio instruments news; KVR new plugins & apps | 2026-12-11 | Amilo Collide | https://www.kvraudio.com/product/collide-by-amilo?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42151
+  > Collide by Amilo is a chord instrument. Pick a key and press one of seven pads: you get a chord that fits. Press the next pad and every voice slides to its new…
+  also: https://www.kvraudio.com/news/amilo-releases-collide---gliding-chord-instrument-70517?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70517
 - 4.5 | news | 2 sources: Rekkerd; KVR Audio top stories | 2026-12-10 | Imaginando releases LUME - free music visualizer | https://www.kvraudio.com/news/imaginando-releases-lume---free-music-visualizer-70496?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70496
   > Imaginando has released LUME , a free music visualizer for macOS and Windows. LUME draws visuals for whatever the computer is playing, from Spotify, a browser…
   also: https://rekkerd.org/free-lume-responsive-music-visualizer-from-imaginando/
@@ -254,12 +262,6 @@
   > Audiomodern Filterstep 2 is the successor to its free rhythmic filter plugin (Mac, Windows, iOS), evolving into a deeper multi-FX processor. Update:…
 - 4.0 | news | 1 sources: KVR Audio top stories | 2026-12-10 | Inphonik releases REP2000 Vintage Digital Reverb - bit-accurate recreation of a 1985 digital reverb | https://www.kvraudio.com/news/inphonik-releases-rep2000-vintage-digital-reverb---bit-accurate-recreation-of-a-1985-digital-reverb-70478?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70478
   > Inphonik has released the REP2000 Vintage Digital Reverb , an effect plug-in that recreates the SRV-2000, a digital reverb unit first launched in 1985. The…
-- 4.0 | news | 1 sources: KVR Audio top stories | 2026-12-09 | NoiseAsh Audio releases Heater 3 - AI-Powered Channel Strip with Neural Analog Modeling | https://www.kvraudio.com/news/noiseash-audio-releases-heater-3---ai-powered-channel-strip-with-neural-analog-modeling-70475?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70475
-  > NoiseAsh Audio has released Heater 3 , a completely reinvented channel strip featuring an intelligent AI Mixing Assistant, advanced Neural Analog Modeling, and…
-- 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-10 | BARI Audio updates Gainbal to v1.4.0 - adds Drumbal for balancing drum kits | https://www.kvraudio.com/news/bari-audio-updates-gainbal-to-v1-4-0---adds-drumbal-for-balancing-drum-kits-70449?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70449
-  > BARI Audio has released Gainbal v1.4.0, an update to its automatic gain-staging plug-in suite for macOS (AU and VST3). The update adds Drumbal, a new plug-in…
-- 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-10 | ACAS Tools releases Snarl Growl Bass Synth and updates free Zen Pan to v1.1 | https://www.kvraudio.com/news/acas-tools-releases-snarl-growl-bass-synth-and-updates-free-zen-pan-to-v1-1-70480?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70480
-  > ACAS Tools has released Snarl , a growl and wobble bass synthesizer for dubstep and riddim. Snarl puts a full growl chain in one instrument. An FM wavetable…
 
 ## culture (110 stories)
 - 3.0 | news | 1 sources: Mashable | 2026-12-10 | NASA has just one working orbiter over Mars. Now what? | https://mashable.com/science/mars-odyssey-orbiter-mission-ends

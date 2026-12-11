@@ -1,10 +1,11 @@
-# music — 2026-12-11 (Tokyo) — 154 items
+# music — 2026-12-11 (Tokyo) — 164 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-10 | D’Orchestra is a FREE sampled Crumar string machine for Windows and macOS | https://bedroomproducersblog.com/2026/12/10/dorchestra-crumar-string-machine/
 - news | Bedroom Producers Blog | 2026-12-10 | Instrument X gets four new solo strings in Dreamtonics’ $249 collection | https://bedroomproducersblog.com/2026/12/10/instrument-x-gets-four-new-solo-strings-in-dreamtonics-249-collection/
 - news | Bedroom Producers Blog | 2026-12-10 | Keyspike is a FREE multiband drum gate and envelope shaper for Windows and macOS | https://bedroomproducersblog.com/2026/12/10/keyspike-drum-shaper/
 - news | Bedroom Producers Blog | 2026-12-10 | DAWJunkie releases DSS-130SE, a FREE Yamaha PSS-130-inspired synth plugin | https://bedroomproducersblog.com/2026/12/10/dawjunkie-dss-130se-2/
+- news | Bedroom Producers Blog | 2026-12-11 | The Crow Hill Company releases Bell Drifts, a FREE Christmas-inspired addition to Vaults | https://bedroomproducersblog.com/2026/12/11/crow-hill-bell-drifts/
 - news | CDM (Create Digital Music) | 2026-12-10 | Remembering La Monte Young – Drone, Repetition, and Inner Being | https://cdm.link/remembering-la-monte-young/
 - news | Gearnews | 2026-12-10 | Waldorf Blofeld Final Orange Edition: Say Goodbye to Blofeld Once Last Time | https://www.gearnews.com/waldorf-blofeld-final-orange-edition-synth/
 - news | Gearnews | 2026-12-10 | beyerdynamic DT-265 Thomann Edition: Affordable Over-Ear Headphones for Any Application | https://www.gearnews.com/beyerdynamic-dt-265-thomann-edition-studio/
@@ -20,8 +21,11 @@
 - news | KVR Audio effects news | 2026-12-10 | BARI Audio updates Gainbal to v1.4.0 - adds Drumbal for balancing drum kits | https://www.kvraudio.com/news/bari-audio-updates-gainbal-to-v1-4-0---adds-drumbal-for-balancing-drum-kits-70449?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70449
 - news | KVR Audio effects news | 2026-12-10 | AcusMagic updates Figura to v1.6.0 - Stage edition with Syphon, Spout and OMT | https://www.kvraudio.com/news/acusmagic-updates-figura-to-v1-6-0---stage-edition-with-syphon-spout-and-omt-70489?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70489
 - news | KVR Audio effects news | 2026-12-10 | Sample Logic Unwrapped Holiday Sale - Up To 84% Off | https://www.kvraudio.com/news/sample-logic-unwrapped-holiday-sale---up-to-84-off-70492?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70492
+- news | KVR Audio effects news | 2026-12-10 | ivoschi updates MidiBro 2 to v2.3 - AI assistant control via MCP | https://www.kvraudio.com/news/ivoschi-updates-midibro-2-to-v2-3---ai-assistant-control-via-mcp-70504?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70504
 - news | KVR Audio effects news | 2026-12-10 | Sbrauser Audio Christmas Sale - 20% Off Plissken - The Modurator | https://www.kvraudio.com/news/sbrauser-audio-christmas-sale---20-off-plissken---the-modurator-70410?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70410
 - news | KVR Audio instruments news | 2026-12-09 | Butterlamp Audio releases Tilichu - Wavetable Synthesizer with built-in AI Designer | https://www.kvraudio.com/news/butterlamp-audio-releases-tilichu---wavetable-synthesizer-with-built-in-ai-designer-70476?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70476
+- news | KVR Audio instruments news | 2026-12-11 | SMAOLAB updates M4L Pop Drummer to v1.7 | https://www.kvraudio.com/news/smaolab-updates-m4l-pop-drummer-to-v1-7-70515?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70515
+- news | KVR Audio instruments news | 2026-12-11 | Amilo releases Collide - Gliding chord instrument | https://www.kvraudio.com/news/amilo-releases-collide---gliding-chord-instrument-70517?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70517
 - news | KVR Audio top stories | 2026-12-09 | NoiseAsh Audio releases Heater 3 - AI-Powered Channel Strip with Neural Analog Modeling | https://www.kvraudio.com/news/noiseash-audio-releases-heater-3---ai-powered-channel-strip-with-neural-analog-modeling-70475?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70475
 - news | KVR Audio top stories | 2026-12-10 | FeelYourSound updates free SongEngine to v1.10.0 - adds new chord optimization features | https://www.kvraudio.com/news/feelyoursound-updates-free-songengine-to-v1-10-0---adds-new-chord-optimization-features-70481?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70481
 - news | KVR Audio top stories | 2026-12-10 | Inphonik releases REP2000 Vintage Digital Reverb - bit-accurate recreation of a 1985 digital reverb | https://www.kvraudio.com/news/inphonik-releases-rep2000-vintage-digital-reverb---bit-accurate-recreation-of-a-1985-digital-reverb-70478?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70478
@@ -97,6 +101,8 @@
 - news | KVR new plugins & apps | 2026-12-11 | HN Sounds MIX POLISH | https://www.kvraudio.com/product/mix-polish-by-hn-sounds?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42148
 - news | KVR new plugins & apps | 2026-12-11 | Afroplug Afroplug FX Collection | https://www.kvraudio.com/product/afroplug-fx-collection-by-afroplug?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42149
 - news | KVR new plugins & apps | 2026-12-11 | SpaceKidLabs ALIAS | https://www.kvraudio.com/product/alias-by-spacekidlabs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42150
+- news | KVR new plugins & apps | 2026-12-11 | Amilo Collide | https://www.kvraudio.com/product/collide-by-amilo?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42151
+- news | KVR new plugins & apps | 2026-12-11 | smaolab M4L Tiny Drummer | https://www.kvraudio.com/product/m4l-tiny-drummer-by-smaolab?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42152
 - news | Music Business Worldwide | 2026-12-10 | LANDR opens Fair Trade AI licensing program to artists on any distributor, offering $10 per-track advances | https://www.musicbusinessworldwide.com/landr-opens-fair-trade-ai-licensing-program-to-artists-on-any-distributor-offering-10-per-track-advances/
 - news | Music Business Worldwide | 2026-12-10 | Latin music party giant BRESH Global hires ex-AEG Presents exec Ian Ruzal-Bron to lead North America and Asia | https://www.musicbusinessworldwide.com/latin-music-party-giant-bresh-global-hires-ex-aeg-presents-exec-ian-ruzal-bron-to-lead-north-america-and-asia/
 - news | Music Business Worldwide | 2026-12-10 | Ellie Goulding drops lawsuit against former managers Ben Mawson and Ed Millett | https://www.musicbusinessworldwide.com/ellie-goulding-drops-lawsuit-against-former-managers-ben-mawson-and-ed-millett/
@@ -115,6 +121,7 @@
 - news | MusicRadar | 2026-12-11 | Ride take us back to the making of their life-affirming shoegaze classic Leave Them All Behind | https://www.musicradar.com/artists/ride-take-us-back-to-the-making-of-their-shoegaze-classic-leave-them-all-behind-simon-gallup-from-the-cure-came-up-to-me-and-said-oh-i-must-stop-copying-your-basslines
 - news | MusicTech | 2026-12-10 | Universal Audio is now letting LUNA users create and share their own custom tools for its flagship DAW | https://musictech.com/news/gear/universal-audio-ua-universe/
 - news | MusicTech | 2026-12-10 | SL Studio, Sfoor Labs’ all-in-one music workspace, launches on iPhone, iPad and Mac | https://musictech.com/news/gear/sl-studio-sfoor-labs/
+- news | MusicTech | 2026-12-11 | The best new music plugins this week, free and paid | https://musictech.com/news/gear/new-plugins-this-week/
 - news | Pitchfork album reviews | 2026-12-11 | Impossible Moose | https://pitchfork.com/reviews/albums/cute-door-impossible-moose/
 - news | Pitchfork album reviews | 2026-12-11 | Furthermore | https://pitchfork.com/reviews/albums/team-dresch-furthermore/
 - news | Pitchfork album reviews | 2026-12-11 | Concern and Simplicity Volume 1: Original Recordings, 1981–1986 | https://pitchfork.com/reviews/albums/lotti-tauber-concern-and-simplicity-volume-1-original-recordings-1981-1986/
@@ -149,6 +156,9 @@
 - news | Rekkerd | 2026-12-11 | Save 77% on Vintage Keys Essentials Bundle by Roland | https://rekkerd.org/roland-vintage-keys-essentials-synthesizer-plugin-bundle-on-sale/
 - news | Rekkerd | 2026-12-11 | Sampleson releases Stretchable infinite sustain cinematic piano | https://rekkerd.org/sampleson-releases-stretchable-infinite-sustain-cinematic-piano/
 - news | Rekkerd | 2026-12-11 | Opaque Sound releases Emeraldz Bundle by mattvalentine | https://rekkerd.org/opaque-sound-releases-emeraldz-bundle-by-mattvalentine/
+- news | Rekkerd | 2026-12-11 | Vir2 Christmas Sale: Save up to 50% on Kontakt sample libraries | https://rekkerd.org/vir2-instruments-kontakt-sample-libraries-sale/
+- news | Rekkerd | 2026-12-11 | Save 70% on Wobbler modulation effect plugin by PSP Audioware | https://rekkerd.org/psp-audioware-wobbler-modulation-effect-plugin-sale/
+- news | Rekkerd | 2026-12-11 | 2026-50 Round-Up: Euclidean arp, handheld game instrument, lofi FX & much more | https://rekkerd.org/2026-50-round-up-euclidean-arp-handheld-game-instrument-lofi-fx-much-more/
 - news | Synth Anatomy | 2026-12-10 | Audiomodern Filterstep 2: free rhythmic filter plugin evolves into a multi-FX | https://synthanatomy.com/2026/12/audiomodern-filterstep-2-0-free-rhythmic-filter-plugin-evolves-into-a-multi-fx.html
 - news | Synth Anatomy | 2026-12-10 | Waldorf Blofeld Orange: the final edition of a modern classic Synthesizer | https://synthanatomy.com/2026/12/waldorf-blofeld-orange-the-final-edition-of-a-modern-classic-synthesizer.html
 - news | Synth Anatomy | 2026-12-10 | Drizzlet Hygrostat: create your own custom Beads texture synth module in your browser | https://synthanatomy.com/2026/12/drizzlet-hygrostat-create-your-own-custom-beads-texture-synth-module-in-your-browser.html

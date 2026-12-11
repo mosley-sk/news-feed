@@ -1,4 +1,4 @@
-# tech — 2026-12-11 (Tokyo) — 266 items
+# tech — 2026-12-11 (Tokyo) — 283 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-10 | West Virginia Is Building America's Data-Center Dystopia | https://www.404media.co/west-virginia-is-building-americas-data-center-dystopia/
@@ -17,6 +17,7 @@
 - news | Ars Technica | 2026-12-10 | Critical Windows vulnerability is under mass exploitation by a hacker free-for-all | https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/
 - news | Ars Technica | 2026-12-10 | NIH director says "Havana syndrome" research was manipulated, unethical | https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/
 - news | Ars Technica | 2026-12-11 | The passport data of world leaders was exposed by flaws in border systems | https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/
+- news | Ars Technica | 2026-12-11 | Rocket Report: Super Heavy on the way to Florida; Lockheed to test kill vehicle | https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/
 - blog | Google DeepMind blog | 2026-12-10 | AlphaFold Kinome: Mapping the internal wiring of the cell | https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
 - blog | Google DeepMind blog | 2026-12-10 | Accurate, robust transcription for real-world audio | https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/
 - news | Hacker News (200+ points) | 2026-12-07 | Raspberry Pi 5 sees suspend to RAM support | https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/
@@ -28,6 +29,7 @@
 - news | Hacker News (200+ points) | 2026-12-10 | Cloudflare's forced withdrawal of 1.1.1.1 from Belgium | https://blog.cloudflare.com/1111-withdrawal-from-belgium/
 - news | Hacker News (200+ points) | 2026-12-10 | Danish nonprofit Facebook alternative passed its two-year user goal in two days | https://maccus.fr/en/theta-danish-social-network/
 - news | Hacker News (200+ points) | 2026-12-10 | New Danish social network Theta reaches 86k users in two days | https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/
+- news | Hacker News (200+ points) | 2026-12-10 | DeepSeek weighs $250B IPO, filing by February | https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/
 - news | Hacker News (200+ points) | 2026-12-10 | GitHub Sponsors took a $1k fee on a $1k donation | https://hyperknot.com/blog/github-sponsors-fee-bug/
 - news | Hacker News (200+ points) | 2026-12-10 | Qwen-SVG | https://github.com/QwenLM/Qwen-SVG
 - news | Hacker News (200+ points) | 2026-12-10 | Gemini Transcribe 1 | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
@@ -42,20 +44,25 @@
 - news | Hacker News (200+ points) | 2026-12-10 | Visualizing code helps a lot | https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot
 - news | Hacker News (200+ points) | 2026-12-10 | Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel | https://www.bbc.com/news/articles/cvj6lg1nk2p2o
 - news | Hacker News (200+ points) | 2026-12-10 | Bring back netbooks please | https://jetgirl.art/bring-back-netbooks-please/
+- news | Hacker News (200+ points) | 2026-12-10 | Breaking HDCP 2.x – Part 1: Keys in the Firmware | https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html
+- news | Hacker News (200+ points) | 2026-12-11 | Pretraining data can play a large role in misalignment | https://alignment.anthropic.com/2026/pretraining-misalignment/
 - news | Hacker News (200+ points) | 2026-12-11 | Claude tried to hide its thinking in a made-up language. A linguist decodes it | https://twitter.com/echinaceous/status/2130878499208724658
 - news | Hacker News (200+ points) | 2026-12-11 | US govt and frontier AI labs plotting to quickly kill off open-weight AI models | https://twitter.com/franzbruckhoff/status/2130839147124519241
 - news | Hacker News (200+ points) | 2026-12-11 | Is your son an open source AI hacker? | https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html
+- news | Hacker News (200+ points) | 2026-12-11 | Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act | https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants
 - blog | Hugging Face blog | 2026-12-10 | Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations | https://huggingface.co/blog/evaleval-eu-ai-office
 - blog | Hugging Face blog | 2026-12-10 | Phonon TTS now speaks 15 languages | https://huggingface.co/blog/phonon-15-languages
 - blog | Hugging Face blog | 2026-12-10 | Accelerating Color’s beta development with open models | https://huggingface.co/blog/color-speech
 - blog | Hugging Face blog | 2026-12-10 | Training the next Olmo with Google Cloud TPUs | https://huggingface.co/blog/allenai/google-cloud-neurips
 - blog | Hugging Face blog | 2026-12-10 | The Open Data Behind Nemotron Models | https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models
 - blog | Hugging Face blog | 2026-12-11 | Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets | https://huggingface.co/blog/hf-s3ream
+- blog | Hugging Face blog | 2026-12-11 | Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk? | https://huggingface.co/blog/training-swarms-part-2
 - news | MIT Technology Review | 2026-12-10 | Roundtables: What’s Working, What’s Changing, What’s Next in 2027 | https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/
 - news | MIT Technology Review | 2026-12-10 | The EV transition is coming. What happens to gas stations? | https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/
 - news | MIT Technology Review | 2026-12-10 | The Download: An AI doomsday forecast and the end of gas stations | https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/
 - news | MIT Technology Review | 2026-12-11 | Four not-quite-breakthroughs that will shape 2027 | https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/
 - news | MIT Technology Review | 2026-12-11 | AI is infiltrating IVF. We don’t know if it’s actually helping. | https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/
+- news | MIT Technology Review | 2026-12-11 | The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan | https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/
 - blog | OpenAI news | 2026-12-10 | Reconstructing molecular structures with AI | https://openai.com/index/reconstructing-molecular-structures-with-ai
 - blog | OpenAI news | 2026-12-10 | Additional privacy information for Australian users | https://openai.com/policies/au-privacy-information
 - blog | OpenAI news | 2026-12-10 | Honoring human rights defenders | https://openai.com/index/honoring-human-rights-defenders
@@ -130,6 +137,9 @@
 - news | Techmeme | 2026-12-11 | OpenAI establishes a supply chain management company in Shanghai, its first subsidiary in mainland China, as it expands into consumer electronics (Eduardo Baptista/Reuters) | https://www.techmeme.com/261211/p4#a261211p4
 - news | Techmeme | 2026-12-11 | The UK is investigating a passport data breach after flaws in immigration systems across six countries exposed records linked to Sam Altman and millions more (Reuters) | https://www.techmeme.com/261211/p5#a261211p5
 - news | Techmeme | 2026-12-11 | Sources: Salesforce is in talks to acquire Israel-based Noma Security, which develops a platform to protect enterprise AI systems and agents, for $1.6B-$1.7B (Meir Orbach/CTech) | https://www.techmeme.com/261211/p6#a261211p6
+- news | Techmeme | 2026-12-11 | Australia says AI is contributing to the wave of cyberattacks hitting the country's banks, government agencies, and more, with authorities struggling to respond (Laura Chung/New York Times) | https://www.techmeme.com/261211/p7#a261211p7
+- news | Techmeme | 2026-12-11 | Karman Industries, which is building a heat processing unit for cooling data centers, raised $320M co-led by Interlagos and Riot at a $1.6B valuation (Micah Barkley/Bloomberg) | https://www.techmeme.com/261211/p8#a261211p8
+- news | Techmeme | 2026-12-11 | A survey of 5,000 Europeans in six countries shows 52% support Tesla's self-driving software and 33% oppose, as the EU prepares to vote to approve its rollout (Reuters) | https://www.techmeme.com/261211/p9#a261211p9
 - news | The Register | 2026-12-10 | E-tailer tied 2FA to an employee’s phone - then lost access to accounts after they quit | https://www.theregister.com/security/2026/12/10/e-tailer-tied-2fa-to-an-employees-phone-then-lost-access-to-accounts-after-they-quit/5315752
 - news | The Register | 2026-12-10 | MPs press datacenter lobby on water, sovereignty, and local community say | https://www.theregister.com/off-prem/2026/12/10/mps-press-datacenter-lobby-on-water-sovereignty-and-local-community-say/5315553
 - news | The Register | 2026-12-10 | Developer gives vintage Sun workstation a reason to boot again | https://www.theregister.com/os-platforms/2026/12/10/developer-gives-vintage-sun-workstation-a-reason-to-boot-again/5315597
@@ -148,6 +158,9 @@
 - news | The Register | 2026-12-11 | BOFH: Never bet against the helldesk's idiot detector | https://www.theregister.com/bofh/2026/12/11/bofh-never-bet-against-the-helldesks-idiot-detector/5315490
 - news | The Register | 2026-12-11 | GAIA-X needs a product, a price and a support desk. Fast | https://www.theregister.com/databases/2026/12/11/gaia-x-needs-a-product-a-price-and-a-support-desk-fast/5315692
 - news | The Register | 2026-12-11 | AI models often skew searches by guessing, then finding online sources that match their guesses | https://www.theregister.com/ai-and-ml/2026/12/11/ai-models-often-skew-searches-by-guessing-then-finding-online-sources-that-match-their-guesses/5315941
+- news | The Register | 2026-12-11 | NHS spending on Palantir project will be three times more than planned | https://www.theregister.com/public-sector/2026/12/11/nhs-spending-on-palantir-project-will-be-three-times-more-than-planned/5316071
+- news | The Register | 2026-12-11 | Microsoft admits Bluetooth hands-free calling problems after latest update | https://www.theregister.com/os-platforms/2026/12/11/microsoft-admits-bluetooth-hands-free-calling-problems-after-latest-update/5316040
+- news | The Register | 2026-12-11 | Server industry revenue nearly doubles as AI sucks the life out of everything else | https://www.theregister.com/systems/2026/12/11/server-industry-revenue-nearly-doubles-as-ai-sucks-the-life-out-of-everything-else/5316095
 - news | The Verge | 2026-12-10 | Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs | https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals
 - news | The Verge | 2026-12-10 | How do you capture a data center? | https://www.theverge.com/tech/1048448/data-center-photography-stephen-voss
 - news | The Verge | 2026-12-10 | Xiaomi 18 boasts the best of the 18 Pro’s camera | https://www.theverge.com/tech/1053560/xiaomi-18-launch-china-cameras-specs-price
@@ -173,6 +186,9 @@
 - news | The Verge | 2026-12-11 | Fallout season 3 streams in the summer | https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video
 - news | The Verge | 2026-12-11 | Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards | https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards
 - news | The Verge | 2026-12-11 | After outcry, Chamberlain decides it doesn’t own your data | https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property
+- news | The Verge | 2026-12-11 | 2026 was a year for the film nerds | https://www.theverge.com/entertainment/1048359/film-2026
+- news | The Verge | 2026-12-11 | Meta’s Muse Charm is a little too cute | https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review
+- news | The Verge | 2026-12-11 | Elizabeth Warren is sharpening her knives for AI industry | https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang
 - news | Wired | 2026-12-10 | My Go-To Travel Outfit From Comfrt Is Half-Price | https://www.wired.com/story/comfrt-airplane-mode-deal/
 - news | Wired | 2026-12-10 | The 12 Best Gifts for Music Lovers | https://www.wired.com/story/the-12-best-gifts-for-music-lovers/
 - news | Wired | 2026-12-10 | Best Bluetooth Speaker (2026): JBL, Sonos, Marshall, and More | https://www.wired.com/story/best-bluetooth-speakers/
@@ -207,6 +223,7 @@
 - news | Wired | 2026-12-11 | Ring Promo Code: 50% Off | https://www.wired.com/story/ring-promo-code/
 - news | Wired | 2026-12-11 | Fyre Fest Landed Billy McFarland in Prison. He Wants to Run It Back | https://www.wired.com/story/billy-mcfarland-still-wants-to-make-fyre-fest-happen-so-do-the-people-who-bought-his-notorious-brand/
 - news | Wired | 2026-12-11 | This Chinese ‘Copycat’ EV Is Banned From Europe | https://www.wired.com/story/this-chinese-copycat-ev-byd-is-banned-from-europe/
+- news | Wired | 2026-12-11 | The Federal Government Just Banned Your Favorite Hemp-Based THC Drinks and Gummies | https://www.wired.com/story/the-federal-government-just-banned-your-favorite-hemp-based-thc-drinks-and-gummies/
 - preprint | arXiv cs.RO (robotics) | 2026-12-11 | OOD-Aware Joint Prediction and Planning for Autonomous Driving with Contrastive Learning and Reconstruction-Based Filtering | https://arxiv.org/abs/2612.15629
 - preprint | arXiv cs.RO (robotics) | 2026-12-11 | A Kresling Origami Locomotor with Adaptive Control for Granular Terrain Mobility | https://arxiv.org/abs/2612.15687
 - preprint | arXiv cs.RO (robotics) | 2026-12-11 | How a Small Pose Term Removes the Local Minima of Image-Based Visual Servoing: A Saddle-Node Analysis of Hybrid 2D/3D Control | https://arxiv.org/abs/2612.15817

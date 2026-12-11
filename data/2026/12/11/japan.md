@@ -1,4 +1,4 @@
-# japan — 2026-12-11 (Tokyo) — 160 items
+# japan — 2026-12-11 (Tokyo) — 163 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-11-12 | Basic Figures on Fails (Oct.) | https://www.boj.or.jp/en/statistics/set/bffail/sjgb2610.pdf
@@ -112,6 +112,8 @@
 - news | Nikkei Asia |  | India's tech hub courts Japanese chip investment at Semicon event | https://asia.nikkei.com/business/tech/semiconductors/india-s-tech-hub-courts-japanese-chip-investment-at-semicon-event
 - news | Nikkei Asia |  | Kazakhstan's plan for a 'new Singapore' slowly takes shape | https://asia.nikkei.com/economy/kazakhstan-s-plan-for-a-new-singapore-slowly-takes-shape2
 - news | Nikkei Asia |  | Japan Tobacco to make takeover bid for Imperial Brands with Marlboro owner | https://asia.nikkei.com/business/business-deals/japan-tobacco-to-make-takeover-bid-for-imperial-brands-with-marlboro-owner
+- news | Nikkei Asia |  | Japan's Takaichi announces $413bn defense budget for next five years | https://asia.nikkei.com/politics/defense/japan-s-takaichi-announces-413bn-defense-budget-for-next-five-years
+- news | Nikkei Asia |  | Indonesia's Agriculture Minister Amran Sulaiman sworn in as new VP | https://asia.nikkei.com/politics/indonesia-s-agriculture-minister-amran-sulaiman-sworn-in-as-new-vp
 - news | The Japan Times | 2026-12-10 | Russia’s clownish ‘transcript’ of a fake U.K.-France phone call isn’t funny | https://www.japantimes.co.jp/commentary/2026/12/10/world/russias-fake-uk-france-phone-call/
 - news | The Japan Times | 2026-12-10 | Tokyo police raid homes of Myanmar protesters | https://www.japantimes.co.jp/news/2026/12/10/japan/crime-legal/myanmar-protesters-tokyo-raid/
 - news | The Japan Times | 2026-12-10 | Undeclared income of wealthy totals ¥110.4 billion in Japan | https://www.japantimes.co.jp/news/2026/12/10/japan/undeclared-income-wealthy/
@@ -157,6 +159,7 @@
 - news | The Japan Times | 2026-12-11 | CDP and Democratic Reform Party to hold reunification talks | https://www.japantimes.co.jp/news/2026/12/11/japan/politics/cdp-drp-reunification-talks/
 - news | The Japan Times | 2026-12-11 | Vikings grind out 10-9 win over Patriots in defensive struggle | https://www.japantimes.co.jp/sports/2026/12/11/more-sports/vikings-hold-off-patriots/
 - news | The Japan Times | 2026-12-11 | Upper House committee likely to reject bill to cut consumption tax | https://www.japantimes.co.jp/news/2026/12/11/japan/politics/tax-bill-voted-down-committee/
+- news | The Japan Times | 2026-12-11 | Japan to spend ¥66.3 trillion on defense over five-year period | https://www.japantimes.co.jp/news/2026/12/11/japan/politics/japan-defense-spending/
 - news | The Japan Times | 2026-12-11 | Parliament set for extension as time runs out for debate on seat-cut bill | https://www.japantimes.co.jp/news/2026/12/11/japan/politics/parliament-extension/
 - news | The Japan Times | 2026-12-11 | Nagoya court awards damages in lawsuit over detained Sri Lankan woman’s death | https://www.japantimes.co.jp/news/2026/12/11/japan/crime-legal/sri-lankan-detainee-death-ruling/
 - news | The Japan Times | 2026-12-11 | Rakuten Securities offers ¥2,000 to some customers affected by recent data breach | https://www.japantimes.co.jp/business/2026/12/11/companies/rakuten-securities-press-conference/

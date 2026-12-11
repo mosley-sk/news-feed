@@ -1,4 +1,4 @@
-# markets — 2026-12-11 (Tokyo) — 122 items
+# markets — 2026-12-11 (Tokyo) — 137 items
 # kind | source | published | title | link
 
 - news | CNBC Economy | 2026-12-10 | Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows | https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html
@@ -29,6 +29,7 @@
 - news | CNBC Top News | 2026-12-10 | Wall Street banks secure contentious capital win as Fed finalizes overhaul | https://www.cnbc.com/2026/12/10/wall-street-banks-secure-contentious-capital-win-as-fed-finalizes-overhaul.html
 - news | CNBC Top News | 2026-12-10 | Oracle shares could mount a comeback as Wall Street gets more comfortable with AI financing plans | https://www.cnbc.com/2026/12/10/oracle-stock-financing-earnings.html
 - news | CNBC Top News | 2026-12-10 | Affirm wins FDIC approval to establish its own bank as Fed raises interest rates | https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html
+- news | CNBC Top News | 2026-12-10 | Unemployment sites hit by cyber attacks should be wake up call: TrustedSec's Hamerstone | https://www.cnbc.com/video/2026/12/10/unemployment-sites-hit-by-cyber-attacks-should-be-wake-up-call-trustedsecs-hamerstone.html
 - news | CNBC Top News | 2026-12-10 | Hackers are getting bolder. I'm buying more of this cybersecurity stock | https://www.cnbc.com/2026/12/10/hackers-are-getting-bolder-im-buying-more-of-this-cybersecurity-stock.html
 - news | CNBC Top News | 2026-12-10 | Here's the inflation breakdown for November 2026 — in one chart | https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html
 - news | CNBC Top News | 2026-12-10 | Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities | https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html
@@ -67,6 +68,13 @@
 - news | CNBC Top News | 2026-12-11 | Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds | https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html
 - news | CNBC Top News | 2026-12-11 | ‘Tis the season for cord adding. Why are some TV viewers plugging back in now? | https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html
 - news | CNBC Top News | 2026-12-11 | Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates | https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html
+- news | CNBC Top News | 2026-12-11 | Last-mile delivery companies gain ground as retailers diversify carriers | https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html
+- news | CNBC Top News | 2026-12-11 | Default risk: Private credit's $107 billion refinancing test looms as interest rates climb | https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html
+- news | CNBC Top News | 2026-12-11 | Airbnb is having a strong 2026. Why JPMorgan sees more gains in the new year | https://www.cnbc.com/2026/12/11/airbnb-jpmorgan-upgrade-2027.html
+- news | CNBC Top News | 2026-12-11 | Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing | https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html
+- news | CNBC Top News | 2026-12-11 | Stocks making the biggest moves premarket: AppLovin, Stitch Fix, RH & more | https://www.cnbc.com/2026/12/11/stocks-moving-the-most-today-live-updates.html
+- news | CNBC Top News | 2026-12-11 | Here are Friday's biggest analyst calls: SpaceX, Tesla, Nvidia, Airbnb, IBM, Costco, Netflix, Uber & more | https://www.cnbc.com/2026/12/11/fridays-biggest-analyst-calls.html
+- news | CNBC Top News | 2026-12-11 | Support for government stock-trading ban and corruption concerns grip post-election America, CNBC survey finds | https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html
 - official | Federal Reserve press releases | 2026-12-10 | Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system | https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm
 - news | MarketWatch Top Stories | 2026-12-10 | ‘I work full-time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover? | https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-10 | ‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do? | https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories
@@ -94,6 +102,8 @@
 - news | MarketWatch Top Stories | 2026-12-11 | Chris Pratt and Katherine Schwarzenegger sell Pacific Palisades mansion for $17 million | https://www.marketwatch.com/story/chris-pratt-and-katherine-schwarzenegger-sell-pacific-palisades-mansion-for-17-million-920d8825?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-11 | The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow | https://www.marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-11 | Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans | https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-11 | A ‘buyers strike’ has gripped Wall Street. Only 29 S&P 500 stocks rose in Thursday’s selloff. | https://www.marketwatch.com/story/a-buyers-strike-has-gripped-wall-street-only-29-s-p-500-stocks-rose-in-thursdays-selloff-938b7a5f?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-11 | Inside Texas’ AI data-center boom: 286 projects and zero customers | https://www.marketwatch.com/story/inside-texas-ai-data-center-boom-286-projects-and-zero-customers-ecbc7855?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-10 | Stock Market Today: Dow Drops 800 Points After November Inflation Remains High | https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-10 | AI Selloff Creates Opportunity in Uranium Stocks | https://www.wsj.com/finance/investing/ai-selloff-creates-opportunity-in-uranium-stocks-d3a83d19?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-10 | The Fed’s New Headache: Cooling a Boom Without Triggering a Bust | https://www.wsj.com/world/the-feds-new-headache-cooling-a-boom-without-triggering-a-bust-b16b5633?mod=rss_markets_main
@@ -123,3 +133,8 @@
 - news | WSJ Markets | 2026-12-11 | What Past CEO Scandals Say About Nvidia’s Future | https://www.wsj.com/finance/stocks/what-past-ceo-scandals-say-about-nvidias-future-57456f3e?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-11 | Alarm Bells are Ringing in the AI Ecosystem | https://www.wsj.com/finance/investing/alarm-bells-are-ringing-in-the-ai-ecosystem-d1746ce1?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-11 | The CEO Is a Total Dork. That’s Good. | https://www.wsj.com/finance/investing/the-ceo-is-a-total-dork-thats-good-264a75b3?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-11 | IBM Offers Investors a Business Case for Quantum Computing | https://www.wsj.com/cio-journal/ibm-offers-investors-a-business-case-for-quantum-computing-6202f9ee?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-11 | Health Care Roundup: Market Talk | https://www.wsj.com/business/health-care-roundup-market-talk-f12760d4?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-11 | Tech, Media & Telecom Roundup: Market Talk | https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-60fff3c9?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-11 | Energy & Utilities Roundup: Market Talk | https://www.wsj.com/business/energy-utilities-roundup-market-talk-802a1ad7?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-11 | Basic Materials Roundup: Market Talk | https://www.wsj.com/business/basic-materials-roundup-market-talk-ee361b00?mod=rss_markets_main
