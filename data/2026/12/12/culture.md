@@ -1,0 +1,40 @@
+# culture — 2026-12-12 (Tokyo) — 37 items
+# kind | source | published | title | link
+
+- news | Mashable | 2026-12-11 | NYT Connections hints today: Meanings for each word for Dec. 11, 2026 | https://mashable.com/entertainment/nyt-connections-hints-meanings-december-11-2026
+- news | Mashable | 2026-12-11 | The Theragun Pro Plus is the best massage gun, and its now on sale for its lowest price of the season: Save $130 | https://mashable.com/life/dec-11-therabody-theragun-pro-plus-massage-gun-deal
+- news | Mashable | 2026-12-11 | The Game Awards 2026 big announcements: The Witcher IV date, new BioShock, and remakes galore | https://mashable.com/entertainment/game-awards-2026-announcements-gta-6-bioshock-witcher-4
+- news | Mashable | 2026-12-11 | This image is not another photo of the moon. Its much more rare. | https://mashable.com/science/bepicolombo-mission-first-mercury-image
+- news | Mashable | 2026-12-11 | The best internet moments of 2026, from moon joy to GTA 6 | https://mashable.com/life/best-internet-moments-2026-gta-6
+- news | Mashable | 2026-12-11 | Vic Michaelis on how Very Important People has changed in Season 4 | https://mashable.com/entertainment/vic-michaelis-very-important-people-season-4-interview
+- news | Mashable | 2026-12-11 | The best laptops of 2026: It was an annoying but still intriguing year for PCs | https://mashable.com/tech/best-laptops-of-2026
+- news | Mashable | 2026-12-11 | This $50 AI-powered PDF editor is still on sale for extended Cyber Monday | https://mashable.com/tech/dec-11-pdnob-pro-pdf-editor-lifetime-subscription
+- news | Mashable | 2026-12-11 | Cyber Monday 2.0: Get a lifetime AcePDF license for just $23.97 | https://mashable.com/tech/dec-11-acepdf-converter-pro-lifetime-license
+- news | Mashable | 2026-12-11 | AdultFriendFinder vs. Feeld: Which is better for couples? | https://mashable.com/life/adultfriendfinder-vs-feeld-for-couples
+- news | Mashable | 2026-12-11 | The Debut review: Julianne Moore becomes an Oscar contender with Jesse Eisenbergs outrageous theater farce | https://mashable.com/entertainment/the-debut-julianne-moore-review
+- news | Mashable | 2026-12-11 | Upgrade your gaming with $240 off the curved 240Hz Alienware QD-OLED monitor on Amazon | https://mashable.com/tech/dec-11-alienware-34-qd-oled-curved-gaming-monitor-deal
+- news | Mashable | 2026-12-11 | How to watch Practical Magic 2: The bewitching sequel is now streaming | https://mashable.com/entertainment/how-to-watch-practical-magic-2
+- news | Mashable | 2026-12-11 | The Skyrover X1 drone combo deal shaves $40 | https://mashable.com/tech/dec-1-skyrover-drone-deal
+- news | Mashable | 2026-12-11 | Daily Show host Michael Kosta takes deep dive into Nicky Hiltons lobster salad controversy | https://mashable.com/entertainment/daily-show-lobster-salad-nicky-hilton
+- news | Mashable | 2026-12-11 | The viral Shark CryoGlow LED mask is $50 off on Amazon | https://mashable.com/life/dec-11-shark-cryoglow-deal
+- news | Mashable | 2026-12-11 | Jimmy Kimmel calls Trump hypocrite for hiring foreign workers at Mar-a-Lago | https://mashable.com/entertainment/jimmy-kimmel-trump
+- news | Mashable | 2026-12-11 | Starbucks just launched a Cinnamoroll collection with reversible plush blind boxes — how to buy | https://mashable.com/life/starbucks-sanrio-cinnamoroll-collection-reversible-plush-how-to-buy
+- news | Mashable | 2026-12-11 | Punch the Monkey has died, and the internet is not OK | https://mashable.com/life/punch-the-monkey-died
+- news | Mashable | 2026-12-11 | Tesla launches Cybercab robotaxi service in Miami | https://mashable.com/tech/tesla-cybercab-miami
+- news | Mashable | 2026-12-11 | Score $100 off the Sonos Beam Gen 2 at Amazon before Christmas | https://mashable.com/tech/dec-11-sonos-beam-gen-2-deal
+- news | Mashable | 2026-12-11 | The new Echo Time is 50% off at Amazon before Christmas. Save $100 now. | https://mashable.com/tech/dec-11-amazon-echo-time-deal
+- news | Mashable | 2026-12-11 | Score Keurigs K-Mini Mate Plus coffee maker at its lowest-ever price at Amazon | https://mashable.com/life/dec-11-keurig-k-mini-mate-plus-coffee-maker-deal
+- news | Polygon | 2026-12-11 | James Cameron signs deal with Skydance to make two 'event-scale' movies | https://www.polygon.com/james-cameron-signs-deal-with-skydance-to-make-two/
+- news | Polygon | 2026-12-11 | Dungeons & Dragons' Best Setting Finally Gets the Spotlight in Official Show's New Season | https://www.polygon.com/dnd-dungeon-masters-new-campaign-baldurs-gate-icewind-dale-astarion-laezel/
+- news | Polygon | 2026-12-11 | Nic Cage’s Unnerving 'Silence of the Lambs' Riff Officially Arrives on Netflix | https://www.polygon.com/longlegs-streaming-netflix-nicolas-cage/
+- news | Polygon | 2026-12-11 | Paramount’s 4-Part Action Fantasy Epic Has One of the Best Seasons in TV History | https://www.polygon.com/legend-of-korra-season-3-best-season-avatar/
+- news | Polygon | 2026-12-11 | 'GTA 6' Fans Should Check Out Florida’s Funniest Crime Thrillers | https://www.polygon.com/gta-6-carl-hiaasen-florida-crime-thriller/
+- news | Polygon | 2026-12-11 | Netflix Officially Reveals New Look at Greta Gerwig's Narnia Movie | https://www.polygon.com/narnia-magicians-nephew-movie-trailer-greta-gerwig-netflix/
+- news | Polygon | 2026-12-11 | The Game Awards Is in Its Sweep Era | https://www.polygon.com/the-game-awards-goty-sweep-gta-6-clair-obscur/
+- news | Polygon | 2026-12-11 | Honkai Star Rail version 4.8 livestream codes | https://www.polygon.com/honkai-star-rail-version-4-8-livestream-codes-redeem/
+- news | Polygon | 2026-12-11 | All Neighbors and favorite gifts in Petit Planet | https://www.polygon.com/petit-planet-all-neighbors-list-best-favorite-gifts/
+- news | Rolling Stone | 2026-12-11 | The 26 Best Hip-Hop Albums of 2026 | https://www.rollingstone.com/music/music-lists/best-hip-hop-albums-2026-1235671778/
+- news | Rolling Stone | 2026-12-11 | ’NSync Felt ‘Lied to’ When Justin Timberlake Went Solo — And More Takeaways From Docuseries | https://www.rollingstone.com/music/music-features/justin-timberlake-britney-spears-takeaways-docu-series-1235671003/
+- news | Rolling Stone | 2026-12-11 | EJ Jones is Reinterpreting Soul Music for Gen Z, One Viral Hit at a Time | https://www.rollingstone.com/music/music-features/ej-jones-soul-singer-interview-new-music-1235670990/
+- news | Rolling Stone | 2026-12-11 | Hear the Weeknd and Justice’s ‘GTA VI’ Song ‘My Only Vice’ Outside of Vice City | https://www.rollingstone.com/music/music-news/the-weeknd-justice-gta-vi-song-my-only-vice-1235674269/
+- news | Rolling Stone | 2026-12-11 | There’s Already a Documentary About the 2026 Blue Wave | https://www.rollingstone.com/politics/politics-features/2026-blue-wave-documentary-1235673730/

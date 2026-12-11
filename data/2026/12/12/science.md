@@ -1,0 +1,44 @@
+# science — 2026-12-12 (Tokyo) — 41 items
+# kind | source | published | title | link
+
+- journal | Nature | 2026-12-11 | Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes | https://www.nature.com/articles/d41586-026-03914-2
+- journal | Nature | 2026-12-11 | The last famous astronaut | https://www.nature.com/articles/d41586-026-03530-0
+- journal | Nature | 2026-12-11 | ‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming | https://www.nature.com/articles/d41586-026-04061-4
+- journal | Nature Communications | 2026-12-11 | Reciprocal dependence between heterochromatic silencing factors promotes pollen germination under heat stress | https://www.nature.com/articles/s41467-026-80446-3
+- journal | Nature Communications | 2026-12-11 | Rptor /mTORC1 controls cortical size and promotes postnatal cell-type-specific neuronal survival | https://www.nature.com/articles/s41467-026-80500-0
+- journal | Nature Communications | 2026-12-11 | Human iPSC models reveal APOE4 -induced microglial remodeling and extracellular vesicle dysregulation in AD pathogenesis | https://www.nature.com/articles/s41467-026-80651-0
+- journal | Nature Communications | 2026-12-11 | Scalable intensification of CO 2 -to-methanol conversion in polymeric membrane reactors | https://www.nature.com/articles/s41467-026-80449-0
+- journal | Nature Communications | 2026-12-11 | Non-perturbative THz nonlinearities unlock symmetry-forbidden harmonic generation | https://www.nature.com/articles/s41467-026-79974-9
+- news | New Scientist | 2026-12-11 | Royal Society winner Kit Chapman on what the alchemists did for science | https://www.newscientist.com/article/2604043-royal-society-winner-kit-chapman-on-what-the-alchemists-did-for-science/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-11 | Negligence or cover up? Solving the mystery of Europe’s missing supernova | https://www.newscientist.com/article/2590719-negligence-or-cover-up-solving-the-mystery-of-europes-missing-supernova/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-11 | Could Dune’s thousand-year religious propaganda programme ever really work? | https://www.newscientist.com/article/2604050-the-real-world-precedents-of-dunes-bene-gesserit-religious-propaganda-programme/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | Phys.org | 2026-12-11 | El Niño remains dangerous, but meteorologists are split on whether it's strongest on record | https://phys.org/news/2026-12-el-nio-dangerous-meteorologists-strongest.html
+- news | Phys.org | 2026-12-11 | In rare cosmic pairing, a white dwarf's companion was likely a brown dwarf from the start | https://phys.org/news/2026-12-rare-cosmic-pairing-white-dwarf.html
+- news | Phys.org | 2026-12-11 | A chemical strategy for controlling magnetic orientation in solid-state materials | https://phys.org/news/2026-12-chemical-strategy-magnetic-solid-state.html
+- news | Phys.org | 2026-12-11 | Mexico's fight against organized crime: Optimal budget balance, but too little funding, study finds | https://phys.org/news/2026-12-mexico-crime-optimal-funding.html
+- news | Phys.org | 2026-12-11 | Rare twin-cyclone phenomenon batters Maldives | https://phys.org/news/2026-12-rare-twin-cyclone-phenomenon-batters.html
+- news | Phys.org | 2026-12-11 | Mini-mRNA made without enzymes could simplify manufacturing for personalized cancer vaccines | https://phys.org/news/2026-12-mini-mrna-enzymes-personalized-cancer.html
+- news | Phys.org | 2026-12-11 | Hungry and burned, Indonesian orangutans start over at rehab center | https://phys.org/news/2026-12-hungry-indonesian-orangutans-rehab-center.html
+- news | Phys.org | 2026-12-11 | New Brazil jaguar reserve secures key wildlife corridor with Bolivia | https://phys.org/news/2026-12-brazil-jaguar-reserve-key-wildlife.html
+- news | Phys.org | 2026-12-11 | Toad versus road: Ecuador court case tests rights of nature | https://phys.org/news/2026-12-toad-road-ecuador-court-case.html
+- news | Phys.org | 2026-12-11 | Where the heat is: Visualizing Osaka's urban heat island | https://phys.org/news/2026-12-visualizing-osaka-urban-island.html
+- news | Phys.org | 2026-12-11 | Diversity and dominance jointly explain how efficiently Danube River zooplankton use resources | https://phys.org/news/2026-12-diversity-dominance-jointly-efficiently-danube.html
+- news | Phys.org | 2026-12-11 | Volunteer community network in Kenya aims to keep schoolchildren and elephants safe on shared landscape | https://phys.org/news/2026-12-volunteer-community-network-kenya-aims.html
+- news | Phys.org | 2026-12-11 | Better way to capture rainwater for your garden | https://phys.org/news/2026-12-capture-rainwater-garden.html
+- news | Phys.org | 2026-12-11 | Ancient burials on Alor Island show tooth removal tradition reached farther into eastern Indonesia than thought | https://phys.org/news/2026-12-ancient-burials-alor-island-tooth.html
+- news | Phys.org | 2026-12-11 | Sodium and chlorine in Ryugu exist as adsorbed species rather than salt | https://phys.org/news/2026-12-sodium-chlorine-ryugu-adsorbed-species.html
+- news | Phys.org | 2026-12-11 | Baby monkey Punch, global internet sensation, dies in Japan | https://phys.org/news/2026-12-baby-monkey-global-internet-sensation.html
+- news | Phys.org | 2026-12-11 | Japanese pickle waste has probiotic effects on broiler chicks | https://phys.org/news/2026-12-japanese-pickle-probiotic-effects-broiler.html
+- news | Phys.org | 2026-12-11 | Lizards prefer to poop seeds in sunny spots, helping light-seeking plants get out of the shade | https://phys.org/news/2026-12-lizards-poop-seeds-sunny.html
+- news | Phys.org | 2026-12-11 | A star crossing a black hole's gas disk may trigger recurring X-ray bursts | https://phys.org/news/2026-12-star-black-hole-gas-disk.html
+- news | Phys.org | 2026-12-11 | Rock patterns on moon reveal hidden history, scientists find | https://phys.org/news/2026-12-patterns-moon-reveal-hidden-history.html
+- news | Phys.org | 2026-12-11 | Juking the stats: A new model examines police misreporting of crimes | https://phys.org/news/2026-12-juking-stats-police-misreporting-crimes.html
+- news | Phys.org | 2026-12-11 | Particle accelerator test points to simpler cooling for future machines | https://phys.org/news/2026-12-particle-simpler-cooling-future-machines.html
+- news | Phys.org | 2026-12-11 | Forget the light bulb moment: Study shows why great ideas are built through trial and error | https://phys.org/news/2026-12-bulb-moment-great-ideas-built.html
+- news | Phys.org | 2026-12-11 | Two-faced 'Janus' gel helps zinc batteries last longer by keeping water where it helps | https://phys.org/news/2026-12-janus-gel-zinc-batteries-longer.html
+- news | ScienceDaily top science | 2026-12-11 | The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour | https://www.sciencedaily.com/releases/2026/12/261210215139.htm
+- news | ScienceDaily top science | 2026-12-11 | Earth may owe its existence to giant magnetic storms on dying stars | https://www.sciencedaily.com/releases/2026/12/261210215145.htm
+- news | ScienceDaily top science | 2026-12-11 | AI beats humans at creative writing but has one surprising weakness | https://www.sciencedaily.com/releases/2026/12/261209235637.htm
+- news | ScienceDaily top science | 2026-12-11 | Cannabis may be ruining your sleep without you even realizing it | https://www.sciencedaily.com/releases/2026/12/261209235648.htm
+- news | ScienceDaily top technology | 2026-12-11 | After eight years in space, two spacecraft make history at Mercury | https://www.sciencedaily.com/releases/2026/12/261210215136.htm
+- news | ScienceDaily top technology | 2026-12-11 | This metal normally needs 1,800°F to restructure. Researchers did it at room temperature | https://www.sciencedaily.com/releases/2026/12/261209060230.htm

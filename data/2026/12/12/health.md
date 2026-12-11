@@ -1,0 +1,40 @@
+# health — 2026-12-12 (Tokyo) — 37 items
+# kind | source | published | title | link
+
+- news | Medical Xpress | 2026-12-11 | Confirmed Ebola cases in Democratic Republic of Congo top 13,000: Authorities | https://medicalxpress.com/news/2026-12-ebola-cases-democratic-republic-congo.html
+- news | Medical Xpress | 2026-12-11 | Altered proteins linked to cognitive decline in Parkinson's disease | https://medicalxpress.com/news/2026-12-proteins-linked-cognitive-decline-parkinson.html
+- news | Medical Xpress | 2026-12-11 | Blood sugar dips often precede higher stress ratings in healthy adults | https://medicalxpress.com/news/2026-12-blood-sugar-dips-higher-stress.html
+- news | Medical Xpress | 2026-12-11 | Could the gut microbiome offer a key to better sleep? | https://medicalxpress.com/news/2026-12-gut-microbiome-key.html
+- news | Medical Xpress | 2026-12-11 | Going keto works well in diabetic mice—with a risk of kidney stones, however | https://medicalxpress.com/news/2026-12-keto-diabetic-mice-kidney-stones.html
+- news | Medical Xpress | 2026-12-11 | Infant distress during mother-baby interaction linked to weaker connectivity in emotion-regulation brain circuits | https://medicalxpress.com/news/2026-12-infant-distress-mother-baby-interaction.html
+- news | Medical Xpress | 2026-12-11 | Study shows how fasting can affect the brain | https://medicalxpress.com/news/2026-12-fasting-affect-brain.html
+- news | Medical Xpress | 2026-12-11 | Placental immune cells offer clues to inflammation in preterm birth | https://medicalxpress.com/news/2026-12-placental-immune-cells-clues-inflammation.html
+- news | Medical Xpress | 2026-12-11 | Inflammation may help explain why depression and cardiovascular disease often occur together | https://medicalxpress.com/news/2026-12-inflammation-depression-cardiovascular-disease.html
+- news | Medical Xpress | 2026-12-11 | Why the desert climate may help control mosquitoes | https://medicalxpress.com/news/2026-12-climate-mosquitoes.html
+- news | Medical Xpress | 2026-12-11 | Blood test may detect colorectal cancer, cut colonoscopies | https://medicalxpress.com/news/2026-12-blood-colorectal-cancer-colonoscopies.html
+- news | Medical Xpress | 2026-12-11 | Heavy drinking and alcohol-related consequences shape college students' identities as drinkers | https://medicalxpress.com/news/2026-12-heavy-alcohol-consequences-college-students.html
+- news | Medical Xpress | 2026-12-11 | Some patients with metastatic breast cancer may stop HER2 therapy after three years without progression | https://medicalxpress.com/news/2026-12-patients-metastatic-breast-cancer-her2.html
+- news | Medical Xpress | 2026-12-11 | A vaccine strategy helps overcome PARP inhibitor resistance in BRCA1/2-mutated breast cancer in mice | https://medicalxpress.com/news/2026-12-vaccine-strategy-parp-inhibitor-resistance.html
+- news | Medical Xpress | 2026-12-11 | Antibody-drug conjugate may be a chemotherapy-free option for certain women with stage 2 HER2+ breast cancer | https://medicalxpress.com/news/2026-12-antibody-drug-conjugate-chemotherapy-free.html
+- news | Medical Xpress | 2026-12-11 | What did Finns die from 200 years ago? Nationwide historical dataset reveals major geographical differences | https://medicalxpress.com/news/2026-12-finns-die-years-nationwide-historical.html
+- news | Medical Xpress | 2026-12-11 | Drinking motives and link to severe alcohol use vary with age | https://medicalxpress.com/news/2026-12-link-severe-alcohol-vary-age.html
+- news | Medical Xpress | 2026-12-11 | Q&A: What we know about SARS-CoV-2 variant PJ.2.1 | https://medicalxpress.com/news/2026-12-qa-sars-cov-variant-pj21.html
+- news | Medical Xpress | 2026-12-11 | Slowly digestible diet helps reduce muscle loss in mice with kidney dysfunction | https://medicalxpress.com/news/2026-12-slowly-digestible-diet-muscle-loss.html
+- news | Medical Xpress | 2026-12-11 | Immune system attacks beneficial gut bacteria in IBD patients | https://medicalxpress.com/news/2026-12-immune-beneficial-gut-bacteria-ibd.html
+- news | Medical Xpress | 2026-12-11 | U.S. teens continue to abstain from drug use at historically high levels, annual survey finds | https://medicalxpress.com/news/2026-12-teens-abstain-drug-historically-high.html
+- journal | Nature Medicine | 2026-12-11 | Author Correction: Immune impacts of fire smoke exposure | https://www.nature.com/articles/s41591-026-04840-6
+- journal | Nature Medicine | 2026-12-11 | Accuracy and clinical utility of near-point-of-care blood tests for predicting incident tuberculosis in exposed contacts in high-burden settings | https://www.nature.com/articles/s41591-026-04766-z
+- news | STAT News | 2026-12-11 | Scientists are plotting a post-Trump comeback. Can they agree on their own ‘Project 2029’? | https://www.statnews.com/2026/12/11/project-2029-science-policy-reform-plan-under-development/?utm_campaign=rss
+- news | STAT News | 2026-12-11 | Opinion: Proposed changes to hypermobile Ehlers-Danlos syndrome diagnosis are another slap in the face to patients | https://www.statnews.com/2026/12/11/hypermobile-ehlers-danlos-syndrome-heds-rename-research-advocacy/?utm_campaign=rss
+- news | STAT News | 2026-12-11 | Opinion: The EPA is abdicating its responsibility to protect children from toxic exposures | https://www.statnews.com/2026/12/11/epa-childrens-health-parents-pollution-policy/?utm_campaign=rss
+- news | STAT News | 2026-12-11 | STAT+: Average health care CEO pay jumps 19% as execs take home a collective $4.3 billion | https://www.statnews.com/2026/12/11/health-care-affordability-ceo-compensation-tops-4-billion-dollars/?utm_campaign=rss
+- news | STAT News | 2026-12-11 | The new villain in GTA 6 is health care | https://www.statnews.com/2026/12/11/gta-6-social-commentary-health-care-status-report-alex-hogan/?utm_campaign=rss
+- news | STAT News | 2026-12-11 | STAT+: Niroda Therapeutics launches with $195 million to rival Vertex’s Journavx with new pain drugs | https://www.statnews.com/2026/12/11/niroda-therapeutics-non-opioid-pain-drugs-rival-vertex-journavx/?utm_campaign=rss
+- news | STAT News | 2026-12-11 | CMS delays consequential rule on trans youth care | https://www.statnews.com/2026/12/11/health-news-cms-delays-consequential-medicaid-rule-on-trans-youth-care/?utm_campaign=rss
+- news | STAT News | 2026-12-11 | A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future | https://www.statnews.com/2026/12/11/novartis-ceo-vas-narasimhan-interview-readout-loud-podcast/?utm_campaign=rss
+- news | STAT News | 2026-12-11 | STAT+: Pharmalittle: We’re reading about U.K. pharma rebates, Novo Nordisk leadership changes, and more | https://www.statnews.com/pharmalot/2026/12/11/uk-pharma-rebates-novo-nordisk-leadership-changes/?utm_campaign=rss
+- news | STAT News | 2026-12-11 | STAT+: Up and down the ladder: The latest comings and goings | https://www.statnews.com/pharmalot/2026/12/11/pharma-biotech-up-down-the-ladder-jobs/?utm_campaign=rss
+- news | ScienceDaily top health | 2026-12-11 | This simple weekly habit is linked to up to 67% lower dementia risk | https://www.sciencedaily.com/releases/2026/12/261209060303.htm
+- news | ScienceDaily top health | 2026-12-11 | A seemingly obvious way to reverse cognitive decline just failed a major test | https://www.sciencedaily.com/releases/2026/12/261209060246.htm
+- news | ScienceDaily top health | 2026-12-11 | A simple pill could dramatically improve recovery after a stroke | https://www.sciencedaily.com/releases/2026/12/261209060232.htm
+- news | ScienceDaily top health | 2026-12-11 | Intermittent fasting completely reverses diabetes in mice, even on a high-fat diet | https://www.sciencedaily.com/releases/2026/12/261209060235.htm
