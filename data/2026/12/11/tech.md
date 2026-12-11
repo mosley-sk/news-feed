@@ -1,4 +1,4 @@
-# tech — 2026-12-11 (Tokyo) — 134 items
+# tech — 2026-12-11 (Tokyo) — 146 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-10 | West Virginia Is Building America's Data-Center Dystopia | https://www.404media.co/west-virginia-is-building-americas-data-center-dystopia/
@@ -28,9 +28,12 @@
 - news | Hacker News (200+ points) | 2026-12-10 | GitHub Sponsors took a $1k fee on a $1k donation | https://hyperknot.com/blog/github-sponsors-fee-bug/
 - news | Hacker News (200+ points) | 2026-12-10 | Qwen-SVG | https://github.com/QwenLM/Qwen-SVG
 - news | Hacker News (200+ points) | 2026-12-10 | Gemini Transcribe 1 | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
+- news | Hacker News (200+ points) | 2026-12-10 | Private equity is making pet care worse, vets and owners say | https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care
 - news | Hacker News (200+ points) | 2026-12-10 | DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO | https://maccus.fr/en/deepseek-ipo-250-billion/
 - news | Hacker News (200+ points) | 2026-12-10 | Worst. Car Rental. Ever. | http://blog.rongarret.info/2026/12/worst-car-rental-ever.html
+- news | Hacker News (200+ points) | 2026-12-10 | Attention really is all you need | https://nickalexander.org/attention-really-is-all-you-need.html
 - news | Hacker News (200+ points) | 2026-12-10 | GitLab Pushes a Prompt Injection to Every Instance | https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/
+- news | Hacker News (200+ points) | 2026-12-10 | Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel | https://www.bbc.com/news/articles/cvj6lg1nk2p2o
 - blog | Hugging Face blog | 2026-12-10 | Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations | https://huggingface.co/blog/evaleval-eu-ai-office
 - blog | Hugging Face blog | 2026-12-10 | Phonon TTS now speaks 15 languages | https://huggingface.co/blog/phonon-15-languages
 - blog | Hugging Face blog | 2026-12-10 | Accelerating Color’s beta development with open models | https://huggingface.co/blog/color-speech
@@ -43,6 +46,8 @@
 - blog | OpenAI news | 2026-12-10 | Additional privacy information for Australian users | https://openai.com/policies/au-privacy-information
 - blog | OpenAI news | 2026-12-10 | Honoring human rights defenders | https://openai.com/index/honoring-human-rights-defenders
 - blog | OpenAI news | 2026-12-10 | Investing in San Francisco | https://openai.com/index/investing-in-san-francisco-housing
+- blog | Simon Willison | 2026-12-10 | sqlite-utils 4.3 | https://simonwillison.net/2026/Dec/10/sqlite-utils/
+- blog | Simon Willison | 2026-12-10 | sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) | https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/
 - news | TechCrunch | 2026-12-10 | Palantir alums hit $1.35B valuation betting on what AI coding tools miss | https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/
 - news | TechCrunch | 2026-12-10 | Uber launches EV charging features to get more drivers to go electric | https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/
 - news | TechCrunch | 2026-12-10 | Government immigration systems around the world exposed millions of people’s passports and travel data | https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/
@@ -61,6 +66,8 @@
 - news | TechCrunch | 2026-12-10 | Here is Jensen Huang’s plan to stop Nvidia chip diversion | https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/
 - news | TechCrunch | 2026-12-10 | Rocket Money promised subscription savings. Now it’s paying $27.5M to settle FTC claims | https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/
 - news | TechCrunch | 2026-12-10 | Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman | https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/
+- news | TechCrunch | 2026-12-10 | StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4 | https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/
+- news | TechCrunch | 2026-12-10 | It shouldn’t be this easy to launch an online smear campaign | https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/
 - news | Techmeme | 2026-12-10 | Jensen Huang is set to appear before the House Permanent Select Committee on Intelligence for a closed-door hearing on Thursday, his third hearing in two weeks (David McCabe/New York Times) | https://www.techmeme.com/261210/p14#a261210p14
 - news | Techmeme | 2026-12-10 | A look at the NSA's history with encryption after the agency's AI warnings; companies should look past the NSA's advice to the options cryptographers trust most (Christopher Soghoian) | https://www.techmeme.com/261210/p15#a261210p15
 - news | Techmeme | 2026-12-10 | Amazon SVP Panos Panay says the company plans "a whole slew of new devices" over the coming years, including a push into mobile AI gadgets "for sure" in 2027 (Mark Gurman/Bloomberg) | https://www.techmeme.com/261210/p16#a261210p16
@@ -94,6 +101,7 @@
 - news | Techmeme | 2026-12-10 | AI agent Instinct launches its own app and expands to Android; CEO says it will stay free as costs fall, and its deals could take up to 20%-30% per transaction (Bloomberg) | https://www.techmeme.com/261210/p49#a261210p49
 - news | Techmeme | 2026-12-10 | Rogo, which makes AI tools for investment banks, raised a $400M Series E at a $3.75B valuation, says annual recurring revenue grew ~6x since January to $100M+ (Julie Bort/TechCrunch) | https://www.techmeme.com/261210/p50#a261210p50
 - news | Techmeme | 2026-12-10 | At a hearing, Trump's cyber director nominee Kirsten Davies endorsed a reporting requirement for rogue AI incidents, refused to call January 6 an attack, more (Eric Geller/Cybersecurity Dive) | https://www.techmeme.com/261210/p51#a261210p51
+- news | Techmeme | 2026-12-10 | OpenAI hires longtime Uber marketing exec Georgie Jeffreys as CMO, reporting to corporate affairs chief Jill Hazelbaker, who joined from Uber in early December (Mark Stenberg/Adweek) | https://www.techmeme.com/261210/p52#a261210p52
 - news | The Register | 2026-12-10 | E-tailer tied 2FA to an employee’s phone - then lost access to accounts after they quit | https://www.theregister.com/security/2026/12/10/e-tailer-tied-2fa-to-an-employees-phone-then-lost-access-to-accounts-after-they-quit/5315752
 - news | The Register | 2026-12-10 | MPs press datacenter lobby on water, sovereignty, and local community say | https://www.theregister.com/off-prem/2026/12/10/mps-press-datacenter-lobby-on-water-sovereignty-and-local-community-say/5315553
 - news | The Register | 2026-12-10 | Developer gives vintage Sun workstation a reason to boot again | https://www.theregister.com/os-platforms/2026/12/10/developer-gives-vintage-sun-workstation-a-reason-to-boot-again/5315597
@@ -103,6 +111,8 @@
 - news | The Register | 2026-12-10 | Cisco Secure Email Gateway remote code execution vuln under active exploit, says CISA | https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861
 - news | The Register | 2026-12-10 | iFixit serves up scads of manuals so you can repair everything from coffee machines to vacuums | https://www.theregister.com/offbeat/2026/12/10/ifixit-serves-up-scads-of-manuals-so-you-can-repair-everything-from-coffee-machines-to-vacuums/5315907
 - news | The Register | 2026-12-10 | Cloudflare to ditch Belgian DNS service rather than play copyright cop | https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913
+- news | The Register | 2026-12-10 | Pour one out for TensorFlow as Google stops working on its groundbreaking ML library | https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937
+- news | The Register | 2026-12-10 | Acorn Computers co-founder Chris Curry ushered in the Arm processor | https://www.theregister.com/systems/2026/12/10/acorn-computers-co-founder-chris-curry-ushered-in-the-arm-processor/5315952
 - news | The Verge | 2026-12-10 | Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs | https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals
 - news | The Verge | 2026-12-10 | How do you capture a data center? | https://www.theverge.com/tech/1048448/data-center-photography-stephen-voss
 - news | The Verge | 2026-12-10 | Xiaomi 18 boasts the best of the 18 Pro’s camera | https://www.theverge.com/tech/1053560/xiaomi-18-launch-china-cameras-specs-price
@@ -135,3 +145,5 @@
 - news | Wired | 2026-12-10 | Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans | https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/
 - news | Wired | 2026-12-10 | Is Nvidia Too Big to Fail? | https://www.wired.com/story/uncanny-valley-podcast-is-nvidia-too-big-to-fail/
 - news | Wired | 2026-12-10 | The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model | https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/
+- news | Wired | 2026-12-10 | Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee | https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/
+- news | Wired | 2026-12-11 | The Nvidia Scandal Is Derailing the Debate Over US Chip Controls on China | https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/

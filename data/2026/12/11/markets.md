@@ -1,4 +1,4 @@
-# markets — 2026-12-11 (Tokyo) — 82 items
+# markets — 2026-12-11 (Tokyo) — 90 items
 # kind | source | published | title | link
 
 - news | CNBC Economy | 2026-12-10 | Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows | https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html
@@ -45,8 +45,13 @@
 - news | CNBC Top News | 2026-12-10 | Defense act containing chip export controls fails to advance in House vote | https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html
 - news | CNBC Top News | 2026-12-10 | Skydance strikes exclusive partnership with James Cameron’s Lightstorm | https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html
 - news | CNBC Top News | 2026-12-10 | Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu | https://www.cnbc.com/2026/12/10/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu.html
+- news | CNBC Top News | 2026-12-10 | A rapid-fire update on all 32 stocks in our portfolio — including 8 to buy now | https://www.cnbc.com/investingclub/2026/12/10/an-update-on-all-32-stocks-in-our-portfolio-including-8-to-buy-now.html
 - news | CNBC Top News | 2026-12-10 | Michigan auto industry under pressure from China, Southern states | https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html
 - news | CNBC Top News | 2026-12-10 | Trump cyber director nominee Kirsten Davies says threat level greatest in 'history' | https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html
+- news | CNBC Top News | 2026-12-10 | White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing | https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html
+- news | CNBC Top News | 2026-12-10 | Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity | https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html
+- news | CNBC Top News | 2026-12-10 | Cramer's lightning round: Buy Nextpower | https://www.cnbc.com/2026/12/10/cramers-lightning-round-buy-nextpower.html
+- news | CNBC Top News | 2026-12-11 | S&P 500 futures are flat after Thursday’s broad sell-off rocks major indexes: Live updates | https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html
 - official | Federal Reserve press releases | 2026-12-10 | Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system | https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm
 - news | MarketWatch Top Stories | 2026-12-10 | ‘I work full-time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover? | https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-10 | ‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do? | https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories
@@ -67,6 +72,8 @@
 - news | MarketWatch Top Stories | 2026-12-10 | Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so. | https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-10 | Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return | https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-10 | Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal? | https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-10 | Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out | https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-11 | GameStop’s stock drops 13% after the company floats more than double its share count | https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-10 | Stock Market Today: Dow Drops 800 Points After November Inflation Remains High | https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-10 | AI Selloff Creates Opportunity in Uranium Stocks | https://www.wsj.com/finance/investing/ai-selloff-creates-opportunity-in-uranium-stocks-d3a83d19?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-10 | The Fed’s New Headache: Cooling a Boom Without Triggering a Bust | https://www.wsj.com/world/the-feds-new-headache-cooling-a-boom-without-triggering-a-bust-b16b5633?mod=rss_markets_main
@@ -83,3 +90,4 @@
 - news | WSJ Markets | 2026-12-10 | Nscale’s Data-Center Pause Sparks AI Selloff | https://www.wsj.com/finance/stocks/nscales-data-center-pause-sparks-ai-selloff-f60cd0c3?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-10 | Wall Street Fears Market Rally Will Be Collateral Damage in Fed’s Inflation Fight | https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-10 | U.S. Stocks Slide on Inflation, Nvidia, AI Funding Fears | https://www.wsj.com/finance/investing/u-s-stocks-slide-on-inflation-nvidia-ai-funding-fears-b29dcc33?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-11 | Fintech Company Plaid Plans Long-Awaited IPO Next Year | https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e?mod=rss_markets_main

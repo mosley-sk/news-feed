@@ -1,4 +1,4 @@
-# japan — 2026-12-11 (Tokyo) — 54 items
+# japan — 2026-12-11 (Tokyo) — 58 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-10 | North Korea performs ballistic missile tests for 2nd consecutive day | https://japantoday.com/category/world/north-korea-launches-an-unidentified-projectile-toward-the-sea-seoul-says
@@ -27,6 +27,7 @@
 - news | Japan Today | 2026-12-10 | Websites of Japan opposition party, tax agency hit by cyberattacks | https://japantoday.com/category/politics/websites-of-japan-opposition-party-tax-agency-hit-by-cyberattacks
 - news | Japan Today | 2026-12-10 | Don McLean, who wrote the masterpiece eulogy 'American Pie,' dies at 81 | https://japantoday.com/category/entertainment/don-mclean-who-wrote-the-masterpiece-eulogy-%27american-pie-%27-dies-at-81
 - news | Japan Today | 2026-12-10 | Ex-SDF member gets 11 years for stabbing woman who spurned him | https://japantoday.com/category/crime/ex-member-of-japan%27s-armed-forces-gets-11-years-over-2025-stabbing
+- news | Japan Today | 2026-12-10 | Bournemouth made to wait for Europa League last-16 place; Milan cruises | https://japantoday.com/category/sports/bournemouth-made-to-wait-for-europa-league-last-16-place-milan-cruise
 - news | Nikkei Asia |  | US Congress crafts chip bills while keeping up the heat on Nvidia's Huang | https://asia.nikkei.com/business/technology/artificial-intelligence/us-congress-crafts-chip-bills-while-keeping-up-the-heat-on-nvidia-s-huang
 - news | Nikkei Asia |  | China says domestic demand, employment are top 2027 priorities | https://asia.nikkei.com/economy/china-says-domestic-demand-employment-are-top-2027-priorities
 - news | Nikkei Asia |  | Mitsui Fudosan to launch quantum industry networking hub in Tokyo | https://asia.nikkei.com/business/markets/property/mitsui-fudosan-to-launch-quantum-industry-networking-hub-in-tokyo
@@ -44,6 +45,8 @@
 - news | Nikkei Asia |  | Japan's online marketplace Mercari rides global anime boom | https://asia.nikkei.com/business/retail/japan-s-online-marketplace-mercari-rides-global-anime-boom
 - news | Nikkei Asia |  | Bangladesh slashes red tape to capitalize on freelancing boom | https://asia.nikkei.com/spotlight/policy-asia/bangladesh-slashes-red-tape-to-capitalize-on-freelancing-boom
 - news | Nikkei Asia |  | Murata turns tiny capacitors into big profits for latest bet on AI | https://asia.nikkei.com/spotlight/supply-chain/murata-turns-tiny-capacitors-into-big-profits-for-latest-bet-on-ai
+- news | Nikkei Asia |  | Nvidia's Huang unveils chip sales overhaul amid congressional pressure | https://asia.nikkei.com/business/tech/semiconductors/nvidia-s-huang-unveils-chip-sales-overhaul-amid-congressional-pressure
+- news | Nikkei Asia |  | Japan eyes new EV tax starting at around $25 a year | https://asia.nikkei.com/business/automobiles/electric-vehicles/japan-eyes-new-ev-tax-starting-at-around-25-a-year
 - news | The Japan Times | 2026-12-10 | Russia’s clownish ‘transcript’ of a fake U.K.-France phone call isn’t funny | https://www.japantimes.co.jp/commentary/2026/12/10/world/russias-fake-uk-france-phone-call/
 - news | The Japan Times | 2026-12-10 | Tokyo police raid homes of Myanmar protesters | https://www.japantimes.co.jp/news/2026/12/10/japan/crime-legal/myanmar-protesters-tokyo-raid/
 - news | The Japan Times | 2026-12-10 | Undeclared income of wealthy totals ¥110.4 billion in Japan | https://www.japantimes.co.jp/news/2026/12/10/japan/undeclared-income-wealthy/
@@ -55,3 +58,4 @@
 - news | The Japan Times | 2026-12-10 | Costa Rica’s famed blue zone is losing its longevity | https://www.japantimes.co.jp/news/2026/12/10/world/science-health/costa-rica-blue-zone-dwindle/
 - news | The Japan Times | 2026-12-10 | Japan’s same-sex marriage advocates pin hopes on Supreme Court | https://www.japantimes.co.jp/news/2026/12/10/japan/society/japan-same-sex-marriage-hopes/
 - news | The Japan Times | 2026-12-10 | Putin doubles down on Ukraine war aims as Russians ask when it will end | https://www.japantimes.co.jp/news/2026/12/10/world/russia-ukraine-war-aims/
+- news | The Japan Times | 2026-12-10 | Israel’s Eisenkot unseats Netanyahu as PM after hard-fought vote | https://www.japantimes.co.jp/news/2026/12/11/world/politics/eisenkot-unseats-netanyahu/

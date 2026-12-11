@@ -1,4 +1,4 @@
-# world — 2026-12-11 (Tokyo) — 202 items
+# world — 2026-12-11 (Tokyo) — 216 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-10 | Nvidia cuts Jensen Huang’s salary to $1: How will he get by? | https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by?traffic_source=rss
@@ -57,8 +57,13 @@
 - news | Al Jazeera | 2026-12-10 | Gadi Eisenkot sworn in as Israel’s next prime minister | https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss
 - news | Al Jazeera | 2026-12-10 | Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize | https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss
 - news | Al Jazeera | 2026-12-10 | Why is the UK blocking visitor visas for Eritreans? | https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | Can Brazil’s ‘panda bonds’ in China undercut the US dollar? | https://www.aljazeera.com/news/2026/12/10/can-brazils-panda-bonds-in-china-undercut-the-us-dollar?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | Trump awarded honorary FBI agent title despite felony convictions | https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_trump-awarded-honorary-fbi-agent-title-101226?traffic_source=rss
+- news | Al Jazeera | 2026-12-10 | Raging floods deluge parts of northeast Afghanistan | https://www.aljazeera.com/video/newsfeed/2026/12/10/raging-floods-deluge-parts-of-northeast-afghanistan?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Iran war live: Tehran closes some schools to save energy as shortages hit | https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss
 - news | BBC Asia | 2026-12-10 | As Canada welcomes Indian PM Modi, Sikh activists say they feel abandoned | https://www.bbc.co.uk/news/articles/cry8623g8208o?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-10 | Huang says Nvidia will overhaul chip sales model amid smuggling concerns | https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss
+- news | BBC Asia | 2026-12-10 | 'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef | https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-10 | Militarised and fractured: 20 years of Mexico's drug war | https://www.bbc.co.uk/news/articles/ck4gn8yd39qpo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-10 | Elephants join search for Indian tiger on the loose for six days | https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-10 | Bodies fed to crocodiles by Ecuadorean drug gang, say officials | https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss
@@ -76,6 +81,7 @@
 - news | BBC World | 2026-12-10 | AI firms want Australia to change copyright laws - artists are crying foul | https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-10 | Buyer of Princess Diana's $5.8m 'revenge dress' revealed | https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-10 | Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote | https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-10 | Looking back at the career of American Pie singer Don McLean | https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-10 | What role did ChatGPT play in Canadian school shooting? | https://www.dw.com/en/what-role-did-chatgpt-play-in-canadian-school-shooting/a-80184856?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-10 | How Russia's war against Ukraine is changing life in Kaliningrad | https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-10 | EU reaches key agreement on digital euro | https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-world-4025-rdf
@@ -131,6 +137,7 @@
 - news | France 24 | 2026-12-10 | Nvidia unveils AI chip supply overhaul to stop China diversion | https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion
 - news | France 24 | 2026-12-10 | Nvidia case a 'counterintelligence catastrophe': US lawmaker | https://www.france24.com/en/nvidia-case-a-counterintelligence-catastrophe-us-lawmaker
 - news | France 24 | 2026-12-10 | 'A sense of pride in Blackness and a sense of common purpose among Black people on the rise' | https://www.france24.com/en/tv-shows/spotlight/20261210-a-sense-of-pride-in-blackness-and-a-sense-of-common-purpose-among-black-people-on-the-rise
+- news | France 24 | 2026-12-10 | Lisnard casts himself as ‘antidote to extremes’ in French presidential race | https://www.france24.com/en/europe/20261210-lisnard-casts-himself-as-antidote-to-extremes-in-french-presidential-race
 - news | NPR World | 2026-12-09 | The world's billionaires are getting richer. What does that mean for everyone else? | https://www.npr.org/2026/12/09/nx-s1-6069618/global-billionaires-wealth-ubs-report-2026
 - news | NPR World | 2026-12-10 | Why Princess Diana's beloved revenge dress sold for $7.2 million | https://www.npr.org/2026/12/10/nx-s1-6070767/princess-diana-revenge-dress-auction-sothebys
 - news | NPR World | 2026-12-10 | What to know about Israel's new government | https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government
@@ -164,6 +171,9 @@
 - news | New York Times World | 2026-12-10 | Netanyahu Is No Longer Israel’s Leader. His Campaign to Return Has Already Started. | https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/netanyahu-israel-prime-minister
 - news | New York Times World | 2026-12-10 | Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister | https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html
 - news | New York Times World | 2026-12-10 | Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term | https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html
+- news | New York Times World | 2026-12-10 | Itamar Ben-Gvir pulled Israel to the far right. He’s out, but his influence lingers. | https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/itamar-ben-gvir-pulled-israel-to-the-far-right-hes-out-but-his-influence-lingers
+- news | New York Times World | 2026-12-10 | Thomas Markle Sr. Pleads Not Guilty in Child Sex Abuse Material Case | https://www.nytimes.com/2026/12/10/us/meghan-markle-father-child-sexual-abuse-hearing.html
+- news | New York Times World | 2026-12-10 | Palestinians React to New Israeli Government and Netanyahu’s Ouster | https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html
 - news | The Economist: The world this week | 2026-12-10 | Cartoon: Donald Trump’s ballroom | https://www.economist.com/the-world-this-week/2026/12/10/cartoon-donald-trumps-ballroom
 - news | The Economist: The world this week | 2026-12-10 | Business | https://www.economist.com/the-world-this-week/2026/12/10/business
 - news | The Economist: The world this week | 2026-12-10 | Politics | https://www.economist.com/the-world-this-week/2026/12/10/politics
@@ -197,9 +207,13 @@
 - news | The Guardian World | 2026-12-10 | Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu | https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu
 - news | The Guardian World | 2026-12-10 | Jim Chalmers announces cuts to infrastructure, NDIS and home battery programs as part of $13bn in Myefo savings | https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings
 - news | The Guardian World | 2026-12-10 | Thomas Markle, Meghan’s father, pleads not guilty to child sexual abuse material charges | https://www.theguardian.com/us-news/2026/dec/10/thomas-markle-meghan-plea
+- news | The Guardian World | 2026-12-10 | Australian attorney general’s department hit by cyber-attack as Woolworths remains offline | https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline
 - official | UN News | 2026-12-10 | Myanmar: Families turn to opium cultivation as poverty and displacement deepen | https://news.un.org/feed/view/en/story/2026/12/1168973
 - official | UN News | 2026-12-10 | ‘Stand with children’: UNICEF launches $7.63 billion appeal for 2027 | https://news.un.org/feed/view/en/story/2026/12/1168972
 - official | UN News | 2026-12-10 | ‘You can be anyone you want to be’: Forced to marry at 14, Malawian woman reclaims her future | https://news.un.org/feed/view/en/story/2026/12/1168960
 - official | UN News | 2026-12-10 | South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties | https://news.un.org/feed/view/en/story/2026/12/1168980
 - official | UN News | 2026-12-10 | ‘A minister of water without water’: UN conference closes with call for action, not just talk | https://news.un.org/feed/view/en/story/2026/12/1168977
 - official | UN News | 2026-12-10 | Security Council LIVE: Afghanistan in the spotlight | https://news.un.org/feed/view/en/story/2026/12/1168975
+- official | UN News | 2026-12-10 | ‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief | https://news.un.org/feed/view/en/story/2026/12/1168983
+- official | UN News | 2026-12-10 | Genocide prevention needs greater investment as new risks emerge, UN adviser warns | https://news.un.org/feed/view/en/story/2026/12/1168982
+- official | UN News | 2026-12-10 | World News in Brief: Deadly floods in Gaza, Human Rights under attack, and famine risk in Yemen | https://news.un.org/feed/view/en/story/2026/12/1168981
