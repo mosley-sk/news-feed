@@ -1,4 +1,4 @@
-# japan — 2026-12-11 (Tokyo) — 79 items
+# japan — 2026-12-11 (Tokyo) — 82 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-10 | North Korea performs ballistic missile tests for 2nd consecutive day | https://japantoday.com/category/world/north-korea-launches-an-unidentified-projectile-toward-the-sea-seoul-says
@@ -54,6 +54,7 @@
 - news | Nikkei Asia |  | China's Li Auto goes to Europe to take on Audi, BMW and Mercedes-Benz | https://asia.nikkei.com/spotlight/electric-cars-in-china/china-s-li-auto-goes-to-europe-to-take-on-audi-bmw-and-mercedes-benz
 - news | Nikkei Asia |  | Japan food price hikes move forward ahead of consumption tax cut | https://asia.nikkei.com/business/food-beverage/japan-food-price-hikes-move-forward-ahead-of-consumption-tax-cut
 - news | Nikkei Asia |  | EU aims new trade tools at China as critics doubt effectiveness | https://asia.nikkei.com/economy/trade/eu-aims-new-trade-tools-at-china-as-critics-doubt-effectiveness
+- news | Nikkei Asia |  | In Focus: August's flood disasters force detours for Nepal's EV imports | https://asia.nikkei.com/photos/in-focus-august-s-flood-disasters-force-detours-for-nepal-s-ev-imports
 - news | The Japan Times | 2026-12-10 | Russia’s clownish ‘transcript’ of a fake U.K.-France phone call isn’t funny | https://www.japantimes.co.jp/commentary/2026/12/10/world/russias-fake-uk-france-phone-call/
 - news | The Japan Times | 2026-12-10 | Tokyo police raid homes of Myanmar protesters | https://www.japantimes.co.jp/news/2026/12/10/japan/crime-legal/myanmar-protesters-tokyo-raid/
 - news | The Japan Times | 2026-12-10 | Undeclared income of wealthy totals ¥110.4 billion in Japan | https://www.japantimes.co.jp/news/2026/12/10/japan/undeclared-income-wealthy/
@@ -80,3 +81,5 @@
 - news | The Japan Times | 2026-12-11 | El Nino rains flood coastal Ecuador, causing deaths and property losses | https://www.japantimes.co.jp/environment/2026/12/11/climate-change/ecuador-flood-el-nino/
 - news | The Japan Times | 2026-12-11 | BOJ watchers expect rate hikes in both December and March | https://www.japantimes.co.jp/business/2026/12/11/economy/boj-rate-hikes-december-march/
 - news | The Japan Times | 2026-12-11 | Confidential births at Kumamoto hospital reach 89 over five years | https://www.japantimes.co.jp/news/2026/12/11/japan/society/kumamoto-confidential-births/
+- news | The Japan Times | 2026-12-11 | Olympic champion Imane Khelif nearly left boxing due to gender controversy | https://www.japantimes.co.jp/sports/2026/12/11/more-sports/imane-khelif-turning-pro/
+- news | The Japan Times | 2026-12-11 | Takahisa Zeze wants ‘Sukiyaki’ to be a beacon of peace | https://www.japantimes.co.jp/culture/2026/12/11/film/sukiyaki-takahisa-zeze-interview/

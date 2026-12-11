@@ -1,31 +1,25 @@
 # Candidates — 2026-12-11 (Tokyo) — last 24h
-# 2027 items collected, 1984 after mutes, 1774 distinct stories; top stories per section below.
+# 1769 items collected, 1730 after mutes, 1556 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (259 stories)
+## world (230 stories)
 - 12.5 | news | 6 sources: Al Jazeera; New York Times World; France 24; CNBC Top News +2 | 2026-12-10 | Israel's economy poised for post-Netanyahu era | https://www.france24.com/en/israel-s-economy-poised-for-post-netanyahu-era
   > Israel's economy is set for a new chapter, as new Prime Minister Gadi Eisenkot puts an end to Benjamin Netanyahu's years in power. GDP growth has proved resilient, although Eisenkot has warned the country's growing diplomatic isolation could hamper its economy. Also in the show - Nvidia CEO Jensen Huang apologizes for his 'poor judgement about security' in a third Congressional hearing, and…
   also: https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss
-- 10.5 | news | 6 sources: Al Jazeera; The Japan Times; Nikkei Asia; CNBC Top News +2 | 2026-12-10 | Nvidia chief Jensen Huang's salary slashed to $1 | https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-world-4025-rdf
+- 11.0 | news | 5 sources: Al Jazeera; The Japan Times; DW World; The Register +1 | 2026-12-10 | Nvidia chief Jensen Huang's salary slashed to $1 | https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-world-4025-rdf
   > Nvidia drastically reduced Jensen Huang's annual base salary to $1 after reinstating him as CEO. While he will also not get any bonuses until 2028, he will get to testify before US lawmakers again.
   also: https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by?traffic_source=rss https://www.japantimes.co.jp/business/2026/12/11/companies/nvidia-chip-curbs-smuggling/
 - 8.0 | news | 3 sources: BBC Asia; France 24; Nikkei Asia | 2026-12-10 | Nvidia unveils AI chip supply overhaul to stop China diversion | https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion
   > Nvidia chief Jensen Huang pledged Thursday to overhaul how the US chip giant supplies advanced AI systems to cloud providers, saying it would retain ownership of the equipment to prevent sensitive technology being diverted to China. "Compliance alone is not enough," Huang said in a statement prepared for a closed-door congressional intelligence hearing, announcing that Nvidia would introduce a…
   also: https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss https://www.france24.com/en/nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion
-- 7.0 | news | 5 sources: BBC World; Al Jazeera; France 24; The Japan Times +1 | 2026-12-10 | Kash Patel made unannounced trip to Moscow, the first by an FBI director since 2013 | https://www.france24.com/en/europe/20261210-kash-patel-made-unannounced-trip-to-moscow-the-first-by-an-fbi-director-since-2013
-  > FBI Director Kash Patel made an unannounced visit to Russia in recent days for what Attorney General Todd Blanche described as discussions with his law enforcement counterparts in Moscow. It marks the first visit by an FBI director since Robert Mueller last visited Russia in 2013.
-  also: https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia?traffic_source=rss
 - 6.5 | news | 2 sources: France 24; Al Jazeera | 2026-12-10 | US lawmakers to grill Nvidia CEO in classified intelligence briefing | https://www.france24.com/en/video/20261210-us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing
   > Nvidia CEO Jensen Huang will face another grilling from lawmakers on Thursday, this time in a classified setting, deepening scrutiny of his affair with a Chinese businesswoman whose former firm is being investigated for smuggling Nvidia chips to China. Jensen Huang has been at the center of a scandal engulfing the chipmaker, following ​revelations he had an ‌affair with Alice Huang, an executive…
   also: https://www.aljazeera.com/video/newsfeed/2026/12/11/us-lawmakers-blast-nvidia-ceo-after-classified-hearing?traffic_source=rss
 - 5.5 | news | 4 sources: The Guardian World; France 24; New York Times World; The Japan Times | 2026-12-10 | Israel’s parliament to vote on new government with Eisenkot poised to replace Netanyahu as PM – live | https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates
-  > The Knesset will vote at 8.30pm local time. If it passes, the new government will be sworn in immediately Donald Trump has voiced his confidence in Gadi…
+  > The Knesset will vote at 8.30pm local time. If it passes, the new government will be sworn in immediately Donald Trump has voiced his confidence in Gadi Eisenkot, telling reporters he believes “he’ll do a great job”. While he stressed that Eisenkot’s position has not been officially announced yet, he said: “Looks like it’s right at the final stage.” Avigdor Liberman, as defence minister and…
   also: https://www.france24.com/en/video/20261210-israeli-parliament-set-to-vote-on-eisenkot-coalition-government https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html
-- 5.5 | news | 4 sources: The Guardian World; Al Jazeera; BBC World; DW World | 2026-12-09 | Colombia president says his helicopter targeted in drone attack | https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack
-  > One woman killed in incident that Abelardo de la Espriella called a ‘terrorist attack’ in the city of Pasto Colombia’s president, Abelardo de la Espriella,…
-  also: https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss
 - 5.0 | news | 1 sources: The Guardian World | 2026-12-10 | Jim Chalmers announces cuts to infrastructure, NDIS and home battery programs as part of $13bn in Myefo savings | https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings
   > Treasurer says fighting inflation is ‘primary focus’ as he unveils austere midyear budget that prioritises cuts over additional cost of living assistance Myefo…
 - 4.5 | news | 2 sources: New York Times World; France 24 | 2026-12-10 | Sudan RSF chief says three and a half year war isn't his fault | https://www.france24.com/en/sudan-rsf-chief-says-three-and-a-half-year-war-isn-t-his-fault
@@ -37,35 +31,38 @@
 - 4.5 | news | 2 sources: Al Jazeera; France 24 | 2026-12-11 | Nvidia's Huang pledges new safeguards to prevent chip smuggling to China | https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china
   > Nvidia chief Jensen Huang pledged Thursday to overhaul the company's supply chain to prevent advanced AI chips from reaching China illegally, as lawmakers…
   also: https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss
+- 4.0 | news | 3 sources: BBC World; Al Jazeera; France 24 | 2026-12-10 | Kash Patel made unannounced trip to Moscow, the first by an FBI director since 2013 | https://www.france24.com/en/europe/20261210-kash-patel-made-unannounced-trip-to-moscow-the-first-by-an-fbi-director-since-2013
+  > FBI Director Kash Patel made an unannounced visit to Russia in recent days for what Attorney General Todd Blanche described as discussions with his law…
+  also: https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia?traffic_source=rss
 - 4.0 | news | 1 sources: The Guardian World | 2026-12-10 | Australian court overturns denial of visa for Palestinian woman seeking medical care after Gaza bombing | https://www.theguardian.com/australia-news/2026/dec/11/palestinian-medecins-sans-frontieres-worker-australian-visa-medical-treatment-ntwnfb
   > Decision not to give Médecins Sans Frontières worker visa did not adequately consider her strong reason to go home after treatment, court says Get our breaking…
+- 4.0 | news | 1 sources: New York Times World | 2026-12-10 | U.K. Bans Travel Visas for Eritreans Over Deportation Dispute | https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html
+  > The visa ban is the first that Britain has imposed on an entire country. A cabinet minister said the African nation had refused to take back failed asylum…
 
-## japan (117 stories)
-- 6.5 | news | 2 sources: Japan Today; The Register | 2026-12-10 | Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock | https://japantoday.com/category/business/nvidia-boss-jensen-huang-agrees-to-1-salary-forfeits-189-million-in-stock
-  > Embattled Nvidia chief Jensen Huang forfeited $189 million in unvested stock awards when he resigned last month, then agreed to take an annual base salary of $1 when…
-  also: https://www.theregister.com/legal/2026/12/10/jensen-huang-kissed-189-million-goodbye-when-he-quit-as-ceo-embraced-1-salary-to-return/5315772
-- 6.0 | news | 1 sources: The Japan Times | 2026-12-10 | Yen reaches weakest level since July as Fed hikes interest rates | https://www.japantimes.co.jp/business/2026/12/10/yen-slumps-july-level/
-  > The U.S. Federal Reserve also signaled that further monetary-policy tightening is likely next year.
+## japan (90 stories)
 - 5.5 | news | 4 sources: Japan Today; Rolling Stone; The Hollywood Reporter; BBC World | 2026-12-10 | Don McLean, who wrote the masterpiece eulogy 'American Pie,' dies at 81 | https://japantoday.com/category/entertainment/don-mclean-who-wrote-the-masterpiece-eulogy-%27american-pie-%27-dies-at-81
   > Don McLean, the singer-songwriter whose eulogy for the American dream set on the “day the music died” in the song “American Pie” became a nostalgic anthem for generations,…
   also: https://www.rollingstone.com/music/music-news/don-mclean-american-pie-singer-songwriter-dead-obituary-1235673836/ https://www.hollywoodreporter.com/music/music-news/don-mclean-dead-american-pie-singer-1236774294/
 - 5.0 | news | 1 sources: Nikkei Asia |  | Panasonic enjoys tailwind from Nvidia ties, battery capacity | https://asia.nikkei.com/business/technology/artificial-intelligence/panasonic-enjoys-tailwind-from-nvidia-ties-battery-capacity
-- 5.0 | official | 1 sources: Bank of Japan | 2026-12-10 | (Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases | http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm
 - 5.0 | news | 1 sources: The Japan Times | 2026-12-10 | Nvidia warns of ‘material’ fines tied to Taiwan chip flows | https://www.japantimes.co.jp/business/2026/12/10/tech/nvidia-material-fines-taiwan-chip/
   > The world's leading AI chipmaker is reviewing "certain Taiwan deliveries of controlled products involving one customer," it said.
 - 4.5 | news | 2 sources: Japan Today; The Japan Times | 2026-12-10 | Nvidia CEO Jensen Huang apologizes for poor judgment about security | https://japantoday.com/category/world/nvidia-ceo-jensen-huang-is-returning-to-capitol-hill-as-probes-into-ai-chip-sales-deepen
-  > Nvidia's embattled CEO, Jensen Huang, apologized Thursday for exercising “poor judgment about security,” returning to Capitol Hill for a classified interview…
+  > Nvidia's embattled CEO, Jensen Huang, apologized Thursday for exercising “poor judgment about security,” returning to Capitol Hill for a classified interview with lawmakers investigating how his company's most…
   also: https://www.japantimes.co.jp/news/2026/12/11/world/politics/jensen-huang-poor-judgment/
-- 4.5 | news | 2 sources: Nikkei Asia; WSJ Markets | 2026-12-10 | Gold Prices Fall Amid Inflation Concerns | https://www.wsj.com/finance/commodities-futures/gold-prices-fall-amid-inflation-concerns-4a6ffd3f?mod=rss_markets_main
-  > Gold prices fell, as persistent inflation concerns and expectations for further Fed rate increases continued to weigh on the precious metal.
-  also: https://asia.nikkei.com/business/markets/asian-stocks-currencies-fall-amid-fed-hawkishness-ai-concerns
 - 4.0 | news | 3 sources: Al Jazeera; Nikkei Asia; The Japan Times | 2026-12-11 | Trump says U.S. will extend its trade truce with China | https://www.japantimes.co.jp/business/2026/12/11/markets/trump-china-trade-truce/
   > U.S. President Donald Trump did not say for how long the truce will be extended or provide further details.
   also: https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china?traffic_source=rss https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-us-will-extend-china-trade-truce-ahead-of-xi-meeting
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-11 | BOJ watchers expect rate hikes in both December and March | https://www.japantimes.co.jp/business/2026/12/11/economy/boj-rate-hikes-december-march/
   > All but one of 54 economists surveyed said the BOJ will raise its benchmark rate by a quarter point on Dec. 18, a poll showed.
+- 4.0 | news | 1 sources: Nikkei Asia |  | Japan food price hikes move forward ahead of consumption tax cut | https://asia.nikkei.com/business/food-beverage/japan-food-price-hikes-move-forward-ahead-of-consumption-tax-cut
+- 4.0 | news | 1 sources: Nikkei Asia |  | BOJ to raise policy rate to 1.5%, poised to continue hikes in 2027 | https://asia.nikkei.com/economy/bank-of-japan/boj-to-raise-policy-rate-to-1.5-poised-to-continue-hikes-in-2027
+- 3.0 | news | 1 sources: The Japan Times | 2026-12-10 | Costa Rica’s famed blue zone is losing its longevity | https://www.japantimes.co.jp/news/2026/12/10/world/science-health/costa-rica-blue-zone-dwindle/
+  > A generational lifestyle shift is unfolding in Nicoya, Costa Rica, and it appears to be affecting the area's famed longevity.
+- 3.0 | news | 1 sources: The Japan Times | 2026-12-10 | North Korea fires ballistic missiles for second straight day, Seoul says | https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/politics/north-korea-missiles-seoul-military/
+  > Thursday's launches came just a day after a similar set of missiles were fired by Pyongyang.
+  also: https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/north-korea-missiles-seoul-military/
 
-## markets (130 stories)
+## markets (111 stories)
 - 6.5 | news | 2 sources: CNBC Top News; The Verge | 2026-12-10 | Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling | https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing
   > Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will "retain ownership" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. "Had […]
   also: https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html
@@ -89,12 +86,7 @@
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-10 | As Congress grills Nvidia’s CEO, these lawmakers are estimated to be the biggest owners of the company’s stock | https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832?mod=mw_rss_topstories
   > Some U.S. representatives and senators have holdings worth millions of dollars in the chip company.
 
-## tech (265 stories)
-- 6.0 | blog | 1 sources: Simon Willison | 2026-12-09 | datasette-llama-server 0.1a0 | https://simonwillison.net/2026/Dec/9/datasette-llama-server/
-  > Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provides HTTP API endpoints for loading new models and checking on the server status... which enabled this new Datasette…
-- 5.5 | news | 4 sources: Polygon; The Verge; Wired; IndieWire | 2026-12-09 | Dune: Part Three ends the trilogy in breathtaking form | https://www.theverge.com/entertainment/1052942/dune-part-three-review
-  > With each of his previous Dune films, Denis Villeneuve managed to realize Frank Herbert's fantastical world of spice-fueled palace intrigue with a beauty and narrative clarity that felt almost supernatural. Dune: Part One and Part Two made Paul Atreides' universe feel like prime examples of what is captivating about classic cinema. Dune: Part Three is […]
-  also: https://www.polygon.com/dune-part-three-lowest-critic-reviews/ https://www.wired.com/story/dune-part-three-offers-plenty-of-vibes-and-not-much-else/
+## tech (234 stories)
 - 5.0 | news | 1 sources: TechCrunch | 2026-12-10 | Nscale’s Anthropic data center on hold as Nvidia’s austerity bites | https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/
   > Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.
 - 5.0 | news | 1 sources: Techmeme | 2026-12-10 | Google Intelligent Eyewear review: good camera, battery life, design, controls, and frames, but app integration needs work and Gemini listening is overeager (Sam Rutherford/Engadget) | https://www.techmeme.com/261210/p25#a261210p25
@@ -102,27 +94,30 @@
 - 5.0 | news | 1 sources: Techmeme | 2026-12-10 | Jensen Huang is set to appear before the House Permanent Select Committee on Intelligence for a closed-door hearing on Thursday, his third hearing in two weeks (David McCabe/New York Times) | https://www.techmeme.com/261210/p14#a261210p14
   > David McCabe / New York Times : Jensen Huang is set to appear before the House Permanent Select Committee on Intelligence for a closed-door hearing on Thursday, his third hearing in two weeks — The embattled Nvidia chief executive will appear before lawmakers for the third time in two weeks. He is expected to discuss classified matters behind closed doors.
 - 5.0 | news | 1 sources: Wired | 2026-12-10 | Is Nvidia Too Big to Fail? | https://www.wired.com/story/uncanny-valley-podcast-is-nvidia-too-big-to-fail/
-  > This week on “Uncanny Valley,” we discuss the fallout of Jensen Huang’s congressional hearings, the sudden focus on post-quantum encryption, and the new ban on…
+  > This week on “Uncanny Valley,” we discuss the fallout of Jensen Huang’s congressional hearings, the sudden focus on post-quantum encryption, and the new ban on hemp-derived THC products.
 - 5.0 | news | 1 sources: Techmeme | 2026-12-10 | Runlayer, which makes tools to monitor AI agents, raised a $90M Series B led by Iconiq at an $850M post-money valuation, bringing its total funding to $132M+ (Aaron Holmes/The Information) | https://www.techmeme.com/261210/p44#a261210p44
-  > Aaron Holmes / The Information : Runlayer, which makes tools to monitor AI agents, raised a $90M Series B led by Iconiq at an $850M post-money valuation,…
-- 5.0 | news | 1 sources: Techmeme | 2026-12-10 | 10-Q: Nvidia says it is reviewing deliveries of export-controlled chips in Taiwan involving an unidentified customer, and potential fines "could be material" (Wired) | https://www.techmeme.com/261209/p54#a261209p54
-  > Wired : 10-Q: Nvidia says it is reviewing deliveries of export-controlled chips in Taiwan involving an unidentified customer, and potential fines “could be…
+  > Aaron Holmes / The Information : Runlayer, which makes tools to monitor AI agents, raised a $90M Series B led by Iconiq at an $850M post-money valuation, bringing its total funding to $132M+ — A little over a year ago, I started hearing a refrain from IT executives: their companies' employees were asking AI agents …
 - 4.5 | news | 2 sources: TechCrunch; Techmeme | 2026-12-11 | Jeff Klingner, a Google engineer for 14 years, resigned from his role because he was "alarmed about the reckless pace of AI development" at the company (Rebecca Bellan/TechCrunch) | https://www.techmeme.com/261210/p54#a261210p54
   > Rebecca Bellan / TechCrunch : Jeff Klingner, a Google engineer for 14 years, resigned from his role because he was “alarmed about the reckless pace of AI…
   also: https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/
-- 4.5 | news | 2 sources: Wired; BBC World | 2026-12-09 | Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal | https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/
-  > In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.
-  also: https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss
 - 4.0 | news | 1 sources: TechCrunch | 2026-12-10 | Government immigration systems around the world exposed millions of people’s passports and travel data | https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/
   > A security researcher found several countries' immigration systems exposed to the web. The bugs, now fixed, spilled millions of people's records online.
 - 4.0 | news | 1 sources: The Verge | 2026-12-11 | Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards | https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards
   > Big Walk games studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser had a message for the crowd that received…
-- 4.0 | blog | 1 sources: Simon Willison | 2026-12-09 | Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) | https://simonwillison.net/2026/Dec/9/running-local-llms/
-  > Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette…
-- 4.0 | blog | 1 sources: Simon Willison | 2026-12-09 | datasette-llama-server-mac 1.1.1a0 | https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/
-  > Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-10 | CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs | https://arxiv.org/abs/2612.13899
+  > Coding agents can now program robots by iteratively developing code in simulation and delivering a standalone program that runs without the agent in the loop.…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-10 | Asking Only When Necessary: Selective Human Intervention for Lab-Protocol-Aware VLA Adaptation | https://arxiv.org/abs/2612.14004
+  > Self-driving laboratories (SDLs) aim to reduce human effort through robotic automation, yet laboratory operation often involves site-specific safety protocols…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-10 | Gaia-VLA: A Geometric Spatial-Adaptive Vision-Language-Action Model | https://arxiv.org/abs/2612.14139
+  > Vision-language-action (VLA) models have shown strong performance in robotic manipulation, but their performance can degrade when camera viewpoints and object…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-10 | Social touch from a humanoid robot can modulate medial frontal negativity | https://arxiv.org/abs/2612.14267
+  > This study explored the emotional effects of social touch in human-robot interaction (HRI) by examining participants' responses to the Ultimatum Game (UG).…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-10 | Improving Obstacle Avoidance in NoMaD: Training-Free and Expert-Guided Fine-Tuning | https://arxiv.org/abs/2612.14329
+  > We investigate obstacle avoidance in NoMaD, a goal-conditioned visual navigation policy, through closed-loop driving experiments in CARLA. While NoMaD reliably…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-10 | Principal Policy Refinement | https://arxiv.org/abs/2612.14365
+  > Robot policy refinement aims at improving a selected behavioral quality of a pretrained policy while retaining its other useful features. As excessive…
 
-## science (193 stories)
+## science (162 stories)
 - 4.5 | journal | 1 sources: Nature Communications | 2026-12-10 | Intrabody-guided synapse proteomics defines pyramidal neuron input architecture and remodeling in disease | https://www.nature.com/articles/s41467-026-79927-2
   > Nature Communications, Published online: 10 December 2026; doi:10.1038/s41467-026-79927-2 Dascenco et al. develop a method to map proteins at nerve cell connections, revealing distinct molecular profiles of inputs to hippocampal neurons and early changes in synaptic protein composition in a mouse model of Alzheimer’s disease.
 - 4.5 | journal | 1 sources: Nature Communications | 2026-12-10 | Scalp EEG predicts intracranial brain activity in humans | https://www.nature.com/articles/s41467-026-80628-z
@@ -137,13 +132,12 @@
   > Microwave atomic clocks were once the world's best timekeepers and are still used to define the second to a precision of 1 part in 10 million billion—16…
 - 4.0 | news | 1 sources: Phys.org | 2026-12-10 | Heat waves cause billions in economic damage—much of it out of sight | https://phys.org/news/2026-12-billions-economic-sight.html
   > Flooded homes, collapsed bridges and damaged roads provide some of the most dramatic images of extreme weather. But some of the most devastating consequences…
-- 4.0 | institute,news | 2 sources: Phys.org; ESA top news | 2026-12-08 | Deep space first: Hera asteroid mission learns to fly itself | https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself
-  > In a first for any European deep space mission, ESA’s Hera spacecraft fired its thrusters to change its course with no supervision from ground control on Earth.
-  also: https://phys.org/news/2026-12-deep-space-hera-asteroid-mission.html
 - 3.0 | news | 1 sources: New Scientist | 2026-12-10 | The most amazing space photos of 2026 | https://www.newscientist.com/article/2601796-the-most-amazing-space-photos-of-2026/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
   > A view of Earth setting behind the moon, a dazzling solar eclipse and a stunning close-up of the sun are some of the year's photographic highlights from…
 - 3.0 | news | 1 sources: New Scientist | 2026-12-10 | Older people who socialise with children live longer – even if they’re not relatives | https://www.newscientist.com/article/2603706-older-people-who-socialise-with-children-live-longer-even-if-theyre-not-relatives/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
   > Interacting with children seems to improve our longevity, perhaps by encouraging physical activity or by being cognitively stimulating
+- 3.0 | news | 1 sources: ScienceDaily top science | 2026-12-10 | Our obsession with perfect sleep may be what’s keeping us awake | https://www.sciencedaily.com/releases/2026/12/261209235634.htm
+  > A fascinating exploration of 3,000 years of sleep history uncovers bizarre remedies, dangerous treatments, and surprising myths that challenge our assumptions…
 
 ## physics (81 stories)
 - 4.5 | preprint | 1 sources: arXiv physics.app-ph | 2026-12-10 | Coherent Pump-Probe Imaging of Contact Defects Using Unknown Pump-Induced Contact Modulation | https://arxiv.org/abs/2612.14780
@@ -181,7 +175,7 @@
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-10 | Understanding to what extent machine learning models for motor imagery decoding base their predictions on trustworthy neurophysiological markers | https://www.biorxiv.org/content/10.64898/2026.12.08.770144v1?rss=1
   > Objective: To quantify the extent to which machine learning decoders for motor imagery (MI) brain-computer interfaces (BCIs) rely on canonical sensorimotor…
 
-## health (191 stories)
+## health (152 stories)
 - 7.0 | news | 1 sources: Medical Xpress | 2026-12-10 | Vaccine allocation could have narrowed COVID mortality gap between the sexes | https://medicalxpress.com/news/2026-12-vaccine-allocation-narrowed-covid-mortality.html
   > Men faced higher mortality risks in the early waves of the pandemic. A quantitative analysis by researchers at Eötvös Loránd University (ELTE) suggests that vaccine allocation accounting for those risks could have reduced disparities, with trade-offs depending on the equality goal.
 - 5.5 | preprint | 1 sources: medRxiv (all) | 2026-12-09 | Peer Navigation to Prevent Engagement Failure for Youth with HIV: A Randomized Clinical Trial | https://www.medrxiv.org/content/10.64898/2026.12.08.26369936v1?rss=1
@@ -200,7 +194,7 @@
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-10 | Integrating UK Biobank proteomics and Mendelian randomisation to investigate cognitive function and Alzheimer's disease | https://www.medrxiv.org/content/10.64898/2026.12.09.26370035v1?rss=1
   > Background: Circulating proteins may provide insight into biological pathways underlying individual differences in cognitive function and their relationship…
 
-## energy (19 stories)
+## energy (17 stories)
 - 3.0 | news | 1 sources: Electrek | 2026-12-10 | Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock | https://electrek.co/2026/12/10/elon-musk-spacex-wouldnt-pay-up-tesla-tsla-stock/
   > Tesla (TSLA) stock closed at $364.70 on Tuesday, just 2.6% higher than on the same day five years ago. Over those five years, the S&P 500 gained 54%. And the one buyer with every reason to pay up for Tesla, Elon Musk’s own SpaceX, just walked away rather than pay much of a premium for it. more…
 - 1.0 | news | 1 sources: Electrek | 2026-12-10 | Meet the Geely E5, the first affordable Chinese EV coming to Canada in 2027 | https://electrek.co/2026/12/10/geely-e5-canada-2027-affordable-chinese-ev/
@@ -212,7 +206,7 @@
 - 1.0 | news | 1 sources: Electrek | 2026-12-10 | BMW’s new i3 is getting a wagon sibling — Here’s an early look | https://electrek.co/2026/12/10/bmws-new-i3-getting-wagon-sibling-early-look/
   > The new BMW i3 sedan already offers more range than nearly any other EV, ultra-fast charging, and BMW’s Neue Klasse tech. Soon, it will get a wagon sibling. more…
 
-## space (29 stories)
+## space (28 stories)
 - 4.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-10 | 3D Model Spectra of White Dwarfs Accreting Planetary Debris | https://arxiv.org/abs/2612.14858
   > Metal-polluted white dwarf atmospheres enable the inference of the bulk chemical composition of rocky exoplanetary debris. However, current studies using one dimensional (1D) model atmospheres based on the mixing-length theory may not accurately reproduce the detailed line profiles of accreted metals, due to their simplified treatment of convection. In this work, we present the first…
 - 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-10 | The Hot Neptune Initiative (HONEI) V: Three Hot Neptune Systems with Imaged Stellar Companions | https://arxiv.org/abs/2612.13831
@@ -234,7 +228,7 @@
 - 3.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-10 | Qwen-Audio-3.1-Captioner Technical Report | https://arxiv.org/abs/2612.14740
   > We present Qwen-Audio-3.1-Captioner, an audio-language model that produces dense, structured captions for long-form real-world audio. Given an input audio, the model generates a single JSON description organized into five keys: speaker-attributed speech segments with language, intonation, and other paralinguistic attributes, including non-verbal vocalizations; sound-event segments with tags and…
 
-## music (128 stories)
+## music (123 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-10 | Black Octopus Sound Midnight Rollers by Imaginate Sound | https://www.kvraudio.com/product/midnight-rollers-by-imaginate-sound-by-black-octopus-sound?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42095
   > Black Octopus Sound and Imaginate Sound have released Midnight Rollers - a collection of Samples and Serum 2 Presets - ideal for Deep, Dark Drum and Bass. What's inside: 100% Royalty Free Sounds. Cleared for: Spotify, Youtube, Soundcloud, Record Label Releases. 1.11 GB Total Size. 678 Total Files. 110 Synth Loops 36 Lead Loops. 25 Key Loops. 20 Arp Loops. 20 Pad Loops. 9 Pluck Loops. 97 Synth One…
 - 5.5 | news | 2 sources: Synth Anatomy; Gearnews | 2026-12-10 | Waldorf Blofeld Orange: the final edition of a modern classic Synthesizer | https://synthanatomy.com/2026/12/waldorf-blofeld-orange-the-final-edition-of-a-modern-classic-synthesizer.html
@@ -243,14 +237,11 @@
 - 5.5 | news | 2 sources: KVR Audio top stories; Rekkerd | 2026-12-10 | FeelYourSound updates free SongEngine to v1.10.0 - adds new chord optimization features | https://www.kvraudio.com/news/feelyoursound-updates-free-songengine-to-v1-10-0---adds-new-chord-optimization-features-70481?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70481
   > FeelYourSound has released version 1.10.0 of its free MIDI generator plug-in SongEngine . SongEngine automatically turns any chord progression into new arpeggios, basslines and complex piano phrases. If you don't have your own chord progressions yet, you can use one of the included chord progression generators. You can also explore chords by ear with the built-in chord progression builder. New in…
   also: https://rekkerd.org/feelyoursound-updates-free-songengine-to-v1-10-0-adds-new-sogwriting-features/
-- 5.5 | news | 2 sources: KVR Audio effects news; KVR new plugins & apps | 2026-12-10 | Jeremy Wentworth releases JW-Plugins - seven pay-what-you-want plug-ins | https://www.kvraudio.com/news/jeremy-wentworth-releases-jw-plugins---seven-pay-what-you-want-plug-ins-70479?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70479
-  > Jeremy Wentworth has released JW-Plugins , a set of seven instrument and effect plug-ins, three of them ported from his VCV Rack modules. The plug-ins JW-BBD : a bucket brigade delay with its own sound qualities. JW-Drums : a drum synthesizer and sequencer with randomization options. JW-FM16Seq : a 2OP FM synth sequencer, ported from the VCV Rack module of the same name. JW-WT : a simple…
-  also: https://www.kvraudio.com/product/jw-plugins-by-jeremy-wentworth?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42033
 - 5.5 | news | 2 sources: Rekkerd; KVR Audio top stories | 2026-12-10 | NoiseWorks releases VoiceAssist 2.0 | https://www.kvraudio.com/news/noiseworks-releases-voiceassist-2-0-70501?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70501
   > NoiseWorks has released VoiceAssist 2.0 , the second major version of its vocal and dialogue editing plug-in. Version 2.0 redesigns the interface, makes the Clean module faster at cleaning up badly recorded audio, and adds a reworked bandwidth extension that restores dull or thin recordings. Redesigned Interface Every module now has its own lane under the waveform, gain change or spectral view of…
   also: https://rekkerd.org/noiseworks-updates-voiceassist-vocal-and-dialogue-editing-plugin-to-v2-0/
 - 5.5 | news | 2 sources: Rekkerd; KVR Audio top stories | 2026-12-10 | Overloud releases Studio Sessions III for REmatrix | https://www.kvraudio.com/news/overloud-releases-studio-sessions-iii-for-rematrix-70495?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70495
-  > Overloud has released Studio Sessions III , a new IR library for its REmatrix convolution reverb. To mark the release, Studio Sessions Free is available at no…
+  > Overloud has released Studio Sessions III , a new IR library for its REmatrix convolution reverb. To mark the release, Studio Sessions Free is available at no cost until December 31, 2026. Studio Sessions III The third volume in the Studio Sessions series adds captures from hardware including the Quantec Room Simulator, Eventide H3000 and AMS RMX16. It has 200 impulse responses and 128 presets…
   also: https://rekkerd.org/overloud-releases-studio-sessions-iii-for-rematrix-brings-back-studio-sessions-free/
 - 5.5 | news | 2 sources: KVR Audio top stories; KVR new plugins & apps | 2026-12-10 | MidiDigger MIDI DIGGER | https://www.kvraudio.com/product/midi-digger-by-mididigger?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42125
   > MIDI Digger is an add-on for Universal Audio's LUNA that turns your own MIDI library into a source of loops. It scans your MIDI files, splits them into…
@@ -266,10 +257,10 @@
   > NoiseAsh Audio has released Heater 3 , a completely reinvented channel strip featuring an intelligent AI Mixing Assistant, advanced Neural Analog Modeling, and…
 - 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-10 | BARI Audio updates Gainbal to v1.4.0 - adds Drumbal for balancing drum kits | https://www.kvraudio.com/news/bari-audio-updates-gainbal-to-v1-4-0---adds-drumbal-for-balancing-drum-kits-70449?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70449
   > BARI Audio has released Gainbal v1.4.0, an update to its automatic gain-staging plug-in suite for macOS (AU and VST3). The update adds Drumbal, a new plug-in…
+- 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-10 | ACAS Tools releases Snarl Growl Bass Synth and updates free Zen Pan to v1.1 | https://www.kvraudio.com/news/acas-tools-releases-snarl-growl-bass-synth-and-updates-free-zen-pan-to-v1-1-70480?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70480
+  > ACAS Tools has released Snarl , a growl and wobble bass synthesizer for dubstep and riddim. Snarl puts a full growl chain in one instrument. An FM wavetable…
 
-## culture (115 stories)
-- 4.0 | news | 1 sources: Rolling Stone | 2026-12-09 | The Best Dolby Atmos Soundbars for Low-Pro, Premium Sound | https://www.rollingstone.com/product-recommendations/tech/best-dolby-atmos-soundbars-2-1235672133/
-  > Here's how a Dolby Atmos soundbar can upgrade your home theater experience — and the best ones to buy right now
+## culture (101 stories)
 - 3.0 | news | 1 sources: Mashable | 2026-12-10 | NASA has just one working orbiter over Mars. Now what? | https://mashable.com/science/mars-odyssey-orbiter-mission-ends
   > NASA's Mars Odyssey is dead, following technical problems that exhausted its fuel, making it the second orbiter loss this year.
 - 3.0 | news | 1 sources: Mashable | 2026-12-10 | Is ChatGPT down? What OpenAI has confirmed | https://mashable.com/tech/chatgpt-down-openai-confirms-issues
@@ -280,8 +271,11 @@
   > Amazon's 2027 reading predictions include serial killer love interests, collectible book editions, sticker therapy, and a growing fascination with brain science.
 - 3.0 | news | 1 sources: Mashable | 2026-12-10 | Moon phase today: What the Moon will look like on December 10, 2026 | https://mashable.com/science/moon-phase-today-dec-10-2026
   > See the Moon phase expected for December 10, 2026 as well as when the next Full Moon is expected.
+- 2.5 | news | 2 sources: Rolling Stone; Variety | 2026-12-10 | How to Watch NBC’s 100th Anniversary Special Live Online | https://variety.com/2026/shopping/news/how-to-watch-nbc-anniversary-special-reunions-live-online-1236971610/
+  > From “The Office” and “30 Rock” to “ER” and “Saturday Night Live,” some of the biggest stars in television history will come together Thursday night to…
+  also: https://www.rollingstone.com/tv-movies/tv-movie-news/where-to-watch-nbc-100-the-live-celebration-online-free-stream-1235672932/
 
-## film (118 stories)
+## film (98 stories)
 - 6.0 | news | 3 sources: The Hollywood Reporter; Mashable; Japan Today | 2026-12-10 | Time names Anthropic CEO Dario Amodei as Person of the Year | https://japantoday.com/category/tech/time-names-anthropic-ceo-dario-amodei-as-person-of-the-year1
   > Time magazine on Thursday named Anthropic chief executive Dario Amodei as its Person of the Year, heralding the tech entrepreneur as "author of this dizzying moment" in rapidly…
   also: https://www.hollywoodreporter.com/news/general-news/time-2026-person-of-the-year-anthropic-ceo-dario-amodei-1236773743/ https://mashable.com/tech/dario-amodei-time-person-of-the-year-2026
@@ -289,11 +283,12 @@
   > Revered cinematographer Mark Lee Ping-bing often checks on Hou Hsiao-hsien, his longtime collaborator and lifelong friend. The Taiwanese auteur behind “A City of Sadness” and “The Assassin” retired after his family announced in 2023 that he had been diagnosed with Alzheimer’s disease. “Of course, [we know] he’s not going to get better – we’re always […]
 - 3.0 | news | 1 sources: Variety | 2026-12-10 | ‘Wild Horse Nine’ Cinematographer Ben Davis Breaks Down the Film’s Intimate and Emotional Ending | https://variety.com/2026/artisans/news/wild-horse-nine-cinematographer-breaks-down-ending-1236971424/
   > SPOILER ALERT: This story discusses major plot points, including the ending for “Wild Horse Nine,” currently playing in theaters. Martin McDonagh’s “Wild Horse Nine” is a film about isolation and regret. Shortly before the 1973 Chilean coup, CIA agents Chris (John Malkovich) and Lee (Sam Rockwell) are dispatched from Santiago to Easter Island by their […]
-- 3.0 | news | 1 sources: The Hollywood Reporter | 2026-12-09 | Ahead of Congressional Hearing, Movie Theaters and Creators Push to Get a Piece of Federal Film Tax Credit | https://www.hollywoodreporter.com/business/business-news/movie-theaters-creators-federal-film-tax-credit-1236773269/
-  > Cinema United and high-profile YouTubers are stepping forward ahead of a House of Representatives Ways & Means Committee hearing on Thursday.
 - 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-10 | AMC Global Media Will Manage Ad Sales for Lionsgate U.S. FAST Channels | https://variety.com/2026/tv/news/amc-global-media-lionsgate-fast-channels-advertising-sales-1236970971/
   > AMC Global Media will pick up ad-sales duties tied to 27 different U.S. FAST channels operated by Lionsgate, spotlighting some of the new types of business arrangements sprouting as more media companies focus on streaming audiences. The Lionsgate inventory will add to AMC Global’s suite of FAST channels and bring movies and series including “The […]
   also: https://www.hollywoodreporter.com/business/business-news/amc-selling-advertising-sales-for-lionsgates-fast-channels-1236773749/
+- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-10 | Colin Farrell to Star in Prime Video’s A24 Adaptation of Hit Novel ‘We Begin at the End’ (EXCLUSIVE) | https://variety.com/2026/tv/news/colin-farrell-prime-video-we-begin-at-the-end-adaptation-1236971066/
+  > Colin Farrell has signed on to star in “We Begin at the End,” a new drama from A24 that has landed at Prime Video, which won a competitive bidding war for the property. The series is based on the novel by Chris Whitaker, and comes from David E. Kelley and Boo Killebrew, who co-wrote the […]
+  also: https://www.hollywoodreporter.com/tv/tv-news/colin-farrell-we-begin-at-the-end-series-prime-video-a24-1236774172/
 
 ## other (6 stories)
 - 1.0 | news | 1 sources: Atlas Obscura | 2026-12-10 | Tay Son Heaven and Earth Esplanade in Binh Phu, Vietnam | https://www.atlasobscura.com/places/tay-son-heaven-and-earth-esplanade
