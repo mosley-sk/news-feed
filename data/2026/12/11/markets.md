@@ -1,4 +1,4 @@
-# markets — 2026-12-11 (Tokyo) — 101 items
+# markets — 2026-12-11 (Tokyo) — 105 items
 # kind | source | published | title | link
 
 - news | CNBC Economy | 2026-12-10 | Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows | https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html
@@ -47,6 +47,7 @@
 - news | CNBC Top News | 2026-12-10 | Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu | https://www.cnbc.com/2026/12/10/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu.html
 - news | CNBC Top News | 2026-12-10 | A rapid-fire update on all 32 stocks in our portfolio — including 8 to buy now | https://www.cnbc.com/investingclub/2026/12/10/an-update-on-all-32-stocks-in-our-portfolio-including-8-to-buy-now.html
 - news | CNBC Top News | 2026-12-10 | Michigan auto industry under pressure from China, Southern states | https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html
+- news | CNBC Top News | 2026-12-10 | Nvidia stock erases gains sparked by Jensen Huang’s surprise return | https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html
 - news | CNBC Top News | 2026-12-10 | Trump cyber director nominee Kirsten Davies says threat level greatest in 'history' | https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html
 - news | CNBC Top News | 2026-12-10 | White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing | https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html
 - news | CNBC Top News | 2026-12-10 | Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity | https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html
@@ -58,6 +59,8 @@
 - news | CNBC Top News | 2026-12-11 | Megaspeed disavowed indicted Chinese exec, but records show business dealings | https://www.cnbc.com/2026/12/11/megaspeed-disavowed-indicted-chinese-exec-but-records-show-business-dealings.html
 - news | CNBC Top News | 2026-12-11 | Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation | https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html
 - news | CNBC Top News | 2026-12-11 | U.S. House advances resolution to halt Iran war as government shutdown looms | https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html
+- news | CNBC Top News | 2026-12-11 | Quantumania: How quantum computers work and why they could threaten digital security | https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html
+- news | CNBC Top News | 2026-12-11 | Indian investors pull out from domestic stock market as foreign capital makes record comeback | https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html
 - official | Federal Reserve press releases | 2026-12-10 | Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system | https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm
 - news | MarketWatch Top Stories | 2026-12-10 | ‘I work full-time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover? | https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-10 | ‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do? | https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories
@@ -102,3 +105,4 @@
 - news | WSJ Markets | 2026-12-11 | The Warning Signs Flashing Red About America’s Unprecedented Bet on AI | https://www.wsj.com/tech/ai/the-warnings-signs-flashing-red-about-americas-unprecedented-bet-on-ai-63324a4b?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-11 | Asian Markets Slide as Tech Selloff, Fed Concerns Weigh | https://www.wsj.com/finance/stocks/asian-markets-slide-as-tech-selloff-fed-concerns-weigh-f11019a0?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-11 | Yen Hovers Above 161 as Katayama Reiterates FX Stance | https://www.wsj.com/finance/currencies/japan-might-tap-fed-facility-to-defend-yen-e9c942d6?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-11 | Long-Dated U.S. Treasury Yields Hit Two-Week Low | https://www.wsj.com/economy/long-dated-u-s-treasury-yields-hit-two-week-low-225cc53a?mod=rss_markets_main

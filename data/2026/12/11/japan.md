@@ -1,7 +1,47 @@
-# japan — 2026-12-11 (Tokyo) — 91 items
+# japan — 2026-12-11 (Tokyo) — 144 items
 # kind | source | published | title | link
 
+- official | Bank of Japan | 2026-11-12 | Basic Figures on Fails (Oct.) | https://www.boj.or.jp/en/statistics/set/bffail/sjgb2610.pdf
+- official | Bank of Japan | 2026-11-12 | Japanese Government Bonds Held by the Bank of Japan | https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261110.xlsx
+- official | Bank of Japan | 2026-11-16 | Highlights of the Outlook for Economic Activity and Prices (October 2026) | https://www.boj.or.jp/en/mopo/outlook/highlight/ten202610.htm
+- official | Bank of Japan | 2026-11-16 | BOJ Current Account Balances by Sector (Oct.) | https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx
+- official | Bank of Japan | 2026-11-16 | Release of Latest "Loans and Bills Discounted by Sector" and "Loans to Households" Data | https://www.boj.or.jp/en/statistics/outline/notice_2026/not261117a.htm
+- official | Bank of Japan | 2026-11-19 | Developments in Real Exports and Real Imports | https://www.boj.or.jp/en/research/research_data/reri/index.htm
+- official | Bank of Japan | 2026-11-20 | Monetary and Economic Studies (2026) | https://www.boj.or.jp/en/research/imes/mes/mes26.htm
+- official | Bank of Japan | 2026-11-23 | Statistics on Securities Financing Transactions in Japan | https://www.boj.or.jp/en/statistics/bis/repo/index.htm
+- official | Bank of Japan | 2026-11-24 | Average Contract Interest Rates on Loans and Discounts (Sept.) | https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2609.pdf
+- official | Bank of Japan | 2026-11-24 | Services Producer Price Index (Oct.) | https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2610.pdf
+- official | Bank of Japan | 2026-11-25 | Bank of Japan Accounts (November 20) | https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261120.htm
+- official | Bank of Japan | 2026-11-25 | Indicators for Core CPI | https://www.boj.or.jp/en/research/research_data/cpi/index.htm
+- official | Bank of Japan | 2026-11-25 | Japanese Government Bonds Held by the Bank of Japan | https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261120.xlsx
+- official | Bank of Japan | 2026-11-27 | (BOJ Review) Developments in JGB Market-Making Business by Securities Companies | https://www.boj.or.jp/en/research/wps_rev/rev_2026/rev26e14.htm
+- official | Bank of Japan | 2026-11-30 | Payment and Settlement Statistics (Oct.) | https://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2610.pdf
+- official | Bank of Japan | 2026-11-30 | Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (October-December 2026)(Schedule Updates) | https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261130a.pdf
+- official | Bank of Japan | 2026-12-01 | Sources of Changes in Current Account Balances and Market Operations (Nov.) | https://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx
+- official | Bank of Japan | 2026-12-01 | Renewal of Bilateral Swap Arrangement between Japan and Korea | https://www.boj.or.jp/en/intl_finance/cooperate/coop261201a.pdf
+- official | Bank of Japan | 2026-12-01 | Bond Market Survey (November 2026) | https://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf
+- official | Bank of Japan | 2026-12-01 | Average Contract Interest Rates on Loans and Discounts (Oct.) | https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf
+- official | Bank of Japan | 2026-12-01 | Monetary Base (Nov.) | https://www.boj.or.jp/en/statistics/boj/other/mb/mb.htm
+- official | Bank of Japan | 2026-12-02 | Bank of Japan Accounts (November 30) | https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm
+- official | Bank of Japan | 2026-12-02 | Japanese Government Bonds Held by the Bank of Japan | https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx
+- official | Bank of Japan | 2026-12-02 | Collateral Accepted by the Bank of Japan (End of Nov.) | https://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx
+- official | Bank of Japan | 2026-12-02 | Sources of Changes in Current Account Balances (Projections for Dec.) | https://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx
+- official | Bank of Japan | 2026-12-04 | (Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience | https://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm
+- official | Bank of Japan | 2026-12-06 | Monetary Base and the Bank of Japan's Transactions (Nov.) | https://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf
+- official | Bank of Japan | 2026-12-06 | Bank of Japan's Transactions with the Government (Nov.) | https://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf
+- official | Bank of Japan | 2026-12-06 | Market Operations by the Bank of Japan (Nov.) | https://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx
+- official | Bank of Japan | 2026-12-07 | Consumption Activity Index | https://www.boj.or.jp/en/research/research_data/cai/index.htm
+- official | Bank of Japan | 2026-12-07 | Amounts Outstanding in the Call Money Market (Nov.) | https://www.boj.or.jp/en/statistics/market/short/call/call.xlsx
+- official | Bank of Japan | 2026-12-07 | Principal Figures of Financial Institutions (Nov.) | https://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf
+- official | Bank of Japan | 2026-12-08 | Warning against Scams Using the Bank of Japan's Name | https://www.boj.or.jp/en/about/organization/notice/index.htm
+- official | Bank of Japan | 2026-12-08 | Money Stock (Nov.) | https://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf
+- official | Bank of Japan | 2026-12-09 | Trends in the Money Market in Japan | https://www.boj.or.jp/en/paym/market/market2612.htm
+- official | Bank of Japan | 2026-12-09 | Corporate Goods Price Index (Nov.) | https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf
+- official | Bank of Japan | 2026-12-10 | (Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach | https://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm
+- official | Bank of Japan | 2026-12-10 | (Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases | https://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm
+- official | Bank of Japan | 2026-12-10 | Basic Figures on Fails (Nov.) | https://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf
 - official | Bank of Japan | 2026-12-11 | Semiannual Report on Currency and Monetary Control (Summary) | http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm
+- official | Bank of Japan | 2026-12-11 | Semiannual Report on Currency and Monetary Control (Summary) | https://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm
 - news | Japan Today | 2026-12-10 | North Korea performs ballistic missile tests for 2nd consecutive day | https://japantoday.com/category/world/north-korea-launches-an-unidentified-projectile-toward-the-sea-seoul-says
 - news | Japan Today | 2026-12-10 | Humanoid robot soldier wows China air show, but combat use may be years away | https://japantoday.com/category/features/opinions/analysis-humanoid-robot-soldier-wows-china-air-show-but-combat-use-may-be-years-away1
 - news | Japan Today | 2026-12-10 | Muji now sells canned cocktails, and mocktail versions of them too | https://japantoday.com/category/features/food/muji-now-sells-canned-cocktails-in-japan-and-mocktail-versions-of-them-too
@@ -31,6 +71,10 @@
 - news | Japan Today | 2026-12-10 | Bournemouth made to wait for Europa League last-16 place; Milan cruises | https://japantoday.com/category/sports/bournemouth-made-to-wait-for-europa-league-last-16-place-milan-cruise
 - news | Japan Today | 2026-12-11 | Defense policy bill would block Trump’s ‘Department of War’ rebranding and push for Iran war details | https://japantoday.com/category/world/defense-policy-bill-would-block-trump%E2%80%99s-%E2%80%98department-of-war%E2%80%99-rebranding-and-push-for-iran-war-details
 - news | Japan Today | 2026-12-11 | Australia says cyber threats 'accelerated' by AI after major hacks | https://japantoday.com/category/world/australia-says-cyber-threats-%27accelerated%27-by-ai-after-major-hacks
+- news | Japan Today | 2026-12-11 | Asian shares sink after inflation report sends U.S. stocks tumbling | https://japantoday.com/category/business/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling
+- news | Japan Today | 2026-12-11 | LDP raps GSDF for not taking action after officer's death in 'private training' | https://japantoday.com/category/national/LDP-raps-GSDF-for-not-taking-action-after-officer%27s-death-in-September
+- news | Japan Today | 2026-12-11 | Former All Black rugby player investigated by Japanese club over street violence | https://japantoday.com/category/sports/former-all-black-investigated-by-japanese-club-over-street-violence
+- news | Japan Today | 2026-12-11 | Body of missing woman, wearing only bra, boot and one sock, found on Niigata shore | https://japantoday.com/category/national/body-of-missing-woman-wearing-only-bra-boot-and-one-sock-found-on-niigata-beach
 - news | Nikkei Asia |  | US Congress crafts chip bills while keeping up the heat on Nvidia's Huang | https://asia.nikkei.com/business/technology/artificial-intelligence/us-congress-crafts-chip-bills-while-keeping-up-the-heat-on-nvidia-s-huang
 - news | Nikkei Asia |  | China says domestic demand, employment are top 2027 priorities | https://asia.nikkei.com/economy/china-says-domestic-demand-employment-are-top-2027-priorities
 - news | Nikkei Asia |  | Mitsui Fudosan to launch quantum industry networking hub in Tokyo | https://asia.nikkei.com/business/markets/property/mitsui-fudosan-to-launch-quantum-industry-networking-hub-in-tokyo
@@ -59,6 +103,8 @@
 - news | Nikkei Asia |  | Kazakhstan's plan for a 'new Singapore' slowly takes shape | https://asia.nikkei.com/location/central-asia/kazakhstan/kazakhstan-s-plan-for-a-new-singapore-slowly-takes-shape
 - news | Nikkei Asia |  | TSMC housewives turn entrepreneurs in Arizona makeover | https://asia.nikkei.com/business/technology/tsmc-housewives-turn-entrepreneurs-in-arizona-makeover
 - news | Nikkei Asia |  | Cool Japan Fund's closure leaves Southeast Asian startups lamenting loss | https://asia.nikkei.com/business/startups/cool-japan-fund-s-closure-leaves-southeast-asian-startups-lamenting-loss
+- news | Nikkei Asia |  | Editor's Choice: In the age of AI, human intelligence matters most | https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-in-the-age-of-ai-human-intelligence-matters-most
+- news | Nikkei Asia |  | Fyre Festival seeks funding support for planned revamp in Fiji | https://asia.nikkei.com/business/media-entertainment/fyre-festival-seeks-funding-support-for-planned-revamp-in-fiji
 - news | The Japan Times | 2026-12-10 | Russia’s clownish ‘transcript’ of a fake U.K.-France phone call isn’t funny | https://www.japantimes.co.jp/commentary/2026/12/10/world/russias-fake-uk-france-phone-call/
 - news | The Japan Times | 2026-12-10 | Tokyo police raid homes of Myanmar protesters | https://www.japantimes.co.jp/news/2026/12/10/japan/crime-legal/myanmar-protesters-tokyo-raid/
 - news | The Japan Times | 2026-12-10 | Undeclared income of wealthy totals ¥110.4 billion in Japan | https://www.japantimes.co.jp/news/2026/12/10/japan/undeclared-income-wealthy/
@@ -92,3 +138,10 @@
 - news | The Japan Times | 2026-12-11 | Second body found in Miyagi identified as 19-year-old woman | https://www.japantimes.co.jp/news/2026/12/11/japan/crime-legal/miyagi-mountains-second-body/
 - news | The Japan Times | 2026-12-11 | Canada to launch foreign intel service, Carney says | https://www.japantimes.co.jp/news/2026/12/11/world/canada-foreign-spy-agency/
 - news | The Japan Times | 2026-12-11 | AfD premier challenges Germany’s ‘firewall’ against far right | https://www.japantimes.co.jp/news/2026/12/11/world/politics/afd-challenges-german-firewall/
+- news | The Japan Times | 2026-12-11 | Formula One teams look ahead to 2027 after eventful 2026 campaign | https://www.japantimes.co.jp/sports/2026/12/11/more-sports/formula-drivers-reflect-2026/
+- news | The Japan Times | 2026-12-11 | Yen weakens and Nikkei 225 falls after U.S. rate increase | https://www.japantimes.co.jp/business/2026/12/11/markets/yen-nikkei-markets/
+- news | The Japan Times | 2026-12-11 | GSDF officer who died in ‘private training’ may have been beaten while restrained | https://www.japantimes.co.jp/news/2026/12/11/japan/crime-legal/gsdf-restrained/
+- news | The Japan Times | 2026-12-11 | Special fraud cases hit record high in Japan in 2025 | https://www.japantimes.co.jp/news/2026/12/11/japan/crime-legal/special-fraud-white-paper/
+- news | The Japan Times | 2026-12-11 | Soai and Kagan receive 2026 Nobel Prize in chemistry | https://www.japantimes.co.jp/news/2026/12/11/japan/science-health/soai-nobel-ceremony/
+- news | The Japan Times | 2026-12-11 | Kintetsu Liners investigating former All Black Akira Ioane over violent altercation | https://www.japantimes.co.jp/sports/2026/12/11/more-sports/akira-ioane-investigation-street-violence/
+- news | The Japan Times | 2026-12-11 | Vikings grind out 10-9 win over Patriots in defensive struggle | https://www.japantimes.co.jp/sports/2026/12/11/more-sports/vikings-hold-off-patriots/

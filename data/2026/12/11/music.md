@@ -1,4 +1,4 @@
-# music — 2026-12-11 (Tokyo) — 127 items
+# music — 2026-12-11 (Tokyo) — 137 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-10 | D’Orchestra is a FREE sampled Crumar string machine for Windows and macOS | https://bedroomproducersblog.com/2026/12/10/dorchestra-crumar-string-machine/
@@ -12,6 +12,7 @@
 - news | Gearnews | 2026-12-10 | An Affordable Tube Synthesizer?! Plus Moog Trivia Cards, More: Synth Journal | https://www.gearnews.com/an-affordable-tube-synthesizer-synth-journal/
 - news | Gearnews | 2026-12-10 | Plugins for Software Synths: Supercharge Your Synth Plugins | https://www.gearnews.com/plugins-for-software-synths-studio/
 - news | Gearnews | 2026-12-11 | Jam Pedals Zenotron Is a Multi-Effects Pedal Designed With Jamiroquai’s Matt Johnson | https://www.gearnews.com/jam-pedals-zenotron-synth/
+- news | Gearnews | 2026-12-11 | Creating Drones: Atmospheric Sound Design | https://www.gearnews.com/creating-drones-synth/
 - news | KVR Audio effects news | 2026-12-09 | SpaceKidLabs releases Bird, Gendy, Granular Drums and Fax - four free, open-source plugins for macOS | https://www.kvraudio.com/news/spacekidlabs-releases-bird-gendy-granular-drums-and-fax---four-free-open-source-plugins-for-macos-70469?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70469
 - news | KVR Audio effects news | 2026-12-09 | 091Audio Releases SDDelay - Delay with Multi-Band Ducking and Euclidean Multi-Tap (VST3 & AU) | https://www.kvraudio.com/news/091audio-releases-sddelay---delay-with-multi-band-ducking-and-euclidean-multi-tap-vst3-and-au-70473?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70473
 - news | KVR Audio effects news | 2026-12-10 | Jeremy Wentworth releases JW-Plugins - seven pay-what-you-want plug-ins | https://www.kvraudio.com/news/jeremy-wentworth-releases-jw-plugins---seven-pay-what-you-want-plug-ins-70479?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70479
@@ -59,6 +60,11 @@
 - news | KVR new plugins & apps | 2026-12-10 | Amazing Noises Grain Freezer iOS | https://www.kvraudio.com/product/grain-freezer-ios-by-amazing-noises?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42111
 - news | KVR new plugins & apps | 2026-12-10 | Tone Kind GSNx (Guitar Synth Nostalgia) | https://www.kvraudio.com/product/gsnx-guitar-synth-nostalgia-by-tone-kind?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42112
 - news | KVR new plugins & apps | 2026-12-10 | Adama POLAR | https://www.kvraudio.com/product/polar-by-adama?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42113
+- news | KVR new plugins & apps | 2026-12-10 | Stradal Audio SymphoniquePiano | https://www.kvraudio.com/product/symphoniquepiano-by-stradal-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42114
+- news | KVR new plugins & apps | 2026-12-10 | Stradal Audio Relief | https://www.kvraudio.com/product/relief-by-stradal-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42115
+- news | KVR new plugins & apps | 2026-12-10 | Stradal Audio Nuée | https://www.kvraudio.com/product/nuee-by-stradal-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42116
+- news | KVR new plugins & apps | 2026-12-10 | Stradal Audio Gauss Shifter | https://www.kvraudio.com/product/gauss-shifter-by-stradal-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42117
+- news | KVR new plugins & apps | 2026-12-10 | Stradal Audio Stradal Score | https://www.kvraudio.com/product/stradal-score-by-stradal-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42118
 - news | KVR new plugins & apps | 2026-12-10 | tapeminded Rawnetic Master Tape | https://www.kvraudio.com/product/rawnetic-master-tape-by-tapeminded?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42119
 - news | KVR new plugins & apps | 2026-12-10 | Synapse Kits SynapeKits Tune | https://www.kvraudio.com/product/synapekits-tune-by-synapse-kits?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42120
 - news | KVR new plugins & apps | 2026-12-10 | GSOMT StageTrace | https://www.kvraudio.com/product/stagetrace-by-gsomt?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42121
@@ -86,6 +92,9 @@
 - news | KVR new plugins & apps | 2026-12-11 | CMSP Audio NIFD | https://www.kvraudio.com/product/nifd-by-cmsp-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42143
 - news | KVR new plugins & apps | 2026-12-11 | Alyssa Bloom Music Binaural Beat Maker | https://www.kvraudio.com/product/binaural-beat-maker-by-alyssa-bloom-music?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42144
 - news | KVR new plugins & apps | 2026-12-11 | The Freequency Bloomer: Pollen | https://www.kvraudio.com/product/bloomer-pollen-by-the-freequency?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42145
+- news | KVR new plugins & apps | 2026-12-11 | hirokutsu VectorGlide | https://www.kvraudio.com/product/vectorglide-by-hirokutsu?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42146
+- news | KVR new plugins & apps | 2026-12-11 | 4kapas Soulflip | https://www.kvraudio.com/product/soulflip-by-4kapas?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42147
+- news | KVR new plugins & apps | 2026-12-11 | HN Sounds MIX POLISH | https://www.kvraudio.com/product/mix-polish-by-hn-sounds?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42148
 - news | Music Business Worldwide | 2026-12-10 | LANDR opens Fair Trade AI licensing program to artists on any distributor, offering $10 per-track advances | https://www.musicbusinessworldwide.com/landr-opens-fair-trade-ai-licensing-program-to-artists-on-any-distributor-offering-10-per-track-advances/
 - news | Music Business Worldwide | 2026-12-10 | Latin music party giant BRESH Global hires ex-AEG Presents exec Ian Ruzal-Bron to lead North America and Asia | https://www.musicbusinessworldwide.com/latin-music-party-giant-bresh-global-hires-ex-aeg-presents-exec-ian-ruzal-bron-to-lead-north-america-and-asia/
 - news | Music Business Worldwide | 2026-12-10 | Ellie Goulding drops lawsuit against former managers Ben Mawson and Ed Millett | https://www.musicbusinessworldwide.com/ellie-goulding-drops-lawsuit-against-former-managers-ben-mawson-and-ed-millett/
@@ -97,6 +106,7 @@
 - news | MusicRadar | 2026-12-10 | Slash is auctioning off more than a dozen stage-played guitars for charity | https://www.musicradar.com/artists/slash-charitybuzz-guitar-auction-for-mental-health-charities
 - news | MusicRadar | 2026-12-10 | “She’s really a very nice person": Randy Newman has written a song about his duet with Taylor Swift | https://www.musicradar.com/artists/randy-newman-has-written-a-song-about-his-moment-in-the-spotlight-with-taylor-swift-and-she-was-in-the-audience-when-he-performed-it-for-the-first-time-shes-really-a-very-nice-person-ill-tell-you-if-she-isnt-she-fooled-me
 - news | MusicRadar | 2026-12-10 | “Ferocious fun”: Odeholm Audio Slam Amp Review | https://www.musicradar.com/music-tech/plugins/odeholm-audio-slam-amp
+- news | MusicRadar | 2026-12-11 | Don McLean, American Pie and Vincent singer-songwriter, dies aged 81 | https://www.musicradar.com/artists/singers-songwriters/don-mclean-dies-aged-81
 - news | MusicTech | 2026-12-10 | Universal Audio is now letting LUNA users create and share their own custom tools for its flagship DAW | https://musictech.com/news/gear/universal-audio-ua-universe/
 - news | MusicTech | 2026-12-10 | SL Studio, Sfoor Labs’ all-in-one music workspace, launches on iPhone, iPad and Mac | https://musictech.com/news/gear/sl-studio-sfoor-labs/
 - news | Pitchfork album reviews | 2026-12-11 | Impossible Moose | https://pitchfork.com/reviews/albums/cute-door-impossible-moose/

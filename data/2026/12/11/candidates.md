@@ -1,10 +1,10 @@
 # Candidates — 2026-12-11 (Tokyo) — last 24h
-# 1894 items collected, 1854 after mutes, 1677 distinct stories; top stories per section below.
+# 2000 items collected, 1945 after mutes, 1752 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (251 stories)
+## world (265 stories)
 - 12.5 | news | 6 sources: Al Jazeera; New York Times World; France 24; CNBC Top News +2 | 2026-12-10 | Israel's economy poised for post-Netanyahu era | https://www.france24.com/en/israel-s-economy-poised-for-post-netanyahu-era
   > Israel's economy is set for a new chapter, as new Prime Minister Gadi Eisenkot puts an end to Benjamin Netanyahu's years in power. GDP growth has proved resilient, although Eisenkot has warned the country's growing diplomatic isolation could hamper its economy. Also in the show - Nvidia CEO Jensen Huang apologizes for his 'poor judgement about security' in a third Congressional hearing, and…
   also: https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss
@@ -39,30 +39,27 @@
 - 4.0 | news | 1 sources: New York Times World | 2026-12-10 | U.K. Bans Travel Visas for Eritreans Over Deportation Dispute | https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html
   > The visa ban is the first that Britain has imposed on an entire country. A cabinet minister said the African nation had refused to take back failed asylum…
 
-## japan (99 stories)
-- 5.5 | news | 4 sources: Japan Today; Rolling Stone; The Hollywood Reporter; BBC World | 2026-12-10 | Don McLean, who wrote the masterpiece eulogy 'American Pie,' dies at 81 | https://japantoday.com/category/entertainment/don-mclean-who-wrote-the-masterpiece-eulogy-%27american-pie-%27-dies-at-81
+## japan (140 stories)
+- 7.0 | news | 5 sources: Japan Today; Rolling Stone; The Hollywood Reporter; BBC World +1 | 2026-12-10 | Don McLean, who wrote the masterpiece eulogy 'American Pie,' dies at 81 | https://japantoday.com/category/entertainment/don-mclean-who-wrote-the-masterpiece-eulogy-%27american-pie-%27-dies-at-81
   > Don McLean, the singer-songwriter whose eulogy for the American dream set on the “day the music died” in the song “American Pie” became a nostalgic anthem for generations,…
   also: https://www.rollingstone.com/music/music-news/don-mclean-american-pie-singer-songwriter-dead-obituary-1235673836/ https://www.hollywoodreporter.com/music/music-news/don-mclean-dead-american-pie-singer-1236774294/
+- 6.0 | news | 1 sources: The Japan Times | 2026-12-11 | Yen weakens and Nikkei 225 falls after U.S. rate increase | https://www.japantimes.co.jp/business/2026/12/11/markets/yen-nikkei-markets/
+  > Japanese authorities verbally intervened with statements that suggested real intervention is always an option.
 - 5.0 | news | 1 sources: Nikkei Asia |  | Panasonic enjoys tailwind from Nvidia ties, battery capacity | https://asia.nikkei.com/business/technology/artificial-intelligence/panasonic-enjoys-tailwind-from-nvidia-ties-battery-capacity
-- 5.0 | news | 1 sources: The Japan Times | 2026-12-10 | Nvidia warns of ‘material’ fines tied to Taiwan chip flows | https://www.japantimes.co.jp/business/2026/12/10/tech/nvidia-material-fines-taiwan-chip/
-  > The world's leading AI chipmaker is reviewing "certain Taiwan deliveries of controlled products involving one customer," it said.
-- 4.5 | news | 2 sources: Japan Today; The Japan Times | 2026-12-10 | Nvidia CEO Jensen Huang apologizes for poor judgment about security | https://japantoday.com/category/world/nvidia-ceo-jensen-huang-is-returning-to-capitol-hill-as-probes-into-ai-chip-sales-deepen
-  > Nvidia's embattled CEO, Jensen Huang, apologized Thursday for exercising “poor judgment about security,” returning to Capitol Hill for a classified interview with lawmakers investigating how his company's most…
-  also: https://www.japantimes.co.jp/news/2026/12/11/world/politics/jensen-huang-poor-judgment/
-- 4.0 | news | 3 sources: Al Jazeera; Nikkei Asia; The Japan Times | 2026-12-11 | Trump says U.S. will extend its trade truce with China | https://www.japantimes.co.jp/business/2026/12/11/markets/trump-china-trade-truce/
-  > U.S. President Donald Trump did not say for how long the truce will be extended or provide further details.
-  also: https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china?traffic_source=rss https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-us-will-extend-china-trade-truce-ahead-of-xi-meeting
-- 4.0 | news | 1 sources: The Japan Times | 2026-12-11 | BOJ watchers expect rate hikes in both December and March | https://www.japantimes.co.jp/business/2026/12/11/economy/boj-rate-hikes-december-march/
-  > All but one of 54 economists surveyed said the BOJ will raise its benchmark rate by a quarter point on Dec. 18, a poll showed.
-- 4.0 | news | 1 sources: Nikkei Asia |  | Japan food price hikes move forward ahead of consumption tax cut | https://asia.nikkei.com/business/food-beverage/japan-food-price-hikes-move-forward-ahead-of-consumption-tax-cut
-- 4.0 | news | 1 sources: Nikkei Asia |  | BOJ to raise policy rate to 1.5%, poised to continue hikes in 2027 | https://asia.nikkei.com/economy/bank-of-japan/boj-to-raise-policy-rate-to-1.5-poised-to-continue-hikes-in-2027
-- 3.0 | news | 1 sources: The Japan Times | 2026-12-10 | Costa Rica’s famed blue zone is losing its longevity | https://www.japantimes.co.jp/news/2026/12/10/world/science-health/costa-rica-blue-zone-dwindle/
-  > A generational lifestyle shift is unfolding in Nicoya, Costa Rica, and it appears to be affecting the area's famed longevity.
-- 3.0 | news | 1 sources: The Japan Times | 2026-12-10 | North Korea fires ballistic missiles for second straight day, Seoul says | https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/politics/north-korea-missiles-seoul-military/
-  > Thursday's launches came just a day after a similar set of missiles were fired by Pyongyang.
-  also: https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/north-korea-missiles-seoul-military/
+- 5.0 | official | 1 sources: Bank of Japan | 2026-12-10 | (Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases | https://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm
+- 5.0 | official | 1 sources: Bank of Japan | 2026-12-08 | Warning against Scams Using the Bank of Japan's Name | https://www.boj.or.jp/en/about/organization/notice/index.htm
+- 5.0 | official | 1 sources: Bank of Japan | 2026-12-06 | Monetary Base and the Bank of Japan's Transactions (Nov.) | https://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf
+  also: https://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf https://www.boj.or.jp/en/statistics/boj/other/mb/mb.htm
+- 5.0 | official | 1 sources: Bank of Japan | 2026-12-06 | Market Operations by the Bank of Japan (Nov.) | https://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx
+  also: https://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx
+- 5.0 | official | 1 sources: Bank of Japan | 2026-12-02 | Sources of Changes in Current Account Balances (Projections for Dec.) | https://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx
+  also: https://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx
+- 5.0 | official | 1 sources: Bank of Japan | 2026-12-02 | Japanese Government Bonds Held by the Bank of Japan | https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx
+  also: https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261120.xlsx https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261110.xlsx
+- 5.0 | official | 1 sources: Bank of Japan | 2026-12-02 | Bank of Japan Accounts (November 30) | https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm
+  also: https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261120.htm
 
-## markets (113 stories)
+## markets (116 stories)
 - 6.5 | news | 2 sources: CNBC Top News; The Verge | 2026-12-10 | Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling | https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing
   > Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will "retain ownership" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. "Had […]
   also: https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html
@@ -86,7 +83,7 @@
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-10 | As Congress grills Nvidia’s CEO, these lawmakers are estimated to be the biggest owners of the company’s stock | https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832?mod=mw_rss_topstories
   > Some U.S. representatives and senators have holdings worth millions of dollars in the chip company.
 
-## tech (299 stories)
+## tech (307 stories)
 - 5.0 | news | 1 sources: TechCrunch | 2026-12-10 | Nscale’s Anthropic data center on hold as Nvidia’s austerity bites | https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/
   > Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.
 - 5.0 | news | 1 sources: Techmeme | 2026-12-10 | Google Intelligent Eyewear review: good camera, battery life, design, controls, and frames, but app integration needs work and Gemini listening is overeager (Sam Rutherford/Engadget) | https://www.techmeme.com/261210/p25#a261210p25
@@ -103,6 +100,9 @@
 - 4.5 | news | 2 sources: TechCrunch; Techmeme | 2026-12-11 | Jeff Klingner, a Google engineer for 14 years, resigned from his role because he was "alarmed about the reckless pace of AI development" at the company (Rebecca Bellan/TechCrunch) | https://www.techmeme.com/261210/p54#a261210p54
   > Rebecca Bellan / TechCrunch : Jeff Klingner, a Google engineer for 14 years, resigned from his role because he was “alarmed about the reckless pace of AI…
   also: https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/
+- 4.5 | news | 2 sources: TechCrunch; CNBC Top News | 2026-12-11 | Nvidia’s stock gives back its Huang bump entirely | https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/
+  > Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.
+  also: https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html
 - 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-11 | Modular Information Contracts for Robotic Construction Tasks | https://arxiv.org/abs/2612.16512
   > Integrating heterogeneous robots into construction workflows requires connecting construction information with robot-specific capabilities, tasks, and…
 - 4.0 | news | 1 sources: TechCrunch | 2026-12-10 | Government immigration systems around the world exposed millions of people’s passports and travel data | https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/
@@ -115,8 +115,6 @@
   > Can vision-language-action (VLA) models act effectively in dynamic and strategic environments under real-time constraints? We present FoosBench, a benchmark…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-11 | Prompt2Fly: An LLM and Vision-Language Behavior Tree Framework for Autonomous Aerial Transportation | https://arxiv.org/abs/2612.15907
   > Aerial robots are versatile platforms for efficient package transportation in safety-critical scenarios, but reliable long-horizon mission execution requires…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-11 | Spatially-Grounded Lifelong Memory for Safe Task Planning of Embodied Agents | https://arxiv.org/abs/2612.16165
-  > Embodied agents operating in open-world environments require lifelong learning capabilities to accumulate knowledge and accomplish a stream of diverse tasks…
 
 ## science (162 stories)
 - 4.5 | journal | 1 sources: Nature Communications | 2026-12-10 | Intrabody-guided synapse proteomics defines pyramidal neuron input architecture and remodeling in disease | https://www.nature.com/articles/s41467-026-79927-2
@@ -229,7 +227,7 @@
 - 4.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-10 | A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation | https://arxiv.org/abs/2612.13797
   > Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limited. This study presents a developer-conducted comparison of NeuralSound and Moises using all 50 recordings from the MUSDB18-HQ test set in a two-stem vocals/accompaniment setting. Both services processed identical, unmodified…
 
-## music (129 stories)
+## music (138 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-10 | Black Octopus Sound Midnight Rollers by Imaginate Sound | https://www.kvraudio.com/product/midnight-rollers-by-imaginate-sound-by-black-octopus-sound?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42095
   > Black Octopus Sound and Imaginate Sound have released Midnight Rollers - a collection of Samples and Serum 2 Presets - ideal for Deep, Dark Drum and Bass. What's inside: 100% Royalty Free Sounds. Cleared for: Spotify, Youtube, Soundcloud, Record Label Releases. 1.11 GB Total Size. 678 Total Files. 110 Synth Loops 36 Lead Loops. 25 Key Loops. 20 Arp Loops. 20 Pad Loops. 9 Pluck Loops. 97 Synth One…
 - 5.5 | news | 2 sources: Synth Anatomy; Gearnews | 2026-12-10 | Waldorf Blofeld Orange: the final edition of a modern classic Synthesizer | https://synthanatomy.com/2026/12/waldorf-blofeld-orange-the-final-edition-of-a-modern-classic-synthesizer.html

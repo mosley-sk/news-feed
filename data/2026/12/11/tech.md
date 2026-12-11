@@ -1,4 +1,4 @@
-# tech — 2026-12-11 (Tokyo) — 224 items
+# tech — 2026-12-11 (Tokyo) — 248 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-10 | West Virginia Is Building America's Data-Center Dystopia | https://www.404media.co/west-virginia-is-building-americas-data-center-dystopia/
@@ -21,6 +21,7 @@
 - news | Hacker News (200+ points) | 2026-12-07 | Raspberry Pi 5 sees suspend to RAM support | https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/
 - news | Hacker News (200+ points) | 2026-12-08 | Surviving the RAMpocalypse: swap, zram and zswap on Linux | https://blog.bosscher.ch/posts/linux_memory_hierarchy/
 - news | Hacker News (200+ points) | 2026-12-09 | Wonder where generic drug names come from? Two women in Chicago, that's where | https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html
+- news | Hacker News (200+ points) | 2026-12-09 | Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded | https://thanosapollo.org/posts/romacs-intro/
 - news | Hacker News (200+ points) | 2026-12-10 | Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation | https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW
 - news | Hacker News (200+ points) | 2026-12-10 | Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6) | https://www.fortiguard.com/psirt/FG-IR-26-290
 - news | Hacker News (200+ points) | 2026-12-10 | Cloudflare's forced withdrawal of 1.1.1.1 from Belgium | https://blog.cloudflare.com/1111-withdrawal-from-belgium/
@@ -36,9 +37,11 @@
 - news | Hacker News (200+ points) | 2026-12-10 | Worst. Car Rental. Ever. | http://blog.rongarret.info/2026/12/worst-car-rental-ever.html
 - news | Hacker News (200+ points) | 2026-12-10 | Attention really is all you need | https://nickalexander.org/attention-really-is-all-you-need.html
 - news | Hacker News (200+ points) | 2026-12-10 | GitLab Pushes a Prompt Injection to Every Instance | https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/
+- news | Hacker News (200+ points) | 2026-12-10 | Visualizing code helps a lot | https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot
 - news | Hacker News (200+ points) | 2026-12-10 | Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel | https://www.bbc.com/news/articles/cvj6lg1nk2p2o
 - news | Hacker News (200+ points) | 2026-12-10 | Bring back netbooks please | https://jetgirl.art/bring-back-netbooks-please/
 - news | Hacker News (200+ points) | 2026-12-11 | US govt and frontier AI labs plotting to quickly kill off open-weight AI models | https://twitter.com/franzbruckhoff/status/2130839147124519241
+- news | Hacker News (200+ points) | 2026-12-11 | Is your son an open source AI hacker? | https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html
 - blog | Hugging Face blog | 2026-12-10 | Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations | https://huggingface.co/blog/evaleval-eu-ai-office
 - blog | Hugging Face blog | 2026-12-10 | Phonon TTS now speaks 15 languages | https://huggingface.co/blog/phonon-15-languages
 - blog | Hugging Face blog | 2026-12-10 | Accelerating Color’s beta development with open models | https://huggingface.co/blog/color-speech
@@ -74,6 +77,8 @@
 - news | TechCrunch | 2026-12-10 | StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4 | https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/
 - news | TechCrunch | 2026-12-10 | It shouldn’t be this easy to launch an online smear campaign | https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/
 - news | TechCrunch | 2026-12-11 | Nvidia’s stock gives back its Huang bump entirely | https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/
+- news | TechCrunch | 2026-12-11 | Ex-special forces founders raise $24.5M to bring military tactics to disasters | https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/
+- news | TechCrunch | 2026-12-11 | AI agent Instinct rolls out its own app ahead of WhatsApp removal | https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/
 - news | Techmeme | 2026-12-10 | Jensen Huang is set to appear before the House Permanent Select Committee on Intelligence for a closed-door hearing on Thursday, his third hearing in two weeks (David McCabe/New York Times) | https://www.techmeme.com/261210/p14#a261210p14
 - news | Techmeme | 2026-12-10 | A look at the NSA's history with encryption after the agency's AI warnings; companies should look past the NSA's advice to the options cryptographers trust most (Christopher Soghoian) | https://www.techmeme.com/261210/p15#a261210p15
 - news | Techmeme | 2026-12-10 | Amazon SVP Panos Panay says the company plans "a whole slew of new devices" over the coming years, including a push into mobile AI gadgets "for sure" in 2027 (Mark Gurman/Bloomberg) | https://www.techmeme.com/261210/p16#a261210p16
@@ -113,6 +118,7 @@
 - news | Techmeme | 2026-12-11 | Rowan says it is pausing work on its Texas data center, part of a $4.2B buildout leased to a major US tech firm, while a state-ordered audit delays grid hookup (Naureen S Malik/Bloomberg) | https://www.techmeme.com/261210/p55#a261210p55
 - news | Techmeme | 2026-12-11 | Letter: Indian officials back away from requiring messaging apps to adopt SIM binding, urging them to roll out automatic account linking to SIM cards (Reuters) | https://www.techmeme.com/261210/p56#a261210p56
 - news | Techmeme | 2026-12-11 | The US House adds the STOP CSAM Act to the must-pass National Defense Authorization Act, potentially forcing cloud services to scan encrypted files and images (Matthew Green/@matthew_d_green) | https://www.techmeme.com/261211/p1#a261211p1
+- news | Techmeme | 2026-12-11 | A look at growing data center protests in India, threatening $200B+ in planned investments by the Ambani and Adani families, Google, Amazon, and others (Bloomberg) | https://www.techmeme.com/261211/p2#a261211p2
 - news | The Register | 2026-12-10 | E-tailer tied 2FA to an employee’s phone - then lost access to accounts after they quit | https://www.theregister.com/security/2026/12/10/e-tailer-tied-2fa-to-an-employees-phone-then-lost-access-to-accounts-after-they-quit/5315752
 - news | The Register | 2026-12-10 | MPs press datacenter lobby on water, sovereignty, and local community say | https://www.theregister.com/off-prem/2026/12/10/mps-press-datacenter-lobby-on-water-sovereignty-and-local-community-say/5315553
 - news | The Register | 2026-12-10 | Developer gives vintage Sun workstation a reason to boot again | https://www.theregister.com/os-platforms/2026/12/10/developer-gives-vintage-sun-workstation-a-reason-to-boot-again/5315597
@@ -126,6 +132,7 @@
 - news | The Register | 2026-12-10 | Acorn Computers co-founder Chris Curry ushered in the Arm processor | https://www.theregister.com/systems/2026/12/10/acorn-computers-co-founder-chris-curry-ushered-in-the-arm-processor/5315952
 - news | The Register | 2026-12-11 | Internet Society warns US ban on carrier RETN ‘threatens the open internet’ | https://www.theregister.com/networks/2026/12/11/internet-society-warns-us-ban-on-carrier-retn-threatens-the-open-internet/5315987
 - news | The Register | 2026-12-11 | Nvidia won’t sell GPUs to ‘regional cloud providers’ - will ship entire systems it owns instead | https://www.theregister.com/systems/2026/12/11/nvidia-wont-sell-gpus-to-regional-cloud-providers-will-ship-entire-systems-it-owns-instead/5315995
+- news | The Register | 2026-12-11 | Newly approved P802.3dj standard spins Ethernet to 1.6 terabits per second | https://www.theregister.com/networks/2026/12/11/newly-approved-p8023dj-standard-spins-ethernet-to-16-terabits-per-second/5316002
 - news | The Verge | 2026-12-10 | Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs | https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals
 - news | The Verge | 2026-12-10 | How do you capture a data center? | https://www.theverge.com/tech/1048448/data-center-photography-stephen-voss
 - news | The Verge | 2026-12-10 | Xiaomi 18 boasts the best of the 18 Pro’s camera | https://www.theverge.com/tech/1053560/xiaomi-18-launch-china-cameras-specs-price
@@ -165,6 +172,23 @@
 - news | Wired | 2026-12-10 | Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee | https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/
 - news | Wired | 2026-12-11 | The Nvidia Scandal Is Derailing the Debate Over US Chip Controls on China | https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/
 - news | Wired | 2026-12-11 | ‘GTA VI’ Wins Game of the Year Because of Course It Does | https://www.wired.com/story/gta-vi-nearly-sweeps-the-game-awards/
+- news | Wired | 2026-12-11 | Hydrow Discount Code: Save Up to $150 | December 2026 | https://www.wired.com/story/hydrow-discount-code/
+- news | Wired | 2026-12-11 | HelloFresh Promo Codes: 55% Off for December 2026 | https://www.wired.com/story/hellofresh-coupon/
+- news | Wired | 2026-12-11 | Birdfy Discount Codes: 15% Off Sitewide | https://www.wired.com/story/birdfy-discount-code/
+- news | Wired | 2026-12-11 | AirDoctor Coupon Codes: 40% Off | December 2026 | https://www.wired.com/story/airdoctor-coupon-code/
+- news | Wired | 2026-12-11 | Priceline Promo Codes & Coupons: 10% Off December 2026 | https://www.wired.com/story/priceline-promo-code/
+- news | Wired | 2026-12-11 | Hotels.com Coupon Codes: 50% Off for December 2026 | https://www.wired.com/story/hotels-com-coupon/
+- news | Wired | 2026-12-11 | Lego Promo Code | 20% Off December 2026 | https://www.wired.com/story/lego-promo-code/
+- news | Wired | 2026-12-11 | Acer Promo Codes: 40% Off | https://www.wired.com/story/acer-promo-code/
+- news | Wired | 2026-12-11 | Logitech Promo Codes and Deals: Up to $100 Off | https://www.wired.com/story/logitech-promo-code/
+- news | Wired | 2026-12-11 | PlayStation Discount Code: 15% Off | December 2026 | https://www.wired.com/story/playstation-discount-code/
+- news | Wired | 2026-12-11 | L.L.Bean Promo Codes and Coupons: 75% Off | https://www.wired.com/story/ll-bean-promo-code/
+- news | Wired | 2026-12-11 | Western Digital Promo Code: 15% Off | https://www.wired.com/story/western-digital-promo-code/
+- news | Wired | 2026-12-11 | Maytag Promo Codes: 15% Off Appliances | https://www.wired.com/story/maytag-promo-code/
+- news | Wired | 2026-12-11 | Fanatics Promo Code: 10% Off | https://www.wired.com/story/fanatics-promo-code/
+- news | Wired | 2026-12-11 | Womanizer Coupons: Save 15% in December 2026 | https://www.wired.com/story/womanizer-coupon/
+- news | Wired | 2026-12-11 | ExpressVPN Coupons: 80% Off | https://www.wired.com/story/expressvpn-coupons/
+- news | Wired | 2026-12-11 | Ring Promo Code: 50% Off | https://www.wired.com/story/ring-promo-code/
 - preprint | arXiv cs.RO (robotics) | 2026-12-11 | OOD-Aware Joint Prediction and Planning for Autonomous Driving with Contrastive Learning and Reconstruction-Based Filtering | https://arxiv.org/abs/2612.15629
 - preprint | arXiv cs.RO (robotics) | 2026-12-11 | A Kresling Origami Locomotor with Adaptive Control for Granular Terrain Mobility | https://arxiv.org/abs/2612.15687
 - preprint | arXiv cs.RO (robotics) | 2026-12-11 | How a Small Pose Term Removes the Local Minima of Image-Based Visual Servoing: A Saddle-Node Analysis of Hybrid 2D/3D Control | https://arxiv.org/abs/2612.15817
