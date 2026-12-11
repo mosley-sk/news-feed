@@ -1,11 +1,11 @@
 # Candidates — 2026-12-12 (Tokyo) — last 24h
-# 1799 items collected, 1755 after mutes, 1618 distinct stories; top stories per section below.
+# 1894 items collected, 1850 after mutes, 1701 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (232 stories)
-- 18.5 | news | 10 sources: CNBC Top News; Al Jazeera; The Guardian World; New York Times World +6 | 2026-12-11 | Gadi Eisenkot becomes Israel’s prime minister, unseating Benjamin Netanyahu | https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu
+## world (265 stories)
+- 18.5 | news | 10 sources: CNBC Top News; Al Jazeera; France 24; The Guardian World +6 | 2026-12-11 | Gadi Eisenkot becomes Israel’s prime minister, unseating Benjamin Netanyahu | https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu
   > Gadi Eisenkot, a retired general, became Israel's new prime minister Thursday after winning a narrow confidence vote in parliament to form a new government, sending Benjamin Netanyahu into the opposition and disbanding the most nationalist government in Israeli history. Eisenkot told a sometimes raucous parliament he would “heal the wounds” at home and abroad after years of turmoil. He must lead…
   also: https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html https://www.aljazeera.com/video/newsfeed/2026/12/11/palestinians-in-gaza-sceptical-of-change-under-new-pm-eisenkot?traffic_source=rss
 - 8.0 | news | 3 sources: BBC Asia; France 24; Nikkei Asia | 2026-12-10 | Nvidia unveils AI chip supply overhaul to stop China diversion | https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion
@@ -20,6 +20,9 @@
 - 4.5 | news | 2 sources: France 24; Japan Today | 2026-12-11 | Nvidia CEO Jensen Huang's apology does little to calm lawmakers' anger | https://www.france24.com/en/video/20261211-nvidia-ceo-jensen-huang-s-apology-does-little-to-calm-lawmakers-anger
   > Embattled Nvidia CEO Jensen Huang apologised Thursday for exercising “poor judgment about security,” but did little to ease the mounting anger and outrage on…
   also: https://japantoday.com/category/world/nvidia-ceo-jensen-huang-is-returning-to-capitol-hill-as-probes-into-ai-chip-sales-deepen
+- 4.5 | news | 2 sources: France 24; Al Jazeera | 2026-12-11 | 'Life and death moment': International Criminal Court faces growing threats | https://www.france24.com/en/video/20261211-life-and-death-moment-international-criminal-court-faces-growing-threats
+  > Nobel Peace Prize laureate Navi Pillay has condemned US and Russian actions against the International Criminal Court (ICC), warning of growing threats to its…
+  also: https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-sv-navi-pillay-nobel-peace-prize?traffic_source=rss
 - 4.5 | news | 2 sources: The Guardian World; Al Jazeera | 2026-12-10 | US ends temporary protected status for eligible Lebanese people | https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended
   > Announcement comes as US state department warns American citizens: ‘Do not travel to Lebanon for any reason’ The US is terminating temporary protected status…
   also: https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss
@@ -29,16 +32,12 @@
 - 4.0 | news | 3 sources: Al Jazeera; The Guardian World; New York Times World | 2026-12-10 | Canada launches first foreign spy agency ‘to determine own destiny’ | https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency
   > Carney says agency, equivalent to UK’s MI6, will mean ‘greater strategic autonomy’ after decades relying on US Canada will launch its first foreign spy agency…
   also: https://www.aljazeera.com/news/2026/12/11/why-is-canada-launching-its-first-foreign-spy-agency?traffic_source=rss https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html
-- 4.0 | news | 1 sources: The Guardian World | 2026-12-10 | Foreign prison officers in England and Wales to keep jobs as government steps in | https://www.theguardian.com/society/2026/dec/10/overseas-prison-officers-england-wales-keep-jobs
-  > Ministers agree to extend temporary skilled worker visa arrangements for prison staff to July 2028 Hundreds of overseas prison officers in England and Wales…
-- 4.0 | news | 3 sources: Al Jazeera; France 24; BBC World | 2026-12-10 | REPLAY: Israel’s Eisenkot addresses Knesset ahead of vote on new govt | https://www.france24.com/en/video/20261210-replay-israel-s-eisenkot-addresses-knesset-ahead-of-vote-on-new-govt
-  > Israeli lawmakers expressed sharply contrasting views in the Knesset on Thursday, December 10, as parliament prepared to vote on a new government led by Gadi…
-  also: https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu?traffic_source=rss https://www.aljazeera.com/news/2026/12/10/trump-says-eisenkot-will-be-excellent-shortly-before-israeli-govt-vote?traffic_source=rss
-- 4.0 | news | 1 sources: France 24 | 2026-12-10 | Putin takes questions on Ukraine war at annual press conference and phone-in | https://www.france24.com/en/video/20261210-putin-takes-questions-on-ukraine-war-at-annual-press-conference-and-phone-in
-  > President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed…
-  also: https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference
+- 4.0 | news | 1 sources: Al Jazeera | 2026-12-11 | Prince Harry, Meghan, Modi and Altman named in massive passport data leak | https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss
+  > UK gov't investigating claims that flaws in immigration systems in six countries let hacker access passport details.
+- 4.0 | news | 1 sources: France 24 | 2026-12-11 | South Africa: Fate of refugees hangs in balance | https://www.france24.com/en/video/20261211-south-africa-fate-of-refugees-hangs-in-balance
+  > A group of undocumented migrants in South Africa's Lindela Repatriation Centre await a key judgement from the Johannesburg High Court. Their hopes of being…
 
-## japan (133 stories)
+## japan (134 stories)
 - 7.0 | news | 5 sources: Japan Today; Rolling Stone; The Hollywood Reporter; BBC World +1 | 2026-12-10 | Don McLean, who wrote the masterpiece eulogy 'American Pie,' dies at 81 | https://japantoday.com/category/entertainment/don-mclean-who-wrote-the-masterpiece-eulogy-%27american-pie-%27-dies-at-81
   > Don McLean, the singer-songwriter whose eulogy for the American dream set on the “day the music died” in the song “American Pie” became a nostalgic anthem for generations,…
   also: https://www.rollingstone.com/music/music-news/don-mclean-american-pie-singer-songwriter-dead-obituary-1235673836/ https://www.hollywoodreporter.com/music/music-news/don-mclean-dead-american-pie-singer-1236774294/
@@ -58,10 +57,10 @@
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-02 | Bank of Japan Accounts (November 30) | https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm
   also: https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261120.htm
 
-## markets (129 stories)
+## markets (146 stories)
 - 6.5 | news | 2 sources: CNBC Top News; The Verge | 2026-12-10 | Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling | https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing
   > Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will "retain ownership" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. "Had […]
-  also: https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html
+  also: https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html
 - 5.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-10 | A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction | https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories
   > Nscale announced it would be delaying construction of a major data center in West Virginia.
 - 5.0 | news | 1 sources: CNBC Top News | 2026-12-10 | White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing | https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html
@@ -77,12 +76,12 @@
 - 4.0 | official | 1 sources: Federal Reserve press releases | 2026-12-11 | Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank | https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm
 - 4.0 | news | 1 sources: WSJ Markets | 2026-12-11 | Yen Hovers Above 161 as Katayama Reiterates FX Stance | https://www.wsj.com/finance/currencies/japan-might-tap-fed-facility-to-defend-yen-e9c942d6?mod=rss_markets_main
   > The yen is little moved after the latest comments from Japanese Finance Minister Katayama, who reiterated that Tokyo is ready to intervene when needed.
+- 3.0 | news | 1 sources: CNBC Top News | 2026-12-11 | Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says | https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html
+  > House Intelligence Committee member Rep. Josh Gottheimer said he was concerned about Nvidia's chips being in compliance with U.S. export controls.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-11 | Jim Cramer's top 10 things to watch in the stock market Friday | https://www.cnbc.com/investingclub/2026/12/11/jim-cramers-top-10-things-to-watch-in-the-stock-market-friday.html
   > Futures mixed this morning after the S&P 500 and Nasdaq each sank more than 3% yesterday.
-- 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-11 | Trump Media’s shareholders are about to vote on its fusion merger. Democrats are gearing up to scrutinize the deal. | https://www.marketwatch.com/story/trump-medias-shareholders-are-about-to-vote-on-its-fusion-merger-democrats-are-gearing-up-to-scrutinize-the-deal-a153f104?mod=mw_rss_topstories
-  > Truth Social’s parent company on Monday will hold a shareholder vote on a merger with a nuclear-fusion company.
 
-## tech (231 stories)
+## tech (256 stories)
 - 7.0 | news | 3 sources: The Verge; Variety; Al Jazeera | 2026-12-11 | Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’ | https://variety.com/2026/gaming/news/xbox-responds-big-walk-boycott-game-awards-1236972256/
   > Xbox owner Microsoft has responded to a call for a boycott against the company, which was made by a developer behind hit indie game “Big Walk” during an acceptance speech at The Game Awards Thursday. “We respect the right of creators and players to express their views,” a Microsoft spokesperson said in a statement to […]
   also: https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards https://www.aljazeera.com/video/newsfeed/2026/12/11/free-palestine-gaming-award-winner-calls-for-xbox-boycott?traffic_source=rss
@@ -92,8 +91,11 @@
   > Aaron Holmes / The Information : Runlayer, which makes tools to monitor AI agents, raised a $90M Series B led by Iconiq at an $850M post-money valuation, bringing its total funding to $132M+ — A little over a year ago, I started hearing a refrain from IT executives: their companies' employees were asking AI agents …
 - 5.0 | news | 1 sources: Techmeme | 2026-12-11 | TSMC's expansion in Arizona, from a $12B commitment in 2020 to $265B, is drawing interest from tech, finance, retail, and other investors in the Phoenix area (Cheng Ting-Fang/Nikkei Asia) | https://www.techmeme.com/261211/p3#a261211p3
   > Cheng Ting-Fang / Nikkei Asia : TSMC's expansion in Arizona, from a $12B commitment in 2020 to $265B, is drawing interest from tech, finance, retail, and other investors in the Phoenix area — PHOENIX, Arizona — Jenny Huang worked as a display industry engineer in Taiwan before quitting to move to Arizona in early 2023 …
+- 4.5 | news | 2 sources: The Verge; Techmeme | 2026-12-11 | OpenAI says GPT-6.3 Astra can natively process audio and video together instead of as still images and transcripts, making video faster and cheaper to analyze (Emma Roth/The Verge) | https://www.techmeme.com/261211/p21#a261211p21
+  > Emma Roth / The Verge : OpenAI says GPT-6.3 Astra can natively process audio and video together instead of as still images and transcripts, making video faster and cheaper to analyze — OpenAI's latest flagship AI model processes audio and video together instead of as still images and text transcripts to have more information about what is happening.
+  also: https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra
 - 4.5 | news | 2 sources: TechCrunch; Techmeme | 2026-12-11 | Jeff Klingner, a Google engineer for 14 years, resigned from his role because he was "alarmed about the reckless pace of AI development" at the company (Rebecca Bellan/TechCrunch) | https://www.techmeme.com/261210/p54#a261210p54
-  > Rebecca Bellan / TechCrunch : Jeff Klingner, a Google engineer for 14 years, resigned from his role because he was “alarmed about the reckless pace of AI development” at the company — Jeff Klingner, a Google engineer for 14 years, publicly resigned on Thursday over AI safety concerns.
+  > Rebecca Bellan / TechCrunch : Jeff Klingner, a Google engineer for 14 years, resigned from his role because he was “alarmed about the reckless pace of AI…
   also: https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/
 - 4.5 | news | 2 sources: Wired; Al Jazeera | 2026-12-11 | The Nvidia Scandal Is Derailing the Debate Over US Chip Controls on China | https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/
   > Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.
@@ -113,8 +115,6 @@
   > Can vision-language-action (VLA) models act effectively in dynamic and strategic environments under real-time constraints? We present FoosBench, a benchmark…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-11 | Prompt2Fly: An LLM and Vision-Language Behavior Tree Framework for Autonomous Aerial Transportation | https://arxiv.org/abs/2612.15907
   > Aerial robots are versatile platforms for efficient package transportation in safety-critical scenarios, but reliable long-horizon mission execution requires…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-11 | Spatially-Grounded Lifelong Memory for Safe Task Planning of Embodied Agents | https://arxiv.org/abs/2612.16165
-  > Embodied agents operating in open-world environments require lifelong learning capabilities to accumulate knowledge and accomplish a stream of diverse tasks…
 
 ## science (149 stories)
 - 4.5 | journal | 1 sources: Nature | 2026-12-11 | ‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming | https://www.nature.com/articles/d41586-026-04061-4
@@ -229,7 +229,7 @@
 - 1.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-11 | ML Model to Identify Neurological, Respiratory, Voice, and Mood Disorders from Voice Signals | https://arxiv.org/abs/2612.15981
   > Machine learning models offer advancements and streamlining of medical diagnose by providing a cost efficient, noninvasive way to detect and diagnose an individual for Neurological, Respiratory, Voice, and Mood Disorders. This study investigates whether a speech-based model can use acoustic biomarkers in such a way to detect and pre-screen speakers for broad clinical categories. We use the…
 
-## music (120 stories)
+## music (128 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-11 | BangerLoops Chems - Afrobeats Loops | https://www.kvraudio.com/product/chems---afrobeats-loops-by-bangerloops?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42162
   > Chems - Afrobeats Loops is a 240+ file, 100% royalty-free Afrobeats and Afro-fusion sample pack from BangerLoops. Mixed, EQ'd, and ready to drag-and-drop or customize in any DAW, Chems delivers guitars, brass, keys, groovy drums, percussion, and atmospheric vocals & harmonies for modern Afrobeats and Afro-Pop production. What's Included (240+ Files): - 140x WAV Loops (melodies, guitars, brass,…
 - 6.0 | news | 1 sources: KVR Audio effects news | 2026-12-10 | ivoschi updates MidiBro 2 to v2.3 - AI assistant control via MCP | https://www.kvraudio.com/news/ivoschi-updates-midibro-2-to-v2-3---ai-assistant-control-via-mcp-70504?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70504
@@ -246,6 +246,9 @@
 - 5.5 | news | 2 sources: KVR Audio instruments news; KVR new plugins & apps | 2026-12-11 | Amilo Collide | https://www.kvraudio.com/product/collide-by-amilo?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42151
   > Collide by Amilo is a chord instrument. Pick a key and press one of seven pads: you get a chord that fits. Press the next pad and every voice slides to its new…
   also: https://www.kvraudio.com/news/amilo-releases-collide---gliding-chord-instrument-70517?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70517
+- 4.5 | news | 2 sources: Bedroom Producers Blog; KVR Audio top stories | 2026-12-10 | Imaginando releases LUME - free music visualizer | https://www.kvraudio.com/news/imaginando-releases-lume---free-music-visualizer-70496?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70496
+  > Imaginando has released LUME , a free music visualizer for macOS and Windows. LUME draws visuals for whatever the computer is playing, from Spotify, a browser…
+  also: https://bedroomproducersblog.com/2026/12/11/imaginando-lume/
 - 4.0 | news | 1 sources: KVR Audio top stories | 2026-12-11 | Audiomodern releases free Filterstep 2 for iPad | https://www.kvraudio.com/news/audiomodern-releases-free-filterstep-2-for-ipad-70516?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70516
   > Audiomodern has released Filterstep 2 for iPad , a free creative motion filter with five sequencing modes, custom filter curves and independent stereo…
 - 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-11 | Stradal Audio launches seven plug-ins for film scoring, trailer music and sound design | https://www.kvraudio.com/news/stradal-audio-launches-seven-plug-ins-for-film-scoring-trailer-music-and-sound-design-70512?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70512
@@ -256,11 +259,8 @@
   > MFKNE has announced the release of a loop-based DAW built for making and remixing tracks from loops and whole songs. A loop plays in the project tempo the…
 - 4.0 | news | 1 sources: Rekkerd | 2026-12-11 | Panorama Audio Labs releases Panomatrix multiband matrix processor | https://rekkerd.org/panorama-audio-labs-releases-panomatrix-multiband-matrix-processor/
   > Panorama Audio Labs has announced the launch of a first in mastering-grade multiband matrix processing. Engineers can now turn traditional mid-side and…
-- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-11 | Paraflex Audio Paraflex DX | https://www.kvraudio.com/product/paraflex-dx-by-paraflex-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42161
-  > Even, clean dialogue, as it plays . Put DX on a dialogue track and it brings every line to one speech level, carries room tone across the cuts, turns noise and…
-  also: https://www.kvraudio.com/product/confluence-by-paraflex-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42160
 
-## culture (105 stories)
+## culture (104 stories)
 - 4.5 | news | 2 sources: Mashable; Japan Today | 2026-12-10 | Time names Anthropic CEO Dario Amodei as Person of the Year | https://japantoday.com/category/tech/time-names-anthropic-ceo-dario-amodei-as-person-of-the-year1
   > Time magazine on Thursday named Anthropic chief executive Dario Amodei as its Person of the Year, heralding the tech entrepreneur as "author of this dizzying moment" in rapidly…
   also: https://mashable.com/tech/dario-amodei-time-person-of-the-year-2026

@@ -1,28 +1,50 @@
-# tech — 2026-12-12 (Tokyo) — 38 items
+# tech — 2026-12-12 (Tokyo) — 66 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-11 | Podcast: The New Apple Watch Will Record Everyone, All the Time | https://www.404media.co/podcast-the-new-apple-watch-will-record-everyone-all-the-time/
+- news | 404 Media | 2026-12-11 | Arizona County Approved Elon Musk’s $50 Billion Data Center After 9 Hour Meeting | https://www.404media.co/arizona-county-approved-elon-musks-50-billion-data-center-after-9-hour-meeting/
+- news | 404 Media | 2026-12-11 | Nothing burgers on the menu | https://www.404media.co/nothing-burgers-on-the-menu/
 - news | Ars Technica | 2026-12-11 | We may have spotted the first exomoons | https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/
 - news | Ars Technica | 2026-12-11 | Want to avoid mosquito bites? Skip the beer and sleep alone. | https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/
+- news | Ars Technica | 2026-12-11 | Why I didn’t miss CarPlay while driving the Rivian R2 | https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/
+- news | Ars Technica | 2026-12-11 | myQ revises terms of service after seeking “irrevocable” rights to users’ footage | https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/
+- news | Ars Technica | 2026-12-11 | Trump FCC repeal of TV ownership cap to take effect as court denies stay request | https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/
+- news | Ars Technica | 2026-12-11 | Rise of US delivery drones spurs record noise complaints, DIY flight trackers | https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/
 - blog | Google DeepMind blog | 2026-12-11 | Easing power grid congestion | https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
 - news | Hacker News (200+ points) | 2026-12-11 | How to Make Real Pixel Art Games with AI | https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai
 - news | Hacker News (200+ points) | 2026-12-11 | Compromising Global Passport, Visa and Immigration Systems | https://eaton-works.com/2026/12/10/god-mode-at-the-border/
 - news | Hacker News (200+ points) | 2026-12-11 | OpenFace – a permanent archive for open-source AI models | https://openface.co/
 - news | Hacker News (200+ points) | 2026-12-11 | Don McLean has died | https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/
 - news | Hacker News (200+ points) | 2026-12-11 | Whoops We All Relied on Microsoft and Got Burned Again | https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/
+- news | Hacker News (200+ points) | 2026-12-11 | A Statement from Cryptography Researchers | https://cryptography-letter.ai
+- news | Hacker News (200+ points) | 2026-12-11 | HashiCorp hasn't updated about the breach since 44 hours | https://twitter.com/GergelyOrosz/status/2131369752366821563
+- news | Hacker News (200+ points) | 2026-12-11 | Radius | https://earendil.com/posts/radius/
 - news | Hacker News (200+ points) | 2026-12-11 | Stop the STOP CSAM Act | https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/
+- news | Hacker News (200+ points) | 2026-12-11 | Claude suspected I was removing DRM from Kindle books (I own) & shut itself down | https://twitter.com/jcenters/status/2131159012800626885
+- news | Hacker News (200+ points) | 2026-12-11 | Revealed: UK Police Are Using Phone-Extraction Technology Against Activists | https://zeteo.uk/p/revealed-how-uk-police-use-phone
 - news | IEEE Spectrum | 2026-12-11 | Humans Have Rights. Machines Do Not | https://spectrum.ieee.org/human-vs-machine-rights
+- news | IEEE Spectrum | 2026-12-11 | A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom | https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria
+- news | MIT Technology Review | 2026-12-11 | Why dim software factories are the way forward | https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/
 - blog | OpenAI news | 2026-12-11 | How Mozilla used GPT-6 Cyber to find 146 Firefox bugs | https://openai.com/business/customer-stories/mozilla-firefox-security
 - news | TechCrunch | 2026-12-10 | StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4 | https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/
 - news | TechCrunch | 2026-12-11 | Jensen Huang had another bad day in Congress | https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/
 - news | TechCrunch | 2026-12-11 | Sex, drugs, and security clearances: The trouble with nationalizing AI | https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/
 - news | TechCrunch | 2026-12-11 | SpaceX-inspired heat pump startup raises $320M to cool data centers | https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/
+- news | TechCrunch | 2026-12-11 | Threads gets its own version of Instagram’s ‘Close Friends’ | https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/
+- news | TechCrunch | 2026-12-11 | Anthropic co-founder Tom Brown is giving kids a piece of the AI boom | https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/
 - news | Techmeme | 2026-12-11 | The FDIC approves a final rule implementing the GENIUS Act, creating a pathway for agency-supervised banks to issue payment stablecoins through subsidiaries (Danny Park/The Block) | https://www.techmeme.com/261211/p10#a261211p10
 - news | Techmeme | 2026-12-11 | Volkswagen plans to develop custom chips to power functions like driver assistance, turning a factory in Dresden, Germany into a semiconductor research hub (William Wilkes/Bloomberg) | https://www.techmeme.com/261211/p11#a261211p11
 - news | Techmeme | 2026-12-11 | Anthropic's Risk Report update: misalignment risk is still "low" but has risen as its more capable "Model 7" is harder to assess, AI R&D risk is now "uncertain" (Anthropic) | https://www.techmeme.com/261211/p12#a261211p12
 - news | Techmeme | 2026-12-11 | Google puts TensorFlow into maintenance mode with version 2.22 and recommends Keras 3, JAX, or TorchTPU, which runs PyTorch on TPUs, for new generative AI work (Joab Jackson/The Register) | https://www.techmeme.com/261211/p13#a261211p13
 - news | Techmeme | 2026-12-11 | HashiCorp suspends its HCP Terraform cloud service after unauthorized access, days after restricting new releases over malicious activity in its build systems (Sinisa Markovic/Help Net Security) | https://www.techmeme.com/261211/p14#a261211p14
 - news | Techmeme | 2026-12-11 | Perfect, which lets users scroll personalized AI shopping videos generated in real time, faces backlash; it raised a $70M seed from Index, Sequoia, and others (Business Insider) | https://www.techmeme.com/261211/p15#a261211p15
+- news | Techmeme | 2026-12-11 | Brazil's Congress approves a 5% digital services tax on companies with €750M+ in global turnover, likely hitting Meta and Google, despite US tariff threats (Financial Times) | https://www.techmeme.com/261211/p16#a261211p16
+- news | Techmeme | 2026-12-11 | Source: Netflix won the US rights to the 2030 and 2034 men's World Cups in a $3.75B-$4B deal, topping the next highest bid by $700M; Fox paid $485M for 2026 (New York Post) | https://www.techmeme.com/261211/p17#a261211p17
+- news | Techmeme | 2026-12-11 | Sources: US officials and AI labs discuss "soft nationalization", like classifying frontier research, but many top researchers would struggle to get clearances (Axios) | https://www.techmeme.com/261211/p18#a261211p18
+- news | Techmeme | 2026-12-11 | Gavin Newsom signs his fifth AI EO this year on his way out of office, ordering emergency AI shutoff guidance, RSI monitoring metrics, and stronger encryption (Politico) | https://www.techmeme.com/261211/p19#a261211p19
+- news | Techmeme | 2026-12-11 | OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement (OpenAI) | https://www.techmeme.com/261211/p20#a261211p20
+- news | Techmeme | 2026-12-11 | OpenAI says GPT-6.3 Astra can natively process audio and video together instead of as still images and transcripts, making video faster and cheaper to analyze (Emma Roth/The Verge) | https://www.techmeme.com/261211/p21#a261211p21
+- news | Techmeme | 2026-12-11 | GPT-6.3 Astra introduces a persistent mode in Codex and the Responses API, which OpenAI says lets it work independently for hours, sometimes more than a day (Zac Hall/9to5Mac) | https://www.techmeme.com/261211/p22#a261211p22
 - news | The Register | 2026-12-11 | VIP passports exposed by Swiss cheese border security | https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083
 - news | The Register | 2026-12-11 | ShinyHunters FBI data raid affected 100,000+ people, congressman reveals | https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143
 - news | The Register | 2026-12-11 | Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle | https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033
@@ -36,6 +58,12 @@
 - news | The Verge | 2026-12-11 | The Alexa Photo Frame is a great gift now that it’s nearly 50 percent off | https://www.theverge.com/gadgets/1054043/amazon-alexa-photo-frame-govee-floor-lamp-3-deal-sale
 - news | The Verge | 2026-12-11 | Researcher accessed Sam Altman, Bill Gates, and world leaders’ passports after uncovering border control flaws | https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws
 - news | The Verge | 2026-12-11 | Sneaking a warrantless wiretapping extension into Congress failed — for now | https://www.theverge.com/policy/1053262/fisa-section-702-ndaa
+- news | The Verge | 2026-12-11 | Netflix is reportedly paying up to $4 billion to stream the next two World Cups | https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal
+- news | The Verge | 2026-12-11 | Repairing Snap’s Specs AR glasses won’t be easy, iFixit’s teardown finds | https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue
+- news | The Verge | 2026-12-11 | Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue | https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google
+- news | The Verge | 2026-12-11 | This is Microsoft’s new Windows 11 wallpaper | https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper
+- news | The Verge | 2026-12-11 | OpenAI says GPT-6.3 Astra now natively understands video and audio | https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra
+- news | The Verge | 2026-12-11 | Amazon’s newest Kindles just received their first big discount | https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale
 - news | Wired | 2026-12-11 | Aura’s Holiday Sale (2026): A Perfect Last-Minute Gift | https://www.wired.com/story/aura-frames-holiday-sale-12-2026/
 - news | Wired | 2026-12-11 | It’s Time for Nvidia to Grow Up—For Better or Worse | https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/
 - news | Wired | 2026-12-11 | What Counts As a Measles Death? | https://www.wired.com/story/what-counts-as-a-measles-death/

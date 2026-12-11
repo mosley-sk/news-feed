@@ -1,4 +1,4 @@
-# world — 2026-12-12 (Tokyo) — 47 items
+# world — 2026-12-12 (Tokyo) — 85 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-11 | Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power | https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss
@@ -18,6 +18,17 @@
 - news | Al Jazeera | 2026-12-11 | Walking a fine line: Hezbollah and government positions harden in Lebanon | https://www.aljazeera.com/news/2026/12/11/hezbollah-government-lebanon-positions-harden?traffic_source=rss
 - news | Al Jazeera | 2026-12-11 | Russia’s Lavrov: West has been ‘absolutely hypocritical’ on Ukraine | https://www.aljazeera.com/video/the-bottom-line/2026/12/11/russias-lavrov-west-has-been-absolutely-hypocritical-on-ukraine?traffic_source=rss
 - news | Al Jazeera | 2026-12-11 | After Ocasio-Cortez passes on White House, what do US progressives do now? | https://www.aljazeera.com/news/2026/12/11/after-ocasio-cortez-passes-on-white-house-what-do-us-progressives-do-now?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Human Rights Watch urges probe into alleged war crimes in Ethiopia’s Tigray | https://www.aljazeera.com/news/2026/12/11/human-rights-watch-urges-probe-into-alleged-war-crimes-in-ethiopias-tigray?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Chelsea’s Alonso speaks to Palmer, Rogers over reported hotel incident | https://www.aljazeera.com/sports/2026/12/11/chelseas-alonso-speaks-to-palmer-rogers-over-reported-hotel-incident?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | UK watchdog opens probe into BDO audits of Manchester City | https://www.aljazeera.com/sports/2026/12/11/uk-watchdog-opens-probe-into-bdo-audits-of-manchester-city?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Pentagon blocked by US appeals court from punishing Senator Mark Kelly | https://www.aljazeera.com/news/2026/12/11/pentagon-blocked-by-us-appeals-court-from-punishing-senator-mark-kelly?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Pope Leo meets stars ahead of Vatican Christmas concert | https://www.aljazeera.com/video/newsfeed/2026/12/11/pope-leo-meets-stars-ahead-of-vatican-christmas-concert?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Putin appears to forget Russian national anthem on live television | https://www.aljazeera.com/video/newsfeed/2026/12/11/putin-appears-to-forget-russian-national-anthem-on-live-television?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Israel’s ambassador to the US to resign amid change of gov’t: Reports | https://www.aljazeera.com/news/2026/12/11/israels-ambassador-to-the-us-to-resign-amid-change-of-govt-reports?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Are the UK’s border policies making small boat crossings deadlier? | https://www.aljazeera.com/video/newsfeed/2026/12/11/are-the-uks-border-policies-making-small-boat-crossings-deadlier?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | US House passes a 5-year farm bill with rare buy-in from both parties | https://www.aljazeera.com/economy/2026/12/11/us-house-passes-a-5-year-farm-bill-with-rare-buy-in-from-both-parties?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Prince Harry, Meghan, Modi and Altman named in massive passport data leak | https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | USA draw rivals Sweden at FIFA Women’s World Cup 2027 | https://www.aljazeera.com/sports/2026/12/11/usa-draw-rivals-sweden-at-fifa-womens-world-cup-2027?traffic_source=rss
 - news | BBC World | 2026-12-11 | What to know about the new US ban on popular hemp products | https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-11 | God, drugs and rock 'n' roll - the true meaning of Don McLean's American Pie | https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-11 | Children allowed to keep gold jewellery worth €28,000 found in German woods | https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss
@@ -36,8 +47,30 @@
 - news | France 24 | 2026-12-11 | Nvidia CEO Jensen Huang's apology does little to calm lawmakers' anger | https://www.france24.com/en/video/20261211-nvidia-ceo-jensen-huang-s-apology-does-little-to-calm-lawmakers-anger
 - news | France 24 | 2026-12-11 | Author Salman Rushdie’s attacker gets 10 extra years prison time | https://www.france24.com/en/video/20261211-author-salman-rushdie-s-attacker-gets-10-extra-years-prison-time
 - news | France 24 | 2026-12-11 | Fight against Haitian gangs causes hundreds to flee their homes | https://www.france24.com/en/video/20261211-fight-against-haitian-gangs-causes-hundreds-to-flee-their-homes
+- news | France 24 | 2026-12-11 | Bye-bye, Bibi? In Israel, a Netanyahu comeback looks harder than ever | https://www.france24.com/en/video/20261211-bye-bye-bibi-in-israel-a-netanyahu-comeback-looks-harder-than-ever
+- news | France 24 | 2026-12-11 | 'We can breathe': Tel Aviv party celebrates Netanyahu fall | https://www.france24.com/en/video/20261211-we-can-breathe-tel-aviv-party-celebrates-netanyahu-fall
+- news | France 24 | 2026-12-11 | US senators to probe Trump's use of $300 million TikTok settlement for 'vanity projects' | https://www.france24.com/en/americas/20261211-us-senators-to-probe-trump-s-use-of-300-million-tiktok-settlement-for-vanity-projects
+- news | France 24 | 2026-12-11 | ‘I regret nothing’: Here’s why this man slapped French billionaire Vincent Bolloré | https://www.france24.com/en/video/20261211-i-regret-nothing-here-s-why-this-man-slapped-french-billionaire-vincent-bollor%C3%A9
+- news | France 24 | 2026-12-11 | More than a landmark: Guggenheim opens in Abu Dhabi | https://www.france24.com/en/tv-shows/arts24/20261211-more-than-a-landmark-guggenheim-opens-in-abu-dhabi
+- news | France 24 | 2026-12-11 | In Moldova, unequal access to water is exacerbated by climate change | https://www.france24.com/en/tv-shows/focus/20261211-in-moldova-unequal-access-to-water-is-exacerbated-by-climate-change
+- news | France 24 | 2026-12-11 | A moment of truth for the EU budget: Countries scramble to reach a deal | https://www.france24.com/en/tv-shows/talking-europe/20261211-a-moment-of-truth-for-the-eu-budget-countries-scramble-to-reach-a-deal
+- news | France 24 | 2026-12-11 | FRANCE 24's 20th anniversary: Reporting from New York City | https://www.france24.com/en/video/20261211-france-24-s-20th-anniversary-reporting-from-new-york-city
+- news | France 24 | 2026-12-11 | Punch the adorable monkey has died | https://www.france24.com/en/video/20261211-punch-the-adorable-monkey-has-died
+- news | France 24 | 2026-12-11 | War in Ukraine: Russian 'insane, savage' strikes on Zaporizhzhia buses kill at least 25 | https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25
+- news | France 24 | 2026-12-11 | Eisenkot's coalition: United against Netanyahu, but divided on what comes next? | https://www.france24.com/en/video/20261211-eisenkot-s-coalition-united-against-netanyahu-but-divided-on-what-comes-next
+- news | France 24 | 2026-12-11 | 'Life and death moment': International Criminal Court faces growing threats | https://www.france24.com/en/video/20261211-life-and-death-moment-international-criminal-court-faces-growing-threats
+- news | France 24 | 2026-12-11 | South Africa: Fate of refugees hangs in balance | https://www.france24.com/en/video/20261211-south-africa-fate-of-refugees-hangs-in-balance
+- news | France 24 | 2026-12-11 | French elections 'a sort of Armageddon' for the EU: Italy's former PM Enrico Letta | https://www.france24.com/en/tv-shows/talking-europe/20261211-french-elections-a-sort-of-armageddon-for-the-eu-italy-s-former-pm-enrico-letta
+- news | France 24 | 2026-12-11 | Iraq closes Kurdistan border crossings with Iran | https://www.france24.com/en/middle-east/20261211-iraq-closes-kurdistan-border-crossings-iran
+- news | France 24 | 2026-12-11 | Israel's Eisenkot vows to boost military, meets Netanyahu on first day in office | https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office
+- news | France 24 | 2026-12-11 | 2027 Women's World Cup: Frace to face Iceland, Jamaica and Cameroon in group stage | https://www.france24.com/en/sport/20261211-2027-women-s-world-cup-frace-to-face-iceland-jamaica-and-cameroon-in-group-stage
 - news | NPR World | 2026-12-11 | Indonesia elects new vice president as authorities probe alleged plot | https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot
+- news | NPR World | 2026-12-11 | Guggenheim Abu Dhabi opens, casting a light on global pop art | https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art
+- news | New York Times World | 2026-12-11 | Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile | https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html
 - news | New York Times World | 2026-12-11 | Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders | https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html
+- news | New York Times World | 2026-12-11 | Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves | https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html
+- news | New York Times World | 2026-12-11 | India’s Prime Minister to Visit Canada and the U.S. | https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html
+- news | The Economist: The world this week | 2026-12-11 | Cover Story newsletter: How Putin’s war is wrecking Russia | https://www.economist.com/the-world-this-week/2026/12/11/cover-story-newsletter-how-putins-war-is-wrecking-russia
 - news | The Guardian World | 2026-12-11 | ‘Disgraceful’: Thames Water has spent £438m on fighting temporary nationalisation | https://www.theguardian.com/business/2026/dec/11/thames-water-fighting-temporary-nationalisation-legal-fees
 - news | The Guardian World | 2026-12-11 | Thomas Meaney leaves Granta after three and a half years as editor | https://www.theguardian.com/books/2026/dec/11/thomas-meaney-leaves-granta-after-three-and-a-half-years-as-editor
 - news | The Guardian World | 2026-12-11 | B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack | https://www.theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack
@@ -47,4 +80,9 @@
 - news | The Guardian World | 2026-12-11 | Bird that has fathered up to 70 chicks becomes oldest tit on record in UK | https://www.theguardian.com/environment/2026/dec/11/marsh-tit-bird-becomes-oldest-tit-on-record-uk
 - news | The Guardian World | 2026-12-11 | William the Conqueror’s thigh bone to be unearthed for his 1,000th birthday | https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday
 - news | The Guardian World | 2026-12-11 | Germany’s Christian Democrats vote to expel member for taking role under AfD state leader | https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader
+- news | The Guardian World | 2026-12-11 | Police hunt man after alleged attempted abduction of three-year-old girl in south London | https://www.theguardian.com/uk-news/2026/dec/11/police-hunt-man-alleged-attempted-abduction-girl-3-south-london
+- news | The Guardian World | 2026-12-11 | Andy Burnham had 54 meetings with Manchester City officials, records show | https://www.theguardian.com/politics/2026/dec/11/andy-burnham-meetings-manchester-city-officials-records-show
+- news | The Guardian World | 2026-12-11 | Burnham promises ‘profound’ change for struggling families in 10-year plan | https://www.theguardian.com/politics/2026/dec/11/burnham-promises-tangible-benefits-for-struggling-families-10-year-plan
+- news | The Guardian World | 2026-12-11 | Fraudster jailed after using false identities to avoid paying creditors nearly £3m | https://www.theguardian.com/business/2026/dec/11/fraudster-jailed-alse-identities-creditors
+- news | The Guardian World | 2026-12-11 | No 10 publishes Man City dossier outlining Burnham’s meetings with club – latest updates | https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates
 - official | UN News | 2026-12-11 | Ukraine: WHO delivers trauma kits amid spike in casualties | https://news.un.org/feed/view/en/story/2026/12/1168984
