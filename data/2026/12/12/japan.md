@@ -1,4 +1,4 @@
-# japan — 2026-12-12 (Tokyo) — 50 items
+# japan — 2026-12-12 (Tokyo) — 60 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-11 | Trump invites Israel's Eisenkot to the White House as both sides seek to mend ties | https://japantoday.com/category/world/world-leaders-congratulate-israel%E2%80%99s-new-prime-minister-as-challenges-loom-on-his-first-day-in-office
@@ -29,6 +29,7 @@
 - news | Japan Today | 2026-12-11 | Putin agrees to holiday ceasefire in Ukraine | https://japantoday.com/category/world/russia%27s-putin-agrees-to-a-holiday-ceasefire-in-ukraine
 - news | Japan Today | 2026-12-11 | Two dead as gunman opens fire at Milwaukee Islamic center | https://japantoday.com/category/world/two-dead-as-gunman-opens-fire-at-milwaukee-islamic-center-media-reports-say
 - news | Japan Today | 2026-12-11 | Modi arrives in Canada for first visit in a decade as protesters gather outside Toronto rally | https://japantoday.com/category/world/modi-arrives-in-canada-for-first-visit-in-a-decade-as-protesters-gather-outside-toronto-rally
+- news | Japan Today | 2026-12-12 | Kyiv car bomb kills general, 3 others; 25 people dead in two bus strikes | https://japantoday.com/category/world/kyiv-car-bomb-kills-general-25-people-dead-in-%27insane%27-bus-strikes1
 - news | Nikkei Asia |  | Japan ramps 5-year defense budget to $413bn under dual US, China pressure | https://asia.nikkei.com/politics/defense/japan-ramps-5-year-defense-budget-to-413bn-under-dual-us-china-pressure
 - news | Nikkei Asia |  | Japan Tobacco seeks to buy Imperial Brands with Marlboro owner Altria | https://asia.nikkei.com/business/business-deals/japan-tobacco-seeks-to-buy-imperial-brands-with-marlboro-owner-altria
 - news | Nikkei Asia |  | Chinese demand for Tokyo condos drops on tougher Japan visa rules | https://asia.nikkei.com/business/markets/property/chinese-demand-for-tokyo-condos-drops-on-tougher-japan-visa-rules
@@ -43,11 +44,20 @@
 - news | Nikkei Asia |  | Okinawa's Junglia theme park to offer annual pass to boost attendance | https://asia.nikkei.com/business/travel-leisure/okinawa-s-junglia-theme-park-to-offer-annual-pass-to-boost-attendance
 - news | Nikkei Asia |  | Five day trips from Kyoto to escape the crowds | https://asia.nikkei.com/life-arts/life/destinations/five-day-trips-from-kyoto-to-escape-the-crowds
 - news | Nikkei Asia |  | US battery probe poses new tariff threat for China and Asian suppliers | https://asia.nikkei.com/economy/trade-war/trump-tariffs/us-battery-probe-poses-new-tariff-threat-for-china-and-asian-suppliers
+- news | Nikkei Asia |  | Viral Chinese app lets users crowdsource opinions on impulse buys | https://asia.nikkei.com/business/technology/viral-chinese-app-lets-users-crowdsource-opinions-on-impulse-buys
 - news | The Japan Times | 2026-12-11 | ‘Grand Theft Auto VI’ caps record-breaking run with top Game Awards win | https://www.japantimes.co.jp/culture/2026/12/12/entertainment-news/game-awards-gta6/
 - news | The Japan Times | 2026-12-11 | Even in active Japan, sitting is costing the country billions | https://www.japantimes.co.jp/life/2026/12/12/lifestyle/sitting-health-sedentary-lifestyle-effects-japan/
 - news | The Japan Times | 2026-12-11 | In Japan, the wrapping is as important as the gift itself | https://www.japantimes.co.jp/life/2026/12/12/lifestyle/gift-wrapping-japan-presents-christmas-shopping-furoshiki/
 - news | The Japan Times | 2026-12-11 | Yen hovers near levels strategists flag for intervention risks | https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/
+- news | The Japan Times | 2026-12-11 | Gunman with swastika kills one at U.S. mosque before being shot dead | https://www.japantimes.co.jp/news/2026/12/12/world/crime-legal/gunman-us-mosque-shooting/
+- news | The Japan Times | 2026-12-11 | Xi puts AI job risks on China’s economic agenda for first time | https://www.japantimes.co.jp/business/2026/12/12/economy/xi-ai-job-risks-china/
+- news | The Japan Times | 2026-12-11 | Russia’s Putin agrees to a holiday ceasefire in Ukraine | https://www.japantimes.co.jp/news/2026/12/12/world/russia-putin-holiday-ceasefire-ukraine/
+- news | The Japan Times | 2026-12-11 | Hacker says he posted documents of world leaders in immigration system breach | https://www.japantimes.co.jp/news/2026/12/12/world/hacker-world-leaders-breach/
 - news | The Japan Times | 2026-12-12 | Ilia Malinin lands highest-scoring element in history en route to Grand Prix Final title | https://www.japantimes.co.jp/sports/2026/12/12/more-sports/ilia-malinin-grand-prix-final/
 - news | The Japan Times | 2026-12-12 | World’s oldest person Ethel Caterham dies at 117 | https://www.japantimes.co.jp/news/2026/12/12/world/science-health/worlds-oldest-person-dies/
 - news | The Japan Times | 2026-12-12 | France to exhume remains of William the Conqueror in 2027 | https://www.japantimes.co.jp/news/2026/12/12/world/science-health/france-exhume-william-the-conqueror/
+- news | The Japan Times | 2026-12-12 | Australian researchers create font to frustrate AI bots | https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/science-health/font-frustrate-ai-bots/
 - news | The Japan Times | 2026-12-12 | Nearly 1,500 migrants sent back by Malaysia arrive in Myanmar | https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/migrants-malaysia-myanmar/
+- news | The Japan Times | 2026-12-12 | ‘A kinder place’: Sister of Osaka arson victim calls for dialogue in picture book | https://www.japantimes.co.jp/news/2026/12/12/japan/society/osaka-arson-victim-sister-picture-book/
+- news | The Japan Times | 2026-12-12 | U.S. Congress passes funding bill to avert Christmas shutdown | https://www.japantimes.co.jp/news/2026/12/12/world/politics/us-congress-funding-bill-passes-shutdown/
+- news | The Japan Times | 2026-12-12 | The loneliness of power in Xi’s China | https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/politics/xi-china-fourth-term-purges-analysis/

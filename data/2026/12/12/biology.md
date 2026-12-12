@@ -1,4 +1,4 @@
-# biology — 2026-12-12 (Tokyo) — 38 items
+# biology — 2026-12-12 (Tokyo) — 50 items
 # kind | source | published | title | link
 
 - preprint | bioRxiv bioengineering | 2026-12-11 | Comparison of antibody-targeted and cancer cell membrane-coated nanoparticles for doxorubicin delivery to triple-negative breast cancer | https://www.biorxiv.org/content/10.64898/2026.12.10.772908v1?rss=1
@@ -6,6 +6,11 @@
 - preprint | bioRxiv bioengineering | 2026-12-11 | Optimized method for deriving regionally discrete neuromesodermal progenitors with trilineage potential from human pluripotent stem cells | https://www.biorxiv.org/content/10.64898/2026.12.09.772575v1?rss=1
 - preprint | bioRxiv bioengineering | 2026-12-11 | Human bone marrow assembloids sustain hematopoietic progenitors within a dynamic stromal-vascular niche | https://www.biorxiv.org/content/10.64898/2026.12.09.772260v1?rss=1
 - preprint | bioRxiv bioengineering | 2026-12-11 | RNA Hexamer Motifs Promote RNA-Binding Protein-Mediated Nuclear Shuttling of Oligonucleotide Therapeutics | https://www.biorxiv.org/content/10.64898/2026.12.09.772657v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-11 | AgenticCRE: Agentic framework for cis-regulatory element design | https://www.biorxiv.org/content/10.64898/2026.12.08.772396v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-11 | HighBot: a vision-guided automated platform for peptide disulfide cyclization | https://www.biorxiv.org/content/10.64898/2026.12.07.771828v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-11 | Liquid-flow laser capture microdissection enables deep proteomic analysis of archival tissue | https://www.biorxiv.org/content/10.64898/2026.12.07.771818v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-11 | Attribution granularity and the fidelity of model explanations for physiological waveforms | https://www.biorxiv.org/content/10.64898/2026.12.06.771815v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-11 | Normative modelling of morphological representations for zero-shot anomaly detection in brain MRI | https://www.biorxiv.org/content/10.64898/2026.12.10.772855v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-11 | Performance is not function: Quantifying functional capacity as divergence from an optimal null agent | https://www.biorxiv.org/content/10.64898/2026.12.09.772557v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-11 | CRISPR-Mediated Allele-Selective Excision of Mutant HTT in Huntington's Disease | https://www.biorxiv.org/content/10.64898/2026.12.09.772545v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-11 | The spatio-cellular architecture of the human and mouse caudal brainstem | https://www.biorxiv.org/content/10.64898/2026.12.08.772248v1?rss=1
@@ -36,6 +41,13 @@
 - preprint | bioRxiv neuroscience | 2026-12-11 | Targeting astrocytic TGF-β signaling ameliorates age-associated metabolic dysfunction and Alzheimer's disease-like pathology | https://www.biorxiv.org/content/10.64898/2026.12.09.772592v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-11 | Enhanced RA signaling promotes macrocephaly in kmt2e zebrafish mutants | https://www.biorxiv.org/content/10.64898/2026.12.10.772939v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-11 | Human brain organoids display sleep-like slow-wave activity modulated by cholinergic stimulation | https://www.biorxiv.org/content/10.64898/2026.12.09.772604v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | Limited Generalization of Visual Representations from Static to Dynamic Conditions | https://www.biorxiv.org/content/10.64898/2026.12.10.773048v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | The hippocampal cognitive map of a natural environment | https://www.biorxiv.org/content/10.64898/2026.12.10.771988v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | Causal inference in scalable feedforward networks for multisensory integration across reference frames. | https://www.biorxiv.org/content/10.64898/2026.12.08.772350v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | Neutrophil JAK2 modulation improves Alzheimers disease (AD) outcomes in 3xTg female while worsening outcomes in 3xTg male. | https://www.biorxiv.org/content/10.64898/2026.12.10.773027v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | Distributed encoding of behavioral variables in auditory cortex shows structured laminar and subregional organization | https://www.biorxiv.org/content/10.64898/2026.12.09.772759v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | Deciding while walking - extended action-planning horizon in premotor cortex for remote targets | https://www.biorxiv.org/content/10.64898/2026.12.10.772905v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-11 | Efficient Generation of Trunk Neural Crest Cells from Human Pluripotent Stem Cells for Derivation of Peripheral Neurons and Glia | https://www.biorxiv.org/content/10.64898/2026.12.10.772764v1?rss=1
 - journal | eLife | 2026-12-11 | What young scientists need in an age of unimaginable technology | https://elifesciences.org/articles/113938
 - journal | eLife | 2026-12-11 | GM-CSF regulates conserved ILC-like transcriptional states and myeloid signaling during ulceration in Crohn’s disease | https://elifesciences.org/articles/110437
 - journal | eLife | 2026-12-11 | A quantitative framework dissects collective heat avoidance in Drosophila melanogaster | https://elifesciences.org/articles/108515

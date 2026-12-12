@@ -1,4 +1,4 @@
-# culture — 2026-12-12 (Tokyo) — 76 items
+# culture — 2026-12-12 (Tokyo) — 92 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-11 | NYT Connections hints today: Meanings for each word for Dec. 11, 2026 | https://mashable.com/entertainment/nyt-connections-hints-meanings-december-11-2026
@@ -43,6 +43,8 @@
 - news | Mashable | 2026-12-11 | How to watch the star-studded Children of Blood and Bone red carpet show | https://mashable.com/entertainment/children-of-blood-and-bone-red-carpet-livestream
 - news | Mashable | 2026-12-11 | At least 17 state unemployment websites hacked: What you need to know | https://mashable.com/tech/unemployment-benefits-hack-what-to-know
 - news | Mashable | 2026-12-11 | The Grand Theft Auto VI: Original Score is out now: Start streaming | https://mashable.com/entertainment/gta-grand-theft-auto-6-justice-original-soundtrack-spotify-apple-music
+- news | Mashable | 2026-12-11 | 20 pranks that are easy to pull off (and only slightly mean) | https://mashable.com/article/easy-pranks
+- news | Mashable | 2026-12-11 | Cancel your AI subscriptions and get lifetime access to dozens of models for $70 with this Cyber Monday deal | https://mashable.com/tech/dec-11-1minai-advanced-business-plan-lifetime-subscription
 - news | Polygon | 2026-12-11 | James Cameron signs deal with Skydance to make two 'event-scale' movies | https://www.polygon.com/james-cameron-signs-deal-with-skydance-to-make-two/
 - news | Polygon | 2026-12-11 | Dungeons & Dragons' Best Setting Finally Gets the Spotlight in Official Show's New Season | https://www.polygon.com/dnd-dungeon-masters-new-campaign-baldurs-gate-icewind-dale-astarion-laezel/
 - news | Polygon | 2026-12-11 | Nic Cage’s Unnerving 'Silence of the Lambs' Riff Officially Arrives on Netflix | https://www.polygon.com/longlegs-streaming-netflix-nicolas-cage/
@@ -62,6 +64,14 @@
 - news | Polygon | 2026-12-11 | 25 beginner's tips to thrive in Path of Exile 2 | https://www.polygon.com/path-of-exile-2-poe2-beginners-tips-tricks-guide/
 - news | Polygon | 2026-12-11 | How to trade in Path of Exile 2 | https://www.polygon.com/path-exile-2-guide/492850/trade-how-to-market-sell-value-poe2/
 - news | Polygon | 2026-12-11 | GTA 6 Players Can Officially Get a DSLR Camera In-Game, Here's How | https://www.polygon.com/gta-6-dslr-camera-how-to-get-grand-theft-auto/
+- news | Polygon | 2026-12-11 | 10 New Movies to Watch This Weekend on Netflix, Prime Video, and HBO Max (December 11 - 13) | https://www.polygon.com/new-movies-streaming-this-weekend-netflix-december-11-13/
+- news | Polygon | 2026-12-11 | 8 New TV Shows to Watch This Weekend on Netflix, Hulu, and Apple TV (December 11 - 13) | https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-december-11-13/
+- news | Polygon | 2026-12-11 | 27 Years Later, Science-Fiction's Groundbreaking 4-Part Saga Is Free to Watch on Streaming | https://www.polygon.com/the-matrix-movies-streaming-free-pluto-tv-december-2026/
+- news | Polygon | 2026-12-11 | Brilliant 'Pokémon With Guns' Game Is Completely Free to Play for a Limited Time | https://www.polygon.com/palworld-free-weekend-steam-december-2026/
+- news | Polygon | 2026-12-11 | Every Free Game on Steam, Epic, and Xbox Right Now (Dec. 11-17) | https://www.polygon.com/free-games-right-now-steam-epic-ps-plus-dec-11-17/
+- news | Polygon | 2026-12-12 | Predator Director Is Officially Rebooting Another Cinematic Classic | https://www.polygon.com/predator-prey-dan-trachtenberg-sleeping-beauty-disney/
+- news | Polygon | 2026-12-12 | Pokémon Go December Community Weekend 2026 event guide | https://www.polygon.com/pokemon-go-december-community-weekend-2026-event-shiny-best/
+- news | Polygon | 2026-12-12 | Say Goodbye to a Major Streaming Service: Paramount Plus Is Officially Being Phased Out | https://www.polygon.com/paramount-plus-hbo-max-streaming-service-skydance-warner-bros/
 - news | Rolling Stone | 2026-12-11 | The 26 Best Hip-Hop Albums of 2026 | https://www.rollingstone.com/music/music-lists/best-hip-hop-albums-2026-1235671778/
 - news | Rolling Stone | 2026-12-11 | ’NSync Felt ‘Lied to’ When Justin Timberlake Went Solo — And More Takeaways From Docuseries | https://www.rollingstone.com/music/music-features/justin-timberlake-britney-spears-takeaways-docu-series-1235671003/
 - news | Rolling Stone | 2026-12-11 | EJ Jones is Reinterpreting Soul Music for Gen Z, One Viral Hit at a Time | https://www.rollingstone.com/music/music-features/ej-jones-soul-singer-interview-new-music-1235670990/
@@ -77,3 +87,9 @@
 - news | Rolling Stone | 2026-12-11 | Cher Drops California Conservatorship Bid for Elijah Blue Allman | https://www.rollingstone.com/music/music-news/cher-drops-conservatorship-bid-for-elijah-blue-allman-1235674495/
 - news | Rolling Stone | 2026-12-11 | The Best Computer and Desktop Speakers, Tested | https://www.rollingstone.com/product-recommendations/tech/best-desktop-computer-speakers-1235627254/
 - news | Rolling Stone | 2026-12-11 | The Best Gifts for Siblings, According to a Big Brother & Professional Shopper | https://www.rollingstone.com/product-recommendations/gift-guide/best-christmas-gifts-for-siblings-brothers-sisters-2026-1235674464/
+- news | Rolling Stone | 2026-12-11 | Gotye Sues Doechii in $10 Million Lawsuit Over Alleged Unauthorized ‘Anxiety’ Sample | https://www.rollingstone.com/music/music-news/doechii-anxiety-lawsuit-gotye-sample-1235674684/
+- news | Rolling Stone | 2026-12-11 | The Weeknd, Xaviersobased, and All the Songs You Need to Know This Week | https://www.rollingstone.com/music/music-features/the-weeknd-justice-xaviersobased-songs-you-need-to-know-1235674478/
+- news | Rolling Stone | 2026-12-11 | Haley Stevens Keeps Findings New Ways to Humiliate Herself | https://www.rollingstone.com/politics/political-commentary/haley-stevens-fox-news-interview-1235674806/
+- news | Rolling Stone | 2026-12-11 | Spurs vs. Celtics Livestream: How to Watch the NBA Cup Championship Online Free | https://www.rollingstone.com/tv-movies/tv-movie-news/stream-spurs-celtics-2026-nba-cup-championship-game-free-1235672850/
+- news | Rolling Stone | 2026-12-11 | The 25+ Best Gifts for In-Laws, According to My Husband’s Wife | https://www.rollingstone.com/product-recommendations/gift-guide/best-christmas-gifts-for-in-laws-2026-1235673723/
+- news | Rolling Stone | 2026-12-12 | Britney Spears Isn’t Crying a River Over Justin Timberlake’s Doc | https://www.rollingstone.com/music/music-news/britney-spears-justin-timberlake-doc-memoir-excerpt-1235675009/

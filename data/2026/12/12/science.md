@@ -1,4 +1,4 @@
-# science — 2026-12-12 (Tokyo) — 107 items
+# science — 2026-12-12 (Tokyo) — 136 items
 # kind | source | published | title | link
 
 - institute | MIT News (research) | 2026-12-11 | From Earth, a new view of the universe | https://news.mit.edu/2026/from-earth-new-view-of-universe-1211
@@ -17,6 +17,8 @@
 - journal | Nature Communications | 2026-12-11 | Non-perturbative THz nonlinearities unlock symmetry-forbidden harmonic generation | https://www.nature.com/articles/s41467-026-79974-9
 - journal | Nature Communications | 2026-12-11 | Effects of iron combined with prebiotics or lactoferrin on anaemia and the gut microbiome in Kenyan infants: a randomized controlled trial | https://www.nature.com/articles/s41467-026-80092-9
 - journal | Nature Communications | 2026-12-11 | Capacitive hysteresis in (Bi 0.5 Na 0.5 )TiO 3 -based relaxor ferroelectric ceramics | https://www.nature.com/articles/s41467-026-80149-9
+- journal | Nature Communications | 2026-12-12 | Confined homogenization strategy unlocks exceptional energy storage in lead-free multilayer capacitors | https://www.nature.com/articles/s41467-026-80776-2
+- journal | Nature Communications | 2026-12-12 | Olaparib and durvalumab before neoadjuvant chemotherapy in triple-negative or estrogen receptor-low breast cancer: the MEDIOLA window of opportunity trial | https://www.nature.com/articles/s41467-026-79893-9
 - news | New Scientist | 2026-12-11 | Royal Society winner Kit Chapman on what the alchemists did for science | https://www.newscientist.com/article/2604043-royal-society-winner-kit-chapman-on-what-the-alchemists-did-for-science/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-11 | Negligence or cover up? Solving the mystery of Europe’s missing supernova | https://www.newscientist.com/article/2590719-negligence-or-cover-up-solving-the-mystery-of-europes-missing-supernova/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-11 | Could Dune’s thousand-year religious propaganda programme ever really work? | https://www.newscientist.com/article/2604050-the-real-world-precedents-of-dunes-bene-gesserit-religious-propaganda-programme/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
@@ -77,8 +79,35 @@
 - news | Phys.org | 2026-12-11 | Chaotic quantum systems could make the most precise stopwatches | https://phys.org/news/2026-12-chaotic-quantum-precise-stopwatches.html
 - news | Phys.org | 2026-12-11 | Electrons gain a speed limit as simulated graphene cools below 10 kelvin | https://phys.org/news/2026-12-electrons-gain-limit-simulated-graphene.html
 - news | Phys.org | 2026-12-11 | Antiferromagnetic orders show distinct ultrafast spin dynamics under laser excitation | https://phys.org/news/2026-12-antiferromagnetic-distinct-ultrafast-dynamics-laser.html
+- news | Phys.org | 2026-12-11 | Microbial DNA damage tracks layer age in a Laos stalagmite that grew over 38,000 years | https://phys.org/news/2026-12-microbial-dna-tracks-layer-age.html
+- news | Phys.org | 2026-12-11 | Asteroid sleuths identify 6,200 new prospects in Rubin Observatory data | https://phys.org/news/2026-12-asteroid-sleuths-prospects-rubin-observatory.html
+- news | Phys.org | 2026-12-11 | Hera's asteroids glimpsed in alignment | https://phys.org/news/2026-12-hera-asteroids-glimpsed-alignment.html
+- news | Phys.org | 2026-12-11 | Swiss lake mud helps uncover signs of microbial life from 2.7 billion years ago | https://phys.org/news/2026-12-swiss-lake-mud-uncover-microbial.html
+- news | Phys.org | 2026-12-11 | Hello, Earth, goodbye, Earth. The Europa Clipper's parting shots of our planet | https://phys.org/news/2026-12-earth-goodbye-europa-clipper-shots.html
+- news | Phys.org | 2026-12-11 | Newly identified Zanzibar tree hyrax already at risk of extinction | https://phys.org/news/2026-12-newly-zanzibar-tree-hyrax-extinction.html
+- news | Phys.org | 2026-12-11 | Short selling predicts future returns for both family and nonfamily firms, study finds | https://phys.org/news/2026-12-short-future-family-nonfamily-firms.html
+- news | Phys.org | 2026-12-11 | Next-generation ALMA Band 6 receiver achieves first light | https://phys.org/news/2026-12-generation-alma-band.html
+- news | Phys.org | 2026-12-11 | There's a cat overpopulation crisis in America. Housing feral cats in barns could help | https://phys.org/news/2026-12-cat-overpopulation-crisis-america-housing.html
+- news | Phys.org | 2026-12-11 | Individuals make the difference: How animal behavior shapes nature | https://phys.org/news/2026-12-individuals-difference-animal-behavior-nature.html
+- news | Phys.org | 2026-12-11 | Divers uncover submerged parts of a Bronze Age settlement off the coast of Israel | https://phys.org/news/2026-12-divers-uncover-submerged-bronze-age.html
+- news | Phys.org | 2026-12-11 | Christmas ads: In an AI age, big brands are promoting the human touch to signal authenticity | https://phys.org/news/2026-12-christmas-ads-ai-age-big.html
+- news | Phys.org | 2026-12-11 | Farm Action Toolkit supports agricultural resilience in Alabama and Kansas | https://phys.org/news/2026-12-farm-action-toolkit-agricultural-resilience.html
+- news | Phys.org | 2026-12-11 | Trophy hunting is legal in at least 129 countries and territories—here's what we know about its impact on wildlife | https://phys.org/news/2026-12-trophy-legal-countries-territories-impact.html
+- news | Phys.org | 2026-12-12 | Gen Z has its own age divide—here's why it matters for employers | https://phys.org/news/2026-12-gen-age-employers.html
+- news | Phys.org | 2026-12-12 | Open floor plans are on the outs—new research explains why that's a good thing | https://phys.org/news/2026-12-floor-outs-good.html
+- news | Phys.org | 2026-12-12 | Little learners. Many voices. Study explores how different speakers affect word learning in preschoolers | https://phys.org/news/2026-12-learners-voices-explores-speakers-affect.html
+- news | Phys.org | 2026-12-12 | Universal free school meals unlikely to affect academic achievement but could improve attendance | https://phys.org/news/2026-12-universal-free-school-meals-affect.html
+- news | Phys.org | 2026-12-12 | AI method separates main melodies from complex music recordings | https://phys.org/news/2026-12-ai-method-main-melodies-complex.html
+- news | Phys.org | 2026-12-12 | Be Ready's slow uptake: Why do only 30% of Britons have an emergency stockpile? | https://phys.org/news/2026-12-ready-uptake-britons-emergency-stockpile.html
+- news | Phys.org | 2026-12-12 | Comedy can help break down misconceptions about disabled young people who are Neet | https://phys.org/news/2026-12-comedy-misconceptions-disabled-young-people.html
+- news | Phys.org | 2026-12-12 | How drones could help monitor livestock | https://phys.org/news/2026-12-drones-livestock.html
+- news | Phys.org | 2026-12-12 | Early soil tests suggest pH alone may miss some metal contamination risks | https://phys.org/news/2026-12-early-soil-ph-metal-contamination.html
+- news | Phys.org | 2026-12-12 | A lunar voyage, a dog's survival tale and other stories that made us smile in 2026 | https://phys.org/news/2026-12-lunar-voyage-dog-survival-tale.html
 - news | Quanta Magazine | 2026-12-11 | The AI Avalanche Continues to Sweep Over Math | https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/
 - news | Science (news) | 2026-12-11 | The early evolution of flight took a twisty path | https://www.science.org/content/article/early-evolution-flight-took-twisty-path
+- news | Science (news) | 2026-12-11 | Southern Ocean nears ominous shell-dissolving threshold | https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold
+- news | Science (news) | 2026-12-11 | Federal research spending at U.S. universities rose last year despite Trump. Surprised? | https://www.science.org/content/article/federal-research-spending-u-s-universities-rose-last-year-despite-trump-surprised
+- news | Science (news) | 2026-12-11 | Watch the world’s fastest swimming bacterium in action | https://www.science.org/content/article/watch-world-s-fastest-swimming-bacterium-action
 - news | Science (news) | 2026-12-11 | Trigger for Earth’s greatest mass extinction may be buried in the mantle | https://www.science.org/content/article/trigger-earth-s-greatest-mass-extinction-may-be-buried-mantle
 - news | Science (news) | 2026-12-11 | DNA hidden in stalagmite may lead to new way to date ancient genetic material | https://www.science.org/content/article/dna-hidden-stalagmite-may-lead-new-way-date-ancient-genetic-material
 - journal | Science Advances | 2026-12-11 | Selenoprotein W promotes Rac1-mTOR–dependent cyclooxygenase-1 expression in macrophages during resolution of inflammation | https://www.science.org/doi/abs/10.1126/sciadv.adw8641?af=R

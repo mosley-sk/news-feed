@@ -1,4 +1,4 @@
-# space — 2026-12-12 (Tokyo) — 13 items
+# space — 2026-12-12 (Tokyo) — 16 items
 # kind | source | published | title | link
 
 - institute | ESA top news | 2026-12-11 | Hera’s asteroids glimpsed in alignment | https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment
@@ -13,4 +13,7 @@
 - news | Space.com | 2026-12-11 | Not guilty! Black holes may not kill their galaxies after all | https://www.space.com/astronomy/black-holes/not-guilty-black-holes-may-not-kill-their-galaxies-after-all
 - news | Space.com | 2026-12-11 | Watch the Geminid meteor shower peak online with these free livestreams | https://www.space.com/stargazing/meteor-showers/watch-the-geminid-meteor-shower-peak-online-with-these-free-livestreams
 - news | Space.com | 2026-12-11 | Hannukah in space! NASA astronaut spins a dreidel aboard the International Space Station (video) | https://www.space.com/space-exploration/human-spaceflight/hannukah-in-space-nasa-astronaut-spins-a-dreidel-aboard-the-international-space-station-video
+- news | Space.com | 2026-12-11 | Too cold for meteors? How to make your camera watch the Geminid meteor shower for you | https://www.space.com/stargazing/too-cold-for-meteors-how-to-make-your-camera-watch-the-geminid-meteor-shower-for-you
+- news | Space.com | 2026-12-11 | On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century | https://www.space.com/space-exploration/on-this-day-in-space-december-11-2026
+- news | SpaceNews | 2026-12-12 | What comes next for the Space Development Agency | https://spacenews.com/what-comes-next-for-the-space-development-agency/
 - news | The Planetary Society | 2026-12-11 | A huge week for space | https://www.planetary.org/the-downlink/a-huge-week-for-space

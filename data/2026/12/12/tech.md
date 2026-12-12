@@ -1,4 +1,4 @@
-# tech — 2026-12-12 (Tokyo) — 114 items
+# tech — 2026-12-12 (Tokyo) — 116 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-11 | Podcast: The New Apple Watch Will Record Everyone, All the Time | https://www.404media.co/podcast-the-new-apple-watch-will-record-everyone-all-the-time/
@@ -34,6 +34,7 @@
 - news | Hacker News (200+ points) | 2026-12-11 | GPT-6.3 Astra | https://openai.com/index/introducing-gpt-6-3-astra/
 - news | Hacker News (200+ points) | 2026-12-11 | IBM banning communications about HashiCorp incident | https://twitter.com/GergelyOrosz/status/2131474363119800642
 - news | Hacker News (200+ points) | 2026-12-11 | GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task | https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence
+- news | Hacker News (200+ points) | 2026-12-11 | Portable Markdown – A PDF Alternative | https://portablemarkdown.com
 - news | IEEE Spectrum | 2026-12-11 | Humans Have Rights. Machines Do Not | https://spectrum.ieee.org/human-vs-machine-rights
 - news | IEEE Spectrum | 2026-12-11 | A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom | https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria
 - news | MIT Technology Review | 2026-12-11 | Why dim software factories are the way forward | https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/
@@ -82,6 +83,7 @@
 - news | Techmeme | 2026-12-12 | Trump signs a memorandum directing federal agencies to use AI to bolster cybersecurity and the NSC to improve the government's approach to incident response (Eric Geller/Cybersecurity Dive) | https://www.techmeme.com/261211/p39#a261211p39
 - news | Techmeme | 2026-12-12 | OpenAI says it will not reveal its hardware device in 2026 as initially planned, delaying the first look until 2027 (Emily Forlini/Fortune) | https://www.techmeme.com/261211/p40#a261211p40
 - news | Techmeme | 2026-12-12 | Sources: top Commerce Department officials say Jensen Huang's clout with Trump led the agency to slow export control probes involving China (Josh Boswell/CBS News) | https://www.techmeme.com/261211/p41#a261211p41
+- news | Techmeme | 2026-12-12 | Filings: Iconiq has secured $5.66B in new funding for its next flagship fund; the amount isn't finalized; Iconiq closed a $5.75B fund in 2024, its largest ever (Natasha Mascarenhas/Bloomberg) | https://www.techmeme.com/261211/p42#a261211p42
 - news | The Register | 2026-12-11 | VIP passports exposed by Swiss cheese border security | https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083
 - news | The Register | 2026-12-11 | ShinyHunters FBI data raid affected 100,000+ people, congressman reveals | https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143
 - news | The Register | 2026-12-11 | Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle | https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033

@@ -1,26 +1,33 @@
 # Candidates — 2026-12-12 (Tokyo) — last 24h
-# 1650 items collected, 1611 after mutes, 1495 distinct stories; top stories per section below.
+# 1812 items collected, 1772 after mutes, 1641 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (224 stories)
+## world (229 stories)
 - 11.5 | news | 8 sources: CNBC Top News; Al Jazeera; France 24; BBC World +4 | 2026-12-11 | Gadi Eisenkot becomes Israel’s prime minister, unseating Benjamin Netanyahu | https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu
   > Gadi Eisenkot, a retired general, became Israel's new prime minister Thursday after winning a narrow confidence vote in parliament to form a new government, sending Benjamin Netanyahu into the opposition and disbanding the most nationalist government in Israeli history. Eisenkot told a sometimes raucous parliament he would “heal the wounds” at home and abroad after years of turmoil. He must lead…
   also: https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html https://www.aljazeera.com/video/newsfeed/2026/12/11/palestinians-in-gaza-sceptical-of-change-under-new-pm-eisenkot?traffic_source=rss
 - 9.0 | news,official | 3 sources: Medical Xpress; Al Jazeera; UN News | 2026-12-11 | DR Congo: Ebola cases top 13,000 as fighting hampers response | https://news.un.org/feed/view/en/story/2026/12/1168991
   > Fighting and artillery fire near a displacement camp in the eastern Democratic Republic of the Congo (DRC) are hampering efforts to contain an Ebola outbreak that has surpassed 13,000 confirmed cases.
   also: https://medicalxpress.com/news/2026-12-ebola-cases-democratic-republic-congo.html https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas?traffic_source=rss
+- 7.0 | news | 5 sources: Phys.org; Mashable; Al Jazeera; Japan Today +1 | 2026-12-11 | Baby monkey Punch, global internet sensation, dies in Japan | https://japantoday.com/category/national/baby-monkey-punch-global-internet-sensation-dies-in-japan
+  > Punch, a Japanese baby monkey clutching a soft toy who became a global online sensation, has died, officials said on Friday. Abandoned by his mother, the young macaque…
+  also: https://phys.org/news/2026-12-baby-monkey-global-internet-sensation.html https://mashable.com/life/punch-the-monkey-died
 - 6.0 | news | 1 sources: The Guardian World | 2026-12-11 | French journalist accused of making up visit to North Korea for new book | https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon
   > Anne-Isabelle Tollet faces scrutiny over account of running in Pyongyang marathon after experts cast doubt on trip A French journalist is facing scrutiny after claims that her new book about travelling to North Korea to participate in the Pyongyang marathon is a false account and that she did not actually go to the country. Anne-Isabelle Tollet, who has worked for the TV news channel France 24,…
+- 4.5 | news | 2 sources: Al Jazeera; The Japan Times | 2026-12-11 | Russia’s Putin agrees to a holiday ceasefire in Ukraine | https://www.japantimes.co.jp/news/2026/12/12/world/russia-putin-holiday-ceasefire-ukraine/
+  > The ceasefire, with details yet to be finalized, is set to take place over the New Year and Orthodox Christmas in early January.
+  also: https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss
 - 4.5 | news | 2 sources: Al Jazeera; France 24 | 2026-12-11 | Nvidia's Huang pledges new safeguards to prevent chip smuggling to China | https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china
-  > Nvidia chief Jensen Huang pledged Thursday to overhaul the company's supply chain to prevent advanced AI chips from reaching China illegally, as lawmakers scrutinised his relationship with a woman suspected of links to Chinese intelligence and questioned his handling of national security risks.
+  > Nvidia chief Jensen Huang pledged Thursday to overhaul the company's supply chain to prevent advanced AI chips from reaching China illegally, as lawmakers…
   also: https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss
-- 4.0 | news | 3 sources: New York Times World; Al Jazeera; Japan Today | 2026-12-11 | Modi arrives in Canada for first visit in a decade as protesters gather outside Toronto rally | https://japantoday.com/category/world/modi-arrives-in-canada-for-first-visit-in-a-decade-as-protesters-gather-outside-toronto-rally
-  > Indian Prime Minister Narendra Modi arrived in Toronto on Friday for his first official visit to Canada in more than a decade, as he and counterpart Mark Carney…
+- 4.0 | news | 3 sources: New York Times World; Al Jazeera; Japan Today | 2026-12-12 | Indian Prime Minister Modi Holds Rally in Toronto, Drawing Thousands | https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html
+  > Prime Minister Narendra Modi of India began his first bilateral trip to Canada since 2015 with a rally that drew thousands. On Saturday, he will seek a trade…
   also: https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss
-- 4.0 | news | 1 sources: Al Jazeera | 2026-12-11 | Prince Harry, Meghan, Modi and Altman named in massive passport data leak | https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss
-  > UK gov't investigating claims that flaws in immigration systems in six countries let hacker access passport details.
+- 4.0 | news | 1 sources: Al Jazeera | 2026-12-12 | Harry, Meghan, Altman: What we know about the global passport data exposure | https://www.aljazeera.com/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure?traffic_source=rss
+  > Eaton Zveare says security flaws in six countries exposed millions of records, including those of Prince Harry and Modi.
+  also: https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss
 - 4.0 | news | 1 sources: France 24 | 2026-12-11 | South Africa: Fate of refugees hangs in balance | https://www.france24.com/en/video/20261211-south-africa-fate-of-refugees-hangs-in-balance
   > A group of undocumented migrants in South Africa's Lindela Repatriation Centre await a key judgement from the Johannesburg High Court. Their hopes of being…
 - 4.0 | news | 1 sources: BBC World | 2026-12-11 | Harry, Meghan and ex-PMs' passports appear to have been exposed in breach | https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss
@@ -29,12 +36,8 @@
   > National Audit Office also finds contract with AI data firm has produced £245m of benefits from a £241m cost The cost of Palantir’s controversial NHS medical…
 - 4.0 | news | 1 sources: The Guardian World | 2026-12-11 | ‘They moved the goalposts’: how UK earned settlement changes are putting lives on hold | https://www.theguardian.com/uk-news/2026/dec/11/uk-earned-settlement-lives-on-hold-limbo-immigration
   > Shifting rules for permanent residency are taking a severe toll on mental health – forcing people to delay buying homes, starting families and planning futures…
-- 4.0 | news | 1 sources: The Guardian World | 2026-12-11 | UK urgently investigating claims passport details of royals and ex-PMs have been exposed | https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed
-  > Security researcher says he gained access to information of world leaders and royals including Harry and Meghan The UK government is urgently investigating…
-- 4.0 | news | 1 sources: The Guardian World | 2026-12-11 | Passport details of Blair, Johnson, Macron and royals including Harry and Meghan reportedly exposed in hack – UK politics live | https://www.theguardian.com/politics/live/2026/dec/11/world-leaders-passport-details-exposed-uk-politics-man-city-andy-burnham-latest-news-updates
-  > A security researcher claims he discovered security flaws in immigration systems of six nations Hello and welcome to the UK politics live blog. The government…
 
-## japan (131 stories)
+## japan (140 stories)
 - 8.0 | news | 3 sources: Japan Today; Al Jazeera; CNBC Top News | 2026-12-11 | Nvidia stock boost from the return of Jensen Huang is short-lived and just about gone | https://japantoday.com/category/business/nvidia%27s-stock-bounce-fades-under-congressional-scrutiny-legal-risks
   > Nvidia's stock surged following Jensen Huang's surprise return as CEO, but those gains have vanished amid congressional scrutiny and warnings from the company about potential fines and legal…
   also: https://www.aljazeera.com/video/newsfeed/2026/12/11/us-lawmakers-blast-nvidia-ceo-after-classified-hearing?traffic_source=rss https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html
@@ -79,7 +82,7 @@
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-11 | The S&P 500 just had its worst day of 2026 by one measure. What it means for investors | https://www.cnbc.com/2026/12/11/sp-500-market-breadth-selloff.html
   > Just 29 S&P 500 stocks were left in positive territory after Thursday's massive rout.
 
-## tech (219 stories)
+## tech (220 stories)
 - 7.0 | news | 3 sources: The Verge; Variety; Al Jazeera | 2026-12-11 | Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’ | https://variety.com/2026/gaming/news/xbox-responds-big-walk-boycott-game-awards-1236972256/
   > Xbox owner Microsoft has responded to a call for a boycott against the company, which was made by a developer behind hit indie game “Big Walk” during an acceptance speech at The Game Awards Thursday. “We respect the right of creators and players to express their views,” a Microsoft spokesperson said in a statement to […]
   also: https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards https://www.aljazeera.com/video/newsfeed/2026/12/11/free-palestine-gaming-award-winner-calls-for-xbox-boycott?traffic_source=rss
@@ -112,10 +115,7 @@
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-11 | Equations, Not Networks: LLM-Written Robot Models for Data-Efficient Control from One Video | https://arxiv.org/abs/2612.16265
   > Robot controllers are typically trained either in a high-fidelity physics simulator or through extensive online interaction with the physical system. We…
 
-## science (142 stories)
-- 5.5 | news | 4 sources: Phys.org; Mashable; Al Jazeera; Japan Today | 2026-12-11 | Baby monkey Punch, global internet sensation, dies in Japan | https://japantoday.com/category/national/baby-monkey-punch-global-internet-sensation-dies-in-japan
-  > Punch, a Japanese baby monkey clutching a soft toy who became a global online sensation, has died, officials said on Friday. Abandoned by his mother, the young macaque…
-  also: https://phys.org/news/2026-12-baby-monkey-global-internet-sensation.html https://mashable.com/life/punch-the-monkey-died
+## science (169 stories)
 - 4.5 | journal | 1 sources: Nature | 2026-12-11 | ‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming | https://www.nature.com/articles/d41586-026-04061-4
   > Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04061-4 Anthropic’s chief scientist Jared Kaplan talks about the company’s focus on biomedical research — and how the firm never planned to ‘solve’ mathematics.
 - 4.5 | journal | 1 sources: Science Advances | 2026-12-11 | Single-cell atlas of basal and learning-induced transcriptional dynamics underlying hippocampal aging and memory decline | https://www.science.org/doi/abs/10.1126/sciadv.aei2799?af=R
@@ -126,7 +126,7 @@
 - 4.0 | institute | 1 sources: MIT News (research) | 2026-12-11 | From Earth, a new view of the universe | https://news.mit.edu/2026/from-earth-new-view-of-universe-1211
   > With National Science Foundation support, MIT researchers are adapting fusion experiments to investigate stellar reactions and improve understanding of how stars form elements.
 - 3.0 | news | 1 sources: ScienceDaily top science | 2026-12-11 | The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour | https://www.sciencedaily.com/releases/2026/12/261210215139.htm
-  > The Geminid meteor shower is set to light up the night sky on December 13–14, with up to 50 meteors per hour and little interference from the Moon. Unlike most…
+  > The Geminid meteor shower is set to light up the night sky on December 13–14, with up to 50 meteors per hour and little interference from the Moon. Unlike most meteor showers, the Geminids originate from a mysterious asteroid rather than a comet. Scientists suspect an ancient cosmic catastrophe may have created the debris that Earth encounters every December. Skywatchers need nothing more than…
 - 3.0 | news | 1 sources: ScienceDaily top science | 2026-12-11 | Cannabis may be ruining your sleep without you even realizing it | https://www.sciencedaily.com/releases/2026/12/261209235648.htm
   > Cannabis may be doing more harm than good for sleep, according to a decades-long study that linked marijuana use to more fragmented and less efficient sleep.…
 - 3.0 | news | 1 sources: Phys.org | 2026-12-11 | Two-faced 'Janus' gel helps zinc batteries last longer by keeping water where it helps | https://phys.org/news/2026-12-janus-gel-zinc-batteries-longer.html
@@ -135,8 +135,10 @@
   > NASA scientists studied how rocks are distributed across the moon's nearside lava plains to figure out what that pattern could reveal about a region's geologic…
 - 3.0 | news | 1 sources: Phys.org | 2026-12-11 | Japanese pickle waste has probiotic effects on broiler chicks | https://phys.org/news/2026-12-japanese-pickle-probiotic-effects-broiler.html
   > Broiler chicks fed commercial chicken feed supplemented with 1% Hiroshimana old pickle (HOP) consume less feed but gain about as much weight as chicks fed…
+- 3.0 | news | 1 sources: Phys.org | 2026-12-11 | Sodium and chlorine in Ryugu exist as adsorbed species rather than salt | https://phys.org/news/2026-12-sodium-chlorine-ryugu-adsorbed-species.html
+  > A research group including Professor Keisuke Fukushi of the Institute of Nature and Environmental Technology, Kanazawa University; Takahiro Kawai (a graduate…
 
-## physics (85 stories)
+## physics (90 stories)
 - 4.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-11 | QuantumBenchPhase: A quantum simulation and benchmarking library for generating phase diagrams | https://arxiv.org/abs/2612.15933
   > Application-oriented quantum benchmarking increasingly centers on Hamiltonians rather than hardware metrics, but a Hamiltonian alone is not a benchmark: it must be mapped, swept across a parameter family, executed, and reduced to an observable. We argue that phase diagrams organize this workflow, asking whether a method reproduces the shape of an entire parameterized family, including any…
 - 4.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-11 | EnsembleCut: A Hierarchical Execution Framework for Resource-Constrained Heterogeneous Quantum Ensembles | https://arxiv.org/abs/2612.16842
@@ -145,8 +147,8 @@
   > We propose and theoretically demonstrate a novel quantum battery designed to achieve ultrafast wireless charging and high ergotropy. The system integrates a charger and a battery with a two-dimensional (2D) Maxwell fish-eye lens. By strongly coupling the charger and the battery to cavity fields that utilize multimode interference, a directional flying photon wave packet is synthesized. The…
 - 3.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-11 | Practical Streaming Decoding of Surface Codes on a Single CPU | https://arxiv.org/abs/2612.16049
   > When a gate depends on a logical measurement, the controller must wait for the decoded outcome. We study this delay for two streaming decoders built on the Beyond Blossom matching engine. Exact fusion can revise earlier matches to recover a global minimum-weight correction. A sliding window commits corrections after one block of lookahead. On a single CPU, we decode $X$- and $Z$-check syndromes…
-- 2.5 | journal | 1 sources: Physical Review Letters | 2026-12-10 | Temporal Entanglement and Witnesses of Nonclassicality | http://link.aps.org/doi/10.1103/h1rh-cld4
-  > Author(s): Giuseppe Di Pietra, Gaurav Bhole, James Eaton, Andrew J. Baldwin, Jonathan A. Jones, Vlatko Vedral, and Chiara Marletto The universality of quantum theory has been questioned ever since it was proposed. The key to this long-unsolved question is to test whether a given physical system has nonclassical features. Here, we connect recently proposed information-theoretic witnesses of…
+- 2.5 | journal | 1 sources: Physical Review Letters | 2026-12-11 | Conserved Quantities Enable the Quantum Mpemba Effect in Weakly Open Systems | http://link.aps.org/doi/10.1103/xrfl-drcm
+  > Author(s): Iris Ulčakar, Rustem Sharipov, Gianluca Lagnese, and Zala Lenarčič Observation of the quantum Mpemba effect has spurred much interest in its enabling conditions and its relation to the classical counterpart. Here, we consider weakly open many-body quantum systems initialized in different thermal states and examine when the initially farther state relaxes to the (no… [Phys. Rev. Lett.…
 
 ## materials (34 stories)
 - 4.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-11 | Exchange-tunable nonreciprocal surface acoustic waves in synthetic antiferromagnets | https://arxiv.org/abs/2612.15613
@@ -158,7 +160,7 @@
 - 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-11 | Quantification of ionic losses in perovskite solar cells by experimentally determining the "ion-free" voltage | https://arxiv.org/abs/2612.16765
   > Lead halide perovskites are mixed ionic-electronic conductors, and their mobile ions remain a critical concern for the development of commercial perovskite solar cells (PSCs). Ionic accumulation is often considered to play an important role when analyzing the source of power conversion efficiency (PCE) losses, either initially after fabrication or with degradation during operation, and device…
 
-## biology (57 stories)
+## biology (69 stories)
 - 6.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-10 | A modular wearable platform for simultaneous biochemical, biophotonic, and bioelectronic sensing | https://www.biorxiv.org/content/10.64898/2026.12.08.772381v1?rss=1
   > Multimodal sensing is necessary for wearable health research, but designing dedicated electronics, hardware and software for each study repeatedly consumes researchers' resources. One modular platform solves this problem. Here we report Mentaid v2, a wearable platform that combines biochemical, biophotonic and bioelectronic sensing for health applications. Its 40 mm by 40 mm battery-powered…
 - 4.5 | journal | 1 sources: eLife | 2026-12-11 | A quantitative framework dissects collective heat avoidance in Drosophila melanogaster | https://elifesciences.org/articles/108515
@@ -172,25 +174,25 @@
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-11 | Altered neural connectivity of phonatory and articulatory control during speech in Parkinson's disease | https://www.biorxiv.org/content/10.64898/2026.12.10.772869v1?rss=1
   > Background: Parkinson's disease disrupts auditory-motor integration during speech. Behavioral studies suggest phonatory and articulatory control are impaired…
 
-## health (151 stories)
+## health (201 stories)
 - 4.5 | journal | 1 sources: Nature Medicine | 2026-12-11 | Delivering on the promise of cancer vaccines | https://www.nature.com/articles/s41591-026-04827-3
   > Nature Medicine, Published online: 11 December 2026; doi:10.1038/s41591-026-04827-3 Recent results of a personalized neoantigen mRNA vaccine trial are invigorating cancer immunotherapy, but successful deployment and expansion of therapeutic vaccines to other tumor types will require more data and clear communication with patients.
+- 4.5 | preprint | 1 sources: medRxiv (all) | 2026-12-11 | Understanding Immigrants' Cancer Mortality Advantage: The Contributions of Health Insurance and Age at Diagnosis in the United States | https://www.medrxiv.org/content/10.64898/2026.12.09.26370102v1?rss=1
+  > Introduction. Immigrants in the United States (US) have lower cancer mortality than their US-born counterparts. Yet the mechanisms underlying this 'advantage' remain poorly understood. Immigrants, particularly non-citizens, often face structural socioeconomic disadvantage, including high rates of poverty, uninsurance, and limited access to care. To what extent does such disadvantage shape their…
 - 4.5 | journal | 1 sources: The Lancet | 2026-11-19 | [Comment] Seasonal mass vaccination for malaria control in west Africa | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01870-2/fulltext?rss=yes
   > For over a decade, progress towards the elimination of malaria has slowed and funding has become constrained, creating an urgent need to layer available interventions to maximise impact. Recent advancements in malaria prevention include WHO's adoption of seasonal malaria chemoprevention (SMC) and prequalification of two malaria vaccines—RTS,S/ASO1 (RTS,S) and R21/Matrix-M (R21)—for use in young…
 - 4.5 | journal | 1 sources: The Lancet | 2026-11-19 | [Articles] Seasonal mass vaccination with R21/Matrix-M against malaria in The Gambia and Burkina Faso: an open-label, cluster-randomised, controlled trial | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01562-X/fulltext?rss=yes
   > SMV with R21 reduced malaria prevalence in both settings. It could become an additional strategy for malaria control in endemic areas of seasonal transmission. In low-to-moderate transmission settings, the vaccine could accelerate progress towards elimination; in high-transmission areas it could further reduce the malaria burden.
 - 4.5 | journal | 1 sources: The Lancet | 2026-09-18 | [Lecture] Precision prevention and early detection: framework for a new clinical cancer control pathway | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01669-7/fulltext?rss=yes
   > Stage at diagnosis remains the strongest determinant of cancer survival, yet only 13% of cancers are detected through guideline-based screening, and 20–50% first present in an emergency department. Precision prevention and early detection (PPED) tailors cancer control by asking who is at elevated risk of developing cancer, what preventive intervention is appropriate, when should intervention be…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-10 | Integrating UK Biobank proteomics and Mendelian randomisation to investigate cognitive function and Alzheimer's disease | https://www.medrxiv.org/content/10.64898/2026.12.09.26370035v1?rss=1
-  > Background: Circulating proteins may provide insight into biological pathways underlying individual differences in cognitive function and their relationship with Alzheimer's disease (AD) risk. We integrated observational proteomics with bidirectional Mendelian randomisation (MR) and Bayesian colocalisation to identify cognition-associated plasma proteins and investigate their potential causal…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-10 | Recombinant zoster vaccine and the risk of epilepsy in older adults | https://www.medrxiv.org/content/10.64898/2026.12.09.26369918v1?rss=1
-  > The United States replaced the live zoster vaccine with the recombinant vaccine in 2017. Natural experiments of this transition have associated the recombinant…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-10 | Comparative Predictive Performance of 39 Multi-System Biomarkers/Indices for Incident Cardiovascular Disease: A Multi-Cohort Analysis | https://www.medrxiv.org/content/10.64898/2026.12.09.26369975v1?rss=1
-  > Abstract: Objective: To identify reliable biomarkers for early cardiovascular disease (CVD) risk assessment and prevention. Methods: Data (2002-2022) were…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-10 | Effectiveness of typhoid conjugate vaccine among children after national introduction in Malawi: a test-negative design study | https://www.medrxiv.org/content/10.64898/2026.12.09.26370017v1?rss=1
-  > Background While randomised trials demonstrate high typhoid conjugate vaccine (TCV) efficacy, post introduction effectiveness estimates remain limited,…
+- 4.0 | news | 1 sources: Medical Xpress | 2026-12-12 | Florida set to avoid the cost of new federal health insurance rules—but only because it insures fewer people | https://medicalxpress.com/news/2026-12-florida-federal-health-people.html
+  > More than 5 million U.S. adults could lose Medicaid coverage by 2034 because of new work requirements in the 44 expansion and waiver states. That's according…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-11 | Association of electronic health record-documented childhood vaccination status with outcomes | https://www.medrxiv.org/content/10.64898/2026.12.11.26370085v1?rss=1
+  > This study describes associations of Complete vs Incomplete childhood vaccinations by age 2 with infections, sick visits, and autism diagnoses by ages 4, 6,…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-11 | Vowel Acoustic Differences Between Cognitively Unimpaired APOE-ε4 Carriers and Noncarriers | https://www.medrxiv.org/content/10.64898/2026.12.09.26370088v1?rss=1
+  > Introduction: APOE E4 carriage increases the risk of late-onset Alzheimer's Disease (AD) and may be associated with subtle motor changes before cognitive…
 
-## energy (16 stories)
+## energy (19 stories)
 - 4.5 | news | 2 sources: Electrek; CNBC Top News | 2026-12-11 | Nissan invests $1.4 billion in US factories — and not a single EV | https://electrek.co/2026/12/11/nissan-1-4-billion-us-manufacturing-investment-no-evs/
   > Not one battery-electric vehicle made the cut in Nissan’s new $1.4 billion US manufacturing plan. The money goes to gas engines, hybrids, and V6 trucks and SUVs at its plants in Tennessee and Mississippi. The headline product is a V6-powered Xterra, built in Canton, Mississippi. That’s the same factory Nissan once picked to be the heart of its American EV production. more…
   also: https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html
@@ -200,12 +202,13 @@
   > Direct splitting of the CO2-rich Martian atmosphere enables in situ co-production of fuel and oxygen on Mars, yet practical deployment is hindered by low production rate and high operation temperature. Gao et al. report a light-steered selective oxygen-vacancy engineering strategy that achieves high CO yields exceeding the thermodynamic equilibrium limit under simulated Martian conditions.…
 - 3.0 | news | 1 sources: Electrek | 2026-12-11 | CN takes delivery of its first-ever 2.7 MWh Wabtec electric switcher locomotive | https://electrek.co/2026/12/11/cn-takes-delivery-of-its-first-ever-2-7-mwh-wabtec-electric-switcher-locomotive/
   > Canadian National (CN) became the latest North American railroad operator to bring battery power to its freight operations, after taking delivery of its first-ever Wabtec FLXdrive electric switcher earlier this week. more…
-- 3.0 | news | 1 sources: Canary Media | 2026-12-11 | EVs are winning in Europe, thanks to high gas prices | https://www.canarymedia.com/articles/electric-vehicles/evs-winning-europe-gas-prices-rise
-  > See more from Canary Media’s ​“Chart of the Week” column . Electric cars are catching on around the world — and the tech just hit a major milestone in Europe. Battery-electric cars outsold purely gasoline-fueled cars in the European Union between November 2025 and October 2026, according to data from think tank…
+- 3.0 | news | 1 sources: Electrek | 2026-12-11 | Idaho turns to solar + storage to ease a looming power shortfall | https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall/
+  > Idaho Power expects a power shortfall in 2028, and it’s lining up a 200-megawatt (MW) solar farm and 100 MW of battery storage to help close the gap. Developer rPlus Energies expects to break ground on the Bluebird Energy Center in Ada County (where Boise is) in early 2027. more…
 
-## space (34 stories)
-- 4.0 | institute | 1 sources: ESA top news | 2026-12-11 | Hera’s asteroids glimpsed in alignment | https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment
+## space (36 stories)
+- 4.0 | institute,news | 2 sources: ESA top news; Phys.org | 2026-12-11 | Hera’s asteroids glimpsed in alignment | https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment
   > Two asteroids seem to become one in these latest images from the European Space Agency’s Hera mission for planetary defence. The 151-m-diameter Dimorphos moonlet appears like a mound on the surface of the 730-m diameter Didymos asteroid it orbits around – but in fact the pair are a kilometre apart from each other in space.
+  also: https://phys.org/news/2026-12-hera-asteroids-glimpsed-alignment.html
 - 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-11 | Deep H$\alpha$ Imaging Survey of IC 348 with the Hubble Space Telescope: II. Demographics of Accreting Protoplanets on Wide Orbits | https://arxiv.org/abs/2612.15691
   > Traditional direct imaging surveys are limited by their reliance on thermal emission, potentially biasing our understanding of planet demographics at wide separations if a substantial fraction of giant planets lose energy during accretion and form with low temperatures and luminosities. Strong H$\alpha$ emission from young accreting planets can overcome this limitation. This approach provides an…
 - 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-11 | Quantifying Geological and Environmental Associations in Europa's Near-Infrared Spectrum | https://arxiv.org/abs/2612.15726
@@ -225,7 +228,7 @@
 - 1.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-11 | ML Model to Identify Neurological, Respiratory, Voice, and Mood Disorders from Voice Signals | https://arxiv.org/abs/2612.15981
   > Machine learning models offer advancements and streamlining of medical diagnose by providing a cost efficient, noninvasive way to detect and diagnose an individual for Neurological, Respiratory, Voice, and Mood Disorders. This study investigates whether a speech-based model can use acoustic biomarkers in such a way to detect and pre-screen speakers for broad clinical categories. We use the…
 
-## music (95 stories)
+## music (96 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-11 | BangerLoops Chems - Afrobeats Loops | https://www.kvraudio.com/product/chems---afrobeats-loops-by-bangerloops?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42162
   > Chems - Afrobeats Loops is a 240+ file, 100% royalty-free Afrobeats and Afro-fusion sample pack from BangerLoops. Mixed, EQ'd, and ready to drag-and-drop or customize in any DAW, Chems delivers guitars, brass, keys, groovy drums, percussion, and atmospheric vocals & harmonies for modern Afrobeats and Afro-Pop production. What's Included (240+ Files): - 140x WAV Loops (melodies, guitars, brass,…
 - 6.0 | news | 1 sources: KVR Audio effects news | 2026-12-10 | ivoschi updates MidiBro 2 to v2.3 - AI assistant control via MCP | https://www.kvraudio.com/news/ivoschi-updates-midibro-2-to-v2-3---ai-assistant-control-via-mcp-70504?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70504
@@ -254,7 +257,7 @@
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-11 | Paraflex Audio Afterglow | https://www.kvraudio.com/product/afterglow-by-paraflex-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42159
   > A reverb that follows your chords . Long tails smear the old chord into the new one. Afterglow hears the chord change and moves the tail onto it, so pads,…
 
-## culture (104 stories)
+## culture (116 stories)
 - 5.5 | news | 2 sources: Mashable; The Hollywood Reporter | 2026-12-11 | Jimmy Kimmel Calls Trump the “Biggest, Fattest Hypocrite” Over Mar-a-Lago’s Foreign Worker Hiring | https://www.hollywoodreporter.com/news/politics-news/jimmy-kimmel-trump-hypocrite-mar-a-lago-foreign-workers-1236774997/
   > "He didn't even hire his wife from America," the late-night host said after a report that Trump's Florida clubs are seeking 179 seasonal visa workers.
   also: https://mashable.com/entertainment/jimmy-kimmel-trump
@@ -266,11 +269,11 @@
   > Ryan Gosling and Zach Shields share second new song after surprise return following 17-year hiatus
 - 3.0 | news | 1 sources: Mashable | 2026-12-11 | Moon phase today: What the Moon will look like on December 11, 2026 | https://mashable.com/science/moon-phase-today-dec-11-2026
   > See the Moon phase expected for December 11, 2026 as well as when the next Full Moon is expected.
-- 2.5 | news | 2 sources: Rolling Stone; Variety | 2026-12-11 | Amazon’s ‘Secret Level’ Video Game Anthology Sets Season 2 Episodes: ‘Slay the Spire,’ ‘Halo,’ ‘Warcraft,’ ‘Pong’ and More Adaptations | https://variety.com/2026/tv/news/secret-level-season-2-slay-the-spire-halo-warcraft-episodes-1236971411/
-  > Amazon has unveiled the first details about the second season of its adult animated video game anthology series, “Secret Level,” including a planned Summer…
-  also: https://www.rollingstone.com/tv-movies/tv-movie-news/secret-level-season-2-pong-episode-1235674398/
+- 2.5 | news | 2 sources: Rolling Stone; Variety | 2026-12-11 | ‘Today’ Intruder Who Lunged at Craig Melvin and Called Him a Racial Slur Pleads Guilty to Hate Crime, Faces Jail Time | https://variety.com/2026/tv/news/craig-melvin-today-show-attacker-guilty-hate-crime-1236972756/
+  > Andrew Truelove, the man who rushed “Today Show” anchor Craig Melvin while he was working and yelled a racial slur at him, has pleaded guilty to committing a…
+  also: https://www.rollingstone.com/tv-movies/tv-movie-news/today-show-intruder-pleads-guilty-1235674444/
 
-## film (73 stories)
+## film (90 stories)
 - 4.0 | news | 3 sources: Variety; The Hollywood Reporter; Music Business Worldwide | 2026-12-11 | Universal Music Group, Temasek Set $800 Million Joint Venture to Buy Greater China Catalogs | https://variety.com/2026/music/news/universal-music-temasek-800-million-greater-china-music-venture-1236972298/
   > Universal Music Group and Singapore investment giant Temasek are teaming up on a joint venture, expected to launch with $800 million in equity, that will acquire music catalogs from Greater China and the Chinese diaspora. The venture, to be called Strait Music, was unveiled on Friday. The two partners expect to make a combined initial […]
   also: https://www.hollywoodreporter.com/business/business-news/universal-music-group-temasek-invest-china-music-catalogs-1236774718/ https://www.musicbusinessworldwide.com/universal-music-group-and-temasek-to-form-800m-joint-venture-to-invest-in-music-catalogs-from-greater-china/
@@ -278,14 +281,13 @@
   > Director Phuong Mai Nguyen and author AJ Dungo on the home videos that shaped the movie, letting go of such a personal story and the scene that left Dungo in pieces.
 - 3.0 | news | 1 sources: The Hollywood Reporter | 2026-12-11 | Ike Barinholtz on His Elon Musk Portrayal in ‘Artificial’ and Possible Response From the Billionaire: “A Year From Now, I Might Be in Some Underwater Gulag” | https://www.hollywoodreporter.com/movies/movie-news/ike-barinholtz-elon-musk-portrayal-artificial-response-1236774927/
   > Barinholtz stars alongside Andrew Garfield, Yura Borisov and Monica Barbaro in Luca Guadagnino's exploration of OpenAI.
+- 3.0 | news | 1 sources: Variety | 2026-12-12 | Denis Villeneuve Explains Bold ‘Dune 3’ Choices, From Aging Up Chalamet to Changing Zendaya’s Arc, and Casting Pattinson as Bond: ‘I Think the Pope Must Have an Opinion’ | https://variety.com/2026/film/awards/denis-villeneuve-dune-3-robert-pattinson-james-bond-1236972528/
+  > Denis Villeneuve’s own mother has an opinion about James Bond. So do his brothers. And, he suspects, probably even the Pope. “Everybody has an opinion about Bond,” Villeneuve tells Variety. “Your president has an opinion about who should be Bond.” The debate quieted, at least officially, on Nov. 16, when Amazon MGM Studios named Robert […]
 - 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-11 | Paolo Sorrentino Returning to TV With Netflix Series Based on ‘Everybody’s Right,’ His Novel About a Charismatic, Cocaine-Addled Pop Star | https://variety.com/2026/tv/global/paolo-sorrentino-netflix-series-everybodys-right-novel-1236972277/
   > Ten years after making a splash with an American pontiff played by Jude Law in “The Young Pope,” Paolo Sorrentino is returning to TV storytelling. This time, the Oscar-winning Italian auteur is going back to his roots with a Netflix show that will bring to the screen Tony Pagoda, a cocaine-addicted Neapolitan pop singer who […]
   also: https://www.hollywoodreporter.com/tv/tv-news/paolo-sorrentino-returns-to-tv-with-new-netflix-series-1236774692/
-- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-11 | ‘Family Ties’ Reunion: Meredith Baxter Was Absent From ‘NBC100’ Due to ‘Illness’ | https://variety.com/2026/tv/news/why-meredith-baxter-wasnt-in-family-ties-reunion-nbc100-1236972773/
-  > The casts of NBC’s most beloved series reunited on Thursday at the “NBC100” primetime special, filmed live at the Dolby Theater in Los Angeles. But among those missing from the celebration was Meredith Baxter. The matriarch of the 1980s sitcom “Family Ties” was initially announced as part of the talent to appear on the broadcast […]
-  also: https://www.hollywoodreporter.com/tv/tv-news/why-meredith-baxter-missed-family-ties-reunion-nbc100-1236775018/
 
-## other (5 stories)
+## other (7 stories)
 - 1.0 | news | 1 sources: Atlas Obscura | 2026-12-11 | Hong Kong Railway Museum in Hong Kong | https://www.atlasobscura.com/places/hong-kong-railway-museum
   > When passing between Tai Po Market and Tai Wo stations on the MTR's East Rail line, passengers might notice several older trains and carriages off to the side on a separate piece of track. These retired pieces of rolling stock are part of the exhibits at the Hong Kong Railway Museum, which occupies the former Tai Po Market train station. The beautiful main station building was completed in 1913…
 - 1.0 | news | 1 sources: Aeon essays | 2026-12-11 | The vindication of Ernst Mach? | https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us

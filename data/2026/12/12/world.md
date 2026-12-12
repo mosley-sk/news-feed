@@ -1,4 +1,4 @@
-# world — 2026-12-12 (Tokyo) — 133 items
+# world — 2026-12-12 (Tokyo) — 141 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-11 | Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power | https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss
@@ -54,6 +54,13 @@
 - news | Al Jazeera | 2026-12-12 | Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates | https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss
 - news | Al Jazeera | 2026-12-12 | Somali military helicopter crash kills 13 | https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13?traffic_source=rss
 - news | Al Jazeera | 2026-12-12 | Police: Milwaukee shooting a ‘targeted attack on Muslim community’ | https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Eyewitness recounts surviving the Milwaukee mosque shooting | https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_eyewitness-milwaukee-mosque-shooting-111226?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Harry, Meghan, Altman: What we know about the global passport data exposure | https://www.aljazeera.com/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Ryanair confirms data breach affecting 500,000 customers | https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss
+- news | BBC Asia | 2026-12-11 | Viral star Punch, the Japanese baby monkey, dies | https://www.bbc.co.uk/news/videos/c69w929ynr79o?at_medium=RSS&at_campaign=rss
+- news | BBC Asia | 2026-12-11 | We feel really old after nine years in K-pop, say Stray Kids who are all under 30 | https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss
+- news | BBC Asia | 2026-12-11 | How Canada's Carney and India's Modi are mending ruptured ties | https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss
+- news | BBC Asia | 2026-12-12 | The 72-metre scroll that tells the story of an entire Indian epic | https://www.bbc.co.uk/news/articles/cmkgk9901074o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-11 | What to know about the new US ban on popular hemp products | https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-11 | God, drugs and rock 'n' roll - the true meaning of Don McLean's American Pie | https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-11 | Children allowed to keep gold jewellery worth €28,000 found in German woods | https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss
@@ -109,6 +116,7 @@
 - news | New York Times World | 2026-12-11 | Archaeologists Uncover Rare Details Inside Ancient Nubian Church | https://www.nytimes.com/2026/12/11/world/africa/ancient-church-sudan.html
 - news | New York Times World | 2026-12-11 | Here’s How the United States Is Ruling Venezuela | https://www.nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.html
 - news | New York Times World | 2026-12-12 | He Helped Topple Maduro. A Giant Oil Deal Was His Reward. | https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html
+- news | New York Times World | 2026-12-12 | Indian Prime Minister Modi Holds Rally in Toronto, Drawing Thousands | https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html
 - news | The Economist: The world this week | 2026-12-11 | Cover Story newsletter: How Putin’s war is wrecking Russia | https://www.economist.com/the-world-this-week/2026/12/11/cover-story-newsletter-how-putins-war-is-wrecking-russia
 - news | The Guardian World | 2026-12-11 | ‘Disgraceful’: Thames Water has spent £438m on fighting temporary nationalisation | https://www.theguardian.com/business/2026/dec/11/thames-water-fighting-temporary-nationalisation-legal-fees
 - news | The Guardian World | 2026-12-11 | Thomas Meaney leaves Granta after three and a half years as editor | https://www.theguardian.com/books/2026/dec/11/thomas-meaney-leaves-granta-after-three-and-a-half-years-as-editor

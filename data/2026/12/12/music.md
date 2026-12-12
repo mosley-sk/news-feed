@@ -1,4 +1,4 @@
-# music — 2026-12-12 (Tokyo) — 59 items
+# music — 2026-12-12 (Tokyo) — 62 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-11 | LUME is a FREE visualizer for whatever your computer is playing | https://bedroomproducersblog.com/2026/12/11/imaginando-lume/
@@ -38,6 +38,9 @@
 - news | KVR new plugins & apps | 2026-12-11 | Lemur Audio ExciteMe | https://www.kvraudio.com/product/exciteme-by-lemur-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42169
 - news | KVR new plugins & apps | 2026-12-11 | MaGeSY DSP ENGiNEER MiniDisc (MD) Plugin | https://www.kvraudio.com/product/minidisc-md-plugin-by-magesy-dsp-engineer?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42180
 - news | KVR new plugins & apps | 2026-12-12 | Santiago Raymond Voz Prime | https://www.kvraudio.com/product/voz-prime-by-santiago-raymond?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42182
+- news | KVR new plugins & apps | 2026-12-12 | Catfxnk Creative FxnkyCat Complete Bundle | https://www.kvraudio.com/product/fxnkycat-complete-bundle-by-catfxnk-creative?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42183
+- news | KVR new plugins & apps | 2026-12-12 | Catfxnk Creative FxnkyCat Dynamics Bundle | https://www.kvraudio.com/product/fxnkycat-dynamics-bundle-by-catfxnk-creative?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42184
+- news | KVR new plugins & apps | 2026-12-12 | Catfxnk Creative FxnkyCat SpaceVox Bundle | https://www.kvraudio.com/product/fxnkycat-spacevox-bundle-by-catfxnk-creative?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42185
 - news | Music Business Worldwide | 2026-12-11 | Universal Music Group and Temasek to form $800m joint venture to invest in music catalogs from Greater China | https://www.musicbusinessworldwide.com/universal-music-group-and-temasek-to-form-800m-joint-venture-to-invest-in-music-catalogs-from-greater-china/
 - news | Music Business Worldwide | 2026-12-11 | From Universal Music’s $800m China gambit to Vevo’s shock shutdown… it’s MBW’s Weekly Round-Up | https://www.musicbusinessworldwide.com/from-universal-musics-800m-china-gambit-to-vevos-shock-shutdown-its-mbws-weekly-round-up/
 - news | MusicRadar | 2026-12-11 | Justice have no idea how many hours of music they created for GTA VI | https://www.musicradar.com/artists/producers-engineers/justice-have-no-idea-how-many-hours-of-music-they-created-for-gta-vi

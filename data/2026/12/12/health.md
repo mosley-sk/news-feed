@@ -1,4 +1,4 @@
-# health — 2026-12-12 (Tokyo) — 72 items
+# health — 2026-12-12 (Tokyo) — 122 items
 # kind | source | published | title | link
 
 - news | Medical Xpress | 2026-12-11 | Confirmed Ebola cases in Democratic Republic of Congo top 13,000: Authorities | https://medicalxpress.com/news/2026-12-ebola-cases-democratic-republic-congo.html
@@ -52,6 +52,25 @@
 - news | Medical Xpress | 2026-12-11 | Kansas law enforcement faces challenges in responding to substance use disorder | https://medicalxpress.com/news/2026-12-kansas-law-substance-disorder.html
 - news | Medical Xpress | 2026-12-11 | 3 in 4 US adults agree that flu shots protect against severe influenza | https://medicalxpress.com/news/2026-12-adults-flu-shots-severe-influenza.html
 - news | Medical Xpress | 2026-12-11 | Neurology academy creates guidance designed to regain trust in science, medicine | https://medicalxpress.com/news/2026-12-neurology-academy-guidance-regain-science.html
+- news | Medical Xpress | 2026-12-11 | Financial difficulties linked to poorer sleep among students | https://medicalxpress.com/news/2026-12-financial-difficulties-linked-poorer-students.html
+- news | Medical Xpress | 2026-12-11 | Nearly 1 in 5 U.S. adults report depression: Do you know the signs? | https://medicalxpress.com/news/2026-12-adults-depression.html
+- news | Medical Xpress | 2026-12-11 | Why your holiday memories keep changing—and how misremembering together can be a gift | https://medicalxpress.com/news/2026-12-holiday-memories-misremembering-gift.html
+- news | Medical Xpress | 2026-12-11 | How scientists are helping hospitals catch infections before they spread | https://medicalxpress.com/news/2026-12-scientists-hospitals-infections.html
+- news | Medical Xpress | 2026-12-11 | Health insurer denied your claim? Here's how to file and win your appeal | https://medicalxpress.com/news/2026-12-health-denied-appeal.html
+- news | Medical Xpress | 2026-12-11 | Genetic study of idiopathic nephrotic syndrome reveals new path toward precision medicine | https://medicalxpress.com/news/2026-12-genetic-idiopathic-nephrotic-syndrome-reveals.html
+- news | Medical Xpress | 2026-12-11 | Q&A: Fewer Illinois kids are ending up in the ER for mental health crises, study finds | https://medicalxpress.com/news/2026-12-qa-illinois-kids-er-mental.html
+- news | Medical Xpress | 2026-12-11 | Researchers identify SMYD3-driven GSDMD methylation as key switch for pyroptosis and inflammatory responses | https://medicalxpress.com/news/2026-12-smyd3-driven-gsdmd-methylation-key.html
+- news | Medical Xpress | 2026-12-11 | Patients' struggle with pain after heart failure represents a considerable additional burden in everyday life | https://medicalxpress.com/news/2026-12-patients-struggle-pain-heart-failure.html
+- news | Medical Xpress | 2026-12-12 | CDC report captures pertussis incidence from 2010 to 2025 | https://medicalxpress.com/news/2026-12-cdc-captures-pertussis-incidence.html
+- news | Medical Xpress | 2026-12-12 | The promise—and potential perils—of peptides | https://medicalxpress.com/news/2026-12-potential-perils-peptides.html
+- news | Medical Xpress | 2026-12-12 | Fatigue measurements highlight driving risks for trainee doctors heading home after night shifts | https://medicalxpress.com/news/2026-12-fatigue-highlight-trainee-doctors-home.html
+- news | Medical Xpress | 2026-12-12 | Cheaper diagnostic panel can reveal mosquito-borne viruses | https://medicalxpress.com/news/2026-12-cheaper-diagnostic-panel-reveal-mosquito.html
+- news | Medical Xpress | 2026-12-12 | Comorbidity profiles linked to increased major depression risk in psoriasis | https://medicalxpress.com/news/2026-12-comorbidity-profiles-linked-major-depression.html
+- news | Medical Xpress | 2026-12-12 | Florida set to avoid the cost of new federal health insurance rules—but only because it insures fewer people | https://medicalxpress.com/news/2026-12-florida-federal-health-people.html
+- news | Medical Xpress | 2026-12-12 | Routine HIV care can also help patients manage high blood pressure | https://medicalxpress.com/news/2026-12-routine-hiv-patients-high-blood.html
+- news | Medical Xpress | 2026-12-12 | Closing gaps in health between communities could cut Australia's disease burden by 14% | https://medicalxpress.com/news/2026-12-gaps-health-communities-australia-disease.html
+- news | Medical Xpress | 2026-12-12 | Coconut oil skin care does not reduce late-onset sepsis in extremely preterm babies, trial finds | https://medicalxpress.com/news/2026-12-coconut-oil-skin-late-onset.html
+- news | Medical Xpress | 2026-12-12 | How to talk to a loved one about substance use: Lead with support | https://medicalxpress.com/news/2026-12-substance.html
 - journal | Nature Medicine | 2026-12-11 | Author Correction: Immune impacts of fire smoke exposure | https://www.nature.com/articles/s41591-026-04840-6
 - journal | Nature Medicine | 2026-12-11 | Accuracy and clinical utility of near-point-of-care blood tests for predicting incident tuberculosis in exposed contacts in high-burden settings | https://www.nature.com/articles/s41591-026-04766-z
 - journal | Nature Medicine | 2026-12-11 | Delivering on the promise of cancer vaccines | https://www.nature.com/articles/s41591-026-04827-3
@@ -69,7 +88,38 @@
 - news | STAT News | 2026-12-11 | STAT+: BioNTech’s deal with founders’ new startup falls apart | https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/?utm_campaign=rss
 - news | STAT News | 2026-12-11 | STAT+: NIH to study Ozempic as long Covid treatment | https://www.statnews.com/2026/12/11/biotech-news-nih-will-study-ozempic-as-long-covid-treatment/?utm_campaign=rss
 - news | STAT News | 2026-12-11 | CDC measles death tally now matches what’s been reported by states | https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss
+- news | STAT News | 2026-12-12 | STAT+: Congress passes stopgap funding bill with ‘skinny’ health package. Here’s what’s in it | https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/?utm_campaign=rss
 - news | ScienceDaily top health | 2026-12-11 | This simple weekly habit is linked to up to 67% lower dementia risk | https://www.sciencedaily.com/releases/2026/12/261209060303.htm
 - news | ScienceDaily top health | 2026-12-11 | A seemingly obvious way to reverse cognitive decline just failed a major test | https://www.sciencedaily.com/releases/2026/12/261209060246.htm
 - news | ScienceDaily top health | 2026-12-11 | A simple pill could dramatically improve recovery after a stroke | https://www.sciencedaily.com/releases/2026/12/261209060232.htm
 - news | ScienceDaily top health | 2026-12-11 | Intermittent fasting completely reverses diabetes in mice, even on a high-fat diet | https://www.sciencedaily.com/releases/2026/12/261209060235.htm
+- preprint | medRxiv (all) | 2026-12-11 | Supporting the transfer between long-acting injectable buprenorphine formulations: a population pharmacokinetic simulation study | https://www.medrxiv.org/content/10.64898/2026.12.09.26370039v1?rss=1
+- preprint | medRxiv (all) | 2026-12-11 | Leveraging Electronic Health Data to Map West Nile Neuroinvasive Disease Risk in Maryland and Washington DC | https://www.medrxiv.org/content/10.64898/2026.12.09.26369998v1?rss=1
+- preprint | medRxiv (all) | 2026-12-11 | Longitudinal sinonasal microbiome profiling for identification of bacterial acute exacerbations of chronic rhinosinusitis | https://www.medrxiv.org/content/10.64898/2026.12.10.26368145v1?rss=1
+- preprint | medRxiv (all) | 2026-12-11 | Association of electronic health record-documented childhood vaccination status with outcomes | https://www.medrxiv.org/content/10.64898/2026.12.11.26370085v1?rss=1
+- preprint | medRxiv (all) | 2026-12-11 | Pre-diagnostic characteristics of patients with lung cancer in Europe: a multinational case-control study | https://www.medrxiv.org/content/10.64898/2026.12.10.26370137v1?rss=1
+- preprint | medRxiv (all) | 2026-12-11 | Association between high-dose remifentanil exposure and aminotransferase elevation after left hepatic lobe retraction: a retrospective cohort, multicenter database, and hemodynamic modeling study | https://www.medrxiv.org/content/10.64898/2026.12.09.26370100v1?rss=1
+- preprint | medRxiv (all) | 2026-12-11 | Trajectories of inflammatory markers in mechanically ventilated critically ill patients | https://www.medrxiv.org/content/10.64898/2026.12.11.26370122v1?rss=1
+- preprint | medRxiv (all) | 2026-12-11 | Rapid and Minimally Instrumented Enzymatic Assay for Measuring Cumulative and Recent HIV Drug Exposure | https://www.medrxiv.org/content/10.64898/2026.12.09.26370082v1?rss=1
+- preprint | medRxiv (all) | 2026-12-11 | Provider costs of BPaL/L for Drug-resistant tuberculosis in South Africa: estimates for primary health care versus hospital-based care | https://www.medrxiv.org/content/10.64898/2026.12.09.26370107v1?rss=1
+- preprint | medRxiv (all) | 2026-12-11 | Human genetic data evaluate, interpret and improve disease-relevant missense variant prediction | https://www.medrxiv.org/content/10.64898/2026.12.09.26370062v1?rss=1
+- preprint | medRxiv (all) | 2026-12-11 | A scan of exonic rare germline risk variants in Erdheim-Chester disease | https://www.medrxiv.org/content/10.64898/2026.12.10.26369481v1?rss=1
+- preprint | medRxiv (all) | 2026-12-11 | Blocking Sensory Nerve Conduction in the Human Thumb Using High Frequency Alternating Current (HFAC) Electrical Stimulation | https://www.medrxiv.org/content/10.64898/2026.12.10.26370135v1?rss=1
+- preprint | medRxiv (all) | 2026-12-11 | Confocal Flash Bleaching for Fundus-Controlled Dark Adaptometry: A Prospective Bleach-Calibration Study in Healthy Eyes | https://www.medrxiv.org/content/10.64898/2026.12.10.26370131v1?rss=1
+- preprint | medRxiv (all) | 2026-12-11 | "What do you feel most impacts your Quality of Life?". A content analysis of responses to the EUonQoL-Kit open-ended question by sociodemographic and clinical characteristics of people living with and beyond cancer | https://www.medrxiv.org/content/10.64898/2026.12.10.26370128v1?rss=1
+- preprint | medRxiv (all) | 2026-12-11 | Determinants of quality of life in patients with well-controlled epilepsy: disutilities of antiseizure medications versus seizures | https://www.medrxiv.org/content/10.64898/2026.12.09.26370076v1?rss=1
+- preprint | medRxiv (all) | 2026-12-11 | Vowel Acoustic Differences Between Cognitively Unimpaired APOE-ε4 Carriers and Noncarriers | https://www.medrxiv.org/content/10.64898/2026.12.09.26370088v1?rss=1
+- preprint | medRxiv (all) | 2026-12-11 | Effects of Exercise Familiarization Sessions and Fasting on Plasma Clinical Analytes in the MoTrPAC Pre-COVID Phase | https://www.medrxiv.org/content/10.64898/2026.12.10.26369877v1?rss=1
+- preprint | medRxiv (all) | 2026-12-11 | Understanding Immigrants' Cancer Mortality Advantage: The Contributions of Health Insurance and Age at Diagnosis in the United States | https://www.medrxiv.org/content/10.64898/2026.12.09.26370102v1?rss=1
+- preprint | medRxiv (all) | 2026-12-11 | Bounding the investment in HIV treatment innovation: a cost-effectiveness analysis of lenacapavir and antiretroviral therapy scale-up options for accelerating epidemic control in South Africa | https://www.medrxiv.org/content/10.64898/2026.12.09.26370084v1?rss=1
+- preprint | medRxiv (all) | 2026-12-11 | Where Need and Access Diverge: A Spatial Screening Framework for Locating Older Adults' Service Gaps Across New Jersey Census Tracts | https://www.medrxiv.org/content/10.64898/2026.12.09.26370086v1?rss=1
+- preprint | medRxiv (all) | 2026-12-11 | Chronic Disease Vulnerability among Adults in Bangladesh: A Bayesian Approach Integrating Disease Burden and Diagnostic Awareness | https://www.medrxiv.org/content/10.64898/2026.12.09.26370106v1?rss=1
+- preprint | medRxiv (all) | 2026-12-11 | Plasma cell-free RNA atlas reveals brain-periphery dysregulation in schizophrenia | https://www.medrxiv.org/content/10.64898/2026.12.10.26370110v1?rss=1
+- preprint | medRxiv (all) | 2026-12-11 | Anxiety and depression in patients with inflammatory bowel disease undergoing biologic therapy: a follow up study in the later phase of the COVID-19 pandemic | https://www.medrxiv.org/content/10.64898/2026.12.10.26369916v1?rss=1
+- preprint | medRxiv (all) | 2026-12-11 | Competition for susceptible contacts generates superspreading among identical hosts | https://www.medrxiv.org/content/10.64898/2026.12.10.26370083v1?rss=1
+- preprint | medRxiv (all) | 2026-12-11 | Cultural engagement and hospital-treated cardiovascular diseases: A 20-year prospective cohort analysis of the English Longitudinal Study of Ageing | https://www.medrxiv.org/content/10.64898/2026.12.10.26370058v1?rss=1
+- preprint | medRxiv (all) | 2026-12-11 | Leisure-time physical activity, blood pressure trajectories, and hypertension risk across adulthood: observational and Mendelian randomization analyses in the CORDELIA-Catalunya Study | https://www.medrxiv.org/content/10.64898/2026.12.10.26370113v1?rss=1
+- preprint | medRxiv (all) | 2026-12-11 | Allostatic load and mortality in diabetes: mediation through iron redistribution and a ferroptosis-susceptibility state in the diabetic kidney | https://www.medrxiv.org/content/10.64898/2026.12.10.26370115v1?rss=1
+- preprint | medRxiv (all) | 2026-12-11 | Gut profiles of asymptomatic Salmonella carriers suggest that microbiota composition may prevent disease | https://www.medrxiv.org/content/10.64898/2026.12.10.26370143v1?rss=1
+- preprint | medRxiv (all) | 2026-12-11 | Predicting Complex Hospital Admissions: A Comparative Analysis of Machine Learning Models Using ICD-10-CM versus ICD-10-CM Plus SNOMED CT | https://www.medrxiv.org/content/10.64898/2026.12.09.26370055v1?rss=1
+- preprint | medRxiv (all) | 2026-12-11 | Multimodal, At-home Sleep Monitoring in Children: Feasibility, Cross-modal Agreement, and Complementary Measures of Sleep and Rest-Activity Rhythms using Consumer Devices | https://www.medrxiv.org/content/10.64898/2026.12.09.26369851v1?rss=1
