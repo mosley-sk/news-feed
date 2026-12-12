@@ -1,9 +1,10 @@
-# tech — 2026-12-12 (Tokyo) — 158 items
+# tech — 2026-12-12 (Tokyo) — 167 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-11 | Podcast: The New Apple Watch Will Record Everyone, All the Time | https://www.404media.co/podcast-the-new-apple-watch-will-record-everyone-all-the-time/
 - news | 404 Media | 2026-12-11 | Arizona County Approved Elon Musk’s $50 Billion Data Center After 9 Hour Meeting | https://www.404media.co/arizona-county-approved-elon-musks-50-billion-data-center-after-9-hour-meeting/
 - news | 404 Media | 2026-12-11 | Nothing burgers on the menu | https://www.404media.co/nothing-burgers-on-the-menu/
+- news | 404 Media | 2026-12-12 | Just Like Us: Baboons Love to Play Games on Touchscreens, Scientists Discover | https://www.404media.co/just-like-us-baboons-love-to-play-games-on-touchscreens-scientists-discover/
 - news | Ars Technica | 2026-12-11 | We may have spotted the first exomoons | https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/
 - news | Ars Technica | 2026-12-11 | Want to avoid mosquito bites? Skip the beer and sleep alone. | https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/
 - news | Ars Technica | 2026-12-11 | Why I didn’t miss CarPlay while driving the Rivian R2 | https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/
@@ -17,6 +18,7 @@
 - news | Ars Technica | 2026-12-11 | Discord is ditching Electron for a new Rust-based client | https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/
 - news | Ars Technica | 2026-12-11 | As medical bills crush Americans, healthcare CEOs take home $4.3B: Report | https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/
 - news | Ars Technica | 2026-12-12 | Astronaut, others' letters to Arthur C. Clarke need your help digitizing | https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/
+- news | Ars Technica | 2026-12-12 | For sale: Custom space program, ready to launch | https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/
 - blog | Google DeepMind blog | 2026-12-11 | Easing power grid congestion | https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
 - news | Hacker News (200+ points) | 2026-12-06 | My bike was stolen. I tracked it down and got it back | https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back
 - news | Hacker News (200+ points) | 2026-12-10 | Show HN: I built a retro game console for my kids | https://simedw.com/2026/12/10/skiva-retro-console/
@@ -47,6 +49,7 @@
 - news | Hacker News (200+ points) | 2026-12-11 | Detecting unreported random number generation in scientific papers | https://moreisdifferent.blog/p/detecting-random-number-generator
 - news | Hacker News (200+ points) | 2026-12-11 | Cosmopolitan v5.0 | https://github.com/jart/cosmopolitan/releases/tag/5.0.0
 - news | Hacker News (200+ points) | 2026-12-12 | How Diplomats See the World | https://asteriskmag.com/issues/15/how-diplomats-see-the-world
+- news | Hacker News (200+ points) | 2026-12-12 | Search smuggling: AI rigs its research to prove its point | https://www.danshapiro.com/blog/2026/12/search-smuggling/
 - news | IEEE Spectrum | 2026-12-11 | Humans Have Rights. Machines Do Not | https://spectrum.ieee.org/human-vs-machine-rights
 - news | IEEE Spectrum | 2026-12-11 | A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom | https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria
 - news | MIT Technology Review | 2026-12-11 | Why dim software factories are the way forward | https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/
@@ -106,6 +109,7 @@
 - news | Techmeme | 2026-12-12 | Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain infrastructure startup focused on AI agent payments, sources say for ~$100M in stock (Meir Orbach/CTech) | https://www.techmeme.com/261212/p8#a261212p8
 - news | Techmeme | 2026-12-12 | Zeta Global closes its $525M acquisition of enterprise customer data platform Tealium, with ~$200M more tied to Tealium's financial performance in 2027-2029 (Ali Azhar/HPCwire) | https://www.techmeme.com/261212/p9#a261212p9
 - news | Techmeme | 2026-12-12 | Texas' grid operator: 286 of 429 data center projects seeking grid connections don't yet have a customer; it is delaying 18 projects totaling 11GW of demand (Naureen S Malik/Bloomberg) | https://www.techmeme.com/261212/p10#a261212p10
+- news | Techmeme | 2026-12-12 | Q&A with Anthropic Chief Scientist Jared Kaplan on the company's focus on biomedical research, choosing which scientific problems to work on, and more (Nature) | https://www.techmeme.com/261212/p11#a261212p11
 - news | The Register | 2026-12-11 | VIP passports exposed by Swiss cheese border security | https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083
 - news | The Register | 2026-12-11 | ShinyHunters FBI data raid affected 100,000+ people, congressman reveals | https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143
 - news | The Register | 2026-12-11 | Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle | https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033
@@ -136,6 +140,8 @@
 - news | The Verge | 2026-12-11 | Matic is making a robot with arms | https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser
 - news | The Verge | 2026-12-11 | The best microSD Express card for the Switch 2 is the cheapest one you can find | https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy
 - news | The Verge | 2026-12-11 | Google’s SynthID Detector is checking for C2PA metadata now | https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video
+- news | The Verge | 2026-12-12 | AI fan films have none of their low-budget predecessors’ human charm | https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman
+- news | The Verge | 2026-12-12 | Time to get back into Fortnite | https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer
 - news | Wired | 2026-12-11 | Aura’s Holiday Sale (2026): A Perfect Last-Minute Gift | https://www.wired.com/story/aura-frames-holiday-sale-12-2026/
 - news | Wired | 2026-12-11 | It’s Time for Nvidia to Grow Up—For Better or Worse | https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/
 - news | Wired | 2026-12-11 | What Counts As a Measles Death? | https://www.wired.com/story/what-counts-as-a-measles-death/
@@ -159,3 +165,6 @@
 - news | Wired | 2026-12-12 | Cozy Earth Cuddle Blanket Sale: Save 25 Percent | https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/
 - news | Wired | 2026-12-12 | WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works | https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/
 - news | Wired | 2026-12-12 | The Best Gifts for Book Lovers (2026): E-Readers, Handy Accessories, Book Sets | https://www.wired.com/story/gifts-for-book-lovers/
+- news | Wired | 2026-12-12 | The Arctic Gets a Failing Report Card for 2026 | https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/
+- news | Wired | 2026-12-12 | ‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion | https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/
+- news | Wired | 2026-12-12 | AI Security Risks Have Created a ‘Closing Window of Peril’ | https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/

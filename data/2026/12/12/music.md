@@ -1,4 +1,4 @@
-# music — 2026-12-12 (Tokyo) — 79 items
+# music — 2026-12-12 (Tokyo) — 80 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-11 | LUME is a FREE visualizer for whatever your computer is playing | https://bedroomproducersblog.com/2026/12/11/imaginando-lume/
@@ -63,6 +63,7 @@
 - news | MusicRadar | 2026-12-11 | “I like to work in my house”: Richie Sambora extols the virtues of recording an album in his kitchen | https://www.musicradar.com/artists/guitarists/when-we-would-work-at-capitol-records-i-would-put-a-shirt-and-tie-on-every-day-now-i-like-to-work-in-my-house-richie-sambora-extols-the-virtues-of-recording-an-album-in-his-kitchen
 - news | MusicRadar | 2026-12-11 | QOTSA’s Troy Van Leeuwen on why he loves a battle-scarred guitar: “I can’t have anything nice” | https://www.musicradar.com/artists/troy-van-leeuwen-on-why-he-likes-a-guitar-with-scars
 - news | MusicRadar | 2026-12-11 | The most affordable option for adventures in ambient guitar? Meet the Klowra Posthaze Infinite Ensemble | https://www.musicradar.com/guitars/klowra-posthaze-infinite-ensemble
+- news | MusicRadar | 2026-12-12 | A Man Called Adam reflect on spawning Balearic house with their 1991 club classic | https://www.musicradar.com/artists/theres-a-sort-of-mad-ambition-to-that-record-we-were-like-vampires-working-through-the-night-a-man-called-adam-reflect-on-spawning-balearic-house-with-their-1990-club-classic
 - news | MusicTech | 2026-12-11 | As major labels bend the knee to Suno and ElevenLabs, indie labels fight for their rights | https://musictech.com/features/interviews/indie-labels-ai-music-licensing/
 - news | Pitchfork album reviews | 2026-12-12 | Firewater (30th Anniversary Edition) | https://pitchfork.com/reviews/albums/silkworm-firewater-30th-anniversary-edition/
 - news | Rekkerd | 2026-12-11 | Panorama Audio Labs releases Panomatrix multiband matrix processor | https://rekkerd.org/panorama-audio-labs-releases-panomatrix-multiband-matrix-processor/

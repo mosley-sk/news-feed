@@ -1,4 +1,4 @@
-# world — 2026-12-12 (Tokyo) — 212 items
+# world — 2026-12-12 (Tokyo) — 231 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-11 | Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power | https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss
@@ -83,6 +83,13 @@
 - news | Al Jazeera | 2026-12-12 | Pregnant woman and husband among five killed in Israeli attacks on Gaza | https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss
 - news | Al Jazeera | 2026-12-12 | Milwaukee mosque shooting: Did right-wing rhetoric drive hate? | https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate?traffic_source=rss
 - news | Al Jazeera | 2026-12-12 | David Alston, victim in US’s Milwaukee shooting, remembered as ‘true hero’ | https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Mourners pay tribute to Punch the lonely monkey in Japan | https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | ‘They’re not fascists’: Some welcome AfD win in Germany, amid disdain | https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Catalan separatist Puigdemont returns to Spain after nine years of exile | https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | ‘Why have they cut aid?’ Hungry Yemenis struggle to feed families amid war | https://www.aljazeera.com/news/2026/12/12/why-have-they-cut-aid-hungry-yemenis-struggle-to-feed-families-amid-war?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Exiled Catalan separatist leader returns to Spain | https://www.aljazeera.com/video/newsfeed/2026/12/12/exiled-catalan-separatist-leader-returns-to-spain?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | The daily struggle of Sudanese families to access safe drinking water | https://www.aljazeera.com/features/2026/12/12/the-daily-struggle-of-sudanese-families-to-access-safe-drinking-water?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Russia, Ukraine agree holiday ceasefire: Will it hold? | https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold?traffic_source=rss
 - news | BBC Asia | 2026-12-11 | Viral star Punch, the Japanese baby monkey, dies | https://www.bbc.co.uk/news/videos/c69w929ynr79o?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-11 | We feel really old after nine years in K-pop, say Stray Kids who are all under 30 | https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-11 | How Canada's Carney and India's Modi are mending ruptured ties | https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss
@@ -101,6 +108,9 @@
 - news | BBC World | 2026-12-12 | Can Nigeria's 'Obidient' movement turn their online energy into political power again? | https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | Ryanair and Jet2 hit by data breach on 575,000 passengers | https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | Gotye sues Doechii over sample from Somebody That I Used To Know | https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-12 | 'It's a catastrophe': Moment blast rips through Serbia explosives factory | https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-12 | Ex-Catalan separatist leader returns to Spain from self-imposed exile | https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-12 | Gaza doctors save baby delivered from mother killed in Israeli air strike | https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-11 | Myanmar genocide ruling exposes limits of international law | https://www.dw.com/en/myanmar-genocide-ruling-exposes-limits-of-international-law/a-80200070?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-11 | How strong is Hamas in Gaza after years of war? | https://www.dw.com/en/how-strong-is-hamas-in-gaza-after-years-of-war/a-80191879?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-11 | How Indian migration patterns are shaped by gender | https://www.dw.com/en/how-indian-migration-patterns-are-shaped-by-gender/a-80202034?maca=en-rss-en-world-4025-rdf
@@ -151,12 +161,15 @@
 - news | France 24 | 2026-12-12 | EU agrees 22nd sanctions package against Russia, targeting athletes and shipping | https://www.france24.com/en/eu-agrees-22nd-sanctions-package-against-russia-targeting-athletes-and-shipping
 - news | France 24 | 2026-12-12 | Catalan separatist leader Carles Puigdemont returns to Spain after nearly a decade in exile | https://www.france24.com/en/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nearly-a-decade-in-exile
 - news | France 24 | 2026-12-12 | Catalan separatist leader Puigdemont arrives in Spain after self-imposed exile | https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile
+- news | France 24 | 2026-12-12 | AfricaTech Prize: a new era for African innovation | https://www.france24.com/en/africa/20261212-africatech-prize-a-new-era-for-african-innovation
+- news | France 24 | 2026-12-12 | Women's World Cup draw sets up curtain-raiser between Brazil and New Zealand | https://www.france24.com/en/tv-shows/sports/20261212-women-s-world-cup-draw-sets-up-curtain-raiser-between-brazil-and-new-zealand
 - news | NPR World | 2026-12-11 | Indonesia elects new vice president as authorities probe alleged plot | https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot
 - news | NPR World | 2026-12-11 | Guggenheim Abu Dhabi opens, casting a light on global pop art | https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art
 - news | NPR World | 2026-12-11 | Trump set to meet Xi for the fourth time this year at G20 summit | https://www.npr.org/2026/12/11/nx-s1-6069882/trump-set-to-meet-xi-for-the-fourth-time-this-year-at-g20-summit
 - news | NPR World | 2026-12-11 | U.S. draw sets up Sweden showdown at 2027 Women's World Cup | https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027
 - news | NPR World | 2026-12-12 | A huge blast at a Serbian explosives factory causes fatalities and injures hundreds | https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds
 - news | NPR World | 2026-12-12 | Women drivers love these autorickshaws. So does Prince William's Earthshot Prize | https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws
+- news | NPR World | 2026-12-12 | Will the UN enter the new year without a secretary-general? | https://www.npr.org/2026/12/12/nx-s1-6071595/will-the-un-enter-the-new-year-without-a-secretary-general
 - news | New York Times World | 2026-12-11 | Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile | https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html
 - news | New York Times World | 2026-12-11 | Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders | https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html
 - news | New York Times World | 2026-12-11 | Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves | https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html
@@ -176,6 +189,9 @@
 - news | New York Times World | 2026-12-12 | Here’s the latest. | https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/heres-the-latest
 - news | New York Times World | 2026-12-12 | Canada’s National Security Shifts to Meet a Brave New World | https://www.nytimes.com/2026/12/12/world/canada/canadas-national-security-spy-defense.html
 - news | New York Times World | 2026-12-12 | Live Updates: Fatal Blasts at Serbian Explosives Plant Injure Hundreds | https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion
+- news | New York Times World | 2026-12-12 | Party Favor | https://www.nytimes.com/2026/12/12/briefing/party-favor.html
+- news | New York Times World | 2026-12-12 | Weeks after an election, Serbia is still awaiting a new government. | https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/weeks-after-an-election-serbia-is-still-awaiting-a-new-government
+- news | New York Times World | 2026-12-12 | Strike on Yemen Prison Kills Dozens, Houthi Health Ministry Says | https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html
 - news | The Economist: The world this week | 2026-12-11 | Cover Story newsletter: How Putin’s war is wrecking Russia | https://www.economist.com/the-world-this-week/2026/12/11/cover-story-newsletter-how-putins-war-is-wrecking-russia
 - news | The Guardian World | 2026-12-11 | ‘Disgraceful’: Thames Water has spent £438m on fighting temporary nationalisation | https://www.theguardian.com/business/2026/dec/11/thames-water-fighting-temporary-nationalisation-legal-fees
 - news | The Guardian World | 2026-12-11 | Thomas Meaney leaves Granta after three and a half years as editor | https://www.theguardian.com/books/2026/dec/11/thomas-meaney-leaves-granta-after-three-and-a-half-years-as-editor
@@ -207,6 +223,9 @@
 - news | The Guardian World | 2026-12-12 | The Guardian charity telethon 2026: speak to our journalists and donate | https://www.theguardian.com/society/2026/dec/12/the-guardian-charity-telethon-2026-speak-to-our-journalists-and-donate
 - news | The Guardian World | 2026-12-12 | Cardiff the big winner of Joshua-Fury fight despite anticlimactic showdown | https://www.theguardian.com/sport/2026/dec/12/cardiff-the-big-winner-of-joshua-fury-fight-despite-anticlimactic-showdown
 - news | The Guardian World | 2026-12-12 | £90bn of water firms’ debts could be reclassified as UK government’s | https://www.theguardian.com/business/2026/dec/12/90bn-of-water-firms-debts-could-be-reclassified-as-uk-governments
+- news | The Guardian World | 2026-12-12 | Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks | https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks
+- news | The Guardian World | 2026-12-12 | Zarah Sultana quits Your Party after accusing its leaders of ‘bullying’ | https://www.theguardian.com/politics/2026/dec/12/zarah-sultana-quits-your-party-after-accusing-its-leaders-of-bullying
+- news | The Guardian World | 2026-12-12 | ‘Windmills of shame’: what does far-right win mean for green agenda in Germany and beyond? | https://www.theguardian.com/world/2026/dec/12/what-does-far-right-afd-win-mean-green-agenda-germany
 - official | UN News | 2026-12-11 | Ukraine: WHO delivers trauma kits amid spike in casualties | https://news.un.org/feed/view/en/story/2026/12/1168984
 - official | UN News | 2026-12-11 | ‘The world can change’: Children take centre stage as UNICEF turns 80 | https://news.un.org/feed/view/en/story/2026/12/1168992
 - official | UN News | 2026-12-11 | World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack | https://news.un.org/feed/view/en/story/2026/12/1168993

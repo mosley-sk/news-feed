@@ -1,10 +1,10 @@
 # Candidates — 2026-12-12 (Tokyo) — last 24h
-# 1269 items collected, 1234 after mutes, 1127 distinct stories; top stories per section below.
+# 1245 items collected, 1210 after mutes, 1106 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (213 stories)
+## world (211 stories)
 - 9.0 | news,official | 3 sources: Medical Xpress; Al Jazeera; UN News | 2026-12-11 | DR Congo: Ebola cases top 13,000 as fighting hampers response | https://news.un.org/feed/view/en/story/2026/12/1168991
   > Fighting and artillery fire near a displacement camp in the eastern Democratic Republic of the Congo (DRC) are hampering efforts to contain an Ebola outbreak that has surpassed 13,000 confirmed cases.
   also: https://medicalxpress.com/news/2026-12-ebola-cases-democratic-republic-congo.html https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas?traffic_source=rss
@@ -18,8 +18,8 @@
   > The EU has reached a preliminary agreement on its 22nd package of sanctions against Russia. The proposed measures include visa bans on Russian combatants, as well as restrictions preventing Russian athletes and cultural officials from representing the country internationally. EU foreign ministers still need to formally approve the package on Monday before it can come into force. Peter O’Brien has…
 - 6.0 | news | 1 sources: The Guardian World | 2026-12-11 | French journalist accused of making up visit to North Korea for new book | https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon
   > Anne-Isabelle Tollet faces scrutiny over account of running in Pyongyang marathon after experts cast doubt on trip A French journalist is facing scrutiny after claims that her new book about travelling to North Korea to participate in the Pyongyang marathon is a false account and that she did not actually go to the country. Anne-Isabelle Tollet, who has worked for the TV news channel France 24,…
-- 5.5 | news | 4 sources: CNBC Top News; Al Jazeera; France 24; New York Times World | 2026-12-11 | Gadi Eisenkot becomes Israel’s prime minister, unseating Benjamin Netanyahu | https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu
-  > Gadi Eisenkot, a retired general, became Israel's new prime minister Thursday after winning a narrow confidence vote in parliament to form a new government,…
+- 5.5 | news | 4 sources: CNBC Top News; Al Jazeera; France 24; New York Times World | 2026-12-12 | Gadi Eisenkot moves to rein in settlers | https://www.france24.com/en/gadi-eisenkot-moves-to-rein-in-settlers
+  > Israel’s new Prime Minister, Gadi Eisenkot, has moved to curb violence in the West Bank by reinstating administrative detention for Israeli settlers, a measure…
   also: https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html https://www.aljazeera.com/video/newsfeed/2026/12/11/palestinians-in-gaza-sceptical-of-change-under-new-pm-eisenkot?traffic_source=rss
 - 5.5 | news | 4 sources: New York Times World; Al Jazeera; Japan Today; France 24 | 2026-12-12 | Narendra Modi to meet Carney on Saturday | https://www.france24.com/en/narendra-modi-to-meet-carney-on-saturday
   > Indian Prime Minister Narendra Modi has hailed a new chapter in relations with Canada, following years of diplomatic tensions. Modi arrived in Toronto on…
@@ -38,7 +38,7 @@
 - 4.0 | news | 1 sources: BBC World | 2026-12-11 | Harry, Meghan and ex-PMs' passports appear to have been exposed in breach | https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss
   > The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports…
 
-## japan (71 stories)
+## japan (67 stories)
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-11 | Yen hovers near levels strategists flag for intervention risks | https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/
   > The currency fell 0.4% this week to trade at ¥161.39 against the dollar as of midday Friday trading in New York.
 - 5.0 | news | 1 sources: Nikkei Asia |  | US battery probe poses new tariff threat for China and Asian suppliers | https://asia.nikkei.com/economy/trade-war/trump-tariffs/us-battery-probe-poses-new-tariff-threat-for-china-and-asian-suppliers
@@ -58,7 +58,7 @@
 - 3.0 | news | 1 sources: Japan Today | 2026-12-11 | Surface-to-surface counterstrike missile system deployed to 2nd Japan site | https://japantoday.com/category/national/update1-surface-to-surface-counterstrike-missile-system-deployed-to-2nd-japan-site
   > The Defense Ministry on Friday deployed a long-range missile system at a Ground Self-Defense Force base in Hokkaido, northern Japan, making it the country's…
 
-## markets (92 stories)
+## markets (88 stories)
 - 6.0 | news | 3 sources: CNBC Top News; MarketWatch Top Stories; Techmeme | 2026-12-11 | Anthropic co-founder and Chief Compute Officer Tom Brown says he and his wife will give their personal Anthropic shares to ~20M US children via Trump Accounts (Axios) | https://www.techmeme.com/261211/p25#a261211p25
   > Axios : Anthropic co-founder and Chief Compute Officer Tom Brown says he and his wife will give their personal Anthropic shares to ~20M US children via Trump Accounts — Anthropic co-founder and chief compute officer Tom Brown and his wife will gift their personal Anthropic shares to some 20 million American children via Trump Accounts.
   also: https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html https://www.marketwatch.com/story/millions-of-anthropic-shares-are-set-to-land-in-trump-accounts-following-spacexs-lead-d9a58258?mod=mw_rss_topstories
@@ -80,7 +80,7 @@
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-11 | What the 10-year Treasury yield is telling us about interest rates in 2027 | https://www.cnbc.com/2026/12/11/what-the-10-year-treasury-yield-is-telling-us-about-interest-rates-in-2027.html
   > The 10-year Treasury yield could offer important clues about where interest rates and inflation are headed in 2027.
 
-## tech (154 stories)
+## tech (152 stories)
 - 5.0 | news | 1 sources: Techmeme | 2026-12-11 | Source: Howard Lutnick privately told senators to blame Scott Bessent for oversight lapses that let Nvidia chips reach China, ahead of next week's hearing (Wall Street Journal) | https://www.techmeme.com/261211/p34#a261211p34
   > Wall Street Journal : Source: Howard Lutnick privately told senators to blame Scott Bessent for oversight lapses that let Nvidia chips reach China, ahead of next week's hearing — Commerce secretary has hired outside advisers and told lawmakers to scrutinize Treasury secretary as he prepares for tough questions from committee
 - 4.5 | news | 2 sources: The Verge; Techmeme | 2026-12-11 | OpenAI says GPT-6.3 Astra can natively process audio and video together instead of as still images and transcripts, making video faster and cheaper to analyze (Emma Roth/The Verge) | https://www.techmeme.com/261211/p21#a261211p21
@@ -93,8 +93,6 @@
   > Article URL: https://eaton-works.com/2026/12/10/god-mode-at-the-border/ Comments URL: https://news.ycombinator.com/item?id=50850084 Points: 222 # Comments: 70
 - 4.0 | blog | 1 sources: Simon Willison | 2026-12-11 | Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) | https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/
   > Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql…
-- 4.0 | news | 1 sources: Techmeme | 2026-12-11 | The UK is investigating a passport data breach after flaws in immigration systems across six countries exposed records linked to Sam Altman and millions more (Reuters) | https://www.techmeme.com/261211/p5#a261211p5
-  > Reuters : The UK is investigating a passport data breach after flaws in immigration systems across six countries exposed records linked to Sam Altman and…
 - 3.0 | news | 1 sources: The Verge | 2026-12-11 | The minimalist phones are starting to figure it out | https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore
   > For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say,…
 - 3.0 | news | 1 sources: Techmeme | 2026-12-11 | Anthropic's Risk Report update: misalignment risk is still "low" but has risen as its more capable "Model 7" is harder to assess, AI R&D risk is now "uncertain" (Anthropic) | https://www.techmeme.com/261211/p12#a261211p12
@@ -112,6 +110,9 @@
   > Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.
 - 3.0 | news | 1 sources: Techmeme | 2026-12-11 | GPT-6.3 Astra introduces a persistent mode in Codex and the Responses API, which OpenAI says lets it work independently for hours, sometimes more than a day (Zac Hall/9to5Mac) | https://www.techmeme.com/261211/p22#a261211p22
   > Zac Hall / 9to5Mac : GPT-6.3 Astra introduces a persistent mode in Codex and the Responses API, which OpenAI says lets it work independently for hours,…
+- 3.0 | news | 1 sources: Techmeme | 2026-12-11 | OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement (OpenAI) | https://www.techmeme.com/261211/p20#a261211p20
+  > OpenAI : OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI…
+  also: https://www.techmeme.com/261211/p29#a261211p29
 
 ## science (138 stories)
 - 4.5 | journal | 1 sources: Nature | 2026-12-11 | ‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming | https://www.nature.com/articles/d41586-026-04061-4
@@ -184,13 +185,12 @@
   > Objectives: Restriction measures under the coronavirus (COVID-19) pandemic imposed practical changes to the routine medical care of patients with inflammatory…
 
 ## energy (15 stories)
-- 4.5 | news | 2 sources: Electrek; CNBC Top News | 2026-12-11 | Nissan invests $1.4 billion in US factories — and not a single EV | https://electrek.co/2026/12/11/nissan-1-4-billion-us-manufacturing-investment-no-evs/
-  > Not one battery-electric vehicle made the cut in Nissan’s new $1.4 billion US manufacturing plan. The money goes to gas engines, hybrids, and V6 trucks and SUVs at its plants in Tennessee and Mississippi. The headline product is a V6-powered Xterra, built in Canton, Mississippi. That’s the same factory Nissan once picked to be the heart of its American EV production. more…
-  also: https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html
 - 4.5 | journal | 1 sources: Joule | 2026-12-11 | A rapid and scalable observable for battery capacity loss detection enabled by symmetric bipolar pulse perturbations | https://www.cell.com/joule/fulltext/S2542-4351(26)00442-3?rss=yes
   > Rapid assessment of capacity loss is essential for sustainable battery system operation but remains challenging. This study identifies a physically interpretable observable from symmetric bipolar current pulses that enables capacity-loss detection across diverse fresh and retired lithium-ion batteries within minutes using standard electrical measurements.
 - 4.5 | journal | 1 sources: Joule | 2026-12-11 | Facilitating Martian atmosphere direct splitting via light-steered selective oxygen vacancies engineering | https://www.cell.com/joule/fulltext/S2542-4351(26)00440-X?rss=yes
   > Direct splitting of the CO2-rich Martian atmosphere enables in situ co-production of fuel and oxygen on Mars, yet practical deployment is hindered by low production rate and high operation temperature. Gao et al. report a light-steered selective oxygen-vacancy engineering strategy that achieves high CO yields exceeding the thermodynamic equilibrium limit under simulated Martian conditions.…
+- 3.0 | news | 1 sources: Electrek | 2026-12-11 | Nissan invests $1.4 billion in US factories — and not a single EV | https://electrek.co/2026/12/11/nissan-1-4-billion-us-manufacturing-investment-no-evs/
+  > Not one battery-electric vehicle made the cut in Nissan’s new $1.4 billion US manufacturing plan. The money goes to gas engines, hybrids, and V6 trucks and SUVs at its plants in Tennessee and Mississippi. The headline product is a V6-powered Xterra, built in Canton, Mississippi. That’s the same factory Nissan once picked to be the heart of its American EV production. more…
 - 3.0 | news | 1 sources: Electrek | 2026-12-11 | CN takes delivery of its first-ever 2.7 MWh Wabtec electric switcher locomotive | https://electrek.co/2026/12/11/cn-takes-delivery-of-its-first-ever-2-7-mwh-wabtec-electric-switcher-locomotive/
   > Canadian National (CN) became the latest North American railroad operator to bring battery power to its freight operations, after taking delivery of its first-ever Wabtec FLXdrive electric switcher earlier this week. more…
 - 3.0 | news | 1 sources: Electrek | 2026-12-11 | Idaho turns to solar + storage to ease a looming power shortfall | https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall/
@@ -209,7 +209,7 @@
 - 1.0 | news | 1 sources: Space.com | 2026-12-11 | This next-gen ‘holographic’ 3D star projector took me on a journey to the far reaches of the universe, my full review | https://www.space.com/stargazing/skywatching-kit/this-next-gen-holographic-3d-star-projector-took-me-on-a-journey-to-the-far-reaches-of-the-universe-my-full-review
   > The Rossetta 3D Galaxy Star Projector trades laser stars and static images for spinning planets, colliding asteroids and swirling trips through space
 
-## music (87 stories)
+## music (78 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-11 | BangerLoops Chems - Afrobeats Loops | https://www.kvraudio.com/product/chems---afrobeats-loops-by-bangerloops?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42162
   > Chems - Afrobeats Loops is a 240+ file, 100% royalty-free Afrobeats and Afro-fusion sample pack from BangerLoops. Mixed, EQ'd, and ready to drag-and-drop or customize in any DAW, Chems delivers guitars, brass, keys, groovy drums, percussion, and atmospheric vocals & harmonies for modern Afrobeats and Afro-Pop production. What's Included (240+ Files): - 140x WAV Loops (melodies, guitars, brass,…
 - 6.0 | news | 1 sources: KVR Audio effects news | 2026-12-10 | ivoschi updates MidiBro 2 to v2.3 - AI assistant control via MCP | https://www.kvraudio.com/news/ivoschi-updates-midibro-2-to-v2-3---ai-assistant-control-via-mcp-70504?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70504

@@ -1,4 +1,4 @@
-# markets — 2026-12-12 (Tokyo) — 70 items
+# markets — 2026-12-12 (Tokyo) — 78 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-11-21 | Inside California’s modern-day gold rush, where miners can bring in millions | https://www.cnbc.com/california-mining-modern-gold-rush/
@@ -38,6 +38,14 @@
 - news | CNBC Top News | 2026-12-12 | U.S. calls Mexico's manufacturing practices unreasonable and actionable under trade act | https://www.cnbc.com/2026/12/12/us-calls-mexicos-manufacturing-practices-unreasonable.html
 - news | CNBC Top News | 2026-12-12 | Data breaches hit European budget airlines including Ryanair and Wizz Air | https://www.cnbc.com/2026/12/12/data-breaches-hit-european-budget-airlines-including-ryanair-wizz-air.html
 - news | CNBC Top News | 2026-12-12 | Around 700 injured, others killed in Serbian defense facility blast | https://www.cnbc.com/2026/12/12/around-700-injured-others-killed-in-serbian-defense-facility-blast.html
+- news | CNBC Top News | 2026-12-12 | From sports combos to election contracts, here’s where Kalshi’s big block trades happen | https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html
+- news | CNBC Top News | 2026-12-12 | Why the largest used car auction in the U.S. isn't worried about Carvana | https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html
+- news | CNBC Top News | 2026-12-12 | 'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres | https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html
+- news | CNBC Top News | 2026-12-12 | Cyberattack onslaught has companies shuffling staff and racing to hire | https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html
+- news | CNBC Top News | 2026-12-12 | China summons GM, other U.S. automakers over connected-vehicle security bill | https://www.cnbc.com/2026/12/12/china-summons-us-automakers-over-connected-vehicle-security-bill.html
+- news | CNBC Top News | 2026-12-12 | Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go | https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html
+- news | CNBC Top News | 2026-12-12 | 16-year-old ‘stayed up all night’ to build an AI side hustle—it brought in $23,000 in one day | https://www.cnbc.com/make-it/2026/12/12/evan-coxon-ride-fx-ai-side-hustle.html
+- news | CNBC Top News | 2026-12-12 | Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows | https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html
 - official | Federal Reserve press releases | 2026-12-11 | Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank | https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm
 - news | MarketWatch Top Stories | 2026-12-11 | I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right? | https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-11 | Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders bet on end to Iran war | https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories
