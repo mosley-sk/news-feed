@@ -1,4 +1,4 @@
-# world — 2026-12-13 (Tokyo) — 45 items
+# world — 2026-12-13 (Tokyo) — 60 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-12 | Palestinian triathlete chases Olympic dream in brother’s memory | https://www.aljazeera.com/video/newsfeed/2026/12/12/palestinian-triathlete-chases-olympic-dream-in-brothers-memory?traffic_source=rss
@@ -20,9 +20,19 @@
 - news | Al Jazeera | 2026-12-12 | Judge keeps 15-year-old girl in custody over fatal NYC subway attack | https://www.aljazeera.com/news/2026/12/12/judge-keeps-15-year-old-girl-in-custody-over-fatal-nyc-subway-attack?traffic_source=rss
 - news | Al Jazeera | 2026-12-12 | UK Atomic Energy Authority hit by ‘cybersecurity incident’ | https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss
 - news | Al Jazeera | 2026-12-12 | Israeli PM Eisenkot names diplomat Ron Prosor as next ambassador to US | https://www.aljazeera.com/news/2026/12/12/israeli-pm-eisenkot-names-diplomat-ron-prosor-as-next-ambassador-to-us?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Who is Ron Prosor, Eisenkot’s pick for Israeli Ambassador to the US? | https://www.aljazeera.com/news/2026/12/12/who-is-ron-prosor-eisenkots-pick-for-israeli-ambassador-to-the-us?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Trump signs spending bill, averting last-minute government shutdown | https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Who should be responsible for ISIL-linked detainees? | https://www.aljazeera.com/video/inside-story/2026/12/12/who-should-be-responsible-for-isil-linked-detainees?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Syrian activist returns to Sednaya prison where he was detained | https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-omar-alshogre-returns-saydnaya-prison-syria?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Paris protesters demand French news channel CNews be taken off air | https://www.aljazeera.com/video/newsfeed/2026/12/12/paris-protesters-demand-french-news-channel-cnews-be-taken-off-air?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Barcelona move 11 points clear of Real Madrid with 6-0 win over Malaga | https://www.aljazeera.com/sports/2026/12/12/barcelona-put-six-goals-past-winless-malaga-to-extend-la-liga-lead?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Why is Trump ramping up pressure on Cuba – and where does Turkiye fit in? | https://www.aljazeera.com/news/2026/12/12/why-is-trump-ramping-up-pressure-on-cuba-and-where-does-turkiye-fit?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Manchester City and Chelsea share 6-goals as Haaland misses late sitter | https://www.aljazeera.com/sports/2026/12/12/manchester-city-and-chelsea-share-6-goals-as-haaland-misses-late-sitter?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Mourning Jacky Liang, Asian New Yorkers grapple with what justice means | https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means?traffic_source=rss
 - news | BBC World | 2026-12-12 | Serbia explosion survivor describes waking to screams as blasts rocked homes | https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | Belgium's prime minister resigns after failed budget negotiations | https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | 'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast | https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-12 | Blast at Serbia explosives factory kills 11 and injures more than 1,700 | https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-12 | Why Indian men and women migrate to different places | https://www.dw.com/en/why-indian-men-and-women-migrate-to-different-places/a-80202034?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-12 | Serbia: Is the Balkans' arms powerhouse in trouble? | https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-12 | Deadly blast hits Serbian factory, injuring hundreds of people | https://www.france24.com/en/video/20261212-deadly-blast-hits-serbian-factory-injuring-hundreds-of-people
@@ -32,6 +42,8 @@
 - news | France 24 | 2026-12-12 | Several killed in Serbia explosions | https://www.france24.com/en/video/20261212-several-killed-in-serbia-explosions
 - news | France 24 | 2026-12-12 | Belgian government collapses: King accepts PM's resignation after budget talks fail | https://www.france24.com/en/belgian-government-collapses-king-accepts-pm-s-resignation-after-budget-talks-fail
 - news | France 24 | 2026-12-12 | Serbia: Massive blasts at explosives factory, hundreds wounded | https://www.france24.com/en/serbia-massive-blasts-at-explosives-factory-hundreds-wounded
+- news | France 24 | 2026-12-12 | The return of the Spanish Separatist | https://www.france24.com/en/tv-shows/spotlight/20261212-the-return-of-the-spanish-separatist
+- news | France 24 | 2026-12-12 | Accident or Sabotage? Serbia’s factory disaster | https://www.france24.com/en/tv-shows/spotlight/20261212-accident-or-sabotage-serbia-s-factory-disaster
 - news | New York Times World | 2026-12-12 | A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul. | https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html
 - news | New York Times World | 2026-12-12 | The authorities are not ruling out sabotage in explosives factory blast. | https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/the-authorities-are-not-ruling-out-sabotage-in-explosives-factory-blast
 - news | New York Times World | 2026-12-12 | Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion | https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html
@@ -39,10 +51,13 @@
 - news | New York Times World | 2026-12-12 | Serbia’s arms industry for years sold to Ukraine’s military, an audit shows. | https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/serbias-arms-industry-for-years-sold-to-ukraines-military-an-audit-shows
 - news | New York Times World | 2026-12-12 | Belgian Prime Minister Resigns as Budget Woes Topple Government | https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html
 - news | New York Times World | 2026-12-12 | Serbia’s Arms Industry Sold to Ukraine For Years, Audit Shows | https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html
+- news | New York Times World | 2026-12-12 | Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds | https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html
 - news | The Guardian World | 2026-12-12 | Catalan separatist leader returns to Spain after nine years in exile | https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile
 - news | The Guardian World | 2026-12-12 | UK’s nuclear agency forced to suspend operations after cybersecurity breach | https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach
 - news | The Guardian World | 2026-12-12 | Gaza baby saved by C-section after Israeli airstrike kills mother | https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother
 - news | The Guardian World | 2026-12-12 | UK seeks Trump backing for major debt deal for poorer countries | https://www.theguardian.com/world/2026/dec/12/uk-seeks-trump-backing-for-major-debt-deal-for-poorer-countries
 - news | The Guardian World | 2026-12-12 | Par for the course: Burnham swings into Miami to discuss priorities at G20 | https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai
 - news | The Guardian World | 2026-12-12 | Belgian government resigns after failure to agree cost-cutting budget | https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget
+- news | The Guardian World | 2026-12-12 | Adelaide University accuses Joanna Howe of making ‘harmful’ comments about Muslim and transgender people, court told | https://www.theguardian.com/world/2026/dec/13/adelaide-university-accuses-joanna-howe-of-making-harmful-comments-about-muslim-and-transgender-people-court-told-ntwnfb
+- news | The Guardian World | 2026-12-12 | Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports | https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia
 - official | UN News | 2026-12-12 | Bringing war-torn Gaza’s historic Firas Market back to life | https://news.un.org/feed/view/en/story/2026/12/1168987
