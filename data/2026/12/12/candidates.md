@@ -1,11 +1,11 @@
 # Candidates — 2026-12-12 (Tokyo) — last 24h
-# 1812 items collected, 1772 after mutes, 1641 distinct stories; top stories per section below.
+# 1618 items collected, 1580 after mutes, 1463 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (229 stories)
-- 11.5 | news | 8 sources: CNBC Top News; Al Jazeera; France 24; BBC World +4 | 2026-12-11 | Gadi Eisenkot becomes Israel’s prime minister, unseating Benjamin Netanyahu | https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu
+## world (218 stories)
+- 10.0 | news | 7 sources: CNBC Top News; Al Jazeera; France 24; BBC World +3 | 2026-12-11 | Gadi Eisenkot becomes Israel’s prime minister, unseating Benjamin Netanyahu | https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu
   > Gadi Eisenkot, a retired general, became Israel's new prime minister Thursday after winning a narrow confidence vote in parliament to form a new government, sending Benjamin Netanyahu into the opposition and disbanding the most nationalist government in Israeli history. Eisenkot told a sometimes raucous parliament he would “heal the wounds” at home and abroad after years of turmoil. He must lead…
   also: https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html https://www.aljazeera.com/video/newsfeed/2026/12/11/palestinians-in-gaza-sceptical-of-change-under-new-pm-eisenkot?traffic_source=rss
 - 9.0 | news,official | 3 sources: Medical Xpress; Al Jazeera; UN News | 2026-12-11 | DR Congo: Ebola cases top 13,000 as fighting hampers response | https://news.un.org/feed/view/en/story/2026/12/1168991
@@ -19,9 +19,6 @@
 - 4.5 | news | 2 sources: Al Jazeera; The Japan Times | 2026-12-11 | Russia’s Putin agrees to a holiday ceasefire in Ukraine | https://www.japantimes.co.jp/news/2026/12/12/world/russia-putin-holiday-ceasefire-ukraine/
   > The ceasefire, with details yet to be finalized, is set to take place over the New Year and Orthodox Christmas in early January.
   also: https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss
-- 4.5 | news | 2 sources: Al Jazeera; France 24 | 2026-12-11 | Nvidia's Huang pledges new safeguards to prevent chip smuggling to China | https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china
-  > Nvidia chief Jensen Huang pledged Thursday to overhaul the company's supply chain to prevent advanced AI chips from reaching China illegally, as lawmakers…
-  also: https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss
 - 4.0 | news | 3 sources: New York Times World; Al Jazeera; Japan Today | 2026-12-12 | Indian Prime Minister Modi Holds Rally in Toronto, Drawing Thousands | https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html
   > Prime Minister Narendra Modi of India began his first bilateral trip to Canada since 2015 with a rally that drew thousands. On Saturday, he will seek a trade…
   also: https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss
@@ -32,15 +29,14 @@
   > A group of undocumented migrants in South Africa's Lindela Repatriation Centre await a key judgement from the Johannesburg High Court. Their hopes of being…
 - 4.0 | news | 1 sources: BBC World | 2026-12-11 | Harry, Meghan and ex-PMs' passports appear to have been exposed in breach | https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss
   > The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports…
-- 4.0 | news | 1 sources: The Guardian World | 2026-12-11 | Cost of Palantir’s NHS data contract triples to £570m | https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office
-  > National Audit Office also finds contract with AI data firm has produced £245m of benefits from a £241m cost The cost of Palantir’s controversial NHS medical…
 - 4.0 | news | 1 sources: The Guardian World | 2026-12-11 | ‘They moved the goalposts’: how UK earned settlement changes are putting lives on hold | https://www.theguardian.com/uk-news/2026/dec/11/uk-earned-settlement-lives-on-hold-limbo-immigration
   > Shifting rules for permanent residency are taking a severe toll on mental health – forcing people to delay buying homes, starting families and planning futures…
+- 4.0 | news | 1 sources: The Guardian World | 2026-12-11 | UK urgently investigating claims passport details of royals and ex-PMs have been exposed | https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed
+  > Security researcher says he gained access to information of world leaders and royals including Harry and Meghan The UK government is urgently investigating…
+- 4.0 | news | 1 sources: The Guardian World | 2026-12-11 | Passport details of Blair, Johnson, Macron and royals including Harry and Meghan reportedly exposed in hack – UK politics live | https://www.theguardian.com/politics/live/2026/dec/11/world-leaders-passport-details-exposed-uk-politics-man-city-andy-burnham-latest-news-updates
+  > A security researcher claims he discovered security flaws in immigration systems of six nations Hello and welcome to the UK politics live blog. The government…
 
-## japan (140 stories)
-- 8.0 | news | 3 sources: Japan Today; Al Jazeera; CNBC Top News | 2026-12-11 | Nvidia stock boost from the return of Jensen Huang is short-lived and just about gone | https://japantoday.com/category/business/nvidia%27s-stock-bounce-fades-under-congressional-scrutiny-legal-risks
-  > Nvidia's stock surged following Jensen Huang's surprise return as CEO, but those gains have vanished amid congressional scrutiny and warnings from the company about potential fines and legal…
-  also: https://www.aljazeera.com/video/newsfeed/2026/12/11/us-lawmakers-blast-nvidia-ceo-after-classified-hearing?traffic_source=rss https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html
+## japan (120 stories)
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-11 | Yen hovers near levels strategists flag for intervention risks | https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/
   > The currency fell 0.4% this week to trade at ¥161.39 against the dollar as of midday Friday trading in New York.
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-11 | Yen weakens and Nikkei 225 falls after U.S. rate increase | https://www.japantimes.co.jp/business/2026/12/11/markets/yen-nikkei-markets/
@@ -58,8 +54,10 @@
   also: https://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf https://www.boj.or.jp/en/statistics/boj/other/mb/mb.htm
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-06 | Market Operations by the Bank of Japan (Nov.) | https://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx
   also: https://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx
+- 5.0 | official | 1 sources: Bank of Japan | 2026-12-02 | Sources of Changes in Current Account Balances (Projections for Dec.) | https://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx
+  also: https://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx
 
-## markets (107 stories)
+## markets (98 stories)
 - 6.0 | news | 3 sources: CNBC Top News; MarketWatch Top Stories; Techmeme | 2026-12-11 | Anthropic co-founder and Chief Compute Officer Tom Brown says he and his wife will give their personal Anthropic shares to ~20M US children via Trump Accounts (Axios) | https://www.techmeme.com/261211/p25#a261211p25
   > Axios : Anthropic co-founder and Chief Compute Officer Tom Brown says he and his wife will give their personal Anthropic shares to ~20M US children via Trump Accounts — Anthropic co-founder and chief compute officer Tom Brown and his wife will gift their personal Anthropic shares to some 20 million American children via Trump Accounts.
   also: https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html https://www.marketwatch.com/story/millions-of-anthropic-shares-are-set-to-land-in-trump-accounts-following-spacexs-lead-d9a58258?mod=mw_rss_topstories
@@ -69,8 +67,6 @@
 - 4.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-11 | Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now | https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories
   > At least 29 states and the District of Columbia will delay work requirements for Medicaid coverage, getting more time to sort through administrative burdens and educate the public about the new rules.
 - 4.0 | official | 1 sources: Federal Reserve press releases | 2026-12-11 | Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank | https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm
-- 4.0 | news | 1 sources: WSJ Markets | 2026-12-11 | Yen Hovers Above 161 as Katayama Reiterates FX Stance | https://www.wsj.com/finance/currencies/japan-might-tap-fed-facility-to-defend-yen-e9c942d6?mod=rss_markets_main
-  > The yen is little moved after the latest comments from Japanese Finance Minister Katayama, who reiterated that Tokyo is ready to intervene when needed.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-11 | Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says | https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html
   > House Intelligence Committee member Rep. Josh Gottheimer said he was concerned about Nvidia's chips being in compliance with U.S. export controls.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-11 | Jim Cramer's top 10 things to watch in the stock market Friday | https://www.cnbc.com/investingclub/2026/12/11/jim-cramers-top-10-things-to-watch-in-the-stock-market-friday.html
@@ -81,11 +77,10 @@
   > Investment scams often rely on the trust salespeople build up with their neighbors.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-11 | The S&P 500 just had its worst day of 2026 by one measure. What it means for investors | https://www.cnbc.com/2026/12/11/sp-500-market-breadth-selloff.html
   > Just 29 S&P 500 stocks were left in positive territory after Thursday's massive rout.
+- 3.0 | news | 1 sources: CNBC Top News | 2026-12-11 | Chicago Fed President Goolsbee worries that inflation is 'getting worse' | https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html
+  > Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.
 
-## tech (220 stories)
-- 7.0 | news | 3 sources: The Verge; Variety; Al Jazeera | 2026-12-11 | Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’ | https://variety.com/2026/gaming/news/xbox-responds-big-walk-boycott-game-awards-1236972256/
-  > Xbox owner Microsoft has responded to a call for a boycott against the company, which was made by a developer behind hit indie game “Big Walk” during an acceptance speech at The Game Awards Thursday. “We respect the right of creators and players to express their views,” a Microsoft spokesperson said in a statement to […]
-  also: https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards https://www.aljazeera.com/video/newsfeed/2026/12/11/free-palestine-gaming-award-winner-calls-for-xbox-boycott?traffic_source=rss
+## tech (211 stories)
 - 5.0 | news | 1 sources: Techmeme | 2026-12-11 | Source: Howard Lutnick privately told senators to blame Scott Bessent for oversight lapses that let Nvidia chips reach China, ahead of next week's hearing (Wall Street Journal) | https://www.techmeme.com/261211/p34#a261211p34
   > Wall Street Journal : Source: Howard Lutnick privately told senators to blame Scott Bessent for oversight lapses that let Nvidia chips reach China, ahead of next week's hearing — Commerce secretary has hired outside advisers and told lawmakers to scrutinize Treasury secretary as he prepares for tough questions from committee
 - 5.0 | news | 1 sources: Techmeme | 2026-12-11 | TSMC's expansion in Arizona, from a $12B commitment in 2020 to $265B, is drawing interest from tech, finance, retail, and other investors in the Phoenix area (Cheng Ting-Fang/Nikkei Asia) | https://www.techmeme.com/261211/p3#a261211p3
@@ -97,7 +92,7 @@
   > Artificial Analysis : Artificial Analysis says GPT-6.3 Astra ranks second on its Intelligence Index, a single point behind Claude Fable 5.2 at ~4x lower cost per task — OpenAI's GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index, 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task
   also: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence
 - 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-11 | Modular Information Contracts for Robotic Construction Tasks | https://arxiv.org/abs/2612.16512
-  > Integrating heterogeneous robots into construction workflows requires connecting construction information with robot-specific capabilities, tasks, and…
+  > Integrating heterogeneous robots into construction workflows requires connecting construction information with robot-specific capabilities, tasks, and operational requirements. Rigid information structures are difficult to adapt as new robots and task types are introduced, while available information may be incomplete or inconsistent. To address these limitations, this paper proposes a set of…
 - 4.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-11 | Compromising Global Passport, Visa and Immigration Systems | https://eaton-works.com/2026/12/10/god-mode-at-the-border/
   > Article URL: https://eaton-works.com/2026/12/10/god-mode-at-the-border/ Comments URL: https://news.ycombinator.com/item?id=50850084 Points: 222 # Comments: 70
 - 4.0 | blog | 1 sources: Simon Willison | 2026-12-11 | Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) | https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/
@@ -114,8 +109,10 @@
   > Embodied agents operating in open-world environments require lifelong learning capabilities to accumulate knowledge and accomplish a stream of diverse tasks…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-11 | Equations, Not Networks: LLM-Written Robot Models for Data-Efficient Control from One Video | https://arxiv.org/abs/2612.16265
   > Robot controllers are typically trained either in a high-fidelity physics simulator or through extensive online interaction with the physical system. We…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-11 | Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent | https://arxiv.org/abs/2612.16356
+  > Robot-use agents (RUAs) let general-purpose vision-language models (VLMs) operate physical robots. Many RUAs express motion through tool calls or generate…
 
-## science (169 stories)
+## science (141 stories)
 - 4.5 | journal | 1 sources: Nature | 2026-12-11 | ‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming | https://www.nature.com/articles/d41586-026-04061-4
   > Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04061-4 Anthropic’s chief scientist Jared Kaplan talks about the company’s focus on biomedical research — and how the firm never planned to ‘solve’ mathematics.
 - 4.5 | journal | 1 sources: Science Advances | 2026-12-11 | Single-cell atlas of basal and learning-induced transcriptional dynamics underlying hippocampal aging and memory decline | https://www.science.org/doi/abs/10.1126/sciadv.aei2799?af=R
@@ -160,9 +157,7 @@
 - 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-11 | Quantification of ionic losses in perovskite solar cells by experimentally determining the "ion-free" voltage | https://arxiv.org/abs/2612.16765
   > Lead halide perovskites are mixed ionic-electronic conductors, and their mobile ions remain a critical concern for the development of commercial perovskite solar cells (PSCs). Ionic accumulation is often considered to play an important role when analyzing the source of power conversion efficiency (PCE) losses, either initially after fabrication or with degradation during operation, and device…
 
-## biology (69 stories)
-- 6.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-10 | A modular wearable platform for simultaneous biochemical, biophotonic, and bioelectronic sensing | https://www.biorxiv.org/content/10.64898/2026.12.08.772381v1?rss=1
-  > Multimodal sensing is necessary for wearable health research, but designing dedicated electronics, hardware and software for each study repeatedly consumes researchers' resources. One modular platform solves this problem. Here we report Mentaid v2, a wearable platform that combines biochemical, biophotonic and bioelectronic sensing for health applications. Its 40 mm by 40 mm battery-powered…
+## biology (51 stories)
 - 4.5 | journal | 1 sources: eLife | 2026-12-11 | A quantitative framework dissects collective heat avoidance in Drosophila melanogaster | https://elifesciences.org/articles/108515
   > Understanding how animals rely on sensory cues to navigate their world is essential to both neuroscience and the design of bio-inspired robots. Here, we investigate heat avoidance in Drosophila by combining a two-choice, temperature-controlled arena with deep-learning-based multi-fly tracking and statistical, machine-learning, and computational modeling tools. By decomposing avoidance behavior…
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-11 | CRISPR-Mediated Allele-Selective Excision of Mutant HTT in Huntington's Disease | https://www.biorxiv.org/content/10.64898/2026.12.09.772545v1?rss=1
@@ -172,27 +167,29 @@
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-11 | Brain-intrinsic innate inflammation engages glia but spares neuronal excitability | https://www.biorxiv.org/content/10.64898/2026.12.09.772537v1?rss=1
   > Inflammation is widely held to promote seizures, but in vivo the brain's own innate immune response is intertwined with signals from the circulation, so whether this response can alter neuronal excitability by itself is unknown. Here we isolated this intrinsic response in mouse hippocampal slice cultures, which retain their resident glia but lack blood flow and circulating immune cells, by…
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-11 | Altered neural connectivity of phonatory and articulatory control during speech in Parkinson's disease | https://www.biorxiv.org/content/10.64898/2026.12.10.772869v1?rss=1
-  > Background: Parkinson's disease disrupts auditory-motor integration during speech. Behavioral studies suggest phonatory and articulatory control are impaired…
+  > Background: Parkinson's disease disrupts auditory-motor integration during speech. Behavioral studies suggest phonatory and articulatory control are impaired differently, but their neural correlates remain poorly understood. Objectives: To characterize oscillatory power and connectivity during phonatory and articulatory auditory feedback perturbations in Parkinson's disease, and to determine…
+- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-11 | Single-cell regulatory networks reveal convergent transcriptional mechanisms in Parkinson's and Alzheimer's disease | https://www.biorxiv.org/content/10.64898/2026.12.10.772530v1?rss=1
+  > Gene regulation is fundamental to maintaining cellular homeostasis and normal biological function. Gene regulatory networks (GRNs) provide a framework for…
 
-## health (201 stories)
+## health (152 stories)
 - 4.5 | journal | 1 sources: Nature Medicine | 2026-12-11 | Delivering on the promise of cancer vaccines | https://www.nature.com/articles/s41591-026-04827-3
   > Nature Medicine, Published online: 11 December 2026; doi:10.1038/s41591-026-04827-3 Recent results of a personalized neoantigen mRNA vaccine trial are invigorating cancer immunotherapy, but successful deployment and expansion of therapeutic vaccines to other tumor types will require more data and clear communication with patients.
 - 4.5 | preprint | 1 sources: medRxiv (all) | 2026-12-11 | Understanding Immigrants' Cancer Mortality Advantage: The Contributions of Health Insurance and Age at Diagnosis in the United States | https://www.medrxiv.org/content/10.64898/2026.12.09.26370102v1?rss=1
   > Introduction. Immigrants in the United States (US) have lower cancer mortality than their US-born counterparts. Yet the mechanisms underlying this 'advantage' remain poorly understood. Immigrants, particularly non-citizens, often face structural socioeconomic disadvantage, including high rates of poverty, uninsurance, and limited access to care. To what extent does such disadvantage shape their…
-- 4.5 | journal | 1 sources: The Lancet | 2026-11-19 | [Comment] Seasonal mass vaccination for malaria control in west Africa | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01870-2/fulltext?rss=yes
-  > For over a decade, progress towards the elimination of malaria has slowed and funding has become constrained, creating an urgent need to layer available interventions to maximise impact. Recent advancements in malaria prevention include WHO's adoption of seasonal malaria chemoprevention (SMC) and prequalification of two malaria vaccines—RTS,S/ASO1 (RTS,S) and R21/Matrix-M (R21)—for use in young…
-- 4.5 | journal | 1 sources: The Lancet | 2026-11-19 | [Articles] Seasonal mass vaccination with R21/Matrix-M against malaria in The Gambia and Burkina Faso: an open-label, cluster-randomised, controlled trial | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01562-X/fulltext?rss=yes
-  > SMV with R21 reduced malaria prevalence in both settings. It could become an additional strategy for malaria control in endemic areas of seasonal transmission. In low-to-moderate transmission settings, the vaccine could accelerate progress towards elimination; in high-transmission areas it could further reduce the malaria burden.
-- 4.5 | journal | 1 sources: The Lancet | 2026-09-18 | [Lecture] Precision prevention and early detection: framework for a new clinical cancer control pathway | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01669-7/fulltext?rss=yes
-  > Stage at diagnosis remains the strongest determinant of cancer survival, yet only 13% of cancers are detected through guideline-based screening, and 20–50% first present in an emergency department. Precision prevention and early detection (PPED) tailors cancer control by asking who is at elevated risk of developing cancer, what preventive intervention is appropriate, when should intervention be…
 - 4.0 | news | 1 sources: Medical Xpress | 2026-12-12 | Florida set to avoid the cost of new federal health insurance rules—but only because it insures fewer people | https://medicalxpress.com/news/2026-12-florida-federal-health-people.html
-  > More than 5 million U.S. adults could lose Medicaid coverage by 2034 because of new work requirements in the 44 expansion and waiver states. That's according…
+  > More than 5 million U.S. adults could lose Medicaid coverage by 2034 because of new work requirements in the 44 expansion and waiver states. That's according to an estimate from the Congressional Budget Office.
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-11 | Association of electronic health record-documented childhood vaccination status with outcomes | https://www.medrxiv.org/content/10.64898/2026.12.11.26370085v1?rss=1
-  > This study describes associations of Complete vs Incomplete childhood vaccinations by age 2 with infections, sick visits, and autism diagnoses by ages 4, 6,…
+  > This study describes associations of Complete vs Incomplete childhood vaccinations by age 2 with infections, sick visits, and autism diagnoses by ages 4, 6, and 12 in an electronic health record (EHR) dataset. We analyzed 50,728 children in a deidentified electronic health record database, comparing children with documentation of all 10 recommended vaccine types by age 2 with children with…
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-11 | Vowel Acoustic Differences Between Cognitively Unimpaired APOE-ε4 Carriers and Noncarriers | https://www.medrxiv.org/content/10.64898/2026.12.09.26370088v1?rss=1
-  > Introduction: APOE E4 carriage increases the risk of late-onset Alzheimer's Disease (AD) and may be associated with subtle motor changes before cognitive…
+  > Introduction: APOE E4 carriage increases the risk of late-onset Alzheimer's Disease (AD) and may be associated with subtle motor changes before cognitive impairment is clinically apparent. Speech production, which requires coordinated cognitive, linguistic, and sensorimotor processes, offers a potential window into these early changes. Within speech, vowel formants provide acoustic indices of…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-11 | Where Need and Access Diverge: A Spatial Screening Framework for Locating Older Adults' Service Gaps Across New Jersey Census Tracts | https://www.medrxiv.org/content/10.64898/2026.12.09.26370086v1?rss=1
+  > Aging in place depends on access to nearby health and social services, yet need and access are rarely measured together at fine geographic scales, and county…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-11 | Plasma cell-free RNA atlas reveals brain-periphery dysregulation in schizophrenia | https://www.medrxiv.org/content/10.64898/2026.12.10.26370110v1?rss=1
+  > Monitoring central pathology and brain-periphery interplay in schizophrenia (SCZ) is hindered by brain inaccessibility and leukocyte dominance in whole blood.…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-11 | Anxiety and depression in patients with inflammatory bowel disease undergoing biologic therapy: a follow up study in the later phase of the COVID-19 pandemic | https://www.medrxiv.org/content/10.64898/2026.12.10.26369916v1?rss=1
+  > Objectives: Restriction measures under the coronavirus (COVID-19) pandemic imposed practical changes to the routine medical care of patients with inflammatory…
 
-## energy (19 stories)
+## energy (18 stories)
 - 4.5 | news | 2 sources: Electrek; CNBC Top News | 2026-12-11 | Nissan invests $1.4 billion in US factories — and not a single EV | https://electrek.co/2026/12/11/nissan-1-4-billion-us-manufacturing-investment-no-evs/
   > Not one battery-electric vehicle made the cut in Nissan’s new $1.4 billion US manufacturing plan. The money goes to gas engines, hybrids, and V6 trucks and SUVs at its plants in Tennessee and Mississippi. The headline product is a V6-powered Xterra, built in Canton, Mississippi. That’s the same factory Nissan once picked to be the heart of its American EV production. more…
   also: https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html
@@ -228,7 +225,7 @@
 - 1.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-11 | ML Model to Identify Neurological, Respiratory, Voice, and Mood Disorders from Voice Signals | https://arxiv.org/abs/2612.15981
   > Machine learning models offer advancements and streamlining of medical diagnose by providing a cost efficient, noninvasive way to detect and diagnose an individual for Neurological, Respiratory, Voice, and Mood Disorders. This study investigates whether a speech-based model can use acoustic biomarkers in such a way to detect and pre-screen speakers for broad clinical categories. We use the…
 
-## music (96 stories)
+## music (91 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-11 | BangerLoops Chems - Afrobeats Loops | https://www.kvraudio.com/product/chems---afrobeats-loops-by-bangerloops?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42162
   > Chems - Afrobeats Loops is a 240+ file, 100% royalty-free Afrobeats and Afro-fusion sample pack from BangerLoops. Mixed, EQ'd, and ready to drag-and-drop or customize in any DAW, Chems delivers guitars, brass, keys, groovy drums, percussion, and atmospheric vocals & harmonies for modern Afrobeats and Afro-Pop production. What's Included (240+ Files): - 140x WAV Loops (melodies, guitars, brass,…
 - 6.0 | news | 1 sources: KVR Audio effects news | 2026-12-10 | ivoschi updates MidiBro 2 to v2.3 - AI assistant control via MCP | https://www.kvraudio.com/news/ivoschi-updates-midibro-2-to-v2-3---ai-assistant-control-via-mcp-70504?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70504
@@ -257,7 +254,7 @@
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-11 | Paraflex Audio Afterglow | https://www.kvraudio.com/product/afterglow-by-paraflex-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42159
   > A reverb that follows your chords . Long tails smear the old chord into the new one. Afterglow hears the chord change and moves the tail onto it, so pads,…
 
-## culture (116 stories)
+## culture (103 stories)
 - 5.5 | news | 2 sources: Mashable; The Hollywood Reporter | 2026-12-11 | Jimmy Kimmel Calls Trump the “Biggest, Fattest Hypocrite” Over Mar-a-Lago’s Foreign Worker Hiring | https://www.hollywoodreporter.com/news/politics-news/jimmy-kimmel-trump-hypocrite-mar-a-lago-foreign-workers-1236774997/
   > "He didn't even hire his wife from America," the late-night host said after a report that Trump's Florida clubs are seeking 179 seasonal visa workers.
   also: https://mashable.com/entertainment/jimmy-kimmel-trump
@@ -273,7 +270,7 @@
   > Andrew Truelove, the man who rushed “Today Show” anchor Craig Melvin while he was working and yelled a racial slur at him, has pleaded guilty to committing a…
   also: https://www.rollingstone.com/tv-movies/tv-movie-news/today-show-intruder-pleads-guilty-1235674444/
 
-## film (90 stories)
+## film (75 stories)
 - 4.0 | news | 3 sources: Variety; The Hollywood Reporter; Music Business Worldwide | 2026-12-11 | Universal Music Group, Temasek Set $800 Million Joint Venture to Buy Greater China Catalogs | https://variety.com/2026/music/news/universal-music-temasek-800-million-greater-china-music-venture-1236972298/
   > Universal Music Group and Singapore investment giant Temasek are teaming up on a joint venture, expected to launch with $800 million in equity, that will acquire music catalogs from Greater China and the Chinese diaspora. The venture, to be called Strait Music, was unveiled on Friday. The two partners expect to make a combined initial […]
   also: https://www.hollywoodreporter.com/business/business-news/universal-music-group-temasek-invest-china-music-catalogs-1236774718/ https://www.musicbusinessworldwide.com/universal-music-group-and-temasek-to-form-800m-joint-venture-to-invest-in-music-catalogs-from-greater-china/

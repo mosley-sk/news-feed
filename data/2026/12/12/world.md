@@ -1,4 +1,4 @@
-# world — 2026-12-12 (Tokyo) — 141 items
+# world — 2026-12-12 (Tokyo) — 143 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-11 | Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power | https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss
@@ -57,6 +57,7 @@
 - news | Al Jazeera | 2026-12-12 | Eyewitness recounts surviving the Milwaukee mosque shooting | https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_eyewitness-milwaukee-mosque-shooting-111226?traffic_source=rss
 - news | Al Jazeera | 2026-12-12 | Harry, Meghan, Altman: What we know about the global passport data exposure | https://www.aljazeera.com/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure?traffic_source=rss
 - news | Al Jazeera | 2026-12-12 | Ryanair confirms data breach affecting 500,000 customers | https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Maryland declares State of Emergency over cyberattacks | https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss
 - news | BBC Asia | 2026-12-11 | Viral star Punch, the Japanese baby monkey, dies | https://www.bbc.co.uk/news/videos/c69w929ynr79o?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-11 | We feel really old after nine years in K-pop, say Stray Kids who are all under 30 | https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-11 | How Canada's Carney and India's Modi are mending ruptured ties | https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss
@@ -67,6 +68,7 @@
 - news | BBC World | 2026-12-11 | Harry, Meghan and ex-PMs' passports appear to have been exposed in breach | https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-11 | Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires | https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | One person killed in 'targeted attack on Muslim community' at Milwaukee mosque | https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-12 | Senate passes funding bill to avert US government shutdown | https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-11 | Myanmar genocide ruling exposes limits of international law | https://www.dw.com/en/myanmar-genocide-ruling-exposes-limits-of-international-law/a-80200070?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-11 | How strong is Hamas in Gaza after years of war? | https://www.dw.com/en/how-strong-is-hamas-in-gaza-after-years-of-war/a-80191879?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-11 | How Indian migration patterns are shaped by gender | https://www.dw.com/en/how-indian-migration-patterns-are-shaped-by-gender/a-80202034?maca=en-rss-en-world-4025-rdf
