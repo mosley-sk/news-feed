@@ -1,4 +1,4 @@
-# markets — 2026-12-12 (Tokyo) — 78 items
+# markets — 2026-12-12 (Tokyo) — 81 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-11-21 | Inside California’s modern-day gold rush, where miners can bring in millions | https://www.cnbc.com/california-mining-modern-gold-rush/
@@ -46,6 +46,8 @@
 - news | CNBC Top News | 2026-12-12 | Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go | https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html
 - news | CNBC Top News | 2026-12-12 | 16-year-old ‘stayed up all night’ to build an AI side hustle—it brought in $23,000 in one day | https://www.cnbc.com/make-it/2026/12/12/evan-coxon-ride-fx-ai-side-hustle.html
 - news | CNBC Top News | 2026-12-12 | Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows | https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html
+- news | CNBC Top News | 2026-12-12 | The sell-off in these stocks may have gone too far after market’s steep pullback | https://www.cnbc.com/2026/12/12/the-sell-off-in-these-stocks-may-have-gone-too-far.html
+- news | CNBC Top News | 2026-12-12 | Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports | https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html
 - official | Federal Reserve press releases | 2026-12-11 | Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank | https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm
 - news | MarketWatch Top Stories | 2026-12-11 | I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right? | https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-11 | Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders bet on end to Iran war | https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories
@@ -71,6 +73,7 @@
 - news | MarketWatch Top Stories | 2026-12-11 | The 10-year Treasury yield is falling fast in December as investors flip between relief and fear | https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-11 | 19 stocks that were up at least 5% as the S&P 500 sank this week | https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-12 | Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff | https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-12 | The next stock-market winners are already revealing themselves. Here’s where to look. | https://www.marketwatch.com/story/the-next-stock-market-winners-are-already-revealing-themselves-heres-where-to-look-4246d8f4?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-11 | A Fraudster Used Insurance Agents to Sell a $50 Million Ponzi Scheme | https://www.wsj.com/finance/investing/a-fraudster-used-insurance-agents-to-sell-a-50-million-ponzi-scheme-cb032801?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-11 | Natural Gas Pushes Over $4/mmBtu Ahead of January | https://www.wsj.com/finance/commodities-futures/natural-gas-pushes-over-4-mmbtu-ahead-of-january-c86224cc?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-11 | Tokenization Takes Center Stage in Abu Dhabi Amid Crypto Turmoil | https://www.wsj.com/finance/currencies/tokenization-takes-center-stage-in-abu-dhabi-amid-crypto-turmoil-306e96a4?mod=rss_markets_main

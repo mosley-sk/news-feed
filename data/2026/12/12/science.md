@@ -1,4 +1,4 @@
-# science — 2026-12-12 (Tokyo) — 145 items
+# science — 2026-12-12 (Tokyo) — 160 items
 # kind | source | published | title | link
 
 - institute | MIT News (research) | 2026-12-11 | From Earth, a new view of the universe | https://news.mit.edu/2026/from-earth-new-view-of-universe-1211
@@ -26,12 +26,17 @@
 - journal | Nature Communications | 2026-12-12 | Fast and robust memristive cell based on 2D materials for energy-efficient in-memory computing | https://www.nature.com/articles/s41467-026-79879-7
 - journal | Nature Communications | 2026-12-12 | The vetiver genome reveals the biosynthesis of its signature fragrance | https://www.nature.com/articles/s41467-026-80813-0
 - journal | Nature Communications | 2026-12-12 | Upconversion luminescent metasurfaces for enhanced bidirectional chiral emission | https://www.nature.com/articles/s41467-026-80827-8
+- journal | Nature Communications | 2026-12-12 | A spatially organized dual-metal catalyst enables efficient and long-lived H 2 -driven enzymatic hydrogenation | https://www.nature.com/articles/s41467-026-80267-4
+- journal | Nature Communications | 2026-12-12 | GigaHeart: a cardiac-specific CT foundation model for heart sizing | https://www.nature.com/articles/s41467-026-79583-6
+- journal | Nature Communications | 2026-12-12 | Cannabinoid-driven epigenetic remodeling of a chromatin-lipid homeostatic axis via ARID1A in endometrial cancer | https://www.nature.com/articles/s41467-026-80357-3
+- journal | Nature Communications | 2026-12-12 | Bio-inspired multilevel visual filter for multidimensional and multi-object perception | https://www.nature.com/articles/s41467-026-80331-z
 - news | New Scientist | 2026-12-11 | Royal Society winner Kit Chapman on what the alchemists did for science | https://www.newscientist.com/article/2604043-royal-society-winner-kit-chapman-on-what-the-alchemists-did-for-science/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-11 | Negligence or cover up? Solving the mystery of Europe’s missing supernova | https://www.newscientist.com/article/2590719-negligence-or-cover-up-solving-the-mystery-of-europes-missing-supernova/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-11 | Could Dune’s thousand-year religious propaganda programme ever really work? | https://www.newscientist.com/article/2604050-the-real-world-precedents-of-dunes-bene-gesserit-religious-propaganda-programme/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-11 | Fusion reactor in China smashes duration power record | https://www.newscientist.com/article/2603880-fusion-reactor-in-china-smashes-duration-power-record/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-11 | Rare mutation in man with exceptional memory boosts recall when engineered into mice | https://www.newscientist.com/article/2604124-rare-mutation-in-man-with-exceptional-memory-boosts-recall-when-engineered-into-mice/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-11 | Over-exercising may accelerate ageing across multiple organs | https://www.newscientist.com/article/2604139-over-exercising-may-accelerate-ageing-across-multiple-organs/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-12 | PCOS was renamed PMOS in 2026 – and 2 billion people took note | https://www.newscientist.com/article/2599160-the-pcos-to-pmos-name-change-has-been-a-huge-success/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | Phys.org | 2026-12-11 | El Niño remains dangerous, but meteorologists are split on whether it's strongest on record | https://phys.org/news/2026-12-el-nio-dangerous-meteorologists-strongest.html
 - news | Phys.org | 2026-12-11 | In rare cosmic pairing, a white dwarf's companion was likely a brown dwarf from the start | https://phys.org/news/2026-12-rare-cosmic-pairing-white-dwarf.html
 - news | Phys.org | 2026-12-11 | A chemical strategy for controlling magnetic orientation in solid-state materials | https://phys.org/news/2026-12-chemical-strategy-magnetic-solid-state.html
@@ -112,6 +117,10 @@
 - news | Phys.org | 2026-12-12 | A lunar voyage, a dog's survival tale and other stories that made us smile in 2026 | https://phys.org/news/2026-12-lunar-voyage-dog-survival-tale.html
 - news | Phys.org | 2026-12-12 | Roman's detailed view of a changing galaxy | https://phys.org/news/2026-12-roman-view-galaxy.html
 - news | Phys.org | 2026-12-12 | Biodiversity as Europe's strategic asset toward 2050: 127 research priorities for a resilient future | https://phys.org/news/2026-12-biodiversity-europe-strategic-asset-priorities.html
+- news | Phys.org | 2026-12-12 | Wisdom, believed to be the world's oldest wild bird, spotted by biologist on Hawaiian island | https://phys.org/news/2026-12-wisdom-believed-world-oldest-wild.html
+- news | Phys.org | 2026-12-12 | Cities are stepping up as a long-term solution to the Colorado River crisis remains murky | https://phys.org/news/2026-12-cities-term-solution-colorado-river.html
+- news | Phys.org | 2026-12-12 | A remarkable comeback for Michigan's ancient lake sturgeon | https://phys.org/news/2026-12-remarkable-comeback-michigan-ancient-lake.html
+- news | Phys.org | 2026-12-12 | This autonomous hovering robot could explore lunar lava tubes | https://phys.org/news/2026-12-autonomous-robot-explore-lunar-lava.html
 - news | Quanta Magazine | 2026-12-11 | The AI Avalanche Continues to Sweep Over Math | https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/
 - news | Science (news) | 2026-12-11 | The early evolution of flight took a twisty path | https://www.science.org/content/article/early-evolution-flight-took-twisty-path
 - news | Science (news) | 2026-12-11 | Southern Ocean nears ominous shell-dissolving threshold | https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold
@@ -144,5 +153,11 @@
 - news | ScienceDaily top science | 2026-12-11 | Earth may owe its existence to giant magnetic storms on dying stars | https://www.sciencedaily.com/releases/2026/12/261210215145.htm
 - news | ScienceDaily top science | 2026-12-11 | AI beats humans at creative writing but has one surprising weakness | https://www.sciencedaily.com/releases/2026/12/261209235637.htm
 - news | ScienceDaily top science | 2026-12-11 | Cannabis may be ruining your sleep without you even realizing it | https://www.sciencedaily.com/releases/2026/12/261209235648.htm
+- news | ScienceDaily top science | 2026-12-12 | Venus’ scorching surface may be hiding evidence of a lost watery world | https://www.sciencedaily.com/releases/2026/12/261209060238.htm
+- news | ScienceDaily top science | 2026-12-12 | NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image | https://www.sciencedaily.com/releases/2026/12/261212012807.htm
+- news | ScienceDaily top science | 2026-12-12 | NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision | https://www.sciencedaily.com/releases/2026/12/261212012815.htm
+- news | ScienceDaily top science | 2026-12-12 | Shark-mounted cameras reveal the secret lives of the world’s largest fish | https://www.sciencedaily.com/releases/2026/12/261210215202.htm
+- news | ScienceDaily top science | 2026-12-12 | A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature | https://www.sciencedaily.com/releases/2026/12/261210215141.htm
 - news | ScienceDaily top technology | 2026-12-11 | After eight years in space, two spacecraft make history at Mercury | https://www.sciencedaily.com/releases/2026/12/261210215136.htm
 - news | ScienceDaily top technology | 2026-12-11 | This metal normally needs 1,800°F to restructure. Researchers did it at room temperature | https://www.sciencedaily.com/releases/2026/12/261209060230.htm
+- news | ScienceDaily top technology | 2026-12-12 | New plastic uses atomic chaos to block heat without sacrificing strength | https://www.sciencedaily.com/releases/2026/12/261209235654.htm

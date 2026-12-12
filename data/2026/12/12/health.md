@@ -1,4 +1,4 @@
-# health — 2026-12-12 (Tokyo) — 125 items
+# health — 2026-12-12 (Tokyo) — 140 items
 # kind | source | published | title | link
 
 - news | Medical Xpress | 2026-12-11 | Confirmed Ebola cases in Democratic Republic of Congo top 13,000: Authorities | https://medicalxpress.com/news/2026-12-ebola-cases-democratic-republic-congo.html
@@ -74,6 +74,16 @@
 - news | Medical Xpress | 2026-12-12 | Following the 4Ms: 'Age-friendly' hospital care linked to better outcomes for older patients | https://medicalxpress.com/news/2026-12-4ms-age-friendly-hospital-linked.html
 - news | Medical Xpress | 2026-12-12 | Should you take creatine? Benefits, side effects and safety | https://medicalxpress.com/news/2026-12-creatine-benefits-side-effects-safety.html
 - news | Medical Xpress | 2026-12-12 | The next Alzheimer's breakthroughs depend on early diagnosis, broader access to clinical trials | https://medicalxpress.com/news/2026-12-alzheimer-breakthroughs-early-diagnosis-broader.html
+- news | Medical Xpress | 2026-12-12 | Peru dengue deaths surge amid El Niño–fueled heat and rain | https://medicalxpress.com/news/2026-12-peru-dengue-deaths-surge-el.html
+- news | Medical Xpress | 2026-12-12 | Florida's dengue outbreak is waning, but experts worry the disease could be taking root | https://medicalxpress.com/news/2026-12-florida-dengue-outbreak-waning-experts.html
+- news | Medical Xpress | 2026-12-12 | CDC measles death tally now matches what's been reported by states | https://medicalxpress.com/news/2026-12-cdc-measles-death-tally-states.html
+- news | Medical Xpress | 2026-12-12 | Head-to-head leukemia trial highlights trade-offs between pills alone and pills plus infusions | https://medicalxpress.com/news/2026-12-leukemia-trial-highlights-offs-pills.html
+- news | Medical Xpress | 2026-12-12 | Tiny vesicles may help Alzheimer's-linked tau clumps form, not just carry them | https://medicalxpress.com/news/2026-12-tiny-vesicles-alzheimer-linked-tau.html
+- news | Medical Xpress | 2026-12-12 | Drug combination offers longer disease control for patients with hard-to-treat lymphoma | https://medicalxpress.com/news/2026-12-drug-combination-longer-disease-patients.html
+- news | Medical Xpress | 2026-12-12 | How making stem cells from scratch can help patients heal from muscle injury and disease | https://medicalxpress.com/news/2026-12-stem-cells-patients-muscle-injury.html
+- news | Medical Xpress | 2026-12-12 | Still coughing and sniffling after a cold? Here's what's going on | https://medicalxpress.com/news/2026-12-sniffling-cold.html
+- news | Medical Xpress | 2026-12-12 | Epcoritamab plus lenalidomide outperforms standard chemoimmunotherapy in phase 3 trial for hard-to-treat lymphoma | https://medicalxpress.com/news/2026-12-epcoritamab-lenalidomide-outperforms-standard-chemoimmunotherapy.html
+- news | Medical Xpress | 2026-12-12 | Chemotherapy-free regimen outperforms standard first-line chemotherapy for mantle cell lymphoma | https://medicalxpress.com/news/2026-12-chemotherapy-free-regimen-outperforms-standard.html
 - journal | Nature Medicine | 2026-12-11 | Author Correction: Immune impacts of fire smoke exposure | https://www.nature.com/articles/s41591-026-04840-6
 - journal | Nature Medicine | 2026-12-11 | Accuracy and clinical utility of near-point-of-care blood tests for predicting incident tuberculosis in exposed contacts in high-burden settings | https://www.nature.com/articles/s41591-026-04766-z
 - journal | Nature Medicine | 2026-12-11 | Delivering on the promise of cancer vaccines | https://www.nature.com/articles/s41591-026-04827-3
@@ -92,10 +102,15 @@
 - news | STAT News | 2026-12-11 | STAT+: NIH to study Ozempic as long Covid treatment | https://www.statnews.com/2026/12/11/biotech-news-nih-will-study-ozempic-as-long-covid-treatment/?utm_campaign=rss
 - news | STAT News | 2026-12-11 | CDC measles death tally now matches what’s been reported by states | https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss
 - news | STAT News | 2026-12-12 | STAT+: Congress passes stopgap funding bill with ‘skinny’ health package. Here’s what’s in it | https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/?utm_campaign=rss
+- news | STAT News | 2026-12-12 | STAT+: Myeloma researchers are grappling with a word that once felt unreachable: cure | https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/?utm_campaign=rss
 - news | ScienceDaily top health | 2026-12-11 | This simple weekly habit is linked to up to 67% lower dementia risk | https://www.sciencedaily.com/releases/2026/12/261209060303.htm
 - news | ScienceDaily top health | 2026-12-11 | A seemingly obvious way to reverse cognitive decline just failed a major test | https://www.sciencedaily.com/releases/2026/12/261209060246.htm
 - news | ScienceDaily top health | 2026-12-11 | A simple pill could dramatically improve recovery after a stroke | https://www.sciencedaily.com/releases/2026/12/261209060232.htm
 - news | ScienceDaily top health | 2026-12-11 | Intermittent fasting completely reverses diabetes in mice, even on a high-fat diet | https://www.sciencedaily.com/releases/2026/12/261209060235.htm
+- news | ScienceDaily top health | 2026-12-12 | Scientists discover a way to rebuild aging bones and slow bone loss | https://www.sciencedaily.com/releases/2026/12/261209235639.htm
+- news | ScienceDaily top health | 2026-12-12 | A vitamin B2 compound could unlock a hidden immune defense against cancer | https://www.sciencedaily.com/releases/2026/12/261209235649.htm
+- news | ScienceDaily top health | 2026-12-12 | Scientists discover a hidden immune switch that could shut down gut inflammation | https://www.sciencedaily.com/releases/2026/12/261209235655.htm
+- news | ScienceDaily top health | 2026-12-12 | Popular weight-loss drug Mounjaro linked to a stunning 60% lower risk of death from infections | https://www.sciencedaily.com/releases/2026/12/261210215149.htm
 - preprint | medRxiv (all) | 2026-12-11 | Supporting the transfer between long-acting injectable buprenorphine formulations: a population pharmacokinetic simulation study | https://www.medrxiv.org/content/10.64898/2026.12.09.26370039v1?rss=1
 - preprint | medRxiv (all) | 2026-12-11 | Leveraging Electronic Health Data to Map West Nile Neuroinvasive Disease Risk in Maryland and Washington DC | https://www.medrxiv.org/content/10.64898/2026.12.09.26369998v1?rss=1
 - preprint | medRxiv (all) | 2026-12-11 | Longitudinal sinonasal microbiome profiling for identification of bacterial acute exacerbations of chronic rhinosinusitis | https://www.medrxiv.org/content/10.64898/2026.12.10.26368145v1?rss=1

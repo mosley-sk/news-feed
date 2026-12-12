@@ -1,4 +1,4 @@
-# world — 2026-12-12 (Tokyo) — 231 items
+# world — 2026-12-12 (Tokyo) — 243 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-11 | Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power | https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss
@@ -90,6 +90,12 @@
 - news | Al Jazeera | 2026-12-12 | Exiled Catalan separatist leader returns to Spain | https://www.aljazeera.com/video/newsfeed/2026/12/12/exiled-catalan-separatist-leader-returns-to-spain?traffic_source=rss
 - news | Al Jazeera | 2026-12-12 | The daily struggle of Sudanese families to access safe drinking water | https://www.aljazeera.com/features/2026/12/12/the-daily-struggle-of-sudanese-families-to-access-safe-drinking-water?traffic_source=rss
 - news | Al Jazeera | 2026-12-12 | Russia, Ukraine agree holiday ceasefire: Will it hold? | https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Belgian prime minister to resubmit resignation to king | https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Tunisians rally in four regions for jobs, freedom and dialogue | https://www.aljazeera.com/news/2026/12/12/tunisians-rally-in-four-regions-for-jobs-freedom-and-dialogue?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Tehran hits back after US taunts Iran over energy shortages and blackouts | https://www.aljazeera.com/economy/2026/12/12/tehran-hits-back-after-us-taunts-iran-over-energy-shortages-and-blackouts?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Palestinian triathlete Abdelrahman Tantish sets sights on 2028 Olympics | https://www.aljazeera.com/sports/2026/12/12/palestinian-triathlete-abdelrahman-tantish?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | ‘Sense of betrayal’ for some Sikhs as Canada seeks to improve India ties | https://www.aljazeera.com/economy/2026/12/12/sense-of-betrayal-for-some-sikhs-as-canada-seeks-to-improve-india-ties?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | UK downplays China’s suggestions of new military ties: What that means | https://www.aljazeera.com/news/2026/12/12/uk-downplays-chinas-claims-of-new-military-ties-what-that-means?traffic_source=rss
 - news | BBC Asia | 2026-12-11 | Viral star Punch, the Japanese baby monkey, dies | https://www.bbc.co.uk/news/videos/c69w929ynr79o?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-11 | We feel really old after nine years in K-pop, say Stray Kids who are all under 30 | https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-11 | How Canada's Carney and India's Modi are mending ruptured ties | https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss
@@ -117,6 +123,7 @@
 - news | DW World | 2026-12-11 | EU's delayed budget showdown puts Ukraine support in 'limbo' | https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-12 | Nationalist gains in Germany and Spain embolden France's Le Pen and RN | https://www.dw.com/en/nationalist-gains-in-germany-and-spain-embolden-france-s-le-pen-and-rn/a-80173387?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-12 | Catalan separatist Puigdemont lands in Spain as power shifts in Madrid | https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-12 | India, Canada seek to rebuild ties after 2023 killing, diplomatic spat | https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-11 | Egypt's quiet sexual revolution | https://www.france24.com/en/tv-shows/the-51/20261211-egypt-s-quiet-sexual-revolution
 - news | France 24 | 2026-12-11 | Iran declares another new public holiday as authorities fight energy shortages | https://www.france24.com/en/middle-east/20261211-iran-declares-new-public-holiday-to-save-energy-as-war-exacerbates-shortages
 - news | France 24 | 2026-12-11 | What could Eisenkot’s new government mean for Palestinian territories? | https://www.france24.com/en/middle-east/20261211-what-could-eisenkot-new-government-mean-for-palestinian-territories
@@ -163,6 +170,7 @@
 - news | France 24 | 2026-12-12 | Catalan separatist leader Puigdemont arrives in Spain after self-imposed exile | https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile
 - news | France 24 | 2026-12-12 | AfricaTech Prize: a new era for African innovation | https://www.france24.com/en/africa/20261212-africatech-prize-a-new-era-for-african-innovation
 - news | France 24 | 2026-12-12 | Women's World Cup draw sets up curtain-raiser between Brazil and New Zealand | https://www.france24.com/en/tv-shows/sports/20261212-women-s-world-cup-draw-sets-up-curtain-raiser-between-brazil-and-new-zealand
+- news | France 24 | 2026-12-12 | What we know: The Serbian factory blast devastating an entire town | https://www.france24.com/en/europe/20261212-what-we-know-the-serbian-factory-blast-devastating-an-entire-town
 - news | NPR World | 2026-12-11 | Indonesia elects new vice president as authorities probe alleged plot | https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot
 - news | NPR World | 2026-12-11 | Guggenheim Abu Dhabi opens, casting a light on global pop art | https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art
 - news | NPR World | 2026-12-11 | Trump set to meet Xi for the fourth time this year at G20 summit | https://www.npr.org/2026/12/11/nx-s1-6069882/trump-set-to-meet-xi-for-the-fourth-time-this-year-at-g20-summit
@@ -170,6 +178,7 @@
 - news | NPR World | 2026-12-12 | A huge blast at a Serbian explosives factory causes fatalities and injures hundreds | https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds
 - news | NPR World | 2026-12-12 | Women drivers love these autorickshaws. So does Prince William's Earthshot Prize | https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws
 - news | NPR World | 2026-12-12 | Will the UN enter the new year without a secretary-general? | https://www.npr.org/2026/12/12/nx-s1-6071595/will-the-un-enter-the-new-year-without-a-secretary-general
+- news | NPR World | 2026-12-12 | Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile | https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain
 - news | New York Times World | 2026-12-11 | Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile | https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html
 - news | New York Times World | 2026-12-11 | Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders | https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html
 - news | New York Times World | 2026-12-11 | Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves | https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html
@@ -192,6 +201,8 @@
 - news | New York Times World | 2026-12-12 | Party Favor | https://www.nytimes.com/2026/12/12/briefing/party-favor.html
 - news | New York Times World | 2026-12-12 | Weeks after an election, Serbia is still awaiting a new government. | https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/weeks-after-an-election-serbia-is-still-awaiting-a-new-government
 - news | New York Times World | 2026-12-12 | Strike on Yemen Prison Kills Dozens, Houthi Health Ministry Says | https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html
+- news | New York Times World | 2026-12-12 | How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe | https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html
+- news | New York Times World | 2026-12-12 | Deadly Explosion Comes as Serbia Awaits a New Government | https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-student-movement-deciding-government.html
 - news | The Economist: The world this week | 2026-12-11 | Cover Story newsletter: How Putin’s war is wrecking Russia | https://www.economist.com/the-world-this-week/2026/12/11/cover-story-newsletter-how-putins-war-is-wrecking-russia
 - news | The Guardian World | 2026-12-11 | ‘Disgraceful’: Thames Water has spent £438m on fighting temporary nationalisation | https://www.theguardian.com/business/2026/dec/11/thames-water-fighting-temporary-nationalisation-legal-fees
 - news | The Guardian World | 2026-12-11 | Thomas Meaney leaves Granta after three and a half years as editor | https://www.theguardian.com/books/2026/dec/11/thomas-meaney-leaves-granta-after-three-and-a-half-years-as-editor
@@ -226,6 +237,7 @@
 - news | The Guardian World | 2026-12-12 | Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks | https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks
 - news | The Guardian World | 2026-12-12 | Zarah Sultana quits Your Party after accusing its leaders of ‘bullying’ | https://www.theguardian.com/politics/2026/dec/12/zarah-sultana-quits-your-party-after-accusing-its-leaders-of-bullying
 - news | The Guardian World | 2026-12-12 | ‘Windmills of shame’: what does far-right win mean for green agenda in Germany and beyond? | https://www.theguardian.com/world/2026/dec/12/what-does-far-right-afd-win-mean-green-agenda-germany
+- news | The Guardian World | 2026-12-12 | Man arrested on suspicion of trying to kidnap three-year-old girl in south London | https://www.theguardian.com/uk-news/2026/dec/12/man-arrested-on-suspicion-of-trying-to-kidnap-three-year-old-girl-in-south-london
 - official | UN News | 2026-12-11 | Ukraine: WHO delivers trauma kits amid spike in casualties | https://news.un.org/feed/view/en/story/2026/12/1168984
 - official | UN News | 2026-12-11 | ‘The world can change’: Children take centre stage as UNICEF turns 80 | https://news.un.org/feed/view/en/story/2026/12/1168992
 - official | UN News | 2026-12-11 | World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack | https://news.un.org/feed/view/en/story/2026/12/1168993

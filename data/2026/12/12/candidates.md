@@ -1,10 +1,10 @@
 # Candidates — 2026-12-12 (Tokyo) — last 24h
-# 1245 items collected, 1210 after mutes, 1106 distinct stories; top stories per section below.
+# 1259 items collected, 1224 after mutes, 1121 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (211 stories)
+## world (197 stories)
 - 9.0 | news,official | 3 sources: Medical Xpress; Al Jazeera; UN News | 2026-12-11 | DR Congo: Ebola cases top 13,000 as fighting hampers response | https://news.un.org/feed/view/en/story/2026/12/1168991
   > Fighting and artillery fire near a displacement camp in the eastern Democratic Republic of the Congo (DRC) are hampering efforts to contain an Ebola outbreak that has surpassed 13,000 confirmed cases.
   also: https://medicalxpress.com/news/2026-12-ebola-cases-democratic-republic-congo.html https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas?traffic_source=rss
@@ -14,19 +14,20 @@
 - 7.0 | news | 5 sources: Phys.org; Mashable; Al Jazeera; Japan Today +1 | 2026-12-11 | Baby monkey Punch, global internet sensation, dies in Japan | https://japantoday.com/category/national/baby-monkey-punch-global-internet-sensation-dies-in-japan
   > Punch, a Japanese baby monkey clutching a soft toy who became a global online sensation, has died, officials said on Friday. Abandoned by his mother, the young macaque…
   also: https://phys.org/news/2026-12-baby-monkey-global-internet-sensation.html https://mashable.com/life/punch-the-monkey-died
+- 7.0 | news | 5 sources: New York Times World; Al Jazeera; Japan Today; France 24 +1 | 2026-12-12 | Narendra Modi to meet Carney on Saturday | https://www.france24.com/en/narendra-modi-to-meet-carney-on-saturday
+  > Indian Prime Minister Narendra Modi has hailed a new chapter in relations with Canada, following years of diplomatic tensions. Modi arrived in Toronto on Friday, where he and Canadian Prime Minister Mark Carney are expected to finalise a new trade deal. The visit comes two years after both countries expelled each other’s diplomats amid allegations of murder and intimidation on Canadian soil. Eva…
+  also: https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss
 - 6.0 | news | 1 sources: France 24 | 2026-12-12 | EU agrees 22nd sanctions package against Russia, targeting athletes and shipping | https://www.france24.com/en/eu-agrees-22nd-sanctions-package-against-russia-targeting-athletes-and-shipping
   > The EU has reached a preliminary agreement on its 22nd package of sanctions against Russia. The proposed measures include visa bans on Russian combatants, as well as restrictions preventing Russian athletes and cultural officials from representing the country internationally. EU foreign ministers still need to formally approve the package on Monday before it can come into force. Peter O’Brien has…
-- 6.0 | news | 1 sources: The Guardian World | 2026-12-11 | French journalist accused of making up visit to North Korea for new book | https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon
-  > Anne-Isabelle Tollet faces scrutiny over account of running in Pyongyang marathon after experts cast doubt on trip A French journalist is facing scrutiny after claims that her new book about travelling to North Korea to participate in the Pyongyang marathon is a false account and that she did not actually go to the country. Anne-Isabelle Tollet, who has worked for the TV news channel France 24,…
 - 5.5 | news | 4 sources: CNBC Top News; Al Jazeera; France 24; New York Times World | 2026-12-12 | Gadi Eisenkot moves to rein in settlers | https://www.france24.com/en/gadi-eisenkot-moves-to-rein-in-settlers
   > Israel’s new Prime Minister, Gadi Eisenkot, has moved to curb violence in the West Bank by reinstating administrative detention for Israeli settlers, a measure…
   also: https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html https://www.aljazeera.com/video/newsfeed/2026/12/11/palestinians-in-gaza-sceptical-of-change-under-new-pm-eisenkot?traffic_source=rss
-- 5.5 | news | 4 sources: New York Times World; Al Jazeera; Japan Today; France 24 | 2026-12-12 | Narendra Modi to meet Carney on Saturday | https://www.france24.com/en/narendra-modi-to-meet-carney-on-saturday
-  > Indian Prime Minister Narendra Modi has hailed a new chapter in relations with Canada, following years of diplomatic tensions. Modi arrived in Toronto on…
-  also: https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss
 - 5.5 | news | 4 sources: The Japan Times; BBC World; France 24; Al Jazeera | 2026-12-12 | US Senate passes stopgap funding bill to avert Christmas shutdown | https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown
   > The Republican-led ⁠US Senate passed legislation late Friday to avert a holiday-season government shutdown just hours before a midnight deadline. While…
   also: https://www.japantimes.co.jp/news/2026/12/12/world/politics/us-congress-funding-bill-passes-shutdown/ https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss
+- 5.5 | news | 4 sources: France 24; BBC World; Al Jazeera; NPR World | 2026-12-12 | Catalan separatist leader Puigdemont arrives in Spain after self-imposed exile | https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile
+  > Carles Puigdemont, who led Catalonia's failed 2017 bid for independence, returned to Spain on Saturday after nine years of self-imposed exile, without facing…
+  also: https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile?traffic_source=rss
 - 4.5 | news | 2 sources: Al Jazeera; The Japan Times | 2026-12-11 | Russia’s Putin agrees to a holiday ceasefire in Ukraine | https://www.japantimes.co.jp/news/2026/12/12/world/russia-putin-holiday-ceasefire-ukraine/
   > The ceasefire, with details yet to be finalized, is set to take place over the New Year and Orthodox Christmas in early January.
   also: https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss
@@ -38,7 +39,7 @@
 - 4.0 | news | 1 sources: BBC World | 2026-12-11 | Harry, Meghan and ex-PMs' passports appear to have been exposed in breach | https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss
   > The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports…
 
-## japan (67 stories)
+## japan (65 stories)
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-11 | Yen hovers near levels strategists flag for intervention risks | https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/
   > The currency fell 0.4% this week to trade at ¥161.39 against the dollar as of midday Friday trading in New York.
 - 5.0 | news | 1 sources: Nikkei Asia |  | US battery probe poses new tariff threat for China and Asian suppliers | https://asia.nikkei.com/economy/trade-war/trump-tariffs/us-battery-probe-poses-new-tariff-threat-for-china-and-asian-suppliers
@@ -58,7 +59,7 @@
 - 3.0 | news | 1 sources: Japan Today | 2026-12-11 | Surface-to-surface counterstrike missile system deployed to 2nd Japan site | https://japantoday.com/category/national/update1-surface-to-surface-counterstrike-missile-system-deployed-to-2nd-japan-site
   > The Defense Ministry on Friday deployed a long-range missile system at a Ground Self-Defense Force base in Hokkaido, northern Japan, making it the country's…
 
-## markets (88 stories)
+## markets (77 stories)
 - 6.0 | news | 3 sources: CNBC Top News; MarketWatch Top Stories; Techmeme | 2026-12-11 | Anthropic co-founder and Chief Compute Officer Tom Brown says he and his wife will give their personal Anthropic shares to ~20M US children via Trump Accounts (Axios) | https://www.techmeme.com/261211/p25#a261211p25
   > Axios : Anthropic co-founder and Chief Compute Officer Tom Brown says he and his wife will give their personal Anthropic shares to ~20M US children via Trump Accounts — Anthropic co-founder and chief compute officer Tom Brown and his wife will gift their personal Anthropic shares to some 20 million American children via Trump Accounts.
   also: https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html https://www.marketwatch.com/story/millions-of-anthropic-shares-are-set-to-land-in-trump-accounts-following-spacexs-lead-d9a58258?mod=mw_rss_topstories
@@ -80,7 +81,7 @@
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-11 | What the 10-year Treasury yield is telling us about interest rates in 2027 | https://www.cnbc.com/2026/12/11/what-the-10-year-treasury-yield-is-telling-us-about-interest-rates-in-2027.html
   > The 10-year Treasury yield could offer important clues about where interest rates and inflation are headed in 2027.
 
-## tech (152 stories)
+## tech (136 stories)
 - 5.0 | news | 1 sources: Techmeme | 2026-12-11 | Source: Howard Lutnick privately told senators to blame Scott Bessent for oversight lapses that let Nvidia chips reach China, ahead of next week's hearing (Wall Street Journal) | https://www.techmeme.com/261211/p34#a261211p34
   > Wall Street Journal : Source: Howard Lutnick privately told senators to blame Scott Bessent for oversight lapses that let Nvidia chips reach China, ahead of next week's hearing — Commerce secretary has hired outside advisers and told lawmakers to scrutinize Treasury secretary as he prepares for tough questions from committee
 - 4.5 | news | 2 sources: The Verge; Techmeme | 2026-12-11 | OpenAI says GPT-6.3 Astra can natively process audio and video together instead of as still images and transcripts, making video faster and cheaper to analyze (Emma Roth/The Verge) | https://www.techmeme.com/261211/p21#a261211p21
@@ -114,7 +115,7 @@
   > OpenAI : OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI…
   also: https://www.techmeme.com/261211/p29#a261211p29
 
-## science (138 stories)
+## science (153 stories)
 - 4.5 | journal | 1 sources: Nature | 2026-12-11 | ‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming | https://www.nature.com/articles/d41586-026-04061-4
   > Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04061-4 Anthropic’s chief scientist Jared Kaplan talks about the company’s focus on biomedical research — and how the firm never planned to ‘solve’ mathematics.
 - 4.5 | journal | 1 sources: Science Advances | 2026-12-11 | Single-cell atlas of basal and learning-induced transcriptional dynamics underlying hippocampal aging and memory decline | https://www.science.org/doi/abs/10.1126/sciadv.aei2799?af=R
@@ -152,7 +153,7 @@
 - 2.5 | journal | 1 sources: Nature Materials | 2026-12-11 | Metal matrix composites towards structural applications in extreme service conditions | https://www.nature.com/articles/s41563-026-02825-x
   > Nature Materials, Published online: 11 December 2026; doi:10.1038/s41563-026-02825-x The increasing demand for structural materials that operate under harsh and coupled service conditions is challenging conventional materials design, creating opportunities for the development of metal matrix composites that provide additional and highly tunable microstructural degrees of freedom.
 
-## biology (51 stories)
+## biology (57 stories)
 - 4.5 | journal | 1 sources: eLife | 2026-12-11 | A quantitative framework dissects collective heat avoidance in Drosophila melanogaster | https://elifesciences.org/articles/108515
   > Understanding how animals rely on sensory cues to navigate their world is essential to both neuroscience and the design of bio-inspired robots. Here, we investigate heat avoidance in Drosophila by combining a two-choice, temperature-controlled arena with deep-learning-based multi-fly tracking and statistical, machine-learning, and computational modeling tools. By decomposing avoidance behavior…
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-11 | CRISPR-Mediated Allele-Selective Excision of Mutant HTT in Huntington's Disease | https://www.biorxiv.org/content/10.64898/2026.12.09.772545v1?rss=1
@@ -166,7 +167,7 @@
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-11 | Single-cell regulatory networks reveal convergent transcriptional mechanisms in Parkinson's and Alzheimer's disease | https://www.biorxiv.org/content/10.64898/2026.12.10.772530v1?rss=1
   > Gene regulation is fundamental to maintaining cellular homeostasis and normal biological function. Gene regulatory networks (GRNs) provide a framework for…
 
-## health (123 stories)
+## health (138 stories)
 - 4.5 | journal | 1 sources: Nature Medicine | 2026-12-11 | Delivering on the promise of cancer vaccines | https://www.nature.com/articles/s41591-026-04827-3
   > Nature Medicine, Published online: 11 December 2026; doi:10.1038/s41591-026-04827-3 Recent results of a personalized neoantigen mRNA vaccine trial are invigorating cancer immunotherapy, but successful deployment and expansion of therapeutic vaccines to other tumor types will require more data and clear communication with patients.
 - 4.5 | preprint | 1 sources: medRxiv (all) | 2026-12-11 | Understanding Immigrants' Cancer Mortality Advantage: The Contributions of Health Insurance and Age at Diagnosis in the United States | https://www.medrxiv.org/content/10.64898/2026.12.09.26370102v1?rss=1
@@ -184,7 +185,7 @@
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-11 | Anxiety and depression in patients with inflammatory bowel disease undergoing biologic therapy: a follow up study in the later phase of the COVID-19 pandemic | https://www.medrxiv.org/content/10.64898/2026.12.10.26369916v1?rss=1
   > Objectives: Restriction measures under the coronavirus (COVID-19) pandemic imposed practical changes to the routine medical care of patients with inflammatory…
 
-## energy (15 stories)
+## energy (16 stories)
 - 4.5 | journal | 1 sources: Joule | 2026-12-11 | A rapid and scalable observable for battery capacity loss detection enabled by symmetric bipolar pulse perturbations | https://www.cell.com/joule/fulltext/S2542-4351(26)00442-3?rss=yes
   > Rapid assessment of capacity loss is essential for sustainable battery system operation but remains challenging. This study identifies a physically interpretable observable from symmetric bipolar current pulses that enables capacity-loss detection across diverse fresh and retired lithium-ion batteries within minutes using standard electrical measurements.
 - 4.5 | journal | 1 sources: Joule | 2026-12-11 | Facilitating Martian atmosphere direct splitting via light-steered selective oxygen vacancies engineering | https://www.cell.com/joule/fulltext/S2542-4351(26)00440-X?rss=yes
@@ -196,7 +197,7 @@
 - 3.0 | news | 1 sources: Electrek | 2026-12-11 | Idaho turns to solar + storage to ease a looming power shortfall | https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall/
   > Idaho Power expects a power shortfall in 2028, and it’s lining up a 200-megawatt (MW) solar farm and 100 MW of battery storage to help close the gap. Developer rPlus Energies expects to break ground on the Bluebird Energy Center in Ada County (where Boise is) in early 2027. more…
 
-## space (15 stories)
+## space (18 stories)
 - 4.0 | institute,news | 2 sources: ESA top news; Phys.org | 2026-12-11 | Hera’s asteroids glimpsed in alignment | https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment
   > Two asteroids seem to become one in these latest images from the European Space Agency’s Hera mission for planetary defence. The 151-m-diameter Dimorphos moonlet appears like a mound on the surface of the 730-m diameter Didymos asteroid it orbits around – but in fact the pair are a kilometre apart from each other in space.
   also: https://phys.org/news/2026-12-hera-asteroids-glimpsed-alignment.html
@@ -206,25 +207,20 @@
   > Roman’s first images, a NASA Authorization Act, the end of Mars Odyssey, and Tianwen-2 samples a quasi-moon.
 - 3.0 | news | 1 sources: Space.com | 2026-12-11 | On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century | https://www.space.com/space-exploration/on-this-day-in-space-december-11-2026
   > On Dec. 11, 1972, Apollo 17 became the last mission to land humans on the moon in the 20th century. Here's why it mattered.
-- 1.0 | news | 1 sources: Space.com | 2026-12-11 | This next-gen ‘holographic’ 3D star projector took me on a journey to the far reaches of the universe, my full review | https://www.space.com/stargazing/skywatching-kit/this-next-gen-holographic-3d-star-projector-took-me-on-a-journey-to-the-far-reaches-of-the-universe-my-full-review
-  > The Rossetta 3D Galaxy Star Projector trades laser stars and static images for spinning planets, colliding asteroids and swirling trips through space
+- 3.0 | news | 1 sources: Space.com | 2026-12-12 | Watch an exclusive clip from NOVA's new Vera C. Rubin Telescope special, 'Universe in Motion' (video) | https://www.space.com/astronomy/watch-an-exclusive-clip-from-novas-new-vera-c-rubin-telescope-special-universe-in-motion-video
+  > 'You really feel your place in the universe. How small of a speck we are in the universe.'
 
-## music (78 stories)
+## music (73 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-11 | BangerLoops Chems - Afrobeats Loops | https://www.kvraudio.com/product/chems---afrobeats-loops-by-bangerloops?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42162
   > Chems - Afrobeats Loops is a 240+ file, 100% royalty-free Afrobeats and Afro-fusion sample pack from BangerLoops. Mixed, EQ'd, and ready to drag-and-drop or customize in any DAW, Chems delivers guitars, brass, keys, groovy drums, percussion, and atmospheric vocals & harmonies for modern Afrobeats and Afro-Pop production. What's Included (240+ Files): - 140x WAV Loops (melodies, guitars, brass,…
-- 6.0 | news | 1 sources: KVR Audio effects news | 2026-12-10 | ivoschi updates MidiBro 2 to v2.3 - AI assistant control via MCP | https://www.kvraudio.com/news/ivoschi-updates-midibro-2-to-v2-3---ai-assistant-control-via-mcp-70504?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70504
-  > ivoschi has updated MidiBro 2 to version 2.3. The update adds an MCP interface, so Claude or ChatGPT/Codex can control the MIDI file browser with plain-language requests. New in MidiBro 2.3 "AI Assistants" tab: connect Claude or ChatGPT/Codex with one click. AI assistants can now: Find hooks, create chords, transform rhythms, split files, set up drum mappings and transpose files into a key. Batch…
-- 5.5 | news | 2 sources: KVR Audio instruments news; KVR new plugins & apps | 2026-12-11 | Amilo Collide | https://www.kvraudio.com/product/collide-by-amilo?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42151
-  > Collide by Amilo is a chord instrument. Pick a key and press one of seven pads: you get a chord that fits. Press the next pad and every voice slides to its new note instead of jumping, while the screen draws each voice as a line. You set how long the glide takes, its curve, and whether the voices leave together or one after another. What is inside: - 7 chord pads, always in key, major or minor,…
-  also: https://www.kvraudio.com/news/amilo-releases-collide---gliding-chord-instrument-70517?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70517
 - 4.0 | news | 1 sources: KVR Audio top stories | 2026-12-11 | Audiomodern releases free Filterstep 2 for iPad | https://www.kvraudio.com/news/audiomodern-releases-free-filterstep-2-for-ipad-70516?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70516
   > Audiomodern has released Filterstep 2 for iPad , a free creative motion filter with five sequencing modes, custom filter curves and independent stereo sequencing. Random, Remix and Infinity generate new patterns and evolving variations, while five effect engines, Density, Drive, Crush, Comb and Lo-Fi, add colour and texture. The selected effect can be placed before or after the filter or linked…
 - 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-11 | Stradal Audio launches seven plug-ins for film scoring, trailer music and sound design | https://www.kvraudio.com/news/stradal-audio-launches-seven-plug-ins-for-film-scoring-trailer-music-and-sound-design-70512?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70512
   > Stradal Audio , an independent developer based in Grenoble, France, has released its first range of plug-ins for composers who work with virtual instruments. Philharmonia Philharmonia (€79) is an orchestral mixing plug-in. Put it on each instrument track and choose where the section sits on stage: reverb, pan and EQ follow from its place in the orchestra. It includes five halls, soloist seats and…
 - 4.0 | news | 1 sources: KVR Audio instruments news | 2026-12-10 | Northtribe Productions releases Syllasyn | https://www.kvraudio.com/news/northtribe-productions-releases-syllasyn-70503?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70503
-  > Northtribe Productions has released Syllasyn , a singing speech synthesizer instrument for Windows built with zero vocal samples. Syllasyn combines 10 vintage…
+  > Northtribe Productions has released Syllasyn , a singing speech synthesizer instrument for Windows built with zero vocal samples. Syllasyn combines 10 vintage and modern speech synthesis engines (80+ voice personas) with a 3-track polyphonic syllable Piano Roll and built-in English and Swedish pronunciation dictionaries. Producers can type any phrase, generate natural speech prosody with Smart…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-11 | Kobza Kobza Verb | https://www.kvraudio.com/product/kobza-verb-by-kobza?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42153
-  > Kobza Verb is a reverb for everyday mixing, with seven spaces from a small room to an endless wash. The window draws the tail over frequency and time: the lows…
+  > Kobza Verb is a reverb for everyday mixing, with seven spaces from a small room to an endless wash. The window draws the tail over frequency and time: the lows hang on and the highs die out first. Drag the decay line on that picture to set how long each part of the spectrum rings: Seven modes: Room, Chamber, Hall, Cathedral, Plate, Ambience and Space. Decay from 0.1 to 30 s, pre-delay up to 300…
 - 4.0 | news | 1 sources: Rekkerd | 2026-12-11 | MFKNE launches loop-based DAW for macOS | https://rekkerd.org/mfkne-launches-loop-based-daw-for-macos/
   > MFKNE has announced the release of a loop-based DAW built for making and remixing tracks from loops and whole songs. A loop plays in the project tempo the…
 - 4.0 | news | 1 sources: Rekkerd | 2026-12-11 | Panorama Audio Labs releases Panomatrix multiband matrix processor | https://rekkerd.org/panorama-audio-labs-releases-panomatrix-multiband-matrix-processor/
@@ -236,8 +232,12 @@
   > A reverb that follows your chords . Long tails smear the old chord into the new one. Afterglow hears the chord change and moves the tail onto it, so pads,…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-11 | BangerLoops MAKEIT | https://www.kvraudio.com/product/makeit-by-bangerloops?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42156
   > MAKEIT is a free, open-source (GPL-3.0) intention-based VST3 and Standalone mixing & mastering plugin created by Nouita / BangerLoops. Instead of dialing in…
+- 4.0 | news | 1 sources: Rekkerd | 2026-12-11 | Universal Audio UAD Pick 5x Bundle on sale for $59 USD | https://rekkerd.org/universal-audio-uad-pick-5x-bundle-on-sale/
+  > Plugin Boutique has launched an exclusive promotion on one of Universal Audio’s custom bundles. Offered at up to 40% off regular, the UAD Pick 5x Bundle is on…
+- 4.0 | news | 1 sources: Rekkerd | 2026-12-11 | Low End Candy releases Garbage multiband distortion plugin | https://rekkerd.org/low-end-candy-releases-garbage-multiband-distortion-plugin/
+  > Low End Candy has introduced a new multiband distortion effect aimed at bass music production. Garbage features up to four bands, two distortion stages on…
 
-## culture (88 stories)
+## culture (108 stories)
 - 5.5 | news | 2 sources: Mashable; The Hollywood Reporter | 2026-12-11 | Jimmy Kimmel Calls Trump the “Biggest, Fattest Hypocrite” Over Mar-a-Lago’s Foreign Worker Hiring | https://www.hollywoodreporter.com/news/politics-news/jimmy-kimmel-trump-hypocrite-mar-a-lago-foreign-workers-1236774997/
   > "He didn't even hire his wife from America," the late-night host said after a report that Trump's Florida clubs are seeking 179 seasonal visa workers.
   also: https://mashable.com/entertainment/jimmy-kimmel-trump
@@ -253,7 +253,7 @@
 - 3.0 | news | 1 sources: Mashable | 2026-12-12 | Moon phase today: What the Moon will look like on December 12, 2026 | https://mashable.com/science/moon-phase-today-dec-12-2026
   > See the Moon phase expected for December 12, 2026 as well as when the next Full Moon is expected.
 
-## film (67 stories)
+## film (70 stories)
 - 4.0 | news | 3 sources: Variety; The Hollywood Reporter; Music Business Worldwide | 2026-12-11 | Universal Music Group, Temasek Set $800 Million Joint Venture to Buy Greater China Catalogs | https://variety.com/2026/music/news/universal-music-temasek-800-million-greater-china-music-venture-1236972298/
   > Universal Music Group and Singapore investment giant Temasek are teaming up on a joint venture, expected to launch with $800 million in equity, that will acquire music catalogs from Greater China and the Chinese diaspora. The venture, to be called Strait Music, was unveiled on Friday. The two partners expect to make a combined initial […]
   also: https://www.hollywoodreporter.com/business/business-news/universal-music-group-temasek-invest-china-music-catalogs-1236774718/ https://www.musicbusinessworldwide.com/universal-music-group-and-temasek-to-form-800m-joint-venture-to-invest-in-music-catalogs-from-greater-china/

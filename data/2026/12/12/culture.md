@@ -1,4 +1,4 @@
-# culture — 2026-12-12 (Tokyo) — 103 items
+# culture — 2026-12-12 (Tokyo) — 123 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-11 | NYT Connections hints today: Meanings for each word for Dec. 11, 2026 | https://mashable.com/entertainment/nyt-connections-hints-meanings-december-11-2026
@@ -55,6 +55,15 @@
 - news | Mashable | 2026-12-12 | How to watch PSG vs. Paris FC online for free | https://mashable.com/entertainment/psg-paris-fc-ligue-1-2026-live-stream-for-free
 - news | Mashable | 2026-12-12 | Krillion answers today: One in a Krillion questions, answers for Dec. 12, 2026 | https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-12-2026
 - news | Mashable | 2026-12-12 | Our 60+ favorite tech gifts of 2026, hand-picked by gadget nerds | https://mashable.com/tech/60-best-tech-gifts-2026
+- news | Mashable | 2026-12-12 | 80+ best stocking stuffers of 2026: Small gift ideas for everyone you know | https://mashable.com/life/80-best-stocking-stuffers-2026
+- news | Mashable | 2026-12-12 | This $199.90 scanner app’s lifetime subscription is only $25 today | https://mashable.com/tech/dec-12-iscanner-app-lifetime-subscription
+- news | Mashable | 2026-12-12 | Is Hinge+ worth the money? 3 reasons it is. | https://mashable.com/life/is-hinge-plus-worth-the-money-3-reasons-it-is
+- news | Mashable | 2026-12-12 | NASA is no longer getting dead air from Voyager 1 after weeks of silence | https://mashable.com/science/nasa-voyager-1-data-restored-after-november-outage
+- news | Mashable | 2026-12-12 | The best video games of 2026 (including 9 games that arent GTA 6) | https://mashable.com/entertainment/10-best-video-games-of-2026
+- news | Mashable | 2026-12-12 | For Timothée Chalamet, Dune: Part Threes viral war chant was a locker room pep talk | https://mashable.com/entertainment/dune-three-chant-timothee-chalamet
+- news | Mashable | 2026-12-12 | T-Mobile is handing over the iPhone 18 Pro for free this weekend: How to claim | https://mashable.com/tech/dec-12-free-apple-iphone-deal
+- news | Mashable | 2026-12-12 | Brennan Lee Mulligan reveals the improv line he got into Dig | https://mashable.com/entertainment/brennan-lee-mulligan-amy-poehler-dig-interview
+- news | Mashable | 2026-12-12 | Tom Cruises Digger bombed in theaters, but heres how you can watch it at home | https://mashable.com/entertainment/how-to-watch-digger-tom-cruise
 - news | Polygon | 2026-12-11 | James Cameron signs deal with Skydance to make two 'event-scale' movies | https://www.polygon.com/james-cameron-signs-deal-with-skydance-to-make-two/
 - news | Polygon | 2026-12-11 | Dungeons & Dragons' Best Setting Finally Gets the Spotlight in Official Show's New Season | https://www.polygon.com/dnd-dungeon-masters-new-campaign-baldurs-gate-icewind-dale-astarion-laezel/
 - news | Polygon | 2026-12-11 | Nic Cage’s Unnerving 'Silence of the Lambs' Riff Officially Arrives on Netflix | https://www.polygon.com/longlegs-streaming-netflix-nicolas-cage/
@@ -82,6 +91,15 @@
 - news | Polygon | 2026-12-12 | Predator Director Is Officially Rebooting Another Cinematic Classic | https://www.polygon.com/predator-prey-dan-trachtenberg-sleeping-beauty-disney/
 - news | Polygon | 2026-12-12 | Pokémon Go December Community Weekend 2026 event guide | https://www.polygon.com/pokemon-go-december-community-weekend-2026-event-shiny-best/
 - news | Polygon | 2026-12-12 | Say Goodbye to a Major Streaming Service: Paramount Plus Is Officially Being Phased Out | https://www.polygon.com/paramount-plus-hbo-max-streaming-service-skydance-warner-bros/
+- news | Polygon | 2026-12-12 | 5 'Calvin and Hobbes' Sledding Comics That Make the Final Strip Even Better | https://www.polygon.com/calvin-and-hobbes-best-sledding-comics/
+- news | Polygon | 2026-12-12 | 10 Funniest 'Far Side' Comics About Penguins That Prove Gary Larson Is Unbeatable | https://www.polygon.com/10-funniest-far-side-comics-about-penguins/
+- news | Polygon | 2026-12-12 | Netflix’s 30-Part Zombie-Thriller Series Is a Masterpiece From Start to Finish | https://www.polygon.com/santa-clarita-diet-netflix-zombie-comedy/
+- news | Polygon | 2026-12-12 | 38 Years Later, the Definitive Cold War Panic Thriller Is Officially Free on Tubi | https://www.polygon.com/miracle-mile-free-tubi/
+- news | Polygon | 2026-12-12 | 5 Fantasy Book Trilogies That Are Perfect From Start to Finish | https://www.polygon.com/5-fantasy-trilogies-where-every-book-is-perfect/
+- news | Polygon | 2026-12-12 | 7 Major Changes The Game Awards Needs to Make to Be Taken Seriously | https://www.polygon.com/the-game-awards-changes/
+- news | Polygon | 2026-12-12 | Tom Cruise’s Most Terrifying Sci-Fi Movie Is Free to Watch on YouTube | https://www.polygon.com/war-of-the-worlds-2005-free-on-youtube/
+- news | Polygon | 2026-12-12 | Denshattack! Director Shuts Down Sequel Talk, Teases Something New for 2027 | https://www.polygon.com/denshattack-sequel-talks-future-plans/
+- news | Polygon | 2026-12-12 | Control Resonant Director Reveals Remedy Planned Its Major Protagonist Switch From the Beginning | https://www.polygon.com/control-resonant-protagonist-switch-planned/
 - news | Rolling Stone | 2026-12-11 | The 26 Best Hip-Hop Albums of 2026 | https://www.rollingstone.com/music/music-lists/best-hip-hop-albums-2026-1235671778/
 - news | Rolling Stone | 2026-12-11 | ’NSync Felt ‘Lied to’ When Justin Timberlake Went Solo — And More Takeaways From Docuseries | https://www.rollingstone.com/music/music-features/justin-timberlake-britney-spears-takeaways-docu-series-1235671003/
 - news | Rolling Stone | 2026-12-11 | EJ Jones is Reinterpreting Soul Music for Gen Z, One Viral Hit at a Time | https://www.rollingstone.com/music/music-features/ej-jones-soul-singer-interview-new-music-1235670990/
@@ -104,3 +122,5 @@
 - news | Rolling Stone | 2026-12-11 | The 25+ Best Gifts for In-Laws, According to My Husband’s Wife | https://www.rollingstone.com/product-recommendations/gift-guide/best-christmas-gifts-for-in-laws-2026-1235673723/
 - news | Rolling Stone | 2026-12-12 | Britney Spears Isn’t Crying a River Over Justin Timberlake’s Doc | https://www.rollingstone.com/music/music-news/britney-spears-justin-timberlake-doc-memoir-excerpt-1235675009/
 - news | Rolling Stone | 2026-12-12 | Rosie O’Donnell Is Back in the U.S.: ‘It Feels Very Different Than It Did Before I Left’ | https://www.rollingstone.com/tv-movies/tv-movie-news/rosie-odonnell-moved-back-united-states-1235675022/
+- news | Rolling Stone | 2026-12-12 | The Best Music Documentaries of 2026 | https://www.rollingstone.com/tv-movies/tv-movie-lists/best-music-documentaries-of-2026-1235670335/
+- news | Rolling Stone | 2026-12-12 | Boston Calling Music Festival Postponed Again, Promises 2028 Return | https://www.rollingstone.com/music/music-news/boston-calling-music-festival-postponed-again-2028-return-1235675032/

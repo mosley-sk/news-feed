@@ -1,4 +1,4 @@
-# space — 2026-12-12 (Tokyo) — 16 items
+# space — 2026-12-12 (Tokyo) — 19 items
 # kind | source | published | title | link
 
 - institute | ESA top news | 2026-12-11 | Hera’s asteroids glimpsed in alignment | https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment
@@ -15,5 +15,8 @@
 - news | Space.com | 2026-12-11 | Hannukah in space! NASA astronaut spins a dreidel aboard the International Space Station (video) | https://www.space.com/space-exploration/human-spaceflight/hannukah-in-space-nasa-astronaut-spins-a-dreidel-aboard-the-international-space-station-video
 - news | Space.com | 2026-12-11 | Too cold for meteors? How to make your camera watch the Geminid meteor shower for you | https://www.space.com/stargazing/too-cold-for-meteors-how-to-make-your-camera-watch-the-geminid-meteor-shower-for-you
 - news | Space.com | 2026-12-11 | On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century | https://www.space.com/space-exploration/on-this-day-in-space-december-11-2026
+- news | Space.com | 2026-12-12 | The Geminid meteor shower peaks Dec. 13-14 with up to 150 meteors per hour: Here's how to see it | https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-peaks-dec-13-14-with-up-to-150-meteors-per-hour-heres-how-to-see-it
+- news | Space.com | 2026-12-12 | Watch an exclusive clip from NOVA's new Vera C. Rubin Telescope special, 'Universe in Motion' (video) | https://www.space.com/astronomy/watch-an-exclusive-clip-from-novas-new-vera-c-rubin-telescope-special-universe-in-motion-video
+- news | Space.com | 2026-12-12 | On this day in space! Dec. 12, 1967: NASA preps Pioneer 8 spacecraft to launch on a mission to study the sun | https://www.space.com/space-exploration/on-this-day-in-space-december-12-2026
 - news | SpaceNews | 2026-12-12 | What comes next for the Space Development Agency | https://spacenews.com/what-comes-next-for-the-space-development-agency/
 - news | The Planetary Society | 2026-12-11 | A huge week for space | https://www.planetary.org/the-downlink/a-huge-week-for-space

@@ -1,4 +1,4 @@
-# film — 2026-12-12 (Tokyo) — 75 items
+# film — 2026-12-12 (Tokyo) — 79 items
 # kind | source | published | title | link
 
 - news | IndieWire | 2026-12-11 | NBC100: The Live Celebration — The Best, Worst, and Weirdest Moments | https://www.indiewire.com/criticism/shows/nbc-100-special-best-worst-live-celebration-1235235230/
@@ -76,3 +76,7 @@
 - news | Variety | 2026-12-12 | Nickelodeon Sets New ‘Cozy’ Life-Sim Game Featuring SpongeBob, Garfield, Katara and More (Gaming News Roundup) | https://variety.com/2026/gaming/news/gaming-news-roundup-december-7-1236968958/
 - news | Variety | 2026-12-12 | ‘Cable Guy’ Pilot With Jake Johnson, Damon Wayans Jr. Not Moving Forward at Hulu (EXCLUSIVE) | https://variety.com/2026/tv/news/cable-guy-pilot-jake-johnson-damon-wayans-jr-hulu-scrapped-1236973058/
 - news | Variety | 2026-12-12 | China Film Archive Bets on AI Restoration as Thai Counterpart Warns of Fabricated Detail | https://variety.com/2026/film/festivals/china-film-archive-ai-restoration-thai-caution-1236973071/
+- news | Variety | 2026-12-12 | France’s Lumiere Awards: ‘La Gradiva’ and ‘De Gaulle’ Lead Nominations | https://variety.com/2026/film/global/france-lumiere-awards-la-gradiva-de-gaulle-lead-nominations-1236973074/
+- news | Variety | 2026-12-12 | Emmanuel Marre’s ‘A Man of His Time,’ Marine Atlan’s ‘La Gradiva’ Win Louis Delluc Prizes | https://variety.com/2026/film/global/emmanuel-marres-man-of-his-time-gradiva-louis-delluc-prizes-1236973083/
+- news | Variety | 2026-12-12 | Ruben Ostlund on the Coldplay Kiss-Cam Clip, Gender Cliches and a Room Glued to Phones | https://variety.com/2026/film/festivals/ruben-ostlund-coldplay-kiss-cam-clip-gender-cliches-dilemmas-1236973085/
+- news | Variety | 2026-12-12 | John Leguizamo and Jaafar Jackson Break Down the Most Grueling Challenges of ‘The Odyssey’ and ‘Michael,’ From Burnt Scalps to Throwing Real Puppies | https://variety.com/2026/film/features/john-leguizamo-jaafar-jackson-the-odyssey-michael-challenges-1236966241/

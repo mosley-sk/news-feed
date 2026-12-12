@@ -1,4 +1,4 @@
-# energy — 2026-12-12 (Tokyo) — 18 items
+# energy — 2026-12-12 (Tokyo) — 19 items
 # kind | source | published | title | link
 
 - news | Canary Media | 2026-12-11 | Residential solar is down in the US, but a rebound could be coming | https://www.canarymedia.com/articles/solar/residential-solar-slump-rebound
@@ -16,6 +16,7 @@
 - news | Electrek | 2026-12-11 | Idaho turns to solar + storage to ease a looming power shortfall | https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall/
 - news | Electrek | 2026-12-11 | Toyota’s bigger electric SUV gets up to $6,500 off in some places | https://electrek.co/2026/12/11/toyotas-bigger-electric-suv-up-to-6500-off/
 - news | Electrek | 2026-12-11 | Fully electric cars just outsold ICE cars in China over 12 months | https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/
+- news | Electrek | 2026-12-12 | This Windrose electric semi drove 206,760 miles – and that’s just THIS YEAR | https://electrek.co/2026/12/12/this-windrose-electric-semi-drove-206760-miles-and-thats-just-this-year/
 - journal | Joule | 2026-12-11 | A rapid and scalable observable for battery capacity loss detection enabled by symmetric bipolar pulse perturbations | https://www.cell.com/joule/fulltext/S2542-4351(26)00442-3?rss=yes
 - journal | Joule | 2026-12-11 | Target-oriented generative inverse design of thermoelectric generators | https://www.cell.com/joule/fulltext/S2542-4351(26)00441-1?rss=yes
 - journal | Joule | 2026-12-11 | Facilitating Martian atmosphere direct splitting via light-steered selective oxygen vacancies engineering | https://www.cell.com/joule/fulltext/S2542-4351(26)00440-X?rss=yes

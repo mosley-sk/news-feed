@@ -1,4 +1,4 @@
-# music — 2026-12-12 (Tokyo) — 80 items
+# music — 2026-12-12 (Tokyo) — 84 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-11 | LUME is a FREE visualizer for whatever your computer is playing | https://bedroomproducersblog.com/2026/12/11/imaginando-lume/
@@ -57,6 +57,10 @@
 - news | KVR new plugins & apps | 2026-12-12 | Cislunar Technical Positioner | https://www.kvraudio.com/product/positioner-by-cislunar-technical?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42193
 - news | KVR new plugins & apps | 2026-12-12 | Cislunar Technical National Anthem | https://www.kvraudio.com/product/national-anthem-by-cislunar-technical?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42195
 - news | KVR new plugins & apps | 2026-12-12 | Cislunar Technical Spoolfields | https://www.kvraudio.com/product/spoolfields-by-cislunar-technical?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42196
+- news | KVR new plugins & apps | 2026-12-12 | Rabid Lab Reagent | https://www.kvraudio.com/product/reagent-by-rabid-lab?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42197
+- news | KVR new plugins & apps | 2026-12-12 | MZ MusicLab D-Cloner Sampler Premium 1.0 | https://www.kvraudio.com/product/d-cloner-sampler-premium-1-0-by-mz-musiclab?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42198
+- news | KVR new plugins & apps | 2026-12-12 | TripperMusic Metamorph: 7 Engines, One Sound. VST/AU Synth | https://www.kvraudio.com/product/metamorph-7-engines-one-sound-vst-au-synth-by-trippermusic?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42199
+- news | KVR new plugins & apps | 2026-12-12 | Authentic Soundware Christmast Toolkit | https://www.kvraudio.com/product/christmast-toolkit-by-authentic-soundware?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42200
 - news | Music Business Worldwide | 2026-12-11 | Universal Music Group and Temasek to form $800m joint venture to invest in music catalogs from Greater China | https://www.musicbusinessworldwide.com/universal-music-group-and-temasek-to-form-800m-joint-venture-to-invest-in-music-catalogs-from-greater-china/
 - news | Music Business Worldwide | 2026-12-11 | From Universal Music’s $800m China gambit to Vevo’s shock shutdown… it’s MBW’s Weekly Round-Up | https://www.musicbusinessworldwide.com/from-universal-musics-800m-china-gambit-to-vevos-shock-shutdown-its-mbws-weekly-round-up/
 - news | MusicRadar | 2026-12-11 | Justice have no idea how many hours of music they created for GTA VI | https://www.musicradar.com/artists/producers-engineers/justice-have-no-idea-how-many-hours-of-music-they-created-for-gta-vi

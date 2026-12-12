@@ -1,4 +1,4 @@
-# tech — 2026-12-12 (Tokyo) — 167 items
+# tech — 2026-12-12 (Tokyo) — 168 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-11 | Podcast: The New Apple Watch Will Record Everyone, All the Time | https://www.404media.co/podcast-the-new-apple-watch-will-record-everyone-all-the-time/
@@ -142,6 +142,7 @@
 - news | The Verge | 2026-12-11 | Google’s SynthID Detector is checking for C2PA metadata now | https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video
 - news | The Verge | 2026-12-12 | AI fan films have none of their low-budget predecessors’ human charm | https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman
 - news | The Verge | 2026-12-12 | Time to get back into Fortnite | https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer
+- news | The Verge | 2026-12-12 | Teenage Engineering’s KO-Amp is almost a knockout | https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review
 - news | Wired | 2026-12-11 | Aura’s Holiday Sale (2026): A Perfect Last-Minute Gift | https://www.wired.com/story/aura-frames-holiday-sale-12-2026/
 - news | Wired | 2026-12-11 | It’s Time for Nvidia to Grow Up—For Better or Worse | https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/
 - news | Wired | 2026-12-11 | What Counts As a Measles Death? | https://www.wired.com/story/what-counts-as-a-measles-death/

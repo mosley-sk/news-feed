@@ -1,4 +1,4 @@
-# biology — 2026-12-12 (Tokyo) — 51 items
+# biology — 2026-12-12 (Tokyo) — 57 items
 # kind | source | published | title | link
 
 - preprint | bioRxiv bioengineering | 2026-12-11 | Comparison of antibody-targeted and cancer cell membrane-coated nanoparticles for doxorubicin delivery to triple-negative breast cancer | https://www.biorxiv.org/content/10.64898/2026.12.10.772908v1?rss=1
@@ -49,6 +49,12 @@
 - preprint | bioRxiv neuroscience | 2026-12-11 | Distributed encoding of behavioral variables in auditory cortex shows structured laminar and subregional organization | https://www.biorxiv.org/content/10.64898/2026.12.09.772759v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-11 | Deciding while walking - extended action-planning horizon in premotor cortex for remote targets | https://www.biorxiv.org/content/10.64898/2026.12.10.772905v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-11 | Efficient Generation of Trunk Neural Crest Cells from Human Pluripotent Stem Cells for Derivation of Peripheral Neurons and Glia | https://www.biorxiv.org/content/10.64898/2026.12.10.772764v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-12 | The catechol structure of catecholamines rescues memory and synaptic function by reducing amyloid burden in an Alzheimer's disease mouse model | https://www.biorxiv.org/content/10.64898/2026.12.08.772097v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-12 | Threat-Evoked Prefrontal Activity Is Associated With a More Favorable Course of Transdiagnostic Internalizing Symptoms | https://www.biorxiv.org/content/10.64898/2026.12.08.771444v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-12 | Deep grey matter atrophy across neurodegenerative disorders: a normative modelling study | https://www.biorxiv.org/content/10.64898/2026.12.09.772585v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-12 | Calibration of the human fear system: unmasking individual differences | https://www.biorxiv.org/content/10.64898/2026.12.11.773184v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-12 | Aging induces expression of the innate immune regulator Irak3 in striatal D1 and D2 medium spiny neurons of mice: a single-cell transcriptomic analysis | https://www.biorxiv.org/content/10.64898/2026.12.09.772709v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-12 | Expanded AIS in Large Human Cortical Pyramidal Neurons Accelerates Action Potentials | https://www.biorxiv.org/content/10.64898/2026.12.11.773196v1?rss=1
 - journal | eLife | 2026-12-11 | What young scientists need in an age of unimaginable technology | https://elifesciences.org/articles/113938
 - journal | eLife | 2026-12-11 | GM-CSF regulates conserved ILC-like transcriptional states and myeloid signaling during ulceration in Crohn’s disease | https://elifesciences.org/articles/110437
 - journal | eLife | 2026-12-11 | A quantitative framework dissects collective heat avoidance in Drosophila melanogaster | https://elifesciences.org/articles/108515
