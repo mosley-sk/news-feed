@@ -1,4 +1,4 @@
-# japan — 2026-12-12 (Tokyo) — 70 items
+# japan — 2026-12-12 (Tokyo) — 72 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-11 | Trump invites Israel's Eisenkot to the White House as both sides seek to mend ties | https://japantoday.com/category/world/world-leaders-congratulate-israel%E2%80%99s-new-prime-minister-as-challenges-loom-on-his-first-day-in-office
@@ -71,3 +71,5 @@
 - news | The Japan Times | 2026-12-12 | U.S. Congress passes funding bill to avert Christmas shutdown | https://www.japantimes.co.jp/news/2026/12/12/world/politics/us-congress-funding-bill-passes-shutdown/
 - news | The Japan Times | 2026-12-12 | The loneliness of power in Xi’s China | https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/politics/xi-china-fourth-term-purges-analysis/
 - news | The Japan Times | 2026-12-12 | Anthony Joshua outlasts Tyson Fury as ‘Battle of Britain’ fails to live up to hype | https://www.japantimes.co.jp/sports/2026/12/12/more-sports/anthony-joshua-beats-tyson-fury/
+- news | The Japan Times | 2026-12-12 | U.S. ‘encouraged’ by Japan defense spending plan, but says more work ahead | https://www.japantimes.co.jp/news/2026/12/12/japan/japan-defense-spending-us-reaction/
+- news | The Japan Times | 2026-12-12 | Blasts at Serbia factory injure hundreds and force evacuations | https://www.japantimes.co.jp/news/2026/12/12/world/serbia-factory-blast/

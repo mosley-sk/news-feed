@@ -1,4 +1,4 @@
-# music — 2026-12-12 (Tokyo) — 73 items
+# music — 2026-12-12 (Tokyo) — 79 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-11 | LUME is a FREE visualizer for whatever your computer is playing | https://bedroomproducersblog.com/2026/12/11/imaginando-lume/
@@ -51,6 +51,12 @@
 - news | KVR new plugins & apps | 2026-12-12 | Kazrog KComp | https://www.kvraudio.com/product/kcomp-by-kazrog?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42186
 - news | KVR new plugins & apps | 2026-12-12 | NINZYA Works NINZYA Board M | https://www.kvraudio.com/product/ninzya-board-m-by-ninzya-works?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42187
 - news | KVR new plugins & apps | 2026-12-12 | Sound Overflow DRON 2 | https://www.kvraudio.com/product/dron-2-by-sound-overflow?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42188
+- news | KVR new plugins & apps | 2026-12-12 | Cislunar Technical Lithic | https://www.kvraudio.com/product/lithic-by-cislunar-technical?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42190
+- news | KVR new plugins & apps | 2026-12-12 | Cislunar Technical CUTWORK | https://www.kvraudio.com/product/cutwork-by-cislunar-technical?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42191
+- news | KVR new plugins & apps | 2026-12-12 | Cislunar Technical Disintegrated Looper | https://www.kvraudio.com/product/disintegrated-looper-by-cislunar-technical?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42192
+- news | KVR new plugins & apps | 2026-12-12 | Cislunar Technical Positioner | https://www.kvraudio.com/product/positioner-by-cislunar-technical?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42193
+- news | KVR new plugins & apps | 2026-12-12 | Cislunar Technical National Anthem | https://www.kvraudio.com/product/national-anthem-by-cislunar-technical?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42195
+- news | KVR new plugins & apps | 2026-12-12 | Cislunar Technical Spoolfields | https://www.kvraudio.com/product/spoolfields-by-cislunar-technical?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42196
 - news | Music Business Worldwide | 2026-12-11 | Universal Music Group and Temasek to form $800m joint venture to invest in music catalogs from Greater China | https://www.musicbusinessworldwide.com/universal-music-group-and-temasek-to-form-800m-joint-venture-to-invest-in-music-catalogs-from-greater-china/
 - news | Music Business Worldwide | 2026-12-11 | From Universal Music’s $800m China gambit to Vevo’s shock shutdown… it’s MBW’s Weekly Round-Up | https://www.musicbusinessworldwide.com/from-universal-musics-800m-china-gambit-to-vevos-shock-shutdown-its-mbws-weekly-round-up/
 - news | MusicRadar | 2026-12-11 | Justice have no idea how many hours of music they created for GTA VI | https://www.musicradar.com/artists/producers-engineers/justice-have-no-idea-how-many-hours-of-music-they-created-for-gta-vi
