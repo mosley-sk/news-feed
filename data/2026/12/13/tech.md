@@ -1,4 +1,4 @@
-# tech — 2026-12-13 (Tokyo) — 18 items
+# tech — 2026-12-13 (Tokyo) — 20 items
 # kind | source | published | title | link
 
 - news | Hacker News (200+ points) | 2026-12-09 | I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet | https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html
@@ -14,8 +14,10 @@
 - news | Techmeme | 2026-12-12 | Virgin Atlantic, Ryanair, Jet2 say customer data was affected by a breach at payment processor Apexx; Ryanair says about 500K customer details were taken (Peter Campbell/Financial Times) | https://www.techmeme.com/261212/p14#a261212p14
 - news | Techmeme | 2026-12-12 | Some US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of farmers use AI in their work (Eli Tan/New York Times) | https://www.techmeme.com/261212/p15#a261212p15
 - news | Techmeme | 2026-12-12 | Zoomlogi, which develops AI agents for managing biopharma logistics, raised a $23M Series A led by Flare Capital Partners and a $5M seed led by General Catalyst (Will Maddox/Axios) | https://www.techmeme.com/261212/p16#a261212p16
+- news | Techmeme | 2026-12-12 | Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog (Dietrich Knauth/Reuters) | https://www.techmeme.com/261212/p17#a261212p17
 - news | The Verge | 2026-12-12 | Why the SpaceX-Tesla merger fell apart | https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart
 - news | The Verge | 2026-12-12 | Boys Noize on his tech obsessions and investing in yourself | https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire
 - news | The Verge | 2026-12-12 | Ledger tells Taproot users to move funds | https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds
 - news | The Verge | 2026-12-12 | OpenAI’s new water and power numbers are missing the big picture | https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures
 - news | The Verge | 2026-12-12 | I tested a bunch of Switch 2 screen protectors, and these are the best | https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte
+- news | The Verge | 2026-12-12 | Researchers derailed AI cyberattacks with video games | https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games

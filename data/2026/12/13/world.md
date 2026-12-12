@@ -1,4 +1,4 @@
-# world — 2026-12-13 (Tokyo) — 41 items
+# world — 2026-12-13 (Tokyo) — 45 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-12 | Palestinian triathlete chases Olympic dream in brother’s memory | https://www.aljazeera.com/video/newsfeed/2026/12/12/palestinian-triathlete-chases-olympic-dream-in-brothers-memory?traffic_source=rss
@@ -18,10 +18,13 @@
 - news | Al Jazeera | 2026-12-12 | Ben McKenzie: Inside the multibillion-dollar crypto gamble | https://www.aljazeera.com/video/upfront/2026/12/12/ben-mckenzie-inside-the-multibillion-dollar-crypto-gamble?traffic_source=rss
 - news | Al Jazeera | 2026-12-12 | Iran shuts down schools, offices as energy shortage bites | https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss
 - news | Al Jazeera | 2026-12-12 | Judge keeps 15-year-old girl in custody over fatal NYC subway attack | https://www.aljazeera.com/news/2026/12/12/judge-keeps-15-year-old-girl-in-custody-over-fatal-nyc-subway-attack?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | UK Atomic Energy Authority hit by ‘cybersecurity incident’ | https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Israeli PM Eisenkot names diplomat Ron Prosor as next ambassador to US | https://www.aljazeera.com/news/2026/12/12/israeli-pm-eisenkot-names-diplomat-ron-prosor-as-next-ambassador-to-us?traffic_source=rss
 - news | BBC World | 2026-12-12 | Serbia explosion survivor describes waking to screams as blasts rocked homes | https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | Belgium's prime minister resigns after failed budget negotiations | https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | 'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast | https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-12 | Why Indian men and women migrate to different places | https://www.dw.com/en/why-indian-men-and-women-migrate-to-different-places/a-80202034?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-12 | Serbia: Is the Balkans' arms powerhouse in trouble? | https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-12 | Deadly blast hits Serbian factory, injuring hundreds of people | https://www.france24.com/en/video/20261212-deadly-blast-hits-serbian-factory-injuring-hundreds-of-people
 - news | France 24 | 2026-12-12 | Gaza doctors save baby from womb of mother killed in Israeli airstrike | https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike
 - news | France 24 | 2026-12-12 | Houthis say 55 killed in prison strike | https://www.france24.com/en/houthis-say-55-killed-in-prison-strike
@@ -35,6 +38,7 @@
 - news | New York Times World | 2026-12-12 | Residents described scenes ‘straight out of an American movie.’ | https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/residents-described-scenes-straight-out-of-an-american-movie
 - news | New York Times World | 2026-12-12 | Serbia’s arms industry for years sold to Ukraine’s military, an audit shows. | https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/serbias-arms-industry-for-years-sold-to-ukraines-military-an-audit-shows
 - news | New York Times World | 2026-12-12 | Belgian Prime Minister Resigns as Budget Woes Topple Government | https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html
+- news | New York Times World | 2026-12-12 | Serbia’s Arms Industry Sold to Ukraine For Years, Audit Shows | https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html
 - news | The Guardian World | 2026-12-12 | Catalan separatist leader returns to Spain after nine years in exile | https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile
 - news | The Guardian World | 2026-12-12 | UK’s nuclear agency forced to suspend operations after cybersecurity breach | https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach
 - news | The Guardian World | 2026-12-12 | Gaza baby saved by C-section after Israeli airstrike kills mother | https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother
