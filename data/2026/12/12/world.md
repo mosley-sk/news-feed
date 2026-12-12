@@ -1,4 +1,4 @@
-# world — 2026-12-12 (Tokyo) — 152 items
+# world — 2026-12-12 (Tokyo) — 171 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-11 | Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power | https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss
@@ -63,6 +63,16 @@
 - news | Al Jazeera | 2026-12-12 | Russia, Ukraine agree to Trump-mediated holiday ceasefires | https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss
 - news | Al Jazeera | 2026-12-12 | US agents search Shen Yun headquarters in New York | https://www.aljazeera.com/news/2026/12/12/us-agents-search-shen-yun-headquarters-in-new-york?traffic_source=rss
 - news | Al Jazeera | 2026-12-12 | Why Israel’s closure of UNRWA schools continues despite UN demands | https://www.aljazeera.com/news/2026/12/12/why-israels-closure-of-unrwa-schools-continues-despite-un-demands?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Muslim leaders respond to Milwaukee shooting | https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_muslim-leaders-respond-to-milwaukee-shooting-111226?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Puigdemont returns to Catalonia. Can he revive its independence push? | https://www.aljazeera.com/news/2026/12/12/puigdemont-returns-to-catalonia-can-he-revive-its-independence-push?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | India’s Modi faces Sikh protesters at Toronto rally | https://www.aljazeera.com/video/newsfeed/2026/12/12/indias-modi-faces-sikh-protesters-at-toronto-rally?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Muslims are (allegedly) cancelling Christmas again | https://www.aljazeera.com/opinions/2026/12/12/muslims-are-allegedly-cancelling-christmas-again?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Huge blasts at Serbian explosives factory force evacuation of residents | https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | ECOWAS must reclaim authority in West Africa | https://www.aljazeera.com/opinions/2026/12/12/ecowas-must-reclaim-authority-in-west-africa?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Deported from Malaysia, 1,450 Myanmar nationals arrive in Yangon | https://www.aljazeera.com/news/2026/12/12/deported-from-malaysia-1450-myanmar-nationals-arrive-in-yangon?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Real-life ‘Up’ house lifts off in California with 600+ balloons | https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_real-life-up-house-lifts-off-with-600-balloons-121226?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Palestinian basketball player Musa killed in Israeli attack on Gaza | https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Hezbollah supporters close Beirut roads overnight before planned march | https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march?traffic_source=rss
 - news | BBC Asia | 2026-12-11 | Viral star Punch, the Japanese baby monkey, dies | https://www.bbc.co.uk/news/videos/c69w929ynr79o?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-11 | We feel really old after nine years in K-pop, say Stray Kids who are all under 30 | https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-11 | How Canada's Carney and India's Modi are mending ruptured ties | https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss
@@ -111,6 +121,9 @@
 - news | France 24 | 2026-12-11 | Shooting at Milwaukee Islamic Center appears to have 'multiple victims', says mayor's office | https://www.france24.com/en/americas/20261211-shooting-at-milwaukee-islamic-center-appears-to-have-multiple-victims-says-mayor-s-office
 - news | France 24 | 2026-12-11 | HRW urges probe into alleged war crimes in Tigray | https://www.france24.com/en/tv-shows/eye-on-africa/20261211-hrw-urges-probe-into-alleged-war-crimes-in-tigray
 - news | France 24 | 2026-12-11 | Zelensky says proposed holiday ceasefires an opportunity to 'negotiate a lasting peace' | https://www.france24.com/en/europe/20261211-zelensky-says-proposed-holiday-ceasefires-an-opportunity-to-negotiate-a-lasting-peace
+- news | France 24 | 2026-12-12 | US Senate passes stopgap funding bill to avert Christmas shutdown | https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown
+- news | France 24 | 2026-12-12 | Gunman with swastika conducts deadly ‘targeted attack’ at US mosque | https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque
+- news | France 24 | 2026-12-12 | Massive blast at Serbian explosives factory injures many, forces evacuations | https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations
 - news | NPR World | 2026-12-11 | Indonesia elects new vice president as authorities probe alleged plot | https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot
 - news | NPR World | 2026-12-11 | Guggenheim Abu Dhabi opens, casting a light on global pop art | https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art
 - news | NPR World | 2026-12-11 | Trump set to meet Xi for the fourth time this year at G20 summit | https://www.npr.org/2026/12/11/nx-s1-6069882/trump-set-to-meet-xi-for-the-fourth-time-this-year-at-g20-summit
@@ -147,6 +160,12 @@
 - news | The Guardian World | 2026-12-11 | Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM | https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm
 - news | The Guardian World | 2026-12-12 | The key questions about Andy Burnham’s meetings with Manchester City officials | https://www.theguardian.com/politics/2026/dec/12/the-key-questions-about-andy-burnhams-meetings-with-manchester-city-officials
 - news | The Guardian World | 2026-12-12 | Who is David Lisnard, the hardline libertarian emerging as a challenger to Marine Le Pen? | https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen
+- news | The Guardian World | 2026-12-12 | Heatwave warnings issued across every part of Australia as hot weather intensifies | https://www.theguardian.com/australia-news/2026/dec/12/heatwave-warnings-australia-hot-weather-nsw-victoria-wa-nt
+- news | The Guardian World | 2026-12-12 | Charles, ‘king of kitsch’, touts copies of his art for £10,000 a time | https://www.theguardian.com/uk-news/2026/dec/12/charles-king-of-kitsch-touts-copies-of-his-art
+- news | The Guardian World | 2026-12-12 | Netanyahu’s fall may bring short-term relief to the Palestinians but the occupation has no end in sight | https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight
+- news | The Guardian World | 2026-12-12 | Teacher who depicted Sunak and Braverman as coconuts cleared of misconduct | https://www.theguardian.com/education/2026/dec/12/teacher-depicted-rishi-sunak-suella-braverman-coconuts-cleared-misconduct
+- news | The Guardian World | 2026-12-12 | Axolotls to pythons: UK tenants ask landlords to house increasingly exotic pets | https://www.theguardian.com/money/2026/dec/12/axolotls-pythons-uk-tenants-landlords-exotic-pets-animals
+- news | The Guardian World | 2026-12-12 | Use of bee-killing pesticides in UK being approved ‘in secret’, campaigners say | https://www.theguardian.com/environment/2026/dec/12/bee-killing-pesticides-uk-being-approved-wildlife-trusts
 - official | UN News | 2026-12-11 | Ukraine: WHO delivers trauma kits amid spike in casualties | https://news.un.org/feed/view/en/story/2026/12/1168984
 - official | UN News | 2026-12-11 | ‘The world can change’: Children take centre stage as UNICEF turns 80 | https://news.un.org/feed/view/en/story/2026/12/1168992
 - official | UN News | 2026-12-11 | World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack | https://news.un.org/feed/view/en/story/2026/12/1168993

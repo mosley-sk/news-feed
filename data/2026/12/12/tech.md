@@ -1,4 +1,4 @@
-# tech — 2026-12-12 (Tokyo) — 119 items
+# tech — 2026-12-12 (Tokyo) — 146 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-11 | Podcast: The New Apple Watch Will Record Everyone, All the Time | https://www.404media.co/podcast-the-new-apple-watch-will-record-everyone-all-the-time/
@@ -17,6 +17,7 @@
 - news | Ars Technica | 2026-12-11 | Discord is ditching Electron for a new Rust-based client | https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/
 - news | Ars Technica | 2026-12-11 | As medical bills crush Americans, healthcare CEOs take home $4.3B: Report | https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/
 - blog | Google DeepMind blog | 2026-12-11 | Easing power grid congestion | https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
+- news | Hacker News (200+ points) | 2026-12-10 | Show HN: I built a retro game console for my kids | https://simedw.com/2026/12/10/skiva-retro-console/
 - news | Hacker News (200+ points) | 2026-12-11 | How to Make Real Pixel Art Games with AI | https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai
 - news | Hacker News (200+ points) | 2026-12-11 | Compromising Global Passport, Visa and Immigration Systems | https://eaton-works.com/2026/12/10/god-mode-at-the-border/
 - news | Hacker News (200+ points) | 2026-12-11 | OpenFace – a permanent archive for open-source AI models | https://openface.co/
@@ -28,7 +29,9 @@
 - news | Hacker News (200+ points) | 2026-12-11 | Stop the STOP CSAM Act | https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/
 - news | Hacker News (200+ points) | 2026-12-11 | France24 Proves Iran Is Using Starlink to Target U.S. Troops | https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/
 - news | Hacker News (200+ points) | 2026-12-11 | Claude suspected I was removing DRM from Kindle books (I own) & shut itself down | https://twitter.com/jcenters/status/2131159012800626885
+- news | Hacker News (200+ points) | 2026-12-11 | Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning | https://arxiv.org/abs/2509.24372
 - news | Hacker News (200+ points) | 2026-12-11 | Revealed: UK Police Are Using Phone-Extraction Technology Against Activists | https://zeteo.uk/p/revealed-how-uk-police-use-phone
+- news | Hacker News (200+ points) | 2026-12-11 | Lean is cool, but have you heard of Dafny? | https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny
 - news | Hacker News (200+ points) | 2026-12-11 | Crush v1.0 | https://github.com/charmbracelet/crush/releases/tag/v1.0.0
 - news | Hacker News (200+ points) | 2026-12-11 | MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead | https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/
 - news | Hacker News (200+ points) | 2026-12-11 | Jank is being renamed to ClojureNative | https://jank-lang.org/blog/2026-12-11-clojurenative/
@@ -87,6 +90,14 @@
 - news | Techmeme | 2026-12-12 | OpenAI says it will not reveal its hardware device in 2026 as initially planned, delaying the first look until 2027 (Emily Forlini/Fortune) | https://www.techmeme.com/261211/p40#a261211p40
 - news | Techmeme | 2026-12-12 | Sources: top Commerce Department officials say Jensen Huang's clout with Trump led the agency to slow export control probes involving China (Josh Boswell/CBS News) | https://www.techmeme.com/261211/p41#a261211p41
 - news | Techmeme | 2026-12-12 | Filings: Iconiq has secured $5.66B in new funding for its next flagship fund; the amount isn't finalized; Iconiq closed a $5.75B fund in 2024, its largest ever (Natasha Mascarenhas/Bloomberg) | https://www.techmeme.com/261211/p42#a261211p42
+- news | Techmeme | 2026-12-12 | Australia's largest grocer Woolworths faces store supply shortages after shutting systems and its site this week following a second cyberattack this month (Carmeli Argana/Bloomberg) | https://www.techmeme.com/261212/p1#a261212p1
+- news | Techmeme | 2026-12-12 | A look at SkyVault, which sources say SoftBank sold over concerns about possible Megaspeed ties; Jensen Huang had talked up the data center startup to SoftBank (Wall Street Journal) | https://www.techmeme.com/261212/p2#a261212p2
+- news | Techmeme | 2026-12-12 | Huawei expects its 2026 business scale to exceed a record ~$150B, and says its Ascend AI chip shipments have topped 1M this year, beating expectations (Bloomberg) | https://www.techmeme.com/261212/p3#a261212p3
+- news | Techmeme | 2026-12-12 | Mercor denies selling reasoning "traces" of frontier US models to Chinese labs, and says it's winding down its China business, which is <1% of its revenue (The Economist) | https://www.techmeme.com/261212/p4#a261212p4
+- news | Techmeme | 2026-12-12 | Sources: Google, one of Mercor's largest customers, has suspended work with the company; a source adds the decision was not related to Mercor's China business (Rashi Shrivastava/Forbes) | https://www.techmeme.com/261212/p5#a261212p5
+- news | Techmeme | 2026-12-12 | Counterpoint: Huawei's HiSilicon doubled its global smartphone chipset share YoY to 6% in Q3, driven by flagship models like the Kirin 9050 Pro-powered Mate 90 (Iris Deng/South China Morning Post) | https://www.techmeme.com/261212/p6#a261212p6
+- news | Techmeme | 2026-12-12 | Taiwan approves Qualcomm's ~$78M acquisition of New Taipei-based Ganzin Technology, which develops eye-tracking modules and software for wearable devices (Bryan Chou/Taiwan News) | https://www.techmeme.com/261212/p7#a261212p7
+- news | Techmeme | 2026-12-12 | Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain infrastructure startup focused on AI agent payments, sources say for ~$100M in stock (Meir Orbach/CTech) | https://www.techmeme.com/261212/p8#a261212p8
 - news | The Register | 2026-12-11 | VIP passports exposed by Swiss cheese border security | https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083
 - news | The Register | 2026-12-11 | ShinyHunters FBI data raid affected 100,000+ people, congressman reveals | https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143
 - news | The Register | 2026-12-11 | Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle | https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033
@@ -120,3 +131,19 @@
 - news | Wired | 2026-12-11 | It’s Time for Nvidia to Grow Up—For Better or Worse | https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/
 - news | Wired | 2026-12-11 | What Counts As a Measles Death? | https://www.wired.com/story/what-counts-as-a-measles-death/
 - news | Wired | 2026-12-11 | Here’s How to Observe the Andromeda Galaxy This Weekend | https://www.wired.com/story/heres-how-to-observe-the-andromeda-galaxy-this-weekend/
+- news | Wired | 2026-12-12 | Uber Eats Promo Codes: $15 Off│December 2026 | https://www.wired.com/story/uber-eats-promo-code/
+- news | Wired | 2026-12-12 | Adorama Camera Coupon Codes & Promo Codes: December 2026 | https://www.wired.com/story/adorama-promo-code/
+- news | Wired | 2026-12-12 | Staples Promo Codes 40% Off in December 2026 | https://www.wired.com/story/staples-promo-codes/
+- news | Wired | 2026-12-12 | Sportsman's Warehouse Promo Code: Save in December 2026 | https://www.wired.com/story/sportsmans-warehouse-promo-code/
+- news | Wired | 2026-12-12 | Booking.com Promo Codes: 20% Off | December 2026 | https://www.wired.com/story/booking-com-promo-code/
+- news | Wired | 2026-12-12 | Anker Solix Discount Code: 5% Off | https://www.wired.com/story/anker-solix-discount-code/
+- news | Wired | 2026-12-12 | Lowe’s Promo Codes and Deals: Up to $300 Off Appliances | https://www.wired.com/story/lowes-promo-code/
+- news | Wired | 2026-12-12 | Reebok Discount Code: 15% Off: December 2026 | https://www.wired.com/story/reebok-discount-code/
+- news | Wired | 2026-12-12 | We-Vibe Discount Codes and Deals: Up to 60% Off | https://www.wired.com/story/we-vibe-discount-code/
+- news | Wired | 2026-12-12 | Walgreens Photo Coupons: Up to 70% Off This December 2026 | https://www.wired.com/story/walgreens-photo-coupon/
+- news | Wired | 2026-12-12 | 50% Off Blue Apron Promo Codes | December 2026 | https://www.wired.com/story/blue-apron-coupon/
+- news | Wired | 2026-12-12 | iRobot Promo Code: 15% Off | https://www.wired.com/story/irobot-promo-code/
+- news | Wired | 2026-12-12 | Castlery Promo Codes: $600 Off for December 2026 | https://www.wired.com/story/castlery-promo-code/
+- news | Wired | 2026-12-12 | Home Chef Promo Codes for December 2026 | https://www.wired.com/story/home-chef-promo-code/
+- news | Wired | 2026-12-12 | Ancestry Coupons│50% Off│December 2026 | https://www.wired.com/story/ancestry-coupon-codes/
+- news | Wired | 2026-12-12 | Herman Miller Promo Codes: 40% Off December 2026 | https://www.wired.com/story/herman-miller-promo-code/

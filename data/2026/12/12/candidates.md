@@ -1,10 +1,10 @@
 # Candidates — 2026-12-12 (Tokyo) — last 24h
-# 1630 items collected, 1592 after mutes, 1470 distinct stories; top stories per section below.
+# 1564 items collected, 1515 after mutes, 1390 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (223 stories)
+## world (218 stories)
 - 10.0 | news | 7 sources: CNBC Top News; Al Jazeera; France 24; New York Times World +3 | 2026-12-11 | Gadi Eisenkot becomes Israel’s prime minister, unseating Benjamin Netanyahu | https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu
   > Gadi Eisenkot, a retired general, became Israel's new prime minister Thursday after winning a narrow confidence vote in parliament to form a new government, sending Benjamin Netanyahu into the opposition and disbanding the most nationalist government in Israeli history. Eisenkot told a sometimes raucous parliament he would “heal the wounds” at home and abroad after years of turmoil. He must lead…
   also: https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html https://www.aljazeera.com/video/newsfeed/2026/12/11/palestinians-in-gaza-sceptical-of-change-under-new-pm-eisenkot?traffic_source=rss
@@ -29,14 +29,15 @@
   > A group of undocumented migrants in South Africa's Lindela Repatriation Centre await a key judgement from the Johannesburg High Court. Their hopes of being…
 - 4.0 | news | 1 sources: BBC World | 2026-12-11 | Harry, Meghan and ex-PMs' passports appear to have been exposed in breach | https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss
   > The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports…
+- 4.0 | news | 3 sources: The Japan Times; BBC World; France 24 | 2026-12-12 | US Senate passes stopgap funding bill to avert Christmas shutdown | https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown
+  > The Republican-led ⁠US Senate passed legislation late Friday to avert a holiday-season government shutdown just hours before a midnight deadline. While…
+  also: https://www.japantimes.co.jp/news/2026/12/12/world/politics/us-congress-funding-bill-passes-shutdown/ https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss
 - 4.0 | news | 1 sources: The Guardian World | 2026-12-11 | ‘They moved the goalposts’: how UK earned settlement changes are putting lives on hold | https://www.theguardian.com/uk-news/2026/dec/11/uk-earned-settlement-lives-on-hold-limbo-immigration
   > Shifting rules for permanent residency are taking a severe toll on mental health – forcing people to delay buying homes, starting families and planning futures…
 - 4.0 | news | 1 sources: The Guardian World | 2026-12-11 | UK urgently investigating claims passport details of royals and ex-PMs have been exposed | https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed
   > Security researcher says he gained access to information of world leaders and royals including Harry and Meghan The UK government is urgently investigating…
-- 4.0 | news | 1 sources: The Guardian World | 2026-12-11 | Passport details of Blair, Johnson, Macron and royals including Harry and Meghan reportedly exposed in hack – UK politics live | https://www.theguardian.com/politics/live/2026/dec/11/world-leaders-passport-details-exposed-uk-politics-man-city-andy-burnham-latest-news-updates
-  > A security researcher claims he discovered security flaws in immigration systems of six nations Hello and welcome to the UK politics live blog. The government…
 
-## japan (120 stories)
+## japan (116 stories)
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-11 | Yen hovers near levels strategists flag for intervention risks | https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/
   > The currency fell 0.4% this week to trade at ¥161.39 against the dollar as of midday Friday trading in New York.
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-11 | Yen weakens and Nikkei 225 falls after U.S. rate increase | https://www.japantimes.co.jp/business/2026/12/11/markets/yen-nikkei-markets/
@@ -57,7 +58,7 @@
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-02 | Sources of Changes in Current Account Balances (Projections for Dec.) | https://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx
   also: https://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx
 
-## markets (98 stories)
+## markets (97 stories)
 - 6.0 | news | 3 sources: CNBC Top News; MarketWatch Top Stories; Techmeme | 2026-12-11 | Anthropic co-founder and Chief Compute Officer Tom Brown says he and his wife will give their personal Anthropic shares to ~20M US children via Trump Accounts (Axios) | https://www.techmeme.com/261211/p25#a261211p25
   > Axios : Anthropic co-founder and Chief Compute Officer Tom Brown says he and his wife will give their personal Anthropic shares to ~20M US children via Trump Accounts — Anthropic co-founder and chief compute officer Tom Brown and his wife will gift their personal Anthropic shares to some 20 million American children via Trump Accounts.
   also: https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html https://www.marketwatch.com/story/millions-of-anthropic-shares-are-set-to-land-in-trump-accounts-following-spacexs-lead-d9a58258?mod=mw_rss_topstories
@@ -80,7 +81,7 @@
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-11 | Chicago Fed President Goolsbee worries that inflation is 'getting worse' | https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html
   > Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.
 
-## tech (211 stories)
+## tech (159 stories)
 - 5.0 | news | 1 sources: Techmeme | 2026-12-11 | Source: Howard Lutnick privately told senators to blame Scott Bessent for oversight lapses that let Nvidia chips reach China, ahead of next week's hearing (Wall Street Journal) | https://www.techmeme.com/261211/p34#a261211p34
   > Wall Street Journal : Source: Howard Lutnick privately told senators to blame Scott Bessent for oversight lapses that let Nvidia chips reach China, ahead of next week's hearing — Commerce secretary has hired outside advisers and told lawmakers to scrutinize Treasury secretary as he prepares for tough questions from committee
 - 5.0 | news | 1 sources: Techmeme | 2026-12-11 | TSMC's expansion in Arizona, from a $12B commitment in 2020 to $265B, is drawing interest from tech, finance, retail, and other investors in the Phoenix area (Cheng Ting-Fang/Nikkei Asia) | https://www.techmeme.com/261211/p3#a261211p3
@@ -91,26 +92,27 @@
 - 4.5 | news | 2 sources: Techmeme; Hacker News (200+ points) | 2026-12-11 | Artificial Analysis says GPT-6.3 Astra ranks second on its Intelligence Index, a single point behind Claude Fable 5.2 at ~4x lower cost per task (Artificial Analysis) | https://www.techmeme.com/261211/p28#a261211p28
   > Artificial Analysis : Artificial Analysis says GPT-6.3 Astra ranks second on its Intelligence Index, a single point behind Claude Fable 5.2 at ~4x lower cost per task — OpenAI's GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index, 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task
   also: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence
-- 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-11 | Modular Information Contracts for Robotic Construction Tasks | https://arxiv.org/abs/2612.16512
-  > Integrating heterogeneous robots into construction workflows requires connecting construction information with robot-specific capabilities, tasks, and operational requirements. Rigid information structures are difficult to adapt as new robots and task types are introduced, while available information may be incomplete or inconsistent. To address these limitations, this paper proposes a set of…
 - 4.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-11 | Compromising Global Passport, Visa and Immigration Systems | https://eaton-works.com/2026/12/10/god-mode-at-the-border/
   > Article URL: https://eaton-works.com/2026/12/10/god-mode-at-the-border/ Comments URL: https://news.ycombinator.com/item?id=50850084 Points: 222 # Comments: 70
 - 4.0 | blog | 1 sources: Simon Willison | 2026-12-11 | Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) | https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/
   > Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to…
 - 4.0 | news | 1 sources: Techmeme | 2026-12-11 | The UK is investigating a passport data breach after flaws in immigration systems across six countries exposed records linked to Sam Altman and millions more (Reuters) | https://www.techmeme.com/261211/p5#a261211p5
   > Reuters : The UK is investigating a passport data breach after flaws in immigration systems across six countries exposed records linked to Sam Altman and…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-11 | OOD-Aware Joint Prediction and Planning for Autonomous Driving with Contrastive Learning and Reconstruction-Based Filtering | https://arxiv.org/abs/2612.15629
-  > Data-driven approaches demonstrate significant potential in comprehending complex traffic scenarios and endowing driving with advanced intelligence. However,…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-11 | FoosBench: A Real-Robot Adversarial Benchmark | https://arxiv.org/abs/2612.15836
-  > Can vision-language-action (VLA) models act effectively in dynamic and strategic environments under real-time constraints? We present FoosBench, a benchmark…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-11 | Prompt2Fly: An LLM and Vision-Language Behavior Tree Framework for Autonomous Aerial Transportation | https://arxiv.org/abs/2612.15907
-  > Aerial robots are versatile platforms for efficient package transportation in safety-critical scenarios, but reliable long-horizon mission execution requires…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-11 | Spatially-Grounded Lifelong Memory for Safe Task Planning of Embodied Agents | https://arxiv.org/abs/2612.16165
-  > Embodied agents operating in open-world environments require lifelong learning capabilities to accumulate knowledge and accomplish a stream of diverse tasks…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-11 | Equations, Not Networks: LLM-Written Robot Models for Data-Efficient Control from One Video | https://arxiv.org/abs/2612.16265
-  > Robot controllers are typically trained either in a high-fidelity physics simulator or through extensive online interaction with the physical system. We…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-11 | Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent | https://arxiv.org/abs/2612.16356
-  > Robot-use agents (RUAs) let general-purpose vision-language models (VLMs) operate physical robots. Many RUAs express motion through tool calls or generate…
+- 3.0 | news | 1 sources: The Verge | 2026-12-11 | The minimalist phones are starting to figure it out | https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore
+  > For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say,…
+- 3.0 | news | 1 sources: Techmeme | 2026-12-11 | Anthropic's Risk Report update: misalignment risk is still "low" but has risen as its more capable "Model 7" is harder to assess, AI R&D risk is now "uncertain" (Anthropic) | https://www.techmeme.com/261211/p12#a261211p12
+  > Anthropic : Anthropic's Risk Report update: misalignment risk is still “low” but has risen as its more capable “Model 7” is harder to assess, AI R&D risk is…
+- 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-11 | Don McLean has died | https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/
+  > Article URL: https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/ Comments URL:…
+  also: https://openface.co/ https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/
+- 3.0 | news | 1 sources: Ars Technica | 2026-12-11 | Want to avoid mosquito bites? Skip the beer and sleep alone. | https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/
+  > "If you intend to minimize mosquito bites, perhaps go slow on the beer and add an extra layer of sunscreen."
+- 3.0 | news | 1 sources: The Verge | 2026-12-11 | Researcher accessed Sam Altman, Bill Gates, and world leaders’ passports after uncovering border control flaws | https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws
+  > A cybersecurity researcher accessed passport details belonging to OpenAI CEO Sam Altman, Bill Gates, Prince Harry and his wife Meghan Markle, along with…
+- 3.0 | news | 1 sources: Wired | 2026-12-11 | It’s Time for Nvidia to Grow Up—For Better or Worse | https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/
+  > Current and former employees described the multitrillion-dollar company as having messy and outdated internal processes.
+- 3.0 | news | 1 sources: TechCrunch | 2026-12-11 | Anthropic co-founder Tom Brown is giving kids a piece of the AI boom | https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/
+  > Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.
 
 ## science (141 stories)
 - 4.5 | journal | 1 sources: Nature | 2026-12-11 | ‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming | https://www.nature.com/articles/d41586-026-04061-4
@@ -214,16 +216,6 @@
   > Exoplanetary science has long been awaiting for key contributions to exoplanet demographics from high-precision astrometry with the Gaia mission. Leveraging 66 months of Gaia data utilized to produce the Data Release 4 (DR4) archive, we present a large catalogue of candidate exoplanets and illustrate some aspects of its impact in the field based on investigations of its information content,…
 - 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-11 | Characterization of the anisotropic dust activity of interstellar comet 3I/ATLAS | https://arxiv.org/abs/2612.16048
   > We constrain the activity geometry of the interstellar comet 3I/ATLAS by combining high-resolution Hubble Space Telescope imaging with multi-epoch Zwicky Transient Facility observations and forward dust-dynamical modeling. The isotropic models explored here fail to reproduce the observed sunward structure, which is better matched by anisotropic emission from a rotating nucleus. Under the adopted…
-
-## audio (18 stories)
-- 4.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-11 | SRDF: A Benchmark for Stereo Reconstruction Deepfake Detection | https://arxiv.org/abs/2612.17016
-  > Mono-to-stereo (M2S) systems can reconstruct spatial audio from genuine mono speech, creating a forensic threat in which speech content remains authentic while its spatial provenance is generatively altered. Existing audio deepfake benchmarks largely focus on monaural synthesis and overlook the authenticity of inter-channel spatial relationships. To address this gap, we introduce SRDF, a paired…
-- 3.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-11 | Residual Proposal Pursuit for Pre-Semantic Auditory Object Individuation of Music Mixtures | https://arxiv.org/abs/2612.16224
-  > Music source separation is commonly formulated as conditioned extraction, where descriptions or aligned references specify what to be recovered. This paradigm is powerful, but leaves a fundamental problem: how should a scene be organized before any of its components is named or described? We study this as pre-semantic auditory object individuation, the formation of coherent sound-producing units…
-- 3.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-11 | How to Train a Frontier LLM-based ASR Model | https://arxiv.org/abs/2612.15931
-  > Public Automatic Speech Recognition (ASR) leaderboards are dominated by systems that attach an acoustic encoder to a pre-trained large language model (LLM). These models' training stages mirror those of LLMs: pre-training, supervised fine-tuning (SFT), and reinforcement learning (RL). Yet progress in state-of-the-art (SoTA) ASR models is almost exclusively documented through technical reports…
-- 1.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-11 | ML Model to Identify Neurological, Respiratory, Voice, and Mood Disorders from Voice Signals | https://arxiv.org/abs/2612.15981
-  > Machine learning models offer advancements and streamlining of medical diagnose by providing a cost efficient, noninvasive way to detect and diagnose an individual for Neurological, Respiratory, Voice, and Mood Disorders. This study investigates whether a speech-based model can use acoustic biomarkers in such a way to detect and pre-screen speakers for broad clinical categories. We use the…
 
 ## music (93 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-11 | BangerLoops Chems - Afrobeats Loops | https://www.kvraudio.com/product/chems---afrobeats-loops-by-bangerloops?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42162
