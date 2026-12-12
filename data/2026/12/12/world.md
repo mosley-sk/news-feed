@@ -1,4 +1,4 @@
-# world — 2026-12-12 (Tokyo) — 123 items
+# world — 2026-12-12 (Tokyo) — 133 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-11 | Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power | https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss
@@ -48,11 +48,18 @@
 - news | Al Jazeera | 2026-12-11 | Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia | https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss
 - news | Al Jazeera | 2026-12-11 | Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire | https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss
 - news | Al Jazeera | 2026-12-11 | Outside Modi rally in Canada, Sikh protesters demand accountability | https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | At least one killed in shooting at Milwaukee Islamic centre | https://www.aljazeera.com/video/newsfeed/2026/12/11/at-least-one-killed-in-shooting-at-milwaukee-islamic-centre?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Scene inside mosque moments after Milwaukee shooter stopped | https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_moments-after-milwaukee-shooter-taken-down-_3-111226?traffic_source=rss
+- news | Al Jazeera | 2026-12-11 | Why some Sikhs say Modi isn’t welcome in Canada | https://www.aljazeera.com/video/newsfeed/2026/12/11/why-some-sikhs-say-modi-isnt-welcome-in-canada?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates | https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Somali military helicopter crash kills 13 | https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Police: Milwaukee shooting a ‘targeted attack on Muslim community’ | https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss
 - news | BBC World | 2026-12-11 | What to know about the new US ban on popular hemp products | https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-11 | God, drugs and rock 'n' roll - the true meaning of Don McLean's American Pie | https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-11 | Children allowed to keep gold jewellery worth €28,000 found in German woods | https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-11 | Harry, Meghan and ex-PMs' passports appear to have been exposed in breach | https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-11 | Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires | https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-12 | One person killed in 'targeted attack on Muslim community' at Milwaukee mosque | https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-11 | Myanmar genocide ruling exposes limits of international law | https://www.dw.com/en/myanmar-genocide-ruling-exposes-limits-of-international-law/a-80200070?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-11 | How strong is Hamas in Gaza after years of war? | https://www.dw.com/en/how-strong-is-hamas-in-gaza-after-years-of-war/a-80191879?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-11 | How Indian migration patterns are shaped by gender | https://www.dw.com/en/how-indian-migration-patterns-are-shaped-by-gender/a-80202034?maca=en-rss-en-world-4025-rdf
@@ -100,6 +107,8 @@
 - news | New York Times World | 2026-12-11 | India’s Prime Minister to Visit Canada and the U.S. | https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html
 - news | New York Times World | 2026-12-11 | Putin Says Trump Freed Russian State News Journalist Held by ICE | https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html
 - news | New York Times World | 2026-12-11 | Archaeologists Uncover Rare Details Inside Ancient Nubian Church | https://www.nytimes.com/2026/12/11/world/africa/ancient-church-sudan.html
+- news | New York Times World | 2026-12-11 | Here’s How the United States Is Ruling Venezuela | https://www.nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.html
+- news | New York Times World | 2026-12-12 | He Helped Topple Maduro. A Giant Oil Deal Was His Reward. | https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html
 - news | The Economist: The world this week | 2026-12-11 | Cover Story newsletter: How Putin’s war is wrecking Russia | https://www.economist.com/the-world-this-week/2026/12/11/cover-story-newsletter-how-putins-war-is-wrecking-russia
 - news | The Guardian World | 2026-12-11 | ‘Disgraceful’: Thames Water has spent £438m on fighting temporary nationalisation | https://www.theguardian.com/business/2026/dec/11/thames-water-fighting-temporary-nationalisation-legal-fees
 - news | The Guardian World | 2026-12-11 | Thomas Meaney leaves Granta after three and a half years as editor | https://www.theguardian.com/books/2026/dec/11/thomas-meaney-leaves-granta-after-three-and-a-half-years-as-editor
@@ -118,6 +127,7 @@
 - news | The Guardian World | 2026-12-11 | Ryanair data breach exposes details of half a million passengers | https://www.theguardian.com/business/2026/dec/11/ryanair-data-breach-exposes-details-of-half-a-million-passengers
 - news | The Guardian World | 2026-12-11 | A-level and GCSE exams could feature more multiple-choice questions | https://www.theguardian.com/education/2026/dec/11/a-level-gcse-exams-multiple-choice-questions
 - news | The Guardian World | 2026-12-11 | Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM | https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm
+- news | The Guardian World | 2026-12-12 | The key questions about Andy Burnham’s meetings with Manchester City officials | https://www.theguardian.com/politics/2026/dec/12/the-key-questions-about-andy-burnhams-meetings-with-manchester-city-officials
 - official | UN News | 2026-12-11 | Ukraine: WHO delivers trauma kits amid spike in casualties | https://news.un.org/feed/view/en/story/2026/12/1168984
 - official | UN News | 2026-12-11 | ‘The world can change’: Children take centre stage as UNICEF turns 80 | https://news.un.org/feed/view/en/story/2026/12/1168992
 - official | UN News | 2026-12-11 | World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack | https://news.un.org/feed/view/en/story/2026/12/1168993

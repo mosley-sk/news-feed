@@ -1,11 +1,11 @@
 # Candidates — 2026-12-12 (Tokyo) — last 24h
-# 1659 items collected, 1618 after mutes, 1502 distinct stories; top stories per section below.
+# 1650 items collected, 1611 after mutes, 1495 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (229 stories)
-- 13.0 | news | 9 sources: CNBC Top News; Al Jazeera; France 24; The Japan Times +5 | 2026-12-11 | Gadi Eisenkot becomes Israel’s prime minister, unseating Benjamin Netanyahu | https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu
+## world (224 stories)
+- 11.5 | news | 8 sources: CNBC Top News; Al Jazeera; France 24; BBC World +4 | 2026-12-11 | Gadi Eisenkot becomes Israel’s prime minister, unseating Benjamin Netanyahu | https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu
   > Gadi Eisenkot, a retired general, became Israel's new prime minister Thursday after winning a narrow confidence vote in parliament to form a new government, sending Benjamin Netanyahu into the opposition and disbanding the most nationalist government in Israeli history. Eisenkot told a sometimes raucous parliament he would “heal the wounds” at home and abroad after years of turmoil. He must lead…
   also: https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html https://www.aljazeera.com/video/newsfeed/2026/12/11/palestinians-in-gaza-sceptical-of-change-under-new-pm-eisenkot?traffic_source=rss
 - 9.0 | news,official | 3 sources: Medical Xpress; Al Jazeera; UN News | 2026-12-11 | DR Congo: Ebola cases top 13,000 as fighting hampers response | https://news.un.org/feed/view/en/story/2026/12/1168991
@@ -16,14 +16,15 @@
 - 4.5 | news | 2 sources: Al Jazeera; France 24 | 2026-12-11 | Nvidia's Huang pledges new safeguards to prevent chip smuggling to China | https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china
   > Nvidia chief Jensen Huang pledged Thursday to overhaul the company's supply chain to prevent advanced AI chips from reaching China illegally, as lawmakers scrutinised his relationship with a woman suspected of links to Chinese intelligence and questioned his handling of national security risks.
   also: https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss
+- 4.0 | news | 3 sources: New York Times World; Al Jazeera; Japan Today | 2026-12-11 | Modi arrives in Canada for first visit in a decade as protesters gather outside Toronto rally | https://japantoday.com/category/world/modi-arrives-in-canada-for-first-visit-in-a-decade-as-protesters-gather-outside-toronto-rally
+  > Indian Prime Minister Narendra Modi arrived in Toronto on Friday for his first official visit to Canada in more than a decade, as he and counterpart Mark Carney…
+  also: https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss
 - 4.0 | news | 1 sources: Al Jazeera | 2026-12-11 | Prince Harry, Meghan, Modi and Altman named in massive passport data leak | https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss
   > UK gov't investigating claims that flaws in immigration systems in six countries let hacker access passport details.
 - 4.0 | news | 1 sources: France 24 | 2026-12-11 | South Africa: Fate of refugees hangs in balance | https://www.france24.com/en/video/20261211-south-africa-fate-of-refugees-hangs-in-balance
   > A group of undocumented migrants in South Africa's Lindela Repatriation Centre await a key judgement from the Johannesburg High Court. Their hopes of being…
 - 4.0 | news | 1 sources: BBC World | 2026-12-11 | Harry, Meghan and ex-PMs' passports appear to have been exposed in breach | https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss
   > The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports…
-- 4.0 | news | 1 sources: France 24 | 2026-12-10 | Lisnard casts himself as ‘antidote to extremes’ in French presidential race | https://www.france24.com/en/europe/20261210-lisnard-casts-himself-as-antidote-to-extremes-in-french-presidential-race
-  > French presidential hopeful David Lisnard outlined his economic and immigration policies on Thursday, pledging to strip recently naturalised dual nationals of…
 - 4.0 | news | 1 sources: The Guardian World | 2026-12-11 | Cost of Palantir’s NHS data contract triples to £570m | https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office
   > National Audit Office also finds contract with AI data firm has produced £245m of benefits from a £241m cost The cost of Palantir’s controversial NHS medical…
 - 4.0 | news | 1 sources: The Guardian World | 2026-12-11 | ‘They moved the goalposts’: how UK earned settlement changes are putting lives on hold | https://www.theguardian.com/uk-news/2026/dec/11/uk-earned-settlement-lives-on-hold-limbo-immigration
@@ -33,10 +34,12 @@
 - 4.0 | news | 1 sources: The Guardian World | 2026-12-11 | Passport details of Blair, Johnson, Macron and royals including Harry and Meghan reportedly exposed in hack – UK politics live | https://www.theguardian.com/politics/live/2026/dec/11/world-leaders-passport-details-exposed-uk-politics-man-city-andy-burnham-latest-news-updates
   > A security researcher claims he discovered security flaws in immigration systems of six nations Hello and welcome to the UK politics live blog. The government…
 
-## japan (129 stories)
+## japan (131 stories)
 - 8.0 | news | 3 sources: Japan Today; Al Jazeera; CNBC Top News | 2026-12-11 | Nvidia stock boost from the return of Jensen Huang is short-lived and just about gone | https://japantoday.com/category/business/nvidia%27s-stock-bounce-fades-under-congressional-scrutiny-legal-risks
   > Nvidia's stock surged following Jensen Huang's surprise return as CEO, but those gains have vanished amid congressional scrutiny and warnings from the company about potential fines and legal…
   also: https://www.aljazeera.com/video/newsfeed/2026/12/11/us-lawmakers-blast-nvidia-ceo-after-classified-hearing?traffic_source=rss https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html
+- 6.0 | news | 1 sources: The Japan Times | 2026-12-11 | Yen hovers near levels strategists flag for intervention risks | https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/
+  > The currency fell 0.4% this week to trade at ¥161.39 against the dollar as of midday Friday trading in New York.
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-11 | Yen weakens and Nikkei 225 falls after U.S. rate increase | https://www.japantimes.co.jp/business/2026/12/11/markets/yen-nikkei-markets/
   > Japanese authorities verbally intervened with statements that suggested real intervention is always an option.
 - 5.5 | news | 2 sources: Japan Today; The Japan Times | 2026-12-11 | Food consumption tax cut bill voted down by upper house panel | https://japantoday.com/category/politics/update1-japan-food-consumption-tax-cut-bill-voted-down-by-upper-house-panel
@@ -45,23 +48,18 @@
 - 5.5 | news | 2 sources: Japan Today; The Japan Times | 2026-12-11 | Nagoya court awards damages in lawsuit over detained Sri Lankan woman’s death | https://www.japantimes.co.jp/news/2026/12/11/japan/crime-legal/sri-lankan-detainee-death-ruling/
   > The plaintiffs' lawyer said it was the first time the government was found responsible for causing a death at an immigration detention center.
   also: https://japantoday.com/category/crime/Nagoya-court-orders-gov%27t-to-pay-damages-over-death-of-detained-Sri-Lankan
+- 5.0 | news | 1 sources: Nikkei Asia |  | US battery probe poses new tariff threat for China and Asian suppliers | https://asia.nikkei.com/economy/trade-war/trump-tariffs/us-battery-probe-poses-new-tariff-threat-for-china-and-asian-suppliers
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-10 | (Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases | https://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-08 | Warning against Scams Using the Bank of Japan's Name | https://www.boj.or.jp/en/about/organization/notice/index.htm
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-06 | Monetary Base and the Bank of Japan's Transactions (Nov.) | https://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf
   also: https://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf https://www.boj.or.jp/en/statistics/boj/other/mb/mb.htm
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-06 | Market Operations by the Bank of Japan (Nov.) | https://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx
   also: https://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx
-- 5.0 | official | 1 sources: Bank of Japan | 2026-12-02 | Sources of Changes in Current Account Balances (Projections for Dec.) | https://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx
-  also: https://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx
-- 5.0 | official | 1 sources: Bank of Japan | 2026-12-02 | Japanese Government Bonds Held by the Bank of Japan | https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx
-  also: https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261120.xlsx https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261110.xlsx
 
-## markets (113 stories)
+## markets (107 stories)
 - 6.0 | news | 3 sources: CNBC Top News; MarketWatch Top Stories; Techmeme | 2026-12-11 | Anthropic co-founder and Chief Compute Officer Tom Brown says he and his wife will give their personal Anthropic shares to ~20M US children via Trump Accounts (Axios) | https://www.techmeme.com/261211/p25#a261211p25
   > Axios : Anthropic co-founder and Chief Compute Officer Tom Brown says he and his wife will give their personal Anthropic shares to ~20M US children via Trump Accounts — Anthropic co-founder and chief compute officer Tom Brown and his wife will gift their personal Anthropic shares to some 20 million American children via Trump Accounts.
   also: https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html https://www.marketwatch.com/story/millions-of-anthropic-shares-are-set-to-land-in-trump-accounts-following-spacexs-lead-d9a58258?mod=mw_rss_topstories
-- 5.0 | news | 1 sources: CNBC Top News | 2026-12-10 | White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing | https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html
-  > Newly obtained correspondence shows the White House refusing to provide Fed Governor Lisa Cook with relevant evidence ahead of her Monday hearing.
 - 4.5 | news | 2 sources: CNBC Top News; Japan Today | 2026-12-11 | Putin agrees to holiday ceasefire in Ukraine | https://japantoday.com/category/world/russia%27s-putin-agrees-to-a-holiday-ceasefire-in-ukraine
   > Russian President Vladimir Putin has agreed to a ceasefire in the war with Ukraine over the New Year and ‌Orthodox Christmas in early January, U.S. President Donald Trump said on…
   also: https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html
@@ -78,8 +76,10 @@
   > Truth Social’s parent company on Monday will hold a shareholder vote on a merger with a nuclear-fusion company.
 - 3.0 | news | 1 sources: WSJ Markets | 2026-12-11 | A Fraudster Used Insurance Agents to Sell a $50 Million Ponzi Scheme | https://www.wsj.com/finance/investing/a-fraudster-used-insurance-agents-to-sell-a-50-million-ponzi-scheme-cb032801?mod=rss_markets_main
   > Investment scams often rely on the trust salespeople build up with their neighbors.
+- 3.0 | news | 1 sources: CNBC Top News | 2026-12-11 | The S&P 500 just had its worst day of 2026 by one measure. What it means for investors | https://www.cnbc.com/2026/12/11/sp-500-market-breadth-selloff.html
+  > Just 29 S&P 500 stocks were left in positive territory after Thursday's massive rout.
 
-## tech (218 stories)
+## tech (219 stories)
 - 7.0 | news | 3 sources: The Verge; Variety; Al Jazeera | 2026-12-11 | Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’ | https://variety.com/2026/gaming/news/xbox-responds-big-walk-boycott-game-awards-1236972256/
   > Xbox owner Microsoft has responded to a call for a boycott against the company, which was made by a developer behind hit indie game “Big Walk” during an acceptance speech at The Game Awards Thursday. “We respect the right of creators and players to express their views,” a Microsoft spokesperson said in a statement to […]
   also: https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards https://www.aljazeera.com/video/newsfeed/2026/12/11/free-palestine-gaming-award-winner-calls-for-xbox-boycott?traffic_source=rss
@@ -90,13 +90,15 @@
 - 4.5 | news | 2 sources: The Verge; Techmeme | 2026-12-11 | OpenAI says GPT-6.3 Astra can natively process audio and video together instead of as still images and transcripts, making video faster and cheaper to analyze (Emma Roth/The Verge) | https://www.techmeme.com/261211/p21#a261211p21
   > Emma Roth / The Verge : OpenAI says GPT-6.3 Astra can natively process audio and video together instead of as still images and transcripts, making video faster and cheaper to analyze — OpenAI's latest flagship AI model processes audio and video together instead of as still images and text transcripts to have more information about what is happening.
   also: https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra
-- 4.5 | news | 2 sources: Wired; Al Jazeera | 2026-12-11 | The Nvidia Scandal Is Derailing the Debate Over US Chip Controls on China | https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/
-  > Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.
-  also: https://www.aljazeera.com/opinions/2026/12/11/us-chip-controls-are-alienating-allies-rather-than-containing-china?traffic_source=rss
+- 4.5 | news | 2 sources: Techmeme; Hacker News (200+ points) | 2026-12-11 | Artificial Analysis says GPT-6.3 Astra ranks second on its Intelligence Index, a single point behind Claude Fable 5.2 at ~4x lower cost per task (Artificial Analysis) | https://www.techmeme.com/261211/p28#a261211p28
+  > Artificial Analysis : Artificial Analysis says GPT-6.3 Astra ranks second on its Intelligence Index, a single point behind Claude Fable 5.2 at ~4x lower cost per task — OpenAI's GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index, 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task
+  also: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence
 - 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-11 | Modular Information Contracts for Robotic Construction Tasks | https://arxiv.org/abs/2612.16512
   > Integrating heterogeneous robots into construction workflows requires connecting construction information with robot-specific capabilities, tasks, and…
 - 4.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-11 | Compromising Global Passport, Visa and Immigration Systems | https://eaton-works.com/2026/12/10/god-mode-at-the-border/
   > Article URL: https://eaton-works.com/2026/12/10/god-mode-at-the-border/ Comments URL: https://news.ycombinator.com/item?id=50850084 Points: 222 # Comments: 70
+- 4.0 | blog | 1 sources: Simon Willison | 2026-12-11 | Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) | https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/
+  > Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to…
 - 4.0 | news | 1 sources: Techmeme | 2026-12-11 | The UK is investigating a passport data breach after flaws in immigration systems across six countries exposed records linked to Sam Altman and millions more (Reuters) | https://www.techmeme.com/261211/p5#a261211p5
   > Reuters : The UK is investigating a passport data breach after flaws in immigration systems across six countries exposed records linked to Sam Altman and…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-11 | OOD-Aware Joint Prediction and Planning for Autonomous Driving with Contrastive Learning and Reconstruction-Based Filtering | https://arxiv.org/abs/2612.15629
@@ -109,8 +111,6 @@
   > Embodied agents operating in open-world environments require lifelong learning capabilities to accumulate knowledge and accomplish a stream of diverse tasks…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-11 | Equations, Not Networks: LLM-Written Robot Models for Data-Efficient Control from One Video | https://arxiv.org/abs/2612.16265
   > Robot controllers are typically trained either in a high-fidelity physics simulator or through extensive online interaction with the physical system. We…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-11 | Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent | https://arxiv.org/abs/2612.16356
-  > Robot-use agents (RUAs) let general-purpose vision-language models (VLMs) operate physical robots. Many RUAs express motion through tool calls or generate…
 
 ## science (142 stories)
 - 5.5 | news | 4 sources: Phys.org; Mashable; Al Jazeera; Japan Today | 2026-12-11 | Baby monkey Punch, global internet sensation, dies in Japan | https://japantoday.com/category/national/baby-monkey-punch-global-internet-sensation-dies-in-japan
@@ -225,7 +225,7 @@
 - 1.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-11 | ML Model to Identify Neurological, Respiratory, Voice, and Mood Disorders from Voice Signals | https://arxiv.org/abs/2612.15981
   > Machine learning models offer advancements and streamlining of medical diagnose by providing a cost efficient, noninvasive way to detect and diagnose an individual for Neurological, Respiratory, Voice, and Mood Disorders. This study investigates whether a speech-based model can use acoustic biomarkers in such a way to detect and pre-screen speakers for broad clinical categories. We use the…
 
-## music (94 stories)
+## music (95 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-11 | BangerLoops Chems - Afrobeats Loops | https://www.kvraudio.com/product/chems---afrobeats-loops-by-bangerloops?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42162
   > Chems - Afrobeats Loops is a 240+ file, 100% royalty-free Afrobeats and Afro-fusion sample pack from BangerLoops. Mixed, EQ'd, and ready to drag-and-drop or customize in any DAW, Chems delivers guitars, brass, keys, groovy drums, percussion, and atmospheric vocals & harmonies for modern Afrobeats and Afro-Pop production. What's Included (240+ Files): - 140x WAV Loops (melodies, guitars, brass,…
 - 6.0 | news | 1 sources: KVR Audio effects news | 2026-12-10 | ivoschi updates MidiBro 2 to v2.3 - AI assistant control via MCP | https://www.kvraudio.com/news/ivoschi-updates-midibro-2-to-v2-3---ai-assistant-control-via-mcp-70504?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70504

@@ -1,4 +1,4 @@
-# japan — 2026-12-12 (Tokyo) — 42 items
+# japan — 2026-12-12 (Tokyo) — 50 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-11 | Trump invites Israel's Eisenkot to the White House as both sides seek to mend ties | https://japantoday.com/category/world/world-leaders-congratulate-israel%E2%80%99s-new-prime-minister-as-challenges-loom-on-his-first-day-in-office
@@ -28,6 +28,7 @@
 - news | Japan Today | 2026-12-11 | Japan not liable for accidents in U.S. nuclear project it finances, trade minister says | https://japantoday.com/category/politics/japan-not-liable-for-accidents-in-us-nuclear-project-it-finances-trade-minister-says
 - news | Japan Today | 2026-12-11 | Putin agrees to holiday ceasefire in Ukraine | https://japantoday.com/category/world/russia%27s-putin-agrees-to-a-holiday-ceasefire-in-ukraine
 - news | Japan Today | 2026-12-11 | Two dead as gunman opens fire at Milwaukee Islamic center | https://japantoday.com/category/world/two-dead-as-gunman-opens-fire-at-milwaukee-islamic-center-media-reports-say
+- news | Japan Today | 2026-12-11 | Modi arrives in Canada for first visit in a decade as protesters gather outside Toronto rally | https://japantoday.com/category/world/modi-arrives-in-canada-for-first-visit-in-a-decade-as-protesters-gather-outside-toronto-rally
 - news | Nikkei Asia |  | Japan ramps 5-year defense budget to $413bn under dual US, China pressure | https://asia.nikkei.com/politics/defense/japan-ramps-5-year-defense-budget-to-413bn-under-dual-us-china-pressure
 - news | Nikkei Asia |  | Japan Tobacco seeks to buy Imperial Brands with Marlboro owner Altria | https://asia.nikkei.com/business/business-deals/japan-tobacco-seeks-to-buy-imperial-brands-with-marlboro-owner-altria
 - news | Nikkei Asia |  | Chinese demand for Tokyo condos drops on tougher Japan visa rules | https://asia.nikkei.com/business/markets/property/chinese-demand-for-tokyo-condos-drops-on-tougher-japan-visa-rules
@@ -40,6 +41,13 @@
 - news | Nikkei Asia |  | China's industrial edge blocks Southeast Asia's growth path | https://asia.nikkei.com/spotlight/big-in-asia/china-s-industrial-edge-blocks-southeast-asia-s-growth-path
 - news | Nikkei Asia |  | Japan's social support for foreigners lags as rules tighten | https://asia.nikkei.com/spotlight/japan-immigration/japan-s-social-support-for-foreigners-lags-as-rules-tighten
 - news | Nikkei Asia |  | Okinawa's Junglia theme park to offer annual pass to boost attendance | https://asia.nikkei.com/business/travel-leisure/okinawa-s-junglia-theme-park-to-offer-annual-pass-to-boost-attendance
+- news | Nikkei Asia |  | Five day trips from Kyoto to escape the crowds | https://asia.nikkei.com/life-arts/life/destinations/five-day-trips-from-kyoto-to-escape-the-crowds
+- news | Nikkei Asia |  | US battery probe poses new tariff threat for China and Asian suppliers | https://asia.nikkei.com/economy/trade-war/trump-tariffs/us-battery-probe-poses-new-tariff-threat-for-china-and-asian-suppliers
 - news | The Japan Times | 2026-12-11 | ‘Grand Theft Auto VI’ caps record-breaking run with top Game Awards win | https://www.japantimes.co.jp/culture/2026/12/12/entertainment-news/game-awards-gta6/
 - news | The Japan Times | 2026-12-11 | Even in active Japan, sitting is costing the country billions | https://www.japantimes.co.jp/life/2026/12/12/lifestyle/sitting-health-sedentary-lifestyle-effects-japan/
 - news | The Japan Times | 2026-12-11 | In Japan, the wrapping is as important as the gift itself | https://www.japantimes.co.jp/life/2026/12/12/lifestyle/gift-wrapping-japan-presents-christmas-shopping-furoshiki/
+- news | The Japan Times | 2026-12-11 | Yen hovers near levels strategists flag for intervention risks | https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/
+- news | The Japan Times | 2026-12-12 | Ilia Malinin lands highest-scoring element in history en route to Grand Prix Final title | https://www.japantimes.co.jp/sports/2026/12/12/more-sports/ilia-malinin-grand-prix-final/
+- news | The Japan Times | 2026-12-12 | World’s oldest person Ethel Caterham dies at 117 | https://www.japantimes.co.jp/news/2026/12/12/world/science-health/worlds-oldest-person-dies/
+- news | The Japan Times | 2026-12-12 | France to exhume remains of William the Conqueror in 2027 | https://www.japantimes.co.jp/news/2026/12/12/world/science-health/france-exhume-william-the-conqueror/
+- news | The Japan Times | 2026-12-12 | Nearly 1,500 migrants sent back by Malaysia arrive in Myanmar | https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/migrants-malaysia-myanmar/

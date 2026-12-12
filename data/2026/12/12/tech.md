@@ -1,4 +1,4 @@
-# tech — 2026-12-12 (Tokyo) — 103 items
+# tech — 2026-12-12 (Tokyo) — 114 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-11 | Podcast: The New Apple Watch Will Record Everyone, All the Time | https://www.404media.co/podcast-the-new-apple-watch-will-record-everyone-all-the-time/
@@ -33,11 +33,15 @@
 - news | Hacker News (200+ points) | 2026-12-11 | Jank is being renamed to ClojureNative | https://jank-lang.org/blog/2026-12-11-clojurenative/
 - news | Hacker News (200+ points) | 2026-12-11 | GPT-6.3 Astra | https://openai.com/index/introducing-gpt-6-3-astra/
 - news | Hacker News (200+ points) | 2026-12-11 | IBM banning communications about HashiCorp incident | https://twitter.com/GergelyOrosz/status/2131474363119800642
+- news | Hacker News (200+ points) | 2026-12-11 | GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task | https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence
 - news | IEEE Spectrum | 2026-12-11 | Humans Have Rights. Machines Do Not | https://spectrum.ieee.org/human-vs-machine-rights
 - news | IEEE Spectrum | 2026-12-11 | A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom | https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria
 - news | MIT Technology Review | 2026-12-11 | Why dim software factories are the way forward | https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/
 - blog | OpenAI news | 2026-12-11 | How Mozilla used GPT-6 Cyber to find 146 Firefox bugs | https://openai.com/business/customer-stories/mozilla-firefox-security
 - blog | OpenAI news | 2026-12-11 | Introducing GPT‑6.3 Astra | https://openai.com/index/introducing-gpt-6-3-astra
+- blog | Simon Willison | 2026-12-11 | datasette-graphql 3.2a0 | https://simonwillison.net/2026/Dec/11/datasette-graphql/
+- blog | Simon Willison | 2026-12-11 | GPT-6.3 Astra | https://simonwillison.net/2026/Dec/11/gpt-63-astra/
+- blog | Simon Willison | 2026-12-11 | Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) | https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/
 - news | TechCrunch | 2026-12-10 | StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4 | https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/
 - news | TechCrunch | 2026-12-11 | Jensen Huang had another bad day in Congress | https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/
 - news | TechCrunch | 2026-12-11 | Sex, drugs, and security clearances: The trouble with nationalizing AI | https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/
@@ -45,6 +49,7 @@
 - news | TechCrunch | 2026-12-11 | Threads gets its own version of Instagram’s ‘Close Friends’ | https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/
 - news | TechCrunch | 2026-12-11 | Anthropic co-founder Tom Brown is giving kids a piece of the AI boom | https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/
 - news | TechCrunch | 2026-12-11 | SpaceX is building a 64-foot wall around its data center. Will it stop complaints? | https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/
+- news | TechCrunch | 2026-12-12 | Zoox co-founder’s newest project is a shape-shifting delivery robot | https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/
 - news | Techmeme | 2026-12-11 | The FDIC approves a final rule implementing the GENIUS Act, creating a pathway for agency-supervised banks to issue payment stablecoins through subsidiaries (Danny Park/The Block) | https://www.techmeme.com/261211/p10#a261211p10
 - news | Techmeme | 2026-12-11 | Volkswagen plans to develop custom chips to power functions like driver assistance, turning a factory in Dresden, Germany into a semiconductor research hub (William Wilkes/Bloomberg) | https://www.techmeme.com/261211/p11#a261211p11
 - news | Techmeme | 2026-12-11 | Anthropic's Risk Report update: misalignment risk is still "low" but has risen as its more capable "Model 7" is harder to assess, AI R&D risk is now "uncertain" (Anthropic) | https://www.techmeme.com/261211/p12#a261211p12
@@ -72,6 +77,11 @@
 - news | Techmeme | 2026-12-11 | Source: Howard Lutnick privately told senators to blame Scott Bessent for oversight lapses that let Nvidia chips reach China, ahead of next week's hearing (Wall Street Journal) | https://www.techmeme.com/261211/p34#a261211p34
 - news | Techmeme | 2026-12-11 | Maryland Governor Wes Moore declares a state of emergency, saying a "coordinated, AI driven" cyberattack had caused outages in its unemployment benefits system (New York Times) | https://www.techmeme.com/261211/p35#a261211p35
 - news | Techmeme | 2026-12-11 | Source: the White House is reviewing a plan for tech companies to fund an independent institute that would set AI safety standards and assess company practices (John Hewitt Jones/Politico) | https://www.techmeme.com/261211/p36#a261211p36
+- news | Techmeme | 2026-12-11 | DHS inspector general finds CISA didn't do required testing on tools that it made available to 96 federal agencies, potentially leaving systems vulnerable (Lindsey Wilkinson/FedScoop) | https://www.techmeme.com/261211/p37#a261211p37
+- news | Techmeme | 2026-12-11 | Leaked financials: OpenAI trailed Q4 revenue targets in nearly every segment in November and was behind on a Q4 revenue goal for its business product by 42% (Wall Street Journal) | https://www.techmeme.com/261211/p38#a261211p38
+- news | Techmeme | 2026-12-12 | Trump signs a memorandum directing federal agencies to use AI to bolster cybersecurity and the NSC to improve the government's approach to incident response (Eric Geller/Cybersecurity Dive) | https://www.techmeme.com/261211/p39#a261211p39
+- news | Techmeme | 2026-12-12 | OpenAI says it will not reveal its hardware device in 2026 as initially planned, delaying the first look until 2027 (Emily Forlini/Fortune) | https://www.techmeme.com/261211/p40#a261211p40
+- news | Techmeme | 2026-12-12 | Sources: top Commerce Department officials say Jensen Huang's clout with Trump led the agency to slow export control probes involving China (Josh Boswell/CBS News) | https://www.techmeme.com/261211/p41#a261211p41
 - news | The Register | 2026-12-11 | VIP passports exposed by Swiss cheese border security | https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083
 - news | The Register | 2026-12-11 | ShinyHunters FBI data raid affected 100,000+ people, congressman reveals | https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143
 - news | The Register | 2026-12-11 | Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle | https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033
@@ -100,6 +110,7 @@
 - news | The Verge | 2026-12-11 | Resident Evil Requiem is half off for the first time for a few more hours | https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox
 - news | The Verge | 2026-12-11 | Matic is making a robot with arms | https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser
 - news | The Verge | 2026-12-11 | The best microSD Express card for the Switch 2 is the cheapest one you can find | https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy
+- news | The Verge | 2026-12-11 | Google’s SynthID Detector is checking for C2PA metadata now | https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video
 - news | Wired | 2026-12-11 | Aura’s Holiday Sale (2026): A Perfect Last-Minute Gift | https://www.wired.com/story/aura-frames-holiday-sale-12-2026/
 - news | Wired | 2026-12-11 | It’s Time for Nvidia to Grow Up—For Better or Worse | https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/
 - news | Wired | 2026-12-11 | What Counts As a Measles Death? | https://www.wired.com/story/what-counts-as-a-measles-death/

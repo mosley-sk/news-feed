@@ -1,4 +1,4 @@
-# markets — 2026-12-12 (Tokyo) — 64 items
+# markets — 2026-12-12 (Tokyo) — 65 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-11-21 | Inside California’s modern-day gold rush, where miners can bring in millions | https://www.cnbc.com/california-mining-modern-gold-rush/
@@ -57,6 +57,7 @@
 - news | MarketWatch Top Stories | 2026-12-11 | Is the money in my 401(k) safe? What to know as Principal Financial locks people out of their retirement accounts. | https://www.marketwatch.com/story/is-the-money-in-my-401-k-safe-what-to-know-as-principal-financial-locks-people-out-of-their-retirement-accounts-2af5770d?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-11 | The 10-year Treasury yield is falling fast in December as investors flip between relief and fear | https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-11 | 19 stocks that were up at least 5% as the S&P 500 sank this week | https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-12 | Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff | https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-11 | A Fraudster Used Insurance Agents to Sell a $50 Million Ponzi Scheme | https://www.wsj.com/finance/investing/a-fraudster-used-insurance-agents-to-sell-a-50-million-ponzi-scheme-cb032801?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-11 | Natural Gas Pushes Over $4/mmBtu Ahead of January | https://www.wsj.com/finance/commodities-futures/natural-gas-pushes-over-4-mmbtu-ahead-of-january-c86224cc?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-11 | Tokenization Takes Center Stage in Abu Dhabi Amid Crypto Turmoil | https://www.wsj.com/finance/currencies/tokenization-takes-center-stage-in-abu-dhabi-amid-crypto-turmoil-306e96a4?mod=rss_markets_main
