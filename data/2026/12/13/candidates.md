@@ -1,13 +1,16 @@
 # Candidates — 2026-12-13 (Tokyo) — last 24h
-# 763 items collected, 743 after mutes, 662 distinct stories; top stories per section below.
+# 740 items collected, 720 after mutes, 641 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (154 stories)
-- 8.5 | news | 6 sources: The Guardian World; France 24; DW World; BBC World +2 | 2026-12-12 | Catalan separatist leader returns to Spain after nine years in exile | https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile
+## world (160 stories)
+- 8.5 | news | 6 sources: The Guardian World; France 24; Al Jazeera; DW World +2 | 2026-12-12 | Catalan separatist leader returns to Spain after nine years in exile | https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile
   > Carles Puigdemont reiterates call for an independent Catalonia as he is greeted by thousands of supporters Carles Puigdemont, who was the leader of Catalonia’s failed attempt at independence in 2017, returned to Spain after nine years in exilereiterating his call for an independent Catalonia. Puigdemont had been given amnesty and was greeted on Saturday by thousands of supporters waving Catalan…
-  also: https://www.france24.com/en/tv-shows/spotlight/20261212-the-return-of-the-spanish-separatist https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-world-4025-rdf
+  also: https://www.france24.com/en/tv-shows/spotlight/20261212-the-return-of-the-spanish-separatist https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return?traffic_source=rss
+- 6.0 | news | 3 sources: The Guardian World; Japan Today; Al Jazeera | 2026-12-12 | Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports | https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia
+  > US president reportedly questions Ukrainian president’s commitment to ending war Russia is waging in his country Donald Trump’s turbulent relationship with Volodymyr ⁠Zelenskyy has again hit trouble, with the US president reportedly raising his voice at his Ukrainian counterpart and questioning whether he was committed to ending the war being waged by Russia in his country. In a tense 50-minute…
+  also: https://japantoday.com/category/world/trump-urges-zelenskiy-to-go-to-moscow-for-peace-talks-ft-reports https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss
 - 6.0 | news | 1 sources: France 24 | 2026-12-12 | EU agrees 22nd sanctions package against Russia, targeting athletes and shipping | https://www.france24.com/en/eu-agrees-22nd-sanctions-package-against-russia-targeting-athletes-and-shipping
   > The EU has reached a preliminary agreement on its 22nd package of sanctions against Russia. The proposed measures include visa bans on Russian combatants, as well as restrictions preventing Russian athletes and cultural officials from representing the country internationally. EU foreign ministers still need to formally approve the package on Monday before it can come into force. Peter O’Brien has…
 - 5.5 | news | 4 sources: Al Jazeera; The Guardian World; France 24; BBC World | 2026-12-12 | Gaza baby saved by C-section after Israeli airstrike kills mother | https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother
@@ -17,7 +20,7 @@
   > The Republican-led ⁠US Senate passed legislation late Friday to avert a holiday-season government shutdown just hours before a midnight deadline. While Democrats failed to include restrictions on military funding for the Iran war, the bill, which will be signed into law by President Donald Trump, keep most federal agencies funded until March 19.
   also: https://www.japantimes.co.jp/news/2026/12/12/world/politics/us-congress-funding-bill-passes-shutdown/ https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss
 - 4.5 | news | 2 sources: The Guardian World; Al Jazeera | 2026-12-12 | UK’s nuclear agency forced to suspend operations after cybersecurity breach | https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach
-  > UK Atomic Energy Authority confirmed incident on Friday, but it is yet to disclose cause or potential perpetrator The UK’s nuclear research agency has confirmed a cybersecurity breach, the latest in a spate of cyber-attacks on government, political and company systems. The UK Atomic Energy Authority discovered a breach earlier this week, forcing it to suspend a range of its operations. The…
+  > UK Atomic Energy Authority confirmed incident on Friday, but it is yet to disclose cause or potential perpetrator The UK’s nuclear research agency has…
   also: https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss
 - 4.5 | news | 2 sources: Al Jazeera; France 24 | 2026-12-12 | What we know: The Serbian factory blast devastating an entire town | https://www.france24.com/en/europe/20261212-what-we-know-the-serbian-factory-blast-devastating-an-entire-town
   > A massive blast in a southwest suburb of Serbia's capital Belgrade rocked an explosives factory on Saturday, devastating a nearby small town. A preliminary…
@@ -25,48 +28,43 @@
 - 4.5 | news | 2 sources: BBC World; France 24 | 2026-12-12 | Huge blast at a Serbian explosives factory causes fatalities and injures hundreds | https://www.france24.com/en/video/20261212-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds
   > A huge blast early Saturday at an explosives factory near the Serbian capital Belgrade caused fatalities, injured hundreds, damaged houses and forced the…
   also: https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations
-- 4.5 | news | 2 sources: The Guardian World; Japan Today | 2026-12-12 | Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports | https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia
-  > US president reportedly questions Ukrainian president’s commitment to ending war Russia is waging in his country Donald Trump’s turbulent relationship with…
-  also: https://japantoday.com/category/world/trump-urges-zelenskiy-to-go-to-moscow-for-peace-talks-ft-reports
+- 4.5 | news | 2 sources: Al Jazeera; The Japan Times | 2026-12-11 | Russia’s Putin agrees to a holiday ceasefire in Ukraine | https://www.japantimes.co.jp/news/2026/12/12/world/russia-putin-holiday-ceasefire-ukraine/
+  > The ceasefire, with details yet to be finalized, is set to take place over the New Year and Orthodox Christmas in early January.
+  also: https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss
+- 4.0 | news | 3 sources: Al Jazeera; Japan Today; CNBC Top News | 2026-12-12 | Trump signs bill to avert government shutdown | https://japantoday.com/category/world/trump-signs-bill-to-avert-government-shutdown
+  > U.S. President Donald Trump has signed a measure to ‌head off a damaging government shutdown, the White House said on Saturday. The US Senate voted 82-14 on…
+  also: https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html
 - 4.0 | news | 1 sources: BBC World | 2026-12-11 | Harry, Meghan and ex-PMs' passports appear to have been exposed in breach | https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss
   > The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports…
 - 4.0 | official | 1 sources: UN News | 2026-12-11 | DR Congo: Ebola cases top 13,000 as fighting hampers response | https://news.un.org/feed/view/en/story/2026/12/1168991
   > Fighting and artillery fire near a displacement camp in the eastern Democratic Republic of the Congo (DRC) are hampering efforts to contain an Ebola outbreak…
-- 4.0 | news | 3 sources: New York Times World; France 24; DW World | 2026-12-12 | Narendra Modi to meet Carney on Saturday | https://www.france24.com/en/narendra-modi-to-meet-carney-on-saturday
-  > Indian Prime Minister Narendra Modi has hailed a new chapter in relations with Canada, following years of diplomatic tensions. Modi arrived in Toronto on…
-  also: https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203?maca=en-rss-en-world-4025-rdf
-- 4.0 | news | 1 sources: BBC World | 2026-12-11 | Eritrea threatens UK with 'reciprocal measures' over visa ban | https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss
-  > The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.
 
-## japan (76 stories)
-- 7.5 | news | 4 sources: Japan Today; Al Jazeera; The Japan Times; France 24 | 2026-12-12 | Putin agrees to holiday ceasefire | https://www.france24.com/en/putin-agrees-to-holiday-ceasefire
-  > Ukraine says it is ready for a ceasefire over Christmas and the New Year, although Kyiv and Moscow have yet to agree on the exact dates. French President Emmanuel Macron is urging Donald Trump to invite Volodymyr Zelensky to next week’s G20 summit in Miami, hoping the meeting could pave the way for a truce. Jack Pownall has more.
-  also: https://japantoday.com/category/world/russia%27s-putin-agrees-to-a-holiday-ceasefire-in-ukraine https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss
+## japan (52 stories)
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-11 | Yen hovers near levels strategists flag for intervention risks | https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/
   > The currency fell 0.4% this week to trade at ¥161.39 against the dollar as of midday Friday trading in New York.
 - 5.0 | news | 1 sources: Nikkei Asia |  | US battery probe poses new tariff threat for China and Asian suppliers | https://asia.nikkei.com/economy/trade-war/trump-tariffs/us-battery-probe-poses-new-tariff-threat-for-china-and-asian-suppliers
-- 4.0 | news | 1 sources: Japan Today | 2026-12-11 | Japan sets record ¥66.3 tril defense plan as U.S. presses allies for more | https://japantoday.com/category/politics/japan-sets-410-billion-defence-plan-as-us-presses-allies-for-more1
-  > Japan on Friday said it will spend 66.3 trillion yen on its military over the next five ‌years, up 54% from the previous plan but short of the…
-- 4.0 | news | 1 sources: Japan Today | 2026-12-11 | Food consumption tax cut bill voted down by upper house panel | https://japantoday.com/category/politics/update1-japan-food-consumption-tax-cut-bill-voted-down-by-upper-house-panel
-  > A Japanese Senate committee on Friday rejected a bill to temporarily cut the consumption tax on food and introduce income-based cash benefits for workers. The ruling Liberal Democratic…
-- 4.0 | news | 1 sources: Japan Today | 2026-12-11 | Japan not liable for accidents in U.S. nuclear project it finances, trade minister says | https://japantoday.com/category/politics/japan-not-liable-for-accidents-in-us-nuclear-project-it-finances-trade-minister-says
-  > Japan does not expect ‌to bear liability if an accident occurs at a small modular nuclear reactor (SMR) project financed under ‌its $550 billion U.S.…
-- 4.0 | news | 1 sources: Japan Today | 2026-12-11 | Nagoya court orders gov't to pay damages over death of detained Sri Lankan | https://japantoday.com/category/crime/Nagoya-court-orders-gov%27t-to-pay-damages-over-death-of-detained-Sri-Lankan
-  > A Japanese court on Friday ordered the government to pay 26 million yen in damages to the family of a Sri Lankan woman over her death at a…
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-11 | Hacker says he posted documents of world leaders in immigration system breach | https://www.japantimes.co.jp/news/2026/12/12/world/hacker-world-leaders-breach/
   > The claims land as warnings grow worldwide about cybersecurity risks as advances in AI reveal vulnerabilities in online systems.
 - 3.0 | news | 1 sources: Japan Today | 2026-12-12 | N Korea denounces Japan's recent deployment of long-range missiles | https://japantoday.com/category/politics/update1-n.-korea-denounces-japan%27s-recent-deployment-of-long-range-missiles
-  > North Korea on Saturday denounced Japan's recent deployment of a long-range missile system in Hokkaido, claiming the country's "neo-militarists' moves" to…
+  > North Korea on Saturday denounced Japan's recent deployment of a long-range missile system in Hokkaido, claiming the country's "neo-militarists' moves" to enhance its preemptive attack capabilities have had…
 - 3.0 | news | 1 sources: Japan Today | 2026-12-12 | BTS, Bruno Mars and The Weeknd had the highest-grossing tours in 2026: See the top 10 | https://japantoday.com/category/entertainment/bts-bruno-mars-and-the-weeknd-had-the-highest-grossing-tours-in-2026-see-the-top-10
-  > Who had the biggest tours in 2026? The results might surprise you — but they shouldn't. According to Pollstar, who shared their top 10 highest-grossing tours…
+  > Who had the biggest tours in 2026? The results might surprise you — but they shouldn't. According to Pollstar, who shared their top 10 highest-grossing tours of 2026…
+- 3.0 | news | 1 sources: Nikkei Asia |  | US-China AI safety talks falter under fresh chip export curbs | https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs
+- 2.5 | news | 2 sources: Japan Today; The Japan Times | 2026-12-12 | Mao Shimada captures gold at Grand Prix Final as Japan sweeps podium | https://www.japantimes.co.jp/sports/2026/12/13/more-sports/shimada-wins-grand-prix-final/
+  > Expectations had been high for the four-time junior world champion, skating in her first senior Grand Prix Final, and she rose to the occasion — closing out…
+  also: https://japantoday.com/category/sports/teen-skater-mao-shimada-dazzles-to-win-grand-prix-final-as-japan-sweeps-podium
+- 2.5 | news | 2 sources: The Japan Times; New York Times World | 2026-12-12 | Ethel Caterham, World’s Oldest Person, Dies at 117 | https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html
+  > Ms. Caterham was the first British person to reach 117 years old. She was the last person to have lived under King Edward VII, the eldest son of Queen Victoria.
+  also: https://www.japantimes.co.jp/news/2026/12/12/world/science-health/worlds-oldest-person-dies/
+- 1.0 | news | 1 sources: Nikkei Asia |  | 7-Eleven Japan woos 1mn Vietnamese, Nepalese residents with new food lineup | https://asia.nikkei.com/business/retail/7-eleven-japan-woos-1mn-vietnamese-nepalese-residents-with-new-food-lineup
+- 1.0 | news | 1 sources: The Japan Times | 2026-12-12 | It was a small world for Japan’s stages in 2026 | https://www.japantimes.co.jp/culture/2026/12/13/stage/japanese-theater-2026/
+  > Japanese theater, dance and opera companies set their sights overseas in 2026, taking productions to new audiences and forging international partnerships.
 
-## markets (34 stories)
+## markets (31 stories)
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-12 | AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling | https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html
   > We trimmed a number of trim positions and selectively bought the dip in other names.
 - 3.0 | news | 1 sources: CNBC Finance | 2026-12-12 | 'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb | https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html
   > Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.
-- 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-11 | The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began | https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories
-  > While some S&P 500 stocks saw increased volumes during the new ‘overnight’ session, most of the investors who traded were based in Asia.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-11 | Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens | https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html
   > Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-11 | 19 stocks that were up at least 5% as the S&P 500 sank this week | https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories
@@ -79,28 +77,23 @@
   > CNBC's All-America Economic Survey found voter approval of Trump's handling of inflation and the cost of living fell to a record low.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-12 | The sell-off in these stocks may have gone too far after market’s steep pullback | https://www.cnbc.com/2026/12/12/the-sell-off-in-these-stocks-may-have-gone-too-far.html
   > The S&P 500 finished Friday in the green despite a negative week. Some stocks may be poised for rebounds after all the selling.
-- 2.5 | news | 2 sources: CNBC Top News; NPR World | 2026-12-11 | Trump set to meet Xi for the fourth time this year at G20 summit | https://www.npr.org/2026/12/11/nx-s1-6069882/trump-set-to-meet-xi-for-the-fourth-time-this-year-at-g20-summit
-  > Leaders from the world's biggest economies gather in Florida next week. A fourth in-person meeting between President Trump and China's Xi Jinping is one of the…
-  also: https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html
+- 1.0 | news | 1 sources: CNBC Top News | 2026-12-12 | Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all | https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html
+  > The outage of Principal Financial Group has locked customers out of their accounts and has led to more questions about what safeguards the industry is missing.
+- 1.0 | news | 1 sources: CNBC Top News | 2026-12-12 | New Medicaid work rules arrive in 2027. Here's who is affected and who may be exempt | https://www.cnbc.com/2026/12/12/new-medicaid-work-rules-arrive-in-2027-whos-affected-who-may-be-exempt-.html
+  > President Donald Trump's One Big Beautiful Bill Act added new work requirements for Medicaid.
 
-## tech (85 stories)
-- 6.0 | blog,news | 3 sources: Mashable; Techmeme; Simon Willison | 2026-12-11 | OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement (OpenAI) | https://www.techmeme.com/261211/p29#a261211p29
-  > OpenAI : OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement — We're introducing GPT-6.3 Astra, our new flagship model for your hardest work. It's smarter, faster, and a better collaborator.
-  also: https://mashable.com/tech/openai-releases-gpt-6-3-astra https://simonwillison.net/2026/Dec/11/gpt-63-astra/
+## tech (83 stories)
 - 5.0 | news | 1 sources: Techmeme | 2026-12-11 | Source: Howard Lutnick privately told senators to blame Scott Bessent for oversight lapses that let Nvidia chips reach China, ahead of next week's hearing (Wall Street Journal) | https://www.techmeme.com/261211/p34#a261211p34
   > Wall Street Journal : Source: Howard Lutnick privately told senators to blame Scott Bessent for oversight lapses that let Nvidia chips reach China, ahead of next week's hearing — Commerce secretary has hired outside advisers and told lawmakers to scrutinize Treasury secretary as he prepares for tough questions from committee
-- 4.5 | news | 2 sources: Techmeme; Hacker News (200+ points) | 2026-12-11 | Artificial Analysis says GPT-6.3 Astra ranks second on its Intelligence Index, a single point behind Claude Fable 5.2 at ~4x lower cost per task (Artificial Analysis) | https://www.techmeme.com/261211/p28#a261211p28
-  > Artificial Analysis : Artificial Analysis says GPT-6.3 Astra ranks second on its Intelligence Index, a single point behind Claude Fable 5.2 at ~4x lower cost per task — OpenAI's GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index, 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task
-  also: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence
 - 4.0 | blog | 1 sources: Simon Willison | 2026-12-11 | Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) | https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/
   > Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql…
 - 3.0 | news | 1 sources: Techmeme | 2026-12-12 | Brain mapping startup Kaon, which aims to develop AI models that decode human brain activity, raised $265M led by Andreessen Horowitz and UC Investments (Will Maddox/Axios) | https://www.techmeme.com/261212/p12#a261212p12
   > Will Maddox / Axios : Brain mapping startup Kaon, which aims to develop AI models that decode human brain activity, raised $265M led by Andreessen Horowitz and UC Investments — Brain tech startup Kaon launched Wednesday with $265 million to develop AI models that decode human brain activity.
 - 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-12 | The abc conjecture [pdf] | https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf
-  > Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf Comments URL:…
+  > Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50867875 Points: 319 # Comments: 308
   also: https://neilmacintyre.com/posts/trace-act/ https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html
 - 3.0 | news | 1 sources: Techmeme | 2026-12-12 | The UK Atomic Energy Authority says it was hit by a cyber incident on Wednesday and has contained it; operational sites "remain safe and secure" (Rachel Millard/Financial Times) | https://www.techmeme.com/261212/p13#a261212p13
-  > Rachel Millard / Financial Times : The UK Atomic Energy Authority says it was hit by a cyber incident on Wednesday and has contained it; operational sites…
+  > Rachel Millard / Financial Times : The UK Atomic Energy Authority says it was hit by a cyber incident on Wednesday and has contained it; operational sites “remain safe and secure” — The organisation spearheading British nuclear fusion efforts is the latest victim of suspected attack
 - 3.0 | news | 1 sources: The Verge | 2026-12-12 | OpenAI’s new water and power numbers are missing the big picture | https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures
   > OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new…
 - 3.0 | news | 1 sources: TechCrunch | 2026-12-12 | Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers | https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/
@@ -115,6 +108,10 @@
   > Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting,…
 - 3.0 | news | 1 sources: TechCrunch | 2026-12-12 | Done obsessing over Spotify Wrapped? Meet the copycats | https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/
   > Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.
+- 3.0 | news | 1 sources: Techmeme | 2026-12-12 | Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they'd spent a lot or all their free time differently (Derek Thompson) | https://www.techmeme.com/261212/p20#a261212p20
+  > Derek Thompson : Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they'd spent a lot or all their…
+- 3.0 | news | 1 sources: The Register | 2026-12-11 | Meta, Nvidia team up to juice PyTorch training performance for Muse | https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245
+  > Tech titans claim up to 2x uplift in performance through software optimization alone. Up to 4x the perf on latest gen Vera Rubin GPUs
 
 ## science (61 stories)
 - 3.0 | news | 1 sources: Phys.org | 2026-12-12 | Pikas could disappear from Rocky Mountain National Park this century | https://phys.org/news/2026-12-pikas-rocky-mountain-national-century.html
@@ -207,7 +204,7 @@
 - 1.0 | news | 1 sources: Space.com | 2026-12-11 | Too cold for meteors? How to make your camera watch the Geminid meteor shower for you | https://www.space.com/stargazing/too-cold-for-meteors-how-to-make-your-camera-watch-the-geminid-meteor-shower-for-you
   > The Geminid meteor shower peaks overnight on Dec. 13–14. Here's how to capture shooting stars without spending hours out in the cold.
 
-## music (38 stories)
+## music (39 stories)
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-12 | TripperMusic WaveFreezer: Spectral Freeze Synth | https://www.kvraudio.com/product/wavefreezer-spectral-freeze-synth-by-trippermusic?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42204
   > https://www.youtube.com/watch?v=O8EoJeLYPPE WaveFreezer turns any sound into an endless, playable texture. Drop in any audio and park the playhead anywhere. WaveFreezer captures the spectral fingerprint of that exact moment and resynthesises it into a seamless, evolving sustain that you play like a real polyphonic synth. It isn't granular. There are no grains and no clicks, just a living tone…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-11 | TheForest Frambuesa | https://www.kvraudio.com/product/frambuesa-by-theforest?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42166
@@ -225,17 +222,19 @@
   > PRIMAL is a sound design instrument that creates the four elements from scratch . Every drop, crackle, rumble and gust is synthesised in real time from models…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-12 | Electronik Sound Lab Abyss Drums Lite | https://www.kvraudio.com/product/abyss-drums-lite-by-electronik-sound-lab?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42212
   > Abyss Drums Lite is the free edition of Abyss Drums , the eight-pad drum sampler from Electronik Sound Lab built around the complete Abyss FX engine. Every hit…
+- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-12 | SampleScience Kaleodoscopic Sounds | https://www.kvraudio.com/product/kaleodoscopic-sounds-by-samplescience?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42216
+  > https://www.youtube.com/watch?v=SVEanyOvreg Step into a hazy, sun-bleached dreamscape of warm analog nostalgia and shifting atmospheric textures. Sculpted from…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-11 | MaGeSY DSP ENGiNEER MiniDisc (MD) Plugin | https://www.kvraudio.com/product/minidisc-md-plugin-by-magesy-dsp-engineer?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42180
   > MiniDisc is back as a plugin! Rediscover the distinctive digital sound of the MiniDisc era with the Sony MiniDisc (MD) Plugin by MaGeSY DSP ENGiNEER . Inspired…
 - 4.0 | news | 1 sources: CDM (Create Digital Music) | 2026-12-11 | Markus Guentner on memory, Moll Reworks, and slow computers | https://cdm.link/markus-guentner-on-memory-moll-reworks-and-slow-computers/
   > “I never tried to make anyone feel melancholic, joyful or anything else. Everyone connects their own story to the music” – in two sentences, Markus Guentner…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-12 | Santiago Raymond Voz Prime | https://www.kvraudio.com/product/voz-prime-by-santiago-raymond?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42182
   > Voz Prime - Cadeia Vocal Completa (VST3 para Windows). Do vocal cru ao som final num só plugin. Voz Prime junta 12 módulos de processamento vocal numa única…
-- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-12 | Catfxnk Creative FxnkyCat SpaceVox Bundle | https://www.kvraudio.com/product/fxnkycat-spacevox-bundle-by-catfxnk-creative?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42185
-  > FxnkyCat SpaceVox Bundle is FxnkyCat Vox and FxnkyCat Space together: the full vocal chain plus the effects that place it in the mix. Includes: FxnkyCat Vox:…
-  also: https://www.kvraudio.com/product/fxnkycat-dynamics-bundle-by-catfxnk-creative?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42184 https://www.kvraudio.com/product/fxnkycat-complete-bundle-by-catfxnk-creative?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42183
 
-## culture (58 stories)
+## culture (59 stories)
+- 4.5 | blog,news | 2 sources: Mashable; Simon Willison | 2026-12-12 | OpenAI releases GPT-6.3 Astra | https://mashable.com/tech/openai-releases-gpt-6-3-astra
+  > GPT-6.3 Astra has been released and is available to ChatGPT subscribers now.
+  also: https://simonwillison.net/2026/Dec/11/gpt-63-astra/
 - 4.0 | news | 3 sources: Rolling Stone; Variety; BBC World | 2026-12-11 | Gotye Sues Doechii for $10 Million Over ‘Somebody That I Used to Know’ Sample in ‘Anxiety’: I’ve ‘Not Received a Single Dollar’ | https://variety.com/2026/music/news/gotye-sues-doechii-10-million-anxiety-copyright-dispute-1236972839/
   > Singer-songwriter Gotye has filed a $10 million copyright lawsuit against rapper Doechii, claiming he hasn’t received a “single dollar” for sampling his 2011 hit “Somebody That I Used to Know” in her smash “Anxiety.” In the suit, reviewed by Variety and first reported by Billboard, attorneys for Gotye (real name Wouter De Backer) call the […]
   also: https://www.rollingstone.com/music/music-news/doechii-anxiety-lawsuit-gotye-sample-1235674684/ https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss
@@ -249,8 +248,6 @@
 - 2.5 | news | 2 sources: Rolling Stone; The Hollywood Reporter | 2026-12-12 | Where to Watch the 2026 Army-Navy Game Online | https://www.hollywoodreporter.com/tv/tv-news/watch-army-navy-game-2026-free-college-football-livestreams-1236775248/
   > The 127th annual Navy Midshipmen vs. Army Black Knights football game is set for Saturday, Dec. 12, at MetLife Stadium in East Rutherford, New Jersey.
   also: https://www.rollingstone.com/tv-movies/tv-movie-news/watch-army-navy-football-game-online-free-livestream-1235674785/
-- 1.0 | news | 1 sources: Polygon | 2026-12-12 | 6 Upcoming Steam Games To Wishlist From Game Awards Season Reveals | https://www.polygon.com/wishlister-dec-12/
-  > December marks the Game Awards, but also lots of smaller showcases too. Here are six games to Wishlist from non-TGA shows.
 
 ## film (44 stories)
 - 3.0 | news | 1 sources: The Hollywood Reporter | 2026-12-12 | The Year ‘Alien’ Made Oscar Horror History | https://www.hollywoodreporter.com/movies/movie-news/alien-oscar-history-flashback-1236775211/

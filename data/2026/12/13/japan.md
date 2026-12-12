@@ -1,4 +1,4 @@
-# japan — 2026-12-13 (Tokyo) — 20 items
+# japan — 2026-12-13 (Tokyo) — 23 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-12 | Trump urges Zelenskyy to go to Moscow for peace talks, FT reports | https://japantoday.com/category/world/trump-urges-zelenskiy-to-go-to-moscow-for-peace-talks-ft-reports
@@ -20,4 +20,7 @@
 - news | Japan Today | 2026-12-12 | Clayton has record test debut but New Zealand still has Australia in strife in 1st cricket test | https://japantoday.com/category/sports/blundell-hits-a-century-as-new-zealand-takes-a-101-run-lead-in-1st-cricket-test-against-australia
 - news | Nikkei Asia |  | 7-Eleven Japan woos 1mn Vietnamese, Nepalese residents with new food lineup | https://asia.nikkei.com/business/retail/7-eleven-japan-woos-1mn-vietnamese-nepalese-residents-with-new-food-lineup
 - news | Nikkei Asia |  | Well-behaved chatbots may support children, but cannot replace humans | https://asia.nikkei.com/opinion/well-behaved-chatbots-may-support-children-but-cannot-replace-humans
+- news | Nikkei Asia |  | Japan, Ecuador move toward trade talks as Tokyo expands South American ties | https://asia.nikkei.com/economy/trade/japan-ecuador-move-toward-trade-talks-as-tokyo-expands-south-american-ties
 - news | The Japan Times | 2026-12-12 | It was a small world for Japan’s stages in 2026 | https://www.japantimes.co.jp/culture/2026/12/13/stage/japanese-theater-2026/
+- news | The Japan Times | 2026-12-12 | Mao Shimada captures gold at Grand Prix Final as Japan sweeps podium | https://www.japantimes.co.jp/sports/2026/12/13/more-sports/shimada-wins-grand-prix-final/
+- news | The Japan Times | 2026-12-12 | Anthony Joshua and Tyson Fury head into uncertain futures after blockbuster clash | https://www.japantimes.co.jp/sports/2026/12/13/more-sports/joshua-fury-ponder-future/

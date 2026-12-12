@@ -1,4 +1,4 @@
-# world — 2026-12-13 (Tokyo) — 62 items
+# world — 2026-12-13 (Tokyo) — 70 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-12 | Palestinian triathlete chases Olympic dream in brother’s memory | https://www.aljazeera.com/video/newsfeed/2026/12/12/palestinian-triathlete-chases-olympic-dream-in-brothers-memory?traffic_source=rss
@@ -29,6 +29,12 @@
 - news | Al Jazeera | 2026-12-12 | Why is Trump ramping up pressure on Cuba – and where does Turkiye fit in? | https://www.aljazeera.com/news/2026/12/12/why-is-trump-ramping-up-pressure-on-cuba-and-where-does-turkiye-fit?traffic_source=rss
 - news | Al Jazeera | 2026-12-12 | Manchester City and Chelsea share 6-goals as Haaland misses late sitter | https://www.aljazeera.com/sports/2026/12/12/manchester-city-and-chelsea-share-6-goals-as-haaland-misses-late-sitter?traffic_source=rss
 - news | Al Jazeera | 2026-12-12 | Mourning Jacky Liang, Asian New Yorkers grapple with what justice means | https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | ‘It is not getting better’: Poverty rises again in Milei’s Argentina | https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Italian police fire water cannon as clashes erupt at Rome protest | https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | ‘Our victory and their defeat,’ Catalan separatist leader upon return | https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Trump urges Zelenskyy to make deal to end Ukraine war | https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Belgrade rallies to help victims of deadly factory explosions | https://www.aljazeera.com/video/newsfeed/2026/12/12/belgrade-rallies-to-help-victims-of-deadly-factory-explosions?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’ | https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger?traffic_source=rss
 - news | BBC World | 2026-12-12 | Serbia explosion survivor describes waking to screams as blasts rocked homes | https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | Belgium's prime minister resigns after failed budget negotiations | https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | 'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast | https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss
@@ -46,6 +52,8 @@
 - news | France 24 | 2026-12-12 | The return of the Spanish Separatist | https://www.france24.com/en/tv-shows/spotlight/20261212-the-return-of-the-spanish-separatist
 - news | France 24 | 2026-12-12 | Accident or Sabotage? Serbia’s factory disaster | https://www.france24.com/en/tv-shows/spotlight/20261212-accident-or-sabotage-serbia-s-factory-disaster
 - news | France 24 | 2026-12-12 | Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks | https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war
+- news | France 24 | 2026-12-12 | Iran's Mojtaba Khamenei declines title of top religious authority | https://www.france24.com/en/middle-east/20261212-iran-s-mojtaba-khamenei-declines-title-of-top-religious-authority
+- news | France 24 | 2026-12-12 | Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen | https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen
 - news | New York Times World | 2026-12-12 | A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul. | https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html
 - news | New York Times World | 2026-12-12 | The authorities are not ruling out sabotage in explosives factory blast. | https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/the-authorities-are-not-ruling-out-sabotage-in-explosives-factory-blast
 - news | New York Times World | 2026-12-12 | Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion | https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html
