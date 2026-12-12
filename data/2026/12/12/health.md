@@ -1,4 +1,4 @@
-# health — 2026-12-12 (Tokyo) — 122 items
+# health — 2026-12-12 (Tokyo) — 125 items
 # kind | source | published | title | link
 
 - news | Medical Xpress | 2026-12-11 | Confirmed Ebola cases in Democratic Republic of Congo top 13,000: Authorities | https://medicalxpress.com/news/2026-12-ebola-cases-democratic-republic-congo.html
@@ -71,6 +71,9 @@
 - news | Medical Xpress | 2026-12-12 | Closing gaps in health between communities could cut Australia's disease burden by 14% | https://medicalxpress.com/news/2026-12-gaps-health-communities-australia-disease.html
 - news | Medical Xpress | 2026-12-12 | Coconut oil skin care does not reduce late-onset sepsis in extremely preterm babies, trial finds | https://medicalxpress.com/news/2026-12-coconut-oil-skin-late-onset.html
 - news | Medical Xpress | 2026-12-12 | How to talk to a loved one about substance use: Lead with support | https://medicalxpress.com/news/2026-12-substance.html
+- news | Medical Xpress | 2026-12-12 | Following the 4Ms: 'Age-friendly' hospital care linked to better outcomes for older patients | https://medicalxpress.com/news/2026-12-4ms-age-friendly-hospital-linked.html
+- news | Medical Xpress | 2026-12-12 | Should you take creatine? Benefits, side effects and safety | https://medicalxpress.com/news/2026-12-creatine-benefits-side-effects-safety.html
+- news | Medical Xpress | 2026-12-12 | The next Alzheimer's breakthroughs depend on early diagnosis, broader access to clinical trials | https://medicalxpress.com/news/2026-12-alzheimer-breakthroughs-early-diagnosis-broader.html
 - journal | Nature Medicine | 2026-12-11 | Author Correction: Immune impacts of fire smoke exposure | https://www.nature.com/articles/s41591-026-04840-6
 - journal | Nature Medicine | 2026-12-11 | Accuracy and clinical utility of near-point-of-care blood tests for predicting incident tuberculosis in exposed contacts in high-burden settings | https://www.nature.com/articles/s41591-026-04766-z
 - journal | Nature Medicine | 2026-12-11 | Delivering on the promise of cancer vaccines | https://www.nature.com/articles/s41591-026-04827-3

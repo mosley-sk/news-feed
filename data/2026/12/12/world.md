@@ -1,4 +1,4 @@
-# world — 2026-12-12 (Tokyo) — 171 items
+# world — 2026-12-12 (Tokyo) — 185 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-11 | Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power | https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss
@@ -73,21 +73,32 @@
 - news | Al Jazeera | 2026-12-12 | Real-life ‘Up’ house lifts off in California with 600+ balloons | https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_real-life-up-house-lifts-off-with-600-balloons-121226?traffic_source=rss
 - news | Al Jazeera | 2026-12-12 | Palestinian basketball player Musa killed in Israeli attack on Gaza | https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza?traffic_source=rss
 - news | Al Jazeera | 2026-12-12 | Hezbollah supporters close Beirut roads overnight before planned march | https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | US Senate passes bill to avert government shutdown, sending it to Trump | https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Serbia live: Explosion at Serbia defence facility injures 700 | https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Large blasts in explosives factory near Belgrade | https://www.aljazeera.com/video/newsfeed/2026/12/12/large-blasts-in-explosives-factory-near-belgrade?traffic_source=rss
 - news | BBC Asia | 2026-12-11 | Viral star Punch, the Japanese baby monkey, dies | https://www.bbc.co.uk/news/videos/c69w929ynr79o?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-11 | We feel really old after nine years in K-pop, say Stray Kids who are all under 30 | https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-11 | How Canada's Carney and India's Modi are mending ruptured ties | https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-12 | The 72-metre scroll that tells the story of an entire Indian epic | https://www.bbc.co.uk/news/articles/cmkgk9901074o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-11 | What to know about the new US ban on popular hemp products | https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-11 | Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback | https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-11 | God, drugs and rock 'n' roll - the true meaning of Don McLean's American Pie | https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-11 | Children allowed to keep gold jewellery worth €28,000 found in German woods | https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-11 | Napoleon sword sells for €3.16m but must remain permanently in France | https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-11 | Eritrea threatens UK with 'reciprocal measures' over visa ban | https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-11 | Harry, Meghan and ex-PMs' passports appear to have been exposed in breach | https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-11 | Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires | https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-12 | A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished | https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | One person killed in 'targeted attack on Muslim community' at Milwaukee mosque | https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | Senate passes funding bill to avert US government shutdown | https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-12 | Can Nigeria's 'Obidient' movement turn their online energy into political power again? | https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-12 | Ryanair and Jet2 hit by data breach on 575,000 passengers | https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-12 | Gotye sues Doechii over sample from Somebody That I Used To Know | https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-11 | Myanmar genocide ruling exposes limits of international law | https://www.dw.com/en/myanmar-genocide-ruling-exposes-limits-of-international-law/a-80200070?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-11 | How strong is Hamas in Gaza after years of war? | https://www.dw.com/en/how-strong-is-hamas-in-gaza-after-years-of-war/a-80191879?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-11 | How Indian migration patterns are shaped by gender | https://www.dw.com/en/how-indian-migration-patterns-are-shaped-by-gender/a-80202034?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-11 | EU's delayed budget showdown puts Ukraine support in 'limbo' | https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-12 | Nationalist gains in Germany and Spain embolden France's Le Pen and RN | https://www.dw.com/en/nationalist-gains-in-germany-and-spain-embolden-france-s-le-pen-and-rn/a-80173387?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-11 | Egypt's quiet sexual revolution | https://www.france24.com/en/tv-shows/the-51/20261211-egypt-s-quiet-sexual-revolution
 - news | France 24 | 2026-12-11 | Iran declares another new public holiday as authorities fight energy shortages | https://www.france24.com/en/middle-east/20261211-iran-declares-new-public-holiday-to-save-energy-as-war-exacerbates-shortages
 - news | France 24 | 2026-12-11 | What could Eisenkot’s new government mean for Palestinian territories? | https://www.france24.com/en/middle-east/20261211-what-could-eisenkot-new-government-mean-for-palestinian-territories
@@ -124,6 +135,7 @@
 - news | France 24 | 2026-12-12 | US Senate passes stopgap funding bill to avert Christmas shutdown | https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown
 - news | France 24 | 2026-12-12 | Gunman with swastika conducts deadly ‘targeted attack’ at US mosque | https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque
 - news | France 24 | 2026-12-12 | Massive blast at Serbian explosives factory injures many, forces evacuations | https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations
+- news | France 24 | 2026-12-12 | Huge blast at a Serbian explosives factory causes fatalities and injures hundreds | https://www.france24.com/en/video/20261212-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds
 - news | NPR World | 2026-12-11 | Indonesia elects new vice president as authorities probe alleged plot | https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot
 - news | NPR World | 2026-12-11 | Guggenheim Abu Dhabi opens, casting a light on global pop art | https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art
 - news | NPR World | 2026-12-11 | Trump set to meet Xi for the fourth time this year at G20 summit | https://www.npr.org/2026/12/11/nx-s1-6069882/trump-set-to-meet-xi-for-the-fourth-time-this-year-at-g20-summit
@@ -166,6 +178,8 @@
 - news | The Guardian World | 2026-12-12 | Teacher who depicted Sunak and Braverman as coconuts cleared of misconduct | https://www.theguardian.com/education/2026/dec/12/teacher-depicted-rishi-sunak-suella-braverman-coconuts-cleared-misconduct
 - news | The Guardian World | 2026-12-12 | Axolotls to pythons: UK tenants ask landlords to house increasingly exotic pets | https://www.theguardian.com/money/2026/dec/12/axolotls-pythons-uk-tenants-landlords-exotic-pets-animals
 - news | The Guardian World | 2026-12-12 | Use of bee-killing pesticides in UK being approved ‘in secret’, campaigners say | https://www.theguardian.com/environment/2026/dec/12/bee-killing-pesticides-uk-being-approved-wildlife-trusts
+- news | The Guardian World | 2026-12-12 | Huge blast at Serbian explosives factory injures hundreds and rips through industrial area | https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area
+- news | The Guardian World | 2026-12-12 | Hundreds injured as huge blast at Serbian explosives factory tears through homes and buildings – live | https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates
 - official | UN News | 2026-12-11 | Ukraine: WHO delivers trauma kits amid spike in casualties | https://news.un.org/feed/view/en/story/2026/12/1168984
 - official | UN News | 2026-12-11 | ‘The world can change’: Children take centre stage as UNICEF turns 80 | https://news.un.org/feed/view/en/story/2026/12/1168992
 - official | UN News | 2026-12-11 | World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack | https://news.un.org/feed/view/en/story/2026/12/1168993

@@ -1,4 +1,4 @@
-# culture — 2026-12-12 (Tokyo) — 92 items
+# culture — 2026-12-12 (Tokyo) — 103 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-11 | NYT Connections hints today: Meanings for each word for Dec. 11, 2026 | https://mashable.com/entertainment/nyt-connections-hints-meanings-december-11-2026
@@ -45,6 +45,16 @@
 - news | Mashable | 2026-12-11 | The Grand Theft Auto VI: Original Score is out now: Start streaming | https://mashable.com/entertainment/gta-grand-theft-auto-6-justice-original-soundtrack-spotify-apple-music
 - news | Mashable | 2026-12-11 | 20 pranks that are easy to pull off (and only slightly mean) | https://mashable.com/article/easy-pranks
 - news | Mashable | 2026-12-11 | Cancel your AI subscriptions and get lifetime access to dozens of models for $70 with this Cyber Monday deal | https://mashable.com/tech/dec-11-1minai-advanced-business-plan-lifetime-subscription
+- news | Mashable | 2026-12-12 | NYT Connections hints today: Meanings for each word for Dec. 12, 2026 | https://mashable.com/entertainment/nyt-connections-hints-meanings-december-12-2026
+- news | Mashable | 2026-12-12 | NYT Connections hints today: Clues, answers for December 12, 2026 | https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-12-2026
+- news | Mashable | 2026-12-12 | NYT Strands hints, answers for December 12, 2026 | https://mashable.com/entertainment/strands-nyt-hint-december-12-2026
+- news | Mashable | 2026-12-12 | Wordle today: Answer, hints for December 12, 2026 | https://mashable.com/entertainment/wordle-today-answer-december-12-2026
+- news | Mashable | 2026-12-12 | Hurdle hints and answers for December 12, 2026 | https://mashable.com/entertainment/hurdle-hints-answers-december-12-2026
+- news | Mashable | 2026-12-12 | How to watch Palmeiras vs. Mamelodi Sundowns online for free | https://mashable.com/entertainment/palmeiras-mamelodi-sundowns-intercontinental-cup-2026-live-stream-free
+- news | Mashable | 2026-12-12 | Moon phase today: What the Moon will look like on December 12, 2026 | https://mashable.com/science/moon-phase-today-dec-12-2026
+- news | Mashable | 2026-12-12 | How to watch PSG vs. Paris FC online for free | https://mashable.com/entertainment/psg-paris-fc-ligue-1-2026-live-stream-for-free
+- news | Mashable | 2026-12-12 | Krillion answers today: One in a Krillion questions, answers for Dec. 12, 2026 | https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-12-2026
+- news | Mashable | 2026-12-12 | Our 60+ favorite tech gifts of 2026, hand-picked by gadget nerds | https://mashable.com/tech/60-best-tech-gifts-2026
 - news | Polygon | 2026-12-11 | James Cameron signs deal with Skydance to make two 'event-scale' movies | https://www.polygon.com/james-cameron-signs-deal-with-skydance-to-make-two/
 - news | Polygon | 2026-12-11 | Dungeons & Dragons' Best Setting Finally Gets the Spotlight in Official Show's New Season | https://www.polygon.com/dnd-dungeon-masters-new-campaign-baldurs-gate-icewind-dale-astarion-laezel/
 - news | Polygon | 2026-12-11 | Nic Cage’s Unnerving 'Silence of the Lambs' Riff Officially Arrives on Netflix | https://www.polygon.com/longlegs-streaming-netflix-nicolas-cage/
@@ -93,3 +103,4 @@
 - news | Rolling Stone | 2026-12-11 | Spurs vs. Celtics Livestream: How to Watch the NBA Cup Championship Online Free | https://www.rollingstone.com/tv-movies/tv-movie-news/stream-spurs-celtics-2026-nba-cup-championship-game-free-1235672850/
 - news | Rolling Stone | 2026-12-11 | The 25+ Best Gifts for In-Laws, According to My Husband’s Wife | https://www.rollingstone.com/product-recommendations/gift-guide/best-christmas-gifts-for-in-laws-2026-1235673723/
 - news | Rolling Stone | 2026-12-12 | Britney Spears Isn’t Crying a River Over Justin Timberlake’s Doc | https://www.rollingstone.com/music/music-news/britney-spears-justin-timberlake-doc-memoir-excerpt-1235675009/
+- news | Rolling Stone | 2026-12-12 | Rosie O’Donnell Is Back in the U.S.: ‘It Feels Very Different Than It Did Before I Left’ | https://www.rollingstone.com/tv-movies/tv-movie-news/rosie-odonnell-moved-back-united-states-1235675022/

@@ -1,4 +1,4 @@
-# biology — 2026-12-12 (Tokyo) — 50 items
+# biology — 2026-12-12 (Tokyo) — 51 items
 # kind | source | published | title | link
 
 - preprint | bioRxiv bioengineering | 2026-12-11 | Comparison of antibody-targeted and cancer cell membrane-coated nanoparticles for doxorubicin delivery to triple-negative breast cancer | https://www.biorxiv.org/content/10.64898/2026.12.10.772908v1?rss=1
@@ -11,6 +11,7 @@
 - preprint | bioRxiv bioengineering | 2026-12-11 | Liquid-flow laser capture microdissection enables deep proteomic analysis of archival tissue | https://www.biorxiv.org/content/10.64898/2026.12.07.771818v1?rss=1
 - preprint | bioRxiv bioengineering | 2026-12-11 | Attribution granularity and the fidelity of model explanations for physiological waveforms | https://www.biorxiv.org/content/10.64898/2026.12.06.771815v1?rss=1
 - preprint | bioRxiv bioengineering | 2026-12-11 | Normative modelling of morphological representations for zero-shot anomaly detection in brain MRI | https://www.biorxiv.org/content/10.64898/2026.12.10.772855v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-12 | In Vivo Spatiotemporal Reprogramming of Solid Tumors for Targeted CAR-T Therapy | https://www.biorxiv.org/content/10.64898/2026.12.10.773015v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-11 | Performance is not function: Quantifying functional capacity as divergence from an optimal null agent | https://www.biorxiv.org/content/10.64898/2026.12.09.772557v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-11 | CRISPR-Mediated Allele-Selective Excision of Mutant HTT in Huntington's Disease | https://www.biorxiv.org/content/10.64898/2026.12.09.772545v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-11 | The spatio-cellular architecture of the human and mouse caudal brainstem | https://www.biorxiv.org/content/10.64898/2026.12.08.772248v1?rss=1

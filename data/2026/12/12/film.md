@@ -1,4 +1,4 @@
-# film — 2026-12-12 (Tokyo) — 70 items
+# film — 2026-12-12 (Tokyo) — 75 items
 # kind | source | published | title | link
 
 - news | IndieWire | 2026-12-11 | NBC100: The Live Celebration — The Best, Worst, and Weirdest Moments | https://www.indiewire.com/criticism/shows/nbc-100-special-best-worst-live-celebration-1235235230/
@@ -44,6 +44,8 @@
 - news | The Hollywood Reporter | 2026-12-11 | “Much Ado About Lobster Salad”: Bethenny Frankel Serves Up Her Take on Nicky Hilton’s Nanny Drama | https://www.hollywoodreporter.com/lifestyle/lifestyle-news/bethenny-frankel-nicky-hilton-lobster-salad-1236775191/
 - news | The Hollywood Reporter | 2026-12-11 | ‘Percy Jackson’ Season 3 Finale: Ming-Na Wen’s Hera Plays Politics on Olympus | https://www.hollywoodreporter.com/tv/tv-features/percy-jackson-season-3-finale-ming-na-wen-hera-1236775097/
 - news | The Hollywood Reporter | 2026-12-11 | Devon Sawa, Rico Nasty Join ‘Gasoline’ From ‘SLC Punk!’ Director James Merendino (Exclusive) | https://www.hollywoodreporter.com/movies/movie-news/devon-sawa-rico-nasty-gasoline-weezer-fishbone-merendino-1236775205/
+- news | The Hollywood Reporter | 2026-12-12 | Quentin Tarantino Says It’s Hard to Find “Real Men” to Cast in Modern Hollywood | https://www.hollywoodreporter.com/movies/movie-news/quentin-tarantino-real-men-cast-hollywood-1236775315/
+- news | The Hollywood Reporter | 2026-12-12 | The Playlist: ATEEZ’s Hongjoong Shares the Songs That Heal Him | https://www.hollywoodreporter.com/music/music-features/the-playlist-ateez-hongjoong-1236775313/
 - news | Variety | 2026-12-11 | ‘The Opportunist,’ a Mordant Argentinean ‘Wild Tales’-Style Thriller, Swooped on by Film Factory | https://variety.com/2026/film/global/consumidor-final-wild-tales-diego-peretti-joaquin-furriel-1236972291/
 - news | Variety | 2026-12-11 | Universal Music Group, Temasek Set $800 Million Joint Venture to Buy Greater China Catalogs | https://variety.com/2026/music/news/universal-music-temasek-800-million-greater-china-music-venture-1236972298/
 - news | Variety | 2026-12-11 | Paolo Sorrentino Returning to TV With Netflix Series Based on ‘Everybody’s Right,’ His Novel About a Charismatic, Cocaine-Addled Pop Star | https://variety.com/2026/tv/global/paolo-sorrentino-netflix-series-everybodys-right-novel-1236972277/
@@ -71,3 +73,6 @@
 - news | Variety | 2026-12-12 | Denis Villeneuve Explains Bold ‘Dune 3’ Choices, From Aging Up Chalamet to Changing Zendaya’s Arc, and Casting Pattinson as Bond: ‘I Think the Pope Must Have an Opinion’ | https://variety.com/2026/film/awards/denis-villeneuve-dune-3-robert-pattinson-james-bond-1236972528/
 - news | Variety | 2026-12-12 | Screenwriters Larry Karaszewski and Scott Alexander Recount a Brilliant Career in the ‘Anti-Biopic’ Business: ‘Because They’re True Stories, the Wilder, the Better’ | https://variety.com/2026/film/news/larry-karaszewski-scott-alexander-screenwriters-press-club-1236972935/
 - news | Variety | 2026-12-12 | ‘Bad Day’ Review: Cameron Diaz Misses the Mark in a Chaotic Netflix Comedy | https://variety.com/2026/film/reviews/bad-day-review-cameron-diaz-1236972993/
+- news | Variety | 2026-12-12 | Nickelodeon Sets New ‘Cozy’ Life-Sim Game Featuring SpongeBob, Garfield, Katara and More (Gaming News Roundup) | https://variety.com/2026/gaming/news/gaming-news-roundup-december-7-1236968958/
+- news | Variety | 2026-12-12 | ‘Cable Guy’ Pilot With Jake Johnson, Damon Wayans Jr. Not Moving Forward at Hulu (EXCLUSIVE) | https://variety.com/2026/tv/news/cable-guy-pilot-jake-johnson-damon-wayans-jr-hulu-scrapped-1236973058/
+- news | Variety | 2026-12-12 | China Film Archive Bets on AI Restoration as Thai Counterpart Warns of Fabricated Detail | https://variety.com/2026/film/festivals/china-film-archive-ai-restoration-thai-caution-1236973071/

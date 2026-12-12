@@ -1,4 +1,4 @@
-# japan — 2026-12-12 (Tokyo) — 66 items
+# japan — 2026-12-12 (Tokyo) — 70 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-11 | Trump invites Israel's Eisenkot to the White House as both sides seek to mend ties | https://japantoday.com/category/world/world-leaders-congratulate-israel%E2%80%99s-new-prime-minister-as-challenges-loom-on-his-first-day-in-office
@@ -31,6 +31,8 @@
 - news | Japan Today | 2026-12-11 | Modi arrives in Canada for first visit in a decade as protesters gather outside Toronto rally | https://japantoday.com/category/world/modi-arrives-in-canada-for-first-visit-in-a-decade-as-protesters-gather-outside-toronto-rally
 - news | Japan Today | 2026-12-12 | Kyiv car bomb kills general, 3 others; 25 people dead in two bus strikes | https://japantoday.com/category/world/kyiv-car-bomb-kills-general-25-people-dead-in-%27insane%27-bus-strikes1
 - news | Japan Today | 2026-12-12 | Joshua beats Fury in lackluster bout to become 3-time heavyweight champion | https://japantoday.com/category/sports/Joshua-beats-Fury-in-lackluster-bout-to-become-3-time-heavyweight-champion
+- news | Japan Today | 2026-12-12 | 'Japanese first' party eyes gains in local politics as Diet seat cuts loom | https://japantoday.com/category/politics/japanese-first-party-eyes-gains-in-local-politics-as-diet-seat-cuts-loom
+- news | Japan Today | 2026-12-12 | Bar manager gets 17 years in prison for killing woman, hiding her body behind wall | https://japantoday.com/category/crime/bar-manager-gets-17-years-in-prison-for-killing-woman-hiding-her-body-behind-wall
 - news | Nikkei Asia |  | Japan ramps 5-year defense budget to $413bn under dual US, China pressure | https://asia.nikkei.com/politics/defense/japan-ramps-5-year-defense-budget-to-413bn-under-dual-us-china-pressure
 - news | Nikkei Asia |  | Japan Tobacco seeks to buy Imperial Brands with Marlboro owner Altria | https://asia.nikkei.com/business/business-deals/japan-tobacco-seeks-to-buy-imperial-brands-with-marlboro-owner-altria
 - news | Nikkei Asia |  | Chinese demand for Tokyo condos drops on tougher Japan visa rules | https://asia.nikkei.com/business/markets/property/chinese-demand-for-tokyo-condos-drops-on-tougher-japan-visa-rules
@@ -47,6 +49,8 @@
 - news | Nikkei Asia |  | US battery probe poses new tariff threat for China and Asian suppliers | https://asia.nikkei.com/economy/trade-war/trump-tariffs/us-battery-probe-poses-new-tariff-threat-for-china-and-asian-suppliers
 - news | Nikkei Asia |  | Viral Chinese app lets users crowdsource opinions on impulse buys | https://asia.nikkei.com/business/technology/viral-chinese-app-lets-users-crowdsource-opinions-on-impulse-buys
 - news | Nikkei Asia |  | BYD's Racco struggles to break into Japan's EV market | https://asia.nikkei.com/business/automobiles/electric-vehicles/byd-s-racco-struggles-to-break-into-japan-s-ev-market
+- news | Nikkei Asia |  | Hong Kong activist investor files $2.7bn suit against ex-Nidec executives | https://asia.nikkei.com/business/companies/hong-kong-activist-investor-files-2.7bn-suit-against-ex-nidec-executives
+- news | Nikkei Asia |  | Takaichi's use of conspiracy YouTuber raises questions over democracy | https://asia.nikkei.com/spotlight/comment/takaichi-s-use-of-conspiracy-youtuber-raises-questions-over-democracy
 - news | The Japan Times | 2026-12-11 | ‘Grand Theft Auto VI’ caps record-breaking run with top Game Awards win | https://www.japantimes.co.jp/culture/2026/12/12/entertainment-news/game-awards-gta6/
 - news | The Japan Times | 2026-12-11 | Even in active Japan, sitting is costing the country billions | https://www.japantimes.co.jp/life/2026/12/12/lifestyle/sitting-health-sedentary-lifestyle-effects-japan/
 - news | The Japan Times | 2026-12-11 | In Japan, the wrapping is as important as the gift itself | https://www.japantimes.co.jp/life/2026/12/12/lifestyle/gift-wrapping-japan-presents-christmas-shopping-furoshiki/

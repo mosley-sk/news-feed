@@ -1,4 +1,4 @@
-# tech — 2026-12-12 (Tokyo) — 146 items
+# tech — 2026-12-12 (Tokyo) — 153 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-11 | Podcast: The New Apple Watch Will Record Everyone, All the Time | https://www.404media.co/podcast-the-new-apple-watch-will-record-everyone-all-the-time/
@@ -17,16 +17,19 @@
 - news | Ars Technica | 2026-12-11 | Discord is ditching Electron for a new Rust-based client | https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/
 - news | Ars Technica | 2026-12-11 | As medical bills crush Americans, healthcare CEOs take home $4.3B: Report | https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/
 - blog | Google DeepMind blog | 2026-12-11 | Easing power grid congestion | https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
+- news | Hacker News (200+ points) | 2026-12-06 | My bike was stolen. I tracked it down and got it back | https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back
 - news | Hacker News (200+ points) | 2026-12-10 | Show HN: I built a retro game console for my kids | https://simedw.com/2026/12/10/skiva-retro-console/
 - news | Hacker News (200+ points) | 2026-12-11 | How to Make Real Pixel Art Games with AI | https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai
 - news | Hacker News (200+ points) | 2026-12-11 | Compromising Global Passport, Visa and Immigration Systems | https://eaton-works.com/2026/12/10/god-mode-at-the-border/
 - news | Hacker News (200+ points) | 2026-12-11 | OpenFace – a permanent archive for open-source AI models | https://openface.co/
 - news | Hacker News (200+ points) | 2026-12-11 | Don McLean has died | https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/
+- news | Hacker News (200+ points) | 2026-12-11 | Don McLean has died | https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa
 - news | Hacker News (200+ points) | 2026-12-11 | Whoops We All Relied on Microsoft and Got Burned Again | https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/
 - news | Hacker News (200+ points) | 2026-12-11 | A Statement from Cryptography Researchers | https://cryptography-letter.ai
 - news | Hacker News (200+ points) | 2026-12-11 | HashiCorp hasn't updated about the breach since 44 hours | https://twitter.com/GergelyOrosz/status/2131369752366821563
 - news | Hacker News (200+ points) | 2026-12-11 | Radius | https://earendil.com/posts/radius/
 - news | Hacker News (200+ points) | 2026-12-11 | Stop the STOP CSAM Act | https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/
+- news | Hacker News (200+ points) | 2026-12-11 | Ask HN: Technical books for learning AI? | https://news.ycombinator.com/item?id=50854831
 - news | Hacker News (200+ points) | 2026-12-11 | France24 Proves Iran Is Using Starlink to Target U.S. Troops | https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/
 - news | Hacker News (200+ points) | 2026-12-11 | Claude suspected I was removing DRM from Kindle books (I own) & shut itself down | https://twitter.com/jcenters/status/2131159012800626885
 - news | Hacker News (200+ points) | 2026-12-11 | Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning | https://arxiv.org/abs/2509.24372
@@ -41,6 +44,7 @@
 - news | Hacker News (200+ points) | 2026-12-11 | Portable Markdown – A PDF Alternative | https://portablemarkdown.com
 - news | Hacker News (200+ points) | 2026-12-11 | Detecting unreported random number generation in scientific papers | https://moreisdifferent.blog/p/detecting-random-number-generator
 - news | Hacker News (200+ points) | 2026-12-11 | Cosmopolitan v5.0 | https://github.com/jart/cosmopolitan/releases/tag/5.0.0
+- news | Hacker News (200+ points) | 2026-12-12 | How Diplomats See the World | https://asteriskmag.com/issues/15/how-diplomats-see-the-world
 - news | IEEE Spectrum | 2026-12-11 | Humans Have Rights. Machines Do Not | https://spectrum.ieee.org/human-vs-machine-rights
 - news | IEEE Spectrum | 2026-12-11 | A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom | https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria
 - news | MIT Technology Review | 2026-12-11 | Why dim software factories are the way forward | https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/
@@ -98,6 +102,8 @@
 - news | Techmeme | 2026-12-12 | Counterpoint: Huawei's HiSilicon doubled its global smartphone chipset share YoY to 6% in Q3, driven by flagship models like the Kirin 9050 Pro-powered Mate 90 (Iris Deng/South China Morning Post) | https://www.techmeme.com/261212/p6#a261212p6
 - news | Techmeme | 2026-12-12 | Taiwan approves Qualcomm's ~$78M acquisition of New Taipei-based Ganzin Technology, which develops eye-tracking modules and software for wearable devices (Bryan Chou/Taiwan News) | https://www.techmeme.com/261212/p7#a261212p7
 - news | Techmeme | 2026-12-12 | Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain infrastructure startup focused on AI agent payments, sources say for ~$100M in stock (Meir Orbach/CTech) | https://www.techmeme.com/261212/p8#a261212p8
+- news | Techmeme | 2026-12-12 | Zeta Global closes its $525M acquisition of enterprise customer data platform Tealium, with ~$200M more tied to Tealium's financial performance in 2027-2029 (Ali Azhar/HPCwire) | https://www.techmeme.com/261212/p9#a261212p9
+- news | Techmeme | 2026-12-12 | Texas' grid operator: 286 of 429 data center projects seeking grid connections don't yet have a customer; it is delaying 18 projects totaling 11GW of demand (Naureen S Malik/Bloomberg) | https://www.techmeme.com/261212/p10#a261212p10
 - news | The Register | 2026-12-11 | VIP passports exposed by Swiss cheese border security | https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083
 - news | The Register | 2026-12-11 | ShinyHunters FBI data raid affected 100,000+ people, congressman reveals | https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143
 - news | The Register | 2026-12-11 | Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle | https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033
@@ -107,6 +113,7 @@
 - news | The Register | 2026-12-11 | Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS | https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222
 - news | The Register | 2026-12-11 | Crypto-wizards beg OpenAI and Anthropic for access to latest super-models | https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228
 - news | The Register | 2026-12-11 | Meta, Nvidia team up to juice PyTorch training performance for Muse | https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245
+- news | The Register | 2026-12-12 | Rustifarians or cRustacean? Rust grows ever more important in Linux | https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030
 - news | The Verge | 2026-12-11 | Everything looks like GTA VI now | https://www.theverge.com/entertainment/1054067/gta-6-real-world
 - news | The Verge | 2026-12-11 | Android Auto’s big redesign is starting to roll out | https://www.theverge.com/tech/1054724/android-auto-redesign-beta
 - news | The Verge | 2026-12-11 | Nintendo game cartridges just joined the vibe-coding party thanks to Epilogue | https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam

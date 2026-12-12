@@ -1,4 +1,4 @@
-# music — 2026-12-12 (Tokyo) — 72 items
+# music — 2026-12-12 (Tokyo) — 73 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-11 | LUME is a FREE visualizer for whatever your computer is playing | https://bedroomproducersblog.com/2026/12/11/imaginando-lume/
@@ -50,6 +50,7 @@
 - news | KVR new plugins & apps | 2026-12-12 | Catfxnk Creative FxnkyCat SpaceVox Bundle | https://www.kvraudio.com/product/fxnkycat-spacevox-bundle-by-catfxnk-creative?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42185
 - news | KVR new plugins & apps | 2026-12-12 | Kazrog KComp | https://www.kvraudio.com/product/kcomp-by-kazrog?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42186
 - news | KVR new plugins & apps | 2026-12-12 | NINZYA Works NINZYA Board M | https://www.kvraudio.com/product/ninzya-board-m-by-ninzya-works?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42187
+- news | KVR new plugins & apps | 2026-12-12 | Sound Overflow DRON 2 | https://www.kvraudio.com/product/dron-2-by-sound-overflow?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42188
 - news | Music Business Worldwide | 2026-12-11 | Universal Music Group and Temasek to form $800m joint venture to invest in music catalogs from Greater China | https://www.musicbusinessworldwide.com/universal-music-group-and-temasek-to-form-800m-joint-venture-to-invest-in-music-catalogs-from-greater-china/
 - news | Music Business Worldwide | 2026-12-11 | From Universal Music’s $800m China gambit to Vevo’s shock shutdown… it’s MBW’s Weekly Round-Up | https://www.musicbusinessworldwide.com/from-universal-musics-800m-china-gambit-to-vevos-shock-shutdown-its-mbws-weekly-round-up/
 - news | MusicRadar | 2026-12-11 | Justice have no idea how many hours of music they created for GTA VI | https://www.musicradar.com/artists/producers-engineers/justice-have-no-idea-how-many-hours-of-music-they-created-for-gta-vi
