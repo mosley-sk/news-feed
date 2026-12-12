@@ -1,4 +1,7 @@
-# markets — 2026-12-13 (Tokyo) — 1 items
+# markets — 2026-12-13 (Tokyo) — 4 items
 # kind | source | published | title | link
 
+- news | CNBC Finance | 2026-12-12 | 'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility | https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html
 - news | CNBC Top News | 2026-12-12 | Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all | https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html
+- news | CNBC Top News | 2026-12-12 | New Medicaid work rules arrive in 2027. Here's who is affected and who may be exempt | https://www.cnbc.com/2026/12/12/new-medicaid-work-rules-arrive-in-2027-whos-affected-who-may-be-exempt-.html
+- news | CNBC Top News | 2026-12-12 | AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling | https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html

@@ -1,10 +1,10 @@
 # Candidates — 2026-12-13 (Tokyo) — last 24h
-# 1045 items collected, 1019 after mutes, 923 distinct stories; top stories per section below.
+# 1041 items collected, 1015 after mutes, 919 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (185 stories)
+## world (177 stories)
 - 8.5 | news | 6 sources: The Guardian World; DW World; France 24; BBC World +2 | 2026-12-12 | Catalan separatist leader returns to Spain after nine years in exile | https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile
   > Carles Puigdemont reiterates call for an independent Catalonia as he is greeted by thousands of supporters Carles Puigdemont, who was the leader of Catalonia’s failed attempt at independence in 2017, returned to Spain after nine years in exilereiterating his call for an independent Catalonia. Puigdemont had been given amnesty and was greeted on Saturday by thousands of supporters waving Catalan…
   also: https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-world-4025-rdf https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile
@@ -57,15 +57,15 @@
 - 3.0 | news | 1 sources: Japan Today | 2026-12-11 | Surface-to-surface counterstrike missile system deployed to 2nd Japan site | https://japantoday.com/category/national/update1-surface-to-surface-counterstrike-missile-system-deployed-to-2nd-japan-site
   > The Defense Ministry on Friday deployed a long-range missile system at a Ground Self-Defense Force base in Hokkaido, northern Japan, making it the country's…
 
-## markets (66 stories)
+## markets (64 stories)
 - 6.0 | news | 3 sources: CNBC Top News; MarketWatch Top Stories; Techmeme | 2026-12-11 | Anthropic co-founder and Chief Compute Officer Tom Brown says he and his wife will give their personal Anthropic shares to ~20M US children via Trump Accounts (Axios) | https://www.techmeme.com/261211/p25#a261211p25
   > Axios : Anthropic co-founder and Chief Compute Officer Tom Brown says he and his wife will give their personal Anthropic shares to ~20M US children via Trump Accounts — Anthropic co-founder and chief compute officer Tom Brown and his wife will gift their personal Anthropic shares to some 20 million American children via Trump Accounts.
   also: https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html https://www.marketwatch.com/story/millions-of-anthropic-shares-are-set-to-land-in-trump-accounts-following-spacexs-lead-d9a58258?mod=mw_rss_topstories
 - 4.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-11 | Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now | https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories
   > At least 29 states and the District of Columbia will delay work requirements for Medicaid coverage, getting more time to sort through administrative burdens and educate the public about the new rules.
 - 4.0 | official | 1 sources: Federal Reserve press releases | 2026-12-11 | Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank | https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm
-- 3.0 | news | 1 sources: CNBC Top News | 2026-12-11 | The S&P 500 just had its worst day of 2026 by one measure. What it means for investors | https://www.cnbc.com/2026/12/11/sp-500-market-breadth-selloff.html
-  > Just 29 S&P 500 stocks were left in positive territory after Thursday's massive rout.
+- 3.0 | news | 1 sources: CNBC Top News | 2026-12-12 | AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling | https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html
+  > We trimmed a number of trim positions and selectively bought the dip in other names.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-11 | Chicago Fed President Goolsbee worries that inflation is 'getting worse' | https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html
   > Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-11 | What the 10-year Treasury yield is telling us about interest rates in 2027 | https://www.cnbc.com/2026/12/11/what-the-10-year-treasury-yield-is-telling-us-about-interest-rates-in-2027.html
@@ -79,7 +79,7 @@
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-11 | Lisa Cook lawyer questions DOJ's role in Trump committee's hearing | https://www.cnbc.com/2026/12/11/lisa-cook-trump-hearing-doj-hassett.html
   > National Economic Council Director Kevin Hassett, a member of President Donald Trump's committee investigating Cook, said the process is transparent and fair.
 
-## tech (122 stories)
+## tech (126 stories)
 - 5.0 | news | 1 sources: Techmeme | 2026-12-11 | Source: Howard Lutnick privately told senators to blame Scott Bessent for oversight lapses that let Nvidia chips reach China, ahead of next week's hearing (Wall Street Journal) | https://www.techmeme.com/261211/p34#a261211p34
   > Wall Street Journal : Source: Howard Lutnick privately told senators to blame Scott Bessent for oversight lapses that let Nvidia chips reach China, ahead of next week's hearing — Commerce secretary has hired outside advisers and told lawmakers to scrutinize Treasury secretary as he prepares for tough questions from committee
 - 4.5 | news | 2 sources: The Verge; Techmeme | 2026-12-11 | OpenAI says GPT-6.3 Astra can natively process audio and video together instead of as still images and transcripts, making video faster and cheaper to analyze (Emma Roth/The Verge) | https://www.techmeme.com/261211/p21#a261211p21
@@ -94,9 +94,9 @@
   > Will Maddox / Axios : Brain mapping startup Kaon, which aims to develop AI models that decode human brain activity, raised $265M led by Andreessen Horowitz and UC Investments — Brain tech startup Kaon launched Wednesday with $265 million to develop AI models that decode human brain activity.
 - 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-11 | Don McLean has died | https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/
   > Article URL: https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/ Comments URL:…
-  also: https://neilmacintyre.com/posts/trace-act/ https://openface.co/
-- 3.0 | news | 1 sources: Techmeme | 2026-12-11 | Anthropic's Risk Report update: misalignment risk is still "low" but has risen as its more capable "Model 7" is harder to assess, AI R&D risk is now "uncertain" (Anthropic) | https://www.techmeme.com/261211/p12#a261211p12
-  > Anthropic : Anthropic's Risk Report update: misalignment risk is still “low” but has risen as its more capable “Model 7” is harder to assess, AI R&D risk is…
+  also: https://neilmacintyre.com/posts/trace-act/ https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/
+- 3.0 | news | 1 sources: Techmeme | 2026-12-12 | The UK Atomic Energy Authority says it was hit by a cyber incident on Wednesday and has contained it; operational sites "remain safe and secure" (Rachel Millard/Financial Times) | https://www.techmeme.com/261212/p13#a261212p13
+  > Rachel Millard / Financial Times : The UK Atomic Energy Authority says it was hit by a cyber incident on Wednesday and has contained it; operational sites…
 - 3.0 | news | 1 sources: Ars Technica | 2026-12-11 | Want to avoid mosquito bites? Skip the beer and sleep alone. | https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/
   > "If you intend to minimize mosquito bites, perhaps go slow on the beer and add an extra layer of sunscreen."
 - 3.0 | news | 1 sources: The Verge | 2026-12-11 | Researcher accessed Sam Altman, Bill Gates, and world leaders’ passports after uncovering border control flaws | https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws
@@ -204,7 +204,7 @@
   > Tens of shooting stars could be visible each hour as the Geminid meteor shower hits peak activity overnight on Dec. 13-14. Here's how to watch all the action online.
   also: https://www.space.com/stargazing/too-cold-for-meteors-how-to-make-your-camera-watch-the-geminid-meteor-shower-for-you
 
-## music (58 stories)
+## music (60 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-11 | BangerLoops Chems - Afrobeats Loops | https://www.kvraudio.com/product/chems---afrobeats-loops-by-bangerloops?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42162
   > Chems - Afrobeats Loops is a 240+ file, 100% royalty-free Afrobeats and Afro-fusion sample pack from BangerLoops. Mixed, EQ'd, and ready to drag-and-drop or customize in any DAW, Chems delivers guitars, brass, keys, groovy drums, percussion, and atmospheric vocals & harmonies for modern Afrobeats and Afro-Pop production. What's Included (240+ Files): - 140x WAV Loops (melodies, guitars, brass,…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-11 | Paraflex Audio Paraflex DX | https://www.kvraudio.com/product/paraflex-dx-by-paraflex-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42161
