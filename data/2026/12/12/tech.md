@@ -1,4 +1,4 @@
-# tech — 2026-12-12 (Tokyo) — 116 items
+# tech — 2026-12-12 (Tokyo) — 119 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-11 | Podcast: The New Apple Watch Will Record Everyone, All the Time | https://www.404media.co/podcast-the-new-apple-watch-will-record-everyone-all-the-time/
@@ -29,12 +29,15 @@
 - news | Hacker News (200+ points) | 2026-12-11 | France24 Proves Iran Is Using Starlink to Target U.S. Troops | https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/
 - news | Hacker News (200+ points) | 2026-12-11 | Claude suspected I was removing DRM from Kindle books (I own) & shut itself down | https://twitter.com/jcenters/status/2131159012800626885
 - news | Hacker News (200+ points) | 2026-12-11 | Revealed: UK Police Are Using Phone-Extraction Technology Against Activists | https://zeteo.uk/p/revealed-how-uk-police-use-phone
+- news | Hacker News (200+ points) | 2026-12-11 | Crush v1.0 | https://github.com/charmbracelet/crush/releases/tag/v1.0.0
 - news | Hacker News (200+ points) | 2026-12-11 | MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead | https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/
 - news | Hacker News (200+ points) | 2026-12-11 | Jank is being renamed to ClojureNative | https://jank-lang.org/blog/2026-12-11-clojurenative/
 - news | Hacker News (200+ points) | 2026-12-11 | GPT-6.3 Astra | https://openai.com/index/introducing-gpt-6-3-astra/
 - news | Hacker News (200+ points) | 2026-12-11 | IBM banning communications about HashiCorp incident | https://twitter.com/GergelyOrosz/status/2131474363119800642
 - news | Hacker News (200+ points) | 2026-12-11 | GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task | https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence
 - news | Hacker News (200+ points) | 2026-12-11 | Portable Markdown – A PDF Alternative | https://portablemarkdown.com
+- news | Hacker News (200+ points) | 2026-12-11 | Detecting unreported random number generation in scientific papers | https://moreisdifferent.blog/p/detecting-random-number-generator
+- news | Hacker News (200+ points) | 2026-12-11 | Cosmopolitan v5.0 | https://github.com/jart/cosmopolitan/releases/tag/5.0.0
 - news | IEEE Spectrum | 2026-12-11 | Humans Have Rights. Machines Do Not | https://spectrum.ieee.org/human-vs-machine-rights
 - news | IEEE Spectrum | 2026-12-11 | A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom | https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria
 - news | MIT Technology Review | 2026-12-11 | Why dim software factories are the way forward | https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/

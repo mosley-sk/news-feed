@@ -1,4 +1,4 @@
-# japan — 2026-12-12 (Tokyo) — 60 items
+# japan — 2026-12-12 (Tokyo) — 63 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-11 | Trump invites Israel's Eisenkot to the White House as both sides seek to mend ties | https://japantoday.com/category/world/world-leaders-congratulate-israel%E2%80%99s-new-prime-minister-as-challenges-loom-on-his-first-day-in-office
@@ -53,11 +53,14 @@
 - news | The Japan Times | 2026-12-11 | Xi puts AI job risks on China’s economic agenda for first time | https://www.japantimes.co.jp/business/2026/12/12/economy/xi-ai-job-risks-china/
 - news | The Japan Times | 2026-12-11 | Russia’s Putin agrees to a holiday ceasefire in Ukraine | https://www.japantimes.co.jp/news/2026/12/12/world/russia-putin-holiday-ceasefire-ukraine/
 - news | The Japan Times | 2026-12-11 | Hacker says he posted documents of world leaders in immigration system breach | https://www.japantimes.co.jp/news/2026/12/12/world/hacker-world-leaders-breach/
+- news | The Japan Times | 2026-12-11 | China institute accused of spy links funds research across U.S. and Europe | https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/china-institute-spy-links-us-europe/
 - news | The Japan Times | 2026-12-12 | Ilia Malinin lands highest-scoring element in history en route to Grand Prix Final title | https://www.japantimes.co.jp/sports/2026/12/12/more-sports/ilia-malinin-grand-prix-final/
 - news | The Japan Times | 2026-12-12 | World’s oldest person Ethel Caterham dies at 117 | https://www.japantimes.co.jp/news/2026/12/12/world/science-health/worlds-oldest-person-dies/
 - news | The Japan Times | 2026-12-12 | France to exhume remains of William the Conqueror in 2027 | https://www.japantimes.co.jp/news/2026/12/12/world/science-health/france-exhume-william-the-conqueror/
+- news | The Japan Times | 2026-12-12 | U.S. Supreme Court to weigh Trump’s power to tap acting U.S. attorneys | https://www.japantimes.co.jp/news/2026/12/12/world/politics/supreme-court-trump-us-attorneys/
 - news | The Japan Times | 2026-12-12 | Australian researchers create font to frustrate AI bots | https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/science-health/font-frustrate-ai-bots/
 - news | The Japan Times | 2026-12-12 | Nearly 1,500 migrants sent back by Malaysia arrive in Myanmar | https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/migrants-malaysia-myanmar/
 - news | The Japan Times | 2026-12-12 | ‘A kinder place’: Sister of Osaka arson victim calls for dialogue in picture book | https://www.japantimes.co.jp/news/2026/12/12/japan/society/osaka-arson-victim-sister-picture-book/
 - news | The Japan Times | 2026-12-12 | U.S. Congress passes funding bill to avert Christmas shutdown | https://www.japantimes.co.jp/news/2026/12/12/world/politics/us-congress-funding-bill-passes-shutdown/
 - news | The Japan Times | 2026-12-12 | The loneliness of power in Xi’s China | https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/politics/xi-china-fourth-term-purges-analysis/
+- news | The Japan Times | 2026-12-12 | Anthony Joshua outlasts Tyson Fury as ‘Battle of Britain’ fails to live up to hype | https://www.japantimes.co.jp/sports/2026/12/12/more-sports/anthony-joshua-beats-tyson-fury/

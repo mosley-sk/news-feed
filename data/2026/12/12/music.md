@@ -1,4 +1,4 @@
-# music — 2026-12-12 (Tokyo) — 62 items
+# music — 2026-12-12 (Tokyo) — 64 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-11 | LUME is a FREE visualizer for whatever your computer is playing | https://bedroomproducersblog.com/2026/12/11/imaginando-lume/
@@ -41,6 +41,7 @@
 - news | KVR new plugins & apps | 2026-12-12 | Catfxnk Creative FxnkyCat Complete Bundle | https://www.kvraudio.com/product/fxnkycat-complete-bundle-by-catfxnk-creative?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42183
 - news | KVR new plugins & apps | 2026-12-12 | Catfxnk Creative FxnkyCat Dynamics Bundle | https://www.kvraudio.com/product/fxnkycat-dynamics-bundle-by-catfxnk-creative?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42184
 - news | KVR new plugins & apps | 2026-12-12 | Catfxnk Creative FxnkyCat SpaceVox Bundle | https://www.kvraudio.com/product/fxnkycat-spacevox-bundle-by-catfxnk-creative?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42185
+- news | KVR new plugins & apps | 2026-12-12 | Kazrog KComp | https://www.kvraudio.com/product/kcomp-by-kazrog?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42186
 - news | Music Business Worldwide | 2026-12-11 | Universal Music Group and Temasek to form $800m joint venture to invest in music catalogs from Greater China | https://www.musicbusinessworldwide.com/universal-music-group-and-temasek-to-form-800m-joint-venture-to-invest-in-music-catalogs-from-greater-china/
 - news | Music Business Worldwide | 2026-12-11 | From Universal Music’s $800m China gambit to Vevo’s shock shutdown… it’s MBW’s Weekly Round-Up | https://www.musicbusinessworldwide.com/from-universal-musics-800m-china-gambit-to-vevos-shock-shutdown-its-mbws-weekly-round-up/
 - news | MusicRadar | 2026-12-11 | Justice have no idea how many hours of music they created for GTA VI | https://www.musicradar.com/artists/producers-engineers/justice-have-no-idea-how-many-hours-of-music-they-created-for-gta-vi
@@ -48,6 +49,7 @@
 - news | MusicRadar | 2026-12-11 | QOTSA’s Troy Van Leeuwen on why he loves a battle-scarred guitar: “I can’t have anything nice” | https://www.musicradar.com/artists/troy-van-leeuwen-on-why-he-likes-a-guitar-with-scars
 - news | MusicRadar | 2026-12-11 | The most affordable option for adventures in ambient guitar? Meet the Klowra Posthaze Infinite Ensemble | https://www.musicradar.com/guitars/klowra-posthaze-infinite-ensemble
 - news | MusicTech | 2026-12-11 | As major labels bend the knee to Suno and ElevenLabs, indie labels fight for their rights | https://musictech.com/features/interviews/indie-labels-ai-music-licensing/
+- news | Pitchfork album reviews | 2026-12-12 | Firewater (30th Anniversary Edition) | https://pitchfork.com/reviews/albums/silkworm-firewater-30th-anniversary-edition/
 - news | Rekkerd | 2026-12-11 | Panorama Audio Labs releases Panomatrix multiband matrix processor | https://rekkerd.org/panorama-audio-labs-releases-panomatrix-multiband-matrix-processor/
 - news | Rekkerd | 2026-12-11 | MFKNE launches loop-based DAW for macOS | https://rekkerd.org/mfkne-launches-loop-based-daw-for-macos/
 - news | Rekkerd | 2026-12-11 | SoundMorph launches SPARK 2 electrical sound effects library | https://rekkerd.org/soundmorph-launches-spark-2-electrical-sound-effects-library/

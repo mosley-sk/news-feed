@@ -1,4 +1,4 @@
-# world — 2026-12-12 (Tokyo) — 143 items
+# world — 2026-12-12 (Tokyo) — 152 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-11 | Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power | https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss
@@ -58,6 +58,11 @@
 - news | Al Jazeera | 2026-12-12 | Harry, Meghan, Altman: What we know about the global passport data exposure | https://www.aljazeera.com/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure?traffic_source=rss
 - news | Al Jazeera | 2026-12-12 | Ryanair confirms data breach affecting 500,000 customers | https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss
 - news | Al Jazeera | 2026-12-12 | Maryland declares State of Emergency over cyberattacks | https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Anthony Joshua defeats Tyson Fury by decision in a heavyweight boxing fight | https://www.aljazeera.com/sports/2026/12/12/anthony-joshua-defeats-tyson-fury-by-decision-in-a-heavyweight-boxing-fight?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Milwaukee mosque shooting: What to know about gunman | https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Russia, Ukraine agree to Trump-mediated holiday ceasefires | https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | US agents search Shen Yun headquarters in New York | https://www.aljazeera.com/news/2026/12/12/us-agents-search-shen-yun-headquarters-in-new-york?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Why Israel’s closure of UNRWA schools continues despite UN demands | https://www.aljazeera.com/news/2026/12/12/why-israels-closure-of-unrwa-schools-continues-despite-un-demands?traffic_source=rss
 - news | BBC Asia | 2026-12-11 | Viral star Punch, the Japanese baby monkey, dies | https://www.bbc.co.uk/news/videos/c69w929ynr79o?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-11 | We feel really old after nine years in K-pop, say Stray Kids who are all under 30 | https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-11 | How Canada's Carney and India's Modi are mending ruptured ties | https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss
@@ -119,6 +124,9 @@
 - news | New York Times World | 2026-12-11 | Here’s How the United States Is Ruling Venezuela | https://www.nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.html
 - news | New York Times World | 2026-12-12 | He Helped Topple Maduro. A Giant Oil Deal Was His Reward. | https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html
 - news | New York Times World | 2026-12-12 | Indian Prime Minister Modi Holds Rally in Toronto, Drawing Thousands | https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html
+- news | New York Times World | 2026-12-12 | Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand. | https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html
+- news | New York Times World | 2026-12-12 | Harry Potter and the Prisoners of the Christmas Market Queue | https://www.nytimes.com/2026/12/12/world/europe/harry-potter-munich-christmas-market.html
+- news | New York Times World | 2026-12-12 | From the French Riviera, the Mayor of Cannes Shakes Up France’s Election | https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html
 - news | The Economist: The world this week | 2026-12-11 | Cover Story newsletter: How Putin’s war is wrecking Russia | https://www.economist.com/the-world-this-week/2026/12/11/cover-story-newsletter-how-putins-war-is-wrecking-russia
 - news | The Guardian World | 2026-12-11 | ‘Disgraceful’: Thames Water has spent £438m on fighting temporary nationalisation | https://www.theguardian.com/business/2026/dec/11/thames-water-fighting-temporary-nationalisation-legal-fees
 - news | The Guardian World | 2026-12-11 | Thomas Meaney leaves Granta after three and a half years as editor | https://www.theguardian.com/books/2026/dec/11/thomas-meaney-leaves-granta-after-three-and-a-half-years-as-editor
@@ -138,6 +146,7 @@
 - news | The Guardian World | 2026-12-11 | A-level and GCSE exams could feature more multiple-choice questions | https://www.theguardian.com/education/2026/dec/11/a-level-gcse-exams-multiple-choice-questions
 - news | The Guardian World | 2026-12-11 | Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM | https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm
 - news | The Guardian World | 2026-12-12 | The key questions about Andy Burnham’s meetings with Manchester City officials | https://www.theguardian.com/politics/2026/dec/12/the-key-questions-about-andy-burnhams-meetings-with-manchester-city-officials
+- news | The Guardian World | 2026-12-12 | Who is David Lisnard, the hardline libertarian emerging as a challenger to Marine Le Pen? | https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen
 - official | UN News | 2026-12-11 | Ukraine: WHO delivers trauma kits amid spike in casualties | https://news.un.org/feed/view/en/story/2026/12/1168984
 - official | UN News | 2026-12-11 | ‘The world can change’: Children take centre stage as UNICEF turns 80 | https://news.un.org/feed/view/en/story/2026/12/1168992
 - official | UN News | 2026-12-11 | World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack | https://news.un.org/feed/view/en/story/2026/12/1168993
