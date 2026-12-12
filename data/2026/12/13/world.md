@@ -1,4 +1,4 @@
-# world — 2026-12-13 (Tokyo) — 60 items
+# world — 2026-12-13 (Tokyo) — 62 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-12 | Palestinian triathlete chases Olympic dream in brother’s memory | https://www.aljazeera.com/video/newsfeed/2026/12/12/palestinian-triathlete-chases-olympic-dream-in-brothers-memory?traffic_source=rss
@@ -35,6 +35,7 @@
 - news | BBC World | 2026-12-12 | Blast at Serbia explosives factory kills 11 and injures more than 1,700 | https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-12 | Why Indian men and women migrate to different places | https://www.dw.com/en/why-indian-men-and-women-migrate-to-different-places/a-80202034?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-12 | Serbia: Is the Balkans' arms powerhouse in trouble? | https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-12 | In Gaza, Morocco balances ties with Israel and aid for Palestinians | https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-12 | Deadly blast hits Serbian factory, injuring hundreds of people | https://www.france24.com/en/video/20261212-deadly-blast-hits-serbian-factory-injuring-hundreds-of-people
 - news | France 24 | 2026-12-12 | Gaza doctors save baby from womb of mother killed in Israeli airstrike | https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike
 - news | France 24 | 2026-12-12 | Houthis say 55 killed in prison strike | https://www.france24.com/en/houthis-say-55-killed-in-prison-strike
@@ -44,6 +45,7 @@
 - news | France 24 | 2026-12-12 | Serbia: Massive blasts at explosives factory, hundreds wounded | https://www.france24.com/en/serbia-massive-blasts-at-explosives-factory-hundreds-wounded
 - news | France 24 | 2026-12-12 | The return of the Spanish Separatist | https://www.france24.com/en/tv-shows/spotlight/20261212-the-return-of-the-spanish-separatist
 - news | France 24 | 2026-12-12 | Accident or Sabotage? Serbia’s factory disaster | https://www.france24.com/en/tv-shows/spotlight/20261212-accident-or-sabotage-serbia-s-factory-disaster
+- news | France 24 | 2026-12-12 | Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks | https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war
 - news | New York Times World | 2026-12-12 | A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul. | https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html
 - news | New York Times World | 2026-12-12 | The authorities are not ruling out sabotage in explosives factory blast. | https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/the-authorities-are-not-ruling-out-sabotage-in-explosives-factory-blast
 - news | New York Times World | 2026-12-12 | Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion | https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html

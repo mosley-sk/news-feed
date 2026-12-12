@@ -1,4 +1,4 @@
-# tech — 2026-12-13 (Tokyo) — 23 items
+# tech — 2026-12-13 (Tokyo) — 24 items
 # kind | source | published | title | link
 
 - news | Hacker News (200+ points) | 2026-12-09 | I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet | https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html
@@ -11,6 +11,7 @@
 - news | TechCrunch | 2026-12-12 | Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers | https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/
 - news | TechCrunch | 2026-12-12 | Can Rivian’s adventurous spirit survive the robotaxi era? | https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/
 - news | TechCrunch | 2026-12-12 | Done obsessing over Spotify Wrapped? Meet the copycats | https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/
+- news | TechCrunch | 2026-12-12 | Google may have paused its work with data labeling startup Mercor | https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/
 - news | Techmeme | 2026-12-12 | Brain mapping startup Kaon, which aims to develop AI models that decode human brain activity, raised $265M led by Andreessen Horowitz and UC Investments (Will Maddox/Axios) | https://www.techmeme.com/261212/p12#a261212p12
 - news | Techmeme | 2026-12-12 | The UK Atomic Energy Authority says it was hit by a cyber incident on Wednesday and has contained it; operational sites "remain safe and secure" (Rachel Millard/Financial Times) | https://www.techmeme.com/261212/p13#a261212p13
 - news | Techmeme | 2026-12-12 | Virgin Atlantic, Ryanair, Jet2 say customer data was affected by a breach at payment processor Apexx; Ryanair says about 500K customer details were taken (Peter Campbell/Financial Times) | https://www.techmeme.com/261212/p14#a261212p14

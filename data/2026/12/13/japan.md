@@ -1,4 +1,4 @@
-# japan — 2026-12-13 (Tokyo) — 15 items
+# japan — 2026-12-13 (Tokyo) — 20 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-12 | Trump urges Zelenskyy to go to Moscow for peace talks, FT reports | https://japantoday.com/category/world/trump-urges-zelenskiy-to-go-to-moscow-for-peace-talks-ft-reports
@@ -13,6 +13,11 @@
 - news | Japan Today | 2026-12-12 | BTS, Bruno Mars and The Weeknd had the highest-grossing tours in 2026: See the top 10 | https://japantoday.com/category/entertainment/bts-bruno-mars-and-the-weeknd-had-the-highest-grossing-tours-in-2026-see-the-top-10
 - news | Japan Today | 2026-12-12 | N Korea denounces Japan's recent deployment of long-range missiles | https://japantoday.com/category/politics/update1-n.-korea-denounces-japan%27s-recent-deployment-of-long-range-missiles
 - news | Japan Today | 2026-12-12 | Nissan to invest $1.4 billion in 3 U.S. plants to produce hybrids, others | https://japantoday.com/category/business/nissan-to-invest-1.4-billion-in-3-u.s.-plants-to-produce-hybrids-others
+- news | Japan Today | 2026-12-12 | Teen skater Shimada dazzles to win Grand Prix Final as Japan sweeps podium | https://japantoday.com/category/sports/teen-skater-mao-shimada-dazzles-to-win-grand-prix-final-as-japan-sweeps-podium
+- news | Japan Today | 2026-12-12 | Fukuoka police officer sent to prosecutors for leaking information about suspects to two acquaintances | https://japantoday.com/category/crime/fukuoka-police-officer-sent-to-prosecutors-for-leaking-information-about-suspects-to-two-acquaintances
+- news | Japan Today | 2026-12-12 | More chaos at Man City, this time on the field in a wild draw with Chelsea | https://japantoday.com/category/sports/liverpool-stumbles-again-in-premier-league-as-newcastle-brentford-strike-early-in-wins
+- news | Japan Today | 2026-12-12 | Nick Kyrgios makes a low-key return after cocaine ban, eyeing an Australian Open tennis wild card | https://japantoday.com/category/sports/nick-kyrgios-makes-a-low-key-return-after-cocaine-ban-eyeing-an-australian-open-tennis-wild-card
+- news | Japan Today | 2026-12-12 | Clayton has record test debut but New Zealand still has Australia in strife in 1st cricket test | https://japantoday.com/category/sports/blundell-hits-a-century-as-new-zealand-takes-a-101-run-lead-in-1st-cricket-test-against-australia
 - news | Nikkei Asia |  | 7-Eleven Japan woos 1mn Vietnamese, Nepalese residents with new food lineup | https://asia.nikkei.com/business/retail/7-eleven-japan-woos-1mn-vietnamese-nepalese-residents-with-new-food-lineup
 - news | Nikkei Asia |  | Well-behaved chatbots may support children, but cannot replace humans | https://asia.nikkei.com/opinion/well-behaved-chatbots-may-support-children-but-cannot-replace-humans
 - news | The Japan Times | 2026-12-12 | It was a small world for Japan’s stages in 2026 | https://www.japantimes.co.jp/culture/2026/12/13/stage/japanese-theater-2026/

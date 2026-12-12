@@ -1,10 +1,10 @@
 # Candidates — 2026-12-13 (Tokyo) — last 24h
-# 1014 items collected, 988 after mutes, 891 distinct stories; top stories per section below.
+# 763 items collected, 743 after mutes, 662 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (166 stories)
+## world (154 stories)
 - 8.5 | news | 6 sources: The Guardian World; France 24; DW World; BBC World +2 | 2026-12-12 | Catalan separatist leader returns to Spain after nine years in exile | https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile
   > Carles Puigdemont reiterates call for an independent Catalonia as he is greeted by thousands of supporters Carles Puigdemont, who was the leader of Catalonia’s failed attempt at independence in 2017, returned to Spain after nine years in exilereiterating his call for an independent Catalonia. Puigdemont had been given amnesty and was greeted on Saturday by thousands of supporters waving Catalan…
   also: https://www.france24.com/en/tv-shows/spotlight/20261212-the-return-of-the-spanish-separatist https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-world-4025-rdf
@@ -38,7 +38,7 @@
 - 4.0 | news | 1 sources: BBC World | 2026-12-11 | Eritrea threatens UK with 'reciprocal measures' over visa ban | https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss
   > The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.
 
-## japan (72 stories)
+## japan (76 stories)
 - 7.5 | news | 4 sources: Japan Today; Al Jazeera; The Japan Times; France 24 | 2026-12-12 | Putin agrees to holiday ceasefire | https://www.france24.com/en/putin-agrees-to-holiday-ceasefire
   > Ukraine says it is ready for a ceasefire over Christmas and the New Year, although Kyiv and Moscow have yet to agree on the exact dates. French President Emmanuel Macron is urging Donald Trump to invite Volodymyr Zelensky to next week’s G20 summit in Miami, hoping the meeting could pave the way for a truce. Jack Pownall has more.
   also: https://japantoday.com/category/world/russia%27s-putin-agrees-to-a-holiday-ceasefire-in-ukraine https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss
@@ -60,15 +60,11 @@
 - 3.0 | news | 1 sources: Japan Today | 2026-12-12 | BTS, Bruno Mars and The Weeknd had the highest-grossing tours in 2026: See the top 10 | https://japantoday.com/category/entertainment/bts-bruno-mars-and-the-weeknd-had-the-highest-grossing-tours-in-2026-see-the-top-10
   > Who had the biggest tours in 2026? The results might surprise you — but they shouldn't. According to Pollstar, who shared their top 10 highest-grossing tours…
 
-## markets (35 stories)
+## markets (34 stories)
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-12 | AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling | https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html
   > We trimmed a number of trim positions and selectively bought the dip in other names.
 - 3.0 | news | 1 sources: CNBC Finance | 2026-12-12 | 'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb | https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html
   > Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.
-- 3.0 | news | 1 sources: CNBC Top News | 2026-12-11 | More inflation data, AI earnings next week as hopes of a year-end rally dim | https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html
-  > Anything next week that revives some optimism could do much to lift the stock market, after this week's brutal sell-off.
-- 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-11 | Nvidia’s Jensen Huang frustrates Congress again. Is there a way Washington can oust him? | https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories
-  > Commerce Secretary Howard Lutnick also faces pressure and is due to appear on Capitol Hill next week.
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-11 | The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began | https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories
   > While some S&P 500 stocks saw increased volumes during the new ‘overnight’ session, most of the investors who traded were based in Asia.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-11 | Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens | https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html
@@ -81,8 +77,13 @@
   > Plus, Treasury yields fall further and airline stocks take off
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-12 | Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows | https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html
   > CNBC's All-America Economic Survey found voter approval of Trump's handling of inflation and the cost of living fell to a record low.
+- 3.0 | news | 1 sources: CNBC Top News | 2026-12-12 | The sell-off in these stocks may have gone too far after market’s steep pullback | https://www.cnbc.com/2026/12/12/the-sell-off-in-these-stocks-may-have-gone-too-far.html
+  > The S&P 500 finished Friday in the green despite a negative week. Some stocks may be poised for rebounds after all the selling.
+- 2.5 | news | 2 sources: CNBC Top News; NPR World | 2026-12-11 | Trump set to meet Xi for the fourth time this year at G20 summit | https://www.npr.org/2026/12/11/nx-s1-6069882/trump-set-to-meet-xi-for-the-fourth-time-this-year-at-g20-summit
+  > Leaders from the world's biggest economies gather in Florida next week. A fourth in-person meeting between President Trump and China's Xi Jinping is one of the…
+  also: https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html
 
-## tech (96 stories)
+## tech (85 stories)
 - 6.0 | blog,news | 3 sources: Mashable; Techmeme; Simon Willison | 2026-12-11 | OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement (OpenAI) | https://www.techmeme.com/261211/p29#a261211p29
   > OpenAI : OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement — We're introducing GPT-6.3 Astra, our new flagship model for your hardest work. It's smarter, faster, and a better collaborator.
   also: https://mashable.com/tech/openai-releases-gpt-6-3-astra https://simonwillison.net/2026/Dec/11/gpt-63-astra/
@@ -115,27 +116,28 @@
 - 3.0 | news | 1 sources: TechCrunch | 2026-12-12 | Done obsessing over Spotify Wrapped? Meet the copycats | https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/
   > Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.
 
-## science (122 stories)
-- 4.5 | journal | 1 sources: Science Advances | 2026-12-11 | Single-cell atlas of basal and learning-induced transcriptional dynamics underlying hippocampal aging and memory decline | https://www.science.org/doi/abs/10.1126/sciadv.aei2799?af=R
-  > Science Advances, Volume 12, Issue 50, December 2026.
-- 4.0 | institute | 1 sources: MIT News (research) | 2026-12-11 | From Earth, a new view of the universe | https://news.mit.edu/2026/from-earth-new-view-of-universe-1211
-  > With National Science Foundation support, MIT researchers are adapting fusion experiments to investigate stellar reactions and improve understanding of how stars form elements.
+## science (61 stories)
 - 3.0 | news | 1 sources: Phys.org | 2026-12-12 | Pikas could disappear from Rocky Mountain National Park this century | https://phys.org/news/2026-12-pikas-rocky-mountain-national-century.html
   > High in the Colorado Rockies, a population of American pikas appears to be aging even faster than America's human population. The ratio of juvenile to adult pikas dropped from almost 3 to 1 to less than 1 to 2 in just 40 years—from 1981 to 2020—in a long-studied population on Niwot Ridge in Boulder County, Colorado.
-- 3.0 | news | 1 sources: New Scientist | 2026-12-11 | Fusion reactor in China smashes duration power record | https://www.newscientist.com/article/2603880-fusion-reactor-in-china-smashes-duration-power-record/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
-  > Energy Singularity says it has achieved a record-breaking plasma reaction that lasted for over 3 hours
-- 3.0 | news | 1 sources: Phys.org | 2026-12-11 | Electrons gain a speed limit as simulated graphene cools below 10 kelvin | https://phys.org/news/2026-12-electrons-gain-limit-simulated-graphene.html
-  > Solid-state physicist Lukas Janssen and his postdoctoral researcher Zi Hong Liu explore how electrons behave in solids. They simulated bilayer graphene: two stacked layers of carbon, each just one atom thick. When the simulated material is cooled below 10 kelvin, its electrons begin to behave as though they are governed by Einstein's theory of relativity.
-- 3.0 | news | 1 sources: Phys.org | 2026-12-11 | Mars can help us better understand how the Earth's atmosphere functions | https://phys.org/news/2026-12-mars-earth-atmosphere-functions.html
-  > Atmospheric turbulence is the irregular motion of air that forms vortices of varying sizes. By studying these vortices we can learn about the motion of the air…
-- 3.0 | news | 1 sources: Phys.org | 2026-12-11 | Pressure pushes nickelate superconductivity close to liquid nitrogen's boiling point | https://phys.org/news/2026-12-pressure-nickelate-superconductivity-liquid-nitrogen.html
-  > Nickel oxide, or nickelate, works very well under pressure. A team including researchers from Stanford and SLAC National Accelerator Laboratory applied a huge…
 - 3.0 | news | 1 sources: Phys.org | 2026-12-11 | Hera's asteroids glimpsed in alignment | https://phys.org/news/2026-12-hera-asteroids-glimpsed-alignment.html
-  > Two asteroids seem to become one in these latest images from the European Space Agency's Hera mission for planetary defense. The 151-m-diameter…
+  > Two asteroids seem to become one in these latest images from the European Space Agency's Hera mission for planetary defense. The 151-m-diameter (495-foot-diameter) Dimorphos moonlet appears like a mound on the surface of the 730-m-diameter (2,400-foot-diameter) Didymos asteroid it orbits—but in fact the pair are a kilometer (0.6 miles) apart from each other in space.
 - 3.0 | news | 1 sources: Phys.org | 2026-12-11 | Asteroid sleuths identify 6,200 new prospects in Rubin Observatory data | https://phys.org/news/2026-12-asteroid-sleuths-prospects-rubin-observatory.html
-  > Astronomers have added 6,200 objects to their list of potentially new asteroids and comets, thanks to an automated search program that sifted through millions…
+  > Astronomers have added 6,200 objects to their list of potentially new asteroids and comets, thanks to an automated search program that sifted through millions of observations made by the Vera C. Rubin Observatory in just one month.
 - 3.0 | news | 1 sources: Phys.org | 2026-12-12 | Roman's detailed view of a changing galaxy | https://phys.org/news/2026-12-roman-view-galaxy.html
-  > The Nancy Grace Roman Space Telescope's (NGRST) first images earned all the enthusiasm they generated when they were released earlier this week. The colorful…
+  > The Nancy Grace Roman Space Telescope's (NGRST) first images earned all the enthusiasm they generated when they were released earlier this week. The colorful and stunning images of the Orion Nebula and the Carina Nebula Complex ignited our brains' wonder centers. However, one of the less colorful images tells a story that's equally fascinating, even if it's not as gaudy as some of the Roman's…
+- 3.0 | news | 1 sources: ScienceDaily top science | 2026-12-12 | NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision | https://www.sciencedaily.com/releases/2026/12/261212012815.htm
+  > NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole. Captured in just nine hours, the unprecedented image allows astronomers to reconstruct billions of years of cosmic history.
+- 3.0 | news | 1 sources: ScienceDaily top science | 2026-12-12 | NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image | https://www.sciencedaily.com/releases/2026/12/261212012807.htm
+  > NASA’s Roman Space Telescope has captured an extraordinary billion-pixel panorama of the Carina Nebula Complex, revealing more than 2 million stars in…
+- 3.0 | news | 1 sources: Phys.org | 2026-12-12 | This autonomous hovering robot could explore lunar lava tubes | https://phys.org/news/2026-12-autonomous-robot-explore-lunar-lava.html
+  > Lava tubes could be the key to exploring the moon, and maybe Mars, too. They're natural, ready-made subsurface shelters that could be turned into habitable…
+- 2.5 | journal | 1 sources: Nature Communications | 2026-12-12 | Seeing through randomness with topological light | https://www.nature.com/articles/s41467-026-79755-4
+  > Nature Communications, Published online: 12 December 2026; doi:10.1038/s41467-026-79755-4 Researchers show that optical topologies can transmit information…
+  also: https://www.nature.com/articles/s41467-026-79583-6
+- 2.5 | journal | 1 sources: Nature Communications | 2026-12-12 | Tip-sample junction states govern atomic-resolution contrast formation in conductive AFM of graphite | https://www.nature.com/articles/s41467-026-79757-2
+  > Nature Communications, Published online: 12 December 2026; doi:10.1038/s41467-026-79757-2 Contrast in atomic force microscopy images arises from the contact…
+- 2.5 | journal | 1 sources: Nature Communications | 2026-12-12 | Leveraging lignocellulosic biomass as photocatalysts to promote plant photosynthesis | https://www.nature.com/articles/s41467-026-79960-1
+  > Nature Communications, Published online: 12 December 2026; doi:10.1038/s41467-026-79960-1 Existing carbon- and metal-based nanomaterials can improve plant…
 
 ## physics (5 stories)
 - 2.5 | journal | 1 sources: Physical Review Letters | 2026-12-11 | Conserved Quantities Enable the Quantum Mpemba Effect in Weakly Open Systems | http://link.aps.org/doi/10.1103/xrfl-drcm
@@ -149,23 +151,21 @@
 - 2.5 | journal | 1 sources: Physical Review Letters | 2026-12-11 | X-Ray View of Ultrafast Néel Vector Dynamics: Direct Observation of Light-Induced Spin Reorientation in ${\mathrm{TmFeO}}_{3}$ | http://link.aps.org/doi/10.1103/1cbm-wc5p
   > Author(s): Somnath Jana, Ronny Knut, Dmytro Afanasiev, Niko Pontius, Christian Schüßler-Langeheine, Christian Tzschaschel, Daniel Schick, Alexey V. Kimel, Olof Karis, Clemens von Korff Schmising, and Stefan Eisebitt Using time-resolved x-ray magnetic linear dichroism in reflection geometry, we provide a direct, element-specific probe of the Néel vector dynamics in ${\text{TmFeO}}_{3}$ on…
 
-## biology (52 stories)
-- 4.5 | journal | 1 sources: eLife | 2026-12-11 | A quantitative framework dissects collective heat avoidance in Drosophila melanogaster | https://elifesciences.org/articles/108515
-  > Understanding how animals rely on sensory cues to navigate their world is essential to both neuroscience and the design of bio-inspired robots. Here, we investigate heat avoidance in Drosophila by combining a two-choice, temperature-controlled arena with deep-learning-based multi-fly tracking and statistical, machine-learning, and computational modeling tools. By decomposing avoidance behavior…
-- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-11 | Brain state-dependent reorganization of cortex-wide tactile responses in Shank3 mutant mice | https://www.biorxiv.org/content/10.64898/2026.12.10.772831v1?rss=1
-  > Individuals with autism spectrum disorder (ASD) can be either over- or under-responsive to touch, yet the neural basis of this heterogeneity is poorly understood. Tactile symptoms are particularly common in Phelan-McDermid syndrome (PMS), caused by haploinsufficiency of the synaptic gene SHANK3.Studies in Shank3-mutant mice have focused on local cortical circuits, leaving cortex-wide dynamics and…
-- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-11 | Brain-intrinsic innate inflammation engages glia but spares neuronal excitability | https://www.biorxiv.org/content/10.64898/2026.12.09.772537v1?rss=1
-  > Inflammation is widely held to promote seizures, but in vivo the brain's own innate immune response is intertwined with signals from the circulation, so whether this response can alter neuronal excitability by itself is unknown. Here we isolated this intrinsic response in mouse hippocampal slice cultures, which retain their resident glia but lack blood flow and circulating immune cells, by…
-- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-11 | Altered neural connectivity of phonatory and articulatory control during speech in Parkinson's disease | https://www.biorxiv.org/content/10.64898/2026.12.10.772869v1?rss=1
-  > Background: Parkinson's disease disrupts auditory-motor integration during speech. Behavioral studies suggest phonatory and articulatory control are impaired differently, but their neural correlates remain poorly understood. Objectives: To characterize oscillatory power and connectivity during phonatory and articulatory auditory feedback perturbations in Parkinson's disease, and to determine…
-- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-11 | Single-cell regulatory networks reveal convergent transcriptional mechanisms in Parkinson's and Alzheimer's disease | https://www.biorxiv.org/content/10.64898/2026.12.10.772530v1?rss=1
-  > Gene regulation is fundamental to maintaining cellular homeostasis and normal biological function. Gene regulatory networks (GRNs) provide a framework for understanding how transcription factors (TFs) and cis-regulatory elements (CREs) coordinate gene expression and how disruption of these regulatory interactions may contribute to neurodegenerative disease. Here, we constructed a…
-- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-11 | Aging Enhances Oculo-Neural Coupling During Speech Processing Under Competing Speech | https://www.biorxiv.org/content/10.64898/2026.12.10.772887v1?rss=1
-  > Aging affects auditory processing and speech comprehension, particularly under challenging listening conditions. Recent evidence has highlighted the role of…
+## biology (19 stories)
+- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-11 | Limited Generalization of Visual Representations from Static to Dynamic Conditions | https://www.biorxiv.org/content/10.64898/2026.12.10.773048v1?rss=1
+  > Studies of visual perception frequently use briefly presented static images, even though natural visual input is continuous and dynamic. Our aim in the present study was to determine the extent to which representations evoked during the presentation of complex, static stimuli generalize to movies involving those same stimuli. We used human magnetoencephalography (MEG) to compare the time course…
+- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-11 | Causal inference in scalable feedforward networks for multisensory integration across reference frames. | https://www.biorxiv.org/content/10.64898/2026.12.08.772350v1?rss=1
+  > To guide accurate movements, the brain has to infer the causal structure underlying multisensory signals. It must decide whether two sensory signals come from a common cause and should be combined, or from separate causes and should be kept apart. The hand we see and the hand we feel are usually the same hand, but in the rubber hand illusion they are not, and combining them distorts the perceived…
+- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-11 | Neutrophil JAK2 modulation improves Alzheimers disease (AD) outcomes in 3xTg female while worsening outcomes in 3xTg male. | https://www.biorxiv.org/content/10.64898/2026.12.10.773027v1?rss=1
+  > Neutrophils infiltrate the AD brain, contributing to blood-brain barrier disruption and neuroinflammation. Neutrophil depletion was shown to improve AD pathology. Our lab has recently shown that neutrophils from AD mice have impaired function; a phenomenon observed in neutrophils isolated from AD patients. Recently, we have demonstrated that JAK2 activation is important for various neutrophil…
+- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-11 | Distributed encoding of behavioral variables in auditory cortex shows structured laminar and subregional organization | https://www.biorxiv.org/content/10.64898/2026.12.09.772759v1?rss=1
+  > Sensory decision-making requires transforming sensory input into a motor choice by linking sensory and task-relevant information. Which neurons support this integration and whether they are enriched in certain cortical areas remains unclear. Here we performed in vivo 2-photon imaging of more than 200,000 neurons across different subregions, layers, and projection-defined populations of the mouse…
+- 3.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-11 | Normative modelling of morphological representations for zero-shot anomaly detection in brain MRI | https://www.biorxiv.org/content/10.64898/2026.12.10.772855v1?rss=1
+  > Unsupervised anomaly detection models typically learn normative image appearances from healthy brain MRI scans and quantify deviations from these norms to flag potential pathology. However, robust detection across diverse disorders and age groups remains challenging. Here we present Normorph, a normative morphological representation framework that models healthy brain anatomy across the human…
+- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-12 | The catechol structure of catecholamines rescues memory and synaptic function by reducing amyloid burden in an Alzheimer's disease mouse model | https://www.biorxiv.org/content/10.64898/2026.12.08.772097v1?rss=1
+  > Aims: Recent advances in immunotherapy for Alzheimer's disease (AD) have demonstrated the feasibility of reducing amyloid-beta deposits. Expanding strategies…
 
-## health (107 stories)
-- 4.5 | journal | 1 sources: Nature Medicine | 2026-12-11 | Delivering on the promise of cancer vaccines | https://www.nature.com/articles/s41591-026-04827-3
-  > Nature Medicine, Published online: 11 December 2026; doi:10.1038/s41591-026-04827-3 Recent results of a personalized neoantigen mRNA vaccine trial are invigorating cancer immunotherapy, but successful deployment and expansion of therapeutic vaccines to other tumor types will require more data and clear communication with patients.
+## health (73 stories)
 - 4.5 | preprint | 1 sources: medRxiv (all) | 2026-12-11 | Understanding Immigrants' Cancer Mortality Advantage: The Contributions of Health Insurance and Age at Diagnosis in the United States | https://www.medrxiv.org/content/10.64898/2026.12.09.26370102v1?rss=1
   > Introduction. Immigrants in the United States (US) have lower cancer mortality than their US-born counterparts. Yet the mechanisms underlying this 'advantage' remain poorly understood. Immigrants, particularly non-citizens, often face structural socioeconomic disadvantage, including high rates of poverty, uninsurance, and limited access to care. To what extent does such disadvantage shape their…
 - 4.0 | news | 1 sources: Medical Xpress | 2026-12-12 | Florida set to avoid the cost of new federal health insurance rules—but only because it insures fewer people | https://medicalxpress.com/news/2026-12-florida-federal-health-people.html
@@ -175,37 +175,39 @@
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-11 | Vowel Acoustic Differences Between Cognitively Unimpaired APOE-ε4 Carriers and Noncarriers | https://www.medrxiv.org/content/10.64898/2026.12.09.26370088v1?rss=1
   > Introduction: APOE E4 carriage increases the risk of late-onset Alzheimer's Disease (AD) and may be associated with subtle motor changes before cognitive impairment is clinically apparent. Speech production, which requires coordinated cognitive, linguistic, and sensorimotor processes, offers a potential window into these early changes. Within speech, vowel formants provide acoustic indices of…
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-11 | Where Need and Access Diverge: A Spatial Screening Framework for Locating Older Adults' Service Gaps Across New Jersey Census Tracts | https://www.medrxiv.org/content/10.64898/2026.12.09.26370086v1?rss=1
-  > Aging in place depends on access to nearby health and social services, yet need and access are rarely measured together at fine geographic scales, and county…
+  > Aging in place depends on access to nearby health and social services, yet need and access are rarely measured together at fine geographic scales, and county summaries and federal shortage designations can miss local gaps. We developed a tract-level framework for identifying where need and potential access diverge across New Jersey's 2,181 census tracts. A 14-indicator Need Index was paired with…
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-11 | Plasma cell-free RNA atlas reveals brain-periphery dysregulation in schizophrenia | https://www.medrxiv.org/content/10.64898/2026.12.10.26370110v1?rss=1
   > Monitoring central pathology and brain-periphery interplay in schizophrenia (SCZ) is hindered by brain inaccessibility and leukocyte dominance in whole blood.…
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-11 | Anxiety and depression in patients with inflammatory bowel disease undergoing biologic therapy: a follow up study in the later phase of the COVID-19 pandemic | https://www.medrxiv.org/content/10.64898/2026.12.10.26369916v1?rss=1
   > Objectives: Restriction measures under the coronavirus (COVID-19) pandemic imposed practical changes to the routine medical care of patients with inflammatory…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-11 | Multimodal, At-home Sleep Monitoring in Children: Feasibility, Cross-modal Agreement, and Complementary Measures of Sleep and Rest-Activity Rhythms using Consumer Devices | https://www.medrxiv.org/content/10.64898/2026.12.09.26369851v1?rss=1
+  > Study Objectives: Consumer devices designed for adults afford opportunities to study children's sleep. This pilot study evaluated the feasibility of concurrent…
 
-## energy (15 stories)
-- 4.5 | journal | 1 sources: Joule | 2026-12-11 | A rapid and scalable observable for battery capacity loss detection enabled by symmetric bipolar pulse perturbations | https://www.cell.com/joule/fulltext/S2542-4351(26)00442-3?rss=yes
-  > Rapid assessment of capacity loss is essential for sustainable battery system operation but remains challenging. This study identifies a physically interpretable observable from symmetric bipolar current pulses that enables capacity-loss detection across diverse fresh and retired lithium-ion batteries within minutes using standard electrical measurements.
-- 4.5 | journal | 1 sources: Joule | 2026-12-11 | Facilitating Martian atmosphere direct splitting via light-steered selective oxygen vacancies engineering | https://www.cell.com/joule/fulltext/S2542-4351(26)00440-X?rss=yes
-  > Direct splitting of the CO2-rich Martian atmosphere enables in situ co-production of fuel and oxygen on Mars, yet practical deployment is hindered by low production rate and high operation temperature. Gao et al. report a light-steered selective oxygen-vacancy engineering strategy that achieves high CO yields exceeding the thermodynamic equilibrium limit under simulated Martian conditions.…
+## energy (6 stories)
 - 3.0 | news | 1 sources: Electrek | 2026-12-11 | Idaho turns to solar + storage to ease a looming power shortfall | https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall/
   > Idaho Power expects a power shortfall in 2028, and it’s lining up a 200-megawatt (MW) solar farm and 100 MW of battery storage to help close the gap. Developer rPlus Energies expects to break ground on the Bluebird Energy Center in Ada County (where Boise is) in early 2027. more…
-- 2.5 | journal | 1 sources: Joule | 2026-12-11 | Target-oriented generative inverse design of thermoelectric generators | https://www.cell.com/joule/fulltext/S2542-4351(26)00441-1?rss=yes
-  > Introducing TEGGen, an AI-guided approach that generates multiple thermoelectric generator designs to meet desired voltage, power, and efficiency. By accounting for operating conditions and using latent-space optimization, TEGGen identifies diverse, feasible configurations. Two fabricated modules demonstrate nearly 2-fold enhancement of output power, highlighting a route toward…
 - 1.0 | news | 1 sources: Electrek | 2026-12-12 | Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks | https://electrek.co/2026/12/12/ferquiastur-goes-green-with-30-new-1142-hp-iveco-electric-semi-trucks/
   > Spanish logistics firm Ferquiastur is getting serious about electrifying its heavy truck fleet with the deployment of thirty new electric semi trucks from IVECO – each packing more than 1,100 peak hp from its zero-emission motors! more…
+- 1.0 | news | 1 sources: Electrek | 2026-12-12 | Zeekr celebrates 1 MILLION deliveries as it plans South American expansion | https://electrek.co/2026/12/12/zeekr-celebrates-1-million-deliveries-as-it-plans-south-american-expansion/
+  > This week, the Geely-owned Zeekr brand surpassed 1 million global deliveries as YTD sales volume surges over 80% – and that success is fueling a global expansion of the startup EV brand as it eyes its next million ! more…
+- 1.0 | news | 1 sources: Electrek | 2026-12-11 | Fully electric cars just outsold ICE cars in China over 12 months | https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/
+  > For the first time in China , fully electric cars outsold gas cars, diesels, and conventional hybrids combined over a full 12 months. And in November alone, more than half of the new cars sold in the world’s biggest auto market were fully electric. more…
+- 1.0 | news | 1 sources: Electrek | 2026-12-11 | Toyota’s bigger electric SUV gets up to $6,500 off in some places | https://electrek.co/2026/12/11/toyotas-bigger-electric-suv-up-to-6500-off/
+  > Toyota is sweetening the deal on its larger bZ Woodland, with discounts reaching up to $6,500 in some areas. more…
 
-## space (11 stories)
-- 3.0 | news | 1 sources: The Planetary Society | 2026-12-11 | A huge week for space | https://www.planetary.org/the-downlink/a-huge-week-for-space
-  > Roman’s first images, a NASA Authorization Act, the end of Mars Odyssey, and Tianwen-2 samples a quasi-moon.
+## space (7 stories)
 - 3.0 | news | 1 sources: Space.com | 2026-12-11 | On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century | https://www.space.com/space-exploration/on-this-day-in-space-december-11-2026
   > On Dec. 11, 1972, Apollo 17 became the last mission to land humans on the moon in the 20th century. Here's why it mattered.
 - 3.0 | news | 1 sources: Space.com | 2026-12-12 | Watch an exclusive clip from NOVA's new Vera C. Rubin Telescope special, 'Universe in Motion' (video) | https://www.space.com/astronomy/watch-an-exclusive-clip-from-novas-new-vera-c-rubin-telescope-special-universe-in-motion-video
   > 'You really feel your place in the universe. How small of a speck we are in the universe.'
 - 1.0 | news | 1 sources: Space.com | 2026-12-12 | Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14? | https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14
   > Cloud cover and bitterly cold temperatures could hamper Geminid meteor shower viewing this weekend. Here's where the best conditions are expected across the U.S.
-- 1.0 | news | 1 sources: Space.com | 2026-12-11 | Hannukah in space! NASA astronaut spins a dreidel aboard the International Space Station (video) | https://www.space.com/space-exploration/human-spaceflight/hannukah-in-space-nasa-astronaut-spins-a-dreidel-aboard-the-international-space-station-video
-  > Happy Hanukkah!
+- 1.0 | news | 1 sources: SpaceNews | 2026-12-12 | What comes next for the Space Development Agency | https://spacenews.com/what-comes-next-for-the-space-development-agency/
+  > In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force […] The post What comes next for the Space Development Agency appeared first on SpaceNews .
+- 1.0 | news | 1 sources: Space.com | 2026-12-11 | Too cold for meteors? How to make your camera watch the Geminid meteor shower for you | https://www.space.com/stargazing/too-cold-for-meteors-how-to-make-your-camera-watch-the-geminid-meteor-shower-for-you
+  > The Geminid meteor shower peaks overnight on Dec. 13–14. Here's how to capture shooting stars without spending hours out in the cold.
 
-## music (43 stories)
+## music (38 stories)
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-12 | TripperMusic WaveFreezer: Spectral Freeze Synth | https://www.kvraudio.com/product/wavefreezer-spectral-freeze-synth-by-trippermusic?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42204
   > https://www.youtube.com/watch?v=O8EoJeLYPPE WaveFreezer turns any sound into an endless, playable texture. Drop in any audio and park the playhead anywhere. WaveFreezer captures the spectral fingerprint of that exact moment and resynthesises it into a seamless, evolving sustain that you play like a real polyphonic synth. It isn't granular. There are no grains and no clicks, just a living tone…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-11 | TheForest Frambuesa | https://www.kvraudio.com/product/frambuesa-by-theforest?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42166
@@ -223,23 +225,22 @@
   > PRIMAL is a sound design instrument that creates the four elements from scratch . Every drop, crackle, rumble and gust is synthesised in real time from models…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-12 | Electronik Sound Lab Abyss Drums Lite | https://www.kvraudio.com/product/abyss-drums-lite-by-electronik-sound-lab?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42212
   > Abyss Drums Lite is the free edition of Abyss Drums , the eight-pad drum sampler from Electronik Sound Lab built around the complete Abyss FX engine. Every hit…
-- 4.0 | news | 1 sources: Synth Anatomy | 2026-12-11 | AudioThing Patchyard packs 15 years of DSP experience in a modular synth | https://synthanatomy.com/2026/12/audiothing-patchyard-packs-15-years-of-dsp-experience-in-a-modular-synth.html
-  > AudioThing Patchyard is a new modular Synthesizer for macOS, Linux, Windows, and iPadOS, featuring over 100 modules built on 15 years of DSP experience. Over…
-- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-11 | Saint Mike DSP OLIS | https://www.kvraudio.com/product/olis-by-saint-mike-dsp?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42165
-  > OLIS is an AI-assisted hybrid synthesizer. You describe a sound in words, in any language, and OLIS builds a playable synth patch from it, including the…
-- 4.0 | news | 1 sources: Rekkerd | 2026-12-11 | Vyray 2 per-band space reverb effect plugin by Monosounds | https://rekkerd.org/vyray-2-per-band-space-reverb-effect-plugin-by-monosounds/
-  > Monosounds has recently released an update to its reverb effect plugin that lets you draw on a round screen. Each part of the frequency range in Vyray 2 gets…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-11 | MaGeSY DSP ENGiNEER MiniDisc (MD) Plugin | https://www.kvraudio.com/product/minidisc-md-plugin-by-magesy-dsp-engineer?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42180
   > MiniDisc is back as a plugin! Rediscover the distinctive digital sound of the MiniDisc era with the Sony MiniDisc (MD) Plugin by MaGeSY DSP ENGiNEER . Inspired…
+- 4.0 | news | 1 sources: CDM (Create Digital Music) | 2026-12-11 | Markus Guentner on memory, Moll Reworks, and slow computers | https://cdm.link/markus-guentner-on-memory-moll-reworks-and-slow-computers/
+  > “I never tried to make anyone feel melancholic, joyful or anything else. Everyone connects their own story to the music” – in two sentences, Markus Guentner…
+- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-12 | Santiago Raymond Voz Prime | https://www.kvraudio.com/product/voz-prime-by-santiago-raymond?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42182
+  > Voz Prime - Cadeia Vocal Completa (VST3 para Windows). Do vocal cru ao som final num só plugin. Voz Prime junta 12 módulos de processamento vocal numa única…
+- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-12 | Catfxnk Creative FxnkyCat SpaceVox Bundle | https://www.kvraudio.com/product/fxnkycat-spacevox-bundle-by-catfxnk-creative?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42185
+  > FxnkyCat SpaceVox Bundle is FxnkyCat Vox and FxnkyCat Space together: the full vocal chain plus the effects that place it in the mix. Includes: FxnkyCat Vox:…
+  also: https://www.kvraudio.com/product/fxnkycat-dynamics-bundle-by-catfxnk-creative?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42184 https://www.kvraudio.com/product/fxnkycat-complete-bundle-by-catfxnk-creative?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42183
 
-## culture (93 stories)
+## culture (58 stories)
 - 4.0 | news | 3 sources: Rolling Stone; Variety; BBC World | 2026-12-11 | Gotye Sues Doechii for $10 Million Over ‘Somebody That I Used to Know’ Sample in ‘Anxiety’: I’ve ‘Not Received a Single Dollar’ | https://variety.com/2026/music/news/gotye-sues-doechii-10-million-anxiety-copyright-dispute-1236972839/
   > Singer-songwriter Gotye has filed a $10 million copyright lawsuit against rapper Doechii, claiming he hasn’t received a “single dollar” for sampling his 2011 hit “Somebody That I Used to Know” in her smash “Anxiety.” In the suit, reviewed by Variety and first reported by Billboard, attorneys for Gotye (real name Wouter De Backer) call the […]
   also: https://www.rollingstone.com/music/music-news/doechii-anxiety-lawsuit-gotye-sample-1235674684/ https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss
 - 3.0 | news | 1 sources: Polygon | 2026-12-12 | Mortal Kombat’s Johnny Cage Was Inspired by an ’80s Action Movie You Can Watch for Free | https://www.polygon.com/bloodsport-jean-claude-van-damme-80s-action-movie-free-streaming/
   > Bloodsport is streaming free on Pluto TV. Revisit the gloriously ridiculous '80s action movie that made Jean-Claude Van Damme a star.
-- 3.0 | news | 1 sources: Rolling Stone | 2026-12-11 | Dead Man’s Bones Reflect on Aging on New Ballad ‘Blue Light’ | https://www.rollingstone.com/music/music-news/dead-mans-bones-new-song-blue-light-ryan-gosling-1235674499/
-  > Ryan Gosling and Zach Shields share second new song after surprise return following 17-year hiatus
 - 3.0 | news | 1 sources: Mashable | 2026-12-12 | Moon phase today: What the Moon will look like on December 12, 2026 | https://mashable.com/science/moon-phase-today-dec-12-2026
   > See the Moon phase expected for December 12, 2026 as well as when the next Full Moon is expected.
 - 2.5 | news | 2 sources: Rolling Stone; The Hollywood Reporter | 2026-12-12 | Al Leong, Martial Artist and Bad Guy in ‘Die Hard,’ ‘Lethal Weapon’ and More, Dies at 74 | https://www.hollywoodreporter.com/movies/movie-news/al-leong-dead-die-hard-lethal-weapon-martial-artist-1236775363/
@@ -248,25 +249,23 @@
 - 2.5 | news | 2 sources: Rolling Stone; The Hollywood Reporter | 2026-12-12 | Where to Watch the 2026 Army-Navy Game Online | https://www.hollywoodreporter.com/tv/tv-news/watch-army-navy-game-2026-free-college-football-livestreams-1236775248/
   > The 127th annual Navy Midshipmen vs. Army Black Knights football game is set for Saturday, Dec. 12, at MetLife Stadium in East Rutherford, New Jersey.
   also: https://www.rollingstone.com/tv-movies/tv-movie-news/watch-army-navy-football-game-online-free-livestream-1235674785/
+- 1.0 | news | 1 sources: Polygon | 2026-12-12 | 6 Upcoming Steam Games To Wishlist From Game Awards Season Reveals | https://www.polygon.com/wishlister-dec-12/
+  > December marks the Game Awards, but also lots of smaller showcases too. Here are six games to Wishlist from non-TGA shows.
 
-## film (69 stories)
-- 4.0 | news | 1 sources: The Hollywood Reporter | 2026-12-11 | ‘In Waves’: How a Graphic Memoir of Love and Loss Became an Animated Heartbreaker | https://www.hollywoodreporter.com/movies/movie-features/in-waves-aj-dungo-graphic-memoir-animated-netflix-movie-1236774699/
-  > Director Phuong Mai Nguyen and author AJ Dungo on the home videos that shaped the movie, letting go of such a personal story and the scene that left Dungo in pieces.
-- 4.0 | news | 1 sources: The Hollywood Reporter | 2026-12-11 | Jimmy Kimmel Calls Trump the “Biggest, Fattest Hypocrite” Over Mar-a-Lago’s Foreign Worker Hiring | https://www.hollywoodreporter.com/news/politics-news/jimmy-kimmel-trump-hypocrite-mar-a-lago-foreign-workers-1236774997/
-  > "He didn't even hire his wife from America," the late-night host said after a report that Trump's Florida clubs are seeking 179 seasonal visa workers.
+## film (44 stories)
 - 3.0 | news | 1 sources: The Hollywood Reporter | 2026-12-12 | The Year ‘Alien’ Made Oscar Horror History | https://www.hollywoodreporter.com/movies/movie-news/alien-oscar-history-flashback-1236775211/
   > H.R. Giger’s fusion of organic forms and industrial machinery helped define Ridley Scott’s film and earn it the highest VFX honor.
-- 3.0 | news | 1 sources: The Hollywood Reporter | 2026-12-11 | Ike Barinholtz on His Elon Musk Portrayal in ‘Artificial’ and Possible Response From the Billionaire: “A Year From Now, I Might Be in Some Underwater Gulag” | https://www.hollywoodreporter.com/movies/movie-news/ike-barinholtz-elon-musk-portrayal-artificial-response-1236774927/
-  > Barinholtz stars alongside Andrew Garfield, Yura Borisov and Monica Barbaro in Luca Guadagnino's exploration of OpenAI.
 - 3.0 | news | 1 sources: Variety | 2026-12-12 | Denis Villeneuve Explains Bold ‘Dune 3’ Choices, From Aging Up Chalamet to Changing Zendaya’s Arc, and Casting Pattinson as Bond: ‘I Think the Pope Must Have an Opinion’ | https://variety.com/2026/film/awards/denis-villeneuve-dune-3-robert-pattinson-james-bond-1236972528/
   > Denis Villeneuve’s own mother has an opinion about James Bond. So do his brothers. And, he suspects, probably even the Pope. “Everybody has an opinion about Bond,” Villeneuve tells Variety. “Your president has an opinion about who should be Bond.” The debate quieted, at least officially, on Nov. 16, when Amazon MGM Studios named Robert […]
+- 1.0 | news | 1 sources: Variety | 2026-12-12 | David Fincher Has Become the AI Whipping Boy. But Is ‘Cliff Booth’ Just a Scapegoat for People’s Fears? | https://variety.com/2026/film/columns/david-fincher-is-now-the-ai-whipping-boy-1236969993/
+  > A few weeks ago, I took a test drive in a Tesla that had Full Self-Driving capabilities. My family was with me, and for half an hour we navigated the intricate streets of downtown Manhattan…with the car doing all the driving. It’s not like I hadn’t heard of this technology. But actually experiencing it — seeing […]
+- 1.0 | news | 1 sources: Variety | 2026-12-12 | James Cameron Denies ‘Bad Blood’ With Disney After Inking Skydance Deal and Says He’ll Continue the ‘Avatar’ Saga ‘When the Time is Right’ | https://variety.com/2026/film/news/james-cameron-disney-bad-blood-claim-skydance-deal-avatar-1236973187/
+  > James Cameron has responded to claims of a “strained relationship” with Disney after inking a new overall deal with Skydance on Thursday — and has offered insight into when he’ll return to the world of Pandora for another “Avatar” film. On Friday, Cameron took to X to respond to a piece published by TheWrap titled […]
+- 1.0 | news | 1 sources: Variety | 2026-12-12 | Lamorne Morris on Voicing Garfield and ‘Spider-Noir’ Golden Globe Noms Following Cancellation: ‘The Love Is Still Pouring In’ | https://variety.com/2026/tv/columns/lamorne-morris-garfield-spider-noir-golden-globe-noms-cancellation-1236972938/
+  > Everybody’s favorite grumpy, lasagna-loving cat, Garfield, is back in a new animated series on Paramount+, with Emmy-winning Lamorne Morris voicing the famous feline. “I played a clip for my daughter [Lily, who is 6], and she freaked out,” Morris told me at the show’s premiere on Dec. 7 at the Linwood Dunn Theater in Hollywood. […]
 
-## other (5 stories)
-- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-11 | Museu da Fábrica da Baleia do Boqueirão in Santa Cruz das Flores, Portugal | https://www.atlasobscura.com/places/museu-da-fabrica-da-baleia-do-boqueirao
-  > This museum gives you the history of the industry as well as the stories of the people involved in both Portuguese and English. There is a lifesize sperm whale mid-process in front of the building to give you a perspective of the giants these hunters were after. All of the equipment used in the factory is still there as are replicas of boats. The stories link the island of Flores with other…
-- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-11 | Tikaboo Valley in Nevada | https://www.atlasobscura.com/places/tikaboo-valley
-  > Along a dusty desert backroad in southern Nevada lies the convergence zone of two diverging species of yuccas. Tikaboo Valley is the sole meeting point of eastern and western Joshua trees. Western Joshua trees ( yucca brevifolia ), like those in Joshua Tree National Park, are found in the Mojave Desert regions of eastern California and western Nevada. Eastern Joshua trees ( yucca jaegeriana ) are…
-- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-11 | Kurukuru Wanko in Tokyo, Japan | https://www.atlasobscura.com/places/kurukuru-wanko
-  > Wanko soba is an eating custom from Iwate Prefecture in northern Japan, said to have been passed down for around 400 years in the Hanamaki area. Traditionally, a server stands beside each diner and flips a single mouthful of soba into their bowl the moment it's empty, again and again, until the diner surrenders by closing the lid. On the fifth floor of a building in Tokyo's Kabukicho district,…
+## other (2 stories)
 - 1.0 | news | 1 sources: Atlas Obscura | 2026-12-11 | Puppy Farm (Nông Trại Cún) in Lang Biang - Đà Lạt, Vietnam | https://www.atlasobscura.com/places/puppy-farm-nong-tr-i-cun
   > Da Lat sits 1,500 meters up in Vietnam's Central Highlands, cool enough to be called the city of eternal spring, but it never snows here. That hasn't stopped one hillside farm in the Mang Lin pine forest from building its own winter. Puppy Farm started as a place to meet dogs, and it still is: more than 100 of them from 36 breeds, many happy to shake a paw or stand on their hind legs for a photo.…
+- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-11 | Chu Dang Ya Volcano in Bien Ho, Vietnam | https://www.atlasobscura.com/places/chu-dang-ya-volcano
+  > Rising silently above the basalt plains of Gia Lai, Chu Dang Ya presents a mesmerizing geological juxtaposition of violent ancient origins and serene highland life. Millions of years ago, this land was a raging inferno of molten magma, leaving behind an extraordinary volcanic complex defined by three massive, adjacent funnel-shaped craters. Known in the indigenous Jrai language as the "wild…
