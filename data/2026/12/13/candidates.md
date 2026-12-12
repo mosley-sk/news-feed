@@ -1,10 +1,10 @@
 # Candidates — 2026-12-13 (Tokyo) — last 24h
-# 1041 items collected, 1015 after mutes, 919 distinct stories; top stories per section below.
+# 1007 items collected, 981 after mutes, 886 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (177 stories)
+## world (185 stories)
 - 8.5 | news | 6 sources: The Guardian World; DW World; France 24; BBC World +2 | 2026-12-12 | Catalan separatist leader returns to Spain after nine years in exile | https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile
   > Carles Puigdemont reiterates call for an independent Catalonia as he is greeted by thousands of supporters Carles Puigdemont, who was the leader of Catalonia’s failed attempt at independence in 2017, returned to Spain after nine years in exilereiterating his call for an independent Catalonia. Puigdemont had been given amnesty and was greeted on Saturday by thousands of supporters waving Catalan…
   also: https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-world-4025-rdf https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile
@@ -16,9 +16,15 @@
   also: https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss
 - 6.0 | news | 1 sources: France 24 | 2026-12-12 | EU agrees 22nd sanctions package against Russia, targeting athletes and shipping | https://www.france24.com/en/eu-agrees-22nd-sanctions-package-against-russia-targeting-athletes-and-shipping
   > The EU has reached a preliminary agreement on its 22nd package of sanctions against Russia. The proposed measures include visa bans on Russian combatants, as well as restrictions preventing Russian athletes and cultural officials from representing the country internationally. EU foreign ministers still need to formally approve the package on Monday before it can come into force. Peter O’Brien has…
+- 5.5 | news | 4 sources: Al Jazeera; The Guardian World; France 24; BBC World | 2026-12-12 | Gaza baby saved by C-section after Israeli airstrike kills mother | https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother
+  > Doctors perform emergency surgery after detecting vital signs from baby, whose father was also killed in the attack Doctors in Gaza managed to save a baby from his mother’s womb, delivering him successfully shortly after his mother and father were killed by an Israeli airstrike on their home overnight. Staff performed an emergency surgery to save the baby, who has not yet been given a name, after…
+  also: https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike
 - 5.5 | news | 4 sources: The Japan Times; BBC World; France 24; Al Jazeera | 2026-12-12 | US Senate passes stopgap funding bill to avert Christmas shutdown | https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown
-  > The Republican-led ⁠US Senate passed legislation late Friday to avert a holiday-season government shutdown just hours before a midnight deadline. While Democrats failed to include restrictions on military funding for the Iran war, the bill, which will be signed into law by President Donald Trump, keep most federal agencies funded until March 19.
+  > The Republican-led ⁠US Senate passed legislation late Friday to avert a holiday-season government shutdown just hours before a midnight deadline. While…
   also: https://www.japantimes.co.jp/news/2026/12/12/world/politics/us-congress-funding-bill-passes-shutdown/ https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss
+- 4.5 | news | 2 sources: Al Jazeera; France 24 | 2026-12-12 | What we know: The Serbian factory blast devastating an entire town | https://www.france24.com/en/europe/20261212-what-we-know-the-serbian-factory-blast-devastating-an-entire-town
+  > A massive blast in a southwest suburb of Serbia's capital Belgrade rocked an explosives factory on Saturday, devastating a nearby small town. A preliminary…
+  also: https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications?traffic_source=rss
 - 4.5 | news | 2 sources: Al Jazeera; The Japan Times | 2026-12-11 | Russia’s Putin agrees to a holiday ceasefire in Ukraine | https://www.japantimes.co.jp/news/2026/12/12/world/russia-putin-holiday-ceasefire-ukraine/
   > The ceasefire, with details yet to be finalized, is set to take place over the New Year and Orthodox Christmas in early January.
   also: https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss
@@ -32,22 +38,17 @@
   also: https://www.aljazeera.com/video/newsfeed/2026/12/11/punch-the-monkey-dies-in-japanese-zoo?traffic_source=rss https://www.bbc.co.uk/news/videos/c69w929ynr79o?at_medium=RSS&at_campaign=rss
 - 4.0 | news | 1 sources: BBC World | 2026-12-11 | Harry, Meghan and ex-PMs' passports appear to have been exposed in breach | https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss
   > The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports…
-- 4.0 | official | 1 sources: UN News | 2026-12-11 | DR Congo: Ebola cases top 13,000 as fighting hampers response | https://news.un.org/feed/view/en/story/2026/12/1168991
-  > Fighting and artillery fire near a displacement camp in the eastern Democratic Republic of the Congo (DRC) are hampering efforts to contain an Ebola outbreak…
-- 4.0 | news | 1 sources: BBC World | 2026-12-11 | Eritrea threatens UK with 'reciprocal measures' over visa ban | https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss
-  > The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.
 
-## japan (64 stories)
+## japan (61 stories)
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-11 | Yen hovers near levels strategists flag for intervention risks | https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/
   > The currency fell 0.4% this week to trade at ¥161.39 against the dollar as of midday Friday trading in New York.
 - 5.0 | news | 1 sources: Nikkei Asia |  | US battery probe poses new tariff threat for China and Asian suppliers | https://asia.nikkei.com/economy/trade-war/trump-tariffs/us-battery-probe-poses-new-tariff-threat-for-china-and-asian-suppliers
-- 4.0 | news | 1 sources: Nikkei Asia |  | Chinese demand for Tokyo condos drops on tougher Japan visa rules | https://asia.nikkei.com/business/markets/property/chinese-demand-for-tokyo-condos-drops-on-tougher-japan-visa-rules
 - 4.0 | news | 1 sources: Japan Today | 2026-12-11 | Japan sets record ¥66.3 tril defense plan as U.S. presses allies for more | https://japantoday.com/category/politics/japan-sets-410-billion-defence-plan-as-us-presses-allies-for-more1
   > Japan on Friday said it will spend 66.3 trillion yen on its military over the next five ‌years, up 54% from the previous plan but short of the…
 - 4.0 | news | 1 sources: Japan Today | 2026-12-11 | Food consumption tax cut bill voted down by upper house panel | https://japantoday.com/category/politics/update1-japan-food-consumption-tax-cut-bill-voted-down-by-upper-house-panel
   > A Japanese Senate committee on Friday rejected a bill to temporarily cut the consumption tax on food and introduce income-based cash benefits for workers. The ruling Liberal Democratic…
 - 4.0 | news | 1 sources: Japan Today | 2026-12-11 | Japan not liable for accidents in U.S. nuclear project it finances, trade minister says | https://japantoday.com/category/politics/japan-not-liable-for-accidents-in-us-nuclear-project-it-finances-trade-minister-says
-  > Japan does not expect ‌to bear liability if an accident occurs at a small modular nuclear reactor (SMR) project financed under ‌its $550 billion U.S.…
+  > Japan does not expect ‌to bear liability if an accident occurs at a small modular nuclear reactor (SMR) project financed under ‌its $550 billion U.S. investment initiative, ⁠trade…
 - 4.0 | news | 1 sources: Japan Today | 2026-12-11 | Nagoya court orders gov't to pay damages over death of detained Sri Lankan | https://japantoday.com/category/crime/Nagoya-court-orders-gov%27t-to-pay-damages-over-death-of-detained-Sri-Lankan
   > A Japanese court on Friday ordered the government to pay 26 million yen in damages to the family of a Sri Lankan woman over her death at a…
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-11 | Hacker says he posted documents of world leaders in immigration system breach | https://www.japantimes.co.jp/news/2026/12/12/world/hacker-world-leaders-breach/
@@ -56,30 +57,31 @@
   > Nvidia's stock surged following Jensen Huang's surprise return as CEO, but those gains have vanished amid congressional scrutiny and warnings from the company…
 - 3.0 | news | 1 sources: Japan Today | 2026-12-11 | Surface-to-surface counterstrike missile system deployed to 2nd Japan site | https://japantoday.com/category/national/update1-surface-to-surface-counterstrike-missile-system-deployed-to-2nd-japan-site
   > The Defense Ministry on Friday deployed a long-range missile system at a Ground Self-Defense Force base in Hokkaido, northern Japan, making it the country's…
+- 3.0 | news | 1 sources: Nikkei Asia |  | US-China AI safety talks falter under fresh chip export curbs | https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs
 
-## markets (64 stories)
-- 6.0 | news | 3 sources: CNBC Top News; MarketWatch Top Stories; Techmeme | 2026-12-11 | Anthropic co-founder and Chief Compute Officer Tom Brown says he and his wife will give their personal Anthropic shares to ~20M US children via Trump Accounts (Axios) | https://www.techmeme.com/261211/p25#a261211p25
-  > Axios : Anthropic co-founder and Chief Compute Officer Tom Brown says he and his wife will give their personal Anthropic shares to ~20M US children via Trump Accounts — Anthropic co-founder and chief compute officer Tom Brown and his wife will gift their personal Anthropic shares to some 20 million American children via Trump Accounts.
-  also: https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html https://www.marketwatch.com/story/millions-of-anthropic-shares-are-set-to-land-in-trump-accounts-following-spacexs-lead-d9a58258?mod=mw_rss_topstories
-- 4.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-11 | Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now | https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories
-  > At least 29 states and the District of Columbia will delay work requirements for Medicaid coverage, getting more time to sort through administrative burdens and educate the public about the new rules.
-- 4.0 | official | 1 sources: Federal Reserve press releases | 2026-12-11 | Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank | https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm
+## markets (49 stories)
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-12 | AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling | https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html
   > We trimmed a number of trim positions and selectively bought the dip in other names.
-- 3.0 | news | 1 sources: CNBC Top News | 2026-12-11 | Chicago Fed President Goolsbee worries that inflation is 'getting worse' | https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html
-  > Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.
-- 3.0 | news | 1 sources: CNBC Top News | 2026-12-11 | What the 10-year Treasury yield is telling us about interest rates in 2027 | https://www.cnbc.com/2026/12/11/what-the-10-year-treasury-yield-is-telling-us-about-interest-rates-in-2027.html
-  > The 10-year Treasury yield could offer important clues about where interest rates and inflation are headed in 2027.
-- 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-11 | Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue. | https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories
-  > The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-11 | OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model | https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html
   > OpenAI's latest release lands roughly a month after the launch of GPT-6.2 Astra, which disappointed users.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-11 | Cybersecurity stocks have been on a roll amid security fears. But investors are cautious about lofty valuations | https://www.cnbc.com/2026/12/11/cybersecurity-stocks-post-quantum-valuation-risk.html
   > The cybersecurity sector has major tailwinds behind it and its stocks are topping the S&P 500.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-11 | Lisa Cook lawyer questions DOJ's role in Trump committee's hearing | https://www.cnbc.com/2026/12/11/lisa-cook-trump-hearing-doj-hassett.html
   > National Economic Council Director Kevin Hassett, a member of President Donald Trump's committee investigating Cook, said the process is transparent and fair.
+- 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-11 | What made the Fed change its tune on inflation — and start talking tough about raising rates | https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories
+  > Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects.
+- 3.0 | news | 1 sources: CNBC Top News | 2026-12-11 | More inflation data, AI earnings next week as hopes of a year-end rally dim | https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html
+  > Anything next week that revives some optimism could do much to lift the stock market, after this week's brutal sell-off.
+- 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-11 | Nvidia’s Jensen Huang frustrates Congress again. Is there a way Washington can oust him? | https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories
+  > Commerce Secretary Howard Lutnick also faces pressure and is due to appear on Capitol Hill next week.
+- 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-11 | The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began | https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories
+  > While some S&P 500 stocks saw increased volumes during the new ‘overnight’ session, most of the investors who traded were based in Asia.
+- 3.0 | news | 1 sources: CNBC Top News | 2026-12-11 | Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens | https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html
+  > Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.
+- 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-11 | 19 stocks that were up at least 5% as the S&P 500 sank this week | https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories
+  > Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.
 
-## tech (126 stories)
+## tech (117 stories)
 - 5.0 | news | 1 sources: Techmeme | 2026-12-11 | Source: Howard Lutnick privately told senators to blame Scott Bessent for oversight lapses that let Nvidia chips reach China, ahead of next week's hearing (Wall Street Journal) | https://www.techmeme.com/261211/p34#a261211p34
   > Wall Street Journal : Source: Howard Lutnick privately told senators to blame Scott Bessent for oversight lapses that let Nvidia chips reach China, ahead of next week's hearing — Commerce secretary has hired outside advisers and told lawmakers to scrutinize Treasury secretary as he prepares for tough questions from committee
 - 4.5 | news | 2 sources: The Verge; Techmeme | 2026-12-11 | OpenAI says GPT-6.3 Astra can natively process audio and video together instead of as still images and transcripts, making video faster and cheaper to analyze (Emma Roth/The Verge) | https://www.techmeme.com/261211/p21#a261211p21
@@ -92,26 +94,25 @@
   > Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql…
 - 3.0 | news | 1 sources: Techmeme | 2026-12-12 | Brain mapping startup Kaon, which aims to develop AI models that decode human brain activity, raised $265M led by Andreessen Horowitz and UC Investments (Will Maddox/Axios) | https://www.techmeme.com/261212/p12#a261212p12
   > Will Maddox / Axios : Brain mapping startup Kaon, which aims to develop AI models that decode human brain activity, raised $265M led by Andreessen Horowitz and UC Investments — Brain tech startup Kaon launched Wednesday with $265 million to develop AI models that decode human brain activity.
-- 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-11 | Don McLean has died | https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/
-  > Article URL: https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/ Comments URL:…
-  also: https://neilmacintyre.com/posts/trace-act/ https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/
+- 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-09 | I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet | https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html
+  > Article URL: https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html Comments URL: https://news.ycombinator.com/item?id=50825488…
+  also: https://neilmacintyre.com/posts/trace-act/ https://earendil.com/posts/radius/
 - 3.0 | news | 1 sources: Techmeme | 2026-12-12 | The UK Atomic Energy Authority says it was hit by a cyber incident on Wednesday and has contained it; operational sites "remain safe and secure" (Rachel Millard/Financial Times) | https://www.techmeme.com/261212/p13#a261212p13
   > Rachel Millard / Financial Times : The UK Atomic Energy Authority says it was hit by a cyber incident on Wednesday and has contained it; operational sites…
-- 3.0 | news | 1 sources: Ars Technica | 2026-12-11 | Want to avoid mosquito bites? Skip the beer and sleep alone. | https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/
-  > "If you intend to minimize mosquito bites, perhaps go slow on the beer and add an extra layer of sunscreen."
-- 3.0 | news | 1 sources: The Verge | 2026-12-11 | Researcher accessed Sam Altman, Bill Gates, and world leaders’ passports after uncovering border control flaws | https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws
-  > A cybersecurity researcher accessed passport details belonging to OpenAI CEO Sam Altman, Bill Gates, Prince Harry and his wife Meghan Markle, along with…
-- 3.0 | news | 1 sources: Wired | 2026-12-11 | It’s Time for Nvidia to Grow Up—For Better or Worse | https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/
-  > Current and former employees described the multitrillion-dollar company as having messy and outdated internal processes.
+- 3.0 | news | 1 sources: The Verge | 2026-12-12 | OpenAI’s new water and power numbers are missing the big picture | https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures
+  > OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new…
+- 3.0 | news | 1 sources: TechCrunch | 2026-12-12 | Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers | https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/
+  > Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the…
+- 3.0 | news | 1 sources: TechCrunch | 2026-12-12 | OpenAI reportedly sees major revenue slowdown | https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/
+  > OpenAI reportedly missed most of its revenue targets in November.
+- 3.0 | news | 1 sources: Techmeme | 2026-12-12 | Zoomlogi, which develops AI agents for managing biopharma logistics, raised a $23M Series A led by Flare Capital Partners and a $5M seed led by General Catalyst (Will Maddox/Axios) | https://www.techmeme.com/261212/p16#a261212p16
+  > Will Maddox / Axios : Zoomlogi, which develops AI agents for managing biopharma logistics, raised a $23M Series A led by Flare Capital Partners and a $5M seed…
+- 3.0 | news | 1 sources: Techmeme | 2026-12-12 | Some US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of farmers use AI in their work (Eli Tan/New York Times) | https://www.techmeme.com/261212/p15#a261212p15
+  > Eli Tan / New York Times : Some US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of…
 - 3.0 | news | 1 sources: TechCrunch | 2026-12-11 | Anthropic co-founder Tom Brown is giving kids a piece of the AI boom | https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/
   > Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.
 - 3.0 | news | 1 sources: Techmeme | 2026-12-11 | GPT-6.3 Astra introduces a persistent mode in Codex and the Responses API, which OpenAI says lets it work independently for hours, sometimes more than a day (Zac Hall/9to5Mac) | https://www.techmeme.com/261211/p22#a261211p22
   > Zac Hall / 9to5Mac : GPT-6.3 Astra introduces a persistent mode in Codex and the Responses API, which OpenAI says lets it work independently for hours,…
-- 3.0 | news | 1 sources: Techmeme | 2026-12-11 | OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement (OpenAI) | https://www.techmeme.com/261211/p20#a261211p20
-  > OpenAI : OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI…
-  also: https://www.techmeme.com/261211/p29#a261211p29
-- 3.0 | news | 1 sources: Techmeme | 2026-12-11 | Brazil's Congress approves a 5% digital services tax on companies with €750M+ in global turnover, likely hitting Meta and Google, despite US tariff threats (Financial Times) | https://www.techmeme.com/261211/p16#a261211p16
-  > Financial Times : Brazil's Congress approves a 5% digital services tax on companies with €750M+ in global turnover, likely hitting Meta and Google, despite US…
 
 ## science (114 stories)
 - 4.5 | journal | 1 sources: Science Advances | 2026-12-11 | Single-cell atlas of basal and learning-induced transcriptional dynamics underlying hippocampal aging and memory decline | https://www.science.org/doi/abs/10.1126/sciadv.aei2799?af=R
@@ -204,32 +205,31 @@
   > Tens of shooting stars could be visible each hour as the Geminid meteor shower hits peak activity overnight on Dec. 13-14. Here's how to watch all the action online.
   also: https://www.space.com/stargazing/too-cold-for-meteors-how-to-make-your-camera-watch-the-geminid-meteor-shower-for-you
 
-## music (60 stories)
-- 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-11 | BangerLoops Chems - Afrobeats Loops | https://www.kvraudio.com/product/chems---afrobeats-loops-by-bangerloops?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42162
-  > Chems - Afrobeats Loops is a 240+ file, 100% royalty-free Afrobeats and Afro-fusion sample pack from BangerLoops. Mixed, EQ'd, and ready to drag-and-drop or customize in any DAW, Chems delivers guitars, brass, keys, groovy drums, percussion, and atmospheric vocals & harmonies for modern Afrobeats and Afro-Pop production. What's Included (240+ Files): - 140x WAV Loops (melodies, guitars, brass,…
-- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-11 | Paraflex Audio Paraflex DX | https://www.kvraudio.com/product/paraflex-dx-by-paraflex-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42161
-  > Even, clean dialogue, as it plays . Put DX on a dialogue track and it brings every line to one speech level, carries room tone across the cuts, turns noise and the room's echo down, and lines a lav up with the boom. Nothing to learn or analyse first. Key features Level : every line at the same speech level in LUFS, with a transparent peak catcher. Room tone that matches the room under the line,…
-  also: https://www.kvraudio.com/product/confluence-by-paraflex-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42160
-- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-11 | Paraflex Audio Afterglow | https://www.kvraudio.com/product/afterglow-by-paraflex-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42159
-  > A reverb that follows your chords . Long tails smear the old chord into the new one. Afterglow hears the chord change and moves the tail onto it, so pads, piano and held notes stay in tune as the progression moves. Key features Follow chords : the clashing notes of the tail crossfade or glide to the new chord. At 0 it is an ordinary reverb. Reads the chord from MIDI, a sidechain, the track itself…
-- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-11 | BangerLoops MAKEIT | https://www.kvraudio.com/product/makeit-by-bangerloops?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42156
-  > MAKEIT is a free, open-source (GPL-3.0) intention-based VST3 and Standalone mixing & mastering plugin created by Nouita / BangerLoops. Instead of dialing in technical EQ frequencies, ratios, and thresholds, MAKEIT lets music producers shape tracks, buses, and masters directly through 12 musical intentions: • Brighter — Bring out crisp clarity and top-end detail • Wider — Open up the stereo image…
-- 4.0 | news | 1 sources: Rekkerd | 2026-12-11 | Universal Audio UAD Pick 5x Bundle on sale for $59 USD | https://rekkerd.org/universal-audio-uad-pick-5x-bundle-on-sale/
-  > Plugin Boutique has launched an exclusive promotion on one of Universal Audio’s custom bundles. Offered at up to 40% off regular, the UAD Pick 5x Bundle is on sale for $59 USD through the end of the year. Choose any 5 titles from a range of 53 UAD plug-ins – legendary compressors, EQs, channel strips, [...] The post Universal Audio UAD Pick 5x Bundle on sale for $59 USD appeared first on…
-- 4.0 | news | 1 sources: Rekkerd | 2026-12-11 | Low End Candy releases Garbage multiband distortion plugin | https://rekkerd.org/low-end-candy-releases-garbage-multiband-distortion-plugin/
-  > Low End Candy has introduced a new multiband distortion effect aimed at bass music production. Garbage features up to four bands, two distortion stages on…
-- 4.0 | news | 1 sources: Rekkerd | 2026-12-11 | Save 75% on Epic Cinematic Bundle X3 for Kontakt by Hollywood Audio Design | https://rekkerd.org/epic-cinematic-bundle-x3-for-kontakt-by-hollywood-audio-design-on-sale/
-  > VST Alarm has launched a limited time promotion on a collection of Kontakt instrument libraries from Hollywood Audio Design. Offered at 75% off regular, Epic…
+## music (46 stories)
+- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-12 | TripperMusic WaveFreezer: Spectral Freeze Synth | https://www.kvraudio.com/product/wavefreezer-spectral-freeze-synth-by-trippermusic?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42204
+  > https://www.youtube.com/watch?v=O8EoJeLYPPE WaveFreezer turns any sound into an endless, playable texture. Drop in any audio and park the playhead anywhere. WaveFreezer captures the spectral fingerprint of that exact moment and resynthesises it into a seamless, evolving sustain that you play like a real polyphonic synth. It isn't granular. There are no grains and no clicks, just a living tone…
+- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-11 | TheForest Frambuesa | https://www.kvraudio.com/product/frambuesa-by-theforest?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42166
+  > Hybrid synthesizer: 6-operator FM and 3 wavetable oscillators Vocoder with recording, arpeggiator, and effects rack CODEC section with 18 modes 2114 presets VST3 and standalone, 64-bit Windows 10/11 Free demo, one-time payment, 1 license for 2 PCs. Read More
 - 4.0 | news | 1 sources: Gearnews | 2026-12-11 | Best New Synth Gifts Under $200 | https://www.gearnews.com/best-new-synth-gifts-synth/
-  > Looking for an affordable but fun present for a loved one (or yourself)? These are the best new synth gifts - and all for under 200 bucks. The post Best New…
+  > Looking for an affordable but fun present for a loved one (or yourself)? These are the best new synth gifts - and all for under 200 bucks. The post Best New Synth Gifts Under $200 appeared first on gearnews.com .
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-11 | Mulula VGM Loops/Lovac Beat Cava Vaco:The Brazilian cavaquinho, physically modelled | https://www.kvraudio.com/product/cava-vaco-the-brazilian-cavaquinho-physically-modelled-by-mulula-vgm-loops-lovac-beat?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42164
-  > Cavaco Vaco is a free virtual cavaquinho, the small 4-string guitar at the heart of samba, pagode and choro. It has no samples . Every note is built with…
+  > Cavaco Vaco is a free virtual cavaquinho, the small 4-string guitar at the heart of samba, pagode and choro. It has no samples . Every note is built with physical modelling: vibrating steel strings with real inharmonicity and a resonant wooden body. Every strum comes out a little different, like a real player. --Play it-- Hold any chord on your MIDI keyboard and it strums it with real cavaquinho…
 - 4.0 | news | 1 sources: Rekkerd | 2026-12-11 | A2D Sound releases AXIS stereo widener effect plugin | https://rekkerd.org/a2d-sound-releases-axis-stereo-widener-effect-plugin/
-  > A2D Sound has introduced a new stereo widener effect plugin for Windows and macOS (VST3, AU and AAX). Most ways of making a sound wider cost you something:…
+  > A2D Sound has introduced a new stereo widener effect plugin for Windows and macOS (VST3, AU and AAX). Most ways of making a sound wider cost you something: phasing in mono, wobble, or smeared transients. AXIS adds side information precisely to every source to widen vocals, synths, guitars, or even a mono recording, and when [...] The post A2D Sound releases AXIS stereo widener effect plugin…
 - 4.0 | news | 1 sources: Rekkerd | 2026-12-11 | AudioThing introduces Patchyard Modular Instrument and Effects Rack | https://rekkerd.org/audiothing-patchyard-modular-instrument-and-effects-rack/
   > AudioThing has announced early access to its new modular instrument and effects rack designed for building synths, sequences, and audio processors. Patchyard…
 - 4.0 | news | 1 sources: Rekkerd | 2026-12-11 | Ooze Factory releases Notes from the Dew Gland, Plasmatic Jazz Jelly & Ecstatic Voltage Cysts | https://rekkerd.org/ooze-factory-releases-notes-from-the-dew-gland-plasmatic-jazz-jelly-ecstatic-voltage-cysts/
   > Ooze Factory has released three new royalty-free sample packs by Angel Marcloid aka Fire-Toolz, a Warp Records recording artist, music producer,…
+- 4.0 | news | 1 sources: Synth Anatomy | 2026-12-11 | AudioThing Patchyard packs 15 years of DSP experience in a modular synth | https://synthanatomy.com/2026/12/audiothing-patchyard-packs-15-years-of-dsp-experience-in-a-modular-synth.html
+  > AudioThing Patchyard is a new modular Synthesizer for macOS, Linux, Windows, and iPadOS, featuring over 100 modules built on 15 years of DSP experience. Over…
+- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-11 | Saint Mike DSP OLIS | https://www.kvraudio.com/product/olis-by-saint-mike-dsp?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42165
+  > OLIS is an AI-assisted hybrid synthesizer. You describe a sound in words, in any language, and OLIS builds a playable synth patch from it, including the…
+- 4.0 | news | 1 sources: Rekkerd | 2026-12-11 | Vyray 2 per-band space reverb effect plugin by Monosounds | https://rekkerd.org/vyray-2-per-band-space-reverb-effect-plugin-by-monosounds/
+  > Monosounds has recently released an update to its reverb effect plugin that lets you draw on a round screen. Each part of the frequency range in Vyray 2 gets…
+- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-11 | MaGeSY DSP ENGiNEER MiniDisc (MD) Plugin | https://www.kvraudio.com/product/minidisc-md-plugin-by-magesy-dsp-engineer?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42180
+  > MiniDisc is back as a plugin! Rediscover the distinctive digital sound of the MiniDisc era with the Sony MiniDisc (MD) Plugin by MaGeSY DSP ENGiNEER . Inspired…
+- 4.0 | news | 1 sources: CDM (Create Digital Music) | 2026-12-11 | Markus Guentner on memory, Moll Reworks, and slow computers | https://cdm.link/markus-guentner-on-memory-moll-reworks-and-slow-computers/
+  > “I never tried to make anyone feel melancholic, joyful or anything else. Everyone connects their own story to the music” – in two sentences, Markus Guentner…
 
 ## culture (76 stories)
 - 4.0 | news | 3 sources: Rolling Stone; Variety; BBC World | 2026-12-11 | Gotye Sues Doechii for $10 Million Over ‘Somebody That I Used to Know’ Sample in ‘Anxiety’: I’ve ‘Not Received a Single Dollar’ | https://variety.com/2026/music/news/gotye-sues-doechii-10-million-anxiety-copyright-dispute-1236972839/

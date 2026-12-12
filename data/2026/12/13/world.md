@@ -1,4 +1,4 @@
-# world — 2026-12-13 (Tokyo) — 19 items
+# world — 2026-12-13 (Tokyo) — 41 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-12 | Palestinian triathlete chases Olympic dream in brother’s memory | https://www.aljazeera.com/video/newsfeed/2026/12/12/palestinian-triathlete-chases-olympic-dream-in-brothers-memory?traffic_source=rss
@@ -9,14 +9,36 @@
 - news | Al Jazeera | 2026-12-12 | Gaza doctors deliver baby after Israeli strike kills pregnant mother | https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss
 - news | Al Jazeera | 2026-12-12 | Why are tensions between Hezbollah and Lebanon’s government escalating? | https://www.aljazeera.com/video/newsfeed/2026/12/12/why-are-tensions-between-hezbollah-and-lebanons-government-escalating?traffic_source=rss
 - news | Al Jazeera | 2026-12-12 | Germany’s far-right says Tesla looking to invest in Saxony-Anhalt | https://www.aljazeera.com/video/newsfeed/2026/12/12/germanys-far-right-says-tesla-looking-to-invest-in-saxony-anhalt?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | US lawmakers give Trump greater control over copyright office | https://www.aljazeera.com/news/2026/12/12/us-lawmakers-give-trump-greater-control-over-copyright-office?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Serbia factory blast: What we know about the disaster and its implications | https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Fans mourn Punch, the lonely monkey who died at a Japan zoo | https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-punch-monkey-dies-japan-fans-mourn?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Arsenal vs Bournemouth: Premier League – teams, predictions, lineups | https://www.aljazeera.com/sports/2026/12/12/arsenal-vs-bournemouth-premier-league-teams-predictions-lineups?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities | https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Myanmar nationals returned from Malaysia despite risks of persecution | https://www.aljazeera.com/video/newsfeed/2026/12/12/myanmar-nationals-returned-from-malaysia-despite-risks-of-persecution?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Ben McKenzie: Inside the multibillion-dollar crypto gamble | https://www.aljazeera.com/video/upfront/2026/12/12/ben-mckenzie-inside-the-multibillion-dollar-crypto-gamble?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Iran shuts down schools, offices as energy shortage bites | https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Judge keeps 15-year-old girl in custody over fatal NYC subway attack | https://www.aljazeera.com/news/2026/12/12/judge-keeps-15-year-old-girl-in-custody-over-fatal-nyc-subway-attack?traffic_source=rss
 - news | BBC World | 2026-12-12 | Serbia explosion survivor describes waking to screams as blasts rocked homes | https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | Belgium's prime minister resigns after failed budget negotiations | https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-12 | 'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast | https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss
+- news | DW World | 2026-12-12 | Why Indian men and women migrate to different places | https://www.dw.com/en/why-indian-men-and-women-migrate-to-different-places/a-80202034?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-12 | Deadly blast hits Serbian factory, injuring hundreds of people | https://www.france24.com/en/video/20261212-deadly-blast-hits-serbian-factory-injuring-hundreds-of-people
+- news | France 24 | 2026-12-12 | Gaza doctors save baby from womb of mother killed in Israeli airstrike | https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike
 - news | France 24 | 2026-12-12 | Houthis say 55 killed in prison strike | https://www.france24.com/en/houthis-say-55-killed-in-prison-strike
 - news | France 24 | 2026-12-12 | Belgium government collapses, PM resigns after budget talks fail | https://www.france24.com/en/europe/20261212-belgium-government-collapses-pm-resigns-after-budget-talks-fail
 - news | France 24 | 2026-12-12 | Several killed in Serbia explosions | https://www.france24.com/en/video/20261212-several-killed-in-serbia-explosions
+- news | France 24 | 2026-12-12 | Belgian government collapses: King accepts PM's resignation after budget talks fail | https://www.france24.com/en/belgian-government-collapses-king-accepts-pm-s-resignation-after-budget-talks-fail
+- news | France 24 | 2026-12-12 | Serbia: Massive blasts at explosives factory, hundreds wounded | https://www.france24.com/en/serbia-massive-blasts-at-explosives-factory-hundreds-wounded
 - news | New York Times World | 2026-12-12 | A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul. | https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html
 - news | New York Times World | 2026-12-12 | The authorities are not ruling out sabotage in explosives factory blast. | https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/the-authorities-are-not-ruling-out-sabotage-in-explosives-factory-blast
 - news | New York Times World | 2026-12-12 | Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion | https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html
 - news | New York Times World | 2026-12-12 | Residents described scenes ‘straight out of an American movie.’ | https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/residents-described-scenes-straight-out-of-an-american-movie
+- news | New York Times World | 2026-12-12 | Serbia’s arms industry for years sold to Ukraine’s military, an audit shows. | https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/serbias-arms-industry-for-years-sold-to-ukraines-military-an-audit-shows
+- news | New York Times World | 2026-12-12 | Belgian Prime Minister Resigns as Budget Woes Topple Government | https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html
 - news | The Guardian World | 2026-12-12 | Catalan separatist leader returns to Spain after nine years in exile | https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile
+- news | The Guardian World | 2026-12-12 | UK’s nuclear agency forced to suspend operations after cybersecurity breach | https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach
+- news | The Guardian World | 2026-12-12 | Gaza baby saved by C-section after Israeli airstrike kills mother | https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother
+- news | The Guardian World | 2026-12-12 | UK seeks Trump backing for major debt deal for poorer countries | https://www.theguardian.com/world/2026/dec/12/uk-seeks-trump-backing-for-major-debt-deal-for-poorer-countries
+- news | The Guardian World | 2026-12-12 | Par for the course: Burnham swings into Miami to discuss priorities at G20 | https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai
+- news | The Guardian World | 2026-12-12 | Belgian government resigns after failure to agree cost-cutting budget | https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget
+- official | UN News | 2026-12-12 | Bringing war-torn Gaza’s historic Firas Market back to life | https://news.un.org/feed/view/en/story/2026/12/1168987
