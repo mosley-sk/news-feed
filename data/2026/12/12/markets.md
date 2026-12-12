@@ -1,4 +1,4 @@
-# markets — 2026-12-12 (Tokyo) — 69 items
+# markets — 2026-12-12 (Tokyo) — 70 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-11-21 | Inside California’s modern-day gold rush, where miners can bring in millions | https://www.cnbc.com/california-mining-modern-gold-rush/
@@ -37,6 +37,7 @@
 - news | CNBC Top News | 2026-12-12 | A pro-business mayor is shaking up France’s presidential race | https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html
 - news | CNBC Top News | 2026-12-12 | U.S. calls Mexico's manufacturing practices unreasonable and actionable under trade act | https://www.cnbc.com/2026/12/12/us-calls-mexicos-manufacturing-practices-unreasonable.html
 - news | CNBC Top News | 2026-12-12 | Data breaches hit European budget airlines including Ryanair and Wizz Air | https://www.cnbc.com/2026/12/12/data-breaches-hit-european-budget-airlines-including-ryanair-wizz-air.html
+- news | CNBC Top News | 2026-12-12 | Around 700 injured, others killed in Serbian defense facility blast | https://www.cnbc.com/2026/12/12/around-700-injured-others-killed-in-serbian-defense-facility-blast.html
 - official | Federal Reserve press releases | 2026-12-11 | Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank | https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm
 - news | MarketWatch Top Stories | 2026-12-11 | I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right? | https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-11 | Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders bet on end to Iran war | https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories

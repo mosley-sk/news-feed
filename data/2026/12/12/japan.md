@@ -1,4 +1,4 @@
-# japan — 2026-12-12 (Tokyo) — 72 items
+# japan — 2026-12-12 (Tokyo) — 73 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-11 | Trump invites Israel's Eisenkot to the White House as both sides seek to mend ties | https://japantoday.com/category/world/world-leaders-congratulate-israel%E2%80%99s-new-prime-minister-as-challenges-loom-on-his-first-day-in-office
@@ -51,6 +51,7 @@
 - news | Nikkei Asia |  | BYD's Racco struggles to break into Japan's EV market | https://asia.nikkei.com/business/automobiles/electric-vehicles/byd-s-racco-struggles-to-break-into-japan-s-ev-market
 - news | Nikkei Asia |  | Hong Kong activist investor files $2.7bn suit against ex-Nidec executives | https://asia.nikkei.com/business/companies/hong-kong-activist-investor-files-2.7bn-suit-against-ex-nidec-executives
 - news | Nikkei Asia |  | Takaichi's use of conspiracy YouTuber raises questions over democracy | https://asia.nikkei.com/spotlight/comment/takaichi-s-use-of-conspiracy-youtuber-raises-questions-over-democracy
+- news | Nikkei Asia |  | US-China AI safety talks falter under fresh chip export curbs | https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs
 - news | The Japan Times | 2026-12-11 | ‘Grand Theft Auto VI’ caps record-breaking run with top Game Awards win | https://www.japantimes.co.jp/culture/2026/12/12/entertainment-news/game-awards-gta6/
 - news | The Japan Times | 2026-12-11 | Even in active Japan, sitting is costing the country billions | https://www.japantimes.co.jp/life/2026/12/12/lifestyle/sitting-health-sedentary-lifestyle-effects-japan/
 - news | The Japan Times | 2026-12-11 | In Japan, the wrapping is as important as the gift itself | https://www.japantimes.co.jp/life/2026/12/12/lifestyle/gift-wrapping-japan-presents-christmas-shopping-furoshiki/

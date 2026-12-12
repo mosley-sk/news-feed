@@ -1,4 +1,4 @@
-# world — 2026-12-12 (Tokyo) — 193 items
+# world — 2026-12-12 (Tokyo) — 212 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-11 | Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power | https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss
@@ -77,6 +77,12 @@
 - news | Al Jazeera | 2026-12-12 | Serbia live: Explosion at Serbia defence facility injures 700 | https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss
 - news | Al Jazeera | 2026-12-12 | Large blasts in explosives factory near Belgrade | https://www.aljazeera.com/video/newsfeed/2026/12/12/large-blasts-in-explosives-factory-near-belgrade?traffic_source=rss
 - news | Al Jazeera | 2026-12-12 | India: When comedy is no laughing matter | https://www.aljazeera.com/video/101-east/2026/12/12/india-when-comedy-is-no-laughing-matter?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Houthis cut Taiz communications: What’s happening in Yemen’s besieged city? | https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Exclusive: The lawyer who fled Madagascar while fighting for her father | https://www.aljazeera.com/features/2026/12/12/exclusive-the-lawyer-who-fled-madagascar-while-fighting-for-her-father?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Haitians flee Carrefour, criticise gov’t anti-gang efforts | https://www.aljazeera.com/video/newsfeed/2026/12/12/haitians-flee-carrefour-criticise-govt-anti-gang-efforts?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Pregnant woman and husband among five killed in Israeli attacks on Gaza | https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Milwaukee mosque shooting: Did right-wing rhetoric drive hate? | https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | David Alston, victim in US’s Milwaukee shooting, remembered as ‘true hero’ | https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero?traffic_source=rss
 - news | BBC Asia | 2026-12-11 | Viral star Punch, the Japanese baby monkey, dies | https://www.bbc.co.uk/news/videos/c69w929ynr79o?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-11 | We feel really old after nine years in K-pop, say Stray Kids who are all under 30 | https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-11 | How Canada's Carney and India's Modi are mending ruptured ties | https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss
@@ -137,16 +143,20 @@
 - news | France 24 | 2026-12-12 | US Senate passes stopgap funding bill to avert Christmas shutdown | https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown
 - news | France 24 | 2026-12-12 | Gunman with swastika conducts deadly ‘targeted attack’ at US mosque | https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque
 - news | France 24 | 2026-12-12 | Massive blast at Serbian explosives factory injures many, forces evacuations | https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations
+- news | France 24 | 2026-12-12 | Rest in peace, Punch: Japan bids tearful adieu to beloved baby monkey | https://www.france24.com/en/asia-pacific/20261212-rest-in-peace-punch-japan-bids-tearful-adieu-to-beloved-baby-monkey
 - news | France 24 | 2026-12-12 | Huge blast at a Serbian explosives factory causes fatalities and injures hundreds | https://www.france24.com/en/video/20261212-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds
 - news | France 24 | 2026-12-12 | Gadi Eisenkot moves to rein in settlers | https://www.france24.com/en/gadi-eisenkot-moves-to-rein-in-settlers
 - news | France 24 | 2026-12-12 | Putin agrees to holiday ceasefire | https://www.france24.com/en/putin-agrees-to-holiday-ceasefire
 - news | France 24 | 2026-12-12 | Narendra Modi to meet Carney on Saturday | https://www.france24.com/en/narendra-modi-to-meet-carney-on-saturday
 - news | France 24 | 2026-12-12 | EU agrees 22nd sanctions package against Russia, targeting athletes and shipping | https://www.france24.com/en/eu-agrees-22nd-sanctions-package-against-russia-targeting-athletes-and-shipping
+- news | France 24 | 2026-12-12 | Catalan separatist leader Carles Puigdemont returns to Spain after nearly a decade in exile | https://www.france24.com/en/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nearly-a-decade-in-exile
+- news | France 24 | 2026-12-12 | Catalan separatist leader Puigdemont arrives in Spain after self-imposed exile | https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile
 - news | NPR World | 2026-12-11 | Indonesia elects new vice president as authorities probe alleged plot | https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot
 - news | NPR World | 2026-12-11 | Guggenheim Abu Dhabi opens, casting a light on global pop art | https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art
 - news | NPR World | 2026-12-11 | Trump set to meet Xi for the fourth time this year at G20 summit | https://www.npr.org/2026/12/11/nx-s1-6069882/trump-set-to-meet-xi-for-the-fourth-time-this-year-at-g20-summit
 - news | NPR World | 2026-12-11 | U.S. draw sets up Sweden showdown at 2027 Women's World Cup | https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027
 - news | NPR World | 2026-12-12 | A huge blast at a Serbian explosives factory causes fatalities and injures hundreds | https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds
+- news | NPR World | 2026-12-12 | Women drivers love these autorickshaws. So does Prince William's Earthshot Prize | https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws
 - news | New York Times World | 2026-12-11 | Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile | https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html
 - news | New York Times World | 2026-12-11 | Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders | https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html
 - news | New York Times World | 2026-12-11 | Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves | https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html
@@ -159,6 +169,13 @@
 - news | New York Times World | 2026-12-12 | Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand. | https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html
 - news | New York Times World | 2026-12-12 | Harry Potter and the Prisoners of the Christmas Market Queue | https://www.nytimes.com/2026/12/12/world/europe/harry-potter-munich-christmas-market.html
 - news | New York Times World | 2026-12-12 | From the French Riviera, the Mayor of Cannes Shakes Up France’s Election | https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html
+- news | New York Times World | 2026-12-12 | Is This Woman UK TikTok’s New Queen of Food? | https://www.nytimes.com/2026/12/12/world/europe/kathryn-turner-marks-spencer-food-tiktok-uk.html
+- news | New York Times World | 2026-12-12 | A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul. | https://www.nytimes.com/2026/12/12/world/europe/a-company-says-it-has-turned-pigeons-into-drones-scientists-are-crying-foul.html
+- news | New York Times World | 2026-12-12 | U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening | https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html
+- news | New York Times World | 2026-12-12 | Ethel Caterham, World’s Oldest Person, Dies at 117 | https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html
+- news | New York Times World | 2026-12-12 | Here’s the latest. | https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/heres-the-latest
+- news | New York Times World | 2026-12-12 | Canada’s National Security Shifts to Meet a Brave New World | https://www.nytimes.com/2026/12/12/world/canada/canadas-national-security-spy-defense.html
+- news | New York Times World | 2026-12-12 | Live Updates: Fatal Blasts at Serbian Explosives Plant Injure Hundreds | https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion
 - news | The Economist: The world this week | 2026-12-11 | Cover Story newsletter: How Putin’s war is wrecking Russia | https://www.economist.com/the-world-this-week/2026/12/11/cover-story-newsletter-how-putins-war-is-wrecking-russia
 - news | The Guardian World | 2026-12-11 | ‘Disgraceful’: Thames Water has spent £438m on fighting temporary nationalisation | https://www.theguardian.com/business/2026/dec/11/thames-water-fighting-temporary-nationalisation-legal-fees
 - news | The Guardian World | 2026-12-11 | Thomas Meaney leaves Granta after three and a half years as editor | https://www.theguardian.com/books/2026/dec/11/thomas-meaney-leaves-granta-after-three-and-a-half-years-as-editor
@@ -188,6 +205,8 @@
 - news | The Guardian World | 2026-12-12 | Huge blast at Serbian explosives factory injures hundreds and rips through industrial area | https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area
 - news | The Guardian World | 2026-12-12 | Hundreds injured as huge blast at Serbian explosives factory tears through homes and buildings – live | https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates
 - news | The Guardian World | 2026-12-12 | The Guardian charity telethon 2026: speak to our journalists and donate | https://www.theguardian.com/society/2026/dec/12/the-guardian-charity-telethon-2026-speak-to-our-journalists-and-donate
+- news | The Guardian World | 2026-12-12 | Cardiff the big winner of Joshua-Fury fight despite anticlimactic showdown | https://www.theguardian.com/sport/2026/dec/12/cardiff-the-big-winner-of-joshua-fury-fight-despite-anticlimactic-showdown
+- news | The Guardian World | 2026-12-12 | £90bn of water firms’ debts could be reclassified as UK government’s | https://www.theguardian.com/business/2026/dec/12/90bn-of-water-firms-debts-could-be-reclassified-as-uk-governments
 - official | UN News | 2026-12-11 | Ukraine: WHO delivers trauma kits amid spike in casualties | https://news.un.org/feed/view/en/story/2026/12/1168984
 - official | UN News | 2026-12-11 | ‘The world can change’: Children take centre stage as UNICEF turns 80 | https://news.un.org/feed/view/en/story/2026/12/1168992
 - official | UN News | 2026-12-11 | World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack | https://news.un.org/feed/view/en/story/2026/12/1168993

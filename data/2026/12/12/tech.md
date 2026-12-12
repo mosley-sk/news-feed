@@ -1,4 +1,4 @@
-# tech — 2026-12-12 (Tokyo) — 153 items
+# tech — 2026-12-12 (Tokyo) — 158 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-11 | Podcast: The New Apple Watch Will Record Everyone, All the Time | https://www.404media.co/podcast-the-new-apple-watch-will-record-everyone-all-the-time/
@@ -16,6 +16,7 @@
 - news | Ars Technica | 2026-12-11 | Ars is looking to hire a senior AI reporter—apply if that's you! | https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/
 - news | Ars Technica | 2026-12-11 | Discord is ditching Electron for a new Rust-based client | https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/
 - news | Ars Technica | 2026-12-11 | As medical bills crush Americans, healthcare CEOs take home $4.3B: Report | https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/
+- news | Ars Technica | 2026-12-12 | Astronaut, others' letters to Arthur C. Clarke need your help digitizing | https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/
 - blog | Google DeepMind blog | 2026-12-11 | Easing power grid congestion | https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
 - news | Hacker News (200+ points) | 2026-12-06 | My bike was stolen. I tracked it down and got it back | https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back
 - news | Hacker News (200+ points) | 2026-12-10 | Show HN: I built a retro game console for my kids | https://simedw.com/2026/12/10/skiva-retro-console/
@@ -41,6 +42,7 @@
 - news | Hacker News (200+ points) | 2026-12-11 | GPT-6.3 Astra | https://openai.com/index/introducing-gpt-6-3-astra/
 - news | Hacker News (200+ points) | 2026-12-11 | IBM banning communications about HashiCorp incident | https://twitter.com/GergelyOrosz/status/2131474363119800642
 - news | Hacker News (200+ points) | 2026-12-11 | GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task | https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence
+- news | Hacker News (200+ points) | 2026-12-11 | A kind thing more people should do | https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/
 - news | Hacker News (200+ points) | 2026-12-11 | Portable Markdown – A PDF Alternative | https://portablemarkdown.com
 - news | Hacker News (200+ points) | 2026-12-11 | Detecting unreported random number generation in scientific papers | https://moreisdifferent.blog/p/detecting-random-number-generator
 - news | Hacker News (200+ points) | 2026-12-11 | Cosmopolitan v5.0 | https://github.com/jart/cosmopolitan/releases/tag/5.0.0
@@ -154,3 +156,6 @@
 - news | Wired | 2026-12-12 | Home Chef Promo Codes for December 2026 | https://www.wired.com/story/home-chef-promo-code/
 - news | Wired | 2026-12-12 | Ancestry Coupons│50% Off│December 2026 | https://www.wired.com/story/ancestry-coupon-codes/
 - news | Wired | 2026-12-12 | Herman Miller Promo Codes: 40% Off December 2026 | https://www.wired.com/story/herman-miller-promo-code/
+- news | Wired | 2026-12-12 | Cozy Earth Cuddle Blanket Sale: Save 25 Percent | https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/
+- news | Wired | 2026-12-12 | WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works | https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/
+- news | Wired | 2026-12-12 | The Best Gifts for Book Lovers (2026): E-Readers, Handy Accessories, Book Sets | https://www.wired.com/story/gifts-for-book-lovers/
