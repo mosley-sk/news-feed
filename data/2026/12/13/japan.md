@@ -1,4 +1,4 @@
-# japan — 2026-12-13 (Tokyo) — 57 items
+# japan — 2026-12-13 (Tokyo) — 61 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-12 | Trump urges Zelenskyy to go to Moscow for peace talks, FT reports | https://japantoday.com/category/world/trump-urges-zelenskiy-to-go-to-moscow-for-peace-talks-ft-reports
@@ -40,6 +40,7 @@
 - news | The Japan Times | 2026-12-13 | Kozo Tashima feels future of FIFA at stake in upcoming presidential election | https://www.japantimes.co.jp/sports/2026/12/13/soccer/kozo-tashima-fifa-future/
 - news | The Japan Times | 2026-12-13 | Trump, on eve of G20 summit, urges Zelenskyy to agree to peace deal | https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-g20-zelenskyy-peace-deal/
 - news | The Japan Times | 2026-12-13 | Vance tells U.S. executives at G20 ‘era of globalism is over’ | https://www.japantimes.co.jp/news/2026/12/13/world/politics/vance-us-executives-g20-globalism/
+- news | The Japan Times | 2026-12-13 | U.S. warns China’s expanding arsenal poses ‘evolving challenge’ to stability | https://www.japantimes.co.jp/news/2026/12/13/world/politics/us-china-arsenal-stability/
 - news | The Japan Times | 2026-12-13 | Alice ‘Boss Huang’ ran a Megaspeed-linked Chinese firm for months after her official departure. It didn’t end well. | https://www.japantimes.co.jp/business/2026/12/13/tech/alice-huang-megaspeed-linked-chinese-firm/
 - news | The Japan Times | 2026-12-13 | Trump to host G20 and Xi dinner at his golf club | https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-g20-xi-dinner-golf-club/
 - news | The Japan Times | 2026-12-13 | Carney, Modi agree to trade and defense pacts in Canada-India reset | https://www.japantimes.co.jp/news/2026/12/13/world/politics/carney-modi-trade-defense-canada-india/
@@ -56,5 +57,8 @@
 - news | The Japan Times | 2026-12-13 | Netanyahu vows to fight Israel’s new government. It might be his last stand. | https://www.japantimes.co.jp/news/2026/12/13/world/politics/netanyahu-israel-new-government/
 - news | The Japan Times | 2026-12-13 | The women who built Japan’s economy now struggle to get by | https://www.japantimes.co.jp/business/2026/12/13/economy/women-japan-economy-struggle/
 - news | The Japan Times | 2026-12-13 | How a quirk of Russian geography suddenly became a flash point with Europe | https://www.japantimes.co.jp/news/2026/12/13/world/politics/russian-geography-flash-point-europe/
+- news | The Japan Times | 2026-12-13 | AI bust threat gets Xi’s attention as China faces off Against U.S. | https://www.japantimes.co.jp/business/2026/12/13/tech/ai-bust-threat-xi-china-us/
 - news | The Japan Times | 2026-12-13 | Ohio State star Jeremiah Smith wins Heisman Trophy | https://www.japantimes.co.jp/sports/2026/12/13/more-sports/jeremiah-smith-heisman-trophy/
 - news | The Japan Times | 2026-12-13 | Decision on NBA expansion to Seattle unlikely to be finalized until 2027 | https://www.japantimes.co.jp/sports/2026/12/13/basketball/nba/seattle-expansion-team-seattle/
+- news | The Japan Times | 2026-12-13 | Wing of missing training plane found on seabed off Ehime prefecture | https://www.japantimes.co.jp/news/2026/12/13/japan/missing-plane-wing-ehime/
+- news | The Japan Times | 2026-12-13 | Netflix deal for World Cup takes streaming services’ push into sports to new level | https://www.japantimes.co.jp/sports/2026/12/13/soccer/netflix-world-cup-deal-streaming/

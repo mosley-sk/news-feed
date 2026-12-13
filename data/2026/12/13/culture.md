@@ -1,4 +1,4 @@
-# culture — 2026-12-13 (Tokyo) — 29 items
+# culture — 2026-12-13 (Tokyo) — 44 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-12 | Crypto casino Stake ended its U.S. operations and partnerships | https://mashable.com/tech/crypto-casino-stake-ends-us-operations-and-influencer-partnerships
@@ -7,6 +7,14 @@
 - news | Mashable | 2026-12-12 | OpenAI releases GPT-6.3 Astra | https://mashable.com/tech/openai-releases-gpt-6-3-astra
 - news | Mashable | 2026-12-12 | Keep MS Word, Excel, and Outlook for life with a $199.97 payment | https://mashable.com/tech/dec-12-microsoft-office-2024-home-business-for-mac-or-pc-one-time-purchase
 - news | Mashable | 2026-12-12 | Give someone a lifetime of piano lessons for just $109.97 | https://mashable.com/life/dec-12-skoove-premium-lifetime-subscription-deal
+- news | Mashable | 2026-12-13 | NYT Connections hints today: Meanings for each word for Dec. 13, 2026 | https://mashable.com/entertainment/nyt-connections-hints-meanings-december-13-2026
+- news | Mashable | 2026-12-13 | NYT Connections hints today: Clues, answers for December 13, 2026 | https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-13-2026
+- news | Mashable | 2026-12-13 | NYT Strands hints, answers for December 13, 2026 | https://mashable.com/entertainment/strands-nyt-hint-december-13-2026
+- news | Mashable | 2026-12-13 | Wordle today: Answer, hints for December 13, 2026 | https://mashable.com/entertainment/wordle-today-answer-december-13-2026
+- news | Mashable | 2026-12-13 | Hurdle hints and answers for December 13, 2026 | https://mashable.com/entertainment/hurdle-hints-answers-december-13-2026
+- news | Mashable | 2026-12-13 | Moon phase today: What the Moon will look like on December 13, 2026 | https://mashable.com/science/moon-phase-today-dec-13-2026
+- news | Mashable | 2026-12-13 | Krillion answers today: One in a Krillion questions, answers for Dec. 13, 2026 | https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-13-2026
+- news | Mashable | 2026-12-13 | How to watch Titans vs. Lions in the NFL online for free | https://mashable.com/entertainment/titans-lions-nfl-2026-live-stream-for-free
 - news | Polygon | 2026-12-12 | High Stakes 'Pokémon' Card Burglary Sounds Straight Out Of 'GTA 6' | https://www.polygon.com/pokemon-tcg-anaheim-car-chase-burglary-aerial-video-upc-30th/
 - news | Polygon | 2026-12-12 | Fortnite Officially Reveals Big Plans for the Future | https://www.polygon.com/fortnite-future-plans-wonk-style-ui-overhaul-2027/
 - news | Polygon | 2026-12-12 | Fortnite Officially Reveals Winterfest 2026 with 2-Minute Trailer | https://www.polygon.com/fortnite-winterfest-2026-reveal-trailer/
@@ -21,6 +29,8 @@
 - news | Polygon | 2026-12-12 | GTA 6’s Boat Chases Do Not Need to Be So Annoying | https://www.polygon.com/gta-6-boat-chases/
 - news | Polygon | 2026-12-12 | 5 Years Later, Oscar Isaac’s Best Dune Line Is Still the Greatest Quote About Power in Sci-Fi History | https://www.polygon.com/dune-oscar-isaac-best-sci-fi-quote-about-power/
 - news | Polygon | 2026-12-13 | 5 Sci-Fi Sequels That Are 10/10 Masterpieces | https://www.polygon.com/best-sci-fi-movie-sequels-perfect-masterpieces/
+- news | Polygon | 2026-12-13 | 38 Years Later, Calvin and Hobbes’ Funniest Running Joke About Bedtime Still Holds Up | https://www.polygon.com/calvin-hobbes-hamster-huey/
+- news | Polygon | 2026-12-13 | 68 Years Later, Peanuts’ Most Mysterious Character Is Finally Making Her Official Debut — But There's a Catch | https://www.polygon.com/charlie-brown-pencil-pal-history-peanuts-snoopy-unleashed/
 - news | Rolling Stone | 2026-12-12 | ‘Ink’ Takes Us Back to the Beginning of the End | https://www.rollingstone.com/tv-movies/tv-movie-reviews/ink-review-danny-boyle-1235616890/
 - news | Rolling Stone | 2026-12-12 | Army–Navy Livestream: How to Watch the College Football Game Free | https://www.rollingstone.com/tv-movies/tv-movie-news/watch-army-navy-football-game-online-free-livestream-1235674785/
 - news | Rolling Stone | 2026-12-12 | Al Leong, Actor Who Played Henchman in ‘Die Hard’ and ‘Lethal Weapon,’ Dead at 74 | https://www.rollingstone.com/tv-movies/tv-movie-news/al-leong-actor-henchman-die-hard-lethal-weapon-dead-obit-1235675139/
@@ -30,3 +40,8 @@
 - news | Rolling Stone | 2026-12-12 | Brian Thompson’s Family Describes Grieving His Death While People Celebrated His Murder | https://www.rollingstone.com/culture/culture-news/brian-thompson-family-federal-judge-letters-sentencing-1235675182/
 - news | Rolling Stone | 2026-12-12 | Official ‘Home Alone’ Figurines Back in Stock for the Holidays, Amidst Host of New Movie Merch | https://www.rollingstone.com/product-recommendations/lifestyle/home-alone-little-people-collectors-set-merch-buy-online-1235675168/
 - news | Rolling Stone | 2026-12-12 | Tracy Marander, ‘The Unsung Hero of Nirvana’ Who Photographed ‘Bleach’ Cover, Dead at 61 | https://www.rollingstone.com/music/music-news/tracy-marander-kurt-cobain-girlfriend-bleach-cover-dead-1235662081/
+- news | Rolling Stone | 2026-12-13 | ‘SNL’ Cold Open: Pete Hegseth’s Christmas Party Toast Crumbles | https://www.rollingstone.com/tv-movies/tv-movie-news/snl-cold-open-pete-hegseth-christmas-party-toast-crumbles-1235675135/
+- news | Rolling Stone | 2026-12-13 | ‘SNL’ Weekend Update Mocks Jensen Huang’s ‘Parole’ Check-Ins With Congress | https://www.rollingstone.com/tv-movies/tv-movie-news/snl-weekend-update-mocks-jensen-huang-nvidia-parole-congress-1235675133/
+- news | Rolling Stone | 2026-12-13 | ‘SNL’: Talk Show Host Robert De Niro Keeps Talk to a Minimum | https://www.rollingstone.com/tv-movies/tv-movie-news/snl-talk-show-host-robert-de-niro-keeps-talk-minimum-1235675137/
+- news | Rolling Stone | 2026-12-13 | ‘SNL’: Drag-Dressing Mick Jagger and Husband Robert De Niro Visit Grandson Jesus | https://www.rollingstone.com/tv-movies/tv-movie-news/snl-mick-jagger-robert-de-niro-check-in-grandson-jesus-1235675261/
+- news | Rolling Stone | 2026-12-13 | ‘SNL’: Watch Slayyyter Perform ‘Brand New Chanel$,’ ‘Crank’ | https://www.rollingstone.com/music/music-news/snl-watch-slayyyter-performs-brand-new-chanel-crank-1235675126/

@@ -1,4 +1,4 @@
-# world — 2026-12-13 (Tokyo) — 127 items
+# world — 2026-12-13 (Tokyo) — 132 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-12 | Palestinian triathlete chases Olympic dream in brother’s memory | https://www.aljazeera.com/video/newsfeed/2026/12/12/palestinian-triathlete-chases-olympic-dream-in-brothers-memory?traffic_source=rss
@@ -59,6 +59,9 @@
 - news | Al Jazeera | 2026-12-13 | What the Houthis really want | https://www.aljazeera.com/opinions/2026/12/13/what-the-houthis-really-want?traffic_source=rss
 - news | Al Jazeera | 2026-12-13 | US Senator displays bomb casing decorated for Christmas | https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_us-senator-displays-bomb-casing-for-christmas-131226?traffic_source=rss
 - news | Al Jazeera | 2026-12-13 | Escaped tiger captured in India after eight-day search | https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | 2026: The year in pictures | https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion | https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | US’s Vance tells CEOs that ‘era of globalism is over’ | https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over?traffic_source=rss
 - news | BBC Asia | 2026-12-13 | The hunt for missing flight MH370 is back on - but would finding it solve the mystery? | https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | Serbia explosion survivor describes waking to screams as blasts rocked homes | https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | Belgium's prime minister resigns after failed budget negotiations | https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss
@@ -96,6 +99,7 @@
 - news | France 24 | 2026-12-13 | French right-wing presidential hopeful Lisnard holds key campaign rally | https://www.france24.com/en/france/20261213-french-right-wing-presidential-hopeful-lisnard-holds-key-campaign-rally
 - news | NPR World | 2026-12-12 | As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril | https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril
 - news | NPR World | 2026-12-12 | Massive explosion rips through Serbian sky early Saturday morning | https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning
+- news | NPR World | 2026-12-13 | New law bans Japanese princess from becoming empress, prompting protests | https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress
 - news | New York Times World | 2026-12-12 | A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul. | https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html
 - news | New York Times World | 2026-12-12 | The authorities are not ruling out sabotage in explosives factory blast. | https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/the-authorities-are-not-ruling-out-sabotage-in-explosives-factory-blast
 - news | New York Times World | 2026-12-12 | Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion | https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html
@@ -127,4 +131,5 @@
 - news | The Guardian World | 2026-12-13 | Can Europe create a rival to Elon Musk’s Starlink? | https://www.theguardian.com/business/2026/dec/13/can-europe-create-satellite-rival-to-elon-musk-starlink
 - news | The Guardian World | 2026-12-13 | The four key items in Andy Burnham’s bulging in-tray | https://www.theguardian.com/global/2026/dec/13/the-four-key-items-in-andy-burnhams-bulging-in-tray
 - news | The Guardian World | 2026-12-13 | ‘I feel such despair’: public sector pensions stopped without warning amid admin chaos | https://www.theguardian.com/politics/2026/dec/13/civil-service-teachers-pensions-schemes-admin-income-capita
+- news | The Guardian World | 2026-12-13 | UK and Denmark exploring youth mobility scheme to get round exclusion from EU deal | https://www.theguardian.com/world/2026/dec/13/uk-and-denmark-exploring-youth-mobility-scheme-to-get-round-exclusion-from-eu-deal
 - official | UN News | 2026-12-12 | Bringing war-torn Gaza’s historic Firas Market back to life | https://news.un.org/feed/view/en/story/2026/12/1168987

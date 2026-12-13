@@ -1,4 +1,4 @@
-# film — 2026-12-13 (Tokyo) — 30 items
+# film — 2026-12-13 (Tokyo) — 39 items
 # kind | source | published | title | link
 
 - news | IndieWire | 2026-12-12 | ‘My Body Had to Do Some Unthinkable Things’: Aaron Taylor-Johnson on the Hypothermia, Full-Frontal Nudity, and Starvation Required to Make ‘Werwulf’ | https://www.indiewire.com/features/interviews/aaron-taylor-johnson-interview-werwulf-nudity-1235236004/
@@ -15,6 +15,10 @@
 - news | The Hollywood Reporter | 2026-12-12 | ‘Harry Potter’ Actor Dominic McLaughlin Says Daniel Radcliffe Told Him to “Be Nice to the Crew” | https://www.hollywoodreporter.com/tv/tv-news/daniel-radcliffe-advice-new-harry-potter-dominic-mclaughlin-1236775430/
 - news | The Hollywood Reporter | 2026-12-12 | Tribeca Lisboa Festival’s Francisco Pedro Balsemão Talks Promoting Film, Artistic Expression in a Polarized World | https://www.hollywoodreporter.com/movies/movie-news/tribeca-lisboa-fest-co-founder-indie-filmmaking-polarized-world-1236775428/
 - news | The Hollywood Reporter | 2026-12-13 | UFC to Start Main Cards an Hour Earlier Next Year as Skydance Pushes for Growth (Exclusive) | https://www.hollywoodreporter.com/business/business-news/ufc-moves-main-event-start-times-hour-earlier-2027-1236774795/
+- news | The Hollywood Reporter | 2026-12-13 | Jamie Newton, Former ‘Survivor’ Player, Dies at 45 | https://www.hollywoodreporter.com/tv/tv-news/jamie-newton-dead-survivor-guatemala-season-11-1236775499/
+- news | The Hollywood Reporter | 2026-12-13 | J.K. Rowling Says She’s Not Attending ‘Harry Potter’ HBO Premiere Due to “Family Stuff” | https://www.hollywoodreporter.com/tv/tv-news/jk-rowling-not-attending-harry-potter-premiere-family-stuff-1236775504/
+- news | The Hollywood Reporter | 2026-12-13 | Robert De Niro Embodies ‘Taxi Driver’ for Method Acting ‘SNL’ Monologue | https://www.hollywoodreporter.com/tv/tv-news/robert-de-niro-snl-method-acting-monologue-slayyyter-1236775477/
+- news | The Hollywood Reporter | 2026-12-13 | Mick Jagger Joins Robert De Niro on ‘SNL’ for Virgin Mary Sketch | https://www.hollywoodreporter.com/tv/tv-news/mick-jagger-robert-de-niro-snl-virgin-mary-sketch-1236775535/
 - news | Variety | 2026-12-12 | Here’s Where to Watch Dmitry Bivol vs. Callum Smith Light Heavyweight Titles Boxing Match Live Online | https://variety.com/2026/shopping/news/how-to-watch-bivol-vs-smith-boxing-dazn-live-online-1236969933/
 - news | Variety | 2026-12-12 | Box Office: ‘Zero A.D.: The Birth of Christ’ Lands at No. 1 With $6.28 Million, Overtaking ‘The Hunger Games: Sunrise on the Reaping’ on Friday | https://variety.com/2026/film/box-office/box-office-zero-ad-hunger-games-sunrise-on-the-reaping-1236973111/
 - news | Variety | 2026-12-12 | Cannes Winner ‘The Dreamed Adventure’ Tops Hainan Island Festival as Trine Dyrholm Takes Acting Prize | https://variety.com/2026/film/festivals/cannes-winner-dreamed-adventure-hainan-island-film-festival-1236973133/
@@ -31,3 +35,8 @@
 - news | Variety | 2026-12-12 | ‘Harry Potter’ Actor Arabella Stanton Says Emma Watson ‘Hasn’t Reached Out’ Yet, but She Hopes to ‘Chat About Hermione’ in the Future: ‘It Would Be Great’ | https://variety.com/2026/tv/news/harry-potter-actor-emma-watson-hasnt-reached-out-hermione-1236973256/
 - news | Variety | 2026-12-13 | Quentin Tarantino Says It’s Hard to Find ‘Real Men’ in Hollywood Today: ‘I Could Throw Rocks All Day’ And Not Get One | https://variety.com/2026/film/news/quentin-tarantino-real-men-hollywood-1236973250/
 - news | Variety | 2026-12-13 | ‘Zero A.D.: The Birth of Christ’ Review: A Handsome but Dreary Nativity Story | https://variety.com/2026/film/reviews/zero-a-d-the-birth-of-christ-review-1236972477/
+- news | Variety | 2026-12-13 | ‘SNL’ Cold Open Sees Aziz Ansari’s Kash Patel, Colin Jost’s Pete Hegseth Make Fools of Themselves at White House Holiday Party | https://variety.com/2026/tv/news/snl-cold-open-aziz-ansari-kash-patel-colin-jost-hegseth-1236973296/
+- news | Variety | 2026-12-13 | ‘SNL’ Host Robert De Niro Channels ‘Taxi Driver’ in Gonzo Opening Monologue | https://variety.com/2026/tv/news/snl-robert-de-niro-taxi-driver-violent-opening-monologue-1236973300/
+- news | Variety | 2026-12-13 | ‘SNL’ Host Robert De Niro Bashes Trump: ‘Trump Is Destroying This Country!’ | https://variety.com/2026/tv/news/robert-de-niro-snl-bash-trupm-destroying-this-country-1236973308/
+- news | Variety | 2026-12-13 | Mick Jagger Dons Drag in Shock ‘SNL’ Cameo as the Virgin Mary’s Mother | https://variety.com/2026/tv/news/mick-jagger-virgin-mary-mother-snl-christmas-sketch-1236973313/
+- news | Variety | 2026-12-13 | ‘SNL’ Weekend Update Rips Into Former Israel PM Benjamin Netanyahu | https://variety.com/2026/tv/news/snl-weekend-update-benjamin-netanyahu-mockery-1236973317/
