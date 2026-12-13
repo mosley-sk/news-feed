@@ -1,0 +1,218 @@
+# wellness — 2026-12-13 (Tokyo) — 215 items
+# kind | source | published | title | link
+
+- blog | Barbell Medicine | 2026-05-20 | Strength Training Guide: How to Get Stronger | https://www.barbellmedicine.com/blog/strength-training-guide/
+- blog | Barbell Medicine | 2026-05-29 | Placebo and Nocebo Effects in Pain: How Words and Context Shape Recovery | https://www.barbellmedicine.com/blog/placebo-and-nocebo-effects-in-pain/
+- blog | Barbell Medicine | 2026-07-07 | How Fast Do You Lose Muscle and Strength When You Stop Training? | https://www.barbellmedicine.com/blog/how-fast-do-you-lose-muscle-and-strength/
+- blog | Barbell Medicine | 2026-07-21 | Why Regaining Weight Is Not a Failure of Discipline | https://www.barbellmedicine.com/blog/why-weight-regain-is-not-a-failure-of-willpower/
+- blog | Barbell Medicine | 2026-07-28 | How the Modern Food Environment Makes Overeating the Default | https://www.barbellmedicine.com/blog/how-the-modern-food-environment-makes-overeating-the-default/
+- blog | Barbell Medicine | 2026-08-03 | The Ultimate Guide to Exercise During Pregnancy | https://www.barbellmedicine.com/blog/exercise-during-pregnancy/
+- blog | Barbell Medicine | 2026-08-09 | Is BMI Accurate? A Physician’s Guide to Body Mass Index | https://www.barbellmedicine.com/blog/is-bmi-accurate/
+- blog | Barbell Medicine | 2026-10-08 | Collagen Protein: What It Is and Does It Work for Muscle, Tendons, Joints, and Skin? | https://www.barbellmedicine.com/blog/collagen-protein/
+- blog | Barbell Medicine | 2026-11-17 | Creatine: Benefits, Side Effects & Safe Consumption | https://www.barbellmedicine.com/blog/what-is-creatine/
+- blog | Barbell Medicine | 2026-11-17 | How To Measure Your Waist Circumference Correctly | https://www.barbellmedicine.com/blog/how-to-measure-your-waist-correctly/
+- blog | Bryan Johnson — Blueprint | 2026-08-11 | Gut Health and Longevity: What's the Link? | https://blueprint.bryanjohnson.com/blogs/news/gut-health-and-longevity
+- blog | Bryan Johnson — Blueprint | 2026-08-13 | Lasers vs. LLLT for Hair Loss | https://blueprint.bryanjohnson.com/blogs/news/lasers-vs-lllt-for-hair-loss
+- blog | Bryan Johnson — Blueprint | 2026-08-17 | What Is the Ideal Sleep Temperature? | https://blueprint.bryanjohnson.com/blogs/news/what-is-the-ideal-sleep-temperature
+- blog | Bryan Johnson — Blueprint | 2026-08-20 | What Does Collagen Do? | https://blueprint.bryanjohnson.com/blogs/news/what-does-collagen-do
+- blog | Bryan Johnson — Blueprint | 2026-08-24 | Kate Tolo is Starting a Female Protocol | https://blueprint.bryanjohnson.com/blogs/news/kate-tolo-is-starting-a-female-protocol
+- blog | Bryan Johnson — Blueprint | 2026-08-28 | What to Look for in a Sauna | https://blueprint.bryanjohnson.com/blogs/news/what-to-look-for-in-a-sauna
+- blog | Bryan Johnson — Blueprint | 2026-09-01 | 4 Mental Health Protocols | https://blueprint.bryanjohnson.com/blogs/news/mental-health-protocols
+- blog | Bryan Johnson — Blueprint | 2026-09-04 | 6 Eye Health Protocols | https://blueprint.bryanjohnson.com/blogs/news/6-eye-health-protocols
+- blog | Bryan Johnson — Blueprint | 2026-09-08 | Macadamia Nut Slaw Recipe | https://blueprint.bryanjohnson.com/blogs/news/macadamia-nut-slaw-recipe
+- blog | Bryan Johnson — Blueprint | 2026-09-15 | Cocoa Longevity Benefits | https://blueprint.bryanjohnson.com/blogs/news/cocoa-longevity-benefits
+- blog | Bryan Johnson — Blueprint | 2026-09-18 | 14 Brain Health Protocols | https://blueprint.bryanjohnson.com/blogs/news/brain-health-protocols
+- blog | Bryan Johnson — Blueprint | 2026-09-21 | Longevity Mix Smoothie Recipe | https://blueprint.bryanjohnson.com/blogs/news/longevity-mix-smoothie-recipe
+- blog | Bryan Johnson — Blueprint | 2026-09-23 | 4 Protocols to Follow After 40 | https://blueprint.bryanjohnson.com/blogs/news/4-protocols-to-follow-after-40
+- blog | Bryan Johnson — Blueprint | 2026-09-25 | Why Bryan Johnson Loves Berries | https://blueprint.bryanjohnson.com/blogs/news/why-bryan-johnson-loves-berries
+- blog | Bryan Johnson — Blueprint | 2026-09-30 | Is Vitamin D Good for Longevity? | https://blueprint.bryanjohnson.com/blogs/news/is-vitamin-d-good-for-longevity
+- blog | Bryan Johnson — Blueprint | 2026-10-05 | Protein for Longevity: Benefits, Best Sources, and How Much You Need | https://blueprint.bryanjohnson.com/blogs/news/protein-for-longevity
+- blog | Bryan Johnson — Blueprint | 2026-10-08 | Bryan Johnson's Longevity Bowl Recipe | https://blueprint.bryanjohnson.com/blogs/news/bryan-johnsons-longevity-bowl-recipe
+- blog | Bryan Johnson — Blueprint | 2026-10-14 | Bryan Johnson's Workout Protocol | https://blueprint.bryanjohnson.com/blogs/news/exercise-and-fitness-protocol-for-longevity
+- blog | Bryan Johnson — Blueprint | 2026-10-21 | Does Bryan Johnson Drink Coffee? | https://blueprint.bryanjohnson.com/blogs/news/does-bryan-johnson-drink-coffee
+- blog | Bryan Johnson — Blueprint | 2026-10-26 | Bryan Johnson's Social Media Fast | https://blueprint.bryanjohnson.com/blogs/news/bryan-johnsons-social-media-fast
+- blog | Bryan Johnson — Blueprint | 2026-10-28 | Vaginal Microbiome Test Launch | https://blueprint.bryanjohnson.com/blogs/news/vaginal-microbiome-test-launch
+- blog | Bryan Johnson — Blueprint | 2026-10-30 | Prenuvo is in the Protocol Marketplace | https://blueprint.bryanjohnson.com/blogs/news/prenuvo-protocol-marketplace
+- blog | Bryan Johnson — Blueprint | 2026-11-13 | Is Muscle Linked to Longevity? | https://blueprint.bryanjohnson.com/blogs/news/is-muscle-linked-to-longevity
+- blog | Bryan Johnson — Blueprint | 2026-11-18 | Bryan Johnson Reprogrammed His Cells Into Stem Cells | https://blueprint.bryanjohnson.com/blogs/news/bryan-johnson-stem-cells
+- blog | Bryan Johnson — Blueprint | 2026-11-20 | Fiber and Longevity: Should You Be Fibermaxxing? | https://blueprint.bryanjohnson.com/blogs/news/fiber-and-longevity
+- blog | Bryan Johnson — Blueprint | 2026-11-23 | Bryan Johnson's Pesto Recipe | https://blueprint.bryanjohnson.com/blogs/news/bryan-johnsons-pesto-recipe
+- blog | Bryan Johnson — Blueprint | 2026-11-30 | How to Get Healthy Hair | https://blueprint.bryanjohnson.com/blogs/news/how-to-get-healthy-hair
+- blog | Bryan Johnson — Blueprint | 2026-12-04 | Cholesterol and Your Menstrual Cycle | https://blueprint.bryanjohnson.com/blogs/news/cholesterol-menstrual-cycle
+- blog | Bryan Johnson — Blueprint | 2026-12-08 | Should You Share a Bed With Your Partner? | https://blueprint.bryanjohnson.com/blogs/news/should-you-share-a-bed-with-your-partner
+- blog | Bryan Johnson — Blueprint | 2026-12-10 | Brownie Mousse Bowl Recipe | https://blueprint.bryanjohnson.com/blogs/news/brownie-mousse-bowl-recipe
+- blog | FoundMyFitness | 2022-08-24 | #077 Rewriting genomes to eradicate disease and aging | Dr. George Church | https://foundmyfitness.libsyn.com/rewriting-genomes-to-eradicate-disease-and-aging-dr-george-church
+- blog | FoundMyFitness | 2022-12-06 | #078 Resistance training for time efficiency, body composition, and maximum hypertrophy | Brad Schoenfeld, Ph.D. | https://foundmyfitness.libsyn.com/078-brad-schoenfeld-phd-on-time-efficient-strategies-for-muscle-building
+- blog | FoundMyFitness | 2023-02-28 | #079 Blood-Brain Barrier Dysfunction in Alzheimer's Disease and Dementia | Axel Montagne, Ph.D. | https://foundmyfitness.libsyn.com/079-blood-brain-barrier-dysfunction-in-alzheimers-disease-and-dementia-axel-montagne-phd
+- blog | FoundMyFitness | 2023-05-30 | #080 How Heat Therapy Improves Slow Wave Sleep | https://foundmyfitness.libsyn.com/how-heat-therapy-improves-slow-wave-sleep
+- blog | FoundMyFitness | 2023-07-03 | #081 The Anabolic Potential of Omega-3 Fatty Acids | Chris McGlory, PhD | https://foundmyfitness.libsyn.com/chris-mcglory-phd-on-the-anabolic-potential-of-omega-3-fatty-acids
+- blog | FoundMyFitness | 2023-09-19 | #082 The Science of Vigorous Exercise — Should We Train Hard or Train Long? | Martin Gibala, Ph.D. | https://foundmyfitness.libsyn.com/082-dr-martin-gibala-the-science-of-vigorous-exercise-from-vo2-max-to-time-efficiency-of-hiit
+- blog | FoundMyFitness | 2023-11-10 | #083 How Vitamin D, Omega-3s, & Exercise May Increase Longevity | Dr. Rhonda Patrick | https://foundmyfitness.libsyn.com/83-how-vitamin-d-omega-3s-exercise-may-increase-longevity-dr-rhonda-patrick
+- blog | FoundMyFitness | 2023-12-05 | #084 The Longevity & Brain Benefits of Vigorous Exercise | Dr. Rhonda Patrick | https://foundmyfitness.libsyn.com/084-the-brain-health-longevity-benefits-of-vigorous-exercise-dr-rhonda-patrick
+- blog | FoundMyFitness | 2023-12-27 | #085 Dr. Peter Attia on Mastering Longevity – Insights on Cancer Prevention, Heart Disease, and Aging | https://foundmyfitness.libsyn.com/085-dr-peter-attia-on-mastering-longevity-insights-on-cancer-prevention-heart-disease-and-aging
+- blog | FoundMyFitness | 2024-03-06 | #086 How Micronutrients & Exercise Ameliorate Aging | Dr. Rhonda Patrick | https://foundmyfitness.libsyn.com/086-how-micronutrients-exercise-ameliorate-aging-dr-rhonda-patrick
+- blog | FoundMyFitness | 2024-03-19 | #087 The Science of Magnesium and Its Role in Aging and Disease | Dr. Rhonda Patrick | https://foundmyfitness.libsyn.com/087-the-science-of-magnesium-and-its-role-in-aging-and-disease-dr-rhonda-patrick
+- blog | FoundMyFitness | 2024-03-26 | #088 The Science of Optimizing Sleep - Special Preview | https://foundmyfitness.libsyn.com/088-the-science-of-optimizing-sleep-special-preview
+- blog | FoundMyFitness | 2024-04-08 | #089 Why Exercise Intensity Matters for Longevity | CrossFit for Health 2024 | https://foundmyfitness.libsyn.com/089-how-to-exercise-for-longevity-crossfit-for-health-2024
+- blog | FoundMyFitness | 2024-05-28 | #090 How Exercise Prevents & Reverses Heart Aging | Benjamin Levine, M.D. | https://foundmyfitness.libsyn.com/090-how-exercise-prevents-reverses-heart-aging-benjamin-levine-md
+- blog | FoundMyFitness | 2024-06-12 | #091 Andrew Huberman, PhD: How to Improve Motivation & Focus By Leveraging Dopamine | https://foundmyfitness.libsyn.com/andrew-huberman-phd-how-to-improve-motivation-focus-by-leveraging-dopamine
+- blog | FoundMyFitness | 2024-07-01 | #092 The Truth About Alcohol: Risks, Benefits, and Everything In-Between | Dr. Rhonda Patrick | https://foundmyfitness.libsyn.com/092-the-truth-about-alcohol-risks-benefits-and-everything-in-between-dr-rhonda-patrick
+- blog | FoundMyFitness | 2024-07-30 | #093 Dr. Luc van Loon: Optimizing Protein Intake & Distribution for Muscle Growth | https://foundmyfitness.libsyn.com/093-dr-luc-van-loon-optimizing-protein-intake-distribution-for-muscle-growth
+- blog | FoundMyFitness | 2024-08-22 | #094 Dr. Layne Norton on Building Muscle – Insights on Diet, Training, and Supplements | https://foundmyfitness.libsyn.com/094-dr-layne-norton-on-building-muscle-insights-on-diet-training-and-supplements
+- blog | FoundMyFitness | 2024-09-19 | #095 What Microplastics Are Doing to Your Brain, Body, and Reproductive Systems | https://foundmyfitness.libsyn.com/095-what-microplastics-are-doing-to-your-brain-body-dr-rhonda-patrick
+- blog | FoundMyFitness | 2024-10-08 | #096 How to Improve Metabolic Health with HIIT, Circadian-Timed Eating, & Sleep | https://foundmyfitness.libsyn.com/096-how-to-improve-metabolic-health-with-hiit-circadian-timed-eating-sleep
+- blog | FoundMyFitness | 2024-11-27 | #097 The Science of Protein and Its Role in Longevity, Cancer, Aging, and Building Muscle | https://foundmyfitness.libsyn.com/097-the-science-of-protein-and-its-role-in-longevity-cancer-aging-and-building-muscle
+- blog | FoundMyFitness | 2025-02-03 | #098 How to Train According to the Experts | https://foundmyfitness.libsyn.com/098-how-to-train-according-to-the-experts
+- blog | FoundMyFitness | 2025-03-03 | #099 The Science of Exercise for Cancer | Kerry Courneya, PhD | https://foundmyfitness.libsyn.com/099-the-science-of-exercise-for-cancer-kerry-courneya-phd
+- blog | FoundMyFitness | 2025-03-31 | #100 The Optimal Creatine Protocol for Strength, Brain, and Longevity | Darren Candow, PhD | https://foundmyfitness.libsyn.com/100-the-optimal-creatine-protocol-for-strength-brain-and-longevity-darren-candow-phd
+- blog | FoundMyFitness | 2025-04-22 | #101 Dr. Andy Galpin: The Optimal Diet, Supplement, & Recovery Protocol for Peak Performance | https://foundmyfitness.libsyn.com/101-dr-andy-galpin-shares-the-full-nutrition-supplement-protocol-he-gives-pro-athletes
+- blog | FoundMyFitness | 2025-05-21 | #102 Why Vitamin D Deficiency Accelerates Brain Aging | https://foundmyfitness.libsyn.com/101-why-vitamin-d-deficiency-accelerates-brain-aging
+- blog | FoundMyFitness | 2025-06-12 | #103 A Deep Dive on Using Coffee For Health & Longevity (Full Guide & Research) | https://foundmyfitness.libsyn.com/103-how-to-use-coffee-to-live-longer-full-guide-research
+- blog | FoundMyFitness | 2025-07-11 | #104 Dr. Ben Bikman: How To Reverse Insulin Resistance Through Diet, Exercise, & Sleep | https://foundmyfitness.libsyn.com/104-dr-ben-bikman-how-to-reverse-insulin-resistance-through-diet-exercise-sleep
+- blog | FoundMyFitness | 2025-08-05 | #105 Exogenous ketones, my coffee protocol, and supplements for blood sugar regulation (Premium Member Q&A July 2025) | https://foundmyfitness.libsyn.com/105-special-preview-foundmyfitness-premium-member-qa-july-2025
+- blog | FoundMyFitness | 2025-09-05 | #106 How To Increase Your Testosterone Levels Naturally | Derek from MPMD | https://foundmyfitness.libsyn.com/106-derek-from-mpmd-how-to-fix-low-testosterone-naturally-at-any-age
+- blog | FoundMyFitness | 2025-10-02 | #107 Why You Can't Sleep (and How to Fix It) | Dr. Michael Grandner | https://foundmyfitness.libsyn.com/107-how-to-cure-insomnia-without-pills-fall-asleep-dr-michael-grandner
+- blog | FoundMyFitness | 2025-12-07 | #108 The Best Type of Exercise for Longevity | https://foundmyfitness.libsyn.com/108-the-best-type-of-exercise-for-longevity
+- blog | FoundMyFitness | 2026-02-09 | #109 How To Boost NAD Levels To Fight Inflammation, Improve Recovery, and Slow Aging | Dr. Charles Brenner | https://foundmyfitness.libsyn.com/109-how-to-boost-nad-levels-to-fight-inflammation-improve-recovery-and-slow-aging-dr-charles-brenner
+- blog | FoundMyFitness | 2026-03-24 | #110 How To Build Lasting Happiness | Dr. Arthur Brooks | https://foundmyfitness.libsyn.com/110-how-to-build-lasting-happiness-dr-arthur-brooks
+- blog | FoundMyFitness | 2026-04-24 | #111 The Optimal Mobility Protocol for a Durable Body | Dr. Kelly Starrett | https://foundmyfitness.libsyn.com/111-the-optimal-mobility-protocol-for-a-durable-body-dr-kelly-starrett
+- blog | FoundMyFitness | 2026-06-07 | #112 How To Slow Biological Aging With a Multivitamin, Vegetables, & Omega-3 | Dr. Steve Horvath | https://foundmyfitness.libsyn.com/112-how-to-slow-biological-aging-with-a-multivitamin-vegetables-omega-3-dr-steve-horvath
+- blog | FoundMyFitness | 2026-07-19 | #113 Why AI Could Add Decades to Your Lifespan | Dr. Derya Unutmaz | https://foundmyfitness.libsyn.com/113-why-ai-could-add-decades-to-your-lifespan-dr-derya-unutmaz
+- blog | FoundMyFitness | 2026-08-24 | #114 How Meditation Rewires Your Brain, Gut, & Immune System | Dr. Richard Davidson | https://foundmyfitness.libsyn.com/114-how-meditation-rewires-your-brain-gut-immune-system-dr-richard-davidson
+- blog | FoundMyFitness | 2026-10-01 | #115 The Science of Blueberries for Brain and Vascular Health | https://foundmyfitness.libsyn.com/115-the-science-of-blueberries-for-brain-and-vascular-health
+- blog | FoundMyFitness | 2026-11-06 | #116 The Hype vs. Data on Saturated Fat, Red Meat, & Seed Oils | Dr. Dariush Mozaffarian | https://foundmyfitness.libsyn.com/116-the-hype-vs-data-on-saturated-fat-red-meat-seed-oils-dr-dariush-mozaffarian
+- blog | Huberman Lab | 2026-07-27 | Your Top Health Questions Answered | https://www.hubermanlab.com/episode/your-top-health-questions-answered
+- blog | Huberman Lab | 2026-07-30 | Essentials: How to Become Resilient, Forge Your Identity & Lead Others | Jocko Willink | https://www.hubermanlab.com/episode/essentials-how-to-become-resilient-forge-your-identity-and-lead-others-jocko-willink
+- blog | Huberman Lab | 2026-08-03 | How Your Immune System Works & How to Improve It | Dr. Max Krummel | https://www.hubermanlab.com/episode/how-your-immune-system-works-and-how-to-improve-it-max-krummel
+- blog | Huberman Lab | 2026-08-06 | Essentials: Control Your Brain Chemistry for Focus, Motivation & Well-Being | https://www.hubermanlab.com/episode/essentials-optimize-and-control-your-brain-chemistry-to-improve-health-and-performance
+- blog | Huberman Lab | 2026-08-10 | Using AI to Increase Your Intelligence & Enrich Humanity | Dr. Fei-Fei Li | https://www.hubermanlab.com/episode/using-ai-to-increase-your-intelligence-and-enrich-humanity-fei-fei-li
+- blog | Huberman Lab | 2026-08-13 | Essentials: How to Optimize Female Hormone Health for Vitality & Longevity | Dr. Sara Gottfried | https://www.hubermanlab.com/episode/essentials-how-to-optimize-female-hormone-health-for-vitality-and-longevity-sara-gottfried
+- blog | Huberman Lab | 2026-08-17 | Neuroscience of Emotions & Tools for Improving Emotion Regulation | Dr. Ralph Adolphs | https://www.hubermanlab.com/episode/neuroscience-of-emotions-and-tools-for-improving-emotion-regulation-ralph-adolphs
+- blog | Huberman Lab | 2026-08-20 | Essentials: How to Access Your Creativity | Rick Rubin | https://www.hubermanlab.com/episode/essentials-how-to-access-your-creativity-rick-rubin
+- blog | Huberman Lab | 2026-08-24 | How to Improve Motivation & Overcome Procrastination | Dr. Masud Husain | https://www.hubermanlab.com/episode/how-to-improve-motivation-and-overcome-procrastination-masud-husain
+- blog | Huberman Lab | 2026-08-27 | Essentials: Diet & Nutrition for Mental Health | Dr. Chris Palmer | https://www.hubermanlab.com/episode/essentials-diet-and-nutrition-for-mental-health-chris-palmer
+- blog | Huberman Lab | 2026-08-31 | How to Accelerate Learning & Improve Education | Joe Liemandt | https://www.hubermanlab.com/episode/how-to-accelerate-learning-and-improve-education-joe-liemandt
+- blog | Huberman Lab | 2026-09-03 | Essentials: Use Sleep to Enhance Learning, Memory & Emotional State | Dr. Gina Poe | https://www.hubermanlab.com/episode/essentials-use-sleep-to-enhance-learning-memory-and-emotional-state-gina-poe
+- blog | Huberman Lab | 2026-09-07 | How Mitochondria Control Your Metabolism | Dr. Jared Rutter | https://www.hubermanlab.com/episode/how-mitochondria-control-your-metabolism-jared-rutter
+- blog | Huberman Lab | 2026-09-10 | Essentials: Genes & the Inheritance of Memories Across Generations | Dr. Oded Rechavi | https://www.hubermanlab.com/episode/essentials-genes-and-the-inheritance-of-memories-across-generations-oded-rechavi
+- blog | Huberman Lab | 2026-09-14 | The Art of True Happiness | Dr. Arthur Brooks | https://www.hubermanlab.com/episode/the-art-of-true-happiness-arthur-brooks
+- blog | Huberman Lab | 2026-09-17 | Essentials: How to Assess & Improve All Aspects of Your Fitness | Dr. Andy Galpin | https://www.hubermanlab.com/episode/essentials-how-to-assess-and-improve-all-aspects-of-your-fitness-andy-galpin
+- blog | Huberman Lab | 2026-09-21 | Best Tools for Gut Health & Weight Loss | Dr. Chris Thompson | https://www.hubermanlab.com/episode/best-tools-for-gut-health-and-weight-loss-chris-thompson
+- blog | Huberman Lab | 2026-09-24 | Essentials: Optimal Protocols to Build Strength & Grow Muscles | Dr. Andy Galpin | https://www.hubermanlab.com/episode/essentials-optimal-protocols-to-build-strength-and-grow-muscles-andy-galpin
+- blog | Huberman Lab | 2026-09-28 | What Humans, Animals and Plants Tell Us About Consciousness | Michael Pollan | https://www.hubermanlab.com/episode/what-humans-animals-and-plants-tell-us-about-consciousness-michael-pollan
+- blog | Huberman Lab | 2026-10-01 | Essentials: Tools to Improve Your Focus & Concentration | https://www.hubermanlab.com/episode/essentials-tools-to-improve-your-focus-and-concentration
+- blog | Huberman Lab | 2026-10-05 | Bringing Extinct Species Back to Life | Dr. Beth Shapiro | https://www.hubermanlab.com/episode/bringing-extinct-species-back-to-life-dr-beth-shapiro
+- blog | Huberman Lab | 2026-10-08 | Essentials: Manage Stress & Build Resilience | Dr. Elissa Epel | https://www.hubermanlab.com/episode/essentials-manage-stress-and-build-resilience-elissa-epel
+- blog | Huberman Lab | 2026-10-12 | How Food Choices Shape Memory, Cognition & Cravings | Dr. Scott Kanoski | https://www.hubermanlab.com/episode/how-food-choices-shape-memory-cognition-and-cravings-scott-kanoski
+- blog | Huberman Lab | 2026-10-15 | Essentials: Neuralink & Technologies to Enhance Human Brains | Dr. Matt MacDougall | https://www.hubermanlab.com/episode/essentials-neuralink-and-technologies-to-enhance-human-brains-matthew-macdougall
+- blog | Huberman Lab | 2026-10-19 | What Makes Great Leaders & How to Live an Extraordinary Life | Dr. Jared Diamond | https://www.hubermanlab.com/episode/what-makes-great-leaders-and-how-to-live-an-extraordinary-life-jared-diamond
+- blog | Huberman Lab | 2026-10-22 | Essentials: Developing a Rational Approach to Supplementation for Health & Performance | https://www.hubermanlab.com/episode/essentials-developing-a-rational-approach-to-supplementation-for-health-and-performance
+- blog | Huberman Lab | 2026-10-26 | Unlocking Persistent Motivation & Extreme Resilience | Ross Edgley | https://www.hubermanlab.com/episode/unlocking-persistent-motivation-and-extreme-resilience-ross-edgley
+- blog | Huberman Lab | 2026-10-29 | Essentials: How Smells Influence Our Hormones, Health & Behavior | Dr. Noam Sobel | https://www.hubermanlab.com/episode/essentials-how-smells-influence-our-hormones-health-and-behavior-noam-sobel
+- blog | Huberman Lab | 2026-11-02 | Access the Sublime & Live Your Best Life | Robert Greene | https://www.hubermanlab.com/episode/access-the-sublime-and-live-your-best-life-robert-greene
+- blog | Huberman Lab | 2026-11-05 | Essentials: Cold & Heat Exposure for Metabolic Health | Dr. Susanna Søberg | https://www.hubermanlab.com/episode/essentials-cold-and-heat-exposure-for-metabolic-health-susanna-soberg
+- blog | Huberman Lab | 2026-11-09 | Overcome Addictions & Obsessions of All Kinds | Dr. Anna Lembke | https://www.hubermanlab.com/episode/overcome-addictions-and-obsessions-of-all-kinds-anna-lembke
+- blog | Huberman Lab | 2026-11-12 | Essentials: How Emotions & Social Factors Impact Learning | Dr. Mary Helen Immordino-Yang | https://www.hubermanlab.com/episode/essentials-how-emotions-and-social-factors-impact-learning-mary-helen-immordino-yang
+- blog | Huberman Lab | 2026-11-16 | Mushrooms for the Mind & Immune System | Paul Stamets | https://www.hubermanlab.com/episode/mushrooms-for-the-mind-and-immune-system-paul-stamets
+- blog | Huberman Lab | 2026-11-19 | Essentials: Nicotine's Effects on the Brain & Body & How to Quit Smoking or Vaping | https://www.hubermanlab.com/episode/essentials-nicotines-effects-on-the-brain-and-body-and-how-to-quit-smoking-or-vaping
+- blog | Huberman Lab | 2026-11-23 | Access the Power of Now to Experience Life More Fully | Eckhart Tolle | https://www.hubermanlab.com/episode/access-the-power-of-now-to-experience-life-more-fully-eckhart-tolle
+- blog | Huberman Lab | 2026-11-26 | Essentials: How to Learn Better & Create Your Best Future | Tim Ferriss | https://www.hubermanlab.com/episode/essentials-how-to-learn-better-and-create-your-best-future-tim-ferriss
+- blog | Huberman Lab | 2026-11-30 | Male and Female Differences in Memory | Dr. Larry Cahill | https://www.hubermanlab.com/episode/male-and-female-differences-in-memory-dr-larry-cahill
+- blog | Huberman Lab | 2026-12-03 | Essentials: How to Build Physical Fitness & Endurance | Dr. Andy Galpin | https://www.hubermanlab.com/episode/essentials-how-to-build-physical-fitness-and-endurance-andy-galpin
+- blog | Huberman Lab | 2026-12-07 | Master Focus, Learning and Creativity | Dr. Vinod Menon | https://www.hubermanlab.com/episode/master-focus-learning-and-creativity-vinod-menon
+- blog | Huberman Lab | 2026-12-10 | Essentials: How Meditation Works & Science-Based Effective Meditations | https://www.hubermanlab.com/episode/essentials-the-science-of-meditation-and-effective-meditation-practices
+- blog | NutritionFacts.org | 2026-09-03 | When Should We Rely on Observational Studies? | https://nutritionfacts.org/blog/when-should-we-rely-on-observational-studies/
+- blog | NutritionFacts.org | 2026-09-08 | Meat Studies Fail to Apply GRADE Properly | https://nutritionfacts.org/blog/meat-studies-fail-to-apply-grade-properly/
+- blog | NutritionFacts.org | 2026-09-10 | The Many Conflicts of Interest Behind the Meat Studies | https://nutritionfacts.org/blog/the-many-conflicts-of-interest-behind-the-meat-studies/
+- blog | NutritionFacts.org | 2026-09-15 | The Meat Papers Contradicted Their Own Data | https://nutritionfacts.org/blog/the-meat-papers-contradicted-their-own-data/
+- blog | NutritionFacts.org | 2026-09-17 | How Big Meat Distorted the Evidence | https://nutritionfacts.org/blog/how-big-meat-distorted-the-evidence/
+- blog | NutritionFacts.org | 2026-09-22 | How Many Minutes of Life Does a Burger Cost? | https://nutritionfacts.org/blog/how-many-minutes-of-life-does-a-burger-cost/
+- blog | NutritionFacts.org | 2026-09-24 | Chemotherapy Is Expensive—Is It Effective? | https://nutritionfacts.org/blog/chemotherapy-is-expensive-is-it-effective/
+- blog | NutritionFacts.org | 2026-09-29 | How Much Do New Chemotherapy Drugs Extend Life? | https://nutritionfacts.org/blog/how-much-do-new-chemotherapy-drugs-extend-life/
+- blog | NutritionFacts.org | 2026-10-01 | Fenugreek May Help Sexual Function, Period Pain, and Lactation | https://nutritionfacts.org/blog/fenugreek-may-help-sexual-function-period-pain-and-lactation/
+- blog | NutritionFacts.org | 2026-10-06 | Why Don’t Health Insurers Promote a Healthier Diet? | https://nutritionfacts.org/blog/why-dont-health-insurers-promote-a-healthier-diet/
+- blog | NutritionFacts.org | 2026-10-08 | Feeding Our Gut Microbiome for Better Health | https://nutritionfacts.org/blog/feeding-our-gut-microbiome-for-better-health/
+- blog | NutritionFacts.org | 2026-10-13 | Can Coffee Help Parkinson’s Symptoms? | https://nutritionfacts.org/blog/can-coffee-help-parkinsons-symptoms/
+- blog | NutritionFacts.org | 2026-10-15 | Pickled Paradox: Kimchi’s Link to Stomach Cancer | https://nutritionfacts.org/blog/pickled-paradox-kimchis-link-to-stomach-cancer/
+- blog | NutritionFacts.org | 2026-10-20 | Yoga Put to the Test: What the Science Really Shows | https://nutritionfacts.org/blog/yoga-put-to-the-test-what-the-science-really-shows/
+- blog | NutritionFacts.org | 2026-10-22 | The Best Foods to Fight H. Pylori | https://nutritionfacts.org/blog/the-best-foods-to-fight-h-pylori/
+- blog | NutritionFacts.org | 2026-10-27 | Are Supplements the New Snake Oil? | https://nutritionfacts.org/blog/are-supplements-the-new-snake-oil/
+- blog | NutritionFacts.org | 2026-10-29 | The Best Foods to Protect Against Atrial Fibrillation | https://nutritionfacts.org/blog/the-best-foods-to-protect-against-atrial-fibrillation/
+- blog | NutritionFacts.org | 2026-11-03 | A Simple Protein Swap for Healthy Aging | https://nutritionfacts.org/blog/a-simple-protein-swap-for-healthy-aging/
+- blog | NutritionFacts.org | 2026-11-05 | Can Allulose Replace Sugar? | https://nutritionfacts.org/blog/can-allulose-replace-sugar/
+- blog | NutritionFacts.org | 2026-11-10 | Are Rare Sugars Like Allulose Actually Healthy? | https://nutritionfacts.org/blog/are-rare-sugars-like-allulose-actually-healthy/
+- blog | NutritionFacts.org | 2026-11-12 | Do Meat-Eaters Have More Antibiotic Resistance in Their Guts? | https://nutritionfacts.org/blog/do-meat-eaters-have-more-antibiotic-resistance-in-their-guts/
+- blog | NutritionFacts.org | 2026-11-17 | Is Bone Density Linked to Diet? It May Come Down to Body Size | https://nutritionfacts.org/blog/is-bone-density-linked-to-diet-it-may-come-down-to-body-size/
+- blog | NutritionFacts.org | 2026-11-19 | How a Plant-Based Diet Could Help Close Racial Health Gaps | https://nutritionfacts.org/blog/how-a-plant-based-diet-could-help-close-racial-health-gaps/
+- blog | NutritionFacts.org | 2026-11-24 | Could Fasting Help Cancer Patients? | https://nutritionfacts.org/blog/could-fasting-help-cancer-patients/
+- blog | NutritionFacts.org | 2026-11-26 | Fasting and Chemotherapy: A Potential Double Benefit | https://nutritionfacts.org/blog/fasting-and-chemotherapy-a-potential-double-benefit/
+- blog | NutritionFacts.org | 2026-12-01 | Can Fasting Make Chemotherapy More Tolerable? | https://nutritionfacts.org/blog/can-fasting-make-chemotherapy-more-tolerable/
+- blog | NutritionFacts.org | 2026-12-03 | How to Get the Benefit of Fasting During Chemotherapy… Without Actually Fasting | https://nutritionfacts.org/blog/how-to-get-the-benefit-of-fasting-during-chemotherapywithout-actually-fasting/
+- blog | NutritionFacts.org | 2026-12-08 | How Protein Affects Parkinson’s Medication | https://nutritionfacts.org/blog/how-protein-affects-parkinsons-medication/
+- blog | NutritionFacts.org | 2026-12-09 | What You Gave Back on GivingTuesday | https://nutritionfacts.org/blog/what-you-gave-back-on-givingtuesday/
+- blog | NutritionFacts.org | 2026-12-10 | Listen Up: The Evidence on Preventing and Treating Hearing Loss | https://nutritionfacts.org/blog/listen-up-the-evidence-on-preventing-and-treating-hearing-loss/
+- blog | PainScience | 2026-06-25 | Stretching for fibromyalgia: abstract versus full text [2m] | https://www.painscience.com/blog/stretching-for-fibromyalgia--abstract-versus-full-text.html
+- blog | PainScience | 2026-07-02 | Freezing shoulders enjoy steroids, PRP not so much [3m] | https://www.painscience.com/blog/freezing-shoulders-enjoy-steroids-prp-not-so-much.html
+- blog | PainScience | 2026-07-11 | Pillow talk: the evidence about pillows and neck pain is soft [5m] | https://www.painscience.com/blog/pillow-talk--the-evidence-about-pillows-and-neck-pain-is-soft.html
+- blog | PainScience | 2026-07-17 | City noise pollution may aggravate pain (and nature sounds don’t help) [5m] | https://www.painscience.com/blog/nature-sounds-study.html
+- blog | PainScience | 2026-07-21 | An immense new review of exercise for pain [2m] | https://www.painscience.com/blog/immense-new-review-of-exercise-for-pain.html
+- blog | PainScience | 2026-08-03 | In defence of reiki practitioners (yes, really, sorta) [2m] | https://www.painscience.com/blog/in-defence-of-reiki-practitioners.html
+- blog | PainScience | 2026-08-10 | PRP for arthritic knees: a science update [4m] | https://www.painscience.com/blog/prp-for-arthritic-knees.html
+- blog | PainScience | 2026-08-12 | Melatonin is not a painkiller [1m] | https://www.painscience.com/blog/melatonin-is-not-a-painkiller.html
+- blog | PainScience | 2026-08-15 | New long-term follow-up on dubious old Pain Reprocessing Therapy evidence [3m] | https://www.painscience.com/blog/pain-reprocessing-therapy-follow-up.html
+- blog | PainScience | 2026-08-17 | Load me up? Adding weight to back exercises [90s] | https://www.painscience.com/blog/load-me-up-adding-weight-to-back-exercises.html
+- blog | PainScience | 2026-08-20 | Pseudoscience is like porn: you know it when you see it [3m] | https://www.painscience.com/blog/pseudoscience-is-like-porn--you-know-it-when-you-see-it.html
+- blog | PainScience | 2026-08-25 | Reverse referral: when sore spots are echoes, not causes (Member Post) [20m] | https://www.painscience.com/blog/reverse-referral.html
+- blog | PainScience | 2026-09-05 | Homeopathic arnica: corrections and updates, better late than never [6m] | https://www.painscience.com/blog/arnica-corrections.html
+- blog | PainScience | 2026-09-17 | How stretching increases flexibility: a science update [4m] | https://www.painscience.com/blog/stretch-tolerance-update.html
+- blog | PainScience | 2026-09-21 | Not so much natural painkilling going on [1m] | https://www.painscience.com/blog/not-so-much-natural-painkilling-going-on.html
+- blog | PainScience | 2026-09-28 | Sleep apnea and pain: not the clear link you’d think [3m] | https://www.painscience.com/blog/sleep-apnea-and-pain-not-strongly-linked.html
+- blog | PainScience | 2026-10-02 | PainScience.com just sped up [3m] | https://www.painscience.com/blog/painsciencecom-just-sped-up.html
+- blog | PainScience | 2026-10-06 | Treating fibromyalgia like an autoimmune disease [3m] | https://www.painscience.com/blog/fibromyalgia-antibody-trial.html
+- blog | PainScience | 2026-10-13 | Meralgia paresthetica and the usual suspects: what a simple pinched nerve gets mistaken for, and blamed on [5m] | https://www.painscience.com/blog/meralgia-scapegoats.html
+- blog | PainScience | 2026-10-17 | Scary-looking spinal stenosis on MRI doesn’t mean much [2m] | https://www.painscience.com/blog/stenosis-severity-and-exercise.html
+- blog | PainScience | 2026-10-24 | Can you get stronger instantly? (And would it fix your pain if you could?) [4m] | https://www.painscience.com/blog/instant-strength.html
+- blog | PainScience | 2026-10-29 | Hypnosis for pain: you’re getting very sleepy and unimpressed [2m] | https://www.painscience.com/blog/hypnosis-for-pain.html
+- blog | PainScience | 2026-11-03 | Robot or not? Knee replacement with help from a robot arm [90s] | https://www.painscience.com/blog/robot-or-not-knee-replacement-with-help-from-a-robot-arm.html
+- blog | PainScience | 2026-11-05 | Dr. Novella on Christina Applegate’s misdiagnosis of MS [90s] | https://www.painscience.com/blog/dr-novella-on-christina-applegates-misdiagnosis-of-ms.html
+- blog | PainScience | 2026-11-11 | Cherry picking double standard [1m] | https://www.painscience.com/blog/cherry-picking-double-standard.html
+- blog | PainScience | 2026-11-12 | Surgery for trigger points, revisited: cutting out the “scare” tissue [6m] | https://www.painscience.com/blog/surgery-for-trigger-points-cutting-out-the-scare-tissue.html
+- blog | PainScience | 2026-11-17 | “Have you tried low-dose naltrexone? It works for me!” [5m] | https://www.painscience.com/blog/low-dose-naltrexone-for-long-covid.html
+- blog | PainScience | 2026-12-02 | There is no try: the value of conscious core engagement [3m] | https://www.painscience.com/blog/conscious-core-engagement.html
+- blog | PainScience | 2026-12-03 | It’s time to stop calling myself a “former massage therapist” [3m] | https://www.painscience.com/blog/its-time-to-stop-calling-myself-a-former-massage-therapist.html
+- blog | PainScience | 2026-12-04 | Pseudo-sciatica: a pain in the butt that comes from spinal joints (Member Post) [15m] | https://www.painscience.com/blog/pseudo-sciatica.html
+- blog | PainScience | 2026-12-07 | The only good evidence is replicated evidence [1m] | https://www.painscience.com/blog/only-good-evidence-is-replicated-evidence.html
+- blog | Peter Attia | 2026-10-03 | Myostatin inhibitors and the paradox of larger but weaker muscles | https://peterattiamd.com/myostatin-inhibitors-and-larger-but-weaker-muscles/
+- blog | Peter Attia | 2026-10-05 | #410 ‒ The biology of pregnancy: physiologic adaptation, gestational diabetes, preeclampsia, childbirth, and long-term maternal health | Kathryn Gray, M.D., Ph.D. | https://peterattiamd.com/kathryngray/
+- blog | Peter Attia | 2026-10-10 | How much do symptomatic treatments for Alzheimer’s disease help? | https://peterattiamd.com/symptomatic-treatments-for-alzheimers/
+- blog | Peter Attia | 2026-10-12 | #411 ‒ AMA #90: Strong convictions, loosely held: how Peter’s views on fasting, keto, metformin, rapamycin, whole-body MRI, and exercise have changed | https://peterattiamd.com/ama90/
+- blog | Peter Attia | 2026-10-17 | The [almost] unbelievable relationship between “big pharma” and gray-market peptides | https://peterattiamd.com/gray-market-peptides-and-patents/
+- blog | Peter Attia | 2026-10-19 | #412 ‒ The evolving science of cancer: emerging approaches to prevention and early detection, and the advances reshaping treatment | Siddhartha Mukherjee, M.D., Ph.D. | https://peterattiamd.com/sidmukherjee3/
+- blog | Peter Attia | 2026-10-24 | Personalized medicine comes to cancer immunotherapy | https://peterattiamd.com/personalized-medicine-comes-to-cancer-immunotherapy/
+- blog | Peter Attia | 2026-10-26 | #413 ‒ The neuroscience of emotion: challenging conventional theories of emotion, how the brain predicts and constructs our experiences, and gaining greater control over how we feel | Lisa Feldman Barrett, Ph.D. | https://peterattiamd.com/lisafeldmanbarrett/
+- blog | Peter Attia | 2026-10-29 | A longevity playbook for building strength and muscle mass | https://peterattiamd.com/a-longevity-playbook-for-building-strength-and-muscle-mass/
+- blog | Peter Attia | 2026-10-31 | Who is actually at risk for CTE? | https://peterattiamd.com/who-is-actually-at-risk-for-cte/
+- blog | Peter Attia | 2026-11-02 | #414 ‒ Resistance training as we age: optimizing exercise selection and training intensity for muscle growth, function, and injury risk management | Jeff Cavaliere, M.S.P.T., C.S.C.S. | https://peterattiamd.com/jeffcavaliere/
+- blog | Peter Attia | 2026-11-07 | Less protein, longer life? | https://peterattiamd.com/the-protein-paradox/
+- blog | Peter Attia | 2026-11-09 | #415 ‒ AMA #91: Understanding lab testing: what blood work can and cannot tell you about your health and disease risk | https://peterattiamd.com/ama91/
+- blog | Peter Attia | 2026-11-14 | Does raw milk offer meaningful health benefits? | https://peterattiamd.com/does-raw-milk-offer-meaningful-health-benefits/
+- blog | Peter Attia | 2026-11-16 | #416 ‒ The science of mitochondria: their role in health, aging, and disease, and what the evidence says about drugs and supplements aimed at improving their function | Navdeep Chandel, Ph.D. | https://peterattiamd.com/navchandel2/
+- blog | Peter Attia | 2026-11-18 | Guarding and reinvigorating the senses to protect against dementia | https://peterattiamd.com/guarding-and-reinvigorating-the-senses-to-protect-against-dementia/
+- blog | Peter Attia | 2026-11-21 | Vitamin D and cardiovascular disease: A missed TARGET? | https://peterattiamd.com/vitamin-d-and-cardiovascular-disease/
+- blog | Peter Attia | 2026-11-23 | Cold therapy: pros, cons, and its impact on longevity (AMA #47 rebroadcast) | https://peterattiamd.com/coldtherapy/
+- blog | Peter Attia | 2026-11-28 | How well do aging clocks generalize across populations? | https://peterattiamd.com/how-well-do-aging-clocks-generalize-across-populations/
+- blog | Peter Attia | 2026-11-30 | #417 ‒ AI in healthcare: why adoption remains difficult, the potential to transform patient care and drug discovery, and the challenges of turning innovation into better outcomes | Ronald Razmi, M.D. | https://peterattiamd.com/ronaldrazmi/
+- blog | Peter Attia | 2026-12-05 | Does moderate drinking help you live longer? | https://peterattiamd.com/does-moderate-drinking-help-you-live-longer/
+- blog | Peter Attia | 2026-12-07 | #418 ‒ Understanding arthritis: causes, diagnosis, current treatments, and the promise of emerging therapies | David Felson, M.D., M.P.H. | https://peterattiamd.com/davidfelson/
+- blog | Peter Attia | 2026-12-08 | Dietary fiber’s impact on health and how to maximize potential benefits | https://peterattiamd.com/dietary-fibers-impact-on-health/
+- blog | Peter Attia | 2026-12-12 | How much radiation are we exposed to when we fly? | https://peterattiamd.com/aviation-radiation/
+- blog | Precision Nutrition | 2024-12-14 | How to stop tracking macros and trust yourself around food | https://www.precisionnutrition.com/how-to-stop-tracking-macros
+- blog | Precision Nutrition | 2025-01-21 | How to use fitness trackers to enhance performance and wellbeing—without losing touch with yourself | https://www.precisionnutrition.com/how-to-use-fitness-trackers
+- blog | Precision Nutrition | 2025-01-22 | Are seed oils bad for you? Vegetable oil vs. olive oil vs. butter | https://www.precisionnutrition.com/vegetable-oil-vs-olive-oil
+- blog | Precision Nutrition | 2025-05-21 | The True Cost of “Optimal” Health | https://www.precisionnutrition.com/the-cost-of-health-optimization
+- blog | Precision Nutrition | 2025-07-09 | Infographic | The Cost of Health “Optimization” | https://www.precisionnutrition.com/the-cost-of-health-optimization-infographic
+- blog | Precision Nutrition | 2025-08-18 | Over a Tenth of Your Clients Are Dealing With IBS—And Here’s How to Help | https://www.precisionnutrition.com/what-is-ibs
+- blog | Precision Nutrition | 2025-08-28 | Biological age tests: Should you get one? | https://www.precisionnutrition.com/biological-age-testing
+- blog | Precision Nutrition | 2026-08-11 | Who’s ready for coaching? 7 GLP-1 clients, from “not yet” to “let’s go!” | https://www.precisionnutrition.com/coaching-glp-1-clients
+- blog | Precision Nutrition | 2026-08-28 | The beliefs these Master Health Coaches had to unlearn (and you might too) | https://www.precisionnutrition.com/health-coaching-lessons
+- blog | Precision Nutrition | 2026-10-26 | The GLP Coaching Institute Certification: Frequently Asked Questions | https://www.precisionnutrition.com/glp-coaching-institute-certification-faq

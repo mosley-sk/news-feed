@@ -1,0 +1,283 @@
+# infrastructure — 2026-12-13 (Tokyo) — 280 items
+# kind | source | published | title | link
+
+- blog | APNIC | 2026-11-09 | The DOs and don’ts of post-quantum DNSSEC | https://blog.apnic.net/2026/11/09/the-dos-and-donts-of-post-quantum-dnssec/
+- blog | APNIC | 2026-11-11 | SIDN publishes RSSAC002 traffic metrics for .nl | https://blog.apnic.net/2026/11/11/sidn-publishes-rssac002-traffic-metrics-for-nl/
+- blog | APNIC | 2026-11-11 | [Podcast] Submarine cable resilience and economics | https://blog.apnic.net/2026/11/12/podcast-submarine-cable-resilience-and-economics/
+- blog | APNIC | 2026-11-12 | 2026 APNIC Survey: Executive Council Response | https://blog.apnic.net/2026/11/12/2026-apnic-survey-executive-council-response/
+- blog | APNIC | 2026-11-12 | Could pigeons deliver the Internet? | https://blog.apnic.net/2026/11/13/could-pigeons-deliver-the-internet/
+- blog | APNIC | 2026-11-16 | Hot topics in DNS from DNS OARC 47 | https://blog.apnic.net/2026/11/16/hot-topics-in-dns-from-dns-oarc-47/
+- blog | APNIC | 2026-11-16 | Solar photovoltaics for Internet resilience (Part 2): Choosing suppliers and components | https://blog.apnic.net/2026/11/17/solar-photovoltaics-for-internet-resilience-part-2-choosing-suppliers-and-components/
+- blog | APNIC | 2026-11-18 | Without a lawsuit, Linux might not have happened | https://blog.apnic.net/2026/11/19/without-a-lawsuit-linux-might-not-have-happened/
+- blog | APNIC | 2026-11-19 | SIG Guidelines Review Working Group: The next phase | https://blog.apnic.net/2026/11/20/sig-guidelines-review-working-group-the-next-phase/
+- blog | APNIC | 2026-11-20 | What small ISPs told me about IPv6 adoption | https://blog.apnic.net/2026/11/20/what-small-isps-told-me-about-ipv6-adoption/
+- blog | APNIC | 2026-11-23 | Your elected leaders: Oanh Nguyen, NIR SIG Chair | https://blog.apnic.net/2026/11/23/your-elected-leaders-oanh-nguyen-nir-sig-chair/
+- blog | APNIC | 2026-11-23 | The supply chain risk beneath our network services: Maybe it’s us | https://blog.apnic.net/2026/11/23/the-supply-chain-risk-beneath-our-network-services-maybe-its-us/
+- blog | APNIC | 2026-11-23 | Solar PV for Internet resilience (Part 3): Installing and operating your system | https://blog.apnic.net/2026/11/24/solar-pv-for-internet-resilience-part-3-installing-and-operating-your-system/
+- blog | APNIC | 2026-11-24 | A new APNIC Academy experience is coming on 30 November 2026 | https://blog.apnic.net/2026/11/24/a-new-apnic-academy-experience-is-coming-on-30-november-2026/
+- blog | APNIC | 2026-11-25 | For want of a nail: Supply chain dynamics for techies | https://blog.apnic.net/2026/11/25/for-want-of-a-nail-supply-chain-dynamics-for-techies/
+- blog | APNIC | 2026-11-25 | The model inside the server: Network design for inference on a few GPU nodes | https://blog.apnic.net/2026/11/25/the-model-inside-the-server-network-design-for-inference-on-a-few-gpu-nodes/
+- blog | APNIC | 2026-11-25 | [Podcast] The APNIC Honeynet in 2026 | https://blog.apnic.net/2026/11/26/podcast-the-apnic-honeynet-in-2026/
+- blog | APNIC | 2026-11-26 | 2027 Activity Plan published | https://blog.apnic.net/2026/11/26/2027-activity-plan-published/
+- blog | APNIC | 2026-11-26 | DNS topics at IETF 127 | https://blog.apnic.net/2026/11/26/dns-topics-at-ietf-127/
+- blog | APNIC | 2026-11-26 | Five things I learned in five years of attending APNIC conferences | https://blog.apnic.net/2026/11/27/five-things-i-learned-in-five-years-of-attending-apnic-conferences/
+- blog | APNIC | 2026-12-01 | Towards scalable and trusted time-sensitive networks | https://blog.apnic.net/2026/12/01/towards-scalable-and-trusted-time-sensitive-networks/
+- blog | APNIC | 2026-12-02 | Changing responsibility for IoT and device security | https://blog.apnic.net/2026/12/02/changing-responsibility-for-iot-and-device-security/
+- blog | APNIC | 2026-12-03 | APNIC and NNIX launch RPKI repository mirror and local training environment in China | https://blog.apnic.net/2026/12/03/apnic-and-nnix-launch-rpki-repository-mirror-and-local-training-environment-in-china/
+- blog | APNIC | 2026-12-03 | Why SPF or DKIM can pass while DMARC fails | https://blog.apnic.net/2026/12/04/why-spf-or-dkim-can-pass-while-dmarc-fails/
+- blog | APNIC | 2026-12-07 | APNIC EC appoints Bertrand Cherrier to NRO NC and Seluvaia Kauvaka to IANA RC | https://blog.apnic.net/2026/12/07/apnic-ec-appoints-bertrand-cherrier-to-nro-nc-and-seluvaia-kauvaka-to-iana-rc/
+- blog | APNIC | 2026-12-07 | What would it really mean if RSA and ECC were ‘broken’ | https://blog.apnic.net/2026/12/07/what-would-it-really-mean-if-rsa-and-ecc-were-broken/
+- blog | APNIC | 2026-12-07 | Network Time at IETF 127 | https://blog.apnic.net/2026/12/08/network-time-at-ietf-127/
+- blog | APNIC | 2026-12-09 | What South Korea’s PQC pilots could teach Asia Pacific operators about QUIC | https://blog.apnic.net/2026/12/09/what-south-koreas-pqc-pilots-could-teach-asia-pacific-operators-about-quic/
+- blog | APNIC | 2026-12-10 | [Podcast] Rolling the root key: What happened | https://blog.apnic.net/2026/12/10/podcast-rolling-the-root-key-what-happened/
+- blog | APNIC | 2026-12-11 | Almost 30 years since Tonga’s first ping | https://blog.apnic.net/2026/12/11/almost-30-years-since-tongas-first-ping/
+- blog | Cloudflare | 2026-11-18 | How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938) | https://blog.cloudflare.com/java4shell-waf-protection/
+- blog | Cloudflare | 2026-11-18 | An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team | https://blog.cloudflare.com/open-clairic/
+- blog | Cloudflare | 2026-11-19 | Internet traffic and attacks during the 2026 U.S. midterm elections | https://blog.cloudflare.com/internet-traffic-2026-us-election/
+- blog | Cloudflare | 2026-11-20 | nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them | https://blog.cloudflare.com/nginx2root/
+- blog | Cloudflare | 2026-11-20 | How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws | https://blog.cloudflare.com/phpaftershell-waf-protection/
+- blog | Cloudflare | 2026-11-20 | How Cloudflare WAF protects against ruby2shell (CVE-2026-132825) | https://blog.cloudflare.com/ruby2shell-waf-protection/
+- blog | Cloudflare | 2026-11-23 | Probing DNS at Cloudflare | https://blog.cloudflare.com/probing-dns-at-cloudflare/
+- blog | Cloudflare | 2026-11-25 | Introducing Search for Agents | https://blog.cloudflare.com/search-for-agents/
+- blog | Cloudflare | 2026-12-01 | Post-quantum cryptography is still safe | https://blog.cloudflare.com/pq-is-still-safe/
+- blog | Cloudflare | 2026-12-02 | Varlock is joining Cloudflare | https://blog.cloudflare.com/varlock-joins-cloudflare/
+- blog | Cloudflare | 2026-12-03 | Project Quantum Leap: Cloudflare will be fully post-quantum in 2027 | https://blog.cloudflare.com/project-quantum-leap/
+- blog | Cloudflare | 2026-12-08 | Making sites using Cloudflare easier to find | https://blog.cloudflare.com/ai-discovery/
+- blog | Cloudflare | 2026-12-09 | Bringing consent-aware real user monitoring to Cloudflare Zaraz | https://blog.cloudflare.com/consent-aware-rum-zaraz/
+- blog | Cloudflare | 2026-12-09 | Why Cloudflare supports Freedom House's Freedom on the Net | https://blog.cloudflare.com/freedom-on-the-net/
+- blog | Cloudflare | 2026-12-09 | Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed | https://blog.cloudflare.com/new-security-audit-skill/
+- blog | Cloudflare | 2026-12-10 | Introducing Cloud Workload Security: A policy check before cloud changes | https://blog.cloudflare.com/introducing-cloud-workload-security/
+- blog | Cloudflare | 2026-12-10 | What we learned from scaling Git to 40 million repos in 3 months | https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/
+- blog | Cloudflare | 2026-12-11 | Open-sourcing Infire: Lessons from building an inference engine in Rust | https://blog.cloudflare.com/open-sourcing-infire/
+- blog | Cloudflare | 2026-12-11 | Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography | https://blog.cloudflare.com/pq-your-domain/
+- blog | Docker | 2026-11-16 | Give sandboxed agents live web access with the Firecrawl kit for Docker Sandboxes | https://www.docker.com/blog/docker-sandboxes-firecrawl-web-access/
+- blog | Docker | 2026-11-18 | The Trust Layer: Securing Agentic AI with Docker AI Governance | https://www.docker.com/blog/agentic-ai-security-docker-governance/
+- blog | Docker | 2026-11-19 | Meet the New Docker: Built to Run on Trust | https://www.docker.com/blog/meet-the-new-docker-built-to-run-on-trust/
+- blog | Docker | 2026-11-19 | Docker patches Java4Shell and the NGINX HTTP/2 with Docker Hardened Images | https://www.docker.com/blog/docker-patches-java4shell-and-the-nginx-http-2-with-docker-hardened-images/
+- blog | Docker | 2026-11-25 | Prove your AI agent guardrails work | https://www.docker.com/blog/prove-your-ai-agent-guardrails-work/
+- blog | Docker | 2026-12-01 | Announcing Docker VMM GA | https://www.docker.com/blog/announcing-docker-vmm-ga/
+- blog | Docker | 2026-12-04 | Docker and the move to post-quantum cryptography | https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/
+- blog | Docker | 2026-12-07 | How to use Docker Sandboxes with Zed and Claude Code | https://www.docker.com/blog/docker-sandboxes-claude-code-in-zed/
+- blog | Docker | 2026-12-08 | How to Use Docker Sandboxes with Aider | https://www.docker.com/blog/docker-sandboxes-aider/
+- blog | Docker | 2026-12-09 | Ito.ai is Joining Docker | https://www.docker.com/blog/ito-ai-is-joining-docker/
+- blog | Internet Society | 2026-09-23 | Introducing a New Chapter for the Internet Society Fellowship Program | https://www.internetsociety.org/blog/2026/09/introducing-a-new-chapter-for-the-internet-society-fellowship-program/
+- blog | Internet Society | 2026-09-30 | A Safer Internet Starts with Taking Action: Introducing the Online Trust and Safety Hub | https://www.internetsociety.org/blog/2026/09/a-safer-internet-starts-with-taking-action-introducing-the-online-trust-and-safety-hub/
+- blog | Internet Society | 2026-10-01 | Why Internet Infrastructure Decisions Rarely Stay Localized | https://www.internetsociety.org/blog/2026/10/why-internet-infrastructure-decisions-rarely-stay-localized/
+- blog | Internet Society | 2026-10-10 | Community Snapshot—September | https://www.internetsociety.org/blog/2026/10/community-snapshot-september/
+- blog | Internet Society | 2026-10-12 | The EU KIDS Act Should Make Services Safer, Not Create an Internet Badge | https://www.internetsociety.org/blog/2026/10/the-eu-kids-act-should-make-services-safer-not-create-an-internet-badge/
+- blog | Internet Society | 2026-10-20 | Beyond the Seat at the Table: Raneem’s Journey from Policy to Action | https://www.internetsociety.org/blog/2026/10/beyond-the-seat-at-the-table-raneems-journey-from-policy-to-action/
+- blog | Internet Society | 2026-10-21 | We Shouldn’t Have to Give Up Our Safety Online to Be Safe | https://www.internetsociety.org/blog/2026/10/we-shouldnt-have-to-give-up-our-safety-online-to-be-safe/
+- blog | Internet Society | 2026-10-22 | What Global Data Tells Us About the Economics of IXPs | https://www.internetsociety.org/blog/2026/10/what-global-data-tells-us-about-the-economics-of-ixps/
+- blog | Internet Society | 2026-10-22 | Global Encryption Day Summit 2026: Five Key Conversations on the Future of Digital Trust | https://www.internetsociety.org/blog/2026/10/global-encryption-day-summit-2026-five-key-conversations-on-the-future-of-digital-trust/
+- blog | Internet Society | 2026-10-28 | Internet Governance: Empowering Communities to Shape the Future of the Internet | https://www.internetsociety.org/blog/2026/10/internet-governance-empowering-communities-to-shape-the-future-of-the-internet/
+- blog | Internet Society | 2026-11-03 | Digital Networks Act: The European Parliament Must Correct Course | https://www.internetsociety.org/blog/2026/11/digital-networks-act-the-european-parliament-must-correct-course/
+- blog | Internet Society | 2026-11-13 | There Are 6.3 Billion People Connected to the Internet, Yet 2 Billion Remain Offline | https://www.internetsociety.org/blog/2026/11/there-are-6-3-billion-people-connected-to-the-internet-yet-2-billion-remain-offline/
+- blog | Internet Society | 2026-11-13 | PP-26: What’s at Stake for the Internet and Where We Stand | https://www.internetsociety.org/blog/2026/11/pp-26-whats-at-stake-for-the-internet-and-where-we-stand/
+- blog | Internet Society | 2026-11-19 | Postel Awardee Dave Täht Made Every Millisecond Count | https://www.internetsociety.org/blog/2026/11/postel-awardee-dave-taht-made-every-millisecond-count/
+- blog | Internet Society | 2026-11-19 | Recent Security Incidents Show Why Governments Should Protect Encryption | https://www.internetsociety.org/blog/2026/11/recent-security-incidents-show-why-governments-should-protect-encryption/
+- blog | Internet Society | 2026-11-23 | France’s Blocking Orders Are Not a Solution to Unlawful Content | https://www.internetsociety.org/blog/2026/11/frances-blocking-orders-are-not-a-solution-to-unlawful-content/
+- blog | Internet Society | 2026-11-24 | Community Snapshot—October | https://www.internetsociety.org/blog/2026/11/community-snapshot-october-2/
+- blog | Internet Society | 2026-12-03 | The Path Ahead: Building a More Accessible Internet | https://www.internetsociety.org/blog/2026/12/the-path-ahead-building-a-more-accessible-internet/
+- blog | Internet Society | 2026-12-04 | Is This a Scam? | https://www.internetsociety.org/blog/2026/12/is-this-a-scam/
+- blog | Internet Society | 2026-12-11 | The IGF’s Next Chapter Starts in Nairobi | https://www.internetsociety.org/blog/2026/12/the-igfs-next-chapter-starts-in-nairobi/
+- blog | Jellyfin | 2024-03-27 | Testing 10.9.0 | https://jellyfin.org/posts/testing-10.9.0
+- blog | Jellyfin | 2024-05-11 | Jellyfin 10.9.0 | https://jellyfin.org/posts/jellyfin-release-10.9.0
+- blog | Jellyfin | 2024-08-03 | Android TV version 0.17 | https://jellyfin.org/posts/androidtv-v0.17.0
+- blog | Jellyfin | 2024-09-10 | Release Roadmap for 10.10.0 | https://jellyfin.org/posts/release-roadmap-10.10.0
+- blog | Jellyfin | 2024-10-26 | Jellyfin 10.10.0 | https://jellyfin.org/posts/jellyfin-release-10.10.0
+- blog | Jellyfin | 2024-11-03 | Warning for Unstable - EFCore refactoring is coming | https://jellyfin.org/posts/efcore-refactoring-incoming
+- blog | Jellyfin | 2024-11-30 | Jellyfin for Android TV 0.18 | https://jellyfin.org/posts/androidtv-v0.18.0
+- blog | Jellyfin | 2025-01-25 | EFCore refactoring is here | https://jellyfin.org/posts/efcore-refactoring
+- blog | Jellyfin | 2025-02-28 | Jellyfin for iOS 1.6.0 | https://jellyfin.org/posts/ios-v1.6.0
+- blog | Jellyfin | 2025-03-28 | Roku Version 3.0.0 | https://jellyfin.org/posts/roku-300
+- blog | Jellyfin | 2025-04-15 | Jellyfin for Xbox 0.9.0 | https://jellyfin.org/posts/xbox-v0.9.0
+- blog | Jellyfin | 2025-09-30 | Jellyfin for iOS 1.7.0 | https://jellyfin.org/posts/ios-v1.7.0
+- blog | Jellyfin | 2025-10-04 | SQLite concurrency and why you should care about it | https://jellyfin.org/posts/SQLite-locking
+- blog | Jellyfin | 2025-10-19 | Jellyfin 10.11.0 | https://jellyfin.org/posts/jellyfin-release-10.11.0
+- blog | Jellyfin | 2025-10-28 | Jellyfin for Android TV 0.19 | https://jellyfin.org/posts/androidtv-v0.19.0
+- blog | Jellyfin | 2026-01-06 | State of the Fin 2026-01-06 | https://jellyfin.org/posts/state-of-the-fin-2026-01-06
+- blog | Jellyfin | 2026-05-24 | State of the Fin 2026-05-24 | https://jellyfin.org/posts/state-of-the-fin-2026-05-24
+- blog | Jellyfin | 2026-08-02 | Jellyfin for Android 2.7 | https://jellyfin.org/posts/android-v2.7
+- blog | Jellyfin | 2026-09-07 | Jellyfin 12.0 | https://jellyfin.org/posts/jellyfin-release-12.0
+- blog | Jellyfin | 2026-11-10 | Jellyfin for Android TV 0.20 | https://jellyfin.org/posts/androidtv-v0.20.0
+- blog | OpenMediaVault | 2026-04-24 | New updates available | https://www.openmediavault.org/blog/2026/04/new-updates-available-201/
+- blog | OpenMediaVault | 2026-04-27 | New update available | https://www.openmediavault.org/blog/2026/04/new-update-available-271/
+- blog | OpenMediaVault | 2026-04-27 | New update available | https://www.openmediavault.org/blog/2026/04/new-update-available-272/
+- blog | OpenMediaVault | 2026-05-04 | Outage caused by a DDoS attack | https://www.openmediavault.org/blog/2026/05/outage-caused-by-a-ddos-attack/
+- blog | OpenMediaVault | 2026-05-05 | New updates available | https://www.openmediavault.org/blog/2026/05/new-updates-available-202/
+- blog | OpenMediaVault | 2026-05-08 | New updates available | https://www.openmediavault.org/blog/2026/05/new-updates-available-203/
+- blog | OpenMediaVault | 2026-05-14 | New update available | https://www.openmediavault.org/blog/2026/05/new-update-available-273/
+- blog | OpenMediaVault | 2026-05-18 | New update available | https://www.openmediavault.org/blog/2026/05/new-update-available-274/
+- blog | OpenMediaVault | 2026-05-21 | New update available | https://www.openmediavault.org/blog/2026/05/new-update-available-275/
+- blog | OpenMediaVault | 2026-05-27 | New updates available | https://www.openmediavault.org/blog/2026/05/new-updates-available-204/
+- blog | OpenMediaVault | 2026-06-06 | New updates available | https://www.openmediavault.org/blog/2026/06/new-updates-available-205/
+- blog | OpenMediaVault | 2026-06-08 | openmediavault 7 approaching EOL | https://www.openmediavault.org/blog/2026/06/openmediavault-7-approaching-eol/
+- blog | OpenMediaVault | 2026-06-14 | New updates available | https://www.openmediavault.org/blog/2026/06/new-updates-available-206/
+- blog | OpenMediaVault | 2026-07-03 | New updates available | https://www.openmediavault.org/blog/2026/07/new-updates-available-207/
+- blog | OpenMediaVault | 2026-07-03 | 2FA TOTP support in the UI | https://www.openmediavault.org/blog/2026/07/2fa-totp-support-in-the-ui/
+- blog | OpenMediaVault | 2026-07-07 | New update available | https://www.openmediavault.org/blog/2026/07/new-update-available-276/
+- blog | OpenMediaVault | 2026-07-17 | New update available | https://www.openmediavault.org/blog/2026/07/new-update-available-277/
+- blog | OpenMediaVault | 2026-07-17 | New update available | https://www.openmediavault.org/blog/2026/07/new-update-available-278/
+- blog | OpenMediaVault | 2026-07-18 | New updates available | https://www.openmediavault.org/blog/2026/07/new-updates-available-208/
+- blog | OpenMediaVault | 2026-07-19 | Secure your UI access with two-factor authentication (2FA) | https://www.openmediavault.org/blog/2026/07/secure-your-ui-access-with-two-factor-authentication-2fa/
+- blog | OpenMediaVault | 2026-07-25 | New updates available | https://www.openmediavault.org/blog/2026/07/new-updates-available-209/
+- blog | OpenMediaVault | 2026-08-07 | New updates available | https://www.openmediavault.org/blog/2026/08/new-updates-available-210/
+- blog | OpenMediaVault | 2026-08-21 | New update available | https://www.openmediavault.org/blog/2026/08/new-update-available-279/
+- blog | OpenMediaVault | 2026-08-29 | New updates available | https://www.openmediavault.org/blog/2026/08/new-updates-available-211/
+- blog | OpenMediaVault | 2026-09-10 | New updates available | https://www.openmediavault.org/blog/2026/09/new-updates-available-212/
+- blog | OpenMediaVault | 2026-09-20 | New updates available | https://www.openmediavault.org/blog/2026/09/new-updates-available-213/
+- blog | OpenMediaVault | 2026-10-03 | New updates available | https://www.openmediavault.org/blog/2026/10/new-updates-available-214/
+- blog | OpenMediaVault | 2026-10-10 | New updates available | https://www.openmediavault.org/blog/2026/10/new-updates-available-215/
+- blog | OpenMediaVault | 2026-10-18 | New updates available | https://www.openmediavault.org/blog/2026/10/new-updates-available-216/
+- blog | OpenMediaVault | 2026-10-26 | Forum and package repository down | https://www.openmediavault.org/blog/2026/10/forum-down/
+- blog | OpenMediaVault | 2026-10-28 | New updates available | https://www.openmediavault.org/blog/2026/10/new-updates-available-217/
+- blog | OpenMediaVault | 2026-10-29 | New update available | https://www.openmediavault.org/blog/2026/10/new-update-available-280/
+- blog | OpenMediaVault | 2026-11-19 | New updates available | https://www.openmediavault.org/blog/2026/11/new-update-available-281/
+- blog | OpenMediaVault | 2026-11-21 | New updates available | https://www.openmediavault.org/blog/2026/11/new-updates-available-78d414b4/
+- blog | OpenMediaVault | 2026-11-29 | New updates available | https://www.openmediavault.org/blog/2026/11/new-updates-available-76905362/
+- blog | OpenMediaVault | 2026-11-30 | Welcome to the new openmediavault Website & Forum! | https://www.openmediavault.org/blog/2026/11/new-website-forum-5af5ccea/
+- blog | OpenMediaVault | 2026-12-02 | New updates available | https://www.openmediavault.org/blog/2026/12/new-updates-available-1e321df6/
+- blog | OpenMediaVault | 2026-12-03 | New updates available | https://www.openmediavault.org/blog/2026/12/new-updates-available-b9b3591b/
+- blog | OpenMediaVault | 2026-12-04 | New update available | https://www.openmediavault.org/blog/2026/12/new-update-available-dcd25d92/
+- blog | OpenMediaVault | 2026-12-09 | New updates available | https://www.openmediavault.org/blog/2026/12/new-updates-available-857ea140/
+- blog | RIPE Labs | 2026-11-04 | The RIPE Chair Team Reports - Highlights from RIPE 93 | https://labs.ripe.net/author/mirjam_kuhne/the-ripe-chair-team-reports-highlights-from-ripe-93/
+- blog | RIPE Labs | 2026-11-05 | Do Registrars Use DNSSEC on Their Own Domains? | https://labs.ripe.net/author/tobiassattler/do-registrars-use-dnssec-on-their-own-domains/
+- blog | RIPE Labs | 2026-11-06 | The Internet's New Factories | https://labs.ripe.net/author/armanobosyan/the-internets-new-factories/
+- blog | RIPE Labs | 2026-11-09 | Your Router Trusts Its Validator. But Who's Watching the Validator? | https://labs.ripe.net/author/ritesh-mukherjee/your-router-trusts-its-validator-but-whos-watching-the-validator/
+- blog | RIPE Labs | 2026-11-10 | The Machine Majority: What Bot Traffic Looks Like from Central Asia | https://labs.ripe.net/author/saber-mesgari/the-machine-majority-what-bot-traffic-looks-like-from-central-asia/
+- blog | RIPE Labs | 2026-11-18 | Who’s Delivering GTA 6? A RIPE Atlas Measurement Story | https://labs.ripe.net/author/emileaben/whos-delivering-gta-6-a-ripe-atlas-measurement-story/
+- blog | RIPE Labs | 2026-11-19 | Is It the Network or the Website? | https://labs.ripe.net/author/ciprian-lucanu/is-it-the-network-or-the-website/
+- blog | RIPE Labs | 2026-11-23 | Would You Have Noticed? A Blind Test of BGP Anomaly Detection | https://labs.ripe.net/author/shadi-motaali/would-you-have-noticed-a-blind-test-of-bgp-anomaly-detection/
+- blog | RIPE Labs | 2026-12-01 | GM October 2026: A Look at Voter Turnout | https://labs.ripe.net/author/ilke-ilhan/gm-october-2026-a-look-at-voter-turnout/
+- blog | RIPE Labs | 2026-12-02 | A Meshtastic–MeshCore Bridge at RIPE 93: What I Built, What It Measured, and What It Didn’t | https://labs.ripe.net/author/fernandodpr/a-meshtasticmeshcore-bridge-at-ripe-93-what-i-built-what-it-measured-and-what-it-didnt/
+- blog | RIPE Labs | 2026-12-02 | Changing Responsibility for IoT and Device Security | https://labs.ripe.net/author/kathleen_moriarty/changing-responsibility-for-iot-and-device-security/
+- blog | RIPE Labs | 2026-12-03 | What the RETN Order Exposes | https://labs.ripe.net/author/remco-van-mook/what-the-retn-order-exposes/
+- blog | RIPE Labs | 2026-12-07 | Introducing Registry Check: A Simpler Way to Keep Registry Information Accurate | https://labs.ripe.net/author/smahena-amakran/introducing-registry-check-a-simpler-way-to-keep-registry-information-accurate/
+- blog | RIPE Labs | 2026-12-08 | Dangling DNS in DMARC: An Expired Reporting Endpoint for 80 Dutch Organisations | https://labs.ripe.net/author/alex-shakhov/dangling-dns-in-dmarc-an-expired-reporting-endpoint-for-80-dutch-organisations/
+- blog | RIPE Labs | 2026-12-09 | Engineering for Continuity in RPKI Certification | https://labs.ripe.net/author/job/engineering-for-continuity-in-rpki-certification/
+- news | ServeTheHome | 2026-12-07 | MSI EdgeXpert MS-C931 Review: MSI’s Expert Take on GB10 | https://www.servethehome.com/msi-edgexpert-ms-c931-review-msis-expert-take-on-gb10/
+- news | ServeTheHome | 2026-12-08 | Marvell is Now Selling Its Own Active Electrical Cables | https://www.servethehome.com/marvell-is-now-selling-its-own-active-electrical-cables/
+- news | ServeTheHome | 2026-12-09 | Dell XPS 16 Creator Edition Review: NVIDIA Adds a Spark to Dell’s Prosumer Laptop | https://www.servethehome.com/dell-xps-16-creator-edition-laptop-review/
+- news | ServeTheHome | 2026-12-11 | Intel Arc Pro B70 Review: Fighting For Workstation Inference | https://www.servethehome.com/intel-arc-pro-b70-review-fighting-for-workstation-inference/
+- news | ServeTheHome | 2026-12-11 | Building a Dual Intel Arc Pro B70 64GB Local AI Machine on a Budget | https://www.servethehome.com/building-a-dual-intel-arc-pro-b70-64gb-local-ai-machine-on-a-budget/
+- news | ServeTheHome | 2026-12-12 | Dynatron J23 2U AMD SP7 Cooler Quick Look | https://www.servethehome.com/dynatron-j23-2u-amd-sp7-cooler-quick-look/
+- news | StorageReview | 2026-12-01 | NVIDIA GTC DC: Vera RTX PRO Servers Due in 1H 2027, Cerebras Decode Behind GB300 Prefill, and a 72-GPU Orbital Rack | https://www.storagereview.com/news/nvidia-gtc-dc-vera-rtx-pro-server-cerebras-prefill-decode-kyber-galaxy-openshell
+- news | StorageReview | 2026-12-02 | HPE CXL Memory Expansion Brings Refurbished DDR4 to ProLiant Gen12 and Gen13 Servers to Offset DDR5 Costs | https://www.storagereview.com/news/hpe-cxl-memory-expansion-ddr4-proliant-gen12-gen13-hpe-recertified
+- news | StorageReview | 2026-12-02 | HPE Sovereign Cloud Adds Air-Gapped Private Cloud PC3000 in January, On-Prem OpsRamp, and a StoreOnce Cyber Vault | https://www.storagereview.com/news/hpe-sovereign-cloud-air-gapped-private-cloud-pc3000-opsramp-storeonce-cyber-vault
+- news | StorageReview | 2026-12-02 | HPE ProLiant Gen13 Goes Mainstream With Four AMD EPYC 9006 SP8 Servers, as AMD Helios by HPE Gains Validated Networking | https://www.storagereview.com/news/hpe-proliant-gen13-dl325-dl345-dl365-dl385-amd-epyc-9006-sp8-helios-networking
+- news | StorageReview | 2026-12-02 | HPE Partner Incentives Add a 3% Cross-Portfolio Accelerator, Up to 6% on Networking Wins, and Three-Year 0% Financing | https://www.storagereview.com/news/hpe-partner-incentives-3-percent-cross-portfolio-accelerator-6-percent-networking-0-percent-financing
+- news | StorageReview | 2026-12-02 | Dell PowerSwitch Z9864F-ON in the Lab: Broadcom Tomahawk 5 and 64 Ports of 800GbE in 2U | https://www.storagereview.com/review/dell-powerswitch-z9864f-on-800gbe-lab-report
+- news | StorageReview | 2026-12-02 | AnythingLLM 1.19.0 Hands-On: Running Local LLMs on Windows | https://www.storagereview.com/review/anythingllm-1-19-0-hands-on-running-local-llms-on-windows
+- news | StorageReview | 2026-12-02 | Lemonade Server Hands-On: Running Local LLMs on Windows | https://www.storagereview.com/review/lemonade-server-hands-on-running-local-llms-on-windows
+- news | StorageReview | 2026-12-02 | Proxmox Datacenter Manager 1.2 Adds Guest Consoles, Bulk Guest Actions, and Ceph OSD Controls Across Clusters | https://www.storagereview.com/news/proxmox-datacenter-manager-1-2-guest-consoles-bulk-actions-remote-folders
+- news | StorageReview | 2026-12-02 | Supermicro and VAST Data Fit 2.95PB of Raw Flash in a 1U DBox With 32 E1.L Bays and Dual AMD EPYC Canisters | https://www.storagereview.com/news/supermicro-vast-data-dbox-2-95pb-1u-e1l-all-flash
+- news | StorageReview | 2026-12-02 | AMD Adds Seven Ryzen 8000 Desktop Processors for AM5, Each 100MHz Below an Existing Model | https://www.storagereview.com/news/amd-ryzen-8000-desktop-processors-8695g-8595g-am5
+- news | StorageReview | 2026-12-04 | Intel on Custom Xeon for AWS: Diamond Rapids M9i Previews Up to 67% Faster CPU Inference for Agentic AI | https://www.storagereview.com/news/intel-custom-xeon-aws-diamond-rapids-ec2-m9i-agentic-ai
+- news | StorageReview | 2026-12-04 | Micron 9650 PRO First Look: 27GB/s Reads and 5.5 Million IOPS From the First PCIe Gen6 SSD in Our Lab | https://www.storagereview.com/review/micron-9650-pro-first-look
+- news | StorageReview | 2026-12-04 | Alice & Bob Joins HPE’s Quantum Scaling Alliance, Aiming Cat Qubits at HPE Cray Supercomputers | https://www.storagereview.com/news/alice-bob-hpe-quantum-scaling-alliance-cat-qubits-cray-supercomputers
+- news | StorageReview | 2026-12-06 | AMD Versal RF VR13xx Puts RF Converters and Up to 17 TOPS in a 27 x 23mm Package | https://www.storagereview.com/news/amd-versal-rf-vr13xx-small-form-factor-17-tops
+- news | StorageReview | 2026-12-06 | 10ZiG Validates Thin Clients, PeakOS, and RepurpOS on Nutanix Cloud Platform | https://www.storagereview.com/news/10zig-nutanix-cloud-platform-validated-thin-zero-clients
+- news | StorageReview | 2026-12-08 | Encrypt the Wire, Keep the 6:1: Dell PowerEdge, PowerStore Elite, and Emulex SecureHBA End to End | https://www.storagereview.com/review/emulex-securehba-dell-powerstore-elite-end-to-end-encryption-data-in-flight
+- news | StorageReview | 2026-12-08 | AMD Acquires Robotec.ai to Add Robotics and Autonomous Vehicle Simulation to Its Physical AI Portfolio | https://www.storagereview.com/news/amd-acquires-robotec-ai-robotics-simulation-physical-ai
+- news | StorageReview | 2026-12-08 | Ceres Photonic AI Chips Emerge From Stealth With a $65 Million Series A and a 256×256 Matrix Processor | https://www.storagereview.com/news/ceres-photonic-ai-chips-65-million-series-a-256x256-matrix-processor
+- news | StorageReview | 2026-12-08 | Podcast #159: HPE’s Uli Plechschmidt on DAOS, Lustre, and 82,000 Cores per Cray GX5000 Rack | https://www.storagereview.com/podcast/podcast-159-hpe-uli-plechschmidt-daos-lustre-cray-gx5000-sc26
+- news | StorageReview | 2026-12-08 | MiniMax Open-Sources MFlashKV, a GPU-Driven NVMe Engine That Serves KV Cache From SSDs at All-HBM Latency | https://www.storagereview.com/news/minimax-mflashkv-open-source-kv-cache-nvme-ssd
+- news | StorageReview | 2026-12-09 | AWS re:Invent 2026 Recap Part 1: Two-Host VCF 9 on Amazon EVS, Nitro v7 at 1.6 Tbps, and Xeon M9i in Preview | https://www.storagereview.com/news/aws-reinvent-2026-recap-part-1
+- news | StorageReview | 2026-12-09 | AWS re:Invent 2026 Recap Part 2: Agent-Ready Aurora, EBS Adaptive Volumes, and CPU Inference on Xeon M9i | https://www.storagereview.com/news/aws-reinvent-2026-recap-part-2
+- news | StorageReview | 2026-12-09 | Cohesity Photon Puts 430TB of QLC Flash in 1U With the CX10K and Claims Up to 20x Faster Recovery | https://www.storagereview.com/news/cohesity-photon-cx10k-qlc-accelerator-430tb-1u
+- news | StorageReview | 2026-12-09 | Penguin SMART CXL-8F2W-D4 Puts Up to 1TB of Reused DDR4 on an Eight-DIMM CXL 2.0 Card | https://www.storagereview.com/news/penguin-smart-cxl-8f2w-d4-ddr4-cxl-add-in-card
+- news | StorageReview | 2026-12-10 | Synopsys Sentaurus II Brings Ansys Multiphysics and AI Agents to TCAD, Claims 100x Larger Design Spaces | https://www.storagereview.com/news/synopsys-sentaurus-ii-tcad-ansys-multiphysics-agentic-workflows
+- news | StorageReview | 2026-12-10 | CTERA Post-Quantum Cryptography Arrives in Portal and Edge Filer With Hybrid ML-KEM Key Exchange | https://www.storagereview.com/news/ctera-post-quantum-cryptography-hybrid-ml-kem-portal-edge-filer
+- news | StorageReview | 2026-12-10 | Catalogic DPX 4.17 Adds Nutanix AHV Backup, Proxmox Instant Restore, and a Read-Only MCP Server | https://www.storagereview.com/news/catalogic-dpx-4-17-nutanix-ahv-proxmox-instant-restore-mcp-server
+- news | StorageReview | 2026-12-10 | Meta and NVIDIA Claim 4x Training Throughput per GPU on Vera Rubin NVL72, With the First 2x From Software on GB300 | https://www.storagereview.com/news/meta-nvidia-vera-rubin-nvl72-torchtitan-4x-training-throughput-muse-spark-open
+- news | StorageReview | 2026-12-11 | Rubrik Virtual Vault Puts Immutable Backups on Customer-Owned S3 Storage for VMware and Nutanix AHV | https://www.storagereview.com/news/rubrik-virtual-vault-s3-object-lock-vmware-nutanix-ahv
+- official | Syncthing releases | 2026-09-22 | v2.1.6-rc.3 | https://github.com/syncthing/syncthing/releases/tag/v2.1.6-rc.3
+- official | Syncthing releases | 2026-09-30 | v2.1.6-rc.4 | https://github.com/syncthing/syncthing/releases/tag/v2.1.6-rc.4
+- official | Syncthing releases | 2026-10-06 | v2.1.6 | https://github.com/syncthing/syncthing/releases/tag/v2.1.6
+- official | Syncthing releases | 2026-10-08 | v2.1.7-rc.1 | https://github.com/syncthing/syncthing/releases/tag/v2.1.7-rc.1
+- official | Syncthing releases | 2026-10-13 | v2.1.7-rc.2 | https://github.com/syncthing/syncthing/releases/tag/v2.1.7-rc.2
+- official | Syncthing releases | 2026-10-18 | v2.1.7-rc.3 | https://github.com/syncthing/syncthing/releases/tag/v2.1.7-rc.3
+- official | Syncthing releases | 2026-10-21 | v2.1.7-rc.4 | https://github.com/syncthing/syncthing/releases/tag/v2.1.7-rc.4
+- official | Syncthing releases | 2026-10-21 | v2.1.7 | https://github.com/syncthing/syncthing/releases/tag/v2.1.7
+- official | Syncthing releases | 2026-12-06 | v2.2.0-rc.1 | https://github.com/syncthing/syncthing/releases/tag/v2.2.0-rc.1
+- official | Syncthing releases | 2026-12-08 | v2.2.0 | https://github.com/syncthing/syncthing/releases/tag/v2.2.0
+- blog | Tailscale | 2026-10-06 | Codex Cloud shipped with Tailscale support. Nobody told us. | https://tailscale.com/blog/codex-cloud-tailscale
+- blog | Tailscale | 2026-10-13 | Sovereign AI starts with open infrastructure | https://tailscale.com/blog/sovereign-ai-patricia-prewitt
+- blog | Tailscale | 2026-10-16 | It's time to make your own RSS reader | https://tailscale.com/blog/self-hosted-rss-reader-freshrss
+- blog | Tailscale | 2026-10-19 | MagicRoute: Routing without physical routers | https://tailscale.com/blog/magicroute-beta
+- blog | Tailscale | 2026-10-26 | Where Tailscale VPN ends and Tailscale PAM begins | https://tailscale.com/blog/what-is-tailscale-pam
+- blog | Tailscale | 2026-10-28 | Tailscale SSH: Findings and fixes | https://tailscale.com/blog/tailscale-ssh-findings-fixes
+- blog | Tailscale | 2026-10-30 | I wish I had Tailscale when I was at university | https://tailscale.com/blog/tailscale-at-university
+- blog | Tailscale | 2026-11-05 | 100x more programmers | https://tailscale.com/blog/100x-more-programmers
+- blog | Tailscale | 2026-11-09 | Grok Bot has a Tailscale integration—and now you can, too | https://tailscale.com/blog/oauth-apps-ga
+- blog | Tailscale | 2026-11-10 | Share skills across users, teams, and agents with Aperture | https://tailscale.com/blog/skill-sharing-with-aperture
+- blog | Tailscale | 2026-11-17 | Netmap caching: keeping Tailscale up on iffy connections | https://tailscale.com/blog/netmap-caching
+- blog | Tailscale | 2026-11-20 | Working remotely, staying connected: why digital security matters in the outdoors | https://tailscale.com/blog/iwo-secure-remote-access
+- blog | Tailscale | 2026-12-02 | Who can write to your AWS database? | https://tailscale.com/blog/tailscale-pam-aws-webinar
+- blog | Tailscale | 2026-12-03 | Post-quantum key exchange in Tailscale v1.106 | https://tailscale.com/blog/pqc-key-exchange
+- blog | Tailscale | 2026-12-07 | Tailscale 1.106: A window into windows on Windows | https://tailscale.com/blog/windows-gui-features-1106
+- blog | TrueNAS | 2026-03-12 | Building a Bridge Between Community & Enterprise | https://www.truenas.com/blog/building-a-bridge-between-community-enterprise/
+- blog | TrueNAS | 2026-04-07 | TrueNAS 26 Makes its Debut | https://www.truenas.com/blog/blog-truenas-26-beta1-release/
+- blog | TrueNAS | 2026-04-20 | Introducing TrueNAS V160: Versatile Mission-Critical Storage | https://www.truenas.com/blog/introducing-truenas-v160/
+- blog | TrueNAS | 2026-04-20 | TrueNAS Launches the V160: High Performance Without the All-Flash Price Tag | https://www.truenas.com/blog/truenas-v160-launch/
+- blog | TrueNAS | 2026-05-05 | What We Heard at NAB 2026 | https://www.truenas.com/blog/what-we-heard-at-nab-2026/
+- blog | TrueNAS | 2026-06-04 | TrueNAS Is Now Red Hat OpenShift Certified | https://www.truenas.com/blog/truenas-openshift-certified/
+- blog | TrueNAS | 2026-06-04 | Ransomware Detection and Rapid Recovery at the Data Layer | https://www.truenas.com/blog/ransomware-recovery-at-data-layer/
+- blog | TrueNAS | 2026-06-18 | Introducing the TrueNAS V140 | https://www.truenas.com/blog/introducing-the-truenas-v140/
+- blog | TrueNAS | 2026-06-18 | TrueNAS 26 BETA.2: What’s Fixed and What’s New | https://www.truenas.com/blog/truenas-26-beta2-next-step/
+- blog | TrueNAS | 2026-07-02 | Disk Isn’t Dead – Why Hybrid Storage is Hot Again | https://www.truenas.com/blog/disk-isnt-dead-why-hybrid-storage-is-hot-again/
+- blog | TrueNAS | 2026-07-17 | TrueNAS Connect July 2026 Improvements | https://www.truenas.com/blog/truenas-connect-july-2026/
+- blog | TrueNAS | 2026-07-17 | TrueNAS Self-Healing Storage — When Every Bit Matters | https://www.truenas.com/blog/self-healing-storage-when-every-bit-matters/
+- blog | TrueNAS | 2026-07-24 | TrueNAS 25.10.5: Resolving Security Vulnerabilities in the AI Era | https://www.truenas.com/blog/truenas-25-10-5-resolving-security-vulnerabilities/
+- blog | TrueNAS | 2026-07-24 | When RAM Runs Out: Making L2ARC Work on TrueNAS | https://www.truenas.com/blog/when-ram-runs-out-l2arc-truenas/
+- blog | TrueNAS | 2026-07-29 | Compression that Pays You Back | https://www.truenas.com/blog/compression-that-pays-you-back/
+- blog | TrueNAS | 2026-08-03 | TrueNAS Appoints Jason Wakeam as Chief Revenue Officer to Further Accelerate Global Revenue Growth and Enterprise Scale | https://www.truenas.com/blog/truenas-appoints-jason-wakeam-as-chief-revenue-officer/
+- blog | TrueNAS | 2026-08-11 | Lessons from the VMware Exodus | https://www.truenas.com/blog/vmware-exodus-hypervisor-lock-in/
+- blog | TrueNAS | 2026-08-12 | TrueNAS 25.10.6: Resolving a Truckload of CVEs | https://www.truenas.com/blog/truenas-25-10-6-truckload-security-vulnerabilities/
+- blog | TrueNAS | 2026-08-14 | The ZFS 80% Rule: Why It Exists, and When You Can Bend It | https://www.truenas.com/blog/zfs-80-percent-rule/
+- blog | TrueNAS | 2026-08-19 | TLC vs. QLC Flash Storage: How OpenZFS Optimizes all the Options | https://www.truenas.com/blog/tlc-vs-qlc-flash-storage-openzfs/
+- blog | TrueNAS | 2026-09-11 | TrueNAS Proxmox Plugin: Open Storage for your Open Hypervisor | https://www.truenas.com/blog/truenas-proxmox-plugin/
+- blog | TrueNAS | 2026-09-17 | What to look for when choosing an Enterprise Storage Appliance | https://www.truenas.com/blog/what-to-look-for-enterprise-storage-appliance/
+- blog | TrueNAS | 2026-09-22 | TrueNAS Is First on the New Veeam Ready All-In-One Virtual Appliance List | https://www.truenas.com/blog/truenas-veeam-vsa-all-in-one-ready/
+- blog | TrueNAS | 2026-09-28 | Is Moving Enterprise Data Back On-Premise the Right Move? | https://www.truenas.com/blog/moving-enterprise-data-back-on-premise/
+- blog | TrueNAS | 2026-10-01 | The OME-Zarr S3 Trap: Why Native NFS Ingest is Faster | https://www.truenas.com/blog/ome-zarr-nfs-vs-s3-ingest/
+- blog | TrueNAS | 2026-10-02 | Is Your ZFS NAS Actually Running OpenZFS? | https://www.truenas.com/blog/is-your-nas-actually-zfs/
+- blog | TrueNAS | 2026-10-05 | TrueNAS 27 RC.1: The Feature Set | https://www.truenas.com/blog/truenas-27-rc1-feature-set/
+- blog | TrueNAS | 2026-10-05 | TrueNAS 27 is Here! | https://www.truenas.com/blog/truenas-27-is-here/
+- blog | TrueNAS | 2026-10-09 | Choosing Storage for AI Workloads: File, Block, or Object? | https://www.truenas.com/blog/choosing-storage-for-ai-workloads-file-block-object/
+- blog | TrueNAS | 2026-10-10 | Storage Teams Rate TrueNAS Above Dell and HPE on Gartner Peer Insights | https://www.truenas.com/blog/storage-teams-rate-truenas-above-dell-and-hpe-on-gartner-peer-insights/
+- blog | TrueNAS | 2026-10-15 | Hybrid Flash Storage for Enterprise Workloads: How to Balance Performance, Capacity, and Cost | https://www.truenas.com/blog/hybrid-flash-storage-sizing-guide/
+- blog | TrueNAS | 2026-10-23 | Edge Computing Storage: What to Look For in an Appliance | https://www.truenas.com/blog/edge-computing-storage-appliance/
+- blog | TrueNAS | 2026-10-27 | Migrating from VMware to Proxmox and what to do about your storage | https://www.truenas.com/blog/migrating-vmware-to-proxmox-storage/
+- blog | TrueNAS | 2026-11-02 | How to Evaluate S3-Compatible Object Storage | https://www.truenas.com/blog/how-to-evaluate-s3-compatible-object-storage/
+- blog | TrueNAS | 2026-11-09 | How to Budget for Enterprise Storage as Flash Prices Rise | https://www.truenas.com/blog/how-to-budget-for-enterprise-storage-flash-prices/
+- blog | TrueNAS | 2026-11-12 | TrueNAS F-Series and V-Series First to Achieve Veeam Ready All-In-One (Virtualized) Appliance Certification | https://www.truenas.com/blog/truenas-f-series-v-series-veeam-ready-all-in-one/
+- blog | TrueNAS | 2026-11-19 | Take TrueNAS 27 for a Spin in Your Browser | https://www.truenas.com/blog/truenas-27-demo/
+- blog | TrueNAS | 2026-12-01 | NAS vs SAN: How Unified Storage Changes the Debate | https://www.truenas.com/blog/nas-vs-san/
+- blog | TrueNAS | 2026-12-08 | TrueNAS 27: Make Your Storage Do More | https://www.truenas.com/blog/truenas-27-make-your-storage-do-more/
+- blog | TrueNAS | 2026-12-08 | TrueNAS Connect Business: Scale Your Storage. Not Your Workload. | https://www.truenas.com/blog/truenas-connect-business-scale-storage-not-workload/
+- news | selfh.st | 2026-07-17 | Self-Host Weekly (17 July 2026) | https://selfh.st/weekly/2026-07-17/
+- news | selfh.st | 2026-07-24 | Self-Host Weekly (24 July 2026) | https://selfh.st/weekly/2026-07-24/
+- news | selfh.st | 2026-07-31 | Self-Host Weekly (31 July 2026) | https://selfh.st/weekly/2026-07-31/
+- news | selfh.st | 2026-08-07 | Self-Host Weekly (7 August 2026) | https://selfh.st/weekly/2026-08-07/
+- news | selfh.st | 2026-08-14 | Self-Host Weekly (14 August 2026) | https://selfh.st/weekly/2026-08-14/
+- news | selfh.st | 2026-08-21 | Self-Host Weekly (21 August 2026) | https://selfh.st/weekly/2026-08-21/
+- news | selfh.st | 2026-08-28 | Self-Host Weekly (28 August 2026) | https://selfh.st/weekly/2026-08-28/
+- news | selfh.st | 2026-09-04 | Self-Host Weekly (4 September 2026) | https://selfh.st/weekly/2026-09-04/
+- news | selfh.st | 2026-09-11 | Self-Host Weekly (11 September 2026) | https://selfh.st/weekly/2026-09-11/
+- news | selfh.st | 2026-09-16 | selfh.st/apps Now Features SSO and Trending Filters | https://selfh.st/post/apps-sso-trending/
+- news | selfh.st | 2026-09-18 | Self-Host Weekly (18 September 2026) | https://selfh.st/weekly/2026-09-18/
+- news | selfh.st | 2026-09-25 | Self-Host Weekly (25 September 2026) | https://selfh.st/weekly/2026-09-25/
+- news | selfh.st | 2026-10-02 | Self-Host Weekly (2 October 2026) | https://selfh.st/weekly/2026-10-02/
+- news | selfh.st | 2026-10-09 | Self-Host Weekly (9 October 2026) | https://selfh.st/weekly/2026-10-09/
+- news | selfh.st | 2026-10-16 | Self-Host Weekly (16 October 2026) | https://selfh.st/weekly/2026-10-16/
+- news | selfh.st | 2026-10-23 | Self-Host Weekly (23 October 2026) | https://selfh.st/weekly/2026-10-23/
+- news | selfh.st | 2026-10-30 | Self-Host Weekly (30 October 2026) | https://selfh.st/weekly/2026-10-30/
+- news | selfh.st | 2026-11-06 | Self-Host Weekly (6 November 2026) | https://selfh.st/weekly/2026-11-06/
+- news | selfh.st | 2026-11-12 | 2026 Self-Host User Survey Results | https://selfh.st/survey/2026-results/
+- news | selfh.st | 2026-11-13 | Self-Host Weekly (13 November 2026) | https://selfh.st/weekly/2026-11-13/
+- news | selfh.st | 2026-11-20 | Self-Host Weekly (20 November 2026) | https://selfh.st/weekly/2026-11-20/
+- news | selfh.st | 2026-11-27 | Self-Host Weekly (27 November 2026) | https://selfh.st/weekly/2026-11-27/
+- news | selfh.st | 2026-12-04 | Self-Hosting Wrapped: Year-in-Review Tools | https://selfh.st/post/wrapped-year-in-review/
+- news | selfh.st | 2026-12-04 | Self-Host Weekly (4 December 2026) | https://selfh.st/weekly/2026-12-04/
+- news | selfh.st | 2026-12-11 | Self-Host Weekly (11 December 2026) | https://selfh.st/weekly/2026-12-11/

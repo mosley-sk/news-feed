@@ -1,0 +1,159 @@
+# clinical — 2026-12-13 (Tokyo) — 156 items
+# kind | source | published | title | link
+
+- institute | Cochrane | 2026-11-17 | Kangaroo care can save small babies | https://www.cochrane.org/about-us/news/kangaroo-care-can-save-small-babies
+- institute | Cochrane | 2026-11-18 | Remembering Kay Dickersin | https://www.cochrane.org/about-us/news/remembering-kay-dickersin
+- institute | Cochrane | 2026-11-19 | New evidence questions benefits of turmeric for knee arthritis | https://www.cochrane.org/about-us/news/new-evidence-questions-benefits-turmeric-knee-arthritis
+- institute | Cochrane | 2026-11-23 | Cochrane launches Cochrane Türkiye | https://www.cochrane.org/about-us/news/cochrane-launches-cochrane-turkiye
+- institute | Cochrane | 2026-11-27 | Cochrane International Mobility - Rawan Hamamreh | https://www.cochrane.org/about-us/news/cochrane-international-mobility-rawan-hamamreh
+- institute | Cochrane | 2026-11-27 | Cochrane International Mobility - Amin Sharifan | https://www.cochrane.org/about-us/news/cochrane-international-mobility-amin-sharifan
+- institute | Cochrane | 2026-11-27 | Cochrane International Mobility - Ellinor Lyberg and Hanneli Timothy | https://www.cochrane.org/about-us/news/cochrane-international-mobility-ellinor-lyberg-and-hanneli-timothy
+- institute | Cochrane | 2026-11-30 | Published today: Cochrane-Campbell Handbook for Qualitative Evidence Synthesis | https://www.cochrane.org/about-us/news/published-today-cochrane-campbell-handbook-qualitative-evidence-synthesis
+- institute | Cochrane | 2026-12-02 | Dr Susan Phillips to step down as Chair of Governing Board | https://www.cochrane.org/about-us/news/dr-susan-phillips-step-down-chair-governing-board
+- institute | Cochrane | 2026-12-04 | Vaginal laser devices for menopause symptoms show no clear benefit | https://www.cochrane.org/about-us/news/vaginal-laser-devices-menopause-symptoms-show-no-clear-benefit
+- journal | JAMA | 2026-12-08 | JAMA | https://jamanetwork.com/journals/jama/fullarticle/2857648
+- journal | JAMA | 2026-12-08 | JAMA Editors' Summary Podcast November 13, 2026 | https://jamanetwork.com/journals/jama/fullarticle/2856887
+- journal | JAMA | 2026-12-08 | US Health Insurance Coverage Declines | https://jamanetwork.com/journals/jama/fullarticle/2856886
+- journal | JAMA | 2026-12-08 | Personalized mRNA Cancer Vaccine Reduces Melanoma Recurrence Risk | https://jamanetwork.com/journals/jama/fullarticle/2856885
+- journal | JAMA | 2026-12-08 | Updated Guidance Released for Type 2 Diabetes Care | https://jamanetwork.com/journals/jama/fullarticle/2856884
+- journal | JAMA | 2026-12-08 | Why Do COVID-19 Shots Trigger a Fever for Some? | https://jamanetwork.com/journals/jama/fullarticle/2856877
+- journal | JAMA | 2026-12-08 | Report of Committee on Otorhinologic Hygiene of Swimming | https://jamanetwork.com/journals/jama/fullarticle/2856717
+- journal | JAMA | 2026-12-08 | Approved Form of Notice | https://jamanetwork.com/journals/jama/fullarticle/2856716
+- journal | JAMA | 2026-12-08 | A Review of Hip Fractures | https://jamanetwork.com/journals/jama/fullarticle/2856715
+- journal | JAMA | 2026-12-08 | A Review of Hip Fractures | https://jamanetwork.com/journals/jama/fullarticle/2856714
+- journal | JAMA | 2026-12-08 | Finerenone and CKD Due to Glomerular Diseases | https://jamanetwork.com/journals/jama/fullarticle/2856713
+- journal | JAMA | 2026-12-08 | A Review of Hip Fractures—Reply | https://jamanetwork.com/journals/jama/fullarticle/2856712
+- journal | JAMA | 2026-12-08 | Finerenone and CKD Due to Glomerular Diseases—Reply | https://jamanetwork.com/journals/jama/fullarticle/2856711
+- journal | JAMA | 2026-12-08 | Treatment of Acute Ischemic Stroke: A Review | https://jamanetwork.com/journals/jama/fullarticle/2856706
+- journal | JAMA | 2026-12-08 | Missing Information in End Matter and Errors in eTable | https://jamanetwork.com/journals/jama/fullarticle/2856703
+- journal | JAMA | 2026-12-08 | P-Tau217 Levels and Cognitive Impairment | https://jamanetwork.com/journals/jama/fullarticle/2856700
+- journal | JAMA | 2026-12-08 | P-Tau217 Levels and Cognitive Impairment | https://jamanetwork.com/journals/jama/fullarticle/2856699
+- journal | JAMA | 2026-12-08 | P-Tau217 Levels and Cognitive Impairment—Reply | https://jamanetwork.com/journals/jama/fullarticle/2856698
+- journal | JAMA | 2026-12-08 | The Art of Staying | https://jamanetwork.com/journals/jama/fullarticle/2856696
+- journal | JAMA | 2026-12-08 | Palliative Care, or to Help “Carry the Sky” | https://jamanetwork.com/journals/jama/fullarticle/2856695
+- journal | JAMA | 2026-12-08 | Review of Gastroparesis | https://jamanetwork.com/journals/jama/fullarticle/2856453
+- journal | JAMA | 2026-12-08 | Review of Gastroparesis | https://jamanetwork.com/journals/jama/fullarticle/2856452
+- journal | JAMA | 2026-12-08 | Review of Gastroparesis—Reply | https://jamanetwork.com/journals/jama/fullarticle/2856451
+- journal | JAMA | 2026-12-08 | Error in Author Byline | https://jamanetwork.com/journals/jama/fullarticle/2856408
+- journal | JAMA | 2026-12-08 | Communicating Risk of Intramuscular Vitamin K Declination in the US | https://jamanetwork.com/journals/jama/fullarticle/2856301
+- journal | JAMA | 2026-12-08 | Nonreceipt of Newborn Vitamin K and Risk of Bleeding | https://jamanetwork.com/journals/jama/fullarticle/2856300
+- journal | JAMA | 2026-12-08 | The Menopause Gap in Medicine | https://jamanetwork.com/journals/jama/fullarticle/2856294
+- journal | JAMA | 2026-12-08 | They Are So Young | https://jamanetwork.com/journals/jama/fullarticle/2856292
+- journal | JAMA | 2026-12-08 | The Feasibility Trial Conundrum | https://jamanetwork.com/journals/jama/fullarticle/2856290
+- journal | JAMA | 2026-12-08 | Idiosyncratic Drug-Induced Liver Injury | https://jamanetwork.com/journals/jama/fullarticle/2856289
+- journal | JAMA | 2026-12-08 | Injuries From Electric Bicycles and Scooters Managed in Pediatric Health Systems | https://jamanetwork.com/journals/jama/fullarticle/2856170
+- journal | JAMA | 2026-12-08 | Massachusetts Marketplace Disenrollment Following Enhanced Subsidy Expiration | https://jamanetwork.com/journals/jama/fullarticle/2855998
+- journal | JAMA | 2026-12-08 | Treatment Approach to Major Depressive Disorder | https://jamanetwork.com/journals/jama/fullarticle/2855799
+- journal | JAMA | 2026-12-08 | Intranasal Administration of the Psychedelic Mebufotenin for Treatment-Resistant Depression | https://jamanetwork.com/journals/jama/fullarticle/2855796
+- journal | JAMA | 2026-12-08 | Patient Information: Medications for Alcohol Use Disorder | https://jamanetwork.com/journals/jama/fullarticle/2855795
+- journal | JAMA | 2026-12-08 | Single Intranasal Administration of the Psychedelic Mebufotenin for Treatment-Resistant Depression Research Summary | https://jamanetwork.com/journals/jama/fullarticle/2855794
+- journal | JAMA | 2026-12-08 | Reforming Risk Adjustment in Medicare Advantage | https://jamanetwork.com/journals/jama/fullarticle/2855716
+- journal | JAMA | 2026-12-08 | Testing for Alzheimer Disease in Asymptomatic Adults | https://jamanetwork.com/journals/jama/fullarticle/2855485
+- journal | JAMA | 2026-12-08 | On Becoming a Gold Standard Scientist | https://jamanetwork.com/journals/jama/fullarticle/2854581
+- journal | JAMA | 2026-12-08 | Beyond the Pulmonary Veins in Atrial Fibrillation | https://jamanetwork.com/journals/jama/fullarticle/2853399
+- news | Retraction Watch | 2026-12-04 | Journal’s investigation into paper finds modern text in images “produced” in mid-20th century | https://retractionwatch.com/2026/12/04/journals-investigation-into-paper-finds-modern-text-in-images-produced-in-mid-20th-century/
+- news | Retraction Watch | 2026-12-05 | Weekend reads: Retraction Watch’s parent nonprofit wins Einstein Award; 20,000 journals boast dubious ‘impact factors’; ‘The edge of AI chaos’ | https://retractionwatch.com/2026/12/05/weekend-reads-retraction-watchs-parent-nonprofit-wins-einstein-award-20000-journals-boast-dubious-impact-factors-the-edge-of-ai-chaos/
+- news | Retraction Watch | 2026-12-07 | Elsevier journal previously targeted by paper mills has retracted 136 papers this year | https://retractionwatch.com/2026/12/07/biomedicine-pharmacotherapy-elsevier-journal-paper-mills-retracted-136-papers-this-year/
+- news | Retraction Watch | 2026-12-07 | U.S. senators, rep ask Federal Trade Commission to investigate journal publishers | https://retractionwatch.com/2026/12/07/congress-grassley-fitzgerald-lee-ftc-doj-investigate-journal-publishers/
+- news | Retraction Watch | 2026-12-08 | Animal nutrition researcher loses three papers for manipulation, with more under investigation | https://retractionwatch.com/2026/12/08/animal-nutrition-researcher-loses-three-papers-for-manipulation-with-more-under-investigation/
+- news | Retraction Watch | 2026-12-09 | More papers by UCLA economist under question after AER retraction | https://retractionwatch.com/2026/12/09/michela-giorcelli-ucla-economist-american-economic-review-journal-political-economy-retraction/
+- news | Retraction Watch | 2026-12-09 | Journal editors call for resignation of American Diabetes Association CEO | https://retractionwatch.com/2026/12/09/journal-editors-call-for-resignation-american-diabetes-association-ceo/
+- news | Retraction Watch | 2026-12-10 | This botanist published papers with a Chinese scientist. Now his university won’t let him leave the country | https://retractionwatch.com/2026/12/10/university-nebraska-botanist-china-coauthor-section-1286-list/
+- news | Retraction Watch | 2026-12-11 | Hundreds of duplicated values found in Nature paper on DNA repair | https://retractionwatch.com/2026/12/11/hundreds-of-duplicated-values-found-in-nature-paper-on-dna-repair/
+- news | Retraction Watch | 2026-12-12 | Weekend reads: More papers by UCLA economist under scrutiny; Autism editor ‘apologetic’ over vaccine schedule paper; China doubles down on gene therapy | https://retractionwatch.com/2026/12/12/weekend-reads-papers-ucla-economist-under-scrutiny-autism-editor-apologetic-vaccine-schedule-paper-china-gene-therapy/
+- blog | Science-Based Medicine | 2026-11-02 | What is the greatest threat to science in the US? | https://sciencebasedmedicine.org/what-is-the-greatest-threat-to-science-in-the-us/?utm_source=rss&utm_medium=rss&utm_campaign=what-is-the-greatest-threat-to-science-in-the-us
+- blog | Science-Based Medicine | 2026-11-03 | RFK Jr. may be coming for your cell phone too | https://sciencebasedmedicine.org/rfk-jr-may-be-coming-for-your-cell-phone-too/?utm_source=rss&utm_medium=rss&utm_campaign=rfk-jr-may-be-coming-for-your-cell-phone-too
+- blog | Science-Based Medicine | 2026-11-04 | Christina Applegate’s MS Misdiagnosis | https://sciencebasedmedicine.org/christina-applegates-ms-misdiagnosis/?utm_source=rss&utm_medium=rss&utm_campaign=christina-applegates-ms-misdiagnosis
+- blog | Science-Based Medicine | 2026-11-05 | Not Approved, Not Listed: The HHS Peptide Proposal | https://sciencebasedmedicine.org/not-approved-not-listed-the-hhs-peptide-proposal/?utm_source=rss&utm_medium=rss&utm_campaign=not-approved-not-listed-the-hhs-peptide-proposal
+- blog | Science-Based Medicine | 2026-11-06 | I Am Calling for Drs. Jay Bhattachraya and Martin Kulldorff to Protect the Vulnerable from Measles, Just Like They Called for Their Predecessors to Protect the Vulnerable from COVID | https://sciencebasedmedicine.org/i-am-calling-for-focusedprotection/?utm_source=rss&utm_medium=rss&utm_campaign=i-am-calling-for-focusedprotection
+- blog | Science-Based Medicine | 2026-11-06 | Are Lockdowns From 2020 to Blame for Measles in 2026? | https://sciencebasedmedicine.org/are-lockdowns-from-2020-to-blame-for-measles-in-2026/?utm_source=rss&utm_medium=rss&utm_campaign=are-lockdowns-from-2020-to-blame-for-measles-in-2026
+- blog | Science-Based Medicine | 2026-11-09 | Devastation of NIH-funded clinical trials: The price of Lysenkoism 2.0 | https://sciencebasedmedicine.org/devastation-of-nih-funded-clinical-trials-the-price-of-lysenkoism-2-0/?utm_source=rss&utm_medium=rss&utm_campaign=devastation-of-nih-funded-clinical-trials-the-price-of-lysenkoism-2-0
+- blog | Science-Based Medicine | 2026-11-11 | Vitamin K Refusal, and Infant Bleeding, Surge | https://sciencebasedmedicine.org/vitamin-k-refusal-and-infant-bleeding-surge/?utm_source=rss&utm_medium=rss&utm_campaign=vitamin-k-refusal-and-infant-bleeding-surge
+- blog | Science-Based Medicine | 2026-11-12 | What Will Happen to MAHA/MAGA Doctors? What Should Happen to MAHA/MAGA Doctors? | https://sciencebasedmedicine.org/whats-next-for-maha-maga-doctors/?utm_source=rss&utm_medium=rss&utm_campaign=whats-next-for-maha-maga-doctors
+- blog | Science-Based Medicine | 2026-11-13 | Bloggers With No Medical Training Honestly Warned About MAHA/MAGA Doctors. Prominent Medical “Leaders” Glorified Them. | https://sciencebasedmedicine.org/medical-leaders-enabled-maha/?utm_source=rss&utm_medium=rss&utm_campaign=medical-leaders-enabled-maha
+- blog | Science-Based Medicine | 2026-11-16 | Should Democrats work with Robert F. Kennedy Jr.? | https://sciencebasedmedicine.org/should-democrats-work-with-robert-f-kennedy-jr/?utm_source=rss&utm_medium=rss&utm_campaign=should-democrats-work-with-robert-f-kennedy-jr
+- blog | Science-Based Medicine | 2026-11-17 | Homeopathic Goofiness | https://sciencebasedmedicine.org/homeopathic-goofiness/?utm_source=rss&utm_medium=rss&utm_campaign=homeopathic-goofiness
+- blog | Science-Based Medicine | 2026-11-18 | LLM for SBM? | https://sciencebasedmedicine.org/llm-for-sbm/?utm_source=rss&utm_medium=rss&utm_campaign=llm-for-sbm
+- blog | Science-Based Medicine | 2026-11-18 | US Loses Measles Elimination Status | https://sciencebasedmedicine.org/us-loses-measles-elimination-status/?utm_source=rss&utm_medium=rss&utm_campaign=us-loses-measles-elimination-status
+- blog | Science-Based Medicine | 2026-11-19 | FDA Adds Optic Neuropathy Warning to GLP-1 RA Drug Labels | https://sciencebasedmedicine.org/fda-adds-optic-neuropathy-warning-to-glp-1-ra-drug-labels/?utm_source=rss&utm_medium=rss&utm_campaign=fda-adds-optic-neuropathy-warning-to-glp-1-ra-drug-labels
+- blog | Science-Based Medicine | 2026-11-20 | Is Kennedy to Blame for the Return of Measles? Yes, Obviously. My YouTube Channel has the Receipts. | https://sciencebasedmedicine.org/kennedy-proves-orwell-was-right/?utm_source=rss&utm_medium=rss&utm_campaign=kennedy-proves-orwell-was-right
+- blog | Science-Based Medicine | 2026-11-23 | “Podcast Jay” Bhattacharya: Glory Days pass you by | https://sciencebasedmedicine.org/podcast-jay-bhattacharya-glory-days-pass-you-by/?utm_source=rss&utm_medium=rss&utm_campaign=podcast-jay-bhattacharya-glory-days-pass-you-by
+- blog | Science-Based Medicine | 2026-11-24 | Brinda Adhikari: “Well, Secretary Kennedy, Do I Have an Idea for You …” | https://sciencebasedmedicine.org/brinda-adhikari-well-secretary-kennedy-do-i-have-an-idea-for-you/?utm_source=rss&utm_medium=rss&utm_campaign=brinda-adhikari-well-secretary-kennedy-do-i-have-an-idea-for-you
+- blog | Science-Based Medicine | 2026-11-25 | Happy Thanksgiving | https://sciencebasedmedicine.org/happy-thanksgiving-4/?utm_source=rss&utm_medium=rss&utm_campaign=happy-thanksgiving-4
+- blog | Science-Based Medicine | 2026-11-27 | Science Based Satire: Spend All Your Money at Calley Means’ Online Store. | https://sciencebasedmedicine.org/science-based-satire-spend-all-your-money-at-calley-means-online-store/?utm_source=rss&utm_medium=rss&utm_campaign=science-based-satire-spend-all-your-money-at-calley-means-online-store
+- blog | Science-Based Medicine | 2026-11-30 | Nonmedical school vaccine exemptions and the risk of measles outbreaks: Here we go again | https://sciencebasedmedicine.org/nonmedical-school-vaccine-exemptions-and-the-risk-of-measles-outbreaks-here-we-go-again/?utm_source=rss&utm_medium=rss&utm_campaign=nonmedical-school-vaccine-exemptions-and-the-risk-of-measles-outbreaks-here-we-go-again
+- blog | Science-Based Medicine | 2026-12-01 | Impeaching and Removing RFK Jr. as HHS Secretary | https://sciencebasedmedicine.org/impeaching-and-removing-rfk-jr-as-hhs-secretary/?utm_source=rss&utm_medium=rss&utm_campaign=impeaching-and-removing-rfk-jr-as-hhs-secretary
+- blog | Science-Based Medicine | 2026-12-02 | LifeWave Pseudoscience | https://sciencebasedmedicine.org/lifewave-pseudoscience/?utm_source=rss&utm_medium=rss&utm_campaign=lifewave-pseudoscience
+- blog | Science-Based Medicine | 2026-12-03 | Do Healthy People Need to Monitor Their Blood Sugar? | https://sciencebasedmedicine.org/do-healthy-people-need-to-monitor-their-blood-sugar/?utm_source=rss&utm_medium=rss&utm_campaign=do-healthy-people-need-to-monitor-their-blood-sugar
+- blog | Science-Based Medicine | 2026-12-04 | Jay Bhattacharya, Stephen Miller, and Scientists in ICE Custody | https://sciencebasedmedicine.org/jay-bhattacharya-stephen-miller-ice-and-scientists-in-custody/?utm_source=rss&utm_medium=rss&utm_campaign=jay-bhattacharya-stephen-miller-ice-and-scientists-in-custody
+- blog | Science-Based Medicine | 2026-12-07 | Quelle surprise! Trump and RFK Jr. are overruling FDA scientists on product safety | https://sciencebasedmedicine.org/quelle-surprise-trump-and-rfk-jr-are-overruling-fda-scientists-on-product-safety/?utm_source=rss&utm_medium=rss&utm_campaign=quelle-surprise-trump-and-rfk-jr-are-overruling-fda-scientists-on-product-safety
+- blog | Science-Based Medicine | 2026-12-09 | Dengue Rising | https://sciencebasedmedicine.org/dengue-rising/?utm_source=rss&utm_medium=rss&utm_campaign=dengue-rising
+- blog | Science-Based Medicine | 2026-12-10 | One Shot, Lifelong Effect: New Forms of Gene Editing Could Be Medicine’s Next Big Breakthrough | https://sciencebasedmedicine.org/one-shot-lifelong-effect-new-forms-of-gene-editing-could-be-medicines-next-big-breakthrough/?utm_source=rss&utm_medium=rss&utm_campaign=one-shot-lifelong-effect-new-forms-of-gene-editing-could-be-medicines-next-big-breakthrough
+- blog | Science-Based Medicine | 2026-12-11 | Lockdowns Can’t be Blamed for Parents Refusing the Hepatitis B Vaccine. Here’s Where to Point the Finger. | https://sciencebasedmedicine.org/lockdowns-cant-be-blamed-for-parents-refusing-the-hepatitis-b-vaccine-heres-where-to-point-the-finger/?utm_source=rss&utm_medium=rss&utm_campaign=lockdowns-cant-be-blamed-for-parents-refusing-the-hepatitis-b-vaccine-heres-where-to-point-the-finger
+- blog | Science-Based Medicine | 2026-12-12 | The Pandemic Was Real. Much Of The Discourse Around It Was Fake. | https://sciencebasedmedicine.org/the-pandemic-was-real-much-of-the-discourse-around-it-was-fake/?utm_source=rss&utm_medium=rss&utm_campaign=the-pandemic-was-real-much-of-the-discourse-around-it-was-fake
+- news | ScienceDaily — Fitness | 2026-11-15 | A simple supplement could help your immune system fight cancer and viral infections | https://www.sciencedaily.com/releases/2026/11/261113232000.htm
+- news | ScienceDaily — Fitness | 2026-11-15 | A common osteoporosis drug blocked spinal damage in a surprising new study | https://www.sciencedaily.com/releases/2026/11/261113232105.htm
+- news | ScienceDaily — Fitness | 2026-11-17 | Wine, beer, or spirits? Massive study reveals a surprising health divide | https://www.sciencedaily.com/releases/2026/11/261116015104.htm
+- news | ScienceDaily — Fitness | 2026-11-17 | Ozempic and Mounjaro may have a surprising effect on your brain | https://www.sciencedaily.com/releases/2026/11/261116023401.htm
+- news | ScienceDaily — Fitness | 2026-11-17 | Why obesity affects men and women differently may be hiding in their fat | https://www.sciencedaily.com/releases/2026/11/261117033907.htm
+- news | ScienceDaily — Fitness | 2026-11-18 | Too much exercise could leave your brain stuck in overdrive | https://www.sciencedaily.com/releases/2026/11/261117033923.htm
+- news | ScienceDaily — Fitness | 2026-11-19 | Why don't weight-loss drugs like Ozempic and Wegovy work for everyone? | https://www.sciencedaily.com/releases/2026/11/261118065518.htm
+- news | ScienceDaily — Fitness | 2026-11-20 | Experimental compound burns fat without sacrificing muscle | https://www.sciencedaily.com/releases/2026/11/261118073918.htm
+- news | ScienceDaily — Fitness | 2026-11-20 | Powerful new weight-loss drug helps patients cut knee pain in half | https://www.sciencedaily.com/releases/2026/11/261118065534.htm
+- news | ScienceDaily — Fitness | 2026-11-20 | Keto diet slashes liver fat by 67% in just 4 months | https://www.sciencedaily.com/releases/2026/11/261120070904.htm
+- news | ScienceDaily — Fitness | 2026-11-22 | A common blood pressure drug has a surprising effect on calorie-burning brown fat | https://www.sciencedaily.com/releases/2026/11/261119194558.htm
+- news | ScienceDaily — Fitness | 2026-11-25 | Scientists discover a surprising twist in how the body burns calories | https://www.sciencedaily.com/releases/2026/11/261124055856.htm
+- news | ScienceDaily — Fitness | 2026-11-27 | A fat-burning molecule has an unexpected benefit for your muscles | https://www.sciencedaily.com/releases/2026/11/261126063315.htm
+- news | ScienceDaily — Fitness | 2026-11-27 | Breathing less oxygen tripled lifespan in mice with a deadly brain disorder | https://www.sciencedaily.com/releases/2026/11/261125045304.htm
+- news | ScienceDaily — Fitness | 2026-11-28 | Sleeping 9 hours a night after 50 may be a surprising warning sign | https://www.sciencedaily.com/releases/2026/11/261127203617.htm
+- news | ScienceDaily — Fitness | 2026-11-28 | MIT scientists discover a hidden switch that helps colon cancer spread | https://www.sciencedaily.com/releases/2026/11/261126063326.htm
+- news | ScienceDaily — Fitness | 2026-12-02 | Ultra-processed foods may change your brain in just two weeks | https://www.sciencedaily.com/releases/2026/11/261128193123.htm
+- news | ScienceDaily — Fitness | 2026-12-04 | Scientists discover a hidden brain circuit that makes exercise more effective | https://www.sciencedaily.com/releases/2026/11/261129061039.htm
+- news | ScienceDaily — Fitness | 2026-12-13 | Popular weight-loss drugs may have a hidden health risk that users don’t even notice | https://www.sciencedaily.com/releases/2026/12/261213004700.htm
+- news | ScienceDaily — Nutrition | 2026-11-26 | This dietary supplement may have an unexpected benefit for the brain | https://www.sciencedaily.com/releases/2026/11/261125045311.htm
+- news | ScienceDaily — Nutrition | 2026-11-28 | Your daily coffee may be changing your gut in surprising ways | https://www.sciencedaily.com/releases/2026/11/261126063321.htm
+- news | ScienceDaily — Nutrition | 2026-11-30 | This anti-aging supplement improved blood vessel function in just 60 minutes | https://www.sciencedaily.com/releases/2026/11/261128014303.htm
+- news | ScienceDaily — Nutrition | 2026-11-30 | One of the most widely used food additives may trigger gut inflammation | https://www.sciencedaily.com/releases/2026/11/261128014312.htm
+- news | ScienceDaily — Nutrition | 2026-12-01 | Massive study of 8.8 million people links ultra-processed foods to eight major health risks | https://www.sciencedaily.com/releases/2026/11/261129014728.htm
+- news | ScienceDaily — Nutrition | 2026-12-01 | Why some keto diets fuel inflammation instead of fighting it | https://www.sciencedaily.com/releases/2026/11/261128193110.htm
+- news | ScienceDaily — Nutrition | 2026-12-01 | Turmeric supplements may not relieve arthritis pain after all | https://www.sciencedaily.com/releases/2026/11/261129014715.htm
+- news | ScienceDaily — Nutrition | 2026-12-03 | Low vitamin D levels may be costing you sleep every night | https://www.sciencedaily.com/releases/2026/11/261129061054.htm
+- news | ScienceDaily — Nutrition | 2026-12-04 | This ancient herbal remedy could make it easier to drink less alcohol | https://www.sciencedaily.com/releases/2026/11/261130004228.htm
+- news | ScienceDaily — Sleep | 2024-01-17 | Streamlining cognitive behavioral therapy for chronic insomnia | https://www.sciencedaily.com/releases/2024/01/240117143626.htm
+- news | ScienceDaily — Sleep | 2024-02-19 | Understanding the relationship between our sleep, body clock and mental health | https://www.sciencedaily.com/releases/2024/02/240219153604.htm
+- news | ScienceDaily — Sleep | 2024-02-23 | Wake-up call for us all to establish regular healthy sleeping patterns | https://www.sciencedaily.com/releases/2024/02/240222214147.htm
+- news | ScienceDaily — Sleep | 2024-03-01 | Early vocabulary size is genetically linked to ADHD, literacy, and cognition | https://www.sciencedaily.com/releases/2024/03/240301134657.htm
+- news | ScienceDaily — Sleep | 2024-03-04 | Robotic hip exoskeleton shows promise for helping stroke patients regain their stride | https://www.sciencedaily.com/releases/2024/03/240304135821.htm
+- news | ScienceDaily — Sleep | 2024-03-05 | Sleep apnea symptoms linked to memory and thinking problems | https://www.sciencedaily.com/releases/2024/03/240304195515.htm
+- news | ScienceDaily — Sleep | 2024-03-12 | 'Curved' walking and a depth camera: New tool detects early cognitive decline | https://www.sciencedaily.com/releases/2024/03/240312133807.htm
+- news | ScienceDaily — Sleep | 2024-03-13 | Hope for treating sleep disorders, no pills required | https://www.sciencedaily.com/releases/2024/03/240313135538.htm
+- news | ScienceDaily — Sleep | 2024-04-08 | Disparities in sleep health and insomnia may begin at a young age | https://www.sciencedaily.com/releases/2024/04/240408130630.htm
+- news | ScienceDaily — Sleep | 2024-05-14 | Study links sleep apnea severity during REM stage to verbal memory decline | https://www.sciencedaily.com/releases/2024/05/240514183457.htm
+- news | ScienceDaily — Sleep | 2024-05-28 | Binge-eating disorder not as transient as previously thought | https://www.sciencedaily.com/releases/2024/05/240528115018.htm
+- news | ScienceDaily — Sleep | 2024-05-30 | Study links sleep apnea treatment and happier, healthier relationships | https://www.sciencedaily.com/releases/2024/05/240530132706.htm
+- news | ScienceDaily — Sleep | 2024-06-04 | Getting more sleep leads to increased gratitude, resilience and flourishing | https://www.sciencedaily.com/releases/2024/06/240604132207.htm
+- news | ScienceDaily — Sleep | 2024-06-17 | Bedtime battles: 1 in 4 parents say their child can't go to sleep because they're worried or anxious | https://www.sciencedaily.com/releases/2024/06/240617173714.htm
+- news | ScienceDaily — Sleep | 2024-07-23 | How does the brain respond to sleep apnea? | https://www.sciencedaily.com/releases/2024/07/240723123447.htm
+- news | ScienceDaily — Sleep | 2024-08-13 | Less sleep and later bedtime in childhood linked to future substance use | https://www.sciencedaily.com/releases/2024/08/240813164547.htm
+- news | ScienceDaily — Sleep | 2024-09-03 | Keep devices out of bed for better sleep | https://www.sciencedaily.com/releases/2024/09/240903144823.htm
+- news | ScienceDaily — Sleep | 2024-10-02 | Scientists create flies that stop when exposed to red light | https://www.sciencedaily.com/releases/2024/10/241002123015.htm
+- news | ScienceDaily — Sleep | 2024-10-22 | Screen-free bedtimes boost toddler sleep, new research shows | https://www.sciencedaily.com/releases/2024/10/241022104659.htm
+- news | ScienceDaily — Sleep | 2024-10-23 | Nixing narcolepsy nightmares | https://www.sciencedaily.com/releases/2024/10/241023141939.htm
+- news | ScienceDaily — Sleep | 2024-10-31 | Sleep apnea contributes to dementia in older adults, especially women | https://www.sciencedaily.com/releases/2024/10/241031124440.htm
+- news | ScienceDaily — Sleep | 2024-11-11 | Consistent bedtime linked with better child emotion and behavior regulation | https://www.sciencedaily.com/releases/2024/11/241111122843.htm
+- news | ScienceDaily — Sleep | 2024-11-21 | Snoring linked to behavioral problems in adolescents without declines in cognition | https://www.sciencedaily.com/releases/2024/11/241121165347.htm
+- news | ScienceDaily — Sleep | 2024-12-04 | College students' insomnia linked more strongly with loneliness than screen time | https://www.sciencedaily.com/releases/2024/12/241204145153.htm
+- news | ScienceDaily — Sleep | 2025-04-14 | Stress, depression factor into link between insomnia, heavy drinking | https://www.sciencedaily.com/releases/2025/04/250414124657.htm
+- news | ScienceDaily — Sleep | 2025-04-14 | Sleep matters: Duration, timing, quality and more may affect cardiovascular disease risk | https://www.sciencedaily.com/releases/2025/04/250414124710.htm
+- news | ScienceDaily — Sleep | 2025-04-18 | Insomnia and sleep medication use connected to disability in older adults | https://www.sciencedaily.com/releases/2025/04/250418112902.htm
+- news | ScienceDaily — Sleep | 2025-05-07 | Sleep apnea during REM sleep linked to memory-related brain changes | https://www.sciencedaily.com/releases/2025/05/250507170533.htm
+- news | ScienceDaily — Sleep | 2025-07-16 | Can’t sleep, can’t focus, can’t thrive? ADHD and insomnia may be a vicious cycle | https://www.sciencedaily.com/releases/2025/07/250716000843.htm
+- news | ScienceDaily — Sleep | 2025-07-17 | Tai chi, yoga, and jogging rival pills for beating insomnia | https://www.sciencedaily.com/releases/2025/07/250716000856.htm
+- news | ScienceDaily — Sleep | 2025-09-14 | Sleepless nights may raise dementia risk by 40%, Mayo Clinic reveals | https://www.sciencedaily.com/releases/2025/09/250913232924.htm
+- news | ScienceDaily — Sleep | 2025-11-27 | Study finds untreated sleep apnea doubles Parkinson’s risk | https://www.sciencedaily.com/releases/2025/11/251127010322.htm
+- news | ScienceDaily — Sleep | 2026-01-07 | The simplest way teens can protect their mental health | https://www.sciencedaily.com/releases/2026/01/260106224623.htm
+- news | ScienceDaily — Sleep | 2026-04-01 | Millions start work too early. This drug helps them stay awake | https://www.sciencedaily.com/releases/2026/04/260401071936.htm
+- news | ScienceDaily — Sleep | 2026-07-31 | Scientists find a simple routine linked to less pain and depression | https://www.sciencedaily.com/releases/2026/07/260729010705.htm
+- news | ScienceDaily — Sleep | 2026-08-06 | THC medication made PTSD nightmares disappear for more than a third of patients | https://www.sciencedaily.com/releases/2026/08/260805082450.htm
+- news | ScienceDaily — Sleep | 2026-11-02 | Scientists find surprisingly little evidence that medical cannabis helps you sleep | https://www.sciencedaily.com/releases/2026/10/261031221157.htm
+- news | ScienceDaily — Sleep | 2026-11-08 | Scientists discover hidden brain changes linked to common sleep disorders | https://www.sciencedaily.com/releases/2026/11/261104012303.htm

@@ -1,0 +1,167 @@
+# longevity — 2026-12-13 (Tokyo) — 164 items
+# kind | source | published | title | link
+
+- institute | Alliance for Aging Research | 2026-09-28 | Webinar Dives Into Symptoms of Alzheimer’s Beyond Memory Loss | https://www.agingresearch.org/blog/webinar-dives-into-symptoms-of-alzheimers-beyond-memory-loss/
+- institute | Alliance for Aging Research | 2026-10-15 | Alliance Resources and Live Event Help Beneficiaries Navigate Medicare Open Enrollment Season | https://www.agingresearch.org/blog/alliance-resources-and-live-event-help-beneficiaries-navigate-medicare-open-enrollment-season/
+- institute | Alliance for Aging Research | 2026-10-22 | Valve Disease Day Website Up for Anthem Award — Vote for Us! | https://www.agingresearch.org/blog/valve-disease-day-website-up-for-anthem-award-vote-for-us/
+- institute | Alliance for Aging Research | 2026-10-26 | Don’t Let Spooky Season Leave You Afraid of the Dark | https://www.agingresearch.org/blog/dont-let-spooky-season-leave-you-afraid-of-the-dark/
+- institute | Alliance for Aging Research | 2026-11-02 | We’re Hiring a Development Coordinator | https://www.agingresearch.org/blog/were-hiring-a-development-coordinator-2/
+- institute | Alliance for Aging Research | 2026-11-10 | Supporting Our Seniors in Service this Veterans Day | https://www.agingresearch.org/blog/supporting-our-seniors-in-service-this-veterans-day/
+- institute | Alliance for Aging Research | 2026-11-13 | New Videos Answer Common Vaccine Questions | https://www.agingresearch.org/blog/new-videos-answering-vaccine-questions/
+- institute | Alliance for Aging Research | 2026-11-23 | Focus on Wandering & Elopement in Alzheimer’s Disease: Why It Happens and How to Keep Your Loved One Safe | https://www.agingresearch.org/blog/focus-on-wandering-elopement-in-alzheimers-disease-why-it-happens-and-how-to-keep-your-loved-one-safe/
+- institute | Alliance for Aging Research | 2026-11-23 | Healthy Habits for the Holiday Season | https://www.agingresearch.org/blog/healthy-habits-for-the-holiday-season/
+- institute | Alliance for Aging Research | 2026-12-08 | ‘King of the Road’: Age-Related Changes Can Affect but Not End Behind-the-Wheel Independence | https://www.agingresearch.org/blog/king-of-the-road-age-related-changes-can-affect-but-not-end-behind-the-wheel-independence/
+- journal | Biogerontology | 2026-10-29 | Beyond age prediction: a task-oriented framework for evaluating molecular aging clocks | https://link.springer.com/article/10.1007/s10522-026-10535-9
+- journal | Biogerontology | 2026-11-05 | From cave adaptation to ageing resilience: the Mexican cavefish Astyanax mexicanus | https://link.springer.com/article/10.1007/s10522-026-10540-y
+- journal | Biogerontology | 2026-11-06 | Gasdermin, inflammatory, and heat-shock gene expression profiles in the naturally aged male mouse brain following propolis and dexpanthenol treatment | https://link.springer.com/article/10.1007/s10522-026-10539-5
+- journal | Biogerontology | 2026-11-09 | The lncRNA SEPT5-GP1BB-encoded peptide ARP, upregulated by 17β-estradiol, retards H 2 O 2 -induced senescence of human umbilical vein endothelial cells by promoting autophagy | https://link.springer.com/article/10.1007/s10522-026-10541-x
+- journal | Biogerontology | 2026-11-11 | MLL, TERRA, and telomere chromatin dynamics in replicative senescence and aging | https://link.springer.com/article/10.1007/s10522-026-10542-w
+- journal | Biogerontology | 2026-11-12 | Adansonia digitata fruit pulp extract attenuates age-associated skin changes in male mice: possible involvement of redox regulation | https://link.springer.com/article/10.1007/s10522-026-10544-8
+- journal | Biogerontology | 2026-11-13 | Artificial intelligence-assisted discovery of natural product geroprotectors: target prediction, aging biomarker identification, and drug repurposing | https://link.springer.com/article/10.1007/s10522-026-10543-9
+- journal | Biogerontology | 2026-11-19 | Multi-omics profiling reveals sex-dependent cardiac remodeling and SIRT4-associated metabolic patterns during late-life aging | https://link.springer.com/article/10.1007/s10522-026-10538-6
+- journal | Biogerontology | 2026-11-23 | Aging as network instability: a systems-level framework for multimorbidity and physiological resilience | https://link.springer.com/article/10.1007/s10522-026-10549-3
+- journal | Biogerontology | 2026-11-27 | Ageing-driven proteome stoichiometry failure in neurodegeneration: protein-complex imbalance, translational stress, cell-state vulnerability, and therapeutic opportunities | https://link.springer.com/article/10.1007/s10522-026-10550-w
+- journal | Biogerontology | 2026-11-27 | Beyond sarcopenia: reframing muscle vulnerability across the life course | https://link.springer.com/article/10.1007/s10522-026-10555-5
+- journal | Biogerontology | 2026-11-28 | Bis(monoacylglycero)phosphate remodeling in ageing: molecular species, lysosomal adaptation and functional consequences | https://link.springer.com/article/10.1007/s10522-026-10553-7
+- journal | Biogerontology | 2026-11-28 | An age-related decline in levels of mitochondrial protein import components without clear activation of mitochondrial unfolded protein response in the brain of Nothobranchius furzeri | https://link.springer.com/article/10.1007/s10522-026-10554-6
+- journal | Biogerontology | 2026-11-30 | Circulating biological age biomarkers for evaluating aging intervention effects | https://link.springer.com/article/10.1007/s10522-026-10548-4
+- journal | Biogerontology | 2026-11-30 | Epigenetic hysteresis as a testable framework for path-dependent cellular aging and rejuvenation | https://link.springer.com/article/10.1007/s10522-026-10557-3
+- journal | Biogerontology | 2026-11-30 | Temporal expression and genomic mosaicism of P1-LINE lncRNA across immature, adult and aging male rat tissues | https://link.springer.com/article/10.1007/s10522-026-10546-6
+- journal | Biogerontology | 2026-12-05 | Molecular heterogeneity of aging: insights from integrated plasma proteome | https://link.springer.com/article/10.1007/s10522-026-10522-0
+- journal | Biogerontology | 2026-12-09 | Reproducible donor age associations in cultured skin fibroblasts and their cellular context in intact skin | https://link.springer.com/article/10.1007/s10522-026-10551-9
+- journal | Biogerontology | 2026-12-09 | Damage–compensation imbalance: a testable two-axis integrative framework for aging | https://link.springer.com/article/10.1007/s10522-026-10545-7
+- journal | Biogerontology | 2026-12-09 | Senescent fibroblast and aged dermal extracellular matrix synergistically drive aging hallmarks in human skin equivalents | https://link.springer.com/article/10.1007/s10522-026-10547-5
+- institute | Buck Institute | 2024-01-02 | Faculty Spotlight: Ashley Webb, PhD | https://www.buckinstitute.org/blog/faculty-spotlight-ashley-webb-phd/
+- institute | Buck Institute | 2024-01-17 | Looking to Nature for Strategies to Understand Menopause, and Possibly Even Control It | https://www.buckinstitute.org/blog/looking-to-nature-for-strategies-to-understand-menopause-and-possibly-even-control-it/
+- institute | Buck Institute | 2024-02-07 | Can we help the aging brain? | https://www.buckinstitute.org/blog/can-we-help-the-aging-brain/
+- institute | Buck Institute | 2024-02-28 | Paying tribute to Buck professor Judith Campisi | https://www.buckinstitute.org/blog/paying-tribute-to-buck-professor-judith-campisi/
+- institute | Buck Institute | 2024-03-13 | Meet Buck Scientist Christina King, PhD | https://www.buckinstitute.org/blog/meet-buck-scientist-christina-king-phd/
+- institute | Buck Institute | 2024-03-29 | Targeting aging is good for the economy | https://www.buckinstitute.org/blog/targeting-aging-is-good-for-the-economy/
+- institute | Buck Institute | 2024-04-17 | Meet your hypothalamus. It probably has a lot to do with how you age. | https://www.buckinstitute.org/blog/meet-your-hypothalamus-it-probably-has-a-lot-to-do-with-how-you-age/
+- institute | Buck Institute | 2024-04-30 | The Dangers of the Tiniest Plastic Particles | https://www.buckinstitute.org/blog/the-dangers-of-the-tiniest-plastic-particles/
+- institute | Buck Institute | 2024-05-15 | Is Early Menopause a Blueprint for an Early Demise? | https://www.buckinstitute.org/blog/is-early-menopause-a-blueprint-for-an-early-demise/
+- institute | Buck Institute | 2024-05-31 | Food is Medicine | https://www.buckinstitute.org/blog/food-is-medicine/
+- institute | Buck Institute | 2024-06-13 | Space Medicine at the Buck | https://www.buckinstitute.org/blog/space-medicine-at-the-buck/
+- institute | Buck Institute | 2024-07-08 | Bones: The Unsung Vital Organs | https://www.buckinstitute.org/blog/bones-the-unsung-vital-organs/
+- institute | Buck Institute | 2024-07-25 | The Biggest Scientific Breakthroughs Start with the Tiniest Findings | https://www.buckinstitute.org/blog/the-biggest-scientific-breakthroughs-start-with-the-tiniest-findings/
+- institute | Buck Institute | 2024-08-14 | At the Buck, Oncology + Neurobiology = Nephrology? | https://www.buckinstitute.org/blog/at-the-buck-oncology-neurobiology-nephrology/
+- institute | Buck Institute | 2024-08-28 | For Those Who Study Aging, What About the Females? | https://www.buckinstitute.org/blog/for-those-who-study-aging-what-about-the-females/
+- institute | Buck Institute | 2024-09-11 | Having a Whale of a Time Exploring How the World’s Largest Mammals Operate | https://www.buckinstitute.org/blog/having-a-whale-of-a-time-exploring-how-the-worlds-largest-mammals-operate/
+- institute | Buck Institute | 2024-10-02 | Technology developed at the Buck unravels cellular mechanisms behind diseases and natural aging | https://www.buckinstitute.org/blog/technology-developed-at-the-buck-unravels-cellular-mechanisms-behind-diseases-and-natural-aging/
+- institute | Buck Institute | 2024-10-23 | Excited about participating in our clinical trials? | https://www.buckinstitute.org/blog/excited-about-participating-in-our-clinical-trials/
+- institute | Buck Institute | 2024-11-11 | Excited about participating in our clinical trials? | https://www.buckinstitute.org/blog/excited-about-participating-in-our-clinical-trials-2/
+- institute | Buck Institute | 2024-12-12 | The Gut-Brain Connection | https://www.buckinstitute.org/blog/the-gut-brain-connection/
+- institute | Buck Institute | 2025-01-09 | Faculty profile: Nathan Price, PhD | https://www.buckinstitute.org/blog/faculty-profile-nathan-price-phd/
+- institute | Buck Institute | 2025-01-29 | Using Big Data to Help Understand What Exposures May Affect Aging | https://www.buckinstitute.org/blog/using-big-data-to-help-understand-what-exposures-may-affect-aging/
+- institute | Buck Institute | 2025-03-13 | Unraveling Aging: How Protein Misfolding Relates to Aging and Disease | https://www.buckinstitute.org/blog/unraveling-aging-how-protein-misfolding-relates-to-aging-and-disease/
+- institute | Buck Institute | 2025-04-14 | Buck Researchers Have a Fascinating Power Tool in Their Toolbox | https://www.buckinstitute.org/blog/buck-researchers-have-a-fascinating-power-tool-in-their-toolbox/
+- institute | Buck Institute | 2025-05-08 | Replacement as the Future of Healthy Aging | https://www.buckinstitute.org/blog/replacement-as-the-future-of-healthy-aging/
+- institute | Buck Institute | 2025-06-24 | Drink up! (Water please) | https://www.buckinstitute.org/blog/drink-up-water-please/
+- institute | Buck Institute | 2025-06-26 | How to live better longer | https://www.buckinstitute.org/blog/how-to-live-better-longer/
+- institute | Buck Institute | 2025-08-15 | Education: The Lifelong ‘Magic’ Pill | https://www.buckinstitute.org/blog/education-the-lifelong-magic-pill/
+- institute | Buck Institute | 2025-10-10 | Gratitude: The Simple Practice That Could Help You Live Longer | https://www.buckinstitute.org/blog/gratitude-the-simple-practice-that-could-help-you-live-longer/
+- institute | Buck Institute | 2025-10-23 | Faces of Discovery – Kenny Wilson, PhD | https://www.buckinstitute.org/blog/faces-of-discovery-kenny-wilson-phd/
+- institute | Buck Institute | 2026-01-30 | Faces of Discovery:Taylor Valentino, PhD | https://www.buckinstitute.org/blog/faces-of-discovery-taylor-valentino-phd/
+- institute | Buck Institute | 2026-02-11 | How a Good Night’s Sleep is the Secret to Longevity | https://www.buckinstitute.org/blog/how-a-good-nights-sleep-is-the-secret-to-longevity/
+- institute | Buck Institute | 2026-03-02 | Longevity Science Cannot Ignore Eating Disorders | https://www.buckinstitute.org/blog/longevity-science-cannot-ignore-eating-disorders/
+- institute | Buck Institute | 2026-03-11 | Faces of Discovery: Vineeta Tanwar, PhD | https://www.buckinstitute.org/blog/faces-of-discovery-vineeta-tanwar-phd/
+- institute | Buck Institute | 2026-03-16 | Tom Johnson, PhD:An Appreciation for a Giant of Geroscience | https://www.buckinstitute.org/blog/tom-johnson-phdan-appreciation-for-a-giant-of-geroscience/
+- institute | Buck Institute | 2026-03-30 | Want to Boost Longevity and Lower the Risk of Heart Disease? Eat Nuts | https://www.buckinstitute.org/blog/want-to-boost-longevity-and-lower-the-risk-of-heart-disease-eat-nuts/
+- institute | Buck Institute | 2026-04-29 | Faces of Discovery:Chaska Walton, PhD(Part 1) | https://www.buckinstitute.org/blog/faces-of-discovery-chaska-walton-phd/
+- institute | Buck Institute | 2026-05-07 | Faces of Discovery:Chaska Walton, PhD(Part 2) | https://www.buckinstitute.org/blog/faces-of-discoverychaska-walton-phd-part-2/
+- institute | Buck Institute | 2026-06-11 | Faces of Discovery:Parminder Singh, PhD | https://www.buckinstitute.org/blog/faces-of-discoveryparminder-singh-phd/
+- institute | Buck Institute | 2026-08-19 | Faces of Discovery: Emma Glass, PhD | https://www.buckinstitute.org/blog/faces-of-discovery-emma-glass-phd/
+- journal | European Journal of Ageing | 2026-08-25 | Who reduces work hours before retirement? A longitudinal study on plans and behaviours in the Netherlands | https://link.springer.com/article/10.1007/s10433-026-00940-x
+- journal | European Journal of Ageing | 2026-08-25 | Successful ageing criticisms and lay perspectives: a large language model-assisted systematic review (2012–2023) using a three-level analytical framework | https://link.springer.com/article/10.1007/s10433-026-00942-9
+- journal | European Journal of Ageing | 2026-08-28 | De-familialization of care and the emerging crisis of unmet needs among older adults in South Korea | https://link.springer.com/article/10.1007/s10433-026-00945-6
+- journal | European Journal of Ageing | 2026-08-28 | Underreporting loneliness among older adults: the role of gender, health, partner status, and migration background | https://link.springer.com/article/10.1007/s10433-026-00941-w
+- journal | European Journal of Ageing | 2026-09-03 | Self-reported social and motivational factors in health-related future intentions amongst older adults | https://link.springer.com/article/10.1007/s10433-026-00947-4
+- journal | European Journal of Ageing | 2026-09-04 | Challenges to sustainable ageing: the role of the generational digital divide in Budapest’s participatory budgeting | https://link.springer.com/article/10.1007/s10433-026-00939-4
+- journal | European Journal of Ageing | 2026-09-09 | Exploring the role of leisure activities from midlife to late life in SuperAging among physically active women | https://link.springer.com/article/10.1007/s10433-026-00949-2
+- journal | European Journal of Ageing | 2026-09-10 | 25 years of adult children’s caregiving in Denmark: demographic change, educational expansion, and longer working lives | https://link.springer.com/article/10.1007/s10433-026-00950-9
+- journal | European Journal of Ageing | 2026-09-16 | Accuracy of age simulation gloves: a systematic review | https://link.springer.com/article/10.1007/s10433-026-00948-3
+- journal | European Journal of Ageing | 2026-09-17 | How perceiving pace of social change affects loneliness: psychological obsolescence as predictor for loneliness in late-life sample | https://link.springer.com/article/10.1007/s10433-026-00951-8
+- journal | European Journal of Ageing | 2026-10-06 | Inequalities in sustainable ageing: functional mobility and depressive symptoms across migration subgroups among Russian-speaking migrants in Finland | https://link.springer.com/article/10.1007/s10433-026-00953-6
+- journal | European Journal of Ageing | 2026-10-06 | Predictors of self-rated health in older adults: insights from an anchoring vignettes study | https://link.springer.com/article/10.1007/s10433-026-00952-7
+- journal | European Journal of Ageing | 2026-10-15 | When ageing in place falls short: indicators of unmet care needs among older home care clients in Finland | https://link.springer.com/article/10.1007/s10433-026-00954-5
+- journal | European Journal of Ageing | 2026-11-09 | Retirement’s role in social connections and connectedness: a systematic review | https://link.springer.com/article/10.1007/s10433-026-00956-3
+- journal | European Journal of Ageing | 2026-11-09 | Preventing nursing home admission in dependent older adults: a randomised controlled trial of a multimodal home-based intervention | https://link.springer.com/article/10.1007/s10433-026-00955-4
+- journal | European Journal of Ageing | 2026-11-13 | Positive informal caregiving experiences: do they buffer negative outcomes and when do they emerge? | https://link.springer.com/article/10.1007/s10433-026-00958-1
+- journal | European Journal of Ageing | 2026-11-14 | Improvements in work- and health-related factors and intentions to continue working until age-based retirement or to retire: a prospective cohort study using propensity score weighting | https://link.springer.com/article/10.1007/s10433-026-00957-2
+- journal | European Journal of Ageing | 2026-11-21 | Maternal and paternal adverse childhood experiences and parent–child disconnectedness in later life | https://link.springer.com/article/10.1007/s10433-026-00960-7
+- journal | European Journal of Ageing | 2026-11-23 | Age-related differences in learning intention: the role of future time perspective | https://link.springer.com/article/10.1007/s10433-026-00959-0
+- journal | European Journal of Ageing | 2026-12-10 | Exploring links between single motherhood and later-life mental health in Europe | https://link.springer.com/article/10.1007/s10433-026-00962-5
+- blog | Fight Aging! | 2026-12-09 | Reprogramming of Aged Cells Fails to Remove Retrovirus Expression | https://www.fightaging.org/archives/2026/12/reprogramming-of-aged-cells-fails-to-remove-retrovirus-expression/
+- blog | Fight Aging! | 2026-12-09 | Cellular Senescence in Osteoarthritis | https://www.fightaging.org/archives/2026/12/cellular-senescence-in-osteoarthritis/
+- blog | Fight Aging! | 2026-12-09 | TP53 Upregulation in Aged Mice Improves Function and Slows Aging | https://www.fightaging.org/archives/2026/12/tp53-upregulation-in-aged-mice-improves-function-and-slows-aging/
+- blog | Fight Aging! | 2026-12-10 | Protective Gene Variant Reduces Microglial Inflammation in the Aging Brain | https://www.fightaging.org/archives/2026/12/protective-gene-variant-reduces-microglial-inflammation-in-the-aging-brain/
+- blog | Fight Aging! | 2026-12-10 | Deoxycholic Acid Generated by the Aging Gut Microbiome Impairs Hematopoiesis | https://www.fightaging.org/archives/2026/12/deoxycholic-acid-generated-by-the-aging-gut-microbiome-impairs-hematopoiesis/
+- blog | Fight Aging! | 2026-12-10 | Assessing Age-Related Macrophage Dysfunction Leading to Foam Cell Formation | https://www.fightaging.org/archives/2026/12/assessing-age-related-macrophage-dysfunction-leading-to-foam-cell-formation/
+- blog | Fight Aging! | 2026-12-11 | Reviewing Approaches to Improve Autophagy to Slow Aging | https://www.fightaging.org/archives/2026/12/reviewing-approaches-to-improve-autophagy-to-slow-aging/
+- blog | Fight Aging! | 2026-12-11 | Fibroblast N-glycan Expression as a Basis for a Skin Biomarker of Aging | https://www.fightaging.org/archives/2026/12/fibroblast-n-glycan-expression-as-a-basis-for-a-skin-biomarker-of-aging/
+- blog | Fight Aging! | 2026-12-11 | STING Deficiency Extends Median Lifespan in Mice | https://www.fightaging.org/archives/2026/12/sting-deficiency-extends-median-lifespan-in-mice/
+- blog | Fight Aging! | 2026-12-13 | Fight Aging! Newsletter, December 14th 2026 | https://www.fightaging.org/archives/2026/12/fight-aging-newsletter-december-14th-2026/
+- journal | GeroScience | 2026-12-02 | Oleuropein- and hydroxytyrosol-enriched olive extracts differentially modulate redox and mitochondrial homeostasis and attenuate functional aging in Caenorhabditis elegans | https://link.springer.com/article/10.1007/s11357-026-02698-7
+- journal | GeroScience | 2026-12-03 | Epigenetic age acceleration and audiometric hearing sensitivity in older US adults | https://link.springer.com/article/10.1007/s11357-026-02708-8
+- journal | GeroScience | 2026-12-03 | Distinct organ-specific aging patterns and cross-organ dynamics in healthy aging and chronic disease | https://link.springer.com/article/10.1007/s11357-026-02693-y
+- journal | GeroScience | 2026-12-03 | The zebrafish model of age-associated changes in olfaction: biphasic changes in neurobehavioral responses over life | https://link.springer.com/article/10.1007/s11357-026-02694-x
+- journal | GeroScience | 2026-12-04 | Resting-state fractal complexity reveals network-specific age associations and sex differences in healthy brain aging | https://link.springer.com/article/10.1007/s11357-026-02699-6
+- journal | GeroScience | 2026-12-04 | Cumulative hippocampal network modulation and memory gains with accelerated, personalized theta‑burst stimulation in older adults | https://link.springer.com/article/10.1007/s11357-026-02690-1
+- journal | GeroScience | 2026-12-04 | Objective and subjective masticatory performance and risk of functional disability or death in older adults with and without dementia: a cohort study | https://link.springer.com/article/10.1007/s11357-026-02711-z
+- journal | GeroScience | 2026-12-04 | Handgrip strength asymmetry and weakness in associations with incident cognitive impairment and dementia | https://link.springer.com/article/10.1007/s11357-026-02673-2
+- journal | GeroScience | 2026-12-04 | Ageing-aligned identity residues in resolved and rematuring mouse tissues | https://link.springer.com/article/10.1007/s11357-026-02686-x
+- journal | GeroScience | 2026-12-05 | Do joint-coordination patterns differ by screen-defined fall risk 5 years after fast overground walking? An exploratory cyclogram and vector-coding analysis | https://link.springer.com/article/10.1007/s11357-026-02697-8
+- journal | GeroScience | 2026-12-05 | Higher-normal serum sodium is associated with older biological age in young and middle-aged adults: evidence from general healthcare medical records and NHANES | https://link.springer.com/article/10.1007/s11357-026-02705-x
+- journal | GeroScience | 2026-12-05 | Telomere biology in stable angina and acute coronary syndrome: insights into telomere length, lncRNA TERRA, and p16 INK4a | https://link.springer.com/article/10.1007/s11357-026-02696-9
+- journal | GeroScience | 2026-12-07 | Psychosocial burden and mortality risk among women veterans and non-veterans in the Women’s Health Initiative: a theory-informed, observational pathway analysis | https://link.springer.com/article/10.1007/s11357-026-02691-0
+- journal | GeroScience | 2026-12-07 | Genetic modifiers of cognitive function: novel genetic associations with memory, executive function, and attention in the Long Life Family Study | https://link.springer.com/article/10.1007/s11357-026-02700-2
+- journal | GeroScience | 2026-12-08 | Blood-based biological age improves postoperative risk assessment across multiple surgical cohorts | https://link.springer.com/article/10.1007/s11357-026-02692-z
+- journal | GeroScience | 2026-12-09 | The impact of biological mechanisms of aging on response variability to resistance training in older adults (BRIO): design and methods of a randomized, placebo-controlled trial | https://link.springer.com/article/10.1007/s11357-026-02709-7
+- journal | GeroScience | 2026-12-09 | Age-related brain dysfunction of valerobetaine linked to carnitine metabolism and neuronal mitochondrial impairment | https://link.springer.com/article/10.1007/s11357-026-02648-3
+- journal | GeroScience | 2026-12-10 | Oral frailty and Mayer wave–related resting-state hemodynamics in older adults: an fNIRS study | https://link.springer.com/article/10.1007/s11357-026-02710-0
+- journal | GeroScience | 2026-12-10 | Age-related differences in cognitive flexibility of squirrel monkeys ( Saimiri spp.) | https://link.springer.com/article/10.1007/s11357-026-02706-w
+- news | Lifespan.io | 2026-12-01 | The Future of Longevity Is Ours to Shape | https://lifespan.io/the-future-of-longevity-is-ours-to-shape/
+- news | Lifespan.io | 2026-12-01 | Rejuvenation Roundup November 2026 | https://lifespan.io/rejuvenation-roundup-november-2026/
+- news | Lifespan.io | 2026-12-02 | Dylan Livingston on Lobbying for Longevity | https://lifespan.io/dylan-livingston-on-lobbying-for-longevity/
+- news | Lifespan.io | 2026-12-03 | Dogs and People Age in Similar Ways | https://lifespan.io/dogs-and-people-age-in-similar-ways/
+- news | Lifespan.io | 2026-12-04 | Exercise Stimulates Vagus Nerve Activity in Mice | https://lifespan.io/exercise-stimulates-vagus-nerve-activity-in-mice/
+- news | Lifespan.io | 2026-12-07 | A Telomere-Focused Approach to Arthritis | https://lifespan.io/a-telomere-focused-approach-to-arthritis/
+- news | Lifespan.io | 2026-12-08 | Matt Kaeberlein on Dog Health, Right to Try, and Strategies | https://lifespan.io/matt-kaeberlein-on-dog-health-right-to-try-and-strategies/
+- news | Lifespan.io | 2026-12-09 | Clinical Trials Targeting Hallmarks of Aging | https://lifespan.io/clinical-trials-targeting-hallmarks-of-aging/
+- news | Lifespan.io | 2026-12-10 | A Promising Target for Preserving Hearing | https://lifespan.io/a-promising-target-for-preserving-hearing/
+- news | Lifespan.io | 2026-12-11 | Blocking Inflammation Improves Amyloid Clearance in Mice | https://lifespan.io/blocking-inflammation-improves-amyloid-clearance-in-mice/
+- journal | Nature Aging | 2026-12-08 | Virtual souvenirs for psychosocial wellbeing | https://www.nature.com/articles/s43587-026-01307-8
+- journal | Nature Aging | 2026-12-09 | Decline of chaperone-mediated autophagy with aging contributes to the pathogenesis of osteoarthritis | https://www.nature.com/articles/s43587-026-01279-9
+- journal | Nature Aging | 2026-12-10 | Single-cell profiling of limbic excitatory neurons reveals dysregulation of metabolic pathways in Parkinson’s disease | https://www.nature.com/articles/s43587-026-01287-9
+- journal | Nature Aging | 2026-12-11 | Bridging time scales in epigenetic aging | https://www.nature.com/articles/s43587-026-01295-9
+- journal | Nature Aging | 2026-12-11 | Genome-wide association study identifies risk loci for intracerebral hemorrhage in 2,024,474 individuals primarily of European and East Asian ancestry | https://www.nature.com/articles/s43587-026-01274-0
+- journal | Nature Aging | 2026-12-11 | Bone marrow spatiotemporal metabolome identifies disrupted lipid homeostasis as contributory to hematopoietic stem cell aging | https://www.nature.com/articles/s43587-026-01281-1
+- journal | Nature Aging | 2026-12-11 | TSPAN13 spatially organizes epidermal growth factor signaling to support divergent functional outcomes in senescence and cancer | https://www.nature.com/articles/s43587-026-01272-2
+- journal | Nature Aging | 2026-12-11 | A temporal hierarchy determines epigenetic aging | https://www.nature.com/articles/s43587-026-01268-y
+- news | ScienceDaily — Healthy aging | 2026-11-09 | Common osteoporosis drugs linked to 24% lower dementia risk in major study | https://www.sciencedaily.com/releases/2026/11/261108233037.htm
+- news | ScienceDaily — Healthy aging | 2026-11-10 | Alzheimer’s may have early warning signs outside the brain | https://www.sciencedaily.com/releases/2026/11/261108233103.htm
+- news | ScienceDaily — Healthy aging | 2026-11-11 | Obesity linked to up to 27% lower risk of death in dementia | https://www.sciencedaily.com/releases/2026/11/261109205401.htm
+- news | ScienceDaily — Healthy aging | 2026-11-12 | AI-powered bionic eye breakthrough could help the blind see again | https://www.sciencedaily.com/releases/2026/11/261110042553.htm
+- news | ScienceDaily — Healthy aging | 2026-11-13 | Scientists discover a hidden danger of viral infections that vaccines may prevent | https://www.sciencedaily.com/releases/2026/11/261112025531.htm
+- news | ScienceDaily — Healthy aging | 2026-11-14 | Yale scientists reveal what really slows aging and what doesn't | https://www.sciencedaily.com/releases/2026/11/261112230452.htm
+- news | ScienceDaily — Healthy aging | 2026-11-14 | Stanford scientists discover hidden brain signals that predict Alzheimer’s years before symptoms | https://www.sciencedaily.com/releases/2026/11/261112230444.htm
+- news | ScienceDaily — Healthy aging | 2026-11-14 | A new fiber supplement could help millions suffering from irritable bowel syndrome | https://www.sciencedaily.com/releases/2026/11/261112230450.htm
+- news | ScienceDaily — Healthy aging | 2026-11-14 | Scientists find a simple daily routine linked to less pain and depression | https://www.sciencedaily.com/releases/2026/11/261113231624.htm
+- news | ScienceDaily — Healthy aging | 2026-11-15 | Alzheimer’s may start shrinking two brain regions years before memory loss | https://www.sciencedaily.com/releases/2026/11/261114202130.htm
+- news | ScienceDaily — Healthy aging | 2026-11-16 | MIT scientists discover a surprising way to boost the brain’s nighttime cleaning system | https://www.sciencedaily.com/releases/2026/11/261115085533.htm
+- news | ScienceDaily — Healthy aging | 2026-11-16 | Scientists discover that the heart doesn't age the way we thought | https://www.sciencedaily.com/releases/2026/11/261115085550.htm
+- news | ScienceDaily — Healthy aging | 2026-11-18 | A little-known protein could be a powerful weapon against Alzheimer’s | https://www.sciencedaily.com/releases/2026/11/261114202233.htm
+- news | ScienceDaily — Healthy aging | 2026-11-18 | MIT discovers that aging weakens the brain’s nighttime cleaning system | https://www.sciencedaily.com/releases/2026/11/261114202137.htm
+- news | ScienceDaily — Healthy aging | 2026-11-20 | This simple habit is linked to a 33% lower risk of Alzheimer's | https://www.sciencedaily.com/releases/2026/11/261118065536.htm
+- news | ScienceDaily — Healthy aging | 2026-11-22 | Alzheimer’s breakthrough exposes a hidden flaw in the brain’s cleanup system | https://www.sciencedaily.com/releases/2026/11/261120075600.htm
+- news | ScienceDaily — Healthy aging | 2026-11-22 | AI uncovers hidden bladder cancer warning signs years before diagnosis | https://www.sciencedaily.com/releases/2026/11/261120075604.htm
+- news | ScienceDaily — Healthy aging | 2026-11-22 | Scientists discover a hidden eye disease that slowly steals night vision | https://www.sciencedaily.com/releases/2026/11/261119194547.htm
+- news | ScienceDaily — Healthy aging | 2026-11-24 | Cannabis users develop psychosis years earlier, and the gap grows with age | https://www.sciencedaily.com/releases/2026/11/261123005346.htm
+- news | ScienceDaily — Healthy aging | 2026-11-24 | New nose drops restore youthful memory and fight Alzheimer’s in aging mice | https://www.sciencedaily.com/releases/2026/11/261123005337.htm
+- news | ScienceDaily — Healthy aging | 2026-11-26 | Too much of this common nutrient could be accelerating blood vessel aging | https://www.sciencedaily.com/releases/2026/11/261124055847.htm
+- news | ScienceDaily — Healthy aging | 2026-11-27 | One type of physical activity is linked to a 20% higher dementia risk | https://www.sciencedaily.com/releases/2026/11/261125045246.htm
+- news | ScienceDaily — Healthy aging | 2026-11-28 | Yale scientists may have found a shortcut to the anti-aging benefits of eating less | https://www.sciencedaily.com/releases/2026/11/261128010416.htm
+- news | ScienceDaily — Healthy aging | 2026-11-29 | Memory loss may not be the first warning sign of Alzheimer’s | https://www.sciencedaily.com/releases/2026/11/261127203635.htm
+- news | ScienceDaily — Healthy aging | 2026-11-30 | Scientists challenge a Nobel Prize-winning theory of how we hear | https://www.sciencedaily.com/releases/2026/11/261130004227.htm
+- news | ScienceDaily — Healthy aging | 2026-12-02 | A hidden cost of weight-loss drugs may have a surprisingly simple solution | https://www.sciencedaily.com/releases/2026/11/261128193128.htm
+- news | ScienceDaily — Healthy aging | 2026-12-04 | Scientists discover an overlooked protein that may play a key role in Alzheimer’s | https://www.sciencedaily.com/releases/2026/11/261128193135.htm

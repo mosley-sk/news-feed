@@ -1,0 +1,206 @@
+# development — 2026-12-13 (Tokyo) — 203 items
+# kind | source | published | title | link
+
+- blog | GitHub Blog | 2026-11-25 | Art of play in the age of AI | https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/
+- blog | GitHub Blog | 2026-11-30 | Private vulnerability reporting is reshaping open source security on GitHub | https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/
+- blog | GitHub Blog | 2026-11-30 | More agents, fewer blind spots: Inside GitHub Copilot code review | https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/
+- blog | GitHub Blog | 2026-12-02 | How do you build securely when AI is writing more of the code? | https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/
+- blog | GitHub Blog | 2026-12-07 | Copilot Fusion: #1 among coding agents, at one-third the cost | https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/
+- blog | GitHub Blog | 2026-12-08 | Secure your repository in two minutes with gh secure | https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/
+- blog | GitHub Blog | 2026-12-09 | 12 years of the GitHub Security Bug Bounty program | https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/
+- blog | GitHub Blog | 2026-12-09 | Creative coding from algoraves to quantum computing | https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/
+- blog | GitHub Blog | 2026-12-10 | GitHub availability report: November 2026 | https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/
+- blog | GitHub Blog | 2026-12-10 | Update on the May 2026 GitHub security incident | https://blog.github.com/security/update-on-the-may-2026-github-security-incident/
+- official | GitHub Changelog | 2026-12-10 | Work with Word, Excel and PowerPoint files in the GitHub Copilot app | https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/
+- official | GitHub Changelog | 2026-12-10 | Image generation in GitHub Copilot is generally available | https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/
+- official | GitHub Changelog | 2026-12-10 | GitHub Desktop 4.0: Copilot-assisted and per-account commits | https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/
+- official | GitHub Changelog | 2026-12-10 | View and remove organization access to your npm packages | https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/
+- official | GitHub Changelog | 2026-12-10 | Issue artifacts are now generally available | https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/
+- official | GitHub Changelog | 2026-12-10 | Programmatic tool calling in GitHub Copilot | https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/
+- official | GitHub Changelog | 2026-12-10 | Issue statuses and repository boards preview improvements | https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/
+- official | GitHub Changelog | 2026-12-12 | Improvements to GitHub Copilot usage reporting | https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/
+- official | GitHub Changelog | 2026-12-12 | GPT-6.3 Astra in GitHub Copilot | https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/
+- official | GitHub Changelog | 2026-12-12 | Decision models in GitHub Copilot | https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/
+- news | InfoQ | 2026-12-09 | Hugging Face Introduces Container Repos to Host OCI Images alongside Models | https://www.infoq.com/news/2026/12/huggingface-container-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+- news | InfoQ | 2026-12-10 | Cloudflare Lets Websites Expose a Search Endpoint for AI Agents | https://www.infoq.com/news/2026/12/cloudflare-search-for-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+- news | InfoQ | 2026-12-10 | How Software Developers Can Invest in Fundamentals to Grow and Remain Effective | https://www.infoq.com/news/2026/12/software-developers-fundamentals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+- news | InfoQ | 2026-12-10 | Preact 11 Reaches Stable with Finalised Migration Path and Expanded preact/compat Surface | https://www.infoq.com/news/2026/12/preact-11-stable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+- news | InfoQ | 2026-12-10 | Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses | https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+- news | InfoQ | 2026-12-10 | LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers | https://www.infoq.com/news/2026/12/linkedin-kubernetes-bare-metal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+- news | InfoQ | 2026-12-11 | Article: Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM | https://www.infoq.com/articles/architecture-as-code-finos-calm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+- news | InfoQ | 2026-12-11 | Presentation: Not Just I/O: Using Async/Await for Computational Scheduling | https://www.infoq.com/presentations/async-rust-polars/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+- news | InfoQ | 2026-12-11 | GitLab 19.6 Expands Agentic Development with Greater AI Governance and Automated Security | https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+- news | InfoQ | 2026-12-11 | Quarkus Releases Version 4.0 with Vert.x 5, Hibernate ORM 8, Quarkus Data, and More | https://www.infoq.com/news/2026/12/quarkus-4-0/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+- news | InfoQ | 2026-12-11 | Canva Adds Adaptive Backpressure to Queue Workers to Limit Dependency Overload | https://www.infoq.com/news/2026/12/canva-worker-backpressure/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+- news | InfoQ | 2026-12-11 | C++26 Draft Reopened Over Contracts Objections, Now Finalized Again | https://www.infoq.com/news/2026/12/cpp-26-contracts-objections/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+- news | InfoQ | 2026-12-12 | AWS Launches Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation | https://www.infoq.com/news/2026/12/elb-envoy-generally-available/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+- news | InfoQ | 2026-12-12 | Cloudsmith Launches AI Skills Registry for Agent Skills Governance | https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+- news | InfoQ | 2026-12-13 | Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch | https://www.infoq.com/news/2026/12/cloudfront-gta-vi-launch/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+- blog | JetBrains | 2026-12-08 | Your Agent’s Agent | https://blog.jetbrains.com/idea/2026/12/your-agent-s-agent/
+- blog | JetBrains | 2026-12-08 | Our Commitment to TeamCity and What’s Next | https://blog.jetbrains.com/teamcity/2026/12/our-commitment-to-teamcity-and-whats-next/
+- blog | JetBrains | 2026-12-08 | DataGrip Comes to VS Code and Grok Build: Database Tools for You and Your AI Agents | https://blog.jetbrains.com/datagrip/2026/12/08/datagrip-comes-to-vs-code-database-tools-for-you-and-your-ai-agents/
+- blog | JetBrains | 2026-12-09 | GoLand’s Debugger Skill: An AI Agent at the Breakpoint | https://blog.jetbrains.com/go/2026/12/09/goland-debugger-skill/
+- blog | JetBrains | 2026-12-09 | The Review Work Behind AI Contributions to Open Source: Rust LLM policy | https://blog.jetbrains.com/rust/2026/12/09/rust-llm-policy/
+- blog | JetBrains | 2026-12-09 | Introducing Kite: An AI Agent in Slack That Works the Way Your Team Does | https://blog.jetbrains.com/air/2026/12/air-kite-agent/
+- blog | JetBrains | 2026-12-09 | Best Jenkins Alternatives in 2027: Self-Hosted, Cloud, and Free Options | https://blog.jetbrains.com/teamcity/2026/12/best-jenkins-alternatives/
+- blog | JetBrains | 2026-12-09 | Swift Export Goes Beta: A Swift API for Your Shared Kotlin Code | https://blog.jetbrains.com/kotlin/2026/12/swift-export-goes-beta/
+- blog | JetBrains | 2026-12-10 | Building a RAG Pipeline for Semantic Code Search: A Developer Diary and Field Notes | https://blog.jetbrains.com/ai/2026/12/building-a-rag-pipeline-for-semantic-code-search-a-developer-diary-and-field-notes-2/
+- blog | JetBrains | 2026-12-10 | Messaging in Microservices: A Beginner’s Guide to Apache Kafka | https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/
+- blog | JetBrains | 2026-12-10 | Small Talk With Will Thompson, Engineering Manager of Terminal Industries | https://blog.jetbrains.com/startups/2026/12/small-talk-terminal-industries/
+- blog | JetBrains | 2026-12-11 | TeamCity vs. GitHub Actions: Which CI/CD Tool Fits Your Team? | https://blog.jetbrains.com/teamcity/2026/12/teamcity-vs-github-actions/
+- official | Node.js | 2026-07-29 | Node.js 26.5.1 (Current) | https://nodejs.org/en/blog/release/v26.5.1
+- official | Node.js | 2026-07-29 | Node.js 24.18.1 (LTS) | https://nodejs.org/en/blog/release/v24.18.1
+- official | Node.js | 2026-08-03 | Node.js 24.19.0 (LTS) | https://nodejs.org/en/blog/release/v24.19.0
+- official | Node.js | 2026-08-03 | Node.js 26.6.0 (Current) | https://nodejs.org/en/blog/release/v26.6.0
+- official | Node.js | 2026-08-05 | Node.js 26.7.0 (Current) | https://nodejs.org/en/blog/release/v26.7.0
+- official | Node.js | 2026-08-14 | Node.js Interactive 2026: A Recap | https://nodejs.org/en/blog/events/nodejs-interactive-2026
+- official | Node.js | 2026-08-26 | Node.js 24.20.0 (LTS) | https://nodejs.org/en/blog/release/v24.20.0
+- official | Node.js | 2026-08-26 | Node.js 26.8.0 (Current) | https://nodejs.org/en/blog/release/v26.8.0
+- official | Node.js | 2026-08-26 | Node.js 26.8.1 (Current) | https://nodejs.org/en/blog/release/v26.8.1
+- official | Node.js | 2026-09-09 | Node.js 24.21.0 (LTS) | https://nodejs.org/en/blog/release/v24.21.0
+- official | Node.js | 2026-09-09 | Node.js 26.8.2 (Current) | https://nodejs.org/en/blog/release/v26.8.2
+- official | Node.js | 2026-09-16 | Node.js 26.9.0 (Current) | https://nodejs.org/en/blog/release/v26.9.0
+- official | Node.js | 2026-09-22 | Node.js 26.10.0 (Current) | https://nodejs.org/en/blog/release/v26.10.0
+- official | Node.js | 2026-09-23 | Node.js 22.23.3 (LTS) | https://nodejs.org/en/blog/release/v22.23.3
+- official | Node.js | 2026-10-07 | Node.js 26.11.0 (Current) | https://nodejs.org/en/blog/release/v26.11.0
+- official | Node.js | 2026-10-07 | Node.js 26.11.1 (Current) | https://nodejs.org/en/blog/release/v26.11.1
+- official | Node.js | 2026-10-14 | Node.js 26.12.0 (Current) | https://nodejs.org/en/blog/release/v26.12.0
+- official | Node.js | 2026-10-14 | Node.js 24.22.0 (LTS) | https://nodejs.org/en/blog/release/v24.22.0
+- official | Node.js | 2026-10-21 | Node.js 22.23.4 (LTS) | https://nodejs.org/en/blog/release/v22.23.4
+- official | Node.js | 2026-10-21 | Node.js 24.22.1 (LTS) | https://nodejs.org/en/blog/release/v24.22.1
+- official | Node.js | 2026-10-21 | Node.js 26.12.1 (Current) | https://nodejs.org/en/blog/release/v26.12.1
+- official | Node.js | 2026-10-21 | Wednesday, October 21, 2026 Security Releases | https://nodejs.org/en/blog/vulnerability/october-2026-security-releases
+- official | Node.js | 2026-10-28 | Node.js 26.13.0 (LTS) | https://nodejs.org/en/blog/release/v26.13.0
+- official | Node.js | 2026-10-28 | Node.js 24.22.2 (LTS) | https://nodejs.org/en/blog/release/v24.22.2
+- official | Node.js | 2026-10-29 | Node.js 27.0.0-alpha.0.0.0 (Alpha) | https://nodejs.org/en/blog/release/v27.0.0-alpha.0.0.0
+- official | Node.js | 2026-11-05 | Notable V8 changes from Node.js 26 to 27 (Alpha) | https://nodejs.org/en/blog/announcements/notable-v8-changes-from-node-js-26-to-27-alpha
+- official | Node.js | 2026-11-11 | Wednesday, November 11, 2026 Security Releases | https://nodejs.org/en/blog/vulnerability/november-2026-security-releases
+- official | Node.js | 2026-11-11 | Node.js 22.23.5 (LTS) | https://nodejs.org/en/blog/release/v22.23.5
+- official | Node.js | 2026-11-11 | Node.js 24.22.3 (LTS) | https://nodejs.org/en/blog/release/v24.22.3
+- official | Node.js | 2026-11-11 | Node.js 26.13.1 (LTS) | https://nodejs.org/en/blog/release/v26.13.1
+- official | Node.js | 2026-11-12 | Node.js 27.0.0-alpha.0.1.0 (Alpha) | https://nodejs.org/en/blog/release/v27.0.0-alpha.0.1.0
+- official | Node.js | 2026-11-17 | Node.js 27.0.0-alpha.0.1.1 (Alpha) | https://nodejs.org/en/blog/release/v27.0.0-alpha.0.1.1
+- official | Node.js | 2026-11-26 | Node.js 27.0.0-alpha.0.2.0 (Alpha) | https://nodejs.org/en/blog/release/v27.0.0-alpha.0.2.0
+- official | Node.js | 2026-11-30 | Node.js 26.14.0 (LTS) | https://nodejs.org/en/blog/release/v26.14.0
+- official | Node.js | 2026-11-30 | Node.js 24.23.0 (LTS) | https://nodejs.org/en/blog/release/v24.23.0
+- official | Node.js | 2026-12-09 | Wednesday, December 9, 2026 Security Releases | https://nodejs.org/en/blog/vulnerability/december-2026-security-releases
+- official | Node.js | 2026-12-09 | Node.js 22.24.0 (LTS) | https://nodejs.org/en/blog/release/v22.24.0
+- official | Node.js | 2026-12-09 | Node.js 24.24.0 (LTS) | https://nodejs.org/en/blog/release/v24.24.0
+- official | Node.js | 2026-12-09 | Node.js 26.15.0 (LTS) | https://nodejs.org/en/blog/release/v26.15.0
+- official | Node.js | 2026-12-09 | Node.js 27.0.0-alpha.0.3.0 (Alpha) | https://nodejs.org/en/blog/release/v27.0.0-alpha.0.3.0
+- blog | Python Insider | 2026-05-04 | Python 3.14.5 release candidate | https://blog.python.org/2026/05/python-3145rc1/
+- blog | Python Insider | 2026-05-07 | Python 3.15.0 beta 1 is here! | https://blog.python.org/2026/05/python-3150-beta-1/
+- blog | Python Insider | 2026-05-10 | Python 3.14.5 is out! | https://blog.python.org/2026/05/python-3145-is-out/
+- blog | Python Insider | 2026-06-02 | Python 3.15.0 beta 2 is here! | https://blog.python.org/2026/06/python-3150-beta-2/
+- blog | Python Insider | 2026-06-10 | Python 3.14.6 and 3.13.14 are now available! | https://blog.python.org/2026/06/python-3146-31314/
+- blog | Python Insider | 2026-06-23 | Mitigated API authentication bypass for python.org download metadata | https://blog.python.org/2026/06/mitigated-api-bypass-for-download-metadata-python-dot-org/
+- blog | Python Insider | 2026-06-23 | Python 3.15.0 beta 3 is here! | https://blog.python.org/2026/06/python-3150-beta-3/
+- blog | Python Insider | 2026-06-28 | Packaging Council Inaugural Election Dates | https://blog.python.org/2026/06/2026-packaging-council-election-dates/
+- blog | Python Insider | 2026-07-18 | Python 3.15.0 beta 4 is here! | https://blog.python.org/2026/07/python-3150-beta-4/
+- blog | Python Insider | 2026-07-23 | Get Ready: 2026 Python Packaging Council Nominations Opening Soon! | https://blog.python.org/2026/07/2026-packaging-council-nominations/
+- blog | Python Insider | 2026-08-04 | Python 3.15.0 candidate 1 is here! | https://blog.python.org/2026/08/python-3150-rc1/
+- blog | Python Insider | 2026-08-05 | Python 3.14.7 and 3.13.15 are now available! | https://blog.python.org/2026/08/python-3147-31315/
+- blog | Python Insider | 2026-08-12 | Python 3.12.14, 3.11.16 and 3.10.21 are now available! | https://blog.python.org/2026/08/python-31214-31116-31021/
+- blog | Python Insider | 2026-08-13 | Announcing the Packaging Council Election Candidates for 2026! | https://blog.python.org/2026/08/2026-packaging-council-nominees/
+- blog | Python Insider | 2026-08-22 | The Python documentation is now available in Russian! | https://blog.python.org/2026/08/the-python-documentation-is-now-available-in-russian/
+- blog | Python Insider | 2026-08-24 | RISC-V is now officially supported by CPython! | https://blog.python.org/2026/08/riscv-now-officially-supported/
+- blog | Python Insider | 2026-09-01 | Python 3.15.0 candidate 2 is here! | https://blog.python.org/2026/09/python-3150-rc2/
+- blog | Python Insider | 2026-09-23 | The Python documentation is now available in Persian | https://blog.python.org/2026/09/the-python-documentation-is-now-available-in-persian/
+- blog | Python Insider | 2026-09-26 | The Python documentation is now available in German | https://blog.python.org/2026/09/python-docs-in-german/
+- blog | Python Insider | 2026-09-30 | One namespace to namespace them all (Python Language Summit 2026) | https://blog.python.org/2026/09/language-summit-2026-namespaces/
+- blog | Python Insider | 2026-09-30 | macOS and Python (Python Language Summit 2026) | https://blog.python.org/2026/09/language-summit-2026-macos-python/
+- blog | Python Insider | 2026-09-30 | Garbage Collection: Generational? Incremental? Both! (Python Language Summit 2026) | https://blog.python.org/2026/09/language-summit-2026-garbage-collection-generational-incremental-both/
+- blog | Python Insider | 2026-09-30 | Memory Buffer Protocol (Python Language Summit 2026) | https://blog.python.org/2026/09/language-summit-2026-memory-buffer-protocol/
+- blog | Python Insider | 2026-09-30 | Memory Snapshots for CPython (Python Language Summit 2026) | https://blog.python.org/2026/09/language-summit-2026-memory-snapshots/
+- blog | Python Insider | 2026-09-30 | Rust for CPython (Python Language Summit 2026) | https://blog.python.org/2026/09/language-summit-2026-rust-for-cpython/
+- blog | Python Insider | 2026-09-30 | Spicycrab (Python Language Summit 2026) | https://blog.python.org/2026/09/language-summit-2026-spicycrab/
+- blog | Python Insider | 2026-09-30 | Developer-in-Residence Update & Future (Python Language Summit 2026) | https://blog.python.org/2026/09/language-summit-2026-developer-in-residence-update-and-future/
+- blog | Python Insider | 2026-09-30 | Free-Threaded Python Post-Era (Python Language Summit 2026) | https://blog.python.org/2026/09/language-summit-2026-free-threading-post-era/
+- blog | Python Insider | 2026-09-30 | PEP 827: Type Manipulation (Python Language Summit 2026) | https://blog.python.org/2026/09/language-summit-2026-pep-827-type-manipulation/
+- blog | Python Insider | 2026-09-30 | Lightning Talks (Python Language Summit 2026) | https://blog.python.org/2026/09/language-summit-2026-lightning-talks/
+- blog | Python Insider | 2026-09-30 | Python Language Summit 2026 | https://blog.python.org/2026/09/language-summit-2026/
+- blog | Python Insider | 2026-10-01 | Python 3.10.22, 3.11.17, 3.12.15, 3.13.16 and 3.14.8 are now available! | https://blog.python.org/2026/10/python-31022-31117/
+- blog | Python Insider | 2026-10-02 | Python 3.15.0 candidate 3 is here! | https://blog.python.org/2026/10/python-3150-rc3/
+- blog | Python Insider | 2026-10-09 | Python 3.15.0 (final) is here! | https://blog.python.org/2026/10/python-3150-final-is-here/
+- blog | Python Insider | 2026-10-13 | Python 3.16.0 alpha 1 is now available | https://blog.python.org/2026/10/python-3160-alpha-1-is-now-available/
+- blog | Python Insider | 2026-10-21 | Python 3.15.1, 3.14.9 and 3.13.17 are out | https://blog.python.org/2026/10/python-3151-3149-31317/
+- blog | Python Insider | 2026-10-26 | Python 3.15.2, 3.14.10, 3.13.18, 3.12.16 and 3.11.18 are out | https://blog.python.org/2026/10/python-3152-31410-31318-31216-31118/
+- blog | Python Insider | 2026-11-10 | Python 3.16.0 alpha 2 is now available | https://blog.python.org/2026/11/python-3160-alpha-2-is-now-available/
+- blog | Python Insider | 2026-11-16 | XTM Transifex sponsors Python’s documentation translations | https://blog.python.org/2026/11/transifex-sponsors-python-docs/
+- blog | Python Insider | 2026-12-08 | Python 3.15.3 and 3.14.11 are out | https://blog.python.org/2026/12/python-3153-31411/
+- blog | Stack Overflow | 2026-10-21 | Building Immersive Virtual Economies: An Introduction to KursarScript (KSPL) | https://stackoverflow.blog/2026/10/21/building-immersive-virtual-economies-an-introduction-to-kursarscript-kspl/
+- blog | Stack Overflow | 2026-10-22 | Is AI really reshaping the developer market? | https://stackoverflow.blog/2026/10/22/is-ai-really-reshaping-the-developer-market/
+- blog | Stack Overflow | 2026-10-22 | The Regression Tests Nobody Writes: Capturing How Software Actually Behaves | https://stackoverflow.blog/2026/10/22/the-regression-tests-nobody-writes-capturing-how-software-actually-behaves/
+- blog | Stack Overflow | 2026-10-23 | Rumors of the SaaS demise are greatly exaggerated | https://stackoverflow.blog/2026/10/23/rumors-of-the-saas-demise-are-greatly-exaggerated/
+- blog | Stack Overflow | 2026-10-27 | Elevators, toasters, and the birth of Java | https://stackoverflow.blog/2026/10/27/elevators-toasters-and-the-birth-of-java/
+- blog | Stack Overflow | 2026-10-28 | Delivering controlled and concentrated context | https://stackoverflow.blog/2026/10/28/delivering-controlled-and-concentrated-context/
+- blog | Stack Overflow | 2026-10-28 | A JSON schema Is not an AI governance layer | https://stackoverflow.blog/2026/10/28/a-json-schema-is-not-an-ai-governance-layer/
+- blog | Stack Overflow | 2026-10-29 | The reports of Stack Overflow's death are greatly exaggerated | https://stackoverflow.blog/2026/10/29/reports-greatly-exaggerated/
+- blog | Stack Overflow | 2026-10-30 | It’s ok that computers are (sometimes) better than us | https://stackoverflow.blog/2026/10/30/it-s-ok-that-computers-are-sometimes-better-than-us/
+- blog | Stack Overflow | 2026-11-03 | Oh, your agents need OAuth2, too | https://stackoverflow.blog/2026/11/03/oh-your-agents-need-oauth2-too/
+- blog | Stack Overflow | 2026-11-04 | Your .NET parallel loop can become serial in a one-CPU container | https://stackoverflow.blog/2026/11/04/your-net-parallel-loop-can-become-serial-in-a-one-cpu-container/
+- blog | Stack Overflow | 2026-11-05 | Don’t Build the Reusable Component Yet | https://stackoverflow.blog/2026/11/05/don-t-build-the-reusable-component-yet/
+- blog | Stack Overflow | 2026-11-06 | Welcome to life in the chip age | https://stackoverflow.blog/2026/11/06/welcome-to-life-in-the-chip-age/
+- blog | Stack Overflow | 2026-11-09 | Never Share Your Password Again — The OAuth 2.0 Solution | https://stackoverflow.blog/2026/11/09/never-share-your-password-again-the-oauth-2-0-solution/
+- blog | Stack Overflow | 2026-11-10 | Customer support is the gnarliest AI problem | https://stackoverflow.blog/2026/11/10/customer-support-is-the-gnarliest-ai-problem/
+- blog | Stack Overflow | 2026-11-12 | How do you hire a human? Q&A with Tom Harvey, Stack Overflow technical recruiter | https://stackoverflow.blog/2026/11/12/how-do-you-hire-a-human-q-and-a-with-tom-harvey-stack-overflow-technical-recruiter/
+- blog | Stack Overflow | 2026-11-13 | Agentic search doesn't find pages, it assembles answers | https://stackoverflow.blog/2026/11/13/agentic-doesn-t-find-pages-it-assembles-answers/
+- blog | Stack Overflow | 2026-11-13 | Your coding agent shouldn't grade its own homework | https://stackoverflow.blog/2026/11/13/your-coding-agent-shouldn-t-grade-its-own-homework/
+- blog | Stack Overflow | 2026-11-17 | The pioneering coding tricks that built Doom and Quake | https://stackoverflow.blog/2026/11/17/coding-tricks-that-built-doom-and-quake/
+- blog | Stack Overflow | 2026-11-19 | Chaos, then control: the maturity model most AI rollouts skip over | https://stackoverflow.blog/2026/11/19/chaos-then-control/
+- blog | Stack Overflow | 2026-11-20 | Trying to get our Arms around AI efficiency | https://stackoverflow.blog/2026/11/20/trying-to-get-our-arms-around-ai-efficiency/
+- blog | Stack Overflow | 2026-11-20 | Dispatches from O'Reilly: Inside a software factory | https://stackoverflow.blog/2026/11/20/dispatches-from-o-reilly-inside-a-software-factory/
+- blog | Stack Overflow | 2026-11-24 | Agent swarms need more than a message board | https://stackoverflow.blog/2026/11/24/agent-swarms-need-more-than-a-message-board/
+- blog | Stack Overflow | 2026-11-24 | A Reboot Is Still a Deployment | https://stackoverflow.blog/2026/11/24/a-reboot-is-still-a-deployment/
+- blog | Stack Overflow | 2026-11-24 | Prompt Injection Fixes Need Regression Tests | https://stackoverflow.blog/2026/11/24/prompt-injection-fixes-need-regression-tests/
+- blog | Stack Overflow | 2026-11-24 | Idempotency when you don't control the other end | https://stackoverflow.blog/2026/11/24/idempotency-when-you-don-t-control-the-other-end/
+- blog | Stack Overflow | 2026-11-25 | When AI Writes the Code, What Counts as Evidence? | https://stackoverflow.blog/2026/11/25/when-ai-writes-the-code-what-counts-as-evidence/
+- blog | Stack Overflow | 2026-11-27 | Sandboxes, secure inference, and keeping agents from going rogue | https://stackoverflow.blog/2026/11/27/sandboxes-secure-inference-and-rogue-agents/
+- blog | Stack Overflow | 2026-12-01 | How can you trust your code when you didn’t write it? | https://stackoverflow.blog/2026/12/01/trust-your-code-when-you-didn-t-write-it/
+- blog | Stack Overflow | 2026-12-02 | Moving up the value chain: How Docusign’s CTO measures AI impact and builds for deprecation | https://stackoverflow.blog/2026/12/02/how-docusign-s-cto-measures-ai-impact/
+- blog | Stack Overflow | 2026-12-02 | Closing the knowledge loop | https://stackoverflow.blog/2026/12/02/closing-the-knowledge-loop/
+- blog | Stack Overflow | 2026-12-03 | Making an AI agent cite a source for every claim | https://stackoverflow.blog/2026/12/03/making-an-ai-agent-cite-a-source-for-every-claim/
+- blog | Stack Overflow | 2026-12-04 | Escaping the "large language molasses" of the agentic web | https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/
+- blog | Stack Overflow | 2026-12-07 | Why Most Tabletop Exercises Fail, and What an AI Version Has to Get Right | https://stackoverflow.blog/2026/12/07/why-most-tabletop-exercises-fail-and-what-an-ai-version-has-to-get-right/
+- blog | Stack Overflow | 2026-12-07 | AI won't replace project managers, but it is reshaping how work gets done | https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/
+- blog | Stack Overflow | 2026-12-07 | Why git blame is not enough to trace a production bug | https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/
+- blog | Stack Overflow | 2026-12-08 | The real economics of AI inference | https://stackoverflow.blog/2026/12/08/the-real-economics-of-ai-inference/
+- blog | Stack Overflow | 2026-12-10 | No Dumb Questions: What is local AI? Isn't ChatGPT already on my laptop? | https://stackoverflow.blog/2026/12/10/no-dumb-questions-local-ai/
+- blog | Stack Overflow | 2026-12-11 | Turning watts into tokens without melting the rack | https://stackoverflow.blog/2026/12/11/turning-watts-into-tokens-without-melting-the-rack/
+- blog | Stack Overflow | 2026-12-11 | Dispatches from O'Reilly: The interfaces are arriving | https://stackoverflow.blog/2026/12/11/dispatches-from-o-reilly-the-interfaces-are-arriving/
+- news | The New Stack | 2026-12-10 | From AI experiment to enterprise infrastructure: Rethinking the database | https://thenewstack.io/yugabyte-postgres-ai-agents/
+- news | The New Stack | 2026-12-10 | Your test suite got outpaced by AI coding agents: Here is how to catch up. | https://thenewstack.io/ai-agents-outpacing-testing/
+- news | The New Stack | 2026-12-10 | You still own the code your agent writes | https://thenewstack.io/own-the-code-agents-write/
+- news | The New Stack | 2026-12-10 | Qwen4-35B-A3B vs. Qwen3.8-27B: Same scores a third of the time, and a 50x smaller bill | https://thenewstack.io/qwen4-qwen38-coding-comparison/
+- news | The New Stack | 2026-12-10 | Anthropic found a way to speed up Claude Code without a Rust rewrite | https://thenewstack.io/claude-code-bun-aot/
+- news | The New Stack | 2026-12-10 | The Google-style search box is holding your agents back. Here’s what comes next. | https://thenewstack.io/vespa-ai-agent-search/
+- news | The New Stack | 2026-12-10 | Relevance is your moat. Why limit AI agents to vector search? | https://thenewstack.io/relevance-is-your-moat/
+- news | The New Stack | 2026-12-10 | AI is rewriting the rules of open source. Here’s what 10 tech leaders told us. | https://thenewstack.io/ai-rewriting-open-source/
+- news | The New Stack | 2026-12-10 | AI agents now drive 80% of documentation traffic — and it’s changing how developers write | https://thenewstack.io/mintlify-autopilot-docs-agents/
+- news | The New Stack | 2026-12-10 | One question, many searches. It’s the economics of agentic retrieval. | https://thenewstack.io/ai-agent-search-economics/
+- news | The New Stack | 2026-12-10 | Grafana’s new AI model is built to catch agents that quietly fail | https://thenewstack.io/grafana-observability-ai-models/
+- news | The New Stack | 2026-12-10 | A few lines of Go made a payment outage worse. The clue was in the timing. | https://thenewstack.io/ai-go-payment-outage/
+- news | The New Stack | 2026-12-10 | Amazon ECR Public: One registry for free and premium container content | https://thenewstack.io/ecr-public-premium-repositories/
+- news | The New Stack | 2026-12-10 | The 4 a.m. lesson from TensorWave’s climb past 10,000 GPUs | https://thenewstack.io/tensorwave-netbox-gpu-infrastructure/
+- news | The New Stack | 2026-12-10 | Why Fivetran thinks your AI agents need a dictionary | https://thenewstack.io/anjan-kundavaram-fivetran-interview/
+- news | The New Stack | 2026-12-10 | Cloudflare now creates 500,000 Git repositories a day — and AI agents are driving the surge | https://thenewstack.io/cloudflare-artifacts-git-repos/
+- news | The New Stack | 2026-12-11 | Why curated and hardened container images must be part of the software supply chain | https://thenewstack.io/curated-hardened-container-images/
+- news | The New Stack | 2026-12-11 | AI-generated tests: When they verify and when they lie | https://thenewstack.io/ai-generated-tests-false-passes/
+- news | The New Stack | 2026-12-11 | “96 cents of every dollar”: US inference providers cash in on China’s open-weight boom | https://thenewstack.io/vercel-us-inference-chinese-models/
+- news | The New Stack | 2026-12-11 | “A generation behind”: Cloudflare open-sources its in-house inference engine, but won’t use it for new models | https://thenewstack.io/cloudflare-infire-inference-engine/
+- news | The New Stack | 2026-12-11 | The TRACE Act aims at Chinese hackers. It would hit cheap open-weight AI. | https://thenewstack.io/trace-act-chinese-open-weight/
+- news | The New Stack | 2026-12-11 | OpenAI’s new GPT-6.3 Astra can code for a day straight | https://thenewstack.io/openai-gpt-6-3-astra/
+- news | The New Stack | 2026-12-11 | NextLM switched to a bigger Nvidia AI model — and performance got worse | https://thenewstack.io/nextlm-restricts-nemotron-ranking/
+- news | The New Stack | 2026-12-12 | OpenAI’s new coding agent is nearly 70% more likely to ignore warnings in tests | https://thenewstack.io/astra-ignores-stop-warnings/
+- news | The New Stack | 2026-12-12 | You deleted the document. Why is your RAG assistant still quoting it? | https://thenewstack.io/rag-failures-database-problems/
+- news | The New Stack | 2026-12-12 | “Supply will always trail demand”: 11 leaders on AI’s pressure on cloud infrastructure | https://thenewstack.io/ai-straining-cloud-infrastructure/
+- blog | WebKit | 2026-10-22 | Release Notes for Safari Technology Preview 255 | https://webkit.org/blog/18482/release-notes-for-safari-technology-preview-255/
+- blog | WebKit | 2026-10-23 | WebKit Features for Safari 27.1 | https://webkit.org/blog/18486/webkit-features-for-safari-27-1/
+- blog | WebKit | 2026-10-26 | WebKit Features for Safari 27.2 | https://webkit.org/blog/18515/webkit-features-for-safari-27-2/
+- blog | WebKit | 2026-11-03 | Introducing Adaptive Dark Mode | https://webkit.org/blog/18541/introducing-adaptive-dark-mode/
+- blog | WebKit | 2026-11-05 | Release Notes for Safari Technology Preview 256 | https://webkit.org/blog/18602/release-notes-for-safari-technology-preview-256/
+- blog | WebKit | 2026-11-13 | Safari on Apple HomeView | https://webkit.org/blog/18608/safari-on-apple-homeview/
+- blog | WebKit | 2026-11-16 | Introducing spatial CSS: A developer preview | https://webkit.org/blog/18621/introducing-spatial-css-a-developer-preview/
+- blog | WebKit | 2026-11-18 | Release Notes for Safari Technology Preview 257 | https://webkit.org/blog/18652/release-notes-for-safari-technology-preview-257/
+- blog | WebKit | 2026-11-18 | Global Privacy Control (GPC) WebKit API | https://webkit.org/blog/18646/global-privacy-control-gpc-webkit-api/
+- blog | WebKit | 2026-12-10 | Release Notes for Safari Technology Preview 258 | https://webkit.org/blog/18658/release-notes-for-safari-technology-preview-258/

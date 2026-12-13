@@ -1,0 +1,216 @@
+# security — 2026-12-13 (Tokyo) — 213 items
+# kind | source | published | title | link
+
+- news | BleepingComputer | 2026-12-10 | Exposed ransomware server reveals 238 compromised FortiGate firewalls | https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/
+- news | BleepingComputer | 2026-12-11 | Hackers reportedly breach US Cyber Command, target Pentagon | https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/
+- news | BleepingComputer | 2026-12-11 | Microsoft confirms Windows Hello issues after December updates | https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/
+- news | BleepingComputer | 2026-12-11 | F5 warns of BIG-IP APM, AI security zero-days exploited in attacks | https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/
+- news | BleepingComputer | 2026-12-11 | GitHub says hackers breached 4,300 internal repos in May incident | https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/
+- news | BleepingComputer | 2026-12-11 | Telecom is a Production System: Closing the Enterprise Security Blind Spot | https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/
+- news | BleepingComputer | 2026-12-11 | Police seize Chaos ransomware sites, confirm link to BlackSuit | https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/
+- news | BleepingComputer | 2026-12-11 | FL Studio tells users 'please update' to fix code execution flaw | https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/
+- news | BleepingComputer | 2026-12-11 | Unpatched critical orjson Python library flaws allow code execution | https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/
+- news | BleepingComputer | 2026-12-11 | Czech government shuts down IT systems to contain cyberattack | https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/
+- news | BleepingComputer | 2026-12-11 | Logitech Harmony cloud outage leaves TV remotes unusable for days | https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/
+- news | BleepingComputer | 2026-12-11 | Ryanair data breach at payment provider impacts 500,000 passengers | https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/
+- news | BleepingComputer | 2026-12-12 | Mobile Apps Are on the Front Line of Financial Cybercrime | https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/
+- news | BleepingComputer | 2026-12-12 | AI-powered cyberattacks can be disrupted by Tetris, Breakout | https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/
+- news | BleepingComputer | 2026-12-12 | EVE Online data breach exposes players' real-world identities | https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/
+- official | CERT/CC | 2026-10-14 | VU#410595: Google BoringSSL Name Constraints bypass in SAN validation logic | https://kb.cert.org/vuls/id/410595
+- official | CERT/CC | 2026-10-20 | VU#645818: Xerj Console API authentication bypass leads to unauthorized credential minting | https://kb.cert.org/vuls/id/645818
+- official | CERT/CC | 2026-10-22 | VU#763488: Memory corruption vulnerabilities in PHP | https://kb.cert.org/vuls/id/763488
+- official | CERT/CC | 2026-10-26 | VU#128947: COVESA vsomeip excessive memory allocation in reliable (TCP) endpoint buffer handling | https://kb.cert.org/vuls/id/128947
+- official | CERT/CC | 2026-10-26 | VU#701544: Retraction of mpc-lib hardened derivation fails to protect ancestor isolation | https://kb.cert.org/vuls/id/701544
+- official | CERT/CC | 2026-11-02 | VU#203719: INFINITT PACS System Manager contains multiple code execution vulnerabilities | https://kb.cert.org/vuls/id/203719
+- official | CERT/CC | 2026-11-03 | VU#124705: BaseChat – Audio Dating App, Android version 9.8.1, contains multiple vulnerabilities | https://kb.cert.org/vuls/id/124705
+- official | CERT/CC | 2026-11-09 | VU#385711: PrestaShop debug mode configuration allows PHP code injection | https://kb.cert.org/vuls/id/385711
+- official | CERT/CC | 2026-11-09 | VU#188754: FrodoBots EarthRover Mini+ firmware contains multiple vulnerabilities | https://kb.cert.org/vuls/id/188754
+- official | CERT/CC | 2026-11-12 | VU#944667: ComfyUI-Easy-Use contains unauthenticated path traversal vulnerability | https://kb.cert.org/vuls/id/944667
+- official | CERT/CC | 2026-11-12 | VU#685399: PromZard context key code injection leads to remote code execution | https://kb.cert.org/vuls/id/685399
+- official | CERT/CC | 2026-11-12 | VU#580079: Arbitrary file read/write vulnerability in ImageMagick-based applications with default configuration | https://kb.cert.org/vuls/id/580079
+- official | CERT/CC | 2026-11-13 | VU#644655: TightVNC and UltraVNC Viewer contains a heap-based buffer overflow | https://kb.cert.org/vuls/id/644655
+- official | CERT/CC | 2026-11-16 | VU#604762: Multiple vendors vulnerable to Unicode Normalization Collision on macOS (APFS) | https://kb.cert.org/vuls/id/604762
+- official | CERT/CC | 2026-12-08 | VU#691395: Heap-based buffer overflow in orjson can lead to out-of-bounds write | https://kb.cert.org/vuls/id/691395
+- blog | Cisco Talos | 2026-11-13 | ARTEX and beyond: AI-enabled penetration testing platforms | https://blog.talosintelligence.com/artex-and-beyond/
+- blog | Cisco Talos | 2026-11-18 | CVE-2026-114938: Critical vulnerability in OpenJDK Java | https://blog.talosintelligence.com/java4shell/
+- blog | Cisco Talos | 2026-11-18 | The challenge of defending against bulletproof dead drops on public blockchains | https://blog.talosintelligence.com/the-challenge-of-defending-against-bulletproof-dead-drops-on-public-blockchains/
+- blog | Cisco Talos | 2026-11-18 | UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing | https://blog.talosintelligence.com/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing/
+- blog | Cisco Talos | 2026-11-19 | The internet needs a nap (and you do, too) | https://blog.talosintelligence.com/the-internet-needs-a-nap-and-you-do-too/
+- blog | Cisco Talos | 2026-11-25 | The Great Escape: Tradecraft insights from an agentic swarm | https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/
+- blog | Cisco Talos | 2026-11-25 | Securing Grandma's groceries with Pierre Cadieux | https://blog.talosintelligence.com/securing-grandmas-groceries-with-pierre-cadieux/
+- blog | Cisco Talos | 2026-11-25 | Oh, is it Thanksgiving? I hadn’t noticed! | https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/
+- blog | Cisco Talos | 2026-12-01 | The times, they are a-changing: A look at evolving third-party testing in the agentic AI era | https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/
+- blog | Cisco Talos | 2026-12-03 | Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain | https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/
+- blog | Cisco Talos | 2026-12-03 | The Good Chocolate | https://blog.talosintelligence.com/the-good-chocolate/
+- blog | Cisco Talos | 2026-12-08 | Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities | https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/
+- blog | Cisco Talos | 2026-12-10 | CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed) | https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/
+- blog | Cisco Talos | 2026-12-10 | Planning for the holidays, and your next cybersecurity event | https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/
+- blog | Cisco Talos | 2026-12-11 | Microsoft Releases Update to Address CVE-2026-105519 | https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/
+- news | Dark Reading | 2026-12-01 | ArtexPot Looks to Turn Tables on AI Pen Testing Tool | https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool
+- news | Dark Reading | 2026-12-01 | Canada Spots AI Threats to Government Networks | https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks
+- news | Dark Reading | 2026-12-02 | API Security Weaknesses Trigger Massive Welfare Fraud in South Africa | https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa
+- news | Dark Reading | 2026-12-02 | Artex Flaw Turns Websites Into Platforms for Attacker Commands | https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands
+- news | Dark Reading | 2026-12-02 | Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP | https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp
+- news | Dark Reading | 2026-12-02 | Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats | https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats
+- news | Dark Reading | 2026-12-03 | Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms' | https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms
+- news | Dark Reading | 2026-12-03 | What We Missed: 1Password Breached Via GitHub Account | https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account
+- news | Dark Reading | 2026-12-03 | UK to Ban Ransom Payments & Mandate Incident Reporting | https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting
+- news | Dark Reading | 2026-12-03 | AWS Announces New Continuum Capabilities to Boost AI Security | https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent
+- news | Dark Reading | 2026-12-03 | Game Consoles, Smartwatches Lurk on Critical Networks | https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks
+- news | Dark Reading | 2026-12-03 | Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes | https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought
+- news | Dark Reading | 2026-12-04 | Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor | https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor
+- news | Dark Reading | 2026-12-04 | Who's Responsible for the AI Agents Running in Your Network? | https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network
+- news | Dark Reading | 2026-12-04 | November's Outages Are a Resilience Wake-up Call | https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call
+- news | Dark Reading | 2026-12-04 | A Security Skeptic's Guide to Frontier Model Speculation | https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation
+- news | Dark Reading | 2026-12-04 | How Frontier Models Change Everything & Nothing About Cybersecurity | https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity
+- news | Dark Reading | 2026-12-04 | Millions of PLCs at Risk From 40 New CODESYS Bugs | https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs
+- news | Dark Reading | 2026-12-07 | Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw | https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day
+- news | Dark Reading | 2026-12-07 | Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk | https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk
+- news | Dark Reading | 2026-12-07 | FBI: Artex Won't Wait for Human-Speed Containment Measures | https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures
+- news | Dark Reading | 2026-12-07 | CISA Adds Critical Azure API Flaw to KEV Catalog | https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog
+- news | Dark Reading | 2026-12-08 | Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps | https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps
+- news | Dark Reading | 2026-12-08 | Ready, Set, Remediate! Lessons From the Outlook Outage & Beyond | https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast
+- news | Dark Reading | 2026-12-08 | Massive GitHub Infostealer Campaign Faked Legitimacy for Months | https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months
+- news | Dark Reading | 2026-12-08 | Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem | https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem
+- news | Dark Reading | 2026-12-08 | Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes | https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes
+- news | Dark Reading | 2026-12-09 | South Korea, Singapore, Hong Kong Scramble Following Financial Breaches | https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches
+- news | Dark Reading | 2026-12-09 | Linux Bug Enables Sandbox Escape in Claude Cowork | https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork
+- news | Dark Reading | 2026-12-09 | 'Dolos' AI Attack Hides Malicious Instructions Inside Images | https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images
+- news | Dark Reading | 2026-12-09 | Fortra Confirms Cobalt Strike Disruption Was a Cyberattack | https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack
+- news | Dark Reading | 2026-12-09 | Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation | https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation
+- news | Dark Reading | 2026-12-10 | Glucose Monitor Bugs Could Open Door to Fatal Overdoses | https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses
+- news | Dark Reading | 2026-12-10 | Emperador Ransomware Attack Spills From One Company to Another | https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another
+- news | Dark Reading | 2026-12-10 | Sharing Isn't Caring: Break One System, Chill a Whole Industry | https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk
+- news | Dark Reading | 2026-12-10 | Who Knew DNA Could Secure Data Storage? | https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage
+- news | Dark Reading | 2026-12-10 | Researchers Trick Offensive AI Agents Into Playing Video Games | https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games
+- news | Dark Reading | 2026-12-11 | GitHub Tightens Security For Development Workflows, But Threats Persist | https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist
+- news | Dark Reading | 2026-12-11 | NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys | https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys
+- news | Dark Reading | 2026-12-11 | International Police Take Down Chaos Ransomware, Arrest 4 | https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4
+- official | IPA Japan | 2026-04-07 | 「Movable Type」における複数の脆弱性について（JVN#66473735） | https://www.ipa.go.jp/security/security-alert/2026/20260408-jvn.html
+- official | IPA Japan | 2026-04-12 | Adobe Acrobat および Reader の脆弱性対策について(2026年4月) | https://www.ipa.go.jp/security/security-alert/2026/0413-adobereader.html
+- official | IPA Japan | 2026-04-14 | Adobe Acrobat および Reader の脆弱性対策について(2026年4月)_2 | https://www.ipa.go.jp/security/security-alert/2026/0415-adobereader.html
+- official | IPA Japan | 2026-04-14 | Microsoft 製品の脆弱性対策について(2026年4月) | https://www.ipa.go.jp/security/security-alert/2026/0415-ms.html
+- official | IPA Japan | 2026-04-21 | Oracle Java の脆弱性対策について(2026年4月) | https://www.ipa.go.jp/security/security-alert/2026/0422-jre.html
+- official | IPA Japan | 2026-04-26 | 更新：Cisco Secure Firewall ASAおよびCisco Secure FTDの脆弱性について (CVE-2025-20333等) | https://www.ipa.go.jp/security/security-alert/2025/alert20251106.html
+- official | IPA Japan | 2026-05-06 | 更新：Linuxの脆弱性対策について(CVE-2026-31431、Copy Fail) | https://www.ipa.go.jp/security/security-alert/2026/alert20260501.html
+- official | IPA Japan | 2026-05-07 | Palo Alto Networks製PAN-OSの脆弱性対策について(CVE-2026-0300) | https://www.ipa.go.jp/security/security-alert/2026/alert20260508.html
+- official | IPA Japan | 2026-05-12 | 「GUARDIANWALL MailSuite」におけるスタックベースのバッファオーバーフローの脆弱性について（JVN#35567473） | https://www.ipa.go.jp/security/security-alert/2026/20260513-jvn.html
+- official | IPA Japan | 2026-05-12 | Microsoft 製品の脆弱性対策について(2026年5月) | https://www.ipa.go.jp/security/security-alert/2026/0513-ms.html
+- official | IPA Japan | 2026-06-09 | Check Point Software Technologies製品の脆弱性対策について(CVE-2026-50751) | https://www.ipa.go.jp/security/security-alert/2026/alert20260610.html
+- official | IPA Japan | 2026-06-09 | Microsoft 製品の脆弱性対策について(2026年6月) | https://www.ipa.go.jp/security/security-alert/2026/0610-ms.html
+- official | IPA Japan | 2026-06-09 | Adobe Acrobat および Reader の脆弱性対策について(2026年6月) | https://www.ipa.go.jp/security/security-alert/2026/0610-adobereader.html
+- official | IPA Japan | 2026-06-25 | 更新：Windows 10のサポート終了に伴う注意喚起 | https://www.ipa.go.jp/security/security-alert/2024/win10_eos.html
+- official | IPA Japan | 2026-07-14 | Microsoft 製品の脆弱性対策について(2026年7月) | https://www.ipa.go.jp/security/security-alert/2026/0715-ms.html
+- official | IPA Japan | 2026-07-21 | Oracle Java の脆弱性対策について(2026年7月) | https://www.ipa.go.jp/security/security-alert/2026/0722-jre.html
+- official | IPA Japan | 2026-07-21 | WordPressの脆弱性対策について(CVE-2026-60137、CVE-2026-63030：wp2shell) | https://www.ipa.go.jp/security/security-alert/2026/alert20260722.html
+- official | IPA Japan | 2026-08-11 | Microsoft 製品の脆弱性対策について(2026年8月) | https://www.ipa.go.jp/security/security-alert/2026/0812-ms.html
+- official | IPA Japan | 2026-09-08 | Microsoft 製品の脆弱性対策について(2026年9月) | https://www.ipa.go.jp/security/security-alert/2026/0909-ms.html
+- official | IPA Japan | 2026-09-08 | Adobe Acrobat および Reader の脆弱性対策について(2026年9月) | https://www.ipa.go.jp/security/security-alert/2026/0909-adobereader.html
+- official | IPA Japan | 2026-09-27 | NetScaler ADCおよびNetScaler Gatewayの脆弱性について(CVE-2026-88771、CVE-2026-88772等) | https://www.ipa.go.jp/security/security-alert/2026/alert20260928.html
+- official | IPA Japan | 2026-10-06 | 「Movable Type」における複数の脆弱性について（JVN#91153973） | https://www.ipa.go.jp/security/security-alert/2026/20261007-jvn.html
+- official | IPA Japan | 2026-10-08 | 不正アクセスによる漏えい等の事案を踏まえ、速やかに実施すべき対策等について | https://www.ipa.go.jp/security/security-alert/2026/alert20261009.html
+- official | IPA Japan | 2026-10-13 | Microsoft 製品の脆弱性対策について(2026年10月) | https://www.ipa.go.jp/security/security-alert/2026/1014-ms.html
+- official | IPA Japan | 2026-10-20 | 【事前準備のお願い】PHPのセキュリティリリース公開予定について | https://www.ipa.go.jp/security/security-alert/2026/pre-alert20261021.html
+- official | IPA Japan | 2026-10-20 | Oracle Java の脆弱性対策について(2026年10月) | https://www.ipa.go.jp/security/security-alert/2026/1021-jre.html
+- official | IPA Japan | 2026-11-01 | 更新：PHPの脆弱性対策について(CVE-2026-109618、CVE-2026-109619：PHP2shell) | https://www.ipa.go.jp/security/security-alert/2026/alert20261022.html
+- official | IPA Japan | 2026-11-10 | Microsoft 製品の脆弱性対策について(2026年11月) | https://www.ipa.go.jp/security/security-alert/2026/1111-ms.html
+- official | IPA Japan | 2026-11-17 | Oracle Java の脆弱性対策について(2026年11月) | https://www.ipa.go.jp/security/security-alert/2026/1118-jre.html
+- official | IPA Japan | 2026-11-18 | 【事前準備のお願い】PHPのセキュリティリリース公開予定について（11月） | https://www.ipa.go.jp/security/security-alert/2026/pre-alert20261119.html
+- official | IPA Japan | 2026-11-18 | NGINXの複数の脆弱性対策について（CVE-2026-123007、CVE-2026-123633等） | https://www.ipa.go.jp/security/security-alert/2026/alert20261119.html
+- official | IPA Japan | 2026-11-19 | PHPの脆弱性対策について（2026年11月） | https://www.ipa.go.jp/security/security-alert/2026/alert20261120.html
+- official | IPA Japan | 2026-11-23 | VMware製品の脆弱性対策について(CVE-2026-123890) | https://www.ipa.go.jp/security/security-alert/2026/alert20261124.html
+- official | IPA Japan | 2026-11-30 | 「Movable Type」におけるOSコマンドインジェクションの脆弱性について（JVN#73624238） | https://www.ipa.go.jp/security/security-alert/2026/20261201-jvn.html
+- official | IPA Japan | 2026-12-08 | Adobe Acrobat および Reader の脆弱性対策について(2026年12月) | https://www.ipa.go.jp/security/security-alert/2026/1209-adobereader.html
+- official | IPA Japan | 2026-12-10 | 更新：Microsoft 製品の脆弱性対策について(2026年12月) | https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html
+- official | JPCERT/CC | 2026-11-11 | 注意喚起: 2026年11月マイクロソフトセキュリティ更新プログラムに関する注意喚起 (公開) | https://www.jpcert.or.jp/at/2026/at260035.html
+- official | JPCERT/CC | 2026-11-20 | 注意喚起: PHPにおける複数の脆弱性（CVE-2026-109618、CVE-2026-109619）に関する注意喚起 (更新) | https://www.jpcert.or.jp/at/2026/at260033.html
+- official | JPCERT/CC | 2026-12-09 | Weekly Report: JetBrains TeamCity（オンプレミス版）に認証回避の脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261209.html#1
+- official | JPCERT/CC | 2026-12-09 | Weekly Report: Microsoft Edgeに複数の脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261209.html#2
+- official | JPCERT/CC | 2026-12-09 | Weekly Report: Acronis Backup plugin for cPanel & WHMおよびAcronis Backup extension for Pleskに不適切な認可の脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261209.html#3
+- official | JPCERT/CC | 2026-12-09 | Weekly Report: SHIRASAGIにサーバーサイドリクエストフォージェリの脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261209.html#4
+- official | JPCERT/CC | 2026-12-09 | Weekly Report: OpenSSLに複数の脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261209.html#5
+- official | JPCERT/CC | 2026-12-09 | Weekly Report: Android 17 QPR2に複数の脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261209.html#6
+- official | JPCERT/CC | 2026-12-09 | Weekly Report: 複数のHPE製品に脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261209.html#7
+- official | JPCERT/CC | 2026-12-09 | Weekly Report: Apache Struts 2に複数の脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261209.html#8
+- official | JPCERT/CC | 2026-12-09 | Weekly Report: WordPress用プラグインWP Rocketにディレクトリトラバーサルの脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261209.html#9
+- official | JPCERT/CC | 2026-12-09 | Weekly Report: cjdnsを悪用したバックドア「CJDoor」 | https://www.jpcert.or.jp/wr/2026/wr261209.html#10
+- official | JPCERT/CC | 2026-12-09 | Weekly Report: Movable TypeにOSコマンドインジェクションの脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261209.html#11
+- official | JPCERT/CC | 2026-12-09 | 注意喚起: Adobe AcrobatおよびReaderの脆弱性（APSB26-204）に関する注意喚起 (公開) | https://www.jpcert.or.jp/at/2026/at260038.html
+- official | JPCERT/CC | 2026-12-09 | 注意喚起: 2026年12月マイクロソフトセキュリティ更新プログラムに関する注意喚起 (公開) | https://www.jpcert.or.jp/at/2026/at260037.html
+- official | JPCERT/CC | 2026-12-10 | 注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (更新) | https://www.jpcert.or.jp/at/2026/at260036.html
+- official | JPCERT/CC | 2026-12-11 | 注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新) | https://www.jpcert.or.jp/at/2026/at260039.html
+- official | Japan Vulnerability Notes | 2026-09-02 | キーエンス製複数製品におけるXML外部エンティティ参照（XXE）の不適切な制限の脆弱性 | https://jvn.jp/vu/JVNVU98062224/
+- official | Japan Vulnerability Notes | 2026-10-20 | 複数のLenovo製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題 | https://jvn.jp/jp/JVN33436631/
+- official | Japan Vulnerability Notes | 2026-12-02 | Siemens製品に対するアップデート（2026年12月） | https://jvn.jp/vu/JVNVU94213869/
+- official | Japan Vulnerability Notes | 2026-12-03 | SHIRASAGIにおけるサーバサイドリクエストフォージェリの脆弱性 | https://jvn.jp/jp/JVN12986769/
+- official | Japan Vulnerability Notes | 2026-12-04 | TP-Link製Deco BE68におけるOSコマンドインジェクションの脆弱性 | https://jvn.jp/vu/JVNVU93684101/
+- official | Japan Vulnerability Notes | 2026-12-07 | 複数のセイコーエプソン製インクジェットプリンターにおけるNULLポインタ参照の脆弱性 | https://jvn.jp/vu/JVNVU97751833/
+- official | Japan Vulnerability Notes | 2026-12-07 | 会計帳簿・収支報告書等作成ソフトにおけるクロスサイトスクリプティングの脆弱性 | https://jvn.jp/jp/JVN63837644/
+- official | Japan Vulnerability Notes | 2026-12-08 | Tera Termにおける複数の脆弱性 | https://jvn.jp/jp/JVN95360045/
+- official | Japan Vulnerability Notes | 2026-12-08 | 日医標準レセプトソフトWebORCAオンプレ版における複数の脆弱性 | https://jvn.jp/jp/JVN41107759/
+- official | Japan Vulnerability Notes | 2026-12-09 | CISA ICS Advisory / ICS Medical Advisory（2026年12月08日） | https://jvn.jp/vu/JVNVU94133454/
+- official | Japan Vulnerability Notes | 2026-12-09 | orjsonにおける複数のヒープベースバッファオーバーフローの脆弱性 | https://jvn.jp/vu/JVNVU94173034/
+- official | Japan Vulnerability Notes | 2026-12-09 | Apache OpenOfficeのインストーラにおけるDLL読み込みに関する脆弱性 | https://jvn.jp/jp/JVN72414978/
+- official | Japan Vulnerability Notes | 2026-12-09 | PowerCMSにおけるOSコマンドインジェクションの脆弱性 | https://jvn.jp/jp/JVN47533099/
+- official | Japan Vulnerability Notes | 2026-12-10 | Apache HTTP Server 2.4における複数の脆弱性（2026年12月09日） | https://jvn.jp/vu/JVNVU94419353/
+- official | Japan Vulnerability Notes | 2026-12-10 | Stichting NLnet Labs製Unboundにおけるサービス運用妨害（DoS）につながる脆弱性 | https://jvn.jp/jp/JVN20337390/
+- official | Japan Vulnerability Notes | 2026-12-10 | キーエンス製VT STUDIOにおける複数の脆弱性 | https://jvn.jp/vu/JVNVU96566295/
+- official | Japan Vulnerability Notes | 2026-12-10 | キーエンス製KV STUDIOおよびKV REPLAY VIEWERにおける解放済みメモリ使用の脆弱性 | https://jvn.jp/vu/JVNVU90818181/
+- official | Japan Vulnerability Notes | 2026-12-11 | CISA ICS Advisory / ICS Medical Advisory（2026年12月10日） | https://jvn.jp/vu/JVNVU95366678/
+- official | Japan Vulnerability Notes | 2026-12-11 | GROWIにおける権限チェックの欠如の脆弱性 | https://jvn.jp/jp/JVN08613919/
+- official | Japan Vulnerability Notes | 2026-12-11 | 東芝テック製複合機における安全ではない初期設定の問題 | https://jvn.jp/vu/JVNVU95465400/
+- news | Krebs on Security | 2026-10-21 | Widespread PHP Flaw May Cause Many Site Outages Today | https://krebsonsecurity.com/2026/10/widespread-php-flaw-may-cause-many-site-outages-today/
+- news | Krebs on Security | 2026-11-03 | Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies | https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/
+- news | Krebs on Security | 2026-11-05 | Want to Rent an Internet Address at the White House? | https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/
+- news | Krebs on Security | 2026-11-10 | Microsoft Fixes Nearly 1,100 Security Vulnerabilities | https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/
+- news | Krebs on Security | 2026-11-11 | Who Runs the Ransomware Group Qilin? | https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/
+- news | Krebs on Security | 2026-11-18 | Attackers Used Optimizely to A/B Test Malware on Top Websites | https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/
+- news | Krebs on Security | 2026-11-21 | CTO of ‘RansomwareHelp’ Indicted for Wire Fraud | https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/
+- news | Krebs on Security | 2026-12-02 | Lawmakers Probe Data Security at ID Verification Firms | https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/
+- news | Krebs on Security | 2026-12-09 | Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day | https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/
+- news | Krebs on Security | 2026-12-11 | Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model | https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/
+- blog | Malwarebytes | 2026-12-03 | Android 17 update fixes flaws that require no user interaction | https://www.malwarebytes.com/blog/bugs/2026/12/android-17-update-fixes-flaws-that-require-no-user-interaction
+- blog | Malwarebytes | 2026-12-04 | Sex, drugs, and knives: Amazon cracks down on kids’ AI toys | https://www.malwarebytes.com/blog/ai/2026/12/sex-drugs-and-knives-amazon-cracks-down-on-kids-ai-toys
+- blog | Malwarebytes | 2026-12-04 | Extortion gang emails LifeStance patients a link to leaked data | https://www.malwarebytes.com/blog/data-breaches/2026/12/extortion-gang-emails-lifestance-patients-a-link-to-leaked-data
+- blog | Malwarebytes | 2026-12-07 | A week in security (November 30 – December 6) | https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-november-30-december-6
+- blog | Malwarebytes | 2026-12-07 | Hackers claim they leaked Liberty Mutual customers’ home photos | https://www.malwarebytes.com/blog/data-breaches/2026/12/hackers-claim-they-leaked-liberty-mutual-customers-home-photos
+- blog | Malwarebytes | 2026-12-07 | Your bank may have sent your SSN to Reddit and X | https://www.malwarebytes.com/blog/privacy/2026/12/your-bank-may-have-sent-your-ssn-to-reddit-and-x
+- blog | Malwarebytes | 2026-12-08 | DoorDash customer and driver details stolen in AI-assisted attack | https://www.malwarebytes.com/blog/data-breaches/2026/12/doordash-customers-and-drivers-details-stolen-in-ai-assisted-attack
+- blog | Malwarebytes | 2026-12-08 | UK’s under-16 social media ban: Which sites will it cover and will kids be safer? | https://www.malwarebytes.com/blog/privacy/2026/12/uks-under-16-social-media-ban-which-sites-will-it-cover-and-will-kids-be-safer
+- blog | Malwarebytes | 2026-12-08 | Update TeamViewer now to fix a 10-out-of-10 security flaw | https://www.malwarebytes.com/blog/bugs/2026/12/update-teamviewer-now-to-fix-a-10-out-of-10-security-flaw
+- blog | Malwarebytes | 2026-12-09 | Windows flaw could let attackers bypass sign-in. Update now | https://www.malwarebytes.com/blog/bugs/2026/12/update-windows-now-to-fix-a-flaw-that-lets-attackers-bypass-sign-in
+- blog | Malwarebytes | 2026-12-09 | Check this setting to stop your Hisense TV from sharing viewing data | https://www.malwarebytes.com/blog/privacy/2026/12/check-this-setting-to-stop-your-hisense-tv-from-sharing-viewing-data
+- blog | Malwarebytes | 2026-12-09 | Update Chrome to fix six critical vulnerabilities | https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-six-critical-vulnerabilities
+- blog | Malwarebytes | 2026-12-10 | New Mac malware hides your browser from you while hackers use it | https://www.malwarebytes.com/blog/threat-intel/2026/12/new-mac-malware-hides-your-browser-from-you-while-hackers-use-it
+- blog | Malwarebytes | 2026-12-10 | Malwarebytes earns PCMag Editors’ Choice, five Readers’ Choice wins, and a perfect AV-TEST score | https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-pcmag-editors-choice-five-readers-choice-wins-and-a-perfect-av-test-score
+- blog | Malwarebytes | 2026-12-10 | Lattice loader uses Deno to deliver RATs to Windows PCs | https://www.malwarebytes.com/blog/threat-intel/2026/12/lattice-loader-uses-deno-to-deliver-rats-to-windows-pcs
+- blog | Malwarebytes | 2026-12-10 | Anthropic reins in Claude as Microsoft urges Congress to head off AI doomsday | https://www.malwarebytes.com/blog/ai/2026/12/anthropic-reins-in-claude-as-microsoft-urges-congress-to-head-off-ai-doomsday
+- blog | Malwarebytes | 2026-12-10 | Malicious Chrome extension secretly redirects your bank transfer | https://www.malwarebytes.com/blog/threat-intel/2026/12/malicious-chrome-extension-secretly-redirects-your-bank-transfer-to-attackers
+- blog | Malwarebytes | 2026-12-10 | Cyberattacks hit unemployment systems in at least 17 US states | https://www.malwarebytes.com/blog/news/2026/12/cyberattacks-hit-unemployment-systems-in-at-least-17-us-states
+- blog | Malwarebytes | 2026-12-11 | Hackers reportedly breached two Pentagon networks | https://www.malwarebytes.com/blog/ai/2026/12/hackers-reportedly-breached-two-pentagon-networks
+- blog | Malwarebytes | 2026-12-11 | Nestlé confirms hackers accessed employee, consumer, and partner data | https://www.malwarebytes.com/blog/data-breaches/2026/12/nestle-confirms-hackers-access-employee-consumer-and-partner-data
+- institute | SANS Internet Storm Center | 2026-12-09 | ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th) | https://isc.sans.edu/diary/rss/33590
+- institute | SANS Internet Storm Center | 2026-12-09 | Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th) | https://isc.sans.edu/diary/rss/33594
+- institute | SANS Internet Storm Center | 2026-12-09 | NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th) | https://isc.sans.edu/diary/rss/33592
+- institute | SANS Internet Storm Center | 2026-12-10 | ISC Stormcast For Thursday, December 10th, 2026 https://isc.sans.edu/podcastdetail/10212, (Thu, Dec 10th) | https://isc.sans.edu/diary/rss/33598
+- institute | SANS Internet Storm Center | 2026-12-10 | NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th) | https://isc.sans.edu/diary/rss/33600
+- institute | SANS Internet Storm Center | 2026-12-11 | NemesiIIS Malware Upload, (Thu, Dec 10th) | https://isc.sans.edu/diary/rss/33602
+- institute | SANS Internet Storm Center | 2026-12-11 | ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th) | https://isc.sans.edu/diary/rss/33606
+- institute | SANS Internet Storm Center | 2026-12-11 | A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th) | https://isc.sans.edu/diary/rss/33608
+- institute | SANS Internet Storm Center | 2026-12-11 | The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th) | https://isc.sans.edu/diary/rss/33604
+- institute | SANS Internet Storm Center | 2026-12-11 | NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon "Green", (Fri, Dec 11th) | https://isc.sans.edu/diary/rss/33616
+- news | SecurityWeek | 2026-12-11 | Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw | https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/
+- news | SecurityWeek | 2026-12-11 | Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route | https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/
+- news | SecurityWeek | 2026-12-11 | Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability | https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/
+- news | SecurityWeek | 2026-12-11 | Avant Data Breach Impacts Close to 11 Million People | https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/
+- news | SecurityWeek | 2026-12-11 | Authorities Dismantle Chaos Ransomware Infrastructure | https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/
+- news | SecurityWeek | 2026-12-11 | GitHub Confirms Customer Data Stolen in May Cyberattack | https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/
+- news | SecurityWeek | 2026-12-11 | IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption | https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/
+- news | SecurityWeek | 2026-12-11 | Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time? | https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/
+- news | SecurityWeek | 2026-12-11 | In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban | https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/
+- news | SecurityWeek | 2026-12-12 | AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million | https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/
+- news | The Record | 2026-12-11 | Vulnerabilities in six countries’ immigration systems allow broad access to passports | https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare
+- news | The Record | 2026-12-11 | US Labor Department coordinating with states after cyberattacks on unemployment systems | https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident
+- news | The Record | 2026-12-11 | Think tank rejects idea of Cyber Force, saying it would ‘create new seams’ | https://therecord.media/nasem-report-rejects-idea-cyber-force
+- news | The Record | 2026-12-11 | Cyberattack on investment giant Principal bars millions from accessing retirement accounts | https://therecord.media/principal-investments-cyberattack-disruption-for-customers
+- news | The Record | 2026-12-11 | CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says | https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies

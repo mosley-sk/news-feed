@@ -1,0 +1,236 @@
+# opensource — 2026-12-13 (Tokyo) — 233 items
+# kind | source | published | title | link
+
+- news | 9to5Linux | 2026-12-08 | GNOME 51.2 Desktop Environment Improves Mutter Screen Capture Frame Rate | https://9to5linux.com/gnome-51-2-desktop-environment-improves-mutter-screen-capture-frame-rate
+- news | 9to5Linux | 2026-12-09 | You Can Now Upgrade Ubuntu 26.04 LTS to Ubuntu 26.10, Here’s How | https://9to5linux.com/you-can-now-upgrade-ubuntu-26-04-lts-to-ubuntu-26-10-heres-how
+- news | 9to5Linux | 2026-12-09 | PPSSPP 2.0 Open-Source PlayStation Portable Emulator Is Out as a Major Update | https://9to5linux.com/ppsspp-2-0-open-source-playstation-portable-emulator-is-out-as-a-major-update
+- news | 9to5Linux | 2026-12-09 | Zorin OS 18.2 Released with Linux Kernel 7.0, Based on Ubuntu 24.04 LTS | https://9to5linux.com/zorin-os-18-2-released-with-linux-kernel-7-0-based-on-ubuntu-24-04-lts
+- news | 9to5Linux | 2026-12-10 | KDE Gear 26.12 Software Suite Is Out with Many Improvements for KDE Apps | https://9to5linux.com/kde-gear-26-12-software-suite-is-out-with-many-improvements-for-kde-apps
+- news | 9to5Linux | 2026-12-10 | Mesa 26.3.2 Open-Source Graphics Stack Released with More Driver Fixes | https://9to5linux.com/mesa-26-3-2-open-source-graphics-stack-released-with-more-driver-fixes
+- news | 9to5Linux | 2026-12-11 | GStreamer 1.28.10 Adds H.263+ RTP Payloader and Depayloader in Rust | https://9to5linux.com/gstreamer-1-28-10-adds-h-263-rtp-payloader-and-depayloader-in-rust
+- news | 9to5Linux | 2026-12-11 | Debian-Based Grml 2026.12 Linux Distro for SysAdmins Is Out with Linux Kernel 7.3 | https://9to5linux.com/debian-based-grml-2026-12-linux-distro-for-sysadmins-is-out-with-linux-kernel-7-3
+- news | 9to5Linux | 2026-12-11 | KDE Frameworks 6.33 Is Out Now to Speed Up Icon Loading in All KDE Apps | https://9to5linux.com/kde-frameworks-6-33-is-out-now-to-speed-up-icon-loading-in-all-kde-apps
+- news | 9to5Linux | 2026-12-13 | 9to5Linux Weekly Roundup: December 13th, 2026 | https://9to5linux.com/9to5linux-weekly-roundup-december-13th-2026
+- official | Arch Linux | 2026-04-05 | iptables now defaults to the nft backend | https://archlinux.org/news/iptables-now-defaults-to-the-nft-backend/
+- official | Arch Linux | 2026-04-07 | kea >= 1:3.0.3-6 update requires manual intervention | https://archlinux.org/news/kea-1303-6-update-requires-manual-intervention/
+- official | Arch Linux | 2026-05-25 | Breaking changes for all users of `varnish`, which is renamed to `vinyl-cache` | https://archlinux.org/news/breaking-changes-for-all-users-of-varnish-which-is-renamed-to-vinyl-cache/
+- official | Arch Linux | 2026-06-04 | Arch Linux 2026 Leader Election Results | https://archlinux.org/news/arch-linux-2026-leader-election-results/
+- official | Arch Linux | 2026-06-12 | Active AUR malicious packages incident | https://archlinux.org/news/active-aur-malicious-packages-incident/
+- official | Arch Linux | 2026-07-21 | virtualbox-ext-vnc >= 7.2.12-2 requires manual intervention | https://archlinux.org/news/virtualbox-ext-vnc-7212-2-requires-manual-intervention/
+- official | Arch Linux | 2026-09-22 | Mkinitcpio >=42 requires manual intervention for TPM2-based unlocking of LUKS devices | https://archlinux.org/news/mkinitcpio-42-requires-manual-intervention-for-tpm2-based-unlocking-of-luks-devices/
+- official | Arch Linux | 2026-10-21 | Update to ca-certificates-mozilla ≥ 3.131.1-1 to prevent man-in-the-middle attacks | https://archlinux.org/news/update-to-ca-certificates-mozilla-31311-1-to-prevent-man-in-the-middle-attacks/
+- official | Arch Linux | 2026-10-21 | Update to php ≥ 8.5.12 and/or php-legacy ≥ 8.3.36 to prevent remote code execution | https://archlinux.org/news/update-to-php-8512-andor-php-legacy-8336-to-prevent-remote-code-execution/
+- official | Arch Linux | 2026-12-08 | Delays in onboarding | https://archlinux.org/news/delays-in-onboarding/
+- official | Debian News | 2026-07-11 | Updated Debian 12: 12.15 released | https://www.debian.org/News/2026/2026071102
+- official | Debian News | 2026-07-11 | Updated Debian 13: 13.6 released | https://www.debian.org/News/2026/20260711
+- official | Debian News | 2026-07-12 | Security support for Bookworm handed over to the LTS team | https://www.debian.org/News/2026/20260712
+- official | Debian News | 2026-08-07 | DebConf26 closes in Santa Fe and DebConf27 announced | https://www.debian.org/News/2026/20260807
+- official | Debian News | 2026-08-31 | Debian 11 Long Term Support reaches end-of-life | https://www.debian.org/News/2026/20260831
+- official | Debian News | 2026-09-12 | Updated Debian 13: 13.7 released | https://www.debian.org/News/2026/20260912
+- official | Debian News | 2026-11-21 | Updated Debian 13: 13.8 released | https://www.debian.org/News/2026/20261121
+- blog | Fedora Magazine | 2026-11-13 | Installing the official Claude Desktop Linux beta on Fedora Linux | https://fedoramagazine.org/installing-the-official-claude-desktop-linux-beta-on-fedora-linux/
+- blog | Fedora Magazine | 2026-11-16 | Dictate into any app on Fedora with TuxTalk | https://fedoramagazine.org/dictate-into-any-app-on-fedora-with-tuxtalk/
+- blog | Fedora Magazine | 2026-11-18 | Hacking Wordle: A New User's Guide to the Power of the Linux Terminal | https://fedoramagazine.org/hacking-wordle-a-new-users-guide-to-the-power-of-the-linux-terminal/
+- blog | Fedora Magazine | 2026-11-20 | Two FIDO2 Security Keys on Fedora Linux 45 | https://fedoramagazine.org/two-fido2-security-keys-on-fedora-linux-45/
+- blog | Fedora Magazine | 2026-11-20 | Fedora Linux 45 FIDO2 Lab Guide | https://fedoramagazine.org/fedora-linux-45-fido2-lab-guide/
+- blog | Fedora Magazine | 2026-11-25 | How a missing build flag made btop crash on Fedora with AMD GPUs | https://fedoramagazine.org/how-a-missing-build-flag-made-btop-crash-on-fedora-with-amd-gpus/
+- blog | Fedora Magazine | 2026-11-27 | Real-Time Jamming on Fedora: Low-Latency Electric Bass with SonoBus and PipeWire | https://fedoramagazine.org/real-time-jamming-on-fedora-low-latency-electric-bass-with-sonobus-and-pipewire/
+- blog | Fedora Magazine | 2026-11-30 | Run your first local AI model on Fedora with Ollama | https://fedoramagazine.org/run-local-ai-model-fedora-ollama/
+- blog | Fedora Magazine | 2026-12-09 | Building and testing a Windows app without leaving Fedora | https://fedoramagazine.org/building-and-testing-a-windows-app-without-leaving-fedora/
+- blog | Fedora Magazine | 2026-12-11 | Introducing ipacta: A Lightweight Python Certificate Authority for FreeIPA | https://fedoramagazine.org/introducing-ipacta-a-lightweight-python-certificate-authority-for-freeipa/
+- blog | Free Software Foundation | 2025-10-02 | FSF confirms Ian Kelling as its new president | http://www.fsf.org/news/2025-ian-kelling-becomes-board-president
+- blog | Free Software Foundation | 2025-10-04 | FSF turns forty with a groundbreaking new project and a new president | http://www.fsf.org/news/fsf-turns-forty-with-a-new-president-and-a-new-campaign
+- blog | Free Software Foundation | 2025-10-14 | FSF announces Librephone project | http://www.fsf.org/news/librephone-project
+- blog | Free Software Foundation | 2025-11-06 | Announcing the winners of the FSF40 Photo Contest | http://www.fsf.org/news/2025-photo-contest-winners
+- blog | Free Software Foundation | 2025-12-09 | Free Software Awards winners announced: Andy Wingo, Alx Sa, Govdirectory | http://www.fsf.org/news/2024-free-software-awards-winners
+- blog | Free Software Foundation | 2025-12-24 | Free Software Foundation receives historic private donations | http://www.fsf.org/news/free-software-foundation-receives-historic-private-donations
+- blog | Free Software Foundation | 2025-12-29 | Eko K. A. Owen joins the FSF board as the union staff pick | http://www.fsf.org/news/eko-k-a-owen-joins-the-fsf-board-as-the-union-staff-pick
+- blog | Free Software Foundation | 2026-02-24 | The FSF announces global call for FSF's LibreLocal 2026 meetups | http://www.fsf.org/news/librelocal-2026
+- blog | Free Software Foundation | 2026-03-10 | Job opportunity: Engineering and Certification Manager at the Free Software Foundation | http://www.fsf.org/news/2026-job-opportunity-fsf-engineering-and-certification-manager
+- blog | Free Software Foundation | 2026-05-22 | Forty-six free software meetups on six continents | http://www.fsf.org/news/2026-librelocal-meetup-update
+- blog | Free Software Foundation | 2026-06-19 | Statement regarding GNU Savannah security reports | http://www.fsf.org/news/statement-regarding-gnu-savannah-security-reports
+- blog | Free Software Foundation | 2026-08-07 | FSF publishes incident report on GNU Savannah vulnerabilities | http://www.fsf.org/news/fsf-publishes-incident-report-on-gnu-savannah-vulnerabilities
+- blog | Free Software Foundation | 2026-08-26 | Job opportunity: Systems Integration Administrator at the Free Software Foundation | http://www.fsf.org/news/2026-job-opportunity-fsf-systems-integration-administrator
+- blog | Free Software Foundation | 2026-09-14 | GNU Boot joins FSF fiscal sponsorship program | http://www.fsf.org/news/2026-gnu-boot-joins-fsf-fiscal-sponsorship-program
+- blog | Free Software Foundation | 2026-12-03 | FSF's 2026 Ethical Tech Giving Guide is out | http://www.fsf.org/news/2026-ethical-tech-giving-guide
+- news | It's FOSS | 2026-12-08 | Open Protocol Matrix Is Winning European Governments | https://feed.itsfoss.com/link/24361/17562327/matrix-winning-european-governments
+- news | It's FOSS | 2026-12-09 | KDE Plasma's Screenshot Tool Does More Than You Think | https://feed.itsfoss.com/link/24361/17566218/kde-screenshot-tool
+- news | It's FOSS | 2026-12-09 | What Is Local AI? A Linux User's Introduction to Running AI on Your Own Hardware | https://feed.itsfoss.com/link/24361/17566411/what-is-local-ai
+- news | It's FOSS | 2026-12-09 | Local AI Weekly #13: Your Data, Your Machine | https://feed.itsfoss.com/link/24361/17566544/local-ai-weekly-13
+- news | It's FOSS | 2026-12-10 | Proton's New Open Source Coding Agent Runs on Linux Too | https://feed.itsfoss.com/link/24361/17567108/proton-lumo-code-api-launch
+- news | It's FOSS | 2026-12-10 | FOSS Weekly #26.50: New MiniOS Review, Ashy and Velocitty Terminals, Local AI Series, Zorin OS 18.2 and More | https://feed.itsfoss.com/link/24361/17567211/foss-weekly-26-50
+- news | It's FOSS | 2026-12-10 | Quantum-resistant Tuta Drive is Finally Out of Closed Beta | https://feed.itsfoss.com/link/24361/17567210/tuta-drive-public-beta
+- news | It's FOSS | 2026-12-10 | Red Hat Fixed 1,000+ Hidden Java Flaws. The Rest Now Depends on Upstream | https://feed.itsfoss.com/link/24361/17567209/red-hat-lightwell-1000-java-vulnerabilities
+- news | It's FOSS | 2026-12-10 | A Year After Its Debut, Collabora Office for Desktop Has Enterprise Support | https://feed.itsfoss.com/link/24361/17567312/collabora-office-desktop-enterprise
+- news | It's FOSS | 2026-12-11 | SuperPoD OS: openEuler's Attempt to Treat a Rack of Servers as a Single Computer | https://feed.itsfoss.com/link/24361/17567858/superpod-os-openeuler
+- news | It's FOSS | 2026-12-11 | Maintainers Complaining That GitHub Sponsor Bug Took 100% of Their Donations | https://feed.itsfoss.com/link/24361/17567883/github-sponsors-one-time-donation-bug
+- news | It's FOSS | 2026-12-11 | Senior Engineer Quits Google Because It "Broke its Promise Not to Develop AI for Autonomous Weapons" | https://feed.itsfoss.com/link/24361/17567934/google-engineer-quits-over-ai-weapons
+- news | It's FOSS | 2026-12-12 | Break Free! 8 Open Source Smartwatches That Answer to You | https://feed.itsfoss.com/link/24361/17569000/open-source-smartwatches
+- news | It's FOSS | 2026-12-12 | French Organizations Are Chipping in to Build a Jira and Confluence Alternative | https://feed.itsfoss.com/link/24361/17569017/french-organizations-jira-confluence-alternative
+- news | It's FOSS | 2026-12-13 | The Most Overlooked Part of Linux Customization? Your Cursor | https://feed.itsfoss.com/link/24361/17569448/cursor-themes-linux
+- blog | KDE Blogs | 2026-10-31 | This Week in Plasma: An Avalanche of Performance Improvements and Bug Fixes | https://blogs.kde.org/2026/10/31/this-week-in-plasma-an-avalanche-of-performance-improvements-and-bug-fixes/
+- blog | KDE Blogs | 2026-11-01 | Introducing Kwi, a new KDE terminal emulator | https://blogs.kde.org/2026/11/01/introducing-kwi/
+- blog | KDE Blogs | 2026-11-01 | October 2026 in KDE Linux | https://blogs.kde.org/2026/11/01/october-2026-in-kde-linux/
+- blog | KDE Blogs | 2026-11-06 | This Week in Kwi: Liftoff | https://blogs.kde.org/2026/11/06/this-week-in-kwi-2026-w45/
+- blog | KDE Blogs | 2026-11-07 | This Week in Plasma: Widgets Widgets Widgets | https://blogs.kde.org/2026/11/07/this-week-in-plasma-widgets-widgets-widgets/
+- blog | KDE Blogs | 2026-11-08 | Dolphin gets a Columns view again | https://blogs.kde.org/2026/11/08/dolphin-gets-a-columns-view-again/
+- blog | KDE Blogs | 2026-11-09 | FOSSCOMM 2026: A postmortem | https://blogs.kde.org/2026/11/09/fosscomm-2026/
+- blog | KDE Blogs | 2026-11-13 | This Week in Kwi: Flight | https://blogs.kde.org/2026/11/13/this-week-in-kwi-2026-w46/
+- blog | KDE Blogs | 2026-11-14 | This Week in Plasma: XWayland On Demand | https://blogs.kde.org/2026/11/14/this-week-in-plasma-xwayland-on-demand/
+- blog | KDE Blogs | 2026-11-20 | This Week in Kwi: First release! | https://blogs.kde.org/2026/11/20/this-week-in-kwi-2026-w47/
+- blog | KDE Blogs | 2026-11-21 | This Week in Plasma: CJK Text Input and Performance | https://blogs.kde.org/2026/11/21/this-week-in-plasma-cjk-text-input-and-performance/
+- blog | KDE Blogs | 2026-11-27 | CI: clang-tidy, clazy and compiler warnings in your merge requests | https://blogs.kde.org/2026/11/27/ci-clang-tidy-clazy-and-compiler-warnings-in-your-merge-requests/
+- blog | KDE Blogs | 2026-11-28 | This Week in Plasma: Emoji On-Screen Keyboard | https://blogs.kde.org/2026/11/28/this-week-in-plasma-emoji-on-screen-keyboard/
+- blog | KDE Blogs | 2026-11-29 | Marknote 1.7 - The Editor Update | https://blogs.kde.org/2026/11/29/marknote-1.7-the-editor-update/
+- blog | KDE Blogs | 2026-12-01 | November 2026 in KDE Linux | https://blogs.kde.org/2026/12/01/november-2026-in-kde-linux/
+- blog | KDE Blogs | 2026-12-04 | This Week in Kwi: And we're back! | https://blogs.kde.org/2026/12/04/this-week-in-kwi-2026-w49/
+- blog | KDE Blogs | 2026-12-05 | This Week in Plasma: Rearrange-able System Tray Icons | https://blogs.kde.org/2026/12/05/this-week-in-plasma-rearrange-able-system-tray-icons/
+- blog | KDE Blogs | 2026-12-07 | Kwi v0.2.0 is out! | https://blogs.kde.org/2026/12/07/kwi-0.2.0/
+- blog | KDE Blogs | 2026-12-11 | This Week in Kwi: Splitting Image | https://blogs.kde.org/2026/12/11/this-week-in-kwi-2026-w50/
+- blog | KDE Blogs | 2026-12-12 | This Week in Plasma: Tiling Animations and a Better Time Zone Chooser Map | https://blogs.kde.org/2026/12/12/this-week-in-plasma-tiling-animations-and-a-better-time-zone-chooser-map/
+- news | LWN.net | 2026-12-07 | [$] A native API for Linux configuration: varlink + systemd | https://lwn.net/Articles/1107815/
+- news | LWN.net | 2026-12-08 | Security updates for Tuesday | https://lwn.net/Articles/1112286/
+- news | LWN.net | 2026-12-08 | Bluefin "Dakotaraptor" beta release | https://lwn.net/Articles/1112290/
+- news | LWN.net | 2026-12-08 | [$] Debian APT may obsolete some repository configurations in 2027 | https://lwn.net/Articles/1108845/
+- news | LWN.net | 2026-12-08 | Firefox 162.0 released | https://lwn.net/Articles/1112323/
+- news | LWN.net | 2026-12-09 | Security updates for Wednesday | https://lwn.net/Articles/1112672/
+- news | LWN.net | 2026-12-09 | [$] More debate around the hierarchical bandwidth server | https://lwn.net/Articles/1110599/
+- news | LWN.net | 2026-12-10 | [$] LWN.net Weekly Edition for December 10, 2026 | https://lwn.net/Articles/1111140/
+- news | LWN.net | 2026-12-10 | Security updates for Thursday | https://lwn.net/Articles/1112853/
+- news | LWN.net | 2026-12-10 | [$] Progress in the slow removal of high memory | https://lwn.net/Articles/1111617/
+- news | LWN.net | 2026-12-11 | Security updates for Friday | https://lwn.net/Articles/1113163/
+- news | LWN.net | 2026-12-11 | OpenWrt changes its security policy | https://lwn.net/Articles/1112900/
+- news | LWN.net | 2026-12-11 | A critical Home Assistant bug | https://lwn.net/Articles/1113166/
+- news | LWN.net | 2026-12-11 | [$] Better response time on heterogeneous systems | https://lwn.net/Articles/1112689/
+- news | LWN.net | 2026-12-11 | Fedora Elections open until January 7 | https://lwn.net/Articles/1113190/
+- news | Linux Magazine | 2026-10-07 | Office 365 Available for Testing on Linux via Bottles | http://www.linux-magazine.com/Online/News/Office-365-Available-for-Testing-on-Linux-via-Bottles
+- news | Linux Magazine | 2026-10-12 | DigitalOcean Ends Open Source Credits Program | http://www.linux-magazine.com/Online/News/DigitalOcean-Ends-Open-Source-Credits-Program
+- news | Linux Magazine | 2026-10-12 | openKylin 3.0 Released with Expanded AI Integration | http://www.linux-magazine.com/Online/News/openKylin-3.0-Released-with-Expanded-AI-Integration
+- news | Linux Magazine | 2026-10-15 | Is Linus Torvalds Vibe Coding? | http://www.linux-magazine.com/Online/News/Is-Linus-Torvalds-Vibe-Coding
+- news | Linux Magazine | 2026-10-20 | Linux Mint 27 Set for a Christmas Release | http://www.linux-magazine.com/Online/News/Linux-Mint-27-Set-for-a-Christmas-Release
+- news | Linux Magazine | 2026-10-22 | PwnEscape Poses VM Vulnerability | http://www.linux-magazine.com/Online/News/PwnEscape-Poses-VM-Vulnerability
+- news | Linux Magazine | 2026-10-23 | Bottlenecks Discovered by Meta Engineers Lead to Scalability Improvements | http://www.linux-magazine.com/Online/News/Bottlenecks-Discovered-by-Meta-Engineers-Lead-to-Scalability-Improvements
+- news | Linux Magazine | 2026-10-30 | r/opensource Bans AI-Assisted and AI-Related Projects | http://www.linux-magazine.com/Online/News/r-opensource-Bans-AI-Assisted-and-AI-Related-Projects
+- news | Linux Magazine | 2026-10-30 | Working Exploit for a Linux Kernel Flaw Made Public | http://www.linux-magazine.com/Online/News/Working-Exploit-for-a-Linux-Kernel-Flaw-Made-Public
+- news | Linux Magazine | 2026-11-03 | Linux 7.4 is "Much Healthier" Thanks to AI | http://www.linux-magazine.com/Online/News/Linux-7.4-is-Much-Healthier-Thanks-to-AI
+- news | Linux Magazine | 2026-11-05 | Fedora 45 Now Available | http://www.linux-magazine.com/Online/News/Fedora-45-Now-Available
+- news | Linux Magazine | 2026-11-11 | Epic Games Targets Linux for New Launcher | http://www.linux-magazine.com/Online/News/Epic-Games-Targets-Linux-for-New-Launcher
+- news | Linux Magazine | 2026-11-12 | New KORA Linux Distro to Harness the Power of Local AI | http://www.linux-magazine.com/Online/News/New-KORA-Linux-Distro-to-Harness-the-Power-of-Local-AI
+- news | Linux Magazine | 2026-11-18 | A Must See KDE Documentary | http://www.linux-magazine.com/Online/News/A-Must-See-KDE-Documentary
+- news | Linux Magazine | 2026-11-19 | System76 Announces the New Thelio Prime Desktop | http://www.linux-magazine.com/Online/News/System76-Announces-the-New-Thelio-Prime-Desktop
+- news | Linux Magazine | 2026-12-02 | What Does the "K" Stand for in KaOS Linux Now? | http://www.linux-magazine.com/Online/News/What-Does-the-K-Stand-for-in-KaOS-Linux-Now
+- news | Linux Magazine | 2026-12-02 | CachyOS Solves the Anti-Cheat Problem | http://www.linux-magazine.com/Online/News/CachyOS-Solves-the-Anti-Cheat-Problem
+- news | Linux Magazine | 2026-12-03 | Linux Mint 27 Beta Available for Testing | http://www.linux-magazine.com/Online/News/Linux-Mint-27-Beta-Available-for-Testing
+- news | Linux Magazine | 2026-12-04 | LaunchBox Launches for Linux | http://www.linux-magazine.com/Online/News/LaunchBox-Launches-for-Linux
+- news | Linux Magazine | 2026-12-09 | Linus Torvalds Informs Kernel Devs to Stop Coding Over Christmas | http://www.linux-magazine.com/Online/News/Linus-Torvalds-Informs-Kernel-Devs-to-Stop-Coding-Over-Christmas
+- official | Linux kernel releases | 2026-12-06 | 7.4-rc6: mainline | https://www.kernel.org/
+- news | OMG! Ubuntu! | 2026-11-30 | JetBrains IDEs now use GPU rendering by default on Wayland | https://www.omgubuntu.co.uk/2026/11/jetbrains-gpu-rendering-on-wayland
+- news | OMG! Ubuntu! | 2026-11-30 | Miracle-wm 0.12 now supports Compiz-style wobbly windows | https://www.omgubuntu.co.uk/2026/11/miracle-wm-adds-support-for-wobbly-windows
+- news | OMG! Ubuntu! | 2026-12-01 | NVIDIA RTX Spark laptops can now run Ubuntu (experimentally) | https://www.omgubuntu.co.uk/2026/12/ubuntu-nvidia-rtx-spark-laptops
+- news | OMG! Ubuntu! | 2026-12-01 | Linux App Release Roundup (November 2026) | https://www.omgubuntu.co.uk/2026/12/linux-app-release-roundup-november-2026
+- news | OMG! Ubuntu! | 2026-12-02 | Fortnite is finally playable on Linux (in beta) | https://www.omgubuntu.co.uk/2026/12/fortnite-for-linux-is-now-in-beta
+- news | OMG! Ubuntu! | 2026-12-03 | Snap store’s slop uploader returns under 8 new publisher names | https://www.omgubuntu.co.uk/2026/12/snap-slop-uploads-part-ii
+- news | OMG! Ubuntu! | 2026-12-04 | TideMail is a terminal email client that doesn’t feel like one | https://www.omgubuntu.co.uk/2026/12/tidemail-terminal-email-client
+- news | OMG! Ubuntu! | 2026-12-06 | Purism’s next Linux phone gets a major CPU upgrade | https://www.omgubuntu.co.uk/2026/12/purism-librem-5-v2-spacemit-k3-upgrade
+- news | OMG! Ubuntu! | 2026-12-06 | DeaDBeef 1.10.4 adds easy layout undo, cover art editing | https://www.omgubuntu.co.uk/2026/12/deadbeef-1104-update-album-artwork
+- news | OMG! Ubuntu! | 2026-12-07 | Raspberry Pi 5 now supports Suspend to RAM | https://www.omgubuntu.co.uk/2026/12/raspberry-pi-suspend-to-ram-preview
+- news | OMG! Ubuntu! | 2026-12-08 | Firefox 162 is out, fulfils a 13-year-old feature request | https://www.omgubuntu.co.uk/2026/12/firefox-162-released
+- news | OMG! Ubuntu! | 2026-12-08 | OpenShot 4.3 released with GPU accelerated video effects | https://www.omgubuntu.co.uk/2026/12/openshot-4-3-vulkan-gpu-acceleration
+- news | OMG! Ubuntu! | 2026-12-09 | Ubuntu 26.04 users can (finally) upgrade to 26.10 | https://www.omgubuntu.co.uk/2026/12/ubuntu-uprade-2604-to-2610-enabled
+- news | OMG! Ubuntu! | 2026-12-09 | How to upgrade to Ubuntu 26.10 from 26.04 | https://www.omgubuntu.co.uk/2026/12/upgrade-to-ubuntu-2610
+- news | OMG! Ubuntu! | 2026-12-09 | Zorin OS 18.2 released with new default browser | https://www.omgubuntu.co.uk/2026/12/zorin-os-18-2-released
+- news | OMG! Ubuntu! | 2026-12-10 | Ubuntu may swap GNOME Initial Setup for its own tool | https://www.omgubuntu.co.uk/2026/12/ubuntu-redesigned-welcome-screen
+- news | OMG! Ubuntu! | 2026-12-11 | LibreOffice keeps breaking download and donation records | https://www.omgubuntu.co.uk/2026/12/libreoffice-download-and-donation-records
+- news | OMG! Ubuntu! | 2026-12-13 | A Linux to-do app that syncs with Google Tasks (if you want to) | https://www.omgubuntu.co.uk/2026/12/gtasks-linux-google-tasks
+- blog | Open Source Initiative | 2026-11-10 | Open Source AI Salons: Shaping the OSAID, Together | https://opensource.org/blog/open-source-ai-salons-shaping-the-osaid-together
+- blog | Open Source Initiative | 2026-11-11 | Open Source AI Salons and What’s Next | https://opensource.org/blog/open-source-ai-salons-and-whats-next
+- blog | Open Source Initiative | 2026-11-23 | ATO 2026: The State of the Open Source Initiative | https://opensource.org/blog/ato-2026-the-state-of-the-open-source-initiative
+- blog | Open Source Initiative | 2026-11-24 | ATO 2026: Open Source Licensing 101 | https://opensource.org/blog/ato-2026-open-source-licensing-101
+- blog | Open Source Initiative | 2026-11-25 | ATO 2026: Sharing is caring – Open data for Open Source compliance | https://opensource.org/blog/ato-2026-sharing-is-caring-open-data-for-open-source-compliance
+- blog | Open Source Initiative | 2026-11-26 | ATO 2026: Is Open Source Dying? Short film and open discussion | https://opensource.org/blog/ato-2026-is-open-source-dying-short-film-and-open-discussion
+- blog | Open Source Initiative | 2026-11-30 | ATO 2026: The Latest on Public Policy and Open Source | https://opensource.org/blog/ato-2026-the-latest-on-public-policy-and-open-source
+- blog | Open Source Initiative | 2026-12-01 | ATO 2026: The State of Open Source AI | https://opensource.org/blog/ato-2026-the-state-of-open-source-ai
+- blog | Open Source Initiative | 2026-12-02 | ATO 2026: The OSI Must Do More When It Comes To Open Source Education and Advocacy | https://opensource.org/blog/ato-2026-the-osi-must-do-more-when-it-comes-to-open-source-education-and-advocacy
+- blog | Open Source Initiative | 2026-12-02 | Evolving How OSI Is Supervised – an Update from the Board Governance WG | https://opensource.org/blog/evolving-how-osi-is-supervised-an-update-from-the-board-governance-wg
+- news | Phoronix | 2026-12-10 | RADV Driver Now In Good Shape For Compute Queues On GCN 1.0 GPUs | https://www.phoronix.com/news/RADV-GFX6-Compute-Queues
+- news | Phoronix | 2026-12-10 | Linux 7.5 To Land More Patches For Speeding Up The Kernel Build Process | https://www.phoronix.com/news/Linux-7.5-Faster-Builds
+- news | Phoronix | 2026-12-10 | Red Hat & IBM Report Finding More Than 1,000 Novel Vulnerabilities With AI | https://www.phoronix.com/news/Red-Hat-1K-Plus-Vulnerabilities
+- news | Phoronix | 2026-12-10 | AMD EPYC 9996 & EPYC 9686F 1P Performance Benchmarks | https://www.phoronix.com/review/amd-epyc-venice-1p
+- news | Phoronix | 2026-12-10 | Linux 7.5 To Treat Intel GPU D Series "Crescent Island" Driver Support As Stable | https://www.phoronix.com/news/Linux-7.5-Intel-CRI-Stable
+- news | Phoronix | 2026-12-10 | Linux DRM Kernel Boot Logger Client Being Improved In Linux 7.5 | https://www.phoronix.com/news/Linux-7.5-Better-DRM-Log
+- news | Phoronix | 2026-12-10 | Linux 7.5 To Introduce Initial Support For Apple M4 Pro/Max, M5 MacBook Air/Pro | https://www.phoronix.com/news/Linux-7.5-Apple-DT-M4-M5
+- news | Phoronix | 2026-12-10 | AMD Begins Bringing Up New "NVE" Neural Video Engine Under Linux For RDNA5 GPUs | https://www.phoronix.com/news/AMDGPU-Linux-Enabling-NVE
+- news | Phoronix | 2026-12-11 | Godot 4.8 Continues Advancing This Leading Open-Source Game Engine | https://www.phoronix.com/news/Godot-4.8-Released
+- news | Phoronix | 2026-12-11 | Servo 0.9 Brings Nearly 600 Commits, Now Able To Load Google Docs | https://www.phoronix.com/news/Servo-0.9-Released
+- news | Phoronix | 2026-12-11 | Linux 7.5 Bringing Support For The UltraRISC DP1000 Milk-V Titan Board | https://www.phoronix.com/news/Linux-7.5-RISC-V-Device-Trees
+- news | Phoronix | 2026-12-11 | AI Agent Skills Submitted For Linux 7.5 | https://www.phoronix.com/news/AI-Agent-Skills-For-Linux-7.5
+- news | Phoronix | 2026-12-11 | Systemd Tightens Rules So Machines Cannot Hijack Or Shadow Names In Global DNS Namespace | https://www.phoronix.com/news/systemd-263-rc3
+- news | Phoronix | 2026-12-11 | Intel LPMD 0.1.1 Released With New Per-Process CPU Affinity Feature, Nova Lake | https://www.phoronix.com/news/Intel-LPMD-0.1.1
+- news | Phoronix | 2026-12-11 | Linux Kernel I/O Performance Improvements Stand Out For 2026 | https://www.phoronix.com/review/linux-io-2026
+- news | Phoronix | 2026-12-11 | AMD's MOAT Is Using AI Agents To Port NVIDIA CUDA Programs To ROCm/HIP | https://www.phoronix.com/news/AMD-MOAT-AI-Porting-CUDA-Code
+- news | Phoronix | 2026-12-11 | KDE Frameworks 6.33 Released With Numerous Additions | https://www.phoronix.com/news/KDE-Frameworks-6.33
+- news | Phoronix | 2026-12-11 | Linus Torvalds Calls For Size Limit On Insane, Silly & Garbage File/Directory Names | https://www.phoronix.com/news/Torvalds-File-Length-Limit
+- news | Phoronix | 2026-12-11 | Intel Announces Open-Source Texture Set Neural Compression "TSNC" | https://www.phoronix.com/news/Intel-Texture-Set-Neural-TSNC
+- news | Phoronix | 2026-12-11 | Wine 12.0-rc2 Released With 29 Fixes For The Week | https://www.phoronix.com/news/Wine-12.0-rc2
+- news | Phoronix | 2026-12-11 | Vulkan 1.4.371 Released With Three New NVIDIA Extensions & New Mesa Doraji Driver ID | https://www.phoronix.com/news/Vulkan-1.4.371
+- news | Phoronix | 2026-12-12 | Canonical Working To Bring Post-Quantum Cryptography To Ubuntu 24.04 LTS | https://www.phoronix.com/news/Ubuntu-24.04-LTS-PQC-Preview
+- news | Phoronix | 2026-12-12 | Microsoft Releases WSL 3.1 With Many Bug Fixes, Improvements | https://www.phoronix.com/news/Windows-WSL-3.1-Released
+- news | Phoronix | 2026-12-12 | KDE Plasma 6.9 Enabling Automatic Screen Brightness By Default, New Optimizations | https://www.phoronix.com/news/Plasma-6.9-Auto-Screen-Bright
+- news | Phoronix | 2026-12-12 | MidnightBSD 4.1 Released With Built-In Age Verification, Package Age Restrictions | https://www.phoronix.com/news/MidnightBSD-4.1
+- news | Phoronix | 2026-12-12 | Bcachefs Now "100% Rust" With Conversion Complete From C | https://www.phoronix.com/news/Bcachefs-100p-Rust
+- news | Phoronix | 2026-12-12 | Linux 7.4-rc7 To Fix An LLC Scheduling Performance Regression | https://www.phoronix.com/news/Linux-7.4-rc7-Sched-Perf-Fix
+- news | Phoronix | 2026-12-13 | Open-Source Nouveau Driver Seeing NVIDIA GV11B Support With Linux 7.5 | https://www.phoronix.com/news/Nouveau-Linux-7.5-GV11B
+- news | Phoronix | 2026-12-13 | xf86-input X.Org Drivers See First New Releases In Years | https://www.phoronix.com/news/xf86-input-2026-updates
+- news | Phoronix | 2026-12-13 | AMD's FastFlowLM 1.0.16 Brings OGA-HIPEP To Linux For GPU Acceleration | https://www.phoronix.com/news/AMD-FastFlowLM-1.0.16
+- news | Phoronix | 2026-12-13 | RADV Driver Lands Another Minor Ray-Tracing Optimization For Mesa 27.0 | https://www.phoronix.com/news/RADV-Minor-RT-Mesa-27.0
+- news | Phoronix | 2026-12-13 | Experimental ReFS Linux Driver Adds Initial Write Support | https://www.phoronix.com/news/Experimental-ReFS-Write-Linux
+- blog | Planet GNOME | 2026-11-01 | GIMP: GIMP 3.2.8 Released | https://www.gimp.org/news/2026/11/02/gimp-3-2-8-released/
+- blog | Planet GNOME | 2026-11-04 | Daniel García Moreno: I Know Kung Fu | https://danigm.net/i-know-kung-fu.html
+- blog | Planet GNOME | 2026-11-06 | Philipp Sauberzweig: Fellowship Update, 2026-11-06 | https://blogs.gnome.org/psauberz/2026/11/06/fellowship-update-2026-11-06/
+- blog | Planet GNOME | 2026-11-07 | Luis Villa: "What ride?": where libre software could go after LLMs | https://lu.is/2026/11/what-ride-specifically/
+- blog | Planet GNOME | 2026-11-09 | Luis Villa: How San Francisco's Republican voters voted on November 3, 2026 | https://lu.is/2026/11/sf-gop-voters/
+- blog | Planet GNOME | 2026-11-09 | Peter Eisenmann: Fellowship Report October 2026 (Lothlórien) | https://blogs.gnome.org/p3732/fellowship-report-october-2026-lothlorien/
+- blog | Planet GNOME | 2026-11-10 | Justin Wheeler: Copr, explained: the sandbox where Fedora packaging starts | https://jwheel.org/blog/2026/11/fedora-copr-intro/
+- blog | Planet GNOME | 2026-11-13 | This Week in GNOME: #274 Fancy Statistics | https://thisweek.gnome.org/posts/2026/11/twig-274/
+- blog | Planet GNOME | 2026-11-15 | GIMP: Improved Graphical User Interface testing | https://www.gimp.org/news/2026/11/16/gimp-ui-tests/
+- blog | Planet GNOME | 2026-11-16 | Sam Thursfield: 16th November 2026 | https://samthursfield.wordpress.com/2026/11/16/16th-november-2026/
+- blog | Planet GNOME | 2026-11-18 | Hylke Bons: Icon for Liferea | https://planetpeanut.studio/post/2026/11/18/liferea
+- blog | Planet GNOME | 2026-11-18 | GNOME Foundation News: Let’s Build the Future of GNOME Together | https://blogs.gnome.org/foundation/2026/11/18/lets-build-the-future-of-gnome-together/
+- blog | Planet GNOME | 2026-11-20 | Ignacio Casal Quinteiro: Mecalin is now Teclas | https://blogs.gnome.org/nacho/2026/11/20/mecalin-is-now-teclas/
+- blog | Planet GNOME | 2026-11-20 | This Week in GNOME: #275 Grand Theft Auto-Paste | https://thisweek.gnome.org/posts/2026/11/twig-275/
+- blog | Planet GNOME | 2026-11-20 | Matthias Klumpp: Changes on freedesktop.org! | https://blog.tenstral.net/2026/11/new-fdo-website.html
+- blog | Planet GNOME | 2026-11-20 | Miguel de Icaza: What Maintaining SwiftTerm Taught Me About AI Contributions | https://tirania.org/blog/archive/2026/Nov-20.html
+- blog | Planet GNOME | 2026-11-21 | Ignacio Casal Quinteiro: Mundi | https://blogs.gnome.org/nacho/2026/11/21/mundi/
+- blog | Planet GNOME | 2026-11-21 | Jussi Pakkanen: Welcome to Soviet Union 2.0, comrade | https://nibblestew.blogspot.com/2026/11/welcome-to-soviet-union-20-comrade.html
+- blog | Planet GNOME | 2026-11-22 | Michael Hill: Copyright as a labour right | https://blogs.gnome.org/mdhill/2026/11/22/copyright-as-a-labour-right/
+- blog | Planet GNOME | 2026-11-22 | Ignacio Casal Quinteiro: Rascacielos and Fastmath | https://blogs.gnome.org/nacho/2026/11/22/rascacielos-and-fastmath/
+- blog | Planet GNOME | 2026-11-24 | Juan Pablo Ugarte: Cambalache Sponsor | https://blogs.gnome.org/xjuan/2026/11/24/cambalache-sponsor/
+- blog | Planet GNOME | 2026-11-24 | Zelda Ahmed: LLMs Are A Threat To Our Communities | https://zeldathewitch.page/posts/llms-and-the-community/
+- blog | Planet GNOME | 2026-11-25 | Mario Sanchez Prada: Igalia and WebKit: status update and plans (2026) | https://mariospr.org/2026/11/25/igalia-and-webkit-status-update-and-plans-2026/
+- blog | Planet GNOME | 2026-11-26 | Jakub Steiner: Wild Horse Nine | https://blog.jimmac.eu/posts/wild-horse-nine/
+- blog | Planet GNOME | 2026-11-26 | Bastien Nocera: bluez news 2026 | https://www.hadess.net/2026/11/bluez-news-2026.html
+- blog | Planet GNOME | 2026-11-26 | Andy Wingo: the incredible lightness of not being | https://wingolog.org/archives/2026/11/26/the-incredible-lightness-of-not-being
+- blog | Planet GNOME | 2026-11-27 | This Week in GNOME: #276 Enhanced Lifelines | https://thisweek.gnome.org/posts/2026/11/twig-276/
+- blog | Planet GNOME | 2026-11-28 | Thibault Martin: I realized that An email, calendar, and contacts all-in-one engine is exciting, actually | https://ergaster.org/thoughts/pimalaya-first-stable-release/
+- blog | Planet GNOME | 2026-11-28 | GIMP: Development Update - Shape Tool | https://www.gimp.org/news/2026/11/29/dev-update-shape-tool/
+- blog | Planet GNOME | 2026-11-30 | Michael Meeks: 2026-11-30 Monday | https://meeksfamily.uk/~michael/blog/2026-11-30.html
+- blog | Planet GNOME | 2026-12-01 | Thibault Martin: I realized that Multimodal embed models are what AI should be about | https://ergaster.org/thoughts/multimodal-embed-models/
+- blog | Planet GNOME | 2026-12-03 | Thibault Martin: I realized that Mitos looks like an appealing successor to Helix | https://ergaster.org/thoughts/mitos-helix-successor/
+- blog | Planet GNOME | 2026-12-03 | Thibault Saunier: GStreamer 2.0 at the GStreamer Conference 2026 | https://blog.thibaultsaunier.com/2026/12/gstreamer-2-0-at-the-gstreamer-conference-2026/
+- blog | Planet GNOME | 2026-12-03 | Colin Walters: AI is not me | https://blog.verbum.org/2026/12/03/ai-is-not-me/
+- blog | Planet GNOME | 2026-12-03 | Christian Schaller: Fixing my IKEA kitchen faucet with AI and PrusaCore One | https://blogs.gnome.org/uraeus/2026/12/03/fixing-my-ikea-kitchen-faucet-with-ai-and-prusacore-one/
+- blog | Planet GNOME | 2026-12-03 | Michael Meeks: 2026-12-03 Thursday | https://meeksfamily.uk/~michael/blog/2026-12-03.html
+- blog | Planet GNOME | 2026-12-03 | Peter Hutterer: libinput and button click lock support | http://who-t.blogspot.com/2026/12/libinput-and-button-click-lock-support.html
+- blog | Planet GNOME | 2026-12-04 | Peter Hutterer: libinput and new limits for multifinger tap-and-drag | http://who-t.blogspot.com/2026/12/libinput-and-new-limits-for-multifinger.html
+- blog | Planet GNOME | 2026-12-04 | Thibault Martin: TIL that WireGuard v2 is in the works | https://ergaster.org/til/wireguard-v2/
+- blog | Planet GNOME | 2026-12-04 | Felipe Borges: The GNOME Foundation is sponsoring an Outreachy intern for December 2026! | https://blogs.gnome.org/feborges/outreachy-dec-2026-with-gnome/
+- blog | Software Freedom Conservancy | 2026-01-26 | Interview with Tracy Homer about Software Freedom and Maker Spaces | https://sfconservancy.org/blog/2026/jan/26/interview-with-tracy-homer-about-software-freedom/
+- blog | Software Freedom Conservancy | 2026-03-04 | SCOTUS Declines to Hear LLM -Backed AI Case Regarding Copyright | https://sfconservancy.org/blog/2026/mar/04/scotus-deny-cert-dc-circuit-thaler-appeal-llm-ai/
+- blog | Software Freedom Conservancy | 2026-04-02 | What the FCC router ban means for FOSS | https://sfconservancy.org/blog/2026/apr/02/fcc-router-ban/
+- blog | Software Freedom Conservancy | 2026-04-15 | Eternal November — this new influx of users may be better than the last one | https://sfconservancy.org/blog/2026/apr/15/eternal-november-generative-ai-llm/
+- blog | Software Freedom Conservancy | 2026-04-16 | AGPLv3§7¶4 Empowers Users to Thwart Badgeware | https://sfconservancy.org/blog/2026/apr/16/badgeware-onlyoffice-nextcloud-affero-gpl/
+- blog | Software Freedom Conservancy | 2026-05-17 | Dealing with Incomplete Copyleft Source That Doesn't Correspond | https://sfconservancy.org/blog/2026/may/17/incomplete-corresponding-source-code-copyleft-agpl/
+- blog | Software Freedom Conservancy | 2026-06-02 | Ethical and Moral Considerations in Proprietary Software Usage | https://sfconservancy.org/blog/2026/jun/02/ethical-use-proprietary-develop-free-software-foss/
+- blog | Software Freedom Conservancy | 2026-07-03 | GitHub & other LLM-gen-AI Companies Urge You to Misdirect California Legislature on FOSS Licensing! | https://sfconservancy.org/blog/2026/jul/03/github-gen-ai-california-22757-ok-for-foss-license/
+- blog | Software Freedom Conservancy | 2026-08-12 | My Introductory Comments for Mark Wielaard's 2026 Distinguished Service Award in Software Freedom | https://sfconservancy.org/blog/2026/aug/12/bkuhn-introductory-comments-mjw-award/
+- blog | Software Freedom Conservancy | 2026-11-05 | My Keynote at SeaGL and LLM-gen-AI-assisted Reverse Engineering | https://sfconservancy.org/blog/2026/nov/05/foss-in-the-age-of-llm-gen-ai-assisted-reverse-eng/

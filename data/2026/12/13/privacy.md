@@ -1,0 +1,208 @@
+# privacy — 2026-12-13 (Tokyo) — 205 items
+# kind | source | published | title | link
+
+- blog | Brave | 2026-09-03 | What a pizza-ordering hackathon reveals about connecting AI agents to the Web | https://brave.com/blog/alphasignal-hackathon/
+- blog | Brave | 2026-10-15 | Another Brave User-First AI Win: Leo adds End-to-end Encryption, Oblivious HTTP, and Verifiable Confidential Computing | https://brave.com/blog/browser-ai-e2ee/
+- blog | Brave | 2026-11-11 | How Google’s anti-scraping move became our problem (and how we solved it in a user-first way) | https://brave.com/blog/google-goto-anti-scraping/
+- blog | Brave | 2026-11-12 | The Brave Search API now accepts agentic payments via the x402 protocol | https://brave.com/blog/search-api-agentic-payments/
+- blog | Brave | 2026-11-12 | Brave removes tracking metadata from Instagram and Facebook photos | https://brave.com/privacy-updates/40-remove-tracking-metadata/
+- blog | Brave | 2026-11-16 | Brave Mini Games: Daily challenges and monthly prizes with Fanon make browsing more fun | https://brave.com/blog/brave-mini-games/
+- blog | Brave | 2026-12-01 | Brave Joins Forces with The Giving Block, The ALS Association, and The Roost to Champion Crypto for Good This Giving Tuesday | https://brave.com/blog/crypto-for-good-giving-tuesday/
+- blog | Brave | 2026-12-02 | Every search API is the best… when the answers are known | https://brave.com/blog/search-api-benchmarks/
+- blog | Brave | 2026-12-03 | Brave now gives you 20 free email aliases | https://brave.com/privacy-updates/41-email-aliases-limit-bump/
+- blog | Brave | 2026-12-07 | Brave Search now offers new sites with no-AI, Safe Search, and school-safe defaults, giving schools and families better control over their AI experience | https://brave.com/blog/search-subdomains/
+- blog | Ente | 2026-01-01 | GPT is my friend | https://ente.com/blog/r/gpt-is-my-friend/
+- blog | Ente | 2026-02-06 | Ente Photos' Biggest Update Ever | https://ente.com/blog/likes-comments-admin-settings-ente-photos-biggest-update/
+- blog | Ente | 2026-02-09 | More social, less media | https://ente.com/blog/r/social-media/
+- blog | Ente | 2026-02-20 | Ente Locker | https://ente.com/blog/locker/
+- blog | Ente | 2026-02-26 | paste.ente.com - Private E2EE Pastebin by Ente | https://ente.com/blog/ente-paste/
+- blog | Ente | 2026-03-02 | Ensu - Ente's Local LLM app | https://ente.com/blog/ensu/
+- blog | Ente | 2026-03-13 | New in Ente Photos: Offline Gallery, Better Sharing, ML Improvements, and More | https://ente.com/blog/offline-gallery-faster-ml-family-feed-and-more/
+- blog | Ente | 2026-03-25 | ente.com | https://ente.com/blog/ente-dot-com/
+- blog | Ente | 2026-04-02 | Building Ente's Design System | https://ente.com/blog/ente-design-system/
+- blog | Ente | 2026-04-03 | Our Rust crypto was reviewed. The real find was the auditor. | https://ente.com/blog/rust-crypto-audit/
+- blog | Ente | 2026-04-06 | Hackathon #2 | https://ente.com/blog/ente-hackathon-2026-april/
+- blog | Ente | 2026-04-09 | Memories are meant to be shared | https://ente.com/blog/memory-lane-sharing-link/
+- blog | Ente | 2026-05-13 | Another step toward Ente Photos as your Android gallery | https://ente.com/blog/android-gallery/
+- blog | Ente | 2026-05-13 | Locker is easier to reach when it matters | https://ente.com/blog/locker-offline-sharing-web/
+- blog | Ente | 2026-05-16 | 8000+ people went to /404 in 72 hours. why? | https://ente.com/blog/ducky-dash-404/
+- blog | Ente | 2026-05-25 | How Shamir's Secret Sharing Works | https://ente.com/blog/how-shamirs-secret-sharing-works/
+- blog | Ente | 2026-05-25 | Introducing Legacy Kit | https://ente.com/blog/legacy-kit/
+- blog | Ente | 2026-05-27 | Ensu continues | https://ente.com/blog/ensu-continues/
+- blog | Ente | 2026-06-01 | Accidentally dropped a Paste link into a group chat | https://ente.com/blog/paste-password-protection/
+- blog | Ente | 2026-06-24 | ente-io/ente is now ente/ente | https://ente.com/blog/ente-ente/
+- blog | Ente | 2026-07-01 | Ente's business metrics are open now | https://ente.com/blog/open/
+- blog | Ente | 2026-07-31 | Crafting the best photos app | https://ente.com/blog/crafting-the-best-photos-app/
+- blog | Ente | 2026-08-18 | First steps to post-quantum | https://ente.com/blog/first-steps-to-post-quantum/
+- blog | Ente | 2026-08-19 | Leave Me Alone - A new friend | https://ente.com/blog/leave-me-alone-friend/
+- blog | Ente | 2026-08-24 | Why Ente QR? | https://ente.com/blog/qr/
+- blog | Ente | 2026-09-08 | All AI is not the same | https://ente.com/blog/all-ai-is-not-the-same/
+- blog | Ente | 2026-09-08 | Of Faceprints & Photo Apps | https://ente.com/blog/of-faceprints-and-photo-apps/
+- blog | Ente | 2026-09-09 | Ente Photos, for the whole flock | https://ente.com/blog/ente-photos-for-everyone/
+- blog | Ente | 2026-09-09 | Introducing Library Sharing | https://ente.com/blog/library-sharing/
+- blog | Ente | 2026-09-09 | Ente's ML is now faster | https://ente.com/blog/ml-on-gpu/
+- blog | Ente | 2026-09-10 | Obscura VPN is now a friend | https://ente.com/blog/obscura-friends/
+- blog | Ente | 2026-09-16 | Your paper documents belong in Locker too | https://ente.com/blog/locker-document-scanner/
+- blog | Ente | 2026-10-08 | RAG, Knowledge Packs and Your Notes | https://ente.com/blog/rag-knowledge-packs-your-notes/
+- blog | Ente | 2026-10-13 | Howdy Addy! | https://ente.com/blog/addy-io-friend/
+- blog | Ente | 2026-10-28 | A fresh look for Ente Photos | https://ente.com/blog/ente-photos-gallery-and-editor-update/
+- blog | Ente | 2026-10-28 | Introducing the new Ente CLI | https://ente.com/blog/new-ente-cli/
+- blog | Ente | 2026-11-21 | We built a world for our stargazers | https://ente.com/blog/ente-world/
+- blog | Ente | 2026-11-30 | Trail of Bits reviews Ente's security | https://ente.com/blog/trail-of-bits-review/
+- blog | Ente | 2026-12-07 | Desktop v2 is here, and here's how it came together | https://ente.com/blog/photos-desktop-v2/
+- blog | Ente | 2026-12-08 | How we designed Ente Rewind 2026 | https://ente.com/blog/designing-rewind-2026/
+- blog | F-Droid | 2026-07-09 | Android Developer Vindication | https://f-droid.org/en/2026/07/09/twif.html
+- blog | F-Droid | 2026-07-16 | The last alpha of 2.0? | https://f-droid.org/en/2026/07/16/twif.html
+- blog | F-Droid | 2026-07-24 | Feeling this connected | https://f-droid.org/en/2026/07/24/twif.html
+- blog | F-Droid | 2026-07-31 | Mid-summer app-stravaganza | https://f-droid.org/en/2026/07/31/twif.html
+- blog | F-Droid | 2026-08-07 | Dry season? Apps are pouring | https://f-droid.org/en/2026/08/07/twif.html
+- blog | F-Droid | 2026-08-14 | It takes two, to update | https://f-droid.org/en/2026/08/14/twif.html
+- blog | F-Droid | 2026-08-31 | F-Droid goes FrOSCon | https://f-droid.org/en/2026/08/31/fdroid-first-froscon-2026.html
+- blog | F-Droid | 2026-09-01 | Searching complexity and Taler update | https://f-droid.org/en/2026/09/01/twif.html
+- blog | F-Droid | 2026-09-11 | Routing you to FLOSS | https://f-droid.org/en/2026/09/11/twif.html
+- blog | F-Droid | 2026-09-18 | There's always a path | https://f-droid.org/en/2026/09/18/twif.html
+- blog | F-Droid | 2026-09-24 | F-Droid 2.0: A New Chapter for Android Freedom | https://f-droid.org/en/2026/09/24/f-droid-2.0-a-new-chapter-for-android-freedom.html
+- blog | F-Droid | 2026-10-02 | Taking F-Droid to IndiaFOSS | https://f-droid.org/en/2026/10/02/fdroid-first-indiafoss-2026.html
+- blog | F-Droid | 2026-10-16 | Steady pace | https://f-droid.org/en/2026/10/16/twif.html
+- blog | F-Droid | 2026-10-25 | Pumpkin flavored news | https://f-droid.org/en/2026/10/25/twif.html
+- blog | F-Droid | 2026-11-02 | Weekly deja-vus | https://f-droid.org/en/2026/11/02/twif.html
+- blog | F-Droid | 2026-11-09 | Hitting 5K, again | https://f-droid.org/en/2026/11/09/twif.html
+- blog | F-Droid | 2026-11-16 | Two point oh! | https://f-droid.org/en/2026/11/16/twif.html
+- blog | F-Droid | 2026-11-24 | Small batch cleanup | https://f-droid.org/en/2026/11/24/twif.html
+- blog | F-Droid | 2026-12-01 | fdroid dot link | https://f-droid.org/en/2026/12/01/twif.html
+- blog | F-Droid | 2026-12-03 | F-Droid at Droidcon Uganda 2026 | https://f-droid.org/en/2026/12/03/fdroid-at-droidcon-uganda.html
+- official | GrapheneOS releases | 2026-09-07 | 2026090700 | https://grapheneos.org/releases#2026090700
+- official | GrapheneOS releases | 2026-09-10 | 2026091000 | https://grapheneos.org/releases#2026091000
+- official | GrapheneOS releases | 2026-09-17 | 2026091700 | https://grapheneos.org/releases#2026091700
+- official | GrapheneOS releases | 2026-09-19 | 2026091900 | https://grapheneos.org/releases#2026091900
+- official | GrapheneOS releases | 2026-09-25 | 2026092500 | https://grapheneos.org/releases#2026092500
+- official | GrapheneOS releases | 2026-10-02 | 2026100200 | https://grapheneos.org/releases#2026100200
+- official | GrapheneOS releases | 2026-10-06 | 2026100600 | https://grapheneos.org/releases#2026100600
+- official | GrapheneOS releases | 2026-10-16 | 2026101600 | https://grapheneos.org/releases#2026101600
+- official | GrapheneOS releases | 2026-10-21 | 2026102100 | https://grapheneos.org/releases#2026102100
+- official | GrapheneOS releases | 2026-11-01 | 2026110100 | https://grapheneos.org/releases#2026110100
+- official | GrapheneOS releases | 2026-11-02 | 2026110200 | https://grapheneos.org/releases#2026110200
+- official | GrapheneOS releases | 2026-11-07 | 2026110700 | https://grapheneos.org/releases#2026110700
+- official | GrapheneOS releases | 2026-11-08 | 2026110800 | https://grapheneos.org/releases#2026110800
+- official | GrapheneOS releases | 2026-11-13 | 2026111300 | https://grapheneos.org/releases#2026111300
+- official | GrapheneOS releases | 2026-11-18 | 2026111800 | https://grapheneos.org/releases#2026111800
+- official | GrapheneOS releases | 2026-11-27 | 2026112700 | https://grapheneos.org/releases#2026112700
+- official | GrapheneOS releases | 2026-11-30 | 2026113000 | https://grapheneos.org/releases#2026113000
+- official | GrapheneOS releases | 2026-12-04 | 2026120400 | https://grapheneos.org/releases#2026120400
+- official | GrapheneOS releases | 2026-12-06 | 2026120600 | https://grapheneos.org/releases#2026120600
+- official | GrapheneOS releases | 2026-12-10 | 2026121000 | https://grapheneos.org/releases#2026121000
+- blog | Mozilla Security | 2024-04-04 | Rapidly Leveling up Firefox Security | https://blog.mozilla.org/security/2024/04/04/rapidly-leveling-up-firefox-security/
+- blog | Mozilla Security | 2024-06-05 | Firefox will upgrade more Mixed Content in Version 127 | https://blog.mozilla.org/security/2024/06/05/firefox-will-upgrade-more-mixed-content-in-version-127/
+- blog | Mozilla Security | 2024-10-11 | Behind the Scenes: Fixing an In-the-Wild Firefox Exploit | https://blog.mozilla.org/security/2024/10/11/behind-the-scenes-fixing-an-in-the-wild-firefox-exploit/
+- blog | Mozilla Security | 2025-03-12 | Enhancing CA Practices: Key Updates in Mozilla Root Store Policy, v3.0 | https://blog.mozilla.org/security/2025/03/12/enhancing-ca-practices-key-updates-in-mozilla-root-store-policy-v3-0/
+- blog | Mozilla Security | 2025-04-01 | Updated GPG key for signing Firefox Releases | https://blog.mozilla.org/security/2025/04/01/updated-gpg-key-for-signing-firefox-releases-2/
+- blog | Mozilla Security | 2025-05-17 | Firefox Security Response to pwn2own 2025 | https://blog.mozilla.org/security/2025/05/17/firefox-security-response-to-pwn2own-2025/
+- blog | Mozilla Security | 2026-06-29 | Improving Transparency and Assurance in the Web PKI: Mozilla Root Store Policy v3.1 | https://blog.mozilla.org/security/2026/06/29/improving-transparency-and-assurance-in-the-web-pki-mozilla-root-store-policy-v3-1/
+- blog | Mozilla Security | 2026-08-10 | Updated GPG key for signing Firefox and Thunderbird Releases | https://blog.mozilla.org/security/2026/08/10/updated-gpg-key-for-signing-firefox-and-thunderbird-releases/
+- blog | Mozilla Security | 2026-10-20 | Protecting Firefox users following the compromise of eMudhra intermediate certificates | https://blog.mozilla.org/security/2026/10/20/protecting-firefox-users-following-the-compromise-of-emudhra-intermediate-certificates/
+- blog | Mozilla Security | 2026-11-10 | Open research, stronger privacy: Making Firefox users harder to fingerprint | https://blog.mozilla.org/security/2026/11/10/open-research-stronger-privacy-making-firefox-users-harder-to-fingerprint/
+- news | Privacy Guides | 2026-11-25 | Google Creates a Hermetically-Sealed "Mirror Dimension" for Training AI Agents | https://www.privacyguides.org/news/2026/11/25/google-creates-a-hermetically-sealed-mirror-dimension-for-training-ai-agents/
+- news | Privacy Guides | 2026-11-27 | Data Breach Roundup (Nov 20 - 26, 2026) | https://www.privacyguides.org/news/2026/11/27/data-breach-roundup-nov-20-26-2026/
+- news | Privacy Guides | 2026-11-29 | Freezer Hack Locks Out Technicians, Sets Temperature to 100 Degrees Celsius | https://www.privacyguides.org/news/2026/11/29/freezer-hack-locks-out-technicians-sets-temperature-to-100-degrees-celsius/
+- news | Privacy Guides | 2026-11-30 | Preview of First Fully End-to-End Encrypted LLM Released | https://www.privacyguides.org/news/2026/11/30/preview-of-first-fully-end-to-end-encrypted-llm-released/
+- news | Privacy Guides | 2026-12-03 | Google Adds New Security Features in Android 17 Update | https://www.privacyguides.org/news/2026/12/03/google-adds-new-security-features-in-android-17-update/
+- news | Privacy Guides | 2026-12-03 | UK Home Office Looking For Suppliers of Devices Capable of Remote ID Based on "Biometric Information" | https://www.privacyguides.org/news/2026/12/03/uk-home-office-looking-for-suppliers-of-devices-capable-of-remote-id-based-on-biometric-information/
+- news | Privacy Guides | 2026-12-04 | Data Breach Roundup (Nov 27 - Dec 3, 2026) | https://www.privacyguides.org/news/2026/12/04/data-breach-roundup-nov-27-dec-3-2026/
+- news | Privacy Guides | 2026-12-04 | Chrome Announces it Will No Longer Trust P-256 CA Keys by March 2027 | https://www.privacyguides.org/news/2026/12/04/chrome-announces-it-will-no-longer-trust-p-256-ca-keys-by-march-2027/
+- news | Privacy Guides | 2026-12-07 | Meta's "Long Memory Search Modeling" Tracks Your Usage Patterns Over Years to Serve You Personalized Ads | https://www.privacyguides.org/news/2026/12/07/metas-long-memory-search-modeling-tracks-your-usage-patterns-over-years-to-serve-you-personalized-ads/
+- news | Privacy Guides | 2026-12-08 | GL.iNet Used Reverse Shells on its Own Customers' Routers During Security Breach Response | https://www.privacyguides.org/news/2026/12/08/gl-inet-used-reverse-shells-on-its-own-customers-routers-during-security-breach-response/
+- news | Privacy Guides | 2026-12-09 | Windows BitLocker Vulnerability Allows an Attacker to Run Malicious Code on Your Machine | https://www.privacyguides.org/news/2026/12/09/windows-bitlocker-vulnerability-allows-an-attacker-to-run-malicious-code-on-your-machine/
+- news | Privacy Guides | 2026-12-10 | AI Used to Assemble Personal Data on People From Publicly Available Sources, Matching Professional Investigators With 18x Lower Cost | https://www.privacyguides.org/news/2026/12/10/ai-used-to-assemble-personal-data-on-people-from-publicly-available-sources-matching-professional-investigators-with-18x-lower-cost/
+- news | Privacy Guides | 2026-12-11 | Data Breach Roundup (Dec 4 - 10, 2026) | https://www.privacyguides.org/news/2026/12/11/data-breach-roundup-dec-4-10-2026/
+- news | Privacy Guides | 2026-12-11 | Post Quantum Specification for MLS Encryption in the Works | https://www.privacyguides.org/news/2026/12/11/post-quantum-specification-for-mls-encryption-in-the-works/
+- news | Privacy Guides | 2026-12-12 | U.S. Customs and Border Protection is Looking for Facial Recognition Cameras to Capture Biometric Data of 90 to 100 Percent of Pedestrians Leaving the U.S. | https://www.privacyguides.org/news/2026/12/12/u-s-customs-and-border-protection-is-looking-for-facial-recognition-cameras-to-capture-biometric-data-of-90-to-100-percent-of-pedestrians-leaving-the-u-s/
+- blog | Proton | 2026-12-08 | We analyzed 500 authenticator apps: Big Tech represents 73% of downloads | https://proton.me/blog/authenticator-apps-privacy-research
+- blog | Proton | 2026-12-08 | Ransomware as a service (RaaS): how it works and who’s behind it | https://proton.me/business/blog/ransomware-as-a-service
+- blog | Proton | 2026-12-08 | What is a Remote Access Trojan (RAT)? How attackers take control of business devices | https://proton.me/business/blog/remote-access-trojan
+- blog | Proton | 2026-12-08 | NIS2 wants boards to prove their access control measures work | https://proton.me/business/blog/nis2-access-control-update
+- blog | Proton | 2026-12-08 | WiFi Protected Access: How to secure your business WiFi network | https://proton.me/business/blog/wifi-protected-access-business
+- blog | Proton | 2026-12-08 | What Cerber, WannaCry, and Qilin teach businesses about ransomware | https://proton.me/business/blog/major-ransomware-attacks-lessons
+- blog | Proton | 2026-12-08 | Five gifts that threaten your privacy | https://proton.me/blog/worst-christmas-gifts-for-privacy
+- blog | Proton | 2026-12-10 | Build more, keep it yours with Lumo Code and API | https://proton.me/blog/lumo-code-api
+- blog | Proton | 2026-12-10 | For the love of the game, don’t break the internet | https://proton.me/blog/eu-piracy-watch-list
+- blog | Proton | 2026-12-10 | No caller ID: What it means and how to protect yourself from phone scams | https://proton.me/blog/no-caller-id
+- blog | Signal | 2020-12-14 | Adding Encrypted Group Calls to Signal | https://signal.org/blog/group-calls/
+- blog | Signal | 2020-12-23 | No, Cellebrite cannot 'break Signal encryption.' | https://signal.org/blog/cellebrite-and-clickbait/
+- blog | Signal | 2021-02-04 | Help users in Iran reconnect to Signal | https://signal.org/blog/help-iran-reconnect/
+- blog | Signal | 2021-04-06 | Help us test payments in Signal | https://signal.org/blog/help-us-test-payments-in-signal/
+- blog | Signal | 2021-04-13 | Update on beta testing payments in Signal | https://signal.org/blog/update-on-beta-testing-payments/
+- blog | Signal | 2021-04-21 | Exploiting vulnerabilities in Cellebrite UFED and Physical Analyzer from an app's perspective | https://signal.org/blog/cellebrite-vulnerabilities/
+- blog | Signal | 2021-05-04 | The Instagram ads Facebook won't show you | https://signal.org/blog/the-instagram-ads-you-will-never-see/
+- blog | Signal | 2021-08-10 | Embrace ephemerality with default disappearing messages | https://signal.org/blog/disappearing-by-default/
+- blog | Signal | 2021-11-01 | Improving first impressions on Signal | https://signal.org/blog/keeping-spam-off-signal/
+- blog | Signal | 2021-12-01 | Become a Signal Sustainer | https://signal.org/blog/become-a-signal-sustainer/
+- blog | Signal | 2021-12-15 | How to build large-scale end-to-end encrypted group video calls | https://signal.org/blog/how-to-build-encrypted-group-calls/
+- blog | Signal | 2022-01-10 | New year, new CEO | https://signal.org/blog/new-year-new-ceo/
+- blog | Signal | 2022-02-07 | You Can Change Your Number | https://signal.org/blog/change-number/
+- blog | Signal | 2022-05-16 | Signal Your Support | https://signal.org/blog/signal-your-support/
+- blog | Signal | 2022-08-19 | Technology Deep Dive: Building a Faster ORAM Layer for Enclaves | https://signal.org/blog/building-faster-oram/
+- blog | Signal | 2022-09-06 | A Message from Signal's New President | https://signal.org/blog/announcing-signal-president/
+- blog | Signal | 2022-09-22 | Help people in Iran reconnect to Signal – a request to our community | https://signal.org/blog/run-a-proxy/
+- blog | Signal | 2022-10-12 | Removing SMS support from Signal Android (soon) | https://signal.org/blog/sms-removal-android/
+- blog | Signal | 2022-11-07 | Story Time | https://signal.org/blog/introducing-stories/
+- blog | Signal | 2023-03-07 | Signal is for everyone, and everyone is different | https://signal.org/blog/signal-is-for-everyone/
+- blog | Signal | 2023-03-09 | Standing firm against threats to private and safe communication | https://signal.org/blog/uk-online-safety-bill/
+- blog | Signal | 2023-09-19 | Quantum Resistance and the Signal Protocol | https://signal.org/blog/pqxdh/
+- blog | Signal | 2023-11-08 | New Features Roll Call: Fall 2023 | https://signal.org/blog/new-features-fall-2023/
+- blog | Signal | 2023-11-16 | Privacy is Priceless, but Signal is Expensive | https://signal.org/blog/signal-is-expensive/
+- blog | Signal | 2023-12-13 | Trend report: Use Signal | https://signal.org/blog/trend-report-use-signal/
+- blog | Signal | 2024-02-20 | Keep your phone number private with Signal usernames | https://signal.org/blog/phone-number-privacy-usernames/
+- blog | Signal | 2024-08-09 | Proxy Please: Help People Connect to Signal | https://signal.org/blog/proxy-please/
+- blog | Signal | 2024-11-11 | Improving Private Signal Calls: Call Links & More | https://signal.org/blog/call-links/
+- blog | Signal | 2025-01-27 | A Synchronized Start for Linked Devices | https://signal.org/blog/a-synchronized-start-for-linked-devices/
+- blog | Signal | 2025-05-21 | By Default, Signal Doesn't Recall | https://signal.org/blog/signal-doesnt-recall/
+- blog | Signal | 2025-09-08 | Introducing Signal Secure Backups | https://signal.org/blog/introducing-secure-backups/
+- blog | Signal | 2025-10-02 | Signal Protocol and Post-Quantum Ratchets | https://signal.org/blog/spqr/
+- blog | Signal | 2025-11-19 | Signal Polls: Yes, no, maybe (yes!) | https://signal.org/blog/polls/
+- blog | Signal | 2026-01-29 | Put a pin in it | https://signal.org/blog/pinned-messages/
+- blog | Signal | 2026-03-19 | Label yourself | https://signal.org/blog/group-member-labels/
+- blog | Signal | 2026-08-04 | More linked devices are on the table (and the Android tablet) | https://signal.org/blog/linked-devices-and-android-tablets/
+- blog | Signal | 2026-08-11 | Introducing Automatic Key Verification | https://signal.org/blog/automatic-key-verification/
+- blog | Signal | 2026-09-28 | Back to Backups: A Year in Review | https://signal.org/blog/backup-improvements/
+- blog | Signal | 2026-11-10 | Proudly nonprofit | https://signal.org/blog/proudly-nonprofit/
+- blog | Signal | 2026-11-20 | Signal is Serious About Protecting Your Privacy | https://signal.org/blog/protecting-your-privacy/
+- official | Tails | 2026-09-03 | Tails 7.12 | https://tails.net/news/version_7.12/
+- official | Tails | 2026-09-16 | Tails 7.13 | https://tails.net/news/version_7.13/
+- official | Tails | 2026-09-30 | Tails 7.14 | https://tails.net/news/version_7.14/
+- official | Tails | 2026-10-13 | Tails 7.15 | https://tails.net/news/version_7.15/
+- official | Tails | 2026-10-23 | Tails 7.15.1 | https://tails.net/news/version_7.15.1/
+- official | Tails | 2026-10-30 | Tails 7.16 | https://tails.net/news/version_7.16/
+- official | Tails | 2026-11-11 | Tails 7.17 | https://tails.net/news/version_7.17/
+- official | Tails | 2026-11-17 | Tails 7.17.1 | https://tails.net/news/version_7.17.1/
+- official | Tails | 2026-11-24 | Tails 7.18 | https://tails.net/news/version_7.18/
+- official | Tails | 2026-12-08 | Tails 7.19 | https://tails.net/news/version_7.19/
+- blog | Tor Project | 2026-11-10 | New Release (Android Only): Tor Browser 16.0.2 | https://blog.torproject.org/new-release-tor-browser-1602/
+- blog | Tor Project | 2026-11-11 | New Release: Tails 7.17 | https://blog.torproject.org/new-release-tails-7_17/
+- blog | Tor Project | 2026-11-17 | New Release: Tails 7.17.1 | https://blog.torproject.org/new-release-tails-7_17_1/
+- blog | Tor Project | 2026-11-23 | The future of private browsing...according to Tor users! | https://blog.torproject.org/the-future-of-private-browsing/
+- blog | Tor Project | 2026-11-24 | New Release: Tails 7.18 | https://blog.torproject.org/new-release-tails-7_18/
+- blog | Tor Project | 2026-11-24 | New Release: Tor Browser 16.0.3 | https://blog.torproject.org/new-release-tor-browser-1603/
+- blog | Tor Project | 2026-12-01 | Arti 2.9.0 released | https://blog.torproject.org/arti_2_9_0_released/
+- blog | Tor Project | 2026-12-02 | New Alpha Release: Tor Browser 17.0a1 | https://blog.torproject.org/new-alpha-release-tor-browser-170a1/
+- blog | Tor Project | 2026-12-08 | New Release: Tor Browser 16.0.4 | https://blog.torproject.org/new-release-tor-browser-1604/
+- blog | Tor Project | 2026-12-08 | New Release: Tails 7.19 | https://blog.torproject.org/new-release-tails-7_19/
+- blog | Tuta | 2026-10-15 | How the film industry can benefit from more data security and privacy | https://tuta.com/blog/interview-with-andres-benatar
+- blog | Tuta | 2026-10-20 | An organization worth knowing: Open Rights Group. | https://tuta.com/blog/tuta-interviews-open-rights-group
+- blog | Tuta | 2026-10-22 | How to pay for Tuta in USD, CAD, CHF, GBP, and much more! | https://tuta.com/blog/how-to-pay-for-tuta
+- blog | Tuta | 2026-10-27 | Best Private Browsers in 2026. Firefox, Brave, Tor, & More. | https://tuta.com/blog/best-private-browsers
+- blog | Tuta | 2026-10-28 | “For € 500 million, we’d set up an independent Tuta Drive instance on BND infrastructure – with quantum-resistant encryption.” | https://tuta.com/blog/german-bnd-to-use-google-cloud
+- blog | Tuta | 2026-11-01 | How to set up & use Tuta Calendar | https://tuta.com/blog/how-to-use-tuta-calendar
+- blog | Tuta | 2026-11-04 | Digitalization in Germany? A new forsa study by MeisterTask shows the current state of German municipalities | https://tuta.com/blog/interview-tuta-meistertask
+- blog | Tuta | 2026-11-05 | Tech fines: The 6 highest fines in Big Tech history. | https://tuta.com/blog/worst-big-tech-fines-in-history
+- blog | Tuta | 2026-11-10 | Pilot phase in Germany - Get your student discount for Tuta now! | https://tuta.com/blog/student-discount
+- blog | Tuta | 2026-11-12 | Why you should pay for your emails | https://tuta.com/blog/why-pay-for-emails
+- blog | Tuta | 2026-11-13 | “The one thing I ask all my students to do is open a Tuta Mailbox” | https://tuta.com/blog/interview-with-michel-monfis-author-of-manuel-de-survie-numerique
+- blog | Tuta | 2026-11-19 | Microsoft Skype shutting down – best private video call alternatives | https://tuta.com/blog/microsoft-skype-video-call-alternatives
+- blog | Tuta | 2026-11-20 | New in Tuta: Email Forwarding & Interface to Ticket System & CRM. | https://tuta.com/blog/email-forwarding-and-interface-to-ticket-system-crm-in-tuta
+- blog | Tuta | 2026-11-24 | Google is restricting side-loading, declaring war on Android freedom. | https://tuta.com/blog/android-side-load-apps-google
+- blog | Tuta | 2026-11-25 | Tuta Team celebrates 15 years of standing up for a more private internet! 🎉 🔒 | https://tuta.com/blog/tutao-turns-fifteen
+- blog | Tuta | 2026-11-27 | The best Uber alternatives in 2026 | https://tuta.com/blog/uber-alternatives
+- blog | Tuta | 2026-12-04 | If your company is using MS365, you must read this before 13 December 2026! | https://tuta.com/blog/new-ms365-data-location-setting
+- blog | Tuta | 2026-12-08 | Create custom signatures, set stricter spam filters & more! | https://tuta.com/blog/tuta-mail-custom-signatures-and-accessibility-improvement
+- blog | Tuta | 2026-12-10 | Tuta Drive releases in Open Beta | https://tuta.com/blog/tuta-drive-launches-open-beta
+- blog | Tuta | 2026-12-11 | Google uses your searches to train AI – here’s how to stop it. | https://tuta.com/blog/google-search-history-ai-training-opt-out
