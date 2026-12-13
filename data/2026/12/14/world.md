@@ -1,4 +1,4 @@
-# world — 2026-12-14 (Tokyo) — 45 items
+# world — 2026-12-14 (Tokyo) — 49 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-13 | Why Japan’s male-only royal succession rules are sparking protests | https://www.aljazeera.com/news/2026/12/13/why-japans-male-only-royal-succession-rules-are-sparking-protests?traffic_source=rss
@@ -25,6 +25,8 @@
 - news | Al Jazeera | 2026-12-13 | Prva Iskra explosives factory blast: What drives Serbia’s arms trade? | https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss
 - news | Al Jazeera | 2026-12-13 | Egypt releases two of six detained Matsadaash journalists | https://www.aljazeera.com/news/2026/12/13/egypt-releases-two-of-six-detained-matsadaash-journalists?traffic_source=rss
 - news | Al Jazeera | 2026-12-13 | Are altered allegiances affecting the Ukraine war? | https://www.aljazeera.com/video/inside-story/2026/12/13/are-altered-allegiances-affecting-the-ukraine-war?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Hondurans burn sculpture of a Palestinian girl in anti-war protest | https://www.aljazeera.com/video/newsfeed/2026/12/13/hondurans-burn-sculpture-of-a-palestinian-girl-in-anti-war-protest?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | US judge blocks Trump’s plans to redevelop East Potomac golf course | https://www.aljazeera.com/news/2026/12/13/us-judge-blocks-trumps-plans-to-redevelop-east-potomac-golf-course?traffic_source=rss
 - news | BBC World | 2026-12-13 | TV actor Lee Majors dies aged 87 | https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-13 | Serbia explosion death toll rises to 14 as thousands still displaced | https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss
 - news | France 24 | 2026-12-13 | France seeks to give cancan dance a leg up with official heritage recognition | https://www.france24.com/en/culture/20261213-france-seeks-to-give-cancan-dance-a-leg-up-with-recognition-in-cultural-heritage-list
@@ -37,6 +39,8 @@
 - news | France 24 | 2026-12-13 | Silence after the disaster: Looking for clues | https://www.france24.com/en/tv-shows/spotlight/20261213-silence-after-the-disaster-looking-for-clues
 - news | New York Times World | 2026-12-13 | An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search | https://www.nytimes.com/2026/12/13/world/asia/india-escaped-tiger-captured-tamil-nadu.html
 - news | New York Times World | 2026-12-13 | Serbian Factory Blasts Fit a Pattern of Mayhem | https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html
+- news | New York Times World | 2026-12-13 | A Chance for a U.S.-Israel Reset | https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html
+- news | New York Times World | 2026-12-13 | Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up | https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html
 - news | The Guardian World | 2026-12-13 | Bank of England expected to raise interest rates for second month in row | https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row
 - news | The Guardian World | 2026-12-13 | Stop UK democracy becoming ‘arms race between billionaires’, NGOs tell Burnham | https://www.theguardian.com/politics/2026/dec/13/stop-uk-democracy-arms-race-between-billionaires-andy-burnham-elections-bill
 - news | The Guardian World | 2026-12-13 | BBC chief suggests he does not support household levy through council tax | https://www.theguardian.com/media/2026/dec/13/bbc-chief-matt-brittin-does-not-support-licence-fee-council-tax-levy

@@ -1,4 +1,4 @@
-# markets — 2026-12-14 (Tokyo) — 9 items
+# markets — 2026-12-14 (Tokyo) — 10 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-13 | Goldman Sachs says buy these stocks ahead of 2027 | https://www.cnbc.com/2026/12/13/goldman-sachs-stocks-to-buy-into-2027.html
@@ -10,3 +10,4 @@
 - news | CNBC Top News | 2026-12-13 | Vance calls on all Fortune 100 CEOs to support Trump Accounts | https://www.cnbc.com/2026/12/13/jd-vance-employer-trump-accounts.html
 - news | MarketWatch Top Stories | 2026-12-13 | Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week. | https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-13 | Hit By Harsh Winds in Crypto and Politics, Trumps Pivot to Hot New Market | https://www.wsj.com/finance/hit-by-harsh-winds-in-crypto-and-politics-trumps-pivot-to-hot-new-market-78d2393b?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-13 | Opinion | Work Gives More Than Charity | https://www.wsj.com/opinion/work-gives-more-than-charity-d8b399e2?mod=rss_markets_main

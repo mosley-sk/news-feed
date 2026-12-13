@@ -1,4 +1,4 @@
-# music — 2026-12-14 (Tokyo) — 42 items
+# music — 2026-12-14 (Tokyo) — 44 items
 # kind | source | published | title | link
 
 - news | Gearnews | 2026-12-13 | 5 Great Vintage ‘Toy’ Synths That Punched Above Their Weight | https://www.gearnews.com/5-vintage-toy-synths/
@@ -42,4 +42,6 @@
 - news | KVR new plugins & apps | 2026-12-13 | Strigma Strigma | https://www.kvraudio.com/product/strigma-by-strigma?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42262
 - news | KVR new plugins & apps | 2026-12-13 | LIQR Audio LIQR | https://www.kvraudio.com/product/liqr-by-liqr-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42263
 - news | KVR new plugins & apps | 2026-12-13 | B2K Vekt Pulse | https://www.kvraudio.com/product/vekt-pulse-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42264
+- news | KVR new plugins & apps | 2026-12-13 | B2K Vekt Pump | https://www.kvraudio.com/product/vekt-pump-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42265
+- news | KVR new plugins & apps | 2026-12-13 | B2K Vekt Space | https://www.kvraudio.com/product/vekt-space-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42266
 - news | Rekkerd | 2026-12-13 | Flash Sale: Huge Hidden Passages by SoundMorph on sale for $29 USD | https://rekkerd.org/soundmorph-huge-hidden-passages-sound-library-on-sale/

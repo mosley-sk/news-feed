@@ -1,13 +1,10 @@
 # Candidates — 2026-12-14 (Tokyo) — last 24h
-# 669 items collected, 662 after mutes, 575 distinct stories; top stories per section below.
+# 586 items collected, 579 after mutes, 503 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (163 stories)
-- 6.0 | news | 3 sources: The Guardian World; Japan Today; Al Jazeera | 2026-12-12 | Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports | https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia
-  > US president reportedly questions Ukrainian president’s commitment to ending war Russia is waging in his country Donald Trump’s turbulent relationship with Volodymyr ⁠Zelenskyy has again hit trouble, with the US president reportedly raising his voice at his Ukrainian counterpart and questioning whether he was committed to ending the war being waged by Russia in his country. In a tense 50-minute…
-  also: https://japantoday.com/category/world/trump-urges-zelenskiy-to-go-to-moscow-for-peace-talks-ft-reports https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss
+## world (154 stories)
 - 4.5 | news | 2 sources: France 24; The Guardian World | 2026-12-13 | Serbia: Death toll from factory blast rises to 13 | https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13
   > Three days of national mourning begin in Serbia this Sunday following massive explosions at an explosives factory near Belgrade, which have killed more than a dozen people and injured nearly 1,800. Two more bodies were recovered from the rubble this morning, as rescue operations continue and authorities warn of the risk of further detonations. A state of emergency remains in place, with thousands…
   also: https://www.france24.com/en/europe/20261213-serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast https://www.france24.com/en/serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast
@@ -17,16 +14,10 @@
 - 4.0 | news | 3 sources: BBC World; New York Times World; Al Jazeera | 2026-12-13 | Serbia explosion death toll rises to 14 as thousands still displaced | https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss
   > The cause of the blast in Barič, which injured more than 1,700 people, is still unclear and officials have warned against speculation.
   also: https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss
-- 4.0 | news | 3 sources: Al Jazeera; New York Times World; France 24 | 2026-12-13 | Israel to probe October 7 failures | https://www.france24.com/en/israel-to-probe-october-7-failures
-  > Israeli Prime Minister Gadi Eisenkot says his new government will launch an inquiry into the security failures that led to the Hamas attacks of October 7. He plans to put the proposal to a vote at Monday’s cabinet meeting. His coalition partners had pledged to establish a state commission of inquiry within two weeks of Thursday’s swearing-in, following former Prime Minister Benjamin Netanyahu’s…
-  also: https://www.aljazeera.com/video/the-listening-post/2026/12/13/rebranding-israel-the-myth-of-moderate-eisenkot?traffic_source=rss https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html
-- 4.0 | news | 3 sources: Al Jazeera; Japan Today; CNBC Top News | 2026-12-12 | Trump signs bill to avert government shutdown | https://japantoday.com/category/world/trump-signs-bill-to-avert-government-shutdown
-  > U.S. President Donald Trump has signed a measure to ‌head off a damaging government shutdown, the White House said on Saturday. The US Senate voted 82-14 on…
-  also: https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html
 - 4.0 | news | 1 sources: NPR World | 2026-12-13 | Deported to a country she has no ties to, a longtime U.S. worker waits in limbo | https://www.npr.org/2026/12/13/nx-s1-6065814/deported-to-a-country-she-has-no-ties-to-a-longtime-u-s-worker-waits-in-limbo
-  > The Supreme Court heard arguments on third-country removals on Dec 9. One of those deported was a nursing assistant with a work permit, who was picked up at…
+  > The Supreme Court heard arguments on third-country removals on Dec 9. One of those deported was a nursing assistant with a work permit, who was picked up at work and sent in shackles to Cameroon, a country she is not from. She is one of thousands removed, say immigration lawyers, who were denied due process, and are now stuck in limbo
 - 3.0 | news | 1 sources: The Guardian World | 2026-12-13 | Bank of England expected to raise interest rates for second month in row | https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row
-  > Decision amid concerns about entrenched inflation comes as households also face steep rise in energy bills The Bank of England is expected to raise interest…
+  > Decision amid concerns about entrenched inflation comes as households also face steep rise in energy bills The Bank of England is expected to raise interest rates for a second time in as many months on Thursday for fear that inflation triggered by the war in the Middle East could become entrenched. In the run-up to a critical week for the UK economy, City traders predict the Bank will raise its…
 - 3.0 | news | 1 sources: The Guardian World | 2026-12-13 | Buckingham Palace issued warning after Andrew’s ‘money man’ visited North Korea | https://www.theguardian.com/uk-news/2026/dec/13/buckingham-palace-issued-warning-former-prince-andrew-money-man-north-korea
   > Revelation about dealings between David Rowland and Kim Jong-un in 2011 comes as former prince also faces scrutiny over links to Colonel Gaddafi Buckingham…
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-13 | Israeli forces kill Palestinian girl as deadly attacks continue in Gaza | https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza?traffic_source=rss
@@ -35,17 +26,20 @@
   > If held under 'standard directions', hearing can last no more than five days with a decision coming within 30 days.
 - 3.0 | news | 1 sources: The Guardian World | 2026-12-13 | Burnham hopes to confront Putin over Ukraine at G20 summit | https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit
   > UK prime minister says he wants to ‘stay in the room’ and call for a ceasefire when Russian leader joins by video link Andy Burnham has said he will face down…
+- 3.0 | news | 1 sources: Al Jazeera | 2026-12-12 | ‘It is not getting better’: Poverty rises again in Milei’s Argentina | https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina?traffic_source=rss
+  > Inflation has fallen, but poverty is increasing with less than a year until Argentine elections.
+- 3.0 | news | 1 sources: NPR World | 2026-12-12 | As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril | https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril
+  > Russia's escalating missile and jet-powered drone strikes on central Kyiv have made life dangerously unpredictable for residents of the Ukrainian capital,…
+- 2.5 | news | 2 sources: New York Times World; Al Jazeera | 2026-12-13 | An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search | https://www.nytimes.com/2026/12/13/world/asia/india-escaped-tiger-captured-tamil-nadu.html
+  > The animal, which also escaped from its zoo enclosure earlier this year, evaded a sprawling search operation that involved drones, elephants and dogs.
+  also: https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search?traffic_source=rss https://www.aljazeera.com/video/newsfeed/2026/12/13/escaped-tiger-captured-after-eight-day-hunt-in-india?traffic_source=rss
 
-## japan (62 stories)
+## japan (53 stories)
 - 4.0 | news | 1 sources: Nikkei Asia |  | BOJ and Japan banks race to catch up on tokenized deposits | https://asia.nikkei.com/business/finance/boj-and-japan-banks-race-to-catch-up-on-tokenized-deposits
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-13 | Booking.com travelers generate 6.5 trillion yen in Japan economic output | https://www.japantimes.co.jp/business/2026/12/13/companies/booking-travelers-japan-economic-output/
   > The spending supported 454,000 jobs in the tourism, food service and related industries, including suppliers, the report also estimated.
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-13 | The women who built Japan’s economy now struggle to get by | https://www.japantimes.co.jp/business/2026/12/13/economy/women-japan-economy-struggle/
   > Though the wage gap has narrowed in recent years, Japan has the widest gender pension gap in the developed world.
-- 3.0 | news | 1 sources: Japan Today | 2026-12-12 | N Korea denounces Japan's recent deployment of long-range missiles | https://japantoday.com/category/politics/update1-n.-korea-denounces-japan%27s-recent-deployment-of-long-range-missiles
-  > North Korea on Saturday denounced Japan's recent deployment of a long-range missile system in Hokkaido, claiming the country's "neo-militarists' moves" to enhance its preemptive attack capabilities have had…
-- 3.0 | news | 1 sources: Japan Today | 2026-12-12 | BTS, Bruno Mars and The Weeknd had the highest-grossing tours in 2026: See the top 10 | https://japantoday.com/category/entertainment/bts-bruno-mars-and-the-weeknd-had-the-highest-grossing-tours-in-2026-see-the-top-10
-  > Who had the biggest tours in 2026? The results might surprise you — but they shouldn't. According to Pollstar, who shared their top 10 highest-grossing tours of 2026…
 - 3.0 | news | 1 sources: Nikkei Asia |  | Pakistan seeks Africa-style zero-tariff with China; experts skeptical | https://asia.nikkei.com/politics/international-relations/pakistan-seeks-africa-style-zero-tariff-with-china-experts-skeptical
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-13 | Hokusai’s “Great Wave” sells for 2.7 million euros at Paris auction | https://www.japantimes.co.jp/news/2026/12/13/japan/hokusai-paris-auction/
   > Hokusai's bold compositions and vivid colors are said to have influenced world-renowned artists such as Vincent van Gogh and Claude Monet.
@@ -57,8 +51,12 @@
 - 2.5 | news | 2 sources: The Japan Times; CNBC Top News | 2026-12-13 | Trump, on eve of G20 summit, urges Zelenskyy to agree to peace deal | https://www.cnbc.com/2026/12/13/trump-on-eve-of-g20-summit-urges-zelenskyy-to-agree-to-peace-deal.html
   > In a post on X, Zelenskyy wrote that he had a 50-minute conversation with Trump and had accepted holiday ceasefires proposed by the U.S. president.
   also: https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-g20-zelenskyy-peace-deal/
+- 2.5 | news | 2 sources: The Japan Times; Al Jazeera | 2026-12-13 | Vance tells U.S. executives at G20 ‘era of globalism is over’ | https://www.japantimes.co.jp/news/2026/12/13/world/politics/vance-us-executives-g20-globalism/
+  > Vance warned corporate leaders that sending jobs and factories oversees was no longer celebrated as "efficiency" and was instead a liability.
+  also: https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over?traffic_source=rss
+- 1.0 | news | 1 sources: Nikkei Asia |  | Takaichi seeks to win over Trump on Japan's defense spending at G20 | https://asia.nikkei.com/politics/international-relations/takaichi-seeks-to-win-over-trump-on-japan-s-defense-spending-at-g20
 
-## markets (30 stories)
+## markets (31 stories)
 - 4.0 | news | 1 sources: CNBC Top News | 2026-12-12 | Vance tells Fortune 100 CEOs that Trump 'won the argument' on immigration | https://www.cnbc.com/2026/12/12/trump-vance-g20-leaders-summit.html
   > Vance also used the speech to rail against socialism and Democrats calling for higher taxes on wealthier Americans to boost the social safety net.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-13 | What is neuralese? Why Microsoft is worried about how AI agents communicate | https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html
@@ -80,13 +78,10 @@
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-13 | Using AI can change the way you think, says neuroscientist: ‘You should be in control of what your brain is doing’ | https://www.cnbc.com/make-it/2026/12/13/ai-chatbots-brain-creativity.html
   > What exactly happens in your brain when you ask "Chat" for help, even with simple tasks like what to wear? Cognitive neuroscientist Adam Green has some answers.
 
-## tech (59 stories)
+## tech (57 stories)
 - 6.0 | blog | 1 sources: Simon Willison | 2026-12-12 | datasette-auth-atproto 0.1 | https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/
   > Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to…
   also: https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/
-- 5.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-13 | Installing PWA just became way easier | https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/
-  > Article URL: https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/ Comments URL: https://news.ycombinator.com/item?id=50871407 Points: 208 # Comments: 80
-  also: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf https://github.com/plainprince/pwb
 - 3.0 | news | 1 sources: Techmeme | 2026-12-13 | Researchers: planting "game lures" like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack objectives by 21% across seven models (Bill Toulas/BleepingComputer) | https://www.techmeme.com/261213/p14#a261213p14
   > Bill Toulas / BleepingComputer : Researchers: planting “game lures” like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack objectives by 21% across seven models — AI agents conducting security assessments of an AWS environment got sidetracked by video games …
 - 3.0 | news | 1 sources: Techmeme | 2026-12-13 | Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules (Financial Times) | https://www.techmeme.com/261213/p16#a261213p16
@@ -94,11 +89,12 @@
 - 3.0 | news | 1 sources: TechCrunch | 2026-12-13 | Claude users’ biggest request is AI safety | https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/
   > Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.
 - 3.0 | news | 1 sources: Techmeme | 2026-12-13 | C4ADS, a DC nonprofit that aided NYT's Megaspeed reporting, calls the story "the tip of the iceberg" and flags Foxconn-linked chip transshipment intermediaries (Connie Loizos/TechCrunch) | https://www.techmeme.com/261213/p18#a261213p18
-  > Connie Loizos / TechCrunch : C4ADS, a DC nonprofit that aided NYT's Megaspeed reporting, calls the story “the tip of the iceberg” and flags Foxconn-linked chip…
-- 3.0 | news | 1 sources: TechCrunch | 2026-12-12 | Done obsessing over Spotify Wrapped? Meet the copycats | https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/
-  > Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.
+  > Connie Loizos / TechCrunch : C4ADS, a DC nonprofit that aided NYT's Megaspeed reporting, calls the story “the tip of the iceberg” and flags Foxconn-linked chip transshipment intermediaries — When Nvidia CEO Jensen Huang answered questions from House and Senate lawmakers earlier this month about Megaspeed …
 - 3.0 | news | 1 sources: Techmeme | 2026-12-12 | Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they'd spent a lot or all their free time differently (Derek Thompson) | https://www.techmeme.com/261212/p20#a261212p20
   > Derek Thompson : Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they'd spent a lot or all their…
+- 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-13 | Installing PWA just became way easier | https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/
+  > Article URL: https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/ Comments URL:…
+  also: https://github.com/plainprince/pwb https://science.caseyhandmer.com/alzheimers/
 - 3.0 | news | 1 sources: Techmeme | 2026-12-13 | Anthropic asked 490K people what they wanted from AI: globally, the top desire was for safer AI, but in lower-income countries it was better access (Anthropic) | https://www.techmeme.com/261212/p21#a261212p21
   > Anthropic : Anthropic asked 490K people what they wanted from AI: globally, the top desire was for safer AI, but in lower-income countries it was better access…
 - 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-12 | OpenAI's proof of the Extended Riemann Hypothesis passes lean checks | https://math.mit.edu/~drew/erh/
@@ -111,28 +107,30 @@
   > Financial Times : Analysis: US PC prices rose 10.5% in the year to November, while Eurozone prices rose 13%+ in the year to October, more than twice the…
 - 1.0 | news | 1 sources: TechCrunch | 2026-12-13 | Researchers found that video games like Tetris can hinder AI cyberattacks | https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/
   > Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.
+- 1.0 | news | 1 sources: The Verge | 2026-12-13 | Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays | https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026
+  > If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2…
 
-## science (42 stories)
+## science (33 stories)
 - 5.5 | journal | 1 sources: Nature Communications | 2026-12-13 | Scalable quantum sensing with robust multiparticle plasmonic systems | https://www.nature.com/articles/s41467-026-79931-6
   > Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-79931-6 The authors show that quantum signals in plasmonic surface waves reveal hydrogen undetectable by classical sensing, enabling detection over 100 times faster despite noise and loss, establishing a scalable platform for multiparticle plasmonic sensing.
 - 4.5 | journal | 1 sources: Nature Communications | 2026-12-13 | Adult restoration of Shank2 rescues sociability via synaptic phosphoproteomic remodeling and posterior parietal network recovery | https://www.nature.com/articles/s41467-026-79715-y
   > Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-79715-y Yeo et al. show that restoring the autism-linked gene Shank2 in adult male mice rescues social behavior, accompanied by recovery of synaptic protein phosphorylation and brain-wide functional connectivity.
 - 4.0 | news | 1 sources: Phys.org | 2026-12-13 | Marine heat waves that threaten some coral reefs can be forecast years in advance | https://phys.org/news/2026-12-marine-threaten-coral-reefs-years.html
   > A study published in Nature Communications by an international team of scientists from Pusan National University and the IBS Center for Climate Physics (ICCP) in South Korea shows that marine heat waves threatening coral reefs can be predicted months to years in advance.
-- 3.0 | news | 1 sources: Phys.org | 2026-12-12 | Pikas could disappear from Rocky Mountain National Park this century | https://phys.org/news/2026-12-pikas-rocky-mountain-national-century.html
-  > High in the Colorado Rockies, a population of American pikas appears to be aging even faster than America's human population. The ratio of juvenile to adult pikas dropped from almost 3 to 1 to less than 1 to 2 in just 40 years—from 1981 to 2020—in a long-studied population on Niwot Ridge in Boulder County, Colorado.
 - 3.0 | news | 1 sources: ScienceDaily top science | 2026-12-13 | NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars | https://www.sciencedaily.com/releases/2026/12/261212012810.htm
   > NASA’s Roman Space Telescope has captured an unprecedented view of more than 10 million stars in a neighboring galaxy, revealing a dynamic landscape of stellar activity. By tracking stars that rhythmically brighten and dim, Roman could help astronomers measure the universe with greater precision and unlock secrets of its early history.
 - 2.5 | journal | 1 sources: Nature Communications | 2026-12-13 | Tuning the interaction of a ParA-type ATPase with its partner protein separates bacterial organelle positioning from partitioning | https://www.nature.com/articles/s41467-026-80323-z
-  > Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-80323-z Interactions between two proteins organize the formation of…
+  > Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-80323-z Interactions between two proteins organize the formation of carboxysomes and their equal inheritance during cell division in some bacteria. Here, Byrne et al. shows that changing the strength or frequency of the interactions can separately modulate the positioning and distribution of carboxysomes.
 - 2.5 | journal | 1 sources: Nature Communications | 2026-12-13 | Stereoselective methyl-swapping demonstrates target specificity of the cognitive enhancer ISRIB | https://www.nature.com/articles/s41467-026-80130-6
   > Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-80130-6 The small molecule ISRIB reverses cognitive deficits by inhibiting…
-- 2.5 | journal | 1 sources: Nature Communications | 2026-12-12 | Seeing through randomness with topological light | https://www.nature.com/articles/s41467-026-79755-4
-  > Nature Communications, Published online: 12 December 2026; doi:10.1038/s41467-026-79755-4 Researchers show that optical topologies can transmit information…
-- 2.5 | journal | 1 sources: Nature Communications | 2026-12-12 | Tip-sample junction states govern atomic-resolution contrast formation in conductive AFM of graphite | https://www.nature.com/articles/s41467-026-79757-2
-  > Nature Communications, Published online: 12 December 2026; doi:10.1038/s41467-026-79757-2 Contrast in atomic force microscopy images arises from the contact…
-- 2.5 | journal | 1 sources: Nature Communications | 2026-12-12 | Leveraging lignocellulosic biomass as photocatalysts to promote plant photosynthesis | https://www.nature.com/articles/s41467-026-79960-1
-  > Nature Communications, Published online: 12 December 2026; doi:10.1038/s41467-026-79960-1 Existing carbon- and metal-based nanomaterials can improve plant…
+- 2.5 | journal | 1 sources: Nature Communications | 2026-12-12 | Transient and persistent ensemble encoding of eating behaviors by central amygdala PKC-δ neurons in female mice | https://www.nature.com/articles/s41467-026-80279-0
+  > Nature Communications, Published online: 12 December 2026; doi:10.1038/s41467-026-80279-0 Central Amygdala PKC-δ neurons were previously thought to act…
+- 2.5 | journal | 1 sources: Nature Communications | 2026-12-13 | Intermittent parathyroid hormone employs autonomous and non-autonomous mechanisms to drive osteogenesis from Ebf3-expressing skeletal progenitors | https://www.nature.com/articles/s41467-026-79870-2
+  > Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-79870-2 Intermittent parathyroid hormone administration promotes bone…
+- 2.5 | journal | 1 sources: Nature Communications | 2026-12-13 | Identification of the upper hair follicle as the EGFR-dependent antimicrobial gatekeeper of the skin | https://www.nature.com/articles/s41467-026-80187-3
+  > Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-80187-3 “EGFR safeguards the upper hair follicle’s antimicrobial barrier by…
+- 2.5 | journal | 1 sources: Nature Communications | 2026-12-13 | A Synthetic Platform for Systematic Acyl-Group Remodeling to Optimize Terpenoid Bioactivity | https://www.nature.com/articles/s41467-026-80222-3
+  > Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-80222-3 The authors developed a synthetic platform that enables rapid…
 
 ## biology (24 stories)
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-12 | Heatwaves drastically alter collective social behavior and the brain transcriptome of worker bumblebees | https://www.biorxiv.org/content/10.64898/2026.12.10.773008v1?rss=1
@@ -148,44 +146,31 @@
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-12 | Evolution of Age-Related Brain Iron Accumulation: Exploring a Potential Factor in Human-Specific Vulnerability in Neurodegeneration | https://www.biorxiv.org/content/10.64898/2026.12.11.772613v1?rss=1
   > No other species, including non-human great apes, suffers from neurodegeneration and related cognitive decline to the extent seen in humans. There is…
 
-## health (10 stories)
-- 3.0 | news | 1 sources: STAT News | 2026-12-12 | STAT+: Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results | https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss
-  > A one-time therapy from Beam Therapeutics that uses CRISPR gene editing eliminated episodes of severe pain in people with sickle cell disease in a key study.
+## health (6 stories)
 - 3.0 | news | 1 sources: Medical Xpress | 2026-12-12 | Short-course immunotherapy eliminates detectable multiple myeloma in 92% of patients in clinical trial | https://medicalxpress.com/news/2026-12-short-immunotherapy-multiple-myeloma-patients.html
   > A short course of immunotherapy eliminated detectable residual cancer in 92% of patients with multiple myeloma in a phase 2 clinical trial led by researchers at Sylvester Comprehensive Cancer Center at the University of Miami Miller School of Medicine. All 10 patients who reached the one-year follow-up milestone remained negative for minimal residual disease (MRD), offering early evidence that…
-  also: https://medicalxpress.com/news/2026-12-agent-orange-exposure-linked-higher.html
 - 3.0 | news | 1 sources: Medical Xpress | 2026-12-13 | Disrupt, then rewire: How electroconvulsive therapy may support the brain's reorganization | https://medicalxpress.com/news/2026-12-disrupt-rewire-electroconvulsive-therapy-brain.html
   > Electroconvulsive therapy (ECT) is among the most effective treatments for severe depression that does not respond to antidepressant medications or other treatment options. During ECT, the brains of patients under anesthesia are electrically stimulated to induce a brief seizure.
-- 2.5 | journal | 1 sources: Nature Medicine | 2026-12-12 | Author Correction: GPT-4 assistance for improvement of physician performance on patient care tasks: a randomized controlled trial | https://www.nature.com/articles/s41591-026-04848-y
-  > Nature Medicine, Published online: 12 December 2026; doi:10.1038/s41591-026-04848-y Author Correction: GPT-4 assistance for improvement of physician performance on patient care tasks: a randomized controlled trial
-- 2.5 | journal | 1 sources: Nature Medicine | 2026-12-12 | Author Correction: Liver metastasis restrains immunotherapy efficacy via macrophage-mediated T cell elimination | https://www.nature.com/articles/s41591-026-04847-z
-  > Nature Medicine, Published online: 12 December 2026; doi:10.1038/s41591-026-04847-z Author Correction: Liver metastasis restrains immunotherapy efficacy via macrophage-mediated T cell elimination
 - 1.0 | news | 1 sources: Medical Xpress | 2026-12-13 | Superagers: The remarkable brains of people who stay mentally sharp into old age | https://medicalxpress.com/news/2026-12-superagers-remarkable-brains-people-stay.html
-  > When Hendrikje van Andel-Schipper was born in the Netherlands in 1890, Queen Victoria was still on the British throne. By the time she died in 2005 at age 115,…
-- 1.0 | news | 1 sources: Medical Xpress | 2026-12-12 | Study finds genetic deletion linked to gallstone disease | https://medicalxpress.com/news/2026-12-genetic-deletion-linked-gallstone-disease.html
-  > Researchers from UCLA Health have uncovered new genetic clues that may explain how gallstone disease develops. In a new study published in the Journal of…
+  > When Hendrikje van Andel-Schipper was born in the Netherlands in 1890, Queen Victoria was still on the British throne. By the time she died in 2005 at age 115, she had lived through two world wars and witnessed extraordinary changes in medicine and technology.
 - 1.0 | news | 1 sources: STAT News | 2026-12-12 | STAT+: At ASH, excitement over Beam’s sickle cell candidate and advances in multiple myeloma | https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/?utm_campaign=rss
   > The ASH meeting kicked off with promising data on Beam's sickle cell therapy and a debate over whether multiple myeloma might be considered curable.
+- 1.0 | news | 1 sources: Medical Xpress | 2026-12-13 | Doctors now urge early measles shots for more babies | https://medicalxpress.com/news/2026-12-doctors-urge-early-measles-shots.html
+  > With measles spreading widely, more babies and young children could get their shots earlier under new guidance from the American Academy of Pediatrics (AAP). Normally, kids get their first measles-mumps-rubella (MMR) shot when they are 12 to 15 months old, followed by a second between ages 4 and 6.
+- 1.0 | news | 1 sources: STAT News | 2026-12-13 | STAT+: Fecal microbiota capsules may cut risk of complications in blood cancer treatment | https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/?utm_campaign=rss
+  > Data reported at ASH show fewer cases of severe graft vs. host disease in blood cell transplant patients who swallowed fecal microbiota capsules for a week.
 
-## energy (2 stories)
-- 1.0 | news | 1 sources: Electrek | 2026-12-12 | Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks | https://electrek.co/2026/12/12/ferquiastur-goes-green-with-30-new-1142-hp-iveco-electric-semi-trucks/
-  > Spanish logistics firm Ferquiastur is getting serious about electrifying its heavy truck fleet with the deployment of thirty new electric semi trucks from IVECO – each packing more than 1,100 peak hp from its zero-emission motors! more…
-- 1.0 | news | 1 sources: Electrek | 2026-12-12 | Zeekr celebrates 1 MILLION deliveries as it plans South American expansion | https://electrek.co/2026/12/12/zeekr-celebrates-1-million-deliveries-as-it-plans-south-american-expansion/
-  > This week, the Geely-owned Zeekr brand surpassed 1 million global deliveries as YTD sales volume surges over 80% – and that success is fueling a global expansion of the startup EV brand as it eyes its next million ! more…
-
-## space (5 stories)
+## space (4 stories)
 - 3.0 | news | 1 sources: Space.com | 2026-12-13 | On this day in space! Dec. 13, 2012: China's Chang'e-2 spacecraft flies by asteroid Toutatis | https://www.space.com/space-exploration/on-this-day-in-space-december-13-2026
   > On Dec. 13, 2012, a Chinese spacecraft flew by the asteroid Toutatis. Here's why it mattered.
 - 3.0 | news | 1 sources: Space.com | 2026-12-13 | 'Mars Attacks!' at 30: Why Tim Burton's box-office bomb is actually a blast | https://www.space.com/entertainment/space-movies-shows/mars-attacks-at-30-why-tim-burtons-box-office-bomb-is-actually-a-blast
   > An A-list cast, cutting-edge effects, and the end of the world as we know it? What could possibly go wrong?
 - 1.0 | news | 1 sources: Space.com | 2026-12-13 | As AI advances, can we still rely on encryption to secure satellite communications? (op-ed) | https://www.space.com/space-exploration/satellites/as-ai-advances-can-we-still-rely-on-encryption-to-secure-satellite-communications-op-ed
   > In designing the infrastructure over which our satellites will communicate, we have to consider what means of decryption might be available to foreign intelligence services in 20 or 30 years.
-- 1.0 | news | 1 sources: Space.com | 2026-12-12 | Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14? | https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14
-  > Cloud cover and bitterly cold temperatures could hamper Geminid meteor shower viewing this weekend. Here's where the best conditions are expected across the U.S.
 - 1.0 | news | 1 sources: Space.com | 2026-12-13 | A distant star's dusty disk may hold a portrait of our solar system as a baby | https://www.space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby
   > Simulations suggest that PDS 70, a young star 370 light-years away, may offer a glimpse of what our solar system looked like as its planets formed.
 
-## music (66 stories)
+## music (62 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-13 | Tritonet Tritonet v4 | https://www.kvraudio.com/product/tritonet-v4-by-tritonet?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42240
   > Tritonet is a way of understanding harmony, built as an instrument for Ableton Live. At its centre is the Circle of Fifths. You turn it to choose a key and read the music from it the way a sailor reads a compass and a horizon: where you are, which notes are in play, and where the harmony is heading. Tritonet Brain works out the harmony of what you play: the scale, the chord and how it voices into…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-12 | Lemus al-fx-quad2 | https://www.kvraudio.com/product/al-fx-quad2-by-lemus?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42218
@@ -213,36 +198,36 @@
 - 4.0 | news | 1 sources: KVR Audio instruments news | 2026-12-12 | Arbust Audio Releases Frambuesa Hybrid Synthesizer (VST3) | https://www.kvraudio.com/news/arbust-audio-releases-frambuesa-hybrid-synthesizer-vst3-70539?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70539
   > Arbust Audio has released Frambuesa , a hybrid synthesizer with 6 FM operators, 3 wavetable oscillators and 2,114 presets. It also has 18 codec modes. The…
 
-## culture (67 stories)
+## culture (50 stories)
 - 4.5 | news | 2 sources: Mashable; Variety | 2026-12-12 | Joe Carnahan Says He Wrote a ‘Bad Boys 5’ Script in Three Weeks Using AI as a ‘Research Assistant’: ‘It’s Extraordinary’ | https://variety.com/2026/film/news/joe-carnahan-wrote-bad-boys-5-script-ai-1236973235/
   > “The Rip” writer-director Joe Carnahan recently opened up about his relationship with AI, including how he used the technology to help pen the script for a forthcoming “Bad Boys 5.” On a recent episode of “The Bulwark” podcast, the director discussed what technology he feels has made his work easier, or conversely, more difficult. “They […]
   also: https://mashable.com/entertainment/bad-boys-5-script-ai
 - 3.0 | news | 1 sources: Mashable | 2026-12-13 | Robert De Niro meets his Spotify Audio Twin in SNL sketch | https://mashable.com/entertainment/snl-robert-de-niro-spotify-audio-twin
   > On "SNL," Robert De Niro and Kam Patterson play Spotify audio twins who are into everything from Gucci Mane to Tony Bennett.
-- 3.0 | news | 1 sources: Polygon | 2026-12-12 | Mortal Kombat’s Johnny Cage Was Inspired by an ’80s Action Movie You Can Watch for Free | https://www.polygon.com/bloodsport-jean-claude-van-damme-80s-action-movie-free-streaming/
-  > Bloodsport is streaming free on Pluto TV. Revisit the gloriously ridiculous '80s action movie that made Jean-Claude Van Damme a star.
-- 3.0 | news | 1 sources: Mashable | 2026-12-12 | OpenAI releases GPT-6.3 Astra | https://mashable.com/tech/openai-releases-gpt-6-3-astra
-  > GPT-6.3 Astra has been released and is available to ChatGPT subscribers now.
 - 3.0 | news | 1 sources: Rolling Stone | 2026-12-13 | ‘SNL’ Weekend Update Mocks Jensen Huang’s ‘Parole’ Check-Ins With Congress | https://www.rollingstone.com/tv-movies/tv-movie-news/snl-weekend-update-mocks-jensen-huang-nvidia-parole-congress-1235675133/
   > "To quote Nvidia's HR department: We've got to talk about Jensen Huang again," Colin Jost jokes
 - 3.0 | news | 1 sources: Mashable | 2026-12-13 | Moon phase today: What the Moon will look like on December 13, 2026 | https://mashable.com/science/moon-phase-today-dec-13-2026
   > See the Moon phase expected for December 13, 2026 as well as when the next Full Moon is expected.
+- 3.0 | news | 1 sources: Mashable | 2026-12-13 | Get ChatGPT, Claude, and Gemini for life in one place for just $60 — today only | https://mashable.com/tech/dec-13-chatplayground-ai-unlimited-plan-lifetime-subscriptions
+  > Get lifetime ChatPlayground AI Unlimited for $59.97 (reg. $619) through Dec. 13 during Cyber Monday 2.0.
+- 2.5 | news | 2 sources: Rolling Stone; The Hollywood Reporter | 2026-12-13 | Deen Castronovo, Longtime Journey Drummer, Dead at 62 | https://www.rollingstone.com/music/music-news/deen-castronovo-journey-drummer-dead-obituary-1235675345/
+  > "Deen was an extraordinarily gifted drummer and vocalist whose music touched millions of lives," family said in a statement
+  also: https://www.hollywoodreporter.com/music/music-news/deen-castronovo-dead-journey-drummer-1236775631/
 
-## film (44 stories)
+## film (28 stories)
 - 5.5 | news | 4 sources: BBC World; Rolling Stone; Variety; The Hollywood Reporter | 2026-12-13 | Lee Majors, ‘Six Million Dollar Man’ Star, Dies at 87 | https://variety.com/2026/tv/news/lee-majors-dead-six-million-dollar-man-1236973375/
   > Lee Majors, who starred in TV phenomenon “The Six Million Dollar Man” as well other series including “The Fall Guy” and, early on, “The Big Valley,” has died. He was 87. Faith Majors, his wife, confirmed his death in a statement to Variety. “It is with great sadness that I share that my beloved husband, […]
   also: https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss https://www.rollingstone.com/tv-movies/tv-movie-news/lee-majors-six-million-dollar-man-fall-guy-actor-dead-obit-1235675336/
-- 4.0 | news | 3 sources: Variety; IndieWire; The Hollywood Reporter | 2026-12-12 | Box Office: ‘Zero A.D.: The Birth of Christ’ Lands at No. 1 With $6.28 Million, Overtaking ‘The Hunger Games: Sunrise on the Reaping’ on Friday | https://variety.com/2026/film/box-office/box-office-zero-ad-hunger-games-sunrise-on-the-reaping-1236973111/
-  > The box office reign of “The Hunger Games: Sunrise on the Reaping” has come to an end. Angel Studios’ biblical drama “Zero A.D.: The Birth of Christ” overtook the dystopian prequel for the top spot on Friday, unseating it for the first time since its release. The new release brought in around $6.28 million from […]
-  also: https://variety.com/2026/film/box-office/zero-ad-the-birth-of-christ-box-office-beats-hunger-games-sunrise-on-the-reaping-1236973381/ https://www.indiewire.com/news/box-office/box-office-zero-ad-birth-of-christ-beats-hunger-games-angel-studios-1235236132/
-- 3.0 | news | 1 sources: The Hollywood Reporter | 2026-12-12 | The Year ‘Alien’ Made Oscar Horror History | https://www.hollywoodreporter.com/movies/movie-news/alien-oscar-history-flashback-1236775211/
-  > H.R. Giger’s fusion of organic forms and industrial machinery helped define Ridley Scott’s film and earn it the highest VFX honor.
+- 4.0 | news | 3 sources: Variety; IndieWire; The Hollywood Reporter | 2026-12-13 | Box Office: ‘Zero A. D.: The Birth of Christ’ Beats ‘Hunger Games: Sunrise on the Reaping’ With $14 Million Debut | https://variety.com/2026/film/box-office/zero-ad-the-birth-of-christ-box-office-beats-hunger-games-sunrise-on-the-reaping-1236973381/
+  > In a box office twist, the Angel Studios biblical drama “Zero A. D.: The Birth of Christ” opened to $14 million from 3,400 theaters and narrowly triumphed over Lionsgate’s “The Hunger Games: Sunrise on the Reaping” to claim the No. 1 spot in North America. “Sunrise on the Reaping,” now in its fourth weekend of […]
+  also: https://www.indiewire.com/news/box-office/box-office-zero-ad-birth-of-christ-beats-hunger-games-angel-studios-1235236132/ https://www.hollywoodreporter.com/movies/movie-news/zero-ad-box-office-opening-hunger-games-dunesday-1236775588/
 - 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-13 | Universal Crosses $2 Billion at the Domestic Box Office, Becoming First Studio to Reach Milestone in 2026 | https://variety.com/2026/film/box-office/universal-domestic-box-office-odyssey-super-mario-obsession-1236973337/
   > Universal has officially surpassed $2 billion at the domestic box office, becoming the first studio to reach the milestone in 2026 with less than a month until the new year. This is the second time the studio has hit that number; the first came in 2015, thanks to a slate bolstered by titles like “Jurassic […]
   also: https://www.hollywoodreporter.com/movies/movie-news/universal-first-studio-2-billion-2026-domestic-box-office-1236775592/
-- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-12 | James Cameron Denies ‘Bad Blood’ With Disney After Inking Skydance Deal and Says He’ll Continue the ‘Avatar’ Saga ‘When the Time is Right’ | https://variety.com/2026/film/news/james-cameron-disney-bad-blood-claim-skydance-deal-avatar-1236973187/
-  > James Cameron has responded to claims of a “strained relationship” with Disney after inking a new overall deal with Skydance on Thursday — and has offered insight into when he’ll return to the world of Pandora for another “Avatar” film. On Friday, Cameron took to X to respond to a piece published by TheWrap titled […]
-  also: https://www.hollywoodreporter.com/movies/movie-news/james-cameron-denies-bad-blood-disney-skydance-deal-1236775423/
+- 1.0 | news | 1 sources: Variety | 2026-12-13 | Jean Smart Calls ‘The Family Stone’ Sequel a ‘Big Fat Love Fest’ As Production Wraps: ‘It’s Extraordinary’ | https://variety.com/2026/film/news/jean-smart-the-family-stone-sequel-production-wraps-1236973548/
+  > Jean Smart is giving a glimpse into her experience filming “The Families Stone,” the follow-up to 2005’s beloved holiday classic “The Family Stone.” The “Hacks” star was the only new addition to the cast, which is otherwise comprised completely of returning actors from the original, including Rachel McAdams, Sarah Jessica Parker, Claire Danes, Luke Wilson […]
+- 1.0 | news | 1 sources: Variety | 2026-12-13 | How ‘Wild Horse Nine’ Captured ‘the Essence and Spirit’ of Rapa Nui, One of the World’s Most Isolated Islands | https://variety.com/2026/film/global/wild-horse-nine-rapa-nui-1236973500/
+  > For director Martin McDonagh, shooting “Wild Horse Nine” on Easter Island, known locally as Rapa Nui, was “non-negotiable.” Easter Island, which is in the middle of the Pacific Ocean, is one of the world’s most isolated inhabited islands. Its closest inhabited neighbor is Pitcairn Island, 1,200 miles to the west, and it is 2,200 miles […]
 
 ## other (1 stories)
 - 4.0 | news | 1 sources: Atlas Obscura | 2026-12-12 | AO’s Most Viral Reddit Moments of 2026 | https://www.atlasobscura.com/articles/viral-reddit-moments-2026
