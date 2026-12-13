@@ -1,8 +1,10 @@
-# music — 2026-12-13 (Tokyo) — 40 items
+# music — 2026-12-13 (Tokyo) — 42 items
 # kind | source | published | title | link
 
 - news | Gearnews | 2026-12-12 | Christmas Guitar Gear Wishlist: 5 Dream Products I’d Love to Own | https://www.gearnews.com/christmas-guitar-gear-5-dream-products-id-love/
 - news | Gearnews | 2026-12-12 | Win a Universal Audio Volt 2 Max – Xmas Raffle! | https://www.gearnews.com/win-a-universal-audio-volt-2-max-xmas-raffle/
+- news | Gearnews | 2026-12-13 | Keyspike, Amped Omni Free, DBridge: Free Plugins of the Week | https://www.gearnews.com/keyspike-free-plugins/
+- news | KVR Audio instruments news | 2026-12-12 | SampleScience releases Kaleodoscopic Sounds - free analog ambient instrument | https://www.kvraudio.com/news/samplescience-releases-kaleodoscopic-sounds---free-analog-ambient-instrument-70545?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70545
 - news | KVR new plugins & apps | 2026-12-11 | TheForest Frambuesa | https://www.kvraudio.com/product/frambuesa-by-theforest?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42166
 - news | KVR new plugins & apps | 2026-12-11 | k.odk Tīwesdæg | https://www.kvraudio.com/product/tiwesdaeg-by-k-odk?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42174
 - news | KVR new plugins & apps | 2026-12-11 | k.odk Wōdnesdæg | https://www.kvraudio.com/product/wodnesdaeg-by-k-odk?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42175

@@ -1,5 +1,5 @@
 # Candidates — 2026-12-13 (Tokyo) — last 24h
-# 612 items collected, 595 after mutes, 525 distinct stories; top stories per section below.
+# 597 items collected, 592 after mutes, 523 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
@@ -8,6 +8,9 @@
 - 8.5 | news | 6 sources: The Guardian World; France 24; Al Jazeera; DW World +2 | 2026-12-12 | Catalan separatist leader returns to Spain after nine years in exile | https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile
   > Carles Puigdemont reiterates call for an independent Catalonia as he is greeted by thousands of supporters Carles Puigdemont, who was the leader of Catalonia’s failed attempt at independence in 2017, returned to Spain after nine years in exilereiterating his call for an independent Catalonia. Puigdemont had been given amnesty and was greeted on Saturday by thousands of supporters waving Catalan…
   also: https://www.france24.com/en/tv-shows/spotlight/20261212-the-return-of-the-spanish-separatist https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return?traffic_source=rss
+- 6.0 | news | 3 sources: Al Jazeera; France 24; BBC World | 2026-12-12 | What we know: The Serbian factory blast devastating an entire town | https://www.france24.com/en/europe/20261212-what-we-know-the-serbian-factory-blast-devastating-an-entire-town
+  > A massive blast in a southwest suburb of Serbia's capital Belgrade rocked an explosives factory on Saturday, devastating a nearby small town. A preliminary report puts the death toll at 11 and the number of injured at more than 1,600, while authorities have ordered the evacuation of the town. Officials have not ruled out sabotage as a potential cause.
+  also: https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications?traffic_source=rss https://www.france24.com/en/tv-shows/spotlight/20261212-accident-or-sabotage-serbia-s-factory-disaster
 - 6.0 | news | 3 sources: The Guardian World; Japan Today; Al Jazeera | 2026-12-12 | Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports | https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia
   > US president reportedly questions Ukrainian president’s commitment to ending war Russia is waging in his country Donald Trump’s turbulent relationship with Volodymyr ⁠Zelenskyy has again hit trouble, with the US president reportedly raising his voice at his Ukrainian counterpart and questioning whether he was committed to ending the war being waged by Russia in his country. In a tense 50-minute…
   also: https://japantoday.com/category/world/trump-urges-zelenskiy-to-go-to-moscow-for-peace-talks-ft-reports https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss
@@ -17,14 +20,14 @@
   > Doctors perform emergency surgery after detecting vital signs from baby, whose father was also killed in the attack Doctors in Gaza managed to save a baby from his mother’s womb, delivering him successfully shortly after his mother and father were killed by an Israeli airstrike on their home overnight. Staff performed an emergency surgery to save the baby, who has not yet been given a name, after…
   also: https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike
 - 4.5 | news | 2 sources: The Guardian World; Al Jazeera | 2026-12-12 | UK’s nuclear agency forced to suspend operations after cybersecurity breach | https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach
-  > UK Atomic Energy Authority confirmed incident on Friday, but it is yet to disclose cause or potential perpetrator The UK’s nuclear research agency has confirmed a cybersecurity breach, the latest in a spate of cyber-attacks on government, political and company systems. The UK Atomic Energy Authority discovered a breach earlier this week, forcing it to suspend a range of its operations. The…
+  > UK Atomic Energy Authority confirmed incident on Friday, but it is yet to disclose cause or potential perpetrator The UK’s nuclear research agency has…
   also: https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss
-- 4.5 | news | 2 sources: Al Jazeera; France 24 | 2026-12-12 | What we know: The Serbian factory blast devastating an entire town | https://www.france24.com/en/europe/20261212-what-we-know-the-serbian-factory-blast-devastating-an-entire-town
-  > A massive blast in a southwest suburb of Serbia's capital Belgrade rocked an explosives factory on Saturday, devastating a nearby small town. A preliminary…
-  also: https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications?traffic_source=rss https://www.france24.com/en/tv-shows/spotlight/20261212-accident-or-sabotage-serbia-s-factory-disaster
 - 4.5 | news | 2 sources: BBC World; France 24 | 2026-12-13 | Serbia begins three days of national mourning after deadly explosives plant blast | https://www.france24.com/en/europe/20261213-serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast
   > Serbia on Sunday began three days of national mourning for the victims of a massive blast at an explosives factory near Belgrade that killed 11 people and…
-  also: https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations
+  also: https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss https://www.france24.com/en/serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast
+- 4.5 | news | 2 sources: New York Times World; CNBC Top News | 2026-12-13 | Canada clinches India trade deal with farm tariff concessions, investment pledges | https://www.cnbc.com/2026/12/13/canada-clinches-india-trade-deal-with-farm-tariff-concessions.html
+  > Canadian Prime Minister Mark Carney said the two sides have completed negotiations on a deal that will eliminate or reduce tariffs on 95% of bilateral trade.
+  also: https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html
 - 4.0 | news | 3 sources: Al Jazeera; Japan Today; CNBC Top News | 2026-12-12 | Trump signs bill to avert government shutdown | https://japantoday.com/category/world/trump-signs-bill-to-avert-government-shutdown
   > U.S. President Donald Trump has signed a measure to ‌head off a damaging government shutdown, the White House said on Saturday. The US Senate voted 82-14 on…
   also: https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html
@@ -36,13 +39,13 @@
 - 3.0 | news | 1 sources: France 24 | 2026-12-12 | Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks | https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war
   > US President Donald Trump insisted on Saturday that his Russian counterpart Vladimir Putin would “stop” the escalation of the Ukraine war, a day after Russian…
   also: https://www.france24.com/en/putin-agrees-to-holiday-ceasefire
-- 3.0 | news | 1 sources: Al Jazeera | 2026-12-12 | ‘It is not getting better’: Poverty rises again in Milei’s Argentina | https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina?traffic_source=rss
-  > Inflation has fallen, but poverty is increasing with less than a year until Argentine elections.
 
-## japan (52 stories)
+## japan (58 stories)
 - 4.0 | news | 1 sources: Nikkei Asia |  | BOJ and Japan banks race to catch up on tokenized deposits | https://asia.nikkei.com/business/finance/boj-and-japan-banks-race-to-catch-up-on-tokenized-deposits
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-13 | Booking.com travelers generate 6.5 trillion yen in Japan economic output | https://www.japantimes.co.jp/business/2026/12/13/companies/booking-travelers-japan-economic-output/
   > The spending supported 454,000 jobs in the tourism, food service and related industries, including suppliers, the report also estimated.
+- 4.0 | news | 1 sources: The Japan Times | 2026-12-13 | The women who built Japan’s economy now struggle to get by | https://www.japantimes.co.jp/business/2026/12/13/economy/women-japan-economy-struggle/
+  > Though the wage gap has narrowed in recent years, Japan has the widest gender pension gap in the developed world.
 - 3.0 | news | 1 sources: Japan Today | 2026-12-12 | N Korea denounces Japan's recent deployment of long-range missiles | https://japantoday.com/category/politics/update1-n.-korea-denounces-japan%27s-recent-deployment-of-long-range-missiles
   > North Korea on Saturday denounced Japan's recent deployment of a long-range missile system in Hokkaido, claiming the country's "neo-militarists' moves" to enhance its preemptive attack capabilities have had…
 - 3.0 | news | 1 sources: Japan Today | 2026-12-12 | BTS, Bruno Mars and The Weeknd had the highest-grossing tours in 2026: See the top 10 | https://japantoday.com/category/entertainment/bts-bruno-mars-and-the-weeknd-had-the-highest-grossing-tours-in-2026-see-the-top-10
@@ -56,7 +59,6 @@
 - 2.5 | news | 2 sources: Japan Today; The Japan Times | 2026-12-12 | Mao Shimada captures gold at Grand Prix Final as Japan sweeps podium | https://www.japantimes.co.jp/sports/2026/12/13/more-sports/shimada-wins-grand-prix-final/
   > Expectations had been high for the four-time junior world champion, skating in her first senior Grand Prix Final, and she rose to the occasion — closing out…
   also: https://japantoday.com/category/sports/teen-skater-mao-shimada-dazzles-to-win-grand-prix-final-as-japan-sweeps-podium
-- 1.0 | news | 1 sources: Nikkei Asia |  | 7-Eleven Japan woos 1mn Vietnamese, Nepalese residents with new food lineup | https://asia.nikkei.com/business/retail/7-eleven-japan-woos-1mn-vietnamese-nepalese-residents-with-new-food-lineup
 
 ## markets (27 stories)
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-12 | AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling | https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html
@@ -80,7 +82,7 @@
 - 1.0 | news | 1 sources: CNBC Top News | 2026-12-12 | PepsiCo board to consider candidates to replace CEO Laguarta, WSJ reports | https://www.cnbc.com/2026/12/12/pepsico-board-ceo-laguarta.html
   > Laguarta, who also serves as chairman, has faced mounting pressure to deliver a turnaround.
 
-## tech (66 stories)
+## tech (63 stories)
 - 6.0 | blog | 1 sources: Simon Willison | 2026-12-12 | datasette-auth-atproto 0.1 | https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/
   > Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to…
   also: https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/
@@ -186,7 +188,7 @@
 - 1.0 | news | 1 sources: Space.com | 2026-12-12 | The Geminid meteor shower peaks Dec. 13-14 with up to 150 meteors per hour: Here's how to see it | https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-peaks-dec-13-14-with-up-to-150-meteors-per-hour-heres-how-to-see-it
   > One of the best meteor showers of the year is here.
 
-## music (55 stories)
+## music (50 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-12 | Lemus al-fx-quad2 | https://www.kvraudio.com/product/al-fx-quad2-by-lemus?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42218
   > Here's how close we got: The firmware is the real one - the 2.01 EPROM runs from reset on an emulated 80C31 (MAME's MCS-51 core). The panel, the display with its routing diagram, MIDI, the battery RAM, the service manual's self-test and its reinitialization all work because the firmware drives them. The effects chip is decoded - Alesis's DSP1 has no public documentation, so we worked out its…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-12 | TripperMusic WaveFreezer: Spectral Freeze Synth | https://www.kvraudio.com/product/wavefreezer-spectral-freeze-synth-by-trippermusic?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42204

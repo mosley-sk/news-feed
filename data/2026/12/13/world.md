@@ -1,4 +1,4 @@
-# world — 2026-12-13 (Tokyo) — 107 items
+# world — 2026-12-13 (Tokyo) — 127 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-12 | Palestinian triathlete chases Olympic dream in brother’s memory | https://www.aljazeera.com/video/newsfeed/2026/12/12/palestinian-triathlete-chases-olympic-dream-in-brothers-memory?traffic_source=rss
@@ -53,6 +53,12 @@
 - news | Al Jazeera | 2026-12-13 | French right-wing mayor to hold first major presidential campaign rally | https://www.aljazeera.com/news/2026/12/13/french-right-wing-mayor-to-hold-first-major-presidential-campaign-rally?traffic_source=rss
 - news | Al Jazeera | 2026-12-13 | Protests in Italy call for Meloni’s resignation over high cost of living | https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-italy-call-for-melonis-resignation-over-high-cost-of-living?traffic_source=rss
 - news | Al Jazeera | 2026-12-13 | South Africa’s poorest pupils still learning under asbestos roofs | https://www.aljazeera.com/news/2026/12/13/south-africas-poorest-pupils-still-learning-under-asbestos-roofs?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Huckabee: Palestinians cause more violence than Israelis in the West Bank | https://www.aljazeera.com/video/newsfeed/2026/12/13/huckabee-says-palestinians-cause-more-violence-than-israelis-in-the-occupie?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Israel’s new government seals the exclusion of Palestinian citizens | https://www.aljazeera.com/opinions/2026/12/13/israels-new-government-seals-the-exclusion-of-palestinian-citizens?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Hezbollah supporters protest in Lebanon for 12th straight day | https://www.aljazeera.com/video/newsfeed/2026/12/13/hezbollah-supporters-protest-in-lebanon-for-12th-straight-day?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | What the Houthis really want | https://www.aljazeera.com/opinions/2026/12/13/what-the-houthis-really-want?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | US Senator displays bomb casing decorated for Christmas | https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_us-senator-displays-bomb-casing-for-christmas-131226?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Escaped tiger captured in India after eight-day search | https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search?traffic_source=rss
 - news | BBC Asia | 2026-12-13 | The hunt for missing flight MH370 is back on - but would finding it solve the mystery? | https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | Serbia explosion survivor describes waking to screams as blasts rocked homes | https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | Belgium's prime minister resigns after failed budget negotiations | https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss
@@ -60,10 +66,16 @@
 - news | BBC World | 2026-12-12 | Blast at Serbia explosives factory kills 11 and injures more than 1,700 | https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | 500 applications and no luck: A top student's battle to find a job in China | https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US | https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-13 | Volunteers give mattresses and food to those displaced by Serbian blast | https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-13 | It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25 | https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-13 | Escaped tiger recaptured alive in India after a week on loose | https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-13 | 'My world fell apart' - Cuban migrant deported by US to Central African Republic | https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-13 | What we know about the deadly Serbia factory blast | https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-12 | Why Indian men and women migrate to different places | https://www.dw.com/en/why-indian-men-and-women-migrate-to-different-places/a-80202034?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-12 | Serbia: Is the Balkans' arms powerhouse in trouble? | https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-12 | In Gaza, Morocco balances ties with Israel and aid for Palestinians | https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-13 | Ukrainian steel town in dire straits as Russia's war grinds on | https://www.dw.com/en/ukrainian-steel-town-in-dire-straits-as-russia-s-war-grinds-on/a-80193361?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-13 | HAYI terror group, active in Europe, believed to be linked to Iran | https://www.dw.com/en/hayi-terror-group-active-in-europe-believed-to-be-linked-to-iran/a-80205339?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-12 | Deadly blast hits Serbian factory, injuring hundreds of people | https://www.france24.com/en/video/20261212-deadly-blast-hits-serbian-factory-injuring-hundreds-of-people
 - news | France 24 | 2026-12-12 | Gaza doctors save baby from womb of mother killed in Israeli airstrike | https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike
 - news | France 24 | 2026-12-12 | Houthis say 55 killed in prison strike | https://www.france24.com/en/houthis-say-55-killed-in-prison-strike
@@ -74,9 +86,14 @@
 - news | France 24 | 2026-12-12 | The return of the Spanish Separatist | https://www.france24.com/en/tv-shows/spotlight/20261212-the-return-of-the-spanish-separatist
 - news | France 24 | 2026-12-12 | Accident or Sabotage? Serbia’s factory disaster | https://www.france24.com/en/tv-shows/spotlight/20261212-accident-or-sabotage-serbia-s-factory-disaster
 - news | France 24 | 2026-12-12 | Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks | https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war
+- news | France 24 | 2026-12-12 | Israelis hold rival rallies for and against Eisenkot, Netanyahu supporters clash with police | https://www.france24.com/en/middle-east/20261212-israelis-hold-rival-rallies-for-and-against-eisenkot-police-clashes-erupt
 - news | France 24 | 2026-12-12 | Iran's Mojtaba Khamenei declines title of top religious authority | https://www.france24.com/en/middle-east/20261212-iran-s-mojtaba-khamenei-declines-title-of-top-religious-authority
 - news | France 24 | 2026-12-12 | Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen | https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen
 - news | France 24 | 2026-12-13 | Serbia begins three days of national mourning after deadly explosives plant blast | https://www.france24.com/en/europe/20261213-serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast
+- news | France 24 | 2026-12-13 | Serbia begins three days of national mourning after deadly explosives plant blast | https://www.france24.com/en/serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast
+- news | France 24 | 2026-12-13 | Prva Iskra explosives factory plays strategic role in Serbia's defence industry | https://www.france24.com/en/prva-iskra-explosives-factory-plays-strategic-role-in-serbia-s-defence-industry
+- news | France 24 | 2026-12-13 | Israelis hold rival rallies for and against Eisenkot | https://www.france24.com/en/israelis-hold-rival-rallies-for-and-against-eisenkot
+- news | France 24 | 2026-12-13 | French right-wing presidential hopeful Lisnard holds key campaign rally | https://www.france24.com/en/france/20261213-french-right-wing-presidential-hopeful-lisnard-holds-key-campaign-rally
 - news | NPR World | 2026-12-12 | As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril | https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril
 - news | NPR World | 2026-12-12 | Massive explosion rips through Serbian sky early Saturday morning | https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning
 - news | New York Times World | 2026-12-12 | A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul. | https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html
@@ -89,6 +106,8 @@
 - news | New York Times World | 2026-12-12 | Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds | https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html
 - news | New York Times World | 2026-12-12 | Canada and India Reach Sweeping Trade Deal | https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html
 - news | New York Times World | 2026-12-13 | Thousands Heed Netanyahu’s Call to Protest Israel’s New Government | https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html
+- news | New York Times World | 2026-12-13 | A Year After Bondi Massacre, Australia Struggles for Unity | https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html
+- news | New York Times World | 2026-12-13 | For Teenage Hero of Bondi, a Year of Recovery and Rediscovery | https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html
 - news | The Guardian World | 2026-12-12 | Blow to Labor’s news media plan as Meta refuses to strike deals with Australian publishers | https://www.theguardian.com/media/2026/dec/13/meta-refuses-news-media-bargaining-deals-australian-publishers-advertising-levy-labor
 - news | The Guardian World | 2026-12-12 | Catalan separatist leader returns to Spain after nine years in exile | https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile
 - news | The Guardian World | 2026-12-12 | UK’s nuclear agency forced to suspend operations after cybersecurity breach | https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach
@@ -107,4 +126,5 @@
 - news | The Guardian World | 2026-12-13 | Why did the emu dad and dozens of chicks cross the road in this remote Australian town? | https://www.theguardian.com/environment/2026/dec/13/emu-dad-and-dozens-of-chicks-cross-the-road-remote-western-australia-town
 - news | The Guardian World | 2026-12-13 | Can Europe create a rival to Elon Musk’s Starlink? | https://www.theguardian.com/business/2026/dec/13/can-europe-create-satellite-rival-to-elon-musk-starlink
 - news | The Guardian World | 2026-12-13 | The four key items in Andy Burnham’s bulging in-tray | https://www.theguardian.com/global/2026/dec/13/the-four-key-items-in-andy-burnhams-bulging-in-tray
+- news | The Guardian World | 2026-12-13 | ‘I feel such despair’: public sector pensions stopped without warning amid admin chaos | https://www.theguardian.com/politics/2026/dec/13/civil-service-teachers-pensions-schemes-admin-income-capita
 - official | UN News | 2026-12-12 | Bringing war-torn Gaza’s historic Firas Market back to life | https://news.un.org/feed/view/en/story/2026/12/1168987

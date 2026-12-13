@@ -1,7 +1,8 @@
-# tech — 2026-12-13 (Tokyo) — 41 items
+# tech — 2026-12-13 (Tokyo) — 51 items
 # kind | source | published | title | link
 
 - news | Hacker News (200+ points) | 2026-12-09 | I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet | https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html
+- news | Hacker News (200+ points) | 2026-12-12 | Acorn Computers co-founder Chris Curry dies aged 80 | https://www.bbc.co.uk/news/articles/cw62p1pevy79o
 - news | Hacker News (200+ points) | 2026-12-12 | Notes on the TRACE Act | https://neilmacintyre.com/posts/trace-act/
 - news | Hacker News (200+ points) | 2026-12-12 | Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent | https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups
 - news | Hacker News (200+ points) | 2026-12-12 | Show HN: Building a peer to peer "internet" | https://github.com/plainprince/pwb
@@ -36,6 +37,15 @@
 - news | Techmeme | 2026-12-13 | Peru's central bank pilots TAPP, an open payments platform modeled after India's UPI, to challenge Yape, used by half of the country's population (Carla Samon Ros/Bloomberg) | https://www.techmeme.com/261212/p22#a261212p22
 - news | Techmeme | 2026-12-13 | Seagate says it has sold out 2027's production volume; gross margins, once at 20%, have risen to 60%; and it keeps upping HDD prices but failing to find a peak (Kunal Khullar/Tom's Hardware) | https://www.techmeme.com/261212/p23#a261212p23
 - news | Techmeme | 2026-12-13 | India says messaging apps like WhatsApp must link new accounts to a phone's SIM card from January 1; the rules for existing users will also be tightened (Reuters) | https://www.techmeme.com/261213/p1#a261213p1
+- news | Techmeme | 2026-12-13 | Leaked documents show Moscow-based fintech A7, which ran a Kremlin-backed money laundering network, moved $10B+ worth of USDT in the six months to August 2025 (Financial Times) | https://www.techmeme.com/261213/p2#a261213p2
+- news | Techmeme | 2026-12-13 | Sources: Xi Jinping was unsatisfied with Shanghai's AI industry progress, which played a role in the ouster of the city's former party chief Chen Jining (Lingling Wei/Wall Street Journal) | https://www.techmeme.com/261213/p3#a261213p3
+- news | Techmeme | 2026-12-13 | Nord Quantique, which is building qubit-level error correction tech, raised a $34M Series A extension, bringing its total Series A to $64M at a $1.4B valuation (Madison McLauchlan/BetaKit) | https://www.techmeme.com/261213/p4#a261213p4
+- news | Techmeme | 2026-12-13 | Big funds like BlackRock and Fidelity joining efforts to shore up Bitcoin's security amid AI encryption fears risk a clash with ideological Bitcoin hardliners (Wall Street Journal) | https://www.techmeme.com/261213/p5#a261213p5
+- news | Techmeme | 2026-12-13 | Sonera, which develops compliance technology for businesses to manage outbound customer communications, raised $126M from Silversmith (Ventureburn) | https://www.techmeme.com/261213/p6#a261213p6
+- news | Techmeme | 2026-12-13 | Berlin- and NY-based Rematiq, which offers AI-powered regulatory automation software for medical device and life sciences companies, raised a $23M Series A (Abhinaya Prabhu/Tech Funding News) | https://www.techmeme.com/261213/p7#a261213p7
+- news | Techmeme | 2026-12-13 | Setpoint, whose AI-powered tools help lenders and borrowers navigate asset-backed financing transactions, raised ~$330M from Hg to drive its European expansion (Dan Willis/FinTech Global) | https://www.techmeme.com/261213/p8#a261213p8
+- news | Techmeme | 2026-12-13 | China-based Kairos Materials, which develops AI tools that combine with lab experiments and engineering for materials discovery, raised a ~$100M pre-Series A (TechNode) | https://www.techmeme.com/261213/p9#a261213p9
+- news | Techmeme | 2026-12-13 | A look at the increasingly prevalent companies and academic facilities that combine robotics and AI to keep a constant cycle of experiments running (Rachel Brazil/Knowable Magazine) | https://www.techmeme.com/261213/p10#a261213p10
 - news | The Verge | 2026-12-12 | Why the SpaceX-Tesla merger fell apart | https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart
 - news | The Verge | 2026-12-12 | Boys Noize on his tech obsessions and investing in yourself | https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire
 - news | The Verge | 2026-12-12 | Ledger tells Taproot users to move funds | https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds

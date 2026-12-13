@@ -1,4 +1,4 @@
-# japan — 2026-12-13 (Tokyo) — 48 items
+# japan — 2026-12-13 (Tokyo) — 57 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-12 | Trump urges Zelenskyy to go to Moscow for peace talks, FT reports | https://japantoday.com/category/world/trump-urges-zelenskiy-to-go-to-moscow-for-peace-talks-ft-reports
@@ -18,6 +18,9 @@
 - news | Japan Today | 2026-12-12 | More chaos at Man City, this time on the field in a wild draw with Chelsea | https://japantoday.com/category/sports/liverpool-stumbles-again-in-premier-league-as-newcastle-brentford-strike-early-in-wins
 - news | Japan Today | 2026-12-12 | Nick Kyrgios makes a low-key return after cocaine ban, eyeing an Australian Open tennis wild card | https://japantoday.com/category/sports/nick-kyrgios-makes-a-low-key-return-after-cocaine-ban-eyeing-an-australian-open-tennis-wild-card
 - news | Japan Today | 2026-12-12 | Clayton has record test debut but New Zealand still has Australia in strife in 1st cricket test | https://japantoday.com/category/sports/blundell-hits-a-century-as-new-zealand-takes-a-101-run-lead-in-1st-cricket-test-against-australia
+- news | Japan Today | 2026-12-13 | Woman found murdered in Tokyo; police suspect involvement of man who died by suicide | https://japantoday.com/category/crime/woman-found-dead-in-tokyo-police-suspect-involvement-of-man-who-died-by-suicide
+- news | Japan Today | 2026-12-13 | ANA sets up firm to train pilots amid rising travel demand | https://japantoday.com/category/business/ana-sets-up-firm-to-train-pilots-amid-shortage-fears-rising-travel-demand
+- news | Japan Today | 2026-12-13 | Rugby club apologizes for violent conduct by players Ioane, Pieterse | https://japantoday.com/category/sports/rugby-liners-apologize-for-violent-conduct-by-players-ioane-pieterse
 - news | Nikkei Asia |  | 7-Eleven Japan woos 1mn Vietnamese, Nepalese residents with new food lineup | https://asia.nikkei.com/business/retail/7-eleven-japan-woos-1mn-vietnamese-nepalese-residents-with-new-food-lineup
 - news | Nikkei Asia |  | Well-behaved chatbots may support children, but cannot replace humans | https://asia.nikkei.com/opinion/well-behaved-chatbots-may-support-children-but-cannot-replace-humans
 - news | Nikkei Asia |  | Japan, Ecuador move toward trade talks as Tokyo expands South American ties | https://asia.nikkei.com/economy/trade/japan-ecuador-move-toward-trade-talks-as-tokyo-expands-south-american-ties
@@ -49,3 +52,9 @@
 - news | The Japan Times | 2026-12-13 | Japan fans mourn death of Punch, the lonely monkey, with flowers | https://www.japantimes.co.jp/news/2026/12/13/japan/japan-fans-death-punch-monkey/
 - news | The Japan Times | 2026-12-13 | Booking.com travelers generate 6.5 trillion yen in Japan economic output | https://www.japantimes.co.jp/business/2026/12/13/companies/booking-travelers-japan-economic-output/
 - news | The Japan Times | 2026-12-13 | 40% of Japan governors see need to manage foreign national intake | https://www.japantimes.co.jp/news/2026/12/13/japan/politics/governors-need-foreigners-quantitative-management/
+- news | The Japan Times | 2026-12-13 | Hiroshima A-bomb-surviving cherry tree to become “tsuzumi” drums | https://www.japantimes.co.jp/news/2026/12/13/japan/hiroshima-cherry-tree-drums/
+- news | The Japan Times | 2026-12-13 | Netanyahu vows to fight Israel’s new government. It might be his last stand. | https://www.japantimes.co.jp/news/2026/12/13/world/politics/netanyahu-israel-new-government/
+- news | The Japan Times | 2026-12-13 | The women who built Japan’s economy now struggle to get by | https://www.japantimes.co.jp/business/2026/12/13/economy/women-japan-economy-struggle/
+- news | The Japan Times | 2026-12-13 | How a quirk of Russian geography suddenly became a flash point with Europe | https://www.japantimes.co.jp/news/2026/12/13/world/politics/russian-geography-flash-point-europe/
+- news | The Japan Times | 2026-12-13 | Ohio State star Jeremiah Smith wins Heisman Trophy | https://www.japantimes.co.jp/sports/2026/12/13/more-sports/jeremiah-smith-heisman-trophy/
+- news | The Japan Times | 2026-12-13 | Decision on NBA expansion to Seattle unlikely to be finalized until 2027 | https://www.japantimes.co.jp/sports/2026/12/13/basketball/nba/seattle-expansion-team-seattle/
