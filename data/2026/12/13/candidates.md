@@ -1,10 +1,10 @@
 # Candidates — 2026-12-13 (Tokyo) — last 24h
-# 721 items collected, 703 after mutes, 627 distinct stories; top stories per section below.
+# 713 items collected, 695 after mutes, 619 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (159 stories)
+## world (158 stories)
 - 8.5 | news | 6 sources: The Guardian World; France 24; Al Jazeera; DW World +2 | 2026-12-12 | Catalan separatist leader returns to Spain after nine years in exile | https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile
   > Carles Puigdemont reiterates call for an independent Catalonia as he is greeted by thousands of supporters Carles Puigdemont, who was the leader of Catalonia’s failed attempt at independence in 2017, returned to Spain after nine years in exilereiterating his call for an independent Catalonia. Puigdemont had been given amnesty and was greeted on Saturday by thousands of supporters waving Catalan…
   also: https://www.france24.com/en/tv-shows/spotlight/20261212-the-return-of-the-spanish-separatist https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return?traffic_source=rss
@@ -16,8 +16,11 @@
 - 5.5 | news | 4 sources: Al Jazeera; The Guardian World; France 24; BBC World | 2026-12-12 | Gaza baby saved by C-section after Israeli airstrike kills mother | https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother
   > Doctors perform emergency surgery after detecting vital signs from baby, whose father was also killed in the attack Doctors in Gaza managed to save a baby from his mother’s womb, delivering him successfully shortly after his mother and father were killed by an Israeli airstrike on their home overnight. Staff performed an emergency surgery to save the baby, who has not yet been given a name, after…
   also: https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike
+- 5.5 | news | 4 sources: New York Times World; Al Jazeera; France 24; DW World | 2026-12-12 | Narendra Modi to meet Carney on Saturday | https://www.france24.com/en/narendra-modi-to-meet-carney-on-saturday
+  > Indian Prime Minister Narendra Modi has hailed a new chapter in relations with Canada, following years of diplomatic tensions. Modi arrived in Toronto on Friday, where he and Canadian Prime Minister Mark Carney are expected to finalise a new trade deal. The visit comes two years after both countries expelled each other’s diplomats amid allegations of murder and intimidation on Canadian soil. Eva…
+  also: https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html https://www.aljazeera.com/video/newsfeed/2026/12/12/indias-modi-faces-sikh-protesters-at-toronto-rally?traffic_source=rss
 - 5.5 | news | 4 sources: The Japan Times; BBC World; France 24; Al Jazeera | 2026-12-12 | US Senate passes stopgap funding bill to avert Christmas shutdown | https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown
-  > The Republican-led ⁠US Senate passed legislation late Friday to avert a holiday-season government shutdown just hours before a midnight deadline. While Democrats failed to include restrictions on military funding for the Iran war, the bill, which will be signed into law by President Donald Trump, keep most federal agencies funded until March 19.
+  > The Republican-led ⁠US Senate passed legislation late Friday to avert a holiday-season government shutdown just hours before a midnight deadline. While…
   also: https://www.japantimes.co.jp/news/2026/12/12/world/politics/us-congress-funding-bill-passes-shutdown/ https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss
 - 4.5 | news | 2 sources: The Guardian World; Al Jazeera | 2026-12-12 | UK’s nuclear agency forced to suspend operations after cybersecurity breach | https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach
   > UK Atomic Energy Authority confirmed incident on Friday, but it is yet to disclose cause or potential perpetrator The UK’s nuclear research agency has…
@@ -31,36 +34,32 @@
 - 4.0 | news | 3 sources: Al Jazeera; Japan Today; CNBC Top News | 2026-12-12 | Trump signs bill to avert government shutdown | https://japantoday.com/category/world/trump-signs-bill-to-avert-government-shutdown
   > U.S. President Donald Trump has signed a measure to ‌head off a damaging government shutdown, the White House said on Saturday. The US Senate voted 82-14 on…
   also: https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html
-- 4.0 | news | 3 sources: Japan Today; New York Times World; France 24 | 2026-12-12 | Narendra Modi to meet Carney on Saturday | https://www.france24.com/en/narendra-modi-to-meet-carney-on-saturday
-  > Indian Prime Minister Narendra Modi has hailed a new chapter in relations with Canada, following years of diplomatic tensions. Modi arrived in Toronto on…
-  also: https://japantoday.com/category/world/modi-arrives-in-canada-for-first-visit-in-a-decade-as-protesters-gather-outside-toronto-rally https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html
 - 4.0 | news | 1 sources: BBC World | 2026-12-11 | Eritrea threatens UK with 'reciprocal measures' over visa ban | https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss
   > The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.
 - 3.0 | news | 1 sources: New York Times World | 2026-12-12 | A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul. | https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html
   > Neiry, a Moscow neuroscience firm, claims its neural implants turn the birds into remote-controlled photography drones. Scientists are skeptical that the…
   also: https://www.nytimes.com/2026/12/12/world/europe/a-company-says-it-has-turned-pigeons-into-drones-scientists-are-crying-foul.html
 
-## japan (50 stories)
-- 6.0 | news | 1 sources: The Japan Times | 2026-12-11 | Yen hovers near levels strategists flag for intervention risks | https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/
-  > The currency fell 0.4% this week to trade at ¥161.39 against the dollar as of midday Friday trading in New York.
-- 5.0 | news | 1 sources: Nikkei Asia |  | US battery probe poses new tariff threat for China and Asian suppliers | https://asia.nikkei.com/economy/trade-war/trump-tariffs/us-battery-probe-poses-new-tariff-threat-for-china-and-asian-suppliers
+## japan (47 stories)
 - 4.5 | news | 2 sources: The Japan Times; France 24 | 2026-12-12 | Putin agrees to holiday ceasefire | https://www.france24.com/en/putin-agrees-to-holiday-ceasefire
   > Ukraine says it is ready for a ceasefire over Christmas and the New Year, although Kyiv and Moscow have yet to agree on the exact dates. French President Emmanuel Macron is urging Donald Trump to invite Volodymyr Zelensky to next week’s G20 summit in Miami, hoping the meeting could pave the way for a truce. Jack Pownall has more.
   also: https://www.japantimes.co.jp/news/2026/12/12/world/russia-putin-holiday-ceasefire-ukraine/
+- 4.0 | news | 1 sources: Nikkei Asia |  | BOJ and Japan banks race to catch up on tokenized deposits | https://asia.nikkei.com/business/finance/boj-and-japan-banks-race-to-catch-up-on-tokenized-deposits
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-11 | Hacker says he posted documents of world leaders in immigration system breach | https://www.japantimes.co.jp/news/2026/12/12/world/hacker-world-leaders-breach/
   > The claims land as warnings grow worldwide about cybersecurity risks as advances in AI reveal vulnerabilities in online systems.
 - 3.0 | news | 1 sources: Japan Today | 2026-12-12 | N Korea denounces Japan's recent deployment of long-range missiles | https://japantoday.com/category/politics/update1-n.-korea-denounces-japan%27s-recent-deployment-of-long-range-missiles
   > North Korea on Saturday denounced Japan's recent deployment of a long-range missile system in Hokkaido, claiming the country's "neo-militarists' moves" to enhance its preemptive attack capabilities have had…
 - 3.0 | news | 1 sources: Japan Today | 2026-12-12 | BTS, Bruno Mars and The Weeknd had the highest-grossing tours in 2026: See the top 10 | https://japantoday.com/category/entertainment/bts-bruno-mars-and-the-weeknd-had-the-highest-grossing-tours-in-2026-see-the-top-10
-  > Who had the biggest tours in 2026? The results might surprise you — but they shouldn't. According to Pollstar, who shared their top 10 highest-grossing tours…
+  > Who had the biggest tours in 2026? The results might surprise you — but they shouldn't. According to Pollstar, who shared their top 10 highest-grossing tours of 2026…
 - 3.0 | news | 1 sources: Nikkei Asia |  | US-China AI safety talks falter under fresh chip export curbs | https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs
 - 2.5 | news | 2 sources: Japan Today; The Japan Times | 2026-12-12 | Mao Shimada captures gold at Grand Prix Final as Japan sweeps podium | https://www.japantimes.co.jp/sports/2026/12/13/more-sports/shimada-wins-grand-prix-final/
   > Expectations had been high for the four-time junior world champion, skating in her first senior Grand Prix Final, and she rose to the occasion — closing out…
   also: https://japantoday.com/category/sports/teen-skater-mao-shimada-dazzles-to-win-grand-prix-final-as-japan-sweeps-podium
-- 2.5 | news | 2 sources: The Japan Times; New York Times World | 2026-12-12 | Ethel Caterham, World’s Oldest Person, Dies at 117 | https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html
-  > Ms. Caterham was the first British person to reach 117 years old. She was the last person to have lived under King Edward VII, the eldest son of Queen Victoria.
-  also: https://www.japantimes.co.jp/news/2026/12/12/world/science-health/worlds-oldest-person-dies/
 - 1.0 | news | 1 sources: Nikkei Asia |  | 7-Eleven Japan woos 1mn Vietnamese, Nepalese residents with new food lineup | https://asia.nikkei.com/business/retail/7-eleven-japan-woos-1mn-vietnamese-nepalese-residents-with-new-food-lineup
+- 1.0 | news | 1 sources: The Japan Times | 2026-12-12 | It was a small world for Japan’s stages in 2026 | https://www.japantimes.co.jp/culture/2026/12/13/stage/japanese-theater-2026/
+  > Japanese theater, dance and opera companies set their sights overseas in 2026, taking productions to new audiences and forging international partnerships.
+- 1.0 | news | 1 sources: Japan Today | 2026-12-12 | Milwaukee mosque urges members not to give in to fear as it opens doors a day after deadly attack | https://japantoday.com/category/world/milwaukee-mosque-urges-members-not-to-give-in-to-fear-as-it-opens-doors-a-day-after-deadly-attack
+  > Leaders of the Milwaukee mosque where a 19-year-old man launched a “targeted attack” on the Muslim community, killing one person and injuring another, opened…
 
 ## markets (25 stories)
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-12 | AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling | https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html
@@ -84,14 +83,15 @@
 - 1.0 | news | 1 sources: CNBC Top News | 2026-12-12 | PepsiCo board to consider candidates to replace CEO Laguarta, WSJ reports | https://www.cnbc.com/2026/12/12/pepsico-board-ceo-laguarta.html
   > Laguarta, who also serves as chairman, has faced mounting pressure to deliver a turnaround.
 
-## tech (71 stories)
-- 4.0 | blog | 1 sources: Simon Willison | 2026-12-11 | Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) | https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/
-  > Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql…
-- 3.0 | news | 1 sources: Techmeme | 2026-12-12 | Brain mapping startup Kaon, which aims to develop AI models that decode human brain activity, raised $265M led by Andreessen Horowitz and UC Investments (Will Maddox/Axios) | https://www.techmeme.com/261212/p12#a261212p12
-  > Will Maddox / Axios : Brain mapping startup Kaon, which aims to develop AI models that decode human brain activity, raised $265M led by Andreessen Horowitz and UC Investments — Brain tech startup Kaon launched Wednesday with $265 million to develop AI models that decode human brain activity.
-- 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-12 | The abc conjecture [pdf] | https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf
+## tech (62 stories)
+- 6.0 | blog | 1 sources: Simon Willison | 2026-12-12 | datasette-auth-atproto 0.1 | https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/
+  > Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to…
+  also: https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/
+- 5.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-12 | The abc conjecture [pdf] | https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf
   > Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50867875 Points: 319 # Comments: 308
   also: https://neilmacintyre.com/posts/trace-act/ https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html
+- 3.0 | news | 1 sources: Techmeme | 2026-12-12 | Brain mapping startup Kaon, which aims to develop AI models that decode human brain activity, raised $265M led by Andreessen Horowitz and UC Investments (Will Maddox/Axios) | https://www.techmeme.com/261212/p12#a261212p12
+  > Will Maddox / Axios : Brain mapping startup Kaon, which aims to develop AI models that decode human brain activity, raised $265M led by Andreessen Horowitz and UC Investments — Brain tech startup Kaon launched Wednesday with $265 million to develop AI models that decode human brain activity.
 - 3.0 | news | 1 sources: Techmeme | 2026-12-12 | The UK Atomic Energy Authority says it was hit by a cyber incident on Wednesday and has contained it; operational sites "remain safe and secure" (Rachel Millard/Financial Times) | https://www.techmeme.com/261212/p13#a261212p13
   > Rachel Millard / Financial Times : The UK Atomic Energy Authority says it was hit by a cyber incident on Wednesday and has contained it; operational sites “remain safe and secure” — The organisation spearheading British nuclear fusion efforts is the latest victim of suspected attack
 - 3.0 | news | 1 sources: The Verge | 2026-12-12 | OpenAI’s new water and power numbers are missing the big picture | https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures
@@ -110,10 +110,10 @@
   > Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.
 - 3.0 | news | 1 sources: Techmeme | 2026-12-12 | Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they'd spent a lot or all their free time differently (Derek Thompson) | https://www.techmeme.com/261212/p20#a261212p20
   > Derek Thompson : Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they'd spent a lot or all their…
-- 3.0 | news | 1 sources: Techmeme | 2026-12-12 | Sources: top Commerce Department officials say Jensen Huang's clout with Trump led the agency to slow export control probes involving China (Josh Boswell/CBS News) | https://www.techmeme.com/261211/p41#a261211p41
-  > Josh Boswell / CBS News : Sources: top Commerce Department officials say Jensen Huang's clout with Trump led the agency to slow export control probes involving…
-- 3.0 | news | 1 sources: Techmeme | 2026-12-12 | OpenAI says it will not reveal its hardware device in 2026 as initially planned, delaying the first look until 2027 (Emily Forlini/Fortune) | https://www.techmeme.com/261211/p40#a261211p40
-  > Emily Forlini / Fortune : OpenAI says it will not reveal its hardware device in 2026 as initially planned, delaying the first look until 2027 — OpenAI will not…
+- 3.0 | news | 1 sources: Techmeme | 2026-12-12 | Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain infrastructure startup focused on AI agent payments, sources say for ~$100M in stock (Meir Orbach/CTech) | https://www.techmeme.com/261212/p8#a261212p8
+  > Meir Orbach / CTech : Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain infrastructure startup focused on AI agent payments, sources say…
+- 3.0 | news | 1 sources: Techmeme | 2026-12-12 | Taiwan approves Qualcomm's ~$78M acquisition of New Taipei-based Ganzin Technology, which develops eye-tracking modules and software for wearable devices (Bryan Chou/Taiwan News) | https://www.techmeme.com/261212/p7#a261212p7
+  > Bryan Chou / Taiwan News : Taiwan approves Qualcomm's ~$78M acquisition of New Taipei-based Ganzin Technology, which develops eye-tracking modules and software…
 
 ## science (61 stories)
 - 3.0 | news | 1 sources: Phys.org | 2026-12-12 | Pikas could disappear from Rocky Mountain National Park this century | https://phys.org/news/2026-12-pikas-rocky-mountain-national-century.html
@@ -206,7 +206,7 @@
 - 1.0 | news | 1 sources: Space.com | 2026-12-11 | Too cold for meteors? How to make your camera watch the Geminid meteor shower for you | https://www.space.com/stargazing/too-cold-for-meteors-how-to-make-your-camera-watch-the-geminid-meteor-shower-for-you
   > The Geminid meteor shower peaks overnight on Dec. 13–14. Here's how to capture shooting stars without spending hours out in the cold.
 
-## music (46 stories)
+## music (51 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-12 | Lemus al-fx-quad2 | https://www.kvraudio.com/product/al-fx-quad2-by-lemus?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42218
   > Here's how close we got: The firmware is the real one - the 2.01 EPROM runs from reset on an emulated 80C31 (MAME's MCS-51 core). The panel, the display with its routing diagram, MIDI, the battery RAM, the service manual's self-test and its reinitialization all work because the firmware drives them. The effects chip is decoded - Alesis's DSP1 has no public documentation, so we worked out its…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-12 | TripperMusic WaveFreezer: Spectral Freeze Synth | https://www.kvraudio.com/product/wavefreezer-spectral-freeze-synth-by-trippermusic?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42204
@@ -234,14 +234,13 @@
   > MIDICCFilter is a MIDI effect audio unit that filters incoming MIDI control messages and passes most of the remaining MIDI data through unchanged. System…
 
 ## culture (59 stories)
-- 4.5 | blog,news | 2 sources: Mashable; Simon Willison | 2026-12-12 | OpenAI releases GPT-6.3 Astra | https://mashable.com/tech/openai-releases-gpt-6-3-astra
-  > GPT-6.3 Astra has been released and is available to ChatGPT subscribers now.
-  also: https://simonwillison.net/2026/Dec/11/gpt-63-astra/
 - 4.0 | news | 3 sources: Rolling Stone; Variety; BBC World | 2026-12-11 | Gotye Sues Doechii for $10 Million Over ‘Somebody That I Used to Know’ Sample in ‘Anxiety’: I’ve ‘Not Received a Single Dollar’ | https://variety.com/2026/music/news/gotye-sues-doechii-10-million-anxiety-copyright-dispute-1236972839/
   > Singer-songwriter Gotye has filed a $10 million copyright lawsuit against rapper Doechii, claiming he hasn’t received a “single dollar” for sampling his 2011 hit “Somebody That I Used to Know” in her smash “Anxiety.” In the suit, reviewed by Variety and first reported by Billboard, attorneys for Gotye (real name Wouter De Backer) call the […]
   also: https://www.rollingstone.com/music/music-news/doechii-anxiety-lawsuit-gotye-sample-1235674684/ https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss
 - 3.0 | news | 1 sources: Polygon | 2026-12-12 | Mortal Kombat’s Johnny Cage Was Inspired by an ’80s Action Movie You Can Watch for Free | https://www.polygon.com/bloodsport-jean-claude-van-damme-80s-action-movie-free-streaming/
   > Bloodsport is streaming free on Pluto TV. Revisit the gloriously ridiculous '80s action movie that made Jean-Claude Van Damme a star.
+- 3.0 | news | 1 sources: Mashable | 2026-12-12 | OpenAI releases GPT-6.3 Astra | https://mashable.com/tech/openai-releases-gpt-6-3-astra
+  > GPT-6.3 Astra has been released and is available to ChatGPT subscribers now.
 - 3.0 | news | 1 sources: Mashable | 2026-12-12 | Moon phase today: What the Moon will look like on December 12, 2026 | https://mashable.com/science/moon-phase-today-dec-12-2026
   > See the Moon phase expected for December 12, 2026 as well as when the next Full Moon is expected.
 - 2.5 | news | 2 sources: Rolling Stone; The Hollywood Reporter | 2026-12-12 | Al Leong, Martial Artist and Bad Guy in ‘Die Hard,’ ‘Lethal Weapon’ and More, Dies at 74 | https://www.hollywoodreporter.com/movies/movie-news/al-leong-dead-die-hard-lethal-weapon-martial-artist-1236775363/

@@ -1,4 +1,4 @@
-# music — 2026-12-13 (Tokyo) — 26 items
+# music — 2026-12-13 (Tokyo) — 34 items
 # kind | source | published | title | link
 
 - news | Gearnews | 2026-12-12 | Christmas Guitar Gear Wishlist: 5 Dream Products I’d Love to Own | https://www.gearnews.com/christmas-guitar-gear-5-dream-products-id-love/
@@ -26,4 +26,12 @@
 - news | KVR new plugins & apps | 2026-12-12 | Larry Taylor MIDICCFilter | https://www.kvraudio.com/product/midiccfilter-by-larry-taylor?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42217
 - news | KVR new plugins & apps | 2026-12-12 | Lemus al-fx-quad2 | https://www.kvraudio.com/product/al-fx-quad2-by-lemus?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42218
 - news | KVR new plugins & apps | 2026-12-13 | Synapse Kits SynapseKits Bleed | https://www.kvraudio.com/product/synapsekits-bleed-by-synapse-kits?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42219
+- news | KVR new plugins & apps | 2026-12-13 | MaGeSY DSP ENGiNEER AK Z8 RACK – 52 Classic Hardware Effects | https://www.kvraudio.com/product/ak-z8-rack-52-classic-hardware-effects-by-magesy-dsp-engineer?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42220
+- news | KVR new plugins & apps | 2026-12-13 | Lemus ob-poly-1000 | https://www.kvraudio.com/product/ob-poly-1000-by-lemus?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42221
+- news | KVR new plugins & apps | 2026-12-13 | Lemus em-digital-p1 | https://www.kvraudio.com/product/em-digital-p1-by-lemus?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42222
+- news | KVR new plugins & apps | 2026-12-13 | Lemus lx-fx-v | https://www.kvraudio.com/product/lx-fx-v-by-lemus?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42223
+- news | KVR new plugins & apps | 2026-12-13 | Lemus em-drums-12 | https://www.kvraudio.com/product/em-drums-12-by-lemus?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42224
+- news | KVR new plugins & apps | 2026-12-13 | Lemus al-comp-3630 | https://www.kvraudio.com/product/al-comp-3630-by-lemus?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42225
+- news | KVR new plugins & apps | 2026-12-13 | King 7 Audio KING 7 FUNKY TALK BOX | https://www.kvraudio.com/product/king-7-funky-talk-box-by-king-7-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42226
+- news | KVR new plugins & apps | 2026-12-13 | Lemus bb-exciter-362 | https://www.kvraudio.com/product/bb-exciter-362-by-lemus?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42227
 - news | Synth Anatomy | 2026-12-12 | StudioPort lets you run VST3 and AU plugins on iOS | https://synthanatomy.com/2026/12/studioport-lets-you-run-vst3-and-au-plugins-on-ios.html

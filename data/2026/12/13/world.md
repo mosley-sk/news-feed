@@ -1,4 +1,4 @@
-# world — 2026-12-13 (Tokyo) — 82 items
+# world — 2026-12-13 (Tokyo) — 90 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-12 | Palestinian triathlete chases Olympic dream in brother’s memory | https://www.aljazeera.com/video/newsfeed/2026/12/12/palestinian-triathlete-chases-olympic-dream-in-brothers-memory?traffic_source=rss
@@ -38,12 +38,19 @@
 - news | Al Jazeera | 2026-12-12 | Tens of thousands rally against far-right AfD across Germany | https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany?traffic_source=rss
 - news | Al Jazeera | 2026-12-12 | Ben-Gvir sprayed with sewage water during anti-Eisenkot protest | https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-with-sewage-water-during-anti-eisenkot-protest?traffic_source=rss
 - news | Al Jazeera | 2026-12-12 | Trump condemns Milwaukee mosque shooting | https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Ben-Gvir sprayed by water cannon during anti-Eisenkot protest | https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-by-water-cannon-during-anti-eisenkot-protest?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza | https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Israelis hold rival rallies for and against Eisenkot’s new government | https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Tommy Robinson holds Christmas rally ahead of sentencing | https://www.aljazeera.com/video/newsfeed/2026/12/13/tommy-robinson-holds-christmas-rally-ahead-of-sentencing?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Kick bans violent extremism, so how was a mosque attack livestreamed? | https://www.aljazeera.com/video/newsfeed/2026/12/13/kick-bans-violent-extremism-so-how-was-a-mosque-attack-livestreamed?traffic_source=rss
+- news | BBC Asia | 2026-12-13 | The hunt for missing flight MH370 is back on - but would finding it solve the mystery? | https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | Serbia explosion survivor describes waking to screams as blasts rocked homes | https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | Belgium's prime minister resigns after failed budget negotiations | https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | 'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast | https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | Blast at Serbia explosives factory kills 11 and injures more than 1,700 | https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | 500 applications and no luck: A top student's battle to find a job in China | https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US | https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-13 | It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25 | https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-12 | Why Indian men and women migrate to different places | https://www.dw.com/en/why-indian-men-and-women-migrate-to-different-places/a-80202034?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-12 | Serbia: Is the Balkans' arms powerhouse in trouble? | https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-12 | In Gaza, Morocco balances ties with Israel and aid for Palestinians | https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-world-4025-rdf
@@ -82,4 +89,5 @@
 - news | The Guardian World | 2026-12-12 | Burnham pledges youth clubs, libraries and green spaces for deprived English towns | https://www.theguardian.com/politics/2026/dec/12/burnham-pledges-youth-clubs-libraries-and-green-spaces-for-deprived-english-towns
 - news | The Guardian World | 2026-12-12 | Two dead and three others critical after Epik dance music festival in Sydney | https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney
 - news | The Guardian World | 2026-12-12 | Woolworths warns of pre-Christmas produce ‘gaps’ as fallout from cyber-attacks continues | https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues
+- news | The Guardian World | 2026-12-13 | Back-to-back Australia-wide heatwaves prompt warnings of ‘dangerous and life-threatening’ conditions | https://www.theguardian.com/australia-news/2026/dec/13/back-to-back-australia-wide-heatwaves-prompt-warnings-of-dangerous-and-life-threatening-conditions
 - official | UN News | 2026-12-12 | Bringing war-torn Gaza’s historic Firas Market back to life | https://news.un.org/feed/view/en/story/2026/12/1168987
