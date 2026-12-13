@@ -1,4 +1,4 @@
-# markets — 2026-12-13 (Tokyo) — 8 items
+# markets — 2026-12-13 (Tokyo) — 10 items
 # kind | source | published | title | link
 
 - news | CNBC Finance | 2026-12-12 | 'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility | https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html
@@ -9,3 +9,5 @@
 - news | CNBC Top News | 2026-12-12 | Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit | https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html
 - news | CNBC Top News | 2026-12-12 | Social Security Administration cuts off some computer connections from states amid cyberattacks | https://www.cnbc.com/2026/12/12/social-security-cuts-off-some-state-connections-amid-cyberattacks.html
 - news | CNBC Top News | 2026-12-12 | Trump signs funding bill to avoid government shutdown | https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html
+- news | CNBC Top News | 2026-12-12 | PepsiCo board to consider candidates to replace CEO Laguarta, WSJ reports | https://www.cnbc.com/2026/12/12/pepsico-board-ceo-laguarta.html
+- news | WSJ Markets | 2026-12-13 | Value Stocks Are Outperforming High-Growth Firms by Widest Margin Since 2000 | https://www.wsj.com/finance/stocks/value-stocks-are-outperforming-high-growth-firms-by-widest-margin-since-2000-2704d28e?mod=rss_markets_main

@@ -1,4 +1,4 @@
-# world — 2026-12-13 (Tokyo) — 70 items
+# world — 2026-12-13 (Tokyo) — 82 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-12 | Palestinian triathlete chases Olympic dream in brother’s memory | https://www.aljazeera.com/video/newsfeed/2026/12/12/palestinian-triathlete-chases-olympic-dream-in-brothers-memory?traffic_source=rss
@@ -35,10 +35,15 @@
 - news | Al Jazeera | 2026-12-12 | Trump urges Zelenskyy to make deal to end Ukraine war | https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss
 - news | Al Jazeera | 2026-12-12 | Belgrade rallies to help victims of deadly factory explosions | https://www.aljazeera.com/video/newsfeed/2026/12/12/belgrade-rallies-to-help-victims-of-deadly-factory-explosions?traffic_source=rss
 - news | Al Jazeera | 2026-12-12 | Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’ | https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Tens of thousands rally against far-right AfD across Germany | https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Ben-Gvir sprayed with sewage water during anti-Eisenkot protest | https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-with-sewage-water-during-anti-eisenkot-protest?traffic_source=rss
+- news | Al Jazeera | 2026-12-12 | Trump condemns Milwaukee mosque shooting | https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226?traffic_source=rss
 - news | BBC World | 2026-12-12 | Serbia explosion survivor describes waking to screams as blasts rocked homes | https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | Belgium's prime minister resigns after failed budget negotiations | https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | 'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast | https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | Blast at Serbia explosives factory kills 11 and injures more than 1,700 | https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-12 | 500 applications and no luck: A top student's battle to find a job in China | https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-12 | Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US | https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-12 | Why Indian men and women migrate to different places | https://www.dw.com/en/why-indian-men-and-women-migrate-to-different-places/a-80202034?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-12 | Serbia: Is the Balkans' arms powerhouse in trouble? | https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-12 | In Gaza, Morocco balances ties with Israel and aid for Palestinians | https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-world-4025-rdf
@@ -54,6 +59,8 @@
 - news | France 24 | 2026-12-12 | Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks | https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war
 - news | France 24 | 2026-12-12 | Iran's Mojtaba Khamenei declines title of top religious authority | https://www.france24.com/en/middle-east/20261212-iran-s-mojtaba-khamenei-declines-title-of-top-religious-authority
 - news | France 24 | 2026-12-12 | Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen | https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen
+- news | NPR World | 2026-12-12 | As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril | https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril
+- news | NPR World | 2026-12-12 | Massive explosion rips through Serbian sky early Saturday morning | https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning
 - news | New York Times World | 2026-12-12 | A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul. | https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html
 - news | New York Times World | 2026-12-12 | The authorities are not ruling out sabotage in explosives factory blast. | https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/the-authorities-are-not-ruling-out-sabotage-in-explosives-factory-blast
 - news | New York Times World | 2026-12-12 | Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion | https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html
@@ -62,6 +69,8 @@
 - news | New York Times World | 2026-12-12 | Belgian Prime Minister Resigns as Budget Woes Topple Government | https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html
 - news | New York Times World | 2026-12-12 | Serbia’s Arms Industry Sold to Ukraine For Years, Audit Shows | https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html
 - news | New York Times World | 2026-12-12 | Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds | https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html
+- news | New York Times World | 2026-12-12 | Canada and India Reach Sweeping Trade Deal | https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html
+- news | The Guardian World | 2026-12-12 | Blow to Labor’s news media plan as Meta refuses to strike deals with Australian publishers | https://www.theguardian.com/media/2026/dec/13/meta-refuses-news-media-bargaining-deals-australian-publishers-advertising-levy-labor
 - news | The Guardian World | 2026-12-12 | Catalan separatist leader returns to Spain after nine years in exile | https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile
 - news | The Guardian World | 2026-12-12 | UK’s nuclear agency forced to suspend operations after cybersecurity breach | https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach
 - news | The Guardian World | 2026-12-12 | Gaza baby saved by C-section after Israeli airstrike kills mother | https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother
@@ -70,4 +79,7 @@
 - news | The Guardian World | 2026-12-12 | Belgian government resigns after failure to agree cost-cutting budget | https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget
 - news | The Guardian World | 2026-12-12 | Adelaide University accuses Joanna Howe of making ‘harmful’ comments about Muslim and transgender people, court told | https://www.theguardian.com/world/2026/dec/13/adelaide-university-accuses-joanna-howe-of-making-harmful-comments-about-muslim-and-transgender-people-court-told-ntwnfb
 - news | The Guardian World | 2026-12-12 | Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports | https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia
+- news | The Guardian World | 2026-12-12 | Burnham pledges youth clubs, libraries and green spaces for deprived English towns | https://www.theguardian.com/politics/2026/dec/12/burnham-pledges-youth-clubs-libraries-and-green-spaces-for-deprived-english-towns
+- news | The Guardian World | 2026-12-12 | Two dead and three others critical after Epik dance music festival in Sydney | https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney
+- news | The Guardian World | 2026-12-12 | Woolworths warns of pre-Christmas produce ‘gaps’ as fallout from cyber-attacks continues | https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues
 - official | UN News | 2026-12-12 | Bringing war-torn Gaza’s historic Firas Market back to life | https://news.un.org/feed/view/en/story/2026/12/1168987

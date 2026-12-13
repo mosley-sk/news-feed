@@ -1,9 +1,11 @@
-# tech — 2026-12-13 (Tokyo) — 29 items
+# tech — 2026-12-13 (Tokyo) — 31 items
 # kind | source | published | title | link
 
 - news | Hacker News (200+ points) | 2026-12-09 | I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet | https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html
 - news | Hacker News (200+ points) | 2026-12-12 | Notes on the TRACE Act | https://neilmacintyre.com/posts/trace-act/
 - news | Hacker News (200+ points) | 2026-12-12 | Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent | https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups
+- news | Hacker News (200+ points) | 2026-12-12 | Show HN: Building a peer to peer "internet" | https://github.com/plainprince/pwb
+- news | Hacker News (200+ points) | 2026-12-12 | Ask HN: What are your favorite niche books? | https://news.ycombinator.com/item?id=50865757
 - news | Hacker News (200+ points) | 2026-12-12 | TableTop-Beamer: Atmospheric projection mapping for tabletop board games | https://github.com/McFredward/TableTop-Beamer
 - news | Hacker News (200+ points) | 2026-12-12 | MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more | https://www.openwall.com/lists/oss-security/2026/12/12/5
 - news | Hacker News (200+ points) | 2026-12-12 | The abc conjecture [pdf] | https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf
