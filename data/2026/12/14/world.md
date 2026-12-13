@@ -1,10 +1,30 @@
-# world — 2026-12-14 (Tokyo) — 7 items
+# world — 2026-12-14 (Tokyo) — 27 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-13 | Why Japan’s male-only royal succession rules are sparking protests | https://www.aljazeera.com/news/2026/12/13/why-japans-male-only-royal-succession-rules-are-sparking-protests?traffic_source=rss
 - news | Al Jazeera | 2026-12-13 | Israel’s Eisenkot to establish inquiry into October 7 attack failures | https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss
 - news | Al Jazeera | 2026-12-13 | Lapid says Gaza suffering contributes nothing to Israel’s security | https://www.aljazeera.com/video/newsfeed/2026/12/13/lapid-says-gaza-suffering-contributes-nothing-to-israels-security?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Man City’s appeal over breaches of financial rules to begin on Monday | https://www.aljazeera.com/sports/2026/12/13/man-citys-appeal-over-breaches-of-financial-rules-to-begin-on-monday?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Anti-Semitic banners and shouts of ‘Mussolini’ mar Lazio vs Roma derby | https://www.aljazeera.com/sports/2026/12/13/anti-semitic-banners-and-shouts-of-mussolini-mar-lazio-vs-roma-derby?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Iraqi foreign minister: ‘Decision-making is coming back into Iraqi hands’ | https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/13/iraqi-foreign-minister-decision-making-is-coming-back-into-iraqi-hands?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Eisenkot takes over as autopilot strikes hit Gaza’s shrinking ‘kill zone’ | https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Iran’s authorities defiant as US eyes squeezed Chinese oil exports | https://www.aljazeera.com/economy/2026/12/13/irans-authorities-defiant-as-us-eyes-squeezed-chinese-oil-exports?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Six Colombian soldiers killed in attack near Venezuelan border | https://www.aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Should Israel be suspended from international basketball? | https://www.aljazeera.com/video/newsfeed/2026/12/13/should-israel-be-suspended-from-international-basketball?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Israeli forces kill Palestinian girl as deadly attacks continue in Gaza | https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Arsenal end winless run to take charge at the top of Premier League | https://www.aljazeera.com/sports/2026/12/13/arsenal-end-winless-run-to-take-charge-at-the-top-of-premier-league?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Jerusalem Daily: Israelis protest new government | https://www.aljazeera.com/video/newsfeed/2026/12/13/jerusalem-daily-israelis-protest-new-government?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Israel FM Lapid says violent West Bank settlers are ‘terrorists’ | https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Iran’s FM makes historic Libya visit in push for African ties | https://www.aljazeera.com/video/newsfeed/2026/12/13/irans-fm-makes-historic-libya-visit-in-push-for-african-ties?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | France’s Greens vote to back Melenchon for president | https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | India and Canada strike landmark trade deal after years of tensions | https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Somalia relaunches national airline after 35-year absence from the skies | https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss
+- news | BBC World | 2026-12-13 | TV actor Lee Majors dies aged 87 | https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss
 - news | France 24 | 2026-12-13 | France seeks to give cancan dance a leg up with official heritage recognition | https://www.france24.com/en/culture/20261213-france-seeks-to-give-cancan-dance-a-leg-up-with-recognition-in-cultural-heritage-list
+- news | France 24 | 2026-12-13 | French right-wing mayor Lisnard launches presidential campaign | https://www.france24.com/en/french-right-wing-mayor-lisnard-launches-presidential-campaign
 - news | New York Times World | 2026-12-13 | An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search | https://www.nytimes.com/2026/12/13/world/asia/india-escaped-tiger-captured-tamil-nadu.html
 - news | New York Times World | 2026-12-13 | Serbian Factory Blasts Fit a Pattern of Mayhem | https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html
 - news | The Guardian World | 2026-12-13 | Bank of England expected to raise interest rates for second month in row | https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row
+- news | The Guardian World | 2026-12-13 | Stop UK democracy becoming ‘arms race between billionaires’, NGOs tell Burnham | https://www.theguardian.com/politics/2026/dec/13/stop-uk-democracy-arms-race-between-billionaires-andy-burnham-elections-bill
+- news | The Guardian World | 2026-12-13 | BBC chief suggests he does not support household levy through council tax | https://www.theguardian.com/media/2026/dec/13/bbc-chief-matt-brittin-does-not-support-licence-fee-council-tax-levy
+- news | The Guardian World | 2026-12-13 | Buckingham Palace issued warning after Andrew’s ‘money man’ visited North Korea | https://www.theguardian.com/uk-news/2026/dec/13/buckingham-palace-issued-warning-former-prince-andrew-money-man-north-korea

@@ -1,19 +1,16 @@
 # Candidates — 2026-12-14 (Tokyo) — last 24h
-# 559 items collected, 554 after mutes, 484 distinct stories; top stories per section below.
+# 582 items collected, 575 after mutes, 502 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (159 stories)
+## world (169 stories)
 - 6.0 | news | 3 sources: BBC World; France 24; The Guardian World | 2026-12-13 | Serbia begins three days of mourning after deadly blast at explosives factory | https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory
   > Rescue operation continues as death toll rises to 13 and public is urged not to speculate about causes of explosion Death toll from factory blast rises to 13 – latest updates Serbia has begun three days of national mourning after a blast at an explosives factory near Belgrade killed 13 people and injured almost 1,800 others. The ruins of the Prva Iskra defence industry plant were still…
   also: https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss https://www.france24.com/en/europe/20261213-serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast
 - 6.0 | news | 3 sources: The Guardian World; Japan Today; Al Jazeera | 2026-12-12 | Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports | https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia
   > US president reportedly questions Ukrainian president’s commitment to ending war Russia is waging in his country Donald Trump’s turbulent relationship with Volodymyr ⁠Zelenskyy has again hit trouble, with the US president reportedly raising his voice at his Ukrainian counterpart and questioning whether he was committed to ending the war being waged by Russia in his country. In a tense 50-minute…
   also: https://japantoday.com/category/world/trump-urges-zelenskiy-to-go-to-moscow-for-peace-talks-ft-reports https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss
-- 6.0 | news | 3 sources: New York Times World; CNBC Top News; Al Jazeera | 2026-12-13 | Canada clinches India trade deal with farm tariff concessions, investment pledges | https://www.cnbc.com/2026/12/13/canada-clinches-india-trade-deal-with-farm-tariff-concessions.html
-  > Canadian Prime Minister Mark Carney said the two sides have completed negotiations on a deal that will eliminate or reduce tariffs on 95% of bilateral trade.
-  also: https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain?traffic_source=rss
 - 4.5 | news | 2 sources: The Guardian World; Al Jazeera | 2026-12-12 | UK’s nuclear agency forced to suspend operations after cybersecurity breach | https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach
   > UK Atomic Energy Authority confirmed incident on Friday, but it is yet to disclose cause or potential perpetrator The UK’s nuclear research agency has confirmed a cybersecurity breach, the latest in a spate of cyber-attacks on government, political and company systems. The UK Atomic Energy Authority discovered a breach earlier this week, forcing it to suspend a range of its operations. The…
   also: https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss
@@ -33,10 +30,12 @@
   > The Supreme Court heard arguments on third-country removals on Dec 9. One of those deported was a nursing assistant with a work permit, who was picked up at…
 - 3.0 | news | 1 sources: The Guardian World | 2026-12-13 | Bank of England expected to raise interest rates for second month in row | https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row
   > Decision amid concerns about entrenched inflation comes as households also face steep rise in energy bills The Bank of England is expected to raise interest…
-- 3.0 | news | 1 sources: Al Jazeera | 2026-12-12 | ‘It is not getting better’: Poverty rises again in Milei’s Argentina | https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina?traffic_source=rss
-  > Inflation has fallen, but poverty is increasing with less than a year until Argentine elections.
-- 3.0 | news | 1 sources: NPR World | 2026-12-12 | As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril | https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril
-  > Russia's escalating missile and jet-powered drone strikes on central Kyiv have made life dangerously unpredictable for residents of the Ukrainian capital,…
+- 3.0 | news | 1 sources: The Guardian World | 2026-12-13 | Buckingham Palace issued warning after Andrew’s ‘money man’ visited North Korea | https://www.theguardian.com/uk-news/2026/dec/13/buckingham-palace-issued-warning-former-prince-andrew-money-man-north-korea
+  > Revelation about dealings between David Rowland and Kim Jong-un in 2011 comes as former prince also faces scrutiny over links to Colonel Gaddafi Buckingham…
+- 3.0 | news | 1 sources: Al Jazeera | 2026-12-13 | Israeli forces kill Palestinian girl as deadly attacks continue in Gaza | https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza?traffic_source=rss
+  > Three Palestinians killed in a strike on a tent as Israeli attacks continue despite a year-old 'ceasefire'.
+- 3.0 | news | 1 sources: Al Jazeera | 2026-12-13 | Man City’s appeal over breaches of financial rules to begin on Monday | https://www.aljazeera.com/sports/2026/12/13/man-citys-appeal-over-breaches-of-financial-rules-to-begin-on-monday?traffic_source=rss
+  > If held under 'standard directions', hearing can last no more than five days with a decision coming within 30 days.
 
 ## japan (59 stories)
 - 4.0 | news | 1 sources: Nikkei Asia |  | BOJ and Japan banks race to catch up on tokenized deposits | https://asia.nikkei.com/business/finance/boj-and-japan-banks-race-to-catch-up-on-tokenized-deposits
@@ -60,17 +59,19 @@
   > In a post on X, Zelenskyy wrote that he had a 50-minute conversation with Trump and had accepted holiday ceasefires proposed by the U.S. president.
   also: https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-g20-zelenskyy-peace-deal/
 
-## markets (26 stories)
+## markets (27 stories)
 - 4.0 | news | 1 sources: CNBC Top News | 2026-12-12 | Vance tells Fortune 100 CEOs that Trump 'won the argument' on immigration | https://www.cnbc.com/2026/12/12/trump-vance-g20-leaders-summit.html
   > Vance also used the speech to rail against socialism and Democrats calling for higher taxes on wealthier Americans to boost the social safety net.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-13 | What is neuralese? Why Microsoft is worried about how AI agents communicate | https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html
   > Microsoft's recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese.
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-13 | Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week. | https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories
   > Micron reports quarterly results on Thursday amid an ongoing memory-chip supply crunch.
-- 3.0 | news | 1 sources: CNBC Top News | 2026-12-12 | AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling | https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html
-  > We trimmed a number of trim positions and selectively bought the dip in other names.
+- 3.0 | news | 1 sources: CNBC Top News | 2026-12-13 | Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned | https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html
+  > Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems.
 - 3.0 | news | 1 sources: CNBC Finance | 2026-12-12 | 'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb | https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html
   > Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.
+- 3.0 | news | 1 sources: CNBC Top News | 2026-12-13 | Canada clinches India trade deal with farm tariff concessions, investment pledges | https://www.cnbc.com/2026/12/13/canada-clinches-india-trade-deal-with-farm-tariff-concessions.html
+  > Canadian Prime Minister Mark Carney said the two sides have completed negotiations on a deal that will eliminate or reduce tariffs on 95% of bilateral trade.
 - 3.0 | news | 1 sources: WSJ Markets | 2026-12-13 | Markets Are Freaking Out—and That’s Fine With Kevin Warsh | https://www.wsj.com/finance/stocks/markets-are-freaking-outand-thats-fine-with-kevin-warsh-4af86bf2?mod=rss_markets_main
   > There are good reasons for the Fed to stay calm when tech stocks plunge.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-13 | Real estate stocks are outperforming the S&P 500. These are Morgan Stanley's top picks | https://www.cnbc.com/2026/12/13/morgan-stanley-top-reit-plays.html
@@ -79,10 +80,8 @@
   > What exactly happens in your brain when you ask "Chat" for help, even with simple tasks like what to wear? Cognitive neuroscientist Adam Green has some answers.
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-13 | Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening. | https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories
   > Financial markets are flashing several warning signs about the U.S. economy’s resilience.
-- 1.0 | news | 1 sources: CNBC Top News | 2026-12-12 | New Medicaid work rules arrive in 2027. Here's who is affected and who may be exempt | https://www.cnbc.com/2026/12/12/new-medicaid-work-rules-arrive-in-2027-whos-affected-who-may-be-exempt-.html
-  > President Donald Trump's One Big Beautiful Bill Act added new work requirements for Medicaid.
 
-## tech (56 stories)
+## tech (60 stories)
 - 6.0 | blog | 1 sources: Simon Willison | 2026-12-12 | datasette-auth-atproto 0.1 | https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/
   > Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to…
   also: https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/
@@ -92,8 +91,8 @@
 - 4.5 | news | 2 sources: TechCrunch; The Verge | 2026-12-12 | Researchers derailed AI cyberattacks with video games | https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games
   > Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]
   also: https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/
-- 3.0 | news | 1 sources: Techmeme | 2026-12-12 | The UK Atomic Energy Authority says it was hit by a cyber incident on Wednesday and has contained it; operational sites "remain safe and secure" (Rachel Millard/Financial Times) | https://www.techmeme.com/261212/p13#a261212p13
-  > Rachel Millard / Financial Times : The UK Atomic Energy Authority says it was hit by a cyber incident on Wednesday and has contained it; operational sites “remain safe and secure” — The organisation spearheading British nuclear fusion efforts is the latest victim of suspected attack
+- 3.0 | news | 1 sources: Techmeme | 2026-12-13 | Researchers: planting "game lures" like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack objectives by 21% across seven models (Bill Toulas/BleepingComputer) | https://www.techmeme.com/261213/p14#a261213p14
+  > Bill Toulas / BleepingComputer : Researchers: planting “game lures” like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack objectives by 21% across seven models — AI agents conducting security assessments of an AWS environment got sidetracked by video games …
 - 3.0 | news | 1 sources: The Verge | 2026-12-12 | OpenAI’s new water and power numbers are missing the big picture | https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures
   > OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]
 - 3.0 | news | 1 sources: TechCrunch | 2026-12-12 | Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers | https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/
@@ -180,32 +179,32 @@
 - 1.0 | news | 1 sources: Space.com | 2026-12-13 | A distant star's dusty disk may hold a portrait of our solar system as a baby | https://www.space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby
   > Simulations suggest that PDS 70, a young star 370 light-years away, may offer a glimpse of what our solar system looked like as its planets formed.
 
-## music (44 stories)
+## music (47 stories)
+- 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-13 | Tritonet Tritonet v4 | https://www.kvraudio.com/product/tritonet-v4-by-tritonet?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42240
+  > Tritonet is a way of understanding harmony, built as an instrument for Ableton Live. At its centre is the Circle of Fifths. You turn it to choose a key and read the music from it the way a sailor reads a compass and a horizon: where you are, which notes are in play, and where the harmony is heading. Tritonet Brain works out the harmony of what you play: the scale, the chord and how it voices into…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-12 | Lemus al-fx-quad2 | https://www.kvraudio.com/product/al-fx-quad2-by-lemus?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42218
   > Here's how close we got: The firmware is the real one - the 2.01 EPROM runs from reset on an emulated 80C31 (MAME's MCS-51 core). The panel, the display with its routing diagram, MIDI, the battery RAM, the service manual's self-test and its reinitialization all work because the firmware drives them. The effects chip is decoded - Alesis's DSP1 has no public documentation, so we worked out its…
+- 4.0 | news | 1 sources: Gearnews | 2026-12-13 | 5 Great Vintage ‘Toy’ Synths That Punched Above Their Weight | https://www.gearnews.com/5-vintage-toy-synths/
+  > A big price tag and brand don't always mean a synth is better. Sometimes, so-called toy synths have what it takes! The post 5 Great Vintage ‘Toy’ Synths That Punched Above Their Weight appeared first on gearnews.com .
+- 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-11 | Gumdrop Audio The Whole Jar - Nine Plug-ins for $69 | https://www.kvraudio.com/news/gumdrop-audio-the-whole-jar---nine-plug-ins-for-69-70526?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70526
+  > Until December 18, 2026, Gumdrop Audio is offering Gumdrop The Whole Jar , all nine of its one-gesture plug-ins, for $69. Anyone who buys the Jar by December 18 also gets every Gumdrop plug-in released after it, free. What's in the Jar Gumdrop Boing : a delay you throw. Gumdrop Snap : tightens a loose take onto your song's grid. Gumdrop Whee : slides notes into each other, with no MIDI to draw.…
+- 4.0 | news | 1 sources: KVR Audio instruments news | 2026-12-13 | Noixim Audio ODDKEYS Vintage Sample & Chip Instrument Intro Offer - €14.90 | https://www.kvraudio.com/news/noixim-audio-oddkeys-vintage-sample-and-chip-instrument-intro-offer---14-90-70553?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70553
+  > Noixim Audio is offering its new vintage sample and chip instrument ODDKEYS for macOS (AU, VST3, Standalone) at an intro price of €14.90 (regular €19.90), until 1 March 2027. ODDKEYS includes 134 presets, a sampler with AKAI S1000 import, clean and dirty 8-bit, 808 / 909 kits and an ACID 303 bass. A free 30-day trial is available. Read More
+- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-13 | Michi71 Chai Latte | https://www.kvraudio.com/product/chai-latte-by-michi71?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42241
+  > Chai Latte is a string machine as a plugin and standalone app for macOS, Windows and Linux: divide-down strings with an ensemble and a phaser, a small…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-12 | TripperMusic WaveFreezer: Spectral Freeze Synth | https://www.kvraudio.com/product/wavefreezer-spectral-freeze-synth-by-trippermusic?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42204
-  > https://www.youtube.com/watch?v=O8EoJeLYPPE WaveFreezer turns any sound into an endless, playable texture. Drop in any audio and park the playhead anywhere. WaveFreezer captures the spectral fingerprint of that exact moment and resynthesises it into a seamless, evolving sustain that you play like a real polyphonic synth. It isn't granular. There are no grains and no clicks, just a living tone…
+  > https://www.youtube.com/watch?v=O8EoJeLYPPE WaveFreezer turns any sound into an endless, playable texture. Drop in any audio and park the playhead anywhere.…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-11 | TheForest Frambuesa | https://www.kvraudio.com/product/frambuesa-by-theforest?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42166
-  > Hybrid synthesizer: 6-operator FM and 3 wavetable oscillators Vocoder with recording, arpeggiator, and effects rack CODEC section with 18 modes 2114 presets VST3 and standalone, 64-bit Windows 10/11 Free demo, one-time payment, 1 license for 2 PCs. Read More
+  > Hybrid synthesizer: 6-operator FM and 3 wavetable oscillators Vocoder with recording, arpeggiator, and effects rack CODEC section with 18 modes 2114 presets…
 - 4.0 | news | 1 sources: Gearnews | 2026-12-12 | Win a Universal Audio Volt 2 Max – Xmas Raffle! | https://www.gearnews.com/win-a-universal-audio-volt-2-max-xmas-raffle/
-  > Our Xmas Raffle is back! This year, you can win a Universal Audio Volt 2 Max audio interface. Answer the question and win! The post Win a Universal Audio Volt 2 Max – Xmas Raffle! appeared first on gearnews.com .
+  > Our Xmas Raffle is back! This year, you can win a Universal Audio Volt 2 Max audio interface. Answer the question and win! The post Win a Universal Audio Volt…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-12 | Force56 Audio Software RebornX11 Drums VST | https://www.kvraudio.com/product/rebornx11-drums-vst-by-force56-audio-software?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42210
-  > RebornX11 Drums VST is a sample-based drum instrument featuring the complete collection of 29 original drum and percussion sounds from the legendary Yamaha RX-11 drum machine , bringing the distinctive character of this classic 1984 digital drum machine into modern music production, with expanded sound-shaping capabilities and flexible multi-output routing. Built for producers, beatmakers, sound…
+  > RebornX11 Drums VST is a sample-based drum instrument featuring the complete collection of 29 original drum and percussion sounds from the legendary Yamaha…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-12 | Fig Pro Audio FigGutEQ | https://www.kvraudio.com/product/figguteq-by-fig-pro-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42208
   > FigGutEQ is a free eight-band guitar EQ for macOS and Windows. Put it before an amp simulator to shape how the strings drive the amp, or after the cabinet to…
   also: https://www.kvraudio.com/product/figverb-by-fig-pro-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42209
 - 4.0 | news | 1 sources: Synth Anatomy | 2026-12-12 | StudioPort lets you run VST3 and AU plugins on iOS | https://synthanatomy.com/2026/12/studioport-lets-you-run-vst3-and-au-plugins-on-ios.html
   > StudioPort is a new app that lets you run desktop VST3 and AU plugins on iOS (iPhone/iPad) through code emulation. One of the primary advantages of using iOS…
-- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-12 | Mulula VGM Loops/Lovac Beat PRIMAL - Elemental Sound Design Engine (VST3 + Standalone) | https://www.kvraudio.com/product/primal---elemental-sound-design-engine-vst3-and-standalone-by-mulula-vgm-loops-lovac-beat?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42213
-  > PRIMAL is a sound design instrument that creates the four elements from scratch . Every drop, crackle, rumble and gust is synthesised in real time from models…
-- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-12 | Electronik Sound Lab Abyss Drums Lite | https://www.kvraudio.com/product/abyss-drums-lite-by-electronik-sound-lab?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42212
-  > Abyss Drums Lite is the free edition of Abyss Drums , the eight-pad drum sampler from Electronik Sound Lab built around the complete Abyss FX engine. Every hit…
-- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-12 | SampleScience Kaleodoscopic Sounds | https://www.kvraudio.com/product/kaleodoscopic-sounds-by-samplescience?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42216
-  > https://www.youtube.com/watch?v=SVEanyOvreg Step into a hazy, sun-bleached dreamscape of warm analog nostalgia and shifting atmospheric textures. Sculpted from…
-- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-13 | Synapse Kits SynapseKits Bleed | https://www.kvraudio.com/product/synapsekits-bleed-by-synapse-kits?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42219
-  > SynapseKits Bleed is a free distortion plugin for Windows and Mac that puts two of FL Studio's dirtiest effects in one window, in any DAW. BLOOD mode works…
-- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-12 | Larry Taylor MIDICCFilter | https://www.kvraudio.com/product/midiccfilter-by-larry-taylor?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42217
-  > MIDICCFilter is a MIDI effect audio unit that filters incoming MIDI control messages and passes most of the remaining MIDI data through unchanged. System…
 
 ## culture (51 stories)
 - 3.0 | news | 1 sources: Polygon | 2026-12-12 | Mortal Kombat’s Johnny Cage Was Inspired by an ’80s Action Movie You Can Watch for Free | https://www.polygon.com/bloodsport-jean-claude-van-damme-80s-action-movie-free-streaming/
@@ -223,6 +222,9 @@
   also: https://www.rollingstone.com/tv-movies/tv-movie-news/al-leong-actor-henchman-die-hard-lethal-weapon-dead-obit-1235675139/
 
 ## film (35 stories)
+- 4.0 | news | 3 sources: BBC World; Variety; The Hollywood Reporter | 2026-12-13 | Lee Majors, ‘Six Million Dollar Man’ Star, Dies at 87 | https://variety.com/2026/tv/news/lee-majors-dead-six-million-dollar-man-1236973375/
+  > Lee Majors, who starred in TV phenomenon “The Six Million Dollar Man” as well other series including “The Fall Guy” and, early on, “The Big Valley,” has died. He was 87. Faith Majors, his wife, confirmed his death in a statement to Variety. “It is with great sadness that I share that my beloved husband, […]
+  also: https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss https://www.hollywoodreporter.com/tv/tv-news/lee-majors-dead-six-million-dollar-man-fall-guy-1236775554/
 - 3.0 | news | 1 sources: The Hollywood Reporter | 2026-12-12 | The Year ‘Alien’ Made Oscar Horror History | https://www.hollywoodreporter.com/movies/movie-news/alien-oscar-history-flashback-1236775211/
   > H.R. Giger’s fusion of organic forms and industrial machinery helped define Ridley Scott’s film and earn it the highest VFX honor.
 - 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-12 | James Cameron Denies ‘Bad Blood’ With Disney After Inking Skydance Deal and Says He’ll Continue the ‘Avatar’ Saga ‘When the Time is Right’ | https://variety.com/2026/film/news/james-cameron-disney-bad-blood-claim-skydance-deal-avatar-1236973187/
@@ -234,6 +236,3 @@
 - 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-13 | Mick Jagger Dons Drag in Shock ‘SNL’ Cameo as the Virgin Mary’s Mother | https://variety.com/2026/tv/news/mick-jagger-virgin-mary-mother-snl-christmas-sketch-1236973313/
   > Mick Jagger made a special appearance (in drag) on this week’s “Saturday Night Live,” playing none other than the mother of the Virgin Mary. Jagger and this week’s host, Robert De Niro, played Mary’s parents, who come to visit Mary (Ashley Padilla) and Joseph (Mikey Day) in the manger after the birth of Jesus. Needless […]
   also: https://www.hollywoodreporter.com/tv/tv-news/mick-jagger-robert-de-niro-snl-virgin-mary-sketch-1236775535/ https://www.hollywoodreporter.com/tv/tv-news/robert-de-niro-snl-method-acting-monologue-slayyyter-1236775477/
-- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-13 | Lee Majors, ‘Six Million Dollar Man’ Star, Dies at 87 | https://variety.com/2026/tv/news/lee-majors-dead-six-million-dollar-man-1236973375/
-  > Lee Majors, who starred in TV phenomenon “The Six Million Dollar Man” as well other series including “The Fall Guy” and, early on, “The Big Valley,” has died. He was 87. Faith Majors, his wife, confirmed his death in a statement to Variety. “It is with great sadness that I share that my beloved husband, […]
-  also: https://www.hollywoodreporter.com/tv/tv-news/lee-majors-dead-six-million-dollar-man-fall-guy-1236775554/
