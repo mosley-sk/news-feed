@@ -1,4 +1,4 @@
-# world — 2026-12-14 (Tokyo) — 33 items
+# world — 2026-12-14 (Tokyo) — 45 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-13 | Why Japan’s male-only royal succession rules are sparking protests | https://www.aljazeera.com/news/2026/12/13/why-japans-male-only-royal-succession-rules-are-sparking-protests?traffic_source=rss
@@ -21,9 +21,20 @@
 - news | Al Jazeera | 2026-12-13 | Somalia relaunches national airline after 35-year absence from the skies | https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss
 - news | Al Jazeera | 2026-12-13 | Republicans win final two seats in US Congress | https://www.aljazeera.com/video/newsfeed/2026/12/13/republicans-win-final-two-seats-in-us-congress?traffic_source=rss
 - news | Al Jazeera | 2026-12-13 | Aid pours in for survivors of Serbia’s deadly factory blasts | https://www.aljazeera.com/video/newsfeed/2026/12/13/aid-pours-in-for-survivors-of-serbias-deadly-factory-blasts?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Rebranding Israel: The myth of ‘moderate’ Eisenkot | https://www.aljazeera.com/video/the-listening-post/2026/12/13/rebranding-israel-the-myth-of-moderate-eisenkot?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Prva Iskra explosives factory blast: What drives Serbia’s arms trade? | https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Egypt releases two of six detained Matsadaash journalists | https://www.aljazeera.com/news/2026/12/13/egypt-releases-two-of-six-detained-matsadaash-journalists?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Are altered allegiances affecting the Ukraine war? | https://www.aljazeera.com/video/inside-story/2026/12/13/are-altered-allegiances-affecting-the-ukraine-war?traffic_source=rss
 - news | BBC World | 2026-12-13 | TV actor Lee Majors dies aged 87 | https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-13 | Serbia explosion death toll rises to 14 as thousands still displaced | https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss
 - news | France 24 | 2026-12-13 | France seeks to give cancan dance a leg up with official heritage recognition | https://www.france24.com/en/culture/20261213-france-seeks-to-give-cancan-dance-a-leg-up-with-recognition-in-cultural-heritage-list
 - news | France 24 | 2026-12-13 | French right-wing mayor Lisnard launches presidential campaign | https://www.france24.com/en/french-right-wing-mayor-lisnard-launches-presidential-campaign
+- news | France 24 | 2026-12-13 | Ten-year-old girl, Holocaust survivors: the Bondi Beach victims | https://www.france24.com/en/live-news/20261213-ten-year-old-girl-holocaust-survivors-the-bondi-beach-victims
+- news | France 24 | 2026-12-13 | REPLAY: David Lisnard launches presidential campaign | https://www.france24.com/en/replay-david-lisnard-launches-presidential-campaign
+- news | France 24 | 2026-12-13 | David Lisnard slams political violence and calls for "spirit of independence" | https://www.france24.com/en/david-lisnard-slams-political-violence-and-calls-for-spirit-of-independence
+- news | France 24 | 2026-12-13 | Lisnard slams France's high taxes and blasts "bureaucratic madness" | https://www.france24.com/en/lisnard-slams-france-s-high-taxes-and-blasts-bureaucratic-madness
+- news | France 24 | 2026-12-13 | A leg-acy: Digging up William the Conqueror | https://www.france24.com/en/tv-shows/spotlight/20261213-a-leg-acy-digging-up-william-the-conqueror
+- news | France 24 | 2026-12-13 | Silence after the disaster: Looking for clues | https://www.france24.com/en/tv-shows/spotlight/20261213-silence-after-the-disaster-looking-for-clues
 - news | New York Times World | 2026-12-13 | An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search | https://www.nytimes.com/2026/12/13/world/asia/india-escaped-tiger-captured-tamil-nadu.html
 - news | New York Times World | 2026-12-13 | Serbian Factory Blasts Fit a Pattern of Mayhem | https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html
 - news | The Guardian World | 2026-12-13 | Bank of England expected to raise interest rates for second month in row | https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row
@@ -32,5 +43,6 @@
 - news | The Guardian World | 2026-12-13 | Buckingham Palace issued warning after Andrew’s ‘money man’ visited North Korea | https://www.theguardian.com/uk-news/2026/dec/13/buckingham-palace-issued-warning-former-prince-andrew-money-man-north-korea
 - news | The Guardian World | 2026-12-13 | Healey indicates UK may seek to redefine defence spending to meet Nato target | https://www.theguardian.com/politics/2026/dec/13/healey-indicates-uk-may-seek-to-redefine-defence-spending-to-meet-nato-target
 - news | The Guardian World | 2026-12-13 | Bondi anniversary latest updates: surf lifesavers gather on beach as Australia marks one year since attack | https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb
+- news | The Guardian World | 2026-12-13 | Burnham hopes to confront Putin over Ukraine at G20 summit | https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit
 - official | UN News | 2026-12-12 | ‘More than a seat at the table’: Young people push for influence at first UN Youth Townhall | https://news.un.org/feed/view/en/story/2026/12/1168994
 - official | UN News | 2026-12-13 | Treating malnutrition, one child at a time in central Haiti | https://news.un.org/feed/view/en/story/2026/12/1168986

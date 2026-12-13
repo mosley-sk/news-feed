@@ -1,4 +1,4 @@
-# music — 2026-12-14 (Tokyo) — 41 items
+# music — 2026-12-14 (Tokyo) — 42 items
 # kind | source | published | title | link
 
 - news | Gearnews | 2026-12-13 | 5 Great Vintage ‘Toy’ Synths That Punched Above Their Weight | https://www.gearnews.com/5-vintage-toy-synths/
@@ -41,4 +41,5 @@
 - news | KVR new plugins & apps | 2026-12-13 | Theseus-DSP TheseusDT | https://www.kvraudio.com/product/theseusdt-by-theseus-dsp?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42261
 - news | KVR new plugins & apps | 2026-12-13 | Strigma Strigma | https://www.kvraudio.com/product/strigma-by-strigma?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42262
 - news | KVR new plugins & apps | 2026-12-13 | LIQR Audio LIQR | https://www.kvraudio.com/product/liqr-by-liqr-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42263
+- news | KVR new plugins & apps | 2026-12-13 | B2K Vekt Pulse | https://www.kvraudio.com/product/vekt-pulse-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42264
 - news | Rekkerd | 2026-12-13 | Flash Sale: Huge Hidden Passages by SoundMorph on sale for $29 USD | https://rekkerd.org/soundmorph-huge-hidden-passages-sound-library-on-sale/
