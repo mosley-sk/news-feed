@@ -1,4 +1,4 @@
-# world — 2026-12-14 (Tokyo) — 27 items
+# world — 2026-12-14 (Tokyo) — 33 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-13 | Why Japan’s male-only royal succession rules are sparking protests | https://www.aljazeera.com/news/2026/12/13/why-japans-male-only-royal-succession-rules-are-sparking-protests?traffic_source=rss
@@ -19,6 +19,8 @@
 - news | Al Jazeera | 2026-12-13 | France’s Greens vote to back Melenchon for president | https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president?traffic_source=rss
 - news | Al Jazeera | 2026-12-13 | India and Canada strike landmark trade deal after years of tensions | https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss
 - news | Al Jazeera | 2026-12-13 | Somalia relaunches national airline after 35-year absence from the skies | https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Republicans win final two seats in US Congress | https://www.aljazeera.com/video/newsfeed/2026/12/13/republicans-win-final-two-seats-in-us-congress?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Aid pours in for survivors of Serbia’s deadly factory blasts | https://www.aljazeera.com/video/newsfeed/2026/12/13/aid-pours-in-for-survivors-of-serbias-deadly-factory-blasts?traffic_source=rss
 - news | BBC World | 2026-12-13 | TV actor Lee Majors dies aged 87 | https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss
 - news | France 24 | 2026-12-13 | France seeks to give cancan dance a leg up with official heritage recognition | https://www.france24.com/en/culture/20261213-france-seeks-to-give-cancan-dance-a-leg-up-with-recognition-in-cultural-heritage-list
 - news | France 24 | 2026-12-13 | French right-wing mayor Lisnard launches presidential campaign | https://www.france24.com/en/french-right-wing-mayor-lisnard-launches-presidential-campaign
@@ -28,3 +30,7 @@
 - news | The Guardian World | 2026-12-13 | Stop UK democracy becoming ‘arms race between billionaires’, NGOs tell Burnham | https://www.theguardian.com/politics/2026/dec/13/stop-uk-democracy-arms-race-between-billionaires-andy-burnham-elections-bill
 - news | The Guardian World | 2026-12-13 | BBC chief suggests he does not support household levy through council tax | https://www.theguardian.com/media/2026/dec/13/bbc-chief-matt-brittin-does-not-support-licence-fee-council-tax-levy
 - news | The Guardian World | 2026-12-13 | Buckingham Palace issued warning after Andrew’s ‘money man’ visited North Korea | https://www.theguardian.com/uk-news/2026/dec/13/buckingham-palace-issued-warning-former-prince-andrew-money-man-north-korea
+- news | The Guardian World | 2026-12-13 | Healey indicates UK may seek to redefine defence spending to meet Nato target | https://www.theguardian.com/politics/2026/dec/13/healey-indicates-uk-may-seek-to-redefine-defence-spending-to-meet-nato-target
+- news | The Guardian World | 2026-12-13 | Bondi anniversary latest updates: surf lifesavers gather on beach as Australia marks one year since attack | https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb
+- official | UN News | 2026-12-12 | ‘More than a seat at the table’: Young people push for influence at first UN Youth Townhall | https://news.un.org/feed/view/en/story/2026/12/1168994
+- official | UN News | 2026-12-13 | Treating malnutrition, one child at a time in central Haiti | https://news.un.org/feed/view/en/story/2026/12/1168986
