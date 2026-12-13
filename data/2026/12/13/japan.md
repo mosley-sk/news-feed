@@ -1,4 +1,4 @@
-# japan — 2026-12-13 (Tokyo) — 64 items
+# japan — 2026-12-13 (Tokyo) — 66 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-12 | Trump urges Zelenskyy to go to Moscow for peace talks, FT reports | https://japantoday.com/category/world/trump-urges-zelenskiy-to-go-to-moscow-for-peace-talks-ft-reports
@@ -65,3 +65,5 @@
 - news | The Japan Times | 2026-12-13 | Netflix deal for World Cup takes streaming services’ push into sports to new level | https://www.japantimes.co.jp/sports/2026/12/13/soccer/netflix-world-cup-deal-streaming/
 - news | The Japan Times | 2026-12-13 | China will not allow Japanese militarism revival: vice premier | https://www.japantimes.co.jp/news/2026/12/13/japan/politics/china-vice-premier-japan-militarism/
 - news | The Japan Times | 2026-12-13 | Trump says Putin will ‘Zoom’ into G20, sidelining Zelenskyy | https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-putin-zoom-g20-zelenskyy/
+- news | The Japan Times | 2026-12-13 | Ukraine’s European allies see NATO entry as best security option | https://www.japantimes.co.jp/news/2026/12/13/world/politics/ukraine-europe-allies-nato-security/
+- news | The Japan Times | 2026-12-13 | Japan, EU to agree to deepen economic security cooperation | https://www.japantimes.co.jp/news/2026/12/13/japan/japan-eu-economic-security-cooperation/

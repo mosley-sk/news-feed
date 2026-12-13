@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T11:26:40.586629+00:00",
- "newItems": 29,
+ "updated": "2026-12-13T13:27:30.759869+00:00",
+ "newItems": 38,
  "collectionMode": "core",
  "lastFullCollection": "2026-12-13T09:16:44.193081+00:00",
  "checkedFeeds": 56,
@@ -13,11 +13,11 @@
    "section": "world",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "entries": 28,
-   "kept": 28,
+   "entries": 29,
+   "kept": 29,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "bbc-asia",
@@ -29,7 +29,7 @@
    "kept": 17,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "guardian-world",
@@ -41,7 +41,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "nyt-world",
@@ -53,7 +53,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "npr-world",
@@ -65,7 +65,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "aljazeera",
@@ -77,7 +77,7 @@
    "kept": 25,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "dw-world",
@@ -89,7 +89,7 @@
    "kept": 13,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "france24",
@@ -101,7 +101,7 @@
    "kept": 24,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "un-news",
@@ -113,7 +113,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "economist-week",
@@ -125,7 +125,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "japantimes",
@@ -137,7 +137,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "japantoday",
@@ -149,7 +149,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "nikkei-asia",
@@ -161,7 +161,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "nhk-main",
@@ -173,7 +173,7 @@
    "kept": 7,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "nhk-science",
@@ -185,7 +185,7 @@
    "kept": 12,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "nhk-economy",
@@ -197,7 +197,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "nhk-intl",
@@ -209,7 +209,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "boj",
@@ -221,7 +221,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "cnbc-top",
@@ -233,7 +233,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "cnbc-economy",
@@ -245,7 +245,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "cnbc-finance",
@@ -257,7 +257,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "mw-top",
@@ -269,7 +269,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "mw-pulse",
@@ -281,7 +281,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "wsj-markets",
@@ -293,7 +293,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "fed-press",
@@ -305,7 +305,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "ecb-press",
@@ -317,7 +317,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "ars",
@@ -329,7 +329,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "verge",
@@ -341,7 +341,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "techcrunch",
@@ -353,7 +353,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "wired",
@@ -365,7 +365,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "register",
@@ -377,7 +377,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "mit-tr",
@@ -389,7 +389,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "404media",
@@ -401,7 +401,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "techmeme",
@@ -413,7 +413,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "hn-front",
@@ -421,11 +421,11 @@
    "section": "tech",
    "url": "https://hnrss.org/frontpage?points=200",
    "ok": true,
-   "entries": 11,
-   "kept": 11,
+   "entries": 12,
+   "kept": 12,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "ieee-spectrum",
@@ -437,7 +437,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "openai",
@@ -449,7 +449,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "deepmind",
@@ -461,7 +461,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "huggingface",
@@ -473,7 +473,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "simonw",
@@ -485,7 +485,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "arxiv-cs-ro",
@@ -497,7 +497,7 @@
    "kept": 0,
    "error": "no entries",
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "nature",
@@ -977,7 +977,7 @@
    "kept": 0,
    "error": "no entries",
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "arxiv-cs-sd",
@@ -989,7 +989,7 @@
    "kept": 0,
    "error": "no entries",
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "musicradar",
@@ -1001,7 +1001,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "synthanatomy",
@@ -1013,7 +1013,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "cdm",
@@ -1025,7 +1025,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "gearnews",
@@ -1037,7 +1037,7 @@
    "kept": 9,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "kvr-top",
@@ -1049,7 +1049,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "kvr-effects",
@@ -1061,7 +1061,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "kvr-instruments",
@@ -1073,7 +1073,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "kvr-newindb",
@@ -1085,7 +1085,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "rekkerd",
@@ -1097,7 +1097,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "bpb",
@@ -1109,7 +1109,7 @@
    "kept": 16,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "musictech",
@@ -1121,7 +1121,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "mbw",
@@ -1133,7 +1133,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "pitchfork-albums",
@@ -1145,7 +1145,7 @@
    "kept": 29,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
+   "checkedAt": "2026-12-13T13:27:30.759869+00:00"
   },
   {
    "id": "kym-news",
@@ -1275,7 +1275,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1286,7 +1286,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1297,7 +1297,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1308,7 +1308,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1319,7 +1319,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1330,7 +1330,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1341,7 +1341,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1352,7 +1352,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1363,7 +1363,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1374,7 +1374,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1385,7 +1385,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1396,7 +1396,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1407,7 +1407,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1418,7 +1418,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1429,7 +1429,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1440,7 +1440,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1451,7 +1451,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1462,7 +1462,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1473,7 +1473,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1484,7 +1484,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1495,7 +1495,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1506,7 +1506,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1517,7 +1517,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1528,7 +1528,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1539,7 +1539,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1550,7 +1550,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1561,7 +1561,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1572,7 +1572,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1583,7 +1583,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1594,7 +1594,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1605,7 +1605,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1616,7 +1616,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1627,7 +1627,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1638,7 +1638,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1649,7 +1649,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1660,7 +1660,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1671,7 +1671,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1682,7 +1682,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1693,7 +1693,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1704,7 +1704,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1715,7 +1715,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1726,7 +1726,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1737,7 +1737,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1748,7 +1748,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1759,7 +1759,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1770,7 +1770,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1781,7 +1781,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1792,7 +1792,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1803,7 +1803,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1814,7 +1814,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1825,7 +1825,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1836,7 +1836,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1847,7 +1847,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1858,7 +1858,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1869,7 +1869,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1880,7 +1880,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1891,7 +1891,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1902,7 +1902,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1913,7 +1913,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1924,7 +1924,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1935,7 +1935,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1946,7 +1946,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1957,7 +1957,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1968,7 +1968,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1979,7 +1979,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -1990,7 +1990,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2001,7 +2001,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2012,7 +2012,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2023,7 +2023,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2034,7 +2034,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2045,7 +2045,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2056,7 +2056,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2067,7 +2067,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2078,7 +2078,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2089,7 +2089,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2100,7 +2100,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2111,7 +2111,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2122,7 +2122,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2133,7 +2133,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2144,7 +2144,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2155,7 +2155,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2166,7 +2166,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2177,7 +2177,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2188,7 +2188,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2199,7 +2199,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2210,7 +2210,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2221,7 +2221,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2232,7 +2232,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2243,7 +2243,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2254,7 +2254,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2265,7 +2265,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2276,7 +2276,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2287,7 +2287,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2298,7 +2298,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2309,7 +2309,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2320,7 +2320,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2331,7 +2331,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2342,7 +2342,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2353,7 +2353,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2364,7 +2364,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2375,7 +2375,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2386,7 +2386,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2397,7 +2397,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2408,7 +2408,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2419,7 +2419,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2430,7 +2430,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2441,7 +2441,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2452,7 +2452,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2463,7 +2463,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   },
   {
@@ -2474,7 +2474,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "checkedAt": null,
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00",
    "error": "not yet checked"
   }
  ]

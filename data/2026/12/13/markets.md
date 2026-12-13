@@ -1,4 +1,4 @@
-# markets — 2026-12-13 (Tokyo) — 19 items
+# markets — 2026-12-13 (Tokyo) — 20 items
 # kind | source | published | title | link
 
 - news | CNBC Finance | 2026-12-12 | 'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility | https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html
@@ -15,6 +15,7 @@
 - news | CNBC Top News | 2026-12-13 | Auto industry slump gives booming defense sector a hiring boost | https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html
 - news | CNBC Top News | 2026-12-13 | Canada clinches India trade deal with farm tariff concessions, investment pledges | https://www.cnbc.com/2026/12/13/canada-clinches-india-trade-deal-with-farm-tariff-concessions.html
 - news | CNBC Top News | 2026-12-13 | AstraZeneca nears deal to buy obesity drugmaker Rhythm for $10 billion, FT reports | https://www.cnbc.com/2026/12/13/astrazeneca-nears-deal-to-buy-obesity-drugmaker-for-10-billion-ft.html
+- news | CNBC Top News | 2026-12-13 | Republicans win 2 Louisiana runoffs, the last House contests of the midterms | https://www.cnbc.com/2026/12/13/republicans-louisiana-runoffs-midterms.html
 - news | WSJ Markets | 2026-12-13 | Value Stocks Are Outperforming High-Growth Firms by Widest Margin Since 2000 | https://www.wsj.com/finance/stocks/value-stocks-are-outperforming-high-growth-firms-by-widest-margin-since-2000-2704d28e?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-13 | AI Fears Push Bitcoin’s Rebels Into an Unlikely Alliance With Wall Street | https://www.wsj.com/finance/currencies/ai-fears-push-bitcoins-rebels-into-an-unlikely-alliance-with-wall-street-ab217947?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-13 | Wall Street Crusader Carl Icahn Is Fighting to Save His Crumbling Empire | https://www.wsj.com/articles/wall-street-crusader-carl-icahn-is-fighting-to-save-his-crumbling-empire-d545cfa1?mod=rss_markets_main

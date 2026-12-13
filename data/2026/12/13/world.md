@@ -1,4 +1,4 @@
-# world — 2026-12-13 (Tokyo) — 157 items
+# world — 2026-12-13 (Tokyo) — 184 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-12 | Palestinian triathlete chases Olympic dream in brother’s memory | https://www.aljazeera.com/video/newsfeed/2026/12/12/palestinian-triathlete-chases-olympic-dream-in-brothers-memory?traffic_source=rss
@@ -72,6 +72,15 @@
 - news | Al Jazeera | 2026-12-13 | UFC 335: Diego Lopes wins ‘BMF’ title with 58-second KO of Charles Oliveira | https://www.aljazeera.com/sports/2026/12/13/ufc-335-diego-lopes-wins-bmf-title-with-58-second-ko-of-charles-oliveira?traffic_source=rss
 - news | Al Jazeera | 2026-12-13 | Chinese refiner says oil demand has peaked: What it means for Gulf, others | https://www.aljazeera.com/news/2026/12/13/chinese-refiner-says-oil-demand-has-peaked-what-it-means-for-gulf-others?traffic_source=rss
 - news | Al Jazeera | 2026-12-13 | Araghchi visits Libya, Niger: Why is Iran courting Tripoli and the Sahel? | https://www.aljazeera.com/news/2026/12/13/araghchi-visits-libya-niger-why-is-iran-courting-tripoli-and-the-sahel?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | LIVE: Arsenal vs Bournemouth – Premier League | https://www.aljazeera.com/sports/liveblog/2026/12/13/live-arsenal-vs-bournemouth-premier-league?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | India, Canada announce trade deal: How do they each gain? | https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | How AI deepfakes are being used against Arab women | https://www.aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Nigerian presidential candidate survives assassination attempt, party says | https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | ‘Sheer luck we’re still alive’: Serbia blast survivors recall shock, horror | https://www.aljazeera.com/news/2026/12/13/sheer-luck-were-still-alive-serbia-blast-survivors-recall-shock-horror?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Serbia mourns as factory explosions death toll rises to 13 | https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | How war is reshaping business, trade and the economy in Sudan | https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Why Hezbollah explosives case triggered Beirut street protests and crisis | https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Mamelodi Sundowns vs PSG: All to know about the Intercontinental Cup final | https://www.aljazeera.com/sports/2026/12/13/mamelodi-sundowns-vs-psg-all-to-know-about-the-intercontinental-cup-final?traffic_source=rss
 - news | BBC Asia | 2026-12-13 | The hunt for missing flight MH370 is back on - but would finding it solve the mystery? | https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | Serbia explosion survivor describes waking to screams as blasts rocked homes | https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | Belgium's prime minister resigns after failed budget negotiations | https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss
@@ -86,6 +95,7 @@
 - news | BBC World | 2026-12-13 | 'My world fell apart' - Cuban migrant deported by US to Central African Republic | https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-13 | What we know about the deadly Serbia factory blast | https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-13 | Smoke rises from site of Serbia blast as cause remains unclear | https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-13 | Republicans win last two House seats of midterms following Louisiana runoffs | https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-12 | Why Indian men and women migrate to different places | https://www.dw.com/en/why-indian-men-and-women-migrate-to-different-places/a-80202034?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-12 | Serbia: Is the Balkans' arms powerhouse in trouble? | https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-12 | In Gaza, Morocco balances ties with Israel and aid for Palestinians | https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-world-4025-rdf
@@ -114,10 +124,20 @@
 - news | France 24 | 2026-12-13 | Mélenchon and Le Pen focus on overseas territories ahead of 2027 | https://www.france24.com/en/video/20261213-m%C3%A9lenchon-and-le-pen-focus-on-overseas-territories-ahead-of-2027
 - news | France 24 | 2026-12-13 | South Korea’s female gamers challenge male-dominated esports | https://www.france24.com/en/south-korea-s-female-gamers-challenge-male-dominated-esports
 - news | France 24 | 2026-12-13 | French Green Party members approve alliance with far-left Mélenchon | https://www.france24.com/en/france/20261213-french-green-party-members-approve-alliance-with-far-left-m%C3%A9lenchon
+- news | France 24 | 2026-12-13 | Indian officials capture elusive tiger after frustrating eight-day search | https://www.france24.com/en/asia-pacific/20261213-indian-officials-capture-elusive-tiger-after-frustrating-eight-day-search
+- news | France 24 | 2026-12-13 | The week in pictures: Hezbollah supporters protest, new Israeli PM, blast rips Serbian factory | https://www.france24.com/en/middle-east/20261213-the-week-in-pictures-hezbollah-supporters-protest-new-israeli-pm-blast-rips-serbian-factory
+- news | France 24 | 2026-12-13 | 2024 pagers explosives victims turn to theatre | https://www.france24.com/en/2024-pagers-explosives-victims-turn-to-theatre
+- news | France 24 | 2026-12-13 | New Israel FM vows to address Palestinian suffering and restore diplomatic relations | https://www.france24.com/en/middle-east/20261213-new-israel-fm-vows-to-address-palestinian-suffering-and-restore-diplomatic-relations
+- news | France 24 | 2026-12-13 | Pope Leo announces his first new cardinals, including Paris archbishop | https://www.france24.com/en/europe/20261213-pope-leo-announces-his-first-new-cardinals-including-paris-archbishop
 - news | NPR World | 2026-12-12 | As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril | https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril
 - news | NPR World | 2026-12-12 | Massive explosion rips through Serbian sky early Saturday morning | https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning
 - news | NPR World | 2026-12-13 | New law bans Japanese princess from becoming empress, prompting protests | https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress
 - news | NPR World | 2026-12-13 | A nun accused a bishop of rape, questioned her faith -- and then found it anew | https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing
+- news | NPR World | 2026-12-13 | Protest against Israel's new government leads to arrests | https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government
+- news | NPR World | 2026-12-13 | Deported to a country she has no ties to, a longtime U.S. worker waits in limbo | https://www.npr.org/2026/12/13/nx-s1-6065814/deported-to-a-country-she-has-no-ties-to-a-longtime-u-s-worker-waits-in-limbo
+- news | NPR World | 2026-12-13 | Stonehenge will host weddings starting in 2027 | https://www.npr.org/2026/12/13/nx-s1-6070912/stonehenge-will-host-weddings-starting-in-2027
+- news | NPR World | 2026-12-13 | UNRWA's interim chief fights to keep the agency alive | https://www.npr.org/2026/12/13/nx-s1-6070490/unrwas-interim-chief-fights-to-keep-the-agency-alive
+- news | NPR World | 2026-12-13 | A 116-year-old Pennsylvania woman has been named the world's oldest person | https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116
 - news | New York Times World | 2026-12-12 | A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul. | https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html
 - news | New York Times World | 2026-12-12 | The authorities are not ruling out sabotage in explosives factory blast. | https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/the-authorities-are-not-ruling-out-sabotage-in-explosives-factory-blast
 - news | New York Times World | 2026-12-12 | Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion | https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html
@@ -134,6 +154,8 @@
 - news | New York Times World | 2026-12-13 | Me, Svalbard and the World’s Last Seeds | https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html
 - news | New York Times World | 2026-12-13 | Trump Is Expected to Push Xi on Detained U.S. Scholars, as U.S. Arrests Chinese Scientists | https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html
 - news | New York Times World | 2026-12-13 | Death Toll Rises to 13 in Serbia Explosions | https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html
+- news | New York Times World | 2026-12-13 | Eisenkot Gets to Work in Israel Even as Protests Erupt | https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html
+- news | New York Times World | 2026-12-13 | Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal | https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html
 - news | The Guardian World | 2026-12-12 | Blow to Labor’s news media plan as Meta refuses to strike deals with Australian publishers | https://www.theguardian.com/media/2026/dec/13/meta-refuses-news-media-bargaining-deals-australian-publishers-advertising-levy-labor
 - news | The Guardian World | 2026-12-12 | Catalan separatist leader returns to Spain after nine years in exile | https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile
 - news | The Guardian World | 2026-12-12 | UK’s nuclear agency forced to suspend operations after cybersecurity breach | https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach
@@ -157,4 +179,9 @@
 - news | The Guardian World | 2026-12-13 | Residents sift through rubble as Serbia seeks causes of deadly blast – latest updates | https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates
 - news | The Guardian World | 2026-12-13 | Weight-loss drug patients seek treatment for ‘Ozempic breast’ | https://www.theguardian.com/science/2026/dec/13/weight-loss-drug-patients-mounjaro-surgery-ozempic-breast
 - news | The Guardian World | 2026-12-13 | Richer areas to take in more asylum seekers under Burnham plan to tackle ‘HMO Britain’ | https://www.theguardian.com/uk-news/2026/dec/13/richer-areas-asylum-seekers-andy-burnham-plan-hmo-britain
+- news | The Guardian World | 2026-12-13 | Reform apologises for attack on Tory MP who missed EU vote to attend mother’s funeral | https://www.theguardian.com/politics/2026/dec/13/reform-apologises-attack-tory-mp-richard-holden-missed-eu-vote
+- news | The Guardian World | 2026-12-13 | Unions clash with business lobby over proposed talks on zero-hours contract ban | https://www.theguardian.com/uk-news/2026/dec/13/unions-clash-business-lobby-talks-zero-hours-contract-ban
+- news | The Guardian World | 2026-12-13 | Serbia begins three days of mourning after deadly blast at explosives factory | https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory
+- news | The Guardian World | 2026-12-13 | Public inquiry orders new analysis of graphic images of Afghans killed in SAS raids | https://www.theguardian.com/world/2026/dec/13/public-inquiry-orders-analysis-images-of-afghans-killed-in-sas-raids
+- news | The Guardian World | 2026-12-13 | Violence and chants of ‘death to Arabs’ break out at Israeli anti-government protest | https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest
 - official | UN News | 2026-12-12 | Bringing war-torn Gaza’s historic Firas Market back to life | https://news.un.org/feed/view/en/story/2026/12/1168987

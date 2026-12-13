@@ -1,6 +1,7 @@
-# tech — 2026-12-13 (Tokyo) — 56 items
+# tech — 2026-12-13 (Tokyo) — 64 items
 # kind | source | published | title | link
 
+- news | Ars Technica | 2026-12-13 | El Niños can trigger disease outbreaks. Can surveillance get ahead of it? | https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/
 - news | Hacker News (200+ points) | 2026-12-09 | I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet | https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html
 - news | Hacker News (200+ points) | 2026-12-12 | Acorn Computers co-founder Chris Curry dies aged 80 | https://www.bbc.co.uk/news/articles/cw62p1pevy79o
 - news | Hacker News (200+ points) | 2026-12-12 | Notes on the TRACE Act | https://neilmacintyre.com/posts/trace-act/
@@ -15,6 +16,8 @@
 - news | Hacker News (200+ points) | 2026-12-12 | I found re-used images in Alzheimer's papers | https://science.caseyhandmer.com/alzheimers/
 - news | Hacker News (200+ points) | 2026-12-12 | OpenAI's proof of the Extended Riemann Hypothesis passes lean checks | https://math.mit.edu/~drew/erh/
 - news | Hacker News (200+ points) | 2026-12-13 | Installing PWA just became way easier | https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/
+- news | Hacker News (200+ points) | 2026-12-13 | Ask HN: What are you optimistic about? | https://news.ycombinator.com/item?id=50872798
+- news | Hacker News (200+ points) | 2026-12-13 | Memory safe C and C++, checked at compile time | https://safe-c-project.github.io/
 - blog | Simon Willison | 2026-12-12 | datasette-auth-atproto 0.1 | https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/
 - blog | Simon Willison | 2026-12-12 | Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) | https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/
 - news | TechCrunch | 2026-12-12 | Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game | https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/
@@ -48,6 +51,7 @@
 - news | Techmeme | 2026-12-13 | China-based Kairos Materials, which develops AI tools that combine with lab experiments and engineering for materials discovery, raised a ~$100M pre-Series A (TechNode) | https://www.techmeme.com/261213/p9#a261213p9
 - news | Techmeme | 2026-12-13 | A look at the increasingly prevalent companies and academic facilities that combine robotics and AI to keep a constant cycle of experiments running (Rachel Brazil/Knowable Magazine) | https://www.techmeme.com/261213/p10#a261213p10
 - news | Techmeme | 2026-12-13 | A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100% (Financial Times) | https://www.techmeme.com/261213/p11#a261213p11
+- news | Techmeme | 2026-12-13 | Harvard's Math 55, dubbed the world's hardest math class and whose alumni include Levent Alpöge, sees record enrollment of 70 students as AI transforms math (Ben Cohen/Wall Street Journal) | https://www.techmeme.com/261213/p12#a261213p12
 - news | The Register | 2026-12-13 | Voyager 1 resumes talking to engineers after a computer reset | https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115
 - news | The Verge | 2026-12-12 | Why the SpaceX-Tesla merger fell apart | https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart
 - news | The Verge | 2026-12-12 | Boys Noize on his tech obsessions and investing in yourself | https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire
@@ -55,5 +59,9 @@
 - news | The Verge | 2026-12-12 | OpenAI’s new water and power numbers are missing the big picture | https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures
 - news | The Verge | 2026-12-12 | I tested a bunch of Switch 2 screen protectors, and these are the best | https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte
 - news | The Verge | 2026-12-12 | Researchers derailed AI cyberattacks with video games | https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games
+- news | The Verge | 2026-12-13 | Dune vs. Avengers is a fight for the soul of blockbuster movies | https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend
 - news | Wired | 2026-12-13 | In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question | https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/
 - news | Wired | 2026-12-13 | Dyson Gifting Sale (2026): Deals on Cordless Vacuums and Hair Tools | https://www.wired.com/story/dyson-holiday-sale-december-2026/
+- news | Wired | 2026-12-13 | I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here | https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/
+- news | Wired | 2026-12-13 | They Started a Threads Community for Black ‘Gilded Age’ Fans. They Want to Keep It That Way | https://www.wired.com/story/threads-community-da-gild-for-black-gilded-age-fans/
+- news | Wired | 2026-12-13 | Rocco Essential Fridge Review: Is the New Model Worth It? | https://www.wired.com/review/rocco-essential-fridge/
