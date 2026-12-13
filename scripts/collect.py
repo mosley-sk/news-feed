@@ -38,6 +38,9 @@ UA = "news-feed/1.0 (+https://github.com/mosley-sk/news-feed; personal RSS reade
 SECTIONS = ["world", "japan", "markets", "tech", "science", "physics", "materials", "biology",
             "health", "energy", "space", "audio", "music", "culture", "film", "other"]
 
+ARCHIVE_ONLY = {"rights", "privacy", "longevity", "wellness", "clinical",
+                "opensource", "infrastructure", "development", "computing", "security"}
+
 NOW = datetime.now(timezone.utc)
 
 
@@ -178,7 +181,7 @@ def main() -> int:
 
     feeds = [f for f in yaml.safe_load((ROOT / "feeds.yaml").read_text(encoding="utf-8"))["feeds"]
              if f.get("enabled", True)]
-    bad_sections = {f["id"]: f["section"] for f in feeds if f["section"] not in SECTIONS}
+    bad_sections = {f["id"]: f["section"] for f in feeds if f["section"] not in SECTIONS and f["section"] not in ARCHIVE_ONLY}
     if bad_sections:
         print(f"Unknown sections in feeds.yaml: {bad_sections}")
         return 1
@@ -242,6 +245,8 @@ def main() -> int:
         window = []
         for i in range(WINDOW_DAYS):
             for it in history.get(today - timedelta(days=i), []):
+                if it["section"] in ARCHIVE_ONLY:
+                    continue
                 page_it = {k: it.get(k) for k in ("id", "title", "link", "published", "source",
                                                    "section", "kind", "lang", "firstSeen", "authors")}
                 page_it["summary"] = trim(it.get("summary", ""), PAGE_SUMMARY)

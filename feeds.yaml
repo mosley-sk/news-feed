@@ -3,7 +3,9 @@
 # section: world | japan | markets | tech | science | physics | materials | biology | health |
 #          energy | space | audio | music | culture | film | other
 # kind:    news | journal | preprint | institute | official | blog
-# lang:    en (default) | ja
+# archive: rights | privacy | longevity | wellness | clinical | opensource |
+#          infrastructure | development | computing | security
+# lang:    en (default) | ja | de
 # max:     items kept per feed per run (default 40)
 # enabled: false pauses a feed without deleting it
 #
@@ -146,3 +148,133 @@ feeds:
   # ── Outside the usual ────────────────────────────────────────────────────
   - {id: atlas-obscura,   name: Atlas Obscura,        section: other, kind: news, url: "https://www.atlasobscura.com/feeds/latest"}
   - {id: aeon,            name: Aeon essays,          section: other, kind: news, url: "https://aeon.co/feed.rss"}
+
+  # Archive only — rights
+  - {id: accessnow, name: "Access Now", section: rights, kind: blog, url: "https://www.accessnow.org/feed/"}
+  - {id: aclu, name: "ACLU", section: rights, kind: blog, url: "https://www.aclu.org/feed"}
+  - {id: amnesty, name: "Amnesty Security Lab", section: rights, kind: blog, url: "https://securitylab.amnesty.org/feed/"}
+  - {id: bbw, name: "Big Brother Watch", section: rights, kind: blog, url: "https://bigbrotherwatch.org.uk/feed/"}
+  - {id: bellingcat, name: "Bellingcat", section: rights, kind: news, url: "https://www.bellingcat.com/feed/"}
+  - {id: citizenlab, name: "Citizen Lab", section: rights, kind: institute, url: "https://citizenlab.ca/feed/"}
+  - {id: cpj, name: "Committee to Protect Journalists", section: rights, kind: news, url: "https://cpj.org/feed/"}
+  - {id: edri, name: "European Digital Rights", section: rights, kind: blog, url: "https://edri.org/feed/"}
+  - {id: eff, name: "EFF", section: rights, kind: blog, url: "https://www.eff.org/rss/updates.xml"}
+  - {id: epic, name: "EPIC", section: rights, kind: blog, url: "https://epic.org/feed/"}
+  - {id: fpf, name: "Freedom of the Press Foundation", section: rights, kind: blog, url: "https://freedom.press/news/feed/"}
+  - {id: netz, name: "netzpolitik.org (German)", section: rights, kind: news, lang: de, url: "https://netzpolitik.org/feed/"}
+  - {id: ooni, name: "OONI", section: rights, kind: institute, url: "https://ooni.org/post/index.xml"}
+  - {id: openrights, name: "Open Rights Group", section: rights, kind: blog, url: "https://www.openrightsgroup.org/feed/"}
+  - {id: pi, name: "Privacy International", section: rights, kind: institute, url: "https://privacyinternational.org/rss.xml"}
+  - {id: propublica, name: "ProPublica", section: rights, kind: news, url: "https://www.propublica.org/feeds/propublica/main"}
+  - {id: article19, name: "ARTICLE 19", section: rights, kind: blog, url: "https://www.article19.org/feed/"}
+  - {id: schneier, name: "Schneier on Security", section: rights, kind: blog, url: "https://www.schneier.com/feed/atom/"}
+
+  # Archive only — privacy
+  - {id: brave, name: "Brave", section: privacy, kind: blog, url: "https://brave.com/blog/index.xml"}
+  - {id: ente, name: "Ente", section: privacy, kind: blog, url: "https://ente.io/blog/rss.xml"}
+  - {id: fdroid, name: "F-Droid", section: privacy, kind: blog, url: "https://f-droid.org/feed.xml"}
+  - {id: graphene, name: "GrapheneOS releases", section: privacy, kind: official, url: "https://grapheneos.org/releases.atom"}
+  - {id: mozilla, name: "Mozilla Security", section: privacy, kind: blog, url: "https://blog.mozilla.org/security/feed/"}
+  - {id: privacyguides, name: "Privacy Guides", section: privacy, kind: news, url: "https://www.privacyguides.org/news/rss/"}
+  - {id: proton, name: "Proton", section: privacy, kind: blog, url: "https://proton.me/blog/feed"}
+  - {id: signal, name: "Signal", section: privacy, kind: blog, url: "https://signal.org/blog/rss.xml"}
+  - {id: tails, name: "Tails", section: privacy, kind: official, url: "https://tails.net/news/index.en.rss"}
+  - {id: tor, name: "Tor Project", section: privacy, kind: blog, url: "https://blog.torproject.org/rss.xml"}
+  - {id: tuta, name: "Tuta", section: privacy, kind: blog, url: "https://tuta.com/blog/feed.xml"}
+
+  # Archive only — longevity
+  - {id: biogerontology, name: "Biogerontology", section: longevity, kind: journal, url: "https://link.springer.com/search.rss?facet-journal-id=10522&sortOrder=newestFirst"}
+  - {id: agingresearch, name: "Alliance for Aging Research", section: longevity, kind: institute, url: "https://www.agingresearch.org/feed/"}
+  - {id: buck, name: "Buck Institute", section: longevity, kind: institute, url: "https://www.buckinstitute.org/feed/"}
+  - {id: euraging, name: "European Journal of Ageing", section: longevity, kind: journal, url: "https://link.springer.com/search.rss?facet-journal-id=10433&sortOrder=newestFirst"}
+  - {id: fightaging, name: "Fight Aging!", section: longevity, kind: blog, url: "https://www.fightaging.org/feed/"}
+  - {id: gerosci, name: "GeroScience", section: longevity, kind: journal, url: "https://link.springer.com/search.rss?facet-journal-id=11357&sortOrder=newestFirst"}
+  - {id: lifespan, name: "Lifespan.io", section: longevity, kind: news, url: "https://lifespan.io/feed/"}
+  - {id: nataging, name: "Nature Aging", section: longevity, kind: journal, url: "https://www.nature.com/nataging.rss"}
+  - {id: scidailyage, name: "ScienceDaily — Healthy aging", section: longevity, kind: news, url: "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml"}
+
+  # Archive only — wellness
+  - {id: attia, name: "Peter Attia", section: wellness, kind: blog, url: "https://peterattiamd.com/feed/"}
+  - {id: barbell, name: "Barbell Medicine", section: wellness, kind: blog, url: "https://www.barbellmedicine.com/feed/"}
+  - {id: blueprint, name: "Bryan Johnson — Blueprint", section: wellness, kind: blog, url: "https://blueprint.bryanjohnson.com/blogs/news.atom"}
+  - {id: foundmyfitness, name: "FoundMyFitness", section: wellness, kind: blog, url: "https://foundmyfitness.libsyn.com/rss"}
+  - {id: huberman, name: "Huberman Lab", section: wellness, kind: blog, url: "https://feeds.megaphone.fm/hubermanlab"}
+  - {id: nutritionfacts, name: "NutritionFacts.org", section: wellness, kind: blog, url: "https://nutritionfacts.org/feed/"}
+  - {id: painscience, name: "PainScience", section: wellness, kind: blog, url: "https://www.painscience.com/rss.xml"}
+  - {id: precision, name: "Precision Nutrition", section: wellness, kind: blog, url: "https://www.precisionnutrition.com/feed"}
+
+  # Archive only — clinical
+  - {id: cochrane, name: "Cochrane", section: clinical, kind: institute, url: "https://www.cochrane.org/news/rss.xml"}
+  - {id: jama, name: "JAMA", section: clinical, kind: journal, url: "https://jamanetwork.com/rss/site_3/67.xml"}
+  - {id: retract, name: "Retraction Watch", section: clinical, kind: news, url: "https://retractionwatch.com/feed/"}
+  - {id: sbm, name: "Science-Based Medicine", section: clinical, kind: blog, url: "https://sciencebasedmedicine.org/feed/"}
+  - {id: scidailyfit, name: "ScienceDaily — Fitness", section: clinical, kind: news, url: "https://www.sciencedaily.com/rss/health_medicine/fitness.xml"}
+  - {id: scidailynut, name: "ScienceDaily — Nutrition", section: clinical, kind: news, url: "https://www.sciencedaily.com/rss/health_medicine/nutrition.xml"}
+  - {id: scidailysleep, name: "ScienceDaily — Sleep", section: clinical, kind: news, url: "https://www.sciencedaily.com/rss/mind_brain/sleep_disorders.xml"}
+
+  # Archive only — opensource
+  - {id: 9to5linux, name: "9to5Linux", section: opensource, kind: news, url: "https://9to5linux.com/feed"}
+  - {id: arch, name: "Arch Linux", section: opensource, kind: official, url: "https://archlinux.org/feeds/news/"}
+  - {id: debian, name: "Debian News", section: opensource, kind: official, url: "https://www.debian.org/News/news"}
+  - {id: fedora, name: "Fedora Magazine", section: opensource, kind: blog, url: "https://fedoramagazine.org/feed/"}
+  - {id: foss, name: "It's FOSS", section: opensource, kind: news, url: "https://itsfoss.com/rss/"}
+  - {id: fsf, name: "Free Software Foundation", section: opensource, kind: blog, url: "https://www.fsf.org/static/fsforg/rss/news.xml"}
+  - {id: gnome, name: "Planet GNOME", section: opensource, kind: blog, url: "https://planet.gnome.org/atom.xml"}
+  - {id: kde, name: "KDE Blogs", section: opensource, kind: blog, url: "https://blogs.kde.org/index.xml"}
+  - {id: kernel, name: "Linux kernel releases", section: opensource, kind: official, url: "https://www.kernel.org/feeds/kdist.xml"}
+  - {id: linuxmag, name: "Linux Magazine", section: opensource, kind: news, url: "https://www.linux-magazine.com/rss/feed/news"}
+  - {id: lwn, name: "LWN.net", section: opensource, kind: news, url: "https://lwn.net/headlines/rss"}
+  - {id: omgubuntu, name: "OMG! Ubuntu!", section: opensource, kind: news, url: "https://www.omgubuntu.co.uk/feed"}
+  - {id: osi, name: "Open Source Initiative", section: opensource, kind: blog, url: "https://opensource.org/feed"}
+  - {id: phoronix, name: "Phoronix", section: opensource, kind: news, url: "https://www.phoronix.com/rss.php"}
+  - {id: sfc, name: "Software Freedom Conservancy", section: opensource, kind: blog, url: "https://sfconservancy.org/feeds/blog/"}
+
+  # Archive only — infrastructure
+  - {id: apnic, name: "APNIC", section: infrastructure, kind: blog, url: "https://blog.apnic.net/feed/"}
+  - {id: cloudflare, name: "Cloudflare", section: infrastructure, kind: blog, url: "https://blog.cloudflare.com/rss/"}
+  - {id: docker, name: "Docker", section: infrastructure, kind: blog, url: "https://www.docker.com/blog/feed/"}
+  - {id: isoc, name: "Internet Society", section: infrastructure, kind: blog, url: "https://www.internetsociety.org/feed/"}
+  - {id: jellyfin, name: "Jellyfin", section: infrastructure, kind: blog, url: "https://jellyfin.org/posts/rss.xml"}
+  - {id: omv, name: "OpenMediaVault", section: infrastructure, kind: blog, url: "https://www.openmediavault.org/?feed=rss2"}
+  - {id: ripe, name: "RIPE Labs", section: infrastructure, kind: blog, url: "https://labs.ripe.net/rss/"}
+  - {id: selfhost, name: "selfh.st", section: infrastructure, kind: news, url: "https://selfh.st/rss/"}
+  - {id: sth, name: "ServeTheHome", section: infrastructure, kind: news, url: "https://www.servethehome.com/feed/"}
+  - {id: storage, name: "StorageReview", section: infrastructure, kind: news, url: "https://www.storagereview.com/feed"}
+  - {id: syncthing, name: "Syncthing releases", section: infrastructure, kind: official, url: "https://github.com/syncthing/syncthing/releases.atom"}
+  - {id: tailscale, name: "Tailscale", section: infrastructure, kind: blog, url: "https://tailscale.com/blog/index.xml"}
+  - {id: truenas, name: "TrueNAS", section: infrastructure, kind: blog, url: "https://www.truenas.com/feed/"}
+
+  # Archive only — development
+  - {id: ghlog, name: "GitHub Changelog", section: development, kind: official, url: "https://github.blog/changelog/feed/"}
+  - {id: github, name: "GitHub Blog", section: development, kind: blog, url: "https://github.blog/feed/"}
+  - {id: infoq, name: "InfoQ", section: development, kind: news, url: "https://feed.infoq.com/"}
+  - {id: jetbrains, name: "JetBrains", section: development, kind: blog, url: "https://blog.jetbrains.com/feed/"}
+  - {id: newstack, name: "The New Stack", section: development, kind: news, url: "https://thenewstack.io/feed/"}
+  - {id: nodejs, name: "Node.js", section: development, kind: official, url: "https://nodejs.org/en/feed/blog.xml"}
+  - {id: pyinsider, name: "Python Insider", section: development, kind: blog, url: "https://blog.python.org/feeds/posts/default"}
+  - {id: stack, name: "Stack Overflow", section: development, kind: blog, url: "https://stackoverflow.blog/feed/"}
+  - {id: webkit, name: "WebKit", section: development, kind: blog, url: "https://webkit.org/feed/"}
+
+  # Archive only — computing
+  - {id: eclectic, name: "The Eclectic Light Company", section: computing, kind: blog, url: "https://eclecticlight.co/feed/"}
+  - {id: ghacks, name: "gHacks", section: computing, kind: news, url: "https://www.ghacks.net/feed/"}
+  - {id: iwatch, name: "INTERNET Watch", section: computing, kind: news, lang: ja, url: "https://internet.watch.impress.co.jp/data/rss/1.0/iw/feed.rdf"}
+  - {id: macrumors, name: "MacRumors", section: computing, kind: news, url: "https://feeds.macrumors.com/MacRumors-All"}
+  - {id: mado, name: "窓の杜", section: computing, kind: news, lang: ja, url: "https://forest.watch.impress.co.jp/data/rss/1.0/wf/feed.rdf"}
+  - {id: mrmac, name: "Mr. Macintosh", section: computing, kind: blog, url: "https://mrmacintosh.com/feed/"}
+  - {id: pcwatch, name: "PC Watch", section: computing, kind: news, lang: ja, url: "https://pc.watch.impress.co.jp/data/rss/1.0/pcw/feed.rdf"}
+  - {id: tomshardware, name: "Tom's Hardware", section: computing, kind: news, url: "https://www.tomshardware.com/feeds/all"}
+
+  # Archive only — security
+  - {id: bleeping, name: "BleepingComputer", section: security, kind: news, url: "https://www.bleepingcomputer.com/feed/"}
+  - {id: cert, name: "CERT/CC", section: security, kind: official, url: "https://kb.cert.org/vuls/atomfeed/"}
+  - {id: darkreading, name: "Dark Reading", section: security, kind: news, url: "https://www.darkreading.com/rss.xml"}
+  - {id: ipa, name: "IPA Japan", section: security, kind: official, lang: ja, url: "https://www.ipa.go.jp/security/rss/alert.rdf"}
+  - {id: jpcert, name: "JPCERT/CC", section: security, kind: official, lang: ja, url: "https://www.jpcert.or.jp/rss/jpcert.rdf"}
+  - {id: jvn, name: "Japan Vulnerability Notes", section: security, kind: official, lang: ja, url: "https://jvn.jp/rss/jvn.rdf"}
+  - {id: krebs, name: "Krebs on Security", section: security, kind: news, url: "https://krebsonsecurity.com/feed/"}
+  - {id: malwarebytes, name: "Malwarebytes", section: security, kind: blog, url: "https://www.malwarebytes.com/blog/feed"}
+  - {id: record, name: "The Record", section: security, kind: news, url: "https://therecord.media/feed"}
+  - {id: sans, name: "SANS Internet Storm Center", section: security, kind: institute, url: "https://isc.sans.edu/rssfeed.xml"}
+  - {id: securityweek, name: "SecurityWeek", section: security, kind: news, url: "https://www.securityweek.com/feed/"}
+  - {id: talos, name: "Cisco Talos", section: security, kind: blog, url: "https://blog.talosintelligence.com/rss/"}

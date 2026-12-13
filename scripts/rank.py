@@ -99,7 +99,8 @@ def main() -> int:
     today = NOW.astimezone(JST).date()
     cutoff = (NOW - timedelta(hours=HOURS)).isoformat()
     items = [it for d in (today, today - timedelta(days=1))
-             for it in read_jsonl(day_dir(d) / "items.jsonl") if it.get("firstSeen", "") >= cutoff]
+             for it in read_jsonl(day_dir(d) / "items.jsonl")
+             if it.get("section") in QUOTA and it.get("firstSeen", "") >= cutoff]
     total = len(items)
     items = [it for it in items if not any(m in it["title"].lower() for m in mutes)]
 

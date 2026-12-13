@@ -1,6 +1,6 @@
 # news-feed
 
-A free, AI-free news and research collector. A GitHub Actions job reads about 110 RSS feeds
+A free, AI-free news and research collector. A GitHub Actions job reads 215 RSS feeds
 on a six-hour full cycle and hourly core-news cycle, saves every new item as plain text, and publishes a reading page with GitHub Pages.
 AI is used only afterwards, on text I choose, for analysis.
 
@@ -30,6 +30,21 @@ kilobytes, so an AI can read exactly the slice it needs. `items.jsonl` has the s
 more detail is wanted.
 
 Summaries are the short descriptions the feeds publish, trimmed; every item links to the original.
+
+## On-demand research
+
+The full six-hour collection includes 110 specialist feeds across rights, privacy,
+longevity, wellness, clinical, opensource, infrastructure, development, computing
+and security. Their items are archived in the same public daily files. They are
+excluded from the reading page article list and both candidate rankings.
+The status report includes all feeds. Until the next full run, new sources may
+appear as "not yet checked" on a core run.
+
+For a topic digest, search the daily section files or items.jsonl across sections,
+check published dates separately from firstSeen (especially after onboarding),
+group duplicate reports and follow links to verify claims. Distinguish personal
+experiments, marketing and advocacy from independent research. Keep queries
+and resulting digests out of the public repository.
 
 ## Reading page
 
