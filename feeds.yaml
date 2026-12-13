@@ -5,7 +5,7 @@
 # kind:    news | journal | preprint | institute | official | blog
 # archive: rights | privacy | longevity | wellness | clinical | opensource |
 #          infrastructure | development | computing | security |
-#          debate | opinion | trends | media | proaudio | video | vfx
+#          debate | opinion | trends | media | proaudio | video | vfx | reaper
 # lang:    en (default) | ja | de
 # max:     items kept per feed per run (default 40)
 # enabled: false pauses a feed without deleting it
@@ -396,3 +396,27 @@ feeds:
   - {"id": "fxguide", "section": "vfx", "name": "fxguide", "kind": "news", "url": "https://www.fxguide.com/feed/"}
   - {"id": "motionographer", "section": "vfx", "name": "Motionographer", "kind": "news", "url": "https://motionographer.com/feed/"}
   - {"id": "stash", "section": "vfx", "name": "Stash", "kind": "news", "url": "https://www.stashmedia.tv/feed/"}
+
+  # Archive only — REAPER stable versions, forums and developer activity
+  - {"id": "reaper-stable", "section": "reaper", "name": "Cockos — REAPER stable releases", "kind": "official", "url": "https://www.reaper.fm/whatsnew.txt", "format": "reaper_changelog", "max": 3}
+  - {"id": "reaper-pre", "section": "reaper", "name": "Cockos — REAPER pre-release discussion", "kind": "blog", "url": "https://forum.cockos.com/external.php?type=RSS2&forumids=37"}
+  - {"id": "reaper-dev", "section": "reaper", "name": "Cockos — ReaScript, JSFX and extensions", "kind": "blog", "url": "https://forum.cockos.com/external.php?type=RSS2&forumids=3"}
+  - {"id": "reaper-general", "section": "reaper", "name": "Cockos — REAPER general discussion", "kind": "blog", "url": "https://forum.cockos.com/external.php?type=RSS2&forumids=19"}
+  - {"id": "reaper-compatibility", "section": "reaper", "name": "Cockos — REAPER compatibility", "kind": "blog", "url": "https://forum.cockos.com/external.php?type=RSS2&forumids=25"}
+  - {"id": "reaper-themes", "section": "reaper", "name": "Cockos — REAPER themes and icons", "kind": "blog", "url": "https://forum.cockos.com/external.php?type=RSS2&forumids=26"}
+  - {"id": "reaper-reapack", "section": "reaper", "name": "ReaPack releases", "kind": "official", "url": "https://codeberg.org/cfillion/reapack/releases.rss", "max": 3}
+  - {"id": "reaper-reapack-activity", "section": "reaper", "name": "ReaPack development", "kind": "official", "url": "https://codeberg.org/cfillion/reapack.rss"}
+  - {"id": "reaper-directory", "section": "reaper", "name": "ReaPack directory changes", "kind": "official", "url": "https://github.com/cfillion/reapack.com/commits/HEAD.atom"}
+  - {"id": "reaper-imgui", "section": "reaper", "name": "ReaImGui releases", "kind": "official", "url": "https://codeberg.org/cfillion/reaimgui/releases.rss", "max": 3}
+  - {"id": "reaper-imgui-activity", "section": "reaper", "name": "ReaImGui development", "kind": "official", "url": "https://codeberg.org/cfillion/reaimgui.rss"}
+  - {"id": "reaper-sws", "section": "reaper", "name": "SWS Extension releases", "kind": "official", "url": "https://github.com/reaper-oss/sws/releases.atom", "max": 3}
+  - {"id": "reaper-sws-commits", "section": "reaper", "name": "SWS development", "kind": "official", "url": "https://github.com/reaper-oss/sws/commits/HEAD.atom"}
+  - {"id": "reaper-scripts", "section": "reaper", "name": "ReaTeam ReaScripts", "kind": "official", "url": "https://github.com/ReaTeam/ReaScripts/commits/HEAD.atom"}
+  - {"id": "reaper-jsfx", "section": "reaper", "name": "ReaTeam JSFX", "kind": "official", "url": "https://github.com/ReaTeam/JSFX/commits/HEAD.atom"}
+  - {"id": "reaper-extensions", "section": "reaper", "name": "ReaTeam Extensions", "kind": "official", "url": "https://github.com/ReaTeam/Extensions/commits/HEAD.atom"}
+  - {"id": "reaper-saike", "section": "reaper", "name": "Saike JSFX", "kind": "official", "url": "https://github.com/JoepVanlier/JSFX/commits/HEAD.atom"}
+  - {"id": "reaper-tukan", "section": "reaper", "name": "Tukan Studios plugins", "kind": "official", "url": "https://github.com/TukanStudios/TUKAN_STUDIOS_PLUGINS/commits/HEAD.atom"}
+  - {"id": "reaper-geraint", "section": "reaper", "name": "Geraint Luff JSFX", "kind": "official", "url": "https://github.com/geraintluff/jsfx/commits/HEAD.atom"}
+  - {"id": "reaper-cfillion", "section": "reaper", "name": "cfillion ReaScripts", "kind": "official", "url": "https://codeberg.org/cfillion/reascripts.rss"}
+  - {"id": "reaper-mpl", "section": "reaper", "name": "MPL ReaScripts", "kind": "official", "url": "https://github.com/MichaelPilyavskiy/ReaScripts/commits/HEAD.atom"}
+  - {"id": "reaper-xraym", "section": "reaper", "name": "X-Raym ReaScripts", "kind": "official", "url": "https://github.com/X-Raym/REAPER-ReaScripts/commits/HEAD.atom"}

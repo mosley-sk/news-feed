@@ -1,6 +1,6 @@
 # news-feed
 
-A free, AI-free news and research collector. A GitHub Actions job reads 318 RSS feeds
+A free, AI-free news and research collector. A GitHub Actions job reads 340 sources (RSS, Atom and the REAPER changelog)
 on a six-hour full cycle and hourly core-news cycle, saves every new item as plain text, and publishes a reading page with GitHub Pages.
 AI is used only afterwards, on text I choose, for analysis.
 
@@ -33,9 +33,9 @@ Summaries are the short descriptions the feeds publish, trimmed; every item link
 
 ## On-demand research
 
-The full six-hour collection includes 213 specialist feeds across rights, privacy,
+The full six-hour collection includes 235 specialist sources across rights, privacy,
 longevity, wellness, clinical, opensource, infrastructure, development, computing,
-security, debate, opinion, trends, media, proaudio, video and vfx. Their items are archived in the same public daily files. They are
+security, debate, opinion, trends, media, proaudio, video, vfx and reaper. Their items are archived in the same public daily files. They are
 excluded from the reading page article list and both candidate rankings.
 The status report includes all feeds. Until the next full run, new sources may
 appear as "not yet checked" on a core run.
@@ -54,6 +54,17 @@ check published dates separately from firstSeen (especially after onboarding),
 group duplicate reports and follow links to verify claims. Distinguish personal
 experiments, marketing and advocacy from independent research. Keep queries
 and resulting digests out of the public repository.
+
+### REAPER coverage
+
+Search the daily reaper.md alongside proaudio (The REAPER Blog and REAPER Tips),
+music and audio. Only the Cockos stable changelog confirms a REAPER release.
+Its dates use midnight UTC as a placeholder because the log gives dates only.
+The pre-release forum provides public thread titles and links only. Other
+forum feeds cover new threads and may miss replies. Separate extension releases
+from repository activity, user reports and index maintenance. Check the linked
+diff for package details when a commit title is generic. Use published dates
+for recency, especially for projects that update infrequently.
 
 ## Reading page
 

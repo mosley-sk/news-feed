@@ -1,0 +1,331 @@
+# reaper — 2026-12-14 (Tokyo) — 328 items
+# kind | source | published | title | link
+
+- blog | Cockos — REAPER compatibility | 2026-11-15 | [SOLVED] Waves 17.1 half loaded plugins | https://forum.cockos.com/showthread.php?t=312944&goto=newpost
+- blog | Cockos — REAPER compatibility | 2026-11-19 | Feedback/howling on Focusrite 2nd gen 2i2 an Depusheng MQ22 | https://forum.cockos.com/showthread.php?t=313031&goto=newpost
+- blog | Cockos — REAPER compatibility | 2026-11-27 | Nectar 5 Moments (ARA/VST3) crashes REAPER 7.82 during transcription | https://forum.cockos.com/showthread.php?t=313191&goto=newpost
+- blog | Cockos — REAPER compatibility | 2026-11-27 | Reaper Buzzing Sound for Guitars | https://forum.cockos.com/showthread.php?t=313207&goto=newpost
+- blog | Cockos — REAPER compatibility | 2026-12-03 | windows 11 update issue...... Reaper No Start | https://forum.cockos.com/showthread.php?t=313318&goto=newpost
+- blog | Cockos — REAPER compatibility | 2026-12-09 | Plugin textfield not intercepting global shortcut keys | https://forum.cockos.com/showthread.php?t=313420&goto=newpost
+- blog | Cockos — REAPER general discussion | 2026-12-08 | I need a "Reatrak Chords from midi item"" script but the site is down since last year | https://forum.cockos.com/showthread.php?t=313407&goto=newpost
+- blog | Cockos — REAPER general discussion | 2026-12-09 | Finish the job: make the remaining bundled JSFX optional (opt-in at install) | https://forum.cockos.com/showthread.php?t=313413&goto=newpost
+- blog | Cockos — REAPER general discussion | 2026-12-09 | PROBLEMS SIDECHAINING | https://forum.cockos.com/showthread.php?t=313415&goto=newpost
+- blog | Cockos — REAPER general discussion | 2026-12-09 | For Reaper MAc users. DO you use VSt3/Vst/Component? | https://forum.cockos.com/showthread.php?t=313419&goto=newpost
+- blog | Cockos — REAPER general discussion | 2026-12-10 | Lost horizontal panes in fx brower | https://forum.cockos.com/showthread.php?t=313433&goto=newpost
+- blog | Cockos — REAPER general discussion | 2026-12-10 | New Orchestral Tools DAW - Eclectic | https://forum.cockos.com/showthread.php?t=313434&goto=newpost
+- blog | Cockos — REAPER general discussion | 2026-12-10 | lock playhead position | https://forum.cockos.com/showthread.php?t=313436&goto=newpost
+- blog | Cockos — REAPER general discussion | 2026-12-10 | MIDI Audio Cutoff on Playback Start | https://forum.cockos.com/showthread.php?t=313442&goto=newpost
+- blog | Cockos — REAPER general discussion | 2026-12-10 | Using REAPER as an FM Broadcasting Stereo Encoder for FM Radio Stations!!! | https://forum.cockos.com/showthread.php?t=313443&goto=newpost
+- blog | Cockos — REAPER general discussion | 2026-12-11 | Birdbird Global Sampler JSFX is gone? | https://forum.cockos.com/showthread.php?t=313450&goto=newpost
+- blog | Cockos — REAPER general discussion | 2026-12-11 | Startup Issue | https://forum.cockos.com/showthread.php?t=313453&goto=newpost
+- blog | Cockos — REAPER general discussion | 2026-12-13 | Question about country flags in the Reaper Stash | https://forum.cockos.com/showthread.php?t=313473&goto=newpost
+- blog | Cockos — REAPER general discussion | 2026-12-13 | Pro Tools-Style Waveforms in REAPER — Would You Use This? | https://forum.cockos.com/showthread.php?t=313477&goto=newpost
+- blog | Cockos — REAPER general discussion | 2026-12-13 | Free AAF Import Extension OLAAF | https://forum.cockos.com/showthread.php?t=313481&goto=newpost
+- blog | Cockos — REAPER general discussion | 2026-12-13 | Reaper, M audio Project Mix, Liquid Saffire and Windows 11 | https://forum.cockos.com/showthread.php?t=313485&goto=newpost
+- blog | Cockos — REAPER pre-release discussion | 2026-11-14 | v7.86+dev1114 - November 14 20 | https://forum.cockos.com/showthread.php?t=312922&goto=newpost
+- blog | Cockos — REAPER pre-release discussion | 2026-11-16 | v7.86+dev1116 - November 16 2026 | https://forum.cockos.com/showthread.php?t=312971&goto=newpost
+- blog | Cockos — REAPER pre-release discussion | 2026-11-18 | v7.86+dev1118 - November 18 2026 | https://forum.cockos.com/showthread.php?t=313015&goto=newpost
+- blog | Cockos — REAPER pre-release discussion | 2026-11-19 | v7.86+dev1119 - November 19 2026 | https://forum.cockos.com/showthread.php?t=313040&goto=newpost
+- blog | Cockos — REAPER pre-release discussion | 2026-11-20 | v7.86+dev1120 - November 20 2026 | https://forum.cockos.com/showthread.php?t=313059&goto=newpost
+- blog | Cockos — REAPER pre-release discussion | 2026-11-23 | v7.86+dev1123 - November 23 2026 | https://forum.cockos.com/showthread.php?t=313109&goto=newpost
+- blog | Cockos — REAPER pre-release discussion | 2026-11-24 | v7.86+dev1124 - November 24 2026 | https://forum.cockos.com/showthread.php?t=313121&goto=newpost
+- blog | Cockos — REAPER pre-release discussion | 2026-11-25 | v7.86+dev1125 - November 25 2026 | https://forum.cockos.com/showthread.php?t=313168&goto=newpost
+- blog | Cockos — REAPER pre-release discussion | 2026-11-28 | Extending timeline sequences feature to item folders feature | https://forum.cockos.com/showthread.php?t=313210&goto=newpost
+- blog | Cockos — REAPER pre-release discussion | 2026-11-28 | v7.86+dev1128 - November 28 2026 | https://forum.cockos.com/showthread.php?t=313221&goto=newpost
+- blog | Cockos — REAPER pre-release discussion | 2026-12-02 | v7.86+dev1202 - December 2 2026 | https://forum.cockos.com/showthread.php?t=313285&goto=newpost
+- blog | Cockos — REAPER pre-release discussion | 2026-12-03 | v7.86+dev1203 - December 3 2026 | https://forum.cockos.com/showthread.php?t=313319&goto=newpost
+- blog | Cockos — REAPER pre-release discussion | 2026-12-05 | v7.86+dev1204 - December 4 2026 | https://forum.cockos.com/showthread.php?t=313346&goto=newpost
+- blog | Cockos — REAPER pre-release discussion | 2026-12-07 | v7.86+dev1207 - December 7 2026 | https://forum.cockos.com/showthread.php?t=313384&goto=newpost
+- blog | Cockos — REAPER pre-release discussion | 2026-12-11 | v7.86+dev1210a - December 10 2026 | https://forum.cockos.com/showthread.php?t=313447&goto=newpost
+- official | Cockos — REAPER stable releases | 2026-10-28 | REAPER v7.84 released | https://www.reaper.fm/whatsnew.txt#v7.84
+- official | Cockos — REAPER stable releases | 2026-11-05 | REAPER v7.85 released | https://www.reaper.fm/whatsnew.txt#v7.85
+- official | Cockos — REAPER stable releases | 2026-11-13 | REAPER v7.86 released | https://www.reaper.fm/whatsnew.txt#v7.86
+- blog | Cockos — REAPER themes and icons | 2026-11-15 | Weird MCP bug with default track color [SOLVED] | https://forum.cockos.com/showthread.php?t=312942&goto=newpost
+- blog | Cockos — REAPER themes and icons | 2026-11-19 | RPS Theme - Studio Graphite Console | A dark console-style theme for REAPER 7 (AI) | https://forum.cockos.com/showthread.php?t=313029&goto=newpost
+- blog | Cockos — REAPER themes and icons | 2026-11-22 | 🎛️ TK THEME BIT (v0.9.15 incl. Inspctr/ClipEdit/Devices/modulate/Launcher 13-12-26) | https://forum.cockos.com/showthread.php?t=313084&goto=newpost
+- blog | Cockos — REAPER themes and icons | 2026-11-25 | ILogic v2 Theme Request | https://forum.cockos.com/showthread.php?t=313161&goto=newpost
+- blog | Cockos — REAPER themes and icons | 2026-11-27 | [Alpha Preview] TOMILOV iLogic — a dark theme for REAPER | https://forum.cockos.com/showthread.php?t=313197&goto=newpost
+- blog | Cockos — REAPER themes and icons | 2026-12-01 | Arcade – a dark, curvy, colourful, glassy, classy theme for Reaper | https://forum.cockos.com/showthread.php?t=313273&goto=newpost
+- blog | Cockos — REAPER themes and icons | 2026-12-02 | Default theme with pan and width (faders style) | https://forum.cockos.com/showthread.php?t=313295&goto=newpost
+- blog | Cockos — REAPER themes and icons | 2026-12-05 | AI Debate w/ the added bonus of AI Generated Track Icons 👍 | https://forum.cockos.com/showthread.php?t=313355&goto=newpost
+- blog | Cockos — REAPER themes and icons | 2026-12-06 | Better looking scrollbars | https://forum.cockos.com/showthread.php?t=313364&goto=newpost
+- blog | Cockos — REAPER themes and icons | 2026-12-06 | Toolbar icon background color... | https://forum.cockos.com/showthread.php?t=313368&goto=newpost
+- blog | Cockos — REAPER themes and icons | 2026-12-12 | Track lane colors | https://forum.cockos.com/showthread.php?t=313459&goto=newpost
+- blog | Cockos — ReaScript, JSFX and extensions | 2026-11-29 | Color FX panel to track color (SCRIPT) | https://forum.cockos.com/showthread.php?t=313245&goto=newpost
+- blog | Cockos — ReaScript, JSFX and extensions | 2026-11-30 | [JSFX] Swing - drum machine for REAPER: 64 pads, step sequencer, synth and mixer | https://forum.cockos.com/showthread.php?t=313253&goto=newpost
+- blog | Cockos — ReaScript, JSFX and extensions | 2026-11-30 | Is there a way to get the touch state of a parameter | https://forum.cockos.com/showthread.php?t=313254&goto=newpost
+- blog | Cockos — ReaScript, JSFX and extensions | 2026-11-30 | tuplet grid | https://forum.cockos.com/showthread.php?t=313257&goto=newpost
+- blog | Cockos — ReaScript, JSFX and extensions | 2026-12-02 | REQ: Doable? Pin matrix change bound to samplerate | https://forum.cockos.com/showthread.php?t=313294&goto=newpost
+- blog | Cockos — ReaScript, JSFX and extensions | 2026-12-03 | I made JSFX run on the web | https://forum.cockos.com/showthread.php?t=313312&goto=newpost
+- blog | Cockos — ReaScript, JSFX and extensions | 2026-12-04 | Screensets/layouts | https://forum.cockos.com/showthread.php?t=313334&goto=newpost
+- blog | Cockos — ReaScript, JSFX and extensions | 2026-12-04 | RMdeRes – a free JSFX Soothe alternative for REAPER | https://forum.cockos.com/showthread.php?t=313340&goto=newpost
+- blog | Cockos — ReaScript, JSFX and extensions | 2026-12-05 | How to make the best use of CPU time when writing (JSFX) plugins? Threads, tracks, fo | https://forum.cockos.com/showthread.php?t=313347&goto=newpost
+- blog | Cockos — ReaScript, JSFX and extensions | 2026-12-06 | RM90sRockDrums – free 90s rock drum kit (JSFX, ReNo Mellow) | https://forum.cockos.com/showthread.php?t=313363&goto=newpost
+- blog | Cockos — ReaScript, JSFX and extensions | 2026-12-07 | JSFX: are possible multiple desc: lines? | https://forum.cockos.com/showthread.php?t=313382&goto=newpost
+- blog | Cockos — ReaScript, JSFX and extensions | 2026-12-09 | How to recreate in Reaper the new Bitwig 6.2 Note Event Modulator? | https://forum.cockos.com/showthread.php?t=313421&goto=newpost
+- blog | Cockos — ReaScript, JSFX and extensions | 2026-12-10 | Is it possible to do physical modeling strings as JSFX? | https://forum.cockos.com/showthread.php?t=313430&goto=newpost
+- blog | Cockos — ReaScript, JSFX and extensions | 2026-12-10 | Is it possible to SORT order a EQ plugin ? | https://forum.cockos.com/showthread.php?t=313437&goto=newpost
+- blog | Cockos — ReaScript, JSFX and extensions | 2026-12-13 | RMS stacking | https://forum.cockos.com/showthread.php?t=313479&goto=newpost
+- official | Geraint Luff JSFX | 2019-06-19 | UI changes | https://github.com/geraintluff/jsfx/commit/a8a945a4efe07271e4d53f96716358426015c815
+- official | Geraint Luff JSFX | 2019-06-19 | Droplets v1.3.3 - lookahead | https://github.com/geraintluff/jsfx/commit/d3e6e249c2790ce171218e5746fb1530fb41549e
+- official | Geraint Luff JSFX | 2019-06-19 | Update default presets | https://github.com/geraintluff/jsfx/commit/fc3170ddc10b61f29eb41af5ab22b8a9d7462083
+- official | Geraint Luff JSFX | 2019-07-28 | Add minimum input level to Stereo Alignment Delay | https://github.com/geraintluff/jsfx/commit/4d8d6f3d1967d476d1b559586cd84973755b77d2
+- official | Geraint Luff JSFX | 2019-07-28 | Stereo Alignment Delay v1.2.11: UI tweaks | https://github.com/geraintluff/jsfx/commit/e6fd1fbb442dd4161aa26a473738c01c9e2e5d08
+- official | Geraint Luff JSFX | 2019-09-07 | SAD: Add decay time to analysis | https://github.com/geraintluff/jsfx/commit/7864b71498a2faf2ed9bf6140204c4f974f44d53
+- official | Geraint Luff JSFX | 2019-09-07 | SAD v1.3.0 | https://github.com/geraintluff/jsfx/commit/2f62f98d54630bd5707befb6c98f02613e4828ef
+- official | Geraint Luff JSFX | 2019-09-08 | Atlantis Reverb: GUI performance increase | https://github.com/geraintluff/jsfx/commit/7ecb9004b77fcaa43b4f98bcd158cc2c968f5814
+- official | Geraint Luff JSFX | 2021-06-04 | Add YouTube link for Atlantis | https://github.com/geraintluff/jsfx/commit/26c8d221e3560c24e8d43d75f812dccc571371db
+- official | Geraint Luff JSFX | 2021-12-14 | Add initial Vocoder version | https://github.com/geraintluff/jsfx/commit/413e7014135a992d8a14ee600d8a8657e6e70609
+- official | Geraint Luff JSFX | 2021-12-14 | Vocoder v1.0.0 | https://github.com/geraintluff/jsfx/commit/ebf1094a56002bcbb4359bdeb7b5d2b82e844a3a
+- official | Geraint Luff JSFX | 2021-12-14 | Add Vocoder docs | https://github.com/geraintluff/jsfx/commit/e9ae712e29e848ff5659589128f986f9df5651dc
+- official | Geraint Luff JSFX | 2021-12-14 | Add missing screenshot/files | https://github.com/geraintluff/jsfx/commit/e220af1108728c950e42a813c293327f03f143b6
+- official | Geraint Luff JSFX | 2021-12-14 | Updated ZIP link | https://github.com/geraintluff/jsfx/commit/05234699883a4560b919b65b1fe660e0766f4147
+- official | Geraint Luff JSFX | 2021-12-18 | Use Kaiser window, fix setup | https://github.com/geraintluff/jsfx/commit/2e3c0f8dff62ee04251b4efcba18c58db98f7ebb
+- official | Geraint Luff JSFX | 2021-12-18 | Vocoder 1.0.1 | https://github.com/geraintluff/jsfx/commit/6bb40eb4dde58e276fd2a737a137e00dd0adf8eb
+- official | Geraint Luff JSFX | 2022-01-21 | Update ZIP URL | https://github.com/geraintluff/jsfx/commit/2af158f978d4d65a0708c0647757509411a5157f
+- official | Geraint Luff JSFX | 2022-02-17 | License, allowing personal/commercial use but not redistribution | https://github.com/geraintluff/jsfx/commit/783f4b6f5d96fd93f3f33b87bbc14bfab2d2791a
+- official | Geraint Luff JSFX | 2022-12-15 | Bugfix with negative velocities | https://github.com/geraintluff/jsfx/commit/2a7851f78e7a89656839508543c8e8bbefc34364
+- official | Geraint Luff JSFX | 2023-07-31 | Bugfix MIDI Harmony, add notes field to Stereo Alignment Delay | https://github.com/geraintluff/jsfx/commit/e98d64401ba57590b7ea0d3592675accb43667da
+- official | MPL ReaScripts | 2026-09-27 | index: 1 removed package, 1 modified package, 1 new version | https://github.com/MichaelPilyavskiy/ReaScripts/commit/26e39822d678ce9a169fabc5349c97a1ffbece0d
+- official | MPL ReaScripts | 2026-09-27 | Create mpl_Set mono processing for focused FX.lua | https://github.com/MichaelPilyavskiy/ReaScripts/commit/9f8be7ac12492f503d7ae4d31de68d1669d8d2cb
+- official | MPL ReaScripts | 2026-09-27 | index: 1 new package, 1 new version | https://github.com/MichaelPilyavskiy/ReaScripts/commit/2b54e5ed37d516f36a08ad9a1940fa852dde19e2
+- official | MPL ReaScripts | 2026-09-27 | list rs5k spls | https://github.com/MichaelPilyavskiy/ReaScripts/commit/63fab396ef154fd03987840553e9b38ea783dc49
+- official | MPL ReaScripts | 2026-09-27 | index: 2 modified packages, 2 new versions | https://github.com/MichaelPilyavskiy/ReaScripts/commit/ccedd28bc24177efcfcf8992ea1f023cf89b8185
+- official | MPL ReaScripts | 2026-09-27 | Update mpl_Mapping Panel (background).lua | https://github.com/MichaelPilyavskiy/ReaScripts/commit/2a2a364ec138b33504db52e7e6ab633ffcda2b16
+- official | MPL ReaScripts | 2026-09-27 | Update mpl_Mapping Panel (background).lua | https://github.com/MichaelPilyavskiy/ReaScripts/commit/64aaa314cc52f73fd6a918c7af253c4c5c8c5964
+- official | MPL ReaScripts | 2026-09-27 | index: 1 modified package, 1 new version | https://github.com/MichaelPilyavskiy/ReaScripts/commit/1a943f58fca91a09cfa185744aec903a048329f0
+- official | MPL ReaScripts | 2026-09-27 | Update mpl_RS5k manager (background).lua | https://github.com/MichaelPilyavskiy/ReaScripts/commit/1454fe02e08485b3f85a36ab2dec5e28df8a8e56
+- official | MPL ReaScripts | 2026-09-27 | index: 1 modified package, 1 new version | https://github.com/MichaelPilyavskiy/ReaScripts/commit/bf113cbedc5d6914781729d25e688c5c5e5ccbe6
+- official | MPL ReaScripts | 2026-09-28 | Update mpl_RS5k manager (background).lua | https://github.com/MichaelPilyavskiy/ReaScripts/commit/d4b0d91405b10c4b4dbc2bbf02d3db5a36a296af
+- official | MPL ReaScripts | 2026-09-28 | index: 1 modified package, 1 new version | https://github.com/MichaelPilyavskiy/ReaScripts/commit/2f425b290111c96ed3c84dc8e116df50a2a9cf65
+- official | MPL ReaScripts | 2026-10-17 | remove PE | https://github.com/MichaelPilyavskiy/ReaScripts/commit/9d0187547012f19d9d26b165c5734fd222a9a51d
+- official | MPL ReaScripts | 2026-10-17 | index: 1 removed package | https://github.com/MichaelPilyavskiy/ReaScripts/commit/f5b666cf491f64e6f48d289999985925b26fc532
+- official | MPL ReaScripts | 2026-10-24 | Update mpl_ImportSessionData.lua | https://github.com/MichaelPilyavskiy/ReaScripts/commit/89561d6948354c423f89cccac8fee715646742a6
+- official | MPL ReaScripts | 2026-10-24 | index: 1 modified package, 1 new version | https://github.com/MichaelPilyavskiy/ReaScripts/commit/2894b1670fe1c153ca7b061484ab6bb57c18da2c
+- official | MPL ReaScripts | 2026-11-03 | Update mpl_Smart duplicate items.lua | https://github.com/MichaelPilyavskiy/ReaScripts/commit/798fc8c81154a4a34bb7c69f8fba22ad143ab511
+- official | MPL ReaScripts | 2026-11-03 | index: 1 modified package, 1 new version | https://github.com/MichaelPilyavskiy/ReaScripts/commit/e874e1fc87ea2f747599bc859e0341a208cf8d55
+- official | MPL ReaScripts | 2026-11-29 | Update mpl_ImportSessionData.lua | https://github.com/MichaelPilyavskiy/ReaScripts/commit/8d6d6f47d24872853cdea579047f28caf7115a68
+- official | MPL ReaScripts | 2026-11-29 | index: 1 modified package, 1 new version | https://github.com/MichaelPilyavskiy/ReaScripts/commit/8cd216b81e99fcad84573f39a3a5511d8f92667b
+- official | ReaImGui development | 2026-06-03 | cfillion pushed to master at cfillion/reaimgui | https://codeberg.org/cfillion/reaimgui/compare/fa64fae7aa324a38858f3696e2b9613d7fab705a...d8334a7b5dd0114bcd9286974863a127a82fa831
+- official | ReaImGui development | 2026-06-11 | cfillion pushed to master at cfillion/reaimgui | https://codeberg.org/cfillion/reaimgui/commit/c0e594a20445028a73ff497f01bdf13cd2698d03
+- official | ReaImGui development | 2026-06-11 | cfillion pushed to master at cfillion/reaimgui | https://codeberg.org/cfillion/reaimgui/commit/3d91134534867ea3ed2c6588461d9530a722c4cc
+- official | ReaImGui development | 2026-06-11 | cfillion pushed to master at cfillion/reaimgui | https://codeberg.org/cfillion/reaimgui/commit/b3466c103d9ccd64b1192a2615f2188d1e739ab8
+- official | ReaImGui development | 2026-07-09 | reinermixlot-sketch opened issue cfillion/reaimgui#33 | https://codeberg.org/cfillion/reaimgui/issues/33
+- official | ReaImGui development | 2026-07-10 | cfillion commented on issue cfillion/reaimgui#33 | https://codeberg.org/cfillion/reaimgui/issues/33#issuecomment-18909815
+- official | ReaImGui development | 2026-07-10 | reinermixlot-sketch commented on issue cfillion/reaimgui#33 | https://codeberg.org/cfillion/reaimgui/issues/33#issuecomment-18931658
+- official | ReaImGui development | 2026-08-04 | Universal-Invariant opened issue cfillion/reaimgui#34 | https://codeberg.org/cfillion/reaimgui/issues/34
+- official | ReaImGui development | 2026-08-04 | cfillion commented on issue cfillion/reaimgui#34 | https://codeberg.org/cfillion/reaimgui/issues/34#issuecomment-20543378
+- official | ReaImGui development | 2026-08-04 | Universal-Invariant commented on issue cfillion/reaimgui#34 | https://codeberg.org/cfillion/reaimgui/issues/34#issuecomment-20544764
+- official | ReaImGui development | 2026-08-04 | cfillion commented on issue cfillion/reaimgui#34 | https://codeberg.org/cfillion/reaimgui/issues/34#issuecomment-20544794
+- official | ReaImGui development | 2026-08-04 | Universal-Invariant commented on issue cfillion/reaimgui#34 | https://codeberg.org/cfillion/reaimgui/issues/34#issuecomment-20550251
+- official | ReaImGui development | 2026-08-05 | Universal-Invariant closed issue cfillion/reaimgui#34 | https://codeberg.org/cfillion/reaimgui/issues/34#issuecomment-20559413
+- official | ReaImGui development | 2026-08-30 | nickvonkaenel created pull request cfillion/reaimgui#35 | https://codeberg.org/cfillion/reaimgui/pulls/35
+- official | ReaImGui development | 2026-09-16 | alexoscorelabs created pull request cfillion/reaimgui#36 | https://codeberg.org/cfillion/reaimgui/pulls/36
+- official | ReaImGui development | 2026-09-17 | cfillion commented on pull request cfillion/reaimgui#36 | https://codeberg.org/cfillion/reaimgui/pulls/36#issuecomment-22962247
+- official | ReaImGui development | 2026-09-17 | alexoscorelabs commented on pull request cfillion/reaimgui#36 | https://codeberg.org/cfillion/reaimgui/pulls/36#issuecomment-23036908
+- official | ReaImGui development | 2026-09-17 | alexoscorelabs commented on pull request cfillion/reaimgui#36 | https://codeberg.org/cfillion/reaimgui/pulls/36#issuecomment-23036953
+- official | ReaImGui development | 2026-10-03 | Universal-Invariant opened issue cfillion/reaimgui#37 | https://codeberg.org/cfillion/reaimgui/issues/37
+- official | ReaImGui releases | 2026-04-06 | v0.10.0.3 | https://codeberg.org/cfillion/reaimgui/releases/tag/v0.10.0.3
+- official | ReaImGui releases | 2026-04-09 | v0.10.0.4 | https://codeberg.org/cfillion/reaimgui/releases/tag/v0.10.0.4
+- official | ReaImGui releases | 2026-04-15 | v0.10.0.5 | https://codeberg.org/cfillion/reaimgui/releases/tag/v0.10.0.5
+- official | ReaPack development | 2026-06-03 | cfillion pushed to master at cfillion/reapack | https://codeberg.org/cfillion/reapack/commit/85773d432450993b578346cd4b13c950ff378c0d
+- official | ReaPack development | 2026-09-30 | rcook opened issue cfillion/reapack#102 | https://codeberg.org/cfillion/reapack/issues/102
+- official | ReaPack development | 2026-09-30 | cfillion commented on issue cfillion/reapack#102 | https://codeberg.org/cfillion/reapack/issues/102#issuecomment-24323682
+- official | ReaPack development | 2026-09-30 | rcook commented on issue cfillion/reapack#102 | https://codeberg.org/cfillion/reapack/issues/102#issuecomment-24324333
+- official | ReaPack development | 2026-09-30 | cfillion closed issue cfillion/reapack#102 | https://codeberg.org/cfillion/reapack/issues/102#issuecomment-24348498
+- official | ReaPack development | 2026-10-08 | 7thResonance opened issue cfillion/reapack#103 | https://codeberg.org/cfillion/reapack/issues/103
+- official | ReaPack development | 2026-10-08 | cfillion closed issue cfillion/reapack#103 | https://codeberg.org/cfillion/reapack/issues/103#issuecomment-24894918
+- official | ReaPack development | 2026-10-08 | cfillion commented on issue cfillion/reapack#103 | https://codeberg.org/cfillion/reapack/issues/103#issuecomment-24894915
+- official | ReaPack development | 2026-10-08 | 7thResonance commented on issue cfillion/reapack#103 | https://codeberg.org/cfillion/reapack/issues/103#issuecomment-24896421
+- official | ReaPack development | 2026-10-08 | 7thResonance commented on issue cfillion/reapack#103 | https://codeberg.org/cfillion/reapack/issues/103#issuecomment-24896850
+- official | ReaPack development | 2026-10-08 | cfillion commented on issue cfillion/reapack#103 | https://codeberg.org/cfillion/reapack/issues/103#issuecomment-24905331
+- official | ReaPack development | 2026-10-08 | 7thResonance commented on issue cfillion/reapack#103 | https://codeberg.org/cfillion/reapack/issues/103#issuecomment-24905637
+- official | ReaPack development | 2026-10-08 | 7thResonance commented on issue cfillion/reapack#103 | https://codeberg.org/cfillion/reapack/issues/103#issuecomment-24905673
+- official | ReaPack development | 2026-10-15 | michal-bartak opened issue cfillion/reapack#104 | https://codeberg.org/cfillion/reapack/issues/104
+- official | ReaPack development | 2026-10-15 | cfillion closed issue cfillion/reapack#104 | https://codeberg.org/cfillion/reapack/issues/104#issuecomment-25348759
+- official | ReaPack development | 2026-10-15 | cfillion commented on issue cfillion/reapack#104 | https://codeberg.org/cfillion/reapack/issues/104#issuecomment-25348750
+- official | ReaPack development | 2026-11-08 | triax commented on issue cfillion/reapack#94 | https://codeberg.org/cfillion/reapack/issues/94#issuecomment-27427674
+- official | ReaPack development | 2026-12-13 | rcook opened issue cfillion/reapack#105 | https://codeberg.org/cfillion/reapack/issues/105
+- official | ReaPack development | 2026-12-13 | rcook created pull request cfillion/reapack#106 | https://codeberg.org/cfillion/reapack/pulls/106
+- official | ReaPack development | 2026-12-13 | cfillion commented on issue cfillion/reapack#105 | https://codeberg.org/cfillion/reapack/issues/105#issuecomment-29807714
+- official | ReaPack directory changes | 2025-01-06 | fix SASS deprecation warnings (round 2) | https://github.com/cfillion/reapack.com/commit/de5a26153d9d57318fa0dca98d3c8bb6d212fbe0
+- official | ReaPack directory changes | 2025-01-06 | fix SASS deprecation warnings (round 3) | https://github.com/cfillion/reapack.com/commit/5d01329d58be95f40d4816a1371781f52b314d17
+- official | ReaPack directory changes | 2025-01-06 | improve foreground color of inline code | https://github.com/cfillion/reapack.com/commit/cfc1a55bb946a5e31ac28691a686ea21aed48d62
+- official | ReaPack directory changes | 2025-01-06 | improve foreground color in the package type selector | https://github.com/cfillion/reapack.com/commit/2a128958e9f610f05001901063331d7ffe1cdeef
+- official | ReaPack directory changes | 2025-01-06 | RIP Twitter, long live BlueSky | https://github.com/cfillion/reapack.com/commit/5b95be9c43550bcade8d23462a3e1e34d28122a4
+- official | ReaPack directory changes | 2025-03-13 | gracefully handle currency API being down | https://github.com/cfillion/reapack.com/commit/0db9805ddb000b852c06e102b01cf264ef9715c5
+- official | ReaPack directory changes | 2025-03-13 | add more details to nginx.conf | https://github.com/cfillion/reapack.com/commit/36bb8f5a9b4615e4aea95bbf73e24cb2db23f136
+- official | ReaPack directory changes | 2025-03-13 | rebuild the website at UTC time | https://github.com/cfillion/reapack.com/commit/d14e9f1879c74877538682e0b1e748e4a684c060
+- official | ReaPack directory changes | 2025-03-13 | add index.xml redirection | https://github.com/cfillion/reapack.com/commit/aad3371ea88afe10bdbd9aee434b94a1a060c13f
+- official | ReaPack directory changes | 2025-05-12 | add v1.2.5.1's release notes | https://github.com/cfillion/reapack.com/commit/a4f8fd55163025ba25cb2811a28d2687ab9eea4d
+- official | ReaPack directory changes | 2025-05-13 | remove bogus change to the linux binaries from 1.2.5.1 | https://github.com/cfillion/reapack.com/commit/3da4c238396c533a7207040eef6d2e921ee4fb8d
+- official | ReaPack directory changes | 2025-05-16 | fix extra padding around the file editor in recent browsers | https://github.com/cfillion/reapack.com/commit/58e7df3fd95a5b7a10882b49425640d1a32102ef
+- official | ReaPack directory changes | 2025-05-25 | set SyslogIdentifier in the systemd unit file | https://github.com/cfillion/reapack.com/commit/347761a51943355cfa3e3bc9cee99e7e7c02fa71
+- official | ReaPack directory changes | 2025-08-03 | mention that libxml2 >= 2.14 is not supported by the official binaries | https://github.com/cfillion/reapack.com/commit/dd1add835aa8a7767e132186d62fcf6d1931be5a
+- official | ReaPack directory changes | 2025-08-03 | update dependencies | https://github.com/cfillion/reapack.com/commit/2a47aad93d0493cb1b2652498e15e5bb544f165a
+- official | ReaPack directory changes | 2025-09-08 | add v1.2.6's release notes | https://github.com/cfillion/reapack.com/commit/d5b22de1d4523c1ca1cff35f587d820bf53fc83a
+- official | ReaPack directory changes | 2026-06-03 | migrate the main repo to codeberg | https://github.com/cfillion/reapack.com/commit/71263c65285f3d6af0d2213e7581971b80f9d3a9
+- official | ReaPack directory changes | 2026-10-20 | remove defunc fx device repo | https://github.com/cfillion/reapack.com/commit/5c4131eae26b0c3f5aee24518c5ae8c9eb6969fa
+- official | ReaPack directory changes | 2026-11-24 | update dependencies | https://github.com/cfillion/reapack.com/commit/7b42d8c496520987f958175aa6b3b08ed670fba9
+- official | ReaPack directory changes | 2026-11-24 | add an ReaperPkg download option | https://github.com/cfillion/reapack.com/commit/937c8dd58d6902415d48e0e1b229aaf841c86762
+- official | ReaPack releases | 2024-11-01 | v1.2.5 | https://codeberg.org/cfillion/reapack/releases/tag/v1.2.5
+- official | ReaPack releases | 2025-05-12 | v1.2.5.1 | https://codeberg.org/cfillion/reapack/releases/tag/v1.2.5.1
+- official | ReaPack releases | 2025-09-08 | v1.2.6 | https://codeberg.org/cfillion/reapack/releases/tag/v1.2.6
+- official | ReaTeam Extensions | 2026-06-02 | Version 0.9.1 (#132) | https://github.com/ReaTeam/Extensions/commit/1c4257a3d4efa84b867168c6ab20838ec9923f9f
+- official | ReaTeam Extensions | 2026-06-02 | index: 1 modified package, 1 new version | https://github.com/ReaTeam/Extensions/commit/3f09fd27ebcd18af3cb348aada701fccdf0ddf1b
+- official | ReaTeam Extensions | 2026-06-03 | migrated reaimgui distribution to codeberg | https://github.com/ReaTeam/Extensions/commit/3c23464bf44c754bd87d3acef5510be3af1ee0cc
+- official | ReaTeam Extensions | 2026-06-03 | index: 1 modified package | https://github.com/ReaTeam/Extensions/commit/2f1386e8cf51e83c6588f68ac127bd78e8de61ec
+- official | ReaTeam Extensions | 2026-06-14 | ReaSonus v0.9.2 (#133) | https://github.com/ReaTeam/Extensions/commit/38f09520579f5045e9ce73c44566dd73651c39e6
+- official | ReaTeam Extensions | 2026-06-14 | index: 1 modified package, 1 new version | https://github.com/ReaTeam/Extensions/commit/c7931697036857ceb1e1bb124e4aebd3b200bf21
+- official | ReaTeam Extensions | 2026-07-05 | Feature/reasonus v0.10.0 (#135) | https://github.com/ReaTeam/Extensions/commit/78820e4d845620e8e436b96e59ec95fa7d1f347b
+- official | ReaTeam Extensions | 2026-07-05 | index: 1 modified package, 1 new version | https://github.com/ReaTeam/Extensions/commit/ada2e663d6e8371b48912145f2df1b2d6335b382
+- official | ReaTeam Extensions | 2026-07-10 | reasonus version 0.10.1 (#136) | https://github.com/ReaTeam/Extensions/commit/b7d7dc57baeb2c21e60db91bdb15cbb20c3d8c56
+- official | ReaTeam Extensions | 2026-07-10 | index: 1 modified package, 1 new version | https://github.com/ReaTeam/Extensions/commit/38c2d97d2aad60a88f3f9a519754f5141ccb1d5b
+- official | ReaTeam Extensions | 2026-08-11 | Release ReaSolotus: REAPER Solo bus extension v0.3.0 (#137) | https://github.com/ReaTeam/Extensions/commit/6314fb911353195ecfeec29067f7ecc788d286cb
+- official | ReaTeam Extensions | 2026-08-11 | index: 1 modified package, 1 new version | https://github.com/ReaTeam/Extensions/commit/1b379f8aba07112decd327a6f17c53742c2b0303
+- official | ReaTeam Extensions | 2026-09-07 | Feature/reasonus v0.11.0 (#139) | https://github.com/ReaTeam/Extensions/commit/7632f52d7e17e413240a2aed6b2ace0529711ebd
+- official | ReaTeam Extensions | 2026-09-07 | index: 1 modified package, 1 new version | https://github.com/ReaTeam/Extensions/commit/8faf3fb47fc1c948f30fa1c03b1346de10e96e80
+- official | ReaTeam Extensions | 2026-09-27 | ReaSonus v0.11.2 (#141) | https://github.com/ReaTeam/Extensions/commit/1643ebb681b11a55ba54092976cc36217d13f857
+- official | ReaTeam Extensions | 2026-09-27 | index: 1 modified package, 1 new version | https://github.com/ReaTeam/Extensions/commit/e9fe2c27e25e58d63cb36effe92038c0edf73076
+- official | ReaTeam Extensions | 2026-10-25 | ReaSonus v0.12.0 (#143) | https://github.com/ReaTeam/Extensions/commit/7dab180a822e2f196eb600f015bf14c9350f51c8
+- official | ReaTeam Extensions | 2026-10-25 | index: 1 modified package, 1 new version | https://github.com/ReaTeam/Extensions/commit/b4768c95ae095f5a25bb364297a5cf28d2fc482e
+- official | ReaTeam Extensions | 2026-11-01 | ReaSonus 0.12.1 (#144) | https://github.com/ReaTeam/Extensions/commit/8348b5c0925d0eafa99fd117fe76bc5314490a27
+- official | ReaTeam Extensions | 2026-11-01 | index: 1 modified package, 1 new version | https://github.com/ReaTeam/Extensions/commit/0b39c209163f919808eb581f950c5e8b8aac29dc
+- official | ReaTeam JSFX | 2025-10-25 | Release XY Pad X v1.2 (#430) | https://github.com/ReaTeam/JSFX/commit/6ec56a68405ab3ff39da422a8665e9c2030b3086
+- official | ReaTeam JSFX | 2025-10-25 | index: 1 modified package, 1 new version | https://github.com/ReaTeam/JSFX/commit/faad6359c5ac57e8843d9ea53f513dfe4930a914
+- official | ReaTeam JSFX | 2025-11-05 | Release MIDI Keyboard Splitter Bus Router Transpose v1.00 (#431) | https://github.com/ReaTeam/JSFX/commit/aef689be3707685e7c8aa4ab016ecbac32243442
+- official | ReaTeam JSFX | 2025-11-05 | index: 1 new package, 1 new version | https://github.com/ReaTeam/JSFX/commit/98e2fe40ceb183abdfe741cc4fca89a5f524b9c3
+- official | ReaTeam JSFX | 2025-11-15 | Release MIDI hold notes range v1.0.0 (#433) | https://github.com/ReaTeam/JSFX/commit/ce70663a65b33ead55e9f365c01f992e9015a2d5
+- official | ReaTeam JSFX | 2025-11-15 | index: 1 new package, 1 new version | https://github.com/ReaTeam/JSFX/commit/90be7eca1a4fd166b9957eb2330ff784562bc56f
+- official | ReaTeam JSFX | 2025-12-05 | Update MIDI Multi Channel Pre-Delay v0.6 > v0.7 (#434) | https://github.com/ReaTeam/JSFX/commit/c5aa3b7c5056a406eb72e6076aafef0b9e894865
+- official | ReaTeam JSFX | 2025-12-05 | index: 1 modified package, 1 new version | https://github.com/ReaTeam/JSFX/commit/d192dfb2a74b3c3705a8e9da591669f5ea290490
+- official | ReaTeam JSFX | 2025-12-07 | Update MIDI Multi Channel Pre-Delay v0.7 > v0.8 (#435) | https://github.com/ReaTeam/JSFX/commit/8ff6999271fa8446c55a35c60246b814be33bdf8
+- official | ReaTeam JSFX | 2025-12-07 | index: 1 modified package, 1 new version | https://github.com/ReaTeam/JSFX/commit/0f7b716da81047cc717399347a628542331cacbe
+- official | ReaTeam JSFX | 2025-12-23 | Release MIDI Keytracked Velocity v1.0 (#436) | https://github.com/ReaTeam/JSFX/commit/1e437b5ae4857c334e9b96d6ce12e3f2103329de
+- official | ReaTeam JSFX | 2025-12-23 | index: 1 new package, 1 new version | https://github.com/ReaTeam/JSFX/commit/6b4ad71432cea4f08a35ae1e9b93f0d3445fb454
+- official | ReaTeam JSFX | 2026-01-03 | remove nait_MIDI Keytracked Velocity.jsfx as per p=2913783 | https://github.com/ReaTeam/JSFX/commit/6392c106cbec0a0283d223a01df79fa8297a0869
+- official | ReaTeam JSFX | 2026-01-03 | index: 1 removed package | https://github.com/ReaTeam/JSFX/commit/33b158af9512a61b0689bdbe52fa6f2c6ec22033
+- official | ReaTeam JSFX | 2026-01-26 | Release Albeton - Autopan v1.0.0 (#438) | https://github.com/ReaTeam/JSFX/commit/36b372806f6b0fe8448cf268e451dc20ca81bd11
+- official | ReaTeam JSFX | 2026-01-26 | index: 1 new package, 1 new version | https://github.com/ReaTeam/JSFX/commit/f7b312c1c5de6356a99ecc30036bb6d174e03e62
+- official | ReaTeam JSFX | 2026-02-27 | Release VU Meter (ZenoMOD) v1.8.0 (#445) | https://github.com/ReaTeam/JSFX/commit/442dad421aeec836b87be1489873f9c0d764b26f
+- official | ReaTeam JSFX | 2026-02-27 | index: 1 modified package, 1 new version | https://github.com/ReaTeam/JSFX/commit/b1c675d85d2f1779135bd96cc1df8354f9651e64
+- official | ReaTeam JSFX | 2026-06-11 | Release Bassducker v1.0 (#449) | https://github.com/ReaTeam/JSFX/commit/7aea7b45f0a4faa1331957e1a7835da1b7db6c28
+- official | ReaTeam JSFX | 2026-06-11 | index: 1 new package, 1 new version | https://github.com/ReaTeam/JSFX/commit/9a9b6449ffd4cd8cbaeb98b73125b54afe2ddee7
+- official | ReaTeam ReaScripts | 2026-08-20 | Delete Cursor/amagalma_Move edit cursor to next possible bad or missi… | https://github.com/ReaTeam/ReaScripts/commit/10faf188af282c3e636852fc3540563b27a441c3
+- official | ReaTeam ReaScripts | 2026-08-20 | Delete Cursor/amagalma_Move edit cursor to previous possible bad or m… | https://github.com/ReaTeam/ReaScripts/commit/9157ac50b5ee0c0e869567f641db8cfe3cdfc8c5
+- official | ReaTeam ReaScripts | 2026-08-20 | index: 2 removed packages | https://github.com/ReaTeam/ReaScripts/commit/00ceba38f00a7fb044a3ebbef541215b3eac6a8c
+- official | ReaTeam ReaScripts | 2026-08-20 | Add files via upload | https://github.com/ReaTeam/ReaScripts/commit/ad0bf7e29dece3660633a52db61fe4f408784c2e
+- official | ReaTeam ReaScripts | 2026-08-20 | index: 2 new packages, 2 new versions | https://github.com/ReaTeam/ReaScripts/commit/c10dc6eb26d6d93d9e55202cb8a6c5fb19739541
+- official | ReaTeam ReaScripts | 2026-09-30 | Update and rename amagalma_Toggle Select all tracks, items or envelop… | https://github.com/ReaTeam/ReaScripts/commit/70f92b55c8b180e3cf5da7dcc17d7a1ba270b782
+- official | ReaTeam ReaScripts | 2026-09-30 | index: 1 removed package, 1 new package, 1 new version | https://github.com/ReaTeam/ReaScripts/commit/ddbc451575df9dd4ff1aabafbf6d675d40d12a75
+- official | ReaTeam ReaScripts | 2026-11-07 | Release AutoDuck v26.02 (#1751) | https://github.com/ReaTeam/ReaScripts/commit/7207f16dd7c545901a61689e61601cd2dffbe606
+- official | ReaTeam ReaScripts | 2026-11-07 | Release Fade tool (works on context of mouse, razor or time selection… | https://github.com/ReaTeam/ReaScripts/commit/06073f74170584df2313b7030314c446c2a946d9
+- official | ReaTeam ReaScripts | 2026-11-07 | index: 2 modified packages, 2 new versions | https://github.com/ReaTeam/ReaScripts/commit/e8e9a452b176cdc1245250ee5a62fbaa164f6e1d
+- official | ReaTeam ReaScripts | 2026-11-07 | Release Trim left, right or both item edges via mouse and razor v1.8 … | https://github.com/ReaTeam/ReaScripts/commit/d150aeacd614ba21f8cb90ed18029b2ae449743a
+- official | ReaTeam ReaScripts | 2026-11-07 | index: 1 modified package, 1 new version | https://github.com/ReaTeam/ReaScripts/commit/80dd2aab1daa065e42595aa8d60ec57af59944fb
+- official | ReaTeam ReaScripts | 2026-11-07 | Release Smart split items using mouse cursor context (also edit curso… | https://github.com/ReaTeam/ReaScripts/commit/0344af42de43077b9e46f55e1f0896e77fc5781b
+- official | ReaTeam ReaScripts | 2026-11-07 | index: 1 modified package, 1 new version | https://github.com/ReaTeam/ReaScripts/commit/4d2b146cd172827ea52c1e9959153ba756a1d7e4
+- official | ReaTeam ReaScripts | 2026-11-08 | Release Smart split items using mouse cursor context (also edit curso… | https://github.com/ReaTeam/ReaScripts/commit/889b461896ba91033c4607de117eedbd6e77a841
+- official | ReaTeam ReaScripts | 2026-11-08 | index: 1 modified package, 1 new version | https://github.com/ReaTeam/ReaScripts/commit/6cbb08919fc1624430fa308b7d6844b72f10cf77
+- official | ReaTeam ReaScripts | 2026-11-20 | Create amagalma_Apply FX to items (choose from list).lua | https://github.com/ReaTeam/ReaScripts/commit/3b0b166d5e6a65ba93e83aacf2d86d794377a4a2
+- official | ReaTeam ReaScripts | 2026-11-20 | index: 1 new package, 1 new version | https://github.com/ReaTeam/ReaScripts/commit/45ac02068499814db4231a6671e3b1debd7ddbc6
+- official | ReaTeam ReaScripts | 2026-11-24 | Release Apply render preset v2.1.12 (#1765) | https://github.com/ReaTeam/ReaScripts/commit/3d65097b567bacdd34a4c310b10ea2126abb4aea
+- official | ReaTeam ReaScripts | 2026-11-24 | index: 1 modified package, 1 new version | https://github.com/ReaTeam/ReaScripts/commit/97985c54fe1e96c4c59902fe808d982fb3689d50
+- official | SWS Extension releases | 2025-08-08 | v2.14.0.5-beta | https://github.com/reaper-oss/sws/releases/tag/v2.14.0.5-beta
+- official | SWS Extension releases | 2025-09-03 | v2.14.0.6 | https://github.com/reaper-oss/sws/releases/tag/v2.14.0.6
+- official | SWS Extension releases | 2025-09-08 | v2.14.0.7 | https://github.com/reaper-oss/sws/releases/tag/v2.14.0.7
+- official | SWS development | 2025-10-20 | BR_GetMediaItemImageResource: set output flags even when no image is … | https://github.com/reaper-oss/sws/commit/a1d4312359a80c49fee84dedfb424839f06e30a9
+- official | SWS development | 2025-10-27 | Fix various WOL track/envelope vertical zoom actions with fixed item … | https://github.com/reaper-oss/sws/commit/06d50eccfe33f672bb002288b239a3df1c98be00
+- official | SWS development | 2026-01-27 | Removed redundant if checks as Cfillion suggested, call NudgeTrackVol… | https://github.com/reaper-oss/sws/commit/09c95221630fe0a68d42d59caf601c65562caeba
+- official | SWS development | 2026-01-27 | Upgrade NudgeTrackVolumeDB to take a MediaTrack* as suggested by Cfil… | https://github.com/reaper-oss/sws/commit/d30509a0f0e33b88e4142338fc84cb1e4de431cf
+- official | SWS development | 2026-01-28 | Fix typo in Marker utilities menu entry (#2000) | https://github.com/reaper-oss/sws/commit/e0392717b8a082a3b4eea02c3d15215f8bdec800
+- official | SWS development | 2026-02-25 | ignore send volume/pan change notifications from send envelopes in re… | https://github.com/reaper-oss/sws/commit/462f43991d94927b51cd9bef0f7df360345c5f37
+- official | SWS development | 2026-03-14 | remove compile-time dependency on ShellScalingApi.h | https://github.com/reaper-oss/sws/commit/c4a34bc48fb42f7564529e91856a65380433dc2a
+- official | SWS development | 2026-03-30 | add a SWS_NOGDK compile-time option for SWELL headless mode on Linux | https://github.com/reaper-oss/sws/commit/d1c378091f327fc224194b186038d49cab19bb76
+- official | SWS development | 2026-04-10 | explicitely redraw the arrange view after applying autocolor | https://github.com/reaper-oss/sws/commit/2521927845ca8da2d5099b3c360c1d0d555bbd32
+- official | SWS development | 2026-04-12 | Merge branch 'notes-prj-switch' | https://github.com/reaper-oss/sws/commit/e76edda32abab8a61420447c1f4018e33acbf038
+- official | SWS development | 2026-04-12 | Merge branch 'set-timebase-update-arrange' | https://github.com/reaper-oss/sws/commit/b502ccd56ee8f2338b7f1a99a5d7d2a43d664b7d
+- official | SWS development | 2026-04-12 | Merge branch 'cf_se-nonopen-verbs' | https://github.com/reaper-oss/sws/commit/c2e5c69e5e1613d8029f4bb658ab991e9c1e7893
+- official | SWS development | 2026-04-12 | Merge branch 'envctx-skip-hidden' | https://github.com/reaper-oss/sws/commit/7d88c019c30438e968800fd3719b6712075afb9e
+- official | SWS development | 2026-04-12 | Merge branch 'gmiir-flags-wo-fn' | https://github.com/reaper-oss/sws/commit/94fbe66c21d114060ee112bac32abec6759ca041
+- official | SWS development | 2026-04-12 | Merge branch 'wol-fixed-item-lanes' | https://github.com/reaper-oss/sws/commit/e8b05f5b21905a20106842f14358f8336e5a29e4
+- official | SWS development | 2026-04-12 | Merge branch 'makeXenakiosVolumeActionsWorkOnMaster' | https://github.com/reaper-oss/sws/commit/69db8b1d3d9bf6a2e2e29570733f6183ad2acb73
+- official | SWS development | 2026-04-12 | Merge branch 'ignore-read-send-notif' | https://github.com/reaper-oss/sws/commit/e8ed712a9f0ff0296a6a849a37aefb496dcbdee3
+- official | SWS development | 2026-04-12 | Merge branch 'nogdk' | https://github.com/reaper-oss/sws/commit/ca4223612ab94d18db9618a815a5179b2e8bbb75
+- official | SWS development | 2026-04-12 | Merge branch 'colorupdarr' | https://github.com/reaper-oss/sws/commit/d98bc4c446db61697e6d2f494416fe503ca6878b
+- official | SWS development | 2026-05-10 | fix compilation with GCC 16.1 + remove a couple new warnings | https://github.com/reaper-oss/sws/commit/1eac4cba4d3f6f845c82689949f9afdfb5f35d25
+- official | Saike JSFX | 2026-10-04 | reapack: update index | https://github.com/JoepVanlier/JSFX/commit/bebc5c7db89917d84dca980430e761b9b47f3b50
+- official | Saike JSFX | 2026-10-04 | neverb: more modes | https://github.com/JoepVanlier/JSFX/commit/3139b0203c8de00a050219b3dacee8f21686cf57
+- official | Saike JSFX | 2026-10-04 | neverb: fix bug introduced with interpolation fix | https://github.com/JoepVanlier/JSFX/commit/0155bc5d9f1d1b592979a2e59f45f721a5e4ccbb
+- official | Saike JSFX | 2026-10-04 | neverb: group the shimmer options | https://github.com/JoepVanlier/JSFX/commit/0085a9bde2871c0cdfffed4fedb8c46d4e14e1f5
+- official | Saike JSFX | 2026-10-04 | neverb: interpolate all the things | https://github.com/JoepVanlier/JSFX/commit/d56709e559673c7353a8e01378ac80cb62866c5e
+- official | Saike JSFX | 2026-10-04 | neverb: add more shimmer modes | https://github.com/JoepVanlier/JSFX/commit/79fdd281dd7cfa2d5bd9b100b4e8dcdc35ea8c59
+- official | Saike JSFX | 2026-10-04 | reapack: index | https://github.com/JoepVanlier/JSFX/commit/b780d7e81df2ad5bc6004f0175d92f32c3570eb4
+- official | Saike JSFX | 2026-10-04 | neverb: add a few more presets | https://github.com/JoepVanlier/JSFX/commit/471f70f5b0749e973558b062daf933463009923a
+- official | Saike JSFX | 2026-10-16 | reapack-index | https://github.com/JoepVanlier/JSFX/commit/c076fc584b5b54975af5c5837e36de0563a6f428
+- official | Saike JSFX | 2026-10-16 | protosynth: optimize compile time | https://github.com/JoepVanlier/JSFX/commit/aaec29fba2277b44a7a123c88bb49edd0efcc258
+- official | Saike JSFX | 2026-10-17 | index: 4 modified packages, 6 new versions | https://github.com/JoepVanlier/JSFX/commit/e4698303186d8cbfaeabb019c0ae63aa92356007
+- official | Saike JSFX | 2026-10-17 | swellotron: declare inputs/outputs | https://github.com/JoepVanlier/JSFX/commit/5e6093bdecc8981fe5df0e7d9b5feb1259bc0196
+- official | Saike JSFX | 2026-10-17 | partials/yutani: fix issue with microtuning files | https://github.com/JoepVanlier/JSFX/commit/cf4eb07cd3463d0db218fb520a769046593acd1b
+- official | Saike JSFX | 2026-10-17 | yutani: add slew limited filter option | https://github.com/JoepVanlier/JSFX/commit/56a4078d3246a8066803d8e16cd382d2df7c7000
+- official | Saike JSFX | 2026-10-17 | protosynth: fix incorrect loading inexact tuning | https://github.com/JoepVanlier/JSFX/commit/671941e98c060f11c8fa630166434457626ad461
+- official | Saike JSFX | 2026-10-17 | protosynth: add slew limited filter | https://github.com/JoepVanlier/JSFX/commit/1bf236102f360c111540ba675e330ae580f9e86a
+- official | Saike JSFX | 2026-11-04 | yutani: remove duplicate input and output pins | https://github.com/JoepVanlier/JSFX/commit/18988294f83ca9c33a39b2ee4090502145f523c5
+- official | Saike JSFX | 2026-11-04 | reapack-index | https://github.com/JoepVanlier/JSFX/commit/c1c98b5f5f505238ac4d21ee43f32daf6b885527
+- official | Saike JSFX | 2026-11-04 | yutani: remove extra pin mapping declaration | https://github.com/JoepVanlier/JSFX/commit/1af4f53f555de64754592dbc36ca83d4822f5966
+- official | Saike JSFX | 2026-11-04 | routing: add tooltip when track count is too low | https://github.com/JoepVanlier/JSFX/commit/39edec9f6ae9c6afd638fc8fb43f0fad9410624a
+- official | Tukan Studios plugins | 2026-10-11 | Add files via upload | https://github.com/TukanStudios/TUKAN_STUDIOS_PLUGINS/commit/f7eb8aa9a66e700f5e090226b71d246c4fdd4c47
+- official | Tukan Studios plugins | 2026-10-11 | Update index2.xml | https://github.com/TukanStudios/TUKAN_STUDIOS_PLUGINS/commit/52cfc5a9585b231d3f00a6bf3fd18fd9ab7d08f5
+- official | Tukan Studios plugins | 2026-10-11 | Add files via upload | https://github.com/TukanStudios/TUKAN_STUDIOS_PLUGINS/commit/1f75bdc2189f649b5d2453032dcafac67facb8da
+- official | Tukan Studios plugins | 2026-11-21 | Update indxbeta.xml | https://github.com/TukanStudios/TUKAN_STUDIOS_PLUGINS/commit/8597214d166d425fc29b3a1a6f350668bf603dbd
+- official | Tukan Studios plugins | 2026-11-21 | Add files via upload | https://github.com/TukanStudios/TUKAN_STUDIOS_PLUGINS/commit/a06edc38649132e0028faf847aa7b858fc71006f
+- official | Tukan Studios plugins | 2026-11-21 | Update indxbeta.xml | https://github.com/TukanStudios/TUKAN_STUDIOS_PLUGINS/commit/3ccbede914be40e258e319984c7c1707b4d3eead
+- official | Tukan Studios plugins | 2026-11-21 | Update indxbeta.xml | https://github.com/TukanStudios/TUKAN_STUDIOS_PLUGINS/commit/bcdb0a0c798df56c2dbd91b1f2a8df3c3889bf85
+- official | Tukan Studios plugins | 2026-11-21 | Rename Modulation S3 (Tukan) to Modulation S3 (Tukan).png | https://github.com/TukanStudios/TUKAN_STUDIOS_PLUGINS/commit/f68a7dbf7c952ea5db5e63483e26faf19bcdf857
+- official | Tukan Studios plugins | 2026-11-21 | Add files via upload | https://github.com/TukanStudios/TUKAN_STUDIOS_PLUGINS/commit/408d9dfb913d7c6835e6faaff06158561662b39c
+- official | Tukan Studios plugins | 2026-11-21 | Update indxbeta.xml | https://github.com/TukanStudios/TUKAN_STUDIOS_PLUGINS/commit/914a54a5f3a88741f9e2fd8e2bb1cf7144833fb6
+- official | Tukan Studios plugins | 2026-11-21 | Update indxbeta.xml | https://github.com/TukanStudios/TUKAN_STUDIOS_PLUGINS/commit/fd8cddbbaea2c4c3acb6c1bd8033f8ea7b978435
+- official | Tukan Studios plugins | 2026-11-21 | Update index2.xml | https://github.com/TukanStudios/TUKAN_STUDIOS_PLUGINS/commit/ff08c8da6f905f7d6583dd36c5dc503487716741
+- official | Tukan Studios plugins | 2026-11-21 | Add files via upload | https://github.com/TukanStudios/TUKAN_STUDIOS_PLUGINS/commit/38d38992e28b9ffbdda4e48ebf158cf40b8ddfa2
+- official | Tukan Studios plugins | 2026-11-21 | Update Modulation S3 (Tukan).png | https://github.com/TukanStudios/TUKAN_STUDIOS_PLUGINS/commit/5ad223e053720fad590a598bd1c637e4a379c2b2
+- official | Tukan Studios plugins | 2026-11-21 | Update Modulation S3 (Tukan) | https://github.com/TukanStudios/TUKAN_STUDIOS_PLUGINS/commit/62a24ef43a3c20cdbdb09cc1adf2bf9b13c986a4
+- official | Tukan Studios plugins | 2026-12-06 | Add files via upload | https://github.com/TukanStudios/TUKAN_STUDIOS_PLUGINS/commit/2ddb62b01e4dd0a3951e1d6f5d7df5b2c4cb3123
+- official | Tukan Studios plugins | 2026-12-06 | Update indxbeta.xml | https://github.com/TukanStudios/TUKAN_STUDIOS_PLUGINS/commit/efcde5dd4aa05543f618da6df0736a910470896d
+- official | Tukan Studios plugins | 2026-12-06 | Rename Crush S3 (Tukan) to Crush S3 (Tukan).png | https://github.com/TukanStudios/TUKAN_STUDIOS_PLUGINS/commit/1eb7310730ed0457c68dec70d5c04e8f7eb31f02
+- official | Tukan Studios plugins | 2026-12-06 | Add files via upload | https://github.com/TukanStudios/TUKAN_STUDIOS_PLUGINS/commit/4f0d6f6f0ee89618a4d9b0285e2ff226def6cdce
+- official | Tukan Studios plugins | 2026-12-06 | Update index2.xml | https://github.com/TukanStudios/TUKAN_STUDIOS_PLUGINS/commit/7f1f040afcf17c97984ed26696a06e69c2c23468
+- official | X-Raym ReaScripts | 2026-06-24 | Create X-Raym_Save current project only if marked as dirty.lua | https://github.com/X-Raym/REAPER-ReaScripts/commit/f571718ae3f4f83a5b1aa42a27efad4389eea527
+- official | X-Raym ReaScripts | 2026-06-24 | index: 1 new package, 1 new version | https://github.com/X-Raym/REAPER-ReaScripts/commit/c462a9a2c135cf4af6ace958a42fe64e0d3e0bcc
+- official | X-Raym ReaScripts | 2026-06-24 | Update X-Raym_Play from mouse cursor position and solo track under mo… | https://github.com/X-Raym/REAPER-ReaScripts/commit/857155b6ef7e0257b9eb972459d1a9b1aa6c373d
+- official | X-Raym ReaScripts | 2026-06-24 | index: 1 modified package, 1 new version | https://github.com/X-Raym/REAPER-ReaScripts/commit/fc5954ff380de343065462202cb9052aa97bebb0
+- official | X-Raym ReaScripts | 2026-06-25 | Update X-Raym_Toggle play from mouse cursor position and solo track u… | https://github.com/X-Raym/REAPER-ReaScripts/commit/7055d69ae00ed4c41dd742e751a14b5c2602d337
+- official | X-Raym ReaScripts | 2026-06-25 | index: 1 modified package, 1 new version | https://github.com/X-Raym/REAPER-ReaScripts/commit/08fd6c0cb2f115258cb4d3b6261e813e9798b49c
+- official | X-Raym ReaScripts | 2026-07-21 | Create X-Raym_Change loop theme element background color according to… | https://github.com/X-Raym/REAPER-ReaScripts/commit/6d6ea63d282c0e692d1b74297eb6fdd89015f2bf
+- official | X-Raym ReaScripts | 2026-07-21 | index: 1 new package, 1 new version | https://github.com/X-Raym/REAPER-ReaScripts/commit/899aa088ace202d8d93fdb9155b367d565d0d412
+- official | X-Raym ReaScripts | 2026-07-24 | update | https://github.com/X-Raym/REAPER-ReaScripts/commit/7538767f68372bd743c1b254136946497f0606e4
+- official | X-Raym ReaScripts | 2026-07-24 | index: 1 modified package, 1 new version | https://github.com/X-Raym/REAPER-ReaScripts/commit/68cacd18203998e653c8b0c7d1f2ada43eccaf29
+- official | X-Raym ReaScripts | 2026-07-26 | Create X-Raym_Send SWS extra project notes to Lyrics web interface.lua | https://github.com/X-Raym/REAPER-ReaScripts/commit/6944b307eed6b33c38f3b51421fc807e6149387d
+- official | X-Raym ReaScripts | 2026-07-26 | index: 1 new package, 1 new version | https://github.com/X-Raym/REAPER-ReaScripts/commit/81ad655aaa8625bf896d469d9916a6099bdfd4a5
+- official | X-Raym ReaScripts | 2026-09-23 | Create X-Raym_Toggle Action list window.lua | https://github.com/X-Raym/REAPER-ReaScripts/commit/3ed9d930319b3343223f6fb4d992a468b77ec046
+- official | X-Raym ReaScripts | 2026-09-23 | index: 1 new package, 1 new version | https://github.com/X-Raym/REAPER-ReaScripts/commit/6a33b6352ffb0b5686754b9c7dff7dd4491690eb
+- official | X-Raym ReaScripts | 2026-09-23 | update | https://github.com/X-Raym/REAPER-ReaScripts/commit/1fc2acb24edcb180f64c7a0fa2d102ac17eaaf18
+- official | X-Raym ReaScripts | 2026-10-25 | update | https://github.com/X-Raym/REAPER-ReaScripts/commit/81860aca9a4ac3263abe364fc3d44a491326be54
+- official | X-Raym ReaScripts | 2026-10-25 | index: 1 modified package, 1 new version | https://github.com/X-Raym/REAPER-ReaScripts/commit/c98eabceebcac42889475f9d8dd2a9d1f0b994cf
+- official | X-Raym ReaScripts | 2026-11-02 | Create X-Raym_Set dark mode colors.lua | https://github.com/X-Raym/REAPER-ReaScripts/commit/6b3f273ee68c9e2d817dd92dadbffda931bfeb2d
+- official | X-Raym ReaScripts | 2026-11-02 | Create X-Raym_Unselect all regions and markers.lua | https://github.com/X-Raym/REAPER-ReaScripts/commit/5a79a4a5c97a94660b5fcb180f48defd3275a357
+- official | X-Raym ReaScripts | 2026-11-02 | index: 2 new packages, 2 new versions | https://github.com/X-Raym/REAPER-ReaScripts/commit/5f19a7ff6d649ba7fd8f7e2369699033d7bdea01
+- official | cfillion ReaScripts | 2025-05-16 | cfillion created repository cfillion/reascripts | https://codeberg.org/cfillion/reascripts
+- official | cfillion ReaScripts | 2025-05-16 | cfillion pushed to master at cfillion/reascripts | https://codeberg.org/cfillion/reascripts/compare/50ec4e9601c7d5911fd3cfd5ad49dea2f001d8e2...fd6f195b737d33880bb87240d2bb3733352d09e1
+- official | cfillion ReaScripts | 2025-05-16 | cfillion created branch master in cfillion/reascripts | https://codeberg.org/cfillion/reascripts/src/branch/master
+- official | cfillion ReaScripts | 2025-05-16 | cfillion pushed to master at cfillion/reascripts | https://codeberg.org/cfillion/reascripts/compare/fd6f195b737d33880bb87240d2bb3733352d09e1...96c133d425243557d09382a708b953f09dd4df52
+- official | cfillion ReaScripts | 2025-08-06 | cfillion pushed to master at cfillion/reascripts | https://codeberg.org/cfillion/reascripts/compare/96c133d425243557d09382a708b953f09dd4df52...e31d2d701ab12141d875ad157bab662eecc3a360
+- official | cfillion ReaScripts | 2025-10-19 | cfillion pushed to master at cfillion/reascripts | https://codeberg.org/cfillion/reascripts/compare/e31d2d701ab12141d875ad157bab662eecc3a360...c222d1ce40ed42e3386e924d6c3624c59d0871b1
+- official | cfillion ReaScripts | 2025-12-03 | cfillion pushed to master at cfillion/reascripts | https://codeberg.org/cfillion/reascripts/compare/c222d1ce40ed42e3386e924d6c3624c59d0871b1...9193fb4fbaa2aef275b078d69b140b0c368b0cf4
+- official | cfillion ReaScripts | 2025-12-03 | cfillion pushed to master at cfillion/reascripts | https://codeberg.org/cfillion/reascripts/commit/740e0884b15b2ba769e4f80cfa9964f3612a8609
+- official | cfillion ReaScripts | 2026-02-17 | cfillion pushed to master at cfillion/reascripts | https://codeberg.org/cfillion/reascripts/commit/c136b775039e4f78a2cb9781bea059e6577c4adf
+- official | cfillion ReaScripts | 2026-05-07 | cfillion pushed to master at cfillion/reascripts | https://codeberg.org/cfillion/reascripts/commit/24bd9245c244b5d58f7ee33ade2564168460770f
+- official | cfillion ReaScripts | 2026-07-16 | cfillion pushed to master at cfillion/reascripts | https://codeberg.org/cfillion/reascripts/commit/d8165c66d3666d9d68beea3c6546dd98d7ab4f5e
+- official | cfillion ReaScripts | 2026-07-16 | cfillion pushed to master at cfillion/reascripts | https://codeberg.org/cfillion/reascripts/commit/6517620e7cf60a57616e078989c883607bd465cd
+- official | cfillion ReaScripts | 2026-07-16 | cfillion pushed to master at cfillion/reascripts | https://codeberg.org/cfillion/reascripts/compare/6517620e7cf60a57616e078989c883607bd465cd...16a4383903044e03f72cdab0d3c246d607682268
+- official | cfillion ReaScripts | 2026-07-27 | cfillion pushed to master at cfillion/reascripts | https://codeberg.org/cfillion/reascripts/commit/b8742481315eba49485171a2c1dd5772fe4ed4b5
+- official | cfillion ReaScripts | 2026-11-24 | cfillion pushed to master at cfillion/reascripts | https://codeberg.org/cfillion/reascripts/commit/4171a7920c5c27bc84d44a2fb876abf9851132ec

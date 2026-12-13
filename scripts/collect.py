@@ -41,7 +41,7 @@ SECTIONS = ["world", "japan", "markets", "tech", "science", "physics", "material
 
 ARCHIVE_ONLY = {"rights", "privacy", "longevity", "wellness", "clinical",
                 "opensource", "infrastructure", "development", "computing", "security",
-                "debate", "opinion", "trends", "media", "proaudio", "video", "vfx"}
+                "debate", "opinion", "trends", "media", "proaudio", "video", "vfx", "reaper"}
 
 NOW = datetime.now(timezone.utc)
 
@@ -91,6 +91,23 @@ def doi_of(e) -> str | None:
     return m.group(1) if m else None
 
 
+def reaper_releases(content: bytes, url: str, limit: int) -> list[dict]:
+    """Cockos publishes a newest-first text log. Anchor IDs to versions."""
+    text = content.decode("utf-8-sig", errors="replace").replace("\r", "")
+    headers = list(re.finditer(r"^v([\w.]+) - ([A-Za-z]+ \d{1,2},? \d{4})[^\n]*$", text, re.M))
+    rows = []
+    for i, match in enumerate(headers[:limit]):
+        version, date = match.groups()
+        published = datetime.strptime(date.replace(",", ""), "%B %d %Y").replace(tzinfo=timezone.utc)
+        end = headers[i+1].start() if i+1 < len(headers) else len(text)
+        notes = text[match.end():end].strip()
+        if not notes:
+            continue
+        rows.append(dict(title=f"REAPER v{version} released", link=f"{url}#v{version}",
+                         summary=notes, published_parsed=published.utctimetuple()))
+    return rows
+
+
 def fetch(feed: dict) -> tuple[dict, list[dict]]:
     status = {"id": feed["id"], "name": feed["name"], "section": feed["section"], "url": feed["url"],
               "ok": False, "entries": 0, "kept": 0, "error": None}
@@ -100,12 +117,18 @@ def fetch(feed: dict) -> tuple[dict, list[dict]]:
         if r.status_code >= 400:
             status["error"] = f"HTTP {r.status_code}"
             return status, []
-        parsed = feedparser.parse(r.content)
+        if feed.get("format") == "reaper_changelog":
+            entries = reaper_releases(r.content, feed["url"], feed.get("max", DEFAULT_MAX))
+            if not entries:
+                status["error"] = "no REAPER release headers or notes"
+                return status, []
+        else:
+            parsed = feedparser.parse(r.content)
+            entries = parsed.entries or []
     except Exception as exc:
         status["error"] = f"{type(exc).__name__}: {exc}"[:200]
         return status, []
 
-    entries = parsed.entries or []
     status["entries"] = len(entries)
     if not entries:
         status["error"] = "no entries" + (f" ({parsed.bozo_exception})"[:150] if parsed.bozo else "")
@@ -130,6 +153,9 @@ def fetch(feed: dict) -> tuple[dict, list[dict]]:
             link = "https://trends.google.com/trends/explore?" + urlencode({
                 "geo": feed["trends_geo"], "q": title, "date": f"{day} {day}"})
             summary = clean(e.get("ht_news_item_title", ""))
+        if feed["id"] == "reaper-pre":
+            # Keep the public thread pointer without copying prerelease notes.
+            summary = ""
         if summary == title:
             summary = ""
         authors = [clean(a.get("name", "")) for a in e.get("authors", []) if a.get("name")]
