@@ -1,31 +1,32 @@
 # Candidates — 2026-12-14 (Tokyo) — last 24h
-# 586 items collected, 579 after mutes, 503 distinct stories; top stories per section below.
+# 619 items collected, 612 after mutes, 528 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (154 stories)
+## world (163 stories)
+- 5.5 | news | 4 sources: BBC World; Japan Today; New York Times World; Al Jazeera | 2026-12-13 | Serbia tightens security as death toll from blasts rises to 14 | https://japantoday.com/category/world/serbia-tightens-security-as-death-toll-from-blasts-rises-to-14
+  > Serbian authorities said on Sunday that they had tightened security at key defense facilities after a series of blasts at an explosives factory killed 14 people, injured ‌more…
+  also: https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html
+- 4.5 | news | 2 sources: The Guardian World; Japan Today | 2026-12-13 | Burnham hopes to confront Putin over Ukraine at G20 summit | https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit
+  > UK prime minister says he wants to ‘stay in the room’ and call for a ceasefire when Russian leader joins by video link Andy Burnham has said he will face down Vladimir Putin at his proposed video link appearance at the G20 summit, saying he intended not to leave the room but to confront him about the scale of the death toll in Ukraine. The prime minister said he hoped to speak directly to the…
+  also: https://japantoday.com/category/world/uk%27s-burnham-vows-to-call-out-putin-over-ukraine-at-g20
 - 4.5 | news | 2 sources: France 24; The Guardian World | 2026-12-13 | Serbia: Death toll from factory blast rises to 13 | https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13
   > Three days of national mourning begin in Serbia this Sunday following massive explosions at an explosives factory near Belgrade, which have killed more than a dozen people and injured nearly 1,800. Two more bodies were recovered from the rubble this morning, as rescue operations continue and authorities warn of the risk of further detonations. A state of emergency remains in place, with thousands…
   also: https://www.france24.com/en/europe/20261213-serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast https://www.france24.com/en/serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast
 - 4.5 | news | 2 sources: Al Jazeera; The Japan Times | 2026-12-13 | Trump says Putin will ‘Zoom’ into G20, sidelining Zelenskyy | https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-putin-zoom-g20-zelenskyy/
   > Trump pledged to end the war in Ukraine on his first day in office, but nearly five years after Russia's full-scale invasion, the carnage continues.
   also: https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss
-- 4.0 | news | 3 sources: BBC World; New York Times World; Al Jazeera | 2026-12-13 | Serbia explosion death toll rises to 14 as thousands still displaced | https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss
-  > The cause of the blast in Barič, which injured more than 1,700 people, is still unclear and officials have warned against speculation.
-  also: https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss
 - 4.0 | news | 1 sources: NPR World | 2026-12-13 | Deported to a country she has no ties to, a longtime U.S. worker waits in limbo | https://www.npr.org/2026/12/13/nx-s1-6065814/deported-to-a-country-she-has-no-ties-to-a-longtime-u-s-worker-waits-in-limbo
   > The Supreme Court heard arguments on third-country removals on Dec 9. One of those deported was a nursing assistant with a work permit, who was picked up at work and sent in shackles to Cameroon, a country she is not from. She is one of thousands removed, say immigration lawyers, who were denied due process, and are now stuck in limbo
 - 3.0 | news | 1 sources: The Guardian World | 2026-12-13 | Bank of England expected to raise interest rates for second month in row | https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row
-  > Decision amid concerns about entrenched inflation comes as households also face steep rise in energy bills The Bank of England is expected to raise interest rates for a second time in as many months on Thursday for fear that inflation triggered by the war in the Middle East could become entrenched. In the run-up to a critical week for the UK economy, City traders predict the Bank will raise its…
+  > Decision amid concerns about entrenched inflation comes as households also face steep rise in energy bills The Bank of England is expected to raise interest…
 - 3.0 | news | 1 sources: The Guardian World | 2026-12-13 | Buckingham Palace issued warning after Andrew’s ‘money man’ visited North Korea | https://www.theguardian.com/uk-news/2026/dec/13/buckingham-palace-issued-warning-former-prince-andrew-money-man-north-korea
   > Revelation about dealings between David Rowland and Kim Jong-un in 2011 comes as former prince also faces scrutiny over links to Colonel Gaddafi Buckingham…
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-13 | Israeli forces kill Palestinian girl as deadly attacks continue in Gaza | https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza?traffic_source=rss
   > Three Palestinians killed in a strike on a tent as Israeli attacks continue despite a year-old 'ceasefire'.
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-13 | Man City’s appeal over breaches of financial rules to begin on Monday | https://www.aljazeera.com/sports/2026/12/13/man-citys-appeal-over-breaches-of-financial-rules-to-begin-on-monday?traffic_source=rss
   > If held under 'standard directions', hearing can last no more than five days with a decision coming within 30 days.
-- 3.0 | news | 1 sources: The Guardian World | 2026-12-13 | Burnham hopes to confront Putin over Ukraine at G20 summit | https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit
-  > UK prime minister says he wants to ‘stay in the room’ and call for a ceasefire when Russian leader joins by video link Andy Burnham has said he will face down…
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-12 | ‘It is not getting better’: Poverty rises again in Milei’s Argentina | https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina?traffic_source=rss
   > Inflation has fallen, but poverty is increasing with less than a year until Argentine elections.
 - 3.0 | news | 1 sources: NPR World | 2026-12-12 | As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril | https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril
@@ -34,7 +35,9 @@
   > The animal, which also escaped from its zoo enclosure earlier this year, evaded a sprawling search operation that involved drones, elephants and dogs.
   also: https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search?traffic_source=rss https://www.aljazeera.com/video/newsfeed/2026/12/13/escaped-tiger-captured-after-eight-day-hunt-in-india?traffic_source=rss
 
-## japan (53 stories)
+## japan (66 stories)
+- 4.0 | news | 1 sources: Japan Today | 2026-12-13 | Christmas spending budget in Japan up 9.9% as consumers celebrate at home | https://japantoday.com/category/business/christmas-spending-budget-in-japan-up-9.9-as-consumers-celebrate-at-home
+  > The average budget for Christmas spending in Japan this year is 18,050 yen, up 9.9 percent from the previous year, with consumers opting to enjoy the holiday at…
 - 4.0 | news | 1 sources: Nikkei Asia |  | BOJ and Japan banks race to catch up on tokenized deposits | https://asia.nikkei.com/business/finance/boj-and-japan-banks-race-to-catch-up-on-tokenized-deposits
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-13 | Booking.com travelers generate 6.5 trillion yen in Japan economic output | https://www.japantimes.co.jp/business/2026/12/13/companies/booking-travelers-japan-economic-output/
   > The spending supported 454,000 jobs in the tourism, food service and related industries, including suppliers, the report also estimated.
@@ -45,18 +48,17 @@
   > Hokusai's bold compositions and vivid colors are said to have influenced world-renowned artists such as Vincent van Gogh and Claude Monet.
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-13 | Alice ‘Boss Huang’ ran a Megaspeed-linked Chinese firm for months after her official departure. It didn’t end well. | https://www.japantimes.co.jp/business/2026/12/13/tech/alice-huang-megaspeed-linked-chinese-firm/
   > Alice Huang, the Chinese businesswoman at the center of the sprawling Nvidia scandal, left her executive job at cloud-computing firm Megaspeed in August of…
-- 2.5 | news | 2 sources: Japan Today; The Japan Times | 2026-12-12 | Mao Shimada captures gold at Grand Prix Final as Japan sweeps podium | https://www.japantimes.co.jp/sports/2026/12/13/more-sports/shimada-wins-grand-prix-final/
-  > Expectations had been high for the four-time junior world champion, skating in her first senior Grand Prix Final, and she rose to the occasion — closing out…
-  also: https://japantoday.com/category/sports/teen-skater-mao-shimada-dazzles-to-win-grand-prix-final-as-japan-sweeps-podium
-- 2.5 | news | 2 sources: The Japan Times; CNBC Top News | 2026-12-13 | Trump, on eve of G20 summit, urges Zelenskyy to agree to peace deal | https://www.cnbc.com/2026/12/13/trump-on-eve-of-g20-summit-urges-zelenskyy-to-agree-to-peace-deal.html
-  > In a post on X, Zelenskyy wrote that he had a 50-minute conversation with Trump and had accepted holiday ceasefires proposed by the U.S. president.
-  also: https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-g20-zelenskyy-peace-deal/
-- 2.5 | news | 2 sources: The Japan Times; Al Jazeera | 2026-12-13 | Vance tells U.S. executives at G20 ‘era of globalism is over’ | https://www.japantimes.co.jp/news/2026/12/13/world/politics/vance-us-executives-g20-globalism/
-  > Vance warned corporate leaders that sending jobs and factories oversees was no longer celebrated as "efficiency" and was instead a liability.
-  also: https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over?traffic_source=rss
-- 1.0 | news | 1 sources: Nikkei Asia |  | Takaichi seeks to win over Trump on Japan's defense spending at G20 | https://asia.nikkei.com/politics/international-relations/takaichi-seeks-to-win-over-trump-on-japan-s-defense-spending-at-g20
+- 2.5 | news | 2 sources: Japan Today; CNBC Top News | 2026-12-13 | Iran says mines hit five tankers in Strait of Hormuz; U.S. denies any ships hit | https://japantoday.com/category/world/iran-says-mines-hit-five-tankers-in-strait-of-hormuz-us-denies-any-ships-hit
+  > Five tankers have struck naval mines and caught fire in the ‌Strait of Hormuz since the early hours of Sunday, Iran's Revolutionary Guards navy said in two…
+  also: https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html
+- 2.5 | news | 2 sources: Japan Today; Al Jazeera | 2026-12-13 | Zelenskyy warns partners against welcoming Russia back as Trump presses him to 'make a deal' | https://japantoday.com/category/world/zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-%27make-a-deal%27
+  > Ukrainian President Volodymyr Zelenskyy on Sunday warned his country's partners against welcoming Russia back onto the international stage while it pounds…
+  also: https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss
+- 2.5 | news | 2 sources: Japan Today; NPR World | 2026-12-13 | New law bans Japanese princess from becoming empress, prompting protests | https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress
+  > Admirers of Japan's beloved Princess Aiko have long hoped to see the only daughter of Emperor Naruhito and Empress Masako become empress someday. But a new law…
+  also: https://japantoday.com/category/national/new-law-bans-japanese-princess-from-becoming-empress.-her-fans-are-taking-to-the-streets-to-protest
 
-## markets (31 stories)
+## markets (29 stories)
 - 4.0 | news | 1 sources: CNBC Top News | 2026-12-12 | Vance tells Fortune 100 CEOs that Trump 'won the argument' on immigration | https://www.cnbc.com/2026/12/12/trump-vance-g20-leaders-summit.html
   > Vance also used the speech to rail against socialism and Democrats calling for higher taxes on wealthier Americans to boost the social safety net.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-13 | What is neuralese? Why Microsoft is worried about how AI agents communicate | https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html
@@ -78,7 +80,7 @@
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-13 | Using AI can change the way you think, says neuroscientist: ‘You should be in control of what your brain is doing’ | https://www.cnbc.com/make-it/2026/12/13/ai-chatbots-brain-creativity.html
   > What exactly happens in your brain when you ask "Chat" for help, even with simple tasks like what to wear? Cognitive neuroscientist Adam Green has some answers.
 
-## tech (57 stories)
+## tech (62 stories)
 - 6.0 | blog | 1 sources: Simon Willison | 2026-12-12 | datasette-auth-atproto 0.1 | https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/
   > Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to…
   also: https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/
@@ -90,11 +92,18 @@
   > Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.
 - 3.0 | news | 1 sources: Techmeme | 2026-12-13 | C4ADS, a DC nonprofit that aided NYT's Megaspeed reporting, calls the story "the tip of the iceberg" and flags Foxconn-linked chip transshipment intermediaries (Connie Loizos/TechCrunch) | https://www.techmeme.com/261213/p18#a261213p18
   > Connie Loizos / TechCrunch : C4ADS, a DC nonprofit that aided NYT's Megaspeed reporting, calls the story “the tip of the iceberg” and flags Foxconn-linked chip transshipment intermediaries — When Nvidia CEO Jensen Huang answered questions from House and Senate lawmakers earlier this month about Megaspeed …
+- 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-13 | AI is writing the equivalent of the public internet every 15 days | https://www.sid.ai/research/llm-output-vs-human-text
+  > Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 230 # Comments: 184
+  also: https://github.com/plainprince/pwb
+- 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-13 | Deterministic BitTorrent Infohashes for Open-Weight Models | https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md
+  > Article URL: https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md Comments URL: https://news.ycombinator.com/item?id=50876782 Points:…
+- 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-12 | AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors | https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/
+  > Article URL: https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/ Comments URL:…
 - 3.0 | news | 1 sources: Techmeme | 2026-12-12 | Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they'd spent a lot or all their free time differently (Derek Thompson) | https://www.techmeme.com/261212/p20#a261212p20
   > Derek Thompson : Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they'd spent a lot or all their…
-- 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-13 | Installing PWA just became way easier | https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/
-  > Article URL: https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/ Comments URL:…
-  also: https://github.com/plainprince/pwb https://science.caseyhandmer.com/alzheimers/
+- 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-12 | I found re-used images in Alzheimer's papers | https://science.caseyhandmer.com/alzheimers/
+  > Article URL: https://science.caseyhandmer.com/alzheimers/ Comments URL: https://news.ycombinator.com/item?id=50870018 Points: 285 # Comments: 125
+  also: https://pet-the-cat.pages.dev/ https://safe-c-project.github.io/
 - 3.0 | news | 1 sources: Techmeme | 2026-12-13 | Anthropic asked 490K people what they wanted from AI: globally, the top desire was for safer AI, but in lower-income countries it was better access (Anthropic) | https://www.techmeme.com/261212/p21#a261212p21
   > Anthropic : Anthropic asked 490K people what they wanted from AI: globally, the top desire was for safer AI, but in lower-income countries it was better access…
 - 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-12 | OpenAI's proof of the Extended Riemann Hypothesis passes lean checks | https://math.mit.edu/~drew/erh/
@@ -103,12 +112,6 @@
   > Financial Times : Leaked documents show Moscow-based fintech A7, which ran a Kremlin-backed money laundering network, moved $10B+ worth of USDT in the six…
 - 3.0 | news | 1 sources: Techmeme | 2026-12-13 | A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100% (Financial Times) | https://www.techmeme.com/261213/p11#a261213p11
   > Financial Times : A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers,…
-- 3.0 | news | 1 sources: Techmeme | 2026-12-13 | Analysis: US PC prices rose 10.5% in the year to November, while Eurozone prices rose 13%+ in the year to October, more than twice the overall inflation rate (Financial Times) | https://www.techmeme.com/261213/p13#a261213p13
-  > Financial Times : Analysis: US PC prices rose 10.5% in the year to November, while Eurozone prices rose 13%+ in the year to October, more than twice the…
-- 1.0 | news | 1 sources: TechCrunch | 2026-12-13 | Researchers found that video games like Tetris can hinder AI cyberattacks | https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/
-  > Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.
-- 1.0 | news | 1 sources: The Verge | 2026-12-13 | Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays | https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026
-  > If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2…
 
 ## science (33 stories)
 - 5.5 | journal | 1 sources: Nature Communications | 2026-12-13 | Scalable quantum sensing with robust multiparticle plasmonic systems | https://www.nature.com/articles/s41467-026-79931-6
@@ -215,19 +218,20 @@
   also: https://www.hollywoodreporter.com/music/music-news/deen-castronovo-dead-journey-drummer-1236775631/
 
 ## film (28 stories)
-- 5.5 | news | 4 sources: BBC World; Rolling Stone; Variety; The Hollywood Reporter | 2026-12-13 | Lee Majors, ‘Six Million Dollar Man’ Star, Dies at 87 | https://variety.com/2026/tv/news/lee-majors-dead-six-million-dollar-man-1236973375/
+- 7.0 | news | 5 sources: BBC World; Rolling Stone; Japan Today; Variety +1 | 2026-12-13 | Lee Majors, ‘Six Million Dollar Man’ Star, Dies at 87 | https://variety.com/2026/tv/news/lee-majors-dead-six-million-dollar-man-1236973375/
   > Lee Majors, who starred in TV phenomenon “The Six Million Dollar Man” as well other series including “The Fall Guy” and, early on, “The Big Valley,” has died. He was 87. Faith Majors, his wife, confirmed his death in a statement to Variety. “It is with great sadness that I share that my beloved husband, […]
   also: https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss https://www.rollingstone.com/tv-movies/tv-movie-news/lee-majors-six-million-dollar-man-fall-guy-actor-dead-obit-1235675336/
-- 4.0 | news | 3 sources: Variety; IndieWire; The Hollywood Reporter | 2026-12-13 | Box Office: ‘Zero A. D.: The Birth of Christ’ Beats ‘Hunger Games: Sunrise on the Reaping’ With $14 Million Debut | https://variety.com/2026/film/box-office/zero-ad-the-birth-of-christ-box-office-beats-hunger-games-sunrise-on-the-reaping-1236973381/
+- 5.5 | news | 4 sources: Variety; IndieWire; The Hollywood Reporter; Japan Today | 2026-12-13 | Box Office: ‘Zero A. D.: The Birth of Christ’ Beats ‘Hunger Games: Sunrise on the Reaping’ With $14 Million Debut | https://variety.com/2026/film/box-office/zero-ad-the-birth-of-christ-box-office-beats-hunger-games-sunrise-on-the-reaping-1236973381/
   > In a box office twist, the Angel Studios biblical drama “Zero A. D.: The Birth of Christ” opened to $14 million from 3,400 theaters and narrowly triumphed over Lionsgate’s “The Hunger Games: Sunrise on the Reaping” to claim the No. 1 spot in North America. “Sunrise on the Reaping,” now in its fourth weekend of […]
   also: https://www.indiewire.com/news/box-office/box-office-zero-ad-birth-of-christ-beats-hunger-games-angel-studios-1235236132/ https://www.hollywoodreporter.com/movies/movie-news/zero-ad-box-office-opening-hunger-games-dunesday-1236775588/
+- 2.5 | news | 2 sources: Variety; BBC World | 2026-12-13 | Journey Drummer Deen Castronovo Dies at 62 | https://variety.com/2026/music/news/deen-castronovo-dead-journey-drummer-1236973416/
+  > Deen Castronovo, who had been the drummer for Journey off and on since 1998 before his retirement was announced in November, died Saturday at age 62. News reports out of Scottsdale, Arizona were confirmed by case records in Maricopa County, before the family issued a statement Sunday morning. On Facebook, a post on his account […]
+  also: https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss
 - 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-13 | Universal Crosses $2 Billion at the Domestic Box Office, Becoming First Studio to Reach Milestone in 2026 | https://variety.com/2026/film/box-office/universal-domestic-box-office-odyssey-super-mario-obsession-1236973337/
   > Universal has officially surpassed $2 billion at the domestic box office, becoming the first studio to reach the milestone in 2026 with less than a month until the new year. This is the second time the studio has hit that number; the first came in 2015, thanks to a slate bolstered by titles like “Jurassic […]
   also: https://www.hollywoodreporter.com/movies/movie-news/universal-first-studio-2-billion-2026-domestic-box-office-1236775592/
 - 1.0 | news | 1 sources: Variety | 2026-12-13 | Jean Smart Calls ‘The Family Stone’ Sequel a ‘Big Fat Love Fest’ As Production Wraps: ‘It’s Extraordinary’ | https://variety.com/2026/film/news/jean-smart-the-family-stone-sequel-production-wraps-1236973548/
   > Jean Smart is giving a glimpse into her experience filming “The Families Stone,” the follow-up to 2005’s beloved holiday classic “The Family Stone.” The “Hacks” star was the only new addition to the cast, which is otherwise comprised completely of returning actors from the original, including Rachel McAdams, Sarah Jessica Parker, Claire Danes, Luke Wilson […]
-- 1.0 | news | 1 sources: Variety | 2026-12-13 | How ‘Wild Horse Nine’ Captured ‘the Essence and Spirit’ of Rapa Nui, One of the World’s Most Isolated Islands | https://variety.com/2026/film/global/wild-horse-nine-rapa-nui-1236973500/
-  > For director Martin McDonagh, shooting “Wild Horse Nine” on Easter Island, known locally as Rapa Nui, was “non-negotiable.” Easter Island, which is in the middle of the Pacific Ocean, is one of the world’s most isolated inhabited islands. Its closest inhabited neighbor is Pitcairn Island, 1,200 miles to the west, and it is 2,200 miles […]
 
 ## other (1 stories)
 - 4.0 | news | 1 sources: Atlas Obscura | 2026-12-12 | AO’s Most Viral Reddit Moments of 2026 | https://www.atlasobscura.com/articles/viral-reddit-moments-2026

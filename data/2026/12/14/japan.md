@@ -1,6 +1,29 @@
-# japan — 2026-12-14 (Tokyo) — 5 items
+# japan — 2026-12-14 (Tokyo) — 28 items
 # kind | source | published | title | link
 
+- news | Japan Today | 2026-12-13 | Pug wear | https://japantoday.com/category/picture-of-the-day/pug-wear
+- news | Japan Today | 2026-12-13 | Zelenskyy warns partners against welcoming Russia back as Trump presses him to 'make a deal' | https://japantoday.com/category/world/zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-%27make-a-deal%27
+- news | Japan Today | 2026-12-13 | Judge blocks Trump’s DC golf course redo in latest setback for president’s Washington revamp | https://japantoday.com/category/world/judge-blocks-trump%E2%80%99s-dc-golf-course-redo-in-latest-setback-for-the-president%E2%80%99s-washington-revamp
+- news | Japan Today | 2026-12-13 | Israel's new foreign minister says relations with the Palestinians not a 'zero-sum game' | https://japantoday.com/category/world/israel%27s-new-foreign-minister-says-relations-with-the-palestinians-not-a-%27zero-sum-game%271
+- news | Japan Today | 2026-12-13 | Serbia tightens security as death toll from blasts rises to 14 | https://japantoday.com/category/world/serbia-tightens-security-as-death-toll-from-blasts-rises-to-14
+- news | Japan Today | 2026-12-13 | UK's Burnham vows to call out Putin over Ukraine at G20 | https://japantoday.com/category/world/uk%27s-burnham-vows-to-call-out-putin-over-ukraine-at-g20
+- news | Japan Today | 2026-12-13 | Australia marks first Hanukkah attack anniversary as fear and trauma linger for Jews | https://japantoday.com/category/world/australia-marks-first-hanukkah-attack-anniversary-as-fear-and-trauma-linger-for-jews
+- news | Japan Today | 2026-12-13 | Iran says mines hit five tankers in Strait of Hormuz; U.S. denies any ships hit | https://japantoday.com/category/world/iran-says-mines-hit-five-tankers-in-strait-of-hormuz-us-denies-any-ships-hit
+- news | Japan Today | 2026-12-13 | Harry Kane wins BBC Sports Personality of the Year | https://japantoday.com/category/sports/harry-kane-wins-bbc-sports-personality-of-the-year
+- news | Japan Today | 2026-12-13 | Italy's Goggia wins women's World Cup super-G opener | https://japantoday.com/category/sports/italy%27s-goggia-wins-women%27s-world-cup-super-g-opener
+- news | Japan Today | 2026-12-13 | Denmark's Antonsen, China's Wang win season-ending badminton titles | https://japantoday.com/category/sports/denmark%27s-antonsen-china%27s-wang-win-season-ending-badminton-titles
+- news | Japan Today | 2026-12-13 | Australia’s stubborn rearguard denies New Zealand as 1st test ends in a stalemate | https://japantoday.com/category/sports/will-o%E2%80%99rourke-takes-5-as-new-zealand-eyes-a-first-trans-tasman-test-win-since-2011
+- news | Japan Today | 2026-12-13 | AI vs AI detector: Pangram 'scandals' roil internet | https://japantoday.com/category/tech/ai-vs-ai-detector-pangram-%27scandals%27-roil-internet
+- news | Japan Today | 2026-12-13 | 'Zero A.D.' ends No. 1 reign of 'Hunger Games' at North American box office | https://japantoday.com/category/entertainment/on-cusp-of-%27dunesday-%27-%27zero-a.d.%27-ends-no.-1-reign-of-%27hunger-games%27-at-box-office
+- news | Japan Today | 2026-12-13 | Lee Majors, star of 'The Six Million Dollar Man' and 'The Fall Guy,' dies at 87 | https://japantoday.com/category/entertainment/lee-majors-star-of-%27the-six-million-dollar-man%27-and-%27the-fall-guy-%27-dies-at-87
+- news | Japan Today | 2026-12-13 | New law bans Princess Aiko from becoming empress. Her fans are taking to the streets to protest | https://japantoday.com/category/national/new-law-bans-japanese-princess-from-becoming-empress.-her-fans-are-taking-to-the-streets-to-protest
+- news | Japan Today | 2026-12-13 | Holiday delivery costs rise due to fuel surcharges and steeper free shipping thresholds | https://japantoday.com/category/business/holiday-delivery-costs-rise-due-to-fuel-surcharges-and-steeper-free-shipping-thresholds
+- news | Japan Today | 2026-12-13 | 50-year-old man arrested for allegedly beating his mother with cane | https://japantoday.com/category/crime/50-year-old-man-arrested-for-allegedly-beating-his-mother-with-cane
+- news | Japan Today | 2026-12-13 | 18-year-old man arrested for damaging taxi by throwing stones at it | https://japantoday.com/category/crime/18-year-old-man-arrested-for-damaging-taxi-by-throwing-stones-at-it
+- news | Japan Today | 2026-12-13 | Takaichi leaves for U.S. to attend G20 summit; seeks talks with Trump | https://japantoday.com/category/politics/pm-takaichi-leaves-for-u.s.-to-attend-g20-summit-seeks-talks-with-trump
+- news | Japan Today | 2026-12-13 | Christmas spending budget in Japan up 9.9% as consumers celebrate at home | https://japantoday.com/category/business/christmas-spending-budget-in-japan-up-9.9-as-consumers-celebrate-at-home
+- news | Japan Today | 2026-12-13 | Man United beaten by last-placed Crystal Palace; Arsenal extends lead at the top | https://japantoday.com/category/sports/arsenal-ends-winless-run-and-extends-lead-at-the-top-of-the-premier-league-to-6-points
+- news | Japan Today | 2026-12-13 | 3 confirmed inside crashed aircraft in sea off Ehime Prefecture | https://japantoday.com/category/national/update2-3-confirmed-inside-crashed-aircraft-in-western-japan-status-unknown
 - news | Nikkei Asia |  | Takaichi seeks to win over Trump on Japan's defense spending at G20 | https://asia.nikkei.com/politics/international-relations/takaichi-seeks-to-win-over-trump-on-japan-s-defense-spending-at-g20
 - news | Nikkei Asia |  | Hitachi 'digital twin' service to help manufacturers fortify cyberdefenses | https://asia.nikkei.com/spotlight/cybersecurity/hitachi-digital-twin-service-to-help-manufacturers-fortify-cyberdefenses
 - news | Nikkei Asia |  | US and India should invest together to break China's grip on supply chains | https://asia.nikkei.com/opinion/us-and-india-should-invest-together-to-break-china-s-grip-on-supply-chains

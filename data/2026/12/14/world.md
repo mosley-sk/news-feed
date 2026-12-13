@@ -1,4 +1,4 @@
-# world — 2026-12-14 (Tokyo) — 49 items
+# world — 2026-12-14 (Tokyo) — 63 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-13 | Why Japan’s male-only royal succession rules are sparking protests | https://www.aljazeera.com/news/2026/12/13/why-japans-male-only-royal-succession-rules-are-sparking-protests?traffic_source=rss
@@ -27,7 +27,14 @@
 - news | Al Jazeera | 2026-12-13 | Are altered allegiances affecting the Ukraine war? | https://www.aljazeera.com/video/inside-story/2026/12/13/are-altered-allegiances-affecting-the-ukraine-war?traffic_source=rss
 - news | Al Jazeera | 2026-12-13 | Hondurans burn sculpture of a Palestinian girl in anti-war protest | https://www.aljazeera.com/video/newsfeed/2026/12/13/hondurans-burn-sculpture-of-a-palestinian-girl-in-anti-war-protest?traffic_source=rss
 - news | Al Jazeera | 2026-12-13 | US judge blocks Trump’s plans to redevelop East Potomac golf course | https://www.aljazeera.com/news/2026/12/13/us-judge-blocks-trumps-plans-to-redevelop-east-potomac-golf-course?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | French right-wing presidential candidate draws 15,000 people in first rally | https://www.aljazeera.com/news/2026/12/13/french-right-wing-presidential-candidate-draws-15000-people-in-first-rally?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Crystal Palace beat Manchester United 2-1 in Premier League relegation spar | https://www.aljazeera.com/sports/2026/12/13/crystal-palace-beat-manchester-united-2-1-in-premier-league-relegation-spar?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Milwaukee mourns David Alston, mosque volunteer killed in shooting | https://www.aljazeera.com/video/newsfeed/2026/12/13/milwaukee-mourns-david-alston-mosque-volunteer-killed-in-shooting?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Somalia relaunches its national airline after a 35-year hiatus | https://www.aljazeera.com/video/newsfeed/2026/12/13/somalia-relaunches-its-national-airline-after-a-35-year-hiatus?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Indonesia military helicopter crash kills six soldiers, injures another | https://www.aljazeera.com/news/2026/12/13/indonesia-military-helicopter-crash-kills-six-soldiers-injures-another?traffic_source=rss
 - news | BBC World | 2026-12-13 | TV actor Lee Majors dies aged 87 | https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-13 | A year on from Bondi shooting, a divided Australia looks for hope | https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-13 | Journey drummer Deen Castronovo dies aged 62 | https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-13 | Serbia explosion death toll rises to 14 as thousands still displaced | https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss
 - news | France 24 | 2026-12-13 | France seeks to give cancan dance a leg up with official heritage recognition | https://www.france24.com/en/culture/20261213-france-seeks-to-give-cancan-dance-a-leg-up-with-recognition-in-cultural-heritage-list
 - news | France 24 | 2026-12-13 | French right-wing mayor Lisnard launches presidential campaign | https://www.france24.com/en/french-right-wing-mayor-lisnard-launches-presidential-campaign
@@ -37,6 +44,11 @@
 - news | France 24 | 2026-12-13 | Lisnard slams France's high taxes and blasts "bureaucratic madness" | https://www.france24.com/en/lisnard-slams-france-s-high-taxes-and-blasts-bureaucratic-madness
 - news | France 24 | 2026-12-13 | A leg-acy: Digging up William the Conqueror | https://www.france24.com/en/tv-shows/spotlight/20261213-a-leg-acy-digging-up-william-the-conqueror
 - news | France 24 | 2026-12-13 | Silence after the disaster: Looking for clues | https://www.france24.com/en/tv-shows/spotlight/20261213-silence-after-the-disaster-looking-for-clues
+- news | France 24 | 2026-12-13 | About 40 Indian miners trapped after explosion in coal mine | https://www.france24.com/en/asia-pacific/20261213-about-40-indian-miners-trapped-after-explosion-in-coal-mine
+- news | France 24 | 2026-12-13 | Israel's Eisenkot expected to meet Trump in Florida later this month | https://www.france24.com/en/middle-east/20261213-israel-s-eisenkot-expected-to-meet-trump-in-florida-later-this-month
+- news | NPR World | 2026-12-13 | Explosions and bombs in Rome stoke fear of criminal turf war in Italy's capital | https://www.npr.org/2026/12/13/nx-s1-6070533/explosions-and-bombs-in-rome-stoke-fear-of-criminal-turf-war-in-italys-capital
+- news | NPR World | 2026-12-13 | The era of globalism is over, says the Trump administration ahead of G20 summit | https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit
+- news | NPR World | 2026-12-13 | A return to Haiti's Hotel Oloffson | https://www.npr.org/2026/12/13/nx-s1-6069754-e1/a-return-to-haitis-hotel-oloffson
 - news | New York Times World | 2026-12-13 | An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search | https://www.nytimes.com/2026/12/13/world/asia/india-escaped-tiger-captured-tamil-nadu.html
 - news | New York Times World | 2026-12-13 | Serbian Factory Blasts Fit a Pattern of Mayhem | https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html
 - news | New York Times World | 2026-12-13 | A Chance for a U.S.-Israel Reset | https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html
@@ -48,5 +60,7 @@
 - news | The Guardian World | 2026-12-13 | Healey indicates UK may seek to redefine defence spending to meet Nato target | https://www.theguardian.com/politics/2026/dec/13/healey-indicates-uk-may-seek-to-redefine-defence-spending-to-meet-nato-target
 - news | The Guardian World | 2026-12-13 | Bondi anniversary latest updates: surf lifesavers gather on beach as Australia marks one year since attack | https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb
 - news | The Guardian World | 2026-12-13 | Burnham hopes to confront Putin over Ukraine at G20 summit | https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit
+- news | The Guardian World | 2026-12-13 | Burnham discussed football regulator with Man City executives at 2023 meeting | https://www.theguardian.com/football/2026/dec/13/andy-burnham-discussed-football-regulator-manchester-city-executives-2023-meeting
+- news | The Guardian World | 2026-12-13 | Andy Burnham rules out possibility of Netflix ‘top-up’ tax to fund BBC | https://www.theguardian.com/media/2026/dec/13/andy-burnham-rules-out-possibility-of-netflix-top-up-tax-to-fund-bbc
 - official | UN News | 2026-12-12 | ‘More than a seat at the table’: Young people push for influence at first UN Youth Townhall | https://news.un.org/feed/view/en/story/2026/12/1168994
 - official | UN News | 2026-12-13 | Treating malnutrition, one child at a time in central Haiti | https://news.un.org/feed/view/en/story/2026/12/1168986
