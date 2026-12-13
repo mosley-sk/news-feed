@@ -1,10 +1,10 @@
 # Candidates — 2026-12-13 (Tokyo) — last 24h
-# 713 items collected, 695 after mutes, 619 distinct stories; top stories per section below.
+# 594 items collected, 577 after mutes, 505 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (158 stories)
+## world (156 stories)
 - 8.5 | news | 6 sources: The Guardian World; France 24; Al Jazeera; DW World +2 | 2026-12-12 | Catalan separatist leader returns to Spain after nine years in exile | https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile
   > Carles Puigdemont reiterates call for an independent Catalonia as he is greeted by thousands of supporters Carles Puigdemont, who was the leader of Catalonia’s failed attempt at independence in 2017, returned to Spain after nine years in exilereiterating his call for an independent Catalonia. Puigdemont had been given amnesty and was greeted on Saturday by thousands of supporters waving Catalan…
   also: https://www.france24.com/en/tv-shows/spotlight/20261212-the-return-of-the-spanish-separatist https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return?traffic_source=rss
@@ -16,14 +16,8 @@
 - 5.5 | news | 4 sources: Al Jazeera; The Guardian World; France 24; BBC World | 2026-12-12 | Gaza baby saved by C-section after Israeli airstrike kills mother | https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother
   > Doctors perform emergency surgery after detecting vital signs from baby, whose father was also killed in the attack Doctors in Gaza managed to save a baby from his mother’s womb, delivering him successfully shortly after his mother and father were killed by an Israeli airstrike on their home overnight. Staff performed an emergency surgery to save the baby, who has not yet been given a name, after…
   also: https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike
-- 5.5 | news | 4 sources: New York Times World; Al Jazeera; France 24; DW World | 2026-12-12 | Narendra Modi to meet Carney on Saturday | https://www.france24.com/en/narendra-modi-to-meet-carney-on-saturday
-  > Indian Prime Minister Narendra Modi has hailed a new chapter in relations with Canada, following years of diplomatic tensions. Modi arrived in Toronto on Friday, where he and Canadian Prime Minister Mark Carney are expected to finalise a new trade deal. The visit comes two years after both countries expelled each other’s diplomats amid allegations of murder and intimidation on Canadian soil. Eva…
-  also: https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html https://www.aljazeera.com/video/newsfeed/2026/12/12/indias-modi-faces-sikh-protesters-at-toronto-rally?traffic_source=rss
-- 5.5 | news | 4 sources: The Japan Times; BBC World; France 24; Al Jazeera | 2026-12-12 | US Senate passes stopgap funding bill to avert Christmas shutdown | https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown
-  > The Republican-led ⁠US Senate passed legislation late Friday to avert a holiday-season government shutdown just hours before a midnight deadline. While…
-  also: https://www.japantimes.co.jp/news/2026/12/12/world/politics/us-congress-funding-bill-passes-shutdown/ https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss
 - 4.5 | news | 2 sources: The Guardian World; Al Jazeera | 2026-12-12 | UK’s nuclear agency forced to suspend operations after cybersecurity breach | https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach
-  > UK Atomic Energy Authority confirmed incident on Friday, but it is yet to disclose cause or potential perpetrator The UK’s nuclear research agency has…
+  > UK Atomic Energy Authority confirmed incident on Friday, but it is yet to disclose cause or potential perpetrator The UK’s nuclear research agency has confirmed a cybersecurity breach, the latest in a spate of cyber-attacks on government, political and company systems. The UK Atomic Energy Authority discovered a breach earlier this week, forcing it to suspend a range of its operations. The…
   also: https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss
 - 4.5 | news | 2 sources: Al Jazeera; France 24 | 2026-12-12 | What we know: The Serbian factory blast devastating an entire town | https://www.france24.com/en/europe/20261212-what-we-know-the-serbian-factory-blast-devastating-an-entire-town
   > A massive blast in a southwest suburb of Serbia's capital Belgrade rocked an explosives factory on Saturday, devastating a nearby small town. A preliminary…
@@ -34,34 +28,39 @@
 - 4.0 | news | 3 sources: Al Jazeera; Japan Today; CNBC Top News | 2026-12-12 | Trump signs bill to avert government shutdown | https://japantoday.com/category/world/trump-signs-bill-to-avert-government-shutdown
   > U.S. President Donald Trump has signed a measure to ‌head off a damaging government shutdown, the White House said on Saturday. The US Senate voted 82-14 on…
   also: https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html
+- 4.0 | news | 3 sources: BBC World; France 24; Al Jazeera | 2026-12-12 | US Senate passes stopgap funding bill to avert Christmas shutdown | https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown
+  > The Republican-led ⁠US Senate passed legislation late Friday to avert a holiday-season government shutdown just hours before a midnight deadline. While…
+  also: https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss
 - 4.0 | news | 1 sources: BBC World | 2026-12-11 | Eritrea threatens UK with 'reciprocal measures' over visa ban | https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss
   > The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.
 - 3.0 | news | 1 sources: New York Times World | 2026-12-12 | A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul. | https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html
   > Neiry, a Moscow neuroscience firm, claims its neural implants turn the birds into remote-controlled photography drones. Scientists are skeptical that the…
   also: https://www.nytimes.com/2026/12/12/world/europe/a-company-says-it-has-turned-pigeons-into-drones-scientists-are-crying-foul.html
+- 3.0 | news | 1 sources: France 24 | 2026-12-12 | Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks | https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war
+  > US President Donald Trump insisted on Saturday that his Russian counterpart Vladimir Putin would “stop” the escalation of the Ukraine war, a day after Russian…
+  also: https://www.france24.com/en/putin-agrees-to-holiday-ceasefire
 
-## japan (47 stories)
-- 4.5 | news | 2 sources: The Japan Times; France 24 | 2026-12-12 | Putin agrees to holiday ceasefire | https://www.france24.com/en/putin-agrees-to-holiday-ceasefire
-  > Ukraine says it is ready for a ceasefire over Christmas and the New Year, although Kyiv and Moscow have yet to agree on the exact dates. French President Emmanuel Macron is urging Donald Trump to invite Volodymyr Zelensky to next week’s G20 summit in Miami, hoping the meeting could pave the way for a truce. Jack Pownall has more.
-  also: https://www.japantimes.co.jp/news/2026/12/12/world/russia-putin-holiday-ceasefire-ukraine/
+## japan (44 stories)
 - 4.0 | news | 1 sources: Nikkei Asia |  | BOJ and Japan banks race to catch up on tokenized deposits | https://asia.nikkei.com/business/finance/boj-and-japan-banks-race-to-catch-up-on-tokenized-deposits
-- 4.0 | news | 1 sources: The Japan Times | 2026-12-11 | Hacker says he posted documents of world leaders in immigration system breach | https://www.japantimes.co.jp/news/2026/12/12/world/hacker-world-leaders-breach/
-  > The claims land as warnings grow worldwide about cybersecurity risks as advances in AI reveal vulnerabilities in online systems.
 - 3.0 | news | 1 sources: Japan Today | 2026-12-12 | N Korea denounces Japan's recent deployment of long-range missiles | https://japantoday.com/category/politics/update1-n.-korea-denounces-japan%27s-recent-deployment-of-long-range-missiles
   > North Korea on Saturday denounced Japan's recent deployment of a long-range missile system in Hokkaido, claiming the country's "neo-militarists' moves" to enhance its preemptive attack capabilities have had…
 - 3.0 | news | 1 sources: Japan Today | 2026-12-12 | BTS, Bruno Mars and The Weeknd had the highest-grossing tours in 2026: See the top 10 | https://japantoday.com/category/entertainment/bts-bruno-mars-and-the-weeknd-had-the-highest-grossing-tours-in-2026-see-the-top-10
   > Who had the biggest tours in 2026? The results might surprise you — but they shouldn't. According to Pollstar, who shared their top 10 highest-grossing tours of 2026…
 - 3.0 | news | 1 sources: Nikkei Asia |  | US-China AI safety talks falter under fresh chip export curbs | https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs
 - 2.5 | news | 2 sources: Japan Today; The Japan Times | 2026-12-12 | Mao Shimada captures gold at Grand Prix Final as Japan sweeps podium | https://www.japantimes.co.jp/sports/2026/12/13/more-sports/shimada-wins-grand-prix-final/
-  > Expectations had been high for the four-time junior world champion, skating in her first senior Grand Prix Final, and she rose to the occasion — closing out…
+  > Expectations had been high for the four-time junior world champion, skating in her first senior Grand Prix Final, and she rose to the occasion — closing out the prestigious series undefeated.
   also: https://japantoday.com/category/sports/teen-skater-mao-shimada-dazzles-to-win-grand-prix-final-as-japan-sweeps-podium
 - 1.0 | news | 1 sources: Nikkei Asia |  | 7-Eleven Japan woos 1mn Vietnamese, Nepalese residents with new food lineup | https://asia.nikkei.com/business/retail/7-eleven-japan-woos-1mn-vietnamese-nepalese-residents-with-new-food-lineup
 - 1.0 | news | 1 sources: The Japan Times | 2026-12-12 | It was a small world for Japan’s stages in 2026 | https://www.japantimes.co.jp/culture/2026/12/13/stage/japanese-theater-2026/
   > Japanese theater, dance and opera companies set their sights overseas in 2026, taking productions to new audiences and forging international partnerships.
 - 1.0 | news | 1 sources: Japan Today | 2026-12-12 | Milwaukee mosque urges members not to give in to fear as it opens doors a day after deadly attack | https://japantoday.com/category/world/milwaukee-mosque-urges-members-not-to-give-in-to-fear-as-it-opens-doors-a-day-after-deadly-attack
   > Leaders of the Milwaukee mosque where a 19-year-old man launched a “targeted attack” on the Muslim community, killing one person and injuring another, opened…
+- 1.0 | news | 1 sources: Japan Today | 2026-12-12 | Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says | https://japantoday.com/category/world/dozens-killed-in-saudi-strike-on-detention-facility-in-yemen-houthi-run-agency-says
+  > Yemen's Houthi-run Saba news agency said on Saturday at least 55 people were killed and 27 ‌injured in Saudi airstrikes it said targeted a detention facility…
+- 1.0 | news | 1 sources: Japan Today | 2026-12-12 | Thousands protest in Germany, days after the far right AfD's win in the state of Saxony-Anhalt | https://japantoday.com/category/world/nationwide-protests-take-place-after-far-right-takes-power-in-german-state
+  > Thousands of people protested across Germany on Saturday, days after the election of the first governor from a far-right party since the Nazi era, organizers…
 
-## markets (25 stories)
+## markets (26 stories)
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-12 | AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling | https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html
   > We trimmed a number of trim positions and selectively bought the dip in other names.
 - 3.0 | news | 1 sources: CNBC Finance | 2026-12-12 | 'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb | https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html
@@ -110,26 +109,22 @@
   > Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.
 - 3.0 | news | 1 sources: Techmeme | 2026-12-12 | Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they'd spent a lot or all their free time differently (Derek Thompson) | https://www.techmeme.com/261212/p20#a261212p20
   > Derek Thompson : Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they'd spent a lot or all their…
+- 3.0 | news | 1 sources: Techmeme | 2026-12-13 | Anthropic asked 490K people what they wanted from AI: globally, the top desire was for safer AI, but in lower-income countries it was better access (Anthropic) | https://www.techmeme.com/261212/p21#a261212p21
+  > Anthropic : Anthropic asked 490K people what they wanted from AI: globally, the top desire was for safer AI, but in lower-income countries it was better access…
 - 3.0 | news | 1 sources: Techmeme | 2026-12-12 | Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain infrastructure startup focused on AI agent payments, sources say for ~$100M in stock (Meir Orbach/CTech) | https://www.techmeme.com/261212/p8#a261212p8
   > Meir Orbach / CTech : Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain infrastructure startup focused on AI agent payments, sources say…
-- 3.0 | news | 1 sources: Techmeme | 2026-12-12 | Taiwan approves Qualcomm's ~$78M acquisition of New Taipei-based Ganzin Technology, which develops eye-tracking modules and software for wearable devices (Bryan Chou/Taiwan News) | https://www.techmeme.com/261212/p7#a261212p7
-  > Bryan Chou / Taiwan News : Taiwan approves Qualcomm's ~$78M acquisition of New Taipei-based Ganzin Technology, which develops eye-tracking modules and software…
 
-## science (61 stories)
+## science (38 stories)
 - 3.0 | news | 1 sources: Phys.org | 2026-12-12 | Pikas could disappear from Rocky Mountain National Park this century | https://phys.org/news/2026-12-pikas-rocky-mountain-national-century.html
   > High in the Colorado Rockies, a population of American pikas appears to be aging even faster than America's human population. The ratio of juvenile to adult pikas dropped from almost 3 to 1 to less than 1 to 2 in just 40 years—from 1981 to 2020—in a long-studied population on Niwot Ridge in Boulder County, Colorado.
-- 3.0 | news | 1 sources: Phys.org | 2026-12-11 | Hera's asteroids glimpsed in alignment | https://phys.org/news/2026-12-hera-asteroids-glimpsed-alignment.html
-  > Two asteroids seem to become one in these latest images from the European Space Agency's Hera mission for planetary defense. The 151-m-diameter (495-foot-diameter) Dimorphos moonlet appears like a mound on the surface of the 730-m-diameter (2,400-foot-diameter) Didymos asteroid it orbits—but in fact the pair are a kilometer (0.6 miles) apart from each other in space.
-- 3.0 | news | 1 sources: Phys.org | 2026-12-11 | Asteroid sleuths identify 6,200 new prospects in Rubin Observatory data | https://phys.org/news/2026-12-asteroid-sleuths-prospects-rubin-observatory.html
-  > Astronomers have added 6,200 objects to their list of potentially new asteroids and comets, thanks to an automated search program that sifted through millions of observations made by the Vera C. Rubin Observatory in just one month.
 - 3.0 | news | 1 sources: Phys.org | 2026-12-12 | Roman's detailed view of a changing galaxy | https://phys.org/news/2026-12-roman-view-galaxy.html
   > The Nancy Grace Roman Space Telescope's (NGRST) first images earned all the enthusiasm they generated when they were released earlier this week. The colorful and stunning images of the Orion Nebula and the Carina Nebula Complex ignited our brains' wonder centers. However, one of the less colorful images tells a story that's equally fascinating, even if it's not as gaudy as some of the Roman's…
 - 3.0 | news | 1 sources: ScienceDaily top science | 2026-12-12 | NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision | https://www.sciencedaily.com/releases/2026/12/261212012815.htm
   > NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole. Captured in just nine hours, the unprecedented image allows astronomers to reconstruct billions of years of cosmic history.
 - 3.0 | news | 1 sources: ScienceDaily top science | 2026-12-12 | NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image | https://www.sciencedaily.com/releases/2026/12/261212012807.htm
-  > NASA’s Roman Space Telescope has captured an extraordinary billion-pixel panorama of the Carina Nebula Complex, revealing more than 2 million stars in…
+  > NASA’s Roman Space Telescope has captured an extraordinary billion-pixel panorama of the Carina Nebula Complex, revealing more than 2 million stars in unprecedented cosmic detail. Accomplished in just nine hours, the remarkable feat offers a glimpse of how Roman could revolutionize our understanding of the lives and deaths of stars.
 - 3.0 | news | 1 sources: Phys.org | 2026-12-12 | This autonomous hovering robot could explore lunar lava tubes | https://phys.org/news/2026-12-autonomous-robot-explore-lunar-lava.html
-  > Lava tubes could be the key to exploring the moon, and maybe Mars, too. They're natural, ready-made subsurface shelters that could be turned into habitable…
+  > Lava tubes could be the key to exploring the moon, and maybe Mars, too. They're natural, ready-made subsurface shelters that could be turned into habitable places, even laboratories, with some work. But they need more thorough exploration before we can know that for sure.
 - 2.5 | journal | 1 sources: Nature Communications | 2026-12-12 | Seeing through randomness with topological light | https://www.nature.com/articles/s41467-026-79755-4
   > Nature Communications, Published online: 12 December 2026; doi:10.1038/s41467-026-79755-4 Researchers show that optical topologies can transmit information…
   also: https://www.nature.com/articles/s41467-026-79583-6
@@ -137,74 +132,61 @@
   > Nature Communications, Published online: 12 December 2026; doi:10.1038/s41467-026-79757-2 Contrast in atomic force microscopy images arises from the contact…
 - 2.5 | journal | 1 sources: Nature Communications | 2026-12-12 | Leveraging lignocellulosic biomass as photocatalysts to promote plant photosynthesis | https://www.nature.com/articles/s41467-026-79960-1
   > Nature Communications, Published online: 12 December 2026; doi:10.1038/s41467-026-79960-1 Existing carbon- and metal-based nanomaterials can improve plant…
+- 2.5 | journal | 1 sources: Nature Communications | 2026-12-12 | Transient and persistent ensemble encoding of eating behaviors by central amygdala PKC-δ neurons in female mice | https://www.nature.com/articles/s41467-026-80279-0
+  > Nature Communications, Published online: 12 December 2026; doi:10.1038/s41467-026-80279-0 Central Amygdala PKC-δ neurons were previously thought to act…
+- 2.5 | journal | 1 sources: Nature | 2026-12-12 | US lawmakers block controversial White House science overhaul | https://www.nature.com/articles/d41586-026-04068-x
+  > Nature, Published online: 12 December 2026; doi:10.1038/d41586-026-04068-x The spending bill averts a government shutdown and, to researchers’ relief, extends…
 
-## physics (5 stories)
-- 2.5 | journal | 1 sources: Physical Review Letters | 2026-12-11 | Conserved Quantities Enable the Quantum Mpemba Effect in Weakly Open Systems | http://link.aps.org/doi/10.1103/xrfl-drcm
-  > Author(s): Iris Ulčakar, Rustem Sharipov, Gianluca Lagnese, and Zala Lenarčič Observation of the quantum Mpemba effect has spurred much interest in its enabling conditions and its relation to the classical counterpart. Here, we consider weakly open many-body quantum systems initialized in different thermal states and examine when the initially farther state relaxes to the (no… [Phys. Rev. Lett.…
-- 2.5 | journal | 1 sources: Physical Review Letters | 2026-12-11 | From Integrability to Chaos in Tensionless ${\mathrm{AdS}}_{3}$ String Theory | http://link.aps.org/doi/10.1103/8dsh-5n9z
-  > Author(s): Matthias R. Gaberdiel, Beat Nairz, and Cheng Peng We study quantum-gravitational corrections to the planar integrable structure of the symmetric product orbifold ${\mathrm{Sym}}^{N}({\mathbb{T}}^{4})$ that is dual to tensionless string theory on ${\mathrm{AdS}}_{3}×{\mathrm{S}}^{3}×{\mathbb{T}}^{4}$. We consider the deformation that switches on R-R… [Phys. Rev. Lett. 137, 241603]…
-- 2.5 | journal | 1 sources: Physical Review Letters | 2026-12-11 | Third-Order Mixed Electroweak-QCD Corrections to the $W$-Boson Mass Prediction from the Muon Lifetime | http://link.aps.org/doi/10.1103/crzt-ss4w
-  > Author(s): Ievgen Dubovyk, Ayres Freitas, Janusz Gluza, and Johann Usovitsch We present the calculation of the so far missing $\mathcal{O}({α}^{2}{α}_{\mathrm{s}})$ corrections to the quantity $\mathrm{Δ}r$, which relates the Fermi constant to the $W$-boson mass and enables precision predictions of the latter. While the $\mathcal{O}({α}^{2}{α}_{\mathrm{s}})$ corrections from… [Phys. Rev. Lett.…
-- 2.5 | journal | 1 sources: Physical Review Letters | 2026-12-11 | Multiparameter Estimation for the Superresolution of Two Incoherent Sources | http://link.aps.org/doi/10.1103/l15w-pswh
-  > Author(s): Antonin Grateau, Alexander Boeschoten, Tanguy Favin-Lévêque, Isael Herrera, and Nicolas Treps We experimentally demonstrate the simultaneous estimation of the three parameters characterizing a pair of incoherent optical sources in the sub-Rayleigh regime, enabling superresolved scene characterization. Using spatial-mode demultiplexing with two demultiplexers—one deliberately shifted—we…
-- 2.5 | journal | 1 sources: Physical Review Letters | 2026-12-11 | X-Ray View of Ultrafast Néel Vector Dynamics: Direct Observation of Light-Induced Spin Reorientation in ${\mathrm{TmFeO}}_{3}$ | http://link.aps.org/doi/10.1103/1cbm-wc5p
-  > Author(s): Somnath Jana, Ronny Knut, Dmytro Afanasiev, Niko Pontius, Christian Schüßler-Langeheine, Christian Tzschaschel, Daniel Schick, Alexey V. Kimel, Olof Karis, Clemens von Korff Schmising, and Stefan Eisebitt Using time-resolved x-ray magnetic linear dichroism in reflection geometry, we provide a direct, element-specific probe of the Néel vector dynamics in ${\text{TmFeO}}_{3}$ on…
-
-## biology (19 stories)
-- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-11 | Limited Generalization of Visual Representations from Static to Dynamic Conditions | https://www.biorxiv.org/content/10.64898/2026.12.10.773048v1?rss=1
-  > Studies of visual perception frequently use briefly presented static images, even though natural visual input is continuous and dynamic. Our aim in the present study was to determine the extent to which representations evoked during the presentation of complex, static stimuli generalize to movies involving those same stimuli. We used human magnetoencephalography (MEG) to compare the time course…
-- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-11 | Causal inference in scalable feedforward networks for multisensory integration across reference frames. | https://www.biorxiv.org/content/10.64898/2026.12.08.772350v1?rss=1
-  > To guide accurate movements, the brain has to infer the causal structure underlying multisensory signals. It must decide whether two sensory signals come from a common cause and should be combined, or from separate causes and should be kept apart. The hand we see and the hand we feel are usually the same hand, but in the rubber hand illusion they are not, and combining them distorts the perceived…
-- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-11 | Neutrophil JAK2 modulation improves Alzheimers disease (AD) outcomes in 3xTg female while worsening outcomes in 3xTg male. | https://www.biorxiv.org/content/10.64898/2026.12.10.773027v1?rss=1
-  > Neutrophils infiltrate the AD brain, contributing to blood-brain barrier disruption and neuroinflammation. Neutrophil depletion was shown to improve AD pathology. Our lab has recently shown that neutrophils from AD mice have impaired function; a phenomenon observed in neutrophils isolated from AD patients. Recently, we have demonstrated that JAK2 activation is important for various neutrophil…
-- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-11 | Distributed encoding of behavioral variables in auditory cortex shows structured laminar and subregional organization | https://www.biorxiv.org/content/10.64898/2026.12.09.772759v1?rss=1
-  > Sensory decision-making requires transforming sensory input into a motor choice by linking sensory and task-relevant information. Which neurons support this integration and whether they are enriched in certain cortical areas remains unclear. Here we performed in vivo 2-photon imaging of more than 200,000 neurons across different subregions, layers, and projection-defined populations of the mouse…
-- 3.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-11 | Normative modelling of morphological representations for zero-shot anomaly detection in brain MRI | https://www.biorxiv.org/content/10.64898/2026.12.10.772855v1?rss=1
-  > Unsupervised anomaly detection models typically learn normative image appearances from healthy brain MRI scans and quantify deviations from these norms to flag potential pathology. However, robust detection across diverse disorders and age groups remains challenging. Here we present Normorph, a normative morphological representation framework that models healthy brain anatomy across the human…
+## biology (7 stories)
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-12 | The catechol structure of catecholamines rescues memory and synaptic function by reducing amyloid burden in an Alzheimer's disease mouse model | https://www.biorxiv.org/content/10.64898/2026.12.08.772097v1?rss=1
-  > Aims: Recent advances in immunotherapy for Alzheimer's disease (AD) have demonstrated the feasibility of reducing amyloid-beta deposits. Expanding strategies…
+  > Aims: Recent advances in immunotherapy for Alzheimer's disease (AD) have demonstrated the feasibility of reducing amyloid-beta deposits. Expanding strategies that integrate amyloid modulation with synaptic support may further enhance functional outcomes. Endogenous molecules capable of modulating amyloid-beta; aggregation represent a promising approach. Catecholamines, regulators of cognition and…
+- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-12 | Deep grey matter atrophy across neurodegenerative disorders: a normative modelling study | https://www.biorxiv.org/content/10.64898/2026.12.09.772585v1?rss=1
+  > Alzheimer's disease, Frontotemporal dementia, Multiple Sclerosis and Parkinson's disease have distinct patterns of neuronal loss, but all four affect deep grey matter structures. Most studies have examined these diseases separately, so it remains unclear whether they share patterns of deep grey matter involvement or affect these regions differently. Deep grey matter structures were segmented…
+- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-12 | Aging induces expression of the innate immune regulator Irak3 in striatal D1 and D2 medium spiny neurons of mice: a single-cell transcriptomic analysis | https://www.biorxiv.org/content/10.64898/2026.12.09.772709v1?rss=1
+  > Aging impairs movement, motivation, reward-based learning, and cognitive flexibility in humans. These brain functions depend in part on the medium spiny neurons (MSNs) of the striatum. Single-cell atlases of the aging mouse brain have so far reported few age-associated changes in these neurons. We reanalyzed the largest published aging atlas (Allen Institute), which compares adult (2 months) and…
+- 1.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-12 | In Vivo Spatiotemporal Reprogramming of Solid Tumors for Targeted CAR-T Therapy | https://www.biorxiv.org/content/10.64898/2026.12.10.773015v1?rss=1
+  > Chimeric antigen receptor (CAR) T-cell therapy has transformed the treatment of hematological malignancies, yet solid tumors remain difficult to treat due to on-target off-tumor toxicity and heterogeneous antigen expression. Recent efforts to reprogram solid tumors to express synthetic neoantigens enable targeted CAR-T killing. However, in vivo delivery of synthetic circuits to native solid…
+- 1.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-12 | Threat-Evoked Prefrontal Activity Is Associated With a More Favorable Course of Transdiagnostic Internalizing Symptoms | https://www.biorxiv.org/content/10.64898/2026.12.08.771444v1?rss=1
+  > Anxiety, depression, and related internalizing illnesses are common and challenging to treat, underscoring the need to understand the factors that confer risk and resilience. Recent work has begun to reveal the neural circuits governing the expression and regulation of fear, anxiety, and other negative emotions, but their relevance to the course of internalizing symptoms is unclear. Here we…
+- 1.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-12 | Calibration of the human fear system: unmasking individual differences | https://www.biorxiv.org/content/10.64898/2026.12.11.773184v1?rss=1
+  > Investigating individual differences in defensive system functioning is critical for understanding pathological fear and anxiety. However, unambiguous…
 
-## health (73 stories)
-- 4.5 | preprint | 1 sources: medRxiv (all) | 2026-12-11 | Understanding Immigrants' Cancer Mortality Advantage: The Contributions of Health Insurance and Age at Diagnosis in the United States | https://www.medrxiv.org/content/10.64898/2026.12.09.26370102v1?rss=1
-  > Introduction. Immigrants in the United States (US) have lower cancer mortality than their US-born counterparts. Yet the mechanisms underlying this 'advantage' remain poorly understood. Immigrants, particularly non-citizens, often face structural socioeconomic disadvantage, including high rates of poverty, uninsurance, and limited access to care. To what extent does such disadvantage shape their…
-- 4.0 | news | 1 sources: Medical Xpress | 2026-12-12 | Florida set to avoid the cost of new federal health insurance rules—but only because it insures fewer people | https://medicalxpress.com/news/2026-12-florida-federal-health-people.html
-  > More than 5 million U.S. adults could lose Medicaid coverage by 2034 because of new work requirements in the 44 expansion and waiver states. That's according to an estimate from the Congressional Budget Office.
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-11 | Association of electronic health record-documented childhood vaccination status with outcomes | https://www.medrxiv.org/content/10.64898/2026.12.11.26370085v1?rss=1
-  > This study describes associations of Complete vs Incomplete childhood vaccinations by age 2 with infections, sick visits, and autism diagnoses by ages 4, 6, and 12 in an electronic health record (EHR) dataset. We analyzed 50,728 children in a deidentified electronic health record database, comparing children with documentation of all 10 recommended vaccine types by age 2 with children with…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-11 | Vowel Acoustic Differences Between Cognitively Unimpaired APOE-ε4 Carriers and Noncarriers | https://www.medrxiv.org/content/10.64898/2026.12.09.26370088v1?rss=1
-  > Introduction: APOE E4 carriage increases the risk of late-onset Alzheimer's Disease (AD) and may be associated with subtle motor changes before cognitive impairment is clinically apparent. Speech production, which requires coordinated cognitive, linguistic, and sensorimotor processes, offers a potential window into these early changes. Within speech, vowel formants provide acoustic indices of…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-11 | Where Need and Access Diverge: A Spatial Screening Framework for Locating Older Adults' Service Gaps Across New Jersey Census Tracts | https://www.medrxiv.org/content/10.64898/2026.12.09.26370086v1?rss=1
-  > Aging in place depends on access to nearby health and social services, yet need and access are rarely measured together at fine geographic scales, and county summaries and federal shortage designations can miss local gaps. We developed a tract-level framework for identifying where need and potential access diverge across New Jersey's 2,181 census tracts. A 14-indicator Need Index was paired with…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-11 | Plasma cell-free RNA atlas reveals brain-periphery dysregulation in schizophrenia | https://www.medrxiv.org/content/10.64898/2026.12.10.26370110v1?rss=1
-  > Monitoring central pathology and brain-periphery interplay in schizophrenia (SCZ) is hindered by brain inaccessibility and leukocyte dominance in whole blood.…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-11 | Anxiety and depression in patients with inflammatory bowel disease undergoing biologic therapy: a follow up study in the later phase of the COVID-19 pandemic | https://www.medrxiv.org/content/10.64898/2026.12.10.26369916v1?rss=1
-  > Objectives: Restriction measures under the coronavirus (COVID-19) pandemic imposed practical changes to the routine medical care of patients with inflammatory…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-11 | Multimodal, At-home Sleep Monitoring in Children: Feasibility, Cross-modal Agreement, and Complementary Measures of Sleep and Rest-Activity Rhythms using Consumer Devices | https://www.medrxiv.org/content/10.64898/2026.12.09.26369851v1?rss=1
-  > Study Objectives: Consumer devices designed for adults afford opportunities to study children's sleep. This pilot study evaluated the feasibility of concurrent…
+## health (25 stories)
+- 3.0 | news | 1 sources: STAT News | 2026-12-12 | STAT+: Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results | https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss
+  > A one-time therapy from Beam Therapeutics that uses CRISPR gene editing eliminated episodes of severe pain in people with sickle cell disease in a key study.
+- 3.0 | news | 1 sources: Medical Xpress | 2026-12-12 | Short-course immunotherapy eliminates detectable multiple myeloma in 92% of patients in clinical trial | https://medicalxpress.com/news/2026-12-short-immunotherapy-multiple-myeloma-patients.html
+  > A short course of immunotherapy eliminated detectable residual cancer in 92% of patients with multiple myeloma in a phase 2 clinical trial led by researchers at Sylvester Comprehensive Cancer Center at the University of Miami Miller School of Medicine. All 10 patients who reached the one-year follow-up milestone remained negative for minimal residual disease (MRD), offering early evidence that…
+  also: https://medicalxpress.com/news/2026-12-agent-orange-exposure-linked-higher.html
+- 3.0 | news | 1 sources: Medical Xpress | 2026-12-12 | The next Alzheimer's breakthroughs depend on early diagnosis, broader access to clinical trials | https://medicalxpress.com/news/2026-12-alzheimer-breakthroughs-early-diagnosis-broader.html
+  > Not long after having a ministroke, Sean Terwilliger first noticed that he was having some memory problems. It would take over four years and visits with several doctors before he was finally given a cognitive screening, which he narrowly failed.
+- 3.0 | news | 1 sources: Medical Xpress | 2026-12-12 | Tiny vesicles may help Alzheimer's-linked tau clumps form, not just carry them | https://medicalxpress.com/news/2026-12-tiny-vesicles-alzheimer-linked-tau.html
+  > Alzheimer's disease (AD) is a neurodegenerative condition that causes progressive memory loss and a decline in mental functions. This condition has been linked with the gradual and abnormal accumulation of tau aggregates. Tau is a protein that typically helps to stabilize microtubules, hollow tubes that help to maintain the shape of cells. In AD, however, this protein can aggregate, forming…
+- 3.0 | news | 1 sources: Medical Xpress | 2026-12-12 | Florida's dengue outbreak is waning, but experts worry the disease could be taking root | https://medicalxpress.com/news/2026-12-florida-dengue-outbreak-waning-experts.html
+  > Florida's record-setting dengue outbreak seems to be winding down, but disease investigators see worrying signs that the virus may be turning from an occasional imported threat into a recurring local one.
+- 3.0 | news | 1 sources: ScienceDaily top health | 2026-12-12 | Scientists discover a way to rebuild aging bones and slow bone loss | https://www.sciencedaily.com/releases/2026/12/261209235639.htm
+  > A promising experimental compound helped rebuild and strengthen aging bones in elderly mice while simultaneously slowing bone loss and reversing some signs of…
+- 2.5 | journal | 1 sources: Nature Medicine | 2026-12-12 | Author Correction: GPT-4 assistance for improvement of physician performance on patient care tasks: a randomized controlled trial | https://www.nature.com/articles/s41591-026-04848-y
+  > Nature Medicine, Published online: 12 December 2026; doi:10.1038/s41591-026-04848-y Author Correction: GPT-4 assistance for improvement of physician…
+- 2.5 | journal | 1 sources: Nature Medicine | 2026-12-12 | Author Correction: Liver metastasis restrains immunotherapy efficacy via macrophage-mediated T cell elimination | https://www.nature.com/articles/s41591-026-04847-z
+  > Nature Medicine, Published online: 12 December 2026; doi:10.1038/s41591-026-04847-z Author Correction: Liver metastasis restrains immunotherapy efficacy via…
 
-## energy (6 stories)
-- 3.0 | news | 1 sources: Electrek | 2026-12-11 | Idaho turns to solar + storage to ease a looming power shortfall | https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall/
-  > Idaho Power expects a power shortfall in 2028, and it’s lining up a 200-megawatt (MW) solar farm and 100 MW of battery storage to help close the gap. Developer rPlus Energies expects to break ground on the Bluebird Energy Center in Ada County (where Boise is) in early 2027. more…
+## energy (3 stories)
 - 1.0 | news | 1 sources: Electrek | 2026-12-12 | Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks | https://electrek.co/2026/12/12/ferquiastur-goes-green-with-30-new-1142-hp-iveco-electric-semi-trucks/
   > Spanish logistics firm Ferquiastur is getting serious about electrifying its heavy truck fleet with the deployment of thirty new electric semi trucks from IVECO – each packing more than 1,100 peak hp from its zero-emission motors! more…
 - 1.0 | news | 1 sources: Electrek | 2026-12-12 | Zeekr celebrates 1 MILLION deliveries as it plans South American expansion | https://electrek.co/2026/12/12/zeekr-celebrates-1-million-deliveries-as-it-plans-south-american-expansion/
   > This week, the Geely-owned Zeekr brand surpassed 1 million global deliveries as YTD sales volume surges over 80% – and that success is fueling a global expansion of the startup EV brand as it eyes its next million ! more…
-- 1.0 | news | 1 sources: Electrek | 2026-12-11 | Fully electric cars just outsold ICE cars in China over 12 months | https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/
-  > For the first time in China , fully electric cars outsold gas cars, diesels, and conventional hybrids combined over a full 12 months. And in November alone, more than half of the new cars sold in the world’s biggest auto market were fully electric. more…
-- 1.0 | news | 1 sources: Electrek | 2026-12-11 | Toyota’s bigger electric SUV gets up to $6,500 off in some places | https://electrek.co/2026/12/11/toyotas-bigger-electric-suv-up-to-6500-off/
-  > Toyota is sweetening the deal on its larger bZ Woodland, with discounts reaching up to $6,500 in some areas. more…
+- 1.0 | news | 1 sources: Electrek | 2026-12-12 | This Windrose electric semi drove 206,760 miles – and that’s just THIS YEAR | https://electrek.co/2026/12/12/this-windrose-electric-semi-drove-206760-miles-and-thats-just-this-year/
+  > Three hundred and thirty-two thousand, seven hundred and forty-nine. That’s how many kilometers this Windrose E700 drove in 272 days of operation over the last twelve months. That works out to 206,760 miles at 1,223 km (760 miles) per trip, or more than eight full trips around the Earth … and it’s still rolling. more…
 
-## space (7 stories)
-- 3.0 | news | 1 sources: Space.com | 2026-12-11 | On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century | https://www.space.com/space-exploration/on-this-day-in-space-december-11-2026
-  > On Dec. 11, 1972, Apollo 17 became the last mission to land humans on the moon in the 20th century. Here's why it mattered.
+## space (4 stories)
 - 3.0 | news | 1 sources: Space.com | 2026-12-12 | Watch an exclusive clip from NOVA's new Vera C. Rubin Telescope special, 'Universe in Motion' (video) | https://www.space.com/astronomy/watch-an-exclusive-clip-from-novas-new-vera-c-rubin-telescope-special-universe-in-motion-video
   > 'You really feel your place in the universe. How small of a speck we are in the universe.'
 - 1.0 | news | 1 sources: Space.com | 2026-12-12 | Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14? | https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14
   > Cloud cover and bitterly cold temperatures could hamper Geminid meteor shower viewing this weekend. Here's where the best conditions are expected across the U.S.
-- 1.0 | news | 1 sources: SpaceNews | 2026-12-12 | What comes next for the Space Development Agency | https://spacenews.com/what-comes-next-for-the-space-development-agency/
-  > In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force […] The post What comes next for the Space Development Agency appeared first on SpaceNews .
-- 1.0 | news | 1 sources: Space.com | 2026-12-11 | Too cold for meteors? How to make your camera watch the Geminid meteor shower for you | https://www.space.com/stargazing/too-cold-for-meteors-how-to-make-your-camera-watch-the-geminid-meteor-shower-for-you
-  > The Geminid meteor shower peaks overnight on Dec. 13–14. Here's how to capture shooting stars without spending hours out in the cold.
+- 1.0 | news | 1 sources: Space.com | 2026-12-12 | On this day in space! Dec. 12, 1967: NASA preps Pioneer 8 spacecraft to launch on a mission to study the sun | https://www.space.com/space-exploration/on-this-day-in-space-december-12-2026
+  > On Dec. 12, 1967, NASA was counting down to launch the Pioneer 8 spacecraft on a mission to study the sun. Liftoff occurred on Dec. 13. Here's why it mattered.
+- 1.0 | news | 1 sources: Space.com | 2026-12-12 | The Geminid meteor shower peaks Dec. 13-14 with up to 150 meteors per hour: Here's how to see it | https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-peaks-dec-13-14-with-up-to-150-meteors-per-hour-heres-how-to-see-it
+  > One of the best meteor showers of the year is here.
 
 ## music (51 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-12 | Lemus al-fx-quad2 | https://www.kvraudio.com/product/al-fx-quad2-by-lemus?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42218
@@ -233,10 +215,7 @@
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-12 | Larry Taylor MIDICCFilter | https://www.kvraudio.com/product/midiccfilter-by-larry-taylor?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42217
   > MIDICCFilter is a MIDI effect audio unit that filters incoming MIDI control messages and passes most of the remaining MIDI data through unchanged. System…
 
-## culture (59 stories)
-- 4.0 | news | 3 sources: Rolling Stone; Variety; BBC World | 2026-12-11 | Gotye Sues Doechii for $10 Million Over ‘Somebody That I Used to Know’ Sample in ‘Anxiety’: I’ve ‘Not Received a Single Dollar’ | https://variety.com/2026/music/news/gotye-sues-doechii-10-million-anxiety-copyright-dispute-1236972839/
-  > Singer-songwriter Gotye has filed a $10 million copyright lawsuit against rapper Doechii, claiming he hasn’t received a “single dollar” for sampling his 2011 hit “Somebody That I Used to Know” in her smash “Anxiety.” In the suit, reviewed by Variety and first reported by Billboard, attorneys for Gotye (real name Wouter De Backer) call the […]
-  also: https://www.rollingstone.com/music/music-news/doechii-anxiety-lawsuit-gotye-sample-1235674684/ https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss
+## culture (55 stories)
 - 3.0 | news | 1 sources: Polygon | 2026-12-12 | Mortal Kombat’s Johnny Cage Was Inspired by an ’80s Action Movie You Can Watch for Free | https://www.polygon.com/bloodsport-jean-claude-van-damme-80s-action-movie-free-streaming/
   > Bloodsport is streaming free on Pluto TV. Revisit the gloriously ridiculous '80s action movie that made Jean-Claude Van Damme a star.
 - 3.0 | news | 1 sources: Mashable | 2026-12-12 | OpenAI releases GPT-6.3 Astra | https://mashable.com/tech/openai-releases-gpt-6-3-astra
@@ -249,21 +228,20 @@
 - 2.5 | news | 2 sources: Rolling Stone; The Hollywood Reporter | 2026-12-12 | Where to Watch the 2026 Army-Navy Game Online | https://www.hollywoodreporter.com/tv/tv-news/watch-army-navy-game-2026-free-college-football-livestreams-1236775248/
   > The 127th annual Navy Midshipmen vs. Army Black Knights football game is set for Saturday, Dec. 12, at MetLife Stadium in East Rutherford, New Jersey.
   also: https://www.rollingstone.com/tv-movies/tv-movie-news/watch-army-navy-football-game-online-free-livestream-1235674785/
+- 1.0 | news | 1 sources: Polygon | 2026-12-12 | 6 Upcoming Steam Games To Wishlist From Game Awards Season Reveals | https://www.polygon.com/wishlister-dec-12/
+  > December marks the Game Awards, but also lots of smaller showcases too. Here are six games to Wishlist from non-TGA shows.
 
-## film (44 stories)
+## film (34 stories)
 - 3.0 | news | 1 sources: The Hollywood Reporter | 2026-12-12 | The Year ‘Alien’ Made Oscar Horror History | https://www.hollywoodreporter.com/movies/movie-news/alien-oscar-history-flashback-1236775211/
   > H.R. Giger’s fusion of organic forms and industrial machinery helped define Ridley Scott’s film and earn it the highest VFX honor.
-- 3.0 | news | 1 sources: Variety | 2026-12-12 | Denis Villeneuve Explains Bold ‘Dune 3’ Choices, From Aging Up Chalamet to Changing Zendaya’s Arc, and Casting Pattinson as Bond: ‘I Think the Pope Must Have an Opinion’ | https://variety.com/2026/film/awards/denis-villeneuve-dune-3-robert-pattinson-james-bond-1236972528/
-  > Denis Villeneuve’s own mother has an opinion about James Bond. So do his brothers. And, he suspects, probably even the Pope. “Everybody has an opinion about Bond,” Villeneuve tells Variety. “Your president has an opinion about who should be Bond.” The debate quieted, at least officially, on Nov. 16, when Amazon MGM Studios named Robert […]
+- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-12 | James Cameron Denies ‘Bad Blood’ With Disney After Inking Skydance Deal and Says He’ll Continue the ‘Avatar’ Saga ‘When the Time is Right’ | https://variety.com/2026/film/news/james-cameron-disney-bad-blood-claim-skydance-deal-avatar-1236973187/
+  > James Cameron has responded to claims of a “strained relationship” with Disney after inking a new overall deal with Skydance on Thursday — and has offered insight into when he’ll return to the world of Pandora for another “Avatar” film. On Friday, Cameron took to X to respond to a piece published by TheWrap titled […]
+  also: https://www.hollywoodreporter.com/movies/movie-news/james-cameron-denies-bad-blood-disney-skydance-deal-1236775423/
+- 2.5 | news | 2 sources: Variety; Rolling Stone | 2026-12-12 | Azealia Banks Concert ‘Postponed’ Following Outrage Over Racist Remarks About Murdered Chinese Chef Jack Liang | https://variety.com/2026/music/news/azealia-banks-concert-postponed-racist-comments-jack-liang-1236973136/
+  > Azealia Banks’ Sony Hall concert has been “postponed,” according to the rapper, after she ignited outrage with a number of racist comments and social media posts about the recent murder of Chinese chef Jacky Liang. Banks’ concert was originally slated for Monday at the venue, but the date has been removed from the schedule. On […]
+  also: https://www.rollingstone.com/music/music-news/azealia-banks-show-postponed-racist-comments-subway-attack-1235675165/
+- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-13 | Quentin Tarantino Says It’s Hard to Find ‘Real Men’ in Hollywood Today: ‘I Could Throw Rocks All Day’ And Not Get One | https://variety.com/2026/film/news/quentin-tarantino-real-men-hollywood-1236973250/
+  > Quentin Tarantino is reflecting on the “real men” of 1950s Hollywood — and how different modern leading men are from them. The director spoke with host Conrad Flynn on a recent episode of “The Flynn Effect” podcast about his casting process and a few of his favorite ‘50s actors, including Ralph Meeker and Aldo Ray. […]
+  also: https://www.hollywoodreporter.com/movies/movie-news/quentin-tarantino-real-men-cast-hollywood-1236775315/
 - 1.0 | news | 1 sources: Variety | 2026-12-12 | David Fincher Has Become the AI Whipping Boy. But Is ‘Cliff Booth’ Just a Scapegoat for People’s Fears? | https://variety.com/2026/film/columns/david-fincher-is-now-the-ai-whipping-boy-1236969993/
   > A few weeks ago, I took a test drive in a Tesla that had Full Self-Driving capabilities. My family was with me, and for half an hour we navigated the intricate streets of downtown Manhattan…with the car doing all the driving. It’s not like I hadn’t heard of this technology. But actually experiencing it — seeing […]
-- 1.0 | news | 1 sources: Variety | 2026-12-12 | James Cameron Denies ‘Bad Blood’ With Disney After Inking Skydance Deal and Says He’ll Continue the ‘Avatar’ Saga ‘When the Time is Right’ | https://variety.com/2026/film/news/james-cameron-disney-bad-blood-claim-skydance-deal-avatar-1236973187/
-  > James Cameron has responded to claims of a “strained relationship” with Disney after inking a new overall deal with Skydance on Thursday — and has offered insight into when he’ll return to the world of Pandora for another “Avatar” film. On Friday, Cameron took to X to respond to a piece published by TheWrap titled […]
-- 1.0 | news | 1 sources: Variety | 2026-12-12 | Lamorne Morris on Voicing Garfield and ‘Spider-Noir’ Golden Globe Noms Following Cancellation: ‘The Love Is Still Pouring In’ | https://variety.com/2026/tv/columns/lamorne-morris-garfield-spider-noir-golden-globe-noms-cancellation-1236972938/
-  > Everybody’s favorite grumpy, lasagna-loving cat, Garfield, is back in a new animated series on Paramount+, with Emmy-winning Lamorne Morris voicing the famous feline. “I played a clip for my daughter [Lily, who is 6], and she freaked out,” Morris told me at the show’s premiere on Dec. 7 at the Linwood Dunn Theater in Hollywood. […]
-
-## other (2 stories)
-- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-11 | Puppy Farm (Nông Trại Cún) in Lang Biang - Đà Lạt, Vietnam | https://www.atlasobscura.com/places/puppy-farm-nong-tr-i-cun
-  > Da Lat sits 1,500 meters up in Vietnam's Central Highlands, cool enough to be called the city of eternal spring, but it never snows here. That hasn't stopped one hillside farm in the Mang Lin pine forest from building its own winter. Puppy Farm started as a place to meet dogs, and it still is: more than 100 of them from 36 breeds, many happy to shake a paw or stand on their hind legs for a photo.…
-- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-11 | Chu Dang Ya Volcano in Bien Ho, Vietnam | https://www.atlasobscura.com/places/chu-dang-ya-volcano
-  > Rising silently above the basalt plains of Gia Lai, Chu Dang Ya presents a mesmerizing geological juxtaposition of violent ancient origins and serene highland life. Millions of years ago, this land was a raging inferno of molten magma, leaving behind an extraordinary volcanic complex defined by three massive, adjacent funnel-shaped craters. Known in the indigenous Jrai language as the "wild…

@@ -1,4 +1,4 @@
-# tech — 2026-12-13 (Tokyo) — 34 items
+# tech — 2026-12-13 (Tokyo) — 35 items
 # kind | source | published | title | link
 
 - news | Hacker News (200+ points) | 2026-12-09 | I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet | https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html
@@ -29,6 +29,7 @@
 - news | Techmeme | 2026-12-12 | A look at the elderly companion robot market, projected to 3x in size to $16.7B by 2034, and popular sellers like Groove X's Lovot, Sharp's Poketomo, and more (Bloomberg) | https://www.techmeme.com/261212/p18#a261212p18
 - news | Techmeme | 2026-12-12 | Deep dive on the online gambling boom's effects on New Jersey, a state that pushed hard for legalization; in Oct. NJ's AG unveiled rules to flag at-risk bettors (NBC News) | https://www.techmeme.com/261212/p19#a261212p19
 - news | Techmeme | 2026-12-12 | Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they'd spent a lot or all their free time differently (Derek Thompson) | https://www.techmeme.com/261212/p20#a261212p20
+- news | Techmeme | 2026-12-13 | Anthropic asked 490K people what they wanted from AI: globally, the top desire was for safer AI, but in lower-income countries it was better access (Anthropic) | https://www.techmeme.com/261212/p21#a261212p21
 - news | The Verge | 2026-12-12 | Why the SpaceX-Tesla merger fell apart | https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart
 - news | The Verge | 2026-12-12 | Boys Noize on his tech obsessions and investing in yourself | https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire
 - news | The Verge | 2026-12-12 | Ledger tells Taproot users to move funds | https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds

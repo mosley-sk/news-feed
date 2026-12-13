@@ -1,4 +1,4 @@
-# japan — 2026-12-13 (Tokyo) — 29 items
+# japan — 2026-12-13 (Tokyo) — 36 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-12 | Trump urges Zelenskyy to go to Moscow for peace talks, FT reports | https://japantoday.com/category/world/trump-urges-zelenskiy-to-go-to-moscow-for-peace-talks-ft-reports
@@ -24,9 +24,16 @@
 - news | Nikkei Asia |  | Mazda touts climate push with toy car made from captured carbon | https://asia.nikkei.com/business/automobiles/mazda-touts-climate-push-with-toy-car-made-from-captured-carbon
 - news | Nikkei Asia |  | BOJ and Japan banks race to catch up on tokenized deposits | https://asia.nikkei.com/business/finance/boj-and-japan-banks-race-to-catch-up-on-tokenized-deposits
 - news | Nikkei Asia |  | Historic buildings get a makeover on Bangkok's riverfront | https://asia.nikkei.com/life-arts/life/historic-buildings-get-a-makeover-on-bangkok-s-riverfront
+- news | Nikkei Asia |  | Yotel seeks further growth in Asia with its small but stylish rooms | https://asia.nikkei.com/business/travel-leisure/yotel-seeks-further-growth-in-asia-with-its-small-but-stylish-rooms
 - news | The Japan Times | 2026-12-12 | It was a small world for Japan’s stages in 2026 | https://www.japantimes.co.jp/culture/2026/12/13/stage/japanese-theater-2026/
 - news | The Japan Times | 2026-12-12 | Mao Shimada captures gold at Grand Prix Final as Japan sweeps podium | https://www.japantimes.co.jp/sports/2026/12/13/more-sports/shimada-wins-grand-prix-final/
 - news | The Japan Times | 2026-12-12 | Anthony Joshua and Tyson Fury head into uncertain futures after blockbuster clash | https://www.japantimes.co.jp/sports/2026/12/13/more-sports/joshua-fury-ponder-future/
 - news | The Japan Times | 2026-12-12 | At Saizeriya, never judge a wine by its pseudo-Renaissance art label | https://www.japantimes.co.jp/life/2026/12/13/food-drink/saizeriya-italian-wines/
 - news | The Japan Times | 2026-12-12 | What to eat and drink in Kiyosumi-Shirakawa | https://www.japantimes.co.jp/life/2026/12/13/food-drink/kiyosumi-shirakawa-dining-restaurants-bars/
 - news | The Japan Times | 2026-12-13 | Kozo Tashima feels future of FIFA at stake in upcoming presidential election | https://www.japantimes.co.jp/sports/2026/12/13/soccer/kozo-tashima-fifa-future/
+- news | The Japan Times | 2026-12-13 | Trump, on eve of G20 summit, urges Zelenskyy to agree to peace deal | https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-g20-zelenskyy-peace-deal/
+- news | The Japan Times | 2026-12-13 | Trump to host G20 and Xi dinner at his golf club | https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-g20-xi-dinner-golf-club/
+- news | The Japan Times | 2026-12-13 | Carney, Modi agree to trade and defense pacts in Canada-India reset | https://www.japantimes.co.jp/news/2026/12/13/world/politics/carney-modi-trade-defense-canada-india/
+- news | The Japan Times | 2026-12-13 | Brazil’s passion for soccer sets stage for 2027 Women’s World Cup | https://www.japantimes.co.jp/sports/2026/12/13/soccer/womens-world-cup/womens-world-cup-brazil/
+- news | The Japan Times | 2026-12-13 | Arizona officials fear MLB lockout will ‘severely damage’ tourism economy | https://www.japantimes.co.jp/sports/2026/12/13/baseball/mlb/mlb-lockout-arizona-impact/
+- news | The Japan Times | 2026-12-13 | Japan fans mourn death of Punch, the lonely monkey, with flowers | https://www.japantimes.co.jp/news/2026/12/13/japan/japan-fans-death-punch-monkey/

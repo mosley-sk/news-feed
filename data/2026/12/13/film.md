@@ -1,4 +1,4 @@
-# film — 2026-12-13 (Tokyo) — 20 items
+# film — 2026-12-13 (Tokyo) — 30 items
 # kind | source | published | title | link
 
 - news | IndieWire | 2026-12-12 | ‘My Body Had to Do Some Unthinkable Things’: Aaron Taylor-Johnson on the Hypothermia, Full-Frontal Nudity, and Starvation Required to Make ‘Werwulf’ | https://www.indiewire.com/features/interviews/aaron-taylor-johnson-interview-werwulf-nudity-1235236004/
@@ -11,6 +11,10 @@
 - news | The Hollywood Reporter | 2026-12-12 | Why Zach Woods’ Perpetual Nice-Guy Image Vanishes When Writing Movies | https://www.hollywoodreporter.com/movies/movie-news/zach-woods-nice-image-vanishes-writing-films-tribeca-1236775405/
 - news | The Hollywood Reporter | 2026-12-12 | Where to Stream UFC 335: Oliveira vs. Lopes | https://www.hollywoodreporter.com/tv/tv-news/watch-ufc-335-live-stream-free-oliveira-vs-lopes-2026-1236775218/
 - news | The Hollywood Reporter | 2026-12-12 | The Year ‘Alien’ Made Oscar Horror History | https://www.hollywoodreporter.com/movies/movie-news/alien-oscar-history-flashback-1236775211/
+- news | The Hollywood Reporter | 2026-12-12 | James Cameron Slams Article Alleging “Bad Blood” With Disney After Inking Skydance Deal | https://www.hollywoodreporter.com/movies/movie-news/james-cameron-denies-bad-blood-disney-skydance-deal-1236775423/
+- news | The Hollywood Reporter | 2026-12-12 | ‘Harry Potter’ Actor Dominic McLaughlin Says Daniel Radcliffe Told Him to “Be Nice to the Crew” | https://www.hollywoodreporter.com/tv/tv-news/daniel-radcliffe-advice-new-harry-potter-dominic-mclaughlin-1236775430/
+- news | The Hollywood Reporter | 2026-12-12 | Tribeca Lisboa Festival’s Francisco Pedro Balsemão Talks Promoting Film, Artistic Expression in a Polarized World | https://www.hollywoodreporter.com/movies/movie-news/tribeca-lisboa-fest-co-founder-indie-filmmaking-polarized-world-1236775428/
+- news | The Hollywood Reporter | 2026-12-13 | UFC to Start Main Cards an Hour Earlier Next Year as Skydance Pushes for Growth (Exclusive) | https://www.hollywoodreporter.com/business/business-news/ufc-moves-main-event-start-times-hour-earlier-2027-1236774795/
 - news | Variety | 2026-12-12 | Here’s Where to Watch Dmitry Bivol vs. Callum Smith Light Heavyweight Titles Boxing Match Live Online | https://variety.com/2026/shopping/news/how-to-watch-bivol-vs-smith-boxing-dazn-live-online-1236969933/
 - news | Variety | 2026-12-12 | Box Office: ‘Zero A.D.: The Birth of Christ’ Lands at No. 1 With $6.28 Million, Overtaking ‘The Hunger Games: Sunrise on the Reaping’ on Friday | https://variety.com/2026/film/box-office/box-office-zero-ad-hunger-games-sunrise-on-the-reaping-1236973111/
 - news | Variety | 2026-12-12 | Cannes Winner ‘The Dreamed Adventure’ Tops Hainan Island Festival as Trine Dyrholm Takes Acting Prize | https://variety.com/2026/film/festivals/cannes-winner-dreamed-adventure-hainan-island-film-festival-1236973133/
@@ -21,3 +25,9 @@
 - news | Variety | 2026-12-12 | Lamorne Morris on Voicing Garfield and ‘Spider-Noir’ Golden Globe Noms Following Cancellation: ‘The Love Is Still Pouring In’ | https://variety.com/2026/tv/columns/lamorne-morris-garfield-spider-noir-golden-globe-noms-cancellation-1236972938/
 - news | Variety | 2026-12-12 | James Cameron Denies ‘Bad Blood’ With Disney After Inking Skydance Deal and Says He’ll Continue the ‘Avatar’ Saga ‘When the Time is Right’ | https://variety.com/2026/film/news/james-cameron-disney-bad-blood-claim-skydance-deal-avatar-1236973187/
 - news | Variety | 2026-12-12 | David Fincher Has Become the AI Whipping Boy. But Is ‘Cliff Booth’ Just a Scapegoat for People’s Fears? | https://variety.com/2026/film/columns/david-fincher-is-now-the-ai-whipping-boy-1236969993/
+- news | Variety | 2026-12-12 | Al Leong, ‘Die Hard,’ ‘Lethal Weapon’ Actor and Martial Artist, Dies at 74 | https://variety.com/2026/film/news/al-leong-dead-die-hard-lethal-weapon-actor-1236973206/
+- news | Variety | 2026-12-12 | Post Malone on His New ‘Nerd’ Video Game, Being Blocked by Etsy and What ‘Star Wars’ Magic: The Gathering Card He Would Buy for $1 Million | https://variety.com/2026/gaming/news/post-malone-magic-the-gathering-new-game-star-cards-etsy-1236973053/
+- news | Variety | 2026-12-12 | Joe Carnahan Says He Wrote a ‘Bad Boys 5’ Script in Three Weeks Using AI as a ‘Research Assistant’: ‘It’s Extraordinary’ | https://variety.com/2026/film/news/joe-carnahan-wrote-bad-boys-5-script-ai-1236973235/
+- news | Variety | 2026-12-12 | ‘Harry Potter’ Actor Arabella Stanton Says Emma Watson ‘Hasn’t Reached Out’ Yet, but She Hopes to ‘Chat About Hermione’ in the Future: ‘It Would Be Great’ | https://variety.com/2026/tv/news/harry-potter-actor-emma-watson-hasnt-reached-out-hermione-1236973256/
+- news | Variety | 2026-12-13 | Quentin Tarantino Says It’s Hard to Find ‘Real Men’ in Hollywood Today: ‘I Could Throw Rocks All Day’ And Not Get One | https://variety.com/2026/film/news/quentin-tarantino-real-men-hollywood-1236973250/
+- news | Variety | 2026-12-13 | ‘Zero A.D.: The Birth of Christ’ Review: A Handsome but Dreary Nativity Story | https://variety.com/2026/film/reviews/zero-a-d-the-birth-of-christ-review-1236972477/

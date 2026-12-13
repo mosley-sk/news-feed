@@ -1,10 +1,12 @@
-# culture — 2026-12-13 (Tokyo) — 18 items
+# culture — 2026-12-13 (Tokyo) — 29 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-12 | Crypto casino Stake ended its U.S. operations and partnerships | https://mashable.com/tech/crypto-casino-stake-ends-us-operations-and-influencer-partnerships
 - news | Mashable | 2026-12-12 | The 40 best gadgets of 2026: TVs, smart glasses, laptops, AI wearables, and one duck robot | https://mashable.com/tech/best-gadgets-2026
 - news | Mashable | 2026-12-12 | Microsoft 365s weekend outage is resolved now | https://mashable.com/tech/microsoft-365-down-again-for-some-users-dec-12-2026
 - news | Mashable | 2026-12-12 | OpenAI releases GPT-6.3 Astra | https://mashable.com/tech/openai-releases-gpt-6-3-astra
+- news | Mashable | 2026-12-12 | Keep MS Word, Excel, and Outlook for life with a $199.97 payment | https://mashable.com/tech/dec-12-microsoft-office-2024-home-business-for-mac-or-pc-one-time-purchase
+- news | Mashable | 2026-12-12 | Give someone a lifetime of piano lessons for just $109.97 | https://mashable.com/life/dec-12-skoove-premium-lifetime-subscription-deal
 - news | Polygon | 2026-12-12 | High Stakes 'Pokémon' Card Burglary Sounds Straight Out Of 'GTA 6' | https://www.polygon.com/pokemon-tcg-anaheim-car-chase-burglary-aerial-video-upc-30th/
 - news | Polygon | 2026-12-12 | Fortnite Officially Reveals Big Plans for the Future | https://www.polygon.com/fortnite-future-plans-wonk-style-ui-overhaul-2027/
 - news | Polygon | 2026-12-12 | Fortnite Officially Reveals Winterfest 2026 with 2-Minute Trailer | https://www.polygon.com/fortnite-winterfest-2026-reveal-trailer/
@@ -15,7 +17,16 @@
 - news | Polygon | 2026-12-12 | Nintendo Always Gets Snubbed at the Game Awards | https://www.polygon.com/switchboard-game-awards-zelda-ocarina-of-time-art-direction/
 - news | Polygon | 2026-12-12 | 6 Upcoming Steam Games To Wishlist From Game Awards Season Reveals | https://www.polygon.com/wishlister-dec-12/
 - news | Polygon | 2026-12-12 | Mortal Kombat’s Johnny Cage Was Inspired by an ’80s Action Movie You Can Watch for Free | https://www.polygon.com/bloodsport-jean-claude-van-damme-80s-action-movie-free-streaming/
+- news | Polygon | 2026-12-12 | Star Trek Is No Longer TV's Best Space Exploration Sci-Fi Thanks to Apple's 5-Part Series | https://www.polygon.com/star-trek-for-all-mankind-on-apple-tv-streaming/
+- news | Polygon | 2026-12-12 | GTA 6’s Boat Chases Do Not Need to Be So Annoying | https://www.polygon.com/gta-6-boat-chases/
+- news | Polygon | 2026-12-12 | 5 Years Later, Oscar Isaac’s Best Dune Line Is Still the Greatest Quote About Power in Sci-Fi History | https://www.polygon.com/dune-oscar-isaac-best-sci-fi-quote-about-power/
+- news | Polygon | 2026-12-13 | 5 Sci-Fi Sequels That Are 10/10 Masterpieces | https://www.polygon.com/best-sci-fi-movie-sequels-perfect-masterpieces/
 - news | Rolling Stone | 2026-12-12 | ‘Ink’ Takes Us Back to the Beginning of the End | https://www.rollingstone.com/tv-movies/tv-movie-reviews/ink-review-danny-boyle-1235616890/
 - news | Rolling Stone | 2026-12-12 | Army–Navy Livestream: How to Watch the College Football Game Free | https://www.rollingstone.com/tv-movies/tv-movie-news/watch-army-navy-football-game-online-free-livestream-1235674785/
 - news | Rolling Stone | 2026-12-12 | Al Leong, Actor Who Played Henchman in ‘Die Hard’ and ‘Lethal Weapon,’ Dead at 74 | https://www.rollingstone.com/tv-movies/tv-movie-news/al-leong-actor-henchman-die-hard-lethal-weapon-dead-obit-1235675139/
 - news | Rolling Stone | 2026-12-12 | Viral Japanese Macaque Punch Remembered As ‘Happy Little Monkey’ in New Children’s Book | https://www.rollingstone.com/product-recommendations/books/punch-monkey-death-childrens-picture-story-book-read-online-1235674956/
+- news | Rolling Stone | 2026-12-12 | UFC 335 Livestream: How to Watch Oliveira vs. Lopes Online | https://www.rollingstone.com/tv-movies/tv-movie-news/where-to-livestream-ufc-335-oliveira-vs-lopes-online-1235674390/
+- news | Rolling Stone | 2026-12-12 | Azealia Banks Concert ‘Postponed’ After Racist Comments About Man Killed in Subway Attack | https://www.rollingstone.com/music/music-news/azealia-banks-show-postponed-racist-comments-subway-attack-1235675165/
+- news | Rolling Stone | 2026-12-12 | Brian Thompson’s Family Describes Grieving His Death While People Celebrated His Murder | https://www.rollingstone.com/culture/culture-news/brian-thompson-family-federal-judge-letters-sentencing-1235675182/
+- news | Rolling Stone | 2026-12-12 | Official ‘Home Alone’ Figurines Back in Stock for the Holidays, Amidst Host of New Movie Merch | https://www.rollingstone.com/product-recommendations/lifestyle/home-alone-little-people-collectors-set-merch-buy-online-1235675168/
+- news | Rolling Stone | 2026-12-12 | Tracy Marander, ‘The Unsung Hero of Nirvana’ Who Photographed ‘Bleach’ Cover, Dead at 61 | https://www.rollingstone.com/music/music-news/tracy-marander-kurt-cobain-girlfriend-bleach-cover-dead-1235662081/

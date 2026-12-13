@@ -1,4 +1,4 @@
-# music — 2026-12-13 (Tokyo) — 34 items
+# music — 2026-12-13 (Tokyo) — 35 items
 # kind | source | published | title | link
 
 - news | Gearnews | 2026-12-12 | Christmas Guitar Gear Wishlist: 5 Dream Products I’d Love to Own | https://www.gearnews.com/christmas-guitar-gear-5-dream-products-id-love/
@@ -34,4 +34,5 @@
 - news | KVR new plugins & apps | 2026-12-13 | Lemus al-comp-3630 | https://www.kvraudio.com/product/al-comp-3630-by-lemus?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42225
 - news | KVR new plugins & apps | 2026-12-13 | King 7 Audio KING 7 FUNKY TALK BOX | https://www.kvraudio.com/product/king-7-funky-talk-box-by-king-7-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42226
 - news | KVR new plugins & apps | 2026-12-13 | Lemus bb-exciter-362 | https://www.kvraudio.com/product/bb-exciter-362-by-lemus?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42227
+- news | KVR new plugins & apps | 2026-12-13 | Tamuka Connection Entertainment DynoSatura (Dynamic-Saturation) EQ, SATURATION, COMPRESSION | https://www.kvraudio.com/product/dynosatura-dynamic-saturation-eq-saturation-compression-by-tamuka-connection-entertainment?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42229
 - news | Synth Anatomy | 2026-12-12 | StudioPort lets you run VST3 and AU plugins on iOS | https://synthanatomy.com/2026/12/studioport-lets-you-run-vst3-and-au-plugins-on-ios.html

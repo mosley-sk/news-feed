@@ -1,4 +1,4 @@
-# world — 2026-12-13 (Tokyo) — 90 items
+# world — 2026-12-13 (Tokyo) — 93 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-12 | Palestinian triathlete chases Olympic dream in brother’s memory | https://www.aljazeera.com/video/newsfeed/2026/12/12/palestinian-triathlete-chases-olympic-dream-in-brothers-memory?traffic_source=rss
@@ -43,6 +43,9 @@
 - news | Al Jazeera | 2026-12-13 | Israelis hold rival rallies for and against Eisenkot’s new government | https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government?traffic_source=rss
 - news | Al Jazeera | 2026-12-13 | Tommy Robinson holds Christmas rally ahead of sentencing | https://www.aljazeera.com/video/newsfeed/2026/12/13/tommy-robinson-holds-christmas-rally-ahead-of-sentencing?traffic_source=rss
 - news | Al Jazeera | 2026-12-13 | Kick bans violent extremism, so how was a mosque attack livestreamed? | https://www.aljazeera.com/video/newsfeed/2026/12/13/kick-bans-violent-extremism-so-how-was-a-mosque-attack-livestreamed?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Nearly 1,000 Santas take over London streets for charity ride | https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_nearly-1000-santas-take-over-london-121226?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Thousands rally across US in honor of slain Chinese immigrant Jacky Liang | https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Protests in Israel as Netanyahu rallies supporters against Eisenkot | https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot?traffic_source=rss
 - news | BBC Asia | 2026-12-13 | The hunt for missing flight MH370 is back on - but would finding it solve the mystery? | https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | Serbia explosion survivor describes waking to screams as blasts rocked homes | https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | Belgium's prime minister resigns after failed budget negotiations | https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss
