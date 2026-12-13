@@ -1,4 +1,4 @@
-# tech — 2026-12-13 (Tokyo) — 35 items
+# tech — 2026-12-13 (Tokyo) — 36 items
 # kind | source | published | title | link
 
 - news | Hacker News (200+ points) | 2026-12-09 | I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet | https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html
@@ -10,6 +10,7 @@
 - news | Hacker News (200+ points) | 2026-12-12 | MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more | https://www.openwall.com/lists/oss-security/2026/12/12/5
 - news | Hacker News (200+ points) | 2026-12-12 | The abc conjecture [pdf] | https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf
 - news | Hacker News (200+ points) | 2026-12-12 | I found re-used images in Alzheimer's papers | https://science.caseyhandmer.com/alzheimers/
+- news | Hacker News (200+ points) | 2026-12-12 | OpenAI's proof of the Extended Riemann Hypothesis passes lean checks | https://math.mit.edu/~drew/erh/
 - blog | Simon Willison | 2026-12-12 | datasette-auth-atproto 0.1 | https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/
 - blog | Simon Willison | 2026-12-12 | Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) | https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/
 - news | TechCrunch | 2026-12-12 | Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game | https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/
