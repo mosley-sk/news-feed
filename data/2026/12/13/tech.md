@@ -1,4 +1,4 @@
-# tech — 2026-12-13 (Tokyo) — 52 items
+# tech — 2026-12-13 (Tokyo) — 53 items
 # kind | source | published | title | link
 
 - news | Hacker News (200+ points) | 2026-12-09 | I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet | https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html
@@ -46,6 +46,7 @@
 - news | Techmeme | 2026-12-13 | Setpoint, whose AI-powered tools help lenders and borrowers navigate asset-backed financing transactions, raised ~$330M from Hg to drive its European expansion (Dan Willis/FinTech Global) | https://www.techmeme.com/261213/p8#a261213p8
 - news | Techmeme | 2026-12-13 | China-based Kairos Materials, which develops AI tools that combine with lab experiments and engineering for materials discovery, raised a ~$100M pre-Series A (TechNode) | https://www.techmeme.com/261213/p9#a261213p9
 - news | Techmeme | 2026-12-13 | A look at the increasingly prevalent companies and academic facilities that combine robotics and AI to keep a constant cycle of experiments running (Rachel Brazil/Knowable Magazine) | https://www.techmeme.com/261213/p10#a261213p10
+- news | Techmeme | 2026-12-13 | A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100% (Financial Times) | https://www.techmeme.com/261213/p11#a261213p11
 - news | The Register | 2026-12-13 | Voyager 1 resumes talking to engineers after a computer reset | https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115
 - news | The Verge | 2026-12-12 | Why the SpaceX-Tesla merger fell apart | https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart
 - news | The Verge | 2026-12-12 | Boys Noize on his tech obsessions and investing in yourself | https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire

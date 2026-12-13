@@ -1,4 +1,4 @@
-# japan — 2026-12-13 (Tokyo) — 61 items
+# japan — 2026-12-13 (Tokyo) — 62 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-12 | Trump urges Zelenskyy to go to Moscow for peace talks, FT reports | https://japantoday.com/category/world/trump-urges-zelenskiy-to-go-to-moscow-for-peace-talks-ft-reports
@@ -61,4 +61,5 @@
 - news | The Japan Times | 2026-12-13 | Ohio State star Jeremiah Smith wins Heisman Trophy | https://www.japantimes.co.jp/sports/2026/12/13/more-sports/jeremiah-smith-heisman-trophy/
 - news | The Japan Times | 2026-12-13 | Decision on NBA expansion to Seattle unlikely to be finalized until 2027 | https://www.japantimes.co.jp/sports/2026/12/13/basketball/nba/seattle-expansion-team-seattle/
 - news | The Japan Times | 2026-12-13 | Wing of missing training plane found on seabed off Ehime prefecture | https://www.japantimes.co.jp/news/2026/12/13/japan/missing-plane-wing-ehime/
+- news | The Japan Times | 2026-12-13 | Putin set out to capture Ukraine, now he’s trying to destroy it | https://www.japantimes.co.jp/news/2026/12/13/world/putin-capture-destroy-ukraine/
 - news | The Japan Times | 2026-12-13 | Netflix deal for World Cup takes streaming services’ push into sports to new level | https://www.japantimes.co.jp/sports/2026/12/13/soccer/netflix-world-cup-deal-streaming/

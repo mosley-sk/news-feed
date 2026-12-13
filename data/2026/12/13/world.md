@@ -1,4 +1,4 @@
-# world — 2026-12-13 (Tokyo) — 132 items
+# world — 2026-12-13 (Tokyo) — 139 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-12 | Palestinian triathlete chases Olympic dream in brother’s memory | https://www.aljazeera.com/video/newsfeed/2026/12/12/palestinian-triathlete-chases-olympic-dream-in-brothers-memory?traffic_source=rss
@@ -62,6 +62,10 @@
 - news | Al Jazeera | 2026-12-13 | 2026: The year in pictures | https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss
 - news | Al Jazeera | 2026-12-13 | Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion | https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss
 - news | Al Jazeera | 2026-12-13 | US’s Vance tells CEOs that ‘era of globalism is over’ | https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Teen female driver targeting Formula 1 history | https://www.aljazeera.com/video/newsfeed/2026/12/13/teen-female-driver-targeting-formula-1-history?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Photos: Drought and war leave Darfur struggling for survival | https://www.aljazeera.com/gallery/2026/12/13/photos-drought-and-war-leave-darfur-struggling-for-survival?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Australia’s Mitch Marsh quits lengthy IPL to play 5-week PSL instead | https://www.aljazeera.com/sports/2026/12/13/australias-mitch-marsh-quits-lengthy-ipl-to-play-5-week-psl-instead?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Australia’s Carey and Cummins dig in to draw ‘tough’ first New Zealand Test | https://www.aljazeera.com/sports/2026/12/13/australias-carey-and-cummins-dig-in-to-draw-tough-first-new-zealand-test?traffic_source=rss
 - news | BBC Asia | 2026-12-13 | The hunt for missing flight MH370 is back on - but would finding it solve the mystery? | https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | Serbia explosion survivor describes waking to screams as blasts rocked homes | https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | Belgium's prime minister resigns after failed budget negotiations | https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss
@@ -92,11 +96,13 @@
 - news | France 24 | 2026-12-12 | Israelis hold rival rallies for and against Eisenkot, Netanyahu supporters clash with police | https://www.france24.com/en/middle-east/20261212-israelis-hold-rival-rallies-for-and-against-eisenkot-police-clashes-erupt
 - news | France 24 | 2026-12-12 | Iran's Mojtaba Khamenei declines title of top religious authority | https://www.france24.com/en/middle-east/20261212-iran-s-mojtaba-khamenei-declines-title-of-top-religious-authority
 - news | France 24 | 2026-12-12 | Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen | https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen
+- news | France 24 | 2026-12-13 | Trump’s G20 to feature Putin on ‘Zoom’, dinner with Xi – and no Zelensky | https://www.france24.com/en/americas/20261213-trump-s-g20-to-feature-putin-on-zoom-dinner-with-xi-%E2%80%93-and-no-zelensky
 - news | France 24 | 2026-12-13 | Serbia begins three days of national mourning after deadly explosives plant blast | https://www.france24.com/en/europe/20261213-serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast
 - news | France 24 | 2026-12-13 | Serbia begins three days of national mourning after deadly explosives plant blast | https://www.france24.com/en/serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast
 - news | France 24 | 2026-12-13 | Prva Iskra explosives factory plays strategic role in Serbia's defence industry | https://www.france24.com/en/prva-iskra-explosives-factory-plays-strategic-role-in-serbia-s-defence-industry
 - news | France 24 | 2026-12-13 | Israelis hold rival rallies for and against Eisenkot | https://www.france24.com/en/israelis-hold-rival-rallies-for-and-against-eisenkot
 - news | France 24 | 2026-12-13 | French right-wing presidential hopeful Lisnard holds key campaign rally | https://www.france24.com/en/france/20261213-french-right-wing-presidential-hopeful-lisnard-holds-key-campaign-rally
+- news | France 24 | 2026-12-13 | Paris Saint-Germain claim derby spoils to go eleven points clear in Ligue 1 | https://www.france24.com/en/tv-shows/sports/20261213-paris-saint-germain-claim-derby-spoils-to-go-eleven-points-clear-in-ligue-1
 - news | NPR World | 2026-12-12 | As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril | https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril
 - news | NPR World | 2026-12-12 | Massive explosion rips through Serbian sky early Saturday morning | https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning
 - news | NPR World | 2026-12-13 | New law bans Japanese princess from becoming empress, prompting protests | https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress
@@ -132,4 +138,5 @@
 - news | The Guardian World | 2026-12-13 | The four key items in Andy Burnham’s bulging in-tray | https://www.theguardian.com/global/2026/dec/13/the-four-key-items-in-andy-burnhams-bulging-in-tray
 - news | The Guardian World | 2026-12-13 | ‘I feel such despair’: public sector pensions stopped without warning amid admin chaos | https://www.theguardian.com/politics/2026/dec/13/civil-service-teachers-pensions-schemes-admin-income-capita
 - news | The Guardian World | 2026-12-13 | UK and Denmark exploring youth mobility scheme to get round exclusion from EU deal | https://www.theguardian.com/world/2026/dec/13/uk-and-denmark-exploring-youth-mobility-scheme-to-get-round-exclusion-from-eu-deal
+- news | The Guardian World | 2026-12-13 | Residents sift through rubble as Serbia seeks causes of deadly blast – latest updates | https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates
 - official | UN News | 2026-12-12 | Bringing war-torn Gaza’s historic Firas Market back to life | https://news.un.org/feed/view/en/story/2026/12/1168987
