@@ -1,4 +1,4 @@
-# world — 2026-12-13 (Tokyo) — 184 items
+# world — 2026-12-13 (Tokyo) — 196 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-12 | Palestinian triathlete chases Olympic dream in brother’s memory | https://www.aljazeera.com/video/newsfeed/2026/12/12/palestinian-triathlete-chases-olympic-dream-in-brothers-memory?traffic_source=rss
@@ -81,6 +81,12 @@
 - news | Al Jazeera | 2026-12-13 | How war is reshaping business, trade and the economy in Sudan | https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss
 - news | Al Jazeera | 2026-12-13 | Why Hezbollah explosives case triggered Beirut street protests and crisis | https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss
 - news | Al Jazeera | 2026-12-13 | Mamelodi Sundowns vs PSG: All to know about the Intercontinental Cup final | https://www.aljazeera.com/sports/2026/12/13/mamelodi-sundowns-vs-psg-all-to-know-about-the-intercontinental-cup-final?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Malcolm X: Justice by any means | https://www.aljazeera.com/video/featured-documentaries/2026/12/13/malcolm-x-justice-by-any-means?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Residents remain in shock after Serbia’s Baric explosion | https://www.aljazeera.com/video/newsfeed/2026/12/13/residents-remain-in-shock-after-serbias-baric-explosion?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies | https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Trump, Obama and the fight over racial segregation in US | https://www.aljazeera.com/video/deja-vu-2/2026/12/13/trump-obama-and-the-fight-over-racial-segregation-in-us?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Bosco Bakery: The daily bread that supports a Nigerian children’s centre | https://www.aljazeera.com/video/newsfeed/2026/12/13/bosco-bakery-the-daily-bread-that-supports-a-nigerian-childrens-centre?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | How X amplified Milwaukee mosque shooter’s video, manifesto | https://www.aljazeera.com/news/2026/12/13/how-x-amplified-milwaukee-mosque-shooters-video-manifesto?traffic_source=rss
 - news | BBC Asia | 2026-12-13 | The hunt for missing flight MH370 is back on - but would finding it solve the mystery? | https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | Serbia explosion survivor describes waking to screams as blasts rocked homes | https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | Belgium's prime minister resigns after failed budget negotiations | https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss
@@ -117,6 +123,7 @@
 - news | France 24 | 2026-12-13 | Trump’s G20 to feature Putin on ‘Zoom’, dinner with Xi – and no Zelensky | https://www.france24.com/en/americas/20261213-trump-s-g20-to-feature-putin-on-zoom-dinner-with-xi-%E2%80%93-and-no-zelensky
 - news | France 24 | 2026-12-13 | Serbia begins three days of national mourning after deadly explosives plant blast | https://www.france24.com/en/europe/20261213-serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast
 - news | France 24 | 2026-12-13 | Serbia begins three days of national mourning after deadly explosives plant blast | https://www.france24.com/en/serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast
+- news | France 24 | 2026-12-13 | Ooh la la, France seeks to give cancan a leg up | https://www.france24.com/en/live-news/20261213-ooh-la-la-france-seeks-to-give-cancan-a-leg-up
 - news | France 24 | 2026-12-13 | Prva Iskra explosives factory plays strategic role in Serbia's defence industry | https://www.france24.com/en/prva-iskra-explosives-factory-plays-strategic-role-in-serbia-s-defence-industry
 - news | France 24 | 2026-12-13 | Israelis hold rival rallies for and against Eisenkot | https://www.france24.com/en/israelis-hold-rival-rallies-for-and-against-eisenkot
 - news | France 24 | 2026-12-13 | French right-wing presidential hopeful Lisnard holds key campaign rally | https://www.france24.com/en/france/20261213-french-right-wing-presidential-hopeful-lisnard-holds-key-campaign-rally
@@ -129,6 +136,11 @@
 - news | France 24 | 2026-12-13 | 2024 pagers explosives victims turn to theatre | https://www.france24.com/en/2024-pagers-explosives-victims-turn-to-theatre
 - news | France 24 | 2026-12-13 | New Israel FM vows to address Palestinian suffering and restore diplomatic relations | https://www.france24.com/en/middle-east/20261213-new-israel-fm-vows-to-address-palestinian-suffering-and-restore-diplomatic-relations
 - news | France 24 | 2026-12-13 | Pope Leo announces his first new cardinals, including Paris archbishop | https://www.france24.com/en/europe/20261213-pope-leo-announces-his-first-new-cardinals-including-paris-archbishop
+- news | France 24 | 2026-12-13 | Japan's Royal succession debate | https://www.france24.com/en/japan-s-royal-succession-debate
+- news | France 24 | 2026-12-13 | Trump to host G20 in Florida on Monday | https://www.france24.com/en/trump-to-host-g20-in-florida-on-monday
+- news | France 24 | 2026-12-13 | Serbia: Death toll from factory blast rises to 13 | https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13
+- news | France 24 | 2026-12-13 | How important is the overseas electorate for French race? | https://www.france24.com/en/how-important-is-the-overseas-electorate-for-french-race
+- news | France 24 | 2026-12-13 | Israel to probe October 7 failures | https://www.france24.com/en/israel-to-probe-october-7-failures
 - news | NPR World | 2026-12-12 | As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril | https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril
 - news | NPR World | 2026-12-12 | Massive explosion rips through Serbian sky early Saturday morning | https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning
 - news | NPR World | 2026-12-13 | New law bans Japanese princess from becoming empress, prompting protests | https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress

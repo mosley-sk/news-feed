@@ -1,4 +1,4 @@
-# music — 2026-12-13 (Tokyo) — 46 items
+# music — 2026-12-13 (Tokyo) — 48 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-13 | Universal Audio launches UA Universe public beta for LUNA | https://bedroomproducersblog.com/2026/12/13/universal-audio-universe-luna/
@@ -45,5 +45,7 @@
 - news | KVR new plugins & apps | 2026-12-13 | AEFX Plugins Firebottle | https://www.kvraudio.com/product/firebottle-by-aefx-plugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42232
 - news | KVR new plugins & apps | 2026-12-13 | Noixim Audio ODDKEYS | https://www.kvraudio.com/product/oddkeys-by-noixim-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42235
 - news | KVR new plugins & apps | 2026-12-13 | SpaceKidLabs PV Synth | https://www.kvraudio.com/product/pv-synth-by-spacekidlabs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42236
+- news | KVR new plugins & apps | 2026-12-13 | AdHd Audio Tools VORLAN | https://www.kvraudio.com/product/vorlan-by-adhd-audio-tools?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42237
+- news | KVR new plugins & apps | 2026-12-13 | AirDex Audio AirDex Acoustic | https://www.kvraudio.com/product/airdex-acoustic-by-airdex-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42238
 - news | Pitchfork album reviews | 2026-12-13 | Ralf & Florian | https://pitchfork.com/reviews/albums/kraftwerk-ralf-and-florian/
 - news | Synth Anatomy | 2026-12-12 | StudioPort lets you run VST3 and AU plugins on iOS | https://synthanatomy.com/2026/12/studioport-lets-you-run-vst3-and-au-plugins-on-ios.html

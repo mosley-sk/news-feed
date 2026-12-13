@@ -1,4 +1,4 @@
-# film — 2026-12-13 (Tokyo) — 39 items
+# film — 2026-12-13 (Tokyo) — 43 items
 # kind | source | published | title | link
 
 - news | IndieWire | 2026-12-12 | ‘My Body Had to Do Some Unthinkable Things’: Aaron Taylor-Johnson on the Hypothermia, Full-Frontal Nudity, and Starvation Required to Make ‘Werwulf’ | https://www.indiewire.com/features/interviews/aaron-taylor-johnson-interview-werwulf-nudity-1235236004/
@@ -19,6 +19,7 @@
 - news | The Hollywood Reporter | 2026-12-13 | J.K. Rowling Says She’s Not Attending ‘Harry Potter’ HBO Premiere Due to “Family Stuff” | https://www.hollywoodreporter.com/tv/tv-news/jk-rowling-not-attending-harry-potter-premiere-family-stuff-1236775504/
 - news | The Hollywood Reporter | 2026-12-13 | Robert De Niro Embodies ‘Taxi Driver’ for Method Acting ‘SNL’ Monologue | https://www.hollywoodreporter.com/tv/tv-news/robert-de-niro-snl-method-acting-monologue-slayyyter-1236775477/
 - news | The Hollywood Reporter | 2026-12-13 | Mick Jagger Joins Robert De Niro on ‘SNL’ for Virgin Mary Sketch | https://www.hollywoodreporter.com/tv/tv-news/mick-jagger-robert-de-niro-snl-virgin-mary-sketch-1236775535/
+- news | The Hollywood Reporter | 2026-12-13 | Lee Majors, Star of ‘The Six Million Dollar Man,’ Dies at 87 | https://www.hollywoodreporter.com/tv/tv-news/lee-majors-dead-six-million-dollar-man-fall-guy-1236775554/
 - news | Variety | 2026-12-12 | Here’s Where to Watch Dmitry Bivol vs. Callum Smith Light Heavyweight Titles Boxing Match Live Online | https://variety.com/2026/shopping/news/how-to-watch-bivol-vs-smith-boxing-dazn-live-online-1236969933/
 - news | Variety | 2026-12-12 | Box Office: ‘Zero A.D.: The Birth of Christ’ Lands at No. 1 With $6.28 Million, Overtaking ‘The Hunger Games: Sunrise on the Reaping’ on Friday | https://variety.com/2026/film/box-office/box-office-zero-ad-hunger-games-sunrise-on-the-reaping-1236973111/
 - news | Variety | 2026-12-12 | Cannes Winner ‘The Dreamed Adventure’ Tops Hainan Island Festival as Trine Dyrholm Takes Acting Prize | https://variety.com/2026/film/festivals/cannes-winner-dreamed-adventure-hainan-island-film-festival-1236973133/
@@ -40,3 +41,6 @@
 - news | Variety | 2026-12-13 | ‘SNL’ Host Robert De Niro Bashes Trump: ‘Trump Is Destroying This Country!’ | https://variety.com/2026/tv/news/robert-de-niro-snl-bash-trupm-destroying-this-country-1236973308/
 - news | Variety | 2026-12-13 | Mick Jagger Dons Drag in Shock ‘SNL’ Cameo as the Virgin Mary’s Mother | https://variety.com/2026/tv/news/mick-jagger-virgin-mary-mother-snl-christmas-sketch-1236973313/
 - news | Variety | 2026-12-13 | ‘SNL’ Weekend Update Rips Into Former Israel PM Benjamin Netanyahu | https://variety.com/2026/tv/news/snl-weekend-update-benjamin-netanyahu-mockery-1236973317/
+- news | Variety | 2026-12-13 | ‘Amelie’ Star Audrey Tautou Writing Animated Feature, Eyes Chinese Collaborators | https://variety.com/2026/film/festivals/amelie-star-audrey-tautou-animated-feature-china-1236973362/
+- news | Variety | 2026-12-13 | Jordan Firstman and Guitarricadelafuente on Coming Out as Gay, ‘Club Kid’ Conservative Claims and Queer Cinema’s ‘Monumental Year’ | https://variety.com/2026/film/features/jordan-firstman-guitarricadelafuente-gay-club-kid-conservative-la-bola-negra-1236965954/
+- news | Variety | 2026-12-13 | Lee Majors, ‘Six Million Dollar Man’ Star, Dies at 87 | https://variety.com/2026/tv/news/lee-majors-dead-six-million-dollar-man-1236973375/

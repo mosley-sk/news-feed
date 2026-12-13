@@ -1,4 +1,4 @@
-# science — 2026-12-13 (Tokyo) — 27 items
+# science — 2026-12-13 (Tokyo) — 36 items
 # kind | source | published | title | link
 
 - journal | Nature Communications | 2026-12-12 | Seeing through randomness with topological light | https://www.nature.com/articles/s41467-026-79755-4
@@ -13,6 +13,9 @@
 - journal | Nature Communications | 2026-12-13 | Adult restoration of Shank2 rescues sociability via synaptic phosphoproteomic remodeling and posterior parietal network recovery | https://www.nature.com/articles/s41467-026-79715-y
 - journal | Nature Communications | 2026-12-13 | High-dose HDM exposure promotes type 2 memory B-cell IgG4 production in allergic rhinitis tonsil organoids | https://www.nature.com/articles/s41467-026-79946-z
 - journal | Nature Communications | 2026-12-13 | Graph-based data-driven discovery of interpretable symbolic models for corona-induced noise and radio interference in high-voltage transmission lines | https://www.nature.com/articles/s41467-026-80133-3
+- journal | Nature Communications | 2026-12-13 | Scalable quantum sensing with robust multiparticle plasmonic systems | https://www.nature.com/articles/s41467-026-79931-6
+- journal | Nature Communications | 2026-12-13 | Diversified cropping systems substantially increase staple crop yields with context-dependent benefits: a global meta-analysis | https://www.nature.com/articles/s41467-026-80236-x
+- news | New Scientist | 2026-12-13 | Extraordinary new cat species was mistaken as a stray on Bolivian road | https://www.newscientist.com/article/2598235-see-some-of-the-incredible-species-that-were-new-to-science-in-2026/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | Phys.org | 2026-12-12 | Major freshwater fish lineages emerged near the extinction of nonavian dinosaurs, study suggests | https://phys.org/news/2026-12-major-freshwater-fish-lineages-emerged.html
 - news | Phys.org | 2026-12-12 | Scientists build a river in a campus building to study how waterways evolve | https://phys.org/news/2026-12-scientists-river-campus-waterways-evolve.html
 - news | Phys.org | 2026-12-12 | Ancient human relatives butchered a giant elephant 2.6 million years ago, providing snapshot of hominin behavior | https://phys.org/news/2026-12-ancient-human-butchered-giant-elephant.html
@@ -24,7 +27,13 @@
 - news | Phys.org | 2026-12-12 | New biosensor could save millions of birds and halt the animal-to-human spread of avian influenza | https://phys.org/news/2026-12-biosensor-millions-birds-halt-animal.html
 - news | Phys.org | 2026-12-13 | Doppelgänger frogs reveal separate evolutionary origins | https://phys.org/news/2026-12-doppelgnger-frogs-reveal-evolutionary.html
 - news | Phys.org | 2026-12-13 | Disinformation is delaying climate action. How can universities help fight back? | https://phys.org/news/2026-12-disinformation-delaying-climate-action-universities.html
+- news | Phys.org | 2026-12-13 | El Niño's heavy, wet snow can trigger dangerous avalanches—a snow scientist explains why, with safety tips for skiers | https://phys.org/news/2026-12-el-nio-heavy-trigger-dangerous.html
+- news | Phys.org | 2026-12-13 | An unusual gamma-ray burst challenges the distinction between long and short bursts | https://phys.org/news/2026-12-unusual-gamma-ray-distinction-short.html
 - news | ScienceDaily top science | 2026-12-13 | A forgotten part of the female body may hold clues to infertility and cancer | https://www.sciencedaily.com/releases/2026/12/261212075347.htm
 - news | ScienceDaily top science | 2026-12-13 | Scientists crack nature’s secret recipe for a lifesaving cancer drug | https://www.sciencedaily.com/releases/2026/12/261212075349.htm
 - news | ScienceDaily top science | 2026-12-13 | Creatine may help build muscle and strength even without exercise | https://www.sciencedaily.com/releases/2026/12/261212222006.htm
 - news | ScienceDaily top science | 2026-12-13 | Fossilized vomit reveals the secret lives of Jurassic sea monsters | https://www.sciencedaily.com/releases/2026/12/261213004704.htm
+- news | ScienceDaily top science | 2026-12-13 | Astronomers discover a record-breaking pair of supermassive black holes | https://www.sciencedaily.com/releases/2026/12/261209235644.htm
+- news | ScienceDaily top science | 2026-12-13 | NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars | https://www.sciencedaily.com/releases/2026/12/261212012810.htm
+- news | ScienceDaily top science | 2026-12-13 | Global fossil fuel emissions are finally falling, but there’s a catch | https://www.sciencedaily.com/releases/2026/12/261208005303.htm
+- news | ScienceDaily top science | 2026-12-13 | Time itself may have a tiny flaw that no clock can escape | https://www.sciencedaily.com/releases/2026/12/261212222916.htm

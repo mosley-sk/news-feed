@@ -1,4 +1,4 @@
-# tech — 2026-12-13 (Tokyo) — 64 items
+# tech — 2026-12-13 (Tokyo) — 66 items
 # kind | source | published | title | link
 
 - news | Ars Technica | 2026-12-13 | El Niños can trigger disease outbreaks. Can surveillance get ahead of it? | https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/
@@ -52,6 +52,7 @@
 - news | Techmeme | 2026-12-13 | A look at the increasingly prevalent companies and academic facilities that combine robotics and AI to keep a constant cycle of experiments running (Rachel Brazil/Knowable Magazine) | https://www.techmeme.com/261213/p10#a261213p10
 - news | Techmeme | 2026-12-13 | A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100% (Financial Times) | https://www.techmeme.com/261213/p11#a261213p11
 - news | Techmeme | 2026-12-13 | Harvard's Math 55, dubbed the world's hardest math class and whose alumni include Levent Alpöge, sees record enrollment of 70 students as AI transforms math (Ben Cohen/Wall Street Journal) | https://www.techmeme.com/261213/p12#a261213p12
+- news | Techmeme | 2026-12-13 | Analysis: US PC prices rose 10.5% in the year to November, while Eurozone prices rose 13%+ in the year to October, more than twice the overall inflation rate (Financial Times) | https://www.techmeme.com/261213/p13#a261213p13
 - news | The Register | 2026-12-13 | Voyager 1 resumes talking to engineers after a computer reset | https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115
 - news | The Verge | 2026-12-12 | Why the SpaceX-Tesla merger fell apart | https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart
 - news | The Verge | 2026-12-12 | Boys Noize on his tech obsessions and investing in yourself | https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire
@@ -60,6 +61,7 @@
 - news | The Verge | 2026-12-12 | I tested a bunch of Switch 2 screen protectors, and these are the best | https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte
 - news | The Verge | 2026-12-12 | Researchers derailed AI cyberattacks with video games | https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games
 - news | The Verge | 2026-12-13 | Dune vs. Avengers is a fight for the soul of blockbuster movies | https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend
+- news | The Verge | 2026-12-13 | Why I’m returning the hottest cameras of the year | https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins
 - news | Wired | 2026-12-13 | In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question | https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/
 - news | Wired | 2026-12-13 | Dyson Gifting Sale (2026): Deals on Cordless Vacuums and Hair Tools | https://www.wired.com/story/dyson-holiday-sale-december-2026/
 - news | Wired | 2026-12-13 | I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here | https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/

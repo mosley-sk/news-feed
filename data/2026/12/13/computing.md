@@ -1,4 +1,4 @@
-# computing — 2026-12-13 (Tokyo) — 200 items
+# computing — 2026-12-13 (Tokyo) — 201 items
 # kind | source | published | title | link
 
 - news | INTERNET Watch | 2026-12-10 | Kindle、本の分類に長らく用いられてきたコレクション機能を廃止。新たにタグ機能に移行へ【やじうまWatch】 | https://internet.watch.impress.co.jp/docs/yajiuma/2163489.html
@@ -121,6 +121,7 @@
 - news | Tom's Hardware | 2026-12-13 | Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show | https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits
 - news | Tom's Hardware | 2026-12-13 | Co-founder of China's leading chipmaker says the country is now five or six years behind TSMC | https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment
 - news | Tom's Hardware | 2026-12-13 | China showcases 1,010-drone swarm warfare drill at Airshow China 2026 | https://www.tomshardware.com/tech-industry/drones/china-showcases-1-010-drone-swarm-warfare-drill-at-airshow-china-2026-610-ai-driven-interceptors-use-nets-blasts-and-collisions-to-finish-off-400-uav-assault-with-triple-layer-defense
+- news | Tom's Hardware | 2026-12-13 | Ukrainian dev builds 1:1 Kyiv air defense game in under 25 days using Claude Code | https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually
 - news | gHacks | 2026-12-01 | Amazon Quick Docs, Sheets and Slides Take On Microsoft Office, With Previews From December | https://www.ghacks.net/2026/12/01/amazon-takes-on-microsoft-office-with-ai-native-quick-docs-sheets-and-slides/
 - news | gHacks | 2026-12-01 | Valve Cancels February's Steam Next Fest as New Game Submissions Overwhelm Steam | https://www.ghacks.net/2026/12/01/valve-cancels-februarys-steam-next-fest-as-new-game-submissions-overwhelm-steam/
 - news | gHacks | 2026-12-02 | Raspberry Pi OS Moves to Daily Images and Drops Preinstalled Browsers Over AI-Fueled Exploits | https://www.ghacks.net/2026/12/02/raspberry-pi-os-moves-to-daily-images-and-drops-preinstalled-browsers-over-ai-fueled-exploits/

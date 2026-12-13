@@ -1,4 +1,4 @@
-# culture — 2026-12-13 (Tokyo) — 44 items
+# culture — 2026-12-13 (Tokyo) — 62 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-12 | Crypto casino Stake ended its U.S. operations and partnerships | https://mashable.com/tech/crypto-casino-stake-ends-us-operations-and-influencer-partnerships
@@ -15,6 +15,18 @@
 - news | Mashable | 2026-12-13 | Moon phase today: What the Moon will look like on December 13, 2026 | https://mashable.com/science/moon-phase-today-dec-13-2026
 - news | Mashable | 2026-12-13 | Krillion answers today: One in a Krillion questions, answers for Dec. 13, 2026 | https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-13-2026
 - news | Mashable | 2026-12-13 | How to watch Titans vs. Lions in the NFL online for free | https://mashable.com/entertainment/titans-lions-nfl-2026-live-stream-for-free
+- news | Mashable | 2026-12-13 | Cyber Monday 2.0: Get 10TB of Drime cloud storage for $359.97 | https://mashable.com/tech/dec-13-drime-secure-cloud-storage-lifetime-subscription-advanced-plan-10tb
+- news | Mashable | 2026-12-13 | Get ChatGPT, Claude, and Gemini for life in one place for just $60 — today only | https://mashable.com/tech/dec-13-chatplayground-ai-unlimited-plan-lifetime-subscriptions
+- news | Mashable | 2026-12-13 | How to watch Chiefs vs. Bengals in the NFL online for free | https://mashable.com/entertainment/chiefs-bengals-nfl-2026-live-stream-for-free
+- news | Mashable | 2026-12-13 | How to watch Broncos vs. Jets in the NFL online for free | https://mashable.com/entertainment/broncos-jets-2026-nfl-live-stream-for-free
+- news | Mashable | 2026-12-13 | Taylor Swifts biggest Reddit snark community is facing backlash. Heres why. | https://mashable.com/life/taylor-swift-reddit-snark-commmunity-ban
+- news | Mashable | 2026-12-13 | Cyber Monday 2.0: Last day to get Microsoft Visio 2021 for Windows for $12.97 | https://mashable.com/tech/dec-13-microsoft-visio-2021-professional-lifetime-license-for-windows
+- news | Mashable | 2026-12-13 | How to watch Giants vs. Seahawks in the NFL online for free | https://mashable.com/entertainment/giants-seahawks-2026-nfl-live-stream-for-free
+- news | Mashable | 2026-12-13 | How to watch Chargers vs. Raiders in the NFL online for free | https://mashable.com/entertainment/chargers-raiders-nfl-2026-live-stream-for-free
+- news | Mashable | 2026-12-13 | How to watch Buccaneers vs. Ravens in the NFL online for free | https://mashable.com/entertainment/buccaneers-ravens-nfl-2026-live-stream-for-free
+- news | Mashable | 2026-12-13 | AdultFriendFinder vs. Pure: Which hookup option is best for privacy and anonymity? | https://mashable.com/life/adultfriendfinder-vs-pure-which-service-is-best-for-privacy-and-anonymity
+- news | Mashable | 2026-12-13 | Amazon finally made a tablet to compete with iPads: Amazon Alexa Tablet 12 Pro honest review | https://mashable.com/tech/amazon-alexa-tablet-12-pro-review
+- news | Mashable | 2026-12-13 | Google’s Android app ultimatum: Everything changes in 2027 (or else) | https://mashable.com/tech/googles-android-app-ultimatum-everything-changes-in-2027
 - news | Polygon | 2026-12-12 | High Stakes 'Pokémon' Card Burglary Sounds Straight Out Of 'GTA 6' | https://www.polygon.com/pokemon-tcg-anaheim-car-chase-burglary-aerial-video-upc-30th/
 - news | Polygon | 2026-12-12 | Fortnite Officially Reveals Big Plans for the Future | https://www.polygon.com/fortnite-future-plans-wonk-style-ui-overhaul-2027/
 - news | Polygon | 2026-12-12 | Fortnite Officially Reveals Winterfest 2026 with 2-Minute Trailer | https://www.polygon.com/fortnite-winterfest-2026-reveal-trailer/
@@ -31,6 +43,8 @@
 - news | Polygon | 2026-12-13 | 5 Sci-Fi Sequels That Are 10/10 Masterpieces | https://www.polygon.com/best-sci-fi-movie-sequels-perfect-masterpieces/
 - news | Polygon | 2026-12-13 | 38 Years Later, Calvin and Hobbes’ Funniest Running Joke About Bedtime Still Holds Up | https://www.polygon.com/calvin-hobbes-hamster-huey/
 - news | Polygon | 2026-12-13 | 68 Years Later, Peanuts’ Most Mysterious Character Is Finally Making Her Official Debut — But There's a Catch | https://www.polygon.com/charlie-brown-pencil-pal-history-peanuts-snoopy-unleashed/
+- news | Polygon | 2026-12-13 | Bruce Willis’ 118-Minute Time-Travel Thriller Is One of the Best Sci-Fi Movies on Netflix | https://www.polygon.com/looper-sci-fi-thriller-bruce-willis-netflix/
+- news | Polygon | 2026-12-13 | ‘Dead in a Ditch’: Vic Michaelis Already Knows How Very Important People Will End | https://www.polygon.com/dropout-very-important-people-season-4-vic-michaeli-interview/
 - news | Rolling Stone | 2026-12-12 | ‘Ink’ Takes Us Back to the Beginning of the End | https://www.rollingstone.com/tv-movies/tv-movie-reviews/ink-review-danny-boyle-1235616890/
 - news | Rolling Stone | 2026-12-12 | Army–Navy Livestream: How to Watch the College Football Game Free | https://www.rollingstone.com/tv-movies/tv-movie-news/watch-army-navy-football-game-online-free-livestream-1235674785/
 - news | Rolling Stone | 2026-12-12 | Al Leong, Actor Who Played Henchman in ‘Die Hard’ and ‘Lethal Weapon,’ Dead at 74 | https://www.rollingstone.com/tv-movies/tv-movie-news/al-leong-actor-henchman-die-hard-lethal-weapon-dead-obit-1235675139/
@@ -45,3 +59,7 @@
 - news | Rolling Stone | 2026-12-13 | ‘SNL’: Talk Show Host Robert De Niro Keeps Talk to a Minimum | https://www.rollingstone.com/tv-movies/tv-movie-news/snl-talk-show-host-robert-de-niro-keeps-talk-minimum-1235675137/
 - news | Rolling Stone | 2026-12-13 | ‘SNL’: Drag-Dressing Mick Jagger and Husband Robert De Niro Visit Grandson Jesus | https://www.rollingstone.com/tv-movies/tv-movie-news/snl-mick-jagger-robert-de-niro-check-in-grandson-jesus-1235675261/
 - news | Rolling Stone | 2026-12-13 | ‘SNL’: Watch Slayyyter Perform ‘Brand New Chanel$,’ ‘Crank’ | https://www.rollingstone.com/music/music-news/snl-watch-slayyyter-performs-brand-new-chanel-crank-1235675126/
+- news | Rolling Stone | 2026-12-13 | Jingle Ball 2026: All the Action Onstage and Backstage | https://www.rollingstone.com/music/music-pictures/jingle-ball-2026-all-the-action-onstage-and-backstage-1235675037/
+- news | Rolling Stone | 2026-12-13 | The Best Music Books of 2026 | https://www.rollingstone.com/music/music-lists/best-music-books-of-2026-1235672154/
+- news | Rolling Stone | 2026-12-13 | The ‘Jerry Maguire’ Journal | https://www.rollingstone.com/tv-movies/tv-movie-features/jerry-maguire-cameron-crowe-journal-1235669527/
+- news | Rolling Stone | 2026-12-13 | Gerry Roslie, Frontman for Pioneering Garage Band the Sonics, Dead at 82 | https://www.rollingstone.com/music/music-news/gerry-roslie-frontman-garage-band-the-sonics-dead-obituary-1235675281/

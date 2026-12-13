@@ -1,10 +1,10 @@
 # Candidates — 2026-12-13 (Tokyo) — last 24h
-# 589 items collected, 585 after mutes, 518 distinct stories; top stories per section below.
+# 649 items collected, 643 after mutes, 565 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (161 stories)
+## world (170 stories)
 - 6.0 | news | 3 sources: Al Jazeera; France 24; BBC World | 2026-12-12 | What we know: The Serbian factory blast devastating an entire town | https://www.france24.com/en/europe/20261212-what-we-know-the-serbian-factory-blast-devastating-an-entire-town
   > A massive blast in a southwest suburb of Serbia's capital Belgrade rocked an explosives factory on Saturday, devastating a nearby small town. A preliminary report puts the death toll at 11 and the number of injured at more than 1,600, while authorities have ordered the evacuation of the town. Officials have not ruled out sabotage as a potential cause.
   also: https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications?traffic_source=rss https://www.france24.com/en/tv-shows/spotlight/20261212-accident-or-sabotage-serbia-s-factory-disaster
@@ -32,12 +32,13 @@
 - 4.0 | news | 3 sources: Al Jazeera; Japan Today; CNBC Top News | 2026-12-12 | Trump signs bill to avert government shutdown | https://japantoday.com/category/world/trump-signs-bill-to-avert-government-shutdown
   > U.S. President Donald Trump has signed a measure to ‌head off a damaging government shutdown, the White House said on Saturday. The US Senate voted 82-14 on…
   also: https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html
+- 4.0 | news | 3 sources: New York Times World; Al Jazeera; France 24 | 2026-12-13 | Serbia: Death toll from factory blast rises to 13 | https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13
+  > Three days of national mourning begin in Serbia this Sunday following massive explosions at an explosives factory near Belgrade, which have killed more than a…
+  also: https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss
 - 4.0 | news | 1 sources: NPR World | 2026-12-13 | Deported to a country she has no ties to, a longtime U.S. worker waits in limbo | https://www.npr.org/2026/12/13/nx-s1-6065814/deported-to-a-country-she-has-no-ties-to-a-longtime-u-s-worker-waits-in-limbo
   > The Supreme Court heard arguments on third-country removals on Dec 9. One of those deported was a nursing assistant with a work permit, who was picked up at…
 - 3.0 | news | 1 sources: New York Times World | 2026-12-12 | A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul. | https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html
   > Neiry, a Moscow neuroscience firm, claims its neural implants turn the birds into remote-controlled photography drones. Scientists are skeptical that the…
-- 3.0 | news | 1 sources: Al Jazeera | 2026-12-12 | ‘It is not getting better’: Poverty rises again in Milei’s Argentina | https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina?traffic_source=rss
-  > Inflation has fallen, but poverty is increasing with less than a year until Argentine elections.
 
 ## japan (59 stories)
 - 4.0 | news | 1 sources: Nikkei Asia |  | BOJ and Japan banks race to catch up on tokenized deposits | https://asia.nikkei.com/business/finance/boj-and-japan-banks-race-to-catch-up-on-tokenized-deposits
@@ -57,11 +58,11 @@
 - 2.5 | news | 2 sources: Japan Today; The Japan Times | 2026-12-12 | Mao Shimada captures gold at Grand Prix Final as Japan sweeps podium | https://www.japantimes.co.jp/sports/2026/12/13/more-sports/shimada-wins-grand-prix-final/
   > Expectations had been high for the four-time junior world champion, skating in her first senior Grand Prix Final, and she rose to the occasion — closing out…
   also: https://japantoday.com/category/sports/teen-skater-mao-shimada-dazzles-to-win-grand-prix-final-as-japan-sweeps-podium
-- 2.5 | news | 2 sources: The Japan Times; Al Jazeera | 2026-12-13 | Vance tells U.S. executives at G20 ‘era of globalism is over’ | https://www.japantimes.co.jp/news/2026/12/13/world/politics/vance-us-executives-g20-globalism/
-  > Vance warned corporate leaders that sending jobs and factories oversees was no longer celebrated as "efficiency" and was instead a liability.
-  also: https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over?traffic_source=rss
+- 2.5 | news | 2 sources: The Japan Times; CNBC Top News | 2026-12-13 | Trump, on eve of G20 summit, urges Zelenskyy to agree to peace deal | https://www.cnbc.com/2026/12/13/trump-on-eve-of-g20-summit-urges-zelenskyy-to-agree-to-peace-deal.html
+  > In a post on X, Zelenskyy wrote that he had a 50-minute conversation with Trump and had accepted holiday ceasefires proposed by the U.S. president.
+  also: https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-g20-zelenskyy-peace-deal/
 
-## markets (20 stories)
+## markets (28 stories)
 - 4.0 | news | 1 sources: CNBC Top News | 2026-12-12 | Vance tells Fortune 100 CEOs that Trump 'won the argument' on immigration | https://www.cnbc.com/2026/12/12/trump-vance-g20-leaders-summit.html
   > Vance also used the speech to rail against socialism and Democrats calling for higher taxes on wealthier Americans to boost the social safety net.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-12 | AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling | https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html
@@ -70,20 +71,20 @@
   > Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.
 - 3.0 | news | 1 sources: WSJ Markets | 2026-12-13 | Markets Are Freaking Out—and That’s Fine With Kevin Warsh | https://www.wsj.com/finance/stocks/markets-are-freaking-outand-thats-fine-with-kevin-warsh-4af86bf2?mod=rss_markets_main
   > There are good reasons for the Fed to stay calm when tech stocks plunge.
+- 3.0 | news | 1 sources: CNBC Top News | 2026-12-13 | Real estate stocks are outperforming the S&P 500. These are Morgan Stanley's top picks | https://www.cnbc.com/2026/12/13/morgan-stanley-top-reit-plays.html
+  > Morgan Stanley sees more upside ahead for these real estate investment trusts.
+- 3.0 | news | 1 sources: CNBC Top News | 2026-12-13 | Using AI can change the way you think, says neuroscientist: ‘You should be in control of what your brain is doing’ | https://www.cnbc.com/make-it/2026/12/13/ai-chatbots-brain-creativity.html
+  > What exactly happens in your brain when you ask "Chat" for help, even with simple tasks like what to wear? Cognitive neuroscientist Adam Green has some answers.
+- 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-13 | Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening. | https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories
+  > Financial markets are flashing several warning signs about the U.S. economy’s resilience.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-12 | The sell-off in these stocks may have gone too far after market’s steep pullback | https://www.cnbc.com/2026/12/12/the-sell-off-in-these-stocks-may-have-gone-too-far.html
   > The S&P 500 finished Friday in the green despite a negative week. Some stocks may be poised for rebounds after all the selling.
 - 1.0 | news | 1 sources: CNBC Top News | 2026-12-12 | Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all | https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html
   > The outage of Principal Financial Group has locked customers out of their accounts and has led to more questions about what safeguards the industry is missing.
 - 1.0 | news | 1 sources: CNBC Top News | 2026-12-12 | New Medicaid work rules arrive in 2027. Here's who is affected and who may be exempt | https://www.cnbc.com/2026/12/12/new-medicaid-work-rules-arrive-in-2027-whos-affected-who-may-be-exempt-.html
   > President Donald Trump's One Big Beautiful Bill Act added new work requirements for Medicaid.
-- 1.0 | news | 1 sources: CNBC Finance | 2026-12-12 | 'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility | https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html
-  > High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.
-- 1.0 | news | 1 sources: CNBC Top News | 2026-12-12 | Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit | https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html
-  > President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.
-- 1.0 | news | 1 sources: CNBC Top News | 2026-12-12 | Social Security Administration cuts off some computer connections from states amid cyberattacks | https://www.cnbc.com/2026/12/12/social-security-cuts-off-some-state-connections-amid-cyberattacks.html
-  > The decision could make it harder for some people who are out of work — especially those making new claims — to get unemployment benefits.
 
-## tech (57 stories)
+## tech (59 stories)
 - 6.0 | blog | 1 sources: Simon Willison | 2026-12-12 | datasette-auth-atproto 0.1 | https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/
   > Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to…
   also: https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/
@@ -115,17 +116,20 @@
 - 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-12 | OpenAI's proof of the Extended Riemann Hypothesis passes lean checks | https://math.mit.edu/~drew/erh/
   > Article URL: https://math.mit.edu/~drew/erh/ Comments URL: https://news.ycombinator.com/item?id=50870672 Points: 219 # Comments: 130
 
-## science (41 stories)
+## science (49 stories)
+- 5.5 | journal | 1 sources: Nature Communications | 2026-12-13 | Scalable quantum sensing with robust multiparticle plasmonic systems | https://www.nature.com/articles/s41467-026-79931-6
+  > Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-79931-6 The authors show that quantum signals in plasmonic surface waves reveal hydrogen undetectable by classical sensing, enabling detection over 100 times faster despite noise and loss, establishing a scalable platform for multiparticle plasmonic sensing.
 - 4.5 | journal | 1 sources: Nature Communications | 2026-12-13 | Adult restoration of Shank2 rescues sociability via synaptic phosphoproteomic remodeling and posterior parietal network recovery | https://www.nature.com/articles/s41467-026-79715-y
   > Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-79715-y Yeo et al. show that restoring the autism-linked gene Shank2 in adult male mice rescues social behavior, accompanied by recovery of synaptic protein phosphorylation and brain-wide functional connectivity.
 - 3.0 | news | 1 sources: Phys.org | 2026-12-12 | Pikas could disappear from Rocky Mountain National Park this century | https://phys.org/news/2026-12-pikas-rocky-mountain-national-century.html
   > High in the Colorado Rockies, a population of American pikas appears to be aging even faster than America's human population. The ratio of juvenile to adult pikas dropped from almost 3 to 1 to less than 1 to 2 in just 40 years—from 1981 to 2020—in a long-studied population on Niwot Ridge in Boulder County, Colorado.
+- 3.0 | news | 1 sources: ScienceDaily top science | 2026-12-13 | NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars | https://www.sciencedaily.com/releases/2026/12/261212012810.htm
+  > NASA’s Roman Space Telescope has captured an unprecedented view of more than 10 million stars in a neighboring galaxy, revealing a dynamic landscape of stellar activity. By tracking stars that rhythmically brighten and dim, Roman could help astronomers measure the universe with greater precision and unlock secrets of its early history.
+  also: https://www.sciencedaily.com/releases/2026/12/261212012807.htm
 - 3.0 | news | 1 sources: ScienceDaily top science | 2026-12-12 | NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision | https://www.sciencedaily.com/releases/2026/12/261212012815.htm
   > NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole. Captured in just nine hours, the unprecedented image allows astronomers to reconstruct billions of years of cosmic history.
-- 3.0 | news | 1 sources: ScienceDaily top science | 2026-12-12 | NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image | https://www.sciencedaily.com/releases/2026/12/261212012807.htm
-  > NASA’s Roman Space Telescope has captured an extraordinary billion-pixel panorama of the Carina Nebula Complex, revealing more than 2 million stars in unprecedented cosmic detail. Accomplished in just nine hours, the remarkable feat offers a glimpse of how Roman could revolutionize our understanding of the lives and deaths of stars.
 - 3.0 | news | 1 sources: Phys.org | 2026-12-12 | This autonomous hovering robot could explore lunar lava tubes | https://phys.org/news/2026-12-autonomous-robot-explore-lunar-lava.html
-  > Lava tubes could be the key to exploring the moon, and maybe Mars, too. They're natural, ready-made subsurface shelters that could be turned into habitable places, even laboratories, with some work. But they need more thorough exploration before we can know that for sure.
+  > Lava tubes could be the key to exploring the moon, and maybe Mars, too. They're natural, ready-made subsurface shelters that could be turned into habitable…
 - 2.5 | journal | 1 sources: Nature Communications | 2026-12-12 | Seeing through randomness with topological light | https://www.nature.com/articles/s41467-026-79755-4
   > Nature Communications, Published online: 12 December 2026; doi:10.1038/s41467-026-79755-4 Researchers show that optical topologies can transmit information…
   also: https://www.nature.com/articles/s41467-026-79583-6
@@ -135,8 +139,6 @@
   > Nature Communications, Published online: 12 December 2026; doi:10.1038/s41467-026-79960-1 Existing carbon- and metal-based nanomaterials can improve plant…
 - 2.5 | journal | 1 sources: Nature Communications | 2026-12-12 | Transient and persistent ensemble encoding of eating behaviors by central amygdala PKC-δ neurons in female mice | https://www.nature.com/articles/s41467-026-80279-0
   > Nature Communications, Published online: 12 December 2026; doi:10.1038/s41467-026-80279-0 Central Amygdala PKC-δ neurons were previously thought to act…
-- 2.5 | journal | 1 sources: Nature Communications | 2026-12-13 | Intermittent parathyroid hormone employs autonomous and non-autonomous mechanisms to drive osteogenesis from Ebf3-expressing skeletal progenitors | https://www.nature.com/articles/s41467-026-79870-2
-  > Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-79870-2 Intermittent parathyroid hormone administration promotes bone…
 
 ## biology (10 stories)
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-12 | The catechol structure of catecholamines rescues memory and synaptic function by reducing amyloid burden in an Alzheimer's disease mouse model | https://www.biorxiv.org/content/10.64898/2026.12.08.772097v1?rss=1
@@ -152,24 +154,24 @@
 - 1.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-12 | Computational modelling reveals differential engagement of arterial wall constituents between different ex vivo biomechanical testing setups | https://www.biorxiv.org/content/10.64898/2026.12.10.772928v1?rss=1
   > Arterial stiffness is a fundamental marker of vascular ageing. Ex vivo testing more thoroughly characterises the non-linear, anisotropic, viscoelastic…
 
-## health (22 stories)
+## health (24 stories)
 - 3.0 | news | 1 sources: STAT News | 2026-12-12 | STAT+: Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results | https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss
   > A one-time therapy from Beam Therapeutics that uses CRISPR gene editing eliminated episodes of severe pain in people with sickle cell disease in a key study.
 - 3.0 | news | 1 sources: Medical Xpress | 2026-12-12 | Short-course immunotherapy eliminates detectable multiple myeloma in 92% of patients in clinical trial | https://medicalxpress.com/news/2026-12-short-immunotherapy-multiple-myeloma-patients.html
   > A short course of immunotherapy eliminated detectable residual cancer in 92% of patients with multiple myeloma in a phase 2 clinical trial led by researchers at Sylvester Comprehensive Cancer Center at the University of Miami Miller School of Medicine. All 10 patients who reached the one-year follow-up milestone remained negative for minimal residual disease (MRD), offering early evidence that…
   also: https://medicalxpress.com/news/2026-12-agent-orange-exposure-linked-higher.html
+- 3.0 | news | 1 sources: Medical Xpress | 2026-12-13 | Disrupt, then rewire: How electroconvulsive therapy may support the brain's reorganization | https://medicalxpress.com/news/2026-12-disrupt-rewire-electroconvulsive-therapy-brain.html
+  > Electroconvulsive therapy (ECT) is among the most effective treatments for severe depression that does not respond to antidepressant medications or other treatment options. During ECT, the brains of patients under anesthesia are electrically stimulated to induce a brief seizure.
 - 3.0 | news | 1 sources: Medical Xpress | 2026-12-12 | Tiny vesicles may help Alzheimer's-linked tau clumps form, not just carry them | https://medicalxpress.com/news/2026-12-tiny-vesicles-alzheimer-linked-tau.html
   > Alzheimer's disease (AD) is a neurodegenerative condition that causes progressive memory loss and a decline in mental functions. This condition has been linked with the gradual and abnormal accumulation of tau aggregates. Tau is a protein that typically helps to stabilize microtubules, hollow tubes that help to maintain the shape of cells. In AD, however, this protein can aggregate, forming…
 - 3.0 | news | 1 sources: Medical Xpress | 2026-12-12 | Florida's dengue outbreak is waning, but experts worry the disease could be taking root | https://medicalxpress.com/news/2026-12-florida-dengue-outbreak-waning-experts.html
   > Florida's record-setting dengue outbreak seems to be winding down, but disease investigators see worrying signs that the virus may be turning from an occasional imported threat into a recurring local one.
 - 3.0 | news | 1 sources: ScienceDaily top health | 2026-12-12 | Scientists discover a way to rebuild aging bones and slow bone loss | https://www.sciencedaily.com/releases/2026/12/261209235639.htm
-  > A promising experimental compound helped rebuild and strengthen aging bones in elderly mice while simultaneously slowing bone loss and reversing some signs of cellular aging. The discovery could lead to a new generation of osteoporosis treatments that restore the body's natural ability to build bone.
+  > A promising experimental compound helped rebuild and strengthen aging bones in elderly mice while simultaneously slowing bone loss and reversing some signs of…
 - 2.5 | journal | 1 sources: Nature Medicine | 2026-12-12 | Author Correction: GPT-4 assistance for improvement of physician performance on patient care tasks: a randomized controlled trial | https://www.nature.com/articles/s41591-026-04848-y
   > Nature Medicine, Published online: 12 December 2026; doi:10.1038/s41591-026-04848-y Author Correction: GPT-4 assistance for improvement of physician…
 - 2.5 | journal | 1 sources: Nature Medicine | 2026-12-12 | Author Correction: Liver metastasis restrains immunotherapy efficacy via macrophage-mediated T cell elimination | https://www.nature.com/articles/s41591-026-04847-z
   > Nature Medicine, Published online: 12 December 2026; doi:10.1038/s41591-026-04847-z Author Correction: Liver metastasis restrains immunotherapy efficacy via…
-- 1.0 | news | 1 sources: Medical Xpress | 2026-12-12 | Study finds genetic deletion linked to gallstone disease | https://medicalxpress.com/news/2026-12-genetic-deletion-linked-gallstone-disease.html
-  > Researchers from UCLA Health have uncovered new genetic clues that may explain how gallstone disease develops. In a new study published in the Journal of…
 
 ## energy (3 stories)
 - 1.0 | news | 1 sources: Electrek | 2026-12-12 | Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks | https://electrek.co/2026/12/12/ferquiastur-goes-green-with-30-new-1142-hp-iveco-electric-semi-trucks/
@@ -179,17 +181,19 @@
 - 1.0 | news | 1 sources: Electrek | 2026-12-12 | This Windrose electric semi drove 206,760 miles – and that’s just THIS YEAR | https://electrek.co/2026/12/12/this-windrose-electric-semi-drove-206760-miles-and-thats-just-this-year/
   > Three hundred and thirty-two thousand, seven hundred and forty-nine. That’s how many kilometers this Windrose E700 drove in 272 days of operation over the last twelve months. That works out to 206,760 miles at 1,223 km (760 miles) per trip, or more than eight full trips around the Earth … and it’s still rolling. more…
 
-## space (4 stories)
+## space (6 stories)
+- 3.0 | news | 1 sources: Space.com | 2026-12-13 | 'Mars Attacks!' at 30: Why Tim Burton's box-office bomb is actually a blast | https://www.space.com/entertainment/space-movies-shows/mars-attacks-at-30-why-tim-burtons-box-office-bomb-is-actually-a-blast
+  > An A-list cast, cutting-edge effects, and the end of the world as we know it? What could possibly go wrong?
 - 3.0 | news | 1 sources: Space.com | 2026-12-12 | Watch an exclusive clip from NOVA's new Vera C. Rubin Telescope special, 'Universe in Motion' (video) | https://www.space.com/astronomy/watch-an-exclusive-clip-from-novas-new-vera-c-rubin-telescope-special-universe-in-motion-video
   > 'You really feel your place in the universe. How small of a speck we are in the universe.'
 - 1.0 | news | 1 sources: Space.com | 2026-12-12 | Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14? | https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14
   > Cloud cover and bitterly cold temperatures could hamper Geminid meteor shower viewing this weekend. Here's where the best conditions are expected across the U.S.
+- 1.0 | news | 1 sources: Space.com | 2026-12-13 | A distant star's dusty disk may hold a portrait of our solar system as a baby | https://www.space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby
+  > Simulations suggest that PDS 70, a young star 370 light-years away, may offer a glimpse of what our solar system looked like as its planets formed.
 - 1.0 | news | 1 sources: Space.com | 2026-12-12 | On this day in space! Dec. 12, 1967: NASA preps Pioneer 8 spacecraft to launch on a mission to study the sun | https://www.space.com/space-exploration/on-this-day-in-space-december-12-2026
   > On Dec. 12, 1967, NASA was counting down to launch the Pioneer 8 spacecraft on a mission to study the sun. Liftoff occurred on Dec. 13. Here's why it mattered.
-- 1.0 | news | 1 sources: Space.com | 2026-12-12 | The Geminid meteor shower peaks Dec. 13-14 with up to 150 meteors per hour: Here's how to see it | https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-peaks-dec-13-14-with-up-to-150-meteors-per-hour-heres-how-to-see-it
-  > One of the best meteor showers of the year is here.
 
-## music (46 stories)
+## music (48 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-12 | Lemus al-fx-quad2 | https://www.kvraudio.com/product/al-fx-quad2-by-lemus?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42218
   > Here's how close we got: The firmware is the real one - the 2.01 EPROM runs from reset on an emulated 80C31 (MAME's MCS-51 core). The panel, the display with its routing diagram, MIDI, the battery RAM, the service manual's self-test and its reinitialization all work because the firmware drives them. The effects chip is decoded - Alesis's DSP1 has no public documentation, so we worked out its…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-12 | TripperMusic WaveFreezer: Spectral Freeze Synth | https://www.kvraudio.com/product/wavefreezer-spectral-freeze-synth-by-trippermusic?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42204
@@ -216,7 +220,7 @@
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-12 | Larry Taylor MIDICCFilter | https://www.kvraudio.com/product/midiccfilter-by-larry-taylor?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42217
   > MIDICCFilter is a MIDI effect audio unit that filters incoming MIDI control messages and passes most of the remaining MIDI data through unchanged. System…
 
-## culture (60 stories)
+## culture (71 stories)
 - 3.0 | news | 1 sources: Polygon | 2026-12-12 | Mortal Kombat’s Johnny Cage Was Inspired by an ’80s Action Movie You Can Watch for Free | https://www.polygon.com/bloodsport-jean-claude-van-damme-80s-action-movie-free-streaming/
   > Bloodsport is streaming free on Pluto TV. Revisit the gloriously ridiculous '80s action movie that made Jean-Claude Van Damme a star.
 - 3.0 | news | 1 sources: Mashable | 2026-12-12 | OpenAI releases GPT-6.3 Astra | https://mashable.com/tech/openai-releases-gpt-6-3-astra
@@ -225,14 +229,13 @@
   > "To quote Nvidia's HR department: We've got to talk about Jensen Huang again," Colin Jost jokes
 - 3.0 | news | 1 sources: Mashable | 2026-12-13 | Moon phase today: What the Moon will look like on December 13, 2026 | https://mashable.com/science/moon-phase-today-dec-13-2026
   > See the Moon phase expected for December 13, 2026 as well as when the next Full Moon is expected.
+- 3.0 | news | 1 sources: Mashable | 2026-12-13 | Get ChatGPT, Claude, and Gemini for life in one place for just $60 — today only | https://mashable.com/tech/dec-13-chatplayground-ai-unlimited-plan-lifetime-subscriptions
+  > Get lifetime ChatPlayground AI Unlimited for $59.97 (reg. $619) through Dec. 13 during Cyber Monday 2.0.
 - 2.5 | news | 2 sources: Rolling Stone; The Hollywood Reporter | 2026-12-12 | Al Leong, Martial Artist and Bad Guy in ‘Die Hard,’ ‘Lethal Weapon’ and More, Dies at 74 | https://www.hollywoodreporter.com/movies/movie-news/al-leong-dead-die-hard-lethal-weapon-martial-artist-1236775363/
-  > He wielded a hatchet in ‘Big Trouble in Little China,’ portrayed Genghis Khan in ‘Bill & Ted’s Excellent Adventure’ and succumbed to Brandon Lee in ‘Rapid Fire.’
+  > He wielded a hatchet in ‘Big Trouble in Little China,’ portrayed Genghis Khan in ‘Bill & Ted’s Excellent Adventure’ and succumbed to Brandon Lee in ‘Rapid…
   also: https://www.rollingstone.com/tv-movies/tv-movie-news/al-leong-actor-henchman-die-hard-lethal-weapon-dead-obit-1235675139/
-- 2.5 | news | 2 sources: Rolling Stone; The Hollywood Reporter | 2026-12-12 | Where to Watch the 2026 Army-Navy Game Online | https://www.hollywoodreporter.com/tv/tv-news/watch-army-navy-game-2026-free-college-football-livestreams-1236775248/
-  > The 127th annual Navy Midshipmen vs. Army Black Knights football game is set for Saturday, Dec. 12, at MetLife Stadium in East Rutherford, New Jersey.
-  also: https://www.rollingstone.com/tv-movies/tv-movie-news/watch-army-navy-football-game-online-free-livestream-1235674785/
 
-## film (35 stories)
+## film (38 stories)
 - 3.0 | news | 1 sources: The Hollywood Reporter | 2026-12-12 | The Year ‘Alien’ Made Oscar Horror History | https://www.hollywoodreporter.com/movies/movie-news/alien-oscar-history-flashback-1236775211/
   > H.R. Giger’s fusion of organic forms and industrial machinery helped define Ridley Scott’s film and earn it the highest VFX honor.
 - 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-12 | James Cameron Denies ‘Bad Blood’ With Disney After Inking Skydance Deal and Says He’ll Continue the ‘Avatar’ Saga ‘When the Time is Right’ | https://variety.com/2026/film/news/james-cameron-disney-bad-blood-claim-skydance-deal-avatar-1236973187/
@@ -244,5 +247,6 @@
 - 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-13 | Mick Jagger Dons Drag in Shock ‘SNL’ Cameo as the Virgin Mary’s Mother | https://variety.com/2026/tv/news/mick-jagger-virgin-mary-mother-snl-christmas-sketch-1236973313/
   > Mick Jagger made a special appearance (in drag) on this week’s “Saturday Night Live,” playing none other than the mother of the Virgin Mary. Jagger and this week’s host, Robert De Niro, played Mary’s parents, who come to visit Mary (Ashley Padilla) and Joseph (Mikey Day) in the manger after the birth of Jesus. Needless […]
   also: https://www.hollywoodreporter.com/tv/tv-news/mick-jagger-robert-de-niro-snl-virgin-mary-sketch-1236775535/ https://www.hollywoodreporter.com/tv/tv-news/robert-de-niro-snl-method-acting-monologue-slayyyter-1236775477/
-- 1.0 | news | 1 sources: Variety | 2026-12-12 | David Fincher Has Become the AI Whipping Boy. But Is ‘Cliff Booth’ Just a Scapegoat for People’s Fears? | https://variety.com/2026/film/columns/david-fincher-is-now-the-ai-whipping-boy-1236969993/
-  > A few weeks ago, I took a test drive in a Tesla that had Full Self-Driving capabilities. My family was with me, and for half an hour we navigated the intricate streets of downtown Manhattan…with the car doing all the driving. It’s not like I hadn’t heard of this technology. But actually experiencing it — seeing […]
+- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-13 | Lee Majors, ‘Six Million Dollar Man’ Star, Dies at 87 | https://variety.com/2026/tv/news/lee-majors-dead-six-million-dollar-man-1236973375/
+  > Lee Majors, who starred in TV phenomenon “The Six Million Dollar Man” as well other series including “The Fall Guy” and, early on, “The Big Valley,” has died. He was 87. Faith Majors, his wife, confirmed his death in a statement to Variety. “It is with great sadness that I share that my beloved husband, […]
+  also: https://www.hollywoodreporter.com/tv/tv-news/lee-majors-dead-six-million-dollar-man-fall-guy-1236775554/

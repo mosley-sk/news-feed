@@ -1,4 +1,4 @@
-# markets — 2026-12-13 (Tokyo) — 20 items
+# markets — 2026-12-13 (Tokyo) — 29 items
 # kind | source | published | title | link
 
 - news | CNBC Finance | 2026-12-12 | 'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility | https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html
@@ -15,7 +15,16 @@
 - news | CNBC Top News | 2026-12-13 | Auto industry slump gives booming defense sector a hiring boost | https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html
 - news | CNBC Top News | 2026-12-13 | Canada clinches India trade deal with farm tariff concessions, investment pledges | https://www.cnbc.com/2026/12/13/canada-clinches-india-trade-deal-with-farm-tariff-concessions.html
 - news | CNBC Top News | 2026-12-13 | AstraZeneca nears deal to buy obesity drugmaker Rhythm for $10 billion, FT reports | https://www.cnbc.com/2026/12/13/astrazeneca-nears-deal-to-buy-obesity-drugmaker-for-10-billion-ft.html
+- news | CNBC Top News | 2026-12-13 | Trump, on eve of G20 summit, urges Zelenskyy to agree to peace deal | https://www.cnbc.com/2026/12/13/trump-on-eve-of-g20-summit-urges-zelenskyy-to-agree-to-peace-deal.html
 - news | CNBC Top News | 2026-12-13 | Republicans win 2 Louisiana runoffs, the last House contests of the midterms | https://www.cnbc.com/2026/12/13/republicans-louisiana-runoffs-midterms.html
+- news | CNBC Top News | 2026-12-13 | Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows | https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html
+- news | CNBC Top News | 2026-12-13 | AI is changing how shoppers find gifts this holiday season | https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html
+- news | CNBC Top News | 2026-12-13 | Using AI can change the way you think, says neuroscientist: ‘You should be in control of what your brain is doing’ | https://www.cnbc.com/make-it/2026/12/13/ai-chatbots-brain-creativity.html
+- news | CNBC Top News | 2026-12-13 | Real estate stocks are outperforming the S&P 500. These are Morgan Stanley's top picks | https://www.cnbc.com/2026/12/13/morgan-stanley-top-reit-plays.html
+- news | CNBC Top News | 2026-12-13 | A surprising boost: How receivables factoring helped turn Celestica’s cash flow positive | https://www.cnbc.com/2026/12/13/celestica-cash-flow-receivables.html
+- news | CNBC Top News | 2026-12-13 | Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market | https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html
+- news | CNBC Top News | 2026-12-13 | Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz | https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html
+- news | MarketWatch Top Stories | 2026-12-13 | Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening. | https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-13 | Value Stocks Are Outperforming High-Growth Firms by Widest Margin Since 2000 | https://www.wsj.com/finance/stocks/value-stocks-are-outperforming-high-growth-firms-by-widest-margin-since-2000-2704d28e?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-13 | AI Fears Push Bitcoin’s Rebels Into an Unlikely Alliance With Wall Street | https://www.wsj.com/finance/currencies/ai-fears-push-bitcoins-rebels-into-an-unlikely-alliance-with-wall-street-ab217947?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-13 | Wall Street Crusader Carl Icahn Is Fighting to Save His Crumbling Empire | https://www.wsj.com/articles/wall-street-crusader-carl-icahn-is-fighting-to-save-his-crumbling-empire-d545cfa1?mod=rss_markets_main

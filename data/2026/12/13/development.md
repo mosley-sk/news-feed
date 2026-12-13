@@ -1,4 +1,4 @@
-# development — 2026-12-13 (Tokyo) — 203 items
+# development — 2026-12-13 (Tokyo) — 204 items
 # kind | source | published | title | link
 
 - blog | GitHub Blog | 2026-11-25 | Art of play in the age of AI | https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/
@@ -194,6 +194,7 @@
 - news | The New Stack | 2026-12-12 | OpenAI’s new coding agent is nearly 70% more likely to ignore warnings in tests | https://thenewstack.io/astra-ignores-stop-warnings/
 - news | The New Stack | 2026-12-12 | You deleted the document. Why is your RAG assistant still quoting it? | https://thenewstack.io/rag-failures-database-problems/
 - news | The New Stack | 2026-12-12 | “Supply will always trail demand”: 11 leaders on AI’s pressure on cloud infrastructure | https://thenewstack.io/ai-straining-cloud-infrastructure/
+- news | The New Stack | 2026-12-13 | Build a zero-shot time series forecast with Chronos-2 and InfluxDB 3 | https://thenewstack.io/zero-shot-forecast-chronos-influxdb/
 - blog | WebKit | 2026-10-22 | Release Notes for Safari Technology Preview 255 | https://webkit.org/blog/18482/release-notes-for-safari-technology-preview-255/
 - blog | WebKit | 2026-10-23 | WebKit Features for Safari 27.1 | https://webkit.org/blog/18486/webkit-features-for-safari-27-1/
 - blog | WebKit | 2026-10-26 | WebKit Features for Safari 27.2 | https://webkit.org/blog/18515/webkit-features-for-safari-27-2/
