@@ -1,0 +1,197 @@
+# media — 2026-12-14 (Tokyo) — 194 items
+# kind | source | published | title | link
+
+- news | Adweek | 2026-12-11 | Monday, Dec. 7 Daily Cable News Ratings: Rachel Maddow is No.1 at 9 p.m. | https://www.adweek.com/tvnewser/monday-dec-7-daily-cable-news-ratings-rachel-maddow-is-no1-at-9-pm/
+- news | Adweek | 2026-12-11 | Week of Nov 30 Evening News Ratings: World News Tonight Holds Audience | https://www.adweek.com/tvnewser/week-of-nov-30-2026-evening-news-ratings/
+- news | Adweek | 2026-12-11 | Mythical’s Jacob Moncrief: ‘We’re Getting the Same RFPs as Major Digital Publishers’ | https://www.adweek.com/media/mythicals-jacob-moncrief-were-getting-the-same-rfps-as-major-digital-publishers/
+- news | Adweek | 2026-12-11 | Why Ulta Beauty Is Leading With a Human AI Strategy ft. Kelly Mahoney | https://www.adweek.com/brand-marketing/why-ulta-beauty-is-leading-with-a-human-ai-strategy-ft-kelly-mahoney/
+- news | Adweek | 2026-12-11 | Lowe’s Is Targeting a $1 Billion Ad Business | https://www.adweek.com/commerce/lowes-is-targeting-a-1-billion-ad-business/
+- news | Adweek | 2026-12-11 | Tuesday, Dec. 8 Daily Cable News Ratings: Gutfeld! Takes Primetime Demo | https://www.adweek.com/tvnewser/tuesday-dec-8-2026-daily-cable-news-ratings/
+- news | Adweek | 2026-12-11 | Callen’s Renan Molin Designs Campaigns and Backpacks | https://www.adweek.com/agencies/callens-renan-molin-designs-campaigns-and-backpacks/
+- news | Adweek | 2026-12-11 | Netflix Wins World Cup Rights from FIFA, Drawing Fox Rebuke | https://www.adweek.com/convergent-tv/netflix-wins-world-cup-rights-from-fifa-drawing-fox-rebuke/
+- news | Adweek | 2026-12-11 | Meta Is Spending Big to Market Muse. Growth Has Stalled Anyway | https://www.adweek.com/media/meta-is-spending-big-to-market-muse-growth-has-stalled-anyway/
+- news | Adweek | 2026-12-11 | Ticker: CNN Mourns Tragic Passing of Field Producer Kareem Khadder | https://www.adweek.com/tvnewser/ticker-cnn-mourns-tragic-passing-of-field-producer-kareem-khadder/
+- news | Billboard | 2026-12-13 | Robert De Niro & Slayyyter on ‘SNL’: Here’s Where to Watch ‘Saturday Night Live’ Online for Free | https://www.billboard.com/culture/product-recommendations/watch-snl-2026-robert-de-niro-slayyyter-live-online-free-1236402200/
+- news | Billboard | 2026-12-13 | ‘No Last Calls for Legends’: Lemmy Kilmister’s Ashes to Be Enshrined at Melbourne Rock Bar | https://www.billboard.com/music/rock/lemmy-kilmister-ashes-cherry-bar-melbourne-lemmy-forever-1236404317/
+- news | Billboard | 2026-12-13 | Slayyyter Makes ‘SNL’ Debut With ‘Brand New Chanel$’ & ‘Crank’ | https://www.billboard.com/music/pop/slayyyter-snl-debut-brand-new-chanels-crank-video-1236404837/
+- news | Billboard | 2026-12-13 | As Taylor Swift Turns 37, Here Are 7 Highlights of Her Past (And Maybe Best!) 12 Months | https://www.billboard.com/lists/taylor-swift-birthday-2026-highlights/
+- news | Billboard | 2026-12-13 | Mick Jagger Plays the Virgin Mary’s Mother in Surprise ‘SNL’ Cameo With Robert De Niro | https://www.billboard.com/culture/tv-film/mick-jagger-snl-cameo-robert-de-niro-nativity-sketch-1236404996/
+- news | Billboard | 2026-12-13 | Deen Castronovo, Longtime Journey Drummer, Dies at 62 | https://www.billboard.com/music/rock/deen-castronovo-death-journey-drummer-dies-obituary-1236405155/
+- news | Billboard | 2026-12-13 | The Killers Guitarist’s Wife Details Jumping From Window to Escape Burglars With Baby: ‘Our Little Girl Is Safe’ | https://www.billboard.com/music/music-news/the-killers-guitarist-wife-jumps-window-burglary-baby-1236405164/
+- news | Billboard | 2026-12-13 | Lee Majors, Star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ Dies at 87 | https://www.billboard.com/culture/tv-film/lee-majors-death-six-million-dollar-man-star-dies-obituary-1236405168/
+- news | Billboard | 2026-12-13 | Don Toliver Scores Second No. 1 Album on Billboard 200 With ‘NITROUS’ | https://www.billboard.com/music/chart-beat/don-toliver-nitrous-number-one-billboard-200-chart-1236405160/
+- news | Billboard | 2026-12-13 | Travis Barker, Sammy Hagar, Jason Bonham & More Pay Tribute to Journey’s Deen Castronovo After His Death | https://www.billboard.com/music/music-news/deen-castronovo-journey-death-musicians-pay-tribute-1236405180/
+- news | Deadline | 2026-12-13 | BBC Boss “Desperate” For Clarity On Funding As He Rues Chaos Over UK Broadcaster’s Future | https://deadline.com/2026/12/bbc-boss-rues-chaos-over-funding-ahead-of-crunch-week-1237249086/
+- news | Deadline | 2026-12-13 | ‘Zero A.D.: The Birth Of Christ’ $14M Opening Raises Angel Studios To First No. 1 Opening Weekend – Update | https://deadline.com/2026/12/box-office-zero-a-d-birth-of-christ-hunger-games-1237248222/
+- news | Deadline | 2026-12-13 | Universal First Studio To Cross $2B At 2026 Domestic Box Office | https://deadline.com/2026/12/box-office-universal-2026-1237249106/
+- news | Deadline | 2026-12-13 | Lee Majors Dies: ‘The Six Million Dollar Man’ & ‘The Fall Guy’ Star Was 87 | https://deadline.com/2026/12/lee-majors-dead-the-six-million-dollar-man-the-fall-guy-1237249099/
+- news | Deadline | 2026-12-13 | Jesse Eisenberg’s ‘The Debut’ Bows To Best Limited Opening Of 2026 — Specialty Box Office | https://deadline.com/2026/12/indie-film-box-office-the-debut-best-limited-opening-2026-1237249119/
+- news | Deadline | 2026-12-13 | Deen Castronovo Dies: Journey Drummer Who Worked With Ozzy Osbourne Was 62 | https://deadline.com/2026/12/deen-castronovo-dies-journey-drummer-1237249137/
+- news | Deadline | 2026-12-13 | Jean Smart On Being “The Outsider” On ‘The Family Stone’ Sequel Set: “A Big Fat Love Fest” | https://deadline.com/2026/12/jean-smart-outsider-the-family-stone-sequel-set-1237249170/
+- news | Deadline | 2026-12-13 | ‘Doomsday’ & ‘Dune 3’ Bound For Combined $1B+ WW Opening Weekend; ‘Hunger Games’ At $554M+ Cume – Global Box Office Update | https://deadline.com/2026/12/box-office-global-doomsday-dune-3-hunger-games-1237249142/
+- news | Deadline | 2026-12-13 | ‘The Body’ Cast Confirms t.A.T.u. Song Was Changed Because Of ‘Heated Rivalry’: “We Were Still In The Heat Of Filming” | https://deadline.com/2026/12/the-body-tatu-song-was-changed-because-heated-rivalry-1237249177/
+- news | Deadline | 2026-12-13 | ‘The Family Stone’ Sequel Wraps Production: “A Most Deeply Meaningful Experience” | https://deadline.com/2026/12/the-family-stone-sequel-wraps-production-1237249187/
+- news | Deadline | 2026-12-13 | ‘Bionic Woman’s Lindsay Wagner Pays Tribute To Lee Majors, Recounts “Fondest Memories” With ‘Six Million Dollar Man’ Co-Star | https://deadline.com/2026/12/lee-majors-tribute-bionic-woman-lindsay-wagner-1237249192/
+- news | Deadline | 2026-12-13 | Lee Majors Tributes: William Shatner, Rob Lowe, Bruce Campbell & More Remember The “Legend” As “A Good Man And A True Professional” | https://deadline.com/2026/12/lee-majors-tributes-william-shatner-rob-lowe-bruce-campbell-1237249235/
+- news | Digiday | 2026-12-09 | Future of TV Briefing: CTV ads need to stop being graded like Google & Meta | https://digiday.com/future-of-tv/future-of-tv-briefing-ctv-ads-need-to-stop-being-graded-like-google-meta/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-09 | Butler/Till will put a fifth of its buying through agents next year, under supervision | https://digiday.com/media-buying/butler-till-will-put-a-fifth-of-its-buying-through-agents-next-year-under-supervision/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-09 | What agencies should look for when buying AVOD streaming | https://digiday.com/sponsored/what-agencies-should-look-for-when-buying-avod-streaming/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-10 | Confessions: AI drove my SEO agency out of business, now I’m a pharmacist | https://digiday.com/marketing/confessions-ai-drove-my-seo-agency-out-of-business-now-im-a-pharmacist/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-10 | Reuters is building a market for its journalism in enterprise AI | https://digiday.com/media/reuters-is-building-a-market-for-its-journalism-in-enterprise-ai/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-10 | Media Briefing: Publishers made more affiliate revenue from less Black Friday traffic | https://digiday.com/media/media-briefing-publishers-made-more-affiliate-revenue-from-less-black-friday-traffic/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-10 | Watch every session from the Digiday Programmatic Marketing Summit, December 2026 | https://digiday.com/media-buying/watch-every-session-from-the-digiday-programmatic-marketing-summit-december-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-10 | Creators are undervalued by $50 billion, but closing the gap with TV will take time | https://digiday.com/media/creators-are-undervalued-by-50-billion-but-closing-the-gap-with-tv-will-take-time/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-10 | Agentic AI is the new ad agency, bringing opportunities and risks | https://digiday.com/sponsored/how-agentic-ai-is-changing-the-future-of-ad-agencies/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-10 | Why more creative isn’t the same as smarter creative | https://digiday.com/sponsored/ai-creative-testing-evolution/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-10 | AI is not a strategy, but making good choices can be | https://digiday.com/sponsored/ai-strategy-2027-planning/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-11 | ‘The stuff works’: WPP’s CTO says agentic buying is now a commercial problem, not a tech one | https://digiday.com/media-buying/the-stuff-works-wpps-cto-says-agentic-buying-is-now-a-commercial-problem-not-a-tech-one/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-11 | Are agencies retaking control of programmatic just to hand it to AI agents? | https://digiday.com/media-buying/are-agencies-retaking-control-of-programmatic-just-to-hand-it-to-ai-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-11 | The rise of AI scam marketing | https://digiday.com/marketing/the-rise-of-ai-scam-marketing/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-11 | Future of Marketing Briefing: Throwing the IRL party is the easy part for brands now | https://digiday.com/marketing/future-of-marketing-briefing-throwing-the-irl-party-is-the-easy-part-for-brands-now/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Music Ally | 2026-12-10 | TikTok fined in Australia amid latest social-media ban update | https://musically.com/2026/12/10/tiktok-fined-in-australia-amid-latest-social-media-ban-update/
+- news | Music Ally | 2026-12-10 | Bad Bunny tops Google’s 2026 search rankings for music artists | https://musically.com/2026/12/10/bad-bunny-tops-googles-2026-search-rankings-for-music-artists/
+- news | Music Ally | 2026-12-10 | Twitch is opening up its paid-sponsorships program to music DJs | https://musically.com/2026/12/10/twitch-is-opening-up-its-paid-sponsorships-program-to-music-djs/
+- news | Music Ally | 2026-12-10 | AI Roundup: Neutune deals, IFPI Sweden survey, US attitudes | https://musically.com/2026/12/10/ai-roundup-neutune-deals-ifpi-sweden-survey-us-attitudes/
+- news | Music Ally | 2026-12-10 | These Indian acts were among Spotify’s most-streamed Radar and Equal artists of 2026 | https://musically.com/2026/12/10/these-indian-acts-were-among-spotifys-most-streamed-radar-and-equal-artists-of-2026/
+- news | Music Ally | 2026-12-10 | Elderbrook kicks off TikTok’s new ‘For You Sessions’ series | https://musically.com/2026/12/10/elderbrook-kicks-of-tiktoks-new-for-you-sessions-series/
+- news | Music Ally | 2026-12-11 | Shazam, Google year-end lists reveal the songs and gigs Indians searched for in 2026 | https://musically.com/2026/12/11/shazam-google-year-end-lists-reveal-the-songs-and-gigs-indians-searched-for-in-2026/
+- news | Music Ally | 2026-12-11 | Google plans to turn search into AI agent | https://musically.com/2026/12/11/google-plans-to-turn-search-into-ai-agent/
+- news | Music Ally | 2026-12-11 | What Pinterest predicts 2027 means for music marketers | https://musically.com/2026/12/11/what-pinterest-predicts-2027-means-for-music-marketers/
+- news | Music Ally | 2026-12-11 | Artist development with Venture Music | https://musically.com/2026/12/11/artist-development-with-venture-music/
+- news | Music Ally | 2026-12-11 | What does the Getty Images / Stability AI ruling mean for music? | https://musically.com/2026/12/11/what-does-the-getty-images-stability-ai-ruling-mean-for-music/
+- news | Music Ally | 2026-12-11 | TikTok trends for 2027: lore, appointment drops and anti-slop AI | https://musically.com/2026/12/11/tiktok-trends-for-2027-lore-appointment-drops-and-anti-slop-ai/
+- news | Music Ally | 2026-12-11 | Roblox game Music Festival Tycoon gets a sequel – JYT included | https://musically.com/2026/12/11/roblox-game-music-festival-tycoon-gets-a-sequel-jyt-included/
+- news | Music Ally | 2026-12-11 | Landr opens up ‘Fair Trade AI’ to artists on other distributors | https://musically.com/2026/12/11/landr-opens-up-fair-trade-ai-to-artists-on-other-distributors/
+- news | Music Ally | 2026-12-11 | The Azoff Company’s Music Rights Network targets ‘second-sale’ catalogues | https://musically.com/2026/12/11/the-azoff-companys-music-rights-network-targets-second-sale-catalogues/
+- news | Nieman Lab | 2026-12-10 | Stronger together with a people-first internet | https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/
+- news | Nieman Lab | 2026-12-10 | Newsrooms stop accepting generative AI as the solution to the industry’s problems | https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/
+- news | Nieman Lab | 2026-12-10 | The real battle isn’t keeping AI out of newsrooms, but deciding what to do with it | https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/
+- news | Nieman Lab | 2026-12-10 | Regional AI powers on the rise | https://www.niemanlab.org/2026/12/regional-ai-powers-on-the-rise/
+- news | Nieman Lab | 2026-12-10 | News orgs will think about how to not get Bricked | https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/
+- news | Nieman Lab | 2026-12-10 | Now we will all build | https://www.niemanlab.org/2026/12/now-we-will-all-build/
+- news | Nieman Lab | 2026-12-10 | Dear Google: Can we talk? | https://www.niemanlab.org/2026/12/dear-google-can-we-talk/
+- news | Nieman Lab | 2026-12-10 | Establishment media will court the right | https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/
+- news | Nieman Lab | 2026-12-10 | Media companies move past “storytelling” to the next level: closeness | https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/
+- news | Nieman Lab | 2026-12-10 | “Local” will really mean local | https://www.niemanlab.org/2026/12/local-will-really-mean-local/
+- news | Nieman Lab | 2026-12-10 | Independence needs a new definition | https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/
+- news | Nieman Lab | 2026-12-10 | Newsrooms will use simulation intelligence to predict audience behavior | https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/
+- news | Nieman Lab | 2026-12-10 | Something wild needs to happen | https://www.niemanlab.org/2026/12/something-wild-needs-to-happen/
+- news | Nieman Lab | 2026-12-10 | We’ll see a for-profit boom in local news | https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/
+- news | Nieman Lab | 2026-12-10 | Newsrooms’ bad romance with prediction markets | https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/
+- news | Nieman Lab | 2026-12-10 | A Watergate moment for sports journalism | https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/
+- news | Nieman Lab | 2026-12-10 | Subscriptions stop being about access | https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/
+- news | Nieman Lab | 2026-12-10 | Another AI future is possible | https://www.niemanlab.org/2026/12/another-ai-future-is-possible/
+- news | Nieman Lab | 2026-12-11 | Local public media organizations come together | https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/
+- news | Nieman Lab | 2026-12-11 | Bet on the builders. Your future depends on it. | https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/
+- news | Nieman Lab | 2026-12-11 | AI will make the best journalists even more essential | https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/
+- news | Nieman Lab | 2026-12-11 | Small newsrooms will redefine what AI literacy means for them | https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/
+- news | Nieman Lab | 2026-12-11 | Journalism remains bad at self-promotion | https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/
+- news | Nieman Lab | 2026-12-11 | Our journalism should outlive us | https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/
+- news | Nieman Lab | 2026-12-11 | Journalism’s class divides will become harder to ignore | https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/
+- news | Nieman Lab | 2026-12-11 | Nostalgic consumption of magazines | https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/
+- news | Nieman Lab | 2026-12-11 | Influencers are not one thing | https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/
+- news | Nieman Lab | 2026-12-11 | The news industry will stop worrying and learn to love AI slop | https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/
+- news | Nieman Lab | 2026-12-11 | Let’s stop waiting for good journalism to save journalism | https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/
+- news | Nieman Lab | 2026-12-11 | We move past the attention economy | https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/
+- news | Podnews | 2026-10-19 | Podcast appearances influence voters - say voters | https://podnews.net/update/politics-podcast-appearances
+- news | Podnews | 2026-10-20 | WTF returns in visual form | https://podnews.net/update/wtf-video
+- news | Podnews | 2026-10-21 | Spotify enhances its Spotify Memberships | https://podnews.net/update/spotify-memberships
+- news | Podnews | 2026-10-22 | On Air Fest celebrates ten years of big moments | https://podnews.net/update/onairfest-100
+- news | Podnews | 2026-10-23 | The horror podcast visualized in LEGO | https://podnews.net/update/podcast-radio-rental-bricks
+- news | Podnews | 2026-10-26 | The cloned podcast that carried on publishing | https://podnews.net/update/clone-ai-voice-hack
+- news | Podnews | 2026-10-27 | The podcast hoster helping people to copy your show | https://podnews.net/update/podcast-host-copy-shows
+- news | Podnews | 2026-10-28 | New podcast app built for discoverability first | https://podnews.net/update/dial-flipper-app
+- news | Podnews | 2026-10-29 | Rest Is Politics US to livestream election results | https://podnews.net/update/tripus-live-stream-us
+- news | Podnews | 2026-10-30 | Who’s buying PodcastOne? | https://podnews.net/update/podcast-one-multiple
+- news | Podnews | 2026-11-02 | Bartlett beats Rogan for most subscribed video podcast | https://podnews.net/update/bartlett-vs-rogan
+- news | Podnews | 2026-11-03 | Now, “liquid content” is a thing in France, too | https://podnews.net/update/france-audio-research
+- news | Podnews | 2026-11-04 | The Podcast Show London 2027 tickets go on sale: new stages announced | https://podnews.net/update/podshow-london-27-tix
+- news | Podnews | 2026-11-05 | Apple Podcasts: big in Japan | https://podnews.net/update/apple-podcasts-japan
+- news | Podnews | 2026-11-06 | Independent Podcast Awards: the winners from London | https://podnews.net/update/independent-awards-2026
+- news | Podnews | 2026-11-09 | For 18-34s, time with podcasts nears time with radio | https://podnews.net/update/radio-vs-podcasts-time
+- news | Podnews | 2026-11-10 | Action on copycat podcasts | https://podnews.net/update/copycat-podcasts
+- news | Podnews | 2026-11-11 | More fake shows on the way, as Meta’s Muse gets into podcasting | https://podnews.net/update/fake-shows-muse-podcasting
+- news | Podnews | 2026-11-12 | iHeart podcast division (not) for sale? | https://podnews.net/update/iheart-sale-not
+- news | Podnews | 2026-11-13 | Bartlett’s crown snatched | https://podnews.net/update/bartlett-beaten
+- news | Podnews | 2026-11-16 | Breaking: Apple TV to get video podcasts | https://podnews.net/update/apple-tv-apple-podcasts
+- news | Podnews | 2026-11-17 | Cloudy outlook? Overcast to launch ad-skipping | https://podnews.net/update/overcast-skip-to-launch
+- news | Podnews | 2026-11-18 | “JLD” sells Entrepreneurs On Fire for up to $9 million | https://podnews.net/update/eof-9million
+- news | Podnews | 2026-11-19 | An AI slopcaster returns: targeting sports shows | https://podnews.net/update/ai-sports-slopcaster
+- news | Podnews | 2026-11-20 | Smell like the podcast you listen to | https://podnews.net/update/night-vale-perfume
+- news | Podnews | 2026-11-23 | Pierre Bouvard leaves Westwood One | https://podnews.net/update/bouvard-leaves-westwood-one
+- news | Podnews | 2026-11-24 | Monét Talks - and signs with Libsyn | https://podnews.net/update/monet-talks-libsyn
+- news | Podnews | 2026-11-25 | Industry body takes a stand on ad-skipping and measurement | https://podnews.net/update/ppa-adskipping
+- news | Podnews | 2026-11-26 | The fake podcast interviewers asking for money | https://podnews.net/update/fake-interviews-scam
+- news | Podnews | 2026-11-27 | IP addresses “no longer useful” for location targeting | https://podnews.net/update/ip-addresses-targeting
+- news | Podnews | 2026-11-30 | Podcast Hall of Fame launches new website | https://podnews.net/update/podcast-hall-of-fame-website-2
+- news | Podnews | 2026-12-01 | Apple Podcasts releases Top Charts of 2026 | https://podnews.net/update/apple-podcasts-top-26-charts
+- news | Podnews | 2026-12-02 | Acast acquires Libsyn | https://podnews.net/update/acast-acquires-libsyn
+- news | Podnews | 2026-12-03 | Spotify Wrapped for Creators is here | https://podnews.net/update/spotify-wrapped-26
+- news | Podnews | 2026-12-04 | Acast+Libsyn is already #1 publisher, beating Spotify | https://podnews.net/update/acast-plus-libsyn-no1
+- news | Podnews | 2026-12-07 | New Zealand Podcast Awards announce winners | https://podnews.net/update/nz-podcast-awards-win-26
+- news | Podnews | 2026-12-08 | Rupert Grint is the voice of Treasure Island | https://podnews.net/update/grint-golden-globes
+- news | Podnews | 2026-12-09 | Megaphone’s pirate podcasts | https://podnews.net/update/megaphone-pirate
+- news | Podnews | 2026-12-10 | Spotify announces around 400 job cuts | https://podnews.net/update/spotify-job-cuts-26
+- news | Podnews | 2026-12-11 | Spanish-speaking podcasters look for the money | https://podnews.net/update/spanish-podcast-survey
+- news | Social Media Today | 2026-12-09 | Google shares its 2026 Year in Search overview | https://www.socialmediatoday.com/news/google-shares-its-2026-year-in-search-overview/876882/
+- news | Social Media Today | 2026-12-09 | Meta launches new initiatives to combat scam activity | https://www.socialmediatoday.com/news/meta-launches-new-initiatives-to-combat-scam-activity/876890/
+- news | Social Media Today | 2026-12-09 | TikTok fined for breach of Australia’s under-16 social media ban | https://www.socialmediatoday.com/news/tiktok-fined-for-breaches-of-australias-under-16-social-media-ban/876904/
+- news | Social Media Today | 2026-12-10 | TikTok showcases top performing brands of 2026 | https://www.socialmediatoday.com/news/tiktok-showcases-top-performing-brands-of-2026/876912/
+- news | Social Media Today | 2026-12-10 | Threads simplifies Q&A sessions | https://www.socialmediatoday.com/news/threads-simplifies-qa-sessions/876913/
+- news | Social Media Today | 2026-12-10 | YouTube launches dynamic thumbnails | https://www.socialmediatoday.com/news/youtube-launches-dynamic-thumbnails/877023/
+- news | Social Media Today | 2026-12-10 | Threads expands Close Friends feature to US | https://www.socialmediatoday.com/news/threads-expands-close-friends-feature-to-us-users/877031/
+- news | Social Media Today | 2026-12-10 | YouTube tests conversational AI editing tools | https://www.socialmediatoday.com/news/youtube-tests-conversational-ai-editing-tools/877032/
+- news | Social Media Today | 2026-12-10 | Meta adds new partners to Muse for Small Business feature | https://www.socialmediatoday.com/news/meta-adds-new-connectors-to-muse-for-small-business/877035/
+- news | Social Media Today | 2026-12-10 | LinkedIn adds more event management tools | https://www.socialmediatoday.com/news/linkedin-adds-more-event-management-tools/877037/
+- news | The Ankler | 2026-12-10 | Exclusive: At Least 3,000 Take Skydance Buyouts Before Layoffs Begin | https://theankler.com/skydance-buyouts/
+- news | The Ankler | 2026-12-10 | From Letterman to Kimmel: Inside the Business of Talent Booking | https://theankler.com/letterman-kimmel-business-talent-booking/
+- news | The Ankler | 2026-12-11 | ☀️ New LIONSGATE Suitor; SKYDANCE TV Exec Re-Org | https://theankler.com/new-lionsgate-suitor-skydance-tv-exec-reorg/
+- news | The Ankler | 2026-12-11 | The 10 Ensembles I’d Put on My Awards Ballot | https://theankler.com/the-10-ensembles-id-put-on-my-awards-ballot/
+- news | The Ankler | 2026-12-11 | TV in 3: Why ‘Friends’ Was a No-Show at NBC’s 100th | https://theankler.com/why-friends-cast-not-in-nbc-100-special/
+- news | The Ankler | 2026-12-11 | 🎧 Martin McDonagh Is Tired of Hollywood’s ‘Macho Nonsense’ | https://theankler.com/martin-mcdonagh-wild-horse-nine-video-interview/
+- news | The Ankler | 2026-12-11 | In the AI Era, Nolan, Cruise and Zendaya’s Worlds Were Built by Hand | https://theankler.com/in-the-ai-era-nolan-cruise-and-zendayas-worlds-were-built-by-hand/
+- news | The Ankler | 2026-12-12 | Skydance’s 3,000 Buyouts; 61 Gifts Under $100; Misery at the Top | https://theankler.com/news-recap-week-of-december-12-skydance-buyouts/
+- news | The Ankler | 2026-12-13 | Janelle Monáe & Mahershala Ali on the Powerful ‘Your Mother Your Mother Your Mother’ | https://theankler.com/janelle-monae-mahershala-ali-on-the-powerful-your-mother-your-mother-your-mother/
+- news | The Ankler | 2026-12-13 | ☀️ Box Office Scrapes ’26 Bottom Going Into Dunesday | https://theankler.com/box-office-scrapes-26-bottom-going-into-dunesday/
+- news | TheWrap | 2026-12-13 | James Ivory Is Open to a ‘Call Me by Your Name’ Sequel — But He Won’t Be Part of It | https://www.thewrap.com/creative-content/movies/james-ivory-call-me-by-your-name-sequel/
+- news | TheWrap | 2026-12-13 | Janet Jackson Defends Justin Timberlake Over 2004 Super Bowl Controversy in His New Documentary | https://www.thewrap.com/creative-content/music/janet-jackson-defends-justin-timberlake-super-bowl-documentary/
+- news | TheWrap | 2026-12-13 | ‘SNL’: Pete Hegseth Bursts Into Tears Over Impeachment Fears in Cold Open: ‘I’m Freaking Cooked!’ | https://www.thewrap.com/creative-content/tv-shows/snl-cold-open-colin-jost-pete-hegseth-aziz-ansari-kash-patel-video/
+- news | TheWrap | 2026-12-13 | Lee Majors, Star of ‘The Fall Guy’ and ‘The Six Million Dollar Man,’ Dies at 87 | https://www.thewrap.com/creative-content/tv-shows/lee-majors-dead-the-fall-guy-the-six-million-dollar-man-star/
+- news | TheWrap | 2026-12-13 | ‘Zero A.D.’ Gives Angel Its First Box Office No. 1 With $14 Million Opening | https://www.thewrap.com/culture-lifestyle/culture/zero-a-d-gives-angel-its-first-box-office-no-1-with-14-million-opening/
+- news | TheWrap | 2026-12-13 | Piers Morgan to Address Report That Milwaukee Mosque Shooter Named Him as Inspiration | https://www.thewrap.com/media-platforms/journalism/piers-morgan-milwaukee-mosque-shooting-manifesto/
+- news | TheWrap | 2026-12-13 | Deen Castronovo, Journey Drummer, Dies at 62 | https://www.thewrap.com/creative-content/music/deen-castronovo-journey-drummer-dies-62/
+- news | TheWrap | 2026-12-13 | ‘The Debut’ Makes Grand Indie Box Office Entrance With Best Theater Average of 2026 | https://www.thewrap.com/creative-content/movies/the-debut-makes-grand-indie-box-office-entrance-with-best-theater-average-of-2026/
+- news | TheWrap | 2026-12-13 | Robert De Niro Trashes Donald Trump During ‘SNL’ Appearance: ‘He’s Destroying This Country’ | https://www.thewrap.com/media-platforms/politics/robert-de-niro-trump-feud-snl-appearance/
+- news | TheWrap | 2026-12-13 | Lee Majors Remembered by Bruce Campbell, Lindsay Wagner, William Shatner and More | https://www.thewrap.com/culture-lifestyle/culture/lee-majors-dead-tributes-bruce-campbell-lindsay-wagner/
+- news | Tubefilter | 2026-12-10 | YouTube is doubling down on BookTube with a dedicated destination page | https://www.tubefilter.com/2026/12/10/youtube-booktube-destination-page/
+- news | Tubefilter | 2026-12-10 | TikTok thinks brands will aura farm, slow down, and deliver lore drops in 2027 | https://www.tubefilter.com/2026/12/10/tiktok-next-2027-predictions-discovery-lore-drops/
+- news | Tubefilter | 2026-12-10 | Skydance wants to compete with YouTube, and it just surged ahead in Nielsen’s TV rankings | https://www.tubefilter.com/2026/12/10/skydance-ynon-kreiz-nielsen-the-gauge-tv-report/
+- news | Tubefilter | 2026-12-10 | As Stake.com withdraws U.S. operations, what’s next for Kick? | https://www.tubefilter.com/2026/12/10/stake-com-gambling-site-us-shut-down-kick/
+- news | Tubefilter | 2026-12-10 | 53% of creators say their fans are more engaged during charity events — just ask Jacksepticeye | https://www.tubefilter.com/2026/12/10/tiltify-giving-season-report-jacksepticeye-thankmas-charity/
+- news | Tubefilter | 2026-12-10 | Canon’s second First Cut contest saw an 83% jump in creator submissions. Here are the 4 winners walking away with $25,000. | https://www.tubefilter.com/2026/12/10/canon-first-cut-2026-winners-kevin-mccarthy-remi-cruz-sam-newton/
+- news | Tubefilter | 2026-12-10 | YouTube is officially rolling out dynamic thumbnails. Their arrival is years in the making. | https://www.tubefilter.com/2026/12/10/youtube-dynamic-thumbnails-launch/
+- news | Tubefilter | 2026-12-11 | At the 2027 FIFA Women’s World Cup, TikTok will show off its soccer skills | https://www.tubefilter.com/2026/12/11/tiktok-preferred-platform-2027-fifa-womens-world-cup/
+- news | Tubefilter | 2026-12-11 | YouTube Shopping is going global. Here’s how creators can use localized affiliate marketing to capitalize on its growth. | https://www.tubefilter.com/2026/12/11/youtube-shopping-linguana-content-localization-affiliate-marketing/
+- news | Tubefilter | 2026-12-11 | It was another banner Black Friday on TikTok Shop. So why do some sellers lose money? | https://www.tubefilter.com/2026/12/11/tiktok-shop-black-friday-cyber-monday-sales-2026/
+- news | Tubefilter | 2026-12-11 | Sorry, Google: Gen Z is searching for Christmas gifts on TikTok this year | https://www.tubefilter.com/2026/12/11/report-gen-z-holiday-shopping-tiktok-google/
+- news | Tubefilter | 2026-12-11 | Have you heard? Ninja’s last stream, YouTube’s new font, and GloZell’s ‘Christmas Story’ | https://www.tubefilter.com/2026/12/11/have-you-heard-ninja-youtube-glozell/
+- official | YouTube Blog | 2026-10-26 | Uncover the magic of ACOTAR with YouTube | https://blog.youtube/culture-and-trends/youtube-sarah-j-maas-acotar-book-release/
+- official | YouTube Blog | 2026-10-27 | The evolution of web series on YouTube: Microdramas | https://blog.youtube/culture-and-trends/the-evolution-of-web-series-on-youtube-microdramas/
+- official | YouTube Blog | 2026-10-28 | 5 ways media companies are growing audiences and revenue on YouTube | https://blog.youtube/creator-and-artist-stories/media-companies-youtube-growth-strategies/
+- official | YouTube Blog | 2026-10-28 | “Kind of Big News”: How Sonny Side earned Best Ever Food Review Show an Emmy nom | https://blog.youtube/creator-and-artist-stories/sonny-side-youtube-emmy-nomination-interview/
+- official | YouTube Blog | 2026-11-02 | New accessibility tags come to YouTube Playables | https://blog.youtube/news-and-events/new-accessibility-tags-youtube-playables/
+- official | YouTube Blog | 2026-11-09 | A change to YouTube’s inclusion on the U.S. Billboard charts | https://blog.youtube/news-and-events/youtube-billboard-chart-update/
+- official | YouTube Blog | 2026-11-10 | Watch the 'Always Lalisa' documentary with YouTube Premium on November 18 | https://blog.youtube/culture-and-trends/youtube-premium-always-lalisa-documentary/
+- official | YouTube Blog | 2026-11-10 | Paris Hilton talks vulnerability, privilege and creativity for ADHD Awareness Month | https://blog.youtube/creator-and-artist-stories/paris-hilton-adhd-awareness-interview/
+- official | YouTube Blog | 2026-11-16 | Paddy Galloway dives deep with us on Video A/B, Ask Studio, and evolving over time | https://blog.youtube/creator-and-artist-stories/creator-insider-paddy-galloway-youtube-ab-testing-ask-studio/
+- official | YouTube Blog | 2026-11-16 | There from the start: YouTube Music celebrates Latin artists at Latin GRAMMY® 2026 | https://blog.youtube/news-and-events/youtube-latin-music-las-vegas-2026/
+- official | YouTube Blog | 2026-11-18 | Coming soon to YouTube: A first look at the next wave of must-see creator-led entertainment | https://blog.youtube/news-and-events/youtube-creator-premieres-slate-2026/
+- official | YouTube Blog | 2026-11-19 | YouTube Creators Win Big at the Inaugural Clio Creator Awards | https://blog.youtube/news-and-events/youtube-creators-clio-creator-awards-2026/
+- official | YouTube Blog | 2026-11-24 | YouTube celebrates the launch and cultural impact of Grand Theft Auto VI | https://blog.youtube/news-and-events/youtube-rockstar-games-gta-vi-launch/
+- official | YouTube Blog | 2026-12-01 | YouTube 2026 top creators, songs, podcasts, and trending topics in the U.S. | https://blog.youtube/culture-and-trends/youtube-2026-top-creators-songs-podcasts-trends/
+- official | YouTube Blog | 2026-12-01 | YouTube Recap 2026 is here | https://blog.youtube/news-and-events/youtube-recap-2026/
+- official | YouTube Blog | 2026-12-03 | From wishlists to watchlists: How retailers are teaming up with YouTube Creators this holiday | https://blog.youtube/creator-and-artist-stories/retail-holiday-creator-partnerships-2026/
+- official | YouTube Blog | 2026-12-04 | How we're protecting and rewarding artists as AI changes music | https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/
+- official | YouTube Blog | 2026-12-07 | Chucky (MrBeast) on Dynamic Thumbnails, Video A/B, and the YouTube Algorithm | https://blog.youtube/creator-and-artist-stories/chucky-mrbeast-dynamic-thumbnails-video-ab-youtube-algorithm/
+- official | YouTube Blog | 2026-12-08 | Smart policy decisions made now will drive the creator economy to new heights in the future | https://blog.youtube/inside-youtube/modernizing-creator-economy-policy/
+- official | YouTube Blog | 2026-12-10 | Starting a new chapter for books on YouTube | https://blog.youtube/news-and-events/new-chapter-books-youtube/

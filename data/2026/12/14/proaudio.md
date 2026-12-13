@@ -1,0 +1,378 @@
+# proaudio — 2026-12-14 (Tokyo) — 375 items
+# kind | source | published | title | link
+
+- blog | A Sound Effect | 2026-10-28 | Horror Sound: How the Scariest Sounds in Film, TV & Games Are Made | https://www.asoundeffect.com/ultimate-guide-horror-sound/
+- blog | A Sound Effect | 2026-11-01 | Noisevember is live on Airwiggles: Enter here for your chances to win! | https://www.asoundeffect.com/airwiggles-noisevember-2026/
+- blog | A Sound Effect | 2026-11-02 | 12 great new sound effects libraries: Cinematic explosions, barking dogs, Roman ambiences, jungles of Laos & more | https://www.asoundeffect.com/12-new-sound-effects-libraries-explosions-dog-barks/
+- blog | A Sound Effect | 2026-11-02 | DROIDS: How a Lucasfilm team invented the DAW – go behind Matteo Milani’s new book (and get it for free!) | https://www.asoundeffect.com/droids-book/
+- blog | A Sound Effect | 2026-11-05 | How CONTROL Resonant makes the ordinary sound strange: Behind the superb game audio | https://www.asoundeffect.com/control-resonant-game-audio/
+- blog | A Sound Effect | 2026-11-10 | 44 great new sound effects libraries: 1950s sci-fi, drift cars, dinosaurs, Greek walla & more | https://www.asoundeffect.com/44-new-sound-effects-libraries-sci-fi-drift-cars/
+- blog | A Sound Effect | 2026-12-03 | LAST CHANCE to save up to 90% on 1000s of sound libraries, plugins & instruments (+ get free sounds with ANY order!) | https://www.asoundeffect.com/sale/
+- blog | A Sound Effect | 2026-12-08 | 24 great new sound effects libraries: Combat cloth, thriller sounds, rally cars, glittering chimes & more | https://www.asoundeffect.com/24-new-sound-effects-libraries-combat-cloth-rally-cars/
+- blog | A Sound Effect | 2026-12-09 | 18 great new sound effects libraries: Cozy gardening, South Sudan, sci-fi gongs, a Ford Mustang, & more | https://www.asoundeffect.com/18-new-sound-effects-libraries-south-sudan-sci-fi-gongs/
+- blog | A Sound Effect | 2026-12-09 | Behind The Odyssey’s Epic Sound: | https://www.asoundeffect.com/the-odyssey-film-sound/
+- news | AV Watch | 2026-12-11 | Campfire、OLEDディスプレイ搭載で音の調整も楽しめるポータブルDAC「Relay 2」 | https://av.watch.impress.co.jp/docs/news/2163805.html
+- news | AV Watch | 2026-12-11 | FIIOから着脱式クリップ付きBluetoothアンプ「BTR25」。約2.2万円 | https://av.watch.impress.co.jp/docs/news/2163982.html
+- news | AV Watch | 2026-12-11 | 「ダイ・ハード」シリーズ3作品が4Kブルーレイに。テレ朝、フジ吹き替えバージョンも収録 | https://av.watch.impress.co.jp/docs/news/2164022.html
+- news | AV Watch | 2026-12-11 | WestoneからDD＋BA＋EST構成のイヤモニ。12日からのポタフェスで初公開へ | https://av.watch.impress.co.jp/docs/news/2164063.html
+- news | AV Watch | 2026-12-11 | HiBy、世界500台限定のDAP「RS2 II Gold Limited Edition」12月19日に発売 | https://av.watch.impress.co.jp/docs/news/2164047.html
+- news | AV Watch | 2026-12-11 | PHILIPS、1930～50年代モチーフの一体型レコードプレーヤ | https://av.watch.impress.co.jp/docs/news/2164116.html
+- news | AV Watch | 2026-12-11 | iFi Audio、DAC内蔵のUSB-Cイヤフォンケーブル。約1.4万円 | https://av.watch.impress.co.jp/docs/news/2164083.html
+- news | AV Watch | 2026-12-11 | 「金曜ロードショー」新年は2週連続ジブリ。「天空の城ラピュタ」「コクリコ坂から」 | https://av.watch.impress.co.jp/docs/news/2164150.html
+- news | AV Watch | 2026-12-11 | 今週末はポタフェス秋葉原。TRINITYからステップアップ、1万円以下「THREE STARS」。SAINT XIII「BRAVER」公開 | https://av.watch.impress.co.jp/docs/news/2164169.html
+- news | AV Watch | 2026-12-11 | final、密閉型ヘッドフォン「DX10000 CL」を25日から発売 | https://av.watch.impress.co.jp/docs/news/2164121.html
+- news | AV Watch | 2026-12-11 | SHANLING超弩級DAP「M10」、“使わないスマホを音楽専用機にするアプリ”新展開、beyerdynamicも | https://av.watch.impress.co.jp/docs/news/2164217.html
+- news | AV Watch | 2026-12-11 | e☆イヤホンが作った純A級シングルエンド特化アンプ。final、USB-C化有線イヤフォンなど | https://av.watch.impress.co.jp/docs/news/2164215.html
+- news | AV Watch | 2026-12-11 | 編集後記2026年12月11日 | https://av.watch.impress.co.jp/docs/common/kouki/2164232.html
+- news | AV Watch | 2026-12-12 | 水月雨ハイエンドイヤフォン「世界樹」初展示、パンダ「シャンシャン」TWS、final「PORTA」に“もふもふカバー” | https://av.watch.impress.co.jp/docs/news/2164306.html
+- news | AV Watch | 2026-12-12 | Campfire Audio、初代の構成・構造に立ち返ったIEM「Andromeda 5」 | https://av.watch.impress.co.jp/docs/news/2164182.html
+- news | AV Watch | 2026-12-12 | AUDMA、音像の距離＆幅を調整する特許「ELISA」搭載ヘッドフォンアンプ | https://av.watch.impress.co.jp/docs/news/2164145.html
+- news | AV Watch | 2026-12-12 | ポタフェス開幕。新ウォークマンからBrise Works卓上アンプ、Campfire「Solaris Eclipse」 | https://av.watch.impress.co.jp/docs/news/2164309.html
+- news | AV Watch | 2026-12-12 | SGENEから“ガラス振動板DD + BA”で2万円台「Ruri 瑠璃」登場。試聴した | https://av.watch.impress.co.jp/docs/news/2164312.html
+- news | AV Watch | 2026-12-12 | AIAIAI、バッテリも内蔵したポータブルワイヤレス・モニタースピーカー | https://av.watch.impress.co.jp/docs/news/2164313.html
+- news | AV Watch | 2026-12-12 | Switch 2専のスタンドにもなるキャリングポーチ、LEPIC GAMING「PITA STANDING POUCH」 | https://av.watch.impress.co.jp/docs/news/2164315.html
+- official | Ableton | 2026-09-14 | Sampling the Collection: More Samples from the Powerhouse | https://www.ableton.com/en/blog/sampling-the-collection-more-samples-from-the-powerhouse/
+- official | Ableton | 2026-09-28 | Learn Music Production in Live Lite: A Complete Beginner Course | https://www.ableton.com/en/blog/learn-music-production-in-live-lite/
+- official | Ableton | 2026-10-16 | Carmen Villain: Music Is A Cracked Mirror | https://www.ableton.com/en/blog/carmen-villain-music-is-a-cracked-mirror/
+- official | Ableton | 2026-10-22 | Made in Ableton Live: ODNP | https://www.ableton.com/en/blog/made-in-ableton-live-odnp/
+- official | Ableton | 2026-10-29 | Dummy: Inside The Machine, Outside The Box | https://www.ableton.com/en/blog/dummy-inside-the-machine-outside-the-box/
+- official | Ableton | 2026-10-29 | Download the Live Set of Hiroko Yamamura’s New Track “Weight of It” | https://www.ableton.com/en/blog/download-the-live-set-of-hiroko-yamamuras-new-track/
+- official | Ableton | 2026-11-03 | Lusine: Melting Into the Moment | https://www.ableton.com/en/blog/lusine-melting-into-the-moment/
+- official | Ableton | 2026-11-10 | What’s coming in Live 13 | https://www.ableton.com/en/blog/live-13-is-coming/
+- official | Ableton | 2026-11-10 | Explore Live 13’s Drum Synth with Ned Rush | https://www.ableton.com/en/blog/drum-synth-ned-rush/
+- official | Ableton | 2026-11-10 | Discover Live 13’s New Step Sequencer with Seed To Stage | https://www.ableton.com/en/blog/step-sequencer-seed-to-stage/
+- official | Ableton | 2026-11-18 | Dan Deacon: Scoring Goals | https://www.ableton.com/en/blog/dan-deacon-scoring-goals/
+- official | Ableton | 2026-11-18 | Explore Live 13’s New Looplet Device with Will Hatton | https://www.ableton.com/en/blog/will-hatton-looplet/
+- official | Ableton | 2026-11-23 | Explore our How-to Videos – Tips for Beats, Basslines, Vocals, and More | https://www.ableton.com/en/blog/how-to-series/
+- official | Ableton | 2026-11-26 | Patrick Belaga: Zelda, Minimalism and the Cello | https://www.ableton.com/en/blog/patrick-belaga-zelda-minimalism-cello/
+- official | Ableton | 2026-12-03 | Jacques Greene: Making Room for Energy | https://www.ableton.com/en/blog/jacques-greene-making-room-for-energy/
+- news | Attack Magazine | 2026-11-30 | Not Afraid To Brick: How Serum Ended Up Running On A Cheap Chinese Synth | https://www.attackmagazine.com/features/long-read/not-afraid-to-brick-how-serum-ended-up-running-on-a-cheap-chinese-synth/
+- news | Attack Magazine | 2026-12-02 | Make Music From Maps With A Stranger Abroad | https://www.attackmagazine.com/news/make-music-from-maps-with-a-stranger-abroad/
+- news | Attack Magazine | 2026-12-03 | fabric Records Launches New Residents Series | https://www.attackmagazine.com/news/fabric-records-launches-new-residents-series/
+- news | Attack Magazine | 2026-12-03 | Ten of the Best Drum Machine Firmware Mods | https://www.attackmagazine.com/reviews/the-best/ten-of-the-best-drum-machine-firmware-mods/
+- news | Attack Magazine | 2026-12-07 | Max For Live Vs The Extensions SDK: What’s The Difference? | https://www.attackmagazine.com/technique/tutorials/max-for-live-vs-the-extensions-sdk-whats-the-difference/
+- news | Attack Magazine | 2026-12-07 | Jean-Michel Jarre’s Machines: A History Of Electronic Music Told Through His Instruments | https://www.attackmagazine.com/news/jean-michel-jarre-machines-history-of-electronic-music-book/
+- news | Attack Magazine | 2026-12-08 | Algoriddim’s djay Pro 6 Maps Song Structure On-Device | https://www.attackmagazine.com/news/algoriddims-djay-pro-6-maps-song-structure-on-device/
+- news | Attack Magazine | 2026-12-09 | Ollie BC – “I Organise My Music By Different Feelings And Vibes” | https://www.attackmagazine.com/features/qa/ollie-bc/
+- news | Attack Magazine | 2026-12-09 | Win An Erica Synths Razornator | https://www.attackmagazine.com/features/quizzes/win-an-erica-synths-razornator/
+- news | Attack Magazine | 2026-12-12 | Jeff Mills, LEFTFIELD & Egyptian Lover Lead Bloc’s Return | https://www.attackmagazine.com/news/jeff-mills-leftfield-egyptian-lover-lead-blocs-return/
+- institute | Audio Engineering Society | 2026-10-01 | John Hull , 1928-2024 | https://aes.org/in-memoriam/john-hull-1928-2024/
+- institute | Audio Engineering Society | 2026-10-02 | Immersive and spatial audio take center stage at AES Show Nashville 2026 | https://aes.org/events/immersive-and-spatial-audio-take-center-stage-at-aes-show-nashville-2026/
+- institute | Audio Engineering Society | 2026-10-12 | Jack White, John McBride and Vince Gill headline AES Show Nashville 2026 | https://aes.org/news/jack-white-john-mcbride-and-vince-gill-headline-aes-show-nashville-2026/
+- institute | Audio Engineering Society | 2026-10-22 | AES Show Nashville panel to explore live entertainment delivery in Dolby Atmos® | https://aes.org/news/aes-show-nashville-panel-to-explore-live-entertainment-delivery-in-dolby-atmos/
+- institute | Audio Engineering Society | 2026-10-23 | Internationally recognized drummer and recording artist Nir Z | https://aes.org/news/internationally-recognized-drummer-and-recording-artist-nir-z/
+- institute | Audio Engineering Society | 2026-11-06 | Music City proves a hit as AES Show exhibitors and attendees celebrate new home | https://aes.org/news/music-city-proves-a-hit-as-aes-show-exhibitors-and-attendees-celebrate-new-home/
+- institute | Audio Engineering Society | 2026-12-01 | Joey Stuckey, 1973 – 2026 | https://aes.org/in-memoriam/joey-stuckey-1973-2026/
+- institute | Audio Engineering Society | 2026-12-01 | Mercedes Onorato, 1961 – 2026 | https://aes.org/in-memoriam/mercedes-onorato-1961-2026/
+- institute | Audio Engineering Society | 2026-12-03 | David Goggin, 1947 – 2026 | https://aes.org/in-memoriam/david-goggin-1947-2026/
+- institute | Audio Engineering Society | 2026-12-03 | Jack Douglass, 1945 – 2026 | https://aes.org/in-memoriam/jack-douglass-1945-2026/
+- news | DTMステーション | 2026-11-20 | AutoTune Advancedのビブラートを残せるDVAとは？遅延1ミリ秒未満の補正も備えたAntaresの新フラッグシップがセールキャンペーン実施中 | https://www.dtmstation.com/archives/81293.html
+- news | DTMステーション | 2026-11-23 | UVIが音源エンジンを全面開放！KONTAKTに対抗する新プラットフォーム「UVI Builder Platform」とは？ | https://www.dtmstation.com/archives/81574.html
+- news | DTMステーション | 2026-11-25 | 手のひらサイズのPCでソフトシンセ200基が同時に鳴る！Ryzen AI 9搭載のGEEKOM A9 Maxの実力を検証 | https://www.dtmstation.com/archives/82199.html
+- news | DTMステーション | 2026-11-27 | 熟練エンジニアのテクニックがボタン1つに！ベースとキックのぶつかりを解消するDOTEC-AUDIO「DeeBassSpacer」登場。全製品約60％OFFセールも | https://www.dtmstation.com/archives/82159.html
+- news | DTMステーション | 2026-12-03 | 年代を選ぶだけで、音は1920〜80年代へタイムスリップ！ Ado「ウタカタララバイ」の作曲家が作った「SWING TEXTURE」 | https://www.dtmstation.com/archives/82309.html
+- news | DTMステーション | 2026-12-04 | 40年以上受け継がれてきた伝説のマイクプリを2基搭載した、Focusrite初のISAインターフェイス、ISA C8Xの実力 | https://www.dtmstation.com/archives/81823.html
+- news | DTMステーション | 2026-12-06 | ArturiaのCEO、Frederic Brunさんに聞く。MiniFreak 49の狙いと、AI時代にメーカーが向かう道 | https://www.dtmstation.com/archives/82111.html
+- news | DTMステーション | 2026-12-07 | 机に置いただけのスピーカーが激変!? 音場補正RoomTuneを内蔵した英audientの第3世代iD2、iD2+、iD4+を試してみた | https://www.dtmstation.com/archives/82422.html
+- news | DTMステーション | 2026-12-10 | 歌ってみたはYouTubeならOK、Xは要注意!? M3のJASRACラウンジでボカロP・ねじ式さんと学ぶ、音楽で生きるための著作権 | https://www.dtmstation.com/archives/81403.html
+- news | DTMステーション | 2026-12-12 | 指1本で、スイッチ1つで、VRで演奏する。誰もが音楽を楽しむための楽器と技術が集結した「MIDI MEETUP 2026」レポート | https://www.dtmstation.com/archives/82276.html
+- news | FOH | 2026-12-09 | STAGETEC Boosts AXIO Interoperability with AES67/ST2110 and NMOS Support | https://fohonline.com/blogs/new-gear/stagetec-boosts-axio-interoperability-with-aes67-st2110-and-nmos-support/
+- news | FOH | 2026-12-09 | Karnivool Tours Australia with Sennheiser Spectera | https://fohonline.com/featured/karnivool-tours-australia-with-sennheiser-spectera/
+- news | FOH | 2026-12-11 | Meyer Sound Expands Hands-On Training for Audio Professionals | https://fohonline.com/featured/meyer-sound-expands-hands-on-training-for-audio-professionals/
+- news | FOH | 2026-12-11 | Smaart Operator Fundamentals Comes to Finland – In Finnish | https://fohonline.com/newsroom/international-news/smaart-operator-fundamentals-comes-to-finland-in-finnish/
+- news | FOH | 2026-12-11 | L-Acoustics L Series Covers Every Seat at the Broward Center | https://fohonline.com/featured/l-acoustics-l-series-covers-every-seat-at-the-broward-center/
+- news | FOH | 2026-12-11 | Scilla Opens in Dallas with a 1 Sound Loudspeaker System | https://fohonline.com/newsroom/news/scilla-opens-in-dallas-with-a-1-sound-loudspeaker-system/
+- news | FOH | 2026-12-11 | L-Acoustics Named Official Sound Partner of New Nissan Stadium | https://fohonline.com/featured/l-acoustics-named-official-sound-partner-of-new-nissan-stadium/
+- news | FOH | 2026-12-11 | Regietek Deploys Coda Audio System for Stage at Festival of Humanity | https://fohonline.com/featured/regietek-deploys-coda-audio-system-for-stage-at-festival-of-humanity/
+- news | FOH | 2026-12-11 | Permanent Demo Room for dBTechnologies Opens in Florida | https://fohonline.com/newsroom/news/permanent-demo-room-for-dbtechnologies-opens-in-florida/
+- news | FOH | 2026-12-11 | Singapore Church Adopts Sennheiser Spectera | https://fohonline.com/featured/singapore-church-adopts-sennheiser-spectera/
+- news | Mix via Google News | 2026-07-29 | Craig Anderton’s Open Channel: The Price of Pursuing Perfection - Mixonline | https://news.google.com/rss/articles/CBMilwFBVV95cUxNcmZMQlZqcG5FckR2cmhuS1RnREU5WGR6UVJzcll1NmYyUDVHalVmRXotNWFNVjNtVjRlUHY0VVh0VGVSUzdDNDhKMmVWaUdrRllpZTFCd0owYXlJV2R0LVVYb1ItVkV5Z1E0TklmeXBzNmJIM216Qm51YzNfX2xSTTVSNk9jOTFNOE5Uc3oxR0dKMXBTeE44?oc=5
+- news | Mix via Google News | 2026-09-24 | 2026 NAMM TEC Awards Finalists Named - Mixonline | https://news.google.com/rss/articles/CBMifkFVX3lxTE5hQ0hoamJlc3lfdTVKaHRtclQ4V3BtZFRuZjNYS2d2cVNsdmNjYVl0V01sMkhqZEhxbU1NMzQ0dHh5dVVtUG11QXpqY2N5WXd3U3VBdDBjWEpEb2JDWmZSVFdxZlZ5OUVFSEpTS2pFd0ptUlZxTzY4U0FkRzVkUQ?oc=5
+- news | Mix via Google News | 2026-10-28 | HK Audio to Launch Cosmo Line Array in U.S. - Mixonline | https://news.google.com/rss/articles/CBMikwFBVV95cUxQVnNzUDJKa1gzT0FQcW9VVEdXYUZRaVhnNWF5VlhCa0hkdVhqWFdWSjd0eXNjWFJGYXRGc1ZfTWFnYnhWa0Z1NzdUSi1aQXhzYTJQZmV4YjdibVdZNTlQOEhZcDNaUi14aXFPOGg2dXpGQXJiOVl2clQxZ1pVNVdScVRwS0hHZ0hTUWduMG9Va0lWamM?oc=5
+- news | Mix via Google News | 2026-10-30 | Steve Vai on Power, The ‘SatchVai’ Album and More - Mixonline | https://news.google.com/rss/articles/CBMimAFBVV95cUxQMGllaEFpdkE2ZElvTGdCX1dNVVJ1TFFPdTc1cjdlcWdhVXlKZktkdlpMQ2NwbWZUYnlOQ0hKQnN5S0o2dXdQczk1Y25HZDlnX2Vjb3prbWloWUVHclB5QkpqdzVJQU5WdXY1TWlhVE9BenZRMlVTdktMMXlIT3phc0Y5aXZzVms5MDkybzNHTDRNbC1BeXYyRg?oc=5
+- news | Mix via Google News | 2026-11-06 | Naturl Audio AL-1 Limiter Plug-In – A Mix Mini Review - Mixonline | https://news.google.com/rss/articles/CBMikgFBVV95cUxNYzAwQmJhNnZEaGRWeGg3RkhpU1RDbFJjNTJWdC1MS0ZwUUJaTzN4cV9kU25GaHQ4cnBPUTQ3SzE0eVhGM1ZOcVVLRTBOOUVsdE1fQk5sR21aVEJxNy1nUC14amZ4ZTktRlc0OHpMSlNyUFhaUTlLOUE3bGh1Sm40M1BoRjNUeXlfSHY5YWROa0hfdw?oc=5
+- news | Mix via Google News | 2026-11-16 | 69th Annual Grammy Awards’ Engineering and Production Nominations Announced - Mixonline | https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeTczSGJ3NTdkaW4wOXJ5OFdFZmtxZ1dMUXM4SUdJLW9EY0pOYVZVX2dheVdJTEFEYU0yeFE2UHZQdERtU0ZjMEtxNWxBZHREWFpIU0U5TjRocXJKb2xZM1NkVERpVXVKbW9pY1hMYktzbmlDV1gxS0I2b3FJZlNnbjlKcWFhMWx6MDJMeXN0SEVzQllDUThyaDNTSm5vSXBMOGVvdVV4Q2s?oc=5
+- news | Mix via Google News | 2026-11-17 | Eventide Launches SplitEQ 2 Plug-In - Mixonline | https://news.google.com/rss/articles/CBMijwFBVV95cUxQb2VGNTVFaFk2ZlBHdHJVVUZMTERoMkgwZWhwVUZKLTktSU1VQW1RNjk1MURyM2dpQU1RbmhSV2l0aldpanZQSWhyLUJoWHJRU3F2S2d0S2wtSkpUdnVCdWtqd1RHY3ZVMlZfNF9JbmVBZW9FUXNiZXZrOTl1bmtFWmFCb2VfMFM5UlYxRjhmYw?oc=5
+- news | Mix via Google News | 2026-11-17 | Foo Fighters Honor Retiring Monitor Engineer Ian Beveridge - Mixonline | https://news.google.com/rss/articles/CBMimwFBVV95cUxNOTREX0ZINVhtQVNiZExNUlFzUlBYRUt2T08xeWs3NWFSNmF5ekVVckJYMEJ0a2JBdmNfbGo0SUxXX3NNaEltZVJUbDJHUHlRU0wwanFscG5wTldCMk1FZ3Z3a3U0OVljX0dNNklZZmI3TFRNNnE2THF3aGhlb2owOUJVekp2WHF5NXF6dVpFVFFldjhERVlHd0lOWQ?oc=5
+- news | Mix via Google News | 2026-11-17 | Full Sail’s Mix Palace Now Immersive - Mixonline | https://news.google.com/rss/articles/CBMipwFBVV95cUxOb3lvSUpvbDg4Tzl4bXdfQlNtV2lqcGFjUEpRTTN2Y2JmZUwzS3o5MnJ2V21hUXNNSE9UcE00WnZ1NTBQelFpWGEtUDJRdHBQamttSFlTWXFBU3dnSjFYc3BYZmJRQTlMcDdKR091OHAyaWI0MGFNaWRGRWs5cWk3d3BCRm12dlRXa3lYRnRndk5peUdEZk9ISFpYVDhteHZ0VTdaVUxyNA?oc=5
+- news | Mix via Google News | 2026-11-17 | Serato SoundSpace Opens in L.A.’s Arts District - Mixonline | https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeGxCU1RpMlV4Y2s2UDczU2JWSWppa05iMXh5TWRJMHVpLU54VWZIb0tRek5ONFZqZTlLRVZwRUpJN0t2eFlLN1VRM1RQc2JLS1VDbDQ4eEJzMmhmU1BSTXZlZGlDcW9VMzhlNHBNanFldm1BNFFIelpaYXY4dFVMZDNsTld1ZzAw?oc=5
+- news | Mix via Google News | 2026-11-18 | DAS Audio Updates Experience Center with DAD - Mixonline | https://news.google.com/rss/articles/CBMikgFBVV95cUxPMkptNlJIVWgyQVdta2Z1bWJqNjRhUjVvNllPNjFJWkVRRUhvUEVxUUc4eEV3dXZLMHdkME9WbHpXT181WFVZamt3RnVOYU41cTlTUGd3YlkyUUctT3BNeko3MGxYWEhPTk1mR1hJS2xVR1lsdlZqTlBDSDVydHNGdjd3X1NYNkVmSjZvZGZ4aFdNQQ?oc=5
+- news | Mix via Google News | 2026-11-18 | New Studio Installs Binaural Monitoring for Musicians - Mixonline | https://news.google.com/rss/articles/CBMiogFBVV95cUxPaW9CWHE2WFR4V2tNbUxaUDVyTzNobXM0RlFsbkZKUWE5ZkVqNmd5dnpJU3B6SE85WGFJWF9abGVEQ3R2RHdmX0RfSy1TSE1RSEo1QVJacHhxMjZsczRFQzhEelZlWGRlRDlWNVMyZlFyOTVaUTZWM0RsaW45WUFMbE1HRXRvTEY1QlNqdC0tcm1XRDZLY0Q4anM2TDNrQTdNZnc?oc=5
+- news | Mix via Google News | 2026-11-19 | Shoreline College Relocates Music Tech Program - Mixonline | https://news.google.com/rss/articles/CBMilAFBVV95cUxQZWRVSW9KemRYaUNfSjltaURQajVLUGp2V243MGdlNjVLOElrX19EWWRPWkFMYUs2dG9IQmVmcEhwVXBtTFZUeFFibWJ3UmVvdUdoTFM0dUNFejJHd0E5dVhBVjZoOXVmTHJLWHZxZDBSWV9LTmR5ZHVyS0lHS1dHUkJ3dElaMS1Tc1JpUlV6TjQ4bGxP?oc=5
+- news | Mix via Google News | 2026-11-19 | Mixing Hilary Duff’s Arena-Packing World Tour - Mixonline | https://news.google.com/rss/articles/CBMilwFBVV95cUxQSHQtODUzVzI5T2llU1ZXZDdKU2VaZmltb01pdmV3LTRIVTQxdHJnNkNXOTBiaC1yM09VRnNEVUtEclhfZUJlaFNnckh4aFMzdmFyc2I4Y1F4elZJME1ranczcG13RFZlSEtWYjRmZlFLQ0ZZZEdMTVdOTE45aVl0Q2VNSkNMeGFGSnBCcUs0OXNKYWhHSHpr?oc=5
+- news | Mix via Google News | 2026-11-20 | Blackmagic Ambisonic Microphone - Mixonline | https://news.google.com/rss/articles/CBMibkFVX3lxTE9qS1J5UVdWcDBHdHZwU3lQckY5VUJ1bEhQdkV3dnlGRWo1R1NMcmRXc29BQXNYclhnNEttcUNMSUREVkZBeWtsSTlVbkJoU1g1N1ZZLUJXM3RQbXpzRHdZUkhMX3VhLUtzeXMyM1FB?oc=5
+- news | Mix via Google News | 2026-11-20 | CMA Awards Engineering, Production Winners Named - Mixonline | https://news.google.com/rss/articles/CBMiigFBVV95cUxQek9Uay1sVGxhTVpYWUVJVU9HSmp6SXFUbG45b1M5NTk1dzVDZGdoOW9UN3dIbnlIVUtwMVkwVkFZR0Ffel9mdVpuYzE0SC1FM1RhcExrblFsMzNMZGpNbUtoeGVmc3BlUUFhSkNTcUZOU2dWY0xCcU5tTEJWOUlITW84VFhZNjFiWHc?oc=5
+- news | Mix via Google News | 2026-11-24 | WSDG Makes its Mark on the Grammy Awards - Mixonline | https://news.google.com/rss/articles/CBMikgFBVV95cUxQWUxNd3QxVHZNTktrQTNEMzBBVTBKa1RCNVhpUlpxU0tTc0ZWcW5PaWtvWTZIUGFLaGQ1V3cxMUZKbFItUmx1NklHb0RyMmZwcDd5bUdTZ0ZuV002R2RnbUQ4bnpxbXltTEFxZ0lPclp6TnRIakU2cHByaWhhVFRQOXlTMHVzWTJRYk1ld1M3RXhSZw?oc=5
+- news | Mix via Google News | 2026-11-24 | Purdue-Fort Wayne Opens New Music Industry Center - Mixonline | https://news.google.com/rss/articles/CBMilgFBVV95cUxOeDIySEh2RUt1QThXcUNpU1JyOVdvdW5kOW4tVmtxSVRzbHN2WHJOVHJwYkM5ZC1ZbEZicE5QTnpoNTM5RHBCYUI2ak83QWVUY2ZaX1BNakcwc19scWs5RUJYNkZWSnZhRktBN3F0SHJxNVh5TGNBVnd5aFROMXJtZ3JRVlpMRk05THBXR3NNd0ZvWEduNlE?oc=5
+- news | Mix via Google News | 2026-11-30 | Micky Dolenz Gets a Glimpse of FAME (Studios) - Mixonline | https://news.google.com/rss/articles/CBMilAFBVV95cUxPNDhSaWFPVWNqbTg1YlhqUjRMdFVSZ0E1TWVlVUVVX0pjaEdMMk15WEdhT0hzZlZnMGRFUHFYNTZkUENWeE5qRWpRWGNtYnlYS1ZkS0hqX3Y3WDhJS1lLcl9hWTZHTWwybGZkSHY5c2taRTMyNWVZY1JXUm5WbExWS0VOVDNwREJxbWVWbDl6RUhHekZS?oc=5
+- news | Mix via Google News | 2026-12-01 | Milab Updates DC-96 Microphone - Mixonline | https://news.google.com/rss/articles/CBMidkFVX3lxTE9BSTRqNW93Q1RCM0ZSRjZFNE1ZaXVuYlhwUk96R1FFVHJibnA2NDNmVG5Tci10MkxVRDNUX3JNczgzTnlPVU5NbTZiOUk4R2I3Zlp4cUdBR1JsMkhZa0xyaDV0ejdnM3lzUF9zdkE5MVhJOFZodFE?oc=5
+- news | Mix via Google News | 2026-12-02 | Education Agenda Set for 2027 NAMM Show - Mixonline | https://news.google.com/rss/articles/CBMifEFVX3lxTE5sTDBocURtX0JocWVweFcwbWY5bEw3MnFsaGp4UnZ0SU9HZFJKVGJiZXh1LWY0LW1OOGVabXBReWpCdkpHWmZGV2xqMmtsTmNIdzRkeDlCYXk0eU81ekpQamNtUVhXWmpfQ2JnWDhwazkwWllDcmFyTjk3SWE?oc=5
+- news | Mix via Google News | 2026-12-02 | Mix Live Blog: You’re Grounded! - Mixonline | https://news.google.com/rss/articles/CBMia0FVX3lxTFB2b0UzX3JEYm5HSXBjclo1eU1iMmlKbnZrMHBMeTFyM2J2a1VuMWgtbGJGWVFpV093Yks0RWpyVFVMUHRvQUpyM0FtdEtBa0tNX0lWQS16VUhoTzV2Zzh3RS02dFZ2Wi1wUTQ4?oc=5
+- news | Mix via Google News | 2026-12-03 | Industry Organization Rise AV Expands to North America - Mixonline | https://news.google.com/rss/articles/CBMikwFBVV95cUxOTGxvYW1Wc3dfY1VGZVZQSUJ3b2tYeXJrQnhNbWlwQ1dDaWozQWVucGo5eEQwcHZRNXN1V21OZzRZTU9ZeU81Znl4ckZkOFJHanAwSUZaUzVhQ2pNQ3VJZkhBWmRGdGYxTHZsUUFTYkY0LUVrNTQ5bnc5eFg5dEExQ3k5bEpFX1hOWmtkZ0NDSmhLZG8?oc=5
+- news | Mix via Google News | 2026-12-04 | Marinova Goes for the Gold…Microphone - Mixonline | https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMVhCaXhyVlNsVDFqTWQ1RHdKUkUtVS1UUE54RGZmaFR1Y1l5c2N0SG1zRXpoRVRlMVFXVHdrTGpYWmwyYkNNa0RFTVVrMlVKZ3FZRjNPcEptT0hiYXg0ZTJKblQxQkNoVWEzUjBGQkQtYnU1T0x3NWpoeTN1SWhTTTI3X3dvaXhDSVJz?oc=5
+- news | Mix via Google News | 2026-12-08 | Røde Debuts NTH-50 Headphones - Mixonline | https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ1BOVGNDblF6VjBrMlcteW1LdTY1b1RpQi16Wm5NT2R2ZHM4N0hJbm9QNzdTcGo5T2YweDZxTTFOQjB2Wnl0R2o5TEkyZDFpdzdJQ0p3ak9BQjZIZnhPTDlXNmpOWEZMaEdoS1M0N1RyQU01M25YYWtIYmpDRlFGRHZvdGJ0ZkU?oc=5
+- news | Mix via Google News | 2026-12-08 | Powerhouse Arts Plans Spatial Audio Heavy Music Fest - Mixonline | https://news.google.com/rss/articles/CBMinAFBVV95cUxNdzBBc1hXWjdUQXBnZk9Cbk1TVThFMnRiaDhiZjRLcVM4VjZONFBqSFlqX24taXdkMDRyVGswVFFOTG05THRYaG9aNU9EcHlKSmRjYmYwUzh4QzBoSUtndnIwaDdaVW43cjBZblRHR3dyal9VNW5yakVhMml5M2ctU1NhZXNCRVR0TUJEdWhRNWhnT29zVnJtTE9YZ20?oc=5
+- news | Mix via Google News | 2026-12-08 | Golden Globes Original Score and Song Nominations Announced - Mixonline | https://news.google.com/rss/articles/CBMimgFBVV95cUxPODNSUHAySE5kcUNFbkdTaHhNc19zVjYtSVRQenFrZHpMb0RYa0c4YnVfcU15YmZfWGVGWE83ZWdHVVhLYzdXbUlSa1UtZnV5cU9zS0d5T1pNdEQxVzdHdWJnQkZBaEVXWjRyUWtlTENSWWpOcFVUMHNzclVBZ1g2MXBXZnBNWWxaNWFBbV9XZ2NCS3BGYldVeWhn?oc=5
+- news | Mix via Google News | 2026-12-08 | Bringing Stereo Sound to Rush on the Road - Mixonline | https://news.google.com/rss/articles/CBMijAFBVV95cUxONXZUS044ZkNoMkNXNHBoM01IOUNKTk51T1NsRnplT0RoU1ZPRzNJNlJSSmxNNF9ObEVPQzBBT3UtamNuRWVyZkQ2Nm4wRW9vdU1FSUU1RUpZd0NLa1VXUmU5eTI3NU5lUy02TnFnVDY0NnVrTmVobDItQjUxcnYtQXM2d3ZLVk1vQ3phTg?oc=5
+- news | Mix via Google News | 2026-12-09 | Musicares Expands Support for Touring Pros - Mixonline | https://news.google.com/rss/articles/CBMihgFBVV95cUxNbE9zOWFZMUxGUzFCdG0weTFCQTlmTGlCSDl6R3RZU01hbFRxMWFEYUgtT3JWcWtkbFJqak55cUdUdmVkaFg4WENTcHZxQTgyQTRyZDlaTHBZam56c0ZRTlJmQlBnOGVQWVJsN3ZuQUNFSU9seUtEeV9uRU90dHNFRnlOR0dlZw?oc=5
+- news | Mix via Google News | 2026-12-09 | Universal Audio Invites AI Coders to Build Tools for Luna DAW - Mixonline | https://news.google.com/rss/articles/CBMitAFBVV95cUxNZzVrbjNTb2VETzJmZ2JnNjlpY21pcU4yOWdXUkNiNnN5eWVSLTU4ZFNuY3V4WkpyaVZMQmRNVWdUNTEzU1RjMWp3U2xwOVllUHJseXhfc1hOT0tLLUNNWExxS1M1X3FoRzF2WlkwSnVSTkxtN3NmVWp4RjZySzZoRldma3F5ODdTaVB2R0x1bUthbmVqTFp6TXZWbUE0RnE5aHRTUDRqOVp2LUxvdks2YmlycFE?oc=5
+- news | Mix via Google News | 2026-12-10 | Mix Book Review: The Lost Studios - Mixonline | https://news.google.com/rss/articles/CBMigwFBVV95cUxNZV9Pak95enVvSDJkRXdxMUdUWF9aeFQzcXlNazdha0l1ZUdBY2dqNmFpNFh1TmJLUFpjMHhUc011bG1sQ2E3OG1GbmdZck9CbnM3WkMyWnJ5b21FMmppTUswV2lJVzEtSi1scVBTalBsYWYxREJBcDJZU2kwam5WZ3hvRQ?oc=5
+- news | Mix via Google News | 2026-12-10 | Mix Book Review: The Great Book of Vintage Microphones - Mixonline | https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWEdwMjVQaER2RGZ5V1JCQlpLV3hRRGVZYUYzSUpral9WTVpzdU9hV2U5Z1VXNGRrc3QtckpXcVp0VjdmVUVfbTlidE1qT0MxLVJXQzFESVQxclAxRlN5YXEtT2ctajJOUUtBQ0ZpNlRiMnpzQXN6Yko3VXBDeW15b3hhNUpRWFM5b0E5dUVsVGF4bnpvR0hVOEQwdE10d19RLXhMWFFYRmU?oc=5
+- news | Mix via Google News | 2026-12-10 | Tony Winner Updates Both His Studios - Mixonline | https://news.google.com/rss/articles/CBMikwFBVV95cUxNczAzLVNwUDYwd2pQTk5uaVlFUXFTRjRYaktoVGtsOEdYYWlRSXgwM2otY3lMcUhPc1doWDVCemU2c25NaHhvamt0RnMySEp6YVRjZmxaVV9Ja0tNTXR6dk9Hc1psam81MHFodWZhdW9WX244X1hoS1pPVnd3MzJEdlU5NnBKczROOFduVUN5NzlGalU?oc=5
+- news | Mix via Google News | 2026-12-11 | Bandsintown Releases High Notes ’26 Live Music Industry Analysis - Mixonline | https://news.google.com/rss/articles/CBMieEFVX3lxTFBCUzdyUGZCYThlaVZkV0FUS2hsVzk2UEx5Y2hrU1VCRV9na1hQOVExbnVUcG40TGV4aXBUdG5UdnAzTnJtT0lRN09BQTZMU3dNcm1IN0Jwd2ljVmdKX053NUZyaHlZR2k3X3lMZEI0M3hfLVZBcmxHaA?oc=5
+- news | Mix via Google News | 2026-12-11 | bandsintown - Mixonline | https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yUWdxcXVscWg0dWR0MDFmS3JqU3dfRmhBQVRHWVlITW9pVUhOSEtGc0dBY2drODFpWEhTRDhocWF3ZHJGdDlYZEloNUl0M2RjaktF?oc=5
+- news | Mix via Google News | 2026-12-11 | GMS Legacy Award Honoree Announced - Mixonline | https://news.google.com/rss/articles/CBMieEFVX3lxTE55UVBlUGxLMHk5dDY1Q0ZTMjN3UmVGSFJaSUVERXQteFg3N1JlVXdPUHQ3S0QyUWFtWWtkTXdPZmFmdm5pNnh2dGp2U1lEU3pZSzVWdEdkUjNIWTFqZTNlNHFDRnI1M01ZZVVGX29qanI0Z0NtTUZ5RQ?oc=5
+- news | Mix via Google News | 2026-12-11 | Milan’s Sugar Group Adds Dolby Atmos Room - Mixonline | https://news.google.com/rss/articles/CBMikAFBVV95cUxPS3RDOE5qQ0V6cGU3LWtfdHpXLWkxUi1EbUx0WTNZcmtoRXpYYTQwdjdjTXU0MFplenJCaVNqd1gzZzNTMlZHZ3ZlcU1MM2RyNDRPSjRFNXRwbnpIOFAtYzJ1b2V2Yno5bDlmc0RERkNRc1N0SDd6NWp0YnREMlc1N0hwQWlDbElWeWVRX0UtSWM?oc=5
+- news | Mix via Google News | 2026-12-11 | Mix Book Review: Bass Solo—Take One - Mixonline | https://news.google.com/rss/articles/CBMijwFBVV95cUxQSjdnVFhXRk9zc052YlVWdHp6RlRmaUl4TjBiTDd2QjNCR3d0dXlJaXJFdFBlU1FHcnZaVWQwZHZJV2x6VTlRQjNuZjlNeFl3OEdfZGtCSDBiem9VeGdlaWdiamlRLTd3U3RkOEloS0tveTlfeEc1X2RrQlc0RzJGQUd0VWV3MVF5XzlHM196SQ?oc=5
+- news | Mix via Google News | 2026-12-11 | Abbey Road Institute L.A. Opens - Mixonline | https://news.google.com/rss/articles/CBMifEFVX3lxTFBnejZlc0lTUUtLQ0VpY3hHZDI2bXpCbnV4VHVLUXNwc2ZpYkt0YTI3U0NwYldlaFBWRFZRNGVESGhlZjRwcncwck5KWnlpSlY3SGpSSUNuZ1BFNE1uelFPZURDakttMUlMMGN6S0RrMmFpUjh3bndRRWgxd00?oc=5
+- news | Mix via Google News | 2026-12-12 | steve schnur - Mixonline | https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Ia3pVajFCWXhRM1hOTUtNZUlpM3p5OXRXMEp6VVByVVAyaDNHeldMdHFDWUkyMmZ6bGRjZm96NThQTnBkZy1sSHU3NUwzVkhoS3ZDYw?oc=5
+- news | Production Expert | 2026-12-06 | YouTube: Latest To End Payouts On AI-Generated Music - And Goes Further | https://www.production-expert.com/production-expert-1/youtube-latest-to-take-aim-at-ai-generated-music
+- news | Production Expert | 2026-12-07 | Looking After Your Hearing: Why Your Daily Exposure Matters More Than Peak Volume | https://www.production-expert.com/production-expert-1/looking-after-your-hearing-why-your-daily-exposure-matters-more-than-peak-volume
+- news | Production Expert | 2026-12-07 | Immersive Master Pro 1.5.1.0 Adds 4K Visualizer Export And Fixes 3.1.2 IAMF Export | https://www.production-expert.com/production-expert-1/immersive-master-pro-1510-adds-4k-visualizer-export-and-fixes-312-iamf-export
+- news | Production Expert | 2026-12-07 | Is StereoMonoizer The Best Automatic Mix Prep You’ve Never Tried? | https://www.production-expert.com/production-expert-1/is-stereomonoizer-the-best-automatic-mix-prep-youve-never-tried
+- news | Production Expert | 2026-12-07 | SynthMaster 2 Hybrid Synth Is Free For One Week On Desktop And iOS | https://www.production-expert.com/production-expert-1/synthmaster-2-hybrid-synth-is-free-for-one-week-on-desktop-and-ios
+- news | Production Expert | 2026-12-08 | zplane PEEL STEMS 2.1 Adds Individual Outputs For Each Separated Stem | https://www.production-expert.com/production-expert-1/zplane-peel-stems-21-adds-individual-outputs-for-each-separated-stem
+- news | Production Expert | 2026-12-08 | Sound Devices 8-Series v12 Firmware Records Fader And Pan Moves So Production Mixes Can Be Revised | https://www.production-expert.com/production-expert-1/sound-devices-8-series-v12-firmware-records-fader-and-pan-moves-so-production-mixes-can-be-revised
+- news | Production Expert | 2026-12-08 | Kraxton Labs Session Architect Organises Music Multitracks And Post AAFs Into Mix-Ready Sessions | https://www.production-expert.com/production-expert-1/kraxton-labs-session-architect-organises-music-multitracks-and-post-aafs-into-mix-ready-sessions-1
+- news | Production Expert | 2026-12-08 | Third Channel Hydra Moves A Whole 5.1 To 9.1.6 Bed As One Group | https://www.production-expert.com/production-expert-1/third-channel-hydra-moves-a-whole-51-to-916-bed-as-one-group
+- news | Production Expert | 2026-12-08 | What's New In FabFilter Twin 3? Effects, Arp And Full MPE | https://www.production-expert.com/production-expert-1/whats-new-in-fabfilter-twin-3-effects-arp-and-full-mpe
+- news | Production Expert | 2026-12-09 | EDL2PTX: Free EDL to PTX Converter for Post Audio 2026 | https://www.production-expert.com/production-expert-1/edl2ptx-free-edl-to-pro-tools-converter
+- news | Production Expert | 2026-12-09 | MeldaProduction Version 18 Adds MReverbDesigner, MResonanceKiller And CLAP Support Across Its Plugins | https://www.production-expert.com/production-expert-1/meldaproduction-version-18-adds-mreverbdesigner-mresonancekiller-and-clap-support-across-its-plugins
+- news | Production Expert | 2026-12-09 | StemStation First Look: Automated Stem Prints For Pro Tools | https://www.production-expert.com/production-expert-1/stemstation-first-look-automated-stem-prints-for-pro-tools
+- news | Production Expert | 2026-12-10 | Want To Save Money In Your Studio? Read This | https://www.production-expert.com/production-expert-1/want-to-save-money-in-your-studio-read-this
+- news | Production Expert | 2026-12-10 | KRK Mesh Brings Wireless Grouping And EQ To V Series Five Monitors, But Not Measured Room Correction | https://www.production-expert.com/production-expert-1/krk-mesh-brings-wireless-grouping-and-eq-to-v-series-five-monitors-but-not-measured-room-correction
+- news | Production Expert | 2026-12-10 | NoiseWorks VoiceAssist 2.0 Adds Editable Module Lanes And A Faster Clean | https://www.production-expert.com/production-expert-1/noiseworks-voiceassist-20-adds-editable-module-lanes-and-a-faster-clean
+- news | Production Expert | 2026-12-10 | NUGEN VisLM 3: Stems Mode, LDR and QC Reports Explained | https://www.production-expert.com/production-expert-1/nugen-vislm-3-stems-mode-ldr-and-qc-reports-explained
+- news | Production Expert | 2026-12-11 | LANDR Opens Fair Trade AI Licensing To Artists Distributed Elsewhere, With A $10 Advance Per Track | https://www.production-expert.com/production-expert-1/landr-opens-fair-trade-ai-licensing-to-artists-distributed-elsewhere-with-a-10-advance-per-track
+- news | Production Expert | 2026-12-11 | Big Rip Audio Launches The Big Rip, A Neural Time And Pitch AudioSuite Plugin For Pro Tools | https://www.production-expert.com/production-expert-1/big-rip-audio-launches-the-big-rip-a-neural-time-and-pitch-audiosuite-plugin-for-pro-tools
+- news | Production Expert | 2026-12-12 | AAFmonger: Free AAF to Pro Tools Conform Tool for 2026 | https://www.production-expert.com/production-expert-1/aafmonger-aaf-to-pro-tools-session-free-tool-from-loudness-films
+- blog | REAPER Tips | 2023-11-28 | Drum Racks in REAPER (Ableton Style) | https://reapertips.com/post/drum-racks-in-reaper
+- blog | REAPER Tips | 2023-11-29 | Mind-Blowing MIDI Note Generator in REAPER (MIDI Ex Machina) | https://reapertips.com/post/mind-blowing-midi-note-generator-in-reaper-midi-ex-machina
+- blog | REAPER Tips | 2023-11-30 | Split MIDI Items Using Mouse Wheel in REAPER | https://reapertips.com/post/split-midi-items-using-mouse-wheel-in-reaper
+- blog | REAPER Tips | 2024-01-15 | How to stop REAPER from looping items | https://reapertips.com/post/how-to-stop-reaper-from-looping-items
+- blog | REAPER Tips | 2024-01-17 | Why REAPER is not saving your project settings | https://reapertips.com/post/why-reaper-is-not-saving-your-project-settings
+- blog | REAPER Tips | 2024-01-20 | Practice your timing with MIDI Rhythm Trainer for REAPER | https://reapertips.com/post/practice-your-timing-with-midi-rhythm-trainer-for-reaper
+- blog | REAPER Tips | 2024-01-30 | Best Settings for REAPER 7 (2026) | https://reapertips.com/post/best-settings-for-reaper-7
+- blog | REAPER Tips | 2024-02-01 | Best MIDI Settings for REAPER’s MIDI Editor | https://reapertips.com/post/best-midi-settings-for-reaper-s-midi-editor
+- blog | REAPER Tips | 2024-02-06 | How to insert MIDI notes in one click in REAPER | https://reapertips.com/post/how-to-insert-midi-notes-in-one-click-in-reaper
+- blog | REAPER Tips | 2024-02-07 | The proper way to save projects in REAPER 7 | https://reapertips.com/post/the-proper-way-to-save-projects-in-reaper-7
+- blog | REAPER Tips | 2024-02-19 | Best Utility Scripts in REAPER | https://reapertips.com/post/best-utility-scripts-in-reaper
+- blog | REAPER Tips | 2024-02-21 | How to export & import REAPER settings | https://reapertips.com/post/how-to-export-import-reaper-settings
+- blog | REAPER Tips | 2024-03-24 | Instantly convert audio to MIDI in REAPER | https://reapertips.com/post/instantly-convert-audio-to-midi-in-reaper
+- blog | REAPER Tips | 2024-03-30 | How to convert drums to MIDI in REAPER | https://reapertips.com/post/how-to-convert-drums-to-midi-in-reaper
+- blog | REAPER Tips | 2024-04-08 | How to share a REAPER project with someone | https://reapertips.com/post/how-to-share-a-reaper-project-with-someone
+- blog | REAPER Tips | 2024-08-03 | The Theme Adjuster for REAPER 7: A Comprehensive Guide | https://reapertips.com/post/the-theme-adjuster-for-reaper-7-a-comprehensive-guide
+- blog | REAPER Tips | 2024-08-06 | Quickest way to color tracks & items in REAPER | https://reapertips.com/post/quickest-way-to-color-tracks-items-in-reaper
+- blog | REAPER Tips | 2024-09-29 | Quickest way to add icons to your tracks | https://reapertips.com/post/quickest-way-to-add-icons-to-your-tracks
+- blog | REAPER Tips | 2025-06-23 | Instantly phase align audio in REAPER | https://reapertips.com/post/instantly-phase-align-audio-in-reaper
+- blog | REAPER Tips | 2026-03-02 | Massive update to regions and markers in REAPER v7.62 | https://reapertips.com/post/massive-update-to-regions-and-markers-in-reaper-v7-62
+- blog | REAPER Tips | 2026-03-16 | What happened to REAPER in a year? | https://reapertips.com/post/what-happened-to-reaper-in-a-year
+- blog | REAPER Tips | 2026-03-19 | How to change waveform size in REAPER | https://reapertips.com/post/change-waveform-size
+- blog | REAPER Tips | 2026-03-19 | Reapertips Theme – Complete Guide | https://reapertips.com/post/reapertips-theme-complete-guide
+- blog | REAPER Tips | 2026-03-20 | Should you delete Reapeaks files from REAPER? | https://reapertips.com/post/should-you-delete-reapeaks-files
+- blog | REAPER Tips | 2026-03-21 | REAPER Dark Mode on Windows?! | https://reapertips.com/post/reaper-dark-mode-on-windows
+- blog | REAPER Tips | 2026-03-22 | How to reduce latency in REAPER | https://reapertips.com/post/how-to-reduce-latency-in-reaper
+- blog | REAPER Tips | 2026-03-28 | Theme Replacer: Build Your Own Hybrid REAPER Theme | https://reapertips.com/post/theme-replacer-build-your-own-hybrid-reaper-theme
+- blog | REAPER Tips | 2026-03-29 | Best REAPER 7 Themes (2026) | https://reapertips.com/post/best-reaper-7-themes-2026
+- blog | REAPER Tips | 2026-03-29 | How to export audio in REAPER | https://reapertips.com/post/how-to-export-audio-in-reaper
+- blog | REAPER Tips | 2026-04-22 | The Ultimate Guide to Recording Guitar in REAPER | https://reapertips.com/post/the-ultimate-guide-to-recording-guitar-in-reaper
+- blog | REAPER Tips | 2026-08-09 | REAPER finally added empty FX slots | https://reapertips.com/post/reaper-finally-added-empty-fx-slots
+- blog | REAPER Tips | 2026-08-09 | How to use track templates in REAPER | https://reapertips.com/post/how-to-use-track-templates-in-reaper
+- blog | REAPER Tips | 2026-08-10 | Level up your transport bar with Gridbox and Chordbox for REAPER | https://reapertips.com/post/level-up-your-transport-bar-with-gridbox-and-chordbox-for-reaper
+- blog | REAPER Tips | 2026-08-12 | REAPER automation modes explained | https://reapertips.com/post/reaper-automation-modes-explained
+- blog | REAPER Tips | 2026-08-23 | This script draws compression right into your waveform | https://reapertips.com/post/this-script-draws-compression-right-into-your-waveform
+- blog | REAPER Tips | 2026-09-30 | REAPER finally has dark mode on Windows? | https://reapertips.com/post/reaper-dark-mode-on-windows-native
+- blog | REAPER Tips | 2026-10-25 | REAPER 7.83 comes with 39 new free plugins? | https://reapertips.com/post/reaper-7-83-chmaha-plugins
+- blog | REAPER Tips | 2026-10-30 | JS Final Boss: Free grungy distortion for REAPER | https://reapertips.com/post/js-final-boss-saike
+- blog | REAPER Tips | 2026-11-01 | The Golden Age of REAPER Scripts | https://reapertips.com/post/reaper-script-showcase
+- blog | REAPER Tips | 2026-11-14 | Installing REAPER extras just got WAY easier! | https://reapertips.com/post/reaper-7-86-reaperpkg
+- news | Sound On Sound | 2026-11-30 | Universal Audio release Paradise Guitar Studio 2 | https://www.soundonsound.com/news/universal-audio-release-paradise-guitar-studio-2
+- news | Sound On Sound | 2026-12-01 | Telepathic Instruments launch Orchid V | https://www.soundonsound.com/news/telepathic-instruments-launch-orchid-v
+- news | Sound On Sound | 2026-12-01 | Waves introduce Rogue Modules | https://www.soundonsound.com/news/waves-introduce-rogue-modules
+- news | Sound On Sound | 2026-12-02 | The Crow Hill Company release GUM | https://www.soundonsound.com/news/crow-hill-company-release-gum
+- news | Sound On Sound | 2026-12-02 | Tarn Audio reveal Wavefile & Overview | https://www.soundonsound.com/news/tarn-audio-reveal-wavefile-overview
+- news | Sound On Sound | 2026-12-02 | Q Up Arts MusicSketch 4.0 now available | https://www.soundonsound.com/news/q-arts-musicsketch-40-now-available
+- news | Sound On Sound | 2026-12-03 | Swivel Audio announce HitStrip 2 | https://www.soundonsound.com/news/swivel-audio-announce-hitstrip-2
+- news | Sound On Sound | 2026-12-03 | Sony launch the UAB-C200 DAC | https://www.soundonsound.com/news/sony-launch-uab-c200-dac
+- news | Sound On Sound | 2026-12-04 | Scaler release Liquify | https://www.soundonsound.com/news/scaler-release-liquify
+- news | Sound On Sound | 2026-12-04 | Headroom Samples introduce Ravage | https://www.soundonsound.com/news/headroom-samples-introduce-ravage
+- news | Sound On Sound | 2026-12-04 | Milab's DC-96 returns | https://www.soundonsound.com/news/milabs-dc-96-returns
+- news | Sound On Sound | 2026-12-04 | Sonarworks launch Best Studio Headphones 2026 report | https://www.soundonsound.com/news/sonarworks-launch-best-studio-headphones-2026-report
+- news | Sound On Sound | 2026-12-05 | SongFlip launch music link converter | https://www.soundonsound.com/news/songflip-launch-music-link-converter
+- news | Sound On Sound | 2026-12-06 | Lanes from ebbandflow | https://www.soundonsound.com/news/lanes-ebbandflow
+- news | Sound On Sound | 2026-12-07 | Luma Audio introduce Luma FX | https://www.soundonsound.com/news/luma-audio-introduce-luma-fx
+- news | Sound On Sound | 2026-12-07 | Dronar 1.5 from Gothic Instruments | https://www.soundonsound.com/news/dronar-15-gothic-instruments
+- news | Sound On Sound | 2026-12-07 | Smokestack Sounds launch Snapshot Piano | https://www.soundonsound.com/news/smokestack-sounds-launch-snapshot-piano
+- news | Sound On Sound | 2026-12-08 | Sound Devices reveal 8-Series v12 Firmware | https://www.soundonsound.com/news/sound-devices-reveal-8-series-v12-firmware
+- news | Sound On Sound | 2026-12-08 | Korg announce the SQ-1 MkII | https://www.soundonsound.com/news/korg-announce-sq-1-mkii
+- news | Sound On Sound | 2026-12-08 | 1010music announce Plugin SDK | https://www.soundonsound.com/news/1010music-announce-plugin-sdk
+- news | Sound On Sound | 2026-12-09 | Instant Audio release Tetrasonic | https://www.soundonsound.com/news/instant-audio-release-tetrasonic
+- news | Sound On Sound | 2026-12-09 | Bitwig Studio 6.2 beta arrives | https://www.soundonsound.com/news/bitwig-studio-62-beta-arrives
+- news | Sound On Sound | 2026-12-09 | MeldaProduction version 18 announced | https://www.soundonsound.com/news/meldaproduction-version-18-announced
+- news | Sound On Sound | 2026-12-10 | Erica Synths unveil the Bullfrog Mix | https://www.soundonsound.com/news/erica-synths-unveil-bullfrog-mix
+- news | Sound On Sound | 2026-12-10 | LANDR launch Fair Trade AI Access | https://www.soundonsound.com/news/landr-launch-fair-trade-ai-access
+- news | Sound On Sound | 2026-12-10 | Dreamtonics release Instrument X: Orchestral Strings Collection 2 | https://www.soundonsound.com/news/dreamtonics-release-instrument-x-orchestral-strings-collection-2
+- news | Sound On Sound | 2026-12-11 | Techivation introduce Loudener | https://www.soundonsound.com/news/techivation-introduce-loudener
+- news | Sound On Sound | 2026-12-11 | Overloud add Studio Sessions III to REmatrix | https://www.soundonsound.com/news/overloud-add-studio-sessions-iii-rematrix
+- news | Sound On Sound | 2026-12-12 | Universal Audio reveal UA Universe beta | https://www.soundonsound.com/news/universal-audio-reveal-ua-universe-beta
+- news | Sound On Sound | 2026-12-13 | EarPark from Audified | https://www.soundonsound.com/news/earpark-audified
+- blog | SoundGirls | 2026-10-12 | When an Internship May Not Be What It Seems | https://soundgirls.org/when-an-internship-may-not-be-what-it-seems/
+- blog | SoundGirls | 2026-10-12 | SoundGirls Sexual Harassment Policy | https://soundgirls.org/soundgirls-sexual-harassment-policy/
+- blog | SoundGirls | 2026-10-17 | Jamie Baker – Sound Designer, Audio Engineer, and Educator | https://soundgirls.org/jamie-baker-sound-designer-audio-engineer-and-educator/
+- blog | SoundGirls | 2026-10-17 | Welcome to SoundGirls | https://soundgirls.org/welcome-to-soundgirls/
+- blog | SoundGirls | 2026-10-20 | Breaking Down Barriers: 10 Audio Accessibility Alliance Scholarships | https://soundgirls.org/breaking-down-barriers-10-audio-accessibility-alliance-scholarships/
+- blog | SoundGirls | 2026-11-13 | Kat Jackson – Audio Producer, Director, and Storyteller | https://soundgirls.org/kat-jackson-audio-producer-director-and-storyteller/
+- blog | SoundGirls | 2026-11-28 | Asian and Pacific Islander Grants Available | https://soundgirls.org/asian-and-pacific-islander-grants-available-2/
+- blog | SoundGirls | 2026-11-29 | ¡Dos días de audio, aprendizaje y comunidad, con sesiones en español! | https://soundgirls.org/dos-dias-de-audio-aprendizaje-y-comunidad-con-sesiones-en-espanol/
+- blog | SoundGirls | 2026-11-29 | Spotlight on Europe: Explore Our Conference Lineup | https://soundgirls.org/spotlight-on-europe-explore-our-conference-lineup/
+- blog | SoundGirls | 2026-11-29 | Sneak Peek – Digital Gift Bags – SGVC2026 | https://soundgirls.org/sneak-peek-digital-gift-bags-sgvc2026/
+- news | Synthtopia | 2026-12-11 | New iPad Looper, DaCapo, Builds Live Arrangements With One Press Of Record | https://www.synthtopia.com/content/2026/12/11/new-ipad-looper-dacapo-builds-live-arrangements-with-one-press-of-record/
+- news | Synthtopia | 2026-12-11 | SinTH2 Engine Version Brings Monster Synth Power To Compact Desktop Format | https://www.synthtopia.com/content/2026/12/11/sinth2-engine-version-brings-monster-synth-power-to-compact-desktop-format/
+- news | Synthtopia | 2026-12-11 | Echoes Celebrates 50 Years Of Jean-Michel Jarre’s Oxygène With New Documentary | https://www.synthtopia.com/content/2026/12/11/echoes-jean-michel-jarre-oxygene-50th-documentary/
+- news | Synthtopia | 2026-12-11 | Free Ableton Instruments Capture The Sound Of The Rare Reverbophone | https://www.synthtopia.com/content/2026/12/11/free-ableton-instruments-capture-the-sound-of-the-rare-reverbophone/
+- news | Synthtopia | 2026-12-11 | Free JP8k Browser Synth Takes Inspiration From Roland JP-8000 | https://www.synthtopia.com/content/2026/12/11/free-jp8k-browser-synth-takes-inspiration-from-roland-jp-8000/
+- news | Synthtopia | 2026-12-11 | Future Retro Introduces SWYNX 2 Sync Hub With Four MIDI/DIN Outputs | https://www.synthtopia.com/content/2026/12/11/future-retro-introduces-swynx-2-sync-hub-with-four-midi-din-outputs/
+- news | Synthtopia | 2026-12-12 | FUNDUS Brings 12 Retro Synths To The TrimUI Brick & Brick Pro | https://www.synthtopia.com/content/2026/12/12/fundus-brings-12-retro-synths-to-the-trimui-brick-brick-pro/
+- news | Synthtopia | 2026-12-12 | Circuit Happy Introduces Missing Link Packs For Wireless Studio Sync | https://www.synthtopia.com/content/2026/12/12/circuit-happy-introduces-missing-link-packs-for-wireless-studio-sync/
+- news | Synthtopia | 2026-12-12 | Carousel Is A Six-Voice Round-Robin Synthesizer Built Around Daisy Seed | https://www.synthtopia.com/content/2026/12/12/carousel-is-a-six-voice-round-robin-synthesizer-built-around-daisy-seed/
+- news | Synthtopia | 2026-12-12 | D’Orchestra Is A Free Crumar Performer String Machine Plugin | https://www.synthtopia.com/content/2026/12/12/dorchestra-is-a-free-crumar-performer-string-machine-plugin/
+- news | Synthtopia | 2026-12-13 | Noaidi Is An Open-Hardware 32-Voice FPGA Synthesizer (First Look) | https://www.synthtopia.com/content/2026/12/13/noaidi-is-an-open-hardware-32-voice-fpga-synthesizer-first-look/
+- news | Synthtopia | 2026-12-13 | Steve Reich’s Electric Counterpoint On M-VAVE FM-1 | https://www.synthtopia.com/content/2026/12/13/steve-reichs-electric-counterpoint-on-m-vave-fm-1/
+- news | Synthtopia | 2026-12-13 | JoySynth Turns Your Game Controller Into A Music Workstation | https://www.synthtopia.com/content/2026/12/13/joysynth-turns-your-game-controller-into-a-music-workstation/
+- news | Synthtopia | 2026-12-13 | Tensorpunk Releases VAELIS Neural Resampler For Sound Design, DJ Performance | https://www.synthtopia.com/content/2026/12/13/tensorpunk-releases-vaelis-neural-resampler-for-sound-design-dj-performance/
+- news | Synthtopia | 2026-12-13 | MySynthesizers.online Adds Browser Synth Editors, MIDI DAW And USB Modules | https://www.synthtopia.com/content/2026/12/13/mysynthesizers-online-adds-browser-synth-editors-midi-daw-and-usb-modules/
+- news | Tape Op | 2026-11-14 | Behind The Gear with Dave Pearlman of Pearlman Microphones | https://tapeop.com/interviews/176/dave-pearlman-of-pearlman-of-pearlman-microphones
+- news | Tape Op | 2026-11-14 | Bobby Weir: Blue Mountain 10th Anniversary Reissue | https://tapeop.com/blog/2026/11/14/bobby-weir
+- news | Tape Op | 2026-11-15 | Brian Ahern Remembered | https://tapeop.com/blog/2026/11/15/brian-ahern
+- news | Tape Op | 2026-11-16 | Sylvan Esso | https://tapeop.com/interviews/176/sylvan-esso
+- news | Tape Op | 2026-11-17 | Daniele Luppi | https://tapeop.com/interviews/176/daniele-luppi
+- news | Tape Op | 2026-11-17 | Mouse on Mars meet Lee "Scratch" Perry | https://tapeop.com/interviews/176/mouse-on-mars-meet-lee-scratch-perry
+- news | Tape Op | 2026-11-17 | Carlos de la Garza | https://tapeop.com/interviews/176/carlos-de-la-garza
+- news | Tape Op | 2026-11-17 | Cabaret Voltaire | https://tapeop.com/interviews/176/cabaret-voltaire
+- news | Tape Op | 2026-11-17 | James Ellis Ford | https://tapeop.com/interviews/176/james-ellis-ford
+- news | Tape Op | 2026-11-17 | Pamela Z | https://tapeop.com/interviews/176/pamela-z
+- news | Tape Op | 2026-11-17 | Thao Nguyen | https://tapeop.com/interviews/176/thao-nguyen
+- news | Tape Op | 2026-11-17 | Julia Holter | https://tapeop.com/interviews/176/julia-holter
+- news | Tape Op | 2026-11-17 | King Tuff | https://tapeop.com/interviews/176/king-tuff
+- news | Tape Op | 2026-11-17 | Pro Executive studio chair | https://tapeop.com/reviews/gear/176/pro-executive-studio-chair
+- news | Tape Op | 2026-11-17 | Turbo Tuner strobe-tuner pedal | https://tapeop.com/reviews/gear/176/turbo-tuner-strobe-tuner-pedal
+- news | Tape Op | 2026-11-17 | HexDrums analog drum machine | https://tapeop.com/reviews/gear/176/hexdrums-analog-drum-machine
+- news | Tape Op | 2026-11-17 | ARA = Audio Random Access | https://tapeop.com/reviews/gear/173/ara-audio-random-access
+- news | Tape Op | 2026-11-17 | Stranded in the Future (book) | https://tapeop.com/reviews/gear/176/stranded-in-the-future-book
+- news | Tape Op | 2026-11-17 | LW6 wireless studio headphones | https://tapeop.com/reviews/gear/176/lw6-wireless-studio-headphones
+- news | Tape Op | 2026-11-17 | PhaseLock phase alignment plug-in | https://tapeop.com/reviews/gear/176/phaselock-phase-alignment-plug-in
+- news | Tape Op | 2026-11-17 | Atelier plug-in suite | https://tapeop.com/reviews/gear/176/atelier-plug-in-suite
+- news | Tape Op | 2026-11-17 | H9 Harmonizer® Gen 2 | https://tapeop.com/reviews/gear/176/h9-harmonizer-gen-2
+- news | Tape Op | 2026-11-17 | MM-520 headphones | https://tapeop.com/reviews/gear/176/mm-520-headphones
+- news | Tape Op | 2026-11-17 | Acoustica 8 Ultimate audio editor | https://tapeop.com/reviews/gear/176/acoustica-8-ultimate-audio-editor
+- news | Tape Op | 2026-11-17 | Quad Tutti 4 channel mic preamp | https://tapeop.com/reviews/gear/176/quad-tutti-4-channel-mic-preamp
+- news | Tape Op | 2026-11-17 | Volt 1 Gen 2 & Volt 4P Max USB audio interfaces | https://tapeop.com/reviews/gear/176/volt-1-gen-2-and-volt-4p-max-usb-audio-interfaces
+- news | Tape Op | 2026-11-17 | Osmose CE controller | https://tapeop.com/reviews/gear/176/osmose-ce-controller
+- news | Tape Op | 2026-11-17 | V1 gen2+LOLLI Pencil Condenser Kit mic | https://tapeop.com/reviews/gear/176/v1-gen2-lolli-pencil-condenser-kit-mic
+- news | Tape Op | 2026-11-23 | Overdubbed with SASAMI: EP5 - Sleater-Kinney | https://tapeop.com/podcast/ep-5-sleater-kinney
+- news | Tape Op | 2026-11-23 | New album and videos from Fontaines D.C. produced by James Ellis Ford | https://tapeop.com/blog/2026/11/23/new-album-and-videos-from-fontaines-d-c-produced-by-james-ellis-ford
+- news | Tape Op | 2026-11-23 | New Music from Mary Lattimore and Julianna Barwick: Threshold | https://tapeop.com/blog/2026/11/23/new-music-from-mary-lattimore-and-julianna-barwick-threshold
+- news | Tape Op | 2026-11-23 | Brian Eno & J. Peter Schwalm - Intenser live EP and video | https://tapeop.com/blog/2026/11/23/brian-eno-and-j-peter-schwalm-intenser-live-ep-and-video
+- news | Tape Op | 2026-11-27 | AAA Recording Process from RTM | https://tapeop.com/blog/2026/11/27/aaa-recording-process-from-rtm
+- news | Tape Op | 2026-12-03 | Sufjan Stevens and a 410 Piece Marching Band - Video | https://tapeop.com/blog/2026/12/03/sufjan-stevens-and-a-410-piece-marching-band-video
+- news | Tape Op | 2026-12-05 | Flex-10 USB interface | https://tapeop.com/reviews/gear/177/flex-10-usb-interface
+- news | Tape Op | 2026-12-05 | The Lost Morphine Album: Cocoon | https://tapeop.com/blog/2026/12/05/the-lost-morphine-album-cocoon
+- news | Tape Op | 2026-12-11 | King Gizzard and the Lizard Wizard: Entropy | https://tapeop.com/blog/2026/12/11/king-gizzard-and-the-lizard-wizard-entropy
+- news | Tape Op | 2026-12-11 | Bayonne | https://tapeop.com/interviews/177/bayonne
+- news | Tape Op | 2026-12-12 | Joy Division – Eternal the Live Box Set | https://tapeop.com/blog/2026/12/12/joy-division-eternal-the-live-box-set
+- news | Tape Op | 2026-12-12 | New Tape Op T-Shirt and Poster from King Tuff | https://tapeop.com/blog/2026/12/12/n
+- blog | The REAPER Blog | 2025-06-18 | Auto Phase Align Multi-track Drums in REAPER 7.40 | https://reaper.blog/2025/06/auto-phase-align-multi-track-drums-in-reaper-7-40/
+- blog | The REAPER Blog | 2025-08-16 | What’s New in REAPER v7.43 update – one-shot scrub, mono fx and more | https://reaper.blog/2025/08/743-update/
+- blog | The REAPER Blog | 2025-09-23 | What’s New in REAPER v7.46 update – Pin tracks, Solo Bus, tempo envelope curves and more! | https://reaper.blog/2025/09/746-update/
+- blog | The REAPER Blog | 2025-10-08 | New features in REAPER 7.48 – Low Pass Item Fade; save/load latch presets and more | https://reaper.blog/2025/10/748-update/
+- blog | The REAPER Blog | 2025-11-28 | How to use REAPER Toolbar Creator | https://reaper.blog/2025/11/how-to-use-reaper-toolbar-creator/
+- blog | The REAPER Blog | 2025-12-17 | What’s New in REAPER 7.49-56 Updates – hi res spectrogram, tcp infoblock, faster renders and more | https://reaper.blog/2025/12/749-56-update/
+- blog | The REAPER Blog | 2026-02-04 | WT Graphical Sends Script for REAPER 7 | https://reaper.blog/2026/02/wt-graphical-sends-script-for-reaper-7/
+- blog | The REAPER Blog | 2026-02-05 | Pink Noise Cymbal Smoother | https://reaper.blog/2026/02/pink-noise-cymbal-smoother/
+- blog | The REAPER Blog | 2026-02-08 | Video Cut Detection Editor Script for REAPER | https://reaper.blog/2026/02/video-cut-detection-editor-script-for-reaper/
+- blog | The REAPER Blog | 2026-02-18 | ReaWhoosh Generator REAPER Script | https://reaper.blog/2026/02/reawhoosh-generator-reaper-script/
+- blog | The REAPER Blog | 2026-03-03 | What’s New in REAPER v7.62 – HUGE Ruler, Regions, and Markers overhaul! | https://reaper.blog/2026/03/762-update/
+- blog | The REAPER Blog | 2026-03-14 | How to use REAPER Theme Replacer | https://reaper.blog/2026/03/digitt-theme-replacer/
+- blog | The REAPER Blog | 2026-03-20 | What’s New in REAPER 7.66 – the FFMPEG Update and more | https://reaper.blog/2026/03/766-update/
+- blog | The REAPER Blog | 2026-04-10 | Getting Started Media Composing in REAPER with Joel Schwartz | https://reaper.blog/2026/04/media-composing-basics/
+- blog | The REAPER Blog | 2026-04-19 | Video Tools Course updated | https://reaper.blog/2026/04/video-tools-course-update-2026/
+- blog | The REAPER Blog | 2026-05-03 | What’s New in REAPER 7.71 – Non-destructive sample editing and more | https://reaper.blog/2026/05/771-update/
+- blog | The REAPER Blog | 2026-05-11 | He automated all the boring parts of being a composer | https://reaper.blog/2026/05/joel-schwartz-composing/
+- blog | The REAPER Blog | 2026-06-12 | What’s New in REAPER 7.74 – Multi-Mono/Stereo FX Containers, sample edit improvements and more! | https://reaper.blog/2026/06/774-update/
+- blog | The REAPER Blog | 2026-06-25 | What’s New in REAPER 7.75 – Mixer slots and sample edit spectral repair | https://reaper.blog/2026/06/775-update/
+- blog | The REAPER Blog | 2026-09-10 | What’s New in REAPER 7.77-79 | https://reaper.blog/2026/09/779-update/
+- blog | The REAPER Blog | 2026-09-30 | What’s New in REAPER 7.81 – Dark mode for all, new color window and more | https://reaper.blog/2026/09/781-update/
+- blog | The REAPER Blog | 2026-10-27 | What’s New in REAPER v7.83 – New Instruments and FX; better MIDI learn and more | https://reaper.blog/2026/10/783-update/
+- blog | The REAPER Blog | 2026-10-29 | Making a JSFX UI is probably harder than you think | https://reaper.blog/2026/10/jsfx-ui-with-tukan/
+- blog | The REAPER Blog | 2026-11-09 | Session Organizer by REAPER Brasil | https://reaper.blog/2026/11/session-organizer-by-reaper-brasil/
+- blog | The REAPER Blog | 2026-11-16 | A new way to share: .ReaperPkg | https://reaper.blog/2026/11/a-new-way-to-share-reaperpkg/
+- news | rAVe | 2026-12-04 | Planar Expands Planar Mantis Series | https://ravepubs.com/planar-expands-planar-mantis-series/
+- news | rAVe | 2026-12-04 | Green Hippo Launches Portamus at LDI 2026 | https://ravepubs.com/green-hippo-launches-portamus-at-ldi-2026/
+- news | rAVe | 2026-12-07 | Laz Harris Appointed as Head of Sales, APAC at HK Audio | https://ravepubs.com/laz-harris-appointed-as-head-of-sales-apac-at-hk-audio/
+- news | rAVe | 2026-12-07 | Martin Audio Wavefront Precision WPS Delivers Acoustic Excellence at North Carolina Symphony’s Meymandi Concert Hall | https://ravepubs.com/martin-audio-wavefront-precision-wps-delivers-acoustic-excellence-at-north-carolina-symphonys-meymandi-concert-hall/
+- news | rAVe | 2026-12-07 | Robert Bowden Design Launches Nine dvLED Frame Kits With Cabinet-Specific Brackets | https://ravepubs.com/robert-bowden-design-launches-nine-dvled-frame-kits-with-cabinet-specific-brackets/
+- news | rAVe | 2026-12-07 | Luminex to Showcase Converged AV Networking at LDI 2026 | https://ravepubs.com/luminex-to-showcase-converged-av-networking-at-ldi-2026/
+- news | rAVe | 2026-12-07 | KMH Integration Expands Streaming Lab to Help Customers Navigate ST 2110, NDI and SDI Workflows | https://ravepubs.com/kmh-integration-expands-streaming-lab-to-help-customers-navigate-st-2110-ndi-and-sdi-workflows/
+- news | rAVe | 2026-12-07 | ASCENDO Introduces THE19 and THE19-2 Shallow Subwoofers, Bringing Larger Drivers to an Ultra-Shallow Footprint | https://ravepubs.com/ascendo-introduces-the19-and-the19-2-shallow-subwoofers-bringing-larger-drivers-to-an-ultra-shallow-footprint/
+- news | rAVe | 2026-12-07 | Absen Launches AE Max Transparent LED Display for Live Events and Touring | https://ravepubs.com/absen-launches-ae-max-transparent-led-display-for-live-events-and-touring/
+- news | rAVe | 2026-12-07 | Follow-Me and ACT Entertainment Announce USA and Canada Distribution Partnership | https://ravepubs.com/follow-me-and-act-entertainment-announce-usa-and-canada-distribution-partnership/
+- news | rAVe | 2026-12-07 | AtlasIED Atmosphere Enhances Emergency Communications at Erik Mortara Fire Station | https://ravepubs.com/atlasied-atmosphere-enhances-emergency-communications-at-erik-mortara-fire-station/
+- news | rAVe | 2026-12-07 | Violet Audio dMix 128 Digital Mixing Platform Selected as Finalist for NAMM Technical Excellence and Creativity (TEC) Award | https://ravepubs.com/violet-audio-dmix-128-digital-mixing-platform-selected-as-finalist-for-namm-technical-excellence-and-creativity-tec-award/
+- news | rAVe | 2026-12-07 | Hunter Douglas Launches New PowerView AI Assistant for PowerView Home | https://ravepubs.com/hunter-douglas-launches-new-powerview-ai-assistant-for-powerview-home/
+- news | rAVe | 2026-12-07 | Women in Consumer Technology to Host 19th Annual Legacy Awards at RESIDE 2027 | https://ravepubs.com/women-in-consumer-technology-to-host-19th-annual-legacy-awards-at-reside-2027/
+- news | rAVe | 2026-12-07 | WSDG Completes Acoustic Consultancy for Strongbox Theater | https://ravepubs.com/wsdg-completes-acoustic-consultancy-for-strongbox-theater/
+- news | rAVe | 2026-12-08 | Comparing LED Performance? The Number Isn’t the Whole Story | https://ravepubs.com/cree-led-optilamp-led-display-performance/
+- news | rAVe | 2026-12-08 | Panasonic Powers Millennium Falcon Experience at Disney Parks | https://ravepubs.com/panasonic-powers-millennium-falcon-experience-at-disney-parks/
+- news | rAVe | 2026-12-08 | Jabra Announces Free Firmware Update for Jabra Evolve3 85 and Jabra Evolve3 75 | https://ravepubs.com/jabra-announces-free-firmware-update-for-jabra-evolve3-85-and-jabra-evolve3-75/
+- news | rAVe | 2026-12-08 | Lenovo and Handy AV Partner to Deliver MAVAS System for Public Safety and Security | https://ravepubs.com/lenovo-and-handy-av-partner-to-deliver-mavas-system-for-public-safety-and-security/
+- news | rAVe | 2026-12-08 | Biamp Powers Classroom Renovations at Shanghai Jiao Tong University School of Humanities | https://ravepubs.com/biamp-powers-classroom-renovations-at-shanghai-jiao-tong-university-school-of-humanities/
+- news | rAVe | 2026-12-08 | Sony Returns to Showcase at ISE 2027 | https://ravepubs.com/sony-returns-to-showcase-at-ise-2027/
+- news | rAVe | 2026-12-09 | Forge and CEDIA Announce Expanded Partnership and Investment in CEDIA Expo Ahead of 2027 Show | https://ravepubs.com/forge-and-cedia-announce-expanded-partnership-and-investment-in-cedia-expo-ahead-of-2027-show/
+- news | rAVe | 2026-12-09 | SoundTube DSM-16 Dante System Manager Solution Now Available | https://ravepubs.com/soundtube-dsm-16-dante-system-manager-solution-now-available/
+- news | rAVe | 2026-12-09 | QuickLink Launches StudioPro Rooms to Simplify Meeting Production | https://ravepubs.com/quicklink-launches-studiopro-rooms-to-simplify-meeting-production/
+- news | rAVe | 2026-12-09 | ATEN International Launches ATEN IS4912 AIVoice VidText AI-powered Solution for Multilingual Collaboration | https://ravepubs.com/aten-international-launches-aten-is4912-aivoice-vidtext-ai-powered-solution-for-multilingual-collaboration/
+- news | rAVe | 2026-12-09 | Kwikset Launches Capetown Handleset | https://ravepubs.com/kwikset-launches-capetown-handleset/
+- news | rAVe | 2026-12-09 | NSCA Announces Speaker Lineup for BLC 2027 | https://ravepubs.com/nsca-announces-speaker-lineup-for-blc-2027/
+- news | rAVe | 2026-12-09 | rAVe [TV] — Episode 295: From LDI to the Millennium Falcon: This Week in AV | https://ravepubs.com/rave-tv-episode-295-from-ldi-to-the-millennium-falcon-this-week-in-av/
+- news | rAVe | 2026-12-09 | rAVe [TV] Transcript — Episode 293: Jupiter Systems Shuts Down, Cybersecurity Risks and What AV/IT Teams Need to Know | https://ravepubs.com/rave-tv-transcript-episode-293/
+- news | rAVe | 2026-12-09 | Isn’t It About Time Our Meeting Rooms Learned to Think? | https://ravepubs.com/ai-meeting-room-technology-future-collaboration/
+- news | rAVe | 2026-12-10 | HP Launches New AI-Powered Innovations for Workplace Management | https://ravepubs.com/hp-launches-new-ai-powered-innovations-for-workplace-management/
+- news | rAVe | 2026-12-10 | Genetec Releases 2027 State of Physical Security Report | https://ravepubs.com/genetec-releases-2027-state-of-physical-security-report/
+- news | rAVe | 2026-12-10 | KRK to Showcase Solutions at 2027 NAMM Show | https://ravepubs.com/krk-to-showcase-solutions-at-2027-namm-show/
+- news | rAVe | 2026-12-10 | WyreStorm Technologies SYN-CTL-FL10 Synergy Control Flow Processor and SYN-TP10-B 10.1-inch Touch Panel Now Available | https://ravepubs.com/wyrestorm-technologies-syn-ctl-fl10-synergy-control-flow-processor-and-syn-tp10-b-10-1-inch-touch-panel-now-available/
+- news | rAVe | 2026-12-10 | AVer Launches MD100UI 4K Ultra-Wide USB Medical Camera | https://ravepubs.com/aver-launches-md100ui-4k-ultra-wide-usb-medical-camera/
+- news | rAVe | 2026-12-11 | Security 101 Appoints Tyler Bonner Vice President of Audio Visual and Strategy at AV-Worx | https://ravepubs.com/security-101-appoints-tyler-bonner-vice-president-of-audio-visual-and-strategy-at-av-worx/
+- news | rAVe | 2026-12-11 | The Z-Wave Alliance to Host Dedicated Program and Exhibition Space at CES 2027 | https://ravepubs.com/the-z-wave-alliance-to-host-dedicated-program-and-exhibition-space-at-ces-2027/
+- news | rAVe | 2026-12-11 | Sony Electronics Brings Crystal LED UNIFY All-in-One Direct View LED Display to Crestron Ecosystem | https://ravepubs.com/sony-electronics-brings-crystal-led-unify-all-in-one-direct-view-led-display-to-crestron-ecosystem/
+- news | rAVe | 2026-12-11 | Electro-Voice Launches SXi Series Loudspeakers | https://ravepubs.com/electro-voice-launches-sxi-series-loudspeakers/
+- news | rAVe | 2026-12-11 | The dvLED Wall Fits. Does the Content? | https://ravepubs.com/dvled-installation-planning-integrator-best-practices/
+- news | サウンド＆レコーディング・マガジン | 2026-11-27 | Bose Professional「MA3 Micro Array」発表。小型・パッシブ設計のモジュールを任意の台数で連結できるマイクロ・ラインアレイ・スピーカー | https://www.snrec.jp/entry/2026/11/27/160000
+- news | サウンド＆レコーディング・マガジン | 2026-11-27 | 「ショボい曲を公開するのが怖い」への処方箋。プロとアマの壁が消えた時代の生存戦略｜連載「挫折するDTMer、完成させるDTMer」第3話・前編 | https://www.snrec.jp/entry/ex/column/dtmer-ep3-part1
+- news | サウンド＆レコーディング・マガジン | 2026-11-28 | ネットの“嘘”から生まれた歌姫、重音テトが紡いだ18 年の存在証明 〜ツインドリルの小山乃舞世（CV）＆エナメルにインタビュー | https://www.snrec.jp/entry/ex/interview/kasaneteto
+- news | サウンド＆レコーディング・マガジン | 2026-11-30 | Nektar Technology「Impact GX mk3」登場。主要DAW各種とスムーズに連携、ボタンへの機能割り当てが可能なMIDIキーボード／コントローラー | https://www.snrec.jp/entry/2026/11/30/120000
+- news | サウンド＆レコーディング・マガジン | 2026-11-30 | 長谷川白紙 ✕ 原口沙輔 特別対談！ 〜既存のシーンに収まらない独自のスタイルで切り開く同世代クリエイターによるロジカルな音楽談義 | https://www.snrec.jp/entry/ex/interview/haraguchi-sasuke_isan_hasegawa
+- news | サウンド＆レコーディング・マガジン | 2026-12-01 | 「優れたポップスには精神性がない」？ AIと共に考える「ポップス」の条件と「ジャンル」の有効性｜川田十夢「拡張の教科書」第5回「観光と祈り」 | https://www.snrec.jp/entry/ex/column/tomkawada_AR5
+- news | サウンド＆レコーディング・マガジン | 2026-12-01 | 長谷川白紙『素直な気持ちアルバム』インタビュー 〜フォルマントにずっと興味を持ち続けているのは声以上に面白いものに出会ったことがないからだと思います | https://www.snrec.jp/entry/ex/interview/hakushihasegawa_honestfeelingalbum
+- news | サウンド＆レコーディング・マガジン | 2026-12-02 | NEUMANNの新モニター「KH 310 II」「KH 350」発表会＆試聴会レポート 〜音響ハウス、セガ、artelogicのエンジニアが語るその実力とは？ | https://www.snrec.jp/entry/PR/report/neumann_kh310II_kh350
+- news | サウンド＆レコーディング・マガジン | 2026-12-02 | BOSE PROFESSIONALから“802 LABS”へ── 新製品ShowTime SKシリーズ＆STS118E試聴会レポート | https://www.snrec.jp/entry/PR/report/802-labs_showtime-sk_sts118e
+- news | サウンド＆レコーディング・マガジン | 2026-12-03 | quoreeが語るSOUNDTOYS EchoBoy活用術。「ピュア」Remixの“ピッチが滑り落ちるような”サウンドはどう作る？｜ PAS TASTAのMake it POP!【第6回】 | https://www.snrec.jp/entry/ex/column/pas-tasta_make-it-pop6
+- news | サウンド＆レコーディング・マガジン | 2026-12-03 | 機材が「8ビットのピクセルアート」に！ワンポイントがかわいいアパレルシリーズが新登場 | https://www.snrec.jp/entry/2026/12/03/181120
+- news | サウンド＆レコーディング・マガジン | 2026-12-04 | MOTU Digital Performerがバージョン12に！ 〜現代的なワークフローに対応したアップデートのポイントとユーザー・レビュー | https://www.snrec.jp/entry/PR/report/motu_digital-performer-12
+- news | サウンド＆レコーディング・マガジン | 2026-12-04 | 「苦手な作業の外注」と「他人が決めた締め切り」の活用で“未完成病”に終止符を！｜連載「挫折するDTMer、完成させるDTMer」第3話・後編 | https://www.snrec.jp/entry/ex/column/dtmer-ep3-part2
+- news | サウンド＆レコーディング・マガジン | 2026-12-07 | サンレコのバックナンバーを読む｜「プライベート・スタジオ」と2000年代の“音圧競争” | https://www.snrec.jp/entry/column/snrec-backnumber_1
+- news | サウンド＆レコーディング・マガジン | 2026-12-08 | マイルス、カン、J・J・ケイル…各国の音楽シーンに押し寄せたリズム・マシンの波『音楽と録音の歴史ものがたり』 Vol.156 | https://www.snrec.jp/entry/ex/column/historysr156
+- news | サウンド＆レコーディング・マガジン | 2026-12-09 | LINDELL AUDIO「LIN76 mk2」発売。ユーザーの声を反映し、コンプレッション回路を全面的に再設計したFETコンプレッサー | https://www.snrec.jp/entry/2026/12/09/160005
+- news | サウンド＆レコーディング・マガジン | 2026-12-09 | KORG、ステップ・シーケンサーSQ-1 mkIIを発売。A/B 2チャンネルを完備、MIDI IN、トランスポーズ、スケールの切り替え機能も新たに搭載 | https://www.snrec.jp/entry/2026/12/09/170000
+- news | サウンド＆レコーディング・マガジン | 2026-12-09 | Audio-Technicaの密閉型モニター・ヘッドホン「Mシリーズ」全種を聴き比べ！hirihiri（PAS TASTA）が選ぶイチオシの1台は？ | https://www.snrec.jp/entry/PR/report/audio-technica_m-series
+- news | サウンド＆レコーディング・マガジン | 2026-12-09 | 本番直前の楽屋を直撃！パソコン音楽クラブ初のアジア・ツアー インタビュー 〜西山＆柴田が解説する“集大成”の最新ライブセットとは？ | https://www.snrec.jp/entry/interview/pasoconongaku_asiatour
+- news | サウンド＆レコーディング・マガジン | 2026-12-10 | RØDE「NTH-50 Wireless」発売。無線⇄有線を行き来できる、プロ仕様のRØDE初ワイヤレス・ヘッドホン | https://www.snrec.jp/entry/2026/12/10/110000
+- news | サウンド＆レコーディング・マガジン | 2026-12-10 | もはやそれ自体が一つの“楽器”？ エフェクトやオーディオI/O搭載の小型スピーカー／ギター・アンプ！ TEENAGE ENGINEERING EP-35 レビュー | https://www.snrec.jp/entry/product/teenage-engineering_ep-35
+- news | サウンド＆レコーディング・マガジン | 2026-12-10 | 中高域の反射を抑え、低域を引き締める——エンジニア・佐藤慎太郎が体感したSHIZUKA Stillness Panel【自宅スタジオ改善計画】 | https://www.snrec.jp/entry/PR/report/shizuka_stillness-panel
+- news | サウンド＆レコーディング・マガジン | 2026-12-10 | 河村隆一のプライベート・スタジオ「KAMOME Studio」。SSLのアナログ卓にビンテージ・ギアの数々、商業スタジオと見紛うほどのハイグレードな設備 | https://www.snrec.jp/entry/ex/special/ps2027_kawamura-ryuichi
+- news | サウンド＆レコーディング・マガジン | 2026-12-11 | Audio-Technica「ATV-AD1USB」発売。オンカメラ・マイクをスマートフォンに接続できる小型USBオーディオ・インターフェース | https://www.snrec.jp/entry/2026/12/11/110000
+- news | サウンド＆レコーディング・マガジン | 2026-12-11 | 1Uとしては約20年ぶり。SSL伝統の操作性を継承したステレオ・バス・コンプレッサー！ SOLID STATE LOGIC Bus Comp Classic レビュー | https://www.snrec.jp/entry/product/solid-state-logic_bus-comp-classic
+- news | サウンド＆レコーディング・マガジン | 2026-12-11 | AI演奏合成ソフト・Instrument Xに新たな弦楽器データベースが登場。ヴァイオリン×2／ヴィオラ／チェロの4製品、コレクション版も販売 | https://www.snrec.jp/entry/2026/12/11/170000
+- news | サウンド＆レコーディング・マガジン | 2026-12-11 | 【紙は最大25%還元・電子は最大30%OFF】年末年始は音楽漬け！ リットーミュージック 冬の特大フェア2026 Amazonで12/11（金）より開催！ | https://www.snrec.jp/entry/news/rittor-amazon2026
+- news | サウンド＆レコーディング・マガジン | 2026-12-11 | Nujabesの音楽祭『flows』が12/27開催！BudaMunk、Shingo Takahashiなど追加ラインナップを発表 | https://www.snrec.jp/entry/2026/12/11/181303
+- news | サウンド＆レコーディング・マガジン | 2026-12-11 | NAOTO（ORANGE RANGE） のプライベート・スタジオ「NAOTOnoHEYA（SUPER ((ECHO)) ENGINEER）」。DIYで音響を調整、鮮度抜群の沖縄サウンドをパッケージできる空間に | https://www.snrec.jp/entry/ex/special/ps2027_naoto
+- news | サウンド＆レコーディング・マガジン | 2026-12-11 | 最初の1曲は、音楽理論の“挨拶レベル“から始めよう！ 「正しさの呪縛」から抜け出す思考法｜連載「挫折するDTMer、完成させるDTMer」第4話・前編 | https://www.snrec.jp/entry/ex/column/dtmer-ep4-part1

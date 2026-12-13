@@ -4,7 +4,8 @@
 #          energy | space | audio | music | culture | film | other
 # kind:    news | journal | preprint | institute | official | blog
 # archive: rights | privacy | longevity | wellness | clinical | opensource |
-#          infrastructure | development | computing | security
+#          infrastructure | development | computing | security |
+#          debate | opinion | trends | media | proaudio | video | vfx
 # lang:    en (default) | ja | de
 # max:     items kept per feed per run (default 40)
 # enabled: false pauses a feed without deleting it
@@ -278,3 +279,120 @@ feeds:
   - {id: sans, name: "SANS Internet Storm Center", section: security, kind: institute, url: "https://isc.sans.edu/rssfeed.xml"}
   - {id: securityweek, name: "SecurityWeek", section: security, kind: news, url: "https://www.securityweek.com/feed/"}
   - {id: talos, name: "Cisco Talos", section: security, kind: blog, url: "https://blog.talosintelligence.com/rss/"}
+
+  # Archive only — debate
+  - {"id": "advocate", "section": "debate", "name": "The Advocate", "kind": "news", "url": "https://www.advocate.com/feeds/feed.rss"}
+  - {"id": "cityjournal", "section": "debate", "name": "City Journal", "kind": "news", "url": "https://www.city-journal.org/rss.xml"}
+  - {"id": "compact", "section": "debate", "name": "Compact", "kind": "news", "url": "https://www.compactmag.com/rss/"}
+  - {"id": "critic", "section": "debate", "name": "The Critic", "kind": "news", "url": "https://thecritic.co.uk/feed/"}
+  - {"id": "dispatch", "section": "debate", "name": "The Dispatch", "kind": "news", "url": "https://thedispatch.com/feed/"}
+  - {"id": "dissent", "section": "debate", "name": "Dissent", "kind": "news", "url": "https://www.dissentmagazine.org/feed/"}
+  - {"id": "fire-main", "section": "debate", "name": "FIRE", "kind": "blog", "url": "https://www.thefire.org/feed"}
+  - {"id": "fire-podcast", "section": "debate", "name": "FIRE — So to Speak", "kind": "blog", "url": "https://sotospeak.libsyn.com/rss"}
+  - {"id": "freepress", "section": "debate", "name": "The Free Press", "kind": "news", "url": "https://www.thefp.com/feed"}
+  - {"id": "heterodox-alt", "section": "debate", "name": "Heterodox Academy — Free the Inquiry", "kind": "blog", "url": "https://www.freetheinquiry.com/feed"}
+  - {"id": "jacobin", "section": "debate", "name": "Jacobin", "kind": "news", "url": "https://jacobin.com/feed/"}
+  - {"id": "mojo-gn", "section": "debate", "name": "Mother Jones via Google News", "kind": "news", "url": "https://news.google.com/rss/search?q=site%3Amotherjones.com&hl=en-US&gl=US&ceid=US%3Aen"}
+  - {"id": "nat-review-gn", "section": "debate", "name": "National Review via Google News", "kind": "news", "url": "https://news.google.com/rss/search?q=site%3Anationalreview.com&hl=en-US&gl=US&ceid=US%3Aen"}
+  - {"id": "nation", "section": "debate", "name": "The Nation", "kind": "news", "url": "https://www.thenation.com/feed/?post_type=article"}
+  - {"id": "newrepublic", "section": "debate", "name": "The New Republic", "kind": "news", "url": "https://newrepublic.com/rss.xml"}
+  - {"id": "quillette", "section": "debate", "name": "Quillette", "kind": "news", "url": "https://quillette.com/rss/"}
+  - {"id": "reason", "section": "debate", "name": "Reason", "kind": "news", "url": "https://reason.com/feed/"}
+  - {"id": "sexmatters", "section": "debate", "name": "Sex Matters", "kind": "blog", "url": "https://sex-matters.org/feed/"}
+  - {"id": "spiked", "section": "debate", "name": "Spiked", "kind": "news", "url": "https://www.spiked-online.com/feed/"}
+  - {"id": "unherd", "section": "debate", "name": "UnHerd", "kind": "news", "url": "https://unherd.com/feed/"}
+  - {"id": "vox", "section": "debate", "name": "Vox", "kind": "news", "url": "https://www.vox.com/rss/index.xml"}
+
+  # Archive only — opinion
+  - {"id": "gallup-gn", "section": "opinion", "name": "Gallup via Google News", "kind": "news", "url": "https://news.google.com/rss/search?q=site%3Agallup.com&hl=en-US&gl=US&ceid=US%3Aen"}
+  - {"id": "ipsos", "section": "opinion", "name": "Ipsos", "kind": "institute", "url": "https://www.ipsos.com/en/rss.xml"}
+  - {"id": "morepoll", "section": "opinion", "name": "More in Common polling coverage via Google News", "kind": "news", "url": "https://news.google.com/rss/search?q=%22More%20in%20Common%22%20polling%20when%3A14d&hl=en-GB&gl=GB&ceid=GB%3Aen"}
+  - {"id": "pew", "section": "opinion", "name": "Pew Research Center", "kind": "institute", "url": "https://www.pewresearch.org/feed/"}
+  - {"id": "yougov", "section": "opinion", "name": "YouGov UK", "kind": "institute", "url": "https://yougov.co.uk/rss"}
+
+  # Archive only — trends
+  - {"id": "boing", "section": "trends", "name": "Boing Boing", "kind": "news", "url": "https://boingboing.net/feed"}
+  - {"id": "creativeboom", "section": "trends", "name": "Creative Boom", "kind": "news", "url": "https://www.creativeboom.com/feed/"}
+  - {"id": "daily-dot", "section": "trends", "name": "The Daily Dot", "kind": "news", "url": "https://www.dailydot.com/feed/"}
+  - {"id": "garbage", "section": "trends", "name": "Garbage Day", "kind": "news", "url": "https://www.garbageday.email/feed"}
+  - {"id": "gigazine", "section": "trends", "name": "GIGAZINE", "kind": "news", "url": "https://gigazine.net/news/rss_2.0/", "lang": "ja"}
+  - {"id": "gtrendjp", "section": "trends", "name": "Google Trends Japan", "kind": "news", "url": "https://trends.google.com/trending/rss?geo=JP", "lang": "ja", "trends_geo": "JP"}
+  - {"id": "gtrendus", "section": "trends", "name": "Google Trends US", "kind": "news", "url": "https://trends.google.com/trending/rss?geo=US", "trends_geo": "US"}
+  - {"id": "hypebeast", "section": "trends", "name": "Hypebeast", "kind": "news", "url": "https://hypebeast.com/feed"}
+  - {"id": "itsnicethat", "section": "trends", "name": "It's Nice That", "kind": "news", "url": "https://feeds2.feedburner.com/itsnicethat/SlXC"}
+  - {"id": "kotaku", "section": "trends", "name": "Kotaku", "kind": "news", "url": "https://kotaku.com/rss"}
+  - {"id": "kym-editorial", "section": "trends", "name": "Know Your Meme — editorials", "kind": "news", "url": "https://knowyourmeme.com/editorials.rss"}
+  - {"id": "kym-entries", "section": "trends", "name": "Know Your Meme — entries", "kind": "news", "url": "https://knowyourmeme.com/memes.rss"}
+  - {"id": "memebase", "section": "trends", "name": "Memebase", "kind": "news", "url": "https://feeds.feedburner.com/Memebase"}
+  - {"id": "omocoro", "section": "trends", "name": "オモコロ", "kind": "news", "url": "https://omocoro.jp/feed/", "lang": "ja"}
+  - {"id": "realsound", "section": "trends", "name": "Real Sound", "kind": "news", "url": "https://realsound.jp/atom.xml", "lang": "ja"}
+  - {"id": "rocket", "section": "trends", "name": "ロケットニュース24", "kind": "news", "url": "https://rocketnews24.com/feed/", "lang": "ja"}
+  - {"id": "soranews", "section": "trends", "name": "SoraNews24", "kind": "news", "url": "https://soranews24.com/feed/"}
+  - {"id": "taylor", "section": "trends", "name": "User Mag", "kind": "news", "url": "https://www.usermag.co/feed"}
+  - {"id": "togetter", "section": "trends", "name": "Togetter", "kind": "news", "url": "https://togetter.com/rss/hot", "lang": "ja"}
+
+  # Archive only — media
+  - {"id": "adweek", "section": "media", "name": "Adweek", "kind": "news", "url": "https://www.adweek.com/feed/"}
+  - {"id": "ankler", "section": "media", "name": "The Ankler", "kind": "news", "url": "https://theankler.com/feed"}
+  - {"id": "billboard", "section": "media", "name": "Billboard", "kind": "news", "url": "https://www.billboard.com/feed/"}
+  - {"id": "deadline", "section": "media", "name": "Deadline", "kind": "news", "url": "https://deadline.com/feed/"}
+  - {"id": "digiday", "section": "media", "name": "Digiday", "kind": "news", "url": "https://digiday.com/feed/"}
+  - {"id": "musically", "section": "media", "name": "Music Ally", "kind": "news", "url": "https://musically.com/feed/"}
+  - {"id": "nieman", "section": "media", "name": "Nieman Lab", "kind": "news", "url": "https://www.niemanlab.org/feed/"}
+  - {"id": "podnews", "section": "media", "name": "Podnews", "kind": "news", "url": "https://podnews.net/rss"}
+  - {"id": "socialtoday", "section": "media", "name": "Social Media Today", "kind": "news", "url": "https://www.socialmediatoday.com/feeds/news/"}
+  - {"id": "thewrap", "section": "media", "name": "TheWrap", "kind": "news", "url": "https://www.thewrap.com/feed/"}
+  - {"id": "tubefilter", "section": "media", "name": "Tubefilter", "kind": "news", "url": "https://www.tubefilter.com/feed/"}
+  - {"id": "youtube", "section": "media", "name": "YouTube Blog", "kind": "official", "url": "https://blog.youtube/rss/"}
+
+  # Archive only — proaudio
+  - {"id": "ableton", "section": "proaudio", "name": "Ableton", "kind": "official", "url": "https://www.ableton.com/en/blog/feeds/latest/"}
+  - {"id": "aes", "section": "proaudio", "name": "Audio Engineering Society", "kind": "institute", "url": "https://aes2.org/feed/"}
+  - {"id": "asoundeffect", "section": "proaudio", "name": "A Sound Effect", "kind": "blog", "url": "https://www.asoundeffect.com/feed/"}
+  - {"id": "attack", "section": "proaudio", "name": "Attack Magazine", "kind": "news", "url": "https://www.attackmagazine.com/feed/"}
+  - {"id": "avwatch", "section": "proaudio", "name": "AV Watch", "kind": "news", "url": "https://av.watch.impress.co.jp/data/rss/1.0/avw/feed.rdf", "lang": "ja"}
+  - {"id": "dtm", "section": "proaudio", "name": "DTMステーション", "kind": "news", "url": "https://www.dtmstation.com/feed", "lang": "ja"}
+  - {"id": "foh", "section": "proaudio", "name": "FOH", "kind": "news", "url": "https://fohonline.com/feed/"}
+  - {"id": "mix-gn", "section": "proaudio", "name": "Mix via Google News", "kind": "news", "url": "https://news.google.com/rss/search?q=site%3Amixonline.com&hl=en-US&gl=US&ceid=US%3Aen"}
+  - {"id": "productionexpert", "section": "proaudio", "name": "Production Expert", "kind": "news", "url": "https://www.production-expert.com/production-expert-1?format=rss"}
+  - {"id": "rave", "section": "proaudio", "name": "rAVe", "kind": "news", "url": "https://www.ravepubs.com/feed/"}
+  - {"id": "reaperblog", "section": "proaudio", "name": "The REAPER Blog", "kind": "blog", "url": "https://reaperblog.net/feed/"}
+  - {"id": "reapertips", "section": "proaudio", "name": "REAPER Tips", "kind": "blog", "url": "https://www.reapertips.com/rss.xml"}
+  - {"id": "sos", "section": "proaudio", "name": "Sound On Sound", "kind": "news", "url": "https://www.soundonsound.com/latest_news.xml"}
+  - {"id": "soundgirls", "section": "proaudio", "name": "SoundGirls", "kind": "blog", "url": "https://soundgirls.org/feed/"}
+  - {"id": "soundrec", "section": "proaudio", "name": "サウンド＆レコーディング・マガジン", "kind": "news", "url": "https://www.snrec.jp/rss", "lang": "ja"}
+  - {"id": "synthtopia", "section": "proaudio", "name": "Synthtopia", "kind": "news", "url": "https://www.synthtopia.com/feed/"}
+  - {"id": "tapeop", "section": "proaudio", "name": "Tape Op", "kind": "news", "url": "https://tapeop.com/rss/"}
+
+  # Archive only — video
+  - {"id": "cine-d", "section": "video", "name": "CineD", "kind": "news", "url": "https://www.cined.com/feed/"}
+  - {"id": "dcwatch", "section": "video", "name": "デジカメ Watch", "kind": "news", "url": "https://dc.watch.impress.co.jp/data/rss/1.0/dcw/feed.rdf", "lang": "ja"}
+  - {"id": "digitalcamera", "section": "video", "name": "Digital Camera World", "kind": "news", "url": "https://www.digitalcameraworld.com/feeds/all"}
+  - {"id": "dpreview", "section": "video", "name": "DPReview", "kind": "news", "url": "https://www.dpreview.com/feeds/news.xml"}
+  - {"id": "filmmaker", "section": "video", "name": "Filmmaker Magazine", "kind": "news", "url": "https://filmmakermagazine.com/feed/"}
+  - {"id": "filmtools", "section": "video", "name": "Film and Digital Times", "kind": "news", "url": "https://www.fdtimes.com/feed/"}
+  - {"id": "jonny", "section": "video", "name": "Jonny Elwyn", "kind": "blog", "url": "https://jonnyelwyn.co.uk/feed/"}
+  - {"id": "newsshooter", "section": "video", "name": "Newsshooter", "kind": "news", "url": "https://www.newsshooter.com/feed/"}
+  - {"id": "nfs", "section": "video", "name": "No Film School", "kind": "news", "url": "https://nofilmschool.com/feeds/feed.rss"}
+  - {"id": "obs", "section": "video", "name": "OBS Studio releases", "kind": "official", "url": "https://github.com/obsproject/obs-studio/releases.atom"}
+  - {"id": "petapixel", "section": "video", "name": "PetaPixel", "kind": "news", "url": "https://petapixel.com/feed/"}
+  - {"id": "postperspective", "section": "video", "name": "postPerspective", "kind": "news", "url": "https://postperspective.com/feed/"}
+  - {"id": "pronews", "section": "video", "name": "PRONEWS", "kind": "news", "url": "https://jp.pronews.com/feed", "lang": "ja"}
+  - {"id": "provideo", "section": "video", "name": "ProVideo Coalition", "kind": "news", "url": "https://www.provideocoalition.com/feed/"}
+  - {"id": "redshark", "section": "video", "name": "RedShark News", "kind": "news", "url": "https://www.redsharknews.com/rss.xml"}
+  - {"id": "resolve", "section": "video", "name": "DaVinci Resolve coverage via Google News", "kind": "news", "url": "https://news.google.com/rss/search?q=%22DaVinci%20Resolve%22%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"}
+  - {"id": "videomaker", "section": "video", "name": "Videomaker", "kind": "news", "url": "https://www.videomaker.com/feed/"}
+  - {"id": "videosalon-gn", "section": "video", "name": "VIDEO SALON via Google News", "kind": "news", "url": "https://news.google.com/rss/search?q=site%3Avideosalon.jp&hl=ja&gl=JP&ceid=JP%3Aja", "lang": "ja"}
+  - {"id": "ymcinema", "section": "video", "name": "Y.M.Cinema", "kind": "news", "url": "https://ymcinema.com/feed/"}
+
+  # Archive only — vfx
+  - {"id": "awn", "section": "vfx", "name": "Animation World Network", "kind": "news", "url": "https://www.awn.com/news/rss.xml"}
+  - {"id": "blender", "section": "vfx", "name": "Blender", "kind": "official", "url": "https://www.blender.org/feed/"}
+  - {"id": "blenderdev", "section": "vfx", "name": "Blender Developer Blog", "kind": "official", "url": "https://code.blender.org/feed/"}
+  - {"id": "blendernation", "section": "vfx", "name": "BlenderNation", "kind": "news", "url": "https://www.blendernation.com/feed/"}
+  - {"id": "bts", "section": "vfx", "name": "befores & afters", "kind": "news", "url": "https://beforesandafters.com/feed/"}
+  - {"id": "cartoonbrew", "section": "vfx", "name": "Cartoon Brew", "kind": "news", "url": "https://www.cartoonbrew.com/feed"}
+  - {"id": "cgworld", "section": "vfx", "name": "CGWORLD", "kind": "news", "url": "https://cgworld.jp/atom.xml", "lang": "ja"}
+  - {"id": "fxguide", "section": "vfx", "name": "fxguide", "kind": "news", "url": "https://www.fxguide.com/feed/"}
+  - {"id": "motionographer", "section": "vfx", "name": "Motionographer", "kind": "news", "url": "https://motionographer.com/feed/"}
+  - {"id": "stash", "section": "vfx", "name": "Stash", "kind": "news", "url": "https://www.stashmedia.tv/feed/"}

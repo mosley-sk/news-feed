@@ -21,6 +21,7 @@ import sys
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from urllib.parse import urlencode
 
 import feedparser
 import requests
@@ -39,7 +40,8 @@ SECTIONS = ["world", "japan", "markets", "tech", "science", "physics", "material
             "health", "energy", "space", "audio", "music", "culture", "film", "other"]
 
 ARCHIVE_ONLY = {"rights", "privacy", "longevity", "wellness", "clinical",
-                "opensource", "infrastructure", "development", "computing", "security"}
+                "opensource", "infrastructure", "development", "computing", "security",
+                "debate", "opinion", "trends", "media", "proaudio", "video", "vfx"}
 
 NOW = datetime.now(timezone.utc)
 
@@ -118,6 +120,16 @@ def fetch(feed: dict) -> tuple[dict, list[dict]]:
         summary, announce = arxiv_fix(clean(e.get("summary", "") or e.get("description", "")))
         if announce and announce.startswith("replace"):
             continue  # arXiv revisions of older papers
+        # Google Trends gives every topic the same link. Keep one observation
+        # per region, term and Tokyo publication day, with a dated Explore link.
+        if feed.get("trends_geo"):
+            published = entry_date(e)
+            if not published:
+                continue
+            day = datetime.fromisoformat(published).astimezone(JST).date()
+            link = "https://trends.google.com/trends/explore?" + urlencode({
+                "geo": feed["trends_geo"], "q": title, "date": f"{day} {day}"})
+            summary = clean(e.get("ht_news_item_title", ""))
         if summary == title:
             summary = ""
         authors = [clean(a.get("name", "")) for a in e.get("authors", []) if a.get("name")]

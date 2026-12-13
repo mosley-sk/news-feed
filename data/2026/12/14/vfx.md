@@ -1,0 +1,138 @@
+# vfx — 2026-12-14 (Tokyo) — 135 items
+# kind | source | published | title | link
+
+- news | Animation World Network | 2026-12-08 | First 'Godzilla x Kong: Supernova' Trailer Arrives | https://www.awn.com/news/first-godzilla-x-kong-supernova-trailer-arrives
+- news | Animation World Network | 2026-12-08 | Exclusive: Sebastián Cabrol's 'Dr. Syn' Character Designs | https://www.awn.com/news/exclusive-sebasti-n-cabrols-dr-syn-character-designs
+- news | Animation World Network | 2026-12-08 | 'Snoopy,' 'Proud Family,' 'Kiff' Among Children's & Family Emmy Nominees | https://www.awn.com/news/snoopy-proud-family-kiff-among-childrens-family-emmy-nominees
+- news | Animation World Network | 2026-12-08 | Thor Meets an Old Friend in New 'Avengers: Doomsday' Clip | https://www.awn.com/news/thor-meets-old-friend-new-avengers-doomsday-clip
+- news | Animation World Network | 2026-12-08 | Netflix Gives Anime Its Own Hub as Nearly Half of Members Watch | https://www.awn.com/news/netflix-gives-anime-its-own-hub-nearly-half-members-watch
+- news | Animation World Network | 2026-12-09 | AWN Jobs Roundup, December 9: 72 Animation and VFX Openings Worldwide | https://www.awn.com/news/awn-jobs-roundup-december-9-72-animation-and-vfx-openings-worldwide
+- news | Animation World Network | 2026-12-09 | Jun Maeda, Key Co-Founder Behind 'Clannad' and 'Angel Beats!,' Dies at 51 | https://www.awn.com/news/jun-maeda-key-co-founder-behind-clannad-and-angel-beats-dies-51
+- news | Animation World Network | 2026-12-09 | 'Sonic the Hedgehog 4' Trailer Sends Sonic Racing Through Time | https://www.awn.com/news/sonic-hedgehog-4-trailer-sends-sonic-racing-through-time
+- news | Animation World Network | 2026-12-09 | Timothée Chalamet, Selena Gomez Feel the Sparks in New 'Not Alone' Trailer | https://www.awn.com/news/timoth-e-chalamet-selena-gomez-feel-sparks-new-not-alone-trailer
+- news | Animation World Network | 2026-12-09 | Watch the First 7 Minutes of Brad Bird's 'Ray Gunn' | https://www.awn.com/news/watch-first-7-minutes-brad-birds-ray-gunn
+- news | Animation World Network | 2026-12-09 | 25th VES Awards to Honor Pixar's Jim Morris and Awards Founder Jeffrey A. Okun | https://www.awn.com/news/25th-ves-awards-honor-pixars-jim-morris-and-awards-founder-jeffrey-okun
+- news | Animation World Network | 2026-12-09 | 'The Panic Inside' Takes Best in Show as SIGGRAPH Asia 2026 Wraps | https://www.awn.com/news/panic-inside-takes-best-show-siggraph-asia-2026-wraps
+- news | Animation World Network | 2026-12-09 | The Schwartz Returns in 'Spaceballs: The New One' Trailer | https://www.awn.com/news/schwartz-returns-spaceballs-new-one-trailer
+- news | Animation World Network | 2026-12-09 | Pixar's RenderMan 28 Pushes XPU Toward Production VFX | https://www.awn.com/news/pixars-renderman-28-pushes-xpu-toward-production-vfx
+- news | Animation World Network | 2026-12-09 | Netflix Sets January 8 Premiere for 'Dad's House,' Drops Trailer | https://www.awn.com/news/netflix-sets-january-8-premiere-dads-house-drops-trailer
+- news | Animation World Network | 2026-12-09 | Kartoon Studios to Produce 25 Animated Series for Prime Video | https://www.awn.com/news/kartoon-studios-produce-25-animated-series-prime-video
+- news | Animation World Network | 2026-12-10 | Cate Blanchett Returns as Valka in 'How to Train Your Dragon 2' Trailer | https://www.awn.com/news/cate-blanchett-returns-valka-how-train-your-dragon-2-trailer
+- news | Animation World Network | 2026-12-10 | AWN Jobs Roundup, December 10: 12 Animation and VFX Openings Worldwide | https://www.awn.com/news/awn-jobs-roundup-december-10-12-animation-and-vfx-openings-worldwide
+- news | Animation World Network | 2026-12-10 | James Cameron Signs Exclusive Film and TV Deal With Skydance | https://www.awn.com/news/james-cameron-signs-exclusive-film-and-tv-deal-skydance
+- news | Animation World Network | 2026-12-10 | Prime Video Drops 'Vought Rising' Official Trailer | https://www.awn.com/news/prime-video-drops-vought-rising-official-trailer
+- news | Animation World Network | 2026-12-10 | Tripo AI's H3.5 Turns One Image Into a Print-Ready 3D Model | https://www.awn.com/news/tripo-ais-h35-turns-one-image-print-ready-3d-model
+- news | Animation World Network | 2026-12-11 | AWN Studio Jobs Roundup, December 11: 88 Animation and VFX Openings Worldwide | https://www.awn.com/news/awn-studio-jobs-roundup-december-11-88-animation-and-vfx-openings-worldwide
+- news | Animation World Network | 2026-12-11 | 'Ichi the Killer' Manga Headed for AI-Animated Adaptation | https://www.awn.com/news/ichi-killer-manga-headed-ai-animated-adaptation
+- news | Animation World Network | 2026-12-11 | Prime Video Drops 'Fallout' Season 3 Sneak Peek | https://www.awn.com/news/prime-video-drops-fallout-season-3-sneak-peek
+- news | Animation World Network | 2026-12-11 | Annecy's Mifa AI Think Tank Report: What It Says, What We'd Ask | https://www.awn.com/news/annecys-mifa-ai-think-tank-report-what-it-says-what-wed-ask
+- news | Animation World Network | 2026-12-11 | 'Secret Level' Season 2 Brings 'Halo,' 'Warcraft' and 'Pong' to Prime Video | https://www.awn.com/news/secret-level-season-2-brings-halo-warcraft-and-pong-prime-video
+- news | Animation World Network | 2026-12-11 | Maxon Winter Release Sharpens Autograph's 3D, Adds Redshift Cutaways | https://www.awn.com/news/maxon-winter-release-sharpens-autographs-3d-adds-redshift-cutaways
+- news | Animation World Network | 2026-12-11 | Keanu Reeves' Johnny Silverhand Returns in 'Cyberpunk: Night City Stories' | https://www.awn.com/news/keanu-reeves-johnny-silverhand-returns-cyberpunk-night-city-stories
+- news | Animation World Network | 2026-12-11 | New 'Invincible' Season 5 Images Arrive Ahead of February Premiere | https://www.awn.com/news/new-invincible-season-5-images-arrive-ahead-february-premiere
+- news | Animation World Network | 2026-12-11 | Gerwig Goes Behind the Scenes of 'Narnia: The Magician's Nephew' | https://www.awn.com/news/gerwig-goes-behind-scenes-narnia-magicians-nephew
+- official | Blender | 2026-09-23 | Blender Foundation Annual Report 2025 | https://www.blender.org/news/blender-foundation-annual-report-2025/
+- official | Blender | 2026-09-25 | Celebrating 20 Years of Open Movies | https://www.blender.org/press/20-years-open-movies/
+- official | Blender | 2026-10-06 | Blender Survey 2026 | https://www.blender.org/news/blender-survey-2026/
+- official | Blender | 2026-10-13 | Blender Conference 2026 Recap | https://www.blender.org/events/blender-conference-2026-recap/
+- official | Blender | 2026-11-09 | The TZUSOO Way: Digital First, Physical Later | https://www.blender.org/user-stories/tzusoo/
+- official | Blender | 2026-11-10 | Pay It Forward – Fundraiser for 2027 | https://www.blender.org/press/pay-it-forward-fundraiser-for-2027/
+- official | Blender | 2026-11-10 | Blender 5.3 Release | https://www.blender.org/press/blender-5-3-release/
+- official | Blender | 2026-12-04 | Blender Survey 2026: Results | https://www.blender.org/news/blender-survey-2026-results/
+- official | Blender | 2026-12-07 | Customised Blender Workflow for Game Assets at Arrowhead | https://www.blender.org/user-stories/customised-blender-workflow-for-game-assets-at-arrowhead/
+- official | Blender Developer Blog | 2026-07-22 | Remote Asset Libraries | https://code.blender.org/2026/07/remote-asset-libraries/
+- official | Blender Developer Blog | 2026-07-30 | Geometry Nodes Physics | https://code.blender.org/2026/07/geometry-nodes-physics/
+- official | Blender Developer Blog | 2026-09-10 | Small Teams, Ambitious Projects | https://code.blender.org/2026/09/small-teams-ambitious-projects/
+- official | Blender Developer Blog | 2026-10-05 | Geometry Nodes Workshop: September 2026 | https://code.blender.org/2026/10/geometry-nodes-workshop-september-2026/
+- official | Blender Developer Blog | 2026-10-14 | BCON26 Talks by Blender Developers | https://code.blender.org/2026/10/bcon26-talks-by-blender-developers/
+- official | Blender Developer Blog | 2026-10-30 | Splatting the Gaussians into Blender | https://code.blender.org/2026/10/splatting-the-gaussians-into-blender/
+- official | Blender Developer Blog | 2026-11-03 | Layered Actions Workshop: September 2026 | https://code.blender.org/2026/11/layered-actions-workshop-september-2026/
+- official | Blender Developer Blog | 2026-11-13 | Project Setup: What’s In and What’s Next | https://code.blender.org/2026/11/project-setup-whats-in-and-whats-next/
+- official | Blender Developer Blog | 2026-11-18 | Blender on Tablet: Path to Release | https://code.blender.org/2026/11/tablet-path-to-release/
+- official | Blender Developer Blog | 2026-12-11 | Material Lighting Nodes: Taking Control of Light in EEVEE | https://code.blender.org/2026/12/material-lighting-nodes-eevee/
+- news | BlenderNation | 2026-12-11 | InfraCity Generator Demo | https://www.blendernation.com/2026/12/11/infracity-generator-demo/
+- news | BlenderNation | 2026-12-11 | Toon shading in Blender 5.3: new EEVEE light nodes give you control over each light | https://www.blendernation.com/2026/12/11/toon-shading-in-blender-5-3-new-eevee-light-nodes-give-you-control-over-each-light/
+- news | BlenderNation | 2026-12-11 | From intact house to ruin with Geometry Nodes in Blender | https://www.blendernation.com/2026/12/11/from-intact-house-to-ruin-with-geometry-nodes-in-blender/
+- news | BlenderNation | 2026-12-12 | Curve Sculpt 3D: Sculpt Along 3D Curves in Blender | https://www.blendernation.com/2026/12/12/curve-sculpt-3d-sculpt-along-3d-curves-in-blender/
+- news | BlenderNation | 2026-12-12 | Best of Blender Artists: 2026-50 | https://www.blendernation.com/2026/12/12/best-of-blender-artists-2026-50/
+- news | BlenderNation | 2026-12-12 | Snowy Adventure: CG Boost’s new Blender 3D art challenge | https://www.blendernation.com/2026/12/12/snowy-adventure-cg-boosts-new-blender-3d-art-challenge/
+- news | BlenderNation | 2026-12-12 | LITHI: Procedural rocks, formations and cliffs for Blender | https://www.blendernation.com/2026/12/12/lithi-procedural-rocks-formations-and-cliffs-for-blender/
+- news | BlenderNation | 2026-12-13 | Blender 5.3.1 released with 67 bug fixes | https://www.blendernation.com/2026/12/13/blender-5-3-1-released-with-67-bug-fixes/
+- news | BlenderNation | 2026-12-13 | Blender.org User Story: a customised Blender workflow for game assets at Arrowhead | https://www.blendernation.com/2026/12/13/blender-org-user-story-a-customised-blender-workflow-for-game-assets-at-arrowhead/
+- news | BlenderNation | 2026-12-13 | Treets: procedural trees with wind, falling leaves and seasonal effects | https://www.blendernation.com/2026/12/13/treets-procedural-trees-with-wind-falling-leaves-and-seasonal-effects/
+- news | CGWORLD | 2026-12-07 | 第4回（前篇）：モーションアクターの現場での判断 〜何を確認して現場に入るか？ - 連載 | https://cgworld.jp/regular/motion-capture04a.html
+- news | CGWORLD | 2026-12-07 | SideFX、Houdiniチュートリアル「T-REX HYBRID CHARACTER PIPELINE」公開 3DGSを活用したキャラクター制作 - ニュース | https://cgworld.jp/flashnews/01-202612-Houdini-T-REX.html
+- news | CGWORLD | 2026-12-08 | 第4回（中篇）：モーションアクターの現場での判断 知っておきたい事前情報と"モーションキャプチャ芝居" - 連載 | https://cgworld.jp/regular/motion-capture04b.html
+- news | CGWORLD | 2026-12-08 | Blenderと3Dプリンターでグッズを生み出し、お祭りやデザフェスで完売に！ ― イラストレーター夫婦Zappyさん・つぴーさんのグッズづくり挑戦記 - 特集 | https://cgworld.jp/article/3dprinter-tupikomono.html
+- news | CGWORLD | 2026-12-08 | タカショーグループ、無料3Dプランニングツール「EXVIZ® 3D」の提供を開始。建物と庭・外構を一体でデザイン - ニュース | https://cgworld.jp/flashnews/02-2612-exviz3d.html
+- news | CGWORLD | 2026-12-08 | Substance 3D Painterで作成したディテールをZBrushに転送する無料プラグイン「TextureDetails」リリース - ニュース | https://cgworld.jp/flashnews/01-202612-SP-ZB-TextureDetails.html
+- news | CGWORLD | 2026-12-09 | 第4回（後篇）：モーションアクターの現場での判断 〜アクターの考える良いデータとは？ - 連載 | https://cgworld.jp/regular/motion-capture04c.html
+- news | CGWORLD | 2026-12-09 | Alex Mueller氏、SIGGRAPH 2026講演動画公開 『007 First Light』を支えるリアルタイムボリュームレンダリング技術「Smolder」 - ニュース | https://cgworld.jp/flashnews/01-202612-Mueller-Smolder.html
+- news | CGWORLD | 2026-12-10 | ラセングル求人企画【第3回／全6回】「最強のセルルック」を共に創る。キャラクターが映える背景と、空間づくりを支える技術 - スペシャルコンテンツ | https://cgworld.jp/special-feature/202612-lasengle.html
+- news | CGWORLD | 2026-12-10 | 旭川市ICTパークのゲームを通じた挑戦 eスポーツからシリアスゲーム、人材育成へ - スペシャルコンテンツ | https://cgworld.jp/special-feature/asahikawa-ictpark.html
+- news | CGWORLD | 2026-12-10 | ちろナモ氏、HoudiniのVellumクロスシミュレーションを学ぶプロジェクト「Project Vella」公開 Qiita企画内でもVellumの知見を紹介する記事を執筆 - ニュース | https://cgworld.jp/flashnews/01-202612-Houdini-Vella.html
+- news | CGWORLD | 2026-12-11 | 「どこを直せば本物に見えるのか」を瞬時に見抜く、鋭い目をもつこと。アナログからCG、そしてAIへ、未経験から歩み続けたハリウッドVFXの最前線へ！ 第126回：真下文明（Nuke Compositor / Freelance） - 連載 | https://cgworld.jp/regular/126-mashimo.html
+- news | CGWORLD | 2026-12-11 | #25：VEXの世界へようこそ！ ノードを超えた表現へ『Houdini VEX プログラミング』 - 連載 | https://cgworld.jp/regular/202612-cgw341-book.html
+- news | CGWORLD | 2026-12-11 | 【テーマは"ゲームVFX"】『League of Legends』,『Diablo』や『God of War』のVFXアーティスト等が登壇。オンラインスキルアップイベント『Premier Insights Vol.6 ~Game VFX~』 - 特集 | https://cgworld.jp/article/1213premier-insights-vol6-game-vfx.html
+- news | CGWORLD | 2026-12-11 | セルシス、クリエイター・ファン・企業をつなぐ新サービス「Chiact」のオープンベータ版を提供開始。創作活動から仕事につながるプラットフォームに - ニュース | https://cgworld.jp/flashnews/02-2612-celsys.html
+- news | Cartoon Brew | 2026-12-08 | A Holiday Gift Guide For Artists, Animators, Designers, And More — Sparking Imagination With XPPen | https://www.cartoonbrew.com/sponsored-by-xp-pen/holiday-gift-guide-discounts-270213.html
+- news | Cartoon Brew | 2026-12-09 | ‘Aladdin,’ ‘Finding Nemo,’ ‘Jason And The Argonauts’ Join National Film Registry | https://www.cartoonbrew.com/classic/aladdin-finding-nemo-argonauts-national-film-registry-270332.html
+- news | Cartoon Brew | 2026-12-09 | Crunchyroll’s ‘Ghost Of Tsushima Legends’ Anime Gets Official Trailer | https://www.cartoonbrew.com/anime/ghost-of-tsushima-legends-trailer-270346.html
+- news | Cartoon Brew | 2026-12-09 | 2027 Oscars Short Film Contenders: ‘Uka-uka’ Director Henri Veermäe | https://www.cartoonbrew.com/awards/uka-uka-director-henri-veermae-270356.html
+- news | Cartoon Brew | 2026-12-09 | 98 Animated Shorts Qualify For The 2027 Oscars — Full List And Voter Guidelines | https://www.cartoonbrew.com/awards/98-oscar-qualified-animated-shorts-full-list-270350.html
+- news | Cartoon Brew | 2026-12-09 | ‘Blue Eye Samurai’ Creators Explain Why Mizu’s Revenge Quest Takes Her To London In Season 2 | https://www.cartoonbrew.com/series/blue-eye-samurai-season-2-trailer-270338.html
+- news | Cartoon Brew | 2026-12-09 | Illumination’s Original Sci-Fi Rom-Com ‘Not Alone’ Gets A Full Trailer | https://www.cartoonbrew.com/feature-film/not-alone-trailer-illumination-universal-pictures-270378.html
+- news | Cartoon Brew | 2026-12-09 | ‘Smiling Friends’ Co-Creator Michael Cusack’s Netflix Comedy ‘Dad’s House’ Gets First Trailer | https://www.cartoonbrew.com/series/michael-cusack-netflix-comedy-dads-house-trailer-270382.html
+- news | Cartoon Brew | 2026-12-09 | ‘Light Pillar’ Trailer: Xu Zao’s Hand-Drawn Sci-Fi Debut Opens In The U.S. January 8 | https://www.cartoonbrew.com/feature-film/light-pillar-trailer-us-release-date-270387.html
+- news | Cartoon Brew | 2026-12-10 | ‘Sonic The Hedgehog 4’ Trailer Sends Sonic And Shadow Back In Time | https://www.cartoonbrew.com/feature-film/sonic-the-hedgehog-4-trailer-release-date-270391.html
+- news | Cartoon Brew | 2026-12-10 | ‘The Apothecary Diaries’ First Feature Sets March 26 U.S. Release, Drops Trailer | https://www.cartoonbrew.com/feature-film/apothecary-diaries-trailer-release-date-270404.html
+- news | Cartoon Brew | 2026-12-10 | Animation First Unveils 10th Anniversary Lineup With ‘Lucy Lost’ U.S. Debut, ‘Jim Queen’ And ‘Blaise’ Screenings (EXCLUSIVE) | https://www.cartoonbrew.com/festivals/animation-first-lineup-persepolis-lucy-lost-jim-queen-blaise-270392.html
+- news | Cartoon Brew | 2026-12-10 | 2027 Oscars Short Film Contenders: ‘Meteoric’ Director Paul Ó Muiris | https://www.cartoonbrew.com/awards/meteoric-director-paul-o-muiris-270425.html
+- news | Cartoon Brew | 2026-12-10 | Dekanalog Will Bring ‘Moonfish,’ 2026’s Hidden Indie Gem, To North American Theaters | https://www.cartoonbrew.com/distribution/moonfish-north-american-release-dekanalog-270444.html
+- news | Cartoon Brew | 2026-12-11 | European Animation Producers Call For Streaming Investment Quotas And A Protected MEDIA Budget | https://www.cartoonbrew.com/business/european-animation-animar-quotas-media-budget-270456.html
+- news | Cartoon Brew | 2026-12-11 | 2027 Oscars Short Film Contenders: ‘Epic Yarn’ Director Andrew Gordon | https://www.cartoonbrew.com/awards/epic-yarn-director-andrew-gordon-270463.html
+- news | Cartoon Brew | 2026-12-11 | Netflix’s Next ‘Cyberpunk’ Series, A ‘Resident Evil’ Anthology, ‘Hit & Run’ Gets Remastered, And More From The Game Awards | https://www.cartoonbrew.com/videogames/game-awards-2026-animation-announcements-270454.html
+- news | Cartoon Brew | 2026-12-11 | “We Really Fought And Fought”: How the Creators of Paramount+’s ‘Garfield’ Kept It 2D | https://www.cartoonbrew.com/series/garfield-dave-h-johnson-john-trabbic-iii-270450.html
+- news | Cartoon Brew | 2026-12-11 | Animation’s Influence On ‘Project Hail Mary’ And What Phil Lord And Chris Miller Are Taking Back To ‘Spider-Verse’ | https://www.cartoonbrew.com/feature-film/project-hail-mary-lord-miller-animation-spider-verse-270414.html
+- news | Cartoon Brew | 2026-12-11 | Lord & Miller ‘Hail Mary’ BTS; Game Awards Reveals; ‘Garfield’s’ 2D Return | https://www.cartoonbrew.com/newsletter/lord-game-awards-reveals-garfields-2d-return-270475.html
+- news | Motionographer | 2026-11-30 | BUCK | NodeFest Opening Titles: Handmade Edition | https://motionographer.com/quickie/buck-nodefest-opening-titles-handmade-edition-2/
+- news | Motionographer | 2026-12-01 | Somebody Still Has to Say “Cut!” | https://motionographer.com/2026/12/01/somebody-still-has-to-say-cut/
+- news | Motionographer | 2026-12-04 | Zehao (Tara) Hou | The 70 Deadly Sins of the 21st Century | https://motionographer.com/quickie/zehao-tara-hou-the-70-deadly-sins-of-the-21st-century/
+- news | Motionographer | 2026-12-04 | Mathematic Gives France’s Social Divide a Shape in “La Fracture” for Les Restos du Cœur | https://motionographer.com/news/mathematic-la-fracture-restos-du-coeur-thomas-bertrand/
+- news | Motionographer | 2026-12-04 | Artful Being Tells George and Mary Boole’s Story in Collage for BBC Ideas | https://motionographer.com/news/artful-being-bbc-ideas-boolean-logic-george-mary-boole/
+- news | Motionographer | 2026-12-04 | Scholar Gives Okta’s Invisible AI Agents a Face, and a Spotlight | https://motionographer.com/news/scholar-okta-shadow-ai-agents-mike-tavarez/
+- news | Motionographer | 2026-12-07 | PRAND | Love In The Air | https://motionographer.com/quickie/prand-love-in-the-air/
+- news | Motionographer | 2026-12-08 | Sebastian Marek | The Sweet Performance of Bubblegum Plant | https://motionographer.com/quickie/sebastian-marek-the-sweet-performance-of-bubblegum-plant/
+- news | Motionographer | 2026-12-09 | *UNSUNG HEROES* Zelig Sound: only the work matters | https://motionographer.com/2026/12/09/unsung-heroes-zelig-sound/
+- news | Motionographer | 2026-12-09 | Nexus Studios | Arsenal State of Mind | https://motionographer.com/quickie/nexus-studios-arsenal-state-of-mind/
+- news | Stash | 2026-12-08 | Copenhagen’s A for OX Makes Storage Containers Cool | https://www.stashmedia.tv/copenhagen-studio-a-for-ox-makes-storage-containers-cool/
+- news | Stash | 2026-12-09 | Here’s How Sarofsky & João Vaz Oliveira Pitched Netflix on “The Altruists” Opening Titles | https://www.stashmedia.tv/heres-how-sarofsky-joao-vaz-oliveira-pitched-netflix-on-the-altruists-opening-titles/
+- news | Stash | 2026-12-10 | Metallic & Manual: Impactist Drops “PRNDL” Short Film | https://www.stashmedia.tv/metallic-manual-impactist-drops-prndl-short-film/
+- news | Stash | 2026-12-10 | Zetafonts Celebrates 25 Years With David Carson Joint Venture | https://www.stashmedia.tv/zetafonts-celebrates-25-years-with-david-carson-joint-venture/
+- news | Stash | 2026-12-11 | JVG Smokes the Barcelona-Catalunya Grand Prix for Audi | https://www.stashmedia.tv/jvg-smokes-the-barcelona-catalunya-grand-prix-for-audi/
+- news | Stash | 2026-12-13 | Yo Collage! Coat of Arms Layers Up for Creative Cloud Pro | https://www.stashmedia.tv/coat-of-arms-crafts-collage-for-adobe-creative-cloud-pro/
+- news | befores & afters | 2026-12-06 | 134 pages on the VFX of ‘Backrooms’ | https://beforesandafters.com/2026/12/07/134-pages-on-the-vfx-of-backrooms/
+- news | befores & afters | 2026-12-07 | Reallusion Launches Voice Performer: Evolving Audio2Face into Expressive Facial Performance | https://beforesandafters.com/2026/12/08/reallusion-launches-voice-performer-evolving-audio2face-into-expressive-facial-performance/
+- news | befores & afters | 2026-12-08 | New featurette on the VFX of ‘The Odyssey’ | https://beforesandafters.com/2026/12/08/new-featurette-on-the-vfx-of-the-odyssey/
+- news | befores & afters | 2026-12-08 | Behind the VFX of Spielberg’s latest film | https://beforesandafters.com/2026/12/08/behind-the-vfx-of-spielbergs-latest-film/
+- news | befores & afters | 2026-12-09 | Making directly 3D printed prosthetics make-up effects for ‘Wicker’ | https://beforesandafters.com/2026/12/09/making-directly-3d-printed-prosthetics-make-up-effects-for-wicker/
+- news | befores & afters | 2026-12-09 | Here’s a bunch of shots in ‘Project Hail Mary’ you might not have realized involved digital visual effects artistry | https://beforesandafters.com/2026/12/10/heres-a-bunch-of-shots-in-project-hail-mary-you-might-not-have-realized-involved-digital-visual-effects-artistry/
+- news | befores & afters | 2026-12-10 | How those extensive on-water shots on ‘Moana’ were made, plus key creatures and characters | https://beforesandafters.com/2026/12/11/how-those-extensive-on-water-shots-on-moana-were-made-plus-key-creatures-and-characters/
+- news | befores & afters | 2026-12-11 | Building practical whale stomachs, scanning them with stereo robotics cameras, and crafting digital VFX | https://beforesandafters.com/2026/12/11/building-practical-whale-stomachs-scanning-them-with-stereo-robotics-cameras-and-crafting-digital-vfx/
+- news | befores & afters | 2026-12-11 | All the ‘Godzilla Minus Zero’ VFX breakdowns in one place | https://beforesandafters.com/2026/12/12/all-the-godzilla-minus-zero-vfx-breakdowns-in-one-place/
+- news | befores & afters | 2026-12-13 | On The Set Pic: ‘Dune: Part Three’ | https://beforesandafters.com/2026/12/14/on-the-set-pic-dune-part-three-3/
+- news | fxguide | 2026-08-14 | VFXShow 308: Spider-Man: Brand New Day | https://www.fxguide.com/thevfxshow/vfxshow-308-spider-man-brand-new-day/
+- news | fxguide | 2026-08-24 | Nikola Todorovic on Autodesk Flow Studio’s new 3D Editor + Canvas | https://www.fxguide.com/fxpodcasts/nikola-todorovic-on-autodesk-flow-studios-new-3d-editor-canvas/
+- news | fxguide | 2026-08-28 | The power of on-premises open-weight models for generative media | https://www.fxguide.com/quicktakes/the-power-of-on-premises-open-weight-models-for-generative-media/
+- news | fxguide | 2026-08-31 | Crafty Apes CEO Alana Newell | https://www.fxguide.com/fxpodcasts/crafty-apes-ceo-alana-newell/
+- news | fxguide | 2026-09-04 | Congrats to the Engineering, Science & Technology Emmy Award winners | https://www.fxguide.com/quicktakes/congrats-to-the-engineering-science-technology-emmy-award-winners/
+- news | fxguide | 2026-09-09 | VFXShow 309: The End of Oak Street | https://www.fxguide.com/thevfxshow/vfxshow-309-the-end-of-oak-street/
+- news | fxguide | 2026-10-06 | VFXShow 310: Coyote vs. Acme | https://www.fxguide.com/thevfxshow/vfxshow-310-coyote-vs-acme/
+- news | fxguide | 2026-10-06 | Creating 4K from Apple Immersive (AIV) | https://www.fxguide.com/quicktakes/creating-4k-from-apple-immersive-avp/
+- news | fxguide | 2026-10-08 | DNEG on making cartoon logic work in Coyote vs. Acme | https://www.fxguide.com/fxpodcasts/dneg-on-making-cartoon-logic-work-in-coyote-vs-acme/
+- news | fxguide | 2026-10-26 | Project Hail Mary: FPS giving Greig Fraser the controls | https://www.fxguide.com/fxpodcasts/project-hail-mary-fps-giving-greig-fraser-the-controls/
+- news | fxguide | 2026-11-05 | fxpodcast: Wētā FX brings the ocean, lava and islands of Moana to life | https://www.fxguide.com/fxpodcasts/fxpodcast-weta-fx-brings-the-ocean-lava-and-islands-of-moana-to-life/
+- news | fxguide | 2026-11-19 | VFXShow 311: Godzila Minus Zero | https://www.fxguide.com/thevfxshow/vfxshow-311-godzila-minus-zero/
+- news | fxguide | 2026-11-24 | The Odyssey: monsters, miniatures and original negative | https://www.fxguide.com/fxpodcasts/odyssey/
+- news | fxguide | 2026-12-03 | Moving the curve: why the new MacBook Pro is more than a faster laptop | https://www.fxguide.com/fxpodcasts/moving-the-curve-why-the-new-macbook-pro-is-more-than-a-faster-laptop/
+- news | fxguide | 2026-12-11 | Chris Nichols on 3D Gaussian splats and more | https://www.fxguide.com/fxpodcasts/chris-nichols-on-3d-gaussian-splats-and-more/

@@ -1,6 +1,6 @@
 # news-feed
 
-A free, AI-free news and research collector. A GitHub Actions job reads 215 RSS feeds
+A free, AI-free news and research collector. A GitHub Actions job reads 318 RSS feeds
 on a six-hour full cycle and hourly core-news cycle, saves every new item as plain text, and publishes a reading page with GitHub Pages.
 AI is used only afterwards, on text I choose, for analysis.
 
@@ -33,12 +33,21 @@ Summaries are the short descriptions the feeds publish, trimmed; every item link
 
 ## On-demand research
 
-The full six-hour collection includes 110 specialist feeds across rights, privacy,
-longevity, wellness, clinical, opensource, infrastructure, development, computing
-and security. Their items are archived in the same public daily files. They are
+The full six-hour collection includes 213 specialist feeds across rights, privacy,
+longevity, wellness, clinical, opensource, infrastructure, development, computing,
+security, debate, opinion, trends, media, proaudio, video and vfx. Their items are archived in the same public daily files. They are
 excluded from the reading page article list and both candidate rankings.
 The status report includes all feeds. Until the next full run, new sources may
 appear as "not yet checked" on a core run.
+
+For cultural debates, compare commentary (debate) with surveys (opinion).
+For memes and internet culture, search trends alongside the original culture
+section. Google Trends snapshots sample Japan and US searches every six hours.
+They indicate attention, not approval or a representative poll. Short spikes
+can fall between runs. The media section covers creators and distribution.
+Search proaudio, video and vfx alongside music, audio and film for production.
+Feeds labelled "via Google News" use an aggregator. Check the original article
+before quoting, and count syndicated stories once.
 
 For a topic digest, search the daily section files or items.jsonl across sections,
 check published dates separately from firstSeen (especially after onboarding),
