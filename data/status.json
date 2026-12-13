@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T09:51:37.021945+00:00",
- "newItems": 9,
+ "updated": "2026-12-13T11:26:40.586629+00:00",
+ "newItems": 29,
  "collectionMode": "core",
  "lastFullCollection": "2026-12-13T09:16:44.193081+00:00",
  "checkedFeeds": 56,
- "feeds": 105,
- "failing": 7,
+ "feeds": 215,
+ "failing": 117,
  "results": [
   {
    "id": "bbc-world",
@@ -13,11 +13,11 @@
    "section": "world",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "entries": 32,
-   "kept": 32,
+   "entries": 28,
+   "kept": 28,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "bbc-asia",
@@ -29,7 +29,7 @@
    "kept": 17,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "guardian-world",
@@ -41,7 +41,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "nyt-world",
@@ -53,7 +53,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "npr-world",
@@ -65,7 +65,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "aljazeera",
@@ -77,7 +77,7 @@
    "kept": 25,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "dw-world",
@@ -89,7 +89,7 @@
    "kept": 13,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "france24",
@@ -101,7 +101,7 @@
    "kept": 24,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "un-news",
@@ -113,7 +113,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "economist-week",
@@ -125,7 +125,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "japantimes",
@@ -137,7 +137,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "japantoday",
@@ -149,7 +149,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "nikkei-asia",
@@ -161,7 +161,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "nhk-main",
@@ -173,7 +173,7 @@
    "kept": 7,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "nhk-science",
@@ -185,7 +185,7 @@
    "kept": 12,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "nhk-economy",
@@ -197,7 +197,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "nhk-intl",
@@ -209,7 +209,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "boj",
@@ -221,7 +221,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "cnbc-top",
@@ -233,7 +233,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "cnbc-economy",
@@ -245,7 +245,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "cnbc-finance",
@@ -257,7 +257,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "mw-top",
@@ -269,7 +269,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "mw-pulse",
@@ -281,7 +281,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "wsj-markets",
@@ -293,7 +293,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "fed-press",
@@ -305,7 +305,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "ecb-press",
@@ -317,7 +317,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "ars",
@@ -329,7 +329,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "verge",
@@ -341,7 +341,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "techcrunch",
@@ -353,7 +353,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "wired",
@@ -365,7 +365,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "register",
@@ -377,7 +377,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "mit-tr",
@@ -389,7 +389,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "404media",
@@ -401,7 +401,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "techmeme",
@@ -413,7 +413,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "hn-front",
@@ -421,11 +421,11 @@
    "section": "tech",
    "url": "https://hnrss.org/frontpage?points=200",
    "ok": true,
-   "entries": 10,
-   "kept": 10,
+   "entries": 11,
+   "kept": 11,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "ieee-spectrum",
@@ -437,7 +437,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "openai",
@@ -449,7 +449,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "deepmind",
@@ -461,7 +461,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "huggingface",
@@ -473,7 +473,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "simonw",
@@ -485,7 +485,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "arxiv-cs-ro",
@@ -497,7 +497,7 @@
    "kept": 0,
    "error": "no entries",
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "nature",
@@ -977,7 +977,7 @@
    "kept": 0,
    "error": "no entries",
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "arxiv-cs-sd",
@@ -989,7 +989,7 @@
    "kept": 0,
    "error": "no entries",
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "musicradar",
@@ -1001,7 +1001,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "synthanatomy",
@@ -1013,7 +1013,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "cdm",
@@ -1025,7 +1025,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "gearnews",
@@ -1037,7 +1037,7 @@
    "kept": 9,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "kvr-top",
@@ -1049,7 +1049,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "kvr-effects",
@@ -1061,7 +1061,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "kvr-instruments",
@@ -1073,7 +1073,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "kvr-newindb",
@@ -1085,7 +1085,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "rekkerd",
@@ -1097,7 +1097,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "bpb",
@@ -1109,7 +1109,7 @@
    "kept": 16,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "musictech",
@@ -1121,7 +1121,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "mbw",
@@ -1133,7 +1133,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "pitchfork-albums",
@@ -1145,7 +1145,7 @@
    "kept": 29,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-13T09:51:37.021945+00:00"
+   "checkedAt": "2026-12-13T11:26:40.586629+00:00"
   },
   {
    "id": "kym-news",
@@ -1266,6 +1266,1216 @@
    "error": null,
    "http": 200,
    "checkedAt": "2026-12-13T09:16:44.193081+00:00"
+  },
+  {
+   "id": "accessnow",
+   "name": "Access Now",
+   "section": "rights",
+   "url": "https://www.accessnow.org/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "aclu",
+   "name": "ACLU",
+   "section": "rights",
+   "url": "https://www.aclu.org/feed",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "amnesty",
+   "name": "Amnesty Security Lab",
+   "section": "rights",
+   "url": "https://securitylab.amnesty.org/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "bbw",
+   "name": "Big Brother Watch",
+   "section": "rights",
+   "url": "https://bigbrotherwatch.org.uk/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "bellingcat",
+   "name": "Bellingcat",
+   "section": "rights",
+   "url": "https://www.bellingcat.com/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "citizenlab",
+   "name": "Citizen Lab",
+   "section": "rights",
+   "url": "https://citizenlab.ca/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "cpj",
+   "name": "Committee to Protect Journalists",
+   "section": "rights",
+   "url": "https://cpj.org/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "edri",
+   "name": "European Digital Rights",
+   "section": "rights",
+   "url": "https://edri.org/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "eff",
+   "name": "EFF",
+   "section": "rights",
+   "url": "https://www.eff.org/rss/updates.xml",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "epic",
+   "name": "EPIC",
+   "section": "rights",
+   "url": "https://epic.org/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "fpf",
+   "name": "Freedom of the Press Foundation",
+   "section": "rights",
+   "url": "https://freedom.press/news/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "netz",
+   "name": "netzpolitik.org (German)",
+   "section": "rights",
+   "url": "https://netzpolitik.org/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "ooni",
+   "name": "OONI",
+   "section": "rights",
+   "url": "https://ooni.org/post/index.xml",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "openrights",
+   "name": "Open Rights Group",
+   "section": "rights",
+   "url": "https://www.openrightsgroup.org/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "pi",
+   "name": "Privacy International",
+   "section": "rights",
+   "url": "https://privacyinternational.org/rss.xml",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "propublica",
+   "name": "ProPublica",
+   "section": "rights",
+   "url": "https://www.propublica.org/feeds/propublica/main",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "article19",
+   "name": "ARTICLE 19",
+   "section": "rights",
+   "url": "https://www.article19.org/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "schneier",
+   "name": "Schneier on Security",
+   "section": "rights",
+   "url": "https://www.schneier.com/feed/atom/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "brave",
+   "name": "Brave",
+   "section": "privacy",
+   "url": "https://brave.com/blog/index.xml",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "ente",
+   "name": "Ente",
+   "section": "privacy",
+   "url": "https://ente.io/blog/rss.xml",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "fdroid",
+   "name": "F-Droid",
+   "section": "privacy",
+   "url": "https://f-droid.org/feed.xml",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "graphene",
+   "name": "GrapheneOS releases",
+   "section": "privacy",
+   "url": "https://grapheneos.org/releases.atom",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "mozilla",
+   "name": "Mozilla Security",
+   "section": "privacy",
+   "url": "https://blog.mozilla.org/security/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "privacyguides",
+   "name": "Privacy Guides",
+   "section": "privacy",
+   "url": "https://www.privacyguides.org/news/rss/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "proton",
+   "name": "Proton",
+   "section": "privacy",
+   "url": "https://proton.me/blog/feed",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "signal",
+   "name": "Signal",
+   "section": "privacy",
+   "url": "https://signal.org/blog/rss.xml",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "tails",
+   "name": "Tails",
+   "section": "privacy",
+   "url": "https://tails.net/news/index.en.rss",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "tor",
+   "name": "Tor Project",
+   "section": "privacy",
+   "url": "https://blog.torproject.org/rss.xml",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "tuta",
+   "name": "Tuta",
+   "section": "privacy",
+   "url": "https://tuta.com/blog/feed.xml",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "biogerontology",
+   "name": "Biogerontology",
+   "section": "longevity",
+   "url": "https://link.springer.com/search.rss?facet-journal-id=10522&sortOrder=newestFirst",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "agingresearch",
+   "name": "Alliance for Aging Research",
+   "section": "longevity",
+   "url": "https://www.agingresearch.org/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "buck",
+   "name": "Buck Institute",
+   "section": "longevity",
+   "url": "https://www.buckinstitute.org/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "euraging",
+   "name": "European Journal of Ageing",
+   "section": "longevity",
+   "url": "https://link.springer.com/search.rss?facet-journal-id=10433&sortOrder=newestFirst",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "fightaging",
+   "name": "Fight Aging!",
+   "section": "longevity",
+   "url": "https://www.fightaging.org/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "gerosci",
+   "name": "GeroScience",
+   "section": "longevity",
+   "url": "https://link.springer.com/search.rss?facet-journal-id=11357&sortOrder=newestFirst",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "lifespan",
+   "name": "Lifespan.io",
+   "section": "longevity",
+   "url": "https://lifespan.io/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "nataging",
+   "name": "Nature Aging",
+   "section": "longevity",
+   "url": "https://www.nature.com/nataging.rss",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "scidailyage",
+   "name": "ScienceDaily — Healthy aging",
+   "section": "longevity",
+   "url": "https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "attia",
+   "name": "Peter Attia",
+   "section": "wellness",
+   "url": "https://peterattiamd.com/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "barbell",
+   "name": "Barbell Medicine",
+   "section": "wellness",
+   "url": "https://www.barbellmedicine.com/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "blueprint",
+   "name": "Bryan Johnson — Blueprint",
+   "section": "wellness",
+   "url": "https://blueprint.bryanjohnson.com/blogs/news.atom",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "foundmyfitness",
+   "name": "FoundMyFitness",
+   "section": "wellness",
+   "url": "https://foundmyfitness.libsyn.com/rss",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "huberman",
+   "name": "Huberman Lab",
+   "section": "wellness",
+   "url": "https://feeds.megaphone.fm/hubermanlab",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "nutritionfacts",
+   "name": "NutritionFacts.org",
+   "section": "wellness",
+   "url": "https://nutritionfacts.org/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "painscience",
+   "name": "PainScience",
+   "section": "wellness",
+   "url": "https://www.painscience.com/rss.xml",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "precision",
+   "name": "Precision Nutrition",
+   "section": "wellness",
+   "url": "https://www.precisionnutrition.com/feed",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "cochrane",
+   "name": "Cochrane",
+   "section": "clinical",
+   "url": "https://www.cochrane.org/news/rss.xml",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "jama",
+   "name": "JAMA",
+   "section": "clinical",
+   "url": "https://jamanetwork.com/rss/site_3/67.xml",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "retract",
+   "name": "Retraction Watch",
+   "section": "clinical",
+   "url": "https://retractionwatch.com/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "sbm",
+   "name": "Science-Based Medicine",
+   "section": "clinical",
+   "url": "https://sciencebasedmedicine.org/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "scidailyfit",
+   "name": "ScienceDaily — Fitness",
+   "section": "clinical",
+   "url": "https://www.sciencedaily.com/rss/health_medicine/fitness.xml",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "scidailynut",
+   "name": "ScienceDaily — Nutrition",
+   "section": "clinical",
+   "url": "https://www.sciencedaily.com/rss/health_medicine/nutrition.xml",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "scidailysleep",
+   "name": "ScienceDaily — Sleep",
+   "section": "clinical",
+   "url": "https://www.sciencedaily.com/rss/mind_brain/sleep_disorders.xml",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "9to5linux",
+   "name": "9to5Linux",
+   "section": "opensource",
+   "url": "https://9to5linux.com/feed",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "arch",
+   "name": "Arch Linux",
+   "section": "opensource",
+   "url": "https://archlinux.org/feeds/news/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "debian",
+   "name": "Debian News",
+   "section": "opensource",
+   "url": "https://www.debian.org/News/news",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "fedora",
+   "name": "Fedora Magazine",
+   "section": "opensource",
+   "url": "https://fedoramagazine.org/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "foss",
+   "name": "It's FOSS",
+   "section": "opensource",
+   "url": "https://itsfoss.com/rss/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "fsf",
+   "name": "Free Software Foundation",
+   "section": "opensource",
+   "url": "https://www.fsf.org/static/fsforg/rss/news.xml",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "gnome",
+   "name": "Planet GNOME",
+   "section": "opensource",
+   "url": "https://planet.gnome.org/atom.xml",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "kde",
+   "name": "KDE Blogs",
+   "section": "opensource",
+   "url": "https://blogs.kde.org/index.xml",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "kernel",
+   "name": "Linux kernel releases",
+   "section": "opensource",
+   "url": "https://www.kernel.org/feeds/kdist.xml",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "linuxmag",
+   "name": "Linux Magazine",
+   "section": "opensource",
+   "url": "https://www.linux-magazine.com/rss/feed/news",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "lwn",
+   "name": "LWN.net",
+   "section": "opensource",
+   "url": "https://lwn.net/headlines/rss",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "omgubuntu",
+   "name": "OMG! Ubuntu!",
+   "section": "opensource",
+   "url": "https://www.omgubuntu.co.uk/feed",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "osi",
+   "name": "Open Source Initiative",
+   "section": "opensource",
+   "url": "https://opensource.org/feed",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "phoronix",
+   "name": "Phoronix",
+   "section": "opensource",
+   "url": "https://www.phoronix.com/rss.php",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "sfc",
+   "name": "Software Freedom Conservancy",
+   "section": "opensource",
+   "url": "https://sfconservancy.org/feeds/blog/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "apnic",
+   "name": "APNIC",
+   "section": "infrastructure",
+   "url": "https://blog.apnic.net/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "cloudflare",
+   "name": "Cloudflare",
+   "section": "infrastructure",
+   "url": "https://blog.cloudflare.com/rss/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "docker",
+   "name": "Docker",
+   "section": "infrastructure",
+   "url": "https://www.docker.com/blog/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "isoc",
+   "name": "Internet Society",
+   "section": "infrastructure",
+   "url": "https://www.internetsociety.org/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "jellyfin",
+   "name": "Jellyfin",
+   "section": "infrastructure",
+   "url": "https://jellyfin.org/posts/rss.xml",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "omv",
+   "name": "OpenMediaVault",
+   "section": "infrastructure",
+   "url": "https://www.openmediavault.org/?feed=rss2",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "ripe",
+   "name": "RIPE Labs",
+   "section": "infrastructure",
+   "url": "https://labs.ripe.net/rss/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "selfhost",
+   "name": "selfh.st",
+   "section": "infrastructure",
+   "url": "https://selfh.st/rss/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "sth",
+   "name": "ServeTheHome",
+   "section": "infrastructure",
+   "url": "https://www.servethehome.com/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "storage",
+   "name": "StorageReview",
+   "section": "infrastructure",
+   "url": "https://www.storagereview.com/feed",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "syncthing",
+   "name": "Syncthing releases",
+   "section": "infrastructure",
+   "url": "https://github.com/syncthing/syncthing/releases.atom",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "tailscale",
+   "name": "Tailscale",
+   "section": "infrastructure",
+   "url": "https://tailscale.com/blog/index.xml",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "truenas",
+   "name": "TrueNAS",
+   "section": "infrastructure",
+   "url": "https://www.truenas.com/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "ghlog",
+   "name": "GitHub Changelog",
+   "section": "development",
+   "url": "https://github.blog/changelog/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "github",
+   "name": "GitHub Blog",
+   "section": "development",
+   "url": "https://github.blog/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "infoq",
+   "name": "InfoQ",
+   "section": "development",
+   "url": "https://feed.infoq.com/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "jetbrains",
+   "name": "JetBrains",
+   "section": "development",
+   "url": "https://blog.jetbrains.com/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "newstack",
+   "name": "The New Stack",
+   "section": "development",
+   "url": "https://thenewstack.io/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "nodejs",
+   "name": "Node.js",
+   "section": "development",
+   "url": "https://nodejs.org/en/feed/blog.xml",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "pyinsider",
+   "name": "Python Insider",
+   "section": "development",
+   "url": "https://blog.python.org/feeds/posts/default",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "stack",
+   "name": "Stack Overflow",
+   "section": "development",
+   "url": "https://stackoverflow.blog/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "webkit",
+   "name": "WebKit",
+   "section": "development",
+   "url": "https://webkit.org/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "eclectic",
+   "name": "The Eclectic Light Company",
+   "section": "computing",
+   "url": "https://eclecticlight.co/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "ghacks",
+   "name": "gHacks",
+   "section": "computing",
+   "url": "https://www.ghacks.net/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "iwatch",
+   "name": "INTERNET Watch",
+   "section": "computing",
+   "url": "https://internet.watch.impress.co.jp/data/rss/1.0/iw/feed.rdf",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "macrumors",
+   "name": "MacRumors",
+   "section": "computing",
+   "url": "https://feeds.macrumors.com/MacRumors-All",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "mado",
+   "name": "窓の杜",
+   "section": "computing",
+   "url": "https://forest.watch.impress.co.jp/data/rss/1.0/wf/feed.rdf",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "mrmac",
+   "name": "Mr. Macintosh",
+   "section": "computing",
+   "url": "https://mrmacintosh.com/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "pcwatch",
+   "name": "PC Watch",
+   "section": "computing",
+   "url": "https://pc.watch.impress.co.jp/data/rss/1.0/pcw/feed.rdf",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "tomshardware",
+   "name": "Tom's Hardware",
+   "section": "computing",
+   "url": "https://www.tomshardware.com/feeds/all",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "bleeping",
+   "name": "BleepingComputer",
+   "section": "security",
+   "url": "https://www.bleepingcomputer.com/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "cert",
+   "name": "CERT/CC",
+   "section": "security",
+   "url": "https://kb.cert.org/vuls/atomfeed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "darkreading",
+   "name": "Dark Reading",
+   "section": "security",
+   "url": "https://www.darkreading.com/rss.xml",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "ipa",
+   "name": "IPA Japan",
+   "section": "security",
+   "url": "https://www.ipa.go.jp/security/rss/alert.rdf",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "jpcert",
+   "name": "JPCERT/CC",
+   "section": "security",
+   "url": "https://www.jpcert.or.jp/rss/jpcert.rdf",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "jvn",
+   "name": "Japan Vulnerability Notes",
+   "section": "security",
+   "url": "https://jvn.jp/rss/jvn.rdf",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "krebs",
+   "name": "Krebs on Security",
+   "section": "security",
+   "url": "https://krebsonsecurity.com/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "malwarebytes",
+   "name": "Malwarebytes",
+   "section": "security",
+   "url": "https://www.malwarebytes.com/blog/feed",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "record",
+   "name": "The Record",
+   "section": "security",
+   "url": "https://therecord.media/feed",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "sans",
+   "name": "SANS Internet Storm Center",
+   "section": "security",
+   "url": "https://isc.sans.edu/rssfeed.xml",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "securityweek",
+   "name": "SecurityWeek",
+   "section": "security",
+   "url": "https://www.securityweek.com/feed/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
+  },
+  {
+   "id": "talos",
+   "name": "Cisco Talos",
+   "section": "security",
+   "url": "https://blog.talosintelligence.com/rss/",
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "checkedAt": null,
+   "error": "not yet checked"
   }
  ]
 }

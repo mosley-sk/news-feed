@@ -1,4 +1,4 @@
-# tech — 2026-12-13 (Tokyo) — 53 items
+# tech — 2026-12-13 (Tokyo) — 56 items
 # kind | source | published | title | link
 
 - news | Hacker News (200+ points) | 2026-12-09 | I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet | https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html
@@ -14,6 +14,7 @@
 - news | Hacker News (200+ points) | 2026-12-12 | Cat Petting Simulator | https://pet-the-cat.pages.dev/
 - news | Hacker News (200+ points) | 2026-12-12 | I found re-used images in Alzheimer's papers | https://science.caseyhandmer.com/alzheimers/
 - news | Hacker News (200+ points) | 2026-12-12 | OpenAI's proof of the Extended Riemann Hypothesis passes lean checks | https://math.mit.edu/~drew/erh/
+- news | Hacker News (200+ points) | 2026-12-13 | Installing PWA just became way easier | https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/
 - blog | Simon Willison | 2026-12-12 | datasette-auth-atproto 0.1 | https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/
 - blog | Simon Willison | 2026-12-12 | Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) | https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/
 - news | TechCrunch | 2026-12-12 | Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game | https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/
@@ -54,3 +55,5 @@
 - news | The Verge | 2026-12-12 | OpenAI’s new water and power numbers are missing the big picture | https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures
 - news | The Verge | 2026-12-12 | I tested a bunch of Switch 2 screen protectors, and these are the best | https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte
 - news | The Verge | 2026-12-12 | Researchers derailed AI cyberattacks with video games | https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games
+- news | Wired | 2026-12-13 | In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question | https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/
+- news | Wired | 2026-12-13 | Dyson Gifting Sale (2026): Deals on Cordless Vacuums and Hair Tools | https://www.wired.com/story/dyson-holiday-sale-december-2026/

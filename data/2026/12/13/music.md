@@ -1,6 +1,8 @@
-# music — 2026-12-13 (Tokyo) — 44 items
+# music — 2026-12-13 (Tokyo) — 46 items
 # kind | source | published | title | link
 
+- news | Bedroom Producers Blog | 2026-12-13 | Universal Audio launches UA Universe public beta for LUNA | https://bedroomproducersblog.com/2026/12/13/universal-audio-universe-luna/
+- news | Bedroom Producers Blog | 2026-12-13 | Relic grows to 22 FREE effects with a new tape machine and leveling amp | https://bedroomproducersblog.com/2026/12/13/relic-tape-machine/
 - news | Gearnews | 2026-12-12 | Christmas Guitar Gear Wishlist: 5 Dream Products I’d Love to Own | https://www.gearnews.com/christmas-guitar-gear-5-dream-products-id-love/
 - news | Gearnews | 2026-12-12 | Win a Universal Audio Volt 2 Max – Xmas Raffle! | https://www.gearnews.com/win-a-universal-audio-volt-2-max-xmas-raffle/
 - news | Gearnews | 2026-12-13 | Keyspike, Amped Omni Free, DBridge: Free Plugins of the Week | https://www.gearnews.com/keyspike-free-plugins/

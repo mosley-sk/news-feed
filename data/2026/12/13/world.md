@@ -1,4 +1,4 @@
-# world — 2026-12-13 (Tokyo) — 139 items
+# world — 2026-12-13 (Tokyo) — 157 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-12 | Palestinian triathlete chases Olympic dream in brother’s memory | https://www.aljazeera.com/video/newsfeed/2026/12/12/palestinian-triathlete-chases-olympic-dream-in-brothers-memory?traffic_source=rss
@@ -66,6 +66,12 @@
 - news | Al Jazeera | 2026-12-13 | Photos: Drought and war leave Darfur struggling for survival | https://www.aljazeera.com/gallery/2026/12/13/photos-drought-and-war-leave-darfur-struggling-for-survival?traffic_source=rss
 - news | Al Jazeera | 2026-12-13 | Australia’s Mitch Marsh quits lengthy IPL to play 5-week PSL instead | https://www.aljazeera.com/sports/2026/12/13/australias-mitch-marsh-quits-lengthy-ipl-to-play-5-week-psl-instead?traffic_source=rss
 - news | Al Jazeera | 2026-12-13 | Australia’s Carey and Cummins dig in to draw ‘tough’ first New Zealand Test | https://www.aljazeera.com/sports/2026/12/13/australias-carey-and-cummins-dig-in-to-draw-tough-first-new-zealand-test?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Escaped tiger captured after eight-day hunt in India | https://www.aljazeera.com/video/newsfeed/2026/12/13/escaped-tiger-captured-after-eight-day-hunt-in-india?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Trump sets a ‘back to basics’ approach for G20 summit | https://www.aljazeera.com/economy/2026/12/13/trump-sets-a-back-to-basics-approach-for-g20-summit?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | In occupied West Bank, Google Maps takes Palestinians to wall, checkpoints | https://www.aljazeera.com/news/2026/12/13/in-occupied-west-bank-google-maps-takes-palestinians-to-wall-checkpoints?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | UFC 335: Diego Lopes wins ‘BMF’ title with 58-second KO of Charles Oliveira | https://www.aljazeera.com/sports/2026/12/13/ufc-335-diego-lopes-wins-bmf-title-with-58-second-ko-of-charles-oliveira?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Chinese refiner says oil demand has peaked: What it means for Gulf, others | https://www.aljazeera.com/news/2026/12/13/chinese-refiner-says-oil-demand-has-peaked-what-it-means-for-gulf-others?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Araghchi visits Libya, Niger: Why is Iran courting Tripoli and the Sahel? | https://www.aljazeera.com/news/2026/12/13/araghchi-visits-libya-niger-why-is-iran-courting-tripoli-and-the-sahel?traffic_source=rss
 - news | BBC Asia | 2026-12-13 | The hunt for missing flight MH370 is back on - but would finding it solve the mystery? | https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | Serbia explosion survivor describes waking to screams as blasts rocked homes | https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | Belgium's prime minister resigns after failed budget negotiations | https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss
@@ -76,8 +82,10 @@
 - news | BBC World | 2026-12-13 | Volunteers give mattresses and food to those displaced by Serbian blast | https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-13 | It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25 | https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-13 | Escaped tiger recaptured alive in India after a week on loose | https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-13 | Canada and India will cut or eliminate most bilateral tariffs, Carney says | https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-13 | 'My world fell apart' - Cuban migrant deported by US to Central African Republic | https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-13 | What we know about the deadly Serbia factory blast | https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-13 | Smoke rises from site of Serbia blast as cause remains unclear | https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-12 | Why Indian men and women migrate to different places | https://www.dw.com/en/why-indian-men-and-women-migrate-to-different-places/a-80202034?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-12 | Serbia: Is the Balkans' arms powerhouse in trouble? | https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-12 | In Gaza, Morocco balances ties with Israel and aid for Palestinians | https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-world-4025-rdf
@@ -103,9 +111,13 @@
 - news | France 24 | 2026-12-13 | Israelis hold rival rallies for and against Eisenkot | https://www.france24.com/en/israelis-hold-rival-rallies-for-and-against-eisenkot
 - news | France 24 | 2026-12-13 | French right-wing presidential hopeful Lisnard holds key campaign rally | https://www.france24.com/en/france/20261213-french-right-wing-presidential-hopeful-lisnard-holds-key-campaign-rally
 - news | France 24 | 2026-12-13 | Paris Saint-Germain claim derby spoils to go eleven points clear in Ligue 1 | https://www.france24.com/en/tv-shows/sports/20261213-paris-saint-germain-claim-derby-spoils-to-go-eleven-points-clear-in-ligue-1
+- news | France 24 | 2026-12-13 | Mélenchon and Le Pen focus on overseas territories ahead of 2027 | https://www.france24.com/en/video/20261213-m%C3%A9lenchon-and-le-pen-focus-on-overseas-territories-ahead-of-2027
+- news | France 24 | 2026-12-13 | South Korea’s female gamers challenge male-dominated esports | https://www.france24.com/en/south-korea-s-female-gamers-challenge-male-dominated-esports
+- news | France 24 | 2026-12-13 | French Green Party members approve alliance with far-left Mélenchon | https://www.france24.com/en/france/20261213-french-green-party-members-approve-alliance-with-far-left-m%C3%A9lenchon
 - news | NPR World | 2026-12-12 | As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril | https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril
 - news | NPR World | 2026-12-12 | Massive explosion rips through Serbian sky early Saturday morning | https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning
 - news | NPR World | 2026-12-13 | New law bans Japanese princess from becoming empress, prompting protests | https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress
+- news | NPR World | 2026-12-13 | A nun accused a bishop of rape, questioned her faith -- and then found it anew | https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing
 - news | New York Times World | 2026-12-12 | A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul. | https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html
 - news | New York Times World | 2026-12-12 | The authorities are not ruling out sabotage in explosives factory blast. | https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/the-authorities-are-not-ruling-out-sabotage-in-explosives-factory-blast
 - news | New York Times World | 2026-12-12 | Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion | https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html
@@ -118,6 +130,10 @@
 - news | New York Times World | 2026-12-13 | Thousands Heed Netanyahu’s Call to Protest Israel’s New Government | https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html
 - news | New York Times World | 2026-12-13 | A Year After Bondi Massacre, Australia Struggles for Unity | https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html
 - news | New York Times World | 2026-12-13 | For Teenage Hero of Bondi, a Year of Recovery and Rediscovery | https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html
+- news | New York Times World | 2026-12-13 | How Ukrainians Seized Professor Molchanov, a Russian Research Vessel | https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html
+- news | New York Times World | 2026-12-13 | Me, Svalbard and the World’s Last Seeds | https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html
+- news | New York Times World | 2026-12-13 | Trump Is Expected to Push Xi on Detained U.S. Scholars, as U.S. Arrests Chinese Scientists | https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html
+- news | New York Times World | 2026-12-13 | Death Toll Rises to 13 in Serbia Explosions | https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html
 - news | The Guardian World | 2026-12-12 | Blow to Labor’s news media plan as Meta refuses to strike deals with Australian publishers | https://www.theguardian.com/media/2026/dec/13/meta-refuses-news-media-bargaining-deals-australian-publishers-advertising-levy-labor
 - news | The Guardian World | 2026-12-12 | Catalan separatist leader returns to Spain after nine years in exile | https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile
 - news | The Guardian World | 2026-12-12 | UK’s nuclear agency forced to suspend operations after cybersecurity breach | https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach
@@ -139,4 +155,6 @@
 - news | The Guardian World | 2026-12-13 | ‘I feel such despair’: public sector pensions stopped without warning amid admin chaos | https://www.theguardian.com/politics/2026/dec/13/civil-service-teachers-pensions-schemes-admin-income-capita
 - news | The Guardian World | 2026-12-13 | UK and Denmark exploring youth mobility scheme to get round exclusion from EU deal | https://www.theguardian.com/world/2026/dec/13/uk-and-denmark-exploring-youth-mobility-scheme-to-get-round-exclusion-from-eu-deal
 - news | The Guardian World | 2026-12-13 | Residents sift through rubble as Serbia seeks causes of deadly blast – latest updates | https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates
+- news | The Guardian World | 2026-12-13 | Weight-loss drug patients seek treatment for ‘Ozempic breast’ | https://www.theguardian.com/science/2026/dec/13/weight-loss-drug-patients-mounjaro-surgery-ozempic-breast
+- news | The Guardian World | 2026-12-13 | Richer areas to take in more asylum seekers under Burnham plan to tackle ‘HMO Britain’ | https://www.theguardian.com/uk-news/2026/dec/13/richer-areas-asylum-seekers-andy-burnham-plan-hmo-britain
 - official | UN News | 2026-12-12 | Bringing war-torn Gaza’s historic Firas Market back to life | https://news.un.org/feed/view/en/story/2026/12/1168987

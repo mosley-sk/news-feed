@@ -1,4 +1,4 @@
-# markets — 2026-12-13 (Tokyo) — 15 items
+# markets — 2026-12-13 (Tokyo) — 19 items
 # kind | source | published | title | link
 
 - news | CNBC Finance | 2026-12-12 | 'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility | https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html
@@ -10,9 +10,13 @@
 - news | CNBC Top News | 2026-12-12 | Social Security Administration cuts off some computer connections from states amid cyberattacks | https://www.cnbc.com/2026/12/12/social-security-cuts-off-some-state-connections-amid-cyberattacks.html
 - news | CNBC Top News | 2026-12-12 | Trump signs funding bill to avoid government shutdown | https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html
 - news | CNBC Top News | 2026-12-12 | PepsiCo board to consider candidates to replace CEO Laguarta, WSJ reports | https://www.cnbc.com/2026/12/12/pepsico-board-ceo-laguarta.html
+- news | CNBC Top News | 2026-12-12 | Vance tells Fortune 100 CEOs that Trump 'won the argument' on immigration | https://www.cnbc.com/2026/12/12/trump-vance-g20-leaders-summit.html
 - news | CNBC Top News | 2026-12-13 | BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall | https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html
 - news | CNBC Top News | 2026-12-13 | Auto industry slump gives booming defense sector a hiring boost | https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html
 - news | CNBC Top News | 2026-12-13 | Canada clinches India trade deal with farm tariff concessions, investment pledges | https://www.cnbc.com/2026/12/13/canada-clinches-india-trade-deal-with-farm-tariff-concessions.html
+- news | CNBC Top News | 2026-12-13 | AstraZeneca nears deal to buy obesity drugmaker Rhythm for $10 billion, FT reports | https://www.cnbc.com/2026/12/13/astrazeneca-nears-deal-to-buy-obesity-drugmaker-for-10-billion-ft.html
 - news | WSJ Markets | 2026-12-13 | Value Stocks Are Outperforming High-Growth Firms by Widest Margin Since 2000 | https://www.wsj.com/finance/stocks/value-stocks-are-outperforming-high-growth-firms-by-widest-margin-since-2000-2704d28e?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-13 | AI Fears Push Bitcoin’s Rebels Into an Unlikely Alliance With Wall Street | https://www.wsj.com/finance/currencies/ai-fears-push-bitcoins-rebels-into-an-unlikely-alliance-with-wall-street-ab217947?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-13 | Wall Street Crusader Carl Icahn Is Fighting to Save His Crumbling Empire | https://www.wsj.com/articles/wall-street-crusader-carl-icahn-is-fighting-to-save-his-crumbling-empire-d545cfa1?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-13 | One Company Has Cracked the Code to Selling Luxury Online | https://www.wsj.com/business/retail/one-company-has-cracked-the-code-to-selling-luxury-online-4d69fc84?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-13 | Markets Are Freaking Out—and That’s Fine With Kevin Warsh | https://www.wsj.com/finance/stocks/markets-are-freaking-outand-thats-fine-with-kevin-warsh-4af86bf2?mod=rss_markets_main
