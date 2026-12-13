@@ -1,10 +1,10 @@
 # Candidates — 2026-12-13 (Tokyo) — last 24h
-# 599 items collected, 582 after mutes, 509 distinct stories; top stories per section below.
+# 612 items collected, 595 after mutes, 525 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (156 stories)
+## world (159 stories)
 - 8.5 | news | 6 sources: The Guardian World; France 24; Al Jazeera; DW World +2 | 2026-12-12 | Catalan separatist leader returns to Spain after nine years in exile | https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile
   > Carles Puigdemont reiterates call for an independent Catalonia as he is greeted by thousands of supporters Carles Puigdemont, who was the leader of Catalonia’s failed attempt at independence in 2017, returned to Spain after nine years in exilereiterating his call for an independent Catalonia. Puigdemont had been given amnesty and was greeted on Saturday by thousands of supporters waving Catalan…
   also: https://www.france24.com/en/tv-shows/spotlight/20261212-the-return-of-the-spanish-separatist https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return?traffic_source=rss
@@ -22,8 +22,8 @@
 - 4.5 | news | 2 sources: Al Jazeera; France 24 | 2026-12-12 | What we know: The Serbian factory blast devastating an entire town | https://www.france24.com/en/europe/20261212-what-we-know-the-serbian-factory-blast-devastating-an-entire-town
   > A massive blast in a southwest suburb of Serbia's capital Belgrade rocked an explosives factory on Saturday, devastating a nearby small town. A preliminary…
   also: https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications?traffic_source=rss https://www.france24.com/en/tv-shows/spotlight/20261212-accident-or-sabotage-serbia-s-factory-disaster
-- 4.5 | news | 2 sources: BBC World; France 24 | 2026-12-12 | Huge blast at a Serbian explosives factory causes fatalities and injures hundreds | https://www.france24.com/en/video/20261212-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds
-  > A huge blast early Saturday at an explosives factory near the Serbian capital Belgrade caused fatalities, injured hundreds, damaged houses and forced the…
+- 4.5 | news | 2 sources: BBC World; France 24 | 2026-12-13 | Serbia begins three days of national mourning after deadly explosives plant blast | https://www.france24.com/en/europe/20261213-serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast
+  > Serbia on Sunday began three days of national mourning for the victims of a massive blast at an explosives factory near Belgrade that killed 11 people and…
   also: https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations
 - 4.0 | news | 3 sources: Al Jazeera; Japan Today; CNBC Top News | 2026-12-12 | Trump signs bill to avert government shutdown | https://japantoday.com/category/world/trump-signs-bill-to-avert-government-shutdown
   > U.S. President Donald Trump has signed a measure to ‌head off a damaging government shutdown, the White House said on Saturday. The US Senate voted 82-14 on…
@@ -39,26 +39,26 @@
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-12 | ‘It is not getting better’: Poverty rises again in Milei’s Argentina | https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina?traffic_source=rss
   > Inflation has fallen, but poverty is increasing with less than a year until Argentine elections.
 
-## japan (47 stories)
+## japan (52 stories)
 - 4.0 | news | 1 sources: Nikkei Asia |  | BOJ and Japan banks race to catch up on tokenized deposits | https://asia.nikkei.com/business/finance/boj-and-japan-banks-race-to-catch-up-on-tokenized-deposits
+- 4.0 | news | 1 sources: The Japan Times | 2026-12-13 | Booking.com travelers generate 6.5 trillion yen in Japan economic output | https://www.japantimes.co.jp/business/2026/12/13/companies/booking-travelers-japan-economic-output/
+  > The spending supported 454,000 jobs in the tourism, food service and related industries, including suppliers, the report also estimated.
 - 3.0 | news | 1 sources: Japan Today | 2026-12-12 | N Korea denounces Japan's recent deployment of long-range missiles | https://japantoday.com/category/politics/update1-n.-korea-denounces-japan%27s-recent-deployment-of-long-range-missiles
   > North Korea on Saturday denounced Japan's recent deployment of a long-range missile system in Hokkaido, claiming the country's "neo-militarists' moves" to enhance its preemptive attack capabilities have had…
 - 3.0 | news | 1 sources: Japan Today | 2026-12-12 | BTS, Bruno Mars and The Weeknd had the highest-grossing tours in 2026: See the top 10 | https://japantoday.com/category/entertainment/bts-bruno-mars-and-the-weeknd-had-the-highest-grossing-tours-in-2026-see-the-top-10
   > Who had the biggest tours in 2026? The results might surprise you — but they shouldn't. According to Pollstar, who shared their top 10 highest-grossing tours of 2026…
 - 3.0 | news | 1 sources: Nikkei Asia |  | Pakistan seeks Africa-style zero-tariff with China; experts skeptical | https://asia.nikkei.com/politics/international-relations/pakistan-seeks-africa-style-zero-tariff-with-china-experts-skeptical
+- 3.0 | news | 1 sources: The Japan Times | 2026-12-13 | Hokusai’s “Great Wave” sells for 2.7 million euros at Paris auction | https://www.japantimes.co.jp/news/2026/12/13/japan/hokusai-paris-auction/
+  > Hokusai's bold compositions and vivid colors are said to have influenced world-renowned artists such as Vincent van Gogh and Claude Monet.
+- 3.0 | news | 1 sources: The Japan Times | 2026-12-13 | Alice ‘Boss Huang’ ran a Megaspeed-linked Chinese firm for months after her official departure. It didn’t end well. | https://www.japantimes.co.jp/business/2026/12/13/tech/alice-huang-megaspeed-linked-chinese-firm/
+  > Alice Huang, the Chinese businesswoman at the center of the sprawling Nvidia scandal, left her executive job at cloud-computing firm Megaspeed in August of…
 - 3.0 | news | 1 sources: Nikkei Asia |  | US-China AI safety talks falter under fresh chip export curbs | https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs
 - 2.5 | news | 2 sources: Japan Today; The Japan Times | 2026-12-12 | Mao Shimada captures gold at Grand Prix Final as Japan sweeps podium | https://www.japantimes.co.jp/sports/2026/12/13/more-sports/shimada-wins-grand-prix-final/
   > Expectations had been high for the four-time junior world champion, skating in her first senior Grand Prix Final, and she rose to the occasion — closing out…
   also: https://japantoday.com/category/sports/teen-skater-mao-shimada-dazzles-to-win-grand-prix-final-as-japan-sweeps-podium
 - 1.0 | news | 1 sources: Nikkei Asia |  | 7-Eleven Japan woos 1mn Vietnamese, Nepalese residents with new food lineup | https://asia.nikkei.com/business/retail/7-eleven-japan-woos-1mn-vietnamese-nepalese-residents-with-new-food-lineup
-- 1.0 | news | 1 sources: The Japan Times | 2026-12-12 | It was a small world for Japan’s stages in 2026 | https://www.japantimes.co.jp/culture/2026/12/13/stage/japanese-theater-2026/
-  > Japanese theater, dance and opera companies set their sights overseas in 2026, taking productions to new audiences and forging international partnerships.
-- 1.0 | news | 1 sources: Japan Today | 2026-12-12 | Milwaukee mosque urges members not to give in to fear as it opens doors a day after deadly attack | https://japantoday.com/category/world/milwaukee-mosque-urges-members-not-to-give-in-to-fear-as-it-opens-doors-a-day-after-deadly-attack
-  > Leaders of the Milwaukee mosque where a 19-year-old man launched a “targeted attack” on the Muslim community, killing one person and injuring another, opened…
-- 1.0 | news | 1 sources: Japan Today | 2026-12-12 | Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says | https://japantoday.com/category/world/dozens-killed-in-saudi-strike-on-detention-facility-in-yemen-houthi-run-agency-says
-  > Yemen's Houthi-run Saba news agency said on Saturday at least 55 people were killed and 27 ‌injured in Saudi airstrikes it said targeted a detention facility…
 
-## markets (26 stories)
+## markets (27 stories)
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-12 | AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling | https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html
   > We trimmed a number of trim positions and selectively bought the dip in other names.
 - 3.0 | news | 1 sources: CNBC Finance | 2026-12-12 | 'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb | https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html
@@ -80,7 +80,7 @@
 - 1.0 | news | 1 sources: CNBC Top News | 2026-12-12 | PepsiCo board to consider candidates to replace CEO Laguarta, WSJ reports | https://www.cnbc.com/2026/12/12/pepsico-board-ceo-laguarta.html
   > Laguarta, who also serves as chairman, has faced mounting pressure to deliver a turnaround.
 
-## tech (63 stories)
+## tech (66 stories)
 - 6.0 | blog | 1 sources: Simon Willison | 2026-12-12 | datasette-auth-atproto 0.1 | https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/
   > Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to…
   also: https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/
@@ -186,7 +186,7 @@
 - 1.0 | news | 1 sources: Space.com | 2026-12-12 | The Geminid meteor shower peaks Dec. 13-14 with up to 150 meteors per hour: Here's how to see it | https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-peaks-dec-13-14-with-up-to-150-meteors-per-hour-heres-how-to-see-it
   > One of the best meteor showers of the year is here.
 
-## music (51 stories)
+## music (55 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-12 | Lemus al-fx-quad2 | https://www.kvraudio.com/product/al-fx-quad2-by-lemus?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42218
   > Here's how close we got: The firmware is the real one - the 2.01 EPROM runs from reset on an emulated 80C31 (MAME's MCS-51 core). The panel, the display with its routing diagram, MIDI, the battery RAM, the service manual's self-test and its reinitialization all work because the firmware drives them. The effects chip is decoded - Alesis's DSP1 has no public documentation, so we worked out its…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-12 | TripperMusic WaveFreezer: Spectral Freeze Synth | https://www.kvraudio.com/product/wavefreezer-spectral-freeze-synth-by-trippermusic?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42204

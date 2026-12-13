@@ -1,4 +1,4 @@
-# japan — 2026-12-13 (Tokyo) — 40 items
+# japan — 2026-12-13 (Tokyo) — 48 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-12 | Trump urges Zelenskyy to go to Moscow for peace talks, FT reports | https://japantoday.com/category/world/trump-urges-zelenskiy-to-go-to-moscow-for-peace-talks-ft-reports
@@ -27,6 +27,8 @@
 - news | Nikkei Asia |  | Yotel seeks further growth in Asia with its small but stylish rooms | https://asia.nikkei.com/business/travel-leisure/yotel-seeks-further-growth-in-asia-with-its-small-but-stylish-rooms
 - news | Nikkei Asia |  | Pakistan seeks Africa-style zero-tariff with China; experts skeptical | https://asia.nikkei.com/politics/international-relations/pakistan-seeks-africa-style-zero-tariff-with-china-experts-skeptical
 - news | Nikkei Asia |  | Footloose in Chennai: A tour of my hometown | https://asia.nikkei.com/life-arts/life/destinations/footloose-in-chennai-a-tour-of-my-hometown
+- news | Nikkei Asia |  | Asia's policy rate decisions, G20 in Miami, Sara Duterte's verdict | https://asia.nikkei.com/spotlight/your-week-in-asia/asia-s-policy-rate-decisions-g20-in-miami-sara-duterte-s-verdict
+- news | Nikkei Asia |  | US, China each have an Achilles' heel in the race to dominate AI | https://asia.nikkei.com/spotlight/comment/us-china-each-have-an-achilles-heel-in-the-race-to-dominate-ai
 - news | The Japan Times | 2026-12-12 | It was a small world for Japan’s stages in 2026 | https://www.japantimes.co.jp/culture/2026/12/13/stage/japanese-theater-2026/
 - news | The Japan Times | 2026-12-12 | Mao Shimada captures gold at Grand Prix Final as Japan sweeps podium | https://www.japantimes.co.jp/sports/2026/12/13/more-sports/shimada-wins-grand-prix-final/
 - news | The Japan Times | 2026-12-12 | Anthony Joshua and Tyson Fury head into uncertain futures after blockbuster clash | https://www.japantimes.co.jp/sports/2026/12/13/more-sports/joshua-fury-ponder-future/
@@ -35,9 +37,15 @@
 - news | The Japan Times | 2026-12-13 | Kozo Tashima feels future of FIFA at stake in upcoming presidential election | https://www.japantimes.co.jp/sports/2026/12/13/soccer/kozo-tashima-fifa-future/
 - news | The Japan Times | 2026-12-13 | Trump, on eve of G20 summit, urges Zelenskyy to agree to peace deal | https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-g20-zelenskyy-peace-deal/
 - news | The Japan Times | 2026-12-13 | Vance tells U.S. executives at G20 ‘era of globalism is over’ | https://www.japantimes.co.jp/news/2026/12/13/world/politics/vance-us-executives-g20-globalism/
+- news | The Japan Times | 2026-12-13 | Alice ‘Boss Huang’ ran a Megaspeed-linked Chinese firm for months after her official departure. It didn’t end well. | https://www.japantimes.co.jp/business/2026/12/13/tech/alice-huang-megaspeed-linked-chinese-firm/
 - news | The Japan Times | 2026-12-13 | Trump to host G20 and Xi dinner at his golf club | https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-g20-xi-dinner-golf-club/
 - news | The Japan Times | 2026-12-13 | Carney, Modi agree to trade and defense pacts in Canada-India reset | https://www.japantimes.co.jp/news/2026/12/13/world/politics/carney-modi-trade-defense-canada-india/
 - news | The Japan Times | 2026-12-13 | Thousands join Tel Aviv rallies for and against new Israeli government | https://www.japantimes.co.jp/news/2026/12/13/world/politics/tel-aviv-rallies-israeli-government/
 - news | The Japan Times | 2026-12-13 | Brazil’s passion for soccer sets stage for 2027 Women’s World Cup | https://www.japantimes.co.jp/sports/2026/12/13/soccer/womens-world-cup/womens-world-cup-brazil/
+- news | The Japan Times | 2026-12-13 | Far-right all-male cabinet shows Germany’s growing polarization | https://www.japantimes.co.jp/news/2026/12/13/world/politics/far-right-male-cabinet-germany-polarization/
+- news | The Japan Times | 2026-12-13 | Hokusai’s “Great Wave” sells for 2.7 million euros at Paris auction | https://www.japantimes.co.jp/news/2026/12/13/japan/hokusai-paris-auction/
 - news | The Japan Times | 2026-12-13 | Arizona officials fear MLB lockout will ‘severely damage’ tourism economy | https://www.japantimes.co.jp/sports/2026/12/13/baseball/mlb/mlb-lockout-arizona-impact/
+- news | The Japan Times | 2026-12-13 | Japan government determined to resolve abduction issue: Spokesperson | https://www.japantimes.co.jp/news/2026/12/13/japan/kihara-comment-abduction-north-korea/
 - news | The Japan Times | 2026-12-13 | Japan fans mourn death of Punch, the lonely monkey, with flowers | https://www.japantimes.co.jp/news/2026/12/13/japan/japan-fans-death-punch-monkey/
+- news | The Japan Times | 2026-12-13 | Booking.com travelers generate 6.5 trillion yen in Japan economic output | https://www.japantimes.co.jp/business/2026/12/13/companies/booking-travelers-japan-economic-output/
+- news | The Japan Times | 2026-12-13 | 40% of Japan governors see need to manage foreign national intake | https://www.japantimes.co.jp/news/2026/12/13/japan/politics/governors-need-foreigners-quantitative-management/

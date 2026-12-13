@@ -1,4 +1,4 @@
-# tech — 2026-12-13 (Tokyo) — 36 items
+# tech — 2026-12-13 (Tokyo) — 41 items
 # kind | source | published | title | link
 
 - news | Hacker News (200+ points) | 2026-12-09 | I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet | https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html
@@ -7,8 +7,10 @@
 - news | Hacker News (200+ points) | 2026-12-12 | Show HN: Building a peer to peer "internet" | https://github.com/plainprince/pwb
 - news | Hacker News (200+ points) | 2026-12-12 | Ask HN: What are your favorite niche books? | https://news.ycombinator.com/item?id=50865757
 - news | Hacker News (200+ points) | 2026-12-12 | TableTop-Beamer: Atmospheric projection mapping for tabletop board games | https://github.com/McFredward/TableTop-Beamer
+- news | Hacker News (200+ points) | 2026-12-12 | Critical security update in Home Assistant 2026.12.2 | https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/
 - news | Hacker News (200+ points) | 2026-12-12 | MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more | https://www.openwall.com/lists/oss-security/2026/12/12/5
 - news | Hacker News (200+ points) | 2026-12-12 | The abc conjecture [pdf] | https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf
+- news | Hacker News (200+ points) | 2026-12-12 | Cat Petting Simulator | https://pet-the-cat.pages.dev/
 - news | Hacker News (200+ points) | 2026-12-12 | I found re-used images in Alzheimer's papers | https://science.caseyhandmer.com/alzheimers/
 - news | Hacker News (200+ points) | 2026-12-12 | OpenAI's proof of the Extended Riemann Hypothesis passes lean checks | https://math.mit.edu/~drew/erh/
 - blog | Simon Willison | 2026-12-12 | datasette-auth-atproto 0.1 | https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/
@@ -31,6 +33,9 @@
 - news | Techmeme | 2026-12-12 | Deep dive on the online gambling boom's effects on New Jersey, a state that pushed hard for legalization; in Oct. NJ's AG unveiled rules to flag at-risk bettors (NBC News) | https://www.techmeme.com/261212/p19#a261212p19
 - news | Techmeme | 2026-12-12 | Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they'd spent a lot or all their free time differently (Derek Thompson) | https://www.techmeme.com/261212/p20#a261212p20
 - news | Techmeme | 2026-12-13 | Anthropic asked 490K people what they wanted from AI: globally, the top desire was for safer AI, but in lower-income countries it was better access (Anthropic) | https://www.techmeme.com/261212/p21#a261212p21
+- news | Techmeme | 2026-12-13 | Peru's central bank pilots TAPP, an open payments platform modeled after India's UPI, to challenge Yape, used by half of the country's population (Carla Samon Ros/Bloomberg) | https://www.techmeme.com/261212/p22#a261212p22
+- news | Techmeme | 2026-12-13 | Seagate says it has sold out 2027's production volume; gross margins, once at 20%, have risen to 60%; and it keeps upping HDD prices but failing to find a peak (Kunal Khullar/Tom's Hardware) | https://www.techmeme.com/261212/p23#a261212p23
+- news | Techmeme | 2026-12-13 | India says messaging apps like WhatsApp must link new accounts to a phone's SIM card from January 1; the rules for existing users will also be tightened (Reuters) | https://www.techmeme.com/261213/p1#a261213p1
 - news | The Verge | 2026-12-12 | Why the SpaceX-Tesla merger fell apart | https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart
 - news | The Verge | 2026-12-12 | Boys Noize on his tech obsessions and investing in yourself | https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire
 - news | The Verge | 2026-12-12 | Ledger tells Taproot users to move funds | https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds

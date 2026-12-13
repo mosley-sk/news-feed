@@ -1,4 +1,4 @@
-# music — 2026-12-13 (Tokyo) — 35 items
+# music — 2026-12-13 (Tokyo) — 40 items
 # kind | source | published | title | link
 
 - news | Gearnews | 2026-12-12 | Christmas Guitar Gear Wishlist: 5 Dream Products I’d Love to Own | https://www.gearnews.com/christmas-guitar-gear-5-dream-products-id-love/
@@ -12,6 +12,7 @@
 - news | KVR new plugins & apps | 2026-12-11 | k.odk Sunnandæg | https://www.kvraudio.com/product/sunnandaeg-by-k-odk?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42179
 - news | KVR new plugins & apps | 2026-12-11 | k.odk Humusmus | https://www.kvraudio.com/product/humusmus-by-k-odk?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42181
 - news | KVR new plugins & apps | 2026-12-12 | GigaChords GigaChords | https://www.kvraudio.com/product/gigachords-by-gigachords?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42201
+- news | KVR new plugins & apps | 2026-12-12 | ACAS Tools Sonic DNA | https://www.kvraudio.com/product/sonic-dna-by-acas-tools?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42202
 - news | KVR new plugins & apps | 2026-12-12 | Lemus se-mono-p1 | https://www.kvraudio.com/product/se-mono-p1-by-lemus?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42203
 - news | KVR new plugins & apps | 2026-12-12 | TripperMusic WaveFreezer: Spectral Freeze Synth | https://www.kvraudio.com/product/wavefreezer-spectral-freeze-synth-by-trippermusic?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42204
 - news | KVR new plugins & apps | 2026-12-12 | Fig Pro Audio FigGutEQ | https://www.kvraudio.com/product/figguteq-by-fig-pro-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42208
@@ -35,4 +36,8 @@
 - news | KVR new plugins & apps | 2026-12-13 | King 7 Audio KING 7 FUNKY TALK BOX | https://www.kvraudio.com/product/king-7-funky-talk-box-by-king-7-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42226
 - news | KVR new plugins & apps | 2026-12-13 | Lemus bb-exciter-362 | https://www.kvraudio.com/product/bb-exciter-362-by-lemus?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42227
 - news | KVR new plugins & apps | 2026-12-13 | Tamuka Connection Entertainment DynoSatura (Dynamic-Saturation) EQ, SATURATION, COMPRESSION | https://www.kvraudio.com/product/dynosatura-dynamic-saturation-eq-saturation-compression-by-tamuka-connection-entertainment?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42229
+- news | KVR new plugins & apps | 2026-12-13 | AEFX Plugins Tube Satchbox | https://www.kvraudio.com/product/tube-satchbox-by-aefx-plugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42230
+- news | KVR new plugins & apps | 2026-12-13 | AEFX Plugins Airlock | https://www.kvraudio.com/product/airlock-by-aefx-plugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42231
+- news | KVR new plugins & apps | 2026-12-13 | AEFX Plugins Firebottle | https://www.kvraudio.com/product/firebottle-by-aefx-plugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42232
+- news | Pitchfork album reviews | 2026-12-13 | Ralf & Florian | https://pitchfork.com/reviews/albums/kraftwerk-ralf-and-florian/
 - news | Synth Anatomy | 2026-12-12 | StudioPort lets you run VST3 and AU plugins on iOS | https://synthanatomy.com/2026/12/studioport-lets-you-run-vst3-and-au-plugins-on-ios.html

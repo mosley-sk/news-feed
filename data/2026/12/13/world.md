@@ -1,4 +1,4 @@
-# world — 2026-12-13 (Tokyo) — 95 items
+# world — 2026-12-13 (Tokyo) — 107 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-12 | Palestinian triathlete chases Olympic dream in brother’s memory | https://www.aljazeera.com/video/newsfeed/2026/12/12/palestinian-triathlete-chases-olympic-dream-in-brothers-memory?traffic_source=rss
@@ -48,6 +48,11 @@
 - news | Al Jazeera | 2026-12-13 | Protests in Israel as Netanyahu rallies supporters against Eisenkot | https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot?traffic_source=rss
 - news | Al Jazeera | 2026-12-13 | Vance warns against the rise of socialism in US | https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_vance-warns-against-the-rise-of-socialism-in-us-121226?traffic_source=rss
 - news | Al Jazeera | 2026-12-13 | Trump says Milwaukee mosque shooting ‘terrible thing’ | https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Haiti evacuates thousands from city near capital as forces battle gangs | https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | South Africa probing teen’s flight to Hong Kong without documents check | https://www.aljazeera.com/news/2026/12/13/south-africa-probing-teens-flight-to-hong-kong-without-documents-check?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | French right-wing mayor to hold first major presidential campaign rally | https://www.aljazeera.com/news/2026/12/13/french-right-wing-mayor-to-hold-first-major-presidential-campaign-rally?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | Protests in Italy call for Meloni’s resignation over high cost of living | https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-italy-call-for-melonis-resignation-over-high-cost-of-living?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | South Africa’s poorest pupils still learning under asbestos roofs | https://www.aljazeera.com/news/2026/12/13/south-africas-poorest-pupils-still-learning-under-asbestos-roofs?traffic_source=rss
 - news | BBC Asia | 2026-12-13 | The hunt for missing flight MH370 is back on - but would finding it solve the mystery? | https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | Serbia explosion survivor describes waking to screams as blasts rocked homes | https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-12 | Belgium's prime minister resigns after failed budget negotiations | https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss
@@ -71,6 +76,7 @@
 - news | France 24 | 2026-12-12 | Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks | https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war
 - news | France 24 | 2026-12-12 | Iran's Mojtaba Khamenei declines title of top religious authority | https://www.france24.com/en/middle-east/20261212-iran-s-mojtaba-khamenei-declines-title-of-top-religious-authority
 - news | France 24 | 2026-12-12 | Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen | https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen
+- news | France 24 | 2026-12-13 | Serbia begins three days of national mourning after deadly explosives plant blast | https://www.france24.com/en/europe/20261213-serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast
 - news | NPR World | 2026-12-12 | As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril | https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril
 - news | NPR World | 2026-12-12 | Massive explosion rips through Serbian sky early Saturday morning | https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning
 - news | New York Times World | 2026-12-12 | A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul. | https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html
@@ -82,6 +88,7 @@
 - news | New York Times World | 2026-12-12 | Serbia’s Arms Industry Sold to Ukraine For Years, Audit Shows | https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html
 - news | New York Times World | 2026-12-12 | Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds | https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html
 - news | New York Times World | 2026-12-12 | Canada and India Reach Sweeping Trade Deal | https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html
+- news | New York Times World | 2026-12-13 | Thousands Heed Netanyahu’s Call to Protest Israel’s New Government | https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html
 - news | The Guardian World | 2026-12-12 | Blow to Labor’s news media plan as Meta refuses to strike deals with Australian publishers | https://www.theguardian.com/media/2026/dec/13/meta-refuses-news-media-bargaining-deals-australian-publishers-advertising-levy-labor
 - news | The Guardian World | 2026-12-12 | Catalan separatist leader returns to Spain after nine years in exile | https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile
 - news | The Guardian World | 2026-12-12 | UK’s nuclear agency forced to suspend operations after cybersecurity breach | https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach
@@ -95,4 +102,9 @@
 - news | The Guardian World | 2026-12-12 | Two dead and three others critical after Epik dance music festival in Sydney | https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney
 - news | The Guardian World | 2026-12-12 | Woolworths warns of pre-Christmas produce ‘gaps’ as fallout from cyber-attacks continues | https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues
 - news | The Guardian World | 2026-12-13 | Back-to-back Australia-wide heatwaves prompt warnings of ‘dangerous and life-threatening’ conditions | https://www.theguardian.com/australia-news/2026/dec/13/back-to-back-australia-wide-heatwaves-prompt-warnings-of-dangerous-and-life-threatening-conditions
+- news | The Guardian World | 2026-12-13 | Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’ | https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant
+- news | The Guardian World | 2026-12-13 | ‘Finally, a real parmi’: the 12-year adventure that took Australian around the world without flying | https://www.theguardian.com/australia-news/2026/dec/13/finally-a-real-parmi-12-year-adventure-that-took-australian-around-the-world-without-flying
+- news | The Guardian World | 2026-12-13 | Why did the emu dad and dozens of chicks cross the road in this remote Australian town? | https://www.theguardian.com/environment/2026/dec/13/emu-dad-and-dozens-of-chicks-cross-the-road-remote-western-australia-town
+- news | The Guardian World | 2026-12-13 | Can Europe create a rival to Elon Musk’s Starlink? | https://www.theguardian.com/business/2026/dec/13/can-europe-create-satellite-rival-to-elon-musk-starlink
+- news | The Guardian World | 2026-12-13 | The four key items in Andy Burnham’s bulging in-tray | https://www.theguardian.com/global/2026/dec/13/the-four-key-items-in-andy-burnhams-bulging-in-tray
 - official | UN News | 2026-12-12 | Bringing war-torn Gaza’s historic Firas Market back to life | https://news.un.org/feed/view/en/story/2026/12/1168987
