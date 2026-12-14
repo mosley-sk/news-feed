@@ -1,8 +1,9 @@
-# tech — 2026-12-14 (Tokyo) — 122 items
+# tech — 2026-12-14 (Tokyo) — 128 items
 # kind | source | published | title | link
 
 - news | Hacker News (200+ points) | 2026-12-10 | The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth | https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth
 - news | Hacker News (200+ points) | 2026-12-12 | AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors | https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/
+- news | Hacker News (200+ points) | 2026-12-13 | Opus and Sonnet keep breaking written rules in skills | https://ajaychavda.com/blog/turn-off-superpowers-frontier-models
 - news | Hacker News (200+ points) | 2026-12-13 | Disappearing White Christmas | https://www.adriankrebs.ch/blog/white-christmas/
 - news | Hacker News (200+ points) | 2026-12-13 | Engineered fabric cools skin by up to 12°C in extreme heat | https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat
 - news | Hacker News (200+ points) | 2026-12-13 | Apple's password reset is offline with error 503 | https://iforgot.apple.com/
@@ -53,11 +54,16 @@
 - news | Techmeme | 2026-12-14 | India's Black Box strikes a $500M+ deal with an unnamed company for a US data center project, including converting ~$200M in booked orders into a contract (Sanjai P R/Bloomberg) | https://www.techmeme.com/261214/p6#a261214p6
 - news | Techmeme | 2026-12-14 | SMIC co-founder Xie Zhifeng says China's chipmakers, once a year behind TSMC, are now five or six years behind, and the gap is widening amid US restrictions (Shane Downing/Tom's Hardware) | https://www.techmeme.com/261214/p8#a261214p8
 - news | Techmeme | 2026-12-14 | China's rare earth export restrictions have sent prices soaring abroad, with some elements costing 100x more than in China, threatening supplies for the AI boom (Keith Bradsher/New York Times) | https://www.techmeme.com/261214/p7#a261214p7
+- news | Techmeme | 2026-12-14 | Inside a week of upheaval in math: Anthropic settles the invariant subspace problem, an anonymous 4.5M-line Lean proof resolves singularities, and more (Konstantin Kakaes/Quanta Magazine) | https://www.techmeme.com/261214/p9#a261214p9
+- news | Techmeme | 2026-12-14 | Analysis: the US has enough workers for the data center buildout through 2028, but filling local gaps takes higher pay or more modular construction (SemiAnalysis) | https://www.techmeme.com/261214/p10#a261214p10
+- news | Techmeme | 2026-12-14 | A look at how police use Revelen's AI to trace shell casings in minutes; Revelen says experts verify matches, but critics warn of "rubber stamping" results (Aishvarya Kavi/New York Times) | https://www.techmeme.com/261214/p11#a261214p11
+- news | Techmeme | 2026-12-14 | South Korea, a top market for paid AI, plans to roll out free, state-backed AI services with SK Telecom, KT, and Kakao, using Kakao and LG AI models (Reuters) | https://www.techmeme.com/261214/p12#a261214p12
 - news | The Register | 2026-12-13 | Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services | https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267
 - news | The Register | 2026-12-14 | Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks | https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291
 - news | The Register | 2026-12-14 | Cisco says Belgian copyright law is offside, will pull OpenDNS on Dec 17 | https://www.theregister.com/networks/2026/12/14/cisco-says-belgian-copyright-law-is-offside-will-pull-opendns-on-dec-17/5316299
 - news | The Register | 2026-12-14 | AI tripled our hardware bills in a year, wails Wikimedia Foundation | https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307
 - news | The Register | 2026-12-14 | Consultant replaced flying toasters screensaver with flying password humiliation | https://www.theregister.com/software/2026/12/14/consultant-replaced-flying-toasters-screensaver-with-flying-password-humiliation/5316010
+- news | The Register | 2026-12-14 | Custom AI chips could teach Broadcom's customers to cut it out | https://www.theregister.com/columnists/2026/12/14/custom-ai-chips-could-teach-broadcoms-customers-to-cut-it-out/5316068
 - news | The Verge | 2026-12-13 | Boox’s Picco takes the tiny e-reader crown | https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on
 - news | The Verge | 2026-12-13 | Sega wants players to vote on what franchise to bring back in 2027 | https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027
 - news | The Verge | 2026-12-13 | My favorite albums of 2026 | https://www.theverge.com/entertainment/1055235/best-albums-of-2026

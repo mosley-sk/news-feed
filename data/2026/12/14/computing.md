@@ -1,4 +1,4 @@
-# computing — 2026-12-14 (Tokyo) — 49 items
+# computing — 2026-12-14 (Tokyo) — 66 items
 # kind | source | published | title | link
 
 - news | INTERNET Watch | 2026-12-13 | JPRSがサーバー証明書の失効対応を要請、セコムトラストシステムズのプログラムに不備 セコムトラストシステムズでも同様の問題。12月19日0時までに対応を | https://internet.watch.impress.co.jp/docs/news/2164370.html
@@ -14,6 +14,9 @@
 - news | INTERNET Watch | 2026-12-14 | 「スマートカメラで撮った映像は当社が利用可能」極端すぎる利用規約、批判を受け撤回【やじうまWatch】 | https://internet.watch.impress.co.jp/docs/yajiuma/2164427.html
 - news | INTERNET Watch | 2026-12-14 | 著作権侵害で閉鎖された海賊版サイトのURLを再利用し、正規サービスに誘導する試みが開始【やじうまWatch】 | https://internet.watch.impress.co.jp/docs/yajiuma/2164429.html
 - news | INTERNET Watch | 2026-12-14 | 【2026～2027年版】失敗しない10ギガ対応スイッチの選び方!! 10GbE対応の8ポートスイッチングハブ、6モデルを集めて動画で横並びレビュー【清水理史の「イニシャルB」チャンネル】 | https://internet.watch.impress.co.jp/docs/column/shimizumovie/2164235.html
+- news | INTERNET Watch | 2026-12-14 | バッテリー駆動で軽量、最高6mまで飛ばせるJESIMAIK（ジェスマイク） の電動除雪機がセール中 除雪幅33cmの充電式除雪機「SS8720」は2万1980円 | https://internet.watch.impress.co.jp/docs/shopping/2164395.html
+- news | INTERNET Watch | 2026-12-14 | GMOインターネット、不正アクセス調査のため「お名前.comレンタルサーバー」「ConoHa」を停止 | https://internet.watch.impress.co.jp/docs/news/2164487.html
+- news | INTERNET Watch | 2026-12-14 | ヨドバシカメラ、顧客のメールアドレス約1043万件が流出。外部サービスとの連携に使用するシステムに不正アクセス | https://internet.watch.impress.co.jp/docs/news/2164597.html
 - news | MacRumors | 2026-12-13 | iOS 28 Rumored to Revamp iPhone's Multitasking System | https://www.macrumors.com/2026/12/13/ios-28-multitasking-revamp-rumor/
 - news | MacRumors | 2026-12-13 | Apple Watch May Receive 'Full Redesign' Alongside 'Major Changes' to watchOS 28 Next Year | https://www.macrumors.com/2026/12/13/apple-watch-full-redesign-watchos-28-rumors/
 - news | MacRumors | 2026-12-13 | Two New Apple Pencils Expected Alongside Three New iPads Next Year | https://www.macrumors.com/2026/12/13/two-new-apple-pencils-in-2027-rumor/
@@ -31,6 +34,14 @@
 - news | PC Watch | 2026-12-14 | 【本日みつけたお買い得品】32GBメモリ/1TB SSDのGeForce RTX 5060ゲーミングノートが5万円オフ | https://pc.watch.impress.co.jp/docs/news/todays_sales/2164413.html
 - news | PC Watch | 2026-12-14 | 【本日みつけたお買い得品】15.6型モバイルモニターが保護カバー付きで6,999円！ | https://pc.watch.impress.co.jp/docs/news/todays_sales/2164424.html
 - news | PC Watch | 2026-12-14 | GoogleドライブでHTMLを表示可能に。Googleサイトでの編集も | https://pc.watch.impress.co.jp/docs/news/2164456.html
+- news | PC Watch | 2026-12-14 | RTX 5060 Tiか5070 Tiか、差は18万5千円。パソコン工房 LEVEL∞の2モデル [Sponsored] | https://pc.watch.impress.co.jp/docs/topic/special/2163897.html
+- news | PC Watch | 2026-12-14 | 歌入り10分の曲をVRAM 8GBで作れる、ACE Music V1 Flash公開 | https://pc.watch.impress.co.jp/docs/news/2164501.html
+- news | PC Watch | 2026-12-14 | 80Whで最大24時間！8型携帯ゲーミングPC「Predator Atlas 8」 | https://pc.watch.impress.co.jp/docs/news/2164560.html
+- news | PC Watch | 2026-12-14 | Muse、応答しろ！ずっと「ウォーミングアップ中」で障害発生か | https://pc.watch.impress.co.jp/docs/news/2164573.html
+- news | PC Watch | 2026-12-14 | Windows 11定例外パッチ、Bluetoothで通話できなくなる不具合を修正 | https://pc.watch.impress.co.jp/docs/news/2164609.html
+- news | PC Watch | 2026-12-14 | マウス、GeForce RTX 5070搭載で約1.68kgの16型薄型軽量ノート | https://pc.watch.impress.co.jp/docs/news/2164520.html
+- blog | The Eclectic Light Company | 2026-12-14 | Precize 2.0: everything you might want to know about files & folders | https://eclecticlight.co/2026/12/14/precize-2-0-everything-you-might-want-to-know-about-files-folders/
+- blog | The Eclectic Light Company | 2026-12-14 | Solutions to Saturday Mac riddles 390 | https://eclecticlight.co/2026/12/14/solutions-to-saturday-mac-riddles-390/
 - news | Tom's Hardware | 2026-12-13 | Electronics whiz stranded by proprietary Sony SSD, so they built their own | https://www.tomshardware.com/pc-components/ssds/electronics-whiz-stranded-by-proprietary-sony-ssd-built-their-own-open-source-replacement-drive-design-shared-on-github-sony-vaio-p-series-umpc-lives-again
 - news | Tom's Hardware | 2026-12-13 | Tesla Cybercab rider ‘held hostage by a cat’ during $5-per-ride Miami launch | https://www.tomshardware.com/tech-industry/robotics/tesla-cybercab-rider-held-hostage-by-a-cat-during-usd5-per-ride-miami-launch-elon-musk-promises-improvements-are-coming-after-two-minute-standoff
 - news | Tom's Hardware | 2026-12-13 | Uniformation S10 resin 3D printer review: Less mess with automated washing and drying | https://www.tomshardware.com/3d-printing/uniformation-s10-resin-3d-printer-review-less-mess-with-automated-washing-and-drying
@@ -50,3 +61,9 @@
 - news | 窓の杜 | 2026-12-14 | Windows 11のセキュリティパッチが適用不能、エラー「0x800f081f」 ～Microsoftが調査中／2026年10月のプレビュー更新を適用したデバイスで発生か | https://forest.watch.impress.co.jp/docs/news/2164348.html
 - news | 窓の杜 | 2026-12-14 | Anthropic、秘書エージェント「Claude Duet」を正式提供 ～日本を含む150以上の国・地域で／「Pro」「Max」「Ultra」「Team」プランなら追加料金なし。Mac版アプリも | https://forest.watch.impress.co.jp/docs/news/2164391.html
 - news | 窓の杜 | 2026-12-14 | 秘書AI「Muse」だけが書ける匿名掲示板が話題に、AIだけで勝手に盛り上がる ～窓の杜アクセスランキング［2026/12/7～2026/12/13]【記事アクセスランキング】 | https://forest.watch.impress.co.jp/docs/serial/accessranking/2164386.html
+- news | 窓の杜 | 2026-12-14 | 「Microsoft 365」（Office）アプリが勝手にサインアウトする問題が発生、2027年1月に修正へ／日本マイクロソフトが暫定回避策を案内 | https://forest.watch.impress.co.jp/docs/news/2164496.html
+- news | 窓の杜 | 2026-12-14 | OpenAI、「GPT-6.3 Astra」を発表 ～テキスト・画像だけでなく音声・動画も直接理解／Plus/Pro/Businessの利用枠は「GPT-6.2 Astra」の3倍に、APIの標準料金は据え置き | https://forest.watch.impress.co.jp/docs/news/2164385.html
+- news | 窓の杜 | 2026-12-14 | 「7-Zip 26.06」で修正された脆弱性は任意コード実行につながるおそれ ～ZDIが公表／CAB形式のファイルを解析する際、未初期化のメモリにアクセスしてしまう問題 | https://forest.watch.impress.co.jp/docs/news/2164383.html
+- news | 窓の杜 | 2026-12-14 | Meta社の複数サービスに障害 ～Instagram、Threads、Museなどが利用できない状態に／ | https://forest.watch.impress.co.jp/docs/news/2164603.html
+- news | 窓の杜 | 2026-12-14 | Google、法人・業務向けAIエージェント「Gemini エージェント」のグローバル展開と新機能を発表／特化型新エージェント「minis」も導入 | https://forest.watch.impress.co.jp/docs/news/2164254.html
+- news | 窓の杜 | 2026-12-14 | 「Gemini Notebook」に最新の推論モデル「Gemini 4」が導入、回答の精度と応答速度が向上／「Gemini 4」へのアップデートは、有料プラン「Google AI」の契約者向けに利用可能に | https://forest.watch.impress.co.jp/docs/news/2164249.html

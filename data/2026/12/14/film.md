@@ -1,4 +1,4 @@
-# film — 2026-12-14 (Tokyo) — 27 items
+# film — 2026-12-14 (Tokyo) — 31 items
 # kind | source | published | title | link
 
 - news | IndieWire | 2026-12-13 | Box Office: ‘The Debut’ Opens to $538,867 in Limited Release, Scoring A24’s Second Best Per-Screen Average | https://www.indiewire.com/news/box-office/the-debut-limited-release-a24-second-best-per-screen-average-1235236143/
@@ -12,6 +12,8 @@
 - news | The Hollywood Reporter | 2026-12-13 | Bruce Campbell, William Shatner, Rob Lowe and More Remember Lee Majors: “The Man Earned His Stripes” | https://www.hollywoodreporter.com/tv/tv-news/bruce-campbell-dead-tributes-reactions-1236775681/
 - news | The Hollywood Reporter | 2026-12-13 | Azealia Banks NYC Concert Canceled After Backlash Over Rapper’s Racist Remarks About Jacky Liang | https://www.hollywoodreporter.com/news/general-news/azealia-banks-nyc-concert-canceled-jacky-liang-comments-backlash-1236775723/
 - news | The Hollywood Reporter | 2026-12-14 | Joe Carnahan Used AI to Help Him Write ‘Bad Boys 5’ in Less Than a Month | https://www.hollywoodreporter.com/movies/movie-news/joe-carnahan-used-ai-help-write-bad-boys-5-1236775761/
+- news | The Hollywood Reporter | 2026-12-14 | Why Woody Harrelson Missed the ‘Cheers’ Reunion at the ‘NBC100’ Live Celebration | https://www.hollywoodreporter.com/tv/tv-news/why-woody-harrelson-missed-cheers-reunion-nbc100-1236775774/
+- news | The Hollywood Reporter | 2026-12-14 | Toronto Film Critics Association Picks ‘You Can See Everything’ as Best Film of 2026 | https://www.hollywoodreporter.com/movies/movie-news/toronto-film-critics-association-2-1236775806/
 - news | Variety | 2026-12-13 | Box Office: ‘Zero A. D.: The Birth of Christ’ Beats ‘Hunger Games: Sunrise on the Reaping’ With $14 Million Debut | https://variety.com/2026/film/box-office/zero-ad-the-birth-of-christ-box-office-beats-hunger-games-sunrise-on-the-reaping-1236973381/
 - news | Variety | 2026-12-13 | Universal Crosses $2 Billion at the Domestic Box Office, Becoming First Studio to Reach Milestone in 2026 | https://variety.com/2026/film/box-office/universal-domestic-box-office-odyssey-super-mario-obsession-1236973337/
 - news | Variety | 2026-12-13 | Mick Jagger Gyrates, Bruce Springsteen Sings From the Balcony at Smith & Watt’s Star-Studded New York Show: Concert Review | https://variety.com/2026/music/reviews/mick-jagger-bruce-springsteen-all-star-concert-1236973402/
@@ -28,3 +30,5 @@
 - news | Variety | 2026-12-14 | Denis Villeneuve Says Feeling ‘So Free’ Directing ‘Dune’ Is Why He Wants to Make a James Bond Film: ‘My Job Is Just to Make a Great Bond Movie… I Adore This Idea’ | https://variety.com/2026/film/news/denis-villeneuve-why-direct-bond-robert-pattinson-1236973605/
 - news | Variety | 2026-12-14 | Nithya Raman Urges Los Angeles to Drop Its Cynicism as She Becomes City’s 44th Mayor | https://variety.com/2026/politics/news/nithya-raman-los-angeles-cynicism-1236973623/
 - news | Variety | 2026-12-14 | Jake Reiner Speaks Out on Deaths of Parents Rob and Michele One Year Later, Says ‘There Was No Argument’ With Brother Nick at Conan O’Brien Party | https://variety.com/2026/film/news/jake-reiner-speaks-out-parents-death-no-argument-1236973638/
+- news | Variety | 2026-12-14 | China Box Office: ‘Karry Wang’s Concert’ Tops Chart Ahead of ‘Les Miserables’ Adaptation | https://variety.com/2026/film/box-office/china-box-office-karry-wangs-concert-les-miserables-1236973659/
+- news | Variety | 2026-12-14 | Korea Box Office: Mystery Thriller ‘White Blast’ Holds Off ‘Crayon Shin-chan’ for Fourth Straight Weekend Crown | https://variety.com/2026/film/box-office/korea-box-office-mystery-thriller-white-blast-crayon-shin-chan-1236973672/

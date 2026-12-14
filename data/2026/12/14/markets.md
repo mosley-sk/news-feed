@@ -1,4 +1,4 @@
-# markets — 2026-12-14 (Tokyo) — 36 items
+# markets — 2026-12-14 (Tokyo) — 40 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-13 | Goldman Sachs says buy these stocks ahead of 2027 | https://www.cnbc.com/2026/12/13/goldman-sachs-stocks-to-buy-into-2027.html
@@ -21,7 +21,10 @@
 - news | CNBC Top News | 2026-12-14 | Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins | https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html
 - news | CNBC Top News | 2026-12-14 | Meta outage disrupts Instagram, Facebook and WhatsApp | https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html
 - news | CNBC Top News | 2026-12-14 | UK says it's ‘almost certain’ Russia was behind energy cyberattack | https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html
+- news | CNBC Top News | 2026-12-14 | BP agrees $3.6 billion deal to end more than 60 years of North Sea production | https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html
+- news | CNBC Top News | 2026-12-14 | US Treasurys edge higher as investors weigh further rates hikes | https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html
 - news | MarketWatch Top Stories | 2026-12-13 | Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week. | https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-14 | The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise. | https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-13 | Hit By Harsh Winds in Crypto and Politics, Trumps Pivot to Hot New Market | https://www.wsj.com/finance/hit-by-harsh-winds-in-crypto-and-politics-trumps-pivot-to-hot-new-market-78d2393b?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-13 | Opinion | Work Gives More Than Charity | https://www.wsj.com/opinion/work-gives-more-than-charity-d8b399e2?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-13 | Oil Futures Edge Higher on Likely Technical Recovery | https://www.wsj.com/finance/commodities-futures/oil-futures-edge-higher-on-likely-technical-recovery-a4a2f82e?mod=rss_markets_main
@@ -37,3 +40,4 @@
 - news | WSJ Markets | 2026-12-14 | Rio Tinto Expects to Raise Iron Ore, Copper Output Next Year | https://www.wsj.com/business/rio-tinto-expects-higher-output-of-iron-ore-copper-in-2027-343bd5ec?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-14 | Carlsberg Launches IPO of India Business | https://www.wsj.com/finance/stocks/carlsberg-launches-ipo-of-india-business-0ad2dd93?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-14 | European Gas Prices Fall on Easing Supply Fears | https://www.wsj.com/finance/commodities-futures/european-gas-prices-fall-on-easing-supply-fears-64cedc44?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-14 | U.S. Futures Rise Ahead of Busy Week For Central Bank Rate Decisions | https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-busy-week-for-central-bank-rate-decisions-7689aa38?mod=rss_markets_main

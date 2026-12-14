@@ -1,4 +1,4 @@
-# japan — 2026-12-14 (Tokyo) — 90 items
+# japan — 2026-12-14 (Tokyo) — 96 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-12-13 | Tankan (Dec.): Summary and Outline | http://www.boj.or.jp/en/statistics/tk/tankan12a.htm
@@ -6,6 +6,7 @@
 - official | Bank of Japan | 2026-12-14 | Bank of Japan Accounts (December 10) | http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm
 - official | Bank of Japan | 2026-12-14 | Bank of Japan Accounts (December 10) | https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm
 - official | Bank of Japan | 2026-12-14 | Japanese Government Bonds Held by the Bank of Japan | https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx
+- official | Bank of Japan | 2026-12-14 | Japanese Government Bonds Held by the Bank of Japan | http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx
 - news | Japan Today | 2026-12-13 | Pug wear | https://japantoday.com/category/picture-of-the-day/pug-wear
 - news | Japan Today | 2026-12-13 | Zelenskyy warns partners against welcoming Russia back as Trump presses him to 'make a deal' | https://japantoday.com/category/world/zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-%27make-a-deal%27
 - news | Japan Today | 2026-12-13 | Judge blocks Trump’s DC golf course redo in latest setback for president’s Washington revamp | https://japantoday.com/category/world/judge-blocks-trump%E2%80%99s-dc-golf-course-redo-in-latest-setback-for-the-president%E2%80%99s-washington-revamp
@@ -56,6 +57,9 @@
 - news | Nikkei Asia |  | Vietnam's Sun PhuQuoc Air signs $19.5bn deal for Boeing 777X jets | https://asia.nikkei.com/business/transportation/vietnam-s-sun-phuquoc-air-signs-19.5bn-deal-for-boeing-777x-jets
 - news | Nikkei Asia |  | Trump-Xi summit may buy time but deeper tensions threaten 2027 | https://asia.nikkei.com/spotlight/trump-xi-summit/trump-xi-summit-may-buy-time-but-deeper-tensions-threaten-2027
 - news | Nikkei Asia |  | China's Great Wall Motor shares jump after $625mn 'overseas' tax subsidy | https://asia.nikkei.com/business/automobiles/china-s-great-wall-motor-shares-jump-after-625mn-overseas-tax-subsidy
+- news | Nikkei Asia |  | Nissan courts old-school fans with reboot of iconic Skyline to revive brand | https://asia.nikkei.com/business/automobiles/nissan-courts-old-school-fans-with-reboot-of-iconic-skyline-to-revive-brand
+- news | Nikkei Asia |  | BRICS diplomats doubt Miami G20 can produce consensus | https://asia.nikkei.com/politics/international-relations/brics-diplomats-doubt-miami-g20-can-produce-consensus
+- news | Nikkei Asia |  | Volkswagen loses $1.25bn Indian tax appeal, threatening investment | https://asia.nikkei.com/business/automobiles/volkswagen-loses-1.25bn-indian-tax-appeal-threatening-investment
 - news | The Japan Times | 2026-12-13 | Trump’s hopes for a G20 spectacle fade with global power players absent | https://www.japantimes.co.jp/news/2026/12/14/world/politics/trump-g20-global-players-absent/
 - news | The Japan Times | 2026-12-14 | Manchester United coach urges players to keep faith as relegation fears grow | https://www.japantimes.co.jp/sports/2026/12/14/soccer/manchester-united-relegation-fears/
 - news | The Japan Times | 2026-12-14 | Bodies of crew members likely still inside small plane after crash off Ehime Prefecture | https://www.japantimes.co.jp/news/2026/12/14/japan/missing-plane-wing-ehime/
@@ -91,3 +95,5 @@
 - news | The Japan Times | 2026-12-14 | Berkshire-backed Itochu and Mitsubishi among trading houses interested in Tepco deal | https://www.japantimes.co.jp/business/2026/12/14/companies/japan-trading-firms-tepco-deal-interest/
 - news | The Japan Times | 2026-12-14 | Fukushima cuts cat euthanasia with help from private rescue groups | https://www.japantimes.co.jp/news/2026/12/14/japan/fukushima-cat-euthanasia-drop/
 - news | The Japan Times | 2026-12-14 | Middle powers must build Asia’s next security network | https://www.japantimes.co.jp/commentary/2026/12/14/japan/middle-powers-asias-security-network/
+- news | The Japan Times | 2026-12-14 | Deadly hostage-taking dims Pakistan’s hopes of mining Balochistan’s riches | https://www.japantimes.co.jp/business/2026/12/14/companies/barrick-mining-pakistan-security-hostage/
+- news | The Japan Times | 2026-12-14 | Tokyo keeps second place as Seoul surpasses Singapore in global city ranking | https://www.japantimes.co.jp/news/2026/12/14/japan/society/global-city-rankings-mori-foundation/

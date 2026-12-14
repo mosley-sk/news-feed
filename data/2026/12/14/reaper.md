@@ -1,4 +1,4 @@
-# reaper — 2026-12-14 (Tokyo) — 329 items
+# reaper — 2026-12-14 (Tokyo) — 330 items
 # kind | source | published | title | link
 
 - blog | Cockos — REAPER compatibility | 2026-11-15 | [SOLVED] Waves 17.1 half loaded plugins | https://forum.cockos.com/showthread.php?t=312944&goto=newpost
@@ -67,6 +67,7 @@
 - blog | Cockos — ReaScript, JSFX and extensions | 2026-12-10 | Is it possible to do physical modeling strings as JSFX? | https://forum.cockos.com/showthread.php?t=313430&goto=newpost
 - blog | Cockos — ReaScript, JSFX and extensions | 2026-12-10 | Is it possible to SORT order a EQ plugin ? | https://forum.cockos.com/showthread.php?t=313437&goto=newpost
 - blog | Cockos — ReaScript, JSFX and extensions | 2026-12-13 | RMS stacking | https://forum.cockos.com/showthread.php?t=313479&goto=newpost
+- blog | Cockos — ReaScript, JSFX and extensions | 2026-12-14 | Facelift, drag-and-drop JSFX GUI constructor | https://forum.cockos.com/showthread.php?t=313488&goto=newpost
 - official | Geraint Luff JSFX | 2019-06-19 | UI changes | https://github.com/geraintluff/jsfx/commit/a8a945a4efe07271e4d53f96716358426015c815
 - official | Geraint Luff JSFX | 2019-06-19 | Droplets v1.3.3 - lookahead | https://github.com/geraintluff/jsfx/commit/d3e6e249c2790ce171218e5746fb1530fb41549e
 - official | Geraint Luff JSFX | 2019-06-19 | Update default presets | https://github.com/geraintluff/jsfx/commit/fc3170ddc10b61f29eb41af5ab22b8a9d7462083

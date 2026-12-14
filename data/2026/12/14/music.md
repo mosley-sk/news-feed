@@ -1,13 +1,16 @@
-# music — 2026-12-14 (Tokyo) — 57 items
+# music — 2026-12-14 (Tokyo) — 65 items
 # kind | source | published | title | link
 
 - news | Gearnews | 2026-12-13 | 5 Great Vintage ‘Toy’ Synths That Punched Above Their Weight | https://www.gearnews.com/5-vintage-toy-synths/
 - news | Gearnews | 2026-12-14 | These are the 5 best acoustic guitars of 2026! | https://www.gearnews.com/the-5-best-acoustic-guitars-guitar-1/
 - news | KVR Audio effects news | 2026-12-10 | Panorama Audio Labs Releases Panomatrix - Multiband Dynamics & Saturation Processor | https://www.kvraudio.com/news/panorama-audio-labs-releases-panomatrix---multiband-dynamics-and-saturation-processor-70327?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70327
+- news | KVR Audio effects news | 2026-12-11 | Jeesonic updates Metering Cockpit to v1.1 | https://www.kvraudio.com/news/jeesonic-updates-metering-cockpit-to-v1-1-70521?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70521
+- news | KVR Audio effects news | 2026-12-11 | BangerLoops releases Makeit - free open-source mixing plug-in for Windows VST3 | https://www.kvraudio.com/news/bangerloops-releases-makeit---free-open-source-mixing-plug-in-for-windows-vst3-70522?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70522
 - news | KVR Audio effects news | 2026-12-11 | Gumdrop Audio The Whole Jar - Nine Plug-ins for $69 | https://www.kvraudio.com/news/gumdrop-audio-the-whole-jar---nine-plug-ins-for-69-70526?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70526
 - news | KVR Audio effects news | 2026-12-11 | 88th Street Sale - 40% Off Everything | https://www.kvraudio.com/news/88th-street-sale---40-off-everything-70529?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70529
 - news | KVR Audio effects news | 2026-12-12 | Catfxnk Creative updates FxnkyCat Vox, Bass, Comp and Limit to v1.1.0 | https://www.kvraudio.com/news/catfxnk-creative-updates-fxnkycat-vox-bass-comp-and-limit-to-v1-1-0-70531?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70531
 - news | KVR Audio effects news | 2026-12-13 | AEFX Holiday Sale - Over 60% Off On Select Plugins | https://www.kvraudio.com/news/aefx-holiday-sale---over-60-off-on-select-plugins-70555?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70555
+- news | KVR Audio effects news | 2026-12-14 | Biltroy Audio updates Mixalyze to v1.0.6 with AAX support and a Listen player | https://www.kvraudio.com/news/biltroy-audio-updates-mixalyze-to-v1-0-6-with-aax-support-and-a-listen-player-70566?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70566
 - news | KVR Audio instruments news | 2026-12-09 | VSTHubStudios releases New Skool Workstation – 5 Planets Edition (VST3) | https://www.kvraudio.com/news/vsthubstudios-releases-new-skool-workstation-5-planets-edition-vst3-70472?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70472
 - news | KVR Audio instruments news | 2026-12-12 | Six String Audio Winter Sale | https://www.kvraudio.com/news/six-string-audio-winter-sale-70537?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70537
 - news | KVR Audio instruments news | 2026-12-12 | Arbust Audio Releases Frambuesa Hybrid Synthesizer (VST3) | https://www.kvraudio.com/news/arbust-audio-releases-frambuesa-hybrid-synthesizer-vst3-70539?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70539
@@ -52,9 +55,14 @@
 - news | KVR new plugins & apps | 2026-12-14 | Offbeat Machines Integrated Amalgamator | https://www.kvraudio.com/product/integrated-amalgamator-by-offbeat-machines?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42276
 - news | KVR new plugins & apps | 2026-12-14 | UnsetLab Hertz Sync | https://www.kvraudio.com/product/hertz-sync-by-unsetlab?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42277
 - news | KVR new plugins & apps | 2026-12-14 | Mirak Audio Oria | https://www.kvraudio.com/product/oria-by-mirak-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42278
+- news | MusicRadar | 2026-12-14 | “We want the best for you”: Journey confirm Deen Castronovo’s departure, and confirm new drummer | https://www.musicradar.com/artists/bands/journey-drummer-deen-castronovo-dies-days-after-confirming-exit-from-band
 - news | Pitchfork album reviews | 2026-12-14 | Splayed Werks | https://pitchfork.com/reviews/albums/tyondai-braxton-splayed-werks/
 - news | Pitchfork album reviews | 2026-12-14 | Como agua | https://pitchfork.com/reviews/albums/yendry-como-agua/
 - news | Pitchfork album reviews | 2026-12-14 | CITIZEN’S ARREST | https://pitchfork.com/reviews/albums/lucy-cooper-b-handy-citizens-arrest/
 - news | Pitchfork album reviews | 2026-12-14 | Able Baker | https://pitchfork.com/reviews/albums/able-baker-able-baker/
 - news | Rekkerd | 2026-12-13 | Flash Sale: Huge Hidden Passages by SoundMorph on sale for $29 USD | https://rekkerd.org/soundmorph-huge-hidden-passages-sound-library-on-sale/
 - news | Rekkerd | 2026-12-14 | Spektralisk releases Biolume soundset for Serum 2 | https://rekkerd.org/spektralisk-releases-biolume-soundset-for-serum-2/
+- news | Rekkerd | 2026-12-14 | Kazrog releases KComp VCA bus compressor effect plugin | https://rekkerd.org/kazrog-releases-kcomp-vca-bus-compressor-effect-plugin/
+- news | Rekkerd | 2026-12-14 | ZenSound releases Pulse soundset for u-he Zebra 3 | https://rekkerd.org/zensound-releases-pulse-soundset-for-u-he-zebra-3/
+- news | Rekkerd | 2026-12-14 | Initial Audio Holiday Sale: Save on virtual instruments, effect plugins & expansions | https://rekkerd.org/initial-audio-virtual-instruments-effect-plugins-sound-packs-sale/
+- news | Rekkerd | 2026-12-14 | Save 30% on DB-30 Drum Butter effect plugin by XLN Audio | https://rekkerd.org/xln-audio-db-30-drum-butter-effect-plugin-on-sale/

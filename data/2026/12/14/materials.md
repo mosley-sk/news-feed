@@ -1,0 +1,47 @@
+# materials — 2026-12-14 (Tokyo) — 44 items
+# kind | source | published | title | link
+
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Bayesian phase-property maps for molten salt design: Application to LiF-NaF-KF | https://arxiv.org/abs/2612.17575
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Mixed-metal rhenates with a layered structure | https://arxiv.org/abs/2612.17712
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Evaluating foundational machine learning interatomic potentials on solid-state surface thermodynamics | https://arxiv.org/abs/2612.17754
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Critical phase-field fracture dynamics learnt by fine-tuning vision transformers with crack driving forces | https://arxiv.org/abs/2612.17808
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | 2D Hidden Altermagnets and Emergent Edge Altermagnetism | https://arxiv.org/abs/2612.17830
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Unified description of resonant x-ray spectroscopy in terms of the complete multipole basis | https://arxiv.org/abs/2612.17831
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Designing cryo-compatible ferroelectric hafnia devices through electrode and interface control | https://arxiv.org/abs/2612.17906
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Lattice Energy Reservoirs in Halide Perovskites: A Nonequilibrium Paradigm for Emerging Functionalities | https://arxiv.org/abs/2612.17941
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Graph-Based Construction of Insulating Paths for Topological Oxidation State Calculations in Ionic Solids | https://arxiv.org/abs/2612.17982
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Learning Spin-Dependent Polarization for Magnetoelectric Dynamics | https://arxiv.org/abs/2612.18112
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Hidden Freedom in Machine-Learned Charges: Subsystem Chemical Potential Fixes Charge Transfer | https://arxiv.org/abs/2612.18175
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Grain boundary facet migration: Force transmission, junction kinetics and admissibility | https://arxiv.org/abs/2612.18213
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Elucidating the Structural, Electronic, Mechanical, Optical and Thermoelectric Properties of columnar-ordered halide double perovskite, Cs_2AgPdBr_5: A DFT Approach | https://arxiv.org/abs/2612.18250
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Influence of Pore-Size Distribution on Mechanical Properties of Porous NiTi Alloys | https://arxiv.org/abs/2612.18260
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Controlled Nucleation and Growth of Buried Ferroelectric Domains Using Silicon-Compatible Technology | https://arxiv.org/abs/2612.18262
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Moir\'e valence band replicas extending over the entire Brillouin zone of WSe$_2$/WS$_2$ | https://arxiv.org/abs/2612.18296
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Global Geometry Optimization of Thermoelectric MetaLegs working at Maximum Performance | https://arxiv.org/abs/2612.18331
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Complex Structural Evolution and Compressibility of $\beta$-Cu$_2$V$_2$O$_7$ under Pressure | https://arxiv.org/abs/2612.18380
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Impact of Mn doping on the structural, transport, and electronic properties of CoSn Kagome semimetal | https://arxiv.org/abs/2612.18398
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Field-dependent magnetic states in dipole-coupled halves within Fe$_3$O$_4$@SiO$_2$ nanoellipsoids | https://arxiv.org/abs/2612.18446
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Comparative study of high-temperature He irradiation effects in WTaCrV refractory high entropy alloy and tungsten | https://arxiv.org/abs/2612.18523
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Interstitial hydrogen in biaxially strained vanadium: tetrahedral ground state and a soft octahedral saddle | https://arxiv.org/abs/2612.18580
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Electronic observables at scale from learned non-orthogonal Hamiltonians | https://arxiv.org/abs/2612.18676
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Sulfur Adsorption on Ir(111) and Intercalation at the Graphene/Ir(111) Interface | https://arxiv.org/abs/2612.18677
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Unveiling the ultrafast multicomponent decay dynamics of Frenkel excitons at an organic semiconductor/metal interface | https://arxiv.org/abs/2612.18786
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | $^{229}$Th Nuclear Transition in CaF$_2$: Inhomogeneous Broadening, Linear Quadrupole Stark Effect and Site Symmetry Identification | https://arxiv.org/abs/2612.18905
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Surface $p$-wave magnetism in Mn$_5$Si$_3$ | https://arxiv.org/abs/2612.18929
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Inverse design of graphen-based subwavelength photothermoelectric detectors | https://arxiv.org/abs/2612.18961
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | An average-atom formulation of angular-dependent potentials for random alloys | https://arxiv.org/abs/2612.18981
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | On the Debye Screening and Bremsstrahlung Radiation in Intense Laser-Material Interaction with Relativistic and Non-relativistic Cases | https://arxiv.org/abs/2612.17419
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Interchain-coupling-controlled charge density wave and superconductivity in Nb6S6 atomic wires | https://arxiv.org/abs/2612.17449
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Geometry-Agnostic Atom Segmentation with Blob-Net | https://arxiv.org/abs/2612.17515
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Quartic-scaling random phase approximation for periodic solids from factorized direct ring coupled-cluster | https://arxiv.org/abs/2612.17740
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | SpectraNet: An Experimental Multimodal Spectroscopy Benchmark for Material Identification | https://arxiv.org/abs/2612.17756
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Opening a New Frontier for the Periodic Table: A Modern-Day Alchemy Overlooked for Half a Century - Double Glow Plasma Surface Metallurgy Technology | https://arxiv.org/abs/2612.17888
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | ICE-CP2K: Variational Coupling and Dual-Window Potential Referencing for Implicit Continuum Electrolytes in Gaussian and Plane Wave DFT | https://arxiv.org/abs/2612.17995
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | A ruby-lattice chromium telluride: Cr$^{2+}$ square pyramids and modulated magnetic order in Cs$_2$Cr$_6$Te$_7$ and $A_4$Cr$_7$Te$_{10}$ ($A$ = Rb, Cs) | https://arxiv.org/abs/2612.18180
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Deformation of Solids with Configurational Evolution of Multilevel Internal Structures | https://arxiv.org/abs/2612.18183
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Self-similar quantum behavior in zigzag-edged graphene Sierpinski gaskets | https://arxiv.org/abs/2612.18197
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Low-Scaling $G_0W_0$ with Real-Space Resolution of the Identity for Thousands of Atoms | https://arxiv.org/abs/2612.18643
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Tuning Strain Resolution in Dark-Field X-ray Microscopy with a Back Focal Plane Aperture | https://arxiv.org/abs/2612.18782
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Machine-learned molecular dynamics on a photonic processor | https://arxiv.org/abs/2612.18783
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | MixIsoBench: An Open Library of Mixture Isotherm Models for Automated and Reproducible Prediction of Binary Gas Adsorption | https://arxiv.org/abs/2612.18801
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-14 | Accelerating elastoplastic property characterization under manufacturing-induced variability through stochastic inverse modeling of indentation data | https://arxiv.org/abs/2612.19006

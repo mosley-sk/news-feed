@@ -1,4 +1,4 @@
-# vfx — 2026-12-14 (Tokyo) — 137 items
+# vfx — 2026-12-14 (Tokyo) — 139 items
 # kind | source | published | title | link
 
 - news | Animation World Network | 2026-12-08 | First 'Godzilla x Kong: Supernova' Trailer Arrives | https://www.awn.com/news/first-godzilla-x-kong-supernova-trailer-arrives
@@ -60,6 +60,7 @@
 - news | BlenderNation | 2026-12-13 | Blender 5.3.1 released with 67 bug fixes | https://www.blendernation.com/2026/12/13/blender-5-3-1-released-with-67-bug-fixes/
 - news | BlenderNation | 2026-12-13 | Blender.org User Story: a customised Blender workflow for game assets at Arrowhead | https://www.blendernation.com/2026/12/13/blender-org-user-story-a-customised-blender-workflow-for-game-assets-at-arrowhead/
 - news | BlenderNation | 2026-12-13 | Treets: procedural trees with wind, falling leaves and seasonal effects | https://www.blendernation.com/2026/12/13/treets-procedural-trees-with-wind-falling-leaves-and-seasonal-effects/
+- news | BlenderNation | 2026-12-14 | Add your own startup setups to Blender’s splash screen | https://www.blendernation.com/2026/12/14/add-your-own-startup-setups-to-blenders-splash-screen/
 - news | CGWORLD | 2026-12-07 | 第4回（前篇）：モーションアクターの現場での判断 〜何を確認して現場に入るか？ - 連載 | https://cgworld.jp/regular/motion-capture04a.html
 - news | CGWORLD | 2026-12-07 | SideFX、Houdiniチュートリアル「T-REX HYBRID CHARACTER PIPELINE」公開 3DGSを活用したキャラクター制作 - ニュース | https://cgworld.jp/flashnews/01-202612-Houdini-T-REX.html
 - news | CGWORLD | 2026-12-08 | 第4回（中篇）：モーションアクターの現場での判断 知っておきたい事前情報と"モーションキャプチャ芝居" - 連載 | https://cgworld.jp/regular/motion-capture04b.html
@@ -77,6 +78,7 @@
 - news | CGWORLD | 2026-12-11 | セルシス、クリエイター・ファン・企業をつなぐ新サービス「Chiact」のオープンベータ版を提供開始。創作活動から仕事につながるプラットフォームに - ニュース | https://cgworld.jp/flashnews/02-2612-celsys.html
 - news | CGWORLD | 2026-12-13 | Epic Games、X記事「Building Mont-Saint-Michel with Astra inside Unreal Engine」公開 AIを活用したPCGツール開発と環境制作の実践 - ニュース | https://cgworld.jp/flashnews/01-202612-UE-GPT6.html
 - news | CGWORLD | 2026-12-14 | マウスコンピューター、12/10（木）にLive2D公認のクリエイター向けPCを発売。3グレード、計4モデルを展開 - ニュース | https://cgworld.jp/flashnews/1210live2dpc34.html
+- news | CGWORLD | 2026-12-14 | 【事前申込受付中】「CGWORLD 2026 CREATIVE CONFERENCE」の人気セッションを期間限定で無料配信－『ホロライブドリームス』の3D体験へのこだわりを紹介！ - ニュース | https://cgworld.jp/flashnews/02-2612-cgworld2026cc-archive.html
 - news | Cartoon Brew | 2026-12-08 | A Holiday Gift Guide For Artists, Animators, Designers, And More — Sparking Imagination With XPPen | https://www.cartoonbrew.com/sponsored-by-xp-pen/holiday-gift-guide-discounts-270213.html
 - news | Cartoon Brew | 2026-12-09 | ‘Aladdin,’ ‘Finding Nemo,’ ‘Jason And The Argonauts’ Join National Film Registry | https://www.cartoonbrew.com/classic/aladdin-finding-nemo-argonauts-national-film-registry-270332.html
 - news | Cartoon Brew | 2026-12-09 | Crunchyroll’s ‘Ghost Of Tsushima Legends’ Anime Gets Official Trailer | https://www.cartoonbrew.com/anime/ghost-of-tsushima-legends-trailer-270346.html

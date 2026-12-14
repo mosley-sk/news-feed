@@ -1,4 +1,4 @@
-# video — 2026-12-14 (Tokyo) — 362 items
+# video — 2026-12-14 (Tokyo) — 383 items
 # kind | source | published | title | link
 
 - news | CineD | 2026-12-08 | TECNO One-Sensor, Full-Focal Architecture Concept – Three Lenses, One 200MP Sensor, Rotating Turntable | https://www.cined.com/tecno-one-sensor-full-focal-architecture-concept-three-lenses-one-200mp-sensor-rotating-turntable/
@@ -21,6 +21,8 @@
 - news | CineD | 2026-12-11 | Last-Minute Gifts for Filmmakers – 12 Ideas for the Holidays | https://www.cined.com/last-minute-gifts-for-filmmakers-12-ideas-for-the-holidays/
 - news | CineD | 2026-12-12 | The New York Times to Acquire Letterboxd – Platform Stays Free, Founders Stay On, Base Remains in New Zealand | https://www.cined.com/new-york-times-to-acquire-letterboxd-stays-free-founders-stay-new-zealand/
 - news | CineD | 2026-12-13 | OpenAI GPT-6.3 Astra Released – Native Video and Audio Understanding, Storyboard-Based Video Editing, Persistent Mode | https://www.cined.com/openai-gpt-6-3-astra-video-audio-understanding-storyboard-editing/
+- news | CineD | 2026-12-14 | FUJIFILM Warns Against Modified Firmware – Warranty May Be Voided, Repairs Can Be Refused | https://www.cined.com/fujifilm-warns-against-modified-firmware-warranty-may-be-voided-repairs-can-be-refused/
+- news | CineD | 2026-12-14 | Sony FX5 X-OCN Recording Times – How Much 16-Bit RAW Fits on a 960GB Card in LT, C1 and C2 | https://www.cined.com/sony-fx5-x-ocn-recording-times-how-much-16-bit-raw-fits-on-a-960gb-card-in-lt-c1-and-c2/
 - news | DPReview | 2026-12-05 | 2026 DPReview Awards: Sony a7R VI earns Honorable Mention for Best Enthusiast / High-end Camera | https://www.dpreview.com/news/2026-dpreview-awards-sony-a7r-vi-earns-honorable-mention-for-best-enthusiast-high-end-camera/
 - news | DPReview | 2026-12-05 | The rewind: Get caught up on one of the craziest weeks of camera launches this year | https://www.dpreview.com/news/december-5-2026-camera-roundup-week-x-t6-z70-leica-q3-43-monochrom/
 - news | DPReview | 2026-12-05 | The DPReview team reacts to some of the year’s biggest camera launches | https://www.dpreview.com/videos/the-dpreview-team-reacts-to-some-of-the-years-biggest-camera-launches/
@@ -70,6 +72,7 @@
 - news | DaVinci Resolve coverage via Google News | 2026-12-11 | Dell UltraSharp 32 4K QD-OLED review: A monitor that calibrates itself - GadgetGuy | https://news.google.com/rss/articles/CBMioAFBVV95cUxNS0FTRjlPbk5zZGJtWC1BdGlZZDd2VWRtMlV4TUtmMGV2bGk3MExuVXZ3U0k3Ump4Z2ZTY3hTS1dzZUxoVFN5LTV6c0lVMTJZaGNBRzN5LUU2djJlTThhYzgtNWxIVGw3eEI3eHVNODFJdldaQTJOTnhEOTRRSGZ6V1Q5VlcwYl9GSmdjeXZzV3JtZGFleks3UmdHV1p3ZV9W?oc=5
 - news | DaVinci Resolve coverage via Google News | 2026-12-11 | A Short Documentary About a Giant Pencil Edited with DaVinci Resolve Studio - FilmInk | https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSDJWNlo0UGdLR0pYMWlCdDhlcnhLaS1CLXNhakdpaHJlZkxiNzVaSHFfOVlIbFlDdGZjSGRCdkZsUVB1WGxfUGdoVXFTRmxWWWJtYTdHSFRPc3Y4b2xWSm5Qb0VWNzkxNlB3RFFhTzMxNkpDSnk0QlJ5eVpXQjljMS1fdjNQaG02ajlybjhVY19pQ1pxdjFaTEF0Tk1HdFA0VTEyZ191QTYyRGxoQ0x3UllUUl9vVnlI?oc=5
 - news | DaVinci Resolve coverage via Google News | 2026-12-11 | The Best Video Editing Software We've Tested for 2026 - PCMag | https://news.google.com/rss/articles/CBMia0FVX3lxTFBoeXNic3V2WmdlN3YtZzZ0OUtneWIwQmN6cVZPWkF0SEdzRWNBaTczSDFHcGtoRTR0SWFDTW5jMi0tNV91ODV1aGtJOWpqRGhWUk5fR0VlbF8wSUtXZkszMXFObEQ0eUtONmRZ?oc=5
+- news | DaVinci Resolve coverage via Google News | 2026-12-11 | The best AI music video generator for beat-synced loops in 2026 - Technology Org | https://news.google.com/rss/articles/CBMipAFBVV95cUxPbWVRbi13LUFQWXBETDdqMXFwLUxyOTFkWkY2VS1mc3UteXltOUc3VnlvTFBEMlRhY3pVS0RJalhTOGdCMlVaZk1ETzh4T2xWeTVCb1poQkV3TTFKd0lhMkRxazZXVUFKODkxM3Ftd3JLVFptOU0tcGgtZWJHYnVFcHNBdERoczBiYy1BeHFoZmQ3OGVrWHVJMFhnRjZ1ZXRDRU55Qg?oc=5
 - news | DaVinci Resolve coverage via Google News | 2026-12-11 | mediaSaaS Debuts Enterprise Edit to Enhance Broadcast Production Workflows - TVTechnology | https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOFBYZzBieVZlSlM4TFVoeS1fbVFLeEVwM3A5V2NKd0lCM1prQkVDOXVXMnRtX3k1VndTT3UyazhSQmc1NGs3MndpNGhJQnJ5aWNIS2NkMnYycWwxR3F6NVV5bEVmY0g0OHhkaHpJa3VLVU12TjNvRnlDc3JCc2psVVVLdjg1SURQM3hTcDBHb2NpVmcwLXBDbkRrY1c0OVh6akhULVV0RW43SFFubXgtZjFrRVN3anRCd3Vpb1pxV3FaUQ?oc=5
 - news | DaVinci Resolve coverage via Google News | 2026-12-12 | Inside the Peaky Blinders: The Immortal Man Grade - FilmInk | https://news.google.com/rss/articles/CBMilAFBVV95cUxPUTgzbTlocXZhU21vOEpYSGljUTN5dzF5d0RrWDRDSHNxLWoxdmJnSjZDdVliWjAzcWdVNFRTQ1R1QnYzMUgyd3pSaC1jX3VkUy1uT05qRjZjSFpIek1yS2U0S0JUMDh2QWdxUXFCbWE0NmRMRnlPLWotOTVFVTdKeTd4RmVNWHNBblVCTEFmOGV5ejZq?oc=5
 - news | Digital Camera World | 2026-12-10 | No autofocus and just two apertures? This might be the most niche camera lens I've ever seen – but it could be the dream film-scanning lens | https://www.digitalcameraworld.com/cameras/film-cameras/no-autofocus-and-just-two-apertures-this-might-be-the-most-niche-camera-lens-ive-ever-seen-but-it-could-be-the-dream-film-scanning-lens
@@ -113,6 +116,7 @@
 - news | Digital Camera World | 2026-12-13 | Why are camera sensors rectangular? Surely the perfect shape would be a circle? | https://www.digitalcameraworld.com/cameras/why-are-camera-sensors-rectangular-surely-the-perfect-shape-would-be-a-circle
 - news | Digital Camera World | 2026-12-13 | 25 of the world's best Northern Lights photos honored in prestigious collection: "The aurora continues to surprise us in places where few people would ever expect to see it" | https://www.digitalcameraworld.com/photography/awards-and-competitions/25-of-the-worlds-best-northern-lights-photos-honored-in-prestigious-collection-the-aurora-continues-to-surprise-us-in-places-where-few-people-would-ever-expect-to-see-it
 - news | Digital Camera World | 2026-12-14 | This joyful photo book is a reminder that we're more alike than we think | https://www.digitalcameraworld.com/photography/books/this-joyful-photo-book-is-a-reminder-that-were-more-alike-than-we-think
+- news | Digital Camera World | 2026-12-14 | Neewer RB18B 18" Edge-Lit LED Ring Light review: 45W of portable ring light power, but it's no blinding light | https://www.digitalcameraworld.com/cameras/video-lights/neewer-rb18b-review
 - news | Film and Digital Times | 2026-10-30 | ONI NYC: Otto Nemenz Int’l opens in New York | https://www.fdtimes.com/2026/10/30/oni-nyc-otto-nemenz-intl-opens-in-new-york/
 - news | Film and Digital Times | 2026-11-01 | Stephen Murphy BSC ISC on THE GENTLEMEN S2 | https://www.fdtimes.com/2026/11/01/stephen-murphy-bsc-isc/
 - news | Film and Digital Times | 2026-11-02 | Clair Popkin on EVEREST: THE OTHER SIDE | https://www.fdtimes.com/2026/11/02/clair-popkin/
@@ -177,6 +181,9 @@
 - news | Newsshooter | 2026-12-14 | Motorized Precision MP Studio 4.6 | https://www.newsshooter.com/2026/12/13/motorized-precision-mp-studio-4-6/
 - news | Newsshooter | 2026-12-14 | H&Y RevoRing Mark ll Dark Knight VND1.5-5+ CPL Filter | https://www.newsshooter.com/2026/12/13/hy-revoring-mark-ll-dark-knight-vnd1-5-5-cpl-filter/
 - news | Newsshooter | 2026-12-14 | 7Artisans FloralBloom 23mm T2.9 PL-mount | https://www.newsshooter.com/2026/12/13/7artisans-floralbloom-23mm-t2-9-pl-mount/
+- news | Newsshooter | 2026-12-14 | Save $350 USD on the Apple 14″ MacBook Pro (M5) | https://www.newsshooter.com/2026/12/13/save-350-usd-on-the-apple-14-macbook-pro-m5/
+- news | Newsshooter | 2026-12-14 | Save $300 USD on the SmallRig x Potato Jet TRIBEX Carbon II Tripod with Fluid Head | https://www.newsshooter.com/2026/12/14/save-300-usd-on-the-smallrig-x-potato-jet-tribex-carbon-ii-tripod-with-fluid-head-2/
+- news | Newsshooter | 2026-12-14 | Save $80 USD on the Delkin Devices 256GB PRIME UHS-II SDXC Memory Card | https://www.newsshooter.com/2026/12/14/save-80-usd-on-the-delkin-devices-256gb-prime-uhs-ii-sdxc-memory-card/
 - news | No Film School | 2026-12-09 | How to Stop a Script from Landing in Development Hell | https://nofilmschool.com/naked-gun-writers-development-hell
 - news | No Film School | 2026-12-09 | How Brandon Feldman Wrote 'Canopy', Sold It to Netflix, and Made the 2026 Black List All In Three Months | https://nofilmschool.com/brandon-feldman-canopy
 - news | No Film School | 2026-12-09 | Sundance 2027 Announces Its Lineup | https://nofilmschool.com/sundance-2027-lineup
@@ -230,6 +237,7 @@
 - news | PRONEWS | 2026-12-13 | Blackmagic Design導入事例：メキシコのスポーツリーグ放送「AyM Sports」の場合 | https://jp.pronews.com/news/202612140807808669.html
 - news | PRONEWS | 2026-12-13 | REDが描くシネマと放送の未来。ニコンとの技術融合は次の段階へ Vol.33 [InterBEE2026レポート] | https://jp.pronews.com/special/202612140824804866.html
 - news | PRONEWS | 2026-12-14 | 「第74回ニッコールフォトコンテスト」授賞式レポート。74年の歴史に新たな広がり、2万3,611点の頂点に輝いた水中の決定的瞬間 [Report NOW!] | https://jp.pronews.com/news/202612141140806905.html
+- news | PRONEWS | 2026-12-14 | Osee、15.4型マルチビューモニター「メガ 15S4」発売 | https://jp.pronews.com/news/202612141201808708.html
 - news | PetaPixel | 2026-12-10 | Chroma Six:17 Review: The Most Well-Rounded Medium Format Panoramic Camera | https://petapixel.com/2026/12/10/chroma-six17-review-the-most-well-rounded-medium-format-panoramic-camera/
 - news | PetaPixel | 2026-12-11 | Instagram Expands Its Video Editing App, Offering Free Cloud Storage | https://petapixel.com/2026/12/11/instagram-expands-its-video-editing-app-offering-free-cloud-storage/
 - news | PetaPixel | 2026-12-11 | Camera Tripod Mistaken for Rifle Sparks 911 Emergency at University of Massachusetts | https://petapixel.com/2026/12/11/camera-tripod-mistaken-for-rifle-sparks-911-emergency-at-university-of-massachusetts/
@@ -270,6 +278,7 @@
 - news | RedShark News | 2026-12-11 | Maxon 2027.1: Autograph, Red Giant, Redshift | https://www.redsharknews.com/maxon-winter-2026-autograph-red-giant-redshift-2027-1
 - news | RedShark News | 2026-12-11 | Why Adobe started over on color in Premiere | https://www.redsharknews.com/why-adobe-started-over-on-color-in-premiere
 - news | RedShark News | 2026-12-12 | Oppo pocket camera: 1-inch sensor, dual lenses | https://www.redsharknews.com/oppo-pocket-gimbal-camera-1-inch-dual-lens
+- news | RedShark News | 2026-12-14 | What is Infinity Vision? Disney's cinema badge for Avengers: Doomsday explained | https://www.redsharknews.com/what-the-hell-is-disney-s-infinity-vision-and-why-does-imax-care
 - news | VIDEO SALON via Google News | 2017-01-20 | TOP | VIDEO SALON.web | 映像制作・動画編集のための月刊誌ビデオサロンが運営するWebマガジン - VIDEO SALON | https://news.google.com/rss/articles/CBMiOkFVX3lxTFBnUlhmeEdaTEh5VURaUHZkUWJGNDA5QmpjU1owdXlqd0llRFNLUkNKM1dqSzUyQVNjUHc?oc=5
 - news | VIDEO SALON via Google News | 2017-03-31 | 評判の高いSIGMA Artラインをベースに開発されたシネマレンズについて、SIGMA開発陣に訊く - VIDEO SALON | https://news.google.com/rss/articles/CBMiS0FVX3lxTFBmTHo5ajIyaXNjdlNFVG9PZ1ZyMkhUa3RGZ0lJUGhDTGVrM2NIUU1UbTd2WjVhRldnM3hKUDEtbEQ2VXRaa3BvV1ZPYw?oc=5
 - news | VIDEO SALON via Google News | 2019-02-21 | 全編ドローンでワンカット撮影したミュージックビデオ！監督とドローンカメラマンに訊く STU48『風を待つ』 MV制作の裏側 - VIDEO SALON | https://news.google.com/rss/articles/CBMiS0FVX3lxTE40YzZzUWgwTjNBd3Awa2dhZkVwWWVQazhGMlM2UzhhRHJ0STA3MHg0STFaelBtTkZhWTRzazNJZ3BCa0V5MG1uZWJUcw?oc=5
@@ -363,3 +372,15 @@
 - news | デジカメ Watch | 2026-12-13 | KANIのVND+CPLフィルターがリニューアル 減光幅が拡大 色再現性の向上も | https://dc.watch.impress.co.jp/docs/news/2163732.html
 - news | デジカメ Watch | 2026-12-14 | キャンペーン：Leofoto三脚購入で最大1万円分キャッシュバック Summit Creativeのバックパックも対象 | https://dc.watch.impress.co.jp/docs/news/campaign/2157169.html
 - news | デジカメ Watch | 2026-12-14 | ニコン、「Z70」の供給不足について告知 | https://dc.watch.impress.co.jp/docs/news/2164451.html
+- news | デジカメ Watch | 2026-12-14 | 創業当初のTENBAを思わせるショルダーバッグ「DNA」V2 オーソドックスな横型シルエットに多数のポケット | https://dc.watch.impress.co.jp/docs/news/2163851.html
+- news | デジカメ Watch | 2026-12-14 | クラウドストレージ「pCloud」で家族向けのキャンペーン 買い切り契約が特別価格に Amazonギフトカードのプレゼントも | https://dc.watch.impress.co.jp/docs/news/2162944.html
+- news | デジカメ Watch | 2026-12-14 | 週刊アンケート：【質問】コンパクトデジタルカメラを使っている？ | https://dc.watch.impress.co.jp/docs/enquete/2164225.html
+- news | デジカメ Watch | 2026-12-14 | 4カメラの映像を同時表示できる15.4型モニター HDMIと3G-SDI入力を装備 信号ごとのカラーマネジメントも | https://dc.watch.impress.co.jp/docs/news/2164347.html
+- news | デジカメ Watch | 2026-12-14 | フィルムのパトローネを模した小型カメラなど GODOXからもキーチェーンカメラが ネガをポジに変換して撮影 | https://dc.watch.impress.co.jp/docs/news/2164513.html
+- news | デジカメ Watch | 2026-12-14 | ナカバヤシの「ナカメラ」、第2弾はミニトイカメラ アクセサリー感覚の2タイプ 跳ね上げモニター採用モデルも | https://dc.watch.impress.co.jp/docs/news/2164537.html
+- news | デジカメ Watch | 2026-12-14 | 16型クリエイターノート「DAIV Z6」に上位モデル Core Ultra 9とRTX 5070の組み合わせ Thunderbolt 4も採用 | https://dc.watch.impress.co.jp/docs/news/2164538.html
+- news | デジカメ Watch | 2026-12-14 | ハービー・山口 写真展：シャッターの響きは明日の幸せを祈っている | https://dc.watch.impress.co.jp/docs/news/exhibition/2164552.html
+- news | デジカメ Watch | 2026-12-14 | 神戸どうぶつ王国、本物のトナカイと記念撮影できるクリスマスイベント | https://dc.watch.impress.co.jp/docs/news/event/2164551.html
+- news | デジカメ Watch | 2026-12-14 | 500系新幹線の「行先表示」をNintendo Switchで再現 DLC2本が付属する特別版が発売 塗装案キーホルダーも | https://dc.watch.impress.co.jp/docs/news/2164576.html
+- news | デジカメ Watch | 2026-12-14 | 元BiSH・モモコグミカンパニーさんの写真集「死にぎわ」刊行記念展 撮影は写真家・藤代冥砂さん | https://dc.watch.impress.co.jp/docs/news/exhibition/2164577.html
+- news | デジカメ Watch | 2026-12-14 | 本日のお買い得商品 凍った路面でも滑りにくいTHE NORTH FACEの防水ブーツが28%OFF | https://dc.watch.impress.co.jp/docs/news/saleitem/2164635.html

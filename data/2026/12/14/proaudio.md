@@ -1,4 +1,4 @@
-# proaudio — 2026-12-14 (Tokyo) — 380 items
+# proaudio — 2026-12-14 (Tokyo) — 392 items
 # kind | source | published | title | link
 
 - blog | A Sound Effect | 2026-10-28 | Horror Sound: How the Scariest Sounds in Film, TV & Games Are Made | https://www.asoundeffect.com/ultimate-guide-horror-sound/
@@ -33,6 +33,13 @@
 - news | AV Watch | 2026-12-12 | Switch 2専のスタンドにもなるキャリングポーチ、LEPIC GAMING「PITA STANDING POUCH」 | https://av.watch.impress.co.jp/docs/news/2164315.html
 - news | AV Watch | 2026-12-13 | AIに相談して音をカスタムする時代に!? Westone復活、伝説のヘッドフォン開発者も来日。ポタフェス佐々木的注目展示 | https://av.watch.impress.co.jp/docs/topic/2164346.html
 - news | AV Watch | 2026-12-14 | Netflix「朝のSTARTO」配信開始。大晦日“カウコン”事前番組 | https://av.watch.impress.co.jp/docs/news/2164455.html
+- news | AV Watch | 2026-12-14 | 「アベンジャーズ/ドゥームズデイ」本編映像。初代キャプテンとソーが再会 | https://av.watch.impress.co.jp/docs/news/2164488.html
+- news | AV Watch | 2026-12-14 | トップウイング、送受信回路を分離した光絶縁LANアクセサリ。5.5万円 | https://av.watch.impress.co.jp/docs/news/2164494.html
+- news | AV Watch | 2026-12-14 | ナカバヤシ、動画も撮れるLEDライト付きトイカメラ。モニタが跳ね上がる“自撮り向け”も | https://av.watch.impress.co.jp/docs/news/2164503.html
+- news | AV Watch | 2026-12-14 | さだまさしが紅白出場。特別企画で「北の国から」主題歌 | https://av.watch.impress.co.jp/docs/news/2164575.html
+- news | AV Watch | 2026-12-14 | JDS Labs、USB-C給電の据え置きDAC「ATOM-DAC2Plus」 | https://av.watch.impress.co.jp/docs/news/2164631.html
+- news | AV Watch | 2026-12-14 | 「機動戦士ガンダム SEED FREEDOM ZERO」IMAX上映決定。1月15日公開 | https://av.watch.impress.co.jp/docs/news/2164681.html
+- news | AV Watch | 2026-12-14 | ステイサム新作「ビーキーパー2」。吹替・山路「前作以上に“蜂”が大活躍します」 | https://av.watch.impress.co.jp/docs/news/2164666.html
 - official | Ableton | 2026-09-14 | Sampling the Collection: More Samples from the Powerhouse | https://www.ableton.com/en/blog/sampling-the-collection-more-samples-from-the-powerhouse/
 - official | Ableton | 2026-09-28 | Learn Music Production in Live Lite: A Complete Beginner Course | https://www.ableton.com/en/blog/learn-music-production-in-live-lite/
 - official | Ableton | 2026-10-16 | Carmen Villain: Music Is A Cracked Mirror | https://www.ableton.com/en/blog/carmen-villain-music-is-a-cracked-mirror/
@@ -89,8 +96,10 @@
 - news | FOH | 2026-12-11 | Regietek Deploys Coda Audio System for Stage at Festival of Humanity | https://fohonline.com/featured/regietek-deploys-coda-audio-system-for-stage-at-festival-of-humanity/
 - news | FOH | 2026-12-11 | Permanent Demo Room for dBTechnologies Opens in Florida | https://fohonline.com/newsroom/news/permanent-demo-room-for-dbtechnologies-opens-in-florida/
 - news | FOH | 2026-12-11 | Singapore Church Adopts Sennheiser Spectera | https://fohonline.com/featured/singapore-church-adopts-sennheiser-spectera/
+- news | Mix via Google News | 2025-09-12 | 2026 NAMM TEC Awards Finalists Named - Mixonline | https://news.google.com/rss/articles/CBMie0FVX3lxTE1XZHBDV1BQU01Cek5NRnJ4MUpWQ01URmFPMVlHYVI3WnBHNHpmRVBsblJ4aDJ0NWNSS3hXNlpCWHN0YVpLQWNxckhsNmt3S05lM051OGFOakJrWWI1dGswbVN2NHVFbFphODlyRlJuaU9laWVkaFRBaHJzTQ?oc=5
 - news | Mix via Google News | 2026-07-29 | Craig Anderton’s Open Channel: The Price of Pursuing Perfection - Mixonline | https://news.google.com/rss/articles/CBMilwFBVV95cUxNcmZMQlZqcG5FckR2cmhuS1RnREU5WGR6UVJzcll1NmYyUDVHalVmRXotNWFNVjNtVjRlUHY0VVh0VGVSUzdDNDhKMmVWaUdrRllpZTFCd0owYXlJV2R0LVVYb1ItVkV5Z1E0TklmeXBzNmJIM216Qm51YzNfX2xSTTVSNk9jOTFNOE5Uc3oxR0dKMXBTeE44?oc=5
 - news | Mix via Google News | 2026-09-24 | 2026 NAMM TEC Awards Finalists Named - Mixonline | https://news.google.com/rss/articles/CBMifkFVX3lxTE5hQ0hoamJlc3lfdTVKaHRtclQ4V3BtZFRuZjNYS2d2cVNsdmNjYVl0V01sMkhqZEhxbU1NMzQ0dHh5dVVtUG11QXpqY2N5WXd3U3VBdDBjWEpEb2JDWmZSVFdxZlZ5OUVFSEpTS2pFd0ptUlZxTzY4U0FkRzVkUQ?oc=5
+- news | Mix via Google News | 2026-10-27 | AES Show Nashville Panel Goes “In the Studio with Dolly Parton” - Mixonline | https://news.google.com/rss/articles/CBMimgFBVV95cUxPaGI0U2ZzRTFNSVdQZHJ0a285eVVXZjRkcGd2MGRFLWdkZzZSbDFSa3V2UF9LZkZnZkNTQXlFeE92UDg0VldmalQ5bXpRQnR0WVhMRndRMUFTWHo4WEVld3p1Qk5NUWRpeG5sYVBwekdyWlh4bnc4dE82QmotZ0VoYnQzV2FmU2lCZGJfSkRBYVpIbDd5YzlFT29B?oc=5
 - news | Mix via Google News | 2026-10-28 | HK Audio to Launch Cosmo Line Array in U.S. - Mixonline | https://news.google.com/rss/articles/CBMikwFBVV95cUxQVnNzUDJKa1gzT0FQcW9VVEdXYUZRaVhnNWF5VlhCa0hkdVhqWFdWSjd0eXNjWFJGYXRGc1ZfTWFnYnhWa0Z1NzdUSi1aQXhzYTJQZmV4YjdibVdZNTlQOEhZcDNaUi14aXFPOGg2dXpGQXJiOVl2clQxZ1pVNVdScVRwS0hHZ0hTUWduMG9Va0lWamM?oc=5
 - news | Mix via Google News | 2026-10-30 | Steve Vai on Power, The ‘SatchVai’ Album and More - Mixonline | https://news.google.com/rss/articles/CBMimAFBVV95cUxQMGllaEFpdkE2ZElvTGdCX1dNVVJ1TFFPdTc1cjdlcWdhVXlKZktkdlpMQ2NwbWZUYnlOQ0hKQnN5S0o2dXdQczk1Y25HZDlnX2Vjb3prbWloWUVHclB5QkpqdzVJQU5WdXY1TWlhVE9BenZRMlVTdktMMXlIT3phc0Y5aXZzVms5MDkybzNHTDRNbC1BeXYyRg?oc=5
 - news | Mix via Google News | 2026-11-06 | Naturl Audio AL-1 Limiter Plug-In – A Mix Mini Review - Mixonline | https://news.google.com/rss/articles/CBMikgFBVV95cUxNYzAwQmJhNnZEaGRWeGg3RkhpU1RDbFJjNTJWdC1MS0ZwUUJaTzN4cV9kU25GaHQ4cnBPUTQ3SzE0eVhGM1ZOcVVLRTBOOUVsdE1fQk5sR21aVEJxNy1nUC14amZ4ZTktRlc0OHpMSlNyUFhaUTlLOUE3bGh1Sm40M1BoRjNUeXlfSHY5YWROa0hfdw?oc=5
@@ -116,6 +125,7 @@
 - news | Mix via Google News | 2026-12-08 | Røde Debuts NTH-50 Headphones - Mixonline | https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ1BOVGNDblF6VjBrMlcteW1LdTY1b1RpQi16Wm5NT2R2ZHM4N0hJbm9QNzdTcGo5T2YweDZxTTFOQjB2Wnl0R2o5TEkyZDFpdzdJQ0p3ak9BQjZIZnhPTDlXNmpOWEZMaEdoS1M0N1RyQU01M25YYWtIYmpDRlFGRHZvdGJ0ZkU?oc=5
 - news | Mix via Google News | 2026-12-08 | Powerhouse Arts Plans Spatial Audio Heavy Music Fest - Mixonline | https://news.google.com/rss/articles/CBMinAFBVV95cUxNdzBBc1hXWjdUQXBnZk9Cbk1TVThFMnRiaDhiZjRLcVM4VjZONFBqSFlqX24taXdkMDRyVGswVFFOTG05THRYaG9aNU9EcHlKSmRjYmYwUzh4QzBoSUtndnIwaDdaVW43cjBZblRHR3dyal9VNW5yakVhMml5M2ctU1NhZXNCRVR0TUJEdWhRNWhnT29zVnJtTE9YZ20?oc=5
 - news | Mix via Google News | 2026-12-08 | Golden Globes Original Score and Song Nominations Announced - Mixonline | https://news.google.com/rss/articles/CBMimgFBVV95cUxPODNSUHAySE5kcUNFbkdTaHhNc19zVjYtSVRQenFrZHpMb0RYa0c4YnVfcU15YmZfWGVGWE83ZWdHVVhLYzdXbUlSa1UtZnV5cU9zS0d5T1pNdEQxVzdHdWJnQkZBaEVXWjRyUWtlTENSWWpOcFVUMHNzclVBZ1g2MXBXZnBNWWxaNWFBbV9XZ2NCS3BGYldVeWhn?oc=5
+- news | Mix via Google News | 2026-12-08 | Mix Book Review: Days of Miracle and Wonder - Mixonline | https://news.google.com/rss/articles/CBMikAFBVV95cUxNRW5welpyTDZGaG0tM1ZyZk10d3lWQzhQaFM4cHFXT1RTVkNIelRpcnlsSGcxOHB2TTJCZUw2ck15ZmxRc0QwZERPRlc3SjNrdGhIT0xBZ1NpRlR1c1d1VU1pTVZTM19mcHBmUzVIY1dfUHBSRUJDdXdYUjAzdjUzaU9zUFJPLVJXbmQ5dHhWNUk?oc=5
 - news | Mix via Google News | 2026-12-08 | Bringing Stereo Sound to Rush on the Road - Mixonline | https://news.google.com/rss/articles/CBMijAFBVV95cUxONXZUS044ZkNoMkNXNHBoM01IOUNKTk51T1NsRnplT0RoU1ZPRzNJNlJSSmxNNF9ObEVPQzBBT3UtamNuRWVyZkQ2Nm4wRW9vdU1FSUU1RUpZd0NLa1VXUmU5eTI3NU5lUy02TnFnVDY0NnVrTmVobDItQjUxcnYtQXM2d3ZLVk1vQ3phTg?oc=5
 - news | Mix via Google News | 2026-12-09 | Musicares Expands Support for Touring Pros - Mixonline | https://news.google.com/rss/articles/CBMihgFBVV95cUxNbE9zOWFZMUxGUzFCdG0weTFCQTlmTGlCSDl6R3RZU01hbFRxMWFEYUgtT3JWcWtkbFJqak55cUdUdmVkaFg4WENTcHZxQTgyQTRyZDlaTHBZam56c0ZRTlJmQlBnOGVQWVJsN3ZuQUNFSU9seUtEeV9uRU90dHNFRnlOR0dlZw?oc=5
 - news | Mix via Google News | 2026-12-09 | Universal Audio Invites AI Coders to Build Tools for Luna DAW - Mixonline | https://news.google.com/rss/articles/CBMitAFBVV95cUxNZzVrbjNTb2VETzJmZ2JnNjlpY21pcU4yOWdXUkNiNnN5eWVSLTU4ZFNuY3V4WkpyaVZMQmRNVWdUNTEzU1RjMWp3U2xwOVllUHJseXhfc1hOT0tLLUNNWExxS1M1X3FoRzF2WlkwSnVSTkxtN3NmVWp4RjZySzZoRldma3F5ODdTaVB2R0x1bUthbmVqTFp6TXZWbUE0RnE5aHRTUDRqOVp2LUxvdks2YmlycFE?oc=5
@@ -219,6 +229,7 @@
 - news | Sound On Sound | 2026-12-11 | Overloud add Studio Sessions III to REmatrix | https://www.soundonsound.com/news/overloud-add-studio-sessions-iii-rematrix
 - news | Sound On Sound | 2026-12-12 | Universal Audio reveal UA Universe beta | https://www.soundonsound.com/news/universal-audio-reveal-ua-universe-beta
 - news | Sound On Sound | 2026-12-13 | EarPark from Audified | https://www.soundonsound.com/news/earpark-audified
+- news | Sound On Sound | 2026-12-14 | Sonora Cinematic launch Vespro Cinematic Pipe Organ | https://www.soundonsound.com/news/sonora-cinematic-launch-vespro-cinematic-pipe-organ
 - blog | SoundGirls | 2026-10-12 | When an Internship May Not Be What It Seems | https://soundgirls.org/when-an-internship-may-not-be-what-it-seems/
 - blog | SoundGirls | 2026-10-12 | SoundGirls Sexual Harassment Policy | https://soundgirls.org/soundgirls-sexual-harassment-policy/
 - blog | SoundGirls | 2026-10-17 | Jamie Baker – Sound Designer, Audio Engineer, and Educator | https://soundgirls.org/jamie-baker-sound-designer-audio-engineer-and-educator/
@@ -381,3 +392,4 @@
 - news | サウンド＆レコーディング・マガジン | 2026-12-11 | 最初の1曲は、音楽理論の“挨拶レベル“から始めよう！ 「正しさの呪縛」から抜け出す思考法｜連載「挫折するDTMer、完成させるDTMer」第4話・前編 | https://www.snrec.jp/entry/ex/column/dtmer-ep4-part1
 - news | サウンド＆レコーディング・マガジン | 2026-12-14 | TASCAM「CD-200MKII」「CD-200BTMKII」発売。業務用CDプレイヤーの選択肢が減少する現状に応える、定番機器の新モデル | https://www.snrec.jp/entry/2026/12/14/110000
 - news | サウンド＆レコーディング・マガジン | 2026-12-14 | サブウーファーへの接続も可能！ 最大2.1chの音響補正をスタンドアローンで完結するプロセッサー。IK MULTIMEDIA ARC Studio+ レビュー | https://www.snrec.jp/entry/product/ik-multimedia_arc-studio-plus
+- news | サウンド＆レコーディング・マガジン | 2026-12-14 | ツミキのプライベート・スタジオ「STUDIO NON」に潜入。宇宙船を意識した真っ白な空間に、1980〜90年代への憧憬が詰まったアナログ機材が並ぶ | https://www.snrec.jp/entry/ex/special/ps2027_tsumiki

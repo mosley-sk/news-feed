@@ -1,0 +1,79 @@
+# physics — 2026-12-14 (Tokyo) — 76 items
+# kind | source | published | title | link
+
+- preprint | arXiv physics.app-ph | 2026-12-14 | A Nonlinear Organic Low-Frequency Sound Sensor Based on Electrochemical Coupling in a Solidified Gel Membrane | https://arxiv.org/abs/2612.17358
+- preprint | arXiv physics.app-ph | 2026-12-14 | Beyond performance: selecting fit-for-purpose large language models for materials research | https://arxiv.org/abs/2612.17370
+- preprint | arXiv physics.app-ph | 2026-12-14 | Continuous Manufacturing, Dynamic Control, and Array Synchronization of Long Supercoiled Artificial Muscle | https://arxiv.org/abs/2612.17746
+- preprint | arXiv physics.app-ph | 2026-12-14 | Phaseless Incident Power Density Assessment via Dual-Plane Magnitude-Constrained Field Reconstruction | https://arxiv.org/abs/2612.17904
+- preprint | arXiv physics.app-ph | 2026-12-14 | Engineering Ultra-Broadband MXene Metasurface Absorbers for Efficient Solar Thermophotovoltaic Energy Conversion | https://arxiv.org/abs/2612.17910
+- preprint | arXiv physics.app-ph | 2026-12-14 | Quantitative mapping of light-induced charge redistribution by differential electron holography | https://arxiv.org/abs/2612.18680
+- preprint | arXiv physics.app-ph | 2026-12-14 | Sharp exergy-correction bounds for selective absorbers under linear allocation | https://arxiv.org/abs/2612.17417
+- preprint | arXiv physics.app-ph | 2026-12-14 | Coupled Ring Oscillator for Analog Computing in the Frequency Domain | https://arxiv.org/abs/2612.17444
+- preprint | arXiv physics.app-ph | 2026-12-14 | Reconfigurable Electrodynamic Phase Sensing and Topological Mode Control in n-doped InSb/Dielectric Heterodimers at Terahertz Frequencies | https://arxiv.org/abs/2612.17587
+- preprint | arXiv physics.app-ph | 2026-12-14 | Gold leads enable a sub-millisecond thermal response in picowatt-sensitive nanomechanical terahertz bolometers | https://arxiv.org/abs/2612.17880
+- preprint | arXiv physics.app-ph | 2026-12-14 | Efficient antennas for graphene-based sub-terahertz detectors: slots versus bow-ties | https://arxiv.org/abs/2612.17950
+- preprint | arXiv physics.app-ph | 2026-12-14 | Grant-guided pivot research fosters impactful exploration in science | https://arxiv.org/abs/2612.18059
+- preprint | arXiv physics.app-ph | 2026-12-14 | Correcting for additive noise and fluctuations in correlation functions | https://arxiv.org/abs/2612.18120
+- preprint | arXiv physics.app-ph | 2026-12-14 | Magnonic Electron Micro-Optics for Ultrafast Transmission Electron Microscopy | https://arxiv.org/abs/2612.18152
+- preprint | arXiv physics.app-ph | 2026-12-14 | The Simplex Potts Machine for Combinatorial Optimization | https://arxiv.org/abs/2612.18439
+- preprint | arXiv physics.app-ph | 2026-12-14 | Insights into critical conditions for failure of neck-forming electromigrated nanowires | https://arxiv.org/abs/2612.18761
+- preprint | arXiv physics.app-ph | 2026-12-14 | Homogeneity of the mixed-state microwave surface impedance and vortex physics in REBCO coated conductors | https://arxiv.org/abs/2612.18941
+- preprint | arXiv quant-ph | 2026-12-14 | Walking the Hypercube: Unbiased Quantum Partition Functions Without the Matrix | https://arxiv.org/abs/2612.17359
+- preprint | arXiv quant-ph | 2026-12-14 | BuresTomFlow: Bures-Geometric Flow Matching for Posterior Quantum Tomography | https://arxiv.org/abs/2612.17362
+- preprint | arXiv quant-ph | 2026-12-14 | Pairing Quantum Algorithms with Hardware Platforms for Nonlinear Rotating Machinery | https://arxiv.org/abs/2612.17406
+- preprint | arXiv quant-ph | 2026-12-14 | Quantum Locally Repairable Codes from Bicycle Codes | https://arxiv.org/abs/2612.17450
+- preprint | arXiv quant-ph | 2026-12-14 | A Differentiable Ising Module for Hybrid Quantum-Classical Neural Networks | https://arxiv.org/abs/2612.17457
+- preprint | arXiv quant-ph | 2026-12-14 | Investigation of Short- and Long-Term Memory Distribution in Optically Driven Non-Markovian Quantum Reservoirs | https://arxiv.org/abs/2612.17507
+- preprint | arXiv quant-ph | 2026-12-14 | Memory Performance of an Open Quantum System for Single-Time and Two-Time Machine Learning Tasks | https://arxiv.org/abs/2612.17508
+- preprint | arXiv quant-ph | 2026-12-14 | Quantum Speed Limits for Weak Values | https://arxiv.org/abs/2612.17531
+- preprint | arXiv quant-ph | 2026-12-14 | Symmetry protection and nonreciprocity in qubit dimers with strong spatiotemporal modulation | https://arxiv.org/abs/2612.17545
+- preprint | arXiv quant-ph | 2026-12-14 | Exact Robustness of Transformation Contextuality in Multiqubit Pauli Scenarios | https://arxiv.org/abs/2612.17546
+- preprint | arXiv quant-ph | 2026-12-14 | Quantum Differential Equation Learning with Applications to Neural ODEs | https://arxiv.org/abs/2612.17573
+- preprint | arXiv quant-ph | 2026-12-14 | Non-Markovian two-photon emission and bound-states in structured baths | https://arxiv.org/abs/2612.17602
+- preprint | arXiv quant-ph | 2026-12-14 | Optimal Error Trade-offs for Jointly Measuring Sharp Binary Observables | https://arxiv.org/abs/2612.17628
+- preprint | arXiv quant-ph | 2026-12-14 | Hardware-Efficient Recurrent Neural Decoders for Surface Codes: Toward Real-Time FPGA Deployment | https://arxiv.org/abs/2612.17631
+- preprint | arXiv quant-ph | 2026-12-14 | Connecting Nonstabilizerness to Problem Hardness in the Quantum Approximate Optimization Algorithm | https://arxiv.org/abs/2612.17633
+- preprint | arXiv quant-ph | 2026-12-14 | XOR-SAT and Belief Propagation for Correlation Surfaces in Fault-Tolerant Quantum Circuits | https://arxiv.org/abs/2612.17638
+- preprint | arXiv quant-ph | 2026-12-14 | Cryptographic Characterization of Randomness Certification | https://arxiv.org/abs/2612.17642
+- preprint | arXiv quant-ph | 2026-12-14 | Microwave calibration and temperature response of granular aluminum grown on room-temperature and cooled substrate | https://arxiv.org/abs/2612.17653
+- preprint | arXiv quant-ph | 2026-12-14 | Can quantum systems thermalize by locally dissipating energy? | https://arxiv.org/abs/2612.17690
+- preprint | arXiv quant-ph | 2026-12-14 | Prior Entanglement Cannot Enhance Logarithmic-Negativity Generation | https://arxiv.org/abs/2612.17726
+- preprint | arXiv quant-ph | 2026-12-14 | An efficient quantum Fourier transform over $SU(2)$ | https://arxiv.org/abs/2612.17727
+- preprint | arXiv quant-ph | 2026-12-14 | QCeNN-Laya: Towards Quantum-Native Decision Intelligence | https://arxiv.org/abs/2612.17792
+- preprint | arXiv quant-ph | 2026-12-14 | PanDEMonium: Parallel Perturbed Detector Error Models for Fast and Accurate Decoding in Quantum Error Correction | https://arxiv.org/abs/2612.17800
+- preprint | arXiv quant-ph | 2026-12-14 | Strong-to-Weak Spontaneous Symmetry Breaking in Monitored Clifford Matchgate Circuits | https://arxiv.org/abs/2612.17818
+- preprint | arXiv quant-ph | 2026-12-14 | Full-radius decoding of planar local stabilizer codes and distance-preserving destructive readout | https://arxiv.org/abs/2612.17839
+- preprint | arXiv quant-ph | 2026-12-14 | Logical Encoding, Error Mitigation, and Optimization in Variational Eigensolvers: A Two-Qubit H$_2$ Case Study of the NISQ-to-Early-Fault-Tolerant Transition | https://arxiv.org/abs/2612.17841
+- preprint | arXiv quant-ph | 2026-12-14 | Anchored Block Gibbs Denoising of Utility-Scale Instantaneous Quantum Polynomial Circuits | https://arxiv.org/abs/2612.17940
+- preprint | arXiv quant-ph | 2026-12-14 | Deep Generative Optimization for Quantum Control | https://arxiv.org/abs/2612.17961
+- preprint | arXiv quant-ph | 2026-12-14 | Cost-Optimal Interpolation Between Biased and Unbiased Hamiltonian Simulation | https://arxiv.org/abs/2612.17988
+- preprint | arXiv quant-ph | 2026-12-14 | Hybrid quantum simulation of ultraweak bond-quadrupolar anisotropy in a spin-1/2 antiferromagnet | https://arxiv.org/abs/2612.18015
+- preprint | arXiv quant-ph | 2026-12-14 | Lecture Notes on Quantum Technology with Solid State Qubits: Fundamentals & Applications | https://arxiv.org/abs/2612.18025
+- preprint | arXiv quant-ph | 2026-12-14 | Holographic Quantum Recurrent Neural Networks for Single-Shot Generative Modeling | https://arxiv.org/abs/2612.18058
+- preprint | arXiv quant-ph | 2026-12-14 | Electro-absorption in CdSe nanoplatelets | https://arxiv.org/abs/2612.18095
+- preprint | arXiv quant-ph | 2026-12-14 | Dynamical freezing in static strongly interacting spin systems | https://arxiv.org/abs/2612.18105
+- preprint | arXiv quant-ph | 2026-12-14 | Quantum Pulse Mode Shifter for Programmable Temporal-Mode Control and High-Dimensional Photonic Entanglement | https://arxiv.org/abs/2612.18107
+- preprint | arXiv quant-ph | 2026-12-14 | Displacement sensing beyond one lattice period with finite-energy grid states | https://arxiv.org/abs/2612.18141
+- preprint | arXiv quant-ph | 2026-12-14 | A novel photon-counting-based quantumness quantifier for multimode optical fields | https://arxiv.org/abs/2612.18172
+- preprint | arXiv quant-ph | 2026-12-14 | Controlling Two-Photon Scattering through Chiral Symmetry | https://arxiv.org/abs/2612.18210
+- preprint | arXiv quant-ph | 2026-12-14 | Robust atom transport in optical tweezers under the acousto-optic lensing effect | https://arxiv.org/abs/2612.18225
+- preprint | arXiv quant-ph | 2026-12-14 | Optimal quantum circuits for multi-copy unitary complex conjugation | https://arxiv.org/abs/2612.18264
+- preprint | arXiv quant-ph | 2026-12-14 | Revisiting Quantum Autoencoders: How Close Do Trained Circuits Get to the Compression Limit? | https://arxiv.org/abs/2612.18274
+- preprint | arXiv quant-ph | 2026-12-14 | Mapping the Succinctness of Non-Monotone Probabilistic Circuits | https://arxiv.org/abs/2612.18359
+- preprint | arXiv quant-ph | 2026-12-14 | Interactive proofs with efficient quantum prover for oracle problems | https://arxiv.org/abs/2612.18407
+- preprint | arXiv quant-ph | 2026-12-14 | Universal $\pi/2$ composite pulses | https://arxiv.org/abs/2612.18435
+- preprint | arXiv quant-ph | 2026-12-14 | Dynamically encircling a singularity nexus for chiral state transfer | https://arxiv.org/abs/2612.18454
+- preprint | arXiv quant-ph | 2026-12-14 | Tunable nonreciprocal transmission and amplification in a coherently coupled resonator system | https://arxiv.org/abs/2612.18483
+- preprint | arXiv quant-ph | 2026-12-14 | A Model-Free, Data-Driven Causal Graph Framework for Characterization and Calibration of Superconducting Quantum Chips | https://arxiv.org/abs/2612.18517
+- preprint | arXiv quant-ph | 2026-12-14 | Interpretable machine learning of quantum dynamics reveals slow scars in driven Rydberg arrays | https://arxiv.org/abs/2612.18565
+- preprint | arXiv quant-ph | 2026-12-14 | Classical simulation of a stabilizer qubit requires excess distinguishability | https://arxiv.org/abs/2612.18586
+- preprint | arXiv quant-ph | 2026-12-14 | Loading mesh-based geometry via signed distance functions for quantum engineering simulations | https://arxiv.org/abs/2612.18587
+- preprint | arXiv quant-ph | 2026-12-14 | Quantum Fisher Information of Atomic Josephson Junctions from Microwave Admittance | https://arxiv.org/abs/2612.18622
+- preprint | arXiv quant-ph | 2026-12-14 | Symmetries of non-local magic in the XY spin chain | https://arxiv.org/abs/2612.18666
+- preprint | arXiv quant-ph | 2026-12-14 | Heterodyne Is All You Need: Optimal and Robust Single-Copy Non-Adaptive Gaussian State Learning | https://arxiv.org/abs/2612.18669
+- preprint | arXiv quant-ph | 2026-12-14 | PyQuantumKit: Portable quantum programming across heterogeneous software stacks and hardware architectures | https://arxiv.org/abs/2612.18730
+- preprint | arXiv quant-ph | 2026-12-14 | Gradual Patch Rotations: Logical Hadamards at a Quarter of the Space-Time Volume in the Rotated Surface Code | https://arxiv.org/abs/2612.18734
+- preprint | arXiv quant-ph | 2026-12-14 | Emergence of Schr\"odinger eigenstates from a single deterministic trajectory with an internal phase | https://arxiv.org/abs/2612.18737
+- preprint | arXiv quant-ph | 2026-12-14 | Helical propagation of Lieb-Robinson correlations in the XY chain with a transverse field | https://arxiv.org/abs/2612.18740
+- preprint | arXiv quant-ph | 2026-12-14 | Postprocessing of Trojan-Horse Back-Reflections in High-Dimensional Time-Bin Quantum Key Distribution | https://arxiv.org/abs/2612.18752
+- preprint | arXiv quant-ph | 2026-12-14 | A diffusion model based on quantum-channel corruption: Application to oral cancer images | https://arxiv.org/abs/2612.18757

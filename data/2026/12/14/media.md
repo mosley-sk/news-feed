@@ -1,4 +1,4 @@
-# media — 2026-12-14 (Tokyo) — 199 items
+# media — 2026-12-14 (Tokyo) — 219 items
 # kind | source | published | title | link
 
 - news | Adweek | 2026-12-11 | Monday, Dec. 7 Daily Cable News Ratings: Rachel Maddow is No.1 at 9 p.m. | https://www.adweek.com/tvnewser/monday-dec-7-daily-cable-news-ratings-rachel-maddow-is-no1-at-9-pm/
@@ -21,6 +21,9 @@
 - news | Billboard | 2026-12-13 | Lee Majors, Star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ Dies at 87 | https://www.billboard.com/culture/tv-film/lee-majors-death-six-million-dollar-man-star-dies-obituary-1236405168/
 - news | Billboard | 2026-12-13 | Don Toliver Scores Second No. 1 Album on Billboard 200 With ‘NITROUS’ | https://www.billboard.com/music/chart-beat/don-toliver-nitrous-number-one-billboard-200-chart-1236405160/
 - news | Billboard | 2026-12-13 | Travis Barker, Sammy Hagar, Jason Bonham & More Pay Tribute to Journey’s Deen Castronovo After His Death | https://www.billboard.com/music/music-news/deen-castronovo-journey-death-musicians-pay-tribute-1236405180/
+- news | Billboard | 2026-12-14 | Fans Choose JADE’s ‘Angel of My Dreams 222’ as This Week’s Favorite New Music | https://www.billboard.com/music/pop/jade-angel-of-my-dreams-222-best-new-music-poll-results-1236405363/
+- news | Billboard | 2026-12-14 | Mick Jagger & Bruce Springsteen Duet on ‘Beast of Burden’ at Star-Studded Smith & Watt Steakhouse Show | https://www.billboard.com/music/rock/mick-jagger-bruce-springsteen-smith-watt-steakhouse-irving-plaza-1236405366/
+- news | Billboard | 2026-12-14 | Frankie Valli Hospitalized Months After Canceling Tour to ‘Focus on My Health’ | https://www.billboard.com/music/music-news/frankie-valli-hospitalized-cedars-sinai-doing-better-1236405472/
 - news | Deadline | 2026-12-13 | BBC Boss “Desperate” For Clarity On Funding As He Rues Chaos Over UK Broadcaster’s Future | https://deadline.com/2026/12/bbc-boss-rues-chaos-over-funding-ahead-of-crunch-week-1237249086/
 - news | Deadline | 2026-12-13 | ‘Zero A.D.: The Birth Of Christ’ $14M Opening Raises Angel Studios To First No. 1 Opening Weekend – Update | https://deadline.com/2026/12/box-office-zero-a-d-birth-of-christ-hunger-games-1237248222/
 - news | Deadline | 2026-12-13 | Universal First Studio To Cross $2B At 2026 Domestic Box Office | https://deadline.com/2026/12/box-office-universal-2026-1237249106/
@@ -36,6 +39,11 @@
 - news | Deadline | 2026-12-13 | ‘Book of Mormon’ Broadway Crew Member Dies From Heart Attack Before Saturday Matinee | https://deadline.com/2026/12/book-of-mormon-broadway-crew-member-dies-heart-attack-1237249252/
 - news | Deadline | 2026-12-14 | One Year Later, Jake Reiner Sets The Record Straight About His Parents’ Death | https://deadline.com/2026/12/jake-reiner-on-the-night-rob-michelle-reiner-died-1237249264/
 - news | Deadline | 2026-12-14 | Denis Villeneuve Reveals The “Most Important Decision” He’ll Make For His Bond Movie | https://deadline.com/2026/12/denis-villeneuve-bond-most-important-decision-1237249288/
+- news | Deadline | 2026-12-14 | 2028 Democratic National Convention Will Take Place In Philadelphia | https://deadline.com/2026/12/2028-democratic-national-convention-philadelphia-1237249297/
+- news | Deadline | 2026-12-14 | Korean Streaming Service Watcha Avoids Bankruptcy Following Kinolights Acquisition | https://deadline.com/2026/12/korean-streaming-watcha-kinolights-acquisition-1237249316/
+- news | Deadline | 2026-12-14 | Meta Mess: Outages Hinder Instagram, WhatsApp & Other Zuckerberg Platforms Worldwide | https://deadline.com/2026/12/meta-outages-worldwide-instagram-whatsapp-zuckerberg-1237249324/
+- news | Deadline | 2026-12-14 | BBC Won’t Be Funded By “Netflix Tax,” Says Andy Burnham | https://deadline.com/2026/12/bbc-wont-be-funded-by-netflix-tax-andy-burnham-1237249334/
+- news | Deadline | 2026-12-14 | Bel Powley: HBO’s ‘Harry Potter’ Series Shows Petunia Dursley’s Secret Love For Young Wizard | https://deadline.com/2026/12/bel-powley-hbo-harry-potter-petunia-dursley-secret-love-1237226545/
 - news | Digiday | 2026-12-09 | Future of TV Briefing: CTV ads need to stop being graded like Google & Meta | https://digiday.com/future-of-tv/future-of-tv-briefing-ctv-ads-need-to-stop-being-graded-like-google-meta/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
 - news | Digiday | 2026-12-09 | Butler/Till will put a fifth of its buying through agents next year, under supervision | https://digiday.com/media-buying/butler-till-will-put-a-fifth-of-its-buying-through-agents-next-year-under-supervision/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
 - news | Digiday | 2026-12-09 | What agencies should look for when buying AVOD streaming | https://digiday.com/sponsored/what-agencies-should-look-for-when-buying-avod-streaming/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
@@ -51,6 +59,11 @@
 - news | Digiday | 2026-12-11 | Are agencies retaking control of programmatic just to hand it to AI agents? | https://digiday.com/media-buying/are-agencies-retaking-control-of-programmatic-just-to-hand-it-to-ai-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
 - news | Digiday | 2026-12-11 | The rise of AI scam marketing | https://digiday.com/marketing/the-rise-of-ai-scam-marketing/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
 - news | Digiday | 2026-12-11 | Future of Marketing Briefing: Throwing the IRL party is the easy part for brands now | https://digiday.com/marketing/future-of-marketing-briefing-throwing-the-irl-party-is-the-easy-part-for-brands-now/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-14 | AI is giving in-house marketing teams a bigger role – and agency fees are paying the price | https://digiday.com/marketing/ai-is-giving-in-house-marketing-teams-a-bigger-role-and-agency-fees-are-paying-the-price/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-14 | Agencies race to stay ahead of demand for AI visibility creator marketing fixes | https://digiday.com/marketing/agencies-race-to-stay-ahead-of-demand-for-ai-visibility-creator-marketing-fixes/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-14 | Search shrinkflation is setting in, and Google is still the one cashing in | https://digiday.com/marketing/search-shrinkflation-is-setting-in-and-google-is-still-the-one-cashing-in/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-14 | Madison & Wall cuts a partnership with Comvergence, puts media data on steroids | https://digiday.com/media/madison-wall-cuts-a-partnership-with-comvergence-puts-media-data-on-steroids/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-14 | Media Buying Briefing: Q4 ad activity is ending on a soft note, which doesn’t bode well for 2027 | https://digiday.com/media-buying/media-buying-briefing-q4-ad-activity-is-ending-on-a-soft-note-which-doesnt-bode-well-for-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
 - news | Music Ally | 2026-12-10 | TikTok fined in Australia amid latest social-media ban update | https://musically.com/2026/12/10/tiktok-fined-in-australia-amid-latest-social-media-ban-update/
 - news | Music Ally | 2026-12-10 | Bad Bunny tops Google’s 2026 search rankings for music artists | https://musically.com/2026/12/10/bad-bunny-tops-googles-2026-search-rankings-for-music-artists/
 - news | Music Ally | 2026-12-10 | Twitch is opening up its paid-sponsorships program to music DJs | https://musically.com/2026/12/10/twitch-is-opening-up-its-paid-sponsorships-program-to-music-djs/
@@ -66,6 +79,7 @@
 - news | Music Ally | 2026-12-11 | Roblox game Music Festival Tycoon gets a sequel – JYT included | https://musically.com/2026/12/11/roblox-game-music-festival-tycoon-gets-a-sequel-jyt-included/
 - news | Music Ally | 2026-12-11 | Landr opens up ‘Fair Trade AI’ to artists on other distributors | https://musically.com/2026/12/11/landr-opens-up-fair-trade-ai-to-artists-on-other-distributors/
 - news | Music Ally | 2026-12-11 | The Azoff Company’s Music Rights Network targets ‘second-sale’ catalogues | https://musically.com/2026/12/11/the-azoff-companys-music-rights-network-targets-second-sale-catalogues/
+- news | Music Ally | 2026-12-14 | UMG bets $800m on China’s pop heritage with Strait Music JV | https://musically.com/2026/12/14/umg-bets-800m-on-chinas-pop-heritage-with-strait-music-jv/
 - news | Nieman Lab | 2026-12-10 | Stronger together with a people-first internet | https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/
 - news | Nieman Lab | 2026-12-10 | Newsrooms stop accepting generative AI as the solution to the industry’s problems | https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/
 - news | Nieman Lab | 2026-12-10 | The real battle isn’t keeping AI out of newsrooms, but deciding what to do with it | https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/
@@ -146,6 +160,11 @@
 - news | Social Media Today | 2026-12-10 | YouTube tests conversational AI editing tools | https://www.socialmediatoday.com/news/youtube-tests-conversational-ai-editing-tools/877032/
 - news | Social Media Today | 2026-12-10 | Meta adds new partners to Muse for Small Business feature | https://www.socialmediatoday.com/news/meta-adds-new-connectors-to-muse-for-small-business/877035/
 - news | Social Media Today | 2026-12-10 | LinkedIn adds more event management tools | https://www.socialmediatoday.com/news/linkedin-adds-more-event-management-tools/877037/
+- news | Social Media Today | 2026-12-13 | Australians under age 16 are still accessing social apps | https://www.socialmediatoday.com/news/australians-under-age-16-are-still-accessing-social-apps/877172/
+- news | Social Media Today | 2026-12-13 | Algorithmic feeds fuel regret among US social media users | https://www.socialmediatoday.com/news/algorithmic-feeds-fuel-regret-among-us-social-media-users/877173/
+- news | Social Media Today | 2026-12-13 | Muse is failing to hold user attention | https://www.socialmediatoday.com/news/muse-is-failing-to-hold-user-attention/877174/
+- news | Social Media Today | 2026-12-14 | TikTok releases 2027 trends forecast | https://www.socialmediatoday.com/news/tiktok-releases-2027-trends-forecast/877176/
+- news | Social Media Today | 2026-12-14 | YouTube adds GIFs in comments on mobile | https://www.socialmediatoday.com/news/youtube-adds-gifs-in-comments-on-mobile/877177/
 - news | The Ankler | 2026-12-10 | Exclusive: At Least 3,000 Take Skydance Buyouts Before Layoffs Begin | https://theankler.com/skydance-buyouts/
 - news | The Ankler | 2026-12-10 | From Letterman to Kimmel: Inside the Business of Talent Booking | https://theankler.com/letterman-kimmel-business-talent-booking/
 - news | The Ankler | 2026-12-11 | ☀️ New LIONSGATE Suitor; SKYDANCE TV Exec Re-Org | https://theankler.com/new-lionsgate-suitor-skydance-tv-exec-reorg/
@@ -180,6 +199,7 @@
 - news | Tubefilter | 2026-12-11 | It was another banner Black Friday on TikTok Shop. So why do some sellers lose money? | https://www.tubefilter.com/2026/12/11/tiktok-shop-black-friday-cyber-monday-sales-2026/
 - news | Tubefilter | 2026-12-11 | Sorry, Google: Gen Z is searching for Christmas gifts on TikTok this year | https://www.tubefilter.com/2026/12/11/report-gen-z-holiday-shopping-tiktok-google/
 - news | Tubefilter | 2026-12-11 | Have you heard? Ninja’s last stream, YouTube’s new font, and GloZell’s ‘Christmas Story’ | https://www.tubefilter.com/2026/12/11/have-you-heard-ninja-youtube-glozell/
+- news | Tubefilter | 2026-12-14 | A lawsuit alleges creators get less than half of what fans pay for Super Chats, after YouTube and Apple take their cuts | https://www.tubefilter.com/2026/12/13/youtube-lawsuit-super-chat-apple-fees/
 - official | YouTube Blog | 2026-10-26 | Uncover the magic of ACOTAR with YouTube | https://blog.youtube/culture-and-trends/youtube-sarah-j-maas-acotar-book-release/
 - official | YouTube Blog | 2026-10-27 | The evolution of web series on YouTube: Microdramas | https://blog.youtube/culture-and-trends/the-evolution-of-web-series-on-youtube-microdramas/
 - official | YouTube Blog | 2026-10-28 | 5 ways media companies are growing audiences and revenue on YouTube | https://blog.youtube/creator-and-artist-stories/media-companies-youtube-growth-strategies/

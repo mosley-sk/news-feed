@@ -1,4 +1,4 @@
-# culture — 2026-12-14 (Tokyo) — 25 items
+# culture — 2026-12-14 (Tokyo) — 41 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-13 | SNL Weekend Update skewers Nicky Hiltons viral lobster salad comments | https://mashable.com/entertainment/snl-weekend-update-lobster-salad-niky-nicky-hilton
@@ -7,6 +7,16 @@
 - news | Mashable | 2026-12-13 | Mick Jagger crashes SNL to play Jesuss disappointed grandmother | https://mashable.com/entertainment/snl-robert-de-niro-mick-jagger
 - news | Mashable | 2026-12-13 | Robert De Niro blasts Trump on SNL: What a piece of crap | https://mashable.com/entertainment/saturday-night-live-robert-de-niro-trump
 - news | Mashable | 2026-12-13 | Joe Carnahan admits he wrote Bad Boys 5 script with AIs help | https://mashable.com/entertainment/bad-boys-5-script-ai
+- news | Mashable | 2026-12-14 | NYT Connections hints today: Meanings for each word for Dec. 14, 2026 | https://mashable.com/entertainment/nyt-connections-hints-meanings-december-14-2026
+- news | Mashable | 2026-12-14 | NYT Connections hints today: Clues, answers for December 14, 2026 | https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-14-2026
+- news | Mashable | 2026-12-14 | NYT Strands hints, answers for December 14, 2026 | https://mashable.com/entertainment/strands-nyt-hint-december-14-2026
+- news | Mashable | 2026-12-14 | Wordle today: Answer, hints for December 14, 2026 | https://mashable.com/entertainment/wordle-today-answer-december-14-2026
+- news | Mashable | 2026-12-14 | Hurdle hints and answers for December 14, 2026 | https://mashable.com/entertainment/hurdle-hints-answers-december-14-2026
+- news | Mashable | 2026-12-14 | Moon phase today: What the Moon will look like on December 14, 2026 | https://mashable.com/science/moon-phase-today-dec-14-2026
+- news | Mashable | 2026-12-14 | Meta outage: Instagram, Facebook, and WhatsApp are reportedly down | https://mashable.com/tech/instagram-facebook-whatsapp-meta-outage-december-2026
+- news | Mashable | 2026-12-14 | T-Mobile may be down | https://mashable.com/tech/t-mobile-outage-down-december-2026
+- news | Mashable | 2026-12-14 | Krillion answers today: One in a Krillion questions, answers for Dec. 14, 2026 | https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-14-2026
+- news | Mashable | 2026-12-14 | Starbucks is giving away 9,900 Glass Bearista Ornaments for free: How to claim this week | https://mashable.com/life/starbucks-2026-free-glass-bearista-ornament-how-to-claim
 - news | Polygon | 2026-12-13 | 34 Years Ago, Star Trek Replaced Captain Picard and Delivered a 10/10 Two-Parter | https://www.polygon.com/star-trek-next-generation-chain-of-command-anniversary/
 - news | Polygon | 2026-12-13 | Eve Online Data Breach Compromises Real Names Connected To Player Accounts | https://www.polygon.com/eve-online-2026-data-breach/
 - news | Polygon | 2026-12-13 | The Batman Part 2 Was Filmed In An Unorthodox Way For A Superhero Movie | https://www.polygon.com/the-batman-part-2-chronological-filming/
@@ -22,7 +32,13 @@
 - news | Polygon | 2026-12-14 | 5 Sci-Fi Book Trilogies Where Every Entry Is Perfect | https://www.polygon.com/sci-fi-book-perfect-trilogies/
 - news | Polygon | 2026-12-14 | Pokémon Horizons Officially Returns to Netflix in 2027 | https://www.polygon.com/pokemon-horizons-season-4-netflix-2027-release-date/
 - news | Polygon | 2026-12-14 | Cyberpunk 2077 Is Getting an Official Sci-fi Movie Adaptation | https://www.polygon.com/cyberpunk-2077-movie-adaptation-paramount-cd-projekt-red/
+- news | Polygon | 2026-12-14 | Star Wars Officially Bringing Back Ezra and Thrawn for New 2027 Release | https://www.polygon.com/star-wars-ahsoka-escape-from-thrawn-2027/
+- news | Polygon | 2026-12-14 | Ubisoft Is Officially Shutting Down Its New Rainbow Six Game in 2027 | https://www.polygon.com/ubisoft-shutting-down-rainbox-six-mobile-2027/
+- news | Polygon | 2026-12-14 | 8 Perfect 'Peanuts' Comics That Made Snoopy and Woodstock a Christmas Tradition | https://www.polygon.com/best-christmas-day-peanuts-comics-starring-snoopy-and-woodstock/
+- news | Polygon | 2026-12-14 | Magic's Leaked Nauctis Commander Deck Includes a $200 Reprint | https://www.polygon.com/magic-mtg-leaked-nauctis-commander-decks-jaws-reprint-spawn-of-kalekao/
 - news | Rolling Stone | 2026-12-13 | Mick Jagger, Bruce Springsteen, Michael Stipe, Patti Smith, Trey Anastasio Rock NYC Club | https://www.rollingstone.com/music/music-features/jagger-springsteen-stipe-anastasio-irving-plaza-watt-smith-1235675300/
 - news | Rolling Stone | 2026-12-13 | Lee Majors, Star of ‘The Six Million Dollar Man,’ Dead at 87 | https://www.rollingstone.com/tv-movies/tv-movie-news/lee-majors-six-million-dollar-man-fall-guy-actor-dead-obit-1235675336/
 - news | Rolling Stone | 2026-12-13 | Deen Castronovo, Longtime Journey Drummer, Dead at 62 | https://www.rollingstone.com/music/music-news/deen-castronovo-journey-drummer-dead-obituary-1235675345/
 - news | Rolling Stone | 2026-12-14 | Yola Helps Warren Haynes’ 2026 Christmas Jam Hit a New Peak | https://www.rollingstone.com/music/music-features/2026-christmas-jam-recap-yola-1235675436/
+- news | Rolling Stone | 2026-12-14 | Jake Reiner Denies That Rob and Michelle Reiner Argued With His Brother at Conan O’Brien’s Party | https://www.rollingstone.com/tv-movies/tv-movie-news/jake-reiner-rob-michelle-reiner-party-argument-interview-1235675503/
+- news | Rolling Stone | 2026-12-14 | Russell Brand’s Wife Refutes Claim She’s His ‘Mouthpiece’ From Prison: ‘That is Not True’ | https://www.rollingstone.com/tv-movies/tv-movie-news/russell-brand-wife-mouthpiece-from-prison-claim-denial-1235675508/

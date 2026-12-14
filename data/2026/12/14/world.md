@@ -1,4 +1,4 @@
-# world — 2026-12-14 (Tokyo) — 137 items
+# world — 2026-12-14 (Tokyo) — 160 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-13 | Why Japan’s male-only royal succession rules are sparking protests | https://www.aljazeera.com/news/2026/12/13/why-japans-male-only-royal-succession-rules-are-sparking-protests?traffic_source=rss
@@ -61,17 +61,30 @@
 - news | Al Jazeera | 2026-12-14 | Mussolini, Lazio & the legacy of fascism | https://www.aljazeera.com/video/game-theory/2026/12/14/mussolini-lazio-the-legacy-of-fascism?traffic_source=rss
 - news | Al Jazeera | 2026-12-14 | ‘Killing’ of students in farm marks another grim year for Indian Muslims | https://www.aljazeera.com/news/2026/12/14/killing-of-students-in-farm-marks-another-grim-year-for-indian-muslims?traffic_source=rss
 - news | Al Jazeera | 2026-12-14 | World chess champion Sindarov given a grand welcome back in Uzbekistan | https://www.aljazeera.com/video/newsfeed/2026/12/14/world-chess-champion-sindarov-given-a-grand-welcome-back-in-uzbekistan?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Even the dead are not safe from settlers as Palestinian cemeteries attacked | https://www.aljazeera.com/news/2026/12/14/even-the-dead-are-not-safe-from-settlers-as-palestinian-cemeteries-attacked?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Can you guess how oil, gold and the dollar moved in 2026? | https://www.aljazeera.com/news/2026/12/14/can-you-guess-how-oil-gold-and-the-dollar-moved-in-2026?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | US Measles outbreak hits Amish community | https://www.aljazeera.com/video/newsfeed/2026/12/14/us-measles-outbreak-hits-amish-community?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Serbia bolsters security at military facilities following deadly blast | https://www.aljazeera.com/news/2026/12/14/serbia-bolsters-security-at-military-facilities-following-deadly-blast?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’ | https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Aston Martin ends F1 deal with Ondas, US drone maker with links to Israel | https://www.aljazeera.com/sports/2026/12/14/aston-martin-ends-f1-deal-with-ondas-us-drone-maker-with-links-to-israel?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Pro-Hezbollah protesters block roads near Lebanon’s central bank | https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss
+- news | BBC Asia | 2026-12-14 | Scores killed as earthquake strikes mountainous Chinese region | https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-13 | TV actor Lee Majors dies aged 87 | https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-13 | Israel's new foreign minister says suffering of Gazans is 'human tragedy' | https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-13 | A year on from Bondi shooting, a divided Australia looks for hope | https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-13 | Journey drummer Deen Castronovo dies aged 62 | https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-13 | Serbia explosion death toll rises to 14 as thousands still displaced | https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-13 | Should India's bank customers be worried about their money? | https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-14 | Has Zambia's president gone from democratic darling to 'ruthless autocrat'? | https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Canada's former Prime Minister Paul Martin dies aged 88 | https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Burnham will call out Putin if he joins G20 via video | https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Watch: Bondi surf lifesavers reflect on first anniversary of shooting | https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | 39 dead in earthquake in north-west China - state media | https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Trump to host new Israeli PM in Florida next week | https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-14 | Somalia's national airline takes off again after 35 years on the ground | https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-14 | Nigeria ranks world's second-deadliest conflict nation after Ukraine | https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-14 | Race to find survivors as dozens feared trapped in India coal mine | https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-14 | India's biggest airline cancels more than 200 flights after Microsoft outage | https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-13 | Eastern Europe can teach Germany to adapt in times of crisis | https://www.dw.com/en/eastern-europe-can-teach-germany-to-adapt-in-times-of-crisis/a-80204280?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-14 | Organ donation: Why Germany excludes potential donors | https://www.dw.com/en/organ-donation-why-germany-excludes-potential-donors/a-80210147?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-13 | France seeks to give cancan dance a leg up with official heritage recognition | https://www.france24.com/en/culture/20261213-france-seeks-to-give-cancan-dance-a-leg-up-with-recognition-in-cultural-heritage-list
@@ -92,11 +105,17 @@
 - news | France 24 | 2026-12-14 | Live: Iran has targeted US drone communication centre in Kuwait, Guards say | https://www.france24.com/en/middle-east/20261214-live-iran-has-targeted-us-drone-communication-centre-in-kuwait-guards-say
 - news | France 24 | 2026-12-14 | Israel’s new PM Eisenkot announces probe into security failures preceding October 7 attacks | https://www.france24.com/en/middle-east/20261214-israel-eisenkot-probe-inquirysecurity-failures-october-7-attacks-hamas-hostages
 - news | France 24 | 2026-12-14 | UK accuses Russia of June cyberattack on British energy sector | https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector
+- news | France 24 | 2026-12-14 | Thousands of users report disruptions to Instagram, WhatsApp and other Meta platforms | https://www.france24.com/en/americas/20261214-thousands-of-users-report-disruptions-to-instagram-whatsapp-and-other-meta-platforms
+- news | France 24 | 2026-12-14 | French PM faces raft of new no-confidence votes as he desperately tries to force through budget | https://www.france24.com/en/france/20261214-french-pm-faces-raft-of-new-no-confidence-votes-as-he-desperately-tries-to-force-through-budget
 - news | NPR World | 2026-12-13 | Explosions and bombs in Rome stoke fear of criminal turf war in Italy's capital | https://www.npr.org/2026/12/13/nx-s1-6070533/explosions-and-bombs-in-rome-stoke-fear-of-criminal-turf-war-in-italys-capital
 - news | NPR World | 2026-12-13 | The era of globalism is over, says the Trump administration ahead of G20 summit | https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit
 - news | NPR World | 2026-12-13 | A return to Haiti's Hotel Oloffson | https://www.npr.org/2026/12/13/nx-s1-6069754-e1/a-return-to-haitis-hotel-oloffson
 - news | NPR World | 2026-12-13 | After 8 days on the lam in an Indian forest, an escaped tiger has been captured | https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india
 - news | NPR World | 2026-12-14 | Earthquake in China kills at least 61 as rescuers search in freezing temperatures | https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china
+- news | NPR World | 2026-12-14 | Trump to host G20 global summit in Doral | https://www.npr.org/2026/12/14/nx-s1-6073806/trump-to-host-g20-global-summit-in-doral
+- news | NPR World | 2026-12-14 | Former chief economist on key issues at the G20 summit | https://www.npr.org/2026/12/14/nx-s1-6073173/former-chief-economist-on-key-issues-at-the-g20-summit
+- news | NPR World | 2026-12-14 | Trump to meet Israel's Prime Minister Gadi Eisenkot | https://www.npr.org/2026/12/14/nx-s1-6075965/trump-to-meet-israels-prime-minister-gadi-eisenkot
+- news | NPR World | 2026-12-14 | Palestinian human rights lawyer discusses Israel's new government | https://www.npr.org/2026/12/14/nx-s1-6074590/palestinian-human-rights-lawyer-discusses-israels-new-government
 - news | New York Times World | 2026-12-13 | An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search | https://www.nytimes.com/2026/12/13/world/asia/india-escaped-tiger-captured-tamil-nadu.html
 - news | New York Times World | 2026-12-13 | Serbian Factory Blasts Fit a Pattern of Mayhem | https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html
 - news | New York Times World | 2026-12-13 | A Chance for a U.S.-Israel Reset | https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html
@@ -105,6 +124,7 @@
 - news | New York Times World | 2026-12-14 | Russia Aims to Intensify Sabotage Attacks on Europe, U.K. Defense Chief To Warn | https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html
 - news | New York Times World | 2026-12-14 | Paul Martin, Canadian Prime Minister in the 2000s, Dies at 88 | https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html
 - news | New York Times World | 2026-12-14 | Earthquake Kills Dozens in Northwest China | https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html
+- news | New York Times World | 2026-12-14 | China’s Leader Tells Europe the Answer to Trade Tensions Is More Trade | https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html
 - news | The Guardian World | 2026-12-13 | Bank of England expected to raise interest rates for second month in row | https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row
 - news | The Guardian World | 2026-12-13 | Stop UK democracy becoming ‘arms race between billionaires’, NGOs tell Burnham | https://www.theguardian.com/politics/2026/dec/13/stop-uk-democracy-arms-race-between-billionaires-andy-burnham-elections-bill
 - news | The Guardian World | 2026-12-13 | BBC chief suggests he does not support household levy through council tax | https://www.theguardian.com/media/2026/dec/13/bbc-chief-matt-brittin-does-not-support-licence-fee-council-tax-levy
@@ -136,5 +156,8 @@
 - news | The Guardian World | 2026-12-14 | Group of MPs urge Mahmood to review Prince Harry security arrangements | https://www.theguardian.com/uk-news/2026/dec/14/prince-harry-security-mps-shabana-mahmood
 - news | The Guardian World | 2026-12-14 | Meta users ‘having trouble’ accessing Instagram, Facebook and WhatsApp across the world | https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia
 - news | The Guardian World | 2026-12-14 | UK accuses Russia of launching major cyber-attack on energy sector | https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector
+- news | The Guardian World | 2026-12-14 | BP announces $3.6bn deal to exit North Sea after more than 60 years | https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy
+- news | The Guardian World | 2026-12-14 | EU meets to discuss Russian sanctions as Kallas says Zelenskyy should be at G20 – Europe live | https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates
+- news | The Guardian World | 2026-12-14 | Britain won’t be ready for war by 2030, parliamentarians warn – UK politics live | https://www.theguardian.com/politics/live/2026/dec/14/defense-report-nato-russia-cyber-attack-g20-burnham-labour-conservatives-latest-news-updates
 - official | UN News | 2026-12-12 | ‘More than a seat at the table’: Young people push for influence at first UN Youth Townhall | https://news.un.org/feed/view/en/story/2026/12/1168994
 - official | UN News | 2026-12-13 | Treating malnutrition, one child at a time in central Haiti | https://news.un.org/feed/view/en/story/2026/12/1168986

@@ -1,10 +1,16 @@
-# health — 2026-12-14 (Tokyo) — 34 items
+# health — 2026-12-14 (Tokyo) — 43 items
 # kind | source | published | title | link
 
 - news | Medical Xpress | 2026-12-13 | Superagers: The remarkable brains of people who stay mentally sharp into old age | https://medicalxpress.com/news/2026-12-superagers-remarkable-brains-people-stay.html
 - news | Medical Xpress | 2026-12-13 | Healthy diet, even with certain ultra-processed foods, linked to lower risk of heart disease | https://medicalxpress.com/news/2026-12-healthy-diet-ultra-foods-linked.html
 - news | Medical Xpress | 2026-12-14 | Mom's gut health and biology during pregnancy help predict child's eczema risk | https://medicalxpress.com/news/2026-12-mom-gut-health-biology-pregnancy.html
+- news | Medical Xpress | 2026-12-14 | Increased risk of atrial fibrillation with cumulative use of some common drugs | https://medicalxpress.com/news/2026-12-atrial-fibrillation-cumulative-common-drugs.html
+- news | Medical Xpress | 2026-12-14 | New study identifies distinct factors underlying suicide among construction and extraction workers | https://medicalxpress.com/news/2026-12-distinct-factors-underlying-suicide-workers.html
+- news | Medical Xpress | 2026-12-14 | Peru declares 90-day health emergency over dengue | https://medicalxpress.com/news/2026-12-peru-declares-day-health-emergency.html
 - news | STAT News | 2026-12-13 | STAT+: ASH highlights: Incyte’s ‘989 shows promise, fecal transplants surprise, and Francis Collins speaks | https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding/?utm_campaign=rss
+- news | STAT News | 2026-12-14 | Opinion: Invivyd CEO: The measles discussion-to-innovation ratio is all wrong | https://www.statnews.com/2026/12/14/measles-vaccine-alternatives-monoclonal-antibodies-invivyd-oped/?utm_campaign=rss
+- news | STAT News | 2026-12-14 | A teen’s heart stopped after years of drinking Monster. The company fought the family’s lawsuit with studies it sponsored | https://www.statnews.com/2026/12/14/monster-energy-drink-injury-lawsuit-funded-studies/?utm_campaign=rss
+- news | STAT News | 2026-12-14 | AI could make the biggest impact at safety-net hospitals. Can they implement it safely? | https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/?utm_campaign=rss
 - preprint | medRxiv (all) | 2026-12-13 | Investigating the capabilities of the EyeBOX eye-tracking device for the diagnosis of concussion and mild traumatic brain injury in the return-to-play period: a prospective cohort study protocol in NCAA Division I collegiate athletes | https://www.medrxiv.org/content/10.64898/2026.12.10.26370198v1?rss=1
 - preprint | medRxiv (all) | 2026-12-13 | Results of an open-label, single-arm, phase I study evaluating the safety, tolerability, and pharmacokinetics of topical TCP-25 in patients with hard-to-heal leg ulcers | https://www.medrxiv.org/content/10.64898/2026.12.11.26370231v1?rss=1
 - preprint | medRxiv (all) | 2026-12-13 | Myocardial inflammatory signatures in HFpEF: cross-cohort consistency and Mendelian randomization evidence | https://www.medrxiv.org/content/10.64898/2026.12.11.26370211v1?rss=1
@@ -35,3 +41,6 @@
 - preprint | medRxiv (all) | 2026-12-13 | Deep learning of multi-year routine clinical data identifies five lupus disease clusters with distinct clinical, serological, and cellular profiles | https://www.medrxiv.org/content/10.64898/2026.12.09.26370091v1?rss=1
 - preprint | medRxiv (all) | 2026-12-13 | Laboratory Pathway Attrition Between NAAT-Based Tuberculosis Detection and First-Line Line Probe Assay Testing: A Retrospective Analysis | https://www.medrxiv.org/content/10.64898/2026.12.10.26370190v1?rss=1
 - preprint | medRxiv (all) | 2026-12-13 | The architecture of plasma proteomic information about future disease | https://www.medrxiv.org/content/10.64898/2026.12.10.26370161v1?rss=1
+- preprint | medRxiv (all) | 2026-12-13 | Saturated and Polyunsaturated Fatty-Acid Dysregulation in Adolescent Major Depressive Disorder: A Systems-Biology Investigation | https://www.medrxiv.org/content/10.64898/2026.12.10.26370177v1?rss=1
+- preprint | medRxiv (all) | 2026-12-13 | Sampling strategies for observational studies using big data: An empirical evaluation of COVID-19 vaccination research in the NHS England Secure Data Environment | https://www.medrxiv.org/content/10.64898/2026.12.11.26370238v1?rss=1
+- preprint | medRxiv (all) | 2026-12-13 | Childhood Dental Caries and Oral Health Behaviors in a Conflict-Affected Setting: A Cross-Sectional Study Among Children Aged 5-7 Years in Damascus, Syria | https://www.medrxiv.org/content/10.64898/2026.12.10.26370194v1?rss=1
