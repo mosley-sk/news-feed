@@ -1,7 +1,8 @@
-# japan — 2026-12-14 (Tokyo) — 31 items
+# japan — 2026-12-14 (Tokyo) — 41 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-12-13 | Tankan (Dec.): Summary and Outline | http://www.boj.or.jp/en/statistics/tk/tankan12a.htm
+- official | Bank of Japan | 2026-12-14 | Bank of Japan Accounts (December 10) | http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm
 - news | Japan Today | 2026-12-13 | Pug wear | https://japantoday.com/category/picture-of-the-day/pug-wear
 - news | Japan Today | 2026-12-13 | Zelenskyy warns partners against welcoming Russia back as Trump presses him to 'make a deal' | https://japantoday.com/category/world/zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-%27make-a-deal%27
 - news | Japan Today | 2026-12-13 | Judge blocks Trump’s DC golf course redo in latest setback for president’s Washington revamp | https://japantoday.com/category/world/judge-blocks-trump%E2%80%99s-dc-golf-course-redo-in-latest-setback-for-the-president%E2%80%99s-washington-revamp
@@ -32,3 +33,12 @@
 - news | Nikkei Asia |  | SoftBank's surging credit risks put its AI bet under scrutiny | https://asia.nikkei.com/business/markets/trading-asia/softbank-s-surging-credit-risks-put-its-ai-bet-under-scrutiny
 - news | Nikkei Asia |  | Japan manufacturers' business confidence rises for 7th quarter in row | https://asia.nikkei.com/economy/bank-of-japan/japan-manufacturers-business-confidence-rises-for-7th-quarter-in-row
 - news | Nikkei Asia |  | Indonesian businesses go downmarket as middle class shrinks | https://asia.nikkei.com/business/business-trends/indonesian-businesses-go-downmarket-as-middle-class-shrinks
+- news | Nikkei Asia |  | Top German arms maker Rheinmetall eyes Japan as export hub: CEO | https://asia.nikkei.com/editor-s-picks/interview/top-german-arms-maker-rheinmetall-eyes-japan-as-export-hub-ceo
+- news | Nikkei Asia |  | Japan manufacturers' business confidence hits highest level since 1991 | https://asia.nikkei.com/economy/bank-of-japan/japan-manufacturers-business-confidence-hits-highest-level-since-1991
+- news | The Japan Times | 2026-12-13 | Trump’s hopes for a G20 spectacle fade with global power players absent | https://www.japantimes.co.jp/news/2026/12/14/world/politics/trump-g20-global-players-absent/
+- news | The Japan Times | 2026-12-14 | Manchester United coach urges players to keep faith as relegation fears grow | https://www.japantimes.co.jp/sports/2026/12/14/soccer/manchester-united-relegation-fears/
+- news | The Japan Times | 2026-12-14 | Bodies of crew members likely still inside small plane after crash off Ehime Prefecture | https://www.japantimes.co.jp/news/2026/12/14/japan/missing-plane-wing-ehime/
+- news | The Japan Times | 2026-12-14 | Netanyahu vows to fight on as rightwing protest rocks Tel Aviv | https://www.japantimes.co.jp/news/2026/12/14/world/politics/netanyahu-rightwing-protest-tel-aviv/
+- news | The Japan Times | 2026-12-14 | A year on from Bondi shootings, Australia vows to ‘stamp out’ antisemitism | https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/australia-antisemitism-bondi-shootings/
+- news | The Japan Times | 2026-12-14 | ANA units halt member, other services over cyberattack attempts | https://www.japantimes.co.jp/business/2026/12/14/ana-services-halt-cyberattack-attempts/
+- news | The Japan Times | 2026-12-14 | Serbia’s vulnerability exposed after deadly blast at TNT-maker | https://www.japantimes.co.jp/news/2026/12/14/world/serbia-vulnerability-blast-tnt-maker/

@@ -1,6 +1,7 @@
-# tech — 2026-12-14 (Tokyo) — 30 items
+# tech — 2026-12-14 (Tokyo) — 35 items
 # kind | source | published | title | link
 
+- news | Hacker News (200+ points) | 2026-12-10 | The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth | https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth
 - news | Hacker News (200+ points) | 2026-12-12 | AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors | https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/
 - news | Hacker News (200+ points) | 2026-12-13 | Disappearing White Christmas | https://www.adriankrebs.ch/blog/white-christmas/
 - news | Hacker News (200+ points) | 2026-12-13 | Engineered fabric cools skin by up to 12°C in extreme heat | https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat
@@ -11,6 +12,7 @@
 - news | Hacker News (200+ points) | 2026-12-13 | AI is writing the equivalent of the public internet every 15 days | https://www.sid.ai/research/llm-output-vs-human-text
 - news | Hacker News (200+ points) | 2026-12-13 | Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release | https://gravitylinux.org/blog/m4-release/
 - blog | Simon Willison | 2026-12-13 | GPT-6.3 Astra is a beast at video creation and 3D modeling | https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
+- blog | Simon Willison | 2026-12-13 | shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) | https://simonwillison.net/2026/Dec/13/shot-scraper-video/
 - news | TechCrunch | 2026-12-13 | Researchers found that video games like Tetris can hinder AI cyberattacks | https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/
 - news | TechCrunch | 2026-12-13 | There’s more to the AI viking slop that’s circulating the internet | https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/
 - news | TechCrunch | 2026-12-13 | TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off | https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/
@@ -25,7 +27,10 @@
 - news | Techmeme | 2026-12-13 | C4ADS, a DC nonprofit that aided NYT's Megaspeed reporting, calls the story "the tip of the iceberg" and flags Foxconn-linked chip transshipment intermediaries (Connie Loizos/TechCrunch) | https://www.techmeme.com/261213/p18#a261213p18
 - news | Techmeme | 2026-12-13 | Sources: Samsung is considering a ~$226M investment in South Korean AI chip startup Rebellions via its US subsidiary, expected to lift its valuation to ~$3.8B (Kang Yoon-seung/Yonhap News Agency) | https://www.techmeme.com/261213/p19#a261213p19
 - news | Techmeme | 2026-12-13 | OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with Lean-verified proofs (Truman Dickerson/Business Insider) | https://www.techmeme.com/261213/p20#a261213p20
+- news | Techmeme | 2026-12-14 | Analysis: Tencent and Alibaba models carry fingerprints of Blackwell GPUs, bringing the total to six Chinese AI labs; Alibaba logs point to Ulanqab and Shanghai (Will DePue/Unemployment Labs) | https://www.techmeme.com/261213/p21#a261213p21
+- news | Techmeme | 2026-12-14 | An Azure Storage failure hits 30+ of its regions; Microsoft says a recent change may be to blame, and that it "found no evidence of a cybersecurity event" (Simon Sharwood/The Register) | https://www.techmeme.com/261213/p22#a261213p22
 - news | The Register | 2026-12-13 | Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services | https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267
+- news | The Register | 2026-12-14 | Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks | https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291
 - news | The Verge | 2026-12-13 | Boox’s Picco takes the tiny e-reader crown | https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on
 - news | The Verge | 2026-12-13 | Sega wants players to vote on what franchise to bring back in 2027 | https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027
 - news | The Verge | 2026-12-13 | My favorite albums of 2026 | https://www.theverge.com/entertainment/1055235/best-albums-of-2026

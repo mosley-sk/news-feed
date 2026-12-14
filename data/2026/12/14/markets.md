@@ -1,4 +1,4 @@
-# markets — 2026-12-14 (Tokyo) — 15 items
+# markets — 2026-12-14 (Tokyo) — 19 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-13 | Goldman Sachs says buy these stocks ahead of 2027 | https://www.cnbc.com/2026/12/13/goldman-sachs-stocks-to-buy-into-2027.html
@@ -16,3 +16,7 @@
 - news | WSJ Markets | 2026-12-13 | Hit By Harsh Winds in Crypto and Politics, Trumps Pivot to Hot New Market | https://www.wsj.com/finance/hit-by-harsh-winds-in-crypto-and-politics-trumps-pivot-to-hot-new-market-78d2393b?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-13 | Opinion | Work Gives More Than Charity | https://www.wsj.com/opinion/work-gives-more-than-charity-d8b399e2?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-13 | Oil Futures Edge Higher on Likely Technical Recovery | https://www.wsj.com/finance/commodities-futures/oil-futures-edge-higher-on-likely-technical-recovery-a4a2f82e?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-14 | Nikkei Rises 2.0%; Tech Stocks Advance | https://www.wsj.com/finance/stocks/nikkei-rises-2-0-tech-stocks-advance-843d0509?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-14 | The G-20 Is Pumping Up the Newest U.S. Epicenter for Wealth and Power | https://www.wsj.com/economy/the-g-20-is-pumping-up-the-newest-u-s-epicenter-for-wealth-and-power-41dc7041?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-14 | Gold Ticks Up as Markets Weigh Rate Headwinds Against Haven Flows | https://www.wsj.com/finance/commodities-futures/gold-ticks-up-as-markets-weigh-rate-headwinds-against-haven-flows-87fb8df1?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-14 | Yen Consolidates, But May Strengthen Amid Forex Intervention Risks | https://www.wsj.com/finance/currencies/yen-consolidates-but-may-strengthen-amid-forex-intervention-risks-a5609219?mod=rss_markets_main

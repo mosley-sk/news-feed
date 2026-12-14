@@ -1,4 +1,4 @@
-# world — 2026-12-14 (Tokyo) — 70 items
+# world — 2026-12-14 (Tokyo) — 86 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-13 | Why Japan’s male-only royal succession rules are sparking protests | https://www.aljazeera.com/news/2026/12/13/why-japans-male-only-royal-succession-rules-are-sparking-protests?traffic_source=rss
@@ -33,6 +33,15 @@
 - news | Al Jazeera | 2026-12-13 | Somalia relaunches its national airline after a 35-year hiatus | https://www.aljazeera.com/video/newsfeed/2026/12/13/somalia-relaunches-its-national-airline-after-a-35-year-hiatus?traffic_source=rss
 - news | Al Jazeera | 2026-12-13 | Indonesia military helicopter crash kills six soldiers, injures another | https://www.aljazeera.com/news/2026/12/13/indonesia-military-helicopter-crash-kills-six-soldiers-injures-another?traffic_source=rss
 - news | Al Jazeera | 2026-12-13 | Why is Lula meeting Xi, Carney and Sheinbaum at Trump’s G20? | https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20?traffic_source=rss
+- news | Al Jazeera | 2026-12-13 | 7 year old boy recounts 73 days in ICE detention | https://www.aljazeera.com/video/newsfeed/2026/12/13/7-year-old-boy-recounts-73-days-in-ice-detention?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Iran war live: Araghchi says Tehran will never surrender to US pressure | https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Fears of an AI bubble have waned, but not gone away, as 2027 nears | https://www.aljazeera.com/economy/2026/12/14/fears-of-an-ai-bubble-have-waned-but-not-gone-away-as-2027-nears?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week | https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Satellite images show devastation of Serbia blast | https://www.aljazeera.com/video/newsfeed/2026/12/14/satellite-images-show-devastation-of-serbia-blast?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Australia remembers Bondi Beach mass shooting a year after tragedy | https://www.aljazeera.com/news/2026/12/14/australia-remembers-bondi-beach-mass-shooting-a-year-after-tragedy?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Democrats announce Philadelphia as pick for 2028 presidential convention | https://www.aljazeera.com/news/2026/12/14/democrats-announce-philadelphia-as-pick-for-2028-presidential-convention?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Former Canadian Prime Minister and G20 pioneer Paul Martin dies at 88 | https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Elephant deaths raise alarm over Kenya’s shrinking wildlife habitats | https://www.aljazeera.com/news/2026/12/14/elephant-deaths-raise-alarm-over-kenyas-shrinking-wildlife-habitats?traffic_source=rss
 - news | BBC World | 2026-12-13 | TV actor Lee Majors dies aged 87 | https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-13 | A year on from Bondi shooting, a divided Australia looks for hope | https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-13 | Journey drummer Deen Castronovo dies aged 62 | https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss
@@ -49,6 +58,9 @@
 - news | France 24 | 2026-12-13 | About 40 Indian miners trapped after explosion in coal mine | https://www.france24.com/en/asia-pacific/20261213-about-40-indian-miners-trapped-after-explosion-in-coal-mine
 - news | France 24 | 2026-12-13 | Israel's Eisenkot expected to meet Trump in Florida later this month | https://www.france24.com/en/middle-east/20261213-israel-s-eisenkot-expected-to-meet-trump-in-florida-later-this-month
 - news | France 24 | 2026-12-13 | Australia vows to ‘stamp out’ antisemitism a year after deadly Bondi Beach shooting | https://www.france24.com/en/asia-pacific/20261213-australia-antisemitism-deadly-bondi-beach-shooting
+- news | France 24 | 2026-12-14 | Trump urges ‘respect’ for Putin as UK vows to confront Russian leader at G20 | https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20
+- news | France 24 | 2026-12-14 | Democratic socialist Nithya Raman sworn in as Los Angeles mayor | https://www.france24.com/en/americas/20261214-democratic-socialist-nithya-raman-los-angeles-mayor
+- news | France 24 | 2026-12-14 | EU leaders press Xi for ‘tangible and lasting’ trade results ahead of G20 summit | https://www.france24.com/en/americas/20261214-eu-xi-trade-g20-summit
 - news | NPR World | 2026-12-13 | Explosions and bombs in Rome stoke fear of criminal turf war in Italy's capital | https://www.npr.org/2026/12/13/nx-s1-6070533/explosions-and-bombs-in-rome-stoke-fear-of-criminal-turf-war-in-italys-capital
 - news | NPR World | 2026-12-13 | The era of globalism is over, says the Trump administration ahead of G20 summit | https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit
 - news | NPR World | 2026-12-13 | A return to Haiti's Hotel Oloffson | https://www.npr.org/2026/12/13/nx-s1-6069754-e1/a-return-to-haitis-hotel-oloffson
@@ -58,6 +70,8 @@
 - news | New York Times World | 2026-12-13 | A Chance for a U.S.-Israel Reset | https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html
 - news | New York Times World | 2026-12-13 | Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up | https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html
 - news | New York Times World | 2026-12-13 | Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi | https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html
+- news | New York Times World | 2026-12-14 | Russia Aims to Intensify Sabotage Attacks on Europe, U.K. Defense Chief To Warn | https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html
+- news | New York Times World | 2026-12-14 | Paul Martin, Canadian Prime Minister in the 2000s, Dies at 88 | https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html
 - news | The Guardian World | 2026-12-13 | Bank of England expected to raise interest rates for second month in row | https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row
 - news | The Guardian World | 2026-12-13 | Stop UK democracy becoming ‘arms race between billionaires’, NGOs tell Burnham | https://www.theguardian.com/politics/2026/dec/13/stop-uk-democracy-arms-race-between-billionaires-andy-burnham-elections-bill
 - news | The Guardian World | 2026-12-13 | BBC chief suggests he does not support household levy through council tax | https://www.theguardian.com/media/2026/dec/13/bbc-chief-matt-brittin-does-not-support-licence-fee-council-tax-levy
@@ -69,5 +83,7 @@
 - news | The Guardian World | 2026-12-13 | Andy Burnham rules out possibility of Netflix ‘top-up’ tax to fund BBC | https://www.theguardian.com/media/2026/dec/13/andy-burnham-rules-out-possibility-of-netflix-top-up-tax-to-fund-bbc
 - news | The Guardian World | 2026-12-13 | Burnham rules out Scottish-style model for English social care system | https://www.theguardian.com/society/2026/dec/13/burnham-rules-out-scottish-style-model-for-english-social-care-system
 - news | The Guardian World | 2026-12-14 | Woolworths suffers $180m hit after cyber-attack as supermarket warns of further losses | https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses
+- news | The Guardian World | 2026-12-14 | Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88 | https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88
+- news | The Guardian World | 2026-12-14 | Nacc finds ‘serious corrupt conduct’ after federal agency head gave $77,000 contract to friend | https://www.theguardian.com/australia-news/2026/dec/14/nacc-corruption-aged-care-head-gave-77000-dollar-contract-to-friend-ntwnfb
 - official | UN News | 2026-12-12 | ‘More than a seat at the table’: Young people push for influence at first UN Youth Townhall | https://news.un.org/feed/view/en/story/2026/12/1168994
 - official | UN News | 2026-12-13 | Treating malnutrition, one child at a time in central Haiti | https://news.un.org/feed/view/en/story/2026/12/1168986
