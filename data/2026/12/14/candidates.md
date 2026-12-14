@@ -1,11 +1,11 @@
 # Candidates — 2026-12-14 (Tokyo) — last 24h
-# 628 items collected, 619 after mutes, 535 distinct stories; top stories per section below.
+# 695 items collected, 687 after mutes, 597 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
 ## world (166 stories)
-- 6.0 | news | 3 sources: The Guardian World; Japan Today; France 24 | 2026-12-13 | Burnham hopes to confront Putin over Ukraine at G20 summit | https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit
+- 7.5 | news | 4 sources: The Guardian World; Japan Today; France 24; BBC World | 2026-12-13 | Burnham hopes to confront Putin over Ukraine at G20 summit | https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit
   > UK prime minister says he wants to ‘stay in the room’ and call for a ceasefire when Russian leader joins by video link Andy Burnham has said he will face down Vladimir Putin at his proposed video link appearance at the G20 summit, saying he intended not to leave the room but to confront him about the scale of the death toll in Ukraine. The prime minister said he hoped to speak directly to the…
   also: https://japantoday.com/category/world/uk%27s-burnham-vows-to-call-out-putin-over-ukraine-at-g20 https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20
 - 5.5 | news | 4 sources: BBC World; Japan Today; New York Times World; Al Jazeera | 2026-12-13 | Serbia tightens security as death toll from blasts rises to 14 | https://japantoday.com/category/world/serbia-tightens-security-as-death-toll-from-blasts-rises-to-14
@@ -32,32 +32,30 @@
   > If held under 'standard directions', hearing can last no more than five days with a decision coming within 30 days.
 - 3.0 | news | 1 sources: New York Times World | 2026-12-13 | Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi | https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html
   > Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.
-- 2.5 | news | 2 sources: New York Times World; Al Jazeera | 2026-12-13 | An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search | https://www.nytimes.com/2026/12/13/world/asia/india-escaped-tiger-captured-tamil-nadu.html
-  > The animal, which also escaped from its zoo enclosure earlier this year, evaded a sprawling search operation that involved drones, elephants and dogs.
-  also: https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search?traffic_source=rss https://www.aljazeera.com/video/newsfeed/2026/12/13/escaped-tiger-captured-after-eight-day-hunt-in-india?traffic_source=rss
+- 3.0 | news | 1 sources: BBC World | 2026-12-14 | 39 dead in earthquake in north-west China - state media | https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss
+  > Dozens more are injured after a 5.8 magnitude earthquake struck Gansu province in China's north-west.
 
-## japan (71 stories)
+## japan (75 stories)
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-14 | Bank of Japan Accounts (December 10) | http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm
 - 4.0 | news | 1 sources: Japan Today | 2026-12-13 | Christmas spending budget in Japan up 9.9% as consumers celebrate at home | https://japantoday.com/category/business/christmas-spending-budget-in-japan-up-9.9-as-consumers-celebrate-at-home
   > The average budget for Christmas spending in Japan this year is 18,050 yen, up 9.9 percent from the previous year, with consumers opting to enjoy the holiday at…
-- 4.0 | news | 1 sources: Nikkei Asia |  | BOJ and Japan banks race to catch up on tokenized deposits | https://asia.nikkei.com/business/finance/boj-and-japan-banks-race-to-catch-up-on-tokenized-deposits
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-13 | Booking.com travelers generate 6.5 trillion yen in Japan economic output | https://www.japantimes.co.jp/business/2026/12/13/companies/booking-travelers-japan-economic-output/
   > The spending supported 454,000 jobs in the tourism, food service and related industries, including suppliers, the report also estimated.
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-13 | The women who built Japan’s economy now struggle to get by | https://www.japantimes.co.jp/business/2026/12/13/economy/women-japan-economy-struggle/
   > Though the wage gap has narrowed in recent years, Japan has the widest gender pension gap in the developed world.
+- 3.0 | news | 1 sources: The Japan Times | 2026-12-14 | U.S. won’t bow to China threats over chip curbs, trade chief says | https://www.japantimes.co.jp/business/2026/12/14/tech/us-trade-chief-china-chip-curbs/
+  > U.S. President Donald Trump’s top trade official has brushed off the threat of Chinese retaliation against tougher American chip export controls, insisting the U.S. won’t sacrifice national security even as it seeks to stabilize relations with Beijing.
+- 3.0 | news | 1 sources: The Japan Times | 2026-12-14 | Australia cyberattacks leave store shelves bare and expose patient details | https://www.japantimes.co.jp/business/2026/12/14/tech/australia-cyberassault-origin-hack-leaks/
+  > The assaults came as Prime Minister Anthony Albanese met heads of OpenAI, Anthropic and Google in the U.S. to seek support against the cyberattacks.
+- 3.0 | news | 1 sources: The Japan Times | 2026-12-14 | What to expect from this week’s G20 summit | https://www.japantimes.co.jp/news/2026/12/14/world/politics/what-to-expect-g20-summit/
+  > The meetings will unfold against an unsettled geopolitical backdrop, from wars in Ukraine and Iran to the widening scandal involving Nvidia.
 - 3.0 | news | 1 sources: Nikkei Asia |  | Pakistan seeks Africa-style zero-tariff with China; experts skeptical | https://asia.nikkei.com/politics/international-relations/pakistan-seeks-africa-style-zero-tariff-with-china-experts-skeptical
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-13 | Hokusai’s “Great Wave” sells for 2.7 million euros at Paris auction | https://www.japantimes.co.jp/news/2026/12/13/japan/hokusai-paris-auction/
   > Hokusai's bold compositions and vivid colors are said to have influenced world-renowned artists such as Vincent van Gogh and Claude Monet.
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-13 | Alice ‘Boss Huang’ ran a Megaspeed-linked Chinese firm for months after her official departure. It didn’t end well. | https://www.japantimes.co.jp/business/2026/12/13/tech/alice-huang-megaspeed-linked-chinese-firm/
   > Alice Huang, the Chinese businesswoman at the center of the sprawling Nvidia scandal, left her executive job at cloud-computing firm Megaspeed in August of…
-- 2.5 | news | 2 sources: Japan Today; CNBC Top News | 2026-12-13 | Iran says mines hit five tankers in Strait of Hormuz; U.S. denies any ships hit | https://japantoday.com/category/world/iran-says-mines-hit-five-tankers-in-strait-of-hormuz-us-denies-any-ships-hit
-  > Five tankers have struck naval mines and caught fire in the ‌Strait of Hormuz since the early hours of Sunday, Iran's Revolutionary Guards navy said in two…
-  also: https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html
-- 2.5 | news | 2 sources: Japan Today; NPR World | 2026-12-13 | New law bans Japanese princess from becoming empress, prompting protests | https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress
-  > Admirers of Japan's beloved Princess Aiko have long hoped to see the only daughter of Emperor Naruhito and Empress Masako become empress someday. But a new law…
-  also: https://japantoday.com/category/national/new-law-bans-japanese-princess-from-becoming-empress.-her-fans-are-taking-to-the-streets-to-protest
 
-## markets (33 stories)
+## markets (34 stories)
 - 6.0 | news | 1 sources: WSJ Markets | 2026-12-14 | Yen Consolidates, But May Strengthen Amid Forex Intervention Risks | https://www.wsj.com/finance/currencies/yen-consolidates-but-may-strengthen-amid-forex-intervention-risks-a5609219?mod=rss_markets_main
   > The yen consolidated against other G-10 and Asian currencies in early trade.
 - 4.0 | news | 1 sources: CNBC Top News | 2026-12-12 | Vance tells Fortune 100 CEOs that Trump 'won the argument' on immigration | https://www.cnbc.com/2026/12/12/trump-vance-g20-leaders-summit.html
@@ -79,10 +77,7 @@
 - 3.0 | news | 1 sources: WSJ Markets | 2026-12-14 | Gold Ticks Up as Markets Weigh Rate Headwinds Against Haven Flows | https://www.wsj.com/finance/commodities-futures/gold-ticks-up-as-markets-weigh-rate-headwinds-against-haven-flows-87fb8df1?mod=rss_markets_main
   > Gold edged higher in Asia as the recent pullback in oil offered some tentative relief, tempering inflation concerns while softening the dollar and yields.
 
-## tech (65 stories)
-- 6.0 | blog | 1 sources: Simon Willison | 2026-12-12 | datasette-auth-atproto 0.1 | https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/
-  > Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to…
-  also: https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/
+## tech (67 stories)
 - 3.0 | news | 1 sources: Techmeme | 2026-12-13 | Researchers: planting "game lures" like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack objectives by 21% across seven models (Bill Toulas/BleepingComputer) | https://www.techmeme.com/261213/p14#a261213p14
   > Bill Toulas / BleepingComputer : Researchers: planting “game lures” like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack objectives by 21% across seven models — AI agents conducting security assessments of an AWS environment got sidetracked by video games …
 - 3.0 | news | 1 sources: Techmeme | 2026-12-13 | Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules (Financial Times) | https://www.techmeme.com/261213/p16#a261213p16
@@ -104,36 +99,41 @@
   > It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3…
 - 3.0 | blog | 1 sources: Simon Willison | 2026-12-13 | shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) | https://simonwillison.net/2026/Dec/13/shot-scraper-video/
   > shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my…
-- 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-12 | I found re-used images in Alzheimer's papers | https://science.caseyhandmer.com/alzheimers/
-  > Article URL: https://science.caseyhandmer.com/alzheimers/ Comments URL: https://news.ycombinator.com/item?id=50870018 Points: 285 # Comments: 125
 - 3.0 | news | 1 sources: Techmeme | 2026-12-13 | Anthropic asked 490K people what they wanted from AI: globally, the top desire was for safer AI, but in lower-income countries it was better access (Anthropic) | https://www.techmeme.com/261212/p21#a261212p21
   > Anthropic : Anthropic asked 490K people what they wanted from AI: globally, the top desire was for safer AI, but in lower-income countries it was better access…
 - 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-12 | OpenAI's proof of the Extended Riemann Hypothesis passes lean checks | https://math.mit.edu/~drew/erh/
   > Article URL: https://math.mit.edu/~drew/erh/ Comments URL: https://news.ycombinator.com/item?id=50870672 Points: 219 # Comments: 130
+- 3.0 | news | 1 sources: Techmeme | 2026-12-13 | Leaked documents show Moscow-based fintech A7, which ran a Kremlin-backed money laundering network, moved $10B+ worth of USDT in the six months to August 2025 (Financial Times) | https://www.techmeme.com/261213/p2#a261213p2
+  > Financial Times : Leaked documents show Moscow-based fintech A7, which ran a Kremlin-backed money laundering network, moved $10B+ worth of USDT in the six…
+- 3.0 | news | 1 sources: Techmeme | 2026-12-13 | A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100% (Financial Times) | https://www.techmeme.com/261213/p11#a261213p11
+  > Financial Times : A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers,…
 
-## science (33 stories)
+## science (39 stories)
 - 5.5 | journal | 1 sources: Nature Communications | 2026-12-13 | Scalable quantum sensing with robust multiparticle plasmonic systems | https://www.nature.com/articles/s41467-026-79931-6
   > Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-79931-6 The authors show that quantum signals in plasmonic surface waves reveal hydrogen undetectable by classical sensing, enabling detection over 100 times faster despite noise and loss, establishing a scalable platform for multiparticle plasmonic sensing.
+- 4.5 | news | 2 sources: Phys.org; ScienceDaily top science | 2026-12-13 | NASA's Roman captures oddball stars blinking in Large Magellanic Cloud | https://phys.org/news/2026-12-nasa-roman-captures-oddball-stars.html
+  > More than 10 million tangerine stars light up the night like so many fireflies in a new image from NASA's Nancy Grace Roman Space Telescope. It centers on the "bar" of stars offset from the middle of the Large Magellanic Cloud, or LMC—a dwarf galaxy caught in orbit around our Milky Way galaxy. Roman's LMC observation, seen for the first time Monday in a new image, showcases how the mission will…
+  also: https://phys.org/news/2026-12-images-nasa-roman-telescope-distant.html https://www.sciencedaily.com/releases/2026/12/261212012810.htm
 - 4.5 | journal | 1 sources: Nature Communications | 2026-12-13 | Adult restoration of Shank2 rescues sociability via synaptic phosphoproteomic remodeling and posterior parietal network recovery | https://www.nature.com/articles/s41467-026-79715-y
   > Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-79715-y Yeo et al. show that restoring the autism-linked gene Shank2 in adult male mice rescues social behavior, accompanied by recovery of synaptic protein phosphorylation and brain-wide functional connectivity.
 - 4.0 | news | 1 sources: Phys.org | 2026-12-13 | Marine heat waves that threaten some coral reefs can be forecast years in advance | https://phys.org/news/2026-12-marine-threaten-coral-reefs-years.html
   > A study published in Nature Communications by an international team of scientists from Pusan National University and the IBS Center for Climate Physics (ICCP) in South Korea shows that marine heat waves threatening coral reefs can be predicted months to years in advance.
-- 3.0 | news | 1 sources: ScienceDaily top science | 2026-12-13 | NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars | https://www.sciencedaily.com/releases/2026/12/261212012810.htm
-  > NASA’s Roman Space Telescope has captured an unprecedented view of more than 10 million stars in a neighboring galaxy, revealing a dynamic landscape of stellar activity. By tracking stars that rhythmically brighten and dim, Roman could help astronomers measure the universe with greater precision and unlock secrets of its early history.
+- 3.0 | news | 1 sources: Phys.org | 2026-12-14 | Study connects dog and human longevity patterns | https://phys.org/news/2026-12-dog-human-longevity-patterns.html
+  > Barking at delivery drivers, chasing squirrels and snacking on grass may test a dog owner's patience. But a new study from the Texas A&M College of Veterinary Medicine and Biomedical Sciences (VMBS) found that dogs whose owners reported these behaviors tended to live longer.
 - 2.5 | journal | 1 sources: Nature Communications | 2026-12-13 | Tuning the interaction of a ParA-type ATPase with its partner protein separates bacterial organelle positioning from partitioning | https://www.nature.com/articles/s41467-026-80323-z
-  > Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-80323-z Interactions between two proteins organize the formation of carboxysomes and their equal inheritance during cell division in some bacteria. Here, Byrne et al. shows that changing the strength or frequency of the interactions can separately modulate the positioning and distribution of carboxysomes.
+  > Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-80323-z Interactions between two proteins organize the formation of…
 - 2.5 | journal | 1 sources: Nature Communications | 2026-12-13 | Stereoselective methyl-swapping demonstrates target specificity of the cognitive enhancer ISRIB | https://www.nature.com/articles/s41467-026-80130-6
   > Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-80130-6 The small molecule ISRIB reverses cognitive deficits by inhibiting…
+- 2.5 | journal | 1 sources: Nature Communications | 2026-12-14 | Laterally differentiated polymorphs: a route to multifunctional nanostructures | https://www.nature.com/articles/s41467-026-80282-5
+  > Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-80282-5 Magnetoelectric composites combine the non-volatility of magnetic…
+- 2.5 | journal | 1 sources: Nature Communications | 2026-12-14 | The 3D nuclear position and compartmentalization of genes prime their response to mechano-confinement | https://www.nature.com/articles/s41467-026-81129-9
+  > Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-81129-9 When cells are compressed, their genome reorganizes inside the…
 - 2.5 | journal | 1 sources: Nature Communications | 2026-12-12 | Transient and persistent ensemble encoding of eating behaviors by central amygdala PKC-δ neurons in female mice | https://www.nature.com/articles/s41467-026-80279-0
   > Nature Communications, Published online: 12 December 2026; doi:10.1038/s41467-026-80279-0 Central Amygdala PKC-δ neurons were previously thought to act…
-- 2.5 | journal | 1 sources: Nature Communications | 2026-12-13 | Intermittent parathyroid hormone employs autonomous and non-autonomous mechanisms to drive osteogenesis from Ebf3-expressing skeletal progenitors | https://www.nature.com/articles/s41467-026-79870-2
-  > Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-79870-2 Intermittent parathyroid hormone administration promotes bone…
-- 2.5 | journal | 1 sources: Nature Communications | 2026-12-13 | Identification of the upper hair follicle as the EGFR-dependent antimicrobial gatekeeper of the skin | https://www.nature.com/articles/s41467-026-80187-3
-  > Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-80187-3 “EGFR safeguards the upper hair follicle’s antimicrobial barrier by…
-- 2.5 | journal | 1 sources: Nature Communications | 2026-12-13 | A Synthetic Platform for Systematic Acyl-Group Remodeling to Optimize Terpenoid Bioactivity | https://www.nature.com/articles/s41467-026-80222-3
-  > Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-80222-3 The authors developed a synthetic platform that enables rapid…
 
-## biology (24 stories)
+## biology (31 stories)
+- 4.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-13 | Fabrication of a Heart-on-a-Chip Platform for Scalable Cardiomyocyte Functional Analysis | https://www.biorxiv.org/content/10.64898/2026.12.08.772190v1?rss=1
+  > The development of scalable and cost-efficient in vitro cardiac models remains a central challenge for translational disease modelling and drug screening. Here, we present a modular, low-cost Heart-on-a-Chip platform that integrates microfluidic chip fabrication strategies and controlled electrical stimulation for functional arrhythmia research. The system is based on a multilayer architecture…
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-12 | Heatwaves drastically alter collective social behavior and the brain transcriptome of worker bumblebees | https://www.biorxiv.org/content/10.64898/2026.12.10.773008v1?rss=1
   > The dramatic rise in global temperatures and frequency of heatwaves due to climate change has significantly affected insect pollinators crucial for ecosystem health. Bumblebees live near their thermal maxima and are particularly at risk from increased temperatures. While several studies have focused on bumblebee behavior at maximum critical temperatures, ranging from 40C-55C, temperatures as low…
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-12 | Cerebrovascular transport of monoamine tracers and regulation of droxidopa-evoked noradrenaline signalling by endothelial dopa decarboxylase | https://www.biorxiv.org/content/10.64898/2026.12.10.773026v1?rss=1
@@ -143,23 +143,25 @@
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-12 | Cerebellar shaping of motor cortical preparatory states underlies predictive control of movement | https://www.biorxiv.org/content/10.64898/2026.12.10.772963v1?rss=1
   > Predicting motor outcomes is a fundamental capacity of the brain that enables rapid, accurate movements despite delays in sensory feedback. Here we studied the role of the cerebellum in providing predictive signals to guide motor commands. We found that reversibly disrupting cerebellar output in monkeys performing delayed reaches misconfigured the motor cortical preparatory states, making them…
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-12 | Three-Dimensional Microanatomical Reconstruction of the Human Inner Ear Using Deep-Learning Segmentation: Application of CODA to Sensorineural Hearing Loss in Otosclerosis | https://www.biorxiv.org/content/10.64898/2026.12.08.771793v1?rss=1
-  > Abstract: Background Human temporal bone (hTB) histology enables clinical-pathological correlation, yet three-dimensional (3D) quantitative analyses are constrained by labor-intensive manual segmentation. CODA/CODAvision is an open-source pipeline combining deep-learning segmentation with serial-image registration to reconstruct histologic datasets, initially demonstrated in the pancreas. We…
-- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-12 | Evolution of Age-Related Brain Iron Accumulation: Exploring a Potential Factor in Human-Specific Vulnerability in Neurodegeneration | https://www.biorxiv.org/content/10.64898/2026.12.11.772613v1?rss=1
-  > No other species, including non-human great apes, suffers from neurodegeneration and related cognitive decline to the extent seen in humans. There is…
+  > Abstract: Background Human temporal bone (hTB) histology enables clinical-pathological correlation, yet three-dimensional (3D) quantitative analyses are…
 
-## health (6 stories)
-- 3.0 | news | 1 sources: Medical Xpress | 2026-12-12 | Short-course immunotherapy eliminates detectable multiple myeloma in 92% of patients in clinical trial | https://medicalxpress.com/news/2026-12-short-immunotherapy-multiple-myeloma-patients.html
-  > A short course of immunotherapy eliminated detectable residual cancer in 92% of patients with multiple myeloma in a phase 2 clinical trial led by researchers at Sylvester Comprehensive Cancer Center at the University of Miami Miller School of Medicine. All 10 patients who reached the one-year follow-up milestone remained negative for minimal residual disease (MRD), offering early evidence that…
-- 3.0 | news | 1 sources: Medical Xpress | 2026-12-13 | Disrupt, then rewire: How electroconvulsive therapy may support the brain's reorganization | https://medicalxpress.com/news/2026-12-disrupt-rewire-electroconvulsive-therapy-brain.html
-  > Electroconvulsive therapy (ECT) is among the most effective treatments for severe depression that does not respond to antidepressant medications or other treatment options. During ECT, the brains of patients under anesthesia are electrically stimulated to induce a brief seizure.
-- 1.0 | news | 1 sources: Medical Xpress | 2026-12-13 | Superagers: The remarkable brains of people who stay mentally sharp into old age | https://medicalxpress.com/news/2026-12-superagers-remarkable-brains-people-stay.html
-  > When Hendrikje van Andel-Schipper was born in the Netherlands in 1890, Queen Victoria was still on the British throne. By the time she died in 2005 at age 115, she had lived through two world wars and witnessed extraordinary changes in medicine and technology.
-- 1.0 | news | 1 sources: STAT News | 2026-12-12 | STAT+: At ASH, excitement over Beam’s sickle cell candidate and advances in multiple myeloma | https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/?utm_campaign=rss
-  > The ASH meeting kicked off with promising data on Beam's sickle cell therapy and a debate over whether multiple myeloma might be considered curable.
-- 1.0 | news | 1 sources: Medical Xpress | 2026-12-13 | Doctors now urge early measles shots for more babies | https://medicalxpress.com/news/2026-12-doctors-urge-early-measles-shots.html
-  > With measles spreading widely, more babies and young children could get their shots earlier under new guidance from the American Academy of Pediatrics (AAP). Normally, kids get their first measles-mumps-rubella (MMR) shot when they are 12 to 15 months old, followed by a second between ages 4 and 6.
-- 1.0 | news | 1 sources: STAT News | 2026-12-13 | STAT+: Fecal microbiota capsules may cut risk of complications in blood cancer treatment | https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/?utm_campaign=rss
-  > Data reported at ASH show fewer cases of severe graft vs. host disease in blood cell transplant patients who swallowed fecal microbiota capsules for a week.
+## health (39 stories)
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-13 | Investigating the capabilities of the EyeBOX eye-tracking device for the diagnosis of concussion and mild traumatic brain injury in the return-to-play period: a prospective cohort study protocol in NCAA Division I collegiate athletes | https://www.medrxiv.org/content/10.64898/2026.12.10.26370198v1?rss=1
+  > Sport-related concussion and mild traumatic brain injury are diagnosed almost entirely through subjective clinician evaluation and symptom reporting, with no objective test currently used in routine clinical practice. Eye-tracking technology offers a rapid, non-invasive, and objective measure of ocular motor function, which is frequently disrupted following concussion. The EyeBOX, an FDA-cleared…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-13 | Broad and deep dissection of Alzheimer's disease loci through integrative xQTL modeling | https://www.medrxiv.org/content/10.64898/2026.12.10.26370174v1?rss=1
+  > Genome-wide association studies (GWAS) identify disease-associated regions but often leave unclear which variants act through which genes, molecular traits and cell types. To connect disease signals to molecular changes, we analyzed 77 datasets across eight modalities through FunGen-xQTL and its 15 companion studies. Here we use new fine-mapping and multi-trait colocalization methods to localize…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-13 | Stacked ABR Wave I Amplitude and Speech-in-Noise Performance in Relation to Noise Exposure in Young Adults with Normal Hearing | https://www.medrxiv.org/content/10.64898/2026.12.11.26369551v1?rss=1
+  > Introduction: Empirical investigations on noise induced cochlear synaptopathy (NICS) in humans with high noise exposure background (NEB) have produced inconclusive results. A plausible explanation may be the insufficient sensitivity of current test protocols to detect NICS-related pathophysiology. Consequently, more sensitive and reliable diagnostic methods are warranted to identify NICS in…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-13 | Depressive symptoms and brooding shape sleep links with amyloid and cognition | https://www.medrxiv.org/content/10.64898/2026.12.11.26370226v1?rss=1
+  > Objective: Sleep alterations may constitute a modifiable risk factor for Alzheimer's disease (AD), but their associations with early disease biomarkers are heterogeneous. We investigated whether subclinical depressive and anxiety symptoms and repetitive negative thinking (RNT, including brooding and worry) moderate these associations. Methods: Ninety participants (69.1{+/-}3.4 years; 62 women)…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-13 | Artificial intelligence knowledge, readiness, and clinical use among lung transplant clinicians: A pre post educational intervention study | https://www.medrxiv.org/content/10.64898/2026.12.11.26370227v1?rss=1
+  > Evidence on how prepared lung transplant (LTx) clinicians are to use artificial intelligence (AI) remains limited. This exploratory single-center study assessed AI use, knowledge, confidence, safety awareness, and institutional policy familiarity. Physicians and advanced practice providers completed anonymous, unlinked surveys before and after a brief educational session was offered. Of 24…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-13 | ASTRID: An Atlas-Guided Brain Foundation Model with Shared-Token Representation and Intermodal Disentanglement | https://www.medrxiv.org/content/10.64898/2026.12.10.26370188v1?rss=1
+  > Brain magnetic resonance imaging (MRI) is acquired routinely in older adults, and much of its clinical value lies in the size, shape and signal of specific…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-13 | Family caregivers' attributional understanding of dementia-related behaviors: Latent classes and associations with depressive symptoms and caregiver burden | https://www.medrxiv.org/content/10.64898/2026.12.10.26370179v1?rss=1
+  > Objectives This study aimed to identify patterns of attributional understanding among family caregivers of people with cognitive decline and examine their…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-13 | Vascular risk, small vessel disease and cognition: ethnoracial profiles in 14 cohorts | https://www.medrxiv.org/content/10.64898/2026.12.10.26369811v1?rss=1
+  > INTRODUCTION: Cerebral small vessel disease (CSVD) contributes to dementia, stroke and cognitive decline. Whether vascular risk factors relate similarly to…
 
 ## space (4 stories)
 - 3.0 | news | 1 sources: Space.com | 2026-12-13 | On this day in space! Dec. 13, 2012: China's Chang'e-2 spacecraft flies by asteroid Toutatis | https://www.space.com/space-exploration/on-this-day-in-space-december-13-2026
@@ -171,7 +173,7 @@
 - 1.0 | news | 1 sources: Space.com | 2026-12-13 | A distant star's dusty disk may hold a portrait of our solar system as a baby | https://www.space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby
   > Simulations suggest that PDS 70, a young star 370 light-years away, may offer a glimpse of what our solar system looked like as its planets formed.
 
-## music (54 stories)
+## music (47 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-13 | Tritonet Tritonet v4 | https://www.kvraudio.com/product/tritonet-v4-by-tritonet?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42240
   > Tritonet is a way of understanding harmony, built as an instrument for Ableton Live. At its centre is the Circle of Fifths. You turn it to choose a key and read the music from it the way a sailor reads a compass and a horizon: where you are, which notes are in play, and where the harmony is heading. Tritonet Brain works out the harmony of what you play: the scale, the chord and how it voices into…
 - 5.5 | news | 2 sources: KVR Audio instruments news; KVR new plugins & apps | 2026-12-13 | Tupos Audio releases Tupos MPE Additive 0.9 - free additive synth with four-corner morph for macOS & Windows | https://www.kvraudio.com/news/tupos-audio-releases-tupos-mpe-additive-0-9---free-additive-synth-with-four-corner-morph-for-macos-and-windows-70557?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70557
@@ -199,10 +201,9 @@
 - 4.0 | news | 1 sources: KVR Audio instruments news | 2026-12-09 | VSTHubStudios releases New Skool Workstation – 5 Planets Edition (VST3) | https://www.kvraudio.com/news/vsthubstudios-releases-new-skool-workstation-5-planets-edition-vst3-70472?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70472
   > VSTHubStudios has released New Skool Workstation – 5 Planets Edition , a virtual instrument and music production workstation that combines five musical worlds,…
 
-## culture (50 stories)
-- 4.5 | news | 2 sources: Mashable; Variety | 2026-12-12 | Joe Carnahan Says He Wrote a ‘Bad Boys 5’ Script in Three Weeks Using AI as a ‘Research Assistant’: ‘It’s Extraordinary’ | https://variety.com/2026/film/news/joe-carnahan-wrote-bad-boys-5-script-ai-1236973235/
-  > “The Rip” writer-director Joe Carnahan recently opened up about his relationship with AI, including how he used the technology to help pen the script for a forthcoming “Bad Boys 5.” On a recent episode of “The Bulwark” podcast, the director discussed what technology he feels has made his work easier, or conversely, more difficult. “They […]
-  also: https://mashable.com/entertainment/bad-boys-5-script-ai
+## culture (56 stories)
+- 4.0 | news | 1 sources: Polygon | 2026-12-14 | Pokémon Horizons Officially Returns to Netflix in 2027 | https://www.polygon.com/pokemon-horizons-season-4-netflix-2027-release-date/
+  > The Pokémon anime Pokémon Horizons officially returns with season 4 on Netflix in February 2027 ahead of Pokémon Winds and Waves.
 - 3.0 | news | 1 sources: Mashable | 2026-12-13 | Robert De Niro meets his Spotify Audio Twin in SNL sketch | https://mashable.com/entertainment/snl-robert-de-niro-spotify-audio-twin
   > On "SNL," Robert De Niro and Kam Patterson play Spotify audio twins who are into everything from Gucci Mane to Tony Bennett.
 - 3.0 | news | 1 sources: Rolling Stone | 2026-12-13 | ‘SNL’ Weekend Update Mocks Jensen Huang’s ‘Parole’ Check-Ins With Congress | https://www.rollingstone.com/tv-movies/tv-movie-news/snl-weekend-update-mocks-jensen-huang-nvidia-parole-congress-1235675133/
@@ -215,10 +216,13 @@
   > "Deen was an extraordinarily gifted drummer and vocalist whose music touched millions of lives," family said in a statement
   also: https://www.hollywoodreporter.com/music/music-news/deen-castronovo-dead-journey-drummer-1236775631/
 
-## film (28 stories)
-- 7.0 | news | 5 sources: BBC World; Rolling Stone; Japan Today; Variety +1 | 2026-12-13 | Lee Majors, ‘Six Million Dollar Man’ Star, Dies at 87 | https://variety.com/2026/tv/news/lee-majors-dead-six-million-dollar-man-1236973375/
+## film (38 stories)
+- 7.0 | news | 5 sources: BBC World; Rolling Stone; Japan Today; The Hollywood Reporter +1 | 2026-12-13 | Lee Majors, ‘Six Million Dollar Man’ Star, Dies at 87 | https://variety.com/2026/tv/news/lee-majors-dead-six-million-dollar-man-1236973375/
   > Lee Majors, who starred in TV phenomenon “The Six Million Dollar Man” as well other series including “The Fall Guy” and, early on, “The Big Valley,” has died. He was 87. Faith Majors, his wife, confirmed his death in a statement to Variety. “It is with great sadness that I share that my beloved husband, […]
   also: https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss https://www.rollingstone.com/tv-movies/tv-movie-news/lee-majors-six-million-dollar-man-fall-guy-actor-dead-obit-1235675336/
+- 6.0 | news | 3 sources: Mashable; The Hollywood Reporter; Variety | 2026-12-12 | Joe Carnahan Says He Wrote a ‘Bad Boys 5’ Script in Three Weeks Using AI as a ‘Research Assistant’: ‘It’s Extraordinary’ | https://variety.com/2026/film/news/joe-carnahan-wrote-bad-boys-5-script-ai-1236973235/
+  > “The Rip” writer-director Joe Carnahan recently opened up about his relationship with AI, including how he used the technology to help pen the script for a forthcoming “Bad Boys 5.” On a recent episode of “The Bulwark” podcast, the director discussed what technology he feels has made his work easier, or conversely, more difficult. “They […]
+  also: https://mashable.com/entertainment/bad-boys-5-script-ai https://www.hollywoodreporter.com/movies/movie-news/joe-carnahan-used-ai-help-write-bad-boys-5-1236775761/
 - 5.5 | news | 4 sources: Variety; IndieWire; The Hollywood Reporter; Japan Today | 2026-12-13 | Box Office: ‘Zero A. D.: The Birth of Christ’ Beats ‘Hunger Games: Sunrise on the Reaping’ With $14 Million Debut | https://variety.com/2026/film/box-office/zero-ad-the-birth-of-christ-box-office-beats-hunger-games-sunrise-on-the-reaping-1236973381/
   > In a box office twist, the Angel Studios biblical drama “Zero A. D.: The Birth of Christ” opened to $14 million from 3,400 theaters and narrowly triumphed over Lionsgate’s “The Hunger Games: Sunrise on the Reaping” to claim the No. 1 spot in North America. “Sunrise on the Reaping,” now in its fourth weekend of […]
   also: https://www.indiewire.com/news/box-office/box-office-zero-ad-birth-of-christ-beats-hunger-games-angel-studios-1235236132/ https://www.hollywoodreporter.com/movies/movie-news/zero-ad-box-office-opening-hunger-games-dunesday-1236775588/
@@ -228,8 +232,6 @@
 - 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-13 | Universal Crosses $2 Billion at the Domestic Box Office, Becoming First Studio to Reach Milestone in 2026 | https://variety.com/2026/film/box-office/universal-domestic-box-office-odyssey-super-mario-obsession-1236973337/
   > Universal has officially surpassed $2 billion at the domestic box office, becoming the first studio to reach the milestone in 2026 with less than a month until the new year. This is the second time the studio has hit that number; the first came in 2015, thanks to a slate bolstered by titles like “Jurassic […]
   also: https://www.hollywoodreporter.com/movies/movie-news/universal-first-studio-2-billion-2026-domestic-box-office-1236775592/
-- 1.0 | news | 1 sources: Variety | 2026-12-13 | Jean Smart Calls ‘The Family Stone’ Sequel a ‘Big Fat Love Fest’ As Production Wraps: ‘It’s Extraordinary’ | https://variety.com/2026/film/news/jean-smart-the-family-stone-sequel-production-wraps-1236973548/
-  > Jean Smart is giving a glimpse into her experience filming “The Families Stone,” the follow-up to 2005’s beloved holiday classic “The Family Stone.” The “Hacks” star was the only new addition to the cast, which is otherwise comprised completely of returning actors from the original, including Rachel McAdams, Sarah Jessica Parker, Claire Danes, Luke Wilson […]
 
 ## other (1 stories)
 - 4.0 | news | 1 sources: Atlas Obscura | 2026-12-12 | AO’s Most Viral Reddit Moments of 2026 | https://www.atlasobscura.com/articles/viral-reddit-moments-2026

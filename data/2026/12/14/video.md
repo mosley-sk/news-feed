@@ -1,4 +1,4 @@
-# video — 2026-12-14 (Tokyo) — 350 items
+# video — 2026-12-14 (Tokyo) — 362 items
 # kind | source | published | title | link
 
 - news | CineD | 2026-12-08 | TECNO One-Sensor, Full-Focal Architecture Concept – Three Lenses, One 200MP Sensor, Rotating Turntable | https://www.cined.com/tecno-one-sensor-full-focal-architecture-concept-three-lenses-one-200mp-sensor-rotating-turntable/
@@ -52,6 +52,7 @@
 - news | DPReview | 2026-12-12 | The DPReview team discusses our picks for our 2026 Annual Awards | https://www.dpreview.com/videos/2026-dpreview-annual-awards-discussion/
 - news | DPReview | 2026-12-13 | Gear of the Year: The OM System PEN made me rethink what I need from a camera | https://www.dpreview.com/opinion/gear-of-the-year-the-om-system-pen-made-me-rethink-what-i-need-from-a-camera/
 - news | DaVinci Resolve coverage via Google News | 2026-12-07 | Media - Blackmagic Design | https://news.google.com/rss/articles/CBMiakFVX3lxTE4zQjhTRS1pVjNTT3dPb0NOYlFKbFdHNnVVSFFMVzFpSC1GdVdPWXg2ODNFa05MOXF4WDVCYmR0UGxabldlRE12ZFcxTjVtRXVlc1ZTcEpzYVZVTHJ2VGxKLW1iTHN5NUpPSGc?oc=5
+- news | DaVinci Resolve coverage via Google News | 2026-12-07 | Dropmotion makes short work of lower thirds - digital production | https://news.google.com/rss/articles/CBMic0FVX3lxTE1teFJxcFpqOHdVT0JWNUg2SlVTT0F1S0hyM3JZM2wtbEJUN0Z6c1l5N1c5SWZpeTBaSTBHekl4cm9ZcFlic1E3bV9OWmVKVnJoV2lURHVGeHlydk5mZUpvS1VWLVNmdVpMcmlrWGVnNjB1MjA?oc=5
 - news | DaVinci Resolve coverage via Google News | 2026-12-08 | Deity Releases Sidus TC Sync 1.9 Syncing App - Wisevoter | https://news.google.com/rss/articles/CBMiekFVX3lxTE1DRmx5MHRUVXdNa21uOHNfRW4wOUw2WjRHM05ZczE3R3JOYmkzVXB4eDhhZDljUnBjWGpsckVCNXlVRU9ZdG5VZUh2amNveU5vUnlQb18yWmpYVTg3OFdTdklOaDlucVl6TGxKS1E1MEN0dlhfV0Rxbkx3?oc=5
 - news | DaVinci Resolve coverage via Google News | 2026-12-08 | The best video editing software in 2026: these are programs literally anyone can use - Amateur Photographer | https://news.google.com/rss/articles/CBMirwFBVV95cUxOMDNZOTdUN0puc0p4UnNNR3cyek1SXzRkNmJnSE9fR0VyckE2Y2V2S3NsTUxvMEpCaWswbU5lR3QyWThlQW42cHlxaDg2QVY5WklwVUVxWFdjejNaczhUZmFucWphVEExZ1BQRk53S21KR0pMWjVIQ3E2OFhBYkNrMU4xbE1ZcGlRLTBXMy1taWFzSXdDTURqeEF1d2dHZ000UkNweHl6MFNhdVVmelFJ?oc=5
 - news | DaVinci Resolve coverage via Google News | 2026-12-08 | Laura BC's Editing Desk: No Monitor Calibration - Fstoppers | https://news.google.com/rss/articles/CBMingFBVV95cUxQUTAzZVZlQkpaS0JiSTNJbDYtcmJ6ZUxxZHN0X0h3eEN0MGEzTE1oeGFZN3d0M2p4V2ZvaHNtRFdBbzFtSnBjZlF5cWFIRmZnLUxhODVvVGlLNWhmVWVDek1KWnFQQjh5X181bHRzcUE0SUc2ZmtoWV9zbTJ2VWZLSmxSektGa1p1VnFqbU1fRXp3Wmt2SjRmY3Z0SHRWQQ?oc=5
@@ -111,6 +112,7 @@
 - news | Digital Camera World | 2026-12-13 | “What an extraordinary island this is” –Astrophotographer captures award-winning landscape series on remote Yemeni territory | https://www.digitalcameraworld.com/photography/awards-and-competitions/what-an-extraordinary-island-this-is-astrophotographer-captures-award-winning-landscape-series-on-remote-yemeni-territory
 - news | Digital Camera World | 2026-12-13 | Why are camera sensors rectangular? Surely the perfect shape would be a circle? | https://www.digitalcameraworld.com/cameras/why-are-camera-sensors-rectangular-surely-the-perfect-shape-would-be-a-circle
 - news | Digital Camera World | 2026-12-13 | 25 of the world's best Northern Lights photos honored in prestigious collection: "The aurora continues to surprise us in places where few people would ever expect to see it" | https://www.digitalcameraworld.com/photography/awards-and-competitions/25-of-the-worlds-best-northern-lights-photos-honored-in-prestigious-collection-the-aurora-continues-to-surprise-us-in-places-where-few-people-would-ever-expect-to-see-it
+- news | Digital Camera World | 2026-12-14 | This joyful photo book is a reminder that we're more alike than we think | https://www.digitalcameraworld.com/photography/books/this-joyful-photo-book-is-a-reminder-that-were-more-alike-than-we-think
 - news | Film and Digital Times | 2026-10-30 | ONI NYC: Otto Nemenz Int’l opens in New York | https://www.fdtimes.com/2026/10/30/oni-nyc-otto-nemenz-intl-opens-in-new-york/
 - news | Film and Digital Times | 2026-11-01 | Stephen Murphy BSC ISC on THE GENTLEMEN S2 | https://www.fdtimes.com/2026/11/01/stephen-murphy-bsc-isc/
 - news | Film and Digital Times | 2026-11-02 | Clair Popkin on EVEREST: THE OTHER SIDE | https://www.fdtimes.com/2026/11/02/clair-popkin/
@@ -171,6 +173,10 @@
 - news | Newsshooter | 2026-12-12 | Viltrox AF 40mm F1.2 Pro | https://www.newsshooter.com/2026/12/11/viltrox-af-40mm-f1-2-pro/
 - news | Newsshooter | 2026-12-12 | Matthew Studio Equipment Location Mounting Kit | https://www.newsshooter.com/2026/12/11/matthew-studio-equipment-location-mounting-kit/
 - news | Newsshooter | 2026-12-12 | Laowa Aksen 45mm f/2.8 1-5X & 17.5mm f/1.75-10X Ultra Macro APO Series Review | https://www.newsshooter.com/2026/12/11/laowa-aksen-45mm-f-2-8-1-5x-17-5mm-f-1-75-10x-ultra-macro-apo-series-review/
+- news | Newsshooter | 2026-12-14 | 3D Film Parts Updated Modular Hi Hat | https://www.newsshooter.com/2026/12/13/3d-film-parts-updated-modular-hi-hat/
+- news | Newsshooter | 2026-12-14 | Motorized Precision MP Studio 4.6 | https://www.newsshooter.com/2026/12/13/motorized-precision-mp-studio-4-6/
+- news | Newsshooter | 2026-12-14 | H&Y RevoRing Mark ll Dark Knight VND1.5-5+ CPL Filter | https://www.newsshooter.com/2026/12/13/hy-revoring-mark-ll-dark-knight-vnd1-5-5-cpl-filter/
+- news | Newsshooter | 2026-12-14 | 7Artisans FloralBloom 23mm T2.9 PL-mount | https://www.newsshooter.com/2026/12/13/7artisans-floralbloom-23mm-t2-9-pl-mount/
 - news | No Film School | 2026-12-09 | How to Stop a Script from Landing in Development Hell | https://nofilmschool.com/naked-gun-writers-development-hell
 - news | No Film School | 2026-12-09 | How Brandon Feldman Wrote 'Canopy', Sold It to Netflix, and Made the 2026 Black List All In Three Months | https://nofilmschool.com/brandon-feldman-canopy
 - news | No Film School | 2026-12-09 | Sundance 2027 Announces Its Lineup | https://nofilmschool.com/sundance-2027-lineup
@@ -221,6 +227,9 @@
 - news | PRONEWS | 2026-12-13 | Leofoto、クイックリリースキット「QF-02+QP-38」発売。ワンタッチ着脱で撮影の切り替えを軽快に | https://jp.pronews.com/news/202612131340807269.html
 - news | PRONEWS | 2026-12-13 | Leofoto、レバーQRクランプ（NP-60付）「PCL-60N」発売。レバー構造と収納性を見直し | https://jp.pronews.com/news/202612131507807259.html
 - news | PRONEWS | 2026-12-13 | Leofoto、LH-36 / LH-40 / LH-47用シリコングリップ「LSG-40FP」発売 | https://jp.pronews.com/news/202612131518807239.html
+- news | PRONEWS | 2026-12-13 | Blackmagic Design導入事例：メキシコのスポーツリーグ放送「AyM Sports」の場合 | https://jp.pronews.com/news/202612140807808669.html
+- news | PRONEWS | 2026-12-13 | REDが描くシネマと放送の未来。ニコンとの技術融合は次の段階へ Vol.33 [InterBEE2026レポート] | https://jp.pronews.com/special/202612140824804866.html
+- news | PRONEWS | 2026-12-14 | 「第74回ニッコールフォトコンテスト」授賞式レポート。74年の歴史に新たな広がり、2万3,611点の頂点に輝いた水中の決定的瞬間 [Report NOW!] | https://jp.pronews.com/news/202612141140806905.html
 - news | PetaPixel | 2026-12-10 | Chroma Six:17 Review: The Most Well-Rounded Medium Format Panoramic Camera | https://petapixel.com/2026/12/10/chroma-six17-review-the-most-well-rounded-medium-format-panoramic-camera/
 - news | PetaPixel | 2026-12-11 | Instagram Expands Its Video Editing App, Offering Free Cloud Storage | https://petapixel.com/2026/12/11/instagram-expands-its-video-editing-app-offering-free-cloud-storage/
 - news | PetaPixel | 2026-12-11 | Camera Tripod Mistaken for Rifle Sparks 911 Emergency at University of Massachusetts | https://petapixel.com/2026/12/11/camera-tripod-mistaken-for-rifle-sparks-911-emergency-at-university-of-massachusetts/
@@ -286,6 +295,7 @@
 - news | VIDEO SALON via Google News | 2026-06-17 | フォントの個性が、映像の個性になる リリックビデオの人気クリエイターが語るDynaFontの魅力 - VIDEO SALON | https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IVG05bXpUeDZIc1pIa0NFUkxKYTZBdjZhMXJMODIyd2J0U0g1T0ZZVElnWERqWWFvZkR3R2lnUjZ0NnZOZ282LVNZQk0tT21DZGZLUVJtXy1yX2M?oc=5
 - news | VIDEO SALON via Google News | 2026-07-30 | 『箱の中の羊』の音楽はどのように作られたのか？（１週間限定） - VIDEO SALON | https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Nd3VTSjRSV2Nsc3VuLUItYkg4NW9XYTZ3eDNoZk8ybjFjQ1lMVkxwVDRWRDFHS2Q4dGNaNVJ4TjEyUWF5dGJUNXZIVUMyUQ?oc=5
 - news | VIDEO SALON via Google News | 2026-08-04 | Special Webinar「Adobe Premiere『カラーモード』搭載で編集からカラーまで完結!? カラコレ＆カラグレの新常識」8/26ライブ配信！ - VIDEO SALON | https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DbVV5TUZyU21oU0NtOVVBSU1lNkZ6MlJSQkY4MHAzVXM3Z21VMzVMc3VabThPQkFndXZUa3g0ZFV1eS1ubzBpV2gzQ0RqLXY2YWtPaGJES2g4SExHUlVsZHJB?oc=5
+- news | VIDEO SALON via Google News | 2026-08-25 | 【CREATORS EDGE 2026 セミナー情報】生成AIとAfter Effectsで映像表現を拡張する - VIDEO SALON | https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KZWR2QUJFSmpSaC1sNmt5Vk1LN3N4ZDdsLUpGelc3ZE1xUnl4YTJncGJYbzRFeFYwOXBMNFVqWkEzT0ZfSnBoSWZ2X1Nidm5iNXhWcVVMNFdzalFpcGtRSg?oc=5
 - news | VIDEO SALON via Google News | 2026-08-26 | 【CREATORS EDGE 2026 セミナー情報】Capture Oneで実現するビューティー・フォトグラフィー。 - VIDEO SALON | https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WN1B2Y3hKbEsxbEFFWWhrTWluUmQ5a2RNX1BfRVJjdktDWE9FbkpwOHl0d3dXU0FpamdneUExZGt4OHdHUEpIQTgyWXpsR09LVmNKVFduLW80OFl2Rzdka2JiazdvdnM?oc=5
 - news | VIDEO SALON via Google News | 2026-08-26 | 【CREATORS EDGE 2026 セミナー情報】SNS動画制作を変える、EOS R6 Vという選択ーSOLOの縦型リール作品から読み解く、撮影・表現・ワークフロー - VIDEO SALON | https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GakpDeEJ1XzBJN2VhMUF3RnN4QlI5QWU2bWRQRnpxMWluUnhmT1Bvc0I1NUxUMWJHM3RFUTZ4SFB1ZGVXU1NnX2tkTHBMNUJQalkzalVsbUNhWkRDTzFUNA?oc=5
 - news | VIDEO SALON via Google News | 2026-08-26 | 【CREATORS EDGE 2026 セミナー情報】ハイブリッドで行こう！写真 × 映像 × Nikon ZR - VIDEO SALON | https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DRHRoMGR2Rjh0d2lVRlA0WE1lRXNkbjhtY2RRU2RqSVRaVTJDaXRVSUM2dDZXbnBjaVhoQ0RHNDU1Mnc3endZNXI3dFlTUWZGYlVHSGYzYUFxd1p5eUFRVkJBem8?oc=5
@@ -351,3 +361,5 @@
 - news | デジカメ Watch | 2026-12-13 | iPhone 18 Pro／Pro Max対応のPeak Design製「ナー ケース」 撮影用アイテムを固定できるSlimLinkを搭載 | https://dc.watch.impress.co.jp/docs/news/2163680.html
 - news | デジカメ Watch | 2026-12-13 | 岡嶋和幸の「あとで買う」 2,054点目：身近な人を撮りたくなるポートレート特集号 - デジカメ Watch | https://dc.watch.impress.co.jp/docs/column/okajima/2164378.html
 - news | デジカメ Watch | 2026-12-13 | KANIのVND+CPLフィルターがリニューアル 減光幅が拡大 色再現性の向上も | https://dc.watch.impress.co.jp/docs/news/2163732.html
+- news | デジカメ Watch | 2026-12-14 | キャンペーン：Leofoto三脚購入で最大1万円分キャッシュバック Summit Creativeのバックパックも対象 | https://dc.watch.impress.co.jp/docs/news/campaign/2157169.html
+- news | デジカメ Watch | 2026-12-14 | ニコン、「Z70」の供給不足について告知 | https://dc.watch.impress.co.jp/docs/news/2164451.html

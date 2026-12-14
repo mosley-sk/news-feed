@@ -1,4 +1,4 @@
-# tech — 2026-12-14 (Tokyo) — 35 items
+# tech — 2026-12-14 (Tokyo) — 39 items
 # kind | source | published | title | link
 
 - news | Hacker News (200+ points) | 2026-12-10 | The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth | https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth
@@ -6,6 +6,7 @@
 - news | Hacker News (200+ points) | 2026-12-13 | Disappearing White Christmas | https://www.adriankrebs.ch/blog/white-christmas/
 - news | Hacker News (200+ points) | 2026-12-13 | Engineered fabric cools skin by up to 12°C in extreme heat | https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat
 - news | Hacker News (200+ points) | 2026-12-13 | Apple's password reset is offline with error 503 | https://iforgot.apple.com/
+- news | Hacker News (200+ points) | 2026-12-13 | Ask HN: Best podcasts of 2026? | https://news.ycombinator.com/item?id=50876124
 - news | Hacker News (200+ points) | 2026-12-13 | I turned my hometown into a 144 km² open world by talking to an old Echo Dot | https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/
 - news | Hacker News (200+ points) | 2026-12-13 | Deterministic BitTorrent Infohashes for Open-Weight Models | https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md
 - news | Hacker News (200+ points) | 2026-12-13 | First Steps on a New Server | https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/
@@ -29,6 +30,9 @@
 - news | Techmeme | 2026-12-13 | OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with Lean-verified proofs (Truman Dickerson/Business Insider) | https://www.techmeme.com/261213/p20#a261213p20
 - news | Techmeme | 2026-12-14 | Analysis: Tencent and Alibaba models carry fingerprints of Blackwell GPUs, bringing the total to six Chinese AI labs; Alibaba logs point to Ulanqab and Shanghai (Will DePue/Unemployment Labs) | https://www.techmeme.com/261213/p21#a261213p21
 - news | Techmeme | 2026-12-14 | An Azure Storage failure hits 30+ of its regions; Microsoft says a recent change may be to blame, and that it "found no evidence of a cybersecurity event" (Simon Sharwood/The Register) | https://www.techmeme.com/261213/p22#a261213p22
+- news | Techmeme | 2026-12-14 | How CSOP's SK Hynix 2x leveraged ETF surged 1,300%+ in six months to nearly $17B in assets, then fell 80%+, prompting new rules in South Korea and Hong Kong (Charlotte Yang/Bloomberg) | https://www.techmeme.com/261213/p23#a261213p23
+- news | Techmeme | 2026-12-14 | Beacon Photonics, which builds high-performance lasers on silicon for AI and quantum computers, emerges from stealth with a $20M seed led by Playground Global (Mike Wheatley/SiliconANGLE) | https://www.techmeme.com/261213/p24#a261213p24
+- news | Techmeme | 2026-12-14 | Opmed, which built an agentic platform that helps health systems forecast demand, raised a $30M Series B led by Viola Growth, bringing its total funding to $45M (Sophie Shulman/CTech) | https://www.techmeme.com/261213/p25#a261213p25
 - news | The Register | 2026-12-13 | Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services | https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267
 - news | The Register | 2026-12-14 | Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks | https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291
 - news | The Verge | 2026-12-13 | Boox’s Picco takes the tiny e-reader crown | https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on

@@ -1,4 +1,4 @@
-# reaper — 2026-12-14 (Tokyo) — 328 items
+# reaper — 2026-12-14 (Tokyo) — 329 items
 # kind | source | published | title | link
 
 - blog | Cockos — REAPER compatibility | 2026-11-15 | [SOLVED] Waves 17.1 half loaded plugins | https://forum.cockos.com/showthread.php?t=312944&goto=newpost
@@ -7,6 +7,7 @@
 - blog | Cockos — REAPER compatibility | 2026-11-27 | Reaper Buzzing Sound for Guitars | https://forum.cockos.com/showthread.php?t=313207&goto=newpost
 - blog | Cockos — REAPER compatibility | 2026-12-03 | windows 11 update issue...... Reaper No Start | https://forum.cockos.com/showthread.php?t=313318&goto=newpost
 - blog | Cockos — REAPER compatibility | 2026-12-09 | Plugin textfield not intercepting global shortcut keys | https://forum.cockos.com/showthread.php?t=313420&goto=newpost
+- blog | Cockos — REAPER general discussion | 2026-12-08 | Timeline Sync Drift | https://forum.cockos.com/showthread.php?t=313400&goto=newpost
 - blog | Cockos — REAPER general discussion | 2026-12-08 | I need a "Reatrak Chords from midi item"" script but the site is down since last year | https://forum.cockos.com/showthread.php?t=313407&goto=newpost
 - blog | Cockos — REAPER general discussion | 2026-12-09 | Finish the job: make the remaining bundled JSFX optional (opt-in at install) | https://forum.cockos.com/showthread.php?t=313413&goto=newpost
 - blog | Cockos — REAPER general discussion | 2026-12-09 | PROBLEMS SIDECHAINING | https://forum.cockos.com/showthread.php?t=313415&goto=newpost

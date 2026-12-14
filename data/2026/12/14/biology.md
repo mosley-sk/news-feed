@@ -1,7 +1,12 @@
-# biology — 2026-12-14 (Tokyo) — 20 items
+# biology — 2026-12-14 (Tokyo) — 27 items
 # kind | source | published | title | link
 
 - preprint | bioRxiv bioengineering | 2026-12-12 | Calcium-activated protein secretion for controlled delivery with synthetic cells | https://www.biorxiv.org/content/10.64898/2026.12.10.773038v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-13 | A Programmable Proof-of-Concept Workflow for On-Demand CRISPR-crRNA Sequence-to-Detection Assays | https://www.biorxiv.org/content/10.64898/2026.12.11.773358v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-13 | Serial Acquisition of radiofrequency pulse MOdes (SAMO) to mitigate B1+ inhomogeneity in diffusion MRI at 7T | https://www.biorxiv.org/content/10.64898/2026.12.07.771235v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-13 | Native Iliopsoas-Bone Contact and Excursion Across Hip Postures and Anatomical Variation: A CT-Based Finite Element Study of 200 Hips | https://www.biorxiv.org/content/10.64898/2026.12.08.772335v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-13 | Fabrication of a Heart-on-a-Chip Platform for Scalable Cardiomyocyte Functional Analysis | https://www.biorxiv.org/content/10.64898/2026.12.08.772190v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-13 | Patient-Specific Acetabular Anatomy Defines an Admissible Cup-Placement Region and Geometric Trade-Offs in Total Hip Arthroplasty | https://www.biorxiv.org/content/10.64898/2026.12.08.772344v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-12 | Heatwaves drastically alter collective social behavior and the brain transcriptome of worker bumblebees | https://www.biorxiv.org/content/10.64898/2026.12.10.773008v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-12 | Cerebrovascular transport of monoamine tracers and regulation of droxidopa-evoked noradrenaline signalling by endothelial dopa decarboxylase | https://www.biorxiv.org/content/10.64898/2026.12.10.773026v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-12 | Distinct encoding of social competition by nucleus accumbens and prefrontal cortical dopamine signals | https://www.biorxiv.org/content/10.64898/2026.12.10.772647v1?rss=1
@@ -21,3 +26,5 @@
 - preprint | bioRxiv neuroscience | 2026-12-12 | Online planning reshapes preparation and initiation in the primate motor circuit | https://www.biorxiv.org/content/10.64898/2026.12.10.772946v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-12 | Microglial corticotropin-releasing hormone receptor 1 signaling shapes developmental and behavioral outcomes following early-life adversity | https://www.biorxiv.org/content/10.64898/2026.12.11.773447v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-12 | Decision signals are evenly distributed across movement-tunedneuronal clusters in secondary motor cortex | https://www.biorxiv.org/content/10.64898/2026.12.11.773121v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-13 | Ryanodine receptor leak impairs subicular neuron excitability and signal integration in a Fragile X mouse model | https://www.biorxiv.org/content/10.64898/2026.12.08.772366v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-13 | A lung-brain pathway coordinates cardiorespiratory regulation and limits organ stress during exercise | https://www.biorxiv.org/content/10.64898/2026.12.08.771580v1?rss=1

@@ -1,4 +1,4 @@
-# film — 2026-12-14 (Tokyo) — 16 items
+# film — 2026-12-14 (Tokyo) — 27 items
 # kind | source | published | title | link
 
 - news | IndieWire | 2026-12-13 | Box Office: ‘The Debut’ Opens to $538,867 in Limited Release, Scoring A24’s Second Best Per-Screen Average | https://www.indiewire.com/news/box-office/the-debut-limited-release-a24-second-best-per-screen-average-1235236143/
@@ -9,6 +9,9 @@
 - news | The Hollywood Reporter | 2026-12-13 | Why the Second Oscar Is Often Better Than the First | https://www.hollywoodreporter.com/movies/movie-features/julianne-moore-second-timers-oscars-club-1236775223/
 - news | The Hollywood Reporter | 2026-12-13 | Deen Castronovo, Journey Drummer, Dies at 62 | https://www.hollywoodreporter.com/music/music-news/deen-castronovo-dead-journey-drummer-1236775631/
 - news | The Hollywood Reporter | 2026-12-13 | Terrence Howard Apologizes for Blaming Parents of Teens Accused of Killing Jacky Liang on NYC Subway: “I Was Wrong” | https://www.hollywoodreporter.com/news/general-news/terrence-howard-apologizes-blaming-parents-teens-jacky-liang-killing-1236775667/
+- news | The Hollywood Reporter | 2026-12-13 | Bruce Campbell, William Shatner, Rob Lowe and More Remember Lee Majors: “The Man Earned His Stripes” | https://www.hollywoodreporter.com/tv/tv-news/bruce-campbell-dead-tributes-reactions-1236775681/
+- news | The Hollywood Reporter | 2026-12-13 | Azealia Banks NYC Concert Canceled After Backlash Over Rapper’s Racist Remarks About Jacky Liang | https://www.hollywoodreporter.com/news/general-news/azealia-banks-nyc-concert-canceled-jacky-liang-comments-backlash-1236775723/
+- news | The Hollywood Reporter | 2026-12-14 | Joe Carnahan Used AI to Help Him Write ‘Bad Boys 5’ in Less Than a Month | https://www.hollywoodreporter.com/movies/movie-news/joe-carnahan-used-ai-help-write-bad-boys-5-1236775761/
 - news | Variety | 2026-12-13 | Box Office: ‘Zero A. D.: The Birth of Christ’ Beats ‘Hunger Games: Sunrise on the Reaping’ With $14 Million Debut | https://variety.com/2026/film/box-office/zero-ad-the-birth-of-christ-box-office-beats-hunger-games-sunrise-on-the-reaping-1236973381/
 - news | Variety | 2026-12-13 | Universal Crosses $2 Billion at the Domestic Box Office, Becoming First Studio to Reach Milestone in 2026 | https://variety.com/2026/film/box-office/universal-domestic-box-office-odyssey-super-mario-obsession-1236973337/
 - news | Variety | 2026-12-13 | Mick Jagger Gyrates, Bruce Springsteen Sings From the Balcony at Smith & Watt’s Star-Studded New York Show: Concert Review | https://variety.com/2026/music/reviews/mick-jagger-bruce-springsteen-all-star-concert-1236973402/
@@ -17,3 +20,11 @@
 - news | Variety | 2026-12-13 | JonBenét Ramsey’s Family Says No One ‘Ever Contacted Us’ About Netflix Series: ‘When We Asked to See It First, Netflix Said No’ | https://variety.com/2026/tv/news/jonbenet-ramsey-family-reacts-netflix-series-1236973522/
 - news | Variety | 2026-12-13 | How ‘Wild Horse Nine’ Captured ‘the Essence and Spirit’ of Rapa Nui, One of the World’s Most Isolated Islands | https://variety.com/2026/film/global/wild-horse-nine-rapa-nui-1236973500/
 - news | Variety | 2026-12-13 | Jean Smart Calls ‘The Family Stone’ Sequel a ‘Big Fat Love Fest’ As Production Wraps: ‘It’s Extraordinary’ | https://variety.com/2026/film/news/jean-smart-the-family-stone-sequel-production-wraps-1236973548/
+- news | Variety | 2026-12-13 | Russell Brand’s Wife Denies ‘Offensive’ Claim That She’s His ‘Mouthpiece’ From Prison: ‘I’m a Person With Independent Thought’ | https://variety.com/2026/film/news/russell-brand-wife-mouthpiece-prison-1236973561/
+- news | Variety | 2026-12-13 | A-Caroling They Go: A Guide to 2026’s New Holiday Pop, Including Olivia Rodrigo, Alanis Morissette, Hilary Duff, EJAE and Lana Del Rey | https://variety.com/2026/music/news/new-holiday-singles-christmas-album-olivia-rodrigo-ejae-1236973554/
+- news | Variety | 2026-12-13 | ‘Young Sheldon’ Star Annie Potts Clarifies Her Criticism of the Show’s Finale: ‘If I Was In the Writers’ Room, I Wouldn’t Have Gone With That’ | https://variety.com/2026/tv/news/annie-potts-criticizes-media-young-sheldon-1236973563/
+- news | Variety | 2026-12-13 | ‘Book of Mormon’ Crew Member Dies Following Medical Emergency at Theater | https://variety.com/2026/digital/news/book-of-mormon-crew-member-dies-1236973594/
+- news | Variety | 2026-12-13 | Don Toliver’s ‘Nitrous’ Becomes His Second No. 1 Album of 2026, as Christmas Music Takes Over Half the Top 10 | https://variety.com/2026/music/news/don-toliver-nitrous-billboard-tops-chart-1236973587/
+- news | Variety | 2026-12-14 | Denis Villeneuve Says Feeling ‘So Free’ Directing ‘Dune’ Is Why He Wants to Make a James Bond Film: ‘My Job Is Just to Make a Great Bond Movie… I Adore This Idea’ | https://variety.com/2026/film/news/denis-villeneuve-why-direct-bond-robert-pattinson-1236973605/
+- news | Variety | 2026-12-14 | Nithya Raman Urges Los Angeles to Drop Its Cynicism as She Becomes City’s 44th Mayor | https://variety.com/2026/politics/news/nithya-raman-los-angeles-cynicism-1236973623/
+- news | Variety | 2026-12-14 | Jake Reiner Speaks Out on Deaths of Parents Rob and Michele One Year Later, Says ‘There Was No Argument’ With Brother Nick at Conan O’Brien Party | https://variety.com/2026/film/news/jake-reiner-speaks-out-parents-death-no-argument-1236973638/

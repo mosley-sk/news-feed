@@ -1,7 +1,19 @@
-# computing — 2026-12-14 (Tokyo) — 18 items
+# computing — 2026-12-14 (Tokyo) — 49 items
 # kind | source | published | title | link
 
 - news | INTERNET Watch | 2026-12-13 | JPRSがサーバー証明書の失効対応を要請、セコムトラストシステムズのプログラムに不備 セコムトラストシステムズでも同様の問題。12月19日0時までに対応を | https://internet.watch.impress.co.jp/docs/news/2164370.html
+- news | INTERNET Watch | 2026-12-13 | ソースネクストが不正アクセスで最終報、2023年から会員情報が取得可能な状態だった 情報流出件数は2251万9986件 | https://internet.watch.impress.co.jp/docs/news/2164335.html
+- news | INTERNET Watch | 2026-12-13 | 本命はどれだ？ 10Gbps×8ポートのスイッチ6製品を実測＆比較する！【イニシャルB】 | https://internet.watch.impress.co.jp/docs/column/shimizu/2160894.html
+- news | INTERNET Watch | 2026-12-13 | 多発する企業への不正アクセス、だが約6割は自社の対策が不十分と感じる～トビラシステムズ調査 | https://internet.watch.impress.co.jp/docs/news/2164259.html
+- news | INTERNET Watch | 2026-12-13 | サンワサプライ、ドッキングステーション一体型のKVMスイッチ「SW-KVM22HCCDK」発売 | https://internet.watch.impress.co.jp/docs/news/2164016.html
+- news | INTERNET Watch | 2026-12-13 | 開くと自分専用作業ブースになる「のぞき見防止できるPCバッグ」、サンコーが発売 | https://internet.watch.impress.co.jp/docs/news/2164265.html
+- news | INTERNET Watch | 2026-12-13 | 発火リスクを抑えた次世代リチウムイオン電池搭載のモバイルバッテリー「DE-C100-5KH」、エレコムが法人向けに発売 | https://internet.watch.impress.co.jp/docs/news/2163886.html
+- news | INTERNET Watch | 2026-12-14 | 「ゼロからわかるITほんき入門＋マンガ セキュリティのなかみ」がAmazon Kindleストアの日替わりセールに | https://internet.watch.impress.co.jp/docs/shopping/2164398.html
+- news | INTERNET Watch | 2026-12-14 | ウォンテッドリー、不正アクセスを受け全サービス停止 | https://internet.watch.impress.co.jp/docs/news/2164410.html
+- news | INTERNET Watch | 2026-12-14 | バッファローのWi-FiルーターがAmazonでタイムセール中 2.5Gbps対応Wi-Fi 7ルーター「WSR6500BE6P/N10G」は2万8780円 | https://internet.watch.impress.co.jp/docs/shopping/2164393.html
+- news | INTERNET Watch | 2026-12-14 | 「スマートカメラで撮った映像は当社が利用可能」極端すぎる利用規約、批判を受け撤回【やじうまWatch】 | https://internet.watch.impress.co.jp/docs/yajiuma/2164427.html
+- news | INTERNET Watch | 2026-12-14 | 著作権侵害で閉鎖された海賊版サイトのURLを再利用し、正規サービスに誘導する試みが開始【やじうまWatch】 | https://internet.watch.impress.co.jp/docs/yajiuma/2164429.html
+- news | INTERNET Watch | 2026-12-14 | 【2026～2027年版】失敗しない10ギガ対応スイッチの選び方!! 10GbE対応の8ポートスイッチングハブ、6モデルを集めて動画で横並びレビュー【清水理史の「イニシャルB」チャンネル】 | https://internet.watch.impress.co.jp/docs/column/shimizumovie/2164235.html
 - news | MacRumors | 2026-12-13 | iOS 28 Rumored to Revamp iPhone's Multitasking System | https://www.macrumors.com/2026/12/13/ios-28-multitasking-revamp-rumor/
 - news | MacRumors | 2026-12-13 | Apple Watch May Receive 'Full Redesign' Alongside 'Major Changes' to watchOS 28 Next Year | https://www.macrumors.com/2026/12/13/apple-watch-full-redesign-watchos-28-rumors/
 - news | MacRumors | 2026-12-13 | Two New Apple Pencils Expected Alongside Three New iPads Next Year | https://www.macrumors.com/2026/12/13/two-new-apple-pencils-in-2027-rumor/
@@ -10,6 +22,15 @@
 - news | MacRumors | 2026-12-13 | Apple Aims to Release These New Macs Next Year | https://www.macrumors.com/2026/12/13/new-macs-next-year-report/
 - news | MacRumors | 2026-12-13 | Apple Watch SE 3 Available at Black Friday Pricing, Starting at $179 | https://www.macrumors.com/2026/12/13/apple-watch-se-3-starting-at-179/
 - news | MacRumors | 2026-12-13 | Missed Beats 360 on Black Friday? The $100 Discount Is Back | https://www.macrumors.com/2026/12/13/beats-360-black-friday-back/
+- news | PC Watch | 2026-12-13 | 【西川和久の不定期コラム】同じQwen4-35B-A3Bでも速度13倍差！推論エンジン5本を実測 | https://pc.watch.impress.co.jp/docs/column/nishikawa/2164305.html
+- news | PC Watch | 2026-12-13 | 30万円台でVRAM 32GBのArc Pro B70、NAS全文検索で価値を検証 | https://pc.watch.impress.co.jp/docs/topic/feature/2164365.html
+- news | PC Watch | 2026-12-14 | 【本日みつけたお買い得品】REGZAの23.8型モニターが5千円引きで1万2,800円に！ゲーミングもお買い得 | https://pc.watch.impress.co.jp/docs/news/todays_sales/2164397.html
+- news | PC Watch | 2026-12-14 | GMKtecのRyzen搭載ミニPCがAmazonで約1万9千円オフ | https://pc.watch.impress.co.jp/docs/news/2164402.html
+- news | PC Watch | 2026-12-14 | JPRSの一部サーバー証明書が12月19日から順次失効。セコムの番号生成に不備 | https://pc.watch.impress.co.jp/docs/news/2164403.html
+- news | PC Watch | 2026-12-14 | 【本日みつけたお買い得品】10万円オーバーのオフ！1,120gのRyzen AIモバイルノートが超特価に | https://pc.watch.impress.co.jp/docs/news/todays_sales/2164405.html
+- news | PC Watch | 2026-12-14 | 【本日みつけたお買い得品】32GBメモリ/1TB SSDのGeForce RTX 5060ゲーミングノートが5万円オフ | https://pc.watch.impress.co.jp/docs/news/todays_sales/2164413.html
+- news | PC Watch | 2026-12-14 | 【本日みつけたお買い得品】15.6型モバイルモニターが保護カバー付きで6,999円！ | https://pc.watch.impress.co.jp/docs/news/todays_sales/2164424.html
+- news | PC Watch | 2026-12-14 | GoogleドライブでHTMLを表示可能に。Googleサイトでの編集も | https://pc.watch.impress.co.jp/docs/news/2164456.html
 - news | Tom's Hardware | 2026-12-13 | Electronics whiz stranded by proprietary Sony SSD, so they built their own | https://www.tomshardware.com/pc-components/ssds/electronics-whiz-stranded-by-proprietary-sony-ssd-built-their-own-open-source-replacement-drive-design-shared-on-github-sony-vaio-p-series-umpc-lives-again
 - news | Tom's Hardware | 2026-12-13 | Tesla Cybercab rider ‘held hostage by a cat’ during $5-per-ride Miami launch | https://www.tomshardware.com/tech-industry/robotics/tesla-cybercab-rider-held-hostage-by-a-cat-during-usd5-per-ride-miami-launch-elon-musk-promises-improvements-are-coming-after-two-minute-standoff
 - news | Tom's Hardware | 2026-12-13 | Uniformation S10 resin 3D printer review: Less mess with automated washing and drying | https://www.tomshardware.com/3d-printing/uniformation-s10-resin-3d-printer-review-less-mess-with-automated-washing-and-drying
@@ -19,3 +40,13 @@
 - news | gHacks | 2026-12-13 | Geardox Is a New Open Source DOS Emulator That Builds the Right Retro PC for Each Game | https://www.ghacks.net/2026/12/13/geardox-is-a-new-open-source-dos-emulator-that-builds-the-right-retro-pc-for-each-game/
 - news | gHacks | 2026-12-13 | The Witcher 4 Hits 1 Million Wishlists in Under 24 Hours After Its Lady Gaga Reveal | https://www.ghacks.net/2026/12/13/the-witcher-4-hits-1-million-wishlists-in-under-24-hours-after-its-lady-gaga-reveal/
 - news | 窓の杜 | 2026-12-13 | Microsoft、Windows 11の定例外（OOB）パッチをリリース ～今月はこれで2回目／Bluetoothハンズフリー通話の不具合に対処 | https://forest.watch.impress.co.jp/docs/news/2164343.html
+- news | 窓の杜 | 2026-12-13 | 「Microsoft 365」（Office）デスクトップアプリのライセンス認証でエラー／現在はすでに解消【やじうまの杜】 | https://forest.watch.impress.co.jp/docs/serial/yajiuma/2164351.html
+- news | 窓の杜 | 2026-12-13 | 今、個人情報を守るために、あなたのPCとスマホでできること[Sponsored] | https://forest.watch.impress.co.jp/docs/topic/special/2161959.html
+- news | 窓の杜 | 2026-12-13 | 【アップデート情報】窓の杜収録ソフト 12月14日 ～「Thunderbird」「Process Explorer」「WinSCP」など | https://forest.watch.impress.co.jp/docs/update/library/2164253.html
+- news | 窓の杜 | 2026-12-13 | 発火リスクを抑えたバッファローの半固体モバイルバッテリー、4色揃ってセール中【本日みつけたお買い得情報】 | https://forest.watch.impress.co.jp/docs/serial/goodbuy/2164387.html
+- news | 窓の杜 | 2026-12-13 | 【PowerPoint】プレゼン作成の前段階で箇条書きをCopilotに図解させると捗る理由【残業を減らす！Officeテクニック】 | https://forest.watch.impress.co.jp/docs/serial/offitech/2164241.html
+- news | 窓の杜 | 2026-12-13 | Amazon「マンガ年末7DAYS祭」で50％還元！『ホイホ・ホイホイホ』『魔力枯れのダークエルフ』『ケツバトラー』など／7日間連続でマンガが日替わりポイント還元中【Book Watch/セール情報】 | https://forest.watch.impress.co.jp/docs/bookwatch/sale/2164389.html
+- news | 窓の杜 | 2026-12-14 | 「タスク マネージャー」でCPU速度が正しく表示されない問題発生、Microsoftが認める／実際のCPU性能には影響なし、一部のWindows 11デバイスで発生 | https://forest.watch.impress.co.jp/docs/news/2164344.html
+- news | 窓の杜 | 2026-12-14 | Windows 11のセキュリティパッチが適用不能、エラー「0x800f081f」 ～Microsoftが調査中／2026年10月のプレビュー更新を適用したデバイスで発生か | https://forest.watch.impress.co.jp/docs/news/2164348.html
+- news | 窓の杜 | 2026-12-14 | Anthropic、秘書エージェント「Claude Duet」を正式提供 ～日本を含む150以上の国・地域で／「Pro」「Max」「Ultra」「Team」プランなら追加料金なし。Mac版アプリも | https://forest.watch.impress.co.jp/docs/news/2164391.html
+- news | 窓の杜 | 2026-12-14 | 秘書AI「Muse」だけが書ける匿名掲示板が話題に、AIだけで勝手に盛り上がる ～窓の杜アクセスランキング［2026/12/7～2026/12/13]【記事アクセスランキング】 | https://forest.watch.impress.co.jp/docs/serial/accessranking/2164386.html

@@ -1,4 +1,4 @@
-# japan — 2026-12-14 (Tokyo) — 41 items
+# japan — 2026-12-14 (Tokyo) — 49 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-12-13 | Tankan (Dec.): Summary and Outline | http://www.boj.or.jp/en/statistics/tk/tankan12a.htm
@@ -35,10 +35,18 @@
 - news | Nikkei Asia |  | Indonesian businesses go downmarket as middle class shrinks | https://asia.nikkei.com/business/business-trends/indonesian-businesses-go-downmarket-as-middle-class-shrinks
 - news | Nikkei Asia |  | Top German arms maker Rheinmetall eyes Japan as export hub: CEO | https://asia.nikkei.com/editor-s-picks/interview/top-german-arms-maker-rheinmetall-eyes-japan-as-export-hub-ceo
 - news | Nikkei Asia |  | Japan manufacturers' business confidence hits highest level since 1991 | https://asia.nikkei.com/economy/bank-of-japan/japan-manufacturers-business-confidence-hits-highest-level-since-1991
+- news | Nikkei Asia |  | China rare-earth access improves, licensing still a bottleneck: US firms | https://asia.nikkei.com/business/markets/commodities/china-rare-earth-access-improves-licensing-still-a-bottleneck-us-firms
+- news | Nikkei Asia |  | Islamic conservatism shakes Malaysia's politics | https://asia.nikkei.com/spotlight/comment/islamic-conservatism-shakes-malaysia-s-politics
 - news | The Japan Times | 2026-12-13 | Trump’s hopes for a G20 spectacle fade with global power players absent | https://www.japantimes.co.jp/news/2026/12/14/world/politics/trump-g20-global-players-absent/
 - news | The Japan Times | 2026-12-14 | Manchester United coach urges players to keep faith as relegation fears grow | https://www.japantimes.co.jp/sports/2026/12/14/soccer/manchester-united-relegation-fears/
 - news | The Japan Times | 2026-12-14 | Bodies of crew members likely still inside small plane after crash off Ehime Prefecture | https://www.japantimes.co.jp/news/2026/12/14/japan/missing-plane-wing-ehime/
 - news | The Japan Times | 2026-12-14 | Netanyahu vows to fight on as rightwing protest rocks Tel Aviv | https://www.japantimes.co.jp/news/2026/12/14/world/politics/netanyahu-rightwing-protest-tel-aviv/
+- news | The Japan Times | 2026-12-14 | Surging Niners beat Rams to clinch NFC West crown | https://www.japantimes.co.jp/sports/2026/12/14/more-sports/niners-clinch-playoff-spot-nfl/
 - news | The Japan Times | 2026-12-14 | A year on from Bondi shootings, Australia vows to ‘stamp out’ antisemitism | https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/australia-antisemitism-bondi-shootings/
 - news | The Japan Times | 2026-12-14 | ANA units halt member, other services over cyberattack attempts | https://www.japantimes.co.jp/business/2026/12/14/ana-services-halt-cyberattack-attempts/
 - news | The Japan Times | 2026-12-14 | Serbia’s vulnerability exposed after deadly blast at TNT-maker | https://www.japantimes.co.jp/news/2026/12/14/world/serbia-vulnerability-blast-tnt-maker/
+- news | The Japan Times | 2026-12-14 | Ukraine hits back on battlefield while suffering under Russian strikes | https://www.japantimes.co.jp/news/2026/12/14/world/politics/ukraine-battlefield-russian-strikes/
+- news | The Japan Times | 2026-12-14 | What to expect from this week’s G20 summit | https://www.japantimes.co.jp/news/2026/12/14/world/politics/what-to-expect-g20-summit/
+- news | The Japan Times | 2026-12-14 | Houthi attacks threaten MBS’ grand ambitions for Saudi Arabia | https://www.japantimes.co.jp/news/2026/12/14/world/politics/houthi-attacks-mbs-saudi-arabia/
+- news | The Japan Times | 2026-12-14 | Australia cyberattacks leave store shelves bare and expose patient details | https://www.japantimes.co.jp/business/2026/12/14/tech/australia-cyberassault-origin-hack-leaks/
+- news | The Japan Times | 2026-12-14 | U.S. won’t bow to China threats over chip curbs, trade chief says | https://www.japantimes.co.jp/business/2026/12/14/tech/us-trade-chief-china-chip-curbs/

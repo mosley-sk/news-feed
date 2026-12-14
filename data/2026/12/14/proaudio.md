@@ -1,4 +1,4 @@
-# proaudio — 2026-12-14 (Tokyo) — 375 items
+# proaudio — 2026-12-14 (Tokyo) — 380 items
 # kind | source | published | title | link
 
 - blog | A Sound Effect | 2026-10-28 | Horror Sound: How the Scariest Sounds in Film, TV & Games Are Made | https://www.asoundeffect.com/ultimate-guide-horror-sound/
@@ -31,6 +31,8 @@
 - news | AV Watch | 2026-12-12 | SGENEから“ガラス振動板DD + BA”で2万円台「Ruri 瑠璃」登場。試聴した | https://av.watch.impress.co.jp/docs/news/2164312.html
 - news | AV Watch | 2026-12-12 | AIAIAI、バッテリも内蔵したポータブルワイヤレス・モニタースピーカー | https://av.watch.impress.co.jp/docs/news/2164313.html
 - news | AV Watch | 2026-12-12 | Switch 2専のスタンドにもなるキャリングポーチ、LEPIC GAMING「PITA STANDING POUCH」 | https://av.watch.impress.co.jp/docs/news/2164315.html
+- news | AV Watch | 2026-12-13 | AIに相談して音をカスタムする時代に!? Westone復活、伝説のヘッドフォン開発者も来日。ポタフェス佐々木的注目展示 | https://av.watch.impress.co.jp/docs/topic/2164346.html
+- news | AV Watch | 2026-12-14 | Netflix「朝のSTARTO」配信開始。大晦日“カウコン”事前番組 | https://av.watch.impress.co.jp/docs/news/2164455.html
 - official | Ableton | 2026-09-14 | Sampling the Collection: More Samples from the Powerhouse | https://www.ableton.com/en/blog/sampling-the-collection-more-samples-from-the-powerhouse/
 - official | Ableton | 2026-09-28 | Learn Music Production in Live Lite: A Complete Beginner Course | https://www.ableton.com/en/blog/learn-music-production-in-live-lite/
 - official | Ableton | 2026-10-16 | Carmen Villain: Music Is A Cracked Mirror | https://www.ableton.com/en/blog/carmen-villain-music-is-a-cracked-mirror/
@@ -76,6 +78,7 @@
 - news | DTMステーション | 2026-12-07 | 机に置いただけのスピーカーが激変!? 音場補正RoomTuneを内蔵した英audientの第3世代iD2、iD2+、iD4+を試してみた | https://www.dtmstation.com/archives/82422.html
 - news | DTMステーション | 2026-12-10 | 歌ってみたはYouTubeならOK、Xは要注意!? M3のJASRACラウンジでボカロP・ねじ式さんと学ぶ、音楽で生きるための著作権 | https://www.dtmstation.com/archives/81403.html
 - news | DTMステーション | 2026-12-12 | 指1本で、スイッチ1つで、VRで演奏する。誰もが音楽を楽しむための楽器と技術が集結した「MIDI MEETUP 2026」レポート | https://www.dtmstation.com/archives/82276.html
+- news | DTMステーション | 2026-12-14 | Roland Boutiqueの新世代シンセはDTMでどこまで使える？JUPITER-08とn/visionの実力とDAW連携を徹底検証 | https://www.dtmstation.com/archives/82522.html
 - news | FOH | 2026-12-09 | STAGETEC Boosts AXIO Interoperability with AES67/ST2110 and NMOS Support | https://fohonline.com/blogs/new-gear/stagetec-boosts-axio-interoperability-with-aes67-st2110-and-nmos-support/
 - news | FOH | 2026-12-09 | Karnivool Tours Australia with Sennheiser Spectera | https://fohonline.com/featured/karnivool-tours-australia-with-sennheiser-spectera/
 - news | FOH | 2026-12-11 | Meyer Sound Expands Hands-On Training for Audio Professionals | https://fohonline.com/featured/meyer-sound-expands-hands-on-training-for-audio-professionals/
@@ -376,3 +379,5 @@
 - news | サウンド＆レコーディング・マガジン | 2026-12-11 | Nujabesの音楽祭『flows』が12/27開催！BudaMunk、Shingo Takahashiなど追加ラインナップを発表 | https://www.snrec.jp/entry/2026/12/11/181303
 - news | サウンド＆レコーディング・マガジン | 2026-12-11 | NAOTO（ORANGE RANGE） のプライベート・スタジオ「NAOTOnoHEYA（SUPER ((ECHO)) ENGINEER）」。DIYで音響を調整、鮮度抜群の沖縄サウンドをパッケージできる空間に | https://www.snrec.jp/entry/ex/special/ps2027_naoto
 - news | サウンド＆レコーディング・マガジン | 2026-12-11 | 最初の1曲は、音楽理論の“挨拶レベル“から始めよう！ 「正しさの呪縛」から抜け出す思考法｜連載「挫折するDTMer、完成させるDTMer」第4話・前編 | https://www.snrec.jp/entry/ex/column/dtmer-ep4-part1
+- news | サウンド＆レコーディング・マガジン | 2026-12-14 | TASCAM「CD-200MKII」「CD-200BTMKII」発売。業務用CDプレイヤーの選択肢が減少する現状に応える、定番機器の新モデル | https://www.snrec.jp/entry/2026/12/14/110000
+- news | サウンド＆レコーディング・マガジン | 2026-12-14 | サブウーファーへの接続も可能！ 最大2.1chの音響補正をスタンドアローンで完結するプロセッサー。IK MULTIMEDIA ARC Studio+ レビュー | https://www.snrec.jp/entry/product/ik-multimedia_arc-studio-plus

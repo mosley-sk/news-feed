@@ -1,4 +1,4 @@
-# markets — 2026-12-14 (Tokyo) — 19 items
+# markets — 2026-12-14 (Tokyo) — 21 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-13 | Goldman Sachs says buy these stocks ahead of 2027 | https://www.cnbc.com/2026/12/13/goldman-sachs-stocks-to-buy-into-2027.html
@@ -20,3 +20,5 @@
 - news | WSJ Markets | 2026-12-14 | The G-20 Is Pumping Up the Newest U.S. Epicenter for Wealth and Power | https://www.wsj.com/economy/the-g-20-is-pumping-up-the-newest-u-s-epicenter-for-wealth-and-power-41dc7041?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-14 | Gold Ticks Up as Markets Weigh Rate Headwinds Against Haven Flows | https://www.wsj.com/finance/commodities-futures/gold-ticks-up-as-markets-weigh-rate-headwinds-against-haven-flows-87fb8df1?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-14 | Yen Consolidates, But May Strengthen Amid Forex Intervention Risks | https://www.wsj.com/finance/currencies/yen-consolidates-but-may-strengthen-amid-forex-intervention-risks-a5609219?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-14 | Americans Headed Into Retirement Are Loaded With Stocks—and Rethinking the Risks | https://www.wsj.com/finance/investing/americans-headed-into-retirement-are-loaded-with-stocksand-rethinking-the-risks-dcaf3f5c?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-14 | Baker Hughes to Sell Subsea and Flexibles Business to Expro in $3.5 Billion Deal | https://www.wsj.com/business/energy-oil/baker-hughes-to-sell-subsea-and-flexibles-business-to-expro-in-3-5-billion-deal-ceb051a3?mod=rss_markets_main

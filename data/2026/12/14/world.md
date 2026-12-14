@@ -1,4 +1,4 @@
-# world — 2026-12-14 (Tokyo) — 86 items
+# world — 2026-12-14 (Tokyo) — 97 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-13 | Why Japan’s male-only royal succession rules are sparking protests | https://www.aljazeera.com/news/2026/12/13/why-japans-male-only-royal-succession-rules-are-sparking-protests?traffic_source=rss
@@ -42,11 +42,19 @@
 - news | Al Jazeera | 2026-12-14 | Democrats announce Philadelphia as pick for 2028 presidential convention | https://www.aljazeera.com/news/2026/12/14/democrats-announce-philadelphia-as-pick-for-2028-presidential-convention?traffic_source=rss
 - news | Al Jazeera | 2026-12-14 | Former Canadian Prime Minister and G20 pioneer Paul Martin dies at 88 | https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss
 - news | Al Jazeera | 2026-12-14 | Elephant deaths raise alarm over Kenya’s shrinking wildlife habitats | https://www.aljazeera.com/news/2026/12/14/elephant-deaths-raise-alarm-over-kenyas-shrinking-wildlife-habitats?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Le Pen’s curious far-right campaign in France’s far-flung Mayotte | https://www.aljazeera.com/video/newsfeed/2026/12/14/le-pens-curious-far-right-campaign-in-frances-far-flung-mayotte?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Israeli teens confronted after spitting at Armenian monastery | https://www.aljazeera.com/video/newsfeed/2026/12/14/israeli-teens-confronted-after-spitting-at-armenian-monastery?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Forty Indian coal miners feared trapped after mine explosion | https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | New dawn for Italian football after under-17 World Cup win | https://www.aljazeera.com/video/newsfeed/2026/12/14/new-dawn-for-italian-football-after-under-17-world-cup-win?traffic_source=rss
 - news | BBC World | 2026-12-13 | TV actor Lee Majors dies aged 87 | https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-13 | Israel's new foreign minister says suffering of Gazans is 'human tragedy' | https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-13 | A year on from Bondi shooting, a divided Australia looks for hope | https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-13 | Journey drummer Deen Castronovo dies aged 62 | https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-13 | Serbia explosion death toll rises to 14 as thousands still displaced | https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-13 | Should India's bank customers be worried about their money? | https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-14 | Canada's former Prime Minister Paul Martin dies aged 88 | https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-14 | Burnham will call out Putin if he joins G20 via video | https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-14 | 39 dead in earthquake in north-west China - state media | https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss
 - news | France 24 | 2026-12-13 | France seeks to give cancan dance a leg up with official heritage recognition | https://www.france24.com/en/culture/20261213-france-seeks-to-give-cancan-dance-a-leg-up-with-recognition-in-cultural-heritage-list
 - news | France 24 | 2026-12-13 | French right-wing mayor Lisnard launches presidential campaign | https://www.france24.com/en/french-right-wing-mayor-lisnard-launches-presidential-campaign
 - news | France 24 | 2026-12-13 | Ten-year-old girl, Holocaust survivors: the Bondi Beach victims | https://www.france24.com/en/live-news/20261213-ten-year-old-girl-holocaust-survivors-the-bondi-beach-victims
@@ -85,5 +93,8 @@
 - news | The Guardian World | 2026-12-14 | Woolworths suffers $180m hit after cyber-attack as supermarket warns of further losses | https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses
 - news | The Guardian World | 2026-12-14 | Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88 | https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88
 - news | The Guardian World | 2026-12-14 | Nacc finds ‘serious corrupt conduct’ after federal agency head gave $77,000 contract to friend | https://www.theguardian.com/australia-news/2026/dec/14/nacc-corruption-aged-care-head-gave-77000-dollar-contract-to-friend-ntwnfb
+- news | The Guardian World | 2026-12-14 | Coalition secures largest parliamentary majority in Victoria’s history as final lower house seats decided | https://www.theguardian.com/australia-news/2026/dec/14/victoria-election-final-seats-count-coalition-secures-majority-in-history-labor-wiped-out
+- news | The Guardian World | 2026-12-14 | Teenager in Australia admits to helping plot murder for notorious violent crime syndicate | https://www.theguardian.com/australia-news/2026/dec/14/teenager-in-australia-pleads-guilty-foxtrot-criminal-network-sweden-ntwnfb
+- news | The Guardian World | 2026-12-14 | ‘Grave allegations’ about Mick Gatto’s role on Big Build projects to be probed at inquiry | https://www.theguardian.com/australia-news/2026/dec/14/mick-gatto-cfmeu-big-build-royal-commission-victoria-ntwnfb
 - official | UN News | 2026-12-12 | ‘More than a seat at the table’: Young people push for influence at first UN Youth Townhall | https://news.un.org/feed/view/en/story/2026/12/1168994
 - official | UN News | 2026-12-13 | Treating malnutrition, one child at a time in central Haiti | https://news.un.org/feed/view/en/story/2026/12/1168986

@@ -1,4 +1,4 @@
-# culture — 2026-12-14 (Tokyo) — 18 items
+# culture — 2026-12-14 (Tokyo) — 25 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-13 | SNL Weekend Update skewers Nicky Hiltons viral lobster salad comments | https://mashable.com/entertainment/snl-weekend-update-lobster-salad-niky-nicky-hilton
@@ -16,6 +16,13 @@
 - news | Polygon | 2026-12-13 | CD Projekt Red Officially Reveals How The Witcher 4 Landed Lady Gaga | https://www.polygon.com/the-witcher-4-lady-gaga-aurelia-interview-cdpr/
 - news | Polygon | 2026-12-13 | 27 Years Later, One of the Best Animated Sci-Fi Movies Ever Made Is Now on HBO Max | https://www.polygon.com/the-iron-giant-streaming-hbo-max-december-2026/
 - news | Polygon | 2026-12-13 | Fire Emblem: Fortune’s Weave Fans Need to Play This Epic RPG With a Massive Cast | https://www.polygon.com/fire-emblem-fortunes-weave-suikoden-2/
+- news | Polygon | 2026-12-13 | 28 Years Later, The X-Files’ Best Christmas Episode Is Still a Perfect Ghost Story | https://www.polygon.com/x-files-how-the-ghosts-stole-christmas-special-28th-anniversary/
+- news | Polygon | 2026-12-13 | Fortnite Officially Teams Up With Avengers: Doomsday for Exclusive Trailer | https://www.polygon.com/fortnite-avengers-doomsday-trailer/
+- news | Polygon | 2026-12-14 | 10 X-Men Movie Scenes That Are 10/10 Masterpieces | https://www.polygon.com/best-x-men-franchise-movie-scenes/
+- news | Polygon | 2026-12-14 | 5 Sci-Fi Book Trilogies Where Every Entry Is Perfect | https://www.polygon.com/sci-fi-book-perfect-trilogies/
+- news | Polygon | 2026-12-14 | Pokémon Horizons Officially Returns to Netflix in 2027 | https://www.polygon.com/pokemon-horizons-season-4-netflix-2027-release-date/
+- news | Polygon | 2026-12-14 | Cyberpunk 2077 Is Getting an Official Sci-fi Movie Adaptation | https://www.polygon.com/cyberpunk-2077-movie-adaptation-paramount-cd-projekt-red/
 - news | Rolling Stone | 2026-12-13 | Mick Jagger, Bruce Springsteen, Michael Stipe, Patti Smith, Trey Anastasio Rock NYC Club | https://www.rollingstone.com/music/music-features/jagger-springsteen-stipe-anastasio-irving-plaza-watt-smith-1235675300/
 - news | Rolling Stone | 2026-12-13 | Lee Majors, Star of ‘The Six Million Dollar Man,’ Dead at 87 | https://www.rollingstone.com/tv-movies/tv-movie-news/lee-majors-six-million-dollar-man-fall-guy-actor-dead-obit-1235675336/
 - news | Rolling Stone | 2026-12-13 | Deen Castronovo, Longtime Journey Drummer, Dead at 62 | https://www.rollingstone.com/music/music-news/deen-castronovo-journey-drummer-dead-obituary-1235675345/
+- news | Rolling Stone | 2026-12-14 | Yola Helps Warren Haynes’ 2026 Christmas Jam Hit a New Peak | https://www.rollingstone.com/music/music-features/2026-christmas-jam-recap-yola-1235675436/

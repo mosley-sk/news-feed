@@ -1,4 +1,4 @@
-# media — 2026-12-14 (Tokyo) — 194 items
+# media — 2026-12-14 (Tokyo) — 199 items
 # kind | source | published | title | link
 
 - news | Adweek | 2026-12-11 | Monday, Dec. 7 Daily Cable News Ratings: Rachel Maddow is No.1 at 9 p.m. | https://www.adweek.com/tvnewser/monday-dec-7-daily-cable-news-ratings-rachel-maddow-is-no1-at-9-pm/
@@ -33,6 +33,9 @@
 - news | Deadline | 2026-12-13 | ‘The Family Stone’ Sequel Wraps Production: “A Most Deeply Meaningful Experience” | https://deadline.com/2026/12/the-family-stone-sequel-wraps-production-1237249187/
 - news | Deadline | 2026-12-13 | ‘Bionic Woman’s Lindsay Wagner Pays Tribute To Lee Majors, Recounts “Fondest Memories” With ‘Six Million Dollar Man’ Co-Star | https://deadline.com/2026/12/lee-majors-tribute-bionic-woman-lindsay-wagner-1237249192/
 - news | Deadline | 2026-12-13 | Lee Majors Tributes: William Shatner, Rob Lowe, Bruce Campbell & More Remember The “Legend” As “A Good Man And A True Professional” | https://deadline.com/2026/12/lee-majors-tributes-william-shatner-rob-lowe-bruce-campbell-1237249235/
+- news | Deadline | 2026-12-13 | ‘Book of Mormon’ Broadway Crew Member Dies From Heart Attack Before Saturday Matinee | https://deadline.com/2026/12/book-of-mormon-broadway-crew-member-dies-heart-attack-1237249252/
+- news | Deadline | 2026-12-14 | One Year Later, Jake Reiner Sets The Record Straight About His Parents’ Death | https://deadline.com/2026/12/jake-reiner-on-the-night-rob-michelle-reiner-died-1237249264/
+- news | Deadline | 2026-12-14 | Denis Villeneuve Reveals The “Most Important Decision” He’ll Make For His Bond Movie | https://deadline.com/2026/12/denis-villeneuve-bond-most-important-decision-1237249288/
 - news | Digiday | 2026-12-09 | Future of TV Briefing: CTV ads need to stop being graded like Google & Meta | https://digiday.com/future-of-tv/future-of-tv-briefing-ctv-ads-need-to-stop-being-graded-like-google-meta/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
 - news | Digiday | 2026-12-09 | Butler/Till will put a fifth of its buying through agents next year, under supervision | https://digiday.com/media-buying/butler-till-will-put-a-fifth-of-its-buying-through-agents-next-year-under-supervision/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
 - news | Digiday | 2026-12-09 | What agencies should look for when buying AVOD streaming | https://digiday.com/sponsored/what-agencies-should-look-for-when-buying-avod-streaming/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
@@ -163,6 +166,8 @@
 - news | TheWrap | 2026-12-13 | ‘The Debut’ Makes Grand Indie Box Office Entrance With Best Theater Average of 2026 | https://www.thewrap.com/creative-content/movies/the-debut-makes-grand-indie-box-office-entrance-with-best-theater-average-of-2026/
 - news | TheWrap | 2026-12-13 | Robert De Niro Trashes Donald Trump During ‘SNL’ Appearance: ‘He’s Destroying This Country’ | https://www.thewrap.com/media-platforms/politics/robert-de-niro-trump-feud-snl-appearance/
 - news | TheWrap | 2026-12-13 | Lee Majors Remembered by Bruce Campbell, Lindsay Wagner, William Shatner and More | https://www.thewrap.com/culture-lifestyle/culture/lee-majors-dead-tributes-bruce-campbell-lindsay-wagner/
+- news | TheWrap | 2026-12-13 | Nancy Pelosi Reveals She Still Has the Trump Speech She Tore Up During His 2020 State of the Union | https://www.thewrap.com/media-platforms/politics/nancy-pelosi-kept-trump-speech-tore-up-2020-state-of-the-union/
+- news | TheWrap | 2026-12-14 | ‘Book of Mormon’ Broadway Crew Member Dies After Backstage Medical Emergency | https://www.thewrap.com/creative-content/theater/book-of-mormon-scott-dixon-dies-66/
 - news | Tubefilter | 2026-12-10 | YouTube is doubling down on BookTube with a dedicated destination page | https://www.tubefilter.com/2026/12/10/youtube-booktube-destination-page/
 - news | Tubefilter | 2026-12-10 | TikTok thinks brands will aura farm, slow down, and deliver lore drops in 2027 | https://www.tubefilter.com/2026/12/10/tiktok-next-2027-predictions-discovery-lore-drops/
 - news | Tubefilter | 2026-12-10 | Skydance wants to compete with YouTube, and it just surged ahead in Nielsen’s TV rankings | https://www.tubefilter.com/2026/12/10/skydance-ynon-kreiz-nielsen-the-gauge-tv-report/

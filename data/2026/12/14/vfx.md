@@ -1,4 +1,4 @@
-# vfx — 2026-12-14 (Tokyo) — 135 items
+# vfx — 2026-12-14 (Tokyo) — 137 items
 # kind | source | published | title | link
 
 - news | Animation World Network | 2026-12-08 | First 'Godzilla x Kong: Supernova' Trailer Arrives | https://www.awn.com/news/first-godzilla-x-kong-supernova-trailer-arrives
@@ -75,6 +75,8 @@
 - news | CGWORLD | 2026-12-11 | #25：VEXの世界へようこそ！ ノードを超えた表現へ『Houdini VEX プログラミング』 - 連載 | https://cgworld.jp/regular/202612-cgw341-book.html
 - news | CGWORLD | 2026-12-11 | 【テーマは"ゲームVFX"】『League of Legends』,『Diablo』や『God of War』のVFXアーティスト等が登壇。オンラインスキルアップイベント『Premier Insights Vol.6 ~Game VFX~』 - 特集 | https://cgworld.jp/article/1213premier-insights-vol6-game-vfx.html
 - news | CGWORLD | 2026-12-11 | セルシス、クリエイター・ファン・企業をつなぐ新サービス「Chiact」のオープンベータ版を提供開始。創作活動から仕事につながるプラットフォームに - ニュース | https://cgworld.jp/flashnews/02-2612-celsys.html
+- news | CGWORLD | 2026-12-13 | Epic Games、X記事「Building Mont-Saint-Michel with Astra inside Unreal Engine」公開 AIを活用したPCGツール開発と環境制作の実践 - ニュース | https://cgworld.jp/flashnews/01-202612-UE-GPT6.html
+- news | CGWORLD | 2026-12-14 | マウスコンピューター、12/10（木）にLive2D公認のクリエイター向けPCを発売。3グレード、計4モデルを展開 - ニュース | https://cgworld.jp/flashnews/1210live2dpc34.html
 - news | Cartoon Brew | 2026-12-08 | A Holiday Gift Guide For Artists, Animators, Designers, And More — Sparking Imagination With XPPen | https://www.cartoonbrew.com/sponsored-by-xp-pen/holiday-gift-guide-discounts-270213.html
 - news | Cartoon Brew | 2026-12-09 | ‘Aladdin,’ ‘Finding Nemo,’ ‘Jason And The Argonauts’ Join National Film Registry | https://www.cartoonbrew.com/classic/aladdin-finding-nemo-argonauts-national-film-registry-270332.html
 - news | Cartoon Brew | 2026-12-09 | Crunchyroll’s ‘Ghost Of Tsushima Legends’ Anime Gets Official Trailer | https://www.cartoonbrew.com/anime/ghost-of-tsushima-legends-trailer-270346.html
