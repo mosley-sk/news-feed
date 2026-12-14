@@ -1,4 +1,4 @@
-# japan — 2026-12-14 (Tokyo) — 96 items
+# japan — 2026-12-14 (Tokyo) — 97 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-12-13 | Tankan (Dec.): Summary and Outline | http://www.boj.or.jp/en/statistics/tk/tankan12a.htm
@@ -94,6 +94,7 @@
 - news | The Japan Times | 2026-12-14 | The world grieves for Punch the monkey as Chiba zoo probes cause of death | https://www.japantimes.co.jp/news/2026/12/14/japan/japan-fans-death-punch-monkey/
 - news | The Japan Times | 2026-12-14 | Berkshire-backed Itochu and Mitsubishi among trading houses interested in Tepco deal | https://www.japantimes.co.jp/business/2026/12/14/companies/japan-trading-firms-tepco-deal-interest/
 - news | The Japan Times | 2026-12-14 | Fukushima cuts cat euthanasia with help from private rescue groups | https://www.japantimes.co.jp/news/2026/12/14/japan/fukushima-cat-euthanasia-drop/
+- news | The Japan Times | 2026-12-14 | Japan’s figure skating future looks bright after dominant showing at Grand Prix Final | https://www.japantimes.co.jp/sports/2026/12/14/more-sports/japan-figure-skating-future/
 - news | The Japan Times | 2026-12-14 | Middle powers must build Asia’s next security network | https://www.japantimes.co.jp/commentary/2026/12/14/japan/middle-powers-asias-security-network/
 - news | The Japan Times | 2026-12-14 | Deadly hostage-taking dims Pakistan’s hopes of mining Balochistan’s riches | https://www.japantimes.co.jp/business/2026/12/14/companies/barrick-mining-pakistan-security-hostage/
 - news | The Japan Times | 2026-12-14 | Tokyo keeps second place as Seoul surpasses Singapore in global city ranking | https://www.japantimes.co.jp/news/2026/12/14/japan/society/global-city-rankings-mori-foundation/

@@ -1,4 +1,4 @@
-# tech — 2026-12-14 (Tokyo) — 128 items
+# tech — 2026-12-14 (Tokyo) — 133 items
 # kind | source | published | title | link
 
 - news | Hacker News (200+ points) | 2026-12-10 | The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth | https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth
@@ -19,6 +19,7 @@
 - news | Hacker News (200+ points) | 2026-12-13 | I’m leaving Canonical and planning to support open source software in Namibia | https://vurt.org/articles/leaving-canonical/
 - news | Hacker News (200+ points) | 2026-12-14 | CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key | https://nvd.nist.gov/vuln/detail/cve-2026-146431
 - news | Hacker News (200+ points) | 2026-12-14 | Young viewers are losing interest in AI-made content | https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/
+- news | MIT Technology Review | 2026-12-14 | Doctors are getting paid $500 an hour to create AI clones of themselves | https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/
 - blog | Simon Willison | 2026-12-13 | GPT-6.3 Astra is a beast at video creation and 3D modeling | https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
 - blog | Simon Willison | 2026-12-13 | shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) | https://simonwillison.net/2026/Dec/13/shot-scraper-video/
 - news | TechCrunch | 2026-12-13 | Researchers found that video games like Tetris can hinder AI cyberattacks | https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/
@@ -58,6 +59,7 @@
 - news | Techmeme | 2026-12-14 | Analysis: the US has enough workers for the data center buildout through 2028, but filling local gaps takes higher pay or more modular construction (SemiAnalysis) | https://www.techmeme.com/261214/p10#a261214p10
 - news | Techmeme | 2026-12-14 | A look at how police use Revelen's AI to trace shell casings in minutes; Revelen says experts verify matches, but critics warn of "rubber stamping" results (Aishvarya Kavi/New York Times) | https://www.techmeme.com/261214/p11#a261214p11
 - news | Techmeme | 2026-12-14 | South Korea, a top market for paid AI, plans to roll out free, state-backed AI services with SK Telecom, KT, and Kakao, using Kakao and LG AI models (Reuters) | https://www.techmeme.com/261214/p12#a261214p12
+- news | Techmeme | 2026-12-14 | Chinese state-backed server supplier H3C is halving its credit guarantee to buy Nvidia chips to $1B for April 2027 to May 2029, as companies brace for US curbs (Cheng Leng/Financial Times) | https://www.techmeme.com/261214/p13#a261214p13
 - news | The Register | 2026-12-13 | Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services | https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267
 - news | The Register | 2026-12-14 | Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks | https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291
 - news | The Register | 2026-12-14 | Cisco says Belgian copyright law is offside, will pull OpenDNS on Dec 17 | https://www.theregister.com/networks/2026/12/14/cisco-says-belgian-copyright-law-is-offside-will-pull-opendns-on-dec-17/5316299
@@ -69,6 +71,9 @@
 - news | The Verge | 2026-12-13 | My favorite albums of 2026 | https://www.theverge.com/entertainment/1055235/best-albums-of-2026
 - news | The Verge | 2026-12-13 | Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays | https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026
 - news | The Verge | 2026-12-13 | Justice made more music for GTA VI than the rest of their albums combined | https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview
+- news | The Verge | 2026-12-14 | Xbox walks back profanity suspensions over GTA 6 achievement | https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban
+- news | Wired | 2026-12-14 | Police-Tech Giant Axon Is Testing Surveillance Tools Its Own Ethics Advisers Warned Against | https://www.wired.com/story/axon-taser-drone-face-recognition-investigation/
+- news | Wired | 2026-12-14 | Our Favorite Oakywood Office Accessories Are Up to 30 Percent Off | https://www.wired.com/story/best-oakywood-deals-december-2026/
 - preprint | arXiv cs.RO (robotics) | 2026-12-14 | What Does GPT-6-Astra Score When Nothing Is Tailored to a Benchmark? | https://arxiv.org/abs/2612.17522
 - preprint | arXiv cs.RO (robotics) | 2026-12-14 | Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners | https://arxiv.org/abs/2612.17541
 - preprint | arXiv cs.RO (robotics) | 2026-12-14 | Keeping Features in View: Interval-Certified Visibility and Convergence of Hybrid Visual Servoing Under Sampled-Data Control | https://arxiv.org/abs/2612.17563

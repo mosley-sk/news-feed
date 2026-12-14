@@ -1,17 +1,17 @@
 # Candidates — 2026-12-14 (Tokyo) — last 24h
-# 937 items collected, 927 after mutes, 835 distinct stories; top stories per section below.
+# 981 items collected, 971 after mutes, 873 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (179 stories)
+## world (194 stories)
 - 9.0 | news | 5 sources: The Guardian World; Japan Today; France 24; BBC World +1 | 2026-12-13 | Burnham hopes to confront Putin over Ukraine at G20 summit | https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit
   > UK prime minister says he wants to ‘stay in the room’ and call for a ceasefire when Russian leader joins by video link Andy Burnham has said he will face down Vladimir Putin at his proposed video link appearance at the G20 summit, saying he intended not to leave the room but to confront him about the scale of the death toll in Ukraine. The prime minister said he hoped to speak directly to the…
   also: https://japantoday.com/category/world/uk%27s-burnham-vows-to-call-out-putin-over-ukraine-at-g20 https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20
 - 7.5 | news | 4 sources: BBC World; Al Jazeera; France 24; The Japan Times | 2026-12-14 | At least 39 dead as powerful earthquake strikes north-western China | https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china
   > An earthquake struck Huining County in northwestern China’s Gansu province early on Monday, killing at least 39 people and injuring 88 others, state media reported. State broadcaster CCTV showed footage of buildings reduced to rubble and said rescuers were searching for 41 people believed to be trapped beneath the debris.
   also: https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss
-- 6.0 | news | 3 sources: Japan Today; New York Times World; NPR World | 2026-12-14 | Earthquake in China kills at least 61 as rescuers search in freezing temperatures | https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china
+- 7.5 | news | 4 sources: Japan Today; New York Times World; NPR World; Al Jazeera | 2026-12-14 | Earthquake in China kills at least 61 as rescuers search in freezing temperatures | https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china
   > A strong earthquake struck northwestern China early Monday, killing at least 61 people, according to state media. Rescuers searched for people trapped in the rubble in freezing temperatures.
   also: https://japantoday.com/category/world/strong-earthquake-hits-china%27s-gansu-province-killing-at-least-14 https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html
 - 6.0 | news | 1 sources: The Guardian World | 2026-12-14 | EU meets to discuss Russian sanctions as Kallas says Zelenskyy should be at G20 – Europe live | https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates
@@ -22,9 +22,15 @@
 - 4.5 | news | 2 sources: The Guardian World; Al Jazeera | 2026-12-14 | China earthquake death toll rises to 61 as rescuers race to find survivors in sub-zero temperatures | https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures
   > The 5.4 magnitude quake in Gansu province also injured about 90 people, with dozens reportedly still trapped The death toll from an earthquake that struck…
   also: https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss
-- 4.5 | news | 2 sources: The Guardian World; France 24 | 2026-12-13 | Serbia: Death toll from factory blast rises to 13 | https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13
-  > Three days of national mourning begin in Serbia this Sunday following massive explosions at an explosives factory near Belgrade, which have killed more than a…
-  also: https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory
+- 4.5 | news | 2 sources: France 24; Al Jazeera | 2026-12-14 | UK accuses Russia of June cyberattack on British energy sector | https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector
+  > British Prime Minister Andy Burnham on Monday accused Russia of staging a cyberattack targeting the UK’s energy sector back in June. "Russian aggression…
+  also: https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss
+- 4.5 | news | 2 sources: BBC World; The Guardian World | 2026-12-14 | Somalia’s national airline takes off again 35 years after outbreak of civil war | https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu
+  > Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service Somali Airlines aircraft have taken to the…
+  also: https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss
+- 4.5 | news | 2 sources: DW World; The Guardian World | 2026-12-13 | Serbia begins three days of mourning after deadly blast at explosives factory | https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory
+  > Rescue operation continues as death toll rises to 13 and public is urged not to speculate about causes of explosion Death toll from factory blast rises to 13 –…
+  also: https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-world-4025-rdf
 - 4.0 | news | 3 sources: France 24; Al Jazeera; NPR World | 2026-12-13 | Israel's Eisenkot expected to meet Trump in Florida later this month | https://www.france24.com/en/middle-east/20261213-israel-s-eisenkot-expected-to-meet-trump-in-florida-later-this-month
   > Israel's new Prime Minister Gadi Eisenkot is expected to meet US President Donald Trump later this month for talks about the Iran war and the situation in…
   also: https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss https://www.npr.org/2026/12/14/nx-s1-6075965/trump-to-meet-israels-prime-minister-gadi-eisenkot
@@ -32,12 +38,8 @@
   > The Supreme Court heard arguments on third-country removals on Dec 9. One of those deported was a nursing assistant with a work permit, who was picked up at…
 - 3.0 | news | 1 sources: The Guardian World | 2026-12-13 | Bank of England expected to raise interest rates for second month in row | https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row
   > Decision amid concerns about entrenched inflation comes as households also face steep rise in energy bills The Bank of England is expected to raise interest…
-- 3.0 | news | 1 sources: The Guardian World | 2026-12-13 | Buckingham Palace issued warning after Andrew’s ‘money man’ visited North Korea | https://www.theguardian.com/uk-news/2026/dec/13/buckingham-palace-issued-warning-former-prince-andrew-money-man-north-korea
-  > Revelation about dealings between David Rowland and Kim Jong-un in 2011 comes as former prince also faces scrutiny over links to Colonel Gaddafi Buckingham…
-- 3.0 | news | 1 sources: Al Jazeera | 2026-12-13 | Israeli forces kill Palestinian girl as deadly attacks continue in Gaza | https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza?traffic_source=rss
-  > Three Palestinians killed in a strike on a tent as Israeli attacks continue despite a year-old 'ceasefire'.
 
-## japan (84 stories)
+## japan (85 stories)
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-14 | Bank of Japan Accounts (December 10) | http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm
   also: https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-14 | Japanese Government Bonds Held by the Bank of Japan | https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx
@@ -60,7 +62,7 @@
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-14 | What to expect from this week’s G20 summit | https://www.japantimes.co.jp/news/2026/12/14/world/politics/what-to-expect-g20-summit/
   > The meetings will unfold against an unsettled geopolitical backdrop, from wars in Ukraine and Iran to the widening scandal involving Nvidia.
 
-## markets (50 stories)
+## markets (59 stories)
 - 6.0 | news | 1 sources: WSJ Markets | 2026-12-14 | Yen Consolidates, But May Strengthen Amid Forex Intervention Risks | https://www.wsj.com/finance/currencies/yen-consolidates-but-may-strengthen-amid-forex-intervention-risks-a5609219?mod=rss_markets_main
   > The yen consolidated against other G-10 and Asian currencies in early trade.
 - 4.0 | news | 1 sources: CNBC Top News | 2026-12-12 | Vance tells Fortune 100 CEOs that Trump 'won the argument' on immigration | https://www.cnbc.com/2026/12/12/trump-vance-g20-leaders-summit.html
@@ -82,7 +84,7 @@
 - 3.0 | news | 1 sources: WSJ Markets | 2026-12-14 | Gold Ticks Up as Markets Weigh Rate Headwinds Against Haven Flows | https://www.wsj.com/finance/commodities-futures/gold-ticks-up-as-markets-weigh-rate-headwinds-against-haven-flows-87fb8df1?mod=rss_markets_main
   > Gold edged higher in Asia as the recent pullback in oil offered some tentative relief, tempering inflation concerns while softening the dollar and yields.
 
-## tech (136 stories)
+## tech (141 stories)
 - 5.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | VENOM: A Persistent Embodied Agent with Continuous Presence, Multi-Horizon Tasks, and Evidence-Preserving Memory | https://arxiv.org/abs/2612.18131
   > Embodied agents that run over extended periods face overlapping perception, live user interruptions, ongoing physical actions, and delayed commitments on one timeline. Keeping a process alive is not enough in this setting. Mid-route corrections should replace only the affected step without dropping the broader goal. Late hardware callbacks must not overwrite newer state, and past observations…
 - 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks | https://arxiv.org/abs/2612.18192
@@ -217,18 +219,26 @@
 - 1.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-14 | Difference in Task Performance on Sparse Speech Representations | https://arxiv.org/abs/2612.18817
   > Learning speech representations that are useful for a variety of downstream tasks has received considerable attention, due to the outstanding properties of Self-Supervised Learning (SSL) trained models. Despite advancements in modelling methods, understanding the difference in task performance on representations is limited. Mainly motivated by the no-free-lunch theorem and speech production, this…
 
-## music (54 stories)
+## music (62 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-13 | Tritonet Tritonet v4 | https://www.kvraudio.com/product/tritonet-v4-by-tritonet?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42240
   > Tritonet is a way of understanding harmony, built as an instrument for Ableton Live. At its centre is the Circle of Fifths. You turn it to choose a key and read the music from it the way a sailor reads a compass and a horizon: where you are, which notes are in play, and where the harmony is heading. Tritonet Brain works out the harmony of what you play: the scale, the chord and how it voices into…
+- 6.0 | news | 1 sources: KVR Audio top stories | 2026-12-13 | Cognitone updates Synfire Pro to v3.5 MCP | https://www.kvraudio.com/news/cognitone-updates-synfire-pro-to-v3-5-mcp-70562?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70562
+  > Cognitone has updated Synfire Pro , its music prototyping studio, to v3.5 MCP. Feature Enhancements Synfire Pro MCP: Claude, ChatGPT, or local AI models take control of Synfire to collaborate with you on projects, audio setup, learning, factories, and composing. Synthesizer V Studio Bridge: Synfire connects to the vocal synth and supplies it with lyrics and MIDI (MCP capable). Similarity search…
 - 5.5 | news | 2 sources: KVR Audio instruments news; KVR new plugins & apps | 2026-12-13 | Tupos Audio releases Tupos MPE Additive 0.9 - free additive synth with four-corner morph for macOS & Windows | https://www.kvraudio.com/news/tupos-audio-releases-tupos-mpe-additive-0-9---free-additive-synth-with-four-corner-morph-for-macos-and-windows-70557?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70557
   > Tupos Audio has released version 0.9 of Tupos MPE Additive , an expressive additive synthesizer for macOS and Windows. It is the third instrument in the Tupos MPE line, after Tupos MPE FM and Tupos MPE Subtractive. You shape a spectrum of partials directly, store four of those shapes in the corners of an X/Y pad and morph between them while you play. With an MPE controller, pressure and slide can…
   also: https://www.kvraudio.com/product/tupos-mpe-additive-by-tupos-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42243
+- 5.5 | news | 2 sources: KVR new plugins & apps; KVR Audio instruments news | 2026-12-13 | Quasi Audio Elegant – hypnotic basses and rolling arpeggios (AU / VST3) | https://www.kvraudio.com/product/elegant-hypnotic-basses-and-rolling-arpeggios-au-vst3-by-quasi-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42269
+  > ELEGANT — hypnotic basses and rolling arpeggios. Some synths shout. Elegant seduces. Hold one key and a bass line starts circling that you do not want to stop: pure tone, silky filter, arpeggios that shimmer and pull you in. Synth, step sequencer and drum machine in one window, inside your DAW. The sound. * Saw, pulse and three flavours of sub oscillator, plus noise, FM and pulse width modulation…
+  also: https://www.kvraudio.com/news/quasi-audio-releases-elegant---a-synth-for-hypnotic-basses-and-rolling-arpeggios-au-and-vst3-70564?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70564
+- 5.5 | news | 2 sources: KVR new plugins & apps; KVR Audio instruments news | 2026-12-14 | Offbeat Machines Integrated Amalgamator | https://www.kvraudio.com/product/integrated-amalgamator-by-offbeat-machines?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42276
+  > Offbeat Machines has released Integrated Amalgamator, a MIDI sequencer plug-in that turns up to eight notes into evolving patterns. Its playthrough lane lets you sequence the sequence length itself by programming how many notes play on each pass through the melody. Each playthrough also has its own melodic transformation. You can play five notes forward on the first pass, three notes with their…
+  also: https://www.kvraudio.com/news/offbeat-machines-releases-integrated-amalgamator---midi-sequencer-plugin-au-and-vst3-70567?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70567
 - 4.0 | news | 1 sources: Gearnews | 2026-12-13 | 5 Great Vintage ‘Toy’ Synths That Punched Above Their Weight | https://www.gearnews.com/5-vintage-toy-synths/
-  > A big price tag and brand don't always mean a synth is better. Sometimes, so-called toy synths have what it takes! The post 5 Great Vintage ‘Toy’ Synths That Punched Above Their Weight appeared first on gearnews.com .
+  > A big price tag and brand don't always mean a synth is better. Sometimes, so-called toy synths have what it takes! The post 5 Great Vintage ‘Toy’ Synths That…
 - 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-11 | Gumdrop Audio The Whole Jar - Nine Plug-ins for $69 | https://www.kvraudio.com/news/gumdrop-audio-the-whole-jar---nine-plug-ins-for-69-70526?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70526
-  > Until December 18, 2026, Gumdrop Audio is offering Gumdrop The Whole Jar , all nine of its one-gesture plug-ins, for $69. Anyone who buys the Jar by December 18 also gets every Gumdrop plug-in released after it, free. What's in the Jar Gumdrop Boing : a delay you throw. Gumdrop Snap : tightens a loose take onto your song's grid. Gumdrop Whee : slides notes into each other, with no MIDI to draw.…
+  > Until December 18, 2026, Gumdrop Audio is offering Gumdrop The Whole Jar , all nine of its one-gesture plug-ins, for $69. Anyone who buys the Jar by December…
 - 4.0 | news | 1 sources: KVR Audio instruments news | 2026-12-13 | Noixim Audio Releases Oddkeys – Vintage Sample & Chip Instrument for macOS (AU & VST3) | https://www.kvraudio.com/news/noixim-audio-releases-oddkeys-vintage-sample-and-chip-instrument-for-macos-au-and-vst3-70552?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70552
-  > Noixim Audio has released Oddkeys , a vintage sample and chip instrument for macOS (AU, VST3 and Standalone). Oddkeys is a toy keyboard that grew up a little: two layers play samples or oscillators (FM, phase distortion, clean or dirty 8-bit, Acid), and one big Character knob moves the sound from Clean to Tape to Pixel. Features: 134 presets in 13 categories: toy keys, tape keys, lo-fi, 8-bit,…
+  > Noixim Audio has released Oddkeys , a vintage sample and chip instrument for macOS (AU, VST3 and Standalone). Oddkeys is a toy keyboard that grew up a little:…
   also: https://www.kvraudio.com/news/noixim-audio-oddkeys-vintage-sample-and-chip-instrument-intro-offer---14-90-70553?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70553
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-13 | Michi71 Chai Latte | https://www.kvraudio.com/product/chai-latte-by-michi71?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42241
   > Chai Latte is a string machine as a plugin and standalone app for macOS, Windows and Linux: divide-down strings with an ensemble and a phaser, a small…
@@ -238,12 +248,6 @@
   > Authentic Soundware has released the Christmas Toolkit , a new sample library for the full version of Native Instruments Kontakt . It features three essential…
 - 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-10 | Panorama Audio Labs Releases Panomatrix - Multiband Dynamics & Saturation Processor | https://www.kvraudio.com/news/panorama-audio-labs-releases-panomatrix---multiband-dynamics-and-saturation-processor-70327?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70327
   > Panorama Audio Labs has released Panomatrix , a multiband matrix processor for mixing and mastering. Engineers can turn traditional mid-side and…
-- 4.0 | news | 1 sources: KVR Audio instruments news | 2026-12-13 | still.synth adds a synth engine to its chord instrument | https://www.kvraudio.com/news/still-synth-adds-a-synth-engine-to-its-chord-instrument-70550?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70550
-  > still.synth has updated still.synth , its chord instrument for macOS and Windows, with a synth engine of its own. Chords and basslines can now come from synths…
-- 4.0 | news | 1 sources: KVR Audio instruments news | 2026-12-12 | Arbust Audio Releases Frambuesa Hybrid Synthesizer (VST3) | https://www.kvraudio.com/news/arbust-audio-releases-frambuesa-hybrid-synthesizer-vst3-70539?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70539
-  > Arbust Audio has released Frambuesa , a hybrid synthesizer with 6 FM operators, 3 wavetable oscillators and 2,114 presets. It also has 18 codec modes. The…
-- 4.0 | news | 1 sources: KVR Audio instruments news | 2026-12-09 | VSTHubStudios releases New Skool Workstation – 5 Planets Edition (VST3) | https://www.kvraudio.com/news/vsthubstudios-releases-new-skool-workstation-5-planets-edition-vst3-70472?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70472
-  > VSTHubStudios has released New Skool Workstation – 5 Planets Edition , a virtual instrument and music production workstation that combines five musical worlds,…
 
 ## culture (46 stories)
 - 4.5 | news | 2 sources: Mashable; The Hollywood Reporter | 2026-12-14 | Joe Carnahan Used AI to Help Him Write ‘Bad Boys 5’ in Less Than a Month | https://www.hollywoodreporter.com/movies/movie-news/joe-carnahan-used-ai-help-write-bad-boys-5-1236775761/

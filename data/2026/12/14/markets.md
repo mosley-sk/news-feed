@@ -1,6 +1,7 @@
-# markets — 2026-12-14 (Tokyo) — 40 items
+# markets — 2026-12-14 (Tokyo) — 49 items
 # kind | source | published | title | link
 
+- news | CNBC Economy | 2026-12-14 | India’s retail inflation jumps to 6.17% in November, undershooting forecasts | https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html
 - news | CNBC Top News | 2026-12-13 | Goldman Sachs says buy these stocks ahead of 2027 | https://www.cnbc.com/2026/12/13/goldman-sachs-stocks-to-buy-into-2027.html
 - news | CNBC Top News | 2026-12-13 | What is neuralese? Why Microsoft is worried about how AI agents communicate | https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html
 - news | CNBC Top News | 2026-12-13 | 4 big things we're watching in the stock market this week | https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html
@@ -23,8 +24,12 @@
 - news | CNBC Top News | 2026-12-14 | UK says it's ‘almost certain’ Russia was behind energy cyberattack | https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html
 - news | CNBC Top News | 2026-12-14 | BP agrees $3.6 billion deal to end more than 60 years of North Sea production | https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html
 - news | CNBC Top News | 2026-12-14 | US Treasurys edge higher as investors weigh further rates hikes | https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html
+- news | CNBC Top News | 2026-12-14 | Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her | https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html
+- news | CNBC Top News | 2026-12-14 | The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets | https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html
 - news | MarketWatch Top Stories | 2026-12-13 | Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week. | https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-14 | The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise. | https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-14 | A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown | https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-14 | ‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right? | https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-13 | Hit By Harsh Winds in Crypto and Politics, Trumps Pivot to Hot New Market | https://www.wsj.com/finance/hit-by-harsh-winds-in-crypto-and-politics-trumps-pivot-to-hot-new-market-78d2393b?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-13 | Opinion | Work Gives More Than Charity | https://www.wsj.com/opinion/work-gives-more-than-charity-d8b399e2?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-13 | Oil Futures Edge Higher on Likely Technical Recovery | https://www.wsj.com/finance/commodities-futures/oil-futures-edge-higher-on-likely-technical-recovery-a4a2f82e?mod=rss_markets_main
@@ -41,3 +46,7 @@
 - news | WSJ Markets | 2026-12-14 | Carlsberg Launches IPO of India Business | https://www.wsj.com/finance/stocks/carlsberg-launches-ipo-of-india-business-0ad2dd93?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-14 | European Gas Prices Fall on Easing Supply Fears | https://www.wsj.com/finance/commodities-futures/european-gas-prices-fall-on-easing-supply-fears-64cedc44?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-14 | U.S. Futures Rise Ahead of Busy Week For Central Bank Rate Decisions | https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-busy-week-for-central-bank-rate-decisions-7689aa38?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-14 | Stock Market Today: Fragile Rebound Set to Extend | https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-14 | Real Estate Investors Have Found a Neat New Way to Offset Tax: Buy a Carwash | https://www.wsj.com/finance/investing/real-estate-investors-have-found-a-neat-new-way-to-offset-tax-buy-a-carwash-299b4e3c?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-14 | 2027 Will Be the Year of the Chip-Backed Bond | https://www.wsj.com/finance/investing/2027-will-be-the-year-of-the-chip-backed-bond-4de4a291?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-14 | A Market Downturn Could Change the Math for New Retirees | https://www.wsj.com/finance/investing/a-market-downturn-could-change-the-math-for-new-retirees-4e458975?mod=rss_markets_main

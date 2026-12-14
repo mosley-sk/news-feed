@@ -1,4 +1,4 @@
-# world — 2026-12-14 (Tokyo) — 160 items
+# world — 2026-12-14 (Tokyo) — 179 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-13 | Why Japan’s male-only royal succession rules are sparking protests | https://www.aljazeera.com/news/2026/12/13/why-japans-male-only-royal-succession-rules-are-sparking-protests?traffic_source=rss
@@ -68,6 +68,13 @@
 - news | Al Jazeera | 2026-12-14 | Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’ | https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss
 - news | Al Jazeera | 2026-12-14 | Aston Martin ends F1 deal with Ondas, US drone maker with links to Israel | https://www.aljazeera.com/sports/2026/12/14/aston-martin-ends-f1-deal-with-ondas-us-drone-maker-with-links-to-israel?traffic_source=rss
 - news | Al Jazeera | 2026-12-14 | Pro-Hezbollah protesters block roads near Lebanon’s central bank | https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | China, Japan and South Korea bring competing interests to G20 | https://www.aljazeera.com/economy/2026/12/14/china-japan-and-south-korea-bring-competing-interests-to-g20?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Israeli arms firms expand overseas factories to skirt boycotts, sanctions | https://www.aljazeera.com/news/2026/12/14/israeli-arms-firms-expand-overseas-factories-to-skirt-boycotts-sanctions?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | China earthquake kills at least 61: Why Gansu region is so vulnerable | https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | UK accuses Russia of cyberattack on energy sector this summer | https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Engineers struggle to rebuild hospitals damaged in Israel’s war on Gaza | https://www.aljazeera.com/features/2026/12/14/engineers-struggle-to-rebuild-hospitals-damaged-in-israels-war-on-gaza?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Why has Iran struck Kuwait’s airbase again? | https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Fred Vasseur resigns as Ferrari Formula One team principal | https://www.aljazeera.com/sports/2026/12/14/fred-vasseur-resigns-as-ferrari-formula-one-team-principal?traffic_source=rss
 - news | BBC Asia | 2026-12-14 | Scores killed as earthquake strikes mountainous Chinese region | https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-13 | TV actor Lee Majors dies aged 87 | https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-13 | Israel's new foreign minister says suffering of Gazans is 'human tragedy' | https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss
@@ -85,7 +92,9 @@
 - news | BBC World | 2026-12-14 | Nigeria ranks world's second-deadliest conflict nation after Ukraine | https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Race to find survivors as dozens feared trapped in India coal mine | https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | India's biggest airline cancels more than 200 flights after Microsoft outage | https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-14 | Israel's new cabinet approves inquiry into 7 October 2023 attack | https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-13 | Eastern Europe can teach Germany to adapt in times of crisis | https://www.dw.com/en/eastern-europe-can-teach-germany-to-adapt-in-times-of-crisis/a-80204280?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-13 | Serbian prosecutors probe deadly blast at explosives factory | https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-14 | Organ donation: Why Germany excludes potential donors | https://www.dw.com/en/organ-donation-why-germany-excludes-potential-donors/a-80210147?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-13 | France seeks to give cancan dance a leg up with official heritage recognition | https://www.france24.com/en/culture/20261213-france-seeks-to-give-cancan-dance-a-leg-up-with-recognition-in-cultural-heritage-list
 - news | France 24 | 2026-12-13 | French right-wing mayor Lisnard launches presidential campaign | https://www.france24.com/en/french-right-wing-mayor-lisnard-launches-presidential-campaign
@@ -107,6 +116,8 @@
 - news | France 24 | 2026-12-14 | UK accuses Russia of June cyberattack on British energy sector | https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector
 - news | France 24 | 2026-12-14 | Thousands of users report disruptions to Instagram, WhatsApp and other Meta platforms | https://www.france24.com/en/americas/20261214-thousands-of-users-report-disruptions-to-instagram-whatsapp-and-other-meta-platforms
 - news | France 24 | 2026-12-14 | French PM faces raft of new no-confidence votes as he desperately tries to force through budget | https://www.france24.com/en/france/20261214-french-pm-faces-raft-of-new-no-confidence-votes-as-he-desperately-tries-to-force-through-budget
+- news | France 24 | 2026-12-14 | Ligue 1: Marseille defeat Lyon and solidify their second-place standing | https://www.france24.com/en/tv-shows/sports/20261214-ligue-1-marseille-defeat-lyon-and-solidify-their-second-place-standing
+- news | France 24 | 2026-12-14 | With EU Inc., Europe wants to make life easier for businesses | https://www.france24.com/en/europe/20261214-with-eu-inc-europe-wants-to-make-life-easier-for-businesses
 - news | NPR World | 2026-12-13 | Explosions and bombs in Rome stoke fear of criminal turf war in Italy's capital | https://www.npr.org/2026/12/13/nx-s1-6070533/explosions-and-bombs-in-rome-stoke-fear-of-criminal-turf-war-in-italys-capital
 - news | NPR World | 2026-12-13 | The era of globalism is over, says the Trump administration ahead of G20 summit | https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit
 - news | NPR World | 2026-12-13 | A return to Haiti's Hotel Oloffson | https://www.npr.org/2026/12/13/nx-s1-6069754-e1/a-return-to-haitis-hotel-oloffson
@@ -125,6 +136,12 @@
 - news | New York Times World | 2026-12-14 | Paul Martin, Canadian Prime Minister in the 2000s, Dies at 88 | https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html
 - news | New York Times World | 2026-12-14 | Earthquake Kills Dozens in Northwest China | https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html
 - news | New York Times World | 2026-12-14 | China’s Leader Tells Europe the Answer to Trade Tensions Is More Trade | https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html
+- news | New York Times World | 2026-12-14 | ‘Everything Had to Be Montessori’: The Rise of a Hot Toy Trend | https://www.nytimes.com/2026/12/14/us/montessori-toys-playroom.html
+- news | New York Times World | 2026-12-14 | Honor, Shields and Swagger: The Legend of Zulu Stick Fighting in South Africa | https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html
+- news | New York Times World | 2026-12-14 | Born Into Yemen’s War | https://www.nytimes.com/video/world/middleeast/100000011301234/yemen-war-aden-mother-saudi-arabia-houthis.html
+- news | New York Times World | 2026-12-14 | Why Did We Evolve to Dream? Scientists Want to Know. | https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html
+- news | New York Times World | 2026-12-14 | Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe | https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html
+- news | New York Times World | 2026-12-14 | How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran | https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html
 - news | The Guardian World | 2026-12-13 | Bank of England expected to raise interest rates for second month in row | https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row
 - news | The Guardian World | 2026-12-13 | Stop UK democracy becoming ‘arms race between billionaires’, NGOs tell Burnham | https://www.theguardian.com/politics/2026/dec/13/stop-uk-democracy-arms-race-between-billionaires-andy-burnham-elections-bill
 - news | The Guardian World | 2026-12-13 | BBC chief suggests he does not support household levy through council tax | https://www.theguardian.com/media/2026/dec/13/bbc-chief-matt-brittin-does-not-support-licence-fee-council-tax-levy
@@ -159,5 +176,7 @@
 - news | The Guardian World | 2026-12-14 | BP announces $3.6bn deal to exit North Sea after more than 60 years | https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy
 - news | The Guardian World | 2026-12-14 | EU meets to discuss Russian sanctions as Kallas says Zelenskyy should be at G20 – Europe live | https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates
 - news | The Guardian World | 2026-12-14 | Britain won’t be ready for war by 2030, parliamentarians warn – UK politics live | https://www.theguardian.com/politics/live/2026/dec/14/defense-report-nato-russia-cyber-attack-g20-burnham-labour-conservatives-latest-news-updates
+- news | The Guardian World | 2026-12-14 | Somalia’s national airline takes off again 35 years after outbreak of civil war | https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu
+- news | The Guardian World | 2026-12-14 | Virgin Media O2 owners’ £2bn bid for broadband firm Netomnia blocked by CMA | https://www.theguardian.com/business/2026/dec/14/virgin-media-o2-nexfibre-bid-broadband-firm-netomnia-blocked-cma
 - official | UN News | 2026-12-12 | ‘More than a seat at the table’: Young people push for influence at first UN Youth Townhall | https://news.un.org/feed/view/en/story/2026/12/1168994
 - official | UN News | 2026-12-13 | Treating malnutrition, one child at a time in central Haiti | https://news.un.org/feed/view/en/story/2026/12/1168986
