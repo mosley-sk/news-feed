@@ -1,10 +1,10 @@
 # Candidates — 2026-12-15 (Tokyo) — last 24h
-# 1379 items collected, 1366 after mutes, 1259 distinct stories; top stories per section below.
+# 1389 items collected, 1376 after mutes, 1269 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (203 stories)
+## world (204 stories)
 - 9.0 | news | 5 sources: BBC World; Al Jazeera; France 24; The Japan Times +1 | 2026-12-14 | At least 39 dead as powerful earthquake strikes north-western China | https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china
   > An earthquake struck Huining County in northwestern China’s Gansu province early on Monday, killing at least 39 people and injuring 88 others, state media reported. State broadcaster CCTV showed footage of buildings reduced to rubble and said rescuers were searching for 41 people believed to be trapped beneath the debris.
   also: https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss
@@ -16,11 +16,8 @@
   also: https://japantoday.com/category/world/uk%27s-burnham-vows-to-call-out-putin-over-ukraine-at-g20 https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss
 - 6.0 | news | 1 sources: The Guardian World | 2026-12-14 | EU meets to discuss Russian sanctions as Kallas says Zelenskyy should be at G20 – Europe live | https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates
   > Ukrainian president has not been invited to summit in Miami despite presence of delegation from Russia Denmark’s foreign minister Lars Løkke Rasmussen says he would like to see further restrictions on Russians, including non-essential travel visa bans. “It’s quite a paradox that on one side we see an increased malign Russian activity across Europe, and on the other hand we allow not just a few…
-- 5.5 | news | 4 sources: The Guardian World; New York Times World; BBC World; France 24 | 2026-12-14 | Israel's new government approves long-awaited October 7 inquiry | https://www.france24.com/en/video/20261214-israel-s-new-government-approves-long-awaited-october-7-inquiry
-  > Israel's new government voted on Monday to launch an independent state investigation into the failures that led to one of the country's worst security breaches three years ago, ​a step resisted by Benjamin Netanyahu's cabinet in power at the time. The investigation into the security failures that preceded the October 7 2023 attack by Palestinian militant group Hamas on Israel, in which around…
-  also: https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html
 - 5.5 | news | 2 sources: France 24; Al Jazeera | 2026-12-14 | David Lisnard: The 2027 French presidential hopeful rising in the polls | https://www.france24.com/en/tv-shows/a-week-in-france/20261214-david-lisnard-the-2027-french-presidential-hopeful-rising-in-the-polls
-  > With France's 2027 presidential election now just months away, a new contender on the right is gaining ground in the polls. David Lisnard, the mayor of Cannes,…
+  > With France's 2027 presidential election now just months away, a new contender on the right is gaining ground in the polls. David Lisnard, the mayor of Cannes, is campaigning on a platform of significant public spending cuts, labour market deregulation and tighter immigration controls. Recent polling suggests the 57-year-old Lisnard, at times likened to Argentinian President Javier Milei, could…
   also: https://www.france24.com/en/video/20261214-rising-french-right-wing-hopeful-rallies-15-000-supporters-at-lyon-rally https://www.aljazeera.com/news/2026/12/13/french-right-wing-presidential-candidate-draws-15000-people-in-first-rally?traffic_source=rss
 - 4.5 | news | 2 sources: The Guardian World; Al Jazeera | 2026-12-14 | China earthquake death toll rises to 61 as rescuers race to find survivors in sub-zero temperatures | https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures
   > The 5.4 magnitude quake in Gansu province also injured about 90 people, with dozens reportedly still trapped The death toll from an earthquake that struck…
@@ -31,6 +28,9 @@
 - 4.5 | news | 2 sources: BBC World; The Guardian World | 2026-12-14 | Somalia’s national airline takes off again 35 years after outbreak of civil war | https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu
   > Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service Somali Airlines aircraft have taken to the…
   also: https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss
+- 4.0 | news | 3 sources: The Guardian World; BBC World; France 24 | 2026-12-14 | Israel's new government approves long-awaited October 7 inquiry | https://www.france24.com/en/video/20261214-israel-s-new-government-approves-long-awaited-october-7-inquiry
+  > Israel's new government voted on Monday to launch an independent state investigation into the failures that led to one of the country's worst security breaches…
+  also: https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss
 - 4.0 | news | 3 sources: Al Jazeera; France 24; BBC World | 2026-12-14 | Israel’s new PM Eisenkot announces probe into security failures preceding October 7 attacks | https://www.france24.com/en/middle-east/20261214-israel-eisenkot-probe-inquirysecurity-failures-october-7-attacks-hamas-hostages
   > Israeli Prime Minister Gadi Eisenkot’s new cabinet on Monday is due to approve a state commission of inquiry into the security failures that preceded the…
   also: https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss
@@ -64,7 +64,7 @@
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-14 | What to expect from this week’s G20 summit | https://www.japantimes.co.jp/news/2026/12/14/world/politics/what-to-expect-g20-summit/
   > The meetings will unfold against an unsettled geopolitical backdrop, from wars in Ukraine and Iran to the widening scandal involving Nvidia.
 
-## markets (100 stories)
+## markets (102 stories)
 - 6.0 | news | 1 sources: WSJ Markets | 2026-12-14 | Yen Consolidates, But May Strengthen Amid Forex Intervention Risks | https://www.wsj.com/finance/currencies/yen-consolidates-but-may-strengthen-amid-forex-intervention-risks-a5609219?mod=rss_markets_main
   > The yen consolidated against other G-10 and Asian currencies in early trade.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-14 | ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20 | https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html
@@ -86,7 +86,7 @@
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-14 | Why value investor Bill Nygren says the S&P 500 should not be your only investment | https://www.marketwatch.com/story/why-bill-nygren-says-the-s-p-500-should-not-be-your-only-stock-holding-5da57ab2?mod=mw_rss_topstories
   > The Oakmark Fund manager explains why a 50-50 mix of the S&P 500 and a value fund can lower risk, how he decides whether to buy or sell a falling stock and…
 
-## tech (207 stories)
+## tech (211 stories)
 - 5.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | VENOM: A Persistent Embodied Agent with Continuous Presence, Multi-Horizon Tasks, and Evidence-Preserving Memory | https://arxiv.org/abs/2612.18131
   > Embodied agents that run over extended periods face overlapping perception, live user interruptions, ongoing physical actions, and delayed commitments on one timeline. Keeping a process alive is not enough in this setting. Mid-route corrections should replace only the affected step without dropping the broader goal. Late hardware callbacks must not overwrite newer state, and past observations…
 - 5.0 | news | 1 sources: Techmeme | 2026-12-14 | Source: Nscale has been in discussions with Nvidia about a financial guarantee that would help it secure loans to keep building a data center to serve Anthropic (Cory Weinberg/New York Times) | https://www.techmeme.com/261214/p27#a261214p27
@@ -229,7 +229,7 @@
 - 1.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-14 | Difference in Task Performance on Sparse Speech Representations | https://arxiv.org/abs/2612.18817
   > Learning speech representations that are useful for a variety of downstream tasks has received considerable attention, due to the outstanding properties of Self-Supervised Learning (SSL) trained models. Despite advancements in modelling methods, understanding the difference in task performance on representations is limited. Mainly motivated by the no-free-lunch theorem and speech production, this…
 
-## music (96 stories)
+## music (98 stories)
 - 6.0 | news | 1 sources: Rekkerd | 2026-12-14 | Save 40% on creative audio effects by Lese at Plugin Boutique | https://rekkerd.org/creative-audio-plugin-by-lese-sale/
   > Plugin Boutique has announced an exclusive Holiday Sale on audio plugins from Lese, offering a 40% discount for the next few weeks. The Lese objective is to fill “auditory niches”. They design unique systems, built from the ground up to work a bit differently from other audio plugins. Buy now and save 40% their entire [...] The post Save 40% on creative audio effects by Lese at Plugin Boutique…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-14 | Isthmus Sound Collective JAZZCAT | https://www.kvraudio.com/product/jazzcat-by-isthmus-sound-collective?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42283
@@ -272,7 +272,7 @@
 - 3.0 | news | 1 sources: Mashable | 2026-12-14 | Moon phase today: What the Moon will look like on December 14, 2026 | https://mashable.com/science/moon-phase-today-dec-14-2026
   > See the Moon phase expected for December 14, 2026 as well as when the next Full Moon is expected.
 
-## film (56 stories)
+## film (57 stories)
 - 3.0 | news | 1 sources: IndieWire | 2026-12-14 | ‘Avengers: Doomsday’ May Be a Foreordained Hit, but Do Superheroes Fit in a Post-Pandemic World? | https://www.indiewire.com/news/analysis/avengers-doomsday-may-box-office-do-superheroes-matter-covid-1235236129/
   > The unquenchable appetite audiences once had for comic book movies is a post-9/11 phenomenon, but after COVID, they may no longer meet the moment.
 - 3.0 | news | 1 sources: The Hollywood Reporter | 2026-12-14 | Joe Carnahan Used AI to Help Him Write ‘Bad Boys 5’ in Less Than a Month | https://www.hollywoodreporter.com/movies/movie-news/joe-carnahan-used-ai-help-write-bad-boys-5-1236775761/

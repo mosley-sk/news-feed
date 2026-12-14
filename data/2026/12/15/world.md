@@ -1,4 +1,4 @@
-# world — 2026-12-15 (Tokyo) — 94 items
+# world — 2026-12-15 (Tokyo) — 100 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-14 | Iran’s supreme leader rejects top clerical rank amid power consolidation | https://www.aljazeera.com/news/2026/12/14/irans-supreme-leader-rejects-top-clerical-rank-amid-power-consolidation?traffic_source=rss
@@ -25,6 +25,7 @@
 - news | Al Jazeera | 2026-12-14 | Antarctic Ice Marathon marks its 21st run | https://www.aljazeera.com/video/newsfeed/2026/12/14/antarctic-ice-marathon-marks-its-21st-run?traffic_source=rss
 - news | Al Jazeera | 2026-12-14 | Will the West’s ‘reset’ with Israel mean any change? | https://www.aljazeera.com/video/inside-story/2026/12/14/will-the-wests-reset-with-israel-mean-any-change?traffic_source=rss
 - news | Al Jazeera | 2026-12-14 | Yemen coalition launches dozens of attacks on Houthis along Taiz front | https://www.aljazeera.com/news/2026/12/14/yemen-coalition-launches-dozens-of-attacks-on-houthis-along-taiz-front?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Former politicians to be investigated over Beirut port explosion | https://www.aljazeera.com/video/newsfeed/2026/12/14/former-politicians-to-be-investigated-over-beirut-port-explosion?traffic_source=rss
 - news | BBC World | 2026-12-14 | Russia confirms Christmas and New Year ceasefires in Ukraine | https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Japanese choose 'storm' as nation's word of the year | https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Teenager pleads not guilty to murder of chef in New York subway attack | https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss
@@ -54,6 +55,11 @@
 - news | France 24 | 2026-12-14 | 🔴 Live: 'Russia is ready to work with Ukraine, US and Europe,' Putin says at G20 | https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely
 - news | France 24 | 2026-12-14 | 🔴Brazilian Indigenous leader Raoni, Amazon rainforest defender, dies at 94 | https://www.france24.com/en/americas/20261214-brazilian-indigenous-leader-raoni-amazon-rainforest-defender-dies-at-94
 - news | France 24 | 2026-12-14 | G20 Summit: Russian FM absent from family photo | https://www.france24.com/en/g20-summit-russian-fm-absent-from-family-photo
+- news | France 24 | 2026-12-14 | David who? 'French Milei' Lisnard surges in presidential race | https://www.france24.com/en/tv-shows/the-debate/20261214-david-who-french-milei-lisnard-surges-in-presidential-race
+- news | France 24 | 2026-12-14 | Putin denies Russian 'invasion' of Ukraine in speech to G20 | https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20
+- news | France 24 | 2026-12-14 | 🔴 Morocco appoints Zineb Bentahila as first ever ambassador to Israel | https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel
+- news | France 24 | 2026-12-14 | Notre-Dame's 'satanic' windows: AI and Russian propaganda fuel conspiracy theories | https://www.france24.com/en/tv-shows/truth-or-fake/20261214-notre-dame-s-new-stained-glass-windows-fuel-satanic-conspiracy-theories
+- news | France 24 | 2026-12-14 | French presidential candidates promising "some kind of magic" to bring down debt, expert says | https://www.france24.com/en/french-presidential-candidates-promising-some-kind-of-magic-to-bring-down-debt-expert-says
 - news | NPR World | 2026-12-14 | Trump's Florida G20 summit begins Monday with some notable absences | https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit
 - news | NPR World | 2026-12-14 | Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry | https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry
 - news | NPR World | 2026-12-14 | Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94 | https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies

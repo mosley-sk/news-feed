@@ -1,4 +1,4 @@
-# music — 2026-12-15 (Tokyo) — 48 items
+# music — 2026-12-15 (Tokyo) — 51 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-14 | Bogren Digital adds a FREE edition of Eloy Drums with two playable kits | https://bedroomproducersblog.com/2026/12/14/bogren-digital-eloy-drums-free/
@@ -20,6 +20,7 @@
 - news | KVR new plugins & apps | 2026-12-14 | Soundroll BONEDICE | https://www.kvraudio.com/product/bonedice-by-soundroll?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42294
 - news | KVR new plugins & apps | 2026-12-14 | M Media Audio Band Meeting | https://www.kvraudio.com/product/band-meeting-by-m-media-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42295
 - news | KVR new plugins & apps | 2026-12-14 | Divergent Audio Group Loot Atmos | https://www.kvraudio.com/product/loot-atmos-by-divergent-audio-group?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42296
+- news | KVR new plugins & apps | 2026-12-14 | BangerLoops Oldera — 50s/60s/70s Jukebox & Tube Sound Machine (VST3/AU, Mac & Win) + Live Browser Demo! | https://www.kvraudio.com/product/oldera-50s-60s-70s-jukebox-and-tube-sound-machine-vst3-au-mac-and-win-and-live-browser-demo-by-bangerloops?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42297
 - news | MusicRadar | 2026-12-14 | Goyte sues Doechii for $10 million over allegedly uncleared sample on Anxiety | https://www.musicradar.com/artists/singers-songwriters/goyte-sues-doechii-for-usd10-million-over-allegedly-uncleared-sample-on-anxiety
 - news | MusicRadar | 2026-12-14 | Jagger, Springsteen, Stipe and Patti Smith all guest in legend-filled NY show | https://www.musicradar.com/artists/shows-festivals/jagger-springsteen-stipe-and-patti-smith-all-guest-in-andrew-watt-and-chad-smiths-rock-legend-filled-new-york-show
 - news | MusicRadar | 2026-12-14 | “I’m available”: James Blake, and others, discuss whether they could write a Bond theme | https://www.musicradar.com/artists/singers-songwriters/theres-a-specific-chord-you-have-to-hit-i-can-play-that-chord-so-im-available-when-theyre-up-for-it-james-blake-and-others-discuss-whether-they-could-write-a-bond-theme
@@ -46,6 +47,8 @@
 - news | Rekkerd | 2026-12-14 | Wavefunction grain-table bass synthesizer by The Tone Foundry | https://rekkerd.org/wavefunction-grain-table-bass-synthesizer-by-the-tone-foundry/
 - news | Rekkerd | 2026-12-14 | Save 80% on Voices of Opera vocal instrument by EastWest | https://rekkerd.org/eastwest-voices-of-opera-vocal-instrument-on-sale/
 - news | Rekkerd | 2026-12-14 | Soundpaint releases Strum Harp virtual instrument | https://rekkerd.org/soundpaint-releases-strum-harp-virtual-instrument/
+- news | Rekkerd | 2026-12-14 | IK Multimedia Group Buy: Buy 1 Get 5 FREE | https://rekkerd.org/ik-multimedia-group-buy-sale/
+- news | Rekkerd | 2026-12-14 | UJAM launches The Final Countdown with exclusive deals and free gifts | https://rekkerd.org/ujam-launches-the-final-countdown-with-exclusive-deals-and-free-gifts/
 - news | Synth Anatomy | 2026-12-14 | Supercritical Redshift 6: desktop analog polysynth gets Delta Wave DCO engine in firmware 2.0 | https://synthanatomy.com/2026/12/supercritical-redshift-6-desktop-analog-poly-synth-with-demon-core-and-mpe.html
 - news | Synth Anatomy | 2026-12-14 | Roland Jupiter-08 review: Jupiter-8 in mini boutique format, but with drawbacks | https://synthanatomy.com/2026/12/roland-jupiter-08-review-jupiter-8-in-mini-boutique-format-but-with-drawbacks.html
 - news | Synth Anatomy | 2026-12-14 | AUM 1.5: Kymatica’s brilliant audio mixer app now supports MIDI clock receive | https://synthanatomy.com/2026/12/kymatica-aum-1-5-kymatica-s-brilliant-audio-mixer-now-supports-midi-clock-receive.html

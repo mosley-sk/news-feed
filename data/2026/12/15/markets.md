@@ -1,4 +1,4 @@
-# markets — 2026-12-15 (Tokyo) — 48 items
+# markets — 2026-12-15 (Tokyo) — 51 items
 # kind | source | published | title | link
 
 - news | CNBC Finance | 2026-12-14 | St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation | https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html
@@ -31,7 +31,10 @@
 - news | CNBC Top News | 2026-12-14 | If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw | https://www.cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html
 - news | CNBC Top News | 2026-12-14 | Don't look now: Nasdaq-100 nears ‘death cross’ technical pattern | https://www.cnbc.com/2026/12/14/dont-look-now-nasdaq-100-nears-death-cross-technical-pattern.html
 - news | CNBC Top News | 2026-12-14 | OpenAI rolls out AI that lets users control a computer by talking to it | https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html
+- news | CNBC Top News | 2026-12-14 | Google dives deeper into AI agents, while Disney welcomes TikTok videos | https://www.cnbc.com/investingclub/2026/12/14/google-dives-deeper-into-ai-agents-while-disney-welcomes-tiktok-videos.html
+- news | CNBC Top News | 2026-12-14 | Use the market’s fourth-quarter slide to make these smart tax moves | https://www.cnbc.com/2026/12/14/2026-year-end-tax-moves-stock-market-sell-off.html
 - news | CNBC Top News | 2026-12-14 | Judge dismisses criminal leak case against James Comey | https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html
+- news | CNBC Top News | 2026-12-14 | Credit Karma Tax review 2026: Plans, pricing, early refunds and more | https://www.cnbc.com/select/credit-karma-tax-review/
 - official | ECB press | 2026-12-14 | ECB adopts opinions on appointment of its future President and two Executive Board members | https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html
 - official | ECB press | 2026-12-14 | ECB selects design for new euro banknotes | https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html
 - news | MarketWatch Top Stories | 2026-12-14 | The S&P 500 will rise 21% next year, according to these strategists. Here’s what investors are getting wrong about tech stocks. | https://www.marketwatch.com/story/the-s-p-500-will-rise-21-next-year-according-to-these-strategists-heres-what-investors-are-getting-wrong-about-tech-stocks-837e23fe?mod=mw_rss_topstories
