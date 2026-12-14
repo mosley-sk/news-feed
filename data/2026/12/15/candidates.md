@@ -1,19 +1,19 @@
 # Candidates — 2026-12-15 (Tokyo) — last 24h
-# 1209 items collected, 1197 after mutes, 1083 distinct stories; top stories per section below.
+# 1239 items collected, 1227 after mutes, 1111 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (207 stories)
+## world (196 stories)
 - 9.0 | news | 5 sources: The Guardian World; Japan Today; France 24; BBC World +1 | 2026-12-13 | Burnham hopes to confront Putin over Ukraine at G20 summit | https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit
   > UK prime minister says he wants to ‘stay in the room’ and call for a ceasefire when Russian leader joins by video link Andy Burnham has said he will face down Vladimir Putin at his proposed video link appearance at the G20 summit, saying he intended not to leave the room but to confront him about the scale of the death toll in Ukraine. The prime minister said he hoped to speak directly to the…
   also: https://japantoday.com/category/world/uk%27s-burnham-vows-to-call-out-putin-over-ukraine-at-g20 https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20
-- 9.0 | news | 5 sources: Japan Today; New York Times World; NPR World; Al Jazeera +1 | 2026-12-14 | Earthquake kills at least 62, injures 129 in China's freezing northwest | https://www.france24.com/en/video/20261214-earthquake-kills-at-least-62-injures-129-in-china-s-freezing-northwest
-  > Rescuers scoured collapsed buildings after an earthquake struck a rugged wintry area of northwestern China on Monday, killing at least 61 people and injuring 121. Footage from state broadcaster CCTV showed dozens of rescue workers battling snowy, subzero weather in rural areas of Gansu province after the quake, which also shook the Ningxia region. The tremor at 5:13 am (2113 GMT Sunday) brought…
-  also: https://japantoday.com/category/world/strong-earthquake-hits-china%27s-gansu-province-killing-at-least-14 https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html
-- 7.5 | news | 4 sources: BBC World; Al Jazeera; France 24; The Japan Times | 2026-12-14 | At least 39 dead as powerful earthquake strikes north-western China | https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china
+- 9.0 | news | 5 sources: BBC World; Al Jazeera; France 24; The Japan Times +1 | 2026-12-14 | At least 39 dead as powerful earthquake strikes north-western China | https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china
   > An earthquake struck Huining County in northwestern China’s Gansu province early on Monday, killing at least 39 people and injuring 88 others, state media reported. State broadcaster CCTV showed footage of buildings reduced to rubble and said rescuers were searching for 41 people believed to be trapped beneath the debris.
   also: https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss
+- 6.0 | news | 3 sources: France 24; Japan Today; BBC Asia | 2026-12-14 | Earthquake in northwestern China kills scores | https://www.france24.com/en/video/20261214-earthquake-in-northwestern-china-kills-scores
+  > An earthquake in China’s northwestern Gansu province on Monday killed at least 61 people. Chinese President Xi Jinping urged an “all-out” effort to rescue any victims trapped under the rubble and minimise casualties, the state news agency Xinhua reported.
+  also: https://japantoday.com/category/world/strong-earthquake-hits-china%27s-gansu-province-killing-at-least-14 https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss
 - 6.0 | news | 1 sources: The Guardian World | 2026-12-14 | EU meets to discuss Russian sanctions as Kallas says Zelenskyy should be at G20 – Europe live | https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates
   > Ukrainian president has not been invited to summit in Miami despite presence of delegation from Russia Denmark’s foreign minister Lars Løkke Rasmussen says he would like to see further restrictions on Russians, including non-essential travel visa bans. “It’s quite a paradox that on one side we see an increased malign Russian activity across Europe, and on the other hand we allow not just a few…
 - 5.5 | news | 4 sources: The Guardian World; New York Times World; BBC World; France 24 | 2026-12-14 | Israel's new government approves long-awaited October 7 inquiry | https://www.france24.com/en/video/20261214-israel-s-new-government-approves-long-awaited-october-7-inquiry
@@ -22,25 +22,26 @@
 - 5.5 | news | 2 sources: France 24; Al Jazeera | 2026-12-13 | Lisnard slams France's high taxes and blasts "bureaucratic madness" | https://www.france24.com/en/lisnard-slams-france-s-high-taxes-and-blasts-bureaucratic-madness
   > David Lisnard, the liberal mayor of Cannes shaking up the 2027 French presidential race, held his first major campaign rally in Lyon on Sunday, calling for a…
   also: https://www.france24.com/en/video/20261214-rising-french-right-wing-hopeful-rallies-15-000-supporters-at-lyon-rally https://www.france24.com/en/tv-shows/a-week-in-france/20261214-david-lisnard-the-2027-french-presidential-hopeful-rising-in-the-polls
-- 5.5 | news | 4 sources: BBC World; Rolling Stone; Japan Today; The Hollywood Reporter | 2026-12-13 | Lee Majors, star of 'The Six Million Dollar Man' and 'The Fall Guy,' dies at 87 | https://japantoday.com/category/entertainment/lee-majors-star-of-%27the-six-million-dollar-man%27-and-%27the-fall-guy-%27-dies-at-87
-  > Lee Majors, who as “ The Six Million Dollar Man ” and “ The Fall Guy ” was among the biggest stars in American television and pop culture…
-  also: https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss https://www.rollingstone.com/tv-movies/tv-movie-news/lee-majors-six-million-dollar-man-fall-guy-actor-dead-obit-1235675336/
 - 4.5 | news | 2 sources: The Guardian World; Al Jazeera | 2026-12-14 | China earthquake death toll rises to 61 as rescuers race to find survivors in sub-zero temperatures | https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures
   > The 5.4 magnitude quake in Gansu province also injured about 90 people, with dozens reportedly still trapped The death toll from an earthquake that struck…
   also: https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss
+- 4.5 | news | 2 sources: NPR World; France 24 | 2026-12-14 | Earthquake kills at least 62, injures 129 in China's freezing northwest | https://www.france24.com/en/video/20261214-earthquake-kills-at-least-62-injures-129-in-china-s-freezing-northwest
+  > Rescuers scoured collapsed buildings after an earthquake struck a rugged wintry area of northwestern China on Monday, killing at least 61 people and injuring…
+  also: https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china
 - 4.5 | news | 2 sources: France 24; Al Jazeera | 2026-12-14 | UK accuses Russia of June cyberattack on British energy sector | https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector
   > British Prime Minister Andy Burnham on Monday accused Russia of staging a cyberattack targeting the UK’s energy sector back in June. "Russian aggression…
   also: https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss
 - 4.5 | news | 2 sources: BBC World; The Guardian World | 2026-12-14 | Somalia’s national airline takes off again 35 years after outbreak of civil war | https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu
   > Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service Somali Airlines aircraft have taken to the…
   also: https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss
+- 4.0 | news | 3 sources: Al Jazeera; France 24; BBC World | 2026-12-14 | Israel’s new PM Eisenkot announces probe into security failures preceding October 7 attacks | https://www.france24.com/en/middle-east/20261214-israel-eisenkot-probe-inquirysecurity-failures-october-7-attacks-hamas-hostages
+  > Israeli Prime Minister Gadi Eisenkot’s new cabinet on Monday is due to approve a state commission of inquiry into the security failures that preceded the…
+  also: https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss https://www.aljazeera.com/video/the-listening-post/2026/12/13/rebranding-israel-the-myth-of-moderate-eisenkot?traffic_source=rss
 - 4.0 | news | 3 sources: France 24; Al Jazeera; NPR World | 2026-12-13 | Israel's Eisenkot expected to meet Trump in Florida later this month | https://www.france24.com/en/middle-east/20261213-israel-s-eisenkot-expected-to-meet-trump-in-florida-later-this-month
   > Israel's new Prime Minister Gadi Eisenkot is expected to meet US President Donald Trump later this month for talks about the Iran war and the situation in…
   also: https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss https://www.npr.org/2026/12/14/nx-s1-6075965/trump-to-meet-israels-prime-minister-gadi-eisenkot
-- 3.0 | news | 1 sources: The Guardian World | 2026-12-14 | Fifteen Australian sea lions to be given H5 bird flu vaccine in trial on Kangaroo Island | https://www.theguardian.com/environment/2026/dec/15/fifteen-australian-sea-lions-to-be-given-h5-bird-flu-vaccine-in-trial-on-kangaroo-island
-  > Pups and adults will receive the jab to protect the endangered population from ‘potentially catastrophic risk’ of H5N1 Sign up for climate and environment…
 
-## japan (85 stories)
+## japan (86 stories)
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-14 | Bank of Japan Accounts (December 10) | http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm
   also: https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-14 | Japanese Government Bonds Held by the Bank of Japan | https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx
@@ -63,7 +64,7 @@
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-14 | What to expect from this week’s G20 summit | https://www.japantimes.co.jp/news/2026/12/14/world/politics/what-to-expect-g20-summit/
   > The meetings will unfold against an unsettled geopolitical backdrop, from wars in Ukraine and Iran to the widening scandal involving Nvidia.
 
-## markets (80 stories)
+## markets (85 stories)
 - 6.0 | news | 1 sources: WSJ Markets | 2026-12-14 | Yen Consolidates, But May Strengthen Amid Forex Intervention Risks | https://www.wsj.com/finance/currencies/yen-consolidates-but-may-strengthen-amid-forex-intervention-risks-a5609219?mod=rss_markets_main
   > The yen consolidated against other G-10 and Asian currencies in early trade.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-14 | ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20 | https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html
@@ -74,28 +75,31 @@
   > A team at Oppenheimer see the benchmark index reaching 8,550 points by the end of next year on strong fundamentals.
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-14 | Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says | https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories
   > An analyst cut his estimates for the chip maker’s future revenue as its neocloud partners face challenges with financing.
-- 3.0 | news | 1 sources: CNBC Top News | 2026-12-13 | Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned | https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html
-  > Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems.
+- 3.0 | news | 1 sources: CNBC Top News | 2026-12-14 | Oracle set to report earnings after the bell. Investors are nervous about capital costs | https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html
+  > Oracle is heading into earnings with a challenging backdrop as capital costs are rising.
+- 3.0 | news | 1 sources: CNBC Top News | 2026-12-14 | Google overhauls its Gemini AI agent to better compete with Muse and Dots | https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html
+  > Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.
+- 3.0 | news | 1 sources: WSJ Markets | 2026-12-14 | Tech, Media & Telecom Roundup: Market Talk | https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-8b2bfeee?mod=rss_markets_main
+  > Find insight on Enghouse Systems, Anthropic and more in the latest Market Talks covering Technology, Media and Telecom.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-13 | Warsh killed the Fed put. Here's how that changes our approach to stocks | https://www.cnbc.com/investingclub/2026/12/13/cramer-warsh-killed-the-fed-put-how-that-changes-our-approach-to-stocks.html
   > There may be pain ahead, but there are too many reasons to stay the course.
 - 3.0 | news | 1 sources: WSJ Markets | 2026-12-13 | Hit By Harsh Winds in Crypto and Politics, Trumps Pivot to Hot New Market | https://www.wsj.com/finance/hit-by-harsh-winds-in-crypto-and-politics-trumps-pivot-to-hot-new-market-78d2393b?mod=rss_markets_main
   > The company that runs Truth Social plans to merge with a nuclear-fusion firm just as Democrats take aim at president’s business dealings.
-- 3.0 | news | 1 sources: CNBC Top News | 2026-12-13 | Fed's Warsh may not be able to avoid the Cook case much longer | https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html
-  > The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.
-- 3.0 | news | 1 sources: WSJ Markets | 2026-12-14 | Nikkei Rises 2.0%; Tech Stocks Advance | https://www.wsj.com/finance/stocks/nikkei-rises-2-0-tech-stocks-advance-843d0509?mod=rss_markets_main
-  > The Nikkei Stock Average rose 2.0% after Friday’s declines in crude oil prices and U.S. Treasury yields likely bolstered risk appetite.
 
-## tech (158 stories)
+## tech (177 stories)
 - 5.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | VENOM: A Persistent Embodied Agent with Continuous Presence, Multi-Horizon Tasks, and Evidence-Preserving Memory | https://arxiv.org/abs/2612.18131
   > Embodied agents that run over extended periods face overlapping perception, live user interruptions, ongoing physical actions, and delayed commitments on one timeline. Keeping a process alive is not enough in this setting. Mid-route corrections should replace only the affected step without dropping the broader goal. Late hardware callbacks must not overwrite newer state, and past observations…
 - 5.0 | news | 1 sources: Techmeme | 2026-12-14 | Source: Nscale has been in discussions with Nvidia about a financial guarantee that would help it secure loans to keep building a data center to serve Anthropic (Cory Weinberg/New York Times) | https://www.techmeme.com/261214/p27#a261214p27
   > Cory Weinberg / New York Times : Source: Nscale has been in discussions with Nvidia about a financial guarantee that would help it secure loans to keep building a data center to serve Anthropic — Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing.
+- 4.5 | news | 2 sources: TechCrunch; Wired | 2026-12-14 | Google Takes on Meta’s Muse With Gemini Agent | https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/
+  > Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.
+  also: https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/
 - 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks | https://arxiv.org/abs/2612.18192
   > To solve long-horizon tasks, agentic approaches often leverage a high-level planner powered by a large pretrained model. The planner decomposes a task into skills and invokes low-level controllers to execute them. These controllers can be specialized deep models, code programs, or tools. However, the planner's skill decomposition may not match the capabilities of its controllers. Coarse skills…
 - 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | Sound2Place: Learning Gentle and Stable Robotic Placement from Contact Audio Rewards | https://arxiv.org/abs/2612.18391
   > Robotic placement requires not only reaching a feasible pose but also limiting the initial contact impact and suppressing post-release rebound and rocking. These transient contact dynamics are difficult to assess reliably from vision alone. To this end, we propose Sound2Place, a framework that uses contact audio as a shared reward interface for learning gentle and stable placement across…
 - 4.0 | news | 1 sources: The Verge | 2026-12-14 | First Love is the most charming synth I’ve played in a long time | https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on
-  > The first instrument from Reykjavik-based Love Synthesizers is a bit strange-looking. There's no keyboard, just a large touchscreen with a handful of knobs and oddly shaped buttons scattered almost haphazardly across the front. It seems almost friendly, which is kind of the point. The appropriately named First Love is pitched as a decent option for […]
+  > The first instrument from Reykjavik-based Love Synthesizers is a bit strange-looking. There's no keyboard, just a large touchscreen with a handful of knobs and…
 - 4.0 | news | 1 sources: Techmeme | 2026-12-14 | Analysis: the US has enough workers for the data center buildout through 2028, but filling local gaps takes higher pay or more modular construction (SemiAnalysis) | https://www.techmeme.com/261214/p10#a261214p10
   > SemiAnalysis : Analysis: the US has enough workers for the data center buildout through 2028, but filling local gaps takes higher pay or more modular…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | ReCaP: Resumable Code as Policy with On-Demand LLM Recovery | https://arxiv.org/abs/2612.17848
@@ -112,8 +116,6 @@
   > Physical AI requires learning both how the physical world evolves and how embodied agents can act within it. Scaling these capabilities calls for diverse,…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces | https://arxiv.org/abs/2612.18627
   > Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for…
-- 3.0 | news | 1 sources: Ars Technica | 2026-12-14 | The Soviet space program was born there—now it's part of NASA's new Moon program | https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/
-  > "We look forward to working with NASA."
 
 ## science (63 stories)
 - 4.5 | journal | 1 sources: Nature | 2026-12-14 | Author Correction: Mitochondrial origins of the pressure to sleep | https://www.nature.com/articles/s41586-026-11527-y
@@ -226,19 +228,17 @@
 - 1.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-14 | Difference in Task Performance on Sparse Speech Representations | https://arxiv.org/abs/2612.18817
   > Learning speech representations that are useful for a variety of downstream tasks has received considerable attention, due to the outstanding properties of Self-Supervised Learning (SSL) trained models. Despite advancements in modelling methods, understanding the difference in task performance on representations is limited. Mainly motivated by the no-free-lunch theorem and speech production, this…
 
-## music (100 stories)
+## music (113 stories)
 - 6.0 | news | 1 sources: Rekkerd | 2026-12-14 | Save 40% on creative audio effects by Lese at Plugin Boutique | https://rekkerd.org/creative-audio-plugin-by-lese-sale/
   > Plugin Boutique has announced an exclusive Holiday Sale on audio plugins from Lese, offering a 40% discount for the next few weeks. The Lese objective is to fill “auditory niches”. They design unique systems, built from the ground up to work a bit differently from other audio plugins. Buy now and save 40% their entire [...] The post Save 40% on creative audio effects by Lese at Plugin Boutique…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-14 | Isthmus Sound Collective JAZZCAT | https://www.kvraudio.com/product/jazzcat-by-isthmus-sound-collective?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42283
   > JAZZCAT is a jazz chord plugin for house music. Click the cat and it writes jazz chords the way they are played, with a short melody on top, in your key, on grand pianos and electric pianos. If it is not the one, click again. Ten jazz house styles plus MINIMAL: deep, French jazz house, dub jazz, lo-fi, nu jazz, bossa house, NY garage, fast house, game fusion, jungle jazz and minimal. Leave it on…
-- 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-13 | Tritonet Tritonet v4 | https://www.kvraudio.com/product/tritonet-v4-by-tritonet?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42240
-  > Tritonet is a way of understanding harmony, built as an instrument for Ableton Live. At its centre is the Circle of Fifths. You turn it to choose a key and read the music from it the way a sailor reads a compass and a horizon: where you are, which notes are in play, and where the harmony is heading. Tritonet Brain works out the harmony of what you play: the scale, the chord and how it voices into…
 - 6.0 | news | 1 sources: KVR Audio top stories | 2026-12-13 | Cognitone updates Synfire Pro to v3.5 MCP | https://www.kvraudio.com/news/cognitone-updates-synfire-pro-to-v3-5-mcp-70562?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70562
   > Cognitone has updated Synfire Pro , its music prototyping studio, to v3.5 MCP. Feature Enhancements Synfire Pro MCP: Claude, ChatGPT, or local AI models take control of Synfire to collaborate with you on projects, audio setup, learning, factories, and composing. Synthesizer V Studio Bridge: Synfire connects to the vocal synth and supplies it with lyrics and MIDI (MCP capable). Similarity search…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-14 | sample.cloud SampleCloud Chameleon | https://www.kvraudio.com/product/samplecloud-chameleon-by-sample-cloud?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42279
   > SampleCloud Chameleon is a free instrument plugin that turns into the synth a preset is made for. Browse the sample.cloud preset catalog right inside the plugin, filtered to the synths you actually have installed. One click loads that synth (CLAP or VST3) from your computer, applies the preset, and saves both with your project. Made a sound you like? Upload it from the plugin to your sample.cloud…
 - 5.5 | news | 2 sources: KVR Audio instruments news; KVR new plugins & apps | 2026-12-13 | Tupos Audio releases Tupos MPE Additive 0.9 - free additive synth with four-corner morph for macOS & Windows | https://www.kvraudio.com/news/tupos-audio-releases-tupos-mpe-additive-0-9---free-additive-synth-with-four-corner-morph-for-macos-and-windows-70557?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70557
-  > Tupos Audio has released version 0.9 of Tupos MPE Additive , an expressive additive synthesizer for macOS and Windows. It is the third instrument in the Tupos…
+  > Tupos Audio has released version 0.9 of Tupos MPE Additive , an expressive additive synthesizer for macOS and Windows. It is the third instrument in the Tupos MPE line, after Tupos MPE FM and Tupos MPE Subtractive. You shape a spectrum of partials directly, store four of those shapes in the corners of an X/Y pad and morph between them while you play. With an MPE controller, pressure and slide can…
   also: https://www.kvraudio.com/product/tupos-mpe-additive-by-tupos-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42243
 - 5.5 | news | 2 sources: KVR new plugins & apps; KVR Audio instruments news | 2026-12-13 | Quasi Audio Elegant – hypnotic basses and rolling arpeggios (AU / VST3) | https://www.kvraudio.com/product/elegant-hypnotic-basses-and-rolling-arpeggios-au-vst3-by-quasi-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42269
   > ELEGANT — hypnotic basses and rolling arpeggios. Some synths shout. Elegant seduces. Hold one key and a bass line starts circling that you do not want to stop:…
@@ -255,22 +255,25 @@
   > The Full Send Snare is the snare from Full Send Drums Vol. 1, recorded at Electric Bear Studios in Mansfield, UK: a Pearl Sensitone 14 x 6.5 nickel-over-brass,…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-14 | MixFolio Audio RÄCKWERK | https://www.kvraudio.com/product/raeckwerk-by-mixfolio-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42280
   > RÄCKWERK — Modular Multi-Effects Rack RÄCKWERK is a modular multi-effects plugin featuring 20 individually designed audio processors within an eight-slot…
+- 4.0 | news | 1 sources: Rekkerd | 2026-12-14 | Native Instruments Skanner XT hybrid synth & sampler on sale for $5 USD | https://rekkerd.org/native-instruments-skanner-xt-hybrid-synth-sampler-on-sale/
+  > Plugin Boutique has announced an exclusive limited time Advent Sale on Skanner XT by Native Instruments, offering 89% off on the Reaktor Player-powered…
 
-## culture (64 stories)
+## culture (65 stories)
 - 4.5 | news | 2 sources: Mashable; The Hollywood Reporter | 2026-12-14 | Joe Carnahan Used AI to Help Him Write ‘Bad Boys 5’ in Less Than a Month | https://www.hollywoodreporter.com/movies/movie-news/joe-carnahan-used-ai-help-write-bad-boys-5-1236775761/
   > The writer-director explained how he used Claude as a "research assistant" while reflecting on "the danger" of the technology in terms of how it could lead to job losses and is “certainly causing this compression and collapse inside the studio system."
   also: https://mashable.com/entertainment/bad-boys-5-script-ai
 - 4.0 | news | 3 sources: Rolling Stone; The Hollywood Reporter; MusicRadar | 2026-12-13 | Deen Castronovo, Longtime Journey Drummer, Dead at 62 | https://www.rollingstone.com/music/music-news/deen-castronovo-journey-drummer-dead-obituary-1235675345/
   > "Deen was an extraordinarily gifted drummer and vocalist whose music touched millions of lives," family said in a statement
   also: https://www.hollywoodreporter.com/music/music-news/deen-castronovo-dead-journey-drummer-1236775631/ https://www.musicradar.com/artists/bands/journey-drummer-deen-castronovo-dies-days-after-confirming-exit-from-band
+- 4.0 | news | 3 sources: Rolling Stone; Japan Today; The Hollywood Reporter | 2026-12-13 | Lee Majors, star of 'The Six Million Dollar Man' and 'The Fall Guy,' dies at 87 | https://japantoday.com/category/entertainment/lee-majors-star-of-%27the-six-million-dollar-man%27-and-%27the-fall-guy-%27-dies-at-87
+  > Lee Majors, who as “ The Six Million Dollar Man ” and “ The Fall Guy ” was among the biggest stars in American television and pop culture…
+  also: https://www.rollingstone.com/tv-movies/tv-movie-news/lee-majors-six-million-dollar-man-fall-guy-actor-dead-obit-1235675336/ https://www.hollywoodreporter.com/tv/tv-news/bruce-campbell-dead-tributes-reactions-1236775681/
 - 4.0 | news | 1 sources: Polygon | 2026-12-14 | Pokémon Horizons Officially Returns to Netflix in 2027 | https://www.polygon.com/pokemon-horizons-season-4-netflix-2027-release-date/
   > The Pokémon anime Pokémon Horizons officially returns with season 4 on Netflix in February 2027 ahead of Pokémon Winds and Waves.
 - 3.0 | news | 1 sources: Mashable | 2026-12-14 | SNL mocks Anthropic CEO Dario Amodei with deeply awkward parody interview | https://mashable.com/entertainment/snl-anthropic-ceo-parody-interview
   > "SNL" shared a parody interview with Anthropic CEO Dario Amodei, played by Jane Wickline.
 - 3.0 | news | 1 sources: Mashable | 2026-12-13 | Robert De Niro meets his Spotify Audio Twin in SNL sketch | https://mashable.com/entertainment/snl-robert-de-niro-spotify-audio-twin
   > On "SNL," Robert De Niro and Kam Patterson play Spotify audio twins who are into everything from Gucci Mane to Tony Bennett.
-- 3.0 | news | 1 sources: Mashable | 2026-12-14 | Moon phase today: What the Moon will look like on December 14, 2026 | https://mashable.com/science/moon-phase-today-dec-14-2026
-  > See the Moon phase expected for December 14, 2026 as well as when the next Full Moon is expected.
 
 ## film (42 stories)
 - 5.5 | news | 4 sources: Variety; IndieWire; The Hollywood Reporter; Japan Today | 2026-12-13 | Box Office: ‘Zero A. D.: The Birth of Christ’ Beats ‘Hunger Games: Sunrise on the Reaping’ With $14 Million Debut | https://variety.com/2026/film/box-office/zero-ad-the-birth-of-christ-box-office-beats-hunger-games-sunrise-on-the-reaping-1236973381/

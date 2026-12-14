@@ -1,4 +1,4 @@
-# world — 2026-12-15 (Tokyo) — 52 items
+# world — 2026-12-15 (Tokyo) — 67 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-14 | Iran’s supreme leader rejects top clerical rank amid power consolidation | https://www.aljazeera.com/news/2026/12/14/irans-supreme-leader-rejects-top-clerical-rank-amid-power-consolidation?traffic_source=rss
@@ -14,6 +14,12 @@
 - news | Al Jazeera | 2026-12-14 | Galliani elected president of crisis-hit Italian Football Federation | https://www.aljazeera.com/sports/2026/12/14/galliani-elected-president-of-crisis-hit-italian-football-federation?traffic_source=rss
 - news | Al Jazeera | 2026-12-14 | Russia agrees additional holiday pause in hostilities against Ukraine | https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss
 - news | Al Jazeera | 2026-12-14 | Several killed as five-storey building collapses in DR Congo | https://www.aljazeera.com/video/newsfeed/2026/12/14/several-killed-as-five-storey-building-collapses-in-dr-congo?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Israel’s new prime minister announces October 7 investigation | https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | India says sailors missing after attack on UAE boat near Oman | https://www.aljazeera.com/video/newsfeed/2026/12/14/india-says-sailors-missing-after-attack-on-uae-boat-near-oman?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Trump at G20 touts record of ‘settling wars’, wants to ‘get Iran done’ | https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-at-g20-touts-record-of-settling-wars-wants-to-get-iran?traffic_source=rss
+- news | BBC World | 2026-12-14 | Russia confirms Christmas and New Year ceasefires in Ukraine | https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-14 | Japanese choose 'storm' as nation's word of the year | https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss
+- news | DW World | 2026-12-14 | How Germany's strict organ donation rules leave patients waiting | https://www.dw.com/en/how-germany-s-strict-organ-donation-rules-leave-patients-waiting/a-80210147?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-14 | India's young traders are betting on quick money, big risks | https://www.dw.com/en/india-s-young-traders-are-betting-on-quick-money-big-risks/a-80220044?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-14 | When dialogue takes courage: DW in Tanzania | https://www.dw.com/en/when-dialogue-takes-courage-dw-in-tanzania/a-80198269?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-14 | Ruins smoulder in Serbian town, two days after blast | https://www.france24.com/en/video/20261214-ruins-smoulder-in-serbian-town-two-days-after-blast
@@ -28,12 +34,17 @@
 - news | France 24 | 2026-12-14 | Rising French right-wing hopeful rallies 15,000 supporters at Lyon rally | https://www.france24.com/en/video/20261214-rising-french-right-wing-hopeful-rallies-15-000-supporters-at-lyon-rally
 - news | France 24 | 2026-12-14 | Russia confirms three holiday ceasefires in Ukraine | https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine
 - news | France 24 | 2026-12-14 | New documentary highlights The Gambia's battle over FGM | https://www.france24.com/en/tv-shows/perspective/20261214-new-documentary-highlights-the-gambia-s-battle-over-fgm
+- news | France 24 | 2026-12-14 | Earthquake in northwestern China kills scores | https://www.france24.com/en/video/20261214-earthquake-in-northwestern-china-kills-scores
+- news | France 24 | 2026-12-14 | French Greens back France Unbowed Mélenchon for president | https://www.france24.com/en/video/20261214-french-greens-back-france-unbowed-m%C3%A9lenchon-for-president
+- news | France 24 | 2026-12-14 | French regulator fines CNews record 650,000 euros over broadcasts | https://www.france24.com/en/live-news/20261214-french-regulator-fines-cnews-record-650-000-euros-over-broadcasts
+- news | France 24 | 2026-12-14 | 🔴 Live: 'Russia is ready to work with Ukraine, US and Europe,' Putin says at G20 | https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely
 - news | NPR World | 2026-12-14 | Trump's Florida G20 summit begins Monday with some notable absences | https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit
 - news | NPR World | 2026-12-14 | Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry | https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry
 - news | New York Times World | 2026-12-14 | Dozens of Miners Missing After Deadly Blast in India | https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html
 - news | New York Times World | 2026-12-14 | Vietnam’s leader courts Trump to try to head off steep tariffs. | https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs
 - news | New York Times World | 2026-12-14 | Vietnam’s leader courts Trump to try to head off steep tariffs. | https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html
 - news | New York Times World | 2026-12-14 | Japan’s leader seeks to talk defense with Trump. | https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit/japans-leader-seeks-to-talk-defense-with-trump
+- news | New York Times World | 2026-12-14 | Japan’s Leader Seeks to Talk Defense With Trump | https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defense-with-trump.html
 - news | The Guardian World | 2026-12-14 | AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20 | https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks
 - news | The Guardian World | 2026-12-14 | Manchester residents to be at heart of city’s discussions on reparatory justice | https://www.theguardian.com/news/2026/dec/14/manchester-residents-to-be-at-heart-of-citys-discussions-on-reparations
 - news | The Guardian World | 2026-12-14 | Half of UK’s restaurants and pubs cut or freeze Christmas menu prices to tempt customers | https://www.theguardian.com/business/2026/dec/14/half-of-uk-restaurants-and-pubs-cut-or-freeze-christmas-menu-prices-to-tempt-customers
@@ -50,6 +61,10 @@
 - news | The Guardian World | 2026-12-14 | Experts warn against pausing weight-loss jabs over Christmas | https://www.theguardian.com/science/2026/dec/14/experts-warn-against-pausing-weight-loss-jabs-over-christmas
 - news | The Guardian World | 2026-12-14 | Lupin actor Omar Sy fined over dog muzzle row with French rail worker | https://www.theguardian.com/world/2026/dec/14/lupin-actor-omar-sy-fined-dog-muzzle-row-french-rail-worker
 - news | The Guardian World | 2026-12-14 | Did Russia really try to hack the UK’s energy network, and how do we know? | https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer
+- news | The Guardian World | 2026-12-14 | Campaigners welcome UK charity’s apology over cancelled screening of Gaza film | https://www.theguardian.com/film/2026/dec/14/charity-apology-cancelled-screening-the-phoenix-of-gaza-documentary-midlands-arts-centre
+- news | The Guardian World | 2026-12-14 | Burnham begins push at G20 summit in Miami for global agreement on AI safety | https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety
+- news | The Guardian World | 2026-12-14 | Serbian residents return to devastated homes after deadly factory blasts | https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return
 - official | UN News | 2026-12-14 | Escalating violence in Sudan’s Blue Nile displaces thousands | https://news.un.org/feed/view/en/story/2026/12/1168997
 - official | UN News | 2026-12-14 | El Niño threatens more than 2 million children in Burundi | https://news.un.org/feed/view/en/story/2026/12/1168996
 - official | UN News | 2026-12-14 | Serbia: UN official calls for investigation after deadly blast | https://news.un.org/feed/view/en/story/2026/12/1168995
+- official | UN News | 2026-12-14 | Security Council LIVE: Ukraine under fire | https://news.un.org/feed/view/en/story/2026/12/1168998
