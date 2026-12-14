@@ -1,26 +1,23 @@
 # Candidates — 2026-12-14 (Tokyo) — last 24h
-# 981 items collected, 971 after mutes, 873 distinct stories; top stories per section below.
+# 1037 items collected, 1026 after mutes, 918 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (194 stories)
+## world (198 stories)
 - 9.0 | news | 5 sources: The Guardian World; Japan Today; France 24; BBC World +1 | 2026-12-13 | Burnham hopes to confront Putin over Ukraine at G20 summit | https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit
   > UK prime minister says he wants to ‘stay in the room’ and call for a ceasefire when Russian leader joins by video link Andy Burnham has said he will face down Vladimir Putin at his proposed video link appearance at the G20 summit, saying he intended not to leave the room but to confront him about the scale of the death toll in Ukraine. The prime minister said he hoped to speak directly to the…
   also: https://japantoday.com/category/world/uk%27s-burnham-vows-to-call-out-putin-over-ukraine-at-g20 https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20
+- 9.0 | news | 5 sources: Japan Today; New York Times World; NPR World; Al Jazeera +1 | 2026-12-14 | Earthquake kills at least 62, injures 129 in China's freezing northwest | https://www.france24.com/en/video/20261214-earthquake-kills-at-least-62-injures-129-in-china-s-freezing-northwest
+  > Rescuers scoured collapsed buildings after an earthquake struck a rugged wintry area of northwestern China on Monday, killing at least 61 people and injuring 121. Footage from state broadcaster CCTV showed dozens of rescue workers battling snowy, subzero weather in rural areas of Gansu province after the quake, which also shook the Ningxia region. The tremor at 5:13 am (2113 GMT Sunday) brought…
+  also: https://japantoday.com/category/world/strong-earthquake-hits-china%27s-gansu-province-killing-at-least-14 https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html
 - 7.5 | news | 4 sources: BBC World; Al Jazeera; France 24; The Japan Times | 2026-12-14 | At least 39 dead as powerful earthquake strikes north-western China | https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china
   > An earthquake struck Huining County in northwestern China’s Gansu province early on Monday, killing at least 39 people and injuring 88 others, state media reported. State broadcaster CCTV showed footage of buildings reduced to rubble and said rescuers were searching for 41 people believed to be trapped beneath the debris.
   also: https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss
-- 7.5 | news | 4 sources: Japan Today; New York Times World; NPR World; Al Jazeera | 2026-12-14 | Earthquake in China kills at least 61 as rescuers search in freezing temperatures | https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china
-  > A strong earthquake struck northwestern China early Monday, killing at least 61 people, according to state media. Rescuers searched for people trapped in the rubble in freezing temperatures.
-  also: https://japantoday.com/category/world/strong-earthquake-hits-china%27s-gansu-province-killing-at-least-14 https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html
 - 6.0 | news | 1 sources: The Guardian World | 2026-12-14 | EU meets to discuss Russian sanctions as Kallas says Zelenskyy should be at G20 – Europe live | https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates
   > Ukrainian president has not been invited to summit in Miami despite presence of delegation from Russia Denmark’s foreign minister Lars Løkke Rasmussen says he would like to see further restrictions on Russians, including non-essential travel visa bans. “It’s quite a paradox that on one side we see an increased malign Russian activity across Europe, and on the other hand we allow not just a few…
-- 5.5 | news | 4 sources: BBC World; Japan Today; New York Times World; Al Jazeera | 2026-12-13 | Serbia tightens security as death toll from blasts rises to 14 | https://japantoday.com/category/world/serbia-tightens-security-as-death-toll-from-blasts-rises-to-14
-  > Serbian authorities said on Sunday that they had tightened security at key defense facilities after a series of blasts at an explosives factory killed 14 people, injured ‌more…
-  also: https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html
 - 4.5 | news | 2 sources: The Guardian World; Al Jazeera | 2026-12-14 | China earthquake death toll rises to 61 as rescuers race to find survivors in sub-zero temperatures | https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures
-  > The 5.4 magnitude quake in Gansu province also injured about 90 people, with dozens reportedly still trapped The death toll from an earthquake that struck…
+  > The 5.4 magnitude quake in Gansu province also injured about 90 people, with dozens reportedly still trapped The death toll from an earthquake that struck north-west China early on Monday has risen to 61 with about 90 people injured, state media reported, citing local authorities. Footage from state broadcaster CCTV showed dozens of rescue workers battling snowy weather as they searched collapsed…
   also: https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss
 - 4.5 | news | 2 sources: France 24; Al Jazeera | 2026-12-14 | UK accuses Russia of June cyberattack on British energy sector | https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector
   > British Prime Minister Andy Burnham on Monday accused Russia of staging a cyberattack targeting the UK’s energy sector back in June. "Russian aggression…
@@ -31,6 +28,9 @@
 - 4.5 | news | 2 sources: DW World; The Guardian World | 2026-12-13 | Serbia begins three days of mourning after deadly blast at explosives factory | https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory
   > Rescue operation continues as death toll rises to 13 and public is urged not to speculate about causes of explosion Death toll from factory blast rises to 13 –…
   also: https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-world-4025-rdf
+- 4.0 | news | 3 sources: BBC World; Japan Today; Al Jazeera | 2026-12-13 | Serbia tightens security as death toll from blasts rises to 14 | https://japantoday.com/category/world/serbia-tightens-security-as-death-toll-from-blasts-rises-to-14
+  > Serbian authorities said on Sunday that they had tightened security at key defense facilities after a series of blasts at an explosives factory killed 14…
+  also: https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss
 - 4.0 | news | 3 sources: France 24; Al Jazeera; NPR World | 2026-12-13 | Israel's Eisenkot expected to meet Trump in Florida later this month | https://www.france24.com/en/middle-east/20261213-israel-s-eisenkot-expected-to-meet-trump-in-florida-later-this-month
   > Israel's new Prime Minister Gadi Eisenkot is expected to meet US President Donald Trump later this month for talks about the Iran war and the situation in…
   also: https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss https://www.npr.org/2026/12/14/nx-s1-6075965/trump-to-meet-israels-prime-minister-gadi-eisenkot
@@ -39,11 +39,14 @@
 - 3.0 | news | 1 sources: The Guardian World | 2026-12-13 | Bank of England expected to raise interest rates for second month in row | https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row
   > Decision amid concerns about entrenched inflation comes as households also face steep rise in energy bills The Bank of England is expected to raise interest…
 
-## japan (85 stories)
+## japan (86 stories)
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-14 | Bank of Japan Accounts (December 10) | http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm
   also: https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-14 | Japanese Government Bonds Held by the Bank of Japan | https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx
   also: http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx
+- 4.0 | news | 3 sources: Japan Today; France 24; CNBC Top News | 2026-12-14 | Iran says oil tankers hit naval mines in Strait of Hormuz | https://www.france24.com/en/video/20261214-iran-says-oil-tankers-hit-naval-mines-in-strait-of-hormuz
+  > Oil tankers have ​struck naval mines and caught fire in the Strait of Hormuz since the early hours of Sunday, ​Iran's ‌Revolutionary Guards navy said ⁠in two separate statements, adding that the incidents occurred ‌despite US military aircraft escorting some of the ⁠vessels. FRANCE 24's International Affairs Editor Reza Sayah tells us more.
+  also: https://japantoday.com/category/world/iran-says-mines-hit-five-tankers-in-strait-of-hormuz-us-denies-any-ships-hit https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html
 - 4.0 | news | 1 sources: Japan Today | 2026-12-13 | Christmas spending budget in Japan up 9.9% as consumers celebrate at home | https://japantoday.com/category/business/christmas-spending-budget-in-japan-up-9.9-as-consumers-celebrate-at-home
   > The average budget for Christmas spending in Japan this year is 18,050 yen, up 9.9 percent from the previous year, with consumers opting to enjoy the holiday at…
 - 4.0 | news | 3 sources: France 24; The Japan Times; Japan Today | 2026-12-13 | Australia vows to ‘stamp out’ antisemitism a year after deadly Bondi Beach shooting | https://www.france24.com/en/asia-pacific/20261213-australia-antisemitism-deadly-bondi-beach-shooting
@@ -59,14 +62,10 @@
   > U.S. President Donald Trump’s top trade official has brushed off the threat of Chinese retaliation against tougher American chip export controls, insisting the…
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-14 | Australia cyberattacks leave store shelves bare and expose patient details | https://www.japantimes.co.jp/business/2026/12/14/tech/australia-cyberassault-origin-hack-leaks/
   > The assaults came as Prime Minister Anthony Albanese met heads of OpenAI, Anthropic and Google in the U.S. to seek support against the cyberattacks.
-- 3.0 | news | 1 sources: The Japan Times | 2026-12-14 | What to expect from this week’s G20 summit | https://www.japantimes.co.jp/news/2026/12/14/world/politics/what-to-expect-g20-summit/
-  > The meetings will unfold against an unsettled geopolitical backdrop, from wars in Ukraine and Iran to the widening scandal involving Nvidia.
 
-## markets (59 stories)
+## markets (71 stories)
 - 6.0 | news | 1 sources: WSJ Markets | 2026-12-14 | Yen Consolidates, But May Strengthen Amid Forex Intervention Risks | https://www.wsj.com/finance/currencies/yen-consolidates-but-may-strengthen-amid-forex-intervention-risks-a5609219?mod=rss_markets_main
   > The yen consolidated against other G-10 and Asian currencies in early trade.
-- 4.0 | news | 1 sources: CNBC Top News | 2026-12-12 | Vance tells Fortune 100 CEOs that Trump 'won the argument' on immigration | https://www.cnbc.com/2026/12/12/trump-vance-g20-leaders-summit.html
-  > Vance also used the speech to rail against socialism and Democrats calling for higher taxes on wealthier Americans to boost the social safety net.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-13 | What is neuralese? Why Microsoft is worried about how AI agents communicate | https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html
   > Microsoft's recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese.
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-13 | Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week. | https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories
@@ -83,8 +82,10 @@
   > The Nikkei Stock Average rose 2.0% after Friday’s declines in crude oil prices and U.S. Treasury yields likely bolstered risk appetite.
 - 3.0 | news | 1 sources: WSJ Markets | 2026-12-14 | Gold Ticks Up as Markets Weigh Rate Headwinds Against Haven Flows | https://www.wsj.com/finance/commodities-futures/gold-ticks-up-as-markets-weigh-rate-headwinds-against-haven-flows-87fb8df1?mod=rss_markets_main
   > Gold edged higher in Asia as the recent pullback in oil offered some tentative relief, tempering inflation concerns while softening the dollar and yields.
+- 3.0 | news | 1 sources: CNBC Top News | 2026-12-14 | Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says | https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html
+  > Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% could reset investor expectations and help the chip stocks find a bottom.
 
-## tech (141 stories)
+## tech (152 stories)
 - 5.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | VENOM: A Persistent Embodied Agent with Continuous Presence, Multi-Horizon Tasks, and Evidence-Preserving Memory | https://arxiv.org/abs/2612.18131
   > Embodied agents that run over extended periods face overlapping perception, live user interruptions, ongoing physical actions, and delayed commitments on one timeline. Keeping a process alive is not enough in this setting. Mid-route corrections should replace only the affected step without dropping the broader goal. Late hardware callbacks must not overwrite newer state, and past observations…
 - 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks | https://arxiv.org/abs/2612.18192
@@ -219,20 +220,28 @@
 - 1.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-14 | Difference in Task Performance on Sparse Speech Representations | https://arxiv.org/abs/2612.18817
   > Learning speech representations that are useful for a variety of downstream tasks has received considerable attention, due to the outstanding properties of Self-Supervised Learning (SSL) trained models. Despite advancements in modelling methods, understanding the difference in task performance on representations is limited. Mainly motivated by the no-free-lunch theorem and speech production, this…
 
-## music (62 stories)
+## music (79 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-13 | Tritonet Tritonet v4 | https://www.kvraudio.com/product/tritonet-v4-by-tritonet?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42240
   > Tritonet is a way of understanding harmony, built as an instrument for Ableton Live. At its centre is the Circle of Fifths. You turn it to choose a key and read the music from it the way a sailor reads a compass and a horizon: where you are, which notes are in play, and where the harmony is heading. Tritonet Brain works out the harmony of what you play: the scale, the chord and how it voices into…
 - 6.0 | news | 1 sources: KVR Audio top stories | 2026-12-13 | Cognitone updates Synfire Pro to v3.5 MCP | https://www.kvraudio.com/news/cognitone-updates-synfire-pro-to-v3-5-mcp-70562?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70562
   > Cognitone has updated Synfire Pro , its music prototyping studio, to v3.5 MCP. Feature Enhancements Synfire Pro MCP: Claude, ChatGPT, or local AI models take control of Synfire to collaborate with you on projects, audio setup, learning, factories, and composing. Synthesizer V Studio Bridge: Synfire connects to the vocal synth and supplies it with lyrics and MIDI (MCP capable). Similarity search…
+- 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-14 | sample.cloud SampleCloud Chameleon | https://www.kvraudio.com/product/samplecloud-chameleon-by-sample-cloud?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42279
+  > SampleCloud Chameleon is a free instrument plugin that turns into the synth a preset is made for. Browse the sample.cloud preset catalog right inside the plugin, filtered to the synths you actually have installed. One click loads that synth (CLAP or VST3) from your computer, applies the preset, and saves both with your project. Made a sound you like? Upload it from the plugin to your sample.cloud…
 - 5.5 | news | 2 sources: KVR Audio instruments news; KVR new plugins & apps | 2026-12-13 | Tupos Audio releases Tupos MPE Additive 0.9 - free additive synth with four-corner morph for macOS & Windows | https://www.kvraudio.com/news/tupos-audio-releases-tupos-mpe-additive-0-9---free-additive-synth-with-four-corner-morph-for-macos-and-windows-70557?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70557
   > Tupos Audio has released version 0.9 of Tupos MPE Additive , an expressive additive synthesizer for macOS and Windows. It is the third instrument in the Tupos MPE line, after Tupos MPE FM and Tupos MPE Subtractive. You shape a spectrum of partials directly, store four of those shapes in the corners of an X/Y pad and morph between them while you play. With an MPE controller, pressure and slide can…
   also: https://www.kvraudio.com/product/tupos-mpe-additive-by-tupos-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42243
 - 5.5 | news | 2 sources: KVR new plugins & apps; KVR Audio instruments news | 2026-12-13 | Quasi Audio Elegant – hypnotic basses and rolling arpeggios (AU / VST3) | https://www.kvraudio.com/product/elegant-hypnotic-basses-and-rolling-arpeggios-au-vst3-by-quasi-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42269
   > ELEGANT — hypnotic basses and rolling arpeggios. Some synths shout. Elegant seduces. Hold one key and a bass line starts circling that you do not want to stop: pure tone, silky filter, arpeggios that shimmer and pull you in. Synth, step sequencer and drum machine in one window, inside your DAW. The sound. * Saw, pulse and three flavours of sub oscillator, plus noise, FM and pulse width modulation…
   also: https://www.kvraudio.com/news/quasi-audio-releases-elegant---a-synth-for-hypnotic-basses-and-rolling-arpeggios-au-and-vst3-70564?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70564
+- 5.5 | news | 2 sources: KVR new plugins & apps; Rekkerd | 2026-12-13 | Revealed Recordings Revealed Diva Stab Shots Vol. 2 | https://www.kvraudio.com/product/revealed-diva-stab-shots-vol-2-by-revealed-recordings?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42268
+  > Revealed Diva Stab Shots Vol. 2 is a collection of 200 samples built around vintage synth hits, powerful Techno Rave stabs, and nostalgic 90s House chords.…
+  also: https://rekkerd.org/alonso-sound-announces-revealed-diva-stab-shots-vol-2/
 - 5.5 | news | 2 sources: KVR new plugins & apps; KVR Audio instruments news | 2026-12-14 | Offbeat Machines Integrated Amalgamator | https://www.kvraudio.com/product/integrated-amalgamator-by-offbeat-machines?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42276
-  > Offbeat Machines has released Integrated Amalgamator, a MIDI sequencer plug-in that turns up to eight notes into evolving patterns. Its playthrough lane lets you sequence the sequence length itself by programming how many notes play on each pass through the melody. Each playthrough also has its own melodic transformation. You can play five notes forward on the first pass, three notes with their…
+  > Offbeat Machines has released Integrated Amalgamator, a MIDI sequencer plug-in that turns up to eight notes into evolving patterns. Its playthrough lane lets…
   also: https://www.kvraudio.com/news/offbeat-machines-releases-integrated-amalgamator---midi-sequencer-plugin-au-and-vst3-70567?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70567
+- 5.5 | news | 2 sources: KVR Audio effects news; KVR new plugins & apps | 2026-12-14 | AirDex Audio updates AirDex Acoustic to v1.2 - Piezo-to-Mic Acoustic Guitar Preamp for Mac, iPad & iPhone (Standalone & AUv3) | https://www.kvraudio.com/news/airdex-audio-updates-airdex-acoustic-to-v1-2---piezo-to-mic-acoustic-guitar-preamp-for-mac-ipad-and-iphone-standalone-and-auv3-70571?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70571
+  > AirDex Audio has released version 1.2 of AirDex Acoustic , a piezo-to-mic acoustic guitar preamp available as a Standalone app and AUv3 plugin for macOS (Apple…
+  also: https://www.kvraudio.com/product/airdex-acoustic-by-airdex-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42238
 - 4.0 | news | 1 sources: Gearnews | 2026-12-13 | 5 Great Vintage ‘Toy’ Synths That Punched Above Their Weight | https://www.gearnews.com/5-vintage-toy-synths/
   > A big price tag and brand don't always mean a synth is better. Sometimes, so-called toy synths have what it takes! The post 5 Great Vintage ‘Toy’ Synths That…
 - 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-11 | Gumdrop Audio The Whole Jar - Nine Plug-ins for $69 | https://www.kvraudio.com/news/gumdrop-audio-the-whole-jar---nine-plug-ins-for-69-70526?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70526
@@ -242,12 +251,6 @@
   also: https://www.kvraudio.com/news/noixim-audio-oddkeys-vintage-sample-and-chip-instrument-intro-offer---14-90-70553?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70553
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-13 | Michi71 Chai Latte | https://www.kvraudio.com/product/chai-latte-by-michi71?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42241
   > Chai Latte is a string machine as a plugin and standalone app for macOS, Windows and Linux: divide-down strings with an ensemble and a phaser, a small…
-- 4.0 | news | 1 sources: KVR Audio top stories | 2026-12-12 | Force56 Audio Software releases RebornX11 Drums VST - Yamaha RX-11 inspired drum machine | https://www.kvraudio.com/news/force56-audio-software-releases-rebornx11-drums-vst---yamaha-rx-11-inspired-drum-machine-70540?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70540
-  > Force56 Audio Software has released RebornX11 Drums VST , a sample-based virtual drum instrument based on the sounds and character of the classic Yamaha RX-11…
-- 4.0 | news | 1 sources: KVR Audio top stories | 2026-12-12 | Authentic Soundware releases Christmas Toolkit for Kontakt | https://www.kvraudio.com/news/authentic-soundware-releases-christmas-toolkit-for-kontakt-70534?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70534
-  > Authentic Soundware has released the Christmas Toolkit , a new sample library for the full version of Native Instruments Kontakt . It features three essential…
-- 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-10 | Panorama Audio Labs Releases Panomatrix - Multiband Dynamics & Saturation Processor | https://www.kvraudio.com/news/panorama-audio-labs-releases-panomatrix---multiband-dynamics-and-saturation-processor-70327?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70327
-  > Panorama Audio Labs has released Panomatrix , a multiband matrix processor for mixing and mastering. Engineers can turn traditional mid-side and…
 
 ## culture (46 stories)
 - 4.5 | news | 2 sources: Mashable; The Hollywood Reporter | 2026-12-14 | Joe Carnahan Used AI to Help Him Write ‘Bad Boys 5’ in Less Than a Month | https://www.hollywoodreporter.com/movies/movie-news/joe-carnahan-used-ai-help-write-bad-boys-5-1236775761/

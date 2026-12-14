@@ -1,6 +1,7 @@
-# tech — 2026-12-14 (Tokyo) — 133 items
+# tech — 2026-12-14 (Tokyo) — 147 items
 # kind | source | published | title | link
 
+- news | Ars Technica | 2026-12-14 | AI vultures devour remains of bankrupt companies and feast on employee data | https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/
 - news | Hacker News (200+ points) | 2026-12-10 | The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth | https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth
 - news | Hacker News (200+ points) | 2026-12-12 | AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors | https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/
 - news | Hacker News (200+ points) | 2026-12-13 | Opus and Sonnet keep breaking written rules in skills | https://ajaychavda.com/blog/turn-off-superpowers-frontier-models
@@ -16,6 +17,7 @@
 - news | Hacker News (200+ points) | 2026-12-13 | AI is writing the equivalent of the public internet every 15 days | https://www.sid.ai/research/llm-output-vs-human-text
 - news | Hacker News (200+ points) | 2026-12-13 | Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release | https://gravitylinux.org/blog/m4-release/
 - news | Hacker News (200+ points) | 2026-12-13 | Ask HN: What are you working on? (December 2026) | https://news.ycombinator.com/item?id=50880426
+- news | Hacker News (200+ points) | 2026-12-13 | Native macOS on OnePlus Pad 2 Pro | https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md
 - news | Hacker News (200+ points) | 2026-12-13 | I’m leaving Canonical and planning to support open source software in Namibia | https://vurt.org/articles/leaving-canonical/
 - news | Hacker News (200+ points) | 2026-12-14 | CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key | https://nvd.nist.gov/vuln/detail/cve-2026-146431
 - news | Hacker News (200+ points) | 2026-12-14 | Young viewers are losing interest in AI-made content | https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/
@@ -60,20 +62,32 @@
 - news | Techmeme | 2026-12-14 | A look at how police use Revelen's AI to trace shell casings in minutes; Revelen says experts verify matches, but critics warn of "rubber stamping" results (Aishvarya Kavi/New York Times) | https://www.techmeme.com/261214/p11#a261214p11
 - news | Techmeme | 2026-12-14 | South Korea, a top market for paid AI, plans to roll out free, state-backed AI services with SK Telecom, KT, and Kakao, using Kakao and LG AI models (Reuters) | https://www.techmeme.com/261214/p12#a261214p12
 - news | Techmeme | 2026-12-14 | Chinese state-backed server supplier H3C is halving its credit guarantee to buy Nvidia chips to $1B for April 2027 to May 2029, as companies brace for US curbs (Cheng Leng/Financial Times) | https://www.techmeme.com/261214/p13#a261214p13
+- news | Techmeme | 2026-12-14 | Industrial AI startups like Squint are deploying video and sensor-driven tools to capture undocumented "tribal knowledge" from aging manufacturing workforces (John Keilman/Wall Street Journal) | https://www.techmeme.com/261214/p14#a261214p14
+- news | Techmeme | 2026-12-14 | A record super El Niño is bringing heat and drought stress to Southeast Asia's data center boom, as Asia counts 1,500+ projects now operating or in development (Owen Walker/Financial Times) | https://www.techmeme.com/261214/p15#a261214p15
+- news | Techmeme | 2026-12-14 | A UN panel publishes a report detailing 10 risk areas of AI for children, including sexual exploitation and privacy violations, to help guide safety regulations (Cecilia Kang/New York Times) | https://www.techmeme.com/261214/p16#a261214p16
+- news | Techmeme | 2026-12-14 | UK neobank Monzo raised $500M led by DE Shaw at a $9.4B valuation, up from $5.9B in October 2024, to expand in Europe, and says it now has 17M customers (Lawrence White/Reuters) | https://www.techmeme.com/261214/p17#a261214p17
+- news | Techmeme | 2026-12-14 | Frustrated by federal inaction, US state lawmakers passed 181 AI laws across 40 states in 2026, defying Trump's threats and overcoming heavy Big Tech lobbying (Financial Times) | https://www.techmeme.com/261214/p18#a261214p18
+- news | Techmeme | 2026-12-14 | Unsealed court docs detail Meta's Project Vellum, an industrial-scale operation to buy physical books, cut off their spines, and scan the text to train its AI (Hassan Ali Kanu/Politico) | https://www.techmeme.com/261214/p19#a261214p19
+- news | Techmeme | 2026-12-14 | Trade unions like Iron Workers International caution 2028 Democratic presidential candidates that data center moratoriums may alienate construction workers (Alex Thompson/Axios) | https://www.techmeme.com/261214/p20#a261214p20
 - news | The Register | 2026-12-13 | Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services | https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267
 - news | The Register | 2026-12-14 | Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks | https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291
 - news | The Register | 2026-12-14 | Cisco says Belgian copyright law is offside, will pull OpenDNS on Dec 17 | https://www.theregister.com/networks/2026/12/14/cisco-says-belgian-copyright-law-is-offside-will-pull-opendns-on-dec-17/5316299
 - news | The Register | 2026-12-14 | AI tripled our hardware bills in a year, wails Wikimedia Foundation | https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307
 - news | The Register | 2026-12-14 | Consultant replaced flying toasters screensaver with flying password humiliation | https://www.theregister.com/software/2026/12/14/consultant-replaced-flying-toasters-screensaver-with-flying-password-humiliation/5316010
 - news | The Register | 2026-12-14 | Custom AI chips could teach Broadcom's customers to cut it out | https://www.theregister.com/columnists/2026/12/14/custom-ai-chips-could-teach-broadcoms-customers-to-cut-it-out/5316068
+- news | The Register | 2026-12-14 | Travelodge checks in with customers after booking system breach | https://www.theregister.com/cyber-crime/2026/12/14/travelodge-checks-in-with-customers-after-booking-system-breach/5316320
 - news | The Verge | 2026-12-13 | Boox’s Picco takes the tiny e-reader crown | https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on
 - news | The Verge | 2026-12-13 | Sega wants players to vote on what franchise to bring back in 2027 | https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027
 - news | The Verge | 2026-12-13 | My favorite albums of 2026 | https://www.theverge.com/entertainment/1055235/best-albums-of-2026
 - news | The Verge | 2026-12-13 | Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays | https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026
 - news | The Verge | 2026-12-13 | Justice made more music for GTA VI than the rest of their albums combined | https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview
 - news | The Verge | 2026-12-14 | Xbox walks back profanity suspensions over GTA 6 achievement | https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban
+- news | The Verge | 2026-12-14 | The best games of 2026 | https://www.theverge.com/entertainment/1048609/best-games-2026
 - news | Wired | 2026-12-14 | Police-Tech Giant Axon Is Testing Surveillance Tools Its Own Ethics Advisers Warned Against | https://www.wired.com/story/axon-taser-drone-face-recognition-investigation/
 - news | Wired | 2026-12-14 | Our Favorite Oakywood Office Accessories Are Up to 30 Percent Off | https://www.wired.com/story/best-oakywood-deals-december-2026/
+- news | Wired | 2026-12-14 | The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump | https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/
+- news | Wired | 2026-12-14 | Is Your AI Employee Struggling? Try Saying ‘I Love You’ | https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/
+- news | Wired | 2026-12-14 | That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store | https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/
 - preprint | arXiv cs.RO (robotics) | 2026-12-14 | What Does GPT-6-Astra Score When Nothing Is Tailored to a Benchmark? | https://arxiv.org/abs/2612.17522
 - preprint | arXiv cs.RO (robotics) | 2026-12-14 | Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners | https://arxiv.org/abs/2612.17541
 - preprint | arXiv cs.RO (robotics) | 2026-12-14 | Keeping Features in View: Interval-Certified Visibility and Convergence of Hybrid Visual Servoing Under Sampled-Data Control | https://arxiv.org/abs/2612.17563

@@ -1,4 +1,4 @@
-# world — 2026-12-14 (Tokyo) — 179 items
+# world — 2026-12-14 (Tokyo) — 207 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-13 | Why Japan’s male-only royal succession rules are sparking protests | https://www.aljazeera.com/news/2026/12/13/why-japans-male-only-royal-succession-rules-are-sparking-protests?traffic_source=rss
@@ -75,6 +75,12 @@
 - news | Al Jazeera | 2026-12-14 | Engineers struggle to rebuild hospitals damaged in Israel’s war on Gaza | https://www.aljazeera.com/features/2026/12/14/engineers-struggle-to-rebuild-hospitals-damaged-in-israels-war-on-gaza?traffic_source=rss
 - news | Al Jazeera | 2026-12-14 | Why has Iran struck Kuwait’s airbase again? | https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again?traffic_source=rss
 - news | Al Jazeera | 2026-12-14 | Fred Vasseur resigns as Ferrari Formula One team principal | https://www.aljazeera.com/sports/2026/12/14/fred-vasseur-resigns-as-ferrari-formula-one-team-principal?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Six killed in military helicopter crash in Indonesia | https://www.aljazeera.com/video/newsfeed/2026/12/14/six-killed-in-military-helicopter-crash-in-indonesia?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Israeli cabinet approves state inquiry into October 7 attack failures | https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Israeli activist takes a stand against occupation by refusing army service | https://www.aljazeera.com/video/newsfeed/2026/12/14/israeli-activist-takes-a-stand-against-occupation-by-refusing-army-service?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Hospital struck in Taiz as fighting intensifies across Yemen | https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Lebanon judge summons former PM, dozens others over Beirut port blast | https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Players attack referee at a Uganda match over a decision dispute | https://www.aljazeera.com/video/newsfeed/2026/12/14/players-attack-referee-at-a-uganda-match-over-a-decision-dispute?traffic_source=rss
 - news | BBC Asia | 2026-12-14 | Scores killed as earthquake strikes mountainous Chinese region | https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-13 | TV actor Lee Majors dies aged 87 | https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-13 | Israel's new foreign minister says suffering of Gazans is 'human tragedy' | https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss
@@ -93,6 +99,10 @@
 - news | BBC World | 2026-12-14 | Race to find survivors as dozens feared trapped in India coal mine | https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | India's biggest airline cancels more than 200 flights after Microsoft outage | https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Israel's new cabinet approves inquiry into 7 October 2023 attack | https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-14 | King Mohammed welcomes first Israeli prime minister with Moroccan roots | https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-14 | In pictures: Lagos holds fancy pet carnival in bid for Guinness World Record | https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-14 | Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns | https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-14 | Six soldiers killed and nine injured in drone attacks in Colombia, army says | https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-13 | Eastern Europe can teach Germany to adapt in times of crisis | https://www.dw.com/en/eastern-europe-can-teach-germany-to-adapt-in-times-of-crisis/a-80204280?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-13 | Serbian prosecutors probe deadly blast at explosives factory | https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-14 | Organ donation: Why Germany excludes potential donors | https://www.dw.com/en/organ-donation-why-germany-excludes-potential-donors/a-80210147?maca=en-rss-en-world-4025-rdf
@@ -118,6 +128,17 @@
 - news | France 24 | 2026-12-14 | French PM faces raft of new no-confidence votes as he desperately tries to force through budget | https://www.france24.com/en/france/20261214-french-pm-faces-raft-of-new-no-confidence-votes-as-he-desperately-tries-to-force-through-budget
 - news | France 24 | 2026-12-14 | Ligue 1: Marseille defeat Lyon and solidify their second-place standing | https://www.france24.com/en/tv-shows/sports/20261214-ligue-1-marseille-defeat-lyon-and-solidify-their-second-place-standing
 - news | France 24 | 2026-12-14 | With EU Inc., Europe wants to make life easier for businesses | https://www.france24.com/en/europe/20261214-with-eu-inc-europe-wants-to-make-life-easier-for-businesses
+- news | France 24 | 2026-12-14 | AI and quantum computing: Is the encryption protecting our digital lives under threat? | https://www.france24.com/en/tv-shows/business/20261214-ai-and-quantum-computing-is-the-encryption-protecting-our-digital-lives-under-threat
+- news | France 24 | 2026-12-14 | Suspicions of Russian sabotage: What caused the deadly Serbian factory blast? | https://www.france24.com/en/tv-shows/press-review/20261214-suspicions-of-russian-sabotage-what-caused-the-deadly-serbian-factory-blast
+- news | France 24 | 2026-12-14 | Iran says oil tankers hit naval mines in Strait of Hormuz | https://www.france24.com/en/video/20261214-iran-says-oil-tankers-hit-naval-mines-in-strait-of-hormuz
+- news | France 24 | 2026-12-14 | Israel's new government approves long-awaited October 7 inquiry | https://www.france24.com/en/video/20261214-israel-s-new-government-approves-long-awaited-october-7-inquiry
+- news | France 24 | 2026-12-14 | Thousands dress as Santa Claus for charity runs around the world | https://www.france24.com/en/video/20261214-thousands-dress-as-santa-claus-for-charity-runs-around-the-world
+- news | France 24 | 2026-12-14 | French PM faces new confidence votes in budget battle | https://www.france24.com/en/video/20261214-french-pm-faces-new-confidence-votes-in-budget-battle
+- news | France 24 | 2026-12-14 | Eisenkot announces Israel inquiry into Oct 7 security failures | https://www.france24.com/en/video/20261214-eisenkot-announces-israel-inquiry-into-oct-7-security-failures
+- news | France 24 | 2026-12-14 | Trump gathers world leaders in Florida for G20 summit, Zelensky not invited | https://www.france24.com/en/video/20261214-trump-gathers-world-leaders-in-florida-for-g20-summit-zelensky-not-invited
+- news | France 24 | 2026-12-14 | Earthquake kills at least 62, injures 129 in China's freezing northwest | https://www.france24.com/en/video/20261214-earthquake-kills-at-least-62-injures-129-in-china-s-freezing-northwest
+- news | France 24 | 2026-12-14 | Actors and influencers in China see their faces stolen for AI content | https://www.france24.com/en/tv-shows/focus/20261214-actors-and-influencers-in-china-see-their-faces-stolen-for-ai-content
+- news | France 24 | 2026-12-14 | 🔴 EU slaps sanctions on Iranian cyber unit over European supermarket freezer attacks | https://www.france24.com/en/europe/20261214-eu-slaps-sanctions-on-iranian-cyber-unit-over-european-supermarket-freezer-attacks
 - news | NPR World | 2026-12-13 | Explosions and bombs in Rome stoke fear of criminal turf war in Italy's capital | https://www.npr.org/2026/12/13/nx-s1-6070533/explosions-and-bombs-in-rome-stoke-fear-of-criminal-turf-war-in-italys-capital
 - news | NPR World | 2026-12-13 | The era of globalism is over, says the Trump administration ahead of G20 summit | https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit
 - news | NPR World | 2026-12-13 | A return to Haiti's Hotel Oloffson | https://www.npr.org/2026/12/13/nx-s1-6069754-e1/a-return-to-haitis-hotel-oloffson
@@ -127,6 +148,7 @@
 - news | NPR World | 2026-12-14 | Former chief economist on key issues at the G20 summit | https://www.npr.org/2026/12/14/nx-s1-6073173/former-chief-economist-on-key-issues-at-the-g20-summit
 - news | NPR World | 2026-12-14 | Trump to meet Israel's Prime Minister Gadi Eisenkot | https://www.npr.org/2026/12/14/nx-s1-6075965/trump-to-meet-israels-prime-minister-gadi-eisenkot
 - news | NPR World | 2026-12-14 | Palestinian human rights lawyer discusses Israel's new government | https://www.npr.org/2026/12/14/nx-s1-6074590/palestinian-human-rights-lawyer-discusses-israels-new-government
+- news | NPR World | 2026-12-14 | Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook | https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing
 - news | New York Times World | 2026-12-13 | An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search | https://www.nytimes.com/2026/12/13/world/asia/india-escaped-tiger-captured-tamil-nadu.html
 - news | New York Times World | 2026-12-13 | Serbian Factory Blasts Fit a Pattern of Mayhem | https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html
 - news | New York Times World | 2026-12-13 | A Chance for a U.S.-Israel Reset | https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html
@@ -142,6 +164,8 @@
 - news | New York Times World | 2026-12-14 | Why Did We Evolve to Dream? Scientists Want to Know. | https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html
 - news | New York Times World | 2026-12-14 | Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe | https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html
 - news | New York Times World | 2026-12-14 | How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran | https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html
+- news | New York Times World | 2026-12-14 | Microsoft Outage Affects Cloud Services, a Month After Major Disruption | https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html
+- news | New York Times World | 2026-12-14 | Israel Starts Long-Anticipated Inquiry Into Oct. 7 Attacks | https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html
 - news | The Guardian World | 2026-12-13 | Bank of England expected to raise interest rates for second month in row | https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row
 - news | The Guardian World | 2026-12-13 | Stop UK democracy becoming ‘arms race between billionaires’, NGOs tell Burnham | https://www.theguardian.com/politics/2026/dec/13/stop-uk-democracy-arms-race-between-billionaires-andy-burnham-elections-bill
 - news | The Guardian World | 2026-12-13 | BBC chief suggests he does not support household levy through council tax | https://www.theguardian.com/media/2026/dec/13/bbc-chief-matt-brittin-does-not-support-licence-fee-council-tax-levy
@@ -178,5 +202,9 @@
 - news | The Guardian World | 2026-12-14 | Britain won’t be ready for war by 2030, parliamentarians warn – UK politics live | https://www.theguardian.com/politics/live/2026/dec/14/defense-report-nato-russia-cyber-attack-g20-burnham-labour-conservatives-latest-news-updates
 - news | The Guardian World | 2026-12-14 | Somalia’s national airline takes off again 35 years after outbreak of civil war | https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu
 - news | The Guardian World | 2026-12-14 | Virgin Media O2 owners’ £2bn bid for broadband firm Netomnia blocked by CMA | https://www.theguardian.com/business/2026/dec/14/virgin-media-o2-nexfibre-bid-broadband-firm-netomnia-blocked-cma
+- news | The Guardian World | 2026-12-14 | Corleone cracks down on ‘macabre’ selfie tourism at graves of mafia bosses | https://www.theguardian.com/world/2026/dec/14/corleone-sicily-fine-tourists-film-photos-mafia-graves
+- news | The Guardian World | 2026-12-14 | From dawn to dusk, survivors and families find light after darkness of Bondi terror attack | https://www.theguardian.com/australia-news/2026/dec/14/from-dawn-to-dusk-survivors-and-families-find-light-after-darkness-of-bondi-terror-attack-ntwnfb
+- news | The Guardian World | 2026-12-14 | Myanmar genocide ruling sparks German row with ICJ over arms supplies to Israel | https://www.theguardian.com/world/2026/dec/14/myanmar-genocide-ruling-sparks-german-row-with-icj-over-arms-supplies-to-israel
+- news | The Guardian World | 2026-12-14 | AJ Bell investment platform says customers’ data accessed in cyber-attack | https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown
 - official | UN News | 2026-12-12 | ‘More than a seat at the table’: Young people push for influence at first UN Youth Townhall | https://news.un.org/feed/view/en/story/2026/12/1168994
 - official | UN News | 2026-12-13 | Treating malnutrition, one child at a time in central Haiti | https://news.un.org/feed/view/en/story/2026/12/1168986

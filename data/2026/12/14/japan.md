@@ -1,4 +1,4 @@
-# japan — 2026-12-14 (Tokyo) — 97 items
+# japan — 2026-12-14 (Tokyo) — 100 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-12-13 | Tankan (Dec.): Summary and Outline | http://www.boj.or.jp/en/statistics/tk/tankan12a.htm
@@ -98,3 +98,6 @@
 - news | The Japan Times | 2026-12-14 | Middle powers must build Asia’s next security network | https://www.japantimes.co.jp/commentary/2026/12/14/japan/middle-powers-asias-security-network/
 - news | The Japan Times | 2026-12-14 | Deadly hostage-taking dims Pakistan’s hopes of mining Balochistan’s riches | https://www.japantimes.co.jp/business/2026/12/14/companies/barrick-mining-pakistan-security-hostage/
 - news | The Japan Times | 2026-12-14 | Tokyo keeps second place as Seoul surpasses Singapore in global city ranking | https://www.japantimes.co.jp/news/2026/12/14/japan/society/global-city-rankings-mori-foundation/
+- news | The Japan Times | 2026-12-14 | Koizumi announces special probe into death of GSDF officer during ‘private training’ | https://www.japantimes.co.jp/news/2026/12/14/japan/politics/koizumi-sdf-special-defense-inspection/
+- news | The Japan Times | 2026-12-14 | Japan unlikely to add exception to nonnuclear principle | https://www.japantimes.co.jp/news/2026/12/14/japan/nonnuclear-principles-exception-unlikely/
+- news | The Japan Times | 2026-12-14 | Prince Hitachi hospitalized with cerebral infarction | https://www.japantimes.co.jp/news/2026/12/14/japan/prince-hitachi-cerebral-infarction/
