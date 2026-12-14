@@ -1,10 +1,10 @@
 # Candidates — 2026-12-15 (Tokyo) — last 24h
-# 1239 items collected, 1227 after mutes, 1111 distinct stories; top stories per section below.
+# 1257 items collected, 1245 after mutes, 1134 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (196 stories)
+## world (205 stories)
 - 9.0 | news | 5 sources: The Guardian World; Japan Today; France 24; BBC World +1 | 2026-12-13 | Burnham hopes to confront Putin over Ukraine at G20 summit | https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit
   > UK prime minister says he wants to ‘stay in the room’ and call for a ceasefire when Russian leader joins by video link Andy Burnham has said he will face down Vladimir Putin at his proposed video link appearance at the G20 summit, saying he intended not to leave the room but to confront him about the scale of the death toll in Ukraine. The prime minister said he hoped to speak directly to the…
   also: https://japantoday.com/category/world/uk%27s-burnham-vows-to-call-out-putin-over-ukraine-at-g20 https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20
@@ -37,11 +37,11 @@
 - 4.0 | news | 3 sources: Al Jazeera; France 24; BBC World | 2026-12-14 | Israel’s new PM Eisenkot announces probe into security failures preceding October 7 attacks | https://www.france24.com/en/middle-east/20261214-israel-eisenkot-probe-inquirysecurity-failures-october-7-attacks-hamas-hostages
   > Israeli Prime Minister Gadi Eisenkot’s new cabinet on Monday is due to approve a state commission of inquiry into the security failures that preceded the…
   also: https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss https://www.aljazeera.com/video/the-listening-post/2026/12/13/rebranding-israel-the-myth-of-moderate-eisenkot?traffic_source=rss
-- 4.0 | news | 3 sources: France 24; Al Jazeera; NPR World | 2026-12-13 | Israel's Eisenkot expected to meet Trump in Florida later this month | https://www.france24.com/en/middle-east/20261213-israel-s-eisenkot-expected-to-meet-trump-in-florida-later-this-month
-  > Israel's new Prime Minister Gadi Eisenkot is expected to meet US President Donald Trump later this month for talks about the Iran war and the situation in…
-  also: https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss https://www.npr.org/2026/12/14/nx-s1-6075965/trump-to-meet-israels-prime-minister-gadi-eisenkot
+- 4.0 | news | 3 sources: Al Jazeera; The Guardian World; CNBC Top News | 2026-12-14 | Meta users ‘having trouble’ accessing Instagram, Facebook and WhatsApp across the world | https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia
+  > Thousands report issues accessing social media platforms, according to outage tracker site Downdetector Business live – latest updates Tens of thousands of…
+  also: https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users?traffic_source=rss https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html
 
-## japan (86 stories)
+## japan (89 stories)
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-14 | Bank of Japan Accounts (December 10) | http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm
   also: https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-14 | Japanese Government Bonds Held by the Bank of Japan | https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx
@@ -64,7 +64,7 @@
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-14 | What to expect from this week’s G20 summit | https://www.japantimes.co.jp/news/2026/12/14/world/politics/what-to-expect-g20-summit/
   > The meetings will unfold against an unsettled geopolitical backdrop, from wars in Ukraine and Iran to the widening scandal involving Nvidia.
 
-## markets (85 stories)
+## markets (90 stories)
 - 6.0 | news | 1 sources: WSJ Markets | 2026-12-14 | Yen Consolidates, But May Strengthen Amid Forex Intervention Risks | https://www.wsj.com/finance/currencies/yen-consolidates-but-may-strengthen-amid-forex-intervention-risks-a5609219?mod=rss_markets_main
   > The yen consolidated against other G-10 and Asian currencies in early trade.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-14 | ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20 | https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html
@@ -81,12 +81,12 @@
   > Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.
 - 3.0 | news | 1 sources: WSJ Markets | 2026-12-14 | Tech, Media & Telecom Roundup: Market Talk | https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-8b2bfeee?mod=rss_markets_main
   > Find insight on Enghouse Systems, Anthropic and more in the latest Market Talks covering Technology, Media and Telecom.
-- 3.0 | news | 1 sources: CNBC Top News | 2026-12-13 | Warsh killed the Fed put. Here's how that changes our approach to stocks | https://www.cnbc.com/investingclub/2026/12/13/cramer-warsh-killed-the-fed-put-how-that-changes-our-approach-to-stocks.html
-  > There may be pain ahead, but there are too many reasons to stay the course.
-- 3.0 | news | 1 sources: WSJ Markets | 2026-12-13 | Hit By Harsh Winds in Crypto and Politics, Trumps Pivot to Hot New Market | https://www.wsj.com/finance/hit-by-harsh-winds-in-crypto-and-politics-trumps-pivot-to-hot-new-market-78d2393b?mod=rss_markets_main
-  > The company that runs Truth Social plans to merge with a nuclear-fusion firm just as Democrats take aim at president’s business dealings.
+- 3.0 | news | 1 sources: CNBC Top News | 2026-12-14 | Goldman on how to play defense in this tough market — without paying up for it | https://www.cnbc.com/2026/12/14/goldman-on-playing-defense-in-a-tough-market-without-paying-up-for-it.html
+  > Analysts at the Wall Street bank see opportunities in companies with modest valuations and improving earnings prospects.
+- 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-14 | Why value investor Bill Nygren says the S&P 500 should not be your only investment | https://www.marketwatch.com/story/why-bill-nygren-says-the-s-p-500-should-not-be-your-only-stock-holding-5da57ab2?mod=mw_rss_topstories
+  > The Oakmark Fund manager explains why a 50-50 mix of the S&P 500 and a value fund can lower risk, how he decides whether to buy or sell a falling stock and…
 
-## tech (177 stories)
+## tech (203 stories)
 - 5.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | VENOM: A Persistent Embodied Agent with Continuous Presence, Multi-Horizon Tasks, and Evidence-Preserving Memory | https://arxiv.org/abs/2612.18131
   > Embodied agents that run over extended periods face overlapping perception, live user interruptions, ongoing physical actions, and delayed commitments on one timeline. Keeping a process alive is not enough in this setting. Mid-route corrections should replace only the affected step without dropping the broader goal. Late hardware callbacks must not overwrite newer state, and past observations…
 - 5.0 | news | 1 sources: Techmeme | 2026-12-14 | Source: Nscale has been in discussions with Nvidia about a financial guarantee that would help it secure loans to keep building a data center to serve Anthropic (Cory Weinberg/New York Times) | https://www.techmeme.com/261214/p27#a261214p27
@@ -100,6 +100,8 @@
   > Robotic placement requires not only reaching a feasible pose but also limiting the initial contact impact and suppressing post-release rebound and rocking. These transient contact dynamics are difficult to assess reliably from vision alone. To this end, we propose Sound2Place, a framework that uses contact audio as a shared reward interface for learning gentle and stable placement across…
 - 4.0 | news | 1 sources: The Verge | 2026-12-14 | First Love is the most charming synth I’ve played in a long time | https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on
   > The first instrument from Reykjavik-based Love Synthesizers is a bit strange-looking. There's no keyboard, just a large touchscreen with a handful of knobs and…
+- 4.0 | news | 1 sources: TechCrunch | 2026-12-14 | Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise | https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/
+  > Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.
 - 4.0 | news | 1 sources: Techmeme | 2026-12-14 | Analysis: the US has enough workers for the data center buildout through 2028, but filling local gaps takes higher pay or more modular construction (SemiAnalysis) | https://www.techmeme.com/261214/p10#a261214p10
   > SemiAnalysis : Analysis: the US has enough workers for the data center buildout through 2028, but filling local gaps takes higher pay or more modular…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | ReCaP: Resumable Code as Policy with On-Demand LLM Recovery | https://arxiv.org/abs/2612.17848
@@ -114,8 +116,6 @@
   > Training-free agentic vision-language navigation often requires repeated interactions between the model and the environment to translate instruction-level…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | EmbodiChain: Generative Simulation and Model Learning for Physical AI | https://arxiv.org/abs/2612.18550
   > Physical AI requires learning both how the physical world evolves and how embodied agents can act within it. Scaling these capabilities calls for diverse,…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces | https://arxiv.org/abs/2612.18627
-  > Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for…
 
 ## science (63 stories)
 - 4.5 | journal | 1 sources: Nature | 2026-12-14 | Author Correction: Mitochondrial origins of the pressure to sleep | https://www.nature.com/articles/s41586-026-11527-y
@@ -228,7 +228,7 @@
 - 1.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-14 | Difference in Task Performance on Sparse Speech Representations | https://arxiv.org/abs/2612.18817
   > Learning speech representations that are useful for a variety of downstream tasks has received considerable attention, due to the outstanding properties of Self-Supervised Learning (SSL) trained models. Despite advancements in modelling methods, understanding the difference in task performance on representations is limited. Mainly motivated by the no-free-lunch theorem and speech production, this…
 
-## music (113 stories)
+## music (92 stories)
 - 6.0 | news | 1 sources: Rekkerd | 2026-12-14 | Save 40% on creative audio effects by Lese at Plugin Boutique | https://rekkerd.org/creative-audio-plugin-by-lese-sale/
   > Plugin Boutique has announced an exclusive Holiday Sale on audio plugins from Lese, offering a 40% discount for the next few weeks. The Lese objective is to fill “auditory niches”. They design unique systems, built from the ground up to work a bit differently from other audio plugins. Buy now and save 40% their entire [...] The post Save 40% on creative audio effects by Lese at Plugin Boutique…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-14 | Isthmus Sound Collective JAZZCAT | https://www.kvraudio.com/product/jazzcat-by-isthmus-sound-collective?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42283
@@ -237,11 +237,8 @@
   > Cognitone has updated Synfire Pro , its music prototyping studio, to v3.5 MCP. Feature Enhancements Synfire Pro MCP: Claude, ChatGPT, or local AI models take control of Synfire to collaborate with you on projects, audio setup, learning, factories, and composing. Synthesizer V Studio Bridge: Synfire connects to the vocal synth and supplies it with lyrics and MIDI (MCP capable). Similarity search…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-14 | sample.cloud SampleCloud Chameleon | https://www.kvraudio.com/product/samplecloud-chameleon-by-sample-cloud?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42279
   > SampleCloud Chameleon is a free instrument plugin that turns into the synth a preset is made for. Browse the sample.cloud preset catalog right inside the plugin, filtered to the synths you actually have installed. One click loads that synth (CLAP or VST3) from your computer, applies the preset, and saves both with your project. Made a sound you like? Upload it from the plugin to your sample.cloud…
-- 5.5 | news | 2 sources: KVR Audio instruments news; KVR new plugins & apps | 2026-12-13 | Tupos Audio releases Tupos MPE Additive 0.9 - free additive synth with four-corner morph for macOS & Windows | https://www.kvraudio.com/news/tupos-audio-releases-tupos-mpe-additive-0-9---free-additive-synth-with-four-corner-morph-for-macos-and-windows-70557?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70557
-  > Tupos Audio has released version 0.9 of Tupos MPE Additive , an expressive additive synthesizer for macOS and Windows. It is the third instrument in the Tupos MPE line, after Tupos MPE FM and Tupos MPE Subtractive. You shape a spectrum of partials directly, store four of those shapes in the corners of an X/Y pad and morph between them while you play. With an MPE controller, pressure and slide can…
-  also: https://www.kvraudio.com/product/tupos-mpe-additive-by-tupos-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42243
 - 5.5 | news | 2 sources: KVR new plugins & apps; KVR Audio instruments news | 2026-12-13 | Quasi Audio Elegant – hypnotic basses and rolling arpeggios (AU / VST3) | https://www.kvraudio.com/product/elegant-hypnotic-basses-and-rolling-arpeggios-au-vst3-by-quasi-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42269
-  > ELEGANT — hypnotic basses and rolling arpeggios. Some synths shout. Elegant seduces. Hold one key and a bass line starts circling that you do not want to stop:…
+  > ELEGANT — hypnotic basses and rolling arpeggios. Some synths shout. Elegant seduces. Hold one key and a bass line starts circling that you do not want to stop: pure tone, silky filter, arpeggios that shimmer and pull you in. Synth, step sequencer and drum machine in one window, inside your DAW. The sound. * Saw, pulse and three flavours of sub oscillator, plus noise, FM and pulse width modulation…
   also: https://www.kvraudio.com/news/quasi-audio-releases-elegant---a-synth-for-hypnotic-basses-and-rolling-arpeggios-au-and-vst3-70564?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70564
 - 5.5 | news | 2 sources: KVR new plugins & apps; Rekkerd | 2026-12-13 | Revealed Recordings Revealed Diva Stab Shots Vol. 2 | https://www.kvraudio.com/product/revealed-diva-stab-shots-vol-2-by-revealed-recordings?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42268
   > Revealed Diva Stab Shots Vol. 2 is a collection of 200 samples built around vintage synth hits, powerful Techno Rave stabs, and nostalgic 90s House chords.…
@@ -257,8 +254,10 @@
   > RÄCKWERK — Modular Multi-Effects Rack RÄCKWERK is a modular multi-effects plugin featuring 20 individually designed audio processors within an eight-slot…
 - 4.0 | news | 1 sources: Rekkerd | 2026-12-14 | Native Instruments Skanner XT hybrid synth & sampler on sale for $5 USD | https://rekkerd.org/native-instruments-skanner-xt-hybrid-synth-sampler-on-sale/
   > Plugin Boutique has announced an exclusive limited time Advent Sale on Skanner XT by Native Instruments, offering 89% off on the Reaktor Player-powered…
+- 4.0 | news | 1 sources: Rekkerd | 2026-12-14 | Roland D-50 Linear Synthesizer plugin on sale for $49 USD | https://rekkerd.org/roland-d-50-linear-synthesizer-plugin-on-sale/
+  > Plugin Boutique has launched an exclusive “Plugin of the Week” sale on the D-50 software synthesizer by Roland, offering a 67% discount for the next few days.…
 
-## culture (65 stories)
+## culture (66 stories)
 - 4.5 | news | 2 sources: Mashable; The Hollywood Reporter | 2026-12-14 | Joe Carnahan Used AI to Help Him Write ‘Bad Boys 5’ in Less Than a Month | https://www.hollywoodreporter.com/movies/movie-news/joe-carnahan-used-ai-help-write-bad-boys-5-1236775761/
   > The writer-director explained how he used Claude as a "research assistant" while reflecting on "the danger" of the technology in terms of how it could lead to job losses and is “certainly causing this compression and collapse inside the studio system."
   also: https://mashable.com/entertainment/bad-boys-5-script-ai

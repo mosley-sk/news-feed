@@ -1,10 +1,12 @@
-# music — 2026-12-15 (Tokyo) — 41 items
+# music — 2026-12-15 (Tokyo) — 44 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-14 | Bogren Digital adds a FREE edition of Eloy Drums with two playable kits | https://bedroomproducersblog.com/2026/12/14/bogren-digital-eloy-drums-free/
 - news | Bedroom Producers Blog | 2026-12-14 | VORLAN brings FM, wavetables, and granular sampling together in a FREE synth | https://bedroomproducersblog.com/2026/12/14/vorlan-adhd/
 - news | Bedroom Producers Blog | 2026-12-14 | Blend two guitar cabinets for FREE with fedDSP’s loadNgo | https://bedroomproducersblog.com/2026/12/14/feddsp-loadngo/
 - news | Gearnews | 2026-12-14 | Looking for the Right Cables? Let the Cable Guy Hook you Up! | https://www.gearnews.com/cable-guy-thomann/
+- news | Gearnews | 2026-12-14 | How to Use Outboard Gear for Beginners: Hardware Made Easy | https://www.gearnews.com/how-to-use-outboard-gear-for-beginners/
+- news | Gearnews | 2026-12-14 | Best Samplers, Grooveboxes and Drum Machines of 2026: Our Top 5 | https://www.gearnews.com/best-samplers-grooveboxes-drum-machines-2026/
 - news | KVR new plugins & apps | 2026-12-14 | MixFolio Audio RÄCKWERK | https://www.kvraudio.com/product/raeckwerk-by-mixfolio-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42280
 - news | KVR new plugins & apps | 2026-12-14 | Ghost Society Full Send Snare | https://www.kvraudio.com/product/full-send-snare-by-ghost-society?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42281
 - news | KVR new plugins & apps | 2026-12-14 | Isthmus Sound Collective JAZZCAT | https://www.kvraudio.com/product/jazzcat-by-isthmus-sound-collective?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42283
@@ -17,6 +19,7 @@
 - news | KVR new plugins & apps | 2026-12-14 | DAWJunkie DSS-130SE | https://www.kvraudio.com/product/dss-130se-by-dawjunkie?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42293
 - news | KVR new plugins & apps | 2026-12-14 | Soundroll BONEDICE | https://www.kvraudio.com/product/bonedice-by-soundroll?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42294
 - news | KVR new plugins & apps | 2026-12-14 | M Media Audio Band Meeting | https://www.kvraudio.com/product/band-meeting-by-m-media-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42295
+- news | KVR new plugins & apps | 2026-12-14 | Divergent Audio Group Loot Atmos | https://www.kvraudio.com/product/loot-atmos-by-divergent-audio-group?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42296
 - news | MusicRadar | 2026-12-14 | Goyte sues Doechii for $10 million over allegedly uncleared sample on Anxiety | https://www.musicradar.com/artists/singers-songwriters/goyte-sues-doechii-for-usd10-million-over-allegedly-uncleared-sample-on-anxiety
 - news | MusicRadar | 2026-12-14 | Jagger, Springsteen, Stipe and Patti Smith all guest in legend-filled NY show | https://www.musicradar.com/artists/shows-festivals/jagger-springsteen-stipe-and-patti-smith-all-guest-in-andrew-watt-and-chad-smiths-rock-legend-filled-new-york-show
 - news | MusicRadar | 2026-12-14 | “I’m available”: James Blake, and others, discuss whether they could write a Bond theme | https://www.musicradar.com/artists/singers-songwriters/theres-a-specific-chord-you-have-to-hit-i-can-play-that-chord-so-im-available-when-theyre-up-for-it-james-blake-and-others-discuss-whether-they-could-write-a-bond-theme

@@ -1,4 +1,4 @@
-# markets — 2026-12-15 (Tokyo) — 28 items
+# markets — 2026-12-15 (Tokyo) — 38 items
 # kind | source | published | title | link
 
 - news | CNBC Finance | 2026-12-14 | St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation | https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html
@@ -20,6 +20,11 @@
 - news | CNBC Top News | 2026-12-14 | Oracle set to report earnings after the bell. Investors are nervous about capital costs | https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html
 - news | CNBC Top News | 2026-12-14 | Top tech analyst Mahaney gives his favorite picks for 2027 | https://www.cnbc.com/2026/12/14/mark-mahaney-2027-internet-stock-picks.html
 - news | CNBC Top News | 2026-12-14 | Google overhauls its Gemini AI agent to better compete with Muse and Dots | https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html
+- news | CNBC Top News | 2026-12-14 | What is P-256 — and why are banks, governments and Big Tech on high alert | https://www.cnbc.com/investingclub/2026/12/14/what-is-p-256-and-why-are-banks-governments-and-big-tech-on-high-alert.html
+- news | CNBC Top News | 2026-12-14 | Texas data centers could triple state electric grid demand and take up land nearly the size of Austin | https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html
+- news | CNBC Top News | 2026-12-14 | Goldman on how to play defense in this tough market — without paying up for it | https://www.cnbc.com/2026/12/14/goldman-on-playing-defense-in-a-tough-market-without-paying-up-for-it.html
+- news | CNBC Top News | 2026-12-14 | Principal Financial says customers can log in and view their accounts after outage | https://www.cnbc.com/2026/12/14/principal-financial-401k-outage.html
+- news | CNBC Top News | 2026-12-14 | Boeing to cut more than 800 workers in Washington state | https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html
 - official | ECB press | 2026-12-14 | ECB adopts opinions on appointment of its future President and two Executive Board members | https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html
 - official | ECB press | 2026-12-14 | ECB selects design for new euro banknotes | https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html
 - news | MarketWatch Top Stories | 2026-12-14 | The S&P 500 will rise 21% next year, according to these strategists. Here’s what investors are getting wrong about tech stocks. | https://www.marketwatch.com/story/the-s-p-500-will-rise-21-next-year-according-to-these-strategists-heres-what-investors-are-getting-wrong-about-tech-stocks-837e23fe?mod=mw_rss_topstories
@@ -27,5 +32,10 @@
 - news | MarketWatch Top Stories | 2026-12-14 | They landed jobs in one of the worst markets for new grads in years. Here’s how they did it. | https://www.marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-14 | The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks | https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-14 | Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says | https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-14 | Why value investor Bill Nygren says the S&P 500 should not be your only investment | https://www.marketwatch.com/story/why-bill-nygren-says-the-s-p-500-should-not-be-your-only-stock-holding-5da57ab2?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-14 | Retirement-services company Athene is latest victim of sweeping cyberattacks compromising personal data | https://www.marketwatch.com/story/retirement-services-company-athene-is-latest-victim-of-sweeping-cyberattacks-compromising-personal-data-99e1c6d1?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-14 | Subprime déjà vu? BofA sees 2008-style risks building amid the AI boom. | https://www.marketwatch.com/story/subprime-deja-vu-bofa-sees-2008-style-risks-building-amid-the-ai-boom-6cb228e5?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-14 | Feeling checked out at work? Here’s how to get your spark back. | https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-14 | The Startup Racing to Put Mini Nuclear Reactors on Military Bases—and in Space | https://www.wsj.com/business/energy-oil/antares-nuclear-reactors-0d93b7f4?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-14 | Tech, Media & Telecom Roundup: Market Talk | https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-8b2bfeee?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-14 | Goldman Sachs Sets Record With $134 Million Deal Fee | https://www.wsj.com/business/deals/goldman-sachs-record-deal-fee-ea4a71f9?mod=rss_markets_main

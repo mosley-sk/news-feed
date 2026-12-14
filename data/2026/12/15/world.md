@@ -1,4 +1,4 @@
-# world — 2026-12-15 (Tokyo) — 67 items
+# world — 2026-12-15 (Tokyo) — 85 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-14 | Iran’s supreme leader rejects top clerical rank amid power consolidation | https://www.aljazeera.com/news/2026/12/14/irans-supreme-leader-rejects-top-clerical-rank-amid-power-consolidation?traffic_source=rss
@@ -17,8 +17,18 @@
 - news | Al Jazeera | 2026-12-14 | Israel’s new prime minister announces October 7 investigation | https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss
 - news | Al Jazeera | 2026-12-14 | India says sailors missing after attack on UAE boat near Oman | https://www.aljazeera.com/video/newsfeed/2026/12/14/india-says-sailors-missing-after-attack-on-uae-boat-near-oman?traffic_source=rss
 - news | Al Jazeera | 2026-12-14 | Trump at G20 touts record of ‘settling wars’, wants to ‘get Iran done’ | https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-at-g20-touts-record-of-settling-wars-wants-to-get-iran?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | UK’s Metropolitan Police arrest senior officers amid corruption probe | https://www.aljazeera.com/news/2026/12/14/uks-metropolitan-police-arrest-senior-officers-amid-corruption-probe?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | EU imposes new sanctions on Iran citing supermarket hacks | https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Thirteen killed in Colombia’s Cauca region amid wave of attacks | https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais | https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Instagram, Facebook, WhatsApp restored after a widespread outage hit users | https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Antarctic Ice Marathon marks its 21st run | https://www.aljazeera.com/video/newsfeed/2026/12/14/antarctic-ice-marathon-marks-its-21st-run?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Will the West’s ‘reset’ with Israel mean any change? | https://www.aljazeera.com/video/inside-story/2026/12/14/will-the-wests-reset-with-israel-mean-any-change?traffic_source=rss
 - news | BBC World | 2026-12-14 | Russia confirms Christmas and New Year ceasefires in Ukraine | https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Japanese choose 'storm' as nation's word of the year | https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-14 | Teenager pleads not guilty to murder of chef in New York subway attack | https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-14 | In the absence of answers, rumours swirl over deadly Serbian explosion | https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-14 | Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now' | https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-14 | How Germany's strict organ donation rules leave patients waiting | https://www.dw.com/en/how-germany-s-strict-organ-donation-rules-leave-patients-waiting/a-80210147?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-14 | India's young traders are betting on quick money, big risks | https://www.dw.com/en/india-s-young-traders-are-betting-on-quick-money-big-risks/a-80220044?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-14 | When dialogue takes courage: DW in Tanzania | https://www.dw.com/en/when-dialogue-takes-courage-dw-in-tanzania/a-80198269?maca=en-rss-en-world-4025-rdf
@@ -37,14 +47,19 @@
 - news | France 24 | 2026-12-14 | Earthquake in northwestern China kills scores | https://www.france24.com/en/video/20261214-earthquake-in-northwestern-china-kills-scores
 - news | France 24 | 2026-12-14 | French Greens back France Unbowed Mélenchon for president | https://www.france24.com/en/video/20261214-french-greens-back-france-unbowed-m%C3%A9lenchon-for-president
 - news | France 24 | 2026-12-14 | French regulator fines CNews record 650,000 euros over broadcasts | https://www.france24.com/en/live-news/20261214-french-regulator-fines-cnews-record-650-000-euros-over-broadcasts
+- news | France 24 | 2026-12-14 | France's CNews hit with record €650,000 fines over broadcasting violations | https://www.france24.com/en/france/20261214-french-regulator-fines-cnews-record-650-000-euros-over-broadcasts
 - news | France 24 | 2026-12-14 | 🔴 Live: 'Russia is ready to work with Ukraine, US and Europe,' Putin says at G20 | https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely
+- news | France 24 | 2026-12-14 | 🔴Brazilian Indigenous leader Raoni, Amazon rainforest defender, dies at 94 | https://www.france24.com/en/americas/20261214-brazilian-indigenous-leader-raoni-amazon-rainforest-defender-dies-at-94
+- news | France 24 | 2026-12-14 | G20 Summit: Russian FM absent from family photo | https://www.france24.com/en/g20-summit-russian-fm-absent-from-family-photo
 - news | NPR World | 2026-12-14 | Trump's Florida G20 summit begins Monday with some notable absences | https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit
 - news | NPR World | 2026-12-14 | Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry | https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry
+- news | NPR World | 2026-12-14 | Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94 | https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies
 - news | New York Times World | 2026-12-14 | Dozens of Miners Missing After Deadly Blast in India | https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html
 - news | New York Times World | 2026-12-14 | Vietnam’s leader courts Trump to try to head off steep tariffs. | https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs
 - news | New York Times World | 2026-12-14 | Vietnam’s leader courts Trump to try to head off steep tariffs. | https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html
 - news | New York Times World | 2026-12-14 | Japan’s leader seeks to talk defense with Trump. | https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit/japans-leader-seeks-to-talk-defense-with-trump
 - news | New York Times World | 2026-12-14 | Japan’s Leader Seeks to Talk Defense With Trump | https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defense-with-trump.html
+- news | New York Times World | 2026-12-14 | Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died | https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html
 - news | The Guardian World | 2026-12-14 | AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20 | https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks
 - news | The Guardian World | 2026-12-14 | Manchester residents to be at heart of city’s discussions on reparatory justice | https://www.theguardian.com/news/2026/dec/14/manchester-residents-to-be-at-heart-of-citys-discussions-on-reparations
 - news | The Guardian World | 2026-12-14 | Half of UK’s restaurants and pubs cut or freeze Christmas menu prices to tempt customers | https://www.theguardian.com/business/2026/dec/14/half-of-uk-restaurants-and-pubs-cut-or-freeze-christmas-menu-prices-to-tempt-customers
@@ -64,6 +79,9 @@
 - news | The Guardian World | 2026-12-14 | Campaigners welcome UK charity’s apology over cancelled screening of Gaza film | https://www.theguardian.com/film/2026/dec/14/charity-apology-cancelled-screening-the-phoenix-of-gaza-documentary-midlands-arts-centre
 - news | The Guardian World | 2026-12-14 | Burnham begins push at G20 summit in Miami for global agreement on AI safety | https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety
 - news | The Guardian World | 2026-12-14 | Serbian residents return to devastated homes after deadly factory blasts | https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return
+- news | The Guardian World | 2026-12-14 | Storks and kingfishers to feature on redesigned euro banknotes | https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes
+- news | The Guardian World | 2026-12-14 | Ex-Labour MP’s face ‘turned evil’ before allegedly groping colleague, court hears | https://www.theguardian.com/uk-news/2026/dec/14/ex-labour-mps-face-turned-evil-before-allegedly-groping-colleague-court-hears
+- news | The Guardian World | 2026-12-14 | South East Water shelves cash plan as investors balk at regulatory uncertainty | https://www.theguardian.com/business/2026/dec/14/south-east-water-shelves-cash-plan-as-investors-balk-at-regulatory-uncertainty
 - official | UN News | 2026-12-14 | Escalating violence in Sudan’s Blue Nile displaces thousands | https://news.un.org/feed/view/en/story/2026/12/1168997
 - official | UN News | 2026-12-14 | El Niño threatens more than 2 million children in Burundi | https://news.un.org/feed/view/en/story/2026/12/1168996
 - official | UN News | 2026-12-14 | Serbia: UN official calls for investigation after deadly blast | https://news.un.org/feed/view/en/story/2026/12/1168995
