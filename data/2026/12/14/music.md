@@ -1,4 +1,4 @@
-# music — 2026-12-14 (Tokyo) — 44 items
+# music — 2026-12-14 (Tokyo) — 47 items
 # kind | source | published | title | link
 
 - news | Gearnews | 2026-12-13 | 5 Great Vintage ‘Toy’ Synths That Punched Above Their Weight | https://www.gearnews.com/5-vintage-toy-synths/
@@ -44,4 +44,7 @@
 - news | KVR new plugins & apps | 2026-12-13 | B2K Vekt Pulse | https://www.kvraudio.com/product/vekt-pulse-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42264
 - news | KVR new plugins & apps | 2026-12-13 | B2K Vekt Pump | https://www.kvraudio.com/product/vekt-pump-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42265
 - news | KVR new plugins & apps | 2026-12-13 | B2K Vekt Space | https://www.kvraudio.com/product/vekt-space-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42266
+- news | KVR new plugins & apps | 2026-12-13 | Mort Moderne SOUVENIR | https://www.kvraudio.com/product/souvenir-by-mort-moderne?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42267
+- news | KVR new plugins & apps | 2026-12-13 | Revealed Recordings Revealed Diva Stab Shots Vol. 2 | https://www.kvraudio.com/product/revealed-diva-stab-shots-vol-2-by-revealed-recordings?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42268
+- news | KVR new plugins & apps | 2026-12-13 | Quasi Audio Elegant – hypnotic basses and rolling arpeggios (AU / VST3) | https://www.kvraudio.com/product/elegant-hypnotic-basses-and-rolling-arpeggios-au-vst3-by-quasi-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42269
 - news | Rekkerd | 2026-12-13 | Flash Sale: Huge Hidden Passages by SoundMorph on sale for $29 USD | https://rekkerd.org/soundmorph-huge-hidden-passages-sound-library-on-sale/

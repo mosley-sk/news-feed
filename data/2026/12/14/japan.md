@@ -1,6 +1,7 @@
-# japan — 2026-12-14 (Tokyo) — 28 items
+# japan — 2026-12-14 (Tokyo) — 31 items
 # kind | source | published | title | link
 
+- official | Bank of Japan | 2026-12-13 | Tankan (Dec.): Summary and Outline | http://www.boj.or.jp/en/statistics/tk/tankan12a.htm
 - news | Japan Today | 2026-12-13 | Pug wear | https://japantoday.com/category/picture-of-the-day/pug-wear
 - news | Japan Today | 2026-12-13 | Zelenskyy warns partners against welcoming Russia back as Trump presses him to 'make a deal' | https://japantoday.com/category/world/zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-%27make-a-deal%27
 - news | Japan Today | 2026-12-13 | Judge blocks Trump’s DC golf course redo in latest setback for president’s Washington revamp | https://japantoday.com/category/world/judge-blocks-trump%E2%80%99s-dc-golf-course-redo-in-latest-setback-for-the-president%E2%80%99s-washington-revamp
@@ -29,3 +30,5 @@
 - news | Nikkei Asia |  | US and India should invest together to break China's grip on supply chains | https://asia.nikkei.com/opinion/us-and-india-should-invest-together-to-break-china-s-grip-on-supply-chains
 - news | Nikkei Asia |  | Japan's top financial regulator to use 'AI inspector' for oversight | https://asia.nikkei.com/business/technology/artificial-intelligence/japan-s-top-financial-regulator-to-use-ai-inspector-for-oversight
 - news | Nikkei Asia |  | SoftBank's surging credit risks put its AI bet under scrutiny | https://asia.nikkei.com/business/markets/trading-asia/softbank-s-surging-credit-risks-put-its-ai-bet-under-scrutiny
+- news | Nikkei Asia |  | Japan manufacturers' business confidence rises for 7th quarter in row | https://asia.nikkei.com/economy/bank-of-japan/japan-manufacturers-business-confidence-rises-for-7th-quarter-in-row
+- news | Nikkei Asia |  | Indonesian businesses go downmarket as middle class shrinks | https://asia.nikkei.com/business/business-trends/indonesian-businesses-go-downmarket-as-middle-class-shrinks
