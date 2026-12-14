@@ -1,4 +1,4 @@
-# health — 2026-12-15 (Tokyo) — 31 items
+# health — 2026-12-15 (Tokyo) — 65 items
 # kind | source | published | title | link
 
 - news | Medical Xpress | 2026-12-14 | Scientists develop toolkit to transform research on women's aging | https://medicalxpress.com/news/2026-12-scientists-toolkit-women-aging.html
@@ -20,6 +20,36 @@
 - news | Medical Xpress | 2026-12-14 | Is your gut aging your brain? Study links microbiome with brain health and neurodegeneration | https://medicalxpress.com/news/2026-12-gut-aging-brain-links-microbiome.html
 - news | Medical Xpress | 2026-12-14 | Forgotten 1930s vials reveal trials that paved the way for penicillin | https://medicalxpress.com/news/2026-12-forgotten-1930s-vials-reveal-trials.html
 - news | Medical Xpress | 2026-12-14 | COVID-19 associated with nearly twice the risk of autoimmune rheumatic diseases requiring treatment | https://medicalxpress.com/news/2026-12-covid-autoimmune-rheumatic-diseases-requiring.html
+- news | Medical Xpress | 2026-12-14 | Filling gaps in school data could help tackle youth mental health crisis | https://medicalxpress.com/news/2026-12-gaps-school-tackle-youth-mental.html
+- news | Medical Xpress | 2026-12-14 | Lab-grown human brain tissue uncovers early signs of Huntington's disease | https://medicalxpress.com/news/2026-12-lab-grown-human-brain-tissue.html
+- news | Medical Xpress | 2026-12-14 | For people in a suicidal crisis, an emergency department can offer hope | https://medicalxpress.com/news/2026-12-people-suicidal-crisis-emergency-department.html
+- news | Medical Xpress | 2026-12-14 | Iberdomide-containing regimen doubles progression-free survival in patients with hard-to-treat multiple myeloma | https://medicalxpress.com/news/2026-12-iberdomide-regimen-free-survival-patients.html
+- news | Medical Xpress | 2026-12-14 | Researchers recommend review of malaria chemoprevention for children with sickle cell in malaria-endemic settings | https://medicalxpress.com/news/2026-12-malaria-chemoprevention-children-sickle-cell.html
+- news | Medical Xpress | 2026-12-14 | The best diet for brain health may depend on your genes | https://medicalxpress.com/news/2026-12-diet-brain-health-genes.html
+- news | Medical Xpress | 2026-12-14 | Study standardizes slit lamp photography for cell imaging in patients with uveitis | https://medicalxpress.com/news/2026-12-standardizes-lamp-photography-cell-imaging.html
+- news | Medical Xpress | 2026-12-14 | Future seafood could come with a lower allergy risk | https://medicalxpress.com/news/2026-12-future-seafood-allergy.html
+- news | Medical Xpress | 2026-12-14 | Multiple sclerosis: New study points to cause and route to prevention | https://medicalxpress.com/news/2026-12-multiple-sclerosis-route.html
+- news | Medical Xpress | 2026-12-14 | What happens when you curb red meat | https://medicalxpress.com/news/2026-12-curb-red-meat.html
+- news | Medical Xpress | 2026-12-14 | Some NHS maternity units are restricting gas and air use: What you should know | https://medicalxpress.com/news/2026-12-nhs-maternity-restricting-gas-air.html
+- news | Medical Xpress | 2026-12-14 | Strengthening brain pathways may help restore vision after stroke | https://medicalxpress.com/news/2026-12-brain-pathways-vision.html
+- news | Medical Xpress | 2026-12-14 | Removing one enzyme may halt lung tumor growth without harming healthy tissue | https://medicalxpress.com/news/2026-12-enzyme-halt-lung-tumor-growth.html
+- news | Medical Xpress | 2026-12-14 | COVID variant perijove is spreading—here is what we know | https://medicalxpress.com/news/2026-12-covid-variant-perijove.html
+- news | Medical Xpress | 2026-12-14 | Researchers uncover the role of certain genes in severe cases of RSV | https://medicalxpress.com/news/2026-12-uncover-role-genes-severe-cases.html
+- news | Medical Xpress | 2026-12-14 | Ultraprocessed food consumption associated with risk of heart failure | https://medicalxpress.com/news/2026-12-ultraprocessed-food-consumption-heart-failure.html
+- news | Medical Xpress | 2026-12-14 | From roast chicken to reproductive health: The surprising chemistry of sperm damage | https://medicalxpress.com/news/2026-12-roast-chicken-reproductive-health-chemistry.html
+- news | Medical Xpress | 2026-12-14 | Touching grass for just five minutes might help relieve stress | https://medicalxpress.com/news/2026-12-grass-minutes-relieve-stress.html
+- news | Medical Xpress | 2026-12-14 | When drugs hurt patients, whose responsibility is it? Going over risks and benefits is only one step | https://medicalxpress.com/news/2026-12-drugs-patients-responsibility-benefits.html
+- news | Medical Xpress | 2026-12-14 | Wearable patch could help detect heat-related kidney injury in outdoor workers | https://medicalxpress.com/news/2026-12-wearable-patch-kidney-injury-outdoor.html
+- news | Medical Xpress | 2026-12-14 | How Lyme disease evades the immune system—and why it matters | https://medicalxpress.com/news/2026-12-lyme-disease-evades-immune.html
+- news | Medical Xpress | 2026-12-14 | Food color additives draw new scrutiny for links to high blood pressure and heart disease | https://medicalxpress.com/news/2026-12-food-additives-scrutiny-links-high.html
+- news | Medical Xpress | 2026-12-14 | US cuts to HIV funds could lead to 200,000 AIDS deaths, more cervical cancer in Kenya, analysis finds | https://medicalxpress.com/news/2026-12-hiv-funds-aids-deaths-cervical.html
+- news | Medical Xpress | 2026-12-14 | Google reviews help uncover hidden risks of monkey bites | https://medicalxpress.com/news/2026-12-google-uncover-hidden-monkey.html
+- news | Medical Xpress | 2026-12-14 | Nasal swabs reveal airway patterns tied to asthma and allergy risk in infancy | https://medicalxpress.com/news/2026-12-nasal-swabs-reveal-airway-patterns.html
+- news | Medical Xpress | 2026-12-14 | Cancer drug reduces symptoms associated with hereditary bleeding disorder in clinical trial | https://medicalxpress.com/news/2026-12-cancer-drug-symptoms-hereditary-disorder.html
+- news | Medical Xpress | 2026-12-14 | Killing infected cells faster: Protein shutdown and inflammation team up to slow viral spread | https://medicalxpress.com/news/2026-12-infected-cells-faster-protein-shutdown.html
+- news | Medical Xpress | 2026-12-14 | Epeleuton reduces painful episodes in people living with sickle cell disease | https://medicalxpress.com/news/2026-12-epeleuton-painful-episodes-people-sickle.html
+- news | Medical Xpress | 2026-12-14 | Ramantamig drug combination shows early signs of safety and efficacy in newly diagnosed multiple myeloma | https://medicalxpress.com/news/2026-12-ramantamig-drug-combination-early-safety.html
+- news | Medical Xpress | 2026-12-14 | Q&A: Let sleeping cancer cells lie: Researchers identify new approach to improve immune response to cancer | https://medicalxpress.com/news/2026-12-qa-cancer-cells-approach-immune.html
 - news | STAT News | 2026-12-14 | STAT+: From two investors, a look at the future of medical data | https://www.statnews.com/2026/12/14/highlander-health-amy-abernethy-invest-clinical-trials-medical-data/?utm_campaign=rss
 - news | STAT News | 2026-12-14 | What does it mean to be ‘cured’ of a cancer? | https://www.statnews.com/2026/12/14/health-news-how-to-decide-if-a-cancer-is-cured/?utm_campaign=rss
 - news | STAT News | 2026-12-14 | STAT+: Oruka Therapeutics’ psoriasis drug succeeds in key study, setting it up to potentially rival Skyrizi | https://www.statnews.com/2026/12/14/oruka-therapeutics-psoriasis-drug-trial/?utm_campaign=rss
@@ -27,6 +57,10 @@
 - news | STAT News | 2026-12-14 | STAT+: Cabaletta Bio pauses CAR-T trials after death in autoimmune study | https://www.statnews.com/2026/12/14/cabaletta-bio-car-t-patient-death-autoimmune-disease-study/?utm_campaign=rss
 - news | STAT News | 2026-12-14 | STAT+: Pharmalittle: We’re reading about a nearing AstraZeneca deal, U.K. rules on mRNA cancer therapies, and more | https://www.statnews.com/pharmalot/2026/12/14/astrazeneca-nearing-rhythm-deal-uk-mrna-cancer-therapy-guidance/?utm_campaign=rss
 - news | STAT News | 2026-12-14 | STAT+: Capricor Therapeutics replaces CEO following FDA rejection | https://www.statnews.com/2026/12/14/capricor-therapeutics-replaces-ceo-following-fda-rejection/?utm_campaign=rss
+- news | STAT News | 2026-12-14 | STAT+: Bristol Myers Squibb is facing a big year. For its new R&D chief, it’s personal | https://www.statnews.com/2026/12/14/bristol-myers-squibb-facing-big-year-cristian-massacesi/?utm_campaign=rss
+- news | STAT News | 2026-12-14 | Ohio reports first measles death in decades, in Wayne County | https://www.statnews.com/2026/12/14/ohio-measles-death-first-in-decades/?utm_campaign=rss
+- news | STAT News | 2026-12-14 | STAT+: Lilly’s GLP-1 pill wins another FDA approval | https://www.statnews.com/2026/12/14/biotech-news-eli-lilly-glp-1-pill-wins-another-fda-approval/?utm_campaign=rss
+- news | STAT News | 2026-12-14 | STAT+: Who’s making nine figures in health care, and the hospital scene in GTA 6 | https://www.statnews.com/2026/12/14/health-care-ceo-compensation-humana-medicare-advantage-strategy-health-care-inc/?utm_campaign=rss
 - news | ScienceDaily top health | 2026-12-14 | Nearly 3 in 4 deceased NFL players had a degenerative brain disease, study estimates | https://www.sciencedaily.com/releases/2026/12/261213035430.htm
 - news | ScienceDaily top health | 2026-12-14 | Pomegranate compound boosts heart function by up to 80% in early tests | https://www.sciencedaily.com/releases/2026/12/261212221851.htm
 - news | ScienceDaily top health | 2026-12-14 | 5 things Stanford scientists say you’re getting wrong about protein | https://www.sciencedaily.com/releases/2026/12/261214013840.htm

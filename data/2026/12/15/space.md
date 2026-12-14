@@ -1,4 +1,4 @@
-# space — 2026-12-15 (Tokyo) — 8 items
+# space — 2026-12-15 (Tokyo) — 12 items
 # kind | source | published | title | link
 
 - institute | ESA top news | 2026-12-14 | Watch live: MetOp-SG-B1 launch on Ariane 6 | https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6
@@ -9,3 +9,7 @@
 - news | Space.com | 2026-12-14 | Canon EOS R1 review: Is the Canon EOS R1 everything astrophotographers dream of? | https://www.space.com/stargazing/skywatching-kit/canon-eos-r1-review-is-the-canon-eos-r1-everything-astrophotographers-dream-of
 - news | Space.com | 2026-12-14 | SpaceX is bringing 1,000 of its Starlink satellites back down to Earth | https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth
 - news | Space.com | 2026-12-14 | Sprawling panorama reveals Curiosity's big year on Mars | Space photo of the day for Dec. 14, 2026 | https://www.space.com/space-exploration/mars-rovers/sprawling-panorama-reveals-curiositys-big-year-on-mars-space-photo-of-the-day-for-dec-14-2026
+- news | Space.com | 2026-12-14 | Venus may have once been habitable — but for 10 times shorter than we thought | https://www.space.com/astronomy/venus/venus-may-have-once-been-habitable-but-for-10-times-shorter-than-we-thought
+- news | Space.com | 2026-12-14 | Surprise! Rocket Lab launches mystery satellite for confidential customer (photo) | https://www.space.com/space-exploration/launches-spacecraft/rocket-lab-electron-surprise-launch-confidential-customer-insight-in-shining-armor
+- news | Space.com | 2026-12-14 | Avengers: Doomsday homework guide: 7 essential post-Endgame movies and shows to watch before Doom arrives | https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-homework-guide-7-essential-post-endgame-movies-and-shows-to-watch-before-doom-arrives
+- news | Space.com | 2026-12-14 | SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space Coast launch (video, photos) | https://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-super-heavy-welcomes-different-starship-booster-to-florida-for-1st-space-coast-launch-video-photos

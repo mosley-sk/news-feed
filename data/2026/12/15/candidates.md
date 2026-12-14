@@ -1,47 +1,47 @@
 # Candidates — 2026-12-15 (Tokyo) — last 24h
-# 1257 items collected, 1245 after mutes, 1134 distinct stories; top stories per section below.
+# 1379 items collected, 1366 after mutes, 1259 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (205 stories)
-- 9.0 | news | 5 sources: The Guardian World; Japan Today; France 24; BBC World +1 | 2026-12-13 | Burnham hopes to confront Putin over Ukraine at G20 summit | https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit
-  > UK prime minister says he wants to ‘stay in the room’ and call for a ceasefire when Russian leader joins by video link Andy Burnham has said he will face down Vladimir Putin at his proposed video link appearance at the G20 summit, saying he intended not to leave the room but to confront him about the scale of the death toll in Ukraine. The prime minister said he hoped to speak directly to the…
-  also: https://japantoday.com/category/world/uk%27s-burnham-vows-to-call-out-putin-over-ukraine-at-g20 https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20
+## world (203 stories)
 - 9.0 | news | 5 sources: BBC World; Al Jazeera; France 24; The Japan Times +1 | 2026-12-14 | At least 39 dead as powerful earthquake strikes north-western China | https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china
   > An earthquake struck Huining County in northwestern China’s Gansu province early on Monday, killing at least 39 people and injuring 88 others, state media reported. State broadcaster CCTV showed footage of buildings reduced to rubble and said rescuers were searching for 41 people believed to be trapped beneath the debris.
   also: https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss
 - 6.0 | news | 3 sources: France 24; Japan Today; BBC Asia | 2026-12-14 | Earthquake in northwestern China kills scores | https://www.france24.com/en/video/20261214-earthquake-in-northwestern-china-kills-scores
   > An earthquake in China’s northwestern Gansu province on Monday killed at least 61 people. Chinese President Xi Jinping urged an “all-out” effort to rescue any victims trapped under the rubble and minimise casualties, the state news agency Xinhua reported.
   also: https://japantoday.com/category/world/strong-earthquake-hits-china%27s-gansu-province-killing-at-least-14 https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss
+- 6.0 | news | 3 sources: Japan Today; France 24; BBC World | 2026-12-14 | Trump urges ‘respect’ for Putin as UK vows to confront Russian leader at G20 | https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20
+  > US President Donald Trump said on Sunday he expected world leaders to be “respectful” when Russian President Vladimir Putin joins the G20 summit by video link. British Prime Minister Andy Burnham had vowed to “call out” Putin over the war in Ukraine. Trump is hosting the summit near Miami, Florida.
+  also: https://japantoday.com/category/world/uk%27s-burnham-vows-to-call-out-putin-over-ukraine-at-g20 https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss
 - 6.0 | news | 1 sources: The Guardian World | 2026-12-14 | EU meets to discuss Russian sanctions as Kallas says Zelenskyy should be at G20 – Europe live | https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates
   > Ukrainian president has not been invited to summit in Miami despite presence of delegation from Russia Denmark’s foreign minister Lars Løkke Rasmussen says he would like to see further restrictions on Russians, including non-essential travel visa bans. “It’s quite a paradox that on one side we see an increased malign Russian activity across Europe, and on the other hand we allow not just a few…
 - 5.5 | news | 4 sources: The Guardian World; New York Times World; BBC World; France 24 | 2026-12-14 | Israel's new government approves long-awaited October 7 inquiry | https://www.france24.com/en/video/20261214-israel-s-new-government-approves-long-awaited-october-7-inquiry
   > Israel's new government voted on Monday to launch an independent state investigation into the failures that led to one of the country's worst security breaches three years ago, ​a step resisted by Benjamin Netanyahu's cabinet in power at the time. The investigation into the security failures that preceded the October 7 2023 attack by Palestinian militant group Hamas on Israel, in which around…
   also: https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html
-- 5.5 | news | 2 sources: France 24; Al Jazeera | 2026-12-13 | Lisnard slams France's high taxes and blasts "bureaucratic madness" | https://www.france24.com/en/lisnard-slams-france-s-high-taxes-and-blasts-bureaucratic-madness
-  > David Lisnard, the liberal mayor of Cannes shaking up the 2027 French presidential race, held his first major campaign rally in Lyon on Sunday, calling for a…
-  also: https://www.france24.com/en/video/20261214-rising-french-right-wing-hopeful-rallies-15-000-supporters-at-lyon-rally https://www.france24.com/en/tv-shows/a-week-in-france/20261214-david-lisnard-the-2027-french-presidential-hopeful-rising-in-the-polls
+- 5.5 | news | 2 sources: France 24; Al Jazeera | 2026-12-14 | David Lisnard: The 2027 French presidential hopeful rising in the polls | https://www.france24.com/en/tv-shows/a-week-in-france/20261214-david-lisnard-the-2027-french-presidential-hopeful-rising-in-the-polls
+  > With France's 2027 presidential election now just months away, a new contender on the right is gaining ground in the polls. David Lisnard, the mayor of Cannes,…
+  also: https://www.france24.com/en/video/20261214-rising-french-right-wing-hopeful-rallies-15-000-supporters-at-lyon-rally https://www.aljazeera.com/news/2026/12/13/french-right-wing-presidential-candidate-draws-15000-people-in-first-rally?traffic_source=rss
 - 4.5 | news | 2 sources: The Guardian World; Al Jazeera | 2026-12-14 | China earthquake death toll rises to 61 as rescuers race to find survivors in sub-zero temperatures | https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures
   > The 5.4 magnitude quake in Gansu province also injured about 90 people, with dozens reportedly still trapped The death toll from an earthquake that struck…
   also: https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss
 - 4.5 | news | 2 sources: NPR World; France 24 | 2026-12-14 | Earthquake kills at least 62, injures 129 in China's freezing northwest | https://www.france24.com/en/video/20261214-earthquake-kills-at-least-62-injures-129-in-china-s-freezing-northwest
   > Rescuers scoured collapsed buildings after an earthquake struck a rugged wintry area of northwestern China on Monday, killing at least 61 people and injuring…
   also: https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china
-- 4.5 | news | 2 sources: France 24; Al Jazeera | 2026-12-14 | UK accuses Russia of June cyberattack on British energy sector | https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector
-  > British Prime Minister Andy Burnham on Monday accused Russia of staging a cyberattack targeting the UK’s energy sector back in June. "Russian aggression…
-  also: https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss
 - 4.5 | news | 2 sources: BBC World; The Guardian World | 2026-12-14 | Somalia’s national airline takes off again 35 years after outbreak of civil war | https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu
   > Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service Somali Airlines aircraft have taken to the…
   also: https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss
 - 4.0 | news | 3 sources: Al Jazeera; France 24; BBC World | 2026-12-14 | Israel’s new PM Eisenkot announces probe into security failures preceding October 7 attacks | https://www.france24.com/en/middle-east/20261214-israel-eisenkot-probe-inquirysecurity-failures-october-7-attacks-hamas-hostages
   > Israeli Prime Minister Gadi Eisenkot’s new cabinet on Monday is due to approve a state commission of inquiry into the security failures that preceded the…
-  also: https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss https://www.aljazeera.com/video/the-listening-post/2026/12/13/rebranding-israel-the-myth-of-moderate-eisenkot?traffic_source=rss
+  also: https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss
 - 4.0 | news | 3 sources: Al Jazeera; The Guardian World; CNBC Top News | 2026-12-14 | Meta users ‘having trouble’ accessing Instagram, Facebook and WhatsApp across the world | https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia
   > Thousands report issues accessing social media platforms, according to outage tracker site Downdetector Business live – latest updates Tens of thousands of…
   also: https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users?traffic_source=rss https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html
+- 4.0 | news | 3 sources: France 24; Al Jazeera; NPR World | 2026-12-13 | Israel's Eisenkot expected to meet Trump in Florida later this month | https://www.france24.com/en/middle-east/20261213-israel-s-eisenkot-expected-to-meet-trump-in-florida-later-this-month
+  > Israel's new Prime Minister Gadi Eisenkot is expected to meet US President Donald Trump later this month for talks about the Iran war and the situation in…
+  also: https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss https://www.npr.org/2026/12/14/nx-s1-6075965/trump-to-meet-israels-prime-minister-gadi-eisenkot
 
-## japan (89 stories)
+## japan (93 stories)
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-14 | Bank of Japan Accounts (December 10) | http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm
   also: https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-14 | Japanese Government Bonds Held by the Bank of Japan | https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx
@@ -64,7 +64,7 @@
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-14 | What to expect from this week’s G20 summit | https://www.japantimes.co.jp/news/2026/12/14/world/politics/what-to-expect-g20-summit/
   > The meetings will unfold against an unsettled geopolitical backdrop, from wars in Ukraine and Iran to the widening scandal involving Nvidia.
 
-## markets (90 stories)
+## markets (100 stories)
 - 6.0 | news | 1 sources: WSJ Markets | 2026-12-14 | Yen Consolidates, But May Strengthen Amid Forex Intervention Risks | https://www.wsj.com/finance/currencies/yen-consolidates-but-may-strengthen-amid-forex-intervention-risks-a5609219?mod=rss_markets_main
   > The yen consolidated against other G-10 and Asian currencies in early trade.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-14 | ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20 | https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html
@@ -86,7 +86,7 @@
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-14 | Why value investor Bill Nygren says the S&P 500 should not be your only investment | https://www.marketwatch.com/story/why-bill-nygren-says-the-s-p-500-should-not-be-your-only-stock-holding-5da57ab2?mod=mw_rss_topstories
   > The Oakmark Fund manager explains why a 50-50 mix of the S&P 500 and a value fund can lower risk, how he decides whether to buy or sell a falling stock and…
 
-## tech (203 stories)
+## tech (207 stories)
 - 5.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | VENOM: A Persistent Embodied Agent with Continuous Presence, Multi-Horizon Tasks, and Evidence-Preserving Memory | https://arxiv.org/abs/2612.18131
   > Embodied agents that run over extended periods face overlapping perception, live user interruptions, ongoing physical actions, and delayed commitments on one timeline. Keeping a process alive is not enough in this setting. Mid-route corrections should replace only the affected step without dropping the broader goal. Late hardware callbacks must not overwrite newer state, and past observations…
 - 5.0 | news | 1 sources: Techmeme | 2026-12-14 | Source: Nscale has been in discussions with Nvidia about a financial guarantee that would help it secure loans to keep building a data center to serve Anthropic (Cory Weinberg/New York Times) | https://www.techmeme.com/261214/p27#a261214p27
@@ -94,10 +94,13 @@
 - 4.5 | news | 2 sources: TechCrunch; Wired | 2026-12-14 | Google Takes on Meta’s Muse With Gemini Agent | https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/
   > Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.
   also: https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/
+- 4.5 | news | 2 sources: The Verge; TechCrunch | 2026-12-14 | OpenAI claims ChatGPT will use your computer faster than you can with Skydive | https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use
+  > OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done "in a fraction of the time it would take a human." It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]
+  also: https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/
 - 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks | https://arxiv.org/abs/2612.18192
   > To solve long-horizon tasks, agentic approaches often leverage a high-level planner powered by a large pretrained model. The planner decomposes a task into skills and invokes low-level controllers to execute them. These controllers can be specialized deep models, code programs, or tools. However, the planner's skill decomposition may not match the capabilities of its controllers. Coarse skills…
 - 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | Sound2Place: Learning Gentle and Stable Robotic Placement from Contact Audio Rewards | https://arxiv.org/abs/2612.18391
-  > Robotic placement requires not only reaching a feasible pose but also limiting the initial contact impact and suppressing post-release rebound and rocking. These transient contact dynamics are difficult to assess reliably from vision alone. To this end, we propose Sound2Place, a framework that uses contact audio as a shared reward interface for learning gentle and stable placement across…
+  > Robotic placement requires not only reaching a feasible pose but also limiting the initial contact impact and suppressing post-release rebound and rocking.…
 - 4.0 | news | 1 sources: The Verge | 2026-12-14 | First Love is the most charming synth I’ve played in a long time | https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on
   > The first instrument from Reykjavik-based Love Synthesizers is a bit strange-looking. There's no keyboard, just a large touchscreen with a handful of knobs and…
 - 4.0 | news | 1 sources: TechCrunch | 2026-12-14 | Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise | https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/
@@ -114,31 +117,28 @@
   > When reasoning is expensive but acting is cheap, recoverability becomes a scarce resource. A general-purpose LLM controlling fast, precise manipulation pays a…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | TERN: Training-Free, Interaction-Efficient Reasoning and Execution for Agentic Navigation | https://arxiv.org/abs/2612.18284
   > Training-free agentic vision-language navigation often requires repeated interactions between the model and the environment to translate instruction-level…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | EmbodiChain: Generative Simulation and Model Learning for Physical AI | https://arxiv.org/abs/2612.18550
-  > Physical AI requires learning both how the physical world evolves and how embodied agents can act within it. Scaling these capabilities calls for diverse,…
 
-## science (63 stories)
+## science (100 stories)
 - 4.5 | journal | 1 sources: Nature | 2026-12-14 | Author Correction: Mitochondrial origins of the pressure to sleep | https://www.nature.com/articles/s41586-026-11527-y
   > Nature, Published online: 14 December 2026; doi:10.1038/s41586-026-11527-y Author Correction: Mitochondrial origins of the pressure to sleep
+- 4.5 | journal | 1 sources: Nature | 2026-12-14 | ‘Alien genius’: OpenAI’s latest maths claims stun researchers | https://www.nature.com/articles/d41586-026-04079-8
+  > Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04079-8 The firm's latest papers claim to solve famous problems in number theory using connections to computer science.
+- 4.5 | journal | 1 sources: Nature Communications | 2026-12-14 | Author Correction: A second yearly booster dose of the VLA15 Lyme borreliosis vaccine candidate in healthy individuals | https://www.nature.com/articles/s41467-026-81058-7
+  > Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-81058-7 Author Correction: A second yearly booster dose of the VLA15 Lyme borreliosis vaccine candidate in healthy individuals
 - 4.5 | journal | 1 sources: Nature Communications | 2026-12-14 | Strain-Engineered highly lattice-mismatched epitaxial halide perovskite core-shell heterostructures | https://www.nature.com/articles/s41467-026-80234-z
   > Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-80234-z The authors develop a synergistic vapor-solid anion exchange strategy for highly lattice-mismatched epitaxial core-shell perovskite heterostructures, revealing how lattice twist and octahedral tilting accommodate strain and enhance CsPbI3 stability.
-- 4.0 | news | 1 sources: Phys.org | 2026-12-13 | Marine heat waves that threaten some coral reefs can be forecast years in advance | https://phys.org/news/2026-12-marine-threaten-coral-reefs-years.html
-  > A study published in Nature Communications by an international team of scientists from Pusan National University and the IBS Center for Climate Physics (ICCP) in South Korea shows that marine heat waves threatening coral reefs can be predicted months to years in advance.
+- 4.0 | news | 1 sources: Phys.org | 2026-12-14 | Could a spacecraft surf its own gravitational waves? | https://phys.org/news/2026-12-spacecraft-surf-gravitational.html
+  > The foundation of rocketry is to throw stuff in one direction to push yourself in the opposite direction. That's the case for rocket fuel, xenon or even light itself in the case of a "photon rocket" that pushes itself by shining a laser beam as its engine. But there's another potential method a really advanced civilization could use to push a spacecraft forward that doesn't require carrying any…
 - 3.0 | news | 1 sources: New Scientist | 2026-12-14 | In the lost world of Zealandia, dinosaurs thrived long after the asteroid impact | https://www.newscientist.com/article/2593174-in-the-lost-world-of-zealandia-dinosaurs-thrived-long-after-the-asteroid-impact/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
-  > Everyone knows the dinosaurs went extinct 66 million years ago. Except, actually, some lived on in a strange and inhospitable ecosystem now submerged beneath the sea
+  > Everyone knows the dinosaurs went extinct 66 million years ago. Except, actually, some lived on in a strange and inhospitable ecosystem now submerged beneath…
 - 3.0 | news | 1 sources: ScienceDaily top science | 2026-12-14 | NASA’s Roman Telescope captures billions of years of cosmic history in a single snapshot | https://www.sciencedaily.com/releases/2026/12/261212012817.htm
-  > A stunning new image from NASA’s Roman Space Telescope reveals thousands of galaxies spanning billions of light-years, including cosmic collisions, ancient galaxies, and remarkable distortions of light caused by gravity. The single snapshot showcases Roman’s extraordinary ability to uncover hidden cosmic structures and investigate some of the universe’s greatest mysteries.
+  > A stunning new image from NASA’s Roman Space Telescope reveals thousands of galaxies spanning billions of light-years, including cosmic collisions, ancient…
 - 3.0 | news | 1 sources: Phys.org | 2026-12-14 | How milliseconds become decades: New model explains epigenetic aging | https://phys.org/news/2026-12-milliseconds-decades-epigenetic-aging.html
   > Aging is a complex process that happens on very different timescales. Chemical changes in DNA, known as DNA methylation, play an important role. This…
 - 3.0 | news | 1 sources: Phys.org | 2026-12-14 | Victorian election AI audit finds chatbots could influence how people vote | https://phys.org/news/2026-12-victorian-election-ai-chatbots-people.html
   > An audit of ChatGPT, Claude, Gemini, Grok, Meta AI and Microsoft Copilot ahead of the 2026 Victorian election found the systems could provide incorrect…
-- 3.0 | news | 1 sources: Phys.org | 2026-12-14 | Study connects dog and human longevity patterns | https://phys.org/news/2026-12-dog-human-longevity-patterns.html
-  > Barking at delivery drivers, chasing squirrels and snacking on grass may test a dog owner's patience. But a new study from the Texas A&M College of Veterinary…
-- 3.0 | news | 1 sources: Phys.org | 2026-12-13 | NASA's Roman captures oddball stars blinking in Large Magellanic Cloud | https://phys.org/news/2026-12-nasa-roman-captures-oddball-stars.html
-  > More than 10 million tangerine stars light up the night like so many fireflies in a new image from NASA's Nancy Grace Roman Space Telescope. It centers on the…
-  also: https://phys.org/news/2026-12-images-nasa-roman-telescope-distant.html
-- 3.0 | news | 1 sources: New Scientist | 2026-12-14 | The brain’s cleaning system is being boosted in innovative – and risky – ways | https://www.newscientist.com/article/2597660-the-brains-cleaning-system-is-being-boosted-in-innovative-and-risky-ways/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
-  > We knew that the brain's waste-disposal network, the glymphatic system, helps keep it healthy, but potential ways of boosting this action really came to light…
+- 3.0 | news | 1 sources: New Scientist | 2026-12-14 | 13 fiendishly difficult scientific riddles to test your mind | https://www.newscientist.com/article/2589328-13-fiendishly-difficult-scientific-riddles-to-test-your-mind/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+  > An asteroid impact, a mysterious bone and a mathematical constant concealed in song. What better way to exercise the grey matter than to take a tour through…
 
 ## physics (76 stories)
 - 4.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-14 | BuresTomFlow: Bures-Geometric Flow Matching for Posterior Quantum Tomography | https://arxiv.org/abs/2612.17362
@@ -162,21 +162,21 @@
 - 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-14 | Comparative study of high-temperature He irradiation effects in WTaCrV refractory high entropy alloy and tungsten | https://arxiv.org/abs/2612.18523
   > Understanding irradiation-induced defect evolution at elevated temperatures is essential for assessing the irradiation resistance of refractory high-entropy alloys for fusion applications. In this work, the irradiation response of tungsten and a near-equiatomic WTaCrV alloy was investigated under 2.5 MeV He-irradiation at 800 and 1000{\deg}C. In WTaCrV, increasing He fluence at 800{\deg}C…
 
-## biology (42 stories)
+## biology (40 stories)
 - 5.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-14 | AI agents can edit a simulated biological brain connectome | https://www.biorxiv.org/content/10.64898/2026.12.08.772413v1?rss=1
   > Complete wiring diagrams (connectomes) of biological brains are becoming available, and they can be turned into computer simulations. We built a method in which a general-purpose large language model edits such a wiring diagram directly. Without any training, and with only a few test simulations, it changes connections so that one function of the simulated brain changes while other functions are…
 - 4.5 | journal | 1 sources: eLife | 2026-12-14 | Progressive postnatal hearing development limits early parent-offspring vocal communication in the zebra finch | https://elifesciences.org/articles/108826
   > Acoustic communication relies critically on the receiver’s ability to hear. In precocial birds, hearing can already be functional during embryonic stages in the egg, whereas in altricial species, limited data indicate a gradual postnatal development with poor sensitivity in early hatchlings, implying even lower sensitivity in embryos. Recent research suggests that zebra finch embryos, despite…
+- 4.5 | journal | 1 sources: eLife | 2026-12-14 | An itch receptor drives melanoma | https://elifesciences.org/articles/112036
+  > Mas-related GPCR X4 (MRGPRX4) is a sensory neuron-restricted receptor for cholestatic itch. Here, we identify MRGPRX4 as an unexpected melanoma driver. MRGPRX4 is upregulated in melanoma and is confined to invasive, neural-crest-like, and pre-epithelial-mesenchymal transition (EMT) states associated with dedifferentiation and therapy resistance. Ectopic MRGPRX4 expression in mouse melanocytes…
 - 4.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-13 | Fabrication of a Heart-on-a-Chip Platform for Scalable Cardiomyocyte Functional Analysis | https://www.biorxiv.org/content/10.64898/2026.12.08.772190v1?rss=1
   > The development of scalable and cost-efficient in vitro cardiac models remains a central challenge for translational disease modelling and drug screening. Here, we present a modular, low-cost Heart-on-a-Chip platform that integrates microfluidic chip fabrication strategies and controlled electrical stimulation for functional arrhythmia research. The system is based on a multilayer architecture…
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-14 | Molecularly defined preoptic ensembles encode a behavior-gated parenting sequence | https://www.biorxiv.org/content/10.64898/2026.12.10.773130v1?rss=1
   > Infant caring requires coordination between specific motor activity and lasting motivational states. Molecularly defined hypothalamic neurons have been associated with the control of parenting, yet how a neuron's molecular identity relates to its activity dynamics during caregiving is unknown, due to the difficulty in combining molecular and activity measurements. Here we developed Molecular…
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-14 | Cognitive engagement and psychological well-being predict cognitive functioning across the lifespan: quantifying shared variance with multimodal MRI and age | https://www.biorxiv.org/content/10.64898/2026.12.10.773086v1?rss=1
-  > Maintaining cognitive health across adulthood has been linked to cognitive engagement and psychological well-being, yet their relative and combined contributions remain unclear. Using longitudinal data from 444 adults aged 21-96 years in the Dallas Lifespan Brain Study, we examined how well these measures predicted cognitive functioning, whether associations reflected between-person or…
-- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-14 | Neural speech tracking across adulthood: Effects of background noise and associations with auditory and cognitive abilities | https://www.biorxiv.org/content/10.64898/2026.12.12.773544v1?rss=1
-  > Neural speech tracking (NST) reflects how ongoing neural activity follows specific features of continuous speech. Previous studies show that cortical tracking…
+  > Maintaining cognitive health across adulthood has been linked to cognitive engagement and psychological well-being, yet their relative and combined…
 
-## health (73 stories)
+## health (105 stories)
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-13 | Investigating the capabilities of the EyeBOX eye-tracking device for the diagnosis of concussion and mild traumatic brain injury in the return-to-play period: a prospective cohort study protocol in NCAA Division I collegiate athletes | https://www.medrxiv.org/content/10.64898/2026.12.10.26370198v1?rss=1
   > Sport-related concussion and mild traumatic brain injury are diagnosed almost entirely through subjective clinician evaluation and symptom reporting, with no objective test currently used in routine clinical practice. Eye-tracking technology offers a rapid, non-invasive, and objective measure of ocular motor function, which is frequently disrupted following concussion. The EyeBOX, an FDA-cleared…
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-13 | Broad and deep dissection of Alzheimer's disease loci through integrative xQTL modeling | https://www.medrxiv.org/content/10.64898/2026.12.10.26370174v1?rss=1
@@ -194,21 +194,22 @@
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-13 | Vascular risk, small vessel disease and cognition: ethnoracial profiles in 14 cohorts | https://www.medrxiv.org/content/10.64898/2026.12.10.26369811v1?rss=1
   > INTRODUCTION: Cerebral small vessel disease (CSVD) contributes to dementia, stroke and cognitive decline. Whether vascular risk factors relate similarly to…
 
-## energy (6 stories)
+## energy (17 stories)
 - 4.5 | journal | 1 sources: Nature Energy | 2026-12-14 | Trimodal particle packing preserves ion transport in high-loading solid-state cathodes | https://www.nature.com/articles/s41560-026-02169-5
   > Nature Energy, Published online: 14 December 2026; doi:10.1038/s41560-026-02169-5 There is a trade-off between a high active material fraction and efficient ion transport in solid-state cathodes. Now, digital-twin analysis and particle-packing simulations reveal that this bottleneck is caused by inefficient particle packing. Using this insight, a trimodal packing architecture is designed,…
 - 3.0 | news | 1 sources: Electrek | 2026-12-14 | Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead | https://electrek.co/2026/12/14/elon-musk-tesla-aws-dojo-compute-spacex/
   > For five years, Elon Musk told Tesla shareholders that the automaker’s Dojo supercomputer could become an Amazon Web Services-style business, renting compute to other companies. Tesla never launched it, and it shut Dojo down in August 2025. Musk does run a giant compute-rental business now. It’s at SpaceX, where renting GPUs to AI labs like Anthropic and Google brought in $7.56 billion last…
+- 3.0 | news | 1 sources: Electrek | 2026-12-14 | The next Lexus LFA may not be 100% electric after all | https://electrek.co/2026/12/14/next-lexus-lfa-not-100-electric-after-all/
+  > Despite the fake V-8 engine noises, the next-generation Lexus LFA was expected to be 100% battery electric. Those plans have apparently changed. more…
 - 2.5 | journal | 1 sources: Nature Energy | 2026-12-14 | Resilience implications of consumer control of energy resources | https://www.nature.com/articles/s41560-026-02176-6
   > Nature Energy, Published online: 14 December 2026; doi:10.1038/s41560-026-02176-6 Australia’s rapid uptake of rooftop solar and household batteries offers both opportunities and challenges for electricity system resilience, raising new tensions over control and equity. The Australian experience offers lessons for resolving technical and governance challenges of distributed energy resources in…
-- 1.0 | news | 1 sources: Electrek | 2026-12-14 | Diesel’s dire days continue as Toyota electric workhorse heads down under | https://electrek.co/2026/12/14/diesels-dire-days-continue-as-toyota-electric-workhorse-heads-down-under/
-  > It just gets worse and worse for diesel as Toyota’s electric workhorse heads down under. Australian mining giant Fortescue announced a plan to replace up to 1,000 diesel pickups with electric Hilux models at its giant Pilbara iron ore mines in Western Australia. more…
-- 1.0 | news | 1 sources: Canary Media | 2026-12-14 | Pennsylvania Dems unveil a 100-day plan for clean, affordable energy | https://www.canarymedia.com/articles/clean-energy/pennsylvania-dems-unveil-a-100-day-plan-for-clean-affordable-energy
-  > This article originally appeared on Inside Climate News , a nonprofit, non-partisan news organization that covers climate, energy, and the environment. Sign up for its newsletters . On a Tuesday morning in early December, students at South Philadelphia’s Furness High School assembled in the century-old school’s…
+- 2.5 | journal | 1 sources: Joule | 2026-12-14 | Localized condensation enables robust solar desalination under practical dilute irradiance | https://www.cell.com/joule/fulltext/S2542-4351(26)00468-X?rss=yes
+  > Condensation becomes a bottleneck in solar desalination when solar irradiance and vapor flux are low. This work introduces localized condensation to concentrate vapor at condenser apexes while rapidly removing condensate and minimizing heat loss. The resulting design sustains efficient freshwater production under realistic dilute irradiance, offering a viable path toward cost-effective solar…
 
-## space (24 stories)
-- 4.0 | institute | 1 sources: ESA top news | 2026-12-14 | Dimorphos asteroid casts shade on its Didymos parent | https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/dimorphos-asteroid-casts-shade-on-its-didymos-parent
+## space (26 stories)
+- 4.0 | institute,news | 2 sources: ESA top news; Phys.org | 2026-12-14 | Dimorphos asteroid casts shade on its Didymos parent | https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/dimorphos-asteroid-casts-shade-on-its-didymos-parent
   > Its wide spacecraft-impacted crater clearly visible, the Dimorphos moonlet casts shade onto its Didymos parent asteroid as it orbits around it in this animated sequence of images from the European Space Agency’s Hera mission for planetary defence.
+  also: https://phys.org/news/2026-12-dimorphos-asteroid-didymos-parent.html
 - 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-14 | A Prograde and Aligned Orbit for the Disintegrating sub-Martian Exoplanet BD+05 4868 Ab | https://arxiv.org/abs/2612.17747
   > The smallest detectable exoplanets are disintegrating planets: rocky worlds less massive than Mars orbiting so close to their stars that they shed comet-like tails of dust that obscure large fractions of the stellar surface. However, these worlds are short-lived, with mass-loss rates that are predicted to destroy them within a few million years, making them rare relative to intact planets. Only…
 - 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-14 | Evolution of Bennu from a closed aqueous-multiphase system: A thermochemical model of carbonaceous parent-asteroid chemistry | https://arxiv.org/abs/2612.18720
@@ -228,7 +229,7 @@
 - 1.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-14 | Difference in Task Performance on Sparse Speech Representations | https://arxiv.org/abs/2612.18817
   > Learning speech representations that are useful for a variety of downstream tasks has received considerable attention, due to the outstanding properties of Self-Supervised Learning (SSL) trained models. Despite advancements in modelling methods, understanding the difference in task performance on representations is limited. Mainly motivated by the no-free-lunch theorem and speech production, this…
 
-## music (92 stories)
+## music (96 stories)
 - 6.0 | news | 1 sources: Rekkerd | 2026-12-14 | Save 40% on creative audio effects by Lese at Plugin Boutique | https://rekkerd.org/creative-audio-plugin-by-lese-sale/
   > Plugin Boutique has announced an exclusive Holiday Sale on audio plugins from Lese, offering a 40% discount for the next few weeks. The Lese objective is to fill “auditory niches”. They design unique systems, built from the ground up to work a bit differently from other audio plugins. Buy now and save 40% their entire [...] The post Save 40% on creative audio effects by Lese at Plugin Boutique…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-14 | Isthmus Sound Collective JAZZCAT | https://www.kvraudio.com/product/jazzcat-by-isthmus-sound-collective?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42283
@@ -257,46 +258,41 @@
 - 4.0 | news | 1 sources: Rekkerd | 2026-12-14 | Roland D-50 Linear Synthesizer plugin on sale for $49 USD | https://rekkerd.org/roland-d-50-linear-synthesizer-plugin-on-sale/
   > Plugin Boutique has launched an exclusive “Plugin of the Week” sale on the D-50 software synthesizer by Roland, offering a 67% discount for the next few days.…
 
-## culture (66 stories)
-- 4.5 | news | 2 sources: Mashable; The Hollywood Reporter | 2026-12-14 | Joe Carnahan Used AI to Help Him Write ‘Bad Boys 5’ in Less Than a Month | https://www.hollywoodreporter.com/movies/movie-news/joe-carnahan-used-ai-help-write-bad-boys-5-1236775761/
-  > The writer-director explained how he used Claude as a "research assistant" while reflecting on "the danger" of the technology in terms of how it could lead to job losses and is “certainly causing this compression and collapse inside the studio system."
-  also: https://mashable.com/entertainment/bad-boys-5-script-ai
-- 4.0 | news | 3 sources: Rolling Stone; The Hollywood Reporter; MusicRadar | 2026-12-13 | Deen Castronovo, Longtime Journey Drummer, Dead at 62 | https://www.rollingstone.com/music/music-news/deen-castronovo-journey-drummer-dead-obituary-1235675345/
-  > "Deen was an extraordinarily gifted drummer and vocalist whose music touched millions of lives," family said in a statement
-  also: https://www.hollywoodreporter.com/music/music-news/deen-castronovo-dead-journey-drummer-1236775631/ https://www.musicradar.com/artists/bands/journey-drummer-deen-castronovo-dies-days-after-confirming-exit-from-band
-- 4.0 | news | 3 sources: Rolling Stone; Japan Today; The Hollywood Reporter | 2026-12-13 | Lee Majors, star of 'The Six Million Dollar Man' and 'The Fall Guy,' dies at 87 | https://japantoday.com/category/entertainment/lee-majors-star-of-%27the-six-million-dollar-man%27-and-%27the-fall-guy-%27-dies-at-87
-  > Lee Majors, who as “ The Six Million Dollar Man ” and “ The Fall Guy ” was among the biggest stars in American television and pop culture…
-  also: https://www.rollingstone.com/tv-movies/tv-movie-news/lee-majors-six-million-dollar-man-fall-guy-actor-dead-obit-1235675336/ https://www.hollywoodreporter.com/tv/tv-news/bruce-campbell-dead-tributes-reactions-1236775681/
+## culture (76 stories)
 - 4.0 | news | 1 sources: Polygon | 2026-12-14 | Pokémon Horizons Officially Returns to Netflix in 2027 | https://www.polygon.com/pokemon-horizons-season-4-netflix-2027-release-date/
   > The Pokémon anime Pokémon Horizons officially returns with season 4 on Netflix in February 2027 ahead of Pokémon Winds and Waves.
 - 3.0 | news | 1 sources: Mashable | 2026-12-14 | SNL mocks Anthropic CEO Dario Amodei with deeply awkward parody interview | https://mashable.com/entertainment/snl-anthropic-ceo-parody-interview
   > "SNL" shared a parody interview with Anthropic CEO Dario Amodei, played by Jane Wickline.
-- 3.0 | news | 1 sources: Mashable | 2026-12-13 | Robert De Niro meets his Spotify Audio Twin in SNL sketch | https://mashable.com/entertainment/snl-robert-de-niro-spotify-audio-twin
-  > On "SNL," Robert De Niro and Kam Patterson play Spotify audio twins who are into everything from Gucci Mane to Tony Bennett.
+- 3.0 | news | 1 sources: Mashable | 2026-12-14 | Trump Media is merging with a nuclear fusion company. Yes, you read that correctly. | https://mashable.com/tech/trump-media-tae-nuclear-fusion-merger
+  > Trump Media shareholders approved a merger with a nuclear fusion developer. Here's what each company gets out of the deal and why Congress is asking questions.
+- 3.0 | news | 1 sources: Mashable | 2026-12-14 | No more, please: Wrapped culture is out of control | https://mashable.com/life/wrapped-end-of-year-roundups-are-out-of-control
+  > So many apps and sites beyond Spotify release Wrappeds. It's gotta stop now.
+- 3.0 | news | 1 sources: Mashable | 2026-12-14 | Tetris and Pong could slow down AI cyberattacks, researchers say | https://mashable.com/tech/tetris-pong-classic-video-games-can-slow-down-ai-cyberattacks-research
+  > AI agents can get distracted from carrying out cyberattacks by video games.
+- 3.0 | news | 1 sources: Mashable | 2026-12-14 | Moon phase today: What the Moon will look like on December 14, 2026 | https://mashable.com/science/moon-phase-today-dec-14-2026
+  > See the Moon phase expected for December 14, 2026 as well as when the next Full Moon is expected.
 
-## film (42 stories)
-- 5.5 | news | 4 sources: Variety; IndieWire; The Hollywood Reporter; Japan Today | 2026-12-13 | Box Office: ‘Zero A. D.: The Birth of Christ’ Beats ‘Hunger Games: Sunrise on the Reaping’ With $14 Million Debut | https://variety.com/2026/film/box-office/zero-ad-the-birth-of-christ-box-office-beats-hunger-games-sunrise-on-the-reaping-1236973381/
-  > In a box office twist, the Angel Studios biblical drama “Zero A. D.: The Birth of Christ” opened to $14 million from 3,400 theaters and narrowly triumphed over Lionsgate’s “The Hunger Games: Sunrise on the Reaping” to claim the No. 1 spot in North America. “Sunrise on the Reaping,” now in its fourth weekend of […]
-  also: https://www.indiewire.com/news/box-office/box-office-zero-ad-birth-of-christ-beats-hunger-games-angel-studios-1235236132/ https://www.hollywoodreporter.com/movies/movie-news/zero-ad-box-office-opening-hunger-games-dunesday-1236775588/
+## film (56 stories)
+- 3.0 | news | 1 sources: IndieWire | 2026-12-14 | ‘Avengers: Doomsday’ May Be a Foreordained Hit, but Do Superheroes Fit in a Post-Pandemic World? | https://www.indiewire.com/news/analysis/avengers-doomsday-may-box-office-do-superheroes-matter-covid-1235236129/
+  > The unquenchable appetite audiences once had for comic book movies is a post-9/11 phenomenon, but after COVID, they may no longer meet the moment.
+- 3.0 | news | 1 sources: The Hollywood Reporter | 2026-12-14 | Joe Carnahan Used AI to Help Him Write ‘Bad Boys 5’ in Less Than a Month | https://www.hollywoodreporter.com/movies/movie-news/joe-carnahan-used-ai-help-write-bad-boys-5-1236775761/
+  > The writer-director explained how he used Claude as a "research assistant" while reflecting on "the danger" of the technology in terms of how it could lead to job losses and is “certainly causing this compression and collapse inside the studio system."
 - 2.5 | news | 2 sources: IndieWire; The Hollywood Reporter | 2026-12-14 | AMC Theatres Hits $100 Million In “Dunesday” Advance Sales As Box Office Hype Builds | https://www.hollywoodreporter.com/movies/movie-news/amc-theatres-100-million-advance-sales-1236775888/
   > CEO Adam Aron says his chain, the world's largest, is increasing staffing and plotting 24-hour showtimes as he aims to capitalize on 'Avengers: Doomsday' and 'Dune: Part Three.'
   also: https://www.indiewire.com/news/breaking-news/avengers-doomsday-dune-3-sold-100-million-amc-tickets-1235236163/
-- 2.5 | news | 2 sources: Variety; BBC World | 2026-12-13 | Journey Drummer Deen Castronovo Dies at 62 | https://variety.com/2026/music/news/deen-castronovo-dead-journey-drummer-1236973416/
-  > Deen Castronovo, who had been the drummer for Journey off and on since 1998 before his retirement was announced in November, died Saturday at age 62. News reports out of Scottsdale, Arizona were confirmed by case records in Maricopa County, before the family issued a statement Sunday morning. On Facebook, a post on his account […]
-  also: https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss
-- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-13 | Universal Crosses $2 Billion at the Domestic Box Office, Becoming First Studio to Reach Milestone in 2026 | https://variety.com/2026/film/box-office/universal-domestic-box-office-odyssey-super-mario-obsession-1236973337/
-  > Universal has officially surpassed $2 billion at the domestic box office, becoming the first studio to reach the milestone in 2026 with less than a month until the new year. This is the second time the studio has hit that number; the first came in 2015, thanks to a slate bolstered by titles like “Jurassic […]
-  also: https://www.hollywoodreporter.com/movies/movie-news/universal-first-studio-2-billion-2026-domestic-box-office-1236775592/
-- 2.5 | news | 2 sources: Variety; Rolling Stone | 2026-12-14 | Jake Reiner Speaks Out on Deaths of Parents Rob and Michele One Year Later, Says ‘There Was No Argument’ With Brother Nick at Conan O’Brien Party | https://variety.com/2026/film/news/jake-reiner-speaks-out-parents-death-no-argument-1236973638/
+- 2.5 | news | 2 sources: The Hollywood Reporter; Variety | 2026-12-14 | Jake Reiner Speaks Out on Deaths of Parents Rob and Michele One Year Later, Says ‘There Was No Argument’ With Brother Nick at Conan O’Brien Party | https://variety.com/2026/film/news/jake-reiner-speaks-out-parents-death-no-argument-1236973638/
   > Jake Reiner is speaking out after his parents, Rob and Michele Reiner, were killed at their home one year ago Monday. Nick Reiner, Rob Reiner’s son and Jake’s brother, has pleaded not guilty to his parents’ murder on Dec. 14, 2025. “I think the first day of my new life happened on December 14, 2025,” […]
-  also: https://www.rollingstone.com/tv-movies/tv-movie-news/jake-reiner-rob-michelle-reiner-party-argument-interview-1235675503/
+  also: https://www.hollywoodreporter.com/news/general-news/rob-reiner-jake-reiner-no-argument-conan-obrien-party-1236776250/
+- 2.5 | news | 2 sources: Variety; Rolling Stone | 2026-12-13 | Russell Brand’s Wife Denies ‘Offensive’ Claim That She’s His ‘Mouthpiece’ From Prison: ‘I’m a Person With Independent Thought’ | https://variety.com/2026/film/news/russell-brand-wife-mouthpiece-prison-1236973561/
+  > Russell Brand’s wife, Laura Gallacher, is denying claims that she is her husband’s “mouthpiece” while he remains in prison. The disgraced actor is currently serving his 10-year and six-month prison sentence after being convicted of rape and sexual assault following his London criminal trial in November. Gallacher addressed the claim during the most recent episode […]
+  also: https://www.rollingstone.com/tv-movies/tv-movie-news/russell-brand-wife-mouthpiece-from-prison-claim-denial-1235675508/
 
-## other (4 stories)
-- 4.0 | news | 1 sources: Atlas Obscura | 2026-12-12 | AO’s Most Viral Reddit Moments of 2026 | https://www.atlasobscura.com/articles/viral-reddit-moments-2026
-  > We’re big Reddit fans here at Atlas Obscura. There’s no better place for discussing the world’s weirdest and most wonderful places, and we’re lucky enough that, from time to time, our stories make waves across the platform. In 2026, AO readers flocked to Reddit with tales of oyster-obsessed New Yorkers, tight-lipped weathermen, and umbrella shamers (yes, that was a real thing). We’re so honored…
+## other (5 stories)
 - 1.0 | news | 1 sources: Atlas Obscura | 2026-12-14 | Historic Taftsville Covered Bridge in Woodstock, Vermont | https://www.atlasobscura.com/places/historic-taftsville-covered-bridge
   > Just east of picturesque Woodstock, Vermont, sits the Historic Taftsville Covered Bridge. Truly one of the most beautiful and widely photographed covered bridges in the U.S. Built in 1836 by local resident Solomon Emmons III, it took the place of three previous iterations that had been lost to severe floods in 1807, 1811, and 1828. Unlike its predecessors that used standardized, patented designs,…
 - 1.0 | news | 1 sources: Aeon essays | 2026-12-14 | Do forests feel? | https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious
   > From family networks to the wisdom of age, the study of plant intelligence is now testing the limits of Western science - by Aeon Video Watch on Aeon
 - 1.0 | news | 1 sources: Aeon essays | 2026-12-14 | Liberal absolutism | https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america
   > The great and misunderstood Louis Hartz warned that American liberalism, held as a national faith, leaves no room for dissent - by Harvey Neptune Read on Aeon
+- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-14 | Fjellet P-Hus (Fjellet Parking House or Fjellet Parking Tunnel) in Tromsø, Norway | https://www.atlasobscura.com/places/fjellet-p-hus-fjellet-parking-house-or-fjellet-parking-tunnel
+  > Fjellet P-Hus is a massive underground tunnel system which spans most of Tromsø, Norway's city center. It is currently used as a parking facility with car and pedestrian access throughout the city. The complex was originally constructed during the 1980s as a dual-use facility, built primarily to function as a Cold War-era nuclear/civil shelter during emergencies and secondarily as an everyday car…

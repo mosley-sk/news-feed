@@ -1,12 +1,22 @@
-# debate — 2026-12-15 (Tokyo) — 37 items
+# debate — 2026-12-15 (Tokyo) — 80 items
 # kind | source | published | title | link
 
 - news | City Journal | 2026-12-14 | Why Are We So Gloomy About AI? | https://www.city-journal.org/article/city-journal-daily-newsletter-dec-14-2026
 - news | City Journal | 2026-12-14 | New York’s Pied-à-Terre Tax Is Unconstitutional | https://www.city-journal.org/article/new-york-pied-a-terre-tax
+- news | City Journal | 2026-12-14 | Why Are Male and Female Social Groups So Different? | https://www.city-journal.org/article/why-are-male-and-female-social-groups-so-different
+- news | City Journal | 2026-12-14 | #FreeLuigi Ends With a Whimper | https://www.city-journal.org/article/luigi-mangione-supporters-health-care
+- news | City Journal | 2026-12-14 | Oregon’s Half-baked Single-Payer Scheme | https://www.city-journal.org/article/medicare-for-all-single-payer-health-care-oregon
 - news | Compact | 2026-12-14 | The French Center Has Only Itself to Blame | https://www.compactmag.com/article/the-french-center-has-only-itself-to-blame/
+- news | Dissent | 2026-12-14 | Know Your Enemy: Barry Goldwater and the Unmaking of the American “Consensus” | https://dissentmagazine.org/online_articles/know-your-enemy-barry-goldwater-and-the-unmaking-of-the-american-consensus/
+- blog | FIRE | 2026-12-14 | FIRE's 2026 highlight reel | https://www.fire.org/news/fires-2026-highlight-reel
 - news | Jacobin | 2026-12-14 | Can Serbia Build a Better Form of Democracy? | https://jacobin.com/2026/12/serbia-democracy-student-list-movement
+- news | Jacobin | 2026-12-14 | AI Won’t Be Solved by Another Retraining Program | https://jacobin.com/2026/12/atari-democrats-neoliberalism-ai-retraining
+- news | Jacobin | 2026-12-14 | Debunking Conspiracy Theories Isn’t Enough to Stop the Right | https://jacobin.com/2026/12/right-wing-conspiracy-theories-debunking
 - news | Mother Jones via Google News | 2026-11-19 | EXCLUSIVE: ChatGPT helped “sadistic” school shooter build 3D-printed weapons - Mother Jones | https://news.google.com/rss/articles/CBMirAFBVV95cUxQUjRVMDUzaEM5dTB0UXVLZjFPWjEzU0ViazZBY3FZR1pnQjJRQzluMDA3SEFhSmtfVXhzeU1wZWlaRTZUdEUxbXBWSEtRQjhjNUZQazBYbks5VlZ4cm1NWC1NQ2pVLUhjdWVGMXpfOXBHMWE3SFUtdUowdVc2WlRDLXhZSXhPNGlYdlNCYm9aYndIZlBPYXhJWDdaVDA5LVM1dml6djZiSmY3TlEt?oc=5
+- news | Mother Jones via Google News | 2026-12-09 | A January 6–Linked Firm Won a No-Bid Contract for America’s 250th Birthday - Mother Jones | https://news.google.com/rss/articles/CBMijAFBVV95cUxPN1NSX1p0Z2V2Y2JUWGlDV2x5eWVfMDZOcDdycGFSYkZUdHhqY3RHZG9zU2NnaklUeDBvYklUWW1Hcnp5YXBHSk5kSjdUWHQzZHRYaW0yLS1SRG5GbTNCR19xWnUtVmQxLThQSXBjY3kzVkVYQUstMGYweTN4emExeW44UHNZZHhVYVA1aw?oc=5
 - news | Mother Jones via Google News | 2026-12-14 | A US Cybersecurity Firm Sold the Secret to Hacking Your Phone to a Notorious Spyware Empire - Mother Jones | https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcVpfVllXOWFDRGFic2VGdExhU1hjNERhV2hFVzBHVlJ0ZGNMTFgwQkZQWFhqLW5RVGpSMjZfZzJnaTNiS2huZjNLeDZ2TkdTNDVfdVhsT0VheERKSG5mbE5SM1cxZFA1R09BZ3czZXZaeDk4OExMazB2aFNwcXJyRVZ6SEMzSDVfSmN1WXZfSHR5TnNkUGlET1ZDZjRUdmJYR0J6ZEZQQmllSjB4Ymw2enlzZHlrU2w3?oc=5
+- news | Mother Jones via Google News | 2026-12-14 | Kelvin Wave Promises New Round of Coastal Devastation in California - Mother Jones | https://news.google.com/rss/articles/CBMitwFBVV95cUxOQlo4OUFycnF5Q2NnelM3Z2R2RFY0U1dZa1FrZ2U2Z0ZfVlNIdDVvM0pNdXJFT3ZoejN2Q1RxWUVVZ1BfNnJNNjlYbG5pMVhFR2Y3eEp5OVdjVGcxNzNpaDhRN1phSDZfS3RtWFhQQ1Mzemsya2pOaHZDUTl5Szl2cXNuOVI4TlN4OHpuWUdCeWxPXzktRXFSRnlKR2hGcW1jMlk0VTBjYVlUUnNRTFFZcm5TaWh6Zkk?oc=5
+- news | Mother Jones via Google News | 2026-12-14 | Knives Out for JD Vance - Mother Jones | https://news.google.com/rss/articles/CBMirAFBVV95cUxOVl93aHZINDhEWnRBY19WNE1FeFJkcS02NFBmaDROV3FGcFhkR1c3Y3EzWTdUU1BxYkQ0VWtqM2RtVEtKTEhKVWduLU5aZldGUTVrTlJDM05NVG0yMUUteC1BaHZPTmhhaDFMSkktV1VvZHhRT2RxTDdrQzJsMmRKRkJzZE9GUmJTa1BfZzl6S1NQdml4c3dmd2Q3LV9fU1dwN29rZHFWV2hxVVNW?oc=5
 - news | National Review via Google News | 2026-12-10 | Communism’s Long and Troubling History of Antisemitism - National Review | https://news.google.com/rss/articles/CBMiggFBVV95cUxQbWpjT3phcW9qeldfc09pMmgyOE1aRWhvV0VGbXlSTUxYcTBTWEhfTlRJcThJVEd5RUZKakhFSUpEeS1aeGdJYzMxaGpMaThQVEVTbTM5d0tDRWQ0b3NaeE1GcmIwRnI5cXB4V2w0MlBfSzJmXzdRUmJzd2Rud1NndkR3?oc=5
 - news | National Review via Google News | 2026-12-12 | Three Unusual Loopholes in America’s Chip Export Controls - National Review | https://news.google.com/rss/articles/CBMinAFBVV95cUxOdV9HMXlXOXdBUzdMeGNpR3RIQjFET29VVjhPeGRvdU84aWlDS042NDN6d0RXTkR2WF9mbHBLZV96M214b0c1NUpvRndkZ0ludlZhZktIVWEtcWc2UHFJSXl1Y3lUNHBGSmlRbC12WV95UmdYX25QU0tCN2ItLURlQjQyMnI0cGNKeHFIbkJKNDJWZ3hyU0hhZk9YSlY?oc=5
 - news | National Review via Google News | 2026-12-14 | Ending the American Bar Association’s Accreditation Monopoly - National Review | https://news.google.com/rss/articles/CBMimwFBVV95cUxNOFRXZnZKRWFVbjRXSVg0Ty03cnBfZmpqYVZOcEZPWXVXRThjWF9iOG1SMjZsbF9HTGpFMi1OZ1NTYXN1OTdUc0FCb0g3bzdCSi0zSk9VSzhOT0JrRnF4bU9ja1VndmQwbElVX0UxRGIwR09QeXRRck9nNG1peHlSTHhUTjlrZkctTTJSX0UyV3pWbHBjU0YwaVZoWQ?oc=5
@@ -21,13 +31,35 @@
 - news | Reason | 2026-12-14 | Trump Hosts G20 | https://reason.com/2026/12/14/trump-hosts-g20/
 - news | Reason | 2026-12-14 | $53K in Sanctions for Hallucinated Citations, to Compensate Opponent for Extra Attorney Fees | https://reason.com/volokh/2026/12/14/53k-in-sanctions-for-hallucinated-citations-to-compensate-opponent-for-extra-attorney-fees/
 - news | Reason | 2026-12-14 | D.C. Circuit Rejects Pete Hegseth's Attempt To Punish Sen. Mark Kelly for Political Speech | https://reason.com/2026/12/14/d-c-circuit-rejects-pete-hegseths-attempt-to-punish-sen-mark-kelly-for-political-speech/
+- news | Reason | 2026-12-14 | Vance Wants To Resurrect Obama's Tax Hike on American Businesses Investing Overseas | https://reason.com/2026/12/14/vance-wants-to-resurrect-obamas-tax-hike-on-american-businesses-investing-overseas/
+- news | Reason | 2026-12-14 | Fart Fetish Porn Is Booming. Blame Online Censorship. | https://reason.com/2026/12/14/fart-fetish-porn-is-booming-blame-online-censorship/
+- news | Reason | 2026-12-14 | Vehicle Problems Send Ten Commandments Cases Off The Rails | https://reason.com/volokh/2026/12/14/vehicle-problems-send-ten-commandments-cases-off-the-rails/
+- news | Reason | 2026-12-14 | Law Firm Sues Ex-Client for Libel, Judge Lays Out Firm Owner's Disciplinary Record, Firm Must Pay $90K | https://reason.com/volokh/2026/12/14/law-firm-sues-ex-client-for-libel-judge-lays-out-firm-owners-disciplinary-record-firm-must-pay-90k/
+- news | Reason | 2026-12-14 | COVID-19 Exposed the Deadly Consequences of Occupational Licensing | https://reason.com/2026/12/14/covid-19-exposed-the-deadly-consequences-of-occupational-licensing/
+- news | Reason | 2026-12-14 | The Contextual American Law of Threats | https://reason.com/volokh/2026/12/14/the-contextual-american-law-of-threats/
+- news | Reason | 2026-12-14 | California Is Struggling With a Teacher Shortage. Immigration Restrictions Are Making It Worse. | https://reason.com/2026/12/14/california-is-struggling-with-a-teacher-shortage-immigration-restrictions-are-making-it-worse/
+- news | Reason | 2026-12-14 | 48 of 50 Teen Mental Health Indicators Are Improving | https://reason.com/2026/12/14/48-of-50-teen-mental-health-indicators-are-improving/
+- news | Reason | 2026-12-14 | What To Do About The Arkansas Bar Scandal? | https://reason.com/volokh/2026/12/14/what-to-do-about-the-arkansas-bar-scandal/
 - blog | Sex Matters | 2026-12-14 | Counting conversion practices | https://sex-matters.org/latest/counting-conversion-practices/
 - news | Spiked | 2026-12-14 | Fury vs Joshua was an embarrassment to boxing | https://www.spiked-online.com/2026/12/14/fury-vs-joshua-was-an-embarrassment-to-boxing/
+- news | Spiked | 2026-12-14 | The slow-motion death of Your Party is a joy to behold | https://www.spiked-online.com/2026/12/14/the-slow-motion-death-of-your-party-is-a-joy-to-behold/
+- news | Spiked | 2026-12-14 | Why British ISIS terrorists need to stay in Iraq | https://www.spiked-online.com/2026/12/14/why-british-isis-terrorists-need-to-stay-in-iraq/
+- news | Spiked | 2026-12-14 | No, Rupert Lowe is not to blame for the Milwaukee mosque shooting | https://www.spiked-online.com/2026/12/14/no-rupert-lowe-is-not-to-blame-for-the-milwaukee-mosque-shooting/
+- news | The Advocate | 2026-12-10 | Jesse Eisenberg: Gay men 'saved' my life and 'made me feel like I could be a person in this world' | https://www.advocate.com/news/people/jesse-eisenberg-the-debut-movie
+- news | The Advocate | 2026-12-11 | Everything we know about François Arnaud & Robbie G.K.'s 'Heated Rivalry' holiday movie | https://www.advocate.com/news/culture/heated-rivalry-scott-and-kip
+- news | The Advocate | 2026-12-14 | J.K. Rowling says 'family stuff' will keep her from 'Harry Potter' premiere | https://www.advocate.com/news/people/jk-rowling-premiere-harry-potter
+- news | The Advocate | 2026-12-14 | Donald Trump says he’s ‘very deeply attracted’ to a male radio host at White House Hanukkah celebration | https://www.advocate.com/politics/national/donald-trump-deeply-attracted-men
 - news | The Dispatch | 2026-12-14 | Donald Trump Remakes the G20 | https://thedispatch.com/newsletter/morning/donald-trump-remakes-the-g20/
 - news | The Dispatch | 2026-12-14 | Two Smug Rich Guys Being Wrong About Stuff | https://thedispatch.com/newsletter/wanderland/obama-ezra-klein-federal-spending/
 - news | The Free Press | 2026-12-14 | How Progressive Ideas Set Minority Students Back | https://www.thefp.com/p/how-progressive-ideas-set-minority
 - news | The Free Press | 2026-12-14 | What the Milwaukee Mosque Shooter Believed. Plus. . . | https://www.thefp.com/p/what-the-milwaukee-mosque-shooter
+- news | The Free Press | 2026-12-14 | Stay Furious About ‘Pride and Prejudice’ | https://www.thefp.com/p/new-adaptation-pride-and-prejudice-backlash
 - news | The Nation | 2026-12-14 | The Urgency of Crafting a Progressive Post-“Blob” Foreign Policy | https://www.thenation.com/article/world/emocratic-party-military-spending-foreign-policy/
+- news | The Nation | 2026-12-14 | A Failed Medicaid Experiment Is Going Nationwide | https://www.thenation.com/article/society/medicaid-work-requirements-nebraska/
+- news | The Nation | 2026-12-14 | The Milwaukee Mosque Shooting Spurs a Right-Wing Hate Fest | https://www.thenation.com/article/society/milwaukee-mosque-shooting-kaiden-fitterer/
+- news | The Nation | 2026-12-14 | Grand Theft MAGA | https://www.thenation.com/article/politics/grand-theft-maga/
+- news | The Nation | 2026-12-14 | As Mosques Are Attacked, We Can’t Turn a Blind Eye to Islamophobia | https://www.thenation.com/article/society/milwaukee-mosque-attack-islamophobia/
+- news | The Nation | 2026-12-14 | History’s Big Wave: The 1894 Midterm Blowout | https://www.thenation.com/article/politics/1894-midterm-elections/
 - news | The New Republic | 2026-12-14 | Trump Humiliated by Fresh Hegseth Fiasco as Damning New Leaks Hit | https://newrepublic.com/article/218937/trump-humiliated-fresh-hegseth-fiasco-damning-new-leaks-hit
 - news | The New Republic | 2026-12-14 | Another Big Job for the Next Congress: Rethinking Committee Hearings | https://newrepublic.com/article/218851/democratic-congress-rethinking-committee-hearings
 - news | The New Republic | 2026-12-14 | Democrats: You Are the Dominant Party. Now Act Like It, Dammit. | https://newrepublic.com/article/218847/democratic-reform-filibuster-house-election
@@ -36,5 +68,16 @@
 - news | The New Republic | 2026-12-14 | Trump Throws Ex-Lawyer Under the Bus After She Left Him Out of Deal | https://newrepublic.com/post/218941/donald-trump-alina-habba-kennedy-center-deal
 - news | The New Republic | 2026-12-14 | MAGA Melts Down Over Talarico’s Christmas Analogy on ICE | https://newrepublic.com/post/218950/maga-melts-talarico-christmas-analogy-ice-jesus-mary-joseph
 - news | The New Republic | 2026-12-14 | Stephen Miller Plots How to Save Trump Team From Democratic Congress | https://newrepublic.com/post/218949/stephen-miller-shield-donald-trump-democratic-congress
+- news | The New Republic | 2026-12-14 | Trump Cuts His Own Tariffs on Vietnam Following Nice Chunk of Cash | https://newrepublic.com/post/218951/trump-tower-tariffs-deal-vietnam
+- news | The New Republic | 2026-12-14 | Trump Team “Frantically Begged” Republicans to Block Epstein Bill | https://newrepublic.com/post/218960/donald-trump-team-frantically-begged-block-epstein-bill
+- news | The New Republic | 2026-12-14 | Supreme Court Says Ten Commandments in School Are A-OK | https://newrepublic.com/post/218954/supreme-court-greenlights-ten-commandments-school
+- news | The New Republic | 2026-12-14 | Howard Lutnick Tries to Save His Skin Ahead of Nvidia Hearing | https://newrepublic.com/post/218957/howard-lutnick-cover-butt-nvidia-hearing
+- news | The New Republic | 2026-12-14 | Republican Rep. Says It’s “Anti-American” to Not Want to Bomb Kids | https://newrepublic.com/post/218963/republican-rep-meuser-anti-american-bomb-kids-journalist-attack-iran-war
+- news | The New Republic | 2026-12-14 | Trump Brags About Taking Venezuela’s Oil, Promises to Give It to China | https://newrepublic.com/post/218961/trump-brags-stealing-venezuela-oil-give-china
+- news | The New Republic | 2026-12-14 | Trump Is About to Lose the Only Person Doing Any Work on His Team | https://newrepublic.com/post/218964/donald-trump-marco-rubio-leave-2028
+- news | The New Republic | 2026-12-14 | Why the Heck Is Trump Talking About Permitting Reform at the G20? | https://newrepublic.com/post/218967/donald-trump-permitting-reform-g20
+- news | The New Republic | 2026-12-14 | Trump Falls Asleep at G20 as World Leaders Stare at Him in Shock | https://newrepublic.com/post/218973/trump-falls-asleep-g20-summit
+- news | The New Republic | 2026-12-14 | Trump Finds Another Way to Use G20 Summit to Make Himself Richer | https://newrepublic.com/post/218980/trump-finds-another-way-use-g20-summit-make-richer
+- news | The New Republic | 2026-12-14 | World Leaders Shade Trump With Nonstop Putin Bashing at G20 | https://newrepublic.com/post/218981/world-leaders-donald-trump-vladimir-putin-g20
 - news | Vox | 2026-12-14 | An AI agent revealed one man’s hidden affair. What could it find on you? | https://www.vox.com/future-perfect/514210/ai-agents-mass-profiling-surveillance-private-investigators
 - news | Vox | 2026-12-14 | Trump’s new tax break could reshape how America pays for education | https://www.vox.com/policy/514071/schools-public-education-voucher-private-schools-education-freedom-taxcredit-trump-democrats-governors

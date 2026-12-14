@@ -1,4 +1,4 @@
-# media — 2026-12-15 (Tokyo) — 61 items
+# media — 2026-12-15 (Tokyo) — 110 items
 # kind | source | published | title | link
 
 - news | Adweek | 2026-12-14 | Meta’s Muse Drove 9X More Conversions Than ChatGPT for This Tea Brand | https://www.adweek.com/media/metas-muse-drove-9x-more-conversions-than-chatgpt-for-this-tea-brand/
@@ -6,6 +6,9 @@
 - news | Adweek | 2026-12-14 | ADWEEK Creative 100 2027 Now Open for Nominations | https://www.adweek.com/creativity/adweek-creative-100-2027-now-open-for-nominations/
 - news | Adweek | 2026-12-14 | Week of Nov 30 Cable News Ratings: Viewers Return After Thanksgiving Week | https://www.adweek.com/tvnewser/week-of-nov-30-2026-cable-news-ratings/
 - news | Adweek | 2026-12-14 | Mariah Carey and Santa Spill the Tea in Uber Courier’s Holiday Ad | https://www.adweek.com/creativity/mariah-carey-and-santa-spill-the-tea-in-uber-couriers-holiday-ad/
+- news | Adweek | 2026-12-14 | Why Most Brand Rules Are Made Up ft. Hanna Andersson’s Grace Wong | https://www.adweek.com/brand-marketing/why-most-brand-rules-are-made-up-ft-hanna-anderssons-grace-wong/
+- news | Adweek | 2026-12-14 | Wednesday, Dec. 9 Daily Cable News Ratings: MS NOW No.2 in Primetime Demo | https://www.adweek.com/tvnewser/wednesday-dec-9-2026-daily-cable-news-ratings/
+- news | Adweek | 2026-12-14 | Clear Channel Outdoor Makes Senior Leadership Changes | https://www.adweek.com/media/clear-channel-outdoor-makes-senior-leadership-changes/
 - news | Billboard | 2026-12-14 | Rosalía LUX Tour Concert Film Coming to Amazon Music & Prime Video | https://www.billboard.com/music/latin/rosalia-lux-tour-film-amazon-release-date-1236404563/
 - news | Billboard | 2026-12-14 | Andrew Gold & Ron Miller Posthumously Inducted Into Songwriters Hall of Fame | https://www.billboard.com/music/awards/andrew-gold-ron-miller-songwriters-hall-of-fame-inducted-1236403827/
 - news | Billboard | 2026-12-14 | 2027 Entertainment Law Initiative Event to Honor Attorney Louise C. West: ‘Tireless Advocate for Pay Parity’ | https://www.billboard.com/pro/entertainment-law-initiative-2027-event-honor-louise-c-west/
@@ -15,6 +18,16 @@
 - news | Billboard | 2026-12-14 | Biggest Music Business Stories of 2026: AI, Live Nation, Labels | Billboard On the Record | https://www.billboard.com/video/biggest-music-business-stories-2026-on-the-record/
 - news | Billboard | 2026-12-14 | Camilo on Coffee Rituals, Family & Touring | Cafecito Con | https://www.billboard.com/video/camilo-on-coffee-rituals-family-touring/
 - news | Billboard | 2026-12-14 | The 10 Biggest Latin Music Stories of 2026 | https://www.billboard.com/lists/biggest-latin-music-stories-2026/
+- news | Billboard | 2026-12-14 | Top 10 Highest Grossing Pop Tours of the Year | https://www.billboard.com/lists/top-10-pop-tours-2026/
+- news | Billboard | 2026-12-14 | All the Clues Jay-Z Dropped About Headlining The Super Bowl | https://www.billboard.com/music/rb-hip-hop/jay-z-super-bowl-halftime-show-timeline-1236401803/
+- news | Billboard | 2026-12-14 | Gigi Perez Talks Opening On Tour For Noah Kahan: ‘I See The Way That the Universe or God Did a 180 In My Life’ | https://www.billboard.com/music/rock/gigi-perez-noah-kahan-the-great-divide-tour-interview-1236401833/
+- news | Billboard | 2026-12-14 | Lady Gaga Opens Up About Pretending to Eat Human Flesh & Possibly Singing for ‘The Witcher 4’ | https://www.billboard.com/music/music-news/lady-gaga-witcher-4-aurelia-eating-human-flesh-singing-1236406222/
+- news | Billboard | 2026-12-14 | The 25 Best K-Pop Songs of 2026: Staff Picks | https://www.billboard.com/lists/best-k-pop-songs-2026/
+- news | Billboard | 2026-12-14 | Billboard’s Best Photography of 2026, From Mariah Carey to Noah Kahan, Shakira & More | https://www.billboard.com/photos/2026-billboard-best-photography-1236402097/
+- news | Billboard | 2026-12-14 | Here’s Where to Watch ‘The Voice’ Season 30 Finale Live Online for Free | https://www.billboard.com/culture/product-recommendations/the-voice-season-30-2026-watch-stream-online-free-1236342581/
+- news | Billboard | 2026-12-14 | Walt Disney Still Holds These 5 Oscar Records, 60 Years After His Death | https://www.billboard.com/lists/walt-disney-still-holds-these-5-oscar-records-nearly-60-years-after-his-death/
+- news | Billboard | 2026-12-14 | Wham!’s ‘Last Christmas’ Leads All-Holiday Top 10 on Billboard Global 200 | https://www.billboard.com/music/chart-beat/wham-last-christmas-global-charts-all-holiday-1236406273/
+- news | Billboard | 2026-12-14 | Watch Snoop Dogg Show Off His Gold Card at McDonald’s: ‘I’m Paying for Everybody’s Food Tonight’ | https://www.billboard.com/music/rb-hip-hop/snoop-dogg-gold-card-mcdonalds-1236406127/
 - news | Deadline | 2026-12-14 | ‘Capturing Bigfoot’ Film Getting UK Release With Sky | https://deadline.com/2026/12/capturing-bigfoot-film-getting-uk-release-with-sky-1237249390/
 - news | Deadline | 2026-12-14 | San Sebastian Confirms New Executive Team | https://deadline.com/2026/12/san-sebastian-executive-team-2027-1237249397/
 - news | Deadline | 2026-12-14 | AMC Theatres Seeing $100M+ Combined Presales Record For ‘Doomsday’ & ‘Dune 3’ | https://deadline.com/2026/12/doomsday-dune-3-amc-presales-record-box-office-1237249305/
@@ -25,6 +38,19 @@
 - news | Deadline | 2026-12-14 | Unifrance Rendez-Vous In Paris Unveils Opening Film & Details Two-Part Edition | https://deadline.com/2026/12/unifrance-rendez-vous-paris-opening-film-two-part-edition-1237249488/
 - news | Deadline | 2026-12-14 | CAA Signs ‘Pour Minds’ Podcasters Drea Nicole & Lex P | https://deadline.com/2026/12/caa-signs-drea-nicole-lex-p-pour-minds-podcast-1237249370/
 - news | Deadline | 2026-12-14 | ‘The Greatest Showman The Musical’ Extends Run To 2028 | https://deadline.com/2026/12/the-greatest-showman-the-musical-extends-run-2028-1237249492/
+- news | Deadline | 2026-12-14 | Paramount Renews Multiyear First-Look Deal With Lorenzo Di Bonaventura | https://deadline.com/2026/12/paramount-lorenzo-di-bonaventura-transformers-deal-1237249703/
+- news | Deadline | 2026-12-14 | CAA Signs ‘Baylen Out Loud’s Baylen Dupree-Dooley | https://deadline.com/2026/12/baylen-dupree-dooley-signs-caa-1237248779/
+- news | Deadline | 2026-12-14 | Kiernan Shipka, Brittany O’Grady, Owen Thiele, Chloe Troast & More Wrap On Horror Comedy ‘You’ve Changed’ From Director Parker Seaman | https://deadline.com/2026/12/kiernan-shipka-brittany-ogrady-owen-thiele-youve-changed-1237249754/
+- news | Deadline | 2026-12-14 | Gore Verbinski Set To Direct New Take On ‘The Saint’ For Paramount | https://deadline.com/2026/12/gore-verbinski-the-saint-paramount-1237249763/
+- news | Deadline | 2026-12-14 | Les Arcs Industry Village Winners: Mikko Myllylahti’s ‘Mystery Of The Autumn Killer’ Scoops Top Development Prize | https://deadline.com/2026/12/les-arcs-industry-village-2026-winners-mikko-myllylahti-1237249737/
+- news | Deadline | 2026-12-14 | Caroline Hirsch On 40+ Years Of Comedy: Inflated Ticket Prices, Memories Of Late Icons & The Special Every Young Comic Should Watch – Comedy Means Business Podcast | https://deadline.com/2026/12/caroline-hirsch-interview-comedy-means-business-podcast-1237249818/
+- news | Deadline | 2026-12-14 | Artists Equity Partners With Luis Gerardo And Gerardo Gatica’s Cine Vaquero To Develop Two Original Films | https://deadline.com/2026/12/artists-equity-partnership-cine-vaquero-films-1237249821/
+- news | Deadline | 2026-12-14 | Gris Jordana Talks Shooting ‘La Bola Negra’ On 35mm, The Challenges Of Creating Three Distinct Visual Worlds & Collaborating With Los Javis | https://deadline.com/2026/12/gris-jordana-la-bola-negra-los-javis-penelope-cruz-1237242798/
+- news | Deadline | 2026-12-14 | ‘The Odyssey’: Read The Screenplay By Christopher Nolan That Brings Homer’s Timeless Epic To Life | https://deadline.com/2026/12/the-odyssey-read-christopher-nolan-screenplay-1237249507/
+- news | Deadline | 2026-12-14 | ‘How To Train Your Dragon 2’ To Fly Earlier In Summer; Emma Stone & Chris Pine Rom-Com ‘The Catch’ Undated | https://deadline.com/2026/12/how-to-train-your-dragon-2-the-catch-release-date-change-1237249885/
+- news | Deadline | 2026-12-14 | ‘Wild Horse Nine’, ‘I Play Rocky’, ‘Obession’, ‘Elsinore’, Tarantino’s ‘Cliff Booth’ Among Screenplays Ineligible For WGA Awards | https://deadline.com/2026/12/wild-horse-nine-i-play-rocky-screenplays-ineligible-wga-1237249835/
+- news | Deadline | 2026-12-14 | Alex Okuliar To Join Skydance As Head Of Litigation | https://deadline.com/2026/12/alex-okuliar-skydance-litigation-1237249881/
+- news | Digiday | 2026-12-14 | The case for independent buying as more ad platforms control media and measurement | https://digiday.com/sponsored/the-case-for-independent-buying-as-more-ad-platforms-control-media-and-measurement/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
 - news | Music Ally | 2026-12-14 | Yourope and FEAT publish guide to help promoters fight ticket touts | https://musically.com/2026/12/14/yourope-and-feat-publish-guide-to-help-promoters-fight-ticket-touts/
 - news | Music Ally | 2026-12-14 | Study suggests Americans regret social media more than music | https://musically.com/2026/12/14/study-suggests-americans-regret-social-media-more-than-music/
 - news | Music Ally | 2026-12-14 | Traxure alerts artists when releases go missing from streaming | https://musically.com/2026/12/14/traxure-alerts-artists-when-releases-go-missing-from-streaming/
@@ -54,11 +80,34 @@
 - news | Nieman Lab | 2026-12-14 | The most ambitious journalism of the AI era will be software | https://www.niemanlab.org/2026/12/the-most-ambitious-journalism-of-the-ai-era-will-be-software/
 - news | Nieman Lab | 2026-12-14 | AI agents will write more of our news | https://www.niemanlab.org/2026/12/ai-agents-will-write-more-of-our-news/
 - news | Nieman Lab | 2026-12-14 | Newsroom leaders will blame AI for a crisis they built themselves | https://www.niemanlab.org/2026/12/newsroom-leaders-will-blame-ai-for-a-crisis-they-built-themselves/
+- news | Nieman Lab | 2026-12-14 | The year we move from insight to intelligence | https://www.niemanlab.org/2026/12/the-year-we-move-from-insight-to-intelligence/
+- news | Nieman Lab | 2026-12-14 | Measure demand, not supply | https://www.niemanlab.org/2026/12/measure-demand-not-supply/
+- news | Nieman Lab | 2026-12-14 | The return of the direct relationship | https://www.niemanlab.org/2026/12/the-return-of-the-direct-relationship/
+- news | Nieman Lab | 2026-12-14 | Journalism is forced to reckon with its institutional ego | https://www.niemanlab.org/2026/12/journalism-is-forced-to-reckon-with-its-institutional-ego/
+- news | Nieman Lab | 2026-12-14 | Mainstream culture journalism embraces the microdrama | https://www.niemanlab.org/2026/12/mainstream-culture-journalism-embraces-the-microdrama/
+- news | Nieman Lab | 2026-12-14 | Once upon a paywall: A fairy tale of AI, fair use, and journalism | https://www.niemanlab.org/2026/12/once-upon-a-paywall-a-fairy-tale-of-ai-fair-use-and-journalism/
+- news | Nieman Lab | 2026-12-14 | The year journalism builds its own tech stack | https://www.niemanlab.org/2026/12/the-year-journalism-builds-its-own-tech-stack/
+- news | Nieman Lab | 2026-12-14 | Protect what your neighborhood knows, for whoever comes next | https://www.niemanlab.org/2026/12/protect-what-your-neighborhood-knows-for-whoever-comes-next/
+- news | Nieman Lab | 2026-12-14 | Those in power will say journalists are a threat to security. The opposite is true | https://www.niemanlab.org/2026/12/those-in-power-will-say-journalists-are-a-threat-to-security-the-opposite-is-true/
+- news | Nieman Lab | 2026-12-14 | The fractional news leader is coming | https://www.niemanlab.org/2026/12/the-fractional-news-leader-is-coming/
 - news | Podnews | 2026-12-14 | Ad growth to slow in 2027, says new WARC forecast | https://podnews.net/update/ad-growth-2027-slowing
 - news | The Ankler | 2026-12-14 | Exclusive: Two Top UMG Women Out Amid Music’s Female Brain Drain | https://theankler.com/exclusive-two-top-umg-women-out-amid-musics-female-brain-drain/
+- news | The Ankler | 2026-12-14 | 🎧 Zoe Saldaña & Nicole Kidman on the Brutality and Humanity of ‘Lioness’ | https://theankler.com/zoe-saldana-nicole-kidman-lioness-video-interview/
+- news | The Ankler | 2026-12-14 | Exclusive: A Range Alum’s New Studio Bets on the Next ‘Backrooms’ | https://theankler.com/sidewalk-kai-gayoso-creator-filmmaker-studio/
+- news | The Ankler | 2026-12-14 | The Twins Who Took Virginia Woolf to Nigeria | https://theankler.com/the-twins-who-took-virginia-woolf-to-nigeria/
 - news | TheWrap | 2026-12-14 | ‘The Voice: Celebrity’ Locks February Premiere on NBC, Reveals 18 Contestants | https://www.thewrap.com/creative-content/tv-shows/the-voice-celebrity-release-date-nbc-cast/
 - news | TheWrap | 2026-12-14 | Time Is Running Out for the Federal Film Tax Credit. Here’s What Happens if It Gets Punted to 2027 | https://www.thewrap.com/industry-news/public-policy-legal/state-of-federal-film-tax-credit-analysis/
 - news | TheWrap | 2026-12-14 | ‘Avengers: Doomsday,’ ‘Dune: Part Three’ Break AMC Presale Record to Top $100 Million | https://www.thewrap.com/industry-news/box-office/avengers-doomsday-dune-part-three-amc-presale-record/
 - news | TheWrap | 2026-12-14 | Time’s Most Valuable Asset Isn’t Its Magazine | https://www.thewrap.com/media-platforms/journalism/media-front-time-magazine-business-model-analysis/
 - news | TheWrap | 2026-12-14 | Rob Reiner’s Son Jake Disputes Reports of Conan O’Brien Party Quarrel Involving Nick: ‘It Wouldn’t Happen’ | https://www.thewrap.com/culture-lifestyle/culture/jake-reiner-denies-reports-rob-nick-reiner-fight-conan-obrien-holiday-party/
 - news | TheWrap | 2026-12-14 | ‘A View From the Bridge’ Off Broadway Review: Sam Rockwell, Alfred Molina Make Harrowing Return to the Waterfront | https://www.thewrap.com/creative-content/theater/a-view-from-the-bridge-off-broadway-review-sam-rockwell-alfred-molina-carla-gugino/
+- news | TheWrap | 2026-12-14 | The 3 Best Movies to Watch on Netflix This Week | https://www.thewrap.com/creative-content/what-to-watch/best-movies-on-netflix-this-week-dec-13-19/
+- news | TheWrap | 2026-12-14 | ‘El Gordo y La Flaca’ Co-Host Lili Estefan Signs With WME in All Areas | Exclusive | https://www.thewrap.com/industry-news/business/lili-estefan-signs-with-wme/
+- news | TheWrap | 2026-12-14 | Universal Hires Warner Bros. Vet Chelsey Summey as SVP of Global Communications | https://www.thewrap.com/creative-content/movies/universal-hires-chelsey-summey/
+- news | TheWrap | 2026-12-14 | Joe Russo Responds to Viral Ian McKellen Comments About ‘Avengers: Doomsday’ Confusion: ‘A Very Dry Sense of Humor’ | https://www.thewrap.com/creative-content/movies/joe-russo-responds-ian-mckellen-avengers-doomsday-confusion/
+- news | TheWrap | 2026-12-14 | Florence Pugh Explains Why Filming ‘Doomsday’ Was Harder Than ‘Dune’: ‘Like Wrangling 37 Kittens on Caffeine’ | https://www.thewrap.com/creative-content/movies/florence-pugh-compares-filming-avengers-doomsday-dune-part-three/
+- news | TheWrap | 2026-12-14 | ‘RuPaul’s Drag Race’ Alum Willam Belli Calls Out ‘Homophobia’ After YouTube Removes Longtime Account | https://www.thewrap.com/culture-lifestyle/culture/willam-belli-youtube-account-removed-slams-homophobia/
+- news | TheWrap | 2026-12-14 | ‘Big Brother’ Secures Radford Studio Home Through 2028 After Netflix Sale | Exclusive | https://www.thewrap.com/creative-content/tv-shows/big-brother-cbs-filming-location-radford-studios-netflix-sale/
+- news | TheWrap | 2026-12-14 | ‘How to Train Your Dragon 2’ Moves Up as Universal Pulls ‘The Catch’ From Slate | https://www.thewrap.com/creative-content/movies/how-to-train-your-dragon-2-may-release-date/
+- news | TheWrap | 2026-12-14 | Christopher Nolan Defends Gen Z as ‘Very Sophisticated Viewers,’ Says Attention Span Concerns Are ‘BS’ | https://www.thewrap.com/creative-content/movies/christopher-nolan-defends-gen-z-moviegoers/
+- news | TheWrap | 2026-12-14 | Gore Verbinski Returns to Studio Filmmaking With ‘The Saint’ Reboot at Paramount | https://www.thewrap.com/creative-content/movies/the-saint-gore-verbinski-paramount-announced/

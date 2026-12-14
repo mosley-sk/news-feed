@@ -1,6 +1,24 @@
-# trends — 2026-12-15 (Tokyo) — 93 items
+# trends — 2026-12-15 (Tokyo) — 160 items
 # kind | source | published | title | link
 
+- news | Boing Boing | 2026-12-14 | A $28 gift that turns a phone into a document scanner and PDF editor | https://boingboing.net/2026/12/14/a-28-gift-that-turns-a-phone-into-a-document-scanner-and-pdf-editor.html
+- news | Boing Boing | 2026-12-14 | SNL's 'Astro' proves Robert de Niro still has it | https://boingboing.net/2026/12/14/snls-astro-proves-robert-de-niro-still-has-it.html
+- news | Boing Boing | 2026-12-14 | Cyberpunk 2077 is getting another animated series | https://boingboing.net/2026/12/14/cyberpunk-2077-is-getting-another-animated-series.html
+- news | Boing Boing | 2026-12-14 | Universal Orlando's Horror Make-Up Show reopens with Blumhouse | https://boingboing.net/2026/12/14/universal-orlandos-horror-make-up-show-reopens-with-blumhouse.html
+- news | Boing Boing | 2026-12-14 | Captain Disillusion returns to debunk an OK Go music video | https://boingboing.net/2026/12/14/captain-disillusion-returns-to-debunk-an-ok-go-music-video.html
+- news | Boing Boing | 2026-12-14 | Make a kringle for your dog from a blanket this holiday season | https://boingboing.net/2026/12/14/make-a-kringle-for-your-dog-from-a-blanket-this-holiday-season.html
+- news | Boing Boing | 2026-12-14 | The KOTOR remake was just officially re-announced | https://boingboing.net/2026/12/14/the-kotor-remake-was-just-officially-re-announced.html
+- news | Boing Boing | 2026-12-14 | Gotye sues over uncleared sample in 2025 hit Anxiety | https://boingboing.net/2026/12/14/gotye-sues-over-uncleared-sample-in-2025-hit-anxiety.html
+- news | Boing Boing | 2026-12-14 | Boox Picco is the smarted 4-inch e-reader yet | https://boingboing.net/2026/12/14/boox-picco-is-the-smarted-4-inch-e-reader-yet.html
+- news | Boing Boing | 2026-12-14 | Everyone goes nuts for a bucket | https://boingboing.net/2026/12/14/everyone-goes-nuts-for-a-bucket.html
+- news | Boing Boing | 2026-12-14 | Murderbot was supposed to be fiction | https://boingboing.net/2026/12/14/ai-agents-video-games-context-bombs.html
+- news | Boing Boing | 2026-12-14 | Archaeologists confirm that 750-year-old bread is bread | https://boingboing.net/2026/12/14/amazon-indigenous-bread-750-years.html
+- news | Boing Boing | 2026-12-14 | Four 1969 incandescent display tubes, one striped wooden case, zero LEDs | https://boingboing.net/2026/12/14/numitron-clock-rca-incandescent.html
+- news | Boing Boing | 2026-12-14 | Pet stores throw away 50 pounds of food a day because of a 1996 liability loophole | https://boingboing.net/2026/12/14/bark-act-pet-food-donation-bill.html
+- news | Boing Boing | 2026-12-14 | SpaceX's impressive record of datacenter pollution problems | https://boingboing.net/2026/12/14/spacexsi-colossus2-nox-permit-violations.html
+- news | Boing Boing | 2026-12-14 | Trump's G20 grift includes selling the press drinking water | https://boingboing.net/2026/12/14/trump-water-doral-g20-summit.html
+- news | Boing Boing | 2026-12-14 | The story behind the type famously used for house numbers | https://boingboing.net/2026/12/14/the-story-behind-the-type-famously-used-for-house-numbers.html
+- news | Creative Boom | 2026-12-14 | Booms & Shakes: 2026 wrapped – a year of consolidation and a fresh focus on craft | https://www.creativeboom.com/news/booms-shakes-2026-wrapped-from-industry-consolidation-to-a-new-focus-on-craft/
 - news | GIGAZINE | 2026-12-14 | 『エヴァ』に登場するNERVの発令所のような画面をウェブサイトに組み込める「Evangelion UI」 | https://gigazine.net/news/20261214-evangelion-ui/
 - news | GIGAZINE | 2026-12-14 | 南極の氷が解けることで大地が年間最大5cmも隆起する理由が判明 | https://gigazine.net/news/20261214-antarctica-melting-ice/
 - news | GIGAZINE | 2026-12-14 | AIは自分の推測に合う情報ばかりを検索する傾向があり推論レベルを高めると悪化するという調査結果 | https://gigazine.net/news/20261214-ai-search-smuggling/
@@ -17,6 +35,16 @@
 - news | Google Trends Japan | 2026-12-14 | 新聞 | https://trends.google.com/trends/explore?geo=JP&q=%E6%96%B0%E8%81%9E&date=2026-12-15+2026-12-15
 - news | Google Trends Japan | 2026-12-14 | ちい かわ 特典 | https://trends.google.com/trends/explore?geo=JP&q=%E3%81%A1%E3%81%84+%E3%81%8B%E3%82%8F+%E7%89%B9%E5%85%B8&date=2026-12-15+2026-12-15
 - news | Google Trends Japan | 2026-12-14 | リヴァイ 誕生日 | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%AA%E3%83%B4%E3%82%A1%E3%82%A4+%E8%AA%95%E7%94%9F%E6%97%A5&date=2026-12-15+2026-12-15
+- news | Google Trends Japan | 2026-12-14 | 進撃の巨人 | https://trends.google.com/trends/explore?geo=JP&q=%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA&date=2026-12-15+2026-12-15
+- news | Google Trends Japan | 2026-12-14 | 新幹線予約 | https://trends.google.com/trends/explore?geo=JP&q=%E6%96%B0%E5%B9%B9%E7%B7%9A%E4%BA%88%E7%B4%84&date=2026-12-15+2026-12-15
+- news | Google Trends Japan | 2026-12-14 | 競馬g1レース | https://trends.google.com/trends/explore?geo=JP&q=%E7%AB%B6%E9%A6%ACg1%E3%83%AC%E3%83%BC%E3%82%B9&date=2026-12-15+2026-12-15
+- news | Google Trends Japan | 2026-12-14 | 移籍 | https://trends.google.com/trends/explore?geo=JP&q=%E7%A7%BB%E7%B1%8D&date=2026-12-15+2026-12-15
+- news | Google Trends Japan | 2026-12-14 | 海上自衛隊 | https://trends.google.com/trends/explore?geo=JP&q=%E6%B5%B7%E4%B8%8A%E8%87%AA%E8%A1%9B%E9%9A%8A&date=2026-12-15+2026-12-15
+- news | Google Trends Japan | 2026-12-14 | フォル ティウス | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%95%E3%82%A9%E3%83%AB+%E3%83%86%E3%82%A3%E3%82%A6%E3%82%B9&date=2026-12-15+2026-12-15
+- news | Google Trends Japan | 2026-12-14 | ナンバーズ4 | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%8A%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BA4&date=2026-12-15+2026-12-15
+- news | Google Trends Japan | 2026-12-14 | ユヴェントス 対 モンツァ | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%A6%E3%83%B4%E3%82%A7%E3%83%B3%E3%83%88%E3%82%B9+%E5%AF%BE+%E3%83%A2%E3%83%B3%E3%83%84%E3%82%A1&date=2026-12-15+2026-12-15
+- news | Google Trends Japan | 2026-12-14 | トッテナム | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%88%E3%83%83%E3%83%86%E3%83%8A%E3%83%A0&date=2026-12-15+2026-12-15
+- news | Google Trends Japan | 2026-12-14 | 浜辺美波 | https://trends.google.com/trends/explore?geo=JP&q=%E6%B5%9C%E8%BE%BA%E7%BE%8E%E6%B3%A2&date=2026-12-15+2026-12-15
 - news | Google Trends US | 2026-12-14 | jamey johnson cancelled tour dates | https://trends.google.com/trends/explore?geo=US&q=jamey+johnson+cancelled+tour+dates&date=2026-12-14+2026-12-14
 - news | Google Trends US | 2026-12-14 | regina king | https://trends.google.com/trends/explore?geo=US&q=regina+king&date=2026-12-14+2026-12-14
 - news | Google Trends US | 2026-12-14 | sophia bush | https://trends.google.com/trends/explore?geo=US&q=sophia+bush&date=2026-12-14+2026-12-14
@@ -27,6 +55,16 @@
 - news | Google Trends US | 2026-12-14 | netflix stock | https://trends.google.com/trends/explore?geo=US&q=netflix+stock&date=2026-12-15+2026-12-15
 - news | Google Trends US | 2026-12-14 | boeing stock | https://trends.google.com/trends/explore?geo=US&q=boeing+stock&date=2026-12-15+2026-12-15
 - news | Google Trends US | 2026-12-14 | orcl | https://trends.google.com/trends/explore?geo=US&q=orcl&date=2026-12-15+2026-12-15
+- news | Google Trends US | 2026-12-14 | rcd espanyol - celta de vigo | https://trends.google.com/trends/explore?geo=US&q=rcd+espanyol+-+celta+de+vigo&date=2026-12-15+2026-12-15
+- news | Google Trends US | 2026-12-14 | espanyol vs celta | https://trends.google.com/trends/explore?geo=US&q=espanyol+vs+celta&date=2026-12-15+2026-12-15
+- news | Google Trends US | 2026-12-14 | gta 6 ps5 discount | https://trends.google.com/trends/explore?geo=US&q=gta+6+ps5+discount&date=2026-12-15+2026-12-15
+- news | Google Trends US | 2026-12-14 | blake miller | https://trends.google.com/trends/explore?geo=US&q=blake+miller&date=2026-12-15+2026-12-15
+- news | Google Trends US | 2026-12-14 | benfica vs braga | https://trends.google.com/trends/explore?geo=US&q=benfica+vs+braga&date=2026-12-15+2026-12-15
+- news | Google Trends US | 2026-12-14 | ryan williams | https://trends.google.com/trends/explore?geo=US&q=ryan+williams&date=2026-12-15+2026-12-15
+- news | Google Trends US | 2026-12-14 | juventus | https://trends.google.com/trends/explore?geo=US&q=juventus&date=2026-12-15+2026-12-15
+- news | Google Trends US | 2026-12-14 | benfica - braga | https://trends.google.com/trends/explore?geo=US&q=benfica+-+braga&date=2026-12-15+2026-12-15
+- news | Google Trends US | 2026-12-14 | kate middleton christmas appearance compliment | https://trends.google.com/trends/explore?geo=US&q=kate+middleton+christmas+appearance+compliment&date=2026-12-15+2026-12-15
+- news | Google Trends US | 2026-12-14 | payroll | https://trends.google.com/trends/explore?geo=US&q=payroll&date=2026-12-15+2026-12-15
 - news | Hypebeast | 2026-12-14 | Universal Crosses $2 Billion USD at the 2026 Domestic Box Office | https://hypebeast.com/2026/12/universal-crosses-2-billion-usd-2026-domestic-box-office-first-studio-the-odyssey-super-mario-bros-movie-obsession
 - news | Hypebeast | 2026-12-14 | Shawn Yue’s MADNESS Teams Up With nonnative for a GORE-TEX Dweller Trainer | https://hypebeast.com/2026/12/shawn-yues-madness-teams-up-with-nonnative-for-a-gore-tex-dweller-trainer
 - news | Hypebeast | 2026-12-14 | The Tulpa Club x ‘Cowboy Bebop’ "Jupiter Jazz" Fragrance Smells Like Callisto's Snow and a Smoky Sax Bar | https://hypebeast.com/2026/12/tulpa-club-cowboy-bebop-jupiter-jazz-eau-de-parfum-release-info
@@ -38,12 +76,14 @@
 - news | Hypebeast | 2026-12-14 | Bodega and KEEN's UNEEK Moc Mule Is an All-Leather Slip-On Built for Long Days | https://hypebeast.com/2026/12/bodega-keen-uneek-moc-mule-1033926-release-info
 - news | Hypebeast | 2026-12-14 | Everything Dropping at Palace This Week | https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-4-release-info
 - news | Hypebeast | 2026-12-14 | beyerdynamic’s AVENTHO Y Makes Sound Part of Your Signature Style | https://hypebeast.com/2026/12/beyerdynamic-aventho-y-headphones-release-info
+- news | Hypebeast | 2026-12-14 | The PUMA Suede Had a Big Year in 2026... | https://hypebeast.com/2026/12/top-puma-suede-drops-and-collaborations-2026
 - news | It's Nice That | 2026-12-14 | Review of the Year 2026: Top 25 Branding | https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-branding-141226
 - news | It's Nice That | 2026-12-14 | Review of the Year 2026: Top 25 Illustration | https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-illustration-141226
 - news | It's Nice That | 2026-12-14 | Review of the Year 2026: Top 25 Photography | https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-photography-141226
 - news | It's Nice That | 2026-12-14 | Review of the Year 2026: Top 25 Moving Image | https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-moving-image-141226
 - news | It's Nice That | 2026-12-14 | Review of the Year 2026: Top 25 Graphic Design | https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-graphic-design-141226
 - news | It's Nice That | 2026-12-14 | Review of the Year 2026: Top 50 Most Read | https://www.itsnicethat.com/features/review-of-the-year-2026-top-50-most-read-141226
+- news | It's Nice That | 2026-12-14 | Got a problem? Maybe we can help! Submit your burning Creative Career Conundrums | https://www.itsnicethat.com/articles/creative-career-conundrums-if-you-could-jobs-advice-141226
 - news | Know Your Meme — entries | 2026-12-03 | Patrick Rabbit / Patryk Rabbit | https://knowyourmeme.com/memes/patrick-rabbit-patryk-rabbit
 - news | Kotaku | 2026-12-14 | How GTA 6′s ‘Tits Ass Drug Money’ Achievement Led AI To Issue Multiple Xbox Account Suspensions | https://kotaku.com/grand-theft-auto-vi-gta6-rockstar-achievement-ai-xbox-profile-ban-2001008472
 - news | Kotaku | 2026-12-14 | Nioh 3’s Developer Discusses The Real Samurai Rebellion Behind The Game’s Final DLC | https://kotaku.com/nioh-3-samurai-rebellion-final-dlc-team-ninja-koei-tecmo-2001008463
@@ -52,8 +92,25 @@
 - news | Kotaku | 2026-12-14 | Twitch Rival Kick’s Sugar Daddy Crypto Casino Is Reportedly Winding Down U.S. Operations | https://kotaku.com/twitch-rival-kicks-sugar-daddy-crypto-casino-is-reportedly-winding-down-u-s-operations-2001006277
 - news | Kotaku | 2026-12-14 | Driving In GTA 6 Sucks Ass, I Love it | https://kotaku.com/driving-in-gta-6-2001008502
 - news | Kotaku | 2026-12-14 | When And How Do You Get The Key Cloner In GTA 6 So You Can Start Stealing Expensive Cars? | https://kotaku.com/when-and-how-do-you-get-the-key-cloner-in-gta-6-so-you-can-start-stealing-expensive-cars-2000759595
+- news | Kotaku | 2026-12-14 | How A Lightsaber Got Smashed During A Knights Of The Old Republic Recording Session | https://kotaku.com/jennifer-hale-kotor-ben-starr-alex-wilton-regan-smash-lightsaber-2001008514
+- news | Kotaku | 2026-12-14 | GTA 6‘s Car Management App Is Connected To An 18-Year-Old GTA 4 Meme | https://kotaku.com/gta-6s-car-management-app-is-connected-to-an-18-year-old-gta-4-meme-2000757517
+- news | Kotaku | 2026-12-14 | How That New Spyro Game Was Made In Two Years Without AI | https://kotaku.com/spyro-a-realm-beyond-used-no-generative-ai-in-development-were-hand-wittled-2001007105
+- news | Kotaku | 2026-12-14 | Star Wars: Knights Of The Old Republic Dev On GenAI: ‘We Love Droids, But We Don’t Use AI’ | https://kotaku.com/star-wars-knights-of-the-old-republic-dev-on-genai-we-love-droids-but-we-dont-use-ai-2001008523
+- news | Kotaku | 2026-12-14 | Nintendo Makes A Big Move In Its Ongoing War With eShop Slop | https://kotaku.com/nintendo-makes-a-big-move-in-its-ongoing-war-with-eshop-slop-2001008525
+- news | Kotaku | 2026-12-14 | Larian’s First Divinity Community Update Teases 2027 Plans, Features Lizard Cum | https://kotaku.com/divinity-community-update-larian-studios-pax-east-baldurs-gate-3-2001008547
+- news | Kotaku | 2026-12-14 | Rahul Kohli Says Saros’ Backlash May Have Soured Him On Acting In Games: ‘I Don’t Like The Community, Sorry’ | https://kotaku.com/saros-rahul-kohli-game-awards-best-performance-racist-controversy-2001008562
+- news | Kotaku | 2026-12-14 | Anya Taylor-Joy Is The Elfiest Elf Who Ever Elfed In Lord Of The Rings: The Hunt For Gollum Trailer | https://kotaku.com/anya-taylor-joy-is-the-elfiest-elf-who-ever-elfed-in-lord-of-the-rings-the-hunt-for-gollum-trailer-2001008567
+- news | Kotaku | 2026-12-14 | Silksong’s DLC Feels Underwhelming So Far, But Its First Boss Is A Welcome Punch In The Face | https://kotaku.com/silksongs-dlc-feels-thin-but-its-first-boss-is-a-welcome-punch-in-the-face-2001008536
+- news | Kotaku | 2026-12-14 | Lady Gaga Dishes On Being In The Witcher 4: ‘For Me It’s Like A Dance’ | https://kotaku.com/lady-gaga-talks-about-inspiration-for-eating-someones-head-in-the-witcher-4-for-me-its-like-a-dance-2001008560
+- news | Kotaku | 2026-12-14 | How To Use A Cheat Code To Turn GTA 6 Into A Chaos Simulator | https://kotaku.com/how-to-use-a-cheat-code-to-turn-gta-6-into-a-chaos-simulator-2001008554
+- news | Kotaku | 2026-12-14 | World Of Warcraft’s Next Major Patch Delayed After Multiple Messy Releases | https://kotaku.com/world-of-warcrafts-next-major-patch-delayed-after-multiple-messy-releases-2001008609
 - news | Memebase | 2026-12-14 | Your Weekly Monday Morning Meeting of 22 Work Memes to Help Employees Kick Off the Workweek With a Laugh (December 14, 2026) | https://cheezburger.com/47650821/your-weekly-monday-morning-meeting-of-22-work-memes-to-help-employees-kick-off-the-workweek-with-a
 - news | Memebase | 2026-12-14 | Satisfying Pictures Relaxing Your Brain With Perfect Lines and Matching Shapes | https://cheezburger.com/47644421/satisfying-pictures-relaxing-your-brain-with-perfect-lines-and-matching-shapes
+- news | Memebase | 2026-12-14 | 'A Group You Can Only Join If You’re Ugly (We Check)': 20 Absorbent, Yellow, Porous, and Funny SpongeBob SquarePants Memes to Absorb Some Joy | https://cheezburger.com/47657733/a-group-you-can-only-join-if-youre-ugly-we-check-20-absorbent-yellow-porous-and-funny-spongebob
+- news | Memebase | 2026-12-14 | 50-year-old woman refuses to let 82-year-old dad move a female “friend” in her 70s into her condo as a $3K-a-month caregiver, offers a vetted, cheaper professional instead: ‘He can date whoever he wants outside of my home’ | https://cheezburger.com/47662853/50-year-old-woman-refuses-to-let-82-year-old-dad-move-a-female-friend-in-her-70s-into-her-condo-as-a
+- news | Memebase | 2026-12-14 | 25+ Memes With a Case of the Mondays (December 14, 2026) | https://cheezburger.com/47655429/25-memes-with-a-case-of-the-mondays-december-14-2026
+- news | Memebase | 2026-12-14 | 20 The Body Memes For Girls Raised Catholic | https://cheezburger.com/47658245/20-the-body-memes-for-girls-raised-catholic
+- news | Memebase | 2026-12-14 | The Best Student Memes to Kick Off The Week | https://cheezburger.com/47656197/the-best-student-memes-to-kick-off-the-week
 - news | Real Sound | 2026-12-14 | ICEx、8thシングル収録の新曲が山本龍人主演ドラマ『ノイジールームメイト』主題歌に起用 | https://realsound.jp/2026/12/post-2613303.html
 - news | Real Sound | 2026-12-14 | ディアンジェロ（D'Angelo）没後1年に“続報”、ティナーシェやジェネイ・アイコら躍進……2026年末の海外音楽シーンを語る | https://realsound.jp/2026/12/post-2612815.html
 - news | Real Sound | 2026-12-14 | NEEは今、最強のロックバンドだ 3人の音と歌がひとつになったツアーファイナル、確信した最高の未来 | https://realsound.jp/2026/12/post-2607775.html
@@ -66,9 +123,12 @@
 - news | Real Sound | 2026-12-14 | 月詠みが示した生と死、そして愛ーー新たな語り部とともに『Life of Lies』で開いた次なる物語の扉 | https://realsound.jp/2026/12/post-2603553.html
 - news | Real Sound | 2026-12-14 | BE:FIRST、デビュー5周年記念ドームツアー再追加公演開催 バンテリンドーム ナゴヤで2デイズ | https://realsound.jp/2026/12/post-2613858.html
 - news | Real Sound | 2026-12-14 | 生田斗真、生命力に満ちた歌！ 男闘呼組、hide with Spread Beaverのカバーも飛び出した初めてのツアーを観て | https://realsound.jp/2026/12/post-2613173.html
+- news | Real Sound | 2026-12-15 | SixTONES、JR東日本『Enjoy! SixTONES, Enjoy! ShinKANSEN.』新CM出演 山形新幹線で移動時間を満喫 | https://realsound.jp/2026/12/post-2613431.html
+- news | Real Sound | 2026-12-15 | M!LK、新曲「Lie Lie Lie」が佐野勇斗主演ドラマ『ディアマミー』主題歌に 「愛される作品になれば」 | https://realsound.jp/2026/12/post-2613619.html
 - news | SoraNews24 | 2026-12-14 | Japan’s Kanji of the Year announced with a first-time winner storming in | https://soranews24.com/2026/12/14/japans-kanji-of-the-year-announced-with-a-first-time-winner-storming-in/
 - news | SoraNews24 | 2026-12-14 | Studio Ghibli adds new My Neighbour Totoro acorn jars to its anime merchandise range in Japan | https://soranews24.com/2026/12/14/studio-ghibli-adds-new-my-neighbour-totoro-acorn-jars-to-its-anime-merchandise-range-in-japan/
 - news | SoraNews24 | 2026-12-14 | Tokyo convenience store will give you free booze…if you order the special way | https://soranews24.com/2026/12/15/tokyo-convenience-store-will-give-you-free-booze-if-you-order-the-special-way/
+- news | SoraNews24 | 2026-12-14 | The top ten Japanese castles actually visited by castle fans in 2026 | https://soranews24.com/2026/12/15/the-top-ten-japanese-castles-actually-visited-by-castle-fans-in-2026/
 - news | The Daily Dot | 2026-12-14 | Woman Says Friend Confessed to Phone Snooping While Braiding Her Hair | https://dailydot.com/woman-says-friend-confessed-to-phone-snooping-while-braiding-her-hair/
 - news | The Daily Dot | 2026-12-14 | Man Adds Girlfriend to Longstanding All-Boys Group Chat, Only for Her to Get Kicked Out | https://dailydot.com/man-adds-girlfriend-to-longstanding-all-boys-group-chat-only-for-her-to-get-kicked-out/
 - news | The Daily Dot | 2026-12-14 | Woman Asks Friend to Return the Baby Carrier She Lent Her. Friend Wants $40 To Give It Back | https://dailydot.com/woman-asks-friend-to-return-the-baby-carrier-she-lent-her-friend-wants-40-to-give-it-back/
@@ -79,6 +139,10 @@
 - news | The Daily Dot | 2026-12-14 | TikToker Says Boyfriend Refused to Get Out of Her Car During Breakup Attempt, and 8 Years Later, She’s Glad He Did | https://dailydot.com/tiktoker-says-boyfriend-refused-to-get-out-of-her-car-during-breakup-attempt-and-8-years-later-shes-glad-he-did/
 - news | The Daily Dot | 2026-12-14 | Man Messages Hinge Match 7 Minutes After His Breakup and She Smells a Rebound | https://dailydot.com/man-messages-hinge-match-7-minutes-after-his-breakup-and-she-smells-a-rebound/
 - news | The Daily Dot | 2026-12-14 | Reddit User Says Their Van-Home Was Stolen, and the Homeowner With CCTV Footage Will Only Share It for a Dinner Date | https://dailydot.com/reddit-user-says-their-van-home-was-stolen-and-the-homeowner-with-cctv-footage-will-only-share-it-for-a-dinner-date/
+- news | The Daily Dot | 2026-12-14 | Woman Says She Received a $15,000 Pay Cut After Her Boss Saw Her Driving a Maserati | https://dailydot.com/woman-says-she-received-a-15000-pay-cut-after-her-boss-saw-her-driving-a-maserati/
+- news | The Daily Dot | 2026-12-14 | Woman Says Her Best Friend Was Nowhere to Be Found After Her Fiancé Broke Up With Her 2 Months Before Their Wedding, Sparking a Debate Online | https://dailydot.com/woman-says-her-best-friend-was-nowhere-to-be-found-after-her-fiance-broke-up-with-her-2-months-before-their-wedding-sparking-a-debate-online/
+- news | The Daily Dot | 2026-12-14 | ‘How Do I Handle Her Anger?’ Woman Says Her Mother Found Intimate Photos and Told Her Not to Come Home, Fearing What Comes Next | https://dailydot.com/how-do-i-handle-her-anger-woman-says-her-mother-found-intimate-photos-and-told-her-not-to-come-home-fearing-what-comes-next/
+- news | The Daily Dot | 2026-12-14 | Bridesmaid Says Bride Questioned Whether She Got a Wedding Gift After She Spent More Than $3,000 Attending Her Costly Destination Wedding | https://dailydot.com/bridesmaid-says-bride-questioned-whether-she-got-a-wedding-gift-after-she-spent-more-than-3000-attending-her-costly-destination-wedding/
 - news | Togetter | 2026-12-14 | 「電気工の技能試験終了！」→2日後に試験失格を報告…Xに投稿した試験前の会場の写真が「不正に該当する行為の『試験室内をカメラ等で撮影した場合』にあたるそう」 | https://togetter.com/li/2783546
 - news | Togetter | 2026-12-14 | 中国から取り寄せたアニメグッズ、購入特典に「芽が出る」と書いてある…？→とっさに植物防疫所に問い合わせた結果、悲しい結末を迎えるも「ファンの鑑」 | https://togetter.com/li/2783550
 - news | Togetter | 2026-12-14 | （コンビニにて）「このクソ高いパン、誰が買うの？」シュトーレンを知らない人の素朴な疑問にシュトーレンに自信ニキ、ネキが集まる | https://togetter.com/li/2783599
@@ -89,6 +153,9 @@
 - news | Togetter | 2026-12-14 | 死後の臓器移植に全て同意してる理由は「臓器経由で私の人格が本体を乗っ取れる可能性がある」と思ってるから別に善意とかじゃない、復活したいだろ | https://togetter.com/li/2783670
 - news | Togetter | 2026-12-14 | 星乃珈琲公式がXでバズっている過去の問題のある接客に対して謝罪、連鎖するように最悪な接客の思い出が語られる展開へ…星乃珈琲好きが苦言「そんな酷い店だけじゃない」 | https://togetter.com/li/2783697
 - news | Togetter | 2026-12-14 | 講談社「なかよし」にて2話で「連載中止」となった作品について、作者が声明→編集部を強く非難する内容だが、具体的に何があったかは分からず、さらなる疑念を生む流れに | https://togetter.com/li/2783707
+- news | Togetter | 2026-12-14 | 『国宝』ブームの影で、歌舞伎俳優の研修生募集はいまだ応募ゼロ…むしろ映画が「血筋と才能の葛藤」を生々しく描いたことで、キャリアの限界まで見えてしまった？ | https://togetter.com/li/2783761
+- news | Togetter | 2026-12-14 | 「うちの鶏は生でも食べられるくらい新鮮なんで、ササっと湯通しして食べて」と出された親鶏のしゃぶしゃぶ、社員7人を嘔吐下痢へと導く | https://togetter.com/li/2783789
+- news | Togetter | 2026-12-14 | 「はみ出ることがあるんです…」女性の男装レイヤーは女性用下着をそのまま付けるのに、女装の男性レイヤーが男性用下着を付けないのはなぜ？→切実な理由が語られる | https://togetter.com/li/2783805
 - news | オモコロ | 2026-12-13 | ありっちゃありスパークYEAH！062「妙すぎるスーパー銭湯」 | https://omocoro.jp/radio/601569/
 - news | オモコロ | 2026-12-14 | 柳田・長島のお見事＆お見事（2026特別編）「2026年を振り返る！」 | https://omocoro.jp/onigiri/kiji/601389/
 - news | オモコロ | 2026-12-14 | 【357】マンスーン・ヤスミノの音声放送「このマンガの『この部分』がすごい！を話す（ゲスト：かまど）」 | https://omocoro.jp/radio/601447/

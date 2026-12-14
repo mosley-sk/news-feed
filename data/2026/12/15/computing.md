@@ -1,4 +1,4 @@
-# computing — 2026-12-15 (Tokyo) — 23 items
+# computing — 2026-12-15 (Tokyo) — 44 items
 # kind | source | published | title | link
 
 - news | MacRumors | 2026-12-14 | Arc Browser for Mac Will Stop Working on December 22 | https://www.macrumors.com/2026/12/14/arc-browser-mac-will-stop-working-december-22/
@@ -7,8 +7,24 @@
 - news | MacRumors | 2026-12-14 | iPad-Drawn Christmas Baubles Light Up Battersea Power Station | https://www.macrumors.com/2026/12/14/apple-battersea-projections-now-live-london/
 - news | MacRumors | 2026-12-14 | AirPods 5 on Sale for $89 All-Time Low Price at Amazon | https://www.macrumors.com/2026/12/14/airpods-5-on-sale-for-89/
 - news | MacRumors | 2026-12-14 | Apple Reportedly Plans Four AI Product Launches in Just a Few Months | https://www.macrumors.com/2026/12/14/apple-plans-four-ai-product-launches/
+- news | MacRumors | 2026-12-14 | Sony Holiday Sale Takes Up to 50% Off Headphones, TVs, and More | https://www.macrumors.com/2026/12/14/sony-holiday-sale/
+- news | MacRumors | 2026-12-14 | Apple Could Discontinue Mini-LED MacBook Pro Models in 2027 | https://www.macrumors.com/2026/12/14/apple-to-discontinue-mini-led-macbook-pro-in-2027/
+- news | MacRumors | 2026-12-14 | iOS 27.4 Likely to Expand Siri AI's Expressive Voice to Australian English | https://www.macrumors.com/2026/12/14/ios-27-4-siri-ai-expressive-voice-australian/
+- news | MacRumors | 2026-12-14 | Verizon Now Supports iPhone Handoff for $10 a Month | https://www.macrumors.com/2026/12/14/verizon-iphone-handoff/
+- news | MacRumors | 2026-12-14 | Apple Releases visionOS 27.3 | https://www.macrumors.com/2026/12/14/apple-releases-visionos-27-3/
+- news | MacRumors | 2026-12-14 | Apple Releases tvOS 27.3 | https://www.macrumors.com/2026/12/14/apple-releases-tvos-27-3/
+- news | MacRumors | 2026-12-14 | Apple Releases watchOS 27.3 | https://www.macrumors.com/2026/12/14/apple-releases-watchos-27-3/
+- news | MacRumors | 2026-12-14 | Apple Releases HomePod Software 27.3 With Siri AI for HomePod Mini 2 | https://www.macrumors.com/2026/12/14/homepod-27-3-software-siri-ai/
+- news | MacRumors | 2026-12-14 | iOS 27.3 is Out With a New Health App and Siri AI Usage Limits | https://www.macrumors.com/2026/12/14/apple-releases-ios-27-3/
+- news | MacRumors | 2026-12-14 | Apple Releases macOS Golden Gate 27.3 With Live Activities, Safari Vertical Tabs, AI Privacy Controls and More | https://www.macrumors.com/2026/12/14/apple-releases-macos-27-3/
+- news | MacRumors | 2026-12-14 | Apple Watch's Siri Recap and Live Rewind Delayed After Privacy Backlash | https://www.macrumors.com/2026/12/14/apple-watch-siri-recap-delayed/
+- news | MacRumors | 2026-12-14 | Apple Says More Than 500,000 Apps Now Optimized for iPhone Duo | https://www.macrumors.com/2026/12/14/500k-apps-optimized-iphone-duo/
+- news | MacRumors | 2026-12-14 | Apple Shares 10 Things to Try With Siri AI in iOS 27.3 | https://www.macrumors.com/2026/12/14/apple-siri-ai-10-suggestions/
+- news | MacRumors | 2026-12-14 | Type Up to 200 Words Per Minute With the Nintype 2 Keyboard for iOS | https://www.macrumors.com/2026/12/14/nintype-2-keyboard-app/
+- blog | Mr. Macintosh | 2026-12-14 | macOS Golden Gate 27.3 Update! Everything you need to know. | https://mrmacintosh.com/macos-golden-gate-27-3-update-everything-you-need-to-know/
 - news | PC Watch | 2026-12-14 | Google、Gemini内蔵スマートグラスを販売開始。米国と韓国から | https://pc.watch.impress.co.jp/docs/news/2164712.html
 - blog | The Eclectic Light Company | 2026-12-14 | Hero or hooligan: Alexander the Great 1 | https://eclecticlight.co/2026/12/14/hero-or-hooligan-alexander-the-great-1/
+- blog | The Eclectic Light Company | 2026-12-14 | Apple has just released updates to macOS Golden Gate 27.3, Tahoe 26.7.4 & Sequoia 15.8.4 | https://eclecticlight.co/2026/12/14/apple-has-just-released-updates-to-macos-golden-gate-27-3-tahoe-26-7-4-sequoia-15-8-4/
 - news | Tom's Hardware | 2026-12-14 | Open-source project splits one GeForce RTX 3090 between four virtual machines without Nvidia’s vGPU license | https://www.tomshardware.com/pc-components/gpus/open-source-project-splits-one-geforce-rtx-3090-between-four-virtual-machines-without-nvidias-vgpu-license-developers-tests-show-near-passthrough-cuda-speed-but-a-third-less-opengl-performance
 - news | Tom's Hardware | 2026-12-14 | Save $100 on Bambu Lab's award-winning P2S 3D printer and AMS 2 Pro multicolor combo at Best Buy — now just $649 | https://www.tomshardware.com/3d-printing/save-usd100-on-bambu-labs-award-winning-p2s-3d-printer-and-ams-2-pro-multicolor-combo-at-best-buy-now-just-usd649
 - news | Tom's Hardware | 2026-12-14 | Solidigm packs 2.5 Tb into 240-layer PLC 3D NAND for hyperscale SSDs | https://www.tomshardware.com/pc-components/storage/solidigm-packs-2-5-tb-into-240-layer-plc-3d-nand-for-hyperscale-ssds-5-bit-per-cell-floating-gate-memory-targets-read-intensive-hyperscale-ssds
@@ -20,7 +36,12 @@
 - news | Tom's Hardware | 2026-12-14 | Sapphire Japan warns that AMD Radeon graphics card prices will get another hike soon | https://www.tomshardware.com/pc-components/gpus/sapphire-japan-warns-that-amd-radeon-graphics-card-prices-will-get-another-hike-soon-dont-wait-too-long-recommends-the-firms-social-media-team
 - news | Tom's Hardware | 2026-12-14 | Enthusiast builds open-source photogrammetry 3D scanner using Lego and an ESP32 | https://www.tomshardware.com/3d-printing/3d-scanning/enthusiast-builds-open-source-photogrammetry-3d-scanner-using-lego-and-an-esp32-microcontroller-handles-servo-motors-to-manipulate-subject-automatically-captures-images-on-smartphone-via-bluetooth
 - news | Tom's Hardware | 2026-12-14 | Wikipedia owner says hardware costs have tripled in one year, pushing $13 million | https://www.tomshardware.com/pc-components/wikipedia-owner-says-hardware-costs-have-tripled-in-one-year-pushing-usd13-million-ai-bots-and-scrapers-are-putting-a-big-strain-on-its-servers
+- news | Tom's Hardware | 2026-12-14 | TSMC targets 830x AI memory bandwidth leap by 2029 with 3D-stacked SRAM | https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2
+- news | Tom's Hardware | 2026-12-14 | Modder builds functioning PS2 emulator inside GTA 6's in-game console | https://www.tomshardware.com/video-games/console-gaming/modder-runs-a-ps2-emulator-inside-gta-6s-in-game-console-gta-vice-city-stories-is-among-the-games-you-can-play-on-jasons-tv
+- news | Tom's Hardware | 2026-12-14 | Bipartisan SAFE and TRACE bills target AI with strict developer liability | https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface
+- news | Tom's Hardware | 2026-12-14 | Intel Nova Lake CPUs unlock native DDR5-8000, but 32GB kits start at $710 | https://www.tomshardware.com/pc-components/cpus/intel-nova-lake-cpus-unlock-native-ddr5-8000-your-ram-could-cost-more-than-the-cpu
 - news | gHacks | 2026-12-14 | Cisco Will Switch Off OpenDNS in Belgium on December 17, After Cloudflare's 1.1.1.1 Exit | https://www.ghacks.net/2026/12/14/cisco-will-switch-off-opendns-in-belgium-on-december-17-after-cloudflares-1-1-1-1-exit/
 - news | gHacks | 2026-12-14 | Leaked Keys in Monitor Firmware Break HDMI Copy Protection: Researcher Decrypts 4K Netflix | https://www.ghacks.net/2026/12/14/leaked-keys-in-monitor-firmware-break-hdmi-copy-protection-researcher-decrypts-4k-netflix/
 - news | gHacks | 2026-12-14 | AI Boom Triples Wikipedia's Hardware Bill to $13 Million a Year | https://www.ghacks.net/2026/12/14/ai-boom-triples-wikipedias-hardware-bill-to-13-million-a-year/
+- news | gHacks | 2026-12-14 | Escape from Tarkov Is Down Indefinitely: Battlestate Promises Compensation for the Outage | https://www.ghacks.net/2026/12/14/escape-from-tarkov-is-down-indefinitely-battlestate-promises-compensation-for-the-outage/
 - news | 窓の杜 | 2026-12-14 | ノードによる複雑な配置が可能なVST3ホストツール「Rushcast Rack」v1.4.3 ほか【ダイジェストニュース】 | https://forest.watch.impress.co.jp/docs/digest/2164737.html

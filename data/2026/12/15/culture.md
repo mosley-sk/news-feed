@@ -1,4 +1,4 @@
-# culture — 2026-12-15 (Tokyo) — 33 items
+# culture — 2026-12-15 (Tokyo) — 61 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-14 | The 5 biggest GTA 6 moments of 2026 | https://mashable.com/entertainment/biggest-gta-6-moments-of-2026
@@ -22,6 +22,16 @@
 - news | Mashable | 2026-12-14 | All Things Mobile 2026 rewind: The most unforgettable mobile moments (video marathon) | https://mashable.com/tech/all-things-mobile-2026-rewind-unforgettable-mobile-moments
 - news | Mashable | 2026-12-14 | The Pokémon TCG Delta Reign Booster Display Box is under $190 at Amazon | https://mashable.com/life/dec-14-pokemon-tcg-delta-reign-booster-display-box-deal
 - news | Mashable | 2026-12-14 | Burger King is giving away 100,000 Snoopy beanies for free: How to claim today | https://mashable.com/life/burger-king-free-snoopy-beanie-giveaway-how-to-claim
+- news | Mashable | 2026-12-14 | 30 Rocks Tracy Morgan and Jane Krakowski reunite in The Fall and Rise of Reggie Dinkins clip | https://mashable.com/entertainment/the-fall-and-rise-of-reggie-dinkins-clip-tracy-morgan-jane-krakowski
+- news | Mashable | 2026-12-14 | Both Amazon and Walmart have the Nintendo Switch 2 Sports Resort bundle on sale for $499 | https://mashable.com/tech/dec-14-nintendo-switch-2-sports-resort-bundle-deal
+- news | Mashable | 2026-12-14 | Kai Cenats Avengers: Doomsday livestream draws backlash. Heres what happened. | https://mashable.com/life/kai-cenat-avengers-doomsday-livestream-backlash-what-happened
+- news | Mashable | 2026-12-14 | Project Vellum was Metas plan to buy and destroy 20 million books, report says | https://mashable.com/tech/meta-project-vellum-book-buying-scanning-destruction
+- news | Mashable | 2026-12-14 | Attention, readers: The Kobo Clara Colour is on sale at Amazon, and itll arrive before Christmas | https://mashable.com/tech/dec-14-kobo-clara-colour-deal
+- news | Mashable | 2026-12-14 | Revealed: Jamie Dornan as Aragorn in The Lord of the Rings: The Hunt for Gollum teaser | https://mashable.com/entertainment/the-lord-of-the-rings-the-hunt-for-gollum-teaser
+- news | Mashable | 2026-12-14 | Tetris and Pong could slow down AI cyberattacks, researchers say | https://mashable.com/tech/tetris-pong-classic-video-games-can-slow-down-ai-cyberattacks-research
+- news | Mashable | 2026-12-14 | How to watch the Avengers: Doomsday world premiere red carpet | https://mashable.com/entertainment/avengers-doomsday-premiere-red-carpet-how-to-watch
+- news | Mashable | 2026-12-14 | No more, please: Wrapped culture is out of control | https://mashable.com/life/wrapped-end-of-year-roundups-are-out-of-control
+- news | Mashable | 2026-12-14 | Trump Media is merging with a nuclear fusion company. Yes, you read that correctly. | https://mashable.com/tech/trump-media-tae-nuclear-fusion-merger
 - news | Polygon | 2026-12-14 | Path of Exile 2 Sees Nearly a Million Players Online After 1.0 Launch | https://www.polygon.com/path-of-exile-2-steam-players-launch/
 - news | Polygon | 2026-12-14 | The Star Wars: KOTOR Remake Is Being Designed ‘The Way BioWare Thought 20 Years Ago’ | https://www.polygon.com/star-wars-kotor-remake-bioware-interview/
 - news | Polygon | 2026-12-14 | Star Wars: KOTOR Remake ‘Adding a Little Bit’ That Fans Have Been ‘Speculating’ Over for Years | https://www.polygon.com/star-wars-kotor-remake-interview/
@@ -31,6 +41,24 @@
 - news | Polygon | 2026-12-14 | Saros' Rahul Kohli May Quit Video Games: 'The Audience Already Has Knives Out' | https://www.polygon.com/saros-rahul-kohli-done-with-video-games-troy-baker-conversation/
 - news | Polygon | 2026-12-14 | Marvel Boss Officially Confirms One Fan-Favorite Hero Is Missing From Avengers: Doomsday | https://www.polygon.com/avengers-doomsday-secret-wars-miles-morals-appearance/
 - news | Polygon | 2026-12-14 | Fortnite Officially Reveals Avengers Doomsday Event and Skins | https://www.polygon.com/fortnite-avengers-doomsday-collab-reveal/
+- news | Polygon | 2026-12-14 | Amid Half-Life 3 Rumors, Valve Officially Brings Back a Half-Life 2 Release | https://www.polygon.com/valve-half-life-2-raising-the-bar-book-half-life-3-news/
+- news | Polygon | 2026-12-14 | How to use the Shark Fin and complete the "Tribal Medicine" quest in Path of Exile 2 | https://www.polygon.com/path-of-exile-2-shark-fin-how-to-use-tribal-medicine-poe2-act-4/
+- news | Polygon | 2026-12-14 | Silksong: Sea of Sorrows Misses What Made Hollow Knight: Silksong So Great | https://www.polygon.com/silksongs-sea-of-sorrow-dlc-impressions/
+- news | Polygon | 2026-12-14 | Is Percy Jackson Season 4 Officially Happening? The Latest on Disney’s Renewal | https://www.polygon.com/disney-percy-jackson-season-4-renewal-news-updates/
+- news | Polygon | 2026-12-14 | How to ascend in Path of Exile 2 | https://www.polygon.com/path-exile-2-guide/493071/ascend-trial-sekhemas-poe2-ascendancy-points/
+- news | Polygon | 2026-12-14 | GTA 6’s Mandy on Becoming the Internet’s Favorite Ex-Girlfriend: ‘I Can Relate’ | https://www.polygon.com/gta-6-mandy-lexie-shoaibi-interview/
+- news | Polygon | 2026-12-14 | 27 Years Ago, Buffy the Vampire Slayer Took Its Biggest Risk and Made Its Scariest Episode | https://www.polygon.com/buffy-vampire-slayer-hush-retrospective/
+- news | Polygon | 2026-12-14 | Every Lord of the Rings: Hunt for Gollum Cast Member Officially Announced So Far | https://www.polygon.com/lotr-hunt-for-gollum-cast-anya-taylor-joy-kate-winslet-aragorn/
+- news | Polygon | 2026-12-14 | Magic's Avengers: Doomsday Secret Lair Reprints an Infamous $34 Card with Perfect Art | https://www.polygon.com/magic-the-gathering-new-marvel-dr-doom-secret-lair-drop/
+- news | Polygon | 2026-12-14 | Nintendo Is Officially Cracking Down on Switch eShop Slop in 2027 | https://www.polygon.com/nintendo-switch-eshop-content-guidelines-copycat-slop/
 - news | Rolling Stone | 2026-12-14 | ‘Cuba Is Next’: The Blacked Out and Hungry Island in Free Fall | https://www.rollingstone.com/politics/politics-features/cuba-free-fall-trump-1235673577/
 - news | Rolling Stone | 2026-12-14 | David Bowie to Receive U.N.’s Inaugural Global Limelight Award | https://www.rollingstone.com/music/music-news/david-bowie-receive-un-inaugural-global-limelight-award-1235674760/
 - news | Rolling Stone | 2026-12-14 | Christopher Nolan: ‘Movies Are Too Important to Me to Half-Ass It’ | https://www.rollingstone.com/tv-movies/tv-movie-features/christopher-nolan-the-odyssey-interview-1235673968/
+- news | Rolling Stone | 2026-12-14 | The Best TV Performances of 2026 | https://www.rollingstone.com/tv-movies/tv-movie-lists/best-tv-performances-of-2026-1235663643/
+- news | Rolling Stone | 2026-12-14 | Frankie Valli Hospitalized, Expected to Be Discharged Soon | https://www.rollingstone.com/music/music-features/frankie-valli-hospitalized-december-2026-1235675544/
+- news | Rolling Stone | 2026-12-14 | Rosalía ‘Lux’ Concert Film to Premiere on Amazon Prime | https://www.rollingstone.com/music/music-news/rosalia-lux-concert-film-amazon-prime-1235675575/
+- news | Rolling Stone | 2026-12-14 | Arizona Songwriter Drew Cooper Is Proving Red Dirt Music Isn’t Defined by a Map | https://www.rollingstone.com/music/music-features/drew-cooper-interview-sadder-songs-than-you-had-hoped-for-1235675558/
+- news | Rolling Stone | 2026-12-14 | Phoebe Bridgers Postpones Acoustic U.K. Shows: ‘I’ve Never Been Sicker in My Life’ | https://www.rollingstone.com/music/music-news/phoebe-bridgers-postpones-acoustic-uk-show-infection-1235675667/
+- news | Rolling Stone | 2026-12-14 | Andy Serkis Admires His Precious in ‘The Lord of the Rings: The Hunt for Gollum’ Teaser Trailer | https://www.rollingstone.com/tv-movies/tv-movie-news/the-lord-of-the-rings-the-hunt-for-gollum-teaser-trailer-1235675697/
+- news | Rolling Stone | 2026-12-14 | Have We Finally Seen the End of Club Chalamet? | https://www.rollingstone.com/culture/culture-news/club-chalamet-retirement-fandom-connor-storrie-redux-1235675708/
+- news | Rolling Stone | 2026-12-14 | Sheryl Crow, Lyle Lovett, Chris Isaak to Make Opry Debuts at Special ‘ACL’ Crossover | https://www.rollingstone.com/music/music-country/sheryl-crow-lyle-lovett-acl-on-tour-grand-ole-opry-1235675732/

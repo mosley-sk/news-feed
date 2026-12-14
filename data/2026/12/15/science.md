@@ -1,4 +1,4 @@
-# science — 2026-12-15 (Tokyo) — 41 items
+# science — 2026-12-15 (Tokyo) — 85 items
 # kind | source | published | title | link
 
 - journal | Nature | 2026-12-14 | Author Correction: Mitochondrial origins of the pressure to sleep | https://www.nature.com/articles/s41586-026-11527-y
@@ -7,15 +7,28 @@
 - journal | Nature | 2026-12-14 | Eat, shoot or leave: how should we handle invasive species? | https://www.nature.com/articles/d41586-026-04037-4
 - journal | Nature | 2026-12-14 | ‘Unplug’ — the best way to resist the rise of the artificial state | https://www.nature.com/articles/d41586-026-04038-3
 - journal | Nature | 2026-12-14 | Beyond Marie Skłodowska-Curie: women in science need more than one role model | https://www.nature.com/articles/d41586-026-03458-5
+- journal | Nature | 2026-12-14 | Retraction Note: Release of a ubiquitin brake activates OsCERK1-triggered immunity in rice | https://www.nature.com/articles/s41586-026-11517-0
+- journal | Nature | 2026-12-14 | Is mathematics solved? How AI took over a field in four years | https://www.nature.com/articles/d41586-026-04090-z
+- journal | Nature | 2026-12-14 | ‘Alien genius’: OpenAI’s latest maths claims stun researchers | https://www.nature.com/articles/d41586-026-04079-8
+- journal | Nature | 2026-12-14 | Measles must be eradicated globally — country-wide eliminations are too fragile | https://www.nature.com/articles/d41586-026-04033-8
 - journal | Nature Communications | 2026-12-14 | Emergent directedness in social contagion | https://www.nature.com/articles/s41467-026-79967-8
 - journal | Nature Communications | 2026-12-14 | Integrative multi-omics identifies gut microbiome and branched-chain amino acid associations with menstrual irregularity in Asian women | https://www.nature.com/articles/s41467-026-80036-3
 - journal | Nature Communications | 2026-12-14 | Protonic thermoelectric effect of superionic H 2 O and magnetic field generation in Uranus and Neptune | https://www.nature.com/articles/s41467-026-80712-4
 - journal | Nature Communications | 2026-12-14 | Local order preservation in speckle evolution of moving objects | https://www.nature.com/articles/s41467-026-79993-6
+- journal | Nature Communications | 2026-12-14 | Author Correction: Nitrate reduction to ammonia catalyzed by GaN/Si photoelectrodes with metal clusters | https://www.nature.com/articles/s41467-026-80606-5
+- journal | Nature Communications | 2026-12-14 | Author Correction: A second yearly booster dose of the VLA15 Lyme borreliosis vaccine candidate in healthy individuals | https://www.nature.com/articles/s41467-026-81058-7
+- journal | Nature Communications | 2026-12-14 | Author Correction: Confined-hydrogel fluidic memristor crossbar array for neuromorphic computing | https://www.nature.com/articles/s41467-026-81059-6
+- journal | Nature Communications | 2026-12-14 | A multifunctional integrated conical nanomotor platform based on metal-phenolic networks for plant disease management | https://www.nature.com/articles/s41467-026-80057-y
 - news | New Scientist | 2026-12-14 | What the maths problems AI can’t solve reveal about the limits of knowledge | https://www.newscientist.com/article/2600823-what-the-maths-problems-ai-cant-solve-reveal-about-the-limits-of-knowledge/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-14 | Australia’s week of cyber chaos is a taste of things to come | https://www.newscientist.com/article/2604188-australias-week-of-cyber-chaos-is-a-taste-of-things-to-come/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-14 | Kim Stanley Robinson imagines Antarctica in 2033 | https://www.newscientist.com/article/2601200-kim-stanley-robinson-imagines-antarctica-in-2033/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-14 | Kim Stanley Robinson on Antarctica’s crucial role this century | https://www.newscientist.com/article/2600325-kim-stanley-robinson-on-antarcticas-crucial-role-this-century/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-14 | In the lost world of Zealandia, dinosaurs thrived long after the asteroid impact | https://www.newscientist.com/article/2593174-in-the-lost-world-of-zealandia-dinosaurs-thrived-long-after-the-asteroid-impact/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-14 | OpenAI reveals mathematical proof that was thought to be decades away | https://www.newscientist.com/article/2604305-openai-reveals-mathematical-proof-that-was-thought-to-be-decades-away/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-14 | 13 fiendishly difficult scientific riddles to test your mind | https://www.newscientist.com/article/2589328-13-fiendishly-difficult-scientific-riddles-to-test-your-mind/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-14 | Iron deficiency affects nearly half of women of reproductive age in the US | https://www.newscientist.com/article/2604460-iron-deficiency-affects-nearly-half-of-women-of-reproductive-age-in-the-us/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-14 | Will new incentives finally force oil and gas producers to plug methane leaks? | https://www.newscientist.com/article/2604536-will-new-incentives-finally-force-oil-and-gas-producers-to-plug-methane-leaks/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-14 | Ancient predator with tiny arms tears up the rules of dinosaur evolution | https://www.newscientist.com/article/2604190-ancient-predator-with-tiny-arms-tears-up-the-rules-of-dinosaur-evolution/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | Phys.org | 2026-12-14 | AI vs. AI detector: Pangram 'scandals' roil internet | https://phys.org/news/2026-12-ai-detector-pangram-scandals-roil.html
 - news | Phys.org | 2026-12-14 | Study highlights importance of relationships and tribal sovereignty in evaluating genetic biocontrol | https://phys.org/news/2026-12-highlights-importance-relationships-tribal-sovereignty.html
 - news | Phys.org | 2026-12-14 | Researchers reveal structural diversity in an iron–sulfur cluster assembly protein | https://phys.org/news/2026-12-reveal-diversity-ironsulfur-cluster-protein.html
@@ -34,7 +47,38 @@
 - news | Phys.org | 2026-12-14 | From rom-coms to psychological thrillers, movie choices reflect personality traits | https://phys.org/news/2026-12-rom-coms-psychological-thrillers-movie.html
 - news | Phys.org | 2026-12-14 | Making faces: How vitamin A signaling guides facial development | https://phys.org/news/2026-12-vitamin-facial.html
 - news | Phys.org | 2026-12-14 | Why Christmas vegetables need new genes | https://phys.org/news/2026-12-christmas-vegetables-genes.html
+- news | Phys.org | 2026-12-14 | Cobalt atoms uncover new evidence for loop currents in a quantum metal | https://phys.org/news/2026-12-cobalt-atoms-uncover-evidence-loop.html
+- news | Phys.org | 2026-12-14 | Selenium-based method offers a simpler way to modify complex molecules for drug research | https://phys.org/news/2026-12-selenium-based-method-simpler-complex.html
+- news | Phys.org | 2026-12-14 | Stretchable injectable gel could one day offer a less invasive method of cartilage repair | https://phys.org/news/2026-12-stretchable-gel-day-invasive-method.html
+- news | Phys.org | 2026-12-14 | A bird in the hand: GPS technology helps determine cause of raptor deaths | https://phys.org/news/2026-12-bird-gps-technology-raptor-deaths.html
+- news | Phys.org | 2026-12-14 | Plant cells immunize each other with mobile fragments of viral RNA | https://phys.org/news/2026-12-cells-immunize-mobile-fragments-viral.html
+- news | Phys.org | 2026-12-14 | Feed additive can help chickens make better use of feed during heat stress, study finds | https://phys.org/news/2026-12-additive-chickens-stress.html
+- news | Phys.org | 2026-12-14 | Rethinking rotaxane formation: A non-threaded state can control molecular machine yields | https://phys.org/news/2026-12-rethinking-rotaxane-formation-threaded-state.html
+- news | Phys.org | 2026-12-14 | The Gordie Howe International Bridge is reshaping the flow of trade and travel between the US and Canada | https://phys.org/news/2026-12-gordie-howe-international-bridge-reshaping.html
+- news | Phys.org | 2026-12-14 | Bats hold mysterious late-night 'raves' in Mammoth Cave | https://phys.org/news/2026-12-mysterious-late-night-raves-mammoth.html
+- news | Phys.org | 2026-12-14 | Rewilding pumas could boost Patagonia's carbon capture | https://phys.org/news/2026-12-rewilding-pumas-boost-patagonia-carbon.html
+- news | Phys.org | 2026-12-14 | Could a spacecraft surf its own gravitational waves? | https://phys.org/news/2026-12-spacecraft-surf-gravitational.html
+- news | Phys.org | 2026-12-14 | Super El Niño may double the chance of La Niña the following year, raising US Atlantic hurricane risk | https://phys.org/news/2026-12-super-el-nio-chance-la.html
+- news | Phys.org | 2026-12-14 | Mediterranean's strongest storms may be easier to predict | https://phys.org/news/2026-12-mediterranean-strongest-storms-easier.html
+- news | Phys.org | 2026-12-14 | Bennu sample reveals life's phosphorus chemistry, answering a question pursued for nearly 30 years | https://phys.org/news/2026-12-bennu-sample-reveals-life-phosphorus.html
+- news | Phys.org | 2026-12-14 | Forecasting markets? Study cautions against letting AI outsmart itself | https://phys.org/news/2026-12-cautions-ai-outsmart.html
+- news | Phys.org | 2026-12-14 | Q&A: When the holidays aren't happy for every child—how family conflict can affect mental health | https://phys.org/news/2026-12-qa-holidays-happy-child-family.html
+- news | Phys.org | 2026-12-14 | New experiment challenges 125-year-old theory of how light reflects off metals | https://phys.org/news/2026-12-year-theory-metals.html
+- news | Phys.org | 2026-12-14 | How a math shortcut turns a cylinder into a wing shape and predicts lift | https://phys.org/news/2026-12-math-shortcut-cylinder-wing.html
+- news | Phys.org | 2026-12-14 | Unusual sideways motion seen in magnetic materials emerges in flowing liquid crystals | https://phys.org/news/2026-12-unusual-sideways-motion-magnetic-materials.html
+- news | Phys.org | 2026-12-14 | Rare UV images reveal a new lightning behavior | https://phys.org/news/2026-12-rare-uv-images-reveal-lightning.html
+- news | Phys.org | 2026-12-14 | Classified aerial photographs help researchers in climate study | https://phys.org/news/2026-12-aerial-climate.html
+- news | Phys.org | 2026-12-14 | Old bottles, new plastic: PET recycling also yields hydrogen | https://phys.org/news/2026-12-bottles-plastic-pet-recycling-yields.html
+- news | Phys.org | 2026-12-14 | Dimorphos asteroid casts shade on its Didymos parent | https://phys.org/news/2026-12-dimorphos-asteroid-didymos-parent.html
+- news | Phys.org | 2026-12-14 | New dinosaur discovery shows bird relatives evolved along different paths | https://phys.org/news/2026-12-dinosaur-discovery-bird-evolved-paths.html
+- news | Phys.org | 2026-12-14 | TAI-seq reveals factors shaping peripheral T-cell clonal selection during infection | https://phys.org/news/2026-12-tai-seq-reveals-factors-peripheral.html
+- news | Phys.org | 2026-12-14 | More than a modern trend, seasonal eating might be part of our evolution | https://phys.org/news/2026-12-modern-trend-seasonal-evolution.html
+- news | Phys.org | 2026-12-14 | Topological vortices in bulk piezoelectric crystals created for the first time | https://phys.org/news/2026-12-topological-vortices-bulk-piezoelectric-crystals.html
+- news | Phys.org | 2026-12-14 | The UK land use paradox: Demanding more could mean achieving less for climate, nature and food | https://phys.org/news/2026-12-uk-paradox-demanding-climate-nature.html
+- news | Phys.org | 2026-12-14 | How do jellyfish, mosquitoes and hummingbirds taste food? | https://phys.org/news/2026-12-jellyfish-mosquitoes-hummingbirds-food.html
+- news | Phys.org | 2026-12-14 | Slime mold rhythms offer clues to how it tackles complex problems without a nervous system | https://phys.org/news/2026-12-slime-mold-rhythms-clues-tackles.html
 - news | Quanta Magazine | 2026-12-14 | A Protein-Folding Expert Would Like a Word With Mathematicians | https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/
+- news | Science (news) | 2026-12-14 | First all-white adult panda spotted in wild | https://www.science.org/content/article/first-all-white-adult-panda-spotted-wild
 - news | ScienceDaily top science | 2026-12-14 | Widely used osteoarthritis drug just failed its biggest clinical test yet | https://www.sciencedaily.com/releases/2026/12/261212075400.htm
 - news | ScienceDaily top science | 2026-12-14 | Scientists uncover a surprising reason why some children struggle with math | https://www.sciencedaily.com/releases/2026/12/261210215159.htm
 - news | ScienceDaily top science | 2026-12-14 | Diamonds aren’t forever at eight times the speed of sound | https://www.sciencedaily.com/releases/2026/12/261213035434.htm

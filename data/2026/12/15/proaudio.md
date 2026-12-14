@@ -1,12 +1,28 @@
-# proaudio — 2026-12-15 (Tokyo) — 9 items
+# proaudio — 2026-12-15 (Tokyo) — 25 items
 # kind | source | published | title | link
 
 - news | AV Watch | 2026-12-14 | 【AV Watchアクセスランキング】プレステポータル触った、スピルバーグ最新作配信開始、ローランドのステッカー('26年12月7日～13日) | https://av.watch.impress.co.jp/docs/rank/best/2164680.html
+- news | AV Watch | 2026-12-14 | ローム、小型DACに混載ワイヤーボンディングなど最上位の技術凝縮。「BD34353MWV」を聴いた | https://av.watch.impress.co.jp/docs/topic/2164342.html
+- news | FOH | 2026-12-14 | The Weeknd’s World Tour Included L-Acoustics L1 and Source Intelligence | https://fohonline.com/featured/the-weeknds-world-tour-included-l-acoustics-l1-and-source-intelligence/
+- news | FOH | 2026-12-14 | Hi-Tech Audio Video LLP Delivers 50+ Outline Units to Grover Audio Visual in India | https://fohonline.com/newsroom/international-news/hi-tech-audio-video-llp-delivers-50-outline-units-to-grover-audio-visual-in-india/
+- news | FOH | 2026-12-14 | German Unity Day Celebration Includes Coda Audio | https://fohonline.com/newsroom/international-news/german-unity-day-celebration-includes-coda-audio/
+- news | FOH | 2026-12-14 | Estate al Castello Festival in Milan Relies on JBL System | https://fohonline.com/newsroom/international-news/estate-al-castello-festival-in-milan-relies-on-jbl-system/
+- news | FOH | 2026-12-14 | MusiCares Expands Resilience on the Road Initiative | https://fohonline.com/newsroom/news/musicares-expands-resilience-on-the-road-with-industry-leading-advisory-group-and-year-round-support-for-touring-professionals/
+- news | Mix via Google News | 2011-11-22 | Mixonline - Mixonline | https://news.google.com/rss/articles/CBMiP0FVX3lxTFBmb3M3SklUQVFoTW53dF8wc2tabHQzd1E1R0lDTDF0MEpzR080QkZZRmYxWDh1ZFFxdE11UmIxdw?oc=5
+- news | Mix via Google News | 2026-11-23 | Miami Studio Expands Monitoring Options - Mixonline | https://news.google.com/rss/articles/CBMijwFBVV95cUxQUEotOE11Z0h0anpHdU5sV28wSHBpSU1kbDRWZ1NmeVdKTV9TS2x3aG9kSldtQ3JNN1lYR0d4LU5xeEdyQ1JKN0NyWUY3ekZMSlBIQWpIV2VKVXlCMVlSd0RFUlFOUXJxYV8zVXBydTNjTWJhT3VRdmstWnNULWtyWXNYOVAyMDhIODJKWnVFNA?oc=5
 - news | Mix via Google News | 2026-12-08 | Alejandro Iñárritu - Mixonline | https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WMUJLNXpCTlk0ZmlST1h6UjY3eWpYUUdYbFdONmNPUlFKX3UzTE45aTdZMEY1RDZOaExZNlMwSC1oVnFqUUVCRkVObVo3N2MyUklYSXJHQzgxSGFo?oc=5
 - news | Mix via Google News | 2026-12-09 | Royer Labs Acquires Mojave Audio - Mixonline | https://news.google.com/rss/articles/CBMidkFVX3lxTE5FTXlPU05uMTBwUTF2RXBabjlWSGVOQlJsSVlwMjdBb09fV2o3cF9VYWZ2Rm5jT3JZcnBwMkJmSWh5MDQ1YzhCYlI0QU5NcV9kLUJhendmN0MwRjlFd3dGWE92TU13UVNibTFPYlF5NXM0ZlpXTFE?oc=5
 - news | Mix via Google News | 2026-12-10 | Tony Winner Updates Both His Studios - Mixonline | https://news.google.com/rss/articles/CBMifEFVX3lxTE5GZDVzbFdiMFU0M2FnY3hsZm52WkdYaGw3ZWdzSHhWSUpkME02eEZGdnNUUXpFaXR2SUE3MlVqUTlzY0dCZ0puUXdkUFpBSGxxcTRzOHBsSHVqaktwMldWUkItT2dkSTBmbzF1Q2I5czVZR09ZZ3N0b3U1eVU?oc=5
 - news | Production Expert | 2026-12-14 | Level Mirror Level-Matches Before And After Any Plugin Chain, Free Until 10 January | https://www.production-expert.com/production-expert-1/level-mirror-level-matches-before-and-after-any-plugin-chain-free-until-10-january
+- news | Production Expert | 2026-12-14 | Dreamtonics Adds 4 New Solo Strings To Instrument X With Orchestral Strings Collection 2 | https://www.production-expert.com/production-expert-1/dreamtonics-adds-4-new-solo-strings-to-instrument-x-with-orchestral-strings-collection-2
+- news | Production Expert | 2026-12-14 | Sound Radix POWAIR 2 Review - Delta Duck, Mastering Grade Limiter, And More | https://www.production-expert.com/production-expert-1/sound-radix-powair-2-review-delta-duck-mastering-grade-limiter-and-more
 - news | Sound On Sound | 2026-12-14 | PSPaudioware reintroduce PSP N20 | https://www.soundonsound.com/news/pspaudioware-reintroduce-psp-n20
+- news | Sound On Sound | 2026-12-14 | Orchestral Tools announce Eclectic DAW & Berlin Contextual Orchestra | https://www.soundonsound.com/news/orchestral-tools-announce-eclectic-daw-berlin-contextual-orchestra
 - news | Synthtopia | 2026-12-14 | Strange Eight Adds A Mixing Desk To Elektron Digitakt & Digitone | https://www.synthtopia.com/content/2026/12/14/strange-eight-adds-a-mixing-desk-to-elektron-digitakt-digitone/
 - news | Synthtopia | 2026-12-14 | CRUX Combines Six Synthesis Engines, Multisampling & Deep Modulation In iOS Synth | https://www.synthtopia.com/content/2026/12/14/crux-combines-six-synthesis-engines-multisampling-deep-modulation-in-ios-synth/
 - news | Synthtopia | 2026-12-14 | AudioThing Introduces Patchyard Modular Instrument And Effects Rack | https://www.synthtopia.com/content/2026/12/14/audiothing-introduces-patchyard-modular-instrument-and-effects-rack/
+- news | Synthtopia | 2026-12-14 | Drizzlet Hygrostat Lets You Customize Beads Firmware Controls | https://www.synthtopia.com/content/2026/12/14/drizzlet-hygrostat-lets-you-customize-beads-firmware-controls/
+- news | Synthtopia | 2026-12-14 | ChimeBrain Models Wind Chimes In Real Time, Without Samples | https://www.synthtopia.com/content/2026/12/14/chimebrain-models-wind-chimes-in-real-time-without-samples/
+- news | Synthtopia | 2026-12-14 | Free Mac App, VoiceCanvas, Turns Humming Into Editable MIDI | https://www.synthtopia.com/content/2026/12/14/free-mac-app-voicecanvas-turns-humming-into-editable-midi/
+- news | Synthtopia | 2026-12-14 | Cardenza Is A Card-Sized Open-Source Synthesizer And Groovebox | https://www.synthtopia.com/content/2026/12/14/cardenza-is-a-card-sized-open-source-synthesizer-and-groovebox/
+- news | Synthtopia | 2026-12-14 | Atoma Is A New Modular Spatial Workstation & Plugin Suite For Mac & Windows | https://www.synthtopia.com/content/2026/12/14/atoma-is-a-new-modular-spatial-workstation-plugin-suite-for-mac-windows/

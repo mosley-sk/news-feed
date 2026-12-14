@@ -1,4 +1,4 @@
-# music — 2026-12-15 (Tokyo) — 44 items
+# music — 2026-12-15 (Tokyo) — 48 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-14 | Bogren Digital adds a FREE edition of Eloy Drums with two playable kits | https://bedroomproducersblog.com/2026/12/14/bogren-digital-eloy-drums-free/
@@ -43,5 +43,9 @@
 - news | Rekkerd | 2026-12-14 | Save 60% on Nana monosynth and Clip Joint clipper by Fat Berry DSP | https://rekkerd.org/nana-monosynth-and-clip-joint-clipper-by-fat-berry-dsp-on-sale/
 - news | Rekkerd | 2026-12-14 | Filipe Leitão releases Unstable Cello instrument for Kontakt Player | https://rekkerd.org/filipe-leitao-releases-unstable-cello-instrument-for-kontakt-player/
 - news | Rekkerd | 2026-12-14 | Goodhertz Advent Sale: Save 35% on Lossy, Vulf Compressor, and Tupe Wow | https://rekkerd.org/goodhertz-sale-audio-plugins/
+- news | Rekkerd | 2026-12-14 | Wavefunction grain-table bass synthesizer by The Tone Foundry | https://rekkerd.org/wavefunction-grain-table-bass-synthesizer-by-the-tone-foundry/
+- news | Rekkerd | 2026-12-14 | Save 80% on Voices of Opera vocal instrument by EastWest | https://rekkerd.org/eastwest-voices-of-opera-vocal-instrument-on-sale/
+- news | Rekkerd | 2026-12-14 | Soundpaint releases Strum Harp virtual instrument | https://rekkerd.org/soundpaint-releases-strum-harp-virtual-instrument/
 - news | Synth Anatomy | 2026-12-14 | Supercritical Redshift 6: desktop analog polysynth gets Delta Wave DCO engine in firmware 2.0 | https://synthanatomy.com/2026/12/supercritical-redshift-6-desktop-analog-poly-synth-with-demon-core-and-mpe.html
 - news | Synth Anatomy | 2026-12-14 | Roland Jupiter-08 review: Jupiter-8 in mini boutique format, but with drawbacks | https://synthanatomy.com/2026/12/roland-jupiter-08-review-jupiter-8-in-mini-boutique-format-but-with-drawbacks.html
+- news | Synth Anatomy | 2026-12-14 | AUM 1.5: Kymatica’s brilliant audio mixer app now supports MIDI clock receive | https://synthanatomy.com/2026/12/kymatica-aum-1-5-kymatica-s-brilliant-audio-mixer-now-supports-midi-clock-receive.html

@@ -1,4 +1,4 @@
-# world — 2026-12-15 (Tokyo) — 85 items
+# world — 2026-12-15 (Tokyo) — 94 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-14 | Iran’s supreme leader rejects top clerical rank amid power consolidation | https://www.aljazeera.com/news/2026/12/14/irans-supreme-leader-rejects-top-clerical-rank-amid-power-consolidation?traffic_source=rss
@@ -24,11 +24,14 @@
 - news | Al Jazeera | 2026-12-14 | Instagram, Facebook, WhatsApp restored after a widespread outage hit users | https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users?traffic_source=rss
 - news | Al Jazeera | 2026-12-14 | Antarctic Ice Marathon marks its 21st run | https://www.aljazeera.com/video/newsfeed/2026/12/14/antarctic-ice-marathon-marks-its-21st-run?traffic_source=rss
 - news | Al Jazeera | 2026-12-14 | Will the West’s ‘reset’ with Israel mean any change? | https://www.aljazeera.com/video/inside-story/2026/12/14/will-the-wests-reset-with-israel-mean-any-change?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Yemen coalition launches dozens of attacks on Houthis along Taiz front | https://www.aljazeera.com/news/2026/12/14/yemen-coalition-launches-dozens-of-attacks-on-houthis-along-taiz-front?traffic_source=rss
 - news | BBC World | 2026-12-14 | Russia confirms Christmas and New Year ceasefires in Ukraine | https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Japanese choose 'storm' as nation's word of the year | https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Teenager pleads not guilty to murder of chef in New York subway attack | https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | In the absence of answers, rumours swirl over deadly Serbian explosion | https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-14 | Satellite images reveal scale of Serbia blast damage | https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now' | https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-14 | Thousands dress up as Santa for annual Mexico City race | https://www.bbc.co.uk/news/videos/c5gm3rke4ywro?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-14 | How Germany's strict organ donation rules leave patients waiting | https://www.dw.com/en/how-germany-s-strict-organ-donation-rules-leave-patients-waiting/a-80210147?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-14 | India's young traders are betting on quick money, big risks | https://www.dw.com/en/india-s-young-traders-are-betting-on-quick-money-big-risks/a-80220044?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-14 | When dialogue takes courage: DW in Tanzania | https://www.dw.com/en/when-dialogue-takes-courage-dw-in-tanzania/a-80198269?maca=en-rss-en-world-4025-rdf
@@ -60,6 +63,8 @@
 - news | New York Times World | 2026-12-14 | Japan’s leader seeks to talk defense with Trump. | https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit/japans-leader-seeks-to-talk-defense-with-trump
 - news | New York Times World | 2026-12-14 | Japan’s Leader Seeks to Talk Defense With Trump | https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defense-with-trump.html
 - news | New York Times World | 2026-12-14 | Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died | https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html
+- news | New York Times World | 2026-12-14 | G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit | https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit
+- news | New York Times World | 2026-12-14 | Egypt’s Journalists on Trial | https://www.nytimes.com/2026/12/14/world/egypt-journalists-g20.html
 - news | The Guardian World | 2026-12-14 | AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20 | https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks
 - news | The Guardian World | 2026-12-14 | Manchester residents to be at heart of city’s discussions on reparatory justice | https://www.theguardian.com/news/2026/dec/14/manchester-residents-to-be-at-heart-of-citys-discussions-on-reparations
 - news | The Guardian World | 2026-12-14 | Half of UK’s restaurants and pubs cut or freeze Christmas menu prices to tempt customers | https://www.theguardian.com/business/2026/dec/14/half-of-uk-restaurants-and-pubs-cut-or-freeze-christmas-menu-prices-to-tempt-customers
@@ -82,6 +87,10 @@
 - news | The Guardian World | 2026-12-14 | Storks and kingfishers to feature on redesigned euro banknotes | https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes
 - news | The Guardian World | 2026-12-14 | Ex-Labour MP’s face ‘turned evil’ before allegedly groping colleague, court hears | https://www.theguardian.com/uk-news/2026/dec/14/ex-labour-mps-face-turned-evil-before-allegedly-groping-colleague-court-hears
 - news | The Guardian World | 2026-12-14 | South East Water shelves cash plan as investors balk at regulatory uncertainty | https://www.theguardian.com/business/2026/dec/14/south-east-water-shelves-cash-plan-as-investors-balk-at-regulatory-uncertainty
+- news | The Guardian World | 2026-12-14 | UK has new plans to defend UK and Nato from Russian attack, defence chief says | https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says
+- news | The Guardian World | 2026-12-14 | ‘She gave me the confidence to stand up and be strong’: Gisèle Pelicot and Joanne Young meet for first time | https://www.theguardian.com/society/2026/dec/14/gisele-pelicot-joanne-young-meet-first-time
+- news | The Guardian World | 2026-12-14 | Revered Indigenous leader Raoni Metuktire dies in Brazil | https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil
+- news | The Guardian World | 2026-12-14 | ‘It needs to end now’: Albanese joins chorus of G20 leaders demanding Putin stop Ukraine war | https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war
 - official | UN News | 2026-12-14 | Escalating violence in Sudan’s Blue Nile displaces thousands | https://news.un.org/feed/view/en/story/2026/12/1168997
 - official | UN News | 2026-12-14 | El Niño threatens more than 2 million children in Burundi | https://news.un.org/feed/view/en/story/2026/12/1168996
 - official | UN News | 2026-12-14 | Serbia: UN official calls for investigation after deadly blast | https://news.un.org/feed/view/en/story/2026/12/1168995
