@@ -1,4 +1,4 @@
-# music — 2026-12-15 (Tokyo) — 51 items
+# music — 2026-12-15 (Tokyo) — 66 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-14 | Bogren Digital adds a FREE edition of Eloy Drums with two playable kits | https://bedroomproducersblog.com/2026/12/14/bogren-digital-eloy-drums-free/
@@ -7,10 +7,20 @@
 - news | Gearnews | 2026-12-14 | Looking for the Right Cables? Let the Cable Guy Hook you Up! | https://www.gearnews.com/cable-guy-thomann/
 - news | Gearnews | 2026-12-14 | How to Use Outboard Gear for Beginners: Hardware Made Easy | https://www.gearnews.com/how-to-use-outboard-gear-for-beginners/
 - news | Gearnews | 2026-12-14 | Best Samplers, Grooveboxes and Drum Machines of 2026: Our Top 5 | https://www.gearnews.com/best-samplers-grooveboxes-drum-machines-2026/
+- news | Gearnews | 2026-12-14 | Supercritical Redshift 6: 2.0 Firmware Update Brings Delta Wave DCO Engine | https://www.gearnews.com/supercritical-redshift-6-from-modular-to-desktop/
+- news | KVR Audio effects news | 2026-12-14 | Rattle Can Collective updates NILS to v2.6.21 | https://www.kvraudio.com/news/rattle-can-collective-updates-nils-to-v2-6-21-70579?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70579
+- news | KVR Audio effects news | 2026-12-14 | Tonefield Audio ToneDraw $55.99 until December 18 | https://www.kvraudio.com/news/tonefield-audio-tonedraw-55-99-until-december-18-70582?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70582
+- news | KVR Audio effects news | 2026-12-14 | Tonefield Audio releases ToneDraw Vocal Effects Plugin for Windows and macOS | https://www.kvraudio.com/news/tonefield-audio-releases-tonedraw-vocal-effects-plugin-for-windows-and-macos-70580?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70580
+- news | KVR Audio instruments news | 2026-12-14 | MusicDevelopments Holiday Sale - 40% Off RapidComposer/Melodya/MIDI Mutator/Syne | https://www.kvraudio.com/news/musicdevelopments-holiday-sale---40-off-rapidcomposer-melodya-midi-mutator-syne-70578?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70578
+- news | KVR Audio instruments news | 2026-12-14 | DWP16 updates DWP-16 to v3.1.0 with AI agent control via MCP and interactive tutorials | https://www.kvraudio.com/news/dwp16-updates-dwp-16-to-v3-1-0-with-ai-agent-control-via-mcp-and-interactive-tutorials-70585?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70585
+- news | KVR Audio top stories | 2026-12-14 | MusicDevelopments updates Syne Modular Additive Synthesizer to v1.6 and announces Holiday Sale | https://www.kvraudio.com/news/musicdevelopments-updates-syne-modular-additive-synthesizer-to-v1-6-and-announces-holiday-sale-70575?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70575
 - news | KVR new plugins & apps | 2026-12-14 | MixFolio Audio RÄCKWERK | https://www.kvraudio.com/product/raeckwerk-by-mixfolio-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42280
 - news | KVR new plugins & apps | 2026-12-14 | Ghost Society Full Send Snare | https://www.kvraudio.com/product/full-send-snare-by-ghost-society?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42281
 - news | KVR new plugins & apps | 2026-12-14 | Isthmus Sound Collective JAZZCAT | https://www.kvraudio.com/product/jazzcat-by-isthmus-sound-collective?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42283
 - news | KVR new plugins & apps | 2026-12-14 | Isthmus Sound Collective BEAT HEADS | https://www.kvraudio.com/product/beat-heads-by-isthmus-sound-collective?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42284
+- news | KVR new plugins & apps | 2026-12-14 | fenrikos Quake | https://www.kvraudio.com/product/quake-by-fenrikos?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42285
+- news | KVR new plugins & apps | 2026-12-14 | fenrikos Lull | https://www.kvraudio.com/product/lull-by-fenrikos?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42286
+- news | KVR new plugins & apps | 2026-12-14 | fenrikos Sift | https://www.kvraudio.com/product/sift-by-fenrikos?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42287
 - news | KVR new plugins & apps | 2026-12-14 | Side Key System AXONE | https://www.kvraudio.com/product/axone-by-side-key-system?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42288
 - news | KVR new plugins & apps | 2026-12-14 | Bluezone Corporation Code 30 - Cinematic Samples | https://www.kvraudio.com/product/code-30---cinematic-samples-by-bluezone-corporation?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42289
 - news | KVR new plugins & apps | 2026-12-14 | Soundroll BONEDICE LITE | https://www.kvraudio.com/product/bonedice-lite-by-soundroll?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42290
@@ -21,6 +31,8 @@
 - news | KVR new plugins & apps | 2026-12-14 | M Media Audio Band Meeting | https://www.kvraudio.com/product/band-meeting-by-m-media-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42295
 - news | KVR new plugins & apps | 2026-12-14 | Divergent Audio Group Loot Atmos | https://www.kvraudio.com/product/loot-atmos-by-divergent-audio-group?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42296
 - news | KVR new plugins & apps | 2026-12-14 | BangerLoops Oldera — 50s/60s/70s Jukebox & Tube Sound Machine (VST3/AU, Mac & Win) + Live Browser Demo! | https://www.kvraudio.com/product/oldera-50s-60s-70s-jukebox-and-tube-sound-machine-vst3-au-mac-and-win-and-live-browser-demo-by-bangerloops?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42297
+- news | KVR new plugins & apps | 2026-12-14 | Dead Channel Audio Prism | https://www.kvraudio.com/product/prism-by-dead-channel-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42298
+- news | KVR new plugins & apps | 2026-12-14 | Dystopian Waves GENERATIVE MIDI SUITE | https://www.kvraudio.com/product/generative-midi-suite-by-dystopian-waves?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42299
 - news | MusicRadar | 2026-12-14 | Goyte sues Doechii for $10 million over allegedly uncleared sample on Anxiety | https://www.musicradar.com/artists/singers-songwriters/goyte-sues-doechii-for-usd10-million-over-allegedly-uncleared-sample-on-anxiety
 - news | MusicRadar | 2026-12-14 | Jagger, Springsteen, Stipe and Patti Smith all guest in legend-filled NY show | https://www.musicradar.com/artists/shows-festivals/jagger-springsteen-stipe-and-patti-smith-all-guest-in-andrew-watt-and-chad-smiths-rock-legend-filled-new-york-show
 - news | MusicRadar | 2026-12-14 | “I’m available”: James Blake, and others, discuss whether they could write a Bond theme | https://www.musicradar.com/artists/singers-songwriters/theres-a-specific-chord-you-have-to-hit-i-can-play-that-chord-so-im-available-when-theyre-up-for-it-james-blake-and-others-discuss-whether-they-could-write-a-bond-theme
@@ -49,6 +61,9 @@
 - news | Rekkerd | 2026-12-14 | Soundpaint releases Strum Harp virtual instrument | https://rekkerd.org/soundpaint-releases-strum-harp-virtual-instrument/
 - news | Rekkerd | 2026-12-14 | IK Multimedia Group Buy: Buy 1 Get 5 FREE | https://rekkerd.org/ik-multimedia-group-buy-sale/
 - news | Rekkerd | 2026-12-14 | UJAM launches The Final Countdown with exclusive deals and free gifts | https://rekkerd.org/ujam-launches-the-final-countdown-with-exclusive-deals-and-free-gifts/
+- news | Rekkerd | 2026-12-14 | Tonefield Audio releases ToneDraw: Draw vocal effects straight onto the waveform | https://rekkerd.org/tonefield-audio-releases-tonedraw-draw-vocal-effects-straight-onto-the-waveform/
+- news | Rekkerd | 2026-12-14 | Save 30% on Fender Studio Pro music production software | https://rekkerd.org/fender-studio-pro-music-production-software-sale/
+- news | Rekkerd | 2026-12-14 | Audiomodern Holiday Sale: Save 40% on plugins & expansions | https://rekkerd.org/audiomodern-creative-plugins-instruments-expansions-sale/
 - news | Synth Anatomy | 2026-12-14 | Supercritical Redshift 6: desktop analog polysynth gets Delta Wave DCO engine in firmware 2.0 | https://synthanatomy.com/2026/12/supercritical-redshift-6-desktop-analog-poly-synth-with-demon-core-and-mpe.html
 - news | Synth Anatomy | 2026-12-14 | Roland Jupiter-08 review: Jupiter-8 in mini boutique format, but with drawbacks | https://synthanatomy.com/2026/12/roland-jupiter-08-review-jupiter-8-in-mini-boutique-format-but-with-drawbacks.html
 - news | Synth Anatomy | 2026-12-14 | AUM 1.5: Kymatica’s brilliant audio mixer app now supports MIDI clock receive | https://synthanatomy.com/2026/12/kymatica-aum-1-5-kymatica-s-brilliant-audio-mixer-now-supports-midi-clock-receive.html

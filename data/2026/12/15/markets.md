@@ -1,4 +1,4 @@
-# markets — 2026-12-15 (Tokyo) — 51 items
+# markets — 2026-12-15 (Tokyo) — 63 items
 # kind | source | published | title | link
 
 - news | CNBC Finance | 2026-12-14 | St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation | https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html
@@ -35,6 +35,9 @@
 - news | CNBC Top News | 2026-12-14 | Use the market’s fourth-quarter slide to make these smart tax moves | https://www.cnbc.com/2026/12/14/2026-year-end-tax-moves-stock-market-sell-off.html
 - news | CNBC Top News | 2026-12-14 | Judge dismisses criminal leak case against James Comey | https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html
 - news | CNBC Top News | 2026-12-14 | Credit Karma Tax review 2026: Plans, pricing, early refunds and more | https://www.cnbc.com/select/credit-karma-tax-review/
+- news | CNBC Top News | 2026-12-14 | CNBC Points Pro: Which Bilt housing rewards option is best for me? | https://www.cnbc.com/select/which-bilt-housing-rewards-option-is-best-for-me/
+- news | CNBC Top News | 2026-12-14 | Should you skip your employer's 401(k)? Here's what financial planners say | https://www.cnbc.com/make-it/2026/12/14/should-you-contribute-to-your-employers-401k.html
+- news | CNBC Top News | 2026-12-14 | Chipotle to remove nonstick cooking surface after online backlash | https://www.cnbc.com/2026/12/14/chipotle-to-remove-nonstick-cooking-surface-after-online-backlash.html
 - official | ECB press | 2026-12-14 | ECB adopts opinions on appointment of its future President and two Executive Board members | https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html
 - official | ECB press | 2026-12-14 | ECB selects design for new euro banknotes | https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html
 - news | MarketWatch Top Stories | 2026-12-14 | The S&P 500 will rise 21% next year, according to these strategists. Here’s what investors are getting wrong about tech stocks. | https://www.marketwatch.com/story/the-s-p-500-will-rise-21-next-year-according-to-these-strategists-heres-what-investors-are-getting-wrong-about-tech-stocks-837e23fe?mod=mw_rss_topstories
@@ -48,7 +51,16 @@
 - news | MarketWatch Top Stories | 2026-12-14 | Feeling checked out at work? Here’s how to get your spark back. | https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-14 | Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia | https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-14 | Here’s how we will know if know U.S. inflation is starting to slow | https://www.marketwatch.com/story/heres-how-we-will-know-if-know-u-s-inflation-is-starting-to-slow-d36c927b?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-14 | Oracle’s shares jump after earnings beat and new cloud deals | https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-14 | Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp | https://www.marketwatch.com/story/boeings-turnaround-hits-turbulence-as-an-engine-fix-threatens-cash-flow-ramp-30984bb0?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-14 | Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead | https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-14 | Why this stock-market correction still hasn’t hit bottom | https://www.marketwatch.com/story/why-this-stock-market-correction-still-hasnt-hit-bottom-98cd453f?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-14 | A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’ | https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-14 | Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part | https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-14 | The Startup Racing to Put Mini Nuclear Reactors on Military Bases—and in Space | https://www.wsj.com/business/energy-oil/antares-nuclear-reactors-0d93b7f4?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-14 | Tech, Media & Telecom Roundup: Market Talk | https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-8b2bfeee?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-14 | Goldman Sachs Sets Record With $134 Million Deal Fee | https://www.wsj.com/business/deals/goldman-sachs-record-deal-fee-ea4a71f9?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-14 | Buffett’s Will Leaves Millions to Friends, Family—and a CNBC Anchor | https://www.wsj.com/business/buffetts-will-leaves-millions-to-friends-familyand-a-cnbc-anchor-f26b9bc1?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-14 | Tech Leads Stocks Lower | https://www.wsj.com/finance/stocks/tech-leads-stocks-lower-b3b3d9a2?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-14 | U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow | https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-tech-fears-fed-outlook-cast-long-shadow-343d9dfa?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-14 | Opinion | The Man Who Saved Canada | https://www.wsj.com/opinion/paul-martin-jr-dies-age-88-canada-finance-minister-24d30ecf?mod=rss_markets_main

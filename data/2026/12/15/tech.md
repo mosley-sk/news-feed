@@ -1,9 +1,11 @@
-# tech — 2026-12-15 (Tokyo) — 104 items
+# tech — 2026-12-15 (Tokyo) — 123 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-14 | Goodbye Marathon, the Most Beautiful and Tragic Game I Ever Played | https://www.404media.co/goodbye-marathon-the-most-beautiful-and-tragic-game-i-ever-played-symbiosis-update/
 - news | 404 Media | 2026-12-14 | This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI | https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/
 - news | 404 Media | 2026-12-14 | Meta wanted an 'army of contractors' on book eating duty | https://www.404media.co/meta-project-vellum/
+- news | 404 Media | 2026-12-14 | Apple Delaying AI Listening Features on Apple Watch After Backlash | https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/
+- news | 404 Media | 2026-12-14 | ‘JUST BECAUSE:’ Cops Explain Why They Searched Thousands of Flock Cameras | https://www.404media.co/just-because-cops-explain-why-they-searched-thousands-of-flock-cameras/
 - news | Ars Technica | 2026-12-14 | The Soviet space program was born there—now it's part of NASA's new Moon program | https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/
 - news | Ars Technica | 2026-12-14 | "Zombie Planets" appear to harbor life, but that may be an illusion | https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/
 - news | Ars Technica | 2026-12-14 | The free Gemini Agent begins rolling out in Gemini app today | https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/
@@ -14,6 +16,9 @@
 - news | Ars Technica | 2026-12-14 | A month after declaring "Code Red," Microsoft suffers another outage | https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/
 - news | Ars Technica | 2026-12-14 | The looming shortage of astronaut transportation is no longer theoretical | https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/
 - news | Ars Technica | 2026-12-14 | R.I.P. Lee Majors: Remembering our Six Million Dollar Man | https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/
+- news | Ars Technica | 2026-12-14 | Apple’s messy compliance with Russia sanctions hits developers who left country | https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/
+- news | Ars Technica | 2026-12-14 | SpaceX's next Starship flight will shut main engines down 1 second earlier | https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/
+- news | Ars Technica | 2026-12-14 | One of the most critical Windows vulnerabilities ever keeps getting hammered | https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/
 - news | Hacker News (200+ points) | 2026-12-14 | Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log | https://github.com/google-antigravity/antigravity-cli/issues/1641
 - news | Hacker News (200+ points) | 2026-12-14 | GitHub Sponsors is still not paying thousands of dollars to open source devs | https://tadhglewis.dev/github-sponsors-not-paid/
 - news | Hacker News (200+ points) | 2026-12-14 | DeepSeek-v4.1-Flash-1214 | https://api-docs.deepseek.com/zh-cn/updates/
@@ -22,14 +27,20 @@
 - news | Hacker News (200+ points) | 2026-12-14 | Service Degradation on Microsoft 365 | https://status.cloud.microsoft/#2026-12-14
 - news | Hacker News (200+ points) | 2026-12-14 | Tell Congress: No ID Checks for Open Models | https://osaidefense.org/campaigns/stop-the-trace-act/
 - news | Hacker News (200+ points) | 2026-12-14 | Gemini Agent | https://gemini.google/overview/agent/
+- news | Hacker News (200+ points) | 2026-12-14 | I cut GTA Online loading times by 70% (2021) | https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/
+- news | Hacker News (200+ points) | 2026-12-14 | No home | https://ethanmarcotte.com/wrote/no-home/
 - news | Hacker News (200+ points) | 2026-12-14 | Permission received from Arm to keep running this site | https://arm.jonpalmisc.com/?date=20261214
 - news | Hacker News (200+ points) | 2026-12-14 | Skydive | https://openai.com/index/meet-skydive/
+- blog | Hugging Face blog | 2026-12-14 | Programmatic Inference: Compiling Requests into Self-Verifying Programs | https://huggingface.co/blog/ibm-research/programmatic-inference
 - news | IEEE Spectrum | 2026-12-14 | IEEE TryEngineering At 20 Continues to Inspire Future Engineers | https://spectrum.ieee.org/tryengineering-at-20
 - news | MIT Technology Review | 2026-12-14 | The Download: AI clones of doctors and not-quite-breakthroughs | https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/
 - news | MIT Technology Review | 2026-12-14 | The AI clone economy | https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/
 - blog | OpenAI news | 2026-12-14 | At CodeRabbit, a designer turns ideas into software with Codex | https://openai.com/business/customer-stories/coderabbit-design-production-codex
+- blog | OpenAI news | 2026-12-14 | Preserving human understanding in the age of superintelligence | https://openai.com/index/preserving-human-understanding
 - blog | OpenAI news | 2026-12-14 | Meet Skydive | https://openai.com/index/meet-skydive
+- blog | OpenAI news | 2026-12-14 | Is insurance the answer? | https://openai.com/index/is-insurance-the-answer
 - blog | OpenAI news | 2026-12-14 | OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa” | https://openai.com/index/norad-tracks-santa-2026
+- blog | Simon Willison | 2026-12-14 | Quoting Sarah Drasner | https://simonwillison.net/2026/Dec/14/sarah-drasner/
 - news | TechCrunch | 2026-12-13 | There’s more to the AI viking slop that’s circulating on the internet | https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/
 - news | TechCrunch | 2026-12-14 | This iPhone app re-creates the iPod — and turns the Duo into an iTunes library | https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/
 - news | TechCrunch | 2026-12-14 | A fresh wave of AI-led hacks hit dozens of US government websites | https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/
@@ -43,6 +54,7 @@
 - news | TechCrunch | 2026-12-14 | Apple says Siri Recap and Live Rewind won’t ship with its latest software update | https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/
 - news | TechCrunch | 2026-12-14 | OpenAI’s Skydive offers high-speed voice-controlled computer use | https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/
 - news | TechCrunch | 2026-12-14 | Perplexity raises at $35 billion valuation with participation from Nvidia | https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/
+- news | TechCrunch | 2026-12-14 | Kodiak AI makes the leap to commercial driverless trucking on public highways | https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/
 - news | Techmeme | 2026-12-14 | Ampere Analysis expects global streaming subscription revenue to hit a record $175B in 2026, or $198B with ad revenue, passing pay-TV's $164B for the first time (Scott Roxborough/The Hollywood Reporter) | https://www.techmeme.com/261214/p21#a261214p21
 - news | Techmeme | 2026-12-14 | DeepSeek releases DeepSeek-V4.1-Flash-1214, an MIT-licensed 550B MoE model that shows rapid benchmark gains in coding and RSI tasks compared to frontier models (Interconnects AI) | https://www.techmeme.com/261214/p22#a261214p22
 - news | Techmeme | 2026-12-14 | DeepSeek says it trained V4.1-Flash-1214 using a hybrid setup of unnamed Nvidia chips and domestic Huawei Ascend 950DT GPUs, as the US expands its curbs (Saritha Rai/Bloomberg) | https://www.techmeme.com/261214/p23#a261214p23
@@ -71,6 +83,10 @@
 - news | Techmeme | 2026-12-14 | An interview with Sam Altman, who likens controlling a Mac by voice at human speed through Skydive to the shift from mouse and keyboard to multitouch (Bloomberg) | https://www.techmeme.com/261214/p46#a261214p46
 - news | Techmeme | 2026-12-14 | Source: Jensen Huang is expected to attend a dinner with President Trump and other leaders, including President Xi Jinping, on Monday at the G20 summit (Jennifer A Dlouhy/Bloomberg) | https://www.techmeme.com/261214/p47#a261214p47
 - news | Techmeme | 2026-12-14 | Source: Jensen Huang was invited to a dinner with President Trump on Monday at the G20 summit, but could not attend due to business (David Zimmermann/Washington Examiner) | https://www.techmeme.com/261214/p48#a261214p48
+- news | Techmeme | 2026-12-14 | Oracle reports Q2 revenue up 38% YoY to $22.1B and cloud revenue up 80% to $14.3B, both above est., and forecasts Q3 revenue above estimates (Jordan Novet/CNBC) | https://www.techmeme.com/261214/p49#a261214p49
+- news | Techmeme | 2026-12-14 | Sources: Nscale explored a merger with data center partner Ionic to gain a backdoor public listing and tap Ionic's $561M cash, but the talks recently ended (Reuters) | https://www.techmeme.com/261214/p50#a261214p50
+- news | Techmeme | 2026-12-14 | Florida AG Uthmeier launches an investigation into Muse over allegations that it accesses info, like private messages, users had not intended to share with Meta (Wendy Davis/MediaPost) | https://www.techmeme.com/261214/p51#a261214p51
+- news | Techmeme | 2026-12-14 | Cloudflare, in its first agreement dedicating hardware to one customer, signs a seven-year, $8.6B+ deal with an unnamed US AI lab, including $7.9B for CPU infra (Elena Eisenstadt/Bloomberg) | https://www.techmeme.com/261214/p52#a261214p52
 - news | The Register | 2026-12-13 | Microsoft's latest outage is mostly over | https://www.theregister.com/off-prem/2026/12/13/microsofts-latest-outage-is-mostly-over/5316267
 - news | The Register | 2026-12-14 | Remember Gumtree? Time to change that password | https://www.theregister.com/security/2026/12/14/remember-gumtree-time-to-change-that-password/5316351
 - news | The Register | 2026-12-14 | UK nuclear fusion agency pulls plug on Microsoft services after cyberattack | https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366
@@ -87,6 +103,7 @@
 - news | The Register | 2026-12-14 | DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs | https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510
 - news | The Register | 2026-12-14 | Hostile AI agents are like teenage boys – easily distracted by a video game | https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535
 - news | The Register | 2026-12-14 | Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw | https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528
+- news | The Register | 2026-12-14 | Meta is ripping books apart to scan them in a desperate bid to catch up with AI competitors | https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523
 - news | The Verge | 2026-12-14 | Stack Overflow’s boss insists it isn’t dying | https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex
 - news | The Verge | 2026-12-14 | First Love is the most charming synth I’ve played in a long time | https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on
 - news | The Verge | 2026-12-14 | Publishers say Meta planned book-scanning operation to train AI on millions of titles | https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning
@@ -99,6 +116,8 @@
 - news | The Verge | 2026-12-14 | OpenAI claims ChatGPT will use your computer faster than you can with Skydive | https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use
 - news | The Verge | 2026-12-14 | One label is about to change how you shop online | https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok
 - news | The Verge | 2026-12-14 | The EPA is about to pull the plug on 30 years of environmental records | https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters
+- news | The Verge | 2026-12-14 | Kodiak launches daily driverless freight runs in Texas | https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas
+- news | The Verge | 2026-12-14 | States sue to block rule that would allow sports betting on prediction markets | https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule
 - news | Wired | 2026-12-14 | Google Takes on Meta’s Muse With Gemini Agent | https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/
 - news | Wired | 2026-12-14 | Mexican Cattle Ranchers Are Using Kalshi to Hedge Against Screwworms | https://www.wired.com/story/mexican-cattle-ranchers-are-using-kalshi-to-hedge-against-screwworms/
 - news | Wired | 2026-12-14 | A Child Safety Bill Would Make Using Encryption a Liability for Companies | https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/

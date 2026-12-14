@@ -1,4 +1,4 @@
-# world — 2026-12-15 (Tokyo) — 100 items
+# world — 2026-12-15 (Tokyo) — 117 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-14 | Iran’s supreme leader rejects top clerical rank amid power consolidation | https://www.aljazeera.com/news/2026/12/14/irans-supreme-leader-rejects-top-clerical-rank-amid-power-consolidation?traffic_source=rss
@@ -26,6 +26,18 @@
 - news | Al Jazeera | 2026-12-14 | Will the West’s ‘reset’ with Israel mean any change? | https://www.aljazeera.com/video/inside-story/2026/12/14/will-the-wests-reset-with-israel-mean-any-change?traffic_source=rss
 - news | Al Jazeera | 2026-12-14 | Yemen coalition launches dozens of attacks on Houthis along Taiz front | https://www.aljazeera.com/news/2026/12/14/yemen-coalition-launches-dozens-of-attacks-on-houthis-along-taiz-front?traffic_source=rss
 - news | Al Jazeera | 2026-12-14 | Former politicians to be investigated over Beirut port explosion | https://www.aljazeera.com/video/newsfeed/2026/12/14/former-politicians-to-be-investigated-over-beirut-port-explosion?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Russia-Ukraine war dominates discussions at G20 summit | https://www.aljazeera.com/video/newsfeed/2026/12/14/russia-ukraine-war-dominates-discussions-at-g20-summit?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Finnish president warns of ‘AI catastrophe’ at G20 | https://www.aljazeera.com/video/newsfeed/2026/12/14/finnish-president-warns-of-ai-catastrophe-at-g20?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | How do the Houthis keep attacking Saudi Arabia? | https://www.aljazeera.com/video/newsfeed/2026/12/14/how-do-the-houthis-keep-attacking-saudi-arabia?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | EU’s Kallas headed to Israel for talks with new gov’t on potential reset | https://www.aljazeera.com/news/2026/12/14/eus-kallas-headed-to-israel-for-talks-with-new-govt-on-potential-reset?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Lebanon judge acts on Beirut port blast: Who could be held responsible? | https://www.aljazeera.com/news/2026/12/14/lebanon-judge-acts-on-beirut-port-blast-who-could-be-held-responsible?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | US and India announce trade deal at G20 summit | https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | David Alston’s sister remembers him as a hero after deadly mosque shooting | https://www.aljazeera.com/video/newsfeed/2026/12/14/david-alstons-sister-remembers-him-as-a-hero-after-deadly-mosque-shooting?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | What are the powers of Israel’s new October 7 commission? | https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | US lawmakers, advocates push for reforms to prevent military suicides | https://www.aljazeera.com/news/2026/12/14/us-lawmakers-advocates-push-for-reforms-to-prevent-military-suicides?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Qatar’s PM says country is committed to being an investor and mediator | https://www.aljazeera.com/video/newsfeed/2026/12/14/qatars-pm-says-country-is-committed-to-being-an-investor-and-mediator?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | US Supreme Court declines to hear challenge to displaying Ten Commandments | https://www.aljazeera.com/news/2026/12/14/us-supreme-court-declines-to-hear-challenge-to-displaying-ten-commandments?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Cyprus operation breaks up 48-million-euro crypto scam with 2,600 victims | https://www.aljazeera.com/news/2026/12/14/cyprus-operation-breaks-up-48-million-euro-crypto-scam-with-2600-victims?traffic_source=rss
 - news | BBC World | 2026-12-14 | Russia confirms Christmas and New Year ceasefires in Ukraine | https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Japanese choose 'storm' as nation's word of the year | https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Teenager pleads not guilty to murder of chef in New York subway attack | https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss
@@ -36,6 +48,7 @@
 - news | DW World | 2026-12-14 | How Germany's strict organ donation rules leave patients waiting | https://www.dw.com/en/how-germany-s-strict-organ-donation-rules-leave-patients-waiting/a-80210147?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-14 | India's young traders are betting on quick money, big risks | https://www.dw.com/en/india-s-young-traders-are-betting-on-quick-money-big-risks/a-80220044?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-14 | When dialogue takes courage: DW in Tanzania | https://www.dw.com/en/when-dialogue-takes-courage-dw-in-tanzania/a-80198269?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-14 | Brazil: Indigenous Amazonian leader Raoni Metuktire dies | https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-14 | Ruins smoulder in Serbian town, two days after blast | https://www.france24.com/en/video/20261214-ruins-smoulder-in-serbian-town-two-days-after-blast
 - news | France 24 | 2026-12-14 | French PM survives dual no-confidence votes over proposed budget plan | https://www.france24.com/en/france/20261214-french-pm-survives-dual-no-confidence-votes-over-proposed-budget-plan
 - news | France 24 | 2026-12-14 | David Lisnard: The 2027 French presidential hopeful rising in the polls | https://www.france24.com/en/tv-shows/a-week-in-france/20261214-david-lisnard-the-2027-french-presidential-hopeful-rising-in-the-polls
@@ -60,6 +73,7 @@
 - news | France 24 | 2026-12-14 | 🔴 Morocco appoints Zineb Bentahila as first ever ambassador to Israel | https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel
 - news | France 24 | 2026-12-14 | Notre-Dame's 'satanic' windows: AI and Russian propaganda fuel conspiracy theories | https://www.france24.com/en/tv-shows/truth-or-fake/20261214-notre-dame-s-new-stained-glass-windows-fuel-satanic-conspiracy-theories
 - news | France 24 | 2026-12-14 | French presidential candidates promising "some kind of magic" to bring down debt, expert says | https://www.france24.com/en/french-presidential-candidates-promising-some-kind-of-magic-to-bring-down-debt-expert-says
+- news | France 24 | 2026-12-14 | EU sanctions top Rwandan mining CEO over DRC mineral trafficking | https://www.france24.com/en/eu-sanctions-top-rwandan-mining-ceo-over-drc-mineral-trafficking
 - news | NPR World | 2026-12-14 | Trump's Florida G20 summit begins Monday with some notable absences | https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit
 - news | NPR World | 2026-12-14 | Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry | https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry
 - news | NPR World | 2026-12-14 | Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94 | https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies
@@ -97,6 +111,9 @@
 - news | The Guardian World | 2026-12-14 | ‘She gave me the confidence to stand up and be strong’: Gisèle Pelicot and Joanne Young meet for first time | https://www.theguardian.com/society/2026/dec/14/gisele-pelicot-joanne-young-meet-first-time
 - news | The Guardian World | 2026-12-14 | Revered Indigenous leader Raoni Metuktire dies in Brazil | https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil
 - news | The Guardian World | 2026-12-14 | ‘It needs to end now’: Albanese joins chorus of G20 leaders demanding Putin stop Ukraine war | https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war
+- news | The Guardian World | 2026-12-14 | Hacking of Woolworths and other businesses in Australia – your cyber-attack questions answered | https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered
+- news | The Guardian World | 2026-12-14 | Morocco appoints first ambassador to Israel to deepen ties | https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador
+- news | The Guardian World | 2026-12-14 | Caesareans under general anaesthetic 60% more likely in deprived areas | https://www.theguardian.com/society/2026/dec/14/caesareans-under-general-anaesthetic-60-more-likely-in-deprived-areas
 - official | UN News | 2026-12-14 | Escalating violence in Sudan’s Blue Nile displaces thousands | https://news.un.org/feed/view/en/story/2026/12/1168997
 - official | UN News | 2026-12-14 | El Niño threatens more than 2 million children in Burundi | https://news.un.org/feed/view/en/story/2026/12/1168996
 - official | UN News | 2026-12-14 | Serbia: UN official calls for investigation after deadly blast | https://news.un.org/feed/view/en/story/2026/12/1168995

@@ -1,6 +1,34 @@
-# japan — 2026-12-15 (Tokyo) — 13 items
+# japan — 2026-12-15 (Tokyo) — 46 items
 # kind | source | published | title | link
 
+- news | Japan Today | 2026-12-14 | Putin tells G20 that Russia is open to peace with Ukraine, but European leaders hit back hard | https://japantoday.com/category/world/putin-tells-the-g20-that-russia-is-open-to-peace-with-ukraine-but-european-leaders-hit-back-hard
+- news | Japan Today | 2026-12-14 | All that glitters is Trump at G20 summit | https://japantoday.com/category/world/all-that-glitters-is-trump-at-g20-summit
+- news | Japan Today | 2026-12-14 | EU states agree new sanctions against Russia, target Moscow's answer to Starlink | https://japantoday.com/category/world/eu-states-agree-new-sanctions-against-russia-target-moscow%27s-answer-to-starlink
+- news | Japan Today | 2026-12-14 | Afghanistan's Taliban authorities ban women health workers from polio vaccination campaign | https://japantoday.com/category/world/afghanistan%27s-taliban-authorities-ban-women-health-workers-from-the-polio-vaccination-campaign
+- news | Japan Today | 2026-12-14 | Deliberate or accidental? Serbian officials probe devastating munitions factory blast | https://japantoday.com/category/world/deliberate-or-accidental-serbian-officials-probe-devastating-munitions-factory-blast2
+- news | Japan Today | 2026-12-14 | Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines | https://japantoday.com/category/world/five-tankers-ablaze-in-strait-of-hormuz-iran-says-blaming-mines
+- news | Japan Today | 2026-12-14 | Gunmen kill at least 14 in attack in southwestern Colombia | https://japantoday.com/category/world/gunmen-kill-at-least-13-in-attack-in-southwestern-colombia
+- news | Japan Today | 2026-12-14 | Social media influencer killed during livestream in Mexico | https://japantoday.com/category/world/social-media-influencer-killed-during-livestream-in-mexico
+- news | Japan Today | 2026-12-14 | Raoni, Amazon rainforest defender and Indigenous chief, dies after cancer battle | https://japantoday.com/category/world/raoni-amazon-rainforest-defender-and-indigenous-chief-dies-after-cancer-battle2
+- news | Japan Today | 2026-12-14 | Canada launches public AI literacy training | https://japantoday.com/category/world/canada-launches-public-ai-literacy-training
+- news | Japan Today | 2026-12-14 | G20 leaders begin two-day summit in Florida | https://japantoday.com/category/politics/update2-world-leaders-gather-in-miami-for-g20-summit-as-trump-eyes-diplomatic-pomp
+- news | Japan Today | 2026-12-14 | No need to worry about funding food tax cut: Japan finance minister | https://japantoday.com/category/politics/update1-no-need-to-worry-about-funding-food-tax-cut-japan-finance-minister
+- news | Japan Today | 2026-12-14 | Man Utd face prospect of Christmas at rock bottom as relegation nightmare grows | https://japantoday.com/category/sports/man-utd-face-prospect-of-christmas-at-rock-bottom-as-relegation-nightmare-grows
+- news | Japan Today | 2026-12-14 | Man City scandal: Appeal begins in central London and club's lawyer is 'confident' about outcome | https://japantoday.com/category/sports/man-city-scandal-appeal-begins-in-central-london-and-club%27s-lawyer-is-%27confident%27-about-outcome
+- news | Japan Today | 2026-12-14 | Takuma Sato will take 1 more shot at becoming a rare 3-time Indianapolis 500 winner | https://japantoday.com/category/sports/japan%27s-takuma-sato-will-take-1-more-shot-at-becoming-a-rare-3-time-indianapolis-500-winner
+- news | Japan Today | 2026-12-14 | ISU warns hosts about Russian bans but lets Finland keep 2027 figure skating worlds | https://japantoday.com/category/sports/skating%27s-isu-warns-hosts-about-russian-bans-but-lets-finland-keep-2027-figure-skating-worlds
+- news | Japan Today | 2026-12-14 | Olympic figure skating champion Alysa Liu is voted AP Female Athlete of the Year | https://japantoday.com/category/sports/olympic-figure-skating-champion-alysa-liu-is-voted-ap-female-athlete-of-the-year
+- news | Japan Today | 2026-12-14 | All Blacks great Beauden Barrett moving to English rugby after 2027 World Cup | https://japantoday.com/category/sports/all-blacks-great-beauden-barrett-moving-to-english-rugby-after-2027-world-cup
+- news | Japan Today | 2026-12-14 | Nissan unveils Skyline sedan, first under faster development process | https://japantoday.com/category/business/nissan-unveils-skyline-sedan-first-under-faster-development-process
+- news | Japan Today | 2026-12-14 | U.S., Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods | https://japantoday.com/category/business/trump-says-us-vietnam-sign-trade-deal-that-includes-purchase-of-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods
+- news | Japan Today | 2026-12-14 | Pop culture in 2026: A year of big comebacks, big weddings, a lonely monkey and a beloved hippo | https://japantoday.com/category/entertainment/pop-culture-in-2026-a-year-of-big-comebacks-big-weddings-a-lonely-monkey-and-a-beloved-hippo
+- news | Japan Today | 2026-12-14 | Japan's defense chief opens probe into army officer's death after suspected hazing | https://japantoday.com/category/national/japan%27s-defense-chief-opens-probe-into-army-officer%27s-death-after-suspected-hazing
+- news | Japan Today | 2026-12-14 | Leader of 'Luffy' crime ring sentenced to death over robberies, murder | https://japantoday.com/category/crime/update1-leader-of-luffy-crime-ring-sentenced-to-death-over-japan-robberies
+- news | Japan Today | 2026-12-14 | Tokyo ranks 2nd in global city attractiveness ranking for 2nd straight year | https://japantoday.com/category/national/tokyo-ranks-2nd-in-global-city-attractiveness-ranking-for-2nd-straight-yr
+- news | Japan Today | 2026-12-14 | Narita airport operator begins compulsory land acquisition procedures for new runway | https://japantoday.com/category/national/narita-airport-operator-starts-land-seizure-procedures-for-new-runway
+- news | Japan Today | 2026-12-14 | Japanese man who was jailed in China for spying returns home after serving his sentence | https://japantoday.com/category/national/a-japanese-man-who-was-jailed-by-china-for-spying-is-heading-home-after-serving-his-sentence
+- news | Japan Today | 2026-12-14 | 49ers clinch the NFC West with 4 weeks remaining and look unstoppable | https://japantoday.com/category/sports/the-49ers-clinch-the-nfc-west-with-4-weeks-remaining-and-look-unstoppable
+- news | Japan Today | 2026-12-14 | De Zerbi frustrated by sloppy Spurs in Hull defeat | https://japantoday.com/category/sports/de-zerbi-frustrated-by-sloppy-spurs-in-hull-defeat
 - news | Nikkei Asia |  | Panasonic scraps planned listing by US supply chain unit Blue Yonder | https://asia.nikkei.com/business/markets/ipo/panasonic-scraps-planned-listing-by-us-supply-chain-unit-blue-yonder
 - news | Nikkei Asia |  | Huawei's HarmonyOS surpasses 100mn devices by fighting app gap | https://asia.nikkei.com/spotlight/huawei-crackdown/huawei-s-harmonyos-surpasses-100mn-devices-by-fighting-app-gap
 - news | Nikkei Asia |  | Micron's AI boom faces twin threats: Peak memory prices and China rival CXMT | https://asia.nikkei.com/business/tech/semiconductors/micron-s-ai-boom-faces-twin-threats-peak-memory-prices-and-china-rival-cxmt
@@ -11,6 +39,11 @@
 - news | Nikkei Asia |  | Tokyo holds No. 2 city ranking as Seoul edges Singapore out of top 5 | https://asia.nikkei.com/economy/tokyo-holds-no.-2-city-ranking-as-seoul-edges-singapore-out-of-top-5
 - news | Nikkei Asia |  | Predictability, wealth and tech suppliers: Europe offers Asia AI hedge | https://asia.nikkei.com/opinion/predictability-wealth-and-tech-suppliers-europe-offers-asia-ai-hedge
 - news | Nikkei Asia |  | Philippine drinks giants stirred to action as youth shifts to moderation | https://asia.nikkei.com/spotlight/asean-money/philippine-drinks-giants-stirred-to-action-as-youth-shifts-to-moderation
+- news | Nikkei Asia |  | 'Japanese First' Sanseito wins local seats with tough immigration message | https://asia.nikkei.com/politics/japanese-first-sanseito-wins-local-seats-with-tough-immigration-message
+- news | Nikkei Asia |  | Toyota-affiliated racing team to run Land Cruiser in Dakar Rally | https://asia.nikkei.com/business/automobiles/toyota-affiliated-racing-team-to-run-land-cruiser-in-dakar-rally
+- news | Nikkei Asia |  | South Korea's SK Hynix to build first-ever Japan chip fab | https://asia.nikkei.com/business/tech/semiconductors/south-korea-s-sk-hynix-to-build-first-ever-japan-chip-fab
+- news | Nikkei Asia |  | Vietnam strikes US trade deal with Boeing orders, tariff cuts | https://asia.nikkei.com/economy/trade/vietnam-strikes-us-trade-deal-with-boeing-orders-tariff-cuts
 - news | The Japan Times | 2026-12-14 | When smart cities turn menacing | https://www.japantimes.co.jp/commentary/2026/12/14/world/smart-cities-turn-menacing/
 - news | The Japan Times | 2026-12-14 | ‘Free shipping’ has claimed its biggest victims | https://www.japantimes.co.jp/commentary/2026/12/14/world/free-shipping-claimed-biggest-victims/
 - news | The Japan Times | 2026-12-14 | ‘Revolving Lanterns’: A wistful record of a rapidly vanishing rural Japan | https://www.japantimes.co.jp/culture/2026/12/14/film/revolving-lanterns/
+- news | The Japan Times | 2026-12-14 | Vertical drama ‘Earthlings in Love’ brims with energy and emotion | https://www.japantimes.co.jp/culture/2026/12/15/film/earthlings-in-love/

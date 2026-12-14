@@ -1,53 +1,54 @@
 # Candidates — 2026-12-15 (Tokyo) — last 24h
-# 1389 items collected, 1376 after mutes, 1269 distinct stories; top stories per section below.
+# 1443 items collected, 1429 after mutes, 1320 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (204 stories)
+## world (207 stories)
 - 9.0 | news | 5 sources: BBC World; Al Jazeera; France 24; The Japan Times +1 | 2026-12-14 | At least 39 dead as powerful earthquake strikes north-western China | https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china
   > An earthquake struck Huining County in northwestern China’s Gansu province early on Monday, killing at least 39 people and injuring 88 others, state media reported. State broadcaster CCTV showed footage of buildings reduced to rubble and said rescuers were searching for 41 people believed to be trapped beneath the debris.
   also: https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss
 - 6.0 | news | 3 sources: France 24; Japan Today; BBC Asia | 2026-12-14 | Earthquake in northwestern China kills scores | https://www.france24.com/en/video/20261214-earthquake-in-northwestern-china-kills-scores
   > An earthquake in China’s northwestern Gansu province on Monday killed at least 61 people. Chinese President Xi Jinping urged an “all-out” effort to rescue any victims trapped under the rubble and minimise casualties, the state news agency Xinhua reported.
   also: https://japantoday.com/category/world/strong-earthquake-hits-china%27s-gansu-province-killing-at-least-14 https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss
-- 6.0 | news | 3 sources: Japan Today; France 24; BBC World | 2026-12-14 | Trump urges ‘respect’ for Putin as UK vows to confront Russian leader at G20 | https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20
-  > US President Donald Trump said on Sunday he expected world leaders to be “respectful” when Russian President Vladimir Putin joins the G20 summit by video link. British Prime Minister Andy Burnham had vowed to “call out” Putin over the war in Ukraine. Trump is hosting the summit near Miami, Florida.
-  also: https://japantoday.com/category/world/uk%27s-burnham-vows-to-call-out-putin-over-ukraine-at-g20 https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss
 - 6.0 | news | 1 sources: The Guardian World | 2026-12-14 | EU meets to discuss Russian sanctions as Kallas says Zelenskyy should be at G20 – Europe live | https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates
   > Ukrainian president has not been invited to summit in Miami despite presence of delegation from Russia Denmark’s foreign minister Lars Løkke Rasmussen says he would like to see further restrictions on Russians, including non-essential travel visa bans. “It’s quite a paradox that on one side we see an increased malign Russian activity across Europe, and on the other hand we allow not just a few…
-- 5.5 | news | 2 sources: France 24; Al Jazeera | 2026-12-14 | David Lisnard: The 2027 French presidential hopeful rising in the polls | https://www.france24.com/en/tv-shows/a-week-in-france/20261214-david-lisnard-the-2027-french-presidential-hopeful-rising-in-the-polls
-  > With France's 2027 presidential election now just months away, a new contender on the right is gaining ground in the polls. David Lisnard, the mayor of Cannes, is campaigning on a platform of significant public spending cuts, labour market deregulation and tighter immigration controls. Recent polling suggests the 57-year-old Lisnard, at times likened to Argentinian President Javier Milei, could…
-  also: https://www.france24.com/en/video/20261214-rising-french-right-wing-hopeful-rallies-15-000-supporters-at-lyon-rally https://www.aljazeera.com/news/2026/12/13/french-right-wing-presidential-candidate-draws-15000-people-in-first-rally?traffic_source=rss
+- 5.5 | news | 4 sources: Al Jazeera; France 24; NPR World; BBC World | 2026-12-14 | Israel’s new PM Eisenkot announces probe into security failures preceding October 7 attacks | https://www.france24.com/en/middle-east/20261214-israel-eisenkot-probe-inquirysecurity-failures-october-7-attacks-hamas-hostages
+  > Israeli Prime Minister Gadi Eisenkot’s new cabinet on Monday is due to approve a state commission of inquiry into the security failures that preceded the Hamas-led October 7, 2023, attacks in Israel. Some 1,200 people were killed in the attacks, and more than 250 taken hostage.
+  also: https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission?traffic_source=rss
+- 5.5 | news | 4 sources: France 24; The Guardian World; DW World; Japan Today | 2026-12-14 | Revered Indigenous leader Raoni Metuktire dies in Brazil | https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil
+  > Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands Brazil’s most revered Indigenous leader, Raoni Metuktire, who gained international recognition for his efforts to combat environmental destruction and protect Indigenous lands, has died. With his trademark lip plate and bright yellow feather headdress, Metuktire was a member of the…
+  also: https://www.france24.com/en/americas/20261214-brazilian-indigenous-leader-raoni-amazon-rainforest-defender-dies-at-94 https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-world-4025-rdf
 - 4.5 | news | 2 sources: The Guardian World; Al Jazeera | 2026-12-14 | China earthquake death toll rises to 61 as rescuers race to find survivors in sub-zero temperatures | https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures
   > The 5.4 magnitude quake in Gansu province also injured about 90 people, with dozens reportedly still trapped The death toll from an earthquake that struck…
   also: https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss
 - 4.5 | news | 2 sources: NPR World; France 24 | 2026-12-14 | Earthquake kills at least 62, injures 129 in China's freezing northwest | https://www.france24.com/en/video/20261214-earthquake-kills-at-least-62-injures-129-in-china-s-freezing-northwest
   > Rescuers scoured collapsed buildings after an earthquake struck a rugged wintry area of northwestern China on Monday, killing at least 61 people and injuring…
   also: https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china
+- 4.5 | news | 2 sources: France 24; Al Jazeera | 2026-12-14 | UK accuses Russia of June cyberattack on British energy sector | https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector
+  > British Prime Minister Andy Burnham on Monday accused Russia of staging a cyberattack targeting the UK’s energy sector back in June. "Russian aggression…
+  also: https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss
 - 4.5 | news | 2 sources: BBC World; The Guardian World | 2026-12-14 | Somalia’s national airline takes off again 35 years after outbreak of civil war | https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu
   > Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service Somali Airlines aircraft have taken to the…
   also: https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss
 - 4.0 | news | 3 sources: The Guardian World; BBC World; France 24 | 2026-12-14 | Israel's new government approves long-awaited October 7 inquiry | https://www.france24.com/en/video/20261214-israel-s-new-government-approves-long-awaited-october-7-inquiry
   > Israel's new government voted on Monday to launch an independent state investigation into the failures that led to one of the country's worst security breaches…
   also: https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss
-- 4.0 | news | 3 sources: Al Jazeera; France 24; BBC World | 2026-12-14 | Israel’s new PM Eisenkot announces probe into security failures preceding October 7 attacks | https://www.france24.com/en/middle-east/20261214-israel-eisenkot-probe-inquirysecurity-failures-october-7-attacks-hamas-hostages
-  > Israeli Prime Minister Gadi Eisenkot’s new cabinet on Monday is due to approve a state commission of inquiry into the security failures that preceded the…
-  also: https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss
+- 4.0 | news | 1 sources: France 24 | 2026-12-14 | David Lisnard: The 2027 French presidential hopeful rising in the polls | https://www.france24.com/en/tv-shows/a-week-in-france/20261214-david-lisnard-the-2027-french-presidential-hopeful-rising-in-the-polls
+  > With France's 2027 presidential election now just months away, a new contender on the right is gaining ground in the polls. David Lisnard, the mayor of Cannes,…
+  also: https://www.france24.com/en/video/20261214-rising-french-right-wing-hopeful-rallies-15-000-supporters-at-lyon-rally
 - 4.0 | news | 3 sources: Al Jazeera; The Guardian World; CNBC Top News | 2026-12-14 | Meta users ‘having trouble’ accessing Instagram, Facebook and WhatsApp across the world | https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia
   > Thousands report issues accessing social media platforms, according to outage tracker site Downdetector Business live – latest updates Tens of thousands of…
   also: https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users?traffic_source=rss https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html
-- 4.0 | news | 3 sources: France 24; Al Jazeera; NPR World | 2026-12-13 | Israel's Eisenkot expected to meet Trump in Florida later this month | https://www.france24.com/en/middle-east/20261213-israel-s-eisenkot-expected-to-meet-trump-in-florida-later-this-month
-  > Israel's new Prime Minister Gadi Eisenkot is expected to meet US President Donald Trump later this month for talks about the Iran war and the situation in…
-  also: https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss https://www.npr.org/2026/12/14/nx-s1-6075965/trump-to-meet-israels-prime-minister-gadi-eisenkot
 
-## japan (93 stories)
+## japan (105 stories)
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-14 | Bank of Japan Accounts (December 10) | http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm
   also: https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-14 | Japanese Government Bonds Held by the Bank of Japan | https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx
   also: http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx
-- 4.0 | news | 1 sources: Japan Today | 2026-12-13 | Christmas spending budget in Japan up 9.9% as consumers celebrate at home | https://japantoday.com/category/business/christmas-spending-budget-in-japan-up-9.9-as-consumers-celebrate-at-home
-  > The average budget for Christmas spending in Japan this year is 18,050 yen, up 9.9 percent from the previous year, with consumers opting to enjoy the holiday at…
+- 4.0 | news | 1 sources: Japan Today | 2026-12-14 | No need to worry about funding food tax cut: Japan finance minister | https://japantoday.com/category/politics/update1-no-need-to-worry-about-funding-food-tax-cut-japan-finance-minister
+  > Japanese Finance Minister Satsuki Katayama said Monday there is no need to worry about funding for the two-year food consumption tax cut, pledging to keep bond issuance within…
+- 4.0 | news | 1 sources: Nikkei Asia |  | 'Japanese First' Sanseito wins local seats with tough immigration message | https://asia.nikkei.com/politics/japanese-first-sanseito-wins-local-seats-with-tough-immigration-message
 - 4.0 | news | 3 sources: France 24; The Japan Times; Japan Today | 2026-12-13 | Australia vows to ‘stamp out’ antisemitism a year after deadly Bondi Beach shooting | https://www.france24.com/en/asia-pacific/20261213-australia-antisemitism-deadly-bondi-beach-shooting
   > Australia must “stamp out” antisemitism, the acting prime minister said on Monday, a year after gunmen opened fire at a Hanukkah celebration at Sydney’s Bondi Beach, killing 16 people. Flags flew at half-mast as rescuers gathered there at dawn to honour the victims of Australia’s worst mass shooting in decades.
   also: https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/australia-antisemitism-bondi-shootings/ https://japantoday.com/category/world/australia-vows-to-%27stamp-out%27-antisemitism-one-year-since-bondi-shootings
@@ -57,14 +58,11 @@
   > This marks the first time since 1979 that the chamber passed a government-sponsored bill after turning it down at the committee deliberation stage.
 - 4.0 | news | 1 sources: Japan Today | 2026-12-14 | Japan enacts 2-year food tax cut, cash aid to cope with rising prices | https://japantoday.com/category/business/Japan-enacts-2-year-food-tax-cut-cash-aid-to-cope-with-rising-prices
   > Japan's parliament on Monday passed a bill to cut the consumption tax on food to 1 percent from 8 percent for two years starting in April 2027 and…
-- 3.0 | news | 1 sources: The Japan Times | 2026-12-14 | U.S. won’t bow to China threats over chip curbs, trade chief says | https://www.japantimes.co.jp/business/2026/12/14/tech/us-trade-chief-china-chip-curbs/
-  > U.S. President Donald Trump’s top trade official has brushed off the threat of Chinese retaliation against tougher American chip export controls, insisting the…
-- 3.0 | news | 1 sources: The Japan Times | 2026-12-14 | Australia cyberattacks leave store shelves bare and expose patient details | https://www.japantimes.co.jp/business/2026/12/14/tech/australia-cyberassault-origin-hack-leaks/
-  > The assaults came as Prime Minister Anthony Albanese met heads of OpenAI, Anthropic and Google in the U.S. to seek support against the cyberattacks.
-- 3.0 | news | 1 sources: The Japan Times | 2026-12-14 | What to expect from this week’s G20 summit | https://www.japantimes.co.jp/news/2026/12/14/world/politics/what-to-expect-g20-summit/
-  > The meetings will unfold against an unsettled geopolitical backdrop, from wars in Ukraine and Iran to the widening scandal involving Nvidia.
+- 3.0 | news | 1 sources: Japan Today | 2026-12-14 | EU states agree new sanctions against Russia, target Moscow's answer to Starlink | https://japantoday.com/category/world/eu-states-agree-new-sanctions-against-russia-target-moscow%27s-answer-to-starlink
+  > European Union countries have agreed on new sanctions against Russia targeting cryptocurrency and payment companies, banks and the military-industrial ‌complex…
+- 3.0 | news | 1 sources: Nikkei Asia |  | Vietnam strikes US trade deal with Boeing orders, tariff cuts | https://asia.nikkei.com/economy/trade/vietnam-strikes-us-trade-deal-with-boeing-orders-tariff-cuts
 
-## markets (102 stories)
+## markets (114 stories)
 - 6.0 | news | 1 sources: WSJ Markets | 2026-12-14 | Yen Consolidates, But May Strengthen Amid Forex Intervention Risks | https://www.wsj.com/finance/currencies/yen-consolidates-but-may-strengthen-amid-forex-intervention-risks-a5609219?mod=rss_markets_main
   > The yen consolidated against other G-10 and Asian currencies in early trade.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-14 | ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20 | https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html
@@ -86,7 +84,7 @@
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-14 | Why value investor Bill Nygren says the S&P 500 should not be your only investment | https://www.marketwatch.com/story/why-bill-nygren-says-the-s-p-500-should-not-be-your-only-stock-holding-5da57ab2?mod=mw_rss_topstories
   > The Oakmark Fund manager explains why a 50-50 mix of the S&P 500 and a value fund can lower risk, how he decides whether to buy or sell a falling stock and…
 
-## tech (211 stories)
+## tech (224 stories)
 - 5.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | VENOM: A Persistent Embodied Agent with Continuous Presence, Multi-Horizon Tasks, and Evidence-Preserving Memory | https://arxiv.org/abs/2612.18131
   > Embodied agents that run over extended periods face overlapping perception, live user interruptions, ongoing physical actions, and delayed commitments on one timeline. Keeping a process alive is not enough in this setting. Mid-route corrections should replace only the affected step without dropping the broader goal. Late hardware callbacks must not overwrite newer state, and past observations…
 - 5.0 | news | 1 sources: Techmeme | 2026-12-14 | Source: Nscale has been in discussions with Nvidia about a financial guarantee that would help it secure loans to keep building a data center to serve Anthropic (Cory Weinberg/New York Times) | https://www.techmeme.com/261214/p27#a261214p27
@@ -103,8 +101,13 @@
   > Robotic placement requires not only reaching a feasible pose but also limiting the initial contact impact and suppressing post-release rebound and rocking.…
 - 4.0 | news | 1 sources: The Verge | 2026-12-14 | First Love is the most charming synth I’ve played in a long time | https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on
   > The first instrument from Reykjavik-based Love Synthesizers is a bit strange-looking. There's no keyboard, just a large touchscreen with a handful of knobs and…
+- 4.0 | news | 3 sources: The Verge; TechCrunch; 404 Media | 2026-12-14 | Apple is delaying Siri Recap and Live Rewind | https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind
+  > Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices.…
+  also: https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/ https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/
 - 4.0 | news | 1 sources: TechCrunch | 2026-12-14 | Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise | https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/
   > Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.
+- 4.0 | blog | 1 sources: Simon Willison | 2026-12-14 | Quoting Sarah Drasner | https://simonwillison.net/2026/Dec/14/sarah-drasner/
+  > AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need…
 - 4.0 | news | 1 sources: Techmeme | 2026-12-14 | Analysis: the US has enough workers for the data center buildout through 2028, but filling local gaps takes higher pay or more modular construction (SemiAnalysis) | https://www.techmeme.com/261214/p10#a261214p10
   > SemiAnalysis : Analysis: the US has enough workers for the data center buildout through 2028, but filling local gaps takes higher pay or more modular…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | ReCaP: Resumable Code as Policy with On-Demand LLM Recovery | https://arxiv.org/abs/2612.17848
@@ -113,10 +116,6 @@
   > Minimally invasive neurosurgery, such as intracerebral hemorrhage (ICH) evacuation, demands slender instruments with distal dexterity, yet few continuum…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | ZETA-NAV: Zero-Shot Traversability-Aware Navigation for Uncertain Off-Road Environments | https://arxiv.org/abs/2612.18174
   > Reliable traversability estimation is challenging in off-road environments due to varying terrain conditions and previously unseen obstacles appearing during…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | One More Look and It'll Explode: LLM-Controlled Robots Lose Reachable Goals Before They Look Again | https://arxiv.org/abs/2612.18240
-  > When reasoning is expensive but acting is cheap, recoverability becomes a scarce resource. A general-purpose LLM controlling fast, precise manipulation pays a…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | TERN: Training-Free, Interaction-Efficient Reasoning and Execution for Agentic Navigation | https://arxiv.org/abs/2612.18284
-  > Training-free agentic vision-language navigation often requires repeated interactions between the model and the environment to translate instruction-level…
 
 ## science (100 stories)
 - 4.5 | journal | 1 sources: Nature | 2026-12-14 | Author Correction: Mitochondrial origins of the pressure to sleep | https://www.nature.com/articles/s41586-026-11527-y
@@ -229,17 +228,25 @@
 - 1.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-14 | Difference in Task Performance on Sparse Speech Representations | https://arxiv.org/abs/2612.18817
   > Learning speech representations that are useful for a variety of downstream tasks has received considerable attention, due to the outstanding properties of Self-Supervised Learning (SSL) trained models. Despite advancements in modelling methods, understanding the difference in task performance on representations is limited. Mainly motivated by the no-free-lunch theorem and speech production, this…
 
-## music (98 stories)
+## music (109 stories)
 - 6.0 | news | 1 sources: Rekkerd | 2026-12-14 | Save 40% on creative audio effects by Lese at Plugin Boutique | https://rekkerd.org/creative-audio-plugin-by-lese-sale/
   > Plugin Boutique has announced an exclusive Holiday Sale on audio plugins from Lese, offering a 40% discount for the next few weeks. The Lese objective is to fill “auditory niches”. They design unique systems, built from the ground up to work a bit differently from other audio plugins. Buy now and save 40% their entire [...] The post Save 40% on creative audio effects by Lese at Plugin Boutique…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-14 | Isthmus Sound Collective JAZZCAT | https://www.kvraudio.com/product/jazzcat-by-isthmus-sound-collective?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42283
   > JAZZCAT is a jazz chord plugin for house music. Click the cat and it writes jazz chords the way they are played, with a short melody on top, in your key, on grand pianos and electric pianos. If it is not the one, click again. Ten jazz house styles plus MINIMAL: deep, French jazz house, dub jazz, lo-fi, nu jazz, bossa house, NY garage, fast house, game fusion, jungle jazz and minimal. Leave it on…
+- 6.0 | news | 1 sources: KVR Audio instruments news | 2026-12-14 | DWP16 updates DWP-16 to v3.1.0 with AI agent control via MCP and interactive tutorials | https://www.kvraudio.com/news/dwp16-updates-dwp-16-to-v3-1-0-with-ai-agent-control-via-mcp-and-interactive-tutorials-70585?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70585
+  > DWP16 has updated DWP-16 , its 16-channel synthesizer, sampler and sequencer for macOS and Windows, to version 3.1.0. Changes in this update Support for the Model Context Protocol (MCP) lets a compatible external AI agent with local access edit patches, sequence notes and route modulation inside the instrument. For example, a producer can ask the agent to place a kick on each beat and program…
 - 6.0 | news | 1 sources: KVR Audio top stories | 2026-12-13 | Cognitone updates Synfire Pro to v3.5 MCP | https://www.kvraudio.com/news/cognitone-updates-synfire-pro-to-v3-5-mcp-70562?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70562
   > Cognitone has updated Synfire Pro , its music prototyping studio, to v3.5 MCP. Feature Enhancements Synfire Pro MCP: Claude, ChatGPT, or local AI models take control of Synfire to collaborate with you on projects, audio setup, learning, factories, and composing. Synthesizer V Studio Bridge: Synfire connects to the vocal synth and supplies it with lyrics and MIDI (MCP capable). Similarity search…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-14 | sample.cloud SampleCloud Chameleon | https://www.kvraudio.com/product/samplecloud-chameleon-by-sample-cloud?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42279
   > SampleCloud Chameleon is a free instrument plugin that turns into the synth a preset is made for. Browse the sample.cloud preset catalog right inside the plugin, filtered to the synths you actually have installed. One click loads that synth (CLAP or VST3) from your computer, applies the preset, and saves both with your project. Made a sound you like? Upload it from the plugin to your sample.cloud…
+- 5.5 | news | 2 sources: Synth Anatomy; Gearnews | 2026-12-14 | Supercritical Redshift 6: desktop analog polysynth gets Delta Wave DCO engine in firmware 2.0 | https://synthanatomy.com/2026/12/supercritical-redshift-6-desktop-analog-poly-synth-with-demon-core-and-mpe.html
+  > Supercritical Redshift 6: the innovative Delta Wave DCO engine in firmware 2.0 takes the polysynth into an all-new dimension of analog synthesis. When…
+  also: https://www.gearnews.com/supercritical-redshift-6-from-modular-to-desktop/
+- 5.5 | news | 2 sources: KVR new plugins & apps; KVR Audio effects news | 2026-12-14 | Tonefield Audio releases ToneDraw Vocal Effects Plugin for Windows and macOS | https://www.kvraudio.com/news/tonefield-audio-releases-tonedraw-vocal-effects-plugin-for-windows-and-macos-70580?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70580
+  > Tonefield Audio has released ToneDraw , a vocal effects plugin for Windows and macOS (VST3 and AU) in which effects are drawn directly onto a word in the…
+  also: https://www.kvraudio.com/product/tonedraw-by-tonefield-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42292 https://www.kvraudio.com/news/tonefield-audio-tonedraw-55-99-until-december-18-70582?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70582
 - 5.5 | news | 2 sources: KVR new plugins & apps; KVR Audio instruments news | 2026-12-13 | Quasi Audio Elegant – hypnotic basses and rolling arpeggios (AU / VST3) | https://www.kvraudio.com/product/elegant-hypnotic-basses-and-rolling-arpeggios-au-vst3-by-quasi-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42269
-  > ELEGANT — hypnotic basses and rolling arpeggios. Some synths shout. Elegant seduces. Hold one key and a bass line starts circling that you do not want to stop: pure tone, silky filter, arpeggios that shimmer and pull you in. Synth, step sequencer and drum machine in one window, inside your DAW. The sound. * Saw, pulse and three flavours of sub oscillator, plus noise, FM and pulse width modulation…
+  > ELEGANT — hypnotic basses and rolling arpeggios. Some synths shout. Elegant seduces. Hold one key and a bass line starts circling that you do not want to stop:…
   also: https://www.kvraudio.com/news/quasi-audio-releases-elegant---a-synth-for-hypnotic-basses-and-rolling-arpeggios-au-and-vst3-70564?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70564
 - 5.5 | news | 2 sources: KVR new plugins & apps; Rekkerd | 2026-12-13 | Revealed Recordings Revealed Diva Stab Shots Vol. 2 | https://www.kvraudio.com/product/revealed-diva-stab-shots-vol-2-by-revealed-recordings?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42268
   > Revealed Diva Stab Shots Vol. 2 is a collection of 200 samples built around vintage synth hits, powerful Techno Rave stabs, and nostalgic 90s House chords.…
@@ -251,12 +258,6 @@
   > Disillusioned with the industry, Alex Ridha found a new voice for Boys Noize on 7LLVSION through a GRP A4 synth, talk box and Arabic vocals
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-14 | Ghost Society Full Send Snare | https://www.kvraudio.com/product/full-send-snare-by-ghost-society?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42281
   > The Full Send Snare is the snare from Full Send Drums Vol. 1, recorded at Electric Bear Studios in Mansfield, UK: a Pearl Sensitone 14 x 6.5 nickel-over-brass,…
-- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-14 | MixFolio Audio RÄCKWERK | https://www.kvraudio.com/product/raeckwerk-by-mixfolio-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42280
-  > RÄCKWERK — Modular Multi-Effects Rack RÄCKWERK is a modular multi-effects plugin featuring 20 individually designed audio processors within an eight-slot…
-- 4.0 | news | 1 sources: Rekkerd | 2026-12-14 | Native Instruments Skanner XT hybrid synth & sampler on sale for $5 USD | https://rekkerd.org/native-instruments-skanner-xt-hybrid-synth-sampler-on-sale/
-  > Plugin Boutique has announced an exclusive limited time Advent Sale on Skanner XT by Native Instruments, offering 89% off on the Reaktor Player-powered…
-- 4.0 | news | 1 sources: Rekkerd | 2026-12-14 | Roland D-50 Linear Synthesizer plugin on sale for $49 USD | https://rekkerd.org/roland-d-50-linear-synthesizer-plugin-on-sale/
-  > Plugin Boutique has launched an exclusive “Plugin of the Week” sale on the D-50 software synthesizer by Roland, offering a 67% discount for the next few days.…
 
 ## culture (76 stories)
 - 4.0 | news | 1 sources: Polygon | 2026-12-14 | Pokémon Horizons Officially Returns to Netflix in 2027 | https://www.polygon.com/pokemon-horizons-season-4-netflix-2027-release-date/
