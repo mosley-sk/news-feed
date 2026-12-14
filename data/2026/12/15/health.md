@@ -1,0 +1,34 @@
+# health — 2026-12-15 (Tokyo) — 31 items
+# kind | source | published | title | link
+
+- news | Medical Xpress | 2026-12-14 | Scientists develop toolkit to transform research on women's aging | https://medicalxpress.com/news/2026-12-scientists-toolkit-women-aging.html
+- news | Medical Xpress | 2026-12-14 | Smaller bites, more protein: US fast food adapts to weight-loss drugs | https://medicalxpress.com/news/2026-12-smaller-protein-fast-food-weight.html
+- news | Medical Xpress | 2026-12-14 | Study finds vast majority of pregnant participants had iron deficiency | https://medicalxpress.com/news/2026-12-vast-majority-pregnant-iron-deficiency.html
+- news | Medical Xpress | 2026-12-14 | Adding ivosidenib to acute myeloid leukemia treatment markedly improves outcomes | https://medicalxpress.com/news/2026-12-adding-ivosidenib-acute-myeloid-leukemia.html
+- news | Medical Xpress | 2026-12-14 | Base-editing treatment for sickle cell disease significantly reduces severe pain episodes | https://medicalxpress.com/news/2026-12-base-treatment-sickle-cell-disease.html
+- news | Medical Xpress | 2026-12-14 | Main test for hemophilia A found to be unreliable in women | https://medicalxpress.com/news/2026-12-main-hemophilia-unreliable-women.html
+- news | Medical Xpress | 2026-12-14 | Gut microbes from healthy donors help ward off higher-grade graft-versus-host disease following stem cell transplant | https://medicalxpress.com/news/2026-12-gut-microbes-healthy-donors-ward.html
+- news | Medical Xpress | 2026-12-14 | Australia's tick allergy hotspots revealed | https://medicalxpress.com/news/2026-12-australia-allergy-hotspots-revealed.html
+- news | Medical Xpress | 2026-12-14 | Co-infusing two CAR T-cell therapies shows promise for hard-to-treat B-cell acute lymphoblastic leukemia | https://medicalxpress.com/news/2026-12-infusing-car-cell-therapies-hard.html
+- news | Medical Xpress | 2026-12-14 | Dormant virus may prompt brain immune cells to prune too many synapses | https://medicalxpress.com/news/2026-12-dormant-virus-prompt-brain-immune.html
+- news | Medical Xpress | 2026-12-14 | Blood-replacing transfusions improve outcomes for patients with sickle cell disease | https://medicalxpress.com/news/2026-12-blood-transfusions-outcomes-patients-sickle.html
+- news | Medical Xpress | 2026-12-14 | Nearly 40% of patients starting CAR T-cell therapy or bispecific antibodies report financial hardship | https://medicalxpress.com/news/2026-12-patients-car-cell-therapy-bispecific.html
+- news | Medical Xpress | 2026-12-14 | Innovative MRI technique assesses aortic risk during exercise | https://medicalxpress.com/news/2026-12-mri-technique-aortic.html
+- news | Medical Xpress | 2026-12-14 | Hollywood-style motion capture creates first 3D movies of 78,000 people's hearts | https://medicalxpress.com/news/2026-12-hollywood-style-motion-capture-3d.html
+- news | Medical Xpress | 2026-12-14 | Irregularly timed sleep is common among young adults—but often unmanaged | https://medicalxpress.com/news/2026-12-irregularly-common-young-adults-unmanaged.html
+- news | Medical Xpress | 2026-12-14 | The food–mood cycle affecting Australians with MS | https://medicalxpress.com/news/2026-12-foodmood-affecting-australians-ms.html
+- news | Medical Xpress | 2026-12-14 | Is your gut aging your brain? Study links microbiome with brain health and neurodegeneration | https://medicalxpress.com/news/2026-12-gut-aging-brain-links-microbiome.html
+- news | Medical Xpress | 2026-12-14 | Forgotten 1930s vials reveal trials that paved the way for penicillin | https://medicalxpress.com/news/2026-12-forgotten-1930s-vials-reveal-trials.html
+- news | Medical Xpress | 2026-12-14 | COVID-19 associated with nearly twice the risk of autoimmune rheumatic diseases requiring treatment | https://medicalxpress.com/news/2026-12-covid-autoimmune-rheumatic-diseases-requiring.html
+- news | STAT News | 2026-12-14 | STAT+: From two investors, a look at the future of medical data | https://www.statnews.com/2026/12/14/highlander-health-amy-abernethy-invest-clinical-trials-medical-data/?utm_campaign=rss
+- news | STAT News | 2026-12-14 | What does it mean to be ‘cured’ of a cancer? | https://www.statnews.com/2026/12/14/health-news-how-to-decide-if-a-cancer-is-cured/?utm_campaign=rss
+- news | STAT News | 2026-12-14 | STAT+: Oruka Therapeutics’ psoriasis drug succeeds in key study, setting it up to potentially rival Skyrizi | https://www.statnews.com/2026/12/14/oruka-therapeutics-psoriasis-drug-trial/?utm_campaign=rss
+- news | STAT News | 2026-12-14 | STAT+: Next-generation blood thinner from Bristol Myers Squibb, J&J fails another key trial | https://www.statnews.com/2026/12/14/bristol-myers-squibb-blood-thinner-trial/?utm_campaign=rss
+- news | STAT News | 2026-12-14 | STAT+: Cabaletta Bio pauses CAR-T trials after death in autoimmune study | https://www.statnews.com/2026/12/14/cabaletta-bio-car-t-patient-death-autoimmune-disease-study/?utm_campaign=rss
+- news | STAT News | 2026-12-14 | STAT+: Pharmalittle: We’re reading about a nearing AstraZeneca deal, U.K. rules on mRNA cancer therapies, and more | https://www.statnews.com/pharmalot/2026/12/14/astrazeneca-nearing-rhythm-deal-uk-mrna-cancer-therapy-guidance/?utm_campaign=rss
+- news | STAT News | 2026-12-14 | STAT+: Capricor Therapeutics replaces CEO following FDA rejection | https://www.statnews.com/2026/12/14/capricor-therapeutics-replaces-ceo-following-fda-rejection/?utm_campaign=rss
+- news | ScienceDaily top health | 2026-12-14 | Nearly 3 in 4 deceased NFL players had a degenerative brain disease, study estimates | https://www.sciencedaily.com/releases/2026/12/261213035430.htm
+- news | ScienceDaily top health | 2026-12-14 | Pomegranate compound boosts heart function by up to 80% in early tests | https://www.sciencedaily.com/releases/2026/12/261212221851.htm
+- news | ScienceDaily top health | 2026-12-14 | 5 things Stanford scientists say you’re getting wrong about protein | https://www.sciencedaily.com/releases/2026/12/261214013840.htm
+- news | ScienceDaily top health | 2026-12-14 | The secret to deeper, more restorative sleep may begin long before bedtime | https://www.sciencedaily.com/releases/2026/12/261211205623.htm
+- news | ScienceDaily top health | 2026-12-14 | Common diabetes drug fights heart-damaging inflammation in just two weeks | https://www.sciencedaily.com/releases/2026/12/261214013832.htm

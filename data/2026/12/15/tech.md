@@ -1,0 +1,23 @@
+# tech — 2026-12-15 (Tokyo) — 20 items
+# kind | source | published | title | link
+
+- news | 404 Media | 2026-12-14 | Goodbye Marathon, the Most Beautiful and Tragic Game I Ever Played | https://www.404media.co/goodbye-marathon-the-most-beautiful-and-tragic-game-i-ever-played-symbiosis-update/
+- news | Ars Technica | 2026-12-14 | The Soviet space program was born there—now it's part of NASA's new Moon program | https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/
+- news | Hacker News (200+ points) | 2026-12-14 | Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log | https://github.com/google-antigravity/antigravity-cli/issues/1641
+- news | Hacker News (200+ points) | 2026-12-14 | GitHub Sponsors is still not paying thousands of dollars to open source devs | https://tadhglewis.dev/github-sponsors-not-paid/
+- news | Hacker News (200+ points) | 2026-12-14 | DeepSeek-v4.1-Flash-1214 | https://api-docs.deepseek.com/zh-cn/updates/
+- news | MIT Technology Review | 2026-12-14 | The Download: AI clones of doctors and not-quite-breakthroughs | https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/
+- news | Techmeme | 2026-12-14 | Ampere Analysis expects global streaming subscription revenue to hit a record $175B in 2026, or $198B with ad revenue, passing pay-TV's $164B for the first time (Scott Roxborough/The Hollywood Reporter) | https://www.techmeme.com/261214/p21#a261214p21
+- news | Techmeme | 2026-12-14 | DeepSeek releases DeepSeek-V4.1-Flash-1214, an MIT-licensed 550B MoE model that shows rapid benchmark gains in coding and RSI tasks compared to frontier models (Interconnects AI) | https://www.techmeme.com/261214/p22#a261214p22
+- news | Techmeme | 2026-12-14 | DeepSeek says it trained V4.1-Flash-1214 using a hybrid setup of unnamed Nvidia chips and domestic Huawei Ascend 950DT GPUs, as the US expands its curbs (Saritha Rai/Bloomberg) | https://www.techmeme.com/261214/p23#a261214p23
+- news | Techmeme | 2026-12-14 | Database management startup ClickHouse raised a $500M Series E at a $25.5B valuation and says it expects to pass $500M in annualized revenue by the end of 2026 (Rebecca Torrence/Bloomberg) | https://www.techmeme.com/261214/p24#a261214p24
+- news | Techmeme | 2026-12-14 | UK PM Andy Burnham says the government is "almost certain" Russia's FSB was behind a cyberattack on UK energy infrastructure over the summer, calling it a first (Lucy Fisher/Financial Times) | https://www.techmeme.com/261214/p25#a261214p25
+- news | Techmeme | 2026-12-14 | SCOTUS declines to hear Apple's appeal challenging the ITC's December 2023 import ban on Apple Watches in its long-running dispute with Danaher-owned Masimo (Blake Brittain/Reuters) | https://www.techmeme.com/261214/p26#a261214p26
+- news | Techmeme | 2026-12-14 | Source: Nscale has been in discussions with Nvidia about a financial guarantee that would help it secure loans to keep building a data center to serve Anthropic (Cory Weinberg/New York Times) | https://www.techmeme.com/261214/p27#a261214p27
+- news | The Register | 2026-12-14 | Remember Gumtree? Time to change that password | https://www.theregister.com/security/2026/12/14/remember-gumtree-time-to-change-that-password/5316351
+- news | The Register | 2026-12-14 | UK nuclear fusion agency pulls plug on Microsoft services after cyberattack | https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366
+- news | The Register | 2026-12-14 | UK watchdog pulls the plug on £2B Netomnia takeover | https://www.theregister.com/networks/2026/12/14/uk-watchdog-pulls-the-plug-on-2b-netomnia-takeover/5316362
+- news | The Register | 2026-12-14 | Microsoft's NemesIIS nightmare deepens as ransomware crews pile in | https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408
+- news | The Register | 2026-12-14 | Users report December Windows 11 update falling at the final hurdle | https://www.theregister.com/os-platforms/2026/12/14/users-report-december-windows-11-update-falling-at-the-final-hurdle/5316324
+- news | The Verge | 2026-12-14 | Stack Overflow’s boss insists it isn’t dying | https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex
+- news | The Verge | 2026-12-14 | First Love is the most charming synth I’ve played in a long time | https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on

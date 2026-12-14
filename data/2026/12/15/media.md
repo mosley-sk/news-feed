@@ -1,0 +1,64 @@
+# media — 2026-12-15 (Tokyo) — 61 items
+# kind | source | published | title | link
+
+- news | Adweek | 2026-12-14 | Meta’s Muse Drove 9X More Conversions Than ChatGPT for This Tea Brand | https://www.adweek.com/media/metas-muse-drove-9x-more-conversions-than-chatgpt-for-this-tea-brand/
+- news | Adweek | 2026-12-14 | Prada’s Rebrand Shows Why Boring Corporate Names Work | https://www.adweek.com/brand-marketing/pradas-rebrand-shows-why-boring-corporate-names-work/
+- news | Adweek | 2026-12-14 | ADWEEK Creative 100 2027 Now Open for Nominations | https://www.adweek.com/creativity/adweek-creative-100-2027-now-open-for-nominations/
+- news | Adweek | 2026-12-14 | Week of Nov 30 Cable News Ratings: Viewers Return After Thanksgiving Week | https://www.adweek.com/tvnewser/week-of-nov-30-2026-cable-news-ratings/
+- news | Adweek | 2026-12-14 | Mariah Carey and Santa Spill the Tea in Uber Courier’s Holiday Ad | https://www.adweek.com/creativity/mariah-carey-and-santa-spill-the-tea-in-uber-couriers-holiday-ad/
+- news | Billboard | 2026-12-14 | Rosalía LUX Tour Concert Film Coming to Amazon Music & Prime Video | https://www.billboard.com/music/latin/rosalia-lux-tour-film-amazon-release-date-1236404563/
+- news | Billboard | 2026-12-14 | Andrew Gold & Ron Miller Posthumously Inducted Into Songwriters Hall of Fame | https://www.billboard.com/music/awards/andrew-gold-ron-miller-songwriters-hall-of-fame-inducted-1236403827/
+- news | Billboard | 2026-12-14 | 2027 Entertainment Law Initiative Event to Honor Attorney Louise C. West: ‘Tireless Advocate for Pay Parity’ | https://www.billboard.com/pro/entertainment-law-initiative-2027-event-honor-louise-c-west/
+- news | Billboard | 2026-12-14 | Taylor Swift Celebrates 37th Birthday With an Adorable Throwback Pic and Sweet Message to Swifties: ‘I Love You Guys’ | https://www.billboard.com/music/pop/taylor-swift-celebrates-37th-birthday-throwback-pic-message-1236405823/
+- news | Billboard | 2026-12-14 | Billie Eilish, Olivia Rodrigo, Chappell Roan Add Their Support to Massachusetts Ticketing Reform Act | https://www.billboard.com/pro/olivia-rodrigo-billie-eilish-massachusetts-ticket-reform/
+- news | Billboard | 2026-12-14 | Coincidence? Yeah, Right — Kansas City Chiefs Celebrate Travis Kelce’s Magic No. 13 Career Milestone on Taylor Swift’s Bday | https://www.billboard.com/music/music-news/chiefs-celebrate-travis-kelce-13-season-record-swift-bday-1236405828/
+- news | Billboard | 2026-12-14 | Biggest Music Business Stories of 2026: AI, Live Nation, Labels | Billboard On the Record | https://www.billboard.com/video/biggest-music-business-stories-2026-on-the-record/
+- news | Billboard | 2026-12-14 | Camilo on Coffee Rituals, Family & Touring | Cafecito Con | https://www.billboard.com/video/camilo-on-coffee-rituals-family-touring/
+- news | Billboard | 2026-12-14 | The 10 Biggest Latin Music Stories of 2026 | https://www.billboard.com/lists/biggest-latin-music-stories-2026/
+- news | Deadline | 2026-12-14 | ‘Capturing Bigfoot’ Film Getting UK Release With Sky | https://deadline.com/2026/12/capturing-bigfoot-film-getting-uk-release-with-sky-1237249390/
+- news | Deadline | 2026-12-14 | San Sebastian Confirms New Executive Team | https://deadline.com/2026/12/san-sebastian-executive-team-2027-1237249397/
+- news | Deadline | 2026-12-14 | AMC Theatres Seeing $100M+ Combined Presales Record For ‘Doomsday’ & ‘Dune 3’ | https://deadline.com/2026/12/doomsday-dune-3-amc-presales-record-box-office-1237249305/
+- news | Deadline | 2026-12-14 | Broadway’s ‘Just In Time’ Bobby Darin Bio-Musical Announces Closing | https://deadline.com/2026/12/just-in-time-closing-broadway-1237249265/
+- news | Deadline | 2026-12-14 | Berlin’s EFM Says Stands Sold Out; Teases Program, New Queer Pavilion & First Speakers Including BBC & Neon Execs | https://deadline.com/2026/12/berlin-efm-teases-2027-program-queer-pavilion-speakers-bbc-1237249385/
+- news | Deadline | 2026-12-14 | Acclaimed ‘I Became We’ To Get Commercial Off Broadway Transfer From Scott Rudin & Barry Diller | https://deadline.com/2026/12/i-became-we-scott-rudin-barry-diller-off-broadway-1237248599/
+- news | Deadline | 2026-12-14 | Canadian Sports Stars Assemble For CBC Series ‘Kid Meets Pro’ | https://deadline.com/2026/12/blue-jays-canadiens-raptors-stars-cbc-kid-meets-pro-series-1237249445/
+- news | Deadline | 2026-12-14 | Unifrance Rendez-Vous In Paris Unveils Opening Film & Details Two-Part Edition | https://deadline.com/2026/12/unifrance-rendez-vous-paris-opening-film-two-part-edition-1237249488/
+- news | Deadline | 2026-12-14 | CAA Signs ‘Pour Minds’ Podcasters Drea Nicole & Lex P | https://deadline.com/2026/12/caa-signs-drea-nicole-lex-p-pour-minds-podcast-1237249370/
+- news | Deadline | 2026-12-14 | ‘The Greatest Showman The Musical’ Extends Run To 2028 | https://deadline.com/2026/12/the-greatest-showman-the-musical-extends-run-2028-1237249492/
+- news | Music Ally | 2026-12-14 | Yourope and FEAT publish guide to help promoters fight ticket touts | https://musically.com/2026/12/14/yourope-and-feat-publish-guide-to-help-promoters-fight-ticket-touts/
+- news | Music Ally | 2026-12-14 | Study suggests Americans regret social media more than music | https://musically.com/2026/12/14/study-suggests-americans-regret-social-media-more-than-music/
+- news | Music Ally | 2026-12-14 | Traxure alerts artists when releases go missing from streaming | https://musically.com/2026/12/14/traxure-alerts-artists-when-releases-go-missing-from-streaming/
+- news | Music Ally | 2026-12-14 | Shazam ‘Popular Segments’ shows when fans reach for the app | https://musically.com/2026/12/14/shazam-popular-segments-shows-when-fans-reach-for-the-app/
+- news | Music Ally | 2026-12-14 | BBC’s chart show won’t play AI protest song ‘Touched by the BBC’ | https://musically.com/2026/12/14/bbcs-chart-show-wont-play-ai-protest-song-touched-by-the-bbc/
+- news | Music Ally | 2026-12-14 | PNK Audio is building virtual AI versions of Korean instruments | https://musically.com/2026/12/14/pnk-audio-is-building-virtual-ai-versions-of-korean-instruments/
+- news | Music Ally | 2026-12-14 | Judge clears way for Washington D.C. ticket-resale cap in January | https://musically.com/2026/12/14/judge-clears-way-for-washington-d-c-ticket-resale-cap-in-january/
+- news | Music Ally | 2026-12-14 | ElevenLabs releases ‘Impact Album’ of AI-restored artist voices | https://musically.com/2026/12/14/elevenlabs-releases-impact-album-of-ai-restored-artist-voices/
+- news | Music Ally | 2026-12-14 | Behind The Campaign: Wade Forster | https://musically.com/2026/12/14/behind-the-campaign-wade-forster/
+- news | Nieman Lab | 2026-12-14 | Media and tech will face major policy changes | https://www.niemanlab.org/2026/12/media-and-tech-will-face-major-policy-changes/
+- news | Nieman Lab | 2026-12-14 | Newsrooms tighten their belts | https://www.niemanlab.org/2026/12/newsrooms-tighten-their-belts/
+- news | Nieman Lab | 2026-12-14 | Journalists find their people | https://www.niemanlab.org/2026/12/journalists-find-their-people/
+- news | Nieman Lab | 2026-12-14 | Re-democratization will prioritize local news | https://www.niemanlab.org/2026/12/re-democratization-will-prioritize-local-news/
+- news | Nieman Lab | 2026-12-14 | You cannot go it alone. Not even you. | https://www.niemanlab.org/2026/12/you-cannot-go-it-alone-not-even-you/
+- news | Nieman Lab | 2026-12-14 | You will be told again and again to stay away from news | https://www.niemanlab.org/2026/12/you-will-be-told-again-and-again-to-stay-away-from-news/
+- news | Nieman Lab | 2026-12-14 | We finally realize that journalism is a viable business model — and act like it | https://www.niemanlab.org/2026/12/we-finally-realize-that-journalism-is-a-viable-business-model-and-act-like-it/
+- news | Nieman Lab | 2026-12-14 | The creator tension in newsrooms boils over | https://www.niemanlab.org/2026/12/the-creator-tension-in-newsrooms-boils-over/
+- news | Nieman Lab | 2026-12-14 | The race for attention pivots to value | https://www.niemanlab.org/2026/12/the-race-for-attention-pivots-to-value/
+- news | Nieman Lab | 2026-12-14 | F%$* it, let’s make a lot of games | https://www.niemanlab.org/2026/12/f-it-lets-make-a-lot-of-games/
+- news | Nieman Lab | 2026-12-14 | We’ll stop talking about Gen Z and start including them | https://www.niemanlab.org/2026/12/well-stop-talking-about-gen-z-and-start-including-them/
+- news | Nieman Lab | 2026-12-14 | AI comes for the mission | https://www.niemanlab.org/2026/12/ai-comes-for-the-mission/
+- news | Nieman Lab | 2026-12-14 | To stay ahead of AI, news will need to take new shapes | https://www.niemanlab.org/2026/12/to-stay-ahead-of-ai-news-will-need-to-take-new-shapes/
+- news | Nieman Lab | 2026-12-14 | Nonpartisanship is a luxury for independent creators | https://www.niemanlab.org/2026/12/nonpartisanship-is-a-luxury-for-independent-creators/
+- news | Nieman Lab | 2026-12-14 | IRL experiences strike back | https://www.niemanlab.org/2026/12/irl-experiences-strike-back/
+- news | Nieman Lab | 2026-12-14 | The battle for information will be fought on the field of rewriting memory | https://www.niemanlab.org/2026/12/the-battle-for-information-will-be-fought-on-the-field-of-rewriting-memory/
+- news | Nieman Lab | 2026-12-14 | The South has more to say. Journalism should start listening. | https://www.niemanlab.org/2026/12/ready-its-a-good-one-the-south-has-more-to-say-journalism-should-start-listening/
+- news | Nieman Lab | 2026-12-14 | The most ambitious journalism of the AI era will be software | https://www.niemanlab.org/2026/12/the-most-ambitious-journalism-of-the-ai-era-will-be-software/
+- news | Nieman Lab | 2026-12-14 | AI agents will write more of our news | https://www.niemanlab.org/2026/12/ai-agents-will-write-more-of-our-news/
+- news | Nieman Lab | 2026-12-14 | Newsroom leaders will blame AI for a crisis they built themselves | https://www.niemanlab.org/2026/12/newsroom-leaders-will-blame-ai-for-a-crisis-they-built-themselves/
+- news | Podnews | 2026-12-14 | Ad growth to slow in 2027, says new WARC forecast | https://podnews.net/update/ad-growth-2027-slowing
+- news | The Ankler | 2026-12-14 | Exclusive: Two Top UMG Women Out Amid Music’s Female Brain Drain | https://theankler.com/exclusive-two-top-umg-women-out-amid-musics-female-brain-drain/
+- news | TheWrap | 2026-12-14 | ‘The Voice: Celebrity’ Locks February Premiere on NBC, Reveals 18 Contestants | https://www.thewrap.com/creative-content/tv-shows/the-voice-celebrity-release-date-nbc-cast/
+- news | TheWrap | 2026-12-14 | Time Is Running Out for the Federal Film Tax Credit. Here’s What Happens if It Gets Punted to 2027 | https://www.thewrap.com/industry-news/public-policy-legal/state-of-federal-film-tax-credit-analysis/
+- news | TheWrap | 2026-12-14 | ‘Avengers: Doomsday,’ ‘Dune: Part Three’ Break AMC Presale Record to Top $100 Million | https://www.thewrap.com/industry-news/box-office/avengers-doomsday-dune-part-three-amc-presale-record/
+- news | TheWrap | 2026-12-14 | Time’s Most Valuable Asset Isn’t Its Magazine | https://www.thewrap.com/media-platforms/journalism/media-front-time-magazine-business-model-analysis/
+- news | TheWrap | 2026-12-14 | Rob Reiner’s Son Jake Disputes Reports of Conan O’Brien Party Quarrel Involving Nick: ‘It Wouldn’t Happen’ | https://www.thewrap.com/culture-lifestyle/culture/jake-reiner-denies-reports-rob-nick-reiner-fight-conan-obrien-holiday-party/
+- news | TheWrap | 2026-12-14 | ‘A View From the Bridge’ Off Broadway Review: Sam Rockwell, Alfred Molina Make Harrowing Return to the Waterfront | https://www.thewrap.com/creative-content/theater/a-view-from-the-bridge-off-broadway-review-sam-rockwell-alfred-molina-carla-gugino/

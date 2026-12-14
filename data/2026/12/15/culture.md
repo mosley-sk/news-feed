@@ -1,0 +1,36 @@
+# culture — 2026-12-15 (Tokyo) — 33 items
+# kind | source | published | title | link
+
+- news | Mashable | 2026-12-14 | The 5 biggest GTA 6 moments of 2026 | https://mashable.com/entertainment/biggest-gta-6-moments-of-2026
+- news | Mashable | 2026-12-14 | T-Mobile is giving away the iPhone 18 Pro or Galaxy S26+ with no trade-in required: How it works | https://mashable.com/tech/dec-14-iphone-18-pro-galaxy-s26-plus-t-mobile-deals
+- news | Mashable | 2026-12-14 | This app makes it easier to fit books into your busy schedule | https://mashable.com/tech/dec-14-headway-premium-lifetime-subscription
+- news | Mashable | 2026-12-14 | AdultFriendFinder vs. Grindr: Which is better for hooking up? | https://mashable.com/life/adultfriendfinder-vs-grindr-which-is-better-for-hooking-up
+- news | Mashable | 2026-12-14 | Apples 2027 is going to be absolutely massive, if this new report is true | https://mashable.com/tech/apple-2027-all-new-product-rumor
+- news | Mashable | 2026-12-14 | SNL mocks Anthropic CEO Dario Amodei with deeply awkward parody interview | https://mashable.com/entertainment/snl-anthropic-ceo-parody-interview
+- news | Mashable | 2026-12-14 | The Fitbit Versa 4 just got its biggest price drop since January — save $80 before Christmas | https://mashable.com/life/dec-14-fitbit-versa-deal
+- news | Mashable | 2026-12-14 | The Beats Powerbeats Pro 2 are back at their lowest-ever price: Get $70 off before Christmas | https://mashable.com/tech/dec-14-beats-powerbeats-pro-2-deal
+- news | Mashable | 2026-12-14 | Last-minute Kindle deal: The Kindle Scribe is $100 off right now at Amazon | https://mashable.com/tech/dec-14-amazon-kindle-scribe-deal
+- news | Mashable | 2026-12-14 | The Garmin vívoactive 6 is on sale in time for Christmas — save $50 right now | https://mashable.com/life/dec-14-garmin-vivoactive-6-deal
+- news | Mashable | 2026-12-14 | The 2026 Kindle Paperwhite gets a proper discount for Christmas — act fast to save $30 | https://mashable.com/tech/dec-14-kindle-paperwhite-deal
+- news | Mashable | 2026-12-14 | GTA 6 finally gets a true price drop on PS5 — save $10 now at Woot | https://mashable.com/tech/dec-14-gta-6-ps5-deal
+- news | Mashable | 2026-12-14 | Robert DeNiro storms off SNL midway through sketch | https://mashable.com/entertainment/robert-deniro-storms-off-snl-sketch
+- news | Mashable | 2026-12-14 | McDonald’s launches ‘Home Alone’ holiday meal: How to claim free collectible socks and pizza-inspired sides | https://mashable.com/life/mcdonalds-free-home-alone-meal-collectibles-how-to-claim
+- news | Mashable | 2026-12-14 | Get 3 years of Surfshark VPN for $58.79 | https://mashable.com/tech/dec-14-surfshark-vpn-starter-plan
+- news | Mashable | 2026-12-14 | The Pokémon TCG Prismatic Evolutions Elite Trainer Box is down to its lowest-ever price at Walmart — save $80 while stocks last | https://mashable.com/life/dec-14-pokemon-tcg-prismatic-evolutions-trainer-box-deal
+- news | Mashable | 2026-12-14 | The Pokémon TCG 30th Celebration Ultra-Premium Collection gets a price cut at Amazon: Shop for $374.99 | https://mashable.com/life/dec-14-pokemon-tcg-30th-celebration-ultra-premium-collection-deal
+- news | Mashable | 2026-12-14 | Magic: The Gatherings Klingon Fury Star Trek Commander Deck is down to a record-low price — get 44% off | https://mashable.com/life/dec-14-magic-the-gathering-star-trek-commander-deck-klingon-fury-deal
+- news | Mashable | 2026-12-14 | All Things Mobile 2026 rewind: The most unforgettable mobile moments (video marathon) | https://mashable.com/tech/all-things-mobile-2026-rewind-unforgettable-mobile-moments
+- news | Mashable | 2026-12-14 | The Pokémon TCG Delta Reign Booster Display Box is under $190 at Amazon | https://mashable.com/life/dec-14-pokemon-tcg-delta-reign-booster-display-box-deal
+- news | Mashable | 2026-12-14 | Burger King is giving away 100,000 Snoopy beanies for free: How to claim today | https://mashable.com/life/burger-king-free-snoopy-beanie-giveaway-how-to-claim
+- news | Polygon | 2026-12-14 | Path of Exile 2 Sees Nearly a Million Players Online After 1.0 Launch | https://www.polygon.com/path-of-exile-2-steam-players-launch/
+- news | Polygon | 2026-12-14 | The Star Wars: KOTOR Remake Is Being Designed ‘The Way BioWare Thought 20 Years Ago’ | https://www.polygon.com/star-wars-kotor-remake-bioware-interview/
+- news | Polygon | 2026-12-14 | Star Wars: KOTOR Remake ‘Adding a Little Bit’ That Fans Have Been ‘Speculating’ Over for Years | https://www.polygon.com/star-wars-kotor-remake-interview/
+- news | Polygon | 2026-12-14 | Steam’s New Breakout Hit Is A ‘Russian Roulette Drinking Survival’ Game | https://www.polygon.com/drunken-goddess-reflux-2-million-sales-milestone-ai-accusations/
+- news | Polygon | 2026-12-14 | Unwatchable R-Rated Batman Movie Makes The Dark Knight Rises Look Like a Masterpiece | https://www.polygon.com/batman-knightquest-review/
+- news | Polygon | 2026-12-14 | Genshin Impact version 7.3 release time in your time zone | https://www.polygon.com/genshin-impact-version-7-3-release-times-maintenance-end/
+- news | Polygon | 2026-12-14 | Saros' Rahul Kohli May Quit Video Games: 'The Audience Already Has Knives Out' | https://www.polygon.com/saros-rahul-kohli-done-with-video-games-troy-baker-conversation/
+- news | Polygon | 2026-12-14 | Marvel Boss Officially Confirms One Fan-Favorite Hero Is Missing From Avengers: Doomsday | https://www.polygon.com/avengers-doomsday-secret-wars-miles-morals-appearance/
+- news | Polygon | 2026-12-14 | Fortnite Officially Reveals Avengers Doomsday Event and Skins | https://www.polygon.com/fortnite-avengers-doomsday-collab-reveal/
+- news | Rolling Stone | 2026-12-14 | ‘Cuba Is Next’: The Blacked Out and Hungry Island in Free Fall | https://www.rollingstone.com/politics/politics-features/cuba-free-fall-trump-1235673577/
+- news | Rolling Stone | 2026-12-14 | David Bowie to Receive U.N.’s Inaugural Global Limelight Award | https://www.rollingstone.com/music/music-news/david-bowie-receive-un-inaugural-global-limelight-award-1235674760/
+- news | Rolling Stone | 2026-12-14 | Christopher Nolan: ‘Movies Are Too Important to Me to Half-Ass It’ | https://www.rollingstone.com/tv-movies/tv-movie-features/christopher-nolan-the-odyssey-interview-1235673968/

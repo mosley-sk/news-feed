@@ -1,0 +1,44 @@
+# science — 2026-12-15 (Tokyo) — 41 items
+# kind | source | published | title | link
+
+- journal | Nature | 2026-12-14 | Author Correction: Mitochondrial origins of the pressure to sleep | https://www.nature.com/articles/s41586-026-11527-y
+- journal | Nature | 2026-12-14 | How the G20 can support disaster resilience | https://www.nature.com/articles/d41586-026-04039-2
+- journal | Nature | 2026-12-14 | The best science images of 2026 — Nature ’s picks | https://www.nature.com/articles/d41586-026-03984-2
+- journal | Nature | 2026-12-14 | Eat, shoot or leave: how should we handle invasive species? | https://www.nature.com/articles/d41586-026-04037-4
+- journal | Nature | 2026-12-14 | ‘Unplug’ — the best way to resist the rise of the artificial state | https://www.nature.com/articles/d41586-026-04038-3
+- journal | Nature | 2026-12-14 | Beyond Marie Skłodowska-Curie: women in science need more than one role model | https://www.nature.com/articles/d41586-026-03458-5
+- journal | Nature Communications | 2026-12-14 | Emergent directedness in social contagion | https://www.nature.com/articles/s41467-026-79967-8
+- journal | Nature Communications | 2026-12-14 | Integrative multi-omics identifies gut microbiome and branched-chain amino acid associations with menstrual irregularity in Asian women | https://www.nature.com/articles/s41467-026-80036-3
+- journal | Nature Communications | 2026-12-14 | Protonic thermoelectric effect of superionic H 2 O and magnetic field generation in Uranus and Neptune | https://www.nature.com/articles/s41467-026-80712-4
+- journal | Nature Communications | 2026-12-14 | Local order preservation in speckle evolution of moving objects | https://www.nature.com/articles/s41467-026-79993-6
+- news | New Scientist | 2026-12-14 | What the maths problems AI can’t solve reveal about the limits of knowledge | https://www.newscientist.com/article/2600823-what-the-maths-problems-ai-cant-solve-reveal-about-the-limits-of-knowledge/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-14 | Australia’s week of cyber chaos is a taste of things to come | https://www.newscientist.com/article/2604188-australias-week-of-cyber-chaos-is-a-taste-of-things-to-come/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-14 | Kim Stanley Robinson imagines Antarctica in 2033 | https://www.newscientist.com/article/2601200-kim-stanley-robinson-imagines-antarctica-in-2033/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-14 | Kim Stanley Robinson on Antarctica’s crucial role this century | https://www.newscientist.com/article/2600325-kim-stanley-robinson-on-antarcticas-crucial-role-this-century/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-14 | In the lost world of Zealandia, dinosaurs thrived long after the asteroid impact | https://www.newscientist.com/article/2593174-in-the-lost-world-of-zealandia-dinosaurs-thrived-long-after-the-asteroid-impact/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | Phys.org | 2026-12-14 | AI vs. AI detector: Pangram 'scandals' roil internet | https://phys.org/news/2026-12-ai-detector-pangram-scandals-roil.html
+- news | Phys.org | 2026-12-14 | Study highlights importance of relationships and tribal sovereignty in evaluating genetic biocontrol | https://phys.org/news/2026-12-highlights-importance-relationships-tribal-sovereignty.html
+- news | Phys.org | 2026-12-14 | Researchers reveal structural diversity in an iron–sulfur cluster assembly protein | https://phys.org/news/2026-12-reveal-diversity-ironsulfur-cluster-protein.html
+- news | Phys.org | 2026-12-14 | Victorian election AI audit finds chatbots could influence how people vote | https://phys.org/news/2026-12-victorian-election-ai-chatbots-people.html
+- news | Phys.org | 2026-12-14 | A boar-ing dish? Japanese consumers reveal their preferences for wild boar meat | https://phys.org/news/2026-12-boar-ing-dish-japanese-consumers.html
+- news | Phys.org | 2026-12-14 | Genome project unlocks Australian flowering plant secrets | https://phys.org/news/2026-12-genome-australian-secrets.html
+- news | Phys.org | 2026-12-14 | One of the strongest El Niños on record is about to peak: What science can tell us | https://phys.org/news/2026-12-strongest-el-nios-peak-science.html
+- news | Phys.org | 2026-12-14 | Commentary calls for new standards so that curation follows collections when they are transferred | https://phys.org/news/2026-12-commentary-standards-curation.html
+- news | Phys.org | 2026-12-14 | How milliseconds become decades: New model explains epigenetic aging | https://phys.org/news/2026-12-milliseconds-decades-epigenetic-aging.html
+- news | Phys.org | 2026-12-14 | Ancient virus-fighting system reveals a surprising connection between bacteria and humans | https://phys.org/news/2026-12-ancient-virus-reveals-bacteria-humans.html
+- news | Phys.org | 2026-12-14 | How artificial intelligence reveals distinct narrative patterns in protest-related debates | https://phys.org/news/2026-12-artificial-intelligence-reveals-distinct-narrative.html
+- news | Phys.org | 2026-12-14 | Older adults struggle to use basic digital services, even though the law mandates accessibility | https://phys.org/news/2026-12-older-adults-struggle-basic-digital.html
+- news | Phys.org | 2026-12-14 | Fermented pineapple waste helps diseased tomato leaves use sunlight as efficiently as healthy ones | https://phys.org/news/2026-12-fermented-pineapple-diseased-tomato-sunlight.html
+- news | Phys.org | 2026-12-14 | What helps soldiers act humanely in war? | https://phys.org/news/2026-12-soldiers-humanely-war.html
+- news | Phys.org | 2026-12-14 | Why the icebergs holding back Greenland's glaciers can suddenly break apart | https://phys.org/news/2026-12-icebergs-greenland-glaciers-suddenly.html
+- news | Phys.org | 2026-12-14 | From rom-coms to psychological thrillers, movie choices reflect personality traits | https://phys.org/news/2026-12-rom-coms-psychological-thrillers-movie.html
+- news | Phys.org | 2026-12-14 | Making faces: How vitamin A signaling guides facial development | https://phys.org/news/2026-12-vitamin-facial.html
+- news | Phys.org | 2026-12-14 | Why Christmas vegetables need new genes | https://phys.org/news/2026-12-christmas-vegetables-genes.html
+- news | Quanta Magazine | 2026-12-14 | A Protein-Folding Expert Would Like a Word With Mathematicians | https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/
+- news | ScienceDaily top science | 2026-12-14 | Widely used osteoarthritis drug just failed its biggest clinical test yet | https://www.sciencedaily.com/releases/2026/12/261212075400.htm
+- news | ScienceDaily top science | 2026-12-14 | Scientists uncover a surprising reason why some children struggle with math | https://www.sciencedaily.com/releases/2026/12/261210215159.htm
+- news | ScienceDaily top science | 2026-12-14 | Diamonds aren’t forever at eight times the speed of sound | https://www.sciencedaily.com/releases/2026/12/261213035434.htm
+- news | ScienceDaily top science | 2026-12-14 | 45,000-year-old bones reveal we may have had ancient human diets all wrong | https://www.sciencedaily.com/releases/2026/12/261213004658.htm
+- news | ScienceDaily top science | 2026-12-14 | NASA’s Roman Telescope captures billions of years of cosmic history in a single snapshot | https://www.sciencedaily.com/releases/2026/12/261212012817.htm
+- news | ScienceDaily top science | 2026-12-14 | A planet up to twice Earth’s mass may be hiding beyond Neptune | https://www.sciencedaily.com/releases/2026/12/261214013817.htm
+- news | ScienceDaily top technology | 2026-12-14 | Tiny wires that outperform copper could revolutionize computer chips | https://www.sciencedaily.com/releases/2026/12/261213004654.htm

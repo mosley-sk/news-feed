@@ -1,0 +1,40 @@
+# debate — 2026-12-15 (Tokyo) — 37 items
+# kind | source | published | title | link
+
+- news | City Journal | 2026-12-14 | Why Are We So Gloomy About AI? | https://www.city-journal.org/article/city-journal-daily-newsletter-dec-14-2026
+- news | City Journal | 2026-12-14 | New York’s Pied-à-Terre Tax Is Unconstitutional | https://www.city-journal.org/article/new-york-pied-a-terre-tax
+- news | Compact | 2026-12-14 | The French Center Has Only Itself to Blame | https://www.compactmag.com/article/the-french-center-has-only-itself-to-blame/
+- news | Jacobin | 2026-12-14 | Can Serbia Build a Better Form of Democracy? | https://jacobin.com/2026/12/serbia-democracy-student-list-movement
+- news | Mother Jones via Google News | 2026-11-19 | EXCLUSIVE: ChatGPT helped “sadistic” school shooter build 3D-printed weapons - Mother Jones | https://news.google.com/rss/articles/CBMirAFBVV95cUxQUjRVMDUzaEM5dTB0UXVLZjFPWjEzU0ViazZBY3FZR1pnQjJRQzluMDA3SEFhSmtfVXhzeU1wZWlaRTZUdEUxbXBWSEtRQjhjNUZQazBYbks5VlZ4cm1NWC1NQ2pVLUhjdWVGMXpfOXBHMWE3SFUtdUowdVc2WlRDLXhZSXhPNGlYdlNCYm9aYndIZlBPYXhJWDdaVDA5LVM1dml6djZiSmY3TlEt?oc=5
+- news | Mother Jones via Google News | 2026-12-14 | A US Cybersecurity Firm Sold the Secret to Hacking Your Phone to a Notorious Spyware Empire - Mother Jones | https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcVpfVllXOWFDRGFic2VGdExhU1hjNERhV2hFVzBHVlJ0ZGNMTFgwQkZQWFhqLW5RVGpSMjZfZzJnaTNiS2huZjNLeDZ2TkdTNDVfdVhsT0VheERKSG5mbE5SM1cxZFA1R09BZ3czZXZaeDk4OExMazB2aFNwcXJyRVZ6SEMzSDVfSmN1WXZfSHR5TnNkUGlET1ZDZjRUdmJYR0J6ZEZQQmllSjB4Ymw2enlzZHlrU2w3?oc=5
+- news | National Review via Google News | 2026-12-10 | Communism’s Long and Troubling History of Antisemitism - National Review | https://news.google.com/rss/articles/CBMiggFBVV95cUxQbWpjT3phcW9qeldfc09pMmgyOE1aRWhvV0VGbXlSTUxYcTBTWEhfTlRJcThJVEd5RUZKakhFSUpEeS1aeGdJYzMxaGpMaThQVEVTbTM5d0tDRWQ0b3NaeE1GcmIwRnI5cXB4V2w0MlBfSzJmXzdRUmJzd2Rud1NndkR3?oc=5
+- news | National Review via Google News | 2026-12-12 | Three Unusual Loopholes in America’s Chip Export Controls - National Review | https://news.google.com/rss/articles/CBMinAFBVV95cUxOdV9HMXlXOXdBUzdMeGNpR3RIQjFET29VVjhPeGRvdU84aWlDS042NDN6d0RXTkR2WF9mbHBLZV96M214b0c1NUpvRndkZ0ludlZhZktIVWEtcWc2UHFJSXl1Y3lUNHBGSmlRbC12WV95UmdYX25QU0tCN2ItLURlQjQyMnI0cGNKeHFIbkJKNDJWZ3hyU0hhZk9YSlY?oc=5
+- news | National Review via Google News | 2026-12-14 | Ending the American Bar Association’s Accreditation Monopoly - National Review | https://news.google.com/rss/articles/CBMimwFBVV95cUxNOFRXZnZKRWFVbjRXSVg0Ty03cnBfZmpqYVZOcEZPWXVXRThjWF9iOG1SMjZsbF9HTGpFMi1OZ1NTYXN1OTdUc0FCb0g3bzdCSi0zSk9VSzhOT0JrRnF4bU9ja1VndmQwbElVX0UxRGIwR09QeXRRck9nNG1peHlSTHhUTjlrZkctTTJSX0UyV3pWbHBjU0YwaVZoWQ?oc=5
+- news | Quillette | 2026-12-14 | Eisenkot Takes the Reins | https://quillette.com/2026/12/14/eisenkot-takes-the-reins-netanyahu-israel-election/
+- news | Reason | 2026-12-14 | A Big, Beautiful Stonewall? Democrats' Investigations Will Test the Limits of Presidential Secrecy. | https://reason.com/2026/12/14/a-big-beautiful-stonewall/
+- news | Reason | 2026-12-14 | Americans Move in Search of Freedom | https://reason.com/2026/12/14/americans-move-in-search-of-freedom/
+- news | Reason | 2026-12-14 | Today in Supreme Court History: December 14, 1964 | https://reason.com/volokh/2026/12/14/today-in-supreme-court-history-december-14-1964-8/
+- news | Reason | 2026-12-14 | "Parental Notice and Opt-Out Rights in Public Schools," from the Justice Department's Office of Legal Counsel | https://reason.com/volokh/2026/12/14/parental-notice-and-opt-out-rights-in-public-schools-from-the-justice-departments-office-of-legal-counsel/
+- news | Reason | 2026-12-14 | Religious and Political Speech Can't be Excluded from Tucson Winterhaven "Festival of Lights" on City Streets | https://reason.com/volokh/2026/12/14/religious-and-political-speech-cant-be-excluded-from-tucson-winterhaven-festival-of-lights-on-city-streets/
+- news | Reason | 2026-12-14 | Ninth Circuit Upholds California Ban on Gun Noise Suppressors | https://reason.com/volokh/2026/12/14/ninth-circuit-upholds-california-ban-on-gun-noise-suppressors/
+- news | Reason | 2026-12-14 | Trump Administration Is Suing Texas Landowners To Make Way for a Border Wall | https://reason.com/2026/12/14/trump-administration-is-suing-texas-landowners-to-make-way-for-a-border-wall/
+- news | Reason | 2026-12-14 | Trump Hosts G20 | https://reason.com/2026/12/14/trump-hosts-g20/
+- news | Reason | 2026-12-14 | $53K in Sanctions for Hallucinated Citations, to Compensate Opponent for Extra Attorney Fees | https://reason.com/volokh/2026/12/14/53k-in-sanctions-for-hallucinated-citations-to-compensate-opponent-for-extra-attorney-fees/
+- news | Reason | 2026-12-14 | D.C. Circuit Rejects Pete Hegseth's Attempt To Punish Sen. Mark Kelly for Political Speech | https://reason.com/2026/12/14/d-c-circuit-rejects-pete-hegseths-attempt-to-punish-sen-mark-kelly-for-political-speech/
+- blog | Sex Matters | 2026-12-14 | Counting conversion practices | https://sex-matters.org/latest/counting-conversion-practices/
+- news | Spiked | 2026-12-14 | Fury vs Joshua was an embarrassment to boxing | https://www.spiked-online.com/2026/12/14/fury-vs-joshua-was-an-embarrassment-to-boxing/
+- news | The Dispatch | 2026-12-14 | Donald Trump Remakes the G20 | https://thedispatch.com/newsletter/morning/donald-trump-remakes-the-g20/
+- news | The Dispatch | 2026-12-14 | Two Smug Rich Guys Being Wrong About Stuff | https://thedispatch.com/newsletter/wanderland/obama-ezra-klein-federal-spending/
+- news | The Free Press | 2026-12-14 | How Progressive Ideas Set Minority Students Back | https://www.thefp.com/p/how-progressive-ideas-set-minority
+- news | The Free Press | 2026-12-14 | What the Milwaukee Mosque Shooter Believed. Plus. . . | https://www.thefp.com/p/what-the-milwaukee-mosque-shooter
+- news | The Nation | 2026-12-14 | The Urgency of Crafting a Progressive Post-“Blob” Foreign Policy | https://www.thenation.com/article/world/emocratic-party-military-spending-foreign-policy/
+- news | The New Republic | 2026-12-14 | Trump Humiliated by Fresh Hegseth Fiasco as Damning New Leaks Hit | https://newrepublic.com/article/218937/trump-humiliated-fresh-hegseth-fiasco-damning-new-leaks-hit
+- news | The New Republic | 2026-12-14 | Another Big Job for the Next Congress: Rethinking Committee Hearings | https://newrepublic.com/article/218851/democratic-congress-rethinking-committee-hearings
+- news | The New Republic | 2026-12-14 | Democrats: You Are the Dominant Party. Now Act Like It, Dammit. | https://newrepublic.com/article/218847/democratic-reform-filibuster-house-election
+- news | The New Republic | 2026-12-14 | Trump Has a New, Underhanded Mass Deportation Trick | https://newrepublic.com/article/217221/trump-denying-immigrants-due-process
+- news | The New Republic | 2026-12-14 | Transcript: Fresh Hegseth Fiasco Humiliates Trump as Damning Leaks Hit | https://newrepublic.com/article/218940/transcript-fresh-hegseth-fiasco-humiliates-trump-damning-leaks-hit
+- news | The New Republic | 2026-12-14 | Trump Throws Ex-Lawyer Under the Bus After She Left Him Out of Deal | https://newrepublic.com/post/218941/donald-trump-alina-habba-kennedy-center-deal
+- news | The New Republic | 2026-12-14 | MAGA Melts Down Over Talarico’s Christmas Analogy on ICE | https://newrepublic.com/post/218950/maga-melts-talarico-christmas-analogy-ice-jesus-mary-joseph
+- news | The New Republic | 2026-12-14 | Stephen Miller Plots How to Save Trump Team From Democratic Congress | https://newrepublic.com/post/218949/stephen-miller-shield-donald-trump-democratic-congress
+- news | Vox | 2026-12-14 | An AI agent revealed one man’s hidden affair. What could it find on you? | https://www.vox.com/future-perfect/514210/ai-agents-mass-profiling-surveillance-private-investigators
+- news | Vox | 2026-12-14 | Trump’s new tax break could reshape how America pays for education | https://www.vox.com/policy/514071/schools-public-education-voucher-private-schools-education-freedom-taxcredit-trump-democrats-governors
