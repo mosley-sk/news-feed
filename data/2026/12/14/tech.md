@@ -1,4 +1,4 @@
-# tech — 2026-12-14 (Tokyo) — 114 items
+# tech — 2026-12-14 (Tokyo) — 122 items
 # kind | source | published | title | link
 
 - news | Hacker News (200+ points) | 2026-12-10 | The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth | https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth
@@ -16,6 +16,7 @@
 - news | Hacker News (200+ points) | 2026-12-13 | Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release | https://gravitylinux.org/blog/m4-release/
 - news | Hacker News (200+ points) | 2026-12-13 | Ask HN: What are you working on? (December 2026) | https://news.ycombinator.com/item?id=50880426
 - news | Hacker News (200+ points) | 2026-12-13 | I’m leaving Canonical and planning to support open source software in Namibia | https://vurt.org/articles/leaving-canonical/
+- news | Hacker News (200+ points) | 2026-12-14 | CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key | https://nvd.nist.gov/vuln/detail/cve-2026-146431
 - news | Hacker News (200+ points) | 2026-12-14 | Young viewers are losing interest in AI-made content | https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/
 - blog | Simon Willison | 2026-12-13 | GPT-6.3 Astra is a beast at video creation and 3D modeling | https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
 - blog | Simon Willison | 2026-12-13 | shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) | https://simonwillison.net/2026/Dec/13/shot-scraper-video/
@@ -47,9 +48,16 @@
 - news | Techmeme | 2026-12-14 | Ascertain, whose agentic AI helps healthcare providers with admin tasks like eligibility checks and referrals, raised $24M co-led by Deerfield and Alive VC (Heather Landi/Fierce Healthcare) | https://www.techmeme.com/261214/p1#a261214p1
 - news | Techmeme | 2026-12-14 | Downdetector: thousands of US users report that Instagram, Facebook, Muse, and WhatsApp have been down since around 11:36pm ET (Bipasha Dey/Reuters) | https://www.techmeme.com/261214/p2#a261214p2
 - news | Techmeme | 2026-12-14 | Atlanta-based Slip Robotics, which makes robots that load and unload trailers, raised a $60M Series C led by Event Horizon, bringing its total funding to ~$105M (Colin Campbell/Axios) | https://www.techmeme.com/261214/p3#a261214p3
+- news | Techmeme | 2026-12-14 | Zurich-based LatentWorlds, whose platform helps physical AI companies collect, annotate, store, and query training data, raised a $31M seed led by Northzone (John Koetsier/Forbes) | https://www.techmeme.com/261214/p4#a261214p4
+- news | Techmeme | 2026-12-14 | China lifts sanctions on Germany-based ASML supplier Sindlhauser, whose addition to China's export control list in July restricted its access to rare earths (Bloomberg) | https://www.techmeme.com/261214/p5#a261214p5
+- news | Techmeme | 2026-12-14 | India's Black Box strikes a $500M+ deal with an unnamed company for a US data center project, including converting ~$200M in booked orders into a contract (Sanjai P R/Bloomberg) | https://www.techmeme.com/261214/p6#a261214p6
+- news | Techmeme | 2026-12-14 | SMIC co-founder Xie Zhifeng says China's chipmakers, once a year behind TSMC, are now five or six years behind, and the gap is widening amid US restrictions (Shane Downing/Tom's Hardware) | https://www.techmeme.com/261214/p8#a261214p8
+- news | Techmeme | 2026-12-14 | China's rare earth export restrictions have sent prices soaring abroad, with some elements costing 100x more than in China, threatening supplies for the AI boom (Keith Bradsher/New York Times) | https://www.techmeme.com/261214/p7#a261214p7
 - news | The Register | 2026-12-13 | Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services | https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267
 - news | The Register | 2026-12-14 | Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks | https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291
 - news | The Register | 2026-12-14 | Cisco says Belgian copyright law is offside, will pull OpenDNS on Dec 17 | https://www.theregister.com/networks/2026/12/14/cisco-says-belgian-copyright-law-is-offside-will-pull-opendns-on-dec-17/5316299
+- news | The Register | 2026-12-14 | AI tripled our hardware bills in a year, wails Wikimedia Foundation | https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307
+- news | The Register | 2026-12-14 | Consultant replaced flying toasters screensaver with flying password humiliation | https://www.theregister.com/software/2026/12/14/consultant-replaced-flying-toasters-screensaver-with-flying-password-humiliation/5316010
 - news | The Verge | 2026-12-13 | Boox’s Picco takes the tiny e-reader crown | https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on
 - news | The Verge | 2026-12-13 | Sega wants players to vote on what franchise to bring back in 2027 | https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027
 - news | The Verge | 2026-12-13 | My favorite albums of 2026 | https://www.theverge.com/entertainment/1055235/best-albums-of-2026

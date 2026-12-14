@@ -1,4 +1,4 @@
-# markets — 2026-12-14 (Tokyo) — 27 items
+# markets — 2026-12-14 (Tokyo) — 36 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-13 | Goldman Sachs says buy these stocks ahead of 2027 | https://www.cnbc.com/2026/12/13/goldman-sachs-stocks-to-buy-into-2027.html
@@ -18,6 +18,9 @@
 - news | CNBC Top News | 2026-12-14 | Microsoft president warns lack of public trust could hold back AI innovation | https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html
 - news | CNBC Top News | 2026-12-14 | ‘Ominous’ stock market signal has BTIG warning of more downside | https://www.cnbc.com/2026/12/14/us-stocks-nasdaq-warning.html
 - news | CNBC Top News | 2026-12-14 | Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says | https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html
+- news | CNBC Top News | 2026-12-14 | Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins | https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html
+- news | CNBC Top News | 2026-12-14 | Meta outage disrupts Instagram, Facebook and WhatsApp | https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html
+- news | CNBC Top News | 2026-12-14 | UK says it's ‘almost certain’ Russia was behind energy cyberattack | https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html
 - news | MarketWatch Top Stories | 2026-12-13 | Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week. | https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-13 | Hit By Harsh Winds in Crypto and Politics, Trumps Pivot to Hot New Market | https://www.wsj.com/finance/hit-by-harsh-winds-in-crypto-and-politics-trumps-pivot-to-hot-new-market-78d2393b?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-13 | Opinion | Work Gives More Than Charity | https://www.wsj.com/opinion/work-gives-more-than-charity-d8b399e2?mod=rss_markets_main
@@ -28,3 +31,9 @@
 - news | WSJ Markets | 2026-12-14 | Yen Consolidates, But May Strengthen Amid Forex Intervention Risks | https://www.wsj.com/finance/currencies/yen-consolidates-but-may-strengthen-amid-forex-intervention-risks-a5609219?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-14 | Americans Headed Into Retirement Are Loaded With Stocks—and Rethinking the Risks | https://www.wsj.com/finance/investing/americans-headed-into-retirement-are-loaded-with-stocksand-rethinking-the-risks-dcaf3f5c?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-14 | Baker Hughes to Sell Subsea and Flexibles Business to Expro in $3.5 Billion Deal | https://www.wsj.com/business/energy-oil/baker-hughes-to-sell-subsea-and-flexibles-business-to-expro-in-3-5-billion-deal-ceb051a3?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-14 | Asian Equities Rise as Tech Stocks Rebound | https://www.wsj.com/finance/stocks/asian-equities-rise-as-tech-stocks-rebound-0c7d73bd?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-14 | Deutsche Bank Closes Long in Two- to 10-Year Treasury Spread, Ready to Re-Enter | https://www.wsj.com/finance/jgbs-fall-as-risk-on-sentiment-weighs-fe273555?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-14 | U.S. Two- to 10-Year Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes | https://www.wsj.com/economy/u-s-two-to-10-year-yield-spread-narrows-to-two-year-low-on-prospect-of-more-fed-hikes-3e4b113f?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-14 | Rio Tinto Expects to Raise Iron Ore, Copper Output Next Year | https://www.wsj.com/business/rio-tinto-expects-higher-output-of-iron-ore-copper-in-2027-343bd5ec?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-14 | Carlsberg Launches IPO of India Business | https://www.wsj.com/finance/stocks/carlsberg-launches-ipo-of-india-business-0ad2dd93?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-14 | European Gas Prices Fall on Easing Supply Fears | https://www.wsj.com/finance/commodities-futures/european-gas-prices-fall-on-easing-supply-fears-64cedc44?mod=rss_markets_main

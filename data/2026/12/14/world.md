@@ -1,4 +1,4 @@
-# world — 2026-12-14 (Tokyo) — 115 items
+# world — 2026-12-14 (Tokyo) — 137 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-13 | Why Japan’s male-only royal succession rules are sparking protests | https://www.aljazeera.com/news/2026/12/13/why-japans-male-only-royal-succession-rules-are-sparking-protests?traffic_source=rss
@@ -53,6 +53,14 @@
 - news | Al Jazeera | 2026-12-14 | G20 Miami summit: Who’s attending, who’s not and what’s on the agenda? | https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda?traffic_source=rss
 - news | Al Jazeera | 2026-12-14 | How anti-Muslim hatred was made respectable in the US | https://www.aljazeera.com/opinions/2026/12/14/how-anti-muslim-hatred-was-made-respectable-in-the-us?traffic_source=rss
 - news | Al Jazeera | 2026-12-14 | Iran claims drone attack on Kuwaiti airbase | https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Tributes at Sydney’s Bondi Beach on anniversary of Hanukkah massacre | https://www.aljazeera.com/video/newsfeed/2026/12/14/tributes-at-sydneys-bondi-beach-on-anniversary-of-hanukkah-massacre?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Search underway for dozens trapped by India mine blast | https://www.aljazeera.com/video/newsfeed/2026/12/14/search-underway-for-dozens-trapped-by-india-mine-blast?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Nithya Raman sworn in as Los Angeles mayor | https://www.aljazeera.com/news/2026/12/14/nithya-raman-sworn-in-as-los-angeles-mayor?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | ‘No personal remarks’: India’s cricket board warns after Gambhir outburst | https://www.aljazeera.com/sports/2026/12/14/no-personal-remarks-indias-cricket-board-warns-after-gambhir-outburst?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Is the Trump administration abandoning Lebanon? | https://www.aljazeera.com/opinions/2026/12/14/is-the-trump-administration-abandoning-lebanon?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Mussolini, Lazio & the legacy of fascism | https://www.aljazeera.com/video/game-theory/2026/12/14/mussolini-lazio-the-legacy-of-fascism?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | ‘Killing’ of students in farm marks another grim year for Indian Muslims | https://www.aljazeera.com/news/2026/12/14/killing-of-students-in-farm-marks-another-grim-year-for-indian-muslims?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | World chess champion Sindarov given a grand welcome back in Uzbekistan | https://www.aljazeera.com/video/newsfeed/2026/12/14/world-chess-champion-sindarov-given-a-grand-welcome-back-in-uzbekistan?traffic_source=rss
 - news | BBC World | 2026-12-13 | TV actor Lee Majors dies aged 87 | https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-13 | Israel's new foreign minister says suffering of Gazans is 'human tragedy' | https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-13 | A year on from Bondi shooting, a divided Australia looks for hope | https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss
@@ -63,6 +71,7 @@
 - news | BBC World | 2026-12-14 | Burnham will call out Putin if he joins G20 via video | https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Watch: Bondi surf lifesavers reflect on first anniversary of shooting | https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | 39 dead in earthquake in north-west China - state media | https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-14 | Trump to host new Israeli PM in Florida next week | https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-13 | Eastern Europe can teach Germany to adapt in times of crisis | https://www.dw.com/en/eastern-europe-can-teach-germany-to-adapt-in-times-of-crisis/a-80204280?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-14 | Organ donation: Why Germany excludes potential donors | https://www.dw.com/en/organ-donation-why-germany-excludes-potential-donors/a-80210147?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-13 | France seeks to give cancan dance a leg up with official heritage recognition | https://www.france24.com/en/culture/20261213-france-seeks-to-give-cancan-dance-a-leg-up-with-recognition-in-cultural-heritage-list
@@ -80,10 +89,14 @@
 - news | France 24 | 2026-12-14 | Democratic socialist Nithya Raman sworn in as Los Angeles mayor | https://www.france24.com/en/americas/20261214-democratic-socialist-nithya-raman-los-angeles-mayor
 - news | France 24 | 2026-12-14 | EU leaders press Xi for ‘tangible and lasting’ trade results ahead of G20 summit | https://www.france24.com/en/americas/20261214-eu-xi-trade-g20-summit
 - news | France 24 | 2026-12-14 | At least 39 dead as powerful earthquake strikes north-western China | https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china
+- news | France 24 | 2026-12-14 | Live: Iran has targeted US drone communication centre in Kuwait, Guards say | https://www.france24.com/en/middle-east/20261214-live-iran-has-targeted-us-drone-communication-centre-in-kuwait-guards-say
+- news | France 24 | 2026-12-14 | Israel’s new PM Eisenkot announces probe into security failures preceding October 7 attacks | https://www.france24.com/en/middle-east/20261214-israel-eisenkot-probe-inquirysecurity-failures-october-7-attacks-hamas-hostages
+- news | France 24 | 2026-12-14 | UK accuses Russia of June cyberattack on British energy sector | https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector
 - news | NPR World | 2026-12-13 | Explosions and bombs in Rome stoke fear of criminal turf war in Italy's capital | https://www.npr.org/2026/12/13/nx-s1-6070533/explosions-and-bombs-in-rome-stoke-fear-of-criminal-turf-war-in-italys-capital
 - news | NPR World | 2026-12-13 | The era of globalism is over, says the Trump administration ahead of G20 summit | https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit
 - news | NPR World | 2026-12-13 | A return to Haiti's Hotel Oloffson | https://www.npr.org/2026/12/13/nx-s1-6069754-e1/a-return-to-haitis-hotel-oloffson
 - news | NPR World | 2026-12-13 | After 8 days on the lam in an Indian forest, an escaped tiger has been captured | https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india
+- news | NPR World | 2026-12-14 | Earthquake in China kills at least 61 as rescuers search in freezing temperatures | https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china
 - news | New York Times World | 2026-12-13 | An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search | https://www.nytimes.com/2026/12/13/world/asia/india-escaped-tiger-captured-tamil-nadu.html
 - news | New York Times World | 2026-12-13 | Serbian Factory Blasts Fit a Pattern of Mayhem | https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html
 - news | New York Times World | 2026-12-13 | A Chance for a U.S.-Israel Reset | https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html
@@ -91,6 +104,7 @@
 - news | New York Times World | 2026-12-13 | Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi | https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html
 - news | New York Times World | 2026-12-14 | Russia Aims to Intensify Sabotage Attacks on Europe, U.K. Defense Chief To Warn | https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html
 - news | New York Times World | 2026-12-14 | Paul Martin, Canadian Prime Minister in the 2000s, Dies at 88 | https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html
+- news | New York Times World | 2026-12-14 | Earthquake Kills Dozens in Northwest China | https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html
 - news | The Guardian World | 2026-12-13 | Bank of England expected to raise interest rates for second month in row | https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row
 - news | The Guardian World | 2026-12-13 | Stop UK democracy becoming ‘arms race between billionaires’, NGOs tell Burnham | https://www.theguardian.com/politics/2026/dec/13/stop-uk-democracy-arms-race-between-billionaires-andy-burnham-elections-bill
 - news | The Guardian World | 2026-12-13 | BBC chief suggests he does not support household levy through council tax | https://www.theguardian.com/media/2026/dec/13/bbc-chief-matt-brittin-does-not-support-licence-fee-council-tax-levy
@@ -114,5 +128,13 @@
 - news | The Guardian World | 2026-12-14 | Human rights must not be afterthought in dealings with Gulf states, EU told | https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told
 - news | The Guardian World | 2026-12-14 | UK house prices could fall by 1% in 2027, Rightmove says | https://www.theguardian.com/business/2026/dec/14/uk-house-prices-could-fall-2027-rightmove-says
 - news | The Guardian World | 2026-12-14 | ‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses | https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks
+- news | The Guardian World | 2026-12-14 | Rome’s ‘cinema kids’ battle to save historic venue from developers | https://www.theguardian.com/world/2026/dec/14/rome-film-cinema-kids-battle-save-historic-venue
+- news | The Guardian World | 2026-12-14 | Goons for hire: gangs using TikTok to advertise services to Kenyan politicians | https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services
+- news | The Guardian World | 2026-12-14 | North Sea oil and gas drillers may be forced to fund carbon capture scheme | https://www.theguardian.com/business/2026/dec/14/north-sea-oil-gas-drillers-carbon-capture-scheme
+- news | The Guardian World | 2026-12-14 | Gina Rinehart pledges to triple donations to Advance ahead of January cap on political gifts | https://www.theguardian.com/australia-news/2026/dec/14/gina-rinehart-pledges-to-triple-donations-to-advance-before-political-gifts-cap-ntwnfb
+- news | The Guardian World | 2026-12-14 | How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK | https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict
+- news | The Guardian World | 2026-12-14 | Group of MPs urge Mahmood to review Prince Harry security arrangements | https://www.theguardian.com/uk-news/2026/dec/14/prince-harry-security-mps-shabana-mahmood
+- news | The Guardian World | 2026-12-14 | Meta users ‘having trouble’ accessing Instagram, Facebook and WhatsApp across the world | https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia
+- news | The Guardian World | 2026-12-14 | UK accuses Russia of launching major cyber-attack on energy sector | https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector
 - official | UN News | 2026-12-12 | ‘More than a seat at the table’: Young people push for influence at first UN Youth Townhall | https://news.un.org/feed/view/en/story/2026/12/1168994
 - official | UN News | 2026-12-13 | Treating malnutrition, one child at a time in central Haiti | https://news.un.org/feed/view/en/story/2026/12/1168986

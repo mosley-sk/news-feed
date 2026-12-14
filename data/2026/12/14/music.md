@@ -1,7 +1,8 @@
-# music — 2026-12-14 (Tokyo) — 54 items
+# music — 2026-12-14 (Tokyo) — 57 items
 # kind | source | published | title | link
 
 - news | Gearnews | 2026-12-13 | 5 Great Vintage ‘Toy’ Synths That Punched Above Their Weight | https://www.gearnews.com/5-vintage-toy-synths/
+- news | Gearnews | 2026-12-14 | These are the 5 best acoustic guitars of 2026! | https://www.gearnews.com/the-5-best-acoustic-guitars-guitar-1/
 - news | KVR Audio effects news | 2026-12-10 | Panorama Audio Labs Releases Panomatrix - Multiband Dynamics & Saturation Processor | https://www.kvraudio.com/news/panorama-audio-labs-releases-panomatrix---multiband-dynamics-and-saturation-processor-70327?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70327
 - news | KVR Audio effects news | 2026-12-11 | Gumdrop Audio The Whole Jar - Nine Plug-ins for $69 | https://www.kvraudio.com/news/gumdrop-audio-the-whole-jar---nine-plug-ins-for-69-70526?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70526
 - news | KVR Audio effects news | 2026-12-11 | 88th Street Sale - 40% Off Everything | https://www.kvraudio.com/news/88th-street-sale---40-off-everything-70529?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70529
@@ -50,8 +51,10 @@
 - news | KVR new plugins & apps | 2026-12-14 | Hügelton Instruments Pocket Eight | https://www.kvraudio.com/product/pocket-eight-by-huegelton-instruments?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42270
 - news | KVR new plugins & apps | 2026-12-14 | Offbeat Machines Integrated Amalgamator | https://www.kvraudio.com/product/integrated-amalgamator-by-offbeat-machines?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42276
 - news | KVR new plugins & apps | 2026-12-14 | UnsetLab Hertz Sync | https://www.kvraudio.com/product/hertz-sync-by-unsetlab?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42277
+- news | KVR new plugins & apps | 2026-12-14 | Mirak Audio Oria | https://www.kvraudio.com/product/oria-by-mirak-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42278
 - news | Pitchfork album reviews | 2026-12-14 | Splayed Werks | https://pitchfork.com/reviews/albums/tyondai-braxton-splayed-werks/
 - news | Pitchfork album reviews | 2026-12-14 | Como agua | https://pitchfork.com/reviews/albums/yendry-como-agua/
 - news | Pitchfork album reviews | 2026-12-14 | CITIZEN’S ARREST | https://pitchfork.com/reviews/albums/lucy-cooper-b-handy-citizens-arrest/
 - news | Pitchfork album reviews | 2026-12-14 | Able Baker | https://pitchfork.com/reviews/albums/able-baker-able-baker/
 - news | Rekkerd | 2026-12-13 | Flash Sale: Huge Hidden Passages by SoundMorph on sale for $29 USD | https://rekkerd.org/soundmorph-huge-hidden-passages-sound-library-on-sale/
+- news | Rekkerd | 2026-12-14 | Spektralisk releases Biolume soundset for Serum 2 | https://rekkerd.org/spektralisk-releases-biolume-soundset-for-serum-2/

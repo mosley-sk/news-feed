@@ -1,8 +1,11 @@
-# japan — 2026-12-14 (Tokyo) — 65 items
+# japan — 2026-12-14 (Tokyo) — 90 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-12-13 | Tankan (Dec.): Summary and Outline | http://www.boj.or.jp/en/statistics/tk/tankan12a.htm
+- official | Bank of Japan | 2026-12-13 | Tankan (Dec.): Summary and Outline | https://www.boj.or.jp/en/statistics/tk/tankan12a.htm
 - official | Bank of Japan | 2026-12-14 | Bank of Japan Accounts (December 10) | http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm
+- official | Bank of Japan | 2026-12-14 | Bank of Japan Accounts (December 10) | https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm
+- official | Bank of Japan | 2026-12-14 | Japanese Government Bonds Held by the Bank of Japan | https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx
 - news | Japan Today | 2026-12-13 | Pug wear | https://japantoday.com/category/picture-of-the-day/pug-wear
 - news | Japan Today | 2026-12-13 | Zelenskyy warns partners against welcoming Russia back as Trump presses him to 'make a deal' | https://japantoday.com/category/world/zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-%27make-a-deal%27
 - news | Japan Today | 2026-12-13 | Judge blocks Trump’s DC golf course redo in latest setback for president’s Washington revamp | https://japantoday.com/category/world/judge-blocks-trump%E2%80%99s-dc-golf-course-redo-in-latest-setback-for-the-president%E2%80%99s-washington-revamp
@@ -28,6 +31,12 @@
 - news | Japan Today | 2026-12-13 | 3 confirmed inside crashed aircraft in sea off Ehime Prefecture | https://japantoday.com/category/national/update2-3-confirmed-inside-crashed-aircraft-in-western-japan-status-unknown
 - news | Japan Today | 2026-12-14 | Strong earthquake in northwest China kills at least 39 | https://japantoday.com/category/world/strong-earthquake-hits-china%27s-gansu-province-killing-at-least-14
 - news | Japan Today | 2026-12-14 | Australia vows to 'stamp out' antisemitism one year since Bondi shootings | https://japantoday.com/category/world/australia-vows-to-%27stamp-out%27-antisemitism-one-year-since-bondi-shootings
+- news | Japan Today | 2026-12-14 | Australian shopping giant Woolworths says cyberattack cost millions in sales | https://japantoday.com/category/business/australia%27s-woolworths-says-cyberattack-costs-millions-in-sales
+- news | Japan Today | 2026-12-14 | Japan enacts 2-year food tax cut, cash aid to cope with rising prices | https://japantoday.com/category/business/Japan-enacts-2-year-food-tax-cut-cash-aid-to-cope-with-rising-prices
+- news | Japan Today | 2026-12-14 | Kanji for storm (嵐) picked to mark 2026, referring to Arashi disbanding, bad weather | https://japantoday.com/category/national/kanji-for-storm-picked-to-mark-2026-amid-arashi-disbanding-bad-weather
+- news | Japan Today | 2026-12-14 | Mount Fuji helicopter rescue fee for unauthorized hikers revealed by officials, but is it too low? | https://japantoday.com/category/national/proposed-mount-fuji-helicopter-rescue-fee-for-unauthorized-hikers-revealed-by-officials-but-is-it-too-low
+- news | Japan Today | 2026-12-14 | Man’s body found on grounds of vacant house in Ehime | https://japantoday.com/category/crime/man%E2%80%99s-body-found-on-grounds-of-vacant-house-in-ehime
+- news | Japan Today | 2026-12-14 | Man flees after attempted robbery at luxury goods store in Tokyo | https://japantoday.com/category/crime/man-flees-after-attempted-robbery-at-luxury-goods-store-in-tokyo
 - news | Nikkei Asia |  | Takaichi seeks to win over Trump on Japan's defense spending at G20 | https://asia.nikkei.com/politics/international-relations/takaichi-seeks-to-win-over-trump-on-japan-s-defense-spending-at-g20
 - news | Nikkei Asia |  | Hitachi 'digital twin' service to help manufacturers fortify cyberdefenses | https://asia.nikkei.com/spotlight/cybersecurity/hitachi-digital-twin-service-to-help-manufacturers-fortify-cyberdefenses
 - news | Nikkei Asia |  | US and India should invest together to break China's grip on supply chains | https://asia.nikkei.com/opinion/us-and-india-should-invest-together-to-break-china-s-grip-on-supply-chains
@@ -43,6 +52,10 @@
 - news | Nikkei Asia |  | Japan passes 2-year food tax cut as fiscal pressures rise | https://asia.nikkei.com/economy/japan-passes-2-year-food-tax-cut-as-fiscal-pressures-rise
 - news | Nikkei Asia |  | Nissan courts old-school fans with iconic Skyline reboot to revive brand | https://asia.nikkei.com/business/automobiles/nissan-courts-old-school-fans-with-iconic-skyline-reboot-to-revive-brand
 - news | Nikkei Asia |  | Vietnam's Viettel eyes global markets with new homegrown weapons | https://asia.nikkei.com/business/aerospace-defense-industries/vietnam-s-viettel-eyes-global-markets-with-new-homegrown-weapons
+- news | Nikkei Asia |  | Japanese businessman returns home after serving China spy sentence | https://asia.nikkei.com/politics/international-relations/japan-china-tensions/japanese-businessman-returns-home-after-serving-china-spy-sentence
+- news | Nikkei Asia |  | Vietnam's Sun PhuQuoc Air signs $19.5bn deal for Boeing 777X jets | https://asia.nikkei.com/business/transportation/vietnam-s-sun-phuquoc-air-signs-19.5bn-deal-for-boeing-777x-jets
+- news | Nikkei Asia |  | Trump-Xi summit may buy time but deeper tensions threaten 2027 | https://asia.nikkei.com/spotlight/trump-xi-summit/trump-xi-summit-may-buy-time-but-deeper-tensions-threaten-2027
+- news | Nikkei Asia |  | China's Great Wall Motor shares jump after $625mn 'overseas' tax subsidy | https://asia.nikkei.com/business/automobiles/china-s-great-wall-motor-shares-jump-after-625mn-overseas-tax-subsidy
 - news | The Japan Times | 2026-12-13 | Trump’s hopes for a G20 spectacle fade with global power players absent | https://www.japantimes.co.jp/news/2026/12/14/world/politics/trump-g20-global-players-absent/
 - news | The Japan Times | 2026-12-14 | Manchester United coach urges players to keep faith as relegation fears grow | https://www.japantimes.co.jp/sports/2026/12/14/soccer/manchester-united-relegation-fears/
 - news | The Japan Times | 2026-12-14 | Bodies of crew members likely still inside small plane after crash off Ehime Prefecture | https://www.japantimes.co.jp/news/2026/12/14/japan/missing-plane-wing-ehime/
@@ -65,4 +78,16 @@
 - news | The Japan Times | 2026-12-14 | How the tradition of Owari’s festival floats is handed down | https://www.japantimes.co.jp/news/2026/12/14/japan/society/aichi-festival-floats/
 - news | The Japan Times | 2026-12-14 | Pastor who took custody of Osaka clinic arson suspect’s ashes atones on his behalf | https://www.japantimes.co.jp/news/2026/12/14/japan/society/osaka-pastor-ashes-arson-suspect/
 - news | The Japan Times | 2026-12-14 | Tankan shows business confidence at highest levels since 1991 | https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/
+- news | The Japan Times | 2026-12-14 | Takaichi’s consumption tax cut bill clears Upper House despite committee rejection | https://www.japantimes.co.jp/news/2026/12/14/japan/politics/tax-cut-bill-passed-in-upper-house/
 - news | The Japan Times | 2026-12-14 | ‘Arashi’ selected as kanji of 2026 after year of emotional highs and lows | https://www.japantimes.co.jp/news/2026/12/14/japan/society/2026-kanji-of-the-year/
+- news | The Japan Times | 2026-12-14 | Aston Martin Formula One team cuts ties with attack drone maker Ondas | https://www.japantimes.co.jp/sports/2026/12/14/more-sports/aston-martin-drone-mak/
+- news | The Japan Times | 2026-12-14 | ‘Luffy’ crime group ringleader gets death penalty | https://www.japantimes.co.jp/news/2026/12/14/japan/crime-legal/luffy-ringleader-ruling/
+- news | The Japan Times | 2026-12-14 | South Korea to launch free homegrown AI service to challenge foreign rivals | https://www.japantimes.co.jp/business/2026/12/14/tech/south-korea-ai-foreign-rivals/
+- news | The Japan Times | 2026-12-14 | Lindsey Vonn undergoes surgery to remove cancer cells from eyelid | https://www.japantimes.co.jp/sports/2026/12/14/more-sports/vonn-surgery-eyelid-cancer-cells/
+- news | The Japan Times | 2026-12-14 | Oasis sues former Nidec executives for $2.7 billion in damages | https://www.japantimes.co.jp/business/2026/12/14/oasis-sues-nidec-former-executives/
+- news | The Japan Times | 2026-12-14 | Astellas employee returns to Japan after serving China spy sentence | https://www.japantimes.co.jp/news/2026/12/14/japan/japan-astellas-employee-china-spy-charge-released/
+- news | The Japan Times | 2026-12-14 | Japan’s AI robots don’t need to dance, they need to work | https://www.japantimes.co.jp/commentary/2026/12/14/japan/japans-ai-robots/
+- news | The Japan Times | 2026-12-14 | The world grieves for Punch the monkey as Chiba zoo probes cause of death | https://www.japantimes.co.jp/news/2026/12/14/japan/japan-fans-death-punch-monkey/
+- news | The Japan Times | 2026-12-14 | Berkshire-backed Itochu and Mitsubishi among trading houses interested in Tepco deal | https://www.japantimes.co.jp/business/2026/12/14/companies/japan-trading-firms-tepco-deal-interest/
+- news | The Japan Times | 2026-12-14 | Fukushima cuts cat euthanasia with help from private rescue groups | https://www.japantimes.co.jp/news/2026/12/14/japan/fukushima-cat-euthanasia-drop/
+- news | The Japan Times | 2026-12-14 | Middle powers must build Asia’s next security network | https://www.japantimes.co.jp/commentary/2026/12/14/japan/middle-powers-asias-security-network/
