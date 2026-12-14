@@ -1,4 +1,4 @@
-# markets — 2026-12-15 (Tokyo) — 18 items
+# markets — 2026-12-15 (Tokyo) — 20 items
 # kind | source | published | title | link
 
 - news | CNBC Finance | 2026-12-14 | St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation | https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html
@@ -13,9 +13,11 @@
 - news | CNBC Top News | 2026-12-14 | Tech stocks triggered a signal that could mean more selling into year-end, BTIG says | https://www.cnbc.com/2026/12/14/tech-stocks-triggered-a-signal-that-could-mean-more-selling-into-year-end-btig-says.html
 - news | CNBC Top News | 2026-12-14 | Should you add gold to your portfolio in 2027? | https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html
 - news | CNBC Top News | 2026-12-14 | Stellantis plans to idle nine North American plants to cut inventories, costs | https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html
+- news | CNBC Top News | 2026-12-14 | Surging demand for office space gives new life to the Chrysler Building | https://www.cnbc.com/2026/12/14/surging-demand-for-office-space-gives-new-life-to-chrysler-building.html
 - official | ECB press | 2026-12-14 | ECB adopts opinions on appointment of its future President and two Executive Board members | https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html
 - news | MarketWatch Top Stories | 2026-12-14 | The S&P 500 will rise 21% next year, according to these strategists. Here’s what investors are getting wrong about tech stocks. | https://www.marketwatch.com/story/the-s-p-500-will-rise-21-next-year-according-to-these-strategists-heres-what-investors-are-getting-wrong-about-tech-stocks-837e23fe?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-14 | Inside Marc Benioff’s race to save Salesforce from existential software doom | https://www.marketwatch.com/story/inside-marc-benioffs-race-to-save-salesforce-from-existential-software-doom-822cb488?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-14 | They landed jobs in one of the worst markets for new grads in years. Here’s how they did it. | https://www.marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-14 | The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks | https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-14 | Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says | https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-14 | The Startup Racing to Put Mini Nuclear Reactors on Military Bases—and in Space | https://www.wsj.com/business/energy-oil/antares-nuclear-reactors-0d93b7f4?mod=rss_markets_main
