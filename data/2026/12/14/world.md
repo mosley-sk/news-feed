@@ -1,4 +1,4 @@
-# world — 2026-12-14 (Tokyo) — 97 items
+# world — 2026-12-14 (Tokyo) — 100 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-13 | Why Japan’s male-only royal succession rules are sparking protests | https://www.aljazeera.com/news/2026/12/13/why-japans-male-only-royal-succession-rules-are-sparking-protests?traffic_source=rss
@@ -46,6 +46,7 @@
 - news | Al Jazeera | 2026-12-14 | Israeli teens confronted after spitting at Armenian monastery | https://www.aljazeera.com/video/newsfeed/2026/12/14/israeli-teens-confronted-after-spitting-at-armenian-monastery?traffic_source=rss
 - news | Al Jazeera | 2026-12-14 | Forty Indian coal miners feared trapped after mine explosion | https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss
 - news | Al Jazeera | 2026-12-14 | New dawn for Italian football after under-17 World Cup win | https://www.aljazeera.com/video/newsfeed/2026/12/14/new-dawn-for-italian-football-after-under-17-world-cup-win?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Earthquake in northwest China kills at least 39 | https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss
 - news | BBC World | 2026-12-13 | TV actor Lee Majors dies aged 87 | https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-13 | Israel's new foreign minister says suffering of Gazans is 'human tragedy' | https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-13 | A year on from Bondi shooting, a divided Australia looks for hope | https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss
@@ -54,6 +55,7 @@
 - news | BBC World | 2026-12-13 | Should India's bank customers be worried about their money? | https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Canada's former Prime Minister Paul Martin dies aged 88 | https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Burnham will call out Putin if he joins G20 via video | https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-14 | Watch: Bondi surf lifesavers reflect on first anniversary of shooting | https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | 39 dead in earthquake in north-west China - state media | https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss
 - news | France 24 | 2026-12-13 | France seeks to give cancan dance a leg up with official heritage recognition | https://www.france24.com/en/culture/20261213-france-seeks-to-give-cancan-dance-a-leg-up-with-recognition-in-cultural-heritage-list
 - news | France 24 | 2026-12-13 | French right-wing mayor Lisnard launches presidential campaign | https://www.france24.com/en/french-right-wing-mayor-lisnard-launches-presidential-campaign
@@ -69,6 +71,7 @@
 - news | France 24 | 2026-12-14 | Trump urges ‘respect’ for Putin as UK vows to confront Russian leader at G20 | https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20
 - news | France 24 | 2026-12-14 | Democratic socialist Nithya Raman sworn in as Los Angeles mayor | https://www.france24.com/en/americas/20261214-democratic-socialist-nithya-raman-los-angeles-mayor
 - news | France 24 | 2026-12-14 | EU leaders press Xi for ‘tangible and lasting’ trade results ahead of G20 summit | https://www.france24.com/en/americas/20261214-eu-xi-trade-g20-summit
+- news | France 24 | 2026-12-14 | At least 39 dead as powerful earthquake strikes north-western China | https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china
 - news | NPR World | 2026-12-13 | Explosions and bombs in Rome stoke fear of criminal turf war in Italy's capital | https://www.npr.org/2026/12/13/nx-s1-6070533/explosions-and-bombs-in-rome-stoke-fear-of-criminal-turf-war-in-italys-capital
 - news | NPR World | 2026-12-13 | The era of globalism is over, says the Trump administration ahead of G20 summit | https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit
 - news | NPR World | 2026-12-13 | A return to Haiti's Hotel Oloffson | https://www.npr.org/2026/12/13/nx-s1-6069754-e1/a-return-to-haitis-hotel-oloffson

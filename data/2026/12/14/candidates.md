@@ -1,19 +1,19 @@
 # Candidates — 2026-12-14 (Tokyo) — last 24h
-# 695 items collected, 687 after mutes, 597 distinct stories; top stories per section below.
+# 663 items collected, 655 after mutes, 566 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (166 stories)
+## world (165 stories)
 - 7.5 | news | 4 sources: The Guardian World; Japan Today; France 24; BBC World | 2026-12-13 | Burnham hopes to confront Putin over Ukraine at G20 summit | https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit
   > UK prime minister says he wants to ‘stay in the room’ and call for a ceasefire when Russian leader joins by video link Andy Burnham has said he will face down Vladimir Putin at his proposed video link appearance at the G20 summit, saying he intended not to leave the room but to confront him about the scale of the death toll in Ukraine. The prime minister said he hoped to speak directly to the…
   also: https://japantoday.com/category/world/uk%27s-burnham-vows-to-call-out-putin-over-ukraine-at-g20 https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20
+- 7.5 | news | 4 sources: BBC World; Al Jazeera; France 24; The Japan Times | 2026-12-14 | At least 39 dead as powerful earthquake strikes north-western China | https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china
+  > An earthquake struck Huining County in northwestern China’s Gansu province early on Monday, killing at least 39 people and injuring 88 others, state media reported. State broadcaster CCTV showed footage of buildings reduced to rubble and said rescuers were searching for 41 people believed to be trapped beneath the debris.
+  also: https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss
 - 5.5 | news | 4 sources: BBC World; Japan Today; New York Times World; Al Jazeera | 2026-12-13 | Serbia tightens security as death toll from blasts rises to 14 | https://japantoday.com/category/world/serbia-tightens-security-as-death-toll-from-blasts-rises-to-14
   > Serbian authorities said on Sunday that they had tightened security at key defense facilities after a series of blasts at an explosives factory killed 14 people, injured ‌more…
   also: https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html
-- 5.5 | news | 4 sources: The Japan Times; Al Jazeera; New York Times World; NPR World | 2026-12-13 | Protest against Israel's new government leads to arrests | https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government
-  > Police in Israel arrested people blocking Tel Aviv's main highway during protest against Gadi Eisenkot's new government, while pro-government rally expressed relief at Benjamin Netanyahu's departure.
-  also: https://www.japantimes.co.jp/news/2026/12/14/world/politics/netanyahu-rightwing-protest-tel-aviv/ https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot?traffic_source=rss
 - 4.5 | news | 2 sources: France 24; The Guardian World | 2026-12-13 | Serbia: Death toll from factory blast rises to 13 | https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13
   > Three days of national mourning begin in Serbia this Sunday following massive explosions at an explosives factory near Belgrade, which have killed more than a dozen people and injured nearly 1,800. Two more bodies were recovered from the rubble this morning, as rescue operations continue and authorities warn of the risk of further detonations. A state of emergency remains in place, with thousands…
   also: https://www.france24.com/en/europe/20261213-serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast https://www.france24.com/en/serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast
@@ -32,19 +32,23 @@
   > If held under 'standard directions', hearing can last no more than five days with a decision coming within 30 days.
 - 3.0 | news | 1 sources: New York Times World | 2026-12-13 | Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi | https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html
   > Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.
-- 3.0 | news | 1 sources: BBC World | 2026-12-14 | 39 dead in earthquake in north-west China - state media | https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss
-  > Dozens more are injured after a 5.8 magnitude earthquake struck Gansu province in China's north-west.
+- 2.5 | news | 2 sources: New York Times World; Al Jazeera | 2026-12-13 | An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search | https://www.nytimes.com/2026/12/13/world/asia/india-escaped-tiger-captured-tamil-nadu.html
+  > The animal, which also escaped from its zoo enclosure earlier this year, evaded a sprawling search operation that involved drones, elephants and dogs.
+  also: https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search?traffic_source=rss https://www.aljazeera.com/video/newsfeed/2026/12/13/escaped-tiger-captured-after-eight-day-hunt-in-india?traffic_source=rss
 
-## japan (75 stories)
+## japan (70 stories)
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-14 | Bank of Japan Accounts (December 10) | http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm
 - 4.0 | news | 1 sources: Japan Today | 2026-12-13 | Christmas spending budget in Japan up 9.9% as consumers celebrate at home | https://japantoday.com/category/business/christmas-spending-budget-in-japan-up-9.9-as-consumers-celebrate-at-home
   > The average budget for Christmas spending in Japan this year is 18,050 yen, up 9.9 percent from the previous year, with consumers opting to enjoy the holiday at…
+- 4.0 | news | 3 sources: The Japan Times; New York Times World; NPR World | 2026-12-13 | Protest against Israel's new government leads to arrests | https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government
+  > Police in Israel arrested people blocking Tel Aviv's main highway during protest against Gadi Eisenkot's new government, while pro-government rally expressed relief at Benjamin Netanyahu's departure.
+  also: https://www.japantimes.co.jp/news/2026/12/14/world/politics/netanyahu-rightwing-protest-tel-aviv/ https://www.japantimes.co.jp/news/2026/12/13/world/politics/tel-aviv-rallies-israeli-government/
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-13 | Booking.com travelers generate 6.5 trillion yen in Japan economic output | https://www.japantimes.co.jp/business/2026/12/13/companies/booking-travelers-japan-economic-output/
   > The spending supported 454,000 jobs in the tourism, food service and related industries, including suppliers, the report also estimated.
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-13 | The women who built Japan’s economy now struggle to get by | https://www.japantimes.co.jp/business/2026/12/13/economy/women-japan-economy-struggle/
   > Though the wage gap has narrowed in recent years, Japan has the widest gender pension gap in the developed world.
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-14 | U.S. won’t bow to China threats over chip curbs, trade chief says | https://www.japantimes.co.jp/business/2026/12/14/tech/us-trade-chief-china-chip-curbs/
-  > U.S. President Donald Trump’s top trade official has brushed off the threat of Chinese retaliation against tougher American chip export controls, insisting the U.S. won’t sacrifice national security even as it seeks to stabilize relations with Beijing.
+  > U.S. President Donald Trump’s top trade official has brushed off the threat of Chinese retaliation against tougher American chip export controls, insisting the…
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-14 | Australia cyberattacks leave store shelves bare and expose patient details | https://www.japantimes.co.jp/business/2026/12/14/tech/australia-cyberassault-origin-hack-leaks/
   > The assaults came as Prime Minister Anthony Albanese met heads of OpenAI, Anthropic and Google in the U.S. to seek support against the cyberattacks.
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-14 | What to expect from this week’s G20 summit | https://www.japantimes.co.jp/news/2026/12/14/world/politics/what-to-expect-g20-summit/
@@ -52,10 +56,8 @@
 - 3.0 | news | 1 sources: Nikkei Asia |  | Pakistan seeks Africa-style zero-tariff with China; experts skeptical | https://asia.nikkei.com/politics/international-relations/pakistan-seeks-africa-style-zero-tariff-with-china-experts-skeptical
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-13 | Hokusai’s “Great Wave” sells for 2.7 million euros at Paris auction | https://www.japantimes.co.jp/news/2026/12/13/japan/hokusai-paris-auction/
   > Hokusai's bold compositions and vivid colors are said to have influenced world-renowned artists such as Vincent van Gogh and Claude Monet.
-- 3.0 | news | 1 sources: The Japan Times | 2026-12-13 | Alice ‘Boss Huang’ ran a Megaspeed-linked Chinese firm for months after her official departure. It didn’t end well. | https://www.japantimes.co.jp/business/2026/12/13/tech/alice-huang-megaspeed-linked-chinese-firm/
-  > Alice Huang, the Chinese businesswoman at the center of the sprawling Nvidia scandal, left her executive job at cloud-computing firm Megaspeed in August of…
 
-## markets (34 stories)
+## markets (38 stories)
 - 6.0 | news | 1 sources: WSJ Markets | 2026-12-14 | Yen Consolidates, But May Strengthen Amid Forex Intervention Risks | https://www.wsj.com/finance/currencies/yen-consolidates-but-may-strengthen-amid-forex-intervention-risks-a5609219?mod=rss_markets_main
   > The yen consolidated against other G-10 and Asian currencies in early trade.
 - 4.0 | news | 1 sources: CNBC Top News | 2026-12-12 | Vance tells Fortune 100 CEOs that Trump 'won the argument' on immigration | https://www.cnbc.com/2026/12/12/trump-vance-g20-leaders-summit.html
@@ -77,7 +79,7 @@
 - 3.0 | news | 1 sources: WSJ Markets | 2026-12-14 | Gold Ticks Up as Markets Weigh Rate Headwinds Against Haven Flows | https://www.wsj.com/finance/commodities-futures/gold-ticks-up-as-markets-weigh-rate-headwinds-against-haven-flows-87fb8df1?mod=rss_markets_main
   > Gold edged higher in Asia as the recent pullback in oil offered some tentative relief, tempering inflation concerns while softening the dollar and yields.
 
-## tech (67 stories)
+## tech (68 stories)
 - 3.0 | news | 1 sources: Techmeme | 2026-12-13 | Researchers: planting "game lures" like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack objectives by 21% across seven models (Bill Toulas/BleepingComputer) | https://www.techmeme.com/261213/p14#a261213p14
   > Bill Toulas / BleepingComputer : Researchers: planting “game lures” like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack objectives by 21% across seven models — AI agents conducting security assessments of an AWS environment got sidetracked by video games …
 - 3.0 | news | 1 sources: Techmeme | 2026-12-13 | Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules (Financial Times) | https://www.techmeme.com/261213/p16#a261213p16
@@ -99,8 +101,8 @@
   > It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3…
 - 3.0 | blog | 1 sources: Simon Willison | 2026-12-13 | shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) | https://simonwillison.net/2026/Dec/13/shot-scraper-video/
   > shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my…
-- 3.0 | news | 1 sources: Techmeme | 2026-12-13 | Anthropic asked 490K people what they wanted from AI: globally, the top desire was for safer AI, but in lower-income countries it was better access (Anthropic) | https://www.techmeme.com/261212/p21#a261212p21
-  > Anthropic : Anthropic asked 490K people what they wanted from AI: globally, the top desire was for safer AI, but in lower-income countries it was better access…
+- 3.0 | news | 1 sources: Techmeme | 2026-12-14 | Dario Amodei says Anthropic has no models considered too dangerous to release; Anthropic said in a report this week that its internal Model 7 was hard to assess (Micah Barkley/Bloomberg) | https://www.techmeme.com/261213/p26#a261213p26
+  > Micah Barkley / Bloomberg : Dario Amodei says Anthropic has no models considered too dangerous to release; Anthropic said in a report this week that its…
 - 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-12 | OpenAI's proof of the Extended Riemann Hypothesis passes lean checks | https://math.mit.edu/~drew/erh/
   > Article URL: https://math.mit.edu/~drew/erh/ Comments URL: https://news.ycombinator.com/item?id=50870672 Points: 219 # Comments: 130
 - 3.0 | news | 1 sources: Techmeme | 2026-12-13 | Leaked documents show Moscow-based fintech A7, which ran a Kremlin-backed money laundering network, moved $10B+ worth of USDT in the six months to August 2025 (Financial Times) | https://www.techmeme.com/261213/p2#a261213p2
@@ -108,7 +110,7 @@
 - 3.0 | news | 1 sources: Techmeme | 2026-12-13 | A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100% (Financial Times) | https://www.techmeme.com/261213/p11#a261213p11
   > Financial Times : A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers,…
 
-## science (39 stories)
+## science (33 stories)
 - 5.5 | journal | 1 sources: Nature Communications | 2026-12-13 | Scalable quantum sensing with robust multiparticle plasmonic systems | https://www.nature.com/articles/s41467-026-79931-6
   > Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-79931-6 The authors show that quantum signals in plasmonic surface waves reveal hydrogen undetectable by classical sensing, enabling detection over 100 times faster despite noise and loss, establishing a scalable platform for multiparticle plasmonic sensing.
 - 4.5 | news | 2 sources: Phys.org; ScienceDaily top science | 2026-12-13 | NASA's Roman captures oddball stars blinking in Large Magellanic Cloud | https://phys.org/news/2026-12-nasa-roman-captures-oddball-stars.html
@@ -128,8 +130,8 @@
   > Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-80282-5 Magnetoelectric composites combine the non-volatility of magnetic…
 - 2.5 | journal | 1 sources: Nature Communications | 2026-12-14 | The 3D nuclear position and compartmentalization of genes prime their response to mechano-confinement | https://www.nature.com/articles/s41467-026-81129-9
   > Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-81129-9 When cells are compressed, their genome reorganizes inside the…
-- 2.5 | journal | 1 sources: Nature Communications | 2026-12-12 | Transient and persistent ensemble encoding of eating behaviors by central amygdala PKC-δ neurons in female mice | https://www.nature.com/articles/s41467-026-80279-0
-  > Nature Communications, Published online: 12 December 2026; doi:10.1038/s41467-026-80279-0 Central Amygdala PKC-δ neurons were previously thought to act…
+- 2.5 | journal | 1 sources: Nature Communications | 2026-12-13 | Intermittent parathyroid hormone employs autonomous and non-autonomous mechanisms to drive osteogenesis from Ebf3-expressing skeletal progenitors | https://www.nature.com/articles/s41467-026-79870-2
+  > Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-79870-2 Intermittent parathyroid hormone administration promotes bone…
 
 ## biology (31 stories)
 - 4.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-13 | Fabrication of a Heart-on-a-Chip Platform for Scalable Cardiomyocyte Functional Analysis | https://www.biorxiv.org/content/10.64898/2026.12.08.772190v1?rss=1
@@ -145,7 +147,7 @@
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-12 | Three-Dimensional Microanatomical Reconstruction of the Human Inner Ear Using Deep-Learning Segmentation: Application of CODA to Sensorineural Hearing Loss in Otosclerosis | https://www.biorxiv.org/content/10.64898/2026.12.08.771793v1?rss=1
   > Abstract: Background Human temporal bone (hTB) histology enables clinical-pathological correlation, yet three-dimensional (3D) quantitative analyses are…
 
-## health (39 stories)
+## health (36 stories)
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-13 | Investigating the capabilities of the EyeBOX eye-tracking device for the diagnosis of concussion and mild traumatic brain injury in the return-to-play period: a prospective cohort study protocol in NCAA Division I collegiate athletes | https://www.medrxiv.org/content/10.64898/2026.12.10.26370198v1?rss=1
   > Sport-related concussion and mild traumatic brain injury are diagnosed almost entirely through subjective clinician evaluation and symptom reporting, with no objective test currently used in routine clinical practice. Eye-tracking technology offers a rapid, non-invasive, and objective measure of ocular motor function, which is frequently disrupted following concussion. The EyeBOX, an FDA-cleared…
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-13 | Broad and deep dissection of Alzheimer's disease loci through integrative xQTL modeling | https://www.medrxiv.org/content/10.64898/2026.12.10.26370174v1?rss=1
@@ -173,7 +175,7 @@
 - 1.0 | news | 1 sources: Space.com | 2026-12-13 | A distant star's dusty disk may hold a portrait of our solar system as a baby | https://www.space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby
   > Simulations suggest that PDS 70, a young star 370 light-years away, may offer a glimpse of what our solar system looked like as its planets formed.
 
-## music (47 stories)
+## music (46 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-13 | Tritonet Tritonet v4 | https://www.kvraudio.com/product/tritonet-v4-by-tritonet?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42240
   > Tritonet is a way of understanding harmony, built as an instrument for Ableton Live. At its centre is the Circle of Fifths. You turn it to choose a key and read the music from it the way a sailor reads a compass and a horizon: where you are, which notes are in play, and where the harmony is heading. Tritonet Brain works out the harmony of what you play: the scale, the chord and how it voices into…
 - 5.5 | news | 2 sources: KVR Audio instruments news; KVR new plugins & apps | 2026-12-13 | Tupos Audio releases Tupos MPE Additive 0.9 - free additive synth with four-corner morph for macOS & Windows | https://www.kvraudio.com/news/tupos-audio-releases-tupos-mpe-additive-0-9---free-additive-synth-with-four-corner-morph-for-macos-and-windows-70557?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70557
@@ -201,7 +203,10 @@
 - 4.0 | news | 1 sources: KVR Audio instruments news | 2026-12-09 | VSTHubStudios releases New Skool Workstation – 5 Planets Edition (VST3) | https://www.kvraudio.com/news/vsthubstudios-releases-new-skool-workstation-5-planets-edition-vst3-70472?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70472
   > VSTHubStudios has released New Skool Workstation – 5 Planets Edition , a virtual instrument and music production workstation that combines five musical worlds,…
 
-## culture (56 stories)
+## culture (46 stories)
+- 4.5 | news | 2 sources: Mashable; The Hollywood Reporter | 2026-12-14 | Joe Carnahan Used AI to Help Him Write ‘Bad Boys 5’ in Less Than a Month | https://www.hollywoodreporter.com/movies/movie-news/joe-carnahan-used-ai-help-write-bad-boys-5-1236775761/
+  > The writer-director explained how he used Claude as a "research assistant" while reflecting on "the danger" of the technology in terms of how it could lead to job losses and is “certainly causing this compression and collapse inside the studio system."
+  also: https://mashable.com/entertainment/bad-boys-5-script-ai
 - 4.0 | news | 1 sources: Polygon | 2026-12-14 | Pokémon Horizons Officially Returns to Netflix in 2027 | https://www.polygon.com/pokemon-horizons-season-4-netflix-2027-release-date/
   > The Pokémon anime Pokémon Horizons officially returns with season 4 on Netflix in February 2027 ahead of Pokémon Winds and Waves.
 - 3.0 | news | 1 sources: Mashable | 2026-12-13 | Robert De Niro meets his Spotify Audio Twin in SNL sketch | https://mashable.com/entertainment/snl-robert-de-niro-spotify-audio-twin
@@ -212,17 +217,11 @@
   > See the Moon phase expected for December 13, 2026 as well as when the next Full Moon is expected.
 - 3.0 | news | 1 sources: Mashable | 2026-12-13 | Get ChatGPT, Claude, and Gemini for life in one place for just $60 — today only | https://mashable.com/tech/dec-13-chatplayground-ai-unlimited-plan-lifetime-subscriptions
   > Get lifetime ChatPlayground AI Unlimited for $59.97 (reg. $619) through Dec. 13 during Cyber Monday 2.0.
-- 2.5 | news | 2 sources: Rolling Stone; The Hollywood Reporter | 2026-12-13 | Deen Castronovo, Longtime Journey Drummer, Dead at 62 | https://www.rollingstone.com/music/music-news/deen-castronovo-journey-drummer-dead-obituary-1235675345/
-  > "Deen was an extraordinarily gifted drummer and vocalist whose music touched millions of lives," family said in a statement
-  also: https://www.hollywoodreporter.com/music/music-news/deen-castronovo-dead-journey-drummer-1236775631/
 
-## film (38 stories)
+## film (28 stories)
 - 7.0 | news | 5 sources: BBC World; Rolling Stone; Japan Today; The Hollywood Reporter +1 | 2026-12-13 | Lee Majors, ‘Six Million Dollar Man’ Star, Dies at 87 | https://variety.com/2026/tv/news/lee-majors-dead-six-million-dollar-man-1236973375/
   > Lee Majors, who starred in TV phenomenon “The Six Million Dollar Man” as well other series including “The Fall Guy” and, early on, “The Big Valley,” has died. He was 87. Faith Majors, his wife, confirmed his death in a statement to Variety. “It is with great sadness that I share that my beloved husband, […]
   also: https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss https://www.rollingstone.com/tv-movies/tv-movie-news/lee-majors-six-million-dollar-man-fall-guy-actor-dead-obit-1235675336/
-- 6.0 | news | 3 sources: Mashable; The Hollywood Reporter; Variety | 2026-12-12 | Joe Carnahan Says He Wrote a ‘Bad Boys 5’ Script in Three Weeks Using AI as a ‘Research Assistant’: ‘It’s Extraordinary’ | https://variety.com/2026/film/news/joe-carnahan-wrote-bad-boys-5-script-ai-1236973235/
-  > “The Rip” writer-director Joe Carnahan recently opened up about his relationship with AI, including how he used the technology to help pen the script for a forthcoming “Bad Boys 5.” On a recent episode of “The Bulwark” podcast, the director discussed what technology he feels has made his work easier, or conversely, more difficult. “They […]
-  also: https://mashable.com/entertainment/bad-boys-5-script-ai https://www.hollywoodreporter.com/movies/movie-news/joe-carnahan-used-ai-help-write-bad-boys-5-1236775761/
 - 5.5 | news | 4 sources: Variety; IndieWire; The Hollywood Reporter; Japan Today | 2026-12-13 | Box Office: ‘Zero A. D.: The Birth of Christ’ Beats ‘Hunger Games: Sunrise on the Reaping’ With $14 Million Debut | https://variety.com/2026/film/box-office/zero-ad-the-birth-of-christ-box-office-beats-hunger-games-sunrise-on-the-reaping-1236973381/
   > In a box office twist, the Angel Studios biblical drama “Zero A. D.: The Birth of Christ” opened to $14 million from 3,400 theaters and narrowly triumphed over Lionsgate’s “The Hunger Games: Sunrise on the Reaping” to claim the No. 1 spot in North America. “Sunrise on the Reaping,” now in its fourth weekend of […]
   also: https://www.indiewire.com/news/box-office/box-office-zero-ad-birth-of-christ-beats-hunger-games-angel-studios-1235236132/ https://www.hollywoodreporter.com/movies/movie-news/zero-ad-box-office-opening-hunger-games-dunesday-1236775588/
@@ -232,6 +231,8 @@
 - 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-13 | Universal Crosses $2 Billion at the Domestic Box Office, Becoming First Studio to Reach Milestone in 2026 | https://variety.com/2026/film/box-office/universal-domestic-box-office-odyssey-super-mario-obsession-1236973337/
   > Universal has officially surpassed $2 billion at the domestic box office, becoming the first studio to reach the milestone in 2026 with less than a month until the new year. This is the second time the studio has hit that number; the first came in 2015, thanks to a slate bolstered by titles like “Jurassic […]
   also: https://www.hollywoodreporter.com/movies/movie-news/universal-first-studio-2-billion-2026-domestic-box-office-1236775592/
+- 1.0 | news | 1 sources: Variety | 2026-12-13 | Jean Smart Calls ‘The Family Stone’ Sequel a ‘Big Fat Love Fest’ As Production Wraps: ‘It’s Extraordinary’ | https://variety.com/2026/film/news/jean-smart-the-family-stone-sequel-production-wraps-1236973548/
+  > Jean Smart is giving a glimpse into her experience filming “The Families Stone,” the follow-up to 2005’s beloved holiday classic “The Family Stone.” The “Hacks” star was the only new addition to the cast, which is otherwise comprised completely of returning actors from the original, including Rachel McAdams, Sarah Jessica Parker, Claire Danes, Luke Wilson […]
 
 ## other (1 stories)
 - 4.0 | news | 1 sources: Atlas Obscura | 2026-12-12 | AO’s Most Viral Reddit Moments of 2026 | https://www.atlasobscura.com/articles/viral-reddit-moments-2026

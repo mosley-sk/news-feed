@@ -1,4 +1,4 @@
-# tech — 2026-12-14 (Tokyo) — 39 items
+# tech — 2026-12-14 (Tokyo) — 41 items
 # kind | source | published | title | link
 
 - news | Hacker News (200+ points) | 2026-12-10 | The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth | https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth
@@ -10,6 +10,7 @@
 - news | Hacker News (200+ points) | 2026-12-13 | I turned my hometown into a 144 km² open world by talking to an old Echo Dot | https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/
 - news | Hacker News (200+ points) | 2026-12-13 | Deterministic BitTorrent Infohashes for Open-Weight Models | https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md
 - news | Hacker News (200+ points) | 2026-12-13 | First Steps on a New Server | https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/
+- news | Hacker News (200+ points) | 2026-12-13 | Google Fi adds Verizon as a second 5G network | https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/
 - news | Hacker News (200+ points) | 2026-12-13 | AI is writing the equivalent of the public internet every 15 days | https://www.sid.ai/research/llm-output-vs-human-text
 - news | Hacker News (200+ points) | 2026-12-13 | Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release | https://gravitylinux.org/blog/m4-release/
 - blog | Simon Willison | 2026-12-13 | GPT-6.3 Astra is a beast at video creation and 3D modeling | https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
@@ -33,6 +34,7 @@
 - news | Techmeme | 2026-12-14 | How CSOP's SK Hynix 2x leveraged ETF surged 1,300%+ in six months to nearly $17B in assets, then fell 80%+, prompting new rules in South Korea and Hong Kong (Charlotte Yang/Bloomberg) | https://www.techmeme.com/261213/p23#a261213p23
 - news | Techmeme | 2026-12-14 | Beacon Photonics, which builds high-performance lasers on silicon for AI and quantum computers, emerges from stealth with a $20M seed led by Playground Global (Mike Wheatley/SiliconANGLE) | https://www.techmeme.com/261213/p24#a261213p24
 - news | Techmeme | 2026-12-14 | Opmed, which built an agentic platform that helps health systems forecast demand, raised a $30M Series B led by Viola Growth, bringing its total funding to $45M (Sophie Shulman/CTech) | https://www.techmeme.com/261213/p25#a261213p25
+- news | Techmeme | 2026-12-14 | Dario Amodei says Anthropic has no models considered too dangerous to release; Anthropic said in a report this week that its internal Model 7 was hard to assess (Micah Barkley/Bloomberg) | https://www.techmeme.com/261213/p26#a261213p26
 - news | The Register | 2026-12-13 | Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services | https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267
 - news | The Register | 2026-12-14 | Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks | https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291
 - news | The Verge | 2026-12-13 | Boox’s Picco takes the tiny e-reader crown | https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on

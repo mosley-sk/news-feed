@@ -1,4 +1,4 @@
-# japan — 2026-12-14 (Tokyo) — 49 items
+# japan — 2026-12-14 (Tokyo) — 51 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-12-13 | Tankan (Dec.): Summary and Outline | http://www.boj.or.jp/en/statistics/tk/tankan12a.htm
@@ -50,3 +50,5 @@
 - news | The Japan Times | 2026-12-14 | Houthi attacks threaten MBS’ grand ambitions for Saudi Arabia | https://www.japantimes.co.jp/news/2026/12/14/world/politics/houthi-attacks-mbs-saudi-arabia/
 - news | The Japan Times | 2026-12-14 | Australia cyberattacks leave store shelves bare and expose patient details | https://www.japantimes.co.jp/business/2026/12/14/tech/australia-cyberassault-origin-hack-leaks/
 - news | The Japan Times | 2026-12-14 | U.S. won’t bow to China threats over chip curbs, trade chief says | https://www.japantimes.co.jp/business/2026/12/14/tech/us-trade-chief-china-chip-curbs/
+- news | The Japan Times | 2026-12-14 | At least 39 dead in earthquake in northwest China, state media reports | https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/earthquake-in-northwest-china/
+- news | The Japan Times | 2026-12-14 | Moving procedures to be streamlined through integration among related parties | https://www.japantimes.co.jp/business/2026/12/14/companies/japan-moving-procedures/
