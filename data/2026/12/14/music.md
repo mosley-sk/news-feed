@@ -1,4 +1,4 @@
-# music — 2026-12-14 (Tokyo) — 47 items
+# music — 2026-12-14 (Tokyo) — 54 items
 # kind | source | published | title | link
 
 - news | Gearnews | 2026-12-13 | 5 Great Vintage ‘Toy’ Synths That Punched Above Their Weight | https://www.gearnews.com/5-vintage-toy-synths/
@@ -47,4 +47,11 @@
 - news | KVR new plugins & apps | 2026-12-13 | Mort Moderne SOUVENIR | https://www.kvraudio.com/product/souvenir-by-mort-moderne?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42267
 - news | KVR new plugins & apps | 2026-12-13 | Revealed Recordings Revealed Diva Stab Shots Vol. 2 | https://www.kvraudio.com/product/revealed-diva-stab-shots-vol-2-by-revealed-recordings?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42268
 - news | KVR new plugins & apps | 2026-12-13 | Quasi Audio Elegant – hypnotic basses and rolling arpeggios (AU / VST3) | https://www.kvraudio.com/product/elegant-hypnotic-basses-and-rolling-arpeggios-au-vst3-by-quasi-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42269
+- news | KVR new plugins & apps | 2026-12-14 | Hügelton Instruments Pocket Eight | https://www.kvraudio.com/product/pocket-eight-by-huegelton-instruments?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42270
+- news | KVR new plugins & apps | 2026-12-14 | Offbeat Machines Integrated Amalgamator | https://www.kvraudio.com/product/integrated-amalgamator-by-offbeat-machines?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42276
+- news | KVR new plugins & apps | 2026-12-14 | UnsetLab Hertz Sync | https://www.kvraudio.com/product/hertz-sync-by-unsetlab?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42277
+- news | Pitchfork album reviews | 2026-12-14 | Splayed Werks | https://pitchfork.com/reviews/albums/tyondai-braxton-splayed-werks/
+- news | Pitchfork album reviews | 2026-12-14 | Como agua | https://pitchfork.com/reviews/albums/yendry-como-agua/
+- news | Pitchfork album reviews | 2026-12-14 | CITIZEN’S ARREST | https://pitchfork.com/reviews/albums/lucy-cooper-b-handy-citizens-arrest/
+- news | Pitchfork album reviews | 2026-12-14 | Able Baker | https://pitchfork.com/reviews/albums/able-baker-able-baker/
 - news | Rekkerd | 2026-12-13 | Flash Sale: Huge Hidden Passages by SoundMorph on sale for $29 USD | https://rekkerd.org/soundmorph-huge-hidden-passages-sound-library-on-sale/

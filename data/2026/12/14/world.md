@@ -1,4 +1,4 @@
-# world — 2026-12-14 (Tokyo) — 100 items
+# world — 2026-12-14 (Tokyo) — 115 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-13 | Why Japan’s male-only royal succession rules are sparking protests | https://www.aljazeera.com/news/2026/12/13/why-japans-male-only-royal-succession-rules-are-sparking-protests?traffic_source=rss
@@ -47,6 +47,12 @@
 - news | Al Jazeera | 2026-12-14 | Forty Indian coal miners feared trapped after mine explosion | https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss
 - news | Al Jazeera | 2026-12-14 | New dawn for Italian football after under-17 World Cup win | https://www.aljazeera.com/video/newsfeed/2026/12/14/new-dawn-for-italian-football-after-under-17-world-cup-win?traffic_source=rss
 - news | Al Jazeera | 2026-12-14 | Earthquake in northwest China kills at least 39 | https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Australia’s Albanese calls for human oversight as AI cyberattacks escalate | https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Trump ‘not happy’ with Houthi targeting of Saudi Arabia | https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Death tolls rises after earthquake hits northwest China | https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | G20 Miami summit: Who’s attending, who’s not and what’s on the agenda? | https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | How anti-Muslim hatred was made respectable in the US | https://www.aljazeera.com/opinions/2026/12/14/how-anti-muslim-hatred-was-made-respectable-in-the-us?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Iran claims drone attack on Kuwaiti airbase | https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss
 - news | BBC World | 2026-12-13 | TV actor Lee Majors dies aged 87 | https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-13 | Israel's new foreign minister says suffering of Gazans is 'human tragedy' | https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-13 | A year on from Bondi shooting, a divided Australia looks for hope | https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss
@@ -57,6 +63,8 @@
 - news | BBC World | 2026-12-14 | Burnham will call out Putin if he joins G20 via video | https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Watch: Bondi surf lifesavers reflect on first anniversary of shooting | https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | 39 dead in earthquake in north-west China - state media | https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss
+- news | DW World | 2026-12-13 | Eastern Europe can teach Germany to adapt in times of crisis | https://www.dw.com/en/eastern-europe-can-teach-germany-to-adapt-in-times-of-crisis/a-80204280?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-14 | Organ donation: Why Germany excludes potential donors | https://www.dw.com/en/organ-donation-why-germany-excludes-potential-donors/a-80210147?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-13 | France seeks to give cancan dance a leg up with official heritage recognition | https://www.france24.com/en/culture/20261213-france-seeks-to-give-cancan-dance-a-leg-up-with-recognition-in-cultural-heritage-list
 - news | France 24 | 2026-12-13 | French right-wing mayor Lisnard launches presidential campaign | https://www.france24.com/en/french-right-wing-mayor-lisnard-launches-presidential-campaign
 - news | France 24 | 2026-12-13 | Ten-year-old girl, Holocaust survivors: the Bondi Beach victims | https://www.france24.com/en/live-news/20261213-ten-year-old-girl-holocaust-survivors-the-bondi-beach-victims
@@ -99,5 +107,12 @@
 - news | The Guardian World | 2026-12-14 | Coalition secures largest parliamentary majority in Victoria’s history as final lower house seats decided | https://www.theguardian.com/australia-news/2026/dec/14/victoria-election-final-seats-count-coalition-secures-majority-in-history-labor-wiped-out
 - news | The Guardian World | 2026-12-14 | Teenager in Australia admits to helping plot murder for notorious violent crime syndicate | https://www.theguardian.com/australia-news/2026/dec/14/teenager-in-australia-pleads-guilty-foxtrot-criminal-network-sweden-ntwnfb
 - news | The Guardian World | 2026-12-14 | ‘Grave allegations’ about Mick Gatto’s role on Big Build projects to be probed at inquiry | https://www.theguardian.com/australia-news/2026/dec/14/mick-gatto-cfmeu-big-build-royal-commission-victoria-ntwnfb
+- news | The Guardian World | 2026-12-14 | Woman, 32, allegedly linked to Islamic State granted bail in Sydney | https://www.theguardian.com/australia-news/2026/dec/14/janai-samarra-safar-granted-bail-australia-alleged-isis-links-syria-ntwnfb
+- news | The Guardian World | 2026-12-14 | ‘An insult’: traditional owners not told about plan to rename K’gari to ‘Fraser Island (K’gari)’ | https://www.theguardian.com/australia-news/2026/dec/14/kgari-fraser-island-name-change-traditional-owners-queensland-tourism-ntwnfb
+- news | The Guardian World | 2026-12-14 | China earthquake death toll rises to 61 as rescuers race to find survivors in sub-zero temperatures | https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures
+- news | The Guardian World | 2026-12-14 | UK-made munition apparently used in deadly Saudi airstrike on Yemen | https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen
+- news | The Guardian World | 2026-12-14 | Human rights must not be afterthought in dealings with Gulf states, EU told | https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told
+- news | The Guardian World | 2026-12-14 | UK house prices could fall by 1% in 2027, Rightmove says | https://www.theguardian.com/business/2026/dec/14/uk-house-prices-could-fall-2027-rightmove-says
+- news | The Guardian World | 2026-12-14 | ‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses | https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks
 - official | UN News | 2026-12-12 | ‘More than a seat at the table’: Young people push for influence at first UN Youth Townhall | https://news.un.org/feed/view/en/story/2026/12/1168994
 - official | UN News | 2026-12-13 | Treating malnutrition, one child at a time in central Haiti | https://news.un.org/feed/view/en/story/2026/12/1168986

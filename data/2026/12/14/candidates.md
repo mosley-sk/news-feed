@@ -1,11 +1,11 @@
 # Candidates — 2026-12-14 (Tokyo) — last 24h
-# 663 items collected, 655 after mutes, 566 distinct stories; top stories per section below.
+# 781 items collected, 773 after mutes, 681 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (165 stories)
-- 7.5 | news | 4 sources: The Guardian World; Japan Today; France 24; BBC World | 2026-12-13 | Burnham hopes to confront Putin over Ukraine at G20 summit | https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit
+## world (178 stories)
+- 9.0 | news | 5 sources: The Guardian World; Japan Today; France 24; BBC World +1 | 2026-12-13 | Burnham hopes to confront Putin over Ukraine at G20 summit | https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit
   > UK prime minister says he wants to ‘stay in the room’ and call for a ceasefire when Russian leader joins by video link Andy Burnham has said he will face down Vladimir Putin at his proposed video link appearance at the G20 summit, saying he intended not to leave the room but to confront him about the scale of the death toll in Ukraine. The prime minister said he hoped to speak directly to the…
   also: https://japantoday.com/category/world/uk%27s-burnham-vows-to-call-out-putin-over-ukraine-at-g20 https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20
 - 7.5 | news | 4 sources: BBC World; Al Jazeera; France 24; The Japan Times | 2026-12-14 | At least 39 dead as powerful earthquake strikes north-western China | https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china
@@ -14,12 +14,18 @@
 - 5.5 | news | 4 sources: BBC World; Japan Today; New York Times World; Al Jazeera | 2026-12-13 | Serbia tightens security as death toll from blasts rises to 14 | https://japantoday.com/category/world/serbia-tightens-security-as-death-toll-from-blasts-rises-to-14
   > Serbian authorities said on Sunday that they had tightened security at key defense facilities after a series of blasts at an explosives factory killed 14 people, injured ‌more…
   also: https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html
+- 4.5 | news | 2 sources: The Guardian World; Al Jazeera | 2026-12-14 | China earthquake death toll rises to 61 as rescuers race to find survivors in sub-zero temperatures | https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures
+  > The 5.4 magnitude quake in Gansu province also injured about 90 people, with dozens reportedly still trapped The death toll from an earthquake that struck north-west China early on Monday has risen to 61 with about 90 people injured, state media reported, citing local authorities. Footage from state broadcaster CCTV showed dozens of rescue workers battling snowy weather as they searched collapsed…
+  also: https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss
 - 4.5 | news | 2 sources: France 24; The Guardian World | 2026-12-13 | Serbia: Death toll from factory blast rises to 13 | https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13
   > Three days of national mourning begin in Serbia this Sunday following massive explosions at an explosives factory near Belgrade, which have killed more than a dozen people and injured nearly 1,800. Two more bodies were recovered from the rubble this morning, as rescue operations continue and authorities warn of the risk of further detonations. A state of emergency remains in place, with thousands…
   also: https://www.france24.com/en/europe/20261213-serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast https://www.france24.com/en/serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast
 - 4.5 | news | 2 sources: Al Jazeera; The Japan Times | 2026-12-13 | Trump says Putin will ‘Zoom’ into G20, sidelining Zelenskyy | https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-putin-zoom-g20-zelenskyy/
   > Trump pledged to end the war in Ukraine on his first day in office, but nearly five years after Russia's full-scale invasion, the carnage continues.
   also: https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss
+- 4.0 | news | 3 sources: The Japan Times; New York Times World; NPR World | 2026-12-13 | Protest against Israel's new government leads to arrests | https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government
+  > Police in Israel arrested people blocking Tel Aviv's main highway during protest against Gadi Eisenkot's new government, while pro-government rally expressed…
+  also: https://www.japantimes.co.jp/news/2026/12/14/world/politics/netanyahu-rightwing-protest-tel-aviv/ https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html
 - 4.0 | news | 1 sources: NPR World | 2026-12-13 | Deported to a country she has no ties to, a longtime U.S. worker waits in limbo | https://www.npr.org/2026/12/13/nx-s1-6065814/deported-to-a-country-she-has-no-ties-to-a-longtime-u-s-worker-waits-in-limbo
   > The Supreme Court heard arguments on third-country removals on Dec 9. One of those deported was a nursing assistant with a work permit, who was picked up at…
 - 3.0 | news | 1 sources: The Guardian World | 2026-12-13 | Bank of England expected to raise interest rates for second month in row | https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row
@@ -30,19 +36,16 @@
   > Three Palestinians killed in a strike on a tent as Israeli attacks continue despite a year-old 'ceasefire'.
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-13 | Man City’s appeal over breaches of financial rules to begin on Monday | https://www.aljazeera.com/sports/2026/12/13/man-citys-appeal-over-breaches-of-financial-rules-to-begin-on-monday?traffic_source=rss
   > If held under 'standard directions', hearing can last no more than five days with a decision coming within 30 days.
-- 3.0 | news | 1 sources: New York Times World | 2026-12-13 | Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi | https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html
-  > Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.
-- 2.5 | news | 2 sources: New York Times World; Al Jazeera | 2026-12-13 | An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search | https://www.nytimes.com/2026/12/13/world/asia/india-escaped-tiger-captured-tamil-nadu.html
-  > The animal, which also escaped from its zoo enclosure earlier this year, evaded a sprawling search operation that involved drones, elephants and dogs.
-  also: https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search?traffic_source=rss https://www.aljazeera.com/video/newsfeed/2026/12/13/escaped-tiger-captured-after-eight-day-hunt-in-india?traffic_source=rss
 
-## japan (70 stories)
+## japan (79 stories)
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-14 | Bank of Japan Accounts (December 10) | http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm
 - 4.0 | news | 1 sources: Japan Today | 2026-12-13 | Christmas spending budget in Japan up 9.9% as consumers celebrate at home | https://japantoday.com/category/business/christmas-spending-budget-in-japan-up-9.9-as-consumers-celebrate-at-home
   > The average budget for Christmas spending in Japan this year is 18,050 yen, up 9.9 percent from the previous year, with consumers opting to enjoy the holiday at…
-- 4.0 | news | 3 sources: The Japan Times; New York Times World; NPR World | 2026-12-13 | Protest against Israel's new government leads to arrests | https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government
-  > Police in Israel arrested people blocking Tel Aviv's main highway during protest against Gadi Eisenkot's new government, while pro-government rally expressed relief at Benjamin Netanyahu's departure.
-  also: https://www.japantimes.co.jp/news/2026/12/14/world/politics/netanyahu-rightwing-protest-tel-aviv/ https://www.japantimes.co.jp/news/2026/12/13/world/politics/tel-aviv-rallies-israeli-government/
+- 4.0 | news | 3 sources: France 24; The Japan Times; Japan Today | 2026-12-13 | Australia vows to ‘stamp out’ antisemitism a year after deadly Bondi Beach shooting | https://www.france24.com/en/asia-pacific/20261213-australia-antisemitism-deadly-bondi-beach-shooting
+  > Australia must “stamp out” antisemitism, the acting prime minister said on Monday, a year after gunmen opened fire at a Hanukkah celebration at Sydney’s Bondi Beach, killing 16 people. Flags flew at half-mast as rescuers gathered there at dawn to honour the victims of Australia’s worst mass shooting in decades.
+  also: https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/australia-antisemitism-bondi-shootings/ https://japantoday.com/category/world/australia-vows-to-%27stamp-out%27-antisemitism-one-year-since-bondi-shootings
+- 4.0 | news | 1 sources: The Japan Times | 2026-12-14 | Tankan shows business confidence at highest levels since 1991 | https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/
+  > The strong reading sets the stage for further tightening by the Bank of Japan.
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-13 | Booking.com travelers generate 6.5 trillion yen in Japan economic output | https://www.japantimes.co.jp/business/2026/12/13/companies/booking-travelers-japan-economic-output/
   > The spending supported 454,000 jobs in the tourism, food service and related industries, including suppliers, the report also estimated.
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-13 | The women who built Japan’s economy now struggle to get by | https://www.japantimes.co.jp/business/2026/12/13/economy/women-japan-economy-struggle/
@@ -53,11 +56,10 @@
   > The assaults came as Prime Minister Anthony Albanese met heads of OpenAI, Anthropic and Google in the U.S. to seek support against the cyberattacks.
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-14 | What to expect from this week’s G20 summit | https://www.japantimes.co.jp/news/2026/12/14/world/politics/what-to-expect-g20-summit/
   > The meetings will unfold against an unsettled geopolitical backdrop, from wars in Ukraine and Iran to the widening scandal involving Nvidia.
-- 3.0 | news | 1 sources: Nikkei Asia |  | Pakistan seeks Africa-style zero-tariff with China; experts skeptical | https://asia.nikkei.com/politics/international-relations/pakistan-seeks-africa-style-zero-tariff-with-china-experts-skeptical
-- 3.0 | news | 1 sources: The Japan Times | 2026-12-13 | Hokusai’s “Great Wave” sells for 2.7 million euros at Paris auction | https://www.japantimes.co.jp/news/2026/12/13/japan/hokusai-paris-auction/
-  > Hokusai's bold compositions and vivid colors are said to have influenced world-renowned artists such as Vincent van Gogh and Claude Monet.
+- 3.0 | news | 1 sources: Japan Today | 2026-12-14 | Strong earthquake in northwest China kills at least 39 | https://japantoday.com/category/world/strong-earthquake-hits-china%27s-gansu-province-killing-at-least-14
+  > A strong earthquake struck northwestern China’s Gansu province early Monday, killing at least 39 people and injuring 88 others, according to state media.…
 
-## markets (38 stories)
+## markets (40 stories)
 - 6.0 | news | 1 sources: WSJ Markets | 2026-12-14 | Yen Consolidates, But May Strengthen Amid Forex Intervention Risks | https://www.wsj.com/finance/currencies/yen-consolidates-but-may-strengthen-amid-forex-intervention-risks-a5609219?mod=rss_markets_main
   > The yen consolidated against other G-10 and Asian currencies in early trade.
 - 4.0 | news | 1 sources: CNBC Top News | 2026-12-12 | Vance tells Fortune 100 CEOs that Trump 'won the argument' on immigration | https://www.cnbc.com/2026/12/12/trump-vance-g20-leaders-summit.html
@@ -79,36 +81,35 @@
 - 3.0 | news | 1 sources: WSJ Markets | 2026-12-14 | Gold Ticks Up as Markets Weigh Rate Headwinds Against Haven Flows | https://www.wsj.com/finance/commodities-futures/gold-ticks-up-as-markets-weigh-rate-headwinds-against-haven-flows-87fb8df1?mod=rss_markets_main
   > Gold edged higher in Asia as the recent pullback in oil offered some tentative relief, tempering inflation concerns while softening the dollar and yields.
 
-## tech (68 stories)
+## tech (138 stories)
+- 5.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | VENOM: A Persistent Embodied Agent with Continuous Presence, Multi-Horizon Tasks, and Evidence-Preserving Memory | https://arxiv.org/abs/2612.18131
+  > Embodied agents that run over extended periods face overlapping perception, live user interruptions, ongoing physical actions, and delayed commitments on one timeline. Keeping a process alive is not enough in this setting. Mid-route corrections should replace only the affected step without dropping the broader goal. Late hardware callbacks must not overwrite newer state, and past observations…
+- 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks | https://arxiv.org/abs/2612.18192
+  > To solve long-horizon tasks, agentic approaches often leverage a high-level planner powered by a large pretrained model. The planner decomposes a task into skills and invokes low-level controllers to execute them. These controllers can be specialized deep models, code programs, or tools. However, the planner's skill decomposition may not match the capabilities of its controllers. Coarse skills…
+- 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | Sound2Place: Learning Gentle and Stable Robotic Placement from Contact Audio Rewards | https://arxiv.org/abs/2612.18391
+  > Robotic placement requires not only reaching a feasible pose but also limiting the initial contact impact and suppressing post-release rebound and rocking. These transient contact dynamics are difficult to assess reliably from vision alone. To this end, we propose Sound2Place, a framework that uses contact audio as a shared reward interface for learning gentle and stable placement across…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | ReCaP: Resumable Code as Policy with On-Demand LLM Recovery | https://arxiv.org/abs/2612.17848
+  > Current paradigms for robotic manipulation impose a fundamental scaling bottleneck: embedding large language models (LLMs) directly in the control loop provides strong fault resilience, yet ties inference cost linearly to routine steps and task repetitions, whereas compiled Code-as-Policy (CaP) eliminates runtime inference overhead at the cost of fragility under unexpected mid-episode…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | Design, Shape Sensing and Control of an AGF-Integrated Hybrid Robotic Cannula for Neurosurgery | https://arxiv.org/abs/2612.18126
+  > Minimally invasive neurosurgery, such as intracerebral hemorrhage (ICH) evacuation, demands slender instruments with distal dexterity, yet few continuum surgical robots (CSRs) combine a millimeter-scale diameter with real-time shape feedback and closed-loop shape control. In this paper, a 2.2 mm hybrid robotic cannula (HRC) with a 0.85 mm working channel is presented, combining a pre-curved tube…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | ZETA-NAV: Zero-Shot Traversability-Aware Navigation for Uncertain Off-Road Environments | https://arxiv.org/abs/2612.18174
+  > Reliable traversability estimation is challenging in off-road environments due to varying terrain conditions and previously unseen obstacles appearing during…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | One More Look and It'll Explode: LLM-Controlled Robots Lose Reachable Goals Before They Look Again | https://arxiv.org/abs/2612.18240
+  > When reasoning is expensive but acting is cheap, recoverability becomes a scarce resource. A general-purpose LLM controlling fast, precise manipulation pays a…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | TERN: Training-Free, Interaction-Efficient Reasoning and Execution for Agentic Navigation | https://arxiv.org/abs/2612.18284
+  > Training-free agentic vision-language navigation often requires repeated interactions between the model and the environment to translate instruction-level…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | EmbodiChain: Generative Simulation and Model Learning for Physical AI | https://arxiv.org/abs/2612.18550
+  > Physical AI requires learning both how the physical world evolves and how embodied agents can act within it. Scaling these capabilities calls for diverse,…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces | https://arxiv.org/abs/2612.18627
+  > Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for…
 - 3.0 | news | 1 sources: Techmeme | 2026-12-13 | Researchers: planting "game lures" like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack objectives by 21% across seven models (Bill Toulas/BleepingComputer) | https://www.techmeme.com/261213/p14#a261213p14
-  > Bill Toulas / BleepingComputer : Researchers: planting “game lures” like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack objectives by 21% across seven models — AI agents conducting security assessments of an AWS environment got sidetracked by video games …
+  > Bill Toulas / BleepingComputer : Researchers: planting “game lures” like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack…
 - 3.0 | news | 1 sources: Techmeme | 2026-12-13 | Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules (Financial Times) | https://www.techmeme.com/261213/p16#a261213p16
-  > Financial Times : Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules — Rules from Washington on access to chips and Nvidia scandal are complicating talks — Talks between the US and China over AI …
+  > Financial Times : Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote…
 - 3.0 | news | 1 sources: TechCrunch | 2026-12-13 | Claude users’ biggest request is AI safety | https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/
   > Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.
 - 3.0 | news | 1 sources: Techmeme | 2026-12-13 | C4ADS, a DC nonprofit that aided NYT's Megaspeed reporting, calls the story "the tip of the iceberg" and flags Foxconn-linked chip transshipment intermediaries (Connie Loizos/TechCrunch) | https://www.techmeme.com/261213/p18#a261213p18
-  > Connie Loizos / TechCrunch : C4ADS, a DC nonprofit that aided NYT's Megaspeed reporting, calls the story “the tip of the iceberg” and flags Foxconn-linked chip transshipment intermediaries — When Nvidia CEO Jensen Huang answered questions from House and Senate lawmakers earlier this month about Megaspeed …
-- 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-13 | AI is writing the equivalent of the public internet every 15 days | https://www.sid.ai/research/llm-output-vs-human-text
-  > Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 230 # Comments: 184
-  also: https://pet-the-cat.pages.dev/ https://safe-c-project.github.io/
-- 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-13 | Deterministic BitTorrent Infohashes for Open-Weight Models | https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md
-  > Article URL: https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md Comments URL: https://news.ycombinator.com/item?id=50876782 Points:…
-- 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-12 | AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors | https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/
-  > Article URL: https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/ Comments URL:…
-- 3.0 | news | 1 sources: Techmeme | 2026-12-13 | OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with Lean-verified proofs (Truman Dickerson/Business Insider) | https://www.techmeme.com/261213/p20#a261213p20
-  > Truman Dickerson / Business Insider : OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel…
-- 3.0 | blog | 1 sources: Simon Willison | 2026-12-13 | GPT-6.3 Astra is a beast at video creation and 3D modeling | https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
-  > It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3…
-- 3.0 | blog | 1 sources: Simon Willison | 2026-12-13 | shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) | https://simonwillison.net/2026/Dec/13/shot-scraper-video/
-  > shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my…
-- 3.0 | news | 1 sources: Techmeme | 2026-12-14 | Dario Amodei says Anthropic has no models considered too dangerous to release; Anthropic said in a report this week that its internal Model 7 was hard to assess (Micah Barkley/Bloomberg) | https://www.techmeme.com/261213/p26#a261213p26
-  > Micah Barkley / Bloomberg : Dario Amodei says Anthropic has no models considered too dangerous to release; Anthropic said in a report this week that its…
-- 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-12 | OpenAI's proof of the Extended Riemann Hypothesis passes lean checks | https://math.mit.edu/~drew/erh/
-  > Article URL: https://math.mit.edu/~drew/erh/ Comments URL: https://news.ycombinator.com/item?id=50870672 Points: 219 # Comments: 130
-- 3.0 | news | 1 sources: Techmeme | 2026-12-13 | Leaked documents show Moscow-based fintech A7, which ran a Kremlin-backed money laundering network, moved $10B+ worth of USDT in the six months to August 2025 (Financial Times) | https://www.techmeme.com/261213/p2#a261213p2
-  > Financial Times : Leaked documents show Moscow-based fintech A7, which ran a Kremlin-backed money laundering network, moved $10B+ worth of USDT in the six…
-- 3.0 | news | 1 sources: Techmeme | 2026-12-13 | A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100% (Financial Times) | https://www.techmeme.com/261213/p11#a261213p11
-  > Financial Times : A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers,…
+  > Connie Loizos / TechCrunch : C4ADS, a DC nonprofit that aided NYT's Megaspeed reporting, calls the story “the tip of the iceberg” and flags Foxconn-linked chip…
 
 ## science (33 stories)
 - 5.5 | journal | 1 sources: Nature Communications | 2026-12-13 | Scalable quantum sensing with robust multiparticle plasmonic systems | https://www.nature.com/articles/s41467-026-79931-6
@@ -175,7 +176,17 @@
 - 1.0 | news | 1 sources: Space.com | 2026-12-13 | A distant star's dusty disk may hold a portrait of our solar system as a baby | https://www.space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby
   > Simulations suggest that PDS 70, a young star 370 light-years away, may offer a glimpse of what our solar system looked like as its planets formed.
 
-## music (46 stories)
+## audio (14 stories)
+- 3.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-14 | Low-Complexity Multi-Channel Target Speaker Extraction on Hearables with Seamless Speaker Enrollment | https://arxiv.org/abs/2612.18019
+  > In noisy-reverberant conditions with multiple concurrent speakers, multi-channel target speaker extraction (MC-TSE) can be designed to enable a selective hearing experience on hearable devices by extracting, in real time, the speech of a targeted speaker the wearer wants to hear. On hearables, this is a challenging task as they are edge devices with limited computing capabilities. In addition,…
+- 3.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-14 | OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants | https://arxiv.org/abs/2612.17453
+  > Long-horizon interactive assistants must repeatedly reason over audiovisual experiences that accumulate beyond finite context windows. Existing memory methods often prioritize visual observations and speech transcripts, underrepresenting richer auditory cues. Fragmented context, persistent interpretation errors, and perceptual information loss further limit memory reliability. We introduce…
+- 3.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-14 | Active Listening: Learning to Move for Embodied Target Speech Extraction | https://arxiv.org/abs/2612.18140
+  > Conventional microphone array processing assumes a fixed sensor configuration and improves signal acquisition primarily by optimizing beamforming coefficients. In embodied perception, the observations of a mobile array depend on its pose. Changing the pose alters the relative contributions of direct sound, reverberation, and spatial interference in the recorded signals. Array pose therefore…
+- 1.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-14 | Difference in Task Performance on Sparse Speech Representations | https://arxiv.org/abs/2612.18817
+  > Learning speech representations that are useful for a variety of downstream tasks has received considerable attention, due to the outstanding properties of Self-Supervised Learning (SSL) trained models. Despite advancements in modelling methods, understanding the difference in task performance on representations is limited. Mainly motivated by the no-free-lunch theorem and speech production, this…
+
+## music (53 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-13 | Tritonet Tritonet v4 | https://www.kvraudio.com/product/tritonet-v4-by-tritonet?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42240
   > Tritonet is a way of understanding harmony, built as an instrument for Ableton Live. At its centre is the Circle of Fifths. You turn it to choose a key and read the music from it the way a sailor reads a compass and a horizon: where you are, which notes are in play, and where the harmony is heading. Tritonet Brain works out the harmony of what you play: the scale, the chord and how it voices into…
 - 5.5 | news | 2 sources: KVR Audio instruments news; KVR new plugins & apps | 2026-12-13 | Tupos Audio releases Tupos MPE Additive 0.9 - free additive synth with four-corner morph for macOS & Windows | https://www.kvraudio.com/news/tupos-audio-releases-tupos-mpe-additive-0-9---free-additive-synth-with-four-corner-morph-for-macos-and-windows-70557?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70557

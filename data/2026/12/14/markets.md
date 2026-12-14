@@ -1,4 +1,4 @@
-# markets — 2026-12-14 (Tokyo) — 25 items
+# markets — 2026-12-14 (Tokyo) — 27 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-13 | Goldman Sachs says buy these stocks ahead of 2027 | https://www.cnbc.com/2026/12/13/goldman-sachs-stocks-to-buy-into-2027.html
@@ -16,6 +16,8 @@
 - news | CNBC Top News | 2026-12-14 | Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact | https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html
 - news | CNBC Top News | 2026-12-14 | India's largest airline cancels hundreds of flights amid global Microsoft outage | https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html
 - news | CNBC Top News | 2026-12-14 | Microsoft president warns lack of public trust could hold back AI innovation | https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html
+- news | CNBC Top News | 2026-12-14 | ‘Ominous’ stock market signal has BTIG warning of more downside | https://www.cnbc.com/2026/12/14/us-stocks-nasdaq-warning.html
+- news | CNBC Top News | 2026-12-14 | Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says | https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html
 - news | MarketWatch Top Stories | 2026-12-13 | Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week. | https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-13 | Hit By Harsh Winds in Crypto and Politics, Trumps Pivot to Hot New Market | https://www.wsj.com/finance/hit-by-harsh-winds-in-crypto-and-politics-trumps-pivot-to-hot-new-market-78d2393b?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-13 | Opinion | Work Gives More Than Charity | https://www.wsj.com/opinion/work-gives-more-than-charity-d8b399e2?mod=rss_markets_main

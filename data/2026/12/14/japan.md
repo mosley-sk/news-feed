@@ -1,4 +1,4 @@
-# japan — 2026-12-14 (Tokyo) — 51 items
+# japan — 2026-12-14 (Tokyo) — 65 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-12-13 | Tankan (Dec.): Summary and Outline | http://www.boj.or.jp/en/statistics/tk/tankan12a.htm
@@ -26,6 +26,8 @@
 - news | Japan Today | 2026-12-13 | Christmas spending budget in Japan up 9.9% as consumers celebrate at home | https://japantoday.com/category/business/christmas-spending-budget-in-japan-up-9.9-as-consumers-celebrate-at-home
 - news | Japan Today | 2026-12-13 | Man United beaten by last-placed Crystal Palace; Arsenal extends lead at the top | https://japantoday.com/category/sports/arsenal-ends-winless-run-and-extends-lead-at-the-top-of-the-premier-league-to-6-points
 - news | Japan Today | 2026-12-13 | 3 confirmed inside crashed aircraft in sea off Ehime Prefecture | https://japantoday.com/category/national/update2-3-confirmed-inside-crashed-aircraft-in-western-japan-status-unknown
+- news | Japan Today | 2026-12-14 | Strong earthquake in northwest China kills at least 39 | https://japantoday.com/category/world/strong-earthquake-hits-china%27s-gansu-province-killing-at-least-14
+- news | Japan Today | 2026-12-14 | Australia vows to 'stamp out' antisemitism one year since Bondi shootings | https://japantoday.com/category/world/australia-vows-to-%27stamp-out%27-antisemitism-one-year-since-bondi-shootings
 - news | Nikkei Asia |  | Takaichi seeks to win over Trump on Japan's defense spending at G20 | https://asia.nikkei.com/politics/international-relations/takaichi-seeks-to-win-over-trump-on-japan-s-defense-spending-at-g20
 - news | Nikkei Asia |  | Hitachi 'digital twin' service to help manufacturers fortify cyberdefenses | https://asia.nikkei.com/spotlight/cybersecurity/hitachi-digital-twin-service-to-help-manufacturers-fortify-cyberdefenses
 - news | Nikkei Asia |  | US and India should invest together to break China's grip on supply chains | https://asia.nikkei.com/opinion/us-and-india-should-invest-together-to-break-china-s-grip-on-supply-chains
@@ -37,6 +39,10 @@
 - news | Nikkei Asia |  | Japan manufacturers' business confidence hits highest level since 1991 | https://asia.nikkei.com/economy/bank-of-japan/japan-manufacturers-business-confidence-hits-highest-level-since-1991
 - news | Nikkei Asia |  | China rare-earth access improves, licensing still a bottleneck: US firms | https://asia.nikkei.com/business/markets/commodities/china-rare-earth-access-improves-licensing-still-a-bottleneck-us-firms
 - news | Nikkei Asia |  | Islamic conservatism shakes Malaysia's politics | https://asia.nikkei.com/spotlight/comment/islamic-conservatism-shakes-malaysia-s-politics
+- news | Nikkei Asia |  | China-built railway in Malaysia highlights deepening ties, debt concerns | https://asia.nikkei.com/business/transportation/china-built-railway-in-malaysia-highlights-deepening-ties-debt-concerns
+- news | Nikkei Asia |  | Japan passes 2-year food tax cut as fiscal pressures rise | https://asia.nikkei.com/economy/japan-passes-2-year-food-tax-cut-as-fiscal-pressures-rise
+- news | Nikkei Asia |  | Nissan courts old-school fans with iconic Skyline reboot to revive brand | https://asia.nikkei.com/business/automobiles/nissan-courts-old-school-fans-with-iconic-skyline-reboot-to-revive-brand
+- news | Nikkei Asia |  | Vietnam's Viettel eyes global markets with new homegrown weapons | https://asia.nikkei.com/business/aerospace-defense-industries/vietnam-s-viettel-eyes-global-markets-with-new-homegrown-weapons
 - news | The Japan Times | 2026-12-13 | Trump’s hopes for a G20 spectacle fade with global power players absent | https://www.japantimes.co.jp/news/2026/12/14/world/politics/trump-g20-global-players-absent/
 - news | The Japan Times | 2026-12-14 | Manchester United coach urges players to keep faith as relegation fears grow | https://www.japantimes.co.jp/sports/2026/12/14/soccer/manchester-united-relegation-fears/
 - news | The Japan Times | 2026-12-14 | Bodies of crew members likely still inside small plane after crash off Ehime Prefecture | https://www.japantimes.co.jp/news/2026/12/14/japan/missing-plane-wing-ehime/
@@ -52,3 +58,11 @@
 - news | The Japan Times | 2026-12-14 | U.S. won’t bow to China threats over chip curbs, trade chief says | https://www.japantimes.co.jp/business/2026/12/14/tech/us-trade-chief-china-chip-curbs/
 - news | The Japan Times | 2026-12-14 | At least 39 dead in earthquake in northwest China, state media reports | https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/earthquake-in-northwest-china/
 - news | The Japan Times | 2026-12-14 | Moving procedures to be streamlined through integration among related parties | https://www.japantimes.co.jp/business/2026/12/14/companies/japan-moving-procedures/
+- news | The Japan Times | 2026-12-14 | Burnham will confront Putin at G20 and risk showdown with Trump | https://www.japantimes.co.jp/news/2026/12/14/world/politics/burnham-putin-g20-trump/
+- news | The Japan Times | 2026-12-14 | LDP loses 14 seats in Ibaraki assembly election | https://www.japantimes.co.jp/news/2026/12/14/japan/politics/japan-ldp-loss-local-election/
+- news | The Japan Times | 2026-12-14 | Global trade chases AI demand with Suez transits nearing normal | https://www.japantimes.co.jp/business/2026/12/14/markets/global-trade-ai-suez-transits/
+- news | The Japan Times | 2026-12-14 | Eagles players defend embattled coach Nick Sirianni after latest setback | https://www.japantimes.co.jp/sports/2026/12/14/more-sports/eagles-players-back-sirianni/
+- news | The Japan Times | 2026-12-14 | How the tradition of Owari’s festival floats is handed down | https://www.japantimes.co.jp/news/2026/12/14/japan/society/aichi-festival-floats/
+- news | The Japan Times | 2026-12-14 | Pastor who took custody of Osaka clinic arson suspect’s ashes atones on his behalf | https://www.japantimes.co.jp/news/2026/12/14/japan/society/osaka-pastor-ashes-arson-suspect/
+- news | The Japan Times | 2026-12-14 | Tankan shows business confidence at highest levels since 1991 | https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/
+- news | The Japan Times | 2026-12-14 | ‘Arashi’ selected as kanji of 2026 after year of emotional highs and lows | https://www.japantimes.co.jp/news/2026/12/14/japan/society/2026-kanji-of-the-year/
