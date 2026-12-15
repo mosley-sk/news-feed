@@ -1,4 +1,4 @@
-# japan — 2026-12-16 (Tokyo) — 11 items
+# japan — 2026-12-16 (Tokyo) — 14 items
 # kind | source | published | title | link
 
 - news | Nikkei Asia |  | South Korea's HD Hyundai Electric bets $85m on US AI power boom | https://asia.nikkei.com/business/energy/south-korea-s-hd-hyundai-electric-bets-85m-on-us-ai-power-boom
@@ -12,3 +12,6 @@
 - news | Nikkei Asia |  | Nomura, Schroders among firms offering new Japan-stock ETFs abroad | https://asia.nikkei.com/business/finance/nomura-schroders-among-firms-offering-new-japan-stock-etfs-abroad
 - news | Nikkei Asia |  | Japan's MUFG, SMBC retool in Indonesia to compete with state banks | https://asia.nikkei.com/business/finance/japan-s-mufg-smbc-retool-in-indonesia-to-compete-with-state-banks
 - news | Nikkei Asia |  | Feudal democracy? Elite bargains still define Southeast Asian politics | https://asia.nikkei.com/opinion/feudal-democracy-elite-bargains-still-define-southeast-asian-politics
+- news | Nikkei Asia |  | Japan's Sumitomo teams with UK fund on Namibia copper mine project | https://asia.nikkei.com/business/markets/commodities/japan-s-sumitomo-teams-with-uk-fund-on-namibia-copper-mine-project
+- news | Nikkei Asia |  | China tech's rush for Singaporean identity runs into reality check | https://asia.nikkei.com/business/technology/tech-asia/china-tech-s-rush-for-singaporean-identity-runs-into-reality-check
+- news | Nikkei Asia |  | Japan's Terumo builds nearly $4bn M&A war chest to chase rivals Medtronic, J&J | https://asia.nikkei.com/business/health-care/japan-s-terumo-builds-nearly-4bn-m-a-war-chest-to-chase-rivals-medtronic-j-j

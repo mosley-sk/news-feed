@@ -1,4 +1,4 @@
-# markets — 2026-12-16 (Tokyo) — 46 items
+# markets — 2026-12-16 (Tokyo) — 47 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-15 | Tuesday, December 15, 2026: Jim Cramer discusses his next moves for the Investing Club | https://www.cnbc.com/search/?query=Tuesday,%20December%2015,%202026:%20Jim%20Cramer%20discusses%20his%20next%20moves%20for%20the%20Investing%20Club
@@ -46,4 +46,5 @@
 - news | MarketWatch Top Stories | 2026-12-15 | Nasdaq-100 forms ‘death cross’ in worrying sign for tech stocks | https://www.marketwatch.com/story/nasdaq-100-forms-death-cross-in-worrying-sign-for-tech-stocks-7309ae68?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-15 | Micron’s earnings will put a new memory-chip debate on display as downturn fears creep in | https://www.marketwatch.com/story/microns-earnings-will-put-a-new-memory-chip-debate-on-display-as-downturn-fears-creep-in-eae747ff?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-15 | What’s a smart way to ask for more severance pay? I’m scared they’ll retract the offer and just fire me. | https://www.marketwatch.com/story/whats-a-smart-way-to-ask-for-more-severance-pay-im-scared-theyll-retract-the-offer-and-just-fire-me-eb252dc8?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-15 | Dow and Nasdaq turn negative for 2026 as sellers seize control of the stock market | https://www.marketwatch.com/story/dow-and-nasdaq-turn-negative-for-2026-as-sellers-seize-control-of-the-stock-market-841cfe05?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-15 | The Wild Bets Feeding the Stock-Market Frenzy | https://www.wsj.com/finance/investing/the-wild-bets-feeding-the-stock-market-frenzy-96c0685c?mod=rss_markets_main

@@ -1,4 +1,4 @@
-# world — 2026-12-16 (Tokyo) — 89 items
+# world — 2026-12-16 (Tokyo) — 91 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-15 | OPEC says it is working to guarantee stability for oil producers and buyers | https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/15/opec-says-it-is-working-to-guarantee-stability-for-oil-producers-and-buyers?traffic_source=rss
@@ -37,6 +37,7 @@
 - news | Al Jazeera | 2026-12-15 | US House Democrats lay out plan to renew Epstein investigation next year | https://www.aljazeera.com/news/2026/12/15/us-house-democrats-lay-out-plan-to-renew-epstein-investigation-next-year?traffic_source=rss
 - news | Al Jazeera | 2026-12-15 | Russia and Ukraine free 1,000 prisoners of war | https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss
 - news | Al Jazeera | 2026-12-15 | Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20? | https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | CCTV footage of teen suspects on subway before fatal attack on Chinese immi | https://www.aljazeera.com/video/newsfeed/2026/12/15/cctv-footage-of-teen-suspects-on-subway-before-fatal-attack-on-chinese-immi?traffic_source=rss
 - news | BBC World | 2026-12-15 | Three people injured after planes clip tails at JFK airport in New York | https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Tesla's self-driving system approved for whole of EU | https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Europe votes for programme to send astronauts to space without Nasa or SpaceX | https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss
@@ -90,3 +91,4 @@
 - news | The Guardian World | 2026-12-15 | Privately prescribed cannabis may be riskier than illicit drug, UK advisers warn | https://www.theguardian.com/society/2026/dec/15/privately-prescribed-cannabis-risk-illicit-drug-advisers-warn
 - official | UN News | 2026-12-15 | Security Council LIVE: ‘Libya must not become an arena for external conflict’ | https://news.un.org/feed/view/en/story/2026/12/1169006
 - official | UN News | 2026-12-15 | AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi | https://news.un.org/feed/view/en/story/2026/12/1169005
+- official | UN News | 2026-12-15 | Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds | https://news.un.org/feed/view/en/story/2026/12/1169007

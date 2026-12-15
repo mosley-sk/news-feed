@@ -1,27 +1,24 @@
 # Candidates — 2026-12-16 (Tokyo) — last 24h
-# 1905 items collected, 1880 after mutes, 1765 distinct stories; top stories per section below.
+# 1710 items collected, 1686 after mutes, 1584 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (237 stories)
-- 7.0 | news | 5 sources: CNBC Top News; Al Jazeera; France 24; The Japan Times +1 | 2026-12-14 | US judge dismisses latest criminal case against former FBI director James Comey | https://www.france24.com/en/americas/20261214-us-judge-dismisses-latest-criminal-case-against-former-fbi-director-james-comey
-  > A federal judge on Monday dismissed a criminal case accusing former FBI director James Comey of leaking classified information, ruling that prosecutors had missed a 10-year legal deadline. The decision marks another setback for President Donald Trump’s efforts to prosecute his perceived political adversaries.
-  also: https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss
+## world (232 stories)
 - 5.5 | news | 2 sources: BBC World; France 24 | 2026-12-15 | Germany's first far-right premier since Nazi era to set up 'remigration' office | https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office
   > Germany's ​new far-right state ​premier, Ulrich Siegmund, pledged to press ahead with a ​hardline ‌immigration ⁠agenda in his first ‌parliamentary address in Saxony-Anhalt on ⁠Tuesday.
   also: https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss
 - 5.5 | news | 4 sources: France 24; The Guardian World; The Japan Times; Al Jazeera | 2026-12-14 | Morocco appoints first ambassador to Israel to deepen ties | https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador
   > Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the countries just days after Israel swore in a new government. “This is an exciting…
   also: https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel https://www.japantimes.co.jp/news/2026/12/15/world/politics/morocco-first-israel-ambassador/
+- 5.5 | news | 4 sources: Al Jazeera; France 24; The Japan Times; BBC World | 2026-12-14 | US judge dismisses latest criminal case against former FBI director James Comey | https://www.france24.com/en/americas/20261214-us-judge-dismisses-latest-criminal-case-against-former-fbi-director-james-comey
+  > A federal judge on Monday dismissed a criminal case accusing former FBI director James Comey of leaking classified information, ruling that prosecutors had missed a 10-year legal deadline. The decision marks another setback for President Donald Trump’s efforts to prosecute his perceived political adversaries.
+  also: https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss https://www.japantimes.co.jp/news/2026/12/15/world/politics/judge-doj-leak-fbi-comey/
 - 4.5 | news | 2 sources: France 24; Japan Today | 2026-12-14 | Putin denies Russian 'invasion' of Ukraine in speech to G20 | https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20
   > President Vladimir Putin on Monday insisted at a G20 summit hosted by his US counterpart Donald Trump that Russia did not invade Ukraine. Speaking by remote video link to the summit in Doral, Florida, Putin said that Russia's nearly five-year war in the country -- the biggest conflict in Europe since World War II -- is about "self-determination." "It is not about an invasion of Ukraine by Russian…
   also: https://japantoday.com/category/world/putin-tells-the-g20-that-russia-is-open-to-peace-with-ukraine-but-european-leaders-hit-back-hard https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit
-- 4.0 | news | 3 sources: Al Jazeera; Japan Today; BBC World | 2026-12-14 | Raoni, Amazon rainforest defender and Indigenous chief, dies after cancer battle | https://japantoday.com/category/world/raoni-amazon-rainforest-defender-and-indigenous-chief-dies-after-cancer-battle2
-  > Raoni Metuktire, the Indigenous chief from Brazil's Amazon who became globally known for his environmental campaigning in the 1980s with musician Sting at his side, died on Monday…
-  also: https://www.aljazeera.com/video/newsfeed/2026/12/15/brazil-indigenous-chief-and-guardian-of-the-amazon-dies?traffic_source=rss https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss
 - 4.0 | news | 1 sources: The Guardian World | 2026-12-15 | British table football champion held by ICE likely to be deported by Christmas | https://www.theguardian.com/us-news/2026/dec/15/callum-oakes-us-ice-detention-deported-christmas
-  > Callum Oakes, 29, who was detained at New Orleans airport earlier this month, could face ban from US of up to 10 years A British table football champion who is…
+  > Callum Oakes, 29, who was detained at New Orleans airport earlier this month, could face ban from US of up to 10 years A British table football champion who is detained in the US under an immigration crackdown by Donald Trump is expected to be deported by Christmas, his family has said. Callum Oakes, from Darlington, County Durham, was held by six enforcement officers at Louis Armstrong New…
 - 4.0 | official | 1 sources: UN News | 2026-12-14 | World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship | https://news.un.org/feed/view/en/story/2026/12/1169001
   > The human cost of Russia’s full-scale invasion of Ukraine has now reached its highest level since 2022, UN human rights chief Volker Türk said at the…
 - 4.0 | news | 1 sources: The Guardian World | 2026-12-15 | Nauru Airlines accused of serious safety risk as regulator urged to ground fleet | https://www.theguardian.com/australia-news/2026/dec/15/nauru-airlines-safety-concerns-australia-off-shore-detention-naoero-ntwnfb
@@ -35,6 +32,8 @@
   > Newborn conjoined twins in Gaza need urgent evacuation for complex surgery unavailable in the territory.
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-15 | UN report warns of AI safety risk to children’s safety | https://www.aljazeera.com/video/newsfeed/2026/12/15/un-report-warns-of-ai-safety-risk-to-childrens-safety?traffic_source=rss
   > A new UN report identifies 10 areas in which artificial intelligence could harm children.
+- 3.0 | news | 1 sources: DW World | 2026-12-15 | Can the US stop Nvidia's AI chips reaching China? | https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-world-4025-rdf
+  > How do Nvidia's advanced AI chips reach China despite US export controls? DW examines supply chain weaknesses, chip smuggling and Washington's efforts to…
 
 ## japan (108 stories)
 - 6.0 | news | 1 sources: Nikkei Asia |  | Fed tightening dims outlook for another US-Japan yen intervention | https://asia.nikkei.com/business/markets/currencies/fed-tightening-dims-outlook-for-another-us-japan-yen-intervention
@@ -58,13 +57,16 @@
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-15 | Trump and Vietnam’s Lam sign trade document at Florida G20 summit | https://www.japantimes.co.jp/business/2026/12/15/trump-vietnam-to-lam-trade-g20/
   > Trump said the pact would eliminate Vietnam's tariffs on U.S. goods. The final U.S. tariff rate on Vietnamese goods had yet to be determined.
 
-## markets (119 stories)
+## markets (112 stories)
 - 9.0 | news | 3 sources: CNBC Top News; Wired; Rolling Stone | 2026-12-15 | Border Patrol Agent Charged With Murder in Alex Pretti’s Killing | https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/
   > The Hennepin County Attorney’s Office in Minnesota announced charges on Tuesday against Jesus Ochoa, nearly a year after the shooting death of the 37-year-old nurse in Minneapolis.
   also: https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html https://www.rollingstone.com/politics/politics-news/border-patrol-agent-charged-murder-alex-pretti-killing-1235676592/
 - 4.5 | news | 2 sources: MarketWatch Top Stories; CNBC Top News | 2026-12-14 | Trump Media shareholders approve merger with cash-strapped nuclear fusion company | https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html
   > Shareholders of President Trump's media company approved a merger with nuclear fusion developer TAE that has has yet to develop a commercially viable reactor.
   also: https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories
+- 4.5 | news | 2 sources: CNBC Top News; Techmeme | 2026-12-15 | Coinbase launches perpetual futures on 55 stocks, including Apple and Nvidia, and 2 ETFs for US customers, as it seeks to reduce its reliance on crypto trading (Tanaya Macheel/CNBC) | https://www.techmeme.com/261215/p41#a261215p41
+  > Tanaya Macheel / CNBC : Coinbase launches perpetual futures on 55 stocks, including Apple and Nvidia, and 2 ETFs for US customers, as it seeks to reduce its reliance on crypto trading — Coinbase is bringing stock perpetual futures to its U.S. customers, marking another step in its push beyond traditional crypto trading.
+  also: https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html
 - 4.5 | news | 2 sources: CNBC Top News; Techmeme | 2026-12-15 | Sources: Nvidia tells Chinese customers it is halting shipments of L20, RTX Pro 5000, RTX Pro 5500, and RTX Pro 6000D, four chips compliant with US export rules (Reuters) | https://www.techmeme.com/261215/p5#a261215p5
   > Reuters : Sources: Nvidia tells Chinese customers it is halting shipments of L20, RTX Pro 5000, RTX Pro 5500, and RTX Pro 6000D, four chips compliant with US export rules — Nvidia has told Chinese customers it is suspending shipments of several AI chips that comply with US export controls …
   also: https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html
@@ -80,10 +82,8 @@
   > Here are Tuesday's biggest calls on Wall Street.
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-15 | Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts | https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories
   > Investors are worried about future AI spending, but one analyst sees Broadcom being sustained by two major customers
-- 3.0 | news | 1 sources: CNBC Top News | 2026-12-15 | Wall Street strategists see an AI bull market revival in 2027. Here's what they're predicting | https://www.cnbc.com/2026/12/15/sp-500-2027-wall-street-strategist-survey-ai-outlook.html
-  > CNBC's annual market strategist survey shows that the S&P 500 is in for a double-digit climb next year.
 
-## tech (236 stories)
+## tech (229 stories)
 - 4.5 | blog,news | 2 sources: Hacker News (200+ points); Simon Willison | 2026-12-15 | Ask HN: How do I stop getting dumber | https://news.ycombinator.com/item?id=50906074
   > I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in general. I find myself glazing past AI logs and not really retianing any new information Comments URL:…
   also: https://simonwillison.net/2026/Dec/15/hn-50906511/
@@ -116,27 +116,27 @@
 - 3.0 | news | 1 sources: Techmeme | 2026-12-15 | Tel Aviv-based AI testing startup Irregular raised $200M led by Greenoaks at a $1.5B valuation to expand its ~60-person staff and upgrade testing environments (Samantha Subin/CNBC) | https://www.techmeme.com/261215/p27#a261215p27
   > Samantha Subin / CNBC : Tel Aviv-based AI testing startup Irregular raised $200M led by Greenoaks at a $1.5B valuation to expand its ~60-person staff and…
 
-## science (169 stories)
+## science (127 stories)
 - 5.0 | news | 1 sources: Phys.org | 2026-12-15 | Stabilizing the tail: Toward the development of longer-lasting mRNA therapeutics | https://phys.org/news/2026-12-stabilizing-tail-longer-mrna-therapeutics.html
   > When the COVID-19 global pandemic created a need for rapid vaccine development, mRNA technology came to the rescue. Unfortunately, while beneficial for inducing immunity, the technique is hampered by the relatively short duration of protein expression once an mRNA therapeutic has been administered, a challenge that researchers have been keen to solve.
 - 4.5 | journal | 1 sources: Nature | 2026-12-15 | Who gets trusted access to frontier AI during a disease outbreak? | https://www.nature.com/articles/d41586-026-04086-9
   > Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04086-9 Who gets trusted access to frontier AI during a disease outbreak?
 - 4.5 | journal | 1 sources: Nature | 2026-12-15 | CRISPR was meant to transform medicine. What’s holding it back? | https://www.nature.com/articles/d41586-026-04036-5
   > Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04036-5 Researchers are confident that a new era of gene-editing therapies is imminent, but several hurdles stand in the way.
-- 4.5 | journal | 1 sources: Nature | 2026-12-14 | ‘Alien genius’: OpenAI’s latest maths claims stun researchers | https://www.nature.com/articles/d41586-026-04079-8
-  > Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04079-8 The firm's latest papers claim to solve famous problems in number theory using connections to computer science.
-- 4.5 | journal | 1 sources: Nature Communications | 2026-12-14 | Author Correction: A second yearly booster dose of the VLA15 Lyme borreliosis vaccine candidate in healthy individuals | https://www.nature.com/articles/s41467-026-81058-7
-  > Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-81058-7 Author Correction: A second yearly booster dose of the VLA15 Lyme borreliosis vaccine candidate in healthy individuals
 - 4.5 | journal | 1 sources: Nature Communications | 2026-12-15 | Subregional somatostatin-expressing neurons in thalamic reticular nucleus differentially modulate propofol anesthesia in adult male mice | https://www.nature.com/articles/s41467-026-80968-w
-  > Nature Communications, Published online: 15 December 2026; doi:10.1038/s41467-026-80968-w How thalamic reticular nucleus (TRN) modulates consciousness is not…
+  > Nature Communications, Published online: 15 December 2026; doi:10.1038/s41467-026-80968-w How thalamic reticular nucleus (TRN) modulates consciousness is not fully understood. Here authors show that somatostatin neurons in the TRN act oppositely in propofol anesthesia: anterior TRN neurons resist unconsciousness, whereas posterior TRN ones promote it, via distinct higher-order thalamic targets…
 - 4.5 | journal | 1 sources: Nature Communications | 2026-12-15 | Children Learning About Second-hand Smoke (CLASS III) : Cluster randomised controlled trial of a school-based smoke-free intervention in Bangladesh and Pakistan | https://www.nature.com/articles/s41467-026-77902-5
-  > Nature Communications, Published online: 15 December 2026; doi:10.1038/s41467-026-77902-5 Authors report a two-arm, cluster-randomised open-label superiority…
+  > Nature Communications, Published online: 15 December 2026; doi:10.1038/s41467-026-77902-5 Authors report a two-arm, cluster-randomised open-label superiority trial in Bangladesh and Pakistan to assess the effectiveness of a complex smoke-free intervention based in schools to increase awareness and reduce children’s second-hand smoke exposure. The primary outcome salivary cotinine levels (a…
 - 4.0 | news | 1 sources: Phys.org | 2026-12-15 | A new wave of 'Mach-making': New insights into the mechanisms of Mach-like wave generation | https://phys.org/news/2026-12-mach-insights-mechanisms-generation.html
   > Mach waves are a major noise source in supersonic jets, but their formation and behavior are not fully understood. An Osaka Metropolitan University research…
 - 4.0 | news | 1 sources: Phys.org | 2026-12-15 | Hotter Australia faces fire, floods and drought | https://phys.org/news/2026-12-hotter-australia-drought.html
   > Australia is "virtually certain" to get hotter in the coming years, stoking longer wildfires while worsening droughts and marine heat waves that leach life…
 - 4.0 | news | 1 sources: Phys.org | 2026-12-15 | Even below the ocean's surface, heat waves affect ecosystems | https://phys.org/news/2026-12-ocean-surface-affect-ecosystems.html
   > Climate change has led to more frequent marine heat waves, periods of increased ocean temperature. These heat waves could have large implications for marine…
+- 4.0 | news | 1 sources: Phys.org | 2026-12-15 | Reading spin waves with simple circuits improves computing while cutting measurements | https://phys.org/news/2026-12-simple-circuits.html
+  > A joint research team from NIMS and Tokyo University of Science developed spectral dynamics reservoir computing (SDRC), a new approach that achieves both…
+- 3.0 | news | 1 sources: ScienceDaily top science | 2026-12-15 | Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice | https://www.sciencedaily.com/releases/2026/12/261214203101.htm
+  > A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers…
 
 ## physics (114 stories)
 - 5.5 | journal | 1 sources: Physical Review Letters | 2026-12-14 | Van Cittert–Zernike Theorem in Nonlinear Wave Mixing | http://link.aps.org/doi/10.1103/6qdv-9cg2
@@ -160,11 +160,9 @@
 - 2.5 | journal | 1 sources: Nature Materials | 2026-12-15 | Bacteria trigger lipopeptide assembly for immune memory | https://www.nature.com/articles/s41563-026-02831-z
   > Nature Materials, Published online: 15 December 2026; doi:10.1038/s41563-026-02831-z A pathogen-triggered lipopeptide reorganizes extracellular DNA into a durable scaffold that clears drug-resistant bacteria and trains innate immunity against later infection.
 
-## biology (79 stories)
+## biology (61 stories)
 - 5.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-14 | Targeting metabolic dysfunction restores lactate dynamics, reduces microglia, and reverses amyloid-associated NREM sleep loss | https://www.biorxiv.org/content/10.64898/2026.12.11.773411v1?rss=1
   > Sleep loss and metabolic dysfunction emerge early in the progression of Alzheimer's disease (AD), yet the mechanisms linking these processes remain poorly understood. Here, we show that disrupted brain lactate dynamics are associated with microglial metabolic reprogramming and amyloid-associated NREM sleep loss and demonstrate that these abnormalities are reversible through metabolic…
-- 4.5 | journal | 1 sources: eLife | 2026-12-14 | An itch receptor drives melanoma | https://elifesciences.org/articles/112036
-  > Mas-related GPCR X4 (MRGPRX4) is a sensory neuron-restricted receptor for cholestatic itch. Here, we identify MRGPRX4 as an unexpected melanoma driver. MRGPRX4 is upregulated in melanoma and is confined to invasive, neural-crest-like, and pre-epithelial-mesenchymal transition (EMT) states associated with dedifferentiation and therapy resistance. Ectopic MRGPRX4 expression in mouse melanocytes…
 - 4.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-14 | Modular Living Light Building Blocks for Spatially Prescribed Bioluminescence | https://www.biorxiv.org/content/10.64898/2026.12.11.773357v1?rss=1
   > Bioluminescence provides an optical sense-and-signal platform for engineered living materials (ELMs). Dinoflagellates such as Pyrocystis lunula generate flashes in response to mechanical and chemical stimuli. However, fabrication of existing living light materials rely on bulk hydrogel encapsulation, which limits control over cellular distribution and quantitative optical output. Here, we…
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-15 | Neural representations of cognition in Brocas area | https://www.biorxiv.org/content/10.64898/2026.12.07.772117v1?rss=1
@@ -172,9 +170,11 @@
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-15 | Mighty Mouse: a pose foundation model for head-fixed mice that adapts without forgetting | https://www.biorxiv.org/content/10.64898/2026.12.09.772775v1?rss=1
   > Pose estimation from animal video is typically deployed one laboratory at a time: each group annotates its own frames, trains a dedicated model de novo, and estimates only the keypoints it labeled. A model built for one laboratory's setup rarely works on another's, which limits sharing, makes rigorous comparison and replication across studies difficult, and forces every laboratory to repeat the…
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-15 | Roles of 12-lipoxygenase-associated lipid mediators in mood disorders and peripheral immune regulation of emotional behavior | https://www.biorxiv.org/content/10.64898/2026.12.12.773589v1?rss=1
-  > Clinical studies implicate immune cells in mood disorders, but their roles and mechanisms remain unclear. Using comprehensive lipid mediator profiling, we…
+  > Clinical studies implicate immune cells in mood disorders, but their roles and mechanisms remain unclear. Using comprehensive lipid mediator profiling, we found reduced plasma levels of 12-lipoxygenase (LOX)-associated lipid mediators in patients with major depressive disorder or bipolar disorder. In mice, Alox12 or Alox12/15 deletion increased anxiety-like behavior, most consistently in…
+- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-15 | Neurofilament light chain as a biomarker for neurodegeneration in glaucoma | https://www.biorxiv.org/content/10.64898/2026.12.09.771534v1?rss=1
+  > Glaucoma causes irreversible blindness via retinal ganglion cell degeneration, yet diagnostics miss early disease until clinically detectable structural loss…
 
-## health (165 stories)
+## health (133 stories)
 - 5.5 | preprint | 1 sources: medRxiv (all) | 2026-12-15 | Habit-Constrained Dynamic Optimization of Plant-Based Dietary Strategies for Disability Prevention in Older Adults: A Deep Reinforcement Learning Study | https://www.medrxiv.org/content/10.64898/2026.12.12.26370133v1?rss=1
   > Background: Diet intervention shows potential in preventing disability for older adults, but most existing evidence focus on static statistical associations and lacks dynamic intervention strategies for individuals. This study aims to develop a deep reinforcement learning (DRL) framework to recommend personalized and habit-constrained plant-based diets that may improve disability outcomes.…
 - 5.5 | preprint | 1 sources: medRxiv (all) | 2026-12-15 | Association of a personalized lifestyle intervention program with brain volume preservation and lower disability in multiple sclerosis (MS): a study using the corpus callosum index as a surrogate MRI marker. | https://www.medrxiv.org/content/10.64898/2026.12.15.26369494v1?rss=1
@@ -193,19 +193,19 @@
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-15 | Manual, Computer-Assisted, and Fully Automated Measurement of Lumbar Intervertebral Motion: Repeatability and Agreement | https://www.medrxiv.org/content/10.64898/2026.12.11.26370250v1?rss=1
   > Study Design. Retrospective reliability and agreement study of blinded, duplicate-read flexion-extension radiographs from the Spine Patient Outcomes Research…
 
-## energy (33 stories)
+## energy (22 stories)
 - 4.5 | journal | 1 sources: Joule | 2026-12-15 | Operational instability of wide-bandgap perovskite solar cells and tandems under extreme thermal cycling for space photovoltaics | https://www.cell.com/joule/fulltext/S2542-4351(26)00469-1?rss=yes
   > Preserving electrical contacts helps perovskite solar cells recover rather than fail when operation resumes after extreme thermal cycling. This insight guides the design and assessment of tandem solar cells for space, where performance after cycling alone may not reveal subsequent operational instability.
-- 3.0 | news | 1 sources: Electrek | 2026-12-14 | The next Lexus LFA may not be 100% electric after all | https://electrek.co/2026/12/14/next-lexus-lfa-not-100-electric-after-all/
-  > Despite the fake V-8 engine noises, the next-generation Lexus LFA was expected to be 100% battery electric. Those plans have apparently changed. more…
 - 3.0 | news | 1 sources: Electrek | 2026-12-15 | Baby, it’s cold outside – but it’s warm inside with Briggs & Stratton’s Sequoya Cross | https://electrek.co/2026/12/14/baby-its-cold-outside-but-its-warm-inside-with-briggs-strattons-sequoya-cross/
   > The snow is FINALLY starting to fall on America’s midwest, and that means physically heavy loads on branches, power lines, and more that could cause outages. On today’s episode of Quick Charge, we take a look at one of the most compelling battery options in the business. more…
 - 2.5 | journal | 1 sources: Joule | 2026-12-15 | Liquid electrolytes for potassium-ion batteries | https://www.cell.com/joule/fulltext/S2542-4351(26)00472-1?rss=yes
   > Potassium-ion batteries offer opportunities for affordable, high-power energy storage owing to abundant potassium resources and compatibility with established graphite technology. However, practical deployment requires electrolytes that enable high Coulombic efficiency and long cycle life. This perspective examines the distinctive chemistry of potassium-ion electrolytes and identifies research…
-- 2.5 | journal | 1 sources: Joule | 2026-12-14 | Localized condensation enables robust solar desalination under practical dilute irradiance | https://www.cell.com/joule/fulltext/S2542-4351(26)00468-X?rss=yes
-  > Condensation becomes a bottleneck in solar desalination when solar irradiance and vapor flux are low. This work introduces localized condensation to concentrate vapor at condenser apexes while rapidly removing condensate and minimizing heat loss. The resulting design sustains efficient freshwater production under realistic dilute irradiance, offering a viable path toward cost-effective solar…
+- 1.0 | news | 1 sources: Electrek | 2026-12-15 | Bosch just launched a super powerful e-bike charger for seriously fast top-ups | https://electrek.co/2026/12/15/bosch-just-launched-a-super-powerful-e-bike-charger-for-seriously-fast-top-ups/
+  > If you’ve ever wished you could treat an e-bike charging stop more like a coffee break, Bosch’s new charger is getting us a lot closer. more…
+- 1.0 | news | 1 sources: Electrek | 2026-12-15 | Buick Electra is going global – but will this Chinese-built EV come to the US? | https://electrek.co/2026/12/15/buick-electra-is-going-global-but-will-this-chinese-built-ev-come-to-the-us/
+  > GM announced plans to launch its Buick Electra plug-in vehicles globally this morning, marking the start of the global expansion of the company’s Made-in-China electric cars and ultimately begging the question: will America get a taste ? more…
 
-## space (44 stories)
+## space (40 stories)
 - 4.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-15 | The inner gas-disc dispersal timescale in Orion | https://arxiv.org/abs/2612.21868
   > The rate at which pre-main-sequence (PMS) stars stop accreting gas from their protoplanetary discs sets the timescale available for giant-planet formation. Most of the studies published so far of this timescale rely on heterogeneous compilations of clusters observed with different instruments, disc diagnostics, and age scales, and have recently been questioned as being biased by…
 - 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-15 | TESS Mission Update. I. Science Overview | https://arxiv.org/abs/2612.19254
@@ -227,7 +227,7 @@
 - 4.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-15 | SpaceSlot: Source-Aware Perception and Language Reasoning for Dynamic Binaural Scenes | https://arxiv.org/abs/2612.22501
   > Recent spatial audio-language models have begun to address dynamic scenes, yet grounding language in source-level spatial structure remains difficult when multiple sources move and overlap over time. Existing datasets provide limited support for reasoning over binaural scenes with source-level trajectories over azimuth, elevation, and distance, together with concurrently moving sources. Moreover,…
 
-## music (130 stories)
+## music (127 stories)
 - 6.0 | news | 1 sources: KVR Audio instruments news | 2026-12-14 | DWP16 updates DWP-16 to v3.1.0 with AI agent control via MCP and interactive tutorials | https://www.kvraudio.com/news/dwp16-updates-dwp-16-to-v3-1-0-with-ai-agent-control-via-mcp-and-interactive-tutorials-70585?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70585
   > DWP16 has updated DWP-16 , its 16-channel synthesizer, sampler and sequencer for macOS and Windows, to version 3.1.0. Changes in this update Support for the Model Context Protocol (MCP) lets a compatible external AI agent with local access edit patches, sequence notes and route modulation inside the instrument. For example, a producer can ask the agent to place a kick on each beat and program…
 - 6.0 | news | 1 sources: KVR Audio effects news | 2026-12-14 | Big Man Labs updates Big Listen to v1.2 - Spotify Integration A/B Referencing | https://www.kvraudio.com/news/big-man-labs-updates-big-listen-to-v1-2---spotify-integration-a-b-referencing-70581?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70581
@@ -258,36 +258,40 @@
 - 4.0 | news | 1 sources: MusicRadar | 2026-12-15 | Arturia's Mix VOCALS is an all-in-one vocal processor that promises "release-ready vocals in one click" | https://www.musicradar.com/music-tech/arturias-mix-vocals-is-an-all-in-one-vocal-processor-that-promises-release-ready-vocals-in-one-click
   > Developed with producer Yoad Nevo, Mix VOCALS brings together pitch correction, dynamics, saturation, effects and more in a single plugin
 
-## culture (130 stories)
+## culture (105 stories)
 - 4.5 | news | 2 sources: Mashable; TechCrunch | 2026-12-15 | Claude now lets you create widgets on iOS and Android | https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/
   > Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.
   also: https://mashable.com/tech/claude-custom-iphone-widgets
-- 3.0 | news | 1 sources: Mashable | 2026-12-14 | Trump Media is merging with a nuclear fusion company. Yes, you read that correctly. | https://mashable.com/tech/trump-media-tae-nuclear-fusion-merger
-  > Trump Media shareholders approved a merger with a nuclear fusion developer. Here's what each company gets out of the deal and why Congress is asking questions.
-- 3.0 | news | 1 sources: Mashable | 2026-12-14 | No more, please: Wrapped culture is out of control | https://mashable.com/life/wrapped-end-of-year-roundups-are-out-of-control
-  > So many apps and sites beyond Spotify release Wrappeds. It's gotta stop now.
-- 3.0 | news | 1 sources: Mashable | 2026-12-14 | Tetris and Pong could slow down AI cyberattacks, researchers say | https://mashable.com/tech/tetris-pong-classic-video-games-can-slow-down-ai-cyberattacks-research
-  > AI agents can get distracted from carrying out cyberattacks by video games.
 - 3.0 | news | 1 sources: Mashable | 2026-12-14 | OpenAI launches Skydive, a much faster way for ChatGPT to use your Mac | https://mashable.com/tech/openai-launches-skydive-faster-way-to-use-chatgpt
   > OpenAI's Skydive lets ChatGPT see your Mac screen and click, type, and navigate apps at high speed. What it does and who gets it.
 - 2.5 | news | 2 sources: Mashable; Variety | 2026-12-15 | ‘Narnia: The Magician’s Nephew’ Trailer: Meryl Streep’s Aslan Voice and Full Look Is Revealed | https://variety.com/2026/film/news/narnia-magicians-nephew-trailer-meryl-streep-aslan-voice-1236414275/
-  > It’s almost time to head back to Narnia as Netflix has unveiled the official trailer for Greta Gerwig’s “Narnia: The Magician’s Nephew.” The footage finally…
+  > It’s almost time to head back to Narnia as Netflix has unveiled the official trailer for Greta Gerwig’s “Narnia: The Magician’s Nephew.” The footage finally reveals Meryl Streep’s Aslan after the teaser that dropped earlier this year only included the iconic lion’s silhouette. The official trailer is where fans can hear Streep’s gravely Aslan voice […]
   also: https://mashable.com/entertainment/narnia-magicians-nephew-trailer-greta-gerwig
+- 2.5 | news | 2 sources: Mashable; Variety | 2026-12-15 | Chris Evans and Chris Hemsworth Reveal Their Special ‘Avengers: Doomsday’ Privileges on Set | https://variety.com/2026/film/news/chris-evans-chris-hemsworth-avengers-doomsday-set-privileges-1236974896/
+  > All week, members of the star-studded cast of “Avengers: Doomsday” have been granted a reprieve from terribly awkward hang-outs with content creators to stop by the “Jimmy Kimmel Live!” couch for some good ol’ fashioned traditional media. And, on Monday night, two of the Marvel mega-blockbuster’s biggest studs — Chris Evans (Captain America) and Thor […]
+  also: https://mashable.com/entertainment/chris-hemsworth-chris-evans-photobomb-family-christmas-picture
+- 2.5 | news | 2 sources: Rolling Stone; Variety | 2026-12-14 | Frankie Valli Moved to ICU After Being Hospitalized for Four Days | https://variety.com/2026/music/news/frankie-valli-moved-to-icu-after-hospitalized-four-days-1236974449/
+  > Frankie Valli has been moved to the ICU after being hospitalized at Cedars-Sinai in Los Angeles four days ago. The 92-year-old singer was admitted to the hospital on December 10 and put under observation for a few days as a precaution. “He’s doing better,” his rep told EW on Sunday. “We’re hoping he’s going home […]
+  also: https://www.rollingstone.com/music/music-news/frankie-valli-hospitalized-icu-1235676135/
+- 2.5 | news | 2 sources: Rolling Stone; The Hollywood Reporter | 2026-12-14 | Who’s the Villain of the ‘Avengers: Doomsday’ Set? | https://www.rollingstone.com/tv-movies/tv-movie-news/avengers-doomsday-set-villain-1235675984/
+  > Do people really care about a rude Marvel actor or is the mystery just more fun to think about than the potential trainwreck of a film?
+  also: https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-first-reactions-1236776874/
 
-## film (100 stories)
+## film (75 stories)
 - 6.0 | news | 1 sources: The Hollywood Reporter | 2026-12-15 | Black-Asian Author on Jacky Liang Tensions: “We Have Been Here Before” | https://www.hollywoodreporter.com/news/politics-news/jacky-liang-death-subway-black-asian-trial-1236777082/
   > Myra Washington, the author of 'Blasian Invasion: Racial Mixing in the Celebrity Industrial Complex,' says the aftermath of Rodney King should give us hope, as should some Hollywood entities.
+- 4.5 | news | 2 sources: Variety; The Verge | 2026-12-15 | The New York Times Strikes AI Content Partnership with Google | https://variety.com/2026/digital/news/new-york-times-strikes-ai-partnership-with-google-1236975099/
+  > The New York Times said on Tuesday it has struck a content-licensing deal with Google, allowing its journalism to power the tech giant’s AI platforms. The deal is the Times’ second content-licensing deal, following its agreement last year with Amazon. It comes after the Times has sued AI companies OpenAI and, last week, Elon Musk’s […]
+  also: https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal
 - 4.0 | news | 3 sources: MusicRadar; Variety; The Hollywood Reporter | 2026-12-14 | Dionne Warwick Retires From Performing at 86 Years Old: ‘My Feet Are Getting a Little Tired’ | https://variety.com/2026/music/news/dionee-warwick-retires-performing-1236974423/
   > Dionne Warwick had been out this year on a farewell tour, and evidently, this is not going to be one of those examples of a very long and indefinite goodbye, typical of many other performers. The 86-year-old legend announced on social media Monday that she has officially retired from live performances for good. The last […]
   also: https://www.musicradar.com/artists/singers-songwriters/my-feet-are-getting-a-little-tired-dionne-warwick-86-is-retiring-from-live-performance https://www.hollywoodreporter.com/music/music-news/dionne-warwick-retiring-1236776717/
-- 3.0 | news | 1 sources: Variety | 2026-12-15 | The New York Times Strikes AI Content Partnership with Google | https://variety.com/2026/digital/news/new-york-times-strikes-ai-partnership-with-google-1236975099/
-  > The New York Times said on Tuesday it has struck a content-licensing deal with Google, allowing its journalism to power the tech giant’s AI platforms. The deal is the Times’ second content-licensing deal, following its agreement last year with Amazon. It comes after the Times has sued AI companies OpenAI and, last week, Elon Musk’s […]
 - 3.0 | news | 1 sources: Variety | 2026-12-15 | One of the Best Ways to Watch Live TV Is With DirecTV | https://variety.com/2026/shopping/news/how-to-stream-live-tv-online-directv-1236975700/
   > Now that you’ve cut the cord, you may still want to watch your favorite movies and TV shows, but without the hassle of a traditional cable subscription. Enter DIRECTV, one of the best ways to watch live TV just about anywhere you want. With prices starting at $49.99/month for the first two months (t-$59.99 w/Gemini […]
 - 3.0 | news | 1 sources: IndieWire | 2026-12-15 | The Only Acceptable Amount of AI in Scriptwriting Is Zero | https://www.indiewire.com/news/general-news/joe-carnahan-bad-boy-5-ai-comments-gen-z-study-spark-debate-1235236545/
   > A new study makes it clear that Gen Z finds "brainstorming" and "research" work with AI just as unacceptable as having an LLM spit out a script.
 
-## other (8 stories)
+## other (6 stories)
 - 1.0 | news | 1 sources: Atlas Obscura | 2026-12-15 | Wapping Wharf Round Floor Mosaics in Bristol, England | https://www.atlasobscura.com/places/wapping-wharf-round-floor-mosaics
   > Bristol's maritime secrets aren't all floating in its harbour or hidden inside its historic warehouses. Some are literally underfoot. Along the waterfront at Wapping Wharf, two colourful circular mosaics offer a miniature journey through the city's maritime past. Set into the pavement, these unexpected works celebrate two familiar features of Bristol's landscape: its historic harbour and the…
 - 1.0 | news | 1 sources: Aeon essays | 2026-12-15 | Structural limits | https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less

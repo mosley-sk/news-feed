@@ -1,4 +1,4 @@
-# tech — 2026-12-16 (Tokyo) — 83 items
+# tech — 2026-12-16 (Tokyo) — 89 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-15 | Impact: Apple Delays AI Always Listening Features | https://www.404media.co/impact-apple-delays-ai-always-listening-features/
@@ -14,8 +14,10 @@
 - blog | Google DeepMind blog | 2026-12-15 | Lyria 4: Evolving music generation into co-production | https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/
 - news | Hacker News (200+ points) | 2026-12-11 | How to get P-384 certificates from Let's Encrypt | https://sslboard.com/blog/p384-certificates-lets-encrypt.md/
 - news | Hacker News (200+ points) | 2026-12-15 | Principles of Loop Engineering | https://jonathannen.com/principles-of-loop-engineering/
+- news | Hacker News (200+ points) | 2026-12-15 | Go Contributions in the LLM Era | https://go.dev/blog/llm-era
 - news | Hacker News (200+ points) | 2026-12-15 | Ask HN: How do I stop getting dumber | https://news.ycombinator.com/item?id=50906074
 - news | Hacker News (200+ points) | 2026-12-15 | Researcher releases iOS zero-day after no response from Apple | https://github.com/lostfnm/hotd0g
+- news | Hacker News (200+ points) | 2026-12-15 | OpenPilot 1.0 | https://blog.comma.ai/openpilot1.0/
 - blog | Hugging Face blog | 2026-12-15 | Introducing Diffusers.js: local image, video and music generation in your browser | https://huggingface.co/blog/diffusersjs
 - blog | Hugging Face blog | 2026-12-15 | Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB | https://huggingface.co/blog/phonon-small
 - blog | Hugging Face blog | 2026-12-15 | Building Robust and Domain-Adapted Tabular Foundation Models | https://huggingface.co/blog/ibm-research/rad-tfm
@@ -38,6 +40,7 @@
 - news | TechCrunch | 2026-12-15 | Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog | https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/
 - news | TechCrunch | 2026-12-15 | AI agents are running into a busywork problem | https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/
 - news | TechCrunch | 2026-12-15 | Will a cuter robot get physical AI into homes faster? | https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/
+- news | TechCrunch | 2026-12-15 | A new kind of cyberattack is targeting coding agents | https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/
 - news | Techmeme | 2026-12-15 | Global crime groups are targeting AI chips and crypto hardware via US cargo theft, often in transit; in November 2025, $3.8M of Supermicro servers disappeared (Bloomberg) | https://www.techmeme.com/261215/p25#a261215p25
 - news | Techmeme | 2026-12-15 | Auckland-founded Halter, which makes AI cow collars for remote herding, raised a $255M Series F co-led by Iconiq, DST, and Blackbird at a $5.3B valuation (Rebecca Torrence/Bloomberg) | https://www.techmeme.com/261215/p26#a261215p26
 - news | Techmeme | 2026-12-15 | Tel Aviv-based AI testing startup Irregular raised $200M led by Greenoaks at a $1.5B valuation to expand its ~60-person staff and upgrade testing environments (Samantha Subin/CNBC) | https://www.techmeme.com/261215/p27#a261215p27
@@ -53,6 +56,8 @@
 - news | Techmeme | 2026-12-15 | Aurascape, which offers enterprise security tools to mitigate AI agent risks, raised a $55M Series B, taking its total funding to $100M+ in under two years (Morgan Chittum/Fortune) | https://www.techmeme.com/261215/p37#a261215p37
 - news | Techmeme | 2026-12-15 | A researcher posts hotd0g, an iOS zero-day that lets malicious apps read and modify other apps' data, saying it works on 27.3 RC and Apple was notified in July (Bill Mann/CyberInsider) | https://www.techmeme.com/261215/p38#a261215p38
 - news | Techmeme | 2026-12-15 | Google makes Gemini's computer use, previously paid-only, free for English users in the US, India, Japan, and South Korea, and adds Apple app integrations (Abner Li/9to5Google) | https://www.techmeme.com/261215/p39#a261215p39
+- news | Techmeme | 2026-12-15 | Sources: a Microsoft exec told staff that Copilot now has 80M+ weekly commercial users across paid and free tiers, more than double the figure from a year ago (Brody Ford/Bloomberg) | https://www.techmeme.com/261215/p40#a261215p40
+- news | Techmeme | 2026-12-15 | Coinbase launches perpetual futures on 55 stocks, including Apple and Nvidia, and 2 ETFs for US customers, as it seeks to reduce its reliance on crypto trading (Tanaya Macheel/CNBC) | https://www.techmeme.com/261215/p41#a261215p41
 - news | The Register | 2026-12-15 | Backblaze says AI hard disk shortage limits its choice of drives | https://www.theregister.com/storage/2026/12/15/backblaze-says-ai-hard-disk-shortage-limits-its-choice-of-drives/5316684
 - news | The Register | 2026-12-15 | Data-grabbing grinches target Sainsbury's Christmas food orders | https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723
 - news | The Register | 2026-12-15 | Apple delays Watch features that overheard more than wearers bargained for | https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696
@@ -79,6 +84,7 @@
 - news | The Verge | 2026-12-15 | Bluesky gets an edit button | https://www.theverge.com/tech/1056900/bluesky-post-edit-button
 - news | The Verge | 2026-12-15 | Grand Theft Auto VI on PS5 is discounted for the first time | https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale
 - news | The Verge | 2026-12-15 | Skylight’s latest smart calendars have returned to their best price of the year | https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal
+- news | The Verge | 2026-12-15 | The New York Times reaches AI licensing deal with Google | https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal
 - news | Wired | 2026-12-15 | Science Corp. Is Making a ‘Living’ Brain Implant | https://www.wired.com/story/science-corp-living-brain-implant/
 - news | Wired | 2026-12-15 | ‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s | https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/
 - news | Wired | 2026-12-15 | Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying Powers | https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/
