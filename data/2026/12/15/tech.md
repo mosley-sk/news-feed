@@ -1,4 +1,4 @@
-# tech — 2026-12-15 (Tokyo) — 123 items
+# tech — 2026-12-15 (Tokyo) — 136 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-14 | Goodbye Marathon, the Most Beautiful and Tragic Game I Ever Played | https://www.404media.co/goodbye-marathon-the-most-beautiful-and-tragic-game-i-ever-played-symbiosis-update/
@@ -27,6 +27,7 @@
 - news | Hacker News (200+ points) | 2026-12-14 | Service Degradation on Microsoft 365 | https://status.cloud.microsoft/#2026-12-14
 - news | Hacker News (200+ points) | 2026-12-14 | Tell Congress: No ID Checks for Open Models | https://osaidefense.org/campaigns/stop-the-trace-act/
 - news | Hacker News (200+ points) | 2026-12-14 | Gemini Agent | https://gemini.google/overview/agent/
+- news | Hacker News (200+ points) | 2026-12-14 | US cybersecurity firm Kryptos Logic provided code which powered Predator spyware | https://www.lighthousereports.com/investigation/hidden-exploits/
 - news | Hacker News (200+ points) | 2026-12-14 | I cut GTA Online loading times by 70% (2021) | https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/
 - news | Hacker News (200+ points) | 2026-12-14 | No home | https://ethanmarcotte.com/wrote/no-home/
 - news | Hacker News (200+ points) | 2026-12-14 | Permission received from Arm to keep running this site | https://arm.jonpalmisc.com/?date=20261214
@@ -36,11 +37,15 @@
 - news | MIT Technology Review | 2026-12-14 | The Download: AI clones of doctors and not-quite-breakthroughs | https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/
 - news | MIT Technology Review | 2026-12-14 | The AI clone economy | https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/
 - blog | OpenAI news | 2026-12-14 | At CodeRabbit, a designer turns ideas into software with Codex | https://openai.com/business/customer-stories/coderabbit-design-production-codex
+- blog | OpenAI news | 2026-12-14 | How teams across MIXI build software with Codex | https://openai.com/business/customer-stories/mixi-codex
+- blog | OpenAI news | 2026-12-14 | Ollive AI keeps agents in check with the Decisions API and Codex | https://openai.com/business/customer-stories/ollive-ai-decisions-api
 - blog | OpenAI news | 2026-12-14 | Preserving human understanding in the age of superintelligence | https://openai.com/index/preserving-human-understanding
 - blog | OpenAI news | 2026-12-14 | Meet Skydive | https://openai.com/index/meet-skydive
 - blog | OpenAI news | 2026-12-14 | Is insurance the answer? | https://openai.com/index/is-insurance-the-answer
 - blog | OpenAI news | 2026-12-14 | OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa” | https://openai.com/index/norad-tracks-santa-2026
+- blog | Simon Willison | 2026-12-14 | sqlite-utils 4.4 | https://simonwillison.net/2026/Dec/14/sqlite-utils/
 - blog | Simon Willison | 2026-12-14 | Quoting Sarah Drasner | https://simonwillison.net/2026/Dec/14/sarah-drasner/
+- blog | Simon Willison | 2026-12-14 | Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14) | https://simonwillison.net/2026/Dec/14/refactoring-tables/
 - news | TechCrunch | 2026-12-13 | There’s more to the AI viking slop that’s circulating on the internet | https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/
 - news | TechCrunch | 2026-12-14 | This iPhone app re-creates the iPod — and turns the Duo into an iTunes library | https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/
 - news | TechCrunch | 2026-12-14 | A fresh wave of AI-led hacks hit dozens of US government websites | https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/
@@ -55,6 +60,8 @@
 - news | TechCrunch | 2026-12-14 | OpenAI’s Skydive offers high-speed voice-controlled computer use | https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/
 - news | TechCrunch | 2026-12-14 | Perplexity raises at $35 billion valuation with participation from Nvidia | https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/
 - news | TechCrunch | 2026-12-14 | Kodiak AI makes the leap to commercial driverless trucking on public highways | https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/
+- news | TechCrunch | 2026-12-15 | Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out | https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/
+- news | TechCrunch | 2026-12-15 | Oracle said it immediately sold Microsoft’s abandoned GPUs | https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/
 - news | Techmeme | 2026-12-14 | Ampere Analysis expects global streaming subscription revenue to hit a record $175B in 2026, or $198B with ad revenue, passing pay-TV's $164B for the first time (Scott Roxborough/The Hollywood Reporter) | https://www.techmeme.com/261214/p21#a261214p21
 - news | Techmeme | 2026-12-14 | DeepSeek releases DeepSeek-V4.1-Flash-1214, an MIT-licensed 550B MoE model that shows rapid benchmark gains in coding and RSI tasks compared to frontier models (Interconnects AI) | https://www.techmeme.com/261214/p22#a261214p22
 - news | Techmeme | 2026-12-14 | DeepSeek says it trained V4.1-Flash-1214 using a hybrid setup of unnamed Nvidia chips and domestic Huawei Ascend 950DT GPUs, as the US expands its curbs (Saritha Rai/Bloomberg) | https://www.techmeme.com/261214/p23#a261214p23
@@ -87,6 +94,9 @@
 - news | Techmeme | 2026-12-14 | Sources: Nscale explored a merger with data center partner Ionic to gain a backdoor public listing and tap Ionic's $561M cash, but the talks recently ended (Reuters) | https://www.techmeme.com/261214/p50#a261214p50
 - news | Techmeme | 2026-12-14 | Florida AG Uthmeier launches an investigation into Muse over allegations that it accesses info, like private messages, users had not intended to share with Meta (Wendy Davis/MediaPost) | https://www.techmeme.com/261214/p51#a261214p51
 - news | Techmeme | 2026-12-14 | Cloudflare, in its first agreement dedicating hardware to one customer, signs a seven-year, $8.6B+ deal with an unnamed US AI lab, including $7.9B for CPU infra (Elena Eisenstadt/Bloomberg) | https://www.techmeme.com/261214/p52#a261214p52
+- news | Techmeme | 2026-12-14 | Sources: in a first, Anthropic agreed to subsidize financing for a data center, covering interest costs above an 8.6% yield on a $5.25B TeraWulf junk bond (Bloomberg) | https://www.techmeme.com/261214/p53#a261214p53
+- news | Techmeme | 2026-12-15 | Sources: as Trump pushed for Huang's return, DNI Clayton connected Nvidia's counsel to Vance's national security adviser, who said Huang was not a natsec threat (New York Times) | https://www.techmeme.com/261214/p54#a261214p54
+- news | Techmeme | 2026-12-15 | A bipartisan coalition of 24 states, led by Ohio and New York, sues the CFTC, claiming its new prediction market rules unlawfully permit sports betting (Marshall Cohen/CNN) | https://www.techmeme.com/261214/p55#a261214p55
 - news | The Register | 2026-12-13 | Microsoft's latest outage is mostly over | https://www.theregister.com/off-prem/2026/12/13/microsofts-latest-outage-is-mostly-over/5316267
 - news | The Register | 2026-12-14 | Remember Gumtree? Time to change that password | https://www.theregister.com/security/2026/12/14/remember-gumtree-time-to-change-that-password/5316351
 - news | The Register | 2026-12-14 | UK nuclear fusion agency pulls plug on Microsoft services after cyberattack | https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366
@@ -104,6 +114,8 @@
 - news | The Register | 2026-12-14 | Hostile AI agents are like teenage boys – easily distracted by a video game | https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535
 - news | The Register | 2026-12-14 | Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw | https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528
 - news | The Register | 2026-12-14 | Meta is ripping books apart to scan them in a desperate bid to catch up with AI competitors | https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523
+- news | The Register | 2026-12-14 | AFRINIC exits receivership as court finds election results stand | https://www.theregister.com/legal/2026/12/14/afrinic-exits-receivership-as-court-finds-election-results-stand/5316562
+- news | The Register | 2026-12-15 | Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops | https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574
 - news | The Verge | 2026-12-14 | Stack Overflow’s boss insists it isn’t dying | https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex
 - news | The Verge | 2026-12-14 | First Love is the most charming synth I’ve played in a long time | https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on
 - news | The Verge | 2026-12-14 | Publishers say Meta planned book-scanning operation to train AI on millions of titles | https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning
@@ -124,3 +136,4 @@
 - news | Wired | 2026-12-14 | MultiPail’s Creator Has Big Plans for His Viral Bucket | https://www.wired.com/story/multipail-creator-has-big-plans-for-his-viral-bucket/
 - news | Wired | 2026-12-14 | The 8 Best Movies to Stream Right Now (December 2026) | https://www.wired.com/story/the-8-best-movies-to-stream-in-december/
 - news | Wired | 2026-12-14 | Tru-Tone Christmas Lights Review: Vintage Glow, Modern LEDs | https://www.wired.com/review/tru-tone-christmas-lights/
+- news | Wired | 2026-12-14 | The Internet Turned on Chipotle’s New ‘Teflon’ Grill. Lots of Fast-Food Chains Use It | https://www.wired.com/story/the-internet-turned-on-chipotles-new-teflon-grill-lots-of-fast-food-chains-use-it/

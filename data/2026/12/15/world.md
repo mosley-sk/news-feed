@@ -1,4 +1,4 @@
-# world — 2026-12-15 (Tokyo) — 117 items
+# world — 2026-12-15 (Tokyo) — 138 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-14 | Iran’s supreme leader rejects top clerical rank amid power consolidation | https://www.aljazeera.com/news/2026/12/14/irans-supreme-leader-rejects-top-clerical-rank-amid-power-consolidation?traffic_source=rss
@@ -38,6 +38,12 @@
 - news | Al Jazeera | 2026-12-14 | Qatar’s PM says country is committed to being an investor and mediator | https://www.aljazeera.com/video/newsfeed/2026/12/14/qatars-pm-says-country-is-committed-to-being-an-investor-and-mediator?traffic_source=rss
 - news | Al Jazeera | 2026-12-14 | US Supreme Court declines to hear challenge to displaying Ten Commandments | https://www.aljazeera.com/news/2026/12/14/us-supreme-court-declines-to-hear-challenge-to-displaying-ten-commandments?traffic_source=rss
 - news | Al Jazeera | 2026-12-14 | Cyprus operation breaks up 48-million-euro crypto scam with 2,600 victims | https://www.aljazeera.com/news/2026/12/14/cyprus-operation-breaks-up-48-million-euro-crypto-scam-with-2600-victims?traffic_source=rss
+- news | Al Jazeera | 2026-12-14 | Judge tosses Trump’s classified leak case against ex-FBI head James Comey | https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Iran war live: Rezaei threatens to hit ‘any location’ used for US attacks | https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Houthis claim dozens killed in Saudi-led strike on prison | https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Delcy Rodriguez announces Venezuela’s ‘largest’ presidential pardon | https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Is US political rhetoric fuelling anti-Muslim violence? | https://www.aljazeera.com/video/newsfeed/2026/12/15/is-us-political-rhetoric-fuelling-anti-muslim-violence?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | North Korea sets nuclear programme goals, defying calls to denuclearise | https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise?traffic_source=rss
 - news | BBC World | 2026-12-14 | Russia confirms Christmas and New Year ceasefires in Ukraine | https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Japanese choose 'storm' as nation's word of the year | https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Teenager pleads not guilty to murder of chef in New York subway attack | https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss
@@ -45,6 +51,11 @@
 - news | BBC World | 2026-12-14 | Satellite images reveal scale of Serbia blast damage | https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now' | https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Thousands dress up as Santa for annual Mexico City race | https://www.bbc.co.uk/news/videos/c5gm3rke4ywro?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-14 | Diplomacy and Trump branding collide at G20 summit | https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-14 | A schoolboy killed a girl, then was declared insane. Her mum is suing for answers | https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-14 | Billionaire Warren Buffett leaves millions for longtime employees | https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-15 | Will the Nvidia scandal help rival chip makers? | https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-15 | How India became the world's 'protest capital' | https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-14 | How Germany's strict organ donation rules leave patients waiting | https://www.dw.com/en/how-germany-s-strict-organ-donation-rules-leave-patients-waiting/a-80210147?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-14 | India's young traders are betting on quick money, big risks | https://www.dw.com/en/india-s-young-traders-are-betting-on-quick-money-big-risks/a-80220044?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-14 | When dialogue takes courage: DW in Tanzania | https://www.dw.com/en/when-dialogue-takes-courage-dw-in-tanzania/a-80198269?maca=en-rss-en-world-4025-rdf
@@ -74,6 +85,10 @@
 - news | France 24 | 2026-12-14 | Notre-Dame's 'satanic' windows: AI and Russian propaganda fuel conspiracy theories | https://www.france24.com/en/tv-shows/truth-or-fake/20261214-notre-dame-s-new-stained-glass-windows-fuel-satanic-conspiracy-theories
 - news | France 24 | 2026-12-14 | French presidential candidates promising "some kind of magic" to bring down debt, expert says | https://www.france24.com/en/french-presidential-candidates-promising-some-kind-of-magic-to-bring-down-debt-expert-says
 - news | France 24 | 2026-12-14 | EU sanctions top Rwandan mining CEO over DRC mineral trafficking | https://www.france24.com/en/eu-sanctions-top-rwandan-mining-ceo-over-drc-mineral-trafficking
+- news | France 24 | 2026-12-14 | BP inks $3.6 billion deal to exit North Sea production | https://www.france24.com/en/tv-shows/business/20261214-bp-inks-3-6-billion-deal-to-exit-north-sea-production
+- news | France 24 | 2026-12-14 | US judge dismisses latest criminal case against former FBI director James Comey | https://www.france24.com/en/americas/20261214-us-judge-dismisses-latest-criminal-case-against-former-fbi-director-james-comey
+- news | France 24 | 2026-12-15 | North Korea to revise nuclear posture over threats from South Korea and Japan | https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan
+- news | France 24 | 2026-12-15 | European leaders confront Putin over Ukraine war at G20 summit | https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit
 - news | NPR World | 2026-12-14 | Trump's Florida G20 summit begins Monday with some notable absences | https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit
 - news | NPR World | 2026-12-14 | Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry | https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry
 - news | NPR World | 2026-12-14 | Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94 | https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies
@@ -114,7 +129,13 @@
 - news | The Guardian World | 2026-12-14 | Hacking of Woolworths and other businesses in Australia – your cyber-attack questions answered | https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered
 - news | The Guardian World | 2026-12-14 | Morocco appoints first ambassador to Israel to deepen ties | https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador
 - news | The Guardian World | 2026-12-14 | Caesareans under general anaesthetic 60% more likely in deprived areas | https://www.theguardian.com/society/2026/dec/14/caesareans-under-general-anaesthetic-60-more-likely-in-deprived-areas
+- news | The Guardian World | 2026-12-15 | Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected | https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects
+- news | The Guardian World | 2026-12-15 | Chicken producer Ingham’s warns cyber-attack supply chain disruptions will cost up to $20m | https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs
+- news | The Guardian World | 2026-12-15 | Luke Bateman postpones book tour after backlash over ticket prices: ‘The buck starts and stops with me’ | https://www.theguardian.com/books/2026/dec/15/luke-bateman-postpones-son-of-ember-book-tour-ticket-price-backlash
 - official | UN News | 2026-12-14 | Escalating violence in Sudan’s Blue Nile displaces thousands | https://news.un.org/feed/view/en/story/2026/12/1168997
 - official | UN News | 2026-12-14 | El Niño threatens more than 2 million children in Burundi | https://news.un.org/feed/view/en/story/2026/12/1168996
 - official | UN News | 2026-12-14 | Serbia: UN official calls for investigation after deadly blast | https://news.un.org/feed/view/en/story/2026/12/1168995
 - official | UN News | 2026-12-14 | Security Council LIVE: Ukraine under fire | https://news.un.org/feed/view/en/story/2026/12/1168998
+- official | UN News | 2026-12-14 | Syria finds two more suspected chemical bombs, watchdog tells Security Council | https://news.un.org/feed/view/en/story/2026/12/1169002
+- official | UN News | 2026-12-14 | World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship | https://news.un.org/feed/view/en/story/2026/12/1169001
+- official | UN News | 2026-12-14 | ‘Imperfect, yes. But indispensable’: Guterres reflects on a decade leading the UN | https://news.un.org/feed/view/en/story/2026/12/1169000

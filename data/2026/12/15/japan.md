@@ -1,6 +1,7 @@
-# japan — 2026-12-15 (Tokyo) — 46 items
+# japan — 2026-12-15 (Tokyo) — 59 items
 # kind | source | published | title | link
 
+- official | Bank of Japan | 2026-12-14 | Tankan (Dec.): Comprehensive Data Set | http://www.boj.or.jp/en/statistics/tk/tankan12b.htm
 - news | Japan Today | 2026-12-14 | Putin tells G20 that Russia is open to peace with Ukraine, but European leaders hit back hard | https://japantoday.com/category/world/putin-tells-the-g20-that-russia-is-open-to-peace-with-ukraine-but-european-leaders-hit-back-hard
 - news | Japan Today | 2026-12-14 | All that glitters is Trump at G20 summit | https://japantoday.com/category/world/all-that-glitters-is-trump-at-g20-summit
 - news | Japan Today | 2026-12-14 | EU states agree new sanctions against Russia, target Moscow's answer to Starlink | https://japantoday.com/category/world/eu-states-agree-new-sanctions-against-russia-target-moscow%27s-answer-to-starlink
@@ -43,7 +44,19 @@
 - news | Nikkei Asia |  | Toyota-affiliated racing team to run Land Cruiser in Dakar Rally | https://asia.nikkei.com/business/automobiles/toyota-affiliated-racing-team-to-run-land-cruiser-in-dakar-rally
 - news | Nikkei Asia |  | South Korea's SK Hynix to build first-ever Japan chip fab | https://asia.nikkei.com/business/tech/semiconductors/south-korea-s-sk-hynix-to-build-first-ever-japan-chip-fab
 - news | Nikkei Asia |  | Vietnam strikes US trade deal with Boeing orders, tariff cuts | https://asia.nikkei.com/economy/trade/vietnam-strikes-us-trade-deal-with-boeing-orders-tariff-cuts
+- news | Nikkei Asia |  | Sarawak landslide boosts Anwar ally ahead of Malaysia's next election | https://asia.nikkei.com/politics/sarawak-landslide-boosts-anwar-ally-ahead-of-malaysia-s-next-election
+- news | Nikkei Asia |  | Oracle replaces China-linked cloud deals as revenue surges 38% | https://asia.nikkei.com/business/technology/oracle-replaces-china-linked-cloud-deals-as-revenue-surges-38
+- news | Nikkei Asia |  | US signs trade deals with Vietnam and India at G20 in Miami | https://asia.nikkei.com/spotlight/g-20-summit-2/us-signs-trade-deals-with-vietnam-and-india-at-g20-in-miami
+- news | Nikkei Asia |  | BRICS diplomats doubt Miami G20 can produce consensus | https://asia.nikkei.com/spotlight/g-20-summit-2/brics-diplomats-doubt-miami-g20-can-produce-consensus
 - news | The Japan Times | 2026-12-14 | When smart cities turn menacing | https://www.japantimes.co.jp/commentary/2026/12/14/world/smart-cities-turn-menacing/
 - news | The Japan Times | 2026-12-14 | ‘Free shipping’ has claimed its biggest victims | https://www.japantimes.co.jp/commentary/2026/12/14/world/free-shipping-claimed-biggest-victims/
 - news | The Japan Times | 2026-12-14 | ‘Revolving Lanterns’: A wistful record of a rapidly vanishing rural Japan | https://www.japantimes.co.jp/culture/2026/12/14/film/revolving-lanterns/
 - news | The Japan Times | 2026-12-14 | Vertical drama ‘Earthlings in Love’ brims with energy and emotion | https://www.japantimes.co.jp/culture/2026/12/15/film/earthlings-in-love/
+- news | The Japan Times | 2026-12-14 | G20 leaders sound alarm on AI, skirting Trump rebrand | https://www.japantimes.co.jp/news/2026/12/15/world/politics/g20-leaders-ai-trump-rebrand/
+- news | The Japan Times | 2026-12-15 | Trump signs trade deal with India, saying it is worth $500 billion | https://www.japantimes.co.jp/business/2026/12/15/trump-trade-india-500-billion/
+- news | The Japan Times | 2026-12-15 | Eisenkot orders Oct. 7 probe to reverse Netanyahu’s agenda | https://www.japantimes.co.jp/news/2026/12/15/world/politics/eisenkot-oct-7-probe-netanyahu/
+- news | The Japan Times | 2026-12-15 | Elena Rybakina named WTA Player of the Year | https://www.japantimes.co.jp/sports/2026/12/15/tennis/rybakina-wta-top-player/
+- news | The Japan Times | 2026-12-15 | Judge tosses DOJ leak case against ex-FBI chief James Comey | https://www.japantimes.co.jp/news/2026/12/15/world/politics/judge-doj-leak-fbi-comey/
+- news | The Japan Times | 2026-12-15 | Koizumi announces special probe into death of GSDF officer during ‘private training’ | https://www.japantimes.co.jp/news/2026/12/15/japan/politics/koizumi-sdf-special-defense-inspection/
+- news | The Japan Times | 2026-12-15 | Deliberate or accidental? Serbian officials probe devastating munitions factory blasts | https://www.japantimes.co.jp/news/2026/12/15/world/serbia-probe-munitions-factory-blast/
+- news | The Japan Times | 2026-12-15 | Fred Vasseur steps down as Ferrari team principal for personal reasons | https://www.japantimes.co.jp/sports/2026/12/15/more-sports/ferrari-team-principal-steps-down/

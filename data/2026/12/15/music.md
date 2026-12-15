@@ -1,4 +1,4 @@
-# music — 2026-12-15 (Tokyo) — 66 items
+# music — 2026-12-15 (Tokyo) — 67 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-14 | Bogren Digital adds a FREE edition of Eloy Drums with two playable kits | https://bedroomproducersblog.com/2026/12/14/bogren-digital-eloy-drums-free/
@@ -33,6 +33,7 @@
 - news | KVR new plugins & apps | 2026-12-14 | BangerLoops Oldera — 50s/60s/70s Jukebox & Tube Sound Machine (VST3/AU, Mac & Win) + Live Browser Demo! | https://www.kvraudio.com/product/oldera-50s-60s-70s-jukebox-and-tube-sound-machine-vst3-au-mac-and-win-and-live-browser-demo-by-bangerloops?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42297
 - news | KVR new plugins & apps | 2026-12-14 | Dead Channel Audio Prism | https://www.kvraudio.com/product/prism-by-dead-channel-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42298
 - news | KVR new plugins & apps | 2026-12-14 | Dystopian Waves GENERATIVE MIDI SUITE | https://www.kvraudio.com/product/generative-midi-suite-by-dystopian-waves?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42299
+- news | KVR new plugins & apps | 2026-12-14 | Synapse Kits SynapseKits Stereo Imager Pro | https://www.kvraudio.com/product/synapsekits-stereo-imager-pro-by-synapse-kits?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42300
 - news | MusicRadar | 2026-12-14 | Goyte sues Doechii for $10 million over allegedly uncleared sample on Anxiety | https://www.musicradar.com/artists/singers-songwriters/goyte-sues-doechii-for-usd10-million-over-allegedly-uncleared-sample-on-anxiety
 - news | MusicRadar | 2026-12-14 | Jagger, Springsteen, Stipe and Patti Smith all guest in legend-filled NY show | https://www.musicradar.com/artists/shows-festivals/jagger-springsteen-stipe-and-patti-smith-all-guest-in-andrew-watt-and-chad-smiths-rock-legend-filled-new-york-show
 - news | MusicRadar | 2026-12-14 | “I’m available”: James Blake, and others, discuss whether they could write a Bond theme | https://www.musicradar.com/artists/singers-songwriters/theres-a-specific-chord-you-have-to-hit-i-can-play-that-chord-so-im-available-when-theyre-up-for-it-james-blake-and-others-discuss-whether-they-could-write-a-bond-theme

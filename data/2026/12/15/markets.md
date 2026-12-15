@@ -1,7 +1,8 @@
-# markets — 2026-12-15 (Tokyo) — 63 items
+# markets — 2026-12-15 (Tokyo) — 72 items
 # kind | source | published | title | link
 
 - news | CNBC Finance | 2026-12-14 | St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation | https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html
+- news | CNBC Finance | 2026-12-15 | Coalition of 24 states seek to halt federal regulator’s prediction market rule | https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html
 - news | CNBC Top News | 2026-12-14 | Monday, December 14, 2026: Jim Cramer discusses his next moves for the Investing Club | https://www.cnbc.com/search/?query=Monday,%20December%2014,%202026:%20Jim%20Cramer%20discusses%20his%20next%20moves%20for%20the%20Investing%20Club
 - news | CNBC Top News | 2026-12-14 | Oura CEO Tom Hale on $625M Counsel Health deal, IPO plans | https://www.cnbc.com/video/2026/12/14/oura-ceo-tom-hale-on-625m-counsel-health-deal-ipo-plans.html
 - news | CNBC Top News | 2026-12-14 | AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds | https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html
@@ -38,6 +39,9 @@
 - news | CNBC Top News | 2026-12-14 | CNBC Points Pro: Which Bilt housing rewards option is best for me? | https://www.cnbc.com/select/which-bilt-housing-rewards-option-is-best-for-me/
 - news | CNBC Top News | 2026-12-14 | Should you skip your employer's 401(k)? Here's what financial planners say | https://www.cnbc.com/make-it/2026/12/14/should-you-contribute-to-your-employers-401k.html
 - news | CNBC Top News | 2026-12-14 | Chipotle to remove nonstick cooking surface after online backlash | https://www.cnbc.com/2026/12/14/chipotle-to-remove-nonstick-cooking-surface-after-online-backlash.html
+- news | CNBC Top News | 2026-12-14 | Trump Media shareholders approve merger with cash-strapped nuclear fusion company | https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html
+- news | CNBC Top News | 2026-12-14 | CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem | https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html
+- news | CNBC Top News | 2026-12-15 | Cloudflare CEO: AI will make the internet safer, but expect some disruption first | https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html
 - official | ECB press | 2026-12-14 | ECB adopts opinions on appointment of its future President and two Executive Board members | https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html
 - official | ECB press | 2026-12-14 | ECB selects design for new euro banknotes | https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html
 - news | MarketWatch Top Stories | 2026-12-14 | The S&P 500 will rise 21% next year, according to these strategists. Here’s what investors are getting wrong about tech stocks. | https://www.marketwatch.com/story/the-s-p-500-will-rise-21-next-year-according-to-these-strategists-heres-what-investors-are-getting-wrong-about-tech-stocks-837e23fe?mod=mw_rss_topstories
@@ -57,6 +61,7 @@
 - news | MarketWatch Top Stories | 2026-12-14 | Why this stock-market correction still hasn’t hit bottom | https://www.marketwatch.com/story/why-this-stock-market-correction-still-hasnt-hit-bottom-98cd453f?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-14 | A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’ | https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-14 | Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part | https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-15 | Why Oracle’s earnings beat could bring good news for the AI trade | https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-14 | The Startup Racing to Put Mini Nuclear Reactors on Military Bases—and in Space | https://www.wsj.com/business/energy-oil/antares-nuclear-reactors-0d93b7f4?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-14 | Tech, Media & Telecom Roundup: Market Talk | https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-8b2bfeee?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-14 | Goldman Sachs Sets Record With $134 Million Deal Fee | https://www.wsj.com/business/deals/goldman-sachs-record-deal-fee-ea4a71f9?mod=rss_markets_main
@@ -64,3 +69,7 @@
 - news | WSJ Markets | 2026-12-14 | Tech Leads Stocks Lower | https://www.wsj.com/finance/stocks/tech-leads-stocks-lower-b3b3d9a2?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-14 | U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow | https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-tech-fears-fed-outlook-cast-long-shadow-343d9dfa?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-14 | Opinion | The Man Who Saved Canada | https://www.wsj.com/opinion/paul-martin-jr-dies-age-88-canada-finance-minister-24d30ecf?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-15 | Why Vance’s Call to Hand More Stock to Workers Divides CEOs and Investors | https://www.wsj.com/finance/investing/why-vances-call-to-hand-more-stock-to-workers-divides-ceos-and-investors-36eeafdc?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-15 | Nikkei Falls 0.6%, Tracking Wall Street’s Losses | https://www.wsj.com/finance/stocks/nikkei-falls-0-6-tracking-wall-streets-losses-6ce7afad?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-15 | Asian Currencies Consolidate, But May be Weighed by Fed Rate-Hike Expectations | https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-7276e2d8?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-15 | Gold Edges Higher Despite Dollar Pressure | https://www.wsj.com/finance/commodities-futures/gold-edges-higher-despite-dollar-pressure-7923f411?mod=rss_markets_main
