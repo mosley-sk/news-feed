@@ -1,4 +1,4 @@
-# markets — 2026-12-15 (Tokyo) — 90 items
+# markets — 2026-12-15 (Tokyo) — 102 items
 # kind | source | published | title | link
 
 - news | CNBC Finance | 2026-12-14 | St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation | https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html
@@ -51,6 +51,10 @@
 - news | CNBC Top News | 2026-12-15 | Nvidia shares erase all gains since Jensen Huang returned as CEO | https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html
 - news | CNBC Top News | 2026-12-15 | Treasury yields steady as traders brace for wholesale inflation data | https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html
 - news | CNBC Top News | 2026-12-15 | Western leaders confront Putin over Ukraine war at Trump’s G20 summit | https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html
+- news | CNBC Top News | 2026-12-15 | Exxon told senators a proposed oil windfall tax would raise fuel costs | https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html
+- news | CNBC Top News | 2026-12-15 | Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant | https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html
+- news | CNBC Top News | 2026-12-15 | AstraZeneca to buy obesity drugmaker Rhythm in $11.2 billion deal | https://www.cnbc.com/2026/12/15/astrazeneca-to-buy-obesity-drugmaker-rhythm.html
+- news | CNBC Top News | 2026-12-15 | Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system | https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html
 - official | ECB press | 2026-12-14 | ECB adopts opinions on appointment of its future President and two Executive Board members | https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html
 - official | ECB press | 2026-12-14 | ECB selects design for new euro banknotes | https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html
 - news | MarketWatch Top Stories | 2026-12-14 | The S&P 500 will rise 21% next year, according to these strategists. Here’s what investors are getting wrong about tech stocks. | https://www.marketwatch.com/story/the-s-p-500-will-rise-21-next-year-according-to-these-strategists-heres-what-investors-are-getting-wrong-about-tech-stocks-837e23fe?mod=mw_rss_topstories
@@ -72,6 +76,9 @@
 - news | MarketWatch Top Stories | 2026-12-14 | Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part | https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-15 | Why Oracle’s earnings beat could bring good news for the AI trade | https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-15 | A winning European hedge fund shares its top five stock picks — and the high-flying pharma it’s betting against | https://www.marketwatch.com/story/a-winning-european-hedge-fund-shares-its-top-five-stock-picks-and-the-high-flying-pharma-its-betting-against-0e7143cf?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-15 | ‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success? | https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-15 | JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook | https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-15 | Europe just cleared Tesla’s assisted-driving software — with a few notable catches | https://www.marketwatch.com/story/europe-just-cleared-teslas-assisted-driving-software-with-a-few-notable-catches-f5d00c78?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-14 | The Startup Racing to Put Mini Nuclear Reactors on Military Bases—and in Space | https://www.wsj.com/business/energy-oil/antares-nuclear-reactors-0d93b7f4?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-14 | Tech, Media & Telecom Roundup: Market Talk | https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-8b2bfeee?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-14 | Goldman Sachs Sets Record With $134 Million Deal Fee | https://www.wsj.com/business/deals/goldman-sachs-record-deal-fee-ea4a71f9?mod=rss_markets_main
@@ -91,3 +98,8 @@
 - news | WSJ Markets | 2026-12-15 | Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment | https://www.wsj.com/finance/currencies/crypto-crumbles-as-u-s-rate-rise-bets-hit-sentiment-20a86818?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-15 | U.S. Futures Rise Ahead of Inflation Data | https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-inflation-data-fc906bb6?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-15 | Stock Market Today: Oracle Earnings Give Stock Futures a Lift | https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-15 | Risky Loans to Software Companies Are Getting Battered | https://www.wsj.com/finance/investing/risky-loans-to-software-companies-are-getting-battered-7298fdf0?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-15 | Oracle Sits on an AI Knife-Edge | https://www.wsj.com/finance/oracle-sits-on-an-ai-knife-edge-26cf1fbc?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-15 | More Americans Are Raiding 401(k) Piggy Banks | https://www.wsj.com/finance/investing/more-americans-are-raiding-401-k-piggy-banks-95061655?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-15 | Stock Volatility Forces a Rethink on Retirement Portfolios | https://www.wsj.com/finance/investing/stock-volatility-forces-a-rethink-on-retirement-portfolios-23fd2489?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-15 | Financial Services Roundup: Market Talk | https://www.wsj.com/business/financial-services-roundup-market-talk-f92da4a1?mod=rss_markets_main

@@ -1,4 +1,4 @@
-# tech — 2026-12-15 (Tokyo) — 231 items
+# tech — 2026-12-15 (Tokyo) — 248 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-14 | Goodbye Marathon, the Most Beautiful and Tragic Game I Ever Played | https://www.404media.co/goodbye-marathon-the-most-beautiful-and-tragic-game-i-ever-played-symbiosis-update/
@@ -31,6 +31,7 @@
 - news | Hacker News (200+ points) | 2026-12-14 | US cybersecurity firm Kryptos Logic provided code which powered Predator spyware | https://www.lighthousereports.com/investigation/hidden-exploits/
 - news | Hacker News (200+ points) | 2026-12-14 | I cut GTA Online loading times by 70% (2021) | https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/
 - news | Hacker News (200+ points) | 2026-12-14 | No home | https://ethanmarcotte.com/wrote/no-home/
+- news | Hacker News (200+ points) | 2026-12-14 | Wait till AI turns its attention to papers in the humanities and social sciences | https://twitter.com/paulg/status/2132515722815316160
 - news | Hacker News (200+ points) | 2026-12-14 | Permission received from Arm to keep running this site | https://arm.jonpalmisc.com/?date=20261214
 - news | Hacker News (200+ points) | 2026-12-14 | Simulating iOS and Android | https://peachsim.com/why
 - news | Hacker News (200+ points) | 2026-12-14 | Skydive | https://openai.com/index/meet-skydive/
@@ -69,6 +70,7 @@
 - news | TechCrunch | 2026-12-14 | Kodiak AI makes the leap to commercial driverless trucking on public highways | https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/
 - news | TechCrunch | 2026-12-15 | Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out | https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/
 - news | TechCrunch | 2026-12-15 | Oracle said it immediately sold Microsoft’s abandoned GPUs | https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/
+- news | TechCrunch | 2026-12-15 | Shine Fusion raises over $300M for its unorthodox path to fusion power | https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/
 - news | Techmeme | 2026-12-14 | Ampere Analysis expects global streaming subscription revenue to hit a record $175B in 2026, or $198B with ad revenue, passing pay-TV's $164B for the first time (Scott Roxborough/The Hollywood Reporter) | https://www.techmeme.com/261214/p21#a261214p21
 - news | Techmeme | 2026-12-14 | DeepSeek releases DeepSeek-V4.1-Flash-1214, an MIT-licensed 550B MoE model that shows rapid benchmark gains in coding and RSI tasks compared to frontier models (Interconnects AI) | https://www.techmeme.com/261214/p22#a261214p22
 - news | Techmeme | 2026-12-14 | DeepSeek says it trained V4.1-Flash-1214 using a hybrid setup of unnamed Nvidia chips and domestic Huawei Ascend 950DT GPUs, as the US expands its curbs (Saritha Rai/Bloomberg) | https://www.techmeme.com/261214/p23#a261214p23
@@ -114,6 +116,12 @@
 - news | Techmeme | 2026-12-15 | OpenAI taps Chinese ad agencies like BlueMedia, Meetsocial, and Tec-Do, which place ads for Chinese companies abroad, to boost revenue ahead of its 2027 IPO (Newley Purnell/Bloomberg) | https://www.techmeme.com/261215/p7#a261215p7
 - news | Techmeme | 2026-12-15 | Roblox begins testing skippable pre-roll video ads for a small percentage of its mobile users on some free-to-play games, offering creators a 70% revenue share (Alexander Lee/GamesBeat) | https://www.techmeme.com/261215/p8#a261215p8
 - news | Techmeme | 2026-12-15 | A comparison of Meta's Muse Ember 1.1 and Claude Haiku 5.5: Ember is not smarter than Haiku, but greater patience makes it more thorough at 20% of the cost (Jessica Wachtel/The New Stack) | https://www.techmeme.com/261215/p9#a261215p9
+- news | Techmeme | 2026-12-15 | French regulators fine Meta €275M for abusing its dominant position in the local social media ad market to impose unfair conditions, after a complaint in 2022 (Benoit Berthelot/Bloomberg) | https://www.techmeme.com/261215/p10#a261215p10
+- news | Techmeme | 2026-12-15 | Oracle says it completed a data center for OpenAI in Abilene, Texas, ahead of schedule; other OpenAI projects in New Mexico and Wisconsin are severely delayed (Rafe Rosner-Uddin/Financial Times) | https://www.techmeme.com/261215/p11#a261215p11
+- news | Techmeme | 2026-12-15 | Atomico, EQT, and other VCs and founders launch Startups for Europe, a Brussels-based lobbying group to cut red tape and push for a single European tech market (Bloomberg) | https://www.techmeme.com/261215/p12#a261215p12
+- news | Techmeme | 2026-12-15 | The US' MATCH Act threatens to punish allies like the Netherlands and Japan if they don't match new chip export rules; if they do, Beijing will likely retaliate (Matthew Eitel/CEPA) | https://www.techmeme.com/261215/p13#a261215p13
+- news | Techmeme | 2026-12-15 | Filing: Shuwei "Sam" Shao, whom the DOJ accused last week of smuggling Nvidia chips into China on behalf of Megaspeed, resigns from Jiangsu Lettall Electronic (Mark Anderson/Bloomberg) | https://www.techmeme.com/261215/p14#a261215p14
+- news | Techmeme | 2026-12-15 | OpenAI warns that delegating decisions to increasingly capable AI models risks eroding human judgment and agency; preserving human comprehension is paramount (Kai Chen/OpenAI) | https://www.techmeme.com/261215/p15#a261215p15
 - news | The Register | 2026-12-13 | Microsoft's latest outage is mostly over | https://www.theregister.com/off-prem/2026/12/13/microsofts-latest-outage-is-mostly-over/5316267
 - news | The Register | 2026-12-14 | Remember Gumtree? Time to change that password | https://www.theregister.com/security/2026/12/14/remember-gumtree-time-to-change-that-password/5316351
 - news | The Register | 2026-12-14 | UK nuclear fusion agency pulls plug on Microsoft services after cyberattack | https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366
@@ -136,6 +144,8 @@
 - news | The Register | 2026-12-15 | Cloudflare says the world doesn’t have enough CPUs to run agents, so it wants to use yours | https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603
 - news | The Register | 2026-12-15 | Red Hat’s latest VM migration kit targets Microsoft's Hyper-V | https://www.theregister.com/virtualization/2026/12/15/red-hats-latest-vm-migration-kit-targets-microsofts-hyper-v/5316610
 - news | The Register | 2026-12-15 | AJ Bell admits intruder accessed customer account information | https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432
+- news | The Register | 2026-12-15 | Satellite sovereignty gains ground as European buyers weigh local control | https://www.theregister.com/networks/2026/12/15/satellite-sovereignty-gains-ground-as-european-buyers-weigh-local-control/5316375
+- news | The Register | 2026-12-15 | The pundits are wrong – this year's AWS re:Invent was one of the best | https://www.theregister.com/paas-and-iaas/2026/12/15/the-pundits-are-wrong-this-years-aws-reinvent-was-one-of-the-best/5316559
 - news | The Verge | 2026-12-14 | Stack Overflow’s boss insists it isn’t dying | https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex
 - news | The Verge | 2026-12-14 | First Love is the most charming synth I’ve played in a long time | https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on
 - news | The Verge | 2026-12-14 | Publishers say Meta planned book-scanning operation to train AI on millions of titles | https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning
@@ -150,6 +160,7 @@
 - news | The Verge | 2026-12-14 | The EPA is about to pull the plug on 30 years of environmental records | https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters
 - news | The Verge | 2026-12-14 | Kodiak launches daily driverless freight runs in Texas | https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas
 - news | The Verge | 2026-12-14 | States sue to block rule that would allow sports betting on prediction markets | https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule
+- news | The Verge | 2026-12-15 | Fujifilm issues warning as vibe-coded firmware goes viral | https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software
 - news | Wired | 2026-12-14 | Google Takes on Meta’s Muse With Gemini Agent | https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/
 - news | Wired | 2026-12-14 | Mexican Cattle Ranchers Are Using Kalshi to Hedge Against Screwworms | https://www.wired.com/story/mexican-cattle-ranchers-are-using-kalshi-to-hedge-against-screwworms/
 - news | Wired | 2026-12-14 | A Child Safety Bill Would Make Using Encryption a Liability for Companies | https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/
@@ -172,6 +183,12 @@
 - news | Wired | 2026-12-15 | Design Within Reach Promo Codes: 30% Off | December 2026 | https://www.wired.com/story/design-within-reach-promo-code/
 - news | Wired | 2026-12-15 | 20% Off Samsung Promo Code | December 2026 | https://www.wired.com/story/samsung-promo-codes/
 - news | Wired | 2026-12-15 | Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down | https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/
+- news | Wired | 2026-12-15 | The Best 3-in-1 Apple Charging Stations After Testing 30+ Models | https://www.wired.com/gallery/best-apple-3-in-1-wireless-chargers/
+- news | Wired | 2026-12-15 | 26 Best Gifts for Men, Manly Men, and Manly Man Men (2026) | https://www.wired.com/gallery/best-gifts-for-manly-men-2026/
+- news | Wired | 2026-12-15 | The Perfect Tech Travel Kit (2026): 3 Anker Chargers | https://www.wired.com/story/minimalist-tech-travel-kit-deals-december-2026/
+- news | Wired | 2026-12-15 | How Much Energy It Would Take to Make Elon Musk’s Space Data Center Dream a Reality | https://www.wired.com/story/elon-musk-space-data-center-energy-math/
+- news | Wired | 2026-12-15 | Best Gifts for Parents (and Their Babies): Bottle Washers, Prepared Meals, and More | https://www.wired.com/story/gifts-for-parents-2026/
+- news | Wired | 2026-12-15 | 11 Peculiar Gifts Sure to Please the Weirdest Person You Know | https://www.wired.com/story/curious-gifts-for-the-weirdest-person-you-know/
 - preprint | arXiv cs.RO (robotics) | 2026-12-15 | Human-Robot Collaboration Performance and Failure Taxonomy in Generative Visuomotor Models | https://arxiv.org/abs/2612.19197
 - preprint | arXiv cs.RO (robotics) | 2026-12-15 | Online RL Must Earn Control of the Robot | https://arxiv.org/abs/2612.19296
 - preprint | arXiv cs.RO (robotics) | 2026-12-15 | Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy | https://arxiv.org/abs/2612.19314

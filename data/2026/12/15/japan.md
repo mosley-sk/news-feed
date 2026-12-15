@@ -1,4 +1,4 @@
-# japan — 2026-12-15 (Tokyo) — 110 items
+# japan — 2026-12-15 (Tokyo) — 116 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-12-14 | Tankan (Dec.): Comprehensive Data Set | http://www.boj.or.jp/en/statistics/tk/tankan12b.htm
@@ -64,6 +64,8 @@
 - news | Nikkei Asia |  | Japan's defense minister admits 'issues' in handling of officer's death | https://asia.nikkei.com/politics/japan-s-defense-minister-admits-issues-in-handling-of-officer-s-death
 - news | Nikkei Asia |  | Why higher rates are not luring Japanese money home | https://asia.nikkei.com/opinion/why-higher-rates-are-not-luring-japanese-money-home
 - news | Nikkei Asia |  | New York luxury hotel The Carlyle to make overseas debut in Tokyo and Dubai | https://asia.nikkei.com/business/travel-leisure/new-york-luxury-hotel-the-carlyle-to-make-overseas-debut-in-tokyo-and-dubai
+- news | Nikkei Asia |  | $500bn US trade deal to meet India's 'needs,' not burden it: minister | https://asia.nikkei.com/economy/trade-war/trump-tariffs/500bn-us-trade-deal-to-meet-india-s-needs-not-burden-it-minister
+- news | Nikkei Asia |  | Thailand offers $2,300 incentive to revive pickup truck sales | https://asia.nikkei.com/business/automobiles/thailand-offers-2-300-incentive-to-revive-pickup-truck-sales
 - news | The Japan Times | 2026-12-14 | When smart cities turn menacing | https://www.japantimes.co.jp/commentary/2026/12/14/world/smart-cities-turn-menacing/
 - news | The Japan Times | 2026-12-14 | ‘Free shipping’ has claimed its biggest victims | https://www.japantimes.co.jp/commentary/2026/12/14/world/free-shipping-claimed-biggest-victims/
 - news | The Japan Times | 2026-12-14 | ‘Revolving Lanterns’: A wistful record of a rapidly vanishing rural Japan | https://www.japantimes.co.jp/culture/2026/12/14/film/revolving-lanterns/
@@ -111,3 +113,7 @@
 - news | The Japan Times | 2026-12-15 | Seoul considers new military command amid talks with U.S. on wartime control | https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/politics/south-korea-new-military-command/
 - news | The Japan Times | 2026-12-15 | Japan plans cap on fees claimed by furusato nōzei hometown tax donation websites | https://www.japantimes.co.jp/news/2026/12/15/japan/society/furusato-nzei-websites-fees-cut/
 - news | The Japan Times | 2026-12-15 | Japan revises skilled foreign worker programs to tackle labor shortages | https://www.japantimes.co.jp/news/2026/12/15/japan/skilled-workers-revisions/
+- news | The Japan Times | 2026-12-15 | Dollar briefly tops ¥162 in Tokyo | https://www.japantimes.co.jp/business/2026/12/15/economy/us-dollar-tops-162/
+- news | The Japan Times | 2026-12-15 | Appeal filed over Hokkaido reporter’s extended detention in Russia | https://www.japantimes.co.jp/news/2026/12/15/japan/hokkaido-reporter-russia-detention-appeal/
+- news | The Japan Times | 2026-12-15 | Japan to clarify environmental rules for data centers | https://www.japantimes.co.jp/news/2026/12/15/japan/environment-ministry-data-center-rules/
+- news | The Japan Times | 2026-12-15 | Crane games in Japan offering groceries and everyday items as prizes | https://www.japantimes.co.jp/news/2026/12/15/japan/crane-games-supermarket-prizes/

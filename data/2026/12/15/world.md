@@ -1,4 +1,4 @@
-# world — 2026-12-15 (Tokyo) — 220 items
+# world — 2026-12-15 (Tokyo) — 242 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-14 | Iran’s supreme leader rejects top clerical rank amid power consolidation | https://www.aljazeera.com/news/2026/12/14/irans-supreme-leader-rejects-top-clerical-rank-amid-power-consolidation?traffic_source=rss
@@ -75,6 +75,14 @@
 - news | Al Jazeera | 2026-12-15 | Rebuke over absences, clashes over Ukraine: Key takeaways from Day 1 of G20 | https://www.aljazeera.com/news/2026/12/15/rebuke-over-absences-clashes-over-ukraine-key-takeaways-from-day-1-of-g20?traffic_source=rss
 - news | Al Jazeera | 2026-12-15 | Photos: Deadly quake in China leaves thousands homeless in freezing cold | https://www.aljazeera.com/gallery/2026/12/15/photos-deadly-quake-in-china-leaves-thousands-homeless-in-freezing-cold?traffic_source=rss
 - news | Al Jazeera | 2026-12-15 | Photos: Rescue teams race to save trapped coal miners in West Bengal, India | https://www.aljazeera.com/gallery/2026/12/15/photos-rescue-teams-race-to-save-trapped-coal-miners-in-west-bengal-india?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Imane Khelif vs Elsa Hemat – boxing fight: Start time, venue, gender row | https://www.aljazeera.com/sports/2026/12/15/imane-khelif-vs-elsa-hemat-boxing-fight-start-time-venue-gender-row?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Palestine Action barrister appeals UK contempt of court charges | https://www.aljazeera.com/news/2026/12/15/palestine-action-barrister-appeals-uk-contempt-of-court-charges?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Palestine Weekly: Eisenkot takes office, but few changes on the ground | https://www.aljazeera.com/news/2026/12/15/palestine-weekly-eisenkot-takes-office-but-few-changes-on-the-ground?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | At least 50 miners trapped in an Indian coal mine 36 hours after blast | https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Netanyahu mobilises supporters against Israel’s new Eisenkot government | https://www.aljazeera.com/news/2026/12/15/netanyahu-mobilises-supporters-against-israels-new-eisenkot?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | India to buy $500bn of US goods under trade deal: How did they get here? | https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Trump hosts G20 summit with a few leaders ‘he doesn’t like’ | https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-hosts-g20-summit-with-a-few-leaders-he-doesnt?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Aden: Between the Houthi threat and political disputes | https://www.aljazeera.com/news-analysis/2026/12/15/aden-between-the-houthi-threat-and-political-disputes?traffic_source=rss
 - news | BBC Asia | 2026-12-15 | Japan crime boss sentenced to death for directing "Luffy" robberies while detained | https://www.bbc.co.uk/news/articles/cqx2xzx1lx9ro?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-15 | Beijing to Balmoral: Is UK entering a new era with China? | https://www.bbc.co.uk/news/articles/cje396zeqydeo?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-15 | What's at stake as Trump and Xi meet for the fourth time this year? | https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss
@@ -99,6 +107,13 @@
 - news | BBC World | 2026-12-15 | 'Some of them I do not like', Trump on G20 leaders | https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Ghana's controversial anti-LGBT bill heads to president for approval | https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Hope and anguish as Indian miners remain trapped since Sunday | https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-15 | Oklahoma town reels after police force quits following violent traffic stop | https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-15 | US star Dionne Warwick, 86, announces retirement from performing | https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-15 | Massive search operation after mine explosion in West Bengal | https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-15 | South Africa's poet laureate Wally Serote dies aged 82 | https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-15 | Venezuela pardons more than 1,000 people detained over political protests | https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-15 | South Africa's top court strikes down rape law in landmark ruling on consent | https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-15 | UK stance on Ukraine unchanged, Burnham says after Johnson criticism | https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-14 | How Germany's strict organ donation rules leave patients waiting | https://www.dw.com/en/how-germany-s-strict-organ-donation-rules-leave-patients-waiting/a-80210147?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-14 | India's young traders are betting on quick money, big risks | https://www.dw.com/en/india-s-young-traders-are-betting-on-quick-money-big-risks/a-80220044?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-14 | When dialogue takes courage: DW in Tanzania | https://www.dw.com/en/when-dialogue-takes-courage-dw-in-tanzania/a-80198269?maca=en-rss-en-world-4025-rdf
@@ -139,6 +154,7 @@
 - news | France 24 | 2026-12-15 | A technical incident disrupts FRANCE 24's broadcasts and digital platforms | https://www.france24.com/en/france/20261215-a-technical-incident-is-disrupting-france-24-broadcasts-and-digital-platforms
 - news | France 24 | 2026-12-15 | Live: G20 summit enters final day with AI and Trump-Xi talks in focus | https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus
 - news | France 24 | 2026-12-15 | Serbian explosives factory blast threatens Europe's tight TNT supply | https://www.france24.com/en/europe/20261215-serbian-explosives-plant-blast-threatens-already-tight-european-tnt-supply
+- news | France 24 | 2026-12-15 | Indonesia plagued by invisible toxic cocktail of microplastics | https://www.france24.com/en/tv-shows/focus/20261215-indonesia-plagued-by-invisible-toxic-cocktail-of-microplastics
 - news | NPR World | 2026-12-14 | Trump's Florida G20 summit begins Monday with some notable absences | https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit
 - news | NPR World | 2026-12-14 | Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry | https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry
 - news | NPR World | 2026-12-14 | Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94 | https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies
@@ -147,6 +163,8 @@
 - news | NPR World | 2026-12-15 | Former U.S. ambassador Michael McFaul on Russia's inclusion at the G20 summit | https://www.npr.org/2026/12/15/nx-s1-6078261/former-u-s-ambassador-michael-mcfaul-on-russias-inclusion-at-the-g20-summit
 - news | NPR World | 2026-12-15 | Explosions in explosives factory in Serbia kill 14, displace thousands | https://www.npr.org/2026/12/15/nx-s1-6078591/explosions-in-explosives-factory-in-serbia-kill-14-displace-thousands
 - news | NPR World | 2026-12-15 | Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores | https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store
+- news | NPR World | 2026-12-15 | Putin tells the G20 in a video address that Russia is open to peace with Ukraine | https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine
+- news | NPR World | 2026-12-15 | Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny | https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny
 - news | New York Times World | 2026-12-14 | Dozens of Miners Missing After Deadly Blast in India | https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html
 - news | New York Times World | 2026-12-14 | Vietnam’s leader courts Trump to try to head off steep tariffs. | https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs
 - news | New York Times World | 2026-12-14 | Vietnam’s leader courts Trump to try to head off steep tariffs. | https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html
@@ -214,6 +232,9 @@
 - news | The Guardian World | 2026-12-15 | Victorian Greens vow to be ‘people’s opposition’ as they celebrate eclipsing Labor at home of labour movement | https://www.theguardian.com/australia-news/2026/dec/15/victorian-greens-vow-to-be-peoples-opposition-as-they-celebrate-eclipsing-labor-at-home-of-labour-movement
 - news | The Guardian World | 2026-12-15 | Far-right leader to present his plans for Saxony-Anhalt – Europe live | https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates
 - news | The Guardian World | 2026-12-15 | Burnham defends his ‘firm line’ on Russia as Wallace joins in with Johnson’s attacks – UK politics live | https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates
+- news | The Guardian World | 2026-12-15 | ‘Wild west’: Australian health authorities issue warning after hospitalisations following IV ‘wellness’ infusions | https://www.theguardian.com/australia-news/2026/dec/15/australian-health-authorities-safety-warning-hospitalisations-iv-wellness-infusions
+- news | The Guardian World | 2026-12-15 | Google DeepMind chief urges No 10 to expand use of AI in UK defence | https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence
+- news | The Guardian World | 2026-12-15 | ‘Total embarrassment’: FCA ditches £9.1bn car finance compensation scheme | https://www.theguardian.com/business/2026/dec/15/uk-motor-finance-compensation-scheme-ditched-fca
 - official | UN News | 2026-12-14 | Escalating violence in Sudan’s Blue Nile displaces thousands | https://news.un.org/feed/view/en/story/2026/12/1168997
 - official | UN News | 2026-12-14 | El Niño threatens more than 2 million children in Burundi | https://news.un.org/feed/view/en/story/2026/12/1168996
 - official | UN News | 2026-12-14 | Serbia: UN official calls for investigation after deadly blast | https://news.un.org/feed/view/en/story/2026/12/1168995
@@ -221,3 +242,4 @@
 - official | UN News | 2026-12-14 | Syria finds two more suspected chemical bombs, watchdog tells Security Council | https://news.un.org/feed/view/en/story/2026/12/1169002
 - official | UN News | 2026-12-14 | World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship | https://news.un.org/feed/view/en/story/2026/12/1169001
 - official | UN News | 2026-12-14 | ‘Imperfect, yes. But indispensable’: Guterres reflects on a decade leading the UN | https://news.un.org/feed/view/en/story/2026/12/1169000
+- official | UN News | 2026-12-15 | Child homicide rates in Latin America and Caribbean triple global average | https://news.un.org/feed/view/en/story/2026/12/1169003
