@@ -1,9 +1,16 @@
-# media — 2026-12-16 (Tokyo) — 60 items
+# media — 2026-12-16 (Tokyo) — 103 items
 # kind | source | published | title | link
 
 - news | Adweek | 2026-12-15 | ISpot Launches AI Tool to Place TV Ads Based on Creative Tests | https://www.adweek.com/convergent-tv/ispot-launches-ai-tool-to-place-tv-ads-based-on-creative-tests/
+- news | Adweek | 2026-12-15 | The 6 Media Trends That Defined 2026 | https://www.adweek.com/media/media-trends-defined-2026/
 - news | Adweek | 2026-12-15 | Creator Marketing Firm Devotion Lands $6M From VMG as ARR Passes $15M | https://www.adweek.com/agencies/devotion-million-investment-vmg/
 - news | Adweek | 2026-12-15 | AMC Global Media to Manage Lionsgate FAST Channels Ad Sales Inventory | https://www.adweek.com/media/amc-global-media-to-manage-lionsgate-fast-channels-ad-sales-inventory/
+- news | Adweek | 2026-12-15 | OpenAI’s New Ads Turn a Single Day Into a Movie Trailer to Humanize ChatGPT | https://www.adweek.com/creativity/openais-new-ads-turn-a-single-day-into-a-movie-trailer-to-humanize-chatgpt/
+- news | Adweek | 2026-12-15 | 75% of Marketers Say AI Agents Will Reshape Shopping by 2028. Only 4% Have Built for It. | https://www.adweek.com/commerce/75-of-marketers-say-ai-agents-will-reshape-shopping-by-2028-only-4-have-built-for-it/
+- news | Adweek | 2026-12-15 | Glow Recipe Goes Wide With Ulta as Shoppers Demand Skincare Science | https://www.adweek.com/brand-marketing/glow-recipe-goes-wide-with-ulta-as-shoppers-demand-skincare-science/
+- news | Adweek | 2026-12-15 | Unilever Puts $5.6 Billion Global Media Account Up For Review | https://www.adweek.com/agencies/unilever-puts-56-billion-global-media-account-up-for-review/
+- news | Adweek | 2026-12-15 | How Whatnot, TikTok Shop, and QVC Are Turning Livestreams Into Sales | https://www.adweek.com/commerce/how-whatnot-tiktok-shop-and-qvc-are-turning-livestreams-into-sales/
+- news | Adweek | 2026-12-15 | Dollar General Brings Ads to Screens Near Its Stores | https://www.adweek.com/commerce/dollar-general-brings-ads-to-screens-near-its-stores/
 - news | Billboard | 2026-12-15 | Frankie Valli Moved to ICU After Recent Hospitalization: ‘His Medical Needs Require Intensive Care’ | https://www.billboard.com/music/music-news/frankie-valli-moved-to-icu-1236406781/
 - news | Billboard | 2026-12-15 | JC Chasez Pops Out For Surprise Performance of *NSYNC Holiday Classic on ‘The Voice’ Season 30 Finale: Watch | https://www.billboard.com/music/pop/jc-chasez-surprise-performance-nsync-voice-season-30-finale-1236406788/
 - news | Billboard | 2026-12-15 | Faouzia Explains How ‘Unethical’ Hit the Billboard Hot 100 | Up & Coming | https://www.billboard.com/video/faouzia-explains-how-unethical-hit-the-billboard-hot-100/
@@ -12,6 +19,16 @@
 - news | Billboard | 2026-12-15 | The Killers Guitarist Dave Keuning Shares Video of Masked Intruders Invading Home & Details Wife’s Serious Injuries, Says She’s ‘Deeply Traumatized’ | https://www.billboard.com/music/rock/killers-guitarist-keuning-video-masked-intruders-robbery-1236406794/
 - news | Billboard | 2026-12-15 | FKA Twigs, Roy Blair & SAILORR Earn Their First Hot 100 Hits Thanks to Don Toliver Collabs | https://www.billboard.com/music/chart-beat/don-toliver-fka-twigs-roy-blair-sailorr-first-hot-100-hits-1236406799/
 - news | Billboard | 2026-12-15 | Vydia Founder/CEO Roy LaManna Announces Exit | https://www.billboard.com/pro/vydia-founder-ceo-roy-lamanna-exit/
+- news | Billboard | 2026-12-15 | Alanis Morissette Lawsuit Called ‘Ironic’ as Ex-Tour Manager Says Singer Owned Drugs in Gucci Bag | https://www.billboard.com/pro/alanis-morissette-lawsuit-response-tour-manager/
+- news | Billboard | 2026-12-15 | Queen Latifah Returns to Host 2027 American Music Awards | https://www.billboard.com/music/awards/queen-latifah-host-2027-american-music-awards-1236407079/
+- news | Billboard | 2026-12-15 | Becoming Chxrry: Maybe We’re Next | Billboard x Maybelline | https://www.billboard.com/video/becoming-chxrry-maybe-were-next/
+- news | Billboard | 2026-12-15 | Dua Lipa Reveals the Only Things She Wanted When She Attended Her First Baseball Game This Year | https://www.billboard.com/music/music-news/dua-lipa-first-baseball-game-what-she-wanted-1236407111/
+- news | Billboard | 2026-12-15 | Artists’ Identities Are Becoming a Multibillion-Dollar AI Industry. So Who Gets to Profit? | https://www.billboard.com/pro/ai-artists-identities-big-business-where-does-money-go/
+- news | Billboard | 2026-12-15 | Sheryl Crow, Lyle Lovett, Chris Isaak to Make Opry Debuts As Grand Ole Opry & ‘Austin City Limits’ Team-Up | https://www.billboard.com/music/country/sheryl-crow-lyle-lovett-grand-ol-opry-debut-acl-partnership-1236407099/
+- news | Billboard | 2026-12-15 | How Sting Became CA7RIEL & Paco Amoroso’s Wellness Guru (Sort Of): ‘It’s Only a Conceptual Space’ | https://www.billboard.com/music/latin/sting-ca7riel-paco-guru-jesus-tuvo-mal-dia-grammy-interview-1236406859/
+- news | Billboard | 2026-12-15 | 10 Best Country Albums of 2026: Staff Picks | https://www.billboard.com/lists/best-country-albums-2026/
+- news | Billboard | 2026-12-15 | 2027 Oscar Shortlists Revealed for Best Original Song & Score: Full Lists | https://www.billboard.com/lists/2027-oscar-shortlist-best-original-song-score/
+- news | Billboard | 2026-12-15 | Gotye Doechii Lawsuit, Olivia Dean Settlement, Johnny Gill Ruling & More Top Music Law News | https://www.billboard.com/pro/legal-beat-doechii-gotye-olivia-dean-johnny-gill/
 - news | Deadline | 2026-12-15 | Autentic’s Rescue Of Gedeon Continues With 440Hz Music Catalog Deal | https://deadline.com/2026/12/autentic-gedeon-440hz-music-catalog-deal-1237250504/
 - news | Deadline | 2026-12-15 | Turkish Horror Franchise ‘Dabbe’ Returns After 12 Year Hiatus With Seventh Installment ‘Dabbe 7: El-Nazar’ | https://deadline.com/2026/12/dabbe-7-el-nazar-release-1237250515/
 - news | Deadline | 2026-12-15 | BBC Chair Says “We Should Talk To Public More About How We Spend Our Money” As Funding Debate Rages | https://deadline.com/2026/12/bbc-chair-on-licence-fee-netflix-tax-levy-future-funding-1237249524/
@@ -24,6 +41,19 @@
 - news | Deadline | 2026-12-15 | Keke Palmer Tapped To Host SAG-AFTRA’s Actor Awards Ceremony On Netflix | https://deadline.com/2026/12/keke-palmer-2027-actor-awards-host-1237250445/
 - news | Deadline | 2026-12-15 | Trump DOJ Says Triumphal Arch Needs To Be Built Or There Will Be “Dramatic Risks Of Harm And Death” | https://deadline.com/2026/12/trump-arch-doj-national-security-1237250577/
 - news | Deadline | 2026-12-15 | ‘Severance’ & ‘God Of War’ Actor Ólafur Darri Ólafsson Attached To Star In Satirical Comedy ‘Halo’d’ About Origins Of Hit Video Game | https://deadline.com/2026/12/olafur-darri-olafsson-cast-halod-video-game-origin-story-1237249460/
+- news | Deadline | 2026-12-15 | Safehouse Pictures’ Joby Harold & Tory Tunnell Sign With WME | https://deadline.com/2026/12/safehouse-pictures-joby-harold-tory-tunnell-sign-wme-1237250949/
+- news | Deadline | 2026-12-15 | ‘Wonka’s The Golden Ticket’ Producer Eureka Knows IP, But Now Wants To Create More Of Its Own | https://deadline.com/2026/12/wonkas-the-golden-ticket-eureka-interview-1237249268/
+- news | Deadline | 2026-12-15 | Taylor Swift, Guitarricadelafuente & Jesse Eisenberg Make Oscar Original Song Shortlist With Diane Warren (Twice); ‘Hoppers’ & ‘Primetime’ Snubbed | https://deadline.com/2026/12/taylor-swift-la-bola-negra-eisenberg-oscar-original-song-1237250964/
+- news | Deadline | 2026-12-15 | Johnny Depp Docuseries Set At Netflix | https://deadline.com/2026/12/johnny-depp-docuseries-netflix-1237251011/
+- news | Deadline | 2026-12-15 | Tom Burke And Jefferson Hall Join Zendaya In Alex Garland’s Next Film At A24 | https://deadline.com/2026/12/tom-burke-jefferson-hall-zendaya-alex-garland-a24-1237249935/
+- news | Deadline | 2026-12-15 | ‘Stillwater’ Casts Robert Bailey Jr., Jayson Warner Smith & Terrence Mann In Recurring Roles | https://deadline.com/2026/12/stillwater-cast-recurring-roles-1237250946/
+- news | Deadline | 2026-12-15 | ‘Million Dollar Nannies’ Renewed For Season 2 At Freeform & Hulu | https://deadline.com/2026/12/million-dollar-nannies-renewed-season-2-freeform-hulu-1237250953/
+- news | Deadline | 2026-12-15 | Queen Latifah Returns To Host 2027 American Music Awards | https://deadline.com/2026/12/queen-latifah-american-music-awards-host-2027-1237251015/
+- news | Deadline | 2026-12-15 | ‘Club Kid’: Read The Screenplay By Jordan Firstman About Growing Up When The Party Is Over | https://deadline.com/2026/12/club-kid-script-read-the-screenplay-jordan-firstman-1237250113/
+- news | Deadline | 2026-12-15 | ‘You Can See Everything’ Scores Spot On Oscar Documentary Shortlist, But Some Big Names Are Snubbed | https://deadline.com/2026/12/oscar-documentary-shortlists-2027-1237251067/
+- news | Deadline | 2026-12-15 | Oscars International Shortlist: Spain’s ‘La Bola Negra’ Is Still The One To Beat | https://deadline.com/2026/12/oscars-international-shortlist-la-bola-negra-all-of-a-sudden-1237251079/
+- news | Deadline | 2026-12-15 | Shawn Hatosy Joins Elisabeth Moss In ‘The Break-In’ Peacock Drama Series | https://deadline.com/2026/12/shawn-hatosy-cast-elisabeth-moss-the-break-peacock-1237251066/
+- news | Digiday | 2026-12-15 | Cisco, Canva and Copyleaks are among this year’s Digiday AI Awards winners | https://digiday.com/announcement/awards/cisco-canva-and-copyleaks-are-among-this-years-digiday-ai-awards-winners/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
 - news | Music Ally | 2026-12-15 | Patreon passes $13bn of payouts as CEO says it is ‘here to stay’ | https://musically.com/2026/12/15/patreon-passes-13bn-of-payouts-as-ceo-says-it-is-here-to-stay/
 - news | Music Ally | 2026-12-15 | The New York Times takes Popcast from podcast to concert series | https://musically.com/2026/12/15/the-new-york-times-takes-popcast-from-podcast-to-concert-series/
 - news | Music Ally | 2026-12-15 | Babymetal set for Fortnite concert with an exclusive remix | https://musically.com/2026/12/15/babymetal-set-for-fortnite-concert-with-an-exclusive-remix/
@@ -51,6 +81,8 @@
 - news | Nieman Lab | 2026-12-15 | An independent creator will host a primary presidential debate | https://www.niemanlab.org/2026/12/an-independent-creator-will-host-a-primary-presidential-debate/
 - news | Nieman Lab | 2026-12-15 | The attention economy will break | https://www.niemanlab.org/2026/12/the-attention-economy-will-break/
 - news | Podnews | 2026-12-15 | Podcast Review select the 10 Best Podcasts of 2026 | https://podnews.net/update/podcast-review-10-best-of-2026
+- news | The Ankler | 2026-12-15 | ☀️ HULU’s December Buying Spree; LIONGATE Gets Navarrette Pic | https://theankler.com/hulu-december-buying-spree/
+- news | The Ankler | 2026-12-15 | Rich People Want to Fund Hollywood’s New Free Agents | https://theankler.com/rich-people-want-to-fund-hollywoods-new-free-agents/
 - news | TheWrap | 2026-12-15 | Skydance Pushes Past Legacy Media Brands, YouTube Post-Merger in Nielsen Media Distributor Gauge | https://www.thewrap.com/media-platforms/tv/skydance-pushes-past-legacy-media-brands-nielsen-media-distributor-gauge/
 - news | TheWrap | 2026-12-15 | New York Times Strikes AI Content Licensing Deal With Google | https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/
 - news | TheWrap | 2026-12-15 | HBO’s ‘Harry Potter’ Bet: Can a $200 Million Series Overcome the J.K. Rowling Backlash? | Analysis | https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-series-success-odds-jk-rowling-transphobic-rhetoric-analysis/
@@ -61,3 +93,14 @@
 - news | TheWrap | 2026-12-15 | Seth Meyers Thinks Up New CBS Crime Drama After Trump Is Made Honorary FBI Agent: ‘The Dementalist’ | https://www.thewrap.com/creative-content/tv-shows/seth-meyers-trump-honorary-fbi-agent-reaction/
 - news | TheWrap | 2026-12-15 | ‘Harry Potter’ Stars Prove Their Lifelong Fandom of the Franchise Ahead of HBO Series Premiere | https://www.thewrap.com/creative-content/tv-shows/harry-potter-cast-hbo-dominic-mclaughlin-arabella-stanton-alastair-stout-tonight-show/
 - news | TheWrap | 2026-12-15 | Spectrum SportsNet Plans to Shut Down, Putting Lakers’ $200 Million Annual TV Deal in Jeopardy | https://www.thewrap.com/culture-lifestyle/sports/spectrum-sportsnet-lakers-tv-rights-deal-shutdown/
+- news | TheWrap | 2026-12-15 | Timothée Chalamet Shares Original ‘Dune’ Casting Tape With Zendaya Ahead of Part 3, 7 Years Later: ‘Time Flies’ | https://www.thewrap.com/creative-content/movies/timothee-chalamet-shares-dune-zendaya-casting-tape/
+- news | TheWrap | 2026-12-15 | ‘S.W.A.T. Exiles’ to Stay at Starz for Season 2 | https://www.thewrap.com/creative-content/tv-shows/swat-exiles-season-2-starz-sony-pictures-tv/
+- news | TheWrap | 2026-12-15 | Read Brad Bird’s Foreword to ‘Ray Gunn: The Complete Screenplay’ | Exclusive | https://www.thewrap.com/creative-content/movies/ray-gunn-the-complete-screenplay-brad-bird-foreword/
+- news | TheWrap | 2026-12-15 | Justin Timberlake Says Britney Spears’ Abortion Was a ‘Decision Between’ Them, Memoir ‘Misconstrued’ | https://www.thewrap.com/culture-lifestyle/culture/justin-timberlake-addresses-britney-spears-abortion-account-memoir/
+- news | TheWrap | 2026-12-15 | Boots Riley Rebuts Christopher Nolan’s Take on Politics in Movies: ‘Film Is Political Discourse, No Matter What a Director Says’ | https://www.thewrap.com/creative-content/movies/boots-riley-christopher-nolan-politics-in-film-debate/
+- news | TheWrap | 2026-12-15 | Oscar Shortlists 2027: ‘The Odyssey’ Leads All Contenders | https://www.thewrap.com/industry-news/awards/oscar-shortlists-2027-the-odyssey-la-bola-negra-dune-digger/
+- news | TheWrap | 2026-12-15 | Cameron Diaz’s ‘Bad Day’ Scores Strong Debut on Netflix With 23.5 Million Views | https://www.thewrap.com/media-platforms/tv/cameron-diaz-bad-day-netflix-debut-ratings/
+- news | TheWrap | 2026-12-15 | Johnny Depp Docuseries Lands at Netflix as Director Promises ‘Nothing’ Is ‘Off Limits’ | https://www.thewrap.com/creative-content/tv-shows/johnny-depp-netflix-docuseries/
+- news | TheWrap | 2026-12-15 | Rachel Maddow Celebrates ‘Lame Duck’ Trump ‘Dragging Down’ Billionaire Allies: ‘Things Are Not Going Great’ | https://www.thewrap.com/media-platforms/journalism/rachel-maddow-celebrates-lame-duck-trump-billionaires-ms-now/
+- news | TheWrap | 2026-12-15 | Haley Stevens Is Open to Joining Trump Administration: ‘Haven’t Said No’ | https://www.thewrap.com/culture-lifestyle/culture/haley-stevens-open-to-joining-trump-administration-michigan/
+- official | YouTube Blog | 2026-12-15 | The best of YouTube on TVs in 2026 | https://blog.youtube/news-and-events/best-youtube-on-tv-2026/

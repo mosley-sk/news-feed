@@ -1,7 +1,10 @@
-# biology — 2026-12-16 (Tokyo) — 14 items
+# biology — 2026-12-16 (Tokyo) — 37 items
 # kind | source | published | title | link
 
 - preprint | bioRxiv bioengineering | 2026-12-15 | Parylene coating as a versatile strategy for biocompatible 3D printed microfluidics | https://www.biorxiv.org/content/10.64898/2026.12.13.773692v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-15 | Platelet-rich fibrin promotes tendon matrix remodeling with enhanced lysyl oxidase activity and collagen maturation | https://www.biorxiv.org/content/10.64898/2026.12.09.772301v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-15 | FIRE Plotting Studio links experimental design and statistical results to inspectable scientific figures | https://www.biorxiv.org/content/10.64898/2026.12.11.773400v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-15 | Quantitative PCR detection of AsCas12a crRNA in cells and virus-like particles | https://www.biorxiv.org/content/10.64898/2026.12.12.773490v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-15 | Neural representations of cognition in Brocas area | https://www.biorxiv.org/content/10.64898/2026.12.07.772117v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-15 | Mighty Mouse: a pose foundation model for head-fixed mice that adapts without forgetting | https://www.biorxiv.org/content/10.64898/2026.12.09.772775v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-15 | Loss of Sigma-2 Receptor/TMEM97 Attenuates Cyclophosphamide-Induced Bladder Pain-Like Behavior in Female Mice | https://www.biorxiv.org/content/10.64898/2026.12.12.773409v1?rss=1
@@ -12,6 +15,26 @@
 - preprint | bioRxiv neuroscience | 2026-12-15 | Distributed and complementary dopamine signals during fear learning | https://www.biorxiv.org/content/10.64898/2026.12.13.773143v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-15 | Functional organization of RNA compartmentalization at the synapse | https://www.biorxiv.org/content/10.64898/2026.12.12.773597v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-15 | Temporal Organization of ERP Incongruency Effects Across Algebraic, Graphical, and Lexical Sequences | https://www.biorxiv.org/content/10.64898/2026.12.13.773737v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | Conditional effects of FlyWire topology on learning efficiency and graph routing in a mushroom body GraphSAGE benchmark | https://www.biorxiv.org/content/10.64898/2026.12.09.772337v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | The paroxysmal extreme pain disorder associated NaV1.7 variant F1462V enhances evoked but not spontaneous activity in human iPSC-derived sensory neurons | https://www.biorxiv.org/content/10.64898/2026.12.08.772214v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | Multisensory integration in thalamoamygdala pathway for fear representation shared between self and others | https://www.biorxiv.org/content/10.64898/2026.12.13.773727v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | From slides to atlas in minutes: adaptive slide scanning and damage-robust 3D brain registration | https://www.biorxiv.org/content/10.64898/2026.12.12.773439v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | Vascular Leakage Contributes to Secondary Cone Degeneration in a Mouse Model of Retinitis Pigmentosa | https://www.biorxiv.org/content/10.64898/2026.12.10.773128v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | Spatially-resolved multimodal profiling of entorhinal cortex layer IIa neurons in health and early amyloidosis | https://www.biorxiv.org/content/10.64898/2026.12.11.772890v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | A resting-state repertoire for diverse cortical task responses | https://www.biorxiv.org/content/10.64898/2026.12.13.773642v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | Post-encoding hippocampal-targeted transcranial temporal interference stimulation alleviates forgetting of object-location associations | https://www.biorxiv.org/content/10.64898/2026.12.09.767731v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | RISE: fine-grained mapping of regional functional identity in individual human brains | https://www.biorxiv.org/content/10.64898/2026.12.12.773484v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | LUMINAS: An accessible spatial proteomics framework for interrogating the nervous system in development and disease | https://www.biorxiv.org/content/10.64898/2026.12.10.773089v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | Empathic pain elicits brain-body state matching in mice | https://www.biorxiv.org/content/10.64898/2026.12.11.773035v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | Repeated winning experiences of C57BL/6J mice lead to variable outcomes in competition with ICR mice | https://www.biorxiv.org/content/10.64898/2026.12.12.773572v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | NeuroSeq: A Functional Network Method for Analyzing Sets of Neural Spike Trains | https://www.biorxiv.org/content/10.64898/2026.12.13.773529v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | Does alpha frequency support temporal parsing in visual perception? | https://www.biorxiv.org/content/10.64898/2026.12.13.773660v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | A laminar spatially heterogeneous whole-brain model captures resting-state EEG and fMRI | https://www.biorxiv.org/content/10.64898/2026.12.13.773649v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | Counterintuitively Enhanced Masking Performance in Adults Born Preterm | https://www.biorxiv.org/content/10.64898/2026.12.08.772225v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | Breaking the frame-rate limit of calcium imaging | https://www.biorxiv.org/content/10.64898/2026.12.12.773576v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | An electrophysiological atlas of the mouse brain | https://www.biorxiv.org/content/10.64898/2026.12.12.773144v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | Spatially organized striatal dopamine distinguishes self-generated from external errors | https://www.biorxiv.org/content/10.64898/2026.12.13.773658v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | Mobile EEG is not better left alone | https://www.biorxiv.org/content/10.64898/2026.12.11.773434v1?rss=1
 - journal | eLife | 2026-12-15 | Inhibiting the interaction between the mitochondrial receptor Tom70 and SARS-CoV-2 Orf9b with small molecules | https://elifesciences.org/articles/111841
 - journal | eLife | 2026-12-15 | Increased layer 5 Martinotti cell excitation reduces pyramidal cell population plasticity and improves learned motor execution | https://elifesciences.org/articles/109286
 - journal | eLife | 2026-12-15 | Reproductive experience promotes permanent body growth independently of growth hormone | https://elifesciences.org/articles/111456

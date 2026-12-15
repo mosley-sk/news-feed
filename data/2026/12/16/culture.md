@@ -1,4 +1,4 @@
-# culture — 2026-12-16 (Tokyo) — 44 items
+# culture — 2026-12-16 (Tokyo) — 78 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-15 | How much 4DX is too much? We watched The Odyssey in 4DX to find out. | https://mashable.com/entertainment/the-odyssey-4dx
@@ -29,6 +29,20 @@
 - news | Mashable | 2026-12-15 | The best last-minute home improvement deals on Amazon: Shop cordless tools, power stations, and more | https://mashable.com/life/best-last-minute-christmas-home-improvement-deals-2026
 - news | Mashable | 2026-12-15 | iOS 27.3 is here. Apple says it makes Siri AI more useful. | https://mashable.com/tech/apple-ios-27-3-siri
 - news | Mashable | 2026-12-15 | Amazon has dropped banging audio deals before Christmas: Score last-minute savings on Bose, Apple, and Sony | https://mashable.com/tech/best-last-minute-christmas-audio-deals-2026
+- news | Mashable | 2026-12-15 | PSA: What Marvel fans need to know before Avengers: Doomsday | https://mashable.com/entertainment/avengers-doomsday-spoilers-psa
+- news | Mashable | 2026-12-15 | The Port Gellhorn yard sale in GTA 6 has a secret pink tax and Red Dead Redemption Easter egg | https://mashable.com/entertainment/gta-6-port-gellhorn-yard-sale
+- news | Mashable | 2026-12-15 | Heytea and POP MART just launched a SKULLPANDA collab with plush magnets: How to buy | https://mashable.com/life/heytea-pop-mart-skullpanda-collab-how-to-buy
+- news | Mashable | 2026-12-15 | GTA 6 Ultimate Edition clothes keep getting removed by a popular Xbox feature | https://mashable.com/entertainment/gta-grand-theft-auto-6-xbox-quick-resume-ultimate-edition-bug
+- news | Mashable | 2026-12-15 | Did Pope Leo just condemn situationships? | https://mashable.com/life/pope-leo-xiv-situationship-x-post
+- news | Mashable | 2026-12-15 | The Siri AI (beta) is finally available on Apple HomePod mini 2 speakers | https://mashable.com/tech/how-to-update-siri-ai-apple-homepod-mini-2
+- news | Mashable | 2026-12-15 | X hides view counts from your timeline | https://mashable.com/tech/x-hides-view-counts-from-timeline
+- news | Mashable | 2026-12-15 | The most unique gifts for less than $50 | https://mashable.com/gifts/best-gifts-under-50-dollars
+- news | Mashable | 2026-12-15 | Disney+ is turning to TikTok creators to help promote Avengers: Doomsday | https://mashable.com/life/disney-plus-tiktok-avengers-doomsday
+- news | Mashable | 2026-12-15 | Find a gift that kids will actually like | https://mashable.com/gifts/best-gifts-for-kids
+- news | Mashable | 2026-12-15 | The best gifts for pets (and their parents): 35+ ideas that the internet and Mashable reporters stand by | https://mashable.com/gifts/best-gifts-for-pet-owners
+- news | Mashable | 2026-12-15 | Unique gift ideas for men who say they have everything | https://mashable.com/gifts/unique-gifts-for-men
+- news | Mashable | 2026-12-15 | Best gifts for digital creators | https://mashable.com/tech/gifts-for-creators
+- news | Mashable | 2026-12-15 | Teen girl gift ideas that are actually unique | https://mashable.com/gifts/best-gifts-for-teenage-girls
 - news | Polygon | 2026-12-15 | The Game Awards’ Biggest Reveal Makes Its Original Trilogy Under $10 | https://www.polygon.com/ace-attorney-trilogy-next-chapter/
 - news | Polygon | 2026-12-15 | ‘Not Revisiting Nostalgia’: Star Wars: Starfighter Director Officially Sets the Tone for a New Era | https://www.polygon.com/star-wars-starfighter-director-slams-nostalgia/
 - news | Polygon | 2026-12-15 | 10 Incredible Fantasy TV Shows That Are 10/10 Masterpieces | https://www.polygon.com/10-incredible-fantasy-tv-shows-that-are-masterpieces/
@@ -39,9 +53,29 @@
 - news | Polygon | 2026-12-15 | Narnia: The Magician’s Nephew Officially Gets New Trailer as Fans Debate Meryl Streep’s Aslan Performance | https://www.polygon.com/chronicles-of-narnia-the-magicians-nephew-new-trailer-meryl-streep-aslan/
 - news | Polygon | 2026-12-15 | Everything We Know About The Witcher 4 | https://www.polygon.com/the-witcher-4-everything-we-know-geralt-ciri-story-where-when/
 - news | Polygon | 2026-12-15 | Hulu's Action Thriller Series Is So Good, Even Its Weakest Episode Is a Masterpiece | https://www.polygon.com/buffy-the-vampire-slayer-seeing-red-tara-death/
+- news | Polygon | 2026-12-15 | MTG's Leaked Dragon-Themed Secret Lair Release Is Officially Missing a Major Feature | https://www.polygon.com/magic-mtg-commander-update-land-denial-ban-brackets/
+- news | Polygon | 2026-12-15 | How to solve the 'Strength of the Sea' chime puzzle in Hollow Knight Silksong | https://www.polygon.com/hollow-knight-silksong-strength-of-the-sea-chime-puzzle-solution/
+- news | Polygon | 2026-12-15 | Marvel Boss Officially Opens the Door for James Gunn’s MCU Return | https://www.polygon.com/marvel-james-gunn-reunion-dc-exit/
+- news | Polygon | 2026-12-15 | How to use the Knight's Sword in Path of Exile 2 | https://www.polygon.com/path-of-exile-poe-2-knights-sword-how-to-use-location-reward/
+- news | Polygon | 2026-12-15 | Halo Is Officially Getting a Movie, but Not in the Way We Expected | https://www.polygon.com/halo-bungie-origin-movie-satirical-comedy/
+- news | Polygon | 2026-12-15 | Director of Marvel’s Next Cosmic Adventure Teases an X-Men Connection | https://www.polygon.com/marvel-nova-movie-potential-x-men-charcters/
+- news | Polygon | 2026-12-15 | Spider-Verse Officially Gets New Release Ahead of 2027 Film | https://www.polygon.com/spider-verse-comic-series-2027-marvel/
+- news | Polygon | 2026-12-15 | Robert Downey Jr.’s 157-Minute Crime Thriller Deserves a Second Chance | https://www.polygon.com/robert-downey-jr-zodiac-best-crime-thriller/
+- news | Polygon | 2026-12-15 | Baldur’s Gate 3 Star Has a Clear Message for Fans Concerned About the Upcoming HBO Series | https://www.polygon.com/neil-newbon-astarion-baldurs-gate-3-updates/
+- news | Polygon | 2026-12-15 | Where to find the Goddess of Justice in Path of Exile 2 | https://www.polygon.com/path-of-exile-2-poe-2-goddess-of-justice-location-chapel-key-how-to-use/
 - news | Rolling Stone | 2026-12-15 | ‘The Sopranos’ Gets a 4K Blu-ray Release Just in Time for the Holidays | https://www.rollingstone.com/product-recommendations/lifestyle/the-sopranos-4k-blu-ray-buy-online-1235675905/
 - news | Rolling Stone | 2026-12-15 | Billionaire Amy Griffin Said Psychedelics Brought Back Abuse Memories. What Really Happened? | https://www.rollingstone.com/culture/culture-features/amy-griffin-the-tell-new-york-times-1235673469/
 - news | Rolling Stone | 2026-12-15 | Cover Songs and a New ‘Tangled Up in Blue’: 10 Best Moments From Bob Dylan’s 2026 Tour | https://www.rollingstone.com/music/music-features/bob-dylan-2026-tour-best-moments-1235675670/
 - news | Rolling Stone | 2026-12-15 | The Best Extremely Online Songs of 2026 | https://www.rollingstone.com/music/music-lists/best-viral-songs-2026-1235671804/
 - news | Rolling Stone | 2026-12-15 | Rod Stewart to Headline Songs of Freedom Benefit Concert for Ukraine | https://www.rollingstone.com/music/music-news/rod-stewart-the-darkness-ukraine-benefit-songs-of-freedom-1235676252/
 - news | Rolling Stone | 2026-12-15 | Tinashe: ‘I Took a Risk and It Paid Off’ | https://www.rollingstone.com/music/music-features/tinashe-popstar-melatonin-grammy-nominations-1235674188/
+- news | Rolling Stone | 2026-12-15 | Here’s How DIRECTV Can Solve Streaming for the Whole Family This Holiday | https://www.rollingstone.com/product-recommendations/streaming/best-tv-streaming-plan-for-families-kids-directv-1235673413/
+- news | Rolling Stone | 2026-12-15 | Carly Rae Jepsen to Perform at ‘Dick Clark’s New Year’s Rockin’ Eve’ | https://www.rollingstone.com/music/music-news/carly-rae-jepsen-new-years-rockin-eve-2027-1235674625/
+- news | Rolling Stone | 2026-12-15 | Trump Holding G20 at His Resort Is an Ethical Nightmare. No One Cares | https://www.rollingstone.com/politics/politics-features/trump-g20-doral-ethical-nightmare-1235676294/
+- news | Rolling Stone | 2026-12-15 | Last-Minute Christmas Gifts for Kids, Because Another Boring Toy Won’t Cut It | https://www.rollingstone.com/product-recommendations/gift-guide/best-trending-christmas-gifts-for-kids-buy-online-1235652513/
+- news | Rolling Stone | 2026-12-15 | Billy Joel Returns to the Stage to Perform Classics in Rare Performance | https://www.rollingstone.com/music/music-news/billy-joel-rare-performance-florida-atlantic-university-1235676328/
+- news | Rolling Stone | 2026-12-15 | Goose Enter the Dream Machine With New Covers of Metallica and Daft Punk at Goosemas | https://www.rollingstone.com/music/music-news/goose-cover-metallica-daft-punk-goosemas-2026-1235676355/
+- news | Rolling Stone | 2026-12-15 | Did Donald Trump Write This Justice Department Filing? | https://www.rollingstone.com/politics/politics-news/doj-triumphal-arch-filing-trump-truth-social-1235676284/
+- news | Rolling Stone | 2026-12-15 | The 30 Best Travel Gifts, According to An Editor Who Traveled More Than 100 Days This Year | https://www.rollingstone.com/product-recommendations/lifestyle/best-gifts-for-travelers-2026-top-travel-products-accessories-1235670637/
+- news | Rolling Stone | 2026-12-15 | Immigration Agent Charged With Murder in Killing of Alex Pretti | https://www.rollingstone.com/politics/politics-news/border-patrol-agent-charged-murder-alex-pretti-killing-1235676592/
+- news | Rolling Stone | 2026-12-15 | Queen Latifah Will Return to Host the 2027 American Music Awards | https://www.rollingstone.com/music/music-news/queen-latifah-host-2027-american-music-awards-1235676615/

@@ -1,6 +1,7 @@
-# rights — 2026-12-16 (Tokyo) — 7 items
+# rights — 2026-12-16 (Tokyo) — 8 items
 # kind | source | published | title | link
 
+- blog | Amnesty Security Lab | 2026-12-15 | Spyware victims present demands at the European Parliament | https://securitylab.amnesty.org/latest/2026/12/spyware-victims-present-demands-at-the-european-parliament/
 - blog | EPIC | 2026-12-14 | EPIC, Just Futures Law, and EFF file Amicus Brief in M.O. et al. v. Helland, Urging the DC District Court to Vacate ICE’s GPS Monitoring Rule | https://epic.org/epic-just-futures-law-and-eff-file-amicus-brief-in-m-o-et-al-v-helland-urging-the-dc-district-court-to-vacate-ices-gps-monitoring-rule/
 - blog | European Digital Rights | 2026-12-15 | A risky bet on “AI”: Why CADA won’t deliver digital sovereignty, and what will | https://edri.org/our-work/a-risky-bet-on-ai-why-cada-wont-deliver-digital-sovereignty-and-what-will/
 - news | ProPublica | 2026-12-15 | This Telecom Giant Charges Some Alaska Schools $80,000 or More Per Student for Internet | https://www.propublica.org/article/alaska-schools-internet-gci

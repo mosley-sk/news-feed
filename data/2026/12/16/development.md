@@ -1,10 +1,33 @@
-# development — 2026-12-16 (Tokyo) — 7 items
+# development — 2026-12-16 (Tokyo) — 30 items
 # kind | source | published | title | link
 
+- blog | GitHub Blog | 2026-12-15 | How GitHub Copilot Fusion can save energy on coding agent tasks | https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/
 - official | GitHub Changelog | 2026-12-15 | Trigger Dependabot version updates with the REST API | https://blog.github.com/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga/
+- official | GitHub Changelog | 2026-12-15 | GitHub Copilot now supports computer use in cloud sessions | https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/
+- official | GitHub Changelog | 2026-12-15 | Pull request artifacts are now in public preview | https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/
+- official | GitHub Changelog | 2026-12-15 | Agent Merge in the cloud adds review fixes and easier rollout | https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/
+- official | GitHub Changelog | 2026-12-15 | Copilot Automations: easier sharing and new tools | https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/
+- official | GitHub Changelog | 2026-12-15 | Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount | https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/
+- official | GitHub Changelog | 2026-12-15 | GitHub Noodles is in technical preview | https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/
+- official | GitHub Changelog | 2026-12-15 | New ways to build and test with Copilot in the cloud | https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/
 - news | InfoQ | 2026-12-15 | AWS Previews Aurora PostgreSQL Integration with S3 Tables | https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+- blog | JetBrains | 2026-12-15 | Redefining the IDE: Intelligence, Delivered Everywhere | https://blog.jetbrains.com/blog/2026/12/15/redefining-the-ide-intelligence-delivered-everywhere/
+- blog | JetBrains | 2026-12-15 | Go Performance Optimization: A Complete Developer Guide | https://blog.jetbrains.com/go/2026/12/15/go-performance-optimization/
+- blog | JetBrains | 2026-12-15 | How Kotlin developers are using AI today | https://blog.jetbrains.com/kotlin/2026/12/how-kotlin-developers-are-using-ai-today/
+- blog | Python Insider | 2026-12-15 | Python 3.16.0 alpha 3 is now available | https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available/
 - news | The New Stack | 2026-12-15 | Why Wispr taught its AI the difference between “Carrie” and “carry” | https://thenewstack.io/wispr-canto-speech-recognition/
 - news | The New Stack | 2026-12-15 | Your company automated file transfers, so why are you still bothering someone on vacation? | https://thenewstack.io/ai-file-transfer-troubleshooting/
 - news | The New Stack | 2026-12-15 | “It’s never just SAP”: what SAP’s own executives really think about AI agent context | https://thenewstack.io/sap-agents-business-context/
 - news | The New Stack | 2026-12-15 | AI coding agents keep hammering live APIs; LocalStack has a local fix | https://thenewstack.io/localstack-saas-application-emulators/
 - news | The New Stack | 2026-12-15 | 200X lower write delays: Why tiket.com replaced Postgres with ScyllaDB | https://thenewstack.io/tiket-postgres-scylladb-migration/
+- news | The New Stack | 2026-12-15 | How much are you paying your agents to relearn your logs? | https://thenewstack.io/agent-log-template-mining/
+- news | The New Stack | 2026-12-15 | Fewer bugs per change, more incidents: the math of agentic development | https://thenewstack.io/agentic-development-incident-math/
+- news | The New Stack | 2026-12-15 | “The age of outcome engineering”: Cognition gives Devin Bots KPIs and budgets | https://thenewstack.io/cognition-devin-outcomes-budgets/
+- news | The New Stack | 2026-12-15 | Ops agents have arrived. The operating model hasn’t. | https://thenewstack.io/multicloud-ai-ops-agents/
+- news | The New Stack | 2026-12-15 | Nvidia’s new Nemotron decision model gives AI agents two modes to choose from | https://thenewstack.io/nvidia-nemotron-decision-model/
+- news | The New Stack | 2026-12-15 | Why Checkmarx says the most severe vulnerability may not be the first to fix | https://thenewstack.io/checkmarx-ai-vulnerability-prioritization/
+- news | The New Stack | 2026-12-15 | The stitched-together AI search pilot is dead. Here’s what comes next. | https://thenewstack.io/elasticsearch-hybrid-vector-search/
+- news | The New Stack | 2026-12-15 | Why open AI matters | https://thenewstack.io/why-open-ai-matters/
+- news | The New Stack | 2026-12-15 | Factory’s mobile app has no human owner — a fleet of AI agents runs it instead | https://thenewstack.io/factory-workstreams-coding-agents/
+- news | The New Stack | 2026-12-15 | Groundcover wants to make debugging production issues a multiplayer experience | https://thenewstack.io/groundcover-ai-agents-observability/
+- news | The New Stack | 2026-12-15 | GitHub cooks up Noodles, a shared workspace for developers and their coding agents | https://thenewstack.io/github-noodles-coding-agents/

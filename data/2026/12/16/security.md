@@ -1,13 +1,20 @@
-# security — 2026-12-16 (Tokyo) — 16 items
+# security — 2026-12-16 (Tokyo) — 28 items
 # kind | source | published | title | link
 
 - news | BleepingComputer | 2026-12-15 | Microsoft warns of freezes, performance issues on PCs without TPM | https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/
 - news | BleepingComputer | 2026-12-15 | Woolworths reports $180 million sales loss after cyberattacks | https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/
 - news | BleepingComputer | 2026-12-15 | Cloud security: Credentials can be rotated, but trust can't | https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/
+- news | BleepingComputer | 2026-12-15 | Trend Micro discloses data breach after NemesIIS attacks | https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/
+- news | BleepingComputer | 2026-12-15 | Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks | https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/
+- news | BleepingComputer | 2026-12-15 | AI-powered attack hijacked DEUTZ SerDia updates to push infostealer | https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/
 - official | CERT/CC | 2026-12-15 | VU#368168: Multiple versions of SmartOS contain an OS command injection vulnerability | https://kb.cert.org/vuls/id/368168
+- official | CERT/CC | 2026-12-15 | VU#690630: Multiple vulnerabilities identified in SmartOS versions that impact ADTRAN and SmartRG routers | https://kb.cert.org/vuls/id/690630
+- official | CERT/CC | 2026-12-15 | VU#171529: MediaTek WiFi AP driver heap buffer overflow in 802.11 fragment reassembly | https://kb.cert.org/vuls/id/171529
+- news | Dark Reading | 2026-12-15 | Self-Spreading NemesIIS Worm Targeting Vulnerable Servers | https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers
 - blog | Malwarebytes | 2026-12-15 | EVE Online breach exposes players’ real names | https://www.malwarebytes.com/blog/privacy/2026/12/eve-online-breach-exposes-players-real-names
 - blog | Malwarebytes | 2026-12-15 | Apple fixes flaw that could expose passwords as you type | https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-flaw-that-could-expose-passwords-as-you-type
 - blog | Malwarebytes | 2026-12-15 | Out There: See what a scammer can do with your exposed information | https://www.malwarebytes.com/blog/product/2026/12/out-there-see-what-a-scammer-can-do-with-your-exposed-information
+- blog | Malwarebytes | 2026-12-15 | Why you shouldn’t leave kids alone with AI chatbots | https://www.malwarebytes.com/blog/ai/2026/12/why-you-shouldnt-leave-kids-alone-with-ai-chatbots
 - institute | SANS Internet Storm Center | 2026-12-15 | Apple Patches December 2026, (Tue, Dec 15th) | https://isc.sans.edu/diary/rss/33626
 - news | SecurityWeek | 2026-12-15 | Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested | https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/
 - news | SecurityWeek | 2026-12-15 | US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days | https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/
@@ -16,4 +23,9 @@
 - news | SecurityWeek | 2026-12-15 | Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations | https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/
 - news | SecurityWeek | 2026-12-15 | EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks | https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/
 - news | SecurityWeek | 2026-12-15 | Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores | https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/
+- news | SecurityWeek | 2026-12-15 | Aurascape Raises $55 Million in Series B Funding | https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/
+- news | SecurityWeek | 2026-12-15 | Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round | https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/
 - news | The Record | 2026-12-15 | Ukraine busts call center networks that used deepfakes, dating scams to steal money | https://therecord.media/ukraine-sbu-operation-against-scam-centers
+- news | The Record | 2026-12-15 | Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions | https://therecord.media/radnet-radiology-company-reports-cyberattacks
+- news | The Record | 2026-12-15 | MetLife confirms cyberattack that exposed data on employee benefits portals | https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals
+- news | The Record | 2026-12-15 | Chinese national charged for providing internet services to Myanmar scam compounds | https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services

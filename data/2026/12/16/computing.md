@@ -1,13 +1,29 @@
-# computing — 2026-12-16 (Tokyo) — 28 items
+# computing — 2026-12-16 (Tokyo) — 48 items
 # kind | source | published | title | link
 
 - news | INTERNET Watch | 2026-12-15 | トレンドマイクロ、「.NET Framework」の脆弱性「NemesIIS」を悪用した攻撃でパートナーポータルの情報一部漏えいを発表 | https://internet.watch.impress.co.jp/docs/news/2165089.html
 - news | MacRumors | 2026-12-15 | Apple Begins Shipping Mac Minis Assembled in Texas | https://www.macrumors.com/2026/12/15/apple-begins-shipping-mac-minis-assembled-in-texas/
 - news | MacRumors | 2026-12-15 | Apple TV and Apple Arcade Now Bundled With iCloud+ in More Countries | https://www.macrumors.com/2026/12/15/apple-tv-arcade-bundled-with-icloud-more-countries/
 - news | MacRumors | 2026-12-15 | Hackintosh Returns? macOS 27 Can Seemingly Run on a Lenovo Laptop | https://www.macrumors.com/2026/12/15/hackintosh-returns/
+- news | MacRumors | 2026-12-15 | iPhone 20 Rumored to Feature Virtually No Design Changes | https://www.macrumors.com/2026/12/15/iphone-20-rumored-to-feature-no-design-changes/
 - news | MacRumors | 2026-12-15 | Apple Arcade Launches in Hong Kong, But Only With iCloud+ | https://www.macrumors.com/2026/12/15/apple-arcade-launches-in-hong-kong/
 - news | MacRumors | 2026-12-15 | Apple Could Ditch Physical SIM to Offer More iPhone 20 Pro Designs | https://www.macrumors.com/2026/12/15/apple-could-ditch-physical-sim-on-iphone-20-pro/
 - news | MacRumors | 2026-12-15 | MacBook Neo Gets Up to $80 Off on Amazon With Christmas Delivery | https://www.macrumors.com/2026/12/15/macbook-neo-80-off/
+- news | MacRumors | 2026-12-15 | iPhone 20 Pro Could Feature Titanium Camera Plateau | https://www.macrumors.com/2026/12/15/iphone-20-pro-titanium-camera-plateau/
+- news | MacRumors | 2026-12-15 | Apple Watch Ultra 3 Drops to Record Low $549 at Best Buy | https://www.macrumors.com/2026/12/15/apple-watch-ultra-3-549/
+- news | MacRumors | 2026-12-15 | Apple Promotes Creator Studio With New Final Cut Pro and Logic Pro Tutorial Videos | https://www.macrumors.com/2026/12/15/apple-creator-studio-tutorial-videos/
+- news | MacRumors | 2026-12-15 | Apple Already Testing 20th-Anniversary iPhone With Ceramic Parts | https://www.macrumors.com/2026/12/15/apple-testing-anniversary-iphone-with-ceramic/
+- news | MacRumors | 2026-12-15 | Apple Seeds First watchOS 27.4, tvOS 27.4 and visionOS 27.4 Betas | https://www.macrumors.com/2026/12/15/apple-seeds-watchos-27-4-beta-1/
+- news | MacRumors | 2026-12-15 | First iOS 27.4 Beta Now Available | https://www.macrumors.com/2026/12/15/first-ios-27-4-beta-now-available/
+- news | MacRumors | 2026-12-15 | Apple Releases First macOS Golden Gate 27.4 Beta | https://www.macrumors.com/2026/12/15/apple-first-macos-golden-gate-27-4-beta/
+- news | MacRumors | 2026-12-15 | iOS 27.4 Beta Adds Image Search to Safari | https://www.macrumors.com/2026/12/15/ios-27-4-safari-image-search/
+- news | MacRumors | 2026-12-15 | Apple Music and App Store May Get Conversational AI Search | https://www.macrumors.com/2026/12/15/apple-music-app-store-conversational-ai-search/
+- news | MacRumors | 2026-12-15 | Apple Watch 'Ring in the New Year' Challenge Starts January 1 | https://www.macrumors.com/2026/12/15/apple-watch-new-year-2027-challenge/
+- news | PC Watch | 2026-12-15 | 【本日みつけたお買い得品】5万2千円引きで9万円切り！Dellの15.6型ノートPCがAmazonで安い | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165112.html
+- news | PC Watch | 2026-12-15 | 【本日みつけたお買い得品】1万6千円台で240Hz！アイオーデータの24.5型モニターが1,800円引き | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165114.html
+- news | PC Watch | 2026-12-15 | 【本日みつけたお買い得品】山でも改札でも使えるGarminの頑丈スマートウォッチが1万888円引き！ | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165106.html
+- news | PC Watch | 2026-12-15 | 【本日みつけたお買い得品】バッファローのスティック型SSDが1,280円引き。Amazonセール | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165113.html
+- news | PC Watch | 2026-12-15 | 【本日みつけたお買い得品】3,696円引き！左手デバイス「TourBox NEO」がAmazonでセール | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165105.html
 - blog | The Eclectic Light Company | 2026-12-15 | Portraits of trees: Vincent van Gogh | https://eclecticlight.co/2026/12/15/portraits-of-trees-vincent-van-gogh/
 - news | Tom's Hardware | 2026-12-15 | 14-year-old OCZ Vertex 3 SSD still reports 100% health after 33.3TB of data written | https://www.tomshardware.com/pc-components/ssds/14-year-old-ocz-vertex-3-ssd-still-reports-100-percent-health-after-33-3tb-of-data-written-25nm-mlc-flash-has-used-less-than-5-percent-of-its-rated-endurance
 - news | Tom's Hardware | 2026-12-15 | Indiana school district closes for two days after cyberattack knocks out heating and Wi-Fi | https://www.tomshardware.com/tech-industry/cyber-security/indiana-school-district-closes-for-two-days-after-cyberattack-knocks-out-heating-and-wi-fi-and-another-school-followed-shortly-after
@@ -24,6 +40,10 @@
 - news | Tom's Hardware | 2026-12-15 | Epic Games COO blasted after claiming AI could build a GTA VI-scale game in ‘a few months’ | https://www.tomshardware.com/tech-industry/artificial-intelligence/epic-games-coo-blasted-after-claiming-ai-could-build-a-gta-vi-scale-game-in-a-few-months-says-he-plans-to-hone-the-fun-of-award-winning-game-using-ai-agents-and-hardware
 - news | Tom's Hardware | 2026-12-15 | Nvidia posts ‘en-VID-ee-uh’ pronunciation lesson after brutal grillings on Capitol Hill | https://www.tomshardware.com/tech-industry/big-tech/nvidia-decides-that-now-is-a-good-time-to-teach-us-how-to-pronounce-its-name-then-doubles-down-with-something-even-worse
 - news | Tom's Hardware | 2026-12-15 | Hobbyist cracks predicting Russian Cold War-era Doomsday Radio using AI — LLMs absorbed 3,759 logged messages, and 1986 Soviet manual, but message meanings remain obscured | https://www.tomshardware.com/tech-industry/artificial-intelligence/hobbyist-cracks-predicting-russian-cold-war-era-doomsday-radio-using-ai-llms-absorbed-3-759-logged-messages-and-1986-soviet-manual-but-message-meanings-remain-obscured
+- news | Tom's Hardware | 2026-12-15 | US nuclear weapons lab is using China-made Bambu Lab 3D printers ahead of Pentagon ban | https://www.tomshardware.com/3d-printing/us-nuclear-weapons-lab-is-using-china-made-bambu-lab-3d-printers-ahead-of-pentagon-ban-raises-questions-about-3d-printer-maker-bambu-lab-at-los-alamos-ahead-of-pentagon-ban-dod-also-sought-75-chinese-3d-printers-in-september
+- news | Tom's Hardware | 2026-12-15 | Baseus Spacemate RD1 Plus 14-port USB-C dock review: Sleek design with dual HDMI ports, GbE, and a 1.5-inch status screen | https://www.tomshardware.com/peripherals/docking-stations-hubs/baseus-spacemate-rd1-plus-14-port-usb-c-dock-review
+- news | Tom's Hardware | 2026-12-15 | AI agents at Anthropic now outnumber employees 8 to 1 | https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages
+- news | Tom's Hardware | 2026-12-15 | Superheat touts prototype AI server that creates home hot water by generating inference tokens with two RTX 4090s | https://www.tomshardware.com/tech-industry/artificial-intelligence/superheat-touts-prototype-ai-server-that-creates-home-hot-water-by-generating-inference-tokens-with-two-rtx-4090s-subscribers-pay-usd799-monthly-fee-offset-by-selling-tokens-through-companys-software-platform
 - news | gHacks | 2026-12-15 | Google Launches the Free Gemini Agent That Runs Errands in Gmail, Calendar and the Web | https://www.ghacks.net/2026/12/15/google-launches-the-free-gemini-agent-that-runs-errands-in-gmail-calendar-and-the-web/
 - news | gHacks | 2026-12-15 | Windows 11 PCs Without TPM 2.0 Can Freeze After November Updates, Microsoft Confirms | https://www.ghacks.net/2026/12/15/windows-11-pcs-without-tpm-2-0-can-freeze-after-november-updates-microsoft-confirms/
 - news | gHacks | 2026-12-15 | Fujifilm Warns Modified Camera Firmware Can Brick Cameras and Void the Warranty | https://www.ghacks.net/2026/12/15/fujifilm-warns-modified-camera-firmware-can-brick-cameras-and-void-the-warranty/

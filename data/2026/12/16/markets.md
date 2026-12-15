@@ -1,4 +1,4 @@
-# markets — 2026-12-16 (Tokyo) — 35 items
+# markets — 2026-12-16 (Tokyo) — 46 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-15 | Tuesday, December 15, 2026: Jim Cramer discusses his next moves for the Investing Club | https://www.cnbc.com/search/?query=Tuesday,%20December%2015,%202026:%20Jim%20Cramer%20discusses%20his%20next%20moves%20for%20the%20Investing%20Club
@@ -27,7 +27,15 @@
 - news | CNBC Top News | 2026-12-15 | Oracle pops 10% as analysts applaud earnings momentum | https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html
 - news | CNBC Top News | 2026-12-15 | How Harvard prof, top Obama economist Jason Furman is tweaking Vanguard portfolio to save on taxes | https://www.cnbc.com/2026/12/15/stocks-dividends-taxes-vanguard-funds.html
 - news | CNBC Top News | 2026-12-15 | Principal's 401(k) outage shows how retirement savers are 'at the mercy' of their providers—here's what you can do | https://www.cnbc.com/make-it/2026/12/15/principal-401k-outage-what-to-do.html
+- news | CNBC Top News | 2026-12-15 | Principal’s 401(k) accounts are back online after outage. What to check when you log in | https://www.cnbc.com/2026/12/15/principal-401k-outage-what-to-check.html
 - news | CNBC Top News | 2026-12-15 | People from all walks of life are using AI more than ever before, CNBC survey finds | https://www.cnbc.com/2026/12/15/ai-usage-survey.html
+- news | CNBC Top News | 2026-12-15 | Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory | https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html
+- news | CNBC Top News | 2026-12-15 | How falling oil prices can take pressure off the Fed and help stocks | https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html
+- news | CNBC Top News | 2026-12-15 | As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it | https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html
+- news | CNBC Top News | 2026-12-15 | Investors can pick up extra yield in these 'quintessential' tax-free bonds | https://www.cnbc.com/2026/12/15/get-extra-yield-with-toll-road-munis.html
+- news | CNBC Top News | 2026-12-15 | Border Patrol agent charged with murder of Alex Pretti in Minneapolis | https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html
+- news | CNBC Top News | 2026-12-15 | Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading | https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html
+- news | CNBC Top News | 2026-12-15 | IRS staffing shortages limit in-person help for taxpayers, federal watchdog says | https://www.cnbc.com/2026/12/15/irs-taxpayer-assistance-centers-staffing-shortages.html
 - news | MarketWatch Top Stories | 2026-12-15 | My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do. | https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-15 | How ‘Magic: The Gathering’ went from a niche card game to a $600 million franchise | https://www.marketwatch.com/story/how-magic-the-gathering-went-from-a-niche-card-game-to-a-600-million-franchise-81e8b603?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-15 | Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts | https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories
@@ -35,4 +43,7 @@
 - news | MarketWatch Top Stories | 2026-12-15 | Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group. | https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-15 | Trump talks up nuclear fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger | https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-15 | A blood test that screens for several cancers could soon be covered by Medicare | https://www.marketwatch.com/story/a-blood-test-that-screens-for-several-cancers-could-soon-be-covered-by-medicare-9d07cf44?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-15 | Nasdaq-100 forms ‘death cross’ in worrying sign for tech stocks | https://www.marketwatch.com/story/nasdaq-100-forms-death-cross-in-worrying-sign-for-tech-stocks-7309ae68?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-15 | Micron’s earnings will put a new memory-chip debate on display as downturn fears creep in | https://www.marketwatch.com/story/microns-earnings-will-put-a-new-memory-chip-debate-on-display-as-downturn-fears-creep-in-eae747ff?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-15 | What’s a smart way to ask for more severance pay? I’m scared they’ll retract the offer and just fire me. | https://www.marketwatch.com/story/whats-a-smart-way-to-ask-for-more-severance-pay-im-scared-theyll-retract-the-offer-and-just-fire-me-eb252dc8?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-15 | The Wild Bets Feeding the Stock-Market Frenzy | https://www.wsj.com/finance/investing/the-wild-bets-feeding-the-stock-market-frenzy-96c0685c?mod=rss_markets_main

@@ -1,4 +1,4 @@
-# world — 2026-12-16 (Tokyo) — 79 items
+# world — 2026-12-16 (Tokyo) — 89 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-15 | OPEC says it is working to guarantee stability for oil producers and buyers | https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/15/opec-says-it-is-working-to-guarantee-stability-for-oil-producers-and-buyers?traffic_source=rss
@@ -32,16 +32,24 @@
 - news | Al Jazeera | 2026-12-15 | Trump says Turkiye’s purchase of F-35s ‘all set to go’ | https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to?traffic_source=rss
 - news | Al Jazeera | 2026-12-15 | Trump to host new Israeli Prime Minister Gadi Eisenkot | https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-to-host-new-israeli-prime-minister-gadi-eisenkot?traffic_source=rss
 - news | Al Jazeera | 2026-12-15 | African champs Mamelodi Sundowns eye Intercontinental Cup shock over PSG | https://www.aljazeera.com/sports/2026/12/15/african-champs-mamelodi-sundowns-eye-intercontinental-cup-shock-over-psg?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Trump to sit for deposition in BBC defamation lawsuit starting January 19 | https://www.aljazeera.com/news/2026/12/15/trump-to-sit-for-deposition-in-bbc-defamation-lawsuit-starting-january-19?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Israeli forces kill Palestinian man during raid in the occupied West Bank | https://www.aljazeera.com/video/newsfeed/2026/12/15/israeli-forces-kill-palestinian-man-during-raid-in-the-occupied-west-bank?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | US House Democrats lay out plan to renew Epstein investigation next year | https://www.aljazeera.com/news/2026/12/15/us-house-democrats-lay-out-plan-to-renew-epstein-investigation-next-year?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Russia and Ukraine free 1,000 prisoners of war | https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20? | https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20?traffic_source=rss
 - news | BBC World | 2026-12-15 | Three people injured after planes clip tails at JFK airport in New York | https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Tesla's self-driving system approved for whole of EU | https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-15 | Europe votes for programme to send astronauts to space without Nasa or SpaceX | https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Belgium confirms raids on houses linked to DR Congo president | https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | AfD premier plans office to organise 'remigration' from eastern German state | https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Trump agrees to answer questions under oath in BBC defamation lawsuit | https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | UN decries Haiti raids that killed nearly 300 people | https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Watch: Crowds cross border in major Ukraine-Russia prisoner swap | https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-15 | Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive | https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-15 | Can the US stop Nvidia's AI chips reaching China? | https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-15 | Serbia deals with aftermath of Baric disaster in a power vacuum | https://www.dw.com/en/serbia-deals-with-aftermath-of-baric-disaster-in-a-power-vacuum/a-80230013?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-15 | Will tougher EU trade rules change Southeast Asia? | https://www.dw.com/en/will-tougher-eu-trade-rules-change-southeast-asia/a-80229847?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-15 | Israel's new PM Eisenkot stirs hopes, reservations across the region | https://www.dw.com/en/israel-s-new-pm-eisenkot-stirs-hopes-reservations-across-the-region/a-80231995?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-15 | ICC urges EU to act 'now' and protect it from looming US sanctions | https://www.france24.com/en/europe/20261215-icc-urges-eu-to-act-now-and-protect-it-against-looming-us-sanctions
 - news | France 24 | 2026-12-15 | This French town has been crowned Europe's 'Best Organic City' | https://www.france24.com/en/tv-shows/down-to-earth/20261215-this-french-town-has-been-crowned-europe-s-best-organic-city
 - news | France 24 | 2026-12-15 | Russia and Ukraine begin largest prisoner swap of war | https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says
@@ -57,6 +65,8 @@
 - news | New York Times World | 2026-12-15 | Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump | https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html
 - news | New York Times World | 2026-12-15 | Russia and Ukraine Swap Record Number of POWs | https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html
 - news | New York Times World | 2026-12-15 | U.K. Orders Inquiry After Leak of Ambassador’s Trump Memo | https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html
+- news | New York Times World | 2026-12-15 | When Disaster Aid Suddenly Stops | https://www.nytimes.com/2026/12/15/climate/minnesota-fema-aid.html
+- news | New York Times World | 2026-12-15 | Why Modern Wars Last So Long | https://www.nytimes.com/2026/12/15/world/war-sudan-ukraine-drones-ice.html
 - news | The Guardian World | 2026-12-15 | Venezuela announces presidential pardon for over 1,000 political prisoners | https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon
 - news | The Guardian World | 2026-12-15 | Nearly 300 killed in security operation against Haitian gangs in Carrefour | https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour
 - news | The Guardian World | 2026-12-15 | Scotland to oppose Burnham’s plans to cut UK electric vehicle targets | https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets

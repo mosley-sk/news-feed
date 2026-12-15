@@ -1,4 +1,4 @@
-# music — 2026-12-16 (Tokyo) — 66 items
+# music — 2026-12-16 (Tokyo) — 70 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-15 | The 11 most unusual FREE VST plugins of 2026 | https://bedroomproducersblog.com/2026/12/15/unusual-free-plugins-2026/
@@ -32,6 +32,8 @@
 - news | KVR new plugins & apps | 2026-12-15 | makrofon SPECTER | https://www.kvraudio.com/product/specter-by-makrofon?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42353
 - news | KVR new plugins & apps | 2026-12-15 | makrofon AETHER | https://www.kvraudio.com/product/aether-by-makrofon?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42354
 - news | KVR new plugins & apps | 2026-12-15 | makrofon MONOCORE | https://www.kvraudio.com/product/monocore-by-makrofon?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42355
+- news | KVR new plugins & apps | 2026-12-15 | Hao Liu LH Groove | https://www.kvraudio.com/product/lh-groove-by-hao-liu?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42356
+- news | KVR new plugins & apps | 2026-12-15 | PSOrvia PSOrvia Tape | https://www.kvraudio.com/product/psorvia-tape-by-psorvia?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42357
 - news | Music Business Worldwide | 2026-12-15 | Vydia founder and CEO Roy LaManna exits; Co-Presidents Jenna Gaudio and Mark Gorman to lead gamma-owned company | https://www.musicbusinessworldwide.com/evydia-founder-and-ceo-roy-lamanna-exits-co-presidents-jenna-gaudio-and-mark-gorman-to-lead-gamma-owned-company/
 - news | Music Business Worldwide | 2026-12-15 | Google launches Lyria 4: An AI music model ‘built to work like a collaborator in the studio’ | https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/
 - news | MusicRadar | 2026-12-15 | “My feet are getting a little tired”: Dionne Warwick is retiring from live performance | https://www.musicradar.com/artists/singers-songwriters/my-feet-are-getting-a-little-tired-dionne-warwick-86-is-retiring-from-live-performance
@@ -44,6 +46,7 @@
 - news | MusicRadar | 2026-12-15 | Arturia's Mix VOCALS is an all-in-one vocal processor that promises "release-ready vocals in one click" | https://www.musicradar.com/music-tech/arturias-mix-vocals-is-an-all-in-one-vocal-processor-that-promises-release-ready-vocals-in-one-click
 - news | MusicRadar | 2026-12-15 | “I don’t think I’ve heard such an even-handed pair of pencil mics at this price point”: Lauten Audio LA-120 V2 microphone review | https://www.musicradar.com/music-tech/microphones/i-dont-think-ive-heard-such-an-even-handed-pair-of-pencil-mics-at-this-price-point-lauten-audio-la-120-v2-microphone-review
 - news | MusicRadar | 2026-12-15 | IK Multimedia expands Tonex ecosystem with Tube Screamers and holy-grail Dumble plugins | https://www.musicradar.com/guitars/ik-multimedia-tube-screamer-tonex-collection-double-special-collection
+- news | MusicRadar | 2026-12-15 | Grunge and blues? Jared James Nichols explains why there is a common thread between them | https://www.musicradar.com/artists/jared-james-nichols-on-what-grunge-and-blues-have-in-common
 - news | Rekkerd | 2026-12-15 | FREE SnapClip visual clipper plugin by NovoNotes (limited time) | https://rekkerd.org/free-snapclip-visual-clipper-plugin-by-novonotes-limited-time/
 - news | Rekkerd | 2026-12-15 | Electrosounds releases Noctra soundset for Reveal Sound Spire | https://rekkerd.org/electrosounds-releases-noctra-soundset-for-reveal-sound-spire/
 - news | Rekkerd | 2026-12-15 | Zokku DJ’s Yomi brings phrase detection and transition timing | https://rekkerd.org/zokku-djs-yomi-brings-phrase-detection-and-transition-timing/
@@ -67,3 +70,4 @@
 - news | Synth Anatomy | 2026-12-15 | Akai MPC OS 3.11: intelligent sampling, expanded synthesis, and deeper sequencing | https://synthanatomy.com/2026/12/akai-mpc-os-3-11-intelligent-sampling-expanded-synthesis-and-deeper-sequencing.html
 - news | Synth Anatomy | 2026-12-15 | u-he Tyrell Pro is now in public beta: the popular free synth plugin Tyrell N6 gets a big brother | https://synthanatomy.com/2026/12/u-he-tyrell-pro-the-popular-free-synth-plugin-tyrell-n6-gets-a-big-brother.html
 - news | Synth Anatomy | 2026-12-15 | Soundforce SFC-5 V3: a MIDI controller for Prophet-5 plugins | https://synthanatomy.com/2026/12/soundforce-sfc-5-v3-a-midi-controller-for-prophet-5-plugins.html
+- news | Synth Anatomy | 2026-12-15 | mwedmark fm1-d50: a Roland D-50 firmware for the M-VAVE FM-1 | https://synthanatomy.com/2026/12/mwedmark-fm1-d50-a-roland-d-50-firmware-for-the-m-vave-fm-1.html

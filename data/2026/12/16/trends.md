@@ -1,6 +1,13 @@
-# trends — 2026-12-16 (Tokyo) — 61 items
+# trends — 2026-12-16 (Tokyo) — 117 items
 # kind | source | published | title | link
 
+- news | Boing Boing | 2026-12-15 | Neuromancer teaser heads for Freeside station | https://boingboing.net/2026/12/15/neuromancer-teaser-heads-for-freeside-station.html
+- news | Boing Boing | 2026-12-15 | Still on Windows 10? A one-time $34 buys Windows 11 Pro and Office 2021 | https://boingboing.net/2026/12/15/still-on-windows-10-a-one-time-34-buys-windows-11-pro-and-office-2021.html
+- news | Boing Boing | 2026-12-15 | Brother-in-law alphabetizes spice pantry, loses weekend invite | https://boingboing.net/2026/12/15/slug-spice-pantry-alphabetizer-brother-in-law.html
+- news | Boing Boing | 2026-12-15 | Massie: Trump has no way out. The latest Epstein bill will become law | https://boingboing.net/2026/12/15/epstein-files-checkmate-massie-countdown.html
+- news | Boing Boing | 2026-12-15 | PodTunes turns your iPhone into a working iPod | https://boingboing.net/2026/12/15/podtunes-turns-your-iphone-into-a-working-ipod.html
+- news | Boing Boing | 2026-12-15 | Demi Adejuyigbe's Rock n' Roll Santa Claus tells the real story | https://boingboing.net/2026/12/15/demi-adejuyigbes-rock-n-roll-santa-claus-tells-the-real-story.html
+- news | Boing Boing | 2026-12-15 | The Hunt for Gollum movie gets a first look, with young Aragorn | https://boingboing.net/2026/12/15/the-hunt-for-gollum-movie-gets-a-first-look-with-young-aragorn.html
 - news | Creative Boom | 2026-12-15 | ‘Instead of selling the object, I turn the object itself into a piece of art’: Sainte Maria on finding beauty in the everyday | https://www.creativeboom.com/inspiration/instead-of-selling-the-object-i-turn-the-object-itself-into-a-piece-of-art-sainte-maria-on-finding-beauty-in-the-everyday/
 - news | GIGAZINE | 2026-12-15 | AIを使ってノンアルコール飲料を本物のお酒の味に近づける試み | https://gigazine.net/news/20261215-alcohol-free-drinks-ai-taste-like-real/
 - news | GIGAZINE | 2026-12-15 | 「GitHub Sponsors」にはまだバグがありオープンソース開発者に未払いの寄付金がある | https://gigazine.net/news/20261215-github-sponsors/
@@ -17,6 +24,16 @@
 - news | Google Trends Japan | 2026-12-15 | ゴジラ 入場 特典 第 二 弾 | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%B4%E3%82%B8%E3%83%A9+%E5%85%A5%E5%A0%B4+%E7%89%B9%E5%85%B8+%E7%AC%AC+%E4%BA%8C+%E5%BC%BE&date=2026-12-15+2026-12-15
 - news | Google Trends Japan | 2026-12-15 | 島田裕巳 | https://trends.google.com/trends/explore?geo=JP&q=%E5%B3%B6%E7%94%B0%E8%A3%95%E5%B7%B3&date=2026-12-15+2026-12-15
 - news | Google Trends Japan | 2026-12-15 | 砂川リチャード | https://trends.google.com/trends/explore?geo=JP&q=%E7%A0%82%E5%B7%9D%E3%83%AA%E3%83%81%E3%83%A3%E3%83%BC%E3%83%89&date=2026-12-16+2026-12-16
+- news | Google Trends Japan | 2026-12-15 | 有馬記念 | https://trends.google.com/trends/explore?geo=JP&q=%E6%9C%89%E9%A6%AC%E8%A8%98%E5%BF%B5&date=2026-12-16+2026-12-16
+- news | Google Trends Japan | 2026-12-15 | コパ・デル・レイ | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%B3%E3%83%91%E3%83%BB%E3%83%87%E3%83%AB%E3%83%BB%E3%83%AC%E3%82%A4&date=2026-12-16+2026-12-16
+- news | Google Trends Japan | 2026-12-15 | g20 首相 | https://trends.google.com/trends/explore?geo=JP&q=g20+%E9%A6%96%E7%9B%B8&date=2026-12-16+2026-12-16
+- news | Google Trends Japan | 2026-12-15 | nvidia | https://trends.google.com/trends/explore?geo=JP&q=nvidia&date=2026-12-16+2026-12-16
+- news | Google Trends Japan | 2026-12-15 | man city vs bradford city | https://trends.google.com/trends/explore?geo=JP&q=man+city+vs+bradford+city&date=2026-12-16+2026-12-16
+- news | Google Trends Japan | 2026-12-15 | 広島東洋カープ | https://trends.google.com/trends/explore?geo=JP&q=%E5%BA%83%E5%B3%B6%E6%9D%B1%E6%B4%8B%E3%82%AB%E3%83%BC%E3%83%97&date=2026-12-16+2026-12-16
+- news | Google Trends Japan | 2026-12-15 | 二階堂ふみ | https://trends.google.com/trends/explore?geo=JP&q=%E4%BA%8C%E9%9A%8E%E5%A0%82%E3%81%B5%E3%81%BF&date=2026-12-16+2026-12-16
+- news | Google Trends Japan | 2026-12-15 | ヘンリー王子 | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%98%E3%83%B3%E3%83%AA%E3%83%BC%E7%8E%8B%E5%AD%90&date=2026-12-16+2026-12-16
+- news | Google Trends Japan | 2026-12-15 | 南鳥島 | https://trends.google.com/trends/explore?geo=JP&q=%E5%8D%97%E9%B3%A5%E5%B3%B6&date=2026-12-16+2026-12-16
+- news | Google Trends Japan | 2026-12-15 | ロサンゼルス・ドジャース | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%AD%E3%82%B5%E3%83%B3%E3%82%BC%E3%83%AB%E3%82%B9%E3%83%BB%E3%83%89%E3%82%B8%E3%83%A3%E3%83%BC%E3%82%B9&date=2026-12-16+2026-12-16
 - news | Google Trends US | 2026-12-15 | regina king | https://trends.google.com/trends/explore?geo=US&q=regina+king&date=2026-12-15+2026-12-15
 - news | Google Trends US | 2026-12-15 | ppi data | https://trends.google.com/trends/explore?geo=US&q=ppi+data&date=2026-12-15+2026-12-15
 - news | Google Trends US | 2026-12-15 | devin cochran | https://trends.google.com/trends/explore?geo=US&q=devin+cochran&date=2026-12-15+2026-12-15
@@ -27,6 +44,16 @@
 - news | Google Trends US | 2026-12-15 | colin farrell | https://trends.google.com/trends/explore?geo=US&q=colin+farrell&date=2026-12-15+2026-12-15
 - news | Google Trends US | 2026-12-15 | ches | https://trends.google.com/trends/explore?geo=US&q=ches&date=2026-12-15+2026-12-15
 - news | Google Trends US | 2026-12-15 | 2027 footwear predictions amal clooney | https://trends.google.com/trends/explore?geo=US&q=2027+footwear+predictions+amal+clooney&date=2026-12-15+2026-12-15
+- news | Google Trends US | 2026-12-15 | antequera - villarreal | https://trends.google.com/trends/explore?geo=US&q=antequera+-+villarreal&date=2026-12-16+2026-12-16
+- news | Google Trends US | 2026-12-15 | paige shiver michigan | https://trends.google.com/trends/explore?geo=US&q=paige+shiver+michigan&date=2026-12-16+2026-12-16
+- news | Google Trends US | 2026-12-15 | cartagena - sevilla | https://trends.google.com/trends/explore?geo=US&q=cartagena+-+sevilla&date=2026-12-16+2026-12-16
+- news | Google Trends US | 2026-12-15 | knicks hornets karl-anthony towns trade | https://trends.google.com/trends/explore?geo=US&q=knicks+hornets+karl-anthony+towns+trade&date=2026-12-16+2026-12-16
+- news | Google Trends US | 2026-12-15 | damian lillard | https://trends.google.com/trends/explore?geo=US&q=damian+lillard&date=2026-12-16+2026-12-16
+- news | Google Trends US | 2026-12-15 | fc cartagena vs sevilla | https://trends.google.com/trends/explore?geo=US&q=fc+cartagena+vs+sevilla&date=2026-12-16+2026-12-16
+- news | Google Trends US | 2026-12-15 | zamora cf vs real betis | https://trends.google.com/trends/explore?geo=US&q=zamora+cf+vs+real+betis&date=2026-12-16+2026-12-16
+- news | Google Trends US | 2026-12-15 | barcelona schedule | https://trends.google.com/trends/explore?geo=US&q=barcelona+schedule&date=2026-12-16+2026-12-16
+- news | Google Trends US | 2026-12-15 | fa cup | https://trends.google.com/trends/explore?geo=US&q=fa+cup&date=2026-12-16+2026-12-16
+- news | Google Trends US | 2026-12-15 | charleston shooting | https://trends.google.com/trends/explore?geo=US&q=charleston+shooting&date=2026-12-16+2026-12-16
 - news | Hypebeast | 2026-12-15 | Epic Games Brings Doomsday Island to 'Fortnite' Ahead of 'Avengers: Doomsday' | https://hypebeast.com/2026/12/epic-games-avengers-doomsday-island-to-fortnite-reload-trailer-watch-now-release-info
 - news | Hypebeast | 2026-12-15 | Bottega Veneta Reimagines Signature Motifs for FW26 Eyewear | https://hypebeast.com/2026/12/bottega-veneta-reimagines-signature-motifs-for-fw26-eyewear
 - news | Hypebeast | 2026-12-15 | Shinya Kozuka Turns TSUCHIYA KABAN Totes Into Hand-Painted Canvases | https://hypebeast.com/2026/12/shinyakozuka-tsuchiya-kaban-collab-release-info
@@ -38,27 +65,56 @@
 - news | Kotaku | 2026-12-15 | You Gotta Get Through The First Two Hours Of Queen’s Domain, It’ll Be Worth It | https://kotaku.com/look-trust-me-you-just-gotta-get-through-the-first-two-hours-of-queens-domain-2001008665
 - news | Kotaku | 2026-12-15 | Avengers: Doomsday Is Already Getting Hammered As ‘The Worst Movie In The MCU By A Considerable Margin’ | https://kotaku.com/avengers-doomsday-early-review-social-media-impressions-2001009318
 - news | Kotaku | 2026-12-15 | HBO Is Taking On Star Trek, But Not Every Fan Is On Board | https://kotaku.com/hbo-is-taking-on-star-trek-but-not-every-fan-is-on-board-2001009310
+- news | Kotaku | 2026-12-15 | Ugh, Gerwig’s The Magician’s Nephew Is Gonna Mess Me The Heck Up, Huh? | https://kotaku.com/ugh-gerwigs-the-magicians-nephew-is-gonna-mess-me-the-heck-up-huh-2001009329
+- news | Kotaku | 2026-12-15 | In Grand Theft Auto 6, Being A Gross Little Freak Is More Effective Than Being Violent | https://kotaku.com/grand-theft-auto-6-hunting-deer-manure-poop-bank-robbery-heist-2001009360
+- news | Kotaku | 2026-12-15 | Trying To Get To The Bottom Of One Of GTA 6′s Most Debated Features | https://kotaku.com/trying-to-get-to-the-bottom-of-one-of-gta-6s-most-debated-features-2001009336
+- news | Kotaku | 2026-12-15 | 10 Things We Just Learned About The Witcher 4 | https://kotaku.com/10-things-we-know-about-the-witcher-4-2001009383
+- news | Kotaku | 2026-12-15 | Tales Of The Abyss Reprise Brings Back Original Scenario Writer, Composer, and Yes, Bump Of Chicken | https://kotaku.com/tales-of-the-abyss-reprise-brings-back-original-scenario-writer-composer-and-yes-bump-of-chicken-2001009351
+- news | Kotaku | 2026-12-15 | Roblox Is Forcing Ads Into Mobile Games And Devs Are Furious: ‘I Don’t Want This Crap’ | https://kotaku.com/roblox-is-forcing-ads-into-mobile-games-and-devs-are-furious-i-dont-want-this-crap-2001009394
+- news | Kotaku | 2026-12-15 | Danganronpa 2×2 Is Leaking A Month Ahead Of Launch | https://kotaku.com/danganronpa-2x2-spoilers-leak-survivors-killers-murders-chapters-2001009418
+- news | Kotaku | 2026-12-15 | Overwatch Says ‘Love Wins’ As Tracer Gets Engaged And A New Hero Comes Out As Queer | https://kotaku.com/overwatch-tracer-wedding-proposal-emily-girlfriend-sierra-gay-lgbtq-pride-2001009415
+- news | Kotaku | 2026-12-15 | Final Fantasy Brave Exvius Developer Comes Crawling Back To Game Development After $85 Million In Crypto Investing Losses | https://kotaku.com/final-fantasy-brave-exvius-developer-comes-crawling-back-to-game-development-after-85-million-in-crypto-investing-losses-2001009392
 - news | Memebase | 2026-12-15 | A Midweek Mental Vacation of Memes for Employees Who Need a Little More December Cheer | https://cheezburger.com/47667717/a-midweek-mental-vacation-of-memes-for-employees-who-need-a-little-more-december-cheer
 - news | Memebase | 2026-12-15 | 21 Manic Pixie Dream Girl Memes for Girls Who Have Been Manic Pixie Dream-Zoned | https://cheezburger.com/47666181/21-manic-pixie-dream-girl-memes-for-girls-who-have-been-manic-pixie-dream-zoned
+- news | Memebase | 2026-12-15 | A Highway of Long-Drive Memes for Families and Friends Roadtripping Home for the Holidays This Year | https://cheezburger.com/47671813/a-highway-of-long-drive-memes-for-families-and-friends-roadtripping-home-for-the-holidays-this-year
+- news | Memebase | 2026-12-15 | Snowman Memes for Some Snowy Winter Bliss | https://cheezburger.com/47672325/snowman-memes-for-some-snowy-winter-bliss
+- news | Memebase | 2026-12-15 | 15 ‘Cheap People’ Habits That Actually Make Perfect Sense | https://cheezburger.com/47671045/15-cheap-people-habits-that-actually-make-perfect-sense
+- news | Memebase | 2026-12-15 | ‘I have no personality & I must larp’: 20 LARP memes for LARPers who are roleplaying their way through every side of life | https://cheezburger.com/47672837/i-have-no-personality-i-must-larp-20-larp-memes-for-larpers-who-are-roleplaying-their-way-through
 - news | Real Sound | 2026-12-15 | WILD BLUE、初のウィンターラブソング「冬も悪くないな」配信リリース 新たなアーティスト写真も | https://realsound.jp/2026/12/post-2615054.html
 - news | Real Sound | 2026-12-15 | Official髭男dism、ポケモン30周年記念曲「エバーグリーン」に宿る幸福な共鳴 子どものまま大人になった自分への肯定の歌 | https://realsound.jp/2026/12/post-2612678.html
 - news | Real Sound | 2026-12-15 | 豊田道倫、アルバム3枚同時発売記念ライブ東京公演に菊地成孔がゲスト出演 ステージ初共演に | https://realsound.jp/2026/12/post-2614444.html
 - news | Real Sound | 2026-12-15 | waterweed、コロナ禍中のライブハウス支援プロジェクトの返礼となる全国ツアー『A PROMISE KEPT TOUR』開催 | https://realsound.jp/2026/12/post-2614256.html
+- news | Real Sound | 2026-12-16 | にしな、小芝風花主演火曜ドラマ『焼肉の女 綾門寺赤奈』主題歌に新曲「10.」書き下ろし | https://realsound.jp/2026/12/post-2615180.html
 - news | SoraNews24 | 2026-12-15 | McDonald’s Japan partners with Demon Slayer: Kimetsu no Yaiba for exclusive anime figure set [Vid] | https://soranews24.com/2026/12/15/mcdonalds-japan-partners-with-demon-slayer-kimetsu-no-yaiba-for-exclusive-anime-figure-set-vid/
 - news | SoraNews24 | 2026-12-15 | Studio Ghibli stained glass earrings add splash of color and elegance to anime-inspired looks | https://soranews24.com/2026/12/16/studio-ghibli-stained-glass-earrings-add-splash-of-color-and-elegance-to-anime-inspired-looks/
+- news | SoraNews24 | 2026-12-15 | New Japanese train station clock will wake you up with a departure melody | https://soranews24.com/2026/12/16/new-japanese-train-station-clock-will-wake-you-up-with-a-departure-melody/
 - news | The Daily Dot | 2026-12-15 | Woman With Stage 4 Cancer Stops Caring for Her Sick Brother-in-Law, and Her Sister Is Furious | https://dailydot.com/woman-with-stage-4-cancer-stops-caring-for-her-sick-brother-in-law-and-her-sister-is-furious/
 - news | The Daily Dot | 2026-12-15 | Pregnant Woman Says Her Father-in-Law Planned a Visit for Her Due Date Week, So She Set Strict Postpartum Rules | https://dailydot.com/pregnant-woman-says-her-father-in-law-planned-a-visit-for-her-due-date-week-so-she-set-strict-postpartum-rules/
 - news | The Daily Dot | 2026-12-15 | Man Refuses to Help Co-Worker Who Took Credit for His Work, and Now He’s Being Called Unprofessional | https://dailydot.com/man-refuses-to-help-co-worker-who-took-credit-for-his-work-and-now-hes-being-called-unprofessional/
 - news | The Daily Dot | 2026-12-15 | 18-Year-Old Asks If She’s a Bad Sister for Moving Out So She Can Stop Babysitting Her 5-Year-Old Sibling | https://dailydot.com/18-year-old-asks-if-shes-a-bad-sister-for-moving-out-so-she-can-stop-babysitting-her-5-year-old-sibling/
 - news | The Daily Dot | 2026-12-15 | This Guest Alphabetized His In-Laws’ Spice Pantry and Now He May Lose His Weekend Invite | https://dailydot.com/this-guest-alphabetized-his-in-laws-spice-pantry-and-now-he-may-lose-his-weekend-invite/
 - news | The Daily Dot | 2026-12-15 | Woman Says the Man She’d Been Dating for 2 Weeks Gave Her ‘One More Chance’ to Change Her Dress for His Work Party | https://dailydot.com/woman-says-the-man-shed-been-dating-for-2-weeks-gave-her-one-more-chance-to-change-her-dress-for-his-work-party/
+- news | The Daily Dot | 2026-12-15 | Man Hard on Cash Eats Arrested Neighbor’s Abandoned Meal Box | https://dailydot.com/man-hard-on-cash-eats-arrested-neighbors-abandoned-meal-box/
+- news | The Daily Dot | 2026-12-15 | Woman Shares Dating Disaster After Man Arrives 50 Minutes Late and Fails to Order a Mexican Mule | https://dailydot.com/woman-shares-dating-disaster-after-man-arrives-50-minutes-late-and-fails-to-order-a-mexican-mule/
+- news | The Daily Dot | 2026-12-15 | Bride Says She’s Done Trying Not to Upset Anyone a Month Before Her Wedding: ‘More People Need to Be Afraid’ | https://dailydot.com/bride-says-shes-done-trying-not-to-upset-anyone-a-month-before-her-wedding-more-people-need-to-be-afraid/
+- news | The Daily Dot | 2026-12-15 | Eva Gutowski Exposes the Wildest YouTube Copycat Accusation of the 2010s | https://dailydot.com/eva-gutowski-exposes-the-wildest-youtube-copycat-accusation-of-the-2010s/
+- news | The Daily Dot | 2026-12-15 | ‘I Know It Sounds Savage’: TikToker Dumps Boyfriend After He Paid for Their Hawaii Vacation, but Says His Behavior Raised Red Flags | https://dailydot.com/i-know-it-sounds-savage-tiktoker-dumps-boyfriend-after-he-paid-for-their-hawaii-vacation-but-says-his-behavior-raised-red-flags/
+- news | The Daily Dot | 2026-12-15 | Woman Questions Skipping Sister-in-Law’s Wedding After Learning Her Kids Aren’t Invited | https://dailydot.com/woman-questions-skipping-sister-in-laws-wedding-after-learning-her-kids-arent-invited/
+- news | The Daily Dot | 2026-12-15 | Woman Says Boyfriend Is Happy to Use Her Hotel Credits for a Paris Trip but Won’t Offer to Help With the Other Expenses | https://dailydot.com/woman-says-boyfriend-is-happy-to-use-her-hotel-credits-for-a-paris-trip-but-wont-offer-to-help-with-the-other-expenses/
+- news | The Daily Dot | 2026-12-15 | Person Asks If It’s Wrong to Tell Their Partner They Don’t Want to Host His Parents for a Four-Day Holiday Visit | https://dailydot.com/person-asks-if-its-wrong-to-tell-their-partner-they-dont-want-to-host-his-parents-for-a-four-day-holiday-visit/
+- news | The Daily Dot | 2026-12-15 | TikToker Recalls Being Body-Shamed by Restaurant Server During Night Out With Fellow Reporters in Small Iowa Town | https://dailydot.com/tiktoker-recalls-being-body-shamed-by-restaurant-server-during-night-out-with-fellow-reporters-in-small-iowa-town/
+- news | The Daily Dot | 2026-12-15 | Woman Begs for Help After Drunk Confessions at Office Holiday Party | https://dailydot.com/woman-begs-for-help-after-drunk-confessions-at-office-holiday-party/
 - news | Togetter | 2026-12-15 | 神社業界が学生バイトの求人をありえないレベルで出すため、大学側から「労働基準法守って」「最低賃金守って」という手紙が届くようになったらしい | https://togetter.com/li/2784173
 - news | Togetter | 2026-12-15 | スシローでお持ち帰りにしたら30分待ったので確認したら「少々お待ちください」と言われ…さらに1時間半後に手渡されたので理由を聞いたら「お代は結構です」と言われた話 | https://togetter.com/li/2784203
 - news | Togetter | 2026-12-15 | 「0歳児に蜂蜜を絶対にあげちゃいけないよ」と旦那に伝えた翌日、旦那が「喉痛いと言ってたから」と蜂蜜柚子茶と蜂蜜のど飴を買ってきた話…「問題ないのでは？」の声も | https://togetter.com/li/2784208
 - news | Togetter | 2026-12-15 | ロンドンにいた頃、駅員にGoogleマップの英語表記を見せて乗り場を聞いたら…「チャイニーズ！NO!」と言われたので「中国人なの？英語読める？」と悪意ゼロで返した話 | https://togetter.com/li/2784218
 - news | Togetter | 2026-12-15 | 元職場の避難訓練でパートのおばちゃんが逃げ遅れたお客さん役に…制限時間内に見つけられず「惜しい人を亡くしました」の雰囲気の中、めっちゃキレながらパートさんが登場 | https://togetter.com/li/2784219
 - news | Togetter | 2026-12-15 | 6月から休載していたマンガ『日本三國』、二次創作に関するお願いを公式アカウントが発表したが、もはや「二次創作やめて」に近い内容だった | https://togetter.com/li/2784240
+- news | Togetter | 2026-12-15 | 友達に作ってもらったカレー2〜3日くらい冷蔵庫に放置してたら発酵してたの、見て…♡「発酵したの初めて見たｗ」「カレーは1日で食ってください」 | https://togetter.com/li/2784258
 - news | Togetter | 2026-12-15 | 同僚の若い子が手荒れに悩んでいたのでよく使ってるハンドクリームをすすめたら「回しモンですか？」と真顔で言われた。今の若い子はそういうこと平気で言うの？ | https://togetter.com/li/2784283
 - news | Togetter | 2026-12-15 | 「ぼく西洋からきたよ！」って顔のクリームシチュー、実は日本料理だったことに「第二のナポリタンじゃん」と驚きの声が集まる | https://togetter.com/li/2784293
+- news | Togetter | 2026-12-15 | かたや恋人つなぎに、もうかたや腰に手を回す……女二人に男一人が挟まった一行を描写したイラスト、謎が深まる関係性に様々な解釈が集まる | https://togetter.com/li/2784311
+- news | Togetter | 2026-12-15 | 笑顔が印象的だった30歳の新入職者、初日に「お昼休憩いただきます☺️」と出ていったまま帰ってこなかった→その後、就職辞退のLINEに「マジで?!😂ﾋﾞｯｸﾘ💦」 | https://togetter.com/li/2784328
+- news | User Mag | 2026-12-15 | We're Entering the Era of Vibe-Coded Reality | https://www.usermag.co/p/vibe-coded-reality-computational-conspiracism-dario-60-minutes-interview
 - news | ロケットニュース24 | 2026-12-15 | 私刑「モブ・ジャスティス」の最中に…。携帯を盗んだ男たちのバイクが消えた【カンバ通信：第560回】 | https://rocketnews24.com/2026/12/15/2877398/
 - news | ロケットニュース24 | 2026-12-15 | 【4コマ】魔王軍はホワイト企業 2204話目「年末の城下町④」 | https://rocketnews24.com/2026/12/15/2879768/

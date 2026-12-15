@@ -1,4 +1,43 @@
-# clinical — 2026-12-16 (Tokyo) — 1 items
+# clinical — 2026-12-16 (Tokyo) — 40 items
 # kind | source | published | title | link
 
+- journal | JAMA | 2026-12-15 | JAMA | https://jamanetwork.com/journals/jama/fullarticle/2857934
+- journal | JAMA | 2026-12-15 | JAMA Editors' Summary Podcast November 20, 2026 | https://jamanetwork.com/journals/jama/fullarticle/2857227
+- journal | JAMA | 2026-12-15 | The Latest on Lp(a) Lowering and More From AHA 2026 | https://jamanetwork.com/journals/jama/fullarticle/2857195
+- journal | JAMA | 2026-12-15 | Some Anniversaries of 1926 | https://jamanetwork.com/journals/jama/fullarticle/2857045
+- journal | JAMA | 2026-12-15 | Global Burden of Disease Assessment of Elevated LDL-C | https://jamanetwork.com/journals/jama/fullarticle/2857043
+- journal | JAMA | 2026-12-15 | Global Burden of Disease Assessment of Elevated LDL-C—Reply | https://jamanetwork.com/journals/jama/fullarticle/2857042
+- journal | JAMA | 2026-12-15 | Like Self-Driving Cars, Who or What Do We Actually Want Driving Health Care? | https://jamanetwork.com/journals/jama/fullarticle/2857041
+- journal | JAMA | 2026-12-15 | Call for Papers on the Future of Obesity | https://jamanetwork.com/journals/jama/fullarticle/2856969
+- journal | JAMA | 2026-12-15 | Terminating Trials Early | https://jamanetwork.com/journals/jama/fullarticle/2856892
+- journal | JAMA | 2026-12-15 | Terminating Trials Early—Reply | https://jamanetwork.com/journals/jama/fullarticle/2856891
+- journal | JAMA | 2026-12-15 | Vaccines: The Best of Times, the Worst of Times | https://jamanetwork.com/journals/jama/fullarticle/2856890
+- journal | JAMA | 2026-12-15 | M&M | https://jamanetwork.com/journals/jama/fullarticle/2856889
+- journal | JAMA | 2026-12-15 | Poetry, and Medicine’s Hidden Curriculum | https://jamanetwork.com/journals/jama/fullarticle/2856888
+- journal | JAMA | 2026-12-15 | FDA Approves Novel Treatment for Chronic Hepatitis B | https://jamanetwork.com/journals/jama/fullarticle/2856883
+- journal | JAMA | 2026-12-15 | CDC Report Highlights Growing Threat From Drug-Resistant Germs | https://jamanetwork.com/journals/jama/fullarticle/2856882
+- journal | JAMA | 2026-12-15 | FDA Approves First Generic Hormone Therapy Patch for Women | https://jamanetwork.com/journals/jama/fullarticle/2856881
+- journal | JAMA | 2026-12-15 | ACOG Releases Guidance on GLP-1 Use in Pregnancy and Lactation | https://jamanetwork.com/journals/jama/fullarticle/2856880
+- journal | JAMA | 2026-12-15 | Study Finds Nearly 75% of Deceased Former NFL Players Had CTE | https://jamanetwork.com/journals/jama/fullarticle/2856879
+- journal | JAMA | 2026-12-15 | Nicotine Vaping Linked to Reduced Vascular Function in Young Adults | https://jamanetwork.com/journals/jama/fullarticle/2856878
+- journal | JAMA | 2026-12-15 | Salt Substitutes Come to the Table | https://jamanetwork.com/journals/jama/fullarticle/2856876
+- journal | JAMA | 2026-12-15 | GLP-1 Utilization After Withdrawal of Medicaid Coverage for Weight Loss | https://jamanetwork.com/journals/jama/fullarticle/2856802
+- journal | JAMA | 2026-12-15 | Alcohol Consumption During Pregnancy | https://jamanetwork.com/journals/jama/fullarticle/2856801
+- journal | JAMA | 2026-12-15 | Alcohol Consumption During Pregnancy—Reply | https://jamanetwork.com/journals/jama/fullarticle/2856800
+- journal | JAMA | 2026-12-15 | Toward a Healthier Future Through Obesity Prevention and Care | https://jamanetwork.com/journals/jama/fullarticle/2856764
+- journal | JAMA | 2026-12-15 | Too Tall | https://jamanetwork.com/journals/jama/fullarticle/2856708
+- journal | JAMA | 2026-12-15 | Causal Language for Studies Using Regression Discontinuity Approaches | https://jamanetwork.com/journals/jama/fullarticle/2856172
+- journal | JAMA | 2026-12-15 | Regression Discontinuity Approaches to Evaluate Threshold-Guided Interventions in Observational Studies | https://jamanetwork.com/journals/jama/fullarticle/2856171
+- journal | JAMA | 2026-12-15 | Service Use After Introduction of AI-Enabled Prior Authorization in Medicare | https://jamanetwork.com/journals/jama/fullarticle/2855989
+- journal | JAMA | 2026-12-15 | LBB Area vs Right Ventricular Pacing | https://jamanetwork.com/journals/jama/fullarticle/2855975
+- journal | JAMA | 2026-12-15 | Left Bundle-Branch Area Pacing vs Right Ventricular Pacing for Atrioventricular Block and Preserved Left Ventricular Function Research Summary | https://jamanetwork.com/journals/jama/fullarticle/2855972
+- journal | JAMA | 2026-12-15 | Why Epidemic Responses Need Operational Field Ethics | https://jamanetwork.com/journals/jama/fullarticle/2855971
+- journal | JAMA | 2026-12-15 | Peptides, FDA’s Pharmacy Compounding Advisory Committee, and the Future of FDA Drug Approval | https://jamanetwork.com/journals/jama/fullarticle/2855793
+- journal | JAMA | 2026-12-15 | CD36 Variant and the Genetic Landscape of Dilated Cardiomyopathy | https://jamanetwork.com/journals/jama/fullarticle/2855486
+- journal | JAMA | 2026-12-15 | Inhaled Sedation in Acute Respiratory Failure | https://jamanetwork.com/journals/jama/fullarticle/2855467
+- journal | JAMA | 2026-12-15 | Inhaled Sedation Strategy for Acute Hypoxemic Respiratory Failure | https://jamanetwork.com/journals/jama/fullarticle/2855465
+- journal | JAMA | 2026-12-15 | Isoflurane in Mechanically Ventilated Adults With Acute Hypoxemic Respiratory Failure | https://jamanetwork.com/journals/jama/fullarticle/2855464
+- journal | JAMA | 2026-12-15 | Isoflurane-Based Inhaled Sedation in Mechanically Ventilated Adults With Acute Hypoxemic Respiratory Failure Research Summary | https://jamanetwork.com/journals/jama/fullarticle/2855461
+- journal | JAMA | 2026-12-15 | Autopsy in the US | https://jamanetwork.com/journals/jama/fullarticle/2855367
+- journal | JAMA | 2026-12-15 | Patient Information: Autopsy | https://jamanetwork.com/journals/jama/fullarticle/2855361
 - blog | Science-Based Medicine | 2026-12-15 | Maillard Reaction for SBM | https://sciencebasedmedicine.org/maillard-reaction-for-sbm/?utm_source=rss&utm_medium=rss&utm_campaign=maillard-reaction-for-sbm

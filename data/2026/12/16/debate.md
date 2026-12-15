@@ -1,18 +1,32 @@
-# debate — 2026-12-16 (Tokyo) — 46 items
+# debate — 2026-12-16 (Tokyo) — 94 items
 # kind | source | published | title | link
 
 - news | City Journal | 2026-12-15 | Broken Mental Health Care | https://www.city-journal.org/article/city-journal-daily-newsletter-dec-15-2026
 - news | City Journal | 2026-12-15 | Boom on the Bayou | https://www.city-journal.org/article/houston-texas-visit-tourist
+- news | City Journal | 2026-12-15 | Conversation with an AI Hunger-Striker | https://www.city-journal.org/article/san-francisco-anthropic-hunger-strike-ai
+- news | City Journal | 2026-12-15 | New Yorkers Want to Keep the Regents Exams | https://www.city-journal.org/article/new-yorkers-want-to-keep-the-regents-exams
+- news | City Journal | 2026-12-15 | China Illustrates Why Central Planning Doesn’t Work | https://www.city-journal.org/article/china-central-planning-economy-socialists
 - news | Compact | 2026-12-15 | Inside the EU Deep State | https://www.compactmag.com/article/inside-the-eu-deep-state/
+- blog | FIRE | 2026-12-15 | Did USAID censor speech? What the newly released records do and do not reveal. | https://www.fire.org/news/did-usaid-censor-speech-what-newly-released-records-do-and-do-not-reveal
 - news | Jacobin | 2026-12-15 | The Meaning of Mélenchonomics | https://jacobin.com/2026/12/france-melenchon-macron-election-reaganomics
+- news | Jacobin | 2026-12-15 | Against Markets: How Socialism Can Work in the Real World | https://jacobin.com/2026/12/blueprint-dissent-rebuttal-markets-socialism
+- news | Jacobin | 2026-12-15 | De-Trumpification | https://jacobin.com/2026/12/de-trumpification
+- news | Jacobin | 2026-12-15 | History’s Cultural Turn Came at the Worst Possible Time | https://jacobin.com/2026/12/marxism-determinism-cultural-history-neoliberalism
+- news | Jacobin | 2026-12-15 | How Democrats Killed Their Own Anti–Iran War Push | https://jacobin.com/2026/12/jeffries-schumer-iran-funding-shutdown
 - news | Mother Jones via Google News | 2026-02-04 | What Democrats Need to Know to Truly Reform ICE - Mother Jones | https://news.google.com/rss/articles/CBMihwFBVV95cUxOYUJBZE9HQjMzWWlRam8xaGNldHBMSHRrYzl6UEdsbUxkT2Y5VTMzZk1mVXpxWFF5cU41TFNsQ0ZNM25RMW1aa0VqdTI5TVBKTlk0MUZhcDdaLXktMGZaZDhJanF2RjJQQ3U2a05DOGZBQVNrb0FpT19uX3pBaXI2d2F4RXA4Nm8?oc=5
+- news | Mother Jones via Google News | 2026-12-02 | The USAID Files Hoax - Mother Jones | https://news.google.com/rss/articles/CBMiogFBVV95cUxPc0ZIVTMyeER4Tm9KSzZNeEhsMTNZRWZJekZUb0dfRmx2ck5YWGRtU19MOFJhbVI2Z0tIQ0NpLUllYVMzYXF5TUhBcVFqNFh6dW9VcS1keWVHajFCZnVMSXg3bWpoXzNUbTBmdHR3amoyWFNFRXpOT2cwdER3NHRCY043MERheWZBWFBfcGhDMmZnS25rQnoyN015NG11X0l1N0E?oc=5
 - news | Mother Jones via Google News | 2026-12-03 | Report: ICE Deployed Recruits After a Few Hours of Online Training - Mother Jones | https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRTZUcXZ2MW9jV25kaTdwOEQyNGZYN1d3cEdrcWJodDZHVkFVTklDeExnLThremFidU9KNXU4d0E4UDFBdHdaMWQycTBmZmhzc0xQV1hnTnFpbzVGT01Dcnc0bVNiYURWWml0ZVpVMEdoUW1wbHMzQ2F4dVIxUXdPdFBWUDR6UklZaGk1T1RLeTNzdzVZTVVmbzZ1S19UUWVadXVxanMwa1hVMnM?oc=5
+- news | Mother Jones via Google News | 2026-12-10 | Warren Buffett Was a World-Class Tax Avoider - Mother Jones | https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTXVpbXhMdUxNMUtlVmNHdHYxdHB6YjhXbmtrOHdiS0tkam1Qb2RyeGFtbWNsblpxTjBwSHI5NjBoMkJRZGVzaG5XazJFUWdDQnhobm9aVzE3N3JURC1qZlc5cUhnZUp3YVV5TkpFN2NCbkVZVnpydXE3SWdWWllHcENRbklNdFVvaE85OWJJWlVTUVNQOElpWEl3aWhpMlVEMGpTakVNY1huUVVkcHVRejNITlVVQ2dUWDljWkVxTU5iX3cwaE5odGdtWkFvRGZVRjBNWll6SHF3ZjVmTU5CR1B5MzFqeGp0?oc=5
 - news | Mother Jones via Google News | 2026-12-15 | Female Climate Activists Address Rape Threats, Physical Abuse, and Misogyny - Mother Jones | https://news.google.com/rss/articles/CBMi_AFBVV95cUxQLUQ4NmxpM1B4bDFJc2xGWjNFV01LZ3MtcHpxWHdaQzhwSzhRUkpLT2xubVhvMWw0UHVpY3RWbDRRR1RSMjhqLTRMOVBJVnk1TTZPaFFwN29TQjhKWUhfdUthYjV1NEROR05NLWdJTnNUOFVKVGQtc01qWjlTQ1pEbGc4RzJfX1lMZlBGV0E1VlBZSzNxY0FpazJlWWcwc012VGpKQkl2Uk9lMVN3Z1FrV2NYY0RHUERNNjUxb2JBZVM0SnFSczVkRXdWSVJGVmlTWlJKekV4eEYyWnJSQ0psekJhemdtSWR0OG5DQmxVMnFNbG1pVmNpcVdvSUg?oc=5
+- news | Mother Jones via Google News | 2026-12-15 | The Trump Administration Says His Arch Will Stop Terrorists - Mother Jones | https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdXVLVWpzMzlCYjQzdk9IZUxGYV8zMm1IZHJUT0R1V3NLWW9zSkdBd2dlQ2dBVm9wVlg4N0pJSGJ1a0ZpQWRSalRYSDhfdmw4VDdJR3N2S0ItSUZnWXlCM3VOYzhZZU1IajYzdW1NU19LQnNJQVByZDYwa1VuSGYzaWtUVzdoZWdrbnVEUkVRRE13M1RzSHZ6WjNQMWdnN1EzZC1CT2RlUUM?oc=5
 - news | National Review via Google News | 2026-12-10 | Jessica Bates Wins Oregon Foster Care Challenge - National Review | https://news.google.com/rss/articles/CBMizAFBVV95cUxPY3E1QUNUdU1jaHY0U3hTVlNpcUYyNUwwTXhLRklWUFNPaXZ4RllMZTNEaGpZOGFlMDZBQVU2dVNFbl9na05KZFJtYmwxNENvR3BYRUYxSDUwdEljbFR5VVNRQ1VmX2lyTllQQzV2TFNNcEs1cFpZTUowUGZIM2s0MFA2RXc5MzlpS3dadGdod1AteC14cHhHdEp5Wm5iSDgybEVGbWZlV2Y4TzBKczJ3X3hpTm0xNFRJNFNHZ2dud3czVV81SUtOZnhBcUw?oc=5
 - news | National Review via Google News | 2026-12-11 | Why Are Fewer Men Going to College? - National Review | https://news.google.com/rss/articles/CBMifEFVX3lxTE9SeHF6LS1GWklRQkVDNlItWmM4WG9nU256ZzhXRDVJeGZjYTM2dy1YOE1QOHg4MlhFOVFwMXU2Vmc2TWNnMkgtaFZqRzItbFd3WW1SRkNhUXZ0ZldBazFKYmcwaVBfMzZTS2p5ODhqSXJXR1Y5anhBb1NTdEM?oc=5
 - news | National Review via Google News | 2026-12-14 | David Lisnard: France’s Mayor on a Mission - National Review | https://news.google.com/rss/articles/CBMic0FVX3lxTE5TQlpDZGJlZGh4UlBGYjV5aGp1Z2Z3RGMyRS16Tm1QbnpPOWdWTGJSZl9RdVIzQW4zU1IyRVZOSHRUdVFuZGpYTnpGRUk4MVRrbUFYUDJ3cndVeW9tQy1RRGhYaTFwWk90d0daMDBKOUg0OWM?oc=5
+- news | National Review via Google News | 2026-12-14 | Georgetown Law Professor Paul Butler’s Campaign for Racially Based Jury Nullification - National Review | https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSW1KRk9YQ0Y4c0Q5S09IYy1Zb1FNMFNCMkMyRXhMaEQ1a3kyU0lYMnJLOFQ4MmhRX0VOSkxBdUw3ZFoydS1hUXVtcldaUXpsMVY0a0kzM3cxSVJTNVRJZ1FBZVAtMU90TjM5WklXdURfdHAweDJHMW9uU2xpOFFleHVQV2VXeTBIX1haR1Y4YmkwMVRLTF9CbThhV21RTUpiX3dsZ1ZsQWJZNzlKMlZIblVsT3hQWWpzVGJSaVptNEVhRWEyNXJtN3ZYMnlaV2lQNUVXaDFEVQ?oc=5
 - news | National Review via Google News | 2026-12-15 | AOC’s Senate Bid Leaves Progressives Searching for a 2028 Leader - National Review | https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOTY3Yi03TEc0Y0ZrVWJvaHRwcktaZGFEd0Z4NDJKYWg4c3BoNUdnRGFObUZjS3JPVERZeXlmbGZ1OHFFQkVNdXFNVnlveFZEdnFhbjVaY0dQSWl6Q1BXMGNRajZ2ejliTmktVkRGVFJ6Rlp6QjVsTkFnV3BWaFpsYWNXMGd6ME5XWVQtYVhXdTNCTFBoTDhtNjJTdy1xemFiSHpGWUxnVmRsQ0VaYktCWWZRQ1ljRTB0?oc=5
 - news | National Review via Google News | 2026-12-15 | Iran War Dispute Must Not Derail America’s Defense Budget - National Review | https://news.google.com/rss/articles/CBMid0FVX3lxTE1kWWFKTk9wb01zOVEtRjR5M3g5aG9oZE5tcEFiQ0MwTEx5S3N4ZDFsUzRTNDlicU1KV3dRNFRsdzhkdFNvOXg2TmRWa2pCdHc5VUFHN1JCNUJLYTF3czdzc2VDUkpKZzJscDVWNG5tYk1Pb2ozS0M4?oc=5
+- news | National Review via Google News | 2026-12-15 | The ‘People’s Games’ Are a Business, Too - National Review | https://news.google.com/rss/articles/CBMigAFBVV95cUxNd1UxYS1kQlhzNDlITGxaUmZJZFQzMlNpSzZyN3FIOWdZX056cmJGNXhpeDFidnQxWkZ1NjZQekJCR2dPcmpNOGZuNF9STWVSNllFZnBVRUwtWmk4X0Vlbjk4YTdPazdpTDJqbEFlUi1WSnVJMm5XNlMwNVh1SzFjTQ?oc=5
+- news | National Review via Google News | 2026-12-15 | Opinion: Why Progressive Praise for Pritzker Rings Hollow - National Review | https://news.google.com/rss/articles/CBMiugFBVV95cUxPbUVwZ0lLRHAtYl9NbVBuWnBrZThLa1l1S3d1clJaMkFWUGNiaFNkNUVpQTRKcEdNY1EyZVoyU0RrSEcxYV8xOXh5QnU3Vm1lQmVlTWdObm4wcG5kNWZRTHYzZm01YWowM1J1WHp1Wkg0N193UTBKelhWV3BPdmtnc25EeUNWUW12TkZXMmlkbU85aWZZTDhJMzhXelhZM2I0NkpHNkU4bWR4MHhzazB5cUYzRHEtS0IwdUE?oc=5
 - news | Quillette | 2026-12-15 | The Selective Compassion of Progressive Politics | https://quillette.com/2026/12/15/the-selective-compassion-of-progressive-politics/
 - news | Reason | 2026-12-15 | A Notable Supreme Court Ruling on Digital Privacy | https://reason.com/2026/12/15/a-notable-supreme-court-ruling-on-digital-privacy/
 - news | Reason | 2026-12-15 | Today in Supreme Court History: December 15, 1791 | https://reason.com/volokh/2026/12/15/today-in-supreme-court-history-december-15-1791-11/
@@ -23,17 +37,37 @@
 - news | Reason | 2026-12-15 | Restoring Focus to G20 | https://reason.com/2026/12/15/restoring-focus-to-g20/
 - news | Reason | 2026-12-15 | Free Exercise and the Rights of Conscience | https://reason.com/volokh/2026/12/15/free-exercise-and-the-rights-of-conscience/
 - news | Reason | 2026-12-15 | Supreme Court Leaves Ten Commandments Mandates in Public Schools | https://reason.com/2026/12/15/supreme-court-leaves-ten-commandments-mandates-in-public-schools/
+- news | Reason | 2026-12-15 | Was Legalizing Sports Betting a Mistake? | https://reason.com/2026/12/15/was-legalizing-sports-betting-a-mistake/
+- news | Reason | 2026-12-15 | D.C. Circuit Rejects Challenge to Trump E.O. Excluding Some Federal Employees from Federal Labor Rules | https://reason.com/volokh/2026/12/15/d-c-circuit-rejects-challenge-to-trump-e-o-excluding-some-federal-employees-from-federal-labor-rules/
+- news | Reason | 2026-12-15 | The Security State Wants To Reauthorize Warrantless Surveillance ASAP | https://reason.com/2026/12/15/the-security-state-wants-to-reauthorize-warrantless-surveillance-asap/
+- news | Reason | 2026-12-15 | Why Do Cops Conduct Flock Searches? 'Just Because.' | https://reason.com/2026/12/15/why-do-cops-conduct-flock-searches-just-because/
+- news | Reason | 2026-12-15 | The COVID Backstory to the Supreme Court Case About Whether Zoning Codes Can Ban Private Prayer Gatherings | https://reason.com/2026/12/15/the-covid-backstory-to-the-supreme-court-case-about-whether-zoning-codes-can-ban-private-prayer-gatherings/
 - news | Spiked | 2026-12-15 | The curious case of the local councillor with eyes on the Kenyan senate | https://www.spiked-online.com/2026/12/15/the-curious-case-of-the-local-councillor-with-eyes-on-the-kenyan-senate/
+- news | Spiked | 2026-12-15 | The rape-gang scandal is the great social evil of our times | https://www.spiked-online.com/2026/12/15/the-rape-gang-scandal-is-the-great-social-evil-of-our-times/
+- news | Spiked | 2026-12-15 | Have social workers learned nothing from the rape-gangs scandal? | https://www.spiked-online.com/2026/12/15/have-social-workers-learned-nothing-from-the-rape-gangs-scandal/
+- news | The Advocate | 2026-12-11 | In Memoriam: 15 LGBTQ+ icons and allies who died in 2026 | https://www.advocate.com/news/people/lgbtq-icons-allies-died-2026
+- news | The Advocate | 2026-12-15 | Republican-appointed judge calls Trump’s anti-trans orders ‘gratuitously mean’ but may let them stand | https://www.advocate.com/politics/national/trump-anti-trans-orders-mean
+- news | The Advocate | 2026-12-15 | California deputy who beat a transgender teacher and tried to cover it up gets lengthy prison sentence | https://www.advocate.com/news/crime/california-deputy-beats-trans-man
+- news | The Advocate | 2026-12-15 | Former ‘pray the gay away’ ministry leader takes plea deal in sting targeting child sex predators | https://www.advocate.com/news/crime/alan-chambers-child-sex-offender
+- news | The Advocate | 2026-12-15 | Ohio Republicans are racing to squeeze in more anti-LGBTQ+ legislation before Christmas | https://www.advocate.com/politics/states/ohio-lgbtq-legislation-december-2026
+- news | The Advocate | 2026-12-15 | Montana judge blocks one of America’s most sweeping transgender bathroom bans. Rules it unconstitutional | https://www.advocate.com/politics/states/montana-transgender-bathroom-ban-unconstitutional
+- news | The Advocate | 2026-12-15 | Breaking news 12/15/26 | https://www.advocate.com/newsletter/breaking-news-12-15-26
+- news | The Advocate | 2026-12-15 | Border Patrol agent charged with murdering Alex Pretti, who protested Renee Good’s killing in Minnesota | https://www.advocate.com/news/crime/alex-pretti-killer-agent-charged
 - news | The Dispatch | 2026-12-15 | The Challenge of Defining Hate Crimes | https://thedispatch.com/newsletter/morning/the-challenge-of-defining-hate-crimes/
+- news | The Dispatch | 2026-12-15 | The Houthis Are Winning by Not Losing | https://thedispatch.com/newsletter/dispatch-national-security/houthis-saudi-arabia-mbs-yemen-war-iran/
 - news | The Free Press | 2026-12-15 | Mark Montgomery: Is AI Going to Kill Us All? | https://www.thefp.com/p/mark-montgomery-is-ai-going-to-kill-us-all
 - news | The Free Press | 2026-12-15 | Does China Still Control TikTok’s Algorithm? Plus. . . | https://www.thefp.com/p/does-china-still-control-tiktoks-algorithm-plus
 - news | The Free Press | 2026-12-15 | This Week in Canada: The Right to Life, Liberty, and Fentanyl | https://www.thefp.com/p/this-week-in-canada-the-right-to-life-liberty-fentanyl
+- news | The Free Press | 2026-12-15 | Coleman Hughes: What It Would Take for Me to Believe in God | https://www.thefp.com/p/coleman-hughes-god-belief-religion
 - news | The Nation | 2026-12-15 | Hannah Arendt In Her Time and In Ours | https://www.thenation.com/article/society/hannah-arendt-new-biography/
 - news | The Nation | 2026-12-15 | Pigeons | https://www.thenation.com/article/culture/pigeons/
 - news | The Nation | 2026-12-15 | Democrats Have a Mandate | https://www.thenation.com/article/society/congress-mandate-democrats-el-sayed/
 - news | The Nation | 2026-12-15 | The Illusions of Nathan Fielder and Lance Oppenheim’s “You Can See Everything” | https://www.thenation.com/article/culture/nathan-fielder-lance-oppenheim-you-can-see-everything-theranos/
 - news | The Nation | 2026-12-15 | The Midterm Blue Wave: A Historical Note | https://www.thenation.com/article/politics/the-midterm-blue-wavea-historical-note/
 - news | The Nation | 2026-12-15 | Inevitable Surprise | https://www.thenation.com/article/culture/inevitable-surprise/
+- news | The Nation | 2026-12-15 | How Kalshi Became the New Conquistador | https://www.thenation.com/article/society/kalshi-upending-native-american-casinos/
+- news | The Nation | 2026-12-15 | AR-15 | https://www.thenation.com/article/politics/ar-15/
+- news | The Nation | 2026-12-15 | The Anti-Corruption Crusaders Coming for Trumps’ Cronies | https://www.thenation.com/article/society/judiciary-sheldon-whitehouse-jamie-raskin/
 - news | The New Republic | 2026-12-15 | MAGA Erupts in Fury After James Talarico’s Epic Takedown of ICE, Trump | https://newrepublic.com/article/218992/maga-erupts-fury-james-talarico-epic-takedown-ice-trump
 - news | The New Republic | 2026-12-15 | Democrats Should Celebrate the DNC’s Super PAC and Dark Money Rules | https://newrepublic.com/article/218968/democrats-dnc-dark-money-ban
 - news | The New Republic | 2026-12-15 | A Better World Can’t Be Built on Taxing the Rich Alone | https://newrepublic.com/article/218945/progressives-anti-tax-slopulism-plutocrats
@@ -44,6 +78,20 @@
 - news | The New Republic | 2026-12-15 | Trump Cuts Off All Disaster Aid to Blue State in Vile Act of Revenge | https://newrepublic.com/post/218999/donald-trump-cuts-off-disaster-aid-fema-minnesota
 - news | The New Republic | 2026-12-15 | DOJ Says There Will Be “Harm and Death” if Trump Doesn’t Get His Arch | https://newrepublic.com/post/219013/department-justice-donald-trump-arch-harm-death
 - news | The New Republic | 2026-12-15 | Why Are Dems Playing Dead on FISA? | https://newrepublic.com/post/219010/democrats-fisa-702-surveillance
+- news | The New Republic | 2026-12-15 | Russia Celebrates as Trump Team Fawns Over Foreign Minister at G20 | https://newrepublic.com/post/219007/elon-musk-donald-trump-team-russia-minister-g20
+- news | The New Republic | 2026-12-15 | Trump’s G20 Dinner at Mar-a-Lago Was a Masterclass in Corruption | https://newrepublic.com/post/219020/trump-g20-dinner-mar-a-lago-masterclass-corruption-guest-list
+- news | The New Republic | 2026-12-15 | ICE Admits It Used Heart Emojis to Approve Arrests (Not Warrants) | https://newrepublic.com/post/219022/ice-admits-used-heart-emojis-approve-arrests-not-warrants
+- news | The New Republic | 2026-12-15 | Sherrod Brown Sworn in, Shrinking Senate GOP’s Majority in Final Days | https://newrepublic.com/post/219030/sherrod-brown-sworn-in-shrinking-senate-republican-majority-final-days
+- news | The New Republic | 2026-12-15 | Haley Stevens Is Actively Auditioning for a Job on Team Trump | https://newrepublic.com/post/219028/haley-stevens-begs-donald-trump-new-job-un
+- news | The New Republic | 2026-12-15 | Trump Forces G20 Leaders to Take Tacky Goody Bags | https://newrepublic.com/post/219032/donald-trump-g20-merch-goody-bag
+- news | The New Republic | 2026-12-15 | Democrats Lay Out Road Map for Investigating Trump’s Epstein Ties | https://newrepublic.com/post/219036/democrats-plan-investigate-trump-republicans-epstein
+- news | The New Republic | 2026-12-15 | Trump’s Rambling Prompts Massive Eye Roll From Armenian Prime Minister | https://newrepublic.com/post/219039/donald-trump-armenia-prime-minister-eye-roll-g20
+- news | The New Republic | 2026-12-15 | “Beyond Good, Beyond That”: Trump Brags About Close Ties to China’s Xi | https://newrepublic.com/post/219038/beyond-good-beyond-trump-brags-close-relationship-china-xi-g20
+- news | The New Republic | 2026-12-15 | The United Nations Is on the Brink of a Constitutional Crisis | https://newrepublic.com/article/218978/united-nations-secretary-general-constitutional-crisis
+- news | The New Republic | 2026-12-15 | Trump’s Envoys to Ukraine Refuse to Say That Russia Invaded | https://newrepublic.com/post/219042/donald-trump-jared-kushner-ukraine-russia-invaded
+- news | The New Republic | 2026-12-15 | Trump Ordered for Deposition as BBC Lawsuit Backfires | https://newrepublic.com/post/219048/donald-trump-deposition-bbc-lawsuit
+- news | The New Republic | 2026-12-15 | Trump Building Secret Plainclothes Army, Leaked Memo Reveals | https://newrepublic.com/post/219043/trump-building-secret-plainclothes-army-leaked-memo
+- news | The New Republic | 2026-12-15 | Minnesota Charges Federal Agent With Murder of Alex Pretti | https://newrepublic.com/post/219052/minnesota-charges-federal-agent-murder-alex-pretti
 - news | Vox | 2026-12-15 | Inside the harrowing experiments behind America’s cheap meat | https://www.vox.com/future-perfect/514322/university-livestock-farm-experimental-research
 - news | Vox | 2026-12-15 | Why “maybe” is the most diabolical party RSVP | https://www.vox.com/life/514189/no-one-rsvps-to-parties
 - news | Vox | 2026-12-15 | Why we’re so nostalgic for vintage Christmas lights | https://www.vox.com/videos/514341/why-were-so-nostalgic-for-vintage-christmas-lights
