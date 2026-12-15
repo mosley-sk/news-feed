@@ -1,4 +1,4 @@
-# culture — 2026-12-15 (Tokyo) — 61 items
+# culture — 2026-12-15 (Tokyo) — 84 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-14 | The 5 biggest GTA 6 moments of 2026 | https://mashable.com/entertainment/biggest-gta-6-moments-of-2026
@@ -32,6 +32,9 @@
 - news | Mashable | 2026-12-14 | How to watch the Avengers: Doomsday world premiere red carpet | https://mashable.com/entertainment/avengers-doomsday-premiere-red-carpet-how-to-watch
 - news | Mashable | 2026-12-14 | No more, please: Wrapped culture is out of control | https://mashable.com/life/wrapped-end-of-year-roundups-are-out-of-control
 - news | Mashable | 2026-12-14 | Trump Media is merging with a nuclear fusion company. Yes, you read that correctly. | https://mashable.com/tech/trump-media-tae-nuclear-fusion-merger
+- news | Mashable | 2026-12-14 | OpenAI launches Skydive, a much faster way for ChatGPT to use your Mac | https://mashable.com/tech/openai-launches-skydive-faster-way-to-use-chatgpt
+- news | Mashable | 2026-12-14 | You can now use Claude to make custom iPhone widgets | https://mashable.com/tech/claude-custom-iphone-widgets
+- news | Mashable | 2026-12-15 | Study links educational AI apps, worse cognitive performance | https://mashable.com/life/teens-educational-ai-cognitive-performance
 - news | Polygon | 2026-12-14 | Path of Exile 2 Sees Nearly a Million Players Online After 1.0 Launch | https://www.polygon.com/path-of-exile-2-steam-players-launch/
 - news | Polygon | 2026-12-14 | The Star Wars: KOTOR Remake Is Being Designed ‘The Way BioWare Thought 20 Years Ago’ | https://www.polygon.com/star-wars-kotor-remake-bioware-interview/
 - news | Polygon | 2026-12-14 | Star Wars: KOTOR Remake ‘Adding a Little Bit’ That Fans Have Been ‘Speculating’ Over for Years | https://www.polygon.com/star-wars-kotor-remake-interview/
@@ -51,6 +54,16 @@
 - news | Polygon | 2026-12-14 | Every Lord of the Rings: Hunt for Gollum Cast Member Officially Announced So Far | https://www.polygon.com/lotr-hunt-for-gollum-cast-anya-taylor-joy-kate-winslet-aragorn/
 - news | Polygon | 2026-12-14 | Magic's Avengers: Doomsday Secret Lair Reprints an Infamous $34 Card with Perfect Art | https://www.polygon.com/magic-the-gathering-new-marvel-dr-doom-secret-lair-drop/
 - news | Polygon | 2026-12-14 | Nintendo Is Officially Cracking Down on Switch eShop Slop in 2027 | https://www.polygon.com/nintendo-switch-eshop-content-guidelines-copycat-slop/
+- news | Polygon | 2026-12-14 | Where to find the Well of Souls in Path of Exile 2 | https://www.polygon.com/path-of-exile-2-poe2-the-well-of-souls-location-crafting-system/
+- news | Polygon | 2026-12-14 | How to defeat Plasmalax in Hollow Knight Silksong | https://www.polygon.com/hollow-knight-silksong-plasmalax-boss-how-to-defeat/
+- news | Polygon | 2026-12-14 | Apple's Sci-Fi Thriller Masterpiece Has One of the Best Seasons in TV History | https://www.polygon.com/severance-season-1-is-one-of-the-best-seasons-in-tv-history/
+- news | Polygon | 2026-12-14 | How to unlock Undersea fast travel in Hollow Knight: Silksong | https://www.polygon.com/hollow-knight-silksong-seaswimmer-undersea-fast-travel-how-to-unlock/
+- news | Polygon | 2026-12-14 | The Walking Dead Officially Returning With 3 New Spinoff Series | https://www.polygon.com/the-walking-dead-new-tv-series-dead-city-canceled-2027/
+- news | Polygon | 2026-12-14 | Saltbreak Manor walkthrough in Hollow Knight Silksong | https://www.polygon.com/hollow-knight-silksong-sea-of-sorrow-saltbreak-manor/
+- news | Polygon | 2026-12-14 | How to unlock fishing in Hollow Knight Silksong | https://www.polygon.com/hollow-knight-silksong-fishing-unlock/
+- news | Polygon | 2026-12-14 | KOTOR Remake’s Cast Knows the Stakes Are High: ‘The Pressure Is Huge’ | https://www.polygon.com/kotor-remake-ben-starr-jennifer-hale-alix-wilton-regan-interview/
+- news | Polygon | 2026-12-14 | It’s Officially the End of an Era for Modern Star Trek | https://www.polygon.com/star-trek-alex-kurtzman-leaving-cbs-2027/
+- news | Polygon | 2026-12-14 | Alan Ritchson's New Heist Movie Officially Sends Reacher Star to Back No. 1 on Streaming | https://www.polygon.com/alan-ritchson-christmas-movie-man-with-the-bag-streaming-prime-video/
 - news | Rolling Stone | 2026-12-14 | ‘Cuba Is Next’: The Blacked Out and Hungry Island in Free Fall | https://www.rollingstone.com/politics/politics-features/cuba-free-fall-trump-1235673577/
 - news | Rolling Stone | 2026-12-14 | David Bowie to Receive U.N.’s Inaugural Global Limelight Award | https://www.rollingstone.com/music/music-news/david-bowie-receive-un-inaugural-global-limelight-award-1235674760/
 - news | Rolling Stone | 2026-12-14 | Christopher Nolan: ‘Movies Are Too Important to Me to Half-Ass It’ | https://www.rollingstone.com/tv-movies/tv-movie-features/christopher-nolan-the-odyssey-interview-1235673968/
@@ -62,3 +75,13 @@
 - news | Rolling Stone | 2026-12-14 | Andy Serkis Admires His Precious in ‘The Lord of the Rings: The Hunt for Gollum’ Teaser Trailer | https://www.rollingstone.com/tv-movies/tv-movie-news/the-lord-of-the-rings-the-hunt-for-gollum-teaser-trailer-1235675697/
 - news | Rolling Stone | 2026-12-14 | Have We Finally Seen the End of Club Chalamet? | https://www.rollingstone.com/culture/culture-news/club-chalamet-retirement-fandom-connor-storrie-redux-1235675708/
 - news | Rolling Stone | 2026-12-14 | Sheryl Crow, Lyle Lovett, Chris Isaak to Make Opry Debuts at Special ‘ACL’ Crossover | https://www.rollingstone.com/music/music-country/sheryl-crow-lyle-lovett-acl-on-tour-grand-ole-opry-1235675732/
+- news | Rolling Stone | 2026-12-14 | Noah Kahan, Olivia Rodrigo, Chappell Roan Give Support to Massachusetts Ticket Resale Cap Bill | https://www.rollingstone.com/music/music-news/noah-kahan-olivia-rodrigo-chappell-roan-great-divide-bill-1235675960/
+- news | Rolling Stone | 2026-12-14 | Where to Stream ‘The Voice’ Season 30 Finale Online Free | https://www.rollingstone.com/tv-movies/tv-movie-news/stream-the-voice-season-30-finale-online-free-1235675715/
+- news | Rolling Stone | 2026-12-14 | How the Milwaukee Mosque Shooter Became an Internet Punchline | https://www.rollingstone.com/culture/culture-features/milwaukee-mosque-shooting-far-right-memes-1235675709/
+- news | Rolling Stone | 2026-12-14 | Who’s the Villain of the ‘Avengers: Doomsday’ Set? | https://www.rollingstone.com/tv-movies/tv-movie-news/avengers-doomsday-set-villain-1235675984/
+- news | Rolling Stone | 2026-12-14 | Yes Rocker Steve Howe Settles ‘Dare to Know’ Copyright Infringement Lawsuit | https://www.rollingstone.com/music/music-news/yes-steve-howe-sony-settle-dare-to-know-copyright-lawsuit-1235676046/
+- news | Rolling Stone | 2026-12-14 | ‘The Breakdown’: Ashe Details The Making of Her Breakthrough Hit ‘Stop The Wedding!’ | https://www.rollingstone.com/music/music-news/the-breakdown-ashe-stop-the-wedding-1235676048/
+- news | Rolling Stone | 2026-12-15 | Dionne Warwick Appears to Announce Retirement, Thanks Fans for the ‘Love, the Care, and the Attention’ | https://www.rollingstone.com/music/music-news/dionne-warwick-announces-retirement-1235676077/
+- news | Rolling Stone | 2026-12-15 | YNW Melly ‘Greatly Relieved’ as Prosecutors Drop Death Penalty Bid Ahead of Double-Murder Retrial | https://www.rollingstone.com/music/music-news/ynw-melly-prosecutors-death-penalty-double-murder-retrial-1235676088/
+- news | Rolling Stone | 2026-12-15 | Trump Halts Disaster Aid to Minnesota | https://www.rollingstone.com/politics/politics-news/trump-halts-disaster-aid-minnesota-1235676104/
+- news | Rolling Stone | 2026-12-15 | Frankie Valli in ICU After Being Hospitalized | https://www.rollingstone.com/music/music-news/frankie-valli-hospitalized-icu-1235676135/

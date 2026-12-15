@@ -1,4 +1,4 @@
-# science — 2026-12-15 (Tokyo) — 85 items
+# science — 2026-12-15 (Tokyo) — 106 items
 # kind | source | published | title | link
 
 - journal | Nature | 2026-12-14 | Author Correction: Mitochondrial origins of the pressure to sleep | https://www.nature.com/articles/s41586-026-11527-y
@@ -19,6 +19,7 @@
 - journal | Nature Communications | 2026-12-14 | Author Correction: A second yearly booster dose of the VLA15 Lyme borreliosis vaccine candidate in healthy individuals | https://www.nature.com/articles/s41467-026-81058-7
 - journal | Nature Communications | 2026-12-14 | Author Correction: Confined-hydrogel fluidic memristor crossbar array for neuromorphic computing | https://www.nature.com/articles/s41467-026-81059-6
 - journal | Nature Communications | 2026-12-14 | A multifunctional integrated conical nanomotor platform based on metal-phenolic networks for plant disease management | https://www.nature.com/articles/s41467-026-80057-y
+- journal | Nature Communications | 2026-12-15 | Light and interception capacity shape ecosystem light use efficiency globally | https://www.nature.com/articles/s41467-026-80386-y
 - news | New Scientist | 2026-12-14 | What the maths problems AI can’t solve reveal about the limits of knowledge | https://www.newscientist.com/article/2600823-what-the-maths-problems-ai-cant-solve-reveal-about-the-limits-of-knowledge/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-14 | Australia’s week of cyber chaos is a taste of things to come | https://www.newscientist.com/article/2604188-australias-week-of-cyber-chaos-is-a-taste-of-things-to-come/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-14 | Kim Stanley Robinson imagines Antarctica in 2033 | https://www.newscientist.com/article/2601200-kim-stanley-robinson-imagines-antarctica-in-2033/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
@@ -77,6 +78,26 @@
 - news | Phys.org | 2026-12-14 | The UK land use paradox: Demanding more could mean achieving less for climate, nature and food | https://phys.org/news/2026-12-uk-paradox-demanding-climate-nature.html
 - news | Phys.org | 2026-12-14 | How do jellyfish, mosquitoes and hummingbirds taste food? | https://phys.org/news/2026-12-jellyfish-mosquitoes-hummingbirds-food.html
 - news | Phys.org | 2026-12-14 | Slime mold rhythms offer clues to how it tackles complex problems without a nervous system | https://phys.org/news/2026-12-slime-mold-rhythms-clues-tackles.html
+- news | Phys.org | 2026-12-14 | Sheep learn to follow drones to food | https://phys.org/news/2026-12-sheep-drones-food.html
+- news | Phys.org | 2026-12-14 | Rapidly growing African cities face mounting challenge from unmanaged waste | https://phys.org/news/2026-12-rapidly-african-cities-mounting-unmanaged.html
+- news | Phys.org | 2026-12-14 | Reconfigurable photonic device uses light to reprogram its own optical state | https://phys.org/news/2026-12-reconfigurable-photonic-device-reprogram-optical.html
+- news | Phys.org | 2026-12-14 | Chemical diversity may matter more than biodiversity for healthy ecosystems—new study | https://phys.org/news/2026-12-chemical-diversity-biodiversity-healthy-ecosystems.html
+- news | Phys.org | 2026-12-14 | Reordered reactions help explain how a light-driven protein pumps protons in reverse | https://phys.org/news/2026-12-reordered-reactions-driven-protein-protons.html
+- news | Phys.org | 2026-12-14 | From forests to grasslands, mostly undisturbed ecosystems keep absorbing carbon despite climate extremes | https://phys.org/news/2026-12-forests-grasslands-undisturbed-ecosystems-absorbing.html
+- news | Phys.org | 2026-12-14 | Beyond distance: What else shapes energy transfer between fluorescent proteins? | https://phys.org/news/2026-12-distance-energy-fluorescent-proteins.html
+- news | Phys.org | 2026-12-14 | Light changes the color of ultrathin metal surfaces by shifting nanoscale gaps | https://phys.org/news/2026-12-ultrathin-metal-surfaces-shifting-nanoscale.html
+- news | Phys.org | 2026-12-14 | DNA tetrahedra carry controlled numbers of atomically precise gold nanoclusters | https://phys.org/news/2026-12-dna-tetrahedra-atomically-precise-gold.html
+- news | Phys.org | 2026-12-14 | How employment agents can help people with disabilities find meaningful work | https://phys.org/news/2026-12-employment-agents-people-disabilities-meaningful.html
+- news | Phys.org | 2026-12-14 | Blind mole rats banging their heads against tunnel walls can send surprisingly personalized messages | https://phys.org/news/2026-12-mole-rats-tunnel-walls-personalized.html
+- news | Phys.org | 2026-12-14 | Researchers find evidence of explosive volcanic eruptions deep in the Pacific | https://phys.org/news/2026-12-evidence-explosive-volcanic-eruptions-deep.html
+- news | Phys.org | 2026-12-14 | Hiding in plain sight: The most effective octopus camouflage tactics, revealed | https://phys.org/news/2026-12-plain-sight-effective-octopus-camouflage.html
+- news | Phys.org | 2026-12-14 | World's water crisis shaped by unequal drought recovery | https://phys.org/news/2026-12-world-crisis-unequal-drought-recovery.html
+- news | Phys.org | 2026-12-14 | Molecular cages control the pace of enzyme reactions without shutting enzymes down | https://phys.org/news/2026-12-molecular-cages-pace-enzyme-reactions.html
+- news | Phys.org | 2026-12-14 | Sweater science: Teaching an old fiber new tricks | https://phys.org/news/2026-12-sweater-science-fiber.html
+- news | Phys.org | 2026-12-15 | Shadow economy linked to rising house prices, global study finds | https://phys.org/news/2026-12-shadow-economy-linked-house-prices.html
+- news | Phys.org | 2026-12-15 | A first-order polarization process as an alternative to antiferroelectricity | https://phys.org/news/2026-12-polarization-alternative-antiferroelectricity.html
+- news | Phys.org | 2026-12-15 | Newly discovered trick for controlling light in fish could inspire smart materials | https://phys.org/news/2026-12-newly-fish-smart-materials.html
+- news | Phys.org | 2026-12-15 | Chinese probe collects sample from rocky asteroid—so what's next? | https://phys.org/news/2026-12-chinese-probe-sample-rocky-asteroid.html
 - news | Quanta Magazine | 2026-12-14 | A Protein-Folding Expert Would Like a Word With Mathematicians | https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/
 - news | Science (news) | 2026-12-14 | First all-white adult panda spotted in wild | https://www.science.org/content/article/first-all-white-adult-panda-spotted-wild
 - news | ScienceDaily top science | 2026-12-14 | Widely used osteoarthritis drug just failed its biggest clinical test yet | https://www.sciencedaily.com/releases/2026/12/261212075400.htm

@@ -1,4 +1,4 @@
-# development — 2026-12-15 (Tokyo) — 18 items
+# development — 2026-12-15 (Tokyo) — 21 items
 # kind | source | published | title | link
 
 - official | GitHub Changelog | 2026-12-14 | Package firewall now supports Python packages | https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/
@@ -9,6 +9,7 @@
 - news | InfoQ | 2026-12-14 | Netflix Previews ja, a Terminal Development Environment for Java Modules, Maven, and Gradle | https://www.infoq.com/news/2026/12/netflix-ja-java-module-toolchain/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
 - news | InfoQ | 2026-12-14 | Java News Roundup: Yupiik BundleBee, ADK for Kotlin, Spring Tools, Azul Payara, JBang, Hibernate | https://www.infoq.com/news/2026/12/java-news-roundup-dec07-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
 - news | InfoQ | 2026-12-14 | AWS Open-Sources Tokenomics Framework to Control AI Agent Costs | https://www.infoq.com/news/2026/12/aws-tokenomics-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+- news | InfoQ | 2026-12-14 | Cloudflare Cuts DNS Build Delay and Memory Use with Targeted Zone Builds | https://www.infoq.com/news/2026/12/cloudflare-targeted-dns-builds/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
 - blog | JetBrains | 2026-12-14 | Compose Multiplatform Turns 5: Stories From the Team and the Community | https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-turns-5-stories-from-the-team-and-the-community/
 - blog | JetBrains | 2026-12-14 | The State of PHP 2026: Key Insights | https://blog.jetbrains.com/phpstorm/2026/12/the-state-of-php-2026-key-insights/
 - blog | JetBrains | 2026-12-14 | Kotlin Toolchain 0.15: Kotlin 2.5 and KAR Format Support | https://blog.jetbrains.com/kotlin/2026/12/kotlin-toolchain-0-15-kotlin-2-5-and-kar-format-support/
@@ -19,3 +20,5 @@
 - news | The New Stack | 2026-12-14 | “Mainstream harnesses have grown heavy”: Microsoft open-sourced a Bash-only agent that outscores Claude Code and Codex | https://thenewstack.io/microsoft-freehand-agent-harness/
 - news | The New Stack | 2026-12-14 | DeepSeek’s cheapest AI model just beat GPT-6.2 Sol and Claude Opus 5.5 on a coding benchmark | https://thenewstack.io/deepseek-flash-parallel-calls/
 - news | The New Stack | 2026-12-14 | Muse Ember 1.1 vs. Claude Haiku 5.5: More accurate at a fifth of the cost | https://thenewstack.io/muse-ember-claude-haiku/
+- news | The New Stack | 2026-12-14 | OpenCode wants to stop AI coding agents from rewriting the same code over and over | https://thenewstack.io/opencode-persistent-javascript-repl/
+- blog | WebKit | 2026-12-14 | WebKit Features for Safari 27.3 | https://webkit.org/blog/18661/webkit-features-for-safari-27-3/

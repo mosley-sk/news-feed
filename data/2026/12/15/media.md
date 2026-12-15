@@ -1,4 +1,4 @@
-# media — 2026-12-15 (Tokyo) — 110 items
+# media — 2026-12-15 (Tokyo) — 149 items
 # kind | source | published | title | link
 
 - news | Adweek | 2026-12-14 | Meta’s Muse Drove 9X More Conversions Than ChatGPT for This Tea Brand | https://www.adweek.com/media/metas-muse-drove-9x-more-conversions-than-chatgpt-for-this-tea-brand/
@@ -9,6 +9,7 @@
 - news | Adweek | 2026-12-14 | Why Most Brand Rules Are Made Up ft. Hanna Andersson’s Grace Wong | https://www.adweek.com/brand-marketing/why-most-brand-rules-are-made-up-ft-hanna-anderssons-grace-wong/
 - news | Adweek | 2026-12-14 | Wednesday, Dec. 9 Daily Cable News Ratings: MS NOW No.2 in Primetime Demo | https://www.adweek.com/tvnewser/wednesday-dec-9-2026-daily-cable-news-ratings/
 - news | Adweek | 2026-12-14 | Clear Channel Outdoor Makes Senior Leadership Changes | https://www.adweek.com/media/clear-channel-outdoor-makes-senior-leadership-changes/
+- news | Adweek | 2026-12-14 | George Ivie Will Step Down as Media Rating Council CEO | https://www.adweek.com/media/george-ivie-will-step-down-as-media-rating-council-ceo/
 - news | Billboard | 2026-12-14 | Rosalía LUX Tour Concert Film Coming to Amazon Music & Prime Video | https://www.billboard.com/music/latin/rosalia-lux-tour-film-amazon-release-date-1236404563/
 - news | Billboard | 2026-12-14 | Andrew Gold & Ron Miller Posthumously Inducted Into Songwriters Hall of Fame | https://www.billboard.com/music/awards/andrew-gold-ron-miller-songwriters-hall-of-fame-inducted-1236403827/
 - news | Billboard | 2026-12-14 | 2027 Entertainment Law Initiative Event to Honor Attorney Louise C. West: ‘Tireless Advocate for Pay Parity’ | https://www.billboard.com/pro/entertainment-law-initiative-2027-event-honor-louise-c-west/
@@ -28,6 +29,16 @@
 - news | Billboard | 2026-12-14 | Walt Disney Still Holds These 5 Oscar Records, 60 Years After His Death | https://www.billboard.com/lists/walt-disney-still-holds-these-5-oscar-records-nearly-60-years-after-his-death/
 - news | Billboard | 2026-12-14 | Wham!’s ‘Last Christmas’ Leads All-Holiday Top 10 on Billboard Global 200 | https://www.billboard.com/music/chart-beat/wham-last-christmas-global-charts-all-holiday-1236406273/
 - news | Billboard | 2026-12-14 | Watch Snoop Dogg Show Off His Gold Card at McDonald’s: ‘I’m Paying for Everybody’s Food Tonight’ | https://www.billboard.com/music/rb-hip-hop/snoop-dogg-gold-card-mcdonalds-1236406127/
+- news | Billboard | 2026-12-14 | The Best K-Pop Holiday Gifts, According to a Fan Who’s Attended More Than 100 Concerts Over the Years | https://www.billboard.com/culture/product-recommendations/best-k-pop-gifts-official-fan-merch-collabs-buy-online-2026-1236406427/
+- news | Billboard | 2026-12-14 | ‘WWE Raw’ (2027): Here’s How to Shop Affordable Tour Tickets Online | https://www.billboard.com/culture/product-recommendations/wwe-raw-2027-tour-shop-buy-tickets-online-1236404129/
+- news | Billboard | 2026-12-14 | Dance Festival & Entertainment Company Breakaway Names Piper Heitzler Chief Revenue Officer | https://www.billboard.com/pro/dance-festival-breakaway-piper-heitzler-chief-revenue/
+- news | Billboard | 2026-12-14 | Phoebe Bridgers Postpones U.K. Shows as She’s ‘Never Been Sicker in My Life’: ‘I Will Make It Up to You’ | https://www.billboard.com/music/music-news/phoebe-bridgers-postpones-uk-sick-1236406627/
+- news | Billboard | 2026-12-14 | Trump Gets Power to Name Top U.S. Copyright Official Via Congressional Funding Bill | https://www.billboard.com/pro/trump-power-name-top-copyright-official-funding-bill/
+- news | Billboard | 2026-12-14 | Billboard’s Music Industry Events Calendar | https://www.billboard.com/pro/music-industry-events-calendar-festivals-awards-conferences/
+- news | Billboard | 2026-12-15 | David Bowie Named UN’s Inaugural Global Limelight Award Honoree | https://www.billboard.com/music/awards/david-bowie-united-nations-global-limelight-award-honoree-1236406669/
+- news | Billboard | 2026-12-15 | Ella Langley’s 2027 Dandelion Tour Sold Out Quickly, But Here’s How You Can Still Buy Tickets Online | https://www.billboard.com/culture/product-recommendations/where-to-buy-ella-langley-2027-dandelion-tour-tickets-1236399635/
+- news | Billboard | 2026-12-15 | Dionne Warwick Announces Retirement From Performing After 66 Years: ‘Over & Out’ | https://www.billboard.com/music/rb-hip-hop/dionne-warwick-retires-performing-statement-1236406648/
+- news | Billboard | 2026-12-15 | Usher & Chris Brown Champion Each Other as Kings of R&B at Final Tour Date: ‘Two Kings, One Stage’ | https://www.billboard.com/music/rb-hip-hop/usher-chris-brown-kings-rb-tour-ends-tampa-bay-concert-1236406465/
 - news | Deadline | 2026-12-14 | ‘Capturing Bigfoot’ Film Getting UK Release With Sky | https://deadline.com/2026/12/capturing-bigfoot-film-getting-uk-release-with-sky-1237249390/
 - news | Deadline | 2026-12-14 | San Sebastian Confirms New Executive Team | https://deadline.com/2026/12/san-sebastian-executive-team-2027-1237249397/
 - news | Deadline | 2026-12-14 | AMC Theatres Seeing $100M+ Combined Presales Record For ‘Doomsday’ & ‘Dune 3’ | https://deadline.com/2026/12/doomsday-dune-3-amc-presales-record-box-office-1237249305/
@@ -50,6 +61,18 @@
 - news | Deadline | 2026-12-14 | ‘How To Train Your Dragon 2’ To Fly Earlier In Summer; Emma Stone & Chris Pine Rom-Com ‘The Catch’ Undated | https://deadline.com/2026/12/how-to-train-your-dragon-2-the-catch-release-date-change-1237249885/
 - news | Deadline | 2026-12-14 | ‘Wild Horse Nine’, ‘I Play Rocky’, ‘Obession’, ‘Elsinore’, Tarantino’s ‘Cliff Booth’ Among Screenplays Ineligible For WGA Awards | https://deadline.com/2026/12/wild-horse-nine-i-play-rocky-screenplays-ineligible-wga-1237249835/
 - news | Deadline | 2026-12-14 | Alex Okuliar To Join Skydance As Head Of Litigation | https://deadline.com/2026/12/alex-okuliar-skydance-litigation-1237249881/
+- news | Deadline | 2026-12-14 | UFC And Zuffa Boxing To Hold First Matches In Kazakhstan | https://deadline.com/2026/12/ufc-zuffa-boxing-tko-kazakhstan-1237249883/
+- news | Deadline | 2026-12-14 | Alex Kurtzman Leaving CBS Studios After 15 Years & 8 ‘Star Trek’ Series As He Eyes Next Chapter | https://deadline.com/2026/12/alex-kurtzman-leaving-cbs-studios-star-trek-whats-next-1237248890/
+- news | Deadline | 2026-12-14 | Meg Cabot’s ‘Kissing Cowboys’ Series Adaptation In Works At Hulu With Erin & Sara Foster Producing | https://deadline.com/2026/12/kissing-cowboys-ya-series-adaptation-hulu-erin-sara-foster-1237249673/
+- news | Deadline | 2026-12-14 | Tammy Golihew Leaving Amazon MGM Studios As Head Of Series Corporate Communications | https://deadline.com/2026/12/tammy-golihew-leaving-amazon-mgm-studios-communications-1237249355/
+- news | Deadline | 2026-12-14 | ‘High Potential’ Adds Judy Greer, Esai Morales, Tone Bell & More To Season 3 | https://deadline.com/2026/12/high-potential-season-3-judy-greer-esai-morales-tone-bell-1237249920/
+- news | Deadline | 2026-12-14 | ‘The Gilded Age’s Kelley Curran Signs With Paradigm | https://deadline.com/2026/12/the-gilded-age-kelley-curran-paradigm-agency-1237249899/
+- news | Deadline | 2026-12-14 | Snoop Dogg & Roc Nation’s Lenny S. Join South Florida-Set Hip-Hop Feature ‘Savage Lands’ As Executive Producers | https://deadline.com/2026/12/snoop-dogg-lenny-s-savage-lands-executive-producers-1237249690/
+- news | Deadline | 2026-12-14 | ‘Crystal Lake’ Renewed For Season 2 At Peacock | https://deadline.com/2026/12/crystal-lake-renewed-season-2-peacock-1237249987/
+- news | Deadline | 2026-12-14 | ‘Star Trek’s Next Frontier: New Series For HBO – The Dish | https://deadline.com/2026/12/star-trek-series-hbo-development-1237248859/
+- news | Deadline | 2026-12-15 | How ‘Nocturne’ Star & EP Zazie Beetz Took A Deep Dive Into The Psychology Of Sociopaths And Psychopaths | https://deadline.com/2026/12/nocturne-zazie-beetz-stephen-graham-interview-1237249940/
+- news | Deadline | 2026-12-15 | Urgent Care: WBTV Takes ‘The Pitt’ Dispute To California Supreme Court To Halt Crichton Estate Trial Bid | https://deadline.com/2026/12/the-pitt-crichton-lawsuit-latest-1237250039/
+- news | Deadline | 2026-12-15 | L.A. Lakers Face TV Crisis As Charter’s Spectrum SportsNet Halts $200M Annual Rights Payments | https://deadline.com/2026/12/los-angeles-lakers-tv-crisis-charter-spectrum-sportsnet-local-sports-rights-1237250173/
 - news | Digiday | 2026-12-14 | The case for independent buying as more ad platforms control media and measurement | https://digiday.com/sponsored/the-case-for-independent-buying-as-more-ad-platforms-control-media-and-measurement/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
 - news | Music Ally | 2026-12-14 | Yourope and FEAT publish guide to help promoters fight ticket touts | https://musically.com/2026/12/14/yourope-and-feat-publish-guide-to-help-promoters-fight-ticket-touts/
 - news | Music Ally | 2026-12-14 | Study suggests Americans regret social media more than music | https://musically.com/2026/12/14/study-suggests-americans-regret-social-media-more-than-music/
@@ -95,6 +118,8 @@
 - news | The Ankler | 2026-12-14 | 🎧 Zoe Saldaña & Nicole Kidman on the Brutality and Humanity of ‘Lioness’ | https://theankler.com/zoe-saldana-nicole-kidman-lioness-video-interview/
 - news | The Ankler | 2026-12-14 | Exclusive: A Range Alum’s New Studio Bets on the Next ‘Backrooms’ | https://theankler.com/sidewalk-kai-gayoso-creator-filmmaker-studio/
 - news | The Ankler | 2026-12-14 | The Twins Who Took Virginia Woolf to Nigeria | https://theankler.com/the-twins-who-took-virginia-woolf-to-nigeria/
+- news | The Ankler | 2026-12-14 | Dunesday: A $500M Band-Aid for 3 Months of Flops | https://theankler.com/dunesday-a-500m-band-aid-for-3-months-of-flops/
+- news | The Ankler | 2026-12-14 | Exclusive: Alex Kurtzman’s Farewell Letter as He Exits ‘Star Trek,’ Skydance | https://theankler.com/alex-kurtzman-leaves-star-trek-farewell-letter/
 - news | TheWrap | 2026-12-14 | ‘The Voice: Celebrity’ Locks February Premiere on NBC, Reveals 18 Contestants | https://www.thewrap.com/creative-content/tv-shows/the-voice-celebrity-release-date-nbc-cast/
 - news | TheWrap | 2026-12-14 | Time Is Running Out for the Federal Film Tax Credit. Here’s What Happens if It Gets Punted to 2027 | https://www.thewrap.com/industry-news/public-policy-legal/state-of-federal-film-tax-credit-analysis/
 - news | TheWrap | 2026-12-14 | ‘Avengers: Doomsday,’ ‘Dune: Part Three’ Break AMC Presale Record to Top $100 Million | https://www.thewrap.com/industry-news/box-office/avengers-doomsday-dune-part-three-amc-presale-record/
@@ -111,3 +136,17 @@
 - news | TheWrap | 2026-12-14 | ‘How to Train Your Dragon 2’ Moves Up as Universal Pulls ‘The Catch’ From Slate | https://www.thewrap.com/creative-content/movies/how-to-train-your-dragon-2-may-release-date/
 - news | TheWrap | 2026-12-14 | Christopher Nolan Defends Gen Z as ‘Very Sophisticated Viewers,’ Says Attention Span Concerns Are ‘BS’ | https://www.thewrap.com/creative-content/movies/christopher-nolan-defends-gen-z-moviegoers/
 - news | TheWrap | 2026-12-14 | Gore Verbinski Returns to Studio Filmmaking With ‘The Saint’ Reboot at Paramount | https://www.thewrap.com/creative-content/movies/the-saint-gore-verbinski-paramount-announced/
+- news | TheWrap | 2026-12-14 | Paramount Renews Production Deal With Lorenzo di Bonaventura | https://www.thewrap.com/media-platforms/film-studios/paramount-renews-production-deal-with-lorenzo-di-bonaventura/
+- news | TheWrap | 2026-12-14 | Kevin Feige Is ‘Of Course’ Open to James Gunn Returning to Direct in the MCU | https://www.thewrap.com/creative-content/movies/kevin-feige-open-james-gunn-returning-mcu/
+- news | TheWrap | 2026-12-14 | Peacock’s ‘Crystal Lake’ Renewed for Season 2 From A24 and Creator Brad Caleb Kane | https://www.thewrap.com/creative-content/tv-shows/crystal-lake-season-2-renewed-peacock-a24/
+- news | TheWrap | 2026-12-14 | Christopher Abbott Says He Wasn’t Asked to Participate in ‘Girls’ Revival, But There’s No Beef With Lena Dunham | https://www.thewrap.com/creative-content/tv-shows/christopher-abbott-not-asked-to-join-girls-revival/
+- news | TheWrap | 2026-12-14 | Dionne Warwick Retires at 86: ‘I Think It’s About Time’ | https://www.thewrap.com/creative-content/music/dionne-warwick-retires-at-86/
+- news | TheWrap | 2026-12-15 | David Corenswet Teases More Scenes With Nicholas Hoult in ‘Man of Tomorrow’ | https://www.thewrap.com/creative-content/movies/david-corenswet-teases-more-scenes-with-nicholas-hoult-man-of-tomorrow/
+- news | TheWrap | 2026-12-15 | ‘NBC100’ Live Celebration Gathers 4.7 Million Viewers Across NBC and Peacock | Exclusive | https://www.thewrap.com/media-platforms/tv/nbc100-live-celebration-ratings-nbc-peacock/
+- news | TheWrap | 2026-12-15 | Warner Bros. TV Asks California Supreme Court to Halt ‘The Pitt’ Lawsuit Going to Trial | https://www.thewrap.com/industry-news/public-policy-legal/warner-bros-tv-petition-the-pitt-trial-court-order/
+- news | TheWrap | 2026-12-15 | Zendaya Says She’s ‘Earned’ a Bit More Openness While Navigating Fame: ‘Spent So Much of My Life Guarded’ | https://www.thewrap.com/culture-lifestyle/culture/zendaya-openness-while-navigating-fame-dune-part-three/
+- news | TheWrap | 2026-12-15 | ‘Avengers: Doomsday’ Premiere: James Marsden, Letitia Wright and Simu Liu Hit the Green Carpet | https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-premiere-photos-red-carpet/
+- news | Tubefilter | 2026-12-14 | Top 50 Most Viewed YouTube Channels Worldwide • Week Of 12/13/2026 | https://www.tubefilter.com/2026/12/14/top-50-most-viewed-youtube-channels-worldwide-week-of-12-13-2026/
+- news | Tubefilter | 2026-12-14 | Top 50 Most Subscribed YouTube Channels Worldwide • Week Of 12/13/2026 | https://www.tubefilter.com/2026/12/14/top-50-most-subscribed-youtube-channels-worldwide-week-of-12-13-2026/
+- news | Tubefilter | 2026-12-15 | The owner of Politico and Business Insider is incubating creator talent alongside its editorial brands | https://www.tubefilter.com/2026/12/14/axel-springer-creators-politico-business-insider-morning-brew/
+- news | Tubefilter | 2026-12-15 | Meta allegedly planned to cut up millions of books for AI training | https://www.tubefilter.com/2026/12/14/meta-project-vellum-books-for-ai-training/

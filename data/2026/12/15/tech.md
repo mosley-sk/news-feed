@@ -1,4 +1,4 @@
-# tech — 2026-12-15 (Tokyo) — 136 items
+# tech — 2026-12-15 (Tokyo) — 139 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-14 | Goodbye Marathon, the Most Beautiful and Tragic Game I Ever Played | https://www.404media.co/goodbye-marathon-the-most-beautiful-and-tragic-game-i-ever-played-symbiosis-update/
@@ -32,6 +32,8 @@
 - news | Hacker News (200+ points) | 2026-12-14 | No home | https://ethanmarcotte.com/wrote/no-home/
 - news | Hacker News (200+ points) | 2026-12-14 | Permission received from Arm to keep running this site | https://arm.jonpalmisc.com/?date=20261214
 - news | Hacker News (200+ points) | 2026-12-14 | Skydive | https://openai.com/index/meet-skydive/
+- news | Hacker News (200+ points) | 2026-12-14 | Technical Review at Oxide | https://rfd.shared.oxide.computer/rfd/0801
+- news | Hacker News (200+ points) | 2026-12-14 | MacBooks can feel what you type: read keystrokes from the built-in motion sensor | https://github.com/ds-kimi/keytremor
 - blog | Hugging Face blog | 2026-12-14 | Programmatic Inference: Compiling Requests into Self-Verifying Programs | https://huggingface.co/blog/ibm-research/programmatic-inference
 - news | IEEE Spectrum | 2026-12-14 | IEEE TryEngineering At 20 Continues to Inspire Future Engineers | https://spectrum.ieee.org/tryengineering-at-20
 - news | MIT Technology Review | 2026-12-14 | The Download: AI clones of doctors and not-quite-breakthroughs | https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/
@@ -97,6 +99,7 @@
 - news | Techmeme | 2026-12-14 | Sources: in a first, Anthropic agreed to subsidize financing for a data center, covering interest costs above an 8.6% yield on a $5.25B TeraWulf junk bond (Bloomberg) | https://www.techmeme.com/261214/p53#a261214p53
 - news | Techmeme | 2026-12-15 | Sources: as Trump pushed for Huang's return, DNI Clayton connected Nvidia's counsel to Vance's national security adviser, who said Huang was not a natsec threat (New York Times) | https://www.techmeme.com/261214/p54#a261214p54
 - news | Techmeme | 2026-12-15 | A bipartisan coalition of 24 states, led by Ohio and New York, sues the CFTC, claiming its new prediction market rules unlawfully permit sports betting (Marshall Cohen/CNN) | https://www.techmeme.com/261214/p55#a261214p55
+- news | Techmeme | 2026-12-15 | Researchers: hackers used a Microsoft .NET flaw to target 80+ federal, state, and municipal government agencies in recent days, including NASA, DOE, and USPTO (Maggie Miller/Politico) | https://www.techmeme.com/261214/p56#a261214p56
 - news | The Register | 2026-12-13 | Microsoft's latest outage is mostly over | https://www.theregister.com/off-prem/2026/12/13/microsofts-latest-outage-is-mostly-over/5316267
 - news | The Register | 2026-12-14 | Remember Gumtree? Time to change that password | https://www.theregister.com/security/2026/12/14/remember-gumtree-time-to-change-that-password/5316351
 - news | The Register | 2026-12-14 | UK nuclear fusion agency pulls plug on Microsoft services after cyberattack | https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366

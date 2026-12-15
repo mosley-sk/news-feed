@@ -1,4 +1,4 @@
-# rights — 2026-12-15 (Tokyo) — 16 items
+# rights — 2026-12-15 (Tokyo) — 17 items
 # kind | source | published | title | link
 
 - blog | ACLU | 2026-12-14 | What Happens to the Thousands of Children Immigration Enforcement Has Taken Into Detention? | https://www.aclu.org/news/immigrants-rights/what-happens-to-the-thousands-of-children-immigration-enforcement-has-taken-into-detention
@@ -10,6 +10,7 @@
 - blog | EFF | 2026-12-11 | Who's Watching AI? We Are. Tell Your AI: We Say Hi. | https://www.eff.org/deeplinks/2026/12/tell-your-ai-we-say-hi
 - blog | EFF | 2026-12-14 | Just the Links: Giving you Control Over AI Overviews | https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews
 - blog | EFF | 2026-12-14 | EFF Launches Tool to Help People Take Control of AI | https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai
+- blog | EFF | 2026-12-14 | Why Did the Cop Search the Flock ALPR Data? "Because." | https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because
 - blog | European Digital Rights | 2026-12-14 | People targeted by spyware bring their demands for justice to the European Parliament | https://edri.org/our-work/people-targeted-by-spyware-bring-their-demands-for-justice-to-the-european-parliament/
 - news | ProPublica | 2026-12-14 | Florida Highway Patrol Turned Its Focus to Immigration Enforcement. The Consequences Have Been Stark. | https://www.propublica.org/article/florida-highway-patrol-immigration-palm-beach-county
 - news | ProPublica | 2026-12-14 | “My Sin Was Saying No”: The Women Who Made It Out of Doug Wilson’s Biblical Patriarchy | https://www.propublica.org/article/doug-wilson-crec-church-abuse

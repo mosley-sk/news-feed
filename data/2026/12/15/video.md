@@ -1,4 +1,4 @@
-# video — 2026-12-15 (Tokyo) — 56 items
+# video — 2026-12-15 (Tokyo) — 78 items
 # kind | source | published | title | link
 
 - news | CineD | 2026-12-14 | Sony Camera Verify Opens to Individual Photographers – C2PA Authenticity Reports, 3D Depth Check, Stills Only | https://www.cined.com/sony-camera-verify-individual-photographers-c2pa-authenticity-reports-3d-depth-stills-only/
@@ -7,6 +7,9 @@
 - news | CineD | 2026-12-14 | OSEE Mega 15S4 Now Available – 15.4-Inch Multiview Monitor With Six Inputs and Vertical Mode | https://www.cined.com/osee-mega-15s4-now-available-15-4-inch-multiview-monitor-six-inputs-vertical-mode/
 - news | DPReview | 2026-12-13 | Abby’s Gear of the Year: The OM System PEN made me rethink what I need from a camera | https://www.dpreview.com/opinion/abby-gear-of-the-year-the-om-system-pen/
 - news | DPReview | 2026-12-14 | Fujifilm is the latest camera maker to warn against hacked firmware | https://www.dpreview.com/news/fujifilm-warns-that-modified-firmware-can-void-your-warranty-and-get-repairs-ref/
+- news | DPReview | 2026-12-14 | Jason Momoa collects Leicas. Now he’s advising a marketplace for used cameras | https://www.dpreview.com/news/jason-momoa-and-other-celebrities-launch-paetina-a-used-camera-and-lens-marketpl/
+- news | DPReview | 2026-12-14 | DPReview Awards 2026: A $799 lens is Product of the Year, plus every other winner | https://www.dpreview.com/articles/dpreview-awards-2026/
+- news | DaVinci Resolve coverage via Google News | 2026-12-08 | A Colorist Breaks Down the 'Star Wars: Starfighter' Trailer - No Film School | https://news.google.com/rss/articles/CBMicEFVX3lxTE5MWlgtb25JRTBBSFJTOWxRV3RpQ1dVVG01b3J1UHhJM013VFhpbFlOUTVzSHgxaWRLc2d3cE94RldqY19BbnR4R1FYbmU4Um9nZ1NzZ0xpV1JJZkVKV1duWUU4LXM5cDVDY3YzQ0JSQ1c?oc=5
 - news | DaVinci Resolve coverage via Google News | 2026-12-09 | The PetaPixel Awards: The Best of Photo and Video Gear of 2026 - PetaPixel | https://news.google.com/rss/articles/CBMimwFBVV95cUxPZVRnTXExU1hEdElFeUtISm1YbEc3aFFCQ2Z5SW9ycG5qd2ktdmE2dVhpU3ktS1FBdjYyR3FIQ2hmMGhXU2N3cHJnT3Zpeld6ZHJ6Qy12OE5kbjBjUi15Z2JpeGp0NU9tV0l4Rkp1X1ZjMXZRRWVsbjJtTDU2MFFFb25DcnFWUkRnS2dDQmVQYnhpTUIxZVlIN0ZYTQ?oc=5
 - news | DaVinci Resolve coverage via Google News | 2026-12-11 | Meta Adds Audio Links and Reference Reels to Edits and Instagram - TechJuice | https://news.google.com/rss/articles/CBMihgFBVV95cUxQMEtDb3hPZGRwaGtibXNvZTlZWTh3VWdHQ0tYNTljWFRnMTJSbEM0T2p6anFja2h2Y1NUbmV0Rl95SjJVcTFJRlZDcGRPSGw4RWhUOWJSVEsxVGVTQnc1RDNwYXczeUpSYWhCSmMxRlRQdlBpOWZwdTVCeXprT1dkWjlhd0pMdw?oc=5
 - news | DaVinci Resolve coverage via Google News | 2026-12-12 | Stanislavsky, Bekmambetov's AI platform for pre-production - Foro3D | https://news.google.com/rss/articles/CBMisAFBVV95cUxPOGM1ZGdZOVNBcDlSUDFKZEpVc3BzZ1ZEYVQxR2pJZi1TQy14dHc1aUdYWUdFblBkQkMweGNYeDNQUmhvVkFvSzlYQjlIbHIzbDJ0WkNpVm12Q0dKbVZITWlKTk00S3VpVU9uenNPSEtoa1Fmc2stcC1QeWh1NXBUZHVDb1hJWjYyb3NNNGx6bEVqQlU2NFJkMmhBM1RiOG92U2txQldrMkp6UW52MjZlTw?oc=5
@@ -20,6 +23,12 @@
 - news | Digital Camera World | 2026-12-14 | Take a second to appreciate your vision – and these winning photos from the 2026 World Sight Day Photo Competition | https://www.digitalcameraworld.com/photography/awards-and-competitions/take-a-second-to-appreciate-your-vision-and-these-winning-photos-from-the-2026-world-sight-day-photo-competition
 - news | Digital Camera World | 2026-12-14 | This isn’t a roll of film! These 3 new Godox keychain cameras are shaped like different 1990s retro tech – and one has a trick for real film | https://www.digitalcameraworld.com/cameras/compact-cameras/this-isnt-a-roll-of-film-these-3-new-godox-keychain-cameras-are-shaped-like-different-1990s-retro-tech-and-one-has-a-trick-for-real-film
 - news | Digital Camera World | 2026-12-14 | Now a No. 1 seller on Amazon, Kodak’s viral $35 / £35 e-ink photo frame and tracker keychain is back in stock – and ships before Christmas | https://www.digitalcameraworld.com/tech/digital-photo-frames/now-a-no-1-seller-on-amazon-kodaks-viral-usd35-gbp35-e-ink-photo-frame-and-tracker-keychain-is-back-in-stock-and-ships-before-christmas
+- news | Digital Camera World | 2026-12-15 | “I’m glad they will be seen in places that I haven’t been.” Celebrated photographer Nan Goldin’s art activism isn’t restricted to galleries. The newest home? Billboards | https://www.digitalcameraworld.com/photography/galleries-and-exhibitions/im-glad-they-will-be-seen-in-places-that-i-havent-been-nan-goldins-art-activism-isnt-restricted-to-galleries-the-newest-home-billboards
+- news | Newsshooter | 2026-12-14 | FUJIFILM GFX ETERNA 55 Plus Filmmaking Camera Kit | https://www.newsshooter.com/2026/12/14/fujifilm-gfx-eterna-55-plus-filmmaking-camera-kit/
+- news | Newsshooter | 2026-12-14 | Save $545 USD on the Sachtler aktiv10 flowtech 100 MS Tripod System | https://www.newsshooter.com/2026/12/14/save-545-usd-on-the-sachtler-aktiv10-flowtech-100-ms-tripod-system/
+- news | Newsshooter | 2026-12-14 | Canon EOS R50 V Mirrorless Camera on sale for $469 USD | https://www.newsshooter.com/2026/12/14/canon-eos-r50-v-mirrorless-camera-on-sale-for-469-usd/
+- news | Newsshooter | 2026-12-15 | Nikon NDV-6M8DC Dual Vision Camera | https://www.newsshooter.com/2026/12/14/nikon-ndv-6m8dc-dual-vision-camera/
+- news | Newsshooter | 2026-12-15 | Changes to Rules for Carrying Batteries on Airplanes Effective January 2027 | https://www.newsshooter.com/2026/12/14/changes-to-rules-for-carrying-batteries-on-airplanes-effective-january-2027/
 - news | No Film School | 2026-12-14 | Viltrox AF 40mm f/1.2 Pro E Lens | https://nofilmschool.com/viltrox-af-40mm-f-1-2-pro-e-lens
 - news | No Film School | 2026-12-14 | Canon EOS R7 Mirrorless Camera (Used) | https://nofilmschool.com/canon-eos-r7-mirrorless-camera-used
 - news | No Film School | 2026-12-14 | The Films You Should Watch to Prepare for 'Werwulf' | https://nofilmschool.com/films-to-watch-before-werwulf
@@ -28,7 +37,10 @@
 - news | No Film School | 2026-12-14 | Are You Super Rich? Get Yourself One of These Pure 24K Gold Wireless Microphones This Year | https://nofilmschool.com/goldgenie-pure-24k-gold-microphones
 - news | No Film School | 2026-12-14 | Looking for a Good Deal This Holiday Season? Consider This Used Canon EOS R7 Camera | https://nofilmschool.com/canon-r7-used
 - news | No Film School | 2026-12-14 | Why Composer Stuart Michael Thomas Believes Scoring is Like Sculpting | https://nofilmschool.com/composer-stuart-michael-thomas
+- news | No Film School | 2026-12-14 | Film Quote of the Day: The King Baldwin Line That Explained Why Power Cannot Control Your Conscience | https://nofilmschool.com/king-baldwin-kingdom-of-heaven
+- news | No Film School | 2026-12-14 | 7 DIY Cinematography Hacks Hiding in Your House | https://nofilmschool.com/7-diy-cinematography-hacks-hiding-in-your-house
 - news | PRONEWS | 2026-12-14 | JOPT、大型LEDスクリーン向け映像を募集。最優秀賞は5万円 | https://jp.pronews.com/news/202612141925809063.html
+- news | PRONEWS | 2026-12-14 | マウスコンピューター「DAIV Z6」にRTX 5070搭載モデル | https://jp.pronews.com/news/202612150656809031.html
 - news | PetaPixel | 2026-12-14 | Wedding Photographer Drowns After Boat Capsizes During Couple’s Photo Shoot | https://petapixel.com/2026/12/14/wedding-photographer-drowns-after-boat-capsizes-during-couples-photo-shoot/
 - news | PetaPixel | 2026-12-14 | Tiger Preying on Baby Elephant Among Nature Photography Awards Winners | https://petapixel.com/2026/12/14/tiger-preying-on-baby-elephant-among-nature-photography-awards-winners/
 - news | PetaPixel | 2026-12-14 | The GoPro Best of 2026 is a Reminder That Life is Beautiful | https://petapixel.com/2026/12/14/the-gopro-best-of-2026-is-a-reminder-that-life-is-beautiful/
@@ -43,6 +55,9 @@
 - news | PetaPixel | 2026-12-14 | Lomography Brings Its Swirly Petzval Look to PL-Mount Cinema Cameras | https://petapixel.com/2026/12/14/lomography-brings-its-swirly-petzval-look-to-pl-mount-cinema-cameras/
 - news | PetaPixel | 2026-12-14 | ASMP Warns of ‘Slippery Slope’ After Congress Gives Trump Control of Copyright Office | https://petapixel.com/2026/12/14/asmp-warns-of-slippery-slope-after-congress-gives-trump-control-of-copyright-office/
 - news | PetaPixel | 2026-12-14 | PixelMeter Now Includes Official Camera Manuals and Firmware History | https://petapixel.com/2026/12/14/pixelmeter-now-includes-official-camera-manuals-and-firmware-history/
+- news | PetaPixel | 2026-12-14 | Adobe’s Record Revenue Is Overshadowed By Its Awkward AI Balancing Act | https://petapixel.com/2026/12/14/adobes-record-revenue-is-overshadowed-by-its-awkward-ai-balancing-act/
+- news | PetaPixel | 2026-12-14 | Leica in 2026: Luxurious Cameras and Lenses Aplenty | https://petapixel.com/2026/12/14/leica-in-2026-luxurious-cameras-and-lenses-aplenty/
+- news | PetaPixel | 2026-12-14 | Fujifilm’s New Two-Lens GFX Eterna Kit Delivers Nearly $10,000 In Savings | https://petapixel.com/2026/12/14/fujifilms-new-two-lens-gfx-eterna-kit-delivers-nearly-10000-in-savings/
 - news | ProVideo Coalition | 2026-12-14 | Sony Opens Camera Verify to Individual Photographers: Pricing and Compatible Cameras | https://www.provideocoalition.com/sony-camera-verify-pricing-compatible-cameras/
 - news | ProVideo Coalition | 2026-12-14 | OpenAI Rolls Out GPT-6.3 Astra With Native Audio and Video Understanding | https://www.provideocoalition.com/gpt-6-3-astra-audio-video-understanding/
 - news | ProVideo Coalition | 2026-12-14 | Build a Reusable Look Library with Premiere’s Color Mode | https://www.provideocoalition.com/build-a-reusable-look-library-with-premieres-color-mode/
@@ -57,3 +72,10 @@
 - news | Y.M.Cinema | 2026-12-14 | Fujifilm’s IMAX-Certified GFX ETERNA 55 Is Now Shipping in Europe for €9,000 | https://ymcinema.com/2026/12/14/fujifilm-gfx-eterna-55-europe-shipping/
 - news | postPerspective | 2026-12-14 | Inside the Storm: Creating the Soundscape for Never Stop Chasing Doc | https://postperspective.com/inside-the-storm-creating-soundscape-for-never-stop-chasing/
 - news | postPerspective | 2026-12-14 | OWC Intros ThunderBay Two-Bay Thunderbolt 5 RAID and Dock | https://postperspective.com/owc-intros-thunderbay-dual-two-bay-thunderbolt-5-raid-and-dock/
+- news | postPerspective | 2026-12-14 | Alan Bell, ACE, Launches Free, Open-Source Editing System | https://postperspective.com/alan-bell-ace-launches-free-open-source-editing-system/
+- news | デジカメ Watch | 2026-12-14 | 岡嶋和幸の「あとで買う」 2,055点目：レッドドット賞受賞のスタイリッシュなブロアー - デジカメ Watch | https://dc.watch.impress.co.jp/docs/column/okajima/2164686.html
+- news | デジカメ Watch | 2026-12-14 | クルマとカメラ、車中泊 星景撮影でレンズの夜露取りにも使えるアウトドアヒーター - デジカメ Watch | https://dc.watch.impress.co.jp/docs/column/carcamera/2164665.html
+- news | デジカメ Watch | 2026-12-14 | キャンペーン：焦点工房、Amazonで最大20%OFFのクリスマスセール TTArtisan、7Artisans、SHOTENなど約550点 | https://dc.watch.impress.co.jp/docs/news/campaign/2164587.html
+- news | デジカメ Watch | 2026-12-15 | 世界の美しいふくろうを収録した写真集 愛らしいしぐさから神秘的な姿まで、2014年刊行版を刷新 | https://dc.watch.impress.co.jp/docs/news/2164769.html
+- news | デジカメ Watch | 2026-12-15 | PGYTECHから「クラシカルデザイン」のカメラバッグ 背負いスタイルも可能な「トートバックパック」など | https://dc.watch.impress.co.jp/docs/news/2164279.html
+- news | デジカメ Watch | 2026-12-15 | 「RICOH GR IV」シリーズの出荷価格が1月に値上げ 原材料価格や製造・物流コストの上昇により | https://dc.watch.impress.co.jp/docs/news/2164798.html

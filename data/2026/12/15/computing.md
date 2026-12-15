@@ -1,6 +1,16 @@
-# computing — 2026-12-15 (Tokyo) — 44 items
+# computing — 2026-12-15 (Tokyo) — 84 items
 # kind | source | published | title | link
 
+- news | INTERNET Watch | 2026-12-14 | 来年開催「Interop Tokyo 2027」で会場ネットワーク「ShowNet」構築・運営に携わるボランティアスタッフ募集開始 2027年1月にオンライン説明会を実施 | https://internet.watch.impress.co.jp/docs/news/2164574.html
+- news | INTERNET Watch | 2026-12-14 | 「用途によりAIインフラが分散化」「耐量子計算機暗号の積極的な導入」など、Akamaiが2027年のクラウドおよびセキュリティに関する予測を発表 | https://internet.watch.impress.co.jp/docs/news/2164607.html
+- news | INTERNET Watch | 2026-12-14 | 介護保険証とマイナンバーカードの一体化が進む中、高齢者施設に残る「管理不可」という問題。どうすれば正解？「天国へのプロトコル」連載記事に注目が集まる【アクセスランキング】 | https://internet.watch.impress.co.jp/docs/news/ranking/2164435.html
+- news | INTERNET Watch | 2026-12-14 | 謎解きゲームやARGの魅力をクリエイター・研究者が解説する書籍「体験型エンタメのつくりかた」、インプレスが発売 | https://internet.watch.impress.co.jp/docs/news/2163555.html
+- news | INTERNET Watch | 2026-12-14 | IIJ、患者・家族向けツール「ここのーと」に災害時の「自助型安否確認機能」追加、スマホで必要な支援も報告 長野県松本市で12月18日に実証訓練を予定 | https://internet.watch.impress.co.jp/docs/news/2164658.html
+- news | INTERNET Watch | 2026-12-15 | 件名「ヨドバシドットコムご利用確認のお願い」、ヨドバシカメラをかたる偽メールに注意を | https://internet.watch.impress.co.jp/docs/news/2164771.html
+- news | INTERNET Watch | 2026-12-15 | AFERIY製ポータブル電源が7999円から！ Amazonでセール中 容量2048Wh、定格2400Wの「Haven2400」も9万6589円に | https://internet.watch.impress.co.jp/docs/shopping/2164759.html
+- news | INTERNET Watch | 2026-12-15 | 絵文字だけで世界の人と会話を行う新感覚のチャットサービスが登場、類似サービスも続々【やじうまWatch】 | https://internet.watch.impress.co.jp/docs/yajiuma/2164784.html
+- news | INTERNET Watch | 2026-12-15 | AI生成画像でやたらと目にする「いかにもAI」な欧文フリーフォントが登場、無料配布中【やじうまWatch】 | https://internet.watch.impress.co.jp/docs/yajiuma/2164786.html
+- news | INTERNET Watch | 2026-12-15 | バッファローの半固体モバイルバッテリーが安い！ Amazonタイムセール 5000mAhモデル（20W出力）が3380円など | https://internet.watch.impress.co.jp/docs/shopping/2164761.html
 - news | MacRumors | 2026-12-14 | Arc Browser for Mac Will Stop Working on December 22 | https://www.macrumors.com/2026/12/14/arc-browser-mac-will-stop-working-december-22/
 - news | MacRumors | 2026-12-14 | Apple CEO John Ternus Says He Uses Siri AI Many Times Daily, Rejects 'Passive' AI Label | https://www.macrumors.com/2026/12/14/apple-john-ternus-uses-siri-rejects-passive-label/
 - news | MacRumors | 2026-12-14 | Apple Reportedly Planning Major AI Server Upgrade in 2027 | https://www.macrumors.com/2026/12/14/apple-planning-ai-server-upgrade/
@@ -21,10 +31,31 @@
 - news | MacRumors | 2026-12-14 | Apple Says More Than 500,000 Apps Now Optimized for iPhone Duo | https://www.macrumors.com/2026/12/14/500k-apps-optimized-iphone-duo/
 - news | MacRumors | 2026-12-14 | Apple Shares 10 Things to Try With Siri AI in iOS 27.3 | https://www.macrumors.com/2026/12/14/apple-siri-ai-10-suggestions/
 - news | MacRumors | 2026-12-14 | Type Up to 200 Words Per Minute With the Nintype 2 Keyboard for iOS | https://www.macrumors.com/2026/12/14/nintype-2-keyboard-app/
+- news | MacRumors | 2026-12-14 | Gemini for iPhone Gets an Agent That Shops, Calls Businesses, and More | https://www.macrumors.com/2026/12/14/gemini-ios-agent/
+- news | MacRumors | 2026-12-14 | Safari in iOS 27.3 Can Tell Websites Not to Sell Your Data | https://www.macrumors.com/2026/12/14/ios-27-3-global-privacy-control/
+- news | MacRumors | 2026-12-14 | Claude Can Now Build Custom Home Screen Widgets for iPhone and iPad | https://www.macrumors.com/2026/12/14/claude-custom-home-screen-widgets-iphone/
+- news | MacRumors | 2026-12-14 | Apple Adds App Replacement Option That Could Help EU Browser Makers | https://www.macrumors.com/2026/12/14/apple-app-replacement-feature/
+- news | MacRumors | 2026-12-15 | Apple Among Companies Questioned Over White House Ballroom Donations | https://www.macrumors.com/2026/12/14/apple-white-house-ballroom-donation-scrutiny/
+- news | MacRumors | 2026-12-15 | Apple Intelligence Finally Launches in China With iOS 27.3 | https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/
+- news | MacRumors | 2026-12-15 | OpenAI Launches Skydive for Real-Time Mac Control in ChatGPT | https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/
+- news | MacRumors | 2026-12-15 | iOS 27.3 Lets You Buy App Subscriptions for Up to 100 People | https://www.macrumors.com/2026/12/14/ios-27-3-group-subscriptions/
+- news | MacRumors | 2026-12-15 | iOS 27.3 Features: Everything New in iOS 27.3 | https://www.macrumors.com/guide/ios-27-3-features/
 - blog | Mr. Macintosh | 2026-12-14 | macOS Golden Gate 27.3 Update! Everything you need to know. | https://mrmacintosh.com/macos-golden-gate-27-3-update-everything-you-need-to-know/
 - news | PC Watch | 2026-12-14 | Google、Gemini内蔵スマートグラスを販売開始。米国と韓国から | https://pc.watch.impress.co.jp/docs/news/2164712.html
+- news | PC Watch | 2026-12-14 | 【Mac Info】値下げや再入荷をAIが通知、タブも自動整理。macOS 27のSafari新機能 | https://pc.watch.impress.co.jp/docs/column/macinfo/2164740.html
+- news | PC Watch | 2026-12-14 | ソニー時代のVAIOもゴミ袋2枚で捨てられた。窓口は今もソニーだった | https://pc.watch.impress.co.jp/docs/topic/feature/2164450.html
+- news | PC Watch | 2026-12-14 | 【福田昭のセミコン業界最前線】SSDが足りないからHDDが売れる、2026年はPC向け3.5インチも14.5%増 | https://pc.watch.impress.co.jp/docs/column/semicon/2164522.html
+- news | PC Watch | 2026-12-14 | IBMと米商務省が20億ドル投じる量子チップ専用ファウンドリ「Anderon」とは ～300mmウェハで超伝導量子チップを製造、日本企業との連携にも意欲 | https://pc.watch.impress.co.jp/docs/news/2164713.html
+- news | PC Watch | 2026-12-15 | PC操作も得意になった「DeepSeek-V4.1-Flash-1214」無償公開 | https://pc.watch.impress.co.jp/docs/news/2164768.html
+- news | PC Watch | 2026-12-15 | 【本日みつけたお買い得品】メモリ24GBのRyzen 5搭載ミニPCが1万5千円引き。Amazonセール | https://pc.watch.impress.co.jp/docs/news/todays_sales/2164774.html
+- news | PC Watch | 2026-12-15 | 【本日みつけたお買い得品】10.9型Androidタブレットが約3千円引き。1万円台のものも！Amazonセール | https://pc.watch.impress.co.jp/docs/news/todays_sales/2164783.html
+- news | PC Watch | 2026-12-15 | 【本日みつけたお買い得品】乾電池で最大280時間駆動のRazer製ゲーミングマウスが約1,500円オフ | https://pc.watch.impress.co.jp/docs/news/todays_sales/2164792.html
+- news | PC Watch | 2026-12-15 | ThinkPadが43%オフなど！冬セールでモバイルノートやゲーミングPCがお買い得 [Sponsored] | https://pc.watch.impress.co.jp/docs/topic/special/2164753.html
+- news | PC Watch | 2026-12-15 | 【本日みつけたお買い得品】レグザの65型4K液晶TVが2万円引き！Amazonセール中 | https://pc.watch.impress.co.jp/docs/news/todays_sales/2164810.html
+- news | PC Watch | 2026-12-15 | 【本日みつけたお買い得品】683円引きで1杯約16円！ドトールのインスタントコーヒー100杯分 | https://pc.watch.impress.co.jp/docs/news/todays_sales/2164819.html
 - blog | The Eclectic Light Company | 2026-12-14 | Hero or hooligan: Alexander the Great 1 | https://eclecticlight.co/2026/12/14/hero-or-hooligan-alexander-the-great-1/
 - blog | The Eclectic Light Company | 2026-12-14 | Apple has just released updates to macOS Golden Gate 27.3, Tahoe 26.7.4 & Sequoia 15.8.4 | https://eclecticlight.co/2026/12/14/apple-has-just-released-updates-to-macos-golden-gate-27-3-tahoe-26-7-4-sequoia-15-8-4/
+- blog | The Eclectic Light Company | 2026-12-14 | What has changed in macOS Golden Gate 27.3? | https://eclecticlight.co/2026/12/14/what-has-changed-in-macos-golden-gate-27-3/
 - news | Tom's Hardware | 2026-12-14 | Open-source project splits one GeForce RTX 3090 between four virtual machines without Nvidia’s vGPU license | https://www.tomshardware.com/pc-components/gpus/open-source-project-splits-one-geforce-rtx-3090-between-four-virtual-machines-without-nvidias-vgpu-license-developers-tests-show-near-passthrough-cuda-speed-but-a-third-less-opengl-performance
 - news | Tom's Hardware | 2026-12-14 | Save $100 on Bambu Lab's award-winning P2S 3D printer and AMS 2 Pro multicolor combo at Best Buy — now just $649 | https://www.tomshardware.com/3d-printing/save-usd100-on-bambu-labs-award-winning-p2s-3d-printer-and-ams-2-pro-multicolor-combo-at-best-buy-now-just-usd649
 - news | Tom's Hardware | 2026-12-14 | Solidigm packs 2.5 Tb into 240-layer PLC 3D NAND for hyperscale SSDs | https://www.tomshardware.com/pc-components/storage/solidigm-packs-2-5-tb-into-240-layer-plc-3d-nand-for-hyperscale-ssds-5-bit-per-cell-floating-gate-memory-targets-read-intensive-hyperscale-ssds
@@ -45,3 +76,12 @@
 - news | gHacks | 2026-12-14 | AI Boom Triples Wikipedia's Hardware Bill to $13 Million a Year | https://www.ghacks.net/2026/12/14/ai-boom-triples-wikipedias-hardware-bill-to-13-million-a-year/
 - news | gHacks | 2026-12-14 | Escape from Tarkov Is Down Indefinitely: Battlestate Promises Compensation for the Outage | https://www.ghacks.net/2026/12/14/escape-from-tarkov-is-down-indefinitely-battlestate-promises-compensation-for-the-outage/
 - news | 窓の杜 | 2026-12-14 | ノードによる複雑な配置が可能なVST3ホストツール「Rushcast Rack」v1.4.3 ほか【ダイジェストニュース】 | https://forest.watch.impress.co.jp/docs/digest/2164737.html
+- news | 窓の杜 | 2026-12-14 | 「Zed」エディターのUIフレームワーク「GPUI」が独立、高速な「Rust」アプリを開発可能／Windows/macOS/Linux/Webで動作、ライセンスは「Apache 2.0」 | https://forest.watch.impress.co.jp/docs/news/2163853.html
+- news | 窓の杜 | 2026-12-14 | 今までの「フォト」アプリは「フォト ビューアー」に、新しい「フォト」とも共存？／ちょっとややこしいですね【やじうまの杜】 | https://forest.watch.impress.co.jp/docs/serial/yajiuma/2164516.html
+- news | 窓の杜 | 2026-12-15 | 中国AIの開発を抑えたい米国、安くて高性能な中国AIを使いたい米国企業 ～中国AIをAirbnbやCursorが採用する理由【柳谷智宣のAI ウォッチ！】 | https://forest.watch.impress.co.jp/docs/serial/yaaiwatch/2164606.html
+- news | 窓の杜 | 2026-12-15 | Apple、「iOS 27.3」「iPadOS 27.3」を公開 ～「Siri AI」が機能強化、137件の脆弱性修正も／「Safari」にタブの縦表示、「ヘルスケア」アプリも刷新 | https://forest.watch.impress.co.jp/docs/news/2164754.html
+- news | 窓の杜 | 2026-12-15 | Google、「Gemini エージェント」を発表、「Muse」「dots」に対抗 ～米国など無償提供開始／「Gemini Live」にも「Gemini 4 Live」ベースのエージェント機能 | https://forest.watch.impress.co.jp/docs/news/2164765.html
+- news | 窓の杜 | 2026-12-15 | バッファローのSDカードが最大42％OFF！Amazonでセール開催中【本日みつけたお買い得情報】 | https://forest.watch.impress.co.jp/docs/serial/goodbuy/2164806.html
+- news | 窓の杜 | 2026-12-15 | バッファローのポータブルSSD＆USBメモリが安い！Amazonでセール中【本日みつけたお買い得情報】 | https://forest.watch.impress.co.jp/docs/serial/goodbuy/2164811.html
+- news | 窓の杜 | 2026-12-15 | 『ピンポン』『アドルフに告ぐ』『伝染るんです。』などKindleマンガが日替わり50％還元！／『攻殻機動隊』『チ。―地球の運動について―』なども、Amazonで「マンガ年末7DAYS祭」！9,000冊以上が本日限定でポイント還元中【Book Watch/セール情報】 | https://forest.watch.impress.co.jp/docs/bookwatch/sale/2164814.html
+- news | 窓の杜 | 2026-12-15 | OpenAI、言葉でMacを操る「Skydive」を発表 ～従来のコンピューター操作より10倍以上高速／まずは「ChatGPT」のPro/Business Premium向けに、macOS向けデスクトップアプリで提供 | https://forest.watch.impress.co.jp/docs/news/2164780.html

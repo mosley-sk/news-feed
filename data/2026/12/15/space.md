@@ -1,4 +1,4 @@
-# space — 2026-12-15 (Tokyo) — 12 items
+# space — 2026-12-15 (Tokyo) — 13 items
 # kind | source | published | title | link
 
 - institute | ESA top news | 2026-12-14 | Watch live: MetOp-SG-B1 launch on Ariane 6 | https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6
@@ -13,3 +13,4 @@
 - news | Space.com | 2026-12-14 | Surprise! Rocket Lab launches mystery satellite for confidential customer (photo) | https://www.space.com/space-exploration/launches-spacecraft/rocket-lab-electron-surprise-launch-confidential-customer-insight-in-shining-armor
 - news | Space.com | 2026-12-14 | Avengers: Doomsday homework guide: 7 essential post-Endgame movies and shows to watch before Doom arrives | https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-homework-guide-7-essential-post-endgame-movies-and-shows-to-watch-before-doom-arrives
 - news | Space.com | 2026-12-14 | SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space Coast launch (video, photos) | https://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-super-heavy-welcomes-different-starship-booster-to-florida-for-1st-space-coast-launch-video-photos
+- news | Space.com | 2026-12-14 | On this day in space! Dec. 14, 1962: NASA's Mariner 2 spacecraft flies by Venus to make the 1st successful interplanetary flyby | https://www.space.com/space-exploration/on-this-day-in-space-december-14-2026

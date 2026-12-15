@@ -1,4 +1,4 @@
-# health — 2026-12-15 (Tokyo) — 65 items
+# health — 2026-12-15 (Tokyo) — 101 items
 # kind | source | published | title | link
 
 - news | Medical Xpress | 2026-12-14 | Scientists develop toolkit to transform research on women's aging | https://medicalxpress.com/news/2026-12-scientists-toolkit-women-aging.html
@@ -50,6 +50,38 @@
 - news | Medical Xpress | 2026-12-14 | Epeleuton reduces painful episodes in people living with sickle cell disease | https://medicalxpress.com/news/2026-12-epeleuton-painful-episodes-people-sickle.html
 - news | Medical Xpress | 2026-12-14 | Ramantamig drug combination shows early signs of safety and efficacy in newly diagnosed multiple myeloma | https://medicalxpress.com/news/2026-12-ramantamig-drug-combination-early-safety.html
 - news | Medical Xpress | 2026-12-14 | Q&A: Let sleeping cancer cells lie: Researchers identify new approach to improve immune response to cancer | https://medicalxpress.com/news/2026-12-qa-cancer-cells-approach-immune.html
+- news | Medical Xpress | 2026-12-14 | Engineered protein repairs skin and muscle and suppresses inflammation at the same time in mouse study | https://medicalxpress.com/news/2026-12-protein-skin-muscle-suppresses-inflammation.html
+- news | Medical Xpress | 2026-12-14 | Elranatamab monotherapy significantly prolongs progression-free survival in previously treated multiple myeloma | https://medicalxpress.com/news/2026-12-elranatamab-monotherapy-significantly-prolongs-free.html
+- news | Medical Xpress | 2026-12-14 | Surgical camera captures faint fluorescence without dimming operating room lights | https://medicalxpress.com/news/2026-12-surgical-camera-captures-faint-fluorescence.html
+- news | Medical Xpress | 2026-12-14 | Who is liable if a doctor consults AI? | https://medicalxpress.com/news/2026-12-liable-doctor-ai.html
+- news | Medical Xpress | 2026-12-14 | Brief, severe stress during pregnancy linked to higher blood pressure in offspring at age 17 | https://medicalxpress.com/news/2026-12-severe-stress-pregnancy-linked-higher.html
+- news | Medical Xpress | 2026-12-14 | New research reveals hidden risks in people who feel well | https://medicalxpress.com/news/2026-12-reveals-hidden-people.html
+- news | Medical Xpress | 2026-12-14 | Arch-contouring foot orthoses do not provide pain relief for midfoot osteoarthritis, study finds | https://medicalxpress.com/news/2026-12-arch-contouring-foot-orthoses-pain.html
+- news | Medical Xpress | 2026-12-14 | Reading the body without drawing a drop of blood: Petal-shaped needles keep a 'door' open in skin | https://medicalxpress.com/news/2026-12-body-blood-petal-needles-door.html
+- news | Medical Xpress | 2026-12-14 | Keto diet quiets immune cells thought to fuel age-related inflammation | https://medicalxpress.com/news/2026-12-keto-diet-quiets-immune-cells.html
+- news | Medical Xpress | 2026-12-14 | Color-coded MRI maps tumor metabolism to see what PET scans miss | https://medicalxpress.com/news/2026-12-coded-mri-tumor-metabolism-pet.html
+- news | Medical Xpress | 2026-12-14 | Few patients with psoriatic arthritis achieve minimal, very low disease activity despite targeted treatment | https://medicalxpress.com/news/2026-12-patients-psoriatic-arthritis-minimal-disease.html
+- news | Medical Xpress | 2026-12-14 | Study looks at prevalence of diabetic retinopathy assessment | https://medicalxpress.com/news/2026-12-prevalence-diabetic-retinopathy.html
+- news | Medical Xpress | 2026-12-14 | Use of Alzheimer's blood tests rising rapidly in United States | https://medicalxpress.com/news/2026-12-alzheimer-blood-rapidly-states.html
+- news | Medical Xpress | 2026-12-14 | Getting by on 6 hours of sleep? Experts say you likely need more | https://medicalxpress.com/news/2026-12-hours-experts.html
+- news | Medical Xpress | 2026-12-14 | Many common fall risks go unrecognized, survey finds | https://medicalxpress.com/news/2026-12-common-fall-unrecognized-survey.html
+- news | Medical Xpress | 2026-12-14 | Vocalists, not drummers, face highest risk of death in heavy metal bands | https://medicalxpress.com/news/2026-12-vocalists-drummers-highest-death-heavy.html
+- news | Medical Xpress | 2026-12-14 | Peptides, beef tallow, parasite cleanses and full-body MRIs: Exploring this year's outlandish health trends | https://medicalxpress.com/news/2026-12-peptides-beef-tallow-parasite-cleanses.html
+- news | Medical Xpress | 2026-12-14 | Ice pops after anesthesia not linked to faster recovery | https://medicalxpress.com/news/2026-12-ice-anesthesia-linked-faster-recovery.html
+- news | Medical Xpress | 2026-12-15 | Infertility an early clue to a man's long-term health | https://medicalxpress.com/news/2026-12-infertility-early-clue-term-health.html
+- news | Medical Xpress | 2026-12-15 | Body composition influences risk across steatotic liver diseases | https://medicalxpress.com/news/2026-12-body-composition-steatotic-liver-diseases.html
+- news | Medical Xpress | 2026-12-15 | Male infertility is linked to twice the risk of testicular cancer | https://medicalxpress.com/news/2026-12-male-infertility-linked-testicular-cancer.html
+- news | Medical Xpress | 2026-12-15 | Drug use not linked to increased mortality in patients with rheumatoid arthritis and lung cancer | https://medicalxpress.com/news/2026-12-drug-linked-mortality-patients-rheumatoid.html
+- news | Medical Xpress | 2026-12-15 | Ibrutinib treatment slows disease progression over the long term in older patients with chronic lymphocytic leukemia | https://medicalxpress.com/news/2026-12-ibrutinib-treatment-disease-term-older.html
+- news | Medical Xpress | 2026-12-15 | An existing drug may help researchers develop a treatment for a rare genetic disease of the nervous system | https://medicalxpress.com/news/2026-12-drug-treatment-rare-genetic-disease.html
+- news | Medical Xpress | 2026-12-15 | Getting a new smartwatch for Christmas? Researchers warn against letting fitness targets take over | https://medicalxpress.com/news/2026-12-smartwatch-christmas.html
+- news | Medical Xpress | 2026-12-15 | Targeted therapy leads to long-term remission in child with rare kidney cancer | https://medicalxpress.com/news/2026-12-therapy-term-remission-child-rare.html
+- news | Medical Xpress | 2026-12-15 | Informal care providers central to health systems but neglected in health policy, study finds | https://medicalxpress.com/news/2026-12-central-health-neglected-policy.html
+- news | Medical Xpress | 2026-12-15 | New vaccine boosts CAR T cells in lymphoma patients, study finds | https://medicalxpress.com/news/2026-12-vaccine-boosts-car-cells-lymphoma.html
+- news | Medical Xpress | 2026-12-15 | Five ways to navigate grief at Christmas, according to a memory scientist | https://medicalxpress.com/news/2026-12-ways-grief-christmas-memory-scientist.html
+- news | Medical Xpress | 2026-12-15 | Q&A: What mRNA cancer vaccines mean for the future of cancer treatment | https://medicalxpress.com/news/2026-12-qa-mrna-cancer-vaccines-future.html
+- journal | Nature Medicine | 2026-12-15 | Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial | https://www.nature.com/articles/s41591-026-04802-y
+- journal | Nature Medicine | 2026-12-15 | Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of the phase 3 CLIMB THAL-111 trial | https://www.nature.com/articles/s41591-026-04801-z
 - news | STAT News | 2026-12-14 | STAT+: From two investors, a look at the future of medical data | https://www.statnews.com/2026/12/14/highlander-health-amy-abernethy-invest-clinical-trials-medical-data/?utm_campaign=rss
 - news | STAT News | 2026-12-14 | What does it mean to be ‘cured’ of a cancer? | https://www.statnews.com/2026/12/14/health-news-how-to-decide-if-a-cancer-is-cured/?utm_campaign=rss
 - news | STAT News | 2026-12-14 | STAT+: Oruka Therapeutics’ psoriasis drug succeeds in key study, setting it up to potentially rival Skyrizi | https://www.statnews.com/2026/12/14/oruka-therapeutics-psoriasis-drug-trial/?utm_campaign=rss
@@ -61,8 +93,12 @@
 - news | STAT News | 2026-12-14 | Ohio reports first measles death in decades, in Wayne County | https://www.statnews.com/2026/12/14/ohio-measles-death-first-in-decades/?utm_campaign=rss
 - news | STAT News | 2026-12-14 | STAT+: Lilly’s GLP-1 pill wins another FDA approval | https://www.statnews.com/2026/12/14/biotech-news-eli-lilly-glp-1-pill-wins-another-fda-approval/?utm_campaign=rss
 - news | STAT News | 2026-12-14 | STAT+: Who’s making nine figures in health care, and the hospital scene in GTA 6 | https://www.statnews.com/2026/12/14/health-care-ceo-compensation-humana-medicare-advantage-strategy-health-care-inc/?utm_campaign=rss
+- news | STAT News | 2026-12-14 | STAT+: Relay Therapeutics drug shrinks lesions in patients with rare blood vessel disorder | https://www.statnews.com/2026/12/14/vascular-anomalies-blood-vessels-relay-therapeutics-zovegalisib-ash/?utm_campaign=rss
+- news | STAT News | 2026-12-14 | STAT+: ASH highlights: Data on a drug for a rare blood vessel disorder and a look at ‘financial toxicity’ | https://www.statnews.com/2026/12/14/ash-highlights-relay-therapeutics-financial-toxicity/?utm_campaign=rss
+- news | STAT News | 2026-12-14 | Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap | https://www.statnews.com/2026/12/14/flu-virus-reassortment-warning-bird-flu-seasonal-flu-human-transmission/?utm_campaign=rss
 - news | ScienceDaily top health | 2026-12-14 | Nearly 3 in 4 deceased NFL players had a degenerative brain disease, study estimates | https://www.sciencedaily.com/releases/2026/12/261213035430.htm
 - news | ScienceDaily top health | 2026-12-14 | Pomegranate compound boosts heart function by up to 80% in early tests | https://www.sciencedaily.com/releases/2026/12/261212221851.htm
 - news | ScienceDaily top health | 2026-12-14 | 5 things Stanford scientists say you’re getting wrong about protein | https://www.sciencedaily.com/releases/2026/12/261214013840.htm
 - news | ScienceDaily top health | 2026-12-14 | The secret to deeper, more restorative sleep may begin long before bedtime | https://www.sciencedaily.com/releases/2026/12/261211205623.htm
 - news | ScienceDaily top health | 2026-12-14 | Common diabetes drug fights heart-damaging inflammation in just two weeks | https://www.sciencedaily.com/releases/2026/12/261214013832.htm
+- preprint | medRxiv (all) | 2026-12-14 | Surgical site infection (SSI) after laparotomy: Lessons from a pre and post intervention audit, Experience from a single surgical unit. | https://www.medrxiv.org/content/10.64898/2026.12.12.26370296v1?rss=1

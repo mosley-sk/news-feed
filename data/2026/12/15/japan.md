@@ -1,4 +1,4 @@
-# japan — 2026-12-15 (Tokyo) — 59 items
+# japan — 2026-12-15 (Tokyo) — 73 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-12-14 | Tankan (Dec.): Comprehensive Data Set | http://www.boj.or.jp/en/statistics/tk/tankan12b.htm
@@ -48,6 +48,9 @@
 - news | Nikkei Asia |  | Oracle replaces China-linked cloud deals as revenue surges 38% | https://asia.nikkei.com/business/technology/oracle-replaces-china-linked-cloud-deals-as-revenue-surges-38
 - news | Nikkei Asia |  | US signs trade deals with Vietnam and India at G20 in Miami | https://asia.nikkei.com/spotlight/g-20-summit-2/us-signs-trade-deals-with-vietnam-and-india-at-g20-in-miami
 - news | Nikkei Asia |  | BRICS diplomats doubt Miami G20 can produce consensus | https://asia.nikkei.com/spotlight/g-20-summit-2/brics-diplomats-doubt-miami-g20-can-produce-consensus
+- news | Nikkei Asia |  | Hasina's proposed return to Bangladesh adds to instability, hits India ties | https://asia.nikkei.com/politics/hasina-s-proposed-return-to-bangladesh-adds-to-instability-hits-india-ties
+- news | Nikkei Asia |  | TSMC's $265bn bet on America | https://asia.nikkei.com/spotlight/podcasts/podcast-tech-latest/tsmc-s-265bn-bet-on-america
+- news | Nikkei Asia |  | Poland PM's Beijing trip highlights nation's role as EU-China bridge | https://asia.nikkei.com/politics/international-relations/poland-pm-s-beijing-trip-highlights-nation-s-role-as-eu-china-bridge
 - news | The Japan Times | 2026-12-14 | When smart cities turn menacing | https://www.japantimes.co.jp/commentary/2026/12/14/world/smart-cities-turn-menacing/
 - news | The Japan Times | 2026-12-14 | ‘Free shipping’ has claimed its biggest victims | https://www.japantimes.co.jp/commentary/2026/12/14/world/free-shipping-claimed-biggest-victims/
 - news | The Japan Times | 2026-12-14 | ‘Revolving Lanterns’: A wistful record of a rapidly vanishing rural Japan | https://www.japantimes.co.jp/culture/2026/12/14/film/revolving-lanterns/
@@ -56,7 +59,18 @@
 - news | The Japan Times | 2026-12-15 | Trump signs trade deal with India, saying it is worth $500 billion | https://www.japantimes.co.jp/business/2026/12/15/trump-trade-india-500-billion/
 - news | The Japan Times | 2026-12-15 | Eisenkot orders Oct. 7 probe to reverse Netanyahu’s agenda | https://www.japantimes.co.jp/news/2026/12/15/world/politics/eisenkot-oct-7-probe-netanyahu/
 - news | The Japan Times | 2026-12-15 | Elena Rybakina named WTA Player of the Year | https://www.japantimes.co.jp/sports/2026/12/15/tennis/rybakina-wta-top-player/
+- news | The Japan Times | 2026-12-15 | Japan unlikely to add exception to nonnuclear principle | https://www.japantimes.co.jp/news/2026/12/15/japan/nonnuclear-principles-exception-unlikely/
 - news | The Japan Times | 2026-12-15 | Judge tosses DOJ leak case against ex-FBI chief James Comey | https://www.japantimes.co.jp/news/2026/12/15/world/politics/judge-doj-leak-fbi-comey/
 - news | The Japan Times | 2026-12-15 | Koizumi announces special probe into death of GSDF officer during ‘private training’ | https://www.japantimes.co.jp/news/2026/12/15/japan/politics/koizumi-sdf-special-defense-inspection/
+- news | The Japan Times | 2026-12-15 | Trump and Vietnam’s Lam sign trade document at Florida G20 summit | https://www.japantimes.co.jp/business/2026/12/15/trump-vietnam-to-lam-trade-g20/
 - news | The Japan Times | 2026-12-15 | Deliberate or accidental? Serbian officials probe devastating munitions factory blasts | https://www.japantimes.co.jp/news/2026/12/15/world/serbia-probe-munitions-factory-blast/
 - news | The Japan Times | 2026-12-15 | Fred Vasseur steps down as Ferrari team principal for personal reasons | https://www.japantimes.co.jp/sports/2026/12/15/more-sports/ferrari-team-principal-steps-down/
+- news | The Japan Times | 2026-12-15 | Japan’s defense spending battle reveals who’s boss in Tokyo | https://www.japantimes.co.jp/news/2026/12/15/japan/politics/takaichi-defense-spending-power/
+- news | The Japan Times | 2026-12-15 | Japan’s unused oil tanks could boost Southeast Asia’s energy security | https://www.japantimes.co.jp/business/2026/12/15/economy/oil-tanks-southeast-asia-energy/
+- news | The Japan Times | 2026-12-15 | A year on, Australia remembers victims of Bondi Beach shooting | https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/society/australia-bondi-shooting-antisemitism/
+- news | The Japan Times | 2026-12-15 | Japan’s average Christmas budget rises for first time in 3 years | https://www.japantimes.co.jp/business/2026/12/15/christmas-spending/
+- news | The Japan Times | 2026-12-15 | Tokyo Comic Con, 10 years on, inhabits a universe of its own | https://www.japantimes.co.jp/culture/2026/12/15/entertainment-news/tokyo-comic-con-2026/
+- news | The Japan Times | 2026-12-15 | Texas gave Musk’s companies $1.9 billion. Democrats have questions. | https://www.japantimes.co.jp/business/2026/12/15/tech/texas-musk-companies-billion-democrats/
+- news | The Japan Times | 2026-12-15 | Morocco appoints its first ever ambassador to Israel | https://www.japantimes.co.jp/news/2026/12/15/world/politics/morocco-first-israel-ambassador/
+- news | The Japan Times | 2026-12-15 | Nissan debuts revamped Skyline as automaker seeks turnaround | https://www.japantimes.co.jp/business/2026/12/15/companies/nissan-new-skyline-unveiling/
+- news | The Japan Times | 2026-12-15 | Narita Airport operator files for forcible land acquisition for runway | https://www.japantimes.co.jp/news/2026/12/15/japan/narita-runway-land-acquisition/

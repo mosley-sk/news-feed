@@ -1,4 +1,4 @@
-# world — 2026-12-15 (Tokyo) — 138 items
+# world — 2026-12-15 (Tokyo) — 147 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-14 | Iran’s supreme leader rejects top clerical rank amid power consolidation | https://www.aljazeera.com/news/2026/12/14/irans-supreme-leader-rejects-top-clerical-rank-amid-power-consolidation?traffic_source=rss
@@ -44,6 +44,11 @@
 - news | Al Jazeera | 2026-12-15 | Delcy Rodriguez announces Venezuela’s ‘largest’ presidential pardon | https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss
 - news | Al Jazeera | 2026-12-15 | Is US political rhetoric fuelling anti-Muslim violence? | https://www.aljazeera.com/video/newsfeed/2026/12/15/is-us-political-rhetoric-fuelling-anti-muslim-violence?traffic_source=rss
 - news | Al Jazeera | 2026-12-15 | North Korea sets nuclear programme goals, defying calls to denuclearise | https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Mexican influencer shot dead during livestream | https://www.aljazeera.com/video/newsfeed/2026/12/15/mexican-influencer-shot-dead-during-livestream-3?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Senegal’s Faye bypasses parliament to enact 2027 budget for IMF bailout | https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Israel strikes Lebanon in first attack under new Eisenkot government | https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Going days without food: Inside South Sudan’s hunger crisis | https://www.aljazeera.com/news/2026/12/15/going-days-without-food-inside-south-sudans-hunger-crisis?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | ‘Our hero’: Sister remembers David Alston, slain in Milwaukee mosque attack | https://www.aljazeera.com/news/2026/12/15/our-hero-sister-remembers-david-alston-slain-in-milwaukee-mosque-attack?traffic_source=rss
 - news | BBC World | 2026-12-14 | Russia confirms Christmas and New Year ceasefires in Ukraine | https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Japanese choose 'storm' as nation's word of the year | https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Teenager pleads not guilty to murder of chef in New York subway attack | https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss
@@ -89,6 +94,7 @@
 - news | France 24 | 2026-12-14 | US judge dismisses latest criminal case against former FBI director James Comey | https://www.france24.com/en/americas/20261214-us-judge-dismisses-latest-criminal-case-against-former-fbi-director-james-comey
 - news | France 24 | 2026-12-15 | North Korea to revise nuclear posture over threats from South Korea and Japan | https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan
 - news | France 24 | 2026-12-15 | European leaders confront Putin over Ukraine war at G20 summit | https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit
+- news | France 24 | 2026-12-15 | Venezuela’s Rodriguez pardons 1,200 people in major amnesty push | https://www.france24.com/en/americas/20261215-venezuela-rodriguez-pardons-1200-people-in-major-amnesty-push
 - news | NPR World | 2026-12-14 | Trump's Florida G20 summit begins Monday with some notable absences | https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit
 - news | NPR World | 2026-12-14 | Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry | https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry
 - news | NPR World | 2026-12-14 | Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94 | https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies
@@ -100,6 +106,7 @@
 - news | New York Times World | 2026-12-14 | Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died | https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html
 - news | New York Times World | 2026-12-14 | G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit | https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit
 - news | New York Times World | 2026-12-14 | Egypt’s Journalists on Trial | https://www.nytimes.com/2026/12/14/world/egypt-journalists-g20.html
+- news | New York Times World | 2026-12-15 | From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban | https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html
 - news | The Guardian World | 2026-12-14 | AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20 | https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks
 - news | The Guardian World | 2026-12-14 | Manchester residents to be at heart of city’s discussions on reparatory justice | https://www.theguardian.com/news/2026/dec/14/manchester-residents-to-be-at-heart-of-citys-discussions-on-reparations
 - news | The Guardian World | 2026-12-14 | Half of UK’s restaurants and pubs cut or freeze Christmas menu prices to tempt customers | https://www.theguardian.com/business/2026/dec/14/half-of-uk-restaurants-and-pubs-cut-or-freeze-christmas-menu-prices-to-tempt-customers
@@ -132,6 +139,8 @@
 - news | The Guardian World | 2026-12-15 | Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected | https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects
 - news | The Guardian World | 2026-12-15 | Chicken producer Ingham’s warns cyber-attack supply chain disruptions will cost up to $20m | https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs
 - news | The Guardian World | 2026-12-15 | Luke Bateman postpones book tour after backlash over ticket prices: ‘The buck starts and stops with me’ | https://www.theguardian.com/books/2026/dec/15/luke-bateman-postpones-son-of-ember-book-tour-ticket-price-backlash
+- news | The Guardian World | 2026-12-15 | Nauru Airlines accused of serious safety risk as regulator urged to ground fleet | https://www.theguardian.com/australia-news/2026/dec/15/nauru-airlines-safety-concerns-australia-off-shore-detention-naoero-ntwnfb
+- news | The Guardian World | 2026-12-15 | Experts say sniffer dogs encourage harmful drug taking at festivals. NSW police is keeping them anyway | https://www.theguardian.com/australia-news/2026/dec/15/sydney-epik-festival-deaths-nsw-police-drug-sniffer-dogs-pill-testing-ntwnfb
 - official | UN News | 2026-12-14 | Escalating violence in Sudan’s Blue Nile displaces thousands | https://news.un.org/feed/view/en/story/2026/12/1168997
 - official | UN News | 2026-12-14 | El Niño threatens more than 2 million children in Burundi | https://news.un.org/feed/view/en/story/2026/12/1168996
 - official | UN News | 2026-12-14 | Serbia: UN official calls for investigation after deadly blast | https://news.un.org/feed/view/en/story/2026/12/1168995

@@ -1,16 +1,13 @@
 # Candidates — 2026-12-15 (Tokyo) — last 24h
-# 1478 items collected, 1464 after mutes, 1349 distinct stories; top stories per section below.
+# 1527 items collected, 1514 after mutes, 1392 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (216 stories)
-- 9.0 | news | 5 sources: BBC World; Al Jazeera; France 24; The Japan Times +1 | 2026-12-14 | At least 39 dead as powerful earthquake strikes north-western China | https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china
-  > An earthquake struck Huining County in northwestern China’s Gansu province early on Monday, killing at least 39 people and injuring 88 others, state media reported. State broadcaster CCTV showed footage of buildings reduced to rubble and said rescuers were searching for 41 people believed to be trapped beneath the debris.
-  also: https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss
-- 6.0 | news | 3 sources: France 24; Japan Today; BBC Asia | 2026-12-14 | Earthquake in northwestern China kills scores | https://www.france24.com/en/video/20261214-earthquake-in-northwestern-china-kills-scores
-  > An earthquake in China’s northwestern Gansu province on Monday killed at least 61 people. Chinese President Xi Jinping urged an “all-out” effort to rescue any victims trapped under the rubble and minimise casualties, the state news agency Xinhua reported.
-  also: https://japantoday.com/category/world/strong-earthquake-hits-china%27s-gansu-province-killing-at-least-14 https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss
+## world (204 stories)
+- 10.5 | news | 6 sources: Al Jazeera; France 24; The Japan Times; Japan Today +2 | 2026-12-14 | Earthquake kills at least 62, injures 129 in China's freezing northwest | https://www.france24.com/en/video/20261214-earthquake-kills-at-least-62-injures-129-in-china-s-freezing-northwest
+  > Rescuers scoured collapsed buildings after an earthquake struck a rugged wintry area of northwestern China on Monday, killing at least 61 people and injuring 121. Footage from state broadcaster CCTV showed dozens of rescue workers battling snowy, subzero weather in rural areas of Gansu province after the quake, which also shook the Ningxia region. The tremor at 5:13 am (2113 GMT Sunday) brought…
+  also: https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china
 - 6.0 | news | 1 sources: The Guardian World | 2026-12-14 | EU meets to discuss Russian sanctions as Kallas says Zelenskyy should be at G20 – Europe live | https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates
   > Ukrainian president has not been invited to summit in Miami despite presence of delegation from Russia Denmark’s foreign minister Lars Løkke Rasmussen says he would like to see further restrictions on Russians, including non-essential travel visa bans. “It’s quite a paradox that on one side we see an increased malign Russian activity across Europe, and on the other hand we allow not just a few…
 - 5.5 | news | 4 sources: Al Jazeera; France 24; NPR World; BBC World | 2026-12-14 | Israel’s new PM Eisenkot announces probe into security failures preceding October 7 attacks | https://www.france24.com/en/middle-east/20261214-israel-eisenkot-probe-inquirysecurity-failures-october-7-attacks-hamas-hostages
@@ -20,17 +17,14 @@
   > Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands Brazil’s most revered Indigenous leader, Raoni Metuktire, who gained international recognition for his efforts to combat environmental destruction and protect Indigenous lands, has died. With his trademark lip plate and bright yellow feather headdress, Metuktire was a member of the…
   also: https://www.france24.com/en/americas/20261214-brazilian-indigenous-leader-raoni-amazon-rainforest-defender-dies-at-94 https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-world-4025-rdf
 - 5.5 | news | 4 sources: CNBC Top News; Al Jazeera; France 24; The Japan Times | 2026-12-14 | US judge dismisses latest criminal case against former FBI director James Comey | https://www.france24.com/en/americas/20261214-us-judge-dismisses-latest-criminal-case-against-former-fbi-director-james-comey
-  > A federal judge on Monday dismissed a criminal case accusing former FBI director James Comey of leaking classified information, ruling that prosecutors had…
+  > A federal judge on Monday dismissed a criminal case accusing former FBI director James Comey of leaking classified information, ruling that prosecutors had missed a 10-year legal deadline. The decision marks another setback for President Donald Trump’s efforts to prosecute his perceived political adversaries.
   also: https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss
+- 4.5 | news | 2 sources: France 24; BBC Asia | 2026-12-14 | Earthquake in northwestern China kills scores | https://www.france24.com/en/video/20261214-earthquake-in-northwestern-china-kills-scores
+  > An earthquake in China’s northwestern Gansu province on Monday killed at least 61 people. Chinese President Xi Jinping urged an “all-out” effort to rescue any…
+  also: https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss
 - 4.5 | news | 2 sources: France 24; The Guardian World | 2026-12-14 | BP announces $3.6bn deal to exit North Sea after more than 60 years | https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy
   > Oil company says it expects to close transaction with UK-based Serica Energy by end of next year Business live – latest updates The oil group BP has announced…
   also: https://www.france24.com/en/tv-shows/business/20261214-bp-inks-3-6-billion-deal-to-exit-north-sea-production
-- 4.5 | news | 2 sources: The Guardian World; Al Jazeera | 2026-12-14 | China earthquake death toll rises to 61 as rescuers race to find survivors in sub-zero temperatures | https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures
-  > The 5.4 magnitude quake in Gansu province also injured about 90 people, with dozens reportedly still trapped The death toll from an earthquake that struck…
-  also: https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss
-- 4.5 | news | 2 sources: NPR World; France 24 | 2026-12-14 | Earthquake kills at least 62, injures 129 in China's freezing northwest | https://www.france24.com/en/video/20261214-earthquake-kills-at-least-62-injures-129-in-china-s-freezing-northwest
-  > Rescuers scoured collapsed buildings after an earthquake struck a rugged wintry area of northwestern China on Monday, killing at least 61 people and injuring…
-  also: https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china
 - 4.5 | news | 2 sources: France 24; Al Jazeera | 2026-12-14 | UK accuses Russia of June cyberattack on British energy sector | https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector
   > British Prime Minister Andy Burnham on Monday accused Russia of staging a cyberattack targeting the UK’s energy sector back in June. "Russian aggression…
   also: https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss
@@ -40,21 +34,25 @@
 - 4.0 | news | 3 sources: The Guardian World; BBC World; France 24 | 2026-12-14 | Israel's new government approves long-awaited October 7 inquiry | https://www.france24.com/en/video/20261214-israel-s-new-government-approves-long-awaited-october-7-inquiry
   > Israel's new government voted on Monday to launch an independent state investigation into the failures that led to one of the country's worst security breaches…
   also: https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss
+- 4.0 | news | 1 sources: France 24 | 2026-12-14 | David Lisnard: The 2027 French presidential hopeful rising in the polls | https://www.france24.com/en/tv-shows/a-week-in-france/20261214-david-lisnard-the-2027-french-presidential-hopeful-rising-in-the-polls
+  > With France's 2027 presidential election now just months away, a new contender on the right is gaining ground in the polls. David Lisnard, the mayor of Cannes,…
+  also: https://www.france24.com/en/video/20261214-rising-french-right-wing-hopeful-rallies-15-000-supporters-at-lyon-rally
+- 4.0 | news | 3 sources: Al Jazeera; The Guardian World; CNBC Top News | 2026-12-14 | Meta users ‘having trouble’ accessing Instagram, Facebook and WhatsApp across the world | https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia
+  > Thousands report issues accessing social media platforms, according to outage tracker site Downdetector Business live – latest updates Tens of thousands of…
+  also: https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users?traffic_source=rss https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html
 
-## japan (111 stories)
-- 5.5 | news | 2 sources: Nikkei Asia; The Japan Times | 2026-12-14 | Tankan shows business confidence at highest levels since 1991 | https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/
-  > The strong reading sets the stage for further tightening by the Bank of Japan.
-  also: https://asia.nikkei.com/economy/bank-of-japan/japan-manufacturers-business-confidence-hits-highest-level-since-1991
-- 5.0 | official | 1 sources: Bank of Japan | 2026-12-14 | Bank of Japan Accounts (December 10) | http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm
-  also: https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm
+## japan (106 stories)
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-14 | Japanese Government Bonds Held by the Bank of Japan | https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx
   also: http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx
+- 5.0 | official | 1 sources: Bank of Japan | 2026-12-14 | Bank of Japan Accounts (December 10) | https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm
 - 4.5 | news | 2 sources: Japan Today; France 24 | 2026-12-15 | European leaders confront Putin over Ukraine war at G20 summit | https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit
   > European leaders confronted Russian President Vladimir Putin on Monday at the G20 summit in Miami, urging him to end the war in Ukraine after he defended Moscow’s invasion during a rare video address. US President Donald Trump pushed back against the criticism, saying Kyiv must also agree to a deal.
   also: https://japantoday.com/category/world/putin-tells-the-g20-that-russia-is-open-to-peace-with-ukraine-but-european-leaders-hit-back-hard
 - 4.0 | news | 1 sources: Japan Today | 2026-12-14 | No need to worry about funding food tax cut: Japan finance minister | https://japantoday.com/category/politics/update1-no-need-to-worry-about-funding-food-tax-cut-japan-finance-minister
   > Japanese Finance Minister Satsuki Katayama said Monday there is no need to worry about funding for the two-year food consumption tax cut, pledging to keep bond issuance within…
 - 4.0 | news | 1 sources: Nikkei Asia |  | 'Japanese First' Sanseito wins local seats with tough immigration message | https://asia.nikkei.com/politics/japanese-first-sanseito-wins-local-seats-with-tough-immigration-message
+- 4.0 | news | 1 sources: The Japan Times | 2026-12-14 | Tankan shows business confidence at highest levels since 1991 | https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/
+  > The strong reading sets the stage for further tightening by the Bank of Japan.
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-14 | Takaichi’s consumption tax cut bill clears Upper House despite committee rejection | https://www.japantimes.co.jp/news/2026/12/14/japan/politics/tax-cut-bill-passed-in-upper-house/
   > This marks the first time since 1979 that the chamber passed a government-sponsored bill after turning it down at the committee deliberation stage.
 - 4.0 | news | 1 sources: Japan Today | 2026-12-14 | Japan enacts 2-year food tax cut, cash aid to cope with rising prices | https://japantoday.com/category/business/Japan-enacts-2-year-food-tax-cut-cash-aid-to-cope-with-rising-prices
@@ -63,9 +61,7 @@
   > European Union countries have agreed on new sanctions against Russia targeting cryptocurrency and payment companies, banks and the military-industrial ‌complex…
 - 3.0 | news | 1 sources: Nikkei Asia |  | Vietnam strikes US trade deal with Boeing orders, tariff cuts | https://asia.nikkei.com/economy/trade/vietnam-strikes-us-trade-deal-with-boeing-orders-tariff-cuts
 
-## markets (118 stories)
-- 6.0 | news | 1 sources: WSJ Markets | 2026-12-14 | Yen Consolidates, But May Strengthen Amid Forex Intervention Risks | https://www.wsj.com/finance/currencies/yen-consolidates-but-may-strengthen-amid-forex-intervention-risks-a5609219?mod=rss_markets_main
-  > The yen consolidated against other G-10 and Asian currencies in early trade.
+## markets (115 stories)
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-14 | ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20 | https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html
   > Dutch Prime Minister Rob Jetten plans to press Donald Trump at the G20 in Miami over proposed U.S. curbs that would impact ASML’s China sales.
 - 3.0 | news | 1 sources: CNBC Finance | 2026-12-14 | St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation | https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html
@@ -84,8 +80,13 @@
   > Analysts at the Wall Street bank see opportunities in companies with modest valuations and improving earnings prospects.
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-14 | Why value investor Bill Nygren says the S&P 500 should not be your only investment | https://www.marketwatch.com/story/why-bill-nygren-says-the-s-p-500-should-not-be-your-only-stock-holding-5da57ab2?mod=mw_rss_topstories
   > The Oakmark Fund manager explains why a 50-50 mix of the S&P 500 and a value fund can lower risk, how he decides whether to buy or sell a falling stock and…
+- 3.0 | news | 1 sources: CNBC Top News | 2026-12-14 | Don't look now: Nasdaq-100 nears ‘death cross’ technical pattern | https://www.cnbc.com/2026/12/14/dont-look-now-nasdaq-100-nears-death-cross-technical-pattern.html
+  > The tech-heavy Nasdaq-100 index is nearing a technical price chart pattern called a 'death cross.'
 
-## tech (234 stories)
+## tech (227 stories)
+- 6.0 | news | 3 sources: The Verge; TechCrunch; Mashable | 2026-12-14 | OpenAI claims ChatGPT will use your computer faster than you can with Skydive | https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use
+  > OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done "in a fraction of the time it would take a human." It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]
+  also: https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/ https://mashable.com/tech/openai-launches-skydive-faster-way-to-use-chatgpt
 - 5.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | VENOM: A Persistent Embodied Agent with Continuous Presence, Multi-Horizon Tasks, and Evidence-Preserving Memory | https://arxiv.org/abs/2612.18131
   > Embodied agents that run over extended periods face overlapping perception, live user interruptions, ongoing physical actions, and delayed commitments on one timeline. Keeping a process alive is not enough in this setting. Mid-route corrections should replace only the affected step without dropping the broader goal. Late hardware callbacks must not overwrite newer state, and past observations…
 - 5.0 | news | 1 sources: Techmeme | 2026-12-14 | Source: Nscale has been in discussions with Nvidia about a financial guarantee that would help it secure loans to keep building a data center to serve Anthropic (Cory Weinberg/New York Times) | https://www.techmeme.com/261214/p27#a261214p27
@@ -93,11 +94,11 @@
 - 4.5 | news | 2 sources: TechCrunch; Wired | 2026-12-14 | Google Takes on Meta’s Muse With Gemini Agent | https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/
   > Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.
   also: https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/
-- 4.5 | news | 2 sources: The Verge; TechCrunch | 2026-12-14 | OpenAI claims ChatGPT will use your computer faster than you can with Skydive | https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use
-  > OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done "in a fraction of the time it would take a human." It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]
-  also: https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/
+- 4.5 | news | 2 sources: Techmeme; Mashable | 2026-12-14 | Anthropic says users can now ask Claude to build custom widgets for their iPhone, iPad, or Android home screens, available in beta on Pro, Max, and Ultra plans (Claude) | https://www.techmeme.com/261214/p38#a261214p38
+  > Claude : Anthropic says users can now ask Claude to build custom widgets for their iPhone, iPad, or Android home screens, available in beta on Pro, Max, and Ultra plans — You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans.
+  also: https://mashable.com/tech/claude-custom-iphone-widgets
 - 4.5 | news | 2 sources: Techmeme; CNBC Top News | 2026-12-14 | Trump Media's shareholders approve the company's merger with privately held nuclear fusion company TAE Technologies, expected to formally close by week's end (Matthew Goldstein/New York Times) | https://www.techmeme.com/261214/p37#a261214p37
-  > Matthew Goldstein / New York Times : Trump Media's shareholders approve the company's merger with privately held nuclear fusion company TAE Technologies, expected to formally close by week's end — President Trump's company is merging with TAE Technologies at a time of financial strain for Trump Media, the parent of Truth Social.
+  > Matthew Goldstein / New York Times : Trump Media's shareholders approve the company's merger with privately held nuclear fusion company TAE Technologies,…
   also: https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html
 - 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks | https://arxiv.org/abs/2612.18192
   > To solve long-horizon tasks, agentic approaches often leverage a high-level planner powered by a large pretrained model. The planner decomposes a task into…
@@ -116,10 +117,8 @@
   > SemiAnalysis : Analysis: the US has enough workers for the data center buildout through 2028, but filling local gaps takes higher pay or more modular…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | ReCaP: Resumable Code as Policy with On-Demand LLM Recovery | https://arxiv.org/abs/2612.17848
   > Current paradigms for robotic manipulation impose a fundamental scaling bottleneck: embedding large language models (LLMs) directly in the control loop…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | Design, Shape Sensing and Control of an AGF-Integrated Hybrid Robotic Cannula for Neurosurgery | https://arxiv.org/abs/2612.18126
-  > Minimally invasive neurosurgery, such as intracerebral hemorrhage (ICH) evacuation, demands slender instruments with distal dexterity, yet few continuum…
 
-## science (100 stories)
+## science (115 stories)
 - 4.5 | journal | 1 sources: Nature | 2026-12-14 | Author Correction: Mitochondrial origins of the pressure to sleep | https://www.nature.com/articles/s41586-026-11527-y
   > Nature, Published online: 14 December 2026; doi:10.1038/s41586-026-11527-y Author Correction: Mitochondrial origins of the pressure to sleep
 - 4.5 | journal | 1 sources: Nature | 2026-12-14 | ‘Alien genius’: OpenAI’s latest maths claims stun researchers | https://www.nature.com/articles/d41586-026-04079-8
@@ -163,51 +162,53 @@
 - 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-14 | Comparative study of high-temperature He irradiation effects in WTaCrV refractory high entropy alloy and tungsten | https://arxiv.org/abs/2612.18523
   > Understanding irradiation-induced defect evolution at elevated temperatures is essential for assessing the irradiation resistance of refractory high-entropy alloys for fusion applications. In this work, the irradiation response of tungsten and a near-equiatomic WTaCrV alloy was investigated under 2.5 MeV He-irradiation at 800 and 1000{\deg}C. In WTaCrV, increasing He fluence at 800{\deg}C…
 
-## biology (40 stories)
+## biology (54 stories)
 - 5.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-14 | AI agents can edit a simulated biological brain connectome | https://www.biorxiv.org/content/10.64898/2026.12.08.772413v1?rss=1
   > Complete wiring diagrams (connectomes) of biological brains are becoming available, and they can be turned into computer simulations. We built a method in which a general-purpose large language model edits such a wiring diagram directly. Without any training, and with only a few test simulations, it changes connections so that one function of the simulated brain changes while other functions are…
+- 5.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-14 | Targeting metabolic dysfunction restores lactate dynamics, reduces microglia, and reverses amyloid-associated NREM sleep loss | https://www.biorxiv.org/content/10.64898/2026.12.11.773411v1?rss=1
+  > Sleep loss and metabolic dysfunction emerge early in the progression of Alzheimer's disease (AD), yet the mechanisms linking these processes remain poorly understood. Here, we show that disrupted brain lactate dynamics are associated with microglial metabolic reprogramming and amyloid-associated NREM sleep loss and demonstrate that these abnormalities are reversible through metabolic…
 - 4.5 | journal | 1 sources: eLife | 2026-12-14 | Progressive postnatal hearing development limits early parent-offspring vocal communication in the zebra finch | https://elifesciences.org/articles/108826
   > Acoustic communication relies critically on the receiver’s ability to hear. In precocial birds, hearing can already be functional during embryonic stages in the egg, whereas in altricial species, limited data indicate a gradual postnatal development with poor sensitivity in early hatchlings, implying even lower sensitivity in embryos. Recent research suggests that zebra finch embryos, despite…
 - 4.5 | journal | 1 sources: eLife | 2026-12-14 | An itch receptor drives melanoma | https://elifesciences.org/articles/112036
   > Mas-related GPCR X4 (MRGPRX4) is a sensory neuron-restricted receptor for cholestatic itch. Here, we identify MRGPRX4 as an unexpected melanoma driver. MRGPRX4 is upregulated in melanoma and is confined to invasive, neural-crest-like, and pre-epithelial-mesenchymal transition (EMT) states associated with dedifferentiation and therapy resistance. Ectopic MRGPRX4 expression in mouse melanocytes…
-- 4.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-13 | Fabrication of a Heart-on-a-Chip Platform for Scalable Cardiomyocyte Functional Analysis | https://www.biorxiv.org/content/10.64898/2026.12.08.772190v1?rss=1
-  > The development of scalable and cost-efficient in vitro cardiac models remains a central challenge for translational disease modelling and drug screening. Here, we present a modular, low-cost Heart-on-a-Chip platform that integrates microfluidic chip fabrication strategies and controlled electrical stimulation for functional arrhythmia research. The system is based on a multilayer architecture…
+- 4.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-14 | Modular Living Light Building Blocks for Spatially Prescribed Bioluminescence | https://www.biorxiv.org/content/10.64898/2026.12.11.773357v1?rss=1
+  > Bioluminescence provides an optical sense-and-signal platform for engineered living materials (ELMs). Dinoflagellates such as Pyrocystis lunula generate flashes in response to mechanical and chemical stimuli. However, fabrication of existing living light materials rely on bulk hydrogel encapsulation, which limits control over cellular distribution and quantitative optical output. Here, we…
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-14 | Molecularly defined preoptic ensembles encode a behavior-gated parenting sequence | https://www.biorxiv.org/content/10.64898/2026.12.10.773130v1?rss=1
-  > Infant caring requires coordination between specific motor activity and lasting motivational states. Molecularly defined hypothalamic neurons have been associated with the control of parenting, yet how a neuron's molecular identity relates to its activity dynamics during caregiving is unknown, due to the difficulty in combining molecular and activity measurements. Here we developed Molecular…
-- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-14 | Cognitive engagement and psychological well-being predict cognitive functioning across the lifespan: quantifying shared variance with multimodal MRI and age | https://www.biorxiv.org/content/10.64898/2026.12.10.773086v1?rss=1
-  > Maintaining cognitive health across adulthood has been linked to cognitive engagement and psychological well-being, yet their relative and combined…
+  > Infant caring requires coordination between specific motor activity and lasting motivational states. Molecularly defined hypothalamic neurons have been…
 
-## health (105 stories)
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-13 | Investigating the capabilities of the EyeBOX eye-tracking device for the diagnosis of concussion and mild traumatic brain injury in the return-to-play period: a prospective cohort study protocol in NCAA Division I collegiate athletes | https://www.medrxiv.org/content/10.64898/2026.12.10.26370198v1?rss=1
-  > Sport-related concussion and mild traumatic brain injury are diagnosed almost entirely through subjective clinician evaluation and symptom reporting, with no objective test currently used in routine clinical practice. Eye-tracking technology offers a rapid, non-invasive, and objective measure of ocular motor function, which is frequently disrupted following concussion. The EyeBOX, an FDA-cleared…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-13 | Broad and deep dissection of Alzheimer's disease loci through integrative xQTL modeling | https://www.medrxiv.org/content/10.64898/2026.12.10.26370174v1?rss=1
-  > Genome-wide association studies (GWAS) identify disease-associated regions but often leave unclear which variants act through which genes, molecular traits and cell types. To connect disease signals to molecular changes, we analyzed 77 datasets across eight modalities through FunGen-xQTL and its 15 companion studies. Here we use new fine-mapping and multi-trait colocalization methods to localize…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-13 | Stacked ABR Wave I Amplitude and Speech-in-Noise Performance in Relation to Noise Exposure in Young Adults with Normal Hearing | https://www.medrxiv.org/content/10.64898/2026.12.11.26369551v1?rss=1
-  > Introduction: Empirical investigations on noise induced cochlear synaptopathy (NICS) in humans with high noise exposure background (NEB) have produced inconclusive results. A plausible explanation may be the insufficient sensitivity of current test protocols to detect NICS-related pathophysiology. Consequently, more sensitive and reliable diagnostic methods are warranted to identify NICS in…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-13 | Depressive symptoms and brooding shape sleep links with amyloid and cognition | https://www.medrxiv.org/content/10.64898/2026.12.11.26370226v1?rss=1
-  > Objective: Sleep alterations may constitute a modifiable risk factor for Alzheimer's disease (AD), but their associations with early disease biomarkers are heterogeneous. We investigated whether subclinical depressive and anxiety symptoms and repetitive negative thinking (RNT, including brooding and worry) moderate these associations. Methods: Ninety participants (69.1{+/-}3.4 years; 62 women)…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-13 | Artificial intelligence knowledge, readiness, and clinical use among lung transplant clinicians: A pre post educational intervention study | https://www.medrxiv.org/content/10.64898/2026.12.11.26370227v1?rss=1
-  > Evidence on how prepared lung transplant (LTx) clinicians are to use artificial intelligence (AI) remains limited. This exploratory single-center study assessed AI use, knowledge, confidence, safety awareness, and institutional policy familiarity. Physicians and advanced practice providers completed anonymous, unlinked surveys before and after a brief educational session was offered. Of 24…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-13 | ASTRID: An Atlas-Guided Brain Foundation Model with Shared-Token Representation and Intermodal Disentanglement | https://www.medrxiv.org/content/10.64898/2026.12.10.26370188v1?rss=1
-  > Brain magnetic resonance imaging (MRI) is acquired routinely in older adults, and much of its clinical value lies in the size, shape and signal of specific…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-13 | Family caregivers' attributional understanding of dementia-related behaviors: Latent classes and associations with depressive symptoms and caregiver burden | https://www.medrxiv.org/content/10.64898/2026.12.10.26370179v1?rss=1
-  > Objectives This study aimed to identify patterns of attributional understanding among family caregivers of people with cognitive decline and examine their…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-13 | Vascular risk, small vessel disease and cognition: ethnoracial profiles in 14 cohorts | https://www.medrxiv.org/content/10.64898/2026.12.10.26369811v1?rss=1
-  > INTRODUCTION: Cerebral small vessel disease (CSVD) contributes to dementia, stroke and cognitive decline. Whether vascular risk factors relate similarly to…
+## health (106 stories)
+- 4.5 | journal | 1 sources: Nature Medicine | 2026-12-15 | Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial | https://www.nature.com/articles/s41591-026-04802-y
+  > Nature Medicine, Published online: 15 December 2026; doi:10.1038/s41591-026-04802-y The final analysis of the phase 3 CLIMB SCD-121 trial with up to 7 years of follow-up shows that CRISPR gene therapy with exagamglogene autotemcel achieved avoidance from vaso-occlusive events with a positive safety profile in 46 patients with severe sickle cell disease.
+  also: https://www.nature.com/articles/s41591-026-04801-z
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-14 | Surgical site infection (SSI) after laparotomy: Lessons from a pre and post intervention audit, Experience from a single surgical unit. | https://www.medrxiv.org/content/10.64898/2026.12.12.26370296v1?rss=1
+  > Introduction: Surgical site infections (SSIs) remain a significant postoperative complication following laparotomy and lead to increased morbidity, prolonged hospital stays, and higher healthcare costs. The risk of infection is generally higher after emergency laparotomy than elective surgery, partly due to wound contamination, underlying comorbidities and complexity of surgical conditions.…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-13 | Sampling strategies for observational studies using big data: An empirical evaluation of COVID-19 vaccination research in the NHS England Secure Data Environment | https://www.medrxiv.org/content/10.64898/2026.12.11.26370238v1?rss=1
+  > Background: Very large datasets derived from routinely collected electronic health records were made available in the UK during the pandemic for COVID-19 research. However, statistical analyses of such datasets may entail substantial computational costs or not be feasible in standard computing environments. Methods: We examined the impact of randomly sampling people who did not experience the…
+- 3.0 | news | 1 sources: Medical Xpress | 2026-12-14 | Is your gut aging your brain? Study links microbiome with brain health and neurodegeneration | https://medicalxpress.com/news/2026-12-gut-aging-brain-links-microbiome.html
+  > Every meal you eat is also a meal for the trillions of bacteria and other tiny organisms living in your gut—and they don't keep the leftovers to themselves. These intestinal hitchhikers release a constant stream of molecules back into the bloodstream, some of which affect our immune function, metabolism and even mood.
+- 3.0 | news | 1 sources: Medical Xpress | 2026-12-14 | Irregularly timed sleep is common among young adults—but often unmanaged | https://medicalxpress.com/news/2026-12-irregularly-common-young-adults-unmanaged.html
+  > Young adults with unmanaged sleep disorders may be particularly vulnerable to health and safety risks associated with irregular sleep—but despite sleep disorders affecting 20% of young adults, sleep regularity in this population remains poorly understood, often because these disorders are undiagnosed and unmanaged.
+- 3.0 | news | 1 sources: Medical Xpress | 2026-12-14 | Dormant virus may prompt brain immune cells to prune too many synapses | https://medicalxpress.com/news/2026-12-dormant-virus-prompt-brain-immune.html
+  > Microglia, immune cells in the brain, spinal cord and retina, help the body to fight infections and recover after injuries. Their activity, however, can also…
+- 3.0 | news | 1 sources: Medical Xpress | 2026-12-14 | Base-editing treatment for sickle cell disease significantly reduces severe pain episodes | https://medicalxpress.com/news/2026-12-base-treatment-sickle-cell-disease.html
+  > Individuals living with sickle cell disease who had experienced multiple severe pain episodes over a two-year period saw that number reduced to zero following…
+  also: https://medicalxpress.com/news/2026-12-epeleuton-painful-episodes-people-sickle.html
+- 3.0 | news | 1 sources: Medical Xpress | 2026-12-14 | Scientists develop toolkit to transform research on women's aging | https://medicalxpress.com/news/2026-12-scientists-toolkit-women-aging.html
+  > While women generally live longer than men, they often experience worse health outcomes as they age—a divergence largely tied to the onset of menopause. Yet…
 
-## energy (17 stories)
+## energy (25 stories)
 - 4.5 | journal | 1 sources: Nature Energy | 2026-12-14 | Trimodal particle packing preserves ion transport in high-loading solid-state cathodes | https://www.nature.com/articles/s41560-026-02169-5
   > Nature Energy, Published online: 14 December 2026; doi:10.1038/s41560-026-02169-5 There is a trade-off between a high active material fraction and efficient ion transport in solid-state cathodes. Now, digital-twin analysis and particle-packing simulations reveal that this bottleneck is caused by inefficient particle packing. Using this insight, a trimodal packing architecture is designed,…
 - 3.0 | news | 1 sources: Electrek | 2026-12-14 | Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead | https://electrek.co/2026/12/14/elon-musk-tesla-aws-dojo-compute-spacex/
   > For five years, Elon Musk told Tesla shareholders that the automaker’s Dojo supercomputer could become an Amazon Web Services-style business, renting compute to other companies. Tesla never launched it, and it shut Dojo down in August 2025. Musk does run a giant compute-rental business now. It’s at SpaceX, where renting GPUs to AI labs like Anthropic and Google brought in $7.56 billion last…
 - 3.0 | news | 1 sources: Electrek | 2026-12-14 | The next Lexus LFA may not be 100% electric after all | https://electrek.co/2026/12/14/next-lexus-lfa-not-100-electric-after-all/
   > Despite the fake V-8 engine noises, the next-generation Lexus LFA was expected to be 100% battery electric. Those plans have apparently changed. more…
+- 3.0 | news | 1 sources: Electrek | 2026-12-15 | Baby, it’s cold outside – but it’s warm inside with Briggs & Stratton’s Sequoya Cross | https://electrek.co/2026/12/14/baby-its-cold-outside-but-its-warm-inside-with-briggs-strattons-sequoya-cross/
+  > The snow is FINALLY starting to fall on America’s midwest, and that means physically heavy loads on branches, power lines, and more that could cause outages. On today’s episode of Quick Charge, we take a look at one of the most compelling battery options in the business. more…
 - 2.5 | journal | 1 sources: Nature Energy | 2026-12-14 | Resilience implications of consumer control of energy resources | https://www.nature.com/articles/s41560-026-02176-6
   > Nature Energy, Published online: 14 December 2026; doi:10.1038/s41560-026-02176-6 Australia’s rapid uptake of rooftop solar and household batteries offers both opportunities and challenges for electricity system resilience, raising new tensions over control and equity. The Australian experience offers lessons for resolving technical and governance challenges of distributed energy resources in…
-- 2.5 | journal | 1 sources: Joule | 2026-12-14 | Localized condensation enables robust solar desalination under practical dilute irradiance | https://www.cell.com/joule/fulltext/S2542-4351(26)00468-X?rss=yes
-  > Condensation becomes a bottleneck in solar desalination when solar irradiance and vapor flux are low. This work introduces localized condensation to concentrate vapor at condenser apexes while rapidly removing condensate and minimizing heat loss. The resulting design sustains efficient freshwater production under realistic dilute irradiance, offering a viable path toward cost-effective solar…
 
-## space (26 stories)
+## space (27 stories)
 - 4.0 | institute,news | 2 sources: ESA top news; Phys.org | 2026-12-14 | Dimorphos asteroid casts shade on its Didymos parent | https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/dimorphos-asteroid-casts-shade-on-its-didymos-parent
   > Its wide spacecraft-impacted crater clearly visible, the Dimorphos moonlet casts shade onto its Didymos parent asteroid as it orbits around it in this animated sequence of images from the European Space Agency’s Hera mission for planetary defence.
   also: https://phys.org/news/2026-12-dimorphos-asteroid-didymos-parent.html
@@ -230,17 +231,19 @@
 - 1.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-14 | Difference in Task Performance on Sparse Speech Representations | https://arxiv.org/abs/2612.18817
   > Learning speech representations that are useful for a variety of downstream tasks has received considerable attention, due to the outstanding properties of Self-Supervised Learning (SSL) trained models. Despite advancements in modelling methods, understanding the difference in task performance on representations is limited. Mainly motivated by the no-free-lunch theorem and speech production, this…
 
-## music (109 stories)
+## music (119 stories)
 - 6.0 | news | 1 sources: Rekkerd | 2026-12-14 | Save 40% on creative audio effects by Lese at Plugin Boutique | https://rekkerd.org/creative-audio-plugin-by-lese-sale/
   > Plugin Boutique has announced an exclusive Holiday Sale on audio plugins from Lese, offering a 40% discount for the next few weeks. The Lese objective is to fill “auditory niches”. They design unique systems, built from the ground up to work a bit differently from other audio plugins. Buy now and save 40% their entire [...] The post Save 40% on creative audio effects by Lese at Plugin Boutique…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-14 | Isthmus Sound Collective JAZZCAT | https://www.kvraudio.com/product/jazzcat-by-isthmus-sound-collective?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42283
   > JAZZCAT is a jazz chord plugin for house music. Click the cat and it writes jazz chords the way they are played, with a short melody on top, in your key, on grand pianos and electric pianos. If it is not the one, click again. Ten jazz house styles plus MINIMAL: deep, French jazz house, dub jazz, lo-fi, nu jazz, bossa house, NY garage, fast house, game fusion, jungle jazz and minimal. Leave it on…
 - 6.0 | news | 1 sources: KVR Audio instruments news | 2026-12-14 | DWP16 updates DWP-16 to v3.1.0 with AI agent control via MCP and interactive tutorials | https://www.kvraudio.com/news/dwp16-updates-dwp-16-to-v3-1-0-with-ai-agent-control-via-mcp-and-interactive-tutorials-70585?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70585
   > DWP16 has updated DWP-16 , its 16-channel synthesizer, sampler and sequencer for macOS and Windows, to version 3.1.0. Changes in this update Support for the Model Context Protocol (MCP) lets a compatible external AI agent with local access edit patches, sequence notes and route modulation inside the instrument. For example, a producer can ask the agent to place a kick on each beat and program…
+- 6.0 | news | 1 sources: KVR Audio effects news | 2026-12-14 | Big Listen 1.2 Update Spotify Integration A/B Referencing | https://www.kvraudio.com/news/big-listen-1-2-update-spotify-integration-a-b-referencing-70581?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70581
+  > Big Man Labs has released Big Listen 1.2, an update to its A/B reference plugin for mixing and mastering, and the headline feature is Spotify references. A reference slot can now hold a track from the Spotify desktop app. Drag a track from Spotify onto a slot, or paste its link, and Big Listen starts and stops it with your transport, brings it down to the level of your mix with MATCH, and meters…
 - 6.0 | news | 1 sources: KVR Audio top stories | 2026-12-13 | Cognitone updates Synfire Pro to v3.5 MCP | https://www.kvraudio.com/news/cognitone-updates-synfire-pro-to-v3-5-mcp-70562?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70562
   > Cognitone has updated Synfire Pro , its music prototyping studio, to v3.5 MCP. Feature Enhancements Synfire Pro MCP: Claude, ChatGPT, or local AI models take control of Synfire to collaborate with you on projects, audio setup, learning, factories, and composing. Synthesizer V Studio Bridge: Synfire connects to the vocal synth and supplies it with lyrics and MIDI (MCP capable). Similarity search…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-14 | sample.cloud SampleCloud Chameleon | https://www.kvraudio.com/product/samplecloud-chameleon-by-sample-cloud?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42279
-  > SampleCloud Chameleon is a free instrument plugin that turns into the synth a preset is made for. Browse the sample.cloud preset catalog right inside the plugin, filtered to the synths you actually have installed. One click loads that synth (CLAP or VST3) from your computer, applies the preset, and saves both with your project. Made a sound you like? Upload it from the plugin to your sample.cloud…
+  > SampleCloud Chameleon is a free instrument plugin that turns into the synth a preset is made for. Browse the sample.cloud preset catalog right inside the…
 - 5.5 | news | 2 sources: Synth Anatomy; Gearnews | 2026-12-14 | Supercritical Redshift 6: desktop analog polysynth gets Delta Wave DCO engine in firmware 2.0 | https://synthanatomy.com/2026/12/supercritical-redshift-6-desktop-analog-poly-synth-with-demon-core-and-mpe.html
   > Supercritical Redshift 6: the innovative Delta Wave DCO engine in firmware 2.0 takes the polysynth into an all-new dimension of analog synthesis. When…
   also: https://www.gearnews.com/supercritical-redshift-6-from-modular-to-desktop/
@@ -256,12 +259,8 @@
   > The Full Send Snare is the snare from Full Send Drums Vol. 1, recorded at Electric Bear Studios in Mansfield, UK: a Pearl Sensitone 14 x 6.5 nickel-over-brass,…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-14 | MixFolio Audio RÄCKWERK | https://www.kvraudio.com/product/raeckwerk-by-mixfolio-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42280
   > RÄCKWERK — Modular Multi-Effects Rack RÄCKWERK is a modular multi-effects plugin featuring 20 individually designed audio processors within an eight-slot…
-- 4.0 | news | 1 sources: Rekkerd | 2026-12-14 | Native Instruments Skanner XT hybrid synth & sampler on sale for $5 USD | https://rekkerd.org/native-instruments-skanner-xt-hybrid-synth-sampler-on-sale/
-  > Plugin Boutique has announced an exclusive limited time Advent Sale on Skanner XT by Native Instruments, offering 89% off on the Reaktor Player-powered…
 
-## culture (76 stories)
-- 4.0 | news | 1 sources: Polygon | 2026-12-14 | Pokémon Horizons Officially Returns to Netflix in 2027 | https://www.polygon.com/pokemon-horizons-season-4-netflix-2027-release-date/
-  > The Pokémon anime Pokémon Horizons officially returns with season 4 on Netflix in February 2027 ahead of Pokémon Winds and Waves.
+## culture (87 stories)
 - 3.0 | news | 1 sources: Mashable | 2026-12-14 | SNL mocks Anthropic CEO Dario Amodei with deeply awkward parody interview | https://mashable.com/entertainment/snl-anthropic-ceo-parody-interview
   > "SNL" shared a parody interview with Anthropic CEO Dario Amodei, played by Jane Wickline.
 - 3.0 | news | 1 sources: Mashable | 2026-12-14 | Trump Media is merging with a nuclear fusion company. Yes, you read that correctly. | https://mashable.com/tech/trump-media-tae-nuclear-fusion-merger
@@ -272,23 +271,26 @@
   > AI agents can get distracted from carrying out cyberattacks by video games.
 - 3.0 | news | 1 sources: Mashable | 2026-12-14 | Moon phase today: What the Moon will look like on December 14, 2026 | https://mashable.com/science/moon-phase-today-dec-14-2026
   > See the Moon phase expected for December 14, 2026 as well as when the next Full Moon is expected.
+- 2.5 | news | 2 sources: Rolling Stone; Variety | 2026-12-14 | David Bowie Named United Nations’ Inaugural Global Limelight Award Honoree | https://variety.com/2026/music/news/david-bowie-united-nations-global-limelight-award-1236973848/
+  > David Bowie, the legendary musician who passed away nearly 11 years ago, has been named the inaugural recipient of the Global Limelight Award, an international…
+  also: https://www.rollingstone.com/music/music-news/david-bowie-receive-un-inaugural-global-limelight-award-1235674760/
 
-## film (57 stories)
+## film (66 stories)
 - 3.0 | news | 1 sources: IndieWire | 2026-12-14 | ‘Avengers: Doomsday’ May Be a Foreordained Hit, but Do Superheroes Fit in a Post-Pandemic World? | https://www.indiewire.com/news/analysis/avengers-doomsday-may-box-office-do-superheroes-matter-covid-1235236129/
   > The unquenchable appetite audiences once had for comic book movies is a post-9/11 phenomenon, but after COVID, they may no longer meet the moment.
-- 3.0 | news | 1 sources: The Hollywood Reporter | 2026-12-14 | Joe Carnahan Used AI to Help Him Write ‘Bad Boys 5’ in Less Than a Month | https://www.hollywoodreporter.com/movies/movie-news/joe-carnahan-used-ai-help-write-bad-boys-5-1236775761/
-  > The writer-director explained how he used Claude as a "research assistant" while reflecting on "the danger" of the technology in terms of how it could lead to job losses and is “certainly causing this compression and collapse inside the studio system."
+- 3.0 | news | 1 sources: The Hollywood Reporter | 2026-12-14 | From Beard-Grooming Kits to Brain-Teasing Puzzles, Here Are the Best Last-Minute Christmas Gifts for Husbands | https://www.hollywoodreporter.com/lifestyle/shopping/best-christmas-gifts-for-husbands-2026-prices-shop-online-1236742699/
+  > Whether you're shopping on a budget or ready to splurge over $400, these picks range from practical stocking stuffers to standout surprises. Get promo codes and last-minute shipping details.
 - 2.5 | news | 2 sources: IndieWire; The Hollywood Reporter | 2026-12-14 | AMC Theatres Hits $100 Million In “Dunesday” Advance Sales As Box Office Hype Builds | https://www.hollywoodreporter.com/movies/movie-news/amc-theatres-100-million-advance-sales-1236775888/
   > CEO Adam Aron says his chain, the world's largest, is increasing staffing and plotting 24-hour showtimes as he aims to capitalize on 'Avengers: Doomsday' and 'Dune: Part Three.'
   also: https://www.indiewire.com/news/breaking-news/avengers-doomsday-dune-3-sold-100-million-amc-tickets-1235236163/
-- 2.5 | news | 2 sources: The Hollywood Reporter; Variety | 2026-12-14 | Jake Reiner Speaks Out on Deaths of Parents Rob and Michele One Year Later, Says ‘There Was No Argument’ With Brother Nick at Conan O’Brien Party | https://variety.com/2026/film/news/jake-reiner-speaks-out-parents-death-no-argument-1236973638/
-  > Jake Reiner is speaking out after his parents, Rob and Michele Reiner, were killed at their home one year ago Monday. Nick Reiner, Rob Reiner’s son and Jake’s brother, has pleaded not guilty to his parents’ murder on Dec. 14, 2025. “I think the first day of my new life happened on December 14, 2025,” […]
-  also: https://www.hollywoodreporter.com/news/general-news/rob-reiner-jake-reiner-no-argument-conan-obrien-party-1236776250/
-- 2.5 | news | 2 sources: Variety; Rolling Stone | 2026-12-13 | Russell Brand’s Wife Denies ‘Offensive’ Claim That She’s His ‘Mouthpiece’ From Prison: ‘I’m a Person With Independent Thought’ | https://variety.com/2026/film/news/russell-brand-wife-mouthpiece-prison-1236973561/
-  > Russell Brand’s wife, Laura Gallacher, is denying claims that she is her husband’s “mouthpiece” while he remains in prison. The disgraced actor is currently serving his 10-year and six-month prison sentence after being convicted of rape and sexual assault following his London criminal trial in November. Gallacher addressed the claim during the most recent episode […]
-  also: https://www.rollingstone.com/tv-movies/tv-movie-news/russell-brand-wife-mouthpiece-from-prison-claim-denial-1235675508/
+- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-15 | Warner Bros. Urges California Supreme Court to Overturn ‘Pitt’ Decision | https://variety.com/2026/tv/news/warner-bros-california-supreme-court-overturn-pitt-1236974571/
+  > Warner Bros. Television on Monday asked the California Supreme Court to throw out a lawsuit claiming that “The Pitt” is an unauthorized reboot of “ER.” The petition asks the court to overturn a unanimous decision by a three-judge appellate panel that allowed Michael Crichton’s estate to pursue its claims. The studio argues that the decision […]
+  also: https://www.hollywoodreporter.com/business/business-news/warner-bros-warns-the-pitt-lawsuit-could-chill-hollywoods-creative-process-1236776725/
+- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-14 | Dionne Warwick Retires From Performing at 86 Years Old: ‘My Feet Are Getting a Little Tired’ | https://variety.com/2026/music/news/dionee-warwick-retires-performing-1236974423/
+  > Dionne Warwick had been out this year on a farewell tour, and evidently, this is not going to be one of those examples of a very long and indefinite goodbye, typical of many other performers. The 86-year-old legend announced on social media Monday that she has officially retired from live performances for good. The last […]
+  also: https://www.hollywoodreporter.com/music/music-news/dionne-warwick-retiring-1236776717/
 
-## other (5 stories)
+## other (6 stories)
 - 1.0 | news | 1 sources: Atlas Obscura | 2026-12-14 | Historic Taftsville Covered Bridge in Woodstock, Vermont | https://www.atlasobscura.com/places/historic-taftsville-covered-bridge
   > Just east of picturesque Woodstock, Vermont, sits the Historic Taftsville Covered Bridge. Truly one of the most beautiful and widely photographed covered bridges in the U.S. Built in 1836 by local resident Solomon Emmons III, it took the place of three previous iterations that had been lost to severe floods in 1807, 1811, and 1828. Unlike its predecessors that used standardized, patented designs,…
 - 1.0 | news | 1 sources: Aeon essays | 2026-12-14 | Do forests feel? | https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious

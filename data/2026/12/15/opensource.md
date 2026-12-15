@@ -1,4 +1,4 @@
-# opensource — 2026-12-15 (Tokyo) — 18 items
+# opensource — 2026-12-15 (Tokyo) — 22 items
 # kind | source | published | title | link
 
 - news | 9to5Linux | 2026-12-14 | Raspberry Pi Imager 2.1 Released, No Longer Runs as Root or Administrator | https://9to5linux.com/raspberry-pi-imager-2-1-released-no-longer-runs-as-root-or-administrator
@@ -18,4 +18,8 @@
 - news | Phoronix | 2026-12-14 | Distributed Replicated Block Device "DRBD" Being Revived In Linux 7.5 | https://www.phoronix.com/news/Linux-7.5-DRBD
 - news | Phoronix | 2026-12-14 | NANA Proposed For Linux In Up to 128x Fewer System Calls With waitid_batch() | https://www.phoronix.com/news/Linux-NANA-waitid-batch
 - news | Phoronix | 2026-12-14 | Raspberry Pi 4 Networking To Support Jumbo Frames In Linux 7.5 For Better Performance | https://www.phoronix.com/news/Raspberry-Pi-4-Jumbo-Frames
+- news | Phoronix | 2026-12-14 | Snapdragon X2 Elite Extreme Linux Performance Shines With The ASUS Zenbook A16 | https://www.phoronix.com/review/zenbook-a16-snapdragon-x2-elite
+- news | Phoronix | 2026-12-15 | FreeBSD 15.2 Released With Post-Quantum Cryptography Support, Driver Improvements | https://www.phoronix.com/news/FreeBSD-15.2-RELEASE
+- news | Phoronix | 2026-12-15 | The Apparent End Of The Road For Oracle VirtualBox | https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End
 - blog | Planet GNOME | 2026-12-05 | This Week in GNOME: #277 Exclusive Arrows | https://thisweek.gnome.org/posts/2026/12/twig-277/
+- blog | Planet GNOME | 2026-12-07 | Lisa Amimo: My Outreachy Application Experience | https://blogs.gnome.org/themazecrawler/2026/12/07/my-outreachy-application-experience/

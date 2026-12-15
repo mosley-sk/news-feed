@@ -1,4 +1,4 @@
-# music — 2026-12-15 (Tokyo) — 67 items
+# music — 2026-12-15 (Tokyo) — 79 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-14 | Bogren Digital adds a FREE edition of Eloy Drums with two playable kits | https://bedroomproducersblog.com/2026/12/14/bogren-digital-eloy-drums-free/
@@ -9,6 +9,7 @@
 - news | Gearnews | 2026-12-14 | Best Samplers, Grooveboxes and Drum Machines of 2026: Our Top 5 | https://www.gearnews.com/best-samplers-grooveboxes-drum-machines-2026/
 - news | Gearnews | 2026-12-14 | Supercritical Redshift 6: 2.0 Firmware Update Brings Delta Wave DCO Engine | https://www.gearnews.com/supercritical-redshift-6-from-modular-to-desktop/
 - news | KVR Audio effects news | 2026-12-14 | Rattle Can Collective updates NILS to v2.6.21 | https://www.kvraudio.com/news/rattle-can-collective-updates-nils-to-v2-6-21-70579?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70579
+- news | KVR Audio effects news | 2026-12-14 | Big Listen 1.2 Update Spotify Integration A/B Referencing | https://www.kvraudio.com/news/big-listen-1-2-update-spotify-integration-a-b-referencing-70581?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70581
 - news | KVR Audio effects news | 2026-12-14 | Tonefield Audio ToneDraw $55.99 until December 18 | https://www.kvraudio.com/news/tonefield-audio-tonedraw-55-99-until-december-18-70582?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70582
 - news | KVR Audio effects news | 2026-12-14 | Tonefield Audio releases ToneDraw Vocal Effects Plugin for Windows and macOS | https://www.kvraudio.com/news/tonefield-audio-releases-tonedraw-vocal-effects-plugin-for-windows-and-macos-70580?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70580
 - news | KVR Audio instruments news | 2026-12-14 | MusicDevelopments Holiday Sale - 40% Off RapidComposer/Melodya/MIDI Mutator/Syne | https://www.kvraudio.com/news/musicdevelopments-holiday-sale---40-off-rapidcomposer-melodya-midi-mutator-syne-70578?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70578
@@ -34,6 +35,17 @@
 - news | KVR new plugins & apps | 2026-12-14 | Dead Channel Audio Prism | https://www.kvraudio.com/product/prism-by-dead-channel-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42298
 - news | KVR new plugins & apps | 2026-12-14 | Dystopian Waves GENERATIVE MIDI SUITE | https://www.kvraudio.com/product/generative-midi-suite-by-dystopian-waves?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42299
 - news | KVR new plugins & apps | 2026-12-14 | Synapse Kits SynapseKits Stereo Imager Pro | https://www.kvraudio.com/product/synapsekits-stereo-imager-pro-by-synapse-kits?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42300
+- news | KVR new plugins & apps | 2026-12-15 | Brightwork Audio Earshot | https://www.kvraudio.com/product/earshot-by-brightwork-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42301
+- news | KVR new plugins & apps | 2026-12-15 | Brightwork Audio Quench | https://www.kvraudio.com/product/quench-by-brightwork-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42302
+- news | KVR new plugins & apps | 2026-12-15 | Brightwork Audio Cathode | https://www.kvraudio.com/product/cathode-by-brightwork-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42303
+- news | KVR new plugins & apps | 2026-12-15 | Brightwork Audio Tuff | https://www.kvraudio.com/product/tuff-by-brightwork-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42304
+- news | KVR new plugins & apps | 2026-12-15 | Brightwork Audio Updraft | https://www.kvraudio.com/product/updraft-by-brightwork-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42305
+- news | KVR new plugins & apps | 2026-12-15 | Brightwork Audio Ingot | https://www.kvraudio.com/product/ingot-by-brightwork-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42306
+- news | KVR new plugins & apps | 2026-12-15 | Brightwork Audio Anvil | https://www.kvraudio.com/product/anvil-by-brightwork-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42307
+- news | KVR new plugins & apps | 2026-12-15 | Brightwork Audio Triphammer | https://www.kvraudio.com/product/triphammer-by-brightwork-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42308
+- news | KVR new plugins & apps | 2026-12-15 | Brightwork Audio Smelter | https://www.kvraudio.com/product/smelter-by-brightwork-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42309
+- news | KVR new plugins & apps | 2026-12-15 | Brightwork Audio Gild | https://www.kvraudio.com/product/gild-by-brightwork-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42310
+- news | KVR new plugins & apps | 2026-12-15 | MGS Carrier Synth | https://www.kvraudio.com/product/carrier-synth-by-mgs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42311
 - news | MusicRadar | 2026-12-14 | Goyte sues Doechii for $10 million over allegedly uncleared sample on Anxiety | https://www.musicradar.com/artists/singers-songwriters/goyte-sues-doechii-for-usd10-million-over-allegedly-uncleared-sample-on-anxiety
 - news | MusicRadar | 2026-12-14 | Jagger, Springsteen, Stipe and Patti Smith all guest in legend-filled NY show | https://www.musicradar.com/artists/shows-festivals/jagger-springsteen-stipe-and-patti-smith-all-guest-in-andrew-watt-and-chad-smiths-rock-legend-filled-new-york-show
 - news | MusicRadar | 2026-12-14 | “I’m available”: James Blake, and others, discuss whether they could write a Bond theme | https://www.musicradar.com/artists/singers-songwriters/theres-a-specific-chord-you-have-to-hit-i-can-play-that-chord-so-im-available-when-theyre-up-for-it-james-blake-and-others-discuss-whether-they-could-write-a-bond-theme

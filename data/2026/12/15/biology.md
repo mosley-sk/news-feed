@@ -1,4 +1,4 @@
-# biology — 2026-12-15 (Tokyo) — 33 items
+# biology — 2026-12-15 (Tokyo) — 54 items
 # kind | source | published | title | link
 
 - preprint | bioRxiv bioengineering | 2026-12-14 | Rapid CHO Batch Culture Optimization Enabled by High-Throughput Media Formulation | https://www.biorxiv.org/content/10.64898/2026.12.09.772488v1?rss=1
@@ -7,6 +7,11 @@
 - preprint | bioRxiv bioengineering | 2026-12-14 | Development of a direct-ink-write bioelectronic fabrication platform enabling high-fidelity cortical recordings from human patients | https://www.biorxiv.org/content/10.64898/2026.12.08.772393v1?rss=1
 - preprint | bioRxiv bioengineering | 2026-12-14 | Programmable co-transcriptional regulators of gene expression | https://www.biorxiv.org/content/10.64898/2026.12.12.773517v1?rss=1
 - preprint | bioRxiv bioengineering | 2026-12-14 | Reversible kilohertz-frequency nerve block slows tumor growth in a mouse model of pancreatic cancer | https://www.biorxiv.org/content/10.64898/2026.12.11.773207v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-14 | Harnessing Tangential Flow Filtration and Bioinspired Materials to Enhance Transduction and Select Distinct Populations for Integrated CAR T-Cell Manufacturing | https://www.biorxiv.org/content/10.64898/2026.12.11.773375v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-14 | Modular Living Light Building Blocks for Spatially Prescribed Bioluminescence | https://www.biorxiv.org/content/10.64898/2026.12.11.773357v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-14 | Sensitivity of gait variables to sex-specific pelvis and lower limb geometries in musculoskeletal models | https://www.biorxiv.org/content/10.64898/2026.12.11.771086v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-14 | Collagenase-Coated, Doxorubicin-Loaded PLGA Nanoparticles as Potential Agent for Controlled Septal Ablation for Inoperable Hypertrophic Cardiomyopathy: an in vitro and ex vivo Feasibility Study | https://www.biorxiv.org/content/10.64898/2026.12.13.773734v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-14 | Evaluation of Topical Particle-Hydrogel Ocular Delivery Systems for Protein Delivery to the Posterior Segment | https://www.biorxiv.org/content/10.64898/2026.12.11.773313v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-14 | Molecularly defined preoptic ensembles encode a behavior-gated parenting sequence | https://www.biorxiv.org/content/10.64898/2026.12.10.773130v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-14 | Retinal organoid model of Oxygen-Induced Retinopathy | https://www.biorxiv.org/content/10.64898/2026.12.10.773116v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-14 | High-fidelity model of visually-evoked responses reveals differences in multi-feature encoding between major primate retinal ganglion cell types | https://www.biorxiv.org/content/10.64898/2026.12.10.773052v1?rss=1
@@ -31,6 +36,22 @@
 - preprint | bioRxiv neuroscience | 2026-12-14 | The cell cycle regulator p27Kip1 is responsive to proteostatic stress in adult primary neurons and promotes neuronal survival | https://www.biorxiv.org/content/10.64898/2026.12.11.771843v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-14 | Surprise in the Mind and Brain Tracks Representational Prediction Error in Large Language Models | https://www.biorxiv.org/content/10.64898/2026.12.10.772918v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-14 | Multiscale reorganization of functional brain geometry and dynamics under psilocybin | https://www.biorxiv.org/content/10.64898/2026.12.11.773181v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-14 | A Critical Role for the WAVE Regulatory Complex in Clustered Protocadherin-Dependent Neurite Self-Avoidance | https://www.biorxiv.org/content/10.64898/2026.12.11.773322v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-14 | Visuomotor Coupling Is Associated with Cybersickness During Active and Passive Navigation in Virtual Reality | https://www.biorxiv.org/content/10.64898/2026.12.11.773360v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-14 | Targeting metabolic dysfunction restores lactate dynamics, reduces microglia, and reverses amyloid-associated NREM sleep loss | https://www.biorxiv.org/content/10.64898/2026.12.11.773411v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-14 | Nonlinear Scaling of Functional Properties in Designable Brain Organoid Networks | https://www.biorxiv.org/content/10.64898/2026.12.11.773230v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-14 | Reconsidering microglial synaptic engulfment in Alzheimer's disease | https://www.biorxiv.org/content/10.64898/2026.12.11.773407v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-14 | Cell type- and layer-specific cholinergic control of basal amygdala inputs in the dorsomedial prefrontal cortex | https://www.biorxiv.org/content/10.64898/2026.12.11.773362v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-14 | Neurexins Facilitate α-Synuclein Pathology | https://www.biorxiv.org/content/10.64898/2026.12.11.773381v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-14 | Quantitative Measurement of Three-Dimensional Microvascular Displacement and Regional Deformation in Longitudinal Two-Photon Imaging in Mice | https://www.biorxiv.org/content/10.64898/2026.12.08.772199v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-14 | Restore Intestinal Vitamin D Receptor to Slow Down Progression of Amyotrophic Lateral Sclerosis | https://www.biorxiv.org/content/10.64898/2026.12.11.773342v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-14 | Depth-dependent organization of cortical tissue differences associated with preterm birth | https://www.biorxiv.org/content/10.64898/2026.12.11.773444v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-14 | Position x action coding in the medial entorhinal cortex of flying bats | https://www.biorxiv.org/content/10.64898/2026.12.13.773630v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-14 | Structural connectivity of the human auditory thalamo-amygdala pathway is associated with the processing of environmental sounds and the affective relevance of their spectral properties | https://www.biorxiv.org/content/10.64898/2026.12.11.773222v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-14 | Temporal dynamics of whole-brain connectivity states are associated with positive symptom dimensions in schizophrenia-spectrum disorders: a resting-state fMRI study | https://www.biorxiv.org/content/10.64898/2026.12.11.772065v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-14 | An ultradian two-process model with a post-wake refractory period predicts REM sleep onset | https://www.biorxiv.org/content/10.64898/2026.12.12.773513v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-14 | Social location updating and step-and-tune familiarity coding in dorsal hippocampal CA2 | https://www.biorxiv.org/content/10.64898/2026.12.11.773225v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-14 | ALS/FTD-Associated UBQLN2 Mutation Impairs Homeostatic Clearance of mtDNA-Containing Mitochondria Prior to Neurodegenerative Pathology | https://www.biorxiv.org/content/10.64898/2026.12.11.773339v1?rss=1
 - journal | eLife | 2026-12-14 | Progressive postnatal hearing development limits early parent-offspring vocal communication in the zebra finch | https://elifesciences.org/articles/108826
 - journal | eLife | 2026-12-14 | Best in show | https://elifesciences.org/articles/113968
 - journal | eLife | 2026-12-14 | An itch receptor drives melanoma | https://elifesciences.org/articles/112036
