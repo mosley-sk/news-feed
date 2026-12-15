@@ -1,4 +1,4 @@
-# japan — 2026-12-15 (Tokyo) — 88 items
+# japan — 2026-12-15 (Tokyo) — 103 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-12-14 | Tankan (Dec.): Comprehensive Data Set | http://www.boj.or.jp/en/statistics/tk/tankan12b.htm
@@ -30,6 +30,11 @@
 - news | Japan Today | 2026-12-14 | Japanese man who was jailed in China for spying returns home after serving his sentence | https://japantoday.com/category/national/a-japanese-man-who-was-jailed-by-china-for-spying-is-heading-home-after-serving-his-sentence
 - news | Japan Today | 2026-12-14 | 49ers clinch the NFC West with 4 weeks remaining and look unstoppable | https://japantoday.com/category/sports/the-49ers-clinch-the-nfc-west-with-4-weeks-remaining-and-look-unstoppable
 - news | Japan Today | 2026-12-14 | De Zerbi frustrated by sloppy Spurs in Hull defeat | https://japantoday.com/category/sports/de-zerbi-frustrated-by-sloppy-spurs-in-hull-defeat
+- news | Japan Today | 2026-12-15 | Australian supermarket giant says supplies still disrupted after cyberattack | https://japantoday.com/category/world/australian-supermarket-giant-says-supplies-disrupted-after-cyberattack
+- news | Japan Today | 2026-12-15 | North Korea to revise nuclear buildup plans; names Japan as target | https://japantoday.com/category/politics/north-korea-to-revise-nuclear-buildup-plans-names-japan-as-target
+- news | Japan Today | 2026-12-15 | City in Japan appeals landmark ruling recognizing overseas same-sex marriage | https://japantoday.com/category/national/japan-city-appeals-landmark-ruling-recognising-overseas-same-sex-marriage
+- news | Japan Today | 2026-12-15 | Takaichi, EU chief to continue dialogue over EU-made EV incentive plan | https://japantoday.com/category/politics/takaichi-eu-chief-vow-to-continue-dialogue-over-eu-made-ev-incentive-plan
+- news | Japan Today | 2026-12-15 | Prosecutors seek life in prison for ‘naked’ man who caused fatal accident, broke into cram school | https://japantoday.com/category/crime/prosecutors-seek-life-in-prison-for-%E2%80%98naked%E2%80%99-man-who-caused-fatal-accident-broke-into-cram-school
 - news | Nikkei Asia |  | Panasonic scraps planned listing by US supply chain unit Blue Yonder | https://asia.nikkei.com/business/markets/ipo/panasonic-scraps-planned-listing-by-us-supply-chain-unit-blue-yonder
 - news | Nikkei Asia |  | Huawei's HarmonyOS surpasses 100mn devices by fighting app gap | https://asia.nikkei.com/spotlight/huawei-crackdown/huawei-s-harmonyos-surpasses-100mn-devices-by-fighting-app-gap
 - news | Nikkei Asia |  | Micron's AI boom faces twin threats: Peak memory prices and China rival CXMT | https://asia.nikkei.com/business/tech/semiconductors/micron-s-ai-boom-faces-twin-threats-peak-memory-prices-and-china-rival-cxmt
@@ -54,6 +59,7 @@
 - news | Nikkei Asia |  | Australian lithium miners feel chill as China battery glut looms | https://asia.nikkei.com/spotlight/supply-chain/australian-lithium-miners-feel-chill-as-china-battery-glut-looms
 - news | Nikkei Asia |  | China's economy falters as consumption and investment weaken | https://asia.nikkei.com/economy/china-s-economy-falters-as-consumption-and-investment-weaken
 - news | Nikkei Asia |  | Intel works with Japan's Toray to solve chip-packaging bottleneck | https://asia.nikkei.com/business/tech/semiconductors/intel-works-with-japan-s-toray-to-solve-chip-packaging-bottleneck
+- news | Nikkei Asia |  | Indonesian tofu and 'pentol' sellers bemoan soaring soybean, cassava prices | https://asia.nikkei.com/economy/inflation/indonesian-tofu-and-pentol-sellers-bemoan-soaring-soybean-cassava-prices
 - news | The Japan Times | 2026-12-14 | When smart cities turn menacing | https://www.japantimes.co.jp/commentary/2026/12/14/world/smart-cities-turn-menacing/
 - news | The Japan Times | 2026-12-14 | ‘Free shipping’ has claimed its biggest victims | https://www.japantimes.co.jp/commentary/2026/12/14/world/free-shipping-claimed-biggest-victims/
 - news | The Japan Times | 2026-12-14 | ‘Revolving Lanterns’: A wistful record of a rapidly vanishing rural Japan | https://www.japantimes.co.jp/culture/2026/12/14/film/revolving-lanterns/
@@ -84,8 +90,17 @@
 - news | The Japan Times | 2026-12-15 | Manchester City lawyer ‘confident’ as club’s appeal of guilty verdict begins | https://www.japantimes.co.jp/sports/2026/12/15/soccer/man-city-lawyer-appeal/
 - news | The Japan Times | 2026-12-15 | Takaichi raise fears over pending EU moves’ effect on ally trade flows | https://www.japantimes.co.jp/business/2026/12/15/economy/japan-takaichi-concerns-eu-industrial-policies/
 - news | The Japan Times | 2026-12-15 | Takaichi and Burnham reaffirm commitment to GCAP fighter jet project | https://www.japantimes.co.jp/news/2026/12/15/japan/politics/japan-pm-takaichi-uk-meet-fighter-development/
+- news | The Japan Times | 2026-12-15 | Scam centers inflame Cambodia border tensions | https://www.japantimes.co.jp/commentary/2026/12/15/world/scam-centers-cambodia-border-feud/
+- news | The Japan Times | 2026-12-15 | Britain wants to save the world from an AI wipeout | https://www.japantimes.co.jp/commentary/2026/12/15/world/uk-prevent-ai-wipeout/
 - news | The Japan Times | 2026-12-15 | Despite no formal Trump talks, Takaichi secures Xi handshake at G20 | https://www.japantimes.co.jp/news/2026/12/15/japan/politics/takaichi-trump-xi-g20/
 - news | The Japan Times | 2026-12-15 | Japanese business leaders consider China visit in March | https://www.japantimes.co.jp/business/2026/12/15/economy/japan-business-visit-china-march/
 - news | The Japan Times | 2026-12-15 | MLS Commissioner Don Garber reflects on legacy and league’s growth as tenure nears end | https://www.japantimes.co.jp/sports/2026/12/15/soccer/don-garber-mls-legacy/
 - news | The Japan Times | 2026-12-15 | Japan, Europe and U.S. crack down on Akira ransomware group | https://www.japantimes.co.jp/news/2026/12/15/japan/crime-legal/akira-hacker-group-crackdown/
 - news | The Japan Times | 2026-12-15 | Putin’s defense of Ukraine war gets heavy pushback at G20 | https://www.japantimes.co.jp/news/2026/12/15/world/politics/g20-putin-defense/
+- news | The Japan Times | 2026-12-15 | EU sanctions on Russian athletes creates crisis for sports federations | https://www.japantimes.co.jp/sports/2026/12/15/more-sports/eu-sanctions-olympics-russia/
+- news | The Japan Times | 2026-12-15 | John Einarsen, founding editor of Kyoto Journal, dies at 74 | https://www.japantimes.co.jp/community/2026/12/15/our-lives/kyoto-journal-founder-obit/
+- news | The Japan Times | 2026-12-15 | Jaguars rout Steelers to move closer to division crown | https://www.japantimes.co.jp/sports/2026/12/15/more-sports/jaguars-steelers-home-rout/
+- news | The Japan Times | 2026-12-15 | Japan’s industrial edge in the AI hardware race | https://www.japantimes.co.jp/commentary/2026/12/15/world/japans-industrial-ai-edge/
+- news | The Japan Times | 2026-12-15 | Xi stands next to Trump in G20 family photo, with Burnham at the back | https://www.japantimes.co.jp/news/2026/12/15/world/politics/xi-trump-g20-photo-burnham/
+- news | The Japan Times | 2026-12-15 | More representatives means less representation in India | https://www.japantimes.co.jp/commentary/2026/12/15/world/india-massive-parliamentary-expansion/
+- news | The Japan Times | 2026-12-15 | North Korea to revise nuclear buildup plans, names Japan as target | https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/north-korea-japan-target-nuclear/

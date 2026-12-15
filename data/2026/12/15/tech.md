@@ -1,4 +1,4 @@
-# tech — 2026-12-15 (Tokyo) — 143 items
+# tech — 2026-12-15 (Tokyo) — 165 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-14 | Goodbye Marathon, the Most Beautiful and Tragic Game I Ever Played | https://www.404media.co/goodbye-marathon-the-most-beautiful-and-tragic-game-i-ever-played-symbiosis-update/
@@ -32,10 +32,12 @@
 - news | Hacker News (200+ points) | 2026-12-14 | I cut GTA Online loading times by 70% (2021) | https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/
 - news | Hacker News (200+ points) | 2026-12-14 | No home | https://ethanmarcotte.com/wrote/no-home/
 - news | Hacker News (200+ points) | 2026-12-14 | Permission received from Arm to keep running this site | https://arm.jonpalmisc.com/?date=20261214
+- news | Hacker News (200+ points) | 2026-12-14 | Simulating iOS and Android | https://peachsim.com/why
 - news | Hacker News (200+ points) | 2026-12-14 | Skydive | https://openai.com/index/meet-skydive/
 - news | Hacker News (200+ points) | 2026-12-14 | I got hacked and now treat local security with more care | https://mrlokans.work/posts/towards-a-more-secure-local-environment/
 - news | Hacker News (200+ points) | 2026-12-14 | Technical Review at Oxide | https://rfd.shared.oxide.computer/rfd/0801
 - news | Hacker News (200+ points) | 2026-12-14 | MacBooks can feel what you type: read keystrokes from the built-in motion sensor | https://github.com/ds-kimi/keytremor
+- news | Hacker News (200+ points) | 2026-12-14 | Unauthorized access to the information system of France's Ministry of Finance | https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/
 - blog | Hugging Face blog | 2026-12-14 | Programmatic Inference: Compiling Requests into Self-Verifying Programs | https://huggingface.co/blog/ibm-research/programmatic-inference
 - news | IEEE Spectrum | 2026-12-14 | IEEE TryEngineering At 20 Continues to Inspire Future Engineers | https://spectrum.ieee.org/tryengineering-at-20
 - news | MIT Technology Review | 2026-12-14 | The Download: AI clones of doctors and not-quite-breakthroughs | https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/
@@ -103,6 +105,12 @@
 - news | Techmeme | 2026-12-15 | A bipartisan coalition of 24 states, led by Ohio and New York, sues the CFTC, claiming its new prediction market rules unlawfully permit sports betting (Marshall Cohen/CNN) | https://www.techmeme.com/261214/p55#a261214p55
 - news | Techmeme | 2026-12-15 | Researchers: hackers used a Microsoft .NET flaw to target 80+ federal, state, and municipal government agencies in recent days, including NASA, DOE, and USPTO (Maggie Miller/Politico) | https://www.techmeme.com/261214/p56#a261214p56
 - news | Techmeme | 2026-12-15 | Software engineer Riley Walz reflects on enrolling an AI agent at an accredited online college and earning an associate degree "without learning a single thing" (Riley Walz/New York Times) | https://www.techmeme.com/261215/p1#a261215p1
+- news | Techmeme | 2026-12-15 | Sources: Nvidia signed a contract earlier this year that gave Amazon 364 days to pay for chip deliveries; Meta was given 90 days, both well above standard terms (Financial Times) | https://www.techmeme.com/261215/p2#a261215p2
+- news | Techmeme | 2026-12-15 | NYC-based NetBox Labs, which provides open-source software for managing data center networks, raised an $85M Series C led by Lead Edge Capital (Maria Deutscher/SiliconANGLE) | https://www.techmeme.com/261215/p3#a261215p3
+- news | Techmeme | 2026-12-15 | Oracle confirms Microsoft wound down a large cloud contract, saying it resold the GPU cluster to a customer within hours at a 12% premium to Microsoft's rate (Julie Bort/TechCrunch) | https://www.techmeme.com/261215/p4#a261215p4
+- news | Techmeme | 2026-12-15 | Sources: Nvidia tells Chinese customers it is halting shipments of L20, RTX Pro 5000, RTX Pro 5500, and RTX Pro 6000D, four chips compliant with US export rules (Reuters) | https://www.techmeme.com/261215/p5#a261215p5
+- news | Techmeme | 2026-12-15 | OpenAI pledges to help Australia fight cyberattacks, offering its most advanced security models, and reviewing hackers' use of models from OpenAI and other labs (Gabrielle Ng/Bloomberg) | https://www.techmeme.com/261215/p6#a261215p6
+- news | Techmeme | 2026-12-15 | OpenAI taps Chinese ad agencies like BlueMedia, Meetsocial, and Tec-Do, which place ads for Chinese companies abroad, to boost revenue ahead of its 2027 IPO (Newley Purnell/Bloomberg) | https://www.techmeme.com/261215/p7#a261215p7
 - news | The Register | 2026-12-13 | Microsoft's latest outage is mostly over | https://www.theregister.com/off-prem/2026/12/13/microsofts-latest-outage-is-mostly-over/5316267
 - news | The Register | 2026-12-14 | Remember Gumtree? Time to change that password | https://www.theregister.com/security/2026/12/14/remember-gumtree-time-to-change-that-password/5316351
 - news | The Register | 2026-12-14 | UK nuclear fusion agency pulls plug on Microsoft services after cyberattack | https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366
@@ -144,3 +152,17 @@
 - news | Wired | 2026-12-14 | The 8 Best Movies to Stream Right Now (December 2026) | https://www.wired.com/story/the-8-best-movies-to-stream-in-december/
 - news | Wired | 2026-12-14 | Tru-Tone Christmas Lights Review: Vintage Glow, Modern LEDs | https://www.wired.com/review/tru-tone-christmas-lights/
 - news | Wired | 2026-12-14 | The Internet Turned on Chipotle’s New ‘Teflon’ Grill. Lots of Fast-Food Chains Use It | https://www.wired.com/story/the-internet-turned-on-chipotles-new-teflon-grill-lots-of-fast-food-chains-use-it/
+- news | Wired | 2026-12-15 | Valvoline Coupons and Promo Codes for December 2026 | https://www.wired.com/story/valvoline-coupons/
+- news | Wired | 2026-12-15 | Google Workspace Promo Codes: 14% Off for December 2026 | https://www.wired.com/story/google-workspace-promo-code/
+- news | Wired | 2026-12-15 | TurboTax Full Service Coupons This December 2026 | https://www.wired.com/story/turbotax-coupon/
+- news | Wired | 2026-12-15 | Disney Plus Discount Codes: 52% Off December 2026 | https://www.wired.com/story/disney-plus-discounts/
+- news | Wired | 2026-12-15 | B&H Photo Promo Codes and Deals This December 2026 | https://www.wired.com/story/bh-photo-coupon/
+- news | Wired | 2026-12-15 | 20% Off Sephora Promo Code | December 2026 | https://www.wired.com/story/sephora-promo-code/
+- news | Wired | 2026-12-15 | Columbia Promo Codes: 15% Off | December 2026 | https://www.wired.com/story/columbia-promo-code/
+- news | Wired | 2026-12-15 | 30% Off Canon Promo Codes | December 2026 | https://www.wired.com/story/canon-promo-code/
+- news | Wired | 2026-12-15 | Altra Running Promo Codes: 10% Off December 2026 | https://www.wired.com/story/altra-promo-code/
+- news | Wired | 2026-12-15 | H&R Block Coupon: 25% Off DIY + Tax Pro Assist | https://www.wired.com/story/hr-block-coupon/
+- news | Wired | 2026-12-15 | Litter-Robot Promo Codes: Up to $150 Off | https://www.wired.com/story/litter-robot-promo-code/
+- news | Wired | 2026-12-15 | LegalZoom Promo Code: Exclusive 10% Off LLC Formations | https://www.wired.com/story/legalzoom-promo-code/
+- news | Wired | 2026-12-15 | Design Within Reach Promo Codes: 30% Off | December 2026 | https://www.wired.com/story/design-within-reach-promo-code/
+- news | Wired | 2026-12-15 | 20% Off Samsung Promo Code | December 2026 | https://www.wired.com/story/samsung-promo-codes/

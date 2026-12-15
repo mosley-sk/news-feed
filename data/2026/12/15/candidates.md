@@ -1,13 +1,13 @@
 # Candidates — 2026-12-15 (Tokyo) — last 24h
-# 1567 items collected, 1553 after mutes, 1428 distinct stories; top stories per section below.
+# 1506 items collected, 1482 after mutes, 1356 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (222 stories)
-- 6.0 | news | 3 sources: France 24; Japan Today; BBC Asia | 2026-12-14 | Earthquake in northwestern China kills scores | https://www.france24.com/en/video/20261214-earthquake-in-northwestern-china-kills-scores
-  > An earthquake in China’s northwestern Gansu province on Monday killed at least 61 people. Chinese President Xi Jinping urged an “all-out” effort to rescue any victims trapped under the rubble and minimise casualties, the state news agency Xinhua reported.
-  also: https://japantoday.com/category/world/strong-earthquake-hits-china%27s-gansu-province-killing-at-least-14 https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss
+## world (230 stories)
+- 7.0 | news | 5 sources: CNBC Top News; Al Jazeera; France 24; The Japan Times +1 | 2026-12-14 | US judge dismisses latest criminal case against former FBI director James Comey | https://www.france24.com/en/americas/20261214-us-judge-dismisses-latest-criminal-case-against-former-fbi-director-james-comey
+  > A federal judge on Monday dismissed a criminal case accusing former FBI director James Comey of leaking classified information, ruling that prosecutors had missed a 10-year legal deadline. The decision marks another setback for President Donald Trump’s efforts to prosecute his perceived political adversaries.
+  also: https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss
 - 6.0 | news | 3 sources: The Japan Times; NPR World; France 24 | 2026-12-14 | Earthquake kills at least 62, injures 129 in China's freezing northwest | https://www.france24.com/en/video/20261214-earthquake-kills-at-least-62-injures-129-in-china-s-freezing-northwest
   > Rescuers scoured collapsed buildings after an earthquake struck a rugged wintry area of northwestern China on Monday, killing at least 61 people and injuring 121. Footage from state broadcaster CCTV showed dozens of rescue workers battling snowy, subzero weather in rural areas of Gansu province after the quake, which also shook the Ningxia region. The tremor at 5:13 am (2113 GMT Sunday) brought…
   also: https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/society/earthquake-deaths-china-northwest/ https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china
@@ -19,15 +19,15 @@
 - 5.5 | news | 4 sources: France 24; The Guardian World; DW World; Japan Today | 2026-12-14 | Revered Indigenous leader Raoni Metuktire dies in Brazil | https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil
   > Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands Brazil’s most revered Indigenous leader, Raoni Metuktire, who gained international recognition for his efforts to combat environmental destruction and protect Indigenous lands, has died. With his trademark lip plate and bright yellow feather headdress, Metuktire was a member of the…
   also: https://www.france24.com/en/americas/20261214-brazilian-indigenous-leader-raoni-amazon-rainforest-defender-dies-at-94 https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-world-4025-rdf
-- 5.5 | news | 4 sources: CNBC Top News; Al Jazeera; France 24; The Japan Times | 2026-12-14 | US judge dismisses latest criminal case against former FBI director James Comey | https://www.france24.com/en/americas/20261214-us-judge-dismisses-latest-criminal-case-against-former-fbi-director-james-comey
-  > A federal judge on Monday dismissed a criminal case accusing former FBI director James Comey of leaking classified information, ruling that prosecutors had…
-  also: https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss
+- 4.5 | news | 2 sources: France 24; BBC Asia | 2026-12-14 | Earthquake in northwestern China kills scores | https://www.france24.com/en/video/20261214-earthquake-in-northwestern-china-kills-scores
+  > An earthquake in China’s northwestern Gansu province on Monday killed at least 61 people. Chinese President Xi Jinping urged an “all-out” effort to rescue any…
+  also: https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss
+- 4.5 | news | 2 sources: France 24; The Japan Times | 2026-12-14 | Putin denies Russian 'invasion' of Ukraine in speech to G20 | https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20
+  > President Vladimir Putin on Monday insisted at a G20 summit hosted by his US counterpart Donald Trump that Russia did not invade Ukraine. Speaking by remote…
+  also: https://www.france24.com/en/g20-summit-russian-fm-absent-from-family-photo https://www.japantimes.co.jp/news/2026/12/15/world/politics/xi-trump-g20-photo-burnham/
 - 4.5 | news | 2 sources: France 24; The Guardian World | 2026-12-14 | BP announces $3.6bn deal to exit North Sea after more than 60 years | https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy
   > Oil company says it expects to close transaction with UK-based Serica Energy by end of next year Business live – latest updates The oil group BP has announced…
   also: https://www.france24.com/en/tv-shows/business/20261214-bp-inks-3-6-billion-deal-to-exit-north-sea-production
-- 4.5 | news | 2 sources: The Guardian World; Al Jazeera | 2026-12-14 | China earthquake death toll rises to 61 as rescuers race to find survivors in sub-zero temperatures | https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures
-  > The 5.4 magnitude quake in Gansu province also injured about 90 people, with dozens reportedly still trapped The death toll from an earthquake that struck…
-  also: https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss
 - 4.5 | news | 2 sources: New York Times World; Al Jazeera | 2026-12-14 | Earthquake Kills Dozens in Northwest China | https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html
   > Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, causing thousands of homes to collapse.
   also: https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss
@@ -41,29 +41,34 @@
   > Israel's new government voted on Monday to launch an independent state investigation into the failures that led to one of the country's worst security breaches…
   also: https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss
 
-## japan (118 stories)
+## japan (119 stories)
+- 6.0 | news | 3 sources: France 24; The Japan Times; Japan Today | 2026-12-15 | North Korea to revise nuclear posture over threats from South Korea and Japan | https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan
+  > North Korea said on Tuesday it would overhaul its nuclear defence strategy in response to growing military cooperation between the US, South Korea and Japan, announcing plans to accelerate its weapons programme as regional tensions rise over Japan's expanding missile capabilities.
+  also: https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/north-korea-japan-target-nuclear/ https://japantoday.com/category/politics/north-korea-to-revise-nuclear-buildup-plans-names-japan-as-target
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-14 | Japanese Government Bonds Held by the Bank of Japan | https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx
   also: http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-14 | Bank of Japan Accounts (December 10) | https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm
 - 4.5 | news | 2 sources: Japan Today; France 24 | 2026-12-15 | European leaders confront Putin over Ukraine war at G20 summit | https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit
   > European leaders confronted Russian President Vladimir Putin on Monday at the G20 summit in Miami, urging him to end the war in Ukraine after he defended Moscow’s invasion during a rare video address. US President Donald Trump pushed back against the criticism, saying Kyiv must also agree to a deal.
   also: https://japantoday.com/category/world/putin-tells-the-g20-that-russia-is-open-to-peace-with-ukraine-but-european-leaders-hit-back-hard
+- 4.5 | news | 2 sources: The Japan Times; Al Jazeera | 2026-12-15 | Putin’s defense of Ukraine war gets heavy pushback at G20 | https://www.japantimes.co.jp/news/2026/12/15/world/politics/g20-putin-defense/
+  > Russian President Vladimir Putin challenged the legitimacy of Ukraine's leadership and cast the 2022 invasion as a defense of self-determination.
+  also: https://www.japantimes.co.jp/news/2026/12/15/world/g20-summit-putin-defensive-ukraine-war/ https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion?traffic_source=rss
 - 4.0 | news | 1 sources: Japan Today | 2026-12-14 | No need to worry about funding food tax cut: Japan finance minister | https://japantoday.com/category/politics/update1-no-need-to-worry-about-funding-food-tax-cut-japan-finance-minister
-  > Japanese Finance Minister Satsuki Katayama said Monday there is no need to worry about funding for the two-year food consumption tax cut, pledging to keep bond issuance within…
+  > Japanese Finance Minister Satsuki Katayama said Monday there is no need to worry about funding for the two-year food consumption tax cut, pledging to keep bond…
 - 4.0 | news | 1 sources: Nikkei Asia |  | 'Japanese First' Sanseito wins local seats with tough immigration message | https://asia.nikkei.com/politics/japanese-first-sanseito-wins-local-seats-with-tough-immigration-message
 - 4.0 | news | 3 sources: The Japan Times; Al Jazeera; CNBC Top News | 2026-12-15 | Trump signs trade deal with India, saying it is worth $500 billion | https://www.japantimes.co.jp/business/2026/12/15/trump-trade-india-500-billion/
   > The deal could help improve relations between the two countries after months of tensions over U.S. President Donald Trump's tariffs on Indian goods.
   also: https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html
-- 4.0 | news | 1 sources: The Japan Times | 2026-12-14 | Tankan shows business confidence at highest levels since 1991 | https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/
-  > The strong reading sets the stage for further tightening by the Bank of Japan.
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-14 | Takaichi’s consumption tax cut bill clears Upper House despite committee rejection | https://www.japantimes.co.jp/news/2026/12/14/japan/politics/tax-cut-bill-passed-in-upper-house/
   > This marks the first time since 1979 that the chamber passed a government-sponsored bill after turning it down at the committee deliberation stage.
 - 4.0 | news | 1 sources: Japan Today | 2026-12-14 | Japan enacts 2-year food tax cut, cash aid to cope with rising prices | https://japantoday.com/category/business/Japan-enacts-2-year-food-tax-cut-cash-aid-to-cope-with-rising-prices
   > Japan's parliament on Monday passed a bill to cut the consumption tax on food to 1 percent from 8 percent for two years starting in April 2027 and…
-- 3.0 | news | 1 sources: Japan Today | 2026-12-14 | EU states agree new sanctions against Russia, target Moscow's answer to Starlink | https://japantoday.com/category/world/eu-states-agree-new-sanctions-against-russia-target-moscow%27s-answer-to-starlink
-  > European Union countries have agreed on new sanctions against Russia targeting cryptocurrency and payment companies, banks and the military-industrial ‌complex…
 
-## markets (115 stories)
+## markets (116 stories)
+- 4.5 | news | 2 sources: CNBC Top News; Techmeme | 2026-12-15 | Sources: Nvidia tells Chinese customers it is halting shipments of L20, RTX Pro 5000, RTX Pro 5500, and RTX Pro 6000D, four chips compliant with US export rules (Reuters) | https://www.techmeme.com/261215/p5#a261215p5
+  > Reuters : Sources: Nvidia tells Chinese customers it is halting shipments of L20, RTX Pro 5000, RTX Pro 5500, and RTX Pro 6000D, four chips compliant with US export rules — Nvidia has told Chinese customers it is suspending shipments of several AI chips that comply with US export controls …
+  also: https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-14 | ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20 | https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html
   > Dutch Prime Minister Rob Jetten plans to press Donald Trump at the G20 in Miami over proposed U.S. curbs that would impact ASML’s China sales.
 - 3.0 | news | 1 sources: CNBC Finance | 2026-12-14 | St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation | https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html
@@ -82,15 +87,11 @@
   > Analysts at the Wall Street bank see opportunities in companies with modest valuations and improving earnings prospects.
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-14 | Why value investor Bill Nygren says the S&P 500 should not be your only investment | https://www.marketwatch.com/story/why-bill-nygren-says-the-s-p-500-should-not-be-your-only-stock-holding-5da57ab2?mod=mw_rss_topstories
   > The Oakmark Fund manager explains why a 50-50 mix of the S&P 500 and a value fund can lower risk, how he decides whether to buy or sell a falling stock and…
-- 3.0 | news | 1 sources: CNBC Top News | 2026-12-14 | Don't look now: Nasdaq-100 nears ‘death cross’ technical pattern | https://www.cnbc.com/2026/12/14/dont-look-now-nasdaq-100-nears-death-cross-technical-pattern.html
-  > The tech-heavy Nasdaq-100 index is nearing a technical price chart pattern called a 'death cross.'
 
-## tech (227 stories)
+## tech (165 stories)
 - 7.5 | news | 4 sources: The Verge; TechCrunch; Mashable; Al Jazeera | 2026-12-14 | OpenAI claims ChatGPT will use your computer faster than you can with Skydive | https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use
   > OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done "in a fraction of the time it would take a human." It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]
   also: https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/ https://mashable.com/tech/openai-launches-skydive-faster-way-to-use-chatgpt
-- 5.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | VENOM: A Persistent Embodied Agent with Continuous Presence, Multi-Horizon Tasks, and Evidence-Preserving Memory | https://arxiv.org/abs/2612.18131
-  > Embodied agents that run over extended periods face overlapping perception, live user interruptions, ongoing physical actions, and delayed commitments on one timeline. Keeping a process alive is not enough in this setting. Mid-route corrections should replace only the affected step without dropping the broader goal. Late hardware callbacks must not overwrite newer state, and past observations…
 - 5.0 | news | 1 sources: Techmeme | 2026-12-14 | Source: Nscale has been in discussions with Nvidia about a financial guarantee that would help it secure loans to keep building a data center to serve Anthropic (Cory Weinberg/New York Times) | https://www.techmeme.com/261214/p27#a261214p27
   > Cory Weinberg / New York Times : Source: Nscale has been in discussions with Nvidia about a financial guarantee that would help it secure loans to keep building a data center to serve Anthropic — Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing.
 - 4.5 | news | 2 sources: TechCrunch; Wired | 2026-12-14 | Google Takes on Meta’s Muse With Gemini Agent | https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/
@@ -100,12 +101,8 @@
   > Claude : Anthropic says users can now ask Claude to build custom widgets for their iPhone, iPad, or Android home screens, available in beta on Pro, Max, and Ultra plans — You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans.
   also: https://mashable.com/tech/claude-custom-iphone-widgets
 - 4.5 | news | 2 sources: Techmeme; CNBC Top News | 2026-12-14 | Trump Media's shareholders approve the company's merger with privately held nuclear fusion company TAE Technologies, expected to formally close by week's end (Matthew Goldstein/New York Times) | https://www.techmeme.com/261214/p37#a261214p37
-  > Matthew Goldstein / New York Times : Trump Media's shareholders approve the company's merger with privately held nuclear fusion company TAE Technologies,…
+  > Matthew Goldstein / New York Times : Trump Media's shareholders approve the company's merger with privately held nuclear fusion company TAE Technologies, expected to formally close by week's end — President Trump's company is merging with TAE Technologies at a time of financial strain for Trump Media, the parent of Truth Social.
   also: https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html
-- 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks | https://arxiv.org/abs/2612.18192
-  > To solve long-horizon tasks, agentic approaches often leverage a high-level planner powered by a large pretrained model. The planner decomposes a task into…
-- 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | Sound2Place: Learning Gentle and Stable Robotic Placement from Contact Audio Rewards | https://arxiv.org/abs/2612.18391
-  > Robotic placement requires not only reaching a feasible pose but also limiting the initial contact impact and suppressing post-release rebound and rocking.…
 - 4.0 | news | 1 sources: The Verge | 2026-12-14 | First Love is the most charming synth I’ve played in a long time | https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on
   > The first instrument from Reykjavik-based Love Synthesizers is a bit strange-looking. There's no keyboard, just a large touchscreen with a handful of knobs and…
 - 4.0 | news | 3 sources: The Verge; TechCrunch; 404 Media | 2026-12-14 | Apple is delaying Siri Recap and Live Rewind | https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind
@@ -117,8 +114,14 @@
   > AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need…
 - 4.0 | news | 1 sources: Techmeme | 2026-12-14 | Analysis: the US has enough workers for the data center buildout through 2028, but filling local gaps takes higher pay or more modular construction (SemiAnalysis) | https://www.techmeme.com/261214/p10#a261214p10
   > SemiAnalysis : Analysis: the US has enough workers for the data center buildout through 2028, but filling local gaps takes higher pay or more modular…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | ReCaP: Resumable Code as Policy with On-Demand LLM Recovery | https://arxiv.org/abs/2612.17848
-  > Current paradigms for robotic manipulation impose a fundamental scaling bottleneck: embedding large language models (LLMs) directly in the control loop…
+- 3.0 | news | 1 sources: Ars Technica | 2026-12-14 | The Soviet space program was born there—now it's part of NASA's new Moon program | https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/
+  > "We look forward to working with NASA."
+- 3.0 | news | 1 sources: The Verge | 2026-12-14 | Stack Overflow’s boss insists it isn’t dying | https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex
+  > Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what…
+- 3.0 | news | 1 sources: The Register | 2026-12-14 | UK nuclear fusion agency pulls plug on Microsoft services after cyberattack | https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366
+  > Britain's national fusion lab says incident is contained, but full extent of breach remains unclear
+- 3.0 | news | 1 sources: Techmeme | 2026-12-14 | DeepSeek says it trained V4.1-Flash-1214 using a hybrid setup of unnamed Nvidia chips and domestic Huawei Ascend 950DT GPUs, as the US expands its curbs (Saritha Rai/Bloomberg) | https://www.techmeme.com/261214/p23#a261214p23
+  > Saritha Rai / Bloomberg : DeepSeek says it trained V4.1-Flash-1214 using a hybrid setup of unnamed Nvidia chips and domestic Huawei Ascend 950DT GPUs, as the…
 
 ## science (115 stories)
 - 4.5 | journal | 1 sources: Nature | 2026-12-14 | Author Correction: Mitochondrial origins of the pressure to sleep | https://www.nature.com/articles/s41586-026-11527-y
@@ -223,17 +226,7 @@
 - 3.0 | news | 1 sources: Space.com | 2026-12-14 | What causes the mysterious flashes of light seen in the moon's Aristarchus crater? | https://www.space.com/astronomy/moon/what-causes-the-mysterious-flashes-of-light-seen-in-the-moons-aristarchus-crater
   > For centuries, observers have seen unusual brightness or flashes within the heart of the moon's Aristarchus crater. What might be the cause?
 
-## audio (14 stories)
-- 3.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-14 | Low-Complexity Multi-Channel Target Speaker Extraction on Hearables with Seamless Speaker Enrollment | https://arxiv.org/abs/2612.18019
-  > In noisy-reverberant conditions with multiple concurrent speakers, multi-channel target speaker extraction (MC-TSE) can be designed to enable a selective hearing experience on hearable devices by extracting, in real time, the speech of a targeted speaker the wearer wants to hear. On hearables, this is a challenging task as they are edge devices with limited computing capabilities. In addition,…
-- 3.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-14 | OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants | https://arxiv.org/abs/2612.17453
-  > Long-horizon interactive assistants must repeatedly reason over audiovisual experiences that accumulate beyond finite context windows. Existing memory methods often prioritize visual observations and speech transcripts, underrepresenting richer auditory cues. Fragmented context, persistent interpretation errors, and perceptual information loss further limit memory reliability. We introduce…
-- 3.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-14 | Active Listening: Learning to Move for Embodied Target Speech Extraction | https://arxiv.org/abs/2612.18140
-  > Conventional microphone array processing assumes a fixed sensor configuration and improves signal acquisition primarily by optimizing beamforming coefficients. In embodied perception, the observations of a mobile array depend on its pose. Changing the pose alters the relative contributions of direct sound, reverberation, and spatial interference in the recorded signals. Array pose therefore…
-- 1.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-14 | Difference in Task Performance on Sparse Speech Representations | https://arxiv.org/abs/2612.18817
-  > Learning speech representations that are useful for a variety of downstream tasks has received considerable attention, due to the outstanding properties of Self-Supervised Learning (SSL) trained models. Despite advancements in modelling methods, understanding the difference in task performance on representations is limited. Mainly motivated by the no-free-lunch theorem and speech production, this…
-
-## music (125 stories)
+## music (119 stories)
 - 6.0 | news | 1 sources: Rekkerd | 2026-12-14 | Save 40% on creative audio effects by Lese at Plugin Boutique | https://rekkerd.org/creative-audio-plugin-by-lese-sale/
   > Plugin Boutique has announced an exclusive Holiday Sale on audio plugins from Lese, offering a 40% discount for the next few weeks. The Lese objective is to fill “auditory niches”. They design unique systems, built from the ground up to work a bit differently from other audio plugins. Buy now and save 40% their entire [...] The post Save 40% on creative audio effects by Lese at Plugin Boutique…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-14 | Isthmus Sound Collective JAZZCAT | https://www.kvraudio.com/product/jazzcat-by-isthmus-sound-collective?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42283
@@ -252,15 +245,14 @@
 - 5.5 | news | 2 sources: KVR new plugins & apps; KVR Audio effects news | 2026-12-14 | Tonefield Audio releases ToneDraw Vocal Effects Plugin for Windows and macOS | https://www.kvraudio.com/news/tonefield-audio-releases-tonedraw-vocal-effects-plugin-for-windows-and-macos-70580?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70580
   > Tonefield Audio has released ToneDraw , a vocal effects plugin for Windows and macOS (VST3 and AU) in which effects are drawn directly onto a word in the…
   also: https://www.kvraudio.com/product/tonedraw-by-tonefield-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42292 https://www.kvraudio.com/news/tonefield-audio-tonedraw-55-99-until-december-18-70582?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70582
-- 5.5 | news | 2 sources: KVR new plugins & apps; KVR Audio instruments news | 2026-12-14 | Offbeat Machines Integrated Amalgamator | https://www.kvraudio.com/product/integrated-amalgamator-by-offbeat-machines?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42276
-  > Offbeat Machines has released Integrated Amalgamator, a MIDI sequencer plug-in that turns up to eight notes into evolving patterns. Its playthrough lane lets…
-  also: https://www.kvraudio.com/news/offbeat-machines-releases-integrated-amalgamator---midi-sequencer-plugin-au-and-vst3-70567?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70567
 - 4.0 | news | 1 sources: MusicRadar | 2026-12-14 | “I’ve started using my talk box again, which I hadn’t touched for 15 years because it gave me PTSD”: Boys Noize on studio gear, modular synths and working with Trent Reznor | https://www.musicradar.com/artists/ive-started-using-my-talk-box-again-which-i-hadnt-touched-for-15-years-because-it-gave-me-ptsd-boys-noize-on-studio-gear-modular-synths-and-working-with-trent-reznor
   > Disillusioned with the industry, Alex Ridha found a new voice for Boys Noize on 7LLVSION through a GRP A4 synth, talk box and Arabic vocals
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-14 | Ghost Society Full Send Snare | https://www.kvraudio.com/product/full-send-snare-by-ghost-society?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42281
   > The Full Send Snare is the snare from Full Send Drums Vol. 1, recorded at Electric Bear Studios in Mansfield, UK: a Pearl Sensitone 14 x 6.5 nickel-over-brass,…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-14 | MixFolio Audio RÄCKWERK | https://www.kvraudio.com/product/raeckwerk-by-mixfolio-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42280
   > RÄCKWERK — Modular Multi-Effects Rack RÄCKWERK is a modular multi-effects plugin featuring 20 individually designed audio processors within an eight-slot…
+- 4.0 | news | 1 sources: Rekkerd | 2026-12-14 | Native Instruments Skanner XT hybrid synth & sampler on sale for $5 USD | https://rekkerd.org/native-instruments-skanner-xt-hybrid-synth-sampler-on-sale/
+  > Plugin Boutique has announced an exclusive limited time Advent Sale on Skanner XT by Native Instruments, offering 89% off on the Reaktor Player-powered…
 
 ## culture (87 stories)
 - 3.0 | news | 1 sources: Mashable | 2026-12-14 | SNL mocks Anthropic CEO Dario Amodei with deeply awkward parody interview | https://mashable.com/entertainment/snl-anthropic-ceo-parody-interview

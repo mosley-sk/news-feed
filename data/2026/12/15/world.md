@@ -1,4 +1,4 @@
-# world — 2026-12-15 (Tokyo) — 167 items
+# world — 2026-12-15 (Tokyo) — 191 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-14 | Iran’s supreme leader rejects top clerical rank amid power consolidation | https://www.aljazeera.com/news/2026/12/14/irans-supreme-leader-rejects-top-clerical-rank-amid-power-consolidation?traffic_source=rss
@@ -58,7 +58,15 @@
 - news | Al Jazeera | 2026-12-15 | India and US sign $500bn trade deal | https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss
 - news | Al Jazeera | 2026-12-15 | Pakistani Kashmir protest ends, but apparent calm masks lingering tensions | https://www.aljazeera.com/news-analysis/2026/12/15/pakistani-kashmir-protest-ends-but-apparent-calm-masks-lingering-tensions?traffic_source=rss
 - news | Al Jazeera | 2026-12-15 | Colombia plans to extradite four suspects to US over plot against president | https://www.aljazeera.com/news/2026/12/15/colombia-plans-to-extradite-four-suspects-to-us-over-plot-against-president?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | G20 summit opens with leaders divided on Ukraine war, international trade | https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Legendary investor Warren Buffett’s will revealed | https://www.aljazeera.com/economy/2026/12/15/legendary-investor-warren-buffetts-will-revealed?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Colombia severs diplomatic ties with Cuba and Nicaragua | https://www.aljazeera.com/video/newsfeed/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Mamdani vows justice after not guilty plea in subway killing | https://www.aljazeera.com/video/newsfeed/2026/12/15/mamdani-vows-justice-after-not-guilty-plea-in-subway-killing?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Moise Kouame and Lleyton Hewitt’s son Cruz handed Australian Open wildcards | https://www.aljazeera.com/sports/2026/12/15/moise-kouame-and-lleyton-hewitts-son-cruz-handed-australian-open-wildcards?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Full speech: Putin tells G20 Ukraine war was not an ‘invasion’ | https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Venezuelan political prisoners freed after mass pardon | https://www.aljazeera.com/video/newsfeed/2026/12/15/venezuelan-political-prisoners-freed-after-mass-pardon?traffic_source=rss
 - news | BBC Asia | 2026-12-15 | Japan crime boss sentenced to death for directing "Luffy" robberies while detained | https://www.bbc.co.uk/news/articles/cqx2xzx1lx9ro?at_medium=RSS&at_campaign=rss
+- news | BBC Asia | 2026-12-15 | Beijing to Balmoral: Is UK entering a new era with China? | https://www.bbc.co.uk/news/articles/cje396zeqydeo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Russia confirms Christmas and New Year ceasefires in Ukraine | https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Japanese choose 'storm' as nation's word of the year | https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Teenager pleads not guilty to murder of chef in New York subway attack | https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss
@@ -71,11 +79,14 @@
 - news | BBC World | 2026-12-14 | Billionaire Warren Buffett leaves millions for longtime employees | https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Will the Nvidia scandal help rival chip makers? | https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | How India became the world's 'protest capital' | https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-15 | Judge throws out classified leak case against former FBI boss James Comey | https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Guterres laments deepening conflict and division in farewell to United Nations | https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | First major redesign of Euro banknotes revealed | https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | US signs trade deals with Vietnam and India at G20 | https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | 'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94 | https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20 | https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-15 | 'Some of them I do not like', Trump on G20 leaders | https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-15 | Ghana's controversial anti-LGBT bill heads to president for approval | https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-14 | How Germany's strict organ donation rules leave patients waiting | https://www.dw.com/en/how-germany-s-strict-organ-donation-rules-leave-patients-waiting/a-80210147?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-14 | India's young traders are betting on quick money, big risks | https://www.dw.com/en/india-s-young-traders-are-betting-on-quick-money-big-risks/a-80220044?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-14 | When dialogue takes courage: DW in Tanzania | https://www.dw.com/en/when-dialogue-takes-courage-dw-in-tanzania/a-80198269?maca=en-rss-en-world-4025-rdf
@@ -99,6 +110,7 @@
 - news | France 24 | 2026-12-14 | 🔴 Live: 'Russia is ready to work with Ukraine, US and Europe,' Putin says at G20 | https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely
 - news | France 24 | 2026-12-14 | 🔴Brazilian Indigenous leader Raoni, Amazon rainforest defender, dies at 94 | https://www.france24.com/en/americas/20261214-brazilian-indigenous-leader-raoni-amazon-rainforest-defender-dies-at-94
 - news | France 24 | 2026-12-14 | G20 Summit: Russian FM absent from family photo | https://www.france24.com/en/g20-summit-russian-fm-absent-from-family-photo
+- news | France 24 | 2026-12-14 | Brazil mourns Amazon defender Chief Raoni ahead of village burial | https://www.france24.com/en/americas/20261214-brazil-mourns-amazon-defender-chief-raoni-ahead-of-village-burial
 - news | France 24 | 2026-12-14 | David who? 'French Milei' Lisnard surges in presidential race | https://www.france24.com/en/tv-shows/the-debate/20261214-david-who-french-milei-lisnard-surges-in-presidential-race
 - news | France 24 | 2026-12-14 | Putin denies Russian 'invasion' of Ukraine in speech to G20 | https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20
 - news | France 24 | 2026-12-14 | 🔴 Morocco appoints Zineb Bentahila as first ever ambassador to Israel | https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel
@@ -110,6 +122,8 @@
 - news | France 24 | 2026-12-15 | North Korea to revise nuclear posture over threats from South Korea and Japan | https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan
 - news | France 24 | 2026-12-15 | European leaders confront Putin over Ukraine war at G20 summit | https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit
 - news | France 24 | 2026-12-15 | Venezuela’s Rodriguez pardons 1,200 people in major amnesty push | https://www.france24.com/en/americas/20261215-venezuela-rodriguez-pardons-1200-people-in-major-amnesty-push
+- news | France 24 | 2026-12-15 | G20 leaders to tackle AI risks ahead of Trump-Xi dinner | https://www.france24.com/en/americas/20261215-g20-leaders-to-tackle-ai-risks-ahead-of-trump-xi-dinner
+- news | France 24 | 2026-12-15 | A technical incident disrupts FRANCE 24's broadcasts and digital platforms | https://www.france24.com/en/france/20261215-a-technical-incident-is-disrupting-france-24-broadcasts-and-digital-platforms
 - news | NPR World | 2026-12-14 | Trump's Florida G20 summit begins Monday with some notable absences | https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit
 - news | NPR World | 2026-12-14 | Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry | https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry
 - news | NPR World | 2026-12-14 | Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94 | https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies
@@ -161,6 +175,16 @@
 - news | The Guardian World | 2026-12-15 | Survivors struggle to find help as sexual violence surges in DRC, doctors report | https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report
 - news | The Guardian World | 2026-12-15 | Equality watchdog to take no action against Greens over ‘Zionism is racism’ motion | https://www.theguardian.com/politics/2026/dec/15/equality-watchdog-ehrc-to-take-no-action-against-greens-over-zionism-is-racism-policy
 - news | The Guardian World | 2026-12-15 | Graphic texts from Alan Jones were banter between friends, broadcaster’s defence tells court | https://www.theguardian.com/australia-news/2026/dec/15/alan-jones-trial-court-text-messages-banter-ntwnfb
+- news | The Guardian World | 2026-12-15 | Iran arrests militant hijab advocate in crackdown on perceived extremists | https://www.theguardian.com/world/2026/dec/15/iran-arrests-militant-hijab-advocate-in-crackdown-on-perceived-extremists
+- news | The Guardian World | 2026-12-15 | Saxony-Anhalt’s far-right government moves to exit German public broadcaster | https://www.theguardian.com/world/2026/dec/15/saxony-anhalts-far-right-government-moves-to-exit-german-public-broadcaster
+- news | The Guardian World | 2026-12-15 | Staff at aviation body Iata seek inquiry into alleged bullying and poor working conditions | https://www.theguardian.com/business/2026/dec/15/iata-staff-inquiry-alleged-poor-working-conditions
+- news | The Guardian World | 2026-12-15 | Victoria police ‘not equipped’ to act against CFMEU, Big Build inquiry hears, as Mick Gatto returns | https://www.theguardian.com/australia-news/2026/dec/15/cfmeu-big-build-royal-commission-victoria-police-mick-gatto-tshirt-ntwnfb
+- news | The Guardian World | 2026-12-15 | Short-dated gilts: why savvy UK savers are flocking to government bonds | https://www.theguardian.com/money/2026/dec/15/short-dated-gilts-uk-savers-government-bonds-pay-less-tax-interest
+- news | The Guardian World | 2026-12-15 | University’s first ‘micro-qualification’ graduates: ‘This sort of thing isn’t usually for us’ | https://www.theguardian.com/education/2026/dec/15/bristol-university-micro-qualification-graduates
+- news | The Guardian World | 2026-12-15 | It’s tweakmas: aesthetic clinics at luxury retailers report surge in pre-festive work | https://www.theguardian.com/lifeandstyle/2026/dec/15/aesthetic-clinics-luxury-retailers-department-stores-surge-pre-festive-treatments
+- news | The Guardian World | 2026-12-15 | How Simi Garewal’s chatshow changed celebrity interviews in India | https://www.theguardian.com/world/2026/dec/14/how-simi-garewals-chatshow-changed-celebrity-interviews-in-india
+- news | The Guardian World | 2026-12-15 | Burnham plans to embed AI across UK public services and economy | https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology
+- news | The Guardian World | 2026-12-15 | UK wage growth grinds to halt and unemployment rises | https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates
 - official | UN News | 2026-12-14 | Escalating violence in Sudan’s Blue Nile displaces thousands | https://news.un.org/feed/view/en/story/2026/12/1168997
 - official | UN News | 2026-12-14 | El Niño threatens more than 2 million children in Burundi | https://news.un.org/feed/view/en/story/2026/12/1168996
 - official | UN News | 2026-12-14 | Serbia: UN official calls for investigation after deadly blast | https://news.un.org/feed/view/en/story/2026/12/1168995
