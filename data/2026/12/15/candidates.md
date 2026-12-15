@@ -1,26 +1,23 @@
 # Candidates — 2026-12-15 (Tokyo) — last 24h
-# 1506 items collected, 1482 after mutes, 1356 distinct stories; top stories per section below.
+# 1808 items collected, 1781 after mutes, 1653 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (230 stories)
+## world (232 stories)
 - 7.0 | news | 5 sources: CNBC Top News; Al Jazeera; France 24; The Japan Times +1 | 2026-12-14 | US judge dismisses latest criminal case against former FBI director James Comey | https://www.france24.com/en/americas/20261214-us-judge-dismisses-latest-criminal-case-against-former-fbi-director-james-comey
   > A federal judge on Monday dismissed a criminal case accusing former FBI director James Comey of leaking classified information, ruling that prosecutors had missed a 10-year legal deadline. The decision marks another setback for President Donald Trump’s efforts to prosecute his perceived political adversaries.
   also: https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss
-- 6.0 | news | 3 sources: The Japan Times; NPR World; France 24 | 2026-12-14 | Earthquake kills at least 62, injures 129 in China's freezing northwest | https://www.france24.com/en/video/20261214-earthquake-kills-at-least-62-injures-129-in-china-s-freezing-northwest
-  > Rescuers scoured collapsed buildings after an earthquake struck a rugged wintry area of northwestern China on Monday, killing at least 61 people and injuring 121. Footage from state broadcaster CCTV showed dozens of rescue workers battling snowy, subzero weather in rural areas of Gansu province after the quake, which also shook the Ningxia region. The tremor at 5:13 am (2113 GMT Sunday) brought…
-  also: https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/society/earthquake-deaths-china-northwest/ https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china
 - 6.0 | news | 1 sources: The Guardian World | 2026-12-14 | EU meets to discuss Russian sanctions as Kallas says Zelenskyy should be at G20 – Europe live | https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates
   > Ukrainian president has not been invited to summit in Miami despite presence of delegation from Russia Denmark’s foreign minister Lars Løkke Rasmussen says he would like to see further restrictions on Russians, including non-essential travel visa bans. “It’s quite a paradox that on one side we see an increased malign Russian activity across Europe, and on the other hand we allow not just a few…
-- 5.5 | news | 4 sources: Al Jazeera; France 24; NPR World; BBC World | 2026-12-14 | Israel’s new PM Eisenkot announces probe into security failures preceding October 7 attacks | https://www.france24.com/en/middle-east/20261214-israel-eisenkot-probe-inquirysecurity-failures-october-7-attacks-hamas-hostages
-  > Israeli Prime Minister Gadi Eisenkot’s new cabinet on Monday is due to approve a state commission of inquiry into the security failures that preceded the Hamas-led October 7, 2023, attacks in Israel. Some 1,200 people were killed in the attacks, and more than 250 taken hostage.
+- 5.5 | news | 4 sources: Al Jazeera; NPR World; BBC World; France 24 | 2026-12-14 | Eisenkot announces Israel inquiry into Oct 7 security failures | https://www.france24.com/en/video/20261214-eisenkot-announces-israel-inquiry-into-oct-7-security-failures
+  > More than three years after the Hamas-led attacks of October 7th, Israel's new prime minister Gadi Eisenkot wants an independent inquiry into how the country was caught so badly off guard. More than twelve hundred people were killed in the attacks and 251 others taken hostage.
   also: https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission?traffic_source=rss
 - 5.5 | news | 4 sources: France 24; The Guardian World; DW World; Japan Today | 2026-12-14 | Revered Indigenous leader Raoni Metuktire dies in Brazil | https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil
   > Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands Brazil’s most revered Indigenous leader, Raoni Metuktire, who gained international recognition for his efforts to combat environmental destruction and protect Indigenous lands, has died. With his trademark lip plate and bright yellow feather headdress, Metuktire was a member of the…
   also: https://www.france24.com/en/americas/20261214-brazilian-indigenous-leader-raoni-amazon-rainforest-defender-dies-at-94 https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-world-4025-rdf
 - 4.5 | news | 2 sources: France 24; BBC Asia | 2026-12-14 | Earthquake in northwestern China kills scores | https://www.france24.com/en/video/20261214-earthquake-in-northwestern-china-kills-scores
-  > An earthquake in China’s northwestern Gansu province on Monday killed at least 61 people. Chinese President Xi Jinping urged an “all-out” effort to rescue any…
+  > An earthquake in China’s northwestern Gansu province on Monday killed at least 61 people. Chinese President Xi Jinping urged an “all-out” effort to rescue any victims trapped under the rubble and minimise casualties, the state news agency Xinhua reported.
   also: https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss
 - 4.5 | news | 2 sources: France 24; The Japan Times | 2026-12-14 | Putin denies Russian 'invasion' of Ukraine in speech to G20 | https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20
   > President Vladimir Putin on Monday insisted at a G20 summit hosted by his US counterpart Donald Trump that Russia did not invade Ukraine. Speaking by remote…
@@ -28,44 +25,46 @@
 - 4.5 | news | 2 sources: France 24; The Guardian World | 2026-12-14 | BP announces $3.6bn deal to exit North Sea after more than 60 years | https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy
   > Oil company says it expects to close transaction with UK-based Serica Energy by end of next year Business live – latest updates The oil group BP has announced…
   also: https://www.france24.com/en/tv-shows/business/20261214-bp-inks-3-6-billion-deal-to-exit-north-sea-production
-- 4.5 | news | 2 sources: New York Times World; Al Jazeera | 2026-12-14 | Earthquake Kills Dozens in Northwest China | https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html
-  > Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, causing thousands of homes to collapse.
-  also: https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss
-- 4.5 | news | 2 sources: France 24; Al Jazeera | 2026-12-14 | UK accuses Russia of June cyberattack on British energy sector | https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector
-  > British Prime Minister Andy Burnham on Monday accused Russia of staging a cyberattack targeting the UK’s energy sector back in June. "Russian aggression…
-  also: https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss
 - 4.5 | news | 2 sources: BBC World; The Guardian World | 2026-12-14 | Somalia’s national airline takes off again 35 years after outbreak of civil war | https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu
   > Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service Somali Airlines aircraft have taken to the…
   also: https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss
 - 4.0 | news | 3 sources: The Guardian World; BBC World; France 24 | 2026-12-14 | Israel's new government approves long-awaited October 7 inquiry | https://www.france24.com/en/video/20261214-israel-s-new-government-approves-long-awaited-october-7-inquiry
   > Israel's new government voted on Monday to launch an independent state investigation into the failures that led to one of the country's worst security breaches…
   also: https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss
+- 4.0 | news | 1 sources: France 24 | 2026-12-14 | David Lisnard: The 2027 French presidential hopeful rising in the polls | https://www.france24.com/en/tv-shows/a-week-in-france/20261214-david-lisnard-the-2027-french-presidential-hopeful-rising-in-the-polls
+  > With France's 2027 presidential election now just months away, a new contender on the right is gaining ground in the polls. David Lisnard, the mayor of Cannes,…
+  also: https://www.france24.com/en/video/20261214-rising-french-right-wing-hopeful-rallies-15-000-supporters-at-lyon-rally
+- 4.0 | news | 3 sources: France 24; The Guardian World; The Japan Times | 2026-12-14 | Morocco appoints first ambassador to Israel to deepen ties | https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador
+  > Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore in a new government Morocco’s King Mohammed VI…
+  also: https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel https://www.japantimes.co.jp/news/2026/12/15/world/politics/morocco-first-israel-ambassador/
+- 4.0 | official | 1 sources: UN News | 2026-12-14 | World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship | https://news.un.org/feed/view/en/story/2026/12/1169001
+  > The human cost of Russia’s full-scale invasion of Ukraine has now reached its highest level since 2022, UN human rights chief Volker Türk said at the…
 
-## japan (119 stories)
+## japan (105 stories)
 - 6.0 | news | 3 sources: France 24; The Japan Times; Japan Today | 2026-12-15 | North Korea to revise nuclear posture over threats from South Korea and Japan | https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan
   > North Korea said on Tuesday it would overhaul its nuclear defence strategy in response to growing military cooperation between the US, South Korea and Japan, announcing plans to accelerate its weapons programme as regional tensions rise over Japan's expanding missile capabilities.
   also: https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/north-korea-japan-target-nuclear/ https://japantoday.com/category/politics/north-korea-to-revise-nuclear-buildup-plans-names-japan-as-target
-- 5.0 | official | 1 sources: Bank of Japan | 2026-12-14 | Japanese Government Bonds Held by the Bank of Japan | https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx
-  also: http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx
-- 5.0 | official | 1 sources: Bank of Japan | 2026-12-14 | Bank of Japan Accounts (December 10) | https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm
+- 5.0 | official | 1 sources: Bank of Japan | 2026-12-14 | Japanese Government Bonds Held by the Bank of Japan | http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx
 - 4.5 | news | 2 sources: Japan Today; France 24 | 2026-12-15 | European leaders confront Putin over Ukraine war at G20 summit | https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit
   > European leaders confronted Russian President Vladimir Putin on Monday at the G20 summit in Miami, urging him to end the war in Ukraine after he defended Moscow’s invasion during a rare video address. US President Donald Trump pushed back against the criticism, saying Kyiv must also agree to a deal.
   also: https://japantoday.com/category/world/putin-tells-the-g20-that-russia-is-open-to-peace-with-ukraine-but-european-leaders-hit-back-hard
 - 4.5 | news | 2 sources: The Japan Times; Al Jazeera | 2026-12-15 | Putin’s defense of Ukraine war gets heavy pushback at G20 | https://www.japantimes.co.jp/news/2026/12/15/world/politics/g20-putin-defense/
   > Russian President Vladimir Putin challenged the legitimacy of Ukraine's leadership and cast the 2022 invasion as a defense of self-determination.
   also: https://www.japantimes.co.jp/news/2026/12/15/world/g20-summit-putin-defensive-ukraine-war/ https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion?traffic_source=rss
+- 4.5 | news | 2 sources: The Japan Times; France 24 | 2026-12-14 | Earthquake kills at least 62, injures 129 in China's freezing northwest | https://www.france24.com/en/video/20261214-earthquake-kills-at-least-62-injures-129-in-china-s-freezing-northwest
+  > Rescuers scoured collapsed buildings after an earthquake struck a rugged wintry area of northwestern China on Monday, killing at least 61 people and injuring 121. Footage from state broadcaster CCTV showed dozens of rescue workers battling snowy, subzero weather in rural areas of Gansu province after the quake, which also shook the Ningxia region. The tremor at 5:13 am (2113 GMT Sunday) brought…
+  also: https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/society/earthquake-deaths-china-northwest/
 - 4.0 | news | 1 sources: Japan Today | 2026-12-14 | No need to worry about funding food tax cut: Japan finance minister | https://japantoday.com/category/politics/update1-no-need-to-worry-about-funding-food-tax-cut-japan-finance-minister
   > Japanese Finance Minister Satsuki Katayama said Monday there is no need to worry about funding for the two-year food consumption tax cut, pledging to keep bond…
 - 4.0 | news | 1 sources: Nikkei Asia |  | 'Japanese First' Sanseito wins local seats with tough immigration message | https://asia.nikkei.com/politics/japanese-first-sanseito-wins-local-seats-with-tough-immigration-message
 - 4.0 | news | 3 sources: The Japan Times; Al Jazeera; CNBC Top News | 2026-12-15 | Trump signs trade deal with India, saying it is worth $500 billion | https://www.japantimes.co.jp/business/2026/12/15/trump-trade-india-500-billion/
   > The deal could help improve relations between the two countries after months of tensions over U.S. President Donald Trump's tariffs on Indian goods.
   also: https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html
-- 4.0 | news | 1 sources: The Japan Times | 2026-12-14 | Takaichi’s consumption tax cut bill clears Upper House despite committee rejection | https://www.japantimes.co.jp/news/2026/12/14/japan/politics/tax-cut-bill-passed-in-upper-house/
-  > This marks the first time since 1979 that the chamber passed a government-sponsored bill after turning it down at the committee deliberation stage.
-- 4.0 | news | 1 sources: Japan Today | 2026-12-14 | Japan enacts 2-year food tax cut, cash aid to cope with rising prices | https://japantoday.com/category/business/Japan-enacts-2-year-food-tax-cut-cash-aid-to-cope-with-rising-prices
-  > Japan's parliament on Monday passed a bill to cut the consumption tax on food to 1 percent from 8 percent for two years starting in April 2027 and…
+- 3.0 | news | 1 sources: Japan Today | 2026-12-14 | EU states agree new sanctions against Russia, target Moscow's answer to Starlink | https://japantoday.com/category/world/eu-states-agree-new-sanctions-against-russia-target-moscow%27s-answer-to-starlink
+  > European Union countries have agreed on new sanctions against Russia targeting cryptocurrency and payment companies, banks and the military-industrial ‌complex…
+- 3.0 | news | 1 sources: Nikkei Asia |  | Vietnam strikes US trade deal with Boeing orders, tariff cuts | https://asia.nikkei.com/economy/trade/vietnam-strikes-us-trade-deal-with-boeing-orders-tariff-cuts
 
-## markets (116 stories)
+## markets (111 stories)
 - 4.5 | news | 2 sources: CNBC Top News; Techmeme | 2026-12-15 | Sources: Nvidia tells Chinese customers it is halting shipments of L20, RTX Pro 5000, RTX Pro 5500, and RTX Pro 6000D, four chips compliant with US export rules (Reuters) | https://www.techmeme.com/261215/p5#a261215p5
   > Reuters : Sources: Nvidia tells Chinese customers it is halting shipments of L20, RTX Pro 5000, RTX Pro 5500, and RTX Pro 6000D, four chips compliant with US export rules — Nvidia has told Chinese customers it is suspending shipments of several AI chips that comply with US export controls …
   also: https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html
@@ -88,7 +87,7 @@
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-14 | Why value investor Bill Nygren says the S&P 500 should not be your only investment | https://www.marketwatch.com/story/why-bill-nygren-says-the-s-p-500-should-not-be-your-only-stock-holding-5da57ab2?mod=mw_rss_topstories
   > The Oakmark Fund manager explains why a 50-50 mix of the S&P 500 and a value fund can lower risk, how he decides whether to buy or sell a falling stock and…
 
-## tech (165 stories)
+## tech (222 stories)
 - 7.5 | news | 4 sources: The Verge; TechCrunch; Mashable; Al Jazeera | 2026-12-14 | OpenAI claims ChatGPT will use your computer faster than you can with Skydive | https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use
   > OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done "in a fraction of the time it would take a human." It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]
   also: https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/ https://mashable.com/tech/openai-launches-skydive-faster-way-to-use-chatgpt
@@ -114,60 +113,60 @@
   > AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need…
 - 4.0 | news | 1 sources: Techmeme | 2026-12-14 | Analysis: the US has enough workers for the data center buildout through 2028, but filling local gaps takes higher pay or more modular construction (SemiAnalysis) | https://www.techmeme.com/261214/p10#a261214p10
   > SemiAnalysis : Analysis: the US has enough workers for the data center buildout through 2028, but filling local gaps takes higher pay or more modular…
-- 3.0 | news | 1 sources: Ars Technica | 2026-12-14 | The Soviet space program was born there—now it's part of NASA's new Moon program | https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/
-  > "We look forward to working with NASA."
-- 3.0 | news | 1 sources: The Verge | 2026-12-14 | Stack Overflow’s boss insists it isn’t dying | https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex
-  > Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what…
-- 3.0 | news | 1 sources: The Register | 2026-12-14 | UK nuclear fusion agency pulls plug on Microsoft services after cyberattack | https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366
-  > Britain's national fusion lab says incident is contained, but full extent of breach remains unclear
-- 3.0 | news | 1 sources: Techmeme | 2026-12-14 | DeepSeek says it trained V4.1-Flash-1214 using a hybrid setup of unnamed Nvidia chips and domestic Huawei Ascend 950DT GPUs, as the US expands its curbs (Saritha Rai/Bloomberg) | https://www.techmeme.com/261214/p23#a261214p23
-  > Saritha Rai / Bloomberg : DeepSeek says it trained V4.1-Flash-1214 using a hybrid setup of unnamed Nvidia chips and domestic Huawei Ascend 950DT GPUs, as the…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-15 | Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy | https://arxiv.org/abs/2612.19314
+  > We present Robotic Reward-R1, a video-language reward model that reasons before it scores and that replaces the task-specific success classifier in…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-15 | Weight-Space Programming for Autonomous Driving: From Benchmarks to a Real Car | https://arxiv.org/abs/2612.19363
+  > When a neural network fails in a specific situation, the usual remedy is to collect more data of that situation and to retrain the network. Weight-space…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-15 | ChassisHarness: Physics-Aware Safe Coordination of Autonomous Driving and Intelligent Chassis | https://arxiv.org/abs/2612.19520
+  > Autonomous driving (AD) stacks and over-actuated intelligent chassis systems remain structurally decoupled: upstream planners typically generate kinematic…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-15 | SHAPE: Scaling Collaborative Planning in LLM-Powered Heterogeneous Multi-Robot Systems | https://arxiv.org/abs/2612.19615
+  > Planning in heterogeneous robot teams requires agents to coordinate work allocation based on task requirements and their capability compositions. Adding robots…
 
-## science (115 stories)
+## science (130 stories)
 - 4.5 | journal | 1 sources: Nature | 2026-12-14 | Author Correction: Mitochondrial origins of the pressure to sleep | https://www.nature.com/articles/s41586-026-11527-y
   > Nature, Published online: 14 December 2026; doi:10.1038/s41586-026-11527-y Author Correction: Mitochondrial origins of the pressure to sleep
 - 4.5 | journal | 1 sources: Nature | 2026-12-14 | ‘Alien genius’: OpenAI’s latest maths claims stun researchers | https://www.nature.com/articles/d41586-026-04079-8
   > Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04079-8 The firm's latest papers claim to solve famous problems in number theory using connections to computer science.
 - 4.5 | journal | 1 sources: Nature Communications | 2026-12-14 | Author Correction: A second yearly booster dose of the VLA15 Lyme borreliosis vaccine candidate in healthy individuals | https://www.nature.com/articles/s41467-026-81058-7
   > Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-81058-7 Author Correction: A second yearly booster dose of the VLA15 Lyme borreliosis vaccine candidate in healthy individuals
+- 4.5 | journal | 1 sources: Nature Communications | 2026-12-15 | Subregional somatostatin-expressing neurons in thalamic reticular nucleus differentially modulate propofol anesthesia in adult male mice | https://www.nature.com/articles/s41467-026-80968-w
+  > Nature Communications, Published online: 15 December 2026; doi:10.1038/s41467-026-80968-w How thalamic reticular nucleus (TRN) modulates consciousness is not fully understood. Here authors show that somatostatin neurons in the TRN act oppositely in propofol anesthesia: anterior TRN neurons resist unconsciousness, whereas posterior TRN ones promote it, via distinct higher-order thalamic targets…
+- 4.5 | journal | 1 sources: Nature Communications | 2026-12-15 | Children Learning About Second-hand Smoke (CLASS III) : Cluster randomised controlled trial of a school-based smoke-free intervention in Bangladesh and Pakistan | https://www.nature.com/articles/s41467-026-77902-5
+  > Nature Communications, Published online: 15 December 2026; doi:10.1038/s41467-026-77902-5 Authors report a two-arm, cluster-randomised open-label superiority trial in Bangladesh and Pakistan to assess the effectiveness of a complex smoke-free intervention based in schools to increase awareness and reduce children’s second-hand smoke exposure. The primary outcome salivary cotinine levels (a…
 - 4.5 | journal | 1 sources: Nature Communications | 2026-12-14 | Strain-Engineered highly lattice-mismatched epitaxial halide perovskite core-shell heterostructures | https://www.nature.com/articles/s41467-026-80234-z
-  > Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-80234-z The authors develop a synergistic vapor-solid anion exchange strategy for highly lattice-mismatched epitaxial core-shell perovskite heterostructures, revealing how lattice twist and octahedral tilting accommodate strain and enhance CsPbI3 stability.
+  > Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-80234-z The authors develop a synergistic vapor-solid anion exchange strategy…
 - 4.0 | news | 1 sources: Phys.org | 2026-12-14 | Could a spacecraft surf its own gravitational waves? | https://phys.org/news/2026-12-spacecraft-surf-gravitational.html
-  > The foundation of rocketry is to throw stuff in one direction to push yourself in the opposite direction. That's the case for rocket fuel, xenon or even light itself in the case of a "photon rocket" that pushes itself by shining a laser beam as its engine. But there's another potential method a really advanced civilization could use to push a spacecraft forward that doesn't require carrying any…
+  > The foundation of rocketry is to throw stuff in one direction to push yourself in the opposite direction. That's the case for rocket fuel, xenon or even light…
 - 3.0 | news | 1 sources: New Scientist | 2026-12-14 | In the lost world of Zealandia, dinosaurs thrived long after the asteroid impact | https://www.newscientist.com/article/2593174-in-the-lost-world-of-zealandia-dinosaurs-thrived-long-after-the-asteroid-impact/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
   > Everyone knows the dinosaurs went extinct 66 million years ago. Except, actually, some lived on in a strange and inhospitable ecosystem now submerged beneath…
 - 3.0 | news | 1 sources: ScienceDaily top science | 2026-12-14 | NASA’s Roman Telescope captures billions of years of cosmic history in a single snapshot | https://www.sciencedaily.com/releases/2026/12/261212012817.htm
   > A stunning new image from NASA’s Roman Space Telescope reveals thousands of galaxies spanning billions of light-years, including cosmic collisions, ancient…
 - 3.0 | news | 1 sources: Phys.org | 2026-12-14 | How milliseconds become decades: New model explains epigenetic aging | https://phys.org/news/2026-12-milliseconds-decades-epigenetic-aging.html
   > Aging is a complex process that happens on very different timescales. Chemical changes in DNA, known as DNA methylation, play an important role. This…
-- 3.0 | news | 1 sources: Phys.org | 2026-12-14 | Victorian election AI audit finds chatbots could influence how people vote | https://phys.org/news/2026-12-victorian-election-ai-chatbots-people.html
-  > An audit of ChatGPT, Claude, Gemini, Grok, Meta AI and Microsoft Copilot ahead of the 2026 Victorian election found the systems could provide incorrect…
-- 3.0 | news | 1 sources: New Scientist | 2026-12-14 | 13 fiendishly difficult scientific riddles to test your mind | https://www.newscientist.com/article/2589328-13-fiendishly-difficult-scientific-riddles-to-test-your-mind/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
-  > An asteroid impact, a mysterious bone and a mathematical constant concealed in song. What better way to exercise the grey matter than to take a tour through…
 
-## physics (76 stories)
+## physics (164 stories)
+- 4.5 | preprint | 1 sources: arXiv physics.app-ph | 2026-12-15 | A programmable acoustic analogue of stochastic measurement | https://arxiv.org/abs/2612.22520
+  > Classical waves can emulate coherent quantum dynamics, yet a dynamical analogue of measurement must also connect stochastic state selection with outcome statistics. Here we realize a programmable acoustic analogue in a pair of coupled cavities with state-dependent feedback and noise. A deterministic gain scan reveals competition between coherent coupling and gain contrast, producing dynamics…
+- 4.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-15 | Generalized Rooted Products Approximate Base Graph at Any Layer | https://arxiv.org/abs/2612.19592
+  > We study the continuous-time quantum walks on the generalized Cartesian product of graphs, viewed as a generalization of the rooted product that allows multiple base graphs. We give sufficient conditions on the generalized Cartesian product for layer-wise approximation of the quantum walk using any linear combination of the adjacency matrices of the base graphs as Hamiltonian. Finally, we…
+- 4.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-15 | Hardware-Aware Quantum Compilation for Mixed-Sign Multilevel Retail Pricing | https://arxiv.org/abs/2612.19771
+  > Multilevel retail pricing with competing substitute (cannibalization) and complementary (halo) cross-elasticities defines a frustrated spin system under global linear constraints. We simulate its compilation, classically, for quantum annealers (simulated annealing on quantized, noisy Ising Hamiltonians) and for gate-model processors running the quantum alternating operator ansatz (QAOA).…
 - 4.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-14 | BuresTomFlow: Bures-Geometric Flow Matching for Posterior Quantum Tomography | https://arxiv.org/abs/2612.17362
   > Finite-shot quantum tomography often leaves a posterior over many density matrices compatible with the same measurement record, but fast reconstruction methods collapse this uncertainty to a single state. We frame this setting as amortized posterior sampling and introduce BuresTomFlow, a measurement-conditioned Flow Matching sampler for full-rank density matrices. The method transports base…
-- 1.5 | preprint | 1 sources: arXiv physics.app-ph | 2026-12-14 | A Nonlinear Organic Low-Frequency Sound Sensor Based on Electrochemical Coupling in a Solidified Gel Membrane | https://arxiv.org/abs/2612.17358
-  > Measuring low-frequency or infrasound acoustic signals plays a crucial role in the monitoring of natural disasters, structural health, and predictive maintenance of critical energy structures. Smart sound sensing systems often consist of a linear sound sensor coupled to a separate processing unit, nonlinearly transforming the signal to solve the given task. However, nonlinear sensors have seen…
-- 1.5 | preprint | 1 sources: arXiv physics.app-ph | 2026-12-14 | Beyond performance: selecting fit-for-purpose large language models for materials research | https://arxiv.org/abs/2612.17370
-  > Large language models are increasingly used in materials science and chemistry, but selecting a suitable model requires more than comparing task performance. Scientific usefulness also requires valid, repeatable responses at an acceptable realized cost. Here, we examine how these factors shape model choice across scientific tasks. We introduce COSTA, a Cost-aware Scientific Task Assessment…
-- 1.5 | preprint | 1 sources: arXiv physics.app-ph | 2026-12-14 | Continuous Manufacturing, Dynamic Control, and Array Synchronization of Long Supercoiled Artificial Muscle | https://arxiv.org/abs/2612.17746
-  > Supercoiled artificial muscles are a type of twisted and coiled polymer actuators (TCPA) which offer advantages over their monocoiled counterparts in antagonistic and cyclic robotic uses. These advantages stem from their nonlinear force--displacement response during passive stretching and their large active-to-passive force ratios. However, they are more difficult to produce than monocoiled…
-- 1.5 | preprint | 1 sources: arXiv physics.app-ph | 2026-12-14 | Phaseless Incident Power Density Assessment via Dual-Plane Magnitude-Constrained Field Reconstruction | https://arxiv.org/abs/2612.17904
-  > Phaseless assessment of incident power density (IPD) in the millimeter-wave band is challenging because phase-retrieval errors can be amplified by ill-conditioned backward field propagation. This letter proposes a physics-constrained complex-valued learning framework for ultra-near-field IPD assessment using only electric-field magnitudes measured on two parallel planes. An initial complex…
+- 3.5 | preprint | 1 sources: arXiv physics.app-ph | 2026-12-15 | A Numerical-oriented Approximation for Integrated Solid Mechanics in Solid State Battery Modeling | https://arxiv.org/abs/2612.19339
+  > Mechanical effects play an important role in solid-state batteries, where lithiation-induced particle swelling can substantially alter local transport and stress fields. A physics-based integrated formulation unifies the pressure applied at the electrode level with particle-scale lithiation and delithiation. The proposed approach combines spherical diffusion in the active particles, a…
 
-## materials (45 stories)
+## materials (99 stories)
+- 4.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-15 | Electrodynamics of magnetostatic waves in the YIG layer and in 1D magnonic crystals | https://arxiv.org/abs/2612.19946
+  > An electrodynamic method for crosslinking (matching) waves and obtaining dispersion characteristics in an arbitrary direction of an external magnetic field for a shielded and free ferrite layer, as well as for a 1D magnon crystal, is considered. Layer transfer matrices, dispersion equations, electrodynamic calculations of dispersion and losses with allowance for dissipation and their comparison…
+- 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-15 | Linking Ionic Redistribution to Efficiency and Short-Circuit Current in Fast and Stabilized Current-Voltage Scans of Perovskite Solar Cells | https://arxiv.org/abs/2612.19639
+  > In perovskite solar cells, the difference in power conversion efficiency ($\Delta$PCE) or short-circuit current ($\Delta J_\mathrm{sc}$) between fast and stabilized $J-V$ scans is commonly used to estimate the ionic loss. However, the relationship between this ionic loss and the corresponding ionic state is not well understood, and the different behavior of $\Delta$PCE and $\Delta J_\mathrm{sc}$…
+- 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-15 | Near-universal acceleration factors and orthogonal stability tests for Perovskite Optoelectronics | https://arxiv.org/abs/2612.21500
+  > Operational lifetime, an important performance metric of perovskite light emitting diodes (PeLEDs), is usually estimated through accelerated tests under various luminances. Multiple experiments indicate that the corresponding acceleration factor ($m$) is nearly universal with $1.5 <2.0$. However, the physical origins of this scaling exponent are yet to be elucidated and hence the existing…
 - 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-14 | Mixed-metal rhenates with a layered structure | https://arxiv.org/abs/2612.17712
   > The previously unreported anhydrous mixed-metal rhenate compounds LiCr(ReO4)4, LiSc(ReO4)4, Li2Zr(ReO4)6, and the LixFe2-x(ReO4)4 solid solution (0 < x <= 1) were synthesized in air below 450 {\deg}C using solid-state methods. Their layered crystal structures were refined by single crystal diffraction in the P-3m1 space group (isostructural to the M(ReO4)2), featuring an in-plane triangular…
-- 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-14 | Evaluating foundational machine learning interatomic potentials on solid-state surface thermodynamics | https://arxiv.org/abs/2612.17754
-  > The development of foundation potentials (FPs) has accelerated high-throughput materials design and discovery by providing near-DFT accuracy at orders of magnitude lower computational cost. However, the zero-shot transferability of these bulk-trained potentials on surfaces remains an open question. We performed an extensive benchmark of the MACE family of FPs on surface thermodynamics across…
-- 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-14 | Elucidating the Structural, Electronic, Mechanical, Optical and Thermoelectric Properties of columnar-ordered halide double perovskite, Cs_2AgPdBr_5: A DFT Approach | https://arxiv.org/abs/2612.18250
-  > Recently a novel family of halide double perovskites, B-site columnar ordered A_2B(I)B(II)X_5, has opened new possibilities of their use in optoelectronic and thermoelectric devices. We present Cs_2AgPdBr_5, a double perovskite that exhibits significantly enhanced charge-transport properties along a specific crystallographic direction, owing to its distinctive structural arrangement. It…
-- 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-14 | Comparative study of high-temperature He irradiation effects in WTaCrV refractory high entropy alloy and tungsten | https://arxiv.org/abs/2612.18523
-  > Understanding irradiation-induced defect evolution at elevated temperatures is essential for assessing the irradiation resistance of refractory high-entropy alloys for fusion applications. In this work, the irradiation response of tungsten and a near-equiatomic WTaCrV alloy was investigated under 2.5 MeV He-irradiation at 800 and 1000{\deg}C. In WTaCrV, increasing He fluence at 800{\deg}C…
 
-## biology (54 stories)
+## biology (57 stories)
 - 5.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-14 | AI agents can edit a simulated biological brain connectome | https://www.biorxiv.org/content/10.64898/2026.12.08.772413v1?rss=1
   > Complete wiring diagrams (connectomes) of biological brains are becoming available, and they can be turned into computer simulations. We built a method in which a general-purpose large language model edits such a wiring diagram directly. Without any training, and with only a few test simulations, it changes connections so that one function of the simulated brain changes while other functions are…
 - 5.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-14 | Targeting metabolic dysfunction restores lactate dynamics, reduces microglia, and reverses amyloid-associated NREM sleep loss | https://www.biorxiv.org/content/10.64898/2026.12.11.773411v1?rss=1
@@ -181,7 +180,7 @@
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-14 | Molecularly defined preoptic ensembles encode a behavior-gated parenting sequence | https://www.biorxiv.org/content/10.64898/2026.12.10.773130v1?rss=1
   > Infant caring requires coordination between specific motor activity and lasting motivational states. Molecularly defined hypothalamic neurons have been…
 
-## health (106 stories)
+## health (112 stories)
 - 4.5 | journal | 1 sources: Nature Medicine | 2026-12-15 | Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial | https://www.nature.com/articles/s41591-026-04802-y
   > Nature Medicine, Published online: 15 December 2026; doi:10.1038/s41591-026-04802-y The final analysis of the phase 3 CLIMB SCD-121 trial with up to 7 years of follow-up shows that CRISPR gene therapy with exagamglogene autotemcel achieved avoidance from vaso-occlusive events with a positive safety profile in 46 patients with severe sickle cell disease.
   also: https://www.nature.com/articles/s41591-026-04801-z
@@ -201,7 +200,7 @@
 - 3.0 | news | 1 sources: Medical Xpress | 2026-12-14 | Scientists develop toolkit to transform research on women's aging | https://medicalxpress.com/news/2026-12-scientists-toolkit-women-aging.html
   > While women generally live longer than men, they often experience worse health outcomes as they age—a divergence largely tied to the onset of menopause. Yet…
 
-## energy (25 stories)
+## energy (26 stories)
 - 4.5 | journal | 1 sources: Nature Energy | 2026-12-14 | Trimodal particle packing preserves ion transport in high-loading solid-state cathodes | https://www.nature.com/articles/s41560-026-02169-5
   > Nature Energy, Published online: 14 December 2026; doi:10.1038/s41560-026-02169-5 There is a trade-off between a high active material fraction and efficient ion transport in solid-state cathodes. Now, digital-twin analysis and particle-packing simulations reveal that this bottleneck is caused by inefficient particle packing. Using this insight, a trimodal packing architecture is designed,…
 - 3.0 | news | 1 sources: Electrek | 2026-12-14 | Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead | https://electrek.co/2026/12/14/elon-musk-tesla-aws-dojo-compute-spacex/
@@ -213,20 +212,30 @@
 - 2.5 | journal | 1 sources: Nature Energy | 2026-12-14 | Resilience implications of consumer control of energy resources | https://www.nature.com/articles/s41560-026-02176-6
   > Nature Energy, Published online: 14 December 2026; doi:10.1038/s41560-026-02176-6 Australia’s rapid uptake of rooftop solar and household batteries offers both opportunities and challenges for electricity system resilience, raising new tensions over control and equity. The Australian experience offers lessons for resolving technical and governance challenges of distributed energy resources in…
 
-## space (27 stories)
+## space (58 stories)
+- 4.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-15 | The inner gas-disc dispersal timescale in Orion | https://arxiv.org/abs/2612.21868
+  > The rate at which pre-main-sequence (PMS) stars stop accreting gas from their protoplanetary discs sets the timescale available for giant-planet formation. Most of the studies published so far of this timescale rely on heterogeneous compilations of clusters observed with different instruments, disc diagnostics, and age scales, and have recently been questioned as being biased by…
 - 4.0 | institute,news | 2 sources: ESA top news; Phys.org | 2026-12-14 | Dimorphos asteroid casts shade on its Didymos parent | https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/dimorphos-asteroid-casts-shade-on-its-didymos-parent
   > Its wide spacecraft-impacted crater clearly visible, the Dimorphos moonlet casts shade onto its Didymos parent asteroid as it orbits around it in this animated sequence of images from the European Space Agency’s Hera mission for planetary defence.
   also: https://phys.org/news/2026-12-dimorphos-asteroid-didymos-parent.html
-- 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-14 | A Prograde and Aligned Orbit for the Disintegrating sub-Martian Exoplanet BD+05 4868 Ab | https://arxiv.org/abs/2612.17747
-  > The smallest detectable exoplanets are disintegrating planets: rocky worlds less massive than Mars orbiting so close to their stars that they shed comet-like tails of dust that obscure large fractions of the stellar surface. However, these worlds are short-lived, with mass-loss rates that are predicted to destroy them within a few million years, making them rare relative to intact planets. Only…
-- 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-14 | Evolution of Bennu from a closed aqueous-multiphase system: A thermochemical model of carbonaceous parent-asteroid chemistry | https://arxiv.org/abs/2612.18720
-  > Asteroid Bennu samples comprised of lithological domains with distinct mineralogy and composition, provide insights into aqueous processing that is unique to small bodies. A thermochemical model based on an immiscible aqueous multiphase system (AMPS) that provides a self-consistent description of the parent body processes, conditions and the reported petrology of the Bennu samples, is proposed.…
-- 3.0 | news | 1 sources: Space.com | 2026-12-14 | Sprawling panorama reveals Curiosity's big year on Mars | Space photo of the day for Dec. 14, 2026 | https://www.space.com/space-exploration/mars-rovers/sprawling-panorama-reveals-curiositys-big-year-on-mars-space-photo-of-the-day-for-dec-14-2026
-  > A panorama of Mars' "Mishe Mokwa" captured by NASA's Curiosity rover.
-- 3.0 | news | 1 sources: Space.com | 2026-12-14 | What causes the mysterious flashes of light seen in the moon's Aristarchus crater? | https://www.space.com/astronomy/moon/what-causes-the-mysterious-flashes-of-light-seen-in-the-moons-aristarchus-crater
-  > For centuries, observers have seen unusual brightness or flashes within the heart of the moon's Aristarchus crater. What might be the cause?
+- 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-15 | TESS Mission Update. I. Science Overview | https://arxiv.org/abs/2612.19254
+  > Since its launch in 2018, NASA's Transiting Exoplanet Survey Satellite (TESS) has been conducting an all-sky survey for transiting planets orbiting bright, nearby stars. By design, TESS targets stars that are amenable to detailed follow-up observations to determine planetary masses, orbital parameters, and atmospheric properties. In parallel, TESS provides high-cadence optical photometry for a…
+- 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-15 | Astrometric Reconnaissance of Exoplanetary Systems (ARES). II. Multi-observatory astrometry and characterization of WISE J085510.83$-$071442.5 | https://arxiv.org/abs/2612.19267
+  > We present the second paper of the Astrometric Reconnaissance of Exoplanetary Systems (ARES) project, focusing on the nearest known Y dwarf, WISE J085510.83$-$071442.5 (hereafter W0855--07). We combined multi-epoch Hubble Space Telescope (HST), JWST, and Spitzer Space Telescope observations to derive high-precision astrometric parameters. We refined the astrometric parameters with respect to the…
+- 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-15 | A Pyroclastic Origin for Prometheus-Type Plumes on Io | https://arxiv.org/abs/2612.19443
+  > Volcanic plumes help resurface Jupiter's moon Io, but the eruption mechanism, pyroclast sizes, and volatile content of dusty plumes such as the long-lived Prometheus plume are poorly understood. We propose a multi-stage explosive eruption model for large, vertical, dusty Io plumes and fit the plumes it predicts to Voyager 1 (1979), Galileo (1996-1999), and New Horizons (2007) images of…
 
-## music (119 stories)
+## audio (37 stories)
+- 6.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-15 | Fish Audio Automatic Turn Detection Technical Report | https://arxiv.org/abs/2612.21921
+  > Natural spoken interaction with a voice agent requires knowing when to speak, wait, and yield the floor based on semantics, prosody, and conversational context. To enable this, we introduce Fish Audio Automatic Turn Detection (ATD), an open-weight multilingual streaming turn detector built to drop cleanly into modular voice-agent pipelines. Across multiple languages, ATD triggers revocable…
+- 4.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-15 | Pianoid: 3D Pianist Body Motion Generation from MIDI | https://arxiv.org/abs/2612.22597
+  > Pianist performance is a full-body activity, with torso sway, shoulder lift, and head tilt conveying expression alongside the notes. Yet computational models of pianist body motion have so far addressed only hands or 2D upper bodies. We present Pianoid, the first 3D 26-joint pianist body motion system from MIDI. Pianoid is a four-stage hybrid pipeline whose body partition and diffusion placement…
+- 4.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-15 | MovingListenerBench: Spatial Audio Reasoning When the Source, the Listener, or Both Move | https://arxiv.org/abs/2612.19604
+  > A listener's head rotation or translation changes the perceived direction or distance of a sound source even when the source itself stays fixed. Both listener motion and source motion therefore change what is heard. Existing spatial audio benchmarks primarily assess source localization and tracking, with limited coverage of the acoustic consequences of listener motion. We introduce…
+- 4.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-15 | SpaceSlot: Source-Aware Perception and Language Reasoning for Dynamic Binaural Scenes | https://arxiv.org/abs/2612.22501
+  > Recent spatial audio-language models have begun to address dynamic scenes, yet grounding language in source-level spatial structure remains difficult when multiple sources move and overlap over time. Existing datasets provide limited support for reasoning over binaural scenes with source-level trajectories over azimuth, elevation, and distance, together with concurrently moving sources. Moreover,…
+
+## music (122 stories)
 - 6.0 | news | 1 sources: Rekkerd | 2026-12-14 | Save 40% on creative audio effects by Lese at Plugin Boutique | https://rekkerd.org/creative-audio-plugin-by-lese-sale/
   > Plugin Boutique has announced an exclusive Holiday Sale on audio plugins from Lese, offering a 40% discount for the next few weeks. The Lese objective is to fill “auditory niches”. They design unique systems, built from the ground up to work a bit differently from other audio plugins. Buy now and save 40% their entire [...] The post Save 40% on creative audio effects by Lese at Plugin Boutique…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-14 | Isthmus Sound Collective JAZZCAT | https://www.kvraudio.com/product/jazzcat-by-isthmus-sound-collective?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42283
@@ -254,7 +263,7 @@
 - 4.0 | news | 1 sources: Rekkerd | 2026-12-14 | Native Instruments Skanner XT hybrid synth & sampler on sale for $5 USD | https://rekkerd.org/native-instruments-skanner-xt-hybrid-synth-sampler-on-sale/
   > Plugin Boutique has announced an exclusive limited time Advent Sale on Skanner XT by Native Instruments, offering 89% off on the Reaktor Player-powered…
 
-## culture (87 stories)
+## culture (95 stories)
 - 3.0 | news | 1 sources: Mashable | 2026-12-14 | SNL mocks Anthropic CEO Dario Amodei with deeply awkward parody interview | https://mashable.com/entertainment/snl-anthropic-ceo-parody-interview
   > "SNL" shared a parody interview with Anthropic CEO Dario Amodei, played by Jane Wickline.
 - 3.0 | news | 1 sources: Mashable | 2026-12-14 | Trump Media is merging with a nuclear fusion company. Yes, you read that correctly. | https://mashable.com/tech/trump-media-tae-nuclear-fusion-merger
@@ -269,20 +278,19 @@
   > David Bowie, the legendary musician who passed away nearly 11 years ago, has been named the inaugural recipient of the Global Limelight Award, an international…
   also: https://www.rollingstone.com/music/music-news/david-bowie-receive-un-inaugural-global-limelight-award-1235674760/
 
-## film (66 stories)
+## film (77 stories)
 - 3.0 | news | 1 sources: IndieWire | 2026-12-14 | ‘Avengers: Doomsday’ May Be a Foreordained Hit, but Do Superheroes Fit in a Post-Pandemic World? | https://www.indiewire.com/news/analysis/avengers-doomsday-may-box-office-do-superheroes-matter-covid-1235236129/
   > The unquenchable appetite audiences once had for comic book movies is a post-9/11 phenomenon, but after COVID, they may no longer meet the moment.
 - 3.0 | news | 1 sources: The Hollywood Reporter | 2026-12-14 | From Beard-Grooming Kits to Brain-Teasing Puzzles, Here Are the Best Last-Minute Christmas Gifts for Husbands | https://www.hollywoodreporter.com/lifestyle/shopping/best-christmas-gifts-for-husbands-2026-prices-shop-online-1236742699/
   > Whether you're shopping on a budget or ready to splurge over $400, these picks range from practical stocking stuffers to standout surprises. Get promo codes and last-minute shipping details.
+- 3.0 | news | 1 sources: Variety | 2026-12-15 | Marvel Shares Heartfelt Patrick Stewart Tribute During ‘Avengers: Doomsday’ World Premiere: ‘We Got to Work With Our Hero’ | https://variety.com/2026/film/news/marvel-patrick-stewart-tribute-avengers-doomsday-premiere-1236974223/
+  > Marvel Studios’ “Avengers: Doomsday” screened for audiences Monday night in Los Angeles, but before the film began, the studio shared a heartfelt tribute to the late Sir Patrick Stewart on social media. Stewart died on Oct. 28 after a brief battle with Alzheimer’s and Lewy Body Dementia at the age of 86. He capped his […]
 - 2.5 | news | 2 sources: IndieWire; The Hollywood Reporter | 2026-12-14 | AMC Theatres Hits $100 Million In “Dunesday” Advance Sales As Box Office Hype Builds | https://www.hollywoodreporter.com/movies/movie-news/amc-theatres-100-million-advance-sales-1236775888/
   > CEO Adam Aron says his chain, the world's largest, is increasing staffing and plotting 24-hour showtimes as he aims to capitalize on 'Avengers: Doomsday' and 'Dune: Part Three.'
   also: https://www.indiewire.com/news/breaking-news/avengers-doomsday-dune-3-sold-100-million-amc-tickets-1235236163/
 - 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-15 | Warner Bros. Urges California Supreme Court to Overturn ‘Pitt’ Decision | https://variety.com/2026/tv/news/warner-bros-california-supreme-court-overturn-pitt-1236974571/
   > Warner Bros. Television on Monday asked the California Supreme Court to throw out a lawsuit claiming that “The Pitt” is an unauthorized reboot of “ER.” The petition asks the court to overturn a unanimous decision by a three-judge appellate panel that allowed Michael Crichton’s estate to pursue its claims. The studio argues that the decision […]
   also: https://www.hollywoodreporter.com/business/business-news/warner-bros-warns-the-pitt-lawsuit-could-chill-hollywoods-creative-process-1236776725/
-- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-14 | Dionne Warwick Retires From Performing at 86 Years Old: ‘My Feet Are Getting a Little Tired’ | https://variety.com/2026/music/news/dionee-warwick-retires-performing-1236974423/
-  > Dionne Warwick had been out this year on a farewell tour, and evidently, this is not going to be one of those examples of a very long and indefinite goodbye, typical of many other performers. The 86-year-old legend announced on social media Monday that she has officially retired from live performances for good. The last […]
-  also: https://www.hollywoodreporter.com/music/music-news/dionne-warwick-retiring-1236776717/
 
 ## other (6 stories)
 - 1.0 | news | 1 sources: Atlas Obscura | 2026-12-14 | Historic Taftsville Covered Bridge in Woodstock, Vermont | https://www.atlasobscura.com/places/historic-taftsville-covered-bridge

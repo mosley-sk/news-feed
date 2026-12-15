@@ -1,4 +1,4 @@
-# culture — 2026-12-15 (Tokyo) — 84 items
+# culture — 2026-12-15 (Tokyo) — 98 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-14 | The 5 biggest GTA 6 moments of 2026 | https://mashable.com/entertainment/biggest-gta-6-moments-of-2026
@@ -35,6 +35,13 @@
 - news | Mashable | 2026-12-14 | OpenAI launches Skydive, a much faster way for ChatGPT to use your Mac | https://mashable.com/tech/openai-launches-skydive-faster-way-to-use-chatgpt
 - news | Mashable | 2026-12-14 | You can now use Claude to make custom iPhone widgets | https://mashable.com/tech/claude-custom-iphone-widgets
 - news | Mashable | 2026-12-15 | Study links educational AI apps, worse cognitive performance | https://mashable.com/life/teens-educational-ai-cognitive-performance
+- news | Mashable | 2026-12-15 | NYT Connections hints today: Meanings for each word for Dec. 15, 2026 | https://mashable.com/entertainment/nyt-connections-hints-meanings-december-15-2026
+- news | Mashable | 2026-12-15 | NYT Connections hints today: Clues, answers for December 15, 2026 | https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-15-2026
+- news | Mashable | 2026-12-15 | NYT Strands hints, answers for December 15, 2026 | https://mashable.com/entertainment/strands-nyt-hint-december-15-2026
+- news | Mashable | 2026-12-15 | Wordle today: Answer, hints for December 15, 2026 | https://mashable.com/entertainment/wordle-today-answer-december-15-2026
+- news | Mashable | 2026-12-15 | Hurdle hints and answers for December 15, 2026 | https://mashable.com/entertainment/hurdle-hints-answers-december-15-2026
+- news | Mashable | 2026-12-15 | Xboxs AI mod suspended GTA 6 players after they unlocked an achievement | https://mashable.com/entertainment/gta-6-xbox-ban-achievement
+- news | Mashable | 2026-12-15 | Australia is suffering a massive wave of cybersecurity breaches. Here are some of the most significant. | https://mashable.com/tech/australia-hacks-cybersecurity-breach-list-woolworths-monash-ivf
 - news | Polygon | 2026-12-14 | Path of Exile 2 Sees Nearly a Million Players Online After 1.0 Launch | https://www.polygon.com/path-of-exile-2-steam-players-launch/
 - news | Polygon | 2026-12-14 | The Star Wars: KOTOR Remake Is Being Designed ‘The Way BioWare Thought 20 Years Ago’ | https://www.polygon.com/star-wars-kotor-remake-bioware-interview/
 - news | Polygon | 2026-12-14 | Star Wars: KOTOR Remake ‘Adding a Little Bit’ That Fans Have Been ‘Speculating’ Over for Years | https://www.polygon.com/star-wars-kotor-remake-interview/
@@ -64,6 +71,7 @@
 - news | Polygon | 2026-12-14 | KOTOR Remake’s Cast Knows the Stakes Are High: ‘The Pressure Is Huge’ | https://www.polygon.com/kotor-remake-ben-starr-jennifer-hale-alix-wilton-regan-interview/
 - news | Polygon | 2026-12-14 | It’s Officially the End of an Era for Modern Star Trek | https://www.polygon.com/star-trek-alex-kurtzman-leaving-cbs-2027/
 - news | Polygon | 2026-12-14 | Alan Ritchson's New Heist Movie Officially Sends Reacher Star to Back No. 1 on Streaming | https://www.polygon.com/alan-ritchson-christmas-movie-man-with-the-bag-streaming-prime-video/
+- news | Polygon | 2026-12-15 | 5 Calvin and Hobbes Dinosaur Comics That Prove Bill Watterson Could Draw Anything | https://www.polygon.com/best-calvin-and-hobbes-dinosaur-comics/
 - news | Rolling Stone | 2026-12-14 | ‘Cuba Is Next’: The Blacked Out and Hungry Island in Free Fall | https://www.rollingstone.com/politics/politics-features/cuba-free-fall-trump-1235673577/
 - news | Rolling Stone | 2026-12-14 | David Bowie to Receive U.N.’s Inaugural Global Limelight Award | https://www.rollingstone.com/music/music-news/david-bowie-receive-un-inaugural-global-limelight-award-1235674760/
 - news | Rolling Stone | 2026-12-14 | Christopher Nolan: ‘Movies Are Too Important to Me to Half-Ass It’ | https://www.rollingstone.com/tv-movies/tv-movie-features/christopher-nolan-the-odyssey-interview-1235673968/
@@ -85,3 +93,9 @@
 - news | Rolling Stone | 2026-12-15 | YNW Melly ‘Greatly Relieved’ as Prosecutors Drop Death Penalty Bid Ahead of Double-Murder Retrial | https://www.rollingstone.com/music/music-news/ynw-melly-prosecutors-death-penalty-double-murder-retrial-1235676088/
 - news | Rolling Stone | 2026-12-15 | Trump Halts Disaster Aid to Minnesota | https://www.rollingstone.com/politics/politics-news/trump-halts-disaster-aid-minnesota-1235676104/
 - news | Rolling Stone | 2026-12-15 | Frankie Valli in ICU After Being Hospitalized | https://www.rollingstone.com/music/music-news/frankie-valli-hospitalized-icu-1235676135/
+- news | Rolling Stone | 2026-12-15 | Watch JC Chasez Sing ‘NSync’s 1998 Holiday Song on ‘The Voice’ Finale | https://www.rollingstone.com/music/music-news/jc-chasez-nsync-the-voice-finale-performance-1235676066/
+- news | Rolling Stone | 2026-12-15 | The Killers’ Dave Keuning Shares Video After Wife Jumped From Window With Baby to Escape Burglars | https://www.rollingstone.com/music/music-news/the-killers-dave-keuning-wife-jumped-window-burglars-1235676156/
+- news | Rolling Stone | 2026-12-15 | Alanis Morissette Ex-Staffer Denies Airport Drugs Were Hers, Claims Singer ‘Thanked’ Her For Taking Fall | https://www.rollingstone.com/music/music-news/alanis-morissette-ex-staffer-denies-airport-drugs-hers-1235676159/
+- news | Rolling Stone | 2026-12-15 | This 2026 U.S. Mint Coin Set Features Five Anniversary Quarters That Won’t Ever Be Produced Again | https://www.rollingstone.com/product-recommendations/lifestyle/buy-2026-us-mint-official-coin-set-america-250-anniversary-1235675213/
+- news | Rolling Stone | 2026-12-15 | Marvel Pays Tribute to Patrick Stewart Ahead Of ‘Avengers: Doomsday’ Premiere | https://www.rollingstone.com/tv-movies/tv-movie-news/marvel-patrick-stewart-tribute-avengers-doomsday-premiere-1235676180/
+- news | Rolling Stone | 2026-12-15 | Jimmy Kimmel Highlights Trump’s Marital Tension: ‘That Woman Has Had Enough’ | https://www.rollingstone.com/tv-movies/tv-movie-news/jimmy-kimmel-donald-trump-marital-tension-melania-1235676183/

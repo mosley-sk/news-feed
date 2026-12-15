@@ -1,4 +1,58 @@
-# materials — 2026-12-15 (Tokyo) — 1 items
+# materials — 2026-12-15 (Tokyo) — 55 items
 # kind | source | published | title | link
 
 - journal | Nature Materials | 2026-12-14 | Low-energy in-memory computing with high-resistance and low-current memristor arrays | https://www.nature.com/articles/s41563-026-02821-1
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Living Mechanical Metamaterials Access an Inverse-Ashby Regime, Self-heal, and Power Wireless Sensing | https://arxiv.org/abs/2612.19201
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | High-Dimensional Neural Network Potentials for Silicon/Graphene Interfaces, Graphene, and Bulk Silicon | https://arxiv.org/abs/2612.19205
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | A Magnetotransport Database for Nonmagnetic Materials Based on First-Principles Calculations | https://arxiv.org/abs/2612.19262
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Feedback control of exceptional points and topological phases | https://arxiv.org/abs/2612.19278
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Beyond Composition: Orientation-Controlled Band-Edge Engineering in van der Waals Heterostructures | https://arxiv.org/abs/2612.19305
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Statistical prediction of vacancy thermodynamics and stress coupling in chalcogen-alloyed TMDs | https://arxiv.org/abs/2612.19391
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Texture Control for Uniform Ferroelectric Switching at the Nanoscale | https://arxiv.org/abs/2612.19466
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Stability and selective ion transport in amorphous cathode coatings for Na-ion batteries | https://arxiv.org/abs/2612.19501
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Linking Ionic Redistribution to Efficiency and Short-Circuit Current in Fast and Stabilized Current-Voltage Scans of Perovskite Solar Cells | https://arxiv.org/abs/2612.19639
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Strain-induced Berry curvature dipole in few layers of two-dimensional polar metal PtBi2 | https://arxiv.org/abs/2612.19651
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Electrostatically Stabilized Cavity-Induced Ferroelectricity | https://arxiv.org/abs/2612.19695
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | First-Principles Study of Thermal Transport in C15 and C36 Laves Phases of Mg-Al-Ca Alloys | https://arxiv.org/abs/2612.19739
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Strong configurational dependence of the Stoner temperature in 3d metals | https://arxiv.org/abs/2612.19740
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Electrodynamics of magnetostatic waves in the YIG layer and in 1D magnonic crystals | https://arxiv.org/abs/2612.19946
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Strong Impact of Interfacial Bonding on Thermal Transport across Si/GaN Heterointerfaces | https://arxiv.org/abs/2612.19957
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Curvature-Corrected Liquid-Drop Description of Size-Dependent Thermal Stability in Nanoparticles | https://arxiv.org/abs/2612.19958
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Coexisting piezo-Hall and electro-Hall effects in a two-dimensional A-type tetragonal altermagnetic metal | https://arxiv.org/abs/2612.19964
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Quadratic Dirac fermions and spin-Chern topology in two-dimensional antiferromagnetic CrTe | https://arxiv.org/abs/2612.20040
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | A magneto-elastoplastic constitutive framework for ferromagnetic materials: Coupled evolution of dislocations and magnetic domains | https://arxiv.org/abs/2612.20073
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Persistent Water-Starved Hydronium States Accompany Slow Grotthuss Hopping in HCl/NaCl Water-Ethanol Electrolytes | https://arxiv.org/abs/2612.20132
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | The Hidden Role of Racah Parameters in Controlling the Thermal Response of Mn4+ Luminescence | https://arxiv.org/abs/2612.20153
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | A machine-learned embedded-atom potential with spin-dependent angular terms for magnetostructural transformations | https://arxiv.org/abs/2612.20227
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Modification of the Unit-Cell Scattering Power Formalism for Mixed and Partial Site Occupancies | https://arxiv.org/abs/2612.20332
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Spontaneous phonon rotation in nonmagnetic $\mathcal{P}$- and $\mathcal{T}$-symmetric crystals | https://arxiv.org/abs/2612.20336
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Angle-resolved thermoelectric transport in EuTi$_3$Bi$_4$ | https://arxiv.org/abs/2612.20398
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Large Anomalous Hall Response with Pronounced Thickness Dependence in EuTi$_3$Bi$_4$ | https://arxiv.org/abs/2612.20417
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Hydrogen solution energy in bct V-Fe hydrides: the role of local Fe coordination and magnetic state | https://arxiv.org/abs/2612.20426
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Disorder-Driven Conduction and Negative Thermoresistive Behaviour of Manganese-Substituted Brownmillerite: Structural, Topographical, Electrical and Optical Properties | https://arxiv.org/abs/2612.20532
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | The structural stability and lattice dynamics of YCo$_5$ and Y(Co$_{1-x}$Cu$_x$)$_5$ alloys | https://arxiv.org/abs/2612.20696
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Explainable Learning of Debye Temperature for Physics-Guided Materials Discovery | https://arxiv.org/abs/2612.20764
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Dragged or Left Behind: Front-Particle Velocity Competition during Oxide Support Transformation | https://arxiv.org/abs/2612.20933
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Floquet states resolved: band, orbital, and layer character from real-time TDDFT | https://arxiv.org/abs/2612.20971
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Machine Learning-Accelerated Search for Half-Heusler Compounds with Low Lattice Thermal Conductivity | https://arxiv.org/abs/2612.20982
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Tunable Unbound Clouds for Interatomic Potentials | https://arxiv.org/abs/2612.21153
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Nuclear-Magnetic Interference Identifies Altermagnets and Electronic Band Symmetry | https://arxiv.org/abs/2612.21177
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Automated Diffractometry Through Neuro-Symbolic Synergy | https://arxiv.org/abs/2612.21215
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Tungsten-based bulk metallic glasses | https://arxiv.org/abs/2612.21314
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Exchange interactions in altermagnetic CrSb. I. Chiral magnon splitting | https://arxiv.org/abs/2612.21333
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Impact of off-stoichiometry on magnetic damping in epitaxial Y$_{3}$Fe$_{5}$O$_{12}$ films prepared by single-target sputtering | https://arxiv.org/abs/2612.21347
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | An atomic-wavefunction route to rapid screening of rare-earth magnetic anisotropy: Crystal-field levels and anisotropy in RCo$_5$ | https://arxiv.org/abs/2612.21351
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Beyond Energies and Forces: Latent Representations of Foundation Interatomic Potentials | https://arxiv.org/abs/2612.21444
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Phonon Drag Nonlinear Anomalous Nernst Effect | https://arxiv.org/abs/2612.21458
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Near-universal acceleration factors and orthogonal stability tests for Perovskite Optoelectronics | https://arxiv.org/abs/2612.21500
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Using machine learning to determine the effect of long-range electrostatics on the ferroelectric transition in BaTiO$_3$ | https://arxiv.org/abs/2612.21778
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Optically induced charge transfer in a topological insulator observed with 10.8 eV time-resolved photoemission spectroscopy | https://arxiv.org/abs/2612.21808
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Spin-group symmetry indicated magnetic-order orientation enantiomers | https://arxiv.org/abs/2612.21821
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Superresolution Interferometric Tracking Distinguishes Environment-Driven and Intrinsic Photodegradation in 2D Perovskites | https://arxiv.org/abs/2612.21829
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Insights into the Interlayer Dzyaloshinskii-Moriya Interaction in Epitaxial Co/Ir/Co/Pt Heterostructures | https://arxiv.org/abs/2612.21836
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Interpretable prediction of intrinsic spin Hall conductivity in Pt-containing crystals using structural and electronic descriptors | https://arxiv.org/abs/2612.21864
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | N\'eel-Controlled Interfacial Spin Chemistry in Altermagnetic Hematite | https://arxiv.org/abs/2612.21866
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Efficient Wannier interpolation for transition metal dichalcogenide homobilayers over a wide range of twist angles | https://arxiv.org/abs/2612.21872
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Confined Space Annealing for high grade epitaxial MoSe$_2$ grown on hBN | https://arxiv.org/abs/2612.21897
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | An Interpretable and Invertible Structure-Chemistry Distance for Crystals | https://arxiv.org/abs/2612.22052
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-15 | Evaluation of first-principles Hubbard and Hund corrected DFT for defect formation energies in non-magnetic transition metal oxides | https://arxiv.org/abs/2612.22082

@@ -1,4 +1,4 @@
-# vfx — 2026-12-15 (Tokyo) — 25 items
+# vfx — 2026-12-15 (Tokyo) — 27 items
 # kind | source | published | title | link
 
 - news | Animation World Network | 2026-12-14 | AWN Studio Jobs Roundup, December 14: 28 Animation and VFX Openings Worldwide | https://www.awn.com/news/awn-studio-jobs-roundup-december-14-28-animation-and-vfx-openings-worldwide
@@ -26,3 +26,5 @@
 - news | Stash | 2026-12-14 | André Pires Crafts CG Tribute to Japanese Performance Cars | https://www.stashmedia.tv/andre-pires-crafts-cg-tribute-to-japanese-performance-cars/
 - news | befores & afters | 2026-12-14 | How the hugely ambitious visual effects for ‘Ramayana: Part One’ were achieved | https://beforesandafters.com/2026/12/14/how-the-hugely-ambitious-visual-effects-for-ramayana-part-one-were-achieved/
 - news | befores & afters | 2026-12-14 | Behind the scenes of Pirate Clark for ‘Backrooms’ | https://beforesandafters.com/2026/12/15/behind-the-scenes-of-pirate-clark-for-backrooms/
+- news | befores & afters | 2026-12-15 | Behind the scenes of ‘Optimus Prime: Awakening’ | https://beforesandafters.com/2026/12/15/behind-the-scenes-of-optimus-prime-awakening/
+- news | befores & afters | 2026-12-15 | How they made that amazing Borg Queen entrance | https://beforesandafters.com/2026/12/15/how-they-made-that-amazing-borg-queen-entrance/

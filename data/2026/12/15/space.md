@@ -1,4 +1,4 @@
-# space — 2026-12-15 (Tokyo) — 13 items
+# space — 2026-12-15 (Tokyo) — 44 items
 # kind | source | published | title | link
 
 - institute | ESA top news | 2026-12-14 | Watch live: MetOp-SG-B1 launch on Ariane 6 | https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6
@@ -14,3 +14,34 @@
 - news | Space.com | 2026-12-14 | Avengers: Doomsday homework guide: 7 essential post-Endgame movies and shows to watch before Doom arrives | https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-homework-guide-7-essential-post-endgame-movies-and-shows-to-watch-before-doom-arrives
 - news | Space.com | 2026-12-14 | SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space Coast launch (video, photos) | https://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-super-heavy-welcomes-different-starship-booster-to-florida-for-1st-space-coast-launch-video-photos
 - news | Space.com | 2026-12-14 | On this day in space! Dec. 14, 1962: NASA's Mariner 2 spacecraft flies by Venus to make the 1st successful interplanetary flyby | https://www.space.com/space-exploration/on-this-day-in-space-december-14-2026
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-15 | TESS Mission Update. I. Science Overview | https://arxiv.org/abs/2612.19254
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-15 | Deep-learning recovery of the projected shapes of transiting objects from light curves | https://arxiv.org/abs/2612.19266
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-15 | Astrometric Reconnaissance of Exoplanetary Systems (ARES). II. Multi-observatory astrometry and characterization of WISE J085510.83$-$071442.5 | https://arxiv.org/abs/2612.19267
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-15 | Unusually Large Strontium-84 Anomalies in Differentiated Spherules as a Possible Signature of Extrasolar Materials | https://arxiv.org/abs/2612.19344
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-15 | A Pyroclastic Origin for Prometheus-Type Plumes on Io | https://arxiv.org/abs/2612.19443
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-15 | Discovery of Two Brown-dwarf Companions around LSPM J1534+1800 and LSPM J2043+0445 from the Subaru/IRD Strategic Program Combined with \textit{Gaia} Astrometry | https://arxiv.org/abs/2612.19800
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-15 | Searching for Vulcanoids: Observational Constraints and Strategies | https://arxiv.org/abs/2612.19809
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-15 | A fast elementary series to compute power-law limb-darkened transiting exoplanet light curves | https://arxiv.org/abs/2612.20264
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-15 | From protoplanetary disks to the elemental diversity of planets -- II. An interplay of formation location, disk composition, and chemical interior-atmosphere equilibration shaping sub-Neptune compositions | https://arxiv.org/abs/2612.20569
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-15 | Gaia Exoplanet Orbits, Demographics, and Evolution Survey (GEODES). II. Nature, Nurture, and the Orbital Eccentricities of Super-Jupiters from DR4 Epoch Astrometry | https://arxiv.org/abs/2612.20585
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-15 | How icy-world seafloor volcanoes take shape over geological time | https://arxiv.org/abs/2612.20594
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-15 | What is Lava World LHS 3844 b's surface made of? | https://arxiv.org/abs/2612.21027
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-15 | Evolution of dust activity and coma properties of comet C/2017 K2 (PANSTARRS) | https://arxiv.org/abs/2612.21040
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-15 | Little evidence that stellar position-velocity clustering affects exoplanet properties or demographics | https://arxiv.org/abs/2612.21199
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-15 | Multiphase tides in a solidifying Hadean Earth rapidly drive the Moon beyond 20 Earth radii | https://arxiv.org/abs/2612.21882
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-15 | Probing pebbles with the first ALMA Band 1 image of the HD 163296 protoplanetary disc | https://arxiv.org/abs/2612.21925
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-15 | Discovery and Gaia DR4 Statistical Validation of TIC 229759104 b (TIC 229759104.01): An Earth-Sized Ultra-Short-Period Planet Orbiting an Isolated M5.5V Dwarf | https://arxiv.org/abs/2612.21965
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-15 | General AMD-stability criterion for multi-planet systems | https://arxiv.org/abs/2612.22319
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-15 | From protoplanetary disks to the elemental diversity of planets I. The imprint of amorphous carbon release on disk compositional evolution | https://arxiv.org/abs/2612.22639
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-15 | A Unified Thermodynamic Criterion for Super-Earth and Mini-Neptune Atmospheric Retention | https://arxiv.org/abs/2612.22729
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-15 | Stellar Obliquities from Giant Planets to Stellar Companions in the Gaia DR4 Gold Sample | https://arxiv.org/abs/2612.22891
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-15 | Ariel: the Star-Planet Connection | https://arxiv.org/abs/2612.19346
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-15 | Lunar Electron-Reflection Barriers Across the Terminator and Their Dayside Dependence on Magnetic-Field Geometry | https://arxiv.org/abs/2612.19562
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-15 | Mars-ENS: a lightweight ensemble model for probabilistic weather and dust forecasts on Mars | https://arxiv.org/abs/2612.20405
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-15 | Multiscale delineation of candidate residual-hill footprints from elevation data in western Kalimantan, Indonesia | https://arxiv.org/abs/2612.20470
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-15 | Tidally driven elliptical instability of the core and basal magma ocean in cylindrical geometry | https://arxiv.org/abs/2612.20765
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-15 | Threshold sampling of the auroral electric field: coherent radar echo detection as a Cox process | https://arxiv.org/abs/2612.21145
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-15 | A Deep, Four-Month Eclipse of an M Dwarf by a Candidate Dusty Disk | https://arxiv.org/abs/2612.21476
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-15 | The inner gas-disc dispersal timescale in Orion | https://arxiv.org/abs/2612.21868
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-15 | Rapid computation of exoplanet transit posteriors by analytic marginalisation of limb darkening and importance sampling | https://arxiv.org/abs/2612.22018
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-15 | Starspots reveal spin-orbit alignment in binaries | https://arxiv.org/abs/2612.22823

@@ -1,4 +1,4 @@
-# film — 2026-12-15 (Tokyo) — 70 items
+# film — 2026-12-15 (Tokyo) — 82 items
 # kind | source | published | title | link
 
 - news | IndieWire | 2026-12-14 | ‘Avengers: Doomsday’ and ‘Dune 3’ Already Sold $100 Million in Advance Tickets at AMC. How Massive Will ‘Dunesday’ Be? | https://www.indiewire.com/news/breaking-news/avengers-doomsday-dune-3-sold-100-million-amc-tickets-1235236163/
@@ -41,6 +41,11 @@
 - news | The Hollywood Reporter | 2026-12-15 | Warner Bros. Warns ‘The Pitt’ Lawsuit Could Chill Hollywood’s Creative Process | https://www.hollywoodreporter.com/business/business-news/warner-bros-warns-the-pitt-lawsuit-could-chill-hollywoods-creative-process-1236776725/
 - news | The Hollywood Reporter | 2026-12-15 | Oscar Predictions via Feinberg Forecast: Scott’s Updated Picks Ahead of Christmas Break | https://www.hollywoodreporter.com/lists/oscar-predictions-2027-feinberg-forecast-ahead-christmas/
 - news | The Hollywood Reporter | 2026-12-15 | Dionne Warwick Is Retiring: “My Feet Are Getting a Little Tired” | https://www.hollywoodreporter.com/music/music-news/dionne-warwick-retiring-1236776717/
+- news | The Hollywood Reporter | 2026-12-15 | Zendaya Reveals the “Ongoing Battle” Between Her and Tom Holland | https://www.hollywoodreporter.com/movies/movie-news/zendaya-ongoing-battle-tom-holland-costumes-1236776872/
+- news | The Hollywood Reporter | 2026-12-15 | ‘Avengers: Doomsday’: First Reactions From the Premiere | https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-first-reactions-1236776874/
+- news | The Hollywood Reporter | 2026-12-15 | ‘Sunshine Girls’ Review: Netflix’s Thoroughly Generic Coming-of-Age Microdrama | https://www.hollywoodreporter.com/tv/tv-reviews/sunshine-girls-review-netflix-1236776613/
+- news | The Hollywood Reporter | 2026-12-15 | Foo Fighters, Weezer Celebrate at KROQ’s 35th Almost Acoustic Christmas | https://www.hollywoodreporter.com/music/music-news/foo-fighters-weezer-sublime-almost-acoustic-christmas-1236777016/
+- news | The Hollywood Reporter | 2026-12-15 | U.K. Wants to “Pioneer AI People Can Trust” and Keep It From “Those Who Would Do Us Harm” | https://www.hollywoodreporter.com/business/business-news/uk-sets-out-ai-plan-for-britain-andy-burnham-1236777029/
 - news | Variety | 2026-12-14 | Tribeca Untold Stories Winner ‘Minnesota Goodbye’ Adds Producer Kavita Gupta’s Cineroost (EXCLUSIVE) | https://variety.com/2026/film/news/tribeca-untold-stories-winner-minnesota-goodbye-cineroost-1236972379/
 - news | Variety | 2026-12-14 | Emmy-Winning, Oscar-Shortlisted Director James A. Castillo Readies Feature Debut (EXCLUSIVE) | https://variety.com/2026/film/global/james-a-castillo-villanueva-apache-films-javi-de-castro-1236973803/
 - news | Variety | 2026-12-14 | MrBeast’s WatchTime Studios Launches Tastebuds Channel as It Builds Original Content Portfolio | https://variety.com/2026/digital/news/mrbeast-tastebuds-watchtime-studios-youtube-portfolio-1236973655/
@@ -71,3 +76,10 @@
 - news | Variety | 2026-12-15 | ‘Avengers: Doomsday’ Premiere Photos: Robert Downey Jr., Chris Evans and More Assemble | https://variety.com/gallery/avengers-doomsday-premiere-photos-robert-downey-jr-chris-evans/
 - news | Variety | 2026-12-15 | Christopher Abbott Says ‘I Haven’t’ Been Asked to Return for ‘Girls’ Reboot, but Lena Dunham and I Text ‘About Other S— All the Time’ | https://variety.com/2026/tv/news/christopher-abbott-girls-reboot-lena-dunham-1236974750/
 - news | Variety | 2026-12-15 | Los Angeles Lakers Local TV Rights May Come Up for Bid as Spectrum SportsNet Prepares to Shut Down | https://variety.com/2026/tv/news/lakers-los-angeles-spectrum-sportsnet-tv-rights-1236974690/
+- news | Variety | 2026-12-15 | Marvel Shares Heartfelt Patrick Stewart Tribute During ‘Avengers: Doomsday’ World Premiere: ‘We Got to Work With Our Hero’ | https://variety.com/2026/film/news/marvel-patrick-stewart-tribute-avengers-doomsday-premiere-1236974223/
+- news | Variety | 2026-12-15 | Chris Evans and Chris Hemsworth Reveal Their Special ‘Avengers: Doomsday’ Privileges on Set | https://variety.com/2026/film/news/chris-evans-chris-hemsworth-avengers-doomsday-set-privileges-1236974896/
+- news | Variety | 2026-12-15 | Jesse Eisenberg Says Julianne Moore Told Him She Was ‘Really Scared’ After Reading ‘The Debut’ Script: ‘I Thought She Was Rejecting Me’ | https://variety.com/2026/film/news/jesse-eisenberg-julianne-moore-scared-the-debut-script-1236974899/
+- news | Variety | 2026-12-15 | ‘Avengers: Doomsday’ First Reactions: Marvel Delivers a ‘Nostalgia-Fueled,’ ‘Action-Packed Spectacle’ as Robert Downey Jr. Returns for a ‘Genuinely Terrifying’ Turn as Doctor Doom | https://variety.com/2026/film/news/avengers-doomsday-first-reactions-robert-downey-jr-1236973793/
+- news | Variety | 2026-12-15 | Shah Rukh Khan Unveils Action Packed Trailer for ‘King’ | https://variety.com/2026/film/news/shah-rukh-khan-king-trailer-1236974926/
+- news | Variety | 2026-12-15 | Tenerife’s Animation Quirino Awards Launch Quirino Industria, Bringing Business and Professional Activities Under One Roof | https://variety.com/2026/film/global/quirino-awards-animation-quirino-industria-tenerife-1236973725/
+- news | Variety | 2026-12-15 | ‘The Hunger Games: Sunrise on the Reaping’ Leads U.K., Ireland Box Office as ‘Avengers: Doomsday’ and ‘Dune: Part Three’ Loom | https://variety.com/2026/film/box-office/uk-ireland-box-office-hunger-games-avengers-doomsday-dune-part-three-1236974956/

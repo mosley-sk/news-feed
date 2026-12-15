@@ -1,4 +1,4 @@
-# japan — 2026-12-15 (Tokyo) — 103 items
+# japan — 2026-12-15 (Tokyo) — 110 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-12-14 | Tankan (Dec.): Comprehensive Data Set | http://www.boj.or.jp/en/statistics/tk/tankan12b.htm
@@ -60,6 +60,10 @@
 - news | Nikkei Asia |  | China's economy falters as consumption and investment weaken | https://asia.nikkei.com/economy/china-s-economy-falters-as-consumption-and-investment-weaken
 - news | Nikkei Asia |  | Intel works with Japan's Toray to solve chip-packaging bottleneck | https://asia.nikkei.com/business/tech/semiconductors/intel-works-with-japan-s-toray-to-solve-chip-packaging-bottleneck
 - news | Nikkei Asia |  | Indonesian tofu and 'pentol' sellers bemoan soaring soybean, cassava prices | https://asia.nikkei.com/economy/inflation/indonesian-tofu-and-pentol-sellers-bemoan-soaring-soybean-cassava-prices
+- news | Nikkei Asia |  | Singapore's Bridge Data Centres enters Japan amid US chip curbs | https://asia.nikkei.com/business/technology/singapore-s-bridge-data-centres-enters-japan-amid-us-chip-curbs
+- news | Nikkei Asia |  | Japan's defense minister admits 'issues' in handling of officer's death | https://asia.nikkei.com/politics/japan-s-defense-minister-admits-issues-in-handling-of-officer-s-death
+- news | Nikkei Asia |  | Why higher rates are not luring Japanese money home | https://asia.nikkei.com/opinion/why-higher-rates-are-not-luring-japanese-money-home
+- news | Nikkei Asia |  | New York luxury hotel The Carlyle to make overseas debut in Tokyo and Dubai | https://asia.nikkei.com/business/travel-leisure/new-york-luxury-hotel-the-carlyle-to-make-overseas-debut-in-tokyo-and-dubai
 - news | The Japan Times | 2026-12-14 | When smart cities turn menacing | https://www.japantimes.co.jp/commentary/2026/12/14/world/smart-cities-turn-menacing/
 - news | The Japan Times | 2026-12-14 | ‘Free shipping’ has claimed its biggest victims | https://www.japantimes.co.jp/commentary/2026/12/14/world/free-shipping-claimed-biggest-victims/
 - news | The Japan Times | 2026-12-14 | ‘Revolving Lanterns’: A wistful record of a rapidly vanishing rural Japan | https://www.japantimes.co.jp/culture/2026/12/14/film/revolving-lanterns/
@@ -104,3 +108,6 @@
 - news | The Japan Times | 2026-12-15 | Xi stands next to Trump in G20 family photo, with Burnham at the back | https://www.japantimes.co.jp/news/2026/12/15/world/politics/xi-trump-g20-photo-burnham/
 - news | The Japan Times | 2026-12-15 | More representatives means less representation in India | https://www.japantimes.co.jp/commentary/2026/12/15/world/india-massive-parliamentary-expansion/
 - news | The Japan Times | 2026-12-15 | North Korea to revise nuclear buildup plans, names Japan as target | https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/north-korea-japan-target-nuclear/
+- news | The Japan Times | 2026-12-15 | Seoul considers new military command amid talks with U.S. on wartime control | https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/politics/south-korea-new-military-command/
+- news | The Japan Times | 2026-12-15 | Japan plans cap on fees claimed by furusato nōzei hometown tax donation websites | https://www.japantimes.co.jp/news/2026/12/15/japan/society/furusato-nzei-websites-fees-cut/
+- news | The Japan Times | 2026-12-15 | Japan revises skilled foreign worker programs to tackle labor shortages | https://www.japantimes.co.jp/news/2026/12/15/japan/skilled-workers-revisions/

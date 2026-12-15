@@ -1,4 +1,4 @@
-# media — 2026-12-15 (Tokyo) — 149 items
+# media — 2026-12-15 (Tokyo) — 173 items
 # kind | source | published | title | link
 
 - news | Adweek | 2026-12-14 | Meta’s Muse Drove 9X More Conversions Than ChatGPT for This Tea Brand | https://www.adweek.com/media/metas-muse-drove-9x-more-conversions-than-chatgpt-for-this-tea-brand/
@@ -39,6 +39,9 @@
 - news | Billboard | 2026-12-15 | Ella Langley’s 2027 Dandelion Tour Sold Out Quickly, But Here’s How You Can Still Buy Tickets Online | https://www.billboard.com/culture/product-recommendations/where-to-buy-ella-langley-2027-dandelion-tour-tickets-1236399635/
 - news | Billboard | 2026-12-15 | Dionne Warwick Announces Retirement From Performing After 66 Years: ‘Over & Out’ | https://www.billboard.com/music/rb-hip-hop/dionne-warwick-retires-performing-statement-1236406648/
 - news | Billboard | 2026-12-15 | Usher & Chris Brown Champion Each Other as Kings of R&B at Final Tour Date: ‘Two Kings, One Stage’ | https://www.billboard.com/music/rb-hip-hop/usher-chris-brown-kings-rb-tour-ends-tampa-bay-concert-1236406465/
+- news | Billboard | 2026-12-15 | ‘The Voice’ Crowns Its Season 30 Winner | https://www.billboard.com/culture/tv-film/the-voice-season-30-winner-1236406765/
+- news | Billboard | 2026-12-15 | DMA’S Named Most-Played Artist on Australia’s Triple J in 2026 | https://www.billboard.com/music/music-news/dmas-triple-j-most-played-artists-2026-1236406772/
+- news | Billboard | 2026-12-15 | Rod Stewart to Headline Star-Studded Ukraine Benefit Concert in Manchester | https://www.billboard.com/music/music-news/rod-stewart-ukraine-benefit-concert-songs-of-freedom-lineup-1236405835/
 - news | Deadline | 2026-12-14 | ‘Capturing Bigfoot’ Film Getting UK Release With Sky | https://deadline.com/2026/12/capturing-bigfoot-film-getting-uk-release-with-sky-1237249390/
 - news | Deadline | 2026-12-14 | San Sebastian Confirms New Executive Team | https://deadline.com/2026/12/san-sebastian-executive-team-2027-1237249397/
 - news | Deadline | 2026-12-14 | AMC Theatres Seeing $100M+ Combined Presales Record For ‘Doomsday’ & ‘Dune 3’ | https://deadline.com/2026/12/doomsday-dune-3-amc-presales-record-box-office-1237249305/
@@ -73,7 +76,16 @@
 - news | Deadline | 2026-12-15 | How ‘Nocturne’ Star & EP Zazie Beetz Took A Deep Dive Into The Psychology Of Sociopaths And Psychopaths | https://deadline.com/2026/12/nocturne-zazie-beetz-stephen-graham-interview-1237249940/
 - news | Deadline | 2026-12-15 | Urgent Care: WBTV Takes ‘The Pitt’ Dispute To California Supreme Court To Halt Crichton Estate Trial Bid | https://deadline.com/2026/12/the-pitt-crichton-lawsuit-latest-1237250039/
 - news | Deadline | 2026-12-15 | L.A. Lakers Face TV Crisis As Charter’s Spectrum SportsNet Halts $200M Annual Rights Payments | https://deadline.com/2026/12/los-angeles-lakers-tv-crisis-charter-spectrum-sportsnet-local-sports-rights-1237250173/
+- news | Deadline | 2026-12-15 | Marvel Pays Tribute To Patrick Stewart Ahead Of ‘Avengers: Doomsday’ Movie Release | https://deadline.com/2026/12/marvel-tribute-patrick-stewart-avengers-doomsday-movie-release-1237250439/
+- news | Deadline | 2026-12-15 | Nick Gehlfuss Talks Bill’s Dark Turn On ‘CIA’; Remembers ‘Chicago Med’ Co-Star Marlyne Barrett | https://deadline.com/2026/12/nick-gehlfuss-cia-season-2-chicago-med-marlyne-barrett-1237250375/
+- news | Deadline | 2026-12-15 | ‘Adolescence’ Creator Jack Thorne Issues Rallying Cry For BBC Amid Funding Chaos: “The Best Intervention In The History Of Television” | https://deadline.com/2026/12/adolescence-jack-thorne-champions-bbc-funding-chaos-1237249766/
+- news | Deadline | 2026-12-15 | Paradise City Boards Norwegian Christmas Comedy ‘Small Talk’ Starring Inga Ibsdotter Lilleas | https://deadline.com/2026/12/paradise-city-christmas-small-talk-inga-ibsdotter-lilleas-1237250475/
 - news | Digiday | 2026-12-14 | The case for independent buying as more ad platforms control media and measurement | https://digiday.com/sponsored/the-case-for-independent-buying-as-more-ad-platforms-control-media-and-measurement/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-15 | Programmatic’s supply chain falls short of buyers’ demands as agencies seek to tighten control | https://digiday.com/media-buying/programmatics-supply-chain-falls-short-of-buyers-demands-as-agencies-seek-to-tighten-control/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-15 | Dow Jones tests ChatGPT ads to reach new audiences | https://digiday.com/media/dow-jones-tests-chatgpt-ads-to-reach-new-audiences/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-15 | People Inc. is turning its publisher authority into an AI visibility business | https://digiday.com/media/people-inc-is-turning-its-publisher-authority-into-an-ai-visibility-business/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-15 | Ad Tech Briefing: Ad tech consolidation in 2027 is shaping up to be a buyer’s market | https://digiday.com/media/ad-tech-briefing-ad-tech-consolidation-in-2027-is-shaping-up-to-be-a-buyers-market/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-15 | Why Zoom is betting creator partnerships can lift its standing in AI search | https://digiday.com/podcasts/why-zoom-is-betting-creator-partnerships-can-lift-its-standing-in-ai-search/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
 - news | Music Ally | 2026-12-14 | Yourope and FEAT publish guide to help promoters fight ticket touts | https://musically.com/2026/12/14/yourope-and-feat-publish-guide-to-help-promoters-fight-ticket-touts/
 - news | Music Ally | 2026-12-14 | Study suggests Americans regret social media more than music | https://musically.com/2026/12/14/study-suggests-americans-regret-social-media-more-than-music/
 - news | Music Ally | 2026-12-14 | Traxure alerts artists when releases go missing from streaming | https://musically.com/2026/12/14/traxure-alerts-artists-when-releases-go-missing-from-streaming/
@@ -83,6 +95,7 @@
 - news | Music Ally | 2026-12-14 | Judge clears way for Washington D.C. ticket-resale cap in January | https://musically.com/2026/12/14/judge-clears-way-for-washington-d-c-ticket-resale-cap-in-january/
 - news | Music Ally | 2026-12-14 | ElevenLabs releases ‘Impact Album’ of AI-restored artist voices | https://musically.com/2026/12/14/elevenlabs-releases-impact-album-of-ai-restored-artist-voices/
 - news | Music Ally | 2026-12-14 | Behind The Campaign: Wade Forster | https://musically.com/2026/12/14/behind-the-campaign-wade-forster/
+- news | Music Ally | 2026-12-15 | Supernatural picks Tuned Global to power relaunched VR workouts | https://musically.com/2026/12/15/supernatural-picks-tuned-global-to-power-relaunched-vr-workouts/
 - news | Nieman Lab | 2026-12-14 | Media and tech will face major policy changes | https://www.niemanlab.org/2026/12/media-and-tech-will-face-major-policy-changes/
 - news | Nieman Lab | 2026-12-14 | Newsrooms tighten their belts | https://www.niemanlab.org/2026/12/newsrooms-tighten-their-belts/
 - news | Nieman Lab | 2026-12-14 | Journalists find their people | https://www.niemanlab.org/2026/12/journalists-find-their-people/
@@ -114,6 +127,11 @@
 - news | Nieman Lab | 2026-12-14 | Those in power will say journalists are a threat to security. The opposite is true | https://www.niemanlab.org/2026/12/those-in-power-will-say-journalists-are-a-threat-to-security-the-opposite-is-true/
 - news | Nieman Lab | 2026-12-14 | The fractional news leader is coming | https://www.niemanlab.org/2026/12/the-fractional-news-leader-is-coming/
 - news | Podnews | 2026-12-14 | Ad growth to slow in 2027, says new WARC forecast | https://podnews.net/update/ad-growth-2027-slowing
+- news | Social Media Today | 2026-12-14 | LinkedIn shares insights into B2B content marketing | https://www.socialmediatoday.com/news/linkedin-shares-insights-into-b2b-content-marketing/877292/
+- news | Social Media Today | 2026-12-14 | Pinterest highlights Q5 ad opportunities | https://www.socialmediatoday.com/news/pinterest-highlights-q5-ad-opportunities/877318/
+- news | Social Media Today | 2026-12-14 | TikTok expands its partnership with Disney | https://www.socialmediatoday.com/news/tiktok-expands-its-partnership-with-disney/877319/
+- news | Social Media Today | 2026-12-14 | Threads adds folders for saved posts | https://www.socialmediatoday.com/news/threads-adds-folders-for-saved-posts/877320/
+- news | Social Media Today | 2026-12-14 | More users are posting personal updates on LinkedIn | https://www.socialmediatoday.com/news/more-users-are-posting-personal-updates-on-linkedin/877321/
 - news | The Ankler | 2026-12-14 | Exclusive: Two Top UMG Women Out Amid Music’s Female Brain Drain | https://theankler.com/exclusive-two-top-umg-women-out-amid-musics-female-brain-drain/
 - news | The Ankler | 2026-12-14 | 🎧 Zoe Saldaña & Nicole Kidman on the Brutality and Humanity of ‘Lioness’ | https://theankler.com/zoe-saldana-nicole-kidman-lioness-video-interview/
 - news | The Ankler | 2026-12-14 | Exclusive: A Range Alum’s New Studio Bets on the Next ‘Backrooms’ | https://theankler.com/sidewalk-kai-gayoso-creator-filmmaker-studio/
@@ -146,7 +164,13 @@
 - news | TheWrap | 2026-12-15 | Warner Bros. TV Asks California Supreme Court to Halt ‘The Pitt’ Lawsuit Going to Trial | https://www.thewrap.com/industry-news/public-policy-legal/warner-bros-tv-petition-the-pitt-trial-court-order/
 - news | TheWrap | 2026-12-15 | Zendaya Says She’s ‘Earned’ a Bit More Openness While Navigating Fame: ‘Spent So Much of My Life Guarded’ | https://www.thewrap.com/culture-lifestyle/culture/zendaya-openness-while-navigating-fame-dune-part-three/
 - news | TheWrap | 2026-12-15 | ‘Avengers: Doomsday’ Premiere: James Marsden, Letitia Wright and Simu Liu Hit the Green Carpet | https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-premiere-photos-red-carpet/
+- news | TheWrap | 2026-12-15 | How to Avoid ‘Avengers: Doomsday’ Spoilers Online | https://www.thewrap.com/creative-content/movies/avengers-doomsday-spoilers-how-to-avoid/
+- news | TheWrap | 2026-12-15 | ‘The Voice’ Season 30 Winner Revealed | https://www.thewrap.com/creative-content/tv-shows/the-voice-winner-season-30/
+- news | TheWrap | 2026-12-15 | Marvel Posts Tribute to Patrick Stewart: ‘With Love and Gratitude, Your Students’ | https://www.thewrap.com/creative-content/movies/marvel-posts-tribute-to-patrick-stewart-with-love-and-gratitude-your-students/
+- news | TheWrap | 2026-12-15 | Kimmel Suggests ‘Marital Tension’ Between Trump and First Lady: ‘That Woman Has Had Enough’ | https://www.thewrap.com/creative-content/tv-shows/kimmel-marital-tension-between-donald-trump-first-lady-melania-trump/
+- news | TheWrap | 2026-12-15 | ‘Avengers: Doomsday’ First Reactions Praise Downey Jr. as New Marvel Movie Takes ‘Big Swings’ | https://www.thewrap.com/creative-content/movies/avengers-doomsday-first-reactions/
 - news | Tubefilter | 2026-12-14 | Top 50 Most Viewed YouTube Channels Worldwide • Week Of 12/13/2026 | https://www.tubefilter.com/2026/12/14/top-50-most-viewed-youtube-channels-worldwide-week-of-12-13-2026/
 - news | Tubefilter | 2026-12-14 | Top 50 Most Subscribed YouTube Channels Worldwide • Week Of 12/13/2026 | https://www.tubefilter.com/2026/12/14/top-50-most-subscribed-youtube-channels-worldwide-week-of-12-13-2026/
 - news | Tubefilter | 2026-12-15 | The owner of Politico and Business Insider is incubating creator talent alongside its editorial brands | https://www.tubefilter.com/2026/12/14/axel-springer-creators-politico-business-insider-morning-brew/
 - news | Tubefilter | 2026-12-15 | Meta allegedly planned to cut up millions of books for AI training | https://www.tubefilter.com/2026/12/14/meta-project-vellum-books-for-ai-training/
+- news | Tubefilter | 2026-12-15 | We are all living in the MrBeast multiverse | https://www.tubefilter.com/2026/12/14/mrbeast-watchtime-studios-tastebuds-cooking-vertical/

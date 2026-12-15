@@ -1,4 +1,4 @@
-# tech — 2026-12-15 (Tokyo) — 165 items
+# tech — 2026-12-15 (Tokyo) — 230 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-14 | Goodbye Marathon, the Most Beautiful and Tragic Game I Ever Played | https://www.404media.co/goodbye-marathon-the-most-beautiful-and-tragic-game-i-ever-played-symbiosis-update/
@@ -42,6 +42,7 @@
 - news | IEEE Spectrum | 2026-12-14 | IEEE TryEngineering At 20 Continues to Inspire Future Engineers | https://spectrum.ieee.org/tryengineering-at-20
 - news | MIT Technology Review | 2026-12-14 | The Download: AI clones of doctors and not-quite-breakthroughs | https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/
 - news | MIT Technology Review | 2026-12-14 | The AI clone economy | https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/
+- news | MIT Technology Review | 2026-12-15 | AI taught robots to think. Now they need to learn to move. | https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/
 - blog | OpenAI news | 2026-12-14 | At CodeRabbit, a designer turns ideas into software with Codex | https://openai.com/business/customer-stories/coderabbit-design-production-codex
 - blog | OpenAI news | 2026-12-14 | How teams across MIXI build software with Codex | https://openai.com/business/customer-stories/mixi-codex
 - blog | OpenAI news | 2026-12-14 | Ollive AI keeps agents in check with the Decisions API and Codex | https://openai.com/business/customer-stories/ollive-ai-decisions-api
@@ -111,6 +112,8 @@
 - news | Techmeme | 2026-12-15 | Sources: Nvidia tells Chinese customers it is halting shipments of L20, RTX Pro 5000, RTX Pro 5500, and RTX Pro 6000D, four chips compliant with US export rules (Reuters) | https://www.techmeme.com/261215/p5#a261215p5
 - news | Techmeme | 2026-12-15 | OpenAI pledges to help Australia fight cyberattacks, offering its most advanced security models, and reviewing hackers' use of models from OpenAI and other labs (Gabrielle Ng/Bloomberg) | https://www.techmeme.com/261215/p6#a261215p6
 - news | Techmeme | 2026-12-15 | OpenAI taps Chinese ad agencies like BlueMedia, Meetsocial, and Tec-Do, which place ads for Chinese companies abroad, to boost revenue ahead of its 2027 IPO (Newley Purnell/Bloomberg) | https://www.techmeme.com/261215/p7#a261215p7
+- news | Techmeme | 2026-12-15 | Roblox begins testing skippable pre-roll video ads for a small percentage of its mobile users on some free-to-play games, offering creators a 70% revenue share (Alexander Lee/GamesBeat) | https://www.techmeme.com/261215/p8#a261215p8
+- news | Techmeme | 2026-12-15 | A comparison of Meta's Muse Ember 1.1 and Claude Haiku 5.5: Ember is not smarter than Haiku, but greater patience makes it more thorough at 20% of the cost (Jessica Wachtel/The New Stack) | https://www.techmeme.com/261215/p9#a261215p9
 - news | The Register | 2026-12-13 | Microsoft's latest outage is mostly over | https://www.theregister.com/off-prem/2026/12/13/microsofts-latest-outage-is-mostly-over/5316267
 - news | The Register | 2026-12-14 | Remember Gumtree? Time to change that password | https://www.theregister.com/security/2026/12/14/remember-gumtree-time-to-change-that-password/5316351
 - news | The Register | 2026-12-14 | UK nuclear fusion agency pulls plug on Microsoft services after cyberattack | https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366
@@ -131,6 +134,8 @@
 - news | The Register | 2026-12-14 | AFRINIC exits receivership as court finds election results stand | https://www.theregister.com/legal/2026/12/14/afrinic-exits-receivership-as-court-finds-election-results-stand/5316562
 - news | The Register | 2026-12-15 | Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops | https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574
 - news | The Register | 2026-12-15 | Cloudflare says the world doesn’t have enough CPUs to run agents, so it wants to use yours | https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603
+- news | The Register | 2026-12-15 | Red Hat’s latest VM migration kit targets Microsoft's Hyper-V | https://www.theregister.com/virtualization/2026/12/15/red-hats-latest-vm-migration-kit-targets-microsofts-hyper-v/5316610
+- news | The Register | 2026-12-15 | AJ Bell admits intruder accessed customer account information | https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432
 - news | The Verge | 2026-12-14 | Stack Overflow’s boss insists it isn’t dying | https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex
 - news | The Verge | 2026-12-14 | First Love is the most charming synth I’ve played in a long time | https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on
 - news | The Verge | 2026-12-14 | Publishers say Meta planned book-scanning operation to train AI on millions of titles | https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning
@@ -166,3 +171,63 @@
 - news | Wired | 2026-12-15 | LegalZoom Promo Code: Exclusive 10% Off LLC Formations | https://www.wired.com/story/legalzoom-promo-code/
 - news | Wired | 2026-12-15 | Design Within Reach Promo Codes: 30% Off | December 2026 | https://www.wired.com/story/design-within-reach-promo-code/
 - news | Wired | 2026-12-15 | 20% Off Samsung Promo Code | December 2026 | https://www.wired.com/story/samsung-promo-codes/
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Human-Robot Collaboration Performance and Failure Taxonomy in Generative Visuomotor Models | https://arxiv.org/abs/2612.19197
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Online RL Must Earn Control of the Robot | https://arxiv.org/abs/2612.19296
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy | https://arxiv.org/abs/2612.19314
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Action-Free Spatial Supervision Boosts Hand-Eye Generalization | https://arxiv.org/abs/2612.19323
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Toward Observability in Physical AI: Offline Diagnostics for Imitation-Learning Policies in Robotics | https://arxiv.org/abs/2612.19325
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | 3D Value Maps from Human Demonstrations for Learning Scene-Aware Humanoid Locomotion | https://arxiv.org/abs/2612.19342
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | MTC 2.0: An Immersive Data Collection System for Humanoid Tasks in Cluttered Spaces | https://arxiv.org/abs/2612.19352
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Weight-Space Programming for Autonomous Driving: From Benchmarks to a Real Car | https://arxiv.org/abs/2612.19363
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | A Diffusion Method for Nonmonotone General-Sum Games with Population Convergence Analysis | https://arxiv.org/abs/2612.19386
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Floating-Base Distillation: Accelerating RL Skill Training over Humanoid Whole-Body Controllers | https://arxiv.org/abs/2612.19425
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Real-Time Volumetric Prediction of Intrinsic Tissue Deformation in 4D Optical Coherence Tomography for Robot Motion Planning | https://arxiv.org/abs/2612.19458
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Navigate By Abstraction: Learning Accurate Quadruped Navigation on Rough Terrain | https://arxiv.org/abs/2612.19473
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Bri4Dge: Bridging Agent Reasoning with World Model Prediction through 4D Point Steering | https://arxiv.org/abs/2612.19475
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Evaluating the Realism, Utility, Diversity and Coherence of Synthetic Inertial Driving Data from CARLA and SUMO | https://arxiv.org/abs/2612.19481
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | ChassisHarness: Physics-Aware Safe Coordination of Autonomous Driving and Intelligent Chassis | https://arxiv.org/abs/2612.19520
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands | https://arxiv.org/abs/2612.19531
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Learning Lagrangians as Transferable Material Primitives for Manipulating Flexible Objects | https://arxiv.org/abs/2612.19535
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | DemoEvo: Agentic Evolution beyond a Single Human Demonstration toward Deployable Robot Skills | https://arxiv.org/abs/2612.19550
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Multi-agent Quadruped Cooperation: How Contact Choice and Team Size Affect Delivery | https://arxiv.org/abs/2612.19599
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Learning Where to Look: Privileged Observation-Goal Distillation for Active VLA Manipulation | https://arxiv.org/abs/2612.19612
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | SHAPE: Scaling Collaborative Planning in LLM-Powered Heterogeneous Multi-Robot Systems | https://arxiv.org/abs/2612.19615
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | BENI Parkour: Depth-Based Obstacle Crossing for a Wheel-Legged Robot | https://arxiv.org/abs/2612.19655
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Beyond Temporal Compression: Accelerating Visuomotor Policy Execution through Multi-Timescale Coordination | https://arxiv.org/abs/2612.19693
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | EASE: Guiding Vision-Language-Action Model Quantization with Execution-Aware Sensitivity | https://arxiv.org/abs/2612.19715
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | KeyTree: Efficient RL Post-Training for Interactive Robot World Models with Adaptive Prefix Trees | https://arxiv.org/abs/2612.19717
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Tactile sensors on Fin-Ray fingers for high-speed, high-accuracy robotic assembly | https://arxiv.org/abs/2612.19742
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | LRTI: Latent Real-Time Iteration for Per-Step Feedback in World-Model Planning | https://arxiv.org/abs/2612.19749
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Future-Action-Aware Grasp Intent Reasoning for Multi-Step Service Robot Manipulation | https://arxiv.org/abs/2612.19756
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Knowledge Evolution and Multi-aspect Cognitive Integration for Autonomous Robots in Complex Environments | https://arxiv.org/abs/2612.19774
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Reshaping Action Flow: Behavior Correction for Flow-Matching Vision-Language-Action Policies | https://arxiv.org/abs/2612.19798
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Sys0.5: Decoupling Action Generation from Physical Execution for Dexterous Manipulation | https://arxiv.org/abs/2612.19876
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Ego-MINT: Learning Generalist Manipulation Policies from Ego-Centric Human and Robot Data | https://arxiv.org/abs/2612.19892
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Vec-DESPOT: Vectorized Belief-Tree Search on CPUs for Online POMDP Planning | https://arxiv.org/abs/2612.19910
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | DCTM-RRT: Distributed and Communication-Aware Temporal Memory-Based RRT Exploration for Multi-AGV in Unknown Environments | https://arxiv.org/abs/2612.20025
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | MonoS6VO: Efficient Mamba-Based Monocular Visual Odometry for Forest Environments | https://arxiv.org/abs/2612.20047
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | ReMemGeo: Recurrent Memory of Geometry for UAV Navigation | https://arxiv.org/abs/2612.20068
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Self-Shot In-Context Learning for Robot-Use Agents | https://arxiv.org/abs/2612.20074
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Understanding Active Perception in MLLM-Based Robot Policies | https://arxiv.org/abs/2612.20083
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | IndoorUAV-v2: Benchmarking Indoor Vision-Language UAV Navigation at Larger Scale and Higher Fidelity | https://arxiv.org/abs/2612.20084
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Cone-LIO: Cone Casting for Dynamic Point Removal in LiDAR-Inertial Odometry in Urban Environments | https://arxiv.org/abs/2612.20116
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | ORTHOBASE: Learning Base-Pose Sequences for Multi-Object Mobile Manipulation from Top-Down Orthographic Scene Projections | https://arxiv.org/abs/2612.20144
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Planning Far by Imagining Near: Long-Horizon Control with Short-Horizon World Models | https://arxiv.org/abs/2612.20149
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | TrickDog: Learning Quadrupedal Skateboarding Tricks via Interaction-Gated Reference Progress | https://arxiv.org/abs/2612.20170
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Intent-Driven Shared Autonomy Enables In-Hand Manipulation in Dexterous Teleoperation | https://arxiv.org/abs/2612.20185
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | AlignTac: Learning Precise Contact Geometry and Pose from Sparse Labels | https://arxiv.org/abs/2612.20198
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | PHABS: A Handheld Haptic Device for Force-Annotated Bimanual Teleoperation Data | https://arxiv.org/abs/2612.20216
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Deletion Tuning for JEPA World Models: Subtractive Adaptation for Robot Control | https://arxiv.org/abs/2612.20225
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Collaborative Pushing with Car-Like Robots via Contact Multimodality | https://arxiv.org/abs/2612.20315
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Optical Coherence Tomography Guided Hierarchical Global-to-Local Data-driven Tissue Deformation Framework for Robotic Palpation Planning | https://arxiv.org/abs/2612.20335
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Physics-Informed Identifiability Bounds for the Depth-Stiffness Confound in Robotic Palpation | https://arxiv.org/abs/2612.20345
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | REACH: Trust-Weighted Sensor Fusion through Reachability Estimation for Robust Robot Policy Learning | https://arxiv.org/abs/2612.20363
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | MemoryDP: Memory-Augmented Causal Diffusion Policy for State-Ambiguous Manipulation | https://arxiv.org/abs/2612.20459
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Actively Detachable Surgical Tool Modules for the Surgenoid: Toward Skin-Surgery Tasks with General-Purpose Robots | https://arxiv.org/abs/2612.20467
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | VLAlign: Bridging Navigation and Manipulation through a Learned Alignment Model | https://arxiv.org/abs/2612.20474
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Standards-Guided Agentic AI for Work-Zone Inspection Using Connected Vehicle Data | https://arxiv.org/abs/2612.20481
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Nav-RUA: A Robot-Use Agent for Generalized Navigation Tasks | https://arxiv.org/abs/2612.20497
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Stage-Wise Deterministic Inference for Vision-Language-Action Models | https://arxiv.org/abs/2612.20552
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Coupled Dynamic Modeling and Robust Swing-Twist Suppression of 8-DOF Multi-Cable Offshore Cranes with an Eccentric Distributed-Mass Beam | https://arxiv.org/abs/2612.20588
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | SeeBFM: Behavior Foundation Model That Sees | https://arxiv.org/abs/2612.20633
+- preprint | arXiv cs.RO (robotics) | 2026-12-15 | Unified, fast, and complete algebraic inverse kinematics for 6R manipulators | https://arxiv.org/abs/2612.20644

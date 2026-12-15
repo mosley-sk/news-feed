@@ -1,8 +1,10 @@
-# rights — 2026-12-15 (Tokyo) — 17 items
+# rights — 2026-12-15 (Tokyo) — 20 items
 # kind | source | published | title | link
 
 - blog | ACLU | 2026-12-14 | What Happens to the Thousands of Children Immigration Enforcement Has Taken Into Detention? | https://www.aclu.org/news/immigrants-rights/what-happens-to-the-thousands-of-children-immigration-enforcement-has-taken-into-detention
 - blog | ARTICLE 19 | 2026-12-11 | UN: Vote ‘yes’ for resolution on the situation of human rights in Iran | https://www.article19.org/resources/un-vote-yes-for-resolution-on-the-situation-of-human-rights-in-iran/
+- blog | Access Now | 2026-12-15 | Frontiers of privacy: defending digital rights in the age of advanced AI | https://www.accessnow.org/publication/frontiers-of-privacy-part-1/
+- blog | Access Now | 2026-12-15 | Frontiers of privacy: unpacking the puzzle of AI and privacy | https://www.accessnow.org/frontiers-of-privacy-unpacking-ai-and-privacy/?pk_campaign=feed&pk_kwd=frontiers-of-privacy-unpacking-ai-and-privacy
 - institute | Citizen Lab | 2026-12-14 | John Scott-Railton Testifies Before the European Parliament | https://citizenlab.ca/john-scott-railton-testifies-before-the-european-parliament/
 - news | Committee to Protect Journalists | 2026-12-14 | Right-wing Israeli protesters assault, kick journalists as new government voted in | https://cpj.org/2026/12/right-wing-israeli-protesters-assault-kick-journalists-as-new-government-voted-in/
 - news | Committee to Protect Journalists | 2026-12-14 | CPJ, partners urge EU to act over proposed media investigation in Albania | https://cpj.org/2026/12/cpj-partners-urge-eu-to-act-over-proposed-media-investigation-in-albania/
@@ -18,3 +20,4 @@
 - blog | Schneier on Security | 2026-12-14 | AI Solves J.O. Mauborgone’s 1915 Cipher | https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html
 - blog | Schneier on Security | 2026-12-14 | Upcoming Speaking Engagements | https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html
 - news | netzpolitik.org (German) | 2026-12-14 | Verwaltungsgericht Berlin: Polizei darf nicht anlasslos Menschen mit Demo-Schildern fotografieren | https://netzpolitik.org/2026/verwaltungsgericht-berlin-polizei-gesteht-dass-abfotografieren-aller-demo-plakate-rechtswidrig-war/
+- news | netzpolitik.org (German) | 2026-12-15 | UN-Klimakonferenz: KI soll Teil der Klimalösung werden | https://netzpolitik.org/2026/un-klimakonferenz-ki-soll-teil-der-klimaloesung-werden/

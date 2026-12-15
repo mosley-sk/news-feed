@@ -1,0 +1,41 @@
+# audio — 2026-12-15 (Tokyo) — 38 items
+# kind | source | published | title | link
+
+- preprint | arXiv cs.SD (sound) | 2026-12-15 | One Detector Can Catch Them All: Unified On-device AI Audio Detection | https://arxiv.org/abs/2612.19189
+- preprint | arXiv cs.SD (sound) | 2026-12-15 | MovingListenerBench: Spatial Audio Reasoning When the Source, the Listener, or Both Move | https://arxiv.org/abs/2612.19604
+- preprint | arXiv cs.SD (sound) | 2026-12-15 | Learning Spectrally Expressive Music Representations through Frequency-Dependent and Structure-Preserving Spectrogram Modeling | https://arxiv.org/abs/2612.20515
+- preprint | arXiv cs.SD (sound) | 2026-12-15 | LISTEN: A General Listwise Speech Reward Model with Test-Time Position Debiasing | https://arxiv.org/abs/2612.20609
+- preprint | arXiv cs.SD (sound) | 2026-12-15 | ReplayBench: Can Audio Large Language Models Detect Speech Deepfakes and Replay Attacks? | https://arxiv.org/abs/2612.20888
+- preprint | arXiv cs.SD (sound) | 2026-12-15 | EchoSeal: Robust Message-Conditioned Generative Speech Watermarking across Frozen Neural Vocoders | https://arxiv.org/abs/2612.21367
+- preprint | arXiv cs.SD (sound) | 2026-12-15 | Staged vocal development under social co-adaptation in marmosets and humans | https://arxiv.org/abs/2612.21430
+- preprint | arXiv cs.SD (sound) | 2026-12-15 | Fish Audio Realtime1-Mini Technical Report | https://arxiv.org/abs/2612.21664
+- preprint | arXiv cs.SD (sound) | 2026-12-15 | BED: Boundary and Expansion Driven Framework for Accelerating Speech Generation | https://arxiv.org/abs/2612.21896
+- preprint | arXiv cs.SD (sound) | 2026-12-15 | Fish Audio Automatic Turn Detection Technical Report | https://arxiv.org/abs/2612.21921
+- preprint | arXiv cs.SD (sound) | 2026-12-15 | SpaceSlot: Source-Aware Perception and Language Reasoning for Dynamic Binaural Scenes | https://arxiv.org/abs/2612.22501
+- preprint | arXiv cs.SD (sound) | 2026-12-15 | Cinematic Source Separation with Dialogue-Driven Sidechain Ducking | https://arxiv.org/abs/2612.22588
+- preprint | arXiv cs.SD (sound) | 2026-12-15 | BAMU: Bitstream-Aware Marginal-Utility Allocation for Frozen Pretrained Neural Speech Codecs | https://arxiv.org/abs/2608.08432
+- preprint | arXiv cs.SD (sound) | 2026-12-15 | How much ground truth does a zero-cost proxy need? A benchmark and specialization study for speech architectures | https://arxiv.org/abs/2612.19202
+- preprint | arXiv cs.SD (sound) | 2026-12-15 | cohere-transcribe-2.0: Robust speech recognition with timestamps | https://arxiv.org/abs/2612.19230
+- preprint | arXiv cs.SD (sound) | 2026-12-15 | Modeling the Dynamic Response of a Local Auditory-Nerve Population to Cochlear-Implant Pulse Trains: From a Heterogeneous Stochastic Model to Differentiable Personalized Encoding | https://arxiv.org/abs/2612.20044
+- preprint | arXiv cs.SD (sound) | 2026-12-15 | Embedding Propagation Physics in Neural Operators for Multi-Source Sound Localization Across Microphone Arrays | https://arxiv.org/abs/2612.20261
+- preprint | arXiv cs.SD (sound) | 2026-12-15 | Corpus Laundering and the Limits of Post-Infringement Copyright Control | https://arxiv.org/abs/2612.20587
+- preprint | arXiv cs.SD (sound) | 2026-12-15 | Where Pashto ASR errors come from: read versus unscripted speech, variety, orthography and script | https://arxiv.org/abs/2612.20675
+- preprint | arXiv cs.SD (sound) | 2026-12-15 | Audio Event Retrieval using Latent Sparse Terms | https://arxiv.org/abs/2612.20996
+- preprint | arXiv cs.SD (sound) | 2026-12-15 | MELP: Multi-encoder fusion with linear projections for cross-lingual and gender-constrained face-voice association | https://arxiv.org/abs/2612.21048
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-15 | RepMAP: Representation-Space MAP Training for ASR-Oriented Speech Enhancement | https://arxiv.org/abs/2612.20486
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-15 | Better Data Is the Key to Winning the Real-TSE Challenge | https://arxiv.org/abs/2612.20747
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-15 | Hojo-TTS-Light V2 Technical Report | https://arxiv.org/abs/2612.20795
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-15 | Cited, but Not Heard: Counterfactual Self-Explanations for Interpretable Spoken Language Assessment | https://arxiv.org/abs/2612.20992
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-15 | Think Acoustically, Speak Expressively: Zero-Resource Agent-Driven Synthesis for Controllable Speech Dialogue | https://arxiv.org/abs/2612.21454
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-15 | Budgeting Differential Privacy Across Disentangled Speech Components | https://arxiv.org/abs/2612.21634
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-15 | AFTER: Intrinsic Alignment Feedback for Robust and Alignment-Aware Text-to-Speech | https://arxiv.org/abs/2612.21839
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-15 | Comparative Study and Analysis of Language-Queried Audio Source Separation Methods and Metrics | https://arxiv.org/abs/2612.22063
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-15 | Distance-Selective Auditory Augmentation on Wireless Hearables | https://arxiv.org/abs/2612.22680
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-15 | Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models | https://arxiv.org/abs/2612.22854
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-15 | HOJO-ASR Technical Report | https://arxiv.org/abs/2612.19049
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-15 | Future-Context Requirements for Streaming Accent Conversion: A Controlled Study Using Causal Phone Translation | https://arxiv.org/abs/2612.19050
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-15 | Bringing Wireless Lookahead to Open-Ear Active Noise Control | https://arxiv.org/abs/2612.20022
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-15 | Irodori-TTS v5 Technical Report | https://arxiv.org/abs/2612.20156
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-15 | Efficient Layer Selection and Downstream Architecture Comparison for Frozen SSL-Based Cross-Corpus Speech Emotion Recognition | https://arxiv.org/abs/2612.22057
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-15 | Pianoid: 3D Pianist Body Motion Generation from MIDI | https://arxiv.org/abs/2612.22597
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-15 | Open-Ear Active Noise Cancellation on Wireless Smart Glasses | https://arxiv.org/abs/2612.22696

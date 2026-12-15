@@ -1,4 +1,4 @@
-# health — 2026-12-15 (Tokyo) — 101 items
+# health — 2026-12-15 (Tokyo) — 107 items
 # kind | source | published | title | link
 
 - news | Medical Xpress | 2026-12-14 | Scientists develop toolkit to transform research on women's aging | https://medicalxpress.com/news/2026-12-scientists-toolkit-women-aging.html
@@ -80,6 +80,11 @@
 - news | Medical Xpress | 2026-12-15 | New vaccine boosts CAR T cells in lymphoma patients, study finds | https://medicalxpress.com/news/2026-12-vaccine-boosts-car-cells-lymphoma.html
 - news | Medical Xpress | 2026-12-15 | Five ways to navigate grief at Christmas, according to a memory scientist | https://medicalxpress.com/news/2026-12-ways-grief-christmas-memory-scientist.html
 - news | Medical Xpress | 2026-12-15 | Q&A: What mRNA cancer vaccines mean for the future of cancer treatment | https://medicalxpress.com/news/2026-12-qa-mrna-cancer-vaccines-future.html
+- news | Medical Xpress | 2026-12-15 | Anorexia nervosa appears to result in long-term bone deficits | https://medicalxpress.com/news/2026-12-anorexia-nervosa-result-term-bone.html
+- news | Medical Xpress | 2026-12-15 | Child care settings offer potential new pathway for earlier autism detection and support | https://medicalxpress.com/news/2026-12-child-potential-pathway-earlier-autism.html
+- news | Medical Xpress | 2026-12-15 | Measles cases in Kosovo hit record high as officials blame misinformation for vaccine hesitancy | https://medicalxpress.com/news/2026-12-measles-cases-kosovo-high-blame.html
+- news | Medical Xpress | 2026-12-15 | Rabies outbreak in French Guiana highlights barriers to care in remote mining camps | https://medicalxpress.com/news/2026-12-rabies-outbreak-french-guiana-highlights.html
+- news | Medical Xpress | 2026-12-15 | New data continue to show excessive smartphone use among teens and a link to poorer sleep | https://medicalxpress.com/news/2026-12-excessive-smartphone-teens-link-poorer.html
 - journal | Nature Medicine | 2026-12-15 | Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial | https://www.nature.com/articles/s41591-026-04802-y
 - journal | Nature Medicine | 2026-12-15 | Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of the phase 3 CLIMB THAL-111 trial | https://www.nature.com/articles/s41591-026-04801-z
 - news | STAT News | 2026-12-14 | STAT+: From two investors, a look at the future of medical data | https://www.statnews.com/2026/12/14/highlander-health-amy-abernethy-invest-clinical-trials-medical-data/?utm_campaign=rss
@@ -101,4 +106,5 @@
 - news | ScienceDaily top health | 2026-12-14 | 5 things Stanford scientists say you’re getting wrong about protein | https://www.sciencedaily.com/releases/2026/12/261214013840.htm
 - news | ScienceDaily top health | 2026-12-14 | The secret to deeper, more restorative sleep may begin long before bedtime | https://www.sciencedaily.com/releases/2026/12/261211205623.htm
 - news | ScienceDaily top health | 2026-12-14 | Common diabetes drug fights heart-damaging inflammation in just two weeks | https://www.sciencedaily.com/releases/2026/12/261214013832.htm
+- news | ScienceDaily top health | 2026-12-15 | Experimental cancer drug could strengthen bones and fight weight gain after menopause | https://www.sciencedaily.com/releases/2026/12/261211205658.htm
 - preprint | medRxiv (all) | 2026-12-14 | Surgical site infection (SSI) after laparotomy: Lessons from a pre and post intervention audit, Experience from a single surgical unit. | https://www.medrxiv.org/content/10.64898/2026.12.12.26370296v1?rss=1

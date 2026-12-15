@@ -1,4 +1,4 @@
-# markets — 2026-12-15 (Tokyo) — 84 items
+# markets — 2026-12-15 (Tokyo) — 87 items
 # kind | source | published | title | link
 
 - news | CNBC Finance | 2026-12-14 | St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation | https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html
@@ -70,6 +70,7 @@
 - news | MarketWatch Top Stories | 2026-12-14 | A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’ | https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-14 | Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part | https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-15 | Why Oracle’s earnings beat could bring good news for the AI trade | https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-15 | A winning European hedge fund shares its top five stock picks — and the high-flying pharma it’s betting against | https://www.marketwatch.com/story/a-winning-european-hedge-fund-shares-its-top-five-stock-picks-and-the-high-flying-pharma-its-betting-against-0e7143cf?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-14 | The Startup Racing to Put Mini Nuclear Reactors on Military Bases—and in Space | https://www.wsj.com/business/energy-oil/antares-nuclear-reactors-0d93b7f4?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-14 | Tech, Media & Telecom Roundup: Market Talk | https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-8b2bfeee?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-14 | Goldman Sachs Sets Record With $134 Million Deal Fee | https://www.wsj.com/business/deals/goldman-sachs-record-deal-fee-ea4a71f9?mod=rss_markets_main
@@ -85,3 +86,5 @@
 - news | WSJ Markets | 2026-12-15 | Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh | https://www.wsj.com/finance/stocks/asian-stocks-fall-as-fed-rate-hike-concerns-ai-jitters-weigh-5725dd92?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-15 | LA Times Owner’s Fintech Firm Gets Nod for First Blockchain Venue for U.S. Stocks | https://www.wsj.com/finance/stocks/la-times-owners-fintech-firm-gets-nod-for-first-blockchain-venue-for-u-s-stocks-bb096e22?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-15 | U.S. Treasury Yields Trade Mixed, Investors Wary of Recession Signals | https://www.wsj.com/finance/investing/u-s-treasury-yields-trade-mixed-investors-wary-of-recession-signals-e878b3e4?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-15 | European Gas Prices Down 10% on Week Amid Ample LNG Supplies | https://www.wsj.com/finance/commodities-futures/european-gas-prices-down-10-on-week-amid-ample-lng-supplies-096f30cd?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-15 | Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment | https://www.wsj.com/finance/currencies/crypto-crumbles-as-u-s-rate-rise-bets-hit-sentiment-20a86818?mod=rss_markets_main

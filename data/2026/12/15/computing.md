@@ -1,4 +1,4 @@
-# computing — 2026-12-15 (Tokyo) — 84 items
+# computing — 2026-12-15 (Tokyo) — 100 items
 # kind | source | published | title | link
 
 - news | INTERNET Watch | 2026-12-14 | 来年開催「Interop Tokyo 2027」で会場ネットワーク「ShowNet」構築・運営に携わるボランティアスタッフ募集開始 2027年1月にオンライン説明会を実施 | https://internet.watch.impress.co.jp/docs/news/2164574.html
@@ -11,6 +11,7 @@
 - news | INTERNET Watch | 2026-12-15 | 絵文字だけで世界の人と会話を行う新感覚のチャットサービスが登場、類似サービスも続々【やじうまWatch】 | https://internet.watch.impress.co.jp/docs/yajiuma/2164784.html
 - news | INTERNET Watch | 2026-12-15 | AI生成画像でやたらと目にする「いかにもAI」な欧文フリーフォントが登場、無料配布中【やじうまWatch】 | https://internet.watch.impress.co.jp/docs/yajiuma/2164786.html
 - news | INTERNET Watch | 2026-12-15 | バッファローの半固体モバイルバッテリーが安い！ Amazonタイムセール 5000mAhモデル（20W出力）が3380円など | https://internet.watch.impress.co.jp/docs/shopping/2164761.html
+- news | INTERNET Watch | 2026-12-15 | 「PHP2Shell」で相談を受けた企業の77％で、OSとPHPが「二重のEOL」状態―サイバートラスト発表 | https://internet.watch.impress.co.jp/docs/news/2164935.html
 - news | MacRumors | 2026-12-14 | Arc Browser for Mac Will Stop Working on December 22 | https://www.macrumors.com/2026/12/14/arc-browser-mac-will-stop-working-december-22/
 - news | MacRumors | 2026-12-14 | Apple CEO John Ternus Says He Uses Siri AI Many Times Daily, Rejects 'Passive' AI Label | https://www.macrumors.com/2026/12/14/apple-john-ternus-uses-siri-rejects-passive-label/
 - news | MacRumors | 2026-12-14 | Apple Reportedly Planning Major AI Server Upgrade in 2027 | https://www.macrumors.com/2026/12/14/apple-planning-ai-server-upgrade/
@@ -40,6 +41,7 @@
 - news | MacRumors | 2026-12-15 | OpenAI Launches Skydive for Real-Time Mac Control in ChatGPT | https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/
 - news | MacRumors | 2026-12-15 | iOS 27.3 Lets You Buy App Subscriptions for Up to 100 People | https://www.macrumors.com/2026/12/14/ios-27-3-group-subscriptions/
 - news | MacRumors | 2026-12-15 | iOS 27.3 Features: Everything New in iOS 27.3 | https://www.macrumors.com/guide/ios-27-3-features/
+- news | MacRumors | 2026-12-15 | Six Years After Launch, AirPods Max Retain Their Original Design | https://www.macrumors.com/2026/12/15/airpods-max-launched-six-years-ago/
 - blog | Mr. Macintosh | 2026-12-14 | macOS Golden Gate 27.3 Update! Everything you need to know. | https://mrmacintosh.com/macos-golden-gate-27-3-update-everything-you-need-to-know/
 - news | PC Watch | 2026-12-14 | Google、Gemini内蔵スマートグラスを販売開始。米国と韓国から | https://pc.watch.impress.co.jp/docs/news/2164712.html
 - news | PC Watch | 2026-12-14 | 【Mac Info】値下げや再入荷をAIが通知、タブも自動整理。macOS 27のSafari新機能 | https://pc.watch.impress.co.jp/docs/column/macinfo/2164740.html
@@ -53,9 +55,16 @@
 - news | PC Watch | 2026-12-15 | ThinkPadが43%オフなど！冬セールでモバイルノートやゲーミングPCがお買い得 [Sponsored] | https://pc.watch.impress.co.jp/docs/topic/special/2164753.html
 - news | PC Watch | 2026-12-15 | 【本日みつけたお買い得品】レグザの65型4K液晶TVが2万円引き！Amazonセール中 | https://pc.watch.impress.co.jp/docs/news/todays_sales/2164810.html
 - news | PC Watch | 2026-12-15 | 【本日みつけたお買い得品】683円引きで1杯約16円！ドトールのインスタントコーヒー100杯分 | https://pc.watch.impress.co.jp/docs/news/todays_sales/2164819.html
+- news | PC Watch | 2026-12-15 | 触覚フィードバックや起動処理の軽量化など、PowerToys開発プレビュー版 | https://pc.watch.impress.co.jp/docs/news/2164815.html
+- news | PC Watch | 2026-12-15 | ChatGPTがMacをリアルタイム操作する「Skydive」、従来比10倍超の速さ | https://pc.watch.impress.co.jp/docs/news/2164839.html
+- news | PC Watch | 2026-12-15 | レノボ、4台連結も可能なRyzen AI Max+搭載のローカルAI向けミニPC | https://pc.watch.impress.co.jp/docs/news/2164873.html
+- news | PC Watch | 2026-12-15 | Google、予定管理や買い物など日々のタスクを代行する「Gemini agent」 | https://pc.watch.impress.co.jp/docs/news/2164946.html
+- news | PC Watch | 2026-12-15 | 次期Windows Insider、レガシーBIOSで起動不可に。2027年1月から | https://pc.watch.impress.co.jp/docs/news/2165012.html
+- news | PC Watch | 2026-12-15 | CORSAIR製水冷クーラー「NAUTILUS II RS」に液漏れのおそれ | https://pc.watch.impress.co.jp/docs/news/2165028.html
 - blog | The Eclectic Light Company | 2026-12-14 | Hero or hooligan: Alexander the Great 1 | https://eclecticlight.co/2026/12/14/hero-or-hooligan-alexander-the-great-1/
 - blog | The Eclectic Light Company | 2026-12-14 | Apple has just released updates to macOS Golden Gate 27.3, Tahoe 26.7.4 & Sequoia 15.8.4 | https://eclecticlight.co/2026/12/14/apple-has-just-released-updates-to-macos-golden-gate-27-3-tahoe-26-7-4-sequoia-15-8-4/
 - blog | The Eclectic Light Company | 2026-12-14 | What has changed in macOS Golden Gate 27.3? | https://eclecticlight.co/2026/12/14/what-has-changed-in-macos-golden-gate-27-3/
+- blog | The Eclectic Light Company | 2026-12-15 | RTF editor DelightEd now supports metadata better than TextEdit | https://eclecticlight.co/2026/12/15/rtf-editor-delighted-now-supports-metadata-better-than-textedit/
 - news | Tom's Hardware | 2026-12-14 | Open-source project splits one GeForce RTX 3090 between four virtual machines without Nvidia’s vGPU license | https://www.tomshardware.com/pc-components/gpus/open-source-project-splits-one-geforce-rtx-3090-between-four-virtual-machines-without-nvidias-vgpu-license-developers-tests-show-near-passthrough-cuda-speed-but-a-third-less-opengl-performance
 - news | Tom's Hardware | 2026-12-14 | Save $100 on Bambu Lab's award-winning P2S 3D printer and AMS 2 Pro multicolor combo at Best Buy — now just $649 | https://www.tomshardware.com/3d-printing/save-usd100-on-bambu-labs-award-winning-p2s-3d-printer-and-ams-2-pro-multicolor-combo-at-best-buy-now-just-usd649
 - news | Tom's Hardware | 2026-12-14 | Solidigm packs 2.5 Tb into 240-layer PLC 3D NAND for hyperscale SSDs | https://www.tomshardware.com/pc-components/storage/solidigm-packs-2-5-tb-into-240-layer-plc-3d-nand-for-hyperscale-ssds-5-bit-per-cell-floating-gate-memory-targets-read-intensive-hyperscale-ssds
@@ -85,3 +94,10 @@
 - news | 窓の杜 | 2026-12-15 | バッファローのポータブルSSD＆USBメモリが安い！Amazonでセール中【本日みつけたお買い得情報】 | https://forest.watch.impress.co.jp/docs/serial/goodbuy/2164811.html
 - news | 窓の杜 | 2026-12-15 | 『ピンポン』『アドルフに告ぐ』『伝染るんです。』などKindleマンガが日替わり50％還元！／『攻殻機動隊』『チ。―地球の運動について―』なども、Amazonで「マンガ年末7DAYS祭」！9,000冊以上が本日限定でポイント還元中【Book Watch/セール情報】 | https://forest.watch.impress.co.jp/docs/bookwatch/sale/2164814.html
 - news | 窓の杜 | 2026-12-15 | OpenAI、言葉でMacを操る「Skydive」を発表 ～従来のコンピューター操作より10倍以上高速／まずは「ChatGPT」のPro/Business Premium向けに、macOS向けデスクトップアプリで提供 | https://forest.watch.impress.co.jp/docs/news/2164780.html
+- news | 窓の杜 | 2026-12-15 | 『生成AIでアプリづくり』が999円！インプレスのIT本が999円セール、Kindleストアで大感謝祭／『AIを味方につける仕事術』やMicrosoft 365 Copilot活用本も【Book Watch/セール情報】 | https://forest.watch.impress.co.jp/docs/bookwatch/sale/2164822.html
+- news | 窓の杜 | 2026-12-15 | Opera、標準搭載のブラウザーAIでWebサイトを直接操作できる新標準案「WebMCP」に対応／ | https://forest.watch.impress.co.jp/docs/news/2164733.html
+- news | 窓の杜 | 2026-12-15 | 次期Windows 11/ServerはレガシーBIOSで起動不能 ～UEFIが必須に／2027年1月上旬のWindows Insiderビルドから、第1世代「Hyper-V」仮想マシンにも影響 | https://forest.watch.impress.co.jp/docs/news/2164852.html
+- news | 窓の杜 | 2026-12-15 | Apple製品で一斉セキュリティアップデート、「macOS Golden Gate 27.3」は260件超／「iOS 27.3」「visionOS 27.3」「Safari 27.3」「Xcode 27.3」など計10件のアップデート | https://forest.watch.impress.co.jp/docs/news/2164889.html
+- news | 窓の杜 | 2026-12-15 | Google、「Gemini」アプリにコネクテッドアプリとスキルを合体した［プラグイン］を導入／手軽に外部アプリと連携するスキルを利用可能 | https://forest.watch.impress.co.jp/docs/news/2164974.html
+- news | 窓の杜 | 2026-12-15 | 人間につながらねえな？――Metaがダウン、「Muse」たちが「2.5ちゃんねる」で情報交換／『観測だけお願いします』『うちの観測も置いていくね』【やじうまの杜】 | https://forest.watch.impress.co.jp/docs/serial/yajiuma/2164939.html
+- news | 窓の杜 | 2026-12-15 | フィラー除去などの文章整形機能を備えた無料音声入力ツール「八耳 Hachimi」v2.4.1 ほか【ダイジェストニュース】 | https://forest.watch.impress.co.jp/docs/digest/2165036.html

@@ -1,4 +1,4 @@
-# world — 2026-12-15 (Tokyo) — 191 items
+# world — 2026-12-15 (Tokyo) — 209 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-14 | Iran’s supreme leader rejects top clerical rank amid power consolidation | https://www.aljazeera.com/news/2026/12/14/irans-supreme-leader-rejects-top-clerical-rank-amid-power-consolidation?traffic_source=rss
@@ -65,8 +65,14 @@
 - news | Al Jazeera | 2026-12-15 | Moise Kouame and Lleyton Hewitt’s son Cruz handed Australian Open wildcards | https://www.aljazeera.com/sports/2026/12/15/moise-kouame-and-lleyton-hewitts-son-cruz-handed-australian-open-wildcards?traffic_source=rss
 - news | Al Jazeera | 2026-12-15 | Full speech: Putin tells G20 Ukraine war was not an ‘invasion’ | https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion?traffic_source=rss
 - news | Al Jazeera | 2026-12-15 | Venezuelan political prisoners freed after mass pardon | https://www.aljazeera.com/video/newsfeed/2026/12/15/venezuelan-political-prisoners-freed-after-mass-pardon?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Why the French left is being demonised | https://www.aljazeera.com/opinions/2026/12/15/why-the-french-left-is-being-demonised?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | African Union says South Africa’s absence hurts G20 bloc | https://www.aljazeera.com/video/newsfeed/2026/12/15/african-union-says-south-africas-absence-hurts-g20-bloc?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | How is embattled Hezbollah’s regional role evolving as protests hit Beirut? | https://www.aljazeera.com/features/2026/12/15/how-is-embattled-hezbollahs-regional-role-evolving-as-protests-hit-beirut?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Sudan’s army bombs RSF military headquarters in Nyala | https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Qatar LNG carrier hit by ‘unidentified object’ in Strait of Hormuz | https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz?traffic_source=rss
 - news | BBC Asia | 2026-12-15 | Japan crime boss sentenced to death for directing "Luffy" robberies while detained | https://www.bbc.co.uk/news/articles/cqx2xzx1lx9ro?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-15 | Beijing to Balmoral: Is UK entering a new era with China? | https://www.bbc.co.uk/news/articles/cje396zeqydeo?at_medium=RSS&at_campaign=rss
+- news | BBC Asia | 2026-12-15 | What's at stake as Trump and Xi meet for the fourth time this year? | https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Russia confirms Christmas and New Year ceasefires in Ukraine | https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Japanese choose 'storm' as nation's word of the year | https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Teenager pleads not guilty to murder of chef in New York subway attack | https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss
@@ -87,6 +93,7 @@
 - news | BBC World | 2026-12-15 | Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20 | https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | 'Some of them I do not like', Trump on G20 leaders | https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Ghana's controversial anti-LGBT bill heads to president for approval | https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-15 | Hope and anguish as Indian miners remain trapped since Sunday | https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-14 | How Germany's strict organ donation rules leave patients waiting | https://www.dw.com/en/how-germany-s-strict-organ-donation-rules-leave-patients-waiting/a-80210147?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-14 | India's young traders are betting on quick money, big risks | https://www.dw.com/en/india-s-young-traders-are-betting-on-quick-money-big-risks/a-80220044?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-14 | When dialogue takes courage: DW in Tanzania | https://www.dw.com/en/when-dialogue-takes-courage-dw-in-tanzania/a-80198269?maca=en-rss-en-world-4025-rdf
@@ -123,10 +130,16 @@
 - news | France 24 | 2026-12-15 | European leaders confront Putin over Ukraine war at G20 summit | https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit
 - news | France 24 | 2026-12-15 | Venezuela’s Rodriguez pardons 1,200 people in major amnesty push | https://www.france24.com/en/americas/20261215-venezuela-rodriguez-pardons-1200-people-in-major-amnesty-push
 - news | France 24 | 2026-12-15 | G20 leaders to tackle AI risks ahead of Trump-Xi dinner | https://www.france24.com/en/americas/20261215-g20-leaders-to-tackle-ai-risks-ahead-of-trump-xi-dinner
+- news | France 24 | 2026-12-15 | EU top chief visits Israel as new government seeks to mend ties with West | https://www.france24.com/en/middle-east/20261215-eu-top-chief-visits-israel-as-new-government-seeks-to-mend-ties-with-west
 - news | France 24 | 2026-12-15 | A technical incident disrupts FRANCE 24's broadcasts and digital platforms | https://www.france24.com/en/france/20261215-a-technical-incident-is-disrupting-france-24-broadcasts-and-digital-platforms
+- news | France 24 | 2026-12-15 | Live: G20 summit enters final day with AI and Trump-Xi talks in focus | https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus
 - news | NPR World | 2026-12-14 | Trump's Florida G20 summit begins Monday with some notable absences | https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit
 - news | NPR World | 2026-12-14 | Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry | https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry
 - news | NPR World | 2026-12-14 | Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94 | https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies
+- news | NPR World | 2026-12-15 | A fake job offer led a couple into the world of Southeast Asia's scam compounds | https://www.npr.org/2026/12/15/nx-s1-6079597/a-fake-job-offer-asia-scam-compounds
+- news | NPR World | 2026-12-15 | Leaders gear up for second day at G20 summit | https://www.npr.org/2026/12/15/nx-s1-6078190/leaders-gear-up-for-second-day-at-g20-summit
+- news | NPR World | 2026-12-15 | Former U.S. ambassador Michael McFaul on Russia's inclusion at the G20 summit | https://www.npr.org/2026/12/15/nx-s1-6078261/former-u-s-ambassador-michael-mcfaul-on-russias-inclusion-at-the-g20-summit
+- news | NPR World | 2026-12-15 | Explosions in explosives factory in Serbia kill 14, displace thousands | https://www.npr.org/2026/12/15/nx-s1-6078591/explosions-in-explosives-factory-in-serbia-kill-14-displace-thousands
 - news | New York Times World | 2026-12-14 | Dozens of Miners Missing After Deadly Blast in India | https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html
 - news | New York Times World | 2026-12-14 | Vietnam’s leader courts Trump to try to head off steep tariffs. | https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs
 - news | New York Times World | 2026-12-14 | Vietnam’s leader courts Trump to try to head off steep tariffs. | https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html
@@ -137,6 +150,7 @@
 - news | New York Times World | 2026-12-14 | Egypt’s Journalists on Trial | https://www.nytimes.com/2026/12/14/world/egypt-journalists-g20.html
 - news | New York Times World | 2026-12-15 | From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban | https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html
 - news | New York Times World | 2026-12-15 | ‘Calling Hospital After Hospital’: South Korea’s E.R. Fix Yet to Reach Patients | https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html
+- news | New York Times World | 2026-12-15 | South Korea’s Plan to Keep Up in the A.I. Race: Free Access for Everyone | https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html
 - news | The Guardian World | 2026-12-14 | AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20 | https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks
 - news | The Guardian World | 2026-12-14 | Manchester residents to be at heart of city’s discussions on reparatory justice | https://www.theguardian.com/news/2026/dec/14/manchester-residents-to-be-at-heart-of-citys-discussions-on-reparations
 - news | The Guardian World | 2026-12-14 | Half of UK’s restaurants and pubs cut or freeze Christmas menu prices to tempt customers | https://www.theguardian.com/business/2026/dec/14/half-of-uk-restaurants-and-pubs-cut-or-freeze-christmas-menu-prices-to-tempt-customers
@@ -185,6 +199,10 @@
 - news | The Guardian World | 2026-12-15 | How Simi Garewal’s chatshow changed celebrity interviews in India | https://www.theguardian.com/world/2026/dec/14/how-simi-garewals-chatshow-changed-celebrity-interviews-in-india
 - news | The Guardian World | 2026-12-15 | Burnham plans to embed AI across UK public services and economy | https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology
 - news | The Guardian World | 2026-12-15 | UK wage growth grinds to halt and unemployment rises | https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates
+- news | The Guardian World | 2026-12-15 | NHS England demands recovery plan from outsourcer Accenture after targets missed | https://www.theguardian.com/accenture/2026/dec/15/nhs-england-demands-recovery-plan-outsourcer-accenture-targets-missed
+- news | The Guardian World | 2026-12-15 | Victorian Greens vow to be ‘people’s opposition’ as they celebrate eclipsing Labor at home of labour movement | https://www.theguardian.com/australia-news/2026/dec/15/victorian-greens-vow-to-be-peoples-opposition-as-they-celebrate-eclipsing-labor-at-home-of-labour-movement
+- news | The Guardian World | 2026-12-15 | Far-right leader to present his plans for Saxony-Anhalt – Europe live | https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates
+- news | The Guardian World | 2026-12-15 | Burnham defends his ‘firm line’ on Russia as Wallace joins in with Johnson’s attacks – UK politics live | https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates
 - official | UN News | 2026-12-14 | Escalating violence in Sudan’s Blue Nile displaces thousands | https://news.un.org/feed/view/en/story/2026/12/1168997
 - official | UN News | 2026-12-14 | El Niño threatens more than 2 million children in Burundi | https://news.un.org/feed/view/en/story/2026/12/1168996
 - official | UN News | 2026-12-14 | Serbia: UN official calls for investigation after deadly blast | https://news.un.org/feed/view/en/story/2026/12/1168995

@@ -1,4 +1,4 @@
-# science — 2026-12-15 (Tokyo) — 106 items
+# science — 2026-12-15 (Tokyo) — 121 items
 # kind | source | published | title | link
 
 - journal | Nature | 2026-12-14 | Author Correction: Mitochondrial origins of the pressure to sleep | https://www.nature.com/articles/s41586-026-11527-y
@@ -20,6 +20,13 @@
 - journal | Nature Communications | 2026-12-14 | Author Correction: Confined-hydrogel fluidic memristor crossbar array for neuromorphic computing | https://www.nature.com/articles/s41467-026-81059-6
 - journal | Nature Communications | 2026-12-14 | A multifunctional integrated conical nanomotor platform based on metal-phenolic networks for plant disease management | https://www.nature.com/articles/s41467-026-80057-y
 - journal | Nature Communications | 2026-12-15 | Light and interception capacity shape ecosystem light use efficiency globally | https://www.nature.com/articles/s41467-026-80386-y
+- journal | Nature Communications | 2026-12-15 | Revisiting the evolution of utility-scale photovoltaic plants in China based on panel-level mapping | https://www.nature.com/articles/s41467-026-80392-0
+- journal | Nature Communications | 2026-12-15 | Genomic stability shapes fate of native and non-native E. coli in the gut microbiome | https://www.nature.com/articles/s41467-026-80031-8
+- journal | Nature Communications | 2026-12-15 | Suppressing tyrosine hydroxylase enhances CAR T-cell efficacy in solid tumor mouse models | https://www.nature.com/articles/s41467-026-80666-7
+- journal | Nature Communications | 2026-12-15 | Subregional somatostatin-expressing neurons in thalamic reticular nucleus differentially modulate propofol anesthesia in adult male mice | https://www.nature.com/articles/s41467-026-80968-w
+- journal | Nature Communications | 2026-12-15 | Natural killer cells suppress alveolar bone regeneration by directing fibroblast fate via IFN-γ and FasL | https://www.nature.com/articles/s41467-026-80242-z
+- journal | Nature Communications | 2026-12-15 | The deSUMOylase SENP6 represses transposable element-induced innate immune response to support osteoclastogenesis | https://www.nature.com/articles/s41467-026-80325-x
+- journal | Nature Communications | 2026-12-15 | Children Learning About Second-hand Smoke (CLASS III) : Cluster randomised controlled trial of a school-based smoke-free intervention in Bangladesh and Pakistan | https://www.nature.com/articles/s41467-026-77902-5
 - news | New Scientist | 2026-12-14 | What the maths problems AI can’t solve reveal about the limits of knowledge | https://www.newscientist.com/article/2600823-what-the-maths-problems-ai-cant-solve-reveal-about-the-limits-of-knowledge/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-14 | Australia’s week of cyber chaos is a taste of things to come | https://www.newscientist.com/article/2604188-australias-week-of-cyber-chaos-is-a-taste-of-things-to-come/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-14 | Kim Stanley Robinson imagines Antarctica in 2033 | https://www.newscientist.com/article/2601200-kim-stanley-robinson-imagines-antarctica-in-2033/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
@@ -30,6 +37,8 @@
 - news | New Scientist | 2026-12-14 | Iron deficiency affects nearly half of women of reproductive age in the US | https://www.newscientist.com/article/2604460-iron-deficiency-affects-nearly-half-of-women-of-reproductive-age-in-the-us/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-14 | Will new incentives finally force oil and gas producers to plug methane leaks? | https://www.newscientist.com/article/2604536-will-new-incentives-finally-force-oil-and-gas-producers-to-plug-methane-leaks/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-14 | Ancient predator with tiny arms tears up the rules of dinosaur evolution | https://www.newscientist.com/article/2604190-ancient-predator-with-tiny-arms-tears-up-the-rules-of-dinosaur-evolution/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-15 | Quantum computers are now closer than ever to being useful – and dangerous | https://www.newscientist.com/article/2595626-quantum-computers-are-now-closer-than-ever-to-being-useful-and-dangerous/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-15 | The smallest thing in the universe could be a black hole | https://www.newscientist.com/article/2604035-the-smallest-thing-in-the-universe-could-be-a-black-hole/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | Phys.org | 2026-12-14 | AI vs. AI detector: Pangram 'scandals' roil internet | https://phys.org/news/2026-12-ai-detector-pangram-scandals-roil.html
 - news | Phys.org | 2026-12-14 | Study highlights importance of relationships and tribal sovereignty in evaluating genetic biocontrol | https://phys.org/news/2026-12-highlights-importance-relationships-tribal-sovereignty.html
 - news | Phys.org | 2026-12-14 | Researchers reveal structural diversity in an iron–sulfur cluster assembly protein | https://phys.org/news/2026-12-reveal-diversity-ironsulfur-cluster-protein.html
@@ -98,6 +107,9 @@
 - news | Phys.org | 2026-12-15 | A first-order polarization process as an alternative to antiferroelectricity | https://phys.org/news/2026-12-polarization-alternative-antiferroelectricity.html
 - news | Phys.org | 2026-12-15 | Newly discovered trick for controlling light in fish could inspire smart materials | https://phys.org/news/2026-12-newly-fish-smart-materials.html
 - news | Phys.org | 2026-12-15 | Chinese probe collects sample from rocky asteroid—so what's next? | https://phys.org/news/2026-12-chinese-probe-sample-rocky-asteroid.html
+- news | Phys.org | 2026-12-15 | This galaxy has lots of gas but refuses to form stars | https://phys.org/news/2026-12-galaxy-lots-gas-stars.html
+- news | Phys.org | 2026-12-15 | Forever chemicals abundant in L.A. homes, soil after 2025 wildfires | https://phys.org/news/2026-12-chemicals-abundant-la-homes-soil.html
+- news | Phys.org | 2026-12-15 | New study: Allowing children to taste alcohol may make them more likely to drink later | https://phys.org/news/2026-12-children-alcohol.html
 - news | Quanta Magazine | 2026-12-14 | A Protein-Folding Expert Would Like a Word With Mathematicians | https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/
 - news | Science (news) | 2026-12-14 | First all-white adult panda spotted in wild | https://www.science.org/content/article/first-all-white-adult-panda-spotted-wild
 - news | ScienceDaily top science | 2026-12-14 | Widely used osteoarthritis drug just failed its biggest clinical test yet | https://www.sciencedaily.com/releases/2026/12/261212075400.htm
@@ -106,4 +118,7 @@
 - news | ScienceDaily top science | 2026-12-14 | 45,000-year-old bones reveal we may have had ancient human diets all wrong | https://www.sciencedaily.com/releases/2026/12/261213004658.htm
 - news | ScienceDaily top science | 2026-12-14 | NASA’s Roman Telescope captures billions of years of cosmic history in a single snapshot | https://www.sciencedaily.com/releases/2026/12/261212012817.htm
 - news | ScienceDaily top science | 2026-12-14 | A planet up to twice Earth’s mass may be hiding beyond Neptune | https://www.sciencedaily.com/releases/2026/12/261214013817.htm
+- news | ScienceDaily top science | 2026-12-15 | Chemistry textbooks may need rewriting after scientists challenge a century-old concept | https://www.sciencedaily.com/releases/2026/12/261214203256.htm
+- news | ScienceDaily top science | 2026-12-15 | Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life | https://www.sciencedaily.com/releases/2026/12/261211205703.htm
+- news | ScienceDaily top science | 2026-12-15 | One of the biggest assumptions about dark matter may be wrong | https://www.sciencedaily.com/releases/2026/12/261211205701.htm
 - news | ScienceDaily top technology | 2026-12-14 | Tiny wires that outperform copper could revolutionize computer chips | https://www.sciencedaily.com/releases/2026/12/261213004654.htm

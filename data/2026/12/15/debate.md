@@ -1,4 +1,4 @@
-# debate — 2026-12-15 (Tokyo) — 117 items
+# debate — 2026-12-15 (Tokyo) — 128 items
 # kind | source | published | title | link
 
 - news | City Journal | 2026-12-14 | Why Are We So Gloomy About AI? | https://www.city-journal.org/article/city-journal-daily-newsletter-dec-14-2026
@@ -31,8 +31,10 @@
 - news | National Review via Google News | 2026-12-14 | Mamdani’s Homelessness Policies Undermine Order in New York City - National Review | https://news.google.com/rss/articles/CBMijwFBVV95cUxOUG5LZUZxdUpYSm1YczB5bVF0ZTZJR0FldHB2Q2lfZXUwcGd1dUJMTGhtY2UxRXFkc3hGOUIxVHZtSVZLRXlQSDFYSVhrVTM4MDRCWURocUJ2UHhMX0IxczR0Z2o1RDVmRHo3RVBsWndiaG5weUM1NnlpbUYwYjhwaEpnekE3R0lYbllLNGV2VQ?oc=5
 - news | National Review via Google News | 2026-12-14 | Remembering the Jewish Foundations of Christianity at Christmas - National Review | https://news.google.com/rss/articles/CBMiigFBVV95cUxOakVnenVoeGlVbGU4UnlaN1RWbU1GV2NQbER2ZkNVRDMwVzVSekZFd0FxRUtHNUNnSlhrSWpyR2tvMkZ0VHZ2SFBFRzhVSmFBZnVsc2xXbzktdUk4OWF6QTVrNHRuOUZ4R1JxY19JeFd4LVhvMmlxdUM1RnhQVGNoOF85QmxrQjZqR0E?oc=5
 - news | National Review via Google News | 2026-12-14 | What Caused the Serbian TNT Factory Explosion? - National Review | https://news.google.com/rss/articles/CBMikwFBVV95cUxQYXhIV0lIYVNmTnVwWFlxZHVxZjdIeG9Yd1dDcjJEc0VkcVRLVUQ4Zm40cWp3N3BpWk5hMmxEUHdidTd0YnVnX2RJLURmYkpOeXp5dHhaQ19lb29taUxzLUl4eFF5emVYbVVhU3dfcW5wNnlyYWZhNGdyQ1NwaEpQX0p0VC1fT0VEMnMzY29Vd08tTGs?oc=5
+- news | National Review via Google News | 2026-12-14 | The Perverse Wish Fathering the Democrats’ Hope for a ‘Multipolar World’ - National Review | https://news.google.com/rss/articles/CBMirAFBVV95cUxOSWEtRms4bmd2dktBbzBwNE1DSktFV0trdHUtaW1IOFBSX0x4d3NXblQ1aDY5SFFkN2tuS3FVTUgxOTY3Q0tpSWRyUHpPUm04cGJ1aWpta3A3Tm5mQzdGczg3ZzBmczFkSG5iOHF6bjg2LUVJUm5abVRqdi1ERzk0TlB4Y3RQS0hSaXhrWGpLWS1oRmwxdnZtano5aDI2NkxOdUdnbkY3a2FnV3Va?oc=5
 - news | National Review via Google News | 2026-12-14 | DOJ Is Not Investigating Fed Governor Lisa Cook - National Review | https://news.google.com/rss/articles/CBMioAFBVV95cUxPQTBGcWx2R2h0MXJvRXNrS0ZpZWx5V0M3eGtQcWJuaFVGNVo0M3lYQklFaEt0ODJvWVh1dWxZNUl3bmJjdEdyTXVHSDJaeHdfUWoweUk1WFhzS25zcWttV0RrWDRJbHN1N0phMEFIcVhaaUtnTmVLUFNrR1V6a1NlZlFRQWRfYy1FUG9GekhoeUNzS3Fzd3VudFc5c1NXYjFa?oc=5
 - news | Quillette | 2026-12-14 | Eisenkot Takes the Reins | https://quillette.com/2026/12/14/eisenkot-takes-the-reins-netanyahu-israel-election/
+- news | Quillette | 2026-12-14 | The Economics of Patriarchy | https://quillette.com/2026/12/14/the-economics-of-patriarchy-reply-to-david-c-geary/
 - news | Reason | 2026-12-14 | A Big, Beautiful Stonewall? Democrats' Investigations Will Test the Limits of Presidential Secrecy. | https://reason.com/2026/12/14/a-big-beautiful-stonewall/
 - news | Reason | 2026-12-14 | Americans Move in Search of Freedom | https://reason.com/2026/12/14/americans-move-in-search-of-freedom/
 - news | Reason | 2026-12-14 | Today in Supreme Court History: December 14, 1964 | https://reason.com/volokh/2026/12/14/today-in-supreme-court-history-december-14-1964-8/
@@ -58,6 +60,9 @@
 - news | Reason | 2026-12-14 | Free Speech Unmuted: The Year in Free Speech | https://reason.com/volokh/2026/12/14/free-speech-unmuted-the-year-in-free-speech/
 - news | Reason | 2026-12-14 | Senators Want the Commerce Department To Decide Which AI Models Get Released | https://reason.com/2026/12/14/senators-want-the-commerce-department-to-decide-which-ai-models-get-released/
 - news | Reason | 2026-12-14 | Mamdani's Higher Taxes Won't Lower Costs | https://reason.com/podcast/2026/12/14/mamdanis-higher-taxes-wont-lower-costs/
+- news | Reason | 2026-12-15 | What To Do About The ExamSoft Crash During Exam Season? | https://reason.com/volokh/2026/12/14/what-to-do-about-the-examsoft-crash-during-exam-season/
+- news | Reason | 2026-12-15 | Open Thread | https://reason.com/volokh/2026/12/15/open-thread-419/
+- news | Reason | 2026-12-15 | Brickbat: Late Fees | https://reason.com/2026/12/15/brickbat-late-fees/
 - blog | Sex Matters | 2026-12-14 | Counting conversion practices | https://sex-matters.org/latest/counting-conversion-practices/
 - news | Spiked | 2026-12-14 | Fury vs Joshua was an embarrassment to boxing | https://www.spiked-online.com/2026/12/14/fury-vs-joshua-was-an-embarrassment-to-boxing/
 - news | Spiked | 2026-12-14 | The slow-motion death of Your Party is a joy to behold | https://www.spiked-online.com/2026/12/14/the-slow-motion-death-of-your-party-is-a-joy-to-behold/
@@ -77,11 +82,17 @@
 - news | The Dispatch | 2026-12-14 | Donald Trump Remakes the G20 | https://thedispatch.com/newsletter/morning/donald-trump-remakes-the-g20/
 - news | The Dispatch | 2026-12-14 | Two Smug Rich Guys Being Wrong About Stuff | https://thedispatch.com/newsletter/wanderland/obama-ezra-klein-federal-spending/
 - news | The Dispatch | 2026-12-14 | ‘One Last Hurrah’ | https://thedispatch.com/newsletter/boilingfrogs/rubio-cuba-vance-2028/
+- news | The Dispatch | 2026-12-15 | Want People to Have More Babies? Start by Holding One. | https://thedispatch.com/article/holding-babies-birthrate-america/
+- news | The Dispatch | 2026-12-15 | The Future of Warfare Is Already Here | https://thedispatch.com/article/future-warfare-drones-sensors-ukraine-iran/
+- news | The Dispatch | 2026-12-15 | Ten Commandments Cases Denied | https://thedispatch.com/podcast/advisoryopinions/ten-commandments-cases-denied/
+- news | The Dispatch | 2026-12-15 | Will Marco Rubio Run in 2028? | https://thedispatch.com/podcast/dispatch-podcast/will-marco-rubio-run-in-2028/
 - news | The Free Press | 2026-12-14 | How Progressive Ideas Set Minority Students Back | https://www.thefp.com/p/how-progressive-ideas-set-minority
 - news | The Free Press | 2026-12-14 | What the Milwaukee Mosque Shooter Believed. Plus. . . | https://www.thefp.com/p/what-the-milwaukee-mosque-shooter
 - news | The Free Press | 2026-12-14 | Stay Furious About ‘Pride and Prejudice’ | https://www.thefp.com/p/new-adaptation-pride-and-prejudice-backlash
 - news | The Free Press | 2026-12-14 | Tyler Cowen: How to Spot a Genius | https://www.thefp.com/p/tyler-cowen-spotting-geniuses-talent
 - news | The Free Press | 2026-12-14 | Rod Dreher: The Occult Is Going Mainstream | https://www.thefp.com/p/rod-dreher-occult-mainstream-america-religion
+- news | The Free Press | 2026-12-15 | Douglas Murray: Who Is Really to Blame for the Milwaukee Mosque Shooting? | https://www.thefp.com/p/douglas-murray-milwaukee-mosque-shooting
+- news | The Free Press | 2026-12-15 | Does China Still Control TikTok’s Algorithm? | https://www.thefp.com/p/china-control-tiktok-algorithm-congress
 - news | The Nation | 2026-12-14 | The Urgency of Crafting a Progressive Post-“Blob” Foreign Policy | https://www.thenation.com/article/world/emocratic-party-military-spending-foreign-policy/
 - news | The Nation | 2026-12-14 | A Failed Medicaid Experiment Is Going Nationwide | https://www.thenation.com/article/society/medicaid-work-requirements-nebraska/
 - news | The Nation | 2026-12-14 | The Milwaukee Mosque Shooting Spurs a Right-Wing Hate Fest | https://www.thenation.com/article/society/milwaukee-mosque-shooting-kaiden-fitterer/

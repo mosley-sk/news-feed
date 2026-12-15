@@ -1,4 +1,4 @@
-# security — 2026-12-15 (Tokyo) — 29 items
+# security — 2026-12-15 (Tokyo) — 33 items
 # kind | source | published | title | link
 
 - news | BleepingComputer | 2026-12-14 | Deloitte discloses data breach affecting employee payroll info | https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/
@@ -10,6 +10,9 @@
 - news | BleepingComputer | 2026-12-14 | Critical Python fastcore flaw unpatched 5 months after disclosure | https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/
 - news | BleepingComputer | 2026-12-14 | Official Windows Mailbird installer compromised to push malware | https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/
 - news | BleepingComputer | 2026-12-14 | Hackers poison Popup Maker plugin feed to backdoor WordPress websites | https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/
+- news | BleepingComputer | 2026-12-15 | Barnes & Noble discloses data breach exposing customer info | https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/
+- news | BleepingComputer | 2026-12-15 | Microsoft pushes emergency hotpatch for Windows startup issues | https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/
+- news | BleepingComputer | 2026-12-15 | Hackers automate NemesIIS exploitation with self-spreading malware | https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/
 - news | Dark Reading | 2026-12-14 | Shai-Hulud Returns, This Time Targeting AI Agents | https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents
 - news | Dark Reading | 2026-12-14 | StormBamboo Uses Nepali Disaster to Phish Tibetans | https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans
 - news | Dark Reading | 2026-12-14 | US Government Agencies Hit by AI-Driven NemesIIS Attacks | https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks
@@ -24,6 +27,7 @@
 - news | SecurityWeek | 2026-12-14 | Critical Vite Vulnerability Exploited Before CVE Publication | https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/
 - news | SecurityWeek | 2026-12-14 | Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents | https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/
 - news | SecurityWeek | 2026-12-14 | Suspected Kazu Ransomware Operator Arrested in Morocco | https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/
+- news | SecurityWeek | 2026-12-15 | Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel | https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/
 - news | The Record | 2026-12-14 | Poland’s national airline confirms data theft as cyberattacks hit European aviation | https://therecord.media/poland-airline-cyberattack-europe
 - news | The Record | 2026-12-14 | Social Security Administration cuts links to state systems | https://therecord.media/social-security-cuts-links-to-state-systems-unemployment
 - news | The Record | 2026-12-14 | EU sanctions Iranian cyber unit over fridge sabotage attacks in France | https://therecord.media/iran-cyberattacks-france-eu

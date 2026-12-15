@@ -1,4 +1,4 @@
-# biology — 2026-12-15 (Tokyo) — 54 items
+# biology — 2026-12-15 (Tokyo) — 57 items
 # kind | source | published | title | link
 
 - preprint | bioRxiv bioengineering | 2026-12-14 | Rapid CHO Batch Culture Optimization Enabled by High-Throughput Media Formulation | https://www.biorxiv.org/content/10.64898/2026.12.09.772488v1?rss=1
@@ -55,3 +55,6 @@
 - journal | eLife | 2026-12-14 | Progressive postnatal hearing development limits early parent-offspring vocal communication in the zebra finch | https://elifesciences.org/articles/108826
 - journal | eLife | 2026-12-14 | Best in show | https://elifesciences.org/articles/113968
 - journal | eLife | 2026-12-14 | An itch receptor drives melanoma | https://elifesciences.org/articles/112036
+- journal | eLife | 2026-12-15 | The livebearers platyfish and swordtails partially regenerate their hearts with persistent scarring | https://elifesciences.org/articles/109441
+- journal | eLife | 2026-12-15 | Gelsolin counteracts ER stress-driven inflammatory circuits in psoriasis-like dermatitis | https://elifesciences.org/articles/109970
+- journal | eLife | 2026-12-15 | Monkeys see like we do but with important qualitative differences | https://elifesciences.org/articles/110743

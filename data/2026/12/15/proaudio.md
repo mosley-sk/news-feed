@@ -1,4 +1,4 @@
-# proaudio — 2026-12-15 (Tokyo) — 47 items
+# proaudio — 2026-12-15 (Tokyo) — 58 items
 # kind | source | published | title | link
 
 - news | AV Watch | 2026-12-14 | 【AV Watchアクセスランキング】プレステポータル触った、スピルバーグ最新作配信開始、ローランドのステッカー('26年12月7日～13日) | https://av.watch.impress.co.jp/docs/rank/best/2164680.html
@@ -7,6 +7,9 @@
 - news | AV Watch | 2026-12-14 | 【レビュー】Prime Video「嵐」を“立体的サウンド”で！ ヤマハ・デノン・OPSODIS 1でグレードアップ編 | https://av.watch.impress.co.jp/docs/review/review/2164131.html
 - news | AV Watch | 2026-12-15 | e☆イヤホン、最高100万円「超福耳袋」など抽選受付開始 | https://av.watch.impress.co.jp/docs/news/2164601.html
 - news | AV Watch | 2026-12-15 | Prime Original映画「5 - 嵐という時間 -」配信開始 | https://av.watch.impress.co.jp/docs/news/2164804.html
+- news | AV Watch | 2026-12-15 | 「TYPE-MOON」大晦日TVスペシャル、今年は川澄綾子ら出演で生放送 | https://av.watch.impress.co.jp/docs/news/2164836.html
+- news | AV Watch | 2026-12-15 | Amazonで林士平プロデュースの新連載マンガ11作品配信 | https://av.watch.impress.co.jp/docs/news/2164886.html
+- news | AV Watch | 2026-12-15 | シネマサンシャイン平和島、'27年3月で閉館 | https://av.watch.impress.co.jp/docs/news/2164961.html
 - news | DTMステーション | 2026-12-14 | イヤホンなのに頭の外から音が聴こえる!? 即完売したAIPが、山桜削り出し＋final技術支援の有線イヤホン「AIP2」として復活 | https://www.dtmstation.com/archives/82131.html
 - news | FOH | 2026-12-14 | The Weeknd’s World Tour Included L-Acoustics L1 and Source Intelligence | https://fohonline.com/featured/the-weeknds-world-tour-included-l-acoustics-l1-and-source-intelligence/
 - news | FOH | 2026-12-14 | Hi-Tech Audio Video LLP Delivers 50+ Outline Units to Grover Audio Visual in India | https://fohonline.com/newsroom/international-news/hi-tech-audio-video-llp-delivers-50-outline-units-to-grover-audio-visual-in-india/
@@ -15,6 +18,9 @@
 - news | FOH | 2026-12-14 | MusiCares Expands Resilience on the Road Initiative | https://fohonline.com/newsroom/news/musicares-expands-resilience-on-the-road-with-industry-leading-advisory-group-and-year-round-support-for-touring-professionals/
 - news | FOH | 2026-12-14 | Meyer Sound Promotes Katie Murphy Khulusi to VP of Engineering | https://fohonline.com/newsroom/on-the-move/meyer-sound-promotes-katie-murphy-khulusi-to-vp-of-engineering/
 - news | FOH | 2026-12-14 | Harman Professional Names Manjunath Kambalimath Sales Leader for India and SAARC | https://fohonline.com/newsroom/on-the-move/harman-professional-names-manjunath-kambalimath-sales-leader-for-india-and-saarc/
+- news | FOH | 2026-12-15 | NAMM Liner Notes: Has NAMM Evolved? | https://fohonline.com/fohtv/namm-liner-notes-has-namm-evolved/
+- news | FOH | 2026-12-15 | Sound for Holiday Events | https://fohonline.com/blogs/tip-of-the-week/sound-for-holiday-events-2/
+- news | FOH | 2026-12-15 | StageStrike digiTop Console Shelves | https://fohonline.com/blogs/new-gear/stagestrike-digitop-console-shelves/
 - news | Mix via Google News | 2011-11-22 | Mixonline - Mixonline | https://news.google.com/rss/articles/CBMiP0FVX3lxTFBmb3M3SklUQVFoTW53dF8wc2tabHQzd1E1R0lDTDF0MEpzR080QkZZRmYxWDh1ZFFxdE11UmIxdw?oc=5
 - news | Mix via Google News | 2026-11-23 | Miami Studio Expands Monitoring Options - Mixonline | https://news.google.com/rss/articles/CBMijwFBVV95cUxQUEotOE11Z0h0anpHdU5sV28wSHBpSU1kbDRWZ1NmeVdKTV9TS2x3aG9kSldtQ3JNN1lYR0d4LU5xeEdyQ1JKN0NyWUY3ekZMSlBIQWpIV2VKVXlCMVlSd0RFUlFOUXJxYV8zVXBydTNjTWJhT3VRdmstWnNULWtyWXNYOVAyMDhIODJKWnVFNA?oc=5
 - news | Mix via Google News | 2026-12-08 | Alejandro Iñárritu - Mixonline | https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WMUJLNXpCTlk0ZmlST1h6UjY3eWpYUUdYbFdONmNPUlFKX3UzTE45aTdZMEY1RDZOaExZNlMwSC1oVnFqUUVCRkVObVo3N2MyUklYSXJHQzgxSGFo?oc=5
@@ -25,11 +31,14 @@
 - news | Mix via Google News | 2026-12-14 | Craig Anderton’s Open Channel: Dear Santa Audio, 2026 Edition - Mixonline | https://news.google.com/rss/articles/CBMikwFBVV95cUxOVUlET19mOThONjFjVU84RkYxcFRUR2VIVUZyNE52NVJ1NUxNTXpaRVNKM1ljcVV3b1NXcm5jSjJYQW1BS0lsWTdlaU5ydF9aTWZDT1FxUmh0RmZ0OEVNOUdoSHRMX3Y1WG15V0JQVVZVaXVvazIzcFNUVGs0SVMwdXBxc2NVU0ZkV0tsdXU4R3lNQnc?oc=5
 - news | Mix via Google News | 2026-12-14 | Opening A Strongbox (Theater) - Mixonline | https://news.google.com/rss/articles/CBMie0FVX3lxTE8xZFBIb085dGRET2RoLXVnLUhOWlVWVmM2cFZGR3JPOHV4QWgtb0xoMkl2OWJhdWVzWWNGam9BaDBvd0VXbnhUcURKYVRxZHFkb2pRREtOc3pIWF92QmIzTzJEOFdic0dlWXZhbk9PM21Uek5JaURXaU9qaw?oc=5
 - news | Mix via Google News | 2026-12-14 | Marking 50 Years of Steve Reich’s “Music for 18 Musicians” - Mixonline | https://news.google.com/rss/articles/CBMioAFBVV95cUxONmpIdVk2ZHVFZ3hVOEhfUTZ0Mi1IU1V3QVhtZlp3SUczTzR4QWIwSGF6clFrRzlwNUQ1U3YwM1d5OVpFRGRtZV9oWGhlVmZhVllKaE1BSXdEYTNzellUbVJHaXliRVlhUUVDcktPS0N3a0JhYnhieDMyZTNSckdPTDZFZ1hzMHJhRjFNWUhlYU1Mekp1NHQ1dm5XR203Q0R5?oc=5
+- news | Mix via Google News | 2026-12-15 | Moogseum featured in Atlas Obscura’s new book, America Obscura - Mixonline | https://news.google.com/rss/articles/CBMimwFBVV95cUxPbUhORW9sTTdLTjhhdXFua3g1MlN6Vzc0TWc4WFpXV0ZJWmtuZ2J1TnA2TjhsSnRqYjc5QjFCOTg5RHo0czhWbzZEdTl0RjlibUFGMVU2NURlY3h3OF9fSWJNN3A3X043LTJ2TFlvNnpUcVJrYVh1bkw2T2hhRE1ZcDNKRnl1bzNUakZ5YWVxRl93a3I2WHNRMHBjRQ?oc=5
 - news | Production Expert | 2026-12-14 | Level Mirror Level-Matches Before And After Any Plugin Chain, Free Until 10 January | https://www.production-expert.com/production-expert-1/level-mirror-level-matches-before-and-after-any-plugin-chain-free-until-10-january
 - news | Production Expert | 2026-12-14 | Dreamtonics Adds 4 New Solo Strings To Instrument X With Orchestral Strings Collection 2 | https://www.production-expert.com/production-expert-1/dreamtonics-adds-4-new-solo-strings-to-instrument-x-with-orchestral-strings-collection-2
 - news | Production Expert | 2026-12-14 | Sound Radix POWAIR 2 Review - Delta Duck, Mastering Grade Limiter, And More | https://www.production-expert.com/production-expert-1/sound-radix-powair-2-review-delta-duck-mastering-grade-limiter-and-more
+- news | Production Expert | 2026-12-15 | Experts Share Their Money-No-Object Wishlists For Christmas 2026 | https://www.production-expert.com/production-expert-1/experts-share-their-money-no-object-wishlists-for-christmas-2026
 - news | Sound On Sound | 2026-12-14 | PSPaudioware reintroduce PSP N20 | https://www.soundonsound.com/news/pspaudioware-reintroduce-psp-n20
 - news | Sound On Sound | 2026-12-14 | Orchestral Tools announce Eclectic DAW & Berlin Contextual Orchestra | https://www.soundonsound.com/news/orchestral-tools-announce-eclectic-daw-berlin-contextual-orchestra
+- news | Sound On Sound | 2026-12-15 | fedDSP release loadNgo | https://www.soundonsound.com/news/feddsp-release-loadngo
 - news | Synthtopia | 2026-12-14 | Strange Eight Adds A Mixing Desk To Elektron Digitakt & Digitone | https://www.synthtopia.com/content/2026/12/14/strange-eight-adds-a-mixing-desk-to-elektron-digitakt-digitone/
 - news | Synthtopia | 2026-12-14 | CRUX Combines Six Synthesis Engines, Multisampling & Deep Modulation In iOS Synth | https://www.synthtopia.com/content/2026/12/14/crux-combines-six-synthesis-engines-multisampling-deep-modulation-in-ios-synth/
 - news | Synthtopia | 2026-12-14 | AudioThing Introduces Patchyard Modular Instrument And Effects Rack | https://www.synthtopia.com/content/2026/12/14/audiothing-introduces-patchyard-modular-instrument-and-effects-rack/
@@ -48,3 +57,5 @@
 - news | Synthtopia | 2026-12-15 | Universal Audio Opens LUNA To Community-Built Tools With UA Universe | https://www.synthtopia.com/content/2026/12/14/universal-audio-opens-luna-to-community-built-tools-with-ua-universe/
 - news | Synthtopia | 2026-12-15 | Sampleson Stretchable Turns A Modeled Grand Piano Into An Infinite-Sustain Instrument | https://www.synthtopia.com/content/2026/12/14/sampleson-stretchable-turns-a-modeled-grand-piano-into-an-infinite-sustain-instrument/
 - news | サウンド＆レコーディング・マガジン | 2026-12-15 | イギリスのコンソール・メーカー、SOUND TECHNIQUESのHA回路を再現したマイクプリ！ WARM AUDIO Jude-MP レビュー | https://www.snrec.jp/entry/product/warm-audio_jude-mp
+- news | サウンド＆レコーディング・マガジン | 2026-12-15 | sE Electronicsより、ダイナミック・マイク「V7 Gold／V7 Nickel」「V8 Graphite Gray／V8 Black」登場。V7シリーズの新たなカラーバリエーションと、新開発のカプセルを搭載したV8シリーズ | https://www.snrec.jp/entry/2026/12/15/140000
+- news | サウンド＆レコーディング・マガジン | 2026-12-15 | 曽我部恵一のプライベート・スタジオ「Mystic Sound Of Oasis」。大量のレコードや本に囲まれながら、“この部屋ならではの音”を記録する場所 | https://www.snrec.jp/entry/ex/special/ps2027_sokabekeiichi

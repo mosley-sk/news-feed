@@ -1,7 +1,8 @@
-# energy — 2026-12-15 (Tokyo) — 23 items
+# energy — 2026-12-15 (Tokyo) — 24 items
 # kind | source | published | title | link
 
 - news | Canary Media | 2026-12-14 | California homes and businesses face tax hike for solar and batteries | https://www.canarymedia.com/articles/solar/california-tax-hike-for-solar-batteries
+- news | Canary Media | 2026-12-15 | Nation’s only commercial uranium enricher bets big on nuclear comeback | https://www.canarymedia.com/articles/nuclear/only-us-uranium-enrichment-eyes-expansion
 - news | Electrek | 2026-12-14 | Diesel’s dire days continue as Toyota electric workhorse heads down under | https://electrek.co/2026/12/14/diesels-dire-days-continue-as-toyota-electric-workhorse-heads-down-under/
 - news | Electrek | 2026-12-14 | Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead | https://electrek.co/2026/12/14/elon-musk-tesla-aws-dojo-compute-spacex/
 - news | Electrek | 2026-12-14 | Rivian takes $8,000 off the R1 Quad and throws in its Tesla FSD rival | https://electrek.co/2026/12/14/rivian-r1-quad-8000-off-free-autonomy-plus/

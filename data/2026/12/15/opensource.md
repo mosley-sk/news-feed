@@ -1,10 +1,11 @@
-# opensource — 2026-12-15 (Tokyo) — 22 items
+# opensource — 2026-12-15 (Tokyo) — 23 items
 # kind | source | published | title | link
 
 - news | 9to5Linux | 2026-12-14 | Raspberry Pi Imager 2.1 Released, No Longer Runs as Root or Administrator | https://9to5linux.com/raspberry-pi-imager-2-1-released-no-longer-runs-as-root-or-administrator
 - news | It's FOSS | 2026-12-14 | Drama Alert! Ubuntu Studio & Edubuntu Lead Quits Over Code of Conduct, Takes Site Offline | https://feed.itsfoss.com/link/24361/17569766/ubuntu-studio-edubuntu-project-lead-leaves
 - news | It's FOSS | 2026-12-14 | Portable Markdown is Like PDF But in Editable Markdown. Exactly What We Needed! | https://feed.itsfoss.com/link/24361/17569765/portable-markdown-document-format
 - news | It's FOSS | 2026-12-14 | TerraMaster D4-321 Review: A No-Fuss 4-Bay DAS That Lets Your Hard Drives Run at Full Speed | https://feed.itsfoss.com/link/24361/17569848/terramaster-d4-321-review
+- news | It's FOSS | 2026-12-15 | Oracle's VirtualBox Has Gone Quiet: 4 Commits in November and a 22-Year Developer Gone | https://feed.itsfoss.com/link/24361/17570242/virtualbox-development-slowdown
 - news | LWN.net | 2026-12-14 | Security updates for Monday | https://lwn.net/Articles/1113836/
 - news | LWN.net | 2026-12-14 | An overview of Fedora Release Engineering | https://lwn.net/Articles/1113837/
 - news | LWN.net | 2026-12-14 | Five stable kernels for Monday | https://lwn.net/Articles/1113853/
