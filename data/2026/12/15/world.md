@@ -1,4 +1,4 @@
-# world — 2026-12-15 (Tokyo) — 150 items
+# world — 2026-12-15 (Tokyo) — 167 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-14 | Iran’s supreme leader rejects top clerical rank amid power consolidation | https://www.aljazeera.com/news/2026/12/14/irans-supreme-leader-rejects-top-clerical-rank-amid-power-consolidation?traffic_source=rss
@@ -50,6 +50,15 @@
 - news | Al Jazeera | 2026-12-15 | Going days without food: Inside South Sudan’s hunger crisis | https://www.aljazeera.com/news/2026/12/15/going-days-without-food-inside-south-sudans-hunger-crisis?traffic_source=rss
 - news | Al Jazeera | 2026-12-15 | ‘Our hero’: Sister remembers David Alston, slain in Milwaukee mosque attack | https://www.aljazeera.com/news/2026/12/15/our-hero-sister-remembers-david-alston-slain-in-milwaukee-mosque-attack?traffic_source=rss
 - news | Al Jazeera | 2026-12-15 | OpenAI launches AI interface for controlling computer by voice | https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Entire police department resigns after 70-year-old woman is tasered | https://www.aljazeera.com/video/newsfeed/2026/12/15/entire-police-department-resigns-after-70-year-old-woman-is-tasered?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | IPL vs PSL: Last-minute player withdrawals, late signings, schedules, draft | https://www.aljazeera.com/sports/2026/12/15/ipl-vs-psl-last-minute-player-withdrawals-late-signings-schedules-draft?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Israeli forces arrest Al Jazeera correspondent in occupied West Bank | https://www.aljazeera.com/news/2026/12/15/israeli-forces-arrest-al-jazeera-correspondent-in-occupied-west-bank?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | 91-year-old Greek woman evicted from Athens home by Israeli owner | https://www.aljazeera.com/video/newsfeed/2026/12/15/91-year-old-greek-woman-evicted-from-athens-home-by-israeli-owner?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Colombia cuts ties with Cuba and Nicaragua, orders diplomats to leave | https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | India and US sign $500bn trade deal | https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Pakistani Kashmir protest ends, but apparent calm masks lingering tensions | https://www.aljazeera.com/news-analysis/2026/12/15/pakistani-kashmir-protest-ends-but-apparent-calm-masks-lingering-tensions?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Colombia plans to extradite four suspects to US over plot against president | https://www.aljazeera.com/news/2026/12/15/colombia-plans-to-extradite-four-suspects-to-us-over-plot-against-president?traffic_source=rss
+- news | BBC Asia | 2026-12-15 | Japan crime boss sentenced to death for directing "Luffy" robberies while detained | https://www.bbc.co.uk/news/articles/cqx2xzx1lx9ro?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Russia confirms Christmas and New Year ceasefires in Ukraine | https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Japanese choose 'storm' as nation's word of the year | https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Teenager pleads not guilty to murder of chef in New York subway attack | https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss
@@ -64,6 +73,9 @@
 - news | BBC World | 2026-12-15 | How India became the world's 'protest capital' | https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Guterres laments deepening conflict and division in farewell to United Nations | https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | First major redesign of Euro banknotes revealed | https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-15 | US signs trade deals with Vietnam and India at G20 | https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-15 | 'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94 | https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-15 | Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20 | https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-14 | How Germany's strict organ donation rules leave patients waiting | https://www.dw.com/en/how-germany-s-strict-organ-donation-rules-leave-patients-waiting/a-80210147?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-14 | India's young traders are betting on quick money, big risks | https://www.dw.com/en/india-s-young-traders-are-betting-on-quick-money-big-risks/a-80220044?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-14 | When dialogue takes courage: DW in Tanzania | https://www.dw.com/en/when-dialogue-takes-courage-dw-in-tanzania/a-80198269?maca=en-rss-en-world-4025-rdf
@@ -110,6 +122,7 @@
 - news | New York Times World | 2026-12-14 | G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit | https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit
 - news | New York Times World | 2026-12-14 | Egypt’s Journalists on Trial | https://www.nytimes.com/2026/12/14/world/egypt-journalists-g20.html
 - news | New York Times World | 2026-12-15 | From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban | https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html
+- news | New York Times World | 2026-12-15 | ‘Calling Hospital After Hospital’: South Korea’s E.R. Fix Yet to Reach Patients | https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html
 - news | The Guardian World | 2026-12-14 | AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20 | https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks
 - news | The Guardian World | 2026-12-14 | Manchester residents to be at heart of city’s discussions on reparatory justice | https://www.theguardian.com/news/2026/dec/14/manchester-residents-to-be-at-heart-of-citys-discussions-on-reparations
 - news | The Guardian World | 2026-12-14 | Half of UK’s restaurants and pubs cut or freeze Christmas menu prices to tempt customers | https://www.theguardian.com/business/2026/dec/14/half-of-uk-restaurants-and-pubs-cut-or-freeze-christmas-menu-prices-to-tempt-customers
@@ -144,6 +157,10 @@
 - news | The Guardian World | 2026-12-15 | Luke Bateman postpones book tour after backlash over ticket prices: ‘The buck starts and stops with me’ | https://www.theguardian.com/books/2026/dec/15/luke-bateman-postpones-son-of-ember-book-tour-ticket-price-backlash
 - news | The Guardian World | 2026-12-15 | Nauru Airlines accused of serious safety risk as regulator urged to ground fleet | https://www.theguardian.com/australia-news/2026/dec/15/nauru-airlines-safety-concerns-australia-off-shore-detention-naoero-ntwnfb
 - news | The Guardian World | 2026-12-15 | Experts say sniffer dogs encourage harmful drug taking at festivals. NSW police is keeping them anyway | https://www.theguardian.com/australia-news/2026/dec/15/sydney-epik-festival-deaths-nsw-police-drug-sniffer-dogs-pill-testing-ntwnfb
+- news | The Guardian World | 2026-12-15 | Should Australia follow the UK’s lead and crack down on ‘headphone dodgers’ on public transport? | https://www.theguardian.com/australia-news/2026/dec/15/australia-uk-headphone-dodgers-public-transport
+- news | The Guardian World | 2026-12-15 | Survivors struggle to find help as sexual violence surges in DRC, doctors report | https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report
+- news | The Guardian World | 2026-12-15 | Equality watchdog to take no action against Greens over ‘Zionism is racism’ motion | https://www.theguardian.com/politics/2026/dec/15/equality-watchdog-ehrc-to-take-no-action-against-greens-over-zionism-is-racism-policy
+- news | The Guardian World | 2026-12-15 | Graphic texts from Alan Jones were banter between friends, broadcaster’s defence tells court | https://www.theguardian.com/australia-news/2026/dec/15/alan-jones-trial-court-text-messages-banter-ntwnfb
 - official | UN News | 2026-12-14 | Escalating violence in Sudan’s Blue Nile displaces thousands | https://news.un.org/feed/view/en/story/2026/12/1168997
 - official | UN News | 2026-12-14 | El Niño threatens more than 2 million children in Burundi | https://news.un.org/feed/view/en/story/2026/12/1168996
 - official | UN News | 2026-12-14 | Serbia: UN official calls for investigation after deadly blast | https://news.un.org/feed/view/en/story/2026/12/1168995

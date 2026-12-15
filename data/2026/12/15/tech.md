@@ -1,4 +1,4 @@
-# tech — 2026-12-15 (Tokyo) — 141 items
+# tech — 2026-12-15 (Tokyo) — 143 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-14 | Goodbye Marathon, the Most Beautiful and Tragic Game I Ever Played | https://www.404media.co/goodbye-marathon-the-most-beautiful-and-tragic-game-i-ever-played-symbiosis-update/
@@ -102,6 +102,7 @@
 - news | Techmeme | 2026-12-15 | Sources: as Trump pushed for Huang's return, DNI Clayton connected Nvidia's counsel to Vance's national security adviser, who said Huang was not a natsec threat (New York Times) | https://www.techmeme.com/261214/p54#a261214p54
 - news | Techmeme | 2026-12-15 | A bipartisan coalition of 24 states, led by Ohio and New York, sues the CFTC, claiming its new prediction market rules unlawfully permit sports betting (Marshall Cohen/CNN) | https://www.techmeme.com/261214/p55#a261214p55
 - news | Techmeme | 2026-12-15 | Researchers: hackers used a Microsoft .NET flaw to target 80+ federal, state, and municipal government agencies in recent days, including NASA, DOE, and USPTO (Maggie Miller/Politico) | https://www.techmeme.com/261214/p56#a261214p56
+- news | Techmeme | 2026-12-15 | Software engineer Riley Walz reflects on enrolling an AI agent at an accredited online college and earning an associate degree "without learning a single thing" (Riley Walz/New York Times) | https://www.techmeme.com/261215/p1#a261215p1
 - news | The Register | 2026-12-13 | Microsoft's latest outage is mostly over | https://www.theregister.com/off-prem/2026/12/13/microsofts-latest-outage-is-mostly-over/5316267
 - news | The Register | 2026-12-14 | Remember Gumtree? Time to change that password | https://www.theregister.com/security/2026/12/14/remember-gumtree-time-to-change-that-password/5316351
 - news | The Register | 2026-12-14 | UK nuclear fusion agency pulls plug on Microsoft services after cyberattack | https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366
@@ -121,6 +122,7 @@
 - news | The Register | 2026-12-14 | Meta is ripping books apart to scan them in a desperate bid to catch up with AI competitors | https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523
 - news | The Register | 2026-12-14 | AFRINIC exits receivership as court finds election results stand | https://www.theregister.com/legal/2026/12/14/afrinic-exits-receivership-as-court-finds-election-results-stand/5316562
 - news | The Register | 2026-12-15 | Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops | https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574
+- news | The Register | 2026-12-15 | Cloudflare says the world doesn’t have enough CPUs to run agents, so it wants to use yours | https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603
 - news | The Verge | 2026-12-14 | Stack Overflow’s boss insists it isn’t dying | https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex
 - news | The Verge | 2026-12-14 | First Love is the most charming synth I’ve played in a long time | https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on
 - news | The Verge | 2026-12-14 | Publishers say Meta planned book-scanning operation to train AI on millions of titles | https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning

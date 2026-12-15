@@ -1,4 +1,4 @@
-# japan — 2026-12-15 (Tokyo) — 78 items
+# japan — 2026-12-15 (Tokyo) — 88 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-12-14 | Tankan (Dec.): Comprehensive Data Set | http://www.boj.or.jp/en/statistics/tk/tankan12b.htm
@@ -51,6 +51,9 @@
 - news | Nikkei Asia |  | Hasina's proposed return to Bangladesh adds to instability, hits India ties | https://asia.nikkei.com/politics/hasina-s-proposed-return-to-bangladesh-adds-to-instability-hits-india-ties
 - news | Nikkei Asia |  | TSMC's $265bn bet on America | https://asia.nikkei.com/spotlight/podcasts/podcast-tech-latest/tsmc-s-265bn-bet-on-america
 - news | Nikkei Asia |  | Poland PM's Beijing trip highlights nation's role as EU-China bridge | https://asia.nikkei.com/politics/international-relations/poland-pm-s-beijing-trip-highlights-nation-s-role-as-eu-china-bridge
+- news | Nikkei Asia |  | Australian lithium miners feel chill as China battery glut looms | https://asia.nikkei.com/spotlight/supply-chain/australian-lithium-miners-feel-chill-as-china-battery-glut-looms
+- news | Nikkei Asia |  | China's economy falters as consumption and investment weaken | https://asia.nikkei.com/economy/china-s-economy-falters-as-consumption-and-investment-weaken
+- news | Nikkei Asia |  | Intel works with Japan's Toray to solve chip-packaging bottleneck | https://asia.nikkei.com/business/tech/semiconductors/intel-works-with-japan-s-toray-to-solve-chip-packaging-bottleneck
 - news | The Japan Times | 2026-12-14 | When smart cities turn menacing | https://www.japantimes.co.jp/commentary/2026/12/14/world/smart-cities-turn-menacing/
 - news | The Japan Times | 2026-12-14 | ‘Free shipping’ has claimed its biggest victims | https://www.japantimes.co.jp/commentary/2026/12/14/world/free-shipping-claimed-biggest-victims/
 - news | The Japan Times | 2026-12-14 | ‘Revolving Lanterns’: A wistful record of a rapidly vanishing rural Japan | https://www.japantimes.co.jp/culture/2026/12/14/film/revolving-lanterns/
@@ -78,4 +81,11 @@
 - news | The Japan Times | 2026-12-15 | G20 summit puts Putin on defensive over Ukraine war | https://www.japantimes.co.jp/news/2026/12/15/world/g20-summit-putin-defensive-ukraine-war/
 - news | The Japan Times | 2026-12-15 | Turkey offloads Russian missiles, winning F-35 pledge from Trump | https://www.japantimes.co.jp/news/2026/12/15/world/politics/turkey-russian-missiles-f-35-trump/
 - news | The Japan Times | 2026-12-15 | Mizuho CEO targets 16% ROE to join ranks of top global banks | https://www.japantimes.co.jp/business/2026/12/15/companies/mizuho-ceo-global-investment-banking/
+- news | The Japan Times | 2026-12-15 | Manchester City lawyer ‘confident’ as club’s appeal of guilty verdict begins | https://www.japantimes.co.jp/sports/2026/12/15/soccer/man-city-lawyer-appeal/
 - news | The Japan Times | 2026-12-15 | Takaichi raise fears over pending EU moves’ effect on ally trade flows | https://www.japantimes.co.jp/business/2026/12/15/economy/japan-takaichi-concerns-eu-industrial-policies/
+- news | The Japan Times | 2026-12-15 | Takaichi and Burnham reaffirm commitment to GCAP fighter jet project | https://www.japantimes.co.jp/news/2026/12/15/japan/politics/japan-pm-takaichi-uk-meet-fighter-development/
+- news | The Japan Times | 2026-12-15 | Despite no formal Trump talks, Takaichi secures Xi handshake at G20 | https://www.japantimes.co.jp/news/2026/12/15/japan/politics/takaichi-trump-xi-g20/
+- news | The Japan Times | 2026-12-15 | Japanese business leaders consider China visit in March | https://www.japantimes.co.jp/business/2026/12/15/economy/japan-business-visit-china-march/
+- news | The Japan Times | 2026-12-15 | MLS Commissioner Don Garber reflects on legacy and league’s growth as tenure nears end | https://www.japantimes.co.jp/sports/2026/12/15/soccer/don-garber-mls-legacy/
+- news | The Japan Times | 2026-12-15 | Japan, Europe and U.S. crack down on Akira ransomware group | https://www.japantimes.co.jp/news/2026/12/15/japan/crime-legal/akira-hacker-group-crackdown/
+- news | The Japan Times | 2026-12-15 | Putin’s defense of Ukraine war gets heavy pushback at G20 | https://www.japantimes.co.jp/news/2026/12/15/world/politics/g20-putin-defense/

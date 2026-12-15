@@ -1,4 +1,4 @@
-# markets — 2026-12-15 (Tokyo) — 76 items
+# markets — 2026-12-15 (Tokyo) — 81 items
 # kind | source | published | title | link
 
 - news | CNBC Finance | 2026-12-14 | St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation | https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html
@@ -44,6 +44,11 @@
 - news | CNBC Top News | 2026-12-15 | Cloudflare CEO: AI will make the internet safer, but expect some disruption first | https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html
 - news | CNBC Top News | 2026-12-15 | China's economy shows continued weakness in November as key economic indicators disappoint | https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html
 - news | CNBC Top News | 2026-12-15 | Read the email threatening to end the Lakers' TV deal | https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html
+- news | CNBC Top News | 2026-12-15 | Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways | https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html
+- news | CNBC Top News | 2026-12-15 | Stock futures are slightly higher as investors await wholesale inflation report: Live updates | https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html
+- news | CNBC Top News | 2026-12-15 | Nvidia halts China shipments of AI chips that comply with U.S. export rules, sources say | https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html
+- news | CNBC Top News | 2026-12-15 | G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further | https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html
+- news | CNBC Top News | 2026-12-15 | Nvidia shares erase all gains since Jensen Huang returned as CEO | https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html
 - official | ECB press | 2026-12-14 | ECB adopts opinions on appointment of its future President and two Executive Board members | https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html
 - official | ECB press | 2026-12-14 | ECB selects design for new euro banknotes | https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html
 - news | MarketWatch Top Stories | 2026-12-14 | The S&P 500 will rise 21% next year, according to these strategists. Here’s what investors are getting wrong about tech stocks. | https://www.marketwatch.com/story/the-s-p-500-will-rise-21-next-year-according-to-these-strategists-heres-what-investors-are-getting-wrong-about-tech-stocks-837e23fe?mod=mw_rss_topstories

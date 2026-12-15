@@ -1,10 +1,10 @@
 # Candidates — 2026-12-15 (Tokyo) — last 24h
-# 1527 items collected, 1514 after mutes, 1393 distinct stories; top stories per section below.
+# 1567 items collected, 1553 after mutes, 1428 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (207 stories)
+## world (222 stories)
 - 6.0 | news | 3 sources: France 24; Japan Today; BBC Asia | 2026-12-14 | Earthquake in northwestern China kills scores | https://www.france24.com/en/video/20261214-earthquake-in-northwestern-china-kills-scores
   > An earthquake in China’s northwestern Gansu province on Monday killed at least 61 people. Chinese President Xi Jinping urged an “all-out” effort to rescue any victims trapped under the rubble and minimise casualties, the state news agency Xinhua reported.
   also: https://japantoday.com/category/world/strong-earthquake-hits-china%27s-gansu-province-killing-at-least-14 https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss
@@ -41,7 +41,7 @@
   > Israel's new government voted on Monday to launch an independent state investigation into the failures that led to one of the country's worst security breaches…
   also: https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss
 
-## japan (109 stories)
+## japan (118 stories)
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-14 | Japanese Government Bonds Held by the Bank of Japan | https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx
   also: http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-14 | Bank of Japan Accounts (December 10) | https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm
@@ -51,6 +51,9 @@
 - 4.0 | news | 1 sources: Japan Today | 2026-12-14 | No need to worry about funding food tax cut: Japan finance minister | https://japantoday.com/category/politics/update1-no-need-to-worry-about-funding-food-tax-cut-japan-finance-minister
   > Japanese Finance Minister Satsuki Katayama said Monday there is no need to worry about funding for the two-year food consumption tax cut, pledging to keep bond issuance within…
 - 4.0 | news | 1 sources: Nikkei Asia |  | 'Japanese First' Sanseito wins local seats with tough immigration message | https://asia.nikkei.com/politics/japanese-first-sanseito-wins-local-seats-with-tough-immigration-message
+- 4.0 | news | 3 sources: The Japan Times; Al Jazeera; CNBC Top News | 2026-12-15 | Trump signs trade deal with India, saying it is worth $500 billion | https://www.japantimes.co.jp/business/2026/12/15/trump-trade-india-500-billion/
+  > The deal could help improve relations between the two countries after months of tensions over U.S. President Donald Trump's tariffs on Indian goods.
+  also: https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-14 | Tankan shows business confidence at highest levels since 1991 | https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/
   > The strong reading sets the stage for further tightening by the Bank of Japan.
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-14 | Takaichi’s consumption tax cut bill clears Upper House despite committee rejection | https://www.japantimes.co.jp/news/2026/12/14/japan/politics/tax-cut-bill-passed-in-upper-house/
@@ -59,9 +62,8 @@
   > Japan's parliament on Monday passed a bill to cut the consumption tax on food to 1 percent from 8 percent for two years starting in April 2027 and…
 - 3.0 | news | 1 sources: Japan Today | 2026-12-14 | EU states agree new sanctions against Russia, target Moscow's answer to Starlink | https://japantoday.com/category/world/eu-states-agree-new-sanctions-against-russia-target-moscow%27s-answer-to-starlink
   > European Union countries have agreed on new sanctions against Russia targeting cryptocurrency and payment companies, banks and the military-industrial ‌complex…
-- 3.0 | news | 1 sources: Nikkei Asia |  | Vietnam strikes US trade deal with Boeing orders, tariff cuts | https://asia.nikkei.com/economy/trade/vietnam-strikes-us-trade-deal-with-boeing-orders-tariff-cuts
 
-## markets (112 stories)
+## markets (115 stories)
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-14 | ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20 | https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html
   > Dutch Prime Minister Rob Jetten plans to press Donald Trump at the G20 in Miami over proposed U.S. curbs that would impact ASML’s China sales.
 - 3.0 | news | 1 sources: CNBC Finance | 2026-12-14 | St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation | https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html
@@ -83,7 +85,7 @@
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-14 | Don't look now: Nasdaq-100 nears ‘death cross’ technical pattern | https://www.cnbc.com/2026/12/14/dont-look-now-nasdaq-100-nears-death-cross-technical-pattern.html
   > The tech-heavy Nasdaq-100 index is nearing a technical price chart pattern called a 'death cross.'
 
-## tech (225 stories)
+## tech (227 stories)
 - 7.5 | news | 4 sources: The Verge; TechCrunch; Mashable; Al Jazeera | 2026-12-14 | OpenAI claims ChatGPT will use your computer faster than you can with Skydive | https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use
   > OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done "in a fraction of the time it would take a human." It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]
   also: https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/ https://mashable.com/tech/openai-launches-skydive-faster-way-to-use-chatgpt
@@ -231,7 +233,7 @@
 - 1.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-14 | Difference in Task Performance on Sparse Speech Representations | https://arxiv.org/abs/2612.18817
   > Learning speech representations that are useful for a variety of downstream tasks has received considerable attention, due to the outstanding properties of Self-Supervised Learning (SSL) trained models. Despite advancements in modelling methods, understanding the difference in task performance on representations is limited. Mainly motivated by the no-free-lunch theorem and speech production, this…
 
-## music (119 stories)
+## music (125 stories)
 - 6.0 | news | 1 sources: Rekkerd | 2026-12-14 | Save 40% on creative audio effects by Lese at Plugin Boutique | https://rekkerd.org/creative-audio-plugin-by-lese-sale/
   > Plugin Boutique has announced an exclusive Holiday Sale on audio plugins from Lese, offering a 40% discount for the next few weeks. The Lese objective is to fill “auditory niches”. They design unique systems, built from the ground up to work a bit differently from other audio plugins. Buy now and save 40% their entire [...] The post Save 40% on creative audio effects by Lese at Plugin Boutique…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-14 | Isthmus Sound Collective JAZZCAT | https://www.kvraudio.com/product/jazzcat-by-isthmus-sound-collective?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42283
