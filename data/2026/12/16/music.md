@@ -1,4 +1,4 @@
-# music — 2026-12-16 (Tokyo) — 70 items
+# music — 2026-12-16 (Tokyo) — 76 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-15 | The 11 most unusual FREE VST plugins of 2026 | https://bedroomproducersblog.com/2026/12/15/unusual-free-plugins-2026/
@@ -47,6 +47,7 @@
 - news | MusicRadar | 2026-12-15 | “I don’t think I’ve heard such an even-handed pair of pencil mics at this price point”: Lauten Audio LA-120 V2 microphone review | https://www.musicradar.com/music-tech/microphones/i-dont-think-ive-heard-such-an-even-handed-pair-of-pencil-mics-at-this-price-point-lauten-audio-la-120-v2-microphone-review
 - news | MusicRadar | 2026-12-15 | IK Multimedia expands Tonex ecosystem with Tube Screamers and holy-grail Dumble plugins | https://www.musicradar.com/guitars/ik-multimedia-tube-screamer-tonex-collection-double-special-collection
 - news | MusicRadar | 2026-12-15 | Grunge and blues? Jared James Nichols explains why there is a common thread between them | https://www.musicradar.com/artists/jared-james-nichols-on-what-grunge-and-blues-have-in-common
+- news | Rekkerd | 2026-12-15 | The Tone Foundry Mass and driveDAT effect plugins on sale at 61% OFF | https://rekkerd.org/the-tone-foundry-mass-drivedat-effect-plugins-sale/
 - news | Rekkerd | 2026-12-15 | FREE SnapClip visual clipper plugin by NovoNotes (limited time) | https://rekkerd.org/free-snapclip-visual-clipper-plugin-by-novonotes-limited-time/
 - news | Rekkerd | 2026-12-15 | Electrosounds releases Noctra soundset for Reveal Sound Spire | https://rekkerd.org/electrosounds-releases-noctra-soundset-for-reveal-sound-spire/
 - news | Rekkerd | 2026-12-15 | Zokku DJ’s Yomi brings phrase detection and transition timing | https://rekkerd.org/zokku-djs-yomi-brings-phrase-detection-and-transition-timing/
@@ -66,6 +67,11 @@
 - news | Rekkerd | 2026-12-15 | Steinberg releases Cubasis 3.9 with new instruments and production bundle | https://rekkerd.org/steinberg-releases-cubasis-3-9-with-new-instruments-and-production-bundle/
 - news | Rekkerd | 2026-12-15 | Ugritone releases new effects: Oxidor, Improvor, Spector 740 & Splendor Seven | https://rekkerd.org/ugritone-releases-new-effects-oxidor-improvor-spector-740-splendor-seven/
 - news | Rekkerd | 2026-12-15 | Save 80% on ICONIC virtual instrument by EastWest | https://rekkerd.org/iconic-virtual-instrument-by-eastwest-sale/
+- news | Rekkerd | 2026-12-15 | Impact Soundworks End of Year Sale: Save up to 65% on virtual instruments & plugins | https://rekkerd.org/impact-soundworks-end-of-year-sale-sample-libraries-plugins/
+- news | Rekkerd | 2026-12-15 | BOOM Library Basket Sale: Save up to 30% + FREE $25 USD e-voucher | https://rekkerd.org/merry-x-mas-from-boom-library-free-25-usd-e-voucher/
+- news | Rekkerd | 2026-12-15 | Baby Audio introduces BA-Connect open-world music creation platform | https://rekkerd.org/baby-audio-introduces-ba-connect-open-world-music-creation-platform/
+- news | Rekkerd | 2026-12-15 | Save 70% on Staccato Pro AI-powered MIDI generator (lifetime license) | https://rekkerd.org/staccato-pro-ai-powered-midi-generator-lifetime-license-sale/
+- news | Rekkerd | 2026-12-15 | Arturia launches Mix VOCALS vocal processor in collaboration with Yoad Nevo | https://rekkerd.org/arturia-launches-mix-vocals-vocal-processor-in-collaboration-with-yoad-nevo/
 - news | Synth Anatomy | 2026-12-15 | Baby Audio BA-Connect: a modular synth playground without the virtual Eurorack look and feel | https://synthanatomy.com/2026/12/baby-audio-ba-connect-modular-synth-playground-without-the-virtual-eurorack-look-and-feel.html
 - news | Synth Anatomy | 2026-12-15 | Akai MPC OS 3.11: intelligent sampling, expanded synthesis, and deeper sequencing | https://synthanatomy.com/2026/12/akai-mpc-os-3-11-intelligent-sampling-expanded-synthesis-and-deeper-sequencing.html
 - news | Synth Anatomy | 2026-12-15 | u-he Tyrell Pro is now in public beta: the popular free synth plugin Tyrell N6 gets a big brother | https://synthanatomy.com/2026/12/u-he-tyrell-pro-the-popular-free-synth-plugin-tyrell-n6-gets-a-big-brother.html

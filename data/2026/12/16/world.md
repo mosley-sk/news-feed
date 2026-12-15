@@ -1,4 +1,4 @@
-# world — 2026-12-16 (Tokyo) — 91 items
+# world — 2026-12-16 (Tokyo) — 112 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-15 | OPEC says it is working to guarantee stability for oil producers and buyers | https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/15/opec-says-it-is-working-to-guarantee-stability-for-oil-producers-and-buyers?traffic_source=rss
@@ -38,6 +38,14 @@
 - news | Al Jazeera | 2026-12-15 | Russia and Ukraine free 1,000 prisoners of war | https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss
 - news | Al Jazeera | 2026-12-15 | Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20? | https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20?traffic_source=rss
 - news | Al Jazeera | 2026-12-15 | CCTV footage of teen suspects on subway before fatal attack on Chinese immi | https://www.aljazeera.com/video/newsfeed/2026/12/15/cctv-footage-of-teen-suspects-on-subway-before-fatal-attack-on-chinese-immi?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Could Sudan’s war spill into a wider conflict in the Horn of Africa? | https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Who’s in control of the Strait of Hormuz? | https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Merz: EU to keep ‘pressure’ on Russia in Ukraine peace talks | https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Residents return to wrecked homes after deadly Serbia factory blast | https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | US immigration agent who shot Alex Pretti charged with second-degree murder | https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20? | https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20? | https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss
+- news | BBC Asia | 2026-12-15 | Karan Johar on ending 'Koffee', single parenting and AI | https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Three people injured after planes clip tails at JFK airport in New York | https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Tesla's self-driving system approved for whole of EU | https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Europe votes for programme to send astronauts to space without Nasa or SpaceX | https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss
@@ -51,12 +59,18 @@
 - news | DW World | 2026-12-15 | Serbia deals with aftermath of Baric disaster in a power vacuum | https://www.dw.com/en/serbia-deals-with-aftermath-of-baric-disaster-in-a-power-vacuum/a-80230013?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-15 | Will tougher EU trade rules change Southeast Asia? | https://www.dw.com/en/will-tougher-eu-trade-rules-change-southeast-asia/a-80229847?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-15 | Israel's new PM Eisenkot stirs hopes, reservations across the region | https://www.dw.com/en/israel-s-new-pm-eisenkot-stirs-hopes-reservations-across-the-region/a-80231995?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-15 | Germany: Success of AfD puts democracy to the test | https://www.dw.com/en/germany-success-of-afd-puts-democracy-to-the-test/a-80229498?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-15 | ICC urges EU to act 'now' and protect it from looming US sanctions | https://www.france24.com/en/europe/20261215-icc-urges-eu-to-act-now-and-protect-it-against-looming-us-sanctions
 - news | France 24 | 2026-12-15 | This French town has been crowned Europe's 'Best Organic City' | https://www.france24.com/en/tv-shows/down-to-earth/20261215-this-french-town-has-been-crowned-europe-s-best-organic-city
 - news | France 24 | 2026-12-15 | Russia and Ukraine begin largest prisoner swap of war | https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says
 - news | France 24 | 2026-12-15 | The man who won’t run: Vincent Bolloré’s tightening grip on French media and the presidential race | https://www.france24.com/en/france/20261215-the-man-who-won-t-run-vincent-bollor%C3%A9-s-tightening-grip-on-french-media-and-the-presidential-race
 - news | France 24 | 2026-12-15 | Tesla surges forward in EV battle as its assisted driving system wins EU approval | https://www.france24.com/en/europe/20261215-tesla-surges-forward-in-ev-battle-as-its-assisted-driving-system-wins-eu-approval
 - news | France 24 | 2026-12-15 | Haiti’s population 'held hostage' by gangs, despite armed intervention | https://www.france24.com/en/americas/20261215-haiti-population-still-hostage-gangs-armed-intervention
+- news | France 24 | 2026-12-15 | South Africa's ambassador to US fields fallout from G20 mineral deal pitch | https://www.france24.com/en/south-africa-s-ambassador-to-us-fields-fallout-from-g20-mineral-deal-pitch
+- news | France 24 | 2026-12-15 | Zelensky says he is ready to step down if Russia ends the war | https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war
+- news | France 24 | 2026-12-15 | ‘Dozy Don’: Trump appears to fall asleep at G20 summit, sparking online mockery | https://www.france24.com/en/tv-shows/truth-or-fake/20261215-dozy-don-trump-appears-to-fall-asleep-at-g20-summit-sparking-online-mockery
+- news | France 24 | 2026-12-15 | Tesla's self-driving system wins EU-wide approval | https://www.france24.com/en/tv-shows/business/20261215-tesla-s-self-driving-system-wins-eu-wide-approval
+- news | France 24 | 2026-12-15 | Live: Russian missile attack kills 7 in Ukraine as Trump encourages Zelensky to step down | https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down
 - news | NPR World | 2026-12-15 | Rescuers in India race to reach dozens trapped underground after mine blast | https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast
 - news | NPR World | 2026-12-15 | Trump puts himself at the center of G20 in Miami | https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways
 - news | NPR World | 2026-12-15 | Saddam Hussein's interrogator reveals intimate details about the fallen dictator | https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro
@@ -68,6 +82,7 @@
 - news | New York Times World | 2026-12-15 | U.K. Orders Inquiry After Leak of Ambassador’s Trump Memo | https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html
 - news | New York Times World | 2026-12-15 | When Disaster Aid Suddenly Stops | https://www.nytimes.com/2026/12/15/climate/minnesota-fema-aid.html
 - news | New York Times World | 2026-12-15 | Why Modern Wars Last So Long | https://www.nytimes.com/2026/12/15/world/war-sudan-ukraine-drones-ice.html
+- news | New York Times World | 2026-12-15 | When the Nazis Stole Our Photo Trove | https://www.nytimes.com/2026/12/15/world/europe/nazis-nyt-photos-monuments-men.html
 - news | The Guardian World | 2026-12-15 | Venezuela announces presidential pardon for over 1,000 political prisoners | https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon
 - news | The Guardian World | 2026-12-15 | Nearly 300 killed in security operation against Haitian gangs in Carrefour | https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour
 - news | The Guardian World | 2026-12-15 | Scotland to oppose Burnham’s plans to cut UK electric vehicle targets | https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets
@@ -89,6 +104,12 @@
 - news | The Guardian World | 2026-12-15 | BBC may face further cuts under Andy Burnham’s funding plans, chair warns | https://www.theguardian.com/media/2026/dec/15/bbc-further-cuts-under-andy-burnham-funding-plans-chair-warns
 - news | The Guardian World | 2026-12-15 | Trump scrambles to get G20 summit back on track after Lavrov controversy | https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches
 - news | The Guardian World | 2026-12-15 | Privately prescribed cannabis may be riskier than illicit drug, UK advisers warn | https://www.theguardian.com/society/2026/dec/15/privately-prescribed-cannabis-risk-illicit-drug-advisers-warn
+- news | The Guardian World | 2026-12-15 | Mother of Henry Nowak’s killer faces deportation from UK | https://www.theguardian.com/uk-news/2026/dec/15/mother-of-henry-nowaks-killer-faces-deportation-from-uk
+- news | The Guardian World | 2026-12-15 | Australia’s most complained about commercials revealed | https://www.theguardian.com/australia-news/2026/dec/16/australias-most-complained-about-commercials-revealed
+- news | The Guardian World | 2026-12-15 | London tube drivers’ strike called off after last-minute talks | https://www.theguardian.com/uk-news/2026/dec/15/tube-drivers-strike-called-off-last-minute-talks-tfl-london-uk
 - official | UN News | 2026-12-15 | Security Council LIVE: ‘Libya must not become an arena for external conflict’ | https://news.un.org/feed/view/en/story/2026/12/1169006
 - official | UN News | 2026-12-15 | AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi | https://news.un.org/feed/view/en/story/2026/12/1169005
 - official | UN News | 2026-12-15 | Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds | https://news.un.org/feed/view/en/story/2026/12/1169007
+- official | UN News | 2026-12-15 | Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President | https://news.un.org/feed/view/en/story/2026/12/1169009
+- official | UN News | 2026-12-15 | Cuba facing its ‘most difficult year’ in decades | https://news.un.org/feed/view/en/story/2026/12/1169010
+- official | UN News | 2026-12-15 | Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection | https://news.un.org/feed/view/en/story/2026/12/1169008

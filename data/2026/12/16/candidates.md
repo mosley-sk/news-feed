@@ -1,24 +1,25 @@
 # Candidates — 2026-12-16 (Tokyo) — last 24h
-# 1710 items collected, 1686 after mutes, 1584 distinct stories; top stories per section below.
+# 1773 items collected, 1746 after mutes, 1640 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (232 stories)
+## world (244 stories)
+- 6.0 | news | 1 sources: Al Jazeera | 2026-12-15 | US immigration agent who shot Alex Pretti charged with second-degree murder | https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss
+  > Jesus Ochoa, 44, is accused of firing eight times at Pretti, a nurse who was observing immigration agents.
+- 6.0 | news | 3 sources: Japan Today; France 24; NPR World | 2026-12-15 | European leaders confront Putin over Ukraine war at G20 summit | https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit
+  > European leaders confronted Russian President Vladimir Putin on Monday at the G20 summit in Miami, urging him to end the war in Ukraine after he defended Moscow’s invasion during a rare video address. US President Donald Trump pushed back against the criticism, saying Kyiv must also agree to a deal.
+  also: https://japantoday.com/category/world/putin-tells-the-g20-that-russia-is-open-to-peace-with-ukraine-but-european-leaders-hit-back-hard https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine
 - 5.5 | news | 2 sources: BBC World; France 24 | 2026-12-15 | Germany's first far-right premier since Nazi era to set up 'remigration' office | https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office
   > Germany's ​new far-right state ​premier, Ulrich Siegmund, pledged to press ahead with a ​hardline ‌immigration ⁠agenda in his first ‌parliamentary address in Saxony-Anhalt on ⁠Tuesday.
   also: https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss
-- 5.5 | news | 4 sources: France 24; The Guardian World; The Japan Times; Al Jazeera | 2026-12-14 | Morocco appoints first ambassador to Israel to deepen ties | https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador
-  > Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the countries just days after Israel swore in a new government. “This is an exciting…
-  also: https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel https://www.japantimes.co.jp/news/2026/12/15/world/politics/morocco-first-israel-ambassador/
 - 5.5 | news | 4 sources: Al Jazeera; France 24; The Japan Times; BBC World | 2026-12-14 | US judge dismisses latest criminal case against former FBI director James Comey | https://www.france24.com/en/americas/20261214-us-judge-dismisses-latest-criminal-case-against-former-fbi-director-james-comey
   > A federal judge on Monday dismissed a criminal case accusing former FBI director James Comey of leaking classified information, ruling that prosecutors had missed a 10-year legal deadline. The decision marks another setback for President Donald Trump’s efforts to prosecute his perceived political adversaries.
   also: https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss https://www.japantimes.co.jp/news/2026/12/15/world/politics/judge-doj-leak-fbi-comey/
-- 4.5 | news | 2 sources: France 24; Japan Today | 2026-12-14 | Putin denies Russian 'invasion' of Ukraine in speech to G20 | https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20
-  > President Vladimir Putin on Monday insisted at a G20 summit hosted by his US counterpart Donald Trump that Russia did not invade Ukraine. Speaking by remote video link to the summit in Doral, Florida, Putin said that Russia's nearly five-year war in the country -- the biggest conflict in Europe since World War II -- is about "self-determination." "It is not about an invasion of Ukraine by Russian…
-  also: https://japantoday.com/category/world/putin-tells-the-g20-that-russia-is-open-to-peace-with-ukraine-but-european-leaders-hit-back-hard https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit
 - 4.0 | news | 1 sources: The Guardian World | 2026-12-15 | British table football champion held by ICE likely to be deported by Christmas | https://www.theguardian.com/us-news/2026/dec/15/callum-oakes-us-ice-detention-deported-christmas
   > Callum Oakes, 29, who was detained at New Orleans airport earlier this month, could face ban from US of up to 10 years A British table football champion who is detained in the US under an immigration crackdown by Donald Trump is expected to be deported by Christmas, his family has said. Callum Oakes, from Darlington, County Durham, was held by six enforcement officers at Louis Armstrong New…
+- 4.0 | official | 1 sources: UN News | 2026-12-15 | Cuba facing its ‘most difficult year’ in decades | https://news.un.org/feed/view/en/story/2026/12/1169010
+  > Health, water and food needs across Cuba have grown dramatically since US sanctions were tightened in January, in what may be the most difficult year in the…
 - 4.0 | official | 1 sources: UN News | 2026-12-14 | World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship | https://news.un.org/feed/view/en/story/2026/12/1169001
   > The human cost of Russia’s full-scale invasion of Ukraine has now reached its highest level since 2022, UN human rights chief Volker Türk said at the…
 - 4.0 | news | 1 sources: The Guardian World | 2026-12-15 | Nauru Airlines accused of serious safety risk as regulator urged to ground fleet | https://www.theguardian.com/australia-news/2026/dec/15/nauru-airlines-safety-concerns-australia-off-shore-detention-naoero-ntwnfb
@@ -32,10 +33,8 @@
   > Newborn conjoined twins in Gaza need urgent evacuation for complex surgery unavailable in the territory.
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-15 | UN report warns of AI safety risk to children’s safety | https://www.aljazeera.com/video/newsfeed/2026/12/15/un-report-warns-of-ai-safety-risk-to-childrens-safety?traffic_source=rss
   > A new UN report identifies 10 areas in which artificial intelligence could harm children.
-- 3.0 | news | 1 sources: DW World | 2026-12-15 | Can the US stop Nvidia's AI chips reaching China? | https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-world-4025-rdf
-  > How do Nvidia's advanced AI chips reach China despite US export controls? DW examines supply chain weaknesses, chip smuggling and Washington's efforts to…
 
-## japan (108 stories)
+## japan (137 stories)
 - 6.0 | news | 1 sources: Nikkei Asia |  | Fed tightening dims outlook for another US-Japan yen intervention | https://asia.nikkei.com/business/markets/currencies/fed-tightening-dims-outlook-for-another-us-japan-yen-intervention
 - 6.0 | news | 3 sources: France 24; The Japan Times; Japan Today | 2026-12-15 | North Korea to revise nuclear posture over threats from South Korea and Japan | https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan
   > North Korea said on Tuesday it would overhaul its nuclear defence strategy in response to growing military cooperation between the US, South Korea and Japan, announcing plans to accelerate its weapons programme as regional tensions rise over Japan's expanding missile capabilities.
@@ -43,6 +42,8 @@
 - 6.0 | news | 3 sources: The Japan Times; Al Jazeera; CNBC Top News | 2026-12-15 | Western leaders confront Putin over Ukraine war at Trump’s G20 summit | https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html
   > Ukrainian President Volodymyr Zelenskyy thanked European leaders for challenging Putin and urged the Trump administration to increase pressure on Moscow.
   also: https://www.japantimes.co.jp/news/2026/12/15/world/g20-summit-putin-defensive-ukraine-war/ https://www.japantimes.co.jp/news/2026/12/15/world/politics/g20-putin-defense/
+- 5.0 | news | 1 sources: Japan Today | 2026-12-15 | Japan to delay replacing Aegis destroyers as budget pressures bite, sources say | https://japantoday.com/category/politics/exclusive-japan-to-delay-replacing-aegis-destroyers-as-budget-pressures-bite-sources-say
+  > Japan plans to delay replacing four aging Aegis missile defense destroyers by several years as budget pressures force Tokyo to rethink its military spending ‌priorities, three people familiar with…
 - 4.0 | news | 1 sources: Japan Today | 2026-12-14 | No need to worry about funding food tax cut: Japan finance minister | https://japantoday.com/category/politics/update1-no-need-to-worry-about-funding-food-tax-cut-japan-finance-minister
   > Japanese Finance Minister Satsuki Katayama said Monday there is no need to worry about funding for the two-year food consumption tax cut, pledging to keep bond issuance within…
 - 4.0 | news | 1 sources: Nikkei Asia |  | 'Japanese First' Sanseito wins local seats with tough immigration message | https://asia.nikkei.com/politics/japanese-first-sanseito-wins-local-seats-with-tough-immigration-message
@@ -51,13 +52,12 @@
   also: https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-15 | Dollar briefly tops ¥162 in Tokyo | https://www.japantimes.co.jp/business/2026/12/15/economy/us-dollar-tops-162/
   > The U.S. currency last surpassed ¥162 on July 30. The weak yen at the time prompted the Japanese government and the Bank of Japan to intervene.
+- 3.0 | news | 1 sources: Japan Today | 2026-12-15 | OpenAI's leaders are pushing for a new federal agency to regulate AI tech | https://japantoday.com/category/tech/openai%27s-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech
+  > OpenAI's top executives will be in Washington on Tuesday to outline their ideas for a new U.S. government agency to help regulate artificial intelligence…
 - 3.0 | news | 1 sources: Japan Today | 2026-12-14 | EU states agree new sanctions against Russia, target Moscow's answer to Starlink | https://japantoday.com/category/world/eu-states-agree-new-sanctions-against-russia-target-moscow%27s-answer-to-starlink
   > European Union countries have agreed on new sanctions against Russia targeting cryptocurrency and payment companies, banks and the military-industrial ‌complex…
-- 3.0 | news | 1 sources: Nikkei Asia |  | Vietnam strikes US trade deal with Boeing orders, tariff cuts | https://asia.nikkei.com/economy/trade/vietnam-strikes-us-trade-deal-with-boeing-orders-tariff-cuts
-- 3.0 | news | 1 sources: The Japan Times | 2026-12-15 | Trump and Vietnam’s Lam sign trade document at Florida G20 summit | https://www.japantimes.co.jp/business/2026/12/15/trump-vietnam-to-lam-trade-g20/
-  > Trump said the pact would eliminate Vietnam's tariffs on U.S. goods. The final U.S. tariff rate on Vietnamese goods had yet to be determined.
 
-## markets (112 stories)
+## markets (123 stories)
 - 9.0 | news | 3 sources: CNBC Top News; Wired; Rolling Stone | 2026-12-15 | Border Patrol Agent Charged With Murder in Alex Pretti’s Killing | https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/
   > The Hennepin County Attorney’s Office in Minnesota announced charges on Tuesday against Jesus Ochoa, nearly a year after the shooting death of the 37-year-old nurse in Minneapolis.
   also: https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html https://www.rollingstone.com/politics/politics-news/border-patrol-agent-charged-murder-alex-pretti-killing-1235676592/
@@ -83,7 +83,12 @@
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-15 | Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts | https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories
   > Investors are worried about future AI spending, but one analyst sees Broadcom being sustained by two major customers
 
-## tech (229 stories)
+## tech (233 stories)
+- 5.0 | news | 1 sources: Techmeme | 2026-12-15 | SemiAnalysis: OpenAI's Jalapeño chip beats Nvidia's Vera Rubin NVL72 on performance per watt running Meta's Muse Spark Open in an agentic inference benchmark (@semianalysis_) | https://www.techmeme.com/261215/p45#a261215p45
+  > @semianalysis_ : SemiAnalysis: OpenAI's Jalapeño chip beats Nvidia's Vera Rubin NVL72 on performance per watt running Meta's Muse Spark Open in an agentic inference benchmark — BREAKING NEWS🚨: @OpenAI submits its FIRST Jalapeño in-house AI chip to the agentic inference benchmark (AgentX), and it gets up to 17x better perf per watt than even NVIDIA Vera Rubin NVL72 🚀 To prove that it is a…
+- 4.5 | news | 2 sources: The Verge; Techmeme | 2026-12-15 | Former Microsoft exec Joe Belfiore is back with a new AI app | https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch
+  > There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from […]
+  also: https://www.techmeme.com/261215/p42#a261215p42
 - 4.5 | blog,news | 2 sources: Hacker News (200+ points); Simon Willison | 2026-12-15 | Ask HN: How do I stop getting dumber | https://news.ycombinator.com/item?id=50906074
   > I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in general. I find myself glazing past AI logs and not really retianing any new information Comments URL:…
   also: https://simonwillison.net/2026/Dec/15/hn-50906511/
@@ -94,9 +99,9 @@
   > Earlier this month, 404 Media showed how the new Siri Recap and Live Rewind features captured conversations of strangers without their knowledge or consent. States said they were looking into the issue, and now Apple says it will delay the features’ rollout.
   also: https://mashable.com/tech/apple-pulls-live-rewind-siri-recap https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696
 - 4.0 | blog | 1 sources: Simon Willison | 2026-12-14 | Quoting Sarah Drasner | https://simonwillison.net/2026/Dec/14/sarah-drasner/
-  > AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has…
+  > AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-15 | Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy | https://arxiv.org/abs/2612.19314
-  > We present Robotic Reward-R1, a video-language reward model that reasons before it scores and that replaces the task-specific success classifier in world-model-based policy optimization without any in-domain reward training. Learned world models let Vision-Language-Action (VLA) policies improve by reinforcement learning in imagination, but the reward is still a classifier trained on labeled…
+  > We present Robotic Reward-R1, a video-language reward model that reasons before it scores and that replaces the task-specific success classifier in…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-15 | Weight-Space Programming for Autonomous Driving: From Benchmarks to a Real Car | https://arxiv.org/abs/2612.19363
   > When a neural network fails in a specific situation, the usual remedy is to collect more data of that situation and to retrain the network. Weight-space…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-15 | ChassisHarness: Physics-Aware Safe Coordination of Autonomous Driving and Intelligent Chassis | https://arxiv.org/abs/2612.19520
@@ -111,10 +116,6 @@
   > Manipulation policies learned through imitation learning excel at dexterous tasks. However, in a mobile manipulation system, navigation rarely guarantees…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-15 | Nav-RUA: A Robot-Use Agent for Generalized Navigation Tasks | https://arxiv.org/abs/2612.20497
   > A practical indoor service robot must handle diverse, sequential requests -- mapping an unfamiliar home, recalling a previously observed object, searching for…
-- 3.0 | news | 1 sources: The Verge | 2026-12-15 | Spotify announces a new Audiobooks Plus plan with an extra 30 hours of listening | https://www.theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening
-  > Spotify subscribers with Premium Individual, Premium Duo, or Premium Family plans get 15 hours of audiobook listening per month, but that can be expanded to 30…
-- 3.0 | news | 1 sources: Techmeme | 2026-12-15 | Tel Aviv-based AI testing startup Irregular raised $200M led by Greenoaks at a $1.5B valuation to expand its ~60-person staff and upgrade testing environments (Samantha Subin/CNBC) | https://www.techmeme.com/261215/p27#a261215p27
-  > Samantha Subin / CNBC : Tel Aviv-based AI testing startup Irregular raised $200M led by Greenoaks at a $1.5B valuation to expand its ~60-person staff and…
 
 ## science (127 stories)
 - 5.0 | news | 1 sources: Phys.org | 2026-12-15 | Stabilizing the tail: Toward the development of longer-lasting mRNA therapeutics | https://phys.org/news/2026-12-stabilizing-tail-longer-mrna-therapeutics.html
@@ -198,12 +199,13 @@
   > Preserving electrical contacts helps perovskite solar cells recover rather than fail when operation resumes after extreme thermal cycling. This insight guides the design and assessment of tandem solar cells for space, where performance after cycling alone may not reveal subsequent operational instability.
 - 3.0 | news | 1 sources: Electrek | 2026-12-15 | Baby, it’s cold outside – but it’s warm inside with Briggs & Stratton’s Sequoya Cross | https://electrek.co/2026/12/14/baby-its-cold-outside-but-its-warm-inside-with-briggs-strattons-sequoya-cross/
   > The snow is FINALLY starting to fall on America’s midwest, and that means physically heavy loads on branches, power lines, and more that could cause outages. On today’s episode of Quick Charge, we take a look at one of the most compelling battery options in the business. more…
+- 2.5 | news | 2 sources: Electrek; France 24 | 2026-12-15 | Tesla's self-driving system wins EU-wide approval | https://www.france24.com/en/tv-shows/business/20261215-tesla-s-self-driving-system-wins-eu-wide-approval
+  > A qualified majority of EU member states voted to approve Tesla's self-driving system, paving the way for the automaker to expand its deployment across Europe. Tesla had changed the name of the software from "Full Self-Driving" to "Assisted Driving" to avoid making drivers overly complacent. Also in the segment, Warren Buffett's will reveals the late billionaire had set aside millions for…
+  also: https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/
 - 2.5 | journal | 1 sources: Joule | 2026-12-15 | Liquid electrolytes for potassium-ion batteries | https://www.cell.com/joule/fulltext/S2542-4351(26)00472-1?rss=yes
   > Potassium-ion batteries offer opportunities for affordable, high-power energy storage owing to abundant potassium resources and compatibility with established graphite technology. However, practical deployment requires electrolytes that enable high Coulombic efficiency and long cycle life. This perspective examines the distinctive chemistry of potassium-ion electrolytes and identifies research…
 - 1.0 | news | 1 sources: Electrek | 2026-12-15 | Bosch just launched a super powerful e-bike charger for seriously fast top-ups | https://electrek.co/2026/12/15/bosch-just-launched-a-super-powerful-e-bike-charger-for-seriously-fast-top-ups/
   > If you’ve ever wished you could treat an e-bike charging stop more like a coffee break, Bosch’s new charger is getting us a lot closer. more…
-- 1.0 | news | 1 sources: Electrek | 2026-12-15 | Buick Electra is going global – but will this Chinese-built EV come to the US? | https://electrek.co/2026/12/15/buick-electra-is-going-global-but-will-this-chinese-built-ev-come-to-the-us/
-  > GM announced plans to launch its Buick Electra plug-in vehicles globally this morning, marking the start of the global expansion of the company’s Made-in-China electric cars and ultimately begging the question: will America get a taste ? more…
 
 ## space (40 stories)
 - 4.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-15 | The inner gas-disc dispersal timescale in Orion | https://arxiv.org/abs/2612.21868
@@ -228,6 +230,9 @@
   > Recent spatial audio-language models have begun to address dynamic scenes, yet grounding language in source-level spatial structure remains difficult when multiple sources move and overlap over time. Existing datasets provide limited support for reasoning over binaural scenes with source-level trajectories over azimuth, elevation, and distance, together with concurrently moving sources. Moreover,…
 
 ## music (127 stories)
+- 7.0 | news | 3 sources: Rekkerd; KVR Audio top stories; Gearnews | 2026-12-15 | Baby Audio Releases BA-Connect Beta - Open-World Music Lab | https://www.kvraudio.com/news/baby-audio-releases-ba-connect-beta---open-world-music-lab-70590?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70590
+  > Baby Audio has released BA-Connect , an open-world music lab. Baby Audio says BA-Connect lets users build the synthesizer of their dreams for use as a plugin instrument – as well as full multitrack arrangements in the BA-Connect standalone app. They says that, unlike in a traditional DAW, tracks are not isolated from one another but can fluidly share sound generators, effects and modulators…
+  also: https://rekkerd.org/baby-audio-introduces-ba-connect-open-world-music-creation-platform/ https://www.gearnews.com/baby-audio-ba-connect-synth/
 - 6.0 | news | 1 sources: KVR Audio instruments news | 2026-12-14 | DWP16 updates DWP-16 to v3.1.0 with AI agent control via MCP and interactive tutorials | https://www.kvraudio.com/news/dwp16-updates-dwp-16-to-v3-1-0-with-ai-agent-control-via-mcp-and-interactive-tutorials-70585?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70585
   > DWP16 has updated DWP-16 , its 16-channel synthesizer, sampler and sequencer for macOS and Windows, to version 3.1.0. Changes in this update Support for the Model Context Protocol (MCP) lets a compatible external AI agent with local access edit patches, sequence notes and route modulation inside the instrument. For example, a producer can ask the agent to place a kick on each beat and program…
 - 6.0 | news | 1 sources: KVR Audio effects news | 2026-12-14 | Big Man Labs updates Big Listen to v1.2 - Spotify Integration A/B Referencing | https://www.kvraudio.com/news/big-man-labs-updates-big-listen-to-v1-2---spotify-integration-a-b-referencing-70581?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70581
@@ -239,12 +244,12 @@
 - 5.5 | news | 2 sources: KVR new plugins & apps; KVR Audio top stories | 2026-12-15 | Audio Hertz releases Mo.pre Ladder Filter and Distortion Plugin (VST3, AU & AAX) | https://www.kvraudio.com/news/audio-hertz-releases-mo-pre-ladder-filter-and-distortion-plugin-vst3-au-and-aax-70599?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70599
   > Audio Hertz has released Mo.pre , a distortion plugin inspired by a hardware overdrive pedal built around the same type of ladder filter found in classic analog synthesizers. Mo.pre combines neural-modeled overdrive with a resonant ladder filter and a dedicated Tone control. The Drive, Filter, and Tone controls work together to shape both the amount and character of the distortion. A Peak switch…
   also: https://www.kvraudio.com/product/mo-pre-ladder-filter-and-distortion-by-audio-hertz?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42334
+- 5.5 | news | 2 sources: MusicRadar; Rekkerd | 2026-12-15 | Arturia launches Mix VOCALS vocal processor in collaboration with Yoad Nevo | https://rekkerd.org/arturia-launches-mix-vocals-vocal-processor-in-collaboration-with-yoad-nevo/
+  > Arturia has announced the release of an all-in-one vocal processor developed with London-based producer and mix engineer Yoad Nevo. Built around the vocal…
+  also: https://www.musicradar.com/music-tech/arturias-mix-vocals-is-an-all-in-one-vocal-processor-that-promises-release-ready-vocals-in-one-click
 - 5.5 | news | 2 sources: KVR Audio effects news; Rekkerd | 2026-12-14 | Tonefield Audio releases ToneDraw Vocal Effects Plugin for Windows and macOS | https://www.kvraudio.com/news/tonefield-audio-releases-tonedraw-vocal-effects-plugin-for-windows-and-macos-70580?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70580
-  > Tonefield Audio has released ToneDraw , a vocal effects plugin for Windows and macOS (VST3 and AU) in which effects are drawn directly onto a word in the waveform. The effect is applied only where it is drawn, and the rest of the take stays dry. Seven effects are included : Throw : echo on the end of a word. Reverse : reverse swell building into the word. Stutter : chops the word, from 1/4 to…
+  > Tonefield Audio has released ToneDraw , a vocal effects plugin for Windows and macOS (VST3 and AU) in which effects are drawn directly onto a word in the…
   also: https://www.kvraudio.com/news/tonefield-audio-tonedraw-55-99-until-december-18-70582?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70582 https://rekkerd.org/tonefield-audio-releases-tonedraw-draw-vocal-effects-straight-onto-the-waveform/
-- 5.5 | news | 2 sources: KVR Audio top stories; Gearnews | 2026-12-15 | Baby Audio Releases BA-Connect Beta - Open-World Music Lab | https://www.kvraudio.com/news/baby-audio-releases-ba-connect-beta---open-world-music-lab-70590?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70590
-  > Baby Audio has released BA-Connect , an open-world music lab. Baby Audio says BA-Connect lets users build the synthesizer of their dreams for use as a plugin…
-  also: https://www.gearnews.com/baby-audio-ba-connect-synth/
 - 4.0 | news | 1 sources: Rekkerd | 2026-12-15 | Save up to 70% on GForce Software’s virtual synthesizer instruments | https://rekkerd.org/gforce-software-virtual-synthesizer-instruments-sale/
   > AudioDeluxe has announced a limited time sale on virtual instruments from GForce Software, offering up to 70% off for the next few weeks. The sale includes…
 - 4.0 | news | 1 sources: Rekkerd | 2026-12-15 | Empirical Labs EL8 Distressor Compressor on sale for $39 USD | https://rekkerd.org/empirical-labs-el8-distressor-compressor-on-sale/
@@ -255,8 +260,6 @@
   > As part of its 6th anniversary celebration, NovoNotes is offering its clipper effect plugin as a free download for the next few weeks. Clippers can boost track…
 - 4.0 | news | 1 sources: Bedroom Producers Blog | 2026-12-15 | The 11 most unusual FREE VST plugins of 2026 | https://bedroomproducersblog.com/2026/12/15/unusual-free-plugins-2026/
   > There are way too many plugins out there these days, but most of them do something we’ve already seen done a dozen, if not hundreds, of times. So, let’s make…
-- 4.0 | news | 1 sources: MusicRadar | 2026-12-15 | Arturia's Mix VOCALS is an all-in-one vocal processor that promises "release-ready vocals in one click" | https://www.musicradar.com/music-tech/arturias-mix-vocals-is-an-all-in-one-vocal-processor-that-promises-release-ready-vocals-in-one-click
-  > Developed with producer Yoad Nevo, Mix VOCALS brings together pitch correction, dynamics, saturation, effects and more in a single plugin
 
 ## culture (105 stories)
 - 4.5 | news | 2 sources: Mashable; TechCrunch | 2026-12-15 | Claude now lets you create widgets on iOS and Android | https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/

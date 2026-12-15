@@ -1,4 +1,4 @@
-# markets — 2026-12-16 (Tokyo) — 47 items
+# markets — 2026-12-16 (Tokyo) — 61 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-15 | Tuesday, December 15, 2026: Jim Cramer discusses his next moves for the Investing Club | https://www.cnbc.com/search/?query=Tuesday,%20December%2015,%202026:%20Jim%20Cramer%20discusses%20his%20next%20moves%20for%20the%20Investing%20Club
@@ -36,6 +36,13 @@
 - news | CNBC Top News | 2026-12-15 | Border Patrol agent charged with murder of Alex Pretti in Minneapolis | https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html
 - news | CNBC Top News | 2026-12-15 | Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading | https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html
 - news | CNBC Top News | 2026-12-15 | IRS staffing shortages limit in-person help for taxpayers, federal watchdog says | https://www.cnbc.com/2026/12/15/irs-taxpayer-assistance-centers-staffing-shortages.html
+- news | CNBC Top News | 2026-12-15 | Doubts around Oracle reflect uncertainty across the entire AI trade | https://www.cnbc.com/2026/12/15/doubts-around-oracle-reflect-uncertainty-across-the-entire-ai-trade.html
+- news | CNBC Top News | 2026-12-15 | H&R Block to pay $5 million in refunds in free tax filing settlement | https://www.cnbc.com/2026/12/15/hr-block-free-tax-filing-settlement.html
+- news | CNBC Top News | 2026-12-15 | SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF | https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html
+- news | CNBC Top News | 2026-12-15 | Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts | https://www.cnbc.com/2026/12/15/kalshi-asks-supreme-court-to-send-rulings-on-sports-contracts-back-to-appeals-courts.html
+- news | CNBC Top News | 2026-12-15 | New York becomes second U.S. city to ban personalized pricing | https://www.cnbc.com/2026/12/15/new-york-bans-personalized-pricing.html
+- news | CNBC Top News | 2026-12-15 | What the Uncle Nearest case teaches founders about telling investors the truth | https://www.cnbc.com/make-it/2026/12/15/what-the-uncle-nearest-case-teaches-founders-about-telling-investors-the-truth.html
+- news | CNBC Top News | 2026-12-15 | UnitedHealth issues mixed 2027 outlook as it works on turnaround | https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html
 - news | MarketWatch Top Stories | 2026-12-15 | My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do. | https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-15 | How ‘Magic: The Gathering’ went from a niche card game to a $600 million franchise | https://www.marketwatch.com/story/how-magic-the-gathering-went-from-a-niche-card-game-to-a-600-million-franchise-81e8b603?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-15 | Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts | https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories
@@ -47,4 +54,11 @@
 - news | MarketWatch Top Stories | 2026-12-15 | Micron’s earnings will put a new memory-chip debate on display as downturn fears creep in | https://www.marketwatch.com/story/microns-earnings-will-put-a-new-memory-chip-debate-on-display-as-downturn-fears-creep-in-eae747ff?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-15 | What’s a smart way to ask for more severance pay? I’m scared they’ll retract the offer and just fire me. | https://www.marketwatch.com/story/whats-a-smart-way-to-ask-for-more-severance-pay-im-scared-theyll-retract-the-offer-and-just-fire-me-eb252dc8?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-15 | Dow and Nasdaq turn negative for 2026 as sellers seize control of the stock market | https://www.marketwatch.com/story/dow-and-nasdaq-turn-negative-for-2026-as-sellers-seize-control-of-the-stock-market-841cfe05?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-15 | Rand Paul’s new proposal: No Social Security for the children of rich people | https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-15 | Warren Buffett’s will: Radical transparency or TMI? | https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-15 | Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’ | https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-15 | The Wild Bets Feeding the Stock-Market Frenzy | https://www.wsj.com/finance/investing/the-wild-bets-feeding-the-stock-market-frenzy-96c0685c?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-15 | Dow Drifts Into Red Amid Inflation Fears | https://www.wsj.com/finance/stocks/dow-drifts-into-red-amid-inflation-fears-f3d1ad78?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-15 | Dow and Nasdaq Lose 2026 Gains Amid Tech, Inflation Fears | https://www.wsj.com/finance/stocks/dow-and-nasdaq-lose-2026-gains-amid-tech-inflation-fears-a0a638a8?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-15 | Dow Turns Red for 2026 as Fed Fears Drag Stocks | https://www.wsj.com/finance/investing/dow-turns-red-for-2026-as-fed-fears-drag-stocks-959fbae0?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-15 | Opinion | Time to Grab Putin’s Assets | https://www.wsj.com/opinion/russian-assets-europe-vladimir-putin-g-20-f835fb54?mod=rss_markets_main

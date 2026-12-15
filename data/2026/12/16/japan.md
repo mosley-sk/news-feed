@@ -1,6 +1,33 @@
-# japan — 2026-12-16 (Tokyo) — 14 items
+# japan — 2026-12-16 (Tokyo) — 44 items
 # kind | source | published | title | link
 
+- news | Japan Today | 2026-12-15 | FDA approves blood test that can look for cancer in healthy people. Should you get one? | https://japantoday.com/category/features/health/the-fda-just-approved-a-blood-test-that-can-look-for-cancer-in-healthy-people.-should-you-get-one
+- news | Japan Today | 2026-12-15 | World leaders chart own course, expose rifts with Trump at G20 | https://japantoday.com/category/world/world-leaders-chart-own-course-expose-rifts-with-trump-at-g20
+- news | Japan Today | 2026-12-15 | Lavrov tells G20 that Kyiv heads a 'Nazi regime,' praises U.S. hosts | https://japantoday.com/category/world/russia%27s-lavrov-tells-g20-that-kyiv-heads-a-%27nazi-regime%27
+- news | Japan Today | 2026-12-15 | Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of swap | https://japantoday.com/category/world/russian-delegation-arrives-in-belarus-for-pow-exchange-with-ukraine
+- news | Japan Today | 2026-12-15 | Carney rules out a bad trade deal with Trump and warns of an AI crisis at G20 summit | https://japantoday.com/category/world/carney-rules-out-a-bad-trade-deal-with-trump-and-warns-of-an-ai-crisis-at-g20-summit
+- news | Japan Today | 2026-12-15 | Trump administration cites national security in asking an appeals court to lift blocks on arch | https://japantoday.com/category/world/trump-administration-cites-national-security-in-asking-an-appeals-court-to-lift-blocks-on-arch
+- news | Japan Today | 2026-12-15 | Germany’s far-right governor lays out plans on migrants, media and gender-inclusive terms | https://japantoday.com/category/world/germany%E2%80%99s-far-right-governor-lays-out-plans-on-migrants-media-and-gender-inclusive-terms
+- news | Japan Today | 2026-12-15 | Trump administration abruptly halts disaster aid funds for Minnesota; governor calls it retribution | https://japantoday.com/category/world/trump-administration-abruptly-halts-disaster-aid-funds-for-minnesota-governor-calls-it-retribution
+- news | Japan Today | 2026-12-15 | Sudanese army drone strikes kill at least 160 fighters at Darfur camp, officials say | https://japantoday.com/category/world/sudanese-military-drone-strikes-on-a-paramilitary-camp-in-darfur-kills-at-least-160-officials-say
+- news | Japan Today | 2026-12-15 | Militants fire on vehicles on coastal highway in southwestern Pakistan, killing 10 civilians | https://japantoday.com/category/world/militants-fire-on-vehicles-on-coastal-highway-in-southwestern-pakistan-killing-10-civilians
+- news | Japan Today | 2026-12-15 | Bodies of four miners found from at least 50 trapped in Indian coal mine | https://japantoday.com/category/world/bodies-of-four-miners-found-from-at-least-50-trapped-in-indian-coal-mine
+- news | Japan Today | 2026-12-15 | Golf, equestrian and modern pentathlon may be dropped for 2032 Brisbane Games | https://japantoday.com/category/sports/ioc-puts-golf-equestrian-and-modern-pentathlon-on-the-bubble-for-2032-brisbane-games
+- news | Japan Today | 2026-12-15 | European soccer leaders to ask FIFA for minimum rest periods for players amid congested schedule | https://japantoday.com/category/sports/european-soccer-to-ask-fifa-for-minimum-rest-periods-for-players-amid-congested-schedule
+- news | Japan Today | 2026-12-15 | Djokovic to start bid for 11th Australian Open crown in Adelaide | https://japantoday.com/category/sports/djokovic-to-start-bid-for-11th-australian-open-crown-in-adelaide
+- news | Japan Today | 2026-12-15 | Takaichi, Xi speak briefly at G20 summit venue | https://japantoday.com/category/politics/update1-japan-china-leaders-speak-briefly-at-g20-summit-venue
+- news | Japan Today | 2026-12-15 | Japan to delay replacing Aegis destroyers as budget pressures bite, sources say | https://japantoday.com/category/politics/exclusive-japan-to-delay-replacing-aegis-destroyers-as-budget-pressures-bite-sources-say
+- news | Japan Today | 2026-12-15 | Honda turns down gov't request to supply business jet as defense equipment | https://japantoday.com/category/politics/urgent-honda-turns-down-gov%27t-request-to-supply-business-jet-as-defense-equipment
+- news | Japan Today | 2026-12-15 | JAL to require seat purchases for 2-year-olds on domestic flights | https://japantoday.com/category/national/update1-jal-to-require-seat-purchases-for-2-year-olds-on-domestic-flights
+- news | Japan Today | 2026-12-15 | High costs push many Americans to skip holiday travel this year, a new poll finds | https://japantoday.com/category/business/high-costs-push-many-americans-to-skip-holiday-travel-this-year-a-new-poll-finds
+- news | Japan Today | 2026-12-15 | Companies must not be allowed to use AI to fire workers, EU says | https://japantoday.com/category/tech/companies-must-not-be-allowed-to-use-ai-to-fire-workers-eu-says
+- news | Japan Today | 2026-12-15 | The jobs in the AI line of fire | https://japantoday.com/category/tech/the-jobs-in-the-ai-line-of-fire
+- news | Japan Today | 2026-12-15 | OpenAI's leaders are pushing for a new federal agency to regulate AI tech | https://japantoday.com/category/tech/openai%27s-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech
+- news | Japan Today | 2026-12-15 | Oscar shortlists feature 'Digger,' 'Dune: Part Three,' Taylor Swift and a lot of 'The Odyssey' | https://japantoday.com/category/entertainment/oscar-shortlists-feature-%27digger-%27-%27dune-part-three-%27-taylor-swift-and-a-lot-of-%27the-odyssey%27
+- news | Japan Today | 2026-12-15 | 'Always Emily': Lily Collins 'sad' to bid goodbye to iconic role | https://japantoday.com/category/entertainment/%27always-emily%27-lily-collins-%27sad%27-to-bid-goodbye-to-iconic-role
+- news | Japan Today | 2026-12-15 | 42-year-old man arrested for allegedly punching 2 boys and stealing a backpack in park | https://japantoday.com/category/crime/42-year-old-man-arrested-for-allegedly-punching-2-boys-and-stealing-a-backpack-in-park
+- news | Japan Today | 2026-12-15 | Suspect to undergo psychiatric assessment over train station killing | https://japantoday.com/category/crime/suspect-to-undergo-psychiatric-assessment-over-train-station-killing
+- news | Japan Today | 2026-12-15 | Man City routs Bradford 5-0 and advances to the English League Cup semifinals | https://japantoday.com/category/sports/man-city-routs-bradford-5-0-and-advances-to-the-english-league-cup-semifinals
 - news | Nikkei Asia |  | South Korea's HD Hyundai Electric bets $85m on US AI power boom | https://asia.nikkei.com/business/energy/south-korea-s-hd-hyundai-electric-bets-85m-on-us-ai-power-boom
 - news | Nikkei Asia |  | Honda's auto segment can fund its own investments: CFO | https://asia.nikkei.com/business/automobiles/honda-s-auto-segment-can-fund-its-own-investments-cfo
 - news | Nikkei Asia |  | Japan's Takeda to switch on autonomous AI drug R&D hub in US | https://asia.nikkei.com/business/pharmaceuticals/japan-s-takeda-to-switch-on-autonomous-ai-drug-r-d-hub-in-us
@@ -15,3 +42,6 @@
 - news | Nikkei Asia |  | Japan's Sumitomo teams with UK fund on Namibia copper mine project | https://asia.nikkei.com/business/markets/commodities/japan-s-sumitomo-teams-with-uk-fund-on-namibia-copper-mine-project
 - news | Nikkei Asia |  | China tech's rush for Singaporean identity runs into reality check | https://asia.nikkei.com/business/technology/tech-asia/china-tech-s-rush-for-singaporean-identity-runs-into-reality-check
 - news | Nikkei Asia |  | Japan's Terumo builds nearly $4bn M&A war chest to chase rivals Medtronic, J&J | https://asia.nikkei.com/business/health-care/japan-s-terumo-builds-nearly-4bn-m-a-war-chest-to-chase-rivals-medtronic-j-j
+- news | Nikkei Asia |  | Nidec delisting could derail activist lawsuit against Japanese company | https://asia.nikkei.com/business/companies/nidec-delisting-could-derail-activist-lawsuit-against-japanese-company
+- news | Nikkei Asia |  | Japan's young, wealthy shoppers splurge as middle class tightens belts | https://asia.nikkei.com/economy/japan-s-young-wealthy-shoppers-splurge-as-middle-class-tightens-belts
+- news | The Japan Times | 2026-12-15 | Takaichi meets with Trump ahead of U.S.-China summit on G20 sidelines | https://www.japantimes.co.jp/news/2026/12/16/japan/politics/takaichi-trump-g20-us-japan/
