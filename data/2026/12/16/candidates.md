@@ -1,10 +1,10 @@
 # Candidates — 2026-12-16 (Tokyo) — last 24h
-# 1896 items collected, 1869 after mutes, 1736 distinct stories; top stories per section below.
+# 1657 items collected, 1633 after mutes, 1518 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (258 stories)
+## world (223 stories)
 - 7.0 | news | 5 sources: CNBC Top News; Al Jazeera; France 24; The Japan Times +1 | 2026-12-14 | US judge dismisses latest criminal case against former FBI director James Comey | https://www.france24.com/en/americas/20261214-us-judge-dismisses-latest-criminal-case-against-former-fbi-director-james-comey
   > A federal judge on Monday dismissed a criminal case accusing former FBI director James Comey of leaking classified information, ruling that prosecutors had missed a 10-year legal deadline. The decision marks another setback for President Donald Trump’s efforts to prosecute his perceived political adversaries.
   also: https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss
@@ -23,9 +23,6 @@
 - 4.0 | news | 3 sources: Al Jazeera; NPR World; BBC World | 2026-12-14 | Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94 | https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies
   > Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy.
   also: https://www.aljazeera.com/video/newsfeed/2026/12/15/brazil-indigenous-chief-and-guardian-of-the-amazon-dies?traffic_source=rss https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss
-- 4.0 | news | 1 sources: France 24 | 2026-12-14 | David Lisnard: The 2027 French presidential hopeful rising in the polls | https://www.france24.com/en/tv-shows/a-week-in-france/20261214-david-lisnard-the-2027-french-presidential-hopeful-rising-in-the-polls
-  > With France's 2027 presidential election now just months away, a new contender on the right is gaining ground in the polls. David Lisnard, the mayor of Cannes,…
-  also: https://www.france24.com/en/video/20261214-rising-french-right-wing-hopeful-rallies-15-000-supporters-at-lyon-rally
 - 4.0 | official | 1 sources: UN News | 2026-12-14 | World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship | https://news.un.org/feed/view/en/story/2026/12/1169001
   > The human cost of Russia’s full-scale invasion of Ukraine has now reached its highest level since 2022, UN human rights chief Volker Türk said at the…
 - 4.0 | news | 1 sources: The Guardian World | 2026-12-15 | Nauru Airlines accused of serious safety risk as regulator urged to ground fleet | https://www.theguardian.com/australia-news/2026/dec/15/nauru-airlines-safety-concerns-australia-off-shore-detention-naoero-ntwnfb
@@ -36,8 +33,10 @@
   > Germany's ​new far-right state ​premier, Ulrich Siegmund, pledged to press ahead with a ​hardline ‌immigration ⁠agenda in his first ‌parliamentary address in…
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-15 | Gaza’s conjoined newborn twins need urgent evacuation | https://www.aljazeera.com/video/newsfeed/2026/12/15/gazas-conjoined-newborn-twins-need-urgent-evacuation?traffic_source=rss
   > Newborn conjoined twins in Gaza need urgent evacuation for complex surgery unavailable in the territory.
+- 3.0 | news | 1 sources: Al Jazeera | 2026-12-15 | UN report warns of AI safety risk to children’s safety | https://www.aljazeera.com/video/newsfeed/2026/12/15/un-report-warns-of-ai-safety-risk-to-childrens-safety?traffic_source=rss
+  > A new UN report identifies 10 areas in which artificial intelligence could harm children.
 
-## japan (103 stories)
+## japan (105 stories)
 - 6.0 | news | 3 sources: France 24; The Japan Times; Japan Today | 2026-12-15 | North Korea to revise nuclear posture over threats from South Korea and Japan | https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan
   > North Korea said on Tuesday it would overhaul its nuclear defence strategy in response to growing military cooperation between the US, South Korea and Japan, announcing plans to accelerate its weapons programme as regional tensions rise over Japan's expanding missile capabilities.
   also: https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/north-korea-japan-target-nuclear/ https://japantoday.com/category/politics/north-korea-to-revise-nuclear-buildup-plans-names-japan-as-target
@@ -59,7 +58,7 @@
   > Trump said the pact would eliminate Vietnam's tariffs on U.S. goods. The final U.S. tariff rate on Vietnamese goods had yet to be determined.
 - 3.0 | news | 1 sources: Nikkei Asia |  | TSMC's $265bn bet on America | https://asia.nikkei.com/spotlight/podcasts/podcast-tech-latest/tsmc-s-265bn-bet-on-america
 
-## markets (123 stories)
+## markets (110 stories)
 - 4.5 | news | 2 sources: CNBC Top News; Techmeme | 2026-12-15 | Sources: Nvidia tells Chinese customers it is halting shipments of L20, RTX Pro 5000, RTX Pro 5500, and RTX Pro 6000D, four chips compliant with US export rules (Reuters) | https://www.techmeme.com/261215/p5#a261215p5
   > Reuters : Sources: Nvidia tells Chinese customers it is halting shipments of L20, RTX Pro 5000, RTX Pro 5500, and RTX Pro 6000D, four chips compliant with US export rules — Nvidia has told Chinese customers it is suspending shipments of several AI chips that comply with US export controls …
   also: https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html
@@ -73,24 +72,22 @@
   > Canada’s inflation slowed to 2.4% in November as gasoline prices fell, strengthening the case for the Bank of Canada to hold rates steady on Jan. 27.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-15 | Here are Tuesday's biggest analyst calls: Nvidia, CoreWeave, Microsoft, Oracle, Tyson Foods, Broadcom & more | https://www.cnbc.com/2026/12/15/big-tuesday-wall-street-calls-like-nvidia.html
   > Here are Tuesday's biggest calls on Wall Street.
-- 3.0 | news | 1 sources: CNBC Top News | 2026-12-14 | ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20 | https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html
-  > Dutch Prime Minister Rob Jetten plans to press Donald Trump at the G20 in Miami over proposed U.S. curbs that would impact ASML’s China sales.
-- 3.0 | news | 1 sources: CNBC Finance | 2026-12-14 | St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation | https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html
-  > Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.
-- 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-14 | The S&P 500 will rise 21% next year, according to these strategists. Here’s what investors are getting wrong about tech stocks. | https://www.marketwatch.com/story/the-s-p-500-will-rise-21-next-year-according-to-these-strategists-heres-what-investors-are-getting-wrong-about-tech-stocks-837e23fe?mod=mw_rss_topstories
-  > A team at Oppenheimer see the benchmark index reaching 8,550 points by the end of next year on strong fundamentals.
+- 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-15 | Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts | https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories
+  > Investors are worried about future AI spending, but one analyst sees Broadcom being sustained by two major customers
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-14 | Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says | https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories
   > An analyst cut his estimates for the chip maker’s future revenue as its neocloud partners face challenges with financing.
+- 3.0 | news | 1 sources: CNBC Top News | 2026-12-14 | Oracle set to report earnings after the bell. Investors are nervous about capital costs | https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html
+  > Oracle is heading into earnings with a challenging backdrop as capital costs are rising.
+- 3.0 | news | 1 sources: CNBC Top News | 2026-12-14 | Google overhauls its Gemini AI agent to better compete with Muse and Dots | https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html
+  > Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.
 
-## tech (256 stories)
+## tech (242 stories)
 - 7.5 | news | 4 sources: The Verge; TechCrunch; Mashable; Al Jazeera | 2026-12-14 | OpenAI claims ChatGPT will use your computer faster than you can with Skydive | https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use
   > OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done "in a fraction of the time it would take a human." It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]
   also: https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/ https://mashable.com/tech/openai-launches-skydive-faster-way-to-use-chatgpt
 - 5.5 | news | 4 sources: Mashable; The Verge; Techmeme; 404 Media | 2026-12-14 | Apple is delaying Siri Recap and Live Rewind | https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind
   > Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. "We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community," Apple spokesperson […]
   also: https://mashable.com/tech/apple-pulls-live-rewind-siri-recap https://www.techmeme.com/261214/p40#a261214p40
-- 5.0 | news | 1 sources: Techmeme | 2026-12-14 | Source: Nscale has been in discussions with Nvidia about a financial guarantee that would help it secure loans to keep building a data center to serve Anthropic (Cory Weinberg/New York Times) | https://www.techmeme.com/261214/p27#a261214p27
-  > Cory Weinberg / New York Times : Source: Nscale has been in discussions with Nvidia about a financial guarantee that would help it secure loans to keep building a data center to serve Anthropic — Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing.
 - 4.5 | news | 2 sources: TechCrunch; Wired | 2026-12-14 | Google Takes on Meta’s Muse With Gemini Agent | https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/
   > Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.
   also: https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/
@@ -98,10 +95,8 @@
   > Claude : Anthropic says users can now ask Claude to build custom widgets for their iPhone, iPad, or Android home screens, available in beta on Pro, Max, and Ultra plans — You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans.
   also: https://mashable.com/tech/claude-custom-iphone-widgets
 - 4.5 | news | 2 sources: Techmeme; CNBC Top News | 2026-12-14 | Trump Media's shareholders approve the company's merger with privately held nuclear fusion company TAE Technologies, expected to formally close by week's end (Matthew Goldstein/New York Times) | https://www.techmeme.com/261214/p37#a261214p37
-  > Matthew Goldstein / New York Times : Trump Media's shareholders approve the company's merger with privately held nuclear fusion company TAE Technologies,…
+  > Matthew Goldstein / New York Times : Trump Media's shareholders approve the company's merger with privately held nuclear fusion company TAE Technologies, expected to formally close by week's end — President Trump's company is merging with TAE Technologies at a time of financial strain for Trump Media, the parent of Truth Social.
   also: https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html
-- 4.0 | news | 1 sources: The Verge | 2026-12-14 | First Love is the most charming synth I’ve played in a long time | https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on
-  > The first instrument from Reykjavik-based Love Synthesizers is a bit strange-looking. There's no keyboard, just a large touchscreen with a handful of knobs and…
 - 4.0 | news | 1 sources: TechCrunch | 2026-12-14 | Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise | https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/
   > Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.
 - 4.0 | blog | 1 sources: Simon Willison | 2026-12-14 | Quoting Sarah Drasner | https://simonwillison.net/2026/Dec/14/sarah-drasner/
@@ -116,21 +111,22 @@
   > Planning in heterogeneous robot teams requires agents to coordinate work allocation based on task requirements and their capability compositions. Adding robots…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-15 | Self-Shot In-Context Learning for Robot-Use Agents | https://arxiv.org/abs/2612.20074
   > General-purpose foundation models can act as robot-use agents that control robots through in-context demonstrations without task-specific training. However,…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-15 | REACH: Trust-Weighted Sensor Fusion through Reachability Estimation for Robust Robot Policy Learning | https://arxiv.org/abs/2612.20363
+  > Learning robot policies from offline datasets increasingly relies on multimodal observations such as multiple RGB cameras and depth sensors. While multimodal…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-15 | VLAlign: Bridging Navigation and Manipulation through a Learned Alignment Model | https://arxiv.org/abs/2612.20474
+  > Manipulation policies learned through imitation learning excel at dexterous tasks. However, in a mobile manipulation system, navigation rarely guarantees…
 
-## science (165 stories)
+## science (128 stories)
 - 4.5 | journal | 1 sources: Nature | 2026-12-15 | Who gets trusted access to frontier AI during a disease outbreak? | https://www.nature.com/articles/d41586-026-04086-9
   > Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04086-9 Who gets trusted access to frontier AI during a disease outbreak?
 - 4.5 | journal | 1 sources: Nature | 2026-12-15 | CRISPR was meant to transform medicine. What’s holding it back? | https://www.nature.com/articles/d41586-026-04036-5
   > Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04036-5 Researchers are confident that a new era of gene-editing therapies is imminent, but several hurdles stand in the way.
-- 4.5 | journal | 2 sources: Nature Communications; Nature | 2026-12-15 | Author Correction: Activation mechanism of human soluble guanylate cyclase by stimulators and activators | https://www.nature.com/articles/s41467-026-80725-z
-  > Nature Communications, Published online: 15 December 2026; doi:10.1038/s41467-026-80725-z Author Correction: Activation mechanism of human soluble guanylate cyclase by stimulators and activators
-  also: https://www.nature.com/articles/s41467-026-78970-3 https://www.nature.com/articles/s41586-026-11527-y
 - 4.5 | journal | 1 sources: Nature | 2026-12-14 | ‘Alien genius’: OpenAI’s latest maths claims stun researchers | https://www.nature.com/articles/d41586-026-04079-8
   > Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04079-8 The firm's latest papers claim to solve famous problems in number theory using connections to computer science.
 - 4.5 | journal | 1 sources: Nature Communications | 2026-12-14 | Author Correction: A second yearly booster dose of the VLA15 Lyme borreliosis vaccine candidate in healthy individuals | https://www.nature.com/articles/s41467-026-81058-7
   > Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-81058-7 Author Correction: A second yearly booster dose of the VLA15 Lyme borreliosis vaccine candidate in healthy individuals
 - 4.5 | journal | 1 sources: Nature Communications | 2026-12-15 | Subregional somatostatin-expressing neurons in thalamic reticular nucleus differentially modulate propofol anesthesia in adult male mice | https://www.nature.com/articles/s41467-026-80968-w
-  > Nature Communications, Published online: 15 December 2026; doi:10.1038/s41467-026-80968-w How thalamic reticular nucleus (TRN) modulates consciousness is not…
+  > Nature Communications, Published online: 15 December 2026; doi:10.1038/s41467-026-80968-w How thalamic reticular nucleus (TRN) modulates consciousness is not fully understood. Here authors show that somatostatin neurons in the TRN act oppositely in propofol anesthesia: anterior TRN neurons resist unconsciousness, whereas posterior TRN ones promote it, via distinct higher-order thalamic targets…
 - 4.5 | journal | 1 sources: Nature Communications | 2026-12-15 | Children Learning About Second-hand Smoke (CLASS III) : Cluster randomised controlled trial of a school-based smoke-free intervention in Bangladesh and Pakistan | https://www.nature.com/articles/s41467-026-77902-5
   > Nature Communications, Published online: 15 December 2026; doi:10.1038/s41467-026-77902-5 Authors report a two-arm, cluster-randomised open-label superiority…
 - 4.0 | news | 1 sources: Phys.org | 2026-12-15 | A new wave of 'Mach-making': New insights into the mechanisms of Mach-like wave generation | https://phys.org/news/2026-12-mach-insights-mechanisms-generation.html
@@ -139,6 +135,8 @@
   > Australia is "virtually certain" to get hotter in the coming years, stoking longer wildfires while worsening droughts and marine heat waves that leach life…
 - 4.0 | news | 1 sources: Phys.org | 2026-12-14 | Could a spacecraft surf its own gravitational waves? | https://phys.org/news/2026-12-spacecraft-surf-gravitational.html
   > The foundation of rocketry is to throw stuff in one direction to push yourself in the opposite direction. That's the case for rocket fuel, xenon or even light…
+- 3.0 | news | 1 sources: ScienceDaily top science | 2026-12-15 | Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice | https://www.sciencedaily.com/releases/2026/12/261214203101.htm
+  > A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers…
 
 ## physics (114 stories)
 - 5.5 | journal | 1 sources: Physical Review Letters | 2026-12-14 | Van Cittert–Zernike Theorem in Nonlinear Wave Mixing | http://link.aps.org/doi/10.1103/6qdv-9cg2
@@ -152,7 +150,7 @@
 - 4.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-15 | Hardware-Aware Quantum Compilation for Mixed-Sign Multilevel Retail Pricing | https://arxiv.org/abs/2612.19771
   > Multilevel retail pricing with competing substitute (cannibalization) and complementary (halo) cross-elasticities defines a frustrated spin system under global linear constraints. We simulate its compilation, classically, for quantum annealers (simulated annealing on quantized, noisy Ising Hamiltonians) and for gate-model processors running the quantum alternating operator ansatz (QAOA).…
 
-## materials (57 stories)
+## materials (56 stories)
 - 4.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-15 | Electrodynamics of magnetostatic waves in the YIG layer and in 1D magnonic crystals | https://arxiv.org/abs/2612.19946
   > An electrodynamic method for crosslinking (matching) waves and obtaining dispersion characteristics in an arbitrary direction of an external magnetic field for a shielded and free ferrite layer, as well as for a 1D magnon crystal, is considered. Layer transfer matrices, dispersion equations, electrodynamic calculations of dispersion and losses with allowance for dissipation and their comparison…
 - 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-15 | Linking Ionic Redistribution to Efficiency and Short-Circuit Current in Fast and Stabilized Current-Voltage Scans of Perovskite Solar Cells | https://arxiv.org/abs/2612.19639
@@ -162,21 +160,21 @@
 - 2.5 | journal | 1 sources: Nature Materials | 2026-12-15 | Bacteria trigger lipopeptide assembly for immune memory | https://www.nature.com/articles/s41563-026-02831-z
   > Nature Materials, Published online: 15 December 2026; doi:10.1038/s41563-026-02831-z A pathogen-triggered lipopeptide reorganizes extracellular DNA into a durable scaffold that clears drug-resistant bacteria and trains innate immunity against later infection.
 
-## biology (71 stories)
-- 5.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-14 | AI agents can edit a simulated biological brain connectome | https://www.biorxiv.org/content/10.64898/2026.12.08.772413v1?rss=1
-  > Complete wiring diagrams (connectomes) of biological brains are becoming available, and they can be turned into computer simulations. We built a method in which a general-purpose large language model edits such a wiring diagram directly. Without any training, and with only a few test simulations, it changes connections so that one function of the simulated brain changes while other functions are…
+## biology (56 stories)
 - 5.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-14 | Targeting metabolic dysfunction restores lactate dynamics, reduces microglia, and reverses amyloid-associated NREM sleep loss | https://www.biorxiv.org/content/10.64898/2026.12.11.773411v1?rss=1
   > Sleep loss and metabolic dysfunction emerge early in the progression of Alzheimer's disease (AD), yet the mechanisms linking these processes remain poorly understood. Here, we show that disrupted brain lactate dynamics are associated with microglial metabolic reprogramming and amyloid-associated NREM sleep loss and demonstrate that these abnormalities are reversible through metabolic…
-- 4.5 | journal | 1 sources: eLife | 2026-12-14 | Progressive postnatal hearing development limits early parent-offspring vocal communication in the zebra finch | https://elifesciences.org/articles/108826
-  > Acoustic communication relies critically on the receiver’s ability to hear. In precocial birds, hearing can already be functional during embryonic stages in the egg, whereas in altricial species, limited data indicate a gradual postnatal development with poor sensitivity in early hatchlings, implying even lower sensitivity in embryos. Recent research suggests that zebra finch embryos, despite…
 - 4.5 | journal | 1 sources: eLife | 2026-12-14 | An itch receptor drives melanoma | https://elifesciences.org/articles/112036
   > Mas-related GPCR X4 (MRGPRX4) is a sensory neuron-restricted receptor for cholestatic itch. Here, we identify MRGPRX4 as an unexpected melanoma driver. MRGPRX4 is upregulated in melanoma and is confined to invasive, neural-crest-like, and pre-epithelial-mesenchymal transition (EMT) states associated with dedifferentiation and therapy resistance. Ectopic MRGPRX4 expression in mouse melanocytes…
 - 4.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-14 | Modular Living Light Building Blocks for Spatially Prescribed Bioluminescence | https://www.biorxiv.org/content/10.64898/2026.12.11.773357v1?rss=1
   > Bioluminescence provides an optical sense-and-signal platform for engineered living materials (ELMs). Dinoflagellates such as Pyrocystis lunula generate flashes in response to mechanical and chemical stimuli. However, fabrication of existing living light materials rely on bulk hydrogel encapsulation, which limits control over cellular distribution and quantitative optical output. Here, we…
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-15 | Neural representations of cognition in Brocas area | https://www.biorxiv.org/content/10.64898/2026.12.07.772117v1?rss=1
-  > Brocas area has been linked to speech and language for more than a century, yet lesions confined there rarely result in lasting speech deficits. To clarify its…
+  > Brocas area has been linked to speech and language for more than a century, yet lesions confined there rarely result in lasting speech deficits. To clarify its role, we deeply sampled multiunit spiking activity from Brocas area in two BrainGate2 clinical trial participants. During spoken repetition, activity carried little information about single words (even in language-responsive sites),…
+- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-15 | Mighty Mouse: a pose foundation model for head-fixed mice that adapts without forgetting | https://www.biorxiv.org/content/10.64898/2026.12.09.772775v1?rss=1
+  > Pose estimation from animal video is typically deployed one laboratory at a time: each group annotates its own frames, trains a dedicated model de novo, and estimates only the keypoints it labeled. A model built for one laboratory's setup rarely works on another's, which limits sharing, makes rigorous comparison and replication across studies difficult, and forces every laboratory to repeat the…
+- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-15 | Roles of 12-lipoxygenase-associated lipid mediators in mood disorders and peripheral immune regulation of emotional behavior | https://www.biorxiv.org/content/10.64898/2026.12.12.773589v1?rss=1
+  > Clinical studies implicate immune cells in mood disorders, but their roles and mechanisms remain unclear. Using comprehensive lipid mediator profiling, we…
 
-## health (130 stories)
+## health (101 stories)
 - 4.5 | journal | 1 sources: Nature Medicine | 2026-12-15 | Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial | https://www.nature.com/articles/s41591-026-04802-y
   > Nature Medicine, Published online: 15 December 2026; doi:10.1038/s41591-026-04802-y The final analysis of the phase 3 CLIMB SCD-121 trial with up to 7 years of follow-up shows that CRISPR gene therapy with exagamglogene autotemcel achieved avoidance from vaso-occlusive events with a positive safety profile in 46 patients with severe sickle cell disease.
   also: https://www.nature.com/articles/s41591-026-04801-z
@@ -196,30 +194,29 @@
 - 3.0 | news | 1 sources: Medical Xpress | 2026-12-15 | After emergency surgery, intensive interventions may signal a difficult road ahead for older adults | https://medicalxpress.com/news/2026-12-emergency-surgery-intensive-interventions-difficult.html
   > Most older adults in a national study did not need an unplanned intensive intervention after emergency general surgery. These are invasive but potentially…
 
-## energy (28 stories)
-- 4.5 | journal | 1 sources: Nature Energy | 2026-12-14 | Trimodal particle packing preserves ion transport in high-loading solid-state cathodes | https://www.nature.com/articles/s41560-026-02169-5
-  > Nature Energy, Published online: 14 December 2026; doi:10.1038/s41560-026-02169-5 There is a trade-off between a high active material fraction and efficient ion transport in solid-state cathodes. Now, digital-twin analysis and particle-packing simulations reveal that this bottleneck is caused by inefficient particle packing. Using this insight, a trimodal packing architecture is designed,…
-- 3.0 | news | 1 sources: Electrek | 2026-12-14 | Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead | https://electrek.co/2026/12/14/elon-musk-tesla-aws-dojo-compute-spacex/
-  > For five years, Elon Musk told Tesla shareholders that the automaker’s Dojo supercomputer could become an Amazon Web Services-style business, renting compute to other companies. Tesla never launched it, and it shut Dojo down in August 2025. Musk does run a giant compute-rental business now. It’s at SpaceX, where renting GPUs to AI labs like Anthropic and Google brought in $7.56 billion last…
+## energy (24 stories)
 - 3.0 | news | 1 sources: Electrek | 2026-12-14 | The next Lexus LFA may not be 100% electric after all | https://electrek.co/2026/12/14/next-lexus-lfa-not-100-electric-after-all/
   > Despite the fake V-8 engine noises, the next-generation Lexus LFA was expected to be 100% battery electric. Those plans have apparently changed. more…
 - 3.0 | news | 1 sources: Electrek | 2026-12-15 | Baby, it’s cold outside – but it’s warm inside with Briggs & Stratton’s Sequoya Cross | https://electrek.co/2026/12/14/baby-its-cold-outside-but-its-warm-inside-with-briggs-strattons-sequoya-cross/
   > The snow is FINALLY starting to fall on America’s midwest, and that means physically heavy loads on branches, power lines, and more that could cause outages. On today’s episode of Quick Charge, we take a look at one of the most compelling battery options in the business. more…
-- 2.5 | journal | 1 sources: Nature Energy | 2026-12-14 | Resilience implications of consumer control of energy resources | https://www.nature.com/articles/s41560-026-02176-6
-  > Nature Energy, Published online: 14 December 2026; doi:10.1038/s41560-026-02176-6 Australia’s rapid uptake of rooftop solar and household batteries offers both opportunities and challenges for electricity system resilience, raising new tensions over control and equity. The Australian experience offers lessons for resolving technical and governance challenges of distributed energy resources in…
+- 2.5 | journal | 1 sources: Joule | 2026-12-14 | Localized condensation enables robust solar desalination under practical dilute irradiance | https://www.cell.com/joule/fulltext/S2542-4351(26)00468-X?rss=yes
+  > Condensation becomes a bottleneck in solar desalination when solar irradiance and vapor flux are low. This work introduces localized condensation to concentrate vapor at condenser apexes while rapidly removing condensate and minimizing heat loss. The resulting design sustains efficient freshwater production under realistic dilute irradiance, offering a viable path toward cost-effective solar…
+- 2.5 | journal | 1 sources: Joule | 2026-12-14 | Electron and proton transport in low-iridium anodes for proton exchange membrane water electrolysis under fluctuating loads | https://www.cell.com/joule/fulltext/S2542-4351(26)00439-3?rss=yes
+  > Reducing iridium loading is essential for scaling proton exchange membrane water electrolysis, but fluctuating renewable power exposes the fragility of electron and proton transport in thin anode layers. This article discusses transient transport mismatches that redistribute current and accelerate degradation, together with electrode design strategies spanning conductive networks, ionomer…
+- 1.0 | news | 1 sources: Electrek | 2026-12-15 | Bosch just launched a super powerful e-bike charger for seriously fast top-ups | https://electrek.co/2026/12/15/bosch-just-launched-a-super-powerful-e-bike-charger-for-seriously-fast-top-ups/
+  > If you’ve ever wished you could treat an e-bike charging stop more like a coffee break, Bosch’s new charger is getting us a lot closer. more…
 
-## space (46 stories)
+## space (39 stories)
 - 4.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-15 | The inner gas-disc dispersal timescale in Orion | https://arxiv.org/abs/2612.21868
   > The rate at which pre-main-sequence (PMS) stars stop accreting gas from their protoplanetary discs sets the timescale available for giant-planet formation. Most of the studies published so far of this timescale rely on heterogeneous compilations of clusters observed with different instruments, disc diagnostics, and age scales, and have recently been questioned as being biased by…
-- 4.0 | institute,news | 2 sources: ESA top news; Phys.org | 2026-12-14 | Dimorphos asteroid casts shade on its Didymos parent | https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/dimorphos-asteroid-casts-shade-on-its-didymos-parent
-  > Its wide spacecraft-impacted crater clearly visible, the Dimorphos moonlet casts shade onto its Didymos parent asteroid as it orbits around it in this animated sequence of images from the European Space Agency’s Hera mission for planetary defence.
-  also: https://phys.org/news/2026-12-dimorphos-asteroid-didymos-parent.html
 - 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-15 | TESS Mission Update. I. Science Overview | https://arxiv.org/abs/2612.19254
   > Since its launch in 2018, NASA's Transiting Exoplanet Survey Satellite (TESS) has been conducting an all-sky survey for transiting planets orbiting bright, nearby stars. By design, TESS targets stars that are amenable to detailed follow-up observations to determine planetary masses, orbital parameters, and atmospheric properties. In parallel, TESS provides high-cadence optical photometry for a…
 - 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-15 | Astrometric Reconnaissance of Exoplanetary Systems (ARES). II. Multi-observatory astrometry and characterization of WISE J085510.83$-$071442.5 | https://arxiv.org/abs/2612.19267
   > We present the second paper of the Astrometric Reconnaissance of Exoplanetary Systems (ARES) project, focusing on the nearest known Y dwarf, WISE J085510.83$-$071442.5 (hereafter W0855--07). We combined multi-epoch Hubble Space Telescope (HST), JWST, and Spitzer Space Telescope observations to derive high-precision astrometric parameters. We refined the astrometric parameters with respect to the…
 - 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-15 | A Pyroclastic Origin for Prometheus-Type Plumes on Io | https://arxiv.org/abs/2612.19443
   > Volcanic plumes help resurface Jupiter's moon Io, but the eruption mechanism, pyroclast sizes, and volatile content of dusty plumes such as the long-lived Prometheus plume are poorly understood. We propose a multi-stage explosive eruption model for large, vertical, dusty Io plumes and fit the plumes it predicts to Voyager 1 (1979), Galileo (1996-1999), and New Horizons (2007) images of…
+- 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-15 | A fast elementary series to compute power-law limb-darkened transiting exoplanet light curves | https://arxiv.org/abs/2612.20264
+  > Limb-darkened transit light curves are conventionally computed from complete elliptic integrals for the quadratic law or by numerical quadrature for general profiles, with neither approach providing a formal error bound. We aim to evaluate the transit flux rapidly and with a proven error bound for any stellar intensity profile expressible as a linear combination of powers of $\mu=\sqrt{1-r^2}$.…
 
 ## audio (37 stories)
 - 6.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-15 | Fish Audio Automatic Turn Detection Technical Report | https://arxiv.org/abs/2612.21921
@@ -231,9 +228,7 @@
 - 4.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-15 | SpaceSlot: Source-Aware Perception and Language Reasoning for Dynamic Binaural Scenes | https://arxiv.org/abs/2612.22501
   > Recent spatial audio-language models have begun to address dynamic scenes, yet grounding language in source-level spatial structure remains difficult when multiple sources move and overlap over time. Existing datasets provide limited support for reasoning over binaural scenes with source-level trajectories over azimuth, elevation, and distance, together with concurrently moving sources. Moreover,…
 
-## music (121 stories)
-- 6.0 | news | 1 sources: Rekkerd | 2026-12-14 | Save 40% on creative audio effects by Lese at Plugin Boutique | https://rekkerd.org/creative-audio-plugin-by-lese-sale/
-  > Plugin Boutique has announced an exclusive Holiday Sale on audio plugins from Lese, offering a 40% discount for the next few weeks. The Lese objective is to fill “auditory niches”. They design unique systems, built from the ground up to work a bit differently from other audio plugins. Buy now and save 40% their entire [...] The post Save 40% on creative audio effects by Lese at Plugin Boutique…
+## music (106 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-14 | Isthmus Sound Collective JAZZCAT | https://www.kvraudio.com/product/jazzcat-by-isthmus-sound-collective?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42283
   > JAZZCAT is a jazz chord plugin for house music. Click the cat and it writes jazz chords the way they are played, with a short melody on top, in your key, on grand pianos and electric pianos. If it is not the one, click again. Ten jazz house styles plus MINIMAL: deep, French jazz house, dub jazz, lo-fi, nu jazz, bossa house, NY garage, fast house, game fusion, jungle jazz and minimal. Leave it on…
 - 6.0 | news | 1 sources: KVR Audio instruments news | 2026-12-14 | DWP16 updates DWP-16 to v3.1.0 with AI agent control via MCP and interactive tutorials | https://www.kvraudio.com/news/dwp16-updates-dwp-16-to-v3-1-0-with-ai-agent-control-via-mcp-and-interactive-tutorials-70585?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70585
@@ -244,6 +239,9 @@
 - 5.5 | news | 2 sources: MusicRadar; MusicTech | 2026-12-15 | “The biggest launch in our company’s 7-year history”: Baby Audio’s BA-Connect lets you use its proprietary tech to design the “synth of your dreams” | https://musictech.com/news/gear/ba-connect-baby-audio/
   > “In a world where music creation is becoming more automated, BA-Connect is our vision of the antidote,” the brand explains. The post “The biggest launch in our company’s 7-year history”: Baby Audio’s BA-Connect lets you use its proprietary tech to design the “synth of your dreams” appeared first on MusicTech .
   also: https://www.musicradar.com/music-tech/baby-audios-ba-connect-lets-you-design-the-synth-of-your-dreams-with-51-modules-and-a-blank-canvas-and-its-free-for-a-limited-time
+- 5.5 | news | 2 sources: KVR new plugins & apps; KVR Audio top stories | 2026-12-15 | Audio Hertz releases Mo.pre Ladder Filter and Distortion Plugin (VST3, AU & AAX) | https://www.kvraudio.com/news/audio-hertz-releases-mo-pre-ladder-filter-and-distortion-plugin-vst3-au-and-aax-70599?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70599
+  > Audio Hertz has released Mo.pre , a distortion plugin inspired by a hardware overdrive pedal built around the same type of ladder filter found in classic analog synthesizers. Mo.pre combines neural-modeled overdrive with a resonant ladder filter and a dedicated Tone control. The Drive, Filter, and Tone controls work together to shape both the amount and character of the distortion. A Peak switch…
+  also: https://www.kvraudio.com/product/mo-pre-ladder-filter-and-distortion-by-audio-hertz?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42334
 - 5.5 | news | 2 sources: Synth Anatomy; Gearnews | 2026-12-14 | Supercritical Redshift 6: desktop analog polysynth gets Delta Wave DCO engine in firmware 2.0 | https://synthanatomy.com/2026/12/supercritical-redshift-6-desktop-analog-poly-synth-with-demon-core-and-mpe.html
   > Supercritical Redshift 6: the innovative Delta Wave DCO engine in firmware 2.0 takes the polysynth into an all-new dimension of analog synthesis. When…
   also: https://www.gearnews.com/supercritical-redshift-6-from-modular-to-desktop/
@@ -262,9 +260,7 @@
 - 4.0 | news | 1 sources: Rekkerd | 2026-12-15 | FREE SnapClip visual clipper plugin by NovoNotes (limited time) | https://rekkerd.org/free-snapclip-visual-clipper-plugin-by-novonotes-limited-time/
   > As part of its 6th anniversary celebration, NovoNotes is offering its clipper effect plugin as a free download for the next few weeks. Clippers can boost track…
 
-## culture (125 stories)
-- 3.0 | news | 1 sources: Mashable | 2026-12-14 | SNL mocks Anthropic CEO Dario Amodei with deeply awkward parody interview | https://mashable.com/entertainment/snl-anthropic-ceo-parody-interview
-  > "SNL" shared a parody interview with Anthropic CEO Dario Amodei, played by Jane Wickline.
+## culture (96 stories)
 - 3.0 | news | 1 sources: Mashable | 2026-12-14 | Trump Media is merging with a nuclear fusion company. Yes, you read that correctly. | https://mashable.com/tech/trump-media-tae-nuclear-fusion-merger
   > Trump Media shareholders approved a merger with a nuclear fusion developer. Here's what each company gets out of the deal and why Congress is asking questions.
 - 3.0 | news | 1 sources: Mashable | 2026-12-14 | No more, please: Wrapped culture is out of control | https://mashable.com/life/wrapped-end-of-year-roundups-are-out-of-control
@@ -275,10 +271,13 @@
   > Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS […]
   also: https://mashable.com/tech/apple-ios-27-3-siri
 - 2.5 | news | 2 sources: Mashable; Variety | 2026-12-15 | ‘Narnia: The Magician’s Nephew’ Trailer: Meryl Streep’s Aslan Voice and Full Look Is Revealed | https://variety.com/2026/film/news/narnia-magicians-nephew-trailer-meryl-streep-aslan-voice-1236414275/
-  > It’s almost time to head back to Narnia as Netflix has unveiled the official trailer for Greta Gerwig’s “Narnia: The Magician’s Nephew.” The footage finally…
+  > It’s almost time to head back to Narnia as Netflix has unveiled the official trailer for Greta Gerwig’s “Narnia: The Magician’s Nephew.” The footage finally reveals Meryl Streep’s Aslan after the teaser that dropped earlier this year only included the iconic lion’s silhouette. The official trailer is where fans can hear Streep’s gravely Aslan voice […]
   also: https://mashable.com/entertainment/narnia-magicians-nephew-trailer-greta-gerwig
+- 2.5 | news | 2 sources: Mashable; Variety | 2026-12-15 | Chris Evans and Chris Hemsworth Reveal Their Special ‘Avengers: Doomsday’ Privileges on Set | https://variety.com/2026/film/news/chris-evans-chris-hemsworth-avengers-doomsday-set-privileges-1236974896/
+  > All week, members of the star-studded cast of “Avengers: Doomsday” have been granted a reprieve from terribly awkward hang-outs with content creators to stop…
+  also: https://mashable.com/entertainment/chris-hemsworth-chris-evans-photobomb-family-christmas-picture
 
-## film (94 stories)
+## film (76 stories)
 - 6.0 | news | 1 sources: The Hollywood Reporter | 2026-12-15 | Black-Asian Author on Jacky Liang Tensions: “We Have Been Here Before” | https://www.hollywoodreporter.com/news/politics-news/jacky-liang-death-subway-black-asian-trial-1236777082/
   > Myra Washington, the author of 'Blasian Invasion: Racial Mixing in the Celebrity Industrial Complex,' says the aftermath of Rodney King should give us hope, as should some Hollywood entities.
 - 4.0 | news | 3 sources: MusicRadar; Variety; The Hollywood Reporter | 2026-12-14 | Dionne Warwick Retires From Performing at 86 Years Old: ‘My Feet Are Getting a Little Tired’ | https://variety.com/2026/music/news/dionee-warwick-retires-performing-1236974423/
@@ -291,12 +290,12 @@
 - 3.0 | news | 1 sources: The Hollywood Reporter | 2026-12-14 | From Beard-Grooming Kits to Brain-Teasing Puzzles, Here Are the Best Last-Minute Christmas Gifts for Husbands | https://www.hollywoodreporter.com/lifestyle/shopping/best-christmas-gifts-for-husbands-2026-prices-shop-online-1236742699/
   > Whether you're shopping on a budget or ready to splurge over $400, these picks range from practical stocking stuffers to standout surprises. Get promo codes and last-minute shipping details.
 
-## other (8 stories)
+## other (5 stories)
 - 1.0 | news | 1 sources: Atlas Obscura | 2026-12-15 | Wapping Wharf Round Floor Mosaics in Bristol, England | https://www.atlasobscura.com/places/wapping-wharf-round-floor-mosaics
   > Bristol's maritime secrets aren't all floating in its harbour or hidden inside its historic warehouses. Some are literally underfoot. Along the waterfront at Wapping Wharf, two colourful circular mosaics offer a miniature journey through the city's maritime past. Set into the pavement, these unexpected works celebrate two familiar features of Bristol's landscape: its historic harbour and the…
 - 1.0 | news | 1 sources: Aeon essays | 2026-12-15 | Structural limits | https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less
   > AlphaFold is AI’s greatest gift to science. But predicting a protein’s shape is not the same as understanding why it folds - by Gregor Greslehner Read on Aeon
-- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-14 | Historic Taftsville Covered Bridge in Woodstock, Vermont | https://www.atlasobscura.com/places/historic-taftsville-covered-bridge
-  > Just east of picturesque Woodstock, Vermont, sits the Historic Taftsville Covered Bridge. Truly one of the most beautiful and widely photographed covered bridges in the U.S. Built in 1836 by local resident Solomon Emmons III, it took the place of three previous iterations that had been lost to severe floods in 1807, 1811, and 1828. Unlike its predecessors that used standardized, patented designs,…
-- 1.0 | news | 1 sources: Aeon essays | 2026-12-14 | Do forests feel? | https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious
-  > From family networks to the wisdom of age, the study of plant intelligence is now testing the limits of Western science - by Aeon Video Watch on Aeon
+- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-14 | Fjellet P-Hus (Fjellet Parking House or Fjellet Parking Tunnel) in Tromsø, Norway | https://www.atlasobscura.com/places/fjellet-p-hus-fjellet-parking-house-or-fjellet-parking-tunnel
+  > Fjellet P-Hus is a massive underground tunnel system which spans most of Tromsø, Norway's city center. It is currently used as a parking facility with car and pedestrian access throughout the city. The complex was originally constructed during the 1980s as a dual-use facility, built primarily to function as a Cold War-era nuclear/civil shelter during emergencies and secondarily as an everyday car…
+- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-14 | Physicians’ Gallery in Edinburgh, Scotland | https://www.atlasobscura.com/places/physicians-gallery
+  > This free museum is small but it's packed with interesting stories about the weird and wonderful history of medicine, as well as modern medicine, health and the human body. The Physicians' Gallery has two rooms. In the first you'll find the temporary exhibition, which can range from topics such as death, skin, blood and infectious diseases. In the second room you'll find the permanent gallery…

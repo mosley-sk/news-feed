@@ -1,4 +1,4 @@
-# world — 2026-12-16 (Tokyo) — 30 items
+# world — 2026-12-16 (Tokyo) — 34 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-15 | OPEC says it is working to guarantee stability for oil producers and buyers | https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/15/opec-says-it-is-working-to-guarantee-stability-for-oil-producers-and-buyers?traffic_source=rss
@@ -12,6 +12,7 @@
 - news | Al Jazeera | 2026-12-15 | UN report warns of AI safety risk to children’s safety | https://www.aljazeera.com/video/newsfeed/2026/12/15/un-report-warns-of-ai-safety-risk-to-childrens-safety?traffic_source=rss
 - news | Al Jazeera | 2026-12-15 | When does a hate crime become terrorism? | https://www.aljazeera.com/video/newsfeed/2026/12/15/when-does-a-hate-crime-become-terrorism?traffic_source=rss
 - news | Al Jazeera | 2026-12-15 | Gaza’s conjoined newborn twins need urgent evacuation | https://www.aljazeera.com/video/newsfeed/2026/12/15/gazas-conjoined-newborn-twins-need-urgent-evacuation?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Israeli FM tells EU settler violence should be stopped | https://www.aljazeera.com/video/newsfeed/2026/12/15/israeli-fm-tells-eu-settler-violence-should-be-stopped?traffic_source=rss
 - news | BBC World | 2026-12-15 | Three people injured after planes clip tails at JFK airport in New York | https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Tesla's self-driving system approved for whole of EU | https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-15 | Can the US stop Nvidia's AI chips reaching China? | https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-world-4025-rdf
@@ -20,6 +21,7 @@
 - news | France 24 | 2026-12-15 | ICC urges EU to act 'now' and protect it from looming US sanctions | https://www.france24.com/en/europe/20261215-icc-urges-eu-to-act-now-and-protect-it-against-looming-us-sanctions
 - news | France 24 | 2026-12-15 | This French town has been crowned Europe's 'Best Organic City' | https://www.france24.com/en/tv-shows/down-to-earth/20261215-this-french-town-has-been-crowned-europe-s-best-organic-city
 - news | France 24 | 2026-12-15 | Russia and Ukraine begin largest prisoner swap of war | https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says
+- news | France 24 | 2026-12-15 | The man who won’t run: Vincent Bolloré’s tightening grip on French media and the presidential race | https://www.france24.com/en/france/20261215-the-man-who-won-t-run-vincent-bollor%C3%A9-s-tightening-grip-on-french-media-and-the-presidential-race
 - news | NPR World | 2026-12-15 | Rescuers in India race to reach dozens trapped underground after mine blast | https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast
 - news | New York Times World | 2026-12-15 | Venezuela Pardons More Than 1,000 People, Including Political Prisoners | https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html
 - news | The Guardian World | 2026-12-15 | Venezuela announces presidential pardon for over 1,000 political prisoners | https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon
@@ -27,7 +29,9 @@
 - news | The Guardian World | 2026-12-15 | Scotland to oppose Burnham’s plans to cut UK electric vehicle targets | https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets
 - news | The Guardian World | 2026-12-15 | Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics | https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic
 - news | The Guardian World | 2026-12-15 | Sydney father buried with baby and five other strangers, in mistake cemetery says will be difficult to fix | https://www.theguardian.com/australia-news/2026/dec/16/sydney-father-buried-in-unmarked-communal-grave-with-six-strangers
+- news | The Guardian World | 2026-12-15 | Teams race to rescue at least 50 trapped miners after India coalmine blast | https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine
 - news | The Guardian World | 2026-12-15 | Radio 4 names Clare Balding as new host of Desert Island Discs | https://www.theguardian.com/tv-and-radio/2026/dec/15/radio-4-names-clare-balding-new-host-desert-island-discs
 - news | The Guardian World | 2026-12-15 | Burnham will be baffled by ‘strategic defeat’ row about Russia. It has been the Whitehall line for years | https://www.theguardian.com/politics/2026/dec/15/burnham-strategic-defeat-russia-row-boris-johnson-mi6-nato
 - news | The Guardian World | 2026-12-15 | Germany’s first far-right state leader vows to open office to oversee mass deportations | https://www.theguardian.com/world/2026/dec/15/afd-state-leader-office-mass-deportations
 - news | The Guardian World | 2026-12-15 | £9.1bn car finance compensation scheme scrapped: what happens with payouts? | https://www.theguardian.com/business/2026/dec/15/car-finance-compensation-scheme-payouts-drivers-fca
+- news | The Guardian World | 2026-12-15 | Guardian telethon helps push charity appeal donations beyond £250,000 | https://www.theguardian.com/society/2026/dec/15/guardian-telethon-charity-appeal-donations

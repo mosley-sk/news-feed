@@ -1,7 +1,9 @@
-# music — 2026-12-16 (Tokyo) — 15 items
+# music — 2026-12-16 (Tokyo) — 19 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-15 | The 11 most unusual FREE VST plugins of 2026 | https://bedroomproducersblog.com/2026/12/15/unusual-free-plugins-2026/
+- news | KVR Audio instruments news | 2026-12-15 | Acrona Audio Houzy 35% off until December 31 | https://www.kvraudio.com/news/acrona-audio-houzy-35-off-until-december-31-70594?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70594
+- news | KVR Audio top stories | 2026-12-15 | Audio Hertz releases Mo.pre Ladder Filter and Distortion Plugin (VST3, AU & AAX) | https://www.kvraudio.com/news/audio-hertz-releases-mo-pre-ladder-filter-and-distortion-plugin-vst3-au-and-aax-70599?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70599
 - news | KVR new plugins & apps | 2026-12-15 | Creature From The Black Harmony Studio | https://www.kvraudio.com/product/harmony-studio-by-creature-from-the-black?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42333
 - news | KVR new plugins & apps | 2026-12-15 | Audio Hertz Mo.pre Ladder Filter and Distortion | https://www.kvraudio.com/product/mo-pre-ladder-filter-and-distortion-by-audio-hertz?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42334
 - news | KVR new plugins & apps | 2026-12-15 | B2K Vekt Tone | https://www.kvraudio.com/product/vekt-tone-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42335
@@ -16,3 +18,5 @@
 - news | Rekkerd | 2026-12-15 | Save up to 70% on GForce Software’s virtual synthesizer instruments | https://rekkerd.org/gforce-software-virtual-synthesizer-instruments-sale/
 - news | Rekkerd | 2026-12-15 | UltraSphere virtual instrument by Sample Logic on sale at 83% OFF | https://rekkerd.org/sample-logic-ultrasphere-soundscape-designer-plugin-sale/
 - news | Rekkerd | 2026-12-15 | Sonuscore updates LUX Orchestral Strings to v1.2 + Save up to 40% | https://rekkerd.org/sonuscore-updates-lux-orchestral-strings-to-v1-2/
+- news | Rekkerd | 2026-12-15 | UVI releases Toy Suite 2 ultimate musical toy collection | https://rekkerd.org/uvi-releases-toy-suite-2-ultimate-musical-toy-collection/
+- news | Rekkerd | 2026-12-15 | Waterharp Xpressions for Kontakt by Sample Logic on sale for $29 USD | https://rekkerd.org/waterharp-xpressions-for-kontakt-by-sample-logic-on-sale/
