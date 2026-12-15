@@ -1,27 +1,52 @@
-# tech — 2026-12-16 (Tokyo) — 24 items
+# tech — 2026-12-16 (Tokyo) — 49 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-15 | Impact: Apple Delays AI Always Listening Features | https://www.404media.co/impact-apple-delays-ai-always-listening-features/
 - news | Ars Technica | 2026-12-15 | A majestic Aslan is front and center in new Magician's Nephew trailer | https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/
 - news | Ars Technica | 2026-12-15 | The satellite launch market is broken—how might we fix it? | https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/
 - news | Ars Technica | 2026-12-15 | Arctic saw record greening, worsening ocean acidification in 2026 | https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/
+- news | Ars Technica | 2026-12-15 | Neanderthals used ocher to work reindeer hides during the last Ice Age | https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/
 - news | Hacker News (200+ points) | 2026-12-11 | How to get P-384 certificates from Let's Encrypt | https://sslboard.com/blog/p384-certificates-lets-encrypt.md/
 - news | Hacker News (200+ points) | 2026-12-15 | Principles of Loop Engineering | https://jonathannen.com/principles-of-loop-engineering/
+- news | Hacker News (200+ points) | 2026-12-15 | Researcher releases iOS zero-day after no response from Apple | https://github.com/lostfnm/hotd0g
+- blog | Hugging Face blog | 2026-12-15 | Introducing Diffusers.js: local image, video and music generation in your browser | https://huggingface.co/blog/diffusersjs
+- blog | Hugging Face blog | 2026-12-15 | Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB | https://huggingface.co/blog/phonon-small
 - blog | Hugging Face blog | 2026-12-15 | Building Robust and Domain-Adapted Tabular Foundation Models | https://huggingface.co/blog/ibm-research/rad-tfm
+- blog | Hugging Face blog | 2026-12-15 | Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation | https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm
 - news | IEEE Spectrum | 2026-12-15 | How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors | https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots
 - blog | OpenAI news | 2026-12-15 | AI use is accelerating. So is the gap between companies. | https://openai.com/index/enterprise-ai-in-2027
+- blog | OpenAI news | 2026-12-15 | How Meesho lets AI clear low-risk pull requests | https://openai.com/business/customer-stories/meesho-code-review-codex
 - news | TechCrunch | 2026-12-15 | Freebuff raises $15M as it bets ads can pay for free AI tools | https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/
 - news | TechCrunch | 2026-12-15 | MetLife confirms data breach after November cyberattack | https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/
 - news | TechCrunch | 2026-12-15 | Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays | https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/
 - news | TechCrunch | 2026-12-15 | Nvidia reportedly pauses AI chip shipments to China | https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/
+- news | TechCrunch | 2026-12-15 | Apple expands the App Store’s business model by letting devs offer group subscriptions | https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/
+- news | TechCrunch | 2026-12-15 | GM’s CEO succession plans are being shaped by AI, autonomy, and robotics | https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/
+- news | TechCrunch | 2026-12-15 | Tesla gets green light to sell its assisted driving software across the EU | https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/
 - news | Techmeme | 2026-12-15 | Global crime groups are targeting AI chips and crypto hardware via US cargo theft, often in transit; in November 2025, $3.8M of Supermicro servers disappeared (Bloomberg) | https://www.techmeme.com/261215/p25#a261215p25
 - news | Techmeme | 2026-12-15 | Auckland-founded Halter, which makes AI cow collars for remote herding, raised a $255M Series F co-led by Iconiq, DST, and Blackbird at a $5.3B valuation (Rebecca Torrence/Bloomberg) | https://www.techmeme.com/261215/p26#a261215p26
 - news | Techmeme | 2026-12-15 | Tel Aviv-based AI testing startup Irregular raised $200M led by Greenoaks at a $1.5B valuation to expand its ~60-person staff and upgrade testing environments (Samantha Subin/CNBC) | https://www.techmeme.com/261215/p27#a261215p27
 - news | Techmeme | 2026-12-15 | A draft G20 communique refers to AI as "Super Intelligence" in the text; a footnote says it adopted the terminology "out of respect for the US presidency" (Alberto Nardelli/Bloomberg) | https://www.techmeme.com/261215/p28#a261215p28
 - news | Techmeme | 2026-12-15 | The NYT strikes an AI licensing deal with Google; source: the multiyear deal lets Google train models on NYT text and show real-time summaries and excerpts (A.J. Katz/TheWrap) | https://www.techmeme.com/261215/p29#a261215p29
+- news | Techmeme | 2026-12-15 | SentiLink, which helps 14 of the 15 largest US banks flag identity theft and other fraud, hit a $1B valuation in a $70M secondary sale, up from $430M in 2021 (Jeff Kauflin/Forbes) | https://www.techmeme.com/261215/p30#a261215p30
+- news | Techmeme | 2026-12-15 | GPT-6.3 Astra users praise it for conversation, coding, 3D, music, and its persistent mode, but some report increased sycophancy and broader misalignment issues (Zvi Mowshowitz/Don't Worry About the Vase) | https://www.techmeme.com/261215/p31#a261215p31
+- news | Techmeme | 2026-12-15 | At the G20, Trump says the US "rejects any attempt to construct a globalist regime to restrict or overregulate SI" and he will discuss guardrails with Xi (Reuters) | https://www.techmeme.com/261215/p32#a261215p32
+- news | Techmeme | 2026-12-15 | AI interpretability startup Goodfire raised $200M led by NEA at a $2.1B post-money valuation and says it plans to spend $10M+ to reverse-engineer a Qwen model (Reed Albergotti/Semafor) | https://www.techmeme.com/261215/p33#a261215p33
+- news | Techmeme | 2026-12-15 | Nvidia releases Nemotron 3.5 Decision, an open 8.5B-parameter decision model built on Mistral with a 128K context window and fast and accurate modes (Frederic Lardinois/The New Stack) | https://www.techmeme.com/261215/p34#a261215p34
 - news | The Register | 2026-12-15 | Backblaze says AI hard disk shortage limits its choice of drives | https://www.theregister.com/storage/2026/12/15/backblaze-says-ai-hard-disk-shortage-limits-its-choice-of-drives/5316684
 - news | The Register | 2026-12-15 | Data-grabbing grinches target Sainsbury's Christmas food orders | https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723
+- news | The Register | 2026-12-15 | Apple delays Watch features that overheard more than wearers bargained for | https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696
+- news | The Register | 2026-12-15 | AI agents: be prepared to fail | https://www.theregister.com/ai-and-ml/2026/12/15/sponsored-ai-agents-be-prepared-to-fail/5315802
+- news | The Register | 2026-12-15 | Windows 11 throws a TPM tantrum after November update | https://www.theregister.com/os-platforms/2026/12/15/windows-11-throws-a-tpm-tantrum-after-november-update/5316678
+- news | The Register | 2026-12-15 | Mailbird tells Windows users to reinstall OS after malware found in official downloads | https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702
 - news | The Verge | 2026-12-15 | Spotify announces a new Audiobooks Plus plan with an extra 30 hours of listening | https://www.theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening
 - news | The Verge | 2026-12-15 | Apple begins shipping Mac Minis assembled in Houston | https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston
 - news | The Verge | 2026-12-15 | Tesla gets the green light for FSD rollout in Europe | https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout
 - news | The Verge | 2026-12-15 | The Dia browser is going all in on the split screen | https://www.theverge.com/tech/1056331/dia-browser-splits-ai
+- news | The Verge | 2026-12-15 | Public’s new trading platform is built around AI | https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform
+- news | The Verge | 2026-12-15 | Former Microsoft exec Joe Belfiore is back with a new AI app | https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch
+- news | The Verge | 2026-12-15 | Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping | https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots
+- news | The Verge | 2026-12-15 | I tried Apple’s new indoor security camera | https://www.theverge.com/tech/1056241/apple-home-collection-lg-indoor-camera-hands-on
+- news | Wired | 2026-12-15 | Science Corp. Is Making a ‘Living’ Brain Implant | https://www.wired.com/story/science-corp-living-brain-implant/
+- news | Wired | 2026-12-15 | ‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s | https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/
+- news | Wired | 2026-12-15 | Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying Powers | https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/

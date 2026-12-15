@@ -1,4 +1,4 @@
-# world — 2026-12-16 (Tokyo) — 34 items
+# world — 2026-12-16 (Tokyo) — 63 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-15 | OPEC says it is working to guarantee stability for oil producers and buyers | https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/15/opec-says-it-is-working-to-guarantee-stability-for-oil-producers-and-buyers?traffic_source=rss
@@ -13,8 +13,26 @@
 - news | Al Jazeera | 2026-12-15 | When does a hate crime become terrorism? | https://www.aljazeera.com/video/newsfeed/2026/12/15/when-does-a-hate-crime-become-terrorism?traffic_source=rss
 - news | Al Jazeera | 2026-12-15 | Gaza’s conjoined newborn twins need urgent evacuation | https://www.aljazeera.com/video/newsfeed/2026/12/15/gazas-conjoined-newborn-twins-need-urgent-evacuation?traffic_source=rss
 - news | Al Jazeera | 2026-12-15 | Israeli FM tells EU settler violence should be stopped | https://www.aljazeera.com/video/newsfeed/2026/12/15/israeli-fm-tells-eu-settler-violence-should-be-stopped?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Woman and child narrowly escape oncoming train in Australia | https://www.aljazeera.com/video/newsfeed/2026/12/15/woman-and-child-narrowly-escape-oncoming-train-in-australia?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | How Florida’s crackdown on CAIR could have consequences beyond US Muslims | https://www.aljazeera.com/news/2026/12/15/how-floridas-crackdown-on-cair-could-have-consequences-beyond-us-muslims?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | More than 50 injured in explosion at concert in Colombia | https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Same city, new fight for Algeria’s Olympic champion Imane Khelif | https://www.aljazeera.com/video/newsfeed/2026/12/15/same-city-new-fight-for-algerias-olympic-champion-imane-khelif?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Jerusalem Daily: Israel arrests 100 Palestinians including two journalists | https://www.aljazeera.com/video/newsfeed/2026/12/15/jerusalem-daily-israel-arrests-100-palestinians-including-two-journalists?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Planes collide at JFK Airport, injuring three | https://www.aljazeera.com/video/newsfeed/2026/12/15/planes-collide-at-jfk-airport-injuring-three?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | EU and Israel to reset ties as Kallas says new government ‘wants change’ | https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Russia and Ukraine conduct largest prisoner swap of war | https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Stellantis cuts North American production amid vehicle backlog | https://www.aljazeera.com/economy/2026/12/15/stellantis-cuts-north-american-production-amid-vehicle-backlog?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Canada, Brazil announce launch of bilateral free trade deal negotiations | https://www.aljazeera.com/news/2026/12/15/canada-announces-free-trade-deal-negotiations-with-brazil?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | UN rights chief decries death toll of nearly 300 in Haiti anti-gang drive | https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Trump says Turkiye’s purchase of F-35s ‘all set to go’ | https://www.aljazeera.com/news/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to-go?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Toxic gas stalls rescue of 50 miners trapped in India coal mine | https://www.aljazeera.com/video/newsfeed/2026/12/15/toxic-gas-stalls-rescue-of-50-miners-trapped-in-india-coal-mine?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | French MP decries inaction over babies dying from cold in Gaza | https://www.aljazeera.com/video/newsfeed/2026/12/15/french-mp-decries-inaction-over-babies-dying-from-cold-in-gaza?traffic_source=rss
 - news | BBC World | 2026-12-15 | Three people injured after planes clip tails at JFK airport in New York | https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Tesla's self-driving system approved for whole of EU | https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-15 | Belgium confirms raids on houses linked to DR Congo president | https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-15 | AfD premier plans office to organise 'remigration' from eastern German state | https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-15 | Trump agrees to answer questions under oath in BBC defamation lawsuit | https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-15 | UN decries Haiti raids that killed nearly 300 people | https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-15 | Can the US stop Nvidia's AI chips reaching China? | https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-15 | Serbia deals with aftermath of Baric disaster in a power vacuum | https://www.dw.com/en/serbia-deals-with-aftermath-of-baric-disaster-in-a-power-vacuum/a-80230013?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-15 | Will tougher EU trade rules change Southeast Asia? | https://www.dw.com/en/will-tougher-eu-trade-rules-change-southeast-asia/a-80229847?maca=en-rss-en-world-4025-rdf
@@ -22,8 +40,14 @@
 - news | France 24 | 2026-12-15 | This French town has been crowned Europe's 'Best Organic City' | https://www.france24.com/en/tv-shows/down-to-earth/20261215-this-french-town-has-been-crowned-europe-s-best-organic-city
 - news | France 24 | 2026-12-15 | Russia and Ukraine begin largest prisoner swap of war | https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says
 - news | France 24 | 2026-12-15 | The man who won’t run: Vincent Bolloré’s tightening grip on French media and the presidential race | https://www.france24.com/en/france/20261215-the-man-who-won-t-run-vincent-bollor%C3%A9-s-tightening-grip-on-french-media-and-the-presidential-race
+- news | France 24 | 2026-12-15 | Tesla surges forward in EV battle as its assisted driving system wins EU approval | https://www.france24.com/en/europe/20261215-tesla-surges-forward-in-ev-battle-as-its-assisted-driving-system-wins-eu-approval
+- news | France 24 | 2026-12-15 | Haiti’s population 'held hostage' by gangs, despite armed intervention | https://www.france24.com/en/americas/20261215-haiti-population-still-hostage-gangs-armed-intervention
 - news | NPR World | 2026-12-15 | Rescuers in India race to reach dozens trapped underground after mine blast | https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast
+- news | NPR World | 2026-12-15 | Trump puts himself at the center of G20 in Miami | https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways
 - news | New York Times World | 2026-12-15 | Venezuela Pardons More Than 1,000 People, Including Political Prisoners | https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html
+- news | New York Times World | 2026-12-15 | Man Who Fled to U.S. Over Persecution as a Christian Faces Return to Eritrea | https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html
+- news | New York Times World | 2026-12-15 | With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates | https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html
+- news | New York Times World | 2026-12-15 | Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump | https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html
 - news | The Guardian World | 2026-12-15 | Venezuela announces presidential pardon for over 1,000 political prisoners | https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon
 - news | The Guardian World | 2026-12-15 | Nearly 300 killed in security operation against Haitian gangs in Carrefour | https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour
 - news | The Guardian World | 2026-12-15 | Scotland to oppose Burnham’s plans to cut UK electric vehicle targets | https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets
@@ -35,3 +59,8 @@
 - news | The Guardian World | 2026-12-15 | Germany’s first far-right state leader vows to open office to oversee mass deportations | https://www.theguardian.com/world/2026/dec/15/afd-state-leader-office-mass-deportations
 - news | The Guardian World | 2026-12-15 | £9.1bn car finance compensation scheme scrapped: what happens with payouts? | https://www.theguardian.com/business/2026/dec/15/car-finance-compensation-scheme-payouts-drivers-fca
 - news | The Guardian World | 2026-12-15 | Guardian telethon helps push charity appeal donations beyond £250,000 | https://www.theguardian.com/society/2026/dec/15/guardian-telethon-charity-appeal-donations
+- news | The Guardian World | 2026-12-15 | Treating grooming gang victims as perpetrators led to abuse epidemic, inquiry told | https://www.theguardian.com/uk-news/2026/dec/15/grooming-gang-inquiry-england-and-wales-victim-blaming-adultification
+- news | The Guardian World | 2026-12-15 | Trump’s ‘friendship’ with Putin blocking Ukraine progress, UK ambassador told Burnham | https://www.theguardian.com/us-news/2026/dec/15/trump-friendship-putin-ukraine-uk-ambassador
+- news | The Guardian World | 2026-12-15 | Deaths of mother and four children in Manchester arson attack probably preventable, coroner rules | https://www.theguardian.com/uk-news/2026/dec/15/michelle-pearson-children-deaths-arson-manchester-probably-preventable-coroner
+- official | UN News | 2026-12-15 | Security Council LIVE: ‘Libya must not become an arena for external conflict’ | https://news.un.org/feed/view/en/story/2026/12/1169006
+- official | UN News | 2026-12-15 | AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi | https://news.un.org/feed/view/en/story/2026/12/1169005
