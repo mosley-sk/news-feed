@@ -1,4 +1,4 @@
-# world — 2026-12-15 (Tokyo) — 209 items
+# world — 2026-12-15 (Tokyo) — 220 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-14 | Iran’s supreme leader rejects top clerical rank amid power consolidation | https://www.aljazeera.com/news/2026/12/14/irans-supreme-leader-rejects-top-clerical-rank-amid-power-consolidation?traffic_source=rss
@@ -70,6 +70,11 @@
 - news | Al Jazeera | 2026-12-15 | How is embattled Hezbollah’s regional role evolving as protests hit Beirut? | https://www.aljazeera.com/features/2026/12/15/how-is-embattled-hezbollahs-regional-role-evolving-as-protests-hit-beirut?traffic_source=rss
 - news | Al Jazeera | 2026-12-15 | Sudan’s army bombs RSF military headquarters in Nyala | https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala?traffic_source=rss
 - news | Al Jazeera | 2026-12-15 | Qatar LNG carrier hit by ‘unidentified object’ in Strait of Hormuz | https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Thousands displaced by earthquake in northwest China face extreme cold | https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Why isn’t the Milwaukee mosque shooting described as a terror attack? | https://www.aljazeera.com/opinions/2026/12/15/why-isnt-the-milwaukee-mosque-shooting-described-as-a-terror-attack?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Rebuke over absences, clashes over Ukraine: Key takeaways from Day 1 of G20 | https://www.aljazeera.com/news/2026/12/15/rebuke-over-absences-clashes-over-ukraine-key-takeaways-from-day-1-of-g20?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Photos: Deadly quake in China leaves thousands homeless in freezing cold | https://www.aljazeera.com/gallery/2026/12/15/photos-deadly-quake-in-china-leaves-thousands-homeless-in-freezing-cold?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Photos: Rescue teams race to save trapped coal miners in West Bengal, India | https://www.aljazeera.com/gallery/2026/12/15/photos-rescue-teams-race-to-save-trapped-coal-miners-in-west-bengal-india?traffic_source=rss
 - news | BBC Asia | 2026-12-15 | Japan crime boss sentenced to death for directing "Luffy" robberies while detained | https://www.bbc.co.uk/news/articles/cqx2xzx1lx9ro?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-15 | Beijing to Balmoral: Is UK entering a new era with China? | https://www.bbc.co.uk/news/articles/cje396zeqydeo?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-15 | What's at stake as Trump and Xi meet for the fourth time this year? | https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss
@@ -133,6 +138,7 @@
 - news | France 24 | 2026-12-15 | EU top chief visits Israel as new government seeks to mend ties with West | https://www.france24.com/en/middle-east/20261215-eu-top-chief-visits-israel-as-new-government-seeks-to-mend-ties-with-west
 - news | France 24 | 2026-12-15 | A technical incident disrupts FRANCE 24's broadcasts and digital platforms | https://www.france24.com/en/france/20261215-a-technical-incident-is-disrupting-france-24-broadcasts-and-digital-platforms
 - news | France 24 | 2026-12-15 | Live: G20 summit enters final day with AI and Trump-Xi talks in focus | https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus
+- news | France 24 | 2026-12-15 | Serbian explosives factory blast threatens Europe's tight TNT supply | https://www.france24.com/en/europe/20261215-serbian-explosives-plant-blast-threatens-already-tight-european-tnt-supply
 - news | NPR World | 2026-12-14 | Trump's Florida G20 summit begins Monday with some notable absences | https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit
 - news | NPR World | 2026-12-14 | Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry | https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry
 - news | NPR World | 2026-12-14 | Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94 | https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies
@@ -140,6 +146,7 @@
 - news | NPR World | 2026-12-15 | Leaders gear up for second day at G20 summit | https://www.npr.org/2026/12/15/nx-s1-6078190/leaders-gear-up-for-second-day-at-g20-summit
 - news | NPR World | 2026-12-15 | Former U.S. ambassador Michael McFaul on Russia's inclusion at the G20 summit | https://www.npr.org/2026/12/15/nx-s1-6078261/former-u-s-ambassador-michael-mcfaul-on-russias-inclusion-at-the-g20-summit
 - news | NPR World | 2026-12-15 | Explosions in explosives factory in Serbia kill 14, displace thousands | https://www.npr.org/2026/12/15/nx-s1-6078591/explosions-in-explosives-factory-in-serbia-kill-14-displace-thousands
+- news | NPR World | 2026-12-15 | Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores | https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store
 - news | New York Times World | 2026-12-14 | Dozens of Miners Missing After Deadly Blast in India | https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html
 - news | New York Times World | 2026-12-14 | Vietnam’s leader courts Trump to try to head off steep tariffs. | https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs
 - news | New York Times World | 2026-12-14 | Vietnam’s leader courts Trump to try to head off steep tariffs. | https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html
@@ -151,6 +158,10 @@
 - news | New York Times World | 2026-12-15 | From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban | https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html
 - news | New York Times World | 2026-12-15 | ‘Calling Hospital After Hospital’: South Korea’s E.R. Fix Yet to Reach Patients | https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html
 - news | New York Times World | 2026-12-15 | South Korea’s Plan to Keep Up in the A.I. Race: Free Access for Everyone | https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html
+- news | New York Times World | 2026-12-15 | Hunger (and Opportunity) in Cuba as U.S. Squeezes Economy | https://www.nytimes.com/video/world/americas/100000011294935/cuba-food-trump-oil-blockade.html
+- news | New York Times World | 2026-12-15 | A.I. Booked Every Aspect of My Trip to Puerto Rico. Here’s How It Went. | https://www.nytimes.com/2026/12/15/travel/ai-booking.html
+- news | New York Times World | 2026-12-15 | Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms | https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html
+- news | New York Times World | 2026-12-15 | How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister | https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html
 - news | The Guardian World | 2026-12-14 | AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20 | https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks
 - news | The Guardian World | 2026-12-14 | Manchester residents to be at heart of city’s discussions on reparatory justice | https://www.theguardian.com/news/2026/dec/14/manchester-residents-to-be-at-heart-of-citys-discussions-on-reparations
 - news | The Guardian World | 2026-12-14 | Half of UK’s restaurants and pubs cut or freeze Christmas menu prices to tempt customers | https://www.theguardian.com/business/2026/dec/14/half-of-uk-restaurants-and-pubs-cut-or-freeze-christmas-menu-prices-to-tempt-customers

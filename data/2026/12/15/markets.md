@@ -1,4 +1,4 @@
-# markets — 2026-12-15 (Tokyo) — 87 items
+# markets — 2026-12-15 (Tokyo) — 90 items
 # kind | source | published | title | link
 
 - news | CNBC Finance | 2026-12-14 | St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation | https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html
@@ -50,6 +50,7 @@
 - news | CNBC Top News | 2026-12-15 | G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further | https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html
 - news | CNBC Top News | 2026-12-15 | Nvidia shares erase all gains since Jensen Huang returned as CEO | https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html
 - news | CNBC Top News | 2026-12-15 | Treasury yields steady as traders brace for wholesale inflation data | https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html
+- news | CNBC Top News | 2026-12-15 | Western leaders confront Putin over Ukraine war at Trump’s G20 summit | https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html
 - official | ECB press | 2026-12-14 | ECB adopts opinions on appointment of its future President and two Executive Board members | https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html
 - official | ECB press | 2026-12-14 | ECB selects design for new euro banknotes | https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html
 - news | MarketWatch Top Stories | 2026-12-14 | The S&P 500 will rise 21% next year, according to these strategists. Here’s what investors are getting wrong about tech stocks. | https://www.marketwatch.com/story/the-s-p-500-will-rise-21-next-year-according-to-these-strategists-heres-what-investors-are-getting-wrong-about-tech-stocks-837e23fe?mod=mw_rss_topstories
@@ -88,3 +89,5 @@
 - news | WSJ Markets | 2026-12-15 | U.S. Treasury Yields Trade Mixed, Investors Wary of Recession Signals | https://www.wsj.com/finance/investing/u-s-treasury-yields-trade-mixed-investors-wary-of-recession-signals-e878b3e4?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-15 | European Gas Prices Down 10% on Week Amid Ample LNG Supplies | https://www.wsj.com/finance/commodities-futures/european-gas-prices-down-10-on-week-amid-ample-lng-supplies-096f30cd?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-15 | Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment | https://www.wsj.com/finance/currencies/crypto-crumbles-as-u-s-rate-rise-bets-hit-sentiment-20a86818?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-15 | U.S. Futures Rise Ahead of Inflation Data | https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-inflation-data-fc906bb6?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-15 | Stock Market Today: Oracle Earnings Give Stock Futures a Lift | https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026?mod=rss_markets_main

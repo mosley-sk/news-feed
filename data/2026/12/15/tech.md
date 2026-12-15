@@ -1,4 +1,4 @@
-# tech — 2026-12-15 (Tokyo) — 230 items
+# tech — 2026-12-15 (Tokyo) — 231 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-14 | Goodbye Marathon, the Most Beautiful and Tragic Game I Ever Played | https://www.404media.co/goodbye-marathon-the-most-beautiful-and-tragic-game-i-ever-played-symbiosis-update/
@@ -171,6 +171,7 @@
 - news | Wired | 2026-12-15 | LegalZoom Promo Code: Exclusive 10% Off LLC Formations | https://www.wired.com/story/legalzoom-promo-code/
 - news | Wired | 2026-12-15 | Design Within Reach Promo Codes: 30% Off | December 2026 | https://www.wired.com/story/design-within-reach-promo-code/
 - news | Wired | 2026-12-15 | 20% Off Samsung Promo Code | December 2026 | https://www.wired.com/story/samsung-promo-codes/
+- news | Wired | 2026-12-15 | Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down | https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/
 - preprint | arXiv cs.RO (robotics) | 2026-12-15 | Human-Robot Collaboration Performance and Failure Taxonomy in Generative Visuomotor Models | https://arxiv.org/abs/2612.19197
 - preprint | arXiv cs.RO (robotics) | 2026-12-15 | Online RL Must Earn Control of the Robot | https://arxiv.org/abs/2612.19296
 - preprint | arXiv cs.RO (robotics) | 2026-12-15 | Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy | https://arxiv.org/abs/2612.19314

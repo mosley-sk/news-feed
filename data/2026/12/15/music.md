@@ -1,4 +1,4 @@
-# music — 2026-12-15 (Tokyo) — 97 items
+# music — 2026-12-15 (Tokyo) — 99 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-14 | Bogren Digital adds a FREE edition of Eloy Drums with two playable kits | https://bedroomproducersblog.com/2026/12/14/bogren-digital-eloy-drums-free/
@@ -17,6 +17,7 @@
 - news | KVR Audio instruments news | 2026-12-14 | MusicDevelopments Holiday Sale - 40% Off RapidComposer/Melodya/MIDI Mutator/Syne | https://www.kvraudio.com/news/musicdevelopments-holiday-sale---40-off-rapidcomposer-melodya-midi-mutator-syne-70578?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70578
 - news | KVR Audio instruments news | 2026-12-14 | DWP16 updates DWP-16 to v3.1.0 with AI agent control via MCP and interactive tutorials | https://www.kvraudio.com/news/dwp16-updates-dwp-16-to-v3-1-0-with-ai-agent-control-via-mcp-and-interactive-tutorials-70585?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70585
 - news | KVR Audio top stories | 2026-12-14 | MusicDevelopments updates Syne Modular Additive Synthesizer to v1.6 and announces Holiday Sale | https://www.kvraudio.com/news/musicdevelopments-updates-syne-modular-additive-synthesizer-to-v1-6-and-announces-holiday-sale-70575?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70575
+- news | KVR Audio top stories | 2026-12-15 | Baby Audio Releases BA-Connect Beta - Open-World Music Lab | https://www.kvraudio.com/news/baby-audio-releases-ba-connect-beta---open-world-music-lab-70590?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70590
 - news | KVR new plugins & apps | 2026-12-14 | MixFolio Audio RÄCKWERK | https://www.kvraudio.com/product/raeckwerk-by-mixfolio-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42280
 - news | KVR new plugins & apps | 2026-12-14 | Ghost Society Full Send Snare | https://www.kvraudio.com/product/full-send-snare-by-ghost-society?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42281
 - news | KVR new plugins & apps | 2026-12-14 | Isthmus Sound Collective JAZZCAT | https://www.kvraudio.com/product/jazzcat-by-isthmus-sound-collective?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42283
@@ -57,6 +58,7 @@
 - news | KVR new plugins & apps | 2026-12-15 | Nen Audio Strip Silence Pro | https://www.kvraudio.com/product/strip-silence-pro-by-nen-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42320
 - news | KVR new plugins & apps | 2026-12-15 | Nen Audio Drum Slicer | https://www.kvraudio.com/product/drum-slicer-by-nen-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42321
 - news | KVR new plugins & apps | 2026-12-15 | Nen Audio Set Monitor | https://www.kvraudio.com/product/set-monitor-by-nen-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42322
+- news | KVR new plugins & apps | 2026-12-15 | Soundroll SKULLPULSE | https://www.kvraudio.com/product/skullpulse-by-soundroll?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42323
 - news | Music Business Worldwide | 2026-12-15 | Warner Music Group names 10 executives to lead its unified global sync division under Ron Broitman | https://www.musicbusinessworldwide.com/warner-music-group-names-10-executives-to-lead-its-unified-global-sync-division-under-ron-broitman/
 - news | Music Business Worldwide | 2026-12-15 | Supernatural, the VR fitness app spun out of Meta, partners with Tuned Global to power the music behind its workouts | https://www.musicbusinessworldwide.com/supernatural-the-vr-fitness-app-spun-out-of-meta-partners-with-tuned-global-to-power-the-music-behind-its-workouts/
 - news | Music Business Worldwide | 2026-12-15 | Virgin Music Group names Kuroneko founder Nicolas Pinault to lead its French operations, uniting FUGA, Integral, and Kuroneko | https://www.musicbusinessworldwide.com/virgin-music-group-names-kuroneko-founder-nicolas-pinault-to-lead-its-french-operations-uniting-fuga-integral-and-kuroneko/
