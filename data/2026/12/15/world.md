@@ -1,4 +1,4 @@
-# world — 2026-12-15 (Tokyo) — 147 items
+# world — 2026-12-15 (Tokyo) — 150 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-14 | Iran’s supreme leader rejects top clerical rank amid power consolidation | https://www.aljazeera.com/news/2026/12/14/irans-supreme-leader-rejects-top-clerical-rank-amid-power-consolidation?traffic_source=rss
@@ -49,6 +49,7 @@
 - news | Al Jazeera | 2026-12-15 | Israel strikes Lebanon in first attack under new Eisenkot government | https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss
 - news | Al Jazeera | 2026-12-15 | Going days without food: Inside South Sudan’s hunger crisis | https://www.aljazeera.com/news/2026/12/15/going-days-without-food-inside-south-sudans-hunger-crisis?traffic_source=rss
 - news | Al Jazeera | 2026-12-15 | ‘Our hero’: Sister remembers David Alston, slain in Milwaukee mosque attack | https://www.aljazeera.com/news/2026/12/15/our-hero-sister-remembers-david-alston-slain-in-milwaukee-mosque-attack?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | OpenAI launches AI interface for controlling computer by voice | https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss
 - news | BBC World | 2026-12-14 | Russia confirms Christmas and New Year ceasefires in Ukraine | https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Japanese choose 'storm' as nation's word of the year | https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-14 | Teenager pleads not guilty to murder of chef in New York subway attack | https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss
@@ -61,6 +62,8 @@
 - news | BBC World | 2026-12-14 | Billionaire Warren Buffett leaves millions for longtime employees | https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Will the Nvidia scandal help rival chip makers? | https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | How India became the world's 'protest capital' | https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-15 | Guterres laments deepening conflict and division in farewell to United Nations | https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-15 | First major redesign of Euro banknotes revealed | https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-14 | How Germany's strict organ donation rules leave patients waiting | https://www.dw.com/en/how-germany-s-strict-organ-donation-rules-leave-patients-waiting/a-80210147?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-14 | India's young traders are betting on quick money, big risks | https://www.dw.com/en/india-s-young-traders-are-betting-on-quick-money-big-risks/a-80220044?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-14 | When dialogue takes courage: DW in Tanzania | https://www.dw.com/en/when-dialogue-takes-courage-dw-in-tanzania/a-80198269?maca=en-rss-en-world-4025-rdf

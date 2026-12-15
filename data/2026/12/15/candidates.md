@@ -1,13 +1,16 @@
 # Candidates — 2026-12-15 (Tokyo) — last 24h
-# 1527 items collected, 1514 after mutes, 1392 distinct stories; top stories per section below.
+# 1527 items collected, 1514 after mutes, 1393 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (204 stories)
-- 10.5 | news | 6 sources: Al Jazeera; France 24; The Japan Times; Japan Today +2 | 2026-12-14 | Earthquake kills at least 62, injures 129 in China's freezing northwest | https://www.france24.com/en/video/20261214-earthquake-kills-at-least-62-injures-129-in-china-s-freezing-northwest
+## world (207 stories)
+- 6.0 | news | 3 sources: France 24; Japan Today; BBC Asia | 2026-12-14 | Earthquake in northwestern China kills scores | https://www.france24.com/en/video/20261214-earthquake-in-northwestern-china-kills-scores
+  > An earthquake in China’s northwestern Gansu province on Monday killed at least 61 people. Chinese President Xi Jinping urged an “all-out” effort to rescue any victims trapped under the rubble and minimise casualties, the state news agency Xinhua reported.
+  also: https://japantoday.com/category/world/strong-earthquake-hits-china%27s-gansu-province-killing-at-least-14 https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss
+- 6.0 | news | 3 sources: The Japan Times; NPR World; France 24 | 2026-12-14 | Earthquake kills at least 62, injures 129 in China's freezing northwest | https://www.france24.com/en/video/20261214-earthquake-kills-at-least-62-injures-129-in-china-s-freezing-northwest
   > Rescuers scoured collapsed buildings after an earthquake struck a rugged wintry area of northwestern China on Monday, killing at least 61 people and injuring 121. Footage from state broadcaster CCTV showed dozens of rescue workers battling snowy, subzero weather in rural areas of Gansu province after the quake, which also shook the Ningxia region. The tremor at 5:13 am (2113 GMT Sunday) brought…
-  also: https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china
+  also: https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/society/earthquake-deaths-china-northwest/ https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china
 - 6.0 | news | 1 sources: The Guardian World | 2026-12-14 | EU meets to discuss Russian sanctions as Kallas says Zelenskyy should be at G20 – Europe live | https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates
   > Ukrainian president has not been invited to summit in Miami despite presence of delegation from Russia Denmark’s foreign minister Lars Løkke Rasmussen says he would like to see further restrictions on Russians, including non-essential travel visa bans. “It’s quite a paradox that on one side we see an increased malign Russian activity across Europe, and on the other hand we allow not just a few…
 - 5.5 | news | 4 sources: Al Jazeera; France 24; NPR World; BBC World | 2026-12-14 | Israel’s new PM Eisenkot announces probe into security failures preceding October 7 attacks | https://www.france24.com/en/middle-east/20261214-israel-eisenkot-probe-inquirysecurity-failures-october-7-attacks-hamas-hostages
@@ -17,14 +20,17 @@
   > Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands Brazil’s most revered Indigenous leader, Raoni Metuktire, who gained international recognition for his efforts to combat environmental destruction and protect Indigenous lands, has died. With his trademark lip plate and bright yellow feather headdress, Metuktire was a member of the…
   also: https://www.france24.com/en/americas/20261214-brazilian-indigenous-leader-raoni-amazon-rainforest-defender-dies-at-94 https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-world-4025-rdf
 - 5.5 | news | 4 sources: CNBC Top News; Al Jazeera; France 24; The Japan Times | 2026-12-14 | US judge dismisses latest criminal case against former FBI director James Comey | https://www.france24.com/en/americas/20261214-us-judge-dismisses-latest-criminal-case-against-former-fbi-director-james-comey
-  > A federal judge on Monday dismissed a criminal case accusing former FBI director James Comey of leaking classified information, ruling that prosecutors had missed a 10-year legal deadline. The decision marks another setback for President Donald Trump’s efforts to prosecute his perceived political adversaries.
+  > A federal judge on Monday dismissed a criminal case accusing former FBI director James Comey of leaking classified information, ruling that prosecutors had…
   also: https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss
-- 4.5 | news | 2 sources: France 24; BBC Asia | 2026-12-14 | Earthquake in northwestern China kills scores | https://www.france24.com/en/video/20261214-earthquake-in-northwestern-china-kills-scores
-  > An earthquake in China’s northwestern Gansu province on Monday killed at least 61 people. Chinese President Xi Jinping urged an “all-out” effort to rescue any…
-  also: https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss
 - 4.5 | news | 2 sources: France 24; The Guardian World | 2026-12-14 | BP announces $3.6bn deal to exit North Sea after more than 60 years | https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy
   > Oil company says it expects to close transaction with UK-based Serica Energy by end of next year Business live – latest updates The oil group BP has announced…
   also: https://www.france24.com/en/tv-shows/business/20261214-bp-inks-3-6-billion-deal-to-exit-north-sea-production
+- 4.5 | news | 2 sources: The Guardian World; Al Jazeera | 2026-12-14 | China earthquake death toll rises to 61 as rescuers race to find survivors in sub-zero temperatures | https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures
+  > The 5.4 magnitude quake in Gansu province also injured about 90 people, with dozens reportedly still trapped The death toll from an earthquake that struck…
+  also: https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss
+- 4.5 | news | 2 sources: New York Times World; Al Jazeera | 2026-12-14 | Earthquake Kills Dozens in Northwest China | https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html
+  > Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, causing thousands of homes to collapse.
+  also: https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss
 - 4.5 | news | 2 sources: France 24; Al Jazeera | 2026-12-14 | UK accuses Russia of June cyberattack on British energy sector | https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector
   > British Prime Minister Andy Burnham on Monday accused Russia of staging a cyberattack targeting the UK’s energy sector back in June. "Russian aggression…
   also: https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss
@@ -34,14 +40,8 @@
 - 4.0 | news | 3 sources: The Guardian World; BBC World; France 24 | 2026-12-14 | Israel's new government approves long-awaited October 7 inquiry | https://www.france24.com/en/video/20261214-israel-s-new-government-approves-long-awaited-october-7-inquiry
   > Israel's new government voted on Monday to launch an independent state investigation into the failures that led to one of the country's worst security breaches…
   also: https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss
-- 4.0 | news | 1 sources: France 24 | 2026-12-14 | David Lisnard: The 2027 French presidential hopeful rising in the polls | https://www.france24.com/en/tv-shows/a-week-in-france/20261214-david-lisnard-the-2027-french-presidential-hopeful-rising-in-the-polls
-  > With France's 2027 presidential election now just months away, a new contender on the right is gaining ground in the polls. David Lisnard, the mayor of Cannes,…
-  also: https://www.france24.com/en/video/20261214-rising-french-right-wing-hopeful-rallies-15-000-supporters-at-lyon-rally
-- 4.0 | news | 3 sources: Al Jazeera; The Guardian World; CNBC Top News | 2026-12-14 | Meta users ‘having trouble’ accessing Instagram, Facebook and WhatsApp across the world | https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia
-  > Thousands report issues accessing social media platforms, according to outage tracker site Downdetector Business live – latest updates Tens of thousands of…
-  also: https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users?traffic_source=rss https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html
 
-## japan (106 stories)
+## japan (109 stories)
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-14 | Japanese Government Bonds Held by the Bank of Japan | https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx
   also: http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-14 | Bank of Japan Accounts (December 10) | https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm
@@ -61,7 +61,7 @@
   > European Union countries have agreed on new sanctions against Russia targeting cryptocurrency and payment companies, banks and the military-industrial ‌complex…
 - 3.0 | news | 1 sources: Nikkei Asia |  | Vietnam strikes US trade deal with Boeing orders, tariff cuts | https://asia.nikkei.com/economy/trade/vietnam-strikes-us-trade-deal-with-boeing-orders-tariff-cuts
 
-## markets (115 stories)
+## markets (112 stories)
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-14 | ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20 | https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html
   > Dutch Prime Minister Rob Jetten plans to press Donald Trump at the G20 in Miami over proposed U.S. curbs that would impact ASML’s China sales.
 - 3.0 | news | 1 sources: CNBC Finance | 2026-12-14 | St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation | https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html
@@ -83,8 +83,8 @@
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-14 | Don't look now: Nasdaq-100 nears ‘death cross’ technical pattern | https://www.cnbc.com/2026/12/14/dont-look-now-nasdaq-100-nears-death-cross-technical-pattern.html
   > The tech-heavy Nasdaq-100 index is nearing a technical price chart pattern called a 'death cross.'
 
-## tech (227 stories)
-- 6.0 | news | 3 sources: The Verge; TechCrunch; Mashable | 2026-12-14 | OpenAI claims ChatGPT will use your computer faster than you can with Skydive | https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use
+## tech (225 stories)
+- 7.5 | news | 4 sources: The Verge; TechCrunch; Mashable; Al Jazeera | 2026-12-14 | OpenAI claims ChatGPT will use your computer faster than you can with Skydive | https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use
   > OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done "in a fraction of the time it would take a human." It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]
   also: https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/ https://mashable.com/tech/openai-launches-skydive-faster-way-to-use-chatgpt
 - 5.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-14 | VENOM: A Persistent Embodied Agent with Continuous Presence, Multi-Horizon Tasks, and Evidence-Preserving Memory | https://arxiv.org/abs/2612.18131

@@ -1,4 +1,4 @@
-# japan — 2026-12-15 (Tokyo) — 73 items
+# japan — 2026-12-15 (Tokyo) — 78 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-12-14 | Tankan (Dec.): Comprehensive Data Set | http://www.boj.or.jp/en/statistics/tk/tankan12b.htm
@@ -74,3 +74,8 @@
 - news | The Japan Times | 2026-12-15 | Morocco appoints its first ever ambassador to Israel | https://www.japantimes.co.jp/news/2026/12/15/world/politics/morocco-first-israel-ambassador/
 - news | The Japan Times | 2026-12-15 | Nissan debuts revamped Skyline as automaker seeks turnaround | https://www.japantimes.co.jp/business/2026/12/15/companies/nissan-new-skyline-unveiling/
 - news | The Japan Times | 2026-12-15 | Narita Airport operator files for forcible land acquisition for runway | https://www.japantimes.co.jp/news/2026/12/15/japan/narita-runway-land-acquisition/
+- news | The Japan Times | 2026-12-15 | Earthquake kills 62 and injures over 140 people in China’s freezing northwest | https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/society/earthquake-deaths-china-northwest/
+- news | The Japan Times | 2026-12-15 | G20 summit puts Putin on defensive over Ukraine war | https://www.japantimes.co.jp/news/2026/12/15/world/g20-summit-putin-defensive-ukraine-war/
+- news | The Japan Times | 2026-12-15 | Turkey offloads Russian missiles, winning F-35 pledge from Trump | https://www.japantimes.co.jp/news/2026/12/15/world/politics/turkey-russian-missiles-f-35-trump/
+- news | The Japan Times | 2026-12-15 | Mizuho CEO targets 16% ROE to join ranks of top global banks | https://www.japantimes.co.jp/business/2026/12/15/companies/mizuho-ceo-global-investment-banking/
+- news | The Japan Times | 2026-12-15 | Takaichi raise fears over pending EU moves’ effect on ally trade flows | https://www.japantimes.co.jp/business/2026/12/15/economy/japan-takaichi-concerns-eu-industrial-policies/

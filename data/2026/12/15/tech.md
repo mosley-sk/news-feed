@@ -1,4 +1,4 @@
-# tech — 2026-12-15 (Tokyo) — 139 items
+# tech — 2026-12-15 (Tokyo) — 141 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-14 | Goodbye Marathon, the Most Beautiful and Tragic Game I Ever Played | https://www.404media.co/goodbye-marathon-the-most-beautiful-and-tragic-game-i-ever-played-symbiosis-update/
@@ -23,6 +23,7 @@
 - news | Hacker News (200+ points) | 2026-12-14 | GitHub Sponsors is still not paying thousands of dollars to open source devs | https://tadhglewis.dev/github-sponsors-not-paid/
 - news | Hacker News (200+ points) | 2026-12-14 | DeepSeek-v4.1-Flash-1214 | https://api-docs.deepseek.com/zh-cn/updates/
 - news | Hacker News (200+ points) | 2026-12-14 | HashiCorp HCP Terraform is still down after the weekend | https://status.hashicorp.com
+- news | Hacker News (200+ points) | 2026-12-14 | GPUI Kit 1.0 | https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0
 - news | Hacker News (200+ points) | 2026-12-14 | Ask HN: How do you deal with AI anxiety? | https://news.ycombinator.com/item?id=50890747
 - news | Hacker News (200+ points) | 2026-12-14 | Service Degradation on Microsoft 365 | https://status.cloud.microsoft/#2026-12-14
 - news | Hacker News (200+ points) | 2026-12-14 | Tell Congress: No ID Checks for Open Models | https://osaidefense.org/campaigns/stop-the-trace-act/
@@ -32,6 +33,7 @@
 - news | Hacker News (200+ points) | 2026-12-14 | No home | https://ethanmarcotte.com/wrote/no-home/
 - news | Hacker News (200+ points) | 2026-12-14 | Permission received from Arm to keep running this site | https://arm.jonpalmisc.com/?date=20261214
 - news | Hacker News (200+ points) | 2026-12-14 | Skydive | https://openai.com/index/meet-skydive/
+- news | Hacker News (200+ points) | 2026-12-14 | I got hacked and now treat local security with more care | https://mrlokans.work/posts/towards-a-more-secure-local-environment/
 - news | Hacker News (200+ points) | 2026-12-14 | Technical Review at Oxide | https://rfd.shared.oxide.computer/rfd/0801
 - news | Hacker News (200+ points) | 2026-12-14 | MacBooks can feel what you type: read keystrokes from the built-in motion sensor | https://github.com/ds-kimi/keytremor
 - blog | Hugging Face blog | 2026-12-14 | Programmatic Inference: Compiling Requests into Self-Verifying Programs | https://huggingface.co/blog/ibm-research/programmatic-inference
