@@ -1,4 +1,4 @@
-# markets — 2026-12-16 (Tokyo) — 26 items
+# markets — 2026-12-16 (Tokyo) — 35 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-15 | Tuesday, December 15, 2026: Jim Cramer discusses his next moves for the Investing Club | https://www.cnbc.com/search/?query=Tuesday,%20December%2015,%202026:%20Jim%20Cramer%20discusses%20his%20next%20moves%20for%20the%20Investing%20Club
@@ -21,9 +21,18 @@
 - news | CNBC Top News | 2026-12-15 | Lakers accuse Charter of possible ‘theft’ after company threatens to shut down TV deal: Read the letter | https://www.cnbc.com/2026/12/15/read-the-lakers-response-to-the-threat-to-cancel-their-tv-contract.html
 - news | CNBC Top News | 2026-12-15 | Wall Street strategists see an AI bull market revival in 2027. Here's what they're predicting | https://www.cnbc.com/2026/12/15/sp-500-2027-wall-street-strategist-survey-ai-outlook.html
 - news | CNBC Top News | 2026-12-15 | JPMorgan adds Microsoft to favorite stocks list, saying it is cheap | https://www.cnbc.com/2026/12/15/jpmorgan-adds-microsoft-to-favorite-stocks-list-says-it-is-cheap.html
+- news | CNBC Top News | 2026-12-15 | Grail's cancer blood test gets U.S. approval | https://www.cnbc.com/2026/12/15/grails-cancer-blood-test-gets-us-approval.html
+- news | CNBC Top News | 2026-12-15 | New York Fed President Williams points to more rate hikes, cites AI's impact | https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html
+- news | CNBC Top News | 2026-12-15 | Shopify's stock is setting up for a big move higher. Here's what the charts say | https://www.cnbc.com/2026/12/15/shopifys-stock-is-setting-up-for-a-big-move-higher-heres-what-the-charts-say.html
+- news | CNBC Top News | 2026-12-15 | Oracle pops 10% as analysts applaud earnings momentum | https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html
+- news | CNBC Top News | 2026-12-15 | How Harvard prof, top Obama economist Jason Furman is tweaking Vanguard portfolio to save on taxes | https://www.cnbc.com/2026/12/15/stocks-dividends-taxes-vanguard-funds.html
+- news | CNBC Top News | 2026-12-15 | Principal's 401(k) outage shows how retirement savers are 'at the mercy' of their providers—here's what you can do | https://www.cnbc.com/make-it/2026/12/15/principal-401k-outage-what-to-do.html
+- news | CNBC Top News | 2026-12-15 | People from all walks of life are using AI more than ever before, CNBC survey finds | https://www.cnbc.com/2026/12/15/ai-usage-survey.html
 - news | MarketWatch Top Stories | 2026-12-15 | My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do. | https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-15 | How ‘Magic: The Gathering’ went from a niche card game to a $600 million franchise | https://www.marketwatch.com/story/how-magic-the-gathering-went-from-a-niche-card-game-to-a-600-million-franchise-81e8b603?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-15 | Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts | https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-15 | Principal Financial’s 401(k) plans are back online following cybersecurity outage | https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-15 | Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group. | https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-15 | Trump talks up nuclear fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger | https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-15 | A blood test that screens for several cancers could soon be covered by Medicare | https://www.marketwatch.com/story/a-blood-test-that-screens-for-several-cancers-could-soon-be-covered-by-medicare-9d07cf44?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-15 | The Wild Bets Feeding the Stock-Market Frenzy | https://www.wsj.com/finance/investing/the-wild-bets-feeding-the-stock-market-frenzy-96c0685c?mod=rss_markets_main

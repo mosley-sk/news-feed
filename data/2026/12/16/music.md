@@ -1,10 +1,16 @@
-# music — 2026-12-16 (Tokyo) — 41 items
+# music — 2026-12-16 (Tokyo) — 66 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-15 | The 11 most unusual FREE VST plugins of 2026 | https://bedroomproducersblog.com/2026/12/15/unusual-free-plugins-2026/
 - news | Gearnews | 2026-12-15 | SSL Smash & Trash Bundle, Pulsar Audio VM-Comp, Roland Cloud D-50: Save up to 77% on these plugin deals! | https://www.gearnews.com/ssl-smash-trash-bundle-plugin-deals/
+- news | Gearnews | 2026-12-15 | Guitar Journal: Rayman Guitar, Keeley Tube Manis & More | https://www.gearnews.com/guitar-journal-rayman-guitar/
+- news | Gearnews | 2026-12-15 | Arturia Mix VOCALS: Streamlined Low-Latency Vocal Production | https://www.gearnews.com/arturia-mix-vocals-studio/
+- news | Gearnews | 2026-12-15 | ISE 2027: Get Your Free Tickets for the Tech Show Today! | https://www.gearnews.com/ise-2027-register/
+- news | KVR Audio effects news | 2026-12-14 | Nick Scott Audio releases NS-bassSuite (VST3 & AU) | https://www.kvraudio.com/news/nick-scott-audio-releases-ns-basssuite-vst3-and-au-70584?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70584
 - news | KVR Audio instruments news | 2026-12-15 | Acrona Audio Houzy 35% off until December 31 | https://www.kvraudio.com/news/acrona-audio-houzy-35-off-until-december-31-70594?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70594
+- news | KVR Audio instruments news | 2026-12-15 | thephonoloop fades no. 01 20% off until 15 January 2027 | https://www.kvraudio.com/news/thephonoloop-fades-no-01-20-off-until-15-january-2027-70603?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70603
 - news | KVR Audio top stories | 2026-12-15 | Audio Hertz releases Mo.pre Ladder Filter and Distortion Plugin (VST3, AU & AAX) | https://www.kvraudio.com/news/audio-hertz-releases-mo-pre-ladder-filter-and-distortion-plugin-vst3-au-and-aax-70599?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70599
+- news | KVR Audio top stories | 2026-12-15 | UVI releases Toy Suite 2 - Musical Toy Collection | https://www.kvraudio.com/news/uvi-releases-toy-suite-2---musical-toy-collection-70605?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70605
 - news | KVR new plugins & apps | 2026-12-15 | Creature From The Black Harmony Studio | https://www.kvraudio.com/product/harmony-studio-by-creature-from-the-black?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42333
 - news | KVR new plugins & apps | 2026-12-15 | Audio Hertz Mo.pre Ladder Filter and Distortion | https://www.kvraudio.com/product/mo-pre-ladder-filter-and-distortion-by-audio-hertz?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42334
 - news | KVR new plugins & apps | 2026-12-15 | B2K Vekt Tone | https://www.kvraudio.com/product/vekt-tone-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42335
@@ -15,7 +21,19 @@
 - news | KVR new plugins & apps | 2026-12-15 | Wolke17 REC Light | https://www.kvraudio.com/product/rec-light-by-wolke17?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42342
 - news | KVR new plugins & apps | 2026-12-15 | Slipsound SlipTap | https://www.kvraudio.com/product/sliptap-by-slipsound?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42343
 - news | KVR new plugins & apps | 2026-12-15 | Wolke17 REC Light Lite | https://www.kvraudio.com/product/rec-light-lite-by-wolke17?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42344
+- news | KVR new plugins & apps | 2026-12-15 | OctoPlug OctoVocoder | https://www.kvraudio.com/product/octovocoder-by-octoplug?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42345
+- news | KVR new plugins & apps | 2026-12-15 | OctoPlug OctoSynth | https://www.kvraudio.com/product/octosynth-by-octoplug?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42346
+- news | KVR new plugins & apps | 2026-12-15 | OctoPlug OctoJam | https://www.kvraudio.com/product/octojam-by-octoplug?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42347
+- news | KVR new plugins & apps | 2026-12-15 | FMR-Labs Neural Preamp | https://www.kvraudio.com/product/neural-preamp-by-fmr-labs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42348
+- news | KVR new plugins & apps | 2026-12-15 | makrofon Morphento | https://www.kvraudio.com/product/morphento-by-makrofon?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42349
+- news | KVR new plugins & apps | 2026-12-15 | makrofon CyberDroid | https://www.kvraudio.com/product/cyberdroid-by-makrofon?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42350
+- news | KVR new plugins & apps | 2026-12-15 | WYZ Technologies Reverb Lab | https://www.kvraudio.com/product/reverb-lab-by-wyz-technologies?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42351
+- news | KVR new plugins & apps | 2026-12-15 | WYZ Technologies 1270 Hybrid Compressor | https://www.kvraudio.com/product/1270-hybrid-compressor-by-wyz-technologies?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42352
+- news | KVR new plugins & apps | 2026-12-15 | makrofon SPECTER | https://www.kvraudio.com/product/specter-by-makrofon?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42353
+- news | KVR new plugins & apps | 2026-12-15 | makrofon AETHER | https://www.kvraudio.com/product/aether-by-makrofon?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42354
+- news | KVR new plugins & apps | 2026-12-15 | makrofon MONOCORE | https://www.kvraudio.com/product/monocore-by-makrofon?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42355
 - news | Music Business Worldwide | 2026-12-15 | Vydia founder and CEO Roy LaManna exits; Co-Presidents Jenna Gaudio and Mark Gorman to lead gamma-owned company | https://www.musicbusinessworldwide.com/evydia-founder-and-ceo-roy-lamanna-exits-co-presidents-jenna-gaudio-and-mark-gorman-to-lead-gamma-owned-company/
+- news | Music Business Worldwide | 2026-12-15 | Google launches Lyria 4: An AI music model ‘built to work like a collaborator in the studio’ | https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/
 - news | MusicRadar | 2026-12-15 | “My feet are getting a little tired”: Dionne Warwick is retiring from live performance | https://www.musicradar.com/artists/singers-songwriters/my-feet-are-getting-a-little-tired-dionne-warwick-86-is-retiring-from-live-performance
 - news | MusicRadar | 2026-12-15 | Baby Audio’s BA-Connect lets you design the “synth of your dreams” with “51 modules and a blank canvas” – and it's free for a limited time | https://www.musicradar.com/music-tech/baby-audios-ba-connect-lets-you-design-the-synth-of-your-dreams-with-51-modules-and-a-blank-canvas-and-its-free-for-a-limited-time
 - news | MusicRadar | 2026-12-15 | How a classic Hall & Oates hit was created in the ’80s – and why it’s had more than a billion streams | https://www.musicradar.com/artists/i-had-a-yamaha-cp-30-piano-which-is-a-very-distinctive-sounding-electric-piano-i-started-playing-that-riff-it-just-spoke-to-me-how-a-classic-hall-and-oates-hit-was-created-and-why-its-had-more-than-a-billion-streams
@@ -25,6 +43,7 @@
 - news | MusicRadar | 2026-12-15 | “All the benefits of regular Launchpads”: Novation FLpad and FLpad Mini review | https://www.musicradar.com/music-tech/controllers/novation-flpad-and-flpad-mini-review
 - news | MusicRadar | 2026-12-15 | Arturia's Mix VOCALS is an all-in-one vocal processor that promises "release-ready vocals in one click" | https://www.musicradar.com/music-tech/arturias-mix-vocals-is-an-all-in-one-vocal-processor-that-promises-release-ready-vocals-in-one-click
 - news | MusicRadar | 2026-12-15 | “I don’t think I’ve heard such an even-handed pair of pencil mics at this price point”: Lauten Audio LA-120 V2 microphone review | https://www.musicradar.com/music-tech/microphones/i-dont-think-ive-heard-such-an-even-handed-pair-of-pencil-mics-at-this-price-point-lauten-audio-la-120-v2-microphone-review
+- news | MusicRadar | 2026-12-15 | IK Multimedia expands Tonex ecosystem with Tube Screamers and holy-grail Dumble plugins | https://www.musicradar.com/guitars/ik-multimedia-tube-screamer-tonex-collection-double-special-collection
 - news | Rekkerd | 2026-12-15 | FREE SnapClip visual clipper plugin by NovoNotes (limited time) | https://rekkerd.org/free-snapclip-visual-clipper-plugin-by-novonotes-limited-time/
 - news | Rekkerd | 2026-12-15 | Electrosounds releases Noctra soundset for Reveal Sound Spire | https://rekkerd.org/electrosounds-releases-noctra-soundset-for-reveal-sound-spire/
 - news | Rekkerd | 2026-12-15 | Zokku DJ’s Yomi brings phrase detection and transition timing | https://rekkerd.org/zokku-djs-yomi-brings-phrase-detection-and-transition-timing/
@@ -40,5 +59,11 @@
 - news | Rekkerd | 2026-12-15 | Flash Sale: SoundMorph Fields experimental drum sample library on sale for $7 USD! | https://rekkerd.org/flash-sale-soundmorph-fields-experimental-drum-sample-library-on-sale-for-7-usd/
 - news | Rekkerd | 2026-12-15 | Solid State Logic announces SSL 360° V2.2 update | https://rekkerd.org/solid-state-logic-announces-ssl-360-v2-2-update/
 - news | Rekkerd | 2026-12-15 | IK Multimedia releases TONEX Tube Screamer Collection with Ibanez | https://rekkerd.org/ik-multimedia-releases-tonex-tube-screamer-collection-with-ibanez/
+- news | Rekkerd | 2026-12-15 | Polyverse Winter Sale: Save up to 40% on plugins & bundles | https://rekkerd.org/polyverse-music-plugins-bundles-sale/
+- news | Rekkerd | 2026-12-15 | Steinberg releases Cubasis 3.9 with new instruments and production bundle | https://rekkerd.org/steinberg-releases-cubasis-3-9-with-new-instruments-and-production-bundle/
+- news | Rekkerd | 2026-12-15 | Ugritone releases new effects: Oxidor, Improvor, Spector 740 & Splendor Seven | https://rekkerd.org/ugritone-releases-new-effects-oxidor-improvor-spector-740-splendor-seven/
+- news | Rekkerd | 2026-12-15 | Save 80% on ICONIC virtual instrument by EastWest | https://rekkerd.org/iconic-virtual-instrument-by-eastwest-sale/
 - news | Synth Anatomy | 2026-12-15 | Baby Audio BA-Connect: a modular synth playground without the virtual Eurorack look and feel | https://synthanatomy.com/2026/12/baby-audio-ba-connect-modular-synth-playground-without-the-virtual-eurorack-look-and-feel.html
 - news | Synth Anatomy | 2026-12-15 | Akai MPC OS 3.11: intelligent sampling, expanded synthesis, and deeper sequencing | https://synthanatomy.com/2026/12/akai-mpc-os-3-11-intelligent-sampling-expanded-synthesis-and-deeper-sequencing.html
+- news | Synth Anatomy | 2026-12-15 | u-he Tyrell Pro is now in public beta: the popular free synth plugin Tyrell N6 gets a big brother | https://synthanatomy.com/2026/12/u-he-tyrell-pro-the-popular-free-synth-plugin-tyrell-n6-gets-a-big-brother.html
+- news | Synth Anatomy | 2026-12-15 | Soundforce SFC-5 V3: a MIDI controller for Prophet-5 plugins | https://synthanatomy.com/2026/12/soundforce-sfc-5-v3-a-midi-controller-for-prophet-5-plugins.html

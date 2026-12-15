@@ -1,4 +1,4 @@
-# japan — 2026-12-16 (Tokyo) — 7 items
+# japan — 2026-12-16 (Tokyo) — 10 items
 # kind | source | published | title | link
 
 - news | Nikkei Asia |  | South Korea's HD Hyundai Electric bets $85m on US AI power boom | https://asia.nikkei.com/business/energy/south-korea-s-hd-hyundai-electric-bets-85m-on-us-ai-power-boom
@@ -8,3 +8,6 @@
 - news | Nikkei Asia |  | Japan bond yields fall as foreign investors reassess fiscal risks | https://asia.nikkei.com/business/markets/bonds/japan-bond-yields-fall-as-foreign-investors-reassess-fiscal-risks
 - news | Nikkei Asia |  | Europe helped create the Chinese EV monster that threatens to eat its car market | https://asia.nikkei.com/spotlight/comment/europe-helped-create-the-chinese-ev-monster-that-threatens-to-eat-its-car-market
 - news | Nikkei Asia |  | South Korea's HD Hyundai Electric bets $85mn on US AI power boom | https://asia.nikkei.com/business/energy/south-korea-s-hd-hyundai-electric-bets-85mn-on-us-ai-power-boom
+- news | Nikkei Asia |  | Japan regional banks' bond issuance soars sevenfold in funding race | https://asia.nikkei.com/business/markets/bonds/japan-regional-banks-bond-issuance-soars-sevenfold-in-funding-race
+- news | Nikkei Asia |  | Nomura, Schroders among firms offering new Japan-stock ETFs abroad | https://asia.nikkei.com/business/finance/nomura-schroders-among-firms-offering-new-japan-stock-etfs-abroad
+- news | Nikkei Asia |  | Japan's MUFG, SMBC retool in Indonesia to compete with state banks | https://asia.nikkei.com/business/finance/japan-s-mufg-smbc-retool-in-indonesia-to-compete-with-state-banks

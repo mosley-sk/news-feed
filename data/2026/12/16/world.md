@@ -1,4 +1,4 @@
-# world — 2026-12-16 (Tokyo) — 63 items
+# world — 2026-12-16 (Tokyo) — 79 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-15 | OPEC says it is working to guarantee stability for oil producers and buyers | https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/15/opec-says-it-is-working-to-guarantee-stability-for-oil-producers-and-buyers?traffic_source=rss
@@ -27,12 +27,18 @@
 - news | Al Jazeera | 2026-12-15 | Trump says Turkiye’s purchase of F-35s ‘all set to go’ | https://www.aljazeera.com/news/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to-go?traffic_source=rss
 - news | Al Jazeera | 2026-12-15 | Toxic gas stalls rescue of 50 miners trapped in India coal mine | https://www.aljazeera.com/video/newsfeed/2026/12/15/toxic-gas-stalls-rescue-of-50-miners-trapped-in-india-coal-mine?traffic_source=rss
 - news | Al Jazeera | 2026-12-15 | French MP decries inaction over babies dying from cold in Gaza | https://www.aljazeera.com/video/newsfeed/2026/12/15/french-mp-decries-inaction-over-babies-dying-from-cold-in-gaza?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | France proposes social media ban for children | https://www.aljazeera.com/news/2026/12/15/france-proposes-social-media-ban-for-children?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Fernandes, Rashford ‘not good enough’ to be at Man United, says Rooney | https://www.aljazeera.com/sports/2026/12/15/fernandes-rashford-not-good-enough-to-be-at-man-united-says-rooney?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Trump says Turkiye’s purchase of F-35s ‘all set to go’ | https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Trump to host new Israeli Prime Minister Gadi Eisenkot | https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-to-host-new-israeli-prime-minister-gadi-eisenkot?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | African champs Mamelodi Sundowns eye Intercontinental Cup shock over PSG | https://www.aljazeera.com/sports/2026/12/15/african-champs-mamelodi-sundowns-eye-intercontinental-cup-shock-over-psg?traffic_source=rss
 - news | BBC World | 2026-12-15 | Three people injured after planes clip tails at JFK airport in New York | https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Tesla's self-driving system approved for whole of EU | https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Belgium confirms raids on houses linked to DR Congo president | https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | AfD premier plans office to organise 'remigration' from eastern German state | https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Trump agrees to answer questions under oath in BBC defamation lawsuit | https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | UN decries Haiti raids that killed nearly 300 people | https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-15 | Watch: Crowds cross border in major Ukraine-Russia prisoner swap | https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-15 | Can the US stop Nvidia's AI chips reaching China? | https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-15 | Serbia deals with aftermath of Baric disaster in a power vacuum | https://www.dw.com/en/serbia-deals-with-aftermath-of-baric-disaster-in-a-power-vacuum/a-80230013?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-15 | Will tougher EU trade rules change Southeast Asia? | https://www.dw.com/en/will-tougher-eu-trade-rules-change-southeast-asia/a-80229847?maca=en-rss-en-world-4025-rdf
@@ -44,10 +50,13 @@
 - news | France 24 | 2026-12-15 | Haiti’s population 'held hostage' by gangs, despite armed intervention | https://www.france24.com/en/americas/20261215-haiti-population-still-hostage-gangs-armed-intervention
 - news | NPR World | 2026-12-15 | Rescuers in India race to reach dozens trapped underground after mine blast | https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast
 - news | NPR World | 2026-12-15 | Trump puts himself at the center of G20 in Miami | https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways
+- news | NPR World | 2026-12-15 | Saddam Hussein's interrogator reveals intimate details about the fallen dictator | https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro
 - news | New York Times World | 2026-12-15 | Venezuela Pardons More Than 1,000 People, Including Political Prisoners | https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html
 - news | New York Times World | 2026-12-15 | Man Who Fled to U.S. Over Persecution as a Christian Faces Return to Eritrea | https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html
 - news | New York Times World | 2026-12-15 | With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates | https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html
 - news | New York Times World | 2026-12-15 | Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump | https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html
+- news | New York Times World | 2026-12-15 | Russia and Ukraine Swap Record Number of POWs | https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html
+- news | New York Times World | 2026-12-15 | U.K. Orders Inquiry After Leak of Ambassador’s Trump Memo | https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html
 - news | The Guardian World | 2026-12-15 | Venezuela announces presidential pardon for over 1,000 political prisoners | https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon
 - news | The Guardian World | 2026-12-15 | Nearly 300 killed in security operation against Haitian gangs in Carrefour | https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour
 - news | The Guardian World | 2026-12-15 | Scotland to oppose Burnham’s plans to cut UK electric vehicle targets | https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets
@@ -62,5 +71,12 @@
 - news | The Guardian World | 2026-12-15 | Treating grooming gang victims as perpetrators led to abuse epidemic, inquiry told | https://www.theguardian.com/uk-news/2026/dec/15/grooming-gang-inquiry-england-and-wales-victim-blaming-adultification
 - news | The Guardian World | 2026-12-15 | Trump’s ‘friendship’ with Putin blocking Ukraine progress, UK ambassador told Burnham | https://www.theguardian.com/us-news/2026/dec/15/trump-friendship-putin-ukraine-uk-ambassador
 - news | The Guardian World | 2026-12-15 | Deaths of mother and four children in Manchester arson attack probably preventable, coroner rules | https://www.theguardian.com/uk-news/2026/dec/15/michelle-pearson-children-deaths-arson-manchester-probably-preventable-coroner
+- news | The Guardian World | 2026-12-15 | Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years | https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird
+- news | The Guardian World | 2026-12-15 | Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row | https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat
+- news | The Guardian World | 2026-12-15 | British table football champion held by ICE likely to be deported by Christmas | https://www.theguardian.com/us-news/2026/dec/15/callum-oakes-us-ice-detention-deported-christmas
+- news | The Guardian World | 2026-12-15 | Europe takes €260m step towards becoming independent space power | https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa
+- news | The Guardian World | 2026-12-15 | BBC may face further cuts under Andy Burnham’s funding plans, chair warns | https://www.theguardian.com/media/2026/dec/15/bbc-further-cuts-under-andy-burnham-funding-plans-chair-warns
+- news | The Guardian World | 2026-12-15 | Trump scrambles to get G20 summit back on track after Lavrov controversy | https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches
+- news | The Guardian World | 2026-12-15 | Privately prescribed cannabis may be riskier than illicit drug, UK advisers warn | https://www.theguardian.com/society/2026/dec/15/privately-prescribed-cannabis-risk-illicit-drug-advisers-warn
 - official | UN News | 2026-12-15 | Security Council LIVE: ‘Libya must not become an arena for external conflict’ | https://news.un.org/feed/view/en/story/2026/12/1169006
 - official | UN News | 2026-12-15 | AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi | https://news.un.org/feed/view/en/story/2026/12/1169005
