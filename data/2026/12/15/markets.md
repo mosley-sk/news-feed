@@ -1,4 +1,4 @@
-# markets — 2026-12-15 (Tokyo) — 102 items
+# markets — 2026-12-15 (Tokyo) — 121 items
 # kind | source | published | title | link
 
 - news | CNBC Finance | 2026-12-14 | St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation | https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html
@@ -55,6 +55,14 @@
 - news | CNBC Top News | 2026-12-15 | Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant | https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html
 - news | CNBC Top News | 2026-12-15 | AstraZeneca to buy obesity drugmaker Rhythm in $11.2 billion deal | https://www.cnbc.com/2026/12/15/astrazeneca-to-buy-obesity-drugmaker-rhythm.html
 - news | CNBC Top News | 2026-12-15 | Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system | https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html
+- news | CNBC Top News | 2026-12-15 | CNBC's Becky Quick on Warren Buffett's will: 'I'm not getting any money' | https://www.cnbc.com/video/2026/12/15/cnbcs-becky-quick-on-warren-buffetts-will.html
+- news | CNBC Top News | 2026-12-15 | Santoli: How the stock market lost its mojo instead of getting a normal year-end bid | https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html
+- news | CNBC Top News | 2026-12-15 | Oracle earnings beat the Street. What analysts are saying | https://www.cnbc.com/2026/12/15/oracle-earnings-beat-estimates-analyst-price-targets.html
+- news | CNBC Top News | 2026-12-15 | Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs | https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html
+- news | CNBC Top News | 2026-12-15 | Higher gift prices loom over holiday shopping, but few shoppers plan to spend more, CNBC survey finds | https://www.cnbc.com/2026/12/15/holiday-shopping-gift-prices-survey-2026.html
+- news | CNBC Top News | 2026-12-15 | GM promotes product chief Anderson, president Reuss amid Barra succession speculation | https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html
+- news | CNBC Top News | 2026-12-15 | Apple starts shipping first U.S.-made Mac minis from Houston | https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html
+- news | CNBC Top News | 2026-12-15 | Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4% | https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html
 - official | ECB press | 2026-12-14 | ECB adopts opinions on appointment of its future President and two Executive Board members | https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html
 - official | ECB press | 2026-12-14 | ECB selects design for new euro banknotes | https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html
 - news | MarketWatch Top Stories | 2026-12-14 | The S&P 500 will rise 21% next year, according to these strategists. Here’s what investors are getting wrong about tech stocks. | https://www.marketwatch.com/story/the-s-p-500-will-rise-21-next-year-according-to-these-strategists-heres-what-investors-are-getting-wrong-about-tech-stocks-837e23fe?mod=mw_rss_topstories
@@ -79,6 +87,12 @@
 - news | MarketWatch Top Stories | 2026-12-15 | ‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success? | https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-15 | JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook | https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-15 | Europe just cleared Tesla’s assisted-driving software — with a few notable catches | https://www.marketwatch.com/story/europe-just-cleared-teslas-assisted-driving-software-with-a-few-notable-catches-f5d00c78?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-15 | Despite the stock-market selloff, fund managers are bullish. And that’s why Bank of America is still bearish. | https://www.marketwatch.com/story/despite-the-stock-market-selloff-fund-managers-are-still-bullish-and-thats-why-bank-of-america-is-still-bearish-eba6f920?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-15 | Nvidia reportedly gives Amazon extra time to pay billions for AI chips — testing the AI boom | https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-15 | Gold and bitcoin buckled in 2026 as bond yields rose. Here is how the ‘store of value’ debate is shifting. | https://www.marketwatch.com/story/gold-and-bitcoin-buckled-in-2026-as-bond-yields-rose-here-is-how-the-store-of-value-debate-is-shifting-291c9e52?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-15 | Stocks are in correction. A recession signal is close. | https://www.marketwatch.com/story/stocks-are-in-correction-a-recession-signal-is-close-138362f9?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-15 | Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why. | https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-15 | Wholesale prices fall in November due to cheaper oil, but inflation isn’t getting any better | https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-14 | The Startup Racing to Put Mini Nuclear Reactors on Military Bases—and in Space | https://www.wsj.com/business/energy-oil/antares-nuclear-reactors-0d93b7f4?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-14 | Tech, Media & Telecom Roundup: Market Talk | https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-8b2bfeee?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-14 | Goldman Sachs Sets Record With $134 Million Deal Fee | https://www.wsj.com/business/deals/goldman-sachs-record-deal-fee-ea4a71f9?mod=rss_markets_main
@@ -103,3 +117,8 @@
 - news | WSJ Markets | 2026-12-15 | More Americans Are Raiding 401(k) Piggy Banks | https://www.wsj.com/finance/investing/more-americans-are-raiding-401-k-piggy-banks-95061655?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-15 | Stock Volatility Forces a Rethink on Retirement Portfolios | https://www.wsj.com/finance/investing/stock-volatility-forces-a-rethink-on-retirement-portfolios-23fd2489?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-15 | Financial Services Roundup: Market Talk | https://www.wsj.com/business/financial-services-roundup-market-talk-f92da4a1?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-15 | Tech, Media & Telecom Roundup: Market Talk | https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-8ecd2c1a?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-15 | Basic Materials Roundup: Market Talk | https://www.wsj.com/business/basic-materials-roundup-market-talk-3aa13860?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-15 | Health Care Roundup: Market Talk | https://www.wsj.com/business/health-care-roundup-market-talk-08975ae2?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-15 | Auto & Transport Roundup: Market Talk | https://www.wsj.com/business/auto-transport-roundup-market-talk-16061797?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-15 | LME Tightens Aluminum Trading Restrictions to Ease Squeeze | https://www.wsj.com/finance/commodities-futures/lme-tightens-aluminum-trading-restrictions-to-ease-squeeze-9f07dffc?mod=rss_markets_main

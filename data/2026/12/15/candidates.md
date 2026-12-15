@@ -1,52 +1,49 @@
 # Candidates — 2026-12-15 (Tokyo) — last 24h
-# 1626 items collected, 1601 after mutes, 1485 distinct stories; top stories per section below.
+# 1620 items collected, 1595 after mutes, 1488 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (231 stories)
+## world (233 stories)
 - 7.0 | news | 5 sources: CNBC Top News; Al Jazeera; France 24; The Japan Times +1 | 2026-12-14 | US judge dismisses latest criminal case against former FBI director James Comey | https://www.france24.com/en/americas/20261214-us-judge-dismisses-latest-criminal-case-against-former-fbi-director-james-comey
   > A federal judge on Monday dismissed a criminal case accusing former FBI director James Comey of leaking classified information, ruling that prosecutors had missed a 10-year legal deadline. The decision marks another setback for President Donald Trump’s efforts to prosecute his perceived political adversaries.
   also: https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss
 - 6.0 | news | 3 sources: Japan Today; France 24; NPR World | 2026-12-15 | European leaders confront Putin over Ukraine war at G20 summit | https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit
   > European leaders confronted Russian President Vladimir Putin on Monday at the G20 summit in Miami, urging him to end the war in Ukraine after he defended Moscow’s invasion during a rare video address. US President Donald Trump pushed back against the criticism, saying Kyiv must also agree to a deal.
   also: https://japantoday.com/category/world/putin-tells-the-g20-that-russia-is-open-to-peace-with-ukraine-but-european-leaders-hit-back-hard https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine
-- 5.5 | news | 4 sources: Al Jazeera; New York Times World; BBC World; France 24 | 2026-12-14 | Eisenkot announces Israel inquiry into Oct 7 security failures | https://www.france24.com/en/video/20261214-eisenkot-announces-israel-inquiry-into-oct-7-security-failures
-  > More than three years after the Hamas-led attacks of October 7th, Israel's new prime minister Gadi Eisenkot wants an independent inquiry into how the country was caught so badly off guard. More than twelve hundred people were killed in the attacks and 251 others taken hostage.
-  also: https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission?traffic_source=rss
 - 5.5 | news | 4 sources: France 24; The Guardian World; DW World; Japan Today | 2026-12-14 | Revered Indigenous leader Raoni Metuktire dies in Brazil | https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil
   > Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands Brazil’s most revered Indigenous leader, Raoni Metuktire, who gained international recognition for his efforts to combat environmental destruction and protect Indigenous lands, has died. With his trademark lip plate and bright yellow feather headdress, Metuktire was a member of the…
   also: https://www.france24.com/en/americas/20261214-brazilian-indigenous-leader-raoni-amazon-rainforest-defender-dies-at-94 https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-world-4025-rdf
+- 5.5 | news | 4 sources: France 24; The Guardian World; The Japan Times; Al Jazeera | 2026-12-14 | Morocco appoints first ambassador to Israel to deepen ties | https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador
+  > Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the countries just days after Israel swore in a new government. “This is an exciting…
+  also: https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel https://www.japantimes.co.jp/news/2026/12/15/world/politics/morocco-first-israel-ambassador/
 - 4.5 | news | 2 sources: France 24; The Japan Times | 2026-12-14 | Putin denies Russian 'invasion' of Ukraine in speech to G20 | https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20
   > President Vladimir Putin on Monday insisted at a G20 summit hosted by his US counterpart Donald Trump that Russia did not invade Ukraine. Speaking by remote video link to the summit in Doral, Florida, Putin said that Russia's nearly five-year war in the country -- the biggest conflict in Europe since World War II -- is about "self-determination." "It is not about an invasion of Ukraine by Russian…
   also: https://www.france24.com/en/g20-summit-russian-fm-absent-from-family-photo https://www.japantimes.co.jp/news/2026/12/15/world/politics/xi-trump-g20-photo-burnham/
+- 4.5 | news | 2 sources: BBC World; The Guardian World | 2026-12-15 | Russia and Ukraine to exchange more than 3,400 prisoners over two days | https://www.theguardian.com/world/2026/dec/15/russia-ukraine-prisoner-exchange
+  > Largest exchange since Russia’s full-scale invasion is expected, the only concrete outcome so far from talks Russia and Ukraine were set to conduct what is…
+  also: https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss
 - 4.0 | news | 1 sources: France 24 | 2026-12-14 | David Lisnard: The 2027 French presidential hopeful rising in the polls | https://www.france24.com/en/tv-shows/a-week-in-france/20261214-david-lisnard-the-2027-french-presidential-hopeful-rising-in-the-polls
   > With France's 2027 presidential election now just months away, a new contender on the right is gaining ground in the polls. David Lisnard, the mayor of Cannes,…
   also: https://www.france24.com/en/video/20261214-rising-french-right-wing-hopeful-rallies-15-000-supporters-at-lyon-rally
-- 4.0 | news | 3 sources: France 24; The Guardian World; The Japan Times | 2026-12-14 | Morocco appoints first ambassador to Israel to deepen ties | https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador
-  > Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore in a new government Morocco’s King Mohammed VI…
-  also: https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel https://www.japantimes.co.jp/news/2026/12/15/world/politics/morocco-first-israel-ambassador/
 - 4.0 | official | 1 sources: UN News | 2026-12-14 | World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship | https://news.un.org/feed/view/en/story/2026/12/1169001
   > The human cost of Russia’s full-scale invasion of Ukraine has now reached its highest level since 2022, UN human rights chief Volker Türk said at the…
 - 4.0 | news | 1 sources: The Guardian World | 2026-12-15 | Nauru Airlines accused of serious safety risk as regulator urged to ground fleet | https://www.theguardian.com/australia-news/2026/dec/15/nauru-airlines-safety-concerns-australia-off-shore-detention-naoero-ntwnfb
   > The airline is key to Australia’s $2.5bn offshore detention deal with Pacific island nation Get our breaking news email , free app or daily news podcast The…
+- 4.0 | news | 1 sources: The Guardian World | 2026-12-15 | NHS doctor ‘failed’ by UK visa rules as wife remains stuck in Gaza | https://www.theguardian.com/uk-news/2026/dec/15/nhs-doctor-failed-by-uk-visa-rules-wife-stuck-gaza
+  > Ahmad Alborno’s wife cannot join him in UK because of requirement for impossible-to-obtain biometric data An NHS doctor has said he has been “failed by the…
+- 4.0 | news | 1 sources: France 24 | 2026-12-15 | Germany's first far-right premier since Nazi era to set up 'remigration' office | https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office
+  > Germany's ​new far-right state ​premier, Ulrich Siegmund, pledged to press ahead with a ​hardline ‌immigration ⁠agenda in his first ‌parliamentary address in…
 - 3.0 | news | 1 sources: The Guardian World | 2026-12-14 | Fifteen Australian sea lions to be given H5 bird flu vaccine in trial on Kangaroo Island | https://www.theguardian.com/environment/2026/dec/15/fifteen-australian-sea-lions-to-be-given-h5-bird-flu-vaccine-in-trial-on-kangaroo-island
   > Pups and adults will receive the jab to protect the endangered population from ‘potentially catastrophic risk’ of H5N1 Sign up for climate and environment…
-- 3.0 | news | 1 sources: The Guardian World | 2026-12-14 | AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20 | https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks
-  > Tech CEOs seek to reassure global powers ahead of Miami summit, amid concern over AI-supercharged cyber-attacks World leaders urged AI giants to bring the…
-- 3.0 | news | 1 sources: Al Jazeera | 2026-12-14 | Russia agrees additional holiday pause in hostilities against Ukraine | https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss
-  > Moscow adds third holiday 'ceasefire' as US-backed pauses continue, but peace efforts remain stalled.
 
-## japan (104 stories)
+## japan (103 stories)
 - 6.0 | news | 3 sources: France 24; The Japan Times; Japan Today | 2026-12-15 | North Korea to revise nuclear posture over threats from South Korea and Japan | https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan
   > North Korea said on Tuesday it would overhaul its nuclear defence strategy in response to growing military cooperation between the US, South Korea and Japan, announcing plans to accelerate its weapons programme as regional tensions rise over Japan's expanding missile capabilities.
   also: https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/north-korea-japan-target-nuclear/ https://japantoday.com/category/politics/north-korea-to-revise-nuclear-buildup-plans-names-japan-as-target
 - 6.0 | news | 3 sources: The Japan Times; Al Jazeera; CNBC Top News | 2026-12-15 | Western leaders confront Putin over Ukraine war at Trump’s G20 summit | https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html
   > Ukrainian President Volodymyr Zelenskyy thanked European leaders for challenging Putin and urged the Trump administration to increase pressure on Moscow.
   also: https://www.japantimes.co.jp/news/2026/12/15/world/g20-summit-putin-defensive-ukraine-war/ https://www.japantimes.co.jp/news/2026/12/15/world/politics/g20-putin-defense/
-- 4.5 | news | 2 sources: The Japan Times; France 24 | 2026-12-14 | Earthquake kills at least 62, injures 129 in China's freezing northwest | https://www.france24.com/en/video/20261214-earthquake-kills-at-least-62-injures-129-in-china-s-freezing-northwest
-  > Rescuers scoured collapsed buildings after an earthquake struck a rugged wintry area of northwestern China on Monday, killing at least 61 people and injuring 121. Footage from state broadcaster CCTV showed dozens of rescue workers battling snowy, subzero weather in rural areas of Gansu province after the quake, which also shook the Ningxia region. The tremor at 5:13 am (2113 GMT Sunday) brought…
-  also: https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/society/earthquake-deaths-china-northwest/
 - 4.0 | news | 1 sources: Japan Today | 2026-12-14 | No need to worry about funding food tax cut: Japan finance minister | https://japantoday.com/category/politics/update1-no-need-to-worry-about-funding-food-tax-cut-japan-finance-minister
   > Japanese Finance Minister Satsuki Katayama said Monday there is no need to worry about funding for the two-year food consumption tax cut, pledging to keep bond issuance within…
 - 4.0 | news | 1 sources: Nikkei Asia |  | 'Japanese First' Sanseito wins local seats with tough immigration message | https://asia.nikkei.com/politics/japanese-first-sanseito-wins-local-seats-with-tough-immigration-message
@@ -60,14 +57,14 @@
 - 3.0 | news | 1 sources: Nikkei Asia |  | Vietnam strikes US trade deal with Boeing orders, tariff cuts | https://asia.nikkei.com/economy/trade/vietnam-strikes-us-trade-deal-with-boeing-orders-tariff-cuts
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-15 | Trump and Vietnam’s Lam sign trade document at Florida G20 summit | https://www.japantimes.co.jp/business/2026/12/15/trump-vietnam-to-lam-trade-g20/
   > Trump said the pact would eliminate Vietnam's tariffs on U.S. goods. The final U.S. tariff rate on Vietnamese goods had yet to be determined.
+- 3.0 | news | 1 sources: Nikkei Asia |  | TSMC's $265bn bet on America | https://asia.nikkei.com/spotlight/podcasts/podcast-tech-latest/tsmc-s-265bn-bet-on-america
 
-## markets (111 stories)
+## markets (114 stories)
 - 4.5 | news | 2 sources: CNBC Top News; Techmeme | 2026-12-15 | Sources: Nvidia tells Chinese customers it is halting shipments of L20, RTX Pro 5000, RTX Pro 5500, and RTX Pro 6000D, four chips compliant with US export rules (Reuters) | https://www.techmeme.com/261215/p5#a261215p5
   > Reuters : Sources: Nvidia tells Chinese customers it is halting shipments of L20, RTX Pro 5000, RTX Pro 5500, and RTX Pro 6000D, four chips compliant with US export rules — Nvidia has told Chinese customers it is suspending shipments of several AI chips that comply with US export controls …
   also: https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html
-- 4.0 | news | 1 sources: WSJ Markets | 2026-12-14 | Financial Services Roundup: Market Talk | https://www.wsj.com/business/financial-services-roundup-market-talk-756f5a85?mod=rss_markets_main
-  > Find insight on European Central Bank, Bank Tabungan Negara, Singapore Exchange and more in the latest Market Talks covering Financial Services.
-  also: https://www.wsj.com/business/financial-services-roundup-market-talk-f92da4a1?mod=rss_markets_main
+- 4.0 | news | 1 sources: WSJ Markets | 2026-12-15 | Financial Services Roundup: Market Talk | https://www.wsj.com/business/financial-services-roundup-market-talk-f92da4a1?mod=rss_markets_main
+  > Find insight on Banco Santander, Bank of Japan, National Australia Bank and more in the latest Market Talks covering Financial Services.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-14 | ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20 | https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html
   > Dutch Prime Minister Rob Jetten plans to press Donald Trump at the G20 in Miami over proposed U.S. curbs that would impact ASML’s China sales.
 - 3.0 | news | 1 sources: CNBC Finance | 2026-12-14 | St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation | https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html
@@ -82,10 +79,11 @@
   > Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.
 - 3.0 | news | 1 sources: WSJ Markets | 2026-12-14 | Tech, Media & Telecom Roundup: Market Talk | https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-8b2bfeee?mod=rss_markets_main
   > Find insight on Enghouse Systems, Anthropic and more in the latest Market Talks covering Technology, Media and Telecom.
+  also: https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-8ecd2c1a?mod=rss_markets_main
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-14 | Goldman on how to play defense in this tough market — without paying up for it | https://www.cnbc.com/2026/12/14/goldman-on-playing-defense-in-a-tough-market-without-paying-up-for-it.html
   > Analysts at the Wall Street bank see opportunities in companies with modest valuations and improving earnings prospects.
 
-## tech (230 stories)
+## tech (237 stories)
 - 7.5 | news | 4 sources: The Verge; TechCrunch; Mashable; Al Jazeera | 2026-12-14 | OpenAI claims ChatGPT will use your computer faster than you can with Skydive | https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use
   > OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done "in a fraction of the time it would take a human." It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]
   also: https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/ https://mashable.com/tech/openai-launches-skydive-faster-way-to-use-chatgpt
@@ -233,7 +231,7 @@
 - 4.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-15 | SpaceSlot: Source-Aware Perception and Language Reasoning for Dynamic Binaural Scenes | https://arxiv.org/abs/2612.22501
   > Recent spatial audio-language models have begun to address dynamic scenes, yet grounding language in source-level spatial structure remains difficult when multiple sources move and overlap over time. Existing datasets provide limited support for reasoning over binaural scenes with source-level trajectories over azimuth, elevation, and distance, together with concurrently moving sources. Moreover,…
 
-## music (117 stories)
+## music (109 stories)
 - 6.0 | news | 1 sources: Rekkerd | 2026-12-14 | Save 40% on creative audio effects by Lese at Plugin Boutique | https://rekkerd.org/creative-audio-plugin-by-lese-sale/
   > Plugin Boutique has announced an exclusive Holiday Sale on audio plugins from Lese, offering a 40% discount for the next few weeks. The Lese objective is to fill “auditory niches”. They design unique systems, built from the ground up to work a bit differently from other audio plugins. Buy now and save 40% their entire [...] The post Save 40% on creative audio effects by Lese at Plugin Boutique…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-14 | Isthmus Sound Collective JAZZCAT | https://www.kvraudio.com/product/jazzcat-by-isthmus-sound-collective?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42283
@@ -243,17 +241,15 @@
 - 6.0 | news | 1 sources: KVR Audio effects news | 2026-12-14 | Big Man Labs updates Big Listen to v1.2 - Spotify Integration A/B Referencing | https://www.kvraudio.com/news/big-man-labs-updates-big-listen-to-v1-2---spotify-integration-a-b-referencing-70581?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70581
   > Big Man Labs has released Big Listen v1.2, an update to its A/B reference plugin for mixing and mastering. The main new feature is Spotify references. A reference slot can now hold a track from the Spotify desktop app. Drag a track from Spotify onto a slot, or paste its link, and Big Listen starts and stops it with your transport, brings it down to the level of your mix with Match, and meters it…
   also: https://www.kvraudio.com/news/big-listen-1-2-update-spotify-integration-a-b-referencing-70581?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70581
-- 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-14 | sample.cloud SampleCloud Chameleon | https://www.kvraudio.com/product/samplecloud-chameleon-by-sample-cloud?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42279
-  > SampleCloud Chameleon is a free instrument plugin that turns into the synth a preset is made for. Browse the sample.cloud preset catalog right inside the plugin, filtered to the synths you actually have installed. One click loads that synth (CLAP or VST3) from your computer, applies the preset, and saves both with your project. Made a sound you like? Upload it from the plugin to your sample.cloud…
 - 5.5 | news | 2 sources: Synth Anatomy; Gearnews | 2026-12-14 | Supercritical Redshift 6: desktop analog polysynth gets Delta Wave DCO engine in firmware 2.0 | https://synthanatomy.com/2026/12/supercritical-redshift-6-desktop-analog-poly-synth-with-demon-core-and-mpe.html
-  > Supercritical Redshift 6: the innovative Delta Wave DCO engine in firmware 2.0 takes the polysynth into an all-new dimension of analog synthesis. When…
+  > Supercritical Redshift 6: the innovative Delta Wave DCO engine in firmware 2.0 takes the polysynth into an all-new dimension of analog synthesis. When Supercritical Synthesizers announced the Redshift 6 in 2024, the synth community was [...] The post Supercritical Redshift 6: desktop analog polysynth gets Delta Wave DCO engine in firmware 2.0 appeared first on SYNTH ANATOMY .
   also: https://www.gearnews.com/supercritical-redshift-6-from-modular-to-desktop/
 - 5.5 | news | 2 sources: KVR new plugins & apps; KVR Audio effects news | 2026-12-14 | Tonefield Audio releases ToneDraw Vocal Effects Plugin for Windows and macOS | https://www.kvraudio.com/news/tonefield-audio-releases-tonedraw-vocal-effects-plugin-for-windows-and-macos-70580?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70580
   > Tonefield Audio has released ToneDraw , a vocal effects plugin for Windows and macOS (VST3 and AU) in which effects are drawn directly onto a word in the…
   also: https://www.kvraudio.com/product/tonedraw-by-tonefield-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42292 https://www.kvraudio.com/news/tonefield-audio-tonedraw-55-99-until-december-18-70582?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70582
-- 5.5 | news | 2 sources: KVR Audio top stories; Rekkerd | 2026-12-15 | Loot Audio releases free Plugin Suite - Loot Loops, Loot Drums, Loot Atmos & Loot Sampler | https://www.kvraudio.com/news/loot-audio-releases-free-plugin-suite---loot-loops-loot-drums-loot-atmos-and-loot-sampler-70577?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70577
-  > Loot Audio has released the Loot Audio Plugin Suite , a collection of four free virtual instruments (VST3 and AU) that connect directly to Loot Audio's catalog…
-  also: https://rekkerd.org/free-loot-audio-plugin-suite-with-loops-drums-atmos-sampler/
+- 5.5 | news | 2 sources: KVR Audio top stories; Gearnews | 2026-12-15 | Baby Audio Releases BA-Connect Beta - Open-World Music Lab | https://www.kvraudio.com/news/baby-audio-releases-ba-connect-beta---open-world-music-lab-70590?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70590
+  > Baby Audio has released BA-Connect , an open-world music lab. Baby Audio says BA-Connect lets users build the synthesizer of their dreams for use as a plugin…
+  also: https://www.gearnews.com/baby-audio-ba-connect-synth/
 - 4.0 | news | 1 sources: MusicRadar | 2026-12-14 | “I’ve started using my talk box again, which I hadn’t touched for 15 years because it gave me PTSD”: Boys Noize on studio gear, modular synths and working with Trent Reznor | https://www.musicradar.com/artists/ive-started-using-my-talk-box-again-which-i-hadnt-touched-for-15-years-because-it-gave-me-ptsd-boys-noize-on-studio-gear-modular-synths-and-working-with-trent-reznor
   > Disillusioned with the industry, Alex Ridha found a new voice for Boys Noize on 7LLVSION through a GRP A4 synth, talk box and Arabic vocals
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-14 | Ghost Society Full Send Snare | https://www.kvraudio.com/product/full-send-snare-by-ghost-society?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42281
@@ -262,6 +258,8 @@
   > RÄCKWERK — Modular Multi-Effects Rack RÄCKWERK is a modular multi-effects plugin featuring 20 individually designed audio processors within an eight-slot…
 - 4.0 | news | 1 sources: Rekkerd | 2026-12-14 | Native Instruments Skanner XT hybrid synth & sampler on sale for $5 USD | https://rekkerd.org/native-instruments-skanner-xt-hybrid-synth-sampler-on-sale/
   > Plugin Boutique has announced an exclusive limited time Advent Sale on Skanner XT by Native Instruments, offering 89% off on the Reaktor Player-powered…
+- 4.0 | news | 1 sources: Rekkerd | 2026-12-14 | Roland D-50 Linear Synthesizer plugin on sale for $49 USD | https://rekkerd.org/roland-d-50-linear-synthesizer-plugin-on-sale/
+  > Plugin Boutique has launched an exclusive “Plugin of the Week” sale on the D-50 software synthesizer by Roland, offering a 67% discount for the next few days.…
 
 ## culture (84 stories)
 - 3.0 | news | 1 sources: Mashable | 2026-12-14 | SNL mocks Anthropic CEO Dario Amodei with deeply awkward parody interview | https://mashable.com/entertainment/snl-anthropic-ceo-parody-interview

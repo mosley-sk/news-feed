@@ -1,4 +1,4 @@
-# world — 2026-12-15 (Tokyo) — 242 items
+# world — 2026-12-15 (Tokyo) — 266 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-14 | Iran’s supreme leader rejects top clerical rank amid power consolidation | https://www.aljazeera.com/news/2026/12/14/irans-supreme-leader-rejects-top-clerical-rank-amid-power-consolidation?traffic_source=rss
@@ -83,6 +83,13 @@
 - news | Al Jazeera | 2026-12-15 | India to buy $500bn of US goods under trade deal: How did they get here? | https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here?traffic_source=rss
 - news | Al Jazeera | 2026-12-15 | Trump hosts G20 summit with a few leaders ‘he doesn’t like’ | https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-hosts-g20-summit-with-a-few-leaders-he-doesnt?traffic_source=rss
 - news | Al Jazeera | 2026-12-15 | Aden: Between the Houthi threat and political disputes | https://www.aljazeera.com/news-analysis/2026/12/15/aden-between-the-houthi-threat-and-political-disputes?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Who is Israel’s new deputy foreign minister, Devorah Sharifian Bachar? | https://www.aljazeera.com/news/2026/12/15/who-is-israels-new-deputy-foreign-minister-devorah-sharifian-bachar?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | ‘Containment dressed up as deal-making’: Trump, Xi set for 4th meet of 2026 | https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Is the EU able to survive Europe’s rising far-right tide? | https://www.aljazeera.com/features/2026/12/15/is-the-eu-able-to-survive-europes-rising-far-right-tide?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Photographer tells stories of children’s realities in Gaza | https://www.aljazeera.com/video/newsfeed/2026/12/15/photographer-tells-stories-of-childrens-realities-in-gaza?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Tunisia court upholds life sentence for Rached Ghannouchi | https://www.aljazeera.com/news/2026/12/15/tunisias-court-upholds-life-sentence-for-rached-ghannouchi?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Who is Zineb Bentahila, Morocco’s first ambassador to Israel? | https://www.aljazeera.com/news/2026/12/15/who-is-zineb-bentahila-moroccos-first-ambassador-to-israel?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Women’s World Cup ticket sales cross one-million mark in second window | https://www.aljazeera.com/sports/2026/12/15/womens-world-cup-ticket-sales-cross-one-million-mark-in-second-window?traffic_source=rss
 - news | BBC Asia | 2026-12-15 | Japan crime boss sentenced to death for directing "Luffy" robberies while detained | https://www.bbc.co.uk/news/articles/cqx2xzx1lx9ro?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-15 | Beijing to Balmoral: Is UK entering a new era with China? | https://www.bbc.co.uk/news/articles/cje396zeqydeo?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-15 | What's at stake as Trump and Xi meet for the fourth time this year? | https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss
@@ -112,12 +119,16 @@
 - news | BBC World | 2026-12-15 | Massive search operation after mine explosion in West Bengal | https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | South Africa's poet laureate Wally Serote dies aged 82 | https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Venezuela pardons more than 1,000 people detained over political protests | https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-15 | Top court asks for Air India crash report to be submitted confidentially | https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | South Africa's top court strikes down rape law in landmark ruling on consent | https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | UK stance on Ukraine unchanged, Burnham says after Johnson criticism | https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-15 | Russia and Ukraine to swap 3,000 prisoners in largest exchange of war | https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-14 | How Germany's strict organ donation rules leave patients waiting | https://www.dw.com/en/how-germany-s-strict-organ-donation-rules-leave-patients-waiting/a-80210147?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-14 | India's young traders are betting on quick money, big risks | https://www.dw.com/en/india-s-young-traders-are-betting-on-quick-money-big-risks/a-80220044?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-14 | When dialogue takes courage: DW in Tanzania | https://www.dw.com/en/when-dialogue-takes-courage-dw-in-tanzania/a-80198269?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-14 | Brazil: Indigenous Amazonian leader Raoni Metuktire dies | https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-15 | International Criminal Court receives EU's Sakharov Prize | https://www.dw.com/en/international-criminal-court-receives-eu-s-sakharov-prize/a-80229812?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-15 | India-EU trade deal: The real test begins for Indian firms | https://www.dw.com/en/india-eu-trade-deal-the-real-test-begins-for-indian-firms/a-80229748?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-14 | Ruins smoulder in Serbian town, two days after blast | https://www.france24.com/en/video/20261214-ruins-smoulder-in-serbian-town-two-days-after-blast
 - news | France 24 | 2026-12-14 | French PM survives dual no-confidence votes over proposed budget plan | https://www.france24.com/en/france/20261214-french-pm-survives-dual-no-confidence-votes-over-proposed-budget-plan
 - news | France 24 | 2026-12-14 | David Lisnard: The 2027 French presidential hopeful rising in the polls | https://www.france24.com/en/tv-shows/a-week-in-france/20261214-david-lisnard-the-2027-french-presidential-hopeful-rising-in-the-polls
@@ -155,6 +166,8 @@
 - news | France 24 | 2026-12-15 | Live: G20 summit enters final day with AI and Trump-Xi talks in focus | https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus
 - news | France 24 | 2026-12-15 | Serbian explosives factory blast threatens Europe's tight TNT supply | https://www.france24.com/en/europe/20261215-serbian-explosives-plant-blast-threatens-already-tight-european-tnt-supply
 - news | France 24 | 2026-12-15 | Indonesia plagued by invisible toxic cocktail of microplastics | https://www.france24.com/en/tv-shows/focus/20261215-indonesia-plagued-by-invisible-toxic-cocktail-of-microplastics
+- news | France 24 | 2026-12-15 | Meta fined €275 million by French watchdog over online advertising practices | https://www.france24.com/en/business/20261215-meta-fined-275-million-euros-french-watchdog-social-media-advertising-practices
+- news | France 24 | 2026-12-15 | Germany's first far-right premier since Nazi era to set up 'remigration' office | https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office
 - news | NPR World | 2026-12-14 | Trump's Florida G20 summit begins Monday with some notable absences | https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit
 - news | NPR World | 2026-12-14 | Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry | https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry
 - news | NPR World | 2026-12-14 | Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94 | https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies
@@ -165,6 +178,7 @@
 - news | NPR World | 2026-12-15 | Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores | https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store
 - news | NPR World | 2026-12-15 | Putin tells the G20 in a video address that Russia is open to peace with Ukraine | https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine
 - news | NPR World | 2026-12-15 | Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny | https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny
+- news | NPR World | 2026-12-15 | G20 begins with notable absences. And, teen to be charged as adult in Liang killing | https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai
 - news | New York Times World | 2026-12-14 | Dozens of Miners Missing After Deadly Blast in India | https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html
 - news | New York Times World | 2026-12-14 | Vietnam’s leader courts Trump to try to head off steep tariffs. | https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs
 - news | New York Times World | 2026-12-14 | Vietnam’s leader courts Trump to try to head off steep tariffs. | https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html
@@ -180,6 +194,7 @@
 - news | New York Times World | 2026-12-15 | A.I. Booked Every Aspect of My Trip to Puerto Rico. Here’s How It Went. | https://www.nytimes.com/2026/12/15/travel/ai-booking.html
 - news | New York Times World | 2026-12-15 | Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms | https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html
 - news | New York Times World | 2026-12-15 | How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister | https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html
+- news | New York Times World | 2026-12-15 | G20 Live Updates: World Leaders to Focus on Energy Security and A.I. | https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit
 - news | The Guardian World | 2026-12-14 | AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20 | https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks
 - news | The Guardian World | 2026-12-14 | Manchester residents to be at heart of city’s discussions on reparatory justice | https://www.theguardian.com/news/2026/dec/14/manchester-residents-to-be-at-heart-of-citys-discussions-on-reparations
 - news | The Guardian World | 2026-12-14 | Half of UK’s restaurants and pubs cut or freeze Christmas menu prices to tempt customers | https://www.theguardian.com/business/2026/dec/14/half-of-uk-restaurants-and-pubs-cut-or-freeze-christmas-menu-prices-to-tempt-customers
@@ -235,6 +250,15 @@
 - news | The Guardian World | 2026-12-15 | ‘Wild west’: Australian health authorities issue warning after hospitalisations following IV ‘wellness’ infusions | https://www.theguardian.com/australia-news/2026/dec/15/australian-health-authorities-safety-warning-hospitalisations-iv-wellness-infusions
 - news | The Guardian World | 2026-12-15 | Google DeepMind chief urges No 10 to expand use of AI in UK defence | https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence
 - news | The Guardian World | 2026-12-15 | ‘Total embarrassment’: FCA ditches £9.1bn car finance compensation scheme | https://www.theguardian.com/business/2026/dec/15/uk-motor-finance-compensation-scheme-ditched-fca
+- news | The Guardian World | 2026-12-15 | Revealed: major childcare group funded criminal defence of paedophile staff member | https://www.theguardian.com/society/2026/dec/15/childcare-nursery-group-bright-horizons-funded-criminal-defence-paedophile-staff-member
+- news | The Guardian World | 2026-12-15 | NHS doctor ‘failed’ by UK visa rules as wife remains stuck in Gaza | https://www.theguardian.com/uk-news/2026/dec/15/nhs-doctor-failed-by-uk-visa-rules-wife-stuck-gaza
+- news | The Guardian World | 2026-12-15 | Sicilian politician charters plane to fly northern Italy workers home for Christmas | https://www.theguardian.com/world/2026/dec/15/sicilian-politician-charters-plane-to-fly-northern-italy-workers-home-for-christmas
+- news | The Guardian World | 2026-12-15 | New Israeli foreign minister says settler violence in West Bank ‘brings shame on us’ | https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame
+- news | The Guardian World | 2026-12-15 | Perth and Brisbane house prices plummet beyond Australia-wide decline as downturn accelerates, data shows | https://www.theguardian.com/australia-news/2026/dec/16/perth-and-brisbane-house-prices-plummet-beyond-australia-wide-decline-as-downturn-accelerates-data-shows
+- news | The Guardian World | 2026-12-15 | Norway names World Cup chant ‘ro!’ word of the year | https://www.theguardian.com/world/2026/dec/15/norway-world-cup-chant-ro-word-of-the-year
+- news | The Guardian World | 2026-12-15 | Fraudster who kept victim’s body in freezer found guilty of murder | https://www.theguardian.com/uk-news/2026/dec/15/st-helens-murder-george-gordon-guilty
+- news | The Guardian World | 2026-12-15 | Hackers access Sainsbury’s customers’ personal data after cyber-attack | https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack
+- news | The Guardian World | 2026-12-15 | Russia and Ukraine to exchange more than 3,400 prisoners over two days | https://www.theguardian.com/world/2026/dec/15/russia-ukraine-prisoner-exchange
 - official | UN News | 2026-12-14 | Escalating violence in Sudan’s Blue Nile displaces thousands | https://news.un.org/feed/view/en/story/2026/12/1168997
 - official | UN News | 2026-12-14 | El Niño threatens more than 2 million children in Burundi | https://news.un.org/feed/view/en/story/2026/12/1168996
 - official | UN News | 2026-12-14 | Serbia: UN official calls for investigation after deadly blast | https://news.un.org/feed/view/en/story/2026/12/1168995

@@ -1,14 +1,18 @@
-# music — 2026-12-15 (Tokyo) — 111 items
+# music — 2026-12-15 (Tokyo) — 127 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-14 | Bogren Digital adds a FREE edition of Eloy Drums with two playable kits | https://bedroomproducersblog.com/2026/12/14/bogren-digital-eloy-drums-free/
 - news | Bedroom Producers Blog | 2026-12-14 | VORLAN brings FM, wavetables, and granular sampling together in a FREE synth | https://bedroomproducersblog.com/2026/12/14/vorlan-adhd/
 - news | Bedroom Producers Blog | 2026-12-14 | Blend two guitar cabinets for FREE with fedDSP’s loadNgo | https://bedroomproducersblog.com/2026/12/14/feddsp-loadngo/
+- news | Bedroom Producers Blog | 2026-12-15 | GForce’s Oberheim OB-EZ synth is FREE until January 12 | https://bedroomproducersblog.com/2026/12/15/gforces-oberheim-ob-ez-free/
+- news | Bedroom Producers Blog | 2026-12-15 | Soniccouture brings back Hammersmith FREE, its sampled Steinway Model D for Kontakt Player | https://bedroomproducersblog.com/2026/12/15/soniccouture-hammersmith-free/
+- news | Bedroom Producers Blog | 2026-12-15 | Nefoxya releases Resonant Grand, a FREE physically modeled piano for macOS and Windows | https://bedroomproducersblog.com/2026/12/15/nefoxya-resonant-grand/
 - news | Gearnews | 2026-12-14 | Looking for the Right Cables? Let the Cable Guy Hook you Up! | https://www.gearnews.com/cable-guy-thomann/
 - news | Gearnews | 2026-12-14 | How to Use Outboard Gear for Beginners: Hardware Made Easy | https://www.gearnews.com/how-to-use-outboard-gear-for-beginners/
 - news | Gearnews | 2026-12-14 | Best Samplers, Grooveboxes and Drum Machines of 2026: Our Top 5 | https://www.gearnews.com/best-samplers-grooveboxes-drum-machines-2026/
 - news | Gearnews | 2026-12-14 | Supercritical Redshift 6: 2.0 Firmware Update Brings Delta Wave DCO Engine | https://www.gearnews.com/supercritical-redshift-6-from-modular-to-desktop/
 - news | Gearnews | 2026-12-15 | Harley Benton Koa Edition: Solid wood acoustic guitars | https://www.gearnews.com/harley-benton-koa-edition-guitar/
+- news | Gearnews | 2026-12-15 | Baby Audio BA-Connect: A Powerful Modular Music Creation Environment | https://www.gearnews.com/baby-audio-ba-connect-synth/
 - news | KVR Audio effects news | 2026-12-14 | Rattle Can Collective updates NILS to v2.6.21 | https://www.kvraudio.com/news/rattle-can-collective-updates-nils-to-v2-6-21-70579?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70579
 - news | KVR Audio effects news | 2026-12-14 | Big Listen 1.2 Update Spotify Integration A/B Referencing | https://www.kvraudio.com/news/big-listen-1-2-update-spotify-integration-a-b-referencing-70581?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70581
 - news | KVR Audio effects news | 2026-12-14 | Big Man Labs updates Big Listen to v1.2 - Spotify Integration A/B Referencing | https://www.kvraudio.com/news/big-man-labs-updates-big-listen-to-v1-2---spotify-integration-a-b-referencing-70581?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70581
@@ -24,6 +28,7 @@
 - news | KVR Audio top stories | 2026-12-15 | Baby Audio Releases BA-Connect Beta - Open-World Music Lab | https://www.kvraudio.com/news/baby-audio-releases-ba-connect-beta---open-world-music-lab-70590?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70590
 - news | KVR Audio top stories | 2026-12-15 | Loot Audio releases free Plugin Suite - Loot Loops, Loot Drums, Loot Atmos & Loot Sampler | https://www.kvraudio.com/news/loot-audio-releases-free-plugin-suite---loot-loops-loot-drums-loot-atmos-and-loot-sampler-70577?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70577
 - news | KVR Audio top stories | 2026-12-15 | XLN Audio updates Addictive Drums 2 with new Core kit and 250+ presets | https://www.kvraudio.com/news/xln-audio-updates-addictive-drums-2-with-new-core-kit-and-250-and-presets-70570?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70570
+- news | KVR Audio top stories | 2026-12-15 | Sinevibes Releases Drift v4.0 - Free Wind Turbulence Simulator (AU, VST3 & AAX) | https://www.kvraudio.com/news/sinevibes-releases-drift-v4-0---free-wind-turbulence-simulator-au-vst3-and-aax-70597?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70597
 - news | KVR new plugins & apps | 2026-12-14 | MixFolio Audio RÄCKWERK | https://www.kvraudio.com/product/raeckwerk-by-mixfolio-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42280
 - news | KVR new plugins & apps | 2026-12-14 | Ghost Society Full Send Snare | https://www.kvraudio.com/product/full-send-snare-by-ghost-society?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42281
 - news | KVR new plugins & apps | 2026-12-14 | Isthmus Sound Collective JAZZCAT | https://www.kvraudio.com/product/jazzcat-by-isthmus-sound-collective?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42283
@@ -70,6 +75,7 @@
 - news | KVR new plugins & apps | 2026-12-15 | RDGAudio Rela | https://www.kvraudio.com/product/rela-by-rdgaudio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42329
 - news | KVR new plugins & apps | 2026-12-15 | Vicious Antelope UAD Polymax Presets – Obsidian Dream | https://www.kvraudio.com/product/uad-polymax-presets-obsidian-dream-by-vicious-antelope?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42330
 - news | KVR new plugins & apps | 2026-12-15 | Parallel Minds Dead Air | https://www.kvraudio.com/product/dead-air-by-parallel-minds?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42331
+- news | KVR new plugins & apps | 2026-12-15 | Gapjumper Charisma | https://www.kvraudio.com/product/charisma-by-gapjumper?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42332
 - news | Music Business Worldwide | 2026-12-15 | Warner Music Group names 10 executives to lead its unified global sync division under Ron Broitman | https://www.musicbusinessworldwide.com/warner-music-group-names-10-executives-to-lead-its-unified-global-sync-division-under-ron-broitman/
 - news | Music Business Worldwide | 2026-12-15 | Supernatural, the VR fitness app spun out of Meta, partners with Tuned Global to power the music behind its workouts | https://www.musicbusinessworldwide.com/supernatural-the-vr-fitness-app-spun-out-of-meta-partners-with-tuned-global-to-power-the-music-behind-its-workouts/
 - news | Music Business Worldwide | 2026-12-15 | Virgin Music Group names Kuroneko founder Nicolas Pinault to lead its French operations, uniting FUGA, Integral, and Kuroneko | https://www.musicbusinessworldwide.com/virgin-music-group-names-kuroneko-founder-nicolas-pinault-to-lead-its-french-operations-uniting-fuga-integral-and-kuroneko/
@@ -83,9 +89,15 @@
 - news | MusicRadar | 2026-12-14 | “People were mad”: Bring Me The Horizon’s Oli Sykes on why he made his ‘rock is dead’ comments | https://www.musicradar.com/artists/bands/people-were-mad-bring-me-the-horizons-oli-sykes-on-why-he-made-his-2019-rock-is-dead-comments
 - news | MusicRadar | 2026-12-14 | “A small but more-than-capable keyboard controller”: Akai Pro MPK Mini Plus II review | https://www.musicradar.com/music-tech/controllers/akai-pro-mpk-mini-plus-ii-review
 - news | MusicRadar | 2026-12-15 | Morrissey producer Joe Chiccarelli tells us why The Smiths’ former frontman can’t look back | https://www.musicradar.com/artists/producers-engineers/theres-a-part-of-his-fanbase-that-would-love-him-to-be-stuck-in-the-90s-with-a-lot-of-jangly-guitars-morrissey-producer-joe-chiccarelli-tells-us-why-the-smiths-former-frontman-cant-look-back
+- news | MusicRadar | 2026-12-15 | Rosalía to debut her LUX concert film on Christmas Eve: here's where you can watch it | https://www.musicradar.com/artists/singles-albums/rosalia-to-debut-her-lux-concert-film-on-christmas-eve-heres-where-you-can-watch-it
+- news | MusicRadar | 2026-12-15 | Unearthed footage shows Phil Collins giving his three-year-old son Nic a drum lesson | https://www.musicradar.com/artists/drummers/unearthed-footage-shows-phil-collins-giving-his-three-year-old-son-nic-a-drum-lesson-the-fills-dad-was-trying-to-teach-me-still-needed-some-work-but-we-got-there-in-the-end
+- news | MusicRadar | 2026-12-15 | Guitarist Jack Cattoi on the challenges he faced when he joined metal band Nevermore | https://www.musicradar.com/artists/guitarists/a-lot-of-the-tabs-are-wrong-online-guitarist-jack-cattoi-on-the-challenges-he-faced-when-he-joined-metal-band-nevermore-and-had-to-learn-their-songs
+- news | MusicRadar | 2026-12-15 | We unwrap the history of Coldplay’s modern Christmas classic | https://www.musicradar.com/artists/bands/every-year-i-have-to-remember-how-to-play-it-as-it-has-some-quite-difficult-piano-parts-for-someone-like-me-we-unwrap-the-history-of-coldplays-modern-christmas-classic
 - news | MusicTech | 2026-12-14 | AI-assisted tracks must now be “substantially human made” to chart in New Zealand | https://musictech.com/news/industry/ai-assisted-tracks-must-now-be-substantially-human-made-to-chart-in-new-zealand/
 - news | MusicTech | 2026-12-14 | A closer look at why Vault – James Blake’s once-promising direct-to-fan streaming platform – is shutting down | https://musictech.com/news/industry/james-blake-vault-shutting-down/
 - news | MusicTech | 2026-12-14 | Aiode is now letting developers implement its AI-powered music tools in their own software | https://musictech.com/news/industry/aiode-open-platform/
+- news | MusicTech | 2026-12-15 | You need to hear this 8-bit reimagining of Lamb of God’s Laid to Rest | https://musictech.com/news/music/you-need-to-hear-this-8-bit-reimagining-of-lamb-of-gods-laid-to-rest/
+- news | MusicTech | 2026-12-15 | “The biggest launch in our company’s 7-year history”: Baby Audio’s BA-Connect lets you use its proprietary tech to design the “synth of your dreams” | https://musictech.com/news/gear/ba-connect-baby-audio/
 - news | Pitchfork album reviews | 2026-12-15 | Win Win | https://pitchfork.com/reviews/albums/fenne-lily-win-win/
 - news | Pitchfork album reviews | 2026-12-15 | The Great Ecstasy of Woodcarver Steiner (Original Score & Variations) | https://pitchfork.com/reviews/albums/popol-vuh-the-great-ecstasy-of-woodcarver-steiner-original-score-and-variations/
 - news | Pitchfork album reviews | 2026-12-15 | In Waves (Original Soundtrack) | https://pitchfork.com/reviews/albums/oklou-rob-in-waves-original-soundtrack/
@@ -108,6 +120,10 @@
 - news | Rekkerd | 2026-12-14 | Tonefield Audio releases ToneDraw: Draw vocal effects straight onto the waveform | https://rekkerd.org/tonefield-audio-releases-tonedraw-draw-vocal-effects-straight-onto-the-waveform/
 - news | Rekkerd | 2026-12-14 | Save 30% on Fender Studio Pro music production software | https://rekkerd.org/fender-studio-pro-music-production-software-sale/
 - news | Rekkerd | 2026-12-14 | Audiomodern Holiday Sale: Save 40% on plugins & expansions | https://rekkerd.org/audiomodern-creative-plugins-instruments-expansions-sale/
+- news | Rekkerd | 2026-12-15 | MusicDevelopments Holiday Sale: Save 40% on all software | https://rekkerd.org/musicdevelopments-holiday-sale-software-rapidcomposer/
+- news | Rekkerd | 2026-12-15 | FREE: Soniccouture Hammersmith Free for Kontakt Player | https://rekkerd.org/free-soniccouture-hammersmith-free-for-kontakt-player/
+- news | Rekkerd | 2026-12-15 | FREE: Vox Engine 4 for Kontakt by Red Sounds (limited time) | https://rekkerd.org/vox-engine-4-for-kontakt-by-red-sounds-on-sale/
+- news | Rekkerd | 2026-12-15 | unEarthed Sampling Complete Catalogue on sale for $49 USD | https://rekkerd.org/unearthed-sampling-kontakt-libraries-on-sale/
 - news | Synth Anatomy | 2026-12-14 | Supercritical Redshift 6: desktop analog polysynth gets Delta Wave DCO engine in firmware 2.0 | https://synthanatomy.com/2026/12/supercritical-redshift-6-desktop-analog-poly-synth-with-demon-core-and-mpe.html
 - news | Synth Anatomy | 2026-12-14 | Roland Jupiter-08 review: Jupiter-8 in mini boutique format, but with drawbacks | https://synthanatomy.com/2026/12/roland-jupiter-08-review-jupiter-8-in-mini-boutique-format-but-with-drawbacks.html
 - news | Synth Anatomy | 2026-12-14 | AUM 1.5: Kymatica’s brilliant audio mixer app now supports MIDI clock receive | https://synthanatomy.com/2026/12/kymatica-aum-1-5-kymatica-s-brilliant-audio-mixer-now-supports-midi-clock-receive.html
