@@ -1,0 +1,47 @@
+# culture — 2026-12-16 (Tokyo) — 44 items
+# kind | source | published | title | link
+
+- news | Mashable | 2026-12-15 | How much 4DX is too much? We watched The Odyssey in 4DX to find out. | https://mashable.com/entertainment/the-odyssey-4dx
+- news | Mashable | 2026-12-15 | Lowe’s is giving away free Mini Cooler Cups this weekend: How to claim yours | https://mashable.com/life/lowes-free-mini-cooler-cup-how-to-claim
+- news | Mashable | 2026-12-15 | The 7 biggest cybersecurity breaches of 2026 | https://mashable.com/tech/biggest-cybersecurity-breaches-2026
+- news | Mashable | 2026-12-15 | The 18 best last-minute tech deals that will still arrive in time for Christmas | https://mashable.com/tech/best-last-minute-christmas-tech-deals-2026
+- news | Mashable | 2026-12-15 | The best Disney+ deals and bundles in December 2026 | https://mashable.com/entertainment/best-disney-plus-deals-december-2026
+- news | Mashable | 2026-12-15 | Talk to any app with this speech-to-text tool, only $50 for life | https://mashable.com/tech/dec-15-f5type-ai-voice-to-text-pro-plan-lifetime-subscription
+- news | Mashable | 2026-12-15 | Give your inner cybersecurity nerd an education for just $22.99 | https://mashable.com/life/dec-15-advanced-cybersecurity-defense-mastery-bundle
+- news | Mashable | 2026-12-15 | Jessica McCabe makes How to ADHD with the help of these digital organization tools | https://mashable.com/life/jessica-mccabe-how-to-adhd-creator-tools-essentials
+- news | Mashable | 2026-12-15 | AdultFriendFinder vs. Sniffies: Whats the better site for hooking up? | https://mashable.com/life/adultfriendfinder-vs-sniffies-whats-the-better-site-for-hooking-up
+- news | Mashable | 2026-12-15 | I tried the 2026 Kindle Paperwhite and think you should skip it. Heres why. | https://mashable.com/tech/kindle-paperwhite-2026-review
+- news | Mashable | 2026-12-15 | Upgrading your headphones? These are the 9 best noise-cancelling headphones we use, love, and recommend. | https://mashable.com/roundup/best-noise-cancelling-headphones-2026-expert-approved-tested
+- news | Mashable | 2026-12-15 | Krillion answers today: One in a Krillion questions, answers for Dec. 15, 2026 | https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-15-2026
+- news | Mashable | 2026-12-15 | Jimmy Kimmel reacts to Trump hosting world leaders at his golf course | https://mashable.com/entertainment/jimmy-kimmel-trump-hosting-world-leaders-golf-course
+- news | Mashable | 2026-12-15 | KFC is giving away working Dune: Part Three Spice Thumpers for free: How to claim | https://mashable.com/life/kfc-dune-part-three-spice-thumper-giveaway-how-to-enter
+- news | Mashable | 2026-12-15 | Uncle Roger met Jamie Oliver and the universe is in balance | https://mashable.com/life/uncle-roger-jamie-oliver-meet
+- news | Mashable | 2026-12-15 | Chris Hemsworth and Chris Evans photobomb familys Christmas picture | https://mashable.com/entertainment/chris-hemsworth-chris-evans-photobomb-family-christmas-picture
+- news | Mashable | 2026-12-15 | Seth Meyers mocks Trump for difficult woman comments about Melania | https://mashable.com/entertainment/seth-meyers-trump-g20-summit-melania-congressional-ball
+- news | Mashable | 2026-12-15 | The CMF Watch 3 Pro has never been cheaper: Save $24 at Amazon with last-minute deal | https://mashable.com/life/dec-15-best-cmf-watch-3-pro
+- news | Mashable | 2026-12-15 | Apple delays public release of 2 controversial Watch features | https://mashable.com/tech/apple-pulls-live-rewind-siri-recap
+- news | Mashable | 2026-12-15 | Watch The Daily Show hosts recap 2026 in 46 amusing minutes | https://mashable.com/entertainment/daily-show-hosts-2026-recap
+- news | Mashable | 2026-12-15 | Greta Gerwigs new Narnia: The Magicians Nephew trailer gives us a major look at Aslan | https://mashable.com/entertainment/narnia-magicians-nephew-trailer-greta-gerwig
+- news | Mashable | 2026-12-15 | Samsungs 512GB P9 Express microSDXC card is only $90 at Amazon before Christmas — save $60 | https://mashable.com/tech/dec-15-samsung-p9-express-microsdxc-deal
+- news | Mashable | 2026-12-15 | Magic: The Gatherings Marvel Super Heroes Jumpstart Booster Box is finally under $100 in a last-minute Amazon deal | https://mashable.com/life/dec-15-magic-the-gathering-marvel-super-heroes-jumpstart-booster-box-deal
+- news | Mashable | 2026-12-15 | The best Apple deals in Amazons last-minute Christmas sale: AirPods, Apple Watches, and more with fast delivery | https://mashable.com/tech/best-last-minute-christmas-apple-deals-2026
+- news | Mashable | 2026-12-15 | The stylish Vilo Smart Ring is coming — be among the first to try it when you buy now | https://mashable.com/tech/vilo-smart-ring-launch-specs-price
+- news | Mashable | 2026-12-15 | The best last-minute home improvement deals on Amazon: Shop cordless tools, power stations, and more | https://mashable.com/life/best-last-minute-christmas-home-improvement-deals-2026
+- news | Mashable | 2026-12-15 | iOS 27.3 is here. Apple says it makes Siri AI more useful. | https://mashable.com/tech/apple-ios-27-3-siri
+- news | Mashable | 2026-12-15 | Amazon has dropped banging audio deals before Christmas: Score last-minute savings on Bose, Apple, and Sony | https://mashable.com/tech/best-last-minute-christmas-audio-deals-2026
+- news | Polygon | 2026-12-15 | The Game Awards’ Biggest Reveal Makes Its Original Trilogy Under $10 | https://www.polygon.com/ace-attorney-trilogy-next-chapter/
+- news | Polygon | 2026-12-15 | ‘Not Revisiting Nostalgia’: Star Wars: Starfighter Director Officially Sets the Tone for a New Era | https://www.polygon.com/star-wars-starfighter-director-slams-nostalgia/
+- news | Polygon | 2026-12-15 | 10 Incredible Fantasy TV Shows That Are 10/10 Masterpieces | https://www.polygon.com/10-incredible-fantasy-tv-shows-that-are-masterpieces/
+- news | Polygon | 2026-12-15 | Epic Games Exec Believes AI Could Make GTA 6 in 'a Few Months' | https://www.polygon.com/epic-games-daniel-vogel-gta-6-ai-controversy/
+- news | Polygon | 2026-12-15 | All Capri standout vehicles in GTA 6 | https://www.polygon.com/gta-6-standout-vehicles-capri-locations-list-grand-theft-auto/
+- news | Polygon | 2026-12-15 | All Buckskin Swamp standout vehicles in GTA 6 | https://www.polygon.com/gta-6-standout-vehicles-buckskin-swamp-locations-list-grand-theft-auto/
+- news | Polygon | 2026-12-15 | Nintendo Officially Announces First Nintendo Direct of 2027 | https://www.polygon.com/nintendo-direct-metroid-ravenous-announced-january-2027/
+- news | Polygon | 2026-12-15 | Narnia: The Magician’s Nephew Officially Gets New Trailer as Fans Debate Meryl Streep’s Aslan Performance | https://www.polygon.com/chronicles-of-narnia-the-magicians-nephew-new-trailer-meryl-streep-aslan/
+- news | Polygon | 2026-12-15 | Everything We Know About The Witcher 4 | https://www.polygon.com/the-witcher-4-everything-we-know-geralt-ciri-story-where-when/
+- news | Polygon | 2026-12-15 | Hulu's Action Thriller Series Is So Good, Even Its Weakest Episode Is a Masterpiece | https://www.polygon.com/buffy-the-vampire-slayer-seeing-red-tara-death/
+- news | Rolling Stone | 2026-12-15 | ‘The Sopranos’ Gets a 4K Blu-ray Release Just in Time for the Holidays | https://www.rollingstone.com/product-recommendations/lifestyle/the-sopranos-4k-blu-ray-buy-online-1235675905/
+- news | Rolling Stone | 2026-12-15 | Billionaire Amy Griffin Said Psychedelics Brought Back Abuse Memories. What Really Happened? | https://www.rollingstone.com/culture/culture-features/amy-griffin-the-tell-new-york-times-1235673469/
+- news | Rolling Stone | 2026-12-15 | Cover Songs and a New ‘Tangled Up in Blue’: 10 Best Moments From Bob Dylan’s 2026 Tour | https://www.rollingstone.com/music/music-features/bob-dylan-2026-tour-best-moments-1235675670/
+- news | Rolling Stone | 2026-12-15 | The Best Extremely Online Songs of 2026 | https://www.rollingstone.com/music/music-lists/best-viral-songs-2026-1235671804/
+- news | Rolling Stone | 2026-12-15 | Rod Stewart to Headline Songs of Freedom Benefit Concert for Ukraine | https://www.rollingstone.com/music/music-news/rod-stewart-the-darkness-ukraine-benefit-songs-of-freedom-1235676252/
+- news | Rolling Stone | 2026-12-15 | Tinashe: ‘I Took a Risk and It Paid Off’ | https://www.rollingstone.com/music/music-features/tinashe-popstar-melatonin-grammy-nominations-1235674188/

@@ -1,0 +1,63 @@
+# media — 2026-12-16 (Tokyo) — 60 items
+# kind | source | published | title | link
+
+- news | Adweek | 2026-12-15 | ISpot Launches AI Tool to Place TV Ads Based on Creative Tests | https://www.adweek.com/convergent-tv/ispot-launches-ai-tool-to-place-tv-ads-based-on-creative-tests/
+- news | Adweek | 2026-12-15 | Creator Marketing Firm Devotion Lands $6M From VMG as ARR Passes $15M | https://www.adweek.com/agencies/devotion-million-investment-vmg/
+- news | Adweek | 2026-12-15 | AMC Global Media to Manage Lionsgate FAST Channels Ad Sales Inventory | https://www.adweek.com/media/amc-global-media-to-manage-lionsgate-fast-channels-ad-sales-inventory/
+- news | Billboard | 2026-12-15 | Frankie Valli Moved to ICU After Recent Hospitalization: ‘His Medical Needs Require Intensive Care’ | https://www.billboard.com/music/music-news/frankie-valli-moved-to-icu-1236406781/
+- news | Billboard | 2026-12-15 | JC Chasez Pops Out For Surprise Performance of *NSYNC Holiday Classic on ‘The Voice’ Season 30 Finale: Watch | https://www.billboard.com/music/pop/jc-chasez-surprise-performance-nsync-voice-season-30-finale-1236406788/
+- news | Billboard | 2026-12-15 | Faouzia Explains How ‘Unethical’ Hit the Billboard Hot 100 | Up & Coming | https://www.billboard.com/video/faouzia-explains-how-unethical-hit-the-billboard-hot-100/
+- news | Billboard | 2026-12-15 | Walt Disney Died 60 Years Ago Today: Here Are 9 Ways He Changed the Entertainment Landscape | https://www.billboard.com/lists/walt-disney-impact-influence-anniversary/
+- news | Billboard | 2026-12-15 | The 5th Element Festival Returning to Puerto Rico With Danny Tenaglia, Carl Craig, Deep Dish & More | https://www.billboard.com/music/concerts/the-5th-element-festival-2027-puerto-rico-lineup-january-1236406624/
+- news | Billboard | 2026-12-15 | The Killers Guitarist Dave Keuning Shares Video of Masked Intruders Invading Home & Details Wife’s Serious Injuries, Says She’s ‘Deeply Traumatized’ | https://www.billboard.com/music/rock/killers-guitarist-keuning-video-masked-intruders-robbery-1236406794/
+- news | Billboard | 2026-12-15 | FKA Twigs, Roy Blair & SAILORR Earn Their First Hot 100 Hits Thanks to Don Toliver Collabs | https://www.billboard.com/music/chart-beat/don-toliver-fka-twigs-roy-blair-sailorr-first-hot-100-hits-1236406799/
+- news | Billboard | 2026-12-15 | Vydia Founder/CEO Roy LaManna Announces Exit | https://www.billboard.com/pro/vydia-founder-ceo-roy-lamanna-exit/
+- news | Deadline | 2026-12-15 | Autentic’s Rescue Of Gedeon Continues With 440Hz Music Catalog Deal | https://deadline.com/2026/12/autentic-gedeon-440hz-music-catalog-deal-1237250504/
+- news | Deadline | 2026-12-15 | Turkish Horror Franchise ‘Dabbe’ Returns After 12 Year Hiatus With Seventh Installment ‘Dabbe 7: El-Nazar’ | https://deadline.com/2026/12/dabbe-7-el-nazar-release-1237250515/
+- news | Deadline | 2026-12-15 | BBC Chair Says “We Should Talk To Public More About How We Spend Our Money” As Funding Debate Rages | https://deadline.com/2026/12/bbc-chair-on-licence-fee-netflix-tax-levy-future-funding-1237249524/
+- news | Deadline | 2026-12-15 | Goya Awards: ‘La Bola Negra’ Dominates With Record-Matching 20 Nominations | https://deadline.com/2026/12/goya-awards-2027-nominations-1237250534/
+- news | Deadline | 2026-12-15 | Skydance Beats YouTube In October Nielsen Report Thanks To NFL And A Methodology Shift | https://deadline.com/2026/12/skydance-beats-youtube-nielsen-report-nfl-october-1237250093/
+- news | Deadline | 2026-12-15 | ‘Narnia: The Magician’s Nephew’ Trailer: Greta Gerwig’s Punk Rock Adaptation Of The C. S. Lewis Classic | https://deadline.com/2026/12/narnia-magicians-nephew-trailer-aslan-jadis-greta-gerwig-1237155940/
+- news | Deadline | 2026-12-15 | ‘Summer Of Three’ Writer & Director Carlitos Ruiz-Ruiz Signs With Time Train | https://deadline.com/2026/12/carlitos-ruiz-ruiz-time-train-1237250511/
+- news | Deadline | 2026-12-15 | Eric Roberts Joins Social Media Stars Nina And Randa Nelson, Jeff Seid & Ana Saia For Latest Microdrama Project ‘The Enchanted Estate’ | https://deadline.com/2026/12/eric-roberts-microdrama-enchanted-estate-with-nina-nelson-1237250489/
+- news | Deadline | 2026-12-15 | ‘Buena Vista Social Club’ Recoups $17M Broadway Capitalization Month Before Closing | https://deadline.com/2026/12/buena-vista-social-club-broadway-recoups-1237250578/
+- news | Deadline | 2026-12-15 | Keke Palmer Tapped To Host SAG-AFTRA’s Actor Awards Ceremony On Netflix | https://deadline.com/2026/12/keke-palmer-2027-actor-awards-host-1237250445/
+- news | Deadline | 2026-12-15 | Trump DOJ Says Triumphal Arch Needs To Be Built Or There Will Be “Dramatic Risks Of Harm And Death” | https://deadline.com/2026/12/trump-arch-doj-national-security-1237250577/
+- news | Deadline | 2026-12-15 | ‘Severance’ & ‘God Of War’ Actor Ólafur Darri Ólafsson Attached To Star In Satirical Comedy ‘Halo’d’ About Origins Of Hit Video Game | https://deadline.com/2026/12/olafur-darri-olafsson-cast-halod-video-game-origin-story-1237249460/
+- news | Music Ally | 2026-12-15 | Patreon passes $13bn of payouts as CEO says it is ‘here to stay’ | https://musically.com/2026/12/15/patreon-passes-13bn-of-payouts-as-ceo-says-it-is-here-to-stay/
+- news | Music Ally | 2026-12-15 | The New York Times takes Popcast from podcast to concert series | https://musically.com/2026/12/15/the-new-york-times-takes-popcast-from-podcast-to-concert-series/
+- news | Music Ally | 2026-12-15 | Babymetal set for Fortnite concert with an exclusive remix | https://musically.com/2026/12/15/babymetal-set-for-fortnite-concert-with-an-exclusive-remix/
+- news | Music Ally | 2026-12-15 | Proper renews Believe / Chrysalis deals and signs punk label SST | https://musically.com/2026/12/15/proper-renews-believe-chrysalis-deals-and-signs-punk-label-sst/
+- news | Music Ally | 2026-12-15 | Suno user sues the music industry over AI-music labels and bans | https://musically.com/2026/12/15/suno-user-sues-the-music-industry-over-ai-music-labels-and-bans/
+- news | Music Ally | 2026-12-15 | Laylo report outlines scale of bot signups for concert presales | https://musically.com/2026/12/15/laylo-report-outlines-scale-of-bot-signups-for-concert-presales/
+- news | Nieman Lab | 2026-12-15 | People will discover that media businesses are the best businesses | https://www.niemanlab.org/2026/12/people-will-discover-that-media-businesses-are-the-best-businesses/
+- news | Nieman Lab | 2026-12-15 | We accept there’s no end date for philanthropy in local news | https://www.niemanlab.org/2026/12/we-accept-theres-no-end-date-for-philanthropy-in-local-news/
+- news | Nieman Lab | 2026-12-15 | Brands trade control for creator credibility | https://www.niemanlab.org/2026/12/brands-trade-control-for-creator-credibility/
+- news | Nieman Lab | 2026-12-15 | We’ll stop chasing the algorithm | https://www.niemanlab.org/2026/12/well-stop-chasing-the-algorithm/
+- news | Nieman Lab | 2026-12-15 | Want to understand America’s working class? Start with immigrant newsrooms | https://www.niemanlab.org/2026/12/want-to-understand-americas-working-class-start-with-immigrant-newsrooms/
+- news | Nieman Lab | 2026-12-15 | News influencer aspirational labor finally pays off | https://www.niemanlab.org/2026/12/news-influencer-aspirational-labor-finally-pays-off/
+- news | Nieman Lab | 2026-12-15 | Local newsrooms will need to hire climate reporters | https://www.niemanlab.org/2026/12/local-newsrooms-will-need-to-hire-climate-reporters/
+- news | Nieman Lab | 2026-12-15 | Local news research needs to get even more local | https://www.niemanlab.org/2026/12/local-news-research-needs-to-get-even-more-local/
+- news | Nieman Lab | 2026-12-15 | AI has its COVID moment | https://www.niemanlab.org/2026/12/ai-has-its-covid-moment/
+- news | Nieman Lab | 2026-12-15 | The prediction to end all predictions | https://www.niemanlab.org/2026/12/the-prediction-to-end-all-predictions/
+- news | Nieman Lab | 2026-12-15 | A make-or-break year for European public service media | https://www.niemanlab.org/2026/12/a-make-or-break-year-for-european-public-service-media/
+- news | Nieman Lab | 2026-12-15 | The danger of anthropomorphizing “AI” | https://www.niemanlab.org/2026/12/the-danger-of-anthropomorphizing-ai/
+- news | Nieman Lab | 2026-12-15 | Philanthropy will start treating news orgs more like the ballet | https://www.niemanlab.org/2026/12/philanthropy-will-start-treating-news-orgs-more-like-the-ballet/
+- news | Nieman Lab | 2026-12-15 | Newsrooms lean into choice in the face of AI | https://www.niemanlab.org/2026/12/newsrooms-lean-into-choice-in-the-face-of-ai/
+- news | Nieman Lab | 2026-12-15 | AI money will put newsroom independence to the test | https://www.niemanlab.org/2026/12/ai-money-will-put-newsroom-independence-to-the-test/
+- news | Nieman Lab | 2026-12-15 | The most valuable newsroom AI skill in 2027? Knowing when to push back | https://www.niemanlab.org/2026/12/the-most-valuable-newsroom-ai-skill-in-2027-knowing-when-to-push-back/
+- news | Nieman Lab | 2026-12-15 | The year vulture capital gets bored with journalism | https://www.niemanlab.org/2026/12/the-year-vulture-capital-gets-bored-with-journalism/
+- news | Nieman Lab | 2026-12-15 | Pity the poor reader | https://www.niemanlab.org/2026/12/pity-the-poor-reader/
+- news | Nieman Lab | 2026-12-15 | An independent creator will host a primary presidential debate | https://www.niemanlab.org/2026/12/an-independent-creator-will-host-a-primary-presidential-debate/
+- news | Nieman Lab | 2026-12-15 | The attention economy will break | https://www.niemanlab.org/2026/12/the-attention-economy-will-break/
+- news | Podnews | 2026-12-15 | Podcast Review select the 10 Best Podcasts of 2026 | https://podnews.net/update/podcast-review-10-best-of-2026
+- news | TheWrap | 2026-12-15 | Skydance Pushes Past Legacy Media Brands, YouTube Post-Merger in Nielsen Media Distributor Gauge | https://www.thewrap.com/media-platforms/tv/skydance-pushes-past-legacy-media-brands-nielsen-media-distributor-gauge/
+- news | TheWrap | 2026-12-15 | New York Times Strikes AI Content Licensing Deal With Google | https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/
+- news | TheWrap | 2026-12-15 | HBO’s ‘Harry Potter’ Bet: Can a $200 Million Series Overcome the J.K. Rowling Backlash? | Analysis | https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-series-success-odds-jk-rowling-transphobic-rhetoric-analysis/
+- news | TheWrap | 2026-12-15 | ‘Sunshine Girls’ Review’: Netflix Crafts Squeaky Clean, Derivative YA Fluff for 9-Year-Old Girls | https://www.thewrap.com/creative-content/reviews/sunshine-girls-review-netflix/
+- news | TheWrap | 2026-12-15 | Keke Palmer to Host 2027 Actor Awards | https://www.thewrap.com/industry-news/awards/keke-palmer-host-actor-awards-2027/
+- news | TheWrap | 2026-12-15 | With the Stalled Federal Tax Credit, Hollywood Gets a Lump of Coal From Congress | https://www.thewrap.com/commentary-analysis/columns/reel-to-real-federal-tax-credit-dunesday/
+- news | TheWrap | 2026-12-15 | Riz Ahmed and John Turturro Reunite to Talk ‘Digger,’ ‘The Only Living Pickpocket’ and the Creative Power of Meatballs | Visionaries | https://www.thewrap.com/industry-news/awards/riz-ahmed-john-turturro-digger-the-only-living-pickpocket-visionaries-2026/
+- news | TheWrap | 2026-12-15 | Seth Meyers Thinks Up New CBS Crime Drama After Trump Is Made Honorary FBI Agent: ‘The Dementalist’ | https://www.thewrap.com/creative-content/tv-shows/seth-meyers-trump-honorary-fbi-agent-reaction/
+- news | TheWrap | 2026-12-15 | ‘Harry Potter’ Stars Prove Their Lifelong Fandom of the Franchise Ahead of HBO Series Premiere | https://www.thewrap.com/creative-content/tv-shows/harry-potter-cast-hbo-dominic-mclaughlin-arabella-stanton-alastair-stout-tonight-show/
+- news | TheWrap | 2026-12-15 | Spectrum SportsNet Plans to Shut Down, Putting Lakers’ $200 Million Annual TV Deal in Jeopardy | https://www.thewrap.com/culture-lifestyle/sports/spectrum-sportsnet-lakers-tv-rights-deal-shutdown/

@@ -1,0 +1,33 @@
+# health — 2026-12-16 (Tokyo) — 30 items
+# kind | source | published | title | link
+
+- news | Medical Xpress | 2026-12-15 | Triplet regimen yields strong remission rates in hard-to-treat acute myeloid leukemia | https://medicalxpress.com/news/2026-12-triplet-regimen-yields-strong-remission.html
+- news | Medical Xpress | 2026-12-15 | New findings explain why an 80-year-old rule for measuring body composition varies with age | https://medicalxpress.com/news/2026-12-year-body-composition-varies-age.html
+- news | Medical Xpress | 2026-12-15 | Using naturally occurring steroids to treat alcohol use disorder | https://medicalxpress.com/news/2026-12-naturally-steroids-alcohol-disorder.html
+- news | Medical Xpress | 2026-12-15 | ECDC urges preventive measures as flu and other respiratory viruses spread across Europe | https://medicalxpress.com/news/2026-12-ecdc-urges-flu-respiratory-viruses.html
+- news | Medical Xpress | 2026-12-15 | How retirement affects thinking and memory may depend on your working life | https://medicalxpress.com/news/2026-12-affects-memory-life.html
+- news | Medical Xpress | 2026-12-15 | The promise and limitations of AI chatbots for mental health | https://medicalxpress.com/news/2026-12-limitations-ai-chatbots-mental-health.html
+- news | Medical Xpress | 2026-12-15 | Once thought unique to each individual, some cancer-fighting T cell sequences may be shared among people globally | https://medicalxpress.com/news/2026-12-thought-unique-individual-cancer-cell.html
+- news | Medical Xpress | 2026-12-15 | Patients' trust in medical AI found to be conditional | https://medicalxpress.com/news/2026-12-patients-medical-ai-conditional.html
+- news | Medical Xpress | 2026-12-15 | After emergency surgery, intensive interventions may signal a difficult road ahead for older adults | https://medicalxpress.com/news/2026-12-emergency-surgery-intensive-interventions-difficult.html
+- news | Medical Xpress | 2026-12-15 | Vaccine hesitancy and America's public health | https://medicalxpress.com/news/2026-12-vaccine-hesitancy-america-health.html
+- news | Medical Xpress | 2026-12-15 | Immunotherapy significantly improves progression-free survival in multiple myeloma | https://medicalxpress.com/news/2026-12-immunotherapy-significantly-free-survival-multiple.html
+- news | Medical Xpress | 2026-12-15 | Etavopivat reduces pain crises and improves hemoglobin in people with sickle cell disease | https://medicalxpress.com/news/2026-12-etavopivat-pain-crises-hemoglobin-people.html
+- news | Medical Xpress | 2026-12-15 | More than 1 in 5 myeloma patients avoid hospitalization for 30 days after outpatient CAR T therapy | https://medicalxpress.com/news/2026-12-myeloma-patients-hospitalization-days-outpatient.html
+- news | Medical Xpress | 2026-12-15 | Cell reprogramming could drive recovery after spinal cord injury | https://medicalxpress.com/news/2026-12-cell-reprogramming-recovery-spinal-cord.html
+- news | Medical Xpress | 2026-12-15 | Study finds brain differences in autistic children with specific phobia, a common form of anxiety | https://medicalxpress.com/news/2026-12-brain-differences-autistic-children-specific.html
+- news | Medical Xpress | 2026-12-15 | Loneliness may be linked to how the brain makes sense of unfolding experiences, video experiment suggests | https://medicalxpress.com/news/2026-12-loneliness-linked-brain-unfolding-video.html
+- news | Medical Xpress | 2026-12-15 | Researchers chart new direction for smoldering myeloma treatment | https://medicalxpress.com/news/2026-12-smoldering-myeloma-treatment.html
+- news | Medical Xpress | 2026-12-15 | Brain models shed light on rare juvenile parkinsonism and point to a possible treatment | https://medicalxpress.com/news/2026-12-brain-rare-juvenile-parkinsonism-treatment.html
+- news | Medical Xpress | 2026-12-15 | Scientists create first high-quality chemical probe for hard-to-target protein linked to cancer | https://medicalxpress.com/news/2026-12-scientists-high-quality-chemical-probe.html
+- news | STAT News | 2026-12-15 | STAT+: Sleuths sicced AI on a million papers. Now, a Nobel laureate’s work is in question | https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/?utm_campaign=rss
+- news | STAT News | 2026-12-15 | STAT+: AstraZeneca to buy Rhythm Pharmaceuticals for $10.1B upfront | https://www.statnews.com/2026/12/15/astrazeneca-acquires-rhythm-pharmaceuticals-obesity-imcivree/?utm_campaign=rss
+- news | STAT News | 2026-12-15 | STAT+: UnitedHealth wins dismissal of Medicare Advantage fraud lawsuit | https://www.statnews.com/2026/12/15/medicare-advantage-lawsuit-dismissal-unitedhealth-justice-department/?utm_campaign=rss
+- news | STAT News | 2026-12-15 | Opinion: Medical school should split into physician and surgery tracks | https://www.statnews.com/2026/12/15/medical-school-physician-surgery-tracks-proposal/?utm_campaign=rss
+- news | STAT News | 2026-12-15 | Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan | https://www.statnews.com/2026/12/15/medicare-obesity-drugs-coverage-glp-1-bridge-program/?utm_campaign=rss
+- news | STAT News | 2026-12-15 | STAT+: The nation’s biggest anti-weed advocate is playing the long game | https://www.statnews.com/2026/12/15/kevin-sabet-profile-founder-smart-approaches-to-marijuana/?utm_campaign=rss
+- news | STAT News | 2026-12-15 | STAT+: Dupixent is a blockbuster drug. For a relative few, is it also risky? | https://www.statnews.com/pharmalot/2026/12/15/dupixent-side-effects-lymphoma-lawsuits-ctcl-sanofi-regeneron/?utm_campaign=rss
+- news | STAT News | 2026-12-15 | STAT+: Pharmalittle: We’re reading about AstraZeneca buying Rhythm, a Bristol Myers setback, and more | https://www.statnews.com/pharmalot/2026/12/15/astrazeneca-buying-rhythm-bristol-myers-blood-thinner-milvexian-setback/?utm_campaign=rss
+- news | STAT News | 2026-12-15 | STAT+: The top earning health tech CEOs | https://www.statnews.com/2026/12/15/the-top-ceo-pay-david-baker-faces-allegations-health-tech/?utm_campaign=rss
+- news | STAT News | 2026-12-15 | STAT+: Major health package is in Senate’s hands | https://www.statnews.com/2026/12/15/major-healthcare-policy-package-passes-house-dc-diagnosis/?utm_campaign=rss
+- news | ScienceDaily top health | 2026-12-15 | A simple five-minute ultrasound could reveal hidden heart disease | https://www.sciencedaily.com/releases/2026/12/261213004656.htm

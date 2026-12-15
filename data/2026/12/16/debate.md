@@ -1,0 +1,49 @@
+# debate — 2026-12-16 (Tokyo) — 46 items
+# kind | source | published | title | link
+
+- news | City Journal | 2026-12-15 | Broken Mental Health Care | https://www.city-journal.org/article/city-journal-daily-newsletter-dec-15-2026
+- news | City Journal | 2026-12-15 | Boom on the Bayou | https://www.city-journal.org/article/houston-texas-visit-tourist
+- news | Compact | 2026-12-15 | Inside the EU Deep State | https://www.compactmag.com/article/inside-the-eu-deep-state/
+- news | Jacobin | 2026-12-15 | The Meaning of Mélenchonomics | https://jacobin.com/2026/12/france-melenchon-macron-election-reaganomics
+- news | Mother Jones via Google News | 2026-02-04 | What Democrats Need to Know to Truly Reform ICE - Mother Jones | https://news.google.com/rss/articles/CBMihwFBVV95cUxOYUJBZE9HQjMzWWlRam8xaGNldHBMSHRrYzl6UEdsbUxkT2Y5VTMzZk1mVXpxWFF5cU41TFNsQ0ZNM25RMW1aa0VqdTI5TVBKTlk0MUZhcDdaLXktMGZaZDhJanF2RjJQQ3U2a05DOGZBQVNrb0FpT19uX3pBaXI2d2F4RXA4Nm8?oc=5
+- news | Mother Jones via Google News | 2026-12-03 | Report: ICE Deployed Recruits After a Few Hours of Online Training - Mother Jones | https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRTZUcXZ2MW9jV25kaTdwOEQyNGZYN1d3cEdrcWJodDZHVkFVTklDeExnLThremFidU9KNXU4d0E4UDFBdHdaMWQycTBmZmhzc0xQV1hnTnFpbzVGT01Dcnc0bVNiYURWWml0ZVpVMEdoUW1wbHMzQ2F4dVIxUXdPdFBWUDR6UklZaGk1T1RLeTNzdzVZTVVmbzZ1S19UUWVadXVxanMwa1hVMnM?oc=5
+- news | Mother Jones via Google News | 2026-12-15 | Female Climate Activists Address Rape Threats, Physical Abuse, and Misogyny - Mother Jones | https://news.google.com/rss/articles/CBMi_AFBVV95cUxQLUQ4NmxpM1B4bDFJc2xGWjNFV01LZ3MtcHpxWHdaQzhwSzhRUkpLT2xubVhvMWw0UHVpY3RWbDRRR1RSMjhqLTRMOVBJVnk1TTZPaFFwN29TQjhKWUhfdUthYjV1NEROR05NLWdJTnNUOFVKVGQtc01qWjlTQ1pEbGc4RzJfX1lMZlBGV0E1VlBZSzNxY0FpazJlWWcwc012VGpKQkl2Uk9lMVN3Z1FrV2NYY0RHUERNNjUxb2JBZVM0SnFSczVkRXdWSVJGVmlTWlJKekV4eEYyWnJSQ0psekJhemdtSWR0OG5DQmxVMnFNbG1pVmNpcVdvSUg?oc=5
+- news | National Review via Google News | 2026-12-10 | Jessica Bates Wins Oregon Foster Care Challenge - National Review | https://news.google.com/rss/articles/CBMizAFBVV95cUxPY3E1QUNUdU1jaHY0U3hTVlNpcUYyNUwwTXhLRklWUFNPaXZ4RllMZTNEaGpZOGFlMDZBQVU2dVNFbl9na05KZFJtYmwxNENvR3BYRUYxSDUwdEljbFR5VVNRQ1VmX2lyTllQQzV2TFNNcEs1cFpZTUowUGZIM2s0MFA2RXc5MzlpS3dadGdod1AteC14cHhHdEp5Wm5iSDgybEVGbWZlV2Y4TzBKczJ3X3hpTm0xNFRJNFNHZ2dud3czVV81SUtOZnhBcUw?oc=5
+- news | National Review via Google News | 2026-12-11 | Why Are Fewer Men Going to College? - National Review | https://news.google.com/rss/articles/CBMifEFVX3lxTE9SeHF6LS1GWklRQkVDNlItWmM4WG9nU256ZzhXRDVJeGZjYTM2dy1YOE1QOHg4MlhFOVFwMXU2Vmc2TWNnMkgtaFZqRzItbFd3WW1SRkNhUXZ0ZldBazFKYmcwaVBfMzZTS2p5ODhqSXJXR1Y5anhBb1NTdEM?oc=5
+- news | National Review via Google News | 2026-12-14 | David Lisnard: France’s Mayor on a Mission - National Review | https://news.google.com/rss/articles/CBMic0FVX3lxTE5TQlpDZGJlZGh4UlBGYjV5aGp1Z2Z3RGMyRS16Tm1QbnpPOWdWTGJSZl9RdVIzQW4zU1IyRVZOSHRUdVFuZGpYTnpGRUk4MVRrbUFYUDJ3cndVeW9tQy1RRGhYaTFwWk90d0daMDBKOUg0OWM?oc=5
+- news | National Review via Google News | 2026-12-15 | AOC’s Senate Bid Leaves Progressives Searching for a 2028 Leader - National Review | https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOTY3Yi03TEc0Y0ZrVWJvaHRwcktaZGFEd0Z4NDJKYWg4c3BoNUdnRGFObUZjS3JPVERZeXlmbGZ1OHFFQkVNdXFNVnlveFZEdnFhbjVaY0dQSWl6Q1BXMGNRajZ2ejliTmktVkRGVFJ6Rlp6QjVsTkFnV3BWaFpsYWNXMGd6ME5XWVQtYVhXdTNCTFBoTDhtNjJTdy1xemFiSHpGWUxnVmRsQ0VaYktCWWZRQ1ljRTB0?oc=5
+- news | National Review via Google News | 2026-12-15 | Iran War Dispute Must Not Derail America’s Defense Budget - National Review | https://news.google.com/rss/articles/CBMid0FVX3lxTE1kWWFKTk9wb01zOVEtRjR5M3g5aG9oZE5tcEFiQ0MwTEx5S3N4ZDFsUzRTNDlicU1KV3dRNFRsdzhkdFNvOXg2TmRWa2pCdHc5VUFHN1JCNUJLYTF3czdzc2VDUkpKZzJscDVWNG5tYk1Pb2ozS0M4?oc=5
+- news | Quillette | 2026-12-15 | The Selective Compassion of Progressive Politics | https://quillette.com/2026/12/15/the-selective-compassion-of-progressive-politics/
+- news | Reason | 2026-12-15 | A Notable Supreme Court Ruling on Digital Privacy | https://reason.com/2026/12/15/a-notable-supreme-court-ruling-on-digital-privacy/
+- news | Reason | 2026-12-15 | Today in Supreme Court History: December 15, 1791 | https://reason.com/volokh/2026/12/15/today-in-supreme-court-history-december-15-1791-11/
+- news | Reason | 2026-12-15 | Happy 235th Birthday to the First Amendment | https://reason.com/2026/12/15/happy-235th-birthday-to-the-first-amendment/
+- news | Reason | 2026-12-15 | First Thing to Do If You're Sued for Defamation Based on Non-Professional Speech (e.g., Social Media Post or Product Review) | https://reason.com/volokh/2026/12/15/first-thing-to-do-if-youre-sued-for-defamation-based-on-non-professional-speech-e-g-social-media-post-or-product-review/
+- news | Reason | 2026-12-15 | Did Arkansas Chief Justice Karen Baker Post A Late-Night Rant About Bar Scandal And Justice Hiland? (Updated) | https://reason.com/volokh/2026/12/15/did-arkansas-chief-justice-karen-baker-post-a-late-night-rant-about-bar-scandal-and-justice-hiland/
+- news | Reason | 2026-12-15 | "Unbecoming an Officer and a Gentleman" Indeed | https://reason.com/volokh/2026/12/15/unbecoming-an-officer-and-a-gentleman-indeed/
+- news | Reason | 2026-12-15 | Restoring Focus to G20 | https://reason.com/2026/12/15/restoring-focus-to-g20/
+- news | Reason | 2026-12-15 | Free Exercise and the Rights of Conscience | https://reason.com/volokh/2026/12/15/free-exercise-and-the-rights-of-conscience/
+- news | Reason | 2026-12-15 | Supreme Court Leaves Ten Commandments Mandates in Public Schools | https://reason.com/2026/12/15/supreme-court-leaves-ten-commandments-mandates-in-public-schools/
+- news | Spiked | 2026-12-15 | The curious case of the local councillor with eyes on the Kenyan senate | https://www.spiked-online.com/2026/12/15/the-curious-case-of-the-local-councillor-with-eyes-on-the-kenyan-senate/
+- news | The Dispatch | 2026-12-15 | The Challenge of Defining Hate Crimes | https://thedispatch.com/newsletter/morning/the-challenge-of-defining-hate-crimes/
+- news | The Free Press | 2026-12-15 | Mark Montgomery: Is AI Going to Kill Us All? | https://www.thefp.com/p/mark-montgomery-is-ai-going-to-kill-us-all
+- news | The Free Press | 2026-12-15 | Does China Still Control TikTok’s Algorithm? Plus. . . | https://www.thefp.com/p/does-china-still-control-tiktoks-algorithm-plus
+- news | The Free Press | 2026-12-15 | This Week in Canada: The Right to Life, Liberty, and Fentanyl | https://www.thefp.com/p/this-week-in-canada-the-right-to-life-liberty-fentanyl
+- news | The Nation | 2026-12-15 | Hannah Arendt In Her Time and In Ours | https://www.thenation.com/article/society/hannah-arendt-new-biography/
+- news | The Nation | 2026-12-15 | Pigeons | https://www.thenation.com/article/culture/pigeons/
+- news | The Nation | 2026-12-15 | Democrats Have a Mandate | https://www.thenation.com/article/society/congress-mandate-democrats-el-sayed/
+- news | The Nation | 2026-12-15 | The Illusions of Nathan Fielder and Lance Oppenheim’s “You Can See Everything” | https://www.thenation.com/article/culture/nathan-fielder-lance-oppenheim-you-can-see-everything-theranos/
+- news | The Nation | 2026-12-15 | The Midterm Blue Wave: A Historical Note | https://www.thenation.com/article/politics/the-midterm-blue-wavea-historical-note/
+- news | The Nation | 2026-12-15 | Inevitable Surprise | https://www.thenation.com/article/culture/inevitable-surprise/
+- news | The New Republic | 2026-12-15 | MAGA Erupts in Fury After James Talarico’s Epic Takedown of ICE, Trump | https://newrepublic.com/article/218992/maga-erupts-fury-james-talarico-epic-takedown-ice-trump
+- news | The New Republic | 2026-12-15 | Democrats Should Celebrate the DNC’s Super PAC and Dark Money Rules | https://newrepublic.com/article/218968/democrats-dnc-dark-money-ban
+- news | The New Republic | 2026-12-15 | A Better World Can’t Be Built on Taxing the Rich Alone | https://newrepublic.com/article/218945/progressives-anti-tax-slopulism-plutocrats
+- news | The New Republic | 2026-12-15 | Sari Nusseibeh’s Lonely but Vital Plea to Palestinians and Israelis | https://newrepublic.com/article/218848/sari-nusseibeh-lonely-vital-plea-palestinians-israelis
+- news | The New Republic | 2026-12-15 | The Year Prestige TV Lost Its Staying Power | https://newrepublic.com/article/218814/year-prestige-tv-lost-staying-power
+- news | The New Republic | 2026-12-15 | Transcript: MAGA Rage Erupts at Talarico’s Epic Takedown of Trump, ICE | https://newrepublic.com/article/218995/transcript-maga-rage-erupts-talarico-epic-takedown-trump-ice
+- news | The New Republic | 2026-12-15 | Trump Insults G20 Leaders to Their Faces | https://newrepublic.com/post/218997/donald-trump-insults-g20-leaders
+- news | The New Republic | 2026-12-15 | Trump Cuts Off All Disaster Aid to Blue State in Vile Act of Revenge | https://newrepublic.com/post/218999/donald-trump-cuts-off-disaster-aid-fema-minnesota
+- news | The New Republic | 2026-12-15 | DOJ Says There Will Be “Harm and Death” if Trump Doesn’t Get His Arch | https://newrepublic.com/post/219013/department-justice-donald-trump-arch-harm-death
+- news | The New Republic | 2026-12-15 | Why Are Dems Playing Dead on FISA? | https://newrepublic.com/post/219010/democrats-fisa-702-surveillance
+- news | Vox | 2026-12-15 | Inside the harrowing experiments behind America’s cheap meat | https://www.vox.com/future-perfect/514322/university-livestock-farm-experimental-research
+- news | Vox | 2026-12-15 | Why “maybe” is the most diabolical party RSVP | https://www.vox.com/life/514189/no-one-rsvps-to-parties
+- news | Vox | 2026-12-15 | Why we’re so nostalgic for vintage Christmas lights | https://www.vox.com/videos/514341/why-were-so-nostalgic-for-vintage-christmas-lights

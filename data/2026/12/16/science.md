@@ -1,0 +1,55 @@
+# science — 2026-12-16 (Tokyo) — 52 items
+# kind | source | published | title | link
+
+- journal | Nature | 2026-12-10 | Daily briefing: A map of the Milky Way’s ‘superbubbles’ | https://www.nature.com/articles/d41586-026-04067-y
+- journal | Nature | 2026-12-11 | Daily briefing: How immortal jellyfish wind back the clock | https://www.nature.com/articles/d41586-026-04081-0
+- journal | Nature | 2026-12-14 | Daily briefing: What we learnt at the biggest AI conference in the world | https://www.nature.com/articles/d41586-026-04108-6
+- journal | Nature | 2026-12-15 | Power to the PhDs: early-career researchers must organize for greater research autonomy | https://www.nature.com/articles/d41586-026-04088-7
+- journal | Nature | 2026-12-15 | Who gets trusted access to frontier AI during a disease outbreak? | https://www.nature.com/articles/d41586-026-04086-9
+- journal | Nature | 2026-12-15 | Pay reviewers for quality, not just speed | https://www.nature.com/articles/d41586-026-04089-6
+- journal | Nature | 2026-12-15 | Reflections on the work of J. J. Thomson, who discovered electrons | https://www.nature.com/articles/d41586-026-03728-2
+- journal | Nature | 2026-12-15 | AI data centres must account for seasonal water stress | https://www.nature.com/articles/d41586-026-04087-8
+- journal | Nature | 2026-12-15 | Retraction Note: In vivo base editing of Chd3 rescues behavioural abnormalities in mice | https://www.nature.com/articles/s41586-026-11525-0
+- journal | Nature | 2026-12-15 | What will AI do in 2027? Model collapse, cybersecurity hacks and physics revolution | https://www.nature.com/articles/d41586-026-04069-w
+- journal | Nature | 2026-12-15 | How I’m using AI to help biologists reinvent discovery | https://www.nature.com/articles/d41586-026-04040-9
+- journal | Nature | 2026-12-15 | CRISPR was meant to transform medicine. What’s holding it back? | https://www.nature.com/articles/d41586-026-04036-5
+- journal | Nature Communications | 2026-12-15 | Author Correction: Atomistic mechanisms of viscosity in 2D liquid-like fluids | https://www.nature.com/articles/s41467-026-78970-3
+- journal | Nature Communications | 2026-12-15 | Author Correction: Activation mechanism of human soluble guanylate cyclase by stimulators and activators | https://www.nature.com/articles/s41467-026-80725-z
+- journal | Nature Communications | 2026-12-15 | Task-evoked multimodal wearable sensing for community-based cognitive impairment assessment | https://www.nature.com/articles/s41467-026-80120-8
+- journal | Nature Communications | 2026-12-15 | Iodine enables nitrogen insertion into vinylcyclopropanes involving configurationally labile allylic/homoallylic 1,5-diiodides | https://www.nature.com/articles/s41467-026-80514-8
+- journal | Nature Communications | 2026-12-15 | First detected incursions of avian influenza H5N1 clade 2.3.4.4b into mainland Australia from the Southern Ocean | https://www.nature.com/articles/s41467-026-80521-9
+- journal | Nature Communications | 2026-12-15 | Freezing guides crystallographic orientation | https://www.nature.com/articles/s41467-026-80413-y
+- news | New Scientist | 2026-12-15 | Intense heat and rolling catastrophes became increasingly normal in 2026 | https://www.newscientist.com/article/2604095-intense-heat-and-rolling-catastrophes-became-increasingly-normal-in-2026/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-15 | Charles Darwin’s Soho Christmas | https://www.newscientist.com/article/2588586-charles-darwins-soho-christmas/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | Phys.org | 2026-12-15 | Stepping stone to amino acids discovered on Titan | https://phys.org/news/2026-12-stone-amino-acids-titan.html
+- news | Phys.org | 2026-12-15 | A cosmology contest shows how multi-agent AI can help scientists find new ways to model the universe | https://phys.org/news/2026-12-cosmology-contest-multi-agent-ai.html
+- news | Phys.org | 2026-12-15 | Cellular messages have patterns that standard measures can miss | https://phys.org/news/2026-12-cellular-messages-patterns-standard.html
+- news | Phys.org | 2026-12-15 | More clouds after dark, fewer by day: How a tropical shift adds to global warming | https://phys.org/news/2026-12-clouds-dark-day-tropical-shift.html
+- news | Phys.org | 2026-12-15 | Study inspired by 'This Is Spinal Tap' finds drummers don't die at a higher rate | https://phys.org/news/2026-12-spinal-drummers-dont-die-higher.html
+- news | Phys.org | 2026-12-15 | Fiji town records no November rain for first time in 100 years | https://phys.org/news/2026-12-fiji-town-november-years.html
+- news | Phys.org | 2026-12-15 | Europeans to allocate first funds for own space program | https://phys.org/news/2026-12-europeans-allocate-funds-space.html
+- news | Phys.org | 2026-12-15 | Hotter Australia faces fire, floods and drought | https://phys.org/news/2026-12-hotter-australia-drought.html
+- news | Phys.org | 2026-12-15 | Farmers can earn more by rethinking how they use the land they already have | https://phys.org/news/2026-12-farmers-rethinking.html
+- news | Phys.org | 2026-12-15 | How invisible barriers shape our everyday journeys around cities | https://phys.org/news/2026-12-invisible-barriers-everyday-journeys-cities.html
+- news | Phys.org | 2026-12-15 | YouTube stock influencers aren't just generating hype, research suggests | https://phys.org/news/2026-12-youtube-stock-generating-hype.html
+- news | Phys.org | 2026-12-15 | Muslim women in Europe support gender equality and are as likely to vote as Muslim men, new study finds | https://phys.org/news/2026-12-muslim-women-europe-gender-equality.html
+- news | Phys.org | 2026-12-15 | Human activity is linked to less of a key wildlife resource in Ecuador's dry forests | https://phys.org/news/2026-12-human-linked-key-wildlife-resource.html
+- news | Phys.org | 2026-12-15 | Warmer waters may be expanding mahimahi habitat farther north | https://phys.org/news/2026-12-warmer-mahimahi-habitat-north.html
+- news | Phys.org | 2026-12-15 | A massive galaxy cluster discovered in the early universe sets a new distance record | https://phys.org/news/2026-12-massive-galaxy-cluster-early-universe.html
+- news | Phys.org | 2026-12-15 | What makes a pudding wobble? A closer look at the sugars in red seaweed | https://phys.org/news/2026-12-pudding-closer-sugars-red-seaweed.html
+- news | Phys.org | 2026-12-15 | A new wave of 'Mach-making': New insights into the mechanisms of Mach-like wave generation | https://phys.org/news/2026-12-mach-insights-mechanisms-generation.html
+- news | Phys.org | 2026-12-15 | Revenge of the plants? Host plants can silence genes in parasitic plants, color-changing experiment shows | https://phys.org/news/2026-12-revenge-host-silence-genes-parasitic.html
+- news | Phys.org | 2026-12-15 | Data center bans can raise power bills and CO2 emissions | https://phys.org/news/2026-12-center-power-bills-co2-emissions.html
+- news | Phys.org | 2026-12-15 | Q&A: Researchers build AI tutor to help physics students study | https://phys.org/news/2026-12-qa-ai-physics-students.html
+- news | Phys.org | 2026-12-15 | Rare single-celled predator hunts tiny animals and hosts one of the richest intracellular ecosystems | https://phys.org/news/2026-12-rare-celled-predator-tiny-animals.html
+- news | Phys.org | 2026-12-15 | How to make a gift feel more special | https://phys.org/news/2026-12-gift-special.html
+- news | Phys.org | 2026-12-15 | Human DNA shows signs of data compression in how it controls genes | https://phys.org/news/2026-12-human-dna-compression-genes.html
+- news | Phys.org | 2026-12-15 | Listening in: A protocol for studying a threatened subspecies of owl in North America's canyons | https://phys.org/news/2026-12-protocol-threatened-subspecies-owl-north.html
+- news | Phys.org | 2026-12-15 | Model reveals surprising 'ocean weather' activity off busy Australian coast | https://phys.org/news/2026-12-reveals-ocean-weather-busy-australian.html
+- news | ScienceDaily top science | 2026-12-15 | Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice | https://www.sciencedaily.com/releases/2026/12/261214203101.htm
+- news | ScienceDaily top science | 2026-12-15 | NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars | https://www.sciencedaily.com/releases/2026/12/261212012822.htm
+- news | ScienceDaily top science | 2026-12-15 | This bizarre snail has been rocking the same hairdo for 99 million years | https://www.sciencedaily.com/releases/2026/12/261210215153.htm
+- news | ScienceDaily top science | 2026-12-15 | Earth’s oldest crystals are rewriting our planet’s origin story | https://www.sciencedaily.com/releases/2026/12/261212075415.htm
+- news | ScienceDaily top science | 2026-12-15 | A scorpion the size of a coffee table roamed Earth before trees existed | https://www.sciencedaily.com/releases/2026/12/261214203434.htm
+- news | ScienceDaily top technology | 2026-12-15 | Scientists give robots glowing skin that lights up with every move | https://www.sciencedaily.com/releases/2026/12/261211205618.htm
+- news | ScienceDaily top technology | 2026-12-15 | AI could help prevent rheumatoid arthritis before the pain begins | https://www.sciencedaily.com/releases/2026/12/261213004652.htm

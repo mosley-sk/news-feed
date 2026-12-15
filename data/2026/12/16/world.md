@@ -1,0 +1,33 @@
+# world — 2026-12-16 (Tokyo) — 30 items
+# kind | source | published | title | link
+
+- news | Al Jazeera | 2026-12-15 | OPEC says it is working to guarantee stability for oil producers and buyers | https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/15/opec-says-it-is-working-to-guarantee-stability-for-oil-producers-and-buyers?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | India opens rare-earth magnet facility: Why that matters | https://www.aljazeera.com/news/2026/12/15/india-opens-rare-earth-magnet-facility-why-that-matters?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | UK battles Hamas in court over ‘terror group’ designation | https://www.aljazeera.com/news/2026/12/15/uk-battles-hamas-in-court-over-terror-group-designation?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Hezbollah protesters stage sit-in at Beirut courthouse | https://www.aljazeera.com/news/2026/12/15/hezbollah-protesters-stage-sit-in-at-beirut-courthouse?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | G20 summit live: Trump–Xi talks among Day 2 highlights | https://www.aljazeera.com/news/liveblog/2026/12/15/g20-summit-live-trump-xi-talks-among-day-2?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Brazil Indigenous chief and ‘Guardian of the Amazon’ dies | https://www.aljazeera.com/video/newsfeed/2026/12/15/brazil-indigenous-chief-and-guardian-of-the-amazon-dies?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Iran hardliners upset after sidelined reformist Khatami calls for change | https://www.aljazeera.com/news/2026/12/15/iran-hardliners-upset-after-sidelined-reformist-khatami-calls-for-change?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | From Cold War to Star Wars: Is space the next battlefield? | https://www.aljazeera.com/video/newsfeed/2026/12/15/from-cold-war-to-star-wars-is-space-the-next-battlefield?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | UN report warns of AI safety risk to children’s safety | https://www.aljazeera.com/video/newsfeed/2026/12/15/un-report-warns-of-ai-safety-risk-to-childrens-safety?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | When does a hate crime become terrorism? | https://www.aljazeera.com/video/newsfeed/2026/12/15/when-does-a-hate-crime-become-terrorism?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Gaza’s conjoined newborn twins need urgent evacuation | https://www.aljazeera.com/video/newsfeed/2026/12/15/gazas-conjoined-newborn-twins-need-urgent-evacuation?traffic_source=rss
+- news | BBC World | 2026-12-15 | Three people injured after planes clip tails at JFK airport in New York | https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-15 | Tesla's self-driving system approved for whole of EU | https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss
+- news | DW World | 2026-12-15 | Can the US stop Nvidia's AI chips reaching China? | https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-15 | Serbia deals with aftermath of Baric disaster in a power vacuum | https://www.dw.com/en/serbia-deals-with-aftermath-of-baric-disaster-in-a-power-vacuum/a-80230013?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-15 | Will tougher EU trade rules change Southeast Asia? | https://www.dw.com/en/will-tougher-eu-trade-rules-change-southeast-asia/a-80229847?maca=en-rss-en-world-4025-rdf
+- news | France 24 | 2026-12-15 | ICC urges EU to act 'now' and protect it from looming US sanctions | https://www.france24.com/en/europe/20261215-icc-urges-eu-to-act-now-and-protect-it-against-looming-us-sanctions
+- news | France 24 | 2026-12-15 | This French town has been crowned Europe's 'Best Organic City' | https://www.france24.com/en/tv-shows/down-to-earth/20261215-this-french-town-has-been-crowned-europe-s-best-organic-city
+- news | France 24 | 2026-12-15 | Russia and Ukraine begin largest prisoner swap of war | https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says
+- news | NPR World | 2026-12-15 | Rescuers in India race to reach dozens trapped underground after mine blast | https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast
+- news | New York Times World | 2026-12-15 | Venezuela Pardons More Than 1,000 People, Including Political Prisoners | https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html
+- news | The Guardian World | 2026-12-15 | Venezuela announces presidential pardon for over 1,000 political prisoners | https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon
+- news | The Guardian World | 2026-12-15 | Nearly 300 killed in security operation against Haitian gangs in Carrefour | https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour
+- news | The Guardian World | 2026-12-15 | Scotland to oppose Burnham’s plans to cut UK electric vehicle targets | https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets
+- news | The Guardian World | 2026-12-15 | Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics | https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic
+- news | The Guardian World | 2026-12-15 | Sydney father buried with baby and five other strangers, in mistake cemetery says will be difficult to fix | https://www.theguardian.com/australia-news/2026/dec/16/sydney-father-buried-in-unmarked-communal-grave-with-six-strangers
+- news | The Guardian World | 2026-12-15 | Radio 4 names Clare Balding as new host of Desert Island Discs | https://www.theguardian.com/tv-and-radio/2026/dec/15/radio-4-names-clare-balding-new-host-desert-island-discs
+- news | The Guardian World | 2026-12-15 | Burnham will be baffled by ‘strategic defeat’ row about Russia. It has been the Whitehall line for years | https://www.theguardian.com/politics/2026/dec/15/burnham-strategic-defeat-russia-row-boris-johnson-mi6-nato
+- news | The Guardian World | 2026-12-15 | Germany’s first far-right state leader vows to open office to oversee mass deportations | https://www.theguardian.com/world/2026/dec/15/afd-state-leader-office-mass-deportations
+- news | The Guardian World | 2026-12-15 | £9.1bn car finance compensation scheme scrapped: what happens with payouts? | https://www.theguardian.com/business/2026/dec/15/car-finance-compensation-scheme-payouts-drivers-fca
