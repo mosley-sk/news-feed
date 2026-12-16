@@ -1,4 +1,4 @@
-# music — 2026-12-17 (Tokyo) — 109 items
+# music — 2026-12-17 (Tokyo) — 130 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-16 | Baby Audio announces BA-Connect open-world music lab FREE public beta | https://bedroomproducersblog.com/2026/12/16/baby-audio-ba-connect/
@@ -53,8 +53,11 @@
 - news | KVR new plugins & apps | 2026-12-16 | Fangtooth Instruments Baikonur 4 MK II | https://www.kvraudio.com/product/baikonur-4-mk-ii-by-fangtooth-instruments?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42391
 - news | KVR new plugins & apps | 2026-12-16 | B2K Vekt Strum | https://www.kvraudio.com/product/vekt-strum-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42392
 - news | KVR new plugins & apps | 2026-12-16 | B2K DrumHyper | https://www.kvraudio.com/product/drumhyper-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42393
+- news | KVR new plugins & apps | 2026-12-16 | Legacy Sound LS70 Single Engine | https://www.kvraudio.com/product/ls70-single-engine-by-legacy-sound?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42395
 - news | KVR new plugins & apps | 2026-12-16 | Isaac Audio MS-ANNA-LIZA | https://www.kvraudio.com/product/ms-anna-liza-by-isaac-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42400
+- news | KVR new plugins & apps | 2026-12-16 | Trenev Audio LOOT | https://www.kvraudio.com/product/loot-by-trenev-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42401
 - news | KVR new plugins & apps | 2026-12-16 | Jelly Comet JellyAirBtw | https://www.kvraudio.com/product/jellyairbtw-by-jelly-comet?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42402
+- news | KVR new plugins & apps | 2026-12-16 | Trenev Audio LOWSTAGE | https://www.kvraudio.com/product/lowstage-by-trenev-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42403
 - news | KVR new plugins & apps | 2026-12-16 | Excite Audio Dream FX Rack | https://www.kvraudio.com/product/dream-fx-rack-by-excite-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42404
 - news | KVR new plugins & apps | 2026-12-16 | busy electrons BE02 E | https://www.kvraudio.com/product/be02-e-by-busy-electrons?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42405
 - news | KVR new plugins & apps | 2026-12-16 | LEMON Ing. OverLoop | https://www.kvraudio.com/product/overloop-by-lemon-ing?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42406
@@ -62,7 +65,15 @@
 - news | KVR new plugins & apps | 2026-12-16 | Fovea Acoustics LensVox | https://www.kvraudio.com/product/lensvox-by-fovea-acoustics?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42408
 - news | KVR new plugins & apps | 2026-12-16 | MrMoustache Mr.Reactor | https://www.kvraudio.com/product/mr-reactor-by-mrmoustache?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42410
 - news | KVR new plugins & apps | 2026-12-16 | MrMoustache Mr.Scope | https://www.kvraudio.com/product/mr-scope-by-mrmoustache?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42411
+- news | KVR new plugins & apps | 2026-12-16 | Trenev Audio Envelope Control | https://www.kvraudio.com/product/envelope-control-by-trenev-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42412
 - news | KVR new plugins & apps | 2026-12-16 | atze187 Dubgedrifted | https://www.kvraudio.com/product/dubgedrifted-by-atze187?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42413
+- news | KVR new plugins & apps | 2026-12-16 | FEED Audio Lab FEED Strike | https://www.kvraudio.com/product/feed-strike-by-feed-audio-lab?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42415
+- news | KVR new plugins & apps | 2026-12-16 | FEED Audio Lab FEED Return Stereo | https://www.kvraudio.com/product/feed-return-stereo-by-feed-audio-lab?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42416
+- news | KVR new plugins & apps | 2026-12-16 | Teroof Plugins Irisix | https://www.kvraudio.com/product/irisix-by-teroof-plugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42418
+- news | KVR new plugins & apps | 2026-12-16 | Teroof Plugins Zeetune | https://www.kvraudio.com/product/zeetune-by-teroof-plugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42419
+- news | KVR new plugins & apps | 2026-12-16 | Teroof Plugins Why Ditwo | https://www.kvraudio.com/product/why-ditwo-by-teroof-plugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42420
+- news | KVR new plugins & apps | 2026-12-16 | Tonefield Audio ToneStutter | https://www.kvraudio.com/product/tonestutter-by-tonefield-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42421
+- news | KVR new plugins & apps | 2026-12-16 | FX-Mechanics Flyball | https://www.kvraudio.com/product/flyball-by-fx-mechanics?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42422
 - news | Music Business Worldwide | 2026-12-16 | Live Nation’s mid-sized venue push reaches Chile with 4,800-capacity Bci Music Hall | https://www.musicbusinessworldwide.com/live-nations-mid-sized-venue-push-reaches-chile-with-4800-capacity-bci-music-hall/
 - news | Music Business Worldwide | 2026-12-16 | Apple Music launches Selfie Sing, letting subscribers record and share karaoke videos | https://www.musicbusinessworldwide.com/apple-music-launches-selfie-sing-letting-subscribers-record-and-share-karaoke-videos/
 - news | Music Business Worldwide | 2026-12-16 | Live Nation to build 20,000-capacity arena in South Korea’s K-Culture Valley, with 2032 opening target | https://www.musicbusinessworldwide.com/live-nation-to-build-20000-capacity-arena-in-south-koreas-k-culture-valley-with-2032-opening-target/
@@ -71,6 +82,7 @@
 - news | Music Business Worldwide | 2026-12-16 | Oak View Group promotes Stephen Collins to Chief Development Officer amid global expansion | https://www.musicbusinessworldwide.com/oak-view-group-promotes-stephen-collins-to-chief-development-officer-amid-global-expansion/
 - news | Music Business Worldwide | 2026-12-16 | Reservoir to be taken private by Wesbild and Richmond Hill in $1.2B deal | https://www.musicbusinessworldwide.com/reservoir-to-be-taken-private-by-wesbild-and-richmond-hill-in-1-2b-deal/
 - news | Music Business Worldwide | 2026-12-16 | UMG’s Capitol aims for ‘amicable resolution’ in Gotye vs. Doechii dispute, as Top Dawg Entertainment claims it learned sample hadn’t been paid for only after reading the lawsuit | https://www.musicbusinessworldwide.com/umgs-capitol-aims-for-amicable-resolution-in-gotye-vs-doechii-dispute-as-top-dawg-entertainment-claims-it-learned-sample-hadnt-been-paid-for-only-after-reading-the-lawsuit/
+- news | Music Business Worldwide | 2026-12-16 | Superfans, Spotify, and Sabrina Carpenter: 7 things I learned from Sir Lucian Grainge. | https://www.musicbusinessworldwide.com/7-things-i-learned-from-sir-lucian-grainge/
 - news | MusicRadar | 2026-12-16 | Billy Gibbons salutes 10 great guitarists who have blown his mind: “There’s a secret language to the blues” | https://www.musicradar.com/artists/guitarists/billy-gibbons-salutes-10-great-guitarists-who-have-blown-his-mind-theres-a-secret-language-to-the-blues-a-mystique-in-the-poetry-and-in-those-simple-three-chords-that-have-been-stretched-every-which-way
 - news | MusicRadar | 2026-12-16 | David Bowie to be given first UN Global Limelight Award: “Artistic expression can shape a future” | https://www.musicradar.com/artists/singers-songwriters/david-bowie-to-be-given-first-un-global-limelight-award-artistic-expression-can-shape-a-future
 - news | MusicRadar | 2026-12-16 | 5 Grammy-nominated artists agree that things were much better back then | https://www.musicradar.com/music-industry/5-artists-nominated-for-2027s-grammys-agree-that-things-were-much-better-in-the-old-days-in-the-70s-people-were-saying-real-shit-and-thats-what-pop-music-was
@@ -103,10 +115,19 @@
 - news | Rekkerd | 2026-12-16 | Remi Blaze releases Tunix pitch correction and harmonize plugin | https://rekkerd.org/remi-blaze-releases-tunix-pitch-correction-and-harmonize-plugin/
 - news | Rekkerd | 2026-12-16 | Addictive Drums 2 gets a new Core kit, 250+ presets and expanded creative tools | https://rekkerd.org/addictive-drums-2-gets-a-new-core-kit-250-presets-and-expanded-creative-tools/
 - news | Rekkerd | 2026-12-16 | Slate Digital releases Sirocco Rack modular creative effects plugin | https://rekkerd.org/slate-digital-sirocco-rack-modular-creative-effects-plugin/
+- news | Rekkerd | 2026-12-16 | FeelYourSound Winter Sale: Save up to 60% on bundles & single products | https://rekkerd.org/feeyoursound-winter-sale-songwriting-tools/
 - news | Rekkerd | 2026-12-16 | Thephonoloop releases fades no. 01 virtual instrument (VST3/AU) | https://rekkerd.org/thephonoloop-releases-fades-no-01-virtual-instrument-vst3-au/
 - news | Rekkerd | 2026-12-16 | Ultimate 30k Loop Bundle by Nine Volt Audio on sale for $25 USD | https://rekkerd.org/ultimate-30k-loops-bundle-nine-volt-audio-sale/
 - news | Rekkerd | 2026-12-16 | Excite Audio launches Dream FX Rack multi-effects plugin | https://rekkerd.org/excite-audio-dream-fx-rack-multi-effects-plugin/
 - news | Rekkerd | 2026-12-16 | Fangtooth Instruments releases Baikonur 4 MK II virtual instrument | https://rekkerd.org/fangtooth-instruments-releases-baikonur-4-mk-ii-virtual-instrument/
 - news | Rekkerd | 2026-12-16 | L.A. Grit cinematic sound library by SoundMorph on sale for $19 USD | https://rekkerd.org/l-a-grit-cinematic-sound-library-by-soundmorph-on-sale/
 - news | Rekkerd | 2026-12-16 | KOLO Audio releases KOLORIT audio coloring effect + (FREE) KOLO Grit | https://rekkerd.org/kolo-audio-releases-kolorit-audio-coloring-effect-free-kolo-grit/
+- news | Rekkerd | 2026-12-16 | Timedomain updates ACE Studio to v2.2.0 incl. 8 new AI instruments | https://rekkerd.org/timedomain-updates-ace-studio-to-v2-2-0-incl-8-new-ai-instruments/
+- news | Rekkerd | 2026-12-16 | Rys Up Audio releases Nettspend vocal preset for every major DAW | https://rekkerd.org/rys-up-audio-releases-nettspend-vocal-preset-for-every-major-daw/
+- news | Rekkerd | 2026-12-16 | FREE: Kaleodoscopic Sounds virtual instrument by SampleScience | https://rekkerd.org/free-kaleodoscopic-sounds-virtual-instrument-by-samplescience/
+- news | Rekkerd | 2026-12-16 | Voices of Soul by EastWest Sounds on sale for $39 USD | https://rekkerd.org/voices-of-soul-by-eastwest-sounds-sale/
+- news | Rekkerd | 2026-12-16 | Reveal Sound Christmas Sale: Save 60% on Spire Synthesizer & Expansions | https://rekkerd.org/reveal-sound-christmas-sale-spire-synthesizer/
+- news | Rekkerd | 2026-12-16 | W.A. Production releases Pop soundset for Babylon 2 | https://rekkerd.org/w-a-production-releases-pop-soundset-for-babylon-2/
 - news | Synth Anatomy | 2026-12-16 | Polyend Tracker is open: community update 1.1 with stereo samples, new synth engine, and more | https://synthanatomy.com/2026/12/polyend-tracker-family-now-open-source-and-community-update-with-major-new-features.html
+- news | Synth Anatomy | 2026-12-16 | Native Instruments Maschine+ 2.4 unlocks its system, lets you use custom VSTs and more | https://synthanatomy.com/2026/12/native-instruments-maschine-2-4-unlocks-its-system-lets-you-use-custom-vsts-and-more.html
+- news | Synth Anatomy | 2026-12-16 | The Usual Suspects SoniqVX: the Ensoniq VFX, VFX-SD and SD-1 synth emulator now in alpha | https://synthanatomy.com/2026/12/the-usual-suspects-soniqvx-the-ensoniq-vfx-vfx-sd-and-sd-1-synth-emulator.html

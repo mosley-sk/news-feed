@@ -1,0 +1,61 @@
+# culture — 2026-12-17 (Tokyo) — 58 items
+# kind | source | published | title | link
+
+- news | Mashable | 2026-12-16 | The Beats Fit Pro have dropped to a record-low price at Amazon — save over $80 with last-minute deal | https://mashable.com/tech/dec-16-beats-fit-pro-last-minute-deal
+- news | Mashable | 2026-12-16 | The Samsung Galaxy Watch 8 is $70 off at Amazon — act fast to get delivery before Christmas | https://mashable.com/life/dec-16-samsung-galaxy-watch-8-last-minute-deal
+- news | Mashable | 2026-12-16 | The Pokémon TCG 30th Celebration Poster Collection is back under $40 on Amazon | https://mashable.com/life/dec-16-pokemon-tcg-30th-celebration-poster-collection-deal
+- news | Mashable | 2026-12-16 | Zelda Switch 2 restock: Live restock updates at Walmart, Target, and Best Buy (Dec. 16) | https://mashable.com/tech/zelda-switch-2-where-to-buy-restock-tracker-live
+- news | Mashable | 2026-12-16 | Brad Bird talks Ray Gunn, playing Edna Mode, and casting his sons basketball coach | https://mashable.com/entertainment/brad-bird-ray-gunn-interview
+- news | Mashable | 2026-12-16 | Stream Christmas movies in 4K: Save over $25 on the Roku Streaming Stick Plus at Amazon | https://mashable.com/tech/dec-16-roku-streaming-stick-plus-deal
+- news | Mashable | 2026-12-16 | Kohl’s is handing out free Kohl’s Cash at store opening this weekend: How to claim | https://mashable.com/life/kohls-in-store-kohls-cash-free-giveaway-how-to-claim
+- news | Mashable | 2026-12-16 | Meta unveils new industry standard for teens | https://mashable.com/tech/meta-new-safety-standards-for-teen-users
+- news | Mashable | 2026-12-16 | Coca-Cola is giving away free limited-edition holiday ornaments: How to enter | https://mashable.com/life/coca-cola-free-holiday-ornament-giveaway-instant-win-how-to-enter
+- news | Mashable | 2026-12-16 | Teslas Assisted Driving has been approved in Europe | https://mashable.com/tech/tesla-assisted-driving-europe
+- news | Mashable | 2026-12-16 | McDonald’s is selling $2 McMuffin wrapping paper that comes with a free $10 gift card: How to buy | https://mashable.com/life/mcdonalds-mcmuffin-wrapping-paper-free-gift-card-how-to-buy
+- news | Mashable | 2026-12-16 | The 11 most interesting (and random) GTA 6 side-quests: Satan, aliens, dog island, and more | https://mashable.com/entertainment/gta-grand-theft-auto-6-11-most-interesting-side-missions
+- news | Mashable | 2026-12-16 | Last-minute Christmas deals are live on creator tools: Save on mics, drones, and cameras | https://mashable.com/tech/best-last-minute-christmas-creator-tools-deals-2026
+- news | Mashable | 2026-12-16 | This Pokémon TCG: Mega Forces Tin is 27% off at Amazon and arrives before Christmas | https://mashable.com/entertainment/dec-16-pokemon-mega-forces-tin-deal
+- news | Mashable | 2026-12-16 | 43 last-minute home and kitchen deals to shop at Amazon | https://mashable.com/life/best-last-minute-christmas-home-kitchen-deals-2026
+- news | Mashable | 2026-12-16 | These deals on Apple, Kindle e-readers, streaming services, and Echo devices arrive in time for Christmas | https://mashable.com/tech/last-minute-amazon-deals-before-christmas
+- news | Mashable | 2026-12-16 | Heres why this newly discovered galaxy is like a virgin | https://mashable.com/science/most-chemically-primitive-galaxy-discovered
+- news | Mashable | 2026-12-16 | Snag the Pokémon TCG 30th Celebration Elite Trainer Box for $145 at Amazon, close to market price | https://mashable.com/life/dec-16-pokemon-tcg-30th-celebration-elite-trainer-box-deal
+- news | Mashable | 2026-12-16 | Avengers: Doomsday reviews and reactions slam Marvels superhero slogfest | https://mashable.com/entertainment/avengers-doomsday-reviews-reactions-roundup
+- news | Mashable | 2026-12-16 | Stanley and Hydro Flask water bottles are hella cheap thanks to this last-minute Christmas deal | https://mashable.com/life/dec-16-stanley-hydro-flask-water-bottles-deal
+- news | Mashable | 2026-12-16 | Amazon has the Sony WH-1000XMC4 headphones on sale for over $130 off, and theyll arrive before Christmas | https://mashable.com/tech/dec-16-sony-wh-1000xm4c-headphones-deal
+- news | Mashable | 2026-12-16 | Will Avengers: Doomsday have post-credit scenes? The answer just got complicated. | https://mashable.com/entertainment/avengers-doomsday-post-credit-scene-infinity-vision
+- news | Mashable | 2026-12-16 | Share the music with $50 off the Bose SoundLink Micro | https://mashable.com/tech/dec-16-bose-soundlink-micro-deal
+- news | Mashable | 2026-12-16 | Save $32 on the Toniebox Lite, the one screen-free toy that might pry a tablet out of a kids hands | https://mashable.com/life/dec-16-tonie-box-light-starter-set-deal
+- news | Mashable | 2026-12-16 | The Ninja Pods and Grounds coffee maker is on sale at Amazon for under $100, brewing up easy drinks in time for Christmas | https://mashable.com/life/dec-16-ninja-pods-and-grounds-deal
+- news | Mashable | 2026-12-16 | How to get the new Magic: The Gathering Christmas cards from Wizards of the Coast | https://mashable.com/life/dec-16-how-to-get-magic-the-gathering-christmas-cards
+- news | Mashable | 2026-12-16 | Cash in on two free tools at Lowes when you buy a battery kit. Brands include Craftsman, DeWalt, Bosch, and more. | https://mashable.com/life/dec-16-lowes-free-tools-deal
+- news | Mashable | 2026-12-16 | The Bose SoundLink Flex (2nd Gen) is on sale for $99 at Amazon, Best Buy, and Bose | https://mashable.com/tech/dec-16-bose-soundlink-flex-deal
+- news | Mashable | 2026-12-16 | Jensen Huang reportedly admits to even more affairs as Nvidia stock keeps falling | https://mashable.com/tech/jensen-huang-affairs-rise-nvidia-stock-falls
+- news | Mashable | 2026-12-16 | Google will turn off AI Search features for schools, child accounts | https://mashable.com/tech/google-turn-off-ai-features-in-search
+- news | Mashable | 2026-12-16 | FCC filing gives us more detail on Galaxy S27 Pro, coming in early 2027 | https://mashable.com/tech/fcc-filing-gives-more-detail-galaxy-s27-pro-coming-2027
+- news | Mashable | 2026-12-16 | Hey Siri 112: What happens if you say this to Siri AI? Read this before trying it. | https://mashable.com/tech/hey-siri-112-ai-what-happens-dont-try
+- news | Mashable | 2026-12-16 | Saudi Arabias PIF plans to move EA into a new company called Savvy Entertainment | https://mashable.com/tech/saudi-arabia-pif-move-ea-into-new-company-savvy-entertainment
+- news | Mashable | 2026-12-16 | 60 best gifts for men: Awesome, unique gift ideas for impossible-to-shop-for guys | https://mashable.com/gifts/best-gifts-for-men
+- news | Mashable | 2026-12-16 | Gianmarco Soresi, Demi Adejuyigbe, and more Dropout favorites team up for Dimension 20: Heroless | https://mashable.com/entertainment/d20-heroless-trailer
+- news | Mashable | 2026-12-16 | Apple may stop selling the Vision Pro for good, report says. | https://mashable.com/tech/apple-could-discontinue-vision-pro-headset
+- news | Mashable | 2026-12-16 | 60+ holiday gifts for Dad he wont have to pretend to like | https://mashable.com/gifts/best-gifts-for-dad
+- news | Mashable | 2026-12-16 | Best gift ideas for the woman in your life that are more than just another bathrobe | https://mashable.com/gifts/best-gifts-for-her
+- news | Polygon | 2026-12-16 | All fish locations in Hollow Knight Silksong | https://www.polygon.com/hollow-knight-silksong-fishing-locations-spots-species/
+- news | Polygon | 2026-12-16 | Dev Apologizes For Every Game It Ever Made, Says Next Shooter Will Be Free | https://www.polygon.com/splitgate-2-arena-reloaded-halo-with-portals-steam-shooter-1047/
+- news | Polygon | 2026-12-16 | How to use the Golden Emblem in Path of Exile 2 | https://www.polygon.com/path-of-exile-poe-2-golden-emblem-oathwatch-royal-colossush-act-3/
+- news | Polygon | 2026-12-16 | GOTY 2027 Is Already Looking Seriously Competitive | https://www.polygon.com/goty-2027-game-awards-preview/
+- news | Polygon | 2026-12-16 | The truth behind The Odyssey's stunts | https://www.polygon.com/video/the-truth-behind-the-odyssey-s-stunts/
+- news | Polygon | 2026-12-16 | 10 'Calvin and Hobbes' Snowman Comics That Turn a Snow Day Into a Horror Movie | https://www.polygon.com/calvin-and-hobbes-best-winter-snowman-comics/
+- news | Polygon | 2026-12-16 | How to complete 'Bubbling Respite' in Path of Exile 2 | https://www.polygon.com/path-of-exile-2-poe-bubbling-respite-cauldron-keeper-act-3/
+- news | Polygon | 2026-12-16 | Dropout Quietly Cancels One of Its Longest-running Shows | https://www.polygon.com/dropout-cancels-um-actually-nerdy-trivia-show/
+- news | Polygon | 2026-12-16 | Does 'Avengers: Doomsday' Have a Post-Credits Scene? Here’s Your Spoiler Free Answer | https://www.polygon.com/does-avengers-doomsday-have-a-post-credits-scene-no-spoilers/
+- news | Polygon | 2026-12-16 | Exclusive: Critical Role Campaign 4 Reveals Unseen Concept Art | https://www.polygon.com/critical-role-campaign-4-exclusive-concept-art-spoilers/
+- news | Rolling Stone | 2026-12-16 | 17 Biggest Internet Moments of 2026 | https://www.rollingstone.com/culture/culture-lists/biggest-internet-moments-2026-1235672452/
+- news | Rolling Stone | 2026-12-16 | The Rock & Roll Reincarnation of Nine Perfect Lives | https://www.rollingstone.com/music/music-features/nine-perfect-lives-new-music-interview-1235672598/
+- news | Rolling Stone | 2026-12-16 | Huang Was Having Sex With More Foreign Nationals Than We Realized | https://www.rollingstone.com/politics/politics-news/jensen-huang-affairs-revealed-howard-lutnick-testimony-1235677181/
+- news | Rolling Stone | 2026-12-16 | Former ‘H3 Podcast’ Intern Says Ethan Klein Offered Her $350,000 to Stay Quiet About Affair | https://www.rollingstone.com/culture/culture-news/h3-podcast-ethan-klein-affair-intern-details-1235677107/
+- news | Rolling Stone | 2026-12-16 | Here’s How to Get More From Xfinity Internet With Xfinity Mobile | https://www.rollingstone.com/product-recommendations/tech/xfinity-mobile-review-perks-offers-free-phone-1235676393/
+- news | Rolling Stone | 2026-12-16 | Joan Baez Says Trump Administration Is ‘Way More Ferocious’ Than Anything She’s Seen Before | https://www.rollingstone.com/music/music-news/joan-baez-fighting-trump-activism-lessons-1235677218/
+- news | Rolling Stone | 2026-12-16 | Nashville Artists Urge Governor to Commute Death Sentences After Botched Execution Attempts | https://www.rollingstone.com/music/music-country/sheryl-crow-jason-isbell-governor-commute-death-sentences-1235677175/
+- news | Rolling Stone | 2026-12-16 | 9 Red Light Therapy Devices (and Why They Work), According to Licensed Professionals | https://www.rollingstone.com/product-recommendations/electronics/best-red-light-therapy-devices-1313419/
+- news | Rolling Stone | 2026-12-16 | We Received Hundreds of Gift Guide Submissions This Year — These Are the 40+ We’re Recommending | https://www.rollingstone.com/product-recommendations/gift-guide/best-christmas-gifts-presents-ideas-2026-1235658578/
+- news | Rolling Stone | 2026-12-16 | Is Standing on the Corner the Best Band in New York? | https://www.rollingstone.com/music/music-features/standing-on-the-corner-gio-escobar-interview-1235676902/

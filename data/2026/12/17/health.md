@@ -1,0 +1,51 @@
+# health — 2026-12-17 (Tokyo) — 48 items
+# kind | source | published | title | link
+
+- news | Medical Xpress | 2026-12-16 | Respiratory diseases are leading immediate cause of death in people with progressive neurodegenerative disorders | https://medicalxpress.com/news/2026-12-respiratory-diseases-death-people-neurodegenerative.html
+- news | Medical Xpress | 2026-12-16 | How immune cells safeguard the quality of their antibodies | https://medicalxpress.com/news/2026-12-immune-cells-safeguard-quality-antibodies.html
+- news | Medical Xpress | 2026-12-16 | Listening for diseases with the HEAL system | https://medicalxpress.com/news/2026-12-diseases.html
+- news | Medical Xpress | 2026-12-16 | Scientists design 'degrader' to overcome immune suppression in treatment-resistant tumors | https://medicalxpress.com/news/2026-12-scientists-degrader-immune-suppression-treatment.html
+- news | Medical Xpress | 2026-12-16 | A century of Swedish caries data offers new insights for dental care | https://medicalxpress.com/news/2026-12-century-swedish-caries-insights-dental.html
+- news | Medical Xpress | 2026-12-16 | Cancer cells steal mitochondrial DNA to grow faster and become more aggressive, study finds | https://medicalxpress.com/news/2026-12-cancer-cells-mitochondrial-dna-faster.html
+- news | Medical Xpress | 2026-12-16 | UN health agency certifies Bhutan malaria-free | https://medicalxpress.com/news/2026-12-bhutan-certified-malaria-free.html
+- news | Medical Xpress | 2026-12-16 | T cells kill tumor cells via a previously unknown lipid-mediated pathway | https://medicalxpress.com/news/2026-12-cells-tumor-previously-unknown-lipid.html
+- news | Medical Xpress | 2026-12-16 | The brain wave that characterizes our shifts in mental states | https://medicalxpress.com/news/2026-12-brain-characterizes-shifts-mental-states.html
+- news | Medical Xpress | 2026-12-16 | Delayed diagnosis and undervaccination can fuel U.S. outbreaks after measles arrives from abroad | https://medicalxpress.com/news/2026-12-delayed-diagnosis-undervaccination-fuel-outbreaks.html
+- news | Medical Xpress | 2026-12-16 | Practice reshapes the brain's insulation, not just connections | https://medicalxpress.com/news/2026-12-reshapes-brain-insulation.html
+- news | Medical Xpress | 2026-12-16 | Adults who retrospectively describe being bullied as teens report more mental distress, Australian survey suggests | https://medicalxpress.com/news/2026-12-adults-retrospectively-bullied-teens-mental.html
+- news | Medical Xpress | 2026-12-16 | Children's mental health needs recently rose, U.S. parents say, but so did barriers to care | https://medicalxpress.com/news/2026-12-children-mental-health-rose-parents.html
+- news | Medical Xpress | 2026-12-16 | A finger prick and a smartphone could help track heart failure at home | https://medicalxpress.com/news/2026-12-finger-smartphone-track-heart-failure.html
+- news | Medical Xpress | 2026-12-16 | Association between socioeconomic status and dysphagia among Japanese adults | https://medicalxpress.com/news/2026-12-association-socioeconomic-status-dysphagia-japanese.html
+- news | Medical Xpress | 2026-12-16 | Integrated patient referral systems can shape who receives care | https://medicalxpress.com/news/2026-12-patient-referral.html
+- news | Medical Xpress | 2026-12-16 | New pill fights osteoarthritis in mice by restoring key cellular cleanup process | https://medicalxpress.com/news/2026-12-pill-osteoarthritis-mice-key-cellular.html
+- news | Medical Xpress | 2026-12-16 | Restoring an autism risk gene in adulthood reverses social deficits in mice | https://medicalxpress.com/news/2026-12-autism-gene-adulthood-reverses-social.html
+- news | Medical Xpress | 2026-12-16 | General practices not receiving enough formal support to help them decarbonize, research finds | https://medicalxpress.com/news/2026-12-general-formal-decarbonize.html
+- news | Medical Xpress | 2026-12-16 | A nasal peptide may restore some neurological functions in Sanfilippo syndrome | https://medicalxpress.com/news/2026-12-nasal-peptide-neurological-functions-sanfilippo.html
+- news | Medical Xpress | 2026-12-16 | Delirium is more common than many people realize, study shows | https://medicalxpress.com/news/2026-12-delirium-common-people.html
+- news | Medical Xpress | 2026-12-16 | Alternating cancer-killing viruses may help later doses get past antibodies and reach tumors | https://medicalxpress.com/news/2026-12-alternating-cancer-viruses-doses-antibodies.html
+- news | Medical Xpress | 2026-12-16 | Researchers work with families to develop technology supporting independent living | https://medicalxpress.com/news/2026-12-families-technology-independent.html
+- news | Medical Xpress | 2026-12-16 | Age-related changes in blood cells may help aggressive thyroid cancer resist treatment | https://medicalxpress.com/news/2026-12-age-blood-cells-aggressive-thyroid.html
+- news | Medical Xpress | 2026-12-16 | Stroke after lymphoma diagnosis associated with higher risk of early death | https://medicalxpress.com/news/2026-12-lymphoma-diagnosis-higher-early-death.html
+- news | Medical Xpress | 2026-12-16 | Study finds growing burden of multiple sclerosis across the United States | https://medicalxpress.com/news/2026-12-burden-multiple-sclerosis-states.html
+- news | Medical Xpress | 2026-12-16 | How neurons cope with an energy shortfall in hereditary Parkinson's disease | https://medicalxpress.com/news/2026-12-neurons-cope-energy-shortfall-hereditary.html
+- news | Medical Xpress | 2026-12-16 | Q&A: How family support shapes mental health for cancer survivors turned caregivers | https://medicalxpress.com/news/2026-12-qa-family-mental-health-cancer.html
+- news | Medical Xpress | 2026-12-16 | How mTOR signaling helps regulate the size of the developing cerebral cortex | https://medicalxpress.com/news/2026-12-mtor-size-cerebral-cortex.html
+- news | Medical Xpress | 2026-12-16 | Christmas babies: Sleep science around birth explored through a Nativity lens | https://medicalxpress.com/news/2026-12-christmas-babies-science-birth-explored.html
+- news | STAT News | 2026-12-16 | Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it | https://www.statnews.com/2026/12/16/pennsylvania-measles-outbreak-vaccination-public-health-trust-debra-bogen/?utm_campaign=rss
+- news | STAT News | 2026-12-16 | Opinion: What my OCD taught me about doctoring in the age of AI | https://www.statnews.com/2026/12/16/ai-ocd-doctor-openevidence-judgment-reassurance-seeking/?utm_campaign=rss
+- news | STAT News | 2026-12-16 | STAT+: Researchers lay bare AI’s limitations in biology at an international machine learning conference | https://www.statnews.com/2026/12/16/ai-biology-scientists-find-limits-in-biological-research/?utm_campaign=rss
+- news | STAT News | 2026-12-16 | STAT+: How Epic is helping draft legislation in its home state to oversee health AI pilots | https://www.statnews.com/2026/12/16/epic-systems-lobbying-wisconsin-health-ai-sandbox/?utm_campaign=rss
+- news | STAT News | 2026-12-16 | STAT+: Best Biopharma CEO of 2026? It’s no contest | https://www.statnews.com/2026/12/16/best-biopharma-ceo-of-2026-its-no-contest/?utm_campaign=rss
+- news | STAT News | 2026-12-16 | STAT+: GSK, hungry for data to fuel AI models of the immune system, strikes deal with Onyx Bio | https://www.statnews.com/2026/12/16/gsk-onyx-bio-ai-immune-data-deal/?utm_campaign=rss
+- news | STAT News | 2026-12-16 | Senate hearing puts pressure on whole-leaf kratom | https://www.statnews.com/2026/12/16/health-news-senate-hearing-puts-pressure-on-whole-leaf-kratom/?utm_campaign=rss
+- news | STAT News | 2026-12-16 | STAT+: Democrats press legislation to bolster domestic pharmaceutical production | https://www.statnews.com/pharmalot/2026/12/16/democrats-press-legislation-bolster-domestic-pharma-production/?utm_campaign=rss
+- news | STAT News | 2026-12-16 | STAT+: Pharmalittle: We’re reading about a GSK data licensing deal, the FDA user fee system, and more | https://www.statnews.com/pharmalot/2026/12/16/gsk-data-licensing-deal-fda-user-fee-system/?utm_campaign=rss
+- news | STAT News | 2026-12-16 | STAT+: Medicare’s obesity drug pilot is taking off, but unequally | https://www.statnews.com/2026/12/16/biotech-news-medicare-obesity-drug-program-takes-off-but-unequally/?utm_campaign=rss
+- news | STAT News | 2026-12-16 | STAT+: Lawmakers introduce legislation to block prediction market bets on clinical trials, FDA drug approvals | https://www.statnews.com/pharmalot/2026/12/16/lawmakers-introduce-bill-aimed-at-blocking-betting-on-clinical-trials-fda-approvals/?utm_campaign=rss
+- news | STAT News | 2026-12-16 | STAT+: CDC circulates draft plan to halt measles outbreaks and regain elimination status | https://www.statnews.com/2026/12/16/us-measles-elimination-status-cdc-unveils-action-plan/?utm_campaign=rss
+- news | STAT News | 2026-12-16 | STAT+: Were your 2026 health AI predictions right? | https://www.statnews.com/2026/12/16/were-your-2026-health-ai-predictions-right-ai-prognosis/?utm_campaign=rss
+- news | STAT News | 2026-12-16 | After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos | https://www.statnews.com/2026/12/16/medical-journal-pulls-proposal-rename-heds-as-hsd/?utm_campaign=rss
+- news | ScienceDaily top health | 2026-12-16 | The secret to a longer life may involve less protein, not fewer calories | https://www.sciencedaily.com/releases/2026/12/261214215244.htm
+- news | ScienceDaily top health | 2026-12-16 | COVID-19 vaccines generated a stunning $809 in value for every dollar spent | https://www.sciencedaily.com/releases/2026/12/261213035437.htm
+- news | ScienceDaily top health | 2026-12-16 | Scientists make healthier bread using an ingredient we usually throw away | https://www.sciencedaily.com/releases/2026/12/261214013837.htm
+- preprint | medRxiv (all) | 2026-12-16 | NONLINEAR DYNAMICS OF HEART RATE VARIABILITY IN PATIENTS WITH PHARMACOLOGICALLY CONTROLLED HYPERTENSION | https://www.medrxiv.org/content/10.64898/2026.12.14.26370459v1?rss=1

@@ -1,4 +1,4 @@
-# markets — 2026-12-17 (Tokyo) — 48 items
+# markets — 2026-12-17 (Tokyo) — 67 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-16 | The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead | https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html
@@ -28,6 +28,16 @@
 - news | CNBC Top News | 2026-12-16 | Can the government, and billions of dollars, make flying safer and more efficient? | https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html
 - news | CNBC Top News | 2026-12-16 | Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology | https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html
 - news | CNBC Top News | 2026-12-16 | Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken | https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html
+- news | CNBC Top News | 2026-12-16 | UBS loves SpaceX and these other top picks for 2027 | https://www.cnbc.com/2026/12/16/ubs-top-stock-picks-2027-spacex-palantir.html
+- news | CNBC Top News | 2026-12-16 | Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom | https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html
+- news | CNBC Top News | 2026-12-16 | Why we don't agree with a Salesforce sell call — plus, can the market hang on here | https://www.cnbc.com/investingclub/2026/12/16/why-we-dont-agree-with-a-salesforce-sell-call-plus-can-the-market-hang-on-here.html
+- news | CNBC Top News | 2026-12-16 | Principal CEO: Signs ‘AI was involved’ in cyberattack | https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html
+- news | CNBC Top News | 2026-12-16 | Options Action: A massive trade just happened in Anthropic | https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html
+- news | CNBC Top News | 2026-12-16 | Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year | https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html
+- news | CNBC Top News | 2026-12-16 | Charles Schwab's thinkorswim trading platform experiencing outage | https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html
+- news | CNBC Top News | 2026-12-16 | Howard Lutnick will testify Thursday. He's already started answering questions | https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html
+- news | CNBC Top News | 2026-12-16 | Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000 | https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html
+- news | CNBC Top News | 2026-12-16 | Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement | https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html
 - news | MarketWatch Top Stories | 2026-12-16 | ‘We want to avoid costly mistakes’: My son will receive a $300,000 settlement. How does he protect it from the IRS? | https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-16 | Nvidia’s stock edges higher, but the company’s challenges are mounting | https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-16 | Software stocks could stage a comeback next year — and these 6 were just named top picks | https://www.marketwatch.com/story/software-stocks-could-stage-a-comeback-next-year-and-these-6-were-just-named-top-picks-6aa632b5?mod=mw_rss_topstories
@@ -36,6 +46,10 @@
 - news | MarketWatch Top Stories | 2026-12-16 | Don’t blame your doctor for being burned out and distracted. Take these steps instead to make sure you’re heard. | https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-16 | Bitcoin is trading 31% below its fair-value estimate. Why contrarian investors see a buying opportunity. | https://www.marketwatch.com/story/is-bitcoins-slump-an-ai-driven-existential-threat-or-just-normal-market-noise-8b9781cf?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-16 | Bond-market warnings about an economic slowdown are growing louder by the day | https://www.marketwatch.com/story/bond-market-warnings-about-an-economic-slowdown-are-growing-louder-by-the-day-ab5b6959?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-16 | Missed retirement withdrawals cost Americans over $1 billion a year. Here’s an easy fix. | https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-16 | These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says | https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-16 | I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel? | https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-16 | For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year | https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-16 | Stock Market Today: Stocks Rise in Midday Trading | https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-16 | Landlords Are Offering Deals to New Tenants. Their Neighbors May Soon Wise Up. | https://www.wsj.com/real-estate/landlords-are-offering-deals-to-new-tenants-their-neighbors-may-soon-wise-up-d58592b4?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-16 | Trillion Dollar Companies Will Be Mediocre Investments | https://www.wsj.com/finance/stocks/trillion-dollar-companies-will-be-mediocre-investments-a6925abd?mod=rss_markets_main
@@ -49,3 +63,8 @@
 - news | WSJ Markets | 2026-12-16 | The Dollar Is On an AI-Fueled Bull Run | https://www.wsj.com/finance/currencies/the-dollar-is-on-an-ai-fueled-bull-run-7cfe7f5b?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-16 | Tech, Media & Telecom Roundup: Market Talk | https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-4bb45ab0?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-16 | A $10 Billion Bet on the Shale Boom’s Plumbing Is Paying Off Big Time | https://www.wsj.com/business/energy-oil/a-10-billion-bet-on-the-shale-booms-plumbing-is-paying-off-big-time-4e31f531?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-16 | Uber Is Planning to Launch a Credit Card for Loyal Members Again | https://www.wsj.com/business/uber-is-planning-to-launch-a-credit-card-for-loyal-members-again-2b0dc7cd?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-16 | Opinion | Lowering the Fiduciary Bar | https://www.wsj.com/opinion/lowering-the-fiduciary-bar-b10caa0e?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-16 | Tech Stocks Bounce Back | https://www.wsj.com/finance/currencies/tech-stocks-bounce-back-b99008c0?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-16 | U.S. Stocks Rise After Tech Deals Ease AI Fears | https://www.wsj.com/finance/stocks/u-s-stocks-rise-after-tech-deals-ease-ai-fears-4cc5aee2?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-16 | Trump Officials Signal End to Debanking Probes Into JPMorgan, Other Big Banks | https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d?mod=rss_markets_main

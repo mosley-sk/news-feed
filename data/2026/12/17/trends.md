@@ -1,0 +1,139 @@
+# trends — 2026-12-17 (Tokyo) — 136 items
+# kind | source | published | title | link
+
+- news | Boing Boing | 2026-12-16 | Visitors fume at shabby reality of "Elf Kingdom" in Britain's latest AI fakery backlash | https://boingboing.net/2026/12/16/visitors-fume-at-shabby-reality-of-elf-kingdom-in-britains-latest-ai-fakery-backlash.html
+- news | Boing Boing | 2026-12-16 | Apple delays creepy Apple Watch spying features | https://boingboing.net/2026/12/16/apple-delays-creepy-apple-watch-spying-features.html
+- news | Boing Boing | 2026-12-16 | Gary Gulman's new comedy special: Grandiloquent | https://boingboing.net/2026/12/16/gary-gulmans-new-comedy-special-grandiloquent.html
+- news | Boing Boing | 2026-12-16 | What if the Lord of War 2 AI slop poster was designed to get you mad? | https://boingboing.net/2026/12/16/what-if-the-lord-of-war-2-ai-slop-poster-was-designed-to-get-you-mad.html
+- news | Boing Boing | 2026-12-16 | Tom the Dancing Bug: ICE on Counter-Earth! | https://boingboing.net/2026/12/16/tom-the-dancing-bug-ice-on-counter-earth.html
+- news | Boing Boing | 2026-12-16 | Who was willing to endorse children's tears as a wellness product? | https://boingboing.net/2026/12/16/who-was-willing-to-endorse-childrens-tears-as-a-wellness-product.html
+- news | Boing Boing | 2026-12-16 | Edit your videos with this pro-approved tool for 58% off | https://boingboing.net/2026/12/16/edit-your-videos-with-this-pro-approved-tool-for-58-off.html
+- news | Boing Boing | 2026-12-16 | Auckland mayor apologizes by email after allegedly threatening to kill journalist | https://boingboing.net/2026/12/16/auckland-mayor-apologizes-by-email-after-allegedly-threatening-to-kill-journalist.html
+- news | Boing Boing | 2026-12-16 | Kodak bets on microfilm to return to relevance in a digital age | https://boingboing.net/2026/12/16/kodak-microfilm-return.html
+- news | Boing Boing | 2026-12-16 | Google proudly announces a cybersecurity AI so dangerous you can't use it | https://boingboing.net/2026/12/16/google-gemini-titanium-not-for-release.html
+- news | Boing Boing | 2026-12-16 | Trump Media is down 77% this year. The new business plan is nuclear fusion | https://boingboing.net/2026/12/16/trump-media-tae-fusion-merger.html
+- news | Boing Boing | 2026-12-16 | Futureport '82: GTA for people who just want the chill vibes of 1980s EPCOT | https://boingboing.net/2026/12/16/futureport-82-gta-for-people-who-just-want-the-chill-vibes-of-1980s-epcot.html
+- news | Creative Boom | 2026-12-16 | Spark 2027: learn from the people behind Eurovision, Twitch and Red Bull Symphonic in Barcelona | https://www.creativeboom.com/news/spark-2027-learn-from-the-creatives-behind-eurovision-twitch-and-red-bull-symphonic-in-barcelona/
+- news | Creative Boom | 2026-12-16 | Adobe gives creative pros an ‘off switch’ for generative AI | https://www.creativeboom.com/news/adobe-gives-creative-pros-an-off-switch-for-generative-ai/
+- news | Creative Boom | 2026-12-16 | Say hello to the founding partners backing independent journalism | https://www.creativeboom.com/news/founding-partners-launch/
+- news | GIGAZINE | 2026-12-16 | iPhoneやiPadのアプリが他のアプリのデータを読み書き・改変できるiOSのゼロデイ脆弱性「hotd0g」が公開される | https://gigazine.net/news/20261216-hotd0g-ios/
+- news | GIGAZINE | 2026-12-16 | OpenAIがAI規制のための新しい連邦機関の設立を議会や政府に提案 | https://gigazine.net/news/20261216-openai-try-to-shape-ai-regulation-agencies/
+- news | GIGAZINE | 2026-12-16 | OpenAIが「AIのもとで人間が主体的に意思決定し続けるために進歩の遅れも受け入れるべき」と提言 | https://gigazine.net/news/20261216-openai-preserving-human-understanding/
+- news | GIGAZINE | 2026-12-16 | 2026年12月16日のヘッドラインニュース | https://gigazine.net/news/20261216-headline/
+- news | GIGAZINE | 2026-12-16 | 自分の自動車を自動運転に変える「openpilot」がついにバージョン「1.0」へ到達、200万件の運転を観察し学習 | https://gigazine.net/news/20261216-openpilot-1-0/
+- news | GIGAZINE | 2026-12-16 | 海賊版マンガサイトのドメインを日本の著作権団体が取得して合法なサイトに誘導するページに変更 | https://gigazine.net/news/20261216-coda-pirates-domains/
+- news | GIGAZINE | 2026-12-16 | 「AI企業に社員と同等の権限を持った独立監査者を設置する仕組み」を作るべくAnthropicが7個のポリシーを提言 | https://gigazine.net/news/20261216-anthropic-policy-principles/
+- news | GIGAZINE | 2026-12-16 | AIエージェントを認定オンライン大学に入学させユーザーは何も学ばないまま準学士号の取得に成功 | https://gigazine.net/news/20261216-ai-agent-graduated-college/
+- news | GIGAZINE | 2026-12-16 | メモリ不足のせいで既製品からリサイクルした「再生メモリ」搭載スマホの世界出荷台数が2026年の約2000万台から2027年には5000万台以上に増加する見通し | https://gigazine.net/news/20261216-refurbished-memory-2027/
+- news | GIGAZINE | 2026-12-16 | 国際的な犯罪組織はAIや仮想通貨マイニングに使われるハードウェアを盗むため輸送中のトラックを狙っている | https://gigazine.net/news/20261216-cargo-theft-surges-ai-chips-crypto/
+- news | GIGAZINE | 2026-12-16 | AIの成果物を公開・バージョン管理できるセルフホスト型プラットフォーム「Open Artifacts」、Cloudflare Workers上で複数人での共有も可能 | https://gigazine.net/news/20261216-open-artifacts/
+- news | GIGAZINE | 2026-12-16 | NVIDIAのGeForceとAMDのRadeonの間でVRAMの直接共有ができる「VRAMShare」 | https://gigazine.net/news/20261217-vramshare/
+- news | Garbage Day | 2026-12-16 | OpenAI wants to move your mouse for you | https://www.garbageday.email/p/open-ai-wants-to-move-your-mouse-for-you
+- news | Google Trends Japan | 2026-12-16 | svリーグ | https://trends.google.com/trends/explore?geo=JP&q=sv%E3%83%AA%E3%83%BC%E3%82%B0&date=2026-12-17+2026-12-17
+- news | Google Trends Japan | 2026-12-16 | 私的訓練 | https://trends.google.com/trends/explore?geo=JP&q=%E7%A7%81%E7%9A%84%E8%A8%93%E7%B7%B4&date=2026-12-17+2026-12-17
+- news | Google Trends Japan | 2026-12-16 | thời tiết | https://trends.google.com/trends/explore?geo=JP&q=th%E1%BB%9Di+ti%E1%BA%BFt&date=2026-12-17+2026-12-17
+- news | Google Trends Japan | 2026-12-16 | palace vs sunderland | https://trends.google.com/trends/explore?geo=JP&q=palace+vs+sunderland&date=2026-12-17+2026-12-17
+- news | Google Trends Japan | 2026-12-16 | copa del rey | https://trends.google.com/trends/explore?geo=JP&q=copa+del+rey&date=2026-12-17+2026-12-17
+- news | Google Trends Japan | 2026-12-16 | ホンダ ステップワゴン | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%9B%E3%83%B3%E3%83%80+%E3%82%B9%E3%83%86%E3%83%83%E3%83%97%E3%83%AF%E3%82%B4%E3%83%B3&date=2026-12-17+2026-12-17
+- news | Google Trends Japan | 2026-12-16 | リアルタイム | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%AA%E3%82%A2%E3%83%AB%E3%82%BF%E3%82%A4%E3%83%A0&date=2026-12-17+2026-12-17
+- news | Google Trends Japan | 2026-12-16 | 仙台天気 | https://trends.google.com/trends/explore?geo=JP&q=%E4%BB%99%E5%8F%B0%E5%A4%A9%E6%B0%97&date=2026-12-17+2026-12-17
+- news | Google Trends Japan | 2026-12-16 | 横浜denaベイスターズ | https://trends.google.com/trends/explore?geo=JP&q=%E6%A8%AA%E6%B5%9Cdena%E3%83%99%E3%82%A4%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA&date=2026-12-17+2026-12-17
+- news | Google Trends Japan | 2026-12-16 | 浜松天気 | https://trends.google.com/trends/explore?geo=JP&q=%E6%B5%9C%E6%9D%BE%E5%A4%A9%E6%B0%97&date=2026-12-17+2026-12-17
+- news | Google Trends US | 2026-12-16 | white christmas snow forecast map | https://trends.google.com/trends/explore?geo=US&q=white+christmas+snow+forecast+map&date=2026-12-17+2026-12-17
+- news | Google Trends US | 2026-12-16 | charlie woods | https://trends.google.com/trends/explore?geo=US&q=charlie+woods&date=2026-12-17+2026-12-17
+- news | Google Trends US | 2026-12-16 | henry cuellar house ethics | https://trends.google.com/trends/explore?geo=US&q=henry+cuellar+house+ethics&date=2026-12-17+2026-12-17
+- news | Google Trends US | 2026-12-16 | missouri valley conference | https://trends.google.com/trends/explore?geo=US&q=missouri+valley+conference&date=2026-12-17+2026-12-17
+- news | Google Trends US | 2026-12-16 | erin andrews | https://trends.google.com/trends/explore?geo=US&q=erin+andrews&date=2026-12-17+2026-12-17
+- news | Google Trends US | 2026-12-16 | beyonce | https://trends.google.com/trends/explore?geo=US&q=beyonce&date=2026-12-17+2026-12-17
+- news | Google Trends US | 2026-12-16 | michael fassbender | https://trends.google.com/trends/explore?geo=US&q=michael+fassbender&date=2026-12-17+2026-12-17
+- news | Google Trends US | 2026-12-16 | landman season 3 | https://trends.google.com/trends/explore?geo=US&q=landman+season+3&date=2026-12-17+2026-12-17
+- news | Google Trends US | 2026-12-16 | robert downey jr indio appearance | https://trends.google.com/trends/explore?geo=US&q=robert+downey+jr+indio+appearance&date=2026-12-17+2026-12-17
+- news | Google Trends US | 2026-12-16 | michael jackson estate response paris | https://trends.google.com/trends/explore?geo=US&q=michael+jackson+estate+response+paris&date=2026-12-17+2026-12-17
+- news | Hypebeast | 2026-12-16 | The Air Jordan 1 Retro High OG "Antique Silver" Sends the Year Out on a Metallic High | https://hypebeast.com/2026/12/air-jordan-1-retro-high-og-antique-silver-ix6373-005-release-info
+- news | Hypebeast | 2026-12-16 | 8BitDo and Hartmut Esslinger Unveil the Riviera Keyboard and Mouse Set Inspired by 1950s Buicks | https://hypebeast.com/2026/12/8bitdo-and-hartmut-esslinger-unveil-riviera-set
+- news | Hypebeast | 2026-12-16 | The Fugazi x New Balance Tokyo Design Studio Niobium C_1 Is Three Shoes in One | https://hypebeast.com/2026/12/fugazi-new-balance-tokyo-design-studio-niobium-c1-msnb18gx-release-info
+- news | Hypebeast | 2026-12-16 | Nike Readies the Air Max 95 Big Bubble "Black/Volt" for Spring 2027 | https://hypebeast.com/2026/12/nike-air-max-95-big-bubble-black-volt-ja7439-001-official-look-release-info
+- news | Hypebeast | 2026-12-16 | This Nintendo Switch 2 Carrying Case Doubles as an Adjustable Tabletop Stand | https://hypebeast.com/2026/12/lepic-gaming-debuts-switch-2-pita-standing-pouch
+- news | Hypebeast | 2026-12-16 | Someone Got a PS2 Running Inside 'Grand Theft Auto VI,' and It Plays 'Vice City Stories' | https://hypebeast.com/2026/12/gta-vi-modder-runs-ps2-emulator-on-in-game-console
+- news | Hypebeast | 2026-12-16 | Nike Teams Up With Masiwei and AFGK for an Exclusive Air Force 1 Collaboration | https://hypebeast.com/2026/12/nike-afgk-air-force-1-release-info
+- news | Hypebeast | 2026-12-16 | Apple Home Collection Officially Launches December 16 | https://hypebeast.com/2026/12/apple-unveils-the-new-apple-home-collection
+- news | Hypebeast | 2026-12-16 | Westside Gunn Teases the Saucony Paramount Max "Heels" Collaboration | https://hypebeast.com/2026/12/westside-gunn-teases-saucony-paramount-max-heels-collaboration
+- news | Hypebeast | 2026-12-16 | Kyle Wilson and Nike SB Team up on the Air Max 95 | https://hypebeast.com/2026/10/kyle-wilson-nike-sb-air-max-95-hf7545-003-first-look-release-info
+- news | Hypebeast | 2026-12-16 | Kiko Kostadinov and Oakley Debut the Collaborative "Terraforma" Eyewear | https://hypebeast.com/2026/12/kiko-kostadinov-oakley-debut-collaborative-terraforma-eyewear-ss27-capsule-release-info
+- news | Hypebeast | 2026-12-16 | James Harden's 11th Signature Shoe Gets a Lunar New Year Makeover | https://hypebeast.com/2026/12/adidas-harden-vol-11-year-of-the-goat-lb3188-jade-black-red-release-info
+- news | Hypebeast | 2026-12-16 | Bentley Brings Concert-Hall Acoustics and Champagne Gold Trim to the Flying Spur | https://hypebeast.com/2026/12/bentley-flying-spur-virtuoso-by-mulliner-release-info
+- news | Hypebeast | 2026-12-16 | Mercedes-AMG Proves Electric SUVs Can Still Have a Pulse With the GLC 53 | https://hypebeast.com/2026/12/mercedes-amg-glc-53-4matic-electric-suv-release-info
+- news | Hypebeast | 2026-12-16 | Hot Wheels’s New Silver Series Lineup Is Worth Every Gold Ring | https://hypebeast.com/2026/12/hot-wheels-silver-series-sonic-the-hedgehog-release-info
+- news | Hypebeast | 2026-12-16 | Hublot's Big Bang Winter Returns in Two Limited Editions | https://hypebeast.com/2026/12/hublot-big-bang-original-winter-ceramic-sapphire-431-hxj-4290-vr-big-bang-winter-ceramic-sapphire-485-hxj-4290-vr-limited-editions-release-info
+- news | Hypebeast | 2026-12-16 | 8 Drops You Don't Want to Miss This Week | https://hypebeast.com/2026/12/best-drops-december-week-3-palace-skateboards-kith-columbia
+- news | Hypebeast | 2026-12-16 | Mysterious New York Posters Spark Rumors of a Supreme and Gucci Collaboration | https://hypebeast.com/2026/12/mysterious-new-york-posters-spark-rumors-of-supreme-gucci-collaboration
+- news | Know Your Meme — editorials | 2026-12-16 | KYM Review: The Wildest Stories Of 2026 | https://knowyourmeme.com/editorials/meme-review/kym-review-the-wildest-stories-of-2026
+- news | Know Your Meme — entries | 2026-11-17 | Navibug "My Friend Confessed" Controversy | https://knowyourmeme.com/memes/navibug-my-friend-confessed-controversy
+- news | Kotaku | 2026-12-16 | 007 First Light Is Now Free For Amazon Prime Users, If You Can Remember Luna Exists | https://kotaku.com/007-first-light-james-bond-now-free-for-amazon-prime-users-luna-2001009863
+- news | Kotaku | 2026-12-16 | Nvidia Stock Plummets Even Further After Reports Jensen Huang Had Yet More Affairs | https://kotaku.com/nvidia-stock-plummets-18-month-low-jensen-huang-more-affairs-2001009864
+- news | Kotaku | 2026-12-16 | These Avengers: Doomsday Reviews Are Brutal, And I Can’t Wait To See This Mess For Myself | https://kotaku.com/these-avengers-doomsday-reviews-are-brutal-and-i-cant-wait-to-see-this-mess-for-myself-2001009901
+- news | Kotaku | 2026-12-16 | EA Will Merge With Saudi Arabia’s PIF-Backed Savvy Games Group To Form Savvy Entertainment | https://kotaku.com/ea-will-merge-with-saudi-arabias-pif-backed-savvy-games-group-to-form-savvy-entertainment-2001009907
+- news | Kotaku | 2026-12-16 | The Best Shooters Of 2026 | https://kotaku.com/the-best-shooters-of-2026-2001009447
+- news | Kotaku | 2026-12-16 | Report: Geoff Keighley Asked Saber To Pay To Keep The KOTOR Remake In The Game Awards After Leak | https://kotaku.com/star-wars-knights-of-the-old-republic-remake-game-awards-saber-geoff-keighley-2001009926
+- news | Kotaku | 2026-12-16 | MCU Gamblers Are Crashing Out As Avengers: Doomsday Betting Market Collapses: ‘These Odds Are Insane’ | https://kotaku.com/mcu-gamblers-are-crashing-out-as-avengers-doomsday-betting-market-collapses-these-odds-are-insane-2001009894
+- news | Kotaku | 2026-12-16 | Thief: The Dark Project Remastered Is Close To Perfect | https://kotaku.com/thief-the-dark-project-remastered-looking-glass-nightdive-studios-2001009885
+- news | Kotaku | 2026-12-16 | 24 Advanced GTA 6 Tips You Probably Didn’t Know About | https://kotaku.com/24-advanced-gta-6-tips-you-probably-didnt-know-about-2001009942
+- news | Kotaku | 2026-12-16 | The State Of PlayStation 5 In 2026 | https://kotaku.com/playstation-5-plus-2026-games-physical-discs-wolverine-2001009956
+- news | Kotaku | 2026-12-16 | One Video Game Console Actually Got A Price Cut In 2026 | https://kotaku.com/one-video-game-console-actually-got-a-price-cut-in-2026-2001009961
+- news | Kotaku | 2026-12-16 | Sorry, Avengers: Doomsday Made Storied Actor Sir Ian McKellen Say What Now? | https://kotaku.com/avengers-doomsday-ian-mckellen-magneto-douchebag-line-2001009982
+- news | Kotaku | 2026-12-16 | Riku Was Always The Best Part Of Kingdom Hearts 1 | https://kotaku.com/riku-was-always-the-best-part-of-kingdom-hearts-1-2001010000
+- news | Kotaku | 2026-12-16 | Marathon Is Getting A Free Starter Edition For Its One-Year Anniversary | https://kotaku.com/marathon-is-getting-a-free-starter-edition-for-its-one-year-anniversary-2001010008
+- news | Kotaku | 2026-12-16 | Google Says It Won’t Force Schools To Use AI That Can Spy On Kids After Agreeing To $1 Billion FTC Settlement | https://kotaku.com/google-says-it-wont-force-schools-to-use-ai-that-can-spy-on-kids-after-agreeing-to-1-billion-ftc-settlement-2001010014
+- news | Memebase | 2026-12-16 | 21 Funny Clothing Tags With Laundry Instructions That Went Off Script | https://cheezburger.com/47676421/21-funny-clothing-tags-with-laundry-instructions-that-went-off-script
+- news | Memebase | 2026-12-16 | ‘Dudes Be Like “I Want A Goth Girlfriend” And Dress Like This’: 20 Random Memes to Celebrate Life's Ridiculousness | https://cheezburger.com/47658501/dudes-be-like-i-want-a-goth-girlfriend-and-dress-like-this-20-random-memes-to-celebrate-lifes
+- news | Memebase | 2026-12-16 | 22 Midweek Work Memes for Employees Sneaking Christmas Shopping Between Meetings (December 16, 2026) | https://cheezburger.com/47690245/22-midweek-work-memes-for-employees-sneaking-christmas-shopping-between-meetings-december-16-2026
+- news | Memebase | 2026-12-16 | Christmas Family Memes for All People Hosting the Holidays This Year | https://cheezburger.com/47685637/christmas-family-memes-for-all-people-hosting-the-holidays-this-year
+- news | Memebase | 2026-12-16 | Husband demands ex-wife cook Christmas dinner for him and his new wife if they want the kids to attend, she refuses: 'My daughter said I was being petty' | https://cheezburger.com/47688965/husband-demands-ex-wife-cook-christmas-dinner-for-him-and-his-new-wife-if-they-want-the-kids-to
+- news | Memebase | 2026-12-16 | 20 Rainy Day Memes for This Unusually Damp December (December 16, 2026) | https://cheezburger.com/47689733/20-rainy-day-memes-for-this-unusually-damp-december-december-16-2026
+- news | Memebase | 2026-12-16 | A Stocking Full of Shopping Memes Before Santa Maxes Out His Credit Card | https://cheezburger.com/47681797/a-stocking-full-of-shopping-memes-before-santa-maxes-out-his-credit-card
+- news | Memebase | 2026-12-16 | 31 Affordable Memes to Add Into Your Weekly Budget (December 16, 2026) | https://cheezburger.com/47688453/31-affordable-memes-to-add-into-your-weekly-budget-december-16-2026
+- news | Memebase | 2026-12-16 | A Mouthful of Hilarious Cooking Memes for Amateur Chefs (December 16, 2026) | https://cheezburger.com/47696901/a-mouthful-of-hilarious-cooking-memes-for-amateur-chefs-december-16-2026
+- news | Real Sound | 2026-12-16 | yama、5thアルバム『CARPE DIEM』リリース Blu-rayには現ビジュアルラストツアーの模様を収録 | https://realsound.jp/2026/12/post-2616038.html
+- news | Real Sound | 2026-12-16 | YUTA、1st EP『DEFY』来春リリース ソニー・ミュージックレーベルズ移籍後第1弾作品に | https://realsound.jp/2026/12/post-2615700.html
+- news | Real Sound | 2026-12-16 | 水曜日のカンパネラ、ニューEP『CAMP GAME』リリース 11の国をまわるワールドツアー開催も | https://realsound.jp/2026/12/post-2616248.html
+- news | Real Sound | 2026-12-16 | THE BAWDIES、HOT DOG RECORDS設立2周年記念パーティ開催 謎のソウルバンド HOT DOG EXPRESSも出演 | https://realsound.jp/2026/12/post-2616277.html
+- news | Real Sound | 2026-12-16 | Girls Archives. 新曲がTVアニメ『スピリットサークル』OPテーマに メンバー5名の素顔公開も | https://realsound.jp/2026/12/post-2616291.html
+- news | Real Sound | 2026-12-16 | スキマスイッチ、競輪ブランド新CMに新曲「ハイスクリーマー」書き下ろし テーマは“人間全開。” | https://realsound.jp/2026/12/post-2615783.html
+- news | Real Sound | 2026-12-16 | レキシ、8thフルアルバム『レキハ』リリース 新アー写は“うっかり八兵衛”モチーフに | https://realsound.jp/2026/12/post-2615734.html
+- news | Real Sound | 2026-12-16 | Zilqy、全6公演の東名阪ツアー開催 ツーマン公演ではDEVILOOF、Sable Hills、KOIAIを迎える | https://realsound.jp/2026/12/post-2616322.html
+- news | Real Sound | 2026-12-16 | 4人組ロックバンド 零9世代、2ndデジタルシングル「Hi」リリース maxhardgloが手がけたMV公開も | https://realsound.jp/2026/12/post-2616307.html
+- news | Real Sound | 2026-12-16 | the bercedes menz 田中喉笛×沖井礼二：ベーシストとして与え合う影響 SMAPからEW&Fまで、“泣きのディスコ”の源流に迫る | https://realsound.jp/2026/12/post-2615810.html
+- news | Real Sound | 2026-12-16 | 熊木杏里、小田和正プロデュースによるニューシングル『YOU便』リリース 25周年記念ライブ開催も | https://realsound.jp/2026/12/post-2616339.html
+- news | Real Sound | 2026-12-16 | KTRによるライブイベント『GOAT』第6回をSpotify O-WESTで開催 aryy、FUJIBASE、SYAYOS出演 | https://realsound.jp/2026/12/post-2615768.html
+- news | Real Sound | 2026-12-16 | テレビ大陸音頭、半年ぶりの新曲「ギザギザの心」配信リリース 千代谷竜司によるジャケ写も公開 | https://realsound.jp/2026/12/post-2616075.html
+- news | Real Sound | 2026-12-17 | デビューシングル100万枚超の快挙、KEY TO LITのミリオン達成に見る凄み 国民的グループが例外なく持っていた“条件” | https://realsound.jp/2026/12/post-2616186.html
+- news | Real Sound | 2026-12-17 | B'zが実現してきた数々の“夢の共演” GLAY、Mr.Children、ONE OK ROCK…...対バンの歴史に見るリスペクトと挑戦の姿勢 | https://realsound.jp/2026/12/post-2615955.html
+- news | SoraNews24 | 2026-12-16 | We’re dreaming of a black Christmas, just like a Black Thunder Christmas Cake | https://soranews24.com/2026/12/16/were-dreaming-of-a-black-christmas-just-like-a-black-thunder-christmas-cake/
+- news | SoraNews24 | 2026-12-16 | Maboroshi-zaka: The “steepest slope in Tokyo” turns out to be a hidden gem for a different reason | https://soranews24.com/2026/12/17/maboroshi-zaka-the-steepest-slope-in-tokyo-turns-out-to-be-a-hidden-gem-for-a-different-reason/
+- news | SoraNews24 | 2026-12-16 | Japanese man earns Guinness record for releasing 250 AI-generated songs in a single day | https://soranews24.com/2026/12/17/japanese-man-earns-guinness-record-for-releasing-250-ai-generated-songs-in-a-single-day/
+- news | The Daily Dot | 2026-12-16 | Former Lawyer Turned TikToker Says She’s Nervous to Tell the Man She’s Dating About Her Account, After Making 5 Videos About Him | https://dailydot.com/former-lawyer-turned-tiktoker-says-shes-nervous-to-tell-the-man-shes-dating-about-her-account-after-making-5-videos-about-him/
+- news | The Daily Dot | 2026-12-16 | ‘It Was Gross’: Server Shares Uncomfortable Customer Encounter at Family-Friendly Restaurant, and Fellow Workers Have Plenty to Say | https://dailydot.com/it-was-gross-server-shares-uncomfortable-customer-encounter-at-family-friendly-restaurant-and-fellow-workers-have-plenty-to-say/
+- news | The Daily Dot | 2026-12-16 | Woman Says Rage Baiting Doesn’t Belong in a Relationship: ‘I Don’t Wanna Date Somebody Who I Need Thick Skin Around’ | https://dailydot.com/woman-says-rage-baiting-doesnt-belong-in-a-relationship-i-dont-wanna-date-somebody-who-i-need-thick-skin-around/
+- news | The Daily Dot | 2026-12-16 | ‘That’s Weird, Right?’: TikToker Shares Bizarre Message From Man After Bad Date, and Viewers Aren’t Buying His Explanation | https://dailydot.com/thats-weird-right-tiktoker-shares-bizarre-message-from-man-after-bad-date-and-viewers-arent-buying-his-explanation/
+- news | The Daily Dot | 2026-12-16 | Woman Blocks Best Friend of 30 Years After Her Partner Leaves Another Woman’s Baby With Her | https://dailydot.com/woman-blocks-best-friend-of-30-years-after-her-partner-leaves-another-womans-baby-with-her/
+- news | The Daily Dot | 2026-12-16 | Man Questions Having to Pay $25 Per Person for Christmas Dinner at His Father’s House | https://dailydot.com/man-questions-having-to-pay-25-per-person-for-christmas-dinner-at-his-fathers-house/
+- news | The Daily Dot | 2026-12-16 | Woman Said She Wasn’t Doing Christmas Gifts This Year, and Now Her Boyfriend Says She’s Selfish | https://dailydot.com/woman-said-she-wasnt-doing-christmas-gifts-this-year-and-now-her-boyfriend-says-shes-selfish/
+- news | The Daily Dot | 2026-12-16 | ‘People Like This Do Actually Exist’: Server Shares an Uncomfortable Restaurant Experience That Has Viewers Discussing Racism | https://dailydot.com/people-like-this-do-actually-exist-server-shares-an-uncomfortable-restaurant-experience-that-has-viewers-discussing-racism/
+- news | The Daily Dot | 2026-12-16 | Woman Says Moving In With Her Boyfriend of 5 Years Turned Her Into His Mom, and She’s Tired of Explaining How to Load the Dishwasher | https://dailydot.com/woman-says-boyfriend-of-5-years-treats-her-like-his-mother-after-they-move-in-together/
+- news | The Daily Dot | 2026-12-16 | ‘You Need to COMMUNICATE’: Redditor Sparks Debate After Sharing an Unusual Experience at Their Child’s Friend’s Birthday Party | https://dailydot.com/you-need-to-communicate-redditor-sparks-debate-after-sharing-an-unusual-experience-at-their-childs-friends-birthday-party/
+- news | Togetter | 2026-12-16 | 映画監督デビューを信じて4カ月間、本気で仕事に取り組んでいた男性に「ドッキリでした」…人の夢を弄ぶデンマークのリアル『トゥルーマン・ショー』が胸糞すぎる | https://togetter.com/li/2784760
+- news | Togetter | 2026-12-16 | 在宅中、Amazonから「ドア前」に米5kg、一升瓶、500mlペット24本置かれた人、配達員に連絡するも「戻れない」「警察呼べ」と返される→同じ被害にあった人、めちゃくちゃいる | https://togetter.com/li/2784810
+- news | Togetter | 2026-12-16 | 【注意喚起】小学生が突然けいれんを起こし救急搬送、直前に見ていたのは「ポリゴンショック」を彷彿とさせるショート動画だった…保護者は気をつけて | https://togetter.com/li/2784815
+- news | Togetter | 2026-12-16 | 業務メールがめちゃくちゃ堅苦しい人に「少し文章が硬いのでもう少し緩くていいですよ」と言ったら、文章は何も変えずフォントを明朝体からゴシック体にして送ってきた | https://togetter.com/li/2784830
+- news | Togetter | 2026-12-16 | 子どもに車の前に置き石のイタズラをされたが、防犯カメラにがっつり映っていたので警察・本人・親・教頭を集めて詰めた→何度も車を見送ってから犯行に及ぶ姿に衝撃走る | https://togetter.com/li/2784833
+- news | Togetter | 2026-12-16 | Uberでスシロー頼んだら、配達員の外国人のお兄ちゃんが『ｲﾊﾟｲ、ｲﾚﾄｲﾀﾖｰ👳‍♂️』って言ってくれて開けたらこれなんだけど、何？ | https://togetter.com/li/2784845
+- news | Togetter | 2026-12-16 | 丁寧に日記漫画を千枚以上描いてきた漫画家による「いっぱい描けば上手くなる」への個人的見解に絵師が共感…「習得済み技術の堅実化」と「新規要素の習得」の関係か | https://togetter.com/li/2784853
+- news | Togetter | 2026-12-16 | 子供の頃から水銀が憧れの物質だったので中学生の時に温度計や傾斜スイッチを割ってかき集めていた話…今は家に1900グラムの水銀があるが保存が面倒で処分も面倒 | https://togetter.com/li/2784857
+- news | Togetter | 2026-12-16 | 交通事故の加害者の親が人身事故扱いになるのが納得できないので訴えると言い出して困惑…100：0なのに何を訴えるつもりなのか | https://togetter.com/li/2784870
+- news | Togetter | 2026-12-16 | 「今は夢の中で知る由もなく……。」STARTO社が「コンプライアンス違反」を理由に元A.B.C-Zの河合郁人さんとの契約解除を発表し、様々な意見が集まる | https://togetter.com/li/2784871
+- news | オモコロ | 2026-12-16 | 【注意!!】この注意書き、なんの商品？ | https://omocoro.jp/video/601517/
+- news | オモコロ | 2026-12-16 | Steamウィンターセール2026開幕！Steamで最近やった「めちゃおもろゲーム」11選 | https://omocoro.jp/bros/kiji/600089/
+- news | オモコロ | 2026-12-16 | 【会員限定】ほかおにメンバー限定配信「今年のM-1を楽しく話す日」 | https://omocoro.jp/onigiri/kiji/601466/
+- news | オモコロ | 2026-12-16 | 【546】ARuFa・恐山の匿名ラジオ「実際マジで『狼男』になったらどうする！？マジで！」 | https://omocoro.jp/radio/602069/
+- news | ロケットニュース24 | 2026-12-16 | ゴディバ監修のビーフカレーがローソンから発売！ 約1000円出す価値があるのか食べてみた | https://rocketnews24.com/2026/12/16/2880928/
+- news | ロケットニュース24 | 2026-12-16 | 【4コマ】魔王軍はホワイト企業 2205話目「年末の城下町⑤」 | https://rocketnews24.com/2026/12/16/2880687/

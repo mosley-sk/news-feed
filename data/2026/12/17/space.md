@@ -1,0 +1,16 @@
+# space — 2026-12-17 (Tokyo) — 13 items
+# kind | source | published | title | link
+
+- news | Space.com | 2026-12-16 | NASA's Roman Space Telescope could solve a mystery that the JWST couldn't: the universe's mysterious Little Red Dots | https://www.space.com/astronomy/james-webb-space-telescope/nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst-couldnt-the-universes-mysterious-little-red-dots
+- news | Space.com | 2026-12-16 | Building blocks of life found in asteroid samples NASA returned to Earth: 'This may be the biggest discovery of the mission' | https://www.space.com/astronomy/asteroids/building-blocks-of-life-found-in-asteroid-samples-nasa-returned-to-earth-this-may-be-the-biggest-discovery-of-the-mission
+- news | Space.com | 2026-12-16 | Astronaut captures rare red sprite from ISS | Space photo of the day for Dec. 16, 2026 | https://www.space.com/stargazing/meteor-showers/astronaut-captures-rare-red-sprite-from-iss-space-photo-of-the-day-for-dec-16-2026
+- news | Space.com | 2026-12-16 | Astronomers discover 'chemically unique' star that could help hunt for the building blocks of life | https://www.space.com/astronomy/exoplanets/astronomers-discover-chemically-unique-star-that-could-help-hunt-for-the-building-blocks-of-life
+- news | Space.com | 2026-12-16 | 'War in space is not inevitable' despite weapons in orbit, head of US Space Command says | https://www.space.com/space-exploration/satellites/war-in-space-is-not-inevitable-despite-weapons-in-orbit-head-of-us-space-command-says
+- news | Space.com | 2026-12-16 | A new era of Mars science? Company to launch 1st fully commercial Red Planet orbiter in 2028 | https://www.space.com/astronomy/mars/a-new-era-of-mars-science-company-to-launch-1st-fully-commercial-red-planet-orbiter-in-2028
+- news | Space.com | 2026-12-16 | A distant alien worlds could be 'faking' signs of habitability, fooling scientists in the hunt for life | https://www.space.com/astronomy/exoplanets/a-distant-alien-worlds-could-be-faking-signs-of-habitability-fooling-scientists-in-the-hunt-for-life
+- news | Space.com | 2026-12-16 | Good night, moon: Lunar gravity affects human sleep patterns, study suggests | https://www.space.com/astronomy/moon/good-night-moon-lunar-gravity-affects-human-sleep-patterns-study-suggests
+- news | Space.com | 2026-12-16 | On this day in space! Dec. 16, 1962: NASA launches Explorer 16 spacecraft to hunt micrometeoroids near Earth | https://www.space.com/space-exploration/on-this-day-in-space-december-16-2026
+- news | Space.com | 2026-12-16 | 'Rogue One' at 10: Why didn't Lucasfilm learn more lessons from the 'Star Wars' film that broke the mold? | https://www.space.com/entertainment/space-movies-shows/rogue-one-at-10-why-didnt-lucasfilm-learn-more-lessons-from-the-star-wars-film-that-broke-the-mold
+- news | SpaceNews | 2026-12-16 | Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities | https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/
+- news | SpaceNews | 2026-12-16 | The Space Industry’s Next Giant Leap Starts at Purdue | https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/
+- news | SpaceNews | 2026-12-16 | MVPCU: The Game-Changing Centralized Power Conditioning Unit | https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/

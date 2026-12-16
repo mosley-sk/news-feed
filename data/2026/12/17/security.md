@@ -1,0 +1,38 @@
+# security — 2026-12-17 (Tokyo) — 35 items
+# kind | source | published | title | link
+
+- news | BleepingComputer | 2026-12-16 | CISA: Ransomware gangs now exploiting VMware auth bypass flaw | https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/
+- news | BleepingComputer | 2026-12-16 | Allstate blames service disruptions on AI-driven cyberattacks | https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/
+- news | BleepingComputer | 2026-12-16 | Microsoft fixes Windows Hello issues caused by December updates | https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/
+- news | BleepingComputer | 2026-12-16 | Webinar: How browser-based attacks bypass traditional security defenses | https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/
+- news | BleepingComputer | 2026-12-16 | The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure | https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/
+- news | BleepingComputer | 2026-12-16 | CISA warns of critical VMware vCenter Server flaw exploited in attacks | https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/
+- news | BleepingComputer | 2026-12-16 | RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives | https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/
+- news | BleepingComputer | 2026-12-16 | 24-year-old Oracle24Shell database flaw lets remote hackers run commands | https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/
+- news | BleepingComputer | 2026-12-16 | Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks | https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/
+- news | BleepingComputer | 2026-12-16 | Hackers exploit critical FortiWeb flaw to create rogue admin accounts | https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/
+- news | BleepingComputer | 2026-12-16 | Resy dining reservation service taken offline after security incident | https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/
+- news | BleepingComputer | 2026-12-16 | Hostelworld data breach exposes guest bookings, contact details | https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/
+- official | CERT/CC | 2026-12-16 | VU#234332: Rowhammer-based fault-injection attacks can expose keys in CRYSTALS-Kyber and CRYSTALS-Dilithium | https://kb.cert.org/vuls/id/234332
+- blog | Cisco Talos | 2026-12-16 | Bridging PR and cyber research with Blake Thompson Heuer | https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/
+- news | Dark Reading | 2026-12-15 | IBM Resets PQC Timeline, Moves Trust Roots Up | https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots
+- news | Dark Reading | 2026-12-16 | Privacy Is Hard. NIST Updates Framework to Make It Easier | https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help
+- news | Dark Reading | 2026-12-16 | 'Operation Fake Badge' Targets Israelis for Remote System Takeover | https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover
+- news | Dark Reading | 2026-12-16 | RandReaper UEFI Wiper Targets Israeli Security Ecosystem | https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem
+- blog | Malwarebytes | 2026-12-16 | Chrome update fixes 236 security flaws, 22 of them critical | https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-236-security-flaws-22-of-them-critical
+- blog | Malwarebytes | 2026-12-16 | Unpatched iPhone flaw “Hotd0g” lets apps spy on other apps | https://www.malwarebytes.com/blog/bugs/2026/12/unpatched-iphone-flaw-hotd0g-lets-apps-spy-on-other-apps
+- institute | SANS Internet Storm Center | 2026-12-16 | Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th) | https://isc.sans.edu/diary/rss/33632
+- news | SecurityWeek | 2026-12-16 | Critical VMware vCenter Flaw Exploited in AI-Assisted Attack | https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/
+- news | SecurityWeek | 2026-12-16 | CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day | https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/
+- news | SecurityWeek | 2026-12-16 | Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems | https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/
+- news | SecurityWeek | 2026-12-16 | Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks | https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/
+- news | SecurityWeek | 2026-12-16 | Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents | https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/
+- news | SecurityWeek | 2026-12-16 | Trend Micro Hacked via NemesIIS Vulnerability | https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/
+- news | SecurityWeek | 2026-12-16 | $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion | https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/
+- news | SecurityWeek | 2026-12-16 | Oracle Patches 797 Vulnerabilities With December 2026 CSPU | https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/
+- news | SecurityWeek | 2026-12-16 | Recently Patched FortiWeb Vulnerability Comes Under Attack | https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/
+- news | The Record | 2026-12-16 | City of Omaha and surrounding county government offices closed after cyberattack | https://therecord.media/omaha-and-county-offices-closed-cyberattack
+- news | The Record | 2026-12-16 | States sue AI giants to halt development of new models | https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models
+- news | The Record | 2026-12-16 | Australia grapples with dozens of cyberattacks as PM blames AI | https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai
+- news | The Record | 2026-12-16 | CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug | https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS
+- news | The Record | 2026-12-16 | Warner plans AI focus as Senate Intel Committee chair | https://therecord.media/warner-senate-intelligence-ai

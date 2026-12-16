@@ -1,0 +1,84 @@
+# media — 2026-12-17 (Tokyo) — 81 items
+# kind | source | published | title | link
+
+- news | Adweek | 2026-12-16 | AppLovin Makes $1.5B Binding Cash Offer for Criteo | https://www.adweek.com/commerce/applovin-makes-15b-binding-cash-offer-for-criteo/
+- news | Adweek | 2026-12-16 | Sam’s Club Debuts In-Store Ad Units, Meta Retargeting | https://www.adweek.com/commerce/sams-club-debuts-in-store-ad-units-meta-retargeting/
+- news | Adweek | 2026-12-16 | NBCUniversal Unveils New Targeting Capabilities for Advertisers | https://www.adweek.com/media/nbcuniversal-unveils-new-targeting-capabilities-for-advertisers/
+- news | Adweek | 2026-12-16 | Philippe Krakowsky Resigns From Omnicom One Year After IPG Acquisition | https://www.adweek.com/agencies/philippe-krakowsky-resigns-from-omnicom-1-year-after-ipg-acquisition/
+- news | Adweek | 2026-12-16 | In AppLovin’s $1.5B Criteo Bid, Adtech’s Clearance Sale Continues | https://www.adweek.com/media/in-applovins-15b-criteo-bid-adtechs-clearance-sale-continues/
+- news | Adweek | 2026-12-16 | The Controversial Business Leader Take: Stop Leading With Marketing ft. TIAA’s Micky Onvural | https://www.adweek.com/brand-marketing/the-controversial-business-leader-take-stop-leading-with-marketing-ft-tiaas-micky-onvural/
+- news | Adweek | 2026-12-16 | Friday, Dec. 11 Daily Cable News Ratings: Fox News Cruises in First Place | https://www.adweek.com/tvnewser/friday-dec-11-2026-daily-cable-news-ratings/
+- news | Adweek | 2026-12-16 | BDG Names Condé Alum Chief Business Officer as Revenue Surpasses $150 Million | https://www.adweek.com/media/bdg-revenue-conde-alum-doug-grinspan-chief-business-officer/
+- news | Adweek | 2026-12-16 | Dec. 12-13 Daily Cable News Ratings: Big Weekend Show is No.1 Weekend Program | https://www.adweek.com/tvnewser/dec-12-13-2026-daily-cable-news-ratings/
+- news | Adweek | 2026-12-16 | Retail Media Is Entering Its Differentiation Era | https://www.adweek.com/brand-marketing/retail-media-is-entering-its-differentiation-era/
+- news | Billboard | 2026-12-16 | Asake Releases Lavish Tour Documentary Centered Around Sold-Out Show at London’s O2 Arena | https://www.billboard.com/music/rb-hip-hop/asake-tour-documentary-in-god-we-trust-1236408139/
+- news | Billboard | 2026-12-16 | RIIZE Shows Off Its Softer Side During Intimate Spotify Concert: ‘It’s Been a While Since We Were Back In the States’ | https://www.billboard.com/music/concerts/riize-insomnia-spotify-performance-new-album-interview-1236406679/
+- news | Billboard | 2026-12-16 | 10 Best Country Songs of 2026: Staff Picks | https://www.billboard.com/lists/best-country-songs-2026/
+- news | Billboard | 2026-12-16 | Magnus Ferrell Achieves His First Billboard No. 1 as ‘Asleep Talking’ Tops Adult R&B Airplay | https://www.billboard.com/music/chart-beat/magnus-ferrell-asleep-talking-number-1-adult-rb-radio-chart-1236408158/
+- news | Billboard | 2026-12-16 | Dua Lipa Can Sue Samsung for Putting Her Face on Millions of TV Boxes, Judge Rules | https://www.billboard.com/pro/dua-lipa-samsung-lawsuit-star-sue-face-tv-boxes/
+- news | Billboard | 2026-12-16 | Doja Cat Thanks Fans & Her Team as Tour Me Vie World Tour Wraps: ‘This Has Been a Hard Year’ | https://www.billboard.com/music/rb-hip-hop/doja-cat-thanks-fans-team-hard-year-1236408137/
+- news | Billboard | 2026-12-16 | Morgan Wallen Teases New Song, ‘Don’t Let Me,’ While Sitting on a Staircase: Listen | https://www.billboard.com/music/country/morgan-wallen-new-song-dont-let-me-1236408273/
+- news | Billboard | 2026-12-16 | Mariah Carey Retakes Sole Possession of Streaming Songs Chart Record | https://www.billboard.com/pro/mariah-carey-streaming-songs-chart-record/
+- news | Billboard | 2026-12-16 | Jennifer Hudson Talks Singing With Pope Leo XIV at the Vatican: ‘He’s My Fellow Chicagoan’ | https://www.billboard.com/music/rb-hip-hop/jennifer-hudson-pope-leo-xiv-vatican-singing-1236408159/
+- news | Billboard | 2026-12-16 | Bad Bunny & Karol G Lead Billboard’s Hot Latin Songs Chart in 2026 | Billboard News | https://www.billboard.com/video/bad-bunny-karol-g-lead-billboards-hot-latin-songs-chart/
+- news | Deadline | 2026-12-16 | Adam Scott To Voice Droid Ratchet In ‘Star Wars: Starfighter’ | https://deadline.com/2026/12/star-wars-starfighter-adam-scott-cast-1237252473/
+- news | Deadline | 2026-12-16 | Felicity Jones Joins Chris Pratt In ‘The Traveler’ Adaptation At Paramount | https://deadline.com/2026/12/felicity-jones-chris-pratt-the-traveler-1237251279/
+- news | Deadline | 2026-12-16 | House Democrats’ AI Bill Of Rights Calls For Protection “From Bots That Scrape Content Without Permission” | https://deadline.com/2026/12/democrats-ai-bill-of-rights-copyright-1237252495/
+- news | Deadline | 2026-12-16 | Universal Television Alternative Studio President Toby Gorman Exiting | https://deadline.com/2026/12/universal-television-alternative-studio-toby-gorman-exit-1237252527/
+- news | Deadline | 2026-12-16 | Google Will Pay $1 Billion To Settle With FTC In Children’s Privacy Suit | https://deadline.com/2026/12/google-record-ftc-settlement-childrens-privacy-gemini-1237252514/
+- news | Deadline | 2026-12-16 | CAA Promotes 29 To Agents Or Executives | https://deadline.com/2026/12/caa-promotions-agents-executives-1237252237/
+- news | Deadline | 2026-12-16 | Michael Jackson Estate Upbraids Paris Jackson’s $600M Trust Request, “Vitriol & Personal Attacks” | https://deadline.com/2026/12/paris-jackson-estate-feud-latest-1237252490/
+- news | Deadline | 2026-12-16 | ‘Kikuyu Land’ Wins Outstanding Documentary Feature And Audience Award At Anchorage Film Festival | https://deadline.com/2026/12/2026-anchorage-film-festival-awards-1237252534/
+- news | Deadline | 2026-12-16 | Isa Briones, Chris Perfetti, Susannah Flood & Tré Scott Set For Broadway’s ‘Gloria’ | https://deadline.com/2026/12/broadway-gloria-isa-briones-susannah-flood-chris-perfetti-1237252521/
+- news | Deadline | 2026-12-16 | Jimmy Kimmel Finally Strikes New Deal With Disney | https://deadline.com/2026/12/jimmy-kimmel-new-deal-disney-abc-1237252563/
+- news | Deadline | 2026-12-16 | Google To Pay $1 Billion To Settle FTC Claims Of Violation of Children’s Privacy Law | https://deadline.com/2026/12/google-ftc-settlement-child-privacy-1237252530/
+- news | Deadline | 2026-12-16 | ‘Behemoth!’: Read The Screenplay For Tony Gilroy’s Homage To Movie Scores And The Power Of Music And Memory | https://deadline.com/2026/12/behemoth-script-read-the-screenplay-tony-gilroy-1237249735/
+- news | Digiday | 2026-12-16 | AppLovin makes formal $1.5 billion offer for Criteo after years of takeover speculation | https://digiday.com/media-buying/applovin-makes-formal-1-5-billion-offer-for-criteo-after-years-of-takeover-specluation/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Music Ally | 2026-12-16 | Google’s Lyria 4 is pitched as a studio partner for musicians | https://musically.com/2026/12/16/googles-lyria-4-is-pitched-as-a-studio-partner-for-musicians/
+- news | Music Ally | 2026-12-16 | Trolley study examines how artists and creators want to get paid | https://musically.com/2026/12/16/trolley-study-examines-how-artists-and-creators-want-to-get-paid/
+- news | Music Ally | 2026-12-16 | Universal Music Japan and Joe Hisaishi team up for new label | https://musically.com/2026/12/16/universal-music-japan-and-joe-hisaishi-team-up-for-new-label/
+- news | Music Ally | 2026-12-16 | FL Studio maps its community with Artist Directory and ‘Studio Globe’ | https://musically.com/2026/12/16/fl-studio-maps-its-community-with-artist-directory-and-studio-globe/
+- news | Music Ally | 2026-12-16 | Absolute opens up Anthology Core as a standalone product | https://musically.com/2026/12/16/absolute-opens-up-anthology-core-as-a-standalone-product/
+- news | Music Ally | 2026-12-16 | Apple Music rolls out ‘Selfie Sing’ feature and tests AI search | https://musically.com/2026/12/16/apple-music-rolls-out-selfie-sing-feature-and-tests-ai-search/
+- news | Music Ally | 2026-12-16 | Country Profile – France 2026 | https://musically.com/2026/12/16/country-profile-france-2026/
+- news | Music Ally | 2026-12-16 | YouTube says 2bn hours of Shorts are watched on TVs every month | https://musically.com/2026/12/16/youtube-says-2bn-hours-of-shorts-are-watched-on-tvs-every-month/
+- news | Music Ally | 2026-12-16 | Reports explore 2026’s big trends with Roblox and UGC gaming | https://musically.com/2026/12/16/reports-explore-2026s-big-trends-with-roblox-and-ugc-gaming/
+- news | Music Ally | 2026-12-16 | AI Agents now ‘substantially outnumber’ human staff at Anthropic | https://musically.com/2026/12/16/ai-agents-now-substantially-outnumber-human-staff-at-anthropic/
+- news | Nieman Lab | 2026-12-16 | News orgs prioritize building direct audience relationships | https://www.niemanlab.org/2026/12/news-orgs-prioritize-building-direct-audience-relationships/
+- news | Nieman Lab | 2026-12-16 | Public media, local news, and AI regulation: the three streams should converge | https://www.niemanlab.org/2026/12/public-media-local-news-and-ai-regulation-the-three-streams-should-converge/
+- news | Nieman Lab | 2026-12-16 | Zero-party data is the news industry’s saving grace | https://www.niemanlab.org/2026/12/zero-party-data-is-the-news-industrys-saving-grace/
+- news | Nieman Lab | 2026-12-16 | Newsrooms become labs for serving their communities | https://www.niemanlab.org/2026/12/newsrooms-become-labs-for-serving-their-communities/
+- news | Nieman Lab | 2026-12-16 | Collaborative AI is coming | https://www.niemanlab.org/2026/12/collaborative-ai-is-coming/
+- news | Nieman Lab | 2026-12-16 | Bots will decide what we see, but 2027 will reveal who’s willing to pay for the truth | https://www.niemanlab.org/2026/12/bots-will-decide-what-we-see-but-2027-will-reveal-whos-willing-to-pay-for-the-truth/
+- news | Nieman Lab | 2026-12-16 | The protocol powers the medium. That is the message. | https://www.niemanlab.org/2026/12/the-protocol-powers-the-medium-that-is-the-message/
+- news | Nieman Lab | 2026-12-16 | AI can’t replace this | https://www.niemanlab.org/2026/12/ai-cant-replace-this/
+- news | Nieman Lab | 2026-12-16 | Journalists will become suppliers, not employers | https://www.niemanlab.org/2026/12/journalists-will-become-suppliers-not-employers/
+- news | Nieman Lab | 2026-12-16 | The next reckoning for journalism is platform labor | https://www.niemanlab.org/2026/12/the-next-reckoning-for-journalism-is-platform-labor/
+- news | Nieman Lab | 2026-12-16 | There will be big news about publishers and AI | https://www.niemanlab.org/2026/12/there-will-be-big-news-about-publishers-and-ai/
+- news | Nieman Lab | 2026-12-16 | Journalists go from collaboration to collective action | https://www.niemanlab.org/2026/12/journalists-go-from-collaboration-to-collective-action/
+- news | Nieman Lab | 2026-12-16 | Publishers can band together in the AI-mediated information universe — and win | https://www.niemanlab.org/2026/12/publishers-can-band-together-in-the-ai-mediated-information-universe-and-win/
+- news | Nieman Lab | 2026-12-16 | The market beyond media | https://www.niemanlab.org/2026/12/the-market-beyond-media/
+- news | Nieman Lab | 2026-12-16 | Journalists stop treating democratic backsliding as a spectator sport | https://www.niemanlab.org/2026/12/journalists-stop-treating-democratic-backsliding-as-a-spectator-sport/
+- news | Nieman Lab | 2026-12-16 | The job AI can’t take: local reporter | https://www.niemanlab.org/2026/12/the-job-ai-cant-take-local-reporter/
+- news | Nieman Lab | 2026-12-16 | Agentic wallets will open a new market for journalism | https://www.niemanlab.org/2026/12/agentic-wallets-will-open-a-new-market-for-journalism/
+- news | Nieman Lab | 2026-12-16 | The best things can’t be summarized | https://www.niemanlab.org/2026/12/the-best-things-cant-be-summarized/
+- news | Nieman Lab | 2026-12-16 | Readers will reject AI-pilled news orgs | https://www.niemanlab.org/2026/12/readers-will-reject-ai-pilled-news-orgs/
+- news | Nieman Lab | 2026-12-16 | You’ll know the news. But will you know who reported it? | https://www.niemanlab.org/2026/12/youll-know-the-news-but-will-you-know-who-reported-it/
+- news | Podnews | 2026-12-16 | Video consumption up 7x this year, says PAVE Studios | https://podnews.net/update/pave-studios-video
+- news | The Ankler | 2026-12-16 | ☀️ NETFLIX’s A-List Movies Are Hitting a Ceiling | https://theankler.com/netflix-a-list-movies-hit-ceiling/
+- news | The Ankler | 2026-12-16 | Dunesday Preppers: Theater Owners Brace for a $500M Headache | https://theankler.com/dunesday-preppers-theater-owners-brace-for-a-500m-headache/
+- news | The Ankler | 2026-12-16 | Warners’ Severance Agreement Revealed; Mediawan’s Hollywood Seller Roll-Up | https://theankler.com/warner-bros-severance-agreement-mediawan-lionsgate/
+- news | The Ankler | 2026-12-16 | 🎧 Denis Villeneuve Finally Got to Make His D-Day Movie in ‘Dune’ | https://theankler.com/denis-villeneuve-finally-got-to-make-his-d-day-movie-in-dune/
+- news | TheWrap | 2026-12-16 | Adam Scott Joins ‘Star Wars: Starfighter’ Cast | https://www.thewrap.com/creative-content/movies/adam-scott-star-wars-starfighter-droid/
+- news | TheWrap | 2026-12-16 | Universal Television Alternative Studio President Toby Gorman to Exit | https://www.thewrap.com/culture-lifestyle/culture/universal-television-alternative-studios-president-toby-gorman-exits/
+- news | TheWrap | 2026-12-16 | CAA Promotes 29 to Agent and Executive Across Divisions | https://www.thewrap.com/industry-news/business/caa-promotes-29-to-agent-and-executive-across-divisions/
+- news | TheWrap | 2026-12-16 | Kit Harington Is Over Being Called a ‘Heartthrob,’ Since It’s ‘Demeaning’ to Men | https://www.thewrap.com/culture-lifestyle/culture/kit-harington-heartthrob-hunk-demeaning-to-men/
+- news | TheWrap | 2026-12-16 | Lucasfilm Settles ‘The Acolyte’ Producer’s Wrongful Termination Suit Over Scrapped Deal | https://www.thewrap.com/industry-news/public-policy-legal/lucasfilm-the-acolyte-producer-wrongful-termination-lawsuit-settled/
+- news | TheWrap | 2026-12-16 | ‘Jimmy Kimmel Live!’ Renewed for One More Season at ABC, Summer Hosts Cut | https://www.thewrap.com/creative-content/tv-shows/jimmy-kimmel-live-renewed-summer-hosts-cut-abc/
+- news | TheWrap | 2026-12-16 | The 3 Most Important MCU Movies and Shows to Understand ‘Doomsday’ | https://www.thewrap.com/creative-content/what-to-watch/most-important-mcu-movies-shows-doomsday-understand/
+- news | TheWrap | 2026-12-16 | Michael Jackson Estate Says $600 Million Inquest From Singer’s Daughter Is ‘Riddled With Factual Errors’ | https://www.thewrap.com/industry-news/public-policy-legal/michael-jackson-estate-responds-paris-600-million-family-trust-lawsuit/
+- news | TheWrap | 2026-12-16 | Hollywood Producer Chris Henchy Arrested on DWI Suspicion After Hamptons Crash | https://www.thewrap.com/culture-lifestyle/culture/chris-henchy-arrested-dwi-suspicion-hamptons-crash/
+- news | TheWrap | 2026-12-16 | Crichton Estate Files 2nd Lawsuit Against Warner Bros. TV, This Time Over ‘ER’ Profits | https://www.thewrap.com/industry-news/public-policy-legal/michael-crichton-estate-sues-warner-bros-tv-er-profits/
+- news | Tubefilter | 2026-12-16 | YouTube Shorts campaign data shows that brands should strike while the iron is hot | https://www.tubefilter.com/2026/12/15/youtube-shorts-ad-campaigns-agentio-report/
+- news | Tubefilter | 2026-12-16 | Podcasts like Rotten Mango and Kill Tony are taking YouTube’s TV audience beyond live events | https://www.tubefilter.com/2026/12/16/youtube-tv-recap-2026-podcasts-live-events/
+- official | YouTube Blog | 2026-12-16 | Celebrating a breakout year for YouTube Music Foundry | https://blog.youtube/creator-and-artist-stories/youtube-music-foundry-class-2026-recap/

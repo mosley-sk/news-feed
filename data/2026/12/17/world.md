@@ -1,4 +1,4 @@
-# world — 2026-12-17 (Tokyo) — 105 items
+# world — 2026-12-17 (Tokyo) — 138 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-16 | Modi accused of ‘clear conflict of interest’ over diaspora rally funding | https://www.aljazeera.com/news/2026/12/16/modis-mega-diaspora-rallies-cause-backlash-over-conflict-of-interest?traffic_source=rss
@@ -26,6 +26,18 @@
 - news | Al Jazeera | 2026-12-16 | Palestinian conjoined twins die in Gaza amid shortage of medical supplies | https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss
 - news | Al Jazeera | 2026-12-16 | UN Chief Guterres mourns two peacekeepers killed by Israeli fire | https://www.aljazeera.com/video/newsfeed/2026/12/16/un-chief-guterres-mourns-two-peacekeepers-killed-by-israeli-fire?traffic_source=rss
 - news | Al Jazeera | 2026-12-16 | PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar | https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Pentagon declines to deny reports of troop buildup at Guantanamo Bay | https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | As costs rise, Britons worry Burnham’s 10-year-plan to focus heavily on AI | https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Veto, sign or stay silent? Trump faces deadline on new Epstein legislation | https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Conjoined babies die as Israeli restrictions delay Gaza evacuation | https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | New York AG probes Nvidia board on CEO’s affair | https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Film on Hind Rajab’s killing in Gaza makes Oscars shortlist | https://www.aljazeera.com/news/2026/12/16/film-on-hind-rajabs-killing-in-gaza-makes-oscars-shortlist?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Pope Leo raises concern over Gaza, West Bank in call with Israeli president | https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Israeli strike kills four UN peacekeepers in Syria: What we know | https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Alaska says no criminality in same-name US Senate race investigation | https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Israel world’s second-worst jailer of journalists in 2026, CPJ says | https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | US Supreme Court to review DOJ push to shield Trump from defamation verdict | https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Pentagon approves first conscientious objector discharge of the Iran war | https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss
 - news | BBC World | 2026-12-16 | US immigration agent charged with murder over Alex Pretti shooting | https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-16 | Why Trump's G20 press conference remarks matter for Ukraine | https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-16 | Five dead after eating anthrax-infected hippo meat in Kenya | https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss
@@ -42,11 +54,14 @@
 - news | BBC World | 2026-12-16 | Florida couple charged after pet raccoon kills baby at nursery | https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-16 | Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says | https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-16 | US prosecutors re-file child sex abuse charges against actor Timothy Busfield | https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-16 | Minnesota seeks arrest of immigration agent charged over Alex Pretti's death | https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-16 | 'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico | https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-15 | AfD control of eastern state tests postwar consensus in Germany | https://www.dw.com/en/afd-control-of-eastern-state-tests-postwar-consensus-in-germany/a-80229498?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-16 | Cocaine consumption on the rise in Europe, US, Australia | https://www.dw.com/en/cocaine-consumption-on-the-rise-in-europe-us-australia/a-80231650?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-16 | India-US trade deal: What's at stake for the Indian economy? | https://www.dw.com/en/india-us-trade-deal-what-s-at-stake-for-the-indian-economy/a-80240648?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-16 | Iran: How war and poverty are militarizing classrooms | https://www.dw.com/en/iran-how-war-and-poverty-are-militarizing-classrooms/a-80239713?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-16 | Could US President Trump push for military intervention in Cuba? | https://www.dw.com/en/could-us-president-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-16 | Ukraine wants to boost mobilization despite war fatigue | https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-16 | Le Pen awaits key court ruling ahead of French vote | https://www.france24.com/en/video/20261216-le-pen-awaits-key-court-ruling-ahead-of-french-vote
 - news | France 24 | 2026-12-16 | Wolves in France: Howl about that? France's love-hate relationship with the wolf | https://www.france24.com/en/tv-shows/entre-nous/20261216-wolves-in-france-howl-about-that-france-s-love-hate-relationship-with-the-wolf
 - news | France 24 | 2026-12-16 | What is Europe's Freya missile system for Ukraine? | https://www.france24.com/en/video/20261216-what-is-europe-s-freya-missile-system-for-ukraine
@@ -71,8 +86,15 @@
 - news | France 24 | 2026-12-16 | "People need reliable information to make their own opinion based on facts" | https://www.france24.com/en/europe/20261216-people-need-reliable-information-to-make-their-own-opinion-based-on-facts
 - news | France 24 | 2026-12-16 | "There is no democracy without free, independent, verified and balanced information" | https://www.france24.com/en/europe/20261216-there-is-no-democracy-without-free-independent-verified-and-balanced-information
 - news | France 24 | 2026-12-16 | Is Europe ready to fight a hybrid war? | https://www.france24.com/en/video/20261216-is-europe-ready-to-fight-a-hybrid-war
+- news | France 24 | 2026-12-16 | PSG see off Sundowns to retain Intercontinental Cup | https://www.france24.com/en/sport/20261216-psg-see-off-sundowns-to-retain-intercontinental-cup
+- news | France 24 | 2026-12-16 | How to fight a hybrid war? What's the answer to Russian disinformation and sabotage? | https://www.france24.com/en/tv-shows/the-debate/20261216-how-to-fight-a-hybrid-war-what-s-the-answer-to-russian-disinformation-and-sabotage
+- news | France 24 | 2026-12-16 | Tribute to French Holocaust survivor exposes a dark history Le Pen’s far right cannot shake off | https://www.france24.com/en/france/20261216-tribute-french-holocaust-survivor-ginette-kolinka-exposes-dark-history-le-pen-far-right-cannot-shake-off
+- news | France 24 | 2026-12-16 | Did Trump really say he has 'no respect' for Emmanuel Macron at the G20? | https://www.france24.com/en/tv-shows/truth-or-fake/20261216-did-trump-really-say-he-has-no-respect-for-emmanuel-macron-at-the-g20
+- news | France 24 | 2026-12-16 | 🔴French court sets stage for ruling on Le Pen embezzlement appeal before presidential election | https://www.france24.com/en/france/20261216-le-pen-seeks-to-overturn-embezzlement-conviction-ahead-of-french-presidential-election
+- news | France 24 | 2026-12-16 | Hybrid war: 'we have to have consequences that matter to Russia', former CIA officer says | https://www.france24.com/en/hybrid-war-we-have-to-have-consequences-that-matter-to-russia-former-cia-officer-says
 - news | NPR World | 2026-12-16 | Officer charged with murder in death of Alex Pretti. And, takeaways from G20 | https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick
 - news | NPR World | 2026-12-16 | Greetings from India's Himalayan village dotted with 'ghost houses' | https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses
+- news | NPR World | 2026-12-16 | 'Morning Edition' hosts revisit their favorite interviews of 2026 | https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026
 - news | New York Times World | 2026-12-16 | On Trump’s G20 Stage, Europe Remained in the Wings | https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html
 - news | New York Times World | 2026-12-16 | Italy Joins the List of Countries Trying to Keep Children Off Social Media | https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html
 - news | New York Times World | 2026-12-16 | Philippine Senate to Vote on Vice President Sara Duterte’s Impeachment Trial | https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html
@@ -85,6 +107,10 @@
 - news | New York Times World | 2026-12-16 | Why Are El Salvador’s Troops Fighting Gangs in Haiti? | https://www.nytimes.com/2026/12/16/world/americas/why-are-el-salvadors-troops-fighting-gangs-in-haiti.html
 - news | New York Times World | 2026-12-16 | Thousands Flee by Sea as Haiti Gang Raid Unravels | https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html
 - news | New York Times World | 2026-12-16 | Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists | https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html
+- news | New York Times World | 2026-12-16 | Why Are El Salvador’s Troops Fighting Gangs in Haiti? | https://www.nytimes.com/2026/12/16/world/americas/el-salvador-troops-haiti-gangs.html
+- news | New York Times World | 2026-12-16 | German Far Right, in First Move Since Taking Power, Targets Public TV | https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html
+- news | New York Times World | 2026-12-16 | The Resurgence of Hamas | https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html
+- news | The Guardian World | 2026-12-16 | ‘Thrust into the dark ages’: the chaos behind the scenes at one Woolworths supermarket after double cyber-attack | https://www.theguardian.com/business/2026/dec/16/thrust-into-the-dark-ages-the-chaos-behind-the-scenes-at-one-woolworths-supermarket-after-double-cyber-attack
 - news | The Guardian World | 2026-12-16 | Democratic senators lend support to suit by Palestinians challenging military aid to Israel | https://www.theguardian.com/world/2026/dec/16/democratic-senators-palestinian-suit-military-aid-israel
 - news | The Guardian World | 2026-12-16 | New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds | https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany
 - news | The Guardian World | 2026-12-16 | Point-blank headshots and dead children: revelations from SAS Afghan killings inquiry so far | https://www.theguardian.com/uk-news/2026/dec/16/point-blank-headshots-and-dead-children-revelations-from-sas-afghan-killings-inquiry-so-far
@@ -102,7 +128,14 @@
 - news | The Guardian World | 2026-12-16 | Two arrests in Leeds as Serious Fraud Office investigates courier firm Evri | https://www.theguardian.com/business/2026/dec/16/two-arrests-leeds-serious-fraud-office-investigates-courier-firm-evri
 - news | The Guardian World | 2026-12-16 | Former Labour MP found guilty of sexually assaulting parliament staff member | https://www.theguardian.com/uk-news/2026/dec/16/former-labour-mp-found-guilty-of-sexually-assaulting-parliament-staff-member
 - news | The Guardian World | 2026-12-16 | BBC scrambles to work out if it will be better off under new funding plans | https://www.theguardian.com/media/2026/dec/16/bbc-calculates-better-off-new-funding-plans-licence-fee
+- news | The Guardian World | 2026-12-16 | Albanian fisher jailed for trying to smuggle 17 people into UK | https://www.theguardian.com/uk-news/2026/dec/16/albanian-fisher-jailed-migrant-smuggling-channel-uk
+- news | The Guardian World | 2026-12-16 | What the 500m-year-old ‘penis worm’ reveals about the tree of life | https://www.theguardian.com/science/2026/dec/16/what-the-500m-year-old-penis-worm-reveals-about-tree-of-life-research
+- news | The Guardian World | 2026-12-16 | Burnham to bring in laws for openness about lobbying after Mandelson scandal | https://www.theguardian.com/politics/2026/dec/16/andy-burnham-to-bring-in-laws-to-shine-light-on-lobbying-after-mandelson-scandal
+- news | The Guardian World | 2026-12-16 | Israel approves new settlement expansion in occupied West Bank | https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government
+- news | The Guardian World | 2026-12-16 | Canada spy chief says Iran probably behind attacks on synagogues and US consulate | https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china
 - official | UN News | 2026-12-16 | From AI to global conflicts, Guterres reflects on a ‘decade of extremes’ | https://news.un.org/feed/view/en/story/2026/12/1169015
 - official | UN News | 2026-12-16 | Security Council LIVE: How do we make peace last? | https://news.un.org/feed/view/en/story/2026/12/1169013
 - official | UN News | 2026-12-16 | Ukraine: War and cold forced nearly 4 million to flee | https://news.un.org/feed/view/en/story/2026/12/1169012
 - official | UN News | 2026-12-16 | Bhutan certified malaria-free by WHO | https://news.un.org/feed/view/en/story/2026/12/1169011
+- official | UN News | 2026-12-16 | Two Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan | https://news.un.org/feed/view/en/story/2026/12/1169017
+- official | UN News | 2026-12-16 | UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’ | https://news.un.org/feed/view/en/story/2026/12/1169016
