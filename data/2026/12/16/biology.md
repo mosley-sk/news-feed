@@ -1,4 +1,4 @@
-# biology — 2026-12-16 (Tokyo) — 58 items
+# biology — 2026-12-16 (Tokyo) — 67 items
 # kind | source | published | title | link
 
 - preprint | bioRxiv bioengineering | 2026-12-15 | Parylene coating as a versatile strategy for biocompatible 3D printed microfluidics | https://www.biorxiv.org/content/10.64898/2026.12.13.773692v1?rss=1
@@ -11,6 +11,8 @@
 - preprint | bioRxiv bioengineering | 2026-12-15 | Meniscus elevation measurement of volumes in microplates: accuracy and precision | https://www.biorxiv.org/content/10.64898/2026.12.09.772654v1?rss=1
 - preprint | bioRxiv bioengineering | 2026-12-15 | GOLDFISH-X for multimodal and sub-kilobase genome imaging | https://www.biorxiv.org/content/10.64898/2026.12.09.771168v1?rss=1
 - preprint | bioRxiv bioengineering | 2026-12-15 | Transcranial photoacoustic metasurface | https://www.biorxiv.org/content/10.64898/2026.12.14.773834v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-15 | Phylogeny-guided framework for combinatorial natural product diversification | https://www.biorxiv.org/content/10.64898/2026.12.14.773958v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-15 | Liposomal boundary lubrication reverses acute mechanosensitive pathways in a transcriptional study on cartilage following joint destabilisation in vivo | https://www.biorxiv.org/content/10.64898/2026.12.10.772823v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-15 | Neural representations of cognition in Brocas area | https://www.biorxiv.org/content/10.64898/2026.12.07.772117v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-15 | Mighty Mouse: a pose foundation model for head-fixed mice that adapts without forgetting | https://www.biorxiv.org/content/10.64898/2026.12.09.772775v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-15 | Loss of Sigma-2 Receptor/TMEM97 Attenuates Cyclophosphamide-Induced Bladder Pain-Like Behavior in Female Mice | https://www.biorxiv.org/content/10.64898/2026.12.12.773409v1?rss=1
@@ -56,6 +58,13 @@
 - preprint | bioRxiv neuroscience | 2026-12-15 | Metabolic Architecture in Treatment-Resistant Depression and Brain Stimulation Effects Converge on Medial Prefrontal-Basal Ganglia Circuits | https://www.biorxiv.org/content/10.64898/2026.12.14.773473v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-15 | CHARACTERIZATION OF LATERAL REACTIVE STEPPING IN PEOPLE WITH MULTIPLE SCLEROSIS | https://www.biorxiv.org/content/10.64898/2026.12.13.773566v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-15 | Movement-induced changes in subthalamic stimulation-evoked recurrent neural activity | https://www.biorxiv.org/content/10.64898/2026.12.12.773573v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | Low-Dose Rotenone Induces Mitochondrial Oxidative Stress and Reduces Neurite Number in Differentiated SH-SY5Y Cells: Attenuation by Lithium | https://www.biorxiv.org/content/10.64898/2026.12.14.773952v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | How reliable are internal noise estimates? Fundamental limits of the double-pass method | https://www.biorxiv.org/content/10.64898/2026.12.14.773911v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | Control of water intake by glucagon-like peptide-1 action in the anteroventral third ventricle region | https://www.biorxiv.org/content/10.64898/2026.12.14.772915v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | Neural substrates of social perception and decision-making after stroke | https://www.biorxiv.org/content/10.64898/2026.12.14.773916v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-16 | Convergent Neuromodulatory Signalling Through the α3 Na+/K+-ATPase Stabilises Motor Network Activity | https://www.biorxiv.org/content/10.64898/2026.12.14.773881v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-16 | EEG and fMRI reveal convergent neural signatures of motor fatigue within and across contractions | https://www.biorxiv.org/content/10.64898/2026.12.14.773879v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-16 | XSoma3D a large scale neuronal dataset revealing cross species generalization in label free microscopy | https://www.biorxiv.org/content/10.64898/2026.12.14.773853v1?rss=1
 - journal | eLife | 2026-12-15 | Inhibiting the interaction between the mitochondrial receptor Tom70 and SARS-CoV-2 Orf9b with small molecules | https://elifesciences.org/articles/111841
 - journal | eLife | 2026-12-15 | Increased layer 5 Martinotti cell excitation reduces pyramidal cell population plasticity and improves learned motor execution | https://elifesciences.org/articles/109286
 - journal | eLife | 2026-12-15 | Reproductive experience promotes permanent body growth independently of growth hormone | https://elifesciences.org/articles/111456

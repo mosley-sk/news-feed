@@ -1,6 +1,7 @@
-# clinical — 2026-12-16 (Tokyo) — 41 items
+# clinical — 2026-12-16 (Tokyo) — 42 items
 # kind | source | published | title | link
 
+- institute | Cochrane | 2026-12-16 | Local anaesthetics can make contraceptive coil placement less painful | https://www.cochrane.org/about-us/news/local-anaesthetics-can-make-contraceptive-coil-placement-less-painful
 - journal | JAMA | 2026-12-15 | JAMA | https://jamanetwork.com/journals/jama/fullarticle/2857934
 - journal | JAMA | 2026-12-15 | JAMA Editors' Summary Podcast November 20, 2026 | https://jamanetwork.com/journals/jama/fullarticle/2857227
 - journal | JAMA | 2026-12-15 | The Latest on Lp(a) Lowering and More From AHA 2026 | https://jamanetwork.com/journals/jama/fullarticle/2857195

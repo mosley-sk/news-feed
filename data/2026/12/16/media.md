@@ -1,4 +1,4 @@
-# media — 2026-12-16 (Tokyo) — 141 items
+# media — 2026-12-16 (Tokyo) — 161 items
 # kind | source | published | title | link
 
 - news | Adweek | 2026-12-15 | ISpot Launches AI Tool to Place TV Ads Based on Creative Tests | https://www.adweek.com/convergent-tv/ispot-launches-ai-tool-to-place-tv-ads-based-on-creative-tests/
@@ -39,6 +39,7 @@
 - news | Billboard | 2026-12-16 | Nathan Leftenant, Founding Member of Cameo, Dies at 73 | https://www.billboard.com/music/music-news/nathan-leftenant-dead-cameo-1236407624/
 - news | Billboard | 2026-12-16 | Fuerza Regida ‘Pisteando Con la Regida, Vol. 4’ Debuts at No. 1 on Top Regional Mexican Albums | https://www.billboard.com/music/chart-beat/fuerza-regida-pisteando-vol-4-top-regional-mexican-albums-1236407681/
 - news | Billboard | 2026-12-16 | OFFICIAL HIGE DANDISM Talk Creative Process of Pokémon 30th Collab ‘Evergreen,’ Depicting Growth and ‘Updating the Present’ | https://www.billboard.com/music/music-news/official-hige-dandism-interview-pokemon-30th-evergreen-1236407710/
+- news | Billboard | 2026-12-16 | Superdrag Parts Ways With Founding Drummer Don Coffey Jr.: ‘It’s Not Something Any of Us Wanted’ | https://www.billboard.com/music/rock/superdrag-drummer-don-coffey-jr-exit-1236407683/
 - news | Deadline | 2026-12-15 | Autentic’s Rescue Of Gedeon Continues With 440Hz Music Catalog Deal | https://deadline.com/2026/12/autentic-gedeon-440hz-music-catalog-deal-1237250504/
 - news | Deadline | 2026-12-15 | Turkish Horror Franchise ‘Dabbe’ Returns After 12 Year Hiatus With Seventh Installment ‘Dabbe 7: El-Nazar’ | https://deadline.com/2026/12/dabbe-7-el-nazar-release-1237250515/
 - news | Deadline | 2026-12-15 | BBC Chair Says “We Should Talk To Public More About How We Spend Our Money” As Funding Debate Rages | https://deadline.com/2026/12/bbc-chair-on-licence-fee-netflix-tax-levy-future-funding-1237249524/
@@ -75,8 +76,16 @@
 - news | Deadline | 2026-12-16 | ‘Doomsday’ & ‘Dune 3’ $612M+ WW Presales Point To $1.1B Combined Opening Weekend – Box Office Preview | https://deadline.com/2026/12/doomsday-dune-3-box-office-opening-projection-1237251166/
 - news | Deadline | 2026-12-16 | Timothy Busfield Faces Child Sex Abuse Charges Again After Albuquerque DA Refiles Dismissed Claims; Actor “Disappointed” | https://deadline.com/2026/12/timothy-busfield-charged-child-sex-abuse-1237251427/
 - news | Deadline | 2026-12-16 | In An Event Of A Disaster Your Acting Governor Of California Could Be A NFL Agent, Team EVP & Gavin Newsom Podcast Co-Host | https://deadline.com/2026/12/california-acting-governor-possiblity-1237251534/
+- news | Deadline | 2026-12-16 | Charlie Cox On Why Disney+ ‘Daredevil: Born Again’ Cancellation Differs From Netflix | https://deadline.com/2026/12/charlie-cox-daredevil-born-cancellation-disney-netflix-1237251781/
+- news | Deadline | 2026-12-16 | ‘Dune: Part Three’ Stars Anya Taylor-Joy, Timothée Chalamet & Zendaya Celebrate Theater Staff Ahead Of ‘Dunesday’ | https://deadline.com/2026/12/dune-part-three-anya-taylor-joy-timothee-chalamet-zendaya-dunesday-1237251806/
+- news | Deadline | 2026-12-16 | BBC To Be Funded By Household Levy After Ditching “Netflix Tax,” Prime Minister Confirms | https://deadline.com/2026/12/bbc-funded-household-levy-netflix-tax-andy-burnham-1237251831/
+- news | Deadline | 2026-12-16 | ‘Filipiñana’ & ‘Agapito’ Become First Philippine Films To Make Oscars Shortlists | https://deadline.com/2026/12/oscars-shortlist-filipinana-agapito-philippines-1237251838/
 - news | Digiday | 2026-12-15 | Cisco, Canva and Copyleaks are among this year’s Digiday AI Awards winners | https://digiday.com/announcement/awards/cisco-canva-and-copyleaks-are-among-this-years-digiday-ai-awards-winners/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
 - news | Digiday | 2026-12-15 | How health and wellness brands get ahead with TV during Q5 | https://digiday.com/sponsored/how-health-and-wellness-brands-get-ahead-with-tv-during-q5/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-16 | Marketers seeking distinctive ads mull limits of creator-led production | https://digiday.com/marketing/marketers-seeking-distinctive-ads-mull-limits-of-creator-led-production/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-16 | Why Dentsu’s iProspect sees PMPs taking 70% of programmatic spend for some clients | https://digiday.com/media-buying/why-dentsus-iprospect-sees-pmps-taking-70-of-programmatic-spend-for-some-clients/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-16 | The retail winners and losers of the U.S. housing market crisis | https://digiday.com/marketing/the-retail-winners-and-losers-of-the-us-housing-market-crisis/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-16 | Future of TV Briefing: Q&A with WPP Production’s Richard Glasson on how much AI is really taking out of production costs | https://digiday.com/future-of-tv/future-of-tv-briefing-qa-with-wpp-productions-richard-glasson-on-how-much-ai-is-really-taking-out-of-production-costs/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
 - news | Music Ally | 2026-12-15 | Patreon passes $13bn of payouts as CEO says it is ‘here to stay’ | https://musically.com/2026/12/15/patreon-passes-13bn-of-payouts-as-ceo-says-it-is-here-to-stay/
 - news | Music Ally | 2026-12-15 | The New York Times takes Popcast from podcast to concert series | https://musically.com/2026/12/15/the-new-york-times-takes-popcast-from-podcast-to-concert-series/
 - news | Music Ally | 2026-12-15 | Babymetal set for Fortnite concert with an exclusive remix | https://musically.com/2026/12/15/babymetal-set-for-fortnite-concert-with-an-exclusive-remix/
@@ -104,6 +113,11 @@
 - news | Nieman Lab | 2026-12-15 | An independent creator will host a primary presidential debate | https://www.niemanlab.org/2026/12/an-independent-creator-will-host-a-primary-presidential-debate/
 - news | Nieman Lab | 2026-12-15 | The attention economy will break | https://www.niemanlab.org/2026/12/the-attention-economy-will-break/
 - news | Podnews | 2026-12-15 | Podcast Review select the 10 Best Podcasts of 2026 | https://podnews.net/update/podcast-review-10-best-of-2026
+- news | Social Media Today | 2026-12-15 | Snap Inc. executive says ad impressions will matter less than experiences in 2027 | https://www.socialmediatoday.com/news/snap-inc-executive-says-ad-impressions-will-matter-less-than-experiences-i/885974/
+- news | Social Media Today | 2026-12-15 | LinkedIn launches new Premium Company Page plans | https://www.socialmediatoday.com/news/linkedin-launches-new-premium-company-page-plans/885979/
+- news | Social Media Today | 2026-12-15 | YouTube shares stats on connected TV usage in 2026 | https://www.socialmediatoday.com/news/youtube-shares-stats-on-connected-tv-usage-in-2026/885980/
+- news | Social Media Today | 2026-12-15 | Snapchat shares 2026 usage data | https://www.socialmediatoday.com/news/snapchat-shares-2026-usage-data/885984/
+- news | Social Media Today | 2026-12-15 | TikTok adds AI-powered promotions agent | https://www.socialmediatoday.com/news/tiktok-adds-ai-powered-promotions-agent/885990/
 - news | The Ankler | 2026-12-15 | ☀️ HULU’s December Buying Spree; LIONGATE Gets Navarrette Pic | https://theankler.com/hulu-december-buying-spree/
 - news | The Ankler | 2026-12-15 | Rich People Want to Fund Hollywood’s New Free Agents | https://theankler.com/rich-people-want-to-fund-hollywoods-new-free-agents/
 - news | The Ankler | 2026-12-15 | 🎧 Robert Pattinson Helped Skyler Gisondo Unlearn Everything | https://theankler.com/robert-pattinson-helped-skyler-gisondo-unlearn-everything/
@@ -137,8 +151,14 @@
 - news | TheWrap | 2026-12-15 | Emily Blunt Pushes Back on Christopher Nolan’s Claim She Told Him to ‘Shut Up’ Over ‘Unhelpful’ Direction: ‘I Would Never’ | https://www.thewrap.com/culture-lifestyle/culture/emily-blunt-denies-telling-christopher-nolan-shut-up/
 - news | TheWrap | 2026-12-16 | Timothy Busfield Faces Refiled Child Sex Abuse Charges After Case Dismissal | https://www.thewrap.com/industry-news/public-policy-legal/timothy-busfield-faces-refiled-child-sex-abuse-charges-after-case-dismissal/
 - news | TheWrap | 2026-12-16 | Tom Holland’s Fred Astaire Movie Pushes Production to Fall 2027 | https://www.thewrap.com/creative-content/movies/tom-holland-fred-astaire-movie-delays-production-to-fall-2027/
+- news | TheWrap | 2026-12-16 | Why ‘Avengers: Doomsday’ Directors Joe and Anthony Russo Returned to the Marvel Universe | https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-joe-anthony-russo-interview-marvel-studios/
+- news | TheWrap | 2026-12-16 | Trump Snarls at Kaitlan Collins Over Corruption Question at G20 Summit: ‘Listen to Me!’ | https://www.thewrap.com/media-platforms/politics/trump-snarls-at-kaitlan-collins-over-corruption-question-at-g20-summit-listen-to-me/
+- news | TheWrap | 2026-12-16 | Intern Claims She Had Affair With Ethan Klein That Ended H3 Podcast | https://www.thewrap.com/culture-lifestyle/culture/tamara-joseph-ethan-klein-affair-ended-h3-podcast/
+- news | TheWrap | 2026-12-16 | SAG-AFTRA Members Ratify 2026 Netflix Agreements for Increased Residuals | https://www.thewrap.com/industry-news/labor-unions/sag-aftra-members-ratify-2026-netflix-agreements-for-increased-residuals/
+- news | TheWrap | 2026-12-16 | Kimmel Jokes Trump Earns More ‘Prestigious, Made-Up Awards’ Than Anyone | https://www.thewrap.com/media-platforms/politics/kimmel-jokes-trump-earns-more-prestigious-made-up-awards-than-anyone/
 - news | Tubefilter | 2026-12-15 | Will you be my valentine? Snapchat says February 14 was its busiest day of 2026 (and 2025) | https://www.tubefilter.com/2026/12/15/snapchat-2026-snap-recap-valentines-day-spotlight/
 - news | Tubefilter | 2026-12-15 | Google is reshaping AI referrals by citing (a lot) of smaller creators | https://www.tubefilter.com/2026/12/15/google-ai-mode-chatbot-referrals-profound-study/
 - news | Tubefilter | 2026-12-16 | 2026 was the year of adult Roblox players, branded dress-up, and pop culture highlights | https://www.tubefilter.com/2026/12/15/2026-roblox-recap-adult-players/
 - news | Tubefilter | 2026-12-16 | YouTube adds video channel banners to help creators put their “best moments” front and center | https://www.tubefilter.com/2026/12/15/youtube-dynamic-video-channel-banners/
+- news | Tubefilter | 2026-12-16 | YouTube’s latest ecom move: putting instant-buy product cards next to ads | https://www.tubefilter.com/2026/12/15/youtube-ads-universal-commerce-protocol-buying-from-videos/
 - official | YouTube Blog | 2026-12-15 | The best of YouTube on TVs in 2026 | https://blog.youtube/news-and-events/best-youtube-on-tv-2026/

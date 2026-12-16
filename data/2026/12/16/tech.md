@@ -1,4 +1,4 @@
-# tech — 2026-12-16 (Tokyo) — 211 items
+# tech — 2026-12-16 (Tokyo) — 218 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-15 | Impact: Apple Delays AI Always Listening Features | https://www.404media.co/impact-apple-delays-ai-always-listening-features/
@@ -20,13 +20,16 @@
 - news | Hacker News (200+ points) | 2026-12-15 | Ask HN: How do I stop getting dumber | https://news.ycombinator.com/item?id=50906074
 - news | Hacker News (200+ points) | 2026-12-15 | ZRuby: A Ruby Implementation in Zig | https://github.com/tenderlove/zruby
 - news | Hacker News (200+ points) | 2026-12-15 | Researcher releases iOS zero-day after no response from Apple | https://github.com/lostfnm/hotd0g
+- news | Hacker News (200+ points) | 2026-12-15 | The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB | https://jo3-l.dev/posts/chonky-sdk/
 - news | Hacker News (200+ points) | 2026-12-15 | Ask HN: Are you using your co-workers vibecoded tools? | https://news.ycombinator.com/item?id=50908326
 - news | Hacker News (200+ points) | 2026-12-15 | OpenPilot 1.0 | https://blog.comma.ai/openpilot1.0/
 - news | Hacker News (200+ points) | 2026-12-15 | CVS's Mandatory Prescription App Trains AI/sells ads based on your health info | https://www.health100.com/phr_privacy_policy
 - news | Hacker News (200+ points) | 2026-12-15 | Ask HN: Is Hacker News getting slower? | https://news.ycombinator.com/item?id=50910683
+- news | Hacker News (200+ points) | 2026-12-15 | AI was cheap until we couldn't work without it | https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/
 - news | Hacker News (200+ points) | 2026-12-15 | Gemini Decision 2 | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
 - news | Hacker News (200+ points) | 2026-12-16 | Rtings discovers TV firmware mentioning their name, used to cheat during testing [video] | https://www.youtube.com/watch?v=1Lka-hNXP74
 - news | Hacker News (200+ points) | 2026-12-16 | An Open Letter and Public Petition to the United States Congress | https://openintelligence.foundation/protect-open-models/
+- news | Hacker News (200+ points) | 2026-12-16 | I don't want to brag but I solved cell phones in the classroom | https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved
 - blog | Hugging Face blog | 2026-12-15 | Introducing Diffusers.js: local image, video and music generation in your browser | https://huggingface.co/blog/diffusersjs
 - blog | Hugging Face blog | 2026-12-15 | Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB | https://huggingface.co/blog/phonon-small
 - blog | Hugging Face blog | 2026-12-15 | Building Robust and Domain-Adapted Tabular Foundation Models | https://huggingface.co/blog/ibm-research/rad-tfm
@@ -104,6 +107,10 @@
 - news | Techmeme | 2026-12-16 | Chinese state media: at a private dinner after the G20 summit, President Trump told President Xi Jinping the US was willing to export more chips to China (Bloomberg) | https://www.techmeme.com/261216/p6#a261216p6
 - news | Techmeme | 2026-12-16 | Filings: Oracle will refund customers ~$13.3B in "certain pre-payments" after the US Commerce Department restricted Chinese companies' access to chips overseas (Rafe Rosner-Uddin/Financial Times) | https://www.techmeme.com/261216/p7#a261216p7
 - news | Techmeme | 2026-12-16 | OpenAI's Skydive could make computers far easier to use for people with disabilities and help a much larger group struggling with everyday computing tasks (Casey Newton/Platformer) | https://www.techmeme.com/261216/p8#a261216p8
+- news | Techmeme | 2026-12-16 | Sources: since Anthropic's crackdown, Chinese traders have enlisted intermediaries, many in Southeast Asia, to open and resell Claude accounts to Chinese buyers (Financial Times) | https://www.techmeme.com/261216/p9#a261216p9
+- news | Techmeme | 2026-12-16 | Woolworths delays the return of online shopping until 2027 after December cyberattacks exposed the personal records of ~50% of Australia's population (Shivangi Lahiri/Reuters) | https://www.techmeme.com/261216/p10#a261216p10
+- news | Techmeme | 2026-12-16 | Analysis: Nvidia has shed ~$2.9T of market value since peaking at $243/share in early October; NVDA ended Tuesday's regular trading session down 3.6% at $119.22 (Financial Times) | https://www.techmeme.com/261216/p11#a261216p11
+- news | Techmeme | 2026-12-16 | President Trump says Jensen Huang is "10 years ahead" of any competitor in chip development and warns that mistreating him could drive him to work for China (Rebecca Jones/Bloomberg) | https://www.techmeme.com/261216/p12#a261216p12
 - news | The Register | 2026-12-15 | Backblaze says AI hard disk shortage limits its choice of drives | https://www.theregister.com/storage/2026/12/15/backblaze-says-ai-hard-disk-shortage-limits-its-choice-of-drives/5316684
 - news | The Register | 2026-12-15 | Data-grabbing grinches target Sainsbury's Christmas food orders | https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723
 - news | The Register | 2026-12-15 | Apple delays Watch features that overheard more than wearers bargained for | https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696

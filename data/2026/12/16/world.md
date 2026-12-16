@@ -1,4 +1,4 @@
-# world — 2026-12-16 (Tokyo) — 168 items
+# world — 2026-12-16 (Tokyo) — 189 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-15 | OPEC says it is working to guarantee stability for oil producers and buyers | https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/15/opec-says-it-is-working-to-guarantee-stability-for-oil-producers-and-buyers?traffic_source=rss
@@ -72,8 +72,17 @@
 - news | Al Jazeera | 2026-12-16 | Death toll from India’s mine blast rises to at least 18 | https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss
 - news | Al Jazeera | 2026-12-16 | Algeria’s Olympic boxing champ Khelif wins first fight as a pro | https://www.aljazeera.com/video/newsfeed/2026/12/16/algerias-olympic-boxing-champ-khelif-wins-first-fight-as-a-pro?traffic_source=rss
 - news | Al Jazeera | 2026-12-16 | Displaced families returning to Iraq’s al-Awja find solidarity and struggle | https://www.aljazeera.com/news-analysis/2026/12/16/displaced-families-returning-to-iraqs-al-awja-find-solidarity-and-struggle?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Australia investigates wave of cyberattacks as Albanese urges AI safeguards | https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | India coal mine blast death toll rises to 18 | https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Should AI be shaped by faith? | https://www.aljazeera.com/video/doha-debates/2026/12/16/should-ai-be-shaped-by-faith?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Trump’s G20 photo lineup sparks debate as UK’s Burnham put at the back | https://www.aljazeera.com/news-analysis/2026/12/16/trumps-g20-photo-lineup-sparks-debate-as-uks-burnham-put-at-the-back?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | AI is opening a new frontier of exploitation in the Global South | https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | In India’s Assam, state-led demolitions leave Muslims homeless, vulnerable | https://www.aljazeera.com/news/2026/12/16/in-indias-assam-state-led-demolitions-leave-muslims-homeless-vulnerable?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | How Europe’s Palestine allies have moved to normalise ties with Israel | https://www.aljazeera.com/news/2026/12/16/how-europes-palestine-allies-have-moved-to-normalise-ties-with-israel?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Thousands gather in Thailand for Queen Mother Sirikit’s funeral | https://www.aljazeera.com/news/2026/12/16/thousands-gather-in-thailand-for-queen-mother-sirikits-cremation-rites?traffic_source=rss
 - news | BBC Asia | 2026-12-15 | Karan Johar on ending 'Koffee', single parenting and AI | https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-15 | Watch: Trying out South Korea's free official AI chatbot | https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss
+- news | BBC Asia | 2026-12-16 | India-US trade deal: What do both sides gain from the $500bn pact? | https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-16 | New Zealand lays manslaughter charges over Pike River mine disaster | https://www.bbc.co.uk/news/articles/ckx27depy2p6o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Three people injured after planes clip tails at JFK airport in New York | https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Tesla's self-driving system approved for whole of EU | https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss
@@ -97,6 +106,7 @@
 - news | DW World | 2026-12-15 | Israel's new PM Eisenkot stirs hopes, reservations across the region | https://www.dw.com/en/israel-s-new-pm-eisenkot-stirs-hopes-reservations-across-the-region/a-80231995?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-15 | Germany: Success of AfD puts democracy to the test | https://www.dw.com/en/germany-success-of-afd-puts-democracy-to-the-test/a-80229498?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-15 | Germany: Success of far-right AfD puts democracy to the test | https://www.dw.com/en/germany-success-of-far-right-afd-puts-democracy-to-the-test/a-80229498?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-16 | Europe, US and Australia increasingly buy cocaine from Latin America | https://www.dw.com/en/europe-us-and-australia-increasingly-buy-cocaine-from-latin-america/a-80231650?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-15 | ICC urges EU to act 'now' and protect it from looming US sanctions | https://www.france24.com/en/europe/20261215-icc-urges-eu-to-act-now-and-protect-it-against-looming-us-sanctions
 - news | France 24 | 2026-12-15 | This French town has been crowned Europe's 'Best Organic City' | https://www.france24.com/en/tv-shows/down-to-earth/20261215-this-french-town-has-been-crowned-europe-s-best-organic-city
 - news | France 24 | 2026-12-15 | Russia and Ukraine begin largest prisoner swap of war | https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says
@@ -113,6 +123,9 @@
 - news | France 24 | 2026-12-16 | Cuba pardons more than 700 prisoners in agreement with Vatican | https://www.france24.com/en/americas/20261216-cuba-pardons-more-than-700-prisoners-in-agreement-with-vatican
 - news | France 24 | 2026-12-16 | How Russia is moving its hybrid warfare into space | https://www.france24.com/en/technology/20261216-how-russia-is-moving-its-hybrid-warfare-into-space
 - news | France 24 | 2026-12-16 | French far-right party to attend Holocaust survivor’s tribute, defying family's wishes | https://www.france24.com/en/france/20261216-french-far-right-party-to-attend-holocaust-survivor-s-tribute-defying-family-s-wishes
+- news | France 24 | 2026-12-16 | Nvidia boss Huang admits to more affairs at closed-door hearing | https://www.france24.com/en/americas/20261216-nvidia-ceo-jensen-huang-acknowledges-more-affairs-nyt
+- news | France 24 | 2026-12-16 | PSG eye Intercontinental Cup double as Mamelodi Sundowns dream of upset | https://www.france24.com/en/tv-shows/sports/20261216-paris-sg-eye-intercontinental-cup-double-as-mamelodi-sundowns-dream-of-upset
+- news | France 24 | 2026-12-16 | Australian Woolworths says cyberattack-hit online shopping won’t be fixed until 2027 | https://www.france24.com/en/asia-pacific/20261216-australian-woolworths-says-cyberattack-hit-online-shopping-won-t-be-fixed-until-2027
 - news | NPR World | 2026-12-15 | Rescuers in India race to reach dozens trapped underground after mine blast | https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast
 - news | NPR World | 2026-12-15 | Trump puts himself at the center of G20 in Miami | https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways
 - news | NPR World | 2026-12-15 | Saddam Hussein's interrogator reveals intimate details about the fallen dictator | https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro
@@ -163,6 +176,14 @@
 - news | The Guardian World | 2026-12-16 | Burnham’s growth plans implausible without Heathrow expansion, says ex-NatWest chair | https://www.theguardian.com/business/2026/dec/16/burnham-growth-plan-implausible-without-heathrow-expansion-says-city-grandee
 - news | The Guardian World | 2026-12-16 | Share of pigs slaughtered using ‘cruel’ CO2 method nearly doubles since 2013 | https://www.theguardian.com/environment/2026/dec/16/pigs-animal-welfare-stun-carbon-dioxide-co2-slaughter-fsa
 - news | The Guardian World | 2026-12-16 | British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts | https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning
+- news | The Guardian World | 2026-12-16 | Australia cyber-attacks: what we know so far about the wave of data breaches | https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update
+- news | The Guardian World | 2026-12-16 | MPs ‘deeply disturbed’ UK’s has no plan for food supply disruptions | https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions
+- news | The Guardian World | 2026-12-16 | Israel’s new security minister vows prison reforms amid scabies outbreak | https://www.theguardian.com/world/2026/dec/16/israels-new-security-minister-vows-prison-reforms-amid-scabies-outbreak
+- news | The Guardian World | 2026-12-16 | Travelodge branded ‘uncharitable’ after axing bookings for rough sleepers in UK | https://www.theguardian.com/society/2026/dec/16/travelodge-axes-bookings-rough-sleepers-uk
+- news | The Guardian World | 2026-12-16 | Burnham unsure if UK should rejoin EU given unpredictable change in Europe | https://www.theguardian.com/politics/2026/dec/16/andy-burnham-unsure-uk-rejoin-eu-europe-brexit
+- news | The Guardian World | 2026-12-16 | Woolworths says online shopping won’t return until 2027 after cyber-attacks | https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks
+- news | The Guardian World | 2026-12-16 | UK inflation holds steady at 3.6% despite pressure from fuel and energy prices | https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates
+- news | The Guardian World | 2026-12-16 | UK’s first robotic stone carving factory aims to revive dwindling craft | https://www.theguardian.com/technology/2026/dec/16/first-robot-stone-carving-factory
 - official | UN News | 2026-12-15 | Security Council LIVE: ‘Libya must not become an arena for external conflict’ | https://news.un.org/feed/view/en/story/2026/12/1169006
 - official | UN News | 2026-12-15 | AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi | https://news.un.org/feed/view/en/story/2026/12/1169005
 - official | UN News | 2026-12-15 | Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds | https://news.un.org/feed/view/en/story/2026/12/1169007

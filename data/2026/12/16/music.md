@@ -1,4 +1,4 @@
-# music — 2026-12-16 (Tokyo) — 101 items
+# music — 2026-12-16 (Tokyo) — 106 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-15 | The 11 most unusual FREE VST plugins of 2026 | https://bedroomproducersblog.com/2026/12/15/unusual-free-plugins-2026/
@@ -10,6 +10,8 @@
 - news | Gearnews | 2026-12-16 | Polyend Tracker CE Update 1.1.0 Brings Community Contributions to the Series, New Synth Engine, More | https://www.gearnews.com/polyend-tracker-synth/
 - news | Gearnews | 2026-12-16 | u-he Tyrell Pro: Expanded and Revamped Virtual Analog Synth in Free Public Beta | https://www.gearnews.com/u-he-tyrell-pro-synth/
 - news | Gearnews | 2026-12-16 | Deal: GForce Software OB-EZ is Free! Plus Up to 70% Off Plugins and Bundles! | https://www.gearnews.com/deal-gforce-software-ob-ez-is-free/
+- news | Gearnews | 2026-12-16 | The Best Electronic Drums of 2026: Amazing New Beginner Sets and Mighty Pro-Level Monster Kits | https://www.gearnews.com/best-electronic-drums-drums-1/
+- news | Gearnews | 2026-12-16 | XLN Audio Addictive Drums Update v2.10: New Reverbs, Bus FX, and a Ton of New Presets | https://www.gearnews.com/xln-audio-addictive-drums-studio/
 - news | KVR Audio effects news | 2026-12-14 | Nick Scott Audio releases NS-bassSuite (VST3 & AU) | https://www.kvraudio.com/news/nick-scott-audio-releases-ns-basssuite-vst3-and-au-70584?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70584
 - news | KVR Audio instruments news | 2026-12-15 | Acrona Audio Houzy 35% off until December 31 | https://www.kvraudio.com/news/acrona-audio-houzy-35-off-until-december-31-70594?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70594
 - news | KVR Audio instruments news | 2026-12-15 | thephonoloop fades no. 01 20% off until 15 January 2027 | https://www.kvraudio.com/news/thephonoloop-fades-no-01-20-off-until-15-january-2027-70603?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70603
@@ -51,6 +53,7 @@
 - news | KVR new plugins & apps | 2026-12-16 | 22method Cleave | https://www.kvraudio.com/product/cleave-by-22method?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42369
 - news | KVR new plugins & apps | 2026-12-16 | 22method 22method All Plug-ins Bundle | https://www.kvraudio.com/product/22method-all-plug-ins-bundle-by-22method?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42370
 - news | KVR new plugins & apps | 2026-12-16 | makrofon OBSIDIAN | https://www.kvraudio.com/product/obsidian-by-makrofon?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42372
+- news | KVR new plugins & apps | 2026-12-16 | HavFun Audio Sonic 9 | https://www.kvraudio.com/product/sonic-9-by-havfun-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42373
 - news | Music Business Worldwide | 2026-12-15 | Vydia founder and CEO Roy LaManna exits; Co-Presidents Jenna Gaudio and Mark Gorman to lead gamma-owned company | https://www.musicbusinessworldwide.com/evydia-founder-and-ceo-roy-lamanna-exits-co-presidents-jenna-gaudio-and-mark-gorman-to-lead-gamma-owned-company/
 - news | Music Business Worldwide | 2026-12-15 | Google launches Lyria 4: An AI music model ‘built to work like a collaborator in the studio’ | https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/
 - news | MusicRadar | 2026-12-15 | “My feet are getting a little tired”: Dionne Warwick is retiring from live performance | https://www.musicradar.com/artists/singers-songwriters/my-feet-are-getting-a-little-tired-dionne-warwick-86-is-retiring-from-live-performance
@@ -94,6 +97,8 @@
 - news | Rekkerd | 2026-12-15 | Arturia launches Mix VOCALS vocal processor in collaboration with Yoad Nevo | https://rekkerd.org/arturia-launches-mix-vocals-vocal-processor-in-collaboration-with-yoad-nevo/
 - news | Rekkerd | 2026-12-15 | Dawesome LOVE 2 granular multi-effect plugin on sale for $42 USD | https://rekkerd.org/dawesome-love-2-granular-multi-effect-plugin-on-sale/
 - news | Rekkerd | 2026-12-16 | Sero Sounds releases Jeju_Geomungo sample library | https://rekkerd.org/sero-sounds-releases-jeju_geomungo-sample-library/
+- news | Rekkerd | 2026-12-16 | Basic Wavez releases Snarey Poppins multi-layer snare drum synthesizer & resynthesizer | https://rekkerd.org/basic-wavez-snarey-poppins-multi-layer-snare-drum-synthesizer-resynthesizer/
+- news | Rekkerd | 2026-12-16 | Native Instruments releases Scene: Saguaro cinematic instrument | https://rekkerd.org/native-instruments-releases-scene-saguaro-cinematic-instrument/
 - news | Synth Anatomy | 2026-12-15 | Baby Audio BA-Connect: a modular synth playground without the virtual Eurorack look and feel | https://synthanatomy.com/2026/12/baby-audio-ba-connect-modular-synth-playground-without-the-virtual-eurorack-look-and-feel.html
 - news | Synth Anatomy | 2026-12-15 | Akai MPC OS 3.11: intelligent sampling, expanded synthesis, and deeper sequencing | https://synthanatomy.com/2026/12/akai-mpc-os-3-11-intelligent-sampling-expanded-synthesis-and-deeper-sequencing.html
 - news | Synth Anatomy | 2026-12-15 | u-he Tyrell Pro is now in public beta: the popular free synth plugin Tyrell N6 gets a big brother | https://synthanatomy.com/2026/12/u-he-tyrell-pro-the-popular-free-synth-plugin-tyrell-n6-gets-a-big-brother.html

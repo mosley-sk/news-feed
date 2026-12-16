@@ -1,4 +1,4 @@
-# culture — 2026-12-16 (Tokyo) — 97 items
+# culture — 2026-12-16 (Tokyo) — 106 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-15 | How much 4DX is too much? We watched The Odyssey in 4DX to find out. | https://mashable.com/entertainment/the-odyssey-4dx
@@ -50,6 +50,12 @@
 - news | Mashable | 2026-12-15 | MrBeasts company wants to launch a dozen more YouTube channels | https://mashable.com/life/mrbeast-watchtime-studios-tastebuds-youtube
 - news | Mashable | 2026-12-15 | Avengers: Doomsday ruins Endgames legacy | https://mashable.com/entertainment/avengers-doomsday-review-spoiler-free
 - news | Mashable | 2026-12-15 | This 3-in-1 lifetime subscription has a file cleaner, antivirus, and VPN for $40 | https://mashable.com/tech/dec-15-tidy-my-mac-lifetime-subscription
+- news | Mashable | 2026-12-16 | NYT Connections hints today: Meanings for each word for Dec. 16, 2026 | https://mashable.com/entertainment/nyt-connections-hints-meanings-december-16-2026
+- news | Mashable | 2026-12-16 | NYT Connections hints today: Clues, answers for December 16, 2026 | https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-16-2026
+- news | Mashable | 2026-12-16 | NYT Strands hints, answers for December 16, 2026 | https://mashable.com/entertainment/strands-nyt-hint-december-16-2026
+- news | Mashable | 2026-12-16 | Wordle today: Answer, hints for December 16, 2026 | https://mashable.com/entertainment/wordle-today-answer-december-16-2026
+- news | Mashable | 2026-12-16 | Hurdle hints and answers for December 16, 2026 | https://mashable.com/entertainment/hurdle-hints-answers-december-16-2026
+- news | Mashable | 2026-12-16 | How to watch PSG vs. Mamelodi Sundowns online for free | https://mashable.com/entertainment/psg-mamelodi-sundowns-fifa-intercontinental-cup-2026-live-stream-for-free
 - news | Polygon | 2026-12-15 | The Game Awards’ Biggest Reveal Makes Its Original Trilogy Under $10 | https://www.polygon.com/ace-attorney-trilogy-next-chapter/
 - news | Polygon | 2026-12-15 | ‘Not Revisiting Nostalgia’: Star Wars: Starfighter Director Officially Sets the Tone for a New Era | https://www.polygon.com/star-wars-starfighter-director-slams-nostalgia/
 - news | Polygon | 2026-12-15 | 10 Incredible Fantasy TV Shows That Are 10/10 Masterpieces | https://www.polygon.com/10-incredible-fantasy-tv-shows-that-are-masterpieces/
@@ -98,3 +104,6 @@
 - news | Rolling Stone | 2026-12-15 | ‘Avengers: Doomsday’ Isn’t a Movie. It’s Supersized MCU Fan Service | https://www.rollingstone.com/tv-movies/tv-movie-reviews/avengers-doomsday-review-robert-downey-jr-1235659060/
 - news | Rolling Stone | 2026-12-15 | Mariah Carey Reveals Why She Said Yes to Super Bowl: ‘I Thought It Would Be An Iconic Moment’ | https://www.rollingstone.com/product-recommendations/lifestyle/mariah-carey-uber-courier-commercial-campaign-watch-video-1235676499/
 - news | Rolling Stone | 2026-12-16 | Timothy Busfield Child Sex Abuse Charges Refiled in New Mexico | https://www.rollingstone.com/tv-movies/tv-movie-news/timothy-busfield-child-sex-abuse-charges-refiled-new-mexico-1235676838/
+- news | Rolling Stone | 2026-12-16 | Sara Bareilles Donates $1 Million From Tour to Mental Health Organizations | https://www.rollingstone.com/music/music-news/sara-bareilles-donates-1-million-tour-mental-health-orgs-1235676865/
+- news | Rolling Stone | 2026-12-16 | Phoebe Bridgers Releases 57 Minutes of ‘Lost Demos’ | https://www.rollingstone.com/music/music-news/phoebe-bridgers-releases-lost-demos-album-1235676880/
+- news | Rolling Stone | 2026-12-16 | Jimmy Kimmel Recounts All of Trump’s ‘Prestigious, Made-Up Awards’ | https://www.rollingstone.com/tv-movies/tv-movie-news/jimmy-kimmel-donald-trump-prestigious-made-up-awards-1235676888/

@@ -1,20 +1,25 @@
 # Candidates — 2026-12-16 (Tokyo) — last 24h
-# 1828 items collected, 1793 after mutes, 1705 distinct stories; top stories per section below.
+# 2041 items collected, 2015 after mutes, 1873 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (237 stories)
+## world (231 stories)
 - 7.0 | news | 3 sources: BBC World; The Japan Times; France 24 | 2026-12-15 | Germany's first far-right premier since Nazi era to set up 'remigration' office | https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office
   > Germany's ​new far-right state ​premier, Ulrich Siegmund, pledged to press ahead with a ​hardline ‌immigration ⁠agenda in his first ‌parliamentary address in Saxony-Anhalt on ⁠Tuesday.
   also: https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss https://www.japantimes.co.jp/news/2026/12/16/world/german-premier-remigration-office/
+- 7.0 | news | 1 sources: France 24 | 2026-12-16 | Nvidia boss Huang admits to more affairs at closed-door hearing | https://www.france24.com/en/americas/20261216-nvidia-ceo-jensen-huang-acknowledges-more-affairs-nyt
+  > At a closed-door congressional hearing last week, Nvidia CEO Jensen Huang admitted to having sex with more foreign nationals than he had previously acknowledged, US media reported Tuesday. Huang acknowledged having a sexual relationship with a woman in Taiwan and at least one other foreign woman in addition to Alice Huang, an alleged Chinese spy.
 - 6.0 | news | 1 sources: Al Jazeera | 2026-12-16 | US Border Patrol agent charged with murder of Alex Pretti | https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss
   > US Border Patrol agent Jesus Ochoa, has been charged with the murder of Alex Pretti, an intensive care nurse shot dead.
   also: https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss
 - 4.0 | news | 1 sources: The Guardian World | 2026-12-15 | British table football champion held by ICE likely to be deported by Christmas | https://www.theguardian.com/us-news/2026/dec/15/callum-oakes-us-ice-detention-deported-christmas
   > Callum Oakes, 29, who was detained at New Orleans airport earlier this month, could face ban from US of up to 10 years A British table football champion who is detained in the US under an immigration crackdown by Donald Trump is expected to be deported by Christmas, his family has said. Callum Oakes, from Darlington, County Durham, was held by six enforcement officers at Louis Armstrong New…
+- 4.0 | news | 3 sources: Al Jazeera; France 24; Mashable | 2026-12-16 | PSG eye Intercontinental Cup double as Mamelodi Sundowns dream of upset | https://www.france24.com/en/tv-shows/sports/20261216-paris-sg-eye-intercontinental-cup-double-as-mamelodi-sundowns-dream-of-upset
+  > Paris Saint-Germain are facing South Africa's Mamelodi Sundowns to defend Intercontinental Cup title. No African club has ever won the competition.
+  also: https://www.aljazeera.com/sports/2026/12/15/african-champs-mamelodi-sundowns-eye-intercontinental-cup-shock-over-psg?traffic_source=rss https://mashable.com/entertainment/psg-mamelodi-sundowns-fifa-intercontinental-cup-2026-live-stream-for-free
 - 4.0 | official | 1 sources: UN News | 2026-12-15 | Cuba facing its ‘most difficult year’ in decades | https://news.un.org/feed/view/en/story/2026/12/1169010
-  > Health, water and food needs across Cuba have grown dramatically since US sanctions were tightened in January, in what may be the most difficult year in the country’s recent history, the UN’s top official there told journalists on Tuesday.
+  > Health, water and food needs across Cuba have grown dramatically since US sanctions were tightened in January, in what may be the most difficult year in the…
 - 4.0 | news | 1 sources: BBC World | 2026-12-16 | They built a $200m migrant bail empire - now they face disturbing allegations of abuse | https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss
   > Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.
 - 4.0 | news | 3 sources: BBC Asia; New York Times World; Al Jazeera | 2026-12-16 | Manslaughter Charges Filed in New Zealand Coal Mine Tragedy, 16 Years Later | https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html
@@ -29,20 +34,16 @@
   > Newborn conjoined twins in Gaza need urgent evacuation for complex surgery unavailable in the territory.
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-15 | UN report warns of AI safety risk to children’s safety | https://www.aljazeera.com/video/newsfeed/2026/12/15/un-report-warns-of-ai-safety-risk-to-childrens-safety?traffic_source=rss
   > A new UN report identifies 10 areas in which artificial intelligence could harm children.
-- 3.0 | news | 1 sources: DW World | 2026-12-15 | Can the US stop Nvidia's AI chips reaching China? | https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-world-4025-rdf
-  > How do Nvidia's advanced AI chips reach China despite US export controls? DW examines supply chain weaknesses, chip smuggling and Washington's efforts to…
-- 3.0 | news | 1 sources: France 24 | 2026-12-15 | ICC urges EU to act 'now' and protect it from looming US sanctions | https://www.france24.com/en/europe/20261215-icc-urges-eu-to-act-now-and-protect-it-against-looming-us-sanctions
-  > The International Criminal Court (ICC) on Tuesday called on the EU to help it keep operating in the face of US sanctions which will come into force in April.…
 
-## japan (104 stories)
+## japan (102 stories)
 - 6.0 | news | 1 sources: Nikkei Asia |  | Fed tightening dims outlook for another US-Japan yen intervention | https://asia.nikkei.com/business/markets/currencies/fed-tightening-dims-outlook-for-another-us-japan-yen-intervention
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-16 | Bank of Japan set to take rates to 31-year high | https://www.japantimes.co.jp/business/2026/12/16/economy/boj-dec-meeting-preview/
   > With inflation elevated, the economy recovering and the yen weak, the market is betting that an increase to 1.5% on Friday is almost a certainty.
+- 5.5 | news | 2 sources: The Japan Times; Japan Today | 2026-12-16 | Japan's imports soar as energy costs rise, resulting in a bigger trade deficit | https://japantoday.com/category/business/japan%27s-imports-soar-as-energy-costs-rise-resulting-in-a-bigger-trade-deficit
+  > Japan said Wednesday it recorded its eighth straight month of trade deficits, logging a 1.22 trillion yen negative balance in November, as the soaring costs of energy imports…
+  also: https://www.japantimes.co.jp/business/2026/12/16/economy/trade-deficit-november/
 - 5.0 | news | 1 sources: Japan Today | 2026-12-15 | Japan to delay replacing Aegis destroyers as budget pressures bite, sources say | https://japantoday.com/category/politics/exclusive-japan-to-delay-replacing-aegis-destroyers-as-budget-pressures-bite-sources-say
   > Japan plans to delay replacing four aging Aegis missile defense destroyers by several years as budget pressures force Tokyo to rethink its military spending ‌priorities, three people familiar with…
-- 4.5 | news | 2 sources: The Japan Times; Japan Today | 2026-12-15 | North Korea to revise nuclear buildup plans; names Japan as target | https://japantoday.com/category/politics/north-korea-to-revise-nuclear-buildup-plans-names-japan-as-target
-  > North Korea plans to revise its nuclear buildup goals in response to what it says are growing military threats from the US, South Korea and Japan, state media…
-  also: https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/north-korea-japan-target-nuclear/
 - 4.0 | news | 3 sources: France 24; The Japan Times; Japan Today | 2026-12-15 | Zelensky says he is ready to step down if Russia ends the war | https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war
   > Ukraine's President Volodymyr ​Zelensky in an exclusive interview with Reuters on Tuesday said that ​he would be willing to step aside and forgo future ​elections ‌if Russia ⁠agrees to stop its war. Zelensky also ⁠rejected Russian President Vladimir Putin's claims that the ​Ukrainian government is illegitimate, describing them as a pretext for Moscow to prolong the conflict.
   also: https://www.japantimes.co.jp/news/2026/12/16/world/politics/zelenskyy-step-down-russia-war/ https://japantoday.com/category/world/exclusive-zelenskiy-says-he-is-ready-to-step-down-if-russia-stops-the-war
@@ -52,11 +53,12 @@
   > The U.S. currency last surpassed ¥162 on July 30. The weak yen at the time prompted the Japanese government and the Bank of Japan to intervene.
 - 3.0 | news | 1 sources: Japan Today | 2026-12-15 | OpenAI's leaders are pushing for a new federal agency to regulate AI tech | https://japantoday.com/category/tech/openai%27s-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech
   > OpenAI's top executives will be in Washington on Tuesday to outline their ideas for a new U.S. government agency to help regulate artificial intelligence…
-- 3.0 | news | 1 sources: The Japan Times | 2026-12-15 | EU sanctions on Russian athletes creates crisis for sports federations | https://www.japantimes.co.jp/sports/2026/12/15/more-sports/eu-sanctions-olympics-russia/
-  > With hundreds of LA 2028 Olympic qualifiers — many in Europe — across all sports to be staged over the next 18 months, events are expected to be impacted by…
 - 2.5 | news | 2 sources: Japan Today; Al Jazeera | 2026-12-15 | Militants fire on vehicles on coastal highway in southwestern Pakistan, killing 10 civilians | https://japantoday.com/category/world/militants-fire-on-vehicles-on-coastal-highway-in-southwestern-pakistan-killing-10-civilians
   > Militants opened fire on vehicles along a coastal highway in southwestern Pakistan on Tuesday, killing 10 civilians and wounding three people, officials said.…
   also: https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss
+- 2.5 | news | 2 sources: Japan Today; The Japan Times | 2026-12-15 | World leaders chart own course, expose rifts with Trump at G20 | https://japantoday.com/category/world/world-leaders-chart-own-course-expose-rifts-with-trump-at-g20
+  > World leaders took steps to chart their own course at U.S. President Donald Trump's G20 summit in Florida where three major trading partners forged closer ties…
+  also: https://www.japantimes.co.jp/news/2026/12/16/world/politics/world-leaders-trump-g20/
 
 ## markets (109 stories)
 - 9.0 | news | 3 sources: CNBC Top News; Wired; Rolling Stone | 2026-12-15 | Border Patrol Agent Charged With Murder in Alex Pretti’s Killing | https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/
@@ -82,7 +84,7 @@
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-15 | Wall Street strategists see an AI bull market revival in 2027. Here's what they're predicting | https://www.cnbc.com/2026/12/15/sp-500-2027-wall-street-strategist-survey-ai-outlook.html
   > CNBC's annual market strategist survey shows that the S&P 500 is in for a double-digit climb next year.
 
-## tech (300 stories)
+## tech (295 stories)
 - 10.0 | news | 3 sources: Techmeme; CNBC Top News; The Japan Times | 2026-12-16 | Sources: Jensen Huang admitted at a classified House hearing last week to having sex with more foreign nationals than he'd acknowledged, including one in Taiwan (New York Times) | https://www.techmeme.com/261215/p49#a261215p49
   > New York Times : Sources: Jensen Huang admitted at a classified House hearing last week to having sex with more foreign nationals than he'd acknowledged, including one in Taiwan — The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent discrepancies under oath to congressional committees.
   also: https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html https://www.japantimes.co.jp/business/2026/12/16/tech/nvidia-huang-sex-foreign-women/
@@ -117,7 +119,10 @@
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-16 | ReScope-H: Breakpoint-Driven Minimal-Disruption Plan Repair for Heterogeneous Multi-Robot Collaboration | https://arxiv.org/abs/2612.23704
   > Heterogeneous multi-robot teams frequently fail during long-horizon execution when local physical disturbances, such as partially closed doors, blocked…
 
-## science (144 stories)
+## science (161 stories)
+- 8.5 | journal | 1 sources: PNAS | 2026-12-11 | Phenotypic noise drives evolutionary dynamics in adapting populations | https://www.pnas.org/doi/abs/10.1073/pnas.2623381123?af=R
+  > Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceFor over six decades, diffusion approximations in evolutionary dynamics have enabled fundamental results and methods in population genetics, for example, by helping form the basis of many predictive frameworks for microbial evolution. However, ...
+  also: https://www.pnas.org/doi/abs/10.1073/iti5026123?af=R https://www.pnas.org/doi/abs/10.1073/pnas.2641327123?af=R
 - 5.0 | news | 1 sources: Phys.org | 2026-12-15 | Stabilizing the tail: Toward the development of longer-lasting mRNA therapeutics | https://phys.org/news/2026-12-stabilizing-tail-longer-mrna-therapeutics.html
   > When the COVID-19 global pandemic created a need for rapid vaccine development, mRNA technology came to the rescue. Unfortunately, while beneficial for inducing immunity, the technique is hampered by the relatively short duration of protein expression once an mRNA therapeutic has been administered, a challenge that researchers have been keen to solve.
 - 4.5 | journal | 1 sources: Nature | 2026-12-15 | Who gets trusted access to frontier AI during a disease outbreak? | https://www.nature.com/articles/d41586-026-04086-9
@@ -127,7 +132,7 @@
 - 4.5 | journal | 1 sources: Nature Communications | 2026-12-16 | Geometry-entropy-interaction coupling enables halide homogenization of bromide-rich wide-bandgap perovskites for high-performance tandem solar cells | https://www.nature.com/articles/s41467-026-80470-3
   > Nature Communications, Published online: 16 December 2026; doi:10.1038/s41467-026-80470-3 Halide segregation challenges bromide-rich perovskites. Chen et al. show that geometry-entropy-interaction coupling via rubidium/dimethylammonium co-incorporation tunes lattice properties and homogenizes halides from nucleation, yielding a 1.88 eV perovskite photovoltaic with a 1.42 V open-circuit voltage.
 - 4.5 | journal | 1 sources: Nature Communications | 2026-12-15 | Subregional somatostatin-expressing neurons in thalamic reticular nucleus differentially modulate propofol anesthesia in adult male mice | https://www.nature.com/articles/s41467-026-80968-w
-  > Nature Communications, Published online: 15 December 2026; doi:10.1038/s41467-026-80968-w How thalamic reticular nucleus (TRN) modulates consciousness is not fully understood. Here authors show that somatostatin neurons in the TRN act oppositely in propofol anesthesia: anterior TRN neurons resist unconsciousness, whereas posterior TRN ones promote it, via distinct higher-order thalamic targets…
+  > Nature Communications, Published online: 15 December 2026; doi:10.1038/s41467-026-80968-w How thalamic reticular nucleus (TRN) modulates consciousness is not…
 - 4.5 | journal | 1 sources: Nature Communications | 2026-12-15 | Children Learning About Second-hand Smoke (CLASS III) : Cluster randomised controlled trial of a school-based smoke-free intervention in Bangladesh and Pakistan | https://www.nature.com/articles/s41467-026-77902-5
   > Nature Communications, Published online: 15 December 2026; doi:10.1038/s41467-026-77902-5 Authors report a two-arm, cluster-randomised open-label superiority…
 - 4.0 | news | 1 sources: Phys.org | 2026-12-15 | A new wave of 'Mach-making': New insights into the mechanisms of Mach-like wave generation | https://phys.org/news/2026-12-mach-insights-mechanisms-generation.html
@@ -136,32 +141,32 @@
   > Australia is "virtually certain" to get hotter in the coming years, stoking longer wildfires while worsening droughts and marine heat waves that leach life…
 - 4.0 | news | 1 sources: Phys.org | 2026-12-15 | Even below the ocean's surface, heat waves affect ecosystems | https://phys.org/news/2026-12-ocean-surface-affect-ecosystems.html
   > Climate change has led to more frequent marine heat waves, periods of increased ocean temperature. These heat waves could have large implications for marine…
-- 4.0 | news | 1 sources: Phys.org | 2026-12-15 | Reading spin waves with simple circuits improves computing while cutting measurements | https://phys.org/news/2026-12-simple-circuits.html
-  > A joint research team from NIMS and Tokyo University of Science developed spectral dynamics reservoir computing (SDRC), a new approach that achieves both…
 
-## physics (114 stories)
+## physics (187 stories)
 - 5.5 | journal | 1 sources: Physical Review Letters | 2026-12-14 | Van Cittert–Zernike Theorem in Nonlinear Wave Mixing | http://link.aps.org/doi/10.1103/6qdv-9cg2
   > Author(s): Zihao Pang and Ady Arie Nonlinear optical interactions are typically driven by coherent sources. Recently, however, incoherent sources have also been shown to offer new opportunities in nonlinear optics. Here we study the effects of the source incoherence in second harmonic generation. We derive and experimentally validate… [Phys. Rev. Lett. 137, 253802] Published Mon Dec 14, 2026
 - 4.5 | journal | 1 sources: Physical Review Letters | 2026-12-14 | Atomically Resolved Photoenhanced Defect Tolerance in Metal-Organic Hybrid Perovskites | http://link.aps.org/doi/10.1103/m7wy-q3r3
   > Author(s): Hung-Chang Hsu, Huai-En Chen, Li-Sheng Lin, Ming-Hao Chen, Yan-Ruei Lin, Hao-Yu Chen, Yu-Wei Chang, Dorothee S. Rosenzweig, Raman Sankar, Chun-Wei Chen, Jyh-Pin Chou, Philipp Ebert, Rafal E. Dunin-Borkowski, Michael Schnedler, and Ya-Ping Chiu Understanding defect physics under operational conditions is essential for advancing perovskite photovoltaics, as traditional dark-state…
-- 4.5 | preprint | 1 sources: arXiv physics.app-ph | 2026-12-15 | A programmable acoustic analogue of stochastic measurement | https://arxiv.org/abs/2612.22520
-  > Classical waves can emulate coherent quantum dynamics, yet a dynamical analogue of measurement must also connect stochastic state selection with outcome statistics. Here we realize a programmable acoustic analogue in a pair of coupled cavities with state-dependent feedback and noise. A deterministic gain scan reveals competition between coherent coupling and gain contrast, producing dynamics…
-- 4.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-15 | Generalized Rooted Products Approximate Base Graph at Any Layer | https://arxiv.org/abs/2612.19592
-  > We study the continuous-time quantum walks on the generalized Cartesian product of graphs, viewed as a generalization of the rooted product that allows multiple base graphs. We give sufficient conditions on the generalized Cartesian product for layer-wise approximation of the quantum walk using any linear combination of the adjacency matrices of the base graphs as Hamiltonian. Finally, we…
-- 4.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-15 | Hardware-Aware Quantum Compilation for Mixed-Sign Multilevel Retail Pricing | https://arxiv.org/abs/2612.19771
-  > Multilevel retail pricing with competing substitute (cannibalization) and complementary (halo) cross-elasticities defines a frustrated spin system under global linear constraints. We simulate its compilation, classically, for quantum annealers (simulated annealing on quantized, noisy Ising Hamiltonians) and for gate-model processors running the quantum alternating operator ansatz (QAOA).…
+- 4.5 | preprint | 1 sources: arXiv physics.app-ph | 2026-12-16 | Chiromagnonics: Enantiomer selective asymmetry in spin wave propagation in planar chiral nanostructures | https://arxiv.org/abs/2612.23982
+  > We ask the question: can spin wave propagation be tailored through artificial geometric chirality? When chirality coexists with magnetic order, it gives rise to asymmetric properties for counter propagating waves --- chiromagnonics, with an asymmetry set by the wave vector direction and geometric handedness of the local spin orientation. Using micromagnetic simulations, we investigated…
+- 4.5 | preprint | 1 sources: arXiv physics.app-ph | 2026-12-16 | Cryogenic Amplification, Sensing, and Frequency Mixing Using a Shunted Superconducting Heater Nanocryotron | https://arxiv.org/abs/2612.24161
+  > Superconducting circuits offer a promising platform for high speed, low power cryogenic signal processing and computation. This study demonstrates a Josephson junction-free superconducting device architecture based on a thermally coupled, resistively shunted nanowire that enables multifunctional cryogenic signal processing. The architecture in this work can be harnessed for amplification, mixing,…
+- 4.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-16 | Deterministic Preparation of GKP Qudits with Indefinite Causal Order | https://arxiv.org/abs/2612.23181
+  > We develop a deterministic route to finite-energy Gottesman--Kitaev--Preskill (GKP) qudit states from vacuum through indefinite causal order. A quantum switch coherently superposes the two orders of parity and displacement, allowing control measurement to turn their interference into non-Gaussian filters. Adaptive readout combines these filters into a localized grid for every preparation history,…
 
-## materials (56 stories)
+## materials (94 stories)
 - 4.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-15 | Electrodynamics of magnetostatic waves in the YIG layer and in 1D magnonic crystals | https://arxiv.org/abs/2612.19946
   > An electrodynamic method for crosslinking (matching) waves and obtaining dispersion characteristics in an arbitrary direction of an external magnetic field for a shielded and free ferrite layer, as well as for a 1D magnon crystal, is considered. Layer transfer matrices, dispersion equations, electrodynamic calculations of dispersion and losses with allowance for dissipation and their comparison…
-- 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-15 | Linking Ionic Redistribution to Efficiency and Short-Circuit Current in Fast and Stabilized Current-Voltage Scans of Perovskite Solar Cells | https://arxiv.org/abs/2612.19639
-  > In perovskite solar cells, the difference in power conversion efficiency ($\Delta$PCE) or short-circuit current ($\Delta J_\mathrm{sc}$) between fast and stabilized $J-V$ scans is commonly used to estimate the ionic loss. However, the relationship between this ionic loss and the corresponding ionic state is not well understood, and the different behavior of $\Delta$PCE and $\Delta J_\mathrm{sc}$…
-- 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-15 | Near-universal acceleration factors and orthogonal stability tests for Perovskite Optoelectronics | https://arxiv.org/abs/2612.21500
-  > Operational lifetime, an important performance metric of perovskite light emitting diodes (PeLEDs), is usually estimated through accelerated tests under various luminances. Multiple experiments indicate that the corresponding acceleration factor ($m$) is nearly universal with $1.5 <2.0$. However, the physical origins of this scaling exponent are yet to be elucidated and hence the existing…
-- 2.5 | journal | 1 sources: Nature Materials | 2026-12-15 | Bacteria trigger lipopeptide assembly for immune memory | https://www.nature.com/articles/s41563-026-02831-z
-  > Nature Materials, Published online: 15 December 2026; doi:10.1038/s41563-026-02831-z A pathogen-triggered lipopeptide reorganizes extracellular DNA into a durable scaffold that clears drug-resistant bacteria and trains innate immunity against later infection.
+- 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-16 | Maraging of LPBF Ti-6242S investigated by tensile testing and correlative atom probe tomography and transmission electron microscopy | https://arxiv.org/abs/2612.23523
+  > Laser powder bed fusion (LPBF) produces Ti-6242S with a hierarchical martensitic ($\alpha'$) microstructure whose response to post-build ageing remains incompletely understood, particularly regarding $\beta$ precipitation, solute redistribution and mechanical behaviour. LPBF Ti-6242S was aged at 598 $^\circ$C for 8 h, here termed maraging, and its microstructure, tensile properties and local…
+- 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-16 | FACTO-ACKS2: A charge-density-informed machine learning interatomic potential for reactive electrode-electrolyte interfaces | https://arxiv.org/abs/2612.23832
+  > Machine learning interatomic potentials (MLIPs) have substantially advanced atomistic simulations of bulk materials, yet their application to lithium-ion battery solid-electrolyte interfaces (SEIs) remains challenging. Electrochemical reactions involve charge transfer, interfacial polarization, and variable ionic charge states, thus demanding an explicitly long-range electrostatic interaction…
+- 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-16 | Self-Iterating Scientific Agent for Electronic-Structure and Quantum-Transport Research: Chirality-Wide Case Study on Carbon Nanotubes | https://arxiv.org/abs/2612.24180
+  > Multi-stage electronic-structure and quantum-transport simulations require continuous coordination across calculation, physical diagnosis, parameter refinement, and theoretical interpretation, yet existing workflows still rely on brittle scripting and expert intervention to prevent silent failures across heterogeneous codes. Here, we present DeePTB-Pilot, a host-decoupled, self-iterating…
 
-## biology (61 stories)
+## biology (70 stories)
+- 4.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-15 | Phylogeny-guided framework for combinatorial natural product diversification | https://www.biorxiv.org/content/10.64898/2026.12.14.773958v1?rss=1
+  > Non-ribosomal peptide synthetases (NRPSs) are biosynthetic assembly lines that generate diverse natural products with often promising biological activities. Due to their modular nature, NRPSs can be engineered applying synthetic biology methods, but engineering success is still difficult to predict. Here, we developed a scalable platform combining DNA- and protein-level combinatorics for…
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-15 | Neural representations of cognition in Brocas area | https://www.biorxiv.org/content/10.64898/2026.12.07.772117v1?rss=1
   > Brocas area has been linked to speech and language for more than a century, yet lesions confined there rarely result in lasting speech deficits. To clarify its role, we deeply sampled multiunit spiking activity from Brocas area in two BrainGate2 clinical trial participants. During spoken repetition, activity carried little information about single words (even in language-responsive sites),…
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-15 | Mighty Mouse: a pose foundation model for head-fixed mice that adapts without forgetting | https://www.biorxiv.org/content/10.64898/2026.12.09.772775v1?rss=1
@@ -171,11 +176,9 @@
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-15 | Neurofilament light chain as a biomarker for neurodegeneration in glaucoma | https://www.biorxiv.org/content/10.64898/2026.12.09.771534v1?rss=1
   > Glaucoma causes irreversible blindness via retinal ganglion cell degeneration, yet diagnostics miss early disease until clinically detectable structural loss accumulates. Although neurofilament light chain (NfL) release reflects axonal injury, human studies confounded by aging and neurological comorbidities leave this link unresolved. Here, we integrate aqueous humor (AH) and serum NfL assays…
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-15 | Single-cell transcriptomic profiling of the developing human cortex in 22q11.2 deletion syndrome | https://www.biorxiv.org/content/10.64898/2026.12.11.772975v1?rss=1
-  > 222q11.2 deletion syndrome (22q11.2DS) is the most diagnosed human microdeletion and the single strongest genetic risk factor for schizophrenia, yet the cellular and molecular changes that predispose the developing human brain to neuropsychiatric diseases remain poorly defined. Here we present a single-cell RNA-sequencing (scRNA-seq) resource of human fetal cortical tissue at 15 weeks and 6 days…
-- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-15 | The paroxysmal extreme pain disorder associated NaV1.7 variant F1462V enhances evoked but not spontaneous activity in human iPSC-derived sensory neurons | https://www.biorxiv.org/content/10.64898/2026.12.08.772214v1?rss=1
-  > Paroxysmal extreme pain disorder (PEPD) is a rare inherited pain disorder caused by gain-of-function variants in SCN9A, encoding the voltage-gated sodium…
+  > 222q11.2 deletion syndrome (22q11.2DS) is the most diagnosed human microdeletion and the single strongest genetic risk factor for schizophrenia, yet the…
 
-## health (159 stories)
+## health (168 stories)
 - 6.5 | preprint | 1 sources: medRxiv (all) | 2026-12-15 | Association of Common Infections With Accelerated Epigenetic Aging in the Baltimore Epidemiologic Catchment Area Study Follow-Up | https://www.medrxiv.org/content/10.64898/2026.12.14.26370420v1?rss=1
   > We examined whether seropositivity to five common, persistent infections was associated with epigenetic age acceleration in older adults from the population-based Baltimore Epidemiologic Catchment Area Study. Data were drawn from waves 4 (2003-2004) and 5 (2016-2022). Multivariable linear models were used to assess whether seropositivity to Toxoplasma gondii (TOX), cytomegalovirus (CMV),…
 - 5.5 | preprint | 1 sources: medRxiv (all) | 2026-12-15 | Habit-Constrained Dynamic Optimization of Plant-Based Dietary Strategies for Disability Prevention in Older Adults: A Deep Reinforcement Learning Study | https://www.medrxiv.org/content/10.64898/2026.12.12.26370133v1?rss=1
@@ -206,17 +209,17 @@
 - 1.0 | news | 1 sources: Electrek | 2026-12-15 | Buick Electra is going global – but will this Chinese-built EV come to the US? | https://electrek.co/2026/12/15/buick-electra-is-going-global-but-will-this-chinese-built-ev-come-to-the-us/
   > GM announced plans to launch its Buick Electra plug-in vehicles globally this morning, marking the start of the global expansion of the company’s Made-in-China electric cars and ultimately begging the question: will America get a taste ? more…
 
-## space (41 stories)
+## space (59 stories)
+- 5.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-16 | Compositional mapping of Saturn's mid-sized icy moon Dione | https://arxiv.org/abs/2612.24125
+  > Saturn's icy moons are characterised by icy surfaces affected by endogenous activity and exogenous processes, such as cratering events, UV irradiation, accumulation of E-ring particles, and weathering from the interaction with solar wind particles, interplanetary dust, and energetic particles trapped in Saturn's magnetosphere. The agents darkening the surfaces of Saturn's icy moons are possibly…
+- 4.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-16 | Shine Bright Like a Sub-Neptune: Explaining GJ 1214 b's High Bond Albedo with Coupled Aerosol Microphysics and the Reflected Light Phase Integral | https://arxiv.org/abs/2612.24871
+  > The elevated Bond albedo and flat panchromatic transmission spectrum of the benchmark sub-Neptune GJ 1214 b present a challenge that aerosol models have struggled to simultaneously explain. Here, we study how microphysical clouds, hazes, and their interactions shape the reflected light of warm sub-Neptunes, using a grid of coupled cloud-haze CARMA simulations spanning a wide range of…
 - 4.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-15 | The inner gas-disc dispersal timescale in Orion | https://arxiv.org/abs/2612.21868
   > The rate at which pre-main-sequence (PMS) stars stop accreting gas from their protoplanetary discs sets the timescale available for giant-planet formation. Most of the studies published so far of this timescale rely on heterogeneous compilations of clusters observed with different instruments, disc diagnostics, and age scales, and have recently been questioned as being biased by…
 - 4.0 | institute | 1 sources: ESA top news | 2026-12-15 | ESA Member States make historic decision for Europe’s future in space exploration | https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration
   > Meeting in Rome on 15 December, ESA Member States have taken important steps towards developing a European capability to transport astronauts into space, strengthening Europe’s presence on the Moon and preparing a sustained robotic exploration of Mars.
-- 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-15 | TESS Mission Update. I. Science Overview | https://arxiv.org/abs/2612.19254
-  > Since its launch in 2018, NASA's Transiting Exoplanet Survey Satellite (TESS) has been conducting an all-sky survey for transiting planets orbiting bright, nearby stars. By design, TESS targets stars that are amenable to detailed follow-up observations to determine planetary masses, orbital parameters, and atmospheric properties. In parallel, TESS provides high-cadence optical photometry for a…
-- 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-15 | Astrometric Reconnaissance of Exoplanetary Systems (ARES). II. Multi-observatory astrometry and characterization of WISE J085510.83$-$071442.5 | https://arxiv.org/abs/2612.19267
-  > We present the second paper of the Astrometric Reconnaissance of Exoplanetary Systems (ARES) project, focusing on the nearest known Y dwarf, WISE J085510.83$-$071442.5 (hereafter W0855--07). We combined multi-epoch Hubble Space Telescope (HST), JWST, and Spitzer Space Telescope observations to derive high-precision astrometric parameters. We refined the astrometric parameters with respect to the…
-- 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-15 | A Pyroclastic Origin for Prometheus-Type Plumes on Io | https://arxiv.org/abs/2612.19443
-  > Volcanic plumes help resurface Jupiter's moon Io, but the eruption mechanism, pyroclast sizes, and volatile content of dusty plumes such as the long-lived Prometheus plume are poorly understood. We propose a multi-stage explosive eruption model for large, vertical, dusty Io plumes and fit the plumes it predicts to Voyager 1 (1979), Galileo (1996-1999), and New Horizons (2007) images of…
+- 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-16 | The Geoscience and Observables of Hot Rocky Exoplanets | https://arxiv.org/abs/2612.23114
+  > The launch and early success of the James Webb Space Telescope (JWST) have opened the first practical observational window into the atmospheres and surfaces of rocky exoplanets. In the near term, the most accessible targets are warm to hot rocky planets that transit small M-dwarf stars, for which transmission spectra, secondary eclipses, and phase curves can probe the presence or absence of…
 
 ## audio (52 stories)
 - 6.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-15 | Fish Audio Automatic Turn Detection Technical Report | https://arxiv.org/abs/2612.21921
@@ -228,19 +231,21 @@
 - 4.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-15 | SpaceSlot: Source-Aware Perception and Language Reasoning for Dynamic Binaural Scenes | https://arxiv.org/abs/2612.22501
   > Recent spatial audio-language models have begun to address dynamic scenes, yet grounding language in source-level spatial structure remains difficult when multiple sources move and overlap over time. Existing datasets provide limited support for reasoning over binaural scenes with source-level trajectories over azimuth, elevation, and distance, together with concurrently moving sources. Moreover,…
 
-## music (120 stories)
+## music (124 stories)
 - 7.0 | news | 3 sources: Rekkerd; KVR Audio top stories; Gearnews | 2026-12-15 | Baby Audio Releases BA-Connect Beta - Open-World Music Lab | https://www.kvraudio.com/news/baby-audio-releases-ba-connect-beta---open-world-music-lab-70590?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70590
   > Baby Audio has released BA-Connect , an open-world music lab. Baby Audio says BA-Connect lets users build the synthesizer of their dreams for use as a plugin instrument – as well as full multitrack arrangements in the BA-Connect standalone app. They says that, unlike in a traditional DAW, tracks are not isolated from one another but can fluidly share sound generators, effects and modulators…
   also: https://rekkerd.org/baby-audio-introduces-ba-connect-open-world-music-creation-platform/ https://www.gearnews.com/baby-audio-ba-connect-synth/
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-16 | Daishin Sakuma Ballistics | https://www.kvraudio.com/product/ballistics-by-daishin-sakuma?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42364
   > Ballistics meters everything your Mac plays — Spotify, Apple Music, YouTube, your DAW — on photorealistic moving-coil VU needles and studio bar meters in real time. On macOS 14.2 and later it reads system audio directly via the Core Audio process tap, with no virtual audio driver needed. Older Macs (macOS 11–14.1) are supported via BlackHole 2ch. Five meter types, each independently selectable…
+- 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-16 | HavFun Audio Sonic 9 | https://www.kvraudio.com/product/sonic-9-by-havfun-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42373
+  > Sonic 9 is a free kick drum and 808 synthesizer for Windows, as a VST3 instrument plug-in and a standalone application, from techno to trap. It builds a kick from five layers. A click and a sample give the attack, a sine body falls in pitch like a 909 kick, an 808-style sub reads the phase of that body (so the two never beat against each other), and a rumble rolls behind them, fed by the kick…
 - 6.0 | news | 1 sources: KVR Audio effects news | 2026-12-14 | Big Man Labs updates Big Listen to v1.2 - Spotify Integration A/B Referencing | https://www.kvraudio.com/news/big-man-labs-updates-big-listen-to-v1-2---spotify-integration-a-b-referencing-70581?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70581
   > Big Man Labs has released Big Listen v1.2, an update to its A/B reference plugin for mixing and mastering. The main new feature is Spotify references. A reference slot can now hold a track from the Spotify desktop app. Drag a track from Spotify onto a slot, or paste its link, and Big Listen starts and stops it with your transport, brings it down to the level of your mix with Match, and meters it…
 - 5.5 | news | 2 sources: MusicRadar; MusicTech | 2026-12-15 | “The biggest launch in our company’s 7-year history”: Baby Audio’s BA-Connect lets you use its proprietary tech to design the “synth of your dreams” | https://musictech.com/news/gear/ba-connect-baby-audio/
   > “In a world where music creation is becoming more automated, BA-Connect is our vision of the antidote,” the brand explains. The post “The biggest launch in our company’s 7-year history”: Baby Audio’s BA-Connect lets you use its proprietary tech to design the “synth of your dreams” appeared first on MusicTech .
   also: https://www.musicradar.com/music-tech/baby-audios-ba-connect-lets-you-design-the-synth-of-your-dreams-with-51-modules-and-a-blank-canvas-and-its-free-for-a-limited-time
 - 5.5 | news | 2 sources: KVR new plugins & apps; KVR Audio top stories | 2026-12-15 | Audio Hertz releases Mo.pre Ladder Filter and Distortion Plugin (VST3, AU & AAX) | https://www.kvraudio.com/news/audio-hertz-releases-mo-pre-ladder-filter-and-distortion-plugin-vst3-au-and-aax-70599?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70599
-  > Audio Hertz has released Mo.pre , a distortion plugin inspired by a hardware overdrive pedal built around the same type of ladder filter found in classic analog synthesizers. Mo.pre combines neural-modeled overdrive with a resonant ladder filter and a dedicated Tone control. The Drive, Filter, and Tone controls work together to shape both the amount and character of the distortion. A Peak switch…
+  > Audio Hertz has released Mo.pre , a distortion plugin inspired by a hardware overdrive pedal built around the same type of ladder filter found in classic…
   also: https://www.kvraudio.com/product/mo-pre-ladder-filter-and-distortion-by-audio-hertz?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42334
 - 5.5 | news | 2 sources: MusicRadar; Rekkerd | 2026-12-15 | Arturia launches Mix VOCALS vocal processor in collaboration with Yoad Nevo | https://rekkerd.org/arturia-launches-mix-vocals-vocal-processor-in-collaboration-with-yoad-nevo/
   > Arturia has announced the release of an all-in-one vocal processor developed with London-based producer and mix engineer Yoad Nevo. Built around the vocal…
@@ -248,18 +253,17 @@
 - 5.5 | news | 2 sources: Synth Anatomy; Gearnews | 2026-12-15 | u-he Tyrell Pro is now in public beta: the popular free synth plugin Tyrell N6 gets a big brother | https://synthanatomy.com/2026/12/u-he-tyrell-pro-the-popular-free-synth-plugin-tyrell-n6-gets-a-big-brother.html
   > u-he Tyrell Pro is now in public beta: the big brother of the popular free Synthesizer plugin Tyrell N6 with new features. In early December, u-he announced a…
   also: https://www.gearnews.com/u-he-tyrell-pro-synth/
+- 5.5 | news | 2 sources: Gearnews; KVR Audio top stories | 2026-12-15 | XLN Audio updates Addictive Drums 2 with new Core kit and 250+ presets | https://www.kvraudio.com/news/xln-audio-updates-addictive-drums-2-with-new-core-kit-and-250-and-presets-70570?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70570
+  > XLN Audio has updated Addictive Drums 2 , its virtual drum instrument for producers, songwriters, beatmakers and drummers, with a new Core kit, more than 250…
+  also: https://www.gearnews.com/xln-audio-addictive-drums-studio/
 - 4.0 | news | 1 sources: Rekkerd | 2026-12-15 | Save up to 70% on GForce Software’s virtual synthesizer instruments | https://rekkerd.org/gforce-software-virtual-synthesizer-instruments-sale/
   > AudioDeluxe has announced a limited time sale on virtual instruments from GForce Software, offering up to 70% off for the next few weeks. The sale includes…
 - 4.0 | news | 1 sources: Rekkerd | 2026-12-15 | Empirical Labs EL8 Distressor Compressor on sale for $39 USD | https://rekkerd.org/empirical-labs-el8-distressor-compressor-on-sale/
   > As part of an exclusive Advent Sale, Plugin Boutique is offering 80% off on Universal Audio’s native plugin which brings the colorful sound of the world’s most…
 - 4.0 | news | 1 sources: Rekkerd | 2026-12-15 | Electrosounds releases Noctra soundset for Reveal Sound Spire | https://rekkerd.org/electrosounds-releases-noctra-soundset-for-reveal-sound-spire/
   > Reveal Sound has introduced a new soundset by Electrosounds. A carefully crafted collection of premium presets for the Spire software synthesizer, Noctra…
-- 4.0 | news | 1 sources: Rekkerd | 2026-12-15 | FREE SnapClip visual clipper plugin by NovoNotes (limited time) | https://rekkerd.org/free-snapclip-visual-clipper-plugin-by-novonotes-limited-time/
-  > As part of its 6th anniversary celebration, NovoNotes is offering its clipper effect plugin as a free download for the next few weeks. Clippers can boost track…
-- 4.0 | news | 1 sources: Bedroom Producers Blog | 2026-12-15 | The 11 most unusual FREE VST plugins of 2026 | https://bedroomproducersblog.com/2026/12/15/unusual-free-plugins-2026/
-  > There are way too many plugins out there these days, but most of them do something we’ve already seen done a dozen, if not hundreds, of times. So, let’s make…
 
-## culture (104 stories)
+## culture (107 stories)
 - 2.5 | news | 2 sources: Mashable; Variety | 2026-12-15 | ‘Narnia: The Magician’s Nephew’ Trailer: Meryl Streep’s Aslan Voice and Full Look Is Revealed | https://variety.com/2026/film/news/narnia-magicians-nephew-trailer-meryl-streep-aslan-voice-1236414275/
   > It’s almost time to head back to Narnia as Netflix has unveiled the official trailer for Greta Gerwig’s “Narnia: The Magician’s Nephew.” The footage finally reveals Meryl Streep’s Aslan after the teaser that dropped earlier this year only included the iconic lion’s silhouette. The official trailer is where fans can hear Streep’s gravely Aslan voice […]
   also: https://mashable.com/entertainment/narnia-magicians-nephew-trailer-greta-gerwig
@@ -276,7 +280,7 @@
 - 1.0 | news | 1 sources: Polygon | 2026-12-15 | Narnia: The Magician’s Nephew Officially Gets New Trailer as Fans Debate Meryl Streep’s Aslan Performance | https://www.polygon.com/chronicles-of-narnia-the-magicians-nephew-new-trailer-meryl-streep-aslan/
   > Narnia: The Magician’s Nephew got its latest trailer showcasing more of Aslan.
 
-## film (81 stories)
+## film (91 stories)
 - 6.0 | news | 1 sources: The Hollywood Reporter | 2026-12-15 | Black-Asian Author on Jacky Liang Tensions: “We Have Been Here Before” | https://www.hollywoodreporter.com/news/politics-news/jacky-liang-death-subway-black-asian-trial-1236777082/
   > Myra Washington, the author of 'Blasian Invasion: Racial Mixing in the Celebrity Industrial Complex,' says the aftermath of Rodney King should give us hope, as should some Hollywood entities.
 - 4.5 | news | 2 sources: Variety; The Verge | 2026-12-15 | The New York Times Strikes AI Content Partnership with Google | https://variety.com/2026/digital/news/new-york-times-strikes-ai-partnership-with-google-1236975099/

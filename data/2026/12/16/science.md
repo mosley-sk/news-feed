@@ -1,4 +1,4 @@
-# science — 2026-12-16 (Tokyo) — 132 items
+# science — 2026-12-16 (Tokyo) — 189 items
 # kind | source | published | title | link
 
 - journal | Nature | 2026-12-10 | Daily briefing: A map of the Milky Way’s ‘superbubbles’ | https://www.nature.com/articles/d41586-026-04067-y
@@ -25,6 +25,12 @@
 - journal | Nature Communications | 2026-12-15 | Fermi gas of polar molecules in the Pauli-blocked regime | https://www.nature.com/articles/s41467-026-80017-6
 - journal | Nature Communications | 2026-12-16 | Rational architecture of multilayer phage immunity in Escherichia coli for broad-spectrum phage resistance in production chassis | https://www.nature.com/articles/s41467-026-80397-9
 - journal | Nature Communications | 2026-12-16 | Geometry-entropy-interaction coupling enables halide homogenization of bromide-rich wide-bandgap perovskites for high-performance tandem solar cells | https://www.nature.com/articles/s41467-026-80470-3
+- journal | Nature Communications | 2026-12-16 | Synthesis of molecular 3-ravel and Solomon cage | https://www.nature.com/articles/s41467-026-80625-2
+- journal | Nature Communications | 2026-12-16 | Microbial iron metabolism couples abiotic oxidation to plastic biodegradation | https://www.nature.com/articles/s41467-026-81071-w
+- journal | Nature Communications | 2026-12-16 | PRX65-dependent ROS homeostasis promotes VGD1 secretion to maintain pollen tube integrity and heat resilience in Arabidopsis | https://www.nature.com/articles/s41467-026-80489-6
+- journal | Nature Communications | 2026-12-16 | Mitochondrial DNA transfer as a driver of tumor plasticity and heterogeneity | https://www.nature.com/articles/s41467-026-80237-w
+- journal | Nature Communications | 2026-12-16 | Long-term expandable fish adipocytic cell line enables production of cultivated fat with customizable omega-3 lipids | https://www.nature.com/articles/s41467-026-80432-9
+- journal | Nature Communications | 2026-12-16 | Alloy-engineered 2D untwisted moiré ferroelectrics | https://www.nature.com/articles/s41467-026-80885-y
 - news | New Scientist | 2026-12-15 | Intense heat and rolling catastrophes became increasingly normal in 2026 | https://www.newscientist.com/article/2604095-intense-heat-and-rolling-catastrophes-became-increasingly-normal-in-2026/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-15 | Charles Darwin’s Soho Christmas | https://www.newscientist.com/article/2588586-charles-darwins-soho-christmas/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-15 | Invisibility fields could make objects disappear without a cloak | https://www.newscientist.com/article/2603048-invisibility-fields-could-make-objects-disappear-without-a-cloak/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
@@ -32,6 +38,47 @@
 - news | New Scientist | 2026-12-15 | Cleaning up ships’ pollution caused even more warming than we thought | https://www.newscientist.com/article/2604702-cleaning-up-ships-pollution-caused-even-more-warming-than-we-thought/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-16 | World’s oldest saltwater crocodile fossil found in Taiwan | https://www.newscientist.com/article/2604577-worlds-oldest-saltwater-crocodile-fossil-found-in-taiwan/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-16 | Naked mole rats can breathe through their skin | https://www.newscientist.com/article/2604552-naked-mole-rats-can-breathe-through-their-skin/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-16 | AI has completely turned mathematics on its head | https://www.newscientist.com/article/2593905-ai-has-completely-turned-mathematics-on-its-head/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- journal | PNAS | 2026-12-01 | The unpoppable bubble: Suppressing drainage-induced rupture through vibration | https://www.pnas.org/doi/abs/10.1073/pnas.2615690123?af=R
+- journal | PNAS | 2026-12-04 | Metabolic network modeling of heterotrophic bacteria for ocean biogeochemistry | https://www.pnas.org/doi/abs/10.1073/pnas.2600085123?af=R
+- journal | PNAS | 2026-12-04 | Assessing the risk of fire-driven feedbacks in the Congo Basin | https://www.pnas.org/doi/abs/10.1073/pnas.2535035123?af=R
+- journal | PNAS | 2026-12-04 | Genetic and epigenetic divergence among Arabidopsis thaliana Col-0 laboratory lineages since the 1950s | https://www.pnas.org/doi/abs/10.1073/pnas.2628017123?af=R
+- journal | PNAS | 2026-12-07 | Real-time embodied inference in social interaction supports early word learning | https://www.pnas.org/doi/abs/10.1073/pnas.2625301123?af=R
+- journal | PNAS | 2026-12-07 | A molecular switch in ORF3a drives the sustained attenuation of post-BA.1 Omicron | https://www.pnas.org/doi/abs/10.1073/pnas.2633046123?af=R
+- journal | PNAS | 2026-12-07 | Matrix stiffness directs ER–mitochondria calcium coupling through αTAT1-dependent microtubule acetylation to regulate biomineralization | https://www.pnas.org/doi/abs/10.1073/pnas.2605810123?af=R
+- journal | PNAS | 2026-12-07 | LRP4 and VLDLR are host entry factors for Rift Valley fever virus | https://www.pnas.org/doi/abs/10.1073/pnas.2621327123?af=R
+- journal | PNAS | 2026-12-07 | Microfluidic probe for drug response analysis in intact patient-derived brain-tumor slices | https://www.pnas.org/doi/abs/10.1073/pnas.2625636123?af=R
+- journal | PNAS | 2026-12-07 | The deubiquitinase AMSH3 maintains Arabidopsis immune homeostasis by deubiquitinating and stabilizing the MAPK kinase kinase MEKK1 | https://www.pnas.org/doi/abs/10.1073/pnas.2614709123?af=R
+- journal | PNAS | 2026-12-07 | Insufficient tRNA triggering ribosome-associated quality control causes male sterility in a two-line hybrid rice | https://www.pnas.org/doi/abs/10.1073/pnas.2634456123?af=R
+- journal | PNAS | 2026-12-07 | Bottom–up and generative computations uniquely explain neural responses across distinct social brain regions | https://www.pnas.org/doi/abs/10.1073/pnas.2538046123?af=R
+- journal | PNAS | 2026-12-07 | Structural basis of multimodal adsorption and infection initiation by Vibrio phage Peru-2 | https://www.pnas.org/doi/abs/10.1073/pnas.2620378123?af=R
+- journal | PNAS | 2026-12-07 | Agency boosts sensitivity to social interactions through active information seeking | https://www.pnas.org/doi/abs/10.1073/pnas.2538054123?af=R
+- journal | PNAS | 2026-12-07 | Private value of mangrove coastal protection benefits | https://www.pnas.org/doi/abs/10.1073/pnas.2611407123?af=R
+- journal | PNAS | 2026-12-07 | Systematic evaluation of nation-state propaganda in LLM outputs | https://www.pnas.org/doi/abs/10.1073/pnas.2617315123?af=R
+- journal | PNAS | 2026-12-07 | Community participation mitigates the negative impact of smartphone adoption on older adults’ subjective well-being | https://www.pnas.org/doi/abs/10.1073/pnas.2612796123?af=R
+- journal | PNAS | 2026-12-07 | People integrate physical simulation in social perception: A computational model | https://www.pnas.org/doi/abs/10.1073/pnas.2538058123?af=R
+- journal | PNAS | 2026-12-07 | Repeated divergence of 13- and 17-year cicada life cycles through nonidentical genomic changes | https://www.pnas.org/doi/abs/10.1073/pnas.2622116123?af=R
+- journal | PNAS | 2026-12-07 | Functional evolution of hindlimb feathers in dinosaurs and birds | https://www.pnas.org/doi/abs/10.1073/pnas.2630188123?af=R
+- journal | PNAS | 2026-12-07 | Half of atoll land becomes unsafe under half a meter of sea level rise due to wave-driven flooding | https://www.pnas.org/doi/abs/10.1073/pnas.2600851123?af=R
+- journal | PNAS | 2026-12-07 | Cellular protrusion diversity parallels excitable wave architecture | https://www.pnas.org/doi/abs/10.1073/pnas.2617747123?af=R
+- journal | PNAS | 2026-12-07 | Reactivating spinal circuits to enable voluntary movement after clinically complete paralysis | https://www.pnas.org/doi/abs/10.1073/pnas.2617723123?af=R
+- journal | PNAS | 2026-12-07 | Functional landscape of enhancers that control the blood–brain barrier | https://www.pnas.org/doi/abs/10.1073/pnas.2632220123?af=R
+- journal | PNAS | 2026-12-07 | Discovery of an antiferromagnetic topological nodal-line Kondo semimetal | https://www.pnas.org/doi/abs/10.1073/pnas.2610245123?af=R
+- journal | PNAS | 2026-12-07 | Dynamic force representations underlie visual perception of social movements | https://www.pnas.org/doi/abs/10.1073/pnas.2538055123?af=R
+- journal | PNAS | 2026-12-08 | Extrasynaptic GABAergic inhibition scales with extracellular space volume | https://www.pnas.org/doi/abs/10.1073/pnas.2600875123?af=R
+- journal | PNAS | 2026-12-08 | Roles of seeding and memory in fibril formation of serum amyloid A protein | https://www.pnas.org/doi/abs/10.1073/pnas.2614139123?af=R
+- journal | PNAS | 2026-12-08 | MRI-based dental maturity in newborns reflects prenatal exposures and predicts timing of primary tooth eruption | https://www.pnas.org/doi/abs/10.1073/pnas.2618120123?af=R
+- journal | PNAS | 2026-12-08 | Hybrid human–AI societies balance creativity and diversity | https://www.pnas.org/doi/abs/10.1073/pnas.2610278123?af=R
+- journal | PNAS | 2026-12-08 | Fractional phase slips across the charge-density-wave domain walls in 1T-TiSe2 | https://www.pnas.org/doi/abs/10.1073/pnas.2619386123?af=R
+- journal | PNAS | 2026-12-08 | H2AK5 acetylation supports Lgr1 transcription required for male courtship target selectivity in Drosophila | https://www.pnas.org/doi/abs/10.1073/pnas.2616794123?af=R
+- journal | PNAS | 2026-12-08 | Structure-informed evolutionary analysis of the meiotic recombination machinery | https://www.pnas.org/doi/abs/10.1073/pnas.2536189123?af=R
+- journal | PNAS | 2026-12-08 | Controlled delivery of a neurotrophic factor in the adult mouse brain using engineered microglia | https://www.pnas.org/doi/abs/10.1073/pnas.2525956123?af=R
+- journal | PNAS | 2026-12-08 | USP8 deubiquitinates Neuroligin 2 to control inhibitory synapse stability and autism-like behavior | https://www.pnas.org/doi/abs/10.1073/pnas.2616319123?af=R
+- journal | PNAS | 2026-12-08 | Sulfide is a keystone metabolite for gut immunity and oral immunization | https://www.pnas.org/doi/abs/10.1073/pnas.2624745123?af=R
+- journal | PNAS | 2026-12-09 | Science diplomacy games help researchers prepare for an increasingly complex world | https://www.pnas.org/doi/abs/10.1073/pnas.2641327123?af=R
+- journal | PNAS | 2026-12-09 | Profile of Francis Halzen: 2026 Nobel laureate in Physics | https://www.pnas.org/doi/abs/10.1073/pnas.2637349123?af=R
+- journal | PNAS | 2026-12-11 | Phenotypic noise drives evolutionary dynamics in adapting populations | https://www.pnas.org/doi/abs/10.1073/pnas.2623381123?af=R
+- journal | PNAS | 2026-12-15 | In This Issue | https://www.pnas.org/doi/abs/10.1073/iti5026123?af=R
 - news | Phys.org | 2026-12-15 | Stepping stone to amino acids discovered on Titan | https://phys.org/news/2026-12-stone-amino-acids-titan.html
 - news | Phys.org | 2026-12-15 | A cosmology contest shows how multi-agent AI can help scientists find new ways to model the universe | https://phys.org/news/2026-12-cosmology-contest-multi-agent-ai.html
 - news | Phys.org | 2026-12-15 | Cellular messages have patterns that standard measures can miss | https://phys.org/news/2026-12-cellular-messages-patterns-standard.html
@@ -117,6 +164,13 @@
 - news | Phys.org | 2026-12-16 | Australia faces longer fire seasons and heavier downpours as climate warms, report finds | https://phys.org/news/2026-12-australia-longer-seasons-heavier-downpours.html
 - news | Phys.org | 2026-12-16 | Using computational materials science to engineer higher-burnup fuels | https://phys.org/news/2026-12-materials-science-higher-burnup-fuels.html
 - news | Phys.org | 2026-12-16 | Shipbuilding: Alternative to teak shows promise | https://phys.org/news/2026-12-shipbuilding-alternative-teak.html
+- news | Phys.org | 2026-12-16 | Oceania's eternity glaciers are about to vanish. A recent project maps the remaining ice | https://phys.org/news/2026-12-oceania-eternity-glaciers-ice.html
+- news | Phys.org | 2026-12-16 | Seagrass meadows rebound when given a break from turtle grazing | https://phys.org/news/2026-12-seagrass-meadows-rebound-turtle-grazing.html
+- news | Phys.org | 2026-12-16 | Machine-learning models peek behind the veil into the microphysics of clouds | https://phys.org/news/2026-12-machine-peek-veil-microphysics-clouds.html
+- news | Phys.org | 2026-12-16 | PFAS-free textile coating proved at industrial scale | https://phys.org/news/2026-12-pfas-free-textile-coating-industrial.html
+- news | Phys.org | 2026-12-16 | Shoppers turn to AI for gift ideas, but keep the final decision personal | https://phys.org/news/2026-12-shoppers-ai-gift-ideas-decision.html
+- news | Phys.org | 2026-12-16 | Immigration creates winners and losers in the labor market, and its effects depend on public policy | https://phys.org/news/2026-12-immigration-winners-losers-labor-effects.html
+- news | Phys.org | 2026-12-16 | Succession begins at birth: How the gender of children shapes business decisions in Ethiopian businesses | https://phys.org/news/2026-12-succession-birth-gender-children-business.html
 - news | Science (news) | 2026-12-15 | After AI backlash, a U.K. funder returned to human reviewers—and got very different results | https://www.science.org/content/article/after-ai-backlash-u-k-funder-returned-human-reviewers-and-got-very-different-results
 - news | Science (news) | 2026-12-15 | Neural mechanism for hot flashes pinned down in mouse study | https://www.science.org/content/article/neural-mechanism-hot-flashes-pinned-down-mouse-study
 - news | Science (news) | 2026-12-15 | Evidence that we age in ‘bursts’ may be a statistical illusion | https://www.science.org/content/article/evidence-we-age-bursts-may-be-statistical-illusion
@@ -131,5 +185,8 @@
 - news | ScienceDaily top science | 2026-12-15 | This bizarre snail has been rocking the same hairdo for 99 million years | https://www.sciencedaily.com/releases/2026/12/261210215153.htm
 - news | ScienceDaily top science | 2026-12-15 | Earth’s oldest crystals are rewriting our planet’s origin story | https://www.sciencedaily.com/releases/2026/12/261212075415.htm
 - news | ScienceDaily top science | 2026-12-15 | A scorpion the size of a coffee table roamed Earth before trees existed | https://www.sciencedaily.com/releases/2026/12/261214203434.htm
+- news | ScienceDaily top science | 2026-12-16 | NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough | https://www.sciencedaily.com/releases/2026/12/261212012812.htm
+- news | ScienceDaily top science | 2026-12-16 | Scientists discover the brain’s secret weapon against cancer | https://www.sciencedaily.com/releases/2026/12/261211205622.htm
 - news | ScienceDaily top technology | 2026-12-15 | Scientists give robots glowing skin that lights up with every move | https://www.sciencedaily.com/releases/2026/12/261211205618.htm
 - news | ScienceDaily top technology | 2026-12-15 | AI could help prevent rheumatoid arthritis before the pain begins | https://www.sciencedaily.com/releases/2026/12/261213004652.htm
+- news | ScienceDaily top technology | 2026-12-16 | A breakthrough transistor that keeps working at a blistering 1,112°F | https://www.sciencedaily.com/releases/2026/12/261211205705.htm

@@ -1,9 +1,10 @@
-# video — 2026-12-16 (Tokyo) — 95 items
+# video — 2026-12-16 (Tokyo) — 114 items
 # kind | source | published | title | link
 
 - news | CineD | 2026-12-15 | FUJIFILM GFX ETERNA 55 Plus Kit Announced – Two GF Power Zooms and VF-GFXC2 Viewfinder in One Box | https://www.cined.com/fujifilm-gfx-eterna-55-plus-kit-announced-two-gf-power-zooms-and-vf-gfxc2-viewfinder-in-one-box/
 - news | CineD | 2026-12-15 | Flying with Batteries in 2027 – New IATA Rules Cap Power Banks at 100 Wh and Spares at 18 | https://www.cined.com/flying-with-batteries-2027-iata-power-banks-100-wh-18-spare-batteries/
 - news | CineD | 2026-12-15 | CineD Cameras of the Year 2026 – Sony FX5, Sony a7R VI, Nikon Z70, DJI Osmo Pocket 4P and HONOR Magic9 Pro Max | https://www.cined.com/cined-cameras-of-the-year-2026-sony-fx5-sony-a7r-vi-nikon-z70-dji-osmo-pocket-4p-and-honor-magic9-pro-max/
+- news | CineD | 2026-12-16 | Kling 4.5 Preview Released – 45-Second Generations, 480p Draft Mode, and 18 New Dialogue Languages | https://www.cined.com/kling-4-5-preview-released-45-second-generations-480p-draft-mode-18-new-dialogue-languages/
 - news | DPReview | 2026-12-15 | Our favorite reader photos of 2026 | https://www.dpreview.com/articles/top-shots-your-best-photos-of-2026/
 - news | DPReview | 2026-12-15 | Nikon’s SnapBridge app tested: How well does it actually work? | https://www.dpreview.com/articles/nikons-snapbridge-app-tested-how-well-does-it-actually-work/
 - news | DPReview | 2026-12-15 | Sony shooters now have a stylish, blazing fast card reader option from OWC | https://www.dpreview.com/news/sony-shooters-now-have-a-stylish-blazing-fast-card-reader-option-from-owc/
@@ -45,6 +46,7 @@
 - news | Digital Camera World | 2026-12-15 | New exciting features for mirrorless and compact cameras "may cause damage," warns Fujifilm | https://www.digitalcameraworld.com/tech/firmware/new-exciting-features-for-mirrorless-and-compact-cameras-may-cause-damage-warns-fujifilm
 - news | Digital Camera World | 2026-12-15 | At $469, the lowest-ever price on one of Canon’s smallest mirrorless cameras is even better than Black Friday | https://www.digitalcameraworld.com/cameras/mirrorless-cameras/at-usd469-the-lowest-ever-price-on-one-of-canons-smallest-mirrorless-cameras-is-even-better-than-black-friday
 - news | Digital Camera World | 2026-12-15 | The Digital Camera World Annual is out now – a book full of great ideas and information for every photographer | https://www.digitalcameraworld.com/photography/magazines/the-digital-camera-world-annual-is-out-now-a-book-full-of-great-ideas-and-information-for-every-photographer
+- news | Digital Camera World | 2026-12-16 | “The eagle gets a full stomach, and I get the photographs,” says Comedy Wildlife photographer. “We are both quite happy with the current arrangement” | https://www.digitalcameraworld.com/photography/awards-and-competitions/the-eagle-gets-a-full-stomach-and-i-get-the-photographs-says-comedy-wildlife-photographer-we-are-both-quite-happy-with-the-current-arrangement
 - news | Newsshooter | 2026-12-16 | OWC Atlas Dual Reader for CFexpress Type A & SD Cards | https://www.newsshooter.com/2026/12/15/owc-atlas-dual-reader-for-cfexpress-type-a-sd-cards/
 - news | Newsshooter | 2026-12-16 | Save $505.80 USD on the SHAPE Compact Revolt Shoulder Baseplate Kit with Follow Focus, Matte Box & Handgrips | https://www.newsshooter.com/2026/12/15/save-505-80-usd-on-the-shape-compact-revolt-shoulder-baseplate-kit-with-follow-focus-matte-box-handgrips/
 - news | Newsshooter | 2026-12-16 | Blackmagic Camera 3.6 for iOS | https://www.newsshooter.com/2026/12/15/blackmagic-camera-3-6-for-ios/
@@ -63,6 +65,11 @@
 - news | PRONEWS | 2026-12-16 | 焦点工房、ライカM→富士フイルムX用マウントアダプター「LM-FX M II」発売 | https://jp.pronews.com/news/202612161012809352.html
 - news | PRONEWS | 2026-12-16 | 焦点工房、富士フイルムGFX用マウントアダプター「LM-FG M Pro」発売。繰り出し量8mmに拡大 | https://jp.pronews.com/news/202612161039809340.html
 - news | PRONEWS | 2026-12-16 | Insta360 Mic vs Mic Pro：映像制作の現場が求める「次世代ワイヤレスマイク」の基準 [OnGoingReView] | https://jp.pronews.com/review/202612151207809102.html
+- news | PRONEWS | 2026-12-16 | NHK・JAXA共同開発スーパーハイビジョンカメラ、火星衛星探査機（MMX）から最初の8K･4K撮影に成功 | https://jp.pronews.com/news/202612161238809421.html
+- news | PRONEWS | 2026-12-16 | thinkTANKphoto、レインカバー専用アイピース「EP-RF」発売。キヤノンEOS R5/R6シリーズ5機種に対応 | https://jp.pronews.com/news/202612161249809228.html
+- news | PRONEWS | 2026-12-16 | Blackmagic Design導入事例：スタントマン「ガブリエル・ルアン氏」の場合 | https://jp.pronews.com/news/202612161345809487.html
+- news | PRONEWS | 2026-12-16 | ブラックマジックデザイン、iOS用Blackmagic Camera 3.6リリース。Blackmagic Ambisonic Microphoneのサポートが追加 | https://jp.pronews.com/news/202612161628809709.html
+- news | PRONEWS | 2026-12-16 | Nextroage、14-in-1 Thunderbolt 5ドッキングステーション発売 | https://jp.pronews.com/news/202612161715809613.html
 - news | PetaPixel | 2026-12-15 | Giant SpaceX Swirl Appears in the Skies Above Hawaii | https://petapixel.com/2026/12/15/giant-spacex-swirl-appears-in-the-skies-above-hawaii/
 - news | PetaPixel | 2026-12-15 | Fans Complains That ‘The Odyssey’ 4K Blu-Ray is Too Dark | https://petapixel.com/2026/12/15/fans-complains-that-the-odyssey-4k-blu-ray-is-too-dark/
 - news | PetaPixel | 2026-12-15 | ‘You Can See Everything’ Director Accused of Stealing Other Filmmakers’ Footage | https://petapixel.com/2026/12/15/you-can-see-everything-director-accused-of-stealing-other-filmmakers-footage/
@@ -89,6 +96,7 @@
 - news | ProVideo Coalition | 2026-12-15 | The Week in Review: Resolve adds Blackmagic RAW 6.1 and Kodak returns to microfilm | https://www.provideocoalition.com/week-in-review-blackmagic-raw-6-1-kodak-microfilm/
 - news | RedShark News | 2026-12-15 | GoPro Best of 2026 video: the annual action reel | https://www.redsharknews.com/gopro-best-of-2026-reel
 - news | RedShark News | 2026-12-15 | Insta360 Toast: price, specs, and battery life | https://www.redsharknews.com/insta360-toast-e-ink-photo-frame
+- news | RedShark News | 2026-12-16 | ASUS ProArt and agentic AI: Vincent Chiou interview | https://www.redsharknews.com/asus-proart-agentic-ai-one-person-studio
 - news | VIDEO SALON via Google News | 2026-08-06 | フィルム撮影で彩られた『ルックバック』の映像美 - VIDEO SALON | https://news.google.com/rss/articles/CBMiTkFVX3lxTE1JcWEtRU93cVQ4QmlsamRlbHdYLWtBVGhYR2t3b25rT3BTNGlBU3lxeXpYV2wzdUpzODE0cHpwd21IRzRvd3JpYjMwM05tdw?oc=5
 - news | postPerspective | 2026-12-14 | DP/Co-Director Neil Berkeley on The Maria Bamford Story Doc | https://postperspective.com/dp-co-director-neil-berkeley-on-the-maria-bamford-story-doc/
 - news | postPerspective | 2026-12-15 | Review: Klvr Rechargeable Lithium AA Batteries With Linear Discharge | https://postperspective.com/review-klvr-rechargeable-lithium-aa-batteries-linear-discharge-longer-lifespan/
@@ -96,3 +104,14 @@
 - news | postPerspective | 2026-12-15 | Vigloo Launches In-App Showcase for AI Microdrama Creators | https://postperspective.com/vigloo-launches-in-app-showcase-for-ai-microdrama-creators/
 - news | デジカメ Watch | 2026-12-15 | 岡嶋和幸の「あとで買う」 2,056点目：何でも吹き飛ばせる？ターボジェットブロアー - デジカメ Watch | https://dc.watch.impress.co.jp/docs/column/okajima/2165087.html
 - news | デジカメ Watch | 2026-12-15 | 「ライカ・オスカー・バルナックアワード」授賞式レポート 本社工場での見学も 張り革の切り出しやヘリコイドの研磨など | https://dc.watch.impress.co.jp/docs/news/2164595.html
+- news | デジカメ Watch | 2026-12-16 | thinkTANKphoto「ハイドロフォビア」にキヤノンボディ用の新アイピース レンズとボディを覆うレインカバー EOS R6 Mark IIIなどに対応 | https://dc.watch.impress.co.jp/docs/news/2164721.html
+- news | デジカメ Watch | 2026-12-16 | ライカM→富士フイルムG用マウントアダプターが“Pro”に より被写体に接近可 “レンズ非回転“構造も採用 | https://dc.watch.impress.co.jp/docs/news/2165211.html
+- news | デジカメ Watch | 2026-12-16 | RTX Spark搭載ノートPC「ProArt P16/P14」に24GBモデル 49万9,800円から RAW現像や動画編集などに | https://dc.watch.impress.co.jp/docs/news/2165213.html
+- news | デジカメ Watch | 2026-12-16 | プロ写真家になりモデル撮影に挑むシミュレーションゲーム カメラの設定やライティングを再現 依頼をこなすキャンペーンも | https://dc.watch.impress.co.jp/docs/news/2165282.html
+- news | デジカメ Watch | 2026-12-16 | SIRUIのフルサイズAFレンズ「Aurora」に広角2本が追加 15mm F1.6と24mm F1.4 8万6,900円から | https://dc.watch.impress.co.jp/docs/news/2165214.html
+- news | デジカメ Watch | 2026-12-16 | 最大10Gbps、スケルトンデザインのUSB-Cハブ 基板やチップが視認可能 データ用に4ポートを装備 | https://dc.watch.impress.co.jp/docs/news/2165268.html
+- news | デジカメ Watch | 2026-12-16 | フィルム一眼カメラ「ニコンF3」専用の後付けグリップ ボディのシルエットを大事にしたデザイン ホールド感の向上に | https://dc.watch.impress.co.jp/docs/news/2165278.html
+- news | デジカメ Watch | 2026-12-16 | 動画編集に適した「NVIDIA Studio認定PC」がGALLERIAから RTX 5060 Ti〜RTX 5080搭載の3モデル Studio Driverを標準搭載 | https://dc.watch.impress.co.jp/docs/news/2165306.html
+- news | デジカメ Watch | 2026-12-16 | 繰り出し量増加でより被写体に近づける…ライカM→富士フイルムX用マウントアダプターにII型 | https://dc.watch.impress.co.jp/docs/news/2165325.html
+- news | デジカメ Watch | 2026-12-16 | Nextorage、14ポート & 140W給電のThunderbolt 5ドック UHS-II SDスロット、HDMI出力なども搭載 | https://dc.watch.impress.co.jp/docs/news/2165332.html
+- news | デジカメ Watch | 2026-12-16 | 本日のお買い得商品 EOS R8 Mark II専用設計のシンプルなベースプレート | https://dc.watch.impress.co.jp/docs/news/saleitem/2165359.html

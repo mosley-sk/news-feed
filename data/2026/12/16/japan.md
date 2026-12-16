@@ -1,4 +1,4 @@
-# japan — 2026-12-16 (Tokyo) — 85 items
+# japan — 2026-12-16 (Tokyo) — 99 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-12-14 | Tankan (Dec.): Comprehensive Data Set | https://www.boj.or.jp/en/statistics/tk/tankan12b.htm
@@ -33,6 +33,10 @@
 - news | Japan Today | 2026-12-16 | Zelenskyy says he is ready to step down if Russia stops the war | https://japantoday.com/category/world/exclusive-zelenskiy-says-he-is-ready-to-step-down-if-russia-stops-the-war
 - news | Japan Today | 2026-12-16 | Why Are There So Few Trash Cans in Japan? | Japan Today Explains #7 | https://japantoday.com/category/spotlight/why-are-there-so-few-trash-cans-in-japan-explains-7
 - news | Japan Today | 2026-12-16 | False testimony, fabricated records: U.S. judges call out ICE for pattern of deception | https://japantoday.com/category/world/false-testimony-fabricated-records-us-judges-call-out-ice-for-pattern-of-deception
+- news | Japan Today | 2026-12-16 | Takaichi meets Trump; explains Japan's security policy | https://japantoday.com/category/politics/update2-takaichi-meets-trump-on-g20-fringes-explains-japan%27s-security-policy
+- news | Japan Today | 2026-12-16 | Japan's imports soar as energy costs rise, resulting in a bigger trade deficit | https://japantoday.com/category/business/japan%27s-imports-soar-as-energy-costs-rise-resulting-in-a-bigger-trade-deficit
+- news | Japan Today | 2026-12-16 | Bodies of man, teenage girl found in apartment bathroom in apparent joint suicide | https://japantoday.com/category/national/Bodies-of-man-teenage-girl-found-in-apartment-bathroom-in-apparent-joint-suicide
+- news | Japan Today | 2026-12-16 | 80-year-old man receives suspended sentence for killing 100-year-old mother | https://japantoday.com/category/crime/80-year-old-man-receives-suspended-sentence-for-killing-100-year-old-mother
 - news | Nikkei Asia |  | South Korea's HD Hyundai Electric bets $85m on US AI power boom | https://asia.nikkei.com/business/energy/south-korea-s-hd-hyundai-electric-bets-85m-on-us-ai-power-boom
 - news | Nikkei Asia |  | Honda's auto segment can fund its own investments: CFO | https://asia.nikkei.com/business/automobiles/honda-s-auto-segment-can-fund-its-own-investments-cfo
 - news | Nikkei Asia |  | Japan's Takeda to switch on autonomous AI drug R&D hub in US | https://asia.nikkei.com/business/pharmaceuticals/japan-s-takeda-to-switch-on-autonomous-ai-drug-r-d-hub-in-us
@@ -59,6 +63,8 @@
 - news | Nikkei Asia |  | Trump and Xi pledge chip cooperation at final summit of year, China says | https://asia.nikkei.com/spotlight/trump-xi-summit/trump-and-xi-pledge-chip-cooperation-at-final-summit-of-year-china-says
 - news | Nikkei Asia |  | AI raises hiring bar as Philippine BPO industry shifts toward skilled jobs | https://asia.nikkei.com/business/business-trends/ai-raises-hiring-bar-as-philippine-bpo-industry-shifts-toward-skilled-jobs
 - news | Nikkei Asia |  | Japan's Takaichi speaks with Xi for 90 seconds at G20 | https://asia.nikkei.com/politics/international-relations/japan-china-tensions/japan-s-takaichi-speaks-with-xi-for-90-seconds-at-g20
+- news | Nikkei Asia |  | Indonesia raises rates for fifth time this year as rupiah slumps | https://asia.nikkei.com/business/markets/currencies/indonesia-raises-rates-for-fifth-time-this-year-as-rupiah-slumps
+- news | Nikkei Asia |  | Australia cyberattacks cause major data leaks, empty store shelves | https://asia.nikkei.com/spotlight/cybersecurity/australia-cyberattacks-cause-major-data-leaks-empty-store-shelves
 - news | The Japan Times | 2026-12-15 | Takaichi meets with Trump ahead of U.S.-China summit on G20 sidelines | https://www.japantimes.co.jp/news/2026/12/16/japan/politics/takaichi-trump-g20-us-japan/
 - news | The Japan Times | 2026-12-16 | Spies across Europe see Russia wanting chaos without wider war | https://www.japantimes.co.jp/news/2026/12/16/world/politics/spies-europe-russia-chaos-war/
 - news | The Japan Times | 2026-12-16 | World leaders look past Trump at G20 that put him at its center | https://www.japantimes.co.jp/news/2026/12/16/world/politics/world-leaders-trump-g20/
@@ -72,17 +78,25 @@
 - news | The Japan Times | 2026-12-16 | Messi named MLS’ most valuable player for third time | https://www.japantimes.co.jp/sports/2026/12/16/soccer/messi-mls-mvp/
 - news | The Japan Times | 2026-12-16 | Ukraine and Russia swap 500 POWs each in first day of major exchange | https://www.japantimes.co.jp/news/2026/12/16/world/politics/ukraine-russia-500-pow-prisoner-exchange/
 - news | The Japan Times | 2026-12-16 | Koizumi may be held accountable for response to GSDF officer’s death | https://www.japantimes.co.jp/news/2026/12/16/japan/gsdf-death-minister-responsibility/
+- news | The Japan Times | 2026-12-16 | Artificial intelligence encryption threats are getting seriously out of hand | https://www.japantimes.co.jp/commentary/2026/12/16/world/ai-encryption-threats-grow/
 - news | The Japan Times | 2026-12-16 | With AI set to transform taxi services, drivers keep faith in human connection | https://www.japantimes.co.jp/business/2026/12/16/economy/taxi-ai-human-interaction/
 - news | The Japan Times | 2026-12-16 | G20 takeaways: A boost for Russia, a warm welcome for Xi and little progress on AI | https://www.japantimes.co.jp/news/2026/12/16/world/politics/g20-takeaways-russia-xi-ai/
 - news | The Japan Times | 2026-12-16 | Investor acquitted of insult charges after calling Mercari officials ‘incompetent’ | https://www.japantimes.co.jp/news/2026/12/16/japan/crime-legal/investor-acquitted-insult-charges/
 - news | The Japan Times | 2026-12-16 | Bangladesh probes Russian nuclear worker deaths as toll tops 50 since 2018 | https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/science-health/bangladesh-russia-nuclear-worker-deaths/
+- news | The Japan Times | 2026-12-16 | China Shock 3.0 and Beijing’s new economic playbook | https://www.japantimes.co.jp/commentary/2026/12/16/world/china-shock-30/
 - news | The Japan Times | 2026-12-16 | Tofu-making draws foreign visitors to depopulated Hokkaido area | https://www.japantimes.co.jp/news/2026/12/16/japan/society/tofu-making-hokkaido-tourists/
 - news | The Japan Times | 2026-12-16 | Japan unicorn’s 80% valuation cut is a lesson on the power of AI | https://www.japantimes.co.jp/business/2026/12/16/companies/smartnews-valuation-ai-power/
 - news | The Japan Times | 2026-12-16 | Bank of Japan set to take rates to 31-year high | https://www.japantimes.co.jp/business/2026/12/16/economy/boj-dec-meeting-preview/
 - news | The Japan Times | 2026-12-16 | Xi finds opening among U.S. allies in strategy to shape AI rules | https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/politics/china-xi-us-allies-ai-rules/
 - news | The Japan Times | 2026-12-16 | Nearly half of municipalities welcome new disaster alerts, survey shows | https://www.japantimes.co.jp/news/2026/12/16/japan/japan-disaster-alerts/
 - news | The Japan Times | 2026-12-16 | Japan’s ‘Rikuryu’ Olympic figure-skating pairs champions announce marriage | https://www.japantimes.co.jp/sports/2026/12/16/rikuryu-marriage/
+- news | The Japan Times | 2026-12-16 | Putin’s road to victory runs through the Mar-a-Lago G20 | https://www.japantimes.co.jp/commentary/2026/12/16/world/putins-g20-victory/
 - news | The Japan Times | 2026-12-16 | Nvidia’s Huang admitted to sex with more foreign women, report says | https://www.japantimes.co.jp/business/2026/12/16/tech/nvidia-huang-sex-foreign-women/
 - news | The Japan Times | 2026-12-16 | The master of ‘Midnight Diner’ gets to blossom at last | https://www.japantimes.co.jp/culture/2026/12/16/tv-streaming/midnight-diner-season-six/
 - news | The Japan Times | 2026-12-16 | 2026 was a quietly surprising year for high-ranked men in sumo | https://www.japantimes.co.jp/sports/2026/12/16/sumo/2026-sumo-aonishiki-onosato/
 - news | The Japan Times | 2026-12-16 | Japan’s trade deficit widens as energy imports offset exports | https://www.japantimes.co.jp/business/2026/12/16/economy/trade-deficit-november/
+- news | The Japan Times | 2026-12-16 | How to help left-behind regions | https://www.japantimes.co.jp/commentary/2026/12/16/world/helping-left-behind-regions/
+- news | The Japan Times | 2026-12-16 | Park24 CEO to resign in January over Times Car cyberattack | https://www.japantimes.co.jp/business/2026/12/16/companies/times-car-president-resigns-cyberattacks/
+- news | The Japan Times | 2026-12-16 | Five CDP lawmakers eyeing exit from party, report says | https://www.japantimes.co.jp/news/2026/12/16/japan/politics/ozawa-group-split-cdp/
+- news | The Japan Times | 2026-12-16 | China-exposed Japan chip stocks at risk on America’s Match Act | https://www.japantimes.co.jp/business/2026/12/16/companies/japan-chip-stocks-threat/
+- news | The Japan Times | 2026-12-16 | Elementary and junior high school enrollment in Japan falls to record lows | https://www.japantimes.co.jp/news/2026/12/16/japan/school-figure-survey/

@@ -1,4 +1,4 @@
-# film — 2026-12-16 (Tokyo) — 74 items
+# film — 2026-12-16 (Tokyo) — 85 items
 # kind | source | published | title | link
 
 - news | IndieWire | 2026-12-15 | ‘Avengers: Doomsday’ Mixed First Reactions: Downey Is a ‘Home Run’ in ‘Darker’ MCU Epic, but Others Slam Movie as ‘Bad Filmmaking’ | https://www.indiewire.com/news/breaking-news/avengers-doomsday-first-reactions-downey-praised-darker-marvel-film-1235236523/
@@ -46,6 +46,11 @@
 - news | The Hollywood Reporter | 2026-12-16 | The Best Last-Minute Christmas Gifts for Every Kind of Boyfriend, Whether He’s a Situationship or Soulmate | https://www.hollywoodreporter.com/lifestyle/shopping/best-christmas-gifts-for-boyfriend-2026-holiday-presents-1236756642/
 - news | The Hollywood Reporter | 2026-12-16 | ‘Avengers: Doomsday’ Reviews: Here’s What Critics Are Saying | https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-reviews-roundup-critics-1236777316/
 - news | The Hollywood Reporter | 2026-12-16 | ‘I Play Rocky’ Through AnnaSophia Robb’s Lens | https://www.hollywoodreporter.com/movies/movie-features/i-play-rocky-annasophia-robb-exclusive-photos-interview-1236776818/
+- news | The Hollywood Reporter | 2026-12-16 | Hollywood’s Most Notable Deaths of 2026 | https://www.hollywoodreporter.com/lists/notable-deaths-2026-hollywood-entertainment/
+- news | The Hollywood Reporter | 2026-12-16 | Keke Palmer to Host SAG-AFTRA’s Actor Awards | https://www.hollywoodreporter.com/movies/movie-news/keke-palmer-hosting-sag-aftras-actor-awards-2027-1236778069/
+- news | The Hollywood Reporter | 2026-12-16 | The Best of Nike’s Holiday Gift Shop, From Archival ‘Space Jam’ Tees to NikeSkims Sneakers | https://www.hollywoodreporter.com/lifestyle/shopping/best-nike-christmas-gifts-2026-shoes-clothing-for-him-her-1236777856/
+- news | The Hollywood Reporter | 2026-12-16 | ‘Give Me Some Sugah’ Review: Taraji P. Henson and Joey Bada$$ Lead Netflix’s Cavity-Inducing Tyler Perry-Produced Drama | https://www.hollywoodreporter.com/movies/movie-reviews/give-me-some-sugah-review-taraji-p-henson-netflix-1236777587/
+- news | The Hollywood Reporter | 2026-12-16 | BBC’s New Funding Plan: Netflix Tax Out, Household Levy In, U.K. Gov’t Touts First Cut in History | https://www.hollywoodreporter.com/business/business-news/bbc-funding-netflix-tax-out-household-levy-in-first-cut-1236778096/
 - news | Variety | 2026-12-15 | ‘Narnia: The Magician’s Nephew’ Trailer: Meryl Streep’s Aslan Voice and Full Look Is Revealed | https://variety.com/2026/film/news/narnia-magicians-nephew-trailer-meryl-streep-aslan-voice-1236414275/
 - news | Variety | 2026-12-15 | Goya Awards Nominations: ‘La Bola Negra’ Equals All-Time Record With 20 Nods | https://variety.com/2026/film/global/la-bola-negra-record-goya-award-nominations-1236975052/
 - news | Variety | 2026-12-15 | Cesar-Winning Actor and Unifrance Honoree Léa Drucker on Breaking Taboos, Sexuality After 50 and the Freedom of French Cinema: ‘Desire Is Very Much Alive’ | https://variety.com/2026/film/global/lea-drucker-french-cinema-award-unifrance-1236975020/
@@ -75,3 +80,9 @@
 - news | Variety | 2026-12-15 | ‘Expeditionary Force: The Animated Series’ in Production From Intelligent Animation (EXCLUSIVE) | https://variety.com/2026/tv/news/expeditionary-force-the-animated-series-1236975936/
 - news | Variety | 2026-12-15 | So.Gay’s Interview Series ‘Gay Street’ Launches Season 2 (EXCLUSIVE) | https://variety.com/2026/digital/columns/so-gay-season-2-gay-street-1236976002/
 - news | Variety | 2026-12-16 | Timothy Busfield Faces Renewed Charges in Child Sex Abuse Case | https://variety.com/2026/tv/news/timothy-busfield-sex-abuse-case-refiled-1236976160/
+- news | Variety | 2026-12-16 | ‘Ramayana’s Sita Gets Feature Film From ‘Neerja,’ ‘Aarya’ Director Ram Madhvani and Collective Historyverse (EXCLUSIVE) | https://variety.com/2026/film/news/ramayana-sita-feature-neerja-director-ram-madhvani-1236973952/
+- news | Variety | 2026-12-16 | From Anthony Bourdain to Michael Jackson: How This Year’s Biopics Glamorized and Criticized Our Culture’s Famous Men | https://variety.com/2026/awards/awards/2026-biopics-famous-men-anthony-bourdain-michael-jackson-1236972918/
+- news | Variety | 2026-12-16 | Emily Blunt Told Christopher Nolan Not to ‘Straightjacket’ Her ‘Oppenheimer’ Performance; He Then Asked, ‘Is That the Kind of Thing You’d Say to Your Husband on Set?’ | https://variety.com/2026/film/news/emily-blunt-christopher-nolan-oppenheimer-director-shut-up-1236976250/
+- news | Variety | 2026-12-16 | Jamie Dornan Says Body Dysmorphia Has ‘Plagued Me’ for ‘My Whole Adult Life,’ But Now Realizes ‘It Doesn’t Matter’: ‘I’m Not Losing Out on Jobs for Being Too Skinny’ or ‘Too Fat’ | https://variety.com/2026/film/news/jamie-dornan-body-dysmorphia-losing-jobs-too-skinny-too-fat-1236976319/
+- news | Variety | 2026-12-16 | ‘Avengers: Doomsday’ Star Robert Downey Jr. Issues ‘Dunesday’ Warning to Timothée Chalamet: ‘Your Days Are Numbered’ | https://variety.com/2026/film/news/avengers-doomsday-robert-downey-jr-dune-timothee-chalamet-1236976347/
+- news | Variety | 2026-12-16 | Andy Burnham Confirms Compulsory BBC Fee for Every U.K. Household: ‘A New Deal for the British Public’ | https://variety.com/2026/tv/news/andy-burnham-confirms-universal-bbc-charge-fee-1236976375/

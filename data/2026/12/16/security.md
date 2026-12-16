@@ -1,4 +1,4 @@
-# security — 2026-12-16 (Tokyo) — 63 items
+# security — 2026-12-16 (Tokyo) — 70 items
 # kind | source | published | title | link
 
 - news | BleepingComputer | 2026-12-15 | Microsoft warns of freezes, performance issues on PCs without TPM | https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/
@@ -6,8 +6,10 @@
 - news | BleepingComputer | 2026-12-15 | Cloud security: Credentials can be rotated, but trust can't | https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/
 - news | BleepingComputer | 2026-12-15 | Trend Micro discloses data breach after NemesIIS attacks | https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/
 - news | BleepingComputer | 2026-12-15 | Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks | https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/
+- news | BleepingComputer | 2026-12-15 | Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks | https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/
 - news | BleepingComputer | 2026-12-15 | AI-powered attack hijacked DEUTZ SerDia updates to push infostealer | https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/
 - news | BleepingComputer | 2026-12-15 | Hackers breach Redsys payment gateway, 500,000 credit cards exposed | https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/
+- news | BleepingComputer | 2026-12-16 | Insurance giant MetLife discloses breach of groups benefits portals | https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/
 - official | CERT/CC | 2026-12-15 | VU#368168: Multiple versions of SmartOS contain an OS command injection vulnerability | https://kb.cert.org/vuls/id/368168
 - official | CERT/CC | 2026-12-15 | VU#690630: Multiple vulnerabilities identified in SmartOS versions that impact ADTRAN and SmartRG routers | https://kb.cert.org/vuls/id/690630
 - official | CERT/CC | 2026-12-15 | VU#171529: MediaTek WiFi AP driver heap buffer overflow in 802.11 fragment reassembly | https://kb.cert.org/vuls/id/171529
@@ -45,12 +47,17 @@
 - official | Japan Vulnerability Notes | 2026-12-16 | SmartOSの複数のバージョンにおけるOSコマンドインジェクションの脆弱性 | https://jvn.jp/vu/JVNVU91150771/
 - official | Japan Vulnerability Notes | 2026-12-16 | CISA ICS Advisory / ICS Medical Advisory（2026年12月15日） | https://jvn.jp/vu/JVNVU92950774/
 - official | Japan Vulnerability Notes | 2026-12-16 | Apache Tomcatの脆弱性に関するアップデート（2026年12月15日） | https://jvn.jp/vu/JVNVU92029921/
+- official | Japan Vulnerability Notes | 2026-12-16 | NECパーソナルコンピュータ製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題 | https://jvn.jp/jp/JVN11335265/
+- official | Japan Vulnerability Notes | 2026-12-16 | Berri AI製LiteLLMにおけるアクセス制限不備の脆弱性 | https://jvn.jp/jp/JVN57289356/
+- official | Japan Vulnerability Notes | 2026-12-16 | Hinemosにおける認証不備の脆弱性 | https://jvn.jp/jp/JVN11272932/
+- news | Krebs on Security | 2026-12-16 | AI Attack Tools are Making Margin Calls on Tech Debt | https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/
 - blog | Malwarebytes | 2026-12-15 | EVE Online breach exposes players’ real names | https://www.malwarebytes.com/blog/privacy/2026/12/eve-online-breach-exposes-players-real-names
 - blog | Malwarebytes | 2026-12-15 | Apple fixes flaw that could expose passwords as you type | https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-flaw-that-could-expose-passwords-as-you-type
 - blog | Malwarebytes | 2026-12-15 | Out There: See what a scammer can do with your exposed information | https://www.malwarebytes.com/blog/product/2026/12/out-there-see-what-a-scammer-can-do-with-your-exposed-information
 - blog | Malwarebytes | 2026-12-15 | Why you shouldn’t leave kids alone with AI chatbots | https://www.malwarebytes.com/blog/ai/2026/12/why-you-shouldnt-leave-kids-alone-with-ai-chatbots
 - institute | SANS Internet Storm Center | 2026-12-15 | Apple Patches December 2026, (Tue, Dec 15th) | https://isc.sans.edu/diary/rss/33626
 - institute | SANS Internet Storm Center | 2026-12-16 | Who Can Pull the Plug on December 24?, (Wed, Dec 16th) | https://isc.sans.edu/diary/rss/33628
+- institute | SANS Internet Storm Center | 2026-12-16 | ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th) | https://isc.sans.edu/diary/rss/33630
 - news | SecurityWeek | 2026-12-15 | Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested | https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/
 - news | SecurityWeek | 2026-12-15 | US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days | https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/
 - news | SecurityWeek | 2026-12-15 | Webinar Today: Testing and Verifying AI Agents | https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/

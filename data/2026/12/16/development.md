@@ -1,4 +1,4 @@
-# development — 2026-12-16 (Tokyo) — 37 items
+# development — 2026-12-16 (Tokyo) — 41 items
 # kind | source | published | title | link
 
 - blog | GitHub Blog | 2026-12-15 | How GitHub Copilot Fusion can save energy on coding agent tasks | https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/
@@ -14,10 +14,14 @@
 - official | GitHub Changelog | 2026-12-15 | GitHub Enterprise Cloud with data residency in India and Brazil is generally available | https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/
 - official | GitHub Changelog | 2026-12-15 | Kimi K3.1 Pro is now available in GitHub Copilot | https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/
 - official | GitHub Changelog | 2026-12-15 | GitHub Copilot models deprecated on December 14, 2026 | https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/
+- official | GitHub Changelog | 2026-12-16 | On-demand secret scanning expands to VS Code Chat | https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/
+- official | GitHub Changelog | 2026-12-16 | Secret scanning adds detectors for Datadog and Siemens | https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/
 - news | InfoQ | 2026-12-15 | AWS Previews Aurora PostgreSQL Integration with S3 Tables | https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+- news | InfoQ | 2026-12-16 | Scaling Git for Agents: Inside Cloudflare’s 40 Million Repository Architecture | https://www.infoq.com/news/2026/12/cloudflare-git/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
 - blog | JetBrains | 2026-12-15 | Redefining the IDE: Intelligence, Delivered Everywhere | https://blog.jetbrains.com/blog/2026/12/15/redefining-the-ide-intelligence-delivered-everywhere/
 - blog | JetBrains | 2026-12-15 | Go Performance Optimization: A Complete Developer Guide | https://blog.jetbrains.com/go/2026/12/15/go-performance-optimization/
 - blog | JetBrains | 2026-12-15 | How Kotlin developers are using AI today | https://blog.jetbrains.com/kotlin/2026/12/how-kotlin-developers-are-using-ai-today/
+- blog | JetBrains | 2026-12-16 | Introducing Kotlin Long-Term Security Support | https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/
 - blog | Python Insider | 2026-12-15 | Python 3.16.0 alpha 3 is now available | https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available/
 - news | The New Stack | 2026-12-15 | Why Wispr taught its AI the difference between “Carrie” and “carry” | https://thenewstack.io/wispr-canto-speech-recognition/
 - news | The New Stack | 2026-12-15 | Your company automated file transfers, so why are you still bothering someone on vacation? | https://thenewstack.io/ai-file-transfer-troubleshooting/

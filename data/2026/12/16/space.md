@@ -1,4 +1,4 @@
-# space — 2026-12-16 (Tokyo) — 10 items
+# space — 2026-12-16 (Tokyo) — 29 items
 # kind | source | published | title | link
 
 - institute | ESA top news | 2026-12-15 | ESA Member States make historic decision for Europe’s future in space exploration | https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration
@@ -11,3 +11,22 @@
 - news | Space.com | 2026-12-15 | On this day in space! Dec. 15, 1612: An astronomer observes the Andromeda Galaxy with a telescope for the 1st time | https://www.space.com/space-exploration/on-this-day-in-space-december-15-2026
 - news | Space.com | 2026-12-15 | 'Fallout' season 3 teaser trailer shows off the series' iconic giant robot, Liberty Prime (video) | https://www.space.com/entertainment/space-movies-shows/fallout-season-3-teaser-trailer-shows-off-the-series-iconic-giant-robot-liberty-prime-video
 - news | Space.com | 2026-12-15 | A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life | https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-16 | The Geoscience and Observables of Hot Rocky Exoplanets | https://arxiv.org/abs/2612.23114
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-16 | Constraining the planet formation environment through planet population synthesis I. Comparing different evolutionary models of viscous disc evolution | https://arxiv.org/abs/2612.23139
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-16 | The Search for the Planet Predicted by a Velocity Kink in the HD 97048 Protoplanetary Disk | https://arxiv.org/abs/2612.23150
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-16 | Dynamical Stability and Habitability in the GJ 3293 System | https://arxiv.org/abs/2612.23232
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-16 | Atmospheric Thermal Structure and Chemistry of the Auroral Ultracool Dwarf LSR J1835+3259 I: Extreme-State Retrievals with JWST/NIRISS-SOSS | https://arxiv.org/abs/2612.23401
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-16 | Atmospheric Thermal Structure and Chemistry of the Auroral Ultracool Dwarf LSR J1835+3259 II: Time-Resolved Retrievals with JWST/NIRISS-SOSS | https://arxiv.org/abs/2612.23402
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-16 | The difficulty of collisional compression of dust aggregates: An energetic view based on compaction work | https://arxiv.org/abs/2612.23618
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-16 | Astrometric Analysis of Observations of Near-Earth Asteroid 2025~FA22 During its Earth Close Approach | https://arxiv.org/abs/2612.23675
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-16 | Compositional mapping of Saturn's mid-sized icy moon Dione | https://arxiv.org/abs/2612.24125
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-16 | Family-archive differential evolution for two-impulse Earth-Moon transfers in the bicircular four-body | https://arxiv.org/abs/2612.24227
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-16 | Spatially Resolved Gas Surface Densities in the HD 169142 disc from Pressure-broadened CO Line Wings | https://arxiv.org/abs/2612.24344
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-16 | A Machine Learning Approach to Meteorite Spectral Classification | https://arxiv.org/abs/2612.24580
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-16 | Shine Bright Like a Sub-Neptune: Explaining GJ 1214 b's High Bond Albedo with Coupled Aerosol Microphysics and the Reflected Light Phase Integral | https://arxiv.org/abs/2612.24871
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-16 | Exomoon searches in stellar light curves within seconds using vernier coordinates | https://arxiv.org/abs/2612.24953
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-16 | Sample Size Requirements for Detecting Age Evolution of the Planet Radius Distribution | https://arxiv.org/abs/2612.25031
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-16 | An End-to-End Framework for Architecture Trades for the LIFE Space Mission | https://arxiv.org/abs/2612.25120
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-16 | Two New Transiting Exocomet Systems from TESS: A Complete Survey of Extreme Debris Disks | https://arxiv.org/abs/2612.25147
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-16 | Recent Brightening of the Night Sky in Southern Arizona: Zenith Trends from Five Dark Sky Network Stations | https://arxiv.org/abs/2612.23109
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-16 | A Representative Transiting Exoplanet Census of the Milky Way Disk with the Vera C. Rubin Observatory: A Staged Post-LSST Survey for Rubin2036 and Astro2030 | https://arxiv.org/abs/2612.23327

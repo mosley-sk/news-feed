@@ -1,4 +1,4 @@
-# health — 2026-12-16 (Tokyo) — 156 items
+# health — 2026-12-16 (Tokyo) — 165 items
 # kind | source | published | title | link
 
 - news | Medical Xpress | 2026-12-15 | Triplet regimen yields strong remission rates in hard-to-treat acute myeloid leukemia | https://medicalxpress.com/news/2026-12-triplet-regimen-yields-strong-remission.html
@@ -80,6 +80,14 @@
 - news | Medical Xpress | 2026-12-16 | Advanced genomic profiling proves reliable in more than 90% of patients with common form of ovarian cancer | https://medicalxpress.com/news/2026-12-advanced-genomic-profiling-reliable-patients.html
 - news | Medical Xpress | 2026-12-16 | Young people help shape an imagery-based app for managing self-harm | https://medicalxpress.com/news/2026-12-young-people-imagery-based-app.html
 - news | Medical Xpress | 2026-12-16 | The mental side of menopause needs more attention, poll of Generation X women over 50 suggests | https://medicalxpress.com/news/2026-12-mental-side-menopause-attention-poll.html
+- news | Medical Xpress | 2026-12-16 | Genetic predisposition to depression and insomnia linked to more reported COVID-19 symptoms | https://medicalxpress.com/news/2026-12-genetic-predisposition-depression-insomnia-linked.html
+- news | Medical Xpress | 2026-12-16 | Popularity of educational TikTok videos does not guarantee deeper discussions | https://medicalxpress.com/news/2026-12-popularity-tiktok-videos-deeper-discussions.html
+- news | Medical Xpress | 2026-12-16 | Baby put on ECMO at 1 hour old is doing well at 7 weeks | https://medicalxpress.com/news/2026-12-baby-ecmo-hour-weeks.html
+- news | Medical Xpress | 2026-12-16 | Refined score reliably measures eczema severity on hands and feet | https://medicalxpress.com/news/2026-12-refined-score-reliably-eczema-severity.html
+- news | Medical Xpress | 2026-12-16 | FDA clears Foundayo for type 2 diabetes, adding a second GLP-1 pill option | https://medicalxpress.com/news/2026-12-fda-foundayo-diabetes-adding-glp.html
+- news | Medical Xpress | 2026-12-16 | Tracking kidney function could help predict heart disease death | https://medicalxpress.com/news/2026-12-tracking-kidney-function-heart-disease.html
+- news | Medical Xpress | 2026-12-16 | Vibrotactile feedback is making its way into medical technology | https://medicalxpress.com/news/2026-12-vibrotactile-feedback-medical-technology.html
+- news | Medical Xpress | 2026-12-16 | Can we use serum microplastic levels as a biomarker for Crohn's disease? | https://medicalxpress.com/news/2026-12-serum-microplastic-biomarker-crohn-disease.html
 - news | STAT News | 2026-12-15 | STAT+: Sleuths sicced AI on a million papers. Now, a Nobel laureate’s work is in question | https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/?utm_campaign=rss
 - news | STAT News | 2026-12-15 | STAT+: AstraZeneca to buy Rhythm Pharmaceuticals for $10.1B upfront | https://www.statnews.com/2026/12/15/astrazeneca-acquires-rhythm-pharmaceuticals-obesity-imcivree/?utm_campaign=rss
 - news | STAT News | 2026-12-15 | STAT+: UnitedHealth wins dismissal of Medicare Advantage fraud lawsuit | https://www.statnews.com/2026/12/15/medicare-advantage-lawsuit-dismissal-unitedhealth-justice-department/?utm_campaign=rss
@@ -97,6 +105,7 @@
 - news | STAT News | 2026-12-15 | STAT+: Bernie Sanders plans to use FDA funding bill to push for drug price cuts, agency reforms | https://www.statnews.com/2026/12/15/bernie-sanders-fda-reform-drug-price-cuts-pdufa-process/?utm_campaign=rss
 - news | STAT News | 2026-12-15 | STAT+: ASH highlights: AstraZeneca aims to help CAR-T reach its potential, and Novo sickle cell drug shows promise | https://www.statnews.com/2026/12/15/ash-highlights-astrazeneca-cart-cancer-novo-sickle-cell-therapy/?utm_campaign=rss
 - news | ScienceDaily top health | 2026-12-15 | A simple five-minute ultrasound could reveal hidden heart disease | https://www.sciencedaily.com/releases/2026/12/261213004656.htm
+- news | ScienceDaily top health | 2026-12-16 | Fish, chicken, or beef? One is linked to a 17% lower risk of depression | https://www.sciencedaily.com/releases/2026/12/261215010427.htm
 - preprint | medRxiv (all) | 2026-12-15 | Habit-Constrained Dynamic Optimization of Plant-Based Dietary Strategies for Disability Prevention in Older Adults: A Deep Reinforcement Learning Study | https://www.medrxiv.org/content/10.64898/2026.12.12.26370133v1?rss=1
 - preprint | medRxiv (all) | 2026-12-15 | PATCH: Patient-specific Archetypal Treatment-effect Contextualization of Heterogeneity in Tuberculosis | https://www.medrxiv.org/content/10.64898/2026.12.12.26370321v1?rss=1
 - preprint | medRxiv (all) | 2026-12-15 | A Comprehensive Evaluation of Ambient AI for Clinical Documentation in Adult Rehabilitation | https://www.medrxiv.org/content/10.64898/2026.12.11.26370272v1?rss=1

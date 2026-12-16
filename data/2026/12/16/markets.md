@@ -1,4 +1,4 @@
-# markets — 2026-12-16 (Tokyo) — 75 items
+# markets — 2026-12-16 (Tokyo) — 78 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-15 | Tuesday, December 15, 2026: Jim Cramer discusses his next moves for the Investing Club | https://www.cnbc.com/search/?query=Tuesday,%20December%2015,%202026:%20Jim%20Cramer%20discusses%20his%20next%20moves%20for%20the%20Investing%20Club
@@ -50,6 +50,8 @@
 - news | CNBC Top News | 2026-12-16 | Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang | https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html
 - news | CNBC Top News | 2026-12-16 | Nvidia’s Huang admitted to affairs with more foreign nationals, sources say | https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html
 - news | CNBC Top News | 2026-12-16 | Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war | https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html
+- news | CNBC Top News | 2026-12-16 | Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand | https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html
+- news | CNBC Top News | 2026-12-16 | Trump tells Xi U.S. is willing to export more chips to China, Xinhua says | https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html
 - news | MarketWatch Top Stories | 2026-12-15 | My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do. | https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-15 | How ‘Magic: The Gathering’ went from a niche card game to a $600 million franchise | https://www.marketwatch.com/story/how-magic-the-gathering-went-from-a-niche-card-game-to-a-600-million-franchise-81e8b603?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-15 | Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts | https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories
@@ -76,3 +78,4 @@
 - news | WSJ Markets | 2026-12-16 | Asian Stocks Fall on AI Jitters, Inflation Worries | https://www.wsj.com/finance/stocks/asian-stocks-fall-on-ai-jitters-inflation-worries-5add05fb?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-16 | New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings | https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-16 | Guggenheim, Walter Insurers Told They Are No Longer Target, Subject in Criminal Probe | https://www.wsj.com/finance/regulation/guggenheim-walter-insurers-are-told-they-are-no-longer-target-subject-in-criminal-probe-8ab6a1a2?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-16 | U.S. Treasury Yields Little Changed as Inflation Risks, Tech Concerns Prevail | https://www.wsj.com/finance/commodities-futures/u-s-treasury-yields-little-changed-as-inflation-risks-tech-concerns-prevail-378b41de?mod=rss_markets_main

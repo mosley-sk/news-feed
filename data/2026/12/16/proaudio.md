@@ -1,16 +1,25 @@
-# proaudio — 2026-12-16 (Tokyo) — 34 items
+# proaudio — 2026-12-16 (Tokyo) — 44 items
 # kind | source | published | title | link
 
 - news | AV Watch | 2026-12-15 | JAPAEAR初のUSB-C有線イヤフォン「JE-Strong Bass」 | https://av.watch.impress.co.jp/docs/news/2164998.html
 - news | AV Watch | 2026-12-15 | 【小寺信良の週刊 Electric Zooma!】3万円台で買える認定クラウド録画の第1号、ピクセラPoiTele 「XIT-3000WP」 | https://av.watch.impress.co.jp/docs/series/zooma/2165050.html
 - news | AV Watch | 2026-12-16 | SUPRA、RCAケーブル「SWORD ISL」がレギュラー化。ロジウムメッキの新モデルも | https://av.watch.impress.co.jp/docs/news/2165142.html
 - news | AV Watch | 2026-12-16 | アイオーの信頼性がプロ/クリエイターの世界に。安全・安心を運ぶ高速ポータブルSSD 「floworks」[Sponsored] | https://av.watch.impress.co.jp/docs/topic/special/2161076.html
+- news | AV Watch | 2026-12-16 | アイオー、セキュリティHDDやSSDを設定・管理するソフト「I-O Security Manager」。対応floworks SSDも登場 | https://av.watch.impress.co.jp/docs/news/2165184.html
+- news | AV Watch | 2026-12-16 | 新海誠監督の新作発表会見。17日19時からYouTubeプレミア公開 | https://av.watch.impress.co.jp/docs/news/2165222.html
+- news | AV Watch | 2026-12-16 | 火星へ飛行中、NHK・JAXA共同開発カメラが最初の8K・4K撮影に成功 | https://av.watch.impress.co.jp/docs/news/2165229.html
+- news | AV Watch | 2026-12-16 | サンワサプライ、ひとつのポートでHDMIとDisplayPortに対応するUSB-C映像アダプタ | https://av.watch.impress.co.jp/docs/news/2165258.html
+- news | AV Watch | 2026-12-16 | 電源タップや電源ケーブル、仮想アースを集めた入門キット。季刊・オーディオアクセサリー誌×光城精工コラボ | https://av.watch.impress.co.jp/docs/news/2165267.html
+- news | AV Watch | 2026-12-16 | 「VIVANT」第2シーズンがU-NEXTサービス開始以来最多の視聴者数に | https://av.watch.impress.co.jp/docs/news/2165326.html
+- news | AV Watch | 2026-12-16 | CIO、Amazonで「今年最後のセール」。モバイルバッテリなど最大半額 | https://av.watch.impress.co.jp/docs/news/2165383.html
 - news | Attack Magazine | 2026-12-15 | Bassline-Ready House Organ Using Diva | https://www.attackmagazine.com/technique/synth-secrets/bassline-ready-house-organ-using-diva/
 - institute | Audio Engineering Society | 2026-12-15 | Audio Engineering Society names LaFrae Sci recipient of second-annual Trailblazer Award | https://aes.org/news/audio-engineering-society-names-lafrae-sci-recipient-of-second-annual-trailblazer-award/
 - news | FOH | 2026-12-15 | DAD Adds MILAN and Extended DADlink to Thunder | Core, Penta, AX32 Products | https://fohonline.com/blogs/new-gear/dad-adds-milan-and-extended-dadlink-to-thunder-core-penta-ax32-products/
 - news | FOH | 2026-12-15 | K-array Powers HUGEL and Peggy Gou During Miami Art Week | https://fohonline.com/featured/k-array-powers-hugel-and-peggy-gou-during-miami-art-week/
+- news | FOH | 2026-12-16 | Indonesian Church Upgrades with JBL Loudspeakers, Crown Amps and dbx Processing | https://fohonline.com/newsroom/international-news/indonesian-church-upgrades-with-jbl-loudspeakers-crown-amps-and-dbx-processing/
 - news | Mix via Google News | 2026-11-24 | allaire studios - Mixonline | https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KcGhZei12d0hZVC1hZUkycHlKOVFmU1BHY1JqaVRhNFI3TGhoTFlmcDFZbFp0dHh4TlNGSzNIdmd2OERrRFc5dkNGbGlWTkxjUDBUVFlZRno?oc=5
 - news | Mix via Google News | 2026-11-24 | CMA Touring Awards Nominees Announced - Mixonline | https://news.google.com/rss/articles/CBMifEFVX3lxTE4tRC1LejJuRkMxOEp5YWJFVWVvdWdET0t6YnhGZ3plVlZHZzJmMTZsUDF4bTRIZVd4b3hOdU9aX0R5QzE3RFdRckc2Q3VuSEVOMHhlQlUxanhRYTk0N08xNWlGRkdGckEya2pFV01iVF9DUjAyUUJJMHI2cGE?oc=5
+- news | Mix via Google News | 2026-11-24 | Tidal to Ban AI-Generated Music - Mixonline | https://news.google.com/rss/articles/CBMib0FVX3lxTFB1bDF1a3VvM3RjcUpXeGdqTFhMREdsLW1ieTg2aWZVdVNNQ2FnZG5aSjlsVWFBOUNBaG9fVEhhc0lidWRGdU52TVRYRk1IOUZ5SG12RGhjT25VWkNVbmJ3VVBNRWhIY19rU2ZiSW1Qdw?oc=5
 - news | Mix via Google News | 2026-12-08 | Techivation Loudener Plug-In Debuts - Mixonline | https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFFmZjJBd2hBa0s5VkZBNmZ4SjV1ZjFXdFJnbUdIXzRoc2xfb1U0WE9TYzV1SDkzcER2Z3lXVXNCbGg2VUJiYzliYXNvNm9UOUdPbWVVRkV0S2Z4eG14cHRYemdfaUhtc0pGckxCQUJ2UWZjV3NuQzZ2TExOVk1CbTYwQVEtLXpPc2RUMURIZw?oc=5
 - news | Mix via Google News | 2026-12-15 | CRAS Hosts Studio Managers Panel - Mixonline | https://news.google.com/rss/articles/CBMidkFVX3lxTE5faEM5OE10Smg3REtpR21mQXZ1RHE5WEZEekpZLXZZZzRqY2MzazR6aFhfbDVNbG9zaFJ0TGFUVy13SktmTmtKcEMzUWg0NVhnZWVnT19TeXFxQUxsMGlhdGRwaHM2czRPUTEyWUNFTi1FcUNfeVE?oc=5
 - news | Mix via Google News | 2026-12-15 | Meyer Sound Names VP of Engineering - Mixonline | https://news.google.com/rss/articles/CBMiigFBVV95cUxPZ1hSNHdJbE5vbXFjMkZRRjdkaXBreHMwR0NKWE9vYjNialZBMHktNmxUYWtvcnpZV29PNVlPQ3pBZ2tHN2VDY2dHVzhyUnFQRVR3Wmd6ZzdBN1VUeVpLYjRfUjlwdkI0U2M4R0dVc2tiNGtCSHlXM3dBSXlMWFM3anlXVGlScEdwSkE?oc=5
@@ -35,3 +44,4 @@
 - news | Synthtopia | 2026-12-16 | Hampshire Electronics Cerberus Pairs SSI2130 Analog VCO With Two Digital Engines | https://www.synthtopia.com/content/2026/12/15/hampshire-electronics-cerberus-pairs-ssi2130-analog-vco-with-two-digital-engines/
 - news | Synthtopia | 2026-12-16 | Arturia Releases Mix VOCALS All-In-One Vocal Processor | https://www.synthtopia.com/content/2026/12/15/arturia-releases-mix-vocals-all-in-one-vocal-processor/
 - news | サウンド＆レコーディング・マガジン | 2026-12-16 | 【サンレコ2月号】表紙は『バイオハザード』描き下ろしイラスト！ 足音の反響、探索場所の環境音など、“怖さ”を生み出す音の秘密に迫る大特集 | https://www.snrec.jp/entry/news/srm202702
+- news | サウンド＆レコーディング・マガジン | 2026-12-16 | ステレオ音源をセンターとL/Rに分離しコントロールするプラグイン。LEAPWING AUDIO CenterOne 3 レビュー | https://www.snrec.jp/entry/product/leapwing-audio_centerone-3
