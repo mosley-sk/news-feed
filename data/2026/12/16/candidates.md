@@ -1,10 +1,10 @@
 # Candidates — 2026-12-16 (Tokyo) — last 24h
-# 1710 items collected, 1683 after mutes, 1601 distinct stories; top stories per section below.
+# 1730 items collected, 1702 after mutes, 1617 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (233 stories)
+## world (237 stories)
 - 7.0 | news | 3 sources: BBC World; The Japan Times; France 24 | 2026-12-15 | Germany's first far-right premier since Nazi era to set up 'remigration' office | https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office
   > Germany's ​new far-right state ​premier, Ulrich Siegmund, pledged to press ahead with a ​hardline ‌immigration ⁠agenda in his first ‌parliamentary address in Saxony-Anhalt on ⁠Tuesday.
   also: https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss https://www.japantimes.co.jp/news/2026/12/16/world/german-premier-remigration-office/
@@ -33,7 +33,7 @@
 - 3.0 | news | 1 sources: France 24 | 2026-12-15 | Haiti’s population 'held hostage' by gangs, despite armed intervention | https://www.france24.com/en/americas/20261215-haiti-population-still-hostage-gangs-armed-intervention
   > The Haitian and Salvadoran armed forces began a joint operation on December 2, targeting the gangs controlling Carrefour, a neighbourhood just outside the…
 
-## japan (96 stories)
+## japan (101 stories)
 - 6.0 | news | 1 sources: Nikkei Asia |  | Fed tightening dims outlook for another US-Japan yen intervention | https://asia.nikkei.com/business/markets/currencies/fed-tightening-dims-outlook-for-another-us-japan-yen-intervention
 - 6.0 | news | 3 sources: France 24; The Japan Times; Japan Today | 2026-12-15 | Zelensky says he is ready to step down if Russia ends the war | https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war
   > Ukraine's President Volodymyr ​Zelensky in an exclusive interview with Reuters on Tuesday said that ​he would be willing to step aside and forgo future ​elections ‌if Russia ⁠agrees to stop its war. Zelensky also ⁠rejected Russian President Vladimir Putin's claims that the ​Ukrainian government is illegitimate, describing them as a pretext for Moscow to prolong the conflict.
@@ -57,7 +57,7 @@
   > World leaders took steps to chart their own course at U.S. President Donald Trump's G20 summit in Florida where three major trading partners forged closer ties…
   also: https://www.japantimes.co.jp/news/2026/12/16/world/politics/world-leaders-trump-g20/
 
-## markets (110 stories)
+## markets (111 stories)
 - 9.0 | news | 3 sources: CNBC Top News; Wired; Rolling Stone | 2026-12-15 | Border Patrol Agent Charged With Murder in Alex Pretti’s Killing | https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/
   > The Hennepin County Attorney’s Office in Minnesota announced charges on Tuesday against Jesus Ochoa, nearly a year after the shooting death of the 37-year-old nurse in Minneapolis.
   also: https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html https://www.rollingstone.com/politics/politics-news/border-patrol-agent-charged-murder-alex-pretti-killing-1235676592/
@@ -82,9 +82,10 @@
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-15 | Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts | https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories
   > Investors are worried about future AI spending, but one analyst sees Broadcom being sustained by two major customers
 
-## tech (225 stories)
-- 7.0 | news | 1 sources: Techmeme | 2026-12-16 | Sources: Jensen Huang admitted at a classified House hearing last week to having sex with more foreign nationals than he'd acknowledged, including one in Taiwan (New York Times) | https://www.techmeme.com/261215/p49#a261215p49
+## tech (229 stories)
+- 8.5 | news | 2 sources: Techmeme; CNBC Top News | 2026-12-16 | Sources: Jensen Huang admitted at a classified House hearing last week to having sex with more foreign nationals than he'd acknowledged, including one in Taiwan (New York Times) | https://www.techmeme.com/261215/p49#a261215p49
   > New York Times : Sources: Jensen Huang admitted at a classified House hearing last week to having sex with more foreign nationals than he'd acknowledged, including one in Taiwan — The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent discrepancies under oath to congressional committees.
+  also: https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html
 - 5.0 | news | 1 sources: Techmeme | 2026-12-15 | SemiAnalysis: OpenAI's Jalapeño chip beats Nvidia's Vera Rubin NVL72 on performance per watt running Meta's Muse Spark Open in an agentic inference benchmark (@semianalysis_) | https://www.techmeme.com/261215/p45#a261215p45
   > @semianalysis_ : SemiAnalysis: OpenAI's Jalapeño chip beats Nvidia's Vera Rubin NVL72 on performance per watt running Meta's Muse Spark Open in an agentic inference benchmark — BREAKING NEWS🚨: @OpenAI submits its FIRST Jalapeño in-house AI chip to the agentic inference benchmark (AgentX), and it gets up to 17x better perf per watt than even NVIDIA Vera Rubin NVL72 🚀 To prove that it is a…
 - 5.0 | news | 1 sources: Techmeme | 2026-12-16 | Texas Gov. Greg Abbott says TSMC has picked Brazos County for a $22.6B semiconductor manufacturing campus; the state will provide grants of more than $260M (Debby Wu/Bloomberg) | https://www.techmeme.com/261215/p50#a261215p50
@@ -227,7 +228,7 @@
 - 4.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-15 | SpaceSlot: Source-Aware Perception and Language Reasoning for Dynamic Binaural Scenes | https://arxiv.org/abs/2612.22501
   > Recent spatial audio-language models have begun to address dynamic scenes, yet grounding language in source-level spatial structure remains difficult when multiple sources move and overlap over time. Existing datasets provide limited support for reasoning over binaural scenes with source-level trajectories over azimuth, elevation, and distance, together with concurrently moving sources. Moreover,…
 
-## music (117 stories)
+## music (119 stories)
 - 7.0 | news | 3 sources: Rekkerd; KVR Audio top stories; Gearnews | 2026-12-15 | Baby Audio Releases BA-Connect Beta - Open-World Music Lab | https://www.kvraudio.com/news/baby-audio-releases-ba-connect-beta---open-world-music-lab-70590?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70590
   > Baby Audio has released BA-Connect , an open-world music lab. Baby Audio says BA-Connect lets users build the synthesizer of their dreams for use as a plugin instrument – as well as full multitrack arrangements in the BA-Connect standalone app. They says that, unlike in a traditional DAW, tracks are not isolated from one another but can fluidly share sound generators, effects and modulators…
   also: https://rekkerd.org/baby-audio-introduces-ba-connect-open-world-music-creation-platform/ https://www.gearnews.com/baby-audio-ba-connect-synth/
@@ -244,6 +245,9 @@
 - 5.5 | news | 2 sources: MusicRadar; Rekkerd | 2026-12-15 | Arturia launches Mix VOCALS vocal processor in collaboration with Yoad Nevo | https://rekkerd.org/arturia-launches-mix-vocals-vocal-processor-in-collaboration-with-yoad-nevo/
   > Arturia has announced the release of an all-in-one vocal processor developed with London-based producer and mix engineer Yoad Nevo. Built around the vocal…
   also: https://www.musicradar.com/music-tech/arturias-mix-vocals-is-an-all-in-one-vocal-processor-that-promises-release-ready-vocals-in-one-click
+- 5.5 | news | 2 sources: Synth Anatomy; Gearnews | 2026-12-15 | u-he Tyrell Pro is now in public beta: the popular free synth plugin Tyrell N6 gets a big brother | https://synthanatomy.com/2026/12/u-he-tyrell-pro-the-popular-free-synth-plugin-tyrell-n6-gets-a-big-brother.html
+  > u-he Tyrell Pro is now in public beta: the big brother of the popular free Synthesizer plugin Tyrell N6 with new features. In early December, u-he announced a…
+  also: https://www.gearnews.com/u-he-tyrell-pro-synth/
 - 4.0 | news | 1 sources: Rekkerd | 2026-12-15 | Save up to 70% on GForce Software’s virtual synthesizer instruments | https://rekkerd.org/gforce-software-virtual-synthesizer-instruments-sale/
   > AudioDeluxe has announced a limited time sale on virtual instruments from GForce Software, offering up to 70% off for the next few weeks. The sale includes…
 - 4.0 | news | 1 sources: Rekkerd | 2026-12-15 | Empirical Labs EL8 Distressor Compressor on sale for $39 USD | https://rekkerd.org/empirical-labs-el8-distressor-compressor-on-sale/
@@ -254,8 +258,6 @@
   > As part of its 6th anniversary celebration, NovoNotes is offering its clipper effect plugin as a free download for the next few weeks. Clippers can boost track…
 - 4.0 | news | 1 sources: Bedroom Producers Blog | 2026-12-15 | The 11 most unusual FREE VST plugins of 2026 | https://bedroomproducersblog.com/2026/12/15/unusual-free-plugins-2026/
   > There are way too many plugins out there these days, but most of them do something we’ve already seen done a dozen, if not hundreds, of times. So, let’s make…
-- 4.0 | news | 1 sources: Synth Anatomy | 2026-12-15 | Akai MPC OS 3.11: intelligent sampling, expanded synthesis, and deeper sequencing | https://synthanatomy.com/2026/12/akai-mpc-os-3-11-intelligent-sampling-expanded-synthesis-and-deeper-sequencing.html
-  > Akai MPC OS 3.11 is a free update that introduces intelligent sampling, expanded native synthesis options, and new advanced sequencing capabilities. Akai is on…
 
 ## culture (104 stories)
 - 2.5 | news | 2 sources: Mashable; Variety | 2026-12-15 | ‘Narnia: The Magician’s Nephew’ Trailer: Meryl Streep’s Aslan Voice and Full Look Is Revealed | https://variety.com/2026/film/news/narnia-magicians-nephew-trailer-meryl-streep-aslan-voice-1236414275/

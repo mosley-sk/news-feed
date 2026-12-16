@@ -1,4 +1,4 @@
-# music — 2026-12-16 (Tokyo) — 89 items
+# music — 2026-12-16 (Tokyo) — 92 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-15 | The 11 most unusual FREE VST plugins of 2026 | https://bedroomproducersblog.com/2026/12/15/unusual-free-plugins-2026/
@@ -8,6 +8,7 @@
 - news | Gearnews | 2026-12-15 | ISE 2027: Get Your Free Tickets for the Tech Show Today! | https://www.gearnews.com/ise-2027-register/
 - news | Gearnews | 2026-12-16 | AKAI MPC 3.11: Convert Audio to MIDI in Real Time and Loads More | https://www.gearnews.com/akai-mpc-3-synth/
 - news | Gearnews | 2026-12-16 | Polyend Tracker CE Update 1.1.0 Brings Community Contributions to the Series, New Synth Engine, More | https://www.gearnews.com/polyend-tracker-synth/
+- news | Gearnews | 2026-12-16 | u-he Tyrell Pro: Expanded and Revamped Virtual Analog Synth in Free Public Beta | https://www.gearnews.com/u-he-tyrell-pro-synth/
 - news | KVR Audio effects news | 2026-12-14 | Nick Scott Audio releases NS-bassSuite (VST3 & AU) | https://www.kvraudio.com/news/nick-scott-audio-releases-ns-basssuite-vst3-and-au-70584?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70584
 - news | KVR Audio instruments news | 2026-12-15 | Acrona Audio Houzy 35% off until December 31 | https://www.kvraudio.com/news/acrona-audio-houzy-35-off-until-december-31-70594?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70594
 - news | KVR Audio instruments news | 2026-12-15 | thephonoloop fades no. 01 20% off until 15 January 2027 | https://www.kvraudio.com/news/thephonoloop-fades-no-01-20-off-until-15-january-2027-70603?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70603
@@ -44,6 +45,7 @@
 - news | KVR new plugins & apps | 2026-12-16 | Daishin Sakuma Ballistics | https://www.kvraudio.com/product/ballistics-by-daishin-sakuma?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42364
 - news | KVR new plugins & apps | 2026-12-16 | CathodeFlux Audio CATHODEFLUX Lite | https://www.kvraudio.com/product/cathodeflux-lite-by-cathodeflux-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42365
 - news | KVR new plugins & apps | 2026-12-16 | CathodeFlux Audio CATHODEFLUX | https://www.kvraudio.com/product/cathodeflux-by-cathodeflux-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42366
+- news | KVR new plugins & apps | 2026-12-16 | Studio9 Plugins Aravel-MTR for TASCAM Model 12/16/24 Series Mixers | https://www.kvraudio.com/product/aravel-mtr-for-tascam-model-12-16-24-series-mixers-by-studio9-plugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42367
 - news | Music Business Worldwide | 2026-12-15 | Vydia founder and CEO Roy LaManna exits; Co-Presidents Jenna Gaudio and Mark Gorman to lead gamma-owned company | https://www.musicbusinessworldwide.com/evydia-founder-and-ceo-roy-lamanna-exits-co-presidents-jenna-gaudio-and-mark-gorman-to-lead-gamma-owned-company/
 - news | Music Business Worldwide | 2026-12-15 | Google launches Lyria 4: An AI music model ‘built to work like a collaborator in the studio’ | https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/
 - news | MusicRadar | 2026-12-15 | “My feet are getting a little tired”: Dionne Warwick is retiring from live performance | https://www.musicradar.com/artists/singers-songwriters/my-feet-are-getting-a-little-tired-dionne-warwick-86-is-retiring-from-live-performance
@@ -90,3 +92,4 @@
 - news | Synth Anatomy | 2026-12-15 | mwedmark fm1-d50: a Roland D-50 firmware for the M-VAVE FM-1 | https://synthanatomy.com/2026/12/mwedmark-fm1-d50-a-roland-d-50-firmware-for-the-m-vave-fm-1.html
 - news | Synth Anatomy | 2026-12-16 | Rubén Terron Rodriguez’s new iOS app blends Handpan playing with a Synthesizer | https://synthanatomy.com/2026/12/ruben-terron-rodriguez-s-new-ios-app-blends-handpan-playing-with-a-synthesizer.html
 - news | Synth Anatomy | 2026-12-16 | All The Machines UN/T-02: a semi-modular FM drum machine plugin (desktop & iOS) | https://synthanatomy.com/2026/12/all-the-machines-unt-02-a-semi-modular-fm-drum-machine.html
+- news | Synth Anatomy | 2026-12-16 | iceGear Mochizuki multi-engine synth (iOS/macOS): update 2.0 adds wavetables and rompler | https://synthanatomy.com/2026/12/icegear-mochizuki-a-four-oscillator-multi-engine-synthesizer-for-ios-and-macos.html

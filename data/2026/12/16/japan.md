@@ -1,4 +1,4 @@
-# japan — 2026-12-16 (Tokyo) — 66 items
+# japan — 2026-12-16 (Tokyo) — 71 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-15 | FDA approves blood test that can look for cancer in healthy people. Should you get one? | https://japantoday.com/category/features/health/the-fda-just-approved-a-blood-test-that-can-look-for-cancer-in-healthy-people.-should-you-get-one
@@ -52,6 +52,7 @@
 - news | Nikkei Asia |  | Canada blocks Chinese deal for Argentina lithium mine after review | https://asia.nikkei.com/business/materials/canada-blocks-chinese-deal-for-argentina-lithium-mine-after-review
 - news | Nikkei Asia |  | China's unofficial 20-fold hike in export charges slows Nepal trade | https://asia.nikkei.com/economy/trade/china-s-unofficial-20-fold-hike-in-export-charges-slows-nepal-trade
 - news | Nikkei Asia |  | Malaysia's KK Mart bets on 'midnight economy' as it goes public | https://asia.nikkei.com/editor-s-picks/interview/malaysia-s-kk-mart-bets-on-midnight-economy-as-it-goes-public
+- news | Nikkei Asia |  | Japan's Takaichi speaks with Xi for 90 seconds at G20 | https://asia.nikkei.com/politics/international-relations/japan-s-takaichi-speaks-with-xi-for-90-seconds-at-g20
 - news | The Japan Times | 2026-12-15 | Takaichi meets with Trump ahead of U.S.-China summit on G20 sidelines | https://www.japantimes.co.jp/news/2026/12/16/japan/politics/takaichi-trump-g20-us-japan/
 - news | The Japan Times | 2026-12-16 | Spies across Europe see Russia wanting chaos without wider war | https://www.japantimes.co.jp/news/2026/12/16/world/politics/spies-europe-russia-chaos-war/
 - news | The Japan Times | 2026-12-16 | World leaders look past Trump at G20 that put him at its center | https://www.japantimes.co.jp/news/2026/12/16/world/politics/world-leaders-trump-g20/
@@ -67,3 +68,7 @@
 - news | The Japan Times | 2026-12-16 | Koizumi may be held accountable for response to GSDF officer’s death | https://www.japantimes.co.jp/news/2026/12/16/japan/gsdf-death-minister-responsibility/
 - news | The Japan Times | 2026-12-16 | With AI set to transform taxi services, drivers keep faith in human connection | https://www.japantimes.co.jp/business/2026/12/16/economy/taxi-ai-human-interaction/
 - news | The Japan Times | 2026-12-16 | G20 takeaways: A boost for Russia, a warm welcome for Xi and little progress on AI | https://www.japantimes.co.jp/news/2026/12/16/world/politics/g20-takeaways-russia-xi-ai/
+- news | The Japan Times | 2026-12-16 | Investor acquitted of insult charges after calling Mercari officials ‘incompetent’ | https://www.japantimes.co.jp/news/2026/12/16/japan/crime-legal/investor-acquitted-insult-charges/
+- news | The Japan Times | 2026-12-16 | Bangladesh probes Russian nuclear worker deaths as toll tops 50 since 2018 | https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/science-health/bangladesh-russia-nuclear-worker-deaths/
+- news | The Japan Times | 2026-12-16 | Tofu-making draws foreign visitors to depopulated Hokkaido area | https://www.japantimes.co.jp/news/2026/12/16/japan/society/tofu-making-hokkaido-tourists/
+- news | The Japan Times | 2026-12-16 | Japan unicorn’s 80% valuation cut is a lesson on the power of AI | https://www.japantimes.co.jp/business/2026/12/16/companies/smartnews-valuation-ai-power/

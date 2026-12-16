@@ -1,4 +1,4 @@
-# world — 2026-12-16 (Tokyo) — 143 items
+# world — 2026-12-16 (Tokyo) — 149 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-15 | OPEC says it is working to guarantee stability for oil producers and buyers | https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/15/opec-says-it-is-working-to-guarantee-stability-for-oil-producers-and-buyers?traffic_source=rss
@@ -62,6 +62,9 @@
 - news | Al Jazeera | 2026-12-16 | US Border Patrol agent charged with murder of Alex Pretti | https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss
 - news | Al Jazeera | 2026-12-16 | After mosque attack, US lawmakers blast colleagues’ Islamophobic remarks | https://www.aljazeera.com/news/2026/12/16/after-mosque-attack-us-lawmakers-blast-colleagues-islamophobic-remarks?traffic_source=rss
 - news | Al Jazeera | 2026-12-16 | Algeria’s Olympic champion Imane Khelif wins first professional boxing bout | https://www.aljazeera.com/sports/2026/12/16/algerias-olympic-champion-imane-khelif-wins-first-professional-boxing-bout?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | IPL vs PSL live: Player auctions, withdrawals, signings, salaries, teams | https://www.aljazeera.com/sports/liveblog/2026/12/16/ipl-vs-psl-live-player-auctions-withdrawals-signings-salaries-teams?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | US soldier charged over Polymarket bets on Maduro raid denies wrongdoing | https://www.aljazeera.com/news/2026/12/16/us-soldier-charged-over-polymarket-bets-on-maduro-raid-denies-wrongdoing?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Tech firms say they busted recruitment campaign for Russia’s war in Ukraine | https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss
 - news | BBC Asia | 2026-12-15 | Karan Johar on ending 'Koffee', single parenting and AI | https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-15 | Watch: Trying out South Korea's free official AI chatbot | https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-16 | New Zealand lays manslaughter charges over Pike River mine disaster | https://www.bbc.co.uk/news/articles/ckx27depy2p6o?at_medium=RSS&at_campaign=rss
@@ -98,6 +101,7 @@
 - news | France 24 | 2026-12-15 | Live: Russian missile attack kills 7 in Ukraine as Trump encourages Zelensky to step down | https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down
 - news | France 24 | 2026-12-16 | Trump ‘totally rejects’ global AI rules, favours US-China approach | https://www.france24.com/en/technology/20261216-trump-totally-rejects-global-ai-rules-favours-us-china-approach
 - news | France 24 | 2026-12-16 | Three Salvadoran soldiers killed in clashes with gangs in Haiti | https://www.france24.com/en/americas/20261216-three-salvadoran-soldiers-killed-in-clashes-with-gangs-in-haiti
+- news | France 24 | 2026-12-16 | Cuba pardons more than 700 prisoners in agreement with Vatican | https://www.france24.com/en/americas/20261216-cuba-pardons-more-than-700-prisoners-in-agreement-with-vatican
 - news | NPR World | 2026-12-15 | Rescuers in India race to reach dozens trapped underground after mine blast | https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast
 - news | NPR World | 2026-12-15 | Trump puts himself at the center of G20 in Miami | https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways
 - news | NPR World | 2026-12-15 | Saddam Hussein's interrogator reveals intimate details about the fallen dictator | https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro
@@ -112,6 +116,7 @@
 - news | New York Times World | 2026-12-15 | When the Nazis Stole Our Photo Trove | https://www.nytimes.com/2026/12/15/world/europe/nazis-nyt-photos-monuments-men.html
 - news | New York Times World | 2026-12-16 | ICE Deportation Flight Carrying Iranians Heads to Oman | https://www.nytimes.com/2026/12/15/world/middleeast/iran-deportation-flight-oman.html
 - news | New York Times World | 2026-12-16 | 5 Takeaways From the G20 Summit | https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html
+- news | New York Times World | 2026-12-16 | Manslaughter Charges Filed in New Zealand Coal Mine Tragedy, 16 Years Later | https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html
 - news | The Guardian World | 2026-12-15 | Venezuela announces presidential pardon for over 1,000 political prisoners | https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon
 - news | The Guardian World | 2026-12-15 | Nearly 300 killed in security operation against Haitian gangs in Carrefour | https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour
 - news | The Guardian World | 2026-12-15 | Scotland to oppose Burnham’s plans to cut UK electric vehicle targets | https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets
@@ -138,6 +143,7 @@
 - news | The Guardian World | 2026-12-15 | London tube drivers’ strike called off after last-minute talks | https://www.theguardian.com/uk-news/2026/dec/15/tube-drivers-strike-called-off-last-minute-talks-tfl-london-uk
 - news | The Guardian World | 2026-12-16 | Kunmanara (Betty) Muffler, renowned Indigenous artist, healer and activist, dies aged 82 | https://www.theguardian.com/artanddesign/2026/dec/16/kunmanara-betty-muffler-renowned-indigenous-artist-healer-and-activist-dies-aged-82
 - news | The Guardian World | 2026-12-16 | Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks | https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks
+- news | The Guardian World | 2026-12-16 | ‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda | https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman
 - official | UN News | 2026-12-15 | Security Council LIVE: ‘Libya must not become an arena for external conflict’ | https://news.un.org/feed/view/en/story/2026/12/1169006
 - official | UN News | 2026-12-15 | AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi | https://news.un.org/feed/view/en/story/2026/12/1169005
 - official | UN News | 2026-12-15 | Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds | https://news.un.org/feed/view/en/story/2026/12/1169007

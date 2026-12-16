@@ -1,4 +1,4 @@
-# tech — 2026-12-16 (Tokyo) — 128 items
+# tech — 2026-12-16 (Tokyo) — 132 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-15 | Impact: Apple Delays AI Always Listening Features | https://www.404media.co/impact-apple-delays-ai-always-listening-features/
@@ -91,6 +91,9 @@
 - news | Techmeme | 2026-12-16 | An interview with new Boston Dynamics CEO Rohit Prasad, as the company faces US and Chinese competition and seeks to commercialize its Atlas humanoid robot (Samantha Kelly/Bloomberg) | https://www.techmeme.com/261215/p53#a261215p53
 - news | Techmeme | 2026-12-16 | OpenAI details "dynamic weird machine programming" where a model adapts the exploits for a live target, and says GPT-6 Cyber got code execution in every trial (Dave Aitel/OpenAI) | https://www.techmeme.com/261215/p54#a261215p54
 - news | Techmeme | 2026-12-16 | The Trump administration asked Congress to provide $50B in AI-related DOD funding; Emil Michael says it's a "fraction" of AI spending in the private sector (Washington Post) | https://www.techmeme.com/261215/p55#a261215p55
+- news | Techmeme | 2026-12-16 | Report: China's PLA tried to acquire Nvidia chips for 304 projects between June 2023 and September 2026; 64 requests involved hardware under US restrictions (Josh Boswell/CBS News) | https://www.techmeme.com/261215/p56#a261215p56
+- news | Techmeme | 2026-12-16 | Shipping records: companies linked to Inspur, a China-owned firm, shipped at least $4B of servers to ByteDance since Washington's 2023 blacklisting of Inspur (Francesco Guarascio/Reuters) | https://www.techmeme.com/261215/p57#a261215p57
+- news | Techmeme | 2026-12-16 | Sources: NY AG Letitia James is investigating what Nvidia's board and executives knew about CEO Jensen Huang's extramarital affairs and dealings with Megaspeed (Wall Street Journal) | https://www.techmeme.com/261215/p58#a261215p58
 - news | The Register | 2026-12-15 | Backblaze says AI hard disk shortage limits its choice of drives | https://www.theregister.com/storage/2026/12/15/backblaze-says-ai-hard-disk-shortage-limits-its-choice-of-drives/5316684
 - news | The Register | 2026-12-15 | Data-grabbing grinches target Sainsbury's Christmas food orders | https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723
 - news | The Register | 2026-12-15 | Apple delays Watch features that overheard more than wearers bargained for | https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696
@@ -104,6 +107,7 @@
 - news | The Register | 2026-12-15 | Researcher forfeits bug bounty, publishes iOS sandbox escape zero day | https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850
 - news | The Register | 2026-12-15 | Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets | https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858
 - news | The Register | 2026-12-16 | OpenAI floats a technique that makes exploits become more effective as they run | https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880
+- news | The Register | 2026-12-16 | Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack | https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920
 - news | The Verge | 2026-12-15 | Spotify announces a new Audiobooks Plus plan with an extra 30 hours of listening | https://www.theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening
 - news | The Verge | 2026-12-15 | Apple begins shipping Mac Minis assembled in Houston | https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston
 - news | The Verge | 2026-12-15 | Tesla gets the green light for FSD rollout in Europe | https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout
