@@ -1,4 +1,4 @@
-# music — 2026-12-16 (Tokyo) — 85 items
+# music — 2026-12-16 (Tokyo) — 89 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-15 | The 11 most unusual FREE VST plugins of 2026 | https://bedroomproducersblog.com/2026/12/15/unusual-free-plugins-2026/
@@ -41,6 +41,9 @@
 - news | KVR new plugins & apps | 2026-12-15 | Kolo Audio KOLO GRIT | https://www.kvraudio.com/product/kolo-grit-by-kolo-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42359
 - news | KVR new plugins & apps | 2026-12-16 | Miklish EXTREEEME | https://www.kvraudio.com/product/extreeeme-by-miklish?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42360
 - news | KVR new plugins & apps | 2026-12-16 | MaGeSY DSP ENGiNEER Alesis M20 ADAT — 20-Bit Digital Multitrack Recorder & Studio Processor | https://www.kvraudio.com/product/alesis-m20-adat-20-bit-digital-multitrack-recorder-and-studio-processor-by-magesy-dsp-engineer?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42361
+- news | KVR new plugins & apps | 2026-12-16 | Daishin Sakuma Ballistics | https://www.kvraudio.com/product/ballistics-by-daishin-sakuma?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42364
+- news | KVR new plugins & apps | 2026-12-16 | CathodeFlux Audio CATHODEFLUX Lite | https://www.kvraudio.com/product/cathodeflux-lite-by-cathodeflux-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42365
+- news | KVR new plugins & apps | 2026-12-16 | CathodeFlux Audio CATHODEFLUX | https://www.kvraudio.com/product/cathodeflux-by-cathodeflux-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42366
 - news | Music Business Worldwide | 2026-12-15 | Vydia founder and CEO Roy LaManna exits; Co-Presidents Jenna Gaudio and Mark Gorman to lead gamma-owned company | https://www.musicbusinessworldwide.com/evydia-founder-and-ceo-roy-lamanna-exits-co-presidents-jenna-gaudio-and-mark-gorman-to-lead-gamma-owned-company/
 - news | Music Business Worldwide | 2026-12-15 | Google launches Lyria 4: An AI music model ‘built to work like a collaborator in the studio’ | https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/
 - news | MusicRadar | 2026-12-15 | “My feet are getting a little tired”: Dionne Warwick is retiring from live performance | https://www.musicradar.com/artists/singers-songwriters/my-feet-are-getting-a-little-tired-dionne-warwick-86-is-retiring-from-live-performance
@@ -86,3 +89,4 @@
 - news | Synth Anatomy | 2026-12-15 | Soundforce SFC-5 V3: a MIDI controller for Prophet-5 plugins | https://synthanatomy.com/2026/12/soundforce-sfc-5-v3-a-midi-controller-for-prophet-5-plugins.html
 - news | Synth Anatomy | 2026-12-15 | mwedmark fm1-d50: a Roland D-50 firmware for the M-VAVE FM-1 | https://synthanatomy.com/2026/12/mwedmark-fm1-d50-a-roland-d-50-firmware-for-the-m-vave-fm-1.html
 - news | Synth Anatomy | 2026-12-16 | Rubén Terron Rodriguez’s new iOS app blends Handpan playing with a Synthesizer | https://synthanatomy.com/2026/12/ruben-terron-rodriguez-s-new-ios-app-blends-handpan-playing-with-a-synthesizer.html
+- news | Synth Anatomy | 2026-12-16 | All The Machines UN/T-02: a semi-modular FM drum machine plugin (desktop & iOS) | https://synthanatomy.com/2026/12/all-the-machines-unt-02-a-semi-modular-fm-drum-machine.html

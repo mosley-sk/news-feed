@@ -1,4 +1,4 @@
-# world — 2026-12-16 (Tokyo) — 138 items
+# world — 2026-12-16 (Tokyo) — 143 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-15 | OPEC says it is working to guarantee stability for oil producers and buyers | https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/15/opec-says-it-is-working-to-guarantee-stability-for-oil-producers-and-buyers?traffic_source=rss
@@ -58,6 +58,10 @@
 - news | Al Jazeera | 2026-12-16 | Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians | https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss
 - news | Al Jazeera | 2026-12-16 | Iraqi PM al-Zaidi orders three Kataib Hezbollah-linked brigades to disband | https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband?traffic_source=rss
 - news | Al Jazeera | 2026-12-16 | Deadly Russian air strikes hit Kyiv amid prisoner exchange | https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Barcelona team bus attacked by Zaragoza fans | https://www.aljazeera.com/video/newsfeed/2026/12/16/barcelona-team-bus-attacked-by-zaragoza-fans?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | US Border Patrol agent charged with murder of Alex Pretti | https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | After mosque attack, US lawmakers blast colleagues’ Islamophobic remarks | https://www.aljazeera.com/news/2026/12/16/after-mosque-attack-us-lawmakers-blast-colleagues-islamophobic-remarks?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Algeria’s Olympic champion Imane Khelif wins first professional boxing bout | https://www.aljazeera.com/sports/2026/12/16/algerias-olympic-champion-imane-khelif-wins-first-professional-boxing-bout?traffic_source=rss
 - news | BBC Asia | 2026-12-15 | Karan Johar on ending 'Koffee', single parenting and AI | https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-15 | Watch: Trying out South Korea's free official AI chatbot | https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-16 | New Zealand lays manslaughter charges over Pike River mine disaster | https://www.bbc.co.uk/news/articles/ckx27depy2p6o?at_medium=RSS&at_campaign=rss
@@ -93,6 +97,7 @@
 - news | France 24 | 2026-12-15 | Tesla's self-driving system wins EU-wide approval | https://www.france24.com/en/tv-shows/business/20261215-tesla-s-self-driving-system-wins-eu-wide-approval
 - news | France 24 | 2026-12-15 | Live: Russian missile attack kills 7 in Ukraine as Trump encourages Zelensky to step down | https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down
 - news | France 24 | 2026-12-16 | Trump ‘totally rejects’ global AI rules, favours US-China approach | https://www.france24.com/en/technology/20261216-trump-totally-rejects-global-ai-rules-favours-us-china-approach
+- news | France 24 | 2026-12-16 | Three Salvadoran soldiers killed in clashes with gangs in Haiti | https://www.france24.com/en/americas/20261216-three-salvadoran-soldiers-killed-in-clashes-with-gangs-in-haiti
 - news | NPR World | 2026-12-15 | Rescuers in India race to reach dozens trapped underground after mine blast | https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast
 - news | NPR World | 2026-12-15 | Trump puts himself at the center of G20 in Miami | https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways
 - news | NPR World | 2026-12-15 | Saddam Hussein's interrogator reveals intimate details about the fallen dictator | https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro

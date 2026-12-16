@@ -1,4 +1,4 @@
-# tech — 2026-12-16 (Tokyo) — 123 items
+# tech — 2026-12-16 (Tokyo) — 128 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-15 | Impact: Apple Delays AI Always Listening Features | https://www.404media.co/impact-apple-delays-ai-always-listening-features/
@@ -23,7 +23,9 @@
 - news | Hacker News (200+ points) | 2026-12-15 | Ask HN: Are you using your co-workers vibecoded tools? | https://news.ycombinator.com/item?id=50908326
 - news | Hacker News (200+ points) | 2026-12-15 | OpenPilot 1.0 | https://blog.comma.ai/openpilot1.0/
 - news | Hacker News (200+ points) | 2026-12-15 | CVS's Mandatory Prescription App Trains AI/sells ads based on your health info | https://www.health100.com/phr_privacy_policy
+- news | Hacker News (200+ points) | 2026-12-15 | Ask HN: Is Hacker News getting slower? | https://news.ycombinator.com/item?id=50910683
 - news | Hacker News (200+ points) | 2026-12-15 | Gemini Decision 2 | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
+- news | Hacker News (200+ points) | 2026-12-16 | Rtings discovers TV firmware mentioning their name, used to cheat during testing [video] | https://www.youtube.com/watch?v=1Lka-hNXP74
 - news | Hacker News (200+ points) | 2026-12-16 | An Open Letter and Public Petition to the United States Congress | https://openintelligence.foundation/protect-open-models/
 - blog | Hugging Face blog | 2026-12-15 | Introducing Diffusers.js: local image, video and music generation in your browser | https://huggingface.co/blog/diffusersjs
 - blog | Hugging Face blog | 2026-12-15 | Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB | https://huggingface.co/blog/phonon-small
@@ -57,6 +59,7 @@
 - news | TechCrunch | 2026-12-15 | Allstate finally admits massive tech outage was caused by AI-driven cyberattacks | https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/
 - news | TechCrunch | 2026-12-16 | Cash cow? Halter’s smart collars now have it valued at $5.3B | https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/
 - news | TechCrunch | 2026-12-16 | Three former Sequoia investors raise $335M to make 20 bets on Indian founders | https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/
+- news | TechCrunch | 2026-12-16 | Meta brings Muse to India after forcing Instinct off WhatsApp | https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/
 - news | Techmeme | 2026-12-15 | Global crime groups are targeting AI chips and crypto hardware via US cargo theft, often in transit; in November 2025, $3.8M of Supermicro servers disappeared (Bloomberg) | https://www.techmeme.com/261215/p25#a261215p25
 - news | Techmeme | 2026-12-15 | Auckland-founded Halter, which makes AI cow collars for remote herding, raised a $255M Series F co-led by Iconiq, DST, and Blackbird at a $5.3B valuation (Rebecca Torrence/Bloomberg) | https://www.techmeme.com/261215/p26#a261215p26
 - news | Techmeme | 2026-12-15 | Tel Aviv-based AI testing startup Irregular raised $200M led by Greenoaks at a $1.5B valuation to expand its ~60-person staff and upgrade testing environments (Samantha Subin/CNBC) | https://www.techmeme.com/261215/p27#a261215p27
@@ -86,6 +89,8 @@
 - news | Techmeme | 2026-12-16 | Sources: Mercor was hit by a major cyberattack late last month, causing Google to suspend its work with the startup (Forbes) | https://www.techmeme.com/261215/p51#a261215p51
 - news | Techmeme | 2026-12-16 | Study: AI has added an estimated 0.3-1 percentage points to annual US labor productivity growth since 2025 but has not visibly affected unemployment or pay (Anthropic) | https://www.techmeme.com/261215/p52#a261215p52
 - news | Techmeme | 2026-12-16 | An interview with new Boston Dynamics CEO Rohit Prasad, as the company faces US and Chinese competition and seeks to commercialize its Atlas humanoid robot (Samantha Kelly/Bloomberg) | https://www.techmeme.com/261215/p53#a261215p53
+- news | Techmeme | 2026-12-16 | OpenAI details "dynamic weird machine programming" where a model adapts the exploits for a live target, and says GPT-6 Cyber got code execution in every trial (Dave Aitel/OpenAI) | https://www.techmeme.com/261215/p54#a261215p54
+- news | Techmeme | 2026-12-16 | The Trump administration asked Congress to provide $50B in AI-related DOD funding; Emil Michael says it's a "fraction" of AI spending in the private sector (Washington Post) | https://www.techmeme.com/261215/p55#a261215p55
 - news | The Register | 2026-12-15 | Backblaze says AI hard disk shortage limits its choice of drives | https://www.theregister.com/storage/2026/12/15/backblaze-says-ai-hard-disk-shortage-limits-its-choice-of-drives/5316684
 - news | The Register | 2026-12-15 | Data-grabbing grinches target Sainsbury's Christmas food orders | https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723
 - news | The Register | 2026-12-15 | Apple delays Watch features that overheard more than wearers bargained for | https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696

@@ -1,23 +1,22 @@
 # Candidates — 2026-12-16 (Tokyo) — last 24h
-# 1877 items collected, 1850 after mutes, 1750 distinct stories; top stories per section below.
+# 1710 items collected, 1683 after mutes, 1601 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (241 stories)
+## world (233 stories)
 - 7.0 | news | 3 sources: BBC World; The Japan Times; France 24 | 2026-12-15 | Germany's first far-right premier since Nazi era to set up 'remigration' office | https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office
   > Germany's ​new far-right state ​premier, Ulrich Siegmund, pledged to press ahead with a ​hardline ‌immigration ⁠agenda in his first ‌parliamentary address in Saxony-Anhalt on ⁠Tuesday.
   also: https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss https://www.japantimes.co.jp/news/2026/12/16/world/german-premier-remigration-office/
-- 6.0 | news | 1 sources: Al Jazeera | 2026-12-15 | US immigration agent who shot Alex Pretti charged with second-degree murder | https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss
-  > Jesus Ochoa, 44, is accused of firing eight times at Pretti, a nurse who was observing immigration agents.
+- 6.0 | news | 1 sources: Al Jazeera | 2026-12-16 | US Border Patrol agent charged with murder of Alex Pretti | https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss
+  > US Border Patrol agent Jesus Ochoa, has been charged with the murder of Alex Pretti, an intensive care nurse shot dead.
+  also: https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss
 - 4.0 | news | 1 sources: The Guardian World | 2026-12-15 | British table football champion held by ICE likely to be deported by Christmas | https://www.theguardian.com/us-news/2026/dec/15/callum-oakes-us-ice-detention-deported-christmas
   > Callum Oakes, 29, who was detained at New Orleans airport earlier this month, could face ban from US of up to 10 years A British table football champion who is detained in the US under an immigration crackdown by Donald Trump is expected to be deported by Christmas, his family has said. Callum Oakes, from Darlington, County Durham, was held by six enforcement officers at Louis Armstrong New…
 - 4.0 | official | 1 sources: UN News | 2026-12-15 | Cuba facing its ‘most difficult year’ in decades | https://news.un.org/feed/view/en/story/2026/12/1169010
   > Health, water and food needs across Cuba have grown dramatically since US sanctions were tightened in January, in what may be the most difficult year in the country’s recent history, the UN’s top official there told journalists on Tuesday.
 - 4.0 | news | 1 sources: BBC World | 2026-12-16 | They built a $200m migrant bail empire - now they face disturbing allegations of abuse | https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss
   > Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.
-- 4.0 | news | 1 sources: The Guardian World | 2026-12-15 | Nauru Airlines accused of serious safety risk as regulator urged to ground fleet | https://www.theguardian.com/australia-news/2026/dec/15/nauru-airlines-safety-concerns-australia-off-shore-detention-naoero-ntwnfb
-  > The airline is key to Australia’s $2.5bn offshore detention deal with Pacific island nation Get our breaking news email , free app or daily news podcast The…
 - 4.0 | news | 1 sources: The Guardian World | 2026-12-15 | NHS doctor ‘failed’ by UK visa rules as wife remains stuck in Gaza | https://www.theguardian.com/uk-news/2026/dec/15/nhs-doctor-failed-by-uk-visa-rules-wife-stuck-gaza
   > Ahmad Alborno’s wife cannot join him in UK because of requirement for impossible-to-obtain biometric data An NHS doctor has said he has been “failed by the…
 - 3.0 | news | 1 sources: The Guardian World | 2026-12-15 | Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row | https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat
@@ -31,12 +30,14 @@
   > How do Nvidia's advanced AI chips reach China despite US export controls? DW examines supply chain weaknesses, chip smuggling and Washington's efforts to…
 - 3.0 | news | 1 sources: France 24 | 2026-12-15 | ICC urges EU to act 'now' and protect it from looming US sanctions | https://www.france24.com/en/europe/20261215-icc-urges-eu-to-act-now-and-protect-it-against-looming-us-sanctions
   > The International Criminal Court (ICC) on Tuesday called on the EU to help it keep operating in the face of US sanctions which will come into force in April.…
+- 3.0 | news | 1 sources: France 24 | 2026-12-15 | Haiti’s population 'held hostage' by gangs, despite armed intervention | https://www.france24.com/en/americas/20261215-haiti-population-still-hostage-gangs-armed-intervention
+  > The Haitian and Salvadoran armed forces began a joint operation on December 2, targeting the gangs controlling Carrefour, a neighbourhood just outside the…
 
-## japan (110 stories)
+## japan (96 stories)
 - 6.0 | news | 1 sources: Nikkei Asia |  | Fed tightening dims outlook for another US-Japan yen intervention | https://asia.nikkei.com/business/markets/currencies/fed-tightening-dims-outlook-for-another-us-japan-yen-intervention
-- 6.0 | news | 3 sources: The Japan Times; Al Jazeera; CNBC Top News | 2026-12-15 | Western leaders confront Putin over Ukraine war at Trump’s G20 summit | https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html
-  > Ukrainian President Volodymyr Zelenskyy thanked European leaders for challenging Putin and urged the Trump administration to increase pressure on Moscow.
-  also: https://www.japantimes.co.jp/news/2026/12/15/world/g20-summit-putin-defensive-ukraine-war/ https://www.japantimes.co.jp/news/2026/12/15/world/politics/g20-putin-defense/
+- 6.0 | news | 3 sources: France 24; The Japan Times; Japan Today | 2026-12-15 | Zelensky says he is ready to step down if Russia ends the war | https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war
+  > Ukraine's President Volodymyr ​Zelensky in an exclusive interview with Reuters on Tuesday said that ​he would be willing to step aside and forgo future ​elections ‌if Russia ⁠agrees to stop its war. Zelensky also ⁠rejected Russian President Vladimir Putin's claims that the ​Ukrainian government is illegitimate, describing them as a pretext for Moscow to prolong the conflict.
+  also: https://www.japantimes.co.jp/news/2026/12/16/world/politics/zelenskyy-step-down-russia-war/ https://japantoday.com/category/world/exclusive-zelenskiy-says-he-is-ready-to-step-down-if-russia-stops-the-war
 - 5.0 | news | 1 sources: Japan Today | 2026-12-15 | Japan to delay replacing Aegis destroyers as budget pressures bite, sources say | https://japantoday.com/category/politics/exclusive-japan-to-delay-replacing-aegis-destroyers-as-budget-pressures-bite-sources-say
   > Japan plans to delay replacing four aging Aegis missile defense destroyers by several years as budget pressures force Tokyo to rethink its military spending ‌priorities, three people familiar with…
 - 4.5 | news | 2 sources: The Japan Times; Japan Today | 2026-12-15 | North Korea to revise nuclear buildup plans; names Japan as target | https://japantoday.com/category/politics/north-korea-to-revise-nuclear-buildup-plans-names-japan-as-target
@@ -46,15 +47,17 @@
   > The U.S. currency last surpassed ¥162 on July 30. The weak yen at the time prompted the Japanese government and the Bank of Japan to intervene.
 - 3.0 | news | 1 sources: Japan Today | 2026-12-15 | OpenAI's leaders are pushing for a new federal agency to regulate AI tech | https://japantoday.com/category/tech/openai%27s-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech
   > OpenAI's top executives will be in Washington on Tuesday to outline their ideas for a new U.S. government agency to help regulate artificial intelligence…
-- 3.0 | news | 1 sources: The Japan Times | 2026-12-15 | Trump and Vietnam’s Lam sign trade document at Florida G20 summit | https://www.japantimes.co.jp/business/2026/12/15/trump-vietnam-to-lam-trade-g20/
-  > Trump said the pact would eliminate Vietnam's tariffs on U.S. goods. The final U.S. tariff rate on Vietnamese goods had yet to be determined.
-- 3.0 | news | 1 sources: Nikkei Asia |  | TSMC's $265bn bet on America | https://asia.nikkei.com/spotlight/podcasts/podcast-tech-latest/tsmc-s-265bn-bet-on-america
-- 3.0 | news | 1 sources: The Japan Times | 2026-12-15 | Turkey offloads Russian missiles, winning F-35 pledge from Trump | https://www.japantimes.co.jp/news/2026/12/15/world/politics/turkey-russian-missiles-f-35-trump/
-  > Trump suspended Turkey from the F-35 program in 2019 after Ankara signed a deal with Moscow for its S-400 missile-defense system in 2017.
-- 3.0 | news | 1 sources: The Japan Times | 2026-12-15 | Earthquake kills 62 and injures over 140 people in China’s freezing northwest | https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/society/earthquake-deaths-china-northwest/
-  > Temperatures in Huining, home to over half a million people, were minus 7 degrees Celsius on Monday and were forecast to fall Tuesday to minus 15 C.
+- 3.0 | news | 1 sources: Nikkei Asia |  | Australian lithium miners feel chill as China battery glut looms | https://asia.nikkei.com/spotlight/supply-chain/australian-lithium-miners-feel-chill-as-china-battery-glut-looms
+- 3.0 | news | 1 sources: The Japan Times | 2026-12-15 | EU sanctions on Russian athletes creates crisis for sports federations | https://www.japantimes.co.jp/sports/2026/12/15/more-sports/eu-sanctions-olympics-russia/
+  > With hundreds of LA 2028 Olympic qualifiers — many in Europe — across all sports to be staged over the next 18 months, events are expected to be impacted by…
+- 2.5 | news | 2 sources: Japan Today; Al Jazeera | 2026-12-15 | Militants fire on vehicles on coastal highway in southwestern Pakistan, killing 10 civilians | https://japantoday.com/category/world/militants-fire-on-vehicles-on-coastal-highway-in-southwestern-pakistan-killing-10-civilians
+  > Militants opened fire on vehicles along a coastal highway in southwestern Pakistan on Tuesday, killing 10 civilians and wounding three people, officials said.…
+  also: https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss
+- 2.5 | news | 2 sources: Japan Today; The Japan Times | 2026-12-15 | World leaders chart own course, expose rifts with Trump at G20 | https://japantoday.com/category/world/world-leaders-chart-own-course-expose-rifts-with-trump-at-g20
+  > World leaders took steps to chart their own course at U.S. President Donald Trump's G20 summit in Florida where three major trading partners forged closer ties…
+  also: https://www.japantimes.co.jp/news/2026/12/16/world/politics/world-leaders-trump-g20/
 
-## markets (113 stories)
+## markets (110 stories)
 - 9.0 | news | 3 sources: CNBC Top News; Wired; Rolling Stone | 2026-12-15 | Border Patrol Agent Charged With Murder in Alex Pretti’s Killing | https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/
   > The Hennepin County Attorney’s Office in Minnesota announced charges on Tuesday against Jesus Ochoa, nearly a year after the shooting death of the 37-year-old nurse in Minneapolis.
   also: https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html https://www.rollingstone.com/politics/politics-news/border-patrol-agent-charged-murder-alex-pretti-killing-1235676592/
@@ -79,7 +82,7 @@
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-15 | Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts | https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories
   > Investors are worried about future AI spending, but one analyst sees Broadcom being sustained by two major customers
 
-## tech (222 stories)
+## tech (225 stories)
 - 7.0 | news | 1 sources: Techmeme | 2026-12-16 | Sources: Jensen Huang admitted at a classified House hearing last week to having sex with more foreign nationals than he'd acknowledged, including one in Taiwan (New York Times) | https://www.techmeme.com/261215/p49#a261215p49
   > New York Times : Sources: Jensen Huang admitted at a classified House hearing last week to having sex with more foreign nationals than he'd acknowledged, including one in Taiwan — The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent discrepancies under oath to congressional committees.
 - 5.0 | news | 1 sources: Techmeme | 2026-12-15 | SemiAnalysis: OpenAI's Jalapeño chip beats Nvidia's Vera Rubin NVL72 on performance per watt running Meta's Muse Spark Open in an agentic inference benchmark (@semianalysis_) | https://www.techmeme.com/261215/p45#a261215p45
@@ -113,7 +116,7 @@
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-15 | Self-Shot In-Context Learning for Robot-Use Agents | https://arxiv.org/abs/2612.20074
   > General-purpose foundation models can act as robot-use agents that control robots through in-context demonstrations without task-specific training. However,…
 
-## science (165 stories)
+## science (144 stories)
 - 5.0 | news | 1 sources: Phys.org | 2026-12-15 | Stabilizing the tail: Toward the development of longer-lasting mRNA therapeutics | https://phys.org/news/2026-12-stabilizing-tail-longer-mrna-therapeutics.html
   > When the COVID-19 global pandemic created a need for rapid vaccine development, mRNA technology came to the rescue. Unfortunately, while beneficial for inducing immunity, the technique is hampered by the relatively short duration of protein expression once an mRNA therapeutic has been administered, a challenge that researchers have been keen to solve.
 - 4.5 | journal | 1 sources: Nature | 2026-12-15 | Who gets trusted access to frontier AI during a disease outbreak? | https://www.nature.com/articles/d41586-026-04086-9
@@ -157,11 +160,7 @@
 - 2.5 | journal | 1 sources: Nature Materials | 2026-12-15 | Bacteria trigger lipopeptide assembly for immune memory | https://www.nature.com/articles/s41563-026-02831-z
   > Nature Materials, Published online: 15 December 2026; doi:10.1038/s41563-026-02831-z A pathogen-triggered lipopeptide reorganizes extracellular DNA into a durable scaffold that clears drug-resistant bacteria and trains innate immunity against later infection.
 
-## biology (82 stories)
-- 5.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-14 | Targeting metabolic dysfunction restores lactate dynamics, reduces microglia, and reverses amyloid-associated NREM sleep loss | https://www.biorxiv.org/content/10.64898/2026.12.11.773411v1?rss=1
-  > Sleep loss and metabolic dysfunction emerge early in the progression of Alzheimer's disease (AD), yet the mechanisms linking these processes remain poorly understood. Here, we show that disrupted brain lactate dynamics are associated with microglial metabolic reprogramming and amyloid-associated NREM sleep loss and demonstrate that these abnormalities are reversible through metabolic…
-- 4.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-14 | Modular Living Light Building Blocks for Spatially Prescribed Bioluminescence | https://www.biorxiv.org/content/10.64898/2026.12.11.773357v1?rss=1
-  > Bioluminescence provides an optical sense-and-signal platform for engineered living materials (ELMs). Dinoflagellates such as Pyrocystis lunula generate flashes in response to mechanical and chemical stimuli. However, fabrication of existing living light materials rely on bulk hydrogel encapsulation, which limits control over cellular distribution and quantitative optical output. Here, we…
+## biology (61 stories)
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-15 | Neural representations of cognition in Brocas area | https://www.biorxiv.org/content/10.64898/2026.12.07.772117v1?rss=1
   > Brocas area has been linked to speech and language for more than a century, yet lesions confined there rarely result in lasting speech deficits. To clarify its role, we deeply sampled multiunit spiking activity from Brocas area in two BrainGate2 clinical trial participants. During spoken repetition, activity carried little information about single words (even in language-responsive sites),…
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-15 | Mighty Mouse: a pose foundation model for head-fixed mice that adapts without forgetting | https://www.biorxiv.org/content/10.64898/2026.12.09.772775v1?rss=1
@@ -169,32 +168,33 @@
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-15 | Roles of 12-lipoxygenase-associated lipid mediators in mood disorders and peripheral immune regulation of emotional behavior | https://www.biorxiv.org/content/10.64898/2026.12.12.773589v1?rss=1
   > Clinical studies implicate immune cells in mood disorders, but their roles and mechanisms remain unclear. Using comprehensive lipid mediator profiling, we found reduced plasma levels of 12-lipoxygenase (LOX)-associated lipid mediators in patients with major depressive disorder or bipolar disorder. In mice, Alox12 or Alox12/15 deletion increased anxiety-like behavior, most consistently in…
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-15 | Neurofilament light chain as a biomarker for neurodegeneration in glaucoma | https://www.biorxiv.org/content/10.64898/2026.12.09.771534v1?rss=1
-  > Glaucoma causes irreversible blindness via retinal ganglion cell degeneration, yet diagnostics miss early disease until clinically detectable structural loss…
+  > Glaucoma causes irreversible blindness via retinal ganglion cell degeneration, yet diagnostics miss early disease until clinically detectable structural loss accumulates. Although neurofilament light chain (NfL) release reflects axonal injury, human studies confounded by aging and neurological comorbidities leave this link unresolved. Here, we integrate aqueous humor (AH) and serum NfL assays…
+- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-15 | Single-cell transcriptomic profiling of the developing human cortex in 22q11.2 deletion syndrome | https://www.biorxiv.org/content/10.64898/2026.12.11.772975v1?rss=1
+  > 222q11.2 deletion syndrome (22q11.2DS) is the most diagnosed human microdeletion and the single strongest genetic risk factor for schizophrenia, yet the cellular and molecular changes that predispose the developing human brain to neuropsychiatric diseases remain poorly defined. Here we present a single-cell RNA-sequencing (scRNA-seq) resource of human fetal cortical tissue at 15 weeks and 6 days…
+- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-15 | The paroxysmal extreme pain disorder associated NaV1.7 variant F1462V enhances evoked but not spontaneous activity in human iPSC-derived sensory neurons | https://www.biorxiv.org/content/10.64898/2026.12.08.772214v1?rss=1
+  > Paroxysmal extreme pain disorder (PEPD) is a rare inherited pain disorder caused by gain-of-function variants in SCN9A, encoding the voltage-gated sodium…
 
-## health (193 stories)
+## health (159 stories)
 - 6.5 | preprint | 1 sources: medRxiv (all) | 2026-12-15 | Association of Common Infections With Accelerated Epigenetic Aging in the Baltimore Epidemiologic Catchment Area Study Follow-Up | https://www.medrxiv.org/content/10.64898/2026.12.14.26370420v1?rss=1
   > We examined whether seropositivity to five common, persistent infections was associated with epigenetic age acceleration in older adults from the population-based Baltimore Epidemiologic Catchment Area Study. Data were drawn from waves 4 (2003-2004) and 5 (2016-2022). Multivariable linear models were used to assess whether seropositivity to Toxoplasma gondii (TOX), cytomegalovirus (CMV),…
 - 5.5 | preprint | 1 sources: medRxiv (all) | 2026-12-15 | Habit-Constrained Dynamic Optimization of Plant-Based Dietary Strategies for Disability Prevention in Older Adults: A Deep Reinforcement Learning Study | https://www.medrxiv.org/content/10.64898/2026.12.12.26370133v1?rss=1
   > Background: Diet intervention shows potential in preventing disability for older adults, but most existing evidence focus on static statistical associations and lacks dynamic intervention strategies for individuals. This study aims to develop a deep reinforcement learning (DRL) framework to recommend personalized and habit-constrained plant-based diets that may improve disability outcomes.…
 - 5.5 | preprint | 1 sources: medRxiv (all) | 2026-12-15 | Association of a personalized lifestyle intervention program with brain volume preservation and lower disability in multiple sclerosis (MS): a study using the corpus callosum index as a surrogate MRI marker. | https://www.medrxiv.org/content/10.64898/2026.12.15.26369494v1?rss=1
   > Background: Brain volume loss is an important predictor of disability progression in MS. Lifestyle-related factors have been associated with improved disease outcomes, but their relationship with long-term preservation of brain volume remains uncertain. Aim: To investigate whether participants in a Pathology-supported genetic testing (PSGT)-guided lifestyle Program was associated with…
-- 4.5 | journal | 1 sources: Nature Medicine | 2026-12-15 | Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial | https://www.nature.com/articles/s41591-026-04802-y
-  > Nature Medicine, Published online: 15 December 2026; doi:10.1038/s41591-026-04802-y The final analysis of the phase 3 CLIMB SCD-121 trial with up to 7 years of follow-up shows that CRISPR gene therapy with exagamglogene autotemcel achieved avoidance from vaso-occlusive events with a positive safety profile in 46 patients with severe sickle cell disease.
-  also: https://www.nature.com/articles/s41591-026-04801-z
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-15 | Common Gaps in Large Language Model Responses to Simulated Japanese Medical Queries: Physician Evaluation and Automated Scoring | https://www.medrxiv.org/content/10.64898/2026.12.13.26370278v1?rss=1
   > Background: Large language models (LLMs) are used for health and symptom-related queries, including information seeking before medical visits. Their responses may influence users' care-seeking decisions and actions at home. Responses therefore need to be evaluated against clinical knowledge, including whether they indicate where to seek care and what information could change whether or when care…
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-15 | Cognitive Effects of a Web-Based Conversational Intervention across Plasma Neurofilament Light Chain Levels in Older Adults: A Randomized Controlled Trial | https://www.medrxiv.org/content/10.64898/2026.12.12.26370327v1?rss=1
-  > INTRODUCTION: Remote conversational interventions offer a potentially accessible approach to cognitive health promotion, yet their efficacy remains to be…
+  > INTRODUCTION: Remote conversational interventions offer a potentially accessible approach to cognitive health promotion, yet their efficacy remains to be established. Moreover, whether cognitive benefits extend to individuals with elevated neurodegeneration-related biomarkers remains unclear. This study evaluated the cognitive effects of a remote group conversational intervention and explored…
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-15 | The Effects of Pembrolizumab Schedule on Combination of Anti-CD3 x Anti-HER2 Armed Activated T Cells and Pembrolizumab in phase II Clinical Trial for Metastatic Breast Cancer: Induction of Cytotoxic T cells and Modulation of Cytokines/Chemokines and Biomarkers. | https://www.medrxiv.org/content/10.64898/2026.12.15.26366014v1?rss=1
   > Background: Earlier phase I/II trials suggested that anti-CD3/anti-HER2 bispecific antibody (HER2Bi)-armed activated T cells (HER2 BATs) improved overall…
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-15 | Temporal Irreversibility Improves EEG-Based Characterization of Brain States after Cardiac Arrest | https://www.medrxiv.org/content/10.64898/2026.12.11.26369234v1?rss=1
   > Objective: To determine whether temporal irreversibility, a measure of temporal asymmetry in neural dynamics, adds information beyond established EEG measures…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-15 | Manual, Computer-Assisted, and Fully Automated Measurement of Lumbar Intervertebral Motion: Repeatability and Agreement | https://www.medrxiv.org/content/10.64898/2026.12.11.26370250v1?rss=1
+  > Study Design. Retrospective reliability and agreement study of blinded, duplicate-read flexion-extension radiographs from the Spine Patient Outcomes Research…
 
-## energy (25 stories)
+## energy (17 stories)
 - 4.5 | journal | 1 sources: Joule | 2026-12-15 | Operational instability of wide-bandgap perovskite solar cells and tandems under extreme thermal cycling for space photovoltaics | https://www.cell.com/joule/fulltext/S2542-4351(26)00469-1?rss=yes
   > Preserving electrical contacts helps perovskite solar cells recover rather than fail when operation resumes after extreme thermal cycling. This insight guides the design and assessment of tandem solar cells for space, where performance after cycling alone may not reveal subsequent operational instability.
-- 3.0 | news | 1 sources: Electrek | 2026-12-15 | Baby, it’s cold outside – but it’s warm inside with Briggs & Stratton’s Sequoya Cross | https://electrek.co/2026/12/14/baby-its-cold-outside-but-its-warm-inside-with-briggs-strattons-sequoya-cross/
-  > The snow is FINALLY starting to fall on America’s midwest, and that means physically heavy loads on branches, power lines, and more that could cause outages. On today’s episode of Quick Charge, we take a look at one of the most compelling battery options in the business. more…
 - 2.5 | news | 2 sources: Electrek; France 24 | 2026-12-15 | Tesla's self-driving system wins EU-wide approval | https://www.france24.com/en/tv-shows/business/20261215-tesla-s-self-driving-system-wins-eu-wide-approval
   > A qualified majority of EU member states voted to approve Tesla's self-driving system, paving the way for the automaker to expand its deployment across Europe. Tesla had changed the name of the software from "Full Self-Driving" to "Assisted Driving" to avoid making drivers overly complacent. Also in the segment, Warren Buffett's will reveals the late billionaire had set aside millions for…
   also: https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/
@@ -202,8 +202,10 @@
   > Potassium-ion batteries offer opportunities for affordable, high-power energy storage owing to abundant potassium resources and compatibility with established graphite technology. However, practical deployment requires electrolytes that enable high Coulombic efficiency and long cycle life. This perspective examines the distinctive chemistry of potassium-ion electrolytes and identifies research…
 - 1.0 | news | 1 sources: Electrek | 2026-12-15 | Bosch just launched a super powerful e-bike charger for seriously fast top-ups | https://electrek.co/2026/12/15/bosch-just-launched-a-super-powerful-e-bike-charger-for-seriously-fast-top-ups/
   > If you’ve ever wished you could treat an e-bike charging stop more like a coffee break, Bosch’s new charger is getting us a lot closer. more…
+- 1.0 | news | 1 sources: Electrek | 2026-12-15 | Buick Electra is going global – but will this Chinese-built EV come to the US? | https://electrek.co/2026/12/15/buick-electra-is-going-global-but-will-this-chinese-built-ev-come-to-the-us/
+  > GM announced plans to launch its Buick Electra plug-in vehicles globally this morning, marking the start of the global expansion of the company’s Made-in-China electric cars and ultimately begging the question: will America get a taste ? more…
 
-## space (42 stories)
+## space (41 stories)
 - 4.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-15 | The inner gas-disc dispersal timescale in Orion | https://arxiv.org/abs/2612.21868
   > The rate at which pre-main-sequence (PMS) stars stop accreting gas from their protoplanetary discs sets the timescale available for giant-planet formation. Most of the studies published so far of this timescale rely on heterogeneous compilations of clusters observed with different instruments, disc diagnostics, and age scales, and have recently been questioned as being biased by…
 - 4.0 | institute | 1 sources: ESA top news | 2026-12-15 | ESA Member States make historic decision for Europe’s future in space exploration | https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration
@@ -225,13 +227,14 @@
 - 4.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-15 | SpaceSlot: Source-Aware Perception and Language Reasoning for Dynamic Binaural Scenes | https://arxiv.org/abs/2612.22501
   > Recent spatial audio-language models have begun to address dynamic scenes, yet grounding language in source-level spatial structure remains difficult when multiple sources move and overlap over time. Existing datasets provide limited support for reasoning over binaural scenes with source-level trajectories over azimuth, elevation, and distance, together with concurrently moving sources. Moreover,…
 
-## music (121 stories)
+## music (117 stories)
 - 7.0 | news | 3 sources: Rekkerd; KVR Audio top stories; Gearnews | 2026-12-15 | Baby Audio Releases BA-Connect Beta - Open-World Music Lab | https://www.kvraudio.com/news/baby-audio-releases-ba-connect-beta---open-world-music-lab-70590?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70590
   > Baby Audio has released BA-Connect , an open-world music lab. Baby Audio says BA-Connect lets users build the synthesizer of their dreams for use as a plugin instrument – as well as full multitrack arrangements in the BA-Connect standalone app. They says that, unlike in a traditional DAW, tracks are not isolated from one another but can fluidly share sound generators, effects and modulators…
   also: https://rekkerd.org/baby-audio-introduces-ba-connect-open-world-music-creation-platform/ https://www.gearnews.com/baby-audio-ba-connect-synth/
+- 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-16 | Daishin Sakuma Ballistics | https://www.kvraudio.com/product/ballistics-by-daishin-sakuma?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42364
+  > Ballistics meters everything your Mac plays — Spotify, Apple Music, YouTube, your DAW — on photorealistic moving-coil VU needles and studio bar meters in real time. On macOS 14.2 and later it reads system audio directly via the Core Audio process tap, with no virtual audio driver needed. Older Macs (macOS 11–14.1) are supported via BlackHole 2ch. Five meter types, each independently selectable…
 - 6.0 | news | 1 sources: KVR Audio effects news | 2026-12-14 | Big Man Labs updates Big Listen to v1.2 - Spotify Integration A/B Referencing | https://www.kvraudio.com/news/big-man-labs-updates-big-listen-to-v1-2---spotify-integration-a-b-referencing-70581?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70581
   > Big Man Labs has released Big Listen v1.2, an update to its A/B reference plugin for mixing and mastering. The main new feature is Spotify references. A reference slot can now hold a track from the Spotify desktop app. Drag a track from Spotify onto a slot, or paste its link, and Big Listen starts and stops it with your transport, brings it down to the level of your mix with Match, and meters it…
-  also: https://www.kvraudio.com/news/big-listen-1-2-update-spotify-integration-a-b-referencing-70581?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70581
 - 5.5 | news | 2 sources: MusicRadar; MusicTech | 2026-12-15 | “The biggest launch in our company’s 7-year history”: Baby Audio’s BA-Connect lets you use its proprietary tech to design the “synth of your dreams” | https://musictech.com/news/gear/ba-connect-baby-audio/
   > “In a world where music creation is becoming more automated, BA-Connect is our vision of the antidote,” the brand explains. The post “The biggest launch in our company’s 7-year history”: Baby Audio’s BA-Connect lets you use its proprietary tech to design the “synth of your dreams” appeared first on MusicTech .
   also: https://www.musicradar.com/music-tech/baby-audios-ba-connect-lets-you-design-the-synth-of-your-dreams-with-51-modules-and-a-blank-canvas-and-its-free-for-a-limited-time
@@ -239,7 +242,7 @@
   > Audio Hertz has released Mo.pre , a distortion plugin inspired by a hardware overdrive pedal built around the same type of ladder filter found in classic analog synthesizers. Mo.pre combines neural-modeled overdrive with a resonant ladder filter and a dedicated Tone control. The Drive, Filter, and Tone controls work together to shape both the amount and character of the distortion. A Peak switch…
   also: https://www.kvraudio.com/product/mo-pre-ladder-filter-and-distortion-by-audio-hertz?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42334
 - 5.5 | news | 2 sources: MusicRadar; Rekkerd | 2026-12-15 | Arturia launches Mix VOCALS vocal processor in collaboration with Yoad Nevo | https://rekkerd.org/arturia-launches-mix-vocals-vocal-processor-in-collaboration-with-yoad-nevo/
-  > Arturia has announced the release of an all-in-one vocal processor developed with London-based producer and mix engineer Yoad Nevo. Built around the vocal chain he uses in the studio, Mix VOCALS brings tuning, dynamics, tone shaping and effects into one plugin. Start with one of 70 curated presets and fine-tune each stage to suit the [...] The post Arturia launches Mix VOCALS vocal processor in…
+  > Arturia has announced the release of an all-in-one vocal processor developed with London-based producer and mix engineer Yoad Nevo. Built around the vocal…
   also: https://www.musicradar.com/music-tech/arturias-mix-vocals-is-an-all-in-one-vocal-processor-that-promises-release-ready-vocals-in-one-click
 - 4.0 | news | 1 sources: Rekkerd | 2026-12-15 | Save up to 70% on GForce Software’s virtual synthesizer instruments | https://rekkerd.org/gforce-software-virtual-synthesizer-instruments-sale/
   > AudioDeluxe has announced a limited time sale on virtual instruments from GForce Software, offering up to 70% off for the next few weeks. The sale includes…
@@ -253,15 +256,8 @@
   > There are way too many plugins out there these days, but most of them do something we’ve already seen done a dozen, if not hundreds, of times. So, let’s make…
 - 4.0 | news | 1 sources: Synth Anatomy | 2026-12-15 | Akai MPC OS 3.11: intelligent sampling, expanded synthesis, and deeper sequencing | https://synthanatomy.com/2026/12/akai-mpc-os-3-11-intelligent-sampling-expanded-synthesis-and-deeper-sequencing.html
   > Akai MPC OS 3.11 is a free update that introduces intelligent sampling, expanded native synthesis options, and new advanced sequencing capabilities. Akai is on…
-- 4.0 | news | 1 sources: Synth Anatomy | 2026-12-15 | Baby Audio BA-Connect: a modular synth playground without the virtual Eurorack look and feel | https://synthanatomy.com/2026/12/baby-audio-ba-connect-modular-synth-playground-without-the-virtual-eurorack-look-and-feel.html
-  > Baby Audio BA-Connect is a new modular synthesizer playground for macOS and Windows, without the look and feel of a virtual Eurorack – now in free public beta.…
 
-## culture (122 stories)
-- 4.5 | news | 2 sources: Mashable; TechCrunch | 2026-12-15 | Claude now lets you create widgets on iOS and Android | https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/
-  > Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.
-  also: https://mashable.com/tech/claude-custom-iphone-widgets
-- 3.0 | news | 1 sources: Mashable | 2026-12-14 | OpenAI launches Skydive, a much faster way for ChatGPT to use your Mac | https://mashable.com/tech/openai-launches-skydive-faster-way-to-use-chatgpt
-  > OpenAI's Skydive lets ChatGPT see your Mac screen and click, type, and navigate apps at high speed. What it does and who gets it.
+## culture (104 stories)
 - 2.5 | news | 2 sources: Mashable; Variety | 2026-12-15 | ‘Narnia: The Magician’s Nephew’ Trailer: Meryl Streep’s Aslan Voice and Full Look Is Revealed | https://variety.com/2026/film/news/narnia-magicians-nephew-trailer-meryl-streep-aslan-voice-1236414275/
   > It’s almost time to head back to Narnia as Netflix has unveiled the official trailer for Greta Gerwig’s “Narnia: The Magician’s Nephew.” The footage finally reveals Meryl Streep’s Aslan after the teaser that dropped earlier this year only included the iconic lion’s silhouette. The official trailer is where fans can hear Streep’s gravely Aslan voice […]
   also: https://mashable.com/entertainment/narnia-magicians-nephew-trailer-greta-gerwig
@@ -271,26 +267,28 @@
 - 2.5 | news | 2 sources: Mashable; Variety | 2026-12-15 | Chris Evans and Chris Hemsworth Reveal Their Special ‘Avengers: Doomsday’ Privileges on Set | https://variety.com/2026/film/news/chris-evans-chris-hemsworth-avengers-doomsday-set-privileges-1236974896/
   > All week, members of the star-studded cast of “Avengers: Doomsday” have been granted a reprieve from terribly awkward hang-outs with content creators to stop by the “Jimmy Kimmel Live!” couch for some good ol’ fashioned traditional media. And, on Monday night, two of the Marvel mega-blockbuster’s biggest studs — Chris Evans (Captain America) and Thor […]
   also: https://mashable.com/entertainment/chris-hemsworth-chris-evans-photobomb-family-christmas-picture
-- 2.5 | news | 2 sources: Polygon; Rolling Stone | 2026-12-14 | Who’s the Villain of the ‘Avengers: Doomsday’ Set? | https://www.rollingstone.com/tv-movies/tv-movie-news/avengers-doomsday-set-villain-1235675984/
-  > Do people really care about a rude Marvel actor or is the mystery just more fun to think about than the potential trainwreck of a film?
-  also: https://www.polygon.com/avengers-doomsday-review/
+- 1.0 | news | 1 sources: Polygon | 2026-12-15 | Everything We Know About The Witcher 4 | https://www.polygon.com/the-witcher-4-everything-we-know-geralt-ciri-story-where-when/
+  > Explore how The Witcher 4 follows The Witcher 3, with Ciri, Cintra, the Scoia'tael, and new lore.
+- 1.0 | news | 1 sources: Polygon | 2026-12-15 | Hulu's Action Thriller Series Is So Good, Even Its Weakest Episode Is a Masterpiece | https://www.polygon.com/buffy-the-vampire-slayer-seeing-red-tara-death/
+  > One of Buffy's most divisive episodes still hits hard. Here's why Tara's death and Spike's lowest moment earn their place.
+- 1.0 | news | 1 sources: Polygon | 2026-12-15 | Narnia: The Magician’s Nephew Officially Gets New Trailer as Fans Debate Meryl Streep’s Aslan Performance | https://www.polygon.com/chronicles-of-narnia-the-magicians-nephew-new-trailer-meryl-streep-aslan/
+  > Narnia: The Magician’s Nephew got its latest trailer showcasing more of Aslan.
 
-## film (100 stories)
+## film (81 stories)
 - 6.0 | news | 1 sources: The Hollywood Reporter | 2026-12-15 | Black-Asian Author on Jacky Liang Tensions: “We Have Been Here Before” | https://www.hollywoodreporter.com/news/politics-news/jacky-liang-death-subway-black-asian-trial-1236777082/
   > Myra Washington, the author of 'Blasian Invasion: Racial Mixing in the Celebrity Industrial Complex,' says the aftermath of Rodney King should give us hope, as should some Hollywood entities.
 - 4.5 | news | 2 sources: Variety; The Verge | 2026-12-15 | The New York Times Strikes AI Content Partnership with Google | https://variety.com/2026/digital/news/new-york-times-strikes-ai-partnership-with-google-1236975099/
   > The New York Times said on Tuesday it has struck a content-licensing deal with Google, allowing its journalism to power the tech giant’s AI platforms. The deal is the Times’ second content-licensing deal, following its agreement last year with Amazon. It comes after the Times has sued AI companies OpenAI and, last week, Elon Musk’s […]
   also: https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal
-- 4.0 | news | 3 sources: MusicRadar; Variety; The Hollywood Reporter | 2026-12-14 | Dionne Warwick Retires From Performing at 86 Years Old: ‘My Feet Are Getting a Little Tired’ | https://variety.com/2026/music/news/dionee-warwick-retires-performing-1236974423/
-  > Dionne Warwick had been out this year on a farewell tour, and evidently, this is not going to be one of those examples of a very long and indefinite goodbye, typical of many other performers. The 86-year-old legend announced on social media Monday that she has officially retired from live performances for good. The last […]
-  also: https://www.musicradar.com/artists/singers-songwriters/my-feet-are-getting-a-little-tired-dionne-warwick-86-is-retiring-from-live-performance https://www.hollywoodreporter.com/music/music-news/dionne-warwick-retiring-1236776717/
 - 4.0 | news | 3 sources: Rolling Stone; Variety; The Hollywood Reporter | 2026-12-16 | Timothy Busfield Faces Renewed Charges in Child Sex Abuse Case | https://variety.com/2026/tv/news/timothy-busfield-sex-abuse-case-refiled-1236976160/
   > New Mexico prosecutors have refiled a child sex abuse case against Timothy Busfield, two months after a judge dismissed the charges. Busfield was charged with five counts, including four counts of criminal sexual contact with a minor and one count of child abuse in the form of grooming. In a statement, Busfield’s lawyer Larry Stein […]
   also: https://www.rollingstone.com/tv-movies/tv-movie-news/timothy-busfield-child-sex-abuse-charges-refiled-new-mexico-1235676838/ https://www.hollywoodreporter.com/news/general-news/timothy-busfield-child-sex-abuse-charges-refiled-1236777882/
 - 3.0 | news | 1 sources: Variety | 2026-12-15 | One of the Best Ways to Watch Live TV Is With DirecTV | https://variety.com/2026/shopping/news/how-to-stream-live-tv-online-directv-1236975700/
   > Now that you’ve cut the cord, you may still want to watch your favorite movies and TV shows, but without the hassle of a traditional cable subscription. Enter DIRECTV, one of the best ways to watch live TV just about anywhere you want. With prices starting at $49.99/month for the first two months (t-$59.99 w/Gemini […]
+- 3.0 | news | 1 sources: IndieWire | 2026-12-15 | The Only Acceptable Amount of AI in Scriptwriting Is Zero | https://www.indiewire.com/news/general-news/joe-carnahan-bad-boy-5-ai-comments-gen-z-study-spark-debate-1235236545/
+  > A new study makes it clear that Gen Z finds "brainstorming" and "research" work with AI just as unacceptable as having an LLM spit out a script.
 
-## other (7 stories)
+## other (6 stories)
 - 3.0 | news | 1 sources: Atlas Obscura | 2026-12-15 | Historic Redstone Test Stand in Huntsville, Alabama | https://www.atlasobscura.com/places/historic-redstone-test-stand
   > At the conclusion of WWII, the United States captured Wernher von Braun and his rocket team as part of Operation Paperclip, relocating them first to Ft. Bliss, Texas and then to Redstone Arsenal, Alabama. Their assignment was to advance rocket technology for missile systems and then crewed space missions as part of the Space Race. They needed a test stand for static testing of the vehicles, but…
 - 1.0 | news | 1 sources: Atlas Obscura | 2026-12-15 | Wapping Wharf Round Floor Mosaics in Bristol, England | https://www.atlasobscura.com/places/wapping-wharf-round-floor-mosaics

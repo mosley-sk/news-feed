@@ -1,4 +1,4 @@
-# japan — 2026-12-16 (Tokyo) — 61 items
+# japan — 2026-12-16 (Tokyo) — 66 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-15 | FDA approves blood test that can look for cancer in healthy people. Should you get one? | https://japantoday.com/category/features/health/the-fda-just-approved-a-blood-test-that-can-look-for-cancer-in-healthy-people.-should-you-get-one
@@ -29,6 +29,7 @@
 - news | Japan Today | 2026-12-15 | Suspect to undergo psychiatric assessment over train station killing | https://japantoday.com/category/crime/suspect-to-undergo-psychiatric-assessment-over-train-station-killing
 - news | Japan Today | 2026-12-15 | Man City routs Bradford 5-0 and advances to the English League Cup semifinals | https://japantoday.com/category/sports/man-city-routs-bradford-5-0-and-advances-to-the-english-league-cup-semifinals
 - news | Japan Today | 2026-12-16 | Trump open to AI guardrails, but only with China as other leaders voice concerns | https://japantoday.com/category/world/trump-open-to-ai-guardrails-but-only-with-china-as-other-leaders-voice-concerns
+- news | Japan Today | 2026-12-16 | Zelenskyy says he is ready to step down if Russia stops the war | https://japantoday.com/category/world/exclusive-zelenskiy-says-he-is-ready-to-step-down-if-russia-stops-the-war
 - news | Nikkei Asia |  | South Korea's HD Hyundai Electric bets $85m on US AI power boom | https://asia.nikkei.com/business/energy/south-korea-s-hd-hyundai-electric-bets-85m-on-us-ai-power-boom
 - news | Nikkei Asia |  | Honda's auto segment can fund its own investments: CFO | https://asia.nikkei.com/business/automobiles/honda-s-auto-segment-can-fund-its-own-investments-cfo
 - news | Nikkei Asia |  | Japan's Takeda to switch on autonomous AI drug R&D hub in US | https://asia.nikkei.com/business/pharmaceuticals/japan-s-takeda-to-switch-on-autonomous-ai-drug-r-d-hub-in-us
@@ -49,6 +50,8 @@
 - news | Nikkei Asia |  | Japan records trade deficit for 7th month in a row in November | https://asia.nikkei.com/economy/trade/japan-records-trade-deficit-for-7th-month-in-a-row-in-november
 - news | Nikkei Asia |  | Modi in Brussels to ink EU trade pact after clinching US, Canada deals | https://asia.nikkei.com/economy/trade/modi-in-brussels-to-ink-eu-trade-pact-after-clinching-us-canada-deals
 - news | Nikkei Asia |  | Canada blocks Chinese deal for Argentina lithium mine after review | https://asia.nikkei.com/business/materials/canada-blocks-chinese-deal-for-argentina-lithium-mine-after-review
+- news | Nikkei Asia |  | China's unofficial 20-fold hike in export charges slows Nepal trade | https://asia.nikkei.com/economy/trade/china-s-unofficial-20-fold-hike-in-export-charges-slows-nepal-trade
+- news | Nikkei Asia |  | Malaysia's KK Mart bets on 'midnight economy' as it goes public | https://asia.nikkei.com/editor-s-picks/interview/malaysia-s-kk-mart-bets-on-midnight-economy-as-it-goes-public
 - news | The Japan Times | 2026-12-15 | Takaichi meets with Trump ahead of U.S.-China summit on G20 sidelines | https://www.japantimes.co.jp/news/2026/12/16/japan/politics/takaichi-trump-g20-us-japan/
 - news | The Japan Times | 2026-12-16 | Spies across Europe see Russia wanting chaos without wider war | https://www.japantimes.co.jp/news/2026/12/16/world/politics/spies-europe-russia-chaos-war/
 - news | The Japan Times | 2026-12-16 | World leaders look past Trump at G20 that put him at its center | https://www.japantimes.co.jp/news/2026/12/16/world/politics/world-leaders-trump-g20/
@@ -62,3 +65,5 @@
 - news | The Japan Times | 2026-12-16 | Messi named MLS’ most valuable player for third time | https://www.japantimes.co.jp/sports/2026/12/16/soccer/messi-mls-mvp/
 - news | The Japan Times | 2026-12-16 | Ukraine and Russia swap 500 POWs each in first day of major exchange | https://www.japantimes.co.jp/news/2026/12/16/world/politics/ukraine-russia-500-pow-prisoner-exchange/
 - news | The Japan Times | 2026-12-16 | Koizumi may be held accountable for response to GSDF officer’s death | https://www.japantimes.co.jp/news/2026/12/16/japan/gsdf-death-minister-responsibility/
+- news | The Japan Times | 2026-12-16 | With AI set to transform taxi services, drivers keep faith in human connection | https://www.japantimes.co.jp/business/2026/12/16/economy/taxi-ai-human-interaction/
+- news | The Japan Times | 2026-12-16 | G20 takeaways: A boost for Russia, a warm welcome for Xi and little progress on AI | https://www.japantimes.co.jp/news/2026/12/16/world/politics/g20-takeaways-russia-xi-ai/
