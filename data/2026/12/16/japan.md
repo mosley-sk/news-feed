@@ -1,4 +1,4 @@
-# japan — 2026-12-16 (Tokyo) — 44 items
+# japan — 2026-12-16 (Tokyo) — 52 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-15 | FDA approves blood test that can look for cancer in healthy people. Should you get one? | https://japantoday.com/category/features/health/the-fda-just-approved-a-blood-test-that-can-look-for-cancer-in-healthy-people.-should-you-get-one
@@ -28,6 +28,7 @@
 - news | Japan Today | 2026-12-15 | 42-year-old man arrested for allegedly punching 2 boys and stealing a backpack in park | https://japantoday.com/category/crime/42-year-old-man-arrested-for-allegedly-punching-2-boys-and-stealing-a-backpack-in-park
 - news | Japan Today | 2026-12-15 | Suspect to undergo psychiatric assessment over train station killing | https://japantoday.com/category/crime/suspect-to-undergo-psychiatric-assessment-over-train-station-killing
 - news | Japan Today | 2026-12-15 | Man City routs Bradford 5-0 and advances to the English League Cup semifinals | https://japantoday.com/category/sports/man-city-routs-bradford-5-0-and-advances-to-the-english-league-cup-semifinals
+- news | Japan Today | 2026-12-16 | Trump open to AI guardrails, but only with China as other leaders voice concerns | https://japantoday.com/category/world/trump-open-to-ai-guardrails-but-only-with-china-as-other-leaders-voice-concerns
 - news | Nikkei Asia |  | South Korea's HD Hyundai Electric bets $85m on US AI power boom | https://asia.nikkei.com/business/energy/south-korea-s-hd-hyundai-electric-bets-85m-on-us-ai-power-boom
 - news | Nikkei Asia |  | Honda's auto segment can fund its own investments: CFO | https://asia.nikkei.com/business/automobiles/honda-s-auto-segment-can-fund-its-own-investments-cfo
 - news | Nikkei Asia |  | Japan's Takeda to switch on autonomous AI drug R&D hub in US | https://asia.nikkei.com/business/pharmaceuticals/japan-s-takeda-to-switch-on-autonomous-ai-drug-r-d-hub-in-us
@@ -44,4 +45,11 @@
 - news | Nikkei Asia |  | Japan's Terumo builds nearly $4bn M&A war chest to chase rivals Medtronic, J&J | https://asia.nikkei.com/business/health-care/japan-s-terumo-builds-nearly-4bn-m-a-war-chest-to-chase-rivals-medtronic-j-j
 - news | Nikkei Asia |  | Nidec delisting could derail activist lawsuit against Japanese company | https://asia.nikkei.com/business/companies/nidec-delisting-could-derail-activist-lawsuit-against-japanese-company
 - news | Nikkei Asia |  | Japan's young, wealthy shoppers splurge as middle class tightens belts | https://asia.nikkei.com/economy/japan-s-young-wealthy-shoppers-splurge-as-middle-class-tightens-belts
+- news | Nikkei Asia |  | South Korea can't shake shadow of 2024 martial law decree | https://asia.nikkei.com/politics/south-korea-can-t-shake-shadow-of-2024-martial-law-decree
+- news | Nikkei Asia |  | Japan records trade deficit for 7th month in a row in November | https://asia.nikkei.com/economy/trade/japan-records-trade-deficit-for-7th-month-in-a-row-in-november
 - news | The Japan Times | 2026-12-15 | Takaichi meets with Trump ahead of U.S.-China summit on G20 sidelines | https://www.japantimes.co.jp/news/2026/12/16/japan/politics/takaichi-trump-g20-us-japan/
+- news | The Japan Times | 2026-12-16 | Spies across Europe see Russia wanting chaos without wider war | https://www.japantimes.co.jp/news/2026/12/16/world/politics/spies-europe-russia-chaos-war/
+- news | The Japan Times | 2026-12-16 | World leaders look past Trump at G20 that put him at its center | https://www.japantimes.co.jp/news/2026/12/16/world/politics/world-leaders-trump-g20/
+- news | The Japan Times | 2026-12-16 | Zelenskyy says he is ready to step down if Russia stops the war | https://www.japantimes.co.jp/news/2026/12/16/world/politics/zelenskyy-step-down-russia-war/
+- news | The Japan Times | 2026-12-16 | Frustrated with Trump, Canada and Mexico turn to each other | https://www.japantimes.co.jp/news/2026/12/16/world/politics/trump-canada-mexico-trade/
+- news | The Japan Times | 2026-12-16 | Ousted Bangladeshi PM Hasina’s planned return deepens nation’s political divide | https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/politics/pm-hasina-bangladesh-political-divide/

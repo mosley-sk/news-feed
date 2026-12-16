@@ -1,4 +1,4 @@
-# tech — 2026-12-16 (Tokyo) — 99 items
+# tech — 2026-12-16 (Tokyo) — 118 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-15 | Impact: Apple Delays AI Always Listening Features | https://www.404media.co/impact-apple-delays-ai-always-listening-features/
@@ -10,6 +10,7 @@
 - news | Ars Technica | 2026-12-15 | Google announces Lyria 4 music AI with more "creative control" | https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/
 - news | Ars Technica | 2026-12-15 | Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers | https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/
 - news | Ars Technica | 2026-12-15 | Texas lawmakers beg Trump for "Operation Warp Speed approach" to screwworm surge | https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/
+- news | Ars Technica | 2026-12-15 | FDA approves unproven blood test for multiple cancers; experts wary | https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/
 - blog | Google DeepMind blog | 2026-12-15 | Gemini Decision 2: A frontier decision model | https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/
 - blog | Google DeepMind blog | 2026-12-15 | How Gemini 4 is helping scientists accelerate their research | https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/
 - blog | Google DeepMind blog | 2026-12-15 | Lyria 4: Evolving music generation into co-production | https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/
@@ -18,7 +19,9 @@
 - news | Hacker News (200+ points) | 2026-12-15 | Go Contributions in the LLM Era | https://go.dev/blog/llm-era
 - news | Hacker News (200+ points) | 2026-12-15 | Ask HN: How do I stop getting dumber | https://news.ycombinator.com/item?id=50906074
 - news | Hacker News (200+ points) | 2026-12-15 | Researcher releases iOS zero-day after no response from Apple | https://github.com/lostfnm/hotd0g
+- news | Hacker News (200+ points) | 2026-12-15 | Ask HN: Are you using your co-workers vibecoded tools? | https://news.ycombinator.com/item?id=50908326
 - news | Hacker News (200+ points) | 2026-12-15 | OpenPilot 1.0 | https://blog.comma.ai/openpilot1.0/
+- news | Hacker News (200+ points) | 2026-12-15 | CVS's Mandatory Prescription App Trains AI/sells ads based on your health info | https://www.health100.com/phr_privacy_policy
 - blog | Hugging Face blog | 2026-12-15 | Introducing Diffusers.js: local image, video and music generation in your browser | https://huggingface.co/blog/diffusersjs
 - blog | Hugging Face blog | 2026-12-15 | Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB | https://huggingface.co/blog/phonon-small
 - blog | Hugging Face blog | 2026-12-15 | Building Robust and Domain-Adapted Tabular Foundation Models | https://huggingface.co/blog/ibm-research/rad-tfm
@@ -30,6 +33,10 @@
 - blog | OpenAI news | 2026-12-15 | The judgement bubble | https://openai.com/index/the-judgement-bubble
 - blog | OpenAI news | 2026-12-15 | Dynamic Weird Machine Programming | https://openai.com/index/dynamic-weird-machine-programming
 - blog | Simon Willison | 2026-12-15 | Ask HN: How do I stop getting dumber | https://simonwillison.net/2026/Dec/15/hn-50906511/
+- blog | Simon Willison | 2026-12-15 | datasette-secrets 0.3a1 | https://simonwillison.net/2026/Dec/15/datasette-secrets/
+- blog | Simon Willison | 2026-12-15 | datasette-agent-sandbox 0.1a0 | https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/
+- blog | Simon Willison | 2026-12-15 | datasette-agent-sandbox-sprites 0.1a0 | https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/
+- blog | Simon Willison | 2026-12-15 | Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) | https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/
 - news | TechCrunch | 2026-12-15 | Freebuff raises $15M as it bets ads can pay for free AI tools | https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/
 - news | TechCrunch | 2026-12-15 | MetLife confirms data breach after November cyberattack | https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/
 - news | TechCrunch | 2026-12-15 | Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays | https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/
@@ -43,6 +50,10 @@
 - news | TechCrunch | 2026-12-15 | Will a cuter robot get physical AI into homes faster? | https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/
 - news | TechCrunch | 2026-12-15 | A new kind of cyberattack is targeting coding agents | https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/
 - news | TechCrunch | 2026-12-15 | Nvidia is latest to challenge Jev with its first open weight decision model | https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/
+- news | TechCrunch | 2026-12-15 | Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation | https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/
+- news | TechCrunch | 2026-12-15 | Allstate finally admits massive tech outage was caused by AI-driven cyberattacks | https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/
+- news | TechCrunch | 2026-12-16 | Cash cow? Halter’s smart collars now have it valued at $5.3B | https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/
+- news | TechCrunch | 2026-12-16 | Three former Sequoia investors raise $335M to make 20 bets on Indian founders | https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/
 - news | Techmeme | 2026-12-15 | Global crime groups are targeting AI chips and crypto hardware via US cargo theft, often in transit; in November 2025, $3.8M of Supermicro servers disappeared (Bloomberg) | https://www.techmeme.com/261215/p25#a261215p25
 - news | Techmeme | 2026-12-15 | Auckland-founded Halter, which makes AI cow collars for remote herding, raised a $255M Series F co-led by Iconiq, DST, and Blackbird at a $5.3B valuation (Rebecca Torrence/Bloomberg) | https://www.techmeme.com/261215/p26#a261215p26
 - news | Techmeme | 2026-12-15 | Tel Aviv-based AI testing startup Irregular raised $200M led by Greenoaks at a $1.5B valuation to expand its ~60-person staff and upgrade testing environments (Samantha Subin/CNBC) | https://www.techmeme.com/261215/p27#a261215p27
@@ -64,6 +75,12 @@
 - news | Techmeme | 2026-12-15 | Google releases Gemini Decision 2, saying it is faster and improves multimodal and long-context accuracy; it ties for #1 on Artificial Analysis' Decision Index (Google) | https://www.techmeme.com/261215/p43#a261215p43
 - news | Techmeme | 2026-12-15 | Anthropic details seven principles for laws requiring embedded evaluators at frontier AI companies, including letting governments act on evaluators' findings (Anthropic) | https://www.techmeme.com/261215/p44#a261215p44
 - news | Techmeme | 2026-12-15 | SemiAnalysis: OpenAI's Jalapeño chip beats Nvidia's Vera Rubin NVL72 on performance per watt running Meta's Muse Spark Open in an agentic inference benchmark (@semianalysis_) | https://www.techmeme.com/261215/p45#a261215p45
+- news | Techmeme | 2026-12-15 | The draft US SAFE AI Act would make developers liable for foreseeable harm from frontier models and let CAISI block open-weight releases over safety issues (Bruno Ferreira/Tom's Hardware) | https://www.techmeme.com/261215/p46#a261215p46
+- news | Techmeme | 2026-12-15 | The Wikimedia Foundation says its annual hardware costs have hit $13M, up from $4M-$5M in previous years, driven by component and RAM shortages and AI traffic (Stevie Bonifield/The Verge) | https://www.techmeme.com/261215/p47#a261215p47
+- news | Techmeme | 2026-12-16 | Doppel, which makes an AI social engineering detection service, raised a $150M Series D led by 9Yards at a $1.25B valuation, up from $600M+ in November 2025 (Duncan Riley/SiliconANGLE) | https://www.techmeme.com/261215/p48#a261215p48
+- news | Techmeme | 2026-12-16 | Sources: Jensen Huang admitted at a classified House hearing last week to having sex with more foreign nationals than he'd acknowledged, including one in Taiwan (New York Times) | https://www.techmeme.com/261215/p49#a261215p49
+- news | Techmeme | 2026-12-16 | Texas Gov. Greg Abbott says TSMC has picked Brazos County for a $22.6B semiconductor manufacturing campus; the state will provide grants of more than $260M (Debby Wu/Bloomberg) | https://www.techmeme.com/261215/p50#a261215p50
+- news | Techmeme | 2026-12-16 | Sources: Mercor was hit by a major cyberattack late last month, causing Google to suspend its work with the startup (Forbes) | https://www.techmeme.com/261215/p51#a261215p51
 - news | The Register | 2026-12-15 | Backblaze says AI hard disk shortage limits its choice of drives | https://www.theregister.com/storage/2026/12/15/backblaze-says-ai-hard-disk-shortage-limits-its-choice-of-drives/5316684
 - news | The Register | 2026-12-15 | Data-grabbing grinches target Sainsbury's Christmas food orders | https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723
 - news | The Register | 2026-12-15 | Apple delays Watch features that overheard more than wearers bargained for | https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696
@@ -76,6 +93,7 @@
 - news | The Register | 2026-12-15 | I spy with my little AI | https://www.theregister.com/ai-and-ml/2026/12/15/i-spy-with-my-little-ai/5316838
 - news | The Register | 2026-12-15 | Researcher forfeits bug bounty, publishes iOS sandbox escape zero day | https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850
 - news | The Register | 2026-12-15 | Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets | https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858
+- news | The Register | 2026-12-16 | OpenAI floats a technique that makes exploits become more effective as they run | https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880
 - news | The Verge | 2026-12-15 | Spotify announces a new Audiobooks Plus plan with an extra 30 hours of listening | https://www.theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening
 - news | The Verge | 2026-12-15 | Apple begins shipping Mac Minis assembled in Houston | https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston
 - news | The Verge | 2026-12-15 | Tesla gets the green light for FSD rollout in Europe | https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout
@@ -95,6 +113,7 @@
 - news | The Verge | 2026-12-15 | Skylight’s latest smart calendars have returned to their best price of the year | https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal
 - news | The Verge | 2026-12-15 | The New York Times reaches AI licensing deal with Google | https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal
 - news | The Verge | 2026-12-15 | Gemini’s computer use is now free on Mac | https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free
+- news | The Verge | 2026-12-16 | Sky blue is the future of LG’s RGB LED TVs | https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027
 - news | Wired | 2026-12-15 | Science Corp. Is Making a ‘Living’ Brain Implant | https://www.wired.com/story/science-corp-living-brain-implant/
 - news | Wired | 2026-12-15 | ‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s | https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/
 - news | Wired | 2026-12-15 | Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying Powers | https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/

@@ -1,4 +1,4 @@
-# world — 2026-12-16 (Tokyo) — 112 items
+# world — 2026-12-16 (Tokyo) — 128 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-15 | OPEC says it is working to guarantee stability for oil producers and buyers | https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/15/opec-says-it-is-working-to-guarantee-stability-for-oil-producers-and-buyers?traffic_source=rss
@@ -45,16 +45,30 @@
 - news | Al Jazeera | 2026-12-15 | US immigration agent who shot Alex Pretti charged with second-degree murder | https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss
 - news | Al Jazeera | 2026-12-15 | Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20? | https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20?traffic_source=rss
 - news | Al Jazeera | 2026-12-15 | What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20? | https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Palestinian VP urges Israel to lift Gaza siege and end settler violence | https://www.aljazeera.com/video/newsfeed/2026/12/15/palestinian-vp-urges-israel-to-lift-gaza-siege-and-end-settler-violence?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Ukraine, AI, energy security dominate final day of G20 discussions | https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | EU seeks ban on AI use to discipline, fire employees | https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees?traffic_source=rss
+- news | Al Jazeera | 2026-12-15 | Protesters target British company with links to Israeli arms firm | https://www.aljazeera.com/video/newsfeed/2026/12/15/protesters-target-british-company-with-links-to-israeli-arms-firm?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Iran war live: Tehran moves to ‘break’ US blockade as orders go out | https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Apartment evictions spark violent clashes in Berlin | https://www.aljazeera.com/video/newsfeed/2026/12/16/apartment-evictions-spark-violent-clashes-in-berlin?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | How is Sudan’s war testing regional alliances? | https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Former Spanish interior minister sentenced to 12 years in corruption case | https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court | https://www.aljazeera.com/news/2026/12/16/fighting-for-home-palestinian-activist-mohsen-mahdawi-returns-to-us-court?traffic_source=rss
 - news | BBC Asia | 2026-12-15 | Karan Johar on ending 'Koffee', single parenting and AI | https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss
+- news | BBC Asia | 2026-12-15 | Watch: Trying out South Korea's free official AI chatbot | https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Three people injured after planes clip tails at JFK airport in New York | https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Tesla's self-driving system approved for whole of EU | https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-15 | Israel and EU's top diplomats promise to repair strained relations | https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Europe votes for programme to send astronauts to space without Nasa or SpaceX | https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Belgium confirms raids on houses linked to DR Congo president | https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | AfD premier plans office to organise 'remigration' from eastern German state | https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Trump agrees to answer questions under oath in BBC defamation lawsuit | https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | UN decries Haiti raids that killed nearly 300 people | https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Watch: Crowds cross border in major Ukraine-Russia prisoner swap | https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-15 | Point at which humans can no longer keep pace with AI has begun, Anthropic says | https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive | https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-16 | They built a $200m migrant bail empire - now they face disturbing allegations of abuse | https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-16 | Ballet helps children in Nairobi's biggest slum leap towards their dreams | https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-15 | Can the US stop Nvidia's AI chips reaching China? | https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-15 | Serbia deals with aftermath of Baric disaster in a power vacuum | https://www.dw.com/en/serbia-deals-with-aftermath-of-baric-disaster-in-a-power-vacuum/a-80230013?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-15 | Will tougher EU trade rules change Southeast Asia? | https://www.dw.com/en/will-tougher-eu-trade-rules-change-southeast-asia/a-80229847?maca=en-rss-en-world-4025-rdf
@@ -71,6 +85,7 @@
 - news | France 24 | 2026-12-15 | ‘Dozy Don’: Trump appears to fall asleep at G20 summit, sparking online mockery | https://www.france24.com/en/tv-shows/truth-or-fake/20261215-dozy-don-trump-appears-to-fall-asleep-at-g20-summit-sparking-online-mockery
 - news | France 24 | 2026-12-15 | Tesla's self-driving system wins EU-wide approval | https://www.france24.com/en/tv-shows/business/20261215-tesla-s-self-driving-system-wins-eu-wide-approval
 - news | France 24 | 2026-12-15 | Live: Russian missile attack kills 7 in Ukraine as Trump encourages Zelensky to step down | https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down
+- news | France 24 | 2026-12-16 | Trump ‘totally rejects’ global AI rules, favours US-China approach | https://www.france24.com/en/technology/20261216-trump-totally-rejects-global-ai-rules-favours-us-china-approach
 - news | NPR World | 2026-12-15 | Rescuers in India race to reach dozens trapped underground after mine blast | https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast
 - news | NPR World | 2026-12-15 | Trump puts himself at the center of G20 in Miami | https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways
 - news | NPR World | 2026-12-15 | Saddam Hussein's interrogator reveals intimate details about the fallen dictator | https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro
@@ -83,6 +98,7 @@
 - news | New York Times World | 2026-12-15 | When Disaster Aid Suddenly Stops | https://www.nytimes.com/2026/12/15/climate/minnesota-fema-aid.html
 - news | New York Times World | 2026-12-15 | Why Modern Wars Last So Long | https://www.nytimes.com/2026/12/15/world/war-sudan-ukraine-drones-ice.html
 - news | New York Times World | 2026-12-15 | When the Nazis Stole Our Photo Trove | https://www.nytimes.com/2026/12/15/world/europe/nazis-nyt-photos-monuments-men.html
+- news | New York Times World | 2026-12-16 | ICE Deportation Flight Carrying Iranians Heads to Oman | https://www.nytimes.com/2026/12/15/world/middleeast/iran-deportation-flight-oman.html
 - news | The Guardian World | 2026-12-15 | Venezuela announces presidential pardon for over 1,000 political prisoners | https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon
 - news | The Guardian World | 2026-12-15 | Nearly 300 killed in security operation against Haitian gangs in Carrefour | https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour
 - news | The Guardian World | 2026-12-15 | Scotland to oppose Burnham’s plans to cut UK electric vehicle targets | https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets

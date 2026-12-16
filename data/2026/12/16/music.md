@@ -1,4 +1,4 @@
-# music — 2026-12-16 (Tokyo) — 76 items
+# music — 2026-12-16 (Tokyo) — 83 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-15 | The 11 most unusual FREE VST plugins of 2026 | https://bedroomproducersblog.com/2026/12/15/unusual-free-plugins-2026/
@@ -6,11 +6,13 @@
 - news | Gearnews | 2026-12-15 | Guitar Journal: Rayman Guitar, Keeley Tube Manis & More | https://www.gearnews.com/guitar-journal-rayman-guitar/
 - news | Gearnews | 2026-12-15 | Arturia Mix VOCALS: Streamlined Low-Latency Vocal Production | https://www.gearnews.com/arturia-mix-vocals-studio/
 - news | Gearnews | 2026-12-15 | ISE 2027: Get Your Free Tickets for the Tech Show Today! | https://www.gearnews.com/ise-2027-register/
+- news | Gearnews | 2026-12-16 | AKAI MPC 3.11: Convert Audio to MIDI in Real Time and Loads More | https://www.gearnews.com/akai-mpc-3-synth/
 - news | KVR Audio effects news | 2026-12-14 | Nick Scott Audio releases NS-bassSuite (VST3 & AU) | https://www.kvraudio.com/news/nick-scott-audio-releases-ns-basssuite-vst3-and-au-70584?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70584
 - news | KVR Audio instruments news | 2026-12-15 | Acrona Audio Houzy 35% off until December 31 | https://www.kvraudio.com/news/acrona-audio-houzy-35-off-until-december-31-70594?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70594
 - news | KVR Audio instruments news | 2026-12-15 | thephonoloop fades no. 01 20% off until 15 January 2027 | https://www.kvraudio.com/news/thephonoloop-fades-no-01-20-off-until-15-january-2027-70603?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70603
 - news | KVR Audio top stories | 2026-12-15 | Audio Hertz releases Mo.pre Ladder Filter and Distortion Plugin (VST3, AU & AAX) | https://www.kvraudio.com/news/audio-hertz-releases-mo-pre-ladder-filter-and-distortion-plugin-vst3-au-and-aax-70599?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70599
 - news | KVR Audio top stories | 2026-12-15 | UVI releases Toy Suite 2 - Musical Toy Collection | https://www.kvraudio.com/news/uvi-releases-toy-suite-2---musical-toy-collection-70605?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70605
+- news | KVR Audio top stories | 2026-12-16 | IK Multimedia Releases TONEX Tube Screamer Collection - Five Ibanez Pedals with Parametric Controls | https://www.kvraudio.com/news/ik-multimedia-releases-tonex-tube-screamer-collection---five-ibanez-pedals-with-parametric-controls-70614?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70614
 - news | KVR new plugins & apps | 2026-12-15 | Creature From The Black Harmony Studio | https://www.kvraudio.com/product/harmony-studio-by-creature-from-the-black?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42333
 - news | KVR new plugins & apps | 2026-12-15 | Audio Hertz Mo.pre Ladder Filter and Distortion | https://www.kvraudio.com/product/mo-pre-ladder-filter-and-distortion-by-audio-hertz?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42334
 - news | KVR new plugins & apps | 2026-12-15 | B2K Vekt Tone | https://www.kvraudio.com/product/vekt-tone-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42335
@@ -34,6 +36,10 @@
 - news | KVR new plugins & apps | 2026-12-15 | makrofon MONOCORE | https://www.kvraudio.com/product/monocore-by-makrofon?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42355
 - news | KVR new plugins & apps | 2026-12-15 | Hao Liu LH Groove | https://www.kvraudio.com/product/lh-groove-by-hao-liu?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42356
 - news | KVR new plugins & apps | 2026-12-15 | PSOrvia PSOrvia Tape | https://www.kvraudio.com/product/psorvia-tape-by-psorvia?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42357
+- news | KVR new plugins & apps | 2026-12-15 | Kolo Audio KOLORIT | https://www.kvraudio.com/product/kolorit-by-kolo-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42358
+- news | KVR new plugins & apps | 2026-12-15 | Kolo Audio KOLO GRIT | https://www.kvraudio.com/product/kolo-grit-by-kolo-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42359
+- news | KVR new plugins & apps | 2026-12-16 | Miklish EXTREEEME | https://www.kvraudio.com/product/extreeeme-by-miklish?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42360
+- news | KVR new plugins & apps | 2026-12-16 | MaGeSY DSP ENGiNEER Alesis M20 ADAT — 20-Bit Digital Multitrack Recorder & Studio Processor | https://www.kvraudio.com/product/alesis-m20-adat-20-bit-digital-multitrack-recorder-and-studio-processor-by-magesy-dsp-engineer?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42361
 - news | Music Business Worldwide | 2026-12-15 | Vydia founder and CEO Roy LaManna exits; Co-Presidents Jenna Gaudio and Mark Gorman to lead gamma-owned company | https://www.musicbusinessworldwide.com/evydia-founder-and-ceo-roy-lamanna-exits-co-presidents-jenna-gaudio-and-mark-gorman-to-lead-gamma-owned-company/
 - news | Music Business Worldwide | 2026-12-15 | Google launches Lyria 4: An AI music model ‘built to work like a collaborator in the studio’ | https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/
 - news | MusicRadar | 2026-12-15 | “My feet are getting a little tired”: Dionne Warwick is retiring from live performance | https://www.musicradar.com/artists/singers-songwriters/my-feet-are-getting-a-little-tired-dionne-warwick-86-is-retiring-from-live-performance
@@ -72,6 +78,7 @@
 - news | Rekkerd | 2026-12-15 | Baby Audio introduces BA-Connect open-world music creation platform | https://rekkerd.org/baby-audio-introduces-ba-connect-open-world-music-creation-platform/
 - news | Rekkerd | 2026-12-15 | Save 70% on Staccato Pro AI-powered MIDI generator (lifetime license) | https://rekkerd.org/staccato-pro-ai-powered-midi-generator-lifetime-license-sale/
 - news | Rekkerd | 2026-12-15 | Arturia launches Mix VOCALS vocal processor in collaboration with Yoad Nevo | https://rekkerd.org/arturia-launches-mix-vocals-vocal-processor-in-collaboration-with-yoad-nevo/
+- news | Rekkerd | 2026-12-15 | Dawesome LOVE 2 granular multi-effect plugin on sale for $42 USD | https://rekkerd.org/dawesome-love-2-granular-multi-effect-plugin-on-sale/
 - news | Synth Anatomy | 2026-12-15 | Baby Audio BA-Connect: a modular synth playground without the virtual Eurorack look and feel | https://synthanatomy.com/2026/12/baby-audio-ba-connect-modular-synth-playground-without-the-virtual-eurorack-look-and-feel.html
 - news | Synth Anatomy | 2026-12-15 | Akai MPC OS 3.11: intelligent sampling, expanded synthesis, and deeper sequencing | https://synthanatomy.com/2026/12/akai-mpc-os-3-11-intelligent-sampling-expanded-synthesis-and-deeper-sequencing.html
 - news | Synth Anatomy | 2026-12-15 | u-he Tyrell Pro is now in public beta: the popular free synth plugin Tyrell N6 gets a big brother | https://synthanatomy.com/2026/12/u-he-tyrell-pro-the-popular-free-synth-plugin-tyrell-n6-gets-a-big-brother.html

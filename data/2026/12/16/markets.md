@@ -1,4 +1,4 @@
-# markets — 2026-12-16 (Tokyo) — 61 items
+# markets — 2026-12-16 (Tokyo) — 68 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-15 | Tuesday, December 15, 2026: Jim Cramer discusses his next moves for the Investing Club | https://www.cnbc.com/search/?query=Tuesday,%20December%2015,%202026:%20Jim%20Cramer%20discusses%20his%20next%20moves%20for%20the%20Investing%20Club
@@ -43,6 +43,10 @@
 - news | CNBC Top News | 2026-12-15 | New York becomes second U.S. city to ban personalized pricing | https://www.cnbc.com/2026/12/15/new-york-bans-personalized-pricing.html
 - news | CNBC Top News | 2026-12-15 | What the Uncle Nearest case teaches founders about telling investors the truth | https://www.cnbc.com/make-it/2026/12/15/what-the-uncle-nearest-case-teaches-founders-about-telling-investors-the-truth.html
 - news | CNBC Top News | 2026-12-15 | UnitedHealth issues mixed 2027 outlook as it works on turnaround | https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html
+- news | CNBC Top News | 2026-12-15 | Starbucks CEO says the coffee giant's turnaround is gaining steam | https://www.cnbc.com/2026/12/15/starbucks-ceo-says-the-coffee-giants-turnaround-is-gaining-steam.html
+- news | CNBC Top News | 2026-12-16 | Wednesday's big stock stories: What’s likely to move the market in the next trading session | https://www.cnbc.com/2026/12/15/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html
+- news | CNBC Top News | 2026-12-16 | Japan exports growth in November sharply misses estimates, imports overshoot expectations | https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html
+- news | CNBC Top News | 2026-12-16 | Stock futures fall as S&P 500 teeters on brink of losing gains for 2026: Live updates | https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html
 - news | MarketWatch Top Stories | 2026-12-15 | My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do. | https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-15 | How ‘Magic: The Gathering’ went from a niche card game to a $600 million franchise | https://www.marketwatch.com/story/how-magic-the-gathering-went-from-a-niche-card-game-to-a-600-million-franchise-81e8b603?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-15 | Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts | https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories
@@ -62,3 +66,6 @@
 - news | WSJ Markets | 2026-12-15 | Dow and Nasdaq Lose 2026 Gains Amid Tech, Inflation Fears | https://www.wsj.com/finance/stocks/dow-and-nasdaq-lose-2026-gains-amid-tech-inflation-fears-a0a638a8?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-15 | Dow Turns Red for 2026 as Fed Fears Drag Stocks | https://www.wsj.com/finance/investing/dow-turns-red-for-2026-as-fed-fears-drag-stocks-959fbae0?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-15 | Opinion | Time to Grab Putin’s Assets | https://www.wsj.com/opinion/russian-assets-europe-vladimir-putin-g-20-f835fb54?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-16 | Nikkei Falls 2.4%, Tracking Wall Street Losses | https://www.wsj.com/finance/stocks/nikkei-falls-2-4-tracking-wall-street-losses-fa12c4b1?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-16 | Gold Falls as Data Firms Fed Rate-Hike Case | https://www.wsj.com/finance/commodities-futures/gold-falls-as-data-firms-fed-rate-hike-case-79c62cb2?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-16 | Yen Consolidates Against Dollar, But May Strengthen Before BOJ Meeting | https://www.wsj.com/finance/currencies/yen-consolidates-against-dollar-but-may-strengthen-before-boj-meeting-b2d92e42?mod=rss_markets_main
