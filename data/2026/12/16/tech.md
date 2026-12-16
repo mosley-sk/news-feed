@@ -1,4 +1,4 @@
-# tech — 2026-12-16 (Tokyo) — 121 items
+# tech — 2026-12-16 (Tokyo) — 123 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-15 | Impact: Apple Delays AI Always Listening Features | https://www.404media.co/impact-apple-delays-ai-always-listening-features/
@@ -23,6 +23,7 @@
 - news | Hacker News (200+ points) | 2026-12-15 | Ask HN: Are you using your co-workers vibecoded tools? | https://news.ycombinator.com/item?id=50908326
 - news | Hacker News (200+ points) | 2026-12-15 | OpenPilot 1.0 | https://blog.comma.ai/openpilot1.0/
 - news | Hacker News (200+ points) | 2026-12-15 | CVS's Mandatory Prescription App Trains AI/sells ads based on your health info | https://www.health100.com/phr_privacy_policy
+- news | Hacker News (200+ points) | 2026-12-15 | Gemini Decision 2 | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
 - news | Hacker News (200+ points) | 2026-12-16 | An Open Letter and Public Petition to the United States Congress | https://openintelligence.foundation/protect-open-models/
 - blog | Hugging Face blog | 2026-12-15 | Introducing Diffusers.js: local image, video and music generation in your browser | https://huggingface.co/blog/diffusersjs
 - blog | Hugging Face blog | 2026-12-15 | Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB | https://huggingface.co/blog/phonon-small
@@ -84,6 +85,7 @@
 - news | Techmeme | 2026-12-16 | Texas Gov. Greg Abbott says TSMC has picked Brazos County for a $22.6B semiconductor manufacturing campus; the state will provide grants of more than $260M (Debby Wu/Bloomberg) | https://www.techmeme.com/261215/p50#a261215p50
 - news | Techmeme | 2026-12-16 | Sources: Mercor was hit by a major cyberattack late last month, causing Google to suspend its work with the startup (Forbes) | https://www.techmeme.com/261215/p51#a261215p51
 - news | Techmeme | 2026-12-16 | Study: AI has added an estimated 0.3-1 percentage points to annual US labor productivity growth since 2025 but has not visibly affected unemployment or pay (Anthropic) | https://www.techmeme.com/261215/p52#a261215p52
+- news | Techmeme | 2026-12-16 | An interview with new Boston Dynamics CEO Rohit Prasad, as the company faces US and Chinese competition and seeks to commercialize its Atlas humanoid robot (Samantha Kelly/Bloomberg) | https://www.techmeme.com/261215/p53#a261215p53
 - news | The Register | 2026-12-15 | Backblaze says AI hard disk shortage limits its choice of drives | https://www.theregister.com/storage/2026/12/15/backblaze-says-ai-hard-disk-shortage-limits-its-choice-of-drives/5316684
 - news | The Register | 2026-12-15 | Data-grabbing grinches target Sainsbury's Christmas food orders | https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723
 - news | The Register | 2026-12-15 | Apple delays Watch features that overheard more than wearers bargained for | https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696

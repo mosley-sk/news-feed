@@ -1,4 +1,4 @@
-# world — 2026-12-16 (Tokyo) — 133 items
+# world — 2026-12-16 (Tokyo) — 138 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-15 | OPEC says it is working to guarantee stability for oil producers and buyers | https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/15/opec-says-it-is-working-to-guarantee-stability-for-oil-producers-and-buyers?traffic_source=rss
@@ -55,6 +55,9 @@
 - news | Al Jazeera | 2026-12-16 | Former Spanish interior minister sentenced to 12 years in corruption case | https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case?traffic_source=rss
 - news | Al Jazeera | 2026-12-16 | Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court | https://www.aljazeera.com/news/2026/12/16/fighting-for-home-palestinian-activist-mohsen-mahdawi-returns-to-us-court?traffic_source=rss
 - news | Al Jazeera | 2026-12-16 | Trump criticises Zelenskyy, talks China AI in final G20 address | https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians | https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Iraqi PM al-Zaidi orders three Kataib Hezbollah-linked brigades to disband | https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Deadly Russian air strikes hit Kyiv amid prisoner exchange | https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss
 - news | BBC Asia | 2026-12-15 | Karan Johar on ending 'Koffee', single parenting and AI | https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-15 | Watch: Trying out South Korea's free official AI chatbot | https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-16 | New Zealand lays manslaughter charges over Pike River mine disaster | https://www.bbc.co.uk/news/articles/ckx27depy2p6o?at_medium=RSS&at_campaign=rss
@@ -72,6 +75,7 @@
 - news | BBC World | 2026-12-16 | They built a $200m migrant bail empire - now they face disturbing allegations of abuse | https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-16 | Ballet helps children in Nairobi's biggest slum leap towards their dreams | https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-16 | G20 exposes rifts between Trump and allies on Russia | https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-16 | Trump closes G20 summit by defending relationship with Putin | https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-15 | Can the US stop Nvidia's AI chips reaching China? | https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-15 | Serbia deals with aftermath of Baric disaster in a power vacuum | https://www.dw.com/en/serbia-deals-with-aftermath-of-baric-disaster-in-a-power-vacuum/a-80230013?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-15 | Will tougher EU trade rules change Southeast Asia? | https://www.dw.com/en/will-tougher-eu-trade-rules-change-southeast-asia/a-80229847?maca=en-rss-en-world-4025-rdf
@@ -102,6 +106,7 @@
 - news | New York Times World | 2026-12-15 | Why Modern Wars Last So Long | https://www.nytimes.com/2026/12/15/world/war-sudan-ukraine-drones-ice.html
 - news | New York Times World | 2026-12-15 | When the Nazis Stole Our Photo Trove | https://www.nytimes.com/2026/12/15/world/europe/nazis-nyt-photos-monuments-men.html
 - news | New York Times World | 2026-12-16 | ICE Deportation Flight Carrying Iranians Heads to Oman | https://www.nytimes.com/2026/12/15/world/middleeast/iran-deportation-flight-oman.html
+- news | New York Times World | 2026-12-16 | 5 Takeaways From the G20 Summit | https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html
 - news | The Guardian World | 2026-12-15 | Venezuela announces presidential pardon for over 1,000 political prisoners | https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon
 - news | The Guardian World | 2026-12-15 | Nearly 300 killed in security operation against Haitian gangs in Carrefour | https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour
 - news | The Guardian World | 2026-12-15 | Scotland to oppose Burnham’s plans to cut UK electric vehicle targets | https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets

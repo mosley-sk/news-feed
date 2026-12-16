@@ -1,4 +1,4 @@
-# japan — 2026-12-16 (Tokyo) — 57 items
+# japan — 2026-12-16 (Tokyo) — 61 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-15 | FDA approves blood test that can look for cancer in healthy people. Should you get one? | https://japantoday.com/category/features/health/the-fda-just-approved-a-blood-test-that-can-look-for-cancer-in-healthy-people.-should-you-get-one
@@ -48,6 +48,7 @@
 - news | Nikkei Asia |  | South Korea can't shake shadow of 2024 martial law decree | https://asia.nikkei.com/politics/south-korea-can-t-shake-shadow-of-2024-martial-law-decree
 - news | Nikkei Asia |  | Japan records trade deficit for 7th month in a row in November | https://asia.nikkei.com/economy/trade/japan-records-trade-deficit-for-7th-month-in-a-row-in-november
 - news | Nikkei Asia |  | Modi in Brussels to ink EU trade pact after clinching US, Canada deals | https://asia.nikkei.com/economy/trade/modi-in-brussels-to-ink-eu-trade-pact-after-clinching-us-canada-deals
+- news | Nikkei Asia |  | Canada blocks Chinese deal for Argentina lithium mine after review | https://asia.nikkei.com/business/materials/canada-blocks-chinese-deal-for-argentina-lithium-mine-after-review
 - news | The Japan Times | 2026-12-15 | Takaichi meets with Trump ahead of U.S.-China summit on G20 sidelines | https://www.japantimes.co.jp/news/2026/12/16/japan/politics/takaichi-trump-g20-us-japan/
 - news | The Japan Times | 2026-12-16 | Spies across Europe see Russia wanting chaos without wider war | https://www.japantimes.co.jp/news/2026/12/16/world/politics/spies-europe-russia-chaos-war/
 - news | The Japan Times | 2026-12-16 | World leaders look past Trump at G20 that put him at its center | https://www.japantimes.co.jp/news/2026/12/16/world/politics/world-leaders-trump-g20/
@@ -58,3 +59,6 @@
 - news | The Japan Times | 2026-12-16 | Golf and equestrianism under threat as 18 sports face Olympic playoff | https://www.japantimes.co.jp/olympics/2026/12/16/olympics-sports-slots-golf/
 - news | The Japan Times | 2026-12-16 | Canada, Brazil, Mexico to deepen trade ties after G20 talks | https://www.japantimes.co.jp/news/2026/12/16/world/politics/canada-brazil-mexico-ties-g20/
 - news | The Japan Times | 2026-12-16 | Man City romp past 10-man Bradford into League Cup semis | https://www.japantimes.co.jp/sports/2026/12/16/soccer/man-city-bradford-league-cup/
+- news | The Japan Times | 2026-12-16 | Messi named MLS’ most valuable player for third time | https://www.japantimes.co.jp/sports/2026/12/16/soccer/messi-mls-mvp/
+- news | The Japan Times | 2026-12-16 | Ukraine and Russia swap 500 POWs each in first day of major exchange | https://www.japantimes.co.jp/news/2026/12/16/world/politics/ukraine-russia-500-pow-prisoner-exchange/
+- news | The Japan Times | 2026-12-16 | Koizumi may be held accountable for response to GSDF officer’s death | https://www.japantimes.co.jp/news/2026/12/16/japan/gsdf-death-minister-responsibility/

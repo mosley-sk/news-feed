@@ -1,4 +1,4 @@
-# music — 2026-12-16 (Tokyo) — 84 items
+# music — 2026-12-16 (Tokyo) — 85 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-15 | The 11 most unusual FREE VST plugins of 2026 | https://bedroomproducersblog.com/2026/12/15/unusual-free-plugins-2026/
@@ -7,6 +7,7 @@
 - news | Gearnews | 2026-12-15 | Arturia Mix VOCALS: Streamlined Low-Latency Vocal Production | https://www.gearnews.com/arturia-mix-vocals-studio/
 - news | Gearnews | 2026-12-15 | ISE 2027: Get Your Free Tickets for the Tech Show Today! | https://www.gearnews.com/ise-2027-register/
 - news | Gearnews | 2026-12-16 | AKAI MPC 3.11: Convert Audio to MIDI in Real Time and Loads More | https://www.gearnews.com/akai-mpc-3-synth/
+- news | Gearnews | 2026-12-16 | Polyend Tracker CE Update 1.1.0 Brings Community Contributions to the Series, New Synth Engine, More | https://www.gearnews.com/polyend-tracker-synth/
 - news | KVR Audio effects news | 2026-12-14 | Nick Scott Audio releases NS-bassSuite (VST3 & AU) | https://www.kvraudio.com/news/nick-scott-audio-releases-ns-basssuite-vst3-and-au-70584?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70584
 - news | KVR Audio instruments news | 2026-12-15 | Acrona Audio Houzy 35% off until December 31 | https://www.kvraudio.com/news/acrona-audio-houzy-35-off-until-december-31-70594?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70594
 - news | KVR Audio instruments news | 2026-12-15 | thephonoloop fades no. 01 20% off until 15 January 2027 | https://www.kvraudio.com/news/thephonoloop-fades-no-01-20-off-until-15-january-2027-70603?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70603

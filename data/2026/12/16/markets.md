@@ -1,4 +1,4 @@
-# markets — 2026-12-16 (Tokyo) — 70 items
+# markets — 2026-12-16 (Tokyo) — 71 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-15 | Tuesday, December 15, 2026: Jim Cramer discusses his next moves for the Investing Club | https://www.cnbc.com/search/?query=Tuesday,%20December%2015,%202026:%20Jim%20Cramer%20discusses%20his%20next%20moves%20for%20the%20Investing%20Club
@@ -71,3 +71,4 @@
 - news | WSJ Markets | 2026-12-16 | Gold Falls as Data Firms Fed Rate-Hike Case | https://www.wsj.com/finance/commodities-futures/gold-falls-as-data-firms-fed-rate-hike-case-79c62cb2?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-16 | Yen Consolidates Against Dollar, But May Strengthen Before BOJ Meeting | https://www.wsj.com/finance/currencies/yen-consolidates-against-dollar-but-may-strengthen-before-boj-meeting-b2d92e42?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-16 | Oil Steady as Market Hopes for Gradual Supply Normalization | https://www.wsj.com/finance/commodities-futures/oil-steady-as-market-hopes-for-gradual-supply-normalization-cdaa38c8?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-16 | Asian Stocks Fall on AI Jitters, Inflation Worries | https://www.wsj.com/finance/stocks/asian-stocks-fall-on-ai-jitters-inflation-worries-5add05fb?mod=rss_markets_main
