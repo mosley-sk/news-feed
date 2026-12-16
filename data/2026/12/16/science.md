@@ -1,4 +1,4 @@
-# science — 2026-12-16 (Tokyo) — 93 items
+# science — 2026-12-16 (Tokyo) — 132 items
 # kind | source | published | title | link
 
 - journal | Nature | 2026-12-10 | Daily briefing: A map of the Milky Way’s ‘superbubbles’ | https://www.nature.com/articles/d41586-026-04067-y
@@ -23,11 +23,15 @@
 - journal | Nature Communications | 2026-12-15 | Freezing guides crystallographic orientation | https://www.nature.com/articles/s41467-026-80413-y
 - journal | Nature Communications | 2026-12-15 | Ultrafast spin coherence reveals ion-pairing–mediated molecular dynamics in solution | https://www.nature.com/articles/s41467-026-80109-3
 - journal | Nature Communications | 2026-12-15 | Fermi gas of polar molecules in the Pauli-blocked regime | https://www.nature.com/articles/s41467-026-80017-6
+- journal | Nature Communications | 2026-12-16 | Rational architecture of multilayer phage immunity in Escherichia coli for broad-spectrum phage resistance in production chassis | https://www.nature.com/articles/s41467-026-80397-9
+- journal | Nature Communications | 2026-12-16 | Geometry-entropy-interaction coupling enables halide homogenization of bromide-rich wide-bandgap perovskites for high-performance tandem solar cells | https://www.nature.com/articles/s41467-026-80470-3
 - news | New Scientist | 2026-12-15 | Intense heat and rolling catastrophes became increasingly normal in 2026 | https://www.newscientist.com/article/2604095-intense-heat-and-rolling-catastrophes-became-increasingly-normal-in-2026/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-15 | Charles Darwin’s Soho Christmas | https://www.newscientist.com/article/2588586-charles-darwins-soho-christmas/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-15 | Invisibility fields could make objects disappear without a cloak | https://www.newscientist.com/article/2603048-invisibility-fields-could-make-objects-disappear-without-a-cloak/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-15 | How I created a winter feast using the foraging techniques of ancient humans | https://www.newscientist.com/article/2599289-how-i-created-a-winter-feast-using-the-foraging-techniques-of-ancient-humans/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-15 | Cleaning up ships’ pollution caused even more warming than we thought | https://www.newscientist.com/article/2604702-cleaning-up-ships-pollution-caused-even-more-warming-than-we-thought/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-16 | World’s oldest saltwater crocodile fossil found in Taiwan | https://www.newscientist.com/article/2604577-worlds-oldest-saltwater-crocodile-fossil-found-in-taiwan/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-16 | Naked mole rats can breathe through their skin | https://www.newscientist.com/article/2604552-naked-mole-rats-can-breathe-through-their-skin/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | Phys.org | 2026-12-15 | Stepping stone to amino acids discovered on Titan | https://phys.org/news/2026-12-stone-amino-acids-titan.html
 - news | Phys.org | 2026-12-15 | A cosmology contest shows how multi-agent AI can help scientists find new ways to model the universe | https://phys.org/news/2026-12-cosmology-contest-multi-agent-ai.html
 - news | Phys.org | 2026-12-15 | Cellular messages have patterns that standard measures can miss | https://phys.org/news/2026-12-cellular-messages-patterns-standard.html
@@ -83,7 +87,42 @@
 - news | Phys.org | 2026-12-15 | Even below the ocean's surface, heat waves affect ecosystems | https://phys.org/news/2026-12-ocean-surface-affect-ecosystems.html
 - news | Phys.org | 2026-12-15 | Exploring the impact of antisemitism on faculty at North American universities | https://phys.org/news/2026-12-exploring-impact-antisemitism-faculty-north.html
 - news | Phys.org | 2026-12-15 | First new land mammal from the US in eight decades discovered in Colorado's mountains | https://phys.org/news/2026-12-mammal-decades-colorado-mountains.html
+- news | Phys.org | 2026-12-15 | Toxic traces of Halabja's chemical attack linger deep underground nearly 40 years later | https://phys.org/news/2026-12-toxic-halabja-chemical-linger-deep.html
+- news | Phys.org | 2026-12-15 | Why urban rivers are Appalachia's most unlikely biodiversity hot spots | https://phys.org/news/2026-12-urban-rivers-appalachia-biodiversity-hot.html
+- news | Phys.org | 2026-12-15 | Underground scans suggest Pompeii's first excavated villa is larger than previously thought | https://phys.org/news/2026-12-underground-scans-pompeii-excavated-villa.html
+- news | Phys.org | 2026-12-15 | Why the wording of your online review matters | https://phys.org/news/2026-12-wording-online.html
+- news | Phys.org | 2026-12-15 | Now it's personal: Why some people take disagreement on moral issues to heart | https://phys.org/news/2026-12-personal-people-disagreement-moral-issues.html
+- news | Phys.org | 2026-12-15 | First cell-by-cell comparison of simple and compound leaves offers clues to how leaf shapes evolve | https://phys.org/news/2026-12-cell-comparison-simple-compound-clues.html
+- news | Phys.org | 2026-12-15 | NASA is narrowing down potential sites for its lunar return—here's how space agencies decide where to land | https://phys.org/news/2026-12-nasa-narrowing-potential-sites-lunar.html
+- news | Phys.org | 2026-12-15 | Urban foxes are better problem solvers than rural foxes, study finds | https://phys.org/news/2026-12-urban-foxes-problem-solvers-rural.html
+- news | Phys.org | 2026-12-15 | AI-powered tool integrates Chinese–English dyslexia screening with personalized learning support | https://phys.org/news/2026-12-ai-powered-tool-chineseenglish-dyslexia.html
+- news | Phys.org | 2026-12-15 | Indonesia is rich in nature, but Indonesians aren't living well with it | https://phys.org/news/2026-12-indonesia-rich-nature-indonesians.html
+- news | Phys.org | 2026-12-15 | Why southern Alberta isn't warming like the rest of North America | https://phys.org/news/2026-12-southern-alberta-isnt-rest-north.html
+- news | Phys.org | 2026-12-15 | New feed database to guide climate-smart strategies in Asia, Africa | https://phys.org/news/2026-12-database-climate-smart-strategies-asia.html
+- news | Phys.org | 2026-12-15 | Dentistry, violence, proteins and species interbreeding—here are 2026's biggest discoveries in human evolution | https://phys.org/news/2026-12-dentistry-violence-proteins-species-interbreeding.html
+- news | Phys.org | 2026-12-15 | Real-time look at cable bacteria's wiring could inform future bioelectronics | https://phys.org/news/2026-12-real-cable-bacteria-wiring-future.html
+- news | Phys.org | 2026-12-15 | Grass carp with an edited cholesterol receptor gene better withstand reovirus infection | https://phys.org/news/2026-12-grass-carp-cholesterol-receptor-gene.html
+- news | Phys.org | 2026-12-15 | Heat with reach: How, exactly, can an El Niño in the Pacific Ocean drive drought in Australia? | https://phys.org/news/2026-12-el-nio-pacific-ocean-drought.html
+- news | Phys.org | 2026-12-16 | Thousands of tiny lab quakes reveal how water changes a chain reaction inside rock | https://phys.org/news/2026-12-thousands-tiny-lab-quakes-reveal.html
+- news | Phys.org | 2026-12-16 | Study reveals how increasing temperatures impact male fertility | https://phys.org/news/2026-12-reveals-temperatures-impact-male-fertility.html
+- news | Phys.org | 2026-12-16 | Greening vacant Philly lots can reduce neighborhood crime for a decade or more | https://phys.org/news/2026-12-greening-vacant-philly-lots-neighborhood.html
+- news | Phys.org | 2026-12-16 | Signs of a huge historic earthquake are disappearing on islands off the Chilean coast | https://phys.org/news/2026-12-huge-historic-earthquake-islands-chilean.html
+- news | Phys.org | 2026-12-16 | AI flags university students at risk of dropping out by week eight | https://phys.org/news/2026-12-ai-flags-university-students-week.html
+- news | Phys.org | 2026-12-16 | Moving on up? Children understand the realities of the American dream | https://phys.org/news/2026-12-children-realities-american.html
+- news | Phys.org | 2026-12-16 | New Yorkers want AI guardrails, according to poll | https://phys.org/news/2026-12-yorkers-ai-guardrails-poll.html
+- news | Phys.org | 2026-12-16 | AI‑powered toys or trusty old favorites? What young brains need this Christmas | https://phys.org/news/2026-12-aipowered-toys-trusty-favorites-young.html
+- news | Phys.org | 2026-12-16 | Colorful experiment aims to reveal the hidden path of coastal sediment | https://phys.org/news/2026-12-aims-reveal-hidden-path-coastal.html
+- news | Phys.org | 2026-12-16 | How Indigenous knowledge and global satellites reveal the dynamic world of wetlands | https://phys.org/news/2026-12-indigenous-knowledge-global-satellites-reveal.html
+- news | Phys.org | 2026-12-16 | Climate shocks could add billions to UK food bills | https://phys.org/news/2026-12-climate-billions-uk-food-bills.html
+- news | Phys.org | 2026-12-16 | Australia faces longer fire seasons and heavier downpours as climate warms, report finds | https://phys.org/news/2026-12-australia-longer-seasons-heavier-downpours.html
+- news | Phys.org | 2026-12-16 | Using computational materials science to engineer higher-burnup fuels | https://phys.org/news/2026-12-materials-science-higher-burnup-fuels.html
+- news | Phys.org | 2026-12-16 | Shipbuilding: Alternative to teak shows promise | https://phys.org/news/2026-12-shipbuilding-alternative-teak.html
 - news | Science (news) | 2026-12-15 | After AI backlash, a U.K. funder returned to human reviewers—and got very different results | https://www.science.org/content/article/after-ai-backlash-u-k-funder-returned-human-reviewers-and-got-very-different-results
+- news | Science (news) | 2026-12-15 | Neural mechanism for hot flashes pinned down in mouse study | https://www.science.org/content/article/neural-mechanism-hot-flashes-pinned-down-mouse-study
+- news | Science (news) | 2026-12-15 | Evidence that we age in ‘bursts’ may be a statistical illusion | https://www.science.org/content/article/evidence-we-age-bursts-may-be-statistical-illusion
+- news | Science (news) | 2026-12-15 | In China, a neuroscientist is on a quest to spot dyslexia early | https://www.science.org/content/article/china-neuroscientist-quest-spot-dyslexia-early
+- news | Science (news) | 2026-12-15 | Nature retracts Chinese gene-editing paper linked to girl’s death | https://www.science.org/content/article/nature-retracts-chinese-gene-editing-paper-linked-girl-s-death
+- news | Science (news) | 2026-12-15 | Naked mole rats can breathe through their skin | https://www.science.org/content/article/naked-mole-rats-can-breathe-through-their-skin
 - news | Science (news) | 2026-12-15 | AI sniffs out hundreds of papers with ‘data’ cooked up by random number generators | https://www.science.org/content/article/ai-sniffs-out-hundreds-papers-data-cooked-random-number-generators
 - news | Science (news) | 2026-12-15 | Earth’s ancient magnetic field was nearly as strong as today’s | https://www.science.org/content/article/earth-s-ancient-magnetic-field-was-nearly-strong-today-s
 - journal | Science Advances | 2026-12-11 | Parallel basal ganglia and frontal cortical outputs dissociate scene-defined ordinal rank and categorical commitment during choice | https://www.science.org/doi/abs/10.1126/sciadv.aek1102?af=R

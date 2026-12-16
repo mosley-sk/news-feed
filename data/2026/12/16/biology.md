@@ -1,10 +1,16 @@
-# biology — 2026-12-16 (Tokyo) — 37 items
+# biology — 2026-12-16 (Tokyo) — 58 items
 # kind | source | published | title | link
 
 - preprint | bioRxiv bioengineering | 2026-12-15 | Parylene coating as a versatile strategy for biocompatible 3D printed microfluidics | https://www.biorxiv.org/content/10.64898/2026.12.13.773692v1?rss=1
 - preprint | bioRxiv bioengineering | 2026-12-15 | Platelet-rich fibrin promotes tendon matrix remodeling with enhanced lysyl oxidase activity and collagen maturation | https://www.biorxiv.org/content/10.64898/2026.12.09.772301v1?rss=1
 - preprint | bioRxiv bioengineering | 2026-12-15 | FIRE Plotting Studio links experimental design and statistical results to inspectable scientific figures | https://www.biorxiv.org/content/10.64898/2026.12.11.773400v1?rss=1
 - preprint | bioRxiv bioengineering | 2026-12-15 | Quantitative PCR detection of AsCas12a crRNA in cells and virus-like particles | https://www.biorxiv.org/content/10.64898/2026.12.12.773490v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-15 | Modeling Degradation of the Capillary Blood-Brain Barrier and Perivascular Space in Glioblastoma | https://www.biorxiv.org/content/10.64898/2026.12.09.772611v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-15 | A multimodal spatial mechanomics reveals ECM and vascular heterogeneity in explanted human failing hearts | https://www.biorxiv.org/content/10.64898/2026.12.09.772745v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-15 | Push It: People with Chronic Stroke and Healthy Adults Can Volitionally Increase Propulsion to Maintain Overground Speeds on an Adaptive Split-belt Treadmill | https://www.biorxiv.org/content/10.64898/2026.12.09.770210v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-15 | Meniscus elevation measurement of volumes in microplates: accuracy and precision | https://www.biorxiv.org/content/10.64898/2026.12.09.772654v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-15 | GOLDFISH-X for multimodal and sub-kilobase genome imaging | https://www.biorxiv.org/content/10.64898/2026.12.09.771168v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-15 | Transcranial photoacoustic metasurface | https://www.biorxiv.org/content/10.64898/2026.12.14.773834v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-15 | Neural representations of cognition in Brocas area | https://www.biorxiv.org/content/10.64898/2026.12.07.772117v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-15 | Mighty Mouse: a pose foundation model for head-fixed mice that adapts without forgetting | https://www.biorxiv.org/content/10.64898/2026.12.09.772775v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-15 | Loss of Sigma-2 Receptor/TMEM97 Attenuates Cyclophosphamide-Induced Bladder Pain-Like Behavior in Female Mice | https://www.biorxiv.org/content/10.64898/2026.12.12.773409v1?rss=1
@@ -35,6 +41,21 @@
 - preprint | bioRxiv neuroscience | 2026-12-15 | An electrophysiological atlas of the mouse brain | https://www.biorxiv.org/content/10.64898/2026.12.12.773144v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-15 | Spatially organized striatal dopamine distinguishes self-generated from external errors | https://www.biorxiv.org/content/10.64898/2026.12.13.773658v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-15 | Mobile EEG is not better left alone | https://www.biorxiv.org/content/10.64898/2026.12.11.773434v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | EEG temporal persistence and avalanche statistics during meditation: an exploratory sham-controlled photobiomodulation crossover study | https://www.biorxiv.org/content/10.64898/2026.12.09.772765v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | Central neuroimmune regulation of pain during sickness | https://www.biorxiv.org/content/10.64898/2026.12.14.774030v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | Amyloid and caveolin-1 remodel the aging hippocampal proteome in Alzheimer's disease | https://www.biorxiv.org/content/10.64898/2026.12.13.773756v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | Contraction and Methylation of G4C2 Nucleotide Repeat Expansion by dCas9-Dnmt3a Alleviate the Pathology of C9orf72-associated ALS and FTD | https://www.biorxiv.org/content/10.64898/2026.12.11.773356v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | NPTX2 dynamics link ibogaine to inhibitory circuit remodeling and plasticity | https://www.biorxiv.org/content/10.64898/2026.12.14.774047v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | Substantia nigra dopamine reshapes inhibition in the amygdala to allow fear extinction plasticity and learning | https://www.biorxiv.org/content/10.64898/2026.12.14.773828v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | Anatomical wiring and cognitive learning make distinct contributions to human cortical organisation | https://www.biorxiv.org/content/10.64898/2026.12.14.773818v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | Early-life adversity alters the development of corticotropin-releasing hormone-expressing neurons and their synaptic connections in the central nucleus of the amygdala | https://www.biorxiv.org/content/10.64898/2026.12.13.773741v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | Actin-dependent peripheral localization of Myosin Id in immature neurons | https://www.biorxiv.org/content/10.64898/2026.12.12.773587v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | Branching neurons produce rare, strong connections | https://www.biorxiv.org/content/10.64898/2026.12.13.773733v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | Widespread Inputs to the Nucleus of the Brachium of the Inferior Colliculus Connect Auditory Processing with Circuits Involved in Stress and Defensive Behavior | https://www.biorxiv.org/content/10.64898/2026.12.14.773838v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | DSS-induced colitis reprograms neuron-glia metabolic coupling in the brain | https://www.biorxiv.org/content/10.64898/2026.12.13.772739v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | Metabolic Architecture in Treatment-Resistant Depression and Brain Stimulation Effects Converge on Medial Prefrontal-Basal Ganglia Circuits | https://www.biorxiv.org/content/10.64898/2026.12.14.773473v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | CHARACTERIZATION OF LATERAL REACTIVE STEPPING IN PEOPLE WITH MULTIPLE SCLEROSIS | https://www.biorxiv.org/content/10.64898/2026.12.13.773566v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-15 | Movement-induced changes in subthalamic stimulation-evoked recurrent neural activity | https://www.biorxiv.org/content/10.64898/2026.12.12.773573v1?rss=1
 - journal | eLife | 2026-12-15 | Inhibiting the interaction between the mitochondrial receptor Tom70 and SARS-CoV-2 Orf9b with small molecules | https://elifesciences.org/articles/111841
 - journal | eLife | 2026-12-15 | Increased layer 5 Martinotti cell excitation reduces pyramidal cell population plasticity and improves learned motor execution | https://elifesciences.org/articles/109286
 - journal | eLife | 2026-12-15 | Reproductive experience promotes permanent body growth independently of growth hormone | https://elifesciences.org/articles/111456

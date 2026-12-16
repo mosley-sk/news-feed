@@ -1,11 +1,16 @@
-# proaudio — 2026-12-16 (Tokyo) — 20 items
+# proaudio — 2026-12-16 (Tokyo) — 34 items
 # kind | source | published | title | link
 
 - news | AV Watch | 2026-12-15 | JAPAEAR初のUSB-C有線イヤフォン「JE-Strong Bass」 | https://av.watch.impress.co.jp/docs/news/2164998.html
+- news | AV Watch | 2026-12-15 | 【小寺信良の週刊 Electric Zooma!】3万円台で買える認定クラウド録画の第1号、ピクセラPoiTele 「XIT-3000WP」 | https://av.watch.impress.co.jp/docs/series/zooma/2165050.html
+- news | AV Watch | 2026-12-16 | SUPRA、RCAケーブル「SWORD ISL」がレギュラー化。ロジウムメッキの新モデルも | https://av.watch.impress.co.jp/docs/news/2165142.html
+- news | AV Watch | 2026-12-16 | アイオーの信頼性がプロ/クリエイターの世界に。安全・安心を運ぶ高速ポータブルSSD 「floworks」[Sponsored] | https://av.watch.impress.co.jp/docs/topic/special/2161076.html
 - news | Attack Magazine | 2026-12-15 | Bassline-Ready House Organ Using Diva | https://www.attackmagazine.com/technique/synth-secrets/bassline-ready-house-organ-using-diva/
 - institute | Audio Engineering Society | 2026-12-15 | Audio Engineering Society names LaFrae Sci recipient of second-annual Trailblazer Award | https://aes.org/news/audio-engineering-society-names-lafrae-sci-recipient-of-second-annual-trailblazer-award/
 - news | FOH | 2026-12-15 | DAD Adds MILAN and Extended DADlink to Thunder | Core, Penta, AX32 Products | https://fohonline.com/blogs/new-gear/dad-adds-milan-and-extended-dadlink-to-thunder-core-penta-ax32-products/
 - news | FOH | 2026-12-15 | K-array Powers HUGEL and Peggy Gou During Miami Art Week | https://fohonline.com/featured/k-array-powers-hugel-and-peggy-gou-during-miami-art-week/
+- news | Mix via Google News | 2026-11-24 | allaire studios - Mixonline | https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KcGhZei12d0hZVC1hZUkycHlKOVFmU1BHY1JqaVRhNFI3TGhoTFlmcDFZbFp0dHh4TlNGSzNIdmd2OERrRFc5dkNGbGlWTkxjUDBUVFlZRno?oc=5
+- news | Mix via Google News | 2026-11-24 | CMA Touring Awards Nominees Announced - Mixonline | https://news.google.com/rss/articles/CBMifEFVX3lxTE4tRC1LejJuRkMxOEp5YWJFVWVvdWdET0t6YnhGZ3plVlZHZzJmMTZsUDF4bTRIZVd4b3hOdU9aX0R5QzE3RFdRckc2Q3VuSEVOMHhlQlUxanhRYTk0N08xNWlGRkdGckEya2pFV01iVF9DUjAyUUJJMHI2cGE?oc=5
 - news | Mix via Google News | 2026-12-08 | Techivation Loudener Plug-In Debuts - Mixonline | https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFFmZjJBd2hBa0s5VkZBNmZ4SjV1ZjFXdFJnbUdIXzRoc2xfb1U0WE9TYzV1SDkzcER2Z3lXVXNCbGg2VUJiYzliYXNvNm9UOUdPbWVVRkV0S2Z4eG14cHRYemdfaUhtc0pGckxCQUJ2UWZjV3NuQzZ2TExOVk1CbTYwQVEtLXpPc2RUMURIZw?oc=5
 - news | Mix via Google News | 2026-12-15 | CRAS Hosts Studio Managers Panel - Mixonline | https://news.google.com/rss/articles/CBMidkFVX3lxTE5faEM5OE10Smg3REtpR21mQXZ1RHE5WEZEekpZLXZZZzRqY2MzazR6aFhfbDVNbG9zaFJ0TGFUVy13SktmTmtKcEMzUWg0NVhnZWVnT19TeXFxQUxsMGlhdGRwaHM2czRPUTEyWUNFTi1FcUNfeVE?oc=5
 - news | Mix via Google News | 2026-12-15 | Meyer Sound Names VP of Engineering - Mixonline | https://news.google.com/rss/articles/CBMiigFBVV95cUxPZ1hSNHdJbE5vbXFjMkZRRjdkaXBreHMwR0NKWE9vYjNialZBMHktNmxUYWtvcnpZV29PNVlPQ3pBZ2tHN2VDY2dHVzhyUnFQRVR3Wmd6ZzdBN1VUeVpLYjRfUjlwdkI0U2M4R0dVc2tiNGtCSHlXM3dBSXlMWFM3anlXVGlScEdwSkE?oc=5
@@ -16,8 +21,17 @@
 - news | Production Expert | 2026-12-15 | Acon Digital Releases Mix & Mastering Suite 2, Equalize 3 And Free Acoustica 8.1 Update | https://www.production-expert.com/production-expert-1/acon-digital-releases-mix-mastering-suite-2-equalize-3-and-free-acoustica-81-update
 - news | Production Expert | 2026-12-15 | How To Get The Right Drum Part Using Toontrack Superior Drummer 3 | https://www.production-expert.com/production-expert-1/how-to-get-the-right-drum-part-using-toontrack-superior-drummer-3
 - news | Sound On Sound | 2026-12-15 | Perfect Corp. announce YouCam Muse AI Music Video Challenge | https://www.soundonsound.com/news/perfect-corp-announce-youcam-muse-ai-music-video-challenge
+- news | Sound On Sound | 2026-12-15 | Arturia launch Mix Vocals | https://www.soundonsound.com/news/arturia-launch-mix-vocals
 - news | Synthtopia | 2026-12-15 | NOYSTOISE NTD V.E Is A Compact Drone Synth With Dual Joysticks And PT2399 Echo | https://www.synthtopia.com/content/2026/12/15/noystoise-ntd-v-e-is-a-compact-drone-synth-with-dual-joysticks-and-pt2399-echo/
 - news | Synthtopia | 2026-12-15 | H 707 Brings Mac Music Production To Roland MC-707 Users | https://www.synthtopia.com/content/2026/12/15/h-707-brings-mac-music-production-to-roland-mc-707-users/
 - news | Synthtopia | 2026-12-15 | Supercritical Redshift 6 Gets New Delta Wave Engine In Firmware 2.0 | https://www.synthtopia.com/content/2026/12/15/supercritical-redshift-6-firmware-update-2-0-delta-wave/
 - news | Synthtopia | 2026-12-15 | Keepsake Cartridge Is A Four-Voice Glitch Drum Synth For Mac | https://www.synthtopia.com/content/2026/12/15/keepsake-cartridge-is-a-four-voice-glitch-drum-synth-for-mac/
 - news | Synthtopia | 2026-12-15 | SONARIQ JW-2 Combines Four Synth Engines With A Real-Time Formant Choir | https://www.synthtopia.com/content/2026/12/15/sonariq-jw-2-combines-four-synth-engines-with-a-real-time-formant-choir/
+- news | Synthtopia | 2026-12-15 | MANUS Turns Your Hands Into a Laser Harp on iPhone, iPad and Mac | https://www.synthtopia.com/content/2026/12/15/manus-turns-your-hands-into-a-laser-harp-on-iphone-ipad-and-mac/
+- news | Synthtopia | 2026-12-16 | DAWless Brings A Clip-Based Performance Environment To The iPad | https://www.synthtopia.com/content/2026/12/15/dawless-brings-a-clip-based-performance-environment-to-the-ipad/
+- news | Synthtopia | 2026-12-16 | Ocean Swift Releases Tyrian Temple and Free Jingle Jazmine Instruments | https://www.synthtopia.com/content/2026/12/15/ocean-swift-releases-tyrian-temple-and-free-jingle-jazmine-instruments/
+- news | Synthtopia | 2026-12-16 | Acustica Audio Releases VISTA, A Free Audio Measurement Laboratory | https://www.synthtopia.com/content/2026/12/15/acustica-audio-releases-vista-a-free-audio-measurement-laboratory/
+- news | Synthtopia | 2026-12-16 | RedSynth Pad Turns Photos Into A Synthesizer For iPhone, iPad And Mac | https://www.synthtopia.com/content/2026/12/15/redsynth-pad-turns-photos-into-a-synthesizer-for-iphone-ipad-and-mac/
+- news | Synthtopia | 2026-12-16 | Hampshire Electronics Cerberus Pairs SSI2130 Analog VCO With Two Digital Engines | https://www.synthtopia.com/content/2026/12/15/hampshire-electronics-cerberus-pairs-ssi2130-analog-vco-with-two-digital-engines/
+- news | Synthtopia | 2026-12-16 | Arturia Releases Mix VOCALS All-In-One Vocal Processor | https://www.synthtopia.com/content/2026/12/15/arturia-releases-mix-vocals-all-in-one-vocal-processor/
+- news | サウンド＆レコーディング・マガジン | 2026-12-16 | 【サンレコ2月号】表紙は『バイオハザード』描き下ろしイラスト！ 足音の反響、探索場所の環境音など、“怖さ”を生み出す音の秘密に迫る大特集 | https://www.snrec.jp/entry/news/srm202702

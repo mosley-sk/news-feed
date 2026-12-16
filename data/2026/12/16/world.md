@@ -1,4 +1,4 @@
-# world — 2026-12-16 (Tokyo) — 128 items
+# world — 2026-12-16 (Tokyo) — 133 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-15 | OPEC says it is working to guarantee stability for oil producers and buyers | https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/15/opec-says-it-is-working-to-guarantee-stability-for-oil-producers-and-buyers?traffic_source=rss
@@ -54,8 +54,10 @@
 - news | Al Jazeera | 2026-12-16 | How is Sudan’s war testing regional alliances? | https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss
 - news | Al Jazeera | 2026-12-16 | Former Spanish interior minister sentenced to 12 years in corruption case | https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case?traffic_source=rss
 - news | Al Jazeera | 2026-12-16 | Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court | https://www.aljazeera.com/news/2026/12/16/fighting-for-home-palestinian-activist-mohsen-mahdawi-returns-to-us-court?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Trump criticises Zelenskyy, talks China AI in final G20 address | https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss
 - news | BBC Asia | 2026-12-15 | Karan Johar on ending 'Koffee', single parenting and AI | https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-15 | Watch: Trying out South Korea's free official AI chatbot | https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss
+- news | BBC Asia | 2026-12-16 | New Zealand lays manslaughter charges over Pike River mine disaster | https://www.bbc.co.uk/news/articles/ckx27depy2p6o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Three people injured after planes clip tails at JFK airport in New York | https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Tesla's self-driving system approved for whole of EU | https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-15 | Israel and EU's top diplomats promise to repair strained relations | https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss
@@ -69,6 +71,7 @@
 - news | BBC World | 2026-12-15 | Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive | https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-16 | They built a $200m migrant bail empire - now they face disturbing allegations of abuse | https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-16 | Ballet helps children in Nairobi's biggest slum leap towards their dreams | https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-16 | G20 exposes rifts between Trump and allies on Russia | https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-15 | Can the US stop Nvidia's AI chips reaching China? | https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-15 | Serbia deals with aftermath of Baric disaster in a power vacuum | https://www.dw.com/en/serbia-deals-with-aftermath-of-baric-disaster-in-a-power-vacuum/a-80230013?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-15 | Will tougher EU trade rules change Southeast Asia? | https://www.dw.com/en/will-tougher-eu-trade-rules-change-southeast-asia/a-80229847?maca=en-rss-en-world-4025-rdf
@@ -123,6 +126,8 @@
 - news | The Guardian World | 2026-12-15 | Mother of Henry Nowak’s killer faces deportation from UK | https://www.theguardian.com/uk-news/2026/dec/15/mother-of-henry-nowaks-killer-faces-deportation-from-uk
 - news | The Guardian World | 2026-12-15 | Australia’s most complained about commercials revealed | https://www.theguardian.com/australia-news/2026/dec/16/australias-most-complained-about-commercials-revealed
 - news | The Guardian World | 2026-12-15 | London tube drivers’ strike called off after last-minute talks | https://www.theguardian.com/uk-news/2026/dec/15/tube-drivers-strike-called-off-last-minute-talks-tfl-london-uk
+- news | The Guardian World | 2026-12-16 | Kunmanara (Betty) Muffler, renowned Indigenous artist, healer and activist, dies aged 82 | https://www.theguardian.com/artanddesign/2026/dec/16/kunmanara-betty-muffler-renowned-indigenous-artist-healer-and-activist-dies-aged-82
+- news | The Guardian World | 2026-12-16 | Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks | https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks
 - official | UN News | 2026-12-15 | Security Council LIVE: ‘Libya must not become an arena for external conflict’ | https://news.un.org/feed/view/en/story/2026/12/1169006
 - official | UN News | 2026-12-15 | AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi | https://news.un.org/feed/view/en/story/2026/12/1169005
 - official | UN News | 2026-12-15 | Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds | https://news.un.org/feed/view/en/story/2026/12/1169007

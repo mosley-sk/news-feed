@@ -1,4 +1,4 @@
-# culture — 2026-12-16 (Tokyo) — 78 items
+# culture — 2026-12-16 (Tokyo) — 97 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-15 | How much 4DX is too much? We watched The Odyssey in 4DX to find out. | https://mashable.com/entertainment/the-odyssey-4dx
@@ -43,6 +43,13 @@
 - news | Mashable | 2026-12-15 | Unique gift ideas for men who say they have everything | https://mashable.com/gifts/unique-gifts-for-men
 - news | Mashable | 2026-12-15 | Best gifts for digital creators | https://mashable.com/tech/gifts-for-creators
 - news | Mashable | 2026-12-15 | Teen girl gift ideas that are actually unique | https://mashable.com/gifts/best-gifts-for-teenage-girls
+- news | Mashable | 2026-12-15 | Review site RTINGS accuses TV companies like Samsung and LG of gaming its tests | https://mashable.com/tech/tv-brands-gaming-quality-tests-based-on-rtings-reviews
+- news | Mashable | 2026-12-15 | Pro Install or DIY home security? Here’s how to pick the ADT setup that actually fits your life | https://mashable.com/ad/life/pro-install-or-diy-home-security-heres-how-to-pick-the-adt-setup-that-actually
+- news | Mashable | 2026-12-15 | The internet has a lot to say about Justin Timberlakes new docuseries | https://mashable.com/life/justin-timberlake-apple-tv-documentary-reactions
+- news | Mashable | 2026-12-15 | Motorola teases iPhone Duo-style foldable to debut at CES 2027 | https://mashable.com/tech/motorola-teases-iphone-duo-style-foldable-ces-2027
+- news | Mashable | 2026-12-15 | MrBeasts company wants to launch a dozen more YouTube channels | https://mashable.com/life/mrbeast-watchtime-studios-tastebuds-youtube
+- news | Mashable | 2026-12-15 | Avengers: Doomsday ruins Endgames legacy | https://mashable.com/entertainment/avengers-doomsday-review-spoiler-free
+- news | Mashable | 2026-12-15 | This 3-in-1 lifetime subscription has a file cleaner, antivirus, and VPN for $40 | https://mashable.com/tech/dec-15-tidy-my-mac-lifetime-subscription
 - news | Polygon | 2026-12-15 | The Game Awards’ Biggest Reveal Makes Its Original Trilogy Under $10 | https://www.polygon.com/ace-attorney-trilogy-next-chapter/
 - news | Polygon | 2026-12-15 | ‘Not Revisiting Nostalgia’: Star Wars: Starfighter Director Officially Sets the Tone for a New Era | https://www.polygon.com/star-wars-starfighter-director-slams-nostalgia/
 - news | Polygon | 2026-12-15 | 10 Incredible Fantasy TV Shows That Are 10/10 Masterpieces | https://www.polygon.com/10-incredible-fantasy-tv-shows-that-are-masterpieces/
@@ -63,6 +70,12 @@
 - news | Polygon | 2026-12-15 | Robert Downey Jr.’s 157-Minute Crime Thriller Deserves a Second Chance | https://www.polygon.com/robert-downey-jr-zodiac-best-crime-thriller/
 - news | Polygon | 2026-12-15 | Baldur’s Gate 3 Star Has a Clear Message for Fans Concerned About the Upcoming HBO Series | https://www.polygon.com/neil-newbon-astarion-baldurs-gate-3-updates/
 - news | Polygon | 2026-12-15 | Where to find the Goddess of Justice in Path of Exile 2 | https://www.polygon.com/path-of-exile-2-poe-2-goddess-of-justice-location-chapel-key-how-to-use/
+- news | Polygon | 2026-12-15 | What Are Doctor Doom’s Powers in Avengers: Doomsday? | https://www.polygon.com/doctor-doom-powers-marvel/
+- news | Polygon | 2026-12-15 | Professor Layton and the New World of Steam Review: A Baffling, Illogical Mess | https://www.polygon.com/professor-layton-and-the-new-world-of-steam-review/
+- news | Polygon | 2026-12-15 | 11 Years Later, Matt Damon’s Sci-Fi Survival Masterpiece Is Free to Watch on Tubi | https://www.polygon.com/the-martian-book-vs-film-matt-damon-andy-weir-free-tubi-december-2026/
+- news | Polygon | 2026-12-15 | One of Lego's Most Elusive Pieces Just Turned Up 29 Years Later | https://www.polygon.com/lego-cargo-spill-octopus-rare-shipping-container-guernsey/
+- news | Polygon | 2026-12-15 | Avengers: Doomsday Review: Doomed to Tear Marvel’s Fanbase Apart | https://www.polygon.com/avengers-doomsday-review/
+- news | Polygon | 2026-12-15 | Avengers: Doomsday Reviews Are Officially In — and They're Not Pretty | https://www.polygon.com/avengers-doomsday-reviews-rotten-tomatoes-score/
 - news | Rolling Stone | 2026-12-15 | ‘The Sopranos’ Gets a 4K Blu-ray Release Just in Time for the Holidays | https://www.rollingstone.com/product-recommendations/lifestyle/the-sopranos-4k-blu-ray-buy-online-1235675905/
 - news | Rolling Stone | 2026-12-15 | Billionaire Amy Griffin Said Psychedelics Brought Back Abuse Memories. What Really Happened? | https://www.rollingstone.com/culture/culture-features/amy-griffin-the-tell-new-york-times-1235673469/
 - news | Rolling Stone | 2026-12-15 | Cover Songs and a New ‘Tangled Up in Blue’: 10 Best Moments From Bob Dylan’s 2026 Tour | https://www.rollingstone.com/music/music-features/bob-dylan-2026-tour-best-moments-1235675670/
@@ -79,3 +92,9 @@
 - news | Rolling Stone | 2026-12-15 | The 30 Best Travel Gifts, According to An Editor Who Traveled More Than 100 Days This Year | https://www.rollingstone.com/product-recommendations/lifestyle/best-gifts-for-travelers-2026-top-travel-products-accessories-1235670637/
 - news | Rolling Stone | 2026-12-15 | Immigration Agent Charged With Murder in Killing of Alex Pretti | https://www.rollingstone.com/politics/politics-news/border-patrol-agent-charged-murder-alex-pretti-killing-1235676592/
 - news | Rolling Stone | 2026-12-15 | Queen Latifah Will Return to Host the 2027 American Music Awards | https://www.rollingstone.com/music/music-news/queen-latifah-host-2027-american-music-awards-1235676615/
+- news | Rolling Stone | 2026-12-15 | Sonesta International Hotels and ‘Rolling Stone’ Bring Musicians on Musicians to San Juan with Álvaro Díaz and Melodie | https://www.rollingstone.com/music/music-news/sonesta-international-hotels-alvaro-diaz-melodie-1235667106/
+- news | Rolling Stone | 2026-12-15 | Justin Timberlake Says Britney Spears’ Abortion Was a Decision They Made Together | https://www.rollingstone.com/music/music-news/justin-timberlake-britney-spears-abortion-1235676394/
+- news | Rolling Stone | 2026-12-15 | Johnny Depp to Discuss Life and Career in Netflix Docuseries: ‘Nothing Was Off Limits’ | https://www.rollingstone.com/tv-movies/tv-movie-news/johnny-depp-docuseries-netflix-1235676706/
+- news | Rolling Stone | 2026-12-15 | ‘Avengers: Doomsday’ Isn’t a Movie. It’s Supersized MCU Fan Service | https://www.rollingstone.com/tv-movies/tv-movie-reviews/avengers-doomsday-review-robert-downey-jr-1235659060/
+- news | Rolling Stone | 2026-12-15 | Mariah Carey Reveals Why She Said Yes to Super Bowl: ‘I Thought It Would Be An Iconic Moment’ | https://www.rollingstone.com/product-recommendations/lifestyle/mariah-carey-uber-courier-commercial-campaign-watch-video-1235676499/
+- news | Rolling Stone | 2026-12-16 | Timothy Busfield Child Sex Abuse Charges Refiled in New Mexico | https://www.rollingstone.com/tv-movies/tv-movie-news/timothy-busfield-child-sex-abuse-charges-refiled-new-mexico-1235676838/

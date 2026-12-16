@@ -1,4 +1,4 @@
-# security — 2026-12-16 (Tokyo) — 28 items
+# security — 2026-12-16 (Tokyo) — 63 items
 # kind | source | published | title | link
 
 - news | BleepingComputer | 2026-12-15 | Microsoft warns of freezes, performance issues on PCs without TPM | https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/
@@ -7,15 +7,50 @@
 - news | BleepingComputer | 2026-12-15 | Trend Micro discloses data breach after NemesIIS attacks | https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/
 - news | BleepingComputer | 2026-12-15 | Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks | https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/
 - news | BleepingComputer | 2026-12-15 | AI-powered attack hijacked DEUTZ SerDia updates to push infostealer | https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/
+- news | BleepingComputer | 2026-12-15 | Hackers breach Redsys payment gateway, 500,000 credit cards exposed | https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/
 - official | CERT/CC | 2026-12-15 | VU#368168: Multiple versions of SmartOS contain an OS command injection vulnerability | https://kb.cert.org/vuls/id/368168
 - official | CERT/CC | 2026-12-15 | VU#690630: Multiple vulnerabilities identified in SmartOS versions that impact ADTRAN and SmartRG routers | https://kb.cert.org/vuls/id/690630
 - official | CERT/CC | 2026-12-15 | VU#171529: MediaTek WiFi AP driver heap buffer overflow in 802.11 fragment reassembly | https://kb.cert.org/vuls/id/171529
+- news | Dark Reading | 2026-12-15 | LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny | https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses
 - news | Dark Reading | 2026-12-15 | Self-Spreading NemesIIS Worm Targeting Vulnerable Servers | https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers
+- news | Dark Reading | 2026-12-15 | 'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365 | https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365
+- news | Dark Reading | 2026-12-15 | Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain | https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain
+- news | Dark Reading | 2026-12-15 | Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem | https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem
+- official | JPCERT/CC | 2026-12-16 | Weekly Report: Sambaに複数の脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261216.html#1
+- official | JPCERT/CC | 2026-12-16 | Weekly Report: MongoDBに複数の脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261216.html#2
+- official | JPCERT/CC | 2026-12-16 | Weekly Report: PaperCut NG/MFに複数の脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261216.html#3
+- official | JPCERT/CC | 2026-12-16 | Weekly Report: Citrix NetScaler ADC、GatewayおよびSVMに複数の脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261216.html#4
+- official | JPCERT/CC | 2026-12-16 | Weekly Report: Apache HTTP Serverに複数の脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261216.html#5
+- official | JPCERT/CC | 2026-12-16 | Weekly Report: Unboundに複数の脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261216.html#6
+- official | JPCERT/CC | 2026-12-16 | Weekly Report: 複数のFortinet製品に脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261216.html#7
+- official | JPCERT/CC | 2026-12-16 | Weekly Report: Cisco Secure Email Gatewayに任意のOSコマンド実行につながる脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261216.html#8
+- official | JPCERT/CC | 2026-12-16 | Weekly Report: 複数のAtlassian製品に脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261216.html#9
+- official | JPCERT/CC | 2026-12-16 | Weekly Report: PowerCMSにOSコマンドインジェクションの脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261216.html#10
+- official | JPCERT/CC | 2026-12-16 | Weekly Report: 複数のMozilla製品に脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261216.html#11
+- official | JPCERT/CC | 2026-12-16 | Weekly Report: 複数のWatchGuard製品に脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261216.html#12
+- official | JPCERT/CC | 2026-12-16 | Weekly Report: Google Chromeに複数の脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261216.html#13
+- official | JPCERT/CC | 2026-12-16 | Weekly Report: 複数のIvanti製品に脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261216.html#14
+- official | JPCERT/CC | 2026-12-16 | Weekly Report: 複数のSAP製品に脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261216.html#15
+- official | JPCERT/CC | 2026-12-16 | Weekly Report: ManageEngine Applications Managerにリモートコマンド実行につながる脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261216.html#16
+- official | JPCERT/CC | 2026-12-16 | Weekly Report: Shibboleth Service Providerにデジタル署名の不適切な検証の脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261216.html#17
+- official | JPCERT/CC | 2026-12-16 | Weekly Report: F5 BIG-IP Access Policy Managerにリモートコード実行につながる脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261216.html#18
+- official | JPCERT/CC | 2026-12-16 | Weekly Report: JPCERT/CCが「AI悪用攻撃インフラの追跡から見えた長期的対処の課題について」を公開 | https://www.jpcert.or.jp/wr/2026/wr261216.html#19
+- official | JPCERT/CC | 2026-12-16 | Weekly Report: JPCERT/CCが「攻撃者によるAIリソースの悪用」を公開 | https://www.jpcert.or.jp/wr/2026/wr261216.html#20
+- official | JPCERT/CC | 2026-12-16 | Weekly Report: .NET Frameworkにリモートコード実行につながる脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261216.html#21
+- official | JPCERT/CC | 2026-12-16 | Weekly Report: 複数のアドビ製品に脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261216.html#22
+- official | JPCERT/CC | 2026-12-16 | Weekly Report: 複数のマイクロソフト製品に脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261216.html#23
+- official | JPCERT/CC | 2026-12-16 | Weekly Report: JPCERT/CCが「2026年に観測した攻撃グループKimsukyによる攻撃活動」を公開 | https://www.jpcert.or.jp/wr/2026/wr261216.html#24
+- official | Japan Vulnerability Notes | 2026-12-16 | MediaTek WiFi APドライバにおけるヒープベースのバッファオーバーフローの脆弱性 | https://jvn.jp/vu/JVNVU90965513/
+- official | Japan Vulnerability Notes | 2026-12-16 | SmartOSにおけるADTRANおよびSmartRGルーターに影響を与える複数の脆弱性 | https://jvn.jp/vu/JVNVU91554235/
+- official | Japan Vulnerability Notes | 2026-12-16 | SmartOSの複数のバージョンにおけるOSコマンドインジェクションの脆弱性 | https://jvn.jp/vu/JVNVU91150771/
+- official | Japan Vulnerability Notes | 2026-12-16 | CISA ICS Advisory / ICS Medical Advisory（2026年12月15日） | https://jvn.jp/vu/JVNVU92950774/
+- official | Japan Vulnerability Notes | 2026-12-16 | Apache Tomcatの脆弱性に関するアップデート（2026年12月15日） | https://jvn.jp/vu/JVNVU92029921/
 - blog | Malwarebytes | 2026-12-15 | EVE Online breach exposes players’ real names | https://www.malwarebytes.com/blog/privacy/2026/12/eve-online-breach-exposes-players-real-names
 - blog | Malwarebytes | 2026-12-15 | Apple fixes flaw that could expose passwords as you type | https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-flaw-that-could-expose-passwords-as-you-type
 - blog | Malwarebytes | 2026-12-15 | Out There: See what a scammer can do with your exposed information | https://www.malwarebytes.com/blog/product/2026/12/out-there-see-what-a-scammer-can-do-with-your-exposed-information
 - blog | Malwarebytes | 2026-12-15 | Why you shouldn’t leave kids alone with AI chatbots | https://www.malwarebytes.com/blog/ai/2026/12/why-you-shouldnt-leave-kids-alone-with-ai-chatbots
 - institute | SANS Internet Storm Center | 2026-12-15 | Apple Patches December 2026, (Tue, Dec 15th) | https://isc.sans.edu/diary/rss/33626
+- institute | SANS Internet Storm Center | 2026-12-16 | Who Can Pull the Plug on December 24?, (Wed, Dec 16th) | https://isc.sans.edu/diary/rss/33628
 - news | SecurityWeek | 2026-12-15 | Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested | https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/
 - news | SecurityWeek | 2026-12-15 | US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days | https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/
 - news | SecurityWeek | 2026-12-15 | Webinar Today: Testing and Verifying AI Agents | https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/

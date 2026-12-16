@@ -1,4 +1,4 @@
-# media — 2026-12-16 (Tokyo) — 103 items
+# media — 2026-12-16 (Tokyo) — 141 items
 # kind | source | published | title | link
 
 - news | Adweek | 2026-12-15 | ISpot Launches AI Tool to Place TV Ads Based on Creative Tests | https://www.adweek.com/convergent-tv/ispot-launches-ai-tool-to-place-tv-ads-based-on-creative-tests/
@@ -11,6 +11,7 @@
 - news | Adweek | 2026-12-15 | Unilever Puts $5.6 Billion Global Media Account Up For Review | https://www.adweek.com/agencies/unilever-puts-56-billion-global-media-account-up-for-review/
 - news | Adweek | 2026-12-15 | How Whatnot, TikTok Shop, and QVC Are Turning Livestreams Into Sales | https://www.adweek.com/commerce/how-whatnot-tiktok-shop-and-qvc-are-turning-livestreams-into-sales/
 - news | Adweek | 2026-12-15 | Dollar General Brings Ads to Screens Near Its Stores | https://www.adweek.com/commerce/dollar-general-brings-ads-to-screens-near-its-stores/
+- news | Adweek | 2026-12-15 | Thursday, Dec. 10 Daily Cable News Ratings: Highest Viewership Outside of Primetime | https://www.adweek.com/tvnewser/thursday-dec-10-2026-daily-cable-news-ratings/
 - news | Billboard | 2026-12-15 | Frankie Valli Moved to ICU After Recent Hospitalization: ‘His Medical Needs Require Intensive Care’ | https://www.billboard.com/music/music-news/frankie-valli-moved-to-icu-1236406781/
 - news | Billboard | 2026-12-15 | JC Chasez Pops Out For Surprise Performance of *NSYNC Holiday Classic on ‘The Voice’ Season 30 Finale: Watch | https://www.billboard.com/music/pop/jc-chasez-surprise-performance-nsync-voice-season-30-finale-1236406788/
 - news | Billboard | 2026-12-15 | Faouzia Explains How ‘Unethical’ Hit the Billboard Hot 100 | Up & Coming | https://www.billboard.com/video/faouzia-explains-how-unethical-hit-the-billboard-hot-100/
@@ -29,6 +30,15 @@
 - news | Billboard | 2026-12-15 | 10 Best Country Albums of 2026: Staff Picks | https://www.billboard.com/lists/best-country-albums-2026/
 - news | Billboard | 2026-12-15 | 2027 Oscar Shortlists Revealed for Best Original Song & Score: Full Lists | https://www.billboard.com/lists/2027-oscar-shortlist-best-original-song-score/
 - news | Billboard | 2026-12-15 | Gotye Doechii Lawsuit, Olivia Dean Settlement, Johnny Gill Ruling & More Top Music Law News | https://www.billboard.com/pro/legal-beat-doechii-gotye-olivia-dean-johnny-gill/
+- news | Billboard | 2026-12-15 | Taylor Swift Sued Again by Vegas Performer in ‘Life of a Showgirl’ Trademark Dispute | https://www.billboard.com/pro/taylor-swift-life-of-a-showgirl-trademark-feud-new-lawsuit/
+- news | Billboard | 2026-12-15 | Justin Timberlake Documentary Reignites Three of the Biggest Pop Culture Debates of the Early 2000s for the Social Media Era | https://www.billboard.com/media/podcasts/justin-timberlake-docuseries-reaction-pop-shop-podcast-1236406710/
+- news | Billboard | 2026-12-15 | Signed: Ellie Goulding Jumps to New Label After 17 Years; Lindsey Buckingham Is Secretly Canadian | https://www.billboard.com/lists/ellie-goulding-new-record-label-music-artist-signings/
+- news | Billboard | 2026-12-15 | Here’s How to Get a Free Device, Thanks to Metro by T-Mobile | https://www.billboard.com/culture/product-recommendations/metro-by-t-mobile-free-device-deals-online-1236400128/
+- news | Billboard | 2026-12-16 | ‘The Voice’ Winner Joe Henley & Coach Riley Green Share Their Future Plans — Plus Why Green Had to Give Him a ‘Kick in the Butt’ | https://www.billboard.com/music/country/voice-winner-joe-henley-interview-coach-riley-green-1236407651/
+- news | Billboard | 2026-12-16 | These Bestselling Meta Glasses (Plus ‘Oprah’s Favorite’) Are Up to 25% Off & Ship Before Christmas: Shop Online | https://www.billboard.com/culture/product-recommendations/meta-glasses-discounts-last-minute-christmas-gifts-shop-1236406975/
+- news | Billboard | 2026-12-16 | Nathan Leftenant, Founding Member of Cameo, Dies at 73 | https://www.billboard.com/music/music-news/nathan-leftenant-dead-cameo-1236407624/
+- news | Billboard | 2026-12-16 | Fuerza Regida ‘Pisteando Con la Regida, Vol. 4’ Debuts at No. 1 on Top Regional Mexican Albums | https://www.billboard.com/music/chart-beat/fuerza-regida-pisteando-vol-4-top-regional-mexican-albums-1236407681/
+- news | Billboard | 2026-12-16 | OFFICIAL HIGE DANDISM Talk Creative Process of Pokémon 30th Collab ‘Evergreen,’ Depicting Growth and ‘Updating the Present’ | https://www.billboard.com/music/music-news/official-hige-dandism-interview-pokemon-30th-evergreen-1236407710/
 - news | Deadline | 2026-12-15 | Autentic’s Rescue Of Gedeon Continues With 440Hz Music Catalog Deal | https://deadline.com/2026/12/autentic-gedeon-440hz-music-catalog-deal-1237250504/
 - news | Deadline | 2026-12-15 | Turkish Horror Franchise ‘Dabbe’ Returns After 12 Year Hiatus With Seventh Installment ‘Dabbe 7: El-Nazar’ | https://deadline.com/2026/12/dabbe-7-el-nazar-release-1237250515/
 - news | Deadline | 2026-12-15 | BBC Chair Says “We Should Talk To Public More About How We Spend Our Money” As Funding Debate Rages | https://deadline.com/2026/12/bbc-chair-on-licence-fee-netflix-tax-levy-future-funding-1237249524/
@@ -53,7 +63,20 @@
 - news | Deadline | 2026-12-15 | ‘You Can See Everything’ Scores Spot On Oscar Documentary Shortlist, But Some Big Names Are Snubbed | https://deadline.com/2026/12/oscar-documentary-shortlists-2027-1237251067/
 - news | Deadline | 2026-12-15 | Oscars International Shortlist: Spain’s ‘La Bola Negra’ Is Still The One To Beat | https://deadline.com/2026/12/oscars-international-shortlist-la-bola-negra-all-of-a-sudden-1237251079/
 - news | Deadline | 2026-12-15 | Shawn Hatosy Joins Elisabeth Moss In ‘The Break-In’ Peacock Drama Series | https://deadline.com/2026/12/shawn-hatosy-cast-elisabeth-moss-the-break-peacock-1237251066/
+- news | Deadline | 2026-12-15 | ‘The Liberation’ Star Carrie Coon Examines Trauma, The Appeal Of Communal Living & Why The Industry’s Support For Women Is Backsliding | https://deadline.com/2026/12/carrie-coon-the-liberation-interview-1237233632/
+- news | Deadline | 2026-12-15 | Veteran Studio Execs Sam Brown And Dustin Thomason Launch New Banner Curiosity Media; Sign First Look Film Deal With Lionsgate | https://deadline.com/2026/12/sam-brown-dustin-thomason-curiosity-media-lionsgate-1237250817/
+- news | Deadline | 2026-12-15 | Dolly Parton Musical Sells Out First Week Of Previews To Tune Of $1.5M – Broadway Box Office | https://deadline.com/2026/12/broadway-box-office-dolly-parton-galileo-1237250667/
+- news | Deadline | 2026-12-15 | John Wayne Airport Naming Battle Headed To Ballot Box As O.C. Pols Reaffirm Dropping The Duke’s Moniker | https://deadline.com/2026/12/john-wayne-airport-renaming-vote-1237251244/
+- news | Deadline | 2026-12-15 | ‘Avengers: Doomsday’ Review: Robert Downey Jr’s New Masked Villain Steals Marvel’s All-Star Fan Service Epic | https://deadline.com/2026/12/avengers-doomsday-review-marvel-movie-1237251071/
+- news | Deadline | 2026-12-15 | Oscars Crafts Shortlists: ‘Digger’ Comeback, ‘Wildwood’ Marks Animated History & ‘Spider-Man: Brand New Day’ Swings Into The Race | https://deadline.com/2026/12/oscars-crafts-shortlist-2026-1237251153/
+- news | Deadline | 2026-12-15 | ‘Possible Love’: Read The Screenplay For Lee Chang-dong’s Drama That Turns The Camera On Class, Privilege And Human Desire | https://deadline.com/2026/12/possible-love-script-read-the-screenplay-lee-chang-dong-1237250128/
+- news | Deadline | 2026-12-15 | Sony’s Fred Astaire Biopic Starring Tom Holland Pushes Production Start | https://deadline.com/2026/12/fred-astaire-biopic-tom-holland-sony-production-delay-1237251403/
+- news | Deadline | 2026-12-16 | Doc Talk Podcast Live At IDA Documentary Awards With Winners Amy Goodman, Poh Si Teng & More | https://deadline.com/2026/12/doc-talk-podcast-live-ida-documentary-awards-1237251363/
+- news | Deadline | 2026-12-16 | ‘Doomsday’ & ‘Dune 3’ $612M+ WW Presales Point To $1.1B Combined Opening Weekend – Box Office Preview | https://deadline.com/2026/12/doomsday-dune-3-box-office-opening-projection-1237251166/
+- news | Deadline | 2026-12-16 | Timothy Busfield Faces Child Sex Abuse Charges Again After Albuquerque DA Refiles Dismissed Claims; Actor “Disappointed” | https://deadline.com/2026/12/timothy-busfield-charged-child-sex-abuse-1237251427/
+- news | Deadline | 2026-12-16 | In An Event Of A Disaster Your Acting Governor Of California Could Be A NFL Agent, Team EVP & Gavin Newsom Podcast Co-Host | https://deadline.com/2026/12/california-acting-governor-possiblity-1237251534/
 - news | Digiday | 2026-12-15 | Cisco, Canva and Copyleaks are among this year’s Digiday AI Awards winners | https://digiday.com/announcement/awards/cisco-canva-and-copyleaks-are-among-this-years-digiday-ai-awards-winners/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-15 | How health and wellness brands get ahead with TV during Q5 | https://digiday.com/sponsored/how-health-and-wellness-brands-get-ahead-with-tv-during-q5/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
 - news | Music Ally | 2026-12-15 | Patreon passes $13bn of payouts as CEO says it is ‘here to stay’ | https://musically.com/2026/12/15/patreon-passes-13bn-of-payouts-as-ceo-says-it-is-here-to-stay/
 - news | Music Ally | 2026-12-15 | The New York Times takes Popcast from podcast to concert series | https://musically.com/2026/12/15/the-new-york-times-takes-popcast-from-podcast-to-concert-series/
 - news | Music Ally | 2026-12-15 | Babymetal set for Fortnite concert with an exclusive remix | https://musically.com/2026/12/15/babymetal-set-for-fortnite-concert-with-an-exclusive-remix/
@@ -83,6 +106,7 @@
 - news | Podnews | 2026-12-15 | Podcast Review select the 10 Best Podcasts of 2026 | https://podnews.net/update/podcast-review-10-best-of-2026
 - news | The Ankler | 2026-12-15 | ☀️ HULU’s December Buying Spree; LIONGATE Gets Navarrette Pic | https://theankler.com/hulu-december-buying-spree/
 - news | The Ankler | 2026-12-15 | Rich People Want to Fund Hollywood’s New Free Agents | https://theankler.com/rich-people-want-to-fund-hollywoods-new-free-agents/
+- news | The Ankler | 2026-12-15 | 🎧 Robert Pattinson Helped Skyler Gisondo Unlearn Everything | https://theankler.com/robert-pattinson-helped-skyler-gisondo-unlearn-everything/
 - news | TheWrap | 2026-12-15 | Skydance Pushes Past Legacy Media Brands, YouTube Post-Merger in Nielsen Media Distributor Gauge | https://www.thewrap.com/media-platforms/tv/skydance-pushes-past-legacy-media-brands-nielsen-media-distributor-gauge/
 - news | TheWrap | 2026-12-15 | New York Times Strikes AI Content Licensing Deal With Google | https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/
 - news | TheWrap | 2026-12-15 | HBO’s ‘Harry Potter’ Bet: Can a $200 Million Series Overcome the J.K. Rowling Backlash? | Analysis | https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-series-success-odds-jk-rowling-transphobic-rhetoric-analysis/
@@ -103,4 +127,18 @@
 - news | TheWrap | 2026-12-15 | Johnny Depp Docuseries Lands at Netflix as Director Promises ‘Nothing’ Is ‘Off Limits’ | https://www.thewrap.com/creative-content/tv-shows/johnny-depp-netflix-docuseries/
 - news | TheWrap | 2026-12-15 | Rachel Maddow Celebrates ‘Lame Duck’ Trump ‘Dragging Down’ Billionaire Allies: ‘Things Are Not Going Great’ | https://www.thewrap.com/media-platforms/journalism/rachel-maddow-celebrates-lame-duck-trump-billionaires-ms-now/
 - news | TheWrap | 2026-12-15 | Haley Stevens Is Open to Joining Trump Administration: ‘Haven’t Said No’ | https://www.thewrap.com/culture-lifestyle/culture/haley-stevens-open-to-joining-trump-administration-michigan/
+- news | TheWrap | 2026-12-15 | California Congressman Demands Trump ‘Stop Sleeping’ at G20 Summit: ‘It Is Weak’ | https://www.thewrap.com/media-platforms/politics/trump-sleeping-during-g20-summit-congressman-ted-lieu-stop/
+- news | TheWrap | 2026-12-15 | Mitch McConnell’s Rambling Senate Floor Speech Heightens Term-Limit Chatter: ‘Time to Move On’ | https://www.thewrap.com/media-platforms/politics/mitch-mcconnell-senate-floor-speech-social-media-reactions/
+- news | TheWrap | 2026-12-15 | The 8 Best MCU Post-Credits Scenes, Ranked | https://www.thewrap.com/creative-content/movies/best-mcu-post-credit-scenes-ranked/
+- news | TheWrap | 2026-12-15 | Tim Baltz, Tom Segura and Luke Wilson to Star in Comedy Series ‘Layover’ From Fox Creator Studios | https://www.thewrap.com/creative-content/tv-shows/tim-baltz-tom-segura-luke-wilson-fox-comedy-series-layover/
+- news | TheWrap | 2026-12-15 | ‘Avengers: Doomsday’ Review: Marvel’s Multiverse Saga Ends With Marvel’s Apology for the Multiverse Saga | https://www.thewrap.com/creative-content/movies/avengers-doomsday-review-robert-downey-jr/
+- news | TheWrap | 2026-12-15 | Oscar Shortlists Bring Good News for ‘The Odyssey,’ ‘Digger’ and Diane Warren | https://www.thewrap.com/industry-news/awards/oscar-shortlists-good-news-the-odyssey-digger-diane-warren/
+- news | TheWrap | 2026-12-15 | Lily Collins Reveals Audrey Hepburn Project Has Been in the Works for Nearly a Decade | https://www.thewrap.com/creative-content/movies/lily-collins-audrey-hepburn-movie-golightly-drew-barrymore-show/
+- news | TheWrap | 2026-12-15 | Emily Blunt Pushes Back on Christopher Nolan’s Claim She Told Him to ‘Shut Up’ Over ‘Unhelpful’ Direction: ‘I Would Never’ | https://www.thewrap.com/culture-lifestyle/culture/emily-blunt-denies-telling-christopher-nolan-shut-up/
+- news | TheWrap | 2026-12-16 | Timothy Busfield Faces Refiled Child Sex Abuse Charges After Case Dismissal | https://www.thewrap.com/industry-news/public-policy-legal/timothy-busfield-faces-refiled-child-sex-abuse-charges-after-case-dismissal/
+- news | TheWrap | 2026-12-16 | Tom Holland’s Fred Astaire Movie Pushes Production to Fall 2027 | https://www.thewrap.com/creative-content/movies/tom-holland-fred-astaire-movie-delays-production-to-fall-2027/
+- news | Tubefilter | 2026-12-15 | Will you be my valentine? Snapchat says February 14 was its busiest day of 2026 (and 2025) | https://www.tubefilter.com/2026/12/15/snapchat-2026-snap-recap-valentines-day-spotlight/
+- news | Tubefilter | 2026-12-15 | Google is reshaping AI referrals by citing (a lot) of smaller creators | https://www.tubefilter.com/2026/12/15/google-ai-mode-chatbot-referrals-profound-study/
+- news | Tubefilter | 2026-12-16 | 2026 was the year of adult Roblox players, branded dress-up, and pop culture highlights | https://www.tubefilter.com/2026/12/15/2026-roblox-recap-adult-players/
+- news | Tubefilter | 2026-12-16 | YouTube adds video channel banners to help creators put their “best moments” front and center | https://www.tubefilter.com/2026/12/15/youtube-dynamic-video-channel-banners/
 - official | YouTube Blog | 2026-12-15 | The best of YouTube on TVs in 2026 | https://blog.youtube/news-and-events/best-youtube-on-tv-2026/

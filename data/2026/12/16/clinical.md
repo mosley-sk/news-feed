@@ -1,4 +1,4 @@
-# clinical — 2026-12-16 (Tokyo) — 40 items
+# clinical — 2026-12-16 (Tokyo) — 41 items
 # kind | source | published | title | link
 
 - journal | JAMA | 2026-12-15 | JAMA | https://jamanetwork.com/journals/jama/fullarticle/2857934
@@ -40,4 +40,5 @@
 - journal | JAMA | 2026-12-15 | Isoflurane-Based Inhaled Sedation in Mechanically Ventilated Adults With Acute Hypoxemic Respiratory Failure Research Summary | https://jamanetwork.com/journals/jama/fullarticle/2855461
 - journal | JAMA | 2026-12-15 | Autopsy in the US | https://jamanetwork.com/journals/jama/fullarticle/2855367
 - journal | JAMA | 2026-12-15 | Patient Information: Autopsy | https://jamanetwork.com/journals/jama/fullarticle/2855361
+- news | Retraction Watch | 2026-12-15 | Journal editors launch ‘soft strike,’ citing lack of editorial independence from Springer Nature | https://retractionwatch.com/2026/12/15/journal-international-relations-development-editors-soft-strike-editorial-independence-springer-nature/
 - blog | Science-Based Medicine | 2026-12-15 | Maillard Reaction for SBM | https://sciencebasedmedicine.org/maillard-reaction-for-sbm/?utm_source=rss&utm_medium=rss&utm_campaign=maillard-reaction-for-sbm

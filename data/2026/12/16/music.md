@@ -1,4 +1,4 @@
-# music — 2026-12-16 (Tokyo) — 83 items
+# music — 2026-12-16 (Tokyo) — 84 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-15 | The 11 most unusual FREE VST plugins of 2026 | https://bedroomproducersblog.com/2026/12/15/unusual-free-plugins-2026/
@@ -84,3 +84,4 @@
 - news | Synth Anatomy | 2026-12-15 | u-he Tyrell Pro is now in public beta: the popular free synth plugin Tyrell N6 gets a big brother | https://synthanatomy.com/2026/12/u-he-tyrell-pro-the-popular-free-synth-plugin-tyrell-n6-gets-a-big-brother.html
 - news | Synth Anatomy | 2026-12-15 | Soundforce SFC-5 V3: a MIDI controller for Prophet-5 plugins | https://synthanatomy.com/2026/12/soundforce-sfc-5-v3-a-midi-controller-for-prophet-5-plugins.html
 - news | Synth Anatomy | 2026-12-15 | mwedmark fm1-d50: a Roland D-50 firmware for the M-VAVE FM-1 | https://synthanatomy.com/2026/12/mwedmark-fm1-d50-a-roland-d-50-firmware-for-the-m-vave-fm-1.html
+- news | Synth Anatomy | 2026-12-16 | Rubén Terron Rodriguez’s new iOS app blends Handpan playing with a Synthesizer | https://synthanatomy.com/2026/12/ruben-terron-rodriguez-s-new-ios-app-blends-handpan-playing-with-a-synthesizer.html

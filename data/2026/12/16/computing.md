@@ -1,7 +1,15 @@
-# computing — 2026-12-16 (Tokyo) — 48 items
+# computing — 2026-12-16 (Tokyo) — 75 items
 # kind | source | published | title | link
 
 - news | INTERNET Watch | 2026-12-15 | トレンドマイクロ、「.NET Framework」の脆弱性「NemesIIS」を悪用した攻撃でパートナーポータルの情報一部漏えいを発表 | https://internet.watch.impress.co.jp/docs/news/2165089.html
+- news | INTERNET Watch | 2026-12-15 | 「AIが使うための地図」を各社が作っている。「人間が見る地図」と何が違う？【地図と位置情報】 | https://internet.watch.impress.co.jp/docs/column/chizu3/2165074.html
+- news | INTERNET Watch | 2026-12-15 | ランサムウェアグループ「AKIRA」インフラ運営者の身柄を国際共同捜査により拘束、警察庁が発表 | https://internet.watch.impress.co.jp/docs/news/2164978.html
+- news | INTERNET Watch | 2026-12-15 | システム障害で一時的に「アナログ回帰」、影響を受けた企業の4割超が電話、3割近くがFAXで対応～帝国データバンク調査 | https://internet.watch.impress.co.jp/docs/news/2165056.html
+- news | INTERNET Watch | 2026-12-15 | 世界のデジタル市場は2030年に12.1兆ドル。JEITAが5年先まで見通した「デジタル経済調査レポート」発表 | https://internet.watch.impress.co.jp/docs/news/2164928.html
+- news | INTERNET Watch | 2026-12-15 | トレンドマイクロ、中小規模事業者向け「TrendLife Business」提供開始、端末保護や詐欺対策を一元管理 | https://internet.watch.impress.co.jp/docs/news/2165049.html
+- news | INTERNET Watch | 2026-12-15 | 横浜で2027年4月開催の都市型音楽フェス「CENTRAL 2027」、NURO 光・So-net会員に世界最速の抽選受付 ソニーネットワークコミュニケーションズが協賛 | https://internet.watch.impress.co.jp/docs/news/2165002.html
+- news | INTERNET Watch | 2026-12-16 | エレコム製のWi-Fi 7ルーターがAmazonでセール！ 最安8980円から 10Gbps対応トライバンドモデル「WRC-W703-B」は3万420円 | https://internet.watch.impress.co.jp/docs/shopping/2165137.html
+- news | INTERNET Watch | 2026-12-16 | 国家サイバー統括室、OpenAIとサイバー防御能力のため協力、MoCに署名 | https://internet.watch.impress.co.jp/docs/news/2165164.html
 - news | MacRumors | 2026-12-15 | Apple Begins Shipping Mac Minis Assembled in Texas | https://www.macrumors.com/2026/12/15/apple-begins-shipping-mac-minis-assembled-in-texas/
 - news | MacRumors | 2026-12-15 | Apple TV and Apple Arcade Now Bundled With iCloud+ in More Countries | https://www.macrumors.com/2026/12/15/apple-tv-arcade-bundled-with-icloud-more-countries/
 - news | MacRumors | 2026-12-15 | Hackintosh Returns? macOS 27 Can Seemingly Run on a Lenovo Laptop | https://www.macrumors.com/2026/12/15/hackintosh-returns/
@@ -19,11 +27,21 @@
 - news | MacRumors | 2026-12-15 | iOS 27.4 Beta Adds Image Search to Safari | https://www.macrumors.com/2026/12/15/ios-27-4-safari-image-search/
 - news | MacRumors | 2026-12-15 | Apple Music and App Store May Get Conversational AI Search | https://www.macrumors.com/2026/12/15/apple-music-app-store-conversational-ai-search/
 - news | MacRumors | 2026-12-15 | Apple Watch 'Ring in the New Year' Challenge Starts January 1 | https://www.macrumors.com/2026/12/15/apple-watch-new-year-2027-challenge/
+- news | MacRumors | 2026-12-15 | Apple Shares Holiday Shipping Deadlines | https://www.macrumors.com/2026/12/15/apple-shares-holiday-shipping-deadlines/
+- news | MacRumors | 2026-12-15 | Frustrated Researcher Shares iOS Exploit Apple Hasn't Fixed | https://www.macrumors.com/2026/12/15/ios-zero-day-exploit-shared/
+- news | MacRumors | 2026-12-15 | New Firmware Available for Magic Keyboard, Mouse, and Trackpad | https://www.macrumors.com/2026/12/15/magic-accessories-new-firmware/
+- news | MacRumors | 2026-12-16 | Gemini's Mac Computer Use Feature is Now Free | https://www.macrumors.com/2026/12/15/gemini-mac-computer-use-free/
+- news | MacRumors | 2026-12-16 | Everything New in iOS 27.4 Beta 1 | https://www.macrumors.com/guide/ios-27-4-beta-features/
 - news | PC Watch | 2026-12-15 | 【本日みつけたお買い得品】5万2千円引きで9万円切り！Dellの15.6型ノートPCがAmazonで安い | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165112.html
 - news | PC Watch | 2026-12-15 | 【本日みつけたお買い得品】1万6千円台で240Hz！アイオーデータの24.5型モニターが1,800円引き | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165114.html
 - news | PC Watch | 2026-12-15 | 【本日みつけたお買い得品】山でも改札でも使えるGarminの頑丈スマートウォッチが1万888円引き！ | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165106.html
 - news | PC Watch | 2026-12-15 | 【本日みつけたお買い得品】バッファローのスティック型SSDが1,280円引き。Amazonセール | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165113.html
 - news | PC Watch | 2026-12-15 | 【本日みつけたお買い得品】3,696円引き！左手デバイス「TourBox NEO」がAmazonでセール | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165105.html
+- news | PC Watch | 2026-12-15 | 攻撃AIをゲームで足止め/検知。AWS環境での実験結果が公開 | https://pc.watch.impress.co.jp/docs/news/2165000.html
+- news | PC Watch | 2026-12-15 | 【PC短評】電池14時間、価格は20万円切り。約1.2kgのASUS ExpertBook A7 | https://pc.watch.impress.co.jp/docs/column/short-review/2165109.html
+- news | PC Watch | 2026-12-15 | HTMLから動画を生成、AIエージェント向け動画編集ツール「HyperFrames」 | https://pc.watch.impress.co.jp/docs/news/2165121.html
+- news | PC Watch | 2026-12-15 | 【eスポーツチーム代表者に聞く】経営難のゲームセンターは「宣伝費」、闘劇の松田氏が30年大会を続ける理由 | https://pc.watch.impress.co.jp/docs/column/esports_team/2160618.html
+- news | PC Watch | 2026-12-16 | ついに「Muse」がWindows上陸。PCの操作まで任せられる | https://pc.watch.impress.co.jp/docs/news/2165136.html
 - blog | The Eclectic Light Company | 2026-12-15 | Portraits of trees: Vincent van Gogh | https://eclecticlight.co/2026/12/15/portraits-of-trees-vincent-van-gogh/
 - news | Tom's Hardware | 2026-12-15 | 14-year-old OCZ Vertex 3 SSD still reports 100% health after 33.3TB of data written | https://www.tomshardware.com/pc-components/ssds/14-year-old-ocz-vertex-3-ssd-still-reports-100-percent-health-after-33-3tb-of-data-written-25nm-mlc-flash-has-used-less-than-5-percent-of-its-rated-endurance
 - news | Tom's Hardware | 2026-12-15 | Indiana school district closes for two days after cyberattack knocks out heating and Wi-Fi | https://www.tomshardware.com/tech-industry/cyber-security/indiana-school-district-closes-for-two-days-after-cyberattack-knocks-out-heating-and-wi-fi-and-another-school-followed-shortly-after
@@ -44,8 +62,17 @@
 - news | Tom's Hardware | 2026-12-15 | Baseus Spacemate RD1 Plus 14-port USB-C dock review: Sleek design with dual HDMI ports, GbE, and a 1.5-inch status screen | https://www.tomshardware.com/peripherals/docking-stations-hubs/baseus-spacemate-rd1-plus-14-port-usb-c-dock-review
 - news | Tom's Hardware | 2026-12-15 | AI agents at Anthropic now outnumber employees 8 to 1 | https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages
 - news | Tom's Hardware | 2026-12-15 | Superheat touts prototype AI server that creates home hot water by generating inference tokens with two RTX 4090s | https://www.tomshardware.com/tech-industry/artificial-intelligence/superheat-touts-prototype-ai-server-that-creates-home-hot-water-by-generating-inference-tokens-with-two-rtx-4090s-subscribers-pay-usd799-monthly-fee-offset-by-selling-tokens-through-companys-software-platform
+- news | Tom's Hardware | 2026-12-15 | The state of CXL in 2026: What’s in production, and what isn’t | https://www.tomshardware.com/pc-components/dram/the-cxl-state-of-play-in-2026-ddr4-returns-to-servers-no-certified-switches-yet-and-memory-pooling-limited-to-one-confirmed-deployment
 - news | gHacks | 2026-12-15 | Google Launches the Free Gemini Agent That Runs Errands in Gmail, Calendar and the Web | https://www.ghacks.net/2026/12/15/google-launches-the-free-gemini-agent-that-runs-errands-in-gmail-calendar-and-the-web/
 - news | gHacks | 2026-12-15 | Windows 11 PCs Without TPM 2.0 Can Freeze After November Updates, Microsoft Confirms | https://www.ghacks.net/2026/12/15/windows-11-pcs-without-tpm-2-0-can-freeze-after-november-updates-microsoft-confirms/
 - news | gHacks | 2026-12-15 | Fujifilm Warns Modified Camera Firmware Can Brick Cameras and Void the Warranty | https://www.ghacks.net/2026/12/15/fujifilm-warns-modified-camera-firmware-can-brick-cameras-and-void-the-warranty/
 - news | gHacks | 2026-12-15 | World of Warcraft Drops Its Eight-Week Patch Schedule as Eclipse Slips to February 16 | https://www.ghacks.net/2026/12/15/world-of-warcraft-drops-its-eight-week-patch-schedule-as-eclipse-slips-to-february-16/
 - news | 窓の杜 | 2026-12-15 | Microsoft、Windowsの新しい壁紙を無料公開 ～おなじみ「Bloom」から3つのシリーズ／XPの草原壁紙を撮影した故Charles O'Rear氏への感謝を込めたシリーズも | https://forest.watch.impress.co.jp/docs/news/2164394.html
+- news | 窓の杜 | 2026-12-15 | Google、「SynthID Detector」を強化 ～「C2PA」の「コンテンツ認証情報」に対応／いつ、どのシステムで生成・加工されたかもわかる | https://forest.watch.impress.co.jp/docs/news/2164913.html
+- news | 窓の杜 | 2026-12-15 | Metaのパーソナルエージェント「Muse」にWindowsアプリ、無償でダウンロード可能／PC操作やファイルへのアクセス、音声入力にも対応 | https://forest.watch.impress.co.jp/docs/news/2165145.html
+- news | 窓の杜 | 2026-12-15 | 【アップデート情報】窓の杜収録ソフト 12月16日 ～「Excel電子印鑑」「Adobe Express Photos」「Python」など | https://forest.watch.impress.co.jp/docs/update/library/2165103.html
+- news | 窓の杜 | 2026-12-15 | Google、音楽生成AIモデル「Lyria 4」を発表 ～言葉で編曲できる“音楽生成の「Nano Banana」”／日本語を含む歌詞翻訳などにも対応。「Google Flow Music」などで提供開始 | https://forest.watch.impress.co.jp/docs/news/2165122.html
+- news | 窓の杜 | 2026-12-16 | Oracleの仮想化ソフト「VirtualBox」の先行きに暗雲、開発チーム解雇の噂が浮上するもv7.2.24はなんとかリリース／11月の「CSPU」は修正版なし、12月にようやく新版【やじうまの杜】 | https://forest.watch.impress.co.jp/docs/serial/yajiuma/2165118.html
+- news | 窓の杜 | 2026-12-16 | ロジテックのポータブルSSDが安い！Amazonで最大24％OFF【本日みつけたお買い得情報】 | https://forest.watch.impress.co.jp/docs/serial/goodbuy/2165161.html
+- news | 窓の杜 | 2026-12-16 | Windows 11のデータ消去（サニタイズ）機能が強化、PCを廃棄・譲渡する前の安全なデータ消去に／「クラウド リビルド」へ統合、さらにコマンドラインツール「DataSanitization.exe」も提供 | https://forest.watch.impress.co.jp/docs/news/2165123.html
+- news | 窓の杜 | 2026-12-16 | 【本日限定】『蟲師』『僕ヤバ』『岳』『アオイホノオ』など50％還元！Amazon「マンガ年末7DAYS祭」／『ずっと青春ぽいですよ』『ゆるキャン△』など3,000冊以上が実質半額【Book Watch/セール情報】 | https://forest.watch.impress.co.jp/docs/bookwatch/sale/2165167.html

@@ -1,4 +1,4 @@
-# development — 2026-12-16 (Tokyo) — 30 items
+# development — 2026-12-16 (Tokyo) — 37 items
 # kind | source | published | title | link
 
 - blog | GitHub Blog | 2026-12-15 | How GitHub Copilot Fusion can save energy on coding agent tasks | https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/
@@ -10,6 +10,10 @@
 - official | GitHub Changelog | 2026-12-15 | Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount | https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/
 - official | GitHub Changelog | 2026-12-15 | GitHub Noodles is in technical preview | https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/
 - official | GitHub Changelog | 2026-12-15 | New ways to build and test with Copilot in the cloud | https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/
+- official | GitHub Changelog | 2026-12-15 | GitHub Enterprise Server 3.23 is now generally available | https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/
+- official | GitHub Changelog | 2026-12-15 | GitHub Enterprise Cloud with data residency in India and Brazil is generally available | https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/
+- official | GitHub Changelog | 2026-12-15 | Kimi K3.1 Pro is now available in GitHub Copilot | https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/
+- official | GitHub Changelog | 2026-12-15 | GitHub Copilot models deprecated on December 14, 2026 | https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/
 - news | InfoQ | 2026-12-15 | AWS Previews Aurora PostgreSQL Integration with S3 Tables | https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
 - blog | JetBrains | 2026-12-15 | Redefining the IDE: Intelligence, Delivered Everywhere | https://blog.jetbrains.com/blog/2026/12/15/redefining-the-ide-intelligence-delivered-everywhere/
 - blog | JetBrains | 2026-12-15 | Go Performance Optimization: A Complete Developer Guide | https://blog.jetbrains.com/go/2026/12/15/go-performance-optimization/
@@ -31,3 +35,6 @@
 - news | The New Stack | 2026-12-15 | Factory’s mobile app has no human owner — a fleet of AI agents runs it instead | https://thenewstack.io/factory-workstreams-coding-agents/
 - news | The New Stack | 2026-12-15 | Groundcover wants to make debugging production issues a multiplayer experience | https://thenewstack.io/groundcover-ai-agents-observability/
 - news | The New Stack | 2026-12-15 | GitHub cooks up Noodles, a shared workspace for developers and their coding agents | https://thenewstack.io/github-noodles-coding-agents/
+- news | The New Stack | 2026-12-15 | Nebius says model selection should be treated as a measurement problem | https://thenewstack.io/open-model-inference-economics/
+- news | The New Stack | 2026-12-15 | AI rewrote legacy code and passed 4,339 tests — but the job wasn’t done | https://thenewstack.io/ai-agents-rust-migration/
+- news | The New Stack | 2026-12-16 | Why AWS and Hex are betting on DuckDB as AI agents drive up query costs | https://thenewstack.io/hex-duckdb-agentic-analytics/
