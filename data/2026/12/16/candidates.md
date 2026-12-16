@@ -1,10 +1,10 @@
 # Candidates — 2026-12-16 (Tokyo) — last 24h
-# 1730 items collected, 1702 after mutes, 1617 distinct stories; top stories per section below.
+# 1832 items collected, 1803 after mutes, 1715 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (237 stories)
+## world (244 stories)
 - 7.0 | news | 3 sources: BBC World; The Japan Times; France 24 | 2026-12-15 | Germany's first far-right premier since Nazi era to set up 'remigration' office | https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office
   > Germany's ​new far-right state ​premier, Ulrich Siegmund, pledged to press ahead with a ​hardline ‌immigration ⁠agenda in his first ‌parliamentary address in Saxony-Anhalt on ⁠Tuesday.
   also: https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss https://www.japantimes.co.jp/news/2026/12/16/world/german-premier-remigration-office/
@@ -17,6 +17,9 @@
   > Health, water and food needs across Cuba have grown dramatically since US sanctions were tightened in January, in what may be the most difficult year in the country’s recent history, the UN’s top official there told journalists on Tuesday.
 - 4.0 | news | 1 sources: BBC World | 2026-12-16 | They built a $200m migrant bail empire - now they face disturbing allegations of abuse | https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss
   > Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.
+- 4.0 | news | 3 sources: BBC Asia; New York Times World; Al Jazeera | 2026-12-16 | Manslaughter Charges Filed in New Zealand Coal Mine Tragedy, 16 Years Later | https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html
+  > A person arrested overseas is expected to be extradited to face charges over the deaths of 29 miners in the disaster, one of the worst in the country’s history.
+  also: https://www.bbc.co.uk/news/articles/ckx27depy2p6o?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss
 - 4.0 | news | 1 sources: The Guardian World | 2026-12-15 | NHS doctor ‘failed’ by UK visa rules as wife remains stuck in Gaza | https://www.theguardian.com/uk-news/2026/dec/15/nhs-doctor-failed-by-uk-visa-rules-wife-stuck-gaza
   > Ahmad Alborno’s wife cannot join him in UK because of requirement for impossible-to-obtain biometric data An NHS doctor has said he has been “failed by the…
 - 3.0 | news | 1 sources: The Guardian World | 2026-12-15 | Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row | https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat
@@ -30,19 +33,21 @@
   > How do Nvidia's advanced AI chips reach China despite US export controls? DW examines supply chain weaknesses, chip smuggling and Washington's efforts to…
 - 3.0 | news | 1 sources: France 24 | 2026-12-15 | ICC urges EU to act 'now' and protect it from looming US sanctions | https://www.france24.com/en/europe/20261215-icc-urges-eu-to-act-now-and-protect-it-against-looming-us-sanctions
   > The International Criminal Court (ICC) on Tuesday called on the EU to help it keep operating in the face of US sanctions which will come into force in April.…
-- 3.0 | news | 1 sources: France 24 | 2026-12-15 | Haiti’s population 'held hostage' by gangs, despite armed intervention | https://www.france24.com/en/americas/20261215-haiti-population-still-hostage-gangs-armed-intervention
-  > The Haitian and Salvadoran armed forces began a joint operation on December 2, targeting the gangs controlling Carrefour, a neighbourhood just outside the…
 
-## japan (101 stories)
+## japan (108 stories)
 - 6.0 | news | 1 sources: Nikkei Asia |  | Fed tightening dims outlook for another US-Japan yen intervention | https://asia.nikkei.com/business/markets/currencies/fed-tightening-dims-outlook-for-another-us-japan-yen-intervention
 - 6.0 | news | 3 sources: France 24; The Japan Times; Japan Today | 2026-12-15 | Zelensky says he is ready to step down if Russia ends the war | https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war
   > Ukraine's President Volodymyr ​Zelensky in an exclusive interview with Reuters on Tuesday said that ​he would be willing to step aside and forgo future ​elections ‌if Russia ⁠agrees to stop its war. Zelensky also ⁠rejected Russian President Vladimir Putin's claims that the ​Ukrainian government is illegitimate, describing them as a pretext for Moscow to prolong the conflict.
   also: https://www.japantimes.co.jp/news/2026/12/16/world/politics/zelenskyy-step-down-russia-war/ https://japantoday.com/category/world/exclusive-zelenskiy-says-he-is-ready-to-step-down-if-russia-stops-the-war
+- 6.0 | news | 1 sources: The Japan Times | 2026-12-16 | Bank of Japan set to take rates to 31-year high | https://www.japantimes.co.jp/business/2026/12/16/economy/boj-dec-meeting-preview/
+  > With inflation elevated, the economy recovering and the yen weak, the market is betting that an increase to 1.5% on Friday is almost a certainty.
 - 5.0 | news | 1 sources: Japan Today | 2026-12-15 | Japan to delay replacing Aegis destroyers as budget pressures bite, sources say | https://japantoday.com/category/politics/exclusive-japan-to-delay-replacing-aegis-destroyers-as-budget-pressures-bite-sources-say
   > Japan plans to delay replacing four aging Aegis missile defense destroyers by several years as budget pressures force Tokyo to rethink its military spending ‌priorities, three people familiar with…
 - 4.5 | news | 2 sources: The Japan Times; Japan Today | 2026-12-15 | North Korea to revise nuclear buildup plans; names Japan as target | https://japantoday.com/category/politics/north-korea-to-revise-nuclear-buildup-plans-names-japan-as-target
   > North Korea plans to revise its nuclear buildup goals in response to what it says are growing military threats from the US, South Korea and Japan, state media…
   also: https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/north-korea-japan-target-nuclear/
+- 4.0 | news | 1 sources: Japan Today | 2026-12-16 | False testimony, fabricated records: U.S. judges call out ICE for pattern of deception | https://japantoday.com/category/world/false-testimony-fabricated-records-us-judges-call-out-ice-for-pattern-of-deception
+  > Immigration enforcement officers claimed they had warrants that did not exist. They falsely asserted noncitizens had been convicted of crimes. And they made…
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-15 | Dollar briefly tops ¥162 in Tokyo | https://www.japantimes.co.jp/business/2026/12/15/economy/us-dollar-tops-162/
   > The U.S. currency last surpassed ¥162 on July 30. The weak yen at the time prompted the Japanese government and the Bank of Japan to intervene.
 - 3.0 | news | 1 sources: Japan Today | 2026-12-15 | OpenAI's leaders are pushing for a new federal agency to regulate AI tech | https://japantoday.com/category/tech/openai%27s-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech
@@ -50,14 +55,8 @@
 - 3.0 | news | 1 sources: Nikkei Asia |  | Australian lithium miners feel chill as China battery glut looms | https://asia.nikkei.com/spotlight/supply-chain/australian-lithium-miners-feel-chill-as-china-battery-glut-looms
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-15 | EU sanctions on Russian athletes creates crisis for sports federations | https://www.japantimes.co.jp/sports/2026/12/15/more-sports/eu-sanctions-olympics-russia/
   > With hundreds of LA 2028 Olympic qualifiers — many in Europe — across all sports to be staged over the next 18 months, events are expected to be impacted by…
-- 2.5 | news | 2 sources: Japan Today; Al Jazeera | 2026-12-15 | Militants fire on vehicles on coastal highway in southwestern Pakistan, killing 10 civilians | https://japantoday.com/category/world/militants-fire-on-vehicles-on-coastal-highway-in-southwestern-pakistan-killing-10-civilians
-  > Militants opened fire on vehicles along a coastal highway in southwestern Pakistan on Tuesday, killing 10 civilians and wounding three people, officials said.…
-  also: https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss
-- 2.5 | news | 2 sources: Japan Today; The Japan Times | 2026-12-15 | World leaders chart own course, expose rifts with Trump at G20 | https://japantoday.com/category/world/world-leaders-chart-own-course-expose-rifts-with-trump-at-g20
-  > World leaders took steps to chart their own course at U.S. President Donald Trump's G20 summit in Florida where three major trading partners forged closer ties…
-  also: https://www.japantimes.co.jp/news/2026/12/16/world/politics/world-leaders-trump-g20/
 
-## markets (111 stories)
+## markets (112 stories)
 - 9.0 | news | 3 sources: CNBC Top News; Wired; Rolling Stone | 2026-12-15 | Border Patrol Agent Charged With Murder in Alex Pretti’s Killing | https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/
   > The Hennepin County Attorney’s Office in Minnesota announced charges on Tuesday against Jesus Ochoa, nearly a year after the shooting death of the 37-year-old nurse in Minneapolis.
   also: https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html https://www.rollingstone.com/politics/politics-news/border-patrol-agent-charged-murder-alex-pretti-killing-1235676592/
@@ -82,10 +81,12 @@
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-15 | Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts | https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories
   > Investors are worried about future AI spending, but one analyst sees Broadcom being sustained by two major customers
 
-## tech (229 stories)
-- 8.5 | news | 2 sources: Techmeme; CNBC Top News | 2026-12-16 | Sources: Jensen Huang admitted at a classified House hearing last week to having sex with more foreign nationals than he'd acknowledged, including one in Taiwan (New York Times) | https://www.techmeme.com/261215/p49#a261215p49
+## tech (292 stories)
+- 10.0 | news | 3 sources: Techmeme; CNBC Top News; The Japan Times | 2026-12-16 | Sources: Jensen Huang admitted at a classified House hearing last week to having sex with more foreign nationals than he'd acknowledged, including one in Taiwan (New York Times) | https://www.techmeme.com/261215/p49#a261215p49
   > New York Times : Sources: Jensen Huang admitted at a classified House hearing last week to having sex with more foreign nationals than he'd acknowledged, including one in Taiwan — The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent discrepancies under oath to congressional committees.
-  also: https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html
+  also: https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html https://www.japantimes.co.jp/business/2026/12/16/tech/nvidia-huang-sex-foreign-women/
+- 6.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-16 | Towards Continually Adaptable and Physically Grounded Motion Agents for Extended Reality | https://arxiv.org/abs/2612.24210
+  > Embodied agents in extended reality (XR) should be able to understand and generate movement, respond to complex requests, and acquire new skills from demonstrations. We propose (1) a modular target architecture connecting multimodal capture, an XR application with a reasoning-enabled motion-language AI core, and embodied output, and (2) a demonstration-based personalization workflow for extending…
 - 5.0 | news | 1 sources: Techmeme | 2026-12-15 | SemiAnalysis: OpenAI's Jalapeño chip beats Nvidia's Vera Rubin NVL72 on performance per watt running Meta's Muse Spark Open in an agentic inference benchmark (@semianalysis_) | https://www.techmeme.com/261215/p45#a261215p45
   > @semianalysis_ : SemiAnalysis: OpenAI's Jalapeño chip beats Nvidia's Vera Rubin NVL72 on performance per watt running Meta's Muse Spark Open in an agentic inference benchmark — BREAKING NEWS🚨: @OpenAI submits its FIRST Jalapeño in-house AI chip to the agentic inference benchmark (AgentX), and it gets up to 17x better perf per watt than even NVIDIA Vera Rubin NVL72 🚀 To prove that it is a…
 - 5.0 | news | 1 sources: Techmeme | 2026-12-16 | Texas Gov. Greg Abbott says TSMC has picked Brazos County for a $22.6B semiconductor manufacturing campus; the state will provide grants of more than $260M (Debby Wu/Bloomberg) | https://www.techmeme.com/261215/p50#a261215p50
@@ -94,7 +95,7 @@
   > There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from […]
   also: https://www.techmeme.com/261215/p42#a261215p42
 - 4.5 | blog,news | 2 sources: Hacker News (200+ points); Simon Willison | 2026-12-15 | Ask HN: How do I stop getting dumber | https://news.ycombinator.com/item?id=50906074
-  > I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in general. I find myself glazing past AI logs and not really retianing any new information Comments URL:…
+  > I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human…
   also: https://simonwillison.net/2026/Dec/15/hn-50906511/
 - 4.0 | news | 3 sources: The Verge; TechCrunch; Wired | 2026-12-15 | Tesla gets the green light for FSD rollout in Europe | https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout
   > Tesla's Assisted Driving system has secured European Union backing, clearing a regulatory hurdle that brings the vehicle maker closer to rolling it out across…
@@ -106,16 +107,14 @@
   also: https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/
 - 4.0 | blog | 1 sources: Simon Willison | 2026-12-15 | datasette-secrets 0.3a1 | https://simonwillison.net/2026/Dec/15/datasette-secrets/
   > Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-15 | Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy | https://arxiv.org/abs/2612.19314
-  > We present Robotic Reward-R1, a video-language reward model that reasons before it scores and that replaces the task-specific success classifier in…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-15 | Weight-Space Programming for Autonomous Driving: From Benchmarks to a Real Car | https://arxiv.org/abs/2612.19363
-  > When a neural network fails in a specific situation, the usual remedy is to collect more data of that situation and to retrain the network. Weight-space…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-15 | ChassisHarness: Physics-Aware Safe Coordination of Autonomous Driving and Intelligent Chassis | https://arxiv.org/abs/2612.19520
-  > Autonomous driving (AD) stacks and over-actuated intelligent chassis systems remain structurally decoupled: upstream planners typically generate kinematic…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-15 | SHAPE: Scaling Collaborative Planning in LLM-Powered Heterogeneous Multi-Robot Systems | https://arxiv.org/abs/2612.19615
-  > Planning in heterogeneous robot teams requires agents to coordinate work allocation based on task requirements and their capability compositions. Adding robots…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-15 | Self-Shot In-Context Learning for Robot-Use Agents | https://arxiv.org/abs/2612.20074
-  > General-purpose foundation models can act as robot-use agents that control robots through in-context demonstrations without task-specific training. However,…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-16 | Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos | https://arxiv.org/abs/2612.23185
+  > Everyday activities offer a rich source of whole-body manipulation demonstrations for humanoid robots. A single third-person camera can capture how people…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-16 | CapabilityBench: A Persistent-Life Benchmark for Embodied Agent Capabilities | https://arxiv.org/abs/2612.23203
+  > Deploying LLM-driven embodied agents in real homes requires more than following one-shot instructions in a clean-slate simulation: a useful household robot has…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-16 | GazeSafe: A Multi-Arm Simulation Benchmark for Gaze-Guided Heavy-Load Assistance | https://arxiv.org/abs/2612.23479
+  > Helping a person hold a heavy load changes standard robot safety. Unlike tabletop tasks where idling is safe, pausing under a suspended battery tray or engine…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-16 | ReScope-H: Breakpoint-Driven Minimal-Disruption Plan Repair for Heterogeneous Multi-Robot Collaboration | https://arxiv.org/abs/2612.23704
+  > Heterogeneous multi-robot teams frequently fail during long-horizon execution when local physical disturbances, such as partially closed doors, blocked…
 
 ## science (144 stories)
 - 5.0 | news | 1 sources: Phys.org | 2026-12-15 | Stabilizing the tail: Toward the development of longer-lasting mRNA therapeutics | https://phys.org/news/2026-12-stabilizing-tail-longer-mrna-therapeutics.html
@@ -218,7 +217,7 @@
 - 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-15 | A Pyroclastic Origin for Prometheus-Type Plumes on Io | https://arxiv.org/abs/2612.19443
   > Volcanic plumes help resurface Jupiter's moon Io, but the eruption mechanism, pyroclast sizes, and volatile content of dusty plumes such as the long-lived Prometheus plume are poorly understood. We propose a multi-stage explosive eruption model for large, vertical, dusty Io plumes and fit the plumes it predicts to Voyager 1 (1979), Galileo (1996-1999), and New Horizons (2007) images of…
 
-## audio (37 stories)
+## audio (52 stories)
 - 6.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-15 | Fish Audio Automatic Turn Detection Technical Report | https://arxiv.org/abs/2612.21921
   > Natural spoken interaction with a voice agent requires knowing when to speak, wait, and yield the floor based on semantics, prosody, and conversational context. To enable this, we introduce Fish Audio Automatic Turn Detection (ATD), an open-weight multilingual streaming turn detector built to drop cleanly into modular voice-agent pipelines. Across multiple languages, ATD triggers revocable…
 - 4.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-15 | Pianoid: 3D Pianist Body Motion Generation from MIDI | https://arxiv.org/abs/2612.22597
@@ -228,7 +227,7 @@
 - 4.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-15 | SpaceSlot: Source-Aware Perception and Language Reasoning for Dynamic Binaural Scenes | https://arxiv.org/abs/2612.22501
   > Recent spatial audio-language models have begun to address dynamic scenes, yet grounding language in source-level spatial structure remains difficult when multiple sources move and overlap over time. Existing datasets provide limited support for reasoning over binaural scenes with source-level trajectories over azimuth, elevation, and distance, together with concurrently moving sources. Moreover,…
 
-## music (119 stories)
+## music (124 stories)
 - 7.0 | news | 3 sources: Rekkerd; KVR Audio top stories; Gearnews | 2026-12-15 | Baby Audio Releases BA-Connect Beta - Open-World Music Lab | https://www.kvraudio.com/news/baby-audio-releases-ba-connect-beta---open-world-music-lab-70590?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70590
   > Baby Audio has released BA-Connect , an open-world music lab. Baby Audio says BA-Connect lets users build the synthesizer of their dreams for use as a plugin instrument – as well as full multitrack arrangements in the BA-Connect standalone app. They says that, unlike in a traditional DAW, tracks are not isolated from one another but can fluidly share sound generators, effects and modulators…
   also: https://rekkerd.org/baby-audio-introduces-ba-connect-open-world-music-creation-platform/ https://www.gearnews.com/baby-audio-ba-connect-synth/

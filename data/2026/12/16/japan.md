@@ -1,6 +1,7 @@
-# japan — 2026-12-16 (Tokyo) — 71 items
+# japan — 2026-12-16 (Tokyo) — 79 items
 # kind | source | published | title | link
 
+- official | Bank of Japan | 2026-12-14 | Tankan (Dec.): Comprehensive Data Set | https://www.boj.or.jp/en/statistics/tk/tankan12b.htm
 - news | Japan Today | 2026-12-15 | FDA approves blood test that can look for cancer in healthy people. Should you get one? | https://japantoday.com/category/features/health/the-fda-just-approved-a-blood-test-that-can-look-for-cancer-in-healthy-people.-should-you-get-one
 - news | Japan Today | 2026-12-15 | World leaders chart own course, expose rifts with Trump at G20 | https://japantoday.com/category/world/world-leaders-chart-own-course-expose-rifts-with-trump-at-g20
 - news | Japan Today | 2026-12-15 | Lavrov tells G20 that Kyiv heads a 'Nazi regime,' praises U.S. hosts | https://japantoday.com/category/world/russia%27s-lavrov-tells-g20-that-kyiv-heads-a-%27nazi-regime%27
@@ -30,6 +31,8 @@
 - news | Japan Today | 2026-12-15 | Man City routs Bradford 5-0 and advances to the English League Cup semifinals | https://japantoday.com/category/sports/man-city-routs-bradford-5-0-and-advances-to-the-english-league-cup-semifinals
 - news | Japan Today | 2026-12-16 | Trump open to AI guardrails, but only with China as other leaders voice concerns | https://japantoday.com/category/world/trump-open-to-ai-guardrails-but-only-with-china-as-other-leaders-voice-concerns
 - news | Japan Today | 2026-12-16 | Zelenskyy says he is ready to step down if Russia stops the war | https://japantoday.com/category/world/exclusive-zelenskiy-says-he-is-ready-to-step-down-if-russia-stops-the-war
+- news | Japan Today | 2026-12-16 | Why Are There So Few Trash Cans in Japan? | Japan Today Explains #7 | https://japantoday.com/category/spotlight/why-are-there-so-few-trash-cans-in-japan-explains-7
+- news | Japan Today | 2026-12-16 | False testimony, fabricated records: U.S. judges call out ICE for pattern of deception | https://japantoday.com/category/world/false-testimony-fabricated-records-us-judges-call-out-ice-for-pattern-of-deception
 - news | Nikkei Asia |  | South Korea's HD Hyundai Electric bets $85m on US AI power boom | https://asia.nikkei.com/business/energy/south-korea-s-hd-hyundai-electric-bets-85m-on-us-ai-power-boom
 - news | Nikkei Asia |  | Honda's auto segment can fund its own investments: CFO | https://asia.nikkei.com/business/automobiles/honda-s-auto-segment-can-fund-its-own-investments-cfo
 - news | Nikkei Asia |  | Japan's Takeda to switch on autonomous AI drug R&D hub in US | https://asia.nikkei.com/business/pharmaceuticals/japan-s-takeda-to-switch-on-autonomous-ai-drug-r-d-hub-in-us
@@ -53,6 +56,7 @@
 - news | Nikkei Asia |  | China's unofficial 20-fold hike in export charges slows Nepal trade | https://asia.nikkei.com/economy/trade/china-s-unofficial-20-fold-hike-in-export-charges-slows-nepal-trade
 - news | Nikkei Asia |  | Malaysia's KK Mart bets on 'midnight economy' as it goes public | https://asia.nikkei.com/editor-s-picks/interview/malaysia-s-kk-mart-bets-on-midnight-economy-as-it-goes-public
 - news | Nikkei Asia |  | Japan's Takaichi speaks with Xi for 90 seconds at G20 | https://asia.nikkei.com/politics/international-relations/japan-s-takaichi-speaks-with-xi-for-90-seconds-at-g20
+- news | Nikkei Asia |  | Trump and Xi pledge chip cooperation at final summit of year, China says | https://asia.nikkei.com/spotlight/trump-xi-summit/trump-and-xi-pledge-chip-cooperation-at-final-summit-of-year-china-says
 - news | The Japan Times | 2026-12-15 | Takaichi meets with Trump ahead of U.S.-China summit on G20 sidelines | https://www.japantimes.co.jp/news/2026/12/16/japan/politics/takaichi-trump-g20-us-japan/
 - news | The Japan Times | 2026-12-16 | Spies across Europe see Russia wanting chaos without wider war | https://www.japantimes.co.jp/news/2026/12/16/world/politics/spies-europe-russia-chaos-war/
 - news | The Japan Times | 2026-12-16 | World leaders look past Trump at G20 that put him at its center | https://www.japantimes.co.jp/news/2026/12/16/world/politics/world-leaders-trump-g20/
@@ -72,3 +76,7 @@
 - news | The Japan Times | 2026-12-16 | Bangladesh probes Russian nuclear worker deaths as toll tops 50 since 2018 | https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/science-health/bangladesh-russia-nuclear-worker-deaths/
 - news | The Japan Times | 2026-12-16 | Tofu-making draws foreign visitors to depopulated Hokkaido area | https://www.japantimes.co.jp/news/2026/12/16/japan/society/tofu-making-hokkaido-tourists/
 - news | The Japan Times | 2026-12-16 | Japan unicorn’s 80% valuation cut is a lesson on the power of AI | https://www.japantimes.co.jp/business/2026/12/16/companies/smartnews-valuation-ai-power/
+- news | The Japan Times | 2026-12-16 | Bank of Japan set to take rates to 31-year high | https://www.japantimes.co.jp/business/2026/12/16/economy/boj-dec-meeting-preview/
+- news | The Japan Times | 2026-12-16 | Xi finds opening among U.S. allies in strategy to shape AI rules | https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/politics/china-xi-us-allies-ai-rules/
+- news | The Japan Times | 2026-12-16 | Nearly half of municipalities welcome new disaster alerts, survey shows | https://www.japantimes.co.jp/news/2026/12/16/japan/japan-disaster-alerts/
+- news | The Japan Times | 2026-12-16 | Nvidia’s Huang admitted to sex with more foreign women, report says | https://www.japantimes.co.jp/business/2026/12/16/tech/nvidia-huang-sex-foreign-women/

@@ -1,4 +1,4 @@
-# markets — 2026-12-16 (Tokyo) — 73 items
+# markets — 2026-12-16 (Tokyo) — 74 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-15 | Tuesday, December 15, 2026: Jim Cramer discusses his next moves for the Investing Club | https://www.cnbc.com/search/?query=Tuesday,%20December%2015,%202026:%20Jim%20Cramer%20discusses%20his%20next%20moves%20for%20the%20Investing%20Club
@@ -49,6 +49,7 @@
 - news | CNBC Top News | 2026-12-16 | Stock futures fall as S&P 500 teeters on brink of losing gains for 2026: Live updates | https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html
 - news | CNBC Top News | 2026-12-16 | Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang | https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html
 - news | CNBC Top News | 2026-12-16 | Nvidia’s Huang admitted to affairs with more foreign nationals, sources say | https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html
+- news | CNBC Top News | 2026-12-16 | Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war | https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html
 - news | MarketWatch Top Stories | 2026-12-15 | My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do. | https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-15 | How ‘Magic: The Gathering’ went from a niche card game to a $600 million franchise | https://www.marketwatch.com/story/how-magic-the-gathering-went-from-a-niche-card-game-to-a-600-million-franchise-81e8b603?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-15 | Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts | https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories

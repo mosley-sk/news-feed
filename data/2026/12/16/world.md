@@ -1,4 +1,4 @@
-# world — 2026-12-16 (Tokyo) — 149 items
+# world — 2026-12-16 (Tokyo) — 158 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-15 | OPEC says it is working to guarantee stability for oil producers and buyers | https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/15/opec-says-it-is-working-to-guarantee-stability-for-oil-producers-and-buyers?traffic_source=rss
@@ -65,6 +65,10 @@
 - news | Al Jazeera | 2026-12-16 | IPL vs PSL live: Player auctions, withdrawals, signings, salaries, teams | https://www.aljazeera.com/sports/liveblog/2026/12/16/ipl-vs-psl-live-player-auctions-withdrawals-signings-salaries-teams?traffic_source=rss
 - news | Al Jazeera | 2026-12-16 | US soldier charged over Polymarket bets on Maduro raid denies wrongdoing | https://www.aljazeera.com/news/2026/12/16/us-soldier-charged-over-polymarket-bets-on-maduro-raid-denies-wrongdoing?traffic_source=rss
 - news | Al Jazeera | 2026-12-16 | Tech firms say they busted recruitment campaign for Russia’s war in Ukraine | https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Man faces 29 manslaughter charges over 2010 New Zealand mine disaster | https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Three Salvadoran soldiers killed in Haiti amid anti-gang offensive | https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine | https://www.aljazeera.com/video/newsfeed/2026/12/16/colombian-navy-finds-3-4-tonnes-of-cocaine-hidden-in-semi-submarine?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal? | https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss
 - news | BBC Asia | 2026-12-15 | Karan Johar on ending 'Koffee', single parenting and AI | https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-15 | Watch: Trying out South Korea's free official AI chatbot | https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-16 | New Zealand lays manslaughter charges over Pike River mine disaster | https://www.bbc.co.uk/news/articles/ckx27depy2p6o?at_medium=RSS&at_campaign=rss
@@ -83,6 +87,7 @@
 - news | BBC World | 2026-12-16 | Ballet helps children in Nairobi's biggest slum leap towards their dreams | https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-16 | G20 exposes rifts between Trump and allies on Russia | https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-16 | Trump closes G20 summit by defending relationship with Putin | https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-16 | Doomsday for Doomsday: Critics pan Marvel's Avengers reunion | https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-15 | Can the US stop Nvidia's AI chips reaching China? | https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-15 | Serbia deals with aftermath of Baric disaster in a power vacuum | https://www.dw.com/en/serbia-deals-with-aftermath-of-baric-disaster-in-a-power-vacuum/a-80230013?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-15 | Will tougher EU trade rules change Southeast Asia? | https://www.dw.com/en/will-tougher-eu-trade-rules-change-southeast-asia/a-80229847?maca=en-rss-en-world-4025-rdf
@@ -117,6 +122,8 @@
 - news | New York Times World | 2026-12-16 | ICE Deportation Flight Carrying Iranians Heads to Oman | https://www.nytimes.com/2026/12/15/world/middleeast/iran-deportation-flight-oman.html
 - news | New York Times World | 2026-12-16 | 5 Takeaways From the G20 Summit | https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html
 - news | New York Times World | 2026-12-16 | Manslaughter Charges Filed in New Zealand Coal Mine Tragedy, 16 Years Later | https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html
+- news | New York Times World | 2026-12-16 | She Married in France. Will Japan Recognize Her Wife? | https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html
+- news | New York Times World | 2026-12-16 | Rich in Gas but Short on Power, a Battered Iran Faces a Winter Crisis | https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html
 - news | The Guardian World | 2026-12-15 | Venezuela announces presidential pardon for over 1,000 political prisoners | https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon
 - news | The Guardian World | 2026-12-15 | Nearly 300 killed in security operation against Haitian gangs in Carrefour | https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour
 - news | The Guardian World | 2026-12-15 | Scotland to oppose Burnham’s plans to cut UK electric vehicle targets | https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets
@@ -144,6 +151,8 @@
 - news | The Guardian World | 2026-12-16 | Kunmanara (Betty) Muffler, renowned Indigenous artist, healer and activist, dies aged 82 | https://www.theguardian.com/artanddesign/2026/dec/16/kunmanara-betty-muffler-renowned-indigenous-artist-healer-and-activist-dies-aged-82
 - news | The Guardian World | 2026-12-16 | Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks | https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks
 - news | The Guardian World | 2026-12-16 | ‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda | https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman
+- news | The Guardian World | 2026-12-16 | Richard Coles, vicar and broadcaster – podcast | https://www.theguardian.com/lifeandstyle/audio/2026/dec/16/richard-coles-vicar-and-broadcaster-podcast
+- news | The Guardian World | 2026-12-16 | Why Europe’s protected areas are increasingly at risk of wildfire | https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk
 - official | UN News | 2026-12-15 | Security Council LIVE: ‘Libya must not become an arena for external conflict’ | https://news.un.org/feed/view/en/story/2026/12/1169006
 - official | UN News | 2026-12-15 | AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi | https://news.un.org/feed/view/en/story/2026/12/1169005
 - official | UN News | 2026-12-15 | Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds | https://news.un.org/feed/view/en/story/2026/12/1169007

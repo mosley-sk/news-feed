@@ -1,4 +1,4 @@
-# music — 2026-12-16 (Tokyo) — 92 items
+# music — 2026-12-16 (Tokyo) — 98 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-15 | The 11 most unusual FREE VST plugins of 2026 | https://bedroomproducersblog.com/2026/12/15/unusual-free-plugins-2026/
@@ -9,6 +9,7 @@
 - news | Gearnews | 2026-12-16 | AKAI MPC 3.11: Convert Audio to MIDI in Real Time and Loads More | https://www.gearnews.com/akai-mpc-3-synth/
 - news | Gearnews | 2026-12-16 | Polyend Tracker CE Update 1.1.0 Brings Community Contributions to the Series, New Synth Engine, More | https://www.gearnews.com/polyend-tracker-synth/
 - news | Gearnews | 2026-12-16 | u-he Tyrell Pro: Expanded and Revamped Virtual Analog Synth in Free Public Beta | https://www.gearnews.com/u-he-tyrell-pro-synth/
+- news | Gearnews | 2026-12-16 | Deal: GForce Software OB-EZ is Free! Plus Up to 70% Off Plugins and Bundles! | https://www.gearnews.com/deal-gforce-software-ob-ez-is-free/
 - news | KVR Audio effects news | 2026-12-14 | Nick Scott Audio releases NS-bassSuite (VST3 & AU) | https://www.kvraudio.com/news/nick-scott-audio-releases-ns-basssuite-vst3-and-au-70584?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70584
 - news | KVR Audio instruments news | 2026-12-15 | Acrona Audio Houzy 35% off until December 31 | https://www.kvraudio.com/news/acrona-audio-houzy-35-off-until-december-31-70594?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70594
 - news | KVR Audio instruments news | 2026-12-15 | thephonoloop fades no. 01 20% off until 15 January 2027 | https://www.kvraudio.com/news/thephonoloop-fades-no-01-20-off-until-15-january-2027-70603?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70603
@@ -46,6 +47,8 @@
 - news | KVR new plugins & apps | 2026-12-16 | CathodeFlux Audio CATHODEFLUX Lite | https://www.kvraudio.com/product/cathodeflux-lite-by-cathodeflux-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42365
 - news | KVR new plugins & apps | 2026-12-16 | CathodeFlux Audio CATHODEFLUX | https://www.kvraudio.com/product/cathodeflux-by-cathodeflux-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42366
 - news | KVR new plugins & apps | 2026-12-16 | Studio9 Plugins Aravel-MTR for TASCAM Model 12/16/24 Series Mixers | https://www.kvraudio.com/product/aravel-mtr-for-tascam-model-12-16-24-series-mixers-by-studio9-plugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42367
+- news | KVR new plugins & apps | 2026-12-16 | 22method Choke | https://www.kvraudio.com/product/choke-by-22method?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42368
+- news | KVR new plugins & apps | 2026-12-16 | 22method Cleave | https://www.kvraudio.com/product/cleave-by-22method?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42369
 - news | Music Business Worldwide | 2026-12-15 | Vydia founder and CEO Roy LaManna exits; Co-Presidents Jenna Gaudio and Mark Gorman to lead gamma-owned company | https://www.musicbusinessworldwide.com/evydia-founder-and-ceo-roy-lamanna-exits-co-presidents-jenna-gaudio-and-mark-gorman-to-lead-gamma-owned-company/
 - news | Music Business Worldwide | 2026-12-15 | Google launches Lyria 4: An AI music model ‘built to work like a collaborator in the studio’ | https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/
 - news | MusicRadar | 2026-12-15 | “My feet are getting a little tired”: Dionne Warwick is retiring from live performance | https://www.musicradar.com/artists/singers-songwriters/my-feet-are-getting-a-little-tired-dionne-warwick-86-is-retiring-from-live-performance
@@ -59,6 +62,9 @@
 - news | MusicRadar | 2026-12-15 | “I don’t think I’ve heard such an even-handed pair of pencil mics at this price point”: Lauten Audio LA-120 V2 microphone review | https://www.musicradar.com/music-tech/microphones/i-dont-think-ive-heard-such-an-even-handed-pair-of-pencil-mics-at-this-price-point-lauten-audio-la-120-v2-microphone-review
 - news | MusicRadar | 2026-12-15 | IK Multimedia expands Tonex ecosystem with Tube Screamers and holy-grail Dumble plugins | https://www.musicradar.com/guitars/ik-multimedia-tube-screamer-tonex-collection-double-special-collection
 - news | MusicRadar | 2026-12-15 | Grunge and blues? Jared James Nichols explains why there is a common thread between them | https://www.musicradar.com/artists/jared-james-nichols-on-what-grunge-and-blues-have-in-common
+- news | Pitchfork album reviews | 2026-12-16 | Greatest swamp hits | https://pitchfork.com/reviews/albums/lene-3000-greatest-swamp-hits/
+- news | Pitchfork album reviews | 2026-12-16 | Archives | https://pitchfork.com/reviews/albums/vanishing-twin-archives/
+- news | Pitchfork album reviews | 2026-12-16 | NITROUS | https://pitchfork.com/reviews/albums/don-toliver-nitrous/
 - news | Rekkerd | 2026-12-15 | The Tone Foundry Mass and driveDAT effect plugins on sale at 61% OFF | https://rekkerd.org/the-tone-foundry-mass-drivedat-effect-plugins-sale/
 - news | Rekkerd | 2026-12-15 | FREE SnapClip visual clipper plugin by NovoNotes (limited time) | https://rekkerd.org/free-snapclip-visual-clipper-plugin-by-novonotes-limited-time/
 - news | Rekkerd | 2026-12-15 | Electrosounds releases Noctra soundset for Reveal Sound Spire | https://rekkerd.org/electrosounds-releases-noctra-soundset-for-reveal-sound-spire/
