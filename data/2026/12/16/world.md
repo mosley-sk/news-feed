@@ -1,4 +1,4 @@
-# world — 2026-12-16 (Tokyo) — 158 items
+# world — 2026-12-16 (Tokyo) — 168 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-15 | OPEC says it is working to guarantee stability for oil producers and buyers | https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/15/opec-says-it-is-working-to-guarantee-stability-for-oil-producers-and-buyers?traffic_source=rss
@@ -69,6 +69,9 @@
 - news | Al Jazeera | 2026-12-16 | Three Salvadoran soldiers killed in Haiti amid anti-gang offensive | https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss
 - news | Al Jazeera | 2026-12-16 | Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine | https://www.aljazeera.com/video/newsfeed/2026/12/16/colombian-navy-finds-3-4-tonnes-of-cocaine-hidden-in-semi-submarine?traffic_source=rss
 - news | Al Jazeera | 2026-12-16 | Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal? | https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Death toll from India’s mine blast rises to at least 18 | https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Algeria’s Olympic boxing champ Khelif wins first fight as a pro | https://www.aljazeera.com/video/newsfeed/2026/12/16/algerias-olympic-boxing-champ-khelif-wins-first-fight-as-a-pro?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Displaced families returning to Iraq’s al-Awja find solidarity and struggle | https://www.aljazeera.com/news-analysis/2026/12/16/displaced-families-returning-to-iraqs-al-awja-find-solidarity-and-struggle?traffic_source=rss
 - news | BBC Asia | 2026-12-15 | Karan Johar on ending 'Koffee', single parenting and AI | https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-15 | Watch: Trying out South Korea's free official AI chatbot | https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-16 | New Zealand lays manslaughter charges over Pike River mine disaster | https://www.bbc.co.uk/news/articles/ckx27depy2p6o?at_medium=RSS&at_campaign=rss
@@ -93,6 +96,7 @@
 - news | DW World | 2026-12-15 | Will tougher EU trade rules change Southeast Asia? | https://www.dw.com/en/will-tougher-eu-trade-rules-change-southeast-asia/a-80229847?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-15 | Israel's new PM Eisenkot stirs hopes, reservations across the region | https://www.dw.com/en/israel-s-new-pm-eisenkot-stirs-hopes-reservations-across-the-region/a-80231995?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-15 | Germany: Success of AfD puts democracy to the test | https://www.dw.com/en/germany-success-of-afd-puts-democracy-to-the-test/a-80229498?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-15 | Germany: Success of far-right AfD puts democracy to the test | https://www.dw.com/en/germany-success-of-far-right-afd-puts-democracy-to-the-test/a-80229498?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-15 | ICC urges EU to act 'now' and protect it from looming US sanctions | https://www.france24.com/en/europe/20261215-icc-urges-eu-to-act-now-and-protect-it-against-looming-us-sanctions
 - news | France 24 | 2026-12-15 | This French town has been crowned Europe's 'Best Organic City' | https://www.france24.com/en/tv-shows/down-to-earth/20261215-this-french-town-has-been-crowned-europe-s-best-organic-city
 - news | France 24 | 2026-12-15 | Russia and Ukraine begin largest prisoner swap of war | https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says
@@ -107,9 +111,12 @@
 - news | France 24 | 2026-12-16 | Trump ‘totally rejects’ global AI rules, favours US-China approach | https://www.france24.com/en/technology/20261216-trump-totally-rejects-global-ai-rules-favours-us-china-approach
 - news | France 24 | 2026-12-16 | Three Salvadoran soldiers killed in clashes with gangs in Haiti | https://www.france24.com/en/americas/20261216-three-salvadoran-soldiers-killed-in-clashes-with-gangs-in-haiti
 - news | France 24 | 2026-12-16 | Cuba pardons more than 700 prisoners in agreement with Vatican | https://www.france24.com/en/americas/20261216-cuba-pardons-more-than-700-prisoners-in-agreement-with-vatican
+- news | France 24 | 2026-12-16 | How Russia is moving its hybrid warfare into space | https://www.france24.com/en/technology/20261216-how-russia-is-moving-its-hybrid-warfare-into-space
+- news | France 24 | 2026-12-16 | French far-right party to attend Holocaust survivor’s tribute, defying family's wishes | https://www.france24.com/en/france/20261216-french-far-right-party-to-attend-holocaust-survivor-s-tribute-defying-family-s-wishes
 - news | NPR World | 2026-12-15 | Rescuers in India race to reach dozens trapped underground after mine blast | https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast
 - news | NPR World | 2026-12-15 | Trump puts himself at the center of G20 in Miami | https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways
 - news | NPR World | 2026-12-15 | Saddam Hussein's interrogator reveals intimate details about the fallen dictator | https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro
+- news | NPR World | 2026-12-16 | Russia and Ukraine say they've exchanged 500 prisoners from each side | https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap
 - news | New York Times World | 2026-12-15 | Venezuela Pardons More Than 1,000 People, Including Political Prisoners | https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html
 - news | New York Times World | 2026-12-15 | Man Who Fled to U.S. Over Persecution as a Christian Faces Return to Eritrea | https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html
 - news | New York Times World | 2026-12-15 | With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates | https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html
@@ -153,6 +160,9 @@
 - news | The Guardian World | 2026-12-16 | ‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda | https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman
 - news | The Guardian World | 2026-12-16 | Richard Coles, vicar and broadcaster – podcast | https://www.theguardian.com/lifeandstyle/audio/2026/dec/16/richard-coles-vicar-and-broadcaster-podcast
 - news | The Guardian World | 2026-12-16 | Why Europe’s protected areas are increasingly at risk of wildfire | https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk
+- news | The Guardian World | 2026-12-16 | Burnham’s growth plans implausible without Heathrow expansion, says ex-NatWest chair | https://www.theguardian.com/business/2026/dec/16/burnham-growth-plan-implausible-without-heathrow-expansion-says-city-grandee
+- news | The Guardian World | 2026-12-16 | Share of pigs slaughtered using ‘cruel’ CO2 method nearly doubles since 2013 | https://www.theguardian.com/environment/2026/dec/16/pigs-animal-welfare-stun-carbon-dioxide-co2-slaughter-fsa
+- news | The Guardian World | 2026-12-16 | British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts | https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning
 - official | UN News | 2026-12-15 | Security Council LIVE: ‘Libya must not become an arena for external conflict’ | https://news.un.org/feed/view/en/story/2026/12/1169006
 - official | UN News | 2026-12-15 | AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi | https://news.un.org/feed/view/en/story/2026/12/1169005
 - official | UN News | 2026-12-15 | Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds | https://news.un.org/feed/view/en/story/2026/12/1169007

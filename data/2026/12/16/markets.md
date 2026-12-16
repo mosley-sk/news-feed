@@ -1,4 +1,4 @@
-# markets — 2026-12-16 (Tokyo) — 74 items
+# markets — 2026-12-16 (Tokyo) — 75 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-15 | Tuesday, December 15, 2026: Jim Cramer discusses his next moves for the Investing Club | https://www.cnbc.com/search/?query=Tuesday,%20December%2015,%202026:%20Jim%20Cramer%20discusses%20his%20next%20moves%20for%20the%20Investing%20Club
@@ -75,3 +75,4 @@
 - news | WSJ Markets | 2026-12-16 | Oil Steady as Market Hopes for Gradual Supply Normalization | https://www.wsj.com/finance/commodities-futures/oil-steady-as-market-hopes-for-gradual-supply-normalization-cdaa38c8?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-16 | Asian Stocks Fall on AI Jitters, Inflation Worries | https://www.wsj.com/finance/stocks/asian-stocks-fall-on-ai-jitters-inflation-worries-5add05fb?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-16 | New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings | https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-16 | Guggenheim, Walter Insurers Told They Are No Longer Target, Subject in Criminal Probe | https://www.wsj.com/finance/regulation/guggenheim-walter-insurers-are-told-they-are-no-longer-target-subject-in-criminal-probe-8ab6a1a2?mod=rss_markets_main

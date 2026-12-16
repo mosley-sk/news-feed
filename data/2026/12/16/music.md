@@ -1,4 +1,4 @@
-# music — 2026-12-16 (Tokyo) — 98 items
+# music — 2026-12-16 (Tokyo) — 101 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-15 | The 11 most unusual FREE VST plugins of 2026 | https://bedroomproducersblog.com/2026/12/15/unusual-free-plugins-2026/
@@ -49,6 +49,8 @@
 - news | KVR new plugins & apps | 2026-12-16 | Studio9 Plugins Aravel-MTR for TASCAM Model 12/16/24 Series Mixers | https://www.kvraudio.com/product/aravel-mtr-for-tascam-model-12-16-24-series-mixers-by-studio9-plugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42367
 - news | KVR new plugins & apps | 2026-12-16 | 22method Choke | https://www.kvraudio.com/product/choke-by-22method?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42368
 - news | KVR new plugins & apps | 2026-12-16 | 22method Cleave | https://www.kvraudio.com/product/cleave-by-22method?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42369
+- news | KVR new plugins & apps | 2026-12-16 | 22method 22method All Plug-ins Bundle | https://www.kvraudio.com/product/22method-all-plug-ins-bundle-by-22method?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42370
+- news | KVR new plugins & apps | 2026-12-16 | makrofon OBSIDIAN | https://www.kvraudio.com/product/obsidian-by-makrofon?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42372
 - news | Music Business Worldwide | 2026-12-15 | Vydia founder and CEO Roy LaManna exits; Co-Presidents Jenna Gaudio and Mark Gorman to lead gamma-owned company | https://www.musicbusinessworldwide.com/evydia-founder-and-ceo-roy-lamanna-exits-co-presidents-jenna-gaudio-and-mark-gorman-to-lead-gamma-owned-company/
 - news | Music Business Worldwide | 2026-12-15 | Google launches Lyria 4: An AI music model ‘built to work like a collaborator in the studio’ | https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/
 - news | MusicRadar | 2026-12-15 | “My feet are getting a little tired”: Dionne Warwick is retiring from live performance | https://www.musicradar.com/artists/singers-songwriters/my-feet-are-getting-a-little-tired-dionne-warwick-86-is-retiring-from-live-performance
@@ -91,6 +93,7 @@
 - news | Rekkerd | 2026-12-15 | Save 70% on Staccato Pro AI-powered MIDI generator (lifetime license) | https://rekkerd.org/staccato-pro-ai-powered-midi-generator-lifetime-license-sale/
 - news | Rekkerd | 2026-12-15 | Arturia launches Mix VOCALS vocal processor in collaboration with Yoad Nevo | https://rekkerd.org/arturia-launches-mix-vocals-vocal-processor-in-collaboration-with-yoad-nevo/
 - news | Rekkerd | 2026-12-15 | Dawesome LOVE 2 granular multi-effect plugin on sale for $42 USD | https://rekkerd.org/dawesome-love-2-granular-multi-effect-plugin-on-sale/
+- news | Rekkerd | 2026-12-16 | Sero Sounds releases Jeju_Geomungo sample library | https://rekkerd.org/sero-sounds-releases-jeju_geomungo-sample-library/
 - news | Synth Anatomy | 2026-12-15 | Baby Audio BA-Connect: a modular synth playground without the virtual Eurorack look and feel | https://synthanatomy.com/2026/12/baby-audio-ba-connect-modular-synth-playground-without-the-virtual-eurorack-look-and-feel.html
 - news | Synth Anatomy | 2026-12-15 | Akai MPC OS 3.11: intelligent sampling, expanded synthesis, and deeper sequencing | https://synthanatomy.com/2026/12/akai-mpc-os-3-11-intelligent-sampling-expanded-synthesis-and-deeper-sequencing.html
 - news | Synth Anatomy | 2026-12-15 | u-he Tyrell Pro is now in public beta: the popular free synth plugin Tyrell N6 gets a big brother | https://synthanatomy.com/2026/12/u-he-tyrell-pro-the-popular-free-synth-plugin-tyrell-n6-gets-a-big-brother.html

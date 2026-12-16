@@ -1,4 +1,4 @@
-# japan — 2026-12-16 (Tokyo) — 79 items
+# japan — 2026-12-16 (Tokyo) — 85 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-12-14 | Tankan (Dec.): Comprehensive Data Set | https://www.boj.or.jp/en/statistics/tk/tankan12b.htm
@@ -57,6 +57,8 @@
 - news | Nikkei Asia |  | Malaysia's KK Mart bets on 'midnight economy' as it goes public | https://asia.nikkei.com/editor-s-picks/interview/malaysia-s-kk-mart-bets-on-midnight-economy-as-it-goes-public
 - news | Nikkei Asia |  | Japan's Takaichi speaks with Xi for 90 seconds at G20 | https://asia.nikkei.com/politics/international-relations/japan-s-takaichi-speaks-with-xi-for-90-seconds-at-g20
 - news | Nikkei Asia |  | Trump and Xi pledge chip cooperation at final summit of year, China says | https://asia.nikkei.com/spotlight/trump-xi-summit/trump-and-xi-pledge-chip-cooperation-at-final-summit-of-year-china-says
+- news | Nikkei Asia |  | AI raises hiring bar as Philippine BPO industry shifts toward skilled jobs | https://asia.nikkei.com/business/business-trends/ai-raises-hiring-bar-as-philippine-bpo-industry-shifts-toward-skilled-jobs
+- news | Nikkei Asia |  | Japan's Takaichi speaks with Xi for 90 seconds at G20 | https://asia.nikkei.com/politics/international-relations/japan-china-tensions/japan-s-takaichi-speaks-with-xi-for-90-seconds-at-g20
 - news | The Japan Times | 2026-12-15 | Takaichi meets with Trump ahead of U.S.-China summit on G20 sidelines | https://www.japantimes.co.jp/news/2026/12/16/japan/politics/takaichi-trump-g20-us-japan/
 - news | The Japan Times | 2026-12-16 | Spies across Europe see Russia wanting chaos without wider war | https://www.japantimes.co.jp/news/2026/12/16/world/politics/spies-europe-russia-chaos-war/
 - news | The Japan Times | 2026-12-16 | World leaders look past Trump at G20 that put him at its center | https://www.japantimes.co.jp/news/2026/12/16/world/politics/world-leaders-trump-g20/
@@ -79,4 +81,8 @@
 - news | The Japan Times | 2026-12-16 | Bank of Japan set to take rates to 31-year high | https://www.japantimes.co.jp/business/2026/12/16/economy/boj-dec-meeting-preview/
 - news | The Japan Times | 2026-12-16 | Xi finds opening among U.S. allies in strategy to shape AI rules | https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/politics/china-xi-us-allies-ai-rules/
 - news | The Japan Times | 2026-12-16 | Nearly half of municipalities welcome new disaster alerts, survey shows | https://www.japantimes.co.jp/news/2026/12/16/japan/japan-disaster-alerts/
+- news | The Japan Times | 2026-12-16 | Japan’s ‘Rikuryu’ Olympic figure-skating pairs champions announce marriage | https://www.japantimes.co.jp/sports/2026/12/16/rikuryu-marriage/
 - news | The Japan Times | 2026-12-16 | Nvidia’s Huang admitted to sex with more foreign women, report says | https://www.japantimes.co.jp/business/2026/12/16/tech/nvidia-huang-sex-foreign-women/
+- news | The Japan Times | 2026-12-16 | The master of ‘Midnight Diner’ gets to blossom at last | https://www.japantimes.co.jp/culture/2026/12/16/tv-streaming/midnight-diner-season-six/
+- news | The Japan Times | 2026-12-16 | 2026 was a quietly surprising year for high-ranked men in sumo | https://www.japantimes.co.jp/sports/2026/12/16/sumo/2026-sumo-aonishiki-onosato/
+- news | The Japan Times | 2026-12-16 | Japan’s trade deficit widens as energy imports offset exports | https://www.japantimes.co.jp/business/2026/12/16/economy/trade-deficit-november/

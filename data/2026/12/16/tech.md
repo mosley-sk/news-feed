@@ -1,4 +1,4 @@
-# tech — 2026-12-16 (Tokyo) — 195 items
+# tech — 2026-12-16 (Tokyo) — 211 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-15 | Impact: Apple Delays AI Always Listening Features | https://www.404media.co/impact-apple-delays-ai-always-listening-features/
@@ -42,6 +42,7 @@
 - blog | Simon Willison | 2026-12-15 | datasette-agent-sandbox 0.1a0 | https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/
 - blog | Simon Willison | 2026-12-15 | datasette-agent-sandbox-sprites 0.1a0 | https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/
 - blog | Simon Willison | 2026-12-15 | Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) | https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/
+- blog | Simon Willison | 2026-12-16 | datasette 1.0a49 | https://simonwillison.net/2026/Dec/16/datasette/
 - news | TechCrunch | 2026-12-15 | Freebuff raises $15M as it bets ads can pay for free AI tools | https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/
 - news | TechCrunch | 2026-12-15 | MetLife confirms data breach after November cyberattack | https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/
 - news | TechCrunch | 2026-12-15 | Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays | https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/
@@ -60,6 +61,7 @@
 - news | TechCrunch | 2026-12-16 | Cash cow? Halter’s smart collars now have it valued at $5.3B | https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/
 - news | TechCrunch | 2026-12-16 | Three former Sequoia investors raise $335M to make 20 bets on Indian founders | https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/
 - news | TechCrunch | 2026-12-16 | Meta brings Muse to India after forcing Instinct off WhatsApp | https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/
+- news | TechCrunch | 2026-12-16 | Vanta lays off 16% of staff, CEO says company got more sluggish as it grew | https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/
 - news | Techmeme | 2026-12-15 | Global crime groups are targeting AI chips and crypto hardware via US cargo theft, often in transit; in November 2025, $3.8M of Supermicro servers disappeared (Bloomberg) | https://www.techmeme.com/261215/p25#a261215p25
 - news | Techmeme | 2026-12-15 | Auckland-founded Halter, which makes AI cow collars for remote herding, raised a $255M Series F co-led by Iconiq, DST, and Blackbird at a $5.3B valuation (Rebecca Torrence/Bloomberg) | https://www.techmeme.com/261215/p26#a261215p26
 - news | Techmeme | 2026-12-15 | Tel Aviv-based AI testing startup Irregular raised $200M led by Greenoaks at a $1.5B valuation to expand its ~60-person staff and upgrade testing environments (Samantha Subin/CNBC) | https://www.techmeme.com/261215/p27#a261215p27
@@ -97,6 +99,11 @@
 - news | Techmeme | 2026-12-16 | Sources: Fireworks AI, which helps developers run and train open-source models, has been in talks to raise funding at a ~$32B valuation, up from $17.5B in July (The Information) | https://www.techmeme.com/261216/p1#a261216p1
 - news | Techmeme | 2026-12-16 | Meta launches its AI agent Muse on iOS in India, with an Android rollout to follow; Muse will be available on WhatsApp, which has more than 500M users in India (TechCrunch) | https://www.techmeme.com/261216/p2#a261216p2
 - news | Techmeme | 2026-12-16 | US trade data: Malaysia led US exports of "digital processing units", including Nvidia AI servers, with 16.2% of the global total in the first 10 months of 2026 (Matthew Boesler/Bloomberg) | https://www.techmeme.com/261216/p3#a261216p3
+- news | Techmeme | 2026-12-16 | At a House China committee hearing with TikTok US's chief security officer, several lawmakers questioned whether the app is truly free of ByteDance's influence (Elena Eisenstadt/Bloomberg) | https://www.techmeme.com/261216/p4#a261216p4
+- news | Techmeme | 2026-12-16 | Manifest, which develops a framework called Harbor to measure and improve AI agent performance, raised a $60M seed co-led by a16z and Laude Ventures (@manifesthq) | https://www.techmeme.com/261216/p5#a261216p5
+- news | Techmeme | 2026-12-16 | Chinese state media: at a private dinner after the G20 summit, President Trump told President Xi Jinping the US was willing to export more chips to China (Bloomberg) | https://www.techmeme.com/261216/p6#a261216p6
+- news | Techmeme | 2026-12-16 | Filings: Oracle will refund customers ~$13.3B in "certain pre-payments" after the US Commerce Department restricted Chinese companies' access to chips overseas (Rafe Rosner-Uddin/Financial Times) | https://www.techmeme.com/261216/p7#a261216p7
+- news | Techmeme | 2026-12-16 | OpenAI's Skydive could make computers far easier to use for people with disabilities and help a much larger group struggling with everyday computing tasks (Casey Newton/Platformer) | https://www.techmeme.com/261216/p8#a261216p8
 - news | The Register | 2026-12-15 | Backblaze says AI hard disk shortage limits its choice of drives | https://www.theregister.com/storage/2026/12/15/backblaze-says-ai-hard-disk-shortage-limits-its-choice-of-drives/5316684
 - news | The Register | 2026-12-15 | Data-grabbing grinches target Sainsbury's Christmas food orders | https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723
 - news | The Register | 2026-12-15 | Apple delays Watch features that overheard more than wearers bargained for | https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696
@@ -111,6 +118,7 @@
 - news | The Register | 2026-12-15 | Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets | https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858
 - news | The Register | 2026-12-16 | OpenAI floats a technique that makes exploits become more effective as they run | https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880
 - news | The Register | 2026-12-16 | Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack | https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920
+- news | The Register | 2026-12-16 | Some RIPE Atlas location reports have been off the map for years | https://www.theregister.com/networks/2026/12/16/some-ripe-atlas-location-reports-have-been-off-the-map-for-years/5316927
 - news | The Verge | 2026-12-15 | Spotify announces a new Audiobooks Plus plan with an extra 30 hours of listening | https://www.theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening
 - news | The Verge | 2026-12-15 | Apple begins shipping Mac Minis assembled in Houston | https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston
 - news | The Verge | 2026-12-15 | Tesla gets the green light for FSD rollout in Europe | https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout
@@ -136,6 +144,14 @@
 - news | Wired | 2026-12-15 | Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying Powers | https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/
 - news | Wired | 2026-12-15 | Tesla Driver Assistance Gets the Green Light in Europe—With a More Honest Name | https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/
 - news | Wired | 2026-12-15 | Border Patrol Agent Charged With Murder in Alex Pretti’s Killing | https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/
+- news | Wired | 2026-12-16 | Vimeo Promo Codes: 40% Off This December 2026 | https://www.wired.com/story/vimeo-promo-code/
+- news | Wired | 2026-12-16 | HBO Max Promo Code: 50% Off | December 2026 | https://www.wired.com/story/max-promo-code/
+- news | Wired | 2026-12-16 | Total Wireless Promo Codes & Deals: 50% Off Select Plans | https://www.wired.com/story/total-wireless-promo-code/
+- news | Wired | 2026-12-16 | Therabody Promo Codes: 15% Off December 2026 | https://www.wired.com/story/therabody-promo-code/
+- news | Wired | 2026-12-16 | Mountain Hardwear Coupon Code 15% Off December 2026 | https://www.wired.com/story/mountain-hardwear-promo-codes/
+- news | Wired | 2026-12-16 | Motorola Coupon Code for December 2026 | https://www.wired.com/story/motorola-coupon-code/
+- news | Wired | 2026-12-16 | Alo Discount Code: 20% Off December 2026 | https://www.wired.com/story/alo-yoga-discount-code/
+- news | Wired | 2026-12-16 | Groupon Promo Codes: 60% Off in December 2026 | https://www.wired.com/story/groupon-promo-code/
 - preprint | arXiv cs.RO (robotics) | 2026-12-16 | Adaptation by design in piezoelectric architected materials | https://arxiv.org/abs/2612.23027
 - preprint | arXiv cs.RO (robotics) | 2026-12-16 | Autonomous Intracardiac Echocardiography View Acquisition by Closed-loop Robotic Control from Catheter-tip Ultrasound | https://arxiv.org/abs/2612.23042
 - preprint | arXiv cs.RO (robotics) | 2026-12-16 | AGCCD: Agentic Gripper and Controller Co-Design with Causal Failure Tracing | https://arxiv.org/abs/2612.23116
