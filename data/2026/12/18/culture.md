@@ -1,0 +1,59 @@
+# culture — 2026-12-18 (Tokyo) — 56 items
+# kind | source | published | title | link
+
+- news | Mashable | 2026-12-17 | The more smart glasses I try, the more I think Apple Vision Pro got it right the first time | https://mashable.com/tech/opinion-apple-vision-pro-got-it-right
+- news | Mashable | 2026-12-17 | Save $1,815.70 on 1 year of Autodesk AutoCAD | https://mashable.com/tech/dec-17-autodesk-autocad-1-year-subscription
+- news | Mashable | 2026-12-17 | Finish your holiday shopping with a $15 BJ’s membership | https://mashable.com/life/dec-17-one-year-the-club-card-membership-with-bj
+- news | Mashable | 2026-12-17 | How to watch 49ers vs. Chargers in the NFL online for free | https://mashable.com/entertainment/49ers-chargers-2026-nfl-live-stream-for-free
+- news | Mashable | 2026-12-17 | Say goodbye to all the tech that died in 2026 | https://mashable.com/tech/tech-that-died-2026
+- news | Mashable | 2026-12-17 | AI accounts are stealing women creators videos, bedrooms and all | https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos
+- news | Mashable | 2026-12-17 | Whats new to streaming this week? (Dec. 18, 2026) | https://mashable.com/entertainment/new-to-streaming-december-18
+- news | Mashable | 2026-12-17 | How to optimize your Hinge profile for cuffing season, according to Hinge Labs data | https://mashable.com/life/how-to-optimize-your-hinge-profile-for-cuffing-season-according-to-hinge
+- news | Mashable | 2026-12-17 | The 30 best last-minute gifts that will arrive in time for Christmas | https://mashable.com/tech/last-minute-gifts-that-arrive-before-christmas
+- news | Mashable | 2026-12-17 | The Fire TV Stick HD is back on sale at Amazon — save $22 for Christmas | https://mashable.com/tech/dec-17-fire-stick-hd-last-minute-deal
+- news | Mashable | 2026-12-17 | This beginner-friendly DJI Mini 3 drone is over $100 off at Amazon | https://mashable.com/tech/dec-17-dji-mini-3-drone-last-minute-deal
+- news | Mashable | 2026-12-17 | Winx Club Fairy Diary Collectible Cards have never been cheaper: Save $2.49 this Christmas | https://mashable.com/life/dec-17-winx-club-fairy-diary-trading-cards-deal
+- news | Mashable | 2026-12-17 | DeLonghis stylish Dedica Maestro Plus espresso machine is 50% off at Amazon | https://mashable.com/life/dec-17-delonghi-dedica-maestro-plus-espresso-machine-deal
+- news | Mashable | 2026-12-17 | Seth Meyers recaps Trumps G20 summit including constant napping, Trump merch, and $3 tap water | https://mashable.com/entertainment/seth-meyers-trump-g20-summit-recap
+- news | Mashable | 2026-12-17 | Grubhub and Taco Bell are dropping a free heated doormat to keep your delivery warm: How to claim | https://mashable.com/life/grubhub-taco-bell-free-heated-doormat-giveaway-how-to-claim
+- news | Mashable | 2026-12-17 | Last-minute Pokémon deals: Shop 30th Celebration, Mega Forces Tins, Ascended Heroes, Lego, and more | https://mashable.com/life/best-last-minute-christmas-pokemon-deals-2026
+- news | Mashable | 2026-12-17 | Avengers: Doomsday cast recapping the MCU in under 4 minutes is hilariously chaotic | https://mashable.com/entertainment/avengers-doomsday-cast-mcu-recap
+- news | Mashable | 2026-12-17 | Krillion answers today: One in a Krillion questions, answers for Dec. 17, 2026 | https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-17-2026
+- news | Mashable | 2026-12-17 | Every Pokémon is now available on Pokémon Center’s 30th Celebration T-Shirts: How it works | https://mashable.com/life/pokemon-custom-30th-celebration-t-shirts-how-it-works
+- news | Mashable | 2026-12-17 | Elon Musk gets green light to give every kid in America a SpaceX share | https://mashable.com/tech/elon-musk-spacex-shares-lockup-waiver
+- news | Mashable | 2026-12-17 | Pokémon TCGs Delta Reign Elite Trainer Box is under market price — save over $75 at Walmart | https://mashable.com/life/dec-17-pokemon-tcg-30th-delta-reign-elite-trainer-box-deal
+- news | Mashable | 2026-12-17 | The Fitbit Air is $10 off at Amazon, hitting a new record-low price before Christmas | https://mashable.com/tech/dec-17-fitbit-air-last-minute-deal
+- news | Mashable | 2026-12-17 | Astronomers think theyve found the heart of a galaxy within our galaxy | https://mashable.com/science/milky-way-merger-omega-centauri
+- news | Mashable | 2026-12-17 | MacBook Neo on sale: Score the MacBook Neo for $629 at Amazon ($70 off) | https://mashable.com/tech/dec-17-apple-macbook-neo-last-minute-deal
+- news | Mashable | 2026-12-17 | Magic: The Gatherings Star Trek Bundle is close to its lowest-ever Amazon price — save $20 with last-minute deal | https://mashable.com/life/dec-17-magic-the-gathering-star-trek-bundle-deal
+- news | Mashable | 2026-12-17 | Google Search now limits results if you arent signed in | https://mashable.com/tech/google-search-limit-results
+- news | Mashable | 2026-12-17 | Pokémon just dropped new Pikachu, Jigglypuff, and Gengar Crocs with 3D accents: Where to buy | https://mashable.com/life/pokemon-crocs-pikachu-jigglypuff-gengar-where-to-buy
+- news | Mashable | 2026-12-17 | Kraft Singles is selling a limited-edition heated seat cushion shaped like a slice of cheese: How to buy | https://mashable.com/life/kraft-singles-bun-melter-heated-seat-cushion-how-to-buy
+- news | Mashable | 2026-12-17 | What retailers are hosting last-minute holiday sales? Amazon, Best Buy, Target, and lots more. | https://mashable.com/life/last-minute-holiday-sales-2026
+- news | Mashable | 2026-12-17 | Amazon to host last-minute holiday sale: Super Saturday and Super Sunday | https://mashable.com/tech/amazon-super-saturday-super-sunday-sale-everything-to-know
+- news | Mashable | 2026-12-17 | Best gifts for mom 2026: 60+ super thoughtful gift ideas that are as special as she is | https://mashable.com/life/best-gift-ideas-for-mom
+- news | Mashable | 2026-12-17 | Best gifts for your wife: 33 unique ideas for your leading lady | https://mashable.com/gifts/best-gifts-for-wife
+- news | Mashable | 2026-12-17 | 50+ gift ideas that gamers would actually want as gifts | https://mashable.com/gifts/best-gifts-for-gamers
+- news | Mashable | 2026-12-17 | The Third Parent trailer teases a nightmarish home invasion | https://mashable.com/entertainment/the-third-parent-trailer
+- news | Mashable | 2026-12-17 | Google is fixing a major issue with Pixel 11 Magic Capture | https://mashable.com/tech/google-pixel-11-photos-magic-capture-24-hour-warning
+- news | Mashable | 2026-12-17 | Microsoft explains what caused weekend Azure outage | https://mashable.com/tech/microsoft-explains-azure-outage-dec-2026
+- news | Polygon | 2026-12-17 | When to Take a Bathroom Break During 'Avengers: Doomsday' Without Missing Anything Big | https://www.polygon.com/avengers-doomsdays-funniest-joke-is-your-cue-to-use-the-restroom/
+- news | Polygon | 2026-12-17 | The Game Awards 2026 Officially Set Massive New Viewership Record | https://www.polygon.com/game-awards-tga-2026-viewers-numbers/
+- news | Polygon | 2026-12-17 | All Cheat Codes in GTA 6 | https://www.polygon.com/gta-6-cheat-codes-list-unlock/
+- news | Polygon | 2026-12-17 | After 3 Hours, Clutch Isn’t Quite the Forza Horizon Replacement We Expected Yet | https://www.polygon.com/clutch-hands-on-preview/
+- news | Polygon | 2026-12-17 | Keanu Reeves Teases His Cyberpunk 2077 Comeback, ‘It’s Going to Be F***ing Good’ | https://www.polygon.com/keanu-reeves-cybperunk-night-city-stories-johnny-silverhand-return/
+- news | Polygon | 2026-12-17 | These GTA 6 Fans Swear The Game Abuses Lucia More Than Jason | https://www.polygon.com/gta-6-lucia-theory-explained/
+- news | Polygon | 2026-12-17 | Lucasfilm Quietly Pushes Star Wars Andor Prequel Back to 2028 | https://www.polygon.com/star-wars-andor-prequel-delayed-to-2028/
+- news | Polygon | 2026-12-17 | Sega’s Massive Like a Dragon Spinoff Is Officially Playable Now Ahead of 2027 Release | https://www.polygon.com/stranger-than-heaven-playable-prologue-released/
+- news | Polygon | 2026-12-17 | Steven Spielberg's Sci-Fi Box Office Flop Gets a Second Life as an Awards Contender | https://www.polygon.com/2026-screen-awards-nominees/
+- news | Polygon | 2026-12-17 | Life Is Strange’s Spiritual Successor Officially Lands a TV Show | https://www.polygon.com/lost-records-bloom-and-rage-tv-show-announced-life-is-strange-dont-nod/
+- news | Rolling Stone | 2026-12-17 | Real Young and Lazy Horse Are Ready to Conquer the World | https://www.rollingstone.com/music/music-features/real-young-lazy-horse-conquer-the-world-1235677346/
+- news | Rolling Stone | 2026-12-17 | Sling TV Review: A Flexible, Affordable Way to Free Yourself from Cable for Good | https://www.rollingstone.com/product-recommendations/streaming/sling-tv-honest-review-983670/
+- news | Rolling Stone | 2026-12-17 | Harvey Goldsmith, Famed British Concert Promoter and Live Aid Organizer, Dead at 80 | https://www.rollingstone.com/music/music-news/harvey-goldsmith-live-aid-concert-promoter-dead-obit-1235678044/
+- news | Rolling Stone | 2026-12-17 | Leonardo DiCaprio to Narrate Documentary About Late, Legendary Amazon Activist Chief Raoni | https://www.rollingstone.com/tv-movies/tv-movie-news/leonardo-dicaprio-documentary-amazon-activist-chief-raoni-1235678015/
+- news | Rolling Stone | 2026-12-17 | ‘Disgust’: Republicans Slam Trump as House Overrides Epstein Veto | https://www.rollingstone.com/politics/politics-news/republicans-slam-trump-veto-epstein-files-bill-1235678086/
+- news | Rolling Stone | 2026-12-17 | Jimmy Jam and Terry Lewis to Be Honored by Recording Academy During Grammy Week | https://www.rollingstone.com/music/music-news/jimmy-jam-terry-lewis-recording-academy-grammy-week-1235678131/
+- news | Rolling Stone | 2026-12-17 | How Independent Artists Can Build a Release Strategy | https://www.rollingstone.com/product-recommendations/lifestyle/how-to-release-music-distrokid-1235677581/
+- news | Rolling Stone | 2026-12-17 | DIRECTV Is Offering Family-Friendly Channels for Just $16 a Month for the First Two Months | https://www.rollingstone.com/product-recommendations/streaming/directv-mykids-genre-pack-channels-price-deals-1235677470/
+- news | Rolling Stone | 2026-12-17 | The Best Infrared Saunas to Relax and Recharge at Home | https://www.rollingstone.com/product-recommendations/lifestyle/best-infrared-saunas-1234932135/
+- news | Rolling Stone | 2026-12-17 | Watch Phoebe Bridgers Reimagine ‘Lost Weekend’ Tracks in Ethereal ‘Live at Electric Lady’ Set | https://www.rollingstone.com/music/music-news/phoebe-bridgers-electric-lady-1235678126/

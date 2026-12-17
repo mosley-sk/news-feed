@@ -1,0 +1,56 @@
+# science — 2026-12-18 (Tokyo) — 53 items
+# kind | source | published | title | link
+
+- journal | Nature | 2026-12-17 | What does Jason Arday’s death mean for sociology? | https://www.nature.com/articles/d41586-026-03873-8
+- journal | Nature | 2026-12-17 | Science in 2027: the discoveries to watch for in the coming year | https://www.nature.com/articles/d41586-026-03975-3
+- journal | Nature | 2026-12-17 | Retinas, robots and rainforests: experts explain a year of remarkable science | https://www.nature.com/articles/d41586-026-03860-z
+- journal | Nature | 2026-12-17 | Descriptor-guided coordination engineering for perovskite–CIGS tandems | https://www.nature.com/articles/s41586-026-11536-x
+- journal | Nature | 2026-12-17 | AI flags hundreds of papers with data seemingly created by random number generators | https://www.nature.com/articles/d41586-026-04116-6
+- journal | Nature Communications | 2026-12-17 | High-performance wavelength division multiplexers enabled by co-optimized inverse design | https://www.nature.com/articles/s41467-026-80061-2
+- journal | Nature Communications | 2026-12-17 | Zinc finger protein 469 (ZNF469) deletion attenuates inflammation and fibrosis in mice | https://www.nature.com/articles/s41467-026-80422-x
+- journal | Nature Communications | 2026-12-17 | Polyols regulate colloidal electrolytes to enhance high temperature performance of aqueous zinc metal batteries | https://www.nature.com/articles/s41467-026-79955-y
+- journal | Nature Communications | 2026-12-17 | All-in-one dual-band crosstalk-free thermal meta-emitter for infrared anticounterfeiting and security | https://www.nature.com/articles/s41467-026-80660-z
+- journal | Nature Communications | 2026-12-17 | Facet-associated bidirectional lattice-oxygen redox at Cu/CeO 2 interfaces | https://www.nature.com/articles/s41467-026-80967-x
+- journal | Nature Communications | 2026-12-17 | Author Correction: Ultrahigh-power-density flexible piezoelectric energy harvester based on freestanding ferroelectric oxide thin films | https://www.nature.com/articles/s41467-026-79814-w
+- journal | Nature Communications | 2026-12-17 | Structural basis for glutaminase-enabled function of Best3 as a Ca 2+ -activated anion channel | https://www.nature.com/articles/s41467-026-80352-8
+- news | New Scientist | 2026-12-17 | Explosive volcano may have caused ancient AMOC shutdown | https://www.newscientist.com/article/2604869-explosive-volcano-may-have-caused-ancient-amoc-shutdown/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-17 | Hackers are coming for quantum computers, warns the FBI | https://www.newscientist.com/article/2605032-hackers-are-coming-for-quantum-computers-warns-the-fbi/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-17 | Covid restrictions caused a major flu strain to go extinct | https://www.newscientist.com/article/2605114-covid-restrictions-caused-a-major-flu-strain-to-go-extinct/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | Phys.org | 2026-12-17 | Honeybee ejaculate helps fight deadly fungus | https://phys.org/news/2026-12-honeybee-ejaculate-deadly-fungus.html
+- news | Phys.org | 2026-12-17 | India's 'forever chemicals' boom with few safeguards | https://phys.org/news/2026-12-india-chemicals-boom-safeguards.html
+- news | Phys.org | 2026-12-17 | What makes a blind date successful? What I learned from couples on a reality TV show | https://phys.org/news/2026-12-date-successful-couples-reality-tv.html
+- news | Phys.org | 2026-12-17 | Rare 1,000-year-old 'magic bowls' unearthed in Ramla in central Israel | https://phys.org/news/2026-12-rare-year-magic-bowls-unearthed.html
+- news | Phys.org | 2026-12-17 | How declassified CIA images are helping save the world's biggest mangrove forest | https://phys.org/news/2026-12-declassified-cia-images-world-biggest.html
+- news | Phys.org | 2026-12-17 | Why painful experiences can feel unfinished long after they end | https://phys.org/news/2026-12-painful-unfinished.html
+- news | Phys.org | 2026-12-17 | Rebuilt skull gives ancient Swiss sea predator Helveticosaurus a leopard seal profile | https://phys.org/news/2026-12-rebuilt-skull-ancient-swiss-sea.html
+- news | Phys.org | 2026-12-17 | Giant panda pee could contain secrets to support the species' conservation | https://phys.org/news/2026-12-giant-panda-pee-secrets-species.html
+- news | Phys.org | 2026-12-17 | Growing hearts in heartless embryos: A potential new approach to addressing the donor organ shortage | https://phys.org/news/2026-12-hearts-heartless-embryos-potential-approach.html
+- news | Phys.org | 2026-12-17 | How couples can balance family traditions during the holidays while building a household of their own | https://phys.org/news/2026-12-couples-family-traditions-holidays-household.html
+- news | Phys.org | 2026-12-17 | Weather systems increase heat release from the ocean to the atmosphere worldwide | https://phys.org/news/2026-12-weather-ocean-atmosphere-worldwide.html
+- news | Phys.org | 2026-12-17 | Part of the pituitary gland originated as a paired organ in the mouth, fish fossils suggest | https://phys.org/news/2026-12-pituitary-gland-paired-mouth-fish.html
+- news | Phys.org | 2026-12-17 | Far from passive, sea sponges actively sense ocean currents | https://phys.org/news/2026-12-passive-sea-sponges-ocean-currents.html
+- news | Phys.org | 2026-12-17 | Less smoke doesn't always mean cleaner air | https://phys.org/news/2026-12-doesnt-cleaner-air.html
+- news | Phys.org | 2026-12-17 | What drives procrastination? New research does the math | https://phys.org/news/2026-12-procrastination-math.html
+- news | Phys.org | 2026-12-17 | Can you trust that glowing product review? Here's how to make smarter shopping decisions | https://phys.org/news/2026-12-product-smarter-decisions.html
+- news | Phys.org | 2026-12-17 | Mothers are carrying more of the Christmas mental load, new research finds | https://phys.org/news/2026-12-mothers-christmas-mental.html
+- news | Phys.org | 2026-12-17 | LIGO, Virgo and KAGRA detect nearly 500 gravitational-wave signals | https://phys.org/news/2026-12-ligo-virgo-kagra-gravitational.html
+- news | Phys.org | 2026-12-17 | Why chasing clicks with polarizing content can cost news publishers their subscribers | https://phys.org/news/2026-12-clicks-polarizing-content-news-publishers.html
+- news | Phys.org | 2026-12-17 | An accidental discovery 50 years ago showed we don't just hear with our ears | https://phys.org/news/2026-12-accidental-discovery-years-dont-ears.html
+- news | Phys.org | 2026-12-17 | 14 writers collaborated on a new kind of climate story—here's what they learned | https://phys.org/news/2026-12-writers-collaborated-kind-climate-story.html
+- news | Phys.org | 2026-12-17 | Consuming vegetables grown with treated human urine is safe, study shows | https://phys.org/news/2026-12-consuming-vegetables-grown-human-urine.html
+- news | Phys.org | 2026-12-17 | Research develops innovative way of putting communities at the heart of environmental decision-making | https://phys.org/news/2026-12-communities-heart-environmental-decision.html
+- news | Phys.org | 2026-12-17 | Free returns let online shoppers delay their final purchase decisions, changing how people make choices | https://phys.org/news/2026-12-free-online-shoppers-delay-decisions.html
+- news | Phys.org | 2026-12-17 | From dinosaurs to owls: The 170-million-year evolution of leg feathers | https://phys.org/news/2026-12-dinosaurs-owls-million-year-evolution.html
+- news | Phys.org | 2026-12-17 | Jingle all the way to school? When it comes to Christmas and other holidays, schools walk a fine line | https://phys.org/news/2026-12-jingle-school-christmas-holidays-schools.html
+- news | Phys.org | 2026-12-17 | Study links a La Niña-like Pacific Ocean trend to western wildfire growth | https://phys.org/news/2026-12-links-la-nia-pacific-ocean.html
+- news | Phys.org | 2026-12-17 | Hera closes in on worldlet in motion | https://phys.org/news/2026-12-hera-worldlet-motion.html
+- news | Phys.org | 2026-12-17 | 'The tone of a robot': What early childhood educators think about using AI | https://phys.org/news/2026-12-tone-robot-early-childhood-ai.html
+- news | Phys.org | 2026-12-17 | Scanning tunneling microscopy reveals quadruple spin-texture locking in an altermagnet | https://phys.org/news/2026-12-scanning-tunneling-microscopy-reveals-quadruple.html
+- news | ScienceDaily top science | 2026-12-17 | Ancient cave walls have been hiding human DNA for thousands of years | https://www.sciencedaily.com/releases/2026/12/261213004702.htm
+- news | ScienceDaily top science | 2026-12-17 | NASA’s Roman Space Telescope just captured 300 million stars in a single image | https://www.sciencedaily.com/releases/2026/12/261212012820.htm
+- news | ScienceDaily top science | 2026-12-17 | Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength | https://www.sciencedaily.com/releases/2026/12/261216061907.htm
+- news | ScienceDaily top science | 2026-12-17 | Astronomers accidentally discover the most chemically pristine galaxy ever seen | https://www.sciencedaily.com/releases/2026/12/261217005624.htm
+- news | ScienceDaily top science | 2026-12-17 | Ancient “penis worms” hold genetic secrets from the dawn of animal life | https://www.sciencedaily.com/releases/2026/12/261217005629.htm
+- news | ScienceDaily top science | 2026-12-17 | Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant | https://www.sciencedaily.com/releases/2026/12/261216074049.htm
+- news | ScienceDaily top technology | 2026-12-17 | A clever physics trick could capture the sunlight that solar panels miss | https://www.sciencedaily.com/releases/2026/12/261212075343.htm
+- news | ScienceDaily top technology | 2026-12-17 | Offshore wind farms are quietly reshaping the ocean floor on a massive scale | https://www.sciencedaily.com/releases/2026/12/261213004712.htm

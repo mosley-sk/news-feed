@@ -1,10 +1,10 @@
 # Candidates — 2026-12-18 (Tokyo) — last 24h
-# 1822 items collected, 1796 after mutes, 1630 distinct stories; top stories per section below.
+# 2245 items collected, 2214 after mutes, 1990 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (274 stories)
+## world (301 stories)
 - 10.0 | news,official | 5 sources: BBC World; The Guardian World; New York Times World; Al Jazeera +1 | 2026-12-16 | Two Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan | https://news.un.org/feed/view/en/story/2026/12/1169017
   > Two Nepalese peacekeepers were killed early on Wednesday when their position in the Golan – a demilitarised zone along the Israel-Syria border – was struck by fire from the Israel Defence Forces, UN Secretary-General António Guterres told journalists attending his final official press conference.
   also: https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria
@@ -14,33 +14,33 @@
 - 5.5 | news | 4 sources: Al Jazeera; France 24; The Verge; Wired | 2026-12-17 | TikTok hit with record $1.6 billion EU fine over ‘addictive’ design | https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features
   > TikTok has been fined €1.91 billion (about $1.6 billion) under the European Union's online protection laws for "neglecting the harmful impact of its addictive design" on its users. The European Commission says it found that TikTok features such as infinite scroll, autoplay, short videos, and personalised feeds lead to "excessive and compulsive use of the […]
   also: https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss https://www.france24.com/en/europe/20261217-eu-fines-tiktok-record-1-9-billion-euros-over-harmful-addictive-design
-- 5.5 | news | 4 sources: France 24; Japan Today; Al Jazeera; CNBC Top News | 2026-12-17 | Israeli strike kills 4 Nepalese peacekeepers at UN facility in Syria | https://www.france24.com/en/video/20261217-israeli-strike-kills-4-nepalese-peacekeepers-at-un-facility-in-syria
+- 5.5 | news | 4 sources: France 24; Al Jazeera; Japan Today; BBC World | 2026-12-17 | Trump vetoes Epstein files transparency bill minutes before deadline | https://www.france24.com/en/video/20261217-trump-vetoes-epstein-files-transparency-bill-minutes-before-deadline
+  > US President Donald Trump vetoed a bill that would have forced the release of more files on Jeffrey Epstein minutes before it was due to become law on Thursday, sparking fury among lawmakers who said they would vote on overriding his decision. His decision immediately drew criticism from across the political divide, forcing a potentially damaging showdown with lawmakers, who overwhelmingly…
+  also: https://www.france24.com/en/video/20261217-sickening-trump-vetoes-release-of-more-epstein-filessot https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss
+- 5.5 | news | 4 sources: France 24; Al Jazeera; Japan Today; CNBC Top News | 2026-12-17 | Israeli strike kills 4 Nepalese peacekeepers at UN facility in Syria | https://www.france24.com/en/video/20261217-israeli-strike-kills-4-nepalese-peacekeepers-at-un-facility-in-syria
   > Israeli forces killed four UN peacekeepers from Nepal on Wednesday in what it called an accidental strike inside Syria, posing an early challenge for Prime Minister Gadi Eisenkot as he tries to rehabilitate his country's global standing. The killings, which took place in an area of southern Syria occupied by Israel, drew condemnation, including from Nepali Prime Minister Balendra Shah.
-  also: https://japantoday.com/category/world/israeli-strike-in-syria-kills-2-nepalese-un-personnel-pm-voices-regret https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss
+  also: https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss https://japantoday.com/category/world/israeli-strike-in-syria-kills-2-nepalese-un-personnel-pm-voices-regret
 - 5.5 | news | 2 sources: BBC World; Japan Today | 2026-12-16 | Minnesota waits to see if immigration officer charged in Alex Pretti's death turns himself in | https://japantoday.com/category/world/minnesota-waits-to-see-if-the-immigration-officer-charged-in-alex-pretti%27s-death-turns-himself-in
-  > Minnesota authorities are waiting to see if a U.S. Border Patrol agent will turn himself in to face murder charges for shooting Alex Pretti during protests over the…
+  > Minnesota authorities are waiting to see if a U.S. Border Patrol agent will turn himself in to face murder charges for shooting Alex Pretti during protests…
   also: https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss
 - 5.0 | news | 1 sources: DW World | 2026-12-17 | ECB raises interest rates again amid Iran war energy inflation | https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-world-4025-rdf
   > The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the "energy shock that started in…
 - 4.5 | news | 2 sources: The Guardian World; France 24 | 2026-12-17 | Venezuela’s Nicolás Maduro returns to US court to press immunity claim | https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court
   > Deposed president and first lady Cilia Flores face Manhattan hearing on drug-trafficking and torture charges The former Venezuelan president Nicolás Maduro and…
   also: https://www.france24.com/en/americas/20261217-venezuela-maduro-wife-seek-dismissal-us-charges-on-immunity-grounds
+- 4.5 | news | 2 sources: France 24; New York Times World | 2026-12-17 | Zelensky gets EU show of support after Trump broadside | https://www.france24.com/en/video/20261217-zelensky-gets-eu-show-of-support-after-trump-broadside
+  > Ukraine's Volodymyr Zelensky said Thursday he wanted peace in 2027 as he met EU chiefs after accusing US President Donald Trump of "taking Russia's side" in…
+  also: https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html
 - 4.0 | news | 3 sources: The Guardian World; New York Times World; Al Jazeera | 2026-12-17 | Burnham’s plan to replace Lords with elected senate risks royal showdown | https://www.theguardian.com/politics/2026/dec/17/senate-nations-regions-replace-house-of-lords-andy-burnham-10-year-plan
   > PM plans to replace unelected peers with chamber of national and regional representatives voted for in general elections • UK politics live – latest updates…
   also: https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss
-- 4.0 | news | 3 sources: France 24; Japan Today; BBC World | 2026-12-17 | Trump vetoes Epstein files transparency bill minutes before deadline | https://www.france24.com/en/video/20261217-trump-vetoes-epstein-files-transparency-bill-minutes-before-deadline
-  > US President Donald Trump vetoed a bill that would have forced the release of more files on Jeffrey Epstein minutes before it was due to become law on…
-  also: https://www.france24.com/en/video/20261217-sickening-trump-vetoes-release-of-more-epstein-filessot https://japantoday.com/category/world/law-requiring-release-of-epstein-files-takes-effect-at-midnight-without-trump-action
+- 4.0 | news | 3 sources: Al Jazeera; Rolling Stone; France 24 | 2026-12-16 | Brazil’s Indigenous leader Chief Raoni laid to rest in Amazon rainforest | https://www.france24.com/en/americas/20261216-brazil-chief-raoni-amazon-funeral
+  > Brazilian Indigenous leader Raoni Metuktire, who spent five decades campaigning to protect the Amazon rainforest from illegal logging and mining, was buried on…
+  also: https://www.aljazeera.com/video/newsfeed/2026/12/17/indigenous-leader-chief-raoni-laid-to-rest-in-the-amazon-forest?traffic_source=rss https://www.rollingstone.com/tv-movies/tv-movie-news/leonardo-dicaprio-documentary-amazon-activist-chief-raoni-1235678015/
 - 4.0 | news | 1 sources: France 24 | 2026-12-17 | Surrogacy in the Philippines: Lack of legal framework leaves women vulnerable | https://www.france24.com/en/tv-shows/focus/20261217-surrogacy-in-the-philippines-lack-of-legal-framework-leaves-women-vulnerable
   > In April of this year, Philippine authorities detained a woman suspected to be the victim of an illegal surrogacy abroad. The broader issue came into light…
-- 4.0 | news | 3 sources: France 24; BBC World; The Guardian World | 2026-12-16 | Anger after French far-right party says it will attend tribute to Holocaust survivor | https://www.theguardian.com/world/2026/dec/16/french-far-right-tribute-holocaust-survivor-ginette-kolinka
-  > Family of Ginette Kolinka threaten to boycott state event in her memory if Marine Le Pen’s National Rally takes part A bitter row has erupted in France after…
-  also: https://www.france24.com/en/video/20261217-france-s-far-right-to-attend-auschwitz-survivor-tribute-despite-family-s-objection https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss
-- 4.0 | news | 3 sources: France 24; Al Jazeera; DW World | 2026-12-17 | With time running out, UN Security Council fails to break deadlock over UN chief | https://www.france24.com/en/video/20261217-with-time-running-out-un-security-council-fails-to-break-deadlock-over-un-chief
-  > The UN Security Council failed on Wednesday to agree a candidate to lead the UN, with the result of an 11th informal poll showing no agreement between major…
-  also: https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss https://www.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496?maca=en-rss-en-world-4025-rdf
 
-## japan (105 stories)
+## japan (108 stories)
 - 6.0 | news | 1 sources: Japan Today | 2026-12-17 | BOJ set for 3rd rate hike this year to 1.5% amid inflation concerns | https://japantoday.com/category/business/boj-set-for-3rd-rate-hike-this-year-to-1.5-amid-inflation-concerns
   > The Bank of Japan is expected to raise its benchmark interest rate from 1.25 percent to 1.5 percent at a two-day policy meeting starting Thursday in a bid…
 - 5.5 | news | 4 sources: The Japan Times; Nikkei Asia; New York Times World; Al Jazeera | 2026-12-16 | Philippine Senate to Vote on Vice President Sara Duterte’s Impeachment Trial | https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html
@@ -58,12 +58,19 @@
 - 3.0 | news | 1 sources: Nikkei Asia |  | Japan's Murata eyes AI agents as electronic devices become more complex | https://asia.nikkei.com/business/technology/artificial-intelligence/japan-s-murata-eyes-ai-agents-as-electronic-devices-become-more-complex
 - 3.0 | news | 1 sources: Nikkei Asia |  | Early Anthropic investor bets on Japan as physical AI hub | https://asia.nikkei.com/editor-s-picks/interview/early-anthropic-investor-bets-on-japan-as-physical-ai-hub
 
-## markets (127 stories)
+## markets (146 stories)
 - 6.0 | news | 3 sources: CNBC Top News; The Verge; Japan Today | 2026-12-16 | Over $200 million of stolen Nvidia chips recovered from cargo heist | https://www.theverge.com/tech/1057430/nvidia-chip-theft-california
   > The Fontana, California police department says that after tracking down a stolen tractor-trailer full of Nvidia chips last week as the driver fled on the freeway, it's now located a second stolen truckload of chips in Palmdale, California. Altogether they're said to be worth over $200 million at retail. However, the reports didn't specify what […]
   also: https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html https://japantoday.com/category/world/200-mn-of-nvidia-chips-found-in-stolen-us-truck-trailers
 - 5.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-17 | Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return | https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories
   > Shares of Nvidia climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.
+- 5.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-17 | Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing | https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories
+  > Commerce secretary says an indictment is coming “very soon” for former Megaspeed executive Alice Huang.
+- 4.5 | news | 2 sources: MarketWatch Top Stories; STAT News | 2026-12-17 | STAT+: mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer | https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/?utm_campaign=rss
+  > Merck and Moderna said the mRNA cancer vaccine that posted strong Phase 3 results in melanoma has also shown preliminary efficacy against a form of bladder cancer.
+  also: https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories
+- 4.0 | official | 1 sources: Federal Reserve press releases | 2026-12-17 | Federal Reserve Board issues enforcement action with former employee of Heritage State Bank | https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm
+  also: https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm
 - 4.0 | news | 3 sources: CNBC Top News; The Hollywood Reporter; Rolling Stone | 2026-12-16 | ‘Jimmy Kimmel Live!’ Locks in Another Year at ABC | https://www.rollingstone.com/tv-movies/tv-movie-news/jimmy-kimmel-live-renewed-another-year-2028-abc-1235677449/
   > A contract set in December 2025 scheduled the late-night series to remain on air through May 2027, a date that has now been extended through May 2028
   also: https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html https://www.hollywoodreporter.com/tv/tv-news/jimmy-kimmel-live-extends-abc-deal-with-budget-cuts-1236778701/
@@ -75,14 +82,8 @@
   > Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-17 | JPMorgan says banks are trading like there’s a recession coming | https://www.cnbc.com/2026/12/17/jpmorgan-says-banks-are-trading-like-theres-a-recession-coming.html
   > Worries about a slowdown are growing, but JPMorgan argues that "markets likely already price in a high probability of recession."
-- 3.0 | news | 1 sources: CNBC Top News | 2026-12-17 | JPMorgan's bankers for the ultra rich are getting a small army of AI agents | https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html
-  > JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.
-- 3.0 | news | 1 sources: CNBC Top News | 2026-12-17 | Anthropic's Daniela Amodei becomes the richest self-made woman in America | https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html
-  > Daniela Amodei, the co-founder and president of Anthropic, is now the richest self-made woman in America, worth roughly $32 billion.
-- 3.0 | news | 1 sources: CNBC Top News | 2026-12-17 | Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial | https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html
-  > The trial on the Merck and Moderna vaccine will continue as planned until more data mature for a final readout of the treatment regimen's efficacy.
 
-## tech (255 stories)
+## tech (290 stories)
 - 8.5 | news | 6 sources: CNBC Top News; Ars Technica; TechCrunch; Techmeme +2 | 2026-12-16 | The FTC says Google agreed to pay $1B and let parents and schools use Search without AI Mode, marking the largest COPPA settlement to date (Jody Godoy/Reuters) | https://www.techmeme.com/261216/p51#a261216p51
   > Jody Godoy / Reuters : The FTC says Google agreed to pay $1B and let parents and schools use Search without AI Mode, marking the largest COPPA settlement to date — Alphabet's (GOOGL.O) Google has agreed to pay $1 billion and let parents and schools use its online search engine without AI mode to settle claims …
   also: https://www.cnbc.com/2026/12/16/google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement.html https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/
@@ -97,6 +98,9 @@
   > Reuters : Sources: SpaceX is developing an AI chip with Broadcom, to be made by TSMC, not Terafab, as early as mid-2028, though its design may not be ready until 2029 — Elon Musk's SpaceX (SPCX.O) is developing an AI chip with Broadcom (AVGO.O), according to two people briefed on the plans, a move that could reduce SpaceX's reliance on Nvidia.
 - 5.0 | news | 1 sources: Techmeme | 2026-12-17 | Trump says Amazon and Microsoft will be allowed to sign the White House's voluntary AI safety accord, signed by Nvidia, OpenAI, Meta, and others in September (Reuters) | https://www.techmeme.com/261216/p70#a261216p70
   > Reuters : Trump says Amazon and Microsoft will be allowed to sign the White House's voluntary AI safety accord, signed by Nvidia, OpenAI, Meta, and others in…
+- 4.5 | news | 2 sources: TechCrunch; Techmeme | 2026-12-17 | Spotify now lets users upload their own audio to stream across devices and share with up to 10 people; uploads are capped at 10 hours on Free and 100 on Premium (Stevie Bonifield/The Verge) | https://www.techmeme.com/261217/p41#a261217p41
+  > Stevie Bonifield / The Verge : Spotify now lets users upload their own audio to stream across devices and share with up to 10 people; uploads are capped at 10…
+  also: https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/
 - 4.5 | news | 2 sources: Ars Technica; The Japan Times | 2026-12-17 | China says Trump vowed to ‘cooperate’ on chips at dinner with Xi | https://www.japantimes.co.jp/news/2026/12/17/world/politics/china-trump-chips-xi-dinner/
   > Vows of cooperation between U.S. President Donald Trump and Chinese leader Xi Jinping contrast Congress working to tighten export restrictions.
   also: https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/
@@ -113,21 +117,20 @@
   > Between 2023 and 2026, social robotics adopted large language models by placing them off the device; this critical review asks what that placement cost in…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-17 | Kinematic analysis of structural mechanics based on AI Agent | https://arxiv.org/abs/2612.25257
   > Kinematic analysis is a foundational task in structural mechanics for determining the geometric composition and stability of planar bar systems. This paper…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-17 | RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents | https://arxiv.org/abs/2612.25287
-  > Robot-use agents powered by foundation models have emerged as a promising paradigm for general-purpose robotic manipulation, bringing strong reasoning and…
 
-## science (165 stories)
-- 4.5 | journal | 1 sources: Nature | 2026-12-16 | Why science needs a new deal with technology companies | https://www.nature.com/articles/d41586-026-04047-2
-  > Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04047-2 As research partnerships between academia and social media platforms expand to include AI firms, scientists urgently need clear ground rules to protect scientific independence.
-  also: https://www.nature.com/articles/d41586-026-04043-6 https://www.nature.com/articles/d41586-026-04035-6
+## science (217 stories)
+- 4.5 | journal | 1 sources: Nature | 2026-12-17 | Descriptor-guided coordination engineering for perovskite–CIGS tandems | https://www.nature.com/articles/s41586-026-11536-x
+  > Nature, Published online: 17 December 2026; doi:10.1038/s41586-026-11536-x Descriptor-guided coordination engineering for perovskite–CIGS tandems
 - 4.5 | journal | 1 sources: Nature | 2026-12-16 | The Nature Podcast festive spectacular 2026 | https://www.nature.com/articles/d41586-026-04138-0
   > Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04138-0 Our annual feast of games, songs and hearing about the people who helped shape science this year.
 - 4.5 | journal | 1 sources: Nature | 2026-12-16 | ‘Alien’s-eye view’ of Earth could be used to find other habitable planets | https://www.nature.com/articles/d41586-026-03857-8
   > Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03857-8 Space-based telescope observations of Earth have identified the telltale glint of its ocean. Applying this discovery to distant planets could find those capable of supporting life.
 - 4.5 | journal | 1 sources: Nature | 2026-12-16 | An atlas of connections in the mouse brain at a single-neuron resolution | https://www.nature.com/articles/d41586-026-03690-z
   > Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03690-z A set of papers report brain-wide maps of neuronal connectivity in unprecedented detail, uncovering previously unknown pathways and functions.
+- 4.5 | journal | 1 sources: Nature | 2026-12-16 | The moon’s errant thief | https://www.nature.com/articles/d41586-026-04052-5
+  > Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04052-5 A rare gift.
 - 4.5 | journal | 1 sources: Nature | 2026-12-16 | Gene therapy improves signs of a severe genetic form of autism in animal models | https://www.nature.com/articles/d41586-026-03955-7
-  > Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03955-7 Individuals with loss of the SHANK3 gene have severe autism with intellectual disability, and no effective treatment is available. In mice and marmosets with SHANK3 mutations, a single dose of gene therapy improved brain function and behaviour, supporting clinical development.
+  > Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03955-7 Individuals with loss of the SHANK3 gene have severe autism with intellectual…
 - 4.5 | journal | 1 sources: Nature | 2026-12-16 | Spectral observations of Earth as a habitable exoplanet analogue | https://www.nature.com/articles/s41586-026-11395-6
   > Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11395-6 Earth observations by NASA’s APEX spacecraft establish an analogue for interpreting…
 - 4.5 | journal | 1 sources: Nature | 2026-12-16 | The neuronal circuit architecture of mouse brains | https://www.nature.com/articles/s41586-026-11381-y
@@ -137,10 +140,8 @@
 - 4.5 | journal | 1 sources: Science Advances | 2026-12-16 | From topography to connectome: Toward an integrated understanding of the resting brain | https://www.science.org/doi/abs/10.1126/sciadv.aed7449?af=R
   > Science Advances, Volume 12, Issue 51, December 2026.
   also: https://www.science.org/doi/abs/10.1126/sciadv.aef9367?af=R https://www.science.org/doi/abs/10.1126/sciadv.aef9614?af=R
-- 4.5 | journal | 1 sources: Science Advances | 2026-12-16 | A conserved locus coeruleus fMRI signature of brain-state transitions across sleep, anesthesia, and wakefulness | https://www.science.org/doi/abs/10.1126/sciadv.aef8321?af=R
-  > Science Advances, Volume 12, Issue 51, December 2026.
 
-## physics (86 stories)
+## physics (97 stories)
 - 4.5 | preprint | 1 sources: arXiv physics.app-ph | 2026-12-17 | A new procedure for the determination of structural characteristics of sandwich plates in medium frequencies | https://arxiv.org/abs/2612.25246
   > This paper presents a new wave-based material identification strategy for sandwich panels, able to estimate their tensile and equivalent shear moduli from single shot measurements. The proposed algorithm is based on the determination of the maximal wave speed in the bending-to-shear transition bandwidth. A definition is proposed for the transition phenomenon resulting from the conversion of…
 - 4.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-17 | Trained IQP Born machines are classically sampleable at their training precision | https://arxiv.org/abs/2612.25784
@@ -152,7 +153,7 @@
 - 3.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-17 | Local Cost Observable Circuits for Loss Signal Supervision in Quantum Siamese Networks | https://arxiv.org/abs/2612.25171
   > Quantum siamese networks provide a parameter-efficient way to learn pairwise similarity, but switch-multiplexed designs trained only with final global measurements can lose useful VQC-dependent signal or rely on post-quantum classical heads. We propose a local-cost-supervised quantum siamese architecture. The method introduces switch-controlled local observable blocks for intermediate quantum…
 
-## materials (49 stories)
+## materials (50 stories)
 - 4.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-17 | phono3py-gpu: GPU-accelerated phonon thermal transport for materials screening and complex crystals | https://arxiv.org/abs/2612.25708
   > Predictive modeling of lattice thermal conductivity is important for advancing energy-conversion technologies, electronics cooling, and thermal insulation. As machine-learning interatomic potentials have drastically accelerated the evaluation of interatomic force constants, the primary computational bottleneck has shifted to solving the phonon transport equations. Here, we present…
 - 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-17 | Engineering ferromagnetism at (100) KTaO3/LaTiO3 heterointerfaces via termination control | https://arxiv.org/abs/2612.25688
@@ -162,51 +163,53 @@
 - 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-17 | Mountains and Seas: Ceramic Fused Filament Fabrication (CF$^3$) of Lunar Regolith Mare and Highlands Simulant | https://arxiv.org/abs/2612.25256
   > As humanity's goal of populating the Moon moves closer and closer, indicated by the Artemis missions, it is imperative to create tools and habitats for humans on the Moon. The Moon's surface, however, is made of hard, sharp granular material called lunar regolith. On many lunar sites, the regolith is basaltic, with a composition that closely resembles volcanic rocks or ashes found on Earth. This…
 
-## biology (62 stories)
+## biology (93 stories)
 - 5.5 | journal | 1 sources: eLife | 2026-12-16 | The structure of Egalitarian in complex with the K10 TLS reveals a modular binding surface required for function | https://elifesciences.org/articles/110988
   > Asymmetric localization of mRNAs is a prevalent mechanism for spatial control of protein function and typically involves active transport by cytoskeletal motors. The mechanisms of recognition of localizing mRNAs by motor complexes are poorly understood. Egalitarian is an adaptor protein that binds localization signals in specific RNAs in Drosophila and recruits them to the dynein-dynactin complex…
+- 4.5 | journal | 1 sources: eLife | 2026-12-17 | Cross-species BAC transgenesis reveals long-range regulation drives variation in brain oxytocin receptor expression and social behaviors | https://elifesciences.org/articles/109080
+  > Although oxytocin (OXT) exhibits a highly conserved neuroanatomical pattern among vertebrates, the distribution of OXT receptor (OXTR) in the brain varies considerably across species and is associated with species-typical social behavior. To investigate the genomic basis of the phylogenetic plasticity in brain Oxtr expression and its social behavioral consequences, we generated transgenic mice…
+- 4.5 | journal | 1 sources: eLife | 2026-12-17 | A developmentally regulated long-range enhancer-promoter contact mediates human neural development | https://elifesciences.org/articles/110525
+  > SOX2 is a core pluripotency factor in human embryonic stem cells (hESCs), but upon differentiation to the three germ layers, its expression is preserved selectively in neuroectoderm. The mechanisms regulating SOX2 transcription in distinct developmental stages remain incompletely understood. Here, we demonstrate that a distant enhancer 550 kb from the human SOX2 locus is selectively activated in…
+- 4.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-17 | Microgel network structure, stiffness, and interparticle interactions shape multiscale rheological properties of granular hydrogels | https://www.biorxiv.org/content/10.64898/2026.12.15.774267v1?rss=1
+  > Granular hydrogels are an exciting class of materials that can be injected, form porous structures, and are highly modular in their assembly. Their multi-scale properties are dependent on both yield stress and shear-thinning behaviors. Rheological performance has been correlated with the size, shape, and packing of microgels, the fundamental unit of granular assemblies, but the role of the…
 - 4.5 | journal | 1 sources: eLife | 2026-12-16 | Development of a genetically encoded fluorescent indicator for monitoring GPR52 activation | https://elifesciences.org/articles/111113
   > GPR52 is an orphan G protein-coupled receptor implicated in psychiatric and neurodegenerative disorders, but its endogenous ligand remains unidentified, limiting the exploration of its physiological functions and therapeutic potential. We pioneered a novel methodology for orphan GPCR ligand discovery utilizing the GPCR-activation-based (GRAB) strategy by developing GPR52-1.0, a genetically…
 - 4.5 | journal | 1 sources: eLife | 2026-12-16 | A battery of image classification challenges reveals shared and distinct object categorization behavior across monkeys, humans, and deep networks | https://elifesciences.org/articles/111725
-  > Humans categorize objects at multiple levels of abstraction—animate versus inanimate, big versus small, and many other attributes. Despite its apparent challenge, the advent of deep neural networks (DNNs) has demonstrated that complex visual processing alone can support such classification without language or human-specific knowledge. This raises a natural question: to what extent can non-human…
-- 4.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-15 | Engineering Modular Photosynthetic Whole-Cell Cascades to Produce High-Value Phenolic Derivatives | https://www.biorxiv.org/content/10.64898/2026.12.14.773850v1?rss=1
-  > Photosynthetic microorganisms offer opportunities for resource-efficient biomanufacturing, yet integrating chemically distinct reactions into multistep processes remains challenging owing to their divergent catalytic and operational requirements. In this work, we developed a modular photosynthetic whole-cell platform coupling oxyfunctionalization, endogenous hydrolysis and glycosylation in…
-- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-16 | State-dependent coupling between population calcium fluorescence and electrophysiological delta oscillations across anesthetic conditions | https://www.biorxiv.org/content/10.64898/2026.12.15.773297v1?rss=1
-  > Calcium imaging is increasingly used as a proxy for neural activity, yet the precision of this relationship relative to electrophysiological signals across pharmacologically distinct brain states remains poorly characterized. Simultaneous single-photon calcium imaging and electrophysiological recordings were used to investigate this relationship in Sprague Dawley rats (3 male, 3 female;…
-- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-16 | Opponent prefrontal neuromodulatory systems enable flexible social choice | https://www.biorxiv.org/content/10.64898/2026.12.15.774307v1?rss=1
-  > Whether an unfamiliar individual represents an opportunity or a risk depends on the environmental context. Social animals must therefore adjust their…
+  > Humans categorize objects at multiple levels of abstraction—animate versus inanimate, big versus small, and many other attributes. Despite its apparent…
 
-## health (98 stories)
+## health (157 stories)
 - 5.0 | news | 1 sources: STAT News | 2026-12-16 | Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it | https://www.statnews.com/2026/12/16/pennsylvania-measles-outbreak-vaccination-public-health-trust-debra-bogen/?utm_campaign=rss
   > “Getting the MMR vaccine is far safer than getting measles,” writes Debra Bogen, Pennsylvania’s secretary of health.
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-16 | Complete Lesion Coverage Versus Partial Lesion Coverage with the Esprit Bioresorbable Scaffold in Critical Limb Threatening Ischemia: A Real-World Analysis | https://www.medrxiv.org/content/10.64898/2026.12.14.26370486v1?rss=1
-  > Background: Complete Lesion Coverage vs. Partial Lesion Coverage using bioresorbable scaffolds in complex, below-the-knee (BTK) disease has not been studied. Objectives: To evaluate the real-world outcomes of Complete Lesion Coverage versus Partial Lesion Coverage using the Esprit bioresorbable scaffold in patients with chronic limb-threatening ischemia. Methods: This retrospective analysis…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-16 | Prioritized or Uniform? Strengthening Health Equity Considerations for Public Health Emergency Preparedness - An environmental scan | https://www.medrxiv.org/content/10.64898/2026.12.15.26370277v1?rss=1
-  > Introduction: Pandemics do not impact all members of the population evenly. Risk heterogeneity is well studied in chronic infectious disease pandemics such as HIV and tuberculosis, but less so in rapidly emerging infectious diseases. Consequently, it is vital to consider whether the public health policies implemented in response to a rapidly emergent infectious disease pandemic address or…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-16 | Experiences of Parenting with Bipolar Disorder: A Qualitative Study from the Integrated Bipolar Parenting Intervention (IBPI) Trial | https://www.medrxiv.org/content/10.64898/2026.12.16.26370077v1?rss=1
-  > Objectives Parents with bipolar disorder can often experience difficulties that include mood fluctuations and maintaining healthy relationships. Their children may also experience emotional and behavioural difficulties, which are believed to be associated with mood fluctuations in their parents. Parents are often reluctant to seek support, fearing social service involvement, and services do not…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-16 | Co-production of a UK primary care preconception health intervention: the Co-PREPARE study | https://www.medrxiv.org/content/10.64898/2026.12.15.26370523v1?rss=1
-  > Background Preconception health influences pregnancy outcomes, but provision of preconception care in UK primary care is limited and inequalities in outcomes persist. Acceptable, feasible approaches are needed to integrate preconception support into routine practice. Aim To co-produce an intervention to improve for the provision of preconception health support in UK primary care. Method…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-16 | Primary and community care service use and hospitalisation among people with dementia in England and Wales in the last three months of life: a mixed-methods secondary analysis | https://www.medrxiv.org/content/10.64898/2026.12.15.26370438v1?rss=1
-  > Background: Hospitalisations among people with dementia are common towards the end of life, and may be both avoidable and inconsistent with care preferences.…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-16 | Effectiveness of adjuvanted RSVPreF3 vaccine against cardiorespiratory complications and mortality across two seasons among older adults with COPD | https://www.medrxiv.org/content/10.64898/2026.12.15.26369945v1?rss=1
-  > Purpose Older adults with chronic obstructive pulmonary disease (COPD) are at increased risk of severe adverse outcomes following respiratory syncytial virus…
-- 3.0 | news | 1 sources: STAT News | 2026-12-16 | STAT+: CDC circulates draft plan to halt measles outbreaks and regain elimination status | https://www.statnews.com/2026/12/16/us-measles-elimination-status-cdc-unveils-action-plan/?utm_campaign=rss
-  > The CDC plan includes a heavy focus on vaccination to curb the U.S. measles outbreak.
+- 4.5 | journal | 1 sources: NEJM | 2026-12-16 | Sevabertinib and Acquired Resistance in HER2-Mutant Non–Small-Cell Lung Cancer | https://www.nejm.org/doi/full/10.1056/NEJMoa2612603?af=R&rss=currentIssue
+  > New England Journal of Medicine, Volume 395, Issue 24, Page 2424-2435, December 17, 2026.
+  also: https://www.nejm.org/doi/full/10.1056/NEJMc2612076?af=R&rss=currentIssue https://www.nejm.org/doi/full/10.1056/NEJMc2612296?af=R&rss=currentIssue
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-17 | Khat use, sleep disturbances and khat-induced psychotic experiences: Evidence from a large-scale longitudinal Ethiopian cohort | https://www.medrxiv.org/content/10.64898/2026.12.09.26370034v1?rss=1
+  > Khat is a psychoactive plant widely used around the Horn of Africa. Sleep disturbances may constitute one mechanism through which khat use contributes to adverse mental outcomes. This longitudinal study examined whether sleep may help identify problematic khat use patterns, whether khat consumption predicts sleep disturbances and whether sleep partially mediates the relationship between khat use…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-17 | Genotype-phenotype analysis of TARDBP variants | https://www.medrxiv.org/content/10.64898/2026.12.16.26369319v1?rss=1
+  > The multifunctional DNA/RNA binding protein TDP-43 is central to the pathogenesis of amyotrophic lateral sclerosis (ALS). Variants in TARDBP, the gene encoding TDP-43, have largely been associated with ALS, but have also been reported in frontotemporal dementia (FTD) and a range of other neurological conditions. In an attempt to elucidate potential mechanisms underlying disease pathogenesis, we…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-17 | Phase coherence of multidien epilepsy cycles in longitudinal EEG and heart rate recordings | https://www.medrxiv.org/content/10.64898/2026.12.17.26370509v1?rss=1
+  > Multidien cycles have been observed across diverse physiological modalities, including electroencephalographic and peripheral signals. Although these cycles have individually been associated with fluctuations in seizure risk over timescales ranging from days to weeks, their interrelationships remain poorly understood. Investigating how multidien rhythms interact across brain regions, including…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-17 | Renal function adjusted pTau217 improves diagnostic performance and cost-efficiency for detection of amyloid pathology | https://www.medrxiv.org/content/10.64898/2026.12.15.26370568v1?rss=1
+  > ABSTRACT BACKGROUND: Renal dysfunction is associated with increased pTau217, but it remains unclear whether adjustment for differences in renal function…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-17 | Effectiveness of adjuvanted RSVPreF3 vaccine against RSV hospitalizations across two seasons among older adults with COPD | https://www.medrxiv.org/content/10.64898/2026.12.15.26369942v1?rss=1
+  > Background Older adults with chronic obstructive pulmonary disease (COPD) are at increased risk of severe respiratory syncytial virus (RSV) disease. We…
+  also: https://www.medrxiv.org/content/10.64898/2026.12.15.26369945v1?rss=1
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-17 | It is a domino effect: Stakeholder Perspectives on the Impact of Increased Heat on Sleep and Mental Health in Scottish Care Homes | https://www.medrxiv.org/content/10.64898/2026.12.17.26370548v1?rss=1
+  > Background: Older adults are one of the most vulnerable groups affected by climate change related temperature increases, which can negatively impact sleep…
 
-## energy (15 stories)
+## energy (24 stories)
 - 4.0 | news | 1 sources: Canary Media | 2026-12-16 | Can small modular reactors overcome setbacks and revive nuclear power? | https://www.canarymedia.com/articles/nuclear/small-modular-reactors-nuclear-ge-vernova-hitachi-darlington-ontario
   > America’s nuclear power industry has a problem: Its output has barely budged in decades. Small modular reactors could boost uptake of the carbon-free energy source, which proponents say is crucial for deep decarbonization . They argue that SMRs are cheaper, faster, and safer to build and operate than larger,…
 - 3.0 | news | 1 sources: Electrek | 2026-12-16 | Octopus Energy snaps up two solar farms in its $2B US clean energy push | https://electrek.co/2026/12/16/octopus-energy-snaps-up-two-solar-farms-in-its-2b-us-clean-energy-push/
   > Octopus Energy just bought 250 megawatts (MW) of solar in California and Illinois, and the smaller of the two solar farms comes with a first for the UK energy company – its first US battery storage investment. more…
-- 1.0 | news | 1 sources: Electrek | 2026-12-16 | BYD’s new Qin Plus EV is bigger, offers more range, and still starts at $15,000 | https://electrek.co/2026/12/16/byds-new-qin-plus-ev-bigger-offers-more-range-still-starts-at-15000/
-  > BYD upgraded its affordable electric family car for the third generation. The new Qin Plus EV offers more driving range, upgraded tech, more space, an upgraded suspension, and still starts at around $15,000. more…
-- 1.0 | news | 1 sources: Electrek | 2026-12-16 | GM and Hyundai end EV partnership before it bears fruit | https://electrek.co/2026/12/16/gm-and-hyundai-end-ev-partnership-before-it-bears-fruit/
-  > GM and Hyundai have reportedly ended the electric car partnership they forged two years ago, before it was able to bear any fruit for the two companies. more…
-- 1.0 | news | 1 sources: Electrek | 2026-12-16 | Kia’s new EV9 Eclipse adds stealthy styling and premium upgrades | https://electrek.co/2026/12/16/kias-new-ev9-eclipse-adds-stealthy-styling-premium-upgrades/
-  > Kia is giving its three-row electric SUV a stealthy blacked-out new look and a few premium extras with the EV9 Eclipse. The EV9 Eclipse is now on sale in the UK, slotted between the GT-Line and range-topping GT-Line S. Could we see something similar make its way to the US? more…
+- 1.0 | news | 1 sources: Electrek | 2026-12-17 | Audi’s next SUV will have Scout DNA | https://electrek.co/2026/12/17/audis-next-suv-scout-dna/
+  > The upcoming SUV will combine Audi’s premium design and tech with the rugged, go-anywhere capability Scout is building its name around. more…
+- 1.0 | news | 1 sources: Electrek | 2026-12-17 | Congress passes bill that will make cars more expensive, kill US auto industry | https://electrek.co/2026/12/17/house-passes-bill-to-make-cars-more-expensive-hasten-us-autos-demise/
+  > The US Congress has passed a bill that would ban Chinese autos from even entering the US for the next 15 years, the latest sign of America’s absolute surrender of the global US auto industry to China. The bill will make cars more expensive for Americans, restrict the country from having access to the best technology, and ensure the irrelevance of the US auto industry in the long term. Update…
+- 1.0 | news | 1 sources: Electrek | 2026-12-17 | Tesla Cybercab drives onto pedestrian-only Miami Beach walkway, cyclist stops it | https://electrek.co/2026/12/17/tesla-cybercab-miami-beach-beachwalk-cyclist/
+  > A driverless Tesla Cybercab left the road in Miami Beach on Wednesday and drove down the Beachwalk, a promenade reserved for pedestrians and cyclists. It only stopped when a cyclist got ahead of it and parked his bike against its hood. Nobody was hurt. But Miami Beach Police now say they’re working with Tesla to block the Robotaxi from every pedestrian-only area in the city, nine days after Tesla…
 
-## space (33 stories)
+## space (41 stories)
 - 4.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-17 | Stellar and Planetary Oscillations including Rotation and Tides (SPORT): GPU-accelerated, non-perturbative calculations of normal modes and driven waves in rapid rotators | https://arxiv.org/abs/2612.27218
   > Rapid rotation complicates the process of computing asteroseismic oscillations and tidally driven waves in stars and gaseous planets. Centrifugal flattening and the Coriolis force add significantly to the numerical expense of such calculations, by making the eigenvalue and boundary value problems governing linear oscillations irreducibly two-dimensional. We present a domain-decomposed collocation…
 - 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-17 | Forecasting the total and habitable zone exoplanet yield for the PLATO mission | https://arxiv.org/abs/2612.25319
@@ -228,7 +231,7 @@
 - 3.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-17 | Hearing the Vehicle's Shadow: Vehicle-Related Transfer Functions for Acoustic Digital Twins | https://arxiv.org/abs/2612.26433
   > Microphones on autonomous vehicles can detect sirens and occluded road users, and road-acoustics simulators increasingly supply training and test data for these functions. Yet these acoustic digital twins model microphones as points above ground, whereas sound from the far side reaches body-mounted microphones only around the vehicle, weaker and later. We introduce the Vehicle-Related Transfer…
 
-## music (220 stories)
+## music (248 stories)
 - 7.5 | news | 2 sources: KVR Audio top stories; Rekkerd | 2026-12-17 | Native Instruments releases Maschine+ OS 2.4 | https://www.kvraudio.com/news/native-instruments-releases-maschine-and-os-2-4-70649?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70649
   > Native Instruments has released Maschine+ OS 2.4 , an update for the standalone groovebox that adds an official MCP server. AI agents such as Claude can use it to build clips, templates and song starts on the device from plain-language requests. The MCP server can create clips, load instruments and control the transport and mixer, and an agent can demonstrate a feature live on the device. Native…
   also: https://rekkerd.org/native-instruments-launches-maschine-2-4-0-a-new-playground-for-creators-and-developers/
@@ -264,7 +267,9 @@
   > SampleScience has introduced a new virtual instrument featuring a curated collection of 10 multi-sampled analog synthesizer sounds processed through vintage…
   also: https://bedroomproducersblog.com/2026/12/16/kaleodoscopic-sounds/
 
-## culture (70 stories)
+## culture (118 stories)
+- 3.0 | news | 1 sources: Mashable | 2026-12-17 | The Third Parent trailer teases a nightmarish home invasion | https://mashable.com/entertainment/the-third-parent-trailer
+  > The trailer for "The Third Parent", a home invasion horror based on a viral series of stories posted on Reddit's "NoSleep" sub, has dropped.
 - 3.0 | news | 1 sources: Rolling Stone | 2026-12-16 | Huang Was Having Sex With More Foreign Nationals Than We Realized | https://www.rollingstone.com/politics/politics-news/jensen-huang-affairs-revealed-howard-lutnick-testimony-1235677181/
   > The embattled CEO reportedly confessed to lawmakers that he’s had affairs with at least two other foreign nationals, including one woman in Taiwan
 - 3.0 | news | 1 sources: Mashable | 2026-12-16 | Jensen Huang reportedly admits to even more affairs as Nvidia stock keeps falling | https://mashable.com/tech/jensen-huang-affairs-rise-nvidia-stock-falls
@@ -273,34 +278,32 @@
   > Buy a battery kit at Lowe's from DeWalt, Craftsman, Kobalt, or Bosch too get two free tools.
 - 3.0 | news | 1 sources: Rolling Stone | 2026-12-16 | Before You Add Another Supplement to Your Stack, Get to Know Urolithin A | https://www.rollingstone.com/product-recommendations/lifestyle/urolithin-a-supplements-benefits-timeline-mitopure-1235676982/
   > Beyond the celebrity-endorsed NAD+ drips and cold plunges, Urolithin A is making a science-backed case for aging well
-- 1.0 | news | 1 sources: Polygon | 2026-12-16 | Exclusive: Critical Role Campaign 4 Reveals Unseen Concept Art | https://www.polygon.com/critical-role-campaign-4-exclusive-concept-art-spoilers/
-  > In an exclusive reveal to Polygon, Critical Role's Aabria Iyengar unveils beautiful concept art for Campaign 4.
-- 1.0 | news | 1 sources: Polygon | 2026-12-17 | 'Avengers: Doomsday' Post-Credits Scene Officially Sets Up 'Avengers: Secret Wars' | https://www.polygon.com/avengers-doomsday-post-credits-scene-avengers-secret-wars/
-  > Avengers: Doomsday has a post-credits scene and a Patrick Stewart tribute. Here’s what to know and how the scene sets up Avengers: Secret Wars.
-  also: https://www.polygon.com/does-avengers-doomsday-have-a-post-credits-scene-no-spoilers/
+- 1.0 | news | 1 sources: Polygon | 2026-12-17 | Life Is Strange’s Spiritual Successor Officially Lands a TV Show | https://www.polygon.com/lost-records-bloom-and-rage-tv-show-announced-life-is-strange-dont-nod/
+  > Warner Bros. is developing a TV series based on Life Is Strange dev Don’t Nod’s Lost Records: Bloom & Rage
 
-## film (46 stories)
+## film (70 stories)
 - 4.0 | news | 3 sources: Variety; The Hollywood Reporter; Rolling Stone | 2026-12-16 | Crichton Estate Sues for Millions in ‘ER’ Profits, Widening Battle With Warner Bros. | https://variety.com/2026/tv/news/crichton-estate-er-profits-lawsuit-1236977164/
   > The estate of Michael Crichton filed a lawsuit Wednesday accusing Warner Bros. of failing to pay millions of dollars in profit participation on “ER.” The suit, filed in Los Angeles Superior Court, comes as WBTV continues to fight with the estate over “The Pitt,” which the estate alleges is an unauthorized knockoff of “ER.” The […]
   also: https://www.hollywoodreporter.com/business/business-news/warner-bros-sued-michael-crichton-estate-er-profits-lawsuit-1236778706/ https://www.rollingstone.com/tv-movies/tv-movie-news/michael-crichton-estate-er-warner-bros-the-pitt-1235677676/
 - 3.0 | news | 1 sources: The Hollywood Reporter | 2026-12-16 | ‘The View’ Hosts and Charles Barkley Make Up Over Text Messages After “Bitter Women” Dig | https://www.hollywoodreporter.com/news/general-news/the-view-reconcile-charles-barkley-bitter-women-comment-1236776740/
   > He professed his love for the show's co-hosts after they responded to the NBA Hall of Famer's podcast jab and Shaquille O'Neal's headlock intervention.
-- 2.5 | news | 2 sources: Variety; IndieWire | 2026-12-16 | Jimmy Kimmel Renewed on ABC Through 2028, but Summer Hosts Cut | https://variety.com/2026/tv/news/jimmy-kimmel-renewed-disney-abc-2028-summer-hosts-1236977112/
-  > Jimmy Kimmel will stay at ABC for at least another season. The Disney-owned network will keep “Jimmy Kimmel Live” on the air through at least the end of the 2027-2028 season, according to a person familiar with the matter, extending the comic’s one-year deal. Still, there will be some cost cuts. ABC will not keep […]
-  also: https://www.indiewire.com/news/business/jimmy-kimmel-live-extends-may-2028-1235237078/
-- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-16 | Universal Television Alternative Studio President Toby Gorman Departs After Seven Years | https://variety.com/2026/tv/news/universal-tv-alternative-studio-president-toby-gorman-leaves-1236977105/
-  > Toby Gorman is out as head of Universal Television Alternative Studio after more than seven years at the company, Variety has confirmed. There’s no word yet on if he’ll be replaced, or who will run the division after his exit early next year. According to insiders, NBCUniversal is evaluating the transition right now. Under Gorman’s […]
-  also: https://www.hollywoodreporter.com/tv/tv-news/toby-gorman-leaving-universal-tv-alternative-studio-1236778686/
-- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-17 | Meryl Streep’s Aslan Is ‘Astonishing,’ Says ‘Narnia’ Director Greta Gerwig as Trailer Ignites Casting Backlash: That Voice Is ‘the Source of Everything’ | https://variety.com/2026/tv/news/meryl-streep-aslan-controversy-greta-gerwig-narnia-movie-1236977658/
-  > The first full trailer for Greta Gerwig’s “Narnia: The Magician’s Nephew” hit the internet on Tuesday, and no other part of the technicolored preview is drawing more opinions than the long-anticipated reveal of Meryl Streep’s Aslan, the mythical lion who creates the fantasy world. Streep voices the character in Gerwig’s film, a choice that a […]
-  also: https://www.hollywoodreporter.com/movies/movie-news/narnia-trailer-fan-fury-meryl-streep-aslan-1236778990/
+- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-17 | Emma Watts Signs First-Look Producing Deal at Paramount | https://variety.com/2026/film/news/emma-watts-paramount-first-look-producing-deal-1236978056/
+  > Veteran producer and executive Emma Watts is returning to Paramount Pictures with a first-look producing deal. Under the agreement, Watts will develop and produce feature films for the studio under her Wattsco banner. The pact follows the Nov. release of “Ebenezer,” which she produced for the studio. Directed by Ti West and starring Johnny Depp, […]
+  also: https://www.hollywoodreporter.com/movies/movie-news/emma-watts-signs-first-look-producing-deal-paramount-1236779374/
+- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-17 | ‘Gilded Age’ Star Carrie Coon Joins ‘The Corrections’ Series at Netflix | https://variety.com/2026/tv/news/gilded-age-carrie-coon-the-corrections-series-netflix-1236977894/
+  > Carrie Coon is set for a recurring guest star role in the Netflix limited series adaptation of “The Corrections,” Variety has learned. Coon will appear in the adaptation of the Jonathan Franzen novel alongside previously announced cast members Meryl Streep, Kevin Kline, Alden Ehrenreich, Ebon Moss-Bachrach, and Sarah Pidgeon. The logline describes the show as […]
+  also: https://www.hollywoodreporter.com/tv/tv-news/carrie-coon-the-corrections-netflix-cast-1236779330/
+- 2.5 | news | 2 sources: IndieWire; The Hollywood Reporter | 2026-12-17 | Netflix’s ‘Saturn Return’ Starring Rachel Brosnahan, Charles Melton and Will Poulter to Close Sundance | https://www.hollywoodreporter.com/movies/movie-news/sundance-film-festival-2027-schedule-closing-night-film-1236778964/
+  > The showing will mark a return for Greg Kwedar and Clint Bentley who previously brought their films 'Jockey' and 'Train Dreams' to the festival.
+  also: https://www.indiewire.com/news/festivals/sundance-closing-night-greg-kwedar-saturn-return-1235237421/
 
-## other (9 stories)
-- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-16 | The Grange Starbucks in Tumwater, Washington | https://www.atlasobscura.com/places/the-grange-house-starbucks
-  > The Chambers Prairie Grange Hall was built in 1908 and served as a community center for agricultural, social, and political activities for decades. As membership of the Grange organization fell, the building became less used throughout the years. In the late 1980s and early 1990s however, the place gained some notoriety as a venue for bands part of the Seattle "grunge" sound. Bands such as Mud…
-- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-16 | Riverfront in Kota, India | https://www.atlasobscura.com/places/riverfront
-  > It is a prime example of Urban riverfront revitalisation. This innovative project has transmuted a neglected stretch of the Chambal river into a delightful and beguiling tourist attraction which will encompass admirers and recreation seekers in the educational hub of India - Kota. The educational hub will now also be known to dispense cultural endeavors. Inaugurated by the Rajasthan assembly…
-- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-16 | Shackleford Banks in North Carolina | https://www.atlasobscura.com/places/shackleford-banks
-  > Shackleford Banks lies just a few miles away from some of North Carolina’s most popular beach towns, but it might as well be on another planet. Its pristine beaches and sand dunes form the most remote part of the Cape Lookout National Seashore, and the island’s 9-mile-long coastline has zero roads, ranger stations, or facilities of any kind. It’s this remote nature that makes it one of the most…
-- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-16 | Maple Leaf Gardens in Toronto, Ontario | https://www.atlasobscura.com/places/maple-leaf-gardens
-  > Somewhere among the grocery aisles of a downtown Toronto supermarket is a large blue maple leaf on the floor. It marks the spot where some of the greatest names in Canadian hockey once faced off. Opened in 1931, Maple Leaf Gardens became one of the most recognizable buildings in Canadian sports. For more than six decades, it was home to the Toronto Maple Leafs, witnessing Stanley Cup victories.…
+## other (14 stories)
+- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-17 | Model of the Grand Hotel in Scarborough, England | https://www.atlasobscura.com/places/model-of-the-grand-hotel
+  > There’s a grand hotel in Scarborough, and inside that grand hotel is another one—only this version is small enough to fit beside the reception desk. The miniature Grand Hotel offers a curious introduction to one of Yorkshire’s most celebrated seaside landmarks, but it also provides a reminder of Scarborough’s long love affair with the British seaside. Perched on the North Sea coast, the town has…
+- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-17 | A Holiday Guest’s Guide to Vancouver: What to Do and What to Bring | https://www.atlasobscura.com/articles/vancouver-holiday-guest-guide
+  > There’s plenty to love about spending the holidays in Vancouver, where you can wake up in a bustling metropolis and, within a matter of hours, be traipsing through an illuminated coastal rainforest or sipping hot chocolate atop a snow-covered mountain. If you’re heading to the city to spend the holidays with friends or family, why not surprise your hosts with an adventure? Whether you bring them…
+  also: https://www.atlasobscura.com/articles/montreal-holiday-guest-guide https://www.atlasobscura.com/articles/calgary-holiday-guest-guide
+- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-17 | Frog Painted Rock in Columbia, Maine | https://www.atlasobscura.com/places/frog-painted-rock
+  > In Downeast Maine of Washington County, the forests give way to low, hummocky barrens of over 60,000 acres of wild lowbush blueberries. These fields were created by outwash plains formed by the Laurentide Ice Sheet that covered Maine during the latest ice age, around 25,000-20,000 years ago. The glacier also brought with it large boulders and deposited them across the landscape as erratics which…
+- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-17 | Atlas Obscura’s Destination of the Year Is Antarctica | https://www.atlasobscura.com/articles/atlas-obscura-s-destination-of-the-year-is-antarctica
+  > Every place page on Atlas Obscura has two buttons: Been There and Want to Go. If you divide the second one by the first, you get what we call the Desire Ratio, a measure of strong interest (and, sometimes, inaccessibility). In 2025, Japan reigned as the country with the highest score. This year, Japan remained extremely popular with our community, but it was dethroned at the top by Antarctica ,…

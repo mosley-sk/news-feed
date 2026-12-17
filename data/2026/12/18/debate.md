@@ -1,0 +1,81 @@
+# debate — 2026-12-18 (Tokyo) — 78 items
+# kind | source | published | title | link
+
+- news | City Journal | 2026-12-17 | Bias in Medical Journals | https://www.city-journal.org/article/city-journal-daily-newsletter-dec-17-2026
+- news | City Journal | 2026-12-17 | No, “White Supremacy” Is Not Causing Young Black Males to Commit Evil | https://www.city-journal.org/article/teens-murder-liang-jie-cai-subway-white-supremacy
+- news | City Journal | 2026-12-17 | USA Biosciences’ Medicaid Morass | https://www.city-journal.org/article/usa-biosciences-medicaid-billing-tests
+- news | Compact | 2026-12-17 | Marriage Is the Last Institution Standing | https://www.compactmag.com/article/marriage-is-the-last-institution-standing/
+- news | Dissent | 2026-12-17 | Practice for Self-Government | https://dissentmagazine.org/online_articles/connecticut-citizens-assembly/
+- blog | FIRE — So to Speak | 2026-12-17 | Ep. 290: 20th-Century Free Speech Struggles | Soapbox 2026 | https://sotospeak.libsyn.com/ep-290-20th-century-free-speech-struggles-soapbox-2026
+- blog | Heterodox Academy — Free the Inquiry | 2026-12-17 | The Dangerous Ideas Course: Can Students Learn to Argue Both Sides? | https://www.freetheinquiry.com/p/the-dangerous-ideas-course-can-students
+- news | Jacobin | 2026-12-17 | Ireland’s Communists Never Reached the Promised Land | https://jacobin.com/2026/12/ireland-communist-movement-capitalism-empire
+- news | Jacobin | 2026-12-17 | The Rise of Techno-Bonapartism | https://jacobin.com/2026/12/the-rise-of-techno-bonapartism
+- news | Jacobin | 2026-12-17 | AI Is a Problem, Not an Apocalypse | https://jacobin.com/2026/12/ai-yudkowsky-doomerism-cybersecurity-jobs
+- news | Jacobin | 2026-12-17 | Israel’s Forever Wars Will Keep Going Under Eisenkot | https://jacobin.com/2026/12/israel-eisenkot-economy-security-palestine
+- news | Jacobin | 2026-12-17 | Kalshi Is Betting It Can Call Gambling a Financial Market | https://jacobin.com/2026/12/kalshi-mansour-gambling-platform-finance
+- news | Mother Jones via Google News | 2026-12-17 | A Bay Area school was touted as a “safe harbor.” Then a former dean was arrested for sexual abuse. - Mother Jones | https://news.google.com/rss/articles/CBMivgFBVV95cUxNNXpGWVlnNkhxYlJmM1pYYXROb3pSekV5MThwekU1ZzR3d1pTSXBWcnhydl8zLWs2Q1JrWnJJT3VhVVJlenpWM2FVNnRhY0s2bUhaaG9IeU5OamZhdW12bVlobE81NXM0LTBub2FPT1I2RXBBVlFYZ2RQMVJxSGN3UjhNN2hUbEszOTRicU5pMVhrczF3UGRVdUc0bHpHcUl1VnZRWnFTUDBqZHdBS2pORGdXdHdtUzl3ZXV6aWxB?oc=5
+- news | Mother Jones via Google News | 2026-12-17 | Sen. Elizabeth Warren Revives $2 Trillion “Buy Green” and “Build Green” Proposals - Mother Jones | https://news.google.com/rss/articles/CBMirAFBVV95cUxNRzk4M1VPbUtJNFVjZWtFUFEyczlDaU03QVQ5S0JtRnNLWnZQT2htUnZjdXM5NzZVcmd6ZE5wQ2VUX3B0My13aTRDY05xRXdzUEdrc3VvQWFTX1BjV0dOQ3F2RVdkeW1YczlCOHlkZ0ZOc1FZbEVRd2Z0TTJES0w3cWtiWG5IWVBMZEhKck5TdTVPZE5FOUkwemtSZkJQVjBwOWhmQkNTSjVxSm1V?oc=5
+- news | Mother Jones via Google News | 2026-12-17 | Trump’s Iran War Has Been a Record Payday For Weapons Manufacturers - Mother Jones | https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTE0tdTZRTnNVdTdnNjZ2MEFKXzB3WGFUOGtmUjFtTTdfZk1heWZqTE9USmNBbUhjcG9jWjJZT0RvUEQ3SFNTQTVTYUFUVVdXQXNPX2dlSGZBWFNDYmh4YUxBN3BTcUQ5ZWJBNWJycnUwcjg4V21YZTdCckxzajhRYjNWdHRaSnNaV19OWERiSWZBOUdXTU9aTVJFQlhrVVlqUzFJTnlMTmYtX180TWIzRlcyS0cwM3pD?oc=5
+- news | Mother Jones via Google News | 2026-12-17 | Trump Announces Last-Minute Veto of Epstein Files Bill - Mother Jones | https://news.google.com/rss/articles/CBMiogFBVV95cUxNcFdzMm90N1ktczRYVlQwbHdwU0RVREE2Z2RpbTBPREpTOTEyaUFxbjdZM1lOYndUT3RpUFlUSVhNQmtrdktlbjAxMldIQWcydHp1ZExzNkozS3pTRzFEckZkRENLamNkSkxPdEw5MTk5ZENTYnhxRnpwS1A0OUoxY0lOUnNZOW5jVHBacGY0OGJFeE83SFVRUTVJeWU0X0NXenc?oc=5
+- news | Mother Jones via Google News | 2026-12-17 | The Trump-Russia Deniers Fail Again - Mother Jones | https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOGZ5UjI2ZTBCUjdzMmlJbGdCZmYwM3VtcjJxbzAxeEZnM2xGbUlGZWpKQl9KZjBNT0VNbmRwQTMwWVhYdkF5Q243RVNnNjJlSjNXMTNSNVRlVkZKNW9qRVVLX1BBY2R0MVNkNzVUaVo1ZENoMmZ5U21welVuck5SNE1IZWxjdkhyZDFKankzRnhOdUhkMGtVcmF3aktWSTh6QU14ZDQzZVlLV2NyOEt2UVBNRld1VVh1MW1pMlZjZUlRbDIydm5CN2JONF9lelhY?oc=5
+- news | National Review via Google News | 2026-12-14 | Gen Z’s Fear of AI-Driven Career Obsolescence Is Nothing New - National Review | https://news.google.com/rss/articles/CBMihgFBVV95cUxQcU9LeWZvQW5LczZjM3EtSXZtRlB4LWVMcWFReWlJazdMQlVTaWtrUG5KTUFSNkpweHJtZ1pubDFfV1R1WmZvclc0ZTg0ckIwU2thWFdWNEtEQmVZbERXOU1aTUtrbmR2QkNvTzhYVnV0b202WTFiZEVwUVNXZF84dmQyN0JfQQ?oc=5
+- news | National Review via Google News | 2026-12-17 | Anthropic’s AI Regulatory Agenda Threatens Competition and Speech - National Review | https://news.google.com/rss/articles/CBMihwFBVV95cUxOYkQxemdWMHlFME1kcUNlYkg4VUd6bHEzUTVQYko5VjZYejBzdWtocER6ZzlBcXo3WEh3Z1dxWFB1VmNpTmlWNklHTzRUamdZRFZONkZ5VHpMMzdSYWFHdUx4SHB2eFJKUG9CUEFjSTByUGk0eUkxa0Q5UEtxOUtiLTloelBKSDg?oc=5
+- news | National Review via Google News | 2026-12-17 | Trump’s Self-Destructive Veto of the Epstein Bill - National Review | https://news.google.com/rss/articles/CBMilAFBVV95cUxPZEJ1U2NlNXN3NXNnWFotWEs3Zl9UX1NRTDJ2d0JiLVBJTXhzZ0wxV3M0RkFTWHNaMmhEWTlIbnhVRXdfRGhDbkoxWDZDRVRqYUk5TFBINVMwaUptNnMyd0VXc3JfekNMd1lPSUp6c1h5clRQbjhMMHh2X3N2SEE3RGh4VERoX0lqOUdBclBtSEQ4WWRi?oc=5
+- news | National Review via Google News | 2026-12-17 | Why Are Blue States Leaving Education Dollars on the Table? Secretary McMahon Blames the Teachers’ Unions - National Review | https://news.google.com/rss/articles/CBMi0AFBVV95cUxONkVHanJ6aEQyZEQ0X2lGNWd2OXh5TkpXX1U0Rm1hYTFLekhKUGZsSmVVYlF2bWZ4MVFwS3AxRFd3T3BCUDk5dGstSW9WdlUwLXBZeWFQeXA2VVJZOFlpOEF5WmtCNVBER2NYeVUxUUdNdnhzb2lOMU1vZ1Z6WVd6Q2RQV25YbDVzLWdjWWhMdV9XaDN5TXRkUGVKLXZNWHNUUkF5RGUwMW9JYlg4U3hVNTZwUXcyUTgxMjJyWC1LV1NXaXhFNWdtdUE5Ny1mU2RR?oc=5
+- news | National Review via Google News | 2026-12-17 | The Radical Left’s Exclusivity Trap - National Review | https://news.google.com/rss/articles/CBMifkFVX3lxTFBfV0Nxd2p4c2R6LUhvMmlxWUVfWktSSWp3bVNqRmZfQmI4LUZhRjBPN3NkeV9UaG9qdDdiQnIyN0hGY0tBYW10Ql9ydGc5bVQ5ejVWcTlCeHVFMUwtQXhsLU5qYXhNX0FuSU1JZ1FpY3lfMlZ2X3hKaE9JWnlHZw?oc=5
+- news | Reason | 2026-12-17 | Open Thread | https://reason.com/volokh/2026/12/17/open-thread-421/
+- news | Reason | 2026-12-17 | Brickbat: Needs Further Study | https://reason.com/2026/12/17/brickbat-needs-further-study/
+- news | Reason | 2026-12-17 | Kalshi CEO Tarek Mansour on the Difference Between Prediction Markets and Gambling | https://reason.com/2026/12/17/qa-kalshis-tarek-mansour/
+- news | Reason | 2026-12-17 | Today in Supreme Court History: December 17, 1910 | https://reason.com/volokh/2026/12/17/today-in-supreme-court-history-december-17-1910-8/
+- news | Reason | 2026-12-17 | Supersonic | https://reason.com/2026/12/17/supersonic/
+- news | Reason | 2026-12-17 | Happy Saturnalia | https://reason.com/volokh/2026/12/17/happy-saturnalia-9/
+- news | Reason | 2026-12-17 | The Fed Who Killed Alex Pretti Faces State Murder Charges. Will the Supreme Court Weigh In? | https://reason.com/2026/12/17/the-fed-who-killed-alex-pretti-faces-state-murder-charges-will-the-supreme-court-weigh-in/
+- news | Reason | 2026-12-17 | Dune: Part 3 Is a Big, Loud Mess | https://reason.com/2026/12/17/dune-part-3-is-a-big-loud-mess/
+- news | Reason | 2026-12-17 | Should Government Restrict Data Centers? | https://reason.com/podcast/2026/12/17/should-government-restrict-data-centers/
+- news | Reason | 2026-12-17 | SCOTUS Will Weigh the Constitutionality of Bans on 'Large Capacity' Magazines | https://reason.com/2026/12/17/scotus-will-weigh-the-constitutionality-of-bans-on-large-capacity-magazines/
+- news | Reason | 2026-12-17 | 4 State Attorneys General Want a Federal Judge In Rhode Island To Set America's AI Policy | https://reason.com/2026/12/17/4-state-attorneys-general-want-a-federal-judge-in-rhode-island-to-set-americas-ai-policy/
+- news | Reason | 2026-12-17 | The FDA Just Approved a Blood Test That Can Detect More Than 50 Cancers | https://reason.com/2026/12/17/the-fda-just-approved-a-blood-test-that-can-detect-more-than-50-cancers/
+- news | Reason | 2026-12-17 | House Democrats' AI Bill of Rights Previews a Heavy-Handed Regulatory Agenda | https://reason.com/2026/12/17/house-democrats-ai-bill-of-rights-previews-a-heavy-handed-regulatory-agenda/
+- news | Reason | 2026-12-17 | British Prime Minister Andy Burnham Wants To Abolish the House of Lords | https://reason.com/2026/12/17/british-prime-minister-andy-burnham-wants-to-abolish-the-house-of-lords/
+- news | Spiked | 2026-12-17 | Why would the working class want to save the BBC? | https://www.spiked-online.com/2026/12/17/why-would-the-working-class-want-to-save-the-bbc/
+- news | Spiked | 2026-12-17 | The jihadist from Slough who wanted to behead the king | https://www.spiked-online.com/2026/12/17/the-jihadist-from-slough-who-wanted-to-behead-the-king/
+- news | The Advocate | 2026-12-17 | What does Ohio’s ban on ‘female nipples’ mean for people who’ve had top surgery? | https://www.advocate.com/politics/states/ohio-drag-ban-nipple-provision
+- news | The Advocate | 2026-12-17 | LGBTQ+ Americans are about to have more power in Congress than ever. They have some red lines | https://www.advocate.com/politics/national/ritchie-torres-equality-caucus-interview
+- news | The Advocate | 2026-12-17 | Furious federal judge threatens contempt after Pentagon orders trans troops back to work in their ‘birth sex’ | https://www.advocate.com/politics/national/talbott-emergency-hearing-ana-reyes
+- news | The Dispatch | 2026-12-17 | The Defamation Case Involving E. Jean Carroll | https://thedispatch.com/podcast/advisoryopinions/the-defamation-case-involving-e-jean-carroll/
+- news | The Dispatch | 2026-12-17 | Putin’s Kaliningrad ‘Buildup’ | https://thedispatch.com/newsletter/morning/putins-kaliningrad-buildup/
+- news | The Dispatch | 2026-12-17 | Bootleggers, Baptists, and Chilean Salmon | https://thedispatch.com/newsletter/dispatch-markets/bootleggers-baptists-and-chilean-salmon/
+- news | The Free Press | 2026-12-17 | Is It Over for Nvidia? Plus. . . | https://www.thefp.com/p/is-it-over-for-nvidia-plus-daylight-saving-alex-pretti-more
+- news | The Free Press | 2026-12-17 | Tough Love: I’m Scared to Try IVF Again | https://www.thefp.com/p/tough-love-im-scared-to-try-ivf-again-abigail-shrier
+- news | The Free Press | 2026-12-17 | Ross Douthat: The AI Builders Losing Faith in the Future | https://www.thefp.com/p/ross-douthat-the-ai-builders-losing-faith-tech-business
+- news | The Nation | 2026-12-17 | Harvard’s Graduate Students Strike Again | https://www.thenation.com/article/activism/harvards-graduate-students-strike-hgsu-claire-valdez/
+- news | The Nation | 2026-12-17 | Isabella Weber’s Vision of How to Make the Economy Work for Everyone | https://www.thenation.com/article/economy/anti-fascist-economics-review-isabella-weber/
+- news | The Nation | 2026-12-17 | We Don’t Need Another Hero | https://www.thenation.com/article/politics/progressives-2028-presidential-race-grassroots-organizing/
+- news | The Nation | 2026-12-17 | Trump’s Big Blustery Baku Gambit | https://www.thenation.com/article/world/trumps-big-blustery-baku-gambit/
+- news | The Nation | 2026-12-17 | “We Are Drowning”: The Nightmare of Winter In Gaza | https://www.thenation.com/article/world/gaza-winter-floods-cold/
+- news | The Nation | 2026-12-17 | The Architecture of Urban Renewal | https://www.thenation.com/article/culture/detroit-michigan-central/
+- news | The Nation | 2026-12-17 | Democrats Just Took a First Step In the Fight Against Dark Money | https://www.thenation.com/article/politics/democrats-dark-money-ban/
+- news | The Nation | 2026-12-17 | Franco’s Ghost Still Haunts Spain | https://www.thenation.com/article/politics/francos-ghost-still-haunts-spain/
+- news | The Nation | 2026-12-17 | An Abundance of Alibis | https://www.thenation.com/article/politics/abundance-movement-libertarians-baaja/
+- news | The New Republic | 2026-12-17 | Trump Aides Shiv Stephen Miller with Damning Leaks as MAGA Cracks Up | https://newrepublic.com/article/219132/trump-aides-shiv-stephen-miller-damning-leaks-maga-cracks
+- news | The New Republic | 2026-12-17 | Meet Yet Another Struggling Group Getting Screwed by Private Equity | https://newrepublic.com/article/219057/mobile-manufactured-home-residents-screwed-private-equity
+- news | The New Republic | 2026-12-17 | How Christians Are Leading This Country Astray | https://newrepublic.com/article/219050/christianity-america-white-nationalism-authoritarianism
+- news | The New Republic | 2026-12-17 | The Promise Keepers Are Having a Biblical Manhood Problem | https://newrepublic.com/article/218943/promise-keepers-shane-winnings-fired
+- news | The New Republic | 2026-12-17 | How Trump Became America’s Communist in Chief | https://newrepublic.com/article/218528/trump-became-america-communist-in-chief
+- news | The New Republic | 2026-12-17 | Transcript: Trump Aides Shiv Stephen Miller with Leaks as MAGA Splits | https://newrepublic.com/article/219143/transcript-trump-aides-shiv-stephen-miller-leaks-maga-splits
+- news | The New Republic | 2026-12-17 | Here’s Trump’s Flimsy Excuse for Vetoing Latest Epstein Files Bill | https://newrepublic.com/post/219151/donald-trump-pathetic-defense-veto-epstein-bill
+- news | The New Republic | 2026-12-17 | “Hang Those Sons of B*tches”: GOP Turns on Trump for Epstein Bill Veto | https://newrepublic.com/post/219152/republicans-donald-trump-veto-epstein-files-bill
+- news | The New Republic | 2026-12-17 | How to Get Dems to Support Filibuster Reform | https://newrepublic.com/post/219148/baldwin-democrats-filibuster-reform
+- news | The New Republic | 2026-12-17 | Trump Seems to Think He Can Veto the Epstein Bill Forever (He Can’t) | https://newrepublic.com/post/219154/trump-thinks-he-can-veto-epstein-bill-forever-he-cant
+- news | The New Republic | 2026-12-17 | “Bunk!”: Howard Lutnick Spins Out Over Elizabeth Warren’s Questions | https://newrepublic.com/post/219157/howard-lutnick-elizabeth-warren-nvidia-questions
+- news | The New Republic | 2026-12-17 | Howard Lutnick Confirms Bombshell Confession From Nvidia’s Top Lawyer | https://newrepublic.com/post/219160/lutnick-confirms-bombshell-confession-nvidia-top-lawyer
+- news | The New Republic | 2026-12-17 | Howard Lutnick Whines Congress Is Being Super Mean to Him | https://newrepublic.com/post/219163/howard-lutnick-whines-congress-not-nice
+- news | The New Republic | 2026-12-17 | Trump Ordered $68 Million Settlement Based on Tucker Carlson Show | https://newrepublic.com/post/219158/trump-ordered-68-million-dei-faa-settlement-tucker-carlson-show
+- news | The New Republic | 2026-12-17 | House Easily Overrides Trump’s Veto of Epstein Files Bill | https://newrepublic.com/post/219155/house-overrides-donald-trump-veto-epstein-files-bill
+- news | The New Republic | 2026-12-17 | Howard Lutnick Rushes to Blame Everyone But Himself for Nvidia Chips | https://newrepublic.com/post/219172/howard-lutnick-blame-everyone-else-nvidia-chips
+- news | The New Republic | 2026-12-17 | Republican Senator Mocks Lutnick: “President Biden Ate Your Homework?” | https://newrepublic.com/post/219170/republican-senator-kennedy-mocks-lutnick-president-biden-ate-homework
+- news | The New Republic | 2026-12-17 | Lutnick Grilled on How He Knows Suspected Chinese Spy Will Be Indicted | https://newrepublic.com/post/219173/howard-lutnick-grilled-how-knows-suspected-chinese-spy-indicted
+- news | The New Republic | 2026-12-17 | Stephen Miller Served in Renee Good Lawsuit for Violating KKK Act | https://newrepublic.com/post/219168/stephen-miller-served-renee-good-lawsuit-violating-kkk-act
+- news | Vox | 2026-12-17 | Abundance doesn’t inspire the masses. It’s winning, anyway. | https://www.vox.com/politics/514587/abundance-housing-energy-policy-democrats
+- news | Vox | 2026-12-17 | American fire trucks are way too big | https://www.vox.com/future-perfect/514614/american-fire-trucks-too-big-cost-delay
+- news | Vox | 2026-12-17 | Gerrymandering is everywhere. Michigan found a way out. | https://www.vox.com/videos/514728/gerrymandering-is-everywhere-michigan-found-a-way-out

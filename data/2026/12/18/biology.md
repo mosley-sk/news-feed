@@ -1,0 +1,34 @@
+# biology — 2026-12-18 (Tokyo) — 31 items
+# kind | source | published | title | link
+
+- journal | Cell Reports | 2026-12-17 | Urinary bacterial communities are associated with reproductive endocrine variation in giant pandas | https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01431-2?rss=yes
+- preprint | bioRxiv bioengineering | 2026-12-17 | Short aromatic peptides facilitate multiphase condensates in E. coli | https://www.biorxiv.org/content/10.64898/2026.12.15.774341v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-17 | Iliopsoas Contact and Excursion After Virtual Total Hip Arthroplasty in 130 Hips | https://www.biorxiv.org/content/10.64898/2026.12.15.774333v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-17 | Microgel network structure, stiffness, and interparticle interactions shape multiscale rheological properties of granular hydrogels | https://www.biorxiv.org/content/10.64898/2026.12.15.774267v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-17 | Structural and functional insight into how the RNA aptamer Nap1 activates transcription of NagR-controlled gene expression | https://www.biorxiv.org/content/10.64898/2026.12.16.774481v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-17 | BRIDGE: an open-source framework for processing trabecular bone micro-CT scans, strain data and quantum data encoding | https://www.biorxiv.org/content/10.64898/2026.12.16.774478v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Population coding of sound at single-cell resolution in the living cochlea | https://www.biorxiv.org/content/10.64898/2026.12.09.772631v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Errors improve frequency discrimination in mice | https://www.biorxiv.org/content/10.64898/2026.12.11.773336v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Oligodendrocyte-Specific Overexpression of Rfwd2 Causes Cognitive Deficits in Mice by Interacting with CNPase | https://www.biorxiv.org/content/10.64898/2026.12.11.773373v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Voltage-Sensor Trapping Underlies Slow Inactivation of Grasshopper Mouse NaV1.8 by Scorpion Venom Peptide NaTx36 | https://www.biorxiv.org/content/10.64898/2026.12.11.773287v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Persistent spines mark dynamic neighborhoods during continual motor learning | https://www.biorxiv.org/content/10.64898/2026.12.13.748830v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | The Sigma-2 receptor/TMEM97 contributes to resolution of inflammatory pain in the sensory neurons | https://www.biorxiv.org/content/10.64898/2026.12.14.773159v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Treatment heterogeneity and the limits of selective closed-loop neural stimulation: a simulation study | https://www.biorxiv.org/content/10.64898/2026.12.10.772983v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | PPM1D Gain-of-Function Variants Attenuate DNA Damage Response Signaling in Human Neural Cells | https://www.biorxiv.org/content/10.64898/2026.12.11.772945v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Autophagic clearance of SOD1 aggregates by CCT6 alleviates ALS pathology | https://www.biorxiv.org/content/10.64898/2026.12.11.773445v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Similar Muscle Synergies Can Arise from Distinct Motor Unit Coordination Patterns | https://www.biorxiv.org/content/10.64898/2026.12.11.773290v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | AZD5438 offers Neuroprotection in Parkinson's disease models through adaptive kinome remodelling and mitochondrial protection | https://www.biorxiv.org/content/10.64898/2026.12.16.774713v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Site-directed RNA editing of NaV1.7 alters ion selectivity and attenuates neuronal excitability | https://www.biorxiv.org/content/10.64898/2026.12.15.774347v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Pregnenolone sulfate, cannabidiol, minocycline, and L-serine differentially improve neuronal function in patient-derived cortical neurons carrying GRIN2B variants | https://www.biorxiv.org/content/10.64898/2026.12.16.774095v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Comparing principles of temporal lobe organization across humans and chimpanzees using connectivity gradients | https://www.biorxiv.org/content/10.64898/2026.12.15.774346v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Preserved sustained attention and salience network recruitment during tonic mechanical pain | https://www.biorxiv.org/content/10.64898/2026.12.15.774332v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Hyperbaric Oxygen Therapy Protects Against Neuroinflammation-Mediated Pain Chronification in a Rat Model of Provoked Vulvodynia | https://www.biorxiv.org/content/10.64898/2026.12.16.774482v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Incorporating violation events into decision models reveals structured behavioral dynamics and improves prediction | https://www.biorxiv.org/content/10.64898/2026.12.15.774391v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Linking connectome structure to transient brain dynamics | https://www.biorxiv.org/content/10.64898/2026.12.16.774499v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Patient-specific digital brain twins support the therapeutic potential of psilocybin in disorders of consciousness | https://www.biorxiv.org/content/10.64898/2026.12.15.774331v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Shared spatial patterns of glutamate- and GABA-enriched functional connectivity alterations in autism | https://www.biorxiv.org/content/10.64898/2026.12.16.774458v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Dynamic re-tuning of visual feature selectivity along the mouse retinocollicular pathway | https://www.biorxiv.org/content/10.64898/2026.12.15.774336v1?rss=1
+- journal | eLife | 2026-12-17 | Cross-species BAC transgenesis reveals long-range regulation drives variation in brain oxytocin receptor expression and social behaviors | https://elifesciences.org/articles/109080
+- journal | eLife | 2026-12-17 | Correction: High-fat diet enhances starvation-induced hyperactivity via sensitizing hunger-sensing neurons in Drosophila | https://elifesciences.org/articles/114001
+- journal | eLife | 2026-12-17 | A developmentally regulated long-range enhancer-promoter contact mediates human neural development | https://elifesciences.org/articles/110525
+- journal | eLife | 2026-12-17 | Potential role of nuclear pore proteins in intercellular transport via plasmodesmata | https://elifesciences.org/articles/108676

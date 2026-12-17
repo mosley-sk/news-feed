@@ -1,0 +1,81 @@
+# health — 2026-12-18 (Tokyo) — 78 items
+# kind | source | published | title | link
+
+- news | Medical Xpress | 2026-12-17 | Weight loss success takes more than medication, study finds | https://medicalxpress.com/news/2026-12-weight-loss-success-medication.html
+- news | Medical Xpress | 2026-12-17 | If screens are the problem, could sports be the answer? | https://medicalxpress.com/news/2026-12-screens-problem-sports.html
+- news | Medical Xpress | 2026-12-17 | How high blood sugar may get in the way of dental healing | https://medicalxpress.com/news/2026-12-high-blood-sugar-dental.html
+- news | Medical Xpress | 2026-12-17 | Somatic therapy: Connecting mind and body to help you focus and reduce stress and anxiety | https://medicalxpress.com/news/2026-12-somatic-therapy-mind-body-focus.html
+- news | Medical Xpress | 2026-12-17 | How altitude and ear canal temperature influence hearing aid acoustics | https://medicalxpress.com/news/2026-12-altitude-ear-canal-temperature-aid.html
+- news | Medical Xpress | 2026-12-17 | Personalized breast cancer screening could allow nearly 9 in 10 women to undergo fewer mammograms | https://medicalxpress.com/news/2026-12-personalized-breast-cancer-screening-women.html
+- news | Medical Xpress | 2026-12-17 | Researchers improve food safety in therapeutic foods for malnourished children | https://medicalxpress.com/news/2026-12-food-safety-therapeutic-foods-malnourished.html
+- news | Medical Xpress | 2026-12-17 | Study reveals nearly half of US women and female adolescents meet new criteria for iron deficiency | https://medicalxpress.com/news/2026-12-reveals-women-female-adolescents-criteria.html
+- news | Medical Xpress | 2026-12-17 | Lifting weights could help keep your brain healthy as you age | https://medicalxpress.com/news/2026-12-weights-brain-healthy-age.html
+- news | Medical Xpress | 2026-12-17 | Inflammation could fuel Alzheimer's, but a green tea compound may help | https://medicalxpress.com/news/2026-12-inflammation-fuel-alzheimer-green-tea.html
+- news | Medical Xpress | 2026-12-17 | How a century of educational gains may have helped reduce dementia in America | https://medicalxpress.com/news/2026-12-century-gains-dementia-america.html
+- news | Medical Xpress | 2026-12-17 | Naked mole-rats 'borrow' a mechanism from the liver to protect their hearts | https://medicalxpress.com/news/2026-12-naked-mole-rats-mechanism-liver.html
+- news | Medical Xpress | 2026-12-17 | Mouse brain reveals potential neural circuit behind menopausal hot flashes | https://medicalxpress.com/news/2026-12-mouse-brain-reveals-potential-neural.html
+- news | Medical Xpress | 2026-12-17 | Falling asleep faster is linked to changes in brain chemistry | https://medicalxpress.com/news/2026-12-falling-asleep-faster-linked-brain.html
+- news | Medical Xpress | 2026-12-17 | Rising temperatures may fuel infectious disease spread | https://medicalxpress.com/news/2026-12-temperatures-fuel-infectious-disease.html
+- news | Medical Xpress | 2026-12-17 | Immune cells treated with mRNA produce antibodies against TBE virus | https://medicalxpress.com/news/2026-12-immune-cells-mrna-antibodies-tbe.html
+- news | Medical Xpress | 2026-12-17 | Blood metabolites offer new insights into dementia risk and prevention | https://medicalxpress.com/news/2026-12-blood-metabolites-insights-dementia.html
+- news | Medical Xpress | 2026-12-17 | New TB antibiotic 'just has to look at mycobacteria and they die' | https://medicalxpress.com/news/2026-12-tb-antibiotic-mycobacteria-die.html
+- news | Medical Xpress | 2026-12-17 | AI-based 't-RPE' metric visualizes position-specific fatigue in American football players | https://medicalxpress.com/news/2026-12-ai-based-rpe-metric-visualizes.html
+- news | Medical Xpress | 2026-12-17 | How language helps us better understand psychotic disorders | https://medicalxpress.com/news/2026-12-language-psychotic-disorders.html
+- news | Medical Xpress | 2026-12-17 | Researcher foresees a time when you may get a prescription for Mozart along with your medications | https://medicalxpress.com/news/2026-12-prescription-mozart-medications.html
+- news | Medical Xpress | 2026-12-17 | Mobile health unit brings easy, private HPV self-testing to homeless women | https://medicalxpress.com/news/2026-12-mobile-health-easy-private-hpv.html
+- news | Medical Xpress | 2026-12-17 | Small-molecule drug shows promise in rare genetic disease | https://medicalxpress.com/news/2026-12-small-molecule-drug-rare-genetic.html
+- news | Medical Xpress | 2026-12-17 | Using machine learning to assess anchorage points for bone screws | https://medicalxpress.com/news/2026-12-machine-anchorage-bone.html
+- news | Medical Xpress | 2026-12-17 | Personal stories more effective than statistics in encouraging young adults to seek mental health help | https://medicalxpress.com/news/2026-12-personal-stories-effective-statistics-young.html
+- news | Medical Xpress | 2026-12-17 | Switching sides: How immune cells turn into drivers of inflammation in obesity | https://medicalxpress.com/news/2026-12-sides-immune-cells-drivers-inflammation.html
+- news | Medical Xpress | 2026-12-17 | How our heartbeat echoes through our voice | https://medicalxpress.com/news/2026-12-heartbeat-echoes-voice.html
+- news | Medical Xpress | 2026-12-17 | Simple treatment could help more women keep their breast implants after cancer surgery | https://medicalxpress.com/news/2026-12-simple-treatment-women-breast-implants.html
+- news | Medical Xpress | 2026-12-17 | Hydrogel-based chemoimmunotherapy approach could jump-start antitumor immunity in glioblastoma | https://medicalxpress.com/news/2026-12-hydrogel-based-chemoimmunotherapy-approach-antitumor.html
+- news | Medical Xpress | 2026-12-17 | Neighborhoods with higher healthy food sales have healthier residents | https://medicalxpress.com/news/2026-12-neighborhoods-higher-healthy-food-sales.html
+- journal | NEJM | 2026-11-11 | Cancer Vaccines — From Treatment to Prevention | https://www.nejm.org/doi/full/10.1056/NEJMe2614041?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-09 | Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera | https://www.nejm.org/doi/full/10.1056/NEJMoa2600885?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-11 | Metoclopramide-Induced Parkinsonism | https://www.nejm.org/doi/full/10.1056/NEJMicm2607939?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-11 | What Attention Denies | https://www.nejm.org/doi/full/10.1056/NEJMp2607683?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-11 | Accelerating Early-Phase Clinical Trials — Lessons from Australia for U.S. Regulatory Reform | https://www.nejm.org/doi/full/10.1056/NEJMp2608888?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-11 | MASLD at a Crossroads — Rethinking the Boundaries of Specialty Care | https://www.nejm.org/doi/full/10.1056/NEJMp2612437?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-11 | Medicaid Work Requirements — A Catch-22 for Patients with Cancer | https://www.nejm.org/doi/full/10.1056/NEJMp2613982?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-13 | Ivosidenib and Intensive Chemotherapy in IDH1-Mutant Acute Myeloid Leukemia | https://www.nejm.org/doi/full/10.1056/NEJMoa2612594?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-16 | Sevabertinib and Acquired Resistance in HER2-Mutant Non–Small-Cell Lung Cancer | https://www.nejm.org/doi/full/10.1056/NEJMoa2612603?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-16 | Finerenone in Persons with Chronic Kidney Disease without Diabetes | https://www.nejm.org/doi/full/10.1056/NEJMc2612076?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-16 | Weekly Survodutide Treatment of Adults with Obesity | https://www.nejm.org/doi/full/10.1056/NEJMc2612296?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-16 | Blinatumomab in Pediatric Acute Lymphoblastic Leukemia | https://www.nejm.org/doi/full/10.1056/NEJMc2613618?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-16 | Five-Year Results of a Randomized Trial of Vaccines for Zaire Ebola Virus Disease | https://www.nejm.org/doi/full/10.1056/NEJMc2609139?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-16 | Hepatopathic Brain Arteriovenous Malformations | https://www.nejm.org/doi/full/10.1056/NEJMc2610882?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-16 | Interpreting Aficamten in Nonobstructive Hypertrophic Cardiomyopathy — Should the “P” in P Value Stand for “Patient”? | https://www.nejm.org/doi/full/10.1056/NEJMe2610380?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-16 | Personal Neoantigens and Cancer | https://www.nejm.org/doi/full/10.1056/NEJMe2613049?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-16 | Skin Findings in Classic Ehlers–Danlos Syndrome | https://www.nejm.org/doi/full/10.1056/NEJMicm2607708?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-16 | Phyllodes Tumor of the Breast | https://www.nejm.org/doi/full/10.1056/NEJMicm2608494?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-16 | Case 36-2026: A 70-Year-Old Man with Hypertension and Acute Kidney Injury | https://www.nejm.org/doi/full/10.1056/NEJMcpc2603187?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-16 | Polyendocrine Metabolic Ovarian Syndrome | https://www.nejm.org/doi/full/10.1056/NEJMcp2609888?af=R&rss=currentIssue
+- news | STAT News | 2026-12-17 | STAT+: U.K. proceeds with registry for drug and device makers to report payments made to doctors | https://www.statnews.com/pharmalot/2026/12/17/uk-proceeds-with-registry-for-drug-and-device-makers-report-payments-doctors/?utm_campaign=rss
+- news | STAT News | 2026-12-17 | Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way? | https://www.statnews.com/2026/12/17/family-medicine-medical-school-lifestyle-specialty-primary-care-shortage/?utm_campaign=rss
+- news | STAT News | 2026-12-17 | Opinion: I have MS. When I broke my leg, I learned something about chronic illness | https://www.statnews.com/2026/12/17/ms-invisible-disability-broken-leg-story-diagnosis/?utm_campaign=rss
+- news | STAT News | 2026-12-17 | STAT+: Truth-squadding or smearing? Experts see a ‘witch hunt’ in AI scientific sleuthing | https://www.statnews.com/2026/12/17/ai-sleuths-academic-fraud-scientists-push-back-blacklight-metascience-observatory/?utm_campaign=rss
+- news | STAT News | 2026-12-17 | How health insurers built a system that ensures they come out ahead | https://www.statnews.com/2026/12/17/how-health-insurers-squeeze-employers/?utm_campaign=rss
+- news | STAT News | 2026-12-17 | STAT+: In cardiology, AI aims to cut unnecessary invasive procedures. Can it also cut costs? | https://www.statnews.com/2026/12/17/ai-cardiology-ffrct-coronary-artery-disease-cost-benefit-analysis/?utm_campaign=rss
+- news | STAT News | 2026-12-17 | STAT+: The Worst Biopharma CEO of 2026 lost her job, and for good reason | https://www.statnews.com/2026/12/17/the-worst-biopharma-ceo-of-2026-plus-runners-up/?utm_campaign=rss
+- news | STAT News | 2026-12-17 | STAT+: mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer | https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/?utm_campaign=rss
+- news | STAT News | 2026-12-17 | When is Tamiflu actually effective? New research puts antiviral to test | https://www.statnews.com/2026/12/17/health-news-when-is-tamiflu-actually-effective-its-not-in-the-hospital/?utm_campaign=rss
+- news | STAT News | 2026-12-17 | STAT+: Epic’s lobbying over AI laws in its home state | https://www.statnews.com/2026/12/17/epics-lobbying-over-ai-laws-health-tech/?utm_campaign=rss
+- news | STAT News | 2026-12-17 | STAT+: Pharmalittle: We’re reading about mRNA cancer vaccine results, betting on clinical trials, and more | https://www.statnews.com/pharmalot/2026/12/17/mrna-cancer-vaccine-bladder-results-betting-on-clinical-trials/?utm_campaign=rss
+- news | STAT News | 2026-12-17 | STAT+: GSK, RA Capital’s China ‘NewCo’ bet on competing lung disease molecules | https://www.statnews.com/2026/12/17/biotech-news-gsk-ra-capital-china-newco-bet-on-competing-lung-disease-molecules/?utm_campaign=rss
+- news | STAT News | 2026-12-17 | STAT+: CDC backs vaccines in measles fight | https://www.statnews.com/2026/12/17/cdc-mmr-vaccines-measles-elimination-status-senate-health-package/?utm_campaign=rss
+- news | STAT News | 2026-12-17 | STAT+: Kennedy gives health department employees extra days off for the holidays | https://www.statnews.com/2026/12/17/kennedy-gives-hhs-workers-extra-days-off-holidays/?utm_campaign=rss
+- news | ScienceDaily top health | 2026-12-17 | Your pet may not be the stress reliever you think it is | https://www.sciencedaily.com/releases/2026/12/261215225742.htm
+- news | ScienceDaily top health | 2026-12-17 | Vitamin B3 offers unexpected hope for children with a deadly genetic disease | https://www.sciencedaily.com/releases/2026/12/261215075914.htm
+- news | ScienceDaily top health | 2026-12-17 | Fluctuating blood pressure may be more dangerous than previously thought | https://www.sciencedaily.com/releases/2026/12/261214215242.htm
+- preprint | medRxiv (all) | 2026-12-17 | Khat use, sleep disturbances and khat-induced psychotic experiences: Evidence from a large-scale longitudinal Ethiopian cohort | https://www.medrxiv.org/content/10.64898/2026.12.09.26370034v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Foundation model-based whole-slide image analysis in prediction of metastatic risk and clinical outcomes in cutaneous squamous cell carcinoma | https://www.medrxiv.org/content/10.64898/2026.12.15.26370499v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Genotype-phenotype analysis of TARDBP variants | https://www.medrxiv.org/content/10.64898/2026.12.16.26369319v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Phase coherence of multidien epilepsy cycles in longitudinal EEG and heart rate recordings | https://www.medrxiv.org/content/10.64898/2026.12.17.26370509v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Renal function adjusted pTau217 improves diagnostic performance and cost-efficiency for detection of amyloid pathology | https://www.medrxiv.org/content/10.64898/2026.12.15.26370568v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Orthogonal Validation Fails to Confirm XIST-Associated Autoantibodies in Female-Predominant Autoimmune Diseases | https://www.medrxiv.org/content/10.64898/2026.12.15.26370462v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Effectiveness of adjuvanted RSVPreF3 vaccine against RSV hospitalizations across two seasons among older adults with COPD | https://www.medrxiv.org/content/10.64898/2026.12.15.26369942v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | It is a domino effect: Stakeholder Perspectives on the Impact of Increased Heat on Sleep and Mental Health in Scottish Care Homes | https://www.medrxiv.org/content/10.64898/2026.12.17.26370548v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Decidual limnal cells are a ubiquitous un(der)recognized, endometrial epithelial-derived cell with a role in placental separation at delivery | https://www.medrxiv.org/content/10.64898/2026.12.15.26370567v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Integrated Multi-omics reveal a Pericyte-centered Molecular Signature in Diabetic Microangiopathy | https://www.medrxiv.org/content/10.64898/2026.12.15.26370564v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Integrating Large Language Models and Machine Learning for Venous Thromboembolism Phenotyping Using Notes and Claims | https://www.medrxiv.org/content/10.64898/2026.12.15.26370566v1?rss=1

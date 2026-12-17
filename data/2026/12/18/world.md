@@ -1,4 +1,4 @@
-# world — 2026-12-18 (Tokyo) — 96 items
+# world — 2026-12-18 (Tokyo) — 139 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-17 | Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia | https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss
@@ -26,6 +26,17 @@
 - news | Al Jazeera | 2026-12-17 | US Air Force officer first to be discharged for opposing Iran war | https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss
 - news | Al Jazeera | 2026-12-17 | EU fines TikTok $2 billion over ‘harmful impact’ on users | https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss
 - news | Al Jazeera | 2026-12-17 | Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal | https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | What could Iran’s ‘new phase’ for the Strait of Hormuz look like? | https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | Former Kosovo prime minister slaps lawmaker in parliament | https://www.aljazeera.com/video/newsfeed/2026/12/17/former-kosovo-prime-minister-slaps-lawmaker-in-parliament?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | Democrats vow to override Trump’s veto of Epstein files bill | https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | Jerusalem Daily: Floodwaters reach Gaza field hospital | https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | Landslide in Peru’s Andean region kills at least 13 | https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | Nigeria suffers nationwide blackout after grid collapses twice in 24 hours | https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | ICC issues arrest warrants for two Venezuelan officials over alleged crimes | https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | Strike on UN peacekeepers: Why are Israeli troops in Syria? | https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | Dozens of Kataib Hezbollah fighters leave Iraq stronghold | https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | Why did Donald Trump veto the Epstein files transparency bill? | https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | Qatar grant aims to ease Gaza’s fuel crisis | https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss
 - news | BBC Asia | 2026-12-17 | Philippines' Sara Duterte has been impeached - what happens next? | https://www.bbc.co.uk/news/videos/cr20vvnp85nzo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-17 | Former fighter pilot extradited from Australia to face charges in US | https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-17 | Mitch McConnell portrait unveiled as veteran senator bows out of politics | https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss
@@ -37,6 +48,10 @@
 - news | BBC World | 2026-12-17 | Pilots were warned of bad weather before fatal Florida jet crash | https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-17 | TikTok fined €1.9bn and told to stop 'addictive features' | https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-17 | Seven missing after fire breaks out on tanker off Djibouti's coast | https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-17 | Sicily to offer €500 a month to stop young people leaving | https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-17 | Five countries first to receive cash from UN loss and damage climate fund | https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss
+- news | DW World | 2026-12-16 | Could Trump push for military intervention in Cuba? | https://www.dw.com/en/could-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-17 | South African refugees in US live between hope and regret | https://www.dw.com/en/south-african-refugees-in-us-live-between-hope-and-regret/a-80247126?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-17 | Is China's AI boom starting to show signs of being a bubble? | https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-17 | India's energy security faces major test amid Middle East conflict | https://www.dw.com/en/india-s-energy-security-faces-major-test-amid-middle-east-conflict/a-80254853?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-17 | Companies exploit lack of labor rights for remote workers in Pakistan | https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-world-4025-rdf
@@ -65,7 +80,23 @@
 - news | France 24 | 2026-12-17 | The art of the invisible by French pastry chef Pierre Hermé | https://www.france24.com/en/tv-shows/entre-nous/20261217-the-art-of-the-invisible-by-french-pastry-chef-pierre-herm%C3%A9
 - news | France 24 | 2026-12-17 | Deadly explosion at Turkish factory: 'Working conditions there are like hell' | https://www.france24.com/en/tv-shows/the-observers/20261217-deadly-blast-turkish-factory-working-conditions-hell
 - news | France 24 | 2026-12-17 | ‘Sickening’: Trump vetoes release of more Epstein files | https://www.france24.com/en/video/20261217-sickening-trump-vetoes-release-of-more-epstein-filessot
+- news | France 24 | 2026-12-17 | Harry Potter returns, Emily in Paris bows out: The TV shows to watch this holiday season | https://www.france24.com/en/tv-shows/arts24/20261217-harry-potter-returns-emily-in-paris-bows-out-the-tv-shows-to-watch-this-holiday-season
+- news | France 24 | 2026-12-17 | Vincent Bolloré corruption trial: French billionaire's defence denies "all allegations" | https://www.france24.com/en/video/20261217-vincent-bollor%C3%A9-corruption-trial-french-billionaire-s-defence-denies-all-allegations
+- news | France 24 | 2026-12-17 | 🔴US House has enough votes to override Trump veto of Epstein bill | https://www.france24.com/en/americas/20261217-us-house-has-enough-votes-to-override-trump-veto-of-epstein-bill
+- news | France 24 | 2026-12-17 | Top French court sets stage for Le Pen appeal ruling before election | https://www.france24.com/en/video/20261217-top-french-court-sets-stage-for-le-pen-appeal-ruling-before-election
+- news | France 24 | 2026-12-17 | 'Kinky Boots' adapter Julien Baptist: 'We can be together even though we're different' | https://www.france24.com/en/tv-shows/perspective/20261217-kinky-boots-adapter-julien-baptist-we-can-be-together-even-though-we-re-different
+- news | France 24 | 2026-12-17 | REPLAY: US Commerce secretary faces Senate grilling amid Nvidia scandal | https://www.france24.com/en/video/20261217-replay-us-commerce-secretary-faces-senate-grilling-amid-nvidia-scandal
+- news | France 24 | 2026-12-17 | Dakar 2026: Workers claim unpaid wages after African Olympic event | https://www.france24.com/en/video/20261217-dakar-2026-workers-claim-unpaid-wages-after-african-olympic-event
+- news | France 24 | 2026-12-17 | DR Congo: Uvira residents face growing disruption as fighting escalates | https://www.france24.com/en/video/20261217-dr-congo-uvira-residents-face-growing-disruption-as-fighting-escalates
+- news | France 24 | 2026-12-17 | Nvidia scandal: US to indict suspected Chinese spy Alice Huang, top US official says | https://www.france24.com/en/americas/20261217-us-to-indict-alice-huang-chinese-businesswoman-in-nvidia-scandal-commerce-secretary-says
+- news | France 24 | 2026-12-17 | Uganda arrests ex-army chief and opposition leader Muntu, army says | https://www.france24.com/en/video/20261217-uganda-arrests-ex-army-chief-and-opposition-leader-muntu-army-says
+- news | France 24 | 2026-12-17 | Trump claims will veto Epstein bill 'again and again' | https://www.france24.com/en/video/20261217-trump-claims-will-veto-epstein-bill-again-and-again
+- news | France 24 | 2026-12-17 | France ends legal obligation for married couples to have sex | https://www.france24.com/en/video/20261217-france-ends-legal-obligation-for-married-couples-to-have-sex
+- news | France 24 | 2026-12-17 | France scraps legal obligation for married couples to have sex | https://www.france24.com/en/france/20261217-france-scraps-legal-obligation-for-married-couples-to-have-sex
+- news | France 24 | 2026-12-17 | Au revoir, Emily in Paris! The series' economic and cultural impact on France | https://www.france24.com/en/tv-shows/france-in-focus/20261217-au-revoir-emily-in-paris-the-series-economic-and-cultural-impact-on-france
+- news | France 24 | 2026-12-17 | Banksy: New artwork unveiled in Wales | https://www.france24.com/en/video/20261217-banksy-new-artwork-unveiled-in-wales
 - news | NPR World | 2026-12-17 | Amid U.S. pressure, Cuba agrees to release over 700 prisoners | https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners
+- news | NPR World | 2026-12-17 | Four states are suing AI giants. New Mexico's attorney general explains why | https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez
 - news | NPR World | 2026-12-17 | Philippine senators find Sara Duterte guilty of having unexplained wealth | https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial
 - news | NPR World | 2026-12-17 | Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case | https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick
 - news | New York Times World | 2026-12-17 | Chimp Once Rescued From a Lab Is First to Receive a Pacemaker | https://www.nytimes.com/2026/12/17/science/chimpanzees-heart-pacemaker.html
@@ -78,6 +109,11 @@
 - news | New York Times World | 2026-12-17 | Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms | https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html
 - news | New York Times World | 2026-12-17 | Israel’s New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says | https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html
 - news | New York Times World | 2026-12-17 | How the Ebola Response Collapsed in This Congolese Town | https://www.nytimes.com/video/world/africa/100000011263367/how-the-ebola-response-collapsed-in-this-congolese-town.html
+- news | New York Times World | 2026-12-17 | What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It? | https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html
+- news | New York Times World | 2026-12-17 | Trump Keeps Siding With Russia. Zelensky Is Fed Up. | https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html
+- news | New York Times World | 2026-12-17 | ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials | https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html
+- news | The Economist: The world this week | 2026-12-17 | Cartoon: Putin continues to challenge reality | https://www.economist.com/the-world-this-week/2026/12/17/cartoon-putin-continues-to-challenge-reality
+- news | The Economist: The world this week | 2026-12-17 | The world this year 2026 | https://www.economist.com/the-world-this-week/2026/12/17/the-world-this-year-2026
 - news | The Guardian World | 2026-12-17 | Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws | https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws
 - news | The Guardian World | 2026-12-17 | Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal | https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives
 - news | The Guardian World | 2026-12-17 | ‘Demonic activity is alive and well’: the exorcists of the Caribbean | https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession
@@ -95,5 +131,12 @@
 - news | The Guardian World | 2026-12-17 | Not so merrily on high: Spanish city’s ding-dong over Christmas music edict | https://www.theguardian.com/world/2026/dec/17/spanish-city-murcia-christmas-music-edict
 - news | The Guardian World | 2026-12-17 | Burnham’s plan to replace Lords with elected senate risks royal showdown | https://www.theguardian.com/politics/2026/dec/17/senate-nations-regions-replace-house-of-lords-andy-burnham-10-year-plan
 - news | The Guardian World | 2026-12-17 | Failing water companies to become public-owned or not-for-profit, says Burnham | https://www.theguardian.com/business/2026/dec/17/failing-water-companies-public-owned-not-for-profit-burnham-10-year-plan
+- news | The Guardian World | 2026-12-17 | The store that lost its way: historic Paris emporium BHV facing collapse | https://www.theguardian.com/world/2026/dec/17/bhv-facing-collapse-paris-france
+- news | The Guardian World | 2026-12-17 | Macron condemns Le Pen’s father at ceremony for Holocaust survivor | https://www.theguardian.com/world/2026/dec/17/ginette-kolinka-holocaust-survivor-tribute-macron-national-rally
+- news | The Guardian World | 2026-12-17 | Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO | https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship
+- news | The Guardian World | 2026-12-17 | Paul Ince charged with assaulting a police officer and motoring offences | https://www.theguardian.com/uk-news/2026/dec/17/paul-ince-charged-with-assaulting-a-police-officer-and-motoring-offences
+- news | The Guardian World | 2026-12-17 | Tuna-chasing orcas make rare trip to north Wales coast | https://www.theguardian.com/environment/2026/dec/17/rare-and-exciting-orcas-spotted-off-the-coast-of-wales
+- news | The Guardian World | 2026-12-17 | How will Andy Burnham pay for his 10-year plan for Britain? | https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain
+- news | The Guardian World | 2026-12-17 | Smartphone ban and free buses among measures in Burnham’s 10-year plan to ‘reclaim childhood’ | https://www.theguardian.com/politics/2026/dec/17/smartphone-ban-and-free-buses-among-measures-in-burnhams-10-year-plan-to-reclaim-childhood
 - official | UN News | 2026-12-17 | Security Council LIVE: From Golan to Gaza, Middle East remains on edge | https://news.un.org/feed/view/en/story/2026/12/1169019
 - official | UN News | 2026-12-17 | UN rights chief warns of humanitarian catastrophe in besieged Taiz | https://news.un.org/feed/view/en/story/2026/12/1169020

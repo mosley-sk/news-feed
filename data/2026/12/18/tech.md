@@ -1,29 +1,52 @@
-# tech — 2026-12-18 (Tokyo) — 62 items
+# tech — 2026-12-18 (Tokyo) — 100 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-17 | Give the Gift of Independent Tech Journalism | https://www.404media.co/give-the-gift-of-independent-tech-journalism/
 - news | 404 Media | 2026-12-17 | ‘Avengers Doomsday’ Aesthetic Feels like AI Slop | https://www.404media.co/avengers-doomsday-aesthetic-feels-like-ai-slop/
 - news | 404 Media | 2026-12-17 | Family Claims Their Relatives Blew $6 Million on Fake AI Sexbot Empire | https://www.404media.co/family-claims-their-relatives-blew-6-million-on-fake-ai-sexbot-empire/
+- news | 404 Media | 2026-12-17 | Gift Subscription Discount and a Very Sloppy Doomsday | https://www.404media.co/gift-subscription-discount-and-a-very-sloppy-doomsday/
+- news | 404 Media | 2026-12-17 | Podcast: Meta’s Secret Plan to Destroy Millions of Books to Train AI | https://www.404media.co/podcast-metas-secret-plan-to-destroy-millions-of-books-to-train-ai/
+- news | 404 Media | 2026-12-17 | A Physicist Investigated the Christmas Story by Simulating Millions of Astronomical Objects. This Is What He Found. | https://www.404media.co/christmas-story-astronomical-objects-study/
 - news | Ars Technica | 2026-12-17 | Open models had a moment this year: Here's what you need to know about them. | https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/
 - news | Ars Technica | 2026-12-17 | ESA member states approve 1% of funding required for human spaceflight program | https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/
 - news | Ars Technica | 2026-12-17 | Science Corp. is making a "living" brain implant | https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/
 - news | Ars Technica | 2026-12-17 | Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app | https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/
+- news | Ars Technica | 2026-12-17 | California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M | https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/
+- news | Ars Technica | 2026-12-17 | Caution: That typeface could be hazardous to your driving | https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/
+- news | Ars Technica | 2026-12-17 | Gazelle's Ultimate C380+: A eurobike meets Class 3 | https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/
 - news | Hacker News (200+ points) | 2026-12-13 | 2027 is prime year | https://community.wolfram.com/t/2027-is-prime-year/28811
 - news | Hacker News (200+ points) | 2026-12-15 | FreeBSD 15.2 | https://www.freebsd.org/releases/15.2R/relnotes/
 - news | Hacker News (200+ points) | 2026-12-17 | PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5' | https://www.pgbouncer.org/changelog.html#pgbouncer-126x
 - news | Hacker News (200+ points) | 2026-12-17 | Opus5.5 safeguards trigger when asking about Huawei GPU and local models | https://news.ycombinator.com/item?id=50933107
+- news | Hacker News (200+ points) | 2026-12-17 | Ask HN: Google disabled my company's billing mail out of the blue | https://news.ycombinator.com/item?id=50936177
 - news | Hacker News (200+ points) | 2026-12-17 | Bill C-22's passage is a generational mistake | https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake
+- news | Hacker News (200+ points) | 2026-12-17 | OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM | https://opencode.ai/changelog/v2.6.0
+- news | Hacker News (200+ points) | 2026-12-17 | Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists | https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists
+- news | Hacker News (200+ points) | 2026-12-17 | Mistral 5 Flash and Nano | https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7
 - blog | Hugging Face blog | 2026-12-17 | SmolSwarm: learning to collaborate through self-distillation | https://huggingface.co/blog/smolswarm
+- blog | Hugging Face blog | 2026-12-17 | Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness | https://huggingface.co/blog/mapping-evaluation-ecosystem
+- blog | Hugging Face blog | 2026-12-17 | Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch | https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2
 - news | MIT Technology Review | 2026-12-17 | These 10 charts show what changed in AI in 2026 | https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/
 - news | MIT Technology Review | 2026-12-17 | Why is the world so worried about China’s control of rare earths? | https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/
 - news | MIT Technology Review | 2026-12-17 | The Download: AI’s year in 10 charts and China’s grip on rare earths | https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/
 - blog | OpenAI news | 2026-12-17 | PerfectTed is making AI everyone’s advantage | https://openai.com/business/customer-stories/perfectted
+- blog | OpenAI news | 2026-12-17 | Global post-election report | https://openai.com/index/global-post-election-report
 - news | TechCrunch | 2026-12-17 | Cybersecurity leaders are not alright | https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/
 - news | TechCrunch | 2026-12-17 | Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’ | https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/
 - news | TechCrunch | 2026-12-17 | Spotify now lets users upload and stream their own audio across devices | https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/
 - news | TechCrunch | 2026-12-17 | Crux raises $100M Series C to help finance energy for the AI buildout | https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/
 - news | TechCrunch | 2026-12-17 | TikTok fined $2B by EU over harmful impact of its ‘addictive design’ | https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/
 - news | TechCrunch | 2026-12-17 | Frontier labs aren’t opening up AI chatbots for user safety testing | https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/
+- news | TechCrunch | 2026-12-17 | Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer | https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/
+- news | TechCrunch | 2026-12-17 | Readwise Books launches its all-in-one alternative to Kindle and Goodreads | https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/
+- news | TechCrunch | 2026-12-17 | Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll | https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/
+- news | TechCrunch | 2026-12-17 | Pocket says it has sold 600k devices as it preps to launch an agent for work automation | https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/
+- news | TechCrunch | 2026-12-17 | Suno’s new Spin feature lets users remix AI music without writing prompts | https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/
+- news | TechCrunch | 2026-12-17 | Nvidia’s board told to testify publicly about chip smuggling next year | https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/
+- news | TechCrunch | 2026-12-17 | Claude will now let you trigger tasks and write emails by voice | https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/
+- news | TechCrunch | 2026-12-17 | Meta’s Muse wants to be the voice of your app | https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/
+- news | TechCrunch | 2026-12-17 | Lovable now lets you vibe-code native iOS and Android apps | https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/
+- news | TechCrunch | 2026-12-17 | Mistral takes aim at China’s open AI dominance with two new models | https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/
 - news | Techmeme | 2026-12-17 | Taiwanese media: Foxconn says it fired all staff at subsidiary Ingrasys implicated in an alleged scheme to steal and smuggle Nvidia chips to China and Hong Kong (Bloomberg) | https://www.techmeme.com/261217/p24#a261217p24
 - news | Techmeme | 2026-12-17 | Taiwanese media: ~100 Nvidia chips were stolen from Foxconn subsidiary Ingrasys' factory and sold into Hong Kong and China, with 10+ people allegedly involved (Wen-Yee Lee/Reuters) | https://www.techmeme.com/261217/p25#a261217p25
 - news | Techmeme | 2026-12-17 | Citizen Lab says a now-patched zero-click exploit targeted WeChat and Weixin's Android apps via friend requests, linking it to Israeli spyware company Candiru (Wired) | https://www.techmeme.com/261217/p26#a261217p26
@@ -39,6 +62,16 @@
 - news | Techmeme | 2026-12-17 | Crux, an energy financing platform that says its AI agents are 3x more accurate than frontier models at financial modeling, raised a $100M Series C (Tim De Chant/TechCrunch) | https://www.techmeme.com/261217/p36#a261217p36
 - news | Techmeme | 2026-12-17 | Source: the timeline for OpenAI's first device, expected to be a $300+ donut-shaped speaker, has slipped from February 2027 to at least March or April (The Information) | https://www.techmeme.com/261217/p37#a261217p37
 - news | Techmeme | 2026-12-17 | Micron plans to invest $25B to build its first US advanced packaging facility for high-bandwidth memory chips in New York, expected to begin production in 2031 (Anhata Rooprai/Reuters) | https://www.techmeme.com/261217/p38#a261217p38
+- news | Techmeme | 2026-12-17 | Vertical, which is developing an "AI teammate" for engineers in aerospace, defense, energy, and robotics, raised a $15M seed led by Founders Fund and Creandum (Ingrid Lunden/Resilience Media) | https://www.techmeme.com/261217/p39#a261217p39
+- news | Techmeme | 2026-12-17 | Lutnick says Nvidia's internal no-sale list, which included Megaspeed, was "identical in effect" to Commerce's Entity List; senators in both parties disagree (Axios) | https://www.techmeme.com/261217/p40#a261217p40
+- news | Techmeme | 2026-12-17 | Spotify now lets users upload their own audio to stream across devices and share with up to 10 people; uploads are capped at 10 hours on Free and 100 on Premium (Stevie Bonifield/The Verge) | https://www.techmeme.com/261217/p41#a261217p41
+- news | Techmeme | 2026-12-17 | Howard Lutnick deflects responsibility for the flow of Nvidia chips to China, instead blaming Scott Bessent, US trade rep Jamieson Greer, and agencies like DOD (Alan Rappeport/New York Times) | https://www.techmeme.com/261217/p42#a261217p42
+- news | Techmeme | 2026-12-17 | Ellipsis Health, whose AI voice agent Sage checks in on patients between doctor visits, raised a $70M Series B led by CVS Health Ventures and Salesforce (Will Maddox/Axios) | https://www.techmeme.com/261217/p43#a261217p43
+- news | Techmeme | 2026-12-17 | A US appeals court overturns Kove's $525M patent infringement verdict win against AWS for allegedly infringing three of its patents in data storage tech (Blake Brittain/Reuters) | https://www.techmeme.com/261217/p44#a261217p44
+- news | Techmeme | 2026-12-17 | Anthropic launches Claude Conjectures, an open catalog of hundreds of biological candidates discovered using Claude agents, and offers $100M in research grants (Anthropic) | https://www.techmeme.com/261217/p45#a261217p45
+- news | Techmeme | 2026-12-17 | AG Todd Blanche distances himself from Howard Lutnick's comments that Alice Huang would be indicted "very soon", saying "that's not knowledge I have" (Avery Lotz/Axios) | https://www.techmeme.com/261217/p46#a261217p46
+- news | Techmeme | 2026-12-17 | Sources: Microsoft ended September with ~38M Microsoft 365 Copilot paid seats, but withheld the number in its October report as growth slowed sharply to 15% QoQ (Aaron Holmes/The Information) | https://www.techmeme.com/261217/p47#a261217p47
+- news | Techmeme | 2026-12-17 | Pocket says it sold 600K+ AI note-taking devices, almost 5x the number it shared in June, and its annualized run-rate hit $200M, up from $100M earlier in 2026 (Ivan Mehta/TechCrunch) | https://www.techmeme.com/261217/p48#a261217p48
 - news | The Register | 2026-12-17 | Kids' card details caught up in HyperJar payment processor breach | https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049
 - news | The Register | 2026-12-17 | Windows kept orphaned notification icons hanging around to shame badly behaved apps | https://www.theregister.com/offbeat/2026/12/17/windows-kept-orphaned-notification-icons-hanging-around-to-shame-badly-behaved-apps/5317074
 - news | The Register | 2026-12-17 | UK plans £150 BBC fee – even for households that don't watch | https://www.theregister.com/offbeat/2026/12/17/uk-plans-150-bbc-fee-even-for-households-that-dont-watch/5317241
@@ -56,6 +89,9 @@
 - news | The Verge | 2026-12-17 | GTA VI had the biggest game launch in US history | https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us
 - news | The Verge | 2026-12-17 | Signal’s Meredith Whittaker warns AI could end private messaging within two years | https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption
 - news | The Verge | 2026-12-17 | Spotify will let you stream your own uploaded music and podcast files anywhere | https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing
+- news | The Verge | 2026-12-17 | The Halide camera app is now faster at capturing photos | https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora
+- news | The Verge | 2026-12-17 | The Fitbit Air and Fitbit Edge are both on sale for the first time | https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals
+- news | The Verge | 2026-12-17 | You can use Claude to dictate text in other apps and websites now | https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation
 - news | Wired | 2026-12-17 | These Couples Therapists Think AI Can Help Solve Your Relationship Crisis | https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/
 - news | Wired | 2026-12-17 | ‘Dune: Part Three’ Is Fan Fiction. And That’s a Good Thing | https://www.wired.com/story/dune-part-three-is-fan-fiction-and-thats-a-good-thing/
 - news | Wired | 2026-12-17 | Dell XPS 13 vs. MacBook Air: More Similar Than You Might Think | https://www.wired.com/story/dell-xps-13-vs-macbook-air/
@@ -63,3 +99,5 @@
 - news | Wired | 2026-12-17 | Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks | https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/
 - news | Wired | 2026-12-17 | A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat | https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/
 - news | Wired | 2026-12-17 | TikTok Hit With Record $2 Billion Fine for Addictive Design | https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/
+- news | Wired | 2026-12-17 | Anthropic Wants to Solve Biology. It Needs Scientists’ Help | https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/
+- news | Wired | 2026-12-17 | AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI | https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/

@@ -1,0 +1,77 @@
+# media — 2026-12-18 (Tokyo) — 74 items
+# kind | source | published | title | link
+
+- news | Adweek | 2026-12-17 | The Most Effective Ads of 2026, According to EDO | https://www.adweek.com/brand-marketing/the-most-effective-ads-of-2026-according-to-edo/
+- news | Adweek | 2026-12-17 | Adtech’s Bargain Year: Fewer Deals, Deeper Discounts, and a Public-Market Exodus | https://www.adweek.com/media/adtechs-bargain-year-fewer-deals-deeper-discounts-and-a-public-market-exodus/
+- news | Adweek | 2026-12-17 | Nic Robertson’s Unexpected Assignment: Reporting on His Eye Cancer | https://www.adweek.com/tvnewser/nic-robertsons-unexpected-assignment-reporting-on-his-eye-cancer/
+- news | Adweek | 2026-12-17 | YouTube’s Co-Viewing Change Makes Its CPMs Look Cheaper | https://www.adweek.com/convergent-tv/youtubes-co-viewing-change-makes-its-cpms-look-cheaper/
+- news | Adweek | 2026-12-17 | The 5 Adtech and Media Deals that Defined 2026 | https://www.adweek.com/media/the-5-adtech-and-media-deals-that-defined-2026/
+- news | Billboard | 2026-12-17 | TikTok Hit With Record Fine From EU Commission for App’s ‘Addictive Design’ | https://www.billboard.com/pro/tiktok-european-commission-fine/
+- news | Billboard | 2026-12-17 | Taylor Swift Sparkles at Brittany Mahomes’ Christmas Party With Other Chiefs WAGs | https://www.billboard.com/music/music-news/taylor-swift-brittany-mahomes-christmas-party-chiefs-wags-1236409084/
+- news | Billboard | 2026-12-17 | Which Songs Topped the Hot R&B/Hip-Hop Songs Chart in 2026? | Billboard News | https://www.billboard.com/video/number-1-songs-hot-rb-hip-hop-songs-chart-2026/
+- news | Billboard | 2026-12-17 | Record-Shattering No. 1s & More: 26 Billboard Chart Feats for 2026 | https://www.billboard.com/lists/billboard-chart-records-history-2026/
+- news | Billboard | 2026-12-17 | BLACKPINK’S JENNIE Takes BLINKs From Wardrobe Fittings to Dance Rehearsals and Biggest Festivals in the World in ‘Summer of Jennie 2026’ Mini Doc | https://www.billboard.com/music/pop/jennie-blackpink-summer-of-jennie-2026-mini-doc-watch-1236409095/
+- news | Billboard | 2026-12-17 | What Makes ‘George Michael: The Faith Tour’ Such a Powerful Document of the Icon’s Pop Star Apex? (Greatest Pop Stars Podcast) | https://www.billboard.com/music/pop/george-michael-faith-tour-greatest-pop-stars-podcast-1236409208/
+- news | Billboard | 2026-12-17 | Kneecap Brings Macklemore on Stage in Ireland for Surprise Performance: ‘The Message Is the F–kin’ Same’ | https://www.billboard.com/music/music-news/macklemore-surprises-kneecap-crowd-dublin-show-performance-1236409170/
+- news | Billboard | 2026-12-17 | The Easter Eggs Are Everywhere in This Taylor Swift ‘Where’s Waldo?’-Style Book | https://www.billboard.com/culture/product-recommendations/taylor-swift-wheres-waldo-book-search-and-find-buy-online-1236408136/
+- news | Billboard | 2026-12-17 | Jack Black Didn’t Go See Metallica With Celine Dion, But Man Did They Both Rock Out: ‘She’s Headbangin’ So Hard!’ | https://www.billboard.com/music/reviews/jack-black-talks-metallica-sphere-celine-dion-kimmel-watch-1236409212/
+- news | Billboard | 2026-12-17 | Watch Phoebe Bridgers Take Over Electric Lady Studios for Cinematic 3-Song ‘Lost Weekend’ Live Set | https://www.billboard.com/music/music-news/phoebe-bridgers-lost-weekend-electric-lady-live-set-videos-1236409295/
+- news | Deadline | 2026-12-17 | Vizio Continues Push Into Originals With Rom-Com ‘Love On Location’ Starring Vanessa Morgan, Brenton Thwaites & Katharine McPhee | https://deadline.com/2026/12/vizio-love-on-location-vanessa-morgan-katharine-mcphee-1237253277/
+- news | Deadline | 2026-12-17 | ‘Avengers: Doomsday’ Has Already Crossed $101M At Overseas Box Office | https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/
+- news | Deadline | 2026-12-17 | ‘Outlast’ Movie From Neon Based On Horror Video Game Series In Works | https://deadline.com/2026/12/outlast-movie-neon-in-works-1237253215/
+- news | Deadline | 2026-12-17 | ‘The Beast In Me’ Adds John Ales, Julia Chan, Lou Diamond Phillips & Blake DeLong To Season 2 Cast | https://deadline.com/2026/12/the-beast-in-me-john-ales-julia-chan-cast-season-2-1237252511/
+- news | Deadline | 2026-12-17 | ‘POV’ Acquires ‘Cutting Through Rocks,’ Sets Broadcast Premiere For Oscar-Nominated Story Of Iranian Woman Who Shatters Norms | https://deadline.com/2026/12/cutting-through-rocks-pov-acquisition-1237252722/
+- news | Deadline | 2026-12-17 | Carrie Coon Joins ‘The Corrections’ Netflix Series | https://deadline.com/2026/12/carrie-coon-cast-the-corrections-netflix-1237252657/
+- news | Deadline | 2026-12-17 | Made By Us Studios And TikTok Team On New Paranormal Series ‘The Knock’ Starring Adam Rose And Zaria | https://deadline.com/2026/12/made-by-us-studios-tiktok-the-knock-adam-rose-zaria-1237253238/
+- news | Deadline | 2026-12-17 | BBC Says Unexpected Funding Freeze Will Blow £115M Hole In Finances Next Year | https://deadline.com/2026/12/bbc-unexpected-funding-freeze-cost-115m-1237253245/
+- news | Deadline | 2026-12-17 | Michael Gandolfini To Recur In ‘Margo’s Got Money Troubles’ For Season 2 | https://deadline.com/2026/12/michael-gandolfini-cast-margos-got-money-troubles-season-2-1237253306/
+- news | Deadline | 2026-12-17 | Matthew McConaughey And Rosamund Pike To Play The American President And British Prime Minister In Romantic Comedy Package ‘Affairs Of State’ That Netflix Lands Before The Holiday Break | https://deadline.com/2026/12/matthew-mcconaughey-rosamund-pike-affairs-of-state-1237252944/
+- news | Deadline | 2026-12-17 | Dylan O’Brien Reteaming With ‘Send Help’ Helmer Sam Raimi On His ‘Magic’ Reimagining For Lionsgate | https://deadline.com/2026/12/dylan-obrien-to-star-magic-sam-raimi-lionsgate-1237253247/
+- news | Deadline | 2026-12-17 | Michael B. Jordan’s ‘The Thomas Crown Affair’ Getting Imax 70MM Release | https://deadline.com/2026/12/michael-b-jordan-thomas-crown-affair-1237253348/
+- news | Music Ally | 2026-12-17 | Zee acquires majority stake in events company White Fox | https://musically.com/2026/12/17/zee-acquires-majority-stake-in-events-company-white-fox/
+- news | Music Ally | 2026-12-17 | These were the most exported Indian songs on Spotify during 2026 | https://musically.com/2026/12/17/these-were-the-most-exported-indian-songs-on-spotify-during-2026/
+- news | Music Ally | 2026-12-17 | Indian acts Gini, King and Ranj x Clifr join Hybe’s superfan platform Weverse | https://musically.com/2026/12/17/indian-acts-gini-king-and-ranj-x-clifr-join-hybes-superfan-platform-weverse/
+- news | Music Ally | 2026-12-17 | Warner Music India has signed Haryanvi hip-hop star Dhanda Nyoliwala | https://musically.com/2026/12/17/warner-music-india-has-signed-haryanvi-hip-hop-star-dhanda-nyoliwala/
+- news | Music Ally | 2026-12-17 | 26 stats that explain the Indian music industry in 2026 | https://musically.com/2026/12/17/26-stats-that-explain-the-indian-music-industry-in-2026/
+- news | Music Ally | 2026-12-17 | Reservoir Media to be taken private in $1.2bn acquisition deal | https://musically.com/2026/12/17/reservoir-media-to-be-taken-private-in-1-2bn-acquisition-deal/
+- news | Music Ally | 2026-12-17 | Meta launches US teen-safety measures as part of AGs settlement | https://musically.com/2026/12/17/meta-launches-us-teen-safety-measures-as-part-of-ags-settlement/
+- news | Music Ally | 2026-12-17 | Superfans app OpenWav to close as startup pivots to AI agents | https://musically.com/2026/12/17/superfans-app-openwav-to-close-as-startup-pivots-to-ai-agents/
+- news | Music Ally | 2026-12-17 | Aiode and Delphos open up their AI-music tech to more creators | https://musically.com/2026/12/17/aiode-and-delphos-open-up-their-ai-music-tech-to-more-creators/
+- news | Music Ally | 2026-12-17 | UK government promises ‘more live music coverage’ from the BBC | https://musically.com/2026/12/17/uk-government-promises-more-live-music-coverage-from-the-bbc/
+- news | Music Ally | 2026-12-17 | 1,487 songs (and counting) have more than 1bn Spotify streams | https://musically.com/2026/12/17/1487-songs-and-counting-have-more-than-1bn-spotify-streams/
+- news | Music Ally | 2026-12-17 | Report: Spotify AI-remix tool will pay royalties in three ways | https://musically.com/2026/12/17/report-spotify-ai-remix-tool-will-pay-royalties-in-three-ways/
+- news | Music Ally | 2026-12-17 | Phoebe Bridgers hides album demos in fans’ phone pouches | https://musically.com/2026/12/17/phoebe-bridgers-hides-album-demos-in-fans-phone-pouches/
+- news | Nieman Lab | 2026-12-17 | The article is dead. Long live the infrastructure. | https://www.niemanlab.org/2026/12/the-article-is-dead-long-live-the-infrastructure/
+- news | Nieman Lab | 2026-12-17 | We’re all audience people now | https://www.niemanlab.org/2026/12/were-all-audience-people-now/
+- news | Nieman Lab | 2026-12-17 | I’ll keep waiting to exhale | https://www.niemanlab.org/2026/12/ill-keep-waiting-to-exhale/
+- news | Nieman Lab | 2026-12-17 | Coverage where no one’s covering | https://www.niemanlab.org/2026/12/coverage-where-no-ones-covering/
+- news | Nieman Lab | 2026-12-17 | We’ll stop predicting the future and start making it | https://www.niemanlab.org/2026/12/well-stop-predicting-the-future-and-start-making-it/
+- news | Nieman Lab | 2026-12-17 | Journalists embrace our identity crisis | https://www.niemanlab.org/2026/12/journalists-embrace-our-identity-crisis/
+- news | Nieman Lab | 2026-12-17 | News games will explain how the world works | https://www.niemanlab.org/2026/12/news-games-will-explain-how-the-world-works/
+- news | Nieman Lab | 2026-12-17 | “Human-led” will have to mean something | https://www.niemanlab.org/2026/12/human-led-will-have-to-mean-something/
+- news | Nieman Lab | 2026-12-17 | IRL journalism will be premium | https://www.niemanlab.org/2026/12/irl-journalism-will-be-premium/
+- news | Nieman Lab | 2026-12-17 | The year AI wins on convenience | https://www.niemanlab.org/2026/12/the-year-ai-wins-on-convenience/
+- news | Nieman Lab | 2026-12-17 | The news will struggle to explain AI to a divided public | https://www.niemanlab.org/2026/12/the-news-will-struggle-to-explain-ai-to-a-divided-public/
+- news | Nieman Lab | 2026-12-17 | The year to build a connected audience | https://www.niemanlab.org/2026/12/the-year-to-build-a-connected-audience/
+- news | Nieman Lab | 2026-12-17 | Newsrooms will learn to sunset with dignity | https://www.niemanlab.org/2026/12/newsrooms-will-learn-to-sunset-with-dignity/
+- news | Nieman Lab | 2026-12-17 | The solo newsletter stops being a solo job | https://www.niemanlab.org/2026/12/the-solo-newsletter-stops-being-a-solo-job/
+- news | Nieman Lab | 2026-12-17 | Europe will keep funding the newsrooms that used to reach everybody | https://www.niemanlab.org/2026/12/europe-will-keep-funding-the-newsrooms-that-used-to-reach-everybody/
+- news | Nieman Lab | 2026-12-17 | Disinformation reporters can take a break from their beat | https://www.niemanlab.org/2026/12/disinformation-reporters-can-take-a-break-from-their-beat/
+- news | Nieman Lab | 2026-12-17 | Let’s build a corporation for public-spirited AI | https://www.niemanlab.org/2026/12/lets-build-a-corporation-for-public-spirited-ai/
+- news | Nieman Lab | 2026-12-17 | The year newsrooms lawyer up or get lawyered | https://www.niemanlab.org/2026/12/the-year-newsrooms-lawyer-up-or-get-lawyered/
+- news | Nieman Lab | 2026-12-17 | Journalists will rethink the categories of “liberal” and “the left” | https://www.niemanlab.org/2026/12/journalists-will-rethink-the-categories-of-liberal-and-the-left/
+- news | Nieman Lab | 2026-12-17 | Fact-checkers get the AI programmer treatment | https://www.niemanlab.org/2026/12/fact-checkers-get-the-ai-programmer-treatment/
+- news | Podnews | 2026-12-17 | Consistent badges and buttons to promote your show | https://podnews.net/update/buttons-and-badges
+- news | The Ankler | 2026-12-17 | ☀️ Cable Biz Bankruptcy; ABC Gets Kimmel 💰 Cuts | https://theankler.com/cable-biz-bankruptcy-kimmel-cut/
+- news | The Ankler | 2026-12-17 | 🎧 Netflix’s $4B Soccer Aftershock; Skydance Buyout Stampede | https://theankler.com/netflixs-4b-soccer-aftershock-skydance-buyout-stampede/
+- news | The Ankler | 2026-12-17 | Marvel’s New Avengers: Kai Cenat, MrBeast and Young Clippers | https://theankler.com/avengers-doomsday-marketing-clipping-kai-cenat/
+- news | TheWrap | 2026-12-17 | Jimmy Fallon Pokes Fun at Trump for Saying America’s On an Incline: ‘Well, Something Is in Decline’ | https://www.thewrap.com/creative-content/tv-shows/jimmy-fallon-trump-impression-g20-summit-the-tonight-show/
+- news | TheWrap | 2026-12-17 | Glen Powell’s ‘Chad Powers’ Lands 3rd and Final Season at Hulu | https://www.thewrap.com/creative-content/tv-shows/glen-powell-chad-powers-season-3-renewal-hulu/
+- news | TheWrap | 2026-12-17 | FCC Approves Updated Ownership Rules for Local TV, Radio Broadcasters | https://www.thewrap.com/industry-news/public-policy-legal/fcc-local-tv-radio-broadcaster-ownership-rule-update-approved/
+- news | TheWrap | 2026-12-17 | Newsweek Sues OpenAI on Behalf of Publishers, Citing ‘Existential Threat’ to News Industry | https://www.thewrap.com/industry-news/public-policy-legal/newsweek-sues-openai-copyright-class-action-publishers/
+- news | TheWrap | 2026-12-17 | Letitia Wright Says She Prefers When Fans Greet Her With Wakandan Salute: ‘There’s Such Respect’ | https://www.thewrap.com/creative-content/movies/letitia-wright-prefers-being-greeted-with-wakanda-forever-salute/
+- news | TheWrap | 2026-12-17 | Fox News Gives Greg Gutfeld a Saturday Night Show in Weekend Shake-Up | https://www.thewrap.com/media-platforms/journalism/fox-news-greg-gutfeld-saturday-night-show-weekend-shakeup/
+- news | TheWrap | 2026-12-17 | How Rashida Jones and Will McCormack Brought Dirty Jokes to ‘The Invite’ | https://www.thewrap.com/industry-news/awards/the-invite-rashida-jones-will-mccormack-screenwriting-interview/
+- news | TheWrap | 2026-12-17 | Paramount Signs Emma Watts to First-Look Producing Deal | https://www.thewrap.com/creative-content/movies/emma-watts-first-look-producing-deal-paramount/
+- news | TheWrap | 2026-12-17 | Andrew Garfield Can’t Help but Laugh as Humanity’s Future Rests in the Hands of AI | https://www.thewrap.com/industry-news/tech/andrew-garfield-artificial-intelligence-sam-altman-ai-future/
+- news | TheWrap | 2026-12-17 | Pixar Named Peta’s Company of the Year for 2026 | https://www.thewrap.com/culture-lifestyle/culture/pixar-peta-company-of-the-year-2026-hoppers-toy-story-5/
