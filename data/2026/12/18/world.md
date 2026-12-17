@@ -1,4 +1,4 @@
-# world — 2026-12-18 (Tokyo) — 139 items
+# world — 2026-12-18 (Tokyo) — 160 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-17 | Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia | https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss
@@ -37,6 +37,14 @@
 - news | Al Jazeera | 2026-12-17 | Dozens of Kataib Hezbollah fighters leave Iraq stronghold | https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss
 - news | Al Jazeera | 2026-12-17 | Why did Donald Trump veto the Epstein files transparency bill? | https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss
 - news | Al Jazeera | 2026-12-17 | Qatar grant aims to ease Gaza’s fuel crisis | https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | ‘We want life’: Tunisians rally against Saied on uprising anniversary | https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | US House votes to approve Chinese car ban, sends to Trump | https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | Israeli settlers attempt to burn down mosque in occupied West Bank | https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | UNSC deadlock: Why the United Nations has failed to appoint its next leader | https://www.aljazeera.com/features/2026/12/17/unsc-deadlock-why-the-united-nations-has-failed-to-appoint-its-next-leader?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | Iran attacks most tankers in single day since start of war | https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | ‘Small and fat’: Ronaldo accused of body shaming stadium steward | https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-cristiano-ronaldo-bullying-remark-steward-controversy?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | Iranian FM visits western Africa to build trade and security relations | https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | ‘You’re hurting your country’: Lutnick grilled over Nvidia scandal | https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss
 - news | BBC Asia | 2026-12-17 | Philippines' Sara Duterte has been impeached - what happens next? | https://www.bbc.co.uk/news/videos/cr20vvnp85nzo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-17 | Former fighter pilot extradited from Australia to face charges in US | https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-17 | Mitch McConnell portrait unveiled as veteran senator bows out of politics | https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss
@@ -50,12 +58,15 @@
 - news | BBC World | 2026-12-17 | Seven missing after fire breaks out on tanker off Djibouti's coast | https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-17 | Sicily to offer €500 a month to stop young people leaving | https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-17 | Five countries first to receive cash from UN loss and damage climate fund | https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-17 | Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again | https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-17 | Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing | https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-16 | Could Trump push for military intervention in Cuba? | https://www.dw.com/en/could-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-17 | South African refugees in US live between hope and regret | https://www.dw.com/en/south-african-refugees-in-us-live-between-hope-and-regret/a-80247126?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-17 | Is China's AI boom starting to show signs of being a bubble? | https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-17 | India's energy security faces major test amid Middle East conflict | https://www.dw.com/en/india-s-energy-security-faces-major-test-amid-middle-east-conflict/a-80254853?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-17 | Companies exploit lack of labor rights for remote workers in Pakistan | https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-17 | ECB raises interest rates again amid Iran war energy inflation | https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-17 | Israel-Syria security deal in high demand, but details still unclear | https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-17 | 🔴 Watch live: France pays tribute to Holocaust survivor Ginette Kolinka | https://www.france24.com/en/france/20261217-holocaust-survivor-ginette-kolinka-s-grandson-to-skip-tribute-over-le-pen-party-attendance
 - news | France 24 | 2026-12-17 | With time running out, UN Security Council fails to break deadlock over UN chief | https://www.france24.com/en/video/20261217-with-time-running-out-un-security-council-fails-to-break-deadlock-over-un-chief
 - news | France 24 | 2026-12-17 | Israeli strike kills 4 Nepalese peacekeepers at UN facility in Syria | https://www.france24.com/en/video/20261217-israeli-strike-kills-4-nepalese-peacekeepers-at-un-facility-in-syria
@@ -95,6 +106,8 @@
 - news | France 24 | 2026-12-17 | France scraps legal obligation for married couples to have sex | https://www.france24.com/en/france/20261217-france-scraps-legal-obligation-for-married-couples-to-have-sex
 - news | France 24 | 2026-12-17 | Au revoir, Emily in Paris! The series' economic and cultural impact on France | https://www.france24.com/en/tv-shows/france-in-focus/20261217-au-revoir-emily-in-paris-the-series-economic-and-cultural-impact-on-france
 - news | France 24 | 2026-12-17 | Banksy: New artwork unveiled in Wales | https://www.france24.com/en/video/20261217-banksy-new-artwork-unveiled-in-wales
+- news | France 24 | 2026-12-17 | Comics to the rescue: The antidote for a post-literate world? | https://www.france24.com/en/tv-shows/the-debate/20261217-comics-to-the-rescue-the-antidote-for-a-post-literate-world
+- news | France 24 | 2026-12-17 | The publishing industry's next chapter: How AI is transforming the sector | https://www.france24.com/en/tv-shows/people-profit/20261217-the-publishing-industry-s-next-chapter-how-ai-is-transforming-the-sector
 - news | NPR World | 2026-12-17 | Amid U.S. pressure, Cuba agrees to release over 700 prisoners | https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners
 - news | NPR World | 2026-12-17 | Four states are suing AI giants. New Mexico's attorney general explains why | https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez
 - news | NPR World | 2026-12-17 | Philippine senators find Sara Duterte guilty of having unexplained wealth | https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial
@@ -112,6 +125,8 @@
 - news | New York Times World | 2026-12-17 | What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It? | https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html
 - news | New York Times World | 2026-12-17 | Trump Keeps Siding With Russia. Zelensky Is Fed Up. | https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html
 - news | New York Times World | 2026-12-17 | ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials | https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html
+- news | New York Times World | 2026-12-17 | Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers | https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html
+- news | New York Times World | 2026-12-17 | How Polluters Have Gone Unpunished Under Trump | https://www.nytimes.com/2026/12/17/climate/trump-pollution-epa.html
 - news | The Economist: The world this week | 2026-12-17 | Cartoon: Putin continues to challenge reality | https://www.economist.com/the-world-this-week/2026/12/17/cartoon-putin-continues-to-challenge-reality
 - news | The Economist: The world this week | 2026-12-17 | The world this year 2026 | https://www.economist.com/the-world-this-week/2026/12/17/the-world-this-year-2026
 - news | The Guardian World | 2026-12-17 | Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws | https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws
@@ -138,5 +153,11 @@
 - news | The Guardian World | 2026-12-17 | Tuna-chasing orcas make rare trip to north Wales coast | https://www.theguardian.com/environment/2026/dec/17/rare-and-exciting-orcas-spotted-off-the-coast-of-wales
 - news | The Guardian World | 2026-12-17 | How will Andy Burnham pay for his 10-year plan for Britain? | https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain
 - news | The Guardian World | 2026-12-17 | Smartphone ban and free buses among measures in Burnham’s 10-year plan to ‘reclaim childhood’ | https://www.theguardian.com/politics/2026/dec/17/smartphone-ban-and-free-buses-among-measures-in-burnhams-10-year-plan-to-reclaim-childhood
+- news | The Guardian World | 2026-12-17 | ICC seeks arrest of two Venezuelan officials for crimes against humanity | https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela
+- news | The Guardian World | 2026-12-17 | Six English authorities blocked from extraordinary council tax rises of up to 150% | https://www.theguardian.com/society/2026/dec/17/government-blocks-six-councils-extraordinary-council-tax-rises
+- news | The Guardian World | 2026-12-17 | Higher benefits will go to people who have paid into system under Burnham’s plan | https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan
+- news | The Guardian World | 2026-12-17 | Burnham plan to abolish Lords prompts concern from Buckingham Palace | https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace
 - official | UN News | 2026-12-17 | Security Council LIVE: From Golan to Gaza, Middle East remains on edge | https://news.un.org/feed/view/en/story/2026/12/1169019
 - official | UN News | 2026-12-17 | UN rights chief warns of humanitarian catastrophe in besieged Taiz | https://news.un.org/feed/view/en/story/2026/12/1169020
+- official | UN News | 2026-12-17 | Security Council LIVE: Bringing peacekeepers’ killers to justice | https://news.un.org/feed/view/en/story/2026/12/1169024
+- official | UN News | 2026-12-17 | South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches | https://news.un.org/feed/view/en/story/2026/12/1169023

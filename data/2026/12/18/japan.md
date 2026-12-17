@@ -1,4 +1,4 @@
-# japan — 2026-12-18 (Tokyo) — 23 items
+# japan — 2026-12-18 (Tokyo) — 26 items
 # kind | source | published | title | link
 
 - news | Nikkei Asia |  | Foxconn says Nvidia AI chips stolen in Taiwan | https://asia.nikkei.com/business/technology/artificial-intelligence/foxconn-says-nvidia-ai-chips-stolen-in-taiwan
@@ -8,6 +8,9 @@
 - news | Nikkei Asia |  | BYD loses out on Hong Kong next-gen smart mass transit project | https://asia.nikkei.com/business/transportation/byd-loses-out-on-hong-kong-next-gen-smart-mass-transit-project
 - news | Nikkei Asia |  | Japan shelves nuclear-armed US vessel exemptions in security documents | https://asia.nikkei.com/politics/defense/japan-shelves-nuclear-armed-us-vessel-exemptions-in-security-documents
 - news | Nikkei Asia |  | Japan poised to impose new, higher tax on EVs and hybrids | https://asia.nikkei.com/business/automobiles/electric-vehicles/japan-poised-to-impose-new-higher-tax-on-evs-and-hybrids
+- news | Nikkei Asia |  | US eyes new chip-tracking rules within weeks, Lutnick says | https://asia.nikkei.com/business/tech/semiconductors/us-eyes-new-chip-tracking-rules-within-weeks-lutnick-says
+- news | Nikkei Asia |  | The yuan is chasing borrowers; the yen kept its investors | https://asia.nikkei.com/opinion/the-yuan-is-chasing-borrowers-the-yen-kept-its-investors
+- news | Nikkei Asia |  | Olympus to exit Iran as turmoil hampers medical device business | https://asia.nikkei.com/spotlight/iran-tensions/olympus-to-exit-iran-as-turmoil-hampers-medical-device-business
 - news | The Japan Times | 2026-12-17 | Five arrested in connection to death of GSDF officer as Koizumi faces criticism | https://www.japantimes.co.jp/news/2026/12/17/japan/crime-legal/police-arrest-gsdf-death/
 - news | The Japan Times | 2026-12-17 | Six lawmakers in Ichiro Ozawa’s group quit parties, including five from CDP | https://www.japantimes.co.jp/news/2026/12/17/japan/politics/ozawa-group-split-cdp/
 - news | The Japan Times | 2026-12-17 | Peacemakers turned preppers, Nordics unite air power to deter Russia | https://www.japantimes.co.jp/news/2026/12/17/world/politics/peacemakers-turned-preppers-nordics-russia/

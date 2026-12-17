@@ -1,13 +1,10 @@
 # Candidates — 2026-12-18 (Tokyo) — last 24h
-# 2245 items collected, 2214 after mutes, 1990 distinct stories; top stories per section below.
+# 1962 items collected, 1938 after mutes, 1765 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (301 stories)
-- 10.0 | news,official | 5 sources: BBC World; The Guardian World; New York Times World; Al Jazeera +1 | 2026-12-16 | Two Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan | https://news.un.org/feed/view/en/story/2026/12/1169017
-  > Two Nepalese peacekeepers were killed early on Wednesday when their position in the Golan – a demilitarised zone along the Israel-Syria border – was struck by fire from the Israel Defence Forces, UN Secretary-General António Guterres told journalists attending his final official press conference.
-  also: https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria
+## world (240 stories)
 - 6.5 | news | 2 sources: Al Jazeera; Japan Today | 2026-12-16 | Nvidia CEO Jensen Huang acknowledges more affairs: NYT | https://japantoday.com/category/world/nvidia-ceo-jensen-huang-acknowledges-more-affairs-nyt
   > Nvidia chief Jensen Huang admitted at a closed-door congressional hearing last week to having sexual relations with more foreign nationals than he had previously acknowledged, the New York…
   also: https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss
@@ -21,10 +18,14 @@
   > Israeli forces killed four UN peacekeepers from Nepal on Wednesday in what it called an accidental strike inside Syria, posing an early challenge for Prime Minister Gadi Eisenkot as he tries to rehabilitate his country's global standing. The killings, which took place in an area of southern Syria occupied by Israel, drew condemnation, including from Nepali Prime Minister Balendra Shah.
   also: https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss https://japantoday.com/category/world/israeli-strike-in-syria-kills-2-nepalese-un-personnel-pm-voices-regret
 - 5.5 | news | 2 sources: BBC World; Japan Today | 2026-12-16 | Minnesota waits to see if immigration officer charged in Alex Pretti's death turns himself in | https://japantoday.com/category/world/minnesota-waits-to-see-if-the-immigration-officer-charged-in-alex-pretti%27s-death-turns-himself-in
-  > Minnesota authorities are waiting to see if a U.S. Border Patrol agent will turn himself in to face murder charges for shooting Alex Pretti during protests…
-  also: https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss
+  > Minnesota authorities are waiting to see if a U.S. Border Patrol agent will turn himself in to face murder charges for shooting Alex Pretti during protests over the…
+  also: https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss
 - 5.0 | news | 1 sources: DW World | 2026-12-17 | ECB raises interest rates again amid Iran war energy inflation | https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-world-4025-rdf
   > The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the "energy shock that started in…
+- 5.0 | news | 1 sources: BBC World | 2026-12-17 | Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing | https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss
+  > Lutnick often appeared agitated during the committee hearing, accusing senators of quoting "fake news".
+- 5.0 | news | 1 sources: Al Jazeera | 2026-12-17 | ‘You’re hurting your country’: Lutnick grilled over Nvidia scandal | https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss
+  > The hours-long hearing amounted to a contentious back-and-forth between lawmakers and the US Commerce secretary.
 - 4.5 | news | 2 sources: The Guardian World; France 24 | 2026-12-17 | Venezuela’s Nicolás Maduro returns to US court to press immunity claim | https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court
   > Deposed president and first lady Cilia Flores face Manhattan hearing on drug-trafficking and torture charges The former Venezuelan president Nicolás Maduro and…
   also: https://www.france24.com/en/americas/20261217-venezuela-maduro-wife-seek-dismissal-us-charges-on-immunity-grounds
@@ -37,31 +38,28 @@
 - 4.0 | news | 3 sources: Al Jazeera; Rolling Stone; France 24 | 2026-12-16 | Brazil’s Indigenous leader Chief Raoni laid to rest in Amazon rainforest | https://www.france24.com/en/americas/20261216-brazil-chief-raoni-amazon-funeral
   > Brazilian Indigenous leader Raoni Metuktire, who spent five decades campaigning to protect the Amazon rainforest from illegal logging and mining, was buried on…
   also: https://www.aljazeera.com/video/newsfeed/2026/12/17/indigenous-leader-chief-raoni-laid-to-rest-in-the-amazon-forest?traffic_source=rss https://www.rollingstone.com/tv-movies/tv-movie-news/leonardo-dicaprio-documentary-amazon-activist-chief-raoni-1235678015/
-- 4.0 | news | 1 sources: France 24 | 2026-12-17 | Surrogacy in the Philippines: Lack of legal framework leaves women vulnerable | https://www.france24.com/en/tv-shows/focus/20261217-surrogacy-in-the-philippines-lack-of-legal-framework-leaves-women-vulnerable
-  > In April of this year, Philippine authorities detained a woman suspected to be the victim of an illegal surrogacy abroad. The broader issue came into light…
 
-## japan (108 stories)
+## japan (97 stories)
 - 6.0 | news | 1 sources: Japan Today | 2026-12-17 | BOJ set for 3rd rate hike this year to 1.5% amid inflation concerns | https://japantoday.com/category/business/boj-set-for-3rd-rate-hike-this-year-to-1.5-amid-inflation-concerns
   > The Bank of Japan is expected to raise its benchmark interest rate from 1.25 percent to 1.5 percent at a two-day policy meeting starting Thursday in a bid…
-- 5.5 | news | 4 sources: The Japan Times; Nikkei Asia; New York Times World; Al Jazeera | 2026-12-16 | Philippine Senate to Vote on Vice President Sara Duterte’s Impeachment Trial | https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html
-  > Sara Duterte, a front-runner to be the country’s next president, is facing a lifelong ban from office as a feud between two political dynasties intensifies.
+- 5.5 | news | 4 sources: The Japan Times; Nikkei Asia; Al Jazeera; New York Times World | 2026-12-17 | Philippine Vice President Sara Duterte Awaits Impeachment Verdict | https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html
+  > Sara Duterte, a front-runner for the presidential election in 2028, could be ousted if the Senate convicts her of amassing unexplained wealth.
   also: https://www.japantimes.co.jp/news/2026/12/17/asia-pacific/philippines-sara-duterte-ousted/ https://asia.nikkei.com/politics/philippine-senate-convicts-sara-duterte-removes-her-from-office
 - 5.0 | news | 1 sources: Nikkei Asia |  | Foxconn says Nvidia AI chips stolen in Taiwan | https://asia.nikkei.com/business/technology/artificial-intelligence/foxconn-says-nvidia-ai-chips-stolen-in-taiwan
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-17 | Over 50% in Japan see consumption tax cut as ineffective | https://www.japantimes.co.jp/news/2026/12/17/japan/politics/consumption-tax-survey/
   > A consumption tax cut bill was enacted on Monday, lowering the tax rate on food from 8% to 1% for two years from next April.
-- 3.0 | news | 1 sources: The Japan Times | 2026-12-16 | North Korea fires at least one ballistic missile, Seoul says | https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/north-korea-missiles-g20-south-korea/
-  > South Korea's military detected the launch of multiple projectiles, including at least one close-range ballistic missile.
-- 3.0 | news | 1 sources: The Japan Times | 2026-12-16 | Visitors from Asia prop up Japan’s tourist arrivals by 3% in November | https://www.japantimes.co.jp/news/2026/12/16/japan/foreign-visitors-november/
-  > The country saw big increases in visitors from South Korea, Taiwan and Malaysia, in particular.
-- 3.0 | news | 1 sources: Nikkei Asia |  | Chinese electronics chairman quits after US Nvidia chip indictment | https://asia.nikkei.com/business/tech/semiconductors/chinese-electronics-chairman-quits-after-us-nvidia-chip-indictment
-- 3.0 | news | 1 sources: Nikkei Asia |  | Taiwan and Japan sign strategic economic deal amid China tensions | https://asia.nikkei.com/economy/trade/taiwan-and-japan-sign-strategic-economic-deal-amid-china-tensions
+- 4.0 | news | 1 sources: Nikkei Asia |  | The yuan is chasing borrowers; the yen kept its investors | https://asia.nikkei.com/opinion/the-yuan-is-chasing-borrowers-the-yen-kept-its-investors
+- 4.0 | news | 3 sources: Japan Today; France 24; The Japan Times | 2026-12-16 | Google agrees to $1 billion children's privacy settlement over AI search | https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search
+  > Google agreed to pay $1 billion and allow schools to disable artificial intelligence features in its search engine to settle allegations of children's privacy…
+  also: https://japantoday.com/category/tech/google-says-it-will-let-schools-using-its-search-tool-opt-out-of-ai-in-a-settlement-with-the-federal-trade-commission https://www.japantimes.co.jp/business/2026/12/17/tech/google-1-billion-schools-ai-search/
 - 3.0 | news | 1 sources: Nikkei Asia |  | Japan's Murata eyes AI agents as electronic devices become more complex | https://asia.nikkei.com/business/technology/artificial-intelligence/japan-s-murata-eyes-ai-agents-as-electronic-devices-become-more-complex
 - 3.0 | news | 1 sources: Nikkei Asia |  | Early Anthropic investor bets on Japan as physical AI hub | https://asia.nikkei.com/editor-s-picks/interview/early-anthropic-investor-bets-on-japan-as-physical-ai-hub
+- 3.0 | news | 1 sources: The Japan Times | 2026-12-17 | Japan’s Mars-bound probe captures first snaps of red planet | https://www.japantimes.co.jp/news/2026/12/17/japan/science-health/jaxa-mars-photos/
+  > The images, taken on Nov. 26, show a number of celestial bodies, including Mars, Jupiter and Uranus.
+- 3.0 | news | 1 sources: The Japan Times | 2026-12-17 | Can the RBA save Australia’s economic miracle? | https://www.japantimes.co.jp/commentary/2026/12/17/rba-australias-economic-miracle/
+  > The Reserve Bank of Australia is willing to tolerate a sharp economic slowdown or even a recession to bring inflation back down to its 2.5% target.
 
-## markets (146 stories)
-- 6.0 | news | 3 sources: CNBC Top News; The Verge; Japan Today | 2026-12-16 | Over $200 million of stolen Nvidia chips recovered from cargo heist | https://www.theverge.com/tech/1057430/nvidia-chip-theft-california
-  > The Fontana, California police department says that after tracking down a stolen tractor-trailer full of Nvidia chips last week as the driver fled on the freeway, it's now located a second stolen truckload of chips in Palmdale, California. Altogether they're said to be worth over $200 million at retail. However, the reports didn't specify what […]
-  also: https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html https://japantoday.com/category/world/200-mn-of-nvidia-chips-found-in-stolen-us-truck-trailers
+## markets (114 stories)
 - 5.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-17 | Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return | https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories
   > Shares of Nvidia climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.
 - 5.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-17 | Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing | https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories
@@ -71,6 +69,7 @@
   also: https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories
 - 4.0 | official | 1 sources: Federal Reserve press releases | 2026-12-17 | Federal Reserve Board issues enforcement action with former employee of Heritage State Bank | https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm
   also: https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm
+- 4.0 | official | 1 sources: Federal Reserve press releases | 2026-12-17 | Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy | https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm
 - 4.0 | news | 3 sources: CNBC Top News; The Hollywood Reporter; Rolling Stone | 2026-12-16 | ‘Jimmy Kimmel Live!’ Locks in Another Year at ABC | https://www.rollingstone.com/tv-movies/tv-movie-news/jimmy-kimmel-live-renewed-another-year-2028-abc-1235677449/
   > A contract set in December 2025 scheduled the late-night series to remain on air through May 2027, a date that has now been extended through May 2028
   also: https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html https://www.hollywoodreporter.com/tv/tv-news/jimmy-kimmel-live-extends-abc-deal-with-budget-cuts-1236778701/
@@ -83,27 +82,24 @@
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-17 | JPMorgan says banks are trading like there’s a recession coming | https://www.cnbc.com/2026/12/17/jpmorgan-says-banks-are-trading-like-theres-a-recession-coming.html
   > Worries about a slowdown are growing, but JPMorgan argues that "markets likely already price in a high probability of recession."
 
-## tech (290 stories)
-- 8.5 | news | 6 sources: CNBC Top News; Ars Technica; TechCrunch; Techmeme +2 | 2026-12-16 | The FTC says Google agreed to pay $1B and let parents and schools use Search without AI Mode, marking the largest COPPA settlement to date (Jody Godoy/Reuters) | https://www.techmeme.com/261216/p51#a261216p51
-  > Jody Godoy / Reuters : The FTC says Google agreed to pay $1B and let parents and schools use Search without AI Mode, marking the largest COPPA settlement to date — Alphabet's (GOOGL.O) Google has agreed to pay $1 billion and let parents and schools use its online search engine without AI mode to settle claims …
-  also: https://www.cnbc.com/2026/12/16/google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement.html https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/
+## tech (245 stories)
 - 7.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-17 | Where Does Cluttered Manipulation Stand? A Six-Paradigm SOTA Audit on FetchBench++ | https://arxiv.org/abs/2612.25782
   > How reliably can robots retrieve objects from cluttered shelves, drawers, and deep bins without collisions? We audit six manipulation paradigms on 52 FetchBench tasks in 74 runs, including 64 open-source runs on NVIDIA GeForce RTX 4090 GPUs and 10 local runs (five pairs) with computer-use agents powered by two cloud model families. We measure strictly collision-free retrieval (StrictCF) using…
 - 5.0 | news | 1 sources: Techmeme | 2026-12-17 | In written testimony for Thursday's Senate Banking Committee hearing, Howard Lutnick says the Commerce Department "augmented and enhanced" chip export controls (Jasper Goodman/Politico) | https://www.techmeme.com/261217/p5#a261217p5
   > Jasper Goodman / Politico : In written testimony for Thursday's Senate Banking Committee hearing, Howard Lutnick says the Commerce Department “augmented and enhanced” chip export controls — Commerce Secretary Howard Lutnick will defend his department's handling of export restrictions on advanced AI chips …
   also: https://www.techmeme.com/261217/p32#a261217p32
-- 5.0 | news | 1 sources: Techmeme | 2026-12-16 | Sources: Anthropic is in talks with lenders to raise ~$17B to buy chips from Nvidia, the first such deal out of a $500B partnership Nvidia announced in 2026 (Bloomberg) | https://www.techmeme.com/261216/p53#a261216p53
-  > Bloomberg : Sources: Anthropic is in talks with lenders to raise ~$17B to buy chips from Nvidia, the first such deal out of a $500B partnership Nvidia announced in 2026 — Anthropic PBC is in talks with lenders to raise about $17 billion to buy chips from Nvidia Corp., the first such deal …
+- 5.0 | news | 1 sources: Techmeme | 2026-12-17 | Mistral launches a preview of open-weight models Mistral 5 Nano and Flash, dubbed "NemoChonks" and developed with Nvidia, claiming Flash beats US open models (Mistral Blog) | https://www.techmeme.com/261217/p51#a261217p51
+  > Mistral Blog : Mistral launches a preview of open-weight models Mistral 5 Nano and Flash, dubbed “NemoChonks” and developed with Nvidia, claiming Flash beats US open models — Introducing the NemoChonks — Worth the weight. — We are announcing the preview of the Mistral 5 family of models, very officially, the NemoChonks.
 - 5.0 | news | 1 sources: Techmeme | 2026-12-16 | Sources: SpaceX is developing an AI chip with Broadcom, to be made by TSMC, not Terafab, as early as mid-2028, though its design may not be ready until 2029 (Reuters) | https://www.techmeme.com/261216/p66#a261216p66
   > Reuters : Sources: SpaceX is developing an AI chip with Broadcom, to be made by TSMC, not Terafab, as early as mid-2028, though its design may not be ready until 2029 — Elon Musk's SpaceX (SPCX.O) is developing an AI chip with Broadcom (AVGO.O), according to two people briefed on the plans, a move that could reduce SpaceX's reliance on Nvidia.
 - 5.0 | news | 1 sources: Techmeme | 2026-12-17 | Trump says Amazon and Microsoft will be allowed to sign the White House's voluntary AI safety accord, signed by Nvidia, OpenAI, Meta, and others in September (Reuters) | https://www.techmeme.com/261216/p70#a261216p70
-  > Reuters : Trump says Amazon and Microsoft will be allowed to sign the White House's voluntary AI safety accord, signed by Nvidia, OpenAI, Meta, and others in…
+  > Reuters : Trump says Amazon and Microsoft will be allowed to sign the White House's voluntary AI safety accord, signed by Nvidia, OpenAI, Meta, and others in September — US President Donald Trump said on Wednesday that Amazon (AMZN.O) and Microsoft (MSFT.O) will sign the White House Accord on Super Intelligence.
 - 4.5 | news | 2 sources: TechCrunch; Techmeme | 2026-12-17 | Spotify now lets users upload their own audio to stream across devices and share with up to 10 people; uploads are capped at 10 hours on Free and 100 on Premium (Stevie Bonifield/The Verge) | https://www.techmeme.com/261217/p41#a261217p41
   > Stevie Bonifield / The Verge : Spotify now lets users upload their own audio to stream across devices and share with up to 10 people; uploads are capped at 10…
   also: https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/
-- 4.5 | news | 2 sources: Ars Technica; The Japan Times | 2026-12-17 | China says Trump vowed to ‘cooperate’ on chips at dinner with Xi | https://www.japantimes.co.jp/news/2026/12/17/world/politics/china-trump-chips-xi-dinner/
-  > Vows of cooperation between U.S. President Donald Trump and Chinese leader Xi Jinping contrast Congress working to tighten export restrictions.
-  also: https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/
+- 4.5 | news | 2 sources: TechCrunch; Wired | 2026-12-17 | Mistral takes aim at China’s open AI dominance with two new models | https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/
+  > French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets…
+  also: https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/
 - 4.5 | news | 2 sources: TechCrunch; Techmeme | 2026-12-17 | In sworn statements in a lawsuit by four US state AGs, former OpenAI and Anthropic researchers accuse both companies of compromising safety to stay competitive (Rebecca Bellan/TechCrunch) | https://www.techmeme.com/261217/p10#a261217p10
   > Rebecca Bellan / TechCrunch : In sworn statements in a lawsuit by four US state AGs, former OpenAI and Anthropic researchers accuse both companies of…
   also: https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/
@@ -117,8 +113,10 @@
   > Between 2023 and 2026, social robotics adopted large language models by placing them off the device; this critical review asks what that placement cost in…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-17 | Kinematic analysis of structural mechanics based on AI Agent | https://arxiv.org/abs/2612.25257
   > Kinematic analysis is a foundational task in structural mechanics for determining the geometric composition and stability of planar bar systems. This paper…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-17 | RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents | https://arxiv.org/abs/2612.25287
+  > Robot-use agents powered by foundation models have emerged as a promising paradigm for general-purpose robotic manipulation, bringing strong reasoning and…
 
-## science (217 stories)
+## science (216 stories)
 - 4.5 | journal | 1 sources: Nature | 2026-12-17 | Descriptor-guided coordination engineering for perovskite–CIGS tandems | https://www.nature.com/articles/s41586-026-11536-x
   > Nature, Published online: 17 December 2026; doi:10.1038/s41586-026-11536-x Descriptor-guided coordination engineering for perovskite–CIGS tandems
 - 4.5 | journal | 1 sources: Nature | 2026-12-16 | The Nature Podcast festive spectacular 2026 | https://www.nature.com/articles/d41586-026-04138-0
@@ -127,10 +125,8 @@
   > Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03857-8 Space-based telescope observations of Earth have identified the telltale glint of its ocean. Applying this discovery to distant planets could find those capable of supporting life.
 - 4.5 | journal | 1 sources: Nature | 2026-12-16 | An atlas of connections in the mouse brain at a single-neuron resolution | https://www.nature.com/articles/d41586-026-03690-z
   > Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03690-z A set of papers report brain-wide maps of neuronal connectivity in unprecedented detail, uncovering previously unknown pathways and functions.
-- 4.5 | journal | 1 sources: Nature | 2026-12-16 | The moon’s errant thief | https://www.nature.com/articles/d41586-026-04052-5
-  > Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04052-5 A rare gift.
 - 4.5 | journal | 1 sources: Nature | 2026-12-16 | Gene therapy improves signs of a severe genetic form of autism in animal models | https://www.nature.com/articles/d41586-026-03955-7
-  > Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03955-7 Individuals with loss of the SHANK3 gene have severe autism with intellectual…
+  > Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03955-7 Individuals with loss of the SHANK3 gene have severe autism with intellectual disability, and no effective treatment is available. In mice and marmosets with SHANK3 mutations, a single dose of gene therapy improved brain function and behaviour, supporting clinical development.
 - 4.5 | journal | 1 sources: Nature | 2026-12-16 | Spectral observations of Earth as a habitable exoplanet analogue | https://www.nature.com/articles/s41586-026-11395-6
   > Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11395-6 Earth observations by NASA’s APEX spacecraft establish an analogue for interpreting…
 - 4.5 | journal | 1 sources: Nature | 2026-12-16 | The neuronal circuit architecture of mouse brains | https://www.nature.com/articles/s41586-026-11381-y
@@ -140,6 +136,8 @@
 - 4.5 | journal | 1 sources: Science Advances | 2026-12-16 | From topography to connectome: Toward an integrated understanding of the resting brain | https://www.science.org/doi/abs/10.1126/sciadv.aed7449?af=R
   > Science Advances, Volume 12, Issue 51, December 2026.
   also: https://www.science.org/doi/abs/10.1126/sciadv.aef9367?af=R https://www.science.org/doi/abs/10.1126/sciadv.aef9614?af=R
+- 4.5 | journal | 1 sources: Science Advances | 2026-12-16 | A conserved locus coeruleus fMRI signature of brain-state transitions across sleep, anesthesia, and wakefulness | https://www.science.org/doi/abs/10.1126/sciadv.aef8321?af=R
+  > Science Advances, Volume 12, Issue 51, December 2026.
 
 ## physics (97 stories)
 - 4.5 | preprint | 1 sources: arXiv physics.app-ph | 2026-12-17 | A new procedure for the determination of structural characteristics of sandwich plates in medium frequencies | https://arxiv.org/abs/2612.25246
@@ -154,14 +152,15 @@
   > Quantum siamese networks provide a parameter-efficient way to learn pairwise similarity, but switch-multiplexed designs trained only with final global measurements can lose useful VQC-dependent signal or rely on post-quantum classical heads. We propose a local-cost-supervised quantum siamese architecture. The method introduces switch-controlled local observable blocks for intermediate quantum…
 
 ## materials (50 stories)
+- 4.5 | journal | 2 sources: Nature Materials; Nature | 2026-12-16 | Printing a network of resilience across temperatures | https://www.nature.com/articles/s41563-026-02837-7
+  > Nature Materials, Published online: 16 December 2026; doi:10.1038/s41563-026-02837-7 A multi-principal-element alloy reveals how rapid solidification in additive manufacturing can create interconnected precipitate networks that sustain strength and ductility from cryogenic to elevated temperatures.
+  also: https://www.nature.com/articles/s41563-026-02844-8 https://www.nature.com/articles/d41586-026-04052-5
 - 4.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-17 | phono3py-gpu: GPU-accelerated phonon thermal transport for materials screening and complex crystals | https://arxiv.org/abs/2612.25708
   > Predictive modeling of lattice thermal conductivity is important for advancing energy-conversion technologies, electronics cooling, and thermal insulation. As machine-learning interatomic potentials have drastically accelerated the evaluation of interatomic force constants, the primary computational bottleneck has shifted to solving the phonon transport equations. Here, we present…
 - 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-17 | Engineering ferromagnetism at (100) KTaO3/LaTiO3 heterointerfaces via termination control | https://arxiv.org/abs/2612.25688
   > The realization of two-dimensional electron gases (2DEGs) at perovskite oxide heterointerfaces has emerged as a powerful platform for engineering electronic and magnetic phenomena for spintronic applications. Among these systems, the KTaO3/LaTiO3 heterointerface has attracted considerable attention as a host of orientation-dependent emergent ground states: ferromagnetic ordering at (100)-oriented…
 - 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-17 | Benchmarking database-grounded language-model agents for atomistic structure identification | https://arxiv.org/abs/2612.25234
   > Reliable atomistic simulations depend on identifying the coordinates of the intended input structure. Automated frameworks relying on natural-language requests can, however, return plausible coordinates for the wrong phase or isomer. We therefore develop a database-grounded agent that interprets requests, selects records and retrieves coordinates while preserving database provenance. Across ten…
-- 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-17 | Mountains and Seas: Ceramic Fused Filament Fabrication (CF$^3$) of Lunar Regolith Mare and Highlands Simulant | https://arxiv.org/abs/2612.25256
-  > As humanity's goal of populating the Moon moves closer and closer, indicated by the Artemis missions, it is imperative to create tools and habitats for humans on the Moon. The Moon's surface, however, is made of hard, sharp granular material called lunar regolith. On many lunar sites, the regolith is basaltic, with a composition that closely resembles volcanic rocks or ashes found on Earth. This…
 
 ## biology (93 stories)
 - 5.5 | journal | 1 sources: eLife | 2026-12-16 | The structure of Egalitarian in complex with the K10 TLS reveals a modular binding surface required for function | https://elifesciences.org/articles/110988
@@ -177,7 +176,7 @@
 - 4.5 | journal | 1 sources: eLife | 2026-12-16 | A battery of image classification challenges reveals shared and distinct object categorization behavior across monkeys, humans, and deep networks | https://elifesciences.org/articles/111725
   > Humans categorize objects at multiple levels of abstraction—animate versus inanimate, big versus small, and many other attributes. Despite its apparent…
 
-## health (157 stories)
+## health (158 stories)
 - 5.0 | news | 1 sources: STAT News | 2026-12-16 | Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it | https://www.statnews.com/2026/12/16/pennsylvania-measles-outbreak-vaccination-public-health-trust-debra-bogen/?utm_campaign=rss
   > “Getting the MMR vaccine is far safer than getting measles,” writes Debra Bogen, Pennsylvania’s secretary of health.
 - 4.5 | journal | 1 sources: NEJM | 2026-12-16 | Sevabertinib and Acquired Resistance in HER2-Mutant Non–Small-Cell Lung Cancer | https://www.nejm.org/doi/full/10.1056/NEJMoa2612603?af=R&rss=currentIssue
@@ -197,7 +196,7 @@
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-17 | It is a domino effect: Stakeholder Perspectives on the Impact of Increased Heat on Sleep and Mental Health in Scottish Care Homes | https://www.medrxiv.org/content/10.64898/2026.12.17.26370548v1?rss=1
   > Background: Older adults are one of the most vulnerable groups affected by climate change related temperature increases, which can negatively impact sleep…
 
-## energy (24 stories)
+## energy (25 stories)
 - 4.0 | news | 1 sources: Canary Media | 2026-12-16 | Can small modular reactors overcome setbacks and revive nuclear power? | https://www.canarymedia.com/articles/nuclear/small-modular-reactors-nuclear-ge-vernova-hitachi-darlington-ontario
   > America’s nuclear power industry has a problem: Its output has barely budged in decades. Small modular reactors could boost uptake of the carbon-free energy source, which proponents say is crucial for deep decarbonization . They argue that SMRs are cheaper, faster, and safer to build and operate than larger,…
 - 3.0 | news | 1 sources: Electrek | 2026-12-16 | Octopus Energy snaps up two solar farms in its $2B US clean energy push | https://electrek.co/2026/12/16/octopus-energy-snaps-up-two-solar-farms-in-its-2b-us-clean-energy-push/
@@ -231,41 +230,36 @@
 - 3.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-17 | Hearing the Vehicle's Shadow: Vehicle-Related Transfer Functions for Acoustic Digital Twins | https://arxiv.org/abs/2612.26433
   > Microphones on autonomous vehicles can detect sirens and occluded road users, and road-acoustics simulators increasingly supply training and test data for these functions. Yet these acoustic digital twins model microphones as points above ground, whereas sound from the far side reaches body-mounted microphones only around the vehicle, weaker and later. We introduce the Vehicle-Related Transfer…
 
-## music (248 stories)
+## music (171 stories)
 - 7.5 | news | 2 sources: KVR Audio top stories; Rekkerd | 2026-12-17 | Native Instruments releases Maschine+ OS 2.4 | https://www.kvraudio.com/news/native-instruments-releases-maschine-and-os-2-4-70649?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70649
   > Native Instruments has released Maschine+ OS 2.4 , an update for the standalone groovebox that adds an official MCP server. AI agents such as Claude can use it to build clips, templates and song starts on the device from plain-language requests. The MCP server can create clips, load instruments and control the transport and mixer, and an agent can demonstrate a feature live on the device. Native…
   also: https://rekkerd.org/native-instruments-launches-maschine-2-4-0-a-new-playground-for-creators-and-developers/
-- 7.5 | news | 2 sources: KVR Audio top stories; KVR new plugins & apps | 2026-12-16 | Quiet Music releases Serenity 3 - an ambient instrument for relaxation, meditation and sleep music | https://www.kvraudio.com/news/quiet-music-releases-serenity-3---an-ambient-instrument-for-relaxation-meditation-and-sleep-music-70620?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70620
-  > Quiet Music has released Serenity 3 , an ambient instrument for relaxation, meditation and sleep music. Serenity 3 follows Serenity SE and Serenity 2, and plays in two ways: In Generate mode it plays by itself, with chords and melodies that evolve slowly for as long as the user wants, and. In Perform mode it follows the chords played on a MIDI keyboard, the piano roll or its eight chord pads.…
-  also: https://www.kvraudio.com/product/serenity-3-by-quiet-music?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42382 https://www.kvraudio.com/product/serenity-3-lite-by-quiet-music?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42378
-- 7.0 | news | 3 sources: KVR Audio instruments news; KVR new plugins & apps; Rekkerd | 2026-12-16 | Fangtooth Instruments Baikonur 4 MK II | https://www.kvraudio.com/product/baikonur-4-mk-ii-by-fangtooth-instruments?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42391
-  > Baikonur 4 MK II is a sample-based instrument built from a deep multisampling of the SOMA Lyra-8. Rather than model the Lyra-8, it captures its sound through multi-channel recording, then splits it across two samplers so you can layer, detune and reshape it with a modulation matrix and a full effects rack. It focuses on the abrasive side of the Lyra-8: gritty, detuned and feedback-heavy tones…
-  also: https://www.kvraudio.com/news/fangtooth-instruments-updates-baikonur-4-to-mk-ii---deep-sampled-soma-lyra-8-instrument-70627?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70627 https://rekkerd.org/fangtooth-instruments-releases-baikonur-4-mk-ii-virtual-instrument/
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-17 | StemConsole Audio to MIDI Converter | https://www.kvraudio.com/product/audio-to-midi-converter-by-stemconsole?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42469
   > Audio to MIDI Converter is a free tool from StemConsole that turns an audio recording into a MIDI file (.mid), right in your web browser. The audio is never uploaded and there is no account to make: Runs Spotify's open source Basic Pitch model (Apache 2.0). Presets for bass, vocal melody, guitar, piano or any instrument. Bass and vocal melody keep one note at a time. Shows the notes on a piano…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-16 | k0n1m4k1 KoniSynth | https://www.kvraudio.com/product/konisynth-by-k0n1m4k1?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42426
   > KoniSynth combines historical electronic instruments and sound-chip emulations with an original synthesizer. I includes more than 17 engines and eight drum machines, with dedicated panels inspired by the original instruments: Stylophone, Yamaha DX7, Casio VL-1, Polivoks, Nintendo NES and Game Boy chips, Suzuki Omnichord, Sega Mega Drive (YM2612 and YM3438 FM), Roland TR-606 / TR-707 / TR-808 /…
 - 5.5 | news | 2 sources: MusicRadar; Gearnews | 2026-12-17 | NI Maschine+ OS 2.4 Opens it Up for Any Plugin, New Modes, New Firmware and Agentic Control | https://www.gearnews.com/maschine-3-is-coming/
-  > Native Instruments has cracked open Maschine+ with OS 2.4, the biggest update for the groovebox yet and one that lets you run wild with the code. The post NI…
+  > Native Instruments has cracked open Maschine+ with OS 2.4, the biggest update for the groovebox yet and one that lets you run wild with the code. The post NI Maschine+ OS 2.4 Opens it Up for Any Plugin, New Modes, New Firmware and Agentic Control appeared first on gearnews.com .
   also: https://www.musicradar.com/music-tech/native-instruments-opens-up-maschine-to-custom-firmware-third-party-plugins-and-ai-control
 - 5.5 | news | 2 sources: KVR Audio effects news; KVR new plugins & apps | 2026-12-16 | Nereus Audio Nereid | https://www.kvraudio.com/product/nereid-by-nereus-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42425
-  > Nereid listens to your guitar and turns what you play into synth parts, chords included. It works with an ordinary pickup: no hex pickup or MIDI guitar needed.…
+  > Nereid listens to your guitar and turns what you play into synth parts, chords included. It works with an ordinary pickup: no hex pickup or MIDI guitar needed. The notes come from a neural note tracker trained on recordings of real guitar playing. It follows strummed chords, arpeggios, bends, slides and hammer-ons, up to eight notes at once, and reads notes down to E1, so low and alternate…
   also: https://www.kvraudio.com/news/nereus-audio-updates-nereid-guitar-synth-to-v1-1-70641?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70641
 - 5.5 | news | 2 sources: KVR Audio instruments news; KVR new plugins & apps | 2026-12-16 | Arctone Systems updates arctone.studio layering plug-in host to v1.2 | https://www.kvraudio.com/news/arctone-systems-updates-arctone-studio-layering-plug-in-host-to-v1-2-70642?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70642
   > Arctone Systems has updated Arctone.Studio , a layering plug-in host for Mac and Windows, to v1.2. arctone.studio runs standalone or as a VST3 or Audio Unit…
   also: https://www.kvraudio.com/product/arctone-studio-by-arctone-systems?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42427
-- 5.5 | news | 2 sources: KVR Audio effects news; KVR new plugins & apps | 2026-12-16 | Isaac Audio MS-Anna-Liza Mastering Analyzer Launch Offer: $99 | https://www.kvraudio.com/news/isaac-audio-ms-anna-liza-mastering-analyzer-launch-offer-99-70632?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70632
-  > Isaac Audio has released MS-Anna-Liza , the first plug-in of its new MS mastering series, at a launch price of $99 (regular $149). MS-Anna-Liza sits on the…
-  also: https://www.kvraudio.com/product/ms-anna-liza-by-isaac-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42400
-- 5.5 | news | 2 sources: KVR Audio effects news; Rekkerd | 2026-12-16 | Kolo Audio releases Kolorit Harmonic Color Processor and free Kolo Grit (AU & VST3) | https://www.kvraudio.com/news/kolo-audio-releases-kolorit-harmonic-color-processor-and-free-kolo-grit-au-and-vst3-70612?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70612
-  > Kolo Audio has released Kolorit , a harmonic color processor for macOS and Windows, together with Kolo Grit , a free dynamics plug-in. Kolorit Kolorit combines…
-  also: https://rekkerd.org/kolo-audio-releases-kolorit-audio-coloring-effect-free-kolo-grit/
-- 5.5 | news | 2 sources: Rekkerd; Bedroom Producers Blog | 2026-12-16 | u-he announces public beta of Tyrell Pro software synthesizer | https://rekkerd.org/u-he-announces-public-beta-of-tyrell-pro-software-synthesizer/
-  > u-he has introduced a budget-friendly ‘Pro’ version of its magware plug-in ‘Tyrell N6’. Featuring a completely rewritten synth engine using u-he’s latest…
-  also: https://bedroomproducersblog.com/2026/12/16/tyrell-pro-beta-release/
-- 5.5 | news | 2 sources: Bedroom Producers Blog; Rekkerd | 2026-12-16 | FREE: Kaleodoscopic Sounds virtual instrument by SampleScience | https://rekkerd.org/free-kaleodoscopic-sounds-virtual-instrument-by-samplescience/
-  > SampleScience has introduced a new virtual instrument featuring a curated collection of 10 multi-sampled analog synthesizer sounds processed through vintage…
-  also: https://bedroomproducersblog.com/2026/12/16/kaleodoscopic-sounds/
+- 5.5 | news | 2 sources: Synth Anatomy; Rekkerd | 2026-12-17 | Native Instruments updates Massive XL to v2.1, incl. MPE support | https://rekkerd.org/native-instruments-updates-massive-xl-to-v2-1-incl-mpe-support/
+  > Native Instruments has announced an update to its flagship synthesizer instrument. Version 2.1 of Massive XL adds MPE (MIDI Polyphonic Expression) support and…
+  also: https://synthanatomy.com/2026/12/native-instruments-massive-xl-review-flagship-wavetable-synth.html
+- 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-17 | JJ Earshot releases free VST3 plugin for Windows that sets up a first mix | https://www.kvraudio.com/news/jj-earshot-releases-free-vst3-plugin-for-windows-that-sets-up-a-first-mix-70659?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70659
+  > JJ Earshot is a new free VST3 plugin for Windows that listens to your tracks and sets up a first mix. You put the plugin on every vocal and instrument track,…
+- 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-17 | Lacima DSP releases Lacima DPS-R7 - recreation of a 1991 digital reverb unit (AU & VST3) | https://www.kvraudio.com/news/lacima-dsp-releases-lacima-dps-r7---recreation-of-a-1991-digital-reverb-unit-au-and-vst3-70658?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70658
+  > Lacima DSP has released Lacima DPS-R7 , a reverb plug-in for Windows and macOS. Lacima DPS-R7 is a one-to-one recreation of a digital reverb unit from 1991.…
+- 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-17 | Noizebusters Christmas Sale for Granulum and Kaleido | https://www.kvraudio.com/news/noizebusters-christmas-sale-for-granulum-and-kaleido-70654?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70654
+  > From 18 December 2026 to 2 January 2027 Noizebusters' Granulum and Kaleido cost CHF 29 each (regular CHF 39), and the Harmonic Textures Bundle with both…
+- 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-17 | Noizebusters updates Granulum to v1.3.3 and Kaleido to v1.4.6 | https://www.kvraudio.com/news/noizebusters-updates-granulum-to-v1-3-3-and-kaleido-to-v1-4-6-70653?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70653
+  > Noizebusters has updated Granulum to v1.3.3 and Kaleido to v1.4.6, free updates for both plugins. They fixed a crash that could happen in some hosts, seen with…
+- 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-17 | Xeni-Audio Releases Busbar v2.0 - Saturation Plug-in (AU, CLAP & VST3) | https://www.kvraudio.com/news/xeni-audio-releases-busbar-v2-0---saturation-plug-in-au-clap-and-vst3-70382?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70382
+  > Xeni-Audio has released version 2.0 of Busbar , a saturation plug-in in which every instance shares one analog machine. Here's what they say: Until now a…
 
 ## culture (118 stories)
 - 3.0 | news | 1 sources: Mashable | 2026-12-17 | The Third Parent trailer teases a nightmarish home invasion | https://mashable.com/entertainment/the-third-parent-trailer

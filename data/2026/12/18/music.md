@@ -1,9 +1,11 @@
-# music — 2026-12-18 (Tokyo) — 117 items
+# music — 2026-12-18 (Tokyo) — 131 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-17 | Play Kraftwerk-style robot vocals with STIMMVERK, a FREE synth for Windows | https://bedroomproducersblog.com/2026/12/17/stimmverk-vocal-synth/
 - news | Bedroom Producers Blog | 2026-12-17 | Cocon Lets You Run Old 32-Bit VST Plugins In Your 64-Bit DAW For FREE | https://bedroomproducersblog.com/2026/12/17/cocon-32-bit-converter/
 - news | Bedroom Producers Blog | 2026-12-17 | Native Instruments’ Skanner XT synth is down to $5 at Plugin Boutique | https://bedroomproducersblog.com/2026/12/17/native-instruments-skanner-xt-deal/
+- news | Bedroom Producers Blog | 2026-12-17 | The best paid plugins that became FREE in 2026 | https://bedroomproducersblog.com/2026/12/17/plugins-that-went-free-2026/
+- news | CDM (Create Digital Music) | 2026-12-17 | On FBK’s new release, the techno sound of endurance | https://cdm.link/fbk-defiance/
 - news | Gearnews | 2026-12-17 | SSL 360 V2.2.12: Mixer-Like Control for Your Audio Interface | https://www.gearnews.com/ssl-360-studio/
 - news | Gearnews | 2026-12-17 | Polyend Drums: Now Shipping and in Stock at Thomann! | https://www.gearnews.com/polyend-drums-drum-machine/
 - news | Gearnews | 2026-12-17 | Harley Benton Launches New Finishes on Acoustics in time for Holidays! | https://www.gearnews.com/harley-benton-launches-new-finishes-on-acoustics/
@@ -77,6 +79,10 @@
 - news | KVR new plugins & apps | 2026-12-17 | Airshow Audio STALL | https://www.kvraudio.com/product/stall-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42522
 - news | KVR new plugins & apps | 2026-12-17 | Airshow Audio SLIPSTREAM SUITE | https://www.kvraudio.com/product/slipstream-suite-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42524
 - news | KVR new plugins & apps | 2026-12-17 | Arcane Harmonics Atavachron | https://www.kvraudio.com/product/atavachron-by-arcane-harmonics?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42526
+- news | KVR new plugins & apps | 2026-12-17 | E8 Audio Labs TEMPER | https://www.kvraudio.com/product/temper-by-e8-audio-labs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42527
+- news | KVR new plugins & apps | 2026-12-17 | E8 Audio Labs MOSAIC | https://www.kvraudio.com/product/mosaic-by-e8-audio-labs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42528
+- news | KVR new plugins & apps | 2026-12-17 | E8 Audio Labs COLLAGE | https://www.kvraudio.com/product/collage-by-e8-audio-labs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42529
+- news | KVR new plugins & apps | 2026-12-17 | Jay Peterman Noise Ordnance | https://www.kvraudio.com/product/noise-ordnance-by-jay-peterman?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42530
 - news | Music Business Worldwide | 2026-12-17 | Sony, Universal, Warner, and T-Series seek to overturn Indian court ruling that favored OpenAI on AI training (report) | https://www.musicbusinessworldwide.com/sony-universal-warner-and-t-series-seek-to-overturn-indian-court-ruling-that-favored-openai-on-ai-training-report/
 - news | Music Business Worldwide | 2026-12-17 | Downtown founder Justin Kalifowitz launches Volume I with Warburg Pincus and ICONIQ, with $1 billion to invest | https://www.musicbusinessworldwide.com/downtown-founder-justin-kalifowitz-launches-volume-i-with-warburg-pincus-and-iconiq-with-1-billion-to-invest/
 - news | Music Business Worldwide | 2026-12-17 | Songwriter who made 400 tracks with Suno sues Suno, RIAA, A2IM, YouTube, Tidal, and more for $180 million in antitrust damages over AI labels | https://www.musicbusinessworldwide.com/songwriter-who-made-400-tracks-with-suno-sues-suno-riaa-a2im-youtube-tidal-and-more-for-180-million-in-antitrust-damages-over-ai-labels/
@@ -96,6 +102,7 @@
 - news | MusicRadar | 2026-12-17 | Roger Taylor joins The Darkness on stage to sing Queen’s Radio Ga Ga – with his son playing the drums | https://www.musicradar.com/artists/roger-taylor-joins-the-darkness-on-stage-to-sing-queens-radio-ga-ga-with-his-son-playing-the-drums
 - news | MusicRadar | 2026-12-17 | This $50 synth just crashed Reverb’s 2026 bestsellers list – and it’s only been out for six months | https://www.musicradar.com/music-tech/this-usd50-synth-just-crashed-reverbs-2026-bestsellers-list-and-its-only-been-out-for-six-months
 - news | MusicRadar | 2026-12-17 | UK Music gives thumbs up to BBC funding plans | https://www.musicradar.com/music-industry/the-single-most-important-public-institution-supporting-british-music-across-the-globe-uk-music-gives-thumbs-up-to-governments-bbc-funding-plans
+- news | MusicRadar | 2026-12-17 | Did Fender’s cease-and-desist campaign boost sales of John Mayer’s signature S-style? | https://www.musicradar.com/guitars/reverb-end-of-year-2026-sales-charts-did-john-mayer-silver-sky-go-top-because-of-fender-cease-and-desist-campaign
 - news | Rekkerd | 2026-12-17 | LANDFALL trailer design instrument by Sampletraxx (VST3, AU & AAX) | https://rekkerd.org/landfall-trailer-design-instrument-by-sampletraxx-vst3-au-aax/
 - news | Rekkerd | 2026-12-17 | Inner Pitch effect plugin by Auburn Sounds on sale for $10 USD | https://rekkerd.org/inner-pitch-effect-plugin-by-auburn-sounds-on-sale/
 - news | Rekkerd | 2026-12-17 | MTMINDS Audio releases MT-SR neural spring reverb effect plugin | https://rekkerd.org/mtminds-audio-releases-mt-sr-neural-spring-reverb-effect-plugin/
@@ -116,5 +123,12 @@
 - news | Rekkerd | 2026-12-17 | Waves Audio launches Year End Sale on plugins & bundles | https://rekkerd.org/waves-year-end-sale-plugins-bundles/
 - news | Rekkerd | 2026-12-17 | Dabro Music releases Scutra Heavy Bass sample pack | https://rekkerd.org/dabro-music-releases-scutra-heavy-bass-sample-pack/
 - news | Rekkerd | 2026-12-17 | Save up to 60% on Tracktion’s virtual instruments, effects & Waveform Pro | https://rekkerd.org/tracktion-waveform-pro-daw-plugins-sale/
+- news | Rekkerd | 2026-12-17 | Save 50% on Deep Waters 2 creative reverb plugin by ZAK Sound | https://rekkerd.org/deep-waters-2-creative-reverb-plugin-by-zak-sound-on-sale/
+- news | Rekkerd | 2026-12-17 | FREE: Sektron Sequencing MIDI step sequencer by Microbaz Audio Tools | https://rekkerd.org/free-sektron-sequencing-midi-step-sequencer-by-microbaz-audio-tools/
+- news | Rekkerd | 2026-12-17 | Luminous soundset for Tranquility by Chris Bryant (S1gns Of L1fe) | https://rekkerd.org/luminous-soundset-for-tranquility-by-chris-bryant-s1gns-of-l1fe/
+- news | Rekkerd | 2026-12-17 | FREE: FreeBasser synthesizer instrument by YOU LOVE HER (VST3/AU) | https://rekkerd.org/free-freebasser-synthesizer-instrument-by-you-love-her-vst3-au/
+- news | Rekkerd | 2026-12-17 | Native Instruments updates Massive XL to v2.1, incl. MPE support | https://rekkerd.org/native-instruments-updates-massive-xl-to-v2-1-incl-mpe-support/
+- news | Rekkerd | 2026-12-17 | Karanyi Sounds releases Continuo Anniversary Edition cinematic guitar texture designer | https://rekkerd.org/karanyi-sounds-releases-continuo-anniversary-edition-cinematic-guitar-texture-designer/
 - news | Synth Anatomy | 2026-12-17 | Waldorf Lector 2: the synth and vocoder plugin gets a major overhaul | https://synthanatomy.com/2026/12/waldorf-lector-2-the-synth-and-vocoder-plugin-gets-a-major-overhaul.html
 - news | Synth Anatomy | 2026-12-17 | Native Instruments Massive XL: update 2.1 adds MPE support and more | https://synthanatomy.com/2026/12/native-instruments-massive-xl-review-flagship-wavetable-synth.html
+- news | Synth Anatomy | 2026-12-17 | GS-Music bree6: the Four Octaves Edition of the analog polysynth is available now | https://synthanatomy.com/2026/12/gs-music-bree6-the-analog-polysynth-gets-a-four-octaves-edition.html

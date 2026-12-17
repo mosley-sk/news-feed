@@ -1,4 +1,4 @@
-# tech — 2026-12-18 (Tokyo) — 100 items
+# tech — 2026-12-18 (Tokyo) — 131 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-17 | Give the Gift of Independent Tech Journalism | https://www.404media.co/give-the-gift-of-independent-tech-journalism/
@@ -14,8 +14,12 @@
 - news | Ars Technica | 2026-12-17 | California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M | https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/
 - news | Ars Technica | 2026-12-17 | Caution: That typeface could be hazardous to your driving | https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/
 - news | Ars Technica | 2026-12-17 | Gazelle's Ultimate C380+: A eurobike meets Class 3 | https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/
+- news | Ars Technica | 2026-12-17 | TikTok fined $2 billion—largest yet under strict EU tech law | https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/
+- news | Ars Technica | 2026-12-17 | LG announces "AI sidekick" software for its 2027 monitors | https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/
+- news | Ars Technica | 2026-12-17 | Apple and Micron announce $8.5 billion deal for American-made memory | https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/
 - news | Hacker News (200+ points) | 2026-12-13 | 2027 is prime year | https://community.wolfram.com/t/2027-is-prime-year/28811
 - news | Hacker News (200+ points) | 2026-12-15 | FreeBSD 15.2 | https://www.freebsd.org/releases/15.2R/relnotes/
+- news | Hacker News (200+ points) | 2026-12-16 | Internet Friends | https://xkcd.com/3338/
 - news | Hacker News (200+ points) | 2026-12-17 | PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5' | https://www.pgbouncer.org/changelog.html#pgbouncer-126x
 - news | Hacker News (200+ points) | 2026-12-17 | Opus5.5 safeguards trigger when asking about Huawei GPU and local models | https://news.ycombinator.com/item?id=50933107
 - news | Hacker News (200+ points) | 2026-12-17 | Ask HN: Google disabled my company's billing mail out of the blue | https://news.ycombinator.com/item?id=50936177
@@ -23,12 +27,16 @@
 - news | Hacker News (200+ points) | 2026-12-17 | OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM | https://opencode.ai/changelog/v2.6.0
 - news | Hacker News (200+ points) | 2026-12-17 | Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists | https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists
 - news | Hacker News (200+ points) | 2026-12-17 | Mistral 5 Flash and Nano | https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7
+- news | Hacker News (200+ points) | 2026-12-17 | Claude Conjectures | https://www.anthropic.com/conjectures
+- news | Hacker News (200+ points) | 2026-12-17 | Mistral 5 Nano and Flash | https://mistral.ai/news/mistral-5/
 - blog | Hugging Face blog | 2026-12-17 | SmolSwarm: learning to collaborate through self-distillation | https://huggingface.co/blog/smolswarm
 - blog | Hugging Face blog | 2026-12-17 | Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness | https://huggingface.co/blog/mapping-evaluation-ecosystem
 - blog | Hugging Face blog | 2026-12-17 | Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch | https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2
+- blog | Hugging Face blog | 2026-12-17 | Adding segmentation and text-free pointing to vLLM for Molmo 3 | https://huggingface.co/blog/allenai/molmo3-vllm
 - news | MIT Technology Review | 2026-12-17 | These 10 charts show what changed in AI in 2026 | https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/
 - news | MIT Technology Review | 2026-12-17 | Why is the world so worried about China’s control of rare earths? | https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/
 - news | MIT Technology Review | 2026-12-17 | The Download: AI’s year in 10 charts and China’s grip on rare earths | https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/
+- news | MIT Technology Review | 2026-12-17 | Longevity seekers are usually the bad guys. One couple wants to flip the script. | https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/
 - blog | OpenAI news | 2026-12-17 | PerfectTed is making AI everyone’s advantage | https://openai.com/business/customer-stories/perfectted
 - blog | OpenAI news | 2026-12-17 | Global post-election report | https://openai.com/index/global-post-election-report
 - news | TechCrunch | 2026-12-17 | Cybersecurity leaders are not alright | https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/
@@ -47,6 +55,9 @@
 - news | TechCrunch | 2026-12-17 | Meta’s Muse wants to be the voice of your app | https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/
 - news | TechCrunch | 2026-12-17 | Lovable now lets you vibe-code native iOS and Android apps | https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/
 - news | TechCrunch | 2026-12-17 | Mistral takes aim at China’s open AI dominance with two new models | https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/
+- news | TechCrunch | 2026-12-17 | Google Finance lands on iPhone with a dedicated iOS app | https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/
+- news | TechCrunch | 2026-12-17 | Small pipes could be a big business—if Autofac can automate it | https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/
+- news | TechCrunch | 2026-12-17 | Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China | https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/
 - news | Techmeme | 2026-12-17 | Taiwanese media: Foxconn says it fired all staff at subsidiary Ingrasys implicated in an alleged scheme to steal and smuggle Nvidia chips to China and Hong Kong (Bloomberg) | https://www.techmeme.com/261217/p24#a261217p24
 - news | Techmeme | 2026-12-17 | Taiwanese media: ~100 Nvidia chips were stolen from Foxconn subsidiary Ingrasys' factory and sold into Hong Kong and China, with 10+ people allegedly involved (Wen-Yee Lee/Reuters) | https://www.techmeme.com/261217/p25#a261217p25
 - news | Techmeme | 2026-12-17 | Citizen Lab says a now-patched zero-click exploit targeted WeChat and Weixin's Android apps via friend requests, linking it to Israeli spyware company Candiru (Wired) | https://www.techmeme.com/261217/p26#a261217p26
@@ -72,14 +83,28 @@
 - news | Techmeme | 2026-12-17 | AG Todd Blanche distances himself from Howard Lutnick's comments that Alice Huang would be indicted "very soon", saying "that's not knowledge I have" (Avery Lotz/Axios) | https://www.techmeme.com/261217/p46#a261217p46
 - news | Techmeme | 2026-12-17 | Sources: Microsoft ended September with ~38M Microsoft 365 Copilot paid seats, but withheld the number in its October report as growth slowed sharply to 15% QoQ (Aaron Holmes/The Information) | https://www.techmeme.com/261217/p47#a261217p47
 - news | Techmeme | 2026-12-17 | Pocket says it sold 600K+ AI note-taking devices, almost 5x the number it shared in June, and its annualized run-rate hit $200M, up from $100M earlier in 2026 (Ivan Mehta/TechCrunch) | https://www.techmeme.com/261217/p48#a261217p48
+- news | Techmeme | 2026-12-17 | Meta opens Muse Realtime Voice, the speech-to-speech model powering Muse, to developers via its API; it ranks #5 on Artificial Analysis' Speech to Speech Index (Frederic Lardinois/The New Stack) | https://www.techmeme.com/261217/p49#a261217p49
+- news | Techmeme | 2026-12-17 | Sources: Nvidia's model for non-US cloud providers involves multi-year commitments, taking the first ~$5/hour rental fee and splitting revenue above $8/hour (Bloomberg) | https://www.techmeme.com/261217/p50#a261217p50
+- news | Techmeme | 2026-12-17 | Mistral launches a preview of open-weight models Mistral 5 Nano and Flash, dubbed "NemoChonks" and developed with Nvidia, claiming Flash beats US open models (Mistral Blog) | https://www.techmeme.com/261217/p51#a261217p51
+- news | Techmeme | 2026-12-17 | Anthropic launches quick write in beta in the Claude desktop app, letting users talk instead of type in almost any app, and adds live translation on mobile (Claude) | https://www.techmeme.com/261217/p52#a261217p52
+- news | Techmeme | 2026-12-17 | Nvidia stock jumps 10%+, on track for its best day since Jensen Huang was reinstated, as traders conclude Lutnick's testimony did not intensify the scandal (Matt Egan/CNN) | https://www.techmeme.com/261217/p53#a261217p53
+- news | Techmeme | 2026-12-17 | Internal memo: Chief Product Officer Chris Cox lays out Meta's 2027 AI agenda, including Muse for large companies in H1, new AI devices, and WhatsApp AI agents (Jyoti Mann/The Information) | https://www.techmeme.com/261217/p54#a261217p54
+- news | Techmeme | 2026-12-17 | Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people's lips from video footage, and more (Robert Hart/The Verge) | https://www.techmeme.com/261217/p55#a261217p55
+- news | Techmeme | 2026-12-17 | AT&T agrees to pay $59M to settle allegations from 43 state AGs that it failed to protect customer data in a 2019-2020 breach of 70M+ records and a 2024 breach (Elias Schisgall/Wall Street Journal) | https://www.techmeme.com/261217/p56#a261217p56
+- news | The Register | 2026-12-16 | AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit | https://www.theregister.com/legal/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165
 - news | The Register | 2026-12-17 | Kids' card details caught up in HyperJar payment processor breach | https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049
 - news | The Register | 2026-12-17 | Windows kept orphaned notification icons hanging around to shame badly behaved apps | https://www.theregister.com/offbeat/2026/12/17/windows-kept-orphaned-notification-icons-hanging-around-to-shame-badly-behaved-apps/5317074
 - news | The Register | 2026-12-17 | UK plans £150 BBC fee – even for households that don't watch | https://www.theregister.com/offbeat/2026/12/17/uk-plans-150-bbc-fee-even-for-households-that-dont-watch/5317241
 - news | The Register | 2026-12-17 | Hackers net Liverpool FC fans' personal data in Yotpo break-in | https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253
 - news | The Register | 2026-12-17 | MySQL database dump left online for anyone to download | https://www.theregister.com/security/2026/12/17/mysql-database-dump-left-online-for-anyone-to-download/5317143
 - news | The Register | 2026-12-17 | Google agrees $1B payout after switching Gemini on for kids | https://www.theregister.com/ai-and-ml/2026/12/17/google-agrees-1b-payout-after-switching-gemini-on-for-kids/5317278
+- news | The Register | 2026-12-17 | Google coughs up $1B payout after switching Gemini on for kids | https://www.theregister.com/legal/2026/12/17/google-coughs-up-1b-payout-after-switching-gemini-on-for-kids/5317278
 - news | The Register | 2026-12-17 | Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January | https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272
 - news | The Register | 2026-12-17 | US Justice Department caught up in AI-powered NemesIIS hacking spree | https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290
+- news | The Register | 2026-12-17 | From data to intelligence: How HPE AI Factory with NVIDIA turns AI ambition into business advantage | https://www.theregister.com/ai-and-ml/2026/12/17/sponsored-from-data-to-intelligence-how-hpe-ai-factory-with-nvidia-turns-ai-ambition-into-business-advantage/5316786
+- news | The Register | 2026-12-17 | OVHcloud workers turn up the heat over sweltering datacenters | https://www.theregister.com/off-prem/2026/12/17/ovhcloud-workers-turn-up-the-heat-over-sweltering-datacenters/5317365
+- news | The Register | 2026-12-17 | Oracle squashes critical database bug that's been lurking since 2002 | https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373
+- news | The Register | 2026-12-17 | US power grid operator warns of rolling blackouts next summer due to datacenter electricity demand | https://www.theregister.com/on-prem/2026/12/17/us-power-grid-operator-warns-of-rolling-blackouts-next-summer-due-to-datacenter-electricity-demand/5317437
 - news | The Verge | 2026-12-17 | Google is limiting Search results for users who aren’t signed in | https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in
 - news | The Verge | 2026-12-17 | Tesla spent 2026 quietly quitting the car business | https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab
 - news | The Verge | 2026-12-17 | Your Govee smart Christmas lights could have given a hacker your home address | https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks
@@ -92,6 +117,9 @@
 - news | The Verge | 2026-12-17 | The Halide camera app is now faster at capturing photos | https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora
 - news | The Verge | 2026-12-17 | The Fitbit Air and Fitbit Edge are both on sale for the first time | https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals
 - news | The Verge | 2026-12-17 | You can use Claude to dictate text in other apps and websites now | https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation
+- news | The Verge | 2026-12-17 | People are going viral turning GPT-6.3 Astra into a surveillance machine | https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine
+- news | The Verge | 2026-12-17 | The latest MacBook Air is now as cheap as it was on Black Friday | https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale
+- news | The Verge | 2026-12-17 | Hoto’s electric PixelDrive screwdriver is matching its lowest price to date | https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale
 - news | Wired | 2026-12-17 | These Couples Therapists Think AI Can Help Solve Your Relationship Crisis | https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/
 - news | Wired | 2026-12-17 | ‘Dune: Part Three’ Is Fan Fiction. And That’s a Good Thing | https://www.wired.com/story/dune-part-three-is-fan-fiction-and-thats-a-good-thing/
 - news | Wired | 2026-12-17 | Dell XPS 13 vs. MacBook Air: More Similar Than You Might Think | https://www.wired.com/story/dell-xps-13-vs-macbook-air/
@@ -101,3 +129,6 @@
 - news | Wired | 2026-12-17 | TikTok Hit With Record $2 Billion Fine for Addictive Design | https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/
 - news | Wired | 2026-12-17 | Anthropic Wants to Solve Biology. It Needs Scientists’ Help | https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/
 - news | Wired | 2026-12-17 | AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI | https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/
+- news | Wired | 2026-12-17 | Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s | https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/
+- news | Wired | 2026-12-17 | Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years | https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/
+- news | Wired | 2026-12-17 | Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own | https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/

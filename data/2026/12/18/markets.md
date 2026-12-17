@@ -1,4 +1,4 @@
-# markets — 2026-12-18 (Tokyo) — 63 items
+# markets — 2026-12-18 (Tokyo) — 69 items
 # kind | source | published | title | link
 
 - news | CNBC Finance | 2026-12-17 | Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why | https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html
@@ -37,11 +37,15 @@
 - news | CNBC Top News | 2026-12-17 | Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch | https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html
 - news | CNBC Top News | 2026-12-17 | Sezzle's skeptics see a subprime lender. This holiday season could prove them wrong | https://www.cnbc.com/2026/12/17/sezzle-stock-subscriptions-credit-risk.html
 - news | CNBC Top News | 2026-12-17 | Congress passes bill banning Chinese vehicles in U.S., sends to Trump | https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html
+- news | CNBC Top News | 2026-12-17 | Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant | https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html
 - news | CNBC Top News | 2026-12-17 | OpenAI eyes retail investors in new job posting ahead of expected IPO | https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html
+- news | CNBC Top News | 2026-12-17 | Nvidia options did something interesting during Lutnick's testimony | https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html
+- news | CNBC Top News | 2026-12-17 | Citi upgrades this dollar store on low-income spending improvement as wealthy take hit from stagnant market | https://www.cnbc.com/2026/12/17/dollar-general-is-bound-for-a-boost-in-2027-citi-says.html
 - official | ECB press | 2026-12-17 | Monetary policy decisions | https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html
 - official | ECB press | 2026-12-17 | Christine Lagarde, Boris Vujčić: Monetary policy statement | https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html
 - official | Federal Reserve press releases | 2026-12-17 | Federal Reserve Board issues enforcement action with former employee of Heritage State Bank | https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm
 - official | Federal Reserve press releases | 2026-12-17 | Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank | https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm
+- official | Federal Reserve press releases | 2026-12-17 | Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy | https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm
 - news | MarketWatch Top Stories | 2026-12-17 | Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer | https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-17 | Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return | https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-17 | AI boom is driving up the cost of critical U.S. imports at the fastest pace on record | https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories
@@ -50,6 +54,8 @@
 - news | MarketWatch Top Stories | 2026-12-17 | Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t | https://www.marketwatch.com/story/why-amd-and-broadcom-are-among-wells-fargos-top-chip-stocks-for-next-year-but-micron-isnt-d9cadfe7?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-17 | ‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes? | https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-17 | Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing | https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-17 | Cybersecurity stocks could see another huge year in 2027 — and these three are favored picks | https://www.marketwatch.com/story/cybersecurity-stocks-could-see-another-huge-year-in-2027-and-these-three-are-favored-picks-3626acb9?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-17 | Microsoft is one of the best software stocks to own heading into next year, Morgan Stanley says | https://www.marketwatch.com/story/microsoft-is-one-of-the-best-software-stocks-to-own-heading-into-next-year-morgan-stanley-says-956db99d?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-17 | Stock Market Today: Nasdaq Jumps on Tech Optimism | https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-17 | The Search for Value in the Stock Market Has Become Really Weird | https://www.wsj.com/finance/stocks/the-search-for-value-in-the-stock-market-has-become-really-weird-2cae9248?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-17 | The Investment Bargain for Those Who Think the Fed Will Fail on Inflation | https://www.wsj.com/finance/investing/the-investment-bargain-for-those-who-think-the-fed-will-fail-on-inflation-cc363e22?mod=rss_markets_main
