@@ -1,0 +1,46 @@
+# markets — 2026-12-18 (Tokyo) — 43 items
+# kind | source | published | title | link
+
+- news | CNBC Finance | 2026-12-17 | Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why | https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html
+- news | CNBC Top News | 2026-12-17 | Modi’s mega trade deals could turn India into a $2 trillion export powerhouse | https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html
+- news | CNBC Top News | 2026-12-17 | Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds | https://www.cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html
+- news | CNBC Top News | 2026-12-17 | Stellantis hits fresh low as China competition bites, investors question turnaround plan | https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html
+- news | CNBC Top News | 2026-12-17 | Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel | https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html
+- news | CNBC Top News | 2026-12-17 | TikTok fined $2 billion by EU over ‘harmful’ addictive app design | https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html
+- news | CNBC Top News | 2026-12-17 | U.S. lawmakers overwhelmingly pass aviation safety bill prompted by fatal collision | https://www.cnbc.com/2026/12/17/us-lawmakers-overwhelmingly-pass-aviation-safety-bill-prompted-by-fatal-collision.html
+- news | CNBC Top News | 2026-12-17 | 'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend | https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html
+- news | CNBC Top News | 2026-12-17 | JPMorgan says Wells Fargo is the best bank to buy at a tough time for the sector | https://www.cnbc.com/2026/12/17/jpmorgan-says-wells-fargo-is-best-bank-to-buy-as-sector-struggles.html
+- news | CNBC Top News | 2026-12-17 | You can get Amex Platinum benefits for $0 as an authorized user. Here's what the $195 option adds | https://www.cnbc.com/select/amex-platinum-authorized-user-benefits/
+- news | CNBC Top News | 2026-12-17 | Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids | https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html
+- news | CNBC Top News | 2026-12-17 | Jim Cramer's top 10 things to watch in the stock market Thursday | https://www.cnbc.com/investingclub/2026/12/17/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html
+- news | CNBC Top News | 2026-12-17 | Proptech funding falls in 2026, but construction is a clear winner | https://www.cnbc.com/2026/12/17/proptech-funding-falls-in-2026-but-construction-is-a-clear-winner.html
+- news | CNBC Top News | 2026-12-17 | The VIP events topping the calendar for the ultra-wealthy in 2027 | https://www.cnbc.com/2026/12/17/the-vip-events-topping-the-calendar-for-the-ultra-wealthy-in-2027.html
+- news | CNBC Top News | 2026-12-17 | SpaceX shares could reach Trump Accounts Tuesday, Musk says | https://www.cnbc.com/2026/12/17/trump-accounts-spacex-shares.html
+- news | CNBC Top News | 2026-12-17 | JPMorgan's bankers for the ultra rich are getting a small army of AI agents | https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html
+- news | CNBC Top News | 2026-12-17 | Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat | https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html
+- news | CNBC Top News | 2026-12-17 | New York City Council votes on delivery bill Amazon has fought for months | https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html
+- news | CNBC Top News | 2026-12-17 | Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains | https://www.cnbc.com/2026/12/17/chipotle-nonstick-grill-liners.html
+- news | CNBC Top News | 2026-12-17 | Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial | https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html
+- news | CNBC Top News | 2026-12-17 | Anthropic's Daniela Amodei becomes the richest self-made woman in America | https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html
+- news | CNBC Top News | 2026-12-17 | European Central Bank follows Fed with rate hike after surprise UK hold | https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html
+- news | CNBC Top News | 2026-12-17 | JPMorgan says banks are trading like there’s a recession coming | https://www.cnbc.com/2026/12/17/jpmorgan-says-banks-are-trading-like-theres-a-recession-coming.html
+- news | CNBC Top News | 2026-12-17 | Lutnick says he expects Alice Huang to be indicted ‘very soon’: Live updates | https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html
+- news | CNBC Top News | 2026-12-17 | Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review | https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html
+- news | CNBC Top News | 2026-12-17 | Stocks making the biggest moves Thursday: Moderna, Broadcom, Lennar, MillerKnoll & more | https://www.cnbc.com/2026/12/17/stocks-moving-the-most-today-live-updates.html
+- official | ECB press | 2026-12-17 | Monetary policy decisions | https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html
+- official | ECB press | 2026-12-17 | Christine Lagarde, Boris Vujčić: Monetary policy statement | https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html
+- news | MarketWatch Top Stories | 2026-12-17 | Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer | https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-17 | Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return | https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories
+- news | WSJ Markets | 2026-12-17 | Stock Market Today: Nasdaq Jumps on Tech Optimism | https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-17 | The Search for Value in the Stock Market Has Become Really Weird | https://www.wsj.com/finance/stocks/the-search-for-value-in-the-stock-market-has-become-really-weird-2cae9248?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-17 | The Investment Bargain for Those Who Think the Fed Will Fail on Inflation | https://www.wsj.com/finance/investing/the-investment-bargain-for-those-who-think-the-fed-will-fail-on-inflation-cc363e22?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-17 | Gold Is Headed for Its Weakest Year Since 2013. Here’s What Could Turn It Around | https://www.wsj.com/finance/commodities-futures/gold-is-headed-for-its-weakest-year-since-2013-heres-what-could-turn-it-around-fd4f9e9d?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-17 | We’re Watching the Wrong Stock Market Target | https://www.wsj.com/finance/stocks/were-watching-the-wrong-stock-market-target-b4461e59?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-17 | Auto & Transport Roundup: Market Talk | https://www.wsj.com/business/auto-transport-roundup-market-talk-31fcd00a?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-17 | Basic Materials Roundup: Market Talk | https://www.wsj.com/business/basic-materials-roundup-market-talk-311b6827?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-17 | Tech, Media & Telecom Roundup: Market Talk | https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-beb50e62?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-17 | Financial Services Roundup: Market Talk | https://www.wsj.com/business/financial-services-roundup-market-talk-18973d90?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-17 | Blackstone’s Most Secret Deal of the Year Isn’t a Buyout. It’s a Holiday Video. | https://www.wsj.com/lifestyle/workplace/blackstone-holiday-video-steve-schwarzman-jon-gray-a8c51f85?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-17 | U.S. Import Prices Increased in November | https://www.wsj.com/economy/u-s-import-prices-increased-in-november-c95cd72d?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-17 | Canada Producer Prices Drop 2.9% in November | https://www.wsj.com/economy/canada-producer-prices-drop-2-9-in-november-ed6866eb?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-17 | Micron to Invest $25B in Advanced Packing Site in New York | https://www.wsj.com/tech/micron-to-invest-25b-in-advanced-packing-site-in-new-york-64348149?mod=rss_markets_main
