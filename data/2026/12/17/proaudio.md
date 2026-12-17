@@ -1,11 +1,22 @@
-# proaudio — 2026-12-17 (Tokyo) — 27 items
+# proaudio — 2026-12-17 (Tokyo) — 46 items
 # kind | source | published | title | link
 
 - news | AV Watch | 2026-12-16 | Insta360、好きな写真を持ち歩けるデジタルフォトカード。「充電は数カ月に1度」 | https://av.watch.impress.co.jp/docs/news/2165423.html
+- news | AV Watch | 2026-12-16 | 新ウォークマンは“違いが一聴して分かる”ことを大事に。開発者が語る舞台裏 | https://av.watch.impress.co.jp/docs/news/2165396.html
+- news | AV Watch | 2026-12-16 | レコードの本格的な音を、あえてワイヤレスで。デノン「DP-500BT」で叶う“自由で豊かなレコード生活”[Sponsored] | https://av.watch.impress.co.jp/docs/topic/special/2164801.html
+- news | AV Watch | 2026-12-17 | Netflix「国民クイズ」今日配信。神宮外苑でサンバや大玉転がしなど“狂乱パレード”実施 | https://av.watch.impress.co.jp/docs/news/2165570.html
+- news | AV Watch | 2026-12-17 | ソニーストア、オンラインで公式整備済製品販売開始 | https://av.watch.impress.co.jp/docs/news/2165585.html
+- news | AV Watch | 2026-12-17 | Amazon「クリスマスSale」、23日23時59分まで。クリエイティブスピーカーなど低価格 | https://av.watch.impress.co.jp/docs/news/2165605.html
+- news | AV Watch | 2026-12-17 | Brise Audio「2027年福袋」1月1日発売。福袋のためだけに製作したケーブルなど全9品 | https://av.watch.impress.co.jp/docs/news/2165514.html
+- news | AV Watch | 2026-12-17 | 新海誠監督の新作アニメ映画「窓」。2027年公開 | https://av.watch.impress.co.jp/docs/news/2165672.html
+- news | AV Watch | 2026-12-17 | マランツ「10シリーズ」購入でもれなくAudioQuestケーブルプレゼント | https://av.watch.impress.co.jp/docs/news/2165524.html
 - news | Attack Magazine | 2026-12-16 | Anabel Arroyo Announces 2027 Tour Dates Across Europe & Asia | https://www.attackmagazine.com/news/anabel-arroyo-announces-2027-tour-dates-across-europe-asia/
+- news | DTMステーション | 2026-12-17 | 100万円超の静電型ヘッドホンの技術、SLAMを搭載。グラミー賞エンジニア監修の平面磁界型ヘッドホン、Audeze MM-520を試してみた | https://www.dtmstation.com/archives/82664.html
 - news | FOH | 2026-12-16 | University of Alabama Arena Upgrades with L-Acoustics | https://fohonline.com/featured/university-of-alabama-arena-upgrades-with-l-acoustics/
 - news | FOH | 2026-12-16 | Lawo AoIP Infrastructure Powers the New Academy of Music Campus in Poland | https://fohonline.com/featured/lawo-aoip-infrastructure-powers-the-new-academy-of-music-campus-in-poland/
+- news | FOH | 2026-12-17 | Neutrik Americas Names Shadath Shahid as Eastern Regional Sales Manager | https://fohonline.com/newsroom/on-the-move/neutrik-americas-names-shadath-shahid-as-eastern-regional-sales-manager/
 - news | Mix via Google News | 2026-11-09 | David Shevyn - Mixonline | https://news.google.com/rss/articles/CBMiVEFVX3lxTE1fTzBQeEdWeW9ySUU5cVZkT1dXNmNXZ2NFbm5CTkdlOHhIRmU5UzVYU0w2ZTVaWGdrcGY2U2VJd2l3WEJlc2hzVVZFSG5NMXR5eV9lNQ?oc=5
+- news | Mix via Google News | 2026-12-16 | Neutrik Americas Appoints Shadath Shahid as Eastern Regional Sales Manager - Mixonline | https://news.google.com/rss/articles/CBMirgFBVV95cUxQNU1yS2RZZzVBd245a09FVktONmpZRkh6Mk9TblpIZmllYlRnWVNqRk1Rbk9qOGtBTnNQTnoxYWl2QWxpMHlnMzRRV2NMdEJ1Z2FTUnhDcjJudEJ0Ql9tZGF4UEJka0NOLXpPUUxvbHRmcDJQQ09yTUdtYlROSEswa2QxTVRpd2xQRmNSZ04tYUZBX1N0T3BXMjJqc05lY3UyeEJZalBtRzFxMDYtc1E?oc=5
 - news | Mix via Google News | 2026-12-16 | PSI Audio Gets Ready for NAMM 2027 - Mixonline | https://news.google.com/rss/articles/CBMieEFVX3lxTE0tNGREMDdLR0I3Q2NmdWNwYUpCaTFDVnB0MklQN0tKUnBWeE9KTVBHQTFfNnA0NU8zVjdpX3NzZF9WNzhqa2FWbmYyMkdhTmRfRXR2Qmc1YjVFRWVubW43b2Q3VTBTUUpEYmZUd190WUZHZWtJdm95NQ?oc=5
 - news | Mix via Google News | 2026-12-16 | Mfkne Debuts Loop-Based DAW - Mixonline | https://news.google.com/rss/articles/CBMihAFBVV95cUxOQU1SR2JiNUJGU2dqUnBNcW11U0o2SVU1ZS01UmExTzZkNnVTaTFiWGhJMEZzVi00VDVHX2hKRTZ0My1XMzFzY3RpbmFfSHE0SVNXOFVmVU5LZks4c19ydW85bFJmaGpnRTk4bzBZUWFSOWRIRTFjOHcyc21HcG1pLXdZOEw?oc=5
 - news | Mix via Google News | 2026-12-16 | L-Acoustics Moves into Nashville’s Nissan Stadium - Mixonline | https://news.google.com/rss/articles/CBMilwFBVV95cUxOU1BBd1NRSDhBRElOcFl6VUVPbU9xQnkzeUNyNTlyaEdNbTFvS0F1TDNQRDJLeVZwUGNxYmlpX3RxbHVpSkcxdzQxQzVqZmkzWmk1b3RpNEV2eW54SlpEY1dZRjJfOVVfWWUtYXd3Rm05eHJuLVJDYVZyRUhfRXcwZ2pMSVZvUWFFN1hsSlpyOE1RQXR0dXY0?oc=5
@@ -28,3 +39,11 @@
 - news | Synthtopia | 2026-12-16 | M-VAVE FM-1 Gets an OP-1-Inspired Aluminum Makeover | https://www.synthtopia.com/content/2026/12/16/m-vave-fm-1-op-1-inspired-aluminum-makeover/
 - news | Synthtopia | 2026-12-16 | Ben Davis Brings Varigate-Style Sequencing To VCV Rack With VGATE & VBLK | https://www.synthtopia.com/content/2026/12/16/ben-davis-brings-varigate-style-sequencing-to-vcv-rack-with-vgate-vblk/
 - news | Synthtopia | 2026-12-16 | Twiddle ONE Is A Customizable Effects Pedal For Experimental DSP | https://www.synthtopia.com/content/2026/12/16/twiddle-one-is-a-customizable-effects-pedal-for-experimental-dsp/
+- news | Synthtopia | 2026-12-16 | M-VAVE FM-1 Gets Roland D-50 Synthesizer Emulation Firmware | https://www.synthtopia.com/content/2026/12/16/m-vave-fm-1-gets-roland-d-50-synthesizer-emulation-firmware/
+- news | Synthtopia | 2026-12-16 | M-VAVE FM-1 Gets Eno-Inspired USB Tape Loop Workstation With ‘Flutter’ Firmware | https://www.synthtopia.com/content/2026/12/16/m-vave-fm-1-gets-eno-inspired-usb-tape-loop-workstation-with-flutter-firmware/
+- news | Synthtopia | 2026-12-16 | Elektron Introduces Limited Urskog Editions of Digitakt II and Digitone II | https://www.synthtopia.com/content/2026/12/16/elektron-introduces-limited-urskog-editions-of-digitakt-ii-and-digitone-ii/
+- news | Synthtopia | 2026-12-16 | Native Instruments Opens Maschine+ to Custom VSTs, Scripting & AI Control | https://www.synthtopia.com/content/2026/12/16/native-instruments-maschine-plus-2-4-custom-vst-scripting-ai-control/
+- news | Synthtopia | 2026-12-17 | iceGear Mochizuki 2.0 Expands To Six Oscillators With Wavetable And Rompler Engines | https://www.synthtopia.com/content/2026/12/16/icegear-mochizuki-2-0-expands-to-six-oscillators-with-wavetable-and-rompler-engines/
+- news | Tape Op | 2026-12-17 | Tape Op Staff Picks 2026 | https://tapeop.com/blog/2026/12/17/tape-op-staff-picks-2026
+- news | サウンド＆レコーディング・マガジン | 2026-12-17 | すべての処理がローカルGPU上で動作、用途で選べる12種類の学習モデルを搭載した音声分離／補正ソフト。IZOTOPE Photon レビュー | https://www.snrec.jp/entry/product/izotope_photon
+- news | サウンド＆レコーディング・マガジン | 2026-12-17 | 藤本夏樹 × UNIVERSAL AUDIO Apollo Twin X【Apolloユーザー通信 Vol.16】 | https://www.snrec.jp/entry/PR/report/apollo-news_vol16

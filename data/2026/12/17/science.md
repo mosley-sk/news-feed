@@ -1,6 +1,7 @@
-# science — 2026-12-17 (Tokyo) — 138 items
+# science — 2026-12-17 (Tokyo) — 178 items
 # kind | source | published | title | link
 
+- institute | MIT News (research) | 2026-12-17 | From waste to walls: Growing buildings out of seaweed | https://news.mit.edu/2026/waste-walls-growing-buildings-out-seaweed-1217
 - journal | Nature | 2026-12-16 | Light from a lonely planet hints at a trio of exomoons | https://www.nature.com/articles/d41586-026-04075-y
 - journal | Nature | 2026-12-16 | Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of α-RuCl 3 | https://www.nature.com/articles/s41586-026-11526-z
 - journal | Nature | 2026-12-16 | Europe embarks on human spaceflight programme in ‘historic’ move | https://www.nature.com/articles/d41586-026-04137-1
@@ -41,6 +42,8 @@
 - journal | Nature | 2026-12-16 | O -Acetyl-ADP-ribose suppresses fatty acid oxidation via ACADM inhibition | https://www.nature.com/articles/s41586-026-11443-1
 - journal | Nature | 2026-12-16 | Reversible lignin stabilization during aqueous alkaline pulping | https://www.nature.com/articles/s41586-026-11372-z
 - journal | Nature | 2026-12-16 | Nearly pristine gas in a galaxy one billion years after the Big Bang | https://www.nature.com/articles/s41586-026-11349-y
+- journal | Nature | 2026-12-17 | Peptide cuts weight and appetite — without side effects of GLP-1 drugs | https://www.nature.com/articles/d41586-026-04072-1
+- journal | Nature | 2026-12-17 | Gene-editing animal study retracted following death of child | https://www.nature.com/articles/d41586-026-04134-4
 - journal | Nature Communications | 2026-12-16 | Time-resolved spectroscopic observation of energy transfer from chlorophyll Soret to carotenoid S 2 state in photosystem-I | https://www.nature.com/articles/s41467-026-79892-w
 - journal | Nature Communications | 2026-12-16 | Author Correction: Plant immunity suppression by an exo-β−1,3-glucanase and an elongation factor 1α of the rice blast fungus | https://www.nature.com/articles/s41467-026-80713-3
 - journal | Nature Communications | 2026-12-16 | Author Correction: Flash annealing boosts piezoelectricity of PVDF-TrFE | https://www.nature.com/articles/s41467-026-81063-w
@@ -48,6 +51,11 @@
 - journal | Nature Communications | 2026-12-16 | The GTPase-activating protein Gyp6 binds Retromer and inactivates Rab7/Ypt7 to coordinate the formation of endosomal carriers | https://www.nature.com/articles/s41467-026-80408-9
 - journal | Nature Communications | 2026-12-16 | I wonder: apical or basolateral? Differential pre-invasion tropism of generalist and human-adapted Salmonella serovars | https://www.nature.com/articles/s41467-026-81189-x
 - journal | Nature Communications | 2026-12-16 | Infrastructure reach and capacity pressure in sub-Saharan Africa’s future urban expansion | https://www.nature.com/articles/s41467-026-80696-1
+- journal | Nature Communications | 2026-12-17 | A lysosome–NLRP3 axis restrains cGAS–STING signaling under chemotherapy | https://www.nature.com/articles/s41467-026-80715-1
+- journal | Nature Communications | 2026-12-17 | Genetically encoded postsynaptic protein synthesis inhibitor demonstrates the essential role of local translation in synaptic plasticity and memory | https://www.nature.com/articles/s41467-026-80558-w
+- journal | Nature Communications | 2026-12-17 | Electric field control of anisotropic spin traffic between spin-filtering and magnon-scattering in a layered antiferromagnet | https://www.nature.com/articles/s41467-026-80134-2
+- journal | Nature Communications | 2026-12-17 | TRF2 mediates force-resistant bridging of distal telomeric DNA repeats | https://www.nature.com/articles/s41467-026-81119-x
+- journal | Nature Communications | 2026-12-17 | Early-life losses under cleaner air scenarios: a multi-stage micro-simulation projection across 48 LMICs | https://www.nature.com/articles/s41467-026-81098-z
 - news | New Scientist | 2026-12-16 | Tom Gauld on the allure of the astrobiology department’s Christmas drinks | https://www.newscientist.com/article/2604829-tom-gauld-on-the-allure-of-the-astrobiology-departments-christmas-drinks/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-16 | Twisteddoodles: Why is Santa like the head of a research group? | https://www.newscientist.com/article/2604823-twisteddoodles-why-is-santa-like-the-head-of-a-research-group/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-16 | Will these two arbitrary thresholds really determine the fate of humanity? | https://www.newscientist.com/article/2604718-will-these-two-arbitrary-thresholds-really-determine-the-fate-of-humanity/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
@@ -58,6 +66,8 @@
 - news | New Scientist | 2026-12-16 | Discover the unnerving new power of the mathematical matrix over our lives | https://www.newscientist.com/article/2604200-discover-the-unnerving-new-power-of-the-mathematical-matrix-over-our-lives/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-16 | Falling by Chris Beckett: read this unsettlingly brilliant science-fiction story | https://www.newscientist.com/article/2604198-falling-by-chris-beckett-read-this-unsettlingly-brilliant-science-fiction-story/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-16 | Neanderthals removed the flesh of their dead – but probably not for food | https://www.newscientist.com/article/2604898-neanderthals-removed-the-flesh-of-their-dead-but-probably-not-for-food/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-16 | Tamiflu may worsen survival among people who are critically ill with flu | https://www.newscientist.com/article/2604930-tamiflu-may-worsen-survival-among-people-who-are-critically-ill-with-flu/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-17 | The US government released hundreds of documents on UFOs this year | https://www.newscientist.com/article/2595235-the-us-government-released-hundreds-of-documents-on-ufos-this-year/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | Phys.org | 2026-12-16 | Agricultural insurance policies dissuade U.S. farmers from adapting to climate change, study finds | https://phys.org/news/2026-12-agricultural-policies-dissuade-farmers-climate.html
 - news | Phys.org | 2026-12-16 | Higher social rank strengthens monkeys' antibody response to flu shots | https://phys.org/news/2026-12-higher-social-monkeys-antibody-response.html
 - news | Phys.org | 2026-12-16 | Virtual reality challenges previous findings about fear and conservative political views | https://phys.org/news/2026-12-virtual-reality-previous-political-views.html
@@ -88,6 +98,36 @@
 - news | Phys.org | 2026-12-16 | Like a stick stuck in the spokes of a wheel, a cell membrane can jam its own scaffolding to steer movement | https://phys.org/news/2026-12-stuck-spokes-wheel-cell-membrane.html
 - news | Phys.org | 2026-12-16 | Beliefs versus behavior: Study reveals how students justify AI use | https://phys.org/news/2026-12-beliefs-behavior-reveals-students-ai.html
 - news | Phys.org | 2026-12-16 | Near-perfect cerium oxide nanosheets assembled into ordered films conduct electricity far better | https://phys.org/news/2026-12-cerium-oxide-nanosheets-electricity.html
+- news | Phys.org | 2026-12-16 | Global experts publish roadmap to strengthen resilience against space weather | https://phys.org/news/2026-12-global-experts-publish-roadmap-resilience.html
+- news | Phys.org | 2026-12-16 | AI could increase global emissions by 11% by 2040, study finds | https://phys.org/news/2026-12-ai-global-emissions.html
+- news | Phys.org | 2026-12-16 | Dryland forests can keep growing even as heat and drought take a toll | https://phys.org/news/2026-12-dryland-forests-drought-toll.html
+- news | Phys.org | 2026-12-16 | Shakespeare's early financial troubles revealed in newly discovered court records | https://phys.org/news/2026-12-shakespeare-early-financial-revealed-newly.html
+- news | Phys.org | 2026-12-16 | How many gigantic sandworms exist in Dune? Seismology has an answer | https://phys.org/news/2026-12-gigantic-sandworms-dune-seismology.html
+- news | Phys.org | 2026-12-16 | New alien animal species becomes established in New Caledonia at a rate of over one per month | https://phys.org/news/2026-12-alien-animal-species-caledonia-month.html
+- news | Phys.org | 2026-12-16 | SuperSUN: A high-density source of ultracold neutrons for low-energy particle physics experiments | https://phys.org/news/2026-12-supersun-high-density-source-ultracold.html
+- news | Phys.org | 2026-12-16 | Semiconductor technology heads into space aboard new European weather satellite | https://phys.org/news/2026-12-semiconductor-technology-space-aboard-european.html
+- news | Phys.org | 2026-12-16 | Study reveals widespread microbial carbon limitation in northwest China's drylands | https://phys.org/news/2026-12-reveals-widespread-microbial-carbon-limitation.html
+- news | Phys.org | 2026-12-16 | Underground CO₂ storage models can miss mixing effects that skew predictions | https://phys.org/news/2026-12-underground-storage-effects-skew.html
+- news | Phys.org | 2026-12-16 | Newly identified gene variation boosts methionine and protein content in soybeans | https://phys.org/news/2026-12-newly-gene-variation-boosts-methionine.html
+- news | Phys.org | 2026-12-16 | Superconductivity in high-pressure hydrides confirmed near the ice point | https://phys.org/news/2026-12-superconductivity-high-pressure-hydrides-ice.html
+- news | Phys.org | 2026-12-17 | The hidden abuse educated women don't see until it's too late | https://phys.org/news/2026-12-hidden-abuse-women-dont-late.html
+- news | Phys.org | 2026-12-17 | Elusive bacterium caught stealing carbon and nitrogen from living algae before they die | https://phys.org/news/2026-12-elusive-bacterium-caught-carbon-nitrogen.html
+- news | Phys.org | 2026-12-17 | How a widely used gasoline refining catalyst actually works | https://phys.org/news/2026-12-widely-gasoline-refining-catalyst.html
+- news | Phys.org | 2026-12-17 | Company's 'weakest lens' can hold back its market value, study finds | https://phys.org/news/2026-12-company-weakest-lens.html
+- news | Phys.org | 2026-12-17 | Adding just one electron to copper ions creates a versatile catalyst that remains stable even in water | https://phys.org/news/2026-12-adding-electron-copper-ions-versatile.html
+- news | Phys.org | 2026-12-17 | Before you wish on a star, check out December's supermoon | https://phys.org/news/2026-12-star-december-supermoon.html
+- news | Phys.org | 2026-12-17 | Prison assaults and self-harm fall on wings run by specially trained and recruited officers | https://phys.org/news/2026-12-prison-assaults-fall-wings-specially.html
+- news | Phys.org | 2026-12-17 | Scientists reveal how Myo9b autoinhibition regulates RhoA activity and cell migration | https://phys.org/news/2026-12-scientists-reveal-myo9b-autoinhibition-rhoa.html
+- news | Phys.org | 2026-12-17 | How environmental concern has reshaped tourism research over three decades | https://phys.org/news/2026-12-environmental-reshaped-tourism-decades.html
+- news | Phys.org | 2026-12-17 | Graduate student survey shows how AI is becoming part of epidemiology training | https://phys.org/news/2026-12-student-survey-ai-epidemiology.html
+- news | Phys.org | 2026-12-17 | Green innovation setbacks can lead to export success, research finds | https://phys.org/news/2026-12-green-setbacks-export-success.html
+- news | Phys.org | 2026-12-17 | For guidance on fermenting vegetables, take YouTube advice with a grain of salt | https://phys.org/news/2026-12-guidance-fermenting-vegetables-youtube-advice.html
+- news | Phys.org | 2026-12-17 | Scientists reveal supramolecular basis for how light energy may spill between photosystems | https://phys.org/news/2026-12-scientists-reveal-supramolecular-basis-energy.html
+- news | Phys.org | 2026-12-17 | AI helps map 180 million acres of Western Canada to test farming practices | https://phys.org/news/2026-12-ai-million-acres-western-canada.html
+- news | Phys.org | 2026-12-17 | What's killing Pacific Northwest's tree of life? Discovery helps explain the decline of yellow cedar | https://phys.org/news/2026-12-pacific-northwest-tree-life-discovery.html
+- news | Phys.org | 2026-12-17 | The link between protein synthesis errors and hereditary diseases is stronger than previously thought | https://phys.org/news/2026-12-link-protein-synthesis-errors-hereditary.html
+- news | Phys.org | 2026-12-17 | Improving the consistency of lipid nanoparticles for RNA-based medicines | https://phys.org/news/2026-12-lipid-nanoparticles-rna-based-medicines.html
+- news | Phys.org | 2026-12-17 | As US wildfires become more destructive, research helps to protect and repair water systems | https://phys.org/news/2026-12-wildfires-destructive.html
 - news | Quanta Magazine | 2026-12-16 | These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They? | https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/
 - news | Science (news) | 2026-12-16 | Ancient Peruvians built big to withstand—and benefit from—El Niño | https://www.science.org/content/article/ancient-peruvians-built-big-withstand-and-benefit-el-niño
 - news | Science (news) | 2026-12-16 | Cryptographers sound alarm as AI firms limit access to frontier models | https://www.science.org/content/article/cryptographers-sound-alarm-ai-firms-limit-access-frontier-models

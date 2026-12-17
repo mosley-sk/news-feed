@@ -1,4 +1,4 @@
-# security — 2026-12-17 (Tokyo) — 35 items
+# security — 2026-12-17 (Tokyo) — 46 items
 # kind | source | published | title | link
 
 - news | BleepingComputer | 2026-12-16 | CISA: Ransomware gangs now exploiting VMware auth bypass flaw | https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/
@@ -13,15 +13,25 @@
 - news | BleepingComputer | 2026-12-16 | Hackers exploit critical FortiWeb flaw to create rogue admin accounts | https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/
 - news | BleepingComputer | 2026-12-16 | Resy dining reservation service taken offline after security incident | https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/
 - news | BleepingComputer | 2026-12-16 | Hostelworld data breach exposes guest bookings, contact details | https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/
+- news | BleepingComputer | 2026-12-16 | Luxury watchmaker OMEGA discloses data breach impacting customers | https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/
+- news | BleepingComputer | 2026-12-17 | US Justice Department confirms cyberattack amid AI hacking wave | https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/
 - official | CERT/CC | 2026-12-16 | VU#234332: Rowhammer-based fault-injection attacks can expose keys in CRYSTALS-Kyber and CRYSTALS-Dilithium | https://kb.cert.org/vuls/id/234332
 - blog | Cisco Talos | 2026-12-16 | Bridging PR and cyber research with Blake Thompson Heuer | https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/
 - news | Dark Reading | 2026-12-15 | IBM Resets PQC Timeline, Moves Trust Roots Up | https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots
 - news | Dark Reading | 2026-12-16 | Privacy Is Hard. NIST Updates Framework to Make It Easier | https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help
 - news | Dark Reading | 2026-12-16 | 'Operation Fake Badge' Targets Israelis for Remote System Takeover | https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover
 - news | Dark Reading | 2026-12-16 | RandReaper UEFI Wiper Targets Israeli Security Ecosystem | https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem
+- news | Dark Reading | 2026-12-16 | Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks | https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks
+- news | Dark Reading | 2026-12-17 | UAE, Saudi Institutions Targeted by Hackers for Hire | https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire
+- official | JPCERT/CC | 2026-12-17 | 注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起 (公開) | https://www.jpcert.or.jp/at/2026/at260040.html
+- official | Japan Vulnerability Notes | 2026-12-17 | CRYSTALS-KyberおよびCRYSTALS-DilithiumにおけるRowhammer攻撃を利用した秘密鍵漏えいの脆弱性 | https://jvn.jp/vu/JVNVU97767394/
+- official | Japan Vulnerability Notes | 2026-12-17 | GroupSessionにおける複数の脆弱性 | https://jvn.jp/jp/JVN10589590/
+- official | Japan Vulnerability Notes | 2026-12-17 | ヤマハ製無線LANアクセスポイントにおける複数の脆弱性 | https://jvn.jp/jp/JVN33903110/
+- official | Japan Vulnerability Notes | 2026-12-17 | 三菱電機製GX Works3における認証回避の脆弱性 | https://jvn.jp/vu/JVNVU91053774/
 - blog | Malwarebytes | 2026-12-16 | Chrome update fixes 236 security flaws, 22 of them critical | https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-236-security-flaws-22-of-them-critical
 - blog | Malwarebytes | 2026-12-16 | Unpatched iPhone flaw “Hotd0g” lets apps spy on other apps | https://www.malwarebytes.com/blog/bugs/2026/12/unpatched-iphone-flaw-hotd0g-lets-apps-spy-on-other-apps
 - institute | SANS Internet Storm Center | 2026-12-16 | Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th) | https://isc.sans.edu/diary/rss/33632
+- institute | SANS Internet Storm Center | 2026-12-17 | ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th) | https://isc.sans.edu/diary/rss/33634
 - news | SecurityWeek | 2026-12-16 | Critical VMware vCenter Flaw Exploited in AI-Assisted Attack | https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/
 - news | SecurityWeek | 2026-12-16 | CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day | https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/
 - news | SecurityWeek | 2026-12-16 | Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems | https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/
@@ -31,6 +41,7 @@
 - news | SecurityWeek | 2026-12-16 | $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion | https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/
 - news | SecurityWeek | 2026-12-16 | Oracle Patches 797 Vulnerabilities With December 2026 CSPU | https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/
 - news | SecurityWeek | 2026-12-16 | Recently Patched FortiWeb Vulnerability Comes Under Attack | https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/
+- news | SecurityWeek | 2026-12-17 | Irregular Bags $200 Million at $1.5 Billion Valuation | https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/
 - news | The Record | 2026-12-16 | City of Omaha and surrounding county government offices closed after cyberattack | https://therecord.media/omaha-and-county-offices-closed-cyberattack
 - news | The Record | 2026-12-16 | States sue AI giants to halt development of new models | https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models
 - news | The Record | 2026-12-16 | Australia grapples with dozens of cyberattacks as PM blames AI | https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai

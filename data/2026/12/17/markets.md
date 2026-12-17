@@ -1,4 +1,4 @@
-# markets — 2026-12-17 (Tokyo) — 86 items
+# markets — 2026-12-17 (Tokyo) — 100 items
 # kind | source | published | title | link
 
 - news | CNBC Economy | 2026-12-17 | Europe’s major central banks poised to follow the Fed with year-end rate hikes | https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html
@@ -47,6 +47,16 @@
 - news | CNBC Top News | 2026-12-16 | Thursday's big stock stories: What’s likely to move the market in the next trading session | https://www.cnbc.com/2026/12/16/thursdays-big-stock-stories-whats-likely-to-move-the-market.html
 - news | CNBC Top News | 2026-12-17 | Senate passes bill banning Chinese automakers in U.S. through at least 2042 | https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html
 - news | CNBC Top News | 2026-12-17 | Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready | https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html
+- news | CNBC Top News | 2026-12-17 | Microsoft and Amazon join Trump's voluntary AI safety pact | https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html
+- news | CNBC Top News | 2026-12-17 | U.S. and South Korean officials reject claims Washington wanted a piece of Samsung | https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html
+- news | CNBC Top News | 2026-12-17 | Beyond the hype: The race to bring robots into everyday life in Asia | https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html
+- news | CNBC Top News | 2026-12-17 | Singapore non-oil exports growth plunges in November, missing expectations by a wide margin | https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html
+- news | CNBC Top News | 2026-12-17 | Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria | https://www.cnbc.com/2026/12/17/israel-strike-un-syria-nepal.html
+- news | CNBC Top News | 2026-12-17 | Shaires CEO says AI could create a $100 trillion company within five years | https://www.cnbc.com/video/2026/12/17/shaires-ceo-vick-seth-ai-investing-2027-outlook.html
+- news | CNBC Top News | 2026-12-17 | Small businesses are betting against their own losses. Here’s how it could pay off | https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html
+- news | CNBC Top News | 2026-12-17 | Wall Street is growing wary of AI debt. Here’s what it will still finance | https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html
+- news | CNBC Top News | 2026-12-17 | Stock futures climb as S&P 500 fights to maintain 2026 gains: Live updates | https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html
+- news | CNBC Top News | 2026-12-17 | Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote | https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html
 - news | MarketWatch Top Stories | 2026-12-16 | ‘We want to avoid costly mistakes’: My son will receive a $300,000 settlement. How does he protect it from the IRS? | https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-16 | Nvidia’s stock edges higher, but the company’s challenges are mounting | https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-16 | Software stocks could stage a comeback next year — and these 6 were just named top picks | https://www.marketwatch.com/story/software-stocks-could-stage-a-comeback-next-year-and-these-6-were-just-named-top-picks-6aa632b5?mod=mw_rss_topstories
@@ -87,3 +97,7 @@
 - news | WSJ Markets | 2026-12-17 | Nikkei Rises 1.3%, Tracking Wall Street Gains | https://www.wsj.com/finance/stocks/nikkei-rises-1-3-tracking-wall-street-gains-859fdd92?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-17 | Yen Consolidates as BOJ’s Two-Day Meeting Kicks Off | https://www.wsj.com/finance/currencies/yen-consolidates-as-bojs-two-day-meeting-kicks-off-0a945f6c?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-17 | Oil Rises; Recent Selling Appears Overdone | https://www.wsj.com/finance/commodities-futures/oil-rises-recent-selling-appears-overdone-1f125846?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-17 | Gold Rises in Likely Technical Rebound | https://www.wsj.com/finance/commodities-futures/gold-rises-in-likely-technical-rebound-d041ae7a?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-17 | Asian Stocks Mixed as Investors Weigh Tech Deals, Fed Outlook | https://www.wsj.com/finance/stocks/asian-stocks-mostly-higher-as-investors-weigh-tech-deals-fed-outlook-c898f50c?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-17 | U.S. Treasury Yields Rise; Europe Focuses on German Funding Plans, BOE and ECB Meetings | https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-17 | Imperial Brands Rejects Latest $36 Billion Takeover Approach from Altria Consortium | https://www.wsj.com/finance/investing/imperial-brands-rejects-latest-36-billion-takeover-approach-from-altria-consortium-bbfa18e7?mod=rss_markets_main

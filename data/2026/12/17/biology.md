@@ -1,4 +1,4 @@
-# biology — 2026-12-17 (Tokyo) — 48 items
+# biology — 2026-12-17 (Tokyo) — 62 items
 # kind | source | published | title | link
 
 - preprint | bioRxiv bioengineering | 2026-12-15 | Engineering Modular Photosynthetic Whole-Cell Cascades to Produce High-Value Phenolic Derivatives | https://www.biorxiv.org/content/10.64898/2026.12.14.773850v1?rss=1
@@ -15,6 +15,12 @@
 - preprint | bioRxiv bioengineering | 2026-12-16 | ICECAP: A capture-based CRISPR diagnostic platform that decouples target recognition from nuclease activity | https://www.biorxiv.org/content/10.64898/2026.12.14.773928v1?rss=1
 - preprint | bioRxiv bioengineering | 2026-12-16 | Automated Optimisation of Bioprocesses Using Machine Learning and Sequential Steady States in Perfusion Culture | https://www.biorxiv.org/content/10.64898/2026.12.14.773998v1?rss=1
 - preprint | bioRxiv bioengineering | 2026-12-16 | De novo design of high-affinity miniproteins that inhibit α-synuclein fibril formation | https://www.biorxiv.org/content/10.64898/2026.12.14.773951v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-16 | Comparing fixed and resampled audio masks for audiovisual emotion recognition when gap timing varies by emotion class | https://www.biorxiv.org/content/10.64898/2026.12.10.773045v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-16 | A Grasshopper-Optimized BiLSTM Network for EEG-Based Detection of Obsessive-Compulsive Disorder | https://www.biorxiv.org/content/10.64898/2026.12.10.773158v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-16 | Application of Chloromethyl-Modified Lipophilic Dyes for Lipid Nanoparticle Tracking | https://www.biorxiv.org/content/10.64898/2026.12.10.772391v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-16 | Comparative CFD analysis of pulmonary hemodynamics in a sheep model of Fontan Circulation | https://www.biorxiv.org/content/10.64898/2026.12.15.774298v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-16 | Confined coacervation redistributes mechanical dissipation across timescales in elastin-like recombinamer hydrogels | https://www.biorxiv.org/content/10.64898/2026.12.15.774219v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-16 | A split enzyme reporter for fast-acting, sensitive biosensors | https://www.biorxiv.org/content/10.64898/2026.12.15.774319v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-16 | Distinct contributions of weighted averaging and ICA denoising to timeseries stability and task sensitivity in multi-echo fMRI | https://www.biorxiv.org/content/10.64898/2026.12.15.774246v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-16 | Functionalized graphene affinity grids enable capture of molecules at picomolar concentrations and reduce beam-induced motion | https://www.biorxiv.org/content/10.64898/2026.12.15.774301v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-16 | White noise intensity and sex interact to shape conditioned freezing and flight in mice | https://www.biorxiv.org/content/10.64898/2026.12.15.774290v1?rss=1
@@ -45,6 +51,14 @@
 - preprint | bioRxiv neuroscience | 2026-12-16 | Evaluating the Influence of Attention on Neural State Boundaries during Narratives | https://www.biorxiv.org/content/10.64898/2026.12.14.773852v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-16 | Developmental loss of Schwann cell ErbB receptor signaling causes auditory nerve hypomyelination, heminodal disorganization, and hidden hearing loss | https://www.biorxiv.org/content/10.64898/2026.12.14.773949v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-16 | HCN channels contribute to activity-dependent plasticity of electrical synapses between primary afferents | https://www.biorxiv.org/content/10.64898/2026.12.14.774009v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-16 | Calibrating a brain foundation model to individual viewers | https://www.biorxiv.org/content/10.64898/2026.12.10.772790v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-16 | Finite-record bias in topological summaries of functional connectivity: a tie law, spurious longitudinal change, and group-level corrections | https://www.biorxiv.org/content/10.64898/2026.12.10.772661v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-16 | Oscillome: A Unified Python Suite for Epoch-Isolated Quantification of Neuronal and Astrocytic Calcium Dynamics During Pharmacological Challenges | https://www.biorxiv.org/content/10.64898/2026.12.10.773034v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-16 | The Role of Dopamine in Evoked Pain Dynamics | https://www.biorxiv.org/content/10.64898/2026.12.15.773351v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-16 | Reward-referenced navigational encoding in the mouse subiculum supports adaptive behavior | https://www.biorxiv.org/content/10.64898/2026.12.15.774330v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-16 | Alcohol shifts neural oscillations and spatial representations into rigid states | https://www.biorxiv.org/content/10.64898/2026.12.15.774205v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-16 | Three-Hinge Gyri in the Human Cerebral Cortex: Test-Retest Reliability, Individual Specificity, and Population-Level Reproducibility | https://www.biorxiv.org/content/10.64898/2026.12.15.774294v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-16 | Expanding a Series of GBA1 Isogenic iPSC Lines via Adenine Base Editing | https://www.biorxiv.org/content/10.64898/2026.12.15.774213v1?rss=1
 - journal | eLife | 2026-12-16 | Development of a genetically encoded fluorescent indicator for monitoring GPR52 activation | https://elifesciences.org/articles/111113
 - journal | eLife | 2026-12-16 | The structure of Egalitarian in complex with the K10 TLS reveals a modular binding surface required for function | https://elifesciences.org/articles/110988
 - journal | eLife | 2026-12-16 | A battery of image classification challenges reveals shared and distinct object categorization behavior across monkeys, humans, and deep networks | https://elifesciences.org/articles/111725

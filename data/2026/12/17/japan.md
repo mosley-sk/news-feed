@@ -1,4 +1,4 @@
-# japan — 2026-12-17 (Tokyo) — 59 items
+# japan — 2026-12-17 (Tokyo) — 97 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-12-16 | Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures) | http://www.boj.or.jp/en/statistics/sj/sj.htm
@@ -30,6 +30,8 @@
 - news | Japan Today | 2026-12-16 | FIFA shuts down plan for 64-team 2030 World Cup with entry quotas agreed for 48 | https://japantoday.com/category/sports/fifa-shuts-down-plan-for-64-team-2030-world-cup-with-entry-quotas-agreed-for-48
 - news | Japan Today | 2026-12-16 | Who baseball fans would blame if the MLB lockout cancels games in 2027, according to a new poll | https://japantoday.com/category/sports/most-baseball-fans-think-salary-caps-are-important-for-a-level-playing-field-new-ipsos-poll-finds
 - news | Japan Today | 2026-12-16 | Liverpool youngsters thrill as Nyoni solo goal caps win over Bournemouth in English League Cup | https://japantoday.com/category/sports/liverpool-youngsters-thrill-as-nyoni-solo-goal-caps-win-over-bournemouth-in-english-league-cup
+- news | Japan Today | 2026-12-17 | $200 mil of Nvidia chips found in stolen U.S. truck trailers | https://japantoday.com/category/world/200-mn-of-nvidia-chips-found-in-stolen-us-truck-trailers
+- news | Japan Today | 2026-12-17 | New Zealand mayor apologizes for threat to kill journalist | https://japantoday.com/category/world/%27not-my-finest-moment%27-new-zealand-mayor-sorry-for-threat-to-kill-journalist
 - news | Nikkei Asia |  | Japan's JX Advanced Metals wants to escape copper price trap with chip investment | https://asia.nikkei.com/business/companies/japan-s-jx-advanced-metals-wants-to-escape-copper-price-trap-with-chip-investment
 - news | Nikkei Asia |  | Suzuki nears Ford in global sales, straining India supply chain | https://asia.nikkei.com/business/automobiles/suzuki-nears-ford-in-global-sales-straining-india-supply-chain
 - news | Nikkei Asia |  | Conventional DRAM price tops advanced memory chips on AI boom | https://asia.nikkei.com/business/tech/semiconductors/conventional-dram-price-tops-advanced-memory-chips-on-ai-boom
@@ -50,6 +52,16 @@
 - news | Nikkei Asia |  | Analysis: Xi Jinping revives 'common prosperity' slogan feared by markets | https://asia.nikkei.com/editor-s-picks/china-up-close/analysis-xi-jinping-revives-common-prosperity-slogan-feared-by-markets
 - news | Nikkei Asia |  | Philippine Senate set to hand Sara Duterte impeachment verdict | https://asia.nikkei.com/politics/philippine-senate-set-to-hand-sara-duterte-impeachment-verdict
 - news | Nikkei Asia |  | Marubeni bets on seaweed to cut 90% of methane from cow burps | https://asia.nikkei.com/business/agriculture/marubeni-bets-on-seaweed-to-cut-90-of-methane-from-cow-burps
+- news | Nikkei Asia |  | Mitsubishi Heavy open to building nuclear subs, if Japan asks | https://asia.nikkei.com/business/aerospace-defense-industries/mitsubishi-heavy-open-to-building-nuclear-subs-if-japan-asks
+- news | Nikkei Asia |  | Columbia-Nikkei journalism scholarship awarded to Thisanka Siripala | https://asia.nikkei.com/announcements/columbia-nikkei-journalism-scholarship-awarded-to-thisanka-siripala
+- news | Nikkei Asia |  | Philippines hikes interest rates even as economy keeps slowing | https://asia.nikkei.com/economy/philippines-hikes-interest-rates-even-as-economy-keeps-slowing
+- news | Nikkei Asia |  | Energy giants greenlight $14bn Papua New Guinea LNG project | https://asia.nikkei.com/business/energy/energy-giants-greenlight-14bn-papua-new-guinea-lng-project
+- news | Nikkei Asia |  | Why BYD chose a hybrid pickup for its 1st Malaysia-assembled vehicle | https://asia.nikkei.com/business/automobiles/why-byd-chose-a-hybrid-pickup-for-its-1st-malaysia-assembled-vehicle
+- news | Nikkei Asia |  | Philippine Senate begins voting on Sara Duterte impeachment | https://asia.nikkei.com/politics/philippine-senate-begins-voting-on-sara-duterte-impeachment
+- news | Nikkei Asia |  | Huawei IP chief expects rapid growth in its AI data center patents | https://asia.nikkei.com/editor-s-picks/interview/huawei-ip-chief-expects-rapid-growth-in-its-ai-data-center-patents
+- news | Nikkei Asia |  | China's CXMT to buy 3% stake in telecom supplier ZTE | https://asia.nikkei.com/business/china-tech/china-s-cxmt-to-buy-3-stake-in-telecom-supplier-zte
+- news | Nikkei Asia |  | Vietnam moves up chip value chain with advanced packaging lab | https://asia.nikkei.com/business/tech/semiconductors/vietnam-moves-up-chip-value-chain-with-advanced-packaging-lab
+- news | Nikkei Asia |  | Memory crunch erodes grip of Chinese smartphone brands in India | https://asia.nikkei.com/business/electronics/memory-crunch-erodes-grip-of-chinese-smartphone-brands-in-india
 - news | The Japan Times | 2026-12-16 | Takaichi’s 90-second chat with Xi marks small step forward amid strained ties | https://www.japantimes.co.jp/news/2026/12/16/japan/politics/china-japan-xi-takaichi-talks/
 - news | The Japan Times | 2026-12-16 | Families of Osaka arson victims call for government to cover unpaid compensation | https://www.japantimes.co.jp/news/2026/12/16/japan/crime-legal/osaka-arson-victims-compensation/
 - news | The Japan Times | 2026-12-16 | Visitors from Asia prop up Japan’s tourist arrivals by 3% in November | https://www.japantimes.co.jp/news/2026/12/16/japan/foreign-visitors-november/
@@ -58,5 +70,31 @@
 - news | The Japan Times | 2026-12-16 | South Korea’s Lee meets with Takaichi at G20 summit in Miami | https://www.japantimes.co.jp/news/2026/12/16/japan/lee-takaichi-g20-summit-miami/
 - news | The Japan Times | 2026-12-17 | Anime had a monster year. Literally. | https://www.japantimes.co.jp/culture/2026/12/17/film/best-anime-films-series-2026/
 - news | The Japan Times | 2026-12-17 | China says Trump vowed to ‘cooperate’ on chips at dinner with Xi | https://www.japantimes.co.jp/news/2026/12/17/world/politics/china-trump-chips-xi-dinner/
+- news | The Japan Times | 2026-12-17 | Japan and Taiwan agree to strengthen their supply chain cooperation | https://www.japantimes.co.jp/business/2026/12/17/economy/japan-taiwan-supply-chain-cooperation/
 - news | The Japan Times | 2026-12-17 | Canada spy chief says threats rising from Russia, Iran and China, without naming India | https://www.japantimes.co.jp/news/2026/12/17/world/politics/canada-spy-russia-iran-china-india/
 - news | The Japan Times | 2026-12-17 | Japan’s internet went global in 2026. Things got weird. | https://www.japantimes.co.jp/life/2026/12/17/digital/internet-memes-2026-viral/
+- news | The Japan Times | 2026-12-17 | Lutnick hearing to amplify calls for tougher U.S. chip curbs | https://www.japantimes.co.jp/news/2026/12/17/world/politics/lutnick-lfg-hearing-us-chip-curbs/
+- news | The Japan Times | 2026-12-17 | Altria and Japan Tobacco sweeten Imperial bid to £28.5 billion | https://www.japantimes.co.jp/business/2026/12/17/companies/imperial-brands-new-acquisition-offer/
+- news | The Japan Times | 2026-12-17 | High school pitcher Shoki Oda expected to remain in Japan with Yomiuri | https://www.japantimes.co.jp/sports/2026/12/17/baseball/japanese-baseball/shoki-oda-yomiuri-giants/
+- news | The Japan Times | 2026-12-17 | Next step for Ukraine’s EU membership gets green light from all bloc leaders | https://www.japantimes.co.jp/news/2026/12/17/world/politics/eu-membership-negotiations-ukraine/
+- news | The Japan Times | 2026-12-17 | What Trump’s G20 says about the future of the Pacific | https://www.japantimes.co.jp/commentary/2026/12/17/world/trumps-g20-asia-pacific/
+- news | The Japan Times | 2026-12-17 | Global funds favor Japan stocks as 2027 playbooks move beyond AI | https://www.japantimes.co.jp/business/2026/12/17/economy/global-funds-favor-japan-stocks/
+- news | The Japan Times | 2026-12-17 | EU parliament seeks further Myanmar sanctions after genocide verdict | https://www.japantimes.co.jp/news/2026/12/17/asia-pacific/crime-legal/eu-myanmar-sanctions-genocide/
+- news | The Japan Times | 2026-12-17 | Norway’s parliament formally ousts head of Nobel Peace Prize body | https://www.japantimes.co.jp/news/2026/12/17/world/politics/norway-parliament-nobel-prize-head/
+- news | The Japan Times | 2026-12-17 | Can the RBA save Australia’s economic miracle? | https://www.japantimes.co.jp/commentary/2026/12/17/rba-australias-economic-miracle/
+- news | The Japan Times | 2026-12-17 | Shareholders urge Chubu Electric to sue former execs over nuclear plant scandal | https://www.japantimes.co.jp/business/2026/12/17/companies/chubu-electric-shareholders-demand/
+- news | The Japan Times | 2026-12-17 | Buccaneers excuse Bucky Irving from practice amid questions about future | https://www.japantimes.co.jp/sports/2026/12/17/more-sports/bucky-irving-social-media-posts/
+- news | The Japan Times | 2026-12-17 | NBA moving toward adding expansion teams in Las Vegas and Seattle | https://www.japantimes.co.jp/sports/2026/12/17/basketball/nba/nba-expansion-seattle-vegas/
+- news | The Japan Times | 2026-12-17 | Tokyo could see first snowfall of the season this weekend | https://www.japantimes.co.jp/news/2026/12/17/japan/potential-tokyo-snowfall/
+- news | The Japan Times | 2026-12-17 | Takaichi says government aims to start commercial use of rare-earth mud in 2031 | https://www.japantimes.co.jp/news/2026/12/17/japan/takaichi-rare-earth-commercial-use/
+- news | The Japan Times | 2026-12-17 | Google to pay $1 billion and let U.S. schools limit AI in searches | https://www.japantimes.co.jp/business/2026/12/17/tech/google-1-billion-schools-ai-search/
+- news | The Japan Times | 2026-12-17 | FIFA to revamp Peace Prize after criticism of award going to Donald Trump | https://www.japantimes.co.jp/sports/2026/12/17/soccer/fifa-peace-prize-rework/
+- news | The Japan Times | 2026-12-17 | Hundreds freed in second part of major Russia-Ukraine POW swap | https://www.japantimes.co.jp/news/2026/12/17/world/politics/russia-ukraine-pow-swap-2/
+- news | The Japan Times | 2026-12-17 | Liverpool’s young stars step up to carry club into League Cup semifinals | https://www.japantimes.co.jp/sports/2026/12/17/soccer/liverpool-league-cup-semifinals/
+- news | The Japan Times | 2026-12-17 | Japan’s Mars-bound probe captures first snaps of red planet | https://www.japantimes.co.jp/news/2026/12/17/japan/science-health/jaxa-mars-photos/
+- news | The Japan Times | 2026-12-17 | Ruling coalition approves changes to Japan’s three key security documents | https://www.japantimes.co.jp/news/2026/12/17/japan/politics/security-documents-preview/
+- news | The Japan Times | 2026-12-17 | ‘The world is still catching up’ to Japanese stationery | https://www.japantimes.co.jp/life/2026/12/17/style-design/stationery-japan-notebooks-convention/
+- news | The Japan Times | 2026-12-17 | Police panel proposes using GPS tags to track high-risk stalkers | https://www.japantimes.co.jp/news/2026/12/17/japan/crime-legal/japan-police-stalkers-gps-tracking/
+- news | The Japan Times | 2026-12-17 | Global confectionery and soda giants oppose India’s near-school food curbs | https://www.japantimes.co.jp/business/2026/12/17/companies/confectionery-cola-india-school-food/
+- news | The Japan Times | 2026-12-17 | Philippine Senate convenes for ruling in Sara Duterte impeachment trial | https://www.japantimes.co.jp/news/2026/12/17/asia-pacific/politics/philippine-senate-vp-duterte-impeachment/
+- news | The Japan Times | 2026-12-17 | Victims mourned five years after Osaka clinic arson attack | https://www.japantimes.co.jp/news/2026/12/17/japan/osaka-clinic-arson-five-year-anniversary/

@@ -1,4 +1,4 @@
-# computing — 2026-12-17 (Tokyo) — 51 items
+# computing — 2026-12-17 (Tokyo) — 87 items
 # kind | source | published | title | link
 
 - news | INTERNET Watch | 2026-12-16 | 「PostPet」来年1月に30周年、ティザーサイトでカウントダウン開始 | https://internet.watch.impress.co.jp/docs/news/2165401.html
@@ -6,6 +6,14 @@
 - news | INTERNET Watch | 2026-12-16 | 手書きメモをスキャンして、文字を検索・コピーできるPDFに！ PFUの小型スキャナー「ScanSnap iX110」活用【自宅Wi-Fiの“わからない”をスッキリ！】 | https://internet.watch.impress.co.jp/docs/column/homewifi/2164591.html
 - news | INTERNET Watch | 2026-12-16 | AIでサイバー攻撃の参入障壁が低下、攻撃規模も拡大へ ～ESETの2027年脅威予測 | https://internet.watch.impress.co.jp/docs/news/2165299.html
 - news | INTERNET Watch | 2026-12-16 | アイオーデータ、セキュリティストレージを一元管理できる「I-O Security Manager」を2027年1月に提供 対応製品第1弾として映像制作者向けポータブルSSDを発売 | https://internet.watch.impress.co.jp/docs/news/2165434.html
+- news | INTERNET Watch | 2026-12-16 | フルノシステムズ、「UNIFASクラウド」に統合管理ポータルを新設、再ログイン不要で複数拠点のネットワークを一元管理 | https://internet.watch.impress.co.jp/docs/news/2165290.html
+- news | INTERNET Watch | 2026-12-16 | ノートPCとモバイルモニターを上下2画面できるスタンド「200-STN109」、サンワサプライが発売 | https://internet.watch.impress.co.jp/docs/news/2165373.html
+- news | INTERNET Watch | 2026-12-16 | アイオーデータ、最大100W出力できるGOPPAのUSB PD対応ACアダプターを発売 | https://internet.watch.impress.co.jp/docs/news/2165404.html
+- news | INTERNET Watch | 2026-12-16 | エレコム、ワンタッチで使えるノック式USBメモリ「MF-CGU3」「MF-CGU3/E」シリーズを発売 USB Type-Cコネクタでスマートフォンにも使用できる | https://internet.watch.impress.co.jp/docs/news/2165422.html
+- news | INTERNET Watch | 2026-12-17 | 有線タイプから完全ワイヤレスまで、JBLのイヤホンがAmazonでセール中 LDACによるハイレゾワイヤレス再生に対応した「Live Beam 4」が2万4816円 | https://internet.watch.impress.co.jp/docs/shopping/2165495.html
+- news | INTERNET Watch | 2026-12-17 | Bluesky、投稿5分以内のテキストの編集に新たに対応。Xと違って無料で利用可能【やじうまWatch】 | https://internet.watch.impress.co.jp/docs/yajiuma/2165542.html
+- news | INTERNET Watch | 2026-12-17 | InstagramとFacebookは1日合計2時間まで！ 子どもへの新しい利用制限を米国で導入へ【やじうまWatch】 | https://internet.watch.impress.co.jp/docs/yajiuma/2165544.html
+- news | INTERNET Watch | 2026-12-17 | 個人情報保護委員会、不正アクセスの件を受けパーク24とタイムズモビリティに行政指導 | https://internet.watch.impress.co.jp/docs/news/2165577.html
 - news | MacRumors | 2026-12-16 | AirPods Max 3: Everything to Expect | https://www.macrumors.com/2026/12/16/airpods-max-3-everything-to-expect/
 - news | MacRumors | 2026-12-16 | Apple Fixes Over 200 Security Vulnerabilities on Older Macs | https://www.macrumors.com/2026/12/16/apple-fixes-security-vulnerabilities-on-older-macs/
 - news | MacRumors | 2026-12-16 | YouTube Brings Back Classic iPhone App Icon After 14 Years | https://www.macrumors.com/2026/12/16/classic-youtube-app-icon-returns/
@@ -17,10 +25,29 @@
 - news | MacRumors | 2026-12-16 | Apple Store Employees Say Vision Pro 'Feels Like a Dead Product' | https://www.macrumors.com/2026/12/16/vision-pro-in-store-sales-dead/
 - news | MacRumors | 2026-12-16 | iPhone Duo vs. iPhone 18 Pro and iPad mini: Which Setup Wins? | https://www.macrumors.com/2026/12/16/iphone-duo-vs-iphone-18-pro-ipad-mini/
 - news | MacRumors | 2026-12-16 | Apple Releases New Firmware for Beats Solo Buds | https://www.macrumors.com/2026/12/16/beats-solo-buds-firmware-3b326/
+- news | MacRumors | 2026-12-16 | Four States Sue OpenAI, Anthropic and More Over 'Catastrophic' AI Risks | https://www.macrumors.com/2026/12/16/ai-risk-lawsuit-states/
+- news | MacRumors | 2026-12-16 | Photoshop and Lightroom Now Let You Disable Generative AI | https://www.macrumors.com/2026/12/16/adobe-disable-generative-ai/
 - news | PC Watch | 2026-12-16 | 出力トークンは0円！判定特化AI「Gemini Decision 2」登場 | https://pc.watch.impress.co.jp/docs/news/2165421.html
 - news | PC Watch | 2026-12-16 | 1bit量子化版DeepSeek-V4.1-Flash-1214は64GBメモリで動作 | https://pc.watch.impress.co.jp/docs/news/2165435.html
 - news | PC Watch | 2026-12-16 | 初めてのゲーミングノートはこれがいい。DLSS対応なら重量級ゲームも100fps超え ～FPSガチ勢が検証する「ASUS TUF Gaming 16 FX610JH」のリアルな実力[Sponsored] | https://pc.watch.impress.co.jp/docs/topic/special/2163978.html
+- news | PC Watch | 2026-12-17 | 【本日みつけたお買い得品】GMKtecのCore Ultra 5 226V搭載ミニPCが約3万2千円オフ | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165488.html
+- news | PC Watch | 2026-12-17 | 【本日みつけたお買い得品】Core Ultra搭載のデル製スリムデスクトップが3万8千円オフ | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165494.html
+- news | PC Watch | 2026-12-17 | 【本日みつけたお買い得品】10GbE+5GbEを備える5ベイNASキットが約1万3千円引き | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165499.html
+- news | PC Watch | 2026-12-17 | Claude Code、音声会話が可能に。APIキーなどを隠す「配信モード」も | https://pc.watch.impress.co.jp/docs/news/2165515.html
+- news | PC Watch | 2026-12-17 | 【本日みつけたお買い得品】サントリーの強炭酸水×24本が308円引き。ウィルキンソンもセール中！ | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165519.html
+- news | PC Watch | 2026-12-17 | 【本日みつけたお買い得品】Thunderbolt 5ケーブルが15%オフに！240W/80Gbps対応 | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165504.html
+- news | PC Watch | 2026-12-17 | PHP、深刻度「緊急」含む脆弱性修正を今夜23時に公開へ | https://pc.watch.impress.co.jp/docs/news/2165561.html
+- news | PC Watch | 2026-12-17 | Meta、最大30秒の動画を生成できる「Muse Video 2」。画像生成モデルも | https://pc.watch.impress.co.jp/docs/news/2165589.html
+- news | PC Watch | 2026-12-17 | Googleの防御AI「Gemini Titanium」。ゼロデイ100件超を発見 | https://pc.watch.impress.co.jp/docs/news/2165597.html
+- news | PC Watch | 2026-12-17 | 外付けSSDを最大60.1%値下げ、バッファローが価格改定 | https://pc.watch.impress.co.jp/docs/news/2165608.html
+- news | PC Watch | 2026-12-17 | DeNA、日本語TTS「Irodori-TTS」の蒸留モデルを公開。最大7.4倍高速化 | https://pc.watch.impress.co.jp/docs/news/2165629.html
+- news | PC Watch | 2026-12-17 | Windows 11、リカバリ時のデータ消去機能を強化。廃棄時などの安全性向上 | https://pc.watch.impress.co.jp/docs/news/2165652.html
+- news | PC Watch | 2026-12-17 | 「dotmail」がChatGPT Plusでも利用可能に。代理送信機能も追加 | https://pc.watch.impress.co.jp/docs/news/2165663.html
+- news | PC Watch | 2026-12-17 | Core Ultra 5/7搭載の14/15.6型ビジネスノート、日本エイサーから | https://pc.watch.impress.co.jp/docs/news/2165693.html
+- news | PC Watch | 2026-12-17 | ガチくんに! 第444回切り抜き「PunkがCR加入/声優×プロのタッグマッチほか」 | https://pc.watch.impress.co.jp/docs/news/2165691.html
+- news | PC Watch | 2026-12-17 | Nextorage、最大140W給電/4画面出力のThunderbolt 5ドック | https://pc.watch.impress.co.jp/docs/news/2165696.html
 - blog | The Eclectic Light Company | 2026-12-16 | Painting a good story: Félix Vallotton’s problem pictures | https://eclecticlight.co/2026/12/16/painting-a-good-story-felix-vallottons-problem-pictures/
+- blog | The Eclectic Light Company | 2026-12-17 | T2M2 can now search its log extracts | https://eclecticlight.co/2026/12/17/t2m2-can-now-search-its-log-extracts/
 - news | Tom's Hardware | 2026-12-16 | Cloud backup firm Backblaze forced into buying hefty 20TB+ HDDs by AI-fuelled hardware shortages | https://www.tomshardware.com/pc-components/storage/cloud-backup-firm-backblaze-forced-into-buying-hefty-20tb-hdds-by-ai-fuelled-hardware-shortages-96-percent-of-its-17-320-were-20tb-or-larger-in-q3
 - news | Tom's Hardware | 2026-12-16 | Save $251 on this beginner-friendly Elegoo resin 3D printer, down to $399 | https://www.tomshardware.com/3d-printing/save-usd251-on-this-beginner-friendly-elegoo-resin-3d-printer-down-to-usd399-39-percent-discount-on-a-fast-printing-saturn-4-ultra-16k-machine-with-a-heated-vat-and-tilt-release-tech
 - news | Tom's Hardware | 2026-12-16 | Micron 5X00 SSDs throttle to 1 MB/s after 65,535 hours due to a 16-bit counter bug | https://www.tomshardware.com/pc-components/ssds/micron-5x00-ssds-throttle-to-1-mb-s-after-65-535-hours-due-to-a-16-bit-counter-bug-continuous-debug-logging-clogs-controller-resources
@@ -52,3 +79,12 @@
 - news | 窓の杜 | 2026-12-16 | 無料の歌声合成アプリ「VoiSona」にAndroid版が登場／2種類のボイスライブラリが付属、DAWなしで歌声作成が可能 | https://forest.watch.impress.co.jp/docs/news/2165385.html
 - news | 窓の杜 | 2026-12-16 | ローカル処理で無料の議事録作成ツール「Teams会議ローカル議事録ツール」v1.3.3 ほか【ダイジェストニュース】 | https://forest.watch.impress.co.jp/docs/digest/2165456.html
 - news | 窓の杜 | 2026-12-16 | Windows版「Chrome」の動画エンコードが「Direct3D 12」ベースに、対応形式も拡充／「Chrome 158」以降の対応環境で「WebCodecs」「WebRTC」「MediaRecorder」に自動適用 | https://forest.watch.impress.co.jp/docs/news/2165128.html
+- news | 窓の杜 | 2026-12-16 | Oracle、今年最後の「CSPU」で305件のセキュリティパッチ ～「10.0」満点の脆弱性も／「Oracle Communications」が110件で最多、「Oracle VM VirtualBox」も15件 | https://forest.watch.impress.co.jp/docs/news/2165271.html
+- news | 窓の杜 | 2026-12-17 | Meta、音声付き動画を作る「Muse Video 2」発表、秘書AI「Muse」にも組み込み／長さは最大30秒、複数シーンを一括生成、つなげて長い動画にも。「Muse Image 2」も同時発表 | https://forest.watch.impress.co.jp/docs/news/2165483.html
+- news | 窓の杜 | 2026-12-17 | 「PHP」に今月も“致命的”な脆弱性、日本時間17日夜にセキュリティリリースへ／サポート中の全バージョンが対象。「PHP 8.2」は年末でサポート終了 | https://forest.watch.impress.co.jp/docs/news/2165505.html
+- news | 窓の杜 | 2026-12-17 | 「推し活マウス」がセール中！手のひらに”推し”がすっぽり♡ 、3490円【本日みつけたお買い得情報】 | https://forest.watch.impress.co.jp/docs/serial/goodbuy/2165535.html
+- news | 窓の杜 | 2026-12-17 | 【本日限定】『チー付与』『進撃の巨人』『三国志』など50％還元！Amazon「マンガ年末7DAYS祭」／【宇宙兄弟』『釣りキチ三平』『GAMBLE FISH』『つげ義春大全』も！6,000冊以上が実質半額【Book Watch/セール情報】 | https://forest.watch.impress.co.jp/docs/bookwatch/sale/2165536.html
+- news | 窓の杜 | 2026-12-17 | クラシック版「Outlook」のサポートが“少なくとも2035年”に、6年間延長／旧版を開いたまま新版を起動できるボタンも2027年1月に導入 | https://forest.watch.impress.co.jp/docs/news/2165500.html
+- news | 窓の杜 | 2026-12-17 | Google、見て・聞いて・話すを同時にこなす「Gemini Live Duplex 1」を発表／音声エージェント向けの「Gemini Live 1」も | https://forest.watch.impress.co.jp/docs/news/2165485.html
+- news | 窓の杜 | 2026-12-17 | 「EmEditor」v26.5.0が公開、Mac版も正式に ～Windows版とライセンス・設定を共有可能／MCPサーバーを内蔵、「Claude Code」などのAIアプリから操作。アイコン刷新や高速化も | https://forest.watch.impress.co.jp/docs/news/2165540.html
+- news | 窓の杜 | 2026-12-17 | Mozilla、「GPT-6 Cyber」で「Firefox」のバグ146件を発見 ～約3週間で、うち17件は深刻度「高」／2026年のバグ発見・修正数は前年の約8倍に達する | https://forest.watch.impress.co.jp/docs/news/2165592.html

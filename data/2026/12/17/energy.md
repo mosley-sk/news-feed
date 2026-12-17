@@ -1,4 +1,4 @@
-# energy — 2026-12-17 (Tokyo) — 13 items
+# energy — 2026-12-17 (Tokyo) — 16 items
 # kind | source | published | title | link
 
 - news | Canary Media | 2026-12-16 | Can small modular reactors overcome setbacks and revive nuclear power? | https://www.canarymedia.com/articles/nuclear/small-modular-reactors-nuclear-ge-vernova-hitachi-darlington-ontario
@@ -14,3 +14,6 @@
 - news | Electrek | 2026-12-16 | Kia’s new EV9 Eclipse adds stealthy styling and premium upgrades | https://electrek.co/2026/12/16/kias-new-ev9-eclipse-adds-stealthy-styling-premium-upgrades/
 - news | Electrek | 2026-12-16 | GM and Hyundai end EV partnership before it bears fruit | https://electrek.co/2026/12/16/gm-and-hyundai-end-ev-partnership-before-it-bears-fruit/
 - news | Electrek | 2026-12-16 | BYD’s new Qin Plus EV is bigger, offers more range, and still starts at $15,000 | https://electrek.co/2026/12/16/byds-new-qin-plus-ev-bigger-offers-more-range-still-starts-at-15000/
+- news | Electrek | 2026-12-16 | Octopus Energy snaps up two solar farms in its $2B US clean energy push | https://electrek.co/2026/12/16/octopus-energy-snaps-up-two-solar-farms-in-its-2b-us-clean-energy-push/
+- news | Electrek | 2026-12-16 | Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service | https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/
+- news | Electrek | 2026-12-16 | The verdict is in: Rosenbauer RT electric fire truck SLASHES departmet response times | https://electrek.co/2026/12/16/the-verdict-is-in-rosenbauer-rt-electric-fire-truck-slashes-departmet-response-times/

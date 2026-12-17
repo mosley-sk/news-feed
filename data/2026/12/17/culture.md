@@ -1,4 +1,4 @@
-# culture — 2026-12-17 (Tokyo) — 58 items
+# culture — 2026-12-17 (Tokyo) — 81 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-16 | The Beats Fit Pro have dropped to a record-low price at Amazon — save over $80 with last-minute deal | https://mashable.com/tech/dec-16-beats-fit-pro-last-minute-deal
@@ -39,6 +39,14 @@
 - news | Mashable | 2026-12-16 | Apple may stop selling the Vision Pro for good, report says. | https://mashable.com/tech/apple-could-discontinue-vision-pro-headset
 - news | Mashable | 2026-12-16 | 60+ holiday gifts for Dad he wont have to pretend to like | https://mashable.com/gifts/best-gifts-for-dad
 - news | Mashable | 2026-12-16 | Best gift ideas for the woman in your life that are more than just another bathrobe | https://mashable.com/gifts/best-gifts-for-her
+- news | Mashable | 2026-12-16 | What is FOBO? AI job anxiety is hitting hard. | https://mashable.com/life/what-is-fobo-ai-job-anxiety
+- news | Mashable | 2026-12-16 | Two private ISS missions still need a ride to space | https://mashable.com/science/private-astronaut-missions-iss-spacex-crew-dragon
+- news | Mashable | 2026-12-16 | Fired unionized Apple workers launch tech repair co-op | https://mashable.com/tech/former-apple-workers-start-first-worker-owned-repair-co-op
+- news | Mashable | 2026-12-17 | NYT Connections hints today: Meanings for each word for Dec. 17, 2026 | https://mashable.com/entertainment/nyt-connections-hints-meanings-december-17-2026
+- news | Mashable | 2026-12-17 | NYT Connections hints today: Clues, answers for December 17, 2026 | https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-17-2026
+- news | Mashable | 2026-12-17 | NYT Strands hints, answers for December 17, 2026 | https://mashable.com/entertainment/strands-nyt-hint-december-17-2026
+- news | Mashable | 2026-12-17 | Wordle today: Answer, hints for December 17, 2026 | https://mashable.com/entertainment/wordle-today-answer-december-17-2026
+- news | Mashable | 2026-12-17 | Hurdle hints and answers for December 17, 2026 | https://mashable.com/entertainment/hurdle-hints-answers-december-17-2026
 - news | Polygon | 2026-12-16 | All fish locations in Hollow Knight Silksong | https://www.polygon.com/hollow-knight-silksong-fishing-locations-spots-species/
 - news | Polygon | 2026-12-16 | Dev Apologizes For Every Game It Ever Made, Says Next Shooter Will Be Free | https://www.polygon.com/splitgate-2-arena-reloaded-halo-with-portals-steam-shooter-1047/
 - news | Polygon | 2026-12-16 | How to use the Golden Emblem in Path of Exile 2 | https://www.polygon.com/path-of-exile-poe-2-golden-emblem-oathwatch-royal-colossush-act-3/
@@ -49,6 +57,11 @@
 - news | Polygon | 2026-12-16 | Dropout Quietly Cancels One of Its Longest-running Shows | https://www.polygon.com/dropout-cancels-um-actually-nerdy-trivia-show/
 - news | Polygon | 2026-12-16 | Does 'Avengers: Doomsday' Have a Post-Credits Scene? Here’s Your Spoiler Free Answer | https://www.polygon.com/does-avengers-doomsday-have-a-post-credits-scene-no-spoilers/
 - news | Polygon | 2026-12-16 | Exclusive: Critical Role Campaign 4 Reveals Unseen Concept Art | https://www.polygon.com/critical-role-campaign-4-exclusive-concept-art-spoilers/
+- news | Polygon | 2026-12-16 | Tattoo parlor locations and options in GTA 6 | https://www.polygon.com/gta-6-tattoo-parlor-locations-options/
+- news | Polygon | 2026-12-16 | Bungie Veteran Officially Joins New Halo Studio | https://www.polygon.com/new-halo-game-studio-methodical-games/
+- news | Polygon | 2026-12-17 | 'Avengers: Doomsday' Ending Explained and What Means for 'Secret Wars' | https://www.polygon.com/avengers-doomsday-ending-explained-secret-wars/
+- news | Polygon | 2026-12-17 | 'Avengers: Doomsday' May Not Have Been Patrick Stewart’s Final Role After All | https://www.polygon.com/avengers-doomsday-may-not-have-been-patrick-stewarts-final-role-after-all/
+- news | Polygon | 2026-12-17 | 'Avengers: Doomsday' Post-Credits Scene Officially Sets Up 'Avengers: Secret Wars' | https://www.polygon.com/avengers-doomsday-post-credits-scene-avengers-secret-wars/
 - news | Rolling Stone | 2026-12-16 | 17 Biggest Internet Moments of 2026 | https://www.rollingstone.com/culture/culture-lists/biggest-internet-moments-2026-1235672452/
 - news | Rolling Stone | 2026-12-16 | The Rock & Roll Reincarnation of Nine Perfect Lives | https://www.rollingstone.com/music/music-features/nine-perfect-lives-new-music-interview-1235672598/
 - news | Rolling Stone | 2026-12-16 | Huang Was Having Sex With More Foreign Nationals Than We Realized | https://www.rollingstone.com/politics/politics-news/jensen-huang-affairs-revealed-howard-lutnick-testimony-1235677181/
@@ -59,3 +72,13 @@
 - news | Rolling Stone | 2026-12-16 | 9 Red Light Therapy Devices (and Why They Work), According to Licensed Professionals | https://www.rollingstone.com/product-recommendations/electronics/best-red-light-therapy-devices-1313419/
 - news | Rolling Stone | 2026-12-16 | We Received Hundreds of Gift Guide Submissions This Year — These Are the 40+ We’re Recommending | https://www.rollingstone.com/product-recommendations/gift-guide/best-christmas-gifts-presents-ideas-2026-1235658578/
 - news | Rolling Stone | 2026-12-16 | Is Standing on the Corner the Best Band in New York? | https://www.rollingstone.com/music/music-features/standing-on-the-corner-gio-escobar-interview-1235676902/
+- news | Rolling Stone | 2026-12-16 | BTS Bring the ‘Fya’ to MetLife Stadium in New Concert-Video Teaser | https://www.rollingstone.com/music/music-news/bts-arirang-concert-video-new-jersey-1235677467/
+- news | Rolling Stone | 2026-12-16 | Before You Add Another Supplement to Your Stack, Get to Know Urolithin A | https://www.rollingstone.com/product-recommendations/lifestyle/urolithin-a-supplements-benefits-timeline-mitopure-1235676982/
+- news | Rolling Stone | 2026-12-16 | ‘Jimmy Kimmel Live!’ Locks in Another Year at ABC | https://www.rollingstone.com/tv-movies/tv-movie-news/jimmy-kimmel-live-renewed-another-year-2028-abc-1235677449/
+- news | Rolling Stone | 2026-12-16 | Brandi Carlile Asks Fans to Trade Phones for Spontaneity at ‘Burn the Setlist’ Tour | https://www.rollingstone.com/music/music-live-reviews/brandi-carlile-burn-the-setlist-tour-recap-1235677612/
+- news | Rolling Stone | 2026-12-16 | Cecil Holmes, Co-Founder of Casablanca Records, Dead at 89 | https://www.rollingstone.com/music/music-news/cecil-holmes-casablanca-records-dead-obituary-1235677614/
+- news | Rolling Stone | 2026-12-16 | 50 Cent Sued by Floyd Mayweather Jr. for ‘Maliciously’ Posting Boxer’s Passport on Instagram | https://www.rollingstone.com/music/music-news/50-cent-floyd-mayweather-jr-passport-irs-trolling-lawsuit-1235677573/
+- news | Rolling Stone | 2026-12-17 | How Xfinity’s Fiber-Powered Internet Delivers Fast —and Secure — Performance | https://www.rollingstone.com/product-recommendations/lifestyle/xfinity-fiber-internet-1235677651/
+- news | Rolling Stone | 2026-12-17 | Michael Crichton Estate Hits Warner Bros. With New Lawsuit Seeking Millions in ‘ER’ Profits | https://www.rollingstone.com/tv-movies/tv-movie-news/michael-crichton-estate-er-warner-bros-the-pitt-1235677676/
+- news | Rolling Stone | 2026-12-17 | Jennie’s New Documentary Takes Fans Behind the Scenes of Her 2026 Festival Run | https://www.rollingstone.com/music/music-news/jennie-new-documentary-2026-festival-run-1235677708/
+- news | Rolling Stone | 2026-12-17 | Justin Trudeau Opens Up About Katy Perry and Dating Later in Life: ‘It’s Liberating and Validating’ | https://www.rollingstone.com/music/music-news/justin-trudeau-katy-perry-dating-1235677915/

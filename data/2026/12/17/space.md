@@ -1,4 +1,4 @@
-# space — 2026-12-17 (Tokyo) — 13 items
+# space — 2026-12-17 (Tokyo) — 33 items
 # kind | source | published | title | link
 
 - news | Space.com | 2026-12-16 | NASA's Roman Space Telescope could solve a mystery that the JWST couldn't: the universe's mysterious Little Red Dots | https://www.space.com/astronomy/james-webb-space-telescope/nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst-couldnt-the-universes-mysterious-little-red-dots
@@ -11,6 +11,26 @@
 - news | Space.com | 2026-12-16 | Good night, moon: Lunar gravity affects human sleep patterns, study suggests | https://www.space.com/astronomy/moon/good-night-moon-lunar-gravity-affects-human-sleep-patterns-study-suggests
 - news | Space.com | 2026-12-16 | On this day in space! Dec. 16, 1962: NASA launches Explorer 16 spacecraft to hunt micrometeoroids near Earth | https://www.space.com/space-exploration/on-this-day-in-space-december-16-2026
 - news | Space.com | 2026-12-16 | 'Rogue One' at 10: Why didn't Lucasfilm learn more lessons from the 'Star Wars' film that broke the mold? | https://www.space.com/entertainment/space-movies-shows/rogue-one-at-10-why-didnt-lucasfilm-learn-more-lessons-from-the-star-wars-film-that-broke-the-mold
+- news | Space.com | 2026-12-16 | 'Star Trek' head Alex Kurtzman to depart, as Skydance eyes HBO to develop new prestige Trek series | https://www.space.com/entertainment/space-movies-shows/star-trek-head-alex-kurtzman-to-depart-as-skydance-eyes-hbo-to-develop-new-prestige-trek-series
+- news | Space.com | 2026-12-17 | SpaceX launches classified mission to orbit for the U.S. Space Force (photos) | https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission
 - news | SpaceNews | 2026-12-16 | Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities | https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/
 - news | SpaceNews | 2026-12-16 | The Space Industry’s Next Giant Leap Starts at Purdue | https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/
 - news | SpaceNews | 2026-12-16 | MVPCU: The Game-Changing Centralized Power Conditioning Unit | https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-17 | Forecasting the total and habitable zone exoplanet yield for the PLATO mission | https://arxiv.org/abs/2612.25319
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-17 | Interpreting Kepler-12b's Asymmetric NIRSpec/PRISM Transmission Spectrum with 2-D Microphysical Cloud Modeling | https://arxiv.org/abs/2612.25445
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-17 | Support for sub-Neptune Cool Dayside Temperatures: The Null Detection of an Eclipse of GJ 3470b with JWST | https://arxiv.org/abs/2612.25669
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-17 | Azimuthal wavenumber selection in Saturn-like polar jets: scaling with jet width and modification by a polar vortex | https://arxiv.org/abs/2612.26100
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-17 | Five new planets from revisiting the Keck/HIRES archives | https://arxiv.org/abs/2612.26186
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-17 | Taking deep breaths: modeling the variable inner disk of DQ Tau | https://arxiv.org/abs/2612.26291
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-17 | GRACE-DG II: Extending Dust Collisional Dynamics with Momentum Transfer & Its Implication on Streaming Instability | https://arxiv.org/abs/2612.26416
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-17 | Assessing Eclipse Occurrence and Timing Uncertainties for Ariel's Mission Candidate Sample: A Multi-Instrument Confirmation Strategy | https://arxiv.org/abs/2612.26444
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-17 | Thirty Planet Candidates around K and M Dwarfs from an Independent Search of TESS Light Curves | https://arxiv.org/abs/2612.26493
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-17 | Characterising the Efficiency of the Hierarchical Clustering Method | https://arxiv.org/abs/2612.26710
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-17 | The VLA Study at High Angular Resolution of Disc Substructures (V-SHARDS) II. Characterizing the dust content in the rings of GM Aur | https://arxiv.org/abs/2612.26862
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-17 | Storms are Brewing in Orion: A Search for Additional Transiting Companions to Young Substellar Hosts in JWST Monitoring of the ONC | https://arxiv.org/abs/2612.27142
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-17 | Close-in planets are more common around stars with Gaia DR4 giant planets | https://arxiv.org/abs/2612.27197
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-17 | Stellar and Planetary Oscillations including Rotation and Tides (SPORT): GPU-accelerated, non-perturbative calculations of normal modes and driven waves in rapid rotators | https://arxiv.org/abs/2612.27218
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-17 | When Do Star Clusters Become the Field? | https://arxiv.org/abs/2612.25416
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-17 | The PLATO Multiple Star Working Group (MSWG) | https://arxiv.org/abs/2612.26391
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-17 | Higher-order effects in the dynamics of hierarchical triple systems. IV. Quadrupole-post-Newtonian Cross Terms | https://arxiv.org/abs/2612.26925
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-17 | Known Ultracool Dwarfs in Vera C. Rubin Observatory Early Data Preview 2 | https://arxiv.org/abs/2612.27105

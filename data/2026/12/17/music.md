@@ -1,4 +1,4 @@
-# music — 2026-12-17 (Tokyo) — 139 items
+# music — 2026-12-17 (Tokyo) — 175 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-16 | Baby Audio announces BA-Connect open-world music lab FREE public beta | https://bedroomproducersblog.com/2026/12/16/baby-audio-ba-connect/
@@ -7,11 +7,13 @@
 - news | Bedroom Producers Blog | 2026-12-16 | The 9 best FREE guitar plugins of 2026 | https://bedroomproducersblog.com/2026/12/16/guitar-plugins-2026/
 - news | Bedroom Producers Blog | 2026-12-16 | AudioRoute records audio from a single app straight into your DAW (15% off for BPB readers) | https://bedroomproducersblog.com/2026/12/16/audioroute-deal/
 - news | Bedroom Producers Blog | 2026-12-16 | SampleScience releases FREE Kaleodoscopic Sounds virtual instrument | https://bedroomproducersblog.com/2026/12/16/kaleodoscopic-sounds/
+- news | CDM (Create Digital Music) | 2026-12-17 | The most ridiculous Reason effects just came back from the dead, for free | https://cdm.link/airraid-for-free/
 - news | Gearnews | 2026-12-16 | Crazy Tube Circuits Flight Recorder: Amp-in-a-box for Richie Blackmore’s tone! | https://www.gearnews.com/crazy-tube-circuits-flight-recorder-guitar/
 - news | Gearnews | 2026-12-16 | Elektron Digitakt II Forest Brown & Digitone II Forest Green: Barking Up the Right Tree | https://www.gearnews.com/elektron-digitakt-ii-forest-brown-synth/
 - news | Gearnews | 2026-12-16 | Thomann vs. Fender: Court Has Doubts About Stratocaster Copyright | https://www.gearnews.com/thomann-vs-fender-guitar/
 - news | Gearnews | 2026-12-16 | Carillons, Splinters, Amethysts and GUM! – Sounds and Presets | https://www.gearnews.com/carillons-splinters-sounds-presets-synths/
 - news | Gearnews | 2026-12-16 | Glitch Plugins: Multipurpose Audio Woodchippers | https://www.gearnews.com/glitch-plugins-studio/
+- news | Gearnews | 2026-12-17 | NI Maschine+ OS 2.4 Opens it Up for Any Plugin, New Modes, New Firmware and Agentic Control | https://www.gearnews.com/maschine-3-is-coming/
 - news | KVR Audio effects news | 2026-12-15 | LBP Audio Plugins Christmas Sale – Special Holiday Pricing and Free 7-Day Trials | https://www.kvraudio.com/news/lbp-audio-plugins-christmas-sale-special-holiday-pricing-and-free-7-day-trials-70604?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70604
 - news | KVR Audio effects news | 2026-12-15 | Barkhausen Labs launches with six plug-ins | https://www.kvraudio.com/news/barkhausen-labs-launches-with-six-plug-ins-70608?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70608
 - news | KVR Audio effects news | 2026-12-15 | Barkhausen Labs Plug-in Bundle Sale - $79 (Normally $99) | https://www.kvraudio.com/news/barkhausen-labs-plug-in-bundle-sale---79-normally-99-70609?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70609
@@ -82,6 +84,34 @@
 - news | KVR new plugins & apps | 2026-12-16 | Arctone Systems arctone.studio | https://www.kvraudio.com/product/arctone-studio-by-arctone-systems?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42427
 - news | KVR new plugins & apps | 2026-12-17 | Kulshan Studios Icefall 3 Trance Soundset for Sequential Prophet Rev2 | https://www.kvraudio.com/product/icefall-3-trance-soundset-for-sequential-prophet-rev2-by-kulshan-studios?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42428
 - news | KVR new plugins & apps | 2026-12-17 | Kulshan Studios Kulshan Studios Ultimate Sequential Prophet Rev2 Trance Bundle | https://www.kvraudio.com/product/kulshan-studios-ultimate-sequential-prophet-rev2-trance-bundle-by-kulshan-studios?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42429
+- news | KVR new plugins & apps | 2026-12-17 | Mix Chops Mix Chops | https://www.kvraudio.com/product/mix-chops-by-mix-chops?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42430
+- news | KVR new plugins & apps | 2026-12-17 | Mix Chops EQ Chart You Can Hear | https://www.kvraudio.com/product/eq-chart-you-can-hear-by-mix-chops?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42431
+- news | KVR new plugins & apps | 2026-12-17 | Mix Chops Delay and Reverb Calculator | https://www.kvraudio.com/product/delay-and-reverb-calculator-by-mix-chops?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42432
+- news | KVR new plugins & apps | 2026-12-17 | Mix Chops Compression Blind Test | https://www.kvraudio.com/product/compression-blind-test-by-mix-chops?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42433
+- news | KVR new plugins & apps | 2026-12-17 | Mix Chops Mix Check | https://www.kvraudio.com/product/mix-check-by-mix-chops?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42434
+- news | KVR new plugins & apps | 2026-12-17 | ACAS Tools REARVIEW | https://www.kvraudio.com/product/rearview-by-acas-tools?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42435
+- news | KVR new plugins & apps | 2026-12-17 | ACAS Tools WINDSHIELD | https://www.kvraudio.com/product/windshield-by-acas-tools?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42436
+- news | KVR new plugins & apps | 2026-12-17 | ACAS Tools GLOVEBOX | https://www.kvraudio.com/product/glovebox-by-acas-tools?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42437
+- news | KVR new plugins & apps | 2026-12-17 | ACAS Tools NIGHTCRUISE | https://www.kvraudio.com/product/nightcruise-by-acas-tools?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42438
+- news | KVR new plugins & apps | 2026-12-17 | ACAS Tools NIGHTCRUISE FULL RIDE | https://www.kvraudio.com/product/nightcruise-full-ride-by-acas-tools?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42439
+- news | KVR new plugins & apps | 2026-12-17 | Clay and Kelsy Instruments Hot Mess | https://www.kvraudio.com/product/hot-mess-by-clay-and-kelsy-instruments?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42440
+- news | KVR new plugins & apps | 2026-12-17 | Clay and Kelsy Instruments DEM-Osc | https://www.kvraudio.com/product/dem-osc-by-clay-and-kelsy-instruments?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42441
+- news | KVR new plugins & apps | 2026-12-17 | MSDplugins Twelve Phaser | https://www.kvraudio.com/product/twelve-phaser-by-msdplugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42442
+- news | KVR new plugins & apps | 2026-12-17 | Clay and Kelsy Instruments JX-Osc | https://www.kvraudio.com/product/jx-osc-by-clay-and-kelsy-instruments?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42443
+- news | KVR new plugins & apps | 2026-12-17 | Clay and Kelsy Instruments Digi-Osc | https://www.kvraudio.com/product/digi-osc-by-clay-and-kelsy-instruments?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42444
+- news | KVR new plugins & apps | 2026-12-17 | Clay and Kelsy Instruments Moo-Osc | https://www.kvraudio.com/product/moo-osc-by-clay-and-kelsy-instruments?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42445
+- news | KVR new plugins & apps | 2026-12-17 | Clay and Kelsy Instruments DEM-Osc for Kontakt | https://www.kvraudio.com/product/dem-osc-for-kontakt-by-clay-and-kelsy-instruments?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42446
+- news | KVR new plugins & apps | 2026-12-17 | Clay and Kelsy Instruments Osc Collection | https://www.kvraudio.com/product/osc-collection-by-clay-and-kelsy-instruments?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42447
+- news | KVR new plugins & apps | 2026-12-17 | Le TOROE ShaderKick FREE | https://www.kvraudio.com/product/shaderkick-free-by-le-toroe?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42448
+- news | KVR new plugins & apps | 2026-12-17 | Le TOROE ShaderKick | https://www.kvraudio.com/product/shaderkick-by-le-toroe?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42449
+- news | KVR new plugins & apps | 2026-12-17 | MSDplugins Bleechstortion BS-1 | https://www.kvraudio.com/product/bleechstortion-bs-1-by-msdplugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42450
+- news | KVR new plugins & apps | 2026-12-17 | PA PA.3630 | https://www.kvraudio.com/product/pa-3630-by-pa?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42451
+- news | KVR new plugins & apps | 2026-12-17 | Bovo Music Bovo Flute | https://www.kvraudio.com/product/bovo-flute-by-bovo-music?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42452
+- news | KVR new plugins & apps | 2026-12-17 | M III D O New Orleans Pro | https://www.kvraudio.com/product/new-orleans-pro-by-m-iii-d-o?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42453
+- news | KVR new plugins & apps | 2026-12-17 | Bovo Music Bovo Oboe | https://www.kvraudio.com/product/bovo-oboe-by-bovo-music?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42454
+- news | KVR new plugins & apps | 2026-12-17 | Bovo Music Bovo Clarinet | https://www.kvraudio.com/product/bovo-clarinet-by-bovo-music?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42456
+- news | KVR new plugins & apps | 2026-12-17 | Bovo Music Bovo Bassoon | https://www.kvraudio.com/product/bovo-bassoon-by-bovo-music?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42457
+- news | KVR new plugins & apps | 2026-12-17 | Bovo Music Bovo Woodwinds Suite | https://www.kvraudio.com/product/bovo-woodwinds-suite-by-bovo-music?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42458
 - news | Music Business Worldwide | 2026-12-16 | Live Nation’s mid-sized venue push reaches Chile with 4,800-capacity Bci Music Hall | https://www.musicbusinessworldwide.com/live-nations-mid-sized-venue-push-reaches-chile-with-4800-capacity-bci-music-hall/
 - news | Music Business Worldwide | 2026-12-16 | Apple Music launches Selfie Sing, letting subscribers record and share karaoke videos | https://www.musicbusinessworldwide.com/apple-music-launches-selfie-sing-letting-subscribers-record-and-share-karaoke-videos/
 - news | Music Business Worldwide | 2026-12-16 | Live Nation to build 20,000-capacity arena in South Korea’s K-Culture Valley, with 2032 opening target | https://www.musicbusinessworldwide.com/live-nation-to-build-20000-capacity-arena-in-south-koreas-k-culture-valley-with-2032-opening-target/
@@ -104,6 +134,9 @@
 - news | MusicRadar | 2026-12-16 | Ritchie Blackmore’s tone in one pedal? Crazy Tube Circuits’ unveils cheat code for Deep Purple fans | https://www.musicradar.com/guitars/crazy-tube-circuits-flight-recorder-pedal
 - news | MusicTech | 2026-12-16 | Apple Music launches Selfie Sing, letting subscribers record and share themselves singing along to tracks | https://musictech.com/news/music/apple-music-selfie-sing/
 - news | MusicTech | 2026-12-16 | These new plugins from PhotonDSP are 3D | https://musictech.com/news/gear/these-new-plugins-from-photondsp-are-3d/
+- news | Pitchfork album reviews | 2026-12-17 | My Piledriver Heart | https://pitchfork.com/reviews/albums/superfan-my-piledriver-heart/
+- news | Pitchfork album reviews | 2026-12-17 | Amid Kinos | https://pitchfork.com/reviews/albums/yuma-koda-amid-kinos/
+- news | Pitchfork album reviews | 2026-12-17 | Boognish Provides | https://pitchfork.com/reviews/albums/ween-boognish-provides/
 - news | Rekkerd | 2026-12-16 | Karanyi Sounds Holiday Sale: Save up to 75% on instruments & effect plugins | https://rekkerd.org/karanyi-sounds-holiday-sale-save-on-instruments-effect-plugins/
 - news | Rekkerd | 2026-12-16 | FL Studio launches Artist Directory and interactive Globe celebrating its global producer community | https://rekkerd.org/fl-studio-launches-artist-directory-and-interactive-globe-celebrating-its-global-producer-community/
 - news | Rekkerd | 2026-12-16 | FREE: Collective Drum Loops sample pack by Lofi Sounds | https://rekkerd.org/free-collective-drum-loops-sample-pack-by-lofi-sounds/
@@ -140,3 +173,6 @@
 - news | Synth Anatomy | 2026-12-16 | Native Instruments Maschine+ 2.4 unlocks its system, lets you use custom VSTs and more | https://synthanatomy.com/2026/12/native-instruments-maschine-2-4-unlocks-its-system-lets-you-use-custom-vsts-and-more.html
 - news | Synth Anatomy | 2026-12-16 | The Usual Suspects SoniqVX: the Ensoniq VFX, VFX-SD and SD-1 synth emulator now in alpha | https://synthanatomy.com/2026/12/the-usual-suspects-soniqvx-the-ensoniq-vfx-vfx-sd-and-sd-1-synth-emulator.html
 - news | Synth Anatomy | 2026-12-16 | The Usual Suspects FLV99: a Yamaha SY99 emulator is coming soon | https://synthanatomy.com/2026/12/the-usual-suspects-flv99-a-yamaha-sy99-emulator.html
+- news | Synth Anatomy | 2026-12-17 | Polyend Drums: hybrid analog digital drum machine is available now | https://synthanatomy.com/2026/12/polyend-drums-a-hybrid-drum-machine-a-la-tr-1000-from-poland.html
+- news | Synth Anatomy | 2026-12-17 | DroloFX Kanopi: a dual stereo granular looper pedal with Butterfly Effects | https://synthanatomy.com/2026/12/drolofx-kanopi-a-dual-stereo-granular-looper-pedal-with-butterfly-effects.html
+- news | Synth Anatomy | 2026-12-17 | Nyström HUM 2: multi-timbral multi-engine sensory synth is available now | https://synthanatomy.com/2026/12/nystrom-hum-2-multi-timbral-synthesizer-combines-generative-sequencing-with-sensory.html

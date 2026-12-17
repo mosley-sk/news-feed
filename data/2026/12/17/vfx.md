@@ -1,4 +1,4 @@
-# vfx — 2026-12-17 (Tokyo) — 23 items
+# vfx — 2026-12-17 (Tokyo) — 30 items
 # kind | source | published | title | link
 
 - news | Animation World Network | 2026-12-16 | AWN Jobs Roundup, December 16: 94 Animation and VFX Openings Worldwide | https://www.awn.com/news/awn-jobs-roundup-december-16-94-animation-and-vfx-openings-worldwide
@@ -13,8 +13,14 @@
 - news | Animation World Network | 2026-12-16 | Sudan's Apedemak Festival Brings 'Roots Never Die' to Cairo in April | https://www.awn.com/news/sudans-apedemak-festival-brings-roots-never-die-cairo-april
 - news | Animation World Network | 2026-12-16 | 'South Park' Lays Off 'America' to Help Skydance Save Money | https://www.awn.com/news/south-park-lays-america-help-skydance-save-money
 - news | Animation World Network | 2026-12-16 | PIDS Enghien Unveils 2027 Program, Honors Mikros Founder Maurice Prost | https://www.awn.com/news/pids-enghien-unveils-2027-program-honors-mikros-founder-maurice-prost
+- news | Animation World Network | 2026-12-17 | Animest Opens Its 2027 Call for Entries | https://www.awn.com/news/animest-opens-its-2027-call-entries
 - news | BlenderNation | 2026-12-16 | Testing New Boolean Tools Coming to Blender 5.4 Grease Pencil (Developers Need Our Feedback) | https://www.blendernation.com/2026/12/16/testing-new-boolean-tools-coming-to-blender-5-4-grease-pencil-developers-need-our-feedback/
 - news | BlenderNation | 2026-12-16 | WHIK Studio: a free node-based compositor with a live Blender link and 3D Gaussian Splatting | https://www.blendernation.com/2026/12/16/whik-studio-a-free-node-based-compositor-with-a-live-blender-link-and-3d-gaussian-splatting/
+- news | BlenderNation | 2026-12-16 | Superhive and CG Cookie Launch Gift Cards for Blender Artists | https://www.blendernation.com/2026/12/16/superhive-and-cg-cookie-launch-gift-cards-for-blender-artists/
+- news | CGWORLD | 2026-12-16 | 島添 聡氏、Maya用のシェルフ操作支援ツール「ShelfHistory」、ファイル管理ツール「Maya File Manager」をリリース - ニュース | https://cgworld.jp/flashnews/01-202612-MayaShelfHistory.html
+- news | CGWORLD | 2026-12-17 | 【XOR】映画『UNDERGIRL』｜昭和特撮の"ヘタウマ"を 再解釈する - 連載 | https://cgworld.jp/regular/202612-UNDERGIRL-XOR.html
+- news | CGWORLD | 2026-12-17 | 個人VTuberが「総監督・脚本・主演兼任のミュージカル」を上演するまで ―― 夕月ティア 3rd ワンマンライブ『虹色の宝物』を支えたUnreal Engineのステージとライブ運用 - スペシャルコンテンツ | https://cgworld.jp/special-feature/2611-ano.html
+- news | CGWORLD | 2026-12-17 | クリエイター向け2026年新刊まとめ。ボーンデジタルの書籍が10％OFFになるキャンペーンを12月25日まで実施中 - ニュース | https://cgworld.jp/flashnews/bd-book-sale-2026.html
 - news | Cartoon Brew | 2026-12-16 | Dandelooo Lines Up French And German Broadcasters For New 2D Preschool Series ‘The Doggies’ | https://www.cartoonbrew.com/business/dandelooo-the-doggies-preschool-animation-series-270731.html
 - news | Cartoon Brew | 2026-12-16 | I Can’t Go On, I’ll Go On: A Diary Of Animation Festivals In Wartime Ukraine | https://www.cartoonbrew.com/festivals/chris-robinson-animation-festivals-wartime-ukraine-270736.html
 - news | Cartoon Brew | 2026-12-16 | Saudi Arabia’s PIF Is Folding Electronic Arts Into Its Gaming Giant Savvy Entertainment | https://www.cartoonbrew.com/business/saudi-arabia-pif-electronic-arts-savvy-entertainment-270735.html
@@ -23,4 +29,5 @@
 - news | Motionographer | 2026-12-16 | What the Screen Remembers: Volvox Labs at OFFF Barcelona 2026 | https://motionographer.com/2026/12/16/what-the-screen-remembers-volvox-labs-at-offf-barcelona-2026/
 - news | Stash | 2026-12-16 | Here’s How the Framestore Crew Spared a Thought for Santa | https://www.stashmedia.tv/heres-how-the-framestore-crew-spared-a-thought-for-santa/
 - news | Stash | 2026-12-16 | Lux Aeterna Appoints Olly Hagar Compositing Supervisor | https://www.stashmedia.tv/lux-aeterna-appoints-olly-hagar-compositing-supervisor/
+- news | Stash | 2026-12-16 | Watch Media.Work’s Latest Motion Research, “Windborne” | https://www.stashmedia.tv/watch-media-works-latest-motion-research-windborne/
 - news | befores & afters | 2026-12-16 | The visual effects of ‘Below’ | https://beforesandafters.com/2026/12/16/the-visual-effects-of-below/

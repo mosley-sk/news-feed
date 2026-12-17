@@ -1,4 +1,4 @@
-# media — 2026-12-17 (Tokyo) — 81 items
+# media — 2026-12-17 (Tokyo) — 125 items
 # kind | source | published | title | link
 
 - news | Adweek | 2026-12-16 | AppLovin Makes $1.5B Binding Cash Offer for Criteo | https://www.adweek.com/commerce/applovin-makes-15b-binding-cash-offer-for-criteo/
@@ -11,6 +11,7 @@
 - news | Adweek | 2026-12-16 | BDG Names Condé Alum Chief Business Officer as Revenue Surpasses $150 Million | https://www.adweek.com/media/bdg-revenue-conde-alum-doug-grinspan-chief-business-officer/
 - news | Adweek | 2026-12-16 | Dec. 12-13 Daily Cable News Ratings: Big Weekend Show is No.1 Weekend Program | https://www.adweek.com/tvnewser/dec-12-13-2026-daily-cable-news-ratings/
 - news | Adweek | 2026-12-16 | Retail Media Is Entering Its Differentiation Era | https://www.adweek.com/brand-marketing/retail-media-is-entering-its-differentiation-era/
+- news | Adweek | 2026-12-16 | Tinder CMO Unmatches With Dating App After 4 Years | https://www.adweek.com/brand-marketing/tinder-cmo-unmatches-with-dating-app-after-4-years/
 - news | Billboard | 2026-12-16 | Asake Releases Lavish Tour Documentary Centered Around Sold-Out Show at London’s O2 Arena | https://www.billboard.com/music/rb-hip-hop/asake-tour-documentary-in-god-we-trust-1236408139/
 - news | Billboard | 2026-12-16 | RIIZE Shows Off Its Softer Side During Intimate Spotify Concert: ‘It’s Been a While Since We Were Back In the States’ | https://www.billboard.com/music/concerts/riize-insomnia-spotify-performance-new-album-interview-1236406679/
 - news | Billboard | 2026-12-16 | 10 Best Country Songs of 2026: Staff Picks | https://www.billboard.com/lists/best-country-songs-2026/
@@ -21,6 +22,15 @@
 - news | Billboard | 2026-12-16 | Mariah Carey Retakes Sole Possession of Streaming Songs Chart Record | https://www.billboard.com/pro/mariah-carey-streaming-songs-chart-record/
 - news | Billboard | 2026-12-16 | Jennifer Hudson Talks Singing With Pope Leo XIV at the Vatican: ‘He’s My Fellow Chicagoan’ | https://www.billboard.com/music/rb-hip-hop/jennifer-hudson-pope-leo-xiv-vatican-singing-1236408159/
 - news | Billboard | 2026-12-16 | Bad Bunny & Karol G Lead Billboard’s Hot Latin Songs Chart in 2026 | Billboard News | https://www.billboard.com/video/bad-bunny-karol-g-lead-billboards-hot-latin-songs-chart/
+- news | Billboard | 2026-12-16 | Meek Mill Producer Jahlil Beats Sued for Taking New Roc Nation Advance After Catalog Sale | https://www.billboard.com/pro/meek-mill-producer-jahlil-beats-lawsuit-roc-nation-advance/
+- news | Billboard | 2026-12-16 | Jeezy & Metro Boomin Announce ‘Abominable’ Mixtape Release Date & Track List | https://www.billboard.com/music/rb-hip-hop/jeezy-metro-boomin-abominable-mixtape-date-track-list-1236408160/
+- news | Billboard | 2026-12-16 | Pretty Lights, 2manyDJs, Romy & Many More Join Ultra 2027 Lineup | https://www.billboard.com/music/music-news/ultra-2027-phase-two-lineup-pretty-lights-2manydjs-romy-1236408610/
+- news | Billboard | 2026-12-17 | hrtz.wav Is Billboard’s K-Pop Up & Comer of the Month for December: Exclusive Photos | https://www.billboard.com/photos/hrtz-wav-k-pop-up-and-comer-december-photos-1236406071/
+- news | Billboard | 2026-12-17 | Music Sustainability Summit 2027 Initial Program Revealed: Extreme Weather, Cutting Waste & More | https://www.billboard.com/pro/music-sustainability-summit-2027-initial-program/
+- news | Billboard | 2026-12-17 | Prince’s Sisters Again Ask Judge to Remove Estate Managers, Say $1 Million Was ‘Improperly Diverted’ | https://www.billboard.com/pro/prince-estate-lawsuit-sisters-ask-judge-remove-managers/
+- news | Billboard | 2026-12-17 | Lil Wayne and Bruno Mars’ ‘Mirror’ Cracks 1B Views on YouTube | https://www.billboard.com/music/rb-hip-hop/lil-wayne-bruno-mars-mirror-1b-views-youtube-1236408837/
+- news | Billboard | 2026-12-17 | The Temper Trap Blasts Australia’s Prime Minister For ‘Tone Deaf’ Use of Song | https://www.billboard.com/music/music-news/the-temper-trap-blasts-australia-leader-tone-deaf-use-song-1236408847/
+- news | Billboard | 2026-12-17 | Ixaras Signs Global Deal With Wise Music Australia | https://www.billboard.com/pro/ixaras-signs-global-deal-wise-music-australia/
 - news | Deadline | 2026-12-16 | Adam Scott To Voice Droid Ratchet In ‘Star Wars: Starfighter’ | https://deadline.com/2026/12/star-wars-starfighter-adam-scott-cast-1237252473/
 - news | Deadline | 2026-12-16 | Felicity Jones Joins Chris Pratt In ‘The Traveler’ Adaptation At Paramount | https://deadline.com/2026/12/felicity-jones-chris-pratt-the-traveler-1237251279/
 - news | Deadline | 2026-12-16 | House Democrats’ AI Bill Of Rights Calls For Protection “From Bots That Scrape Content Without Permission” | https://deadline.com/2026/12/democrats-ai-bill-of-rights-copyright-1237252495/
@@ -33,7 +43,22 @@
 - news | Deadline | 2026-12-16 | Jimmy Kimmel Finally Strikes New Deal With Disney | https://deadline.com/2026/12/jimmy-kimmel-new-deal-disney-abc-1237252563/
 - news | Deadline | 2026-12-16 | Google To Pay $1 Billion To Settle FTC Claims Of Violation of Children’s Privacy Law | https://deadline.com/2026/12/google-ftc-settlement-child-privacy-1237252530/
 - news | Deadline | 2026-12-16 | ‘Behemoth!’: Read The Screenplay For Tony Gilroy’s Homage To Movie Scores And The Power Of Music And Memory | https://deadline.com/2026/12/behemoth-script-read-the-screenplay-tony-gilroy-1237249735/
+- news | Deadline | 2026-12-16 | Former CNN And MS Now Anchor Ana Cabrera Joins Tegna’s Denver NBC Affiliate KUSA-TV | https://deadline.com/2026/12/former-cnn-ms-now-anchor-ana-cabrera-joins-tegna-denver-kusa-1237252585/
+- news | Deadline | 2026-12-16 | Michael McKean Cast In Fox Series ‘Katie Greaves’ | https://deadline.com/2026/12/michael-mckean-cast-fox-series-katie-greaves-1237252647/
+- news | Deadline | 2026-12-16 | ‘Josephine’: Read The Screenplay That Turns A Filmmaker’s Childhood Trauma Into A Coming-Of-Age Drama | https://deadline.com/2026/12/josephine-script-read-the-screenplay-beth-de-araujo-1237252049/
+- news | Deadline | 2026-12-17 | Sex Pistols’ Steve Jones Hospitalized With Heart Issues Moments Before Scheduled Show | https://deadline.com/2026/12/sex-pistols-steve-jones-hospitalized-heart-issues-1237252695/
+- news | Deadline | 2026-12-17 | Alan Cumming & ‘Romy & Michele 2’ Writer Agreed To Make Sandy “Gay Or Bi” In Sequel: “Sandy And I Have Both Blossomed” | https://deadline.com/2026/12/alan-cumming-romy-michele-2-writer-make-sandy-gay-bi-1237252723/
+- news | Deadline | 2026-12-17 | Everything We Know About ‘The Housemaid’s Secret’ Film So Far | https://deadline.com/feature/the-housemaid-2-movie-news-updates-sequel-adaptation-1237045522/
+- news | Deadline | 2026-12-17 | ‘The View’ Hosts Tell Charles Barkley He’s “Always Been Welcome” After He Calls Them “Bitter Women”: “I Think He’s Hilarious” | https://deadline.com/2026/12/the-view-hosts-charles-barkley-always-welcome-1237252757/
+- news | Deadline | 2026-12-17 | Clark Gable Set For His First Screen Role In 65 Years — Well, The AI Version Of Him | https://deadline.com/2026/12/clark-gable-ai-microdrama-series-1237252780/
+- news | Deadline | 2026-12-17 | Book-To-Movie Adaptations Coming Out In 2027 | https://deadline.com/feature/book-to-movie-adaptations-1236035322/
+- news | Deadline | 2026-12-17 | ‘Survivor 52’ First Look Revealed Following Season 51 Finale On CBS | https://deadline.com/2026/12/survivor-52-first-look-video-cbs-1237252896/
+- news | Deadline | 2026-12-17 | Jimmy Kimmel Thanks President Trump After Scoring ABC Renewal: “Without You, I Would Be At Home Enjoying My Life Right Now” | https://deadline.com/2026/12/jimmy-kimmel-thanks-president-trump-abc-renewal-1237252932/
+- news | Deadline | 2026-12-17 | Crunchyroll Reveals Makoto Shinkai’s Next Film As ‘Window Between Us’ | https://deadline.com/2026/12/crunchyroll-reveals-makoto-shinkai-film-window-between-us-1237252865/
 - news | Digiday | 2026-12-16 | AppLovin makes formal $1.5 billion offer for Criteo after years of takeover speculation | https://digiday.com/media-buying/applovin-makes-formal-1-5-billion-offer-for-criteo-after-years-of-takeover-specluation/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-17 | Why Cheerios is returning to the Super Bowl after 13 years away | https://digiday.com/marketing/why-cheerios-is-returning-to-the-super-bowl-after-13-years-away/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-17 | Dentsu is automating YouTube campaign set-up to lay the groundwork for agentic buying | https://digiday.com/media-buying/dentsu-is-automating-youtube-campaign-set-up-to-lay-the-groundwork-for-agentic-buying/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-17 | Media Briefing: Google Zero, AI licensing, consolidation – 2026 in review | https://digiday.com/media/media-briefing-google-zero-ai-licensing-consolidation-2026-in-review/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
 - news | Music Ally | 2026-12-16 | Google’s Lyria 4 is pitched as a studio partner for musicians | https://musically.com/2026/12/16/googles-lyria-4-is-pitched-as-a-studio-partner-for-musicians/
 - news | Music Ally | 2026-12-16 | Trolley study examines how artists and creators want to get paid | https://musically.com/2026/12/16/trolley-study-examines-how-artists-and-creators-want-to-get-paid/
 - news | Music Ally | 2026-12-16 | Universal Music Japan and Joe Hisaishi team up for new label | https://musically.com/2026/12/16/universal-music-japan-and-joe-hisaishi-team-up-for-new-label/
@@ -65,6 +90,11 @@
 - news | Nieman Lab | 2026-12-16 | Readers will reject AI-pilled news orgs | https://www.niemanlab.org/2026/12/readers-will-reject-ai-pilled-news-orgs/
 - news | Nieman Lab | 2026-12-16 | You’ll know the news. But will you know who reported it? | https://www.niemanlab.org/2026/12/youll-know-the-news-but-will-you-know-who-reported-it/
 - news | Podnews | 2026-12-16 | Video consumption up 7x this year, says PAVE Studios | https://podnews.net/update/pave-studios-video
+- news | Social Media Today | 2026-12-16 | Meta implements teen restrictions in the U.S. | https://www.socialmediatoday.com/news/meta-implements-teen-restrictions-in-the-us/886121/
+- news | Social Media Today | 2026-12-17 | Meta faces more fines and lawsuits over ads and AI | https://www.socialmediatoday.com/news/meta-faces-more-fines-and-lawsuits-over-ads-and-ai/886125/
+- news | Social Media Today | 2026-12-17 | Snapchat adds AI-generated study tool | https://www.socialmediatoday.com/news/snapchat-adds-ai-generated-study-tool/886126/
+- news | Social Media Today | 2026-12-17 | Meta shares early holiday shopping data from Adobe Analytics | https://www.socialmediatoday.com/news/meta-shares-early-holiday-shopping-data-from-adobe-analytics/886127/
+- news | Social Media Today | 2026-12-17 | X removes post view counts in the main feed | https://www.socialmediatoday.com/news/x-removes-post-view-counts-in-the-main-feed/886128/
 - news | The Ankler | 2026-12-16 | ☀️ NETFLIX’s A-List Movies Are Hitting a Ceiling | https://theankler.com/netflix-a-list-movies-hit-ceiling/
 - news | The Ankler | 2026-12-16 | Dunesday Preppers: Theater Owners Brace for a $500M Headache | https://theankler.com/dunesday-preppers-theater-owners-brace-for-a-500m-headache/
 - news | The Ankler | 2026-12-16 | Warners’ Severance Agreement Revealed; Mediawan’s Hollywood Seller Roll-Up | https://theankler.com/warner-bros-severance-agreement-mediawan-lionsgate/
@@ -79,6 +109,20 @@
 - news | TheWrap | 2026-12-16 | Michael Jackson Estate Says $600 Million Inquest From Singer’s Daughter Is ‘Riddled With Factual Errors’ | https://www.thewrap.com/industry-news/public-policy-legal/michael-jackson-estate-responds-paris-600-million-family-trust-lawsuit/
 - news | TheWrap | 2026-12-16 | Hollywood Producer Chris Henchy Arrested on DWI Suspicion After Hamptons Crash | https://www.thewrap.com/culture-lifestyle/culture/chris-henchy-arrested-dwi-suspicion-hamptons-crash/
 - news | TheWrap | 2026-12-16 | Crichton Estate Files 2nd Lawsuit Against Warner Bros. TV, This Time Over ‘ER’ Profits | https://www.thewrap.com/industry-news/public-policy-legal/michael-crichton-estate-sues-warner-bros-tv-er-profits/
+- news | TheWrap | 2026-12-16 | Former MS NOW Anchor Ana Cabrera Returns to Local News in Denver | https://www.thewrap.com/media-platforms/journalism/ana-cabrera-joins-denver-9news-after-leaving-ms-now/
+- news | TheWrap | 2026-12-16 | Floyd Mayweather Jr. Sues ‘Internet Troll’ 50 Cent for Allegedly Posting His Private Documents | https://www.thewrap.com/industry-news/public-policy-legal/floyd-mayweather-jr-sues-50-cent-over-private-documents-leak-social-media/
+- news | TheWrap | 2026-12-16 | How to Watch All the ‘Avengers’ Movies in Order | https://www.thewrap.com/creative-content/movies/how-to-watch-avengers-movies-in-order/
+- news | TheWrap | 2026-12-17 | ‘Avengers: Doomsday’ Is Now the Lowest-Rated MCU Film. What This Means For its Box Office Run | https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-poor-reviews-rotten-tomatoes-box-office-prospects/
+- news | TheWrap | 2026-12-17 | What to Remember From the First 2 ‘Dune’ Movies Before ‘Dune: Part Three’ | https://www.thewrap.com/creative-content/movies/dune-part-three-what-to-remember-recap/
+- news | TheWrap | 2026-12-17 | Married Local CBS News Anchors to Depart After 20 Years Together on Desk | https://www.thewrap.com/creative-content/tv-shows/married-news-anchors-amelia-santaniello-frank-vascellaro-to-depart-wcoo/
+- news | TheWrap | 2026-12-17 | Denis Villeneuve Says Pattinson’s James Bond Will Be More of a ‘Rock and Roll Star’ | https://www.thewrap.com/creative-content/movies/denis-villeneuve-says-robert-pattinson-james-bond-will-be-rock-and-roll-star/
+- news | TheWrap | 2026-12-17 | Makoto Shinkai Unveils His Next Anime Film, ‘Window Between Us’ | https://www.thewrap.com/creative-content/movies/makoto-shinkai-unveils-new-anime-film-window-between-us/
+- news | TheWrap | 2026-12-17 | Kimmel Gets Standing Ovation, Thanks Trump After Show Gets Renewed | https://www.thewrap.com/creative-content/tv-shows/kimmel-gets-standing-ovation-thanks-trump-after-show-gets-renewed/
+- news | TheWrap | 2026-12-17 | President Trump Vetoes Epstein Files Bill Minutes Before Midnight Deadline | https://www.thewrap.com/media-platforms/politics/president-trump-vetoes-epstein-files-transparency-act-minutes-before-deadline/
 - news | Tubefilter | 2026-12-16 | YouTube Shorts campaign data shows that brands should strike while the iron is hot | https://www.tubefilter.com/2026/12/15/youtube-shorts-ad-campaigns-agentio-report/
 - news | Tubefilter | 2026-12-16 | Podcasts like Rotten Mango and Kill Tony are taking YouTube’s TV audience beyond live events | https://www.tubefilter.com/2026/12/16/youtube-tv-recap-2026-podcasts-live-events/
+- news | Tubefilter | 2026-12-16 | Meta is putting more pressure on YouTube and TikTok to adopt its “new standards for teens” | https://www.tubefilter.com/2026/12/16/meta-teen-safety-settlement-youtube-tiktok/
+- news | Tubefilter | 2026-12-16 | Sports betting and social shopping are keeping Gen Z down, Dave Ramsey says | https://www.tubefilter.com/2026/12/16/dave-ramsey-gen-z-social-shopping-sports-betting-affecting-gen-z/
+- news | Tubefilter | 2026-12-16 | Film studios are bringing the press tour to influencers, but is there anyone left to influence? | https://www.tubefilter.com/2026/12/16/avengers-doomsday-disney-marvel-press-tour-kai-cenat/
+- news | Tubefilter | 2026-12-17 | With “Creators Call,” Apple gets some FaceTime with rising artists (and teaches them a thing or two) | https://www.tubefilter.com/2026/12/16/apple-creator-studio-creators-call-face-time/
 - official | YouTube Blog | 2026-12-16 | Celebrating a breakout year for YouTube Music Foundry | https://blog.youtube/creator-and-artist-stories/youtube-music-foundry-class-2026-recap/

@@ -1,4 +1,4 @@
-# film — 2026-12-17 (Tokyo) — 30 items
+# film — 2026-12-17 (Tokyo) — 53 items
 # kind | source | published | title | link
 
 - news | IndieWire | 2026-12-16 | ‘Dao’ Trailer: Alain Gomis’ West African Family Epic Is Already One of Next Year’s Most Acclaimed Movies | https://www.indiewire.com/news/trailers/dao-trailer-alain-gomis-1235236599/
@@ -10,6 +10,9 @@
 - news | IndieWire | 2026-12-16 | Frederick Wiseman’s Complete Filmography to Be Streamed on Criterion Channel | https://www.indiewire.com/news/general-news/frederick-wiseman-complete-works-distributed-janus-films-1235230945/
 - news | IndieWire | 2026-12-16 | ‘Jimmy Kimmel Live!’ Renewed Through May 2028 After ABC Wins Legal Victory Against Trump’s FCC | https://www.indiewire.com/news/business/jimmy-kimmel-live-extends-may-2028-1235237078/
 - news | IndieWire | 2026-12-16 | Why Even Indie Theaters Are Warming to Disney’s Infinity Vision | https://www.indiewire.com/news/business/indie-theaters-disney-infinity-vision-avengers-doomsday-1235236753/
+- news | IndieWire | 2026-12-16 | Hollywood Is Trying to Bring Movies Back to LA. Why Is It Still Failing the Indie Filmmakers Who Never Left? | https://www.indiewire.com/features/interviews/los-angeles-film-permits-high-costs-indie-filmmakers-1235234639/
+- news | IndieWire | 2026-12-17 | How ‘Behemoth!’ Used Sound Design to Make Its Audiences Lean Forward — Watch | https://www.indiewire.com/features/craft/behemoth-sound-mixing-craft-roundtables-1235237298/
+- news | IndieWire | 2026-12-17 | ‘Window Between Us’ First Look: ‘Your Name’ Director Makoto Shinkai Unveils Next Anime Film | https://www.indiewire.com/news/business/window-between-us-anime-film-your-name-makoto-shinkai-1235237176/
 - news | RogerEbert.com reviews | 2026-12-16 | Samuel L. Jackson Expands Taylor Sheridan’s Texan Empire with “Frisco King” | https://www.rogerebert.com/streaming/frisco-king-samuel-l-jackson-taylor-sheridan-paramount-plus-tv-review-2026
 - news | The Hollywood Reporter | 2026-12-16 | ‘The View’ Hosts and Charles Barkley Make Up Over Text Messages After “Bitter Women” Dig | https://www.hollywoodreporter.com/news/general-news/the-view-reconcile-charles-barkley-bitter-women-comment-1236776740/
 - news | The Hollywood Reporter | 2026-12-16 | Queen Latifah Returns as American Music Awards Host | https://www.hollywoodreporter.com/music/music-news/queen-latifah-american-music-awards-host-2027-1236778664/
@@ -21,6 +24,16 @@
 - news | The Hollywood Reporter | 2026-12-16 | Warner Bros. Sued by Michael Crichton Estate Over ‘ER’ Profits | https://www.hollywoodreporter.com/business/business-news/warner-bros-sued-michael-crichton-estate-er-profits-lawsuit-1236778706/
 - news | The Hollywood Reporter | 2026-12-16 | Netflix Greenlights Adaptation of Ana Huang’s Romance Novel ‘Twisted Love’ | https://www.hollywoodreporter.com/tv/tv-news/netflix-ana-huang-twisted-love-adaptation-1236778670/
 - news | The Hollywood Reporter | 2026-12-16 | Black List Fairy Tale Script ‘The Spare’ Lands at Amazon MGM with Jamie Babbit to Direct (Exclusive) | https://www.hollywoodreporter.com/movies/movie-news/black-list-script-the-spare-lands-at-amazon-mgm-1236778770/
+- news | The Hollywood Reporter | 2026-12-16 | Epstein Fallout at LACMA: Museum’s Partners Exit New Steve Tisch Theater (Exclusive) | https://www.hollywoodreporter.com/lifestyle/arts/epstein-fallout-at-lacma-museum-steve-tisch-theater-1236778809/
+- news | The Hollywood Reporter | 2026-12-16 | Isa Briones, Chris Perfetti, Susannah Flood to Star in ‘Gloria’ on Broadway | https://www.hollywoodreporter.com/lifestyle/arts/isa-briones-chris-perfetti-susannah-flood-gloria-broadway-1236778800/
+- news | The Hollywood Reporter | 2026-12-16 | Michael McKean Boards Fox Drama ‘Katie Greaves’ for 2027-28 Season | https://www.hollywoodreporter.com/tv/tv-news/michael-mckean-fox-drama-katie-greaves-1236778657/
+- news | The Hollywood Reporter | 2026-12-16 | This 4D Sound Resort in Costa Rica Has All the Makings of Hollywood’s Next Hot Spot | https://www.hollywoodreporter.com/lifestyle/shopping/the-vessyl-costa-rica-4d-sound-wellness-resort-review-guide-1236778086/
+- news | The Hollywood Reporter | 2026-12-17 | Five Things to Know About the States’ Lawsuit Against the AI Giants | https://www.hollywoodreporter.com/business/digital/states-sue-ag-ai-companies-why-1236778944/
+- news | The Hollywood Reporter | 2026-12-17 | ‘Doomsday’ Explosion: How Did Marvel Studios Ignite the Box Office After Fatigue Debate? | https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-dune-part-three-dunesday-1236778758/
+- news | The Hollywood Reporter | 2026-12-17 | ‘Survivor’ Season 51 Finale Crowns First Open Era Winner After Historic Fire-Making Showdown | https://www.hollywoodreporter.com/tv/tv-features/survivor-season-51-finale-winner-1236778848/
+- news | The Hollywood Reporter | 2026-12-17 | ‘Survivor’: All 49 Winners Who Outwitted, Outplayed and Outlasted Their Competition | https://www.hollywoodreporter.com/lists/survivor-all-winners-list/
+- news | The Hollywood Reporter | 2026-12-17 | Second ‘Narnia’ Trailer Sparks Backlash Over Meryl Streep’s Aslan | https://www.hollywoodreporter.com/movies/movie-news/narnia-trailer-fan-fury-meryl-streep-aslan-1236778990/
+- news | The Hollywood Reporter | 2026-12-17 | Crunchyroll Reveals Title of Makoto Shinkai’s Next Anime Feature | https://www.hollywoodreporter.com/movies/movie-news/crunchyroll-makoto-shinkai-next-anime-feature-title-details-1236779069/
 - news | Variety | 2026-12-16 | $1,300 VR Glasses, Ray-Ban Smart Glasses and AI-Powered Wearables: The Best Meta Tech Launching in 2027 | https://variety.com/2026/shopping/news/meta-new-tech-products-2027-shop-online-1236976803/
 - news | Variety | 2026-12-16 | How to Stream ESPN on Sling: Watch College Football Playoffs and More for $24.99 a Month | https://variety.com/2026/shopping/news/how-to-stream-espn-on-sling-tv-sign-up-online-1236864662/
 - news | Variety | 2026-12-16 | Digital Creator Madison Humphrey Signs With WME | https://variety.com/2026/digital/news/madison-humphrey-wme-1236977022/
@@ -31,3 +44,13 @@
 - news | Variety | 2026-12-16 | Brad Pitt and Angelina Jolie’s Daughter Shiloh Asks for Privacy in First Public Statement: ‘Fame Is Not Something I Want or Stand For’ | https://variety.com/2026/film/news/brad-pitt-angelina-jolie-shiloh-public-statement-privacy-1236977149/
 - news | Variety | 2026-12-16 | HBO’s ‘Harry Potter’ Enchants London With Magical World Premiere as Crowd Cheers for Paapa Essiedu’s Snape | https://variety.com/2026/tv/global/harry-potter-london-premiere-paapa-essiedu-snape-1236973705/
 - news | Variety | 2026-12-16 | Crichton Estate Sues for Millions in ‘ER’ Profits, Widening Battle With Warner Bros. | https://variety.com/2026/tv/news/crichton-estate-er-profits-lawsuit-1236977164/
+- news | Variety | 2026-12-17 | Film Independent Will ‘Not Be Programming’ Screenings at LACMA’s New Steve Tisch Theater Amid Epstein Connection | https://variety.com/2026/film/news/film-independent-lacma-steve-tisch-theater-epstein-1236977322/
+- news | Variety | 2026-12-17 | Clark Gable Resurrected by AI to Star in Microdrama; Actor’s Son Defends the Choice: ‘A Great Way to Keep My Father’s Legacy Alive’ | https://variety.com/2026/film/news/clarke-gable-resurrected-ai-microdrama-son-defends-choice-1236977414/
+- news | Variety | 2026-12-17 | Howard Stanton Ex, Former Movie Gaffer, Dies at 95 | https://variety.com/2026/film/news/howard-stanton-ex-dead-movie-gaffer-1236977200/
+- news | Variety | 2026-12-17 | ‘Avengers: Doomsday’ Director Says It’s ‘Not a Safe Movie’ and Was ‘Made’ for Fans: ‘Form Your Own Opinions. Get Angry. Argue. Take Ownership’ | https://variety.com/2026/film/news/avengers-doomsday-director-not-safe-made-for-fans-1236977556/
+- news | Variety | 2026-12-17 | Javier Bardem’s ‘The Beloved’ and Cannes Winner ‘Minotaur’ to Bookend India’s Ajanta-Ellora Festival (EXCLUSIVE) | https://variety.com/2026/film/festivals/javier-bardem-beloved-india-ajanta-ellora-festival-1236976806/
+- news | Variety | 2026-12-17 | Tom Holland’s Fred Astaire Biopic Delayed Due to Script; ‘Everybody’s Still Working On It,’ Says Sony’s Tom Rothman | https://variety.com/2026/film/news/tom-holland-fred-astaire-biopic-delayed-avengers-1236977638/
+- news | Variety | 2026-12-17 | Robin Williams and Dustin Hoffman Told ‘Hook’ Child Actor to ‘Get Out’ of Hollywood ‘While You Still Can,’ He Says: ‘I Ended Up Taking Their Advice’ | https://variety.com/2026/film/news/robin-williams-dustin-hoffman-hook-child-actor-hollywood-1236977653/
+- news | Variety | 2026-12-17 | Meryl Streep’s Aslan Is ‘Astonishing,’ Says ‘Narnia’ Director Greta Gerwig as Trailer Ignites Casting Backlash: That Voice Is ‘the Source of Everything’ | https://variety.com/2026/tv/news/meryl-streep-aslan-controversy-greta-gerwig-narnia-movie-1236977658/
+- news | Variety | 2026-12-17 | Adivi Sesh’s Agent Gopi Look in Spy Sequel ‘G2’ Unveiled by Emraan Hashmi, Wamiqa Gabbi | https://variety.com/2026/film/news/adivi-sesh-g2-spy-poster-emraan-hashmi-wamiqa-gabbi-1236977674/
+- news | Variety | 2026-12-17 | Shinkai Makoto Reveals ‘Suzume’ Follow-Up Is Titled ‘Window Between Us,’ Sets 2027 Japan Release | https://variety.com/2026/film/news/shinkai-makoto-suzume-follow-up-title-window-between-us-1236977683/
