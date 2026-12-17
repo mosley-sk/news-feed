@@ -1,4 +1,4 @@
-# culture — 2026-12-18 (Tokyo) — 56 items
+# culture — 2026-12-18 (Tokyo) — 79 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-17 | The more smart glasses I try, the more I think Apple Vision Pro got it right the first time | https://mashable.com/tech/opinion-apple-vision-pro-got-it-right
@@ -37,6 +37,9 @@
 - news | Mashable | 2026-12-17 | The Third Parent trailer teases a nightmarish home invasion | https://mashable.com/entertainment/the-third-parent-trailer
 - news | Mashable | 2026-12-17 | Google is fixing a major issue with Pixel 11 Magic Capture | https://mashable.com/tech/google-pixel-11-photos-magic-capture-24-hour-warning
 - news | Mashable | 2026-12-17 | Microsoft explains what caused weekend Azure outage | https://mashable.com/tech/microsoft-explains-azure-outage-dec-2026
+- news | Mashable | 2026-12-17 | Netflixs The Sticks revives debate over turning real-life tragedy into TV | https://mashable.com/life/netflix-the-sticks-humboldt-broncos-backlash
+- news | Mashable | 2026-12-17 | Samsung is reportedly developing the Galaxy Trifold 2 with wider display | https://mashable.com/tech/samsung-galaxy-trifold-2-wider-display-rumor-leak
+- news | Mashable | 2026-12-17 | Anthropic asks scientists to put Claudes biology ideas to the test | https://mashable.com/tech/anthropic-claude-conjectures-biology-grants
 - news | Polygon | 2026-12-17 | When to Take a Bathroom Break During 'Avengers: Doomsday' Without Missing Anything Big | https://www.polygon.com/avengers-doomsdays-funniest-joke-is-your-cue-to-use-the-restroom/
 - news | Polygon | 2026-12-17 | The Game Awards 2026 Officially Set Massive New Viewership Record | https://www.polygon.com/game-awards-tga-2026-viewers-numbers/
 - news | Polygon | 2026-12-17 | All Cheat Codes in GTA 6 | https://www.polygon.com/gta-6-cheat-codes-list-unlock/
@@ -47,6 +50,16 @@
 - news | Polygon | 2026-12-17 | Sega’s Massive Like a Dragon Spinoff Is Officially Playable Now Ahead of 2027 Release | https://www.polygon.com/stranger-than-heaven-playable-prologue-released/
 - news | Polygon | 2026-12-17 | Steven Spielberg's Sci-Fi Box Office Flop Gets a Second Life as an Awards Contender | https://www.polygon.com/2026-screen-awards-nominees/
 - news | Polygon | 2026-12-17 | Life Is Strange’s Spiritual Successor Officially Lands a TV Show | https://www.polygon.com/lost-records-bloom-and-rage-tv-show-announced-life-is-strange-dont-nod/
+- news | Polygon | 2026-12-17 | Should Lucia accept the steroids during 'Making Gainz' in GTA 6? | https://www.polygon.com/gta-6-making-gainz-steroids-accept-or-refuse/
+- news | Polygon | 2026-12-17 | GTA 6 Mod Adds Number One Fan Request That May Never Officially Happen | https://www.polygon.com/gta-6-homestead-mod-buy-apartment-houses-properties-adopt-pet-pc/
+- news | Polygon | 2026-12-17 | HBO's Harry Potter Series Officially Gives Dolly Parton, Prince and David Bowie a Place in Hogwarts | https://www.polygon.com/harry-potter-tv-show-dolly-parton-prince-david-bowie-hogwarts/
+- news | Polygon | 2026-12-17 | What Is Battleworld? Avengers: Doomsday’s Patchwork Planet Explained | https://www.polygon.com/avengers-doomsdaywhat-is-battleworld-secret-wars-comics/
+- news | Polygon | 2026-12-17 | ‘Avengers: Doomsday’ Couldn’t Break Doctor Doom’s 30-Year Movie Curse | https://www.polygon.com/avengers-doomsday-doctor-doom-fantastic-four-live-action-movie-curse/
+- news | Polygon | 2026-12-17 | Steam's Winter Sale Is Live With the Last Good PC Gaming Sale of 2026 | https://www.polygon.com/steam-winter-sale-best-discounts-price-cut-goty-game-picks/
+- news | Polygon | 2026-12-17 | 5 Funniest ‘Far Side’ Comics About the Meaning of Life | https://www.polygon.com/best-far-side-comics-about-the-meaning-of-life/
+- news | Polygon | 2026-12-17 | A Near-Perfect Zombie Classic Is About to Leave Streaming | https://www.polygon.com/train-to-busan-leaving-peacock-december-2026/
+- news | Polygon | 2026-12-17 | Marvel's Baldur's Gate 3 Alternative Is Basically Free on Steam Right Now | https://www.polygon.com/marvels-midnight-suns-discount-steam-xbox/
+- news | Polygon | 2026-12-17 | Jurassic World Director Officially Tackles Attack on Titan Movie | https://www.polygon.com/attack-on-titan-movie-news-jurassic-world-director/
 - news | Rolling Stone | 2026-12-17 | Real Young and Lazy Horse Are Ready to Conquer the World | https://www.rollingstone.com/music/music-features/real-young-lazy-horse-conquer-the-world-1235677346/
 - news | Rolling Stone | 2026-12-17 | Sling TV Review: A Flexible, Affordable Way to Free Yourself from Cable for Good | https://www.rollingstone.com/product-recommendations/streaming/sling-tv-honest-review-983670/
 - news | Rolling Stone | 2026-12-17 | Harvey Goldsmith, Famed British Concert Promoter and Live Aid Organizer, Dead at 80 | https://www.rollingstone.com/music/music-news/harvey-goldsmith-live-aid-concert-promoter-dead-obit-1235678044/
@@ -57,3 +70,13 @@
 - news | Rolling Stone | 2026-12-17 | DIRECTV Is Offering Family-Friendly Channels for Just $16 a Month for the First Two Months | https://www.rollingstone.com/product-recommendations/streaming/directv-mykids-genre-pack-channels-price-deals-1235677470/
 - news | Rolling Stone | 2026-12-17 | The Best Infrared Saunas to Relax and Recharge at Home | https://www.rollingstone.com/product-recommendations/lifestyle/best-infrared-saunas-1234932135/
 - news | Rolling Stone | 2026-12-17 | Watch Phoebe Bridgers Reimagine ‘Lost Weekend’ Tracks in Ethereal ‘Live at Electric Lady’ Set | https://www.rollingstone.com/music/music-news/phoebe-bridgers-electric-lady-1235678126/
+- news | Rolling Stone | 2026-12-17 | Stevie Wonder’s Fight to Establish Martin Luther King Jr. Day to Be New Documentary | https://www.rollingstone.com/music/music-news/stevie-wonder-martin-luther-king-jr-day-documentary-1235678396/
+- news | Rolling Stone | 2026-12-17 | ‘Smuggling Happens’: Lutnick Throws Up Hands as Senators Grill Him on Nvidia Fiasco | https://www.rollingstone.com/politics/politics-news/howard-lutnick-senate-hearing-nvidia-scandal-1235678462/
+- news | Rolling Stone | 2026-12-17 | The Best Quarter Zips for Men, Tested by a Finance Bro | https://www.rollingstone.com/product-recommendations/style/best-quarter-zips-for-men-to-buy-online-1235542079/
+- news | Rolling Stone | 2026-12-17 | Where to Buy Tickets to the Eagles’ Sphere Residency | https://www.rollingstone.com/product-recommendations/tickets/how-to-buy-eagles-tickets-online-las-vegas-sphere-residency-1235048082/
+- news | Rolling Stone | 2026-12-17 | James Taylor on Massachusetts Home Burned Down in Fire: ‘A Total Loss’ | https://www.rollingstone.com/music/music-news/james-taylor-massachusetts-home-burned-down-fire-total-loss-1235678460/
+- news | Rolling Stone | 2026-12-17 | Michael Stipe Previews New Song ‘I’m the Charge,’ Launches Website | https://www.rollingstone.com/music/music-news/michael-stipe-new-song-im-the-charge-solo-album-1235678498/
+- news | Rolling Stone | 2026-12-17 | Elton John’s New Non-Alcoholic Sparkling Wine Is Light, Bright, and Merry | https://www.rollingstone.com/product-recommendations/lifestyle/elton-john-sparkling-wine-alcohol-free-zero-blanc-de-blancs-1235678192/
+- news | Rolling Stone | 2026-12-17 | 50 Years of Gilberto Santa Rosa: Salsa Legend Announces Tour, New EPs, and a Musical | https://www.rollingstone.com/music/music-latin/gilberto-santa-rosa-tour-new-music-interview-1235678472/
+- news | Rolling Stone | 2026-12-17 | Olivia Rodrigo Announces Third Man Records Live Album | https://www.rollingstone.com/music/music-news/olivia-rodrigo-third-man-records-live-album-book-of-love-1235678644/
+- news | Rolling Stone | 2026-12-17 | ‘People Can Relate to the Truth’: Mississippi Blues Trail Marks 20 Years | https://www.rollingstone.com/music/music-features/mississippi-blues-trail-bucket-list-tourism-1235677568/

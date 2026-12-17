@@ -1,4 +1,4 @@
-# space — 2026-12-18 (Tokyo) — 10 items
+# space — 2026-12-18 (Tokyo) — 13 items
 # kind | source | published | title | link
 
 - institute | ESA top news | 2026-12-17 | Hera closes in on worldlet in motion | https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion
@@ -8,6 +8,9 @@
 - news | Space.com | 2026-12-17 | ULA starts preparing Atlas V rocket for new Starliner mission to the ISS | https://www.space.com/space-exploration/launches-spacecraft/ula-starts-preparing-atlas-v-rocket-for-new-starliner-mission-to-the-iss
 - news | Space.com | 2026-12-17 | Satellites spot hidden wildfires in the Amazon | Space photo of the day for Dec. 17, 2026 | https://www.space.com/astronomy/earth/satellites-spot-hidden-wildfires-in-the-amazon-space-photo-of-the-day-for-dec-17-2026
 - news | Space.com | 2026-12-17 | Powerful Ariane 6 rocket launching European weather satellite to orbit today: Watch it live | https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-va272-launch-european-weather-satellite
+- news | Space.com | 2026-12-17 | This stunning sci-fi short about an alien and an astronaut will break your heart in just 11 minutes (video) | https://www.space.com/entertainment/space-movies-shows/this-stunning-sci-fi-short-about-an-alien-and-an-astronaut-will-break-your-heart-in-just-11-minutes-video
+- news | Space.com | 2026-12-17 | 'Dune: Part 3' wraps up Denis Villeneuve's trilogy, but it was nearly directed by another famous filmmaker | https://www.space.com/entertainment/space-movies-shows/dune-part-3-wraps-up-denis-villeneuves-trilogy-but-it-was-nearly-directed-by-another-famous-filmmaker
+- news | Space.com | 2026-12-17 | On this day in space! Dec. 17, 2012: NASA's twin GRAIL spacecraft crash into the moon after running out of fuel | https://www.space.com/space-exploration/on-this-day-in-space-dec-17-2012-nasas-twin-grail-spacecraft-crash-into-the-moon-after-running-out-of-fuel
 - news | SpaceNews | 2026-12-17 | Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission | https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/
 - news | SpaceNews | 2026-12-17 | Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem | https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/
 - news | SpaceNews | 2026-12-17 | Using space to fix the weather forecast with Rei Goffer | https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/

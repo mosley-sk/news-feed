@@ -1,4 +1,4 @@
-# world — 2026-12-18 (Tokyo) — 160 items
+# world — 2026-12-18 (Tokyo) — 183 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-17 | Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia | https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss
@@ -45,6 +45,15 @@
 - news | Al Jazeera | 2026-12-17 | ‘Small and fat’: Ronaldo accused of body shaming stadium steward | https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-cristiano-ronaldo-bullying-remark-steward-controversy?traffic_source=rss
 - news | Al Jazeera | 2026-12-17 | Iranian FM visits western Africa to build trade and security relations | https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss
 - news | Al Jazeera | 2026-12-17 | ‘You’re hurting your country’: Lutnick grilled over Nvidia scandal | https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | Dune 3: Why Hollywood embraces Islamic culture but erases its roots | https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_with-music-dnrexp-261216-is_dune_orientalist-171226?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | India and the EU sign landmark free trade agreement | https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | Congress overrides Trump’s Epstein files veto: What happens next? | https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report | https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | UN envoys demand Israeli withdrawal from Syria after peacekeepers killed | https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | US deputy ambassador to UN departs, leaving looming leadership gap | https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | US Census shows lowest migration rate in 72 years amid deportation blitz | https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | Newsweek sues OpenAI, alleging copyright violations in training its models | https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | Trump blasts Congress for overriding his Epstein files bill | https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss
 - news | BBC Asia | 2026-12-17 | Philippines' Sara Duterte has been impeached - what happens next? | https://www.bbc.co.uk/news/videos/cr20vvnp85nzo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-17 | Former fighter pilot extradited from Australia to face charges in US | https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-17 | Mitch McConnell portrait unveiled as veteran senator bows out of politics | https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss
@@ -60,6 +69,9 @@
 - news | BBC World | 2026-12-17 | Five countries first to receive cash from UN loss and damage climate fund | https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-17 | Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again | https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-17 | Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing | https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-17 | At least 13 killed by mudslide in Peruvian Andes | https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-17 | Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry | https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-17 | New Epstein files bill becomes law after US Congress overrides Trump veto | https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-16 | Could Trump push for military intervention in Cuba? | https://www.dw.com/en/could-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-17 | South African refugees in US live between hope and regret | https://www.dw.com/en/south-african-refugees-in-us-live-between-hope-and-regret/a-80247126?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-17 | Is China's AI boom starting to show signs of being a bubble? | https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-world-4025-rdf
@@ -108,10 +120,18 @@
 - news | France 24 | 2026-12-17 | Banksy: New artwork unveiled in Wales | https://www.france24.com/en/video/20261217-banksy-new-artwork-unveiled-in-wales
 - news | France 24 | 2026-12-17 | Comics to the rescue: The antidote for a post-literate world? | https://www.france24.com/en/tv-shows/the-debate/20261217-comics-to-the-rescue-the-antidote-for-a-post-literate-world
 - news | France 24 | 2026-12-17 | The publishing industry's next chapter: How AI is transforming the sector | https://www.france24.com/en/tv-shows/people-profit/20261217-the-publishing-industry-s-next-chapter-how-ai-is-transforming-the-sector
+- news | France 24 | 2026-12-17 | UK's Burnham wants to scrap 700-year old House of Lords. Here's what that means | https://www.france24.com/en/europe/20261217-uk-pm-burnham-presents-plan-to-scrap-700-year-old-house-of-lords
+- news | France 24 | 2026-12-17 | Tunisians mark uprising's anniversary with protests over deteriorating conditions | https://www.france24.com/en/tunisians-mark-uprising-s-anniversary-with-protests-over-deteriorating-conditions
+- news | France 24 | 2026-12-17 | US Congress override veto of Epstein bill | https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill
+- news | France 24 | 2026-12-17 | Lutnick grilled in US Senate over Nvidia scandal | https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal
+- news | France 24 | 2026-12-17 | Spanish police raid Vox headquarters in EU fraud investigation | https://www.france24.com/en/europe/20261217-spanish-police-raid-vox-headquarters-in-eu-fraud-investigation
+- news | France 24 | 2026-12-17 | Trump backs hypothetical Vance-Rubio joint ticket for 2028 presidential election | https://www.france24.com/en/americas/20261217-trump-backs-hypothetical-vance-rubio-joint-ticket-for-2028-presidential-election
+- news | France 24 | 2026-12-17 | Members of Cuba’s government seek US help to leave country, official says | https://www.france24.com/en/americas/20261217-members-of-cuba-government-seek-us-help-to-leave-country-official-says
 - news | NPR World | 2026-12-17 | Amid U.S. pressure, Cuba agrees to release over 700 prisoners | https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners
 - news | NPR World | 2026-12-17 | Four states are suing AI giants. New Mexico's attorney general explains why | https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez
 - news | NPR World | 2026-12-17 | Philippine senators find Sara Duterte guilty of having unexplained wealth | https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial
 - news | NPR World | 2026-12-17 | Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case | https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick
+- news | NPR World | 2026-12-17 | The EU fines TikTok $2 billion over its 'addictive' design | https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok
 - news | New York Times World | 2026-12-17 | Chimp Once Rescued From a Lab Is First to Receive a Pacemaker | https://www.nytimes.com/2026/12/17/science/chimpanzees-heart-pacemaker.html
 - news | New York Times World | 2026-12-17 | How a Bag-Switching Scam at a Toronto Airport Landed Flyers in Foreign Jails | https://www.nytimes.com/2026/12/17/world/americas/canada-pearson-airport-bag-tag-lawsuit.html
 - news | New York Times World | 2026-12-17 | The Financial Surveillance System Has a Gaping Hole the Shape of a Gold Bar | https://www.nytimes.com/2026/12/17/world/middleeast/gold-us-sanctions-how-finance-terror.html
@@ -127,6 +147,8 @@
 - news | New York Times World | 2026-12-17 | ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials | https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html
 - news | New York Times World | 2026-12-17 | Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers | https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html
 - news | New York Times World | 2026-12-17 | How Polluters Have Gone Unpunished Under Trump | https://www.nytimes.com/2026/12/17/climate/trump-pollution-epa.html
+- news | New York Times World | 2026-12-17 | Half a Century of Punk | https://www.nytimes.com/2026/12/17/world/punk-music-global-epstein-files.html
+- news | New York Times World | 2026-12-17 | Morocco Names Its First Ambassador to Israel, Prompting Praise and Outrage | https://www.nytimes.com/2026/12/17/world/middleeast/morocco-ambassador-israel.html
 - news | The Economist: The world this week | 2026-12-17 | Cartoon: Putin continues to challenge reality | https://www.economist.com/the-world-this-week/2026/12/17/cartoon-putin-continues-to-challenge-reality
 - news | The Economist: The world this week | 2026-12-17 | The world this year 2026 | https://www.economist.com/the-world-this-week/2026/12/17/the-world-this-year-2026
 - news | The Guardian World | 2026-12-17 | Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws | https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws
@@ -157,6 +179,7 @@
 - news | The Guardian World | 2026-12-17 | Six English authorities blocked from extraordinary council tax rises of up to 150% | https://www.theguardian.com/society/2026/dec/17/government-blocks-six-councils-extraordinary-council-tax-rises
 - news | The Guardian World | 2026-12-17 | Higher benefits will go to people who have paid into system under Burnham’s plan | https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan
 - news | The Guardian World | 2026-12-17 | Burnham plan to abolish Lords prompts concern from Buckingham Palace | https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace
+- news | The Guardian World | 2026-12-17 | Egypt to train new police force in Gaza after deal with Trump’s Board of Peace | https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump
 - official | UN News | 2026-12-17 | Security Council LIVE: From Golan to Gaza, Middle East remains on edge | https://news.un.org/feed/view/en/story/2026/12/1169019
 - official | UN News | 2026-12-17 | UN rights chief warns of humanitarian catastrophe in besieged Taiz | https://news.un.org/feed/view/en/story/2026/12/1169020
 - official | UN News | 2026-12-17 | Security Council LIVE: Bringing peacekeepers’ killers to justice | https://news.un.org/feed/view/en/story/2026/12/1169024

@@ -1,4 +1,4 @@
-# opensource — 2026-12-18 (Tokyo) — 23 items
+# opensource — 2026-12-18 (Tokyo) — 25 items
 # kind | source | published | title | link
 
 - news | 9to5Linux | 2026-12-17 | Valve Releases New Steam Client Update with Linux Fixes, Many Improvements | https://9to5linux.com/valve-releases-new-steam-client-update-with-linux-fixes-many-improvements
@@ -23,4 +23,6 @@
 - news | Phoronix | 2026-12-17 | AMD GFX1260 Appears In LLVM Git For Future AMD APU With Instinct 400 Like Capabilities | https://www.phoronix.com/news/AMD-GFX1260-LLVM
 - news | Phoronix | 2026-12-17 | systemd 263 Released With Initial Rust Code & Other New Additions | https://www.phoronix.com/news/systemd-263
 - news | Phoronix | 2026-12-17 | macOS 27 vs. Linux Performance With The Apple M4 On Gravity Linux | https://www.phoronix.com/review/macos-gravity-linux-m4
+- news | Phoronix | 2026-12-17 | Ubuntu 27.04 Snapshot 2 Released For Testing | https://www.phoronix.com/news/Ubuntu-27.04-Snapshot-2
+- news | Phoronix | 2026-12-17 | Intel Releases Slim Bootloader 26.06 With New Platform Support & Capabilities | https://www.phoronix.com/news/Slim-Bootloader-26.06
 - blog | Planet GNOME | 2026-12-11 | Peter Eisenmann: Fellowship Report November 2026 (Argonath) | https://blogs.gnome.org/p3732/fellowship-report-november-2026-argonath/

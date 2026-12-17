@@ -1,4 +1,4 @@
-# markets — 2026-12-18 (Tokyo) — 69 items
+# markets — 2026-12-18 (Tokyo) — 86 items
 # kind | source | published | title | link
 
 - news | CNBC Finance | 2026-12-17 | Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why | https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html
@@ -41,6 +41,15 @@
 - news | CNBC Top News | 2026-12-17 | OpenAI eyes retail investors in new job posting ahead of expected IPO | https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html
 - news | CNBC Top News | 2026-12-17 | Nvidia options did something interesting during Lutnick's testimony | https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html
 - news | CNBC Top News | 2026-12-17 | Citi upgrades this dollar store on low-income spending improvement as wealthy take hit from stagnant market | https://www.cnbc.com/2026/12/17/dollar-general-is-bound-for-a-boost-in-2027-citi-says.html
+- news | CNBC Top News | 2026-12-17 | Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions | https://www.cnbc.com/investingclub/2026/12/17/cramers-kimberly-clark-buy-level-plus-amazons-trillion-dollar-ambitions.html
+- news | CNBC Top News | 2026-12-17 | Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know | https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html
+- news | CNBC Top News | 2026-12-17 | Bonds could have a ‘sneakily good year’ in 2027. Where to invest now. | https://www.cnbc.com/2026/12/17/credit-market-outlook-2027.html
+- news | CNBC Top News | 2026-12-17 | Cyberattacks disrupt unemployment claims and payments. Here’s where workers face delays | https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html
+- news | CNBC Top News | 2026-12-17 | 'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel | https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html
+- news | CNBC Top News | 2026-12-17 | GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts | https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html
+- news | CNBC Top News | 2026-12-17 | Micron beats on earnings as revenue more than quadruples. Stock still drops | https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html
+- news | CNBC Top News | 2026-12-17 | Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide | https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html
+- news | CNBC Top News | 2026-12-17 | FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S. | https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html
 - official | ECB press | 2026-12-17 | Monetary policy decisions | https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html
 - official | ECB press | 2026-12-17 | Christine Lagarde, Boris Vujčić: Monetary policy statement | https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html
 - official | Federal Reserve press releases | 2026-12-17 | Federal Reserve Board issues enforcement action with former employee of Heritage State Bank | https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm
@@ -56,6 +65,9 @@
 - news | MarketWatch Top Stories | 2026-12-17 | Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing | https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-17 | Cybersecurity stocks could see another huge year in 2027 — and these three are favored picks | https://www.marketwatch.com/story/cybersecurity-stocks-could-see-another-huge-year-in-2027-and-these-three-are-favored-picks-3626acb9?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-17 | Microsoft is one of the best software stocks to own heading into next year, Morgan Stanley says | https://www.marketwatch.com/story/microsoft-is-one-of-the-best-software-stocks-to-own-heading-into-next-year-morgan-stanley-says-956db99d?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-17 | How Friday’s record $9 trillion ‘triple witching’ could clear a path for a monster year-end rally | https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-17 | Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest | https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-17 | For the first time since the 1930s, more people left the U.S. than moved here. Here’s what it means for Social Security. | https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-17 | Stock Market Today: Nasdaq Jumps on Tech Optimism | https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-17 | The Search for Value in the Stock Market Has Become Really Weird | https://www.wsj.com/finance/stocks/the-search-for-value-in-the-stock-market-has-become-really-weird-2cae9248?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-17 | The Investment Bargain for Those Who Think the Fed Will Fail on Inflation | https://www.wsj.com/finance/investing/the-investment-bargain-for-those-who-think-the-fed-will-fail-on-inflation-cc363e22?mod=rss_markets_main
@@ -70,3 +82,8 @@
 - news | WSJ Markets | 2026-12-17 | Canada Producer Prices Drop 2.9% in November | https://www.wsj.com/economy/canada-producer-prices-drop-2-9-in-november-ed6866eb?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-17 | Micron to Invest $25B in Advanced Packing Site in New York | https://www.wsj.com/tech/micron-to-invest-25b-in-advanced-packing-site-in-new-york-64348149?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-17 | Canada’s Bank Regulator Maintains Capital Buffer for Country’s Big Banks | https://www.wsj.com/finance/banking/canadas-bank-regulator-maintains-capital-buffer-for-countrys-big-banks-7804ca48?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-17 | Tech Stocks Surge | https://www.wsj.com/finance/stocks/tech-stocks-surge-5a3528f9?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-17 | ‘The Madness of Markets’ Review: The Psychology of Investors | https://www.wsj.com/finance/investing/the-madness-of-markets-review-the-psychology-of-investors-5294923b?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-17 | Tech Stocks Soar as Investors Rush Back in to AI | https://www.wsj.com/finance/stocks/tech-stocks-soar-as-investors-rush-back-in-to-ai-7e43c5a9?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-17 | U.S. Stocks Surge as AI Optimism Rekindles | https://www.wsj.com/finance/stocks/u-s-stocks-surge-as-ai-optimism-rekindles-4ada0905?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-17 | See How Much Nvidia Stock Is Held by Members of Congress | https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_markets_main

@@ -1,4 +1,4 @@
-# other — 2026-12-18 (Tokyo) — 9 items
+# other — 2026-12-18 (Tokyo) — 11 items
 # kind | source | published | title | link
 
 - news | Aeon essays | 2026-12-17 | The afterlife of certainty | https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide
@@ -10,3 +10,5 @@
 - news | Atlas Obscura | 2026-12-17 | A Holiday Guest’s Guide to Calgary: What to Do and What to Bring | https://www.atlasobscura.com/articles/calgary-holiday-guest-guide
 - news | Atlas Obscura | 2026-12-17 | A Holiday Guest’s Guide to Vancouver: What to Do and What to Bring | https://www.atlasobscura.com/articles/vancouver-holiday-guest-guide
 - news | Atlas Obscura | 2026-12-17 | Model of the Grand Hotel in Scarborough, England | https://www.atlasobscura.com/places/model-of-the-grand-hotel
+- news | Atlas Obscura | 2026-12-17 | Typewriter Muse in Riverside, California | https://www.atlasobscura.com/places/typewriter-muse
+- news | Atlas Obscura | 2026-12-17 | Pearl S. Buck National Historic Landmark in Perkasie, Pennsylvania | https://www.atlasobscura.com/places/pearl-s-buck-national-historic-landmark

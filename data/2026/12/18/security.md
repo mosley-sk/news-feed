@@ -1,4 +1,4 @@
-# security — 2026-12-18 (Tokyo) — 22 items
+# security — 2026-12-18 (Tokyo) — 33 items
 # kind | source | published | title | link
 
 - news | BleepingComputer | 2026-12-17 | New GhostBroker Android malware uses 133 exploits to root devices | https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/
@@ -10,6 +10,11 @@
 - news | BleepingComputer | 2026-12-17 | FTC seeks $1 billion Google settlement over children’s Gemini privacy | https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/
 - news | BleepingComputer | 2026-12-17 | PHP fixes two critical RCE flaws in Apache mod_php | https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/
 - news | BleepingComputer | 2026-12-17 | Germany sends Android device alerts to Keenadu malware victims | https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/
+- news | BleepingComputer | 2026-12-17 | Redis suffers security breach exposing customer database backups | https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/
+- news | BleepingComputer | 2026-12-17 | Booking.com warns of third-party breach exposing ID verification data | https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/
+- blog | Cisco Talos | 2026-12-17 | Pour one out for our incident response friends | https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/
+- news | Dark Reading | 2026-12-17 | What We Missed: Chinese Code Found in Air Force's Platform One | https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one
+- news | Dark Reading | 2026-12-17 | Abbott Suffers 14M+ Data Breach & Class 1 Device Recall | https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall
 - official | IPA Japan | 2026-12-16 | 【再度周知】IISとASP.NETに関連する脆弱性「NemesIIS」（CVE-2026-142748）に関する対応について | https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html
 - blog | Malwarebytes | 2026-12-17 | Inside the AI deepfake tool that turns your photos into nudes | https://www.malwarebytes.com/blog/threat-intel/2026/12/inside-the-ai-deepfake-tool-that-turns-your-photos-into-nudes
 - blog | Malwarebytes | 2026-12-17 | Your private conversation could end up on someone else’s Apple Watch | https://www.malwarebytes.com/blog/privacy/2026/12/your-private-conversation-could-end-up-on-someone-elses-apple-watch
@@ -23,3 +28,9 @@
 - news | SecurityWeek | 2026-12-17 | Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability | https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/
 - news | SecurityWeek | 2026-12-17 | US Justice Department Reportedly Hacked via NemesIIS Vulnerability | https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/
 - news | SecurityWeek | 2026-12-17 | Redis Development Systems Hacked, Customer Data Exposed | https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/
+- news | SecurityWeek | 2026-12-17 | PHP Security Updates Resolve Critical Code Execution Vulnerabilities | https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/
+- news | The Record | 2026-12-17 | Suspected Chinese hackers use Telegram to target organization in Belarus | https://therecord.media/belarus-silver-fox-china-malware
+- news | The Record | 2026-12-17 | Google agrees to $1 billion fine for requiring AI search for children | https://therecord.media/google-ai-overview-ftc
+- news | The Record | 2026-12-17 | House votes to extend powerful surveillance law, but faces obstacles in Senate | https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate
+- news | The Record | 2026-12-17 | Canada’s Alberta province says citizen data stolen during cyberattack | https://therecord.media/canada-alberta-cyberattack-data
+- news | The Record | 2026-12-17 | Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say | https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat

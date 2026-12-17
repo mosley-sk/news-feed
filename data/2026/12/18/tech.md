@@ -1,4 +1,4 @@
-# tech — 2026-12-18 (Tokyo) — 131 items
+# tech — 2026-12-18 (Tokyo) — 163 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-17 | Give the Gift of Independent Tech Journalism | https://www.404media.co/give-the-gift-of-independent-tech-journalism/
@@ -17,28 +17,39 @@
 - news | Ars Technica | 2026-12-17 | TikTok fined $2 billion—largest yet under strict EU tech law | https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/
 - news | Ars Technica | 2026-12-17 | LG announces "AI sidekick" software for its 2027 monitors | https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/
 - news | Ars Technica | 2026-12-17 | Apple and Micron announce $8.5 billion deal for American-made memory | https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/
+- news | Ars Technica | 2026-12-17 | Celebrate the holidays with this nanoscale Christmas tree | https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/
+- news | Ars Technica | 2026-12-17 | OpenAI reportedly delays smart speaker as it mulls potential business use | https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/
 - news | Hacker News (200+ points) | 2026-12-13 | 2027 is prime year | https://community.wolfram.com/t/2027-is-prime-year/28811
 - news | Hacker News (200+ points) | 2026-12-15 | FreeBSD 15.2 | https://www.freebsd.org/releases/15.2R/relnotes/
 - news | Hacker News (200+ points) | 2026-12-16 | Internet Friends | https://xkcd.com/3338/
+- news | Hacker News (200+ points) | 2026-12-17 | Google Search now forcing login after 30 results | https://www.seroundtable.com/google-search-login-30-results-42783.html
 - news | Hacker News (200+ points) | 2026-12-17 | PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5' | https://www.pgbouncer.org/changelog.html#pgbouncer-126x
+- news | Hacker News (200+ points) | 2026-12-17 | Unshredding the Epstein Files | https://thijs.net/posts/epstein-files-unshredded
+- news | Hacker News (200+ points) | 2026-12-17 | Reflections on xkcd's “Internet Friends” | https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/
 - news | Hacker News (200+ points) | 2026-12-17 | Opus5.5 safeguards trigger when asking about Huawei GPU and local models | https://news.ycombinator.com/item?id=50933107
+- news | Hacker News (200+ points) | 2026-12-17 | CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection | https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp
 - news | Hacker News (200+ points) | 2026-12-17 | Ask HN: Google disabled my company's billing mail out of the blue | https://news.ycombinator.com/item?id=50936177
 - news | Hacker News (200+ points) | 2026-12-17 | Bill C-22's passage is a generational mistake | https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake
 - news | Hacker News (200+ points) | 2026-12-17 | OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM | https://opencode.ai/changelog/v2.6.0
 - news | Hacker News (200+ points) | 2026-12-17 | Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists | https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists
 - news | Hacker News (200+ points) | 2026-12-17 | Mistral 5 Flash and Nano | https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7
 - news | Hacker News (200+ points) | 2026-12-17 | Claude Conjectures | https://www.anthropic.com/conjectures
+- news | Hacker News (200+ points) | 2026-12-17 | 1Password autofill leaked name, email and partial card numbers | https://www.terra.security/blog/1leak-1password-autofill-leak
 - news | Hacker News (200+ points) | 2026-12-17 | Mistral 5 Nano and Flash | https://mistral.ai/news/mistral-5/
 - blog | Hugging Face blog | 2026-12-17 | SmolSwarm: learning to collaborate through self-distillation | https://huggingface.co/blog/smolswarm
 - blog | Hugging Face blog | 2026-12-17 | Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness | https://huggingface.co/blog/mapping-evaluation-ecosystem
 - blog | Hugging Face blog | 2026-12-17 | Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch | https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2
 - blog | Hugging Face blog | 2026-12-17 | Adding segmentation and text-free pointing to vLLM for Molmo 3 | https://huggingface.co/blog/allenai/molmo3-vllm
+- blog | Hugging Face blog | 2026-12-17 | Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents | https://huggingface.co/blog/nvidia/nemotron-decide-handoff
 - news | MIT Technology Review | 2026-12-17 | These 10 charts show what changed in AI in 2026 | https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/
 - news | MIT Technology Review | 2026-12-17 | Why is the world so worried about China’s control of rare earths? | https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/
 - news | MIT Technology Review | 2026-12-17 | The Download: AI’s year in 10 charts and China’s grip on rare earths | https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/
 - news | MIT Technology Review | 2026-12-17 | Longevity seekers are usually the bad guys. One couple wants to flip the script. | https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/
 - blog | OpenAI news | 2026-12-17 | PerfectTed is making AI everyone’s advantage | https://openai.com/business/customer-stories/perfectted
 - blog | OpenAI news | 2026-12-17 | Global post-election report | https://openai.com/index/global-post-election-report
+- blog | Simon Willison | 2026-12-17 | re2-pyodide v1.1.20261208 | https://simonwillison.net/2026/Dec/17/re2-pyodide/
+- blog | Simon Willison | 2026-12-17 | datasette-enrichments-re2 0.2a0 | https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/
+- blog | Simon Willison | 2026-12-17 | Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) | https://simonwillison.net/2026/Dec/17/datasette-paper/
 - news | TechCrunch | 2026-12-17 | Cybersecurity leaders are not alright | https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/
 - news | TechCrunch | 2026-12-17 | Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’ | https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/
 - news | TechCrunch | 2026-12-17 | Spotify now lets users upload and stream their own audio across devices | https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/
@@ -58,6 +69,11 @@
 - news | TechCrunch | 2026-12-17 | Google Finance lands on iPhone with a dedicated iOS app | https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/
 - news | TechCrunch | 2026-12-17 | Small pipes could be a big business—if Autofac can automate it | https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/
 - news | TechCrunch | 2026-12-17 | Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China | https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/
+- news | TechCrunch | 2026-12-17 | Lutnick stands by embattled Nvidia CEO Jensen Huang | https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/
+- news | TechCrunch | 2026-12-17 | Mercor acknowledges customers paused projects after security incident | https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/
+- news | TechCrunch | 2026-12-17 | VW spinoff Scout Motors will build an off-road Audi for the US market | https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/
+- news | TechCrunch | 2026-12-17 | Grok offered suicide advice to a man who gambled away his savings, lawsuit says | https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/
+- news | TechCrunch | 2026-12-17 | Tesla Cybercab crash in Texas comes amid robotaxi expansion | https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/
 - news | Techmeme | 2026-12-17 | Taiwanese media: Foxconn says it fired all staff at subsidiary Ingrasys implicated in an alleged scheme to steal and smuggle Nvidia chips to China and Hong Kong (Bloomberg) | https://www.techmeme.com/261217/p24#a261217p24
 - news | Techmeme | 2026-12-17 | Taiwanese media: ~100 Nvidia chips were stolen from Foxconn subsidiary Ingrasys' factory and sold into Hong Kong and China, with 10+ people allegedly involved (Wen-Yee Lee/Reuters) | https://www.techmeme.com/261217/p25#a261217p25
 - news | Techmeme | 2026-12-17 | Citizen Lab says a now-patched zero-click exploit targeted WeChat and Weixin's Android apps via friend requests, linking it to Israeli spyware company Candiru (Wired) | https://www.techmeme.com/261217/p26#a261217p26
@@ -91,6 +107,12 @@
 - news | Techmeme | 2026-12-17 | Internal memo: Chief Product Officer Chris Cox lays out Meta's 2027 AI agenda, including Muse for large companies in H1, new AI devices, and WhatsApp AI agents (Jyoti Mann/The Information) | https://www.techmeme.com/261217/p54#a261217p54
 - news | Techmeme | 2026-12-17 | Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people's lips from video footage, and more (Robert Hart/The Verge) | https://www.techmeme.com/261217/p55#a261217p55
 - news | Techmeme | 2026-12-17 | AT&T agrees to pay $59M to settle allegations from 43 state AGs that it failed to protect customer data in a 2019-2020 breach of 70M+ records and a 2024 breach (Elias Schisgall/Wall Street Journal) | https://www.techmeme.com/261217/p56#a261217p56
+- news | Techmeme | 2026-12-17 | Deel faces backlash over a new service that negotiates staff exits and covers up to $75K per worker in settlement and legal costs for employer-of-record clients (CTech) | https://www.techmeme.com/261217/p57#a261217p57
+- news | Techmeme | 2026-12-17 | Perplexity launches Perplexity for Engineering, a coding agent that works across local, remote, and cloud environments and lets users switch AI models mid-task (Perplexity) | https://www.techmeme.com/261217/p58#a261217p58
+- news | Techmeme | 2026-12-17 | Micron reports Q1 revenue up 366% YoY to $63.61B, above $62.12B est., net income up 801% YoY to $47.2B, and projects Q2 revenue above estimates (Katie Tarasov/CNBC) | https://www.techmeme.com/261217/p59#a261217p59
+- news | Techmeme | 2026-12-17 | The NY City Council approves the Delivery Protection Act, which regulates how Amazon hires delivery workers; most changes take effect 360 days after enactment (Brent D. Griffiths/Business Insider) | https://www.techmeme.com/261217/p60#a261217p60
+- news | Techmeme | 2026-12-17 | Howard Lutnick says he expects a rule within weeks requiring chipmakers to add "location verification software" to chips and "shut down" chips that reach China (Reuters) | https://www.techmeme.com/261217/p61#a261217p61
+- news | Techmeme | 2026-12-17 | Block agrees to pay $964M to settle a DOJ probe over claims it violated anti-money laundering laws by failing to effectively police transactions on its Cash App (Reuters) | https://www.techmeme.com/261217/p62#a261217p62
 - news | The Register | 2026-12-16 | AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit | https://www.theregister.com/legal/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165
 - news | The Register | 2026-12-17 | Kids' card details caught up in HyperJar payment processor breach | https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049
 - news | The Register | 2026-12-17 | Windows kept orphaned notification icons hanging around to shame badly behaved apps | https://www.theregister.com/offbeat/2026/12/17/windows-kept-orphaned-notification-icons-hanging-around-to-shame-badly-behaved-apps/5317074
@@ -105,6 +127,11 @@
 - news | The Register | 2026-12-17 | OVHcloud workers turn up the heat over sweltering datacenters | https://www.theregister.com/off-prem/2026/12/17/ovhcloud-workers-turn-up-the-heat-over-sweltering-datacenters/5317365
 - news | The Register | 2026-12-17 | Oracle squashes critical database bug that's been lurking since 2002 | https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373
 - news | The Register | 2026-12-17 | US power grid operator warns of rolling blackouts next summer due to datacenter electricity demand | https://www.theregister.com/on-prem/2026/12/17/us-power-grid-operator-warns-of-rolling-blackouts-next-summer-due-to-datacenter-electricity-demand/5317437
+- news | The Register | 2026-12-17 | China can have our AI chip hand-me-downs when we've outgrown them, says Uncle Sam's bean counter | https://www.theregister.com/public-sector/2026/12/17/china-can-have-our-ai-chip-hand-me-downs-when-weve-outgrown-them-says-uncle-sams-bean-counter/5317454
+- news | The Register | 2026-12-17 | Imagine a social network without the surveillance | https://www.theregister.com/security/2026/12/17/nodle-uses-mutual-contact-discovery-mcd-protocol-to-create-a-social-network-without-the-surveillance/5317494
+- news | The Register | 2026-12-17 | Pirated book search index Anna's Archive sunk after 'enforcement action' | https://www.theregister.com/offbeat/2026/12/17/pirated-book-search-index-annas-archive-sunk-after-enforcement-action/5317504
+- news | The Register | 2026-12-17 | OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements | https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387
+- news | The Register | 2026-12-17 | Spyware maker vibe coded a zero-click exploit in WeChat | https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501
 - news | The Verge | 2026-12-17 | Google is limiting Search results for users who aren’t signed in | https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in
 - news | The Verge | 2026-12-17 | Tesla spent 2026 quietly quitting the car business | https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab
 - news | The Verge | 2026-12-17 | Your Govee smart Christmas lights could have given a hacker your home address | https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks
@@ -120,6 +147,9 @@
 - news | The Verge | 2026-12-17 | People are going viral turning GPT-6.3 Astra into a surveillance machine | https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine
 - news | The Verge | 2026-12-17 | The latest MacBook Air is now as cheap as it was on Black Friday | https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale
 - news | The Verge | 2026-12-17 | Hoto’s electric PixelDrive screwdriver is matching its lowest price to date | https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale
+- news | The Verge | 2026-12-17 | I’ve tested many Switch 2 controllers, and these are the best | https://www.theverge.com/tech/791574/best-switch-2-controllers
+- news | The Verge | 2026-12-17 | Congress found a guy they’re madder at than Jensen Huang | https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing
+- news | The Verge | 2026-12-17 | Googlebooks are getting a new Apps Lab for running Linux apps | https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab
 - news | Wired | 2026-12-17 | These Couples Therapists Think AI Can Help Solve Your Relationship Crisis | https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/
 - news | Wired | 2026-12-17 | ‘Dune: Part Three’ Is Fan Fiction. And That’s a Good Thing | https://www.wired.com/story/dune-part-three-is-fan-fiction-and-thats-a-good-thing/
 - news | Wired | 2026-12-17 | Dell XPS 13 vs. MacBook Air: More Similar Than You Might Think | https://www.wired.com/story/dell-xps-13-vs-macbook-air/
@@ -132,3 +162,5 @@
 - news | Wired | 2026-12-17 | Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s | https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/
 - news | Wired | 2026-12-17 | Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years | https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/
 - news | Wired | 2026-12-17 | Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own | https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/
+- news | Wired | 2026-12-17 | An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him | https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/
+- news | Wired | 2026-12-17 | Why Do Feds Care About AI Researchers’ Sex Lives? | https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/

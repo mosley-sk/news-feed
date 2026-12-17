@@ -1,14 +1,29 @@
-# computing — 2026-12-18 (Tokyo) — 39 items
+# computing — 2026-12-18 (Tokyo) — 60 items
 # kind | source | published | title | link
 
 - news | INTERNET Watch | 2026-12-17 | ヤマハのWi-Fiアクセスポイント7製品に複数の脆弱性、対策ファームウェアへのアップデートを 「WLX202」は使用を停止し買い替えの検討を | https://internet.watch.impress.co.jp/docs/news/2165733.html
+- news | INTERNET Watch | 2026-12-17 | “つながる体感5年連続No.1”の秘訣は「2.6GHz帯」と「低遅延」、KDDIが通信品質改善の取り組みを説明 AI制御の仮想化基地局など新施策も | https://internet.watch.impress.co.jp/docs/news/2165768.html
+- news | INTERNET Watch | 2026-12-17 | キヤノン、「プリンターEDR」に脅威情報をMicrosoft Defender・Microsoft Sentinelと連携する機能を提供 | https://internet.watch.impress.co.jp/docs/news/2165712.html
+- news | INTERNET Watch | 2026-12-17 | AI時代もユーザーの手元に「簡単、安心、快適」を！ 横浜の新拠点で未来を見据える～エレコム PCデスクから出発した同社が、通信機器でも追求する「手触り」の価値 | https://internet.watch.impress.co.jp/docs/special/30thinterview/2162265.html
+- news | INTERNET Watch | 2026-12-17 | 高齢者向けテレビ電話サービス「ちかく」、1つのアプリで複数台の端末を管理できる「複数台管理機能」 | https://internet.watch.impress.co.jp/docs/news/2165814.html
 - news | MacRumors | 2026-12-17 | Apple Expands Self Service Repair Program to India | https://www.macrumors.com/2026/12/17/apple-expands-self-service-repair-to-india/
 - news | MacRumors | 2026-12-17 | Epic Games Claims Apple Withheld Hundreds of App Store Documents | https://www.macrumors.com/2026/12/17/epic-says-apple-withheld-documents/
 - news | MacRumors | 2026-12-17 | Apple Watch Series 12 Ceramic and Titanium Models Get Big Discounts Ahead of Christmas | https://www.macrumors.com/2026/12/17/apple-watch-series-12-ceramic-titanium/
 - news | MacRumors | 2026-12-17 | The Six Most Notable Apple Products Discontinued in 2026 | https://www.macrumors.com/2026/12/17/six-apple-products-discontinued-this-year/
 - news | MacRumors | 2026-12-17 | Apple Sports App Updated With These New Features | https://www.macrumors.com/2026/12/17/apple-sports-app-updated-with-these-new-features/
 - news | MacRumors | 2026-12-17 | Apple Begins Testing iOS 27.3.1 Update for iPhones | https://www.macrumors.com/2026/12/17/apple-testing-ios-27-3-1/
+- news | MacRumors | 2026-12-17 | First iOS 27.4 and macOS Golden Gate 27.4 Public Betas Now Available | https://www.macrumors.com/2026/12/17/apple-seeds-first-ios-27-4-public-beta/
+- news | MacRumors | 2026-12-17 | iPhone 6s Plus and iPhone XS Max Now Obsolete | https://www.macrumors.com/2026/12/17/iphone-6s-plus-xs-max-obsolete/
+- news | MacRumors | 2026-12-17 | AirPods Pro Hearing Aid Feature Launches in Mexico | https://www.macrumors.com/2026/12/17/airpods-pro-hearing-health-mexico/
+- news | MacRumors | 2026-12-17 | Apple Releases Safari Technology Preview 259 With Bug Fixes and Performance Improvements | https://www.macrumors.com/2026/12/17/apple-releases-safari-technology-preview-259/
+- news | PC Watch | 2026-12-17 | 【やじうまミニレビュー】3台買っても4千円以下！IKEAの激安スピーカーで家中どこでも同じ音楽を楽しむ | https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2165686.html
+- news | PC Watch | 2026-12-17 | 【西川和久の不定期コラム】1.6bitでも城は建った！DeepSeek-V4.1-Flash-1214を64GBのPCで試してみた | https://pc.watch.impress.co.jp/docs/column/nishikawa/2165716.html
+- news | PC Watch | 2026-12-17 | ベンキュー、Macに調和するデザインのモニターアーム/マウス/デスクマット | https://pc.watch.impress.co.jp/docs/news/2165770.html
+- news | PC Watch | 2026-12-17 | MicronとApple、米国初のLPDDR5Xメモリ製造に向けて協業 | https://pc.watch.impress.co.jp/docs/news/2165755.html
+- news | PC Watch | 2026-12-17 | 【福田昭のセミコン業界最前線】投稿931件で過去最多。TSMCが「A14」技術を公表したIEDM 2026開幕 | https://pc.watch.impress.co.jp/docs/column/semicon/2165866.html
+- news | PC Watch | 2026-12-17 | 生成AIを一括オフ。PhotoshopやLightroomに新設定が追加 | https://pc.watch.impress.co.jp/docs/news/2165870.html
 - blog | The Eclectic Light Company | 2026-12-17 | Painting with impaired vision: JMW Turner | https://eclecticlight.co/2026/12/17/painting-with-impaired-vision-jmw-turner/
+- blog | The Eclectic Light Company | 2026-12-17 | Apple has just released an update to XProtect for all macOS | https://eclecticlight.co/2026/12/17/apple-has-just-released-an-update-to-xprotect-for-all-macos-26/
 - news | Tom's Hardware | 2026-12-17 | Ancient board game Go resurrected as online quantum computer-powered experience | https://www.tomshardware.com/tech-industry/quantum-computing/ancient-board-game-go-resurrected-as-online-quantum-computer-powered-experience-mothgo-is-a-free-web-game-heralded-as-a-public-proving-ground-for-the-quantum-era
 - news | Tom's Hardware | 2026-12-17 | TSMC announces a $22.6 billion 2nm-capable fab in Texas | https://www.tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab
 - news | Tom's Hardware | 2026-12-17 | Save $450 on a 1440p gaming PC from iBuyPower with an RTX 5060 Ti 16GB and 7800X3D, starting from $1,849.99 | https://www.tomshardware.com/desktops/gaming-pcs/save-usd450-on-a-1440p-gaming-pc-from-ibuypower-with-an-rtx-5060-ti-16gb-and-7800x3d-starting-from-usd1-849-99-savings-on-duo-of-pre-built-rigs-with-16gb-or-32gb-ddr5-and-a-1tb-ssd
@@ -30,6 +45,10 @@
 - news | Tom's Hardware | 2026-12-17 | Grab a 2TB SSD from MSI for 14 cents per GB right now, saving $160 | https://www.tomshardware.com/pc-components/ssds/grab-a-2tb-ssd-from-msi-for-14-cents-per-gb-right-now-saving-usd160-a-budget-friendly-upgrade-for-your-gaming-pc-is-the-cheapest-gen-5-drive-on-sale-right-now-down-to-usd279-99
 - news | Tom's Hardware | 2026-12-17 | Broadcom-TOPPAN venture reportedly plans glass substrate pilot line for 2027 | https://www.tomshardware.com/tech-industry/manufacturing/broadcom-is-reportedly-adding-a-glass-substrate-pilot-line-to-its-ai-chip-supply-chain-toppan-joint-venture-plans-a-15-000-sheet-a-month-line-in-singapore-for-2027
 - news | Tom's Hardware | 2026-12-17 | Grand Theft Auto and Ocarina of Time broke video game records in November, spending hits $7.13 billion | https://www.tomshardware.com/video-games/grand-theft-auto-and-ocarina-of-time-broke-video-game-records-in-november-spending-hits-usd7-13-billion-gta-vi-dethrones-avengers-endgame-as-highest-grossing-entertainment-launch-of-all-time
+- news | Tom's Hardware | 2026-12-17 | LG's 45-inch 5K Tandem OLED pumps peak brightness to 1700 nits | https://www.tomshardware.com/monitors/gaming-monitors/lgs-45-inch-tandem-oled-pumps-peak-brightness-to-1700-nits-ultragear-45gx950c-boasts-5k2k-resolution-and-an-ai-powered-assistant
+- news | Tom's Hardware | 2026-12-17 | Consumer external SSD prices plunge by up to 60% in Japan | https://www.tomshardware.com/pc-components/ssds/consumer-ssd-prices-finally-start-falling-in-asia-japanese-brand-buffalo-slashes-external-drive-prices-by-up-to-60-percent-as-nand-pricing-falls-globally
+- news | Tom's Hardware | 2026-12-17 | Micron announces $25 billion HBM packaging facility in New York state | https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs
+- news | Tom's Hardware | 2026-12-17 | Lutnick says smuggled Nvidia chips went from Dell and Supermicro to China | https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed
 - news | gHacks | 2026-12-17 | Path of Exile 2 Halves Army Costs and Weakens Sevira's Castle in Upcoming 1.0 Fixes | https://www.ghacks.net/2026/12/17/path-of-exile-2-1-0-endgame-fixes/
 - news | gHacks | 2026-12-17 | Google Search Without AI Is Coming to Schools and Parents in a $1 Billion FTC Settlement | https://www.ghacks.net/2026/12/17/google-search-without-ai-is-coming-to-schools-and-parents-in-a-1-billion-ftc-settlement/
 - news | gHacks | 2026-12-17 | Mailbird Next 4.38.2 for Windows Shipped With Malware, and Mailbird Advises Reinstalling Windows | https://www.ghacks.net/2026/12/17/mailbird-next-4-38-2-malware-windows/
@@ -40,3 +59,5 @@
 - news | 窓の杜 | 2026-12-17 | MicrosoftがChromium系ブラウザーにWebアプリの導入を容易にする「Web Install API」を導入／ | https://forest.watch.impress.co.jp/docs/news/2165732.html
 - news | 窓の杜 | 2026-12-17 | テキスト・文書・画像・動画などを編集できる無料エディター「DotAny」v1.3.3 ほか【ダイジェストニュース】 | https://forest.watch.impress.co.jp/docs/digest/2165818.html
 - news | 窓の杜 | 2026-12-17 | 「PHP」で15件の脆弱性を修正、「CVSS 4.0」の基本値は最高「9.3」／v8.6.1、v8.5.14、v8.4.29、v8.3.38、v8.2.37が公開 | https://forest.watch.impress.co.jp/docs/news/2165864.html
+- news | 窓の杜 | 2026-12-17 | Windows 11の12月パッチがエラー「0x800f081f」で適用できない問題、自動修復で緩和／修復されない場合は設定の［Windows Update で問題を解決する］で再インストールを | https://forest.watch.impress.co.jp/docs/news/2165821.html
+- news | 窓の杜 | 2026-12-17 | 【アップデート情報】窓の杜収録ソフト 12月18日 ～「Firefox」「foobar2000」「Oracle VM VirtualBox」など | https://forest.watch.impress.co.jp/docs/update/library/2165854.html

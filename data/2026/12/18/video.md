@@ -1,4 +1,4 @@
-# video — 2026-12-18 (Tokyo) — 62 items
+# video — 2026-12-18 (Tokyo) — 73 items
 # kind | source | published | title | link
 
 - news | CineD | 2026-12-17 | OWC Atlas Dual Reader Introduced – CFexpress Type A and SD at Once via USB4 | https://www.cined.com/owc-atlas-dual-reader-introduced-cfexpress-type-a-and-sd-at-once-via-usb4/
@@ -29,9 +29,11 @@
 - news | Digital Camera World | 2026-12-17 | Just launched, already a best-selling camera in Japan – 60% of the Top 10 cameras come from one manufacturer | https://www.digitalcameraworld.com/cameras/just-launched-already-a-best-selling-camera-in-japan-60-percent-of-the-top-10-cameras-come-from-one-manufacturer
 - news | Digital Camera World | 2026-12-17 | A hacker used AI to reveal Sony's anti-AI authenticity certificate. Could the entire camera industry face this issue? | https://www.digitalcameraworld.com/tech/artificial-intelligence/a-hacker-used-ai-to-reveal-sonys-anti-ai-authenticity-certificate-could-the-entire-camera-industry-face-this-issue
 - news | Digital Camera World | 2026-12-17 | “Nobody is buying the Nikon Z70 for video,” I’m a wildlife photographer and couldn’t disagree more | https://www.digitalcameraworld.com/cameras/mirrorless-cameras/nobody-is-buying-the-nikon-z70-for-video-im-a-wildlife-photographer-and-couldnt-disagree-more
+- news | Digital Camera World | 2026-12-17 | Leica deals don't get much better than this – save a whopping $2,915 on the Leica M EV1 and 35mm Summicron! | https://www.digitalcameraworld.com/cameras/mirrorless-cameras/leica-deals-dont-get-much-better-than-this-save-a-whopping-usd2-915-on-the-leica-m-ev1-and-35mm-summicron
 - news | Filmmaker Magazine | 2026-12-16 | Lee Chang-dong Between Good and Evil | https://filmmakermagazine.com/134948-lee-chang-dong-between-good-and-evil/
 - news | Newsshooter | 2026-12-17 | Save $2,000 USD on the SmallHD ULTRA 10 4K Portable Production Monitor | https://www.newsshooter.com/2026/12/16/save-2000-usd-on-the-smallhd-ultra-10-4k-portable-production-monitor/
 - news | Newsshooter | 2026-12-17 | Canon C400, C80, C50 & R5 C Firmware Out Now: Multi Matrix, New Slow-Motion AF, 1/8000 Shutter | https://www.newsshooter.com/2026/12/17/canon-c400-c80-c50-r5-c-firmware-out-now-multi-matrix-new-slow-motion-af-1-8000-shutter/
+- news | Newsshooter | 2026-12-17 | Blackmagic Camera for Android 3.6 | https://www.newsshooter.com/2026/12/17/blackmagic-camera-for-android-3-6/
 - news | No Film School | 2026-12-17 | The Filmmaking Choices That Have Kept 'Lawrence of Arabia' Timeless for 64 Years | https://nofilmschool.com/lawrence-of-arabia-filmmaking-choices
 - news | No Film School | 2026-12-17 | Hasselblad XCD 65mm f/1.7 E Lens | https://nofilmschool.com/hasselblad-xcd-65mm-f-1-7-e-lens
 - news | No Film School | 2026-12-17 | The Ultimate Glossary of Body Language & Micro-Expressions for Screenwriters | https://nofilmschool.com/body-language-micro-expressions
@@ -39,6 +41,9 @@
 - news | No Film School | 2026-12-17 | 100 Contained Thriller & Single-Location Writing Prompts | https://nofilmschool.com/contained-single-location-writing-prompts
 - news | No Film School | 2026-12-17 | Blackmagic Camera for Android Adds More Precise Tilta Nucleus Zoom Control and Other Updates | https://nofilmschool.com/blackmagic-camera-for-android-update-3-6
 - news | No Film School | 2026-12-17 | Hasselblad’s New Flagship E-Series Lens Offers Fast Focusing and Large Aperture Support | https://nofilmschool.com/hasselblad-xcd-65mm-f-1-7-e-lens-2678763566
+- news | No Film School | 2026-12-17 | Check Out Vimeo’s 2026 Best of the Year Staff Picks Selections | https://nofilmschool.com/vimeo-best-of-the-year-staff-picks-2026
+- news | No Film School | 2026-12-17 | All the Character Archetypes in 'The Lord of the Rings: The Return of the King' | https://nofilmschool.com/rotk-character-archetypes
+- news | No Film School | 2026-12-17 | Build a Look Library You Can Reuse in Premiere | https://nofilmschool.com/build-a-look-library-you-can-reuse-in-premiere
 - news | PetaPixel | 2026-12-17 | Apple Vision Pro Labeled a ‘Dead Product’ as Inventory Runs Lows | https://petapixel.com/2026/12/16/apple-vision-pro-labeled-a-dead-product-as-inventory-runs-lows/
 - news | PetaPixel | 2026-12-17 | Meta Adds Two New Image Generation Models to Its Many Apps | https://petapixel.com/2026/12/17/meta-adds-two-new-image-generation-models-to-its-many-apps/
 - news | PetaPixel | 2026-12-17 | Nan Goldin’s Photography is Being Plastered on Billboards Across the UK | https://petapixel.com/2026/12/17/nan-goldins-photography-is-being-plastered-on-billboards-across-the-uk/
@@ -50,6 +55,8 @@
 - news | PetaPixel | 2026-12-17 | Halide 3.5 Brings New Black-and-White Look and Major Speed Boosts | https://petapixel.com/2026/12/17/halide-3-5-brings-new-black-and-white-look-and-major-speed-boosts/
 - news | PetaPixel | 2026-12-17 | Police Are Wrongfully Arresting People Due to Flawed AI Facial Recognition | https://petapixel.com/2026/12/17/police-are-wrongfully-arresting-people-due-to-flawed-ai-facial-recognition/
 - news | PetaPixel | 2026-12-17 | Why ‘Dune: Part Three’ Was Shot on 65mm Film Instead of Digital | https://petapixel.com/2026/12/17/why-dune-part-three-was-shot-on-65mm-film-instead-of-digital/
+- news | PetaPixel | 2026-12-17 | PGYTECH’s Take On the Smartphone Selfie Monitor Is Here and Costs $45 | https://petapixel.com/2026/12/17/pgytechs-take-on-the-smartphone-selfie-monitor-is-here-and-costs-45/
+- news | PetaPixel | 2026-12-17 | Sigma in 2026: How Does Sigma Keep Doing This? | https://petapixel.com/2026/12/17/sigma-in-2026-how-does-sigma-keep-doing-this/
 - news | ProVideo Coalition | 2026-12-17 | Blackmagic Camera 3.6 for iOS Adds Ambisonic Mic Support and Spatial-Audio Recording | https://www.provideocoalition.com/blackmagic-camera-3-6-ios-update/
 - news | ProVideo Coalition | 2026-12-17 | House Democrats Release AI Bill of Rights Ahead of 120th Congress | https://www.provideocoalition.com/house-democrats-ai-bill-of-rights/
 - news | ProVideo Coalition | 2026-12-17 | ARRI LPS-1 SUP 1.6.0 Adds TSL Tally Over TCP/IP | https://www.provideocoalition.com/arri-lps-1-sup-1-6-0-update/
@@ -57,9 +64,13 @@
 - news | RedShark News | 2026-12-17 | Blackmagic Camera 3.6: ambisonic mic, live stream | https://www.redsharknews.com/blackmagic-camera-ios-3-6-ambisonic-microphone-live-streaming
 - news | RedShark News | 2026-12-17 | Dune: Part Three: why Villeneuve shot on 65mm film | https://www.redsharknews.com/dune-part-three-65mm-film-villeneuve-sandgren
 - news | RedShark News | 2026-12-17 | DJI Osmo Mobile 9: specs, price, and China launch | https://www.redsharknews.com/dji-osmo-mobile-9-smartphone-gimbal-specs-price
+- news | VIDEO SALON via Google News | 2026-06-22 | 映画の現場で活躍する衣装という職業 - VIDEO SALON | https://news.google.com/rss/articles/CBMiTkFVX3lxTE5SMnpxQ3h1SXJUWWhEQVlYbFE0UGtaUXRWeWdrZU9OeVdhX21xcllyT2xEZW1RVWViUVVyenFOOUs5SVFVQnRTdWVnWHREdw?oc=5
 - news | VIDEO SALON via Google News | 2026-07-10 | VIDEO SALON 2026年8月号の特集は『時代劇 新時代！』伝統を受け継ぎ、いま蘇る日本発のめくるめく映像世界 - VIDEO SALON | https://news.google.com/rss/articles/CBMiTkFVX3lxTE94YkYzUzJXbUlaUE1JV1M1aDlZQ3pGZGpIR1JnZFpQME9HN2tQdnZIWDBWcWVMWGZrWl80ZmFNT3dFeDJFRzdXUW82TU00dw?oc=5
 - news | VIDEO SALON via Google News | 2026-10-22 | KADOKAWAの新アニメ制作拠点「Studio One Base」内覧会レポート。クリエイターの声から設計された制作環境とは - VIDEO SALON | https://news.google.com/rss/articles/CBMibkFVX3lxTE5TcHdLM3R2aHBVd1pMbU41SGg0T0tSMUczSVlkZ1FxLXlHNkZ1dnY3RUN5dk93LUFscU5LeDFJa1UxdkxaSklsR0dBX2RPaWdCT0FIVF9WT3JHaDk0OGc0ZFdfb29FTkQ1eFhkZDlR?oc=5
 - news | Y.M.Cinema | 2026-12-17 | Sony FX5: A Used Unit on Amazon Now Listed Above the Original Retail Price | https://ymcinema.com/2026/12/17/sony-fx5-used-price-above-retail-amazon/
 - news | デジカメ Watch | 2026-12-17 | 2027年の桜は東京から開花…3月19日頃との予想 北日本は平年より早め 河津桜は1月下旬から | https://dc.watch.impress.co.jp/docs/news/2165761.html
 - news | デジカメ Watch | 2026-12-17 | 専用「車内作業テーブル」で、N-VANの荷室を撮影拠点・作業スペースに | https://dc.watch.impress.co.jp/docs/news/2165759.html
 - news | デジカメ Watch | 2026-12-17 | 本日のお買い得商品 IPSパネル採用の「KODAKデジタルフォトフレーム」が29%OFFに | https://dc.watch.impress.co.jp/docs/news/saleitem/2165785.html
+- news | デジカメ Watch | 2026-12-17 | カメラバカにつける薬 in デジカメ Watch：幕速「速」の重要性を垣間見る | https://dc.watch.impress.co.jp/docs/comic/clinic/2165846.html
+- news | デジカメ Watch | 2026-12-17 | 岡嶋和幸の「あとで買う」 2,058点目：上位機並みの実力を持つフルサイズエントリー - デジカメ Watch | https://dc.watch.impress.co.jp/docs/column/okajima/2165843.html
+- news | デジカメ Watch | 2026-12-17 | RFレンズで残したいきらきら子どもポートレート[Sponsored] | https://dc.watch.impress.co.jp/docs/topic/special/2165104.html

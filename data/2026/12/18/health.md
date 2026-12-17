@@ -1,4 +1,4 @@
-# health — 2026-12-18 (Tokyo) — 78 items
+# health — 2026-12-18 (Tokyo) — 104 items
 # kind | source | published | title | link
 
 - news | Medical Xpress | 2026-12-17 | Weight loss success takes more than medication, study finds | https://medicalxpress.com/news/2026-12-weight-loss-success-medication.html
@@ -31,6 +31,27 @@
 - news | Medical Xpress | 2026-12-17 | Simple treatment could help more women keep their breast implants after cancer surgery | https://medicalxpress.com/news/2026-12-simple-treatment-women-breast-implants.html
 - news | Medical Xpress | 2026-12-17 | Hydrogel-based chemoimmunotherapy approach could jump-start antitumor immunity in glioblastoma | https://medicalxpress.com/news/2026-12-hydrogel-based-chemoimmunotherapy-approach-antitumor.html
 - news | Medical Xpress | 2026-12-17 | Neighborhoods with higher healthy food sales have healthier residents | https://medicalxpress.com/news/2026-12-neighborhoods-higher-healthy-food-sales.html
+- news | Medical Xpress | 2026-12-17 | Guide shows how to prescribe GLP-1 drugs safely | https://medicalxpress.com/news/2026-12-glp-drugs-safely.html
+- news | Medical Xpress | 2026-12-17 | A protein in early breast milk may help newborns generate their own heat | https://medicalxpress.com/news/2026-12-protein-early-breast-newborns-generate.html
+- news | Medical Xpress | 2026-12-17 | New lab model lets researchers watch how the placenta repairs itself | https://medicalxpress.com/news/2026-12-lab-placenta.html
+- news | Medical Xpress | 2026-12-17 | Plant-based doesn't always mean healthier for your gut | https://medicalxpress.com/news/2026-12-based-doesnt-healthier-gut.html
+- news | Medical Xpress | 2026-12-17 | The overlooked role of oral health in women's hormonal well-being | https://medicalxpress.com/news/2026-12-overlooked-role-oral-health-women.html
+- news | Medical Xpress | 2026-12-17 | AI system allows hospitals to share data on drug repurposing studies | https://medicalxpress.com/news/2026-12-ai-hospitals-drug-repurposing.html
+- news | Medical Xpress | 2026-12-17 | Very low-dose ketamine may rapidly ease suicidal thoughts | https://medicalxpress.com/news/2026-12-dose-ketamine-rapidly-ease-suicidal.html
+- news | Medical Xpress | 2026-12-17 | Experimental gene therapy shows promise for a rare neurodevelopmental disorder | https://medicalxpress.com/news/2026-12-experimental-gene-therapy-rare-neurodevelopmental.html
+- news | Medical Xpress | 2026-12-17 | Three lifesaving things public health workers do that most people don't know about | https://medicalxpress.com/news/2026-12-lifesaving-health-workers-people-dont.html
+- news | Medical Xpress | 2026-12-17 | Economic crisis, rather than social media use, influenced adolescents' eating habits | https://medicalxpress.com/news/2026-12-economic-crisis-social-media-adolescents.html
+- news | Medical Xpress | 2026-12-17 | Brain development research finds an activity pattern that may be uniquely human | https://medicalxpress.com/news/2026-12-brain-pattern-uniquely-human.html
+- news | Medical Xpress | 2026-12-17 | Immune cells already abundant in the liver could become an off-the-shelf cancer treatment | https://medicalxpress.com/news/2026-12-immune-cells-abundant-liver-shelf.html
+- news | Medical Xpress | 2026-12-17 | Endometriosis affects 1 in 10 women—and its effects go far beyond the reproductive system | https://medicalxpress.com/news/2026-12-endometriosis-affects-women-effects-reproductive.html
+- news | Medical Xpress | 2026-12-17 | Study suggests toxic metal exposure may affect mental health of firefighters | https://medicalxpress.com/news/2026-12-toxic-metal-exposure-affect-mental.html
+- news | Medical Xpress | 2026-12-17 | The aging journey of a memory protein reveals a reversible mechanism of memory decline | https://medicalxpress.com/news/2026-12-aging-journey-memory-protein-reveals.html
+- news | Medical Xpress | 2026-12-17 | Does accessibility to gambling venues affect suicide risk? | https://medicalxpress.com/news/2026-12-accessibility-gambling-venues-affect-suicide.html
+- news | Medical Xpress | 2026-12-17 | Better brain scans are changing how doctors spot multiple sclerosis—and sometimes overturning old diagnoses | https://medicalxpress.com/news/2026-12-brain-scans-doctors-multiple-sclerosis.html
+- news | Medical Xpress | 2026-12-17 | Computational model separates holding firm from regulating well | https://medicalxpress.com/news/2026-12-firm.html
+- news | Medical Xpress | 2026-12-17 | Aboriginal mental health workers bridge a gap in a fragmented system. Here's how | https://medicalxpress.com/news/2026-12-aboriginal-mental-health-workers-bridge.html
+- news | Medical Xpress | 2026-12-17 | Research demonstrates scalable model for earlier detection of bladder cancer | https://medicalxpress.com/news/2026-12-scalable-earlier-bladder-cancer.html
+- news | Medical Xpress | 2026-12-17 | How does endometriosis affect fertility? | https://medicalxpress.com/news/2026-12-endometriosis-affect-fertility.html
 - journal | NEJM | 2026-11-11 | Cancer Vaccines — From Treatment to Prevention | https://www.nejm.org/doi/full/10.1056/NEJMe2614041?af=R&rss=currentIssue
 - journal | NEJM | 2026-12-09 | Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera | https://www.nejm.org/doi/full/10.1056/NEJMoa2600885?af=R&rss=currentIssue
 - journal | NEJM | 2026-12-11 | Metoclopramide-Induced Parkinsonism | https://www.nejm.org/doi/full/10.1056/NEJMicm2607939?af=R&rss=currentIssue
@@ -65,6 +86,8 @@
 - news | STAT News | 2026-12-17 | STAT+: GSK, RA Capital’s China ‘NewCo’ bet on competing lung disease molecules | https://www.statnews.com/2026/12/17/biotech-news-gsk-ra-capital-china-newco-bet-on-competing-lung-disease-molecules/?utm_campaign=rss
 - news | STAT News | 2026-12-17 | STAT+: CDC backs vaccines in measles fight | https://www.statnews.com/2026/12/17/cdc-mmr-vaccines-measles-elimination-status-senate-health-package/?utm_campaign=rss
 - news | STAT News | 2026-12-17 | STAT+: Kennedy gives health department employees extra days off for the holidays | https://www.statnews.com/2026/12/17/kennedy-gives-hhs-workers-extra-days-off-holidays/?utm_campaign=rss
+- news | STAT News | 2026-12-17 | STAT+: Trump administration will restrict 340B eligibility for clinics serving people with STDs and tuberculosis | https://www.statnews.com/pharmalot/2026/12/17/trump-administration-will-restrict-340b-eligibility-for-clinics-serving-people-with-stds-and-tb/?utm_campaign=rss
+- news | STAT News | 2026-12-17 | STAT+: FDA approves next-generation weight loss treatment from Novo Nordisk | https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/?utm_campaign=rss
 - news | ScienceDaily top health | 2026-12-17 | Your pet may not be the stress reliever you think it is | https://www.sciencedaily.com/releases/2026/12/261215225742.htm
 - news | ScienceDaily top health | 2026-12-17 | Vitamin B3 offers unexpected hope for children with a deadly genetic disease | https://www.sciencedaily.com/releases/2026/12/261215075914.htm
 - news | ScienceDaily top health | 2026-12-17 | Fluctuating blood pressure may be more dangerous than previously thought | https://www.sciencedaily.com/releases/2026/12/261214215242.htm
@@ -79,3 +102,6 @@
 - preprint | medRxiv (all) | 2026-12-17 | Decidual limnal cells are a ubiquitous un(der)recognized, endometrial epithelial-derived cell with a role in placental separation at delivery | https://www.medrxiv.org/content/10.64898/2026.12.15.26370567v1?rss=1
 - preprint | medRxiv (all) | 2026-12-17 | Integrated Multi-omics reveal a Pericyte-centered Molecular Signature in Diabetic Microangiopathy | https://www.medrxiv.org/content/10.64898/2026.12.15.26370564v1?rss=1
 - preprint | medRxiv (all) | 2026-12-17 | Integrating Large Language Models and Machine Learning for Venous Thromboembolism Phenotyping Using Notes and Claims | https://www.medrxiv.org/content/10.64898/2026.12.15.26370566v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Preschool cognitive function and mortality through age 51 years | https://www.medrxiv.org/content/10.64898/2026.12.16.26370638v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | A hierarchical generative model of healthy cell states identifies candidate therapeutics in aortic dissection | https://www.medrxiv.org/content/10.64898/2026.12.16.26370613v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | From Local Predictors to a Hybrid EuroSCORE II: Development and Validation of an Adapted Risk Model for Isolated Coronary Artery Bypass Grafting in Algeria | https://www.medrxiv.org/content/10.64898/2026.12.15.26370524v1?rss=1

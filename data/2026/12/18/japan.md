@@ -1,6 +1,33 @@
-# japan — 2026-12-18 (Tokyo) — 26 items
+# japan — 2026-12-18 (Tokyo) — 58 items
 # kind | source | published | title | link
 
+- news | Japan Today | 2026-12-17 | Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing | https://japantoday.com/category/world/commerce-secretary-lutnick-is-testifying-to-a-hostile-senate-seeking-answers-on-nvidia
+- news | Japan Today | 2026-12-17 | Defying Trump, Republican Congress quickly overrides his Epstein veto | https://japantoday.com/category/world/defying-trump-republican-congress-quickly-overrides-his-epstein-veto
+- news | Japan Today | 2026-12-17 | UK's Burnham unveils 10-year plan to reshape Britain, bring back 'hope' | https://japantoday.com/category/world/uk%27s-burnham-unveils-10-year-plan-to-reshape-britain-bring-back-%27hope%27
+- news | Japan Today | 2026-12-17 | EuU leaders rally behind Zelenskyy as U.S. moves closer to Putin | https://japantoday.com/category/world/european-union-leaders-rally-behind-zelenskyy-as-the-us-moves-closer-to-putin
+- news | Japan Today | 2026-12-17 | Putin outlines plans to modernize Russia’s military and vows to meet war goals in Ukraine | https://japantoday.com/category/world/putin-outlines-ambitious-military-modernization-plans-and-vows-to-achieve-goals-in-ukraine
+- news | Japan Today | 2026-12-17 | UK wants to abolish House of Lords after 700 years. Here's what that means | https://japantoday.com/category/world/the-uk-wants-to-abolish-the-house-of-lords-after-700-years.-here%27s-what-that-means
+- news | Japan Today | 2026-12-17 | Romania says it foiled Russian sabotage plots targeting its defense and energy sectors | https://japantoday.com/category/world/romania-says-it-foiled-russian-sabotage-plots-targeting-its-defense-and-energy-sectors
+- news | Japan Today | 2026-12-17 | Venezuela's Maduro urges US judge to dismiss criminal case, citing sovereign immunity | https://japantoday.com/category/world/venezuela%27s-maduro-urges-us-judge-to-dismiss-criminal-case-citing-sovereign-immunity2
+- news | Japan Today | 2026-12-17 | Trump could delay 50% tariffs on Canadian vehicles, U.S. ambassador says | https://japantoday.com/category/world/trump-could-delay-50-tariffs-on-canadian-vehicles-us-ambassador-says
+- news | Japan Today | 2026-12-17 | Iran hits at least eight oil tankers in a day, sources say | https://japantoday.com/category/world/iran-hits-at-least-eight-oil-tankers-in-a-day-sources-say
+- news | Japan Today | 2026-12-17 | Macron honors Holocaust survivor Ginette Kolinka, urges France to fight antisemitism | https://japantoday.com/category/world/macron-honors-holocaust-survivor-ginette-kolinka-urges-france-to-fight-antisemitism
+- news | Japan Today | 2026-12-17 | India mine blast kills 36; prospects dim for about two dozen trapped miners | https://japantoday.com/category/world/india-mine-blast-kills-36-prospects-dim-for-about-two-dozen-trapped-miners
+- news | Japan Today | 2026-12-17 | A nadir for Man United? The ultimate humiliation looms ahead of trip to Arsenal in Premier League | https://japantoday.com/category/sports/a-nadir-for-man-united-the-ultimate-humiliation-looms-ahead-of-trip-to-arsenal-in-premier-league
+- news | Japan Today | 2026-12-17 | Teenager Oda reported taking hot fastball to Yomiuri Giants after talks with some MLB teams | https://japantoday.com/category/sports/teenager-oda-reported-taking-hot-fastball-to-yomiuri-giants-after-talks-with-some-mlb-teams
+- news | Japan Today | 2026-12-17 | MLB, union don't discuss key salary cap proposal in final bargaining of 2026 | https://japantoday.com/category/sports/mlb-union-don%27t-discuss-key-salary-cap-proposal-in-final-bargaining-of-2026
+- news | Japan Today | 2026-12-17 | Bears face Bills in busy week for NFL playoff contenders | https://japantoday.com/category/sports/bears-face-bills-in-busy-week-for-nfl-playoff-contenders
+- news | Japan Today | 2026-12-17 | New Zealand cruises early, then Starc's 2-wicket burst jolts Day 1 of 2nd cricket test | https://japantoday.com/category/sports/new-zealand-bats-first-as-injuries-force-a-bowling-overhaul-for-both-sides-in-2nd-cricket-test
+- news | Japan Today | 2026-12-17 | Nortje's 6 wickets lead South Africa fightback after England top order fire in 1st test | https://japantoday.com/category/sports/england-wins-the-toss-elects-to-bat-in-the-1st-cricket-test-against-south-africa
+- news | Japan Today | 2026-12-17 | EU hits TikTok hit with record 1.9 billion euro fine for breaching its digital rules | https://japantoday.com/category/tech/eu-hits-tiktok-hit-with-record-1.9-billion-euro-fine-for-breaching-its-digital-rules
+- news | Japan Today | 2026-12-17 | Koizumi says he was aware in October of police probe into officer's death | https://japantoday.com/category/politics/japan-defense-chief-was-aware-in-oct.-of-police-probe-into-officer%27s-death
+- news | Japan Today | 2026-12-17 | 3 workers killed after suspended platform falls at Tokyo high-rise condo | https://japantoday.com/category/national/3-workers-killed-as-suspended-platform-falls-at-tokyo-high-rise-condo
+- news | Japan Today | 2026-12-17 | Harvey Goldsmith, British music promoter behind Live Aid concert, dies at 80 | https://japantoday.com/category/entertainment/harvey-goldsmith-british-music-promoter-behind-live-aid-concert-has-died-at-80
+- news | Japan Today | 2026-12-17 | Congress votes to ban Chinese vehicles for at least 15 years in boon for U.S. automakers | https://japantoday.com/category/business/congress-votes-to-ban-chinese-vehicles-for-at-least-15-years.-it%27s-a-boon-for-us-automakers
+- news | Japan Today | 2026-12-17 | Japan vows additional $3.5 bil in aid to Ukraine at online G7 meeting | https://japantoday.com/category/politics/update1-japan-vows-additional-3.5-bil.-in-aid-to-ukraine-at-online-g7-meeting
+- news | Japan Today | 2026-12-17 | Japan's FY2027 budget expected to hit record high above ¥140 tril | https://japantoday.com/category/politics/update2-japan%27s-fy2027-budget-to-hit-record-high-above-140-tril.-yen-sources
+- news | Japan Today | 2026-12-17 | Japan police panel proposes GPS tracking of high-risk stalkers | https://japantoday.com/category/crime/japan-police-panel-proposes-gps-tracking-of-high-risk-stalkers
+- news | Japan Today | 2026-12-17 | Fleetwood Town's unlikely cup run brought to an by Premier League team Everton | https://japantoday.com/category/sports/fleetwood-town%27s-unlikely-cup-run-brought-to-an-by-premier-league-team-everton
 - news | Nikkei Asia |  | Foxconn says Nvidia AI chips stolen in Taiwan | https://asia.nikkei.com/business/technology/artificial-intelligence/foxconn-says-nvidia-ai-chips-stolen-in-taiwan
 - news | Nikkei Asia |  | Philippine Senate convicts Sara Duterte, removes her from office | https://asia.nikkei.com/politics/philippine-senate-convicts-sara-duterte-removes-her-from-office
 - news | Nikkei Asia |  | China's annual growth to slow to 2.4% in 2040: report | https://asia.nikkei.com/economy/china-s-annual-growth-to-slow-to-2.4-in-2040-report
@@ -11,6 +38,10 @@
 - news | Nikkei Asia |  | US eyes new chip-tracking rules within weeks, Lutnick says | https://asia.nikkei.com/business/tech/semiconductors/us-eyes-new-chip-tracking-rules-within-weeks-lutnick-says
 - news | Nikkei Asia |  | The yuan is chasing borrowers; the yen kept its investors | https://asia.nikkei.com/opinion/the-yuan-is-chasing-borrowers-the-yen-kept-its-investors
 - news | Nikkei Asia |  | Olympus to exit Iran as turmoil hampers medical device business | https://asia.nikkei.com/spotlight/iran-tensions/olympus-to-exit-iran-as-turmoil-hampers-medical-device-business
+- news | Nikkei Asia |  | Japan civilian control faces scrutiny after SDF officer's death | https://asia.nikkei.com/politics/defense/japan-civilian-control-faces-scrutiny-after-sdf-officer-s-death
+- news | Nikkei Asia |  | Japan startup uses laser to keep drone flying for 12 hours | https://asia.nikkei.com/business/technology/japan-startup-uses-laser-to-keep-drone-flying-for-12-hours
+- news | Nikkei Asia |  | China widens fight against auto price wars as margins erode | https://asia.nikkei.com/spotlight/policy-asia/china-widens-fight-against-auto-price-wars-as-margins-erode
+- news | Nikkei Asia |  | Japan may allow sprinklers in AI data centers to put out fires | https://asia.nikkei.com/business/technology/artificial-intelligence/japan-may-allow-sprinklers-in-ai-data-centers-to-put-out-fires
 - news | The Japan Times | 2026-12-17 | Five arrested in connection to death of GSDF officer as Koizumi faces criticism | https://www.japantimes.co.jp/news/2026/12/17/japan/crime-legal/police-arrest-gsdf-death/
 - news | The Japan Times | 2026-12-17 | Six lawmakers in Ichiro Ozawa’s group quit parties, including five from CDP | https://www.japantimes.co.jp/news/2026/12/17/japan/politics/ozawa-group-split-cdp/
 - news | The Japan Times | 2026-12-17 | Peacemakers turned preppers, Nordics unite air power to deter Russia | https://www.japantimes.co.jp/news/2026/12/17/world/politics/peacemakers-turned-preppers-nordics-russia/
@@ -27,3 +58,4 @@
 - news | The Japan Times | 2026-12-17 | Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm | https://www.japantimes.co.jp/news/2026/12/17/world/saudi-nuclear-deal-trump/
 - news | The Japan Times | 2026-12-17 | Italy bans social media for under-13s | https://www.japantimes.co.jp/news/2026/12/17/world/society/italy-social-ban-u13/
 - news | The Japan Times | 2026-12-17 | Three crew members confirmed dead in plane crash off Ehime | https://www.japantimes.co.jp/news/2026/12/17/japan/honda-aviation-crash/
+- news | The Japan Times | 2026-12-17 | Disney’s new ‘Avengers’ film battles critical reviews | https://www.japantimes.co.jp/culture/2026/12/18/entertainment-news/avengers-doomsday-reviews-audiences/

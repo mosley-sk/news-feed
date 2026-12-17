@@ -1,4 +1,4 @@
-# biology — 2026-12-18 (Tokyo) — 31 items
+# biology — 2026-12-18 (Tokyo) — 49 items
 # kind | source | published | title | link
 
 - journal | Cell Reports | 2026-12-17 | Urinary bacterial communities are associated with reproductive endocrine variation in giant pandas | https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01431-2?rss=yes
@@ -7,6 +7,14 @@
 - preprint | bioRxiv bioengineering | 2026-12-17 | Microgel network structure, stiffness, and interparticle interactions shape multiscale rheological properties of granular hydrogels | https://www.biorxiv.org/content/10.64898/2026.12.15.774267v1?rss=1
 - preprint | bioRxiv bioengineering | 2026-12-17 | Structural and functional insight into how the RNA aptamer Nap1 activates transcription of NagR-controlled gene expression | https://www.biorxiv.org/content/10.64898/2026.12.16.774481v1?rss=1
 - preprint | bioRxiv bioengineering | 2026-12-17 | BRIDGE: an open-source framework for processing trabecular bone micro-CT scans, strain data and quantum data encoding | https://www.biorxiv.org/content/10.64898/2026.12.16.774478v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-17 | Hemi-fused blood-derived extracellular vesicles to deliver mRNA to the retina | https://www.biorxiv.org/content/10.64898/2026.12.16.774516v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-17 | Muscle synergies can modulate walking speed when combined with muscle reflex control | https://www.biorxiv.org/content/10.64898/2026.12.16.773799v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-17 | Tuning Lateral Flow Immunoassay Sensitivity through Post-Synthesis Processing of Persistent Luminescent Nanoprobes | https://www.biorxiv.org/content/10.64898/2026.12.17.774770v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-17 | Field-to-fuel processing of metabolically engineered oil sorghum for 2G bioethanol production and oil recovery | https://www.biorxiv.org/content/10.64898/2026.12.16.774369v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-17 | Surface-modified MSC-sEVs deliver therapeutic cargo to hepatocytes for Improved Liver Tropism and Therapeutic Efficacy in Liver Disease Models | https://www.biorxiv.org/content/10.64898/2026.12.16.774110v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-17 | A Defined Serum-free Production Medium Enhances Lentiviral Vector Activity and VLP Delivery | https://www.biorxiv.org/content/10.64898/2026.12.15.774354v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-17 | Terminal constraints from a bovine ultralong antibody CDR3 expand functional sequence space in an MCoTI-derived knottin library | https://www.biorxiv.org/content/10.64898/2026.12.16.774399v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-17 | EasyGuide 4: A Multimodal CRISPR System for Saccharomyces cerevisiae via In Vivo gRNA and Donor Assembly | https://www.biorxiv.org/content/10.64898/2026.12.15.774374v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-17 | Population coding of sound at single-cell resolution in the living cochlea | https://www.biorxiv.org/content/10.64898/2026.12.09.772631v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-17 | Errors improve frequency discrimination in mice | https://www.biorxiv.org/content/10.64898/2026.12.11.773336v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-17 | Oligodendrocyte-Specific Overexpression of Rfwd2 Causes Cognitive Deficits in Mice by Interacting with CNPase | https://www.biorxiv.org/content/10.64898/2026.12.11.773373v1?rss=1
@@ -28,6 +36,16 @@
 - preprint | bioRxiv neuroscience | 2026-12-17 | Patient-specific digital brain twins support the therapeutic potential of psilocybin in disorders of consciousness | https://www.biorxiv.org/content/10.64898/2026.12.15.774331v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-17 | Shared spatial patterns of glutamate- and GABA-enriched functional connectivity alterations in autism | https://www.biorxiv.org/content/10.64898/2026.12.16.774458v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-17 | Dynamic re-tuning of visual feature selectivity along the mouse retinocollicular pathway | https://www.biorxiv.org/content/10.64898/2026.12.15.774336v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Probabilistic sequence learning is expressed differently across neurocognitive processing stages in adolescents and adults | https://www.biorxiv.org/content/10.64898/2026.12.16.774564v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Intrinsic Curiosity Overrides the Instinct to Avoid Harm | https://www.biorxiv.org/content/10.64898/2026.12.15.774416v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Metabolic modulation induces extracellular matrix and synaptic remodeling at the dorsal horn of the spinal cord in mice with sciatic chronic constriction injury. | https://www.biorxiv.org/content/10.64898/2026.12.16.774531v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Neurofeedback training for auditory entrainment echoes | https://www.biorxiv.org/content/10.64898/2026.12.16.772808v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Dorsolateral pulvinar contributes to cortical scene-selective network coupling | https://www.biorxiv.org/content/10.64898/2026.12.15.774259v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Spontaneous Organization of Hopfield-Like Networks in Constrained Neuronal Cultures | https://www.biorxiv.org/content/10.64898/2026.12.17.774719v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Mesh MEA enables longitudinal electrophysiological recording of cerebral organoids | https://www.biorxiv.org/content/10.64898/2026.12.16.774544v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Sex-Robust Lexical Markers of Aphasia: Equivalence, Reliability, and Implications for Clinical Norms and Automated Assessment | https://www.biorxiv.org/content/10.64898/2026.12.15.774355v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Ultrastructure of blood vessels in the human dorsal root ganglion | https://www.biorxiv.org/content/10.64898/2026.12.15.774357v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | ASTER - a light-sheet fluorescence imaging pipeline enabling functional registration and cellular mapping of intact mouse brains with specific reference to barrel cortex | https://www.biorxiv.org/content/10.64898/2026.12.11.773261v1?rss=1
 - journal | eLife | 2026-12-17 | Cross-species BAC transgenesis reveals long-range regulation drives variation in brain oxytocin receptor expression and social behaviors | https://elifesciences.org/articles/109080
 - journal | eLife | 2026-12-17 | Correction: High-fat diet enhances starvation-induced hyperactivity via sensitizing hunger-sensing neurons in Drosophila | https://elifesciences.org/articles/114001
 - journal | eLife | 2026-12-17 | A developmentally regulated long-range enhancer-promoter contact mediates human neural development | https://elifesciences.org/articles/110525
