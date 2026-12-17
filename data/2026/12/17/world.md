@@ -1,4 +1,4 @@
-# world — 2026-12-17 (Tokyo) — 138 items
+# world — 2026-12-17 (Tokyo) — 174 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-16 | Modi accused of ‘clear conflict of interest’ over diaspora rally funding | https://www.aljazeera.com/news/2026/12/16/modis-mega-diaspora-rallies-cause-backlash-over-conflict-of-interest?traffic_source=rss
@@ -38,6 +38,18 @@
 - news | Al Jazeera | 2026-12-16 | Israel world’s second-worst jailer of journalists in 2026, CPJ says | https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss
 - news | Al Jazeera | 2026-12-16 | US Supreme Court to review DOJ push to shield Trump from defamation verdict | https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss
 - news | Al Jazeera | 2026-12-16 | Pentagon approves first conscientious objector discharge of the Iran war | https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Google agrees to $1bn settlement over AI use in schools | https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Rubbish fills Beirut streets amid Hezbollah protesters’ blockade | https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | US to end temporary legal status for Sudan despite humanitarian disaster | https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Malian armed forces rescue 18 Chinese hostages abducted from mines | https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Oil tanker sunk, four crew missing after attack off Djibouti | https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss
+- news | Al Jazeera | 2026-12-16 | Philippine Senate set to vote in impeachment trial of VP Sara Duterte | https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | Iran war live: Houthi attack on Saudi power plant causes limited outage | https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | Another miserable night in Gaza | https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | Outrage after Israeli strike on UN facility in Syria kills four | https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | US Supreme Court takes up New Jersey magazine cap in major gun-rights test | https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | Israeli attack on UN troops raises questions over Syria mission | https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss
+- news | BBC Asia | 2026-12-16 | Philippines vice-president Duterte faces a nail-biting impeachment vote. Will she survive? | https://www.bbc.co.uk/news/articles/cw24e0pzply8o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-16 | US immigration agent charged with murder over Alex Pretti shooting | https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-16 | Why Trump's G20 press conference remarks matter for Ukraine | https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-16 | Five dead after eating anthrax-infected hippo meat in Kenya | https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss
@@ -56,6 +68,9 @@
 - news | BBC World | 2026-12-16 | US prosecutors re-file child sex abuse charges against actor Timothy Busfield | https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-16 | Minnesota seeks arrest of immigration agent charged over Alex Pretti's death | https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-16 | 'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico | https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-16 | BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack | https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-16 | Latvian security guard jailed for spying for Russia | https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-17 | Vulnerable girls groomed by Russia to poison soldiers in Ukraine | https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-15 | AfD control of eastern state tests postwar consensus in Germany | https://www.dw.com/en/afd-control-of-eastern-state-tests-postwar-consensus-in-germany/a-80229498?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-16 | Cocaine consumption on the rise in Europe, US, Australia | https://www.dw.com/en/cocaine-consumption-on-the-rise-in-europe-us-australia/a-80231650?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-16 | India-US trade deal: What's at stake for the Indian economy? | https://www.dw.com/en/india-us-trade-deal-what-s-at-stake-for-the-indian-economy/a-80240648?maca=en-rss-en-world-4025-rdf
@@ -92,9 +107,15 @@
 - news | France 24 | 2026-12-16 | Did Trump really say he has 'no respect' for Emmanuel Macron at the G20? | https://www.france24.com/en/tv-shows/truth-or-fake/20261216-did-trump-really-say-he-has-no-respect-for-emmanuel-macron-at-the-g20
 - news | France 24 | 2026-12-16 | 🔴French court sets stage for ruling on Le Pen embezzlement appeal before presidential election | https://www.france24.com/en/france/20261216-le-pen-seeks-to-overturn-embezzlement-conviction-ahead-of-french-presidential-election
 - news | France 24 | 2026-12-16 | Hybrid war: 'we have to have consequences that matter to Russia', former CIA officer says | https://www.france24.com/en/hybrid-war-we-have-to-have-consequences-that-matter-to-russia-former-cia-officer-says
+- news | France 24 | 2026-12-16 | Uganda arrests former army chief on subversion charges | https://www.france24.com/en/uganda-arrests-former-army-chief-on-subversion-charges
+- news | France 24 | 2026-12-16 | EU, India sign 'mother of all trade deals' | https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals
+- news | France 24 | 2026-12-16 | Google agrees to $1 billion children's privacy settlement over AI search | https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search
+- news | France 24 | 2026-12-16 | Brazil’s Indigenous leader Chief Raoni laid to rest in Amazon rainforest | https://www.france24.com/en/americas/20261216-brazil-chief-raoni-amazon-funeral
+- news | France 24 | 2026-12-16 | Canada accuses Iran of involvement in attacks on US consulate and Jewish sites | https://www.france24.com/en/americas/20261216-canada-iran-attacks-us-consulate-jewish-sites
 - news | NPR World | 2026-12-16 | Officer charged with murder in death of Alex Pretti. And, takeaways from G20 | https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick
 - news | NPR World | 2026-12-16 | Greetings from India's Himalayan village dotted with 'ghost houses' | https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses
 - news | NPR World | 2026-12-16 | 'Morning Edition' hosts revisit their favorite interviews of 2026 | https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026
+- news | NPR World | 2026-12-16 | Cuba frees 700 prisoners as Trump turns up pressure | https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure
 - news | New York Times World | 2026-12-16 | On Trump’s G20 Stage, Europe Remained in the Wings | https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html
 - news | New York Times World | 2026-12-16 | Italy Joins the List of Countries Trying to Keep Children Off Social Media | https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html
 - news | New York Times World | 2026-12-16 | Philippine Senate to Vote on Vice President Sara Duterte’s Impeachment Trial | https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html
@@ -110,6 +131,10 @@
 - news | New York Times World | 2026-12-16 | Why Are El Salvador’s Troops Fighting Gangs in Haiti? | https://www.nytimes.com/2026/12/16/world/americas/el-salvador-troops-haiti-gangs.html
 - news | New York Times World | 2026-12-16 | German Far Right, in First Move Since Taking Power, Targets Public TV | https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html
 - news | New York Times World | 2026-12-16 | The Resurgence of Hamas | https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html
+- news | New York Times World | 2026-12-16 | Canada’s Spy Chief Sees Signs of Iran in Toronto Shootings | https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html
+- news | New York Times World | 2026-12-16 | World Leaders Push Back on Trump Policies at G20 Summit | https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html
+- news | New York Times World | 2026-12-16 | Witnessing a Russia-Ukraine Prisoner Swap | https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html
+- news | New York Times World | 2026-12-17 | Carney, Back From G20 Summit, Says ‘No One Can Tell Us What to Do’ | https://www.nytimes.com/2026/12/16/world/canada/carney-trump-china-trade.html
 - news | The Guardian World | 2026-12-16 | ‘Thrust into the dark ages’: the chaos behind the scenes at one Woolworths supermarket after double cyber-attack | https://www.theguardian.com/business/2026/dec/16/thrust-into-the-dark-ages-the-chaos-behind-the-scenes-at-one-woolworths-supermarket-after-double-cyber-attack
 - news | The Guardian World | 2026-12-16 | Democratic senators lend support to suit by Palestinians challenging military aid to Israel | https://www.theguardian.com/world/2026/dec/16/democratic-senators-palestinian-suit-military-aid-israel
 - news | The Guardian World | 2026-12-16 | New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds | https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany
@@ -133,9 +158,20 @@
 - news | The Guardian World | 2026-12-16 | Burnham to bring in laws for openness about lobbying after Mandelson scandal | https://www.theguardian.com/politics/2026/dec/16/andy-burnham-to-bring-in-laws-to-shine-light-on-lobbying-after-mandelson-scandal
 - news | The Guardian World | 2026-12-16 | Israel approves new settlement expansion in occupied West Bank | https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government
 - news | The Guardian World | 2026-12-16 | Canada spy chief says Iran probably behind attacks on synagogues and US consulate | https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china
+- news | The Guardian World | 2026-12-16 | What to expect in Andy Burnham’s 10-year plan | https://www.theguardian.com/politics/2026/dec/16/what-to-expect-in-andy-burnhams-10-year-plan
+- news | The Guardian World | 2026-12-16 | Burnham admits he will cut public spending to fund 10-year plan | https://www.theguardian.com/politics/2026/dec/16/burnham-admits-he-will-cut-public-spending-to-fund-10-year-plan
+- news | The Guardian World | 2026-12-16 | Banksy confirms new mural on Newport vape shop is his work | https://www.theguardian.com/artanddesign/2026/dec/16/banksy-confirms-new-mural-on-wall-of-newport-vape-shop-is-his-work
+- news | The Guardian World | 2026-12-17 | Blair wished to do business with Putin despite Chechen casualties, archives reveal | https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives
+- news | The Guardian World | 2026-12-17 | Lower the bar for compensation for those wrongfully convicted, says Law Commission | https://www.theguardian.com/law/2026/dec/17/compensation-wrongfully-convicted-law-commission
+- news | The Guardian World | 2026-12-17 | 2026 likely to have been UK’s hottest year on record, Met Office says | https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts
+- news | The Guardian World | 2026-12-17 | Australia’s unemployment rate drops to 4.8%, reversing recent run of job losses | https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living
+- news | The Guardian World | 2026-12-17 | Sam Wood pleads guilty to strangling and assaulting wife Snezana | https://www.theguardian.com/australia-news/2026/dec/17/sam-wood-pleads-guilty-to-strangling-and-assaulting-his-wife-ntwnfb
+- news | The Guardian World | 2026-12-17 | Former US marines pilot Daniel Duggan extradited from Australia to US | https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb
+- news | The Guardian World | 2026-12-17 | Australia cyber-attack live updates: Labor tells Australians to ‘shop normally’ as Woolworths CEO hopes online shopping back ‘well before Easter’ | https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb
 - official | UN News | 2026-12-16 | From AI to global conflicts, Guterres reflects on a ‘decade of extremes’ | https://news.un.org/feed/view/en/story/2026/12/1169015
 - official | UN News | 2026-12-16 | Security Council LIVE: How do we make peace last? | https://news.un.org/feed/view/en/story/2026/12/1169013
 - official | UN News | 2026-12-16 | Ukraine: War and cold forced nearly 4 million to flee | https://news.un.org/feed/view/en/story/2026/12/1169012
 - official | UN News | 2026-12-16 | Bhutan certified malaria-free by WHO | https://news.un.org/feed/view/en/story/2026/12/1169011
 - official | UN News | 2026-12-16 | Two Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan | https://news.un.org/feed/view/en/story/2026/12/1169017
 - official | UN News | 2026-12-16 | UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’ | https://news.un.org/feed/view/en/story/2026/12/1169016
+- official | UN News | 2026-12-16 | Haiti: Over 30,000 displaced in two weeks as violence grips the capital | https://news.un.org/feed/view/en/story/2026/12/1169018

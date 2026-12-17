@@ -1,6 +1,7 @@
-# markets — 2026-12-17 (Tokyo) — 67 items
+# markets — 2026-12-17 (Tokyo) — 86 items
 # kind | source | published | title | link
 
+- news | CNBC Economy | 2026-12-17 | Europe’s major central banks poised to follow the Fed with year-end rate hikes | https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html
 - news | CNBC Top News | 2026-12-16 | The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead | https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html
 - news | CNBC Top News | 2026-12-16 | Trump's handling of AI gets low marks from most voters, CNBC survey shows | https://www.cnbc.com/2026/12/16/trump-ai-approval-cnbc-poll.html
 - news | CNBC Top News | 2026-12-16 | Amid rising interest rates, here are 3 reasons I use the Wealthfront Cash Account for everyday banking | https://www.cnbc.com/select/why-i-love-my-wealthfront-cash-account/
@@ -38,6 +39,14 @@
 - news | CNBC Top News | 2026-12-16 | Howard Lutnick will testify Thursday. He's already started answering questions | https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html
 - news | CNBC Top News | 2026-12-16 | Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000 | https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html
 - news | CNBC Top News | 2026-12-16 | Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement | https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html
+- news | CNBC Top News | 2026-12-16 | Justice Department breached as part of AI-powered hacking wave | https://www.cnbc.com/2026/12/16/justice-department-breached-as-part-of-ai-powered-hacking-wave.html
+- news | CNBC Top News | 2026-12-16 | Uber snaps record losing streak as robotaxi pressure drags on the stock | https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html
+- news | CNBC Top News | 2026-12-16 | Jim Cramer explains why Wall Street needs some bad news — but not too much of it | https://www.cnbc.com/2026/12/16/cramer-why-wall-street-needs-some-bad-news-but-not-too-much-of-it.html
+- news | CNBC Top News | 2026-12-16 | Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan | https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html
+- news | CNBC Top News | 2026-12-16 | Trump tells Reuters that he and Xi discussed AI guardrails | https://www.cnbc.com/2026/12/16/trump-tells-reuters-that-he-and-xi-discussed-ai-guardrails.html
+- news | CNBC Top News | 2026-12-16 | Thursday's big stock stories: What’s likely to move the market in the next trading session | https://www.cnbc.com/2026/12/16/thursdays-big-stock-stories-whats-likely-to-move-the-market.html
+- news | CNBC Top News | 2026-12-17 | Senate passes bill banning Chinese automakers in U.S. through at least 2042 | https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html
+- news | CNBC Top News | 2026-12-17 | Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready | https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html
 - news | MarketWatch Top Stories | 2026-12-16 | ‘We want to avoid costly mistakes’: My son will receive a $300,000 settlement. How does he protect it from the IRS? | https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-16 | Nvidia’s stock edges higher, but the company’s challenges are mounting | https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-16 | Software stocks could stage a comeback next year — and these 6 were just named top picks | https://www.marketwatch.com/story/software-stocks-could-stage-a-comeback-next-year-and-these-6-were-just-named-top-picks-6aa632b5?mod=mw_rss_topstories
@@ -50,10 +59,15 @@
 - news | MarketWatch Top Stories | 2026-12-16 | These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says | https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-16 | I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel? | https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-16 | For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year | https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-16 | Micron’s earnings report is expected to show major growth — but Wall Street is jittery | https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-16 | Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns | https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-16 | ‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage | https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-16 | Stock Market Today: Stocks Rise in Midday Trading | https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-16 | Landlords Are Offering Deals to New Tenants. Their Neighbors May Soon Wise Up. | https://www.wsj.com/real-estate/landlords-are-offering-deals-to-new-tenants-their-neighbors-may-soon-wise-up-d58592b4?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-16 | Trillion Dollar Companies Will Be Mediocre Investments | https://www.wsj.com/finance/stocks/trillion-dollar-companies-will-be-mediocre-investments-a6925abd?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-16 | JD Vance Backs Companies Giving Workers Ownership Stakes to Build Wealth | https://www.wsj.com/finance/investing/jd-vance-backs-companies-giving-workers-ownership-stakes-to-build-wealth-1e9589a6?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-16 | U.S. Crude Oil Stockpiles Post Weekly Decline | https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-weekly-decline-e03bec8c?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-16 | iHeartMedia Taps Restructuring Advisers as Its Debt Prices Plunge | https://www.wsj.com/pro/bankruptcy/iheartmedia-taps-restructuring-advisers-as-its-debt-prices-plunge-d87d4add?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-16 | Mark Walter and TWG Global Are in Talks to Resolve Criminal Probe | https://www.wsj.com/finance/regulation/mark-walter-and-twg-global-are-in-talks-to-resolve-criminal-probe-66619a74?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-16 | Stocks Waver in Midday Trading | https://www.wsj.com/finance/commodities-futures/u-s-futures-rebound-as-investor-sentiment-remains-mixed-ef3e3ec2?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-16 | Auto & Transport Roundup: Market Talk | https://www.wsj.com/business/auto-transport-roundup-market-talk-944ad1e6?mod=rss_markets_main
@@ -68,3 +82,8 @@
 - news | WSJ Markets | 2026-12-16 | Tech Stocks Bounce Back | https://www.wsj.com/finance/currencies/tech-stocks-bounce-back-b99008c0?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-16 | U.S. Stocks Rise After Tech Deals Ease AI Fears | https://www.wsj.com/finance/stocks/u-s-stocks-rise-after-tech-deals-ease-ai-fears-4cc5aee2?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-16 | Trump Officials Signal End to Debanking Probes Into JPMorgan, Other Big Banks | https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-16 | Google Agrees to Record $1 Billion Settlement Over AI for Kids | https://www.wsj.com/business/google-agrees-to-record-1-billion-settlement-over-ai-for-kids-8d09c46c?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-16 | Opinion | The Legal Fight Over Prediction Markets | https://www.wsj.com/opinion/states-sue-cftc-gambling-prediction-markets-28bef9da?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-17 | Nikkei Rises 1.3%, Tracking Wall Street Gains | https://www.wsj.com/finance/stocks/nikkei-rises-1-3-tracking-wall-street-gains-859fdd92?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-17 | Yen Consolidates as BOJ’s Two-Day Meeting Kicks Off | https://www.wsj.com/finance/currencies/yen-consolidates-as-bojs-two-day-meeting-kicks-off-0a945f6c?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-17 | Oil Rises; Recent Selling Appears Overdone | https://www.wsj.com/finance/commodities-futures/oil-rises-recent-selling-appears-overdone-1f125846?mod=rss_markets_main

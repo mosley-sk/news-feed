@@ -1,6 +1,7 @@
-# japan — 2026-12-17 (Tokyo) — 51 items
+# japan — 2026-12-17 (Tokyo) — 59 items
 # kind | source | published | title | link
 
+- official | Bank of Japan | 2026-12-16 | Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures) | http://www.boj.or.jp/en/statistics/sj/sj.htm
 - news | Japan Today | 2026-12-16 | Drinkers in Tokyo's Ueno-Yushima night district warned to imbibe at their own risk | https://japantoday.com/category/features/kuchikomi/drinkers-in-tokyo%27s-ueno-yushima-night-district-warned-to-imbibe-at-their-own-risk
 - news | Japan Today | 2026-12-16 | Ukraine and Russia swap 1,000 more prisoners under gaze of Witkoff and Kushner | https://japantoday.com/category/world/ukraine-and-russia-swap-1-000-more-prisoners-under-gaze-of-witkoff-and-kushner
 - news | Japan Today | 2026-12-16 | UK plans to charge every household to fund the BBC | https://japantoday.com/category/world/the-uk-plans-to-charge-every-household-to-fund-the-bbc
@@ -28,6 +29,7 @@
 - news | Japan Today | 2026-12-16 | FIFA confirms peace prize will be revamped | https://japantoday.com/category/sports/fifa-confirms-peace-prize-will-be-revamped
 - news | Japan Today | 2026-12-16 | FIFA shuts down plan for 64-team 2030 World Cup with entry quotas agreed for 48 | https://japantoday.com/category/sports/fifa-shuts-down-plan-for-64-team-2030-world-cup-with-entry-quotas-agreed-for-48
 - news | Japan Today | 2026-12-16 | Who baseball fans would blame if the MLB lockout cancels games in 2027, according to a new poll | https://japantoday.com/category/sports/most-baseball-fans-think-salary-caps-are-important-for-a-level-playing-field-new-ipsos-poll-finds
+- news | Japan Today | 2026-12-16 | Liverpool youngsters thrill as Nyoni solo goal caps win over Bournemouth in English League Cup | https://japantoday.com/category/sports/liverpool-youngsters-thrill-as-nyoni-solo-goal-caps-win-over-bournemouth-in-english-league-cup
 - news | Nikkei Asia |  | Japan's JX Advanced Metals wants to escape copper price trap with chip investment | https://asia.nikkei.com/business/companies/japan-s-jx-advanced-metals-wants-to-escape-copper-price-trap-with-chip-investment
 - news | Nikkei Asia |  | Suzuki nears Ford in global sales, straining India supply chain | https://asia.nikkei.com/business/automobiles/suzuki-nears-ford-in-global-sales-straining-india-supply-chain
 - news | Nikkei Asia |  | Conventional DRAM price tops advanced memory chips on AI boom | https://asia.nikkei.com/business/tech/semiconductors/conventional-dram-price-tops-advanced-memory-chips-on-ai-boom
@@ -46,9 +48,15 @@
 - news | Nikkei Asia |  | Come together, right now: Asia's fintech patchwork must unify | https://asia.nikkei.com/opinion/come-together-right-now-asia-s-fintech-patchwork-must-unify
 - news | Nikkei Asia |  | Nidec won't be delisted solely over lack of clean audit: Tokyo bourse | https://asia.nikkei.com/business/markets/equities/nidec-won-t-be-delisted-solely-over-lack-of-clean-audit-tokyo-bourse
 - news | Nikkei Asia |  | Analysis: Xi Jinping revives 'common prosperity' slogan feared by markets | https://asia.nikkei.com/editor-s-picks/china-up-close/analysis-xi-jinping-revives-common-prosperity-slogan-feared-by-markets
+- news | Nikkei Asia |  | Philippine Senate set to hand Sara Duterte impeachment verdict | https://asia.nikkei.com/politics/philippine-senate-set-to-hand-sara-duterte-impeachment-verdict
+- news | Nikkei Asia |  | Marubeni bets on seaweed to cut 90% of methane from cow burps | https://asia.nikkei.com/business/agriculture/marubeni-bets-on-seaweed-to-cut-90-of-methane-from-cow-burps
 - news | The Japan Times | 2026-12-16 | Takaichi’s 90-second chat with Xi marks small step forward amid strained ties | https://www.japantimes.co.jp/news/2026/12/16/japan/politics/china-japan-xi-takaichi-talks/
 - news | The Japan Times | 2026-12-16 | Families of Osaka arson victims call for government to cover unpaid compensation | https://www.japantimes.co.jp/news/2026/12/16/japan/crime-legal/osaka-arson-victims-compensation/
 - news | The Japan Times | 2026-12-16 | Visitors from Asia prop up Japan’s tourist arrivals by 3% in November | https://www.japantimes.co.jp/news/2026/12/16/japan/foreign-visitors-november/
 - news | The Japan Times | 2026-12-16 | Nidec fails to get auditor nod again as delisting risk grows | https://www.japantimes.co.jp/business/2026/12/16/companies/nidec-delisting-risk-grows/
 - news | The Japan Times | 2026-12-16 | North Korea fires at least one ballistic missile, Seoul says | https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/north-korea-missiles-g20-south-korea/
 - news | The Japan Times | 2026-12-16 | South Korea’s Lee meets with Takaichi at G20 summit in Miami | https://www.japantimes.co.jp/news/2026/12/16/japan/lee-takaichi-g20-summit-miami/
+- news | The Japan Times | 2026-12-17 | Anime had a monster year. Literally. | https://www.japantimes.co.jp/culture/2026/12/17/film/best-anime-films-series-2026/
+- news | The Japan Times | 2026-12-17 | China says Trump vowed to ‘cooperate’ on chips at dinner with Xi | https://www.japantimes.co.jp/news/2026/12/17/world/politics/china-trump-chips-xi-dinner/
+- news | The Japan Times | 2026-12-17 | Canada spy chief says threats rising from Russia, Iran and China, without naming India | https://www.japantimes.co.jp/news/2026/12/17/world/politics/canada-spy-russia-iran-china-india/
+- news | The Japan Times | 2026-12-17 | Japan’s internet went global in 2026. Things got weird. | https://www.japantimes.co.jp/life/2026/12/17/digital/internet-memes-2026-viral/

@@ -1,4 +1,4 @@
-# tech — 2026-12-17 (Tokyo) — 108 items
+# tech — 2026-12-17 (Tokyo) — 128 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-16 | ‘No One Can Hack Microfilm:’ Kodak Resurrects 500-Year Analog Archival Format Amid AI Threat | https://www.404media.co/no-one-can-hack-microfilm-kodak-resurrects-500-year-analog-archival-format-amid-ai-threat/
@@ -14,14 +14,19 @@
 - news | Hacker News (200+ points) | 2026-12-16 | Elliptic Curve Discrete Logarithms in L[1/2] Time | https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026
 - news | Hacker News (200+ points) | 2026-12-16 | Volumetric clouds in WebGL 2, rendered in real time in the browser | https://cloud-lab-lovis.vercel.app
 - news | Hacker News (200+ points) | 2026-12-16 | Ubiquiti Introduces UniFi Remote and Hardware KVM | https://blog.ui.com/article/introducing-unifi-remote
+- news | Hacker News (200+ points) | 2026-12-16 | Decoupling the Unix Dynamic Linker from the C Library | https://arxiv.org/abs/2612.23815
 - news | Hacker News (200+ points) | 2026-12-16 | Micron and Apple expand partnership with American-made memory | https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/
 - news | Hacker News (200+ points) | 2026-12-16 | Opensky – Open-source alternative to OpenAI Skydive | https://github.com/saadkamal/opensky
 - news | Hacker News (200+ points) | 2026-12-16 | Google to pay $1B, let schools opt out of AI mode in FTC settlement | https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/
 - news | Hacker News (200+ points) | 2026-12-16 | Gemini Titanium | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
 - news | Hacker News (200+ points) | 2026-12-16 | Allstate has been attacked almost continuously by AI tools | https://www.allstate.com/serviceupdate
 - news | Hacker News (200+ points) | 2026-12-16 | AI undermines decades of research on effective problem solving | https://www.fast.ai/posts/2026-12-09-problem-finding/
+- news | Hacker News (200+ points) | 2026-12-16 | Redis confirms breach: 8.4 MB of backups from 26 customer databases taken | https://redis.io/blog/security-incident-redis-development-systems-122026/
 - news | Hacker News (200+ points) | 2026-12-16 | The end of Anna's Archive | https://annas-archive.gl/
+- news | Hacker News (200+ points) | 2026-12-16 | Tapping Don't Allow did not stop an app from accessing camera in iOS | https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/
 - news | Hacker News (200+ points) | 2026-12-16 | Own Your Phone Initiative | https://www.ownyourphone.org/
+- news | Hacker News (200+ points) | 2026-12-16 | Gemini Live 1 and Gemini Live Duplex 1 | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/
+- news | Hacker News (200+ points) | 2026-12-16 | I don't want your goddamn Claude output | https://news.ycombinator.com/item?id=50927814
 - blog | Hugging Face blog | 2026-12-16 | tokenizers v1.0.0: Faster. Correct. Everywhere. | https://huggingface.co/blog/tokenizers-v1-release
 - blog | Hugging Face blog | 2026-12-16 | Hugging Face Memo Series | https://huggingface.co/blog/huggingface/hugging-face-memo-series-security
 - news | IEEE Spectrum | 2026-12-16 | Celebrating the IEEE Future Tech Explorers Challenge Champions | https://spectrum.ieee.org/2026-ieee-future-tech-explorers
@@ -33,6 +38,8 @@
 - blog | OpenAI news | 2026-12-16 | How Deutsche Telekom turns conversation into connection | https://openai.com/business/customer-stories/deutsche-telekom-iaw
 - blog | OpenAI news | 2026-12-16 | How Brex is testing Daybreak to speed up security reviews | https://openai.com/business/customer-stories/brex-daybreak-security-reviews
 - blog | Simon Willison | 2026-12-16 | California Brown Pelican | https://simonwillison.net/2026/Dec/16/sighting-420517649/
+- blog | Simon Willison | 2026-12-16 | xkcd 3338: Internet Friends | https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/
+- blog | Simon Willison | 2026-12-16 | Datasette Enrichments (Datasette Advent Day 16) | https://simonwillison.net/2026/Dec/16/datasette-enrichments/
 - news | TechCrunch | 2026-12-16 | Adobe will let Photoshop and Lightroom users turn off generative AI | https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/
 - news | TechCrunch | 2026-12-16 | Orange Collective has a new playbook for AI-native venture capital | https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/
 - news | TechCrunch | 2026-12-16 | Meta adds teen safety features, including 15-minute break reminders, after $18B settlement | https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/
@@ -49,6 +56,11 @@
 - news | TechCrunch | 2026-12-16 | UC Berkeley professor launches platform to help academics protect and publish their work in the AI age | https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/
 - news | TechCrunch | 2026-12-16 | State AGs say they don’t need new laws to rein in frontier AI | https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/
 - news | TechCrunch | 2026-12-16 | Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X | https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/
+- news | TechCrunch | 2026-12-16 | Google launches Titanium, its first dedicated frontier cyber model | https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/
+- news | TechCrunch | 2026-12-16 | Tesla kicks off regulatory push to bring robotaxi service to California | https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/
+- news | TechCrunch | 2026-12-16 | Fintech VC Ribbit Capital eyes $1.5B across three new funds | https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/
+- news | TechCrunch | 2026-12-17 | Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive | https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/
+- news | TechCrunch | 2026-12-17 | Meta’s Muse can now make images and videos, so brace for holiday AI slop | https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/
 - news | Techmeme | 2026-12-16 | US-listed companies raised a record $318B in 2026 via share sales alone, driven by tech's AI spending plans, passing the prior record of $285B set in 2020 (Bloomberg) | https://www.techmeme.com/261216/p45#a261216p45
 - news | Techmeme | 2026-12-16 | Sources: OpenAI is facing resistance from some banks as it approaches lenders to expand its existing $5.2B revolving credit facility ahead of its planned IPO (Reuters) | https://www.techmeme.com/261216/p46#a261216p46
 - news | Techmeme | 2026-12-16 | Samsung is expanding its Texas chip investment from $37B to $133B to build three new 2nm+ fabs, adding to its two facilities in Taylor, where Fab 1 is online (Katie Tarasov/CNBC) | https://www.techmeme.com/261216/p47#a261216p47
@@ -71,6 +83,10 @@
 - news | Techmeme | 2026-12-16 | Meta rolls out Muse in beta on its AI glasses in the US; a few Meta AI features, including some calling, live AI, and navigation, aren't supported yet (Karissa Bell/Engadget) | https://www.techmeme.com/261216/p64#a261216p64
 - news | Techmeme | 2026-12-16 | Pirate library Anna's Archive says it is ceasing operations after losing access to its servers, data, and most donations in a suspected enforcement action (Alex Lekander/CyberInsider) | https://www.techmeme.com/261216/p65#a261216p65
 - news | Techmeme | 2026-12-16 | Sources: SpaceX is developing an AI chip with Broadcom, to be made by TSMC, not Terafab, as early as mid-2028, though its design may not be ready until 2029 (Reuters) | https://www.techmeme.com/261216/p66#a261216p66
+- news | Techmeme | 2026-12-16 | Meta launches Muse Video 2, which can generate clips of up to 30 seconds with synced audio, and Muse Image 2, both available in Muse and via the Meta Model API (Meta Newsroom) | https://www.techmeme.com/261216/p67#a261216p67
+- news | Techmeme | 2026-12-16 | Internal memo: Meta plans to roll out monthly AI token budgets for full-time employees starting in January as it moves to rein in its internal AI costs (Jyoti Mann/The Information) | https://www.techmeme.com/261216/p68#a261216p68
+- news | Techmeme | 2026-12-17 | A US judge approves Character.AI's $24.7M sale of its app and business to a new company, despite an objection from a Justin Sun-backed bidder that offered $40M (Dietrich Knauth/Reuters) | https://www.techmeme.com/261216/p69#a261216p69
+- news | Techmeme | 2026-12-17 | Trump says Amazon and Microsoft will be allowed to sign the White House's voluntary AI safety accord, signed by Nvidia, OpenAI, Meta, and others in September (Reuters) | https://www.techmeme.com/261216/p70#a261216p70
 - news | The Register | 2026-12-16 | Security through obscurity is over: All software must now be open source | https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906
 - news | The Register | 2026-12-16 | Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive | https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379
 - news | The Register | 2026-12-16 | Downing Street's 'first' Russian cyberattack claim needs some explaining | https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656
@@ -84,6 +100,10 @@
 - news | The Register | 2026-12-16 | Democrats want AI datacenters to pay for their power habit | https://www.theregister.com/on-prem/2026/12/16/democrats-want-ai-datacenters-to-pay-for-their-power-habit/5317077
 - news | The Register | 2026-12-16 | Nvidia cargo theft bust by Cali cops, $200M-plus in stolen chips recovered | https://www.theregister.com/offbeat/2026/12/16/nvidia-cargo-theft-bust-by-cali-cops-200m-plus-in-stolen-chips-recovered/5317105
 - news | The Register | 2026-12-16 | Critical Fortinet authentication bypass flaw under attack | https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115
+- news | The Register | 2026-12-16 | Undertext promises to record whether work came from humans or bots | https://www.theregister.com/ai-and-ml/2026/12/16/undertext-promises-to-record-whether-work-came-from-humans-or-bots/5317146
+- news | The Register | 2026-12-16 | Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments | https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155
+- news | The Register | 2026-12-16 | AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit | https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165
+- news | The Register | 2026-12-17 | HPE displaces VMware at Japanese managed cloud provider iNet | https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171
 - news | The Verge | 2026-12-16 | Over $200 million of stolen Nvidia chips recovered from cargo heist | https://www.theverge.com/tech/1057430/nvidia-chip-theft-california
 - news | The Verge | 2026-12-16 | The Legend of Zelda: Ocarina of Time remake is 10 percent off | https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale
 - news | The Verge | 2026-12-16 | Photoshop and Lightroom will let you disable generative AI | https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai

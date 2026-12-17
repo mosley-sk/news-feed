@@ -1,19 +1,19 @@
 # Candidates — 2026-12-17 (Tokyo) — last 24h
-# 1652 items collected, 1624 after mutes, 1468 distinct stories; top stories per section below.
+# 1606 items collected, 1581 after mutes, 1423 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (197 stories)
+## world (192 stories)
 - 10.0 | news,official | 5 sources: BBC World; The Guardian World; New York Times World; Al Jazeera +1 | 2026-12-16 | Two Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan | https://news.un.org/feed/view/en/story/2026/12/1169017
   > Two Nepalese peacekeepers were killed early on Wednesday when their position in the Golan – a demilitarised zone along the Israel-Syria border – was struck by fire from the Israel Defence Forces, UN Secretary-General António Guterres told journalists attending his final official press conference.
   also: https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria
-- 9.0 | news | 3 sources: BBC World; Japan Today; Al Jazeera | 2026-12-16 | Minnesota waits to see if immigration officer charged in Alex Pretti's death turns himself in | https://japantoday.com/category/world/minnesota-waits-to-see-if-the-immigration-officer-charged-in-alex-pretti%27s-death-turns-himself-in
-  > Minnesota authorities are waiting to see if a U.S. Border Patrol agent will turn himself in to face murder charges for shooting Alex Pretti during protests over the…
-  also: https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss
 - 8.0 | news | 3 sources: Al Jazeera; Japan Today; WSJ Markets | 2026-12-16 | Nvidia CEO Jensen Huang acknowledges more affairs: NYT | https://japantoday.com/category/world/nvidia-ceo-jensen-huang-acknowledges-more-affairs-nyt
   > Nvidia chief Jensen Huang admitted at a closed-door congressional hearing last week to having sexual relations with more foreign nationals than he had previously acknowledged, the New York…
   also: https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?mod=rss_markets_main
+- 7.0 | news | 3 sources: BBC World; Japan Today; Al Jazeera | 2026-12-16 | Minnesota waits to see if immigration officer charged in Alex Pretti's death turns himself in | https://japantoday.com/category/world/minnesota-waits-to-see-if-the-immigration-officer-charged-in-alex-pretti%27s-death-turns-himself-in
+  > Minnesota authorities are waiting to see if a U.S. Border Patrol agent will turn himself in to face murder charges for shooting Alex Pretti during protests over the…
+  also: https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss
 - 4.5 | news | 2 sources: DW World; BBC Asia | 2026-12-16 | India-US trade deal: What's at stake for the Indian economy? | https://www.dw.com/en/india-us-trade-deal-what-s-at-stake-for-the-indian-economy/a-80240648?maca=en-rss-en-world-4025-rdf
   > India and the US have struck an interim trade deal after months of tariff tensions. Both countries say the agreement will benefit their economies, but some remain wary of its potential impact.
   also: https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss
@@ -23,12 +23,14 @@
 - 4.0 | news | 3 sources: New York Times World; Al Jazeera; Japan Today | 2026-12-16 | Far-right British activist known as Tommy Robinson avoids jail term for harassing journalists | https://japantoday.com/category/world/far-right-british-activist-known-as-tommy-robinson-avoids-jail-term-for-harassing-journalists
   > The influential British far-right activist known as Tommy Robinson was spared a jail term Wednesday for harassing two journalists who feared for their safety…
   also: https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss
+- 4.0 | news | 3 sources: New York Times World; Al Jazeera; Nikkei Asia | 2026-12-16 | Philippine Senate to Vote on Vice President Sara Duterte’s Impeachment Trial | https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html
+  > Sara Duterte, a front-runner to be the country’s next president, is facing a lifelong ban from office as a feud between two political dynasties intensifies.
+  also: https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss https://asia.nikkei.com/politics/philippine-senate-set-to-hand-sara-duterte-impeachment-verdict
+- 4.0 | news | 3 sources: The Guardian World; New York Times World; France 24 | 2026-12-16 | Canada spy chief says Iran probably behind attacks on synagogues and US consulate | https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china
+  > Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia US politics live – latest updates The head of Canada ’s…
+  also: https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html https://www.france24.com/en/americas/20261216-canada-iran-attacks-us-consulate-jewish-sites
 - 4.0 | official | 1 sources: UN News | 2026-12-16 | UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’ | https://news.un.org/feed/view/en/story/2026/12/1169016
   > As citizens worldwide increasingly turn to protests, advocacy and litigation to address the risks posed by artificial intelligence (AI), tech companies and…
-- 4.0 | official | 1 sources: UN News | 2026-12-15 | Cuba facing its ‘most difficult year’ in decades | https://news.un.org/feed/view/en/story/2026/12/1169010
-  > Health, water and food needs across Cuba have grown dramatically since US sanctions were tightened in January, in what may be the most difficult year in the…
-- 4.0 | news | 1 sources: BBC World | 2026-12-16 | They built a $200m migrant bail empire - now they face disturbing allegations of abuse | https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss
-  > Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.
 - 4.0 | news | 3 sources: BBC Asia; New York Times World; Al Jazeera | 2026-12-16 | Manslaughter Charges Filed in New Zealand Coal Mine Tragedy, 16 Years Later | https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html
   > A person arrested overseas is expected to be extradited to face charges over the deaths of 29 miners in the disaster, one of the worst in the country’s history.
   also: https://www.bbc.co.uk/news/articles/ckx27depy2p6o?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss
@@ -38,17 +40,12 @@
 - 3.0 | news | 1 sources: BBC World | 2026-12-16 | Kagame hits back at EU over sanctions on Rwanda's new mining minister | https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss
   > Kagame dismissed the sanctions, saying they were an act of "contempt" and an attempt to punish Rwanda.
 
-## japan (124 stories)
+## japan (98 stories)
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-16 | Bank of Japan set to take rates to 31-year high | https://www.japantimes.co.jp/business/2026/12/16/economy/boj-dec-meeting-preview/
   > With inflation elevated, the economy recovering and the yen weak, the market is betting that an increase to 1.5% on Friday is almost a certainty.
 - 5.5 | news | 2 sources: The Japan Times; Japan Today | 2026-12-16 | Japan's imports soar as energy costs rise, resulting in a bigger trade deficit | https://japantoday.com/category/business/japan%27s-imports-soar-as-energy-costs-rise-resulting-in-a-bigger-trade-deficit
   > Japan said Wednesday it recorded its eighth straight month of trade deficits, logging a 1.22 trillion yen negative balance in November, as the soaring costs of energy imports…
   also: https://www.japantimes.co.jp/business/2026/12/16/economy/trade-deficit-november/
-- 5.0 | news | 1 sources: Japan Today | 2026-12-15 | Japan to delay replacing Aegis destroyers as budget pressures bite, sources say | https://japantoday.com/category/politics/exclusive-japan-to-delay-replacing-aegis-destroyers-as-budget-pressures-bite-sources-say
-  > Japan plans to delay replacing four aging Aegis missile defense destroyers by several years as budget pressures force Tokyo to rethink its military spending ‌priorities, three people familiar with…
-- 4.0 | news | 3 sources: Japan Today; The Japan Times; NPR World | 2026-12-16 | Russia and Ukraine say they've exchanged 500 prisoners from each side | https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap
-  > Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.
-  also: https://japantoday.com/category/world/russian-delegation-arrives-in-belarus-for-pow-exchange-with-ukraine https://www.japantimes.co.jp/news/2026/12/16/world/politics/ukraine-russia-500-pow-prisoner-exchange/
 - 4.0 | news | 1 sources: Japan Today | 2026-12-16 | False testimony, fabricated records: U.S. judges call out ICE for pattern of deception | https://japantoday.com/category/world/false-testimony-fabricated-records-us-judges-call-out-ice-for-pattern-of-deception
   > Immigration enforcement officers claimed they had warrants that did not exist. They falsely asserted noncitizens had been convicted of crimes. And they made inaccurate statements to keep people…
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-16 | North Korea fires at least one ballistic missile, Seoul says | https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/north-korea-missiles-g20-south-korea/
@@ -58,13 +55,17 @@
 - 3.0 | news | 1 sources: Nikkei Asia |  | Chinese electronics chairman quits after US Nvidia chip indictment | https://asia.nikkei.com/business/tech/semiconductors/chinese-electronics-chairman-quits-after-us-nvidia-chip-indictment
 - 3.0 | news | 1 sources: Nikkei Asia |  | Taiwan and Japan sign strategic economic deal amid China tensions | https://asia.nikkei.com/economy/trade/taiwan-and-japan-sign-strategic-economic-deal-amid-china-tensions
 - 3.0 | news | 1 sources: Nikkei Asia |  | Japan's Murata eyes AI agents as electronic devices become more complex | https://asia.nikkei.com/business/technology/artificial-intelligence/japan-s-murata-eyes-ai-agents-as-electronic-devices-become-more-complex
+- 3.0 | news | 1 sources: Nikkei Asia |  | Early Anthropic investor bets on Japan as physical AI hub | https://asia.nikkei.com/editor-s-picks/interview/early-anthropic-investor-bets-on-japan-as-physical-ai-hub
+- 2.5 | news | 2 sources: Japan Today; France 24 | 2026-12-16 | Google agrees to $1 billion children's privacy settlement over AI search | https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search
+  > Google agreed to pay $1 billion and allow schools to disable artificial intelligence features in its search engine to settle allegations of children's privacy…
+  also: https://japantoday.com/category/tech/google-says-it-will-let-schools-using-its-search-tool-opt-out-of-ai-in-a-settlement-with-the-federal-trade-commission
 
-## markets (88 stories)
+## markets (87 stories)
 - 4.5 | news | 2 sources: CNBC Top News; The Verge | 2026-12-16 | Over $200 million of stolen Nvidia chips recovered from cargo heist | https://www.theverge.com/tech/1057430/nvidia-chip-theft-california
   > The Fontana, California police department says that after tracking down a stolen tractor-trailer full of Nvidia chips last week as the driver fled on the freeway, it's now located a second stolen truckload of chips in Palmdale, California. Altogether they're said to be worth over $200 million at retail. However, the reports didn't specify what […]
   also: https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html
-- 4.0 | news | 1 sources: WSJ Markets | 2026-12-16 | Yen Consolidates Against Dollar, But May Strengthen Before BOJ Meeting | https://www.wsj.com/finance/currencies/yen-consolidates-against-dollar-but-may-strengthen-before-boj-meeting-b2d92e42?mod=rss_markets_main
-  > The yen consolidated against the dollar, but may strengthen before the BOJ’s two-day meeting that starts Thursday.
+- 4.0 | news | 1 sources: WSJ Markets | 2026-12-17 | Yen Consolidates as BOJ’s Two-Day Meeting Kicks Off | https://www.wsj.com/finance/currencies/yen-consolidates-as-bojs-two-day-meeting-kicks-off-0a945f6c?mod=rss_markets_main
+  > The yen consolidated against other currencies in early trade as the BOJ’s two-day meeting kicks off.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-16 | Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns | https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html
   > The AGs are seeking mandatory independent safety oversight and protections for whistleblowers, among other safety measures.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-16 | Trump's handling of AI gets low marks from most voters, CNBC survey shows | https://www.cnbc.com/2026/12/16/trump-ai-approval-cnbc-poll.html
@@ -83,10 +84,7 @@
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-16 | Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom | https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html
   > The Muse co-founder Kathryn Minshew explores what Jensen Huang’s return to Nvidia says about CEO power and offers a better way forward for corporate leadership.
 
-## tech (215 stories)
-- 8.5 | news | 2 sources: Techmeme; The Japan Times | 2026-12-16 | Sources: Jensen Huang admitted at a classified House hearing last week to having sex with more foreign nationals than he'd acknowledged, including one in Taiwan (New York Times) | https://www.techmeme.com/261215/p49#a261215p49
-  > New York Times : Sources: Jensen Huang admitted at a classified House hearing last week to having sex with more foreign nationals than he'd acknowledged, including one in Taiwan — The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent discrepancies under oath to congressional committees.
-  also: https://www.japantimes.co.jp/business/2026/12/16/tech/nvidia-huang-sex-foreign-women/
+## tech (205 stories)
 - 7.0 | news | 5 sources: CNBC Top News; Ars Technica; TechCrunch; Techmeme +1 | 2026-12-16 | The FTC says Google agreed to pay $1B and let parents and schools use Search without AI Mode, marking the largest COPPA settlement to date (Jody Godoy/Reuters) | https://www.techmeme.com/261216/p51#a261216p51
   > Jody Godoy / Reuters : The FTC says Google agreed to pay $1B and let parents and schools use Search without AI Mode, marking the largest COPPA settlement to date — Alphabet's (GOOGL.O) Google has agreed to pay $1 billion and let parents and schools use its online search engine without AI mode to settle claims …
   also: https://www.cnbc.com/2026/12/16/google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement.html https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/
@@ -96,26 +94,28 @@
   > Bloomberg : Sources: Anthropic is in talks with lenders to raise ~$17B to buy chips from Nvidia, the first such deal out of a $500B partnership Nvidia announced in 2026 — Anthropic PBC is in talks with lenders to raise about $17 billion to buy chips from Nvidia Corp., the first such deal …
 - 5.0 | news | 1 sources: Techmeme | 2026-12-16 | Sources: SpaceX is developing an AI chip with Broadcom, to be made by TSMC, not Terafab, as early as mid-2028, though its design may not be ready until 2029 (Reuters) | https://www.techmeme.com/261216/p66#a261216p66
   > Reuters : Sources: SpaceX is developing an AI chip with Broadcom, to be made by TSMC, not Terafab, as early as mid-2028, though its design may not be ready until 2029 — Elon Musk's SpaceX (SPCX.O) is developing an AI chip with Broadcom (AVGO.O), according to two people briefed on the plans, a move that could reduce SpaceX's reliance on Nvidia.
-- 5.0 | news | 1 sources: Techmeme | 2026-12-15 | SemiAnalysis: OpenAI's Jalapeño chip beats Nvidia's Vera Rubin NVL72 on performance per watt running Meta's Muse Spark Open in an agentic inference benchmark (@semianalysis_) | https://www.techmeme.com/261215/p45#a261215p45
-  > @semianalysis_ : SemiAnalysis: OpenAI's Jalapeño chip beats Nvidia's Vera Rubin NVL72 on performance per watt running Meta's Muse Spark Open in an agentic…
-- 5.0 | news | 1 sources: Techmeme | 2026-12-16 | Texas Gov. Greg Abbott says TSMC has picked Brazos County for a $22.6B semiconductor manufacturing campus; the state will provide grants of more than $260M (Debby Wu/Bloomberg) | https://www.techmeme.com/261215/p50#a261215p50
-  > Debby Wu / Bloomberg : Texas Gov. Greg Abbott says TSMC has picked Brazos County for a $22.6B semiconductor manufacturing campus; the state will provide grants…
+- 5.0 | news | 1 sources: Techmeme | 2026-12-17 | Trump says Amazon and Microsoft will be allowed to sign the White House's voluntary AI safety accord, signed by Nvidia, OpenAI, Meta, and others in September (Reuters) | https://www.techmeme.com/261216/p70#a261216p70
+  > Reuters : Trump says Amazon and Microsoft will be allowed to sign the White House's voluntary AI safety accord, signed by Nvidia, OpenAI, Meta, and others in September — US President Donald Trump said on Wednesday that Amazon (AMZN.O) and Microsoft (MSFT.O) will sign the White House Accord on Super Intelligence.
+- 4.5 | news | 2 sources: Ars Technica; The Japan Times | 2026-12-17 | China says Trump vowed to ‘cooperate’ on chips at dinner with Xi | https://www.japantimes.co.jp/news/2026/12/17/world/politics/china-trump-chips-xi-dinner/
+  > Vows of cooperation between U.S. President Donald Trump and Chinese leader Xi Jinping contrast Congress working to tighten export restrictions.
+  also: https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/
 - 4.5 | news | 2 sources: TechCrunch; CNBC Top News | 2026-12-16 | Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang | https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html
   > Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.
   also: https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/
-- 4.0 | blog | 1 sources: Simon Willison | 2026-12-15 | Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) | https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/
-  > Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of…
-- 4.0 | blog | 1 sources: Simon Willison | 2026-12-15 | datasette-agent-sandbox-sprites 0.1a0 | https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/
-  > Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new…
-  also: https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/
-- 4.0 | blog | 1 sources: Simon Willison | 2026-12-15 | datasette-secrets 0.3a1 | https://simonwillison.net/2026/Dec/15/datasette-secrets/
-  > Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-16 | Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos | https://arxiv.org/abs/2612.23185
   > Everyday activities offer a rich source of whole-body manipulation demonstrations for humanoid robots. A single third-person camera can capture how people…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-16 | CapabilityBench: A Persistent-Life Benchmark for Embodied Agent Capabilities | https://arxiv.org/abs/2612.23203
   > Deploying LLM-driven embodied agents in real homes requires more than following one-shot instructions in a clean-slate simulation: a useful household robot has…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-16 | GazeSafe: A Multi-Arm Simulation Benchmark for Gaze-Guided Heavy-Load Assistance | https://arxiv.org/abs/2612.23479
   > Helping a person hold a heavy load changes standard robot safety. Unlike tabletop tasks where idling is safe, pausing under a suspended battery tray or engine…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-16 | ReScope-H: Breakpoint-Driven Minimal-Disruption Plan Repair for Heterogeneous Multi-Robot Collaboration | https://arxiv.org/abs/2612.23704
+  > Heterogeneous multi-robot teams frequently fail during long-horizon execution when local physical disturbances, such as partially closed doors, blocked…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-16 | Lumo-2-PT: Post-Training Lumo-2 for Fine-Grained Language Control | https://arxiv.org/abs/2612.23741
+  > We present Lumo-2-PT (PT stands for post-training), a vision-language-action (VLA) policy that follows fine-grained manipulation instructions one movement at a…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-16 | TrustLoco: Robust Quadrupedal Parkour via Trust-Aware Vision-Proprioception Fusion | https://arxiv.org/abs/2612.23745
+  > Robust locomotion in challenging terrain requires proprioceptive feedback to track body motion and contact states during execution, together with visual…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-16 | Learning to Walk from CAD: PPO-Based Locomotion Control for the PaiByTwo Biped | https://arxiv.org/abs/2612.23809
+  > We present a pipeline that turns a mechanical CAD assembly of a 1.32m bipedal robot directly into a learned walking controller. The single-file STL of the…
 
 ## science (179 stories)
 - 8.5 | journal | 1 sources: PNAS | 2026-12-11 | Phenotypic noise drives evolutionary dynamics in adapting populations | https://www.pnas.org/doi/abs/10.1073/pnas.2623381123?af=R
@@ -230,7 +230,7 @@
 - 3.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-16 | Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry | https://arxiv.org/abs/2612.25128
   > Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We argue that the bottleneck is structural: audio tokens do not expose the translation symmetry of log-frequency pitch. We introduce Pitch-RoPE, a lightweight side stream that brings rotary position…
 
-## music (138 stories)
+## music (135 stories)
 - 7.5 | news | 2 sources: KVR Audio top stories; KVR new plugins & apps | 2026-12-16 | Quiet Music releases Serenity 3 - an ambient instrument for relaxation, meditation and sleep music | https://www.kvraudio.com/news/quiet-music-releases-serenity-3---an-ambient-instrument-for-relaxation-meditation-and-sleep-music-70620?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70620
   > Quiet Music has released Serenity 3 , an ambient instrument for relaxation, meditation and sleep music. Serenity 3 follows Serenity SE and Serenity 2, and plays in two ways: In Generate mode it plays by itself, with chords and melodies that evolve slowly for as long as the user wants, and. In Perform mode it follows the chords played on a MIDI keyboard, the piano roll or its eight chord pads.…
   also: https://www.kvraudio.com/product/serenity-3-by-quiet-music?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42382 https://www.kvraudio.com/product/serenity-3-lite-by-quiet-music?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42378
@@ -243,8 +243,10 @@
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-16 | HavFun Audio Sonic 9 | https://www.kvraudio.com/product/sonic-9-by-havfun-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42373
   > Sonic 9 is a free kick drum and 808 synthesizer for Windows, as a VST3 instrument plug-in and a standalone application, from techno to trap. It builds a kick from five layers. A click and a sample give the attack, a sine body falls in pitch like a 909 kick, an 808-style sub reads the phase of that body (so the two never beat against each other), and a rumble rolls behind them, fed by the kick…
   also: https://www.kvraudio.com/product/inner-by-havfun-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42375 https://www.kvraudio.com/product/comma-by-havfun-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42374
+- 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-16 | k0n1m4k1 KoniSynth | https://www.kvraudio.com/product/konisynth-by-k0n1m4k1?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42426
+  > KoniSynth combines historical electronic instruments and sound-chip emulations with an original synthesizer. I includes more than 17 engines and eight drum machines, with dedicated panels inspired by the original instruments: Stylophone, Yamaha DX7, Casio VL-1, Polivoks, Nintendo NES and Game Boy chips, Suzuki Omnichord, Sega Mega Drive (YM2612 and YM3438 FM), Roland TR-606 / TR-707 / TR-808 /…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-16 | Daishin Sakuma Ballistics | https://www.kvraudio.com/product/ballistics-by-daishin-sakuma?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42364
-  > Ballistics meters everything your Mac plays — Spotify, Apple Music, YouTube, your DAW — on photorealistic moving-coil VU needles and studio bar meters in real time. On macOS 14.2 and later it reads system audio directly via the Core Audio process tap, with no virtual audio driver needed. Older Macs (macOS 11–14.1) are supported via BlackHole 2ch. Five meter types, each independently selectable…
+  > Ballistics meters everything your Mac plays — Spotify, Apple Music, YouTube, your DAW — on photorealistic moving-coil VU needles and studio bar meters in real…
 - 5.5 | news | 2 sources: Synth Anatomy; Gearnews | 2026-12-16 | Polyend Tracker is open: community update 1.1 with stereo samples, new synth engine, and more | https://synthanatomy.com/2026/12/polyend-tracker-family-now-open-source-and-community-update-with-major-new-features.html
   > Polyend Tracker family is open for community custom firmware and additions: community update 1.1 brings new audio engines, UI, and more. In early November,…
   also: https://www.gearnews.com/polyend-tracker-synth/
@@ -262,16 +264,14 @@
   also: https://bedroomproducersblog.com/2026/12/16/kaleodoscopic-sounds/
 - 4.0 | news | 1 sources: Gearnews | 2026-12-16 | Carillons, Splinters, Amethysts and GUM! – Sounds and Presets | https://www.gearnews.com/carillons-splinters-sounds-presets-synths/
   > The bells of Xmas are ringing with the Lange Jan Carillon, plus a new bank for the exceptional Traveler synth. The post Carillons, Splinters, Amethysts and…
-- 4.0 | news | 1 sources: KVR Audio top stories | 2026-12-16 | Audiofile Engineering updates SoundEdit to v1.4.4 for macOS and brings it to iPhone and iPad | https://www.kvraudio.com/news/audiofile-engineering-updates-soundedit-to-v1-4-4-for-macos-and-brings-it-to-iphone-and-ipad-70610?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70610
-  > Audiofile Engineering has updated SoundEdit , its audio editor, sampler and sample manager for macOS, to version 1.4.4. SoundEdit is now also available for…
 
 ## culture (77 stories)
+- 10.0 | news | 3 sources: Rolling Stone; CNBC Top News; The Japan Times | 2026-12-16 | Huang Was Having Sex With More Foreign Nationals Than We Realized | https://www.rollingstone.com/politics/politics-news/jensen-huang-affairs-revealed-howard-lutnick-testimony-1235677181/
+  > The embattled CEO reportedly confessed to lawmakers that he’s had affairs with at least two other foreign nationals, including one woman in Taiwan
+  also: https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html https://www.japantimes.co.jp/business/2026/12/16/tech/nvidia-huang-sex-foreign-women/
 - 8.5 | news | 2 sources: Mashable; France 24 | 2026-12-16 | Nvidia boss Huang admits to more affairs at closed-door hearing | https://www.france24.com/en/americas/20261216-nvidia-ceo-jensen-huang-acknowledges-more-affairs-nyt
   > At a closed-door congressional hearing last week, Nvidia CEO Jensen Huang admitted to having sex with more foreign nationals than he had previously acknowledged, US media reported Tuesday. Huang acknowledged having a sexual relationship with a woman in Taiwan and at least one other foreign woman in addition to Alice Huang, an alleged Chinese spy.
   also: https://mashable.com/tech/jensen-huang-affairs-rise-nvidia-stock-falls
-- 6.5 | news | 2 sources: Rolling Stone; CNBC Top News | 2026-12-16 | Huang Was Having Sex With More Foreign Nationals Than We Realized | https://www.rollingstone.com/politics/politics-news/jensen-huang-affairs-revealed-howard-lutnick-testimony-1235677181/
-  > The embattled CEO reportedly confessed to lawmakers that he’s had affairs with at least two other foreign nationals, including one woman in Taiwan
-  also: https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html
 - 3.0 | news | 1 sources: Mashable | 2026-12-16 | Cash in on two free tools at Lowes when you buy a battery kit. Brands include Craftsman, DeWalt, Bosch, and more. | https://mashable.com/life/dec-16-lowes-free-tools-deal
   > Buy a battery kit at Lowe's from DeWalt, Craftsman, Kobalt, or Bosch too get two free tools.
 - 1.0 | news | 1 sources: Polygon | 2026-12-16 | Exclusive: Critical Role Campaign 4 Reveals Unseen Concept Art | https://www.polygon.com/critical-role-campaign-4-exclusive-concept-art-spoilers/
