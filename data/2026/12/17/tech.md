@@ -1,4 +1,4 @@
-# tech — 2026-12-17 (Tokyo) — 214 items
+# tech — 2026-12-17 (Tokyo) — 216 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-16 | ‘No One Can Hack Microfilm:’ Kodak Resurrects 500-Year Analog Archival Format Amid AI Threat | https://www.404media.co/no-one-can-hack-microfilm-kodak-resurrects-500-year-analog-archival-format-amid-ai-threat/
@@ -110,6 +110,7 @@
 - news | Techmeme | 2026-12-17 | In sworn statements in a lawsuit by four US state AGs, former OpenAI and Anthropic researchers accuse both companies of compromising safety to stay competitive (Rebecca Bellan/TechCrunch) | https://www.techmeme.com/261217/p10#a261217p10
 - news | Techmeme | 2026-12-17 | Neocloud and data center companies backed by Nvidia, including Nscale and Firmus, face setbacks, testing the AI chipmaker's support for the broader industry (Financial Times) | https://www.techmeme.com/261217/p11#a261217p11
 - news | Techmeme | 2026-12-17 | Interviews with representatives of 21 hacking groups reveal that 14 groups used AI for hacking, as AI makes cyberattacks more efficient by automating tasks (New York Times) | https://www.techmeme.com/261217/p12#a261217p12
+- news | Techmeme | 2026-12-17 | A historian details using Claude Fable to find a previously unknown 1593 lawsuit against Shakespeare, by testing hundreds of spellings in garbled OCR records (Benjamin Breen/Res Obscura) | https://www.techmeme.com/261217/p13#a261217p13
 - news | The Register | 2026-12-16 | Security through obscurity is over: All software must now be open source | https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906
 - news | The Register | 2026-12-16 | Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive | https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379
 - news | The Register | 2026-12-16 | Downing Street's 'first' Russian cyberattack claim needs some explaining | https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656
@@ -127,6 +128,7 @@
 - news | The Register | 2026-12-16 | Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments | https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155
 - news | The Register | 2026-12-16 | AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit | https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165
 - news | The Register | 2026-12-17 | HPE displaces VMware at Japanese managed cloud provider iNet | https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171
+- news | The Register | 2026-12-17 | Redis recovering after attackers creamed creds, boosted backups | https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186
 - news | The Verge | 2026-12-16 | Over $200 million of stolen Nvidia chips recovered from cargo heist | https://www.theverge.com/tech/1057430/nvidia-chip-theft-california
 - news | The Verge | 2026-12-16 | The Legend of Zelda: Ocarina of Time remake is 10 percent off | https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale
 - news | The Verge | 2026-12-16 | Photoshop and Lightroom will let you disable generative AI | https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai

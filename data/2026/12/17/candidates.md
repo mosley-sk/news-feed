@@ -1,13 +1,16 @@
 # Candidates — 2026-12-17 (Tokyo) — last 24h
-# 1770 items collected, 1750 after mutes, 1580 distinct stories; top stories per section below.
+# 1517 items collected, 1497 after mutes, 1377 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (202 stories)
+## world (197 stories)
 - 10.0 | news,official | 5 sources: BBC World; The Guardian World; New York Times World; Al Jazeera +1 | 2026-12-16 | Two Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan | https://news.un.org/feed/view/en/story/2026/12/1169017
   > Two Nepalese peacekeepers were killed early on Wednesday when their position in the Golan – a demilitarised zone along the Israel-Syria border – was struck by fire from the Israel Defence Forces, UN Secretary-General António Guterres told journalists attending his final official press conference.
   also: https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria
+- 7.0 | news | 5 sources: BBC World; Al Jazeera; France 24; CNBC Top News +1 | 2026-12-17 | Trump vetoes Epstein files bill minutes before deadline | https://www.france24.com/en/americas/20261217-trump-vetoes-epstein-files-bill-minutes-before-deadline
+  > The Epstein Files Transparency Act II was set to automatically pass into law early Thursday before US President Donald Trump vetoed the bill that was overwhelmingly approved by Congress. The bill calls for the release of more files on the late convicted sex offender Jeffrey Epstein.
+  also: https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss
 - 6.5 | news | 2 sources: Al Jazeera; Japan Today | 2026-12-16 | Nvidia CEO Jensen Huang acknowledges more affairs: NYT | https://japantoday.com/category/world/nvidia-ceo-jensen-huang-acknowledges-more-affairs-nyt
   > Nvidia chief Jensen Huang admitted at a closed-door congressional hearing last week to having sexual relations with more foreign nationals than he had previously acknowledged, the New York…
   also: https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss
@@ -17,12 +20,6 @@
 - 5.5 | news | 4 sources: New York Times World; Al Jazeera; Nikkei Asia; The Japan Times | 2026-12-16 | Philippine Senate to Vote on Vice President Sara Duterte’s Impeachment Trial | https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html
   > Sara Duterte, a front-runner to be the country’s next president, is facing a lifelong ban from office as a feud between two political dynasties intensifies.
   also: https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss https://asia.nikkei.com/politics/philippine-senate-set-to-hand-sara-duterte-impeachment-verdict
-- 5.5 | news | 4 sources: BBC World; Al Jazeera; France 24; CNBC Top News | 2026-12-17 | Trump vetoes Epstein files bill minutes before deadline | https://www.france24.com/en/americas/20261217-trump-vetoes-epstein-files-bill-minutes-before-deadline
-  > The Epstein Files Transparency Act II was set to automatically pass into law early Thursday before US President Donald Trump vetoed the bill that was overwhelmingly approved by Congress. The bill calls for the release of more files on the late convicted sex offender Jeffrey Epstein.
-  also: https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss
-- 4.5 | news | 2 sources: DW World; BBC Asia | 2026-12-16 | India-US trade deal: What's at stake for the Indian economy? | https://www.dw.com/en/india-us-trade-deal-what-s-at-stake-for-the-indian-economy/a-80240648?maca=en-rss-en-world-4025-rdf
-  > India and the US have struck an interim trade deal after months of tariff tensions. Both countries say the agreement will benefit their economies, but some…
-  also: https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss
 - 4.0 | news | 3 sources: BBC World; The Guardian World; France 24 | 2026-12-16 | Anger after French far-right party says it will attend tribute to Holocaust survivor | https://www.theguardian.com/world/2026/dec/16/french-far-right-tribute-holocaust-survivor-ginette-kolinka
   > Family of Ginette Kolinka threaten to boycott state event in her memory if Marine Le Pen’s National Rally takes part A bitter row has erupted in France after…
   also: https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss https://www.france24.com/en/video/20261216-outrage-as-french-far-right-says-will-attend-holocaust-survivor-tribute
@@ -38,10 +35,13 @@
   > After men posing as a coach, umpire, trainer and player failed to answer a U.S. official’s questions about the rules of the game, the Pakistani authorities…
 - 4.0 | news | 1 sources: Al Jazeera | 2026-12-17 | Venezuelan shot by ICE sentenced to time served, faces deportation | https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation?traffic_source=rss
   > Immigration lawyer says delivery driver will likely be transferred imminently into US immigration custody.
+- 3.5 | news,official | 2 sources: UN News; Medical Xpress | 2026-12-16 | Bhutan certified malaria-free by WHO | https://news.un.org/feed/view/en/story/2026/12/1169011
+  > Bhutan has been certified malaria-free by the World Health Organization (WHO), which on Wednesday hailed the country's decades-long commitment to tackling the…
+  also: https://medicalxpress.com/news/2026-12-bhutan-certified-malaria-free.html
 
-## japan (101 stories)
-- 4.0 | news | 1 sources: Japan Today | 2026-12-16 | Japan's imports soar as energy costs rise, resulting in a bigger trade deficit | https://japantoday.com/category/business/japan%27s-imports-soar-as-energy-costs-rise-resulting-in-a-bigger-trade-deficit
-  > Japan said Wednesday it recorded its eighth straight month of trade deficits, logging a 1.22 trillion yen negative balance in November, as the soaring costs of energy imports…
+## japan (90 stories)
+- 6.0 | news | 1 sources: Japan Today | 2026-12-17 | BOJ set for 3rd rate hike this year to 1.5% amid inflation concerns | https://japantoday.com/category/business/boj-set-for-3rd-rate-hike-this-year-to-1.5-amid-inflation-concerns
+  > The Bank of Japan is expected to raise its benchmark interest rate from 1.25 percent to 1.5 percent at a two-day policy meeting starting Thursday in a bid…
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-16 | North Korea fires at least one ballistic missile, Seoul says | https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/north-korea-missiles-g20-south-korea/
   > South Korea's military detected the launch of multiple projectiles, including at least one close-range ballistic missile.
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-16 | Visitors from Asia prop up Japan’s tourist arrivals by 3% in November | https://www.japantimes.co.jp/news/2026/12/16/japan/foreign-visitors-november/
@@ -57,7 +57,7 @@
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-17 | EU parliament seeks further Myanmar sanctions after genocide verdict | https://www.japantimes.co.jp/news/2026/12/17/asia-pacific/crime-legal/eu-myanmar-sanctions-genocide/
   > The International Court of Justice ruled last month that Myanmar committed genocide against its Rohingya minority during a crackdown in Rakhine state.
 
-## markets (93 stories)
+## markets (92 stories)
 - 6.0 | news | 3 sources: CNBC Top News; The Verge; Japan Today | 2026-12-16 | Over $200 million of stolen Nvidia chips recovered from cargo heist | https://www.theverge.com/tech/1057430/nvidia-chip-theft-california
   > The Fontana, California police department says that after tracking down a stolen tractor-trailer full of Nvidia chips last week as the driver fled on the freeway, it's now located a second stolen truckload of chips in Palmdale, California. Altogether they're said to be worth over $200 million at retail. However, the reports didn't specify what […]
   also: https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html https://japantoday.com/category/world/200-mn-of-nvidia-chips-found-in-stolen-us-truck-trailers
@@ -82,7 +82,7 @@
 - 3.0 | news | 1 sources: WSJ Markets | 2026-12-16 | Tech, Media & Telecom Roundup: Market Talk | https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-4bb45ab0?mod=rss_markets_main
   > Find insight on Anthropic, Apple’s expanded partnership with Micron and more in the latest Market Talks covering Technology, Media and Telecom.
 
-## tech (203 stories)
+## tech (199 stories)
 - 8.5 | news | 6 sources: CNBC Top News; Ars Technica; TechCrunch; Techmeme +2 | 2026-12-16 | The FTC says Google agreed to pay $1B and let parents and schools use Search without AI Mode, marking the largest COPPA settlement to date (Jody Godoy/Reuters) | https://www.techmeme.com/261216/p51#a261216p51
   > Jody Godoy / Reuters : The FTC says Google agreed to pay $1B and let parents and schools use Search without AI Mode, marking the largest COPPA settlement to date — Alphabet's (GOOGL.O) Google has agreed to pay $1 billion and let parents and schools use its online search engine without AI mode to settle claims …
   also: https://www.cnbc.com/2026/12/16/google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement.html https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/
@@ -115,10 +115,7 @@
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-17 | RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents | https://arxiv.org/abs/2612.25287
   > Robot-use agents powered by foundation models have emerged as a promising paradigm for general-purpose robotic manipulation, bringing strong reasoning and…
 
-## science (183 stories)
-- 8.5 | journal | 1 sources: PNAS | 2026-12-11 | Phenotypic noise drives evolutionary dynamics in adapting populations | https://www.pnas.org/doi/abs/10.1073/pnas.2623381123?af=R
-  > Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceFor over six decades, diffusion approximations in evolutionary dynamics have enabled fundamental results and methods in population genetics, for example, by helping form the basis of many predictive frameworks for microbial evolution. However, ...
-  also: https://www.pnas.org/doi/abs/10.1073/iti5026123?af=R https://www.pnas.org/doi/abs/10.1073/pnas.2641327123?af=R
+## science (165 stories)
 - 4.5 | journal | 1 sources: Nature | 2026-12-16 | Why science needs a new deal with technology companies | https://www.nature.com/articles/d41586-026-04047-2
   > Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04047-2 As research partnerships between academia and social media platforms expand to include AI firms, scientists urgently need clear ground rules to protect scientific independence.
   also: https://www.nature.com/articles/d41586-026-04043-6 https://www.nature.com/articles/d41586-026-04035-6
@@ -129,7 +126,7 @@
 - 4.5 | journal | 1 sources: Nature | 2026-12-16 | An atlas of connections in the mouse brain at a single-neuron resolution | https://www.nature.com/articles/d41586-026-03690-z
   > Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03690-z A set of papers report brain-wide maps of neuronal connectivity in unprecedented detail, uncovering previously unknown pathways and functions.
 - 4.5 | journal | 1 sources: Nature | 2026-12-16 | Gene therapy improves signs of a severe genetic form of autism in animal models | https://www.nature.com/articles/d41586-026-03955-7
-  > Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03955-7 Individuals with loss of the SHANK3 gene have severe autism with intellectual…
+  > Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03955-7 Individuals with loss of the SHANK3 gene have severe autism with intellectual disability, and no effective treatment is available. In mice and marmosets with SHANK3 mutations, a single dose of gene therapy improved brain function and behaviour, supporting clinical development.
 - 4.5 | journal | 1 sources: Nature | 2026-12-16 | Spectral observations of Earth as a habitable exoplanet analogue | https://www.nature.com/articles/s41586-026-11395-6
   > Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11395-6 Earth observations by NASA’s APEX spacecraft establish an analogue for interpreting…
 - 4.5 | journal | 1 sources: Nature | 2026-12-16 | The neuronal circuit architecture of mouse brains | https://www.nature.com/articles/s41586-026-11381-y
@@ -139,20 +136,22 @@
 - 4.5 | journal | 1 sources: Science Advances | 2026-12-16 | From topography to connectome: Toward an integrated understanding of the resting brain | https://www.science.org/doi/abs/10.1126/sciadv.aed7449?af=R
   > Science Advances, Volume 12, Issue 51, December 2026.
   also: https://www.science.org/doi/abs/10.1126/sciadv.aef9367?af=R https://www.science.org/doi/abs/10.1126/sciadv.aef9614?af=R
+- 4.5 | journal | 1 sources: Science Advances | 2026-12-16 | A conserved locus coeruleus fMRI signature of brain-state transitions across sleep, anesthesia, and wakefulness | https://www.science.org/doi/abs/10.1126/sciadv.aef8321?af=R
+  > Science Advances, Volume 12, Issue 51, December 2026.
 
-## physics (160 stories)
+## physics (86 stories)
 - 4.5 | preprint | 1 sources: arXiv physics.app-ph | 2026-12-17 | A new procedure for the determination of structural characteristics of sandwich plates in medium frequencies | https://arxiv.org/abs/2612.25246
   > This paper presents a new wave-based material identification strategy for sandwich panels, able to estimate their tensile and equivalent shear moduli from single shot measurements. The proposed algorithm is based on the determination of the maximal wave speed in the bending-to-shear transition bandwidth. A definition is proposed for the transition phenomenon resulting from the conversion of…
 - 4.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-17 | Trained IQP Born machines are classically sampleable at their training precision | https://arxiv.org/abs/2612.25784
   > Classically trained, quantum deployed generative models built on instantaneous quantum polynomial (IQP) circuits now reach a thousand qubits, on the premise that quantum hardware is needed to sample from the trained circuit. For circuits with one- and two-body gates we give a closed-form classical sampler that reads only the trained parameters and needs neither data nor training. It matches every…
 - 4.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-17 | Where entanglement becomes information: spatial maps of the entanglement entropy | https://arxiv.org/abs/2612.26532
   > A global entanglement entropy does not distinguish between correlations that remain quantum within a conditional state and those that become information about where a particle is found. We show that dividing the coordinate of one particle into strips induces an effective, state-dependent measurement on its partner, in which each strip selects an ensemble of whole marginal waves without…
-- 4.5 | preprint | 1 sources: arXiv physics.app-ph | 2026-12-16 | Chiromagnonics: Enantiomer selective asymmetry in spin wave propagation in planar chiral nanostructures | https://arxiv.org/abs/2612.23982
-  > We ask the question: can spin wave propagation be tailored through artificial geometric chirality? When chirality coexists with magnetic order, it gives rise to asymmetric properties for counter propagating waves --- chiromagnonics, with an asymmetry set by the wave vector direction and geometric handedness of the local spin orientation. Using micromagnetic simulations, we investigated…
-- 4.5 | preprint | 1 sources: arXiv physics.app-ph | 2026-12-16 | Cryogenic Amplification, Sensing, and Frequency Mixing Using a Shunted Superconducting Heater Nanocryotron | https://arxiv.org/abs/2612.24161
-  > Superconducting circuits offer a promising platform for high speed, low power cryogenic signal processing and computation. This study demonstrates a Josephson junction-free superconducting device architecture based on a thermally coupled, resistively shunted nanowire that enables multifunctional cryogenic signal processing. The architecture in this work can be harnessed for amplification, mixing,…
+- 3.5 | preprint | 1 sources: arXiv physics.app-ph | 2026-12-17 | Toward Autonomous Semiconductor Device Research: AI-Driven Measurement, Modeling, and Analysis | https://arxiv.org/abs/2612.26161
+  > Rapid advances in large language models (LLMs) and AI agents offer new opportunities to accelerate semiconductor research by linking experiments directly to modeling and analysis. In this work, we present Semiconductor agent Harness for Automated Research and Physics (SHARP), an LLM-based agent harness that integrates multi-agent collaboration, expert-defined protocols, and programmable…
+- 3.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-17 | Local Cost Observable Circuits for Loss Signal Supervision in Quantum Siamese Networks | https://arxiv.org/abs/2612.25171
+  > Quantum siamese networks provide a parameter-efficient way to learn pairwise similarity, but switch-multiplexed designs trained only with final global measurements can lose useful VQC-dependent signal or rely on post-quantum classical heads. We propose a local-cost-supervised quantum siamese architecture. The method introduces switch-controlled local observable blocks for intermediate quantum…
 
-## materials (88 stories)
+## materials (49 stories)
 - 4.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-17 | phono3py-gpu: GPU-accelerated phonon thermal transport for materials screening and complex crystals | https://arxiv.org/abs/2612.25708
   > Predictive modeling of lattice thermal conductivity is important for advancing energy-conversion technologies, electronics cooling, and thermal insulation. As machine-learning interatomic potentials have drastically accelerated the evaluation of interatomic force constants, the primary computational bottleneck has shifted to solving the phonon transport equations. Here, we present…
 - 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-17 | Engineering ferromagnetism at (100) KTaO3/LaTiO3 heterointerfaces via termination control | https://arxiv.org/abs/2612.25688
@@ -162,7 +161,7 @@
 - 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-17 | Mountains and Seas: Ceramic Fused Filament Fabrication (CF$^3$) of Lunar Regolith Mare and Highlands Simulant | https://arxiv.org/abs/2612.25256
   > As humanity's goal of populating the Moon moves closer and closer, indicated by the Artemis missions, it is imperative to create tools and habitats for humans on the Moon. The Moon's surface, however, is made of hard, sharp granular material called lunar regolith. On many lunar sites, the regolith is basaltic, with a composition that closely resembles volcanic rocks or ashes found on Earth. This…
 
-## biology (71 stories)
+## biology (62 stories)
 - 5.5 | journal | 1 sources: eLife | 2026-12-16 | The structure of Egalitarian in complex with the K10 TLS reveals a modular binding surface required for function | https://elifesciences.org/articles/110988
   > Asymmetric localization of mRNAs is a prevalent mechanism for spatial control of protein function and typically involves active transport by cytoskeletal motors. The mechanisms of recognition of localizing mRNAs by motor complexes are poorly understood. Egalitarian is an adaptor protein that binds localization signals in specific RNAs in Drosophila and recruits them to the dynein-dynactin complex…
 - 4.5 | journal | 1 sources: eLife | 2026-12-16 | Development of a genetically encoded fluorescent indicator for monitoring GPR52 activation | https://elifesciences.org/articles/111113
@@ -171,12 +170,12 @@
   > Humans categorize objects at multiple levels of abstraction—animate versus inanimate, big versus small, and many other attributes. Despite its apparent challenge, the advent of deep neural networks (DNNs) has demonstrated that complex visual processing alone can support such classification without language or human-specific knowledge. This raises a natural question: to what extent can non-human…
 - 4.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-15 | Engineering Modular Photosynthetic Whole-Cell Cascades to Produce High-Value Phenolic Derivatives | https://www.biorxiv.org/content/10.64898/2026.12.14.773850v1?rss=1
   > Photosynthetic microorganisms offer opportunities for resource-efficient biomanufacturing, yet integrating chemically distinct reactions into multistep processes remains challenging owing to their divergent catalytic and operational requirements. In this work, we developed a modular photosynthetic whole-cell platform coupling oxyfunctionalization, endogenous hydrolysis and glycosylation in…
-- 4.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-15 | Phylogeny-guided framework for combinatorial natural product diversification | https://www.biorxiv.org/content/10.64898/2026.12.14.773958v1?rss=1
-  > Non-ribosomal peptide synthetases (NRPSs) are biosynthetic assembly lines that generate diverse natural products with often promising biological activities. Due to their modular nature, NRPSs can be engineered applying synthetic biology methods, but engineering success is still difficult to predict. Here, we developed a scalable platform combining DNA- and protein-level combinatorics for…
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-16 | State-dependent coupling between population calcium fluorescence and electrophysiological delta oscillations across anesthetic conditions | https://www.biorxiv.org/content/10.64898/2026.12.15.773297v1?rss=1
-  > Calcium imaging is increasingly used as a proxy for neural activity, yet the precision of this relationship relative to electrophysiological signals across…
+  > Calcium imaging is increasingly used as a proxy for neural activity, yet the precision of this relationship relative to electrophysiological signals across pharmacologically distinct brain states remains poorly characterized. Simultaneous single-photon calcium imaging and electrophysiological recordings were used to investigate this relationship in Sprague Dawley rats (3 male, 3 female;…
+- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-16 | Opponent prefrontal neuromodulatory systems enable flexible social choice | https://www.biorxiv.org/content/10.64898/2026.12.15.774307v1?rss=1
+  > Whether an unfamiliar individual represents an opportunity or a risk depends on the environmental context. Social animals must therefore adjust their…
 
-## health (107 stories)
+## health (98 stories)
 - 5.0 | news | 1 sources: STAT News | 2026-12-16 | Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it | https://www.statnews.com/2026/12/16/pennsylvania-measles-outbreak-vaccination-public-health-trust-debra-bogen/?utm_campaign=rss
   > “Getting the MMR vaccine is far safer than getting measles,” writes Debra Bogen, Pennsylvania’s secretary of health.
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-16 | Complete Lesion Coverage Versus Partial Lesion Coverage with the Esprit Bioresorbable Scaffold in Critical Limb Threatening Ischemia: A Real-World Analysis | https://www.medrxiv.org/content/10.64898/2026.12.14.26370486v1?rss=1
@@ -206,17 +205,17 @@
 - 1.0 | news | 1 sources: Electrek | 2026-12-16 | Kia’s new EV9 Eclipse adds stealthy styling and premium upgrades | https://electrek.co/2026/12/16/kias-new-ev9-eclipse-adds-stealthy-styling-premium-upgrades/
   > Kia is giving its three-row electric SUV a stealthy blacked-out new look and a few premium extras with the EV9 Eclipse. The EV9 Eclipse is now on sale in the UK, slotted between the GT-Line and range-topping GT-Line S. Could we see something similar make its way to the US? more…
 
-## space (51 stories)
-- 5.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-16 | Compositional mapping of Saturn's mid-sized icy moon Dione | https://arxiv.org/abs/2612.24125
-  > Saturn's icy moons are characterised by icy surfaces affected by endogenous activity and exogenous processes, such as cratering events, UV irradiation, accumulation of E-ring particles, and weathering from the interaction with solar wind particles, interplanetary dust, and energetic particles trapped in Saturn's magnetosphere. The agents darkening the surfaces of Saturn's icy moons are possibly…
+## space (33 stories)
 - 4.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-17 | Stellar and Planetary Oscillations including Rotation and Tides (SPORT): GPU-accelerated, non-perturbative calculations of normal modes and driven waves in rapid rotators | https://arxiv.org/abs/2612.27218
   > Rapid rotation complicates the process of computing asteroseismic oscillations and tidally driven waves in stars and gaseous planets. Centrifugal flattening and the Coriolis force add significantly to the numerical expense of such calculations, by making the eigenvalue and boundary value problems governing linear oscillations irreducibly two-dimensional. We present a domain-decomposed collocation…
-- 4.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-16 | Shine Bright Like a Sub-Neptune: Explaining GJ 1214 b's High Bond Albedo with Coupled Aerosol Microphysics and the Reflected Light Phase Integral | https://arxiv.org/abs/2612.24871
-  > The elevated Bond albedo and flat panchromatic transmission spectrum of the benchmark sub-Neptune GJ 1214 b present a challenge that aerosol models have struggled to simultaneously explain. Here, we study how microphysical clouds, hazes, and their interactions shape the reflected light of warm sub-Neptunes, using a grid of coupled cloud-haze CARMA simulations spanning a wide range of…
 - 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-17 | Forecasting the total and habitable zone exoplanet yield for the PLATO mission | https://arxiv.org/abs/2612.25319
   > The PLATO mission will monitor hundreds of thousands of stars, making quantitative yield estimates essential for optimizing observing strategies and constraining planet-formation models. We update the expected total exoplanet yield and the yield of small planets ($R_p < 2 R_\oplus$) in the conservative habitable zone (HZ), and assess its dependence on observing strategy. We selected F-, G-, K-,…
 - 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-17 | Support for sub-Neptune Cool Dayside Temperatures: The Null Detection of an Eclipse of GJ 3470b with JWST | https://arxiv.org/abs/2612.25669
   > Warm sub-Neptunes are an interesting class of exoplanets whose atmospheric chemistry can be well-studied with the James Webb Space Telescope (JWST). Recent observations with JWST of such planets have clarified some issues, but have also raised new questions. GJ 3470 b is a prominent example of a warm sub-Neptune. In this paper, we report on the analysis of its emission spectrum, obtained with…
+- 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-17 | Assessing Eclipse Occurrence and Timing Uncertainties for Ariel's Mission Candidate Sample: A Multi-Instrument Confirmation Strategy | https://arxiv.org/abs/2612.26444
+  > The Ariel Space Mission will characterise exoplanet atmospheres through transmission and emission spectroscopy for $\sim$1000 targets across four observational tiers. However, this strategy assumes eclipses occur and can be efficiently scheduled, raising two critical uncertainties: (1) geometric ambiguity questioning whether the occurrence of eclipses is guaranteed, and (2) eclipse timing…
+- 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-17 | Thirty Planet Candidates around K and M Dwarfs from an Independent Search of TESS Light Curves | https://arxiv.org/abs/2612.26493
+  > We present a catalog of 30 transiting-planet candidates around K and M dwarfs identified in an independent search of public light curves from the Transiting Exoplanet Survey Satellite (TESS). The search covered 10,334 stars with two-minute-cadence SPOC light curves and 55,080 stars with at least five sectors of TESS-SPOC full-frame-image light curves, using a box-least-squares period search, an…
 
 ## audio (16 stories)
 - 4.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-17 | AcousticCompass: Matched Representations Reveal Gain Direction in Audio Language Models | https://arxiv.org/abs/2612.26262
@@ -228,27 +227,21 @@
 - 3.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-17 | Hearing the Vehicle's Shadow: Vehicle-Related Transfer Functions for Acoustic Digital Twins | https://arxiv.org/abs/2612.26433
   > Microphones on autonomous vehicles can detect sirens and occluded road users, and road-acoustics simulators increasingly supply training and test data for these functions. Yet these acoustic digital twins model microphones as points above ground, whereas sound from the far side reaches body-mounted microphones only around the vehicle, weaker and later. We introduce the Vehicle-Related Transfer…
 
-## music (151 stories)
+## music (150 stories)
 - 7.5 | news | 2 sources: KVR Audio top stories; KVR new plugins & apps | 2026-12-16 | Quiet Music releases Serenity 3 - an ambient instrument for relaxation, meditation and sleep music | https://www.kvraudio.com/news/quiet-music-releases-serenity-3---an-ambient-instrument-for-relaxation-meditation-and-sleep-music-70620?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70620
   > Quiet Music has released Serenity 3 , an ambient instrument for relaxation, meditation and sleep music. Serenity 3 follows Serenity SE and Serenity 2, and plays in two ways: In Generate mode it plays by itself, with chords and melodies that evolve slowly for as long as the user wants, and. In Perform mode it follows the chords played on a MIDI keyboard, the piano roll or its eight chord pads.…
   also: https://www.kvraudio.com/product/serenity-3-by-quiet-music?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42382 https://www.kvraudio.com/product/serenity-3-lite-by-quiet-music?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42378
 - 7.0 | news | 3 sources: KVR Audio instruments news; KVR new plugins & apps; Rekkerd | 2026-12-16 | Fangtooth Instruments Baikonur 4 MK II | https://www.kvraudio.com/product/baikonur-4-mk-ii-by-fangtooth-instruments?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42391
   > Baikonur 4 MK II is a sample-based instrument built from a deep multisampling of the SOMA Lyra-8. Rather than model the Lyra-8, it captures its sound through multi-channel recording, then splits it across two samplers so you can layer, detune and reshape it with a modulation matrix and a full effects rack. It focuses on the abrasive side of the Lyra-8: gritty, detuned and feedback-heavy tones…
   also: https://www.kvraudio.com/news/fangtooth-instruments-updates-baikonur-4-to-mk-ii---deep-sampled-soma-lyra-8-instrument-70627?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70627 https://rekkerd.org/fangtooth-instruments-releases-baikonur-4-mk-ii-virtual-instrument/
-- 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-16 | HavFun Audio Sonic 9 | https://www.kvraudio.com/product/sonic-9-by-havfun-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42373
-  > Sonic 9 is a free kick drum and 808 synthesizer for Windows, as a VST3 instrument plug-in and a standalone application, from techno to trap. It builds a kick from five layers. A click and a sample give the attack, a sine body falls in pitch like a 909 kick, an 808-style sub reads the phase of that body (so the two never beat against each other), and a rumble rolls behind them, fed by the kick…
-  also: https://www.kvraudio.com/product/inner-by-havfun-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42375 https://www.kvraudio.com/product/comma-by-havfun-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42374
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-16 | k0n1m4k1 KoniSynth | https://www.kvraudio.com/product/konisynth-by-k0n1m4k1?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42426
   > KoniSynth combines historical electronic instruments and sound-chip emulations with an original synthesizer. I includes more than 17 engines and eight drum machines, with dedicated panels inspired by the original instruments: Stylophone, Yamaha DX7, Casio VL-1, Polivoks, Nintendo NES and Game Boy chips, Suzuki Omnichord, Sega Mega Drive (YM2612 and YM3438 FM), Roland TR-606 / TR-707 / TR-808 /…
 - 5.5 | news | 2 sources: KVR Audio effects news; KVR new plugins & apps | 2026-12-16 | Isaac Audio MS-Anna-Liza Mastering Analyzer Launch Offer: $99 | https://www.kvraudio.com/news/isaac-audio-ms-anna-liza-mastering-analyzer-launch-offer-99-70632?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70632
   > Isaac Audio has released MS-Anna-Liza , the first plug-in of its new MS mastering series, at a launch price of $99 (regular $149). MS-Anna-Liza sits on the master, with a light Send on every track, and measures every track, every family and the master itself in 64-bit: loudness, true peak, spectrum, phase, stereo, dynamics and the broadcast meters. It shows which tracks hold every frequency of…
   also: https://www.kvraudio.com/product/ms-anna-liza-by-isaac-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42400
 - 5.5 | news | 2 sources: KVR Audio effects news; Rekkerd | 2026-12-16 | Kolo Audio releases Kolorit Harmonic Color Processor and free Kolo Grit (AU & VST3) | https://www.kvraudio.com/news/kolo-audio-releases-kolorit-harmonic-color-processor-and-free-kolo-grit-au-and-vst3-70612?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70612
-  > Kolo Audio has released Kolorit , a harmonic color processor for macOS and Windows, together with Kolo Grit , a free dynamics plug-in. Kolorit Kolorit combines…
+  > Kolo Audio has released Kolorit , a harmonic color processor for macOS and Windows, together with Kolo Grit , a free dynamics plug-in. Kolorit Kolorit combines saturation, three-band dynamics and noise in one plug-in. Put it on a bass that's all low end and no presence, or on a bus that feels flat. The quiet details come up, the peaks stay where they are, and the track moves to the front.…
   also: https://rekkerd.org/kolo-audio-releases-kolorit-audio-coloring-effect-free-kolo-grit/
-- 5.5 | news | 2 sources: Rekkerd; Gearnews | 2026-12-16 | Addictive Drums 2 gets a new Core kit, 250+ presets and expanded creative tools | https://rekkerd.org/addictive-drums-2-gets-a-new-core-kit-250-presets-and-expanded-creative-tools/
-  > Stockholm-based XLN Audio has announced a major new version of its virtual drum instrument for producers, songwriters, beatmakers, and drummers. The updated…
-  also: https://www.gearnews.com/xln-audio-addictive-drums-studio/
 - 5.5 | news | 2 sources: Rekkerd; Bedroom Producers Blog | 2026-12-16 | u-he announces public beta of Tyrell Pro software synthesizer | https://rekkerd.org/u-he-announces-public-beta-of-tyrell-pro-software-synthesizer/
   > u-he has introduced a budget-friendly ‘Pro’ version of its magware plug-in ‘Tyrell N6’. Featuring a completely rewritten synth engine using u-he’s latest…
   also: https://bedroomproducersblog.com/2026/12/16/tyrell-pro-beta-release/
@@ -261,13 +254,16 @@
   > The bells of Xmas are ringing with the Lange Jan Carillon, plus a new bank for the exceptional Traveler synth. The post Carillons, Splinters, Amethysts and…
 - 4.0 | news | 1 sources: KVR Audio top stories | 2026-12-16 | Audiofile Engineering updates SoundEdit to v1.4.4 for macOS and brings it to iPhone and iPad | https://www.kvraudio.com/news/audiofile-engineering-updates-soundedit-to-v1-4-4-for-macos-and-brings-it-to-iphone-and-ipad-70610?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70610
   > Audiofile Engineering has updated SoundEdit , its audio editor, sampler and sample manager for macOS, to version 1.4.4. SoundEdit is now also available for…
+- 4.0 | news | 1 sources: KVR Audio top stories | 2026-12-16 | Acon Digital launches Mix & Mastering Suite 2 with Analogue Precision, and Acoustica 8.1 | https://www.kvraudio.com/news/acon-digital-launches-mix-and-mastering-suite-2-with-analogue-precision-and-acoustica-8-1-70628?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70628
+  > Acon Digital has released Mix & Mastering Suite 2 , the first product built on their new Analogue Precision technology. The company has also released Equalize…
+- 4.0 | news | 1 sources: KVR Audio top stories | 2026-12-16 | GS DSP updates all plugins to 2026.7 | https://www.kvraudio.com/news/gs-dsp-updates-all-plugins-to-2026-7-70626?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70626
+  > GS DSP has updated all its plugins to 2026.7. Changes : New: Step Sequencer Modulator: The eagerly awaited missing piece of our modulation system is finally…
 
-## culture (74 stories)
-- 8.5 | news | 2 sources: Mashable; France 24 | 2026-12-16 | Nvidia boss Huang admits to more affairs at closed-door hearing | https://www.france24.com/en/americas/20261216-nvidia-ceo-jensen-huang-acknowledges-more-affairs-nyt
-  > At a closed-door congressional hearing last week, Nvidia CEO Jensen Huang admitted to having sex with more foreign nationals than he had previously acknowledged, US media reported Tuesday. Huang acknowledged having a sexual relationship with a woman in Taiwan and at least one other foreign woman in addition to Alice Huang, an alleged Chinese spy.
-  also: https://mashable.com/tech/jensen-huang-affairs-rise-nvidia-stock-falls
+## culture (70 stories)
 - 3.0 | news | 1 sources: Rolling Stone | 2026-12-16 | Huang Was Having Sex With More Foreign Nationals Than We Realized | https://www.rollingstone.com/politics/politics-news/jensen-huang-affairs-revealed-howard-lutnick-testimony-1235677181/
   > The embattled CEO reportedly confessed to lawmakers that he’s had affairs with at least two other foreign nationals, including one woman in Taiwan
+- 3.0 | news | 1 sources: Mashable | 2026-12-16 | Jensen Huang reportedly admits to even more affairs as Nvidia stock keeps falling | https://mashable.com/tech/jensen-huang-affairs-rise-nvidia-stock-falls
+  > Nvidia stock continues to tumble as news spreads of more Jensen Huang affairs with foreign nationals.
 - 3.0 | news | 1 sources: Mashable | 2026-12-16 | Cash in on two free tools at Lowes when you buy a battery kit. Brands include Craftsman, DeWalt, Bosch, and more. | https://mashable.com/life/dec-16-lowes-free-tools-deal
   > Buy a battery kit at Lowe's from DeWalt, Craftsman, Kobalt, or Bosch too get two free tools.
 - 3.0 | news | 1 sources: Rolling Stone | 2026-12-16 | Before You Add Another Supplement to Your Stack, Get to Know Urolithin A | https://www.rollingstone.com/product-recommendations/lifestyle/urolithin-a-supplements-benefits-timeline-mitopure-1235676982/
@@ -278,7 +274,7 @@
   > Avengers: Doomsday has a post-credits scene and a Patrick Stewart tribute. Here’s what to know and how the scene sets up Avengers: Secret Wars.
   also: https://www.polygon.com/does-avengers-doomsday-have-a-post-credits-scene-no-spoilers/
 
-## film (56 stories)
+## film (46 stories)
 - 4.0 | news | 3 sources: Variety; The Hollywood Reporter; Rolling Stone | 2026-12-16 | Crichton Estate Sues for Millions in ‘ER’ Profits, Widening Battle With Warner Bros. | https://variety.com/2026/tv/news/crichton-estate-er-profits-lawsuit-1236977164/
   > The estate of Michael Crichton filed a lawsuit Wednesday accusing Warner Bros. of failing to pay millions of dollars in profit participation on “ER.” The suit, filed in Los Angeles Superior Court, comes as WBTV continues to fight with the estate over “The Pitt,” which the estate alleges is an unauthorized knockoff of “ER.” The […]
   also: https://www.hollywoodreporter.com/business/business-news/warner-bros-sued-michael-crichton-estate-er-profits-lawsuit-1236778706/ https://www.rollingstone.com/tv-movies/tv-movie-news/michael-crichton-estate-er-warner-bros-the-pitt-1235677676/

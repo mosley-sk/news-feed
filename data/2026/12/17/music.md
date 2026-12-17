@@ -1,4 +1,4 @@
-# music — 2026-12-17 (Tokyo) — 175 items
+# music — 2026-12-17 (Tokyo) — 177 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-16 | Baby Audio announces BA-Connect open-world music lab FREE public beta | https://bedroomproducersblog.com/2026/12/16/baby-audio-ba-connect/
@@ -169,6 +169,8 @@
 - news | Rekkerd | 2026-12-16 | Voices of Soul by EastWest Sounds on sale for $39 USD | https://rekkerd.org/voices-of-soul-by-eastwest-sounds-sale/
 - news | Rekkerd | 2026-12-16 | Reveal Sound Christmas Sale: Save 60% on Spire Synthesizer & Expansions | https://rekkerd.org/reveal-sound-christmas-sale-spire-synthesizer/
 - news | Rekkerd | 2026-12-16 | W.A. Production releases Pop soundset for Babylon 2 | https://rekkerd.org/w-a-production-releases-pop-soundset-for-babylon-2/
+- news | Rekkerd | 2026-12-17 | FREE: Luxon multi-effect module by Moonwave FX (limited time) | https://rekkerd.org/free-luxon-multi-effect-module-by-moonwave-fx/
+- news | Rekkerd | 2026-12-17 | StrayCurrent Software updates Harmonybeam to v1.4, incl. VST3/AU versions | https://rekkerd.org/straycurrent-software-updates-harmonybeam-to-v1-4-incl-vst3-au-versions/
 - news | Synth Anatomy | 2026-12-16 | Polyend Tracker is open: community update 1.1 with stereo samples, new synth engine, and more | https://synthanatomy.com/2026/12/polyend-tracker-family-now-open-source-and-community-update-with-major-new-features.html
 - news | Synth Anatomy | 2026-12-16 | Native Instruments Maschine+ 2.4 unlocks its system, lets you use custom VSTs and more | https://synthanatomy.com/2026/12/native-instruments-maschine-2-4-unlocks-its-system-lets-you-use-custom-vsts-and-more.html
 - news | Synth Anatomy | 2026-12-16 | The Usual Suspects SoniqVX: the Ensoniq VFX, VFX-SD and SD-1 synth emulator now in alpha | https://synthanatomy.com/2026/12/the-usual-suspects-soniqvx-the-ensoniq-vfx-vfx-sd-and-sd-1-synth-emulator.html

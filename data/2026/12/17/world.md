@@ -1,4 +1,4 @@
-# world — 2026-12-17 (Tokyo) — 224 items
+# world — 2026-12-17 (Tokyo) — 238 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-16 | Modi accused of ‘clear conflict of interest’ over diaspora rally funding | https://www.aljazeera.com/news/2026/12/16/modis-mega-diaspora-rallies-cause-backlash-over-conflict-of-interest?traffic_source=rss
@@ -70,9 +70,14 @@
 - news | Al Jazeera | 2026-12-17 | Asian stock markets climb amid renewed faith in AI boom | https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom?traffic_source=rss
 - news | Al Jazeera | 2026-12-17 | Pre-schooler tempts fate with 100 kilogram pet python | https://www.aljazeera.com/video/newsfeed/2026/12/17/pre-schooler-tempts-fate-with-100-kilogram-pet-python?traffic_source=rss
 - news | Al Jazeera | 2026-12-17 | Massive fire engulfs Texas petrochemical plant | https://www.aljazeera.com/video/newsfeed/2026/12/17/massive-fire-engulfs-texas-petrochemical-plant?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | Death toll rises to 33 in India coal mine explosion | https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | Gaza live: Severe storms continue to batter Gaza amid Israeli blockade | https://www.aljazeera.com/news/liveblog/2026/12/17/gaza-live-severe-storms-continue-to-batter-gaza-amid-israeli-blockade?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | FIFA confirms all six host countries automatically qualify for the 2030 World Cup | https://www.aljazeera.com/sports/2026/12/17/fifa-confirms-all-six-host-countries-automatically-qualify-for-the-2030-world-cup?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | Lebanon: Restoring sovereignty and securing justice | https://www.aljazeera.com/opinions/2026/12/17/lebanon-restoring-sovereignty-and-securing-justice?traffic_source=rss
 - news | BBC Asia | 2026-12-16 | Philippines vice-president Duterte faces a nail-biting impeachment vote. Will she survive? | https://www.bbc.co.uk/news/articles/cw24e0pzply8o?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-17 | Why is Philippines vice-president Sara Duterte facing an impeachment vote? | https://www.bbc.co.uk/news/videos/c6808zmgx77vo?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-17 | India and EU sign 'mother of all deals' as Trump reshapes global trade | https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss
+- news | BBC Asia | 2026-12-17 | New Zealand mayor to undergo conflict resolution training after threat to kill journalist | https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-16 | US immigration agent charged with murder over Alex Pretti shooting | https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-16 | Why Trump's G20 press conference remarks matter for Ukraine | https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-16 | Five dead after eating anthrax-infected hippo meat in Kenya | https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss
@@ -93,13 +98,17 @@
 - news | BBC World | 2026-12-16 | 'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico | https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-16 | BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack | https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-16 | Latvian security guard jailed for spying for Russia | https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-17 | Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress | https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-17 | Vulnerable girls groomed by Russia to poison soldiers in Ukraine | https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-17 | Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal | https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-17 | Young Africans hired to play video games for Chinese players | https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-17 | Covid disrupted Radhika's schooling at 10. Five years on, has she caught up? | https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-17 | Two catchy songs, one familiar tune and a $10m dispute | https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-17 | Former Bachelor Australia star pleads guilty to strangling wife | https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-17 | Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says | https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-17 | Trump vetoes Epstein files bill minutes before deadline | https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-17 | Watch: Moment Trump's Epstein files veto comes minutes before deadline | https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-17 | Nigeria hit by nationwide blackout after power grid collapse | https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-15 | AfD control of eastern state tests postwar consensus in Germany | https://www.dw.com/en/afd-control-of-eastern-state-tests-postwar-consensus-in-germany/a-80229498?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-16 | Cocaine consumption on the rise in Europe, US, Australia | https://www.dw.com/en/cocaine-consumption-on-the-rise-in-europe-us-australia/a-80231650?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-16 | Kenya: Anthrax-infected hippo meat kills 5, infects dozens | https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-5-infects-dozens/a-80238714?maca=en-rss-en-world-4025-rdf
@@ -108,6 +117,7 @@
 - news | DW World | 2026-12-16 | Could US President Trump push for military intervention in Cuba? | https://www.dw.com/en/could-us-president-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-16 | Ukraine wants to boost mobilization despite war fatigue | https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-17 | Security Council continues to be in deadlock over next UN chief | https://www.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-17 | Between hope and regret: South African refugees in the US | https://www.dw.com/en/between-hope-and-regret-south-african-refugees-in-the-us/a-80247126?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-16 | Le Pen awaits key court ruling ahead of French vote | https://www.france24.com/en/video/20261216-le-pen-awaits-key-court-ruling-ahead-of-french-vote
 - news | France 24 | 2026-12-16 | Wolves in France: Howl about that? France's love-hate relationship with the wolf | https://www.france24.com/en/tv-shows/entre-nous/20261216-wolves-in-france-howl-about-that-france-s-love-hate-relationship-with-the-wolf
 - news | France 24 | 2026-12-16 | What is Europe's Freya missile system for Ukraine? | https://www.france24.com/en/video/20261216-what-is-europe-s-freya-missile-system-for-ukraine
@@ -148,6 +158,7 @@
 - news | France 24 | 2026-12-17 | Trump vetoes Epstein files bill minutes before deadline | https://www.france24.com/en/americas/20261217-trump-vetoes-epstein-files-bill-minutes-before-deadline
 - news | France 24 | 2026-12-17 | Luis Enrique claims 14th PSG trophy: 'We have to perform at the highest level' | https://www.france24.com/en/tv-shows/sports/20261217-luis-enrique-claims-14th-psg-trophy-we-have-to-perform-at-the-highest-level
 - news | France 24 | 2026-12-17 | Live: Russian strikes batter Zaporizhzhia, target southeastern Ukraine | https://www.france24.com/en/europe/20261217-live-russian-strikes-batter-zaporizhzhia-target-southeastern-ukraine
+- news | France 24 | 2026-12-17 | China to send two new pandas, Ziyu and Xingyun, to French zoo | https://www.france24.com/en/france/20261217-china-to-send-two-new-pandas-ziyu-and-xingyun-to-french-zoo
 - news | NPR World | 2026-12-16 | Officer charged with murder in death of Alex Pretti. And, takeaways from G20 | https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick
 - news | NPR World | 2026-12-16 | Greetings from India's Himalayan village dotted with 'ghost houses' | https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses
 - news | NPR World | 2026-12-16 | 'Morning Edition' hosts revisit their favorite interviews of 2026 | https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026
@@ -216,8 +227,11 @@
 - news | The Guardian World | 2026-12-17 | Treasury committee demands powers to veto appointment of FCA chair | https://www.theguardian.com/business/2026/dec/17/treasury-committee-demands-powers-to-veto-appointment-of-fca-chair
 - news | The Guardian World | 2026-12-17 | ‘Mini-fracked’ gas could power Yorkshire datacentre despite fracking ban | https://www.theguardian.com/environment/2026/dec/17/west-newton-yorkshire-datacentre-bitcoin-fracking-ban
 - news | The Guardian World | 2026-12-17 | Blair was advised to tell Sinn Féin he had ‘turned a blind eye’ to IRA activity, documents suggest | https://www.theguardian.com/uk-news/2026/dec/17/tony-blair-sinn-fein-blind-eye-ira-national-archives-gerry-adams-martin-mcguinness
+- news | The Guardian World | 2026-12-17 | Burnham to cap prices on long-distance train fares under 10-year plan | https://www.theguardian.com/politics/2026/dec/17/price-cap-long-distance-train-fares-burnham-10-year-plan
 - news | The Guardian World | 2026-12-17 | Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event | https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event
 - news | The Guardian World | 2026-12-17 | Russian attack on Ukrainian museum destroys three priceless 18th-century warships | https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships
+- news | The Guardian World | 2026-12-17 | Poundland sold to little-known Blackburn property investor, saving 10,000 jobs | https://www.theguardian.com/business/2026/dec/17/poundland-sold-to-little-known-blackburn-property-investor-saving-10000-jobs
+- news | The Guardian World | 2026-12-17 | Burnham pledges his 10-year plan will ‘represent biggest change to running Britain in our lifetimes’ – UK politics live | https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates
 - official | UN News | 2026-12-16 | From AI to global conflicts, Guterres reflects on a ‘decade of extremes’ | https://news.un.org/feed/view/en/story/2026/12/1169015
 - official | UN News | 2026-12-16 | Security Council LIVE: How do we make peace last? | https://news.un.org/feed/view/en/story/2026/12/1169013
 - official | UN News | 2026-12-16 | Ukraine: War and cold forced nearly 4 million to flee | https://news.un.org/feed/view/en/story/2026/12/1169012

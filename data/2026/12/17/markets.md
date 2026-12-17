@@ -1,4 +1,4 @@
-# markets — 2026-12-17 (Tokyo) — 100 items
+# markets — 2026-12-17 (Tokyo) — 102 items
 # kind | source | published | title | link
 
 - news | CNBC Economy | 2026-12-17 | Europe’s major central banks poised to follow the Fed with year-end rate hikes | https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html
@@ -57,6 +57,7 @@
 - news | CNBC Top News | 2026-12-17 | Wall Street is growing wary of AI debt. Here’s what it will still finance | https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html
 - news | CNBC Top News | 2026-12-17 | Stock futures climb as S&P 500 fights to maintain 2026 gains: Live updates | https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html
 - news | CNBC Top News | 2026-12-17 | Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote | https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html
+- news | CNBC Top News | 2026-12-17 | ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market | https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html
 - news | MarketWatch Top Stories | 2026-12-16 | ‘We want to avoid costly mistakes’: My son will receive a $300,000 settlement. How does he protect it from the IRS? | https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-16 | Nvidia’s stock edges higher, but the company’s challenges are mounting | https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-16 | Software stocks could stage a comeback next year — and these 6 were just named top picks | https://www.marketwatch.com/story/software-stocks-could-stage-a-comeback-next-year-and-these-6-were-just-named-top-picks-6aa632b5?mod=mw_rss_topstories
@@ -101,3 +102,4 @@
 - news | WSJ Markets | 2026-12-17 | Asian Stocks Mixed as Investors Weigh Tech Deals, Fed Outlook | https://www.wsj.com/finance/stocks/asian-stocks-mostly-higher-as-investors-weigh-tech-deals-fed-outlook-c898f50c?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-17 | U.S. Treasury Yields Rise; Europe Focuses on German Funding Plans, BOE and ECB Meetings | https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-17 | Imperial Brands Rejects Latest $36 Billion Takeover Approach from Altria Consortium | https://www.wsj.com/finance/investing/imperial-brands-rejects-latest-36-billion-takeover-approach-from-altria-consortium-bbfa18e7?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-17 | Santos, JV Partners Take Final Investment Decision on $13.85 Billion Papua LNG Project | https://www.wsj.com/business/energy-oil/santos-jv-partners-take-final-investment-decision-on-13-85-billion-papua-lng-project-74a9eedb?mod=rss_markets_main

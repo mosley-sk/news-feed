@@ -1,4 +1,4 @@
-# japan — 2026-12-17 (Tokyo) — 97 items
+# japan — 2026-12-17 (Tokyo) — 101 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-12-16 | Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures) | http://www.boj.or.jp/en/statistics/sj/sj.htm
@@ -32,6 +32,10 @@
 - news | Japan Today | 2026-12-16 | Liverpool youngsters thrill as Nyoni solo goal caps win over Bournemouth in English League Cup | https://japantoday.com/category/sports/liverpool-youngsters-thrill-as-nyoni-solo-goal-caps-win-over-bournemouth-in-english-league-cup
 - news | Japan Today | 2026-12-17 | $200 mil of Nvidia chips found in stolen U.S. truck trailers | https://japantoday.com/category/world/200-mn-of-nvidia-chips-found-in-stolen-us-truck-trailers
 - news | Japan Today | 2026-12-17 | New Zealand mayor apologizes for threat to kill journalist | https://japantoday.com/category/world/%27not-my-finest-moment%27-new-zealand-mayor-sorry-for-threat-to-kill-journalist
+- news | Japan Today | 2026-12-17 | 5 men arrested over death of Japan GSDF officer | https://japantoday.com/category/crime/update1-1-former-4-current-gsdf-members-arrested-after-officer%27s-death-source
+- news | Japan Today | 2026-12-17 | BOJ set for 3rd rate hike this year to 1.5% amid inflation concerns | https://japantoday.com/category/business/boj-set-for-3rd-rate-hike-this-year-to-1.5-amid-inflation-concerns
+- news | Japan Today | 2026-12-17 | Man indicted for killing girlfriend, dumping her body in Fukui forest | https://japantoday.com/category/crime/man-indicted-for-killing-girlfriend-dumping-her-body-in-fukui-forest
+- news | Japan Today | 2026-12-17 | Trump vetoes Epstein bill requiring release of more files | https://japantoday.com/category/world/trump-vetoes-epstein-bill-requiring-release-of-more-files1
 - news | Nikkei Asia |  | Japan's JX Advanced Metals wants to escape copper price trap with chip investment | https://asia.nikkei.com/business/companies/japan-s-jx-advanced-metals-wants-to-escape-copper-price-trap-with-chip-investment
 - news | Nikkei Asia |  | Suzuki nears Ford in global sales, straining India supply chain | https://asia.nikkei.com/business/automobiles/suzuki-nears-ford-in-global-sales-straining-india-supply-chain
 - news | Nikkei Asia |  | Conventional DRAM price tops advanced memory chips on AI boom | https://asia.nikkei.com/business/tech/semiconductors/conventional-dram-price-tops-advanced-memory-chips-on-ai-boom
