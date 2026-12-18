@@ -1,0 +1,53 @@
+# world — 2026-12-19 (Tokyo) — 50 items
+# kind | source | published | title | link
+
+- news | Al Jazeera | 2026-12-18 | Boat sinks off Italy’s Lampedusa killing at least 15 migrants | https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | WHO chief urges end to conflict complicating Congo’s bid to beat Ebola | https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Argentine lawmaker tears UK flag during Falklands debate | https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Russian strike sets wooden Ukrainian church ablaze | https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | UK mosques warned to stay vigilant after bomb threats: What we know | https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Israel returns Palestinian teenagers’ bodies after months of withholding | https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Shootout in Glenville: Uncovered | https://www.aljazeera.com/video/featured-documentaries/2026/12/18/shootout-in-glenville-uncovered?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Belgian forgery investigators seize thousands of artworks | https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Jerusalem Daily: Gaza baby dies from extreme cold | https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | US farm bill passes Senate, heads to Trump for signature | https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Israeli military to remain in Gaza ‘a very long time’: Eisenkot | https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera | https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Protesters rally outside Israeli Embassy in Kathmandu | https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM | https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss
+- news | BBC World | 2026-12-18 | US man who faced nine execution dates told by judge he can walk free from court | https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-18 | Black man stopped by police nearly a dozen times wins landmark Canada court case | https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss
+- news | DW World | 2026-12-18 | China warns Japan to 'stop crossing the line' on Taiwan | https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-18 | Germany calls for 'safe sea routes' amid Ukraine, Iran wars | https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-18 | What'll happen with Epstein files after Congress overrides Trump veto? | https://www.dw.com/en/what-ll-happen-with-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf
+- news | France 24 | 2026-12-18 | At least 16 women and children drown in migrant shipwreck off Lampedusa | https://www.france24.com/en/italy/20261218-at-least-15-women-and-children-drown-in-migrant-shipwreck-off-lampedusa
+- news | France 24 | 2026-12-18 | Congress overrides Trump's veto of the Epstein bill - what happens now? | https://www.france24.com/en/americas/20261218-congress-overrides-trump-s-veto-of-the-epstein-bill-what-happens-now
+- news | France 24 | 2026-12-18 | The news stories we loved in 2026 | https://www.france24.com/en/tv-shows/scoop/20261218-the-news-stories-we-loved-in-2026
+- news | France 24 | 2026-12-18 | G7 urges 'de-escalation' after reported troop build-up on Ethiopia-Sudan border | https://www.france24.com/en/video/20261218-g7-urges-de-escalation-after-reported-troop-build-up-on-ethiopia-sudan-border
+- news | France 24 | 2026-12-18 | Epstein files: Trump says he has ‘nothing to hide’ as Congress overrides veto | https://www.france24.com/en/epstein-files-trump-says-he-has-nothing-to-hide-as-congress-overrides-veto
+- news | France 24 | 2026-12-18 | 15 women and children drown as migrant boat hits rocks off Lampedusa | https://www.france24.com/en/video/20261218-15-women-and-children-drown-as-migrant-boat-hits-rocks-off-lampedusa
+- news | France 24 | 2026-12-18 | US Congress overrides Trump's Epstein veto in humiliating rebuke | https://www.france24.com/en/video/20261218-us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke
+- news | France 24 | 2026-12-18 | Water crisis in Namibia: Dwindling dams and El Nino push toward stricter rationing | https://www.france24.com/en/video/20261218-water-crisis-in-namibia-dwindling-dams-and-el-nino-push-toward-stricter-rationing
+- news | France 24 | 2026-12-18 | Japan overhauls defence strategy citing 'strong sense of crisis' | https://www.france24.com/en/video/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis
+- news | France 24 | 2026-12-18 | Haiti: Gangs under pressure, residents still at their mercy | https://www.france24.com/en/tv-shows/the-observers/20261218-haiti-gangs-pressure-residents-mercy
+- news | France 24 | 2026-12-18 | Southeast Asians 'tricked' into fighting for Russia in Ukraine | https://www.france24.com/en/tv-shows/access-asia/20261218-southeast-asians-tricked-into-fighting-for-russia-in-ukraine
+- news | France 24 | 2026-12-18 | The human cost of India’s growing coal industry | https://www.france24.com/en/asia-pacific/20261218-the-human-cost-of-india-s-growing-coal-industry
+- news | NPR World | 2026-12-18 | After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait' | https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account
+- news | New York Times World | 2026-12-18 | Sex Is Not a ‘Marital Duty,’ New French Law Makes Clear | https://www.nytimes.com/2026/12/18/world/europe/france-sex-marital-duty-law.html
+- news | New York Times World | 2026-12-18 | The UK’s House of Lords Survived Centuries. Is This How It Ends? | https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html
+- news | New York Times World | 2026-12-18 | 2026 in Pictures | https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html
+- news | New York Times World | 2026-12-18 | German States Vote to Explore a Ban on the Far-Right AfD Party | https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html
+- news | New York Times World | 2026-12-18 | Mexican Journalist Gets Justice Against the Man Convicted of Ordering Her Torture | https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html
+- news | The Guardian World | 2026-12-18 | Ranulph Fiennes’s wife has lasting power of attorney suspended | https://www.theguardian.com/uk-news/2026/dec/18/ranulph-fiennes-wife-power-of-attorney-suspended
+- news | The Guardian World | 2026-12-18 | Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians | https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians
+- news | The Guardian World | 2026-12-18 | ‘Get on with’ delivering £5bn Leeds tram, Rachel Reeves tells ministers | https://www.theguardian.com/uk-news/2026/dec/18/leeds-tram-delivery-rachel-reeves
+- news | The Guardian World | 2026-12-18 | Miliband warns US against renewing hostilities against Iran | https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran
+- news | The Guardian World | 2026-12-18 | Canada’s top court cites racial profiling in forbidding arbitrary police stops | https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police
+- news | The Guardian World | 2026-12-18 | Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention | https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention
+- news | The Guardian World | 2026-12-18 | Guardian publishes US government records on RFK Jr’s trip to Samoa | https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip
+- news | The Guardian World | 2026-12-18 | Glasgow indoor carnival evacuated after people injured on ride | https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride
+- news | The Guardian World | 2026-12-18 | First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment | https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment
+- news | The Guardian World | 2026-12-18 | First-edition copy of Copernicus’s landmark 1543 book found 30 years after being stolen | https://www.theguardian.com/books/2026/dec/18/copernicus-first-edition-book-found
+- news | The Guardian World | 2026-12-18 | Landslide kills 20 in Peru as El Niño continues to devastate Latin America | https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america
+- official | UN News | 2026-12-18 | Afghanistan: ‘More and more children are going to die’ as clinics close | https://news.un.org/feed/view/en/story/2026/12/1169027
+- official | UN News | 2026-12-18 | Anti-migrant sentiment growing worldwide: IOM chief | https://news.un.org/feed/view/en/story/2026/12/1169025

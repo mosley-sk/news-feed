@@ -1,0 +1,50 @@
+# tech — 2026-12-19 (Tokyo) — 47 items
+# kind | source | published | title | link
+
+- news | 404 Media | 2026-12-18 | Behind the Blog: Internet Road Rage | https://www.404media.co/behind-the-blog-internet-road-rage/
+- news | Ars Technica | 2026-12-18 | Smartphones have been two-handed devices for years—wide foldables make it official | https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/
+- news | Ars Technica | 2026-12-18 | Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen | https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/
+- news | Ars Technica | 2026-12-18 | Edible "battery noodles" used to power implants | https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/
+- news | Ars Technica | 2026-12-18 | Anthropic wants to solve biology. It needs scientists’ help. | https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/
+- news | Ars Technica | 2026-12-18 | A new era of meaner, stealthier payment card skimming attacks is dawning | https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/
+- news | Ars Technica | 2026-12-18 | Reminder: Donate to win swag in our annual Charity Drive sweepstakes | https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/
+- news | Ars Technica | 2026-12-18 | Drone swarm talks like dolphins to hide military comms while hunting subs | https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/
+- news | Ars Technica | 2026-12-18 | Dozens of ICE critics may be unmasked as judge declines to block data demands | https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/
+- news | Ars Technica | 2026-12-18 | This green-glowing necklace is made from bioluminescent wood | https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/
+- blog | Google DeepMind blog | 2026-12-08 | Introducing Gemini Helium | https://deepmind.google/blog/introducing-gemini-helium/
+- news | Hacker News (200+ points) | 2026-12-18 | My first hardware project in Shenzhen | https://livingmechanisms.com/blog/piaf-in-shenzhen/
+- news | Hacker News (200+ points) | 2026-12-18 | Open-source ~30 MB Go alternative to OpenAI Skydive | https://github.com/web-casa/divemakeup
+- news | Hacker News (200+ points) | 2026-12-18 | Ask HN: Should HN have its own /meet page? | https://news.ycombinator.com/item?id=50950472
+- news | Hacker News (200+ points) | 2026-12-18 | Long Live Anna's Archive | https://murugappan.com/long-live-annas-archive/
+- news | Hacker News (200+ points) | 2026-12-18 | Contabo got pwned. How bad is it? They'd like to know too | https://chalmovsky.com/posts/contabo
+- news | Hacker News (200+ points) | 2026-12-18 | GPT‑Live‑1.2 with full-duplex video | https://openai.com/index/introducing-gpt-live-1-2/
+- news | Hacker News (200+ points) | 2026-12-18 | Anthropic's Rattle Language | https://github.com/anthropics/rattle
+- news | Hacker News (200+ points) | 2026-12-18 | Gemini Helium | https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+- news | Hacker News (200+ points) | 2026-12-18 | Anna's Archive Torrent Swarm Triage | https://project-elyx.github.io/ATor/
+- blog | OpenAI news | 2026-12-18 | Market beyond your means | https://openai.com/index/market-beyond-your-means
+- blog | OpenAI news | 2026-12-18 | How we built Intelligent UI in ChatGPT | https://openai.com/index/how-we-built-intelligent-ui
+- blog | OpenAI news | 2026-12-18 | Introducing GPT-Live-1.2 with full-duplex video | https://openai.com/index/introducing-gpt-live-1-2
+- news | TechCrunch | 2026-12-18 | OpenAI adds live video chat to ChatGPT | https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/
+- news | TechCrunch | 2026-12-18 | AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’ | https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/
+- news | TechCrunch | 2026-12-18 | TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt | https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/
+- news | Techmeme | 2026-12-18 | Filing: Deloitte says a September breach of its US payroll records affected ~390K people; exposed data includes Social Security numbers and bank account numbers (Sergiu Gatlan/BleepingComputer) | https://www.techmeme.com/261218/p16#a261218p16
+- news | Techmeme | 2026-12-18 | A US judge approves Disney's $20M deal to license Character.AI's tech and to shield ex-staff hired by Disney from lawsuits claiming its chatbots harmed kids (Steven Church/Bloomberg) | https://www.techmeme.com/261218/p17#a261218p17
+- news | Techmeme | 2026-12-18 | Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewer output tokens (MacKenzie Sigalos/CNBC) | https://www.techmeme.com/261218/p18#a261218p18
+- news | Techmeme | 2026-12-18 | OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API (OpenAI) | https://www.techmeme.com/261218/p19#a261218p19
+- news | Techmeme | 2026-12-18 | Gemini Helium costs $1.50/1M input and $7.50/1M output tokens, the same as Hydrogen; it is available in the Gemini app and API, AI Studio, Antigravity, and more (Sabrina Ortiz/The Deep View) | https://www.techmeme.com/261218/p20#a261218p20
+- news | Techmeme | 2026-12-18 | Bain's Bridge Data Centres ends its Malaysia contract with US sublandlord Zenlayer, sources say to comply with US curbs; Zenlayer replaced Megaspeed in February (Bloomberg) | https://www.techmeme.com/261218/p21#a261218p21
+- news | Techmeme | 2026-12-18 | OpenAI says GPT-Live-1.2 powers live video and screen sharing in ChatGPT Plus, Pro, Business, and Enterprise, as well as voice in Codex and calls with Dots (Ivan Mehta/TechCrunch) | https://www.techmeme.com/261218/p22#a261218p22
+- news | Techmeme | 2026-12-18 | Letter to Sen. Booker: Nvidia board says it first spoke with Trump officials a day after Huang resigned, and reinstated him as it had no obvious replacement (New York Times) | https://www.techmeme.com/261218/p23#a261218p23
+- news | Techmeme | 2026-12-18 | Artificial Analysis says Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at ~32% of Opus's Cost per Task, scoring 5 points ahead of Hydrogen (Artificial Analysis) | https://www.techmeme.com/261218/p24#a261218p24
+- news | Techmeme | 2026-12-18 | The US Commerce Department adds 47 entities in China and other countries, including Megaspeed Indonesia, to its trade blacklist over chip diversion concerns (Reuters) | https://www.techmeme.com/261218/p25#a261218p25
+- news | Techmeme | 2026-12-18 | OpenAI details its Intelligent UI, which combines Markdown, JSX, and JavaScript with a server-side compiler and has served all ChatGPT responses since October (Paul Sawers/The New Stack) | https://www.techmeme.com/261218/p26#a261218p26
+- news | Techmeme | 2026-12-18 | Robinhood now lets its ~30M US customers trade stocks and more via ChatGPT, Muse, and Grok Bot plugins; Grok Bot users can opt out of human approval of trades (Financial Times) | https://www.techmeme.com/261218/p27#a261218p27
+- news | Techmeme | 2026-12-18 | Sources: Current Research Labs, whose founders helped pioneer tech that could make chatbots cheaper to build, is in talks to raise $200M+ at a $2.5B valuation (Iain Martin/Forbes) | https://www.techmeme.com/261218/p28#a261218p28
+- news | Techmeme | 2026-12-18 | Binance says CITA Lab was the startup that targeted a staffer with a fake job interview in its $6.3B hack; FBI calls CITA a front for N. Korea's TraderTraitor (Ben Weiss/Bloomberg) | https://www.techmeme.com/261218/p29#a261218p29
+- news | The Register | 2026-12-18 | Anthropic offers scientists $100 million to find out whether its AI is talking nonsense | https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779
+- news | The Register | 2026-12-18 | If Google can turn off AI Overviews for school kids, what about the rest of us? | https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788
+- news | The Register | 2026-12-18 | Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop | https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773
+- news | The Verge | 2026-12-18 | 007 First Light is getting a sequel | https://www.theverge.com/entertainment/1059072/007-first-light-sequel
+- news | The Verge | 2026-12-18 | Amazon’s latest streaming sticks are over 50 percent off right now | https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale
+- news | The Verge | 2026-12-18 | Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday | https://www.theverge.com/games/1059335/vampire-survivors-party-poncle
+- news | Wired | 2026-12-18 | A Kill Switch for AI Chips Is a Security Nightmare | https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/
