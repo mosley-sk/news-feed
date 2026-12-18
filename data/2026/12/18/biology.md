@@ -1,4 +1,4 @@
-# biology — 2026-12-18 (Tokyo) — 49 items
+# biology — 2026-12-18 (Tokyo) — 72 items
 # kind | source | published | title | link
 
 - journal | Cell Reports | 2026-12-17 | Urinary bacterial communities are associated with reproductive endocrine variation in giant pandas | https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01431-2?rss=yes
@@ -15,6 +15,12 @@
 - preprint | bioRxiv bioengineering | 2026-12-17 | A Defined Serum-free Production Medium Enhances Lentiviral Vector Activity and VLP Delivery | https://www.biorxiv.org/content/10.64898/2026.12.15.774354v1?rss=1
 - preprint | bioRxiv bioengineering | 2026-12-17 | Terminal constraints from a bovine ultralong antibody CDR3 expand functional sequence space in an MCoTI-derived knottin library | https://www.biorxiv.org/content/10.64898/2026.12.16.774399v1?rss=1
 - preprint | bioRxiv bioengineering | 2026-12-17 | EasyGuide 4: A Multimodal CRISPR System for Saccharomyces cerevisiae via In Vivo gRNA and Donor Assembly | https://www.biorxiv.org/content/10.64898/2026.12.15.774374v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-17 | Macrophage-Packaged Phase-Change Nanoparticles Enable Low-Pressure Ultrasound Activation and Image-Guided Drug Delivery to Brain Tumors | https://www.biorxiv.org/content/10.64898/2026.12.09.772472v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-17 | Exponential Antigen Release from Microparticles Mimics Natural Infection Kinetics and Drives Potent Immune Amplification | https://www.biorxiv.org/content/10.64898/2026.12.16.774597v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-17 | A three-dimensional vascular microphysiological platform for modeling direct physical injury, endothelial repair and innate immune responses | https://www.biorxiv.org/content/10.64898/2026.12.16.773353v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-17 | Edge-AI-driven analysis of cognitive test-taking behavior with a wearable stress monitoring platform | https://www.biorxiv.org/content/10.64898/2026.12.16.774709v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-17 | Quantification of lower-limb inter-joint coordination and variability in active older fallers and non-fallers across walking speeds: a modified vector coding and statistical parametric mapping analysis | https://www.biorxiv.org/content/10.64898/2026.12.16.774622v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-17 | AI-POWERED FRAMEWORK FOR AUTOMATED PLOT QUALITY ASSESSMENT USING RGB DRONE IMAGERY: DEMONSTRATION ACROSS CASSAVA, BANANA, AND COMMON BEAN TRIALS | https://www.biorxiv.org/content/10.64898/2026.12.16.774619v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-17 | Population coding of sound at single-cell resolution in the living cochlea | https://www.biorxiv.org/content/10.64898/2026.12.09.772631v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-17 | Errors improve frequency discrimination in mice | https://www.biorxiv.org/content/10.64898/2026.12.11.773336v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-17 | Oligodendrocyte-Specific Overexpression of Rfwd2 Causes Cognitive Deficits in Mice by Interacting with CNPase | https://www.biorxiv.org/content/10.64898/2026.12.11.773373v1?rss=1
@@ -46,6 +52,23 @@
 - preprint | bioRxiv neuroscience | 2026-12-17 | Sex-Robust Lexical Markers of Aphasia: Equivalence, Reliability, and Implications for Clinical Norms and Automated Assessment | https://www.biorxiv.org/content/10.64898/2026.12.15.774355v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-17 | Ultrastructure of blood vessels in the human dorsal root ganglion | https://www.biorxiv.org/content/10.64898/2026.12.15.774357v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-17 | ASTER - a light-sheet fluorescence imaging pipeline enabling functional registration and cellular mapping of intact mouse brains with specific reference to barrel cortex | https://www.biorxiv.org/content/10.64898/2026.12.11.773261v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Normative Models for Brain Network Connectivity in Mental Disorders | https://www.biorxiv.org/content/10.64898/2026.12.17.773813v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | A geometry-inspired method to estimate within-network synchronization from functional Magnetic Resonance Imaging data. | https://www.biorxiv.org/content/10.64898/2026.12.17.774812v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Discrete Neural Coding of Visual Stimuli in the Kemeny Rank Space | https://www.biorxiv.org/content/10.64898/2026.12.16.774407v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | How the measurement chain shapes estimates of brain dynamics | https://www.biorxiv.org/content/10.64898/2026.12.16.774545v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | A cortical basis for ultrasonic call-and-response in gerbils | https://www.biorxiv.org/content/10.64898/2026.12.16.774703v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Learning to generalize a categorization rule through alignment of decision-making landscapes | https://www.biorxiv.org/content/10.64898/2026.12.16.774722v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Subvocalization as a cognitive strategy for modulating auditory verbal imagery during MVPA neurofeedback | https://www.biorxiv.org/content/10.64898/2026.12.16.772513v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Amygdala-targeted temporal interference electrical stimulation modulates pupil response during threat anticipation | https://www.biorxiv.org/content/10.64898/2026.12.11.772734v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Zb-SClear enables whole-mount three-dimensional imaging of adult zebrafish spinal cord regeneration | https://www.biorxiv.org/content/10.64898/2026.12.14.773000v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | A Population-Threshold Mechanism for Probabilistic Action Initiation | https://www.biorxiv.org/content/10.64898/2026.12.11.773288v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Topology of the human navigation network at rest tracks improvements in spatial navigation ability | https://www.biorxiv.org/content/10.64898/2026.12.15.774431v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Carbon dioxide regulates thermogenesis and metabolism through a central perfusion-dependent mechanism | https://www.biorxiv.org/content/10.64898/2026.12.17.774809v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Decomposing pupil-linked arousal across timescales reveals distinct relationships with performance | https://www.biorxiv.org/content/10.64898/2026.12.11.773228v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Microglia-selective knockdown of complement C1q mitigates glioma chemoradiation-induced cognitive impairment | https://www.biorxiv.org/content/10.64898/2026.12.16.774587v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Leveraging fluorescent sensors and fiber photometry to assess relative neurotransmitter concentrations in vivo | https://www.biorxiv.org/content/10.64898/2026.12.15.774169v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Pharmacological GSK3 inhibition reverses BBB permeability and neurological post-acute sequalae of COVID-19 in mice | https://www.biorxiv.org/content/10.64898/2026.12.11.773329v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-17 | Electrotonic structure and synapse arrangement across Drosophila visual neurons | https://www.biorxiv.org/content/10.64898/2026.12.16.774666v1?rss=1
 - journal | eLife | 2026-12-17 | Cross-species BAC transgenesis reveals long-range regulation drives variation in brain oxytocin receptor expression and social behaviors | https://elifesciences.org/articles/109080
 - journal | eLife | 2026-12-17 | Correction: High-fat diet enhances starvation-induced hyperactivity via sensitizing hunger-sensing neurons in Drosophila | https://elifesciences.org/articles/114001
 - journal | eLife | 2026-12-17 | A developmentally regulated long-range enhancer-promoter contact mediates human neural development | https://elifesciences.org/articles/110525

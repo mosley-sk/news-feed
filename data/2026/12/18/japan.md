@@ -1,6 +1,9 @@
-# japan — 2026-12-18 (Tokyo) — 61 items
+# japan — 2026-12-18 (Tokyo) — 103 items
 # kind | source | published | title | link
 
+- official | Bank of Japan | 2026-12-18 | (Reference) Change in the Guideline for Money Market Operations (December 2026 MPM) | http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf
+- official | Bank of Japan | 2026-12-18 | Amendment to "Principal Terms and Conditions of Complementary Deposit Facility" | http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261218a.pdf
+- official | Bank of Japan | 2026-12-18 | Change in the Guideline for Money Market Operations | http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf
 - news | Japan Today | 2026-12-17 | Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing | https://japantoday.com/category/world/commerce-secretary-lutnick-is-testifying-to-a-hostile-senate-seeking-answers-on-nvidia
 - news | Japan Today | 2026-12-17 | Defying Trump, Republican Congress quickly overrides his Epstein veto | https://japantoday.com/category/world/defying-trump-republican-congress-quickly-overrides-his-epstein-veto
 - news | Japan Today | 2026-12-17 | UK's Burnham unveils 10-year plan to reshape Britain, bring back 'hope' | https://japantoday.com/category/world/uk%27s-burnham-unveils-10-year-plan-to-reshape-britain-bring-back-%27hope%27
@@ -29,6 +32,10 @@
 - news | Japan Today | 2026-12-17 | Japan police panel proposes GPS tracking of high-risk stalkers | https://japantoday.com/category/crime/japan-police-panel-proposes-gps-tracking-of-high-risk-stalkers
 - news | Japan Today | 2026-12-17 | Fleetwood Town's unlikely cup run brought to an by Premier League team Everton | https://japantoday.com/category/sports/fleetwood-town%27s-unlikely-cup-run-brought-to-an-by-premier-league-team-everton
 - news | Japan Today | 2026-12-17 | 5th anniversary of deadly arson attack at Osaka clinic observed | https://japantoday.com/category/crime/5th-anniversary-of-deadly-arson-attack-at-osaka-clinic-observed
+- news | Japan Today | 2026-12-18 | FIFA announces Netflix wins U.S. broadcast rights to the 2030 and 2034 men's World Cups | https://japantoday.com/category/sports/fifa-announces-netflix-wins-us-broadcast-rights-to-the-2030-and-2034-men%27s-world-cups
+- news | Japan Today | 2026-12-18 | New York passes 'landmark' bill on rules for Amazon deliveries | https://japantoday.com/category/business/new-york-passes-%27landmark%27-bill-on-rules-for-amazon-deliveries
+- news | Japan Today | 2026-12-18 | Australia's Bondi inquiry says attack may not have been preventable | https://japantoday.com/category/world/australia%27s-bondi-inquiry-says-attack-may-not-have-been-preventable
+- news | Japan Today | 2026-12-18 | U.S. says China inaccurately quoted Trump on Taiwan | https://japantoday.com/category/world/us-says-china-inaccurately-quoted-trump-on-taiwan
 - news | Nikkei Asia |  | Foxconn says Nvidia AI chips stolen in Taiwan | https://asia.nikkei.com/business/technology/artificial-intelligence/foxconn-says-nvidia-ai-chips-stolen-in-taiwan
 - news | Nikkei Asia |  | Philippine Senate convicts Sara Duterte, removes her from office | https://asia.nikkei.com/politics/philippine-senate-convicts-sara-duterte-removes-her-from-office
 - news | Nikkei Asia |  | China's annual growth to slow to 2.4% in 2040: report | https://asia.nikkei.com/economy/china-s-annual-growth-to-slow-to-2.4-in-2040-report
@@ -44,6 +51,18 @@
 - news | Nikkei Asia |  | China widens fight against auto price wars as margins erode | https://asia.nikkei.com/spotlight/policy-asia/china-widens-fight-against-auto-price-wars-as-margins-erode
 - news | Nikkei Asia |  | Japan may allow sprinklers in AI data centers to put out fires | https://asia.nikkei.com/business/technology/artificial-intelligence/japan-may-allow-sprinklers-in-ai-data-centers-to-put-out-fires
 - news | Nikkei Asia |  | Thailand's CP faces additional conditions for virtual bank license | https://asia.nikkei.com/business/finance/thailand-s-cp-faces-additional-conditions-for-virtual-bank-license
+- news | Nikkei Asia |  | Editor's Choice: Singapore's tech hub status tested by U.S.-China rivalry | https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-singapore-s-tech-hub-status-tested-by-u.s.-china-rivalry
+- news | Nikkei Asia |  | Kioxia to buy Toshiba's Philippine SSD assembly plant amid AI boom | https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom
+- news | Nikkei Asia |  | Pakistan signals J-35 buy from China to gain stealth capability | https://asia.nikkei.com/business/aerospace-defense-industries/pakistan-signals-j-35-buy-from-china-to-gain-stealth-capability
+- news | Nikkei Asia |  | US set to wall off market from Chinese cars as analysts warn of pitfalls | https://asia.nikkei.com/business/automobiles/us-set-to-wall-off-market-from-chinese-cars-as-analysts-warn-of-pitfalls
+- news | Nikkei Asia |  | BOJ raises rates to 1.5%; most hikes in a single year since 1989 | https://asia.nikkei.com/economy/bank-of-japan/boj-raises-rates-to-1.5-most-hikes-in-a-single-year-since-1989
+- news | Nikkei Asia |  | 'Time running out' as China bends Taiwan Strait status quo: think tank | https://asia.nikkei.com/politics/international-relations/taiwan-tensions/time-running-out-as-china-bends-taiwan-strait-status-quo-think-tank
+- news | Nikkei Asia |  | Asian shares gain after Nvidia powers rise in US tech stocks | https://asia.nikkei.com/business/markets/asian-shares-gain-after-nvidia-powers-rise-in-us-tech-stocks
+- news | Nikkei Asia |  | South Korea approves $7.6bn for Texas power plant ahead of Lee-Trump talks | https://asia.nikkei.com/politics/international-relations/south-korea-approves-7.6bn-for-texas-power-plant-ahead-of-lee-trump-talks
+- news | Nikkei Asia |  | Through the Lens: The Year in Asia, January to June | https://asia.nikkei.com/photos/through-the-lens-the-year-in-asia-january-to-june2
+- news | Nikkei Asia |  | Vietnam fast-tracks airport near Hanoi for APEC leaders | https://asia.nikkei.com/business/transportation/vietnam-fast-tracks-airport-near-hanoi-for-apec-leaders
+- news | Nikkei Asia |  | Myanmar military's fight for border trade puts Thailand in a bind | https://asia.nikkei.com/politics/international-relations/myanmar-military-s-fight-for-border-trade-puts-thailand-in-a-bind
+- news | Nikkei Asia |  | Seoul's Czech nuclear power plans advance but US royalties limit EU scope | https://asia.nikkei.com/business/energy/seoul-s-czech-nuclear-power-plans-advance-but-us-royalties-limit-eu-scope
 - news | The Japan Times | 2026-12-17 | Five arrested in connection to death of GSDF officer as Koizumi faces criticism | https://www.japantimes.co.jp/news/2026/12/17/japan/crime-legal/police-arrest-gsdf-death/
 - news | The Japan Times | 2026-12-17 | Six lawmakers in Ichiro Ozawa’s group quit parties, including five from CDP | https://www.japantimes.co.jp/news/2026/12/17/japan/politics/ozawa-group-split-cdp/
 - news | The Japan Times | 2026-12-17 | Peacemakers turned preppers, Nordics unite air power to deter Russia | https://www.japantimes.co.jp/news/2026/12/17/world/politics/peacemakers-turned-preppers-nordics-russia/
@@ -62,3 +81,26 @@
 - news | The Japan Times | 2026-12-17 | Three crew members confirmed dead in plane crash off Ehime | https://www.japantimes.co.jp/news/2026/12/17/japan/honda-aviation-crash/
 - news | The Japan Times | 2026-12-17 | Disney’s new ‘Avengers’ film battles critical reviews | https://www.japantimes.co.jp/culture/2026/12/18/entertainment-news/avengers-doomsday-reviews-audiences/
 - news | The Japan Times | 2026-12-18 | Burnham sets out plan to replace House of Lords in U.K. with an elected Senate | https://www.japantimes.co.jp/news/2026/12/18/world/politics/burnham-house-of-lords/
+- news | The Japan Times | 2026-12-18 | Lutnick shifts blame for chip control gaps in combative defense | https://www.japantimes.co.jp/news/2026/12/18/world/politics/lutnick-chip-control-gaps/
+- news | The Japan Times | 2026-12-18 | The all-about-Trump G20 and U.S.-China ‘detente’ | https://www.japantimes.co.jp/commentary/2026/12/18/world/g20-us-china-detente/
+- news | The Japan Times | 2026-12-18 | Defying Trump, Republican Congress quickly overrides his Epstein veto | https://www.japantimes.co.jp/news/2026/12/18/world/politics/congress-overrides-epstein-veto/
+- news | The Japan Times | 2026-12-18 | Raptors’ Kawhi Leonard has surgery on left knee | https://www.japantimes.co.jp/sports/2026/12/18/basketball/nba/kawhi-leonard-knee-surgery/
+- news | The Japan Times | 2026-12-18 | Israel’s Arab citizens targeted as right-wing protests turn violent | https://www.japantimes.co.jp/news/2026/12/18/world/politics/israel-protests-turn-violent/
+- news | The Japan Times | 2026-12-18 | Key takeaways from Philippine VP Sara Duterte’s impeachment trial | https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/duterte-impeachment-trial-takeaways/
+- news | The Japan Times | 2026-12-18 | Inflation rises to highest pace in a year on higher energy costs | https://www.japantimes.co.jp/business/2026/12/18/economy/cpi-boj-inflation-electricity-november/
+- news | The Japan Times | 2026-12-18 | Five things to know about Britain’s House of Lords | https://www.japantimes.co.jp/news/2026/12/18/world/politics/uk-house-of-lords/
+- news | The Japan Times | 2026-12-18 | SMBC Nikko set to regain top yen bond ranking after six years | https://www.japantimes.co.jp/business/2026/12/18/companies/smbc-nikko-yen-bond-ranking/
+- news | The Japan Times | 2026-12-18 | Use of controversial YouTuber for government PR inappropriate, say 48% in survey | https://www.japantimes.co.jp/news/2026/12/18/japan/society/conspiracy-youtuber-inappropriate-survey/
+- news | The Japan Times | 2026-12-18 | Japan’s listed company count set for biggest drop since 2013 | https://www.japantimes.co.jp/business/2026/12/18/companies/japan-listed-companies-decline/
+- news | The Japan Times | 2026-12-18 | High school student sues Nagasaki Prefecture over police questioning | https://www.japantimes.co.jp/news/2026/12/18/japan/crime-legal/student-lawsuit-police-nagasaki/
+- news | The Japan Times | 2026-12-18 | Iran hits at least eight oil tankers in a day, sources say | https://www.japantimes.co.jp/news/2026/12/18/world/iran-eight-tankers-one-day/
+- news | The Japan Times | 2026-12-18 | Jewish Australians still at risk after Bondi attacks, inquiry finds | https://www.japantimes.co.jp/news/2026/12/18/world/crime-legal/bondi-attacks-inquiry/
+- news | The Japan Times | 2026-12-18 | Stray dogs a growing menace in Egypt as human and canine populations rise | https://www.japantimes.co.jp/news/2026/12/18/world/society/egypt-stray-dogs/
+- news | The Japan Times | 2026-12-18 | Bank of Japan takes rates to a 31-year high | https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/
+- news | The Japan Times | 2026-12-18 | Chinese companies hunt for access to AI chips in cat-and-mouse game with U.S. | https://www.japantimes.co.jp/business/2026/12/18/companies/china-companies-us-data-centers/
+- news | The Japan Times | 2026-12-18 | ‘Kidults’ make their mark on toy market | https://www.japantimes.co.jp/business/2026/12/18/companies/kidults-japan-toy-market/
+- news | The Japan Times | 2026-12-18 | Under their wing: the human ‘mothers’ who led an ibis odyssey | https://www.japantimes.co.jp/environment/2026/12/18/wildlife/ibis-odyssey/
+- news | The Japan Times | 2026-12-18 | High school pitcher Shoki Oda says he will play for Giants in Japan | https://www.japantimes.co.jp/sports/2026/12/18/baseball/japanese-baseball/shoki-oda-yomiuri-giants-decision/
+- news | The Japan Times | 2026-12-18 | U.S. says China inaccurately quoted Trump on Taiwan | https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/us-china-trump-taiwan-lai/
+- news | The Japan Times | 2026-12-18 | Surprising Browns and Giants prepare for clash of playoff contenders | https://www.japantimes.co.jp/sports/2026/12/18/more-sports/browns-giants-playoff-contenders/
+- news | The Japan Times | 2026-12-18 | Japan’s senryu contests find poetry in life’s little indignities | https://www.japantimes.co.jp/culture/2026/12/18/books/japanese-poetry-competitions-senryu/

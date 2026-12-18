@@ -1,4 +1,4 @@
-# debate — 2026-12-18 (Tokyo) — 116 items
+# debate — 2026-12-18 (Tokyo) — 139 items
 # kind | source | published | title | link
 
 - news | City Journal | 2026-12-17 | Bias in Medical Journals | https://www.city-journal.org/article/city-journal-daily-newsletter-dec-17-2026
@@ -25,14 +25,21 @@
 - news | Mother Jones via Google News | 2026-12-17 | Lutnick Is Apparently Okay With Nvidia Policing Itself - Mother Jones | https://news.google.com/rss/articles/CBMiogFBVV95cUxQWXZXN2RURjhGalZPWFp6OGJvNkxWMm5IT1I4S1NhNmw0Yl92QlBMbG1nVmd5QnVMQk1LV1JjYkNoNVhGWUNzczlFRVZNeTdScF9HdnZsbFNtTTZaUkxKWXJEZVdZczVEaWRPbjlveEVSUmo2UlpnU0ZYU1E4bFlueXRxZFVsM2NObTIzcDhiLTVuNE1JakdsN2paVllSLVFndkE?oc=5
 - news | Mother Jones via Google News | 2026-12-17 | Congress Overrides Trump’s Veto of Epstein Files Bill - Mother Jones | https://news.google.com/rss/articles/CBMinwFBVV95cUxOeFIzRHIwdTE0TUhOcVFpb0ZkT2pvZGVHOFBmejFjN3hyY0YwS3d1Rl9JdkFRa3M4Q0hWY0F1SHc5ak03Qmd0dmwyY2pDdzBVV2haTGJxR292WXF5bEpoczlSRUwxZ2tvSld6SWh4TWpmUTdwRlpiVVpuN3Z2MWN6aDQtcWU2TFJWVjEybDNrRWRiUmFWSm9vdzdwSDNsLVE?oc=5
 - news | National Review via Google News | 2026-12-14 | Gen Z’s Fear of AI-Driven Career Obsolescence Is Nothing New - National Review | https://news.google.com/rss/articles/CBMihgFBVV95cUxQcU9LeWZvQW5LczZjM3EtSXZtRlB4LWVMcWFReWlJazdMQlVTaWtrUG5KTUFSNkpweHJtZ1pubDFfV1R1WmZvclc0ZTg0ckIwU2thWFdWNEtEQmVZbERXOU1aTUtrbmR2QkNvTzhYVnV0b202WTFiZEVwUVNXZF84dmQyN0JfQQ?oc=5
+- news | National Review via Google News | 2026-12-16 | Rand Paul Says Fauci Investigation Is Nearly Over - National Review | https://news.google.com/rss/articles/CBMilwFBVV95cUxOZFIyQzRXVUZMX3p2ZE9PdksxY2hERHo5eDNuYzhsSTlLajNXSEpTNlFFZUk0alNiV0NVM3YyMTRPdU0xZWRIVW1iNW1zeXExWjNQdUpoWl95Q0ZMNUIwb0w0SG5wOG5wTGVoaDBBWHlvR3ZLemJNWmpiTDAzTlRHd0RNWVdkdGpGU3dkejlrSFU3eUpjWGdv?oc=5
 - news | National Review via Google News | 2026-12-16 | Trump’s China Chip Export Plans Clash with Congressional Concerns - National Review | https://news.google.com/rss/articles/CBMibEFVX3lxTFBzZjBraElHMGgtTWNUZ1pHcG1qV3NlUWRkTkdxZFFTSkI2cDlYTTVJWDYzYTFyb3FUdlJRY0FQY0pnZklIVUZtUUQ3T1hpQVl4NnBiNXdlZFZrd2lySkJOT3BLYjVVUjJMUnZ1bg?oc=5
 - news | National Review via Google News | 2026-12-17 | Anthropic’s AI Regulatory Agenda Threatens Competition and Speech - National Review | https://news.google.com/rss/articles/CBMihwFBVV95cUxOYkQxemdWMHlFME1kcUNlYkg4VUd6bHEzUTVQYko5VjZYejBzdWtocER6ZzlBcXo3WEh3Z1dxWFB1VmNpTmlWNklHTzRUamdZRFZONkZ5VHpMMzdSYWFHdUx4SHB2eFJKUG9CUEFjSTByUGk0eUkxa0Q5UEtxOUtiLTloelBKSDg?oc=5
+- news | National Review via Google News | 2026-12-17 | On the Navy’s Carriers and Cuba - National Review | https://news.google.com/rss/articles/CBMieEFVX3lxTE5PcWR6THJPOXF3bjV5SkFaaXREQ0ExOTh2dmFDbHpCT3ptX3VERENBZ1pGUTR2WmlfMWpyU0ZmdXpZUHplTlp3RW9xT1N3UHJuaHZib0VzaDEtSTNndEREel8xQWhVYVpBYTYySDhhcVhFaWRiakdjTw?oc=5
 - news | National Review via Google News | 2026-12-17 | Trump’s Self-Destructive Veto of the Epstein Bill - National Review | https://news.google.com/rss/articles/CBMilAFBVV95cUxPZEJ1U2NlNXN3NXNnWFotWEs3Zl9UX1NRTDJ2d0JiLVBJTXhzZ0wxV3M0RkFTWHNaMmhEWTlIbnhVRXdfRGhDbkoxWDZDRVRqYUk5TFBINVMwaUptNnMyd0VXc3JfekNMd1lPSUp6c1h5clRQbjhMMHh2X3N2SEE3RGh4VERoX0lqOUdBclBtSEQ4WWRi?oc=5
 - news | National Review via Google News | 2026-12-17 | Britain’s BBC Extortion Racket: The TV Licence Fee - National Review | https://news.google.com/rss/articles/CBMieEFVX3lxTFBZelZneGFNbmNfb0FmaTkzWGFsbGF4TXFlMTU5RUJTTWpkMEd6dFdBMk55ZFVqenFlWC1LSlpXaElaT3gzbHFpSzJRQ05aWEJrMFhHWkRVSFFyRGI5Q0pOM1BFR0pTcEFNbkxqWThpdGdfcXlPVHFTNQ?oc=5
 - news | National Review via Google News | 2026-12-17 | Why Are Blue States Leaving Education Dollars on the Table? Secretary McMahon Blames the Teachers’ Unions - National Review | https://news.google.com/rss/articles/CBMi0AFBVV95cUxONkVHanJ6aEQyZEQ0X2lGNWd2OXh5TkpXX1U0Rm1hYTFLekhKUGZsSmVVYlF2bWZ4MVFwS3AxRFd3T3BCUDk5dGstSW9WdlUwLXBZeWFQeXA2VVJZOFlpOEF5WmtCNVBER2NYeVUxUUdNdnhzb2lOMU1vZ1Z6WVd6Q2RQV25YbDVzLWdjWWhMdV9XaDN5TXRkUGVKLXZNWHNUUkF5RGUwMW9JYlg4U3hVNTZwUXcyUTgxMjJyWC1LV1NXaXhFNWdtdUE5Ny1mU2RR?oc=5
 - news | National Review via Google News | 2026-12-17 | The Radical Left’s Exclusivity Trap - National Review | https://news.google.com/rss/articles/CBMifkFVX3lxTFBfV0Nxd2p4c2R6LUhvMmlxWUVfWktSSWp3bVNqRmZfQmI4LUZhRjBPN3NkeV9UaG9qdDdiQnIyN0hGY0tBYW10Ql9ydGc5bVQ5ejVWcTlCeHVFMUwtQXhsLU5qYXhNX0FuSU1JZ1FpY3lfMlZ2X3hKaE9JWnlHZw?oc=5
+- news | National Review via Google News | 2026-12-17 | Lutnick Shifts Blame to Other Agency Heads in the Face of Republican Grilling on Nvidia Scandal - National Review | https://news.google.com/rss/articles/CBMiywFBVV95cUxOdlZwbmF5WXAwbVZReUNKbmtuWmhlRENyQ0c1VV9xUUVfQk5WejNqNXBNeUR6QXVfaGtSSlZZWEVKWmtETTk1OHdXLW1zWjdDZllOaWlKZWxpS2ZtWFU5czJiUl9ERUpjeWRpRHJBODU5TXE1ZUtuT2N5TkNfOTBIMDgwbFMwMm9ETTFHaHN2U25wWjRyT0V0NDhQcW1oYnhiMUpvcGRta21fM25zdmRiUXQ5VDBDWEp6bWxNUEh2ejhzck15VmZKUlFqUQ?oc=5
+- news | National Review via Google News | 2026-12-17 | Wage Growth Data Challenge JD Vance’s Trade Deficit Argument - National Review | https://news.google.com/rss/articles/CBMiggFBVV95cUxOcVd6cjIzd1hmczZBUi1nLXlfRkVsWW01UXFwbERBTXFHMWlzaVlxdDhhdC1mSlpTa3lRa0lPVFhBZ2dOOE5tSm0zbk1PZmtnLThBWF90eGdqRnd6YWwyM1dTdWRyQ1JMOXlJWi16LVZUc2ljQW9KWjhET2NobmZTUUdR?oc=5
 - news | National Review via Google News | 2026-12-17 | A Phony Argument Against the Filibuster - National Review | https://news.google.com/rss/articles/CBMigwFBVV95cUxPSWFLSlZaekF3ZmtrcDYtMnktTjZhWjIxZXdRbU92cndVVUo3N0thRUZlQTcyQk50a2lXOGhNSWh0V3RkZjRqMWNPMXZoamR5VUVDc285YzRKc1VvMVZYaDNlUTB6el9tbGxXWmlxRHlfYlVPTDFyZHN6ajA0RGtSSGJRMA?oc=5
 - news | National Review via Google News | 2026-12-17 | Inequality Doesn’t Matter - National Review | https://news.google.com/rss/articles/CBMicEFVX3lxTFBncnVLT3dabkNyN1luQlhwLWczLXAwa1EzdGNRZDI1bHBsYzRrZ0ZDRHRxcGFzc1lCai1CbXdrcnUxeUFadzZCdHFfWndFbi1wcTRDNHpfNDFXOG1NUGVNa05weWwxNjBidTQ1T1doeTg?oc=5
+- news | National Review via Google News | 2026-12-17 | GIVEN Institute Offers Leadership Training for Catholic Women - National Review | https://news.google.com/rss/articles/CBMidkFVX3lxTFB4RDBQdnVueTNDSFJDOGhtdlNLeGJPNkxBTkpSektGa3pvMU5iME9tcGNNUnZ4RjczU1RsTF91NmZqQXFudDdxclBMQ21CU25jNzdCVWE1ZkJRcDlwVlRTR2w2NmJaWFFXZWI5Qmc4V3FBX3liMkE?oc=5
+- news | Quillette | 2026-12-17 | Jay Beecher on Virginia Giuffre, Jeffrey Epstein and the Media’s Rush to Believe | Quillette Cetera Episode 78 | https://quillette.com/2026/12/17/jay-beecher-on-virginia-giuffre-jeffrey-epstein-and-the-medias-rush-to-believe-quillette-cetera-episode-78/
+- news | Quillette | 2026-12-18 | Classicism by Social Media Post | https://quillette.com/2026/12/18/classicism-by-social-media-post-trump-kennedy-center/
 - news | Reason | 2026-12-17 | Open Thread | https://reason.com/volokh/2026/12/17/open-thread-421/
 - news | Reason | 2026-12-17 | Brickbat: Needs Further Study | https://reason.com/2026/12/17/brickbat-needs-further-study/
 - news | Reason | 2026-12-17 | Kalshi CEO Tarek Mansour on the Difference Between Prediction Markets and Gambling | https://reason.com/2026/12/17/qa-kalshis-tarek-mansour/
@@ -56,9 +63,12 @@
 - news | Reason | 2026-12-17 | Trump Threatens Congress Over Epstein Files: 'I Will Veto Again' | https://reason.com/podcast/2026/12/17/trump-threatens-congress-over-epstein-files-i-will-veto-again/
 - news | Reason | 2026-12-17 | Václav Havel's Turning Point | https://reason.com/2026/12/17/vaclav-havels-turning-point/
 - news | Reason | 2026-12-17 | Brennan Center Symposium on "2026's Most Significant State Constitutional Cases" | https://reason.com/volokh/2026/12/17/brennan-center-symposium-on-2026s-most-significant-state-constitutional-cases/
+- news | Reason | 2026-12-18 | We Need A Total and Complete Shutdown Of The Arkansas Supreme Court Until We Can Figure Out What Is Going On | https://reason.com/volokh/2026/12/17/we-need-a-total-and-complete-shutdown-of-the-arkansas-supreme-court-until-we-can-figure-out-what-is-going-on/
+- news | Reason | 2026-12-18 | Trump's Cruel Policy of Mass Delegalization | https://reason.com/volokh/2026/12/17/trumps-cruel-policy-of-mass-delegalization/
 - news | Spiked | 2026-12-17 | Why would the working class want to save the BBC? | https://www.spiked-online.com/2026/12/17/why-would-the-working-class-want-to-save-the-bbc/
 - news | Spiked | 2026-12-17 | The jihadist from Slough who wanted to behead the king | https://www.spiked-online.com/2026/12/17/the-jihadist-from-slough-who-wanted-to-behead-the-king/
 - news | Spiked | 2026-12-17 | Natty T? The National Trust should be stuffy and proud | https://www.spiked-online.com/2026/12/17/natty-t-the-national-trust-should-be-stuffy-and-proud/
+- news | Spiked | 2026-12-18 | How Broken Britain is killing the working class | https://www.spiked-online.com/2026/12/18/how-broken-britain-is-killing-the-working-class/
 - news | The Advocate | 2026-12-17 | What does Ohio’s ban on ‘female nipples’ mean for people who’ve had top surgery? | https://www.advocate.com/politics/states/ohio-drag-ban-nipple-provision
 - news | The Advocate | 2026-12-17 | LGBTQ+ Americans are about to have more power in Congress than ever. They have some red lines | https://www.advocate.com/politics/national/ritchie-torres-equality-caucus-interview
 - news | The Advocate | 2026-12-17 | Furious federal judge threatens contempt after Pentagon orders trans troops back to work in their ‘birth sex’ | https://www.advocate.com/politics/national/talbott-emergency-hearing-ana-reyes
@@ -72,11 +82,17 @@
 - news | The Dispatch | 2026-12-17 | The Defamation Case Involving E. Jean Carroll | https://thedispatch.com/podcast/advisoryopinions/the-defamation-case-involving-e-jean-carroll/
 - news | The Dispatch | 2026-12-17 | Putin’s Kaliningrad ‘Buildup’ | https://thedispatch.com/newsletter/morning/putins-kaliningrad-buildup/
 - news | The Dispatch | 2026-12-17 | Bootleggers, Baptists, and Chilean Salmon | https://thedispatch.com/newsletter/dispatch-markets/bootleggers-baptists-and-chilean-salmon/
+- news | The Dispatch | 2026-12-17 | The Epstein Yips | https://thedispatch.com/newsletter/boilingfrogs/trump-epstein-veto-override-republicans/
+- news | The Dispatch | 2026-12-17 | Lutnick’s Bad Day on Capitol Hill | https://thedispatch.com/podcast/dispatch-podcast/lutnicks-bad-day-on-capitol-hill/
+- news | The Dispatch | 2026-12-18 | Trump’s Lies Are Getting Dumber | https://thedispatch.com/article/trump-carroll-immunity-supreme-court/
+- news | The Dispatch | 2026-12-18 | The Abject Failure of the Federal Measles Response | https://thedispatch.com/article/rfk-jr-measles-outbreaks-failure/
+- news | The Dispatch | 2026-12-18 | What Gen Z Is Doing Right | https://thedispatch.com/article/gen-z-culture-economy-technology/
 - news | The Free Press | 2026-12-17 | Is It Over for Nvidia? Plus. . . | https://www.thefp.com/p/is-it-over-for-nvidia-plus-daylight-saving-alex-pretti-more
 - news | The Free Press | 2026-12-17 | Tough Love: I’m Scared to Try IVF Again | https://www.thefp.com/p/tough-love-im-scared-to-try-ivf-again-abigail-shrier
 - news | The Free Press | 2026-12-17 | Ross Douthat: The AI Builders Losing Faith in the Future | https://www.thefp.com/p/ross-douthat-the-ai-builders-losing-faith-tech-business
 - news | The Free Press | 2026-12-17 | Why Trump Fired His No. 2 Diplomat at the UN | https://www.thefp.com/p/why-trump-fired-his-no-2-diplomat-united-nations-trump
 - news | The Free Press | 2026-12-17 | Niall Ferguson: The Colonization of Europe | https://www.thefp.com/p/niall-ferguson-the-colonization-of-europe
+- news | The Free Press | 2026-12-18 | EXCLUSIVE: Elizabeth Holmes Says She Has New Evidence Proving Her Innocence | https://www.thefp.com/p/exclusive-elizabeth-holmes-says-she
 - news | The Nation | 2026-12-17 | Harvard’s Graduate Students Strike Again | https://www.thenation.com/article/activism/harvards-graduate-students-strike-hgsu-claire-valdez/
 - news | The Nation | 2026-12-17 | Isabella Weber’s Vision of How to Make the Economy Work for Everyone | https://www.thenation.com/article/economy/anti-fascist-economics-review-isabella-weber/
 - news | The Nation | 2026-12-17 | We Don’t Need Another Hero | https://www.thenation.com/article/politics/progressives-2028-presidential-race-grassroots-organizing/
@@ -112,8 +128,15 @@
 - news | The New Republic | 2026-12-17 | Howard Lutnick Runs Away From Reporters After Disastrous Hearing | https://newrepublic.com/post/219192/howard-lutnick-runs-away-after-hearing
 - news | The New Republic | 2026-12-17 | House Ethics Committee Files Criminal Referral on MAGA Representative | https://newrepublic.com/post/219207/criminal-referral-andy-ogles-campaign-finance
 - news | The New Republic | 2026-12-17 | Trump Rages After Congress Overrides His Epstein Veto | https://newrepublic.com/post/219208/trump-rages-congress-overrides-epstein-veto
+- news | The New Republic | 2026-12-17 | The Lutnick Hearing Disgraced Trump More Than Lutnick | https://newrepublic.com/article/219213/lutnick-hearing-disgraced-trump-nvidia
+- news | The New Republic | 2026-12-17 | Survivor Sues DOJ Under New Epstein Files Law | https://newrepublic.com/post/219217/survivor-sues-doj-new-epstein-files-law
+- news | UnHerd | 2026-12-18 | Christopher Rodriguez needed a dad | https://unherd.com/2026/12/christopher-rodriguez-needed-a-dad/?edition=us
+- news | UnHerd | 2026-12-18 | How France lost its soul | https://unherd.com/2026/12/how-france-lost-its-soul/?edition=us
+- news | UnHerd | 2026-12-18 | Burnham’s plan is 10 years too late | https://unherd.com/2026/12/andys-plan-is-10-years-too-late/?edition=us
+- news | UnHerd | 2026-12-18 | Emily Maitlis: two-tier feminist | https://unherd.com/2026/12/emily-maitlis-two-tier-feminist/?edition=us
 - news | Vox | 2026-12-17 | Abundance doesn’t inspire the masses. It’s winning, anyway. | https://www.vox.com/politics/514587/abundance-housing-energy-policy-democrats
 - news | Vox | 2026-12-17 | American fire trucks are way too big | https://www.vox.com/future-perfect/514614/american-fire-trucks-too-big-cost-delay
 - news | Vox | 2026-12-17 | Gerrymandering is everywhere. Michigan found a way out. | https://www.vox.com/videos/514728/gerrymandering-is-everywhere-michigan-found-a-way-out
 - news | Vox | 2026-12-17 | The 6 healthcare solutions on Americans’ holiday wish lists this year | https://www.vox.com/good-medicine-newsletter/514625/healthcare-policy-medicare-for-all-medicaid-aca-2027
 - news | Vox | 2026-12-17 | The most self-sabotaging veto in presidential history? | https://www.vox.com/today-explained-newsletter/514597/trump-epstein-veto-override
+- news | Vox | 2026-12-18 | Howard Lutnick’s very bad day on the Hill | https://www.vox.com/the-logoff-newsletter-trump/514839/howard-lutnick-nvidia-testimony-senate

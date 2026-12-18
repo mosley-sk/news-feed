@@ -1,4 +1,4 @@
-# space — 2026-12-18 (Tokyo) — 13 items
+# space — 2026-12-18 (Tokyo) — 35 items
 # kind | source | published | title | link
 
 - institute | ESA top news | 2026-12-17 | Hera closes in on worldlet in motion | https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion
@@ -11,6 +11,28 @@
 - news | Space.com | 2026-12-17 | This stunning sci-fi short about an alien and an astronaut will break your heart in just 11 minutes (video) | https://www.space.com/entertainment/space-movies-shows/this-stunning-sci-fi-short-about-an-alien-and-an-astronaut-will-break-your-heart-in-just-11-minutes-video
 - news | Space.com | 2026-12-17 | 'Dune: Part 3' wraps up Denis Villeneuve's trilogy, but it was nearly directed by another famous filmmaker | https://www.space.com/entertainment/space-movies-shows/dune-part-3-wraps-up-denis-villeneuves-trilogy-but-it-was-nearly-directed-by-another-famous-filmmaker
 - news | Space.com | 2026-12-17 | On this day in space! Dec. 17, 2012: NASA's twin GRAIL spacecraft crash into the moon after running out of fuel | https://www.space.com/space-exploration/on-this-day-in-space-dec-17-2012-nasas-twin-grail-spacecraft-crash-into-the-moon-after-running-out-of-fuel
+- news | Space.com | 2026-12-18 | NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi | https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi
 - news | SpaceNews | 2026-12-17 | Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission | https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/
 - news | SpaceNews | 2026-12-17 | Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem | https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/
 - news | SpaceNews | 2026-12-17 | Using space to fix the weather forecast with Rei Goffer | https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-18 | Wrong Period Detections in Gaia DR4 Astrometric Time Series: Anticipating Scanning-Law Aliases in Periodogram Searches for Astrometric Companions | https://arxiv.org/abs/2612.27324
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-18 | Planet-Planet Scattering Can Explain Gaia's Eccentric, Near-Coplanar Giant Planet Pairs | https://arxiv.org/abs/2612.27485
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-18 | First-Order Geophysical Modeling of Core Size, Mantle Lithology, and Magnetospheric Shielding for Selected Rocky Exoplanets | https://arxiv.org/abs/2612.27503
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-18 | HAT-P-11b with NIRSpec/G395H: A Warm Neptune with CO2, Aerosols, and No Evidence for Sulphur Photochemistry | https://arxiv.org/abs/2612.27513
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-18 | Local Radiation Magnetohydrodynamic Simulations of the Innermost Protoplanetary Disk with Resistivity and Ambipolar Diffusion | https://arxiv.org/abs/2612.27699
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-18 | JWST/MIRI Coronagraphy Reveals a Complex M-dwarf System: an Eccentric Warm Jupiter and Benchmark Binary Brown-Dwarf Pair Orbiting HIP 79431 | https://arxiv.org/abs/2612.27749
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-18 | Superrotation on slow rotators: a Bose-Einstein condensate of cyclozonostrophic turbulence | https://arxiv.org/abs/2612.27776
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-18 | Exploring chemical inhomogeneities in the atmosphere of KELT-20 b with high-resolution spectroscopy | https://arxiv.org/abs/2612.27952
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-18 | Coupled Formation and Evolution of Debris Disks Around an Oblate Moon: Viscous Fronts, Tilt Damping, and the Iapetus Ridge | https://arxiv.org/abs/2612.28103
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-18 | Building Artificial Neural Networks to determine family membership of dark inner Main Belt families | https://arxiv.org/abs/2612.28291
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-18 | Gaia DR4 Giant-Planet Candidates Preferentially Orbit in the Same Sense as Their Wide Stellar Companions | https://arxiv.org/abs/2612.28484
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-18 | Formation and Evolution of Water-rich, Carbonaceous Planetesimals: Insights from Thermal models Based on Sample Analysis of (162173) Ryugu | https://arxiv.org/abs/2612.28681
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-18 | Infrared atmospheric heating hampers the habitability of M star planets | https://arxiv.org/abs/2612.28683
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-18 | NEEDLES: a Sampler for Extremely Multimodal Posteriors with Application to Transit Timing Variations and Beyond | https://arxiv.org/abs/2612.28859
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-18 | The Roasting Marshmallows Program with IGRINS on Gemini South VII: A New Avenue for Probing Na in Ultra-hot Exoplanets | https://arxiv.org/abs/2612.29439
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-18 | Host Star Metallicity is a Faulty Predictor for Transiting Brown Dwarf Radius Evolution | https://arxiv.org/abs/2612.27380
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-18 | Sensitivity of single-line NIR activity indices in cool stars using HARPS and NIRPS simultaneous observations | https://arxiv.org/abs/2612.27590
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-18 | An Updated SynthPop Model for Microlensing Simulations II: Predictions and Implications for the Roman Galactic Bulge Time Domain Survey | https://arxiv.org/abs/2612.27726
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-18 | Limb Darkening of 18 TESS Solar-like Oscillators with CHARA Interferometry | https://arxiv.org/abs/2612.27803
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-18 | Stellar Spin--Orbit Misalignments are More Common in Long-Period and High-Eccentricity Binaries: Results from Kepler Red Giant Asteroseismology and Gaia DR4 | https://arxiv.org/abs/2612.28167
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-18 | Dynamos Driven by Thermohaline Convection: Application to White Dwarfs and Terrestrial Planetary Cores | https://arxiv.org/abs/2612.28984

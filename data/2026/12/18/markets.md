@@ -1,4 +1,4 @@
-# markets — 2026-12-18 (Tokyo) — 94 items
+# markets — 2026-12-18 (Tokyo) — 107 items
 # kind | source | published | title | link
 
 - news | CNBC Finance | 2026-12-17 | Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why | https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html
@@ -55,6 +55,10 @@
 - news | CNBC Top News | 2026-12-17 | Friday's big stock stories: What’s likely to move the market in the next trading session | https://www.cnbc.com/2026/12/17/fridays-big-stock-stories-whats-likely-to-move-the-market.html
 - news | CNBC Top News | 2026-12-18 | Japan core inflation surges to highest in a year as markets brace for BOJ decision | https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html
 - news | CNBC Top News | 2026-12-18 | Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates | https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html
+- news | CNBC Top News | 2026-12-18 | Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it | https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html
+- news | CNBC Top News | 2026-12-18 | How managers can coach their teams as AI changes the job | https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html
+- news | CNBC Top News | 2026-12-18 | CD sales are surging — here's why Gen Z are driving a physical music revival | https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html
+- news | CNBC Top News | 2026-12-18 | Why South Korea’s central bank is staring at a potential strike for the first time in 76 years | https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html
 - official | ECB press | 2026-12-17 | Monetary policy decisions | https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html
 - official | ECB press | 2026-12-17 | Christine Lagarde, Boris Vujčić: Monetary policy statement | https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html
 - official | Federal Reserve press releases | 2026-12-17 | Federal Reserve Board issues enforcement action with former employee of Heritage State Bank | https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm
@@ -75,6 +79,7 @@
 - news | MarketWatch Top Stories | 2026-12-17 | For the first time since the 1930s, more people left the U.S. than moved here. Here’s what it means for Social Security. | https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-17 | Move over, Wegovy. Americans will have a new weight-loss shot to choose from. | https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-17 | Chip stocks just entered a new bull market. Here’s what history says could happen next. | https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-18 | Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure | https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-17 | Stock Market Today: Nasdaq Jumps on Tech Optimism | https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-17 | The Search for Value in the Stock Market Has Become Really Weird | https://www.wsj.com/finance/stocks/the-search-for-value-in-the-stock-market-has-become-really-weird-2cae9248?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-17 | The Investment Bargain for Those Who Think the Fed Will Fail on Inflation | https://www.wsj.com/finance/investing/the-investment-bargain-for-those-who-think-the-fed-will-fail-on-inflation-cc363e22?mod=rss_markets_main
@@ -95,3 +100,11 @@
 - news | WSJ Markets | 2026-12-17 | U.S. Stocks Surge as AI Optimism Rekindles | https://www.wsj.com/finance/stocks/u-s-stocks-surge-as-ai-optimism-rekindles-4ada0905?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-17 | See How Much Nvidia Stock Is Held by Members of Congress | https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-18 | Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors | https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-18 | Rep. Ilhan Omar’s Husband Explains Overstated Wealth in Ethics Probe Interview | https://www.wsj.com/politics/policy/rep-ilhan-omars-husband-explains-overstated-wealth-in-ethics-probe-interview-519bb656?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-18 | Nikkei Rises 1.4%, Tracking Wall Street’s Rally | https://www.wsj.com/finance/stocks/nikkei-rises-1-4-tracking-wall-streets-rally-3673a73c?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-18 | Gold Wavers as Markets Weigh Central Bank Decisions | https://www.wsj.com/finance/commodities-futures/gold-wavers-as-markets-weigh-central-bank-decisions-126126a9?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-18 | Oil Declines; Market Caught Between Geopolitical Risk, Rising Supply | https://www.wsj.com/finance/commodities-futures/oil-declines-market-caught-between-geopolitical-risk-rising-supply-503db0a4?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-18 | The Bond Girl, the Missing Millions and the Secrets of a Swiss Financier | https://www.wsj.com/finance/ursuala-andress-bond-girl-hermes-eric-freymond-094fbe79?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-18 | How Cantor Fitzgerald Went From Midmarket Bond Shop to Trump 2.0 Power Broker | https://www.wsj.com/finance/how-cantor-fitzgerald-went-from-midmarket-bond-shop-to-trump-2-0-power-broker-3c0363ef?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-18 | Yen’s Gains Vs. Dollar After BOJ Decision Seem to Lack Conviction | https://www.wsj.com/finance/currencies/yen-consolidates-ahead-of-bojs-rate-decision-5fe5dadf?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-18 | Asian Stocks Higher on Renewed Tech Optimism | https://www.wsj.com/finance/stocks/asian-stocks-rise-on-renewed-tech-optimism-ac9a4e2d?mod=rss_markets_main

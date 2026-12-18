@@ -1,4 +1,4 @@
-# music — 2026-12-18 (Tokyo) — 143 items
+# music — 2026-12-18 (Tokyo) — 150 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-17 | Play Kraftwerk-style robot vocals with STIMMVERK, a FREE synth for Windows | https://bedroomproducersblog.com/2026/12/17/stimmverk-vocal-synth/
@@ -94,6 +94,9 @@
 - news | KVR new plugins & apps | 2026-12-17 | Vibseek Vibseek Studio | https://www.kvraudio.com/product/vibseek-studio-by-vibseek?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42535
 - news | KVR new plugins & apps | 2026-12-17 | r618 FifthSonic | https://www.kvraudio.com/product/fifthsonic-by-r618?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42536
 - news | KVR new plugins & apps | 2026-12-17 | Left Hand Labs Music Backing Track Plus | https://www.kvraudio.com/product/backing-track-plus-by-left-hand-labs-music?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42537
+- news | KVR new plugins & apps | 2026-12-18 | hirokutsu PDMusubi | https://www.kvraudio.com/product/pdmusubi-by-hirokutsu?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42538
+- news | KVR new plugins & apps | 2026-12-18 | Soundtrack Loops Hard Dance : Hardstyle & Techno Loops | https://www.kvraudio.com/product/hard-dance-hardstyle-and-techno-loops-by-soundtrack-loops?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42539
+- news | KVR new plugins & apps | 2026-12-18 | Tully EDM Vibe Mister Chance | https://www.kvraudio.com/product/mister-chance-by-tully-edm-vibe?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42540
 - news | Music Business Worldwide | 2026-12-17 | Sony, Universal, Warner, and T-Series seek to overturn Indian court ruling that favored OpenAI on AI training (report) | https://www.musicbusinessworldwide.com/sony-universal-warner-and-t-series-seek-to-overturn-indian-court-ruling-that-favored-openai-on-ai-training-report/
 - news | Music Business Worldwide | 2026-12-17 | Downtown founder Justin Kalifowitz launches Volume I with Warburg Pincus and ICONIQ, with $1 billion to invest | https://www.musicbusinessworldwide.com/downtown-founder-justin-kalifowitz-launches-volume-i-with-warburg-pincus-and-iconiq-with-1-billion-to-invest/
 - news | Music Business Worldwide | 2026-12-17 | Songwriter who made 400 tracks with Suno sues Suno, RIAA, A2IM, YouTube, Tidal, and more for $180 million in antitrust damages over AI labels | https://www.musicbusinessworldwide.com/songwriter-who-made-400-tracks-with-suno-sues-suno-riaa-a2im-youtube-tidal-and-more-for-180-million-in-antitrust-damages-over-ai-labels/
@@ -114,6 +117,9 @@
 - news | MusicRadar | 2026-12-17 | This $50 synth just crashed Reverb’s 2026 bestsellers list – and it’s only been out for six months | https://www.musicradar.com/music-tech/this-usd50-synth-just-crashed-reverbs-2026-bestsellers-list-and-its-only-been-out-for-six-months
 - news | MusicRadar | 2026-12-17 | UK Music gives thumbs up to BBC funding plans | https://www.musicradar.com/music-industry/the-single-most-important-public-institution-supporting-british-music-across-the-globe-uk-music-gives-thumbs-up-to-governments-bbc-funding-plans
 - news | MusicRadar | 2026-12-17 | Did Fender’s cease-and-desist campaign boost sales of John Mayer’s signature S-style? | https://www.musicradar.com/guitars/reverb-end-of-year-2026-sales-charts-did-john-mayer-silver-sky-go-top-because-of-fender-cease-and-desist-campaign
+- news | Pitchfork album reviews | 2026-12-18 | MACHIKO | https://pitchfork.com/reviews/albums/joyce-wrice-machiko/
+- news | Pitchfork album reviews | 2026-12-18 | nowhere else to be | https://pitchfork.com/reviews/albums/nowhere-else-to-be-nowhere-else-to-be/
+- news | Pitchfork album reviews | 2026-12-18 | Heavy Metal Redux | https://pitchfork.com/reviews/albums/cameron-winter-dave-harrington-heavy-metal-redux/
 - news | Rekkerd | 2026-12-17 | LANDFALL trailer design instrument by Sampletraxx (VST3, AU & AAX) | https://rekkerd.org/landfall-trailer-design-instrument-by-sampletraxx-vst3-au-aax/
 - news | Rekkerd | 2026-12-17 | Inner Pitch effect plugin by Auburn Sounds on sale for $10 USD | https://rekkerd.org/inner-pitch-effect-plugin-by-auburn-sounds-on-sale/
 - news | Rekkerd | 2026-12-17 | MTMINDS Audio releases MT-SR neural spring reverb effect plugin | https://rekkerd.org/mtminds-audio-releases-mt-sr-neural-spring-reverb-effect-plugin/
@@ -144,3 +150,4 @@
 - news | Synth Anatomy | 2026-12-17 | Native Instruments Massive XL: update 2.1 adds MPE support and more | https://synthanatomy.com/2026/12/native-instruments-massive-xl-review-flagship-wavetable-synth.html
 - news | Synth Anatomy | 2026-12-17 | GS-Music bree6: the Four Octaves Edition of the analog polysynth is available now | https://synthanatomy.com/2026/12/gs-music-bree6-the-analog-polysynth-gets-a-four-octaves-edition.html
 - news | Synth Anatomy | 2026-12-17 | Virsyn Tera Pro: update 3.4 brings a sample oscillator to the modular synth for iOS/macOS | https://synthanatomy.com/2026/12/virsyn-tera-pro-modular-polyphonic-synthesizer-for-ipad-with-auv3.html
+- news | Synth Anatomy | 2026-12-18 | Fingerlab Phynth: an FM synth for iOS/macOS with a physics and Aphex Twin twist | https://synthanatomy.com/2026/12/fingerlab-phynth-an-fm-synth-for-ios-macos-with-a-physics-and-aphex-twin-twist.html

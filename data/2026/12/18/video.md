@@ -1,4 +1,4 @@
-# video — 2026-12-18 (Tokyo) — 73 items
+# video — 2026-12-18 (Tokyo) — 102 items
 # kind | source | published | title | link
 
 - news | CineD | 2026-12-17 | OWC Atlas Dual Reader Introduced – CFexpress Type A and SD at Once via USB4 | https://www.cined.com/owc-atlas-dual-reader-introduced-cfexpress-type-a-and-sd-at-once-via-usb4/
@@ -13,11 +13,13 @@
 - news | DPReview | 2026-12-17 | Mathew’s Gear of the Year: A convenient iPhone 17 Pro Max | https://www.dpreview.com/archive/mathews-gear-of-the-year-a-convenient-iphone-17-pro-max/
 - news | DaVinci Resolve coverage via Google News | 2026-12-12 | How to Record Open Gate Video on iPhone Duo - iThinkDifferent | https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yRk01UldyVDNCb3ZjV0RBRUlHZDFpRW9LVVkzQjdpbHFndmZOeVFJTGRoMVFkcHJyNTU0TWp4aks3Q3VnMkgwLWhTRzFaaDUxQzQ2Q2JuREdqU2VxZUZuWWRUajg?oc=5
 - news | DaVinci Resolve coverage via Google News | 2026-12-14 | Mangaluru: Editor Nithin Shetty conducts film editing workshop for St Aloysius students - Daijiworld | https://news.google.com/rss/articles/CBMiakFVX3lxTE9jNmk5Z1hyMGc2QjFGeWFGNFh0U0FsekFjblphcUhHazYxTDVlUm9SMGpzVUhXdUhiWEFIUTd4aGRDR0xPd0ttT0JPbDMwRzYwRklHSFFCOURLb01TQTlHQzUzcEdnOUgxenc?oc=5
+- news | DaVinci Resolve coverage via Google News | 2026-12-15 | mediaSaaS boosts broadcast production workflows with Enterprise Edit debut - TVBEurope | https://news.google.com/rss/articles/CBMitwFBVV95cUxPRkh3bTJ1ZFByMm9Td2NPeHlRLWxlQVQxNkw1cHFXZVVodGttNDE4SVBlaXRRNDJmYzR4cDBPUXU2Z3Y2VVAtbE1pVWpfMWtkNDkxem96N0dZRXVOc3pqUlZTekxwYVN3bXBMbXBfbXoyMUJRN3h2RVZZb1dIRDY4Zlg4d1dOeHotalNuUDJsOU5YaTF1bzc1VldPQmlnRWtmLV93WWwzRzA2dGdZODlpTm1sMlJrS00?oc=5
 - news | DaVinci Resolve coverage via Google News | 2026-12-15 | The Best Laptops for Video Editing We've Tested in 2026 - PCMag | https://news.google.com/rss/articles/CBMib0FVX3lxTE5jY2dCRGQ4SE52SlJ5Ym5YdHhkWTBweWpWMUxYakxzWkJybzBDMFFKQmN6dlFMSFIwd1VtOXI1LTUxc242N0xDTFNXTDRnQ1Y5RWJqakh2VkVzN1dYZV8zVTlaYWFBR1V2ZXJ3Z2EwRQ?oc=5
 - news | DaVinci Resolve coverage via Google News | 2026-12-15 | Best Canva Alternatives for making Lyric Videos that lock lyrics to the vocal - We Write About Music | https://news.google.com/rss/articles/CBMikwFBVV95cUxNMlBLQ2pPN295RzNDV25uenB6eE5hSDdqMm01OWREeWVNWmpfdHhmZDJ3VkRONTNRUElPaF9abUJpZHpPbG5nWGQzdWU5NjFtODZsbTF1Z2NIWjVpWkZpUER2a1hKLW10UmtjOEs0UnRxOUpYcTZNeGhKTlZVbUlDdndkRzJuNVVtVnBQWEhfUUlDYW8?oc=5
 - news | DaVinci Resolve coverage via Google News | 2026-12-16 | Mac Mini M6 Review Malaysia: RM3,799, Tested in DaVinci Resolve - ProductNation | https://news.google.com/rss/articles/CBMiakFVX3lxTE5QSDI4Wk1GRkFMVlplLUlvZmhTNVlBS2hIRFFvT0xJVGhRWXp3Tnh2NEFhSk83c2ZTVmdWWDRxSkYwWk9GUW85aVFDWlYxb2hKUzhFSnhSQ2p0ZTJ2ZkxDRjAzOE9PT3RfYUE?oc=5
 - news | DaVinci Resolve coverage via Google News | 2026-12-16 | PVC’s BIG Black Friday list for 2026: all the best deals by Jose Antunes - ProVideo Coalition - ProVideo Coalition | https://news.google.com/rss/articles/CBMikwFBVV95cUxOek8tb19pbjh2NW5uYTlwV1BnYzVKRTRmRHdUR3dNRVJVcWJqb19iNXg5MmlXZDRSeDNLOXdmRnlzTEo4UnVFOTdzTHZOal9GRk9KNHViYV96OUg1cjZVRTN0bzhRSkJrSWZDV09aVlNuUjluWV8xYUc2bV9qSHM2bGxXd1JsNDZ2MG5uRWRtNzVGTWfSAZgBQVVfeXFMUFVFRy11N2lES1FuQ2JzSHFnTktrWGJnNTJSODFPWXlNM0czcGQzQVRLSXQ4SlU1SFVZSTdTY2lMLXhPWEdsWFVzak9zXzJMbm1VZ19NdF9qU0pMd0gxekdrcWswN25MRDBBeUR5QzBRUXhlcnRPTTN4cWpHVENxSmRiTzZfOVhZRXdxWkZVYUJoUUw4dkFieG8?oc=5
 - news | DaVinci Resolve coverage via Google News | 2026-12-17 | Top 10 Best Laptops For Video Editing In India In 2027 - Inventiva | https://news.google.com/rss/articles/CBMilAFBVV95cUxPTHEzSTkyT2I1T09jYjFfZ1ZFNkF6bnhPUlFrUE5fMTdkdGxCTGpfM2JkZ2Z0dy00UVRLZ1RrMVlmTU9XRkVjWWxiOG1ZZ3R5cENTSE92Qnpkd0E4NXFmclczLU5LRzJ0TGtyWFlFRWwxUFRSYXNVNW4xd1BoNjdZdHRoWFA0b3FGd280QXFWWDduMUc0?oc=5
+- news | DaVinci Resolve coverage via Google News | 2026-12-17 | The best AI music video generator for independent live-show promos in 2026 - Portal do Zacarias | https://news.google.com/rss/articles/CBMivAFBVV95cUxQVXdENTh6VVVkNU0tX0ZQSUtMdnkzbFFKM0FCdXlVNXh6M0FxenV1cVFVOHFQYWp4SlBaSDhaR0llQ0NDQUEzWXN1TC05azFNY0tqWEYzVmdNd2VDalljSEdISmRhbWtiLW96VlJsanBQXzlBRU9yMUVfNGFoaUZTQlliMWVBV3BLWUtFM1U4eFF5WElnakE2ZjVVTEpidGRrY1pfZXBKejJ5cW1UenhzRGVQVjlNbVJnSDVhaQ?oc=5
 - news | Digital Camera World | 2026-12-17 | The Canon EOS R1 should have been groundbreaking – instead, I think it's an R3 Mark II in disguise | https://www.digitalcameraworld.com/cameras/mirrorless-cameras/the-canon-eos-r1-should-have-been-groundbreaking-instead-i-think-its-an-r3-mark-ii-camera-in-disguise
 - news | Digital Camera World | 2026-12-17 | With two sensors, an f/1.0 lens and 10x hybrid zoom, this $324 night vision camera looks like a wildlife watcher's dream | https://www.digitalcameraworld.com/optics/with-two-sensors-an-f-1-0-lens-and-10x-hybrid-zoom-this-us-usd324-night-vision-camera-looks-like-a-wildlife-watchers-dream
 - news | Digital Camera World | 2026-12-17 | Hasselblad launches its fastest ever lens (and it's the second sharpest lens we've ever tested!) | https://www.digitalcameraworld.com/cameras/lenses/hasselblad-launches-its-fastest-ever-lens-and-its-the-second-sharpest-lens-weve-ever-tested
@@ -34,6 +36,15 @@
 - news | Newsshooter | 2026-12-17 | Save $2,000 USD on the SmallHD ULTRA 10 4K Portable Production Monitor | https://www.newsshooter.com/2026/12/16/save-2000-usd-on-the-smallhd-ultra-10-4k-portable-production-monitor/
 - news | Newsshooter | 2026-12-17 | Canon C400, C80, C50 & R5 C Firmware Out Now: Multi Matrix, New Slow-Motion AF, 1/8000 Shutter | https://www.newsshooter.com/2026/12/17/canon-c400-c80-c50-r5-c-firmware-out-now-multi-matrix-new-slow-motion-af-1-8000-shutter/
 - news | Newsshooter | 2026-12-17 | Blackmagic Camera for Android 3.6 | https://www.newsshooter.com/2026/12/17/blackmagic-camera-for-android-3-6/
+- news | Newsshooter | 2026-12-17 | Save $168 USD on the DJI Osmo 360 Action Camera Adventure Combo | https://www.newsshooter.com/2026/12/17/save-168-usd-on-the-dji-osmo-360-action-camera-adventure-combo/
+- news | Newsshooter | 2026-12-17 | VideoSys Broadcast CL-GO Single Camera Wireless System | https://www.newsshooter.com/2026/12/17/videosys-broadcast-cl-go-single-camera-wireless-system/
+- news | Newsshooter | 2026-12-17 | Nextorage NX-DKT08PRO 14-in-1 Docking Station with Thunderbolt 5 | https://www.newsshooter.com/2026/12/17/nextorage-nx-dkt08pro-14-in-1-docking-station-with-thunderbolt-5/
+- news | Newsshooter | 2026-12-17 | Sony FX5 in stock at B&H | https://www.newsshooter.com/2026/12/17/sony-fx5-in-stock-at-bh/
+- news | Newsshooter | 2026-12-18 | FOMITO BB-03 Back Panel | https://www.newsshooter.com/2026/12/17/fomito-bb-03-back-panel/
+- news | Newsshooter | 2026-12-18 | B&H Podcast– Steve Giralt Creative Technologist, talks about the use of AI in commercial production | https://www.newsshooter.com/2026/12/17/bh-podcast-steve-giralt-creative-technologist-talks-about-the-use-of-ai-in-commercial-production/
+- news | Newsshooter | 2026-12-18 | Hasselblad XCD 65mm f/1.7 E | https://www.newsshooter.com/2026/12/17/hasselblad-xcd-65mm-f-1-7-e/
+- news | Newsshooter | 2026-12-18 | Save $400 USD on the Sachtler aktiv8T flowtech75 GS Tripod System | https://www.newsshooter.com/2026/12/17/save-400-usd-on-the-sachtler-aktiv8t-flowtech75-gs-tripod-system/
+- news | Newsshooter | 2026-12-18 | Seagate 12TB Expansion Desktop USB 3.0 External Hard Drive on sale for $319.99 USD | https://www.newsshooter.com/2026/12/17/seagate-12tb-expansion-desktop-usb-3-0-external-hard-drive-on-sale-for-319-99-usd/
 - news | No Film School | 2026-12-17 | The Filmmaking Choices That Have Kept 'Lawrence of Arabia' Timeless for 64 Years | https://nofilmschool.com/lawrence-of-arabia-filmmaking-choices
 - news | No Film School | 2026-12-17 | Hasselblad XCD 65mm f/1.7 E Lens | https://nofilmschool.com/hasselblad-xcd-65mm-f-1-7-e-lens
 - news | No Film School | 2026-12-17 | The Ultimate Glossary of Body Language & Micro-Expressions for Screenwriters | https://nofilmschool.com/body-language-micro-expressions
@@ -44,6 +55,14 @@
 - news | No Film School | 2026-12-17 | Check Out Vimeo’s 2026 Best of the Year Staff Picks Selections | https://nofilmschool.com/vimeo-best-of-the-year-staff-picks-2026
 - news | No Film School | 2026-12-17 | All the Character Archetypes in 'The Lord of the Rings: The Return of the King' | https://nofilmschool.com/rotk-character-archetypes
 - news | No Film School | 2026-12-17 | Build a Look Library You Can Reuse in Premiere | https://nofilmschool.com/build-a-look-library-you-can-reuse-in-premiere
+- news | PRONEWS | 2026-12-17 | アドビ、Adobe Creative Cloud全体で生成AIの選択肢、コントロール性、透明性を拡充 | https://jp.pronews.com/news/202612180812810027.html
+- news | PRONEWS | 2026-12-17 | Lomography、PLマウント対応シネレンズ「Petzval 35」受注開始 | https://jp.pronews.com/news/202612180833810032.html
+- news | PRONEWS | 2026-12-18 | トーク動画の無音カットと自動字幕をまとめて処理、DaVinci Resolve・Premiere Pro向けWindowsソフト「SilenceCut Caption」[APP SPOT] | https://jp.pronews.com/news/202612181036810124.html
+- news | PRONEWS | 2026-12-18 | 映像制作の5大トレンドから読み解く Vol.00 [PRONEWS AWARD 2026] | https://jp.pronews.com/special/202612181107808504.html
+- news | PRONEWS | 2026-12-18 | LAOWA、中判対応の24mm F2ティルト・シフトレンズ受注開始 | https://jp.pronews.com/news/202612181123806373.html
+- news | PRONEWS | 2026-12-18 | LAOWA、ティルト・シフトマクロ2本にハッセルブラッドX用を追加 | https://jp.pronews.com/news/202612181142806423.html
+- news | PRONEWS | 2026-12-18 | ハッセルブラッド、大口径標準単焦点レンズのフラッグシップ「XCD 1,7/65E」発表。開放F1.7と最速のオートフォーカスを実現 | https://jp.pronews.com/news/202612181215810195.html
+- news | PRONEWS | 2026-12-18 | BenQ、Macユーザー向けデスクトップアクセサリー専用ブランド「INFTYLAB」発表。モニターアーム、エルゴノミクスマウスなど発売 | https://jp.pronews.com/news/202612181249810242.html
 - news | PetaPixel | 2026-12-17 | Apple Vision Pro Labeled a ‘Dead Product’ as Inventory Runs Lows | https://petapixel.com/2026/12/16/apple-vision-pro-labeled-a-dead-product-as-inventory-runs-lows/
 - news | PetaPixel | 2026-12-17 | Meta Adds Two New Image Generation Models to Its Many Apps | https://petapixel.com/2026/12/17/meta-adds-two-new-image-generation-models-to-its-many-apps/
 - news | PetaPixel | 2026-12-17 | Nan Goldin’s Photography is Being Plastered on Billboards Across the UK | https://petapixel.com/2026/12/17/nan-goldins-photography-is-being-plastered-on-billboards-across-the-uk/
@@ -74,3 +93,13 @@
 - news | デジカメ Watch | 2026-12-17 | カメラバカにつける薬 in デジカメ Watch：幕速「速」の重要性を垣間見る | https://dc.watch.impress.co.jp/docs/comic/clinic/2165846.html
 - news | デジカメ Watch | 2026-12-17 | 岡嶋和幸の「あとで買う」 2,058点目：上位機並みの実力を持つフルサイズエントリー - デジカメ Watch | https://dc.watch.impress.co.jp/docs/column/okajima/2165843.html
 - news | デジカメ Watch | 2026-12-17 | RFレンズで残したいきらきら子どもポートレート[Sponsored] | https://dc.watch.impress.co.jp/docs/topic/special/2165104.html
+- news | デジカメ Watch | 2026-12-18 | Apple Studio Display XDRにも対応するモニターアーム BenQがMac向け新ブランド「INFTYLAB」を始動 | https://dc.watch.impress.co.jp/docs/news/2165940.html
+- news | デジカメ Watch | 2026-12-18 | 2027年の写真トレンドがわかる、SNSで人気の写真家17名による「写真表現カタログ」 付録は「美しい日本の鉄道絶景カレンダー」 | https://dc.watch.impress.co.jp/docs/news/dcm/2165942.html
+- news | デジカメ Watch | 2026-12-18 | LAOWAの等倍ティルト・シフトレンズ「55mm／100mm F2.8」にHasselblad Xマウントが追加 | https://dc.watch.impress.co.jp/docs/news/2165944.html
+- news | デジカメ Watch | 2026-12-18 | ノートPCのバッテリー寿命を延ばすAnkerの100W充電器 専用アプリで充電上限を制御 劣化を抑える保護充電モードも | https://dc.watch.impress.co.jp/docs/news/2165966.html
+- news | デジカメ Watch | 2026-12-18 | LAOWA、開放F2の大口径ティルト・シフトレンズ 35mmフルサイズ・中判に対応 三脚座も装備 | https://dc.watch.impress.co.jp/docs/news/2165988.html
+- news | デジカメ Watch | 2026-12-18 | Hasselblad XCD「Eシリーズ」に標準画角の新レンズ 50mm相当の「XCD 1,7/65E」 VCMでAFが高速に | https://dc.watch.impress.co.jp/docs/news/2166014.html
+- news | デジカメ Watch | 2026-12-18 | キャンペーン：片道3,790円からのジェットスター国内線セール 一部路線は年始も対象 | https://dc.watch.impress.co.jp/docs/news/campaign/2166026.html
+- news | デジカメ Watch | 2026-12-18 | 開聞岳を望みながら線路を歩く…JR最南端の駅を目指すツアー 指宿枕崎線でレールウォーク 線路を走るアルミカート乗車も | https://dc.watch.impress.co.jp/docs/news/event/2166031.html
+- news | デジカメ Watch | 2026-12-18 | ネット接続なしでAIが字幕・ナレーションを作成 買い切り型の編集ソフト「MAGIX Photostory Deluxe 2027」 | https://dc.watch.impress.co.jp/docs/news/2166055.html
+- news | デジカメ Watch | 2026-12-18 | “動画の土台”を自動作成…3,980円の買い切り型編集ソフト ソースネクスト「いきなり動画監督」 | https://dc.watch.impress.co.jp/docs/news/2166077.html

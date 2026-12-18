@@ -1,8 +1,9 @@
-# energy — 2026-12-18 (Tokyo) — 17 items
+# energy — 2026-12-18 (Tokyo) — 19 items
 # kind | source | published | title | link
 
 - news | Canary Media | 2026-12-17 | Could wind and solar reinvigorate this rural Indiana county? | https://www.canarymedia.com/articles/clean-energy/wind-solar-revitalize-rural-county
 - news | Canary Media | 2026-12-17 | The long, slow boil of California’s rooftop solar market | https://www.canarymedia.com/articles/solar/long-slow-boil-california-solar
+- news | Canary Media | 2026-12-17 | Nation’s first carbon-capture gas plant sparks backlash in Illinois | https://www.canarymedia.com/articles/carbon-capture/nations-first-carbon-capture-plant-backlash
 - news | Electrek | 2026-12-17 | Candela raises another €25 million to scale its flying electric ferries around the world | https://electrek.co/2026/12/17/candela-raises-another-e25-million-to-scale-its-flying-electric-ferries-around-the-world/
 - news | Electrek | 2026-12-17 | Mitsubishi heat pump owners can now get paid to help the grid | https://electrek.co/2026/12/17/mitsubishi-heat-pump-owners-can-now-get-paid-to-help-the-grid/
 - news | Electrek | 2026-12-17 | BYD takes Nürburgring production EV record back from Porsche in 6:50 | https://electrek.co/2026/12/17/byd-denza-z-nurburgring-production-ev-record-porsche/
@@ -18,3 +19,4 @@
 - news | Electrek | 2026-12-17 | Wawa now offers EV charging at 1 in 4 stores | https://electrek.co/2026/12/17/wawa-now-offers-ev-charging-at-1-in-4-stores/
 - news | Electrek | 2026-12-17 | BMW’s new iX4 promises 400+ miles of range, and it’s almost here [Images] | https://electrek.co/2026/12/17/bmws-new-ix4-400-miles-range-almost-here-images/
 - news | Electrek | 2026-12-17 | Which $30,000 EV offers the most value? | https://electrek.co/2026/12/17/30000-ev-offers-most-value/
+- news | Electrek | 2026-12-17 | Colorado is offering up to $7,500 off a new EV – but there’s a catch | https://electrek.co/2026/12/17/colorado-is-offering-up-to-7500-off-a-new-ev-but-theres-a-catch/

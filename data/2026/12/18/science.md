@@ -1,4 +1,4 @@
-# science — 2026-12-18 (Tokyo) — 101 items
+# science — 2026-12-18 (Tokyo) — 135 items
 # kind | source | published | title | link
 
 - institute | MIT News (research) | 2026-12-17 | To adapt an AI model to a small device, keep its training notes concise | https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217
@@ -23,11 +23,22 @@
 - journal | Nature Communications | 2026-12-17 | Structural basis for glutaminase-enabled function of Best3 as a Ca 2+ -activated anion channel | https://www.nature.com/articles/s41467-026-80352-8
 - journal | Nature Communications | 2026-12-17 | Self-organized neural integrators in noisy spiking networks | https://www.nature.com/articles/s41467-026-79857-z
 - journal | Nature Communications | 2026-12-17 | Forest thinning and wildfire do not increase surface-water diversions in California | https://www.nature.com/articles/s41467-026-80391-1
+- journal | Nature Communications | 2026-12-18 | Estrogens increase efferocytosis of cancer cells by macrophages to establish an immunosuppressive tumor microenvironment | https://www.nature.com/articles/s41467-026-80271-8
+- journal | Nature Communications | 2026-12-18 | A Shiga toxin-encoding prophage interferes with the induction of co-hosted prophages | https://www.nature.com/articles/s41467-026-80418-7
+- journal | Nature Communications | 2026-12-18 | Polytetrafluoroethylene-inspired intrinsically moisture-resistant semiconductor for gas sensing | https://www.nature.com/articles/s41467-026-80656-9
+- journal | Nature Communications | 2026-12-18 | Dynamic hydration shell gating for precision separation of associated metal ion pairs | https://www.nature.com/articles/s41467-026-80317-x
+- journal | Nature Communications | 2026-12-18 | Photoredox-catalyzed 18 F/ 19 F-arene deoxyfluorination via traceless nucleofuges | https://www.nature.com/articles/s41467-026-80611-8
+- journal | Nature Communications | 2026-12-18 | Minute-scale volatile responses to volcanic conduit processes revealed by apatite | https://www.nature.com/articles/s41467-026-79978-5
+- journal | Nature Communications | 2026-12-18 | Cardiac contractions maintain endocardial identity by locally repressing venous fate | https://www.nature.com/articles/s41467-026-80580-y
+- journal | Nature Communications | 2026-12-18 | All-solution-processed tandem quantum-dot light-emitting diodes with exceptional efficiency and stability | https://www.nature.com/articles/s41467-026-81151-x
 - news | New Scientist | 2026-12-17 | Explosive volcano may have caused ancient AMOC shutdown | https://www.newscientist.com/article/2604869-explosive-volcano-may-have-caused-ancient-amoc-shutdown/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-17 | Hackers are coming for quantum computers, warns the FBI | https://www.newscientist.com/article/2605032-hackers-are-coming-for-quantum-computers-warns-the-fbi/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-17 | Covid restrictions caused a major flu strain to go extinct | https://www.newscientist.com/article/2605114-covid-restrictions-caused-a-major-flu-strain-to-go-extinct/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-17 | Early migration out of Africa may have stalled as the climate got drier | https://www.newscientist.com/article/2605121-early-migration-out-of-africa-may-have-stalled-as-the-climate-got-drier/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-17 | Japan’s moon lander has found a rock from the lunar mantle for the first time | https://www.newscientist.com/article/2605109-japans-moon-lander-has-found-a-rock-from-the-lunar-mantle-for-the-first-time/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-18 | Taking quantum computing from lab into industry | https://www.newscientist.com/article/2604114-taking-quantum-computing-from-lab-into-industry/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-18 | Scaling up the UK’s sought-after semiconductor strengths | https://www.newscientist.com/article/2603562-scaling-up-the-uks-sought-after-semiconductor-strengths/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- journal | PNAS | 2026-12-08 | Giant magnetocaloric effect in a high-spin Shastry–Sutherland dipolar magnet | https://www.pnas.org/doi/abs/10.1073/pnas.2603196123?af=R
 - news | Phys.org | 2026-12-17 | Honeybee ejaculate helps fight deadly fungus | https://phys.org/news/2026-12-honeybee-ejaculate-deadly-fungus.html
 - news | Phys.org | 2026-12-17 | India's 'forever chemicals' boom with few safeguards | https://phys.org/news/2026-12-india-chemicals-boom-safeguards.html
 - news | Phys.org | 2026-12-17 | What makes a blind date successful? What I learned from couples on a reality TV show | https://phys.org/news/2026-12-date-successful-couples-reality-tv.html
@@ -88,6 +99,29 @@
 - news | Phys.org | 2026-12-17 | Danish LEGO enthusiast and mathematician completes 20-year quest to figure out how many ways 11 bricks can fit together | https://phys.org/news/2026-12-danish-lego-enthusiast-mathematician-year.html
 - news | Phys.org | 2026-12-17 | Soft-bodied zooplankton are prime players in carbon flux | https://phys.org/news/2026-12-soft-bodied-zooplankton-prime-players.html
 - news | Phys.org | 2026-12-17 | Why Christmas tree worms wear crowns and spiders give gifts all year round | https://phys.org/news/2026-12-christmas-tree-worms-crowns-spiders.html
+- news | Phys.org | 2026-12-17 | A black hole with a smooth center can still be unstable inside at its inner horizon | https://phys.org/news/2026-12-black-hole-smooth-center-unstable.html
+- news | Phys.org | 2026-12-17 | One of the world's rarest sharks rediscovered on YouTube after a 100‑year mystery | https://phys.org/news/2026-12-world-rarest-sharks-rediscovered-youtube.html
+- news | Phys.org | 2026-12-17 | Those three arrows don't always mean your Christmas packaging can be recycled | https://phys.org/news/2026-12-arrows-dont-christmas-packaging-recycled.html
+- news | Phys.org | 2026-12-17 | How swimming bacteria occupy confined spaces | https://phys.org/news/2026-12-bacteria-occupy-confined-spaces.html
+- news | Phys.org | 2026-12-17 | Community service linked to fewer repeat court appearances | https://phys.org/news/2026-12-community-linked-court.html
+- news | Phys.org | 2026-12-17 | Glowing DNA spools speed the search for drugs targeting two enzymes linked to pancreatic cancer | https://phys.org/news/2026-12-dna-spools-drugs-enzymes-linked.html
+- news | Phys.org | 2026-12-18 | Strong hurricanes are decaying faster after landfall while weaker storms linger longer | https://phys.org/news/2026-12-strong-hurricanes-decaying-faster-landfall.html
+- news | Phys.org | 2026-12-18 | Scientists measure the changing aroma of Christmas trees | https://phys.org/news/2026-12-scientists-aroma-christmas-trees.html
+- news | Phys.org | 2026-12-18 | Conversational AI tool makes it easier to learn what proteins do | https://phys.org/news/2026-12-conversational-ai-tool-easier-proteins.html
+- news | Phys.org | 2026-12-18 | FDA approves first blood test to detect over 50 cancers—but caveats about its effectiveness remain | https://phys.org/news/2026-12-fda-blood-cancers-caveats-effectiveness.html
+- news | Phys.org | 2026-12-18 | Some Twitch chats resemble Joyce's streams of consciousness | https://phys.org/news/2026-12-twitch-chats-resemble-joyce-streams.html
+- news | Phys.org | 2026-12-18 | 'Exomoons' thought to orbit planets beyond the solar system could be places to look for alien life | https://phys.org/news/2026-12-exomoons-thought-orbit-planets-solar.html
+- news | Phys.org | 2026-12-18 | Cruelty toward wild animals exposes power struggles and political motives | https://phys.org/news/2026-12-cruelty-wild-animals-exposes-power.html
+- news | Phys.org | 2026-12-18 | How does trust arise? Modeling social decisions with limited data | https://phys.org/news/2026-12-social-decisions-limited.html
+- news | Phys.org | 2026-12-18 | Crowdfunding hype vs. expert opinion: Who really spots the winning startups? | https://phys.org/news/2026-12-crowdfunding-hype-expert-opinion-startups.html
+- news | Phys.org | 2026-12-18 | Could hungry Martian microbes be breathing in the Red Planet's thin air? | https://phys.org/news/2026-12-hungry-martian-microbes-red-planet.html
+- news | Phys.org | 2026-12-18 | Mining to meet tech and data centers' insatiable need for critical minerals is fueling river pollution around the world | https://phys.org/news/2026-12-tech-centers-insatiable-critical-minerals.html
+- news | Phys.org | 2026-12-18 | AI and celestial mechanics turn brief asteroid sightings into initial orbit estimates | https://phys.org/news/2026-12-ai-celestial-mechanics-asteroid-sightings.html
+- news | Phys.org | 2026-12-18 | What actually prevents school gun violence? Public health research points beyond door locks and security cameras | https://phys.org/news/2026-12-school-gun-violence-health-door.html
+- news | Phys.org | 2026-12-18 | There's no way to 'de‑extinct' lost species—and it distracts from the urgency of saving living ones | https://phys.org/news/2026-12-deextinct-lost-species-distracts-urgency.html
+- news | Phys.org | 2026-12-18 | In the art of apologizing, timing matters | https://phys.org/news/2026-12-art.html
+- news | Phys.org | 2026-12-18 | GLP‑1 drugs are forcing retailers to overhaul return policies for clothes | https://phys.org/news/2026-12-glp1-drugs-retailers-overhaul-policies.html
+- news | Phys.org | 2026-12-18 | Researcher takes second-ever eDNA sample at the North Pole | https://phys.org/news/2026-12-edna-sample-north-pole.html
 - news | Science (news) | 2026-12-17 | U.S. company moves to fix sickle cell disease mutations directly in patients | https://www.science.org/content/article/u-s-company-moves-fix-sickle-cell-disease-mutations-directly-patients
 - news | Science (news) | 2026-12-17 | Science ’s 2026 Breakthrough of the Year: AI transforms math | https://www.science.org/content/article/breakthrough-2026
 - news | Science (news) | 2026-12-17 | Meet the scientists checking the health claims for RFK’s favorite peptides | https://www.science.org/content/article/meet-scientists-checking-health-claims-rfk-s-favorite-peptides

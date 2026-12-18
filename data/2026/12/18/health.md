@@ -1,4 +1,4 @@
-# health — 2026-12-18 (Tokyo) — 104 items
+# health — 2026-12-18 (Tokyo) — 179 items
 # kind | source | published | title | link
 
 - news | Medical Xpress | 2026-12-17 | Weight loss success takes more than medication, study finds | https://medicalxpress.com/news/2026-12-weight-loss-success-medication.html
@@ -52,6 +52,22 @@
 - news | Medical Xpress | 2026-12-17 | Aboriginal mental health workers bridge a gap in a fragmented system. Here's how | https://medicalxpress.com/news/2026-12-aboriginal-mental-health-workers-bridge.html
 - news | Medical Xpress | 2026-12-17 | Research demonstrates scalable model for earlier detection of bladder cancer | https://medicalxpress.com/news/2026-12-scalable-earlier-bladder-cancer.html
 - news | Medical Xpress | 2026-12-17 | How does endometriosis affect fertility? | https://medicalxpress.com/news/2026-12-endometriosis-affect-fertility.html
+- news | Medical Xpress | 2026-12-17 | Cartilage grown in laboratory can help advance arthritis therapies | https://medicalxpress.com/news/2026-12-cartilage-grown-laboratory-advance-arthritis.html
+- news | Medical Xpress | 2026-12-17 | Eating blueberries increases blood flow to brain regions linked to cognition, trial shows | https://medicalxpress.com/news/2026-12-blueberries-blood-brain-regions-linked.html
+- news | Medical Xpress | 2026-12-17 | Combining treatments may help patients gain quicker control of lupus | https://medicalxpress.com/news/2026-12-combining-treatments-patients-gain-quicker.html
+- news | Medical Xpress | 2026-12-17 | Study links endothelin-2 to hypertension-induced retinal degeneration | https://medicalxpress.com/news/2026-12-links-endothelin-hypertension-retinal-degeneration.html
+- news | Medical Xpress | 2026-12-18 | Higher urine albumin-to-creatinine ratios within normal range linked to increased mortality, MACE | https://medicalxpress.com/news/2026-12-higher-urine-albumin-creatinine-ratios.html
+- news | Medical Xpress | 2026-12-18 | Oral microbiome may help explain HPV-related cancer risk | https://medicalxpress.com/news/2026-12-oral-microbiome-hpv-cancer.html
+- news | Medical Xpress | 2026-12-18 | Weight loss treatments: Your options explained | https://medicalxpress.com/news/2026-12-weight-loss-treatments-options.html
+- news | Medical Xpress | 2026-12-18 | Multiple micronutrient supplements in pregnancy likely cut low birth weight risk | https://medicalxpress.com/news/2026-12-multiple-micronutrient-supplements-pregnancy-birth.html
+- news | Medical Xpress | 2026-12-18 | The key to understanding long COVID may be the viral spike protein | https://medicalxpress.com/news/2026-12-key-covid-viral-spike-protein.html
+- news | Medical Xpress | 2026-12-18 | Analysis challenges evidence linking a common pregnancy pain reliever to daughters' fertility | https://medicalxpress.com/news/2026-12-analysis-evidence-linking-common-pregnancy.html
+- news | Medical Xpress | 2026-12-18 | Red light therapy: What does the science tell us? | https://medicalxpress.com/news/2026-12-red-therapy-science.html
+- news | Medical Xpress | 2026-12-18 | Neuron hyperactivity may contribute to muscle weakness | https://medicalxpress.com/news/2026-12-neuron-hyperactivity-contribute-muscle-weakness.html
+- news | Medical Xpress | 2026-12-18 | New guidance on genetic testing for living kidney donor evaluation | https://medicalxpress.com/news/2026-12-guidance-genetic-kidney-donor.html
+- news | Medical Xpress | 2026-12-18 | Mathematicians model the spread of influenza | https://medicalxpress.com/news/2026-12-mathematicians-influenza.html
+- news | Medical Xpress | 2026-12-18 | Back, side or stomach? How to pick the right sleep position for your body | https://medicalxpress.com/news/2026-12-side-stomach-position-body.html
+- news | Medical Xpress | 2026-12-18 | Ebola survey in DRC reveals what people know and who they trust with their lives | https://medicalxpress.com/news/2026-12-ebola-survey-drc-reveals-people.html
 - journal | NEJM | 2026-11-11 | Cancer Vaccines — From Treatment to Prevention | https://www.nejm.org/doi/full/10.1056/NEJMe2614041?af=R&rss=currentIssue
 - journal | NEJM | 2026-12-09 | Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera | https://www.nejm.org/doi/full/10.1056/NEJMoa2600885?af=R&rss=currentIssue
 - journal | NEJM | 2026-12-11 | Metoclopramide-Induced Parkinsonism | https://www.nejm.org/doi/full/10.1056/NEJMicm2607939?af=R&rss=currentIssue
@@ -91,6 +107,35 @@
 - news | ScienceDaily top health | 2026-12-17 | Your pet may not be the stress reliever you think it is | https://www.sciencedaily.com/releases/2026/12/261215225742.htm
 - news | ScienceDaily top health | 2026-12-17 | Vitamin B3 offers unexpected hope for children with a deadly genetic disease | https://www.sciencedaily.com/releases/2026/12/261215075914.htm
 - news | ScienceDaily top health | 2026-12-17 | Fluctuating blood pressure may be more dangerous than previously thought | https://www.sciencedaily.com/releases/2026/12/261214215242.htm
+- journal | The Lancet | 2026-09-24 | [Comment] Healthy donor faecal microbiota transplantation in irritable bowel syndrome: interpreting negative findings | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01815-5/fulltext?rss=yes
+- journal | The Lancet | 2026-09-24 | [Articles] Faecal microbiota transplantation in irritable bowel syndrome (REFIT2): a randomised, double-blind, placebo-controlled, phase 3 trial | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01424-8/fulltext?rss=yes
+- journal | The Lancet | 2026-11-04 | [Seminar] Retinoblastoma | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01382-6/fulltext?rss=yes
+- journal | The Lancet | 2026-11-11 | [Articles] Trevogrumab (anti-GDF8) with or without garetosmab (anti-activin A) for prevention of muscle loss during semaglutide-induced weight reduction in people with obesity (COURAGE): a two-part, phase 2, double-blind, placebo-controlled, randomised trial | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01953-7/fulltext?rss=yes
+- journal | The Lancet | 2026-11-17 | [Comment] APRIL-based CAR T-cell targeting of BCMA and TACI in multiple myeloma | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02157-4/fulltext?rss=yes
+- journal | The Lancet | 2026-11-17 | [Articles] Natural ligand-based CAR T-cell therapy targeting BCMA and TACI for relapsed or refractory multiple myeloma (TriPRIL): a non-randomised, phase 1, first-in-human trial | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01806-4/fulltext?rss=yes
+- journal | The Lancet | 2026-11-30 | [Comment] OX40–OX40 ligand axis in atopic dermatitis: a compelling pathway still seeking its place | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01711-3/fulltext?rss=yes
+- journal | The Lancet | 2026-11-30 | [Articles] Efficacy and safety of amlitelimab, a non-depleting anti-OX40 ligand antibody, as monotherapy in moderate-to-severe atopic dermatitis: results from the COAST-1 and COAST-2 randomised phase 3 trials | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01499-6/fulltext?rss=yes
+- journal | The Lancet | 2026-12-09 | [Comment] Ending violence against women: focusing on early intervention and prevention with boys and men | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02405-0/fulltext?rss=yes
+- journal | The Lancet | 2026-12-19 | [Editorial] Science cannot be judged by volume or speed | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02585-7/fulltext?rss=yes
+- journal | The Lancet | 2026-12-19 | [Comment] Preservation of muscle mass during weight loss: a new era of obesity pharmacotherapies? | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02540-7/fulltext?rss=yes
+- journal | The Lancet | 2026-12-19 | [Comment] 2026 Wakley Prize: learning to belong | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02510-9/fulltext?rss=yes
+- journal | The Lancet | 2026-12-19 | [Comment] Offline: Life in Tokyo | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02577-8/fulltext?rss=yes
+- journal | The Lancet | 2026-12-19 | [World Report] More Nipah cases in India | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02586-9/fulltext?rss=yes
+- journal | The Lancet | 2026-12-19 | [World Report] UN seeks $37 billion for emergency aid in 2027 | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02589-4/fulltext?rss=yes
+- journal | The Lancet | 2026-12-19 | [World Report] Iran facing huge mental health burden | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02590-0/fulltext?rss=yes
+- journal | The Lancet | 2026-12-19 | [World Report] Research focus: Our Future Health | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02591-2/fulltext?rss=yes
+- journal | The Lancet | 2026-12-19 | [Perspectives] Highlights 2026: health and humanity in focus | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02553-5/fulltext?rss=yes
+- journal | The Lancet | 2026-12-19 | [Correspondence] Medical neutrality: the courage to think | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02368-8/fulltext?rss=yes
+- journal | The Lancet | 2026-12-19 | [Correspondence] Results of the COAST and ShORe trials of sozinibercept (OPT-302) | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02444-X/fulltext?rss=yes
+- journal | The Lancet | 2026-12-19 | [Correspondence] Medical science leaders should not amplify the sales pitch | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02452-9/fulltext?rss=yes
+- journal | The Lancet | 2026-12-19 | [Correspondence] Addressing misconceptions in nuclear risk assessment | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02100-8/fulltext?rss=yes
+- journal | The Lancet | 2026-12-19 | [Correspondence] Addressing misconceptions in nuclear risk assessment – Authors' reply | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02551-1/fulltext?rss=yes
+- journal | The Lancet | 2026-12-19 | [Correspondence] The RACER-Knee trial: precision and clinical outcomes | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02101-X/fulltext?rss=yes
+- journal | The Lancet | 2026-12-19 | [Correspondence] The RACER-Knee trial: precision and clinical outcomes | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02102-1/fulltext?rss=yes
+- journal | The Lancet | 2026-12-19 | [Correspondence] The RACER-Knee trial: precision and clinical outcomes – Authors' reply | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02338-X/fulltext?rss=yes
+- journal | The Lancet | 2026-12-19 | [Department of Error] Department of Error | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02587-0/fulltext?rss=yes
+- journal | The Lancet | 2026-12-19 | [Department of Error] Department of Error | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02588-2/fulltext?rss=yes
+- journal | The Lancet | 2026-12-19 | [Wakley Prize essay] Repayment for a vein | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02450-5/fulltext?rss=yes
 - preprint | medRxiv (all) | 2026-12-17 | Khat use, sleep disturbances and khat-induced psychotic experiences: Evidence from a large-scale longitudinal Ethiopian cohort | https://www.medrxiv.org/content/10.64898/2026.12.09.26370034v1?rss=1
 - preprint | medRxiv (all) | 2026-12-17 | Foundation model-based whole-slide image analysis in prediction of metastatic risk and clinical outcomes in cutaneous squamous cell carcinoma | https://www.medrxiv.org/content/10.64898/2026.12.15.26370499v1?rss=1
 - preprint | medRxiv (all) | 2026-12-17 | Genotype-phenotype analysis of TARDBP variants | https://www.medrxiv.org/content/10.64898/2026.12.16.26369319v1?rss=1
@@ -105,3 +150,33 @@
 - preprint | medRxiv (all) | 2026-12-17 | Preschool cognitive function and mortality through age 51 years | https://www.medrxiv.org/content/10.64898/2026.12.16.26370638v1?rss=1
 - preprint | medRxiv (all) | 2026-12-17 | A hierarchical generative model of healthy cell states identifies candidate therapeutics in aortic dissection | https://www.medrxiv.org/content/10.64898/2026.12.16.26370613v1?rss=1
 - preprint | medRxiv (all) | 2026-12-17 | From Local Predictors to a Hybrid EuroSCORE II: Development and Validation of an Adapted Risk Model for Isolated Coronary Artery Bypass Grafting in Algeria | https://www.medrxiv.org/content/10.64898/2026.12.15.26370524v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Concordance Between Self-Reported and Electronic Health Record-Documented Smoking History for Lung Cancer Screening Eligibility | https://www.medrxiv.org/content/10.64898/2026.12.15.26370578v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Investigating the dynamics of trust in a radiology AI assistant under a challenging AI drift scenario | https://www.medrxiv.org/content/10.64898/2026.12.15.26370092v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Developing an Interactive Decision-Support App for Patients with Chronic Disorders | https://www.medrxiv.org/content/10.64898/2026.12.16.26370637v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Multi-omics integration uncovers convergent gene-regulatory alterations across ubiquitin-proteasome system-associated neurodevelopmental disorders | https://www.medrxiv.org/content/10.64898/2026.12.16.26370549v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Repeated Superselective Intraarterial Bevacizumab Following Blood Brain Barrier Disruption for Recurrent Unifocal High-Grade Glioma: A Phase I/II Trial | https://www.medrxiv.org/content/10.64898/2026.12.17.26370463v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Demographic- and genotype-specific levels and longitudinal changes of plasma Alzheimer's disease pathological markers in UK Biobank | https://www.medrxiv.org/content/10.64898/2026.12.16.26370581v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Validation of synaptic vesicle glycoprotein 2A imaging as a biomarker for synapse loss in Alzheimer's disease | https://www.medrxiv.org/content/10.64898/2026.12.16.26370517v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Readmissions after 'Before Medically Advised' Discharges from Hospitalization for COPD Exacerbation | https://www.medrxiv.org/content/10.64898/2026.12.15.26370060v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Motivation, stigma and post-acute psychological outcomes after psychedelics use: insights from the Italian Global Psychedelic Survey 2025 | https://www.medrxiv.org/content/10.64898/2026.12.16.26370569v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Contingency management delivered by peer support workers to promote attendance among people with psychosis and drug and alcohol problems: a cluster randomised feasibility trial (COMPEERS) | https://www.medrxiv.org/content/10.64898/2026.12.16.26370546v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Disentangling prognostic and treatment-specific associations of inflammatory fibroblast programmes in ulcerative colitis. | https://www.medrxiv.org/content/10.64898/2026.12.17.26370248v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Claims-Based Definitions for Adverse Events After ERCP: A Calibration Study Against a Meta-Analytic Benchmark | https://www.medrxiv.org/content/10.64898/2026.12.16.26370643v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Self-rated health perception bias reveals biological and disease risk heterogeneity | https://www.medrxiv.org/content/10.64898/2026.12.16.26369929v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Prediagnostic Circulating Tumor HPV DNA and HPV16 E6 Antibodies in Oropharyngeal and Anal Cancer | https://www.medrxiv.org/content/10.64898/2026.12.16.26370631v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Vasomotor Symptoms and Alcohol Consumption During Midlife: Prospective Associations and Prediction of At-Risk Drinking | https://www.medrxiv.org/content/10.64898/2026.12.15.26370584v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Remote Patient Monitoring for Chronic Heart Failure in a Safety Net Hospital System: A Propensity Matched Cohort Study Using Real World Data | https://www.medrxiv.org/content/10.64898/2026.12.15.26370601v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Longitudinal Natural History of Cardiomyopathy and Genotype-Stratified Efficacy of Cardioprotective Therapy in Becker Muscular Dystrophy | https://www.medrxiv.org/content/10.64898/2026.12.15.26370596v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Utility of ECG in Screening for Dilated Cardiomyopathy in At-Risk First-Degree Relatives: The DCM Precision Medicine Study. | https://www.medrxiv.org/content/10.64898/2026.12.15.26370598v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Acquaintance Referral Can Reduce Time Required for Vaccine Efficacy Trials | https://www.medrxiv.org/content/10.64898/2026.12.15.26370257v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Context-Aware Hematological Intelligence: III. Biological Signal and Dataset Integrity Bound the Discrimination of Thalassemia from Routine Blood Counts | https://www.medrxiv.org/content/10.64898/2026.12.16.26370635v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Context-Aware Hematological Intelligence: II. Disease-Mediated Remodeling of Anemia in Chronic Kidney Disease. | https://www.medrxiv.org/content/10.64898/2026.12.16.26370632v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Context-Aware Hematological Intelligence: I. Utility and Discordance of Iron Biomarkers in Anemia | https://www.medrxiv.org/content/10.64898/2026.12.16.26370629v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Access to the Social Safety Net and Mental Health Among Immigrants in the United States | https://www.medrxiv.org/content/10.64898/2026.12.16.26370645v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | A Method for Analyzing Public Centers for Medicare & Medicaid Services Deficiency Narratives with Natural Language Processing | https://www.medrxiv.org/content/10.64898/2026.12.15.26370580v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Structured address data infrastructure for auditable address linkage and geocoding in biomedical informatics | https://www.medrxiv.org/content/10.64898/2026.12.16.26370650v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | A Performance-based Chronotype Reveals Circadian Phase beyond Sleep-Wake Behavior: Implications for Academic Performance | https://www.medrxiv.org/content/10.64898/2026.12.16.26370609v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | REACT-EV: A Knowledge Graph-Augmented Evidence Validation Framework for Real-World Drug Repurposing | https://www.medrxiv.org/content/10.64898/2026.12.16.26370644v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Early economic modelling of metagenomics for severe presentations of infectious respiratory disease to inform future trial design | https://www.medrxiv.org/content/10.64898/2026.12.16.26370616v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | Estimated Impact of Multi-Cancer Detection Testing on the Medicare Budget | https://www.medrxiv.org/content/10.64898/2026.12.15.26370575v1?rss=1
+- preprint | medRxiv (all) | 2026-12-17 | A Community-Based Dyadic Tai Chi with Music Program for People Living with Dementia and Their Family Caregivers: A Mixed-Methods Feasibility and Acceptability Study | https://www.medrxiv.org/content/10.64898/2026.12.14.26370432v1?rss=1

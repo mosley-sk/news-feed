@@ -1,24 +1,44 @@
-# proaudio — 2026-12-18 (Tokyo) — 28 items
+# proaudio — 2026-12-18 (Tokyo) — 56 items
 # kind | source | published | title | link
 
 - news | AV Watch | 2026-12-17 | バッファロー、外付けSSDを最大60.1%値下げ。カードリーダー/ライターも価格改定 | https://av.watch.impress.co.jp/docs/news/2165680.html
 - news | AV Watch | 2026-12-17 | 1月公開「ビーキーパー2」、怒れるステイサムの場面写真 | https://av.watch.impress.co.jp/docs/news/2165756.html
 - news | AV Watch | 2026-12-17 | デノン、無線サラウンドスピーカーがセットの新サウンドバー「DHT-S900NE」1月クラファン開始 | https://av.watch.impress.co.jp/docs/news/2165765.html
 - news | AV Watch | 2026-12-17 | 電源別筐体のユニバーサルトランスポート「ULTIMA」体験。既存モデルとは別次元のサウンド | https://av.watch.impress.co.jp/docs/news/2165850.html
+- news | AV Watch | 2026-12-17 | 【西田宗千佳のRandomTracking】小型立体ディスプレイと新オーディオ技術。ソニーが狙う「ビジネスのタネ」 | https://av.watch.impress.co.jp/docs/series/rt/2165075.html
+- news | AV Watch | 2026-12-18 | Cambridge Audio、HDMI eARCやUSB入力装備のネットワークプレーヤー「CXN100 SE」 | https://av.watch.impress.co.jp/docs/news/2165803.html
+- news | AV Watch | 2026-12-18 | FIIO、“ポータブルとデスクトップの境界超える”Bluetoothアンプ「BTR19」。8ch DAC、バランス1600mW | https://av.watch.impress.co.jp/docs/news/2165801.html
+- news | AV Watch | 2026-12-18 | 「最初のFIIOにふさわしい」USB DACに赤の新色。約5390円 | https://av.watch.impress.co.jp/docs/news/2165775.html
+- news | AV Watch | 2026-12-18 | HiBy、アルバムジャケットも表示できるディスプレイ付きUSB DAC | https://av.watch.impress.co.jp/docs/news/2165802.html
+- news | AV Watch | 2026-12-18 | Maestraudio「MAPro2000 Type-S」。リチューニング、nOmaDACケーブルにXELASTEC IIイヤピで27500円 | https://av.watch.impress.co.jp/docs/news/2165783.html
+- news | AV Watch | 2026-12-18 | ドラマ版「ハリー・ポッター」Huluで25日配信。アンバサダーに京本大我 | https://av.watch.impress.co.jp/docs/news/2165915.html
+- news | AV Watch | 2026-12-18 | 「アベンジャーズ／ドゥームズデイ」今日公開。“シリーズ最大の絶望が迫る”本編映像 | https://av.watch.impress.co.jp/docs/news/2165912.html
+- news | AV Watch | 2026-12-18 | Hisense、「Multi-Primary RGB MiniLED TV」をCES 2027で披露。バックライトとディスプレイパネルにシアン | https://av.watch.impress.co.jp/docs/news/2165948.html
+- news | AV Watch | 2026-12-18 | Campfire、初代の個性に磨きをかけたシングルダイナミックIEM「Cascara MK2」 | https://av.watch.impress.co.jp/docs/news/2165962.html
+- news | AV Watch | 2026-12-18 | 本日公開「デューン 砂の惑星PART3」。シャラメ&パティンソンが日本へメッセージ | https://av.watch.impress.co.jp/docs/news/2165974.html
 - news | Attack Magazine | 2026-12-17 | The Best Gear Of 2026 | https://www.attackmagazine.com/reviews/the-best/the-best-gear-of-2026/
 - news | Attack Magazine | 2026-12-17 | u-he Tyrell Pro Enters Public Beta | https://www.attackmagazine.com/news/u-he-tyrell-pro-enters-public-beta/
+- news | DTMステーション | 2026-12-18 | コード譜にキメを書き込むマスター譜が簡単に作れる！セットリストからステージ図まで、バンド活動を丸ごとサポートする無料サイト「BAND CONNECT」 | https://www.dtmstation.com/archives/82757.html
 - news | FOH | 2026-12-17 | EAW Promotes Audrey Ensor to Director of Marketing and Communications | https://fohonline.com/newsroom/on-the-move/eaw-promotes-audrey-ensor-to-director-of-marketing-and-communications/
 - news | FOH | 2026-12-17 | Mix3 Sound Solves Feedback Challenges at Centro de Esperanza Familiar Church with EAW AC6 Columns | https://fohonline.com/featured/mix3-sound-solves-feedback-challenges-at-centro-de-esperanza-familiar-church-with-eaw-ac6-columns/
 - news | FOH | 2026-12-17 | Coda Audio Very Much Alive for Day of the Dead in New York Times Square | https://fohonline.com/featured/coda-audio-very-much-alive-for-day-of-the-dead-in-new-york-times-square/
 - news | Mix via Google News | 2026-12-03 | Sonifex CEO Marcus Brooke to Retire - Mixonline | https://news.google.com/rss/articles/CBMiekFVX3lxTE9XN0ctWDlJS3Q5aXdFMzZyUzlFQXVSVjBOVzhOVjdqVTIySGFqdmVHZGFwYVg3c2JVeWowOTRnRmFvbThudXdhTGpzZHpXRlZaaHpmUVNjclBKampaQ2RZTVFvNXZ3NWtwS2l0S0ZpeC1EbEVaTUV2REt3?oc=5
 - news | Mix via Google News | 2026-12-17 | How Should Strings Really Sound? - Mixonline | https://news.google.com/rss/articles/CBMidEFVX3lxTE4wOEdCcVpUQVNHNER1MWtPb1N6VjlZWkVkNTdoODFVSUpudl9DbUZuOUNPeHdrVDBUMzNsLUFib19nd05IaHB2M3NJbFRWcTZOclpHU0F0NzQ3UFJUOHZuNVA2TGRUbVhEemJ2SmZaZTZFZmRt?oc=5
 - news | Mix via Google News | 2026-12-17 | Peavey to Distribute Dillinger Labs and SKAA-Wireless Solutions in Indonesia - Mixonline | https://news.google.com/rss/articles/CBMisAFBVV95cUxNc2RBaDBPbFF4d1g5X00zVTlIVG1TdXNRdUF6bzFxMFZaWW9ucU9ZMHl3UjFsb0tmNDF2WnlCM2xHajlfcFBaSzRzVmgxS1ZpUzVubXdCZ3dTNk56aGpnczJjOTdReGxsU29tOHpocGpQUVgtZ1E5RHZEdEo5bU5oY0F5R0JvbWVSWTUyTk5XSkUyR0Q4Y0F1NVNLQ1FVWWdhWFlZNnc2TENpSnZYOGhnVw?oc=5
+- news | Mix via Google News | 2026-12-17 | Verdant Sound Grows - Mixonline | https://news.google.com/rss/articles/CBMijwFBVV95cUxQZzhEQjJVejRheTgwbkF2SHgyVE5yRHFsLU9JSzhxelZyRlpNUGFxUDQ0QndPd2N2cW05ZlNoVFBvSEJpUTF1Y1A3MkhWSUJhN0ZMbi1iVC1sb1VCWk56Sm9mM0xhelBzS0hKazhxVzh6ZnZzY09jd3pscHdEXzZxYjEwVHZRc0NLeG56Y1lQaw?oc=5
+- news | Mix via Google News | 2026-12-17 | Baby Audio SubCulture Plug-In — A Mix Real-World Review - Mixonline | https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcS1IREpkNmRNcU1udzdqN0RYNDl3UVNHVzVBNm9RWElDVFFGV2xNNHdablktRHFzbG9oZnBEaVFuX3JSZGhCUDNtLThuTnk0eXU5NVVyVEVrRUtJSzBGYUhPZUZ3LU45RlZyRlQ4THA5S0hqNkg5Q0pmN3ZaenZ6SFZHNDZhOXlobnJJQWRGQUtnWENIZWcwLXYyaFBRR0pKUDNoWkhNTFlnY0U?oc=5
+- news | Mix via Google News | 2026-12-17 | Mixer Maintains Clarity While Getting Creative - Mixonline | https://news.google.com/rss/articles/CBMioAFBVV95cUxPTlhGZWV5REI0N255M1p2dU5zRDJIek5QNUhTcGRVLUlOVkNnR295aDV0TXFScmwyR2QzeU9NdHZxNUlnZGhxSnBMbVk3eWszUldlUi1VTm1XLVZkUXNlRFRjaVJRVUcyYXBrdkdWSnVWS2FkcXBSTmpsT2xrVjRkN0xtWTBHNXB1QlJPZkFhUG5NX1c1VWN6T01YblFFejhU?oc=5
+- news | Mix via Google News | 2026-12-17 | Mix Live Blog: Rookie Mistake - Mixonline | https://news.google.com/rss/articles/CBMia0FVX3lxTE9DclhaNXZMOXh1MVZRZGwyMjVnWVBOWUZiNktJQ3Z5eDhoWXNGYUh3Z1YxN1Mwa1d3cEFkZ1pOeUR0RVdsQjF1STU0eW9EMVFCV01XalhJbXVEN3NOcURRekhmNzM3RHB1SDdN?oc=5
+- news | Mix via Google News | 2026-12-17 | Jam & Lewis to Receive Grammy Week Salute - Mixonline | https://news.google.com/rss/articles/CBMif0FVX3lxTFBwT3dxbDVVQ2tXYzV1RGlFTTB2ZDJLSW9PRWZGQXA3ejBwc2hLVmxHbTRlSFdLTW5UaG9ELXY1V2NJeXBPNWVXTG91UkdQM1hDY256Rm9GenpPZlpHR3l1T1Y1VWh0Mmx1UzIzZGR5MnZIbGtTODl2Q3dYeFZxaDA?oc=5
+- news | Mix via Google News | 2026-12-18 | The Top Ten Reasons CEDIA Expo 2027 Will Shine - Mixonline | https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZzlIRUd6eGdUZG9FdEc2UDRxdVg3MDVFM2pkQnJ5ODVvbzBYcTI5dk9GTzg4eW1nUXA0OHVFQXFXaHpXT0NzNFM5bGczSzIyZ2xxMzlYbzdnU1FtN1FxTGtFQnhMZy14dnN1aFNlRVlMdS1BWWJJLTkybXluV3p0YTFGVFY5dkVZ?oc=5
 - news | Production Expert | 2026-12-17 | Do Audio Professionals Care About Stem Separators? The Poll Results | https://www.production-expert.com/production-expert-1/do-audio-professionals-care-about-stem-separators-the-poll-results
 - news | Production Expert | 2026-12-17 | Eventide H90 and H9 Gen 2 USB Audio Update: What Does It Change? | https://www.production-expert.com/production-expert-1/eventide-h90-and-h9-gen-2-usb-audio-update-what-does-it-change
 - news | Production Expert | 2026-12-17 | ProChase Locks External Video Playback To Any DAW That Sends MIDI Time Code | https://www.production-expert.com/production-expert-1/prochase-locks-external-video-playback-to-any-daw-that-sends-midi-time-code
+- news | Production Expert | 2026-12-18 | Avid Pro Tools Import Audio Issue With Latest macOS Updates | https://www.production-expert.com/production-expert-1/avid-pro-tools-import-audio-issue-with-latest-macos-updates
 - news | Sound On Sound | 2026-12-15 | Arturia unveil Mix Vocals | https://www.soundonsound.com/news/arturia-unveil-mix-vocals
 - news | Sound On Sound | 2026-12-17 | Tonex Tube Screamer Collection from IK Multimedia | https://www.soundonsound.com/news/tonex-tube-screamer-collection-ik-multimedia
 - news | Sound On Sound | 2026-12-17 | SOS For Artists launch Release Plan | https://www.soundonsound.com/news/sos-artists-launch-release-plan
+- news | Sound On Sound | 2026-12-17 | Acon Digital release Mix & Mastering Suite 2 | https://www.soundonsound.com/news/acon-digital-release-mix-mastering-suite-2
 - news | Synthtopia | 2026-12-17 | Sebastian Macan Launches 14 Audio Plugins And MIDI Chord Library | https://www.synthtopia.com/content/2026/12/17/sebastian-macan-launches-14-audio-plugins-and-midi-chord-library/
 - news | Synthtopia | 2026-12-17 | Synth Patch Adds Interactive Patch Storage For Hardware Synths Without Memory | https://www.synthtopia.com/content/2026/12/17/synth-patch-adds-interactive-patch-storage-for-hardware-synths-without-memory/
 - news | Synthtopia | 2026-12-17 | Helin Is a Modular Synthesizer for iPad, iPhone and Mac | https://www.synthtopia.com/content/2026/12/17/helin-is-a-modular-synthesizer-for-ipad-iphone-and-mac/
@@ -28,4 +48,12 @@
 - news | Synthtopia | 2026-12-17 | Scrapcode Modular Introduces Blackout Faceplates Across Its Eurorack Line | https://www.synthtopia.com/content/2026/12/17/scrapcode-modular-introduces-blackout-faceplates-across-its-eurorack-line/
 - news | Synthtopia | 2026-12-17 | FM-1 Community Firmware Now Running Natively On PlayStation Vita | https://www.synthtopia.com/content/2026/12/17/fm-1-community-firmware-now-running-natively-on-playstation-vita/
 - news | Synthtopia | 2026-12-17 | New Sequencer, Integrated Amalgamator, Creates Evolving MIDI Patterns With Melodic Transformations | https://www.synthtopia.com/content/2026/12/17/new-sequencer-integrated-amalgamator-creates-evolving-midi-patterns-with-melodic-transformations/
+- news | Synthtopia | 2026-12-17 | FMini-1 Pro Brings Minimoog Model D Sounds To The M-VAVE FM-1 | https://www.synthtopia.com/content/2026/12/17/fmini-1-pro-brings-minimoog-model-d-sounds-to-the-m-vave-fm-1/
+- news | Synthtopia | 2026-12-18 | Oniroy Announces Logos MIDI Controller for Orchestral Sample Libraries | https://www.synthtopia.com/content/2026/12/17/oniroy-announces-logos-midi-controller-for-orchestral-sample-libraries/
+- news | Synthtopia | 2026-12-18 | SpaceKidLabs Releases ALIAS Synth And FAX Audio Effect As Free Open-Source Plugins | https://www.synthtopia.com/content/2026/12/17/spacekidlabs-releases-alias-synth-and-fax-audio-effect-as-free-open-source-plugins/
+- news | Synthtopia | 2026-12-18 | Is The Korg ARP 2600FS Worth The Premium Over The ARP 2600M? | https://www.synthtopia.com/content/2026/12/17/is-the-korg-arp-2600fs-worth-the-premium-over-the-arp-2600m/
+- news | Synthtopia | 2026-12-18 | Harmony Hands Lets Kids Make Music With Hand Gestures | https://www.synthtopia.com/content/2026/12/17/harmony-hands-lets-kids-make-music-with-hand-gestures/
 - news | サウンド＆レコーディング・マガジン | 2026-12-17 | 『DEATH STRANDING』などの音楽を手掛けるルドウィグ・フォシェルのプライベート・スタジオ。マンションの一室に構築した4chサラウンド環境 | https://www.snrec.jp/entry/ex/special/ps2027_ludvig-forssell
+- news | サウンド＆レコーディング・マガジン | 2026-12-18 | DABRO MUSIC「Vexorion - Modern Dubstep」レビュー：攻撃的で凶暴なダブステップ制作に最適なサンプル・パック | https://www.snrec.jp/entry/product/dabro-music_vexorion-modern-dubstep
+- news | サウンド＆レコーディング・マガジン | 2026-12-18 | 現代PAでの「使いやすさ」に応えるMusontekのDI。PAエンジニア・髙場勇真が語る「PD1L」「PD2L」「A48-ECO」3機種のインプレッション | https://www.snrec.jp/entry/PR/report/musontek-DI
+- news | サウンド＆レコーディング・マガジン | 2026-12-18 | 500種類のトイ楽器を収録したソフトウェア音源！ UVI「Toy Suite 2」発売。メガドライブ、スーパーファミコンなどレトロゲーム好きにたまらない音源も | https://www.snrec.jp/entry/2026/12/18/140000

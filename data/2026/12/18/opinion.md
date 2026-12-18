@@ -1,4 +1,4 @@
-# opinion — 2026-12-18 (Tokyo) — 18 items
+# opinion — 2026-12-18 (Tokyo) — 19 items
 # kind | source | published | title | link
 
 - news | Gallup via Google News | 2015-04-14 | Delegating: A Huge Management Challenge for Entrepreneurs - Gallup News | https://news.google.com/rss/articles/CBMipAFBVV95cUxQY2FuVWdmNFluaVg1VGhxanJxZURwUURXb3NwNUVGRlRmVEpSaWROX3BRWUlpSFI5Ql9PMmwzanlwUXZGaVEtN3dUMGVUSmpnY01UTHdYN0ZrWXRQQndncHU1RXAySlN4Q2FvUkpNZ1EzaG53N2x0RTNRQXR6VmJpNkF1N0FqS2dDM2FDSDg4MUFDZ2ZFZWJwVzNMbzV6X284X0d5dA?oc=5
@@ -11,6 +11,7 @@
 - institute | Ipsos | 2026-12-16 | Market Essentials | https://www.ipsos.com/en/market-essentials
 - institute | Ipsos | 2026-12-17 | Ipsos Predictions 2027: Personal resilience persists despite growing worries for their country | https://www.ipsos.com/en/ipsos-predictions-2027
 - institute | Ipsos | 2026-12-17 | How Project Fear Failed to Keep Britain in the EU – And the Signs That Anyone Could Have Read | https://www.ipsos.com/en/how-project-fear-failed-keep-britain-eu-and-signs-anyone-could-have-read
+- news | More in Common polling coverage via Google News | 2026-12-10 | I don’t believe in the Tory bounce yet - AOL.co.uk | https://news.google.com/rss/articles/CBMie0FVX3lxTFBRTmpjd2NYUTJnWXQtN0lhbElOSjkxLXFzYU0tcld4NW5HX2RLNVp3NmpSaXBZNWZMVUFNX3Y1bC1YSHlDbHVRcEx0WFRRb2MzYzRPTkVoQ3huLU5xc21xNmlud0U0MS10NGt5a0FYdTNOMjhRdGxGUk1IUQ?oc=5
 - institute | Pew Research Center | 2026-12-17 | Stay-at-home moms and dads in America | https://www.pewresearch.org/newsletter/social-and-demographic-trends/sdt-december-2026-newsletter/
 - institute | Pew Research Center | 2026-12-17 | Our Favorite Data Visualizations of 2026 | https://www.pewresearch.org/short-reads/2026/12/17/our-favorite-data-visualizations-of-2026/
 - institute | Pew Research Center | 2026-12-17 | Our last newsletter of 2026 | https://www.pewresearch.org/newsletter/campaign/the-briefing-12-17-2026/

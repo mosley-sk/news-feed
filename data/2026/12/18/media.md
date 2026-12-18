@@ -1,4 +1,4 @@
-# media — 2026-12-18 (Tokyo) — 114 items
+# media — 2026-12-18 (Tokyo) — 161 items
 # kind | source | published | title | link
 
 - news | Adweek | 2026-12-17 | The Most Effective Ads of 2026, According to EDO | https://www.adweek.com/brand-marketing/the-most-effective-ads-of-2026-according-to-edo/
@@ -9,6 +9,7 @@
 - news | Adweek | 2026-12-17 | Fox News Revamps Weekend Schedule, Canceling Sunday Morning Futures | https://www.adweek.com/tvnewser/fox-news-revamps-weekend-schedule-canceling-sunday-futures/
 - news | Adweek | 2026-12-17 | Monday, Dec. 14 Daily Cable News Ratings: Maddow Continues to Dominate at 9 p.m. | https://www.adweek.com/tvnewser/monday-dec-14-2026-daily-cable-news-ratings/
 - news | Adweek | 2026-12-17 | Week of Dec. 1 Evening News Ratings: Nightly News Sole Broadcast with Gains | https://www.adweek.com/tvnewser/week-of-dec-1-2026-evening-news-ratings/
+- news | Adweek | 2026-12-17 | Week of Dec 7 Cable News Ratings: Fox News Is Only Network to Grow | https://www.adweek.com/tvnewser/week-of-dec-7-2026-cable-news-ratings/
 - news | Billboard | 2026-12-17 | TikTok Hit With Record Fine From EU Commission for App’s ‘Addictive Design’ | https://www.billboard.com/pro/tiktok-european-commission-fine/
 - news | Billboard | 2026-12-17 | Taylor Swift Sparkles at Brittany Mahomes’ Christmas Party With Other Chiefs WAGs | https://www.billboard.com/music/music-news/taylor-swift-brittany-mahomes-christmas-party-chiefs-wags-1236409084/
 - news | Billboard | 2026-12-17 | Which Songs Topped the Hot R&B/Hip-Hop Songs Chart in 2026? | Billboard News | https://www.billboard.com/video/number-1-songs-hot-rb-hip-hop-songs-chart-2026/
@@ -29,6 +30,16 @@
 - news | Billboard | 2026-12-17 | What Makes a Song Ready for Release? | https://www.billboard.com/culture/product-recommendations/distrokid-how-to-release-music-2026-strategy-online-1236409049/
 - news | Billboard | 2026-12-17 | Travis Scott Surprises USC Students During Finals Week | https://www.billboard.com/music/rb-hip-hop/travis-scott-surprises-usc-students-finals-week-1236409668/
 - news | Billboard | 2026-12-17 | Jung Kook of BTS Reveals Which Music Video Look ‘Is the Closest’ to His ‘Actual Style’ in Real Life | https://www.billboard.com/music/music-news/bts-jung-kook-video-look-closest-to-actual-style-1236409679/
+- news | Billboard | 2026-12-17 | Ye Settles Lawsuit Over Marshall Jefferson Sample on ‘Donda 2’ Song ‘Flowers’ | https://www.billboard.com/pro/kanye-west-settles-lawsuit-marshall-jefferson-sample-donda/
+- news | Billboard | 2026-12-17 | How Many Times Has Ye Been Sued Over Samples? Here’s Every Single Lawsuit He’s Faced. | https://www.billboard.com/lists/kanye-west-ye-sampling-lawsuits-full-list/
+- news | Billboard | 2026-12-18 | Elton John Plays Intimate, Hits-Filled Set at London Spotify Concert: Surprise Duet, Celeb Attendees & More Highlights | https://www.billboard.com/music/concerts/elton-john-concert-spotify-billions-club-live-london-review-1236407806/
+- news | Billboard | 2026-12-18 | James Taylor Breaks Silence After Fire Destroys His Massachusetts Home: ‘Details Are Slowly Coming Into Focus’ | https://www.billboard.com/music/country/james-taylor-breaks-silence-after-fire-destroys-massachusetts-home-1236409768/
+- news | Billboard | 2026-12-18 | 7 Biggest Revelations From ‘Timberlake’ Episode 3 | https://www.billboard.com/lists/justin-timberlake-episode-3-recap-documentary-revelations/
+- news | Billboard | 2026-12-18 | The LOX Spread Holiday Cheer Hosting NYC Luncheon for 50 Formerly Incarcerated Individuals: ‘There’s Always an Opportunity for a Fresh Start’ | https://www.billboard.com/music/rb-hip-hop/the-lox-sei-less-nyc-holiday-luncheon-2026-1236409761/
+- news | Billboard | 2026-12-18 | TikTok Is Obsessed With These Spicy Audio Stories Where the Listener Is the Main Character | https://www.billboard.com/culture/product-recommendations/listen-to-romance-audio-stories-online-free-trial-1236408698/
+- news | Billboard | 2026-12-18 | Alan Jackson’s ‘Last Show’ Live Album Makes Top 10 Debut | https://www.billboard.com/music/chart-beat/alan-jackson-last-show-live-album-top10-chart-debut-1236409837/
+- news | Billboard | 2026-12-18 | Stray Kids, Jeezy with Metro Boomin & More: New Music Friday Guide | https://www.billboard.com/music/music-news/stray-kids-jeezy-metro-boomin-new-music-friday-guide-1236408307/
+- news | Billboard | 2026-12-18 | Morgan Wallen and Ashton Kutcher Set a Friendly Wager for a Very Good Cause | https://www.billboard.com/music/country/morgan-wallen-ashton-kutcher-set-wager-for-football-game-1236409855/
 - news | Deadline | 2026-12-17 | Vizio Continues Push Into Originals With Rom-Com ‘Love On Location’ Starring Vanessa Morgan, Brenton Thwaites & Katharine McPhee | https://deadline.com/2026/12/vizio-love-on-location-vanessa-morgan-katharine-mcphee-1237253277/
 - news | Deadline | 2026-12-17 | ‘Avengers: Doomsday’ Has Already Crossed $101M At Overseas Box Office | https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/
 - news | Deadline | 2026-12-17 | ‘Outlast’ Movie From Neon Based On Horror Video Game Series In Works | https://deadline.com/2026/12/outlast-movie-neon-in-works-1237253215/
@@ -53,6 +64,21 @@
 - news | Deadline | 2026-12-17 | Netflix And FIFA Confirm Streaming Exclusive For 2030 And 2034 World Cup Tournaments | https://deadline.com/2026/12/netflix-fifa-world-cup-rights-2030-2034-1237253586/
 - news | Deadline | 2026-12-17 | Seth Rogen Wants To “Keep Making” ‘The Muppet Show’: “Would Love Nothing More” | https://deadline.com/2026/12/seth-rogen-wants-keep-making-the-muppet-show-1237253606/
 - news | Deadline | 2026-12-17 | Eddie Murphy’s ‘The Chairman’ Gets Peacock Series Order As John-Henry Butterworth & Georgia Lee Take Over As Drama’s Showrunners; Guy Ritchie Newly Aboard As Director-EP | https://deadline.com/2026/12/eddie-murphy-the-chairman-gets-new-showrunners-guy-ritchie-1237253574/
+- news | Deadline | 2026-12-17 | ‘The Gilded Age’ Hits Another Series High Viewership Ahead Of Season 4 Finale On HBO | https://deadline.com/2026/12/the-gilded-age-ratings-viewership-record-episode-407-1237253696/
+- news | Deadline | 2026-12-18 | Letitia Wright Says Marvel Cut “Hella Fight Scenes” From ‘Avengers: Doomsday’ | https://deadline.com/2026/12/letitia-wright-marvel-cut-hella-fight-scenes-avengers-doomsday-1237253735/
+- news | Deadline | 2026-12-18 | Verdict Reached In ‘Scrubs’ Producer Eric Weinberg’s Multiple Rape & Sex Crimes Trial | https://deadline.com/2026/12/scrubs-producer-rape-trial-to-jury-1237244548/
+- news | Deadline | 2026-12-18 | Joy Behar Taking A Step Back From ‘The View’ Amid Shoulder Recovery: “I’ll Be Here Once In A While, But Not Every Day” | https://deadline.com/2026/12/joy-behar-step-back-the-view-shoulder-recovery-1237253813/
+- news | Deadline | 2026-12-18 | Robert Pattinson & Matt Reeves Remaking ‘The Hidden’ 1987 Sci-Fi Thriller | https://deadline.com/2026/12/robert-pattinson-remaking-the-hidden-matt-reeves-1237253859/
+- news | Deadline | 2026-12-18 | How Many Post-Credit Scenes Does ‘Avengers: Doomsday’ Have? | https://deadline.com/2026/12/avengers-doomsday-post-credit-scene-explained-savage-land-1237252656/
+- news | Deadline | 2026-12-18 | ‘SNL’ Promo: It Seems Timothée Chalamet Is Still Bitter About Not Winning An Oscar | https://deadline.com/2026/12/snl-promo-timothee-chalamet-oscar-1237253898/
+- news | Deadline | 2026-12-18 | Aaron Taylor-Johnson Learned To “Walk On All Fours” For ‘Werwulf’, “Didn’t Speak A Single Word” For Six Weeks | https://deadline.com/2026/12/aaron-taylor-johnson-learned-walk-all-fours-werwulf-1237253935/
+- news | Deadline | 2026-12-18 | Donnie Wahlberg Mourns Death Of ‘Blue Bloods’ Makeup Artist Nicole Cerro: “Truly A Special Person” | https://deadline.com/2026/12/donnie-wahlberg-mourns-death-blue-bloods-makeup-artist-1237253957/
+- news | Deadline | 2026-12-18 | ‘Avengers: Doomsday’ Russos On Robert Downey Jr.’s “Fine Line” Portrayal As Hero & Villain; Also Who’s More Evil: Thanos Or Doom? | https://deadline.com/2026/12/avengers-doomsday-russo-brothers-interview-1237253814/
+- news | Deadline | 2026-12-18 | ‘Avengers: Doomsday’ Conquers All-Time Preview Record With $72M+ U.S.; ‘Dune 3’ Rises To $19M+ – Box Office Update | https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/
+- news | Deadline | 2026-12-18 | Elizabeth Holmes Vows “Now You Can See Everything” In Latest Bid To Repeal Fraud Conviction | https://deadline.com/2026/12/elizabeth-holmes-fraud-filing-you-can-see-everything-film-1237254061/
+- news | Digiday | 2026-12-18 | How THC brands are pivoting following the federal hemp ban | https://digiday.com/marketing/how-thc-brands-are-pivoting-following-the-federal-hemp-ban/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-18 | Omnicom Media and consultancy Credera dig into consumer shift and marketer reactions to agents | https://digiday.com/media-buying/omnicom-media-and-consultancy-credera-dig-into-consumer-shift-and-marketer-reactions-to-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-18 | Future of Marketing Briefing: The year in soundbites, wrapped | https://digiday.com/marketing/the-future-of-marketing-briefing-the-year-in-soundbites-wrapped/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
 - news | Music Ally | 2026-12-17 | Zee acquires majority stake in events company White Fox | https://musically.com/2026/12/17/zee-acquires-majority-stake-in-events-company-white-fox/
 - news | Music Ally | 2026-12-17 | These were the most exported Indian songs on Spotify during 2026 | https://musically.com/2026/12/17/these-were-the-most-exported-indian-songs-on-spotify-during-2026/
 - news | Music Ally | 2026-12-17 | Indian acts Gini, King and Ranj x Clifr join Hybe’s superfan platform Weverse | https://musically.com/2026/12/17/indian-acts-gini-king-and-ranj-x-clifr-join-hybes-superfan-platform-weverse/
@@ -87,11 +113,17 @@
 - news | Nieman Lab | 2026-12-17 | Journalists will rethink the categories of “liberal” and “the left” | https://www.niemanlab.org/2026/12/journalists-will-rethink-the-categories-of-liberal-and-the-left/
 - news | Nieman Lab | 2026-12-17 | Fact-checkers get the AI programmer treatment | https://www.niemanlab.org/2026/12/fact-checkers-get-the-ai-programmer-treatment/
 - news | Podnews | 2026-12-17 | Consistent badges and buttons to promote your show | https://podnews.net/update/buttons-and-badges
+- news | Social Media Today | 2026-12-17 | TikTok adds holiday personalization features | https://www.socialmediatoday.com/news/tiktok-adds-holiday-personalization-features/886268/
+- news | Social Media Today | 2026-12-17 | EU Commission levies $2B fine against TikTok | https://www.socialmediatoday.com/news/eu-commission-levies-2b-fine-against-tiktok/886269/
+- news | Social Media Today | 2026-12-17 | LinkedIn is letting members list their influences | https://www.socialmediatoday.com/news/linkedin-is-letting-members-list-their-influences/886270/
+- news | Social Media Today | 2026-12-17 | X Money is now available to all US users | https://www.socialmediatoday.com/news/x-money-is-now-available-to-all-us-users/886271/
+- news | Social Media Today | 2026-12-17 | Snapchat wants to scan devices for user information | https://www.socialmediatoday.com/news/snapchat-wants-to-scan-devices-for-user-information/886272/
 - news | The Ankler | 2026-12-17 | ☀️ Cable Biz Bankruptcy; ABC Gets Kimmel 💰 Cuts | https://theankler.com/cable-biz-bankruptcy-kimmel-cut/
 - news | The Ankler | 2026-12-17 | 🎧 Netflix’s $4B Soccer Aftershock; Skydance Buyout Stampede | https://theankler.com/netflixs-4b-soccer-aftershock-skydance-buyout-stampede/
 - news | The Ankler | 2026-12-17 | Marvel’s New Avengers: Kai Cenat, MrBeast and Young Clippers | https://theankler.com/avengers-doomsday-marketing-clipping-kai-cenat/
 - news | The Ankler | 2026-12-17 | Hollywood Won’t Quit Tom Cruise’s ‘Digger’ | https://theankler.com/hollywood-wont-quit-tom-cruises-digger/
 - news | The Ankler | 2026-12-17 | 7 Hard Lessons From 2026 (aka, Let’s Not Do This Again) | https://theankler.com/7-hard-lessons-from-2026-aka-lets-not-do-this-again/
+- news | The Ankler | 2026-12-17 | Exclusive: YouTube Plots 5-State Lobbying Blitz; Night’s Prez Exits | https://theankler.com/youtube-lobbying-creator-tax-credits/
 - news | TheWrap | 2026-12-17 | Jimmy Fallon Pokes Fun at Trump for Saying America’s On an Incline: ‘Well, Something Is in Decline’ | https://www.thewrap.com/creative-content/tv-shows/jimmy-fallon-trump-impression-g20-summit-the-tonight-show/
 - news | TheWrap | 2026-12-17 | Glen Powell’s ‘Chad Powers’ Lands 3rd and Final Season at Hulu | https://www.thewrap.com/creative-content/tv-shows/glen-powell-chad-powers-season-3-renewal-hulu/
 - news | TheWrap | 2026-12-17 | FCC Approves Updated Ownership Rules for Local TV, Radio Broadcasters | https://www.thewrap.com/industry-news/public-policy-legal/fcc-local-tv-radio-broadcaster-ownership-rule-update-approved/
@@ -112,6 +144,21 @@
 - news | TheWrap | 2026-12-17 | Simu Liu Denies Rumors of an ‘Avengers: Doomsday’ Co-Star Everyone Hated: ‘Literally No One’ | https://www.thewrap.com/creative-content/movies/simu-liu-denies-hating-avengers-doomsday-actor-blames-anthony-mackie/
 - news | TheWrap | 2026-12-17 | Eddie Murphy’s ‘The Chairman’ Gets Series Order at Peacock, John-Henry Butterworth and Georgia Lee Join as Showrunners | https://www.thewrap.com/creative-content/tv-shows/eddie-murphy-the-chairman-peacock-series-order-new-showrunners/
 - news | TheWrap | 2026-12-17 | ‘The Gilded Age’ Captures New Series High With 5.4 Million Viewers for Season 4 Penultimate Episode | https://www.thewrap.com/creative-content/tv-shows/the-gilded-age-season-4-new-series-high-penultimate-episode/
+- news | TheWrap | 2026-12-17 | Chris Noth Confirms He’s the Subject of ‘Deeply Offensive’ Essay Alleging Extramarital Affair | https://www.thewrap.com/culture-lifestyle/culture/chris-noth-confirms-he-is-substack-subject-affair-with-harvard-student/
+- news | TheWrap | 2026-12-17 | Washington Post CEO Touts 600,000 New Paid Subscribers After Year of Sweeping Layoffs | https://www.thewrap.com/media-platforms/journalism/washington-post-600000-new-paid-subscribers-2026/
+- news | TheWrap | 2026-12-17 | Here’s How ‘Avengers: Doomsday’ Pays Tribute to Patrick Stewart | https://www.thewrap.com/creative-content/movies/avengers-doomsday-patrick-stewart-tribute/
+- news | TheWrap | 2026-12-17 | Nancy Mace Rips Trump Over Epstein Files Act Veto, Says He’d ‘Burn’ DOJ Down If Ivanka Were a Victim | https://www.thewrap.com/media-platforms/politics/nancy-mace-slams-trump-over-epstein-files-act-veto/
+- news | TheWrap | 2026-12-18 | Aaron Taylor-Johnson Didn’t Speak for 6 Weeks to Prepare for ‘Werwulf’: ‘Utter Darkness’ | https://www.thewrap.com/creative-content/movies/aaron-taylor-johnson-didnt-speak-for-6-weeks-preparing-for-werwulf/
+- news | TheWrap | 2026-12-18 | ‘Narnia’ Petition Seeks to Recast Meryl Streep’s Aslan With Male Actor | https://www.thewrap.com/creative-content/movies/narnia-petition-recast-meryl-streeps-aslan/
+- news | TheWrap | 2026-12-18 | Elizabeth Holmes Files Motion to Vacate 2022 Fraud Conviction | https://www.thewrap.com/industry-news/public-policy-legal/elizabeth-holmes-files-motion-to-vacate-2022-fraud-conviction/
+- news | TheWrap | 2026-12-18 | Justin Timberlake Reveals He Was Sexually Abused As a Toddler: ‘It’s Still a Blur’ | https://www.thewrap.com/culture-lifestyle/culture/justin-timberlake-reveals-he-was-sexually-abused-as-a-toddler/
+- news | TheWrap | 2026-12-18 | Trump Pins GOP Revolt on ‘Epstein Yips’ After Veto Override, Says He Has ‘Nothing to Hide’ | https://www.thewrap.com/media-platforms/politics/trump-pins-gop-revolt-on-epstein-yips-after-veto-override/
+- news | TheWrap | 2026-12-18 | Kimmel Claims ‘MAGA Fever Has Finally Broken’ After GOP Overrides Trump’s Veto | https://www.thewrap.com/creative-content/tv-shows/kimmel-claims-maga-fever-has-finally-broken-after-gop-overrides-trumps-veto/
 - news | Tubefilter | 2026-12-17 | In 2027, buyers are expected to ask AI for advice — and the AI models are expected to ask YouTube | https://www.tubefilter.com/2026/12/17/precisify-insights-2027-predictions-ai-referral-youtube/
+- news | Tubefilter | 2026-12-17 | More ads are coming to Roblox, and measurement technology is coming with them | https://www.tubefilter.com/2026/12/17/more-ads-are-coming-to-roblox-and-measurement-technology-is-coming-with-them/
+- news | Tubefilter | 2026-12-17 | The EU just fined TikTok $2 billion. TikTok says it’s a “political decision.” | https://www.tubefilter.com/2026/12/17/european-commission-tiktok-two-billion-dollar-fine/
+- news | Tubefilter | 2026-12-18 | As sponsored post rates rose in 2026, the biggest creators got the biggest raises | https://www.tubefilter.com/2026/12/17/sponsored-post-rates-influencer-marketing-upfluence/
+- news | Tubefilter | 2026-12-18 | Tamara Joseph publishes 34-page document about the Ethan Klein affair, as he returns to H3 Podcast’s YouTube channel alone | https://www.tubefilter.com/2026/12/17/tamara-joseph-ethan-klein-h3h3productions-hila-klein-h3-podcast-affair/
+- news | Tubefilter | 2026-12-18 | Fox Creator Studios is turning brands into “co-stars” for a new slate of shows starring Food Theorists, Emelia Hartford, SPEEED, and more | https://www.tubefilter.com/2026/12/17/fox-creator-studios-speeed-emelia-hartford-josh-richards-branded-shows-att-dodge-toyota-modelo-creator-ads/
 - official | YouTube Blog | 2026-12-16 | YouTube AAPI Gala honors Lilly Singh and Watcher creators Ryan Bergara and Steven Lim | https://blog.youtube/news-and-events/youtube-aapi-gala-lilly-singh-watcher/
 - official | YouTube Blog | 2026-12-17 | Inside The Human Element, Johnny Harris’s new documentary series | https://blog.youtube/creator-and-artist-stories/johnny-harris-human-element-interview/

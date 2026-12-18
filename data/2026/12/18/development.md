@@ -1,11 +1,14 @@
-# development — 2026-12-18 (Tokyo) — 29 items
+# development — 2026-12-18 (Tokyo) — 32 items
 # kind | source | published | title | link
 
+- blog | GitHub Blog | 2026-12-17 | How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day | https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/
 - official | GitHub Changelog | 2026-12-17 | GitHub Code Quality checks billing before you enable it | https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/
 - official | GitHub Changelog | 2026-12-17 | Secret risk assessments now show enterprise public leaks | https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/
 - official | GitHub Changelog | 2026-12-17 | Customize GitHub Copilot in the cloud with dotfiles | https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/
 - official | GitHub Changelog | 2026-12-17 | Rerun checks and manage reviews from pull request Overview | https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/
 - official | GitHub Changelog | 2026-12-17 | List GitHub Code Quality findings with the GitHub MCP server | https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/
+- official | GitHub Changelog | 2026-12-18 | GitHub Copilot app versions now available in the usage metrics API | https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/
+- official | GitHub Changelog | 2026-12-18 | Corrected VS Code agent counts in Copilot usage metrics | https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/
 - news | InfoQ | 2026-12-17 | Cisco and OpenAI Launch Shirudo for Runtime Vulnerability Protection | https://www.infoq.com/news/2026/12/cisco-openai-shirudo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
 - news | InfoQ | 2026-12-17 | Human Advantages of Technology Teams in the Age of AI | https://www.infoq.com/news/2026/12/human-tech-teams-AI/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
 - news | InfoQ | 2026-12-17 | TanStack Start 1.0 Ships as Stable, Pitching Explicit APIs and 5.5x SSR Throughput Gains | https://www.infoq.com/news/2026/12/tanstack-start-v1-stable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global

@@ -1,4 +1,4 @@
-# world — 2026-12-18 (Tokyo) — 191 items
+# world — 2026-12-18 (Tokyo) — 240 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-17 | Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia | https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss
@@ -60,6 +60,25 @@
 - news | Al Jazeera | 2026-12-17 | New climate fund approves first tranche of $84m for five countries | https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss
 - news | Al Jazeera | 2026-12-18 | Iran war live: Eight oil tankers hit in Hormuz in record single-day toll | https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss
 - news | Al Jazeera | 2026-12-18 | Egypt signs agreement with Board of Peace, Gaza body for police training | https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds | https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Republicans defy Trump and override veto to release Epstein files | https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity | https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Canada suggests Iran link to Toronto shootings, offers few details | https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Argentinian court eases house arrest conditions for ex-President Kirchner | https://www.aljazeera.com/news/2026/12/18/argentinian-court-eases-house-arrest-conditions-for-ex-president-kirchner?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Rescue teams search for survivors after deadly landslide in Peru | https://www.aljazeera.com/video/newsfeed/2026/12/18/rescue-teams-search-for-survivors-after-deadly-landslide-in-peru?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | How do New York’s juvenile justice laws apply to the case of Jacky Liang? | https://www.aljazeera.com/news/2026/12/18/how-do-new-yorks-juvenile-justice-laws-apply-to-the-case-of-jacky-liang?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Zimbabwe’s diamond crisis leaves workers unpaid and families struggling | https://www.aljazeera.com/news/2026/12/18/zimbabwes-diamond-crisis-leaves-workers-unpaid-and-families-struggling?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Romania says it foiled multiple Russian-linked sabotage attempts | https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Cuba strengthens defences as US military pressure mounts | https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Israelis block roads in violent anti-government protests | https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Luigi Mangione to be sentenced for killing US health chief: What to expect | https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Europe’s far-right movements are gaining power. Can they work together? | https://www.aljazeera.com/news/2026/12/18/europes-far-right-movements-are-gaining-power-can-they-work-together?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Hundreds left homeless by deadly flooding in Tanzania’s Dar es Salaam | https://www.aljazeera.com/video/newsfeed/2026/12/18/hundreds-left-homeless-by-deadly-flooding-in-tanzanias-dar-es-salaam?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | How much can a stadium change in 50 years? | https://www.aljazeera.com/video/newsfeed/2026/12/18/how-much-can-a-stadium-change-in-50-years?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Can AI Break the Locks Protecting Your Data? | https://www.aljazeera.com/video/newsfeed/2026/12/18/can-ai-break-the-locks-protecting-your-data?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Beyond the journey: Why migrants matter for MENA’s development | https://www.aljazeera.com/opinions/2026/12/18/beyond-the-journey-why-migrants-matter-for-menas-development?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | JD Vance is wrong about the NHS | https://www.aljazeera.com/opinions/2026/12/18/jd-vance-is-wrong-about-the-nhs?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | FIFA confirms Netflix wins US broadcasting rights for 2030, 2034 World Cups | https://www.aljazeera.com/sports/2026/12/18/fifa-world-cup-2030-2034-netflix-broadcasting-rights-united-states-fox?traffic_source=rss
 - news | BBC Asia | 2026-12-17 | Philippines' Sara Duterte has been impeached - what happens next? | https://www.bbc.co.uk/news/videos/cr20vvnp85nzo?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-17 | US lawmakers vote to ban Chinese vehicle sales until 2042 | https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-17 | Former fighter pilot extradited from Australia to face charges in US | https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss
@@ -79,13 +98,20 @@
 - news | BBC World | 2026-12-17 | At least 13 killed by mudslide in Peruvian Andes | https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-17 | Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry | https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-17 | New Epstein files bill becomes law after US Congress overrides Trump veto | https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-18 | Amazon versus Walmart – the race for faster delivery | https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-18 | 'His death is still in my mind' - survivors recount horror of Nigeria communal attacks | https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-18 | 'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking | https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-18 | Tragedy of a social media moderator in Spain and her family's fight for justice | https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-18 | Board of Peace and Cairo sign deal to train new Gaza police force in Egypt | https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-16 | Could Trump push for military intervention in Cuba? | https://www.dw.com/en/could-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-17 | South African refugees in US live between hope and regret | https://www.dw.com/en/south-african-refugees-in-us-live-between-hope-and-regret/a-80247126?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-17 | Is China's AI boom starting to show signs of being a bubble? | https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-17 | India's energy security faces major test amid Middle East conflict | https://www.dw.com/en/india-s-energy-security-faces-major-test-amid-middle-east-conflict/a-80254853?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-17 | Companies exploit lack of labor rights for remote workers in Pakistan | https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-17 | ECB raises interest rates again amid Iran war energy inflation | https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-17 | US Congress overrides Trump's veto of Epstein files bill | https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-17 | Israel-Syria security deal in high demand, but details still unclear | https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-18 | A reset of diplomatic ties between the EU and the AES? | https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-aes/a-80230135?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-17 | 🔴 Watch live: France pays tribute to Holocaust survivor Ginette Kolinka | https://www.france24.com/en/france/20261217-holocaust-survivor-ginette-kolinka-s-grandson-to-skip-tribute-over-le-pen-party-attendance
 - news | France 24 | 2026-12-17 | With time running out, UN Security Council fails to break deadlock over UN chief | https://www.france24.com/en/video/20261217-with-time-running-out-un-security-council-fails-to-break-deadlock-over-un-chief
 - news | France 24 | 2026-12-17 | Israeli strike kills 4 Nepalese peacekeepers at UN facility in Syria | https://www.france24.com/en/video/20261217-israeli-strike-kills-4-nepalese-peacekeepers-at-un-facility-in-syria
@@ -134,6 +160,9 @@
 - news | France 24 | 2026-12-17 | Spanish police raid Vox headquarters in EU fraud investigation | https://www.france24.com/en/europe/20261217-spanish-police-raid-vox-headquarters-in-eu-fraud-investigation
 - news | France 24 | 2026-12-17 | Trump backs hypothetical Vance-Rubio joint ticket for 2028 presidential election | https://www.france24.com/en/americas/20261217-trump-backs-hypothetical-vance-rubio-joint-ticket-for-2028-presidential-election
 - news | France 24 | 2026-12-17 | Members of Cuba’s government seek US help to leave country, official says | https://www.france24.com/en/americas/20261217-members-of-cuba-government-seek-us-help-to-leave-country-official-says
+- news | France 24 | 2026-12-18 | Zelensky accuses Trump of 'taking Russia's side' after meeting EU chiefs | https://www.france24.com/en/europe/20261218-zelensky-accuses-trump-of-taking-russia-side-after-meeting-eu-chiefs
+- news | France 24 | 2026-12-18 | Australia inquiry finds no intelligence failure before Bondi attack | https://www.france24.com/en/australia/20261218-australia-inquiry-finds-no-intelligence-failure-before-bondi-attack
+- news | France 24 | 2026-12-18 | Spain: Real Madrid beat Real Ávila 3-1 to reach Copa del Rey last 16 | https://www.france24.com/en/tv-shows/sports/20261218-spain-real-madrid-beat-real-%C3%A1vila-3-1-to-reach-copa-del-rey-last-16
 - news | NPR World | 2026-12-17 | Amid U.S. pressure, Cuba agrees to release over 700 prisoners | https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners
 - news | NPR World | 2026-12-17 | Is Cuba next? Trump ramps up pressure on Havana | https://www.npr.org/2026/12/17/nx-s1-6081561/cuba-us-venezuela-castro-trump-rubio
 - news | NPR World | 2026-12-17 | Four states are suing AI giants. New Mexico's attorney general explains why | https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez
@@ -157,6 +186,11 @@
 - news | New York Times World | 2026-12-17 | How Polluters Have Gone Unpunished Under Trump | https://www.nytimes.com/2026/12/17/climate/trump-pollution-epa.html
 - news | New York Times World | 2026-12-17 | Half a Century of Punk | https://www.nytimes.com/2026/12/17/world/punk-music-global-epstein-files.html
 - news | New York Times World | 2026-12-17 | Morocco Names Its First Ambassador to Israel, Prompting Praise and Outrage | https://www.nytimes.com/2026/12/17/world/middleeast/morocco-ambassador-israel.html
+- news | New York Times World | 2026-12-18 | Nigeria Faces Second Widespread Blackout in 24 Hours | https://www.nytimes.com/2026/12/17/world/africa/nigeria-energy-blackouts.html
+- news | New York Times World | 2026-12-18 | Germany Is Set to Give Vast New Powers to Intelligence Agencies | https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html
+- news | New York Times World | 2026-12-18 | Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset | https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html
+- news | New York Times World | 2026-12-18 | Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms | https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html
+- news | New York Times World | 2026-12-18 | What to Know About the Air India Flight 171 Crash Investigation | https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html
 - news | The Economist: The world this week | 2026-12-17 | Cartoon: Putin continues to challenge reality | https://www.economist.com/the-world-this-week/2026/12/17/cartoon-putin-continues-to-challenge-reality
 - news | The Economist: The world this week | 2026-12-17 | The world this year 2026 | https://www.economist.com/the-world-this-week/2026/12/17/the-world-this-year-2026
 - news | The Guardian World | 2026-12-17 | Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws | https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws
@@ -188,6 +222,21 @@
 - news | The Guardian World | 2026-12-17 | Higher benefits will go to people who have paid into system under Burnham’s plan | https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan
 - news | The Guardian World | 2026-12-17 | Burnham plan to abolish Lords prompts concern from Buckingham Palace | https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace
 - news | The Guardian World | 2026-12-17 | Egypt to train new police force in Gaza after deal with Trump’s Board of Peace | https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump
+- news | The Guardian World | 2026-12-18 | Two Iranian men jailed for spying on UK-based journalists | https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists
+- news | The Guardian World | 2026-12-18 | US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan | https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate
+- news | The Guardian World | 2026-12-18 | Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines | https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks
+- news | The Guardian World | 2026-12-18 | Rare crocodile attack at Queensland’s popular Fitzroy Island leaves woman in hospital | https://www.theguardian.com/environment/2026/dec/18/woman-bitten-by-crocodile-attack-fitzroy-island-qld
+- news | The Guardian World | 2026-12-18 | Victoria police investigating new Liberal MP over allegations he groomed a teenager | https://www.theguardian.com/australia-news/2026/dec/18/victorian-liberal-mp-grooming-allegations-teenager-police-investigation-ntwnfb
+- news | The Guardian World | 2026-12-18 | Traffic on UK roads expected to peak on Friday as Christmas getaway begins | https://www.theguardian.com/uk-news/2026/dec/18/traffic-britain-motorways-peak-christmas
+- news | The Guardian World | 2026-12-18 | Women’s shelters in AfD-run German state fear for future despite funding U-turn | https://www.theguardian.com/world/2026/dec/18/womens-shelters-afd-state-fear-funding
+- news | The Guardian World | 2026-12-18 | Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia | https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine
+- news | The Guardian World | 2026-12-18 | Angus Taylor says antisemitism royal commission report ‘not good enough’ as peak Jewish group welcomes findings | https://www.theguardian.com/australia-news/2026/dec/18/angus-taylor-royal-commission-report-antisemitism-social-cohesion-bondi-attack-ntwnfb
+- news | The Guardian World | 2026-12-18 | India coalmine explosion kills 42 as toxic gases impede rescue mission | https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission
+- news | The Guardian World | 2026-12-18 | Extinction fears for endangered birds grow after rocket launch site approved in SA conservation area | https://www.theguardian.com/australia-news/2026/dec/18/extinction-fears-endangered-birds-southern-launch-whalers-way-orbital-launch-complex-sa
+- news | The Guardian World | 2026-12-18 | Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free | https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work
+- news | The Guardian World | 2026-12-18 | Billionaire’s £40m land gift paves way for vast rewilding reserve in Scotland | https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland
+- news | The Guardian World | 2026-12-18 | Plenty to cheer for climate in 10-year plan but key questions left unanswered | https://www.theguardian.com/environment/2026/dec/18/10-year-plan-climate-environment-nature
+- news | The Guardian World | 2026-12-18 | ‘It will be a tough day. You will be tired’: long shifts and low pay in the UK’s Chinese warehouses | https://www.theguardian.com/business/2026/dec/18/shifts-pay-uk-chinese-warehouses
 - official | UN News | 2026-12-17 | Security Council LIVE: From Golan to Gaza, Middle East remains on edge | https://news.un.org/feed/view/en/story/2026/12/1169019
 - official | UN News | 2026-12-17 | UN rights chief warns of humanitarian catastrophe in besieged Taiz | https://news.un.org/feed/view/en/story/2026/12/1169020
 - official | UN News | 2026-12-17 | Security Council LIVE: Bringing peacekeepers’ killers to justice | https://news.un.org/feed/view/en/story/2026/12/1169024

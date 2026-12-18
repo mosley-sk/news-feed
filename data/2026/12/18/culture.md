@@ -1,4 +1,4 @@
-# culture — 2026-12-18 (Tokyo) — 79 items
+# culture — 2026-12-18 (Tokyo) — 96 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-17 | The more smart glasses I try, the more I think Apple Vision Pro got it right the first time | https://mashable.com/tech/opinion-apple-vision-pro-got-it-right
@@ -40,6 +40,15 @@
 - news | Mashable | 2026-12-17 | Netflixs The Sticks revives debate over turning real-life tragedy into TV | https://mashable.com/life/netflix-the-sticks-humboldt-broncos-backlash
 - news | Mashable | 2026-12-17 | Samsung is reportedly developing the Galaxy Trifold 2 with wider display | https://mashable.com/tech/samsung-galaxy-trifold-2-wider-display-rumor-leak
 - news | Mashable | 2026-12-17 | Anthropic asks scientists to put Claudes biology ideas to the test | https://mashable.com/tech/anthropic-claude-conjectures-biology-grants
+- news | Mashable | 2026-12-18 | Dune: Part Three ending, explained: Why does Paul walk into the desert? | https://mashable.com/entertainment/dune-part-three-ending-explainer-why-does-paul-walk-into-the-desert
+- news | Mashable | 2026-12-18 | Dune: Part Three gholas, explained: How, exactly, is Duncan Idaho back? | https://mashable.com/entertainment/dune-part-three-duncan-idaho-hayt-ghola-bene-tleilax-explainer
+- news | Mashable | 2026-12-18 | Heres what happens in Avengers: Doomsdays exclusive post-credits scene | https://mashable.com/entertainment/avengers-doomsday-end-credits-scene-infinity-vision
+- news | Mashable | 2026-12-18 | Avengers: Doomsday ending explained: Yes, the MCU really just did that | https://mashable.com/entertainment/avengers-doomsday-ending-explainer-tony-stark
+- news | Mashable | 2026-12-18 | NYT Connections hints today: Meanings for each word for Dec. 18, 2026 | https://mashable.com/entertainment/nyt-connections-hints-meanings-december-18-2026
+- news | Mashable | 2026-12-18 | NYT Connections hints today: Clues, answers for December 18, 2026 | https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-18-2026
+- news | Mashable | 2026-12-18 | NYT Strands hints, answers for December 18, 2026 | https://mashable.com/entertainment/strands-nyt-hint-december-18-2026
+- news | Mashable | 2026-12-18 | Wordle today: Answer, hints for December 18, 2026 | https://mashable.com/entertainment/wordle-today-answer-december-18-2026
+- news | Mashable | 2026-12-18 | Hurdle hints and answers for December 18, 2026 | https://mashable.com/entertainment/hurdle-hints-answers-december-18-2026
 - news | Polygon | 2026-12-17 | When to Take a Bathroom Break During 'Avengers: Doomsday' Without Missing Anything Big | https://www.polygon.com/avengers-doomsdays-funniest-joke-is-your-cue-to-use-the-restroom/
 - news | Polygon | 2026-12-17 | The Game Awards 2026 Officially Set Massive New Viewership Record | https://www.polygon.com/game-awards-tga-2026-viewers-numbers/
 - news | Polygon | 2026-12-17 | All Cheat Codes in GTA 6 | https://www.polygon.com/gta-6-cheat-codes-list-unlock/
@@ -80,3 +89,11 @@
 - news | Rolling Stone | 2026-12-17 | 50 Years of Gilberto Santa Rosa: Salsa Legend Announces Tour, New EPs, and a Musical | https://www.rollingstone.com/music/music-latin/gilberto-santa-rosa-tour-new-music-interview-1235678472/
 - news | Rolling Stone | 2026-12-17 | Olivia Rodrigo Announces Third Man Records Live Album | https://www.rollingstone.com/music/music-news/olivia-rodrigo-third-man-records-live-album-book-of-love-1235678644/
 - news | Rolling Stone | 2026-12-17 | ‘People Can Relate to the Truth’: Mississippi Blues Trail Marks 20 Years | https://www.rollingstone.com/music/music-features/mississippi-blues-trail-bucket-list-tourism-1235677568/
+- news | Rolling Stone | 2026-12-17 | Man Pleads Guilty After Using Morgan Wallen Concert as a Bathroom | https://www.rollingstone.com/music/music-country/morgan-wallen-man-pleads-guilty-public-urination-concert-1235678740/
+- news | Rolling Stone | 2026-12-17 | Rihanna Recounts Harrowing Shooting in Grand Jury Testimony: ‘My Spirit Just Fell Out of My Body’ | https://www.rollingstone.com/music/music-news/rihanna-testimony-shooting-grand-jury-1235678612/
+- news | Rolling Stone | 2026-12-17 | 20+ Stocking Stuffers So Good, They Might Outshine the Gifts Under the Tree | https://www.rollingstone.com/product-recommendations/gift-guide/best-stocking-stuffers-to-buy-online-2026-get-fast-delivery-1235678051/
+- news | Rolling Stone | 2026-12-17 | Watch Elton John Bring Out Lola Young for Surprise ‘Don’t Go Breaking My Heart’ Duet in London | https://www.rollingstone.com/music/music-news/elton-john-lola-young-perform-dont-go-breaking-my-heart-1235678715/
+- news | Rolling Stone | 2026-12-18 | Justin Timberlake Reveals He Was Abused as a Child: ‘I Didn’t Know How to Process’ It | https://www.rollingstone.com/music/music-news/justin-timberlake-child-abuse-victim-allegations-1235676772/
+- news | Rolling Stone | 2026-12-18 | Justin Timberlake Felt Britney Spears’ Abortion Story Was ‘Weaponized Against’ Him | https://www.rollingstone.com/music/music-news/justin-timberlake-britney-spears-abortion-memoir-hurt-him-1235676764/
+- news | Rolling Stone | 2026-12-18 | Lizzo Sued by Big Freedia for Allegedly Using Her Music and Voice Without Permission | https://www.rollingstone.com/music/music-news/lizzo-sued-big-freedia-gin-in-my-system-1235678854/
+- news | Rolling Stone | 2026-12-18 | Madonna Releases ‘School’ Remix With a Little Help From Kaytranada | https://www.rollingstone.com/music/music-news/madonna-school-remix-kaytranada-1235678996/

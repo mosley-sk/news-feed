@@ -1,4 +1,4 @@
-# film — 2026-12-18 (Tokyo) — 56 items
+# film — 2026-12-18 (Tokyo) — 77 items
 # kind | source | published | title | link
 
 - news | IndieWire | 2026-12-17 | ‘Unaccustomed Earth’ Review: Netflix’s Cozy Cancer Romance Courts Everyone and No One at Once | https://www.indiewire.com/criticism/shows/unaccustomed-earth-review-netflix-series-cancer-romance-1235236221/
@@ -15,6 +15,10 @@
 - news | IndieWire | 2026-12-17 | IndieWire’s ‘Screen Talk’ Podcast Hosts Reveal Their Top 10 Films of 2026 | https://www.indiewire.com/features/podcast/screen-talk-podcast-top-10-films-2026-1235237741/
 - news | IndieWire | 2026-12-17 | I Watched 12 Free Episodes of Horrible AI Clark Gable So You Don’t Have to | https://www.indiewire.com/features/commentary/ai-clark-gable-bettie-page-microdrama-bad-1235237578/
 - news | IndieWire | 2026-12-17 | The Producers Behind ‘Elsinore’ and ‘A Talent for Murder’ Are Always Ready to Take a Gamble | https://www.indiewire.com/awards/industry/producers-elsinore-a-talent-for-murder-oscars-interview-1235237704/
+- news | IndieWire | 2026-12-18 | How ‘Digger’ Used Sound to Separate Its Two Worlds — Watch | https://www.indiewire.com/features/craft/digger-sound-editor-craft-roundtables-1235237653/
+- news | IndieWire | 2026-12-18 | The ‘Michael’ Editor Explains How He Kept Audiences Engaged After Losing Half the Movie — Watch | https://www.indiewire.com/features/craft/michael-editor-craft-roundtables-1235237695/
+- news | IndieWire | 2026-12-18 | Why the Editing in ‘La Bola Negra’ Couldn’t Be ‘Invisible’ Across the Film’s Three Timelines — Watch | https://www.indiewire.com/features/craft/la-bola-negra-editing-craft-roundtables-1235237830/
+- news | IndieWire | 2026-12-18 | ‘Josephine’ Editing Leaned Into the Unscripted to Capture an 8-Year-Old’s Traumatized Descent — Watch | https://www.indiewire.com/features/craft/josephine-editor-craft-roundtables-1235237849/
 - news | RogerEbert.com reviews | 2026-12-17 | The Great Performances of 2026, Part One | https://www.rogerebert.com/features/the-great-performances-of-2026-part-one
 - news | RogerEbert.com reviews | 2026-12-17 | Netflix’s “Unaccustomed Earth” Is a Cop-out of Stunning Proportions | https://www.rogerebert.com/streaming/unaccustomed-earth-jhumpa-lahiri-freida-pinto-netflix-tv-review-2026
 - news | The Hollywood Reporter | 2026-12-17 | How to Watch 2026 NCAA Women’s Volleyball Finals Streaming Online for Free | https://www.hollywoodreporter.com/tv/tv-news/watch-ncaa-womens-volleyball-championship-final-2026-stream-1236779289/
@@ -37,6 +41,14 @@
 - news | The Hollywood Reporter | 2026-12-17 | Netflix Pledges Free Access to 2030 World Cup via Watch Parties as Sports Mega Deal Becomes Official | https://www.hollywoodreporter.com/tv/tv-news/netflix-pledges-free-access-world-cup-watch-parties-deal-1236779521/
 - news | The Hollywood Reporter | 2026-12-17 | ‘Survivor’ Season 51 Winner on the Art of Hiding in Plain Sight | https://www.hollywoodreporter.com/tv/tv-features/survivor-season-51-winner-sharonda-interview-1236779476/
 - news | The Hollywood Reporter | 2026-12-17 | Editors’ Picks: Olivia Rodrigo, Noah Kahan, Don Toliver and More of Our Favorite Albums of 2026 | https://www.hollywoodreporter.com/lists/thr-music-editors-picks-favorite-albums-2026/
+- news | The Hollywood Reporter | 2026-12-17 | Eddie Murphy Drama ‘The Chairman’ a Go at Peacock With New Showrunners, Guy Ritchie Directing | https://www.hollywoodreporter.com/tv/tv-news/eddie-murphy-the-chairman-peacock-series-order-1236779679/
+- news | The Hollywood Reporter | 2026-12-17 | Inside the Official World Cup Doc: Fans, Mbappé and a Viral Moment Filmed on an iPhone | https://www.hollywoodreporter.com/movies/movie-features/inside-disney-plus-fifa-world-cup-doc-director-oliver-stone-1236779162/
+- news | The Hollywood Reporter | 2026-12-17 | Streaming Ratings: ‘The Hunting Wives’ Gets Back on Top | https://www.hollywoodreporter.com/tv/tv-news/streaming-ratings-nov-30-dec-6-2026-1236779475/
+- news | The Hollywood Reporter | 2026-12-18 | Robert Pattinson, Matt Reeves to Produce ‘The Hidden’ Remake at New Line (Exclusive) | https://www.hollywoodreporter.com/movies/movie-news/robert-pattinson-the-hidden-remake-1236774853/
+- news | The Hollywood Reporter | 2026-12-18 | David Letterman and Julia Roberts Reunite for First Time in Decade — and Dropped Paint Off Rooftop | https://www.hollywoodreporter.com/tv/tv-news/david-letterman-julia-roberts-reunite-netflix-show-painting-1236779112/
+- news | The Hollywood Reporter | 2026-12-18 | Justin Timberlake Reveals He Was Sexually Abused as a Toddler | https://www.hollywoodreporter.com/music/film-tv-music-news/justin-timberlake-childhood-sexual-abuse-docuseries-1236776583/
+- news | The Hollywood Reporter | 2026-12-18 | Justin Timberlake Opens Up About Britney Spears Abortion Memoir Reveal, Says He Planned to Keep Their Secret Forever | https://www.hollywoodreporter.com/music/film-tv-music-news/justin-timberlake-responds-britney-spears-abortion-1236775969/
+- news | The Hollywood Reporter | 2026-12-18 | Where to Watch ‘Frisco King,’ Taylor Sheridan’s ‘Tulsa King’ Spinoff Starring Samuel L. Jackson | https://www.hollywoodreporter.com/tv/tv-news/where-to-watch-frisco-king-season-1-tulsa-king-spinoff-free-1236779736/
 - news | Variety | 2026-12-17 | Sega Bosses on Hollywood Takeover: ‘Angry Birds 3’ Revamp, Lessons Learned From ‘Iron Man 2’ Game, ‘Sonic’ Universe Expansion and Theme Park Plans | https://variety.com/2026/film/news/sega-ceo-sonic-4-angry-birds-3-video-game-movies-1236976886/
 - news | Variety | 2026-12-17 | ‘Avengers: Doomsday’ Comes to Fortnite (Gaming News Roundup) | https://variety.com/2026/digital/news/gaming-news-roundup-week-december-14-1236976812/
 - news | Variety | 2026-12-17 | ‘Avengers: Doomsday’ Stars and Russo Brothers on Honoring Patrick Stewart and the X-Men, How Parenthood Raises the Stakes and Prepping ‘Secret Wars’ | https://variety.com/2026/film/features/avengers-doomsday-interview-chris-evans-hemsworth-russos-x-men-patrick-stewart-1236973642/
@@ -57,3 +69,12 @@
 - news | Variety | 2026-12-17 | Eddie Murphy Drama Series ‘The Chairman’ Ordered at Peacock; Guy Ritchie to Direct, John-Henry Butterworth & Georgia Lee Board as Showrunners | https://variety.com/2026/tv/news/eddie-murphy-the-chairman-peacock-guy-ritchie-butterworth-1236978377/
 - news | Variety | 2026-12-17 | Marva Nabili, Iranian American Director of ‘The Sealed Soil,’ Dies at 85 | https://variety.com/2026/film/news/marva-nabili-dead-sealed-soil-1236978404/
 - news | Variety | 2026-12-17 | ‘Gilded Age’ Hits New Viewership High With Season 4 Penultimate Episode | https://variety.com/2026/tv/news/gilded-age-viewership-high-season-4-episode-7-1236978487/
+- news | Variety | 2026-12-17 | Is ‘Digger’ Back From the Dead? Five Oscar Shortlists Have Tom Cruise’s Box Office Bomb in the Best Picture Conversation | https://variety.com/2026/film/awards/digger-oscars-best-picture-tom-cruise-inarritu-shortlists-1236978442/
+- news | Variety | 2026-12-18 | ‘Drag Race Philippines All Stars’ Edition to Premiere on WOW Presents Plus in 2027 (EXCLUSIVE) | https://variety.com/2026/artisans/news/drag-race-philippines-all-stars-edition-2027-1236978356/
+- news | Variety | 2026-12-18 | Matt Damon Jokes He’s a Better Actor Than Ben Affleck Because His ‘The Rip’ Character Scored Higher With Netflix Data Team | https://variety.com/2026/film/news/matt-damon-better-actor-ben-affleck-1236978598/
+- news | Variety | 2026-12-18 | ‘Avengers: Doomsday’ Ending Explained: [SPOILER] Returns and What That Credits Scene Means for ‘Secret Wars’ | https://variety.com/lists/avengers-doomsday-ending-tony-stark-red-hulk-credits-scene-explained/
+- news | Variety | 2026-12-18 | Robert Pattinson and Matt Reeves to Produce Remake of ‘The Hidden’ at New Line | https://variety.com/2026/film/news/robert-pattinson-matt-reeves-the-hidden-remake-new-line-1236978610/
+- news | Variety | 2026-12-18 | Justin Timberlake Reveals He Was Sexually Abused as a Child: ‘I Didn’t Know How to Process What Had Happened to Me’ | https://variety.com/2026/music/news/justin-timberlake-child-abuse-documentary-1236978217/
+- news | Variety | 2026-12-18 | ‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’ | https://variety.com/lists/avengers-doomsday-cast-deaths-thor-ant-man/
+- news | Variety | 2026-12-18 | Blast to Host Largest Esports Event in North American History in Las Vegas in 2028 | https://variety.com/2026/digital/news/blast-esports-event-las-vegas-2028-1236976074/
+- news | Variety | 2026-12-18 | Justin Timberlake Was ‘Hurt’ by Britney Spears Writing About Her Abortion: ‘We Both Agreed We’d Never Talk About It’ and Then It Got ‘Weaponized Against Me’ | https://variety.com/2026/music/news/justin-timberlake-hurt-britney-spears-abortion-memoir-1236976371/

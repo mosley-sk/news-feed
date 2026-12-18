@@ -1,4 +1,4 @@
-# security — 2026-12-18 (Tokyo) — 33 items
+# security — 2026-12-18 (Tokyo) — 38 items
 # kind | source | published | title | link
 
 - news | BleepingComputer | 2026-12-17 | New GhostBroker Android malware uses 133 exploits to root devices | https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/
@@ -16,6 +16,9 @@
 - news | Dark Reading | 2026-12-17 | What We Missed: Chinese Code Found in Air Force's Platform One | https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one
 - news | Dark Reading | 2026-12-17 | Abbott Suffers 14M+ Data Breach & Class 1 Device Recall | https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall
 - official | IPA Japan | 2026-12-16 | 【再度周知】IISとASP.NETに関連する脆弱性「NemesIIS」（CVE-2026-142748）に関する対応について | https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html
+- official | IPA Japan | 2026-12-17 | PHPの脆弱性対策について（2026年12月） | https://www.ipa.go.jp/security/security-alert/2026/alert20261218.html
+- official | Japan Vulnerability Notes | 2026-11-12 | SoftBank製Airターミナル6におけるOSコマンドインジェクションの脆弱性 | https://jvn.jp/jp/JVN64740097/
+- official | Japan Vulnerability Notes | 2026-12-17 | CISA ICS Advisory / ICS Medical Advisory（2026年12月17日） | https://jvn.jp/vu/JVNVU94611426/
 - blog | Malwarebytes | 2026-12-17 | Inside the AI deepfake tool that turns your photos into nudes | https://www.malwarebytes.com/blog/threat-intel/2026/12/inside-the-ai-deepfake-tool-that-turns-your-photos-into-nudes
 - blog | Malwarebytes | 2026-12-17 | Your private conversation could end up on someone else’s Apple Watch | https://www.malwarebytes.com/blog/privacy/2026/12/your-private-conversation-could-end-up-on-someone-elses-apple-watch
 - blog | Malwarebytes | 2026-12-17 | WhatsApp scammers exploit stolen Hostelworld booking details | https://www.malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details
@@ -23,6 +26,8 @@
 - blog | Malwarebytes | 2026-12-17 | Holiday shopping? Don’t let scammers spoil the fun | https://www.malwarebytes.com/blog/product/2026/12/holiday-shopping-dont-let-scammers-spoil-the-fun
 - blog | Malwarebytes | 2026-12-17 | US states sue AI giants to force stronger safety measures | https://www.malwarebytes.com/blog/ai/2026/12/us-states-sue-ai-giants-to-force-stronger-safety-measures
 - institute | SANS Internet Storm Center | 2026-12-17 | Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th) | https://isc.sans.edu/diary/rss/33596
+- institute | SANS Internet Storm Center | 2026-12-18 | Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th) | https://isc.sans.edu/diary/rss/33636
+- institute | SANS Internet Storm Center | 2026-12-18 | ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th) | https://isc.sans.edu/diary/rss/33640
 - news | SecurityWeek | 2026-12-17 | Code Execution Flaw in Cisco Firewalls Exploited in Attacks | https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/
 - news | SecurityWeek | 2026-12-17 | Abbott Data Breach Reportedly Impacts 14.5 Million People | https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/
 - news | SecurityWeek | 2026-12-17 | Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability | https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/

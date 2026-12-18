@@ -1,4 +1,4 @@
-# computing — 2026-12-18 (Tokyo) — 60 items
+# computing — 2026-12-18 (Tokyo) — 96 items
 # kind | source | published | title | link
 
 - news | INTERNET Watch | 2026-12-17 | ヤマハのWi-Fiアクセスポイント7製品に複数の脆弱性、対策ファームウェアへのアップデートを 「WLX202」は使用を停止し買い替えの検討を | https://internet.watch.impress.co.jp/docs/news/2165733.html
@@ -6,6 +6,16 @@
 - news | INTERNET Watch | 2026-12-17 | キヤノン、「プリンターEDR」に脅威情報をMicrosoft Defender・Microsoft Sentinelと連携する機能を提供 | https://internet.watch.impress.co.jp/docs/news/2165712.html
 - news | INTERNET Watch | 2026-12-17 | AI時代もユーザーの手元に「簡単、安心、快適」を！ 横浜の新拠点で未来を見据える～エレコム PCデスクから出発した同社が、通信機器でも追求する「手触り」の価値 | https://internet.watch.impress.co.jp/docs/special/30thinterview/2162265.html
 - news | INTERNET Watch | 2026-12-17 | 高齢者向けテレビ電話サービス「ちかく」、1つのアプリで複数台の端末を管理できる「複数台管理機能」 | https://internet.watch.impress.co.jp/docs/news/2165814.html
+- news | INTERNET Watch | 2026-12-17 | コネクタに浮かぶ“表情”で充電状況がわかる100W対応のUSBケーブル、エレコムが発売 | https://internet.watch.impress.co.jp/docs/news/2165673.html
+- news | INTERNET Watch | 2026-12-17 | IPA、サイバー攻撃からサプライチェーンを守る実証事業を実施、企業の参加申込みを受付 無料で参加可能、不審な通信を検知する専用センサーを利用 | https://internet.watch.impress.co.jp/docs/news/2165826.html
+- news | INTERNET Watch | 2026-12-18 | ゲーミングルーターから低価格モデルまで、ZTEのWi-Fiルーターが安い！ Wi-Fi 7ゲーミングルーター「Inazuma BE7200 Pro＋」が1万8600円に | https://internet.watch.impress.co.jp/docs/shopping/2165887.html
+- news | INTERNET Watch | 2026-12-18 | ORICOのHDD/SSD対応ドック＆スタンドがAmazonで安い！ HDD/SSDを2台搭載できる「DD28C3」は2999円 | https://internet.watch.impress.co.jp/docs/shopping/2165893.html
+- news | INTERNET Watch | 2026-12-18 | 「警察庁推奨アプリ」をかたる詐欺に注意！ 本物のアプリの入手方法と無料でできる詐欺電話の着信対策を紹介【読めば身に付くネットリテラシー】 | https://internet.watch.impress.co.jp/docs/column/netliteracy/2165350.html
+- news | INTERNET Watch | 2026-12-18 | 件名「【びゅうトラベル】メールアドレス変更お手続きのご案内」のメールが一部利用者に届く、原因は調査中 「えきねっと」は臨時メンテナンスでJRE IDによるログインを停止中 | https://internet.watch.impress.co.jp/docs/news/2166020.html
+- news | INTERNET Watch | 2026-12-18 | Google、ログインなしでの検索結果表示を3ページに制限したことが明らかに。AI対策か【やじうまWatch】 | https://internet.watch.impress.co.jp/docs/yajiuma/2165921.html
+- news | INTERNET Watch | 2026-12-18 | 米Amazon、旧型FireタブレットでのAmazonアプリストアの提供を終了。日本はどうなる？【やじうまWatch】 | https://internet.watch.impress.co.jp/docs/yajiuma/2165922.html
+- news | INTERNET Watch | 2026-12-18 | IPA、IISとASP.NETの脆弱性「NemesIIS」について再度注意喚起。複数の被害の報告があり、速やかに対応を | https://internet.watch.impress.co.jp/docs/news/2166033.html
+- news | INTERNET Watch | 2026-12-18 | エレコム、容量10000mAhで約2000回充放電できる半固体モバイルバッテリー発売 | https://internet.watch.impress.co.jp/docs/news/2165400.html
 - news | MacRumors | 2026-12-17 | Apple Expands Self Service Repair Program to India | https://www.macrumors.com/2026/12/17/apple-expands-self-service-repair-to-india/
 - news | MacRumors | 2026-12-17 | Epic Games Claims Apple Withheld Hundreds of App Store Documents | https://www.macrumors.com/2026/12/17/epic-says-apple-withheld-documents/
 - news | MacRumors | 2026-12-17 | Apple Watch Series 12 Ceramic and Titanium Models Get Big Discounts Ahead of Christmas | https://www.macrumors.com/2026/12/17/apple-watch-series-12-ceramic-titanium/
@@ -16,12 +26,28 @@
 - news | MacRumors | 2026-12-17 | iPhone 6s Plus and iPhone XS Max Now Obsolete | https://www.macrumors.com/2026/12/17/iphone-6s-plus-xs-max-obsolete/
 - news | MacRumors | 2026-12-17 | AirPods Pro Hearing Aid Feature Launches in Mexico | https://www.macrumors.com/2026/12/17/airpods-pro-hearing-health-mexico/
 - news | MacRumors | 2026-12-17 | Apple Releases Safari Technology Preview 259 With Bug Fixes and Performance Improvements | https://www.macrumors.com/2026/12/17/apple-releases-safari-technology-preview-259/
+- news | MacRumors | 2026-12-18 | Alleged iPhone 18 Dummy Ditches the Camera Bump | https://www.macrumors.com/2026/12/17/iphone-18-dummy-no-camera-bump/
+- news | MacRumors | 2026-12-18 | iPhone 18e Could Get 6.3-Inch Display and Dynamic Island | https://www.macrumors.com/2026/12/17/iphone-18e-larger-display-dynamic-island/
+- news | MacRumors | 2026-12-18 | Anthropic's Claude Gains Quick Write Dictation and Live Translation | https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/
+- news | MacRumors | 2026-12-18 | OLED iPad Mini Teardown Reveals Smaller Battery, Easier Repairs | https://www.macrumors.com/2026/12/17/oled-ipad-mini-teardown/
 - news | PC Watch | 2026-12-17 | 【やじうまミニレビュー】3台買っても4千円以下！IKEAの激安スピーカーで家中どこでも同じ音楽を楽しむ | https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2165686.html
 - news | PC Watch | 2026-12-17 | 【西川和久の不定期コラム】1.6bitでも城は建った！DeepSeek-V4.1-Flash-1214を64GBのPCで試してみた | https://pc.watch.impress.co.jp/docs/column/nishikawa/2165716.html
 - news | PC Watch | 2026-12-17 | ベンキュー、Macに調和するデザインのモニターアーム/マウス/デスクマット | https://pc.watch.impress.co.jp/docs/news/2165770.html
 - news | PC Watch | 2026-12-17 | MicronとApple、米国初のLPDDR5Xメモリ製造に向けて協業 | https://pc.watch.impress.co.jp/docs/news/2165755.html
 - news | PC Watch | 2026-12-17 | 【福田昭のセミコン業界最前線】投稿931件で過去最多。TSMCが「A14」技術を公表したIEDM 2026開幕 | https://pc.watch.impress.co.jp/docs/column/semicon/2165866.html
 - news | PC Watch | 2026-12-17 | 生成AIを一括オフ。PhotoshopやLightroomに新設定が追加 | https://pc.watch.impress.co.jp/docs/news/2165870.html
+- news | PC Watch | 2026-12-17 | エクセル兄さんのAI仕事術、パワポもExcel請求書もまずAIに任せる ～AI時代に求められるビジネスノート3カ条も解説[Sponsored] | https://pc.watch.impress.co.jp/docs/topic/special/2156696.html
+- news | PC Watch | 2026-12-18 | SSDは1年後に半額になる？筆者は「そこまでは落ちない」に賭ける。メモリは高止まり | https://pc.watch.impress.co.jp/docs/topic/feature/2165856.html
+- news | PC Watch | 2026-12-18 | 【本日みつけたお買い得品】Ryzen 5搭載ミニPCが約2万2千円引き！AmazonクリスマスSale | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165902.html
+- news | PC Watch | 2026-12-18 | NVIDIAと組んだ「Mistral 5」、Nanoでも95Bで594B級を上回る | https://pc.watch.impress.co.jp/docs/news/2165899.html
+- news | PC Watch | 2026-12-18 | 【本日みつけたお買い得品】Office付き14型OLEDノートが約3万円引き！AmazonクリスマスSale | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165905.html
+- news | PC Watch | 2026-12-18 | 【本日みつけたお買い得品】HHKB Professional HYBRIDが約4,500円引き！AmazonクリスマスSale | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165918.html
+- news | PC Watch | 2026-12-18 | 【本日みつけたお買い得品】Edifierのゲーミングスピーカーが約1万1千円引き。AmazonクリスマスSale | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165928.html
+- news | PC Watch | 2026-12-18 | 【本日みつけたお買い得品】約2千円引き！アサヒのプレデターエナジーがAmazonクリスマスSaleでオトク | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165949.html
+- news | PC Watch | 2026-12-18 | 言い直しはClaudeが整える、メールの返信も声で頼める「どこでも音声入力」 | https://pc.watch.impress.co.jp/docs/news/2165938.html
+- news | PC Watch | 2026-12-18 | Windows 11更新時にエラー発生の可能性。99%で失敗することも | https://pc.watch.impress.co.jp/docs/news/2166005.html
+- news | PC Watch | 2026-12-18 | VAIOが残価設定型クレジットを導入。月6千円からVAIO SX14-Rが買える | https://pc.watch.impress.co.jp/docs/news/2165937.html
+- news | PC Watch | 2026-12-18 | メモリとNANDのスポットが下落。NANDは1年前より安く | https://pc.watch.impress.co.jp/docs/news/2166043.html
 - blog | The Eclectic Light Company | 2026-12-17 | Painting with impaired vision: JMW Turner | https://eclecticlight.co/2026/12/17/painting-with-impaired-vision-jmw-turner/
 - blog | The Eclectic Light Company | 2026-12-17 | Apple has just released an update to XProtect for all macOS | https://eclecticlight.co/2026/12/17/apple-has-just-released-an-update-to-xprotect-for-all-macos-26/
 - news | Tom's Hardware | 2026-12-17 | Ancient board game Go resurrected as online quantum computer-powered experience | https://www.tomshardware.com/tech-industry/quantum-computing/ancient-board-game-go-resurrected-as-online-quantum-computer-powered-experience-mothgo-is-a-free-web-game-heralded-as-a-public-proving-ground-for-the-quantum-era
@@ -61,3 +87,13 @@
 - news | 窓の杜 | 2026-12-17 | 「PHP」で15件の脆弱性を修正、「CVSS 4.0」の基本値は最高「9.3」／v8.6.1、v8.5.14、v8.4.29、v8.3.38、v8.2.37が公開 | https://forest.watch.impress.co.jp/docs/news/2165864.html
 - news | 窓の杜 | 2026-12-17 | Windows 11の12月パッチがエラー「0x800f081f」で適用できない問題、自動修復で緩和／修復されない場合は設定の［Windows Update で問題を解決する］で再インストールを | https://forest.watch.impress.co.jp/docs/news/2165821.html
 - news | 窓の杜 | 2026-12-17 | 【アップデート情報】窓の杜収録ソフト 12月18日 ～「Firefox」「foobar2000」「Oracle VM VirtualBox」など | https://forest.watch.impress.co.jp/docs/update/library/2165854.html
+- news | 窓の杜 | 2026-12-17 | 「Google Vids」で最大25本のAI動画を無料生成、2027年1月末までの期間限定／個人の「Google アカウント」でもOK | https://forest.watch.impress.co.jp/docs/news/2165842.html
+- news | 窓の杜 | 2026-12-18 | 「黒塗りしたから大丈夫」は間違い!? AI時代にPDFの機密情報の漏洩を防ぐひと手間【教えて！助けて!! Adobe先生】 | https://forest.watch.impress.co.jp/docs/serial/adobetech/2164943.html
+- news | 窓の杜 | 2026-12-18 | 「Google Chrome」に今週2回目のセキュリティ更新、致命的な脆弱性を含む16件に対処／Windows環境にはv159.0.8154.112/.113が順次展開 | https://forest.watch.impress.co.jp/docs/news/2165877.html
+- news | 窓の杜 | 2026-12-18 | ゲームや動画の制作、CG本がセール中！「Kindle本クリスマスセール」は24日まで！／ゲーム制作入門書『Unityの教科書 Unity 6完全対応版』が55％OFFの1,485円など【Book Watch/セール情報】 | https://forest.watch.impress.co.jp/docs/bookwatch/sale/2165884.html
+- news | 窓の杜 | 2026-12-18 | 【本日限定】『北斗の拳』『花の慶次』『乙嫁語り』など50％還元！Amazon「マンガ年末7DAYS祭」／『メダリスト』『幼女戦記』『包丁人味平』など5,000冊以上のKindleマンガが実質半額【Book Watch/セール情報】 | https://forest.watch.impress.co.jp/docs/bookwatch/sale/2165889.html
+- news | 窓の杜 | 2026-12-18 | 「Node.js 26」系統に緊急のアップデート、リモートコード実行のおそれ／週末前・休暇前にもかかわらず定例外でリリース、v26.15.1への更新を | https://forest.watch.impress.co.jp/docs/news/2165882.html
+- news | 窓の杜 | 2026-12-18 | 「Google 検索」、ログインなしで4ページ目以降が閲覧不能に。“人間”確認が必須／検索順位チェックツールなどに影響【やじうまの杜】 | https://forest.watch.impress.co.jp/docs/serial/yajiuma/2165894.html
+- news | 窓の杜 | 2026-12-18 | Meta、「Muse Realtime Voice」を開発者に開放 ～「Muse」とのおしゃべり機能を支えるモデル／話しながら裏でAIエージェントに仕事を任せられる | https://forest.watch.impress.co.jp/docs/news/2165916.html
+- news | 窓の杜 | 2026-12-18 | 「VMware Workstation」の新版「26H2」がリリース、『Critical』含む脆弱性を多数修正／「Windows 11 26H2」「Fedora 45」をサポート、「Fusion」も同時公開 | https://forest.watch.impress.co.jp/docs/news/2165955.html
+- news | 窓の杜 | 2026-12-18 | 「Wireshark 5.0」に初のメンテナンスアップデート、17件の脆弱性を修正／無料のパケットキャプチャーツール。「Wireshark 4.6.11」も同時公開 | https://forest.watch.impress.co.jp/docs/news/2166049.html

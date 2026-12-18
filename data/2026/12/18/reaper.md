@@ -1,7 +1,9 @@
-# reaper — 2026-12-18 (Tokyo) — 6 items
+# reaper — 2026-12-18 (Tokyo) — 8 items
 # kind | source | published | title | link
 
 - blog | Cockos — REAPER general discussion | 2026-12-16 | Next Main Version | https://forum.cockos.com/showthread.php?t=313536&goto=newpost
+- blog | Cockos — REAPER general discussion | 2026-12-18 | Headphone jack on Mac Mini m4 - good enough? | https://forum.cockos.com/showthread.php?t=313553&goto=newpost
+- blog | Cockos — REAPER general discussion | 2026-12-18 | VP Players Series v1.0.2 — 14-Block Guitar Rig & Tube Amp Suite (Win VST3 | EN/FR/ES) | https://forum.cockos.com/showthread.php?t=313556&goto=newpost
 - blog | Cockos — REAPER pre-release discussion | 2026-12-16 | v7.86+dev1216 - December 16 2026 | https://forum.cockos.com/showthread.php?t=313539&goto=newpost
 - blog | Cockos — REAPER themes and icons | 2026-12-17 | 🎛️ TK THEME PRO..... Soon.... | https://forum.cockos.com/showthread.php?t=313540&goto=newpost
 - official | ReaTeam Extensions | 2026-12-17 | Feature/reasonus 0.13.0 (#145) | https://github.com/ReaTeam/Extensions/commit/8121e6215a3d5c5ebe424f446b85da31032b806e
