@@ -1,4 +1,4 @@
-# markets — 2026-12-18 (Tokyo) — 86 items
+# markets — 2026-12-18 (Tokyo) — 94 items
 # kind | source | published | title | link
 
 - news | CNBC Finance | 2026-12-17 | Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why | https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html
@@ -50,6 +50,11 @@
 - news | CNBC Top News | 2026-12-17 | Micron beats on earnings as revenue more than quadruples. Stock still drops | https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html
 - news | CNBC Top News | 2026-12-17 | Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide | https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html
 - news | CNBC Top News | 2026-12-17 | FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S. | https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html
+- news | CNBC Top News | 2026-12-17 | FDA approves Novo's next-generation obesity injection, Glemway | https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html
+- news | CNBC Top News | 2026-12-17 | Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared | https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html
+- news | CNBC Top News | 2026-12-17 | Friday's big stock stories: What’s likely to move the market in the next trading session | https://www.cnbc.com/2026/12/17/fridays-big-stock-stories-whats-likely-to-move-the-market.html
+- news | CNBC Top News | 2026-12-18 | Japan core inflation surges to highest in a year as markets brace for BOJ decision | https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html
+- news | CNBC Top News | 2026-12-18 | Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates | https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html
 - official | ECB press | 2026-12-17 | Monetary policy decisions | https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html
 - official | ECB press | 2026-12-17 | Christine Lagarde, Boris Vujčić: Monetary policy statement | https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html
 - official | Federal Reserve press releases | 2026-12-17 | Federal Reserve Board issues enforcement action with former employee of Heritage State Bank | https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm
@@ -68,6 +73,8 @@
 - news | MarketWatch Top Stories | 2026-12-17 | How Friday’s record $9 trillion ‘triple witching’ could clear a path for a monster year-end rally | https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-17 | Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest | https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-17 | For the first time since the 1930s, more people left the U.S. than moved here. Here’s what it means for Social Security. | https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-17 | Move over, Wegovy. Americans will have a new weight-loss shot to choose from. | https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-17 | Chip stocks just entered a new bull market. Here’s what history says could happen next. | https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-17 | Stock Market Today: Nasdaq Jumps on Tech Optimism | https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-17 | The Search for Value in the Stock Market Has Become Really Weird | https://www.wsj.com/finance/stocks/the-search-for-value-in-the-stock-market-has-become-really-weird-2cae9248?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-17 | The Investment Bargain for Those Who Think the Fed Will Fail on Inflation | https://www.wsj.com/finance/investing/the-investment-bargain-for-those-who-think-the-fed-will-fail-on-inflation-cc363e22?mod=rss_markets_main
@@ -87,3 +94,4 @@
 - news | WSJ Markets | 2026-12-17 | Tech Stocks Soar as Investors Rush Back in to AI | https://www.wsj.com/finance/stocks/tech-stocks-soar-as-investors-rush-back-in-to-ai-7e43c5a9?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-17 | U.S. Stocks Surge as AI Optimism Rekindles | https://www.wsj.com/finance/stocks/u-s-stocks-surge-as-ai-optimism-rekindles-4ada0905?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-17 | See How Much Nvidia Stock Is Held by Members of Congress | https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-18 | Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors | https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?mod=rss_markets_main

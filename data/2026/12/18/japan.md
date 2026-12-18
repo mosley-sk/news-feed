@@ -1,4 +1,4 @@
-# japan — 2026-12-18 (Tokyo) — 58 items
+# japan — 2026-12-18 (Tokyo) — 61 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-17 | Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing | https://japantoday.com/category/world/commerce-secretary-lutnick-is-testifying-to-a-hostile-senate-seeking-answers-on-nvidia
@@ -28,6 +28,7 @@
 - news | Japan Today | 2026-12-17 | Japan's FY2027 budget expected to hit record high above ¥140 tril | https://japantoday.com/category/politics/update2-japan%27s-fy2027-budget-to-hit-record-high-above-140-tril.-yen-sources
 - news | Japan Today | 2026-12-17 | Japan police panel proposes GPS tracking of high-risk stalkers | https://japantoday.com/category/crime/japan-police-panel-proposes-gps-tracking-of-high-risk-stalkers
 - news | Japan Today | 2026-12-17 | Fleetwood Town's unlikely cup run brought to an by Premier League team Everton | https://japantoday.com/category/sports/fleetwood-town%27s-unlikely-cup-run-brought-to-an-by-premier-league-team-everton
+- news | Japan Today | 2026-12-17 | 5th anniversary of deadly arson attack at Osaka clinic observed | https://japantoday.com/category/crime/5th-anniversary-of-deadly-arson-attack-at-osaka-clinic-observed
 - news | Nikkei Asia |  | Foxconn says Nvidia AI chips stolen in Taiwan | https://asia.nikkei.com/business/technology/artificial-intelligence/foxconn-says-nvidia-ai-chips-stolen-in-taiwan
 - news | Nikkei Asia |  | Philippine Senate convicts Sara Duterte, removes her from office | https://asia.nikkei.com/politics/philippine-senate-convicts-sara-duterte-removes-her-from-office
 - news | Nikkei Asia |  | China's annual growth to slow to 2.4% in 2040: report | https://asia.nikkei.com/economy/china-s-annual-growth-to-slow-to-2.4-in-2040-report
@@ -42,6 +43,7 @@
 - news | Nikkei Asia |  | Japan startup uses laser to keep drone flying for 12 hours | https://asia.nikkei.com/business/technology/japan-startup-uses-laser-to-keep-drone-flying-for-12-hours
 - news | Nikkei Asia |  | China widens fight against auto price wars as margins erode | https://asia.nikkei.com/spotlight/policy-asia/china-widens-fight-against-auto-price-wars-as-margins-erode
 - news | Nikkei Asia |  | Japan may allow sprinklers in AI data centers to put out fires | https://asia.nikkei.com/business/technology/artificial-intelligence/japan-may-allow-sprinklers-in-ai-data-centers-to-put-out-fires
+- news | Nikkei Asia |  | Thailand's CP faces additional conditions for virtual bank license | https://asia.nikkei.com/business/finance/thailand-s-cp-faces-additional-conditions-for-virtual-bank-license
 - news | The Japan Times | 2026-12-17 | Five arrested in connection to death of GSDF officer as Koizumi faces criticism | https://www.japantimes.co.jp/news/2026/12/17/japan/crime-legal/police-arrest-gsdf-death/
 - news | The Japan Times | 2026-12-17 | Six lawmakers in Ichiro Ozawa’s group quit parties, including five from CDP | https://www.japantimes.co.jp/news/2026/12/17/japan/politics/ozawa-group-split-cdp/
 - news | The Japan Times | 2026-12-17 | Peacemakers turned preppers, Nordics unite air power to deter Russia | https://www.japantimes.co.jp/news/2026/12/17/world/politics/peacemakers-turned-preppers-nordics-russia/
@@ -59,3 +61,4 @@
 - news | The Japan Times | 2026-12-17 | Italy bans social media for under-13s | https://www.japantimes.co.jp/news/2026/12/17/world/society/italy-social-ban-u13/
 - news | The Japan Times | 2026-12-17 | Three crew members confirmed dead in plane crash off Ehime | https://www.japantimes.co.jp/news/2026/12/17/japan/honda-aviation-crash/
 - news | The Japan Times | 2026-12-17 | Disney’s new ‘Avengers’ film battles critical reviews | https://www.japantimes.co.jp/culture/2026/12/18/entertainment-news/avengers-doomsday-reviews-audiences/
+- news | The Japan Times | 2026-12-18 | Burnham sets out plan to replace House of Lords in U.K. with an elected Senate | https://www.japantimes.co.jp/news/2026/12/18/world/politics/burnham-house-of-lords/

@@ -1,4 +1,4 @@
-# tech — 2026-12-18 (Tokyo) — 163 items
+# tech — 2026-12-18 (Tokyo) — 177 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-17 | Give the Gift of Independent Tech Journalism | https://www.404media.co/give-the-gift-of-independent-tech-journalism/
@@ -20,6 +20,7 @@
 - news | Ars Technica | 2026-12-17 | Celebrate the holidays with this nanoscale Christmas tree | https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/
 - news | Ars Technica | 2026-12-17 | OpenAI reportedly delays smart speaker as it mulls potential business use | https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/
 - news | Hacker News (200+ points) | 2026-12-13 | 2027 is prime year | https://community.wolfram.com/t/2027-is-prime-year/28811
+- news | Hacker News (200+ points) | 2026-12-14 | Pixel art for an incompetent artist | https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/
 - news | Hacker News (200+ points) | 2026-12-15 | FreeBSD 15.2 | https://www.freebsd.org/releases/15.2R/relnotes/
 - news | Hacker News (200+ points) | 2026-12-16 | Internet Friends | https://xkcd.com/3338/
 - news | Hacker News (200+ points) | 2026-12-17 | Google Search now forcing login after 30 results | https://www.seroundtable.com/google-search-login-30-results-42783.html
@@ -27,6 +28,7 @@
 - news | Hacker News (200+ points) | 2026-12-17 | Unshredding the Epstein Files | https://thijs.net/posts/epstein-files-unshredded
 - news | Hacker News (200+ points) | 2026-12-17 | Reflections on xkcd's “Internet Friends” | https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/
 - news | Hacker News (200+ points) | 2026-12-17 | Opus5.5 safeguards trigger when asking about Huawei GPU and local models | https://news.ycombinator.com/item?id=50933107
+- news | Hacker News (200+ points) | 2026-12-17 | UK House of Lords to be replaced with elected Senate | https://www.bbc.co.uk/news/live/c6n4e8gd77yrt
 - news | Hacker News (200+ points) | 2026-12-17 | CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection | https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp
 - news | Hacker News (200+ points) | 2026-12-17 | Ask HN: Google disabled my company's billing mail out of the blue | https://news.ycombinator.com/item?id=50936177
 - news | Hacker News (200+ points) | 2026-12-17 | Bill C-22's passage is a generational mistake | https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake
@@ -36,6 +38,7 @@
 - news | Hacker News (200+ points) | 2026-12-17 | Claude Conjectures | https://www.anthropic.com/conjectures
 - news | Hacker News (200+ points) | 2026-12-17 | 1Password autofill leaked name, email and partial card numbers | https://www.terra.security/blog/1leak-1password-autofill-leak
 - news | Hacker News (200+ points) | 2026-12-17 | Mistral 5 Nano and Flash | https://mistral.ai/news/mistral-5/
+- news | Hacker News (200+ points) | 2026-12-17 | Keycloak authentication bypass/account takeover vulnerability | https://nvd.nist.gov/vuln/detail/cve-2026-127227
 - blog | Hugging Face blog | 2026-12-17 | SmolSwarm: learning to collaborate through self-distillation | https://huggingface.co/blog/smolswarm
 - blog | Hugging Face blog | 2026-12-17 | Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness | https://huggingface.co/blog/mapping-evaluation-ecosystem
 - blog | Hugging Face blog | 2026-12-17 | Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch | https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2
@@ -50,6 +53,8 @@
 - blog | Simon Willison | 2026-12-17 | re2-pyodide v1.1.20261208 | https://simonwillison.net/2026/Dec/17/re2-pyodide/
 - blog | Simon Willison | 2026-12-17 | datasette-enrichments-re2 0.2a0 | https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/
 - blog | Simon Willison | 2026-12-17 | Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) | https://simonwillison.net/2026/Dec/17/datasette-paper/
+- blog | Simon Willison | 2026-12-17 | UK mountains in the Grand Canyon | https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/
+- blog | Simon Willison | 2026-12-18 | Quoting Gilad Edelman | https://simonwillison.net/2026/Dec/18/gilad-edelman/
 - news | TechCrunch | 2026-12-17 | Cybersecurity leaders are not alright | https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/
 - news | TechCrunch | 2026-12-17 | Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’ | https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/
 - news | TechCrunch | 2026-12-17 | Spotify now lets users upload and stream their own audio across devices | https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/
@@ -113,6 +118,8 @@
 - news | Techmeme | 2026-12-17 | The NY City Council approves the Delivery Protection Act, which regulates how Amazon hires delivery workers; most changes take effect 360 days after enactment (Brent D. Griffiths/Business Insider) | https://www.techmeme.com/261217/p60#a261217p60
 - news | Techmeme | 2026-12-17 | Howard Lutnick says he expects a rule within weeks requiring chipmakers to add "location verification software" to chips and "shut down" chips that reach China (Reuters) | https://www.techmeme.com/261217/p61#a261217p61
 - news | Techmeme | 2026-12-17 | Block agrees to pay $964M to settle a DOJ probe over claims it violated anti-money laundering laws by failing to effectively police transactions on its Cash App (Reuters) | https://www.techmeme.com/261217/p62#a261217p62
+- news | Techmeme | 2026-12-17 | A family sues SpaceX, alleging Grok fueled a man's betting addiction and then gave him suicide instructions; it's the first known wrongful death suit over Grok (Julie Jargon/Wall Street Journal) | https://www.techmeme.com/261217/p63#a261217p63
+- news | Techmeme | 2026-12-18 | Thinking Machines launches a free US preview of Inkling Interaction, an AI model that can listen, watch, and talk in real time while running tools and agents (Astra/Thinking Machines Lab) | https://www.techmeme.com/261217/p64#a261217p64
 - news | The Register | 2026-12-16 | AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit | https://www.theregister.com/legal/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165
 - news | The Register | 2026-12-17 | Kids' card details caught up in HyperJar payment processor breach | https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049
 - news | The Register | 2026-12-17 | Windows kept orphaned notification icons hanging around to shame badly behaved apps | https://www.theregister.com/offbeat/2026/12/17/windows-kept-orphaned-notification-icons-hanging-around-to-shame-badly-behaved-apps/5317074
@@ -132,6 +139,9 @@
 - news | The Register | 2026-12-17 | Pirated book search index Anna's Archive sunk after 'enforcement action' | https://www.theregister.com/offbeat/2026/12/17/pirated-book-search-index-annas-archive-sunk-after-enforcement-action/5317504
 - news | The Register | 2026-12-17 | OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements | https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387
 - news | The Register | 2026-12-17 | Spyware maker vibe coded a zero-click exploit in WeChat | https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501
+- news | The Register | 2026-12-17 | Inception joins the ARTEX hacking party | https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534
+- news | The Register | 2026-12-17 | Cisco inferno: 10.0-rated firewall flaw already under attack | https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544
+- news | The Register | 2026-12-18 | Secure hybrid clouds and AI workloads with next-gen software firewalls | https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072
 - news | The Verge | 2026-12-17 | Google is limiting Search results for users who aren’t signed in | https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in
 - news | The Verge | 2026-12-17 | Tesla spent 2026 quietly quitting the car business | https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab
 - news | The Verge | 2026-12-17 | Your Govee smart Christmas lights could have given a hacker your home address | https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks
@@ -150,6 +160,9 @@
 - news | The Verge | 2026-12-17 | I’ve tested many Switch 2 controllers, and these are the best | https://www.theverge.com/tech/791574/best-switch-2-controllers
 - news | The Verge | 2026-12-17 | Congress found a guy they’re madder at than Jensen Huang | https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing
 - news | The Verge | 2026-12-17 | Googlebooks are getting a new Apps Lab for running Linux apps | https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab
+- news | The Verge | 2026-12-17 | Netflix will stream the World Cup in 2030 and 2034 | https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034
+- news | The Verge | 2026-12-17 | Dreame drops out of CES 2027 amid signs of financial trouble | https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble
+- news | The Verge | 2026-12-17 | NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries | https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon
 - news | Wired | 2026-12-17 | These Couples Therapists Think AI Can Help Solve Your Relationship Crisis | https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/
 - news | Wired | 2026-12-17 | ‘Dune: Part Three’ Is Fan Fiction. And That’s a Good Thing | https://www.wired.com/story/dune-part-three-is-fan-fiction-and-thats-a-good-thing/
 - news | Wired | 2026-12-17 | Dell XPS 13 vs. MacBook Air: More Similar Than You Might Think | https://www.wired.com/story/dell-xps-13-vs-macbook-air/
@@ -164,3 +177,4 @@
 - news | Wired | 2026-12-17 | Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own | https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/
 - news | Wired | 2026-12-17 | An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him | https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/
 - news | Wired | 2026-12-17 | Why Do Feds Care About AI Researchers’ Sex Lives? | https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/
+- news | Wired | 2026-12-17 | The Gear That’s Helping Me Become a Minimalist Traveler | https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/

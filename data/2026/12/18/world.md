@@ -1,4 +1,4 @@
-# world — 2026-12-18 (Tokyo) — 183 items
+# world — 2026-12-18 (Tokyo) — 191 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-17 | Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia | https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss
@@ -54,7 +54,14 @@
 - news | Al Jazeera | 2026-12-17 | US Census shows lowest migration rate in 72 years amid deportation blitz | https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss
 - news | Al Jazeera | 2026-12-17 | Newsweek sues OpenAI, alleging copyright violations in training its models | https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss
 - news | Al Jazeera | 2026-12-17 | Trump blasts Congress for overriding his Epstein files bill | https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist | https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | Tunisians march against Saied on Arab Spring’s 16th anniversary | https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks | https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss
+- news | Al Jazeera | 2026-12-17 | New climate fund approves first tranche of $84m for five countries | https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Iran war live: Eight oil tankers hit in Hormuz in record single-day toll | https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Egypt signs agreement with Board of Peace, Gaza body for police training | https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss
 - news | BBC Asia | 2026-12-17 | Philippines' Sara Duterte has been impeached - what happens next? | https://www.bbc.co.uk/news/videos/cr20vvnp85nzo?at_medium=RSS&at_campaign=rss
+- news | BBC Asia | 2026-12-17 | US lawmakers vote to ban Chinese vehicle sales until 2042 | https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-17 | Former fighter pilot extradited from Australia to face charges in US | https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-17 | Mitch McConnell portrait unveiled as veteran senator bows out of politics | https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-17 | South Africa criticises Nigeria and Kenya over silence at G20 exclusion | https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss
@@ -128,6 +135,7 @@
 - news | France 24 | 2026-12-17 | Trump backs hypothetical Vance-Rubio joint ticket for 2028 presidential election | https://www.france24.com/en/americas/20261217-trump-backs-hypothetical-vance-rubio-joint-ticket-for-2028-presidential-election
 - news | France 24 | 2026-12-17 | Members of Cuba’s government seek US help to leave country, official says | https://www.france24.com/en/americas/20261217-members-of-cuba-government-seek-us-help-to-leave-country-official-says
 - news | NPR World | 2026-12-17 | Amid U.S. pressure, Cuba agrees to release over 700 prisoners | https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners
+- news | NPR World | 2026-12-17 | Is Cuba next? Trump ramps up pressure on Havana | https://www.npr.org/2026/12/17/nx-s1-6081561/cuba-us-venezuela-castro-trump-rubio
 - news | NPR World | 2026-12-17 | Four states are suing AI giants. New Mexico's attorney general explains why | https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez
 - news | NPR World | 2026-12-17 | Philippine senators find Sara Duterte guilty of having unexplained wealth | https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial
 - news | NPR World | 2026-12-17 | Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case | https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick

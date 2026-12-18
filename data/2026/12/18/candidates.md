@@ -1,13 +1,16 @@
 # Candidates — 2026-12-18 (Tokyo) — last 24h
-# 1733 items collected, 1713 after mutes, 1556 distinct stories; top stories per section below.
+# 1766 items collected, 1744 after mutes, 1580 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (227 stories)
+## world (231 stories)
 - 6.5 | news | 2 sources: Al Jazeera; France 24 | 2026-12-17 | Lutnick grilled in US Senate over Nvidia scandal | https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal
   > US Commerce Secretary Howard Lutnick faced a bipartisan grilling in the Senate over how Nvidia’s advanced AI chips ended up in China. He defended his agency's delayed export restrictions, shifted blame to other Trump officials and denied conflicts of interest involving his family’s business. Plus, the European Union hit TikTok with a €1.9 billion fine over its addictive design and asked the…
   also: https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss
+- 5.5 | news | 4 sources: The Guardian World; New York Times World; Al Jazeera; The Japan Times | 2026-12-17 | Burnham’s plan to replace Lords with elected senate risks royal showdown | https://www.theguardian.com/politics/2026/dec/17/senate-nations-regions-replace-house-of-lords-andy-burnham-10-year-plan
+  > PM plans to replace unelected peers with chamber of national and regional representatives voted for in general elections • UK politics live – latest updates Andy Burnham has pledged to replace the House of Lords with a senate of the nations and regions by 2030, saying he is “prepared to run through treacle” to make it happen as he prepares for a showdown with the king and Britain’s unelected…
+  also: https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss
 - 5.5 | news | 4 sources: Al Jazeera; France 24; The Verge; Wired | 2026-12-17 | TikTok hit with record $1.6 billion EU fine over ‘addictive’ design | https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features
   > TikTok has been fined €1.91 billion (about $1.6 billion) under the European Union's online protection laws for "neglecting the harmful impact of its addictive design" on its users. The European Commission says it found that TikTok features such as infinite scroll, autoplay, short videos, and personalised feeds lead to "excessive and compulsive use of the […]
   also: https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss https://www.france24.com/en/europe/20261217-eu-fines-tiktok-record-1-9-billion-euros-over-harmful-addictive-design
@@ -27,9 +30,6 @@
 - 4.0 | news | 3 sources: The Guardian World; Al Jazeera; BBC World | 2026-12-17 | EU prosecutors raid Madrid HQ of far-right Vox party amid fraud inquiry | https://www.theguardian.com/world/2026/dec/17/eu-prosecutors-raid-vox-party-hq-inquiry-spain-madrid
   > Search comes as Vox seeks to form ruling coalition after successful election campaign focused on state corruption Europe live – latest updates EU…
   also: https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss
-- 4.0 | news | 3 sources: The Guardian World; New York Times World; Al Jazeera | 2026-12-17 | Burnham’s plan to replace Lords with elected senate risks royal showdown | https://www.theguardian.com/politics/2026/dec/17/senate-nations-regions-replace-house-of-lords-andy-burnham-10-year-plan
-  > PM plans to replace unelected peers with chamber of national and regional representatives voted for in general elections • UK politics live – latest updates…
-  also: https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss
 - 4.0 | news | 3 sources: The Guardian World; Rolling Stone; Japan Today | 2026-12-17 | Harvey Goldsmith, concert promoter behind Live Aid and hundreds of major events, dies aged 80 | https://www.theguardian.com/music/2026/dec/17/harvey-goldsmith-concert-promoter-behind-live-aid-and-hundreds-of-major-events-dies-aged-80
   > British promoter went from Brighton club nights to global stadiums, and brokered a series of major philanthropic events Harvey Goldsmith, the British concert…
   also: https://www.rollingstone.com/music/music-news/harvey-goldsmith-live-aid-concert-promoter-dead-obit-1235678044/ https://japantoday.com/category/entertainment/harvey-goldsmith-british-music-promoter-behind-live-aid-concert-has-died-at-80
@@ -40,7 +40,7 @@
   > Brazilian Indigenous leader Raoni Metuktire, who spent five decades campaigning to protect the Amazon rainforest from illegal logging and mining, was buried on…
   also: https://www.aljazeera.com/video/newsfeed/2026/12/17/indigenous-leader-chief-raoni-laid-to-rest-in-the-amazon-forest?traffic_source=rss https://www.rollingstone.com/tv-movies/tv-movie-news/leonardo-dicaprio-documentary-amazon-activist-chief-raoni-1235678015/
 
-## japan (93 stories)
+## japan (95 stories)
 - 6.0 | news | 1 sources: Japan Today | 2026-12-17 | BOJ set for 3rd rate hike this year to 1.5% amid inflation concerns | https://japantoday.com/category/business/boj-set-for-3rd-rate-hike-this-year-to-1.5-amid-inflation-concerns
   > The Bank of Japan is expected to raise its benchmark interest rate from 1.25 percent to 1.5 percent at a two-day policy meeting starting Thursday in a bid…
 - 5.5 | news | 4 sources: The Japan Times; Nikkei Asia; Al Jazeera; New York Times World | 2026-12-17 | Philippine Vice President Sara Duterte Awaits Impeachment Verdict | https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html
@@ -61,7 +61,9 @@
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-17 | EU parliament seeks further Myanmar sanctions after genocide verdict | https://www.japantimes.co.jp/news/2026/12/17/asia-pacific/crime-legal/eu-myanmar-sanctions-genocide/
   > The International Court of Justice ruled last month that Myanmar committed genocide against its Rohingya minority during a crackdown in Rakhine state.
 
-## markets (111 stories)
+## markets (117 stories)
+- 6.0 | news | 1 sources: CNBC Top News | 2026-12-18 | Japan core inflation surges to highest in a year as markets brace for BOJ decision | https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html
+  > Headline inflation climbed to 2.5% from 2.3%, while the so called "core-core" inflation metric — which excludes fresh food and energy — held steady at 2.2%.
 - 5.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-17 | Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return | https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories
   > Shares of Nvidia climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.
 - 5.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-17 | Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing | https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories
@@ -80,10 +82,8 @@
   > Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-17 | JPMorgan says banks are trading like there’s a recession coming | https://www.cnbc.com/2026/12/17/jpmorgan-says-banks-are-trading-like-theres-a-recession-coming.html
   > Worries about a slowdown are growing, but JPMorgan argues that "markets likely already price in a high probability of recession."
-- 3.0 | news | 1 sources: CNBC Top News | 2026-12-17 | JPMorgan's bankers for the ultra rich are getting a small army of AI agents | https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html
-  > JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.
 
-## tech (247 stories)
+## tech (259 stories)
 - 7.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-17 | Where Does Cluttered Manipulation Stand? A Six-Paradigm SOTA Audit on FetchBench++ | https://arxiv.org/abs/2612.25782
   > How reliably can robots retrieve objects from cluttered shelves, drawers, and deep bins without collisions? We audit six manipulation paradigms on 52 FetchBench tasks in 74 runs, including 64 open-source runs on NVIDIA GeForce RTX 4090 GPUs and 10 local runs (five pairs) with computer-use agents powered by two cloud model families. We measure strictly collision-free retrieval (StrictCF) using…
 - 6.5 | news | 2 sources: TechCrunch; Japan Today | 2026-12-17 | Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’ | https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/
