@@ -1,6 +1,7 @@
-# proaudio — 2026-12-18 (Tokyo) — 56 items
+# proaudio — 2026-12-18 (Tokyo) — 72 items
 # kind | source | published | title | link
 
+- blog | A Sound Effect | 2026-12-18 | 29 great new sound effects libraries: Electric zaps, dry thunder, underwater soundscapes & much more | https://www.asoundeffect.com/29-new-sound-effects-libraries-electric-zaps-dry-thunder/
 - news | AV Watch | 2026-12-17 | バッファロー、外付けSSDを最大60.1%値下げ。カードリーダー/ライターも価格改定 | https://av.watch.impress.co.jp/docs/news/2165680.html
 - news | AV Watch | 2026-12-17 | 1月公開「ビーキーパー2」、怒れるステイサムの場面写真 | https://av.watch.impress.co.jp/docs/news/2165756.html
 - news | AV Watch | 2026-12-17 | デノン、無線サラウンドスピーカーがセットの新サウンドバー「DHT-S900NE」1月クラファン開始 | https://av.watch.impress.co.jp/docs/news/2165765.html
@@ -16,6 +17,12 @@
 - news | AV Watch | 2026-12-18 | Hisense、「Multi-Primary RGB MiniLED TV」をCES 2027で披露。バックライトとディスプレイパネルにシアン | https://av.watch.impress.co.jp/docs/news/2165948.html
 - news | AV Watch | 2026-12-18 | Campfire、初代の個性に磨きをかけたシングルダイナミックIEM「Cascara MK2」 | https://av.watch.impress.co.jp/docs/news/2165962.html
 - news | AV Watch | 2026-12-18 | 本日公開「デューン 砂の惑星PART3」。シャラメ&パティンソンが日本へメッセージ | https://av.watch.impress.co.jp/docs/news/2165974.html
+- news | AV Watch | 2026-12-18 | 映画「バックルームズ」27年3月にBD化。アトモス音声収録 | https://av.watch.impress.co.jp/docs/news/2166007.html
+- news | AV Watch | 2026-12-18 | Netflix、1月新作は広瀬すず「フジヤマBOY」。「三体シーズン2」や英国版「イカゲーム」も | https://av.watch.impress.co.jp/docs/news/2166052.html
+- news | AV Watch | 2026-12-18 | 「ヱヴァンゲリヲン新劇場版」Netflix配信開始。今夜20時からYouTube特番も | https://av.watch.impress.co.jp/docs/news/2166152.html
+- news | AV Watch | 2026-12-18 | Edifier、適応型ノイキャン・デュアルドライバーのヘッドフォン「WH950NB Pro」 | https://av.watch.impress.co.jp/docs/news/2166097.html
+- news | AV Watch | 2026-12-18 | クリスマスにはシャケを食え！東宝特撮「ルパパト」第45話を今年もYouTube無料配信 | https://av.watch.impress.co.jp/docs/news/2166103.html
+- news | AV Watch | 2026-12-18 | 編集後記2026年12月18日 | https://av.watch.impress.co.jp/docs/common/kouki/2166199.html
 - news | Attack Magazine | 2026-12-17 | The Best Gear Of 2026 | https://www.attackmagazine.com/reviews/the-best/the-best-gear-of-2026/
 - news | Attack Magazine | 2026-12-17 | u-he Tyrell Pro Enters Public Beta | https://www.attackmagazine.com/news/u-he-tyrell-pro-enters-public-beta/
 - news | DTMステーション | 2026-12-18 | コード譜にキメを書き込むマスター譜が簡単に作れる！セットリストからステージ図まで、バンド活動を丸ごとサポートする無料サイト「BAND CONNECT」 | https://www.dtmstation.com/archives/82757.html
@@ -35,10 +42,12 @@
 - news | Production Expert | 2026-12-17 | Eventide H90 and H9 Gen 2 USB Audio Update: What Does It Change? | https://www.production-expert.com/production-expert-1/eventide-h90-and-h9-gen-2-usb-audio-update-what-does-it-change
 - news | Production Expert | 2026-12-17 | ProChase Locks External Video Playback To Any DAW That Sends MIDI Time Code | https://www.production-expert.com/production-expert-1/prochase-locks-external-video-playback-to-any-daw-that-sends-midi-time-code
 - news | Production Expert | 2026-12-18 | Avid Pro Tools Import Audio Issue With Latest macOS Updates | https://www.production-expert.com/production-expert-1/avid-pro-tools-import-audio-issue-with-latest-macos-updates
+- news | Production Expert | 2026-12-18 | Braus From Forte: AI Workers That Handle The Session Admin Inside Your DAW | https://www.production-expert.com/production-expert-1/braus-from-forte-ai-workers-that-handle-the-session-admin-inside-your-daw
 - news | Sound On Sound | 2026-12-15 | Arturia unveil Mix Vocals | https://www.soundonsound.com/news/arturia-unveil-mix-vocals
 - news | Sound On Sound | 2026-12-17 | Tonex Tube Screamer Collection from IK Multimedia | https://www.soundonsound.com/news/tonex-tube-screamer-collection-ik-multimedia
 - news | Sound On Sound | 2026-12-17 | SOS For Artists launch Release Plan | https://www.soundonsound.com/news/sos-artists-launch-release-plan
 - news | Sound On Sound | 2026-12-17 | Acon Digital release Mix & Mastering Suite 2 | https://www.soundonsound.com/news/acon-digital-release-mix-mastering-suite-2
+- news | Sound On Sound | 2026-12-18 | Tape Theory from Modbap | https://www.soundonsound.com/news/tape-theory-modbap
 - news | Synthtopia | 2026-12-17 | Sebastian Macan Launches 14 Audio Plugins And MIDI Chord Library | https://www.synthtopia.com/content/2026/12/17/sebastian-macan-launches-14-audio-plugins-and-midi-chord-library/
 - news | Synthtopia | 2026-12-17 | Synth Patch Adds Interactive Patch Storage For Hardware Synths Without Memory | https://www.synthtopia.com/content/2026/12/17/synth-patch-adds-interactive-patch-storage-for-hardware-synths-without-memory/
 - news | Synthtopia | 2026-12-17 | Helin Is a Modular Synthesizer for iPad, iPhone and Mac | https://www.synthtopia.com/content/2026/12/17/helin-is-a-modular-synthesizer-for-ipad-iphone-and-mac/
@@ -53,7 +62,14 @@
 - news | Synthtopia | 2026-12-18 | SpaceKidLabs Releases ALIAS Synth And FAX Audio Effect As Free Open-Source Plugins | https://www.synthtopia.com/content/2026/12/17/spacekidlabs-releases-alias-synth-and-fax-audio-effect-as-free-open-source-plugins/
 - news | Synthtopia | 2026-12-18 | Is The Korg ARP 2600FS Worth The Premium Over The ARP 2600M? | https://www.synthtopia.com/content/2026/12/17/is-the-korg-arp-2600fs-worth-the-premium-over-the-arp-2600m/
 - news | Synthtopia | 2026-12-18 | Harmony Hands Lets Kids Make Music With Hand Gestures | https://www.synthtopia.com/content/2026/12/17/harmony-hands-lets-kids-make-music-with-hand-gestures/
+- news | Synthtopia | 2026-12-18 | Disekt Lab Hiccup Adds Two-Lane Glitch Sequencing To Ableton Live 12 | https://www.synthtopia.com/content/2026/12/18/disekt-lab-hiccup-adds-two-lane-glitch-sequencing-to-ableton-live-12/
+- news | Synthtopia | 2026-12-18 | KitterChord Orb Is A Unique Handmade Microtonal Chord Instrument | https://www.synthtopia.com/content/2026/12/18/kitterchord-orb-is-a-unique-handmade-microtonal-chord-instrument/
+- news | Synthtopia | 2026-12-18 | Audio Oddities Releases Radio Ranger, A Free Theremin-Style Plugin That ‘Barely Makes Sense’! | https://www.synthtopia.com/content/2026/12/18/audio-oddities-releases-radio-ranger-a-free-theremin-style-plugin-that-barely-makes-sense/
 - news | サウンド＆レコーディング・マガジン | 2026-12-17 | 『DEATH STRANDING』などの音楽を手掛けるルドウィグ・フォシェルのプライベート・スタジオ。マンションの一室に構築した4chサラウンド環境 | https://www.snrec.jp/entry/ex/special/ps2027_ludvig-forssell
 - news | サウンド＆レコーディング・マガジン | 2026-12-18 | DABRO MUSIC「Vexorion - Modern Dubstep」レビュー：攻撃的で凶暴なダブステップ制作に最適なサンプル・パック | https://www.snrec.jp/entry/product/dabro-music_vexorion-modern-dubstep
 - news | サウンド＆レコーディング・マガジン | 2026-12-18 | 現代PAでの「使いやすさ」に応えるMusontekのDI。PAエンジニア・髙場勇真が語る「PD1L」「PD2L」「A48-ECO」3機種のインプレッション | https://www.snrec.jp/entry/PR/report/musontek-DI
 - news | サウンド＆レコーディング・マガジン | 2026-12-18 | 500種類のトイ楽器を収録したソフトウェア音源！ UVI「Toy Suite 2」発売。メガドライブ、スーパーファミコンなどレトロゲーム好きにたまらない音源も | https://www.snrec.jp/entry/2026/12/18/140000
+- news | サウンド＆レコーディング・マガジン | 2026-12-18 | スタジオ改善アイテム2027〜音響補正システム、吸音材・調音パネルから簡易ブース、デスク／チェアまで | https://www.snrec.jp/entry/PR/special/studio-kaizen-item
+- news | サウンド＆レコーディング・マガジン | 2026-12-18 | エンジニア・さぶろうのプライベート・スタジオに潜入。年間300〜400曲を手掛ける敏腕ミックス師のアウトボード／モニター環境とは？ | https://www.snrec.jp/entry/ex/special/ps2027_saburou
+- news | サウンド＆レコーディング・マガジン | 2026-12-18 | 「今日使うツールは1つだけ」！ “知識のメタボ”を解消する断捨離術｜連載「挫折するDTMer、完成させるDTMer」第4話・後編 | https://www.snrec.jp/entry/ex/column/dtmer-ep4-part2
+- news | サウンド＆レコーディング・マガジン | 2026-12-18 | プライベート・スタジオ特集｜アーティスト、エンジニアの自宅スタジオと機材に迫るサンレコの恒例企画 | https://www.snrec.jp/entry/special/private-studio

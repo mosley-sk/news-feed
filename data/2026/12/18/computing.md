@@ -1,4 +1,4 @@
-# computing — 2026-12-18 (Tokyo) — 96 items
+# computing — 2026-12-18 (Tokyo) — 122 items
 # kind | source | published | title | link
 
 - news | INTERNET Watch | 2026-12-17 | ヤマハのWi-Fiアクセスポイント7製品に複数の脆弱性、対策ファームウェアへのアップデートを 「WLX202」は使用を停止し買い替えの検討を | https://internet.watch.impress.co.jp/docs/news/2165733.html
@@ -16,6 +16,9 @@
 - news | INTERNET Watch | 2026-12-18 | 米Amazon、旧型FireタブレットでのAmazonアプリストアの提供を終了。日本はどうなる？【やじうまWatch】 | https://internet.watch.impress.co.jp/docs/yajiuma/2165922.html
 - news | INTERNET Watch | 2026-12-18 | IPA、IISとASP.NETの脆弱性「NemesIIS」について再度注意喚起。複数の被害の報告があり、速やかに対応を | https://internet.watch.impress.co.jp/docs/news/2166033.html
 - news | INTERNET Watch | 2026-12-18 | エレコム、容量10000mAhで約2000回充放電できる半固体モバイルバッテリー発売 | https://internet.watch.impress.co.jp/docs/news/2165400.html
+- news | INTERNET Watch | 2026-12-18 | 年末年始の長期休暇を前にセキュリティ対策の見直しを、国家サイバー統括室とIPAが注意喚起 個人・家庭でも障害発生に備えておこう | https://internet.watch.impress.co.jp/docs/news/2166102.html
+- news | INTERNET Watch | 2026-12-18 | JR東日本、「えきねっと」への不正アクセスで1万3336人分のJRE IDが漏えい JRE IDによるログインや一部機能が停止中 | https://internet.watch.impress.co.jp/docs/news/2166125.html
+- news | INTERNET Watch | 2026-12-18 | メルカリ、一部APIが意図せず外部からアクセスできる状態だった。ユーザー情報流出の可能性 | https://internet.watch.impress.co.jp/docs/news/2166126.html
 - news | MacRumors | 2026-12-17 | Apple Expands Self Service Repair Program to India | https://www.macrumors.com/2026/12/17/apple-expands-self-service-repair-to-india/
 - news | MacRumors | 2026-12-17 | Epic Games Claims Apple Withheld Hundreds of App Store Documents | https://www.macrumors.com/2026/12/17/epic-says-apple-withheld-documents/
 - news | MacRumors | 2026-12-17 | Apple Watch Series 12 Ceramic and Titanium Models Get Big Discounts Ahead of Christmas | https://www.macrumors.com/2026/12/17/apple-watch-series-12-ceramic-titanium/
@@ -48,8 +51,11 @@
 - news | PC Watch | 2026-12-18 | Windows 11更新時にエラー発生の可能性。99%で失敗することも | https://pc.watch.impress.co.jp/docs/news/2166005.html
 - news | PC Watch | 2026-12-18 | VAIOが残価設定型クレジットを導入。月6千円からVAIO SX14-Rが買える | https://pc.watch.impress.co.jp/docs/news/2165937.html
 - news | PC Watch | 2026-12-18 | メモリとNANDのスポットが下落。NANDは1年前より安く | https://pc.watch.impress.co.jp/docs/news/2166043.html
+- news | PC Watch | 2026-12-18 | Museと会話しながらタスクを進められる「ボイスモード」、日本でも利用可能に | https://pc.watch.impress.co.jp/docs/news/2166197.html
 - blog | The Eclectic Light Company | 2026-12-17 | Painting with impaired vision: JMW Turner | https://eclecticlight.co/2026/12/17/painting-with-impaired-vision-jmw-turner/
 - blog | The Eclectic Light Company | 2026-12-17 | Apple has just released an update to XProtect for all macOS | https://eclecticlight.co/2026/12/17/apple-has-just-released-an-update-to-xprotect-for-all-macos-26/
+- blog | The Eclectic Light Company | 2026-12-18 | In search of lost log entries: XProtect scans and nightmares | https://eclecticlight.co/2026/12/18/in-search-of-lost-log-entries-xprotect-scans-and-nightmares/
+- blog | The Eclectic Light Company | 2026-12-18 | Paintings of 1926 – landscapes | https://eclecticlight.co/2026/12/18/paintings-of-1926-landscapes/
 - news | Tom's Hardware | 2026-12-17 | Ancient board game Go resurrected as online quantum computer-powered experience | https://www.tomshardware.com/tech-industry/quantum-computing/ancient-board-game-go-resurrected-as-online-quantum-computer-powered-experience-mothgo-is-a-free-web-game-heralded-as-a-public-proving-ground-for-the-quantum-era
 - news | Tom's Hardware | 2026-12-17 | TSMC announces a $22.6 billion 2nm-capable fab in Texas | https://www.tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab
 - news | Tom's Hardware | 2026-12-17 | Save $450 on a 1440p gaming PC from iBuyPower with an RTX 5060 Ti 16GB and 7800X3D, starting from $1,849.99 | https://www.tomshardware.com/desktops/gaming-pcs/save-usd450-on-a-1440p-gaming-pc-from-ibuypower-with-an-rtx-5060-ti-16gb-and-7800x3d-starting-from-usd1-849-99-savings-on-duo-of-pre-built-rigs-with-16gb-or-32gb-ddr5-and-a-1tb-ssd
@@ -75,10 +81,24 @@
 - news | Tom's Hardware | 2026-12-17 | Consumer external SSD prices plunge by up to 60% in Japan | https://www.tomshardware.com/pc-components/ssds/consumer-ssd-prices-finally-start-falling-in-asia-japanese-brand-buffalo-slashes-external-drive-prices-by-up-to-60-percent-as-nand-pricing-falls-globally
 - news | Tom's Hardware | 2026-12-17 | Micron announces $25 billion HBM packaging facility in New York state | https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs
 - news | Tom's Hardware | 2026-12-17 | Lutnick says smuggled Nvidia chips went from Dell and Supermicro to China | https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed
+- news | Tom's Hardware | 2026-12-18 | State-sponsored North Korean hackers stole 83% of all crypto taken in 2026, or $7.4 billion | https://www.tomshardware.com/tech-industry/cryptocurrency/state-sponsored-north-korean-hackers-stole-83-of-all-crypto-taken-in-2026-a-single-heist-alone-accounts-for-usd6-36-billion
+- news | Tom's Hardware | 2026-12-18 | Open-source AI tool compresses agent logs 1.4x tighter and 34x faster than top non-AI rival by using a small LLM | https://www.tomshardware.com/tech-industry/artificial-intelligence/voyage-ais-open-source-compressor-uses-a-small-llm-to-shrink-1gb-of-ai-agent-logs-to-about-69mb-in-minutes-on-one-nvidia-h100-gzip-leaves-about-233mb-but-finishes-in-seconds
+- news | Tom's Hardware | 2026-12-18 | Massive 37% price cut lets you step into sim racing with Logitech's racing wheel and pedal set | https://www.tomshardware.com/peripherals/controllers-gamepads/massive-37-percent-price-cut-lets-you-step-into-sim-racing-with-logitechs-racing-wheel-and-pedal-set-g29-and-g920-are-both-on-sale-making-an-ideal-christmas-gift
+- news | Tom's Hardware | 2026-12-18 | Senate calls on Nvidia board members and general counsel to testify in China AI chip smuggling probe | https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony
+- news | Tom's Hardware | 2026-12-18 | Mistral 5 Flash vies for the crown as top open AI model outside China with Nvidia’s help | https://www.tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship
+- news | Tom's Hardware | 2026-12-18 | Chinese AI hyperscalers seek to reduce memory purchases under long-term commitments | https://www.tomshardware.com/pc-components/dram/chinese-ai-hyperscalers-seek-to-reduce-memory-purchases-under-long-term-commitments-3d-nand-and-dram-demand-sinks-due-to-tight-us-chip-export-restrictions
+- news | Tom's Hardware | 2026-12-18 | Researchers use AI to piece together a millennia-old Babylonian text | https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-use-ai-to-piece-together-a-millennia-old-babylonian-text-120-recovered-lines-suggest-the-epic-may-be-propaganda
+- news | Tom's Hardware | 2026-12-18 | Laptop touchpads are bigger than ever, thanks to new laptops and shifting standards | https://www.tomshardware.com/laptops/laptop-touchpads-are-bigger-than-ever-thanks-to-new-laptops-and-shifting-standards-taller-screens-higher-resolution-and-complex-gestures-are-behind-the-change
+- news | Tom's Hardware | 2026-12-18 | China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments | https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000
+- news | Tom's Hardware | 2026-12-18 | Nvidia will charge $5 per GPU-hour to rent AI servers to its customers instead of selling them to curb smuggling to China | https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership
 - news | gHacks | 2026-12-17 | Path of Exile 2 Halves Army Costs and Weakens Sevira's Castle in Upcoming 1.0 Fixes | https://www.ghacks.net/2026/12/17/path-of-exile-2-1-0-endgame-fixes/
 - news | gHacks | 2026-12-17 | Google Search Without AI Is Coming to Schools and Parents in a $1 Billion FTC Settlement | https://www.ghacks.net/2026/12/17/google-search-without-ai-is-coming-to-schools-and-parents-in-a-1-billion-ftc-settlement/
 - news | gHacks | 2026-12-17 | Mailbird Next 4.38.2 for Windows Shipped With Malware, and Mailbird Advises Reinstalling Windows | https://www.ghacks.net/2026/12/17/mailbird-next-4-38-2-malware-windows/
 - news | gHacks | 2026-12-17 | Classic Outlook Gets Support Until at Least 2035, and Microsoft Drops Its Automatic Switch | https://www.ghacks.net/2026/12/17/classic-outlook-support-2035-new-outlook/
+- news | gHacks | 2026-12-18 | Firestorm, a Free Command & Conquer Shooter From the Renegade X Team, Launches December 18 | https://www.ghacks.net/2026/12/18/firestorm-free-command-conquer-shooter-renegade-x/
+- news | gHacks | 2026-12-18 | TikTok Must Disable Infinite Scroll in the EU After a €1.91 Billion Digital Services Act Fine | https://www.ghacks.net/2026/12/18/tiktok-eu-fine-infinite-scroll-digital-services-act/
+- news | gHacks | 2026-12-18 | Keenadu Android Malware Victims in Germany Now See a Warning Pop-Up From the BSI | https://www.ghacks.net/2026/12/18/keenadu-android-malware-bsi-warning-germany/
+- news | gHacks | 2026-12-18 | Memory Prices Rose Again as Micron Warns DRAM Supply Will Be Tighter in 2027 | https://www.ghacks.net/2026/12/18/memory-prices-micron-dram-supply-2027/
 - news | 窓の杜 | 2026-12-17 | 「WinRAR 7.30」が正式公開 ～シンボリックリンクの処理など多数の脆弱性に対処／TAR書庫のスパースファイル展開や、展開後に書庫を自動削除するスイッチなども | https://forest.watch.impress.co.jp/docs/news/2165569.html
 - news | 窓の杜 | 2026-12-17 | 無料の3DCG統合環境「Blender 5.3」ではプロジェクト制が導入【Blender ウォッチング】 | https://forest.watch.impress.co.jp/docs/serial/blenderwthing/2165719.html
 - news | 窓の杜 | 2026-12-17 | 「Google Chrome」に搭載されている「Gemini」のスキル機能に3つの新機能／スキルへの参照ファイル追加やチャットでのスキル作成、スキル自動適用が可能に | https://forest.watch.impress.co.jp/docs/news/2165713.html
@@ -97,3 +117,9 @@
 - news | 窓の杜 | 2026-12-18 | Meta、「Muse Realtime Voice」を開発者に開放 ～「Muse」とのおしゃべり機能を支えるモデル／話しながら裏でAIエージェントに仕事を任せられる | https://forest.watch.impress.co.jp/docs/news/2165916.html
 - news | 窓の杜 | 2026-12-18 | 「VMware Workstation」の新版「26H2」がリリース、『Critical』含む脆弱性を多数修正／「Windows 11 26H2」「Fedora 45」をサポート、「Fusion」も同時公開 | https://forest.watch.impress.co.jp/docs/news/2165955.html
 - news | 窓の杜 | 2026-12-18 | 「Wireshark 5.0」に初のメンテナンスアップデート、17件の脆弱性を修正／無料のパケットキャプチャーツール。「Wireshark 4.6.11」も同時公開 | https://forest.watch.impress.co.jp/docs/news/2166049.html
+- news | 窓の杜 | 2026-12-18 | 仏Mistral AI、NVIDIAと共同開発のオープンウェイトモデル「Mistral 5」をプレビュー／GPU1基で動く「Nano」と上位版「Flash」。「Large 4」の半分以下のサイズで性能は凌駕 | https://forest.watch.impress.co.jp/docs/news/2166061.html
+- news | 窓の杜 | 2026-12-18 | Epic Games、「Unreal Engine 5.9」を公開 ～EULA改訂でエンジンソースの公開・配布が可能に／グループ全体の直近12カ月の総収益が1,000万米ドル未満ならシート不要 | https://forest.watch.impress.co.jp/docs/news/2166072.html
+- news | 窓の杜 | 2026-12-18 | 「VirtualBox」元開発者が“新しい名前”での存続を検討、『消えてしまうのは見たくない』／Oracleの公式声明ではないが……期待できそう【やじうまの杜】 | https://forest.watch.impress.co.jp/docs/serial/yajiuma/2166091.html
+- news | 窓の杜 | 2026-12-18 | Pythonを基礎から機械学習まで段階的に学べる『Python基礎入門 改訂2版』が読み放題に【読み放題！TechLib新着情報】 | https://forest.watch.impress.co.jp/docs/bookwatch/techlibnew/2166179.html
+- news | 窓の杜 | 2026-12-18 | 窓の杜の歌が10秒で完成！ 日本語で歌うローカル作曲AI「ACE Music v1 Flash」【使ってわかるAI PC】 | https://forest.watch.impress.co.jp/docs/serial/usecopilotpc/2166137.html
+- news | 窓の杜 | 2026-12-18 | 「CD Manipulator」を再構築した無料CDバーナー「CD Manipulator Kai」v2.70-kai.12 ほか【ダイジェストニュース】 | https://forest.watch.impress.co.jp/docs/digest/2166222.html

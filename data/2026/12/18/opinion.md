@@ -1,7 +1,8 @@
-# opinion — 2026-12-18 (Tokyo) — 19 items
+# opinion — 2026-12-18 (Tokyo) — 28 items
 # kind | source | published | title | link
 
 - news | Gallup via Google News | 2015-04-14 | Delegating: A Huge Management Challenge for Entrepreneurs - Gallup News | https://news.google.com/rss/articles/CBMipAFBVV95cUxQY2FuVWdmNFluaVg1VGhxanJxZURwUURXb3NwNUVGRlRmVEpSaWROX3BRWUlpSFI5Ql9PMmwzanlwUXZGaVEtN3dUMGVUSmpnY01UTHdYN0ZrWXRQQndncHU1RXAySlN4Q2FvUkpNZ1EzaG53N2x0RTNRQXR6VmJpNkF1N0FqS2dDM2FDSDg4MUFDZ2ZFZWJwVzNMbzV6X284X0d5dA?oc=5
+- news | Gallup via Google News | 2018-06-18 | Crime - Gallup News | https://news.google.com/rss/articles/CBMiV0FVX3lxTFAtOWtpTXVYX0xSa3QxNjJEdzREcUZxVFhGSkt1TXNFcWVPTjRTX3pwSnhIaEg5cHBGRld3Wk1EcGVydGtJMkRJLS0wWGVHZGV0cFVsampWYw?oc=5
 - news | Gallup via Google News | 2023-07-11 | Americans' Confidence in Higher Education Down Sharply - Gallup News | https://news.google.com/rss/articles/CBMilgFBVV95cUxQdDUwZzVDNExEWjI2WmM4a3doNjA2TXhtU2huaG9VOGJwOW1fZmd2aDZlQVBnM0xRVHlORnFLQlptZnNvT1FwZThPbkhfRmJOcG9ZY1lrcHY5R0RabHRYeFpkX3VVeGFCT0gydTJha3BCcEZKQ1d3MTc3cUFPNDBuWDJXSXZFblJVQ3lXOHY3RGw5TUNEY3c?oc=5
 - news | Gallup via Google News | 2025-07-19 | Books - Gallup Store | https://news.google.com/rss/articles/CBMiakFVX3lxTE9YTTRSNFZVb0R6RlZTdU9qNmJBV1BXQVg1TlV3Um94RVNLaXRya1h1TmpGWFhNSm1rd3BKUFY4UmdFMkxQblJBcjBzMkFPTzdLZXBuVGMtc2xyVWpaT0MzMHZrMVc2cl9BZ1E?oc=5
 - news | Gallup via Google News | 2025-08-07 | CliftonStrengths Theme Dynamics Cards - Gallup Store | https://news.google.com/rss/articles/CBMimwFBVV95cUxQMlNoWk9mZW9QWUNsLUhBUzE4UDRkcHVOVXRFSktOa0lvUGE2VTFqcnJPc0labmdKOW1RQkE4RFJYMlZVVHZYTjNjYlg5Q0NLSXRLTUxHZlhfamVCa0RXeFNxSEVoY2xUWEtEQzMwQUtYekhSTFZEdVhkaWlUQnFBN3V1aWV2WWxJZVdDN2otSi11UFoxNlpRMTd4cw?oc=5
@@ -11,6 +12,8 @@
 - institute | Ipsos | 2026-12-16 | Market Essentials | https://www.ipsos.com/en/market-essentials
 - institute | Ipsos | 2026-12-17 | Ipsos Predictions 2027: Personal resilience persists despite growing worries for their country | https://www.ipsos.com/en/ipsos-predictions-2027
 - institute | Ipsos | 2026-12-17 | How Project Fear Failed to Keep Britain in the EU – And the Signs That Anyone Could Have Read | https://www.ipsos.com/en/how-project-fear-failed-keep-britain-eu-and-signs-anyone-could-have-read
+- institute | Ipsos | 2026-12-18 | Sustainability Insights at a Glance: Explore Our Quarterly Infographics | https://www.ipsos.com/en/sustainability-insights-glance-explore-our-quarterly-infographics
+- institute | Ipsos | 2026-12-18 | The Ipsos Foundation: empowering children worldwide through education | https://www.ipsos.com/en/ipsos-foundation-empowering-children-worldwide-through-education
 - news | More in Common polling coverage via Google News | 2026-12-10 | I don’t believe in the Tory bounce yet - AOL.co.uk | https://news.google.com/rss/articles/CBMie0FVX3lxTFBRTmpjd2NYUTJnWXQtN0lhbElOSjkxLXFzYU0tcld4NW5HX2RLNVp3NmpSaXBZNWZMVUFNX3Y1bC1YSHlDbHVRcEx0WFRRb2MzYzRPTkVoQ3huLU5xc21xNmlud0U0MS10NGt5a0FYdTNOMjhRdGxGUk1IUQ?oc=5
 - institute | Pew Research Center | 2026-12-17 | Stay-at-home moms and dads in America | https://www.pewresearch.org/newsletter/social-and-demographic-trends/sdt-december-2026-newsletter/
 - institute | Pew Research Center | 2026-12-17 | Our Favorite Data Visualizations of 2026 | https://www.pewresearch.org/short-reads/2026/12/17/our-favorite-data-visualizations-of-2026/
@@ -20,3 +23,9 @@
 - institute | YouGov UK | 2026-12-17 | Christmas self-gifting: what Britons plan to buy for themselves this festive season | https://yougov.com/en-gb/articles/56187-christmas-self-gifting-what-britons-plan-to-buy-for-themselves-this-festive-season
 - institute | YouGov UK | 2026-12-17 | How has political opinion changed over 2026? | https://yougov.com/en-gb/articles/56183-how-has-political-opinion-changed-over-2026
 - institute | YouGov UK | 2026-12-17 | Welsh voting intention, 4-11 December 2026 | https://yougov.com/en-gb/articles/56184-welsh-voting-intention-4-11-december-2026
+- institute | YouGov UK | 2026-12-18 | What New Year’s resolutions are Britons making for 2027? | https://yougov.com/en-gb/articles/56200-what-new-years-resolutions-are-britons-making-for-2027
+- institute | YouGov UK | 2026-12-18 | How many people intend to give up alcohol for January 2027? | https://yougov.com/en-gb/articles/56201-how-many-people-intend-to-give-up-alcohol-for-january-2027
+- institute | YouGov UK | 2026-12-18 | How many people intend to go vegan in January 2027? | https://yougov.com/en-gb/articles/56202-how-many-people-intend-to-go-vegan-in-january-2027
+- institute | YouGov UK | 2026-12-18 | Only a quarter of Britons see a strong AI industry as necessary for the UK’s future success | https://yougov.com/en-gb/articles/56203-only-a-quarter-of-britons-see-a-strong-ai-industry-as-necessary-for-the-uks-future-success
+- institute | YouGov UK | 2026-12-18 | Loyalty programmes in Britain: does income change who joins and who benefits? | https://yougov.com/en-gb/articles/56204-loyalty-programmes-in-britain-does-income-change-who-joins-and-who-benefits
+- institute | YouGov UK | 2026-12-18 | Which Christmas ads are winning UK consumers so far in 2026? | https://yougov.com/en-gb/articles/56197-which-christmas-ads-are-winning-uk-consumers-so-far-in-2026

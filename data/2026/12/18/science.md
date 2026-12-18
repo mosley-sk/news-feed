@@ -1,9 +1,10 @@
-# science — 2026-12-18 (Tokyo) — 135 items
+# science — 2026-12-18 (Tokyo) — 180 items
 # kind | source | published | title | link
 
 - institute | MIT News (research) | 2026-12-17 | To adapt an AI model to a small device, keep its training notes concise | https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217
 - institute | MIT News (research) | 2026-12-17 | Gene therapy developed by MIT neuroscientists shows promise for rare neurodevelopment disorder | https://news.mit.edu/2026/gene-therapy-shows-promise-rare-neurodevelopment-disorder-1217
 - institute | NIST news | 2026-12-17 | NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence | https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence
+- journal | Nature | 2026-12-16 | Daily briefing: What’s holding back CRISPR? | https://www.nature.com/articles/d41586-026-04159-9
 - journal | Nature | 2026-12-17 | What does Jason Arday’s death mean for sociology? | https://www.nature.com/articles/d41586-026-03873-8
 - journal | Nature | 2026-12-17 | Science in 2027: the discoveries to watch for in the coming year | https://www.nature.com/articles/d41586-026-03975-3
 - journal | Nature | 2026-12-17 | Retinas, robots and rainforests: experts explain a year of remarkable science | https://www.nature.com/articles/d41586-026-03860-z
@@ -14,6 +15,12 @@
 - journal | Nature | 2026-12-17 | Scientists vow to protect academic freedom after far-right win in Germany | https://www.nature.com/articles/d41586-026-04053-4
 - journal | Nature | 2026-12-17 | This Moon rock could be long-sought piece of lunar mantle | https://www.nature.com/articles/d41586-026-04158-w
 - journal | Nature | 2026-12-17 | Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them | https://www.nature.com/articles/d41586-026-04156-y
+- journal | Nature | 2026-12-17 | Daily briefing: The ‘unicorn’ antibiotic in a 20-year-old soil sample | https://www.nature.com/articles/d41586-026-04168-8
+- journal | Nature | 2026-12-18 | Magical leaves and dug-up poetry: Books in brief | https://www.nature.com/articles/d41586-026-04046-3
+- journal | Nature | 2026-12-18 | The nostalgia trap | https://www.nature.com/articles/d41586-026-04091-y
+- journal | Nature | 2026-12-18 | Developing your grant-proposal playbook | https://www.nature.com/articles/d41586-026-03778-6
+- journal | Nature | 2026-12-18 | Five AI discoveries from the world’s biggest machine-learning conference | https://www.nature.com/articles/d41586-026-04106-8
+- journal | Nature | 2026-12-18 | Speed up retractions — or slow down publication | https://www.nature.com/articles/d41586-026-04144-2
 - journal | Nature Communications | 2026-12-17 | High-performance wavelength division multiplexers enabled by co-optimized inverse design | https://www.nature.com/articles/s41467-026-80061-2
 - journal | Nature Communications | 2026-12-17 | Zinc finger protein 469 (ZNF469) deletion attenuates inflammation and fibrosis in mice | https://www.nature.com/articles/s41467-026-80422-x
 - journal | Nature Communications | 2026-12-17 | Polyols regulate colloidal electrolytes to enhance high temperature performance of aqueous zinc metal batteries | https://www.nature.com/articles/s41467-026-79955-y
@@ -31,6 +38,13 @@
 - journal | Nature Communications | 2026-12-18 | Minute-scale volatile responses to volcanic conduit processes revealed by apatite | https://www.nature.com/articles/s41467-026-79978-5
 - journal | Nature Communications | 2026-12-18 | Cardiac contractions maintain endocardial identity by locally repressing venous fate | https://www.nature.com/articles/s41467-026-80580-y
 - journal | Nature Communications | 2026-12-18 | All-solution-processed tandem quantum-dot light-emitting diodes with exceptional efficiency and stability | https://www.nature.com/articles/s41467-026-81151-x
+- journal | Nature Communications | 2026-12-18 | Adaptive restructuring of Plasmodium falciparum populations associated with malaria resurgence in Rwanda | https://www.nature.com/articles/s41467-026-80698-z
+- journal | Nature Communications | 2026-12-18 | Anthropogenic emissions amplify global soil moisture seasonality | https://www.nature.com/articles/s41467-026-80370-6
+- journal | Nature Communications | 2026-12-18 | Targeted delivery of selective BET inhibitors | https://www.nature.com/articles/s41467-026-80474-z
+- journal | Nature Communications | 2026-12-18 | Transcriptional bridge converts DNA lesion geometries into polarized R-loop transcripts | https://www.nature.com/articles/s41467-026-80163-x
+- journal | Nature Communications | 2026-12-18 | More equable past and future warm climates in unprecedented high-resolution simulations | https://www.nature.com/articles/s41467-026-80069-8
+- journal | Nature Communications | 2026-12-18 | 3D genome remodeling during in vitro human hematopoietic development is linked to disease trait genetics | https://www.nature.com/articles/s41467-026-80088-5
+- journal | Nature Communications | 2026-12-18 | 4’-fluorouridine is a potent inhibitor of Oropouche virus in vitro and in animal infection models | https://www.nature.com/articles/s41467-026-80529-1
 - news | New Scientist | 2026-12-17 | Explosive volcano may have caused ancient AMOC shutdown | https://www.newscientist.com/article/2604869-explosive-volcano-may-have-caused-ancient-amoc-shutdown/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-17 | Hackers are coming for quantum computers, warns the FBI | https://www.newscientist.com/article/2605032-hackers-are-coming-for-quantum-computers-warns-the-fbi/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-17 | Covid restrictions caused a major flu strain to go extinct | https://www.newscientist.com/article/2605114-covid-restrictions-caused-a-major-flu-strain-to-go-extinct/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
@@ -38,6 +52,11 @@
 - news | New Scientist | 2026-12-17 | Japan’s moon lander has found a rock from the lunar mantle for the first time | https://www.newscientist.com/article/2605109-japans-moon-lander-has-found-a-rock-from-the-lunar-mantle-for-the-first-time/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-18 | Taking quantum computing from lab into industry | https://www.newscientist.com/article/2604114-taking-quantum-computing-from-lab-into-industry/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-18 | Scaling up the UK’s sought-after semiconductor strengths | https://www.newscientist.com/article/2603562-scaling-up-the-uks-sought-after-semiconductor-strengths/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-18 | Mathematicians once dreamed of mechanised maths – it’s here as a nightmare | https://www.newscientist.com/article/2605427-mathematicians-once-dreamed-of-mechanised-maths-its-here-as-a-nightmare/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-18 | Sniffer dogs trained to hunt down invasive species ravaging UK coasts | https://www.newscientist.com/article/2605005-sniffer-dogs-trained-to-hunt-down-invasive-species-ravaging-uk-coasts/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-18 | A new kind of force has been directly measured for the first time | https://www.newscientist.com/article/2604883-a-new-kind-of-force-has-been-directly-measured-for-the-first-time/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-18 | The 5 sci-fi shows we loved most in 2026, including a hidden Australian gem | https://www.newscientist.com/article/2604632-the-5-sci-fi-shows-we-loved-most-in-2026-including-a-hidden-australian-gem/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-18 | US-approved nerve stimulator may not actually help children with ADHD | https://www.newscientist.com/article/2605444-us-approved-nerve-stimulator-may-not-actually-help-children-with-adhd/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - journal | PNAS | 2026-12-08 | Giant magnetocaloric effect in a high-spin Shastry–Sutherland dipolar magnet | https://www.pnas.org/doi/abs/10.1073/pnas.2603196123?af=R
 - news | Phys.org | 2026-12-17 | Honeybee ejaculate helps fight deadly fungus | https://phys.org/news/2026-12-honeybee-ejaculate-deadly-fungus.html
 - news | Phys.org | 2026-12-17 | India's 'forever chemicals' boom with few safeguards | https://phys.org/news/2026-12-india-chemicals-boom-safeguards.html
@@ -122,6 +141,22 @@
 - news | Phys.org | 2026-12-18 | In the art of apologizing, timing matters | https://phys.org/news/2026-12-art.html
 - news | Phys.org | 2026-12-18 | GLP‑1 drugs are forcing retailers to overhaul return policies for clothes | https://phys.org/news/2026-12-glp1-drugs-retailers-overhaul-policies.html
 - news | Phys.org | 2026-12-18 | Researcher takes second-ever eDNA sample at the North Pole | https://phys.org/news/2026-12-edna-sample-north-pole.html
+- news | Phys.org | 2026-12-18 | A new farming solution could remove carbon dioxide from the atmosphere and boost crops | https://phys.org/news/2026-12-farming-solution-carbon-dioxide-atmosphere.html
+- news | Phys.org | 2026-12-18 | Peak darkness arrives with the winter solstice on Monday, but it only gets brighter from there | https://phys.org/news/2026-12-peak-darkness-winter-solstice-monday.html
+- news | Phys.org | 2026-12-18 | AI use in journalism leads to fewer sources, less appealing articles | https://phys.org/news/2026-12-ai-journalism-sources-appealing-articles.html
+- news | Phys.org | 2026-12-18 | Under their wing: The human 'mothers' who led an ibis odyssey | https://phys.org/news/2026-12-wing-human-mothers-ibis-odyssey.html
+- news | Phys.org | 2026-12-18 | Star that may be over 13 billion years old reveals an unexpected mix of elements | https://phys.org/news/2026-12-star-billion-years-reveals-unexpected.html
+- news | Phys.org | 2026-12-18 | Japan's population decline is not affecting all neighborhoods equally | https://phys.org/news/2026-12-japan-population-decline-affecting-neighborhoods.html
+- news | Phys.org | 2026-12-18 | A lens that cuts electron energy 50-fold could sharpen X-ray spectroscopy | https://phys.org/news/2026-12-lens-electron-energy-sharpen-ray.html
+- news | Phys.org | 2026-12-18 | Beyond investment: How a community approach can improve education for children under 3 | https://phys.org/news/2026-12-investment-community-approach-children.html
+- news | Phys.org | 2026-12-18 | A hidden food shortage may limit young lobster survival | https://phys.org/news/2026-12-hidden-food-shortage-limit-young.html
+- news | Phys.org | 2026-12-18 | The public and the private: New research suggests shared spaces could support smaller home living | https://phys.org/news/2026-12-private-spaces-smaller-home.html
+- news | Phys.org | 2026-12-18 | How a Pacific Ocean oscillation drives mangrove forest diebacks | https://phys.org/news/2026-12-pacific-ocean-oscillation-mangrove-forest.html
+- news | Phys.org | 2026-12-18 | The complexity of the immigration legal system shapes the effective exercise of migrants' rights | https://phys.org/news/2026-12-complexity-immigration-legal-effective-migrants.html
+- news | Phys.org | 2026-12-18 | Sound waves and milling turn zinc and water into nanoparticles at ultra-high concentrations | https://phys.org/news/2026-12-milling-zinc-nanoparticles-ultra-high.html
+- news | Phys.org | 2026-12-18 | Army ants give first aid to wounded nestmates while raids are still underway | https://phys.org/news/2026-12-army-ants-aid-wounded-nestmates.html
+- news | Phys.org | 2026-12-18 | MBARI technology tracks how ocean predators respond to El Niño | https://phys.org/news/2026-12-mbari-technology-tracks-ocean-predators.html
+- institute | RIKEN research news | 2026-12-17 | Sustainable plastics made from atmospheric CO 2 | https://www.riken.jp/en/news_pubs/research_news/pr/2026/20261218_1/index.html
 - news | Science (news) | 2026-12-17 | U.S. company moves to fix sickle cell disease mutations directly in patients | https://www.science.org/content/article/u-s-company-moves-fix-sickle-cell-disease-mutations-directly-patients
 - news | Science (news) | 2026-12-17 | Science ’s 2026 Breakthrough of the Year: AI transforms math | https://www.science.org/content/article/breakthrough-2026
 - news | Science (news) | 2026-12-17 | Meet the scientists checking the health claims for RFK’s favorite peptides | https://www.science.org/content/article/meet-scientists-checking-health-claims-rfk-s-favorite-peptides
@@ -134,5 +169,15 @@
 - news | ScienceDaily top science | 2026-12-17 | Astronomers accidentally discover the most chemically pristine galaxy ever seen | https://www.sciencedaily.com/releases/2026/12/261217005624.htm
 - news | ScienceDaily top science | 2026-12-17 | Ancient “penis worms” hold genetic secrets from the dawn of animal life | https://www.sciencedaily.com/releases/2026/12/261217005629.htm
 - news | ScienceDaily top science | 2026-12-17 | Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant | https://www.sciencedaily.com/releases/2026/12/261216074049.htm
+- news | ScienceDaily top science | 2026-12-18 | Antibiotic use from childhood linked to higher odds of IBS in young adulthood | https://www.sciencedaily.com/releases/2026/12/261213035423.htm
+- news | ScienceDaily top science | 2026-12-18 | Scientists discover a hidden threat to the Arctic’s elusive narwhals | https://www.sciencedaily.com/releases/2026/12/261215075921.htm
+- news | ScienceDaily top science | 2026-12-18 | This australian frog has a hidden color-shifting superpower | https://www.sciencedaily.com/releases/2026/12/261215075930.htm
+- news | ScienceDaily top science | 2026-12-18 | Your voice may reveal how fast your brain and body are aging | https://www.sciencedaily.com/releases/2026/12/261213035442.htm
+- news | ScienceDaily top science | 2026-12-18 | How prehistoric poop may have changed life on Earth forever | https://www.sciencedaily.com/releases/2026/12/261214013835.htm
+- news | ScienceDaily top science | 2026-12-18 | Ancient Romans may have loved this mysterious plant into extinction | https://www.sciencedaily.com/releases/2026/12/261213004709.htm
+- news | ScienceDaily top science | 2026-12-18 | One of earth’s toughest creatures could survive on Mars for over 1,000 years | https://www.sciencedaily.com/releases/2026/12/261215010450.htm
+- news | ScienceDaily top technology | 2026-12-11 | NASA reveals stunning first images from its revolutionary Roman Space Telescope | https://www.sciencedaily.com/releases/2026/12/261210215134.htm
 - news | ScienceDaily top technology | 2026-12-17 | A clever physics trick could capture the sunlight that solar panels miss | https://www.sciencedaily.com/releases/2026/12/261212075343.htm
 - news | ScienceDaily top technology | 2026-12-17 | Offshore wind farms are quietly reshaping the ocean floor on a massive scale | https://www.sciencedaily.com/releases/2026/12/261213004712.htm
+- news | ScienceDaily top technology | 2026-12-18 | Engineers create revolutionary new sound technology that could transform music | https://www.sciencedaily.com/releases/2026/12/261217005658.htm
+- news | ScienceDaily top technology | 2026-12-18 | AI could spot early signs of Alzheimer’s in under a minute | https://www.sciencedaily.com/releases/2026/12/261215225746.htm

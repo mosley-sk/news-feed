@@ -1,4 +1,4 @@
-# japan — 2026-12-18 (Tokyo) — 115 items
+# japan — 2026-12-18 (Tokyo) — 121 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-12-18 | (Reference) Change in the Guideline for Money Market Operations (December 2026 MPM) | http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf
@@ -70,6 +70,8 @@
 - news | Nikkei Asia |  | Eurasia moves to center of US strategic competition with China | https://asia.nikkei.com/opinion/eurasia-moves-to-center-of-us-strategic-competition-with-china
 - news | Nikkei Asia |  | Sara Duterte's ouster raises questions over Philippines' next leader | https://asia.nikkei.com/politics/sara-duterte-s-ouster-raises-questions-over-philippines-next-leader
 - news | Nikkei Asia |  | Japan overhauls its defense strategy: 5 things to know | https://asia.nikkei.com/spotlight/explainer/japan-overhauls-its-defense-strategy-5-things-to-know
+- news | Nikkei Asia |  | Japan overhauls its defense strategy: 5 things to know | https://asia.nikkei.com/spotlight/explainer/japan-overhauls-its-defense-strategy-5-things-to-know2
+- news | Nikkei Asia |  | BOJ chief Ueda puts wage talks, consumption tax cut in focus for 2027 | https://asia.nikkei.com/economy/bank-of-japan/boj-chief-ueda-puts-wage-talks-consumption-tax-cut-in-focus-for-2027
 - news | The Japan Times | 2026-12-17 | Five arrested in connection to death of GSDF officer as Koizumi faces criticism | https://www.japantimes.co.jp/news/2026/12/17/japan/crime-legal/police-arrest-gsdf-death/
 - news | The Japan Times | 2026-12-17 | Six lawmakers in Ichiro Ozawa’s group quit parties, including five from CDP | https://www.japantimes.co.jp/news/2026/12/17/japan/politics/ozawa-group-split-cdp/
 - news | The Japan Times | 2026-12-17 | Peacemakers turned preppers, Nordics unite air power to deter Russia | https://www.japantimes.co.jp/news/2026/12/17/world/politics/peacemakers-turned-preppers-nordics-russia/
@@ -95,6 +97,7 @@
 - news | The Japan Times | 2026-12-18 | Israel’s Arab citizens targeted as right-wing protests turn violent | https://www.japantimes.co.jp/news/2026/12/18/world/politics/israel-protests-turn-violent/
 - news | The Japan Times | 2026-12-18 | Key takeaways from Philippine VP Sara Duterte’s impeachment trial | https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/duterte-impeachment-trial-takeaways/
 - news | The Japan Times | 2026-12-18 | Inflation rises to highest pace in a year on higher energy costs | https://www.japantimes.co.jp/business/2026/12/18/economy/cpi-boj-inflation-electricity-november/
+- news | The Japan Times | 2026-12-18 | The Group of 20 diminished and delegitimized | https://www.japantimes.co.jp/editorials/2026/12/18/g20-diminished-delegitimized/
 - news | The Japan Times | 2026-12-18 | Five things to know about Britain’s House of Lords | https://www.japantimes.co.jp/news/2026/12/18/world/politics/uk-house-of-lords/
 - news | The Japan Times | 2026-12-18 | SMBC Nikko set to regain top yen bond ranking after six years | https://www.japantimes.co.jp/business/2026/12/18/companies/smbc-nikko-yen-bond-ranking/
 - news | The Japan Times | 2026-12-18 | Use of controversial YouTuber for government PR inappropriate, say 48% in survey | https://www.japantimes.co.jp/news/2026/12/18/japan/society/conspiracy-youtuber-inappropriate-survey/
@@ -104,6 +107,7 @@
 - news | The Japan Times | 2026-12-18 | Jewish Australians still at risk after Bondi attacks, inquiry finds | https://www.japantimes.co.jp/news/2026/12/18/world/crime-legal/bondi-attacks-inquiry/
 - news | The Japan Times | 2026-12-18 | Stray dogs a growing menace in Egypt as human and canine populations rise | https://www.japantimes.co.jp/news/2026/12/18/world/society/egypt-stray-dogs/
 - news | The Japan Times | 2026-12-18 | Bank of Japan takes rates to a 31-year high | https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/
+- news | The Japan Times | 2026-12-18 | Kimchi, bun cha and Asia’s battle for soft power | https://www.japantimes.co.jp/commentary/2026/12/18/world/asias-soft-power-battle/
 - news | The Japan Times | 2026-12-18 | Chinese companies hunt for access to AI chips in cat-and-mouse game with U.S. | https://www.japantimes.co.jp/business/2026/12/18/companies/china-companies-us-data-centers/
 - news | The Japan Times | 2026-12-18 | ‘Kidults’ make their mark on toy market | https://www.japantimes.co.jp/business/2026/12/18/companies/kidults-japan-toy-market/
 - news | The Japan Times | 2026-12-18 | Under their wing: the human ‘mothers’ who led an ibis odyssey | https://www.japantimes.co.jp/environment/2026/12/18/wildlife/ibis-odyssey/
@@ -116,3 +120,5 @@
 - news | The Japan Times | 2026-12-18 | Japan approves sweeping overhaul of its security policy | https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/
 - news | The Japan Times | 2026-12-18 | Koizumi fends off questions on death of GSDF officer following unofficial training | https://www.japantimes.co.jp/news/2026/12/18/japan/politics/koizumi-gsdf-deaths/
 - news | The Japan Times | 2026-12-18 | Texas Tech QB Thomas Castellanos cleared to play in College Football Playoff | https://www.japantimes.co.jp/sports/2026/12/18/more-sports/texas-tech-castellanos-cleared/
+- news | The Japan Times | 2026-12-18 | Rules for disposing of lithium-ion batteries to be tightened | https://www.japantimes.co.jp/news/2026/12/18/japan/lithium-ion-battery-disposal/
+- news | The Japan Times | 2026-12-18 | ‘Prostitute politics’: When Japanese rumors return as foreign news | https://www.japantimes.co.jp/commentary/2026/12/18/japan/japan-prostitute-politics/

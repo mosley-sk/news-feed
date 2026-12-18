@@ -1,4 +1,4 @@
-# vfx — 2026-12-18 (Tokyo) — 27 items
+# vfx — 2026-12-18 (Tokyo) — 31 items
 # kind | source | published | title | link
 
 - news | Animation World Network | 2026-12-17 | AWN Jobs Roundup, December 17: 15 Animation and VFX Openings Worldwide | https://www.awn.com/news/awn-jobs-roundup-december-17-15-animation-and-vfx-openings-worldwide
@@ -17,6 +17,8 @@
 - news | BlenderNation | 2026-12-17 | Material Lighting Nodes: full control over light in EEVEE | https://www.blendernation.com/2026/12/17/material-lighting-nodes-full-control-over-light-in-eevee/
 - news | BlenderNation | 2026-12-17 | Sky Forge: Free Browser Studio for 4K/8K Procedural Space HDRIs and Clean Blender 5.3 Cycles Lighting | https://www.blendernation.com/2026/12/17/sky-forge-free-browser-studio-for-4k-8k-procedural-space-hdris-and-clean-blender-5-3-cycles-lighting/
 - news | BlenderNation | 2026-12-17 | Koshizu Trees 1.0.1: Japanese garden trees for Blender, with five evergreens coming free in v1.1 | https://www.blendernation.com/2026/12/17/koshizu-trees-1-0-1-japanese-garden-trees-for-blender-with-five-evergreens-coming-free-in-v1-1/
+- news | BlenderNation | 2026-12-18 | Blender Jobs for December 18, 2026 | https://www.blendernation.com/2026/12/18/blender-jobs-for-december-18-2026/
+- news | BlenderNation | 2026-12-18 | Blender52 is BACK in 2027 | https://www.blendernation.com/2026/12/18/blender52-is-back-in-2027/
 - news | CGWORLD | 2026-12-18 | Vol.3：俯瞰絵の構図法 - 連載 | https://cgworld.jp/regular/vol3.html
 - news | CGWORLD | 2026-12-18 | CGWORLD vol.342（2027年2月号）『楽園追放 心のレゾナンス』特集号を先行告知！ - ニュース | https://cgworld.jp/flashnews/cgw342-pr.html
 - news | CGWORLD | 2026-12-18 | After Effects用パーティクルシミュレータ「Spatium」リリース 物理法則に従う火花、火の粉、ポータル、呪文などをGPUで高速シミュレート - ニュース | https://cgworld.jp/flashnews/01-202612-AE-Spatium.html
@@ -25,6 +27,8 @@
 - news | Cartoon Brew | 2026-12-17 | The Big Bad Wolf Gets A PR Makeover In The Trailer For Joeri Christiaen’s ‘The Wolf’s Dinner’ (EXCLUSIVE) | https://www.cartoonbrew.com/tv/the-wolfs-dinner-trailer-270772.html
 - news | Cartoon Brew | 2026-12-17 | Pixar Is PETA’s Company Of The Year, And Rightfully So: A Look At The Science And Craft Of ‘Hoppers’ | https://www.cartoonbrew.com/awards/pixar-peta-award-hoppers-science-animation-craft-270782.html
 - news | Cartoon Brew | 2026-12-17 | 14,000 Frames, Zero Cuts: Watch Liron Topaz’s Full Oscar-Shortlisted Short ‘Saba’ (EXCLUSIVE) | https://www.cartoonbrew.com/shorts/liron-topaz-oscar-shortlisted-saba-now-online-270775.html
+- news | Cartoon Brew | 2026-12-18 | George Gendi On How ‘Apple & Onion’s’ Influenced His Netflix Adult Comedy ‘Living the Dream’ | https://www.cartoonbrew.com/series/george-gendi-netflix-living-the-dream-270770.html
 - news | Stash | 2026-12-17 | Nexus Studios Signs Mixed-Medium Director Kapi Kurtaran | https://www.stashmedia.tv/nexus-studios-signs-mixed-medium-director-kapi-kurtaran/
 - news | Stash | 2026-12-17 | BTS Bears: Here’s how Nick Ball & Untold Studios Made Christmas Just Right for Morrisons | https://www.stashmedia.tv/bts-bears-heres-how-nick-ball-untold-studios-made-christmas-just-right-for-morrisons/
 - news | befores & afters | 2026-12-17 | Re-imagining the green guy | https://beforesandafters.com/2026/12/17/re-imagining-the-green-guy/
+- news | befores & afters | 2026-12-18 | Coming soon! A very special issue of the magazine on 25 years of ‘The Lord of the Rings’ | https://beforesandafters.com/2026/12/18/coming-soon-a-very-special-issue-of-the-magazine-on-25-years-of-the-lord-of-the-rings/

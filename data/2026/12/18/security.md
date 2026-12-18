@@ -1,4 +1,4 @@
-# security — 2026-12-18 (Tokyo) — 38 items
+# security — 2026-12-18 (Tokyo) — 54 items
 # kind | source | published | title | link
 
 - news | BleepingComputer | 2026-12-17 | New GhostBroker Android malware uses 133 exploits to root devices | https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/
@@ -12,11 +12,18 @@
 - news | BleepingComputer | 2026-12-17 | Germany sends Android device alerts to Keenadu malware victims | https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/
 - news | BleepingComputer | 2026-12-17 | Redis suffers security breach exposing customer database backups | https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/
 - news | BleepingComputer | 2026-12-17 | Booking.com warns of third-party breach exposing ID verification data | https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/
+- news | BleepingComputer | 2026-12-18 | 1Password links November security breach to fake job interview | https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/
+- news | BleepingComputer | 2026-12-18 | SonicWall warns of critical SMA1000 flaw targeted in attacks | https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/
+- news | BleepingComputer | 2026-12-18 | Deloitte data breach exposed info of nearly 390,000 employees | https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/
+- news | BleepingComputer | 2026-12-18 | New Barracuda ESG vulnerability exploited in zero-day attacks | https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/
 - blog | Cisco Talos | 2026-12-17 | Pour one out for our incident response friends | https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/
 - news | Dark Reading | 2026-12-17 | What We Missed: Chinese Code Found in Air Force's Platform One | https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one
 - news | Dark Reading | 2026-12-17 | Abbott Suffers 14M+ Data Breach & Class 1 Device Recall | https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall
+- news | Dark Reading | 2026-12-18 | Amid Increasing Attacks, Small Businesses Need More Government Support | https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support
 - official | IPA Japan | 2026-12-16 | 【再度周知】IISとASP.NETに関連する脆弱性「NemesIIS」（CVE-2026-142748）に関する対応について | https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html
 - official | IPA Japan | 2026-12-17 | PHPの脆弱性対策について（2026年12月） | https://www.ipa.go.jp/security/security-alert/2026/alert20261218.html
+- official | IPA Japan | 2026-12-17 | Cisco Secure Firewall ASAおよびCisco Secure FTDの脆弱性対策について(CVE-2026-131524) | https://www.ipa.go.jp/security/security-alert/2026/alert20261218_2.html
+- official | JPCERT/CC | 2026-12-18 | 注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起 (公開) | https://www.jpcert.or.jp/at/2026/at260041.html
 - official | Japan Vulnerability Notes | 2026-11-12 | SoftBank製Airターミナル6におけるOSコマンドインジェクションの脆弱性 | https://jvn.jp/jp/JVN64740097/
 - official | Japan Vulnerability Notes | 2026-12-17 | CISA ICS Advisory / ICS Medical Advisory（2026年12月17日） | https://jvn.jp/vu/JVNVU94611426/
 - blog | Malwarebytes | 2026-12-17 | Inside the AI deepfake tool that turns your photos into nudes | https://www.malwarebytes.com/blog/threat-intel/2026/12/inside-the-ai-deepfake-tool-that-turns-your-photos-into-nudes
@@ -34,8 +41,17 @@
 - news | SecurityWeek | 2026-12-17 | US Justice Department Reportedly Hacked via NemesIIS Vulnerability | https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/
 - news | SecurityWeek | 2026-12-17 | Redis Development Systems Hacked, Customer Data Exposed | https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/
 - news | SecurityWeek | 2026-12-17 | PHP Security Updates Resolve Critical Code Execution Vulnerabilities | https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/
+- news | SecurityWeek | 2026-12-18 | SonicWall Fixes SMA 1000 Flaw After Suspected Attacks | https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/
+- news | SecurityWeek | 2026-12-18 | Barracuda Warns of Third Exploited ESG Vulnerability Since November | https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/
+- news | SecurityWeek | 2026-12-18 | Second Anthropic-Found Drupal Flaw Comes Under Attack | https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/
+- news | SecurityWeek | 2026-12-18 | Critical Ping Identity Vulnerability Exploited in Attacks | https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/
+- news | SecurityWeek | 2026-12-18 | Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks | https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/
+- news | SecurityWeek | 2026-12-18 | Microsoft Security Scan Triggered Major Azure Outage | https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/
 - news | The Record | 2026-12-17 | Suspected Chinese hackers use Telegram to target organization in Belarus | https://therecord.media/belarus-silver-fox-china-malware
 - news | The Record | 2026-12-17 | Google agrees to $1 billion fine for requiring AI search for children | https://therecord.media/google-ai-overview-ftc
 - news | The Record | 2026-12-17 | House votes to extend powerful surveillance law, but faces obstacles in Senate | https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate
 - news | The Record | 2026-12-17 | Canada’s Alberta province says citizen data stolen during cyberattack | https://therecord.media/canada-alberta-cyberattack-data
 - news | The Record | 2026-12-17 | Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say | https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat
+- news | The Record | 2026-12-18 | Russian hacker jailed for attacks on U.S. and European energy facilities | https://therecord.media/russian-hacker-artem-revenskii-sentenced
+- news | The Record | 2026-12-18 | Crypto thefts top record $10 billion in 2026, with North Korea behind most losses | https://therecord.media/crypto-thefts-hit-record-ten-billion
+- news | The Record | 2026-12-18 | More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads | https://therecord.media/british-brands-report-wave-of-christmas-breaches

@@ -1,4 +1,4 @@
-# debate — 2026-12-18 (Tokyo) — 139 items
+# debate — 2026-12-18 (Tokyo) — 168 items
 # kind | source | published | title | link
 
 - news | City Journal | 2026-12-17 | Bias in Medical Journals | https://www.city-journal.org/article/city-journal-daily-newsletter-dec-17-2026
@@ -6,17 +6,22 @@
 - news | City Journal | 2026-12-17 | USA Biosciences’ Medicaid Morass | https://www.city-journal.org/article/usa-biosciences-medicaid-billing-tests
 - news | City Journal | 2026-12-17 | Luigi Mangione and the Unfinished American Revolution | https://www.city-journal.org/article/depose-luigi-mangione-book-health-care
 - news | City Journal | 2026-12-17 | What Critics Get Wrong About Civics Centers | https://www.city-journal.org/article/university-civic-centers-liberal-arts-western-civilization
+- news | City Journal | 2026-12-18 | The French Far Left Wants Young People to Bully Their Parents | https://www.city-journal.org/article/far-left-party-la-france-insoumise-mathilde-panot
+- news | City Journal | 2026-12-18 | Whites Aren’t the Reason Young Black Men Commit Murder | https://www.city-journal.org/article/city-journal-daily-newsletter-dec-18-2026
 - news | Compact | 2026-12-17 | Marriage Is the Last Institution Standing | https://www.compactmag.com/article/marriage-is-the-last-institution-standing/
+- news | Compact | 2026-12-18 | How the Right Is Winning Latin America’s Working Class | https://www.compactmag.com/article/how-the-right-is-winning-latin-americas-working-class/
 - news | Dissent | 2026-12-17 | Practice for Self-Government | https://dissentmagazine.org/online_articles/connecticut-citizens-assembly/
 - blog | FIRE |  | 20th-Century Free Speech Struggles | Soapbox 2026 | https://www.fire.org/news/podcasts/so-speak-free-speech-podcast/20th-century-free-speech-struggles-soapbox-2026
 - blog | FIRE | 2026-12-17 | New Year’s resolutions for a freer, less censored world | https://www.fire.org/news/new-years-resolutions-freer-less-censored-world
 - blog | FIRE — So to Speak | 2026-12-17 | Ep. 290: 20th-Century Free Speech Struggles | Soapbox 2026 | https://sotospeak.libsyn.com/ep-290-20th-century-free-speech-struggles-soapbox-2026
 - blog | Heterodox Academy — Free the Inquiry | 2026-12-17 | The Dangerous Ideas Course: Can Students Learn to Argue Both Sides? | https://www.freetheinquiry.com/p/the-dangerous-ideas-course-can-students
+- blog | Heterodox Academy — Free the Inquiry | 2026-12-18 | A Heterodox Education Reading List: 2026 Edition | https://www.freetheinquiry.com/p/a-heterodox-education-reading-list-cd5
 - news | Jacobin | 2026-12-17 | Ireland’s Communists Never Reached the Promised Land | https://jacobin.com/2026/12/ireland-communist-movement-capitalism-empire
 - news | Jacobin | 2026-12-17 | The Rise of Techno-Bonapartism | https://jacobin.com/2026/12/the-rise-of-techno-bonapartism
 - news | Jacobin | 2026-12-17 | AI Is a Problem, Not an Apocalypse | https://jacobin.com/2026/12/ai-yudkowsky-doomerism-cybersecurity-jobs
 - news | Jacobin | 2026-12-17 | Israel’s Forever Wars Will Keep Going Under Eisenkot | https://jacobin.com/2026/12/israel-eisenkot-economy-security-palestine
 - news | Jacobin | 2026-12-17 | Kalshi Is Betting It Can Call Gambling a Financial Market | https://jacobin.com/2026/12/kalshi-mansour-gambling-platform-finance
+- news | Jacobin | 2026-12-18 | The English Peasants’ Revolt Was a Very Modern Struggle | https://jacobin.com/2026/12/english-peasant-revolt-greengrass-blakemore
 - news | Mother Jones via Google News | 2026-12-17 | A Bay Area school was touted as a “safe harbor.” Then a former dean was arrested for sexual abuse. - Mother Jones | https://news.google.com/rss/articles/CBMivgFBVV95cUxNNXpGWVlnNkhxYlJmM1pYYXROb3pSekV5MThwekU1ZzR3d1pTSXBWcnhydl8zLWs2Q1JrWnJJT3VhVVJlenpWM2FVNnRhY0s2bUhaaG9IeU5OamZhdW12bVlobE81NXM0LTBub2FPT1I2RXBBVlFYZ2RQMVJxSGN3UjhNN2hUbEszOTRicU5pMVhrczF3UGRVdUc0bHpHcUl1VnZRWnFTUDBqZHdBS2pORGdXdHdtUzl3ZXV6aWxB?oc=5
 - news | Mother Jones via Google News | 2026-12-17 | Sen. Elizabeth Warren Revives $2 Trillion “Buy Green” and “Build Green” Proposals - Mother Jones | https://news.google.com/rss/articles/CBMirAFBVV95cUxNRzk4M1VPbUtJNFVjZWtFUFEyczlDaU03QVQ5S0JtRnNLWnZQT2htUnZjdXM5NzZVcmd6ZE5wQ2VUX3B0My13aTRDY05xRXdzUEdrc3VvQWFTX1BjV0dOQ3F2RVdkeW1YczlCOHlkZ0ZOc1FZbEVRd2Z0TTJES0w3cWtiWG5IWVBMZEhKck5TdTVPZE5FOUkwemtSZkJQVjBwOWhmQkNTSjVxSm1V?oc=5
 - news | Mother Jones via Google News | 2026-12-17 | Trump’s Iran War Has Been a Record Payday For Weapons Manufacturers - Mother Jones | https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTE0tdTZRTnNVdTdnNjZ2MEFKXzB3WGFUOGtmUjFtTTdfZk1heWZqTE9USmNBbUhjcG9jWjJZT0RvUEQ3SFNTQTVTYUFUVVdXQXNPX2dlSGZBWFNDYmh4YUxBN3BTcUQ5ZWJBNWJycnUwcjg4V21YZTdCckxzajhRYjNWdHRaSnNaV19OWERiSWZBOUdXTU9aTVJFQlhrVVlqUzFJTnlMTmYtX180TWIzRlcyS0cwM3pD?oc=5
@@ -65,6 +70,14 @@
 - news | Reason | 2026-12-17 | Brennan Center Symposium on "2026's Most Significant State Constitutional Cases" | https://reason.com/volokh/2026/12/17/brennan-center-symposium-on-2026s-most-significant-state-constitutional-cases/
 - news | Reason | 2026-12-18 | We Need A Total and Complete Shutdown Of The Arkansas Supreme Court Until We Can Figure Out What Is Going On | https://reason.com/volokh/2026/12/17/we-need-a-total-and-complete-shutdown-of-the-arkansas-supreme-court-until-we-can-figure-out-what-is-going-on/
 - news | Reason | 2026-12-18 | Trump's Cruel Policy of Mass Delegalization | https://reason.com/volokh/2026/12/17/trumps-cruel-policy-of-mass-delegalization/
+- news | Reason | 2026-12-18 | Open Thread | https://reason.com/volokh/2026/12/18/open-thread-422/
+- news | Reason | 2026-12-18 | Brickbat: A Man's Home Is No Longer His Castle | https://reason.com/2026/12/18/brickbat-a-mans-home-is-no-longer-his-castle/
+- news | Reason | 2026-12-18 | Review: Another Installment in the Pride and Prejudice Universe | https://reason.com/2026/12/18/the-other-bennet-sister/
+- news | Reason | 2026-12-18 | Travelers Can Be Detained At The Border With Few Constitutional Limits | https://reason.com/2026/12/18/travelers-can-be-detained-at-the-border-with-few-constitutional-limits/
+- news | Reason | 2026-12-18 | Today in Supreme Court History: December 18, 1944 | https://reason.com/volokh/2026/12/18/today-in-supreme-court-history-december-18-1944-8/
+- news | Reason | 2026-12-18 | Most Americans Now Support Government-Run Healthcare—If They Don't Know the Details | https://reason.com/2026/12/18/most-americans-now-support-government-run-healthcare-if-they-dont-know-the-details/
+- blog | Sex Matters | 2026-12-18 | The history of our case on the EHRC code | https://sex-matters.org/latest/the-history-of-our-case-on-the-ehrc-code/
+- blog | Sex Matters | 2026-12-18 | Why we are taking the EHRC to court | https://sex-matters.org/latest/why-we-are-taking-the-ehrc-to-court/
 - news | Spiked | 2026-12-17 | Why would the working class want to save the BBC? | https://www.spiked-online.com/2026/12/17/why-would-the-working-class-want-to-save-the-bbc/
 - news | Spiked | 2026-12-17 | The jihadist from Slough who wanted to behead the king | https://www.spiked-online.com/2026/12/17/the-jihadist-from-slough-who-wanted-to-behead-the-king/
 - news | Spiked | 2026-12-17 | Natty T? The National Trust should be stuffy and proud | https://www.spiked-online.com/2026/12/17/natty-t-the-national-trust-should-be-stuffy-and-proud/
@@ -87,12 +100,16 @@
 - news | The Dispatch | 2026-12-18 | Trump’s Lies Are Getting Dumber | https://thedispatch.com/article/trump-carroll-immunity-supreme-court/
 - news | The Dispatch | 2026-12-18 | The Abject Failure of the Federal Measles Response | https://thedispatch.com/article/rfk-jr-measles-outbreaks-failure/
 - news | The Dispatch | 2026-12-18 | What Gen Z Is Doing Right | https://thedispatch.com/article/gen-z-culture-economy-technology/
+- news | The Dispatch | 2026-12-18 | Will the Pretti Murder Charges Stick? | https://thedispatch.com/newsletter/morning/will-the-pretti-murder-charges-stick/
 - news | The Free Press | 2026-12-17 | Is It Over for Nvidia? Plus. . . | https://www.thefp.com/p/is-it-over-for-nvidia-plus-daylight-saving-alex-pretti-more
 - news | The Free Press | 2026-12-17 | Tough Love: I’m Scared to Try IVF Again | https://www.thefp.com/p/tough-love-im-scared-to-try-ivf-again-abigail-shrier
 - news | The Free Press | 2026-12-17 | Ross Douthat: The AI Builders Losing Faith in the Future | https://www.thefp.com/p/ross-douthat-the-ai-builders-losing-faith-tech-business
 - news | The Free Press | 2026-12-17 | Why Trump Fired His No. 2 Diplomat at the UN | https://www.thefp.com/p/why-trump-fired-his-no-2-diplomat-united-nations-trump
 - news | The Free Press | 2026-12-17 | Niall Ferguson: The Colonization of Europe | https://www.thefp.com/p/niall-ferguson-the-colonization-of-europe
 - news | The Free Press | 2026-12-18 | EXCLUSIVE: Elizabeth Holmes Says She Has New Evidence Proving Her Innocence | https://www.thefp.com/p/exclusive-elizabeth-holmes-says-she
+- news | The Free Press | 2026-12-18 | Hans Morgenthau and the War for America’s Soul | https://www.thefp.com/p/hans-morgenthau-and-the-war-for-americas
+- news | The Free Press | 2026-12-18 | The AI Movie Coming to Theaters, with Zack London | https://www.thefp.com/p/the-ai-movie-coming-to-theaters-with-zack-london-gossip-goblin
+- news | The Free Press | 2026-12-18 | TGIF: The Birds and the Buildings | https://www.thefp.com/p/tgif-the-birds-and-the-buildings
 - news | The Nation | 2026-12-17 | Harvard’s Graduate Students Strike Again | https://www.thenation.com/article/activism/harvards-graduate-students-strike-hgsu-claire-valdez/
 - news | The Nation | 2026-12-17 | Isabella Weber’s Vision of How to Make the Economy Work for Everyone | https://www.thenation.com/article/economy/anti-fascist-economics-review-isabella-weber/
 - news | The Nation | 2026-12-17 | We Don’t Need Another Hero | https://www.thenation.com/article/politics/progressives-2028-presidential-race-grassroots-organizing/
@@ -102,6 +119,9 @@
 - news | The Nation | 2026-12-17 | Democrats Just Took a First Step In the Fight Against Dark Money | https://www.thenation.com/article/politics/democrats-dark-money-ban/
 - news | The Nation | 2026-12-17 | Franco’s Ghost Still Haunts Spain | https://www.thenation.com/article/politics/francos-ghost-still-haunts-spain/
 - news | The Nation | 2026-12-17 | An Abundance of Alibis | https://www.thenation.com/article/politics/abundance-movement-libertarians-baaja/
+- news | The Nation | 2026-12-18 | The Young Republicans Don’t Know What to Do Now | https://www.thenation.com/article/politics/ny-young-republican-gala-dispatch/
+- news | The Nation | 2026-12-18 | How Iowa Defected From MAGA | https://www.thenation.com/article/politics/democrats-iowa-maga-purge/
+- news | The Nation | 2026-12-18 | More Tech Outages Are Coming. Here’s What Washington Must Do. | https://www.thenation.com/article/society/tech-outages-washington/
 - news | The New Republic | 2026-12-17 | Trump Aides Shiv Stephen Miller with Damning Leaks as MAGA Cracks Up | https://newrepublic.com/article/219132/trump-aides-shiv-stephen-miller-damning-leaks-maga-cracks
 - news | The New Republic | 2026-12-17 | Meet Yet Another Struggling Group Getting Screwed by Private Equity | https://newrepublic.com/article/219057/mobile-manufactured-home-residents-screwed-private-equity
 - news | The New Republic | 2026-12-17 | How Christians Are Leading This Country Astray | https://newrepublic.com/article/219050/christianity-america-white-nationalism-authoritarianism
@@ -130,6 +150,11 @@
 - news | The New Republic | 2026-12-17 | Trump Rages After Congress Overrides His Epstein Veto | https://newrepublic.com/post/219208/trump-rages-congress-overrides-epstein-veto
 - news | The New Republic | 2026-12-17 | The Lutnick Hearing Disgraced Trump More Than Lutnick | https://newrepublic.com/article/219213/lutnick-hearing-disgraced-trump-nvidia
 - news | The New Republic | 2026-12-17 | Survivor Sues DOJ Under New Epstein Files Law | https://newrepublic.com/post/219217/survivor-sues-doj-new-epstein-files-law
+- news | The New Republic | 2026-12-18 | Trump Seethes at Epstein Defeat as MAGA Rep Nukes Him in F-Bomb Tirade | https://newrepublic.com/article/219218/trump-seethes-epstein-defeat-maga-rep-nukes-f-bomb-tirade
+- news | The New Republic | 2026-12-18 | Is Comey Being Persecuted? Yes. But Let’s Not Forget Who He Is. | https://newrepublic.com/article/219211/james-comey-trump-persecuted
+- news | The New Republic | 2026-12-18 | How Kamala Harris Could Stand Out in the Crowded 2028 Field | https://newrepublic.com/article/219176/kamala-harris-stand-crowded-2028-field
+- news | The New Republic | 2026-12-18 | The Year That MAGA Became Deeply Lame | https://newrepublic.com/article/219004/maga-trump-cultural-relevance-deeply-lame-2026
+- news | The New Republic | 2026-12-18 | Transcript: As Trump Seethes over Epstein Defeat, MAGA Rep F-bombs Him | https://newrepublic.com/article/219219/transcript-trump-seethes-epstein-defeat-maga-rep-f-bombs
 - news | UnHerd | 2026-12-18 | Christopher Rodriguez needed a dad | https://unherd.com/2026/12/christopher-rodriguez-needed-a-dad/?edition=us
 - news | UnHerd | 2026-12-18 | How France lost its soul | https://unherd.com/2026/12/how-france-lost-its-soul/?edition=us
 - news | UnHerd | 2026-12-18 | Burnham’s plan is 10 years too late | https://unherd.com/2026/12/andys-plan-is-10-years-too-late/?edition=us
@@ -140,3 +165,7 @@
 - news | Vox | 2026-12-17 | The 6 healthcare solutions on Americans’ holiday wish lists this year | https://www.vox.com/good-medicine-newsletter/514625/healthcare-policy-medicare-for-all-medicaid-aca-2027
 - news | Vox | 2026-12-17 | The most self-sabotaging veto in presidential history? | https://www.vox.com/today-explained-newsletter/514597/trump-epstein-veto-override
 - news | Vox | 2026-12-18 | Howard Lutnick’s very bad day on the Hill | https://www.vox.com/the-logoff-newsletter-trump/514839/howard-lutnick-nvidia-testimony-senate
+- news | Vox | 2026-12-18 | HIV can hide in the body for decades. Scientists are now mapping where it lives. | https://www.vox.com/future-perfect/514814/hiv-reservoirs-atlas-ai-cure-treatment
+- news | Vox | 2026-12-18 | The Supreme Court is wasting its time on Donald Trump’s personal legal problems | https://www.vox.com/politics/514827/supreme-court-trump-carroll-immunity
+- news | Vox | 2026-12-18 | How to find the “true meaning” of Christmas if you don’t believe in God | https://www.vox.com/advice/514284/christmas-non-religious-celebrations
+- news | Vox | 2026-12-18 | 4 low-lift ways to feel more connected to your family during holiday gatherings | https://www.vox.com/advice/513742/make-christmas-holidays-more-fun-meaningful-joyful

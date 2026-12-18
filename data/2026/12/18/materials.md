@@ -1,8 +1,12 @@
-# materials — 2026-12-18 (Tokyo) — 52 items
+# materials — 2026-12-18 (Tokyo) — 56 items
 # kind | source | published | title | link
 
 - journal | Nature Materials | 2026-12-17 | Scaling polymer photocatalysts | https://www.nature.com/articles/s41563-026-02844-8
 - journal | Nature Materials | 2026-12-17 | Vacuum-processable organohydrogel for stretchable gold electronics with near-zero gauge factors | https://www.nature.com/articles/s41563-026-02828-8
+- journal | Nature Materials | 2026-12-18 | In-body printing | https://www.nature.com/articles/s41563-026-02845-7
+- journal | Nature Materials | 2026-12-18 | Ultrastrong light–matter coupling in materials | https://www.nature.com/articles/s41563-026-02811-3
+- journal | Nature Materials | 2026-12-18 | Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biosensor | https://www.nature.com/articles/s41563-026-02833-x
+- journal | Nature Materials | 2026-12-18 | Supercurrent confined to edges in bulk-conducting SnTe(111) films | https://www.nature.com/articles/s41563-026-02824-y
 - preprint | arXiv cond-mat.mtrl-sci | 2026-12-18 | Comprehensive Characterization and Optoelectronic Significance of Ho3+ and Cr3+ Co-doped ZnAl2O4 Spinels | https://arxiv.org/abs/2612.27310
 - preprint | arXiv cond-mat.mtrl-sci | 2026-12-18 | Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded Interfaces | https://arxiv.org/abs/2612.27316
 - preprint | arXiv cond-mat.mtrl-sci | 2026-12-18 | Mapping the phonon Edelstein and magnetization effects across chiral phonon materials | https://arxiv.org/abs/2612.27422

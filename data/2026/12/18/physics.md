@@ -1,4 +1,4 @@
-# physics — 2026-12-18 (Tokyo) — 75 items
+# physics — 2026-12-18 (Tokyo) — 85 items
 # kind | source | published | title | link
 
 - journal | Physical Review Letters | 2026-12-16 | Quantum Timekeeping and the Dynamics of Scrambling in Critical Systems | http://link.aps.org/doi/10.1103/lbvb-c8m9
@@ -12,6 +12,16 @@
 - journal | Physical Review Letters | 2026-12-16 | Two Types of Acoustic Plasmons in ${\mathrm{Sr}}_{2}{\mathrm{RuO}}_{4}$ Driven by Short-Range Coulomb Interactions | http://link.aps.org/doi/10.1103/h1lm-wb22
 - journal | Physical Review Letters | 2026-12-16 | Electronic Correlations and Dynamical Screening with Ab Initio Quantum Embedding | http://link.aps.org/doi/10.1103/bp46-97l5
 - journal | Physical Review Letters | 2026-12-16 | Squirming in Viscoplastic Fluid | http://link.aps.org/doi/10.1103/ty6g-l159
+- journal | Physical Review Letters | 2026-12-17 | Loss-Tolerant Quantum Correlations between Atomic and Photonic Qubits | http://link.aps.org/doi/10.1103/h874-cszl
+- journal | Physical Review Letters | 2026-12-17 | Observation of Pair Production of Longitudinally Polarized $Z$ Bosons in Four-Lepton Final State with the ATLAS Detector | http://link.aps.org/doi/10.1103/sbzy-wrhr
+- journal | Physical Review Letters | 2026-12-17 | Anomalous Evolution of Binding Energies Revealed and Explained by Direct Mass Measurements at the $N=126$ Shell Closure below $^{208}\mathrm{Pb}$ | http://link.aps.org/doi/10.1103/nfpy-9zjc
+- journal | Physical Review Letters | 2026-12-17 | Simultaneous $αβ$ Decay: A New Mode of Nuclear Instability | http://link.aps.org/doi/10.1103/76pc-tspc
+- journal | Physical Review Letters | 2026-12-17 | AI-Accelerated Metallized $σ$-Bonding Screening for Discovering Phonon-Mediated Superconductors | http://link.aps.org/doi/10.1103/3ks4-64cq
+- journal | Physical Review Letters | 2026-12-17 | Tip-Tuned Renormalization-Group Spectroscopy Unmasks a False-Positive Topological Superconducting Vortex | http://link.aps.org/doi/10.1103/xtkg-zqzg
+- journal | Physical Review Letters | 2026-12-17 | Photonic Antiferromagnetic Quantum Anomalous Hall Effect with Switchable Chirality of Edge States | http://link.aps.org/doi/10.1103/s94v-jrg3
+- journal | Physical Review Letters | 2026-12-17 | Microscopic Design Rule for Spin Supersolids in Triangular-Lattice Magnets | http://link.aps.org/doi/10.1103/bf13-2gwv
+- journal | Physical Review Letters | 2026-12-17 | Erratum: Elliptic Leading Singularities and Canonical Integrands [Phys. Rev. Lett. 135 , 101903 (2025)] | http://link.aps.org/doi/10.1103/r3ty-4x8v
+- journal | Physical Review Letters | 2026-12-17 | Erratum: Pearl-Vortex Tunneling in Magic-Angle Twisted Graphene [Phys. Rev. Lett. 137 , 076001 (2026)] | http://link.aps.org/doi/10.1103/khkq-yjp8
 - preprint | arXiv physics.app-ph | 2026-12-18 | N-Polar AlGaN/GaN HBT with High Current Gain ~ 285 | https://arxiv.org/abs/2612.28544
 - preprint | arXiv physics.app-ph | 2026-12-18 | Parametric Amplification in Time-Varying Split-Ring Resonators via Exceptional Points of Degeneracy | https://arxiv.org/abs/2612.29197
 - preprint | arXiv physics.app-ph | 2026-12-18 | Impulse saturation and a restitution law for energy transfer by repeated collisions | https://arxiv.org/abs/2612.28699

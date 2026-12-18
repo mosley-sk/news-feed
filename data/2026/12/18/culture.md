@@ -1,4 +1,4 @@
-# culture — 2026-12-18 (Tokyo) — 96 items
+# culture — 2026-12-18 (Tokyo) — 147 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-17 | The more smart glasses I try, the more I think Apple Vision Pro got it right the first time | https://mashable.com/tech/opinion-apple-vision-pro-got-it-right
@@ -49,6 +49,42 @@
 - news | Mashable | 2026-12-18 | NYT Strands hints, answers for December 18, 2026 | https://mashable.com/entertainment/strands-nyt-hint-december-18-2026
 - news | Mashable | 2026-12-18 | Wordle today: Answer, hints for December 18, 2026 | https://mashable.com/entertainment/wordle-today-answer-december-18-2026
 - news | Mashable | 2026-12-18 | Hurdle hints and answers for December 18, 2026 | https://mashable.com/entertainment/hurdle-hints-answers-december-18-2026
+- news | Mashable | 2026-12-18 | U.S. AI chips could get mandatory location tracking, says Lutnick | https://mashable.com/tech/howard-lutnick-nvidia-hearing-congress-testimony
+- news | Mashable | 2026-12-18 | How to watch I Love Boosters: One of our favorite movies of the year is officially streaming | https://mashable.com/entertainment/how-to-watch-i-love-boosters
+- news | Mashable | 2026-12-18 | From Adele to Beethoven, learn piano at home for one $104.99 payment | https://mashable.com/life/dec-18-skoove-premium-lifetime-subscription
+- news | Mashable | 2026-12-18 | How to watch Indiana vs. BYU online for free | https://mashable.com/entertainment/indiana-byu-college-football-playoffs-2026-live-stream-for-free
+- news | Mashable | 2026-12-18 | OpenAIs Dots are now available on the Apple Watch | https://mashable.com/tech/openai-dots-apple-watch
+- news | Mashable | 2026-12-18 | Timothée Chalamet storms off stage during SNL promo | https://mashable.com/entertainment/timothee-chalamet-snl-promo
+- news | Mashable | 2026-12-18 | How Avengers: Doomsday honors Sir Patrick Stewart | https://mashable.com/entertainment/avengers-doomsday-patrick-stewart-ian-mckellen-marvel
+- news | Mashable | 2026-12-18 | Heres what happens next in the Dune books — and why itll never be a movie | https://mashable.com/entertainment/dune-part-three-what-happens-next-in-the-books
+- news | Mashable | 2026-12-18 | The 7 best TVs of 2026, according to a tech editor | https://mashable.com/tech/best-tvs-2026-samsung-lg-hisense-tcl
+- news | Mashable | 2026-12-18 | Exoplanets: The exotic new worlds scientists showed us in 2026 | https://mashable.com/science/planets-exoplanets-discovered-2026
+- news | Mashable | 2026-12-18 | Your new OS awaits — Windows 11 Pro is only $12.97 | https://mashable.com/tech/dec-18-microsoft-windows-11-pro-deal
+- news | Mashable | 2026-12-18 | How Hinge Signals can improve your dating life | https://mashable.com/life/how-hinge-signals-can-improve-your-dating-life
+- news | Mashable | 2026-12-18 | 37 unique gifts for people who say they have everything | https://mashable.com/life/unique-gifts-for-people-who-have-everything
+- news | Mashable | 2026-12-18 | Dunkin’ is giving away free limited-edition tote bags on Dec. 18: How to claim | https://mashable.com/life/dunkin-free-holiday-tote-bag-giveaway-how-to-claim
+- news | Mashable | 2026-12-18 | Krispy Kreme is giving away free doughnuts today if you wear a holiday sweater | https://mashable.com/life/krispy-kreme-free-doughnut-national-ugly-sweater-day-how-to-claim
+- news | Mashable | 2026-12-18 | Dunkin’ is handing over free limited-edition tote bags on Dec. 18: How to claim | https://mashable.com/life/dunkin-free-holiday-tote-bag-how-to-claim
+- news | Mashable | 2026-12-18 | Seth Meyers rips into Trumps Epstein files bill veto | https://mashable.com/entertainment/seth-meyers-trump-veto-epstein-files-bill
+- news | Mashable | 2026-12-18 | Jimmy Kimmel has a damning response to Trump vetoing Epstein files bill | https://mashable.com/entertainment/jimmy-kimmel-trump-epstein-files-bill-veto
+- news | Mashable | 2026-12-18 | Ultrahuman just dropped a special-edition Dune: Part Three smart ring: How to buy | https://mashable.com/tech/ultrahuman-ring-pro-dune-part-three-edition-how-to-buy
+- news | Mashable | 2026-12-18 | The Pokémon TCG 30th Celebration Booster Bundle is close to market price with a record-low Walmart deal | https://mashable.com/life/dec-18-pokemon-tcg-30th-celebration-booster-bundle-deal
+- news | Mashable | 2026-12-18 | Dune: Part Three review: All hail the women of Dune | https://mashable.com/entertainment/dune-part-three-review
+- news | Mashable | 2026-12-18 | Best Buys dropped a last-minute deal on the Lego Poké Ball set, shaving $90 off before Christmas | https://mashable.com/life/dec-18-lego-pokemon-iconic-trainer-moments-poke-ball-deal
+- news | Mashable | 2026-12-18 | Coca-Cola is giving away limited-edition holiday ornaments for free: How to enter | https://mashable.com/life/coca-cola-free-holiday-ornament-instant-win-how-to-enter
+- news | Mashable | 2026-12-18 | The new Samsung Galaxy Watch 9 is $40 off at Amazon — order now to get it before Christmas | https://mashable.com/life/dec-18-samsung-galaxy-watch-9-last-minute-deal
+- news | Mashable | 2026-12-18 | Last-minute Kindle deals thatll arrive by Christmas: Save up to $120 on Colorsoft, Paperwhite, and more | https://mashable.com/tech/best-last-minute-christmas-kindle-deals-2026
+- news | Mashable | 2026-12-18 | Crunchyroll memberships are up to 60% off — get access to the anime-streaming platform for as low as $3.99 per month | https://mashable.com/life/dec-18-crunchyroll-membership-deal
+- news | Mashable | 2026-12-18 | The Therabody TheraFace Mask Glo is $80 off at Amazon, and you can still get it before Christmas | https://mashable.com/life/dec-18-therabody-led-mask-last-minute-deal
+- news | Mashable | 2026-12-18 | Krillion answers today: One in a Krillion questions, answers for Dec. 18, 2026 | https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-18-2026
+- news | Mashable | 2026-12-18 | The Garmin fēnix 8 just dropped in price again — save $250 and get it before Christmas | https://mashable.com/life/dec-18-garmin-fenix-8-last-minute-deal
+- news | Mashable | 2026-12-18 | Treat someone to movie tickets this Christmas: Save $10 on a $50 Fandango eGift Card at Amazon | https://mashable.com/entertainment/dec-18-fandango-egift-card-last-minute-deal
+- news | Mashable | 2026-12-18 | The Pokémon TCG 30th Celebration Elite Trainer Box is close to market price with Walmarts holiday deal | https://mashable.com/life/dec-18-pokemon-tcg-30th-celebration-elite-trainer-box-deal
+- news | Mashable | 2026-12-18 | Wordle today: Answer, hints for December 19, 2026 | https://mashable.com/entertainment/wordle-today-answer-december-19-2026
+- news | Mashable | 2026-12-18 | Magic: The Gatherings Marvel Super Heroes Bundle is back under $50 on Amazon | https://mashable.com/life/dec-18-magic-the-gathering-marvel-super-heroes-bundle-deal
+- news | Mashable | 2026-12-18 | The Ninja Crispi Pro air fryer is at a record-low price at Amazon — score $50 off ahead of Christmas | https://mashable.com/life/dec-18-ninja-crispi-pro-glass-air-fryer-deal
+- news | Mashable | 2026-12-18 | Timothée Chalamet and Zendaya reveal how they channeled their inner Robert Pattinson for Dune: Part Three | https://mashable.com/entertainment/dune-part-three-zendaya-timothee-chalamet-interview
+- news | Mashable | 2026-12-18 | All life runs on this molecule. NASAs asteroid sample holds its pieces. | https://mashable.com/science/osiris-rex-bennu-asteroid-reveals-atp-phosphorus-chemistry
 - news | Polygon | 2026-12-17 | When to Take a Bathroom Break During 'Avengers: Doomsday' Without Missing Anything Big | https://www.polygon.com/avengers-doomsdays-funniest-joke-is-your-cue-to-use-the-restroom/
 - news | Polygon | 2026-12-17 | The Game Awards 2026 Officially Set Massive New Viewership Record | https://www.polygon.com/game-awards-tga-2026-viewers-numbers/
 - news | Polygon | 2026-12-17 | All Cheat Codes in GTA 6 | https://www.polygon.com/gta-6-cheat-codes-list-unlock/
@@ -69,6 +105,16 @@
 - news | Polygon | 2026-12-17 | A Near-Perfect Zombie Classic Is About to Leave Streaming | https://www.polygon.com/train-to-busan-leaving-peacock-december-2026/
 - news | Polygon | 2026-12-17 | Marvel's Baldur's Gate 3 Alternative Is Basically Free on Steam Right Now | https://www.polygon.com/marvels-midnight-suns-discount-steam-xbox/
 - news | Polygon | 2026-12-17 | Jurassic World Director Officially Tackles Attack on Titan Movie | https://www.polygon.com/attack-on-titan-movie-news-jurassic-world-director/
+- news | Polygon | 2026-12-18 | Palworld Has Been Indefinitely Removed from the Epic Games Store Ahead of Fortnite Collab | https://www.polygon.com/palworld-epic-games-store-removed-fortnite-skin-delayed/
+- news | Polygon | 2026-12-18 | When to Take a Bathroom Break During 'Dune: Part Three' | https://www.polygon.com/dune-part-three-pee-break-guide/
+- news | Polygon | 2026-12-18 | Jumanji: Open World Officially Drops Final Trailer Before Its Big Cinema Debut | https://www.polygon.com/jumanji-open-world-final-trailer-release-cinema/
+- news | Polygon | 2026-12-18 | Anthony Mackie Remembers Patrick Stewart | https://www.polygon.com/video/anthony-mackie-remembers-patrick-stewart/
+- news | Polygon | 2026-12-18 | Clair Obscur Fans Swear They’ve Figured Out the Expedition 33 Sequel | https://www.polygon.com/clair-obscur-expedition-33-sequel-fan-theories-everything-we-know-sandfall-next-game/
+- news | Polygon | 2026-12-18 | Crusader Kings Studio Reportedly Makes AI Use Mandatory for Employees | https://www.polygon.com/paradox-interactive-ai-use-mandatory/
+- news | Polygon | 2026-12-18 | 6 Years Later, Joe Manganiello’s Dark Superhero Movie Still Feels Ahead of Its Time | https://www.polygon.com/archenemy-movie-6-year-anniversary-joe-manganiello-adam-egypt-mortimer/
+- news | Polygon | 2026-12-18 | Resident Evil Producer Is Bringing Another Great Horror Game to the Big Screen | https://www.polygon.com/outlast-film-adaptation-rights-neon-roy-lee/
+- news | Polygon | 2026-12-18 | Sony Boss Officially Confirms the PS6 Is Not a Priority | https://www.polygon.com/sony-playstation-6-not-priority-ceo/
+- news | Polygon | 2026-12-18 | The Legend of Zelda Movie's Official Reveal Coming in New Nintendo Direct | https://www.polygon.com/the-legend-of-zelda-movie-nintendo-direct-date-time-2027-release/
 - news | Rolling Stone | 2026-12-17 | Real Young and Lazy Horse Are Ready to Conquer the World | https://www.rollingstone.com/music/music-features/real-young-lazy-horse-conquer-the-world-1235677346/
 - news | Rolling Stone | 2026-12-17 | Sling TV Review: A Flexible, Affordable Way to Free Yourself from Cable for Good | https://www.rollingstone.com/product-recommendations/streaming/sling-tv-honest-review-983670/
 - news | Rolling Stone | 2026-12-17 | Harvey Goldsmith, Famed British Concert Promoter and Live Aid Organizer, Dead at 80 | https://www.rollingstone.com/music/music-news/harvey-goldsmith-live-aid-concert-promoter-dead-obit-1235678044/
@@ -97,3 +143,8 @@
 - news | Rolling Stone | 2026-12-18 | Justin Timberlake Felt Britney Spears’ Abortion Story Was ‘Weaponized Against’ Him | https://www.rollingstone.com/music/music-news/justin-timberlake-britney-spears-abortion-memoir-hurt-him-1235676764/
 - news | Rolling Stone | 2026-12-18 | Lizzo Sued by Big Freedia for Allegedly Using Her Music and Voice Without Permission | https://www.rollingstone.com/music/music-news/lizzo-sued-big-freedia-gin-in-my-system-1235678854/
 - news | Rolling Stone | 2026-12-18 | Madonna Releases ‘School’ Remix With a Little Help From Kaytranada | https://www.rollingstone.com/music/music-news/madonna-school-remix-kaytranada-1235678996/
+- news | Rolling Stone | 2026-12-18 | Timothée Chalamet Loses a Rap Battle to Mikey Day in ‘SNL’ Promo | https://www.rollingstone.com/tv-movies/tv-movie-news/timothee-chalamet-rap-battle-mikey-day-snl-promo-1235679001/
+- news | Rolling Stone | 2026-12-18 | College Football Playoff Livestream: How to Watch CFP Games Online Free | https://www.rollingstone.com/tv-movies/tv-movie-news/stream-college-football-playoff-games-online-free-2026-2027-1235676616/
+- news | Rolling Stone | 2026-12-18 | Randy Newman on His New Song About Taylor Swift: ‘I Wanted to See This Phenomenon Up Close’ | https://www.rollingstone.com/music/music-features/randy-newman-taylor-swift-song-take-me-back-1235678055/
+- news | Rolling Stone | 2026-12-18 | Nikki Glaser: ‘I’m Allowing Myself Grace’ | https://www.rollingstone.com/culture/culture-features/nikki-glaser-golden-globes-2027-interview-1235674401/
+- news | Rolling Stone | 2026-12-18 | UFC Fighter Tim Kennedy’s Near-Deadly Path to Congo | https://www.rollingstone.com/culture/culture-features/ufc-tim-kennedy-congo-mission-1235675740/

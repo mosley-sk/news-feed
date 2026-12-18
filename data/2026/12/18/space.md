@@ -1,4 +1,4 @@
-# space — 2026-12-18 (Tokyo) — 35 items
+# space — 2026-12-18 (Tokyo) — 38 items
 # kind | source | published | title | link
 
 - institute | ESA top news | 2026-12-17 | Hera closes in on worldlet in motion | https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion
@@ -12,6 +12,9 @@
 - news | Space.com | 2026-12-17 | 'Dune: Part 3' wraps up Denis Villeneuve's trilogy, but it was nearly directed by another famous filmmaker | https://www.space.com/entertainment/space-movies-shows/dune-part-3-wraps-up-denis-villeneuves-trilogy-but-it-was-nearly-directed-by-another-famous-filmmaker
 - news | Space.com | 2026-12-17 | On this day in space! Dec. 17, 2012: NASA's twin GRAIL spacecraft crash into the moon after running out of fuel | https://www.space.com/space-exploration/on-this-day-in-space-dec-17-2012-nasas-twin-grail-spacecraft-crash-into-the-moon-after-running-out-of-fuel
 - news | Space.com | 2026-12-18 | NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi | https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi
+- news | Space.com | 2026-12-18 | December's full moon is the biggest of 2026 — but will you notice the difference? | https://www.space.com/stargazing/decembers-full-moon-is-the-biggest-of-2026-but-will-you-notice-the-difference
+- news | Space.com | 2026-12-18 | Mystery radio signal from nearby star could be coming from a hidden planet | https://www.space.com/astronomy/exoplanets/mystery-radio-signal-from-nearby-star-could-be-coming-from-a-hidden-planet
+- news | Space.com | 2026-12-18 | Incoming coronal mass ejection could spark northern lights across parts of the US this weekend — here's when to look | https://www.space.com/stargazing/auroras/incoming-coronal-mass-ejection-could-spark-northern-lights-across-parts-of-the-us-this-weekend-heres-when-to-look
 - news | SpaceNews | 2026-12-17 | Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission | https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/
 - news | SpaceNews | 2026-12-17 | Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem | https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/
 - news | SpaceNews | 2026-12-17 | Using space to fix the weather forecast with Rei Goffer | https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/

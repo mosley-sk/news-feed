@@ -1,4 +1,4 @@
-# media — 2026-12-18 (Tokyo) — 161 items
+# media — 2026-12-18 (Tokyo) — 192 items
 # kind | source | published | title | link
 
 - news | Adweek | 2026-12-17 | The Most Effective Ads of 2026, According to EDO | https://www.adweek.com/brand-marketing/the-most-effective-ads-of-2026-according-to-edo/
@@ -10,6 +10,9 @@
 - news | Adweek | 2026-12-17 | Monday, Dec. 14 Daily Cable News Ratings: Maddow Continues to Dominate at 9 p.m. | https://www.adweek.com/tvnewser/monday-dec-14-2026-daily-cable-news-ratings/
 - news | Adweek | 2026-12-17 | Week of Dec. 1 Evening News Ratings: Nightly News Sole Broadcast with Gains | https://www.adweek.com/tvnewser/week-of-dec-1-2026-evening-news-ratings/
 - news | Adweek | 2026-12-17 | Week of Dec 7 Cable News Ratings: Fox News Is Only Network to Grow | https://www.adweek.com/tvnewser/week-of-dec-7-2026-cable-news-ratings/
+- news | Adweek | 2026-12-18 | 7 Agency Holiday Cards That Pay It Forward and Poke Fun at Adland in 2026 | https://www.adweek.com/agencies/7-agency-holiday-cards-that-pay-it-forward-and-poke-fun-at-adland-in-2026/
+- news | Adweek | 2026-12-18 | Ads of the Week: 7 Campaigns That Caught Our Eye, From Uber to ChatGPT | https://www.adweek.com/creativity/ads-of-the-week-7-campaigns-that-caught-our-eye-from-uber-to-chatgpt/
+- news | Adweek | 2026-12-18 | 6 Big Brand AI Hires From 2026: E.l.f., Target, Yum! & More | https://www.adweek.com/brand-marketing/6-big-brand-ai-hires-from-2026-elf-target-yum-more/
 - news | Billboard | 2026-12-17 | TikTok Hit With Record Fine From EU Commission for App’s ‘Addictive Design’ | https://www.billboard.com/pro/tiktok-european-commission-fine/
 - news | Billboard | 2026-12-17 | Taylor Swift Sparkles at Brittany Mahomes’ Christmas Party With Other Chiefs WAGs | https://www.billboard.com/music/music-news/taylor-swift-brittany-mahomes-christmas-party-chiefs-wags-1236409084/
 - news | Billboard | 2026-12-17 | Which Songs Topped the Hot R&B/Hip-Hop Songs Chart in 2026? | Billboard News | https://www.billboard.com/video/number-1-songs-hot-rb-hip-hop-songs-chart-2026/
@@ -40,6 +43,11 @@
 - news | Billboard | 2026-12-18 | Alan Jackson’s ‘Last Show’ Live Album Makes Top 10 Debut | https://www.billboard.com/music/chart-beat/alan-jackson-last-show-live-album-top10-chart-debut-1236409837/
 - news | Billboard | 2026-12-18 | Stray Kids, Jeezy with Metro Boomin & More: New Music Friday Guide | https://www.billboard.com/music/music-news/stray-kids-jeezy-metro-boomin-new-music-friday-guide-1236408307/
 - news | Billboard | 2026-12-18 | Morgan Wallen and Ashton Kutcher Set a Friendly Wager for a Very Good Cause | https://www.billboard.com/music/country/morgan-wallen-ashton-kutcher-set-wager-for-football-game-1236409855/
+- news | Billboard | 2026-12-18 | Justice Bags Top Debut on ARIA Chart With ‘Grand Theft Auto VI’ | https://www.billboard.com/music/chart-beat/justice-aria-chart-grand-theft-auto-vi-1236409902/
+- news | Billboard | 2026-12-18 | Stevie Wonder Partners With Hulu for ‘Stevie Wonder & a Dream: The Making of MLK Day’ Documentary | https://www.billboard.com/culture/tv-film/stevie-wonder-hulu-making-of-mlk-day-documentary-1236409977/
+- news | Billboard | 2026-12-18 | Timothée Chalamet Storms Off After Getting Roasted in Rap Battle With Mikey Day in ‘SNL’ Promo: ‘What the F–k Dude!’ | https://www.billboard.com/culture/tv-film/timothee-chalamet-storms-off-rap-battle-mikey-day-snl-promo-1236409982/
+- news | Billboard | 2026-12-18 | Will 21 Savage Match Frank Sinatra’s Grammy Feat? | https://www.billboard.com/music/awards/21-savage-2027-grammy-nod-best-album-cover-frank-sinatra-1236409861/
+- news | Billboard | 2026-12-18 | Inside Jingle Ball NYC With TXT, JYT & More | All Access | https://www.billboard.com/video/inside-jingle-ball-nyc-with-txt-jyt-more/
 - news | Deadline | 2026-12-17 | Vizio Continues Push Into Originals With Rom-Com ‘Love On Location’ Starring Vanessa Morgan, Brenton Thwaites & Katharine McPhee | https://deadline.com/2026/12/vizio-love-on-location-vanessa-morgan-katharine-mcphee-1237253277/
 - news | Deadline | 2026-12-17 | ‘Avengers: Doomsday’ Has Already Crossed $101M At Overseas Box Office | https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/
 - news | Deadline | 2026-12-17 | ‘Outlast’ Movie From Neon Based On Horror Video Game Series In Works | https://deadline.com/2026/12/outlast-movie-neon-in-works-1237253215/
@@ -76,6 +84,14 @@
 - news | Deadline | 2026-12-18 | ‘Avengers: Doomsday’ Russos On Robert Downey Jr.’s “Fine Line” Portrayal As Hero & Villain; Also Who’s More Evil: Thanos Or Doom? | https://deadline.com/2026/12/avengers-doomsday-russo-brothers-interview-1237253814/
 - news | Deadline | 2026-12-18 | ‘Avengers: Doomsday’ Conquers All-Time Preview Record With $72M+ U.S.; ‘Dune 3’ Rises To $19M+ – Box Office Update | https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/
 - news | Deadline | 2026-12-18 | Elizabeth Holmes Vows “Now You Can See Everything” In Latest Bid To Repeal Fraud Conviction | https://deadline.com/2026/12/elizabeth-holmes-fraud-filing-you-can-see-everything-film-1237254061/
+- news | Deadline | 2026-12-18 | Viu Expands Microdrama Slate Through Deals With China’s Judian Group & Hongzhou Culture | https://deadline.com/2026/12/viu-microdrama-judian-group-hongzhou-culture-1237254107/
+- news | Deadline | 2026-12-18 | ‘Big Brother’ “Controlling Behavior” Ep Is UK’s Most Complained About TV Of 2026 | https://deadline.com/2026/12/ofcom-most-complained-2026-big-brother-controlling-behavior-1237254156/
+- news | Deadline | 2026-12-18 | Working Title Films Appoints Ruby Kaye Senior Talent & Development Executive | https://deadline.com/2026/12/working-title-hire-ruby-kaye-talent-development-executive-1237254147/
+- news | Deadline | 2026-12-18 | Shiver Vertical Locks Licensing Deal With ‘Sharknado’ Studio The Asylum | https://deadline.com/2026/12/shiver-vertical-sharknado-the-asylum-1237254180/
+- news | Deadline | 2026-12-18 | Kevin Connolly Leads Horror Film ‘Break’ | https://deadline.com/2026/12/kevin-connolly-break-randall-emmett-1237254184/
+- news | Deadline | 2026-12-18 | International Insider: Potter Mania; Oscar Shortlists; BBC Funding Deal | https://deadline.com/2026/12/harry-potter-premiere-oscar-shortlist-international-insider-1237252994/
+- news | Deadline | 2026-12-18 | Justin Timberlake Tells Apple TV Series He Was Sexually Abused As A Toddler | https://deadline.com/2026/12/justin-timberlake-apple-tv-sexually-abused-as-toddler-1237254199/
+- news | Deadline | 2026-12-18 | Costume Designers Guild Sews Up Its 2027 CDGA Nominees: ‘Odyssey,’ ‘Dune 3,’ ‘Michael,’ ‘La Bola Negra’ & More | https://deadline.com/2026/12/costume-designers-guild-awards-2027-nominations-list-1237253797/
 - news | Digiday | 2026-12-18 | How THC brands are pivoting following the federal hemp ban | https://digiday.com/marketing/how-thc-brands-are-pivoting-following-the-federal-hemp-ban/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
 - news | Digiday | 2026-12-18 | Omnicom Media and consultancy Credera dig into consumer shift and marketer reactions to agents | https://digiday.com/media-buying/omnicom-media-and-consultancy-credera-dig-into-consumer-shift-and-marketer-reactions-to-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
 - news | Digiday | 2026-12-18 | Future of Marketing Briefing: The year in soundbites, wrapped | https://digiday.com/marketing/the-future-of-marketing-briefing-the-year-in-soundbites-wrapped/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
@@ -92,6 +108,17 @@
 - news | Music Ally | 2026-12-17 | 1,487 songs (and counting) have more than 1bn Spotify streams | https://musically.com/2026/12/17/1487-songs-and-counting-have-more-than-1bn-spotify-streams/
 - news | Music Ally | 2026-12-17 | Report: Spotify AI-remix tool will pay royalties in three ways | https://musically.com/2026/12/17/report-spotify-ai-remix-tool-will-pay-royalties-in-three-ways/
 - news | Music Ally | 2026-12-17 | Phoebe Bridgers hides album demos in fans’ phone pouches | https://musically.com/2026/12/17/phoebe-bridgers-hides-album-demos-in-fans-phone-pouches/
+- news | Music Ally | 2026-12-18 | Wade Forster Behind The Campaign – Recap | https://musically.com/2026/12/18/wade-forster-behind-the-campaign-recap/
+- news | Music Ally | 2026-12-18 | Threads launches a close-friends style feature | https://musically.com/2026/12/18/threads-launches-a-close-friends-style-feature/
+- news | Music Ally | 2026-12-18 | Sorana turns her major label experience into a video game | https://musically.com/2026/12/18/sorana-turns-her-major-label-experience-into-a-video-game/
+- news | Music Ally | 2026-12-18 | EC fines TikTok €1.91bn over ‘harmful impact of its addictive design’ | https://musically.com/2026/12/18/ec-fines-tiktok-e1-91bn-over-harmful-impact-of-its-addictive-design/
+- news | Music Ally | 2026-12-18 | R&B/Soul leads SIQA’s analysis of top AI-music genres of 2026 | https://musically.com/2026/12/18/rb-soul-leads-siqas-analysis-of-top-ai-music-genres-of-2026/
+- news | Music Ally | 2026-12-18 | Hybe says ‘Stan:A’ shows ‘potential of video podcasts in K-Pop’ | https://musically.com/2026/12/18/hybe-says-stana-shows-potential-of-video-podcasts-in-k-pop/
+- news | Music Ally | 2026-12-18 | The latest Christmas song comes from… the Kansas City Chiefs?! | https://musically.com/2026/12/18/the-latest-christmas-song-comes-from-the-kansas-city-chiefs/
+- news | Music Ally | 2026-12-18 | Study: Four UK festivals generated £69.5m for local economies | https://musically.com/2026/12/18/study-four-uk-festivals-generated-69-5m-for-local-economies/
+- news | Music Ally | 2026-12-18 | PRS for Music and PPL reveal their final distributions of 2026 | https://musically.com/2026/12/18/prs-for-music-and-ppl-reveal-their-final-distributions-of-2026/
+- news | Music Ally | 2026-12-18 | Downtown Music founder Justin Kalifowitz returns with Volume 1 | https://musically.com/2026/12/18/downtown-music-founder-justin-kalifowitz-returns-with-volume-1/
+- news | Music Ally | 2026-12-18 | Suno launches ‘Spin’ feature and rolls out v6.1 model updates | https://musically.com/2026/12/18/suno-launches-spin-feature-and-rolls-out-v6-1-model-updates/
 - news | Nieman Lab | 2026-12-17 | The article is dead. Long live the infrastructure. | https://www.niemanlab.org/2026/12/the-article-is-dead-long-live-the-infrastructure/
 - news | Nieman Lab | 2026-12-17 | We’re all audience people now | https://www.niemanlab.org/2026/12/were-all-audience-people-now/
 - news | Nieman Lab | 2026-12-17 | I’ll keep waiting to exhale | https://www.niemanlab.org/2026/12/ill-keep-waiting-to-exhale/
@@ -113,6 +140,7 @@
 - news | Nieman Lab | 2026-12-17 | Journalists will rethink the categories of “liberal” and “the left” | https://www.niemanlab.org/2026/12/journalists-will-rethink-the-categories-of-liberal-and-the-left/
 - news | Nieman Lab | 2026-12-17 | Fact-checkers get the AI programmer treatment | https://www.niemanlab.org/2026/12/fact-checkers-get-the-ai-programmer-treatment/
 - news | Podnews | 2026-12-17 | Consistent badges and buttons to promote your show | https://podnews.net/update/buttons-and-badges
+- news | Podnews | 2026-12-18 | Podcast hosting companies give wrapup stats for the year | https://podnews.net/update/wrapup-stats-26
 - news | Social Media Today | 2026-12-17 | TikTok adds holiday personalization features | https://www.socialmediatoday.com/news/tiktok-adds-holiday-personalization-features/886268/
 - news | Social Media Today | 2026-12-17 | EU Commission levies $2B fine against TikTok | https://www.socialmediatoday.com/news/eu-commission-levies-2b-fine-against-tiktok/886269/
 - news | Social Media Today | 2026-12-17 | LinkedIn is letting members list their influences | https://www.socialmediatoday.com/news/linkedin-is-letting-members-list-their-influences/886270/
@@ -124,6 +152,7 @@
 - news | The Ankler | 2026-12-17 | Hollywood Won’t Quit Tom Cruise’s ‘Digger’ | https://theankler.com/hollywood-wont-quit-tom-cruises-digger/
 - news | The Ankler | 2026-12-17 | 7 Hard Lessons From 2026 (aka, Let’s Not Do This Again) | https://theankler.com/7-hard-lessons-from-2026-aka-lets-not-do-this-again/
 - news | The Ankler | 2026-12-17 | Exclusive: YouTube Plots 5-State Lobbying Blitz; Night’s Prez Exits | https://theankler.com/youtube-lobbying-creator-tax-credits/
+- news | The Ankler | 2026-12-18 | Listen: The 37 Christmas Songs That Mint Millions — Every Year | https://theankler.com/listen-the-37-christmas-songs-that-mint-millions-every-year/
 - news | TheWrap | 2026-12-17 | Jimmy Fallon Pokes Fun at Trump for Saying America’s On an Incline: ‘Well, Something Is in Decline’ | https://www.thewrap.com/creative-content/tv-shows/jimmy-fallon-trump-impression-g20-summit-the-tonight-show/
 - news | TheWrap | 2026-12-17 | Glen Powell’s ‘Chad Powers’ Lands 3rd and Final Season at Hulu | https://www.thewrap.com/creative-content/tv-shows/glen-powell-chad-powers-season-3-renewal-hulu/
 - news | TheWrap | 2026-12-17 | FCC Approves Updated Ownership Rules for Local TV, Radio Broadcasters | https://www.thewrap.com/industry-news/public-policy-legal/fcc-local-tv-radio-broadcaster-ownership-rule-update-approved/
@@ -154,6 +183,8 @@
 - news | TheWrap | 2026-12-18 | Justin Timberlake Reveals He Was Sexually Abused As a Toddler: ‘It’s Still a Blur’ | https://www.thewrap.com/culture-lifestyle/culture/justin-timberlake-reveals-he-was-sexually-abused-as-a-toddler/
 - news | TheWrap | 2026-12-18 | Trump Pins GOP Revolt on ‘Epstein Yips’ After Veto Override, Says He Has ‘Nothing to Hide’ | https://www.thewrap.com/media-platforms/politics/trump-pins-gop-revolt-on-epstein-yips-after-veto-override/
 - news | TheWrap | 2026-12-18 | Kimmel Claims ‘MAGA Fever Has Finally Broken’ After GOP Overrides Trump’s Veto | https://www.thewrap.com/creative-content/tv-shows/kimmel-claims-maga-fever-has-finally-broken-after-gop-overrides-trumps-veto/
+- news | TheWrap | 2026-12-18 | Hollywood’s 2026 AI Flirtation Will Be a Full-Blown Affair Next Year | https://www.thewrap.com/industry-news/tech/hollywood-ai-2026-review-2027-look-ahead-analysis/
+- news | TheWrap | 2026-12-18 | ‘Digger,’ ‘The Odyssey,’ ‘Wildwood’ Among 2027 Costume Designers Guild Award Nominees | https://www.thewrap.com/industry-news/awards/digger-the-odyssey-wildwood-costume-designers-guild-award-nominees-2027/
 - news | Tubefilter | 2026-12-17 | In 2027, buyers are expected to ask AI for advice — and the AI models are expected to ask YouTube | https://www.tubefilter.com/2026/12/17/precisify-insights-2027-predictions-ai-referral-youtube/
 - news | Tubefilter | 2026-12-17 | More ads are coming to Roblox, and measurement technology is coming with them | https://www.tubefilter.com/2026/12/17/more-ads-are-coming-to-roblox-and-measurement-technology-is-coming-with-them/
 - news | Tubefilter | 2026-12-17 | The EU just fined TikTok $2 billion. TikTok says it’s a “political decision.” | https://www.tubefilter.com/2026/12/17/european-commission-tiktok-two-billion-dollar-fine/

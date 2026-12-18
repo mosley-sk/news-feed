@@ -1,4 +1,4 @@
-# biology — 2026-12-18 (Tokyo) — 72 items
+# biology — 2026-12-18 (Tokyo) — 76 items
 # kind | source | published | title | link
 
 - journal | Cell Reports | 2026-12-17 | Urinary bacterial communities are associated with reproductive endocrine variation in giant pandas | https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01431-2?rss=yes
@@ -21,6 +21,7 @@
 - preprint | bioRxiv bioengineering | 2026-12-17 | Edge-AI-driven analysis of cognitive test-taking behavior with a wearable stress monitoring platform | https://www.biorxiv.org/content/10.64898/2026.12.16.774709v1?rss=1
 - preprint | bioRxiv bioengineering | 2026-12-17 | Quantification of lower-limb inter-joint coordination and variability in active older fallers and non-fallers across walking speeds: a modified vector coding and statistical parametric mapping analysis | https://www.biorxiv.org/content/10.64898/2026.12.16.774622v1?rss=1
 - preprint | bioRxiv bioengineering | 2026-12-17 | AI-POWERED FRAMEWORK FOR AUTOMATED PLOT QUALITY ASSESSMENT USING RGB DRONE IMAGERY: DEMONSTRATION ACROSS CASSAVA, BANANA, AND COMMON BEAN TRIALS | https://www.biorxiv.org/content/10.64898/2026.12.16.774619v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-18 | Programmable Color and Optical Function in Engineered Living Materials | https://www.biorxiv.org/content/10.64898/2026.12.17.774826v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-17 | Population coding of sound at single-cell resolution in the living cochlea | https://www.biorxiv.org/content/10.64898/2026.12.09.772631v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-17 | Errors improve frequency discrimination in mice | https://www.biorxiv.org/content/10.64898/2026.12.11.773336v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-17 | Oligodendrocyte-Specific Overexpression of Rfwd2 Causes Cognitive Deficits in Mice by Interacting with CNPase | https://www.biorxiv.org/content/10.64898/2026.12.11.773373v1?rss=1
@@ -69,7 +70,10 @@
 - preprint | bioRxiv neuroscience | 2026-12-17 | Leveraging fluorescent sensors and fiber photometry to assess relative neurotransmitter concentrations in vivo | https://www.biorxiv.org/content/10.64898/2026.12.15.774169v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-17 | Pharmacological GSK3 inhibition reverses BBB permeability and neurological post-acute sequalae of COVID-19 in mice | https://www.biorxiv.org/content/10.64898/2026.12.11.773329v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-17 | Electrotonic structure and synapse arrangement across Drosophila visual neurons | https://www.biorxiv.org/content/10.64898/2026.12.16.774666v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-18 | Behavioral and neuroimaging methods reveal improved brain and communication function with novel hearing aid noise management | https://www.biorxiv.org/content/10.64898/2026.12.16.774668v1?rss=1
 - journal | eLife | 2026-12-17 | Cross-species BAC transgenesis reveals long-range regulation drives variation in brain oxytocin receptor expression and social behaviors | https://elifesciences.org/articles/109080
 - journal | eLife | 2026-12-17 | Correction: High-fat diet enhances starvation-induced hyperactivity via sensitizing hunger-sensing neurons in Drosophila | https://elifesciences.org/articles/114001
 - journal | eLife | 2026-12-17 | A developmentally regulated long-range enhancer-promoter contact mediates human neural development | https://elifesciences.org/articles/110525
 - journal | eLife | 2026-12-17 | Potential role of nuclear pore proteins in intercellular transport via plasmodesmata | https://elifesciences.org/articles/108676
+- journal | eLife | 2026-12-18 | Limitations of pupil diameter as a proxy for modes of locus coeruleus activity | https://elifesciences.org/articles/112525
+- journal | eLife | 2026-12-18 | The locomoting state selectively amplifies activity of sensitizing neurons in primary visual cortex | https://elifesciences.org/articles/110088

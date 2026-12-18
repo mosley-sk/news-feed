@@ -1,8 +1,9 @@
-# rights — 2026-12-18 (Tokyo) — 24 items
+# rights — 2026-12-18 (Tokyo) — 33 items
 # kind | source | published | title | link
 
 - blog | ACLU | 2026-12-17 | The Top Five ACLU Stories That Inspired Readers to Take Action in 2026 | https://www.aclu.org/news/civil-liberties/the-top-five-aclu-stories-that-inspired-readers-to-take-action-in-2026
 - blog | ACLU | 2026-12-17 | What "Let the Record Show" Reveals About How the Long Fight to Protect Voting Rights Continues Today | https://www.aclu.org/news/voting-rights/what-let-the-record-show-reveals-about-how-the-long-fight-to-protect-voting-rights-continues-today
+- blog | ARTICLE 19 | 2026-12-18 | Algeria: Securing civic space in the digital age | https://www.article19.org/resources/algeria-securing-civic-space-in-the-digital-age/
 - blog | Big Brother Watch | 2026-12-17 | Big Brother Watch response to permanent facial recognition cameras in London’s Leicester Square | https://bigbrotherwatch.org.uk/press-releases/big-brother-watch-response-to-permanent-facial-recognition-cameras-in-londons-leicester-square/
 - news | Committee to Protect Journalists | 2026-12-17 | CPJ welcomes European Parliament resolution on worsening press freedom in Tunisia | https://cpj.org/2026/12/cpj-welcomes-european-parliament-resolution-on-worsening-press-freedom-in-tunisia/
 - news | Committee to Protect Journalists | 2026-12-17 | M20 call to G20: Information integrity is vital for accountability and prosperity | https://cpj.org/2026/12/m20-call-to-g20-information-integrity-is-vital-for-accountability-and-prosperity/
@@ -17,7 +18,12 @@
 - news | ProPublica | 2026-12-17 | Prominent Scientists Urge U.N. to Confront Fossil Fuel Industry Influence on Climate Science | https://www.propublica.org/article/climate-scientists-united-nations-fossil-fuels-carbon-capture
 - news | ProPublica | 2026-12-17 | European Union Hits Donald Trump Jr.’s Wedding Benefactor With Sanctions | https://www.propublica.org/article/kremlev-banned-european-union-sanctions
 - news | ProPublica | 2026-12-17 | Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme | https://www.propublica.org/article/realpage-yieldstar-rent-landlord-price-fixing-settlement
+- news | ProPublica | 2026-12-18 | “Why Won’t Anyone Do Anything?”: For These Women in Federal Prison, Rape Came With Their Sentence | https://www.propublica.org/article/womens-federal-prison-sexual-abuse-profiles
+- news | ProPublica | 2026-12-18 | Utah Leaders Promised a Refuge for Immigrants. They’ve Aided Trump’s Mass Deportation Effort. | https://www.propublica.org/article/utah-compact-immigrants-ice-detention
+- news | ProPublica | 2026-12-18 | Dan Patrick Pushed to Take Power Away From Colleges and Universities in Texas. His Efforts May Be Hard to Undo. | https://www.propublica.org/article/dan-patrick-texas-higher-education
+- news | ProPublica | 2026-12-18 | The CDC Has Started Tracking Vitamin K Shot Refusals. Lawmakers Say It’s Not Enough. | https://www.propublica.org/article/cdc-vitamin-k-shot-refusals-data
 - blog | Schneier on Security | 2026-12-17 | New Cryptanalytic Results Against ECC | https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html
+- blog | Schneier on Security | 2026-12-18 | AI Used to Recover Shredded Documents | https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html
 - news | netzpolitik.org (German) | 2026-12-17 | Nach OK aus Brüssel: Wann kommt denn nun Frankreichs Social-Media-Verbot? | https://netzpolitik.org/2026/nach-ok-aus-bruessel-wann-kommt-denn-nun-frankreichs-social-media-verbot/
 - news | netzpolitik.org (German) | 2026-12-17 | Süchtig machendes Design: 1,9 Milliarden Euro Strafe für TikTok | https://netzpolitik.org/2026/suechtig-machendes-design-19-milliarden-euro-strafe-fuer-tiktok/
 - news | netzpolitik.org (German) | 2026-12-17 | Vorschlag der EU-Kommission: Wenig Schutz für Beschäftigte bei digitaler Leistungskontrolle | https://netzpolitik.org/2026/vorschlag-der-eu-kommission-wenig-schutz-fuer-beschaeftigte-bei-digitaler-leistungskontrolle/
@@ -25,3 +31,6 @@
 - news | netzpolitik.org (German) | 2026-12-17 | Daten­zugang nach dem DSA: Forschende klagen gegen Zalando | https://netzpolitik.org/2026/forschende-klagen-gegen-zalando/
 - news | netzpolitik.org (German) | 2026-12-17 | TKG-Novelle: Regierung wagt Balanceakt bei Open Access | https://netzpolitik.org/2026/tkg-novelle-regierung-wagt-balanceakt-bei-open-access/
 - news | netzpolitik.org (German) | 2026-12-18 | netzpolitik.org wirkt: Was unser Journalismus im Jahr 2026 bewegt hat | https://netzpolitik.org/2026/netzpolitik-org-wirkt-was-unser-journalismus-im-jahr-2026-bewegt-hat/
+- news | netzpolitik.org (German) | 2026-12-18 | Vorratsdatenspeicherung: Bundestag beschließt drei Monate Speicherfrist | https://netzpolitik.org/2026/vorratsdatenspeicherung-bundestag-beschliesst-drei-monate-speicherfrist/
+- news | netzpolitik.org (German) | 2026-12-18 | Vorstoß der Bundesregierung: Digitale Brieftasche „d‑you“ soll Standortdaten übermitteln | https://netzpolitik.org/2026/vorstoss-der-bundesregierung-digitale-brieftasche-d-you-soll-standortdaten-uebermitteln/
+- news | netzpolitik.org (German) | 2026-12-18 | Neusprech der Bundesregierung: Überwachung ist Freiheit | https://netzpolitik.org/2026/neusprech-der-bundesregierung-ueberwachung-ist-freiheit/

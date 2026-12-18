@@ -1,4 +1,4 @@
-# opensource — 2026-12-18 (Tokyo) — 30 items
+# opensource — 2026-12-18 (Tokyo) — 41 items
 # kind | source | published | title | link
 
 - news | 9to5Linux | 2026-12-17 | Valve Releases New Steam Client Update with Linux Fixes, Many Improvements | https://9to5linux.com/valve-releases-new-steam-client-update-with-linux-fixes-many-improvements
@@ -7,9 +7,14 @@
 - news | 9to5Linux | 2026-12-17 | openSUSE Agama 26 Installer Released with a Revamped Storage Interface | https://9to5linux.com/opensuse-agama-26-installer-released-with-a-revamped-storage-interface
 - news | 9to5Linux | 2026-12-17 | Tails 7.19.1 Anonymous Linux OS Fixes Boot Issues and Updates Persistent Storage | https://9to5linux.com/tails-7-19-1-anonymous-linux-os-fixes-boot-issues-and-updates-persistent-storage
 - news | 9to5Linux | 2026-12-18 | Calibre 9.21 Open-Source E-Book Manager Brings New Features and Improvements | https://9to5linux.com/calibre-9-21-open-source-e-book-manager-brings-new-features-and-improvements
+- news | 9to5Linux | 2026-12-18 | IPFire Hardened Linux Firewall Distro Gets a Brand-New Monitoring Engine | https://9to5linux.com/ipfire-hardened-linux-firewall-distro-gets-a-brand-new-monitoring-engine
+- news | 9to5Linux | 2026-12-18 | How to Upgrade Linux Mint 22.3 to Linux Mint 27 | https://9to5linux.com/how-to-upgrade-linux-mint-22-3-to-linux-mint-27
+- blog | Fedora Magazine | 2026-12-18 | Snow and Santa on Fedora Linux: Installing Xsnow and Gnomelets | https://fedoramagazine.org/snow-and-santa-on-fedora-linux-installing-xsnow-and-gnomelets/
 - news | It's FOSS | 2026-12-17 | This New Linux Distro "Solved" The Malicious AUR Packages Problem With AI | https://feed.itsfoss.com/link/24361/17571641/vaur-aur-alternative
 - news | It's FOSS | 2026-12-17 | FOSS Weekly #26.51: Mint 27 Release, New RubyOS, VAUR, Slax Encryption, SSH Config and Lots of Christmas Wishes | https://feed.itsfoss.com/link/24361/17571689/foss-weekly-26-51
 - news | It's FOSS | 2026-12-18 | Velocitty is the Best New App in Linux Mint 27 | https://feed.itsfoss.com/link/24361/17572143/velocitty-terminal
+- news | It's FOSS | 2026-12-18 | Linux Mint 27 is Here, But Do You Have to Upgrade? | https://feed.itsfoss.com/link/24361/17572415/linux-mint-27-release
+- news | It's FOSS | 2026-12-18 | 7 Things I Love in Linux Mint 27 (And 3 Things I Hate) | https://feed.itsfoss.com/link/24361/17572424/mint-27-features-love-miss
 - blog | KDE Blogs | 2026-12-18 | This Week in Kwi: Holiday Edition | https://blogs.kde.org/2026/12/18/this-week-in-kwi-2026-w51/
 - news | LWN.net | 2026-12-17 | Security updates for Thursday | https://lwn.net/Articles/1114731/
 - news | LWN.net | 2026-12-17 | X.Org Xservers 26.1.0 released | https://lwn.net/Articles/1114733/
@@ -29,5 +34,11 @@
 - news | Phoronix | 2026-12-17 | Ubuntu 27.04 Snapshot 2 Released For Testing | https://www.phoronix.com/news/Ubuntu-27.04-Snapshot-2
 - news | Phoronix | 2026-12-17 | Intel Releases Slim Bootloader 26.06 With New Platform Support & Capabilities | https://www.phoronix.com/news/Slim-Bootloader-26.06
 - news | Phoronix | 2026-12-18 | Intel Xe3 Graphics On Linux See Up To +12.6% Performance From One Line Of Code | https://www.phoronix.com/news/Intel-Xe3-Subgroup-32
+- news | Phoronix | 2026-12-18 | DragonflyBSD 6.6-rc1 Tagged For Long Overdue Update | https://www.phoronix.com/news/DragonFlyBSD-6.6-RC1
+- news | Phoronix | 2026-12-18 | OpenCL 3.1.3 Released With Cooperative Matrix Extension | https://www.phoronix.com/news/OpenCL-3.1.3-Released
+- news | Phoronix | 2026-12-18 | Clear Linux Dev's Sandcastle OS Ships Updated Installer, Better GNOME Experience | https://www.phoronix.com/news/Sandcastle-OS-December-2026
+- news | Phoronix | 2026-12-18 | Intel's Slim Bootloader 26.12 Released With Panther Lake & Wildcat Lake Support | https://www.phoronix.com/news/Slim-Bootloader-26.12
+- news | Phoronix | 2026-12-18 | Linux Mint 27 Released, Based On Ubuntu 26.04 LTS + Good Wayland Support | https://www.phoronix.com/news/Linux-Mint-27-Released
+- news | Phoronix | 2026-12-18 | ARM64 BTI Being Re-Enabled For Linux 7.5, Cleanups From "Ongoing AI Onslaught" | https://www.phoronix.com/news/Linux-7.5-ARM64
 - blog | Planet GNOME | 2026-12-11 | Peter Eisenmann: Fellowship Report November 2026 (Argonath) | https://blogs.gnome.org/p3732/fellowship-report-november-2026-argonath/
 - blog | Planet GNOME | 2026-12-13 | Jakub Steiner: 2026 Wrapped! | https://blog.jimmac.eu/posts/gnome-wrapped/

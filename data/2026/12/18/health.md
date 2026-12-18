@@ -1,4 +1,4 @@
-# health — 2026-12-18 (Tokyo) — 179 items
+# health — 2026-12-18 (Tokyo) — 199 items
 # kind | source | published | title | link
 
 - news | Medical Xpress | 2026-12-17 | Weight loss success takes more than medication, study finds | https://medicalxpress.com/news/2026-12-weight-loss-success-medication.html
@@ -68,6 +68,17 @@
 - news | Medical Xpress | 2026-12-18 | Mathematicians model the spread of influenza | https://medicalxpress.com/news/2026-12-mathematicians-influenza.html
 - news | Medical Xpress | 2026-12-18 | Back, side or stomach? How to pick the right sleep position for your body | https://medicalxpress.com/news/2026-12-side-stomach-position-body.html
 - news | Medical Xpress | 2026-12-18 | Ebola survey in DRC reveals what people know and who they trust with their lives | https://medicalxpress.com/news/2026-12-ebola-survey-drc-reveals-people.html
+- news | Medical Xpress | 2026-12-18 | If a holiday ritual is starting to feel like a burden, here's how to make changes | https://medicalxpress.com/news/2026-12-holiday-ritual-burden.html
+- news | Medical Xpress | 2026-12-18 | US life expectancy hit another record high in 2025 | https://medicalxpress.com/news/2026-12-life-high.html
+- news | Medical Xpress | 2026-12-18 | Q&A: What should people do to recover from a stroke? | https://medicalxpress.com/news/2026-12-qa-people-recover.html
+- news | Medical Xpress | 2026-12-18 | Heavy metals from war may contribute to increased antibiotic resistance | https://medicalxpress.com/news/2026-12-heavy-metals-war-contribute-antibiotic.html
+- news | Medical Xpress | 2026-12-18 | Survey finds alternative payment models account for nearly half of US health care payments as growth plateaus | https://medicalxpress.com/news/2026-12-survey-alternative-payment-account-health.html
+- news | Medical Xpress | 2026-12-18 | Cannabis use associated with higher pain and opioid use after surgery | https://medicalxpress.com/news/2026-12-cannabis-higher-pain-opioid-surgery.html
+- news | Medical Xpress | 2026-12-18 | Parents give intensive stroke rehabilitation high marks for young children | https://medicalxpress.com/news/2026-12-parents-intensive-high-young-children.html
+- news | Medical Xpress | 2026-12-18 | Could some kleptomania actually be driven by a profit motive? | https://medicalxpress.com/news/2026-12-kleptomania-driven-profit.html
+- news | Medical Xpress | 2026-12-18 | New research explores barriers to seeking mental health care | https://medicalxpress.com/news/2026-12-explores-barriers-mental-health.html
+- news | Medical Xpress | 2026-12-18 | Prostate cancer: Combining imaging and liquid biopsy could better predict the risk of recurrence | https://medicalxpress.com/news/2026-12-prostate-cancer-combining-imaging-liquid.html
+- news | Medical Xpress | 2026-12-18 | Digital health tools fall short in supporting care decisions for older adults with multiple chronic conditions | https://medicalxpress.com/news/2026-12-digital-health-tools-fall-short.html
 - journal | NEJM | 2026-11-11 | Cancer Vaccines — From Treatment to Prevention | https://www.nejm.org/doi/full/10.1056/NEJMe2614041?af=R&rss=currentIssue
 - journal | NEJM | 2026-12-09 | Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera | https://www.nejm.org/doi/full/10.1056/NEJMoa2600885?af=R&rss=currentIssue
 - journal | NEJM | 2026-12-11 | Metoclopramide-Induced Parkinsonism | https://www.nejm.org/doi/full/10.1056/NEJMicm2607939?af=R&rss=currentIssue
@@ -104,9 +115,18 @@
 - news | STAT News | 2026-12-17 | STAT+: Kennedy gives health department employees extra days off for the holidays | https://www.statnews.com/2026/12/17/kennedy-gives-hhs-workers-extra-days-off-holidays/?utm_campaign=rss
 - news | STAT News | 2026-12-17 | STAT+: Trump administration will restrict 340B eligibility for clinics serving people with STDs and tuberculosis | https://www.statnews.com/pharmalot/2026/12/17/trump-administration-will-restrict-340b-eligibility-for-clinics-serving-people-with-stds-and-tb/?utm_campaign=rss
 - news | STAT News | 2026-12-17 | STAT+: FDA approves next-generation weight loss treatment from Novo Nordisk | https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/?utm_campaign=rss
+- news | STAT News | 2026-12-18 | Opinion: STAT+: Patrick J. Kennedy: We must measure mental health care by whether people get better | https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/?utm_campaign=rss
+- news | STAT News | 2026-12-18 | Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this | https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss
+- news | STAT News | 2026-12-18 | STAT+: Experiments show AI agents currently lack the ability to reason about science | https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/?utm_campaign=rss
+- news | STAT News | 2026-12-18 | ‘We have to fly off island for radiation and chemotherapy’ | https://www.statnews.com/2026/12/18/cancer-care-hawaii-patient-stories-specialist-shortage-travel-issues/?utm_campaign=rss
+- news | STAT News | 2026-12-18 | In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options | https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/?utm_campaign=rss
+- news | STAT News | 2026-12-18 | How influencers twisted the ‘sunscreen paradox’ into a false cancer scare | https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/?utm_campaign=rss
+- news | STAT News | 2026-12-18 | JAMA expresses concern over ‘Havana syndrome’ investigations | https://www.statnews.com/2026/12/18/health-news-the-strange-biological-conjectures-made-by-anthropics-ai/?utm_campaign=rss
 - news | ScienceDaily top health | 2026-12-17 | Your pet may not be the stress reliever you think it is | https://www.sciencedaily.com/releases/2026/12/261215225742.htm
 - news | ScienceDaily top health | 2026-12-17 | Vitamin B3 offers unexpected hope for children with a deadly genetic disease | https://www.sciencedaily.com/releases/2026/12/261215075914.htm
 - news | ScienceDaily top health | 2026-12-17 | Fluctuating blood pressure may be more dangerous than previously thought | https://www.sciencedaily.com/releases/2026/12/261214215242.htm
+- news | ScienceDaily top health | 2026-12-18 | A few days of high-fat eating could fuel inflammation for weeks | https://www.sciencedaily.com/releases/2026/12/261215075919.htm
+- news | ScienceDaily top health | 2026-12-18 | Scientists reveal the hidden cost of losing weight too quickly | https://www.sciencedaily.com/releases/2026/12/261216074037.htm
 - journal | The Lancet | 2026-09-24 | [Comment] Healthy donor faecal microbiota transplantation in irritable bowel syndrome: interpreting negative findings | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01815-5/fulltext?rss=yes
 - journal | The Lancet | 2026-09-24 | [Articles] Faecal microbiota transplantation in irritable bowel syndrome (REFIT2): a randomised, double-blind, placebo-controlled, phase 3 trial | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01424-8/fulltext?rss=yes
 - journal | The Lancet | 2026-11-04 | [Seminar] Retinoblastoma | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01382-6/fulltext?rss=yes

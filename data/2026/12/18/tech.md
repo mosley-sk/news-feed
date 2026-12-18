@@ -1,4 +1,4 @@
-# tech — 2026-12-18 (Tokyo) — 265 items
+# tech — 2026-12-18 (Tokyo) — 306 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-17 | Give the Gift of Independent Tech Journalism | https://www.404media.co/give-the-gift-of-independent-tech-journalism/
@@ -19,6 +19,7 @@
 - news | Ars Technica | 2026-12-17 | Apple and Micron announce $8.5 billion deal for American-made memory | https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/
 - news | Ars Technica | 2026-12-17 | Celebrate the holidays with this nanoscale Christmas tree | https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/
 - news | Ars Technica | 2026-12-17 | OpenAI reportedly delays smart speaker as it mulls potential business use | https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/
+- news | Ars Technica | 2026-12-18 | Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis? | https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/
 - news | Hacker News (200+ points) | 2026-12-13 | 2027 is prime year | https://community.wolfram.com/t/2027-is-prime-year/28811
 - news | Hacker News (200+ points) | 2026-12-14 | Pixel art for an incompetent artist | https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/
 - news | Hacker News (200+ points) | 2026-12-15 | FreeBSD 15.2 | https://www.freebsd.org/releases/15.2R/relnotes/
@@ -43,17 +44,27 @@
 - news | Hacker News (200+ points) | 2026-12-17 | Mistral 5 Nano and Flash | https://mistral.ai/news/mistral-5/
 - news | Hacker News (200+ points) | 2026-12-17 | Magnolia, a free post-quantum CA operated in Europe | https://blog.magnolia-ca.eu/hello/
 - news | Hacker News (200+ points) | 2026-12-17 | Keycloak authentication bypass/account takeover vulnerability | https://nvd.nist.gov/vuln/detail/cve-2026-127227
+- news | Hacker News (200+ points) | 2026-12-17 | Pangram Bounty Claimed | https://www.pangram.com/blog/false-positive-bounty-update-2026
 - news | Hacker News (200+ points) | 2026-12-18 | The Hacker News community in your city | https://meet.hn
+- news | Hacker News (200+ points) | 2026-12-18 | NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card | https://github.com/jonathanmuller/NoModem
+- news | Hacker News (200+ points) | 2026-12-18 | Lies, Damned Lies, and AI Benchmarks | https://hamel.dev/blog/posts/benchmarks/
+- news | Hacker News (200+ points) | 2026-12-18 | IP address retention by ISPs approved in Germany | https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328
+- news | Hacker News (200+ points) | 2026-12-18 | Show HN: Everything Is Shit Now | https://enshittification.peng.ly/
 - blog | Hugging Face blog | 2026-12-17 | SmolSwarm: learning to collaborate through self-distillation | https://huggingface.co/blog/smolswarm
 - blog | Hugging Face blog | 2026-12-17 | Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness | https://huggingface.co/blog/mapping-evaluation-ecosystem
 - blog | Hugging Face blog | 2026-12-17 | Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch | https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2
 - blog | Hugging Face blog | 2026-12-17 | Adding segmentation and text-free pointing to vLLM for Molmo 3 | https://huggingface.co/blog/allenai/molmo3-vllm
 - blog | Hugging Face blog | 2026-12-17 | Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents | https://huggingface.co/blog/nvidia/nemotron-decide-handoff
+- blog | Hugging Face blog | 2026-12-18 | The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level | https://huggingface.co/blog/qwen4-harness-adapters
 - blog | Hugging Face blog | 2026-12-18 | Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters | https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts
+- news | IEEE Spectrum | 2026-12-18 | Why Tonga Is Betting on Underwater Volcano Power | https://spectrum.ieee.org/tonga-offshore-geothermal
 - news | MIT Technology Review | 2026-12-17 | These 10 charts show what changed in AI in 2026 | https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/
 - news | MIT Technology Review | 2026-12-17 | Why is the world so worried about China’s control of rare earths? | https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/
 - news | MIT Technology Review | 2026-12-17 | The Download: AI’s year in 10 charts and China’s grip on rare earths | https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/
 - news | MIT Technology Review | 2026-12-17 | Longevity seekers are usually the bad guys. One couple wants to flip the script. | https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/
+- news | MIT Technology Review | 2026-12-18 | Why people aren’t always onboard with longevity research | https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/
+- news | MIT Technology Review | 2026-12-18 | The shocking methane math of the data center boom | https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/
+- news | MIT Technology Review | 2026-12-18 | The Download: Changing Hollywood’s longevity narrative | https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/
 - blog | OpenAI news | 2026-12-17 | PerfectTed is making AI everyone’s advantage | https://openai.com/business/customer-stories/perfectted
 - blog | OpenAI news | 2026-12-17 | Global post-election report | https://openai.com/index/global-post-election-report
 - blog | Simon Willison | 2026-12-17 | re2-pyodide v1.1.20261208 | https://simonwillison.net/2026/Dec/17/re2-pyodide/
@@ -141,6 +152,14 @@
 - news | Techmeme | 2026-12-18 | Google Search now requires users to sign in to view results beyond page three, affecting SEO tools that track rankings outside the top 30 (Barry Schwartz/Search Engine Roundtable) | https://www.techmeme.com/261218/p4#a261218p4
 - news | Techmeme | 2026-12-18 | Shares of India's Black Box jump as much as 11% Friday, taking YTD gains to 105%+, after an additional $140M order from a US hyperscaler for a Texas data center (Bloomberg) | https://www.techmeme.com/261218/p5#a261218p5
 - news | Techmeme | 2026-12-18 | Analysis: Singapore's top banks shed $44B in value since US chip restrictions tightened in mid-November, fueling fears over Southeast Asian data center loans (Srinidhi Ragavendran/Bloomberg) | https://www.techmeme.com/261218/p6#a261218p6
+- news | Techmeme | 2026-12-18 | At least 211 top academics across a wide range of departments have left university jobs to join AI companies since 2022, lured by money and computing power (Theo Baker/The San Francisco Standard) | https://www.techmeme.com/261218/p7#a261218p7
+- news | Techmeme | 2026-12-18 | The UK ICO reports 1,371 cyber incidents affecting personal data from July to September, the highest since 2019, and says 100+ attacks hit the UK each week (Robert Booth/The Guardian) | https://www.techmeme.com/261218/p8#a261218p8
+- news | Techmeme | 2026-12-18 | Filing: Qualcomm says it is cutting jobs globally, as soaring memory prices drive a slump in smartphone sales; it plans to cut ~5% of Alphawave employees (Reuters) | https://www.techmeme.com/261218/p9#a261218p9
+- news | Techmeme | 2026-12-18 | Tracxn: India's deep tech funding rose 38% YoY to a record $3.1B in 2026, but the number of rounds fell 42% to 348; first-time funded startups dropped 53% to 84 (Jagmeet Singh/TechCrunch) | https://www.techmeme.com/261218/p10#a261218p10
+- news | Techmeme | 2026-12-18 | London's High Court rejects Meta's challenge to Ofcom's OSA fine calculations; Meta argued that Ofcom used a broad definition of "qualifying worldwide revenue" (Sarah Young/Reuters) | https://www.techmeme.com/261218/p11#a261218p11
+- news | Techmeme | 2026-12-18 | Documents: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream (CNBC) | https://www.techmeme.com/261218/p12#a261218p12
+- news | Techmeme | 2026-12-18 | TP-Link Systems changes its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers (Jess Weatherbed/The Verge) | https://www.techmeme.com/261218/p13#a261218p13
+- news | Techmeme | 2026-12-18 | Sources: a wave of AI-linked cyber attacks has affected ~40 state unemployment offices, forcing states to suspend unemployment checks to tens of thousands (Wall Street Journal) | https://www.techmeme.com/261218/p14#a261218p14
 - news | The Register | 2026-12-16 | AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit | https://www.theregister.com/legal/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165
 - news | The Register | 2026-12-17 | Kids' card details caught up in HyperJar payment processor breach | https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049
 - news | The Register | 2026-12-17 | Windows kept orphaned notification icons hanging around to shame badly behaved apps | https://www.theregister.com/offbeat/2026/12/17/windows-kept-orphaned-notification-icons-hanging-around-to-shame-badly-behaved-apps/5317074
@@ -169,6 +188,13 @@
 - news | The Register | 2026-12-18 | From AI compute to AI factory: what it takes to put ASUS AI POD with NVIDIA Vera Rubin NVL72 into production | https://www.theregister.com/ai-and-ml/2026/12/18/sponsored-from-ai-compute-to-ai-factory-what-it-takes-to-put-asus-ai-pod-with-nvidia-vera-rubin-nvl72-into-production/5316457
 - news | The Register | 2026-12-18 | Micron says memory prices will keep rising, DRAM supply will get worse, and it’s sold next year’s HBM already | https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583
 - news | The Register | 2026-12-18 | Three critical VMware vulns allow attackers to execute code on the host | https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592
+- news | The Register | 2026-12-18 | 'Twas the night before Christmas and the angry client couldn't identify an Ethernet cable | https://www.theregister.com/networks/2026/12/18/twas-the-night-before-christmas-and-the-angry-client-couldnt-identify-an-ethernet-cable/5316864
+- news | The Register | 2026-12-18 | Blue Badge holders' personal details exposed in parking supplier breach | https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266
+- news | The Register | 2026-12-18 | When changing a Windows network setting could set your laptop on fire | https://www.theregister.com/offbeat/2026/12/18/when-changing-a-windows-network-setting-could-set-your-laptop-on-fire/5317284
+- news | The Register | 2026-12-18 | Enterprises eye PostgreSQL escape route from Oracle | https://www.theregister.com/databases/2026/12/18/enterprises-eye-postgresql-escape-route-from-oracle/5317213
+- news | The Register | 2026-12-18 | Three UK councils suffer disruption amid suspected NemesIIS fallout | https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639
+- news | The Register | 2026-12-18 | 'Techflation' will swallow much of next year's IT budget increases | https://www.theregister.com/on-prem/2026/12/18/techflation-will-swallow-much-of-next-years-it-budget-increases/5317619
+- news | The Register | 2026-12-18 | Qualcomm puts Alphawave jobs on the chopping block a year after $2.4B takeover | https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696
 - news | The Verge | 2026-12-17 | Google is limiting Search results for users who aren’t signed in | https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in
 - news | The Verge | 2026-12-17 | Tesla spent 2026 quietly quitting the car business | https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab
 - news | The Verge | 2026-12-17 | Your Govee smart Christmas lights could have given a hacker your home address | https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks
@@ -191,6 +217,11 @@
 - news | The Verge | 2026-12-17 | Dreame drops out of CES 2027 amid signs of financial trouble | https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble
 - news | The Verge | 2026-12-17 | NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries | https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon
 - news | The Verge | 2026-12-18 | Meta’s massive AI data center is putting Congress’ new permitting law to the test | https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law
+- news | The Verge | 2026-12-18 | TP-Link changed its name to Arqorem in the US | https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban
+- news | The Verge | 2026-12-18 | In 2026, we asked what TVs were really doing with our data | https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying
+- news | The Verge | 2026-12-18 | Rivian thinks it can shrink Tesla’s self-driving lead — here’s how | https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day
+- news | The Verge | 2026-12-18 | Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’ | https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses
+- news | The Verge | 2026-12-18 | Silksong’s first expansion feels like a grand pirate adventure | https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review
 - news | Wired | 2026-12-17 | These Couples Therapists Think AI Can Help Solve Your Relationship Crisis | https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/
 - news | Wired | 2026-12-17 | ‘Dune: Part Three’ Is Fan Fiction. And That’s a Good Thing | https://www.wired.com/story/dune-part-three-is-fan-fiction-and-thats-a-good-thing/
 - news | Wired | 2026-12-17 | Dell XPS 13 vs. MacBook Air: More Similar Than You Might Think | https://www.wired.com/story/dell-xps-13-vs-macbook-air/
@@ -206,6 +237,16 @@
 - news | Wired | 2026-12-17 | An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him | https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/
 - news | Wired | 2026-12-17 | Why Do Feds Care About AI Researchers’ Sex Lives? | https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/
 - news | Wired | 2026-12-17 | The Gear That’s Helping Me Become a Minimalist Traveler | https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/
+- news | Wired | 2026-12-18 | A Fusion Company Put Its Power Plant Design Through Peer Review | https://www.wired.com/story/fusion-startup-xcimer-energy-uses-lasers-to-create-power/
+- news | Wired | 2026-12-18 | You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say | https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/
+- news | Wired | 2026-12-18 | Best Electric Bikes (2026): Commuting, Cargo Bikes, Mountain Biking | https://www.wired.com/gallery/best-electric-bikes/
+- news | Wired | 2026-12-18 | 20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors | https://www.wired.com/story/the-20-most-wired-tv-shows-of-all-time/
+- news | Wired | 2026-12-18 | The Best Gifts Under $25 for Everyone on Your List (2026) | https://www.wired.com/story/best-gifts-under-25-2026/
+- news | Wired | 2026-12-18 | 20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors | https://www.wired.com/story/the-20-most-wired-books-of-all-time/
+- news | Wired | 2026-12-18 | What to Watch: The 20 Best Movies About Technology, AI, and Surveillance | https://www.wired.com/story/the-20-most-wired-movies-of-all-time/
+- news | Wired | 2026-12-18 | The Best Internet and Cell Phone Bundles (2026) | https://www.wired.com/story/best-internet-and-cell-phone-bundles/
+- news | Wired | 2026-12-18 | The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert | https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis/
+- news | Wired | 2026-12-18 | Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting | https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/
 - preprint | arXiv cs.RO (robotics) | 2026-12-18 | Offline Abstract World Model for Autonomous Racing from LiDAR | https://arxiv.org/abs/2612.27239
 - preprint | arXiv cs.RO (robotics) | 2026-12-18 | Online Predictive Coding for Adaptive Shape Control of Soft Robots | https://arxiv.org/abs/2612.27250
 - preprint | arXiv cs.RO (robotics) | 2026-12-18 | AnchorNav: Long-Horizon 3D Game Navigation with Persistent Memory and Waypoint-Conditioned Control | https://arxiv.org/abs/2612.27251

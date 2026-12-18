@@ -1,8 +1,9 @@
-# other — 2026-12-18 (Tokyo) — 11 items
+# other — 2026-12-18 (Tokyo) — 12 items
 # kind | source | published | title | link
 
 - news | Aeon essays | 2026-12-17 | The afterlife of certainty | https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide
 - news | Aeon essays | 2026-12-17 | The search for dark matter | https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter
+- news | Aeon essays | 2026-12-18 | Doulas at the threshold | https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness
 - news | Atlas Obscura | 2026-12-17 | Atlas Obscura’s Destination of the Year Is Antarctica | https://www.atlasobscura.com/articles/atlas-obscura-s-destination-of-the-year-is-antarctica
 - news | Atlas Obscura | 2026-12-17 | Frog Painted Rock in Columbia, Maine | https://www.atlasobscura.com/places/frog-painted-rock
 - news | Atlas Obscura | 2026-12-17 | A Holiday Guest’s Guide to Toronto: What to Do and What to Bring | https://www.atlasobscura.com/articles/toronto-holiday-guest-guide
