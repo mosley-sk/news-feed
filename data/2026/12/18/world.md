@@ -1,4 +1,4 @@
-# world — 2026-12-18 (Tokyo) — 240 items
+# world — 2026-12-18 (Tokyo) — 263 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-17 | Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia | https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss
@@ -79,8 +79,19 @@
 - news | Al Jazeera | 2026-12-18 | Beyond the journey: Why migrants matter for MENA’s development | https://www.aljazeera.com/opinions/2026/12/18/beyond-the-journey-why-migrants-matter-for-menas-development?traffic_source=rss
 - news | Al Jazeera | 2026-12-18 | JD Vance is wrong about the NHS | https://www.aljazeera.com/opinions/2026/12/18/jd-vance-is-wrong-about-the-nhs?traffic_source=rss
 - news | Al Jazeera | 2026-12-18 | FIFA confirms Netflix wins US broadcasting rights for 2030, 2034 World Cups | https://www.aljazeera.com/sports/2026/12/18/fifa-world-cup-2030-2034-netflix-broadcasting-rights-united-states-fox?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Everton crush Fleetwood Town’s League Cup dream to reach semifinals | https://www.aljazeera.com/sports/2026/12/18/everton-league-cup-fleetwood-town-semifinals-barry-tarkowski?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Former Kosovo PM released after supporters violently confront police | https://www.aljazeera.com/video/newsfeed/2026/12/18/former-kosovo-pm-released-after-supporters-violently-confront-police?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Death toll from India coal mine explosion rises to 42 | https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | What’s behind Pakistan’s claim of Indian, Afghan support for Baloch rebels? | https://www.aljazeera.com/news-analysis/2026/12/18/whats-behind-pakistans-claim-of-indian-afghan-support-for-baloch-rebels?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | US military strike on boat in the Caribbean kills three people | https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Israel’s Defence Minister Lieberman to meet Board of Peace: How will it go? | https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Real Madrid advance to Copa del Rey last-16 as Vinicius Jr strikes | https://www.aljazeera.com/sports/2026/12/18/real-madrid-copa-del-rey-avila-vinicius-dumfries-espi-football?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | US’s Bessent says the dollar’s reign will endure. Why he’s probably right | https://www.aljazeera.com/economy/2026/12/18/uss-bessent-says-the-dollars-reign-will-endure-why-hes-probably-right?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | What is the EU Civil Protection Mechanism activated for Serbia’s blast? | https://www.aljazeera.com/news/2026/12/18/what-is-the-eu-civil-protection-mechanism-activated-for-serbias-blast?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | UN envoys demand accountability over Israeli killing of peacekeepers | https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss
 - news | BBC Asia | 2026-12-17 | Philippines' Sara Duterte has been impeached - what happens next? | https://www.bbc.co.uk/news/videos/cr20vvnp85nzo?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-17 | US lawmakers vote to ban Chinese vehicle sales until 2042 | https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss
+- news | BBC Asia | 2026-12-18 | Japan lifts interest rate again, ending the year with most hikes since 1989 | https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-17 | Former fighter pilot extradited from Australia to face charges in US | https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-17 | Mitch McConnell portrait unveiled as veteran senator bows out of politics | https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-17 | South Africa criticises Nigeria and Kenya over silence at G20 exclusion | https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss
@@ -98,11 +109,17 @@
 - news | BBC World | 2026-12-17 | At least 13 killed by mudslide in Peruvian Andes | https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-17 | Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry | https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-17 | New Epstein files bill becomes law after US Congress overrides Trump veto | https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-17 | Watch: Why is the US population growing at its lowest rate in history? | https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-18 | Amazon versus Walmart – the race for faster delivery | https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-18 | 'His death is still in my mind' - survivors recount horror of Nigeria communal attacks | https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-18 | 'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking | https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-18 | Tragedy of a social media moderator in Spain and her family's fight for justice | https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-18 | Judge orders release of girl, 15, arrested after fatal New York subway attack | https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-18 | Board of Peace and Cairo sign deal to train new Gaza police force in Egypt | https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-18 | Luigi Mangione faces up to life in prison at Friday sentencing | https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-18 | Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says | https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-18 | Sara Duterte says she accepts verdict ousting her as Philippines Vice President | https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-18 | Anthropic unveils hundreds of potential biological AI discoveries | https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-16 | Could Trump push for military intervention in Cuba? | https://www.dw.com/en/could-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-17 | South African refugees in US live between hope and regret | https://www.dw.com/en/south-african-refugees-in-us-live-between-hope-and-regret/a-80247126?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-17 | Is China's AI boom starting to show signs of being a bubble? | https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-world-4025-rdf
@@ -163,6 +180,8 @@
 - news | France 24 | 2026-12-18 | Zelensky accuses Trump of 'taking Russia's side' after meeting EU chiefs | https://www.france24.com/en/europe/20261218-zelensky-accuses-trump-of-taking-russia-side-after-meeting-eu-chiefs
 - news | France 24 | 2026-12-18 | Australia inquiry finds no intelligence failure before Bondi attack | https://www.france24.com/en/australia/20261218-australia-inquiry-finds-no-intelligence-failure-before-bondi-attack
 - news | France 24 | 2026-12-18 | Spain: Real Madrid beat Real Ávila 3-1 to reach Copa del Rey last 16 | https://www.france24.com/en/tv-shows/sports/20261218-spain-real-madrid-beat-real-%C3%A1vila-3-1-to-reach-copa-del-rey-last-16
+- news | France 24 | 2026-12-18 | Live: Ukraine attacks Russia’s bridge to Crimea, Moscow-installed official says | https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says
+- news | France 24 | 2026-12-18 | Dozens dead in India coal mine explosion, rescuers still searching for survivors | https://www.france24.com/en/asia-pacific/20261218-dozens-dead-in-india-coal-mine-explosion-rescuers-still-searching-for-survivors
 - news | NPR World | 2026-12-17 | Amid U.S. pressure, Cuba agrees to release over 700 prisoners | https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners
 - news | NPR World | 2026-12-17 | Is Cuba next? Trump ramps up pressure on Havana | https://www.npr.org/2026/12/17/nx-s1-6081561/cuba-us-venezuela-castro-trump-rubio
 - news | NPR World | 2026-12-17 | Four states are suing AI giants. New Mexico's attorney general explains why | https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez
@@ -237,6 +256,10 @@
 - news | The Guardian World | 2026-12-18 | Billionaire’s £40m land gift paves way for vast rewilding reserve in Scotland | https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland
 - news | The Guardian World | 2026-12-18 | Plenty to cheer for climate in 10-year plan but key questions left unanswered | https://www.theguardian.com/environment/2026/dec/18/10-year-plan-climate-environment-nature
 - news | The Guardian World | 2026-12-18 | ‘It will be a tough day. You will be tired’: long shifts and low pay in the UK’s Chinese warehouses | https://www.theguardian.com/business/2026/dec/18/shifts-pay-uk-chinese-warehouses
+- news | The Guardian World | 2026-12-18 | Hundreds of files related to Joanna Howe are being investigated by Adelaide University, court told | https://www.theguardian.com/australia-news/2026/dec/18/joanna-howe-adelaide-university-abortion-legal-action-fair-work-academic-freedom-ntwnfb
+- news | The Guardian World | 2026-12-18 | Britain hit by more than 100 cyber-attacks a week, watchdog says | https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week
+- news | The Guardian World | 2026-12-18 | ‘Toughest battle of my life’: Helen Haines sends Christmas message to supporters after alleged attack | https://www.theguardian.com/australia-news/2026/dec/18/mp-helen-haines-christmas-message-after-alleged-attack-ntwnfb
+- news | The Guardian World | 2026-12-18 | Museum corrects colonial-era records to recognise Indigenous Australian collectors | https://www.theguardian.com/australia-news/2026/dec/18/museum-corrects-colonial-era-records-to-recognise-indigenous-australian-collectors
 - official | UN News | 2026-12-17 | Security Council LIVE: From Golan to Gaza, Middle East remains on edge | https://news.un.org/feed/view/en/story/2026/12/1169019
 - official | UN News | 2026-12-17 | UN rights chief warns of humanitarian catastrophe in besieged Taiz | https://news.un.org/feed/view/en/story/2026/12/1169020
 - official | UN News | 2026-12-17 | Security Council LIVE: Bringing peacekeepers’ killers to justice | https://news.un.org/feed/view/en/story/2026/12/1169024

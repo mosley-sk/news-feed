@@ -1,4 +1,4 @@
-# tech — 2026-12-18 (Tokyo) — 257 items
+# tech — 2026-12-18 (Tokyo) — 265 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-17 | Give the Gift of Independent Tech Journalism | https://www.404media.co/give-the-gift-of-independent-tech-journalism/
@@ -38,10 +38,12 @@
 - news | Hacker News (200+ points) | 2026-12-17 | Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists | https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists
 - news | Hacker News (200+ points) | 2026-12-17 | Mistral 5 Flash and Nano | https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7
 - news | Hacker News (200+ points) | 2026-12-17 | Claude Conjectures | https://www.anthropic.com/conjectures
+- news | Hacker News (200+ points) | 2026-12-17 | Go 1.28 Release Candidate is released | https://go.dev/doc/go1.28
 - news | Hacker News (200+ points) | 2026-12-17 | 1Password autofill leaked name, email and partial card numbers | https://www.terra.security/blog/1leak-1password-autofill-leak
 - news | Hacker News (200+ points) | 2026-12-17 | Mistral 5 Nano and Flash | https://mistral.ai/news/mistral-5/
 - news | Hacker News (200+ points) | 2026-12-17 | Magnolia, a free post-quantum CA operated in Europe | https://blog.magnolia-ca.eu/hello/
 - news | Hacker News (200+ points) | 2026-12-17 | Keycloak authentication bypass/account takeover vulnerability | https://nvd.nist.gov/vuln/detail/cve-2026-127227
+- news | Hacker News (200+ points) | 2026-12-18 | The Hacker News community in your city | https://meet.hn
 - blog | Hugging Face blog | 2026-12-17 | SmolSwarm: learning to collaborate through self-distillation | https://huggingface.co/blog/smolswarm
 - blog | Hugging Face blog | 2026-12-17 | Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness | https://huggingface.co/blog/mapping-evaluation-ecosystem
 - blog | Hugging Face blog | 2026-12-17 | Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch | https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2
@@ -59,6 +61,8 @@
 - blog | Simon Willison | 2026-12-17 | Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) | https://simonwillison.net/2026/Dec/17/datasette-paper/
 - blog | Simon Willison | 2026-12-17 | UK mountains in the Grand Canyon | https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/
 - blog | Simon Willison | 2026-12-18 | Quoting Gilad Edelman | https://simonwillison.net/2026/Dec/18/gilad-edelman/
+- blog | Simon Willison | 2026-12-18 | llm-openai-via-codex 0.1a1 | https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/
+- blog | Simon Willison | 2026-12-18 | Quoting Hang Xu | https://simonwillison.net/2026/Dec/18/hang-xu/
 - news | TechCrunch | 2026-12-17 | Cybersecurity leaders are not alright | https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/
 - news | TechCrunch | 2026-12-17 | Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’ | https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/
 - news | TechCrunch | 2026-12-17 | Spotify now lets users upload and stream their own audio across devices | https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/
@@ -135,6 +139,8 @@
 - news | Techmeme | 2026-12-18 | Japanese auto chipmaker Renesas agrees to buy US software company Aras Corp. from GI Partners for $2.25B in cash to accelerate hardware and software integration (Mayumi Negishi/Bloomberg) | https://www.techmeme.com/261218/p2#a261218p2
 - news | Techmeme | 2026-12-18 | Sources: Huawei tells suppliers it aims to double AI chip shipments to 2M+ in 2027, but asks some clients to secure their own HBM amid US export restrictions (Reuters) | https://www.techmeme.com/261218/p3#a261218p3
 - news | Techmeme | 2026-12-18 | Google Search now requires users to sign in to view results beyond page three, affecting SEO tools that track rankings outside the top 30 (Barry Schwartz/Search Engine Roundtable) | https://www.techmeme.com/261218/p4#a261218p4
+- news | Techmeme | 2026-12-18 | Shares of India's Black Box jump as much as 11% Friday, taking YTD gains to 105%+, after an additional $140M order from a US hyperscaler for a Texas data center (Bloomberg) | https://www.techmeme.com/261218/p5#a261218p5
+- news | Techmeme | 2026-12-18 | Analysis: Singapore's top banks shed $44B in value since US chip restrictions tightened in mid-November, fueling fears over Southeast Asian data center loans (Srinidhi Ragavendran/Bloomberg) | https://www.techmeme.com/261218/p6#a261218p6
 - news | The Register | 2026-12-16 | AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit | https://www.theregister.com/legal/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165
 - news | The Register | 2026-12-17 | Kids' card details caught up in HyperJar payment processor breach | https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049
 - news | The Register | 2026-12-17 | Windows kept orphaned notification icons hanging around to shame badly behaved apps | https://www.theregister.com/offbeat/2026/12/17/windows-kept-orphaned-notification-icons-hanging-around-to-shame-badly-behaved-apps/5317074
@@ -161,6 +167,8 @@
 - news | The Register | 2026-12-18 | Australia approves a new spaceport way down south with good access to desirable orbits | https://www.theregister.com/offbeat/2026/12/18/australia-approves-a-new-spaceport-way-down-south-with-good-access-to-desirable-orbits/5317566
 - news | The Register | 2026-12-18 | How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching' | https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061
 - news | The Register | 2026-12-18 | From AI compute to AI factory: what it takes to put ASUS AI POD with NVIDIA Vera Rubin NVL72 into production | https://www.theregister.com/ai-and-ml/2026/12/18/sponsored-from-ai-compute-to-ai-factory-what-it-takes-to-put-asus-ai-pod-with-nvidia-vera-rubin-nvl72-into-production/5316457
+- news | The Register | 2026-12-18 | Micron says memory prices will keep rising, DRAM supply will get worse, and it’s sold next year’s HBM already | https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583
+- news | The Register | 2026-12-18 | Three critical VMware vulns allow attackers to execute code on the host | https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592
 - news | The Verge | 2026-12-17 | Google is limiting Search results for users who aren’t signed in | https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in
 - news | The Verge | 2026-12-17 | Tesla spent 2026 quietly quitting the car business | https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab
 - news | The Verge | 2026-12-17 | Your Govee smart Christmas lights could have given a hacker your home address | https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks

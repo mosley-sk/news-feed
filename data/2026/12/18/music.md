@@ -1,4 +1,4 @@
-# music — 2026-12-18 (Tokyo) — 150 items
+# music — 2026-12-18 (Tokyo) — 151 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-17 | Play Kraftwerk-style robot vocals with STIMMVERK, a FREE synth for Windows | https://bedroomproducersblog.com/2026/12/17/stimmverk-vocal-synth/
@@ -12,6 +12,7 @@
 - news | Gearnews | 2026-12-17 | Waldorf Lector 2: The Classic Vocoder Plugin Is Back – Now With Streichfett Strings | https://www.gearnews.com/waldorf-lector-2-synth/
 - news | Gearnews | 2026-12-17 | Movement MCS-II Lives Again, Plus 5 More Fresh & Exciting Music Tech Finds – Synth Journal | https://www.gearnews.com/movement-mcs-ii-lives-again-synth-journal-synths/
 - news | Gearnews | 2026-12-17 | The Best DJ Gear of 2026: 5 of the Top Turntables, Controllers and Mixers | https://www.gearnews.com/the-best-dj-gear-of-2026-dj/
+- news | Gearnews | 2026-12-18 | Colorful Tracking Gear: Adding Character In The Recording Phase | https://www.gearnews.com/colorful-tracking-gear-studio/
 - news | KVR Audio effects news | 2026-12-16 | Nereus Audio updates Nereid Guitar Synth to v1.1 | https://www.kvraudio.com/news/nereus-audio-updates-nereid-guitar-synth-to-v1-1-70641?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70641
 - news | KVR Audio effects news | 2026-12-17 | Ippokratis Bournellis releases Samatas Analyzer (AU & VST3) | https://www.kvraudio.com/news/ippokratis-bournellis-releases-samatas-analyzer-au-and-vst3-70551?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70551
 - news | KVR Audio effects news | 2026-12-17 | 2Player Plugins – 45% off all plugins with code XMAS45 | https://www.kvraudio.com/news/2player-plugins-45-off-all-plugins-with-code-xmas45-70644?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70644

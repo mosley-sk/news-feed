@@ -1,4 +1,4 @@
-# markets — 2026-12-18 (Tokyo) — 107 items
+# markets — 2026-12-18 (Tokyo) — 108 items
 # kind | source | published | title | link
 
 - news | CNBC Finance | 2026-12-17 | Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why | https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html
@@ -102,6 +102,7 @@
 - news | WSJ Markets | 2026-12-18 | Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors | https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-18 | Rep. Ilhan Omar’s Husband Explains Overstated Wealth in Ethics Probe Interview | https://www.wsj.com/politics/policy/rep-ilhan-omars-husband-explains-overstated-wealth-in-ethics-probe-interview-519bb656?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-18 | Nikkei Rises 1.4%, Tracking Wall Street’s Rally | https://www.wsj.com/finance/stocks/nikkei-rises-1-4-tracking-wall-streets-rally-3673a73c?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-18 | JGBs Fall Ahead of BOJ Meeting Outcome | https://www.wsj.com/finance/jgbs-fall-ahead-of-boj-meeting-outcome-dff7ba24?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-18 | Gold Wavers as Markets Weigh Central Bank Decisions | https://www.wsj.com/finance/commodities-futures/gold-wavers-as-markets-weigh-central-bank-decisions-126126a9?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-18 | Oil Declines; Market Caught Between Geopolitical Risk, Rising Supply | https://www.wsj.com/finance/commodities-futures/oil-declines-market-caught-between-geopolitical-risk-rising-supply-503db0a4?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-18 | The Bond Girl, the Missing Millions and the Secrets of a Swiss Financier | https://www.wsj.com/finance/ursuala-andress-bond-girl-hermes-eric-freymond-094fbe79?mod=rss_markets_main

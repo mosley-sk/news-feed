@@ -1,4 +1,4 @@
-# japan — 2026-12-18 (Tokyo) — 103 items
+# japan — 2026-12-18 (Tokyo) — 115 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-12-18 | (Reference) Change in the Guideline for Money Market Operations (December 2026 MPM) | http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf
@@ -36,6 +36,10 @@
 - news | Japan Today | 2026-12-18 | New York passes 'landmark' bill on rules for Amazon deliveries | https://japantoday.com/category/business/new-york-passes-%27landmark%27-bill-on-rules-for-amazon-deliveries
 - news | Japan Today | 2026-12-18 | Australia's Bondi inquiry says attack may not have been preventable | https://japantoday.com/category/world/australia%27s-bondi-inquiry-says-attack-may-not-have-been-preventable
 - news | Japan Today | 2026-12-18 | U.S. says China inaccurately quoted Trump on Taiwan | https://japantoday.com/category/world/us-says-china-inaccurately-quoted-trump-on-taiwan
+- news | Japan Today | 2026-12-18 | Two men flee with gold worth ¥40 mil from Tokyo coffee shop | https://japantoday.com/category/crime/two-men-flee-with-gold-worth-%C2%A540-mil-from-tokyo-coffee-shop
+- news | Japan Today | 2026-12-18 | Man gets 3-year suspended sentence over death of 2-year-old son who fell into washing machine | https://japantoday.com/category/crime/man-gets-3-year-suspended-sentence-over-death-of-2-year-old-son-who-fell-into-washing-machine
+- news | Japan Today | 2026-12-18 | Shoki Oda heads to Yomiuri Giants with MLB in view | https://japantoday.com/category/sports/shoki-oda-is-the-next-big-thing-in-japanese-baseball.-he-heads-to-yomiuri-giants-with-mlb-in-view
+- news | Japan Today | 2026-12-18 | BOJ raises rates to 31-year-high to counter inflation | https://japantoday.com/category/business/bank-of-japan-raises-rates-to-31-year-high-to-counter-inflation
 - news | Nikkei Asia |  | Foxconn says Nvidia AI chips stolen in Taiwan | https://asia.nikkei.com/business/technology/artificial-intelligence/foxconn-says-nvidia-ai-chips-stolen-in-taiwan
 - news | Nikkei Asia |  | Philippine Senate convicts Sara Duterte, removes her from office | https://asia.nikkei.com/politics/philippine-senate-convicts-sara-duterte-removes-her-from-office
 - news | Nikkei Asia |  | China's annual growth to slow to 2.4% in 2040: report | https://asia.nikkei.com/economy/china-s-annual-growth-to-slow-to-2.4-in-2040-report
@@ -63,6 +67,9 @@
 - news | Nikkei Asia |  | Vietnam fast-tracks airport near Hanoi for APEC leaders | https://asia.nikkei.com/business/transportation/vietnam-fast-tracks-airport-near-hanoi-for-apec-leaders
 - news | Nikkei Asia |  | Myanmar military's fight for border trade puts Thailand in a bind | https://asia.nikkei.com/politics/international-relations/myanmar-military-s-fight-for-border-trade-puts-thailand-in-a-bind
 - news | Nikkei Asia |  | Seoul's Czech nuclear power plans advance but US royalties limit EU scope | https://asia.nikkei.com/business/energy/seoul-s-czech-nuclear-power-plans-advance-but-us-royalties-limit-eu-scope
+- news | Nikkei Asia |  | Eurasia moves to center of US strategic competition with China | https://asia.nikkei.com/opinion/eurasia-moves-to-center-of-us-strategic-competition-with-china
+- news | Nikkei Asia |  | Sara Duterte's ouster raises questions over Philippines' next leader | https://asia.nikkei.com/politics/sara-duterte-s-ouster-raises-questions-over-philippines-next-leader
+- news | Nikkei Asia |  | Japan overhauls its defense strategy: 5 things to know | https://asia.nikkei.com/spotlight/explainer/japan-overhauls-its-defense-strategy-5-things-to-know
 - news | The Japan Times | 2026-12-17 | Five arrested in connection to death of GSDF officer as Koizumi faces criticism | https://www.japantimes.co.jp/news/2026/12/17/japan/crime-legal/police-arrest-gsdf-death/
 - news | The Japan Times | 2026-12-17 | Six lawmakers in Ichiro Ozawa’s group quit parties, including five from CDP | https://www.japantimes.co.jp/news/2026/12/17/japan/politics/ozawa-group-split-cdp/
 - news | The Japan Times | 2026-12-17 | Peacemakers turned preppers, Nordics unite air power to deter Russia | https://www.japantimes.co.jp/news/2026/12/17/world/politics/peacemakers-turned-preppers-nordics-russia/
@@ -103,4 +110,9 @@
 - news | The Japan Times | 2026-12-18 | High school pitcher Shoki Oda says he will play for Giants in Japan | https://www.japantimes.co.jp/sports/2026/12/18/baseball/japanese-baseball/shoki-oda-yomiuri-giants-decision/
 - news | The Japan Times | 2026-12-18 | U.S. says China inaccurately quoted Trump on Taiwan | https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/us-china-trump-taiwan-lai/
 - news | The Japan Times | 2026-12-18 | Surprising Browns and Giants prepare for clash of playoff contenders | https://www.japantimes.co.jp/sports/2026/12/18/more-sports/browns-giants-playoff-contenders/
+- news | The Japan Times | 2026-12-18 | Age check rules for online games proposed by government panel | https://www.japantimes.co.jp/news/2026/12/18/japan/society/online-games-age-checks/
 - news | The Japan Times | 2026-12-18 | Japan’s senryu contests find poetry in life’s little indignities | https://www.japantimes.co.jp/culture/2026/12/18/books/japanese-poetry-competitions-senryu/
+- news | The Japan Times | 2026-12-18 | Japan aims to give evacuees access to bathing facilities within 48 hours of disaster | https://www.japantimes.co.jp/news/2026/12/18/japan/disaster-bathing-access/
+- news | The Japan Times | 2026-12-18 | Japan approves sweeping overhaul of its security policy | https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/
+- news | The Japan Times | 2026-12-18 | Koizumi fends off questions on death of GSDF officer following unofficial training | https://www.japantimes.co.jp/news/2026/12/18/japan/politics/koizumi-gsdf-deaths/
+- news | The Japan Times | 2026-12-18 | Texas Tech QB Thomas Castellanos cleared to play in College Football Playoff | https://www.japantimes.co.jp/sports/2026/12/18/more-sports/texas-tech-castellanos-cleared/
