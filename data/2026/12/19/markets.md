@@ -1,4 +1,4 @@
-# markets — 2026-12-19 (Tokyo) — 32 items
+# markets — 2026-12-19 (Tokyo) — 35 items
 # kind | source | published | title | link
 
 - news | CNBC Finance | 2026-12-18 | Prediction market odds of Lutnick leaving Commerce fall after Senate hearing | https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html
@@ -20,6 +20,8 @@
 - news | CNBC Top News | 2026-12-18 | U.S. making 'significant oversight changes' after aviation telecom outage | https://www.cnbc.com/2026/12/18/us-making-significant-oversight-changes-after-aviation-telecom-outage.html
 - news | CNBC Top News | 2026-12-18 | Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning | https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html
 - news | CNBC Top News | 2026-12-18 | Anthropic soars 12% to close above $2 trillion market cap for the first time | https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html
+- news | CNBC Top News | 2026-12-18 | Jim Cramer’s guide to investing: two lessons every investor should learn | https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html
+- news | CNBC Top News | 2026-12-18 | U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid | https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html
 - news | MarketWatch Top Stories | 2026-12-18 | Here’s the setup for tech stocks to rally through the end of the year | https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-18 | Why the classic 60/40 portfolio is still doing its job, even when the market gets messy | https://www.marketwatch.com/story/why-the-classic-60-40-portfolio-is-still-doing-its-job-even-when-the-market-gets-messy-56fd1517?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-18 | This app gives strangers a veto over your impulse buys. More than 1 million users have signed up. | https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories
@@ -27,6 +29,7 @@
 - news | MarketWatch Top Stories | 2026-12-18 | Marijuana stocks slide after judge recommends against rescheduling for recreational weed | https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-18 | How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards | https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-18 | Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA | https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-18 | Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion | https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-18 | Auto & Transport Roundup: Market Talk | https://www.wsj.com/business/earnings/auto-transport-roundup-market-talk-c9dc40d1?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-18 | U.S. Growth Forecast Looks Rosier, CBO Says | https://www.wsj.com/economy/u-s-growth-forecast-looks-rosier-cbo-says-e910a847?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-18 | Stocks Gain To Close out the Week | https://www.wsj.com/finance/stocks/stocks-gain-to-close-out-the-week-88337bc6?mod=rss_markets_main

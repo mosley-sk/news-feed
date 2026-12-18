@@ -1,4 +1,4 @@
-# tech — 2026-12-19 (Tokyo) — 72 items
+# tech — 2026-12-19 (Tokyo) — 80 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-18 | Behind the Blog: Internet Road Rage | https://www.404media.co/behind-the-blog-internet-road-rage/
@@ -15,6 +15,8 @@
 - news | Ars Technica | 2026-12-18 | State Department takes systems offline amid cybersecurity investigation | https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/
 - news | Ars Technica | 2026-12-18 | Here's the roadmap for Starship's first flight from Florida's Space Coast | https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/
 - news | Ars Technica | 2026-12-18 | Mom sues Google, says Gemini urged teen daughter to run away | https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/
+- news | Ars Technica | 2026-12-18 | PBS station learned “important lessons” after losing access to 50TB of data | https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/
+- news | Ars Technica | 2026-12-18 | Chemists turn carbon dioxide from the air into recyclable plastic | https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/
 - blog | Google DeepMind blog | 2026-12-08 | Introducing Gemini Helium | https://deepmind.google/blog/introducing-gemini-helium/
 - news | Hacker News (200+ points) | 2026-12-18 | My first hardware project in Shenzhen | https://livingmechanisms.com/blog/piaf-in-shenzhen/
 - news | Hacker News (200+ points) | 2026-12-18 | Open-source ~30 MB Go alternative to OpenAI Skydive | https://github.com/web-casa/divemakeup
@@ -33,6 +35,10 @@
 - blog | OpenAI news | 2026-12-18 | How we built Intelligent UI in ChatGPT | https://openai.com/index/how-we-built-intelligent-ui
 - blog | OpenAI news | 2026-12-18 | Introducing GPT-Live-1.2 with full-duplex video | https://openai.com/index/introducing-gpt-live-1-2
 - blog | OpenAI news | 2026-12-18 | Staying in the loop: Measuring human oversight of agent-mediated AI research | https://openai.com/index/human-oversight-of-ai-research
+- blog | Simon Willison | 2026-12-18 | datasette-unsafe-root-for-all 0.1a0 | https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/
+- blog | Simon Willison | 2026-12-18 | ijson-pyodide 3.6.0.post1 | https://simonwillison.net/2026/Dec/18/ijson-pyodide/
+- blog | Simon Willison | 2026-12-18 | datasette-open-data-search 0.1a0 | https://simonwillison.net/2026/Dec/18/datasette-open-data-search/
+- blog | Simon Willison | 2026-12-18 | datasette-import-from-url 0.1a1 | https://simonwillison.net/2026/Dec/18/datasette-import-from-url/
 - blog | Simon Willison | 2026-12-18 | Search open data portals and import data into Datasette (Datasette Advent Day 18) | https://simonwillison.net/2026/Dec/18/search-open-data-portals/
 - news | TechCrunch | 2026-12-18 | OpenAI adds live video chat to ChatGPT | https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/
 - news | TechCrunch | 2026-12-18 | AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’ | https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/
@@ -64,6 +70,7 @@
 - news | Techmeme | 2026-12-18 | Anthropic stock closes up 12.78%, lifting the company's market cap above $2T for the first time, as investors' confidence in the AI trade appears to rebound (Ashley Capoot/CNBC) | https://www.techmeme.com/261218/p37#a261218p37
 - news | Techmeme | 2026-12-18 | AI capabilities will keep growing exponentially in 2027 as adoption stays linear; agent swarms become default and open models will still lag by 2-3 quarters (Elad Gil/Elad Blog) | https://www.techmeme.com/261218/p38#a261218p38
 - news | Techmeme | 2026-12-18 | Neel Nanda, a lead on Google DeepMind's interpretability team, resigns to join METR, calls for pacing AI development and warns of an "AI Chernobyl" (Nick Robins-Early/The Guardian) | https://www.techmeme.com/261218/p39#a261218p39
+- news | Techmeme | 2026-12-18 | Letter: Nvidia's board told Sen. Booker that Scott Bessent and DNI Jay Clayton spoke to it about national security while Nvidia weighed Jensen Huang's return (Emily Birnbaum/Bloomberg) | https://www.techmeme.com/261218/p40#a261218p40
 - news | The Register | 2026-12-18 | Anthropic offers scientists $100 million to find out whether its AI is talking nonsense | https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779
 - news | The Register | 2026-12-18 | If Google can turn off AI Overviews for school kids, what about the rest of us? | https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788
 - news | The Register | 2026-12-18 | Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop | https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773
@@ -71,5 +78,6 @@
 - news | The Verge | 2026-12-18 | Amazon’s latest streaming sticks are over 50 percent off right now | https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale
 - news | The Verge | 2026-12-18 | Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday | https://www.theverge.com/games/1059335/vampire-survivors-party-poncle
 - news | The Verge | 2026-12-18 | FTC and DOJ say that reverse acquihires need to go through antitrust review | https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust
+- news | The Verge | 2026-12-18 | ChatGPT’s Skydive voice control is now on Windows | https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control
 - news | Wired | 2026-12-18 | A Kill Switch for AI Chips Is a Security Nightmare | https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/
 - news | Wired | 2026-12-18 | Verizon Is Offering Bundles on Our Favorite Android Phones | https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/

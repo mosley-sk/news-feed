@@ -1,10 +1,10 @@
 # Candidates — 2026-12-19 (Tokyo) — last 24h
-# 1519 items collected, 1508 after mutes, 1395 distinct stories; top stories per section below.
+# 1539 items collected, 1528 after mutes, 1410 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (217 stories)
+## world (220 stories)
 - 8.5 | news | 6 sources: BBC World; Al Jazeera; France 24; WSJ Markets +2 | 2026-12-18 | Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO | https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss
   > The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.
   also: https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing
@@ -30,10 +30,10 @@
   > Small importers previously excluded from the government's electronic tariff refund system will now be given access.
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-18 | Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal | https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss
   > PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.
-- 3.0 | news | 1 sources: The Guardian World | 2026-12-18 | Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia | https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine
-  > International diplomacy is not akin to a property deal and Trump’s envoys can easily acknowledge Russia’s invasion Steve Witkoff and Jared Kushner were in…
+- 3.0 | news | 1 sources: Al Jazeera | 2026-12-18 | Cuba’s GDP collapses, US imposes new sanctions: What we know | https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss
+  > The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.
 
-## japan (84 stories)
+## japan (86 stories)
 - 7.5 | news | 2 sources: Nikkei Asia; BBC Asia | 2026-12-18 | Japan lifts interest rate again, ending the year with most hikes since 1989 | https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss
   > The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.
   also: https://asia.nikkei.com/economy/bank-of-japan/boj-raises-rates-to-1.5-most-hikes-in-a-single-year-since-1989
@@ -58,7 +58,7 @@
 - 3.0 | news | 1 sources: Japan Today | 2026-12-18 | Zelenskyy says he'll keep pressing U.S. for more support | https://japantoday.com/category/world/ukraine%27s-zelenskiy-says-he%27ll-keep-pressing-us-for-more-support
   > President Volodymyr Zelenskyy said on Friday he would continue to press the U.S. for further defense support and increased ‌sanctions on Russia, even if U.S.…
 
-## markets (88 stories)
+## markets (90 stories)
 - 6.5 | news | 2 sources: CNBC Finance; The Japan Times | 2026-12-18 | Lutnick shifts blame for chip control gaps in combative defense | https://www.japantimes.co.jp/news/2026/12/18/world/politics/lutnick-chip-control-gaps/
   > Commerce Secretary Howard Lutnick's attempt to shift responsibility threatens to widen a rift among U.S. President Donald Trump's closest advisers.
   also: https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html
@@ -81,11 +81,12 @@
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-18 | The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’? | https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html
   > The central bank's famous "dot plot" faces an uncertain future.
 
-## tech (201 stories)
+## tech (208 stories)
 - 6.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-18 | IMA-XR: A Modular Architecture for Lifelong-Learning Motion Agents in XR | https://arxiv.org/abs/2612.28180
   > Virtual agents in Extended Reality (XR) increasingly need to interpret human movement, respond to language and scene context, and produce embodied actions under real-time and computational constraints. This paper presents IMA-XR, a conceptual architecture and research agenda for interactive motion agents based on Small Foundation Models (SFMs) and continual personalization. Building on an initial…
 - 6.0 | blog | 1 sources: Simon Willison | 2026-12-18 | llm-openai-via-codex 0.1a1 | https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/
   > Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm
+  also: https://simonwillison.net/2026/Dec/18/datasette-import-from-url/
 - 5.0 | news | 1 sources: Techmeme | 2026-12-18 | Documents: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream (CNBC) | https://www.techmeme.com/261218/p12#a261218p12
   > CNBC : Documents: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream — In a Senate Banking Committee hearing on Dec. 3, Nvidia CEO Jensen Huang said that it was “nearly impossible” …
 - 4.5 | news | 2 sources: Ars Technica; The Verge | 2026-12-18 | Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’ | https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses
@@ -96,6 +97,8 @@
   also: https://openai.com/index/introducing-gpt-live-1-2
 - 4.0 | blog | 1 sources: OpenAI news | 2026-12-18 | Market beyond your means | https://openai.com/index/market-beyond-your-means
   > Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.
+- 4.0 | blog | 1 sources: Simon Willison | 2026-12-18 | datasette-unsafe-root-for-all 0.1a0 | https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/
+  > Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def…
 - 4.0 | news | 3 sources: The Verge; Al Jazeera; Japan Today | 2026-12-17 | Netflix will stream the World Cup in 2030 and 2034 | https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034
   > Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in…
   also: https://www.aljazeera.com/sports/2026/12/18/fifa-world-cup-2030-2034-netflix-broadcasting-rights-united-states-fox?traffic_source=rss https://japantoday.com/category/sports/fifa-announces-netflix-wins-us-broadcast-rights-to-the-2030-and-2034-men%27s-world-cups
@@ -111,8 +114,6 @@
   > A vision-language model (VLM) can name a container from a photo. It cannot see how heavy the container is, and behind an opaque or metal wall it cannot see…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-18 | Reading the Up Axis in the Gripper Plane: What Should a Vision-Language Model Report? | https://arxiv.org/abs/2612.27774
   > A robot setting a grasped object down upright needs its up axis. When the object's symmetry plane lies near the plane midway between the finger pads,…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-18 | Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents | https://arxiv.org/abs/2612.27860
-  > Adapting robotic policies to unfamiliar tasks through fine tuning requires additional training and task-specific robot data collection. Agentic robot policies…
 
 ## science (140 stories)
 - 5.5 | journal | 1 sources: Nature Communications | 2026-12-18 | Targeted delivery of selective BET inhibitors | https://www.nature.com/articles/s41467-026-80474-z
@@ -228,18 +229,21 @@
 - 4.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-18 | Complete audio-to-lead-sheet transcription using modular and end-to-end approaches on the new SheetSage-A2LS dataset | https://arxiv.org/abs/2612.28192
   > Lead sheets compactly represent a song's melody, chords, and lyrics, yet no existing systems transcribe them completely. We introduce Audio-to-Lead-Sheet (A2LS) transcription, the task of transcribing melody notation, chords, and syllable-aligned lyrics from audio in a single pipeline. We also present SheetSage-A2LS, a dataset containing 5,919 popular music clips (37.5 hours) with real recordings…
 
-## music (100 stories)
+## music (101 stories)
 - 6.0 | news | 1 sources: KVR Audio effects news | 2026-12-18 | Digital Brain Instruments Christmas Sale - Up to 70% | https://www.kvraudio.com/news/digital-brain-instruments-christmas-sale---up-to-70-70684?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70684
   > Digital Brain Instruments has announced an XMas Sale. Until January 4th you can get all their audio tools at reduced prices up to 75% off: Spacelab | User Interface Sounds Designer $49.50 $99 Voxpat Pro | Creature, Monster & Robotic Sounds Designer $74.50 $149 Transformer | Creative Audio Morphing & Processing $59.50 $119 Multiplex Vocoder 3 | Your favourite VST synths as vocoders $34.50 $69…
 - 6.0 | news | 1 sources: Rekkerd | 2026-12-18 | Analog Noise and Polaris by Samples From Mars | https://rekkerd.org/analog-noise-and-polaris-by-samples-from-mars/
   > Samples From Mars has introduced a new sample pack featuring a collection of 300 samples of short hits and long-form noise, from tape hiss to vinyl crackle, swirling chorus washes, amp hum, tube noise, drum machine and synth tones, and more. If you’re searching for that warm, characterful noise you get from classic hardware studios, [...] The post Analog Noise and Polaris by Samples From Mars…
+- 5.5 | news | 2 sources: KVR Audio top stories; Rekkerd | 2026-12-17 | KeySolutions Sounds adds MPE to Traveler 1.3 and releases KeyView metering plug-in | https://www.kvraudio.com/news/keysolutions-sounds-adds-mpe-to-traveler-1-3-and-releases-keyview-metering-plug-in-70668?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70668
+  > KeySolutions Sounds has released Traveler 1.3, an update to its software synthesizer that adds MIDI Polyphonic Expression (MPE), 130 presets, 70 factory wavetables and three effects algorithms. The company also released KeyView, an audio metering and visualization plug-in that is free for existing KeySolutions Sounds customers. Traveler 1.3 MPE gives players independent control of pitch, pressure…
+  also: https://rekkerd.org/keysolutions-sounds-adds-mpe-support-to-traveler-synthesizer-introduces-keyview-audio-metering-plugin/
 - 5.5 | news | 2 sources: KVR Audio effects news; Rekkerd | 2026-12-18 | Salonebeats releases SLB Key Pro and updates SLB Key to v1.6 | https://www.kvraudio.com/news/salonebeats-releases-slb-key-pro-and-updates-slb-key-to-v1-6-70677?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70677
   > Salonebeats has released SLB Key Pro , the paid version of its key and tempo detection plugin for macOS (VST3 and AU) and Windows (VST3). The free SLB Key has been updated to version 1.6 at the same time. SLB Key Pro runs inside the same plugin as the free version and unlocks with a license key. Besides live key and BPM detection on a track, it analyzes whole sample folders, shows all tracks of a…
   also: https://rekkerd.org/salone-beats-releases-slb-key-pro-key-and-tempo-detection-plugin/
 - 4.0 | news | 1 sources: Synth Anatomy | 2026-12-18 | Chromaphon X: a 32-track performance groovebox with synthesis and sampling | https://synthanatomy.com/2026/12/chromaphon-x-a-32-track-performance-groovebox-with-synthesis-and-sampling.html
   > Chromaphon X is an upcoming new 32-track performance groovebox with built-in synthesis, sampling, and deep sequencing. Christmas is just around the corner, and music tech companies are starting to head off for holiday break—or are [...] The post Chromaphon X: a 32-track performance groovebox with synthesis and sampling appeared first on SYNTH ANATOMY .
 - 4.0 | news | 1 sources: Synth Anatomy | 2026-12-18 | Melatonin Sine Machine, an additive Synthesizer that is easy to use and fun: now for iPadOS | https://synthanatomy.com/2026/12/melatonin-sine-machine-an-additive-synthesizer.html
-  > Melatonin Sine Machine is a new additive Synthesizer plugin for macOS, Linux and Windows that promises to be easy to use and fun—now for iPadOS This summer, the Vienna-based company Melatonin released Sine Machine. It [...] The post Melatonin Sine Machine, an additive Synthesizer that is easy to use and fun: now for iPadOS appeared first on SYNTH ANATOMY .
+  > Melatonin Sine Machine is a new additive Synthesizer plugin for macOS, Linux and Windows that promises to be easy to use and fun—now for iPadOS This summer,…
 - 4.0 | news | 1 sources: Synth Anatomy | 2026-12-18 | Elta Music POLYVOX 8, a Polivoks-inspired MPE analog polyphonic Synthesizer: new demos | https://synthanatomy.com/2026/12/elta-music-polyvox-8-an-mpe-analog-polyphonic-synthesizer-inspired-by-the-polivoks-synths.html
   > Elta Music POLYVOX 8 is an upcoming MPE analog polyphonic Synthesizer inspired by the Polivoks synths of the past: new demos A little over a year ago, the…
 - 4.0 | news | 1 sources: Gearnews | 2026-12-18 | Best Software Synths of 2026 | https://www.gearnews.com/best-software-synths-of-2026-synth/
@@ -253,8 +257,6 @@
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-18 | ZONATEK Audio Labs ZAL Delay | https://www.kvraudio.com/product/zal-delay-by-zonatek-audio-labs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42582
   > ZAL Delay is a stereo delay plug-in that lets you give successive echoes different effects. With REPEAT FX, the first echo can jump an octave, the second can…
   also: https://www.kvraudio.com/product/zal-saturator-by-zonatek-audio-labs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42589 https://www.kvraudio.com/product/zal-limiter-by-zonatek-audio-labs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42587
-- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-18 | Blush Audio Bloom Verb | https://www.kvraudio.com/product/bloom-verb-by-blush-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42586
-  > A reverb plugin modelled on a classic '80s hardware unit. Includes 2x 'Bloom' presets and 8x 'Reverse' presets. Read More
 
 ## culture (89 stories)
 - 5.0 | news | 1 sources: Mashable | 2026-12-18 | U.S. AI chips could get mandatory location tracking, says Lutnick | https://mashable.com/tech/howard-lutnick-nvidia-hearing-congress-testimony

@@ -1,4 +1,4 @@
-# music — 2026-12-19 (Tokyo) — 43 items
+# music — 2026-12-19 (Tokyo) — 45 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-18 | IK Multimedia’s $99.99 LO-FI Punch plugin is FREE with a newsletter signup | https://bedroomproducersblog.com/2026/12/18/ik-multimedias-lofi-punch/
@@ -7,6 +7,7 @@
 - news | Gearnews | 2026-12-18 | Best Christmas Guitar Songs: 5 Riffs to Jingle Your Bells | https://www.gearnews.com/best-christmas-guitar-songs-5-riffs/
 - news | Gearnews | 2026-12-18 | Best Software Synths of 2026 | https://www.gearnews.com/best-software-synths-of-2026-synth/
 - news | Gearnews | 2026-12-18 | Native Instruments Massive XL Update Brings MPE to the Bass Monster – And Now Half Price! | https://www.gearnews.com/native-instruments-massive-xl-synth/
+- news | KVR Audio top stories | 2026-12-17 | KeySolutions Sounds adds MPE to Traveler 1.3 and releases KeyView metering plug-in | https://www.kvraudio.com/news/keysolutions-sounds-adds-mpe-to-traveler-1-3-and-releases-keyview-metering-plug-in-70668?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70668
 - news | KVR new plugins & apps | 2026-12-18 | Gumdrop Audio Gumdrop Blip | https://www.kvraudio.com/product/gumdrop-blip-by-gumdrop-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42573
 - news | KVR new plugins & apps | 2026-12-18 | Gumdrop Audio Gumdrop Rack | https://www.kvraudio.com/product/gumdrop-rack-by-gumdrop-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42574
 - news | KVR new plugins & apps | 2026-12-18 | Noventa Software Novation Peak Editor | https://www.kvraudio.com/product/novation-peak-editor-by-noventa-software?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42575
@@ -28,6 +29,7 @@
 - news | KVR new plugins & apps | 2026-12-18 | W. A. Production Monstrum | https://www.kvraudio.com/product/monstrum-by-w-a-production?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42592
 - news | KVR new plugins & apps | 2026-12-18 | NUSofting Scrigno Synth | https://www.kvraudio.com/product/scrigno-synth-by-nusofting?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42593
 - news | KVR new plugins & apps | 2026-12-18 | ToneOilDSP Oil Finish | https://www.kvraudio.com/product/oil-finish-by-toneoildsp?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42595
+- news | KVR new plugins & apps | 2026-12-18 | Superlover Music Labs SUPERFREAK | https://www.kvraudio.com/product/superfreak-by-superlover-music-labs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42596
 - news | Music Business Worldwide | 2026-12-18 | EMPIRE sues Create Music Group over Lucki recordings, alleging willful copyright infringement | https://www.musicbusinessworldwide.com/empire-sues-create-music-group-over-lucki-recordings-alleging-willful-copyright-infringement/
 - news | Music Business Worldwide | 2026-12-18 | The MBW Podcast: Sir Lucian Grainge, Reservoir, Frank Sinatra, Moneyballing | https://www.musicbusinessworldwide.com/the-mbw-podcast-sir-lucian-grainge-reservoir-frank-sinatra-and-moneyballing/
 - news | Music Business Worldwide | 2026-12-18 | Universal sues mushroom coffee brand Ryze over ‘hundreds’ of unlicensed uses of its music in social media ads | https://www.musicbusinessworldwide.com/universal-music-sues-mushroom-coffee-brand-ryze-over-hundreds-of-unlicensed-uses-of-its-music-in-social-media-ads/

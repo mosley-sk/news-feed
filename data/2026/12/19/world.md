@@ -1,4 +1,4 @@
-# world — 2026-12-19 (Tokyo) — 79 items
+# world — 2026-12-19 (Tokyo) — 84 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-18 | Boat sinks off Italy’s Lampedusa killing at least 15 migrants | https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss
@@ -28,6 +28,8 @@
 - news | Al Jazeera | 2026-12-18 | China launches new remote sensing satellite | https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss
 - news | Al Jazeera | 2026-12-18 | US government to extend Trump tariff refunds to small importers | https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss
 - news | Al Jazeera | 2026-12-18 | How UNESCO’s intangible heritage list became a political flashpoint | https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Cuba’s GDP collapses, US imposes new sanctions: What we know | https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Mourners honour Brooklyn subway station assault victim “Jacky” | https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss
 - news | BBC World | 2026-12-18 | US man who faced nine execution dates told by judge he can walk free from court | https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-18 | Black man stopped by police nearly a dozen times wins landmark Canada court case | https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-18 | Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial | https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss
@@ -35,6 +37,8 @@
 - news | BBC World | 2026-12-18 | Rihanna says her 'spirit just fell out of my body' during shooting at her house | https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-18 | Chile firefighters and forestry workers get long jail terms for starting deadly blazes | https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-18 | Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO | https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-18 | Our activist friend got 10 more years in jail and now he's scared we'll forget him | https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-18 | US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster | https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-18 | China warns Japan to 'stop crossing the line' on Taiwan | https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-18 | Germany calls for 'safe sea routes' amid Ukraine, Iran wars | https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-18 | What'll happen with Epstein files after Congress overrides Trump veto? | https://www.dw.com/en/what-ll-happen-with-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf
@@ -62,6 +66,7 @@
 - news | New York Times World | 2026-12-18 | German States Vote to Explore a Ban on the Far-Right AfD Party | https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html
 - news | New York Times World | 2026-12-18 | Mexican Journalist Gets Justice Against the Man Convicted of Ordering Her Torture | https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html
 - news | New York Times World | 2026-12-18 | 3 Are Injured on a Ride at Irn-Bru Carnival in Scotland | https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html
+- news | New York Times World | 2026-12-18 | U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes | https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html
 - news | The Guardian World | 2026-12-18 | Ranulph Fiennes’s wife has lasting power of attorney suspended | https://www.theguardian.com/uk-news/2026/dec/18/ranulph-fiennes-wife-power-of-attorney-suspended
 - news | The Guardian World | 2026-12-18 | Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians | https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians
 - news | The Guardian World | 2026-12-18 | ‘Get on with’ delivering £5bn Leeds tram, Rachel Reeves tells ministers | https://www.theguardian.com/uk-news/2026/dec/18/leeds-tram-delivery-rachel-reeves

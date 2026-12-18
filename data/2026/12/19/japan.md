@@ -1,4 +1,4 @@
-# japan — 2026-12-19 (Tokyo) — 33 items
+# japan — 2026-12-19 (Tokyo) — 35 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-18 | Strong rebuke of Trump's Epstein veto is a preview how his influence may wane as a lame duck | https://japantoday.com/category/features/opinions/a-strong-rebuke-of-trump%27s-epstein-veto-is-a-preview-how-his-influence-may-wane-as-a-lame-duck
@@ -34,3 +34,5 @@
 - news | Nikkei Asia |  | EU at impasse on excluding Japan, South Korea from EV parts incentives | https://asia.nikkei.com/business/automobiles/eu-at-impasse-on-excluding-japan-south-korea-from-ev-parts-incentives
 - news | Nikkei Asia |  | Japan's defense strategy overhaul a 'step in right direction': Pentagon official | https://asia.nikkei.com/politics/international-relations/japan-s-defense-strategy-overhaul-a-step-in-right-direction-pentagon-official
 - news | Nikkei Asia |  | Vietnam's Mekong Delta rice crop threatened by El Nino and energy crisis | https://asia.nikkei.com/spotlight/big-in-asia/vietnam-s-mekong-delta-rice-crop-threatened-by-el-nino-and-energy-crisis
+- news | The Japan Times | 2026-12-18 | Chiikawa and ‘Hormuz shock’ top 2026’s sumo-style consumer rankings | https://www.japantimes.co.jp/life/2026/12/19/lifestyle/hit-products-2026-chiikawa-hormuz-banzuke-nikkei/
+- news | The Japan Times | 2026-12-18 | Strong Hokkaido quake prompts rare advisory for subsequent temblor | https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/
