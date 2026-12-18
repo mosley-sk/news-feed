@@ -1,9 +1,12 @@
-# music — 2026-12-19 (Tokyo) — 35 items
+# music — 2026-12-19 (Tokyo) — 43 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-18 | IK Multimedia’s $99.99 LO-FI Punch plugin is FREE with a newsletter signup | https://bedroomproducersblog.com/2026/12/18/ik-multimedias-lofi-punch/
+- news | Bedroom Producers Blog | 2026-12-18 | Get Universal Audio’s $99 Topline Vocal Tune for FREE through December 31 | https://bedroomproducersblog.com/2026/12/18/universal-audio-topline-vocal-tune/
+- news | CDM (Create Digital Music) | 2026-12-18 | Baby Audio made an open grid for connecting their DSP, and it’s free now | https://cdm.link/baby-audio-made-an-open-grid-for-connecting-their-dsp-and-its-free-now/
 - news | Gearnews | 2026-12-18 | Best Christmas Guitar Songs: 5 Riffs to Jingle Your Bells | https://www.gearnews.com/best-christmas-guitar-songs-5-riffs/
 - news | Gearnews | 2026-12-18 | Best Software Synths of 2026 | https://www.gearnews.com/best-software-synths-of-2026-synth/
+- news | Gearnews | 2026-12-18 | Native Instruments Massive XL Update Brings MPE to the Bass Monster – And Now Half Price! | https://www.gearnews.com/native-instruments-massive-xl-synth/
 - news | KVR new plugins & apps | 2026-12-18 | Gumdrop Audio Gumdrop Blip | https://www.kvraudio.com/product/gumdrop-blip-by-gumdrop-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42573
 - news | KVR new plugins & apps | 2026-12-18 | Gumdrop Audio Gumdrop Rack | https://www.kvraudio.com/product/gumdrop-rack-by-gumdrop-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42574
 - news | KVR new plugins & apps | 2026-12-18 | Noventa Software Novation Peak Editor | https://www.kvraudio.com/product/novation-peak-editor-by-noventa-software?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42575
@@ -24,6 +27,7 @@
 - news | KVR new plugins & apps | 2026-12-18 | SinMix SinAmp | https://www.kvraudio.com/product/sinamp-by-sinmix?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42591
 - news | KVR new plugins & apps | 2026-12-18 | W. A. Production Monstrum | https://www.kvraudio.com/product/monstrum-by-w-a-production?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42592
 - news | KVR new plugins & apps | 2026-12-18 | NUSofting Scrigno Synth | https://www.kvraudio.com/product/scrigno-synth-by-nusofting?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42593
+- news | KVR new plugins & apps | 2026-12-18 | ToneOilDSP Oil Finish | https://www.kvraudio.com/product/oil-finish-by-toneoildsp?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42595
 - news | Music Business Worldwide | 2026-12-18 | EMPIRE sues Create Music Group over Lucki recordings, alleging willful copyright infringement | https://www.musicbusinessworldwide.com/empire-sues-create-music-group-over-lucki-recordings-alleging-willful-copyright-infringement/
 - news | Music Business Worldwide | 2026-12-18 | The MBW Podcast: Sir Lucian Grainge, Reservoir, Frank Sinatra, Moneyballing | https://www.musicbusinessworldwide.com/the-mbw-podcast-sir-lucian-grainge-reservoir-frank-sinatra-and-moneyballing/
 - news | Music Business Worldwide | 2026-12-18 | Universal sues mushroom coffee brand Ryze over ‘hundreds’ of unlicensed uses of its music in social media ads | https://www.musicbusinessworldwide.com/universal-music-sues-mushroom-coffee-brand-ryze-over-hundreds-of-unlicensed-uses-of-its-music-in-social-media-ads/
@@ -33,6 +37,10 @@
 - news | MusicTech | 2026-12-18 | Work remotely with collaborators in Ableton in realtime with new tool, SameSet | https://musictech.com/news/gear/sameset-ableton-live/
 - news | Rekkerd | 2026-12-18 | BLEASS Granulizer granular texture effect plugin on sale for $29 USD | https://rekkerd.org/bleass-granulizer-granular-texture-effect-plugin-sale/
 - news | Rekkerd | 2026-12-18 | KV331 Audio releases SynthMaster 3.5 with a brand new customizable UI/UX | https://rekkerd.org/kv331-audio-releases-synthmaster-3-5-with-a-brand-new-customizable-ui-ux/
+- news | Rekkerd | 2026-12-18 | Cableguys Winter Sale: Save on ShaperBox 3, Cableguys Bundle & more | https://rekkerd.org/snapback-shaperbox-3-cableguys-bundle-winter-sale/
+- news | Rekkerd | 2026-12-18 | Save 50% on Slate Digital’s Virtu assisted mastering desktop software | https://rekkerd.org/slate-digital-virtu-assisted-mastering-desktop-software-on-sale/
+- news | Rekkerd | 2026-12-18 | UJAM’s Virtual Guitarist Bundle is on sale for $69 USD | https://rekkerd.org/ujam-virtual-guitarist-bundle-on-sale/
+- news | Rekkerd | 2026-12-18 | EastWest DrumX drum machine instrument on sale for $89 USD | https://rekkerd.org/eastwest-drumx-drum-machine-instrument-on-sale/
 - news | Synth Anatomy | 2026-12-18 | Elta Music POLYVOX 8, a Polivoks-inspired MPE analog polyphonic Synthesizer: new demos | https://synthanatomy.com/2026/12/elta-music-polyvox-8-an-mpe-analog-polyphonic-synthesizer-inspired-by-the-polivoks-synths.html
 - news | Synth Anatomy | 2026-12-18 | Melatonin Sine Machine, an additive Synthesizer that is easy to use and fun: now for iPadOS | https://synthanatomy.com/2026/12/melatonin-sine-machine-an-additive-synthesizer.html
 - news | Synth Anatomy | 2026-12-18 | Chromaphon X: a 32-track performance groovebox with synthesis and sampling | https://synthanatomy.com/2026/12/chromaphon-x-a-32-track-performance-groovebox-with-synthesis-and-sampling.html

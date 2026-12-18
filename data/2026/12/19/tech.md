@@ -1,7 +1,8 @@
-# tech — 2026-12-19 (Tokyo) — 47 items
+# tech — 2026-12-19 (Tokyo) — 72 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-18 | Behind the Blog: Internet Road Rage | https://www.404media.co/behind-the-blog-internet-road-rage/
+- news | 404 Media | 2026-12-18 | Flock To Delete Records That Show What Cops Use Flock For | https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/
 - news | Ars Technica | 2026-12-18 | Smartphones have been two-handed devices for years—wide foldables make it official | https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/
 - news | Ars Technica | 2026-12-18 | Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen | https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/
 - news | Ars Technica | 2026-12-18 | Edible "battery noodles" used to power implants | https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/
@@ -11,22 +12,34 @@
 - news | Ars Technica | 2026-12-18 | Drone swarm talks like dolphins to hide military comms while hunting subs | https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/
 - news | Ars Technica | 2026-12-18 | Dozens of ICE critics may be unmasked as judge declines to block data demands | https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/
 - news | Ars Technica | 2026-12-18 | This green-glowing necklace is made from bioluminescent wood | https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/
+- news | Ars Technica | 2026-12-18 | State Department takes systems offline amid cybersecurity investigation | https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/
+- news | Ars Technica | 2026-12-18 | Here's the roadmap for Starship's first flight from Florida's Space Coast | https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/
+- news | Ars Technica | 2026-12-18 | Mom sues Google, says Gemini urged teen daughter to run away | https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/
 - blog | Google DeepMind blog | 2026-12-08 | Introducing Gemini Helium | https://deepmind.google/blog/introducing-gemini-helium/
 - news | Hacker News (200+ points) | 2026-12-18 | My first hardware project in Shenzhen | https://livingmechanisms.com/blog/piaf-in-shenzhen/
 - news | Hacker News (200+ points) | 2026-12-18 | Open-source ~30 MB Go alternative to OpenAI Skydive | https://github.com/web-casa/divemakeup
 - news | Hacker News (200+ points) | 2026-12-18 | Ask HN: Should HN have its own /meet page? | https://news.ycombinator.com/item?id=50950472
 - news | Hacker News (200+ points) | 2026-12-18 | Long Live Anna's Archive | https://murugappan.com/long-live-annas-archive/
 - news | Hacker News (200+ points) | 2026-12-18 | Contabo got pwned. How bad is it? They'd like to know too | https://chalmovsky.com/posts/contabo
+- news | Hacker News (200+ points) | 2026-12-18 | The Future of Libjpeg-Turbo | https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959
 - news | Hacker News (200+ points) | 2026-12-18 | GPT‑Live‑1.2 with full-duplex video | https://openai.com/index/introducing-gpt-live-1-2/
 - news | Hacker News (200+ points) | 2026-12-18 | Anthropic's Rattle Language | https://github.com/anthropics/rattle
 - news | Hacker News (200+ points) | 2026-12-18 | Gemini Helium | https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
 - news | Hacker News (200+ points) | 2026-12-18 | Anna's Archive Torrent Swarm Triage | https://project-elyx.github.io/ATor/
+- news | Hacker News (200+ points) | 2026-12-18 | British tax agency was hacked and never told 8.5M people their data was stolen | https://therecord.media/british-tax-agency-hacked-and-never-told-victims
+- news | IEEE Spectrum | 2026-12-18 | Powering Progress With Renewable Energy | https://spectrum.ieee.org/wei-jen-lee-renewable-energy
 - blog | OpenAI news | 2026-12-18 | Market beyond your means | https://openai.com/index/market-beyond-your-means
+- blog | OpenAI news | 2026-12-18 | From better models to faster inference with Etched | https://openai.com/index/faster-inference-with-etched
 - blog | OpenAI news | 2026-12-18 | How we built Intelligent UI in ChatGPT | https://openai.com/index/how-we-built-intelligent-ui
 - blog | OpenAI news | 2026-12-18 | Introducing GPT-Live-1.2 with full-duplex video | https://openai.com/index/introducing-gpt-live-1-2
+- blog | OpenAI news | 2026-12-18 | Staying in the loop: Measuring human oversight of agent-mediated AI research | https://openai.com/index/human-oversight-of-ai-research
+- blog | Simon Willison | 2026-12-18 | Search open data portals and import data into Datasette (Datasette Advent Day 18) | https://simonwillison.net/2026/Dec/18/search-open-data-portals/
 - news | TechCrunch | 2026-12-18 | OpenAI adds live video chat to ChatGPT | https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/
 - news | TechCrunch | 2026-12-18 | AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’ | https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/
 - news | TechCrunch | 2026-12-18 | TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt | https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/
+- news | TechCrunch | 2026-12-18 | Anthropic wants to pace AI development. Wall Street is betting on acceleration. | https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/
+- news | TechCrunch | 2026-12-18 | EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension | https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/
+- news | TechCrunch | 2026-12-18 | Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates | https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/
 - news | Techmeme | 2026-12-18 | Filing: Deloitte says a September breach of its US payroll records affected ~390K people; exposed data includes Social Security numbers and bank account numbers (Sergiu Gatlan/BleepingComputer) | https://www.techmeme.com/261218/p16#a261218p16
 - news | Techmeme | 2026-12-18 | A US judge approves Disney's $20M deal to license Character.AI's tech and to shield ex-staff hired by Disney from lawsuits claiming its chatbots harmed kids (Steven Church/Bloomberg) | https://www.techmeme.com/261218/p17#a261218p17
 - news | Techmeme | 2026-12-18 | Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewer output tokens (MacKenzie Sigalos/CNBC) | https://www.techmeme.com/261218/p18#a261218p18
@@ -41,10 +54,22 @@
 - news | Techmeme | 2026-12-18 | Robinhood now lets its ~30M US customers trade stocks and more via ChatGPT, Muse, and Grok Bot plugins; Grok Bot users can opt out of human approval of trades (Financial Times) | https://www.techmeme.com/261218/p27#a261218p27
 - news | Techmeme | 2026-12-18 | Sources: Current Research Labs, whose founders helped pioneer tech that could make chatbots cheaper to build, is in talks to raise $200M+ at a $2.5B valuation (Iain Martin/Forbes) | https://www.techmeme.com/261218/p28#a261218p28
 - news | Techmeme | 2026-12-18 | Binance says CITA Lab was the startup that targeted a staffer with a fake job interview in its $6.3B hack; FBI calls CITA a front for N. Korea's TraderTraitor (Ben Weiss/Bloomberg) | https://www.techmeme.com/261218/p29#a261218p29
+- news | Techmeme | 2026-12-18 | A US judge cuts a $110.7M verdict against Apple for infringing a 3G patent to $2, ruling the award for Spain's TOT Power Control was based on "speculation" (Blake Brittain/Reuters) | https://www.techmeme.com/261218/p30#a261218p30
+- news | Techmeme | 2026-12-18 | An air traffic controller turned whistleblower tells Congress that the FAA's rollout of an AI tool is confusing controllers and putting flight safety at risk (Allyson Versprille/Bloomberg) | https://www.techmeme.com/261218/p31#a261218p31
+- news | Techmeme | 2026-12-18 | Amazon signs a deal with Zipline for some drone deliveries beginning next year, after previously relying solely on its own Prime Air program (Annie Palmer/CNBC) | https://www.techmeme.com/261218/p32#a261218p32
+- news | Techmeme | 2026-12-18 | Microsoft moves up its timeline to transition critical products and services to post-quantum cryptography and hybrid cryptography from 2029 to the end of 2027 (Greg Otto/CyberScoop) | https://www.techmeme.com/261218/p33#a261218p33
+- news | Techmeme | 2026-12-18 | A look at the flaws in AI benchmarks that steer spending: Epoch AI rated 12 of 19 "Flawed", and a new audit found issues in all five benchmarks it examined (Hamel's Blog) | https://www.techmeme.com/261218/p34#a261218p34
+- news | Techmeme | 2026-12-18 | Meta unveils Muse Glimmer 1.5, a dense 30B open-weight model that it says is competitive with Haiku 5.5, and releases muse-inference, a local inference engine (Frederic Lardinois/The New Stack) | https://www.techmeme.com/261218/p35#a261218p35
+- news | Techmeme | 2026-12-18 | OpenAI says its chief research officer Mark Chen is reassuming direct oversight of the company's safety teams, reversing a decision made earlier in the summer (Wall Street Journal) | https://www.techmeme.com/261218/p36#a261218p36
+- news | Techmeme | 2026-12-18 | Anthropic stock closes up 12.78%, lifting the company's market cap above $2T for the first time, as investors' confidence in the AI trade appears to rebound (Ashley Capoot/CNBC) | https://www.techmeme.com/261218/p37#a261218p37
+- news | Techmeme | 2026-12-18 | AI capabilities will keep growing exponentially in 2027 as adoption stays linear; agent swarms become default and open models will still lag by 2-3 quarters (Elad Gil/Elad Blog) | https://www.techmeme.com/261218/p38#a261218p38
+- news | Techmeme | 2026-12-18 | Neel Nanda, a lead on Google DeepMind's interpretability team, resigns to join METR, calls for pacing AI development and warns of an "AI Chernobyl" (Nick Robins-Early/The Guardian) | https://www.techmeme.com/261218/p39#a261218p39
 - news | The Register | 2026-12-18 | Anthropic offers scientists $100 million to find out whether its AI is talking nonsense | https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779
 - news | The Register | 2026-12-18 | If Google can turn off AI Overviews for school kids, what about the rest of us? | https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788
 - news | The Register | 2026-12-18 | Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop | https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773
 - news | The Verge | 2026-12-18 | 007 First Light is getting a sequel | https://www.theverge.com/entertainment/1059072/007-first-light-sequel
 - news | The Verge | 2026-12-18 | Amazon’s latest streaming sticks are over 50 percent off right now | https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale
 - news | The Verge | 2026-12-18 | Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday | https://www.theverge.com/games/1059335/vampire-survivors-party-poncle
+- news | The Verge | 2026-12-18 | FTC and DOJ say that reverse acquihires need to go through antitrust review | https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust
 - news | Wired | 2026-12-18 | A Kill Switch for AI Chips Is a Security Nightmare | https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/
+- news | Wired | 2026-12-18 | Verizon Is Offering Bundles on Our Favorite Android Phones | https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/

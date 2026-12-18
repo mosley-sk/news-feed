@@ -1,6 +1,28 @@
-# japan — 2026-12-19 (Tokyo) — 7 items
+# japan — 2026-12-19 (Tokyo) — 33 items
 # kind | source | published | title | link
 
+- news | Japan Today | 2026-12-18 | Strong rebuke of Trump's Epstein veto is a preview how his influence may wane as a lame duck | https://japantoday.com/category/features/opinions/a-strong-rebuke-of-trump%27s-epstein-veto-is-a-preview-how-his-influence-may-wane-as-a-lame-duck
+- news | Japan Today | 2026-12-18 | 'Offered a job, not a war': Southeast Asians duped into Russia's fight | https://japantoday.com/category/world/%27offered-a-job-not-a-war%27-southeast-asians-duped-into-russia%27s-fight
+- news | Japan Today | 2026-12-18 | Trump administration gears up for a legal fight over new Epstein files law | https://japantoday.com/category/world/trump-administration-gears-up-for-a-legal-fight-over-new-epstein-files-law
+- news | Japan Today | 2026-12-18 | Burnham denies rift with King Charles III over plan to replace House of Lords | https://japantoday.com/category/world/burnham-denies-rift-with-king-charles-iii-over-uk-leader%27s-plan-to-replace-house-of-lords
+- news | Japan Today | 2026-12-18 | Zelenskyy says he'll keep pressing U.S. for more support | https://japantoday.com/category/world/ukraine%27s-zelenskiy-says-he%27ll-keep-pressing-us-for-more-support
+- news | Japan Today | 2026-12-18 | Yemen's Houthis say they targeted energy facilities across Saudi Arabia | https://japantoday.com/category/world/yemen%27s-houthis-say-they-targeted-energy-facilities-across-saudi-arabia
+- news | Japan Today | 2026-12-18 | Canada's top court bans random traffic stops over racial profiling | https://japantoday.com/category/world/canada%27s-top-court-bans-random-traffic-stops-over-racial-profiling
+- news | Japan Today | 2026-12-18 | Germany approves sweeping intelligence overhaul amid rising Russian and extremist threats | https://japantoday.com/category/world/germany-approves-sweeping-intelligence-overhaul-amid-rising-russian-and-extremist-threats
+- news | Japan Today | 2026-12-18 | Arsenal look to pile misery on Man Utd | https://japantoday.com/category/sports/arsenal-look-to-pile-misery-on-man-utd
+- news | Japan Today | 2026-12-18 | Marseille to play Europa League home games in empty stadium as UEFA punishment for fan violence | https://japantoday.com/category/sports/marseille-must-play-all-europa-league-home-games-in-empty-stadium-as-uefa-punishment-for-fan-violence
+- news | Japan Today | 2026-12-18 | Kyrgios misses Australian Open wildcard; door open for Serena Williams | https://japantoday.com/category/sports/kyrgios-misses-australian-open-wildcard-door-open-for-serena
+- news | Japan Today | 2026-12-18 | Head’s unbeaten 65 steadies Australia at 108-2 after New Zealand posts 384 in 2nd cricket test | https://japantoday.com/category/sports/steve-smith-takes-a-diving-catch-as-starc-strikes-early-on-day-2-against-new-zealand
+- news | Japan Today | 2026-12-18 | England rolls South Africa for 150 and leads Joburg test by 310 runs after Day 2 | https://japantoday.com/category/sports/england-pacers-grab-four-quick-wickets-to-leave-south-africa-still-trailing-by-328-runs
+- news | Japan Today | 2026-12-18 | Japan's biggest postwar military buildup reaches factories and homes | https://japantoday.com/category/politics/japan%27s-biggest-postwar-military-buildup-reaches-factories-and-homes1
+- news | Japan Today | 2026-12-18 | A-bomb survivors demand Japan uphold nonnuclear policy after strategy review | https://japantoday.com/category/politics/a-bomb-survivors-demand-japan-uphold-nonnuclear-policy-after-strategy-review
+- news | Japan Today | 2026-12-18 | North Korea says Japan readying to become 'war state' with nuclear-powered subs | https://japantoday.com/category/politics/north-korea-says-japan-readying-to-become-%27war-state%27-with-nuclear-powered-subs
+- news | Japan Today | 2026-12-18 | Heavy snow forecast in east Japan around Tokyo early next week | https://japantoday.com/category/national/heavy-snow-forecast-in-east-japan-around-tokyo-early-next-week
+- news | Japan Today | 2026-12-18 | Japan warns of possible major earthquake after M7.2 quake off Hokkaido | https://japantoday.com/category/national/a-quake-recording-magnitude-7.2-shakes-eastern-hokkaido-but-there-is-no-danger-of-a-tsunami-japan%E2%80%99s-weather-agency
+- news | Japan Today | 2026-12-18 | 'Naked' man gets 28 years for fatal car ramming | https://japantoday.com/category/crime/man-gets-28-yrs-for-fatal-car-ramming-naked-cram-school-trespass
+- news | Japan Today | 2026-12-18 | Justin Timberlake reveals he was sexually abused at age 3 | https://japantoday.com/category/entertainment/justin-timberlake-reveals-he-was-sexually-abused-at-age-3
+- news | Japan Today | 2026-12-18 | James Bond game '007 First Light' to get sequel | https://japantoday.com/category/entertainment/james-bond-game-%27007-first-light%27-to-get-sequel
+- news | Japan Today | 2026-12-18 | 'your name.' director Makoto Shinkai reveals new anime movie, 'Window Between Us' | https://japantoday.com/category/entertainment/your-name-director-makoto-shinkai-reveals-new-anime-movie-window-between-us
 - news | Nikkei Asia |  | Toyota workers union sets 1st group-wide pay raise target in 7 years | https://asia.nikkei.com/spotlight/work/toyota-workers-union-sets-1st-group-wide-pay-raise-target-in-7-years
 - news | Nikkei Asia |  | Japan developer lures price-shy condo buyers with robot vacuums, smart blinds | https://asia.nikkei.com/business/markets/property/japan-developer-lures-price-shy-condo-buyers-with-robot-vacuums-smart-blinds
 - news | Nikkei Asia |  | Kansai Electric buys Rihga Royal Hotel Osaka from property investor BGO | https://asia.nikkei.com/business/markets/property/kansai-electric-buys-rihga-royal-hotel-osaka-from-property-investor-bgo
@@ -8,3 +30,7 @@
 - news | Nikkei Asia |  | SoftBank, Sony-backed venture develops sovereign physical AI models for Japan | https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan
 - news | Nikkei Asia |  | Japan's Renesas to buy US chip software developer Aras in $2.25bn deal | https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal
 - news | Nikkei Asia |  | Japan cooking oil maker Nisshin Oillio to buy US peer, build Italy factory | https://asia.nikkei.com/business/business-deals/japan-cooking-oil-maker-nisshin-oillio-to-buy-us-peer-build-italy-factory
+- news | Nikkei Asia |  | Honda's young new CEO says bosses own mistakes. Soon, he'll be the boss | https://asia.nikkei.com/business/automobiles/honda-s-young-new-ceo-says-bosses-own-mistakes.-soon-he-ll-be-the-boss
+- news | Nikkei Asia |  | EU at impasse on excluding Japan, South Korea from EV parts incentives | https://asia.nikkei.com/business/automobiles/eu-at-impasse-on-excluding-japan-south-korea-from-ev-parts-incentives
+- news | Nikkei Asia |  | Japan's defense strategy overhaul a 'step in right direction': Pentagon official | https://asia.nikkei.com/politics/international-relations/japan-s-defense-strategy-overhaul-a-step-in-right-direction-pentagon-official
+- news | Nikkei Asia |  | Vietnam's Mekong Delta rice crop threatened by El Nino and energy crisis | https://asia.nikkei.com/spotlight/big-in-asia/vietnam-s-mekong-delta-rice-crop-threatened-by-el-nino-and-energy-crisis

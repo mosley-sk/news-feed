@@ -1,4 +1,4 @@
-# world — 2026-12-19 (Tokyo) — 50 items
+# world — 2026-12-19 (Tokyo) — 79 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-18 | Boat sinks off Italy’s Lampedusa killing at least 15 migrants | https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss
@@ -15,11 +15,30 @@
 - news | Al Jazeera | 2026-12-18 | Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera | https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera?traffic_source=rss
 - news | Al Jazeera | 2026-12-18 | Protesters rally outside Israeli Embassy in Kathmandu | https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss
 - news | Al Jazeera | 2026-12-18 | Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM | https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Serbia raises death toll from arms factory explosions to 16 people | https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal | https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas | https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | How tricky will it be to scrap the House of Lords? | https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN | https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Drones, arms exports: What’s in Japan’s new national security strategy? | https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | US adds 47 entities to trade blacklist, including Megaspeed subsidiary | https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | ‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang | https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | UN approves UNIFIL withdrawal from Lebanon after nearly 50 years | https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Luigi Mangione sentenced to more than 35 years after health exec killing | https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | China launches new remote sensing satellite | https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | US government to extend Trump tariff refunds to small importers | https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | How UNESCO’s intangible heritage list became a political flashpoint | https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss
 - news | BBC World | 2026-12-18 | US man who faced nine execution dates told by judge he can walk free from court | https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-18 | Black man stopped by police nearly a dozen times wins landmark Canada court case | https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-18 | Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial | https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-18 | UN peacekeepers to phase out Lebanon withdrawal over next year | https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-18 | Rihanna says her 'spirit just fell out of my body' during shooting at her house | https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-18 | Chile firefighters and forestry workers get long jail terms for starting deadly blazes | https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-18 | Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO | https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-18 | China warns Japan to 'stop crossing the line' on Taiwan | https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-18 | Germany calls for 'safe sea routes' amid Ukraine, Iran wars | https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-18 | What'll happen with Epstein files after Congress overrides Trump veto? | https://www.dw.com/en/what-ll-happen-with-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-18 | What will happen to Epstein files after Congress overrides Trump veto? | https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-18 | At least 16 women and children drown in migrant shipwreck off Lampedusa | https://www.france24.com/en/italy/20261218-at-least-15-women-and-children-drown-in-migrant-shipwreck-off-lampedusa
 - news | France 24 | 2026-12-18 | Congress overrides Trump's veto of the Epstein bill - what happens now? | https://www.france24.com/en/americas/20261218-congress-overrides-trump-s-veto-of-the-epstein-bill-what-happens-now
 - news | France 24 | 2026-12-18 | The news stories we loved in 2026 | https://www.france24.com/en/tv-shows/scoop/20261218-the-news-stories-we-loved-in-2026
@@ -32,12 +51,17 @@
 - news | France 24 | 2026-12-18 | Haiti: Gangs under pressure, residents still at their mercy | https://www.france24.com/en/tv-shows/the-observers/20261218-haiti-gangs-pressure-residents-mercy
 - news | France 24 | 2026-12-18 | Southeast Asians 'tricked' into fighting for Russia in Ukraine | https://www.france24.com/en/tv-shows/access-asia/20261218-southeast-asians-tricked-into-fighting-for-russia-in-ukraine
 - news | France 24 | 2026-12-18 | The human cost of India’s growing coal industry | https://www.france24.com/en/asia-pacific/20261218-the-human-cost-of-india-s-growing-coal-industry
+- news | France 24 | 2026-12-18 | Historic Paris department store BHV Marais enters liquidation process after failed talks | https://www.france24.com/en/france/20261218-historic-paris-department-store-bhv-marais-enters-liquidation-process-after-failed-talks
+- news | France 24 | 2026-12-18 | French government passes 2027 budget after surviving all no-confidence votes | https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes
+- news | France 24 | 2026-12-18 | The World This Year. 2026 Wrapped. 2027 Foretold. | https://www.france24.com/en/tv-shows/the-world-this-week/20261218-the-world-this-year-2026-wrapped-2027-foretold
+- news | France 24 | 2026-12-18 | Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing | https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing
 - news | NPR World | 2026-12-18 | After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait' | https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account
 - news | New York Times World | 2026-12-18 | Sex Is Not a ‘Marital Duty,’ New French Law Makes Clear | https://www.nytimes.com/2026/12/18/world/europe/france-sex-marital-duty-law.html
 - news | New York Times World | 2026-12-18 | The UK’s House of Lords Survived Centuries. Is This How It Ends? | https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html
 - news | New York Times World | 2026-12-18 | 2026 in Pictures | https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html
 - news | New York Times World | 2026-12-18 | German States Vote to Explore a Ban on the Far-Right AfD Party | https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html
 - news | New York Times World | 2026-12-18 | Mexican Journalist Gets Justice Against the Man Convicted of Ordering Her Torture | https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html
+- news | New York Times World | 2026-12-18 | 3 Are Injured on a Ride at Irn-Bru Carnival in Scotland | https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html
 - news | The Guardian World | 2026-12-18 | Ranulph Fiennes’s wife has lasting power of attorney suspended | https://www.theguardian.com/uk-news/2026/dec/18/ranulph-fiennes-wife-power-of-attorney-suspended
 - news | The Guardian World | 2026-12-18 | Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians | https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians
 - news | The Guardian World | 2026-12-18 | ‘Get on with’ delivering £5bn Leeds tram, Rachel Reeves tells ministers | https://www.theguardian.com/uk-news/2026/dec/18/leeds-tram-delivery-rachel-reeves
@@ -49,5 +73,10 @@
 - news | The Guardian World | 2026-12-18 | First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment | https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment
 - news | The Guardian World | 2026-12-18 | First-edition copy of Copernicus’s landmark 1543 book found 30 years after being stolen | https://www.theguardian.com/books/2026/dec/18/copernicus-first-edition-book-found
 - news | The Guardian World | 2026-12-18 | Landslide kills 20 in Peru as El Niño continues to devastate Latin America | https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america
+- news | The Guardian World | 2026-12-18 | Equatorial Guinea could send man deported by US back to Eritrea, UN warns | https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation
+- news | The Guardian World | 2026-12-18 | Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84 | https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead
+- news | The Guardian World | 2026-12-18 | Australian of the Year Katherine Bennell-Pegg knocked back for mission to International Space Station | https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station
 - official | UN News | 2026-12-18 | Afghanistan: ‘More and more children are going to die’ as clinics close | https://news.un.org/feed/view/en/story/2026/12/1169027
 - official | UN News | 2026-12-18 | Anti-migrant sentiment growing worldwide: IOM chief | https://news.un.org/feed/view/en/story/2026/12/1169025
+- official | UN News | 2026-12-18 | Internet Governance Forum closes with call for inclusive, accountable AI | https://news.un.org/feed/view/en/story/2026/12/1169032
+- official | UN News | 2026-12-18 | Guterres urges continued UN reform as he presents final UN80 progress report | https://news.un.org/feed/view/en/story/2026/12/1169031

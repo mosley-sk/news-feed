@@ -1,0 +1,81 @@
+# trends — 2026-12-19 (Tokyo) — 78 items
+# kind | source | published | title | link
+
+- news | Boing Boing | 2026-12-18 | Become a polyglot (or just more interesting at parties) for $28 | https://boingboing.net/2026/12/18/become-a-polyglot-or-just-more-interesting-at-parties-for-28.html
+- news | Boing Boing | 2026-12-18 | Rail Hulud: train turned into sandworm to hype Dune Part 3 | https://boingboing.net/2026/12/18/rail-hulud-train-turned-into-sandworm-to-hype-dune-part-3.html
+- news | Boing Boing | 2026-12-18 | Why the written driving test asks questions that have nothing to do with driving | https://boingboing.net/2026/12/18/conscientiousness-test.html
+- news | Boing Boing | 2026-12-18 | Make PDFs less of a pain in the ASCII with this $35 AI-powered editor | https://boingboing.net/2026/12/18/make-pdfs-less-of-a-pain-in-the-ascii-with-this-35-ai-powered-editor.html
+- news | GIGAZINE | 2026-12-18 | 2027年冬開始の新作アニメ一覧 | https://gigazine.net/news/20261219-anime-2027winter/
+- news | Garbage Day | 2026-12-18 | The internet isn't free anymore | https://www.garbageday.email/p/the-internet-isn-t-free-anymore
+- news | Google Trends Japan | 2026-12-18 | ファミリーマート | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%83%BC%E3%83%9E%E3%83%BC%E3%83%88&date=2026-12-19+2026-12-19
+- news | Google Trends Japan | 2026-12-18 | 海上自衛隊 | https://trends.google.com/trends/explore?geo=JP&q=%E6%B5%B7%E4%B8%8A%E8%87%AA%E8%A1%9B%E9%9A%8A&date=2026-12-19+2026-12-19
+- news | Google Trends Japan | 2026-12-18 | 水沢林太郎 | https://trends.google.com/trends/explore?geo=JP&q=%E6%B0%B4%E6%B2%A2%E6%9E%97%E5%A4%AA%E9%83%8E&date=2026-12-19+2026-12-19
+- news | Google Trends Japan | 2026-12-18 | ハイエース | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%8F%E3%82%A4%E3%82%A8%E3%83%BC%E3%82%B9&date=2026-12-19+2026-12-19
+- news | Google Trends Japan | 2026-12-18 | 石丸幹二 | https://trends.google.com/trends/explore?geo=JP&q=%E7%9F%B3%E4%B8%B8%E5%B9%B9%E4%BA%8C&date=2026-12-19+2026-12-19
+- news | Google Trends Japan | 2026-12-18 | 佐野海舟 | https://trends.google.com/trends/explore?geo=JP&q=%E4%BD%90%E9%87%8E%E6%B5%B7%E8%88%9F&date=2026-12-19+2026-12-19
+- news | Google Trends Japan | 2026-12-18 | ジャンニ・インファンティーノ | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%8B%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%95%E3%82%A1%E3%83%B3%E3%83%86%E3%82%A3%E3%83%BC%E3%83%8E&date=2026-12-19+2026-12-19
+- news | Google Trends Japan | 2026-12-18 | 教員 | https://trends.google.com/trends/explore?geo=JP&q=%E6%95%99%E5%93%A1&date=2026-12-19+2026-12-19
+- news | Google Trends Japan | 2026-12-18 | 旭川 天気 | https://trends.google.com/trends/explore?geo=JP&q=%E6%97%AD%E5%B7%9D+%E5%A4%A9%E6%B0%97&date=2026-12-19+2026-12-19
+- news | Google Trends Japan | 2026-12-18 | nintendo direct | https://trends.google.com/trends/explore?geo=JP&q=nintendo+direct&date=2026-12-19+2026-12-19
+- news | Google Trends US | 2026-12-18 | chi mcbride hawaii five-0 actor | https://trends.google.com/trends/explore?geo=US&q=chi+mcbride+hawaii+five-0+actor&date=2026-12-19+2026-12-19
+- news | Google Trends US | 2026-12-18 | derek carr | https://trends.google.com/trends/explore?geo=US&q=derek+carr&date=2026-12-19+2026-12-19
+- news | Google Trends US | 2026-12-18 | natalee holloway | https://trends.google.com/trends/explore?geo=US&q=natalee+holloway&date=2026-12-19+2026-12-19
+- news | Google Trends US | 2026-12-18 | missouri vs indiana | https://trends.google.com/trends/explore?geo=US&q=missouri+vs+indiana&date=2026-12-19+2026-12-19
+- news | Google Trends US | 2026-12-18 | a'ja wilson caitlin clark wnba | https://trends.google.com/trends/explore?geo=US&q=a%27ja+wilson+caitlin+clark+wnba&date=2026-12-19+2026-12-19
+- news | Google Trends US | 2026-12-18 | cboe volatility index | https://trends.google.com/trends/explore?geo=US&q=cboe+volatility+index&date=2026-12-19+2026-12-19
+- news | Google Trends US | 2026-12-18 | lawsuit | https://trends.google.com/trends/explore?geo=US&q=lawsuit&date=2026-12-19+2026-12-19
+- news | Google Trends US | 2026-12-18 | cfp playoff schedule | https://trends.google.com/trends/explore?geo=US&q=cfp+playoff+schedule&date=2026-12-19+2026-12-19
+- news | Google Trends US | 2026-12-18 | maría elvira salazar | https://trends.google.com/trends/explore?geo=US&q=mar%C3%ADa+elvira+salazar&date=2026-12-19+2026-12-19
+- news | Google Trends US | 2026-12-18 | vanderbilt basketball | https://trends.google.com/trends/explore?geo=US&q=vanderbilt+basketball&date=2026-12-19+2026-12-19
+- news | Hypebeast | 2026-12-18 | Nike Gives the Air Max 95 a Heart Transplant | https://hypebeast.com/2026/12/nike-trades-the-air-max-95s-signature-waves-for-rows-of-hearts
+- news | Hypebeast | 2026-12-18 | Pudgy Penguins Take Over the Trading Cards Space with ‘VIBES TCG’ | https://hypebeast.com/2026/12/pudgy-penguins-pax-and-polly-star-in-vibes-tcgs-table-for-two
+- news | Hypebeast | 2026-12-18 | New Arrivals From HBX: Paly | https://hypebeast.com/2026/12/new-arrivals-from-hbx-paly-3
+- news | Know Your Meme — editorials | 2026-12-18 | Meme Of The Year: The Top 20 Memes Of 2026 | https://knowyourmeme.com/editorials/meme-review/meme-of-the-year-the-top-20-memes-of-2026
+- news | Kotaku | 2026-12-18 | 007 First Light Is Officially Getting A Sequel As Amazon And IO Interactive Reveal The James Bond Game Has Sold 5 Million Copies | https://kotaku.com/007-first-light-2-is-officially-in-development-as-amazon-and-io-interactive-reveal-james-bond-sequel-2001010721
+- news | Kotaku | 2026-12-18 | Nintendo’s Holding A Zelda Movie Direct Next Week So There’s A Good Chance We’re Finally Getting A Trailer | https://kotaku.com/theres-a-good-chance-we-get-a-trailer-for-the-legend-of-zelda-movie-next-week-2001010726
+- news | Kotaku | 2026-12-18 | The State Of Steam In 2026 | https://kotaku.com/the-state-of-steam-in-2026-2001010055
+- news | Kotaku | 2026-12-18 | Hitman Studio Says ‘Everything We Do Is With A Soul,’ But Is Exploring Using AI To ‘Boost Some Workflows’ | https://kotaku.com/io-interactive-says-everything-we-do-is-with-a-soul-as-it-explores-using-ai-to-boost-some-workflows-2001010740
+- news | Kotaku | 2026-12-18 | Scrapscrap Is A Gloriously Compelling Incremental Game About Smashing Up Trash | https://kotaku.com/scrapscrap-pc-game-steam-co-op-incremental-maison-bap-indie-2001010307
+- news | Kotaku | 2026-12-18 | The Best RPGs Of 2026 | https://kotaku.com/the-best-rpgs-of-2026-2001010395
+- news | Kotaku | 2026-12-18 | Pokémon Is Selling $100 Blobs Of Glass And I Want One | https://kotaku.com/pokemon-evolution-stones-replica-center-thunder-stone-raichu-2001010768
+- news | Kotaku | 2026-12-18 | Avengers: Doomsday Is The MCU’s Rise Of Skywalker | https://kotaku.com/avengers-doomsday-post-credits-tony-stark-iron-man-variant-reaction-2001010795
+- news | Kotaku | 2026-12-18 | A PS1 RPG Classic Has Mysteriously Appeared On Steam And Everyone’s Worried It’s A Rogue AI Port | https://kotaku.com/a-ps1-rpg-classic-has-mysteriously-appeared-on-steam-and-everyones-worried-its-a-rogue-ai-port-2001010807
+- news | Kotaku | 2026-12-18 | GTA 6′s Unofficial PC Ports Already Have Mods Adding Home Ownership, Star Wars Vehicles, And More | https://kotaku.com/gta-6s-unofficial-pc-ports-already-have-mods-adding-home-ownership-star-wars-vehicles-and-more-2001010775
+- news | Kotaku | 2026-12-18 | Despite Bad Reviews, Avengers: Doomsday Has Already Broken A Massive Box Office Record | https://kotaku.com/despite-bad-reviews-avengers-doomsday-has-already-broken-a-massive-box-office-record-2001010816
+- news | Kotaku | 2026-12-18 | Valve Won’t Approve Third-Party Steam Events Trying To Fill The Gap Left By The Cancellation Of Next Fest | https://kotaku.com/valve-says-demo-focused-steam-events-trying-to-fill-the-gap-left-by-the-next-fest-cancellation-wont-be-approved-2001010833
+- news | Kotaku | 2026-12-18 | Avengers: Doomsday Is Fantastic For The First 15 Minutes | https://kotaku.com/avengers-doomsday-is-fantastic-for-the-first-15-minutes-2001010817
+- news | Kotaku | 2026-12-18 | Sony Tests Very Dirty PS5 Consoles Because It Knows You Never Dust Back There | https://kotaku.com/sony-tests-very-dirty-ps5-consoles-because-it-knows-you-never-dust-back-there-2001010822
+- news | Kotaku | 2026-12-18 | Avengers: Doomsday: The Kotaku Review | https://kotaku.com/avengers-doomsday-review-robert-downey-jr-doctor-doom-steve-rogers-chris-evans-2001010859
+- news | Kotaku | 2026-12-18 | Warhammer 40,000: Dawn of War 4 Is The Best At Forcing You Out Of Your Strategy Comfort Zone | https://kotaku.com/warhammer-40000-dawn-of-war-4-is-the-best-at-forcing-you-out-of-your-strategy-comfort-zone-2001010829
+- news | Memebase | 2026-12-18 | 23 Christmas Shopping Memes for Last-Minute Shoppers Trusting Express Shipping to Save Christmas | https://cheezburger.com/47701765/23-christmas-shopping-memes-for-last-minute-shoppers-trusting-express-shipping-to-save-christmas
+- news | Memebase | 2026-12-18 | 'Okay': A Level Head of Memes to Laugh at Instead of Arguing with Your Family This Christmas | https://cheezburger.com/47703045/okay-a-level-head-of-memes-to-laugh-at-instead-of-arguing-with-your-family-this-christmas
+- news | Memebase | 2026-12-18 | 20+ Teacher Memes for Educators That Are Thrilled The Fall Semester is Finally Over (December 18, 2026) | https://cheezburger.com/47705093/20-teacher-memes-for-educators-that-are-thrilled-the-fall-semester-is-finally-over-december-18-2026
+- news | Memebase | 2026-12-18 | Arkansas dad demands $70,000 from son for legal fees, care, and renovations before he can move into or sell the house left to them | https://cheezburger.com/47711493/arkansas-dad-demands-70000-from-son-for-legal-fees-care-and-renovations-before-he-can-move-into-or
+- news | Memebase | 2026-12-18 | The Best Relationship Memes of the Week (December 18, 2026) | https://cheezburger.com/47705861/the-best-relationship-memes-of-the-week-december-18-2026
+- news | Memebase | 2026-12-18 | Online Shopping Fails Reminding You to Read The Fine Print Before Buying Your Christmas Presents | https://cheezburger.com/47687941/online-shopping-fails-reminding-you-to-read-the-fine-print-before-buying-your-christmas-presents
+- news | Memebase | 2026-12-18 | 'Laughter is the best medicine': 33 Laughs That Will Guide You On Your Inner Journey to a Happy Brain (December 18, 2026) | https://cheezburger.com/47715845/laughter-is-the-best-medicine-33-laughs-that-will-guide-you-on-your-inner-journey-to-a-happy-brain
+- news | Memebase | 2026-12-18 | A Mouthful of Hilarious Cooking Memes for Amateur Chefs (December 18, 2026) | https://cheezburger.com/47715077/a-mouthful-of-hilarious-cooking-memes-for-amateur-chefs-december-18-2026
+- news | Memebase | 2026-12-18 | 25 Baffling Design Choices Found in the Wild (December 18, 2026) | https://cheezburger.com/47716101/25-baffling-design-choices-found-in-the-wild-december-18-2026
+- news | Memebase | 2026-12-18 | 22 Breathtaking Pictures of Abandoned Places Reclaimed by Nature (December 18, 2026) | https://cheezburger.com/47712517/22-breathtaking-pictures-of-abandoned-places-reclaimed-by-nature-december-18-2026
+- news | SoraNews24 | 2026-12-18 | Starbucks Japan unveils new extra-rich matcha and hojicha Frappuccinos for winter | https://soranews24.com/2026/12/19/starbucks-japan-unveils-new-extra-rich-matcha-and-hojicha-frappuccinos-for-winter/
+- news | SoraNews24 | 2026-12-18 | After the death of Punch, dueling petitions each condemn and defend Ichikawa zoo | https://soranews24.com/2026/12/19/after-the-death-of-punch-dueling-petitions-each-condemn-and-defend-ichikawa-zoo/
+- news | The Daily Dot | 2026-12-18 | Woman’s Decision to Skip Her Family’s Christmas Tradition Sparks Agreement From Reddit: ‘You Can’t Wrap Up an IOU’ | https://dailydot.com/redditor-says-shes-opting-out-of-her-familys-xmas-tradition-because-her-sister-never-follows-through-on-her-gift-exchange/
+- news | The Daily Dot | 2026-12-18 | Woman Says Her Mother-in-Law Banned Her Kids From Christmas for Not Being ‘Real’ Grandchildren, and Now Plans to Crash Theirs | https://dailydot.com/woman-says-her-mother-in-law-banned-her-kids-from-christmas-for-not-being-real-grandchildren-and-now-plans-to-crash-theirs/
+- news | The Daily Dot | 2026-12-18 | Sisters Argue Over Pink And Purple Christmas Gifts. Then One Makes A Hilarious Confession | https://dailydot.com/sisters-argue-over-pink-and-purple-christmas-gifts-then-one-makes-a-hilarious-confession/
+- news | The Daily Dot | 2026-12-18 | Woman Says She Became Increasingly Worried About a Man at Walmart While Shopping With Her Kids, So She Tried an Unexpected Way to Get Away | https://dailydot.com/woman-says-she-became-increasingly-worried-about-a-man-at-walmart-while-shopping-with-her-kids-so-she-tried-an-unexpected-way-to-get-away/
+- news | The Daily Dot | 2026-12-18 | Man Lists Everything He Took From His Parents’ House After ‘Coming Over to Say Hi,’ Including All Their Frozen Pizzas | https://dailydot.com/tiktoker-says-he-took-candy-jar-all-of-his-parents-frozen-pizzas-and-hand-soap-from-their-house/
+- news | The Daily Dot | 2026-12-18 | Mom Shares an Unsettling Experience at a Grocery Store That Made Her Question a Stranger’s Intentions: ‘Maybe She Thought She Knew Me’ | https://dailydot.com/mom-shares-an-unsettling-experience-at-a-grocery-store-that-made-her-question-a-strangers-intentions-maybe-she-thought-she-knew-me/
+- news | The Daily Dot | 2026-12-18 | School Worker Says a Coworker Reported Her for Grocery Shopping on Her Lunch Break, Then Got Written Up Herself | https://dailydot.com/school-worker-says-a-coworker-reported-her-for-grocery-shopping-on-her-lunch-break-then-got-written-up-herself/
+- news | The Daily Dot | 2026-12-18 | Mom Asks If It’s Wrong to Take a Ski Trip With Just Her Son While Her Stepdaughter Is in School | https://dailydot.com/mom-asks-if-its-wrong-to-take-a-ski-trip-with-just-her-son-while-her-stepdaughter-is-in-school/
+- news | The Daily Dot | 2026-12-18 | Woman Refuses to Change Her Christmas Party Outfit After Her New Boyfriend Questions Her Look: ‘If You Don’t Wanna Stand Out Then You Shouldn’t Date Me’ | https://dailydot.com/woman-refuses-to-change-her-christmas-party-outfit-after-her-new-boyfriend-questions-her-look-if-you-dont-wanna-stand-out-then-you-shouldnt-date-me/
+- news | The Daily Dot | 2026-12-18 | Woman Says Stepmom Donated Her Childhood Belongings Without Permission: ‘These Things Were So Important to Me and Irreplaceable’ | https://dailydot.com/woman-says-stepmom-donated-her-childhood-belongings-without-permission-these-things-were-so-important-to-me-and-irreplaceable/
+- news | Togetter | 2026-12-18 | 「動かないAさんに向かって"中指立て”」全裸で頭に布を被せ、体中にロープ……陸自「私的訓練」事件、犯人のスマホには「拷問」の様子がバッチリ残されていた | https://togetter.com/li/2785785
+- news | Togetter | 2026-12-18 | 緒方恵美が台湾関連の政治発言で炎上した結果、アカウント管理がスタッフによるものに…「これは言論統制」「当然のリスク管理」と賛否 | https://togetter.com/li/2785788
+- news | Togetter | 2026-12-18 | 学童に行かず帰宅した娘に理由を聞いたら「用もないのに絡んでくる男の先生」が原因だった「これはあかんやつだ」 | https://togetter.com/li/2785793
+- news | Togetter | 2026-12-18 | 「言わせたくなかった」お笑いトリオ・我が家の杉山さんが不起訴、さらに契約解除も所属事務所から発表され、坪倉さんが声明を出す | https://togetter.com/li/2785798
+- news | Togetter | 2026-12-18 | 深夜2時に福井の闇の中で娘とポケモンGOの「ジム落とし」のため停車していたら、バラバラと硬い何かが車の天井を叩く音→娘「ジムが即奪還された。車に鍵して逃げて」 | https://togetter.com/li/2785812
+- news | Togetter | 2026-12-18 | 賃貸で「排水管の掃除来ましたー、台所と浴室掃除しますので、今いいですか？」と言われたのだが、これって家入れていいの？→判断の基準は | https://togetter.com/li/2785825
+- news | Togetter | 2026-12-18 | 勤務先のスナックでお客に「春から大学院行くんです」と話したら「来年30やろ？いつまで夢追い人やねん」と説教をくらいムカついているが…→揺れる心に反応さまざま | https://togetter.com/li/2785862
+- news | Togetter | 2026-12-18 | 妻から懇談会で娘の30代男性の担任に「娘さん本当に可愛くて毎日癒されています」と言っていた同業者として違和感があった話…不安に共感する人や「考えすぎ」と感じる人も | https://togetter.com/li/2785891
+- news | Togetter | 2026-12-18 | 街録chで空き巣、金庫破り、ひったくりなどの指示役をしていたとかつて語った件に関して井原良太郎さんが謝罪…その謝罪文があまりにも過ぎてドン引きする人々 | https://togetter.com/li/2785897
+- news | オモコロ | 2026-12-18 | 【343】ラジオ・モンゴルナイトフィーバー 「今年の森羅万象ベストを話そうや」 | https://omocoro.jp/radio/602473/

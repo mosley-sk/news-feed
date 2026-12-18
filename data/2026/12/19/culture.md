@@ -1,0 +1,39 @@
+# culture — 2026-12-19 (Tokyo) — 36 items
+# kind | source | published | title | link
+
+- news | Mashable | 2026-12-18 | Samsungs ViewFinity S5 gaming monitor is down to record-low price — save $140 at Amazon | https://mashable.com/tech/dec-18-samsung-34-inch-viewfinity-s5-monitor-deal
+- news | Mashable | 2026-12-18 | The Pokémon TCG Destined Rivals Elite Trainer Box is significantly under market price at Walmart — save almost $15 | https://mashable.com/life/dec-18-pokemon-tcg-destined-rivals-booster-bundle-deal
+- news | Mashable | 2026-12-18 | The best last-minute deals on digital subscriptions, streaming, and gift cards | https://mashable.com/tech/best-last-minute-christmas-digital-gifts-streaming-subscriptions-deals
+- news | Mashable | 2026-12-18 | 24 of the best collectible gifts at Amazon: Last-minute deals on Pokémon, Magic: The Gathering, Lego, and more | https://mashable.com/life/best-last-minute-christmas-collectible-deals-2026
+- news | Mashable | 2026-12-18 | The Pokémon TCG Pitch Black Display Box gets a surprise holiday discount at Amazon — save almost $15 | https://mashable.com/life/dec-18-pokemon-tcg-pitch-black-display-box-deal
+- news | Mashable | 2026-12-18 | Nintendo has finally announced when it will show off the Legend of Zelda movie | https://mashable.com/entertainment/nintendo-direct-legend-of-zelda-movie-december-22
+- news | Mashable | 2026-12-18 | How to cope with heartbreak during the holidays | https://mashable.com/article/heartbreak-holidays-christmas
+- news | Mashable | 2026-12-18 | When will Avengers: Doomsday come to streaming? | https://mashable.com/entertainment/avengers-doomsday-streaming-digital-marvel-disney-home-release
+- news | Mashable | 2026-12-18 | The Legend of Zelda: Ocarina of Time remake on Switch 2 is $5 off on Amazon this weekend | https://mashable.com/tech/dec-19-the-legend-of-zelda-ocarina-of-time-deal
+- news | Mashable | 2026-12-18 | Dont panic looking for a last-minute gift with these gift card deals at Amazon | https://mashable.com/life/best-last-minute-christmas-gift-card-deals-2026
+- news | Mashable | 2026-12-18 | Woman accused of shooting at Rihannas home consulted ChatGPT for tips | https://mashable.com/life/rihanna-shooter-consulted-chatgpt-to-plan-attack
+- news | Mashable | 2026-12-18 | What is Amazons new return policy? How it works and holiday deadlines | https://mashable.com/life/amazon-2026-2027-return-policy-explained
+- news | Mashable | 2026-12-18 | Nvidias quarterly report arrived late, and it came with big warnings for investors | https://mashable.com/tech/nvidia-q3-2026-quaterly-report-warnings-for-investors
+- news | Mashable | 2026-12-18 | Bad news for Android users: Snapdragon mobile chips could get even more expensive in 2027 | https://mashable.com/tech/android-qualcomm-snapdragon-chips-more-expensive-2027
+- news | Mashable | 2026-12-18 | AI companion company to host event to lose your virginity to AI | https://mashable.com/life/joi-ai-event-to-lose-virginity-to-ai
+- news | Mashable | 2026-12-18 | Is Grok down? Users report outage with X AI bot | https://mashable.com/tech/is-grok-down-december-2026
+- news | Polygon | 2026-12-18 | Sonic the Hedgehog was the secret ingredient behind 2026’s wildest arcade game | https://www.polygon.com/denshattack-concept-art/
+- news | Polygon | 2026-12-18 | Avengers: Doomsday Officially Breaks an All-Time Box Office Record | https://www.polygon.com/avengers-doomsday-all-time-box-office-preview-record-marvel/
+- news | Polygon | 2026-12-18 | Everything We Know About the PS6, Sony’s Next-Gen Console | https://www.polygon.com/ps6-playstation-6-release-date-price/
+- news | Polygon | 2026-12-18 | Lord of the Rings Officially Gets New Collection for 25th Anniversary | https://www.polygon.com/lord-of-the-rings-clothing-collection-25th-anniversary-kith/
+- news | Polygon | 2026-12-18 | The 3DS helped Amber Glenn chase her dreams | https://www.polygon.com/video/the-3ds-helped-amber-glenn-chase-her-dreams/
+- news | Polygon | 2026-12-18 | Mario Party Meets Vampire Survivors in a Surprise Free Party Game | https://www.polygon.com/vampire-party-survivors-dev-poncle-free-game-steam/
+- news | Polygon | 2026-12-18 | Dune 3’s Guild Navigator Explained: How Prescience Works and Why It Looks So Weird | https://www.polygon.com/dune-3-prescience-guild-navigator-explainer/
+- news | Polygon | 2026-12-18 | Anya Taylor-Joy’s Bizarre 'Dune 3' Performance Makes More Sense in the Sci-Fi Book | https://www.polygon.com/dune-3-alia-anya-taylor-joy-explainer/
+- news | Polygon | 2026-12-18 | 8 New TV Shows to Watch this Weekend on Netflix, Prime Video, and Paramount Plus (December 18 – 20) | https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-december-18-20/
+- news | Polygon | 2026-12-18 | Every Free Game on Steam, Epic, and Xbox Right Now (Dec. 18-24) | https://www.polygon.com/free-games-right-now-steam-epic-xbox-dec-18-24/
+- news | Rolling Stone | 2026-12-18 | Lou Reed Posthumously Named Songwriters Hall of Fame Inductee | https://www.rollingstone.com/music/music-news/lou-reed-songwriters-hall-of-fame-posthumous-inductee-1235679322/
+- news | Rolling Stone | 2026-12-18 | How Gary Gulman Turned a Childhood Trauma Into a Comic Masterpiece | https://www.rollingstone.com/tv-movies/tv-movie-features/gary-gulman-comedian-hbo-special-grandiloquent-1235675941/
+- news | Rolling Stone | 2026-12-18 | Elizabeth Holmes Files Motion Seeking Release From Prison, Claims ‘Critical Data’ Withheld From Trial | https://www.rollingstone.com/culture/culture-news/elizabeth-holmes-motion-prison-release-critical-data-1235679495/
+- news | Rolling Stone | 2026-12-18 | Where to Stream the MLS Cup Final: Vancouver Whitecaps vs. New England Revolution | https://www.rollingstone.com/tv-movies/tv-movie-news/where-to-watch-mls-final-whitecaps-vs-revolution-1235678600/
+- news | Rolling Stone | 2026-12-18 | Remember Those Empty Boxes Beyoncé Sold for $948? They’re Full of Exclusive Vinyl Records | https://www.rollingstone.com/music/music-news/beyonce-empty-wood-boxes-contain-exclusive-vinyl-1235679475/
+- news | Rolling Stone | 2026-12-18 | Here’s When and Where You Can Stream ‘Frisco King’ | https://www.rollingstone.com/product-recommendations/lifestyle/where-to-watch-frisco-king-paramount-plus-1235679429/
+- news | Rolling Stone | 2026-12-18 | Geneviève Bujold, Oscar-Nominated ‘Dead Ringers’ Actress, Dead at 84 | https://www.rollingstone.com/tv-movies/tv-movie-news/genevieve-bujold-dead-ringers-actress-dead-obituary-1235679715/
+- news | Rolling Stone | 2026-12-18 | Nancy Mace Is Burning It Down On Her Way Out: ‘F–k You, People Need to Go to Jail’ | https://www.rollingstone.com/politics/politics-features/nancy-mace-livid-trump-epstein-files-veto-1235678639/
+- news | Rolling Stone | 2026-12-18 | This BeyHive Devotee Bought an Empty Wooden Box From Beyoncé and Got a Vinyl Gold Mine Instead | https://www.rollingstone.com/music/music-features/beyonce-fan-reacts-948-collectors-box-vinyl-interview-1235679645/
+- news | Rolling Stone | 2026-12-18 | The 35+ Best Gifts for Dads, According to My Father’s Favorite (and Only) Daughter | https://www.rollingstone.com/product-recommendations/gift-guide/best-christmas-gifts-for-dads-2026-1235659378/

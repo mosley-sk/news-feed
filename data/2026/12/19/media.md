@@ -1,0 +1,71 @@
+# media — 2026-12-19 (Tokyo) — 68 items
+# kind | source | published | title | link
+
+- news | Adweek | 2026-12-18 | AI Is the New Holiday Tastemaker | https://www.adweek.com/brand-marketing/ai-is-the-new-holiday-tastemaker/
+- news | Adweek | 2026-12-18 | With ChatGPT for Marketing, OpenAI Makes a Direct Play for the Marketing Department | https://www.adweek.com/media/with-chatgpt-for-marketing-openai-makes-a-direct-play-for-the-marketing-department/
+- news | Adweek | 2026-12-18 | This 72andSunny Offshoot Quietly Launched This Year. Now It’s Shooting for the Moon. | https://www.adweek.com/agencies/this-72andsunny-offshoot-quietly-launched-this-year-now-its-shooting-for-the-moon/
+- news | Adweek | 2026-12-18 | 30,000 Papa John’s Customers Sent In Pizza Pics. Here’s What the Brand Learned. | https://www.adweek.com/brand-marketing/30000-papa-johns-customers-sent-in-pizza-pics-heres-what-the-brand-learned/
+- news | Adweek | 2026-12-18 | Tuesday, Dec. 15 Daily Cable News Ratings: Jesse Watters Primetime is Most-Watched | https://www.adweek.com/tvnewser/tuesday-dec-15-2026-daily-cable-news-ratings/
+- news | Adweek | 2026-12-18 | Harry Potter’s Hedwig Flies Across Uber’s Map in a New Ad Feature | https://www.adweek.com/commerce/harry-potters-hedwig-flies-across-ubers-map-in-a-new-ad-feature/
+- news | Adweek | 2026-12-18 | Ticker: Chris Jansing Signs Off From MS NOW, Skydance 60 Minutes Report Leaked | https://www.adweek.com/tvnewser/ticker-chris-jansing-signs-off-from-ms-now-skydance-60-minutes-report-leaked/
+- news | Billboard | 2026-12-18 | ‘Shoot Your Shot’: Lizzo Seemingly Reveals She’s Single After 5-Year Relationship | https://www.billboard.com/music/music-news/lizzo-reveals-single-after-myke-wright-1236410110/
+- news | Billboard | 2026-12-18 | Here’s Where to Watch ‘Frisco King’ Online | https://www.billboard.com/culture/product-recommendations/frisco-king-samuel-l-jackson-watch-stream-online-free-1236410020/
+- news | Billboard | 2026-12-18 | SZA Teases Joint Album With Don Toliver in the Works Following ‘NITROUS’ Collab | https://www.billboard.com/music/rb-hip-hop/sza-don-toliver-album-tease-1236410346/
+- news | Billboard | 2026-12-18 | Christmas Returns to Top Gabb Music Songs Chart While Malcolm Todd Remains No. 1 | https://www.billboard.com/music/chart-beat/christmas-top-gabb-music-songs-chart-malcolm-todd-number-1-1236410480/
+- news | Billboard | 2026-12-18 | EMPIRE Sues Create Music Group Over Streaming Distribution Rights to Lucki’s Catalog | https://www.billboard.com/pro/empire-lawsuit-create-music-group-lucki-catalog/
+- news | Billboard | 2026-12-18 | Eiichiro Oda’s ‘ONE PIECE’ Vol. 116 Holds at No. 1, ‘The Apothecary Diaries’ Titles Follow on Billboard Japan Book Hot 100 | https://www.billboard.com/music/chart-beat/eiichiro-oda-one-piece-116-billboard-japan-book-hot-100-1236410548/
+- news | Billboard | 2026-12-18 | NEK! × SAIKI & KANAMI (BAND-MAID) Talk Creative Process and Mentorship of Collaborative Single ‘GOLD’ | https://www.billboard.com/music/music-news/nek-saiki-kanami-band-maid-interview-gold-1236410557/
+- news | Billboard | 2026-12-18 | Kendrick Lamar & Dave Free Exit as Producers of Movie With ‘South Park’ Creators After Years of Delays | https://www.billboard.com/culture/tv-film/kendrick-lamar-dave-free-exit-movie-south-park-creators-1236410533/
+- news | Billboard | 2026-12-18 | Mexico’s President Announces Tribute to Los Tigres del Norte: ‘We Haven’t Recognized Them as They Deserve’ | https://www.billboard.com/music/latin/mexicos-president-announces-tribute-to-los-tigres-del-norte-1236410503/
+- news | Billboard | 2026-12-18 | Criterion Collection Picks: Here’s How to Shop the Best December 2026 Titles Online | https://www.billboard.com/culture/product-recommendations/criterion-collection-picks-december-2026-buy-shop-online-1236409222/
+- news | Deadline | 2026-12-18 | Kendrick Lamar & Dave Free’s pgLang, Park County Part Ways On Matt Stone And Trey Parker Film As Project Continues To Move Forward At Paramount | https://deadline.com/2026/12/pglang-park-county-untitled-matt-stone-and-trey-parker-film-1237254368/
+- news | Deadline | 2026-12-18 | Guilty!: ‘Scrubs’ Producer Eric Weinberg Faces Life Behind Bars After Jury Returns With Verdict | https://deadline.com/2026/12/scrubs-producer-rape-trial-verdict-1237248641/
+- news | Deadline | 2026-12-18 | ‘Matlock’ Trailer Reveals New Beginnings For Matty & Olympia In Season 3 | https://deadline.com/2026/12/matlock-trailer-season-3-1237254542/
+- news | Deadline | 2026-12-18 | Gossip Goblin AI Film ‘Gods Don’t Give Gifts’ Preps For Historic Theatrical Bow With Fan Site, Foreign Pre-Sales, Early Screenings | https://deadline.com/2026/12/gossip-goblin-ai-film-gods-dont-give-gifts-screenings-1237254240/
+- news | Deadline | 2026-12-18 | Patti LuPone, Brad Garrett & Jo Koy Join The Network’s ‘The Resurrection Club’ | https://deadline.com/2026/12/patti-lupone-brad-garrett-jo-koy-the-resurrection-club-1237254583/
+- news | Deadline | 2026-12-18 | ‘Emily In Paris’ Star Lily Collins Dropped Out Of Event Over JD Vance Attendance, Report | https://deadline.com/2026/12/emily-in-paris-lily-collins-dropped-out-jd-vance-1237254628/
+- news | Deadline | 2026-12-18 | College Football Playoff Kicks Off After A 10% Regular-Season TV Ratings Slide | https://deadline.com/2026/12/college-football-tv-ratings-cfp-schedule-1237254272/
+- news | Deadline | 2026-12-18 | ‘The Debut’: Read The Screenplay By Jesse Eisenberg That Takes Method Acting To Comical Extremes | https://deadline.com/2026/12/the-debut-script-read-the-screenplay-jesse-eisenberg-1237253862/
+- news | Deadline | 2026-12-18 | ‘Buddy’ Gets Exclusive Shudder Release On New Year’s Day | https://deadline.com/2026/12/buddy-exclusive-shudder-release-new-years-day-1237254723/
+- news | Deadline | 2026-12-18 | Samuel L. Jackson Questions Nick Fury’s Absence From ‘Avengers’: “How The F*** Did I Miss That?” | https://deadline.com/2026/12/samuel-l-jackson-nick-fury-absence-avengers-1237254739/
+- news | Deadline | 2026-12-18 | ‘Hawaii Five-O’ Star Chi McBride’s Cause Of Death Revealed | https://deadline.com/2026/12/chi-mcbride-cause-of-death-hawaii-five-o-1237254744/
+- news | Nieman Lab | 2026-12-18 | The people everyone already knows will make room for new voices | https://www.niemanlab.org/2026/12/the-people-everyone-already-knows-will-make-room-for-new-voices/
+- news | Nieman Lab | 2026-12-18 | Archives will become a living asset to journalism and the world | https://www.niemanlab.org/2026/12/archives-will-become-a-living-asset-to-journalism-and-the-world/
+- news | Nieman Lab | 2026-12-18 | We can’t automate emotional support | https://www.niemanlab.org/2026/12/we-cant-automate-emotional-support/
+- news | Nieman Lab | 2026-12-18 | The year of using AI to tailor the news | https://www.niemanlab.org/2026/12/the-year-of-using-ai-to-tailor-the-news/
+- news | Nieman Lab | 2026-12-18 | Newsrooms repeat the mistakes of the programmatic advertising era | https://www.niemanlab.org/2026/12/newsrooms-repeat-the-mistakes-of-the-programmatic-advertising-era/
+- news | Nieman Lab | 2026-12-18 | Mainstream antisemitism reporting is changing, but there’s still work to do | https://www.niemanlab.org/2026/12/mainstream-antisemitism-reporting-is-changing-but-theres-still-work-to-do/
+- news | Nieman Lab | 2026-12-18 | Publishers embrace the role of community connector | https://www.niemanlab.org/2026/12/publishers-embrace-the-role-of-community-connector/
+- news | Nieman Lab | 2026-12-18 | Permission is the new bottleneck | https://www.niemanlab.org/2026/12/permission-is-the-new-bottleneck/
+- news | Nieman Lab | 2026-12-18 | Who will pay for the information AI cannot produce? | https://www.niemanlab.org/2026/12/who-will-pay-for-the-information-ai-cannot-produce/
+- news | Nieman Lab | 2026-12-18 | No fate but the one we make | https://www.niemanlab.org/2026/12/no-fate-but-the-one-we-make/
+- news | Nieman Lab | 2026-12-18 | Great newsroom AI leaders zero in on the unsexy stuff | https://www.niemanlab.org/2026/12/great-newsroom-ai-leaders-zero-in-on-the-unsexy-stuff/
+- news | Nieman Lab | 2026-12-18 | Fellowships stop leaving great journalists behind | https://www.niemanlab.org/2026/12/fellowships-stop-leaving-great-journalists-behind/
+- news | Nieman Lab | 2026-12-18 | The mushy middle won’t survive the AI era | https://www.niemanlab.org/2026/12/the-mushy-middle-wont-survive-the-ai-era/
+- news | Nieman Lab | 2026-12-18 | We’ll stop talking about saving journalism and start talking about informing people | https://www.niemanlab.org/2026/12/well-stop-talking-about-saving-journalism-and-start-talking-about-informing-people/
+- news | Nieman Lab | 2026-12-18 | Press freedom groups will have to start writing code | https://www.niemanlab.org/2026/12/press-freedom-groups-will-have-to-start-writing-code/
+- news | Nieman Lab | 2026-12-18 | Immigrant newsrooms become civic infrastructure | https://www.niemanlab.org/2026/12/immigrant-newsrooms-become-civic-infrastructure/
+- news | Nieman Lab | 2026-12-18 | The barbell effect is catching up with your journalism career. Don’t get stuck in the middle. | https://www.niemanlab.org/2026/12/the-barbell-effect-is-catching-up-with-your-journalism-career-dont-get-stuck-in-the-middle/
+- news | Nieman Lab | 2026-12-18 | Journalism will begin to review its ethics | https://www.niemanlab.org/2026/12/journalism-will-begin-to-review-its-ethics/
+- news | Nieman Lab | 2026-12-18 | Media organizations will begin treating everyone as fully deserving of their personhood | https://www.niemanlab.org/2026/12/media-organizations-will-begin-treating-everyone-as-fully-deserving-of-their-personhood/
+- news | Nieman Lab | 2026-12-18 | When fake can be true and real can be false, fact-checkers must evolve | https://www.niemanlab.org/2026/12/when-fake-can-be-true-and-real-can-be-false-fact-checkers-must-evolve/
+- news | Nieman Lab | 2026-12-18 | Exiled media will test whether news can travel home as a remittance | https://www.niemanlab.org/2026/12/exiled-media-will-test-whether-news-can-travel-home-as-a-remittance/
+- news | Nieman Lab | 2026-12-18 | News orgs’ cybersecurity gets tested | https://www.niemanlab.org/2026/12/news-orgs-cybersecurity-gets-tested/
+- news | Nieman Lab | 2026-12-18 | We’ll see if local TV news can work independent and online | https://www.niemanlab.org/2026/12/well-see-if-local-tv-news-can-work-independent-and-online/
+- news | Nieman Lab | 2026-12-18 | 2027 will see a slew of young audience strategies — and many may fail | https://www.niemanlab.org/2026/12/2027-will-see-a-slew-of-young-audience-strategies-and-many-may-fail/
+- news | Nieman Lab | 2026-12-18 | The boss has to use the bot | https://www.niemanlab.org/2026/12/the-boss-has-to-use-the-bot/
+- news | The Ankler | 2026-12-18 | ☀️ NETFLIX, A24, WB Last-Minute Deals Before Break | https://theankler.com/netflix-a24-wb-last-minute-deals/
+- news | The Ankler | 2026-12-18 | TV in 3: Skydance RTO — Unless You’re DC’s Chief; Netflix Xmas vs. Harry Potter | https://theankler.com/dc-jeremy-latcham-assistant-austin-texas/
+- news | TheWrap | 2026-12-18 | The 25 Best Films of 2026 | https://www.thewrap.com/creative-content/movies/best-2026-movies/
+- news | TheWrap | 2026-12-18 | ‘Avengers: Doomsday’: Wait, How Do Gambit’s Powers Work, Exactly? | https://www.thewrap.com/creative-content/movies/gambit-powers-abilities-explained/
+- news | TheWrap | 2026-12-18 | Jack Black Hints at Retirement After ‘Minecraft’ Sequel: ‘Going to Drop the Mic’ | https://www.thewrap.com/culture-lifestyle/culture/jack-black-retirement-hints-minecraft-sequel/
+- news | TheWrap | 2026-12-18 | Anime Is the $5 Billion Netflix Growth Engine More People Should Talk About | https://www.thewrap.com/commentary-analysis/data-analysis/anime-is-the-5-billion-netflix-growth-engine-more-people-should-talk-about/
+- news | TheWrap | 2026-12-18 | We Asked a Stock Broker Their Top Choices for 2027 | https://www.thewrap.com/commentary-analysis/columns/we-asked-a-stock-broker-their-top-choices-for-2027-the-ledger/
+- news | TheWrap | 2026-12-18 | Luigi Mangione Sentenced to More Than 35 Years in Prison | https://www.thewrap.com/industry-news/public-policy-legal/luigi-mangione-sentenced-more-than-35-years-prison/
+- news | TheWrap | 2026-12-18 | New York Times Denounces Fake Article Claiming Christmas Movies Promote White Supremacy | https://www.thewrap.com/media-platforms/journalism/new-york-times-christmas-movie-white-supremacy-fake/
+- news | TheWrap | 2026-12-18 | Megyn Kelly Jokes Meryl Streep ‘Sounds Ill’ Voicing Aslan in ‘Narnia’ Trailer | https://www.thewrap.com/creative-content/movies/megyn-kelly-meryl-streep-aslan-voice-narnia/
+- news | TheWrap | 2026-12-18 | Samuel L. Jackson Doesn’t Understand Why Nick Fury Keeps Getting Left Out of ‘Avengers’ Movies | https://www.thewrap.com/creative-content/movies/samuel-l-jackson-nick-fury-missing-from-avengers-doomsday/
+- news | TheWrap | 2026-12-18 | Anya Taylor-Joy Pitched a Famous ‘Dune’ Scene to Denis Villeneuve — and He Kept It | https://www.thewrap.com/creative-content/movies/anya-taylor-joy-pitched-dune-scene-denis-villeneuve/
+- news | Tubefilter | 2026-12-18 | Nathan for burritos: ‘You Can See Everything’ star is helping Chipotle make it in this competitive world | https://www.tubefilter.com/2026/12/18/nathan-fielder-chipotle-you-can-see-everything-gift-card/
+- news | Tubefilter | 2026-12-18 | TikTok wants you to spend the holidays in its DMs | https://www.tubefilter.com/2026/12/18/tiktok-holiday-guide-dms-autocut/
+- news | Tubefilter | 2026-12-18 | The “Creator Universe” shows the biggest YouTube channels of 2026 in every country | https://www.tubefilter.com/2026/12/18/air-media-tech-creator-universe-2026-recap/

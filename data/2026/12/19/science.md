@@ -1,0 +1,71 @@
+# science — 2026-12-19 (Tokyo) — 68 items
+# kind | source | published | title | link
+
+- institute | MIT News (research) | 2026-12-18 | Quantum magnetic sensor enables navigation in GPS-denied environments | https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigation-in-gps-denied-environments-1218
+- institute | NIST news | 2026-12-18 | NIST Report Assesses Wind Damage From Hurricane Ian’s Landfall in Florida | https://www.nist.gov/news-events/news/2026/12/nist-report-assesses-wind-damage-hurricane-ians-landfall-florida
+- journal | Nature | 2026-12-18 | Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria | https://www.nature.com/articles/s41586-026-11216-w
+- journal | Nature | 2026-12-18 | Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene | https://www.nature.com/articles/s41586-026-11410-w
+- journal | Nature | 2026-12-18 | Briefing Chat: What's in store for AI in 2027? | https://www.nature.com/articles/d41586-026-04172-y
+- journal | Nature | 2026-12-18 | A mystery people lived in Arabia 100,000 years ago — new clues hint at an African origin | https://www.nature.com/articles/d41586-026-04162-0
+- journal | Nature | 2026-12-18 | The setbacks that catapulted these 14 scientists to career success | https://www.nature.com/articles/d41586-026-04073-0
+- journal | Nature | 2026-12-18 | European research funding under threat as ‘runner up’ schemes face budget cuts | https://www.nature.com/articles/d41586-026-03912-4
+- journal | Nature | 2026-12-18 | The super El Niño is spurring an ‘unprecedented’ surge of CO 2 in Earth’s atmosphere | https://www.nature.com/articles/d41586-026-04094-9
+- journal | Nature Communications | 2026-12-18 | Photocatalyzed tail-to-tail olefin cross-coupling | https://www.nature.com/articles/s41467-026-80605-6
+- news | New Scientist | 2026-12-18 | Fungus-infused wood glows in the dark | https://www.newscientist.com/article/2605303-fungus-infused-wood-glows-in-the-dark/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-18 | Claude conjectures have nothing to do with the big problems in biology | https://www.newscientist.com/article/2605591-claude-conjectures-have-nothing-to-do-with-the-big-problems-in-biology/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | Phys.org | 2026-12-18 | Move over, 'Dune 3': Space worms splash down to support future moon missions | https://phys.org/news/2026-12-dune-space-worms-splash-future.html
+- news | Phys.org | 2026-12-18 | Bunny-shaped water droplets: 3D frameworks open up new insights into gas-liquid interfaces | https://phys.org/news/2026-12-bunny-droplets-3d-frameworks-insights.html
+- news | Phys.org | 2026-12-18 | Rocks found by Japan's lunar lander help to reveal the moon's mantle-crust evolution | https://phys.org/news/2026-12-japan-lunar-lander-reveal-moon.html
+- news | Phys.org | 2026-12-18 | When a loved one has misophonia, holiday gatherings around the table can leave the whole family feeling on edge | https://phys.org/news/2026-12-misophonia-holiday-table-family-edge.html
+- news | Phys.org | 2026-12-18 | Ancient charcoal offers clues to how Bronze Age villagers adapted to a drier climate | https://phys.org/news/2026-12-ancient-charcoal-clues-bronze-age.html
+- news | Phys.org | 2026-12-18 | Tree rings suggest forests respond more strongly to rising CO₂ than models predict | https://phys.org/news/2026-12-tree-forests-strongly.html
+- news | Phys.org | 2026-12-18 | Beyond the prefrontal cortex: A wake-up call for working memory research | https://phys.org/news/2026-12-prefrontal-cortex-memory.html
+- news | Phys.org | 2026-12-18 | How wildland managers in US and Europe are adapting to a changing climate | https://phys.org/news/2026-12-wildland-europe-climate.html
+- news | Phys.org | 2026-12-18 | Report assesses wind damage from Hurricane Ian's landfall in Florida | https://phys.org/news/2026-12-hurricane-ian-landfall-florida.html
+- news | Phys.org | 2026-12-18 | Just Google it: Study shows search engines support independent learning better than chatbots | https://phys.org/news/2026-12-google-independent-chatbots.html
+- news | Phys.org | 2026-12-18 | Oil field microbes make methane with a chemical fingerprint once thought to signal geological origins | https://phys.org/news/2026-12-oil-field-microbes-methane-chemical.html
+- news | Phys.org | 2026-12-18 | What drove 2026's extraordinary heat and storms? El Niño is only part of the answer | https://phys.org/news/2026-12-drove-extraordinary-storms-el-nio.html
+- news | Phys.org | 2026-12-18 | Greater R&D spending by companies more likely to prompt auditors to issue bankruptcy warnings, study finds | https://phys.org/news/2026-12-greater-companies-prompt-auditors-issue.html
+- news | Phys.org | 2026-12-18 | Artificial cells learn to release their own products as droplets without rupturing | https://phys.org/news/2026-12-artificial-cells-products-droplets-rupturing.html
+- news | Phys.org | 2026-12-18 | Reading hidden polarization patterns with quantum light | https://phys.org/news/2026-12-hidden-polarization-patterns-quantum.html
+- news | Phys.org | 2026-12-18 | AI companion uses digital art to ease loneliness in older adults | https://phys.org/news/2026-12-ai-companion-digital-art-ease.html
+- news | Phys.org | 2026-12-18 | Birds may use ants as a natural defense against parasites | https://phys.org/news/2026-12-birds-ants-natural-defense-parasites.html
+- news | Phys.org | 2026-12-18 | Tiny cavities trap terahertz light to probe graphene's electromagnetic response | https://phys.org/news/2026-12-tiny-cavities-terahertz-probe-graphene.html
+- news | Phys.org | 2026-12-18 | Ultrashort proton pulses reveal how electrons behave in water | https://phys.org/news/2026-12-ultrashort-proton-pulses-reveal-electrons.html
+- news | Phys.org | 2026-12-18 | Greenphilia: Human attraction to greenery may be distorting global conservation efforts | https://phys.org/news/2026-12-greenphilia-human-greenery-distorting-global.html
+- news | Phys.org | 2026-12-18 | Physicists uncover a fundamental rule for magnetic memory switching | https://phys.org/news/2026-12-physicists-uncover-fundamental-magnetic-memory.html
+- news | Phys.org | 2026-12-18 | One of the largest ocean fish is returning to British waters after decades—an expert explains why | https://phys.org/news/2026-12-largest-ocean-fish-british-decades.html
+- news | Phys.org | 2026-12-18 | Experimental vaccine offers a new approach to preventing drug-resistant bacterial infections | https://phys.org/news/2026-12-experimental-vaccine-approach-drug-resistant.html
+- news | Phys.org | 2026-12-18 | Climate change may reshape where harmful algal blooms threaten coastlines | https://phys.org/news/2026-12-climate-reshape-algal-blooms-threaten.html
+- news | Phys.org | 2026-12-18 | We excavated fireplaces deep in the Gulf of Carpentaria and found evidence of Indonesian seafarers from 275 years ago | https://phys.org/news/2026-12-excavated-fireplaces-deep-gulf-carpentaria.html
+- news | Phys.org | 2026-12-18 | Shakespeare excerpts from 'Much Ado About Nothing' discovered in late 16th-century 'notebook' | https://phys.org/news/2026-12-shakespeare-excerpts-ado-late-16th.html
+- news | Phys.org | 2026-12-18 | UV laser pulses open a cobalt cage and let water in | https://phys.org/news/2026-12-uv-laser-pulses-cobalt-cage.html
+- news | Phys.org | 2026-12-18 | Forget 'The Odyssey'—follow the true story of 10,000 Greek mercenaries fighting for their lives across ancient Persia | https://phys.org/news/2026-12-odyssey-true-story-greek-mercenaries.html
+- news | Phys.org | 2026-12-18 | From auroras to ice: A possible pathway toward life's chemical beginnings | https://phys.org/news/2026-12-auroras-ice-pathway-life-chemical.html
+- news | Phys.org | 2026-12-18 | Kerr effect in interfacial water estimated to be several times as strong as in bulk water | https://phys.org/news/2026-12-kerr-effect-interfacial-strong-bulk.html
+- news | Quanta Magazine | 2026-12-18 | Why Does Nature Rhyme? | https://www.quantamagazine.org/why-does-nature-rhyme-20261218/
+- news | Science (news) | 2026-12-18 | PET scans can detect ‘zombie’ cells linked to aging and cancer | https://www.science.org/content/article/pet-scans-can-detect-zombie-cells-linked-aging-and-cancer
+- news | Science (news) | 2026-12-18 | Researchers gave this AI a fifth grade education. Could it learn to pass eighth grade tests? | https://www.science.org/content/article/researchers-gave-ai-fifth-grade-education-could-it-learn-pass-eighth-grade-tests
+- news | Science (news) | 2026-12-18 | ‘Giant experiment’ will give endangered fish new migration route through massive sea wall | https://www.science.org/content/article/giant-experiment-will-give-endangered-fish-new-migration-route-through-massive-sea-wall
+- news | Science (news) | 2026-12-18 | Scientists discover entire family of weird particles called tetraquarks | https://www.science.org/content/article/scientists-discover-entire-family-weird-particles-called-tetraquarks
+- news | Science (news) | 2026-12-18 | A mischievous mathematician creates physical objects that defy intuition | https://www.science.org/content/article/mischievous-mathematician-creates-physical-objects-defy-intuition
+- journal | Science Advances | 2026-12-18 | Distinct phenotype and effector function of CD4 coreceptor-disparate iNKT cell subsets | https://www.science.org/doi/abs/10.1126/sciadv.aea4857?af=R
+- journal | Science Advances | 2026-12-18 | SPTP1 exhibits substrate-selective activity toward C20 aliphatic precursors and promotes polarized suberin deposition in roots | https://www.science.org/doi/abs/10.1126/sciadv.aeb4157?af=R
+- journal | Science Advances | 2026-12-18 | Photochemistry of singly levitated benzene ice crystals and implications to Titan’s atmospheric hydrocarbon cycle | https://www.science.org/doi/abs/10.1126/sciadv.aec6421?af=R
+- journal | Science Advances | 2026-12-18 | Testis somatic cell gene regulatory networks underlie feedback responses to the depletion of male germ cells | https://www.science.org/doi/abs/10.1126/sciadv.aed7154?af=R
+- journal | Science Advances | 2026-12-18 | Chimeric antigen receptors transmit piconewton forces to their target | https://www.science.org/doi/abs/10.1126/sciadv.aed8391?af=R
+- journal | Science Advances | 2026-12-18 | Striated fiber assemblins localize within the feeding groove of the excavate flagellate Paratrimastix pyriformis | https://www.science.org/doi/abs/10.1126/sciadv.aee0340?af=R
+- journal | Science Advances | 2026-12-18 | Angled feather barbs enhance lift through orthotropic vane deformation | https://www.science.org/doi/abs/10.1126/sciadv.aee0440?af=R
+- journal | Science Advances | 2026-12-18 | A genome-wide map of PROX1, GATA2, FOXC2, and NFATC1 binding identifies genes important for lymphatic vascular development | https://www.science.org/doi/abs/10.1126/sciadv.aee9645?af=R
+- journal | Science Advances | 2026-12-18 | Finite time and energy constraints shape human activity patterns | https://www.science.org/doi/abs/10.1126/sciadv.aef3208?af=R
+- journal | Science Advances | 2026-12-18 | Observation of a family of all-charm tetraquarks | https://www.science.org/doi/abs/10.1126/sciadv.aeg0297?af=R
+- journal | Science Advances | 2026-12-18 | Podocyte-derived CCL20 drives lipid metabolic dysregulation and ferroptotic injury in lupus nephritis | https://www.science.org/doi/abs/10.1126/sciadv.aeg7107?af=R
+- journal | Science Advances | 2026-12-18 | Rapamycin enhances aged skeletal progenitors with sex-dependent skeletal effects | https://www.science.org/doi/abs/10.1126/sciadv.aeh2931?af=R
+- journal | Science Advances | 2026-12-18 | Nearly distortion-free fabrication of 3D inorganic microstructures via suspended pyrolysis | https://www.science.org/doi/abs/10.1126/sciadv.aeh3391?af=R
+- journal | Science Advances | 2026-12-18 | Behavioral, physiological, and transcriptional mechanisms of memory in a synthetic living construct | https://www.science.org/doi/abs/10.1126/sciadv.aeh4397?af=R
+- journal | Science Advances | 2026-12-18 | Sulfate-bearing subduction zone fluids drove secular changes in arc magma redox | https://www.science.org/doi/abs/10.1126/sciadv.aeh4781?af=R
+- journal | Science Advances | 2026-12-18 | Insulin-like peptide secretion is mediated by peroxisome-Golgi interplay | https://www.science.org/doi/abs/10.1126/sciadv.aeh5044?af=R
+- journal | Science Advances | 2026-12-18 | RNF167 reinforces DNA damage–induced chromatin ubiquitin signaling and restricts PARP inhibitor sensitivity in pancreatic cancer | https://www.science.org/doi/abs/10.1126/sciadv.aeh5971?af=R
+- journal | Science Advances | 2026-12-18 | Integrated quantum-secured cryptographic memory in customizable single nanodiamonds | https://www.science.org/doi/abs/10.1126/sciadv.aeh7164?af=R
+- journal | Science Advances | 2026-12-18 | D-LSNAR: A deep learning framework for automated whole-brain single-neuron reconstruction and multiscale morphological analysis | https://www.science.org/doi/abs/10.1126/sciadv.aeh9050?af=R
+- journal | Science Advances | 2026-12-18 | Ultrafast single-photon emission through mid-infrared gating | https://www.science.org/doi/abs/10.1126/sciadv.aei0188?af=R

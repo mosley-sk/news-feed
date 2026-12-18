@@ -1,0 +1,15 @@
+# space — 2026-12-19 (Tokyo) — 12 items
+# kind | source | published | title | link
+
+- news | Space.com | 2026-12-18 | Super Heavy rolls through KSC ahead of 1st Starship Florida launch | Space photo of the day for Dec. 18, 2026 | https://www.space.com/space-exploration/launches-spacecraft/super-heavy-rolls-through-ksc-ahead-of-1st-starship-florida-launch-space-photo-of-the-day-for-dec-18-2026
+- news | Space.com | 2026-12-18 | Our favorite last-minute Christmas gifts for space fans 2026 | https://www.space.com/entertainment/space-movies-shows/our-favorite-last-minute-christmas-gifts-for-space-fans-2026
+- news | Space.com | 2026-12-18 | Want to see more of the night sky? Try this counterintuitive stargazing trick | https://www.space.com/stargazing/want-to-see-more-of-the-night-sky-try-this-counterintuitive-stargazing-trick
+- news | Space.com | 2026-12-18 | A precursor to the building blocks of life has turned up in the atmosphere of Saturn's moon Titan | https://www.space.com/astronomy/saturn/a-precursor-to-the-building-blocks-of-life-has-turned-up-in-the-atmosphere-of-saturns-moon-titan
+- news | Space.com | 2026-12-18 | The Star of Bethlehem may not have been a star at all — or any other cosmic object | https://www.space.com/astronomy/stars/the-star-of-bethlehem-may-not-have-been-a-star-at-all-or-any-other-cosmic-object
+- news | Space.com | 2026-12-18 | The James Webb Space Telescope is finally leading astronomers to the universe's first stars | https://www.space.com/astronomy/james-webb-space-telescope/the-james-webb-space-telescope-is-finally-leading-astronomers-to-the-universes-first-stars
+- news | Space.com | 2026-12-18 | What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline) | https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline
+- news | Space.com | 2026-12-18 | NASA tests SkyFall Mars helicopters in wind tunnel ahead of daring midair deployment (video) | https://www.space.com/technology/aerospace/nasa-tests-skyfall-mars-helicopters-in-wind-tunnel-ahead-of-daring-midair-deployment-video
+- news | Space.com | 2026-12-18 | On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space | https://www.space.com/space-exploration/on-this-day-in-space-december-18-2026
+- news | Space.com | 2026-12-18 | 'Dune: Part Three' vs 'Dune: Messiah': The 5 biggest changes between the movie and the book | https://www.space.com/entertainment/space-movies-shows/dune-part-three-vs-dune-messiah-the-5-biggest-changes-between-the-movie-and-the-book
+- news | The Planetary Society | 2026-12-18 | Jim Bridenstine on Artemis, commercial space and the politics of NASA | https://www.planetary.org/articles/jim-bridenstine-on-artemis-commercial-space-and-the-politics-of-nasa
+- news | The Planetary Society | 2026-12-18 | Destinations galore | https://www.planetary.org/the-downlink/destinations-galore

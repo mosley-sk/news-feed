@@ -1,45 +1,39 @@
 # Candidates — 2026-12-19 (Tokyo) — last 24h
-# 1513 items collected, 1501 after mutes, 1386 distinct stories; top stories per section below.
+# 1519 items collected, 1508 after mutes, 1395 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (230 stories)
-- 6.5 | news | 2 sources: Al Jazeera; France 24 | 2026-12-17 | Lutnick grilled in US Senate over Nvidia scandal | https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal
-  > US Commerce Secretary Howard Lutnick faced a bipartisan grilling in the Senate over how Nvidia’s advanced AI chips ended up in China. He defended his agency's delayed export restrictions, shifted blame to other Trump officials and denied conflicts of interest involving his family’s business. Plus, the European Union hit TikTok with a €1.9 billion fine over its addictive design and asked the…
-  also: https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss
-- 5.5 | news | 4 sources: DW World; BBC World; Al Jazeera; Mashable | 2026-12-18 | What'll happen with Epstein files after Congress overrides Trump veto? | https://www.dw.com/en/what-ll-happen-with-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf
-  > In a historic vote, the US Congress overturned the president's veto of the Epstein Files Transparence Act II, which has now gone into effect. What's next?
-  also: https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss
-- 5.5 | news | 2 sources: Al Jazeera; CNBC Top News | 2026-12-18 | Luigi Mangione due for sentencing in health insurance CEO killing case | https://www.cnbc.com/2026/12/18/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case.html
-  > Prosecutors have recommended a life sentence, and Mangione's lawyers have asked for no more than 25 years in prison.
-  also: https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss
+## world (217 stories)
+- 8.5 | news | 6 sources: BBC World; Al Jazeera; France 24; WSJ Markets +2 | 2026-12-18 | Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO | https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss
+  > The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.
+  also: https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing
 - 5.5 | news | 2 sources: BBC World; France 24 | 2026-12-18 | Mangione faces sentencing over killing of US health care boss | https://www.france24.com/en/video/20261218-mangione-faces-sentencing-over-killing-of-us-health-care-boss
   > Luigi Mangione will be sentenced Friday on federal stalking charges related to his deadly shooting of a US health insurance executive in New York, with prosecutors seeking life in prison for what they called a "targeted assassination." The 28-year-old pleaded guilty in August to two stalking counts leading to the death of UnitedHealthcare CEO Brian Thompson in 2024. In a crime that shook the…
   also: https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss
 - 5.0 | news | 1 sources: The Guardian World | 2026-12-18 | Guardian publishes US government records on RFK Jr’s trip to Samoa | https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip
   > Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the world’s leading anti-vaccine groups, Children’s Health Defense. Months later, a…
-- 5.0 | news | 1 sources: BBC World | 2026-12-17 | Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing | https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss
-  > Lutnick often appeared agitated during the committee hearing, accusing senators of quoting "fake news".
-- 4.0 | news | 3 sources: Al Jazeera; France 24; DW World | 2026-12-17 | US Congress override veto of Epstein bill | https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill
-  > It's a stunning rebuke of Donald Trump by the US Congress, which is currently controlled by his own party. Both the House of Representatives and the Senate…
-  also: https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-world-4025-rdf
+- 4.0 | news | 3 sources: France 24; Japan Today; DW World | 2026-12-18 | US Congress overrides Trump's Epstein veto in humiliating rebuke | https://www.france24.com/en/video/20261218-us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke
+  > US lawmakers voted overwhelmingly Thursday to override Donald Trump's veto of a bill to force the release of more files on Jeffrey Epstein, with Republicans joining Democrats to hand a stunning rebuke to the weakened president. Trump, whose second presidency has been dogged by the scandal over the late sex offender, had vetoed the Epstein Files Transparency Act II minutes before it was set to…
+  also: https://www.france24.com/en/epstein-files-trump-says-he-has-nothing-to-hide-as-congress-overrides-veto https://www.france24.com/en/americas/20261218-congress-overrides-trump-s-veto-of-the-epstein-bill-what-happens-now
 - 4.0 | news | 1 sources: Al Jazeera | 2026-12-18 | Japan hikes interest rates to highest level since 1995 | https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss
   > Bank of Japan lifts key rate to 1.5 percent amid AI boom and higher energy costs.
-- 3.0 | news | 1 sources: The Guardian World | 2026-12-17 | Burnham plan to abolish Lords prompts concern from Buckingham Palace | https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace
-  > Proposal to replace parliament’s upper chamber with senate foreshadows showdown with King Charles Andy Burnham has promised to “build a more hopeful” Britain…
-  also: https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention
+- 3.0 | news | 1 sources: The Guardian World | 2026-12-18 | Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention | https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention
+  > Prime minister says Britain cannot become a ‘museum state’ after Buckingham Palace expresses concern about his proposals The UK cannot become “a museum state”,…
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-18 | Belgian forgery investigators seize thousands of artworks | https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss
   > Investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet and Salvador Dali, among others.
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-18 | WHO chief urges end to conflict complicating Congo’s bid to beat Ebola | https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss
   > Attacks on health centres and displacement hinder efforts to contain outbreak, which has killed more than 6,600 people.
 - 3.0 | news | 1 sources: DW World | 2026-12-18 | China warns Japan to 'stop crossing the line' on Taiwan | https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-world-4025-rdf
   > China and Japan have been trading barbs since November 2025, when Japanese PM Sanae Takaichi warned of the dangers a Chinese attack on Taiwan would pose. A new…
+- 3.0 | news | 1 sources: Al Jazeera | 2026-12-18 | US government to extend Trump tariff refunds to small importers | https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss
+  > Small importers previously excluded from the government's electronic tariff refund system will now be given access.
+- 3.0 | news | 1 sources: Al Jazeera | 2026-12-18 | Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal | https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss
+  > PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.
+- 3.0 | news | 1 sources: The Guardian World | 2026-12-18 | Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia | https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine
+  > International diplomacy is not akin to a property deal and Trump’s envoys can easily acknowledge Russia’s invasion Steve Witkoff and Jared Kushner were in…
 
-## japan (92 stories)
-- 8.0 | news | 3 sources: Japan Today; CNBC Top News; The Japan Times | 2026-12-17 | Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing | https://japantoday.com/category/world/commerce-secretary-lutnick-is-testifying-to-a-hostile-senate-seeking-answers-on-nvidia
-  > U.S. Commerce Secretary Howard Lutnick insisted in combative testimony on Thursday that it was not his job to block Singapore-based Megaspeed from buying Nvidia's advanced artificial intelligence chips,…
-  also: https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html https://www.japantimes.co.jp/news/2026/12/18/world/politics/lutnick-chip-control-gaps/
+## japan (84 stories)
 - 7.5 | news | 2 sources: Nikkei Asia; BBC Asia | 2026-12-18 | Japan lifts interest rate again, ending the year with most hikes since 1989 | https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss
   > The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.
   also: https://asia.nikkei.com/economy/bank-of-japan/boj-raises-rates-to-1.5-most-hikes-in-a-single-year-since-1989
@@ -50,95 +44,100 @@
   > The move to 1.5% was widely expected as inflation remains high and the economic recovery continues.
 - 6.0 | news | 1 sources: Japan Today | 2026-12-18 | BOJ raises rates to 31-year-high to counter inflation | https://japantoday.com/category/business/bank-of-japan-raises-rates-to-31-year-high-to-counter-inflation
   > The Bank of Japan hiked interest rates to a 31-year high on Friday, in a widely expected move to battle surging inflation driven by soaring energy prices and…
-- 4.5 | news | 2 sources: France 24; Japan Today | 2026-12-17 | UK's Burnham wants to scrap 700-year old House of Lords. Here's what that means | https://www.france24.com/en/europe/20261217-uk-pm-burnham-presents-plan-to-scrap-700-year-old-house-of-lords
-  > UK Prime Minister Andy Burnham on Thursday unveiled a 10-year plan "to reset" Britain, including plans to replace the House of Lords – whose members are…
-  also: https://japantoday.com/category/world/the-uk-wants-to-abolish-the-house-of-lords-after-700-years.-here%27s-what-that-means https://japantoday.com/category/world/uk%27s-burnham-unveils-10-year-plan-to-reshape-britain-bring-back-%27hope%27
-- 4.0 | news | 1 sources: Nikkei Asia |  | The yuan is chasing borrowers; the yen kept its investors | https://asia.nikkei.com/opinion/the-yuan-is-chasing-borrowers-the-yen-kept-its-investors
-- 4.0 | news | 1 sources: Japan Today | 2026-12-17 | Japan's FY2027 budget expected to hit record high above ¥140 tril | https://japantoday.com/category/politics/update2-japan%27s-fy2027-budget-to-hit-record-high-above-140-tril.-yen-sources
-  > Japan's initial budget for fiscal 2027 is expected to exceed 140 trillion yen, a third straight record high, as the government ramps up defense spending and…
+- 4.0 | news | 3 sources: Japan Today; Rolling Stone; The Hollywood Reporter | 2026-12-18 | Justin Timberlake Reveals He Was Sexually Abused as a Toddler | https://www.hollywoodreporter.com/music/film-tv-music-news/justin-timberlake-childhood-sexual-abuse-docuseries-1236776583/
+  > In his Apple TV docuseries, 'Timberlake,' his mother and his father revisit the church daycare case that, as he puts it, "sent a shock wave through our family."
+  also: https://japantoday.com/category/entertainment/justin-timberlake-reveals-he-was-sexually-abused-at-age-3 https://www.rollingstone.com/music/music-news/justin-timberlake-child-abuse-victim-allegations-1235676772/
+- 4.0 | news | 3 sources: Japan Today; The Japan Times; France 24 | 2026-12-18 | Can British Prime Minister Andy Burnham bring growth if he can't spell it? | https://www.france24.com/en/tv-shows/press-review/20261218-can-british-prime-minister-andy-burnham-bring-growth-if-he-can-t-spell-it
+  > PRESS REVIEW – Friday, December 18: Britain's front pages dissect Prime Minister Andy Burnham's ten-year plan, from free bus fares to replacing the House of…
+  also: https://japantoday.com/category/world/burnham-denies-rift-with-king-charles-iii-over-uk-leader%27s-plan-to-replace-house-of-lords https://www.japantimes.co.jp/news/2026/12/18/world/politics/burnham-house-of-lords/
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-18 | SMBC Nikko set to regain top yen bond ranking after six years | https://www.japantimes.co.jp/business/2026/12/18/companies/smbc-nikko-yen-bond-ranking/
   > SMBC Nikko made particularly strong gains in Samurai bonds, yen-denominated debt issued in Japan by overseas borrowers.
 - 4.0 | news | 1 sources: Japan Today | 2026-12-18 | Two men flee with gold worth ¥40 mil from Tokyo coffee shop | https://japantoday.com/category/crime/two-men-flee-with-gold-worth-%C2%A540-mil-from-tokyo-coffee-shop
   > Two men stole gold worth 40 million yen during a business transaction at a cafe in Tokyo on Thursday. According to police, the incident occurred at around 6…
+- 4.0 | news | 1 sources: Nikkei Asia |  | BOJ chief Ueda puts wage talks, consumption tax cut in focus for 2027 | https://asia.nikkei.com/economy/bank-of-japan/boj-chief-ueda-puts-wage-talks-consumption-tax-cut-in-focus-for-2027
+- 3.0 | news | 1 sources: Japan Today | 2026-12-18 | Zelenskyy says he'll keep pressing U.S. for more support | https://japantoday.com/category/world/ukraine%27s-zelenskiy-says-he%27ll-keep-pressing-us-for-more-support
+  > President Volodymyr Zelenskyy said on Friday he would continue to press the U.S. for further defense support and increased ‌sanctions on Russia, even if U.S.…
 
-## markets (98 stories)
+## markets (88 stories)
+- 6.5 | news | 2 sources: CNBC Finance; The Japan Times | 2026-12-18 | Lutnick shifts blame for chip control gaps in combative defense | https://www.japantimes.co.jp/news/2026/12/18/world/politics/lutnick-chip-control-gaps/
+  > Commerce Secretary Howard Lutnick's attempt to shift responsibility threatens to widen a rift among U.S. President Donald Trump's closest advisers.
+  also: https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html
 - 6.0 | news | 1 sources: CNBC Top News | 2026-12-18 | Japan core inflation surges to highest in a year as markets brace for BOJ decision | https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html
   > Headline inflation climbed to 2.5% from 2.3%, while the so called "core-core" inflation metric — which excludes fresh food and energy — held steady at 2.2%.
-- 5.5 | news | 4 sources: CNBC Top News; The Verge; Al Jazeera; Japan Today | 2026-12-17 | Netflix will stream the World Cup in 2030 and 2034 | https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034
-  > Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both World Cups will stream on Netflix on […]
-  also: https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html https://www.aljazeera.com/sports/2026/12/18/fifa-world-cup-2030-2034-netflix-broadcasting-rights-united-states-fox?traffic_source=rss
 - 5.0 | news | 1 sources: CNBC Top News | 2026-12-18 | Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing | https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html
   > The Commerce Department has faced criticism over diversion of Nvidia advance chips to China.
-- 5.0 | news | 1 sources: CNBC Finance | 2026-12-18 | Prediction market odds of Lutnick leaving Commerce fall after Senate hearing | https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html
-  > Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.
+- 5.0 | news | 1 sources: CNBC Top News | 2026-12-18 | Anthropic soars 12% to close above $2 trillion market cap for the first time | https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html
+  > Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.
 - 5.0 | news | 1 sources: CNBC Top News | 2026-12-18 | Here are Friday's biggest analyst calls: Anthropic, Nvidia, Tesla, Meta, SpaceX, American, Wayfair & more | https://www.cnbc.com/2026/12/18/fridays-biggest-wall-street-calls-like-anthropic.html
   > Here are the biggest calls on Wall Street on Friday.
 - 5.0 | news | 1 sources: CNBC Top News | 2026-12-18 | Anthropic is set to join the Nasdaq-100. The shares should be in demand | https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html
   > Shares could pop despite expiring lock-ups and hedge fund dumping.
-- 4.5 | news | 2 sources: WSJ Markets; Nikkei Asia | 2026-12-17 | Tech Stocks Surge | https://www.wsj.com/finance/stocks/tech-stocks-surge-5a3528f9?mod=rss_markets_main
-  > Plus, Nvidia jumps while oil advances.
-  also: https://asia.nikkei.com/business/markets/asian-shares-gain-after-nvidia-powers-rise-in-us-tech-stocks
-- 4.0 | official | 1 sources: Federal Reserve press releases | 2026-12-17 | Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy | https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm
 - 4.0 | news | 1 sources: WSJ Markets | 2026-12-18 | Yen’s Gains Vs. Dollar After BOJ Decision Seem to Lack Conviction | https://www.wsj.com/finance/currencies/yen-consolidates-ahead-of-bojs-rate-decision-5fe5dadf?mod=rss_markets_main
   > The yen’s gains against the dollar after the BOJ’s rate decision seem to lack conviction, according to StoneX.
 - 4.0 | news | 1 sources: WSJ Markets | 2026-12-18 | JGBs Fall Ahead of BOJ Meeting Outcome | https://www.wsj.com/finance/jgbs-fall-ahead-of-boj-meeting-outcome-dff7ba24?mod=rss_markets_main
   > JGBs fell in price terms in morning Tokyo trade, before the outcome of the Bank of Japan’s meeting due out today.
+- 4.0 | news | 1 sources: CNBC Top News | 2026-12-18 | Luigi Mangione due for sentencing in health insurance CEO killing case | https://www.cnbc.com/2026/12/18/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case.html
+  > Prosecutors have recommended a life sentence, and Mangione's lawyers have asked for no more than 25 years in prison.
+- 3.0 | news | 1 sources: CNBC Top News | 2026-12-18 | The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’? | https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html
+  > The central bank's famous "dot plot" faces an uncertain future.
 
-## tech (233 stories)
+## tech (201 stories)
 - 6.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-18 | IMA-XR: A Modular Architecture for Lifelong-Learning Motion Agents in XR | https://arxiv.org/abs/2612.28180
   > Virtual agents in Extended Reality (XR) increasingly need to interpret human movement, respond to language and scene context, and produce embodied actions under real-time and computational constraints. This paper presents IMA-XR, a conceptual architecture and research agenda for interactive motion agents based on Small Foundation Models (SFMs) and continual personalization. Building on an initial…
-- 6.0 | news | 3 sources: CNBC Top News; The Verge; TechCrunch | 2026-12-17 | Congress found a guy they’re madder at than Jensen Huang | https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing
-  > Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with "LFG" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]
-  also: https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/
 - 6.0 | blog | 1 sources: Simon Willison | 2026-12-18 | llm-openai-via-codex 0.1a1 | https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/
   > Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm
-- 5.0 | news | 1 sources: Techmeme | 2026-12-17 | Mistral launches a preview of open-weight models Mistral 5 Nano and Flash, dubbed "NemoChonks" and developed with Nvidia, claiming Flash beats US open models (Mistral Blog) | https://www.techmeme.com/261217/p51#a261217p51
-  > Mistral Blog : Mistral launches a preview of open-weight models Mistral 5 Nano and Flash, dubbed “NemoChonks” and developed with Nvidia, claiming Flash beats US open models — Introducing the NemoChonks — Worth the weight. — We are announcing the preview of the Mistral 5 family of models, very officially, the NemoChonks.
-- 5.0 | blog | 1 sources: Hugging Face blog | 2026-12-17 | Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents | https://huggingface.co/blog/nvidia/nemotron-decide-handoff
 - 5.0 | news | 1 sources: Techmeme | 2026-12-18 | Documents: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream (CNBC) | https://www.techmeme.com/261218/p12#a261218p12
-  > CNBC : Documents: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power…
+  > CNBC : Documents: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream — In a Senate Banking Committee hearing on Dec. 3, Nvidia CEO Jensen Huang said that it was “nearly impossible” …
 - 4.5 | news | 2 sources: Ars Technica; The Verge | 2026-12-18 | Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’ | https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses
-  > Anthropic says its Claude AI agents have generated "tens of thousands" of potential discoveries in biology. Now, the company needs human scientists to help…
+  > Anthropic says its Claude AI agents have generated "tens of thousands" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's "conjectures" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]
   also: https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/
 - 4.5 | blog,news | 2 sources: Techmeme; OpenAI news | 2026-12-18 | OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API (OpenAI) | https://www.techmeme.com/261218/p19#a261218p19
-  > OpenAI : OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API…
+  > OpenAI : OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API — A new voice model that can listen, speak, and see—all at the same time — We're introducing GPT-Live-1.2, our smartest …
   also: https://openai.com/index/introducing-gpt-live-1-2
 - 4.0 | blog | 1 sources: OpenAI news | 2026-12-18 | Market beyond your means | https://openai.com/index/market-beyond-your-means
   > Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.
-- 4.0 | blog | 1 sources: Simon Willison | 2026-12-17 | Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) | https://simonwillison.net/2026/Dec/17/datasette-paper/
-  > Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest…
-- 4.0 | blog | 1 sources: Simon Willison | 2026-12-17 | datasette-enrichments-re2 0.2a0 | https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/
-  > Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2…
+- 4.0 | news | 3 sources: The Verge; Al Jazeera; Japan Today | 2026-12-17 | Netflix will stream the World Cup in 2030 and 2034 | https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034
+  > Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in…
+  also: https://www.aljazeera.com/sports/2026/12/18/fifa-world-cup-2030-2034-netflix-broadcasting-rights-united-states-fox?traffic_source=rss https://japantoday.com/category/sports/fifa-announces-netflix-wins-us-broadcast-rights-to-the-2030-and-2034-men%27s-world-cups
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-18 | AnchorNav: Long-Horizon 3D Game Navigation with Persistent Memory and Waypoint-Conditioned Control | https://arxiv.org/abs/2612.27251
   > Recent advances in multimodal agents have steadily improved autonomous game-playing, yet reliable long-range navigation in photorealistic 3D games remains…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-18 | Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation | https://arxiv.org/abs/2612.27440
   > Indoor robots typically rely on predefined, region-based navigation, which limits their capability of interpreting natural language commands. This paper…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-18 | Scaling Unattended Evolution of Robot-Use Agents in the Real World | https://arxiv.org/abs/2612.27471
   > Robot-use agents (RUAs) control robots by building and refining programmatic tools and distilling skills from experience, offering a path to continual…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-18 | End-to-End Test-Time Training for Object Navigation | https://arxiv.org/abs/2612.27496
+  > We study object navigation from the perspective of continual learning at test time, where a robot operates in a single unseen environment revealed upon…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-18 | Touch to Trust: Checking Vision-Language Claims by Touch Before Acting in Glovebox Waste Sorting | https://arxiv.org/abs/2612.27750
+  > A vision-language model (VLM) can name a container from a photo. It cannot see how heavy the container is, and behind an opaque or metal wall it cannot see…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-18 | Reading the Up Axis in the Gripper Plane: What Should a Vision-Language Model Report? | https://arxiv.org/abs/2612.27774
+  > A robot setting a grasped object down upright needs its up axis. When the object's symmetry plane lies near the plane midway between the finger pads,…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-18 | Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents | https://arxiv.org/abs/2612.27860
+  > Adapting robotic policies to unfamiliar tasks through fine tuning requires additional training and task-specific robot data collection. Agentic robot policies…
 
-## science (125 stories)
-- 4.5 | journal | 1 sources: Nature | 2026-12-17 | This Moon rock could be long-sought piece of lunar mantle | https://www.nature.com/articles/d41586-026-04158-w
-  > Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04158-w The rock, observed by a Japanese lander, could help scientists to determine how the Moon formed.
-- 4.5 | journal | 1 sources: Nature | 2026-12-17 | Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them | https://www.nature.com/articles/d41586-026-04156-y
-  > Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04156-y Conjectures are AI-generated insights supported by computational evidence but not yet confirmed experimentally.
+## science (140 stories)
+- 5.5 | journal | 1 sources: Nature Communications | 2026-12-18 | Targeted delivery of selective BET inhibitors | https://www.nature.com/articles/s41467-026-80474-z
+  > Nature Communications, Published online: 18 December 2026; doi:10.1038/s41467-026-80474-z Cancer treatments targeting BET proteins can be effective but are often limited by toxicity on healthy tissues. Here, the authors develop a prostate-specific membrane antigen-targeted BET inhibitor conjugate that selectively delivers and re-leases the drug in prostate cancer tumours, suppressing tumour…
+  also: https://www.nature.com/articles/s41467-026-80605-6
+- 4.5 | journal | 1 sources: Science Advances | 2026-12-18 | D-LSNAR: A deep learning framework for automated whole-brain single-neuron reconstruction and multiscale morphological analysis | https://www.science.org/doi/abs/10.1126/sciadv.aeh9050?af=R
+  > Science Advances, Volume 12, Issue 51, December 2026.
+- 4.5 | news | 2 sources: New Scientist; STAT News | 2026-12-18 | Claude conjectures have nothing to do with the big problems in biology | https://www.newscientist.com/article/2605591-claude-conjectures-have-nothing-to-do-with-the-big-problems-in-biology/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+  > Anthropic has released a list of potential biological discoveries made with the help of Claude AI agents, but they are trifling curiosities that don't address any big questions in biology
+  also: https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss
 - 4.5 | journal | 1 sources: Nature | 2026-12-16 | Daily briefing: What’s holding back CRISPR? | https://www.nature.com/articles/d41586-026-04159-9
   > Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04159-9 The technology has the potential to transform medicine — so why hasn’t it? Plus, Europe wants to launch its own crewed space missions and a United Nations after António Guterres.
   also: https://www.nature.com/articles/d41586-026-04168-8
-- 4.0 | news | 1 sources: Phys.org | 2026-12-17 | Mimicking the sounds of the sea to send secret signals | https://phys.org/news/2026-12-mimicking-sea-secret.html
-  > For underwater communication, electromagnetic waves—which are rapidly attenuated—are typically replaced by acoustic waves. However, because of their artificial characteristics, conventional underwater acoustic communication signals are often detectable by—and potentially hazardous to—marine life.
-- 4.0 | institute,news | 2 sources: MIT News (research); Medical Xpress | 2026-12-17 | Gene therapy developed by MIT neuroscientists shows promise for rare neurodevelopment disorder | https://news.mit.edu/2026/gene-therapy-shows-promise-rare-neurodevelopment-disorder-1217
-  > Findings pave way to clinical testing of a potential treatment for Phelan-McDermid syndrome, a rare condition that can cause intellectual disability and significant behavioral challenges.
-  also: https://medicalxpress.com/news/2026-12-experimental-gene-therapy-rare-neurodevelopmental.html
 - 4.0 | news | 1 sources: Phys.org | 2026-12-18 | Sound waves and milling turn zinc and water into nanoparticles at ultra-high concentrations | https://phys.org/news/2026-12-milling-zinc-nanoparticles-ultra-high.html
-  > Zinc oxide nanoparticles are useful in everything from UV-blocking materials to electronics and sensors. Yet producing large quantities of these tiny particles…
+  > Zinc oxide nanoparticles are useful in everything from UV-blocking materials to electronics and sensors. Yet producing large quantities of these tiny particles can involve multiple chemical reagents and washing steps. Researchers at Tohoku University have developed a way to make zinc oxide nanopowder directly from zinc powder and pure water by combining ultrasound with mechanical milling. The…
 - 4.0 | news | 1 sources: Phys.org | 2026-12-18 | The complexity of the immigration legal system shapes the effective exercise of migrants' rights | https://phys.org/news/2026-12-complexity-immigration-legal-effective-migrants.html
   > The Spanish legal system places greater weight on control and security than on protecting the human rights of migrants. This is one of the main conclusions of…
 - 4.0 | news | 1 sources: Phys.org | 2026-12-18 | How a Pacific Ocean oscillation drives mangrove forest diebacks | https://phys.org/news/2026-12-pacific-ocean-oscillation-mangrove-forest.html
   > Mangrove forests along the Pacific Ocean rim are an important mitigating factor for, among other things, coastal erosion. Living in the immediate waters…
 - 4.0 | news | 1 sources: ScienceDaily top technology | 2026-12-18 | Engineers create revolutionary new sound technology that could transform music | https://www.sciencedaily.com/releases/2026/12/261217005658.htm
   > Researchers have developed a revolutionary speaker technology that manipulates sound waves in the air to produce rich, immersive audio effects without moving…
-- 3.0 | news | 1 sources: Science (news) | 2026-12-17 | New brain-stimulation approach could create richer visual experiences for blind people | https://www.science.org/content/article/new-brain-stimulation-approach-could-create-richer-visual-experiences-blind-people
-  > Experiments that produce hallucinations in monkeys pave the way for first human tests
+- 3.0 | news | 1 sources: Science (news) | 2026-12-18 | PET scans can detect ‘zombie’ cells linked to aging and cancer | https://www.science.org/content/article/pet-scans-can-detect-zombie-cells-linked-aging-and-cancer
+  > For the first time, researchers use imaging technology to visualize senescent cells in humans
+- 3.0 | news | 1 sources: Phys.org | 2026-12-18 | UV laser pulses open a cobalt cage and let water in | https://phys.org/news/2026-12-uv-laser-pulses-cobalt-cage.html
+  > To prevent heavy metals from reacting further, chemists can expose them to chelating agents, which surround heavy metals like a cage. This strategy can be…
 
 ## physics (73 stories)
 - 4.5 | preprint | 1 sources: arXiv physics.app-ph | 2026-12-18 | Parametric Amplification in Time-Varying Split-Ring Resonators via Exceptional Points of Degeneracy | https://arxiv.org/abs/2612.29197
@@ -162,21 +161,21 @@
 - 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-18 | Experimental constraints on the thermodynamic response of quartz at multi-terapascal pressures | https://arxiv.org/abs/2612.27431
   > Accurate equation-of-state measurements at multi-terapascal (TPa) pressures are essential for understanding matter under the extreme conditions relevant to giant-planet interiors, planetary formation and inertial-confinement fusion. Quartz (SiO2) is widely used as an impedance-matching standard, yet its shock and release response at multi-TPa pressures remains experimentally under-constrained.…
 
-## biology (45 stories)
-- 6.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-17 | EasyGuide 4: A Multimodal CRISPR System for Saccharomyces cerevisiae via In Vivo gRNA and Donor Assembly | https://www.biorxiv.org/content/10.64898/2026.12.15.774374v1?rss=1
-  > CRISPR/Cas9 technologies have transformed synthetic biology in Saccharomyces cerevisiae, yet many genome-editing workflows remain constrained by the need to pre-clone functional components in Escherichia coli. Here, we present EasyGuide 4, a next-generation vector platform that unifies diverse CRISPR applications via in vivo assembly of gRNA and DNA donor cassettes from PCR amplicons in yeast.…
+## biology (67 stories)
+- 4.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-18 | Differential associations between DNA methylation and longitudinal cortical structure in children and adolescents with and without ADHD | https://www.biorxiv.org/content/10.64898/2026.12.15.773731v1?rss=1
+  > Background: Neuroimaging studies demonstrate cortical differences in children with ADHD, but the molecular mechanisms remain unclear. Extending prior work identifying 12 CpGs with varying longitudinal DNA methylation (DNAm) across ADHD outcomes, we examined whether associations between DNAm and regional cortical change differ by ADHD status. Methods: Seventy-nine youth (9.5-11.9 years, 43% ADHD)…
 - 4.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-17 | Electrotonic structure and synapse arrangement across Drosophila visual neurons | https://www.biorxiv.org/content/10.64898/2026.12.16.774666v1?rss=1
   > Circuit models built from connectomes usually treat a neuron as one unit. Whether this is justified depends on how far a locally elicited voltage spreads through the neuron, and on how far its output synapses lie from its input synapses. We measure the first by the compartmentalization of a passive cable model, a value between 0 (compact) and 1. We measure the second by a mixing length, the…
 - 4.5 | journal | 1 sources: eLife | 2026-12-18 | Limitations of pupil diameter as a proxy for modes of locus coeruleus activity | https://elifesciences.org/articles/112525
   > The locus coeruleus-norepinephrine (LC-NE) system plays multiple roles in higher brain function that are thought to depend on its mode of activation, which reflects relationships between baseline and evoked activation levels. These relationships are evident in both single-unit LC activity and proposed physiological proxies of LC-NE activity, such as pupil size. Here, we used measurements in awake…
-- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-17 | Probabilistic sequence learning is expressed differently across neurocognitive processing stages in adolescents and adults | https://www.biorxiv.org/content/10.64898/2026.12.16.774564v1?rss=1
-  > Probabilistic sequence learning (PSL) enables individuals to acquire regularities in their environment and adapt their behavior accordingly. Although behavioral learning appears to reach mature levels by adolescence, whether learned regularities are processed similarly at the neural level in adolescents and adults remains unclear. We investigated the behavioral and electrophysiological expression…
-- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-17 | Metabolic modulation induces extracellular matrix and synaptic remodeling at the dorsal horn of the spinal cord in mice with sciatic chronic constriction injury. | https://www.biorxiv.org/content/10.64898/2026.12.16.774531v1?rss=1
-  > Abstract Central sensitization in the spinal dorsal horn is a key feature of neuropathic pain, and the extracellular matrix (ECM) is increasingly recognized as a modulator of the synaptic plasticity associated with this process. We previously showed that chronic constriction injury (CCI) of the sciatic nerve impairs spinal cord mitochondrial respiration and increases glial reactivity, and that…
-- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-17 | Neurofeedback training for auditory entrainment echoes | https://www.biorxiv.org/content/10.64898/2026.12.16.772808v1?rss=1
-  > Entrainment echoes are brain responses that emerge after rhythmic stimulation has ended and occur at the preceding stimulus rate. Previous work has shown that…
+- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-18 | Psychedelics flatten the brain's energy landscape | https://www.biorxiv.org/content/10.64898/2026.12.11.773331v1?rss=1
+  > Beyond their well-known ability to profoundly alter consciousness, psychedelic drugs are increasingly showing promise as a single-dose treatment for depression, addiction and other resilient psychological disorders. With the increasing integration of psychedelic-assisted therapy into clinical practice, a mechanistic explanation of the therapeutic property of psychedelics is long overdue. Here, we…
+- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-18 | Free choice modulates the neural dynamics of reward-based learning in humans | https://www.biorxiv.org/content/10.64898/2026.12.17.775046v1?rss=1
+  > A sense of control over one's actions contributes to well-being, yet the neural dynamics underlying the interaction between choice and reward processing remain unclear. Previous computational and behavioural studies have suggested that free choice enhances positive reward prediction errors (RPEs), generating a "free-choice premium" for freely selected options. Here, using magnetoencephalography…
+- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-18 | Effects of distraction and interruption on auditory working memory across the adult lifespan | https://www.biorxiv.org/content/10.64898/2026.12.18.775091v1?rss=1
+  > Everyday listening often requires some information to be held in mind while being exposed to other sounds. Some of these sounds must be ignored (distraction),…
 
-## health (115 stories)
+## health (143 stories)
 - 5.5 | preprint | 1 sources: medRxiv (all) | 2026-12-17 | Acquaintance Referral Can Reduce Time Required for Vaccine Efficacy Trials | https://www.medrxiv.org/content/10.64898/2026.12.15.26370257v1?rss=1
   > The Coalition for Epidemic Preparedness Innovation (CEPI) aims to have new vaccines available within 100 days of the next pandemic pathogen. However, the Phase III trials for COVID-19 vaccines took 75 days or more. Therefore, novel methods are needed to reduce the time required for vaccine efficacy (VE) trials. Here, we propose trial participant recruitment methods that exploit the friendship…
 - 5.5 | preprint | 1 sources: medRxiv (all) | 2026-12-17 | A Community-Based Dyadic Tai Chi with Music Program for People Living with Dementia and Their Family Caregivers: A Mixed-Methods Feasibility and Acceptability Study | https://www.medrxiv.org/content/10.64898/2026.12.14.26370432v1?rss=1
@@ -188,26 +187,26 @@
   > The 16 Days of Activism Against Gender-Based Violence highlights the global burden of men's violence against women and girls.2 Despite decades of investment in victim support, criminal justice responses, and public awareness campaigns, violence against women remains widespread,18 with major effects on the health of women and girls.1,19 Victim-survivors bear much of the burden of seeking safety…
 - 4.5 | journal | 1 sources: The Lancet | 2026-12-19 | [Correspondence] Results of the COAST and ShORe trials of sozinibercept (OPT-302) | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02444-X/fulltext?rss=yes
   > Clinical trial results are scientifically valuable, even when trials fail to show efficacy. The phase 3 COAST (NCT04757636) and ShORe (NCT04757610) trials provide an important example.
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-17 | Concordance Between Self-Reported and Electronic Health Record-Documented Smoking History for Lung Cancer Screening Eligibility | https://www.medrxiv.org/content/10.64898/2026.12.15.26370578v1?rss=1
-  > Introduction To evaluate concordance between self-reported and electronic health record (EHR)-documented pack-year smoking history among adults assessed for…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-17 | Repeated Superselective Intraarterial Bevacizumab Following Blood Brain Barrier Disruption for Recurrent Unifocal High-Grade Glioma: A Phase I/II Trial | https://www.medrxiv.org/content/10.64898/2026.12.17.26370463v1?rss=1
-  > Background: Recurrent high-grade glioma (rHGG) remains difficult to treat because of limited drug delivery and persistent tumor-supporting vascular niches. We…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-17 | Demographic- and genotype-specific levels and longitudinal changes of plasma Alzheimer's disease pathological markers in UK Biobank | https://www.medrxiv.org/content/10.64898/2026.12.16.26370581v1?rss=1
-  > INTRODUCTION Plasma amyloid-{beta} (A{beta}), phosphorylated tau181(p-tau181), glial fibrillary acidic protein (GFAP), and neurofilament light (NfL) are…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-18 | The Mindfulness and Self-Compassion Program for Caregivers of People with Dementia: Outcomes and Reflections from an Open Pilot | https://www.medrxiv.org/content/10.64898/2026.12.16.26370676v1?rss=1
+  > Background/Objectives: Caregivers of people living with dementia face numerous challenges navigating the neuropsychiatric symptoms of their care recipient's…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-18 | Developmental and hormonal moderation of phenotypic associations with autism polygenic risk scores in an ancestrally diverse adolescent cohort: a phenome-wide association study | https://www.medrxiv.org/content/10.64898/2026.12.16.26370419v1?rss=1
+  > Background Autism is diagnosed more often in boys, but autism-associated traits may become more prominent in females during adolescence. Whether this reflects…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-18 | Impact of Botswana's 2-dose HPV vaccination program on HPV prevalence among women with HIV, 2023-2024 | https://www.medrxiv.org/content/10.64898/2026.12.16.26370145v1?rss=1
+  > In 2015, Botswana introduced 2-dose quadrivalent (4vHPV) human papillomavirus (HPV) vaccination for girls aged 9-13 years. We assessed HPV vaccine impact among…
 
-## energy (14 stories)
+## energy (18 stories)
+- 3.0 | news | 1 sources: Electrek | 2026-12-18 | Rivian says R2 is coming to Canada in mid-2027, still without a price | https://electrek.co/2026/12/18/rivian-r2-canada-mid-2027-price-tariff/
+  > Rivian has put a rough date on the R2’s Canadian launch: mid-2027. Chief Software Officer Wassym Bensaid shared the timing on X today. What he didn’t share is a price. And with Canada charging a 25% tariff on US-built cars, that’s the number that matters most. more…
 - 3.0 | news | 1 sources: Electrek | 2026-12-18 | Janus battery-swap system for electric semi trucks gets government funding | https://electrek.co/2026/12/18/janus-battery-swap-system-for-electric-semi-trucks-gets-government-funding/
   > Heavy-duty powertrain specialists Janus have made a name for themselves with clever engineering and great-looking trucks – this week, they made history by becoming the first battery-swap network for heavy trucks to receive federal funding in Australia. more…
-- 1.0 | news | 1 sources: Electrek | 2026-12-17 | Which $30,000 EV offers the most value? | https://electrek.co/2026/12/17/30000-ev-offers-most-value/
-  > You don’t have to spend a fortune to get a good electric car anymore. The Kia EV3 , Chevy Bolt, and Nissan Leaf all make a compelling case starting at around $30,000, but which one gives you the most bang for your buck? more…
-- 1.0 | news | 1 sources: Electrek | 2026-12-17 | BMW’s new iX4 promises 400+ miles of range, and it’s almost here [Images] | https://electrek.co/2026/12/17/bmws-new-ix4-400-miles-range-almost-here-images/
-  > BMW’s new iX4 is getting closer to hitting the road, with new images showing the electric SUV coupe arriving at UK docks ahead of its upcoming launch. The iX4 offers 428 miles of EPA range, more than 500 miles on the WLTP cycle, ultra-fast charging at up to 400 kW, and a sportier take on the new iX3. more…
-- 1.0 | news | 1 sources: Electrek | 2026-12-17 | Wawa now offers EV charging at 1 in 4 stores | https://electrek.co/2026/12/17/wawa-now-offers-ev-charging-at-1-in-4-stores/
-  > If you’re a fan of Wawa’s made-to-order hoagies and drive an EV, you’re in luck. The convenience store chain now offers EV charging at more than 300 stores – that’s around a quarter of all its locations. more…
-- 1.0 | news | 1 sources: Electrek | 2026-12-17 | Chevy, GMC, and Cadillac EV drivers gain access to another 900 fast chargers | https://electrek.co/2026/12/17/chevy-gmc-cadillac-ev-drivers-gain-access-to-another-900-fast-chargers/
-  > GM is making it easier for Chevrolet, GMC, and Cadillac EV drivers to find and use public DC fast-charging sites through Energy Pass, adding around 900 Red E chargers to the network. more…
+- 1.0 | news | 1 sources: Electrek | 2026-12-18 | EVs could cost $2,900 less than gas cars – without tax credits | https://electrek.co/2026/12/18/evs-could-cost-2900-less-than-gas-cars-without-tax-credits/
+  > EVs could cost up to $2,900 less to buy than comparable gas-powered cars in a decade – and that’s without tax credits or rebates, according to a new study. That’s even before you factor in what you’d save on gas and maintenance. more…
+- 1.0 | news | 1 sources: Electrek | 2026-12-18 | Santa gets a new Benz, big trucks get funded, and HD charging with Greenlane | https://electrek.co/2026/12/18/santa-gets-a-new-benz-big-trucks-get-funded-and-hd-charging-with-greenlane/
+  > On today’s snow-capped episode of Quick Charge , we check out Santa’s new, 800 hp Mercedes-Benz, ZET Scale’s plans to put 2,500 new Tesla electric semi trucks on the road, and talk about how to charge them with Greenlane CEO Patrick MacDonald-King. more…
+- 1.0 | news | 1 sources: Electrek | 2026-12-18 | BMW drops another gas car as its Neue Klasse EVs roll out | https://electrek.co/2026/12/18/bmw-drops-another-gas-car-neue-klasse-evs-roll-out/
+  > BMW is making more changes to its lineup as it prepares for a new generation of vehicles, with another gas-powered model now being phased out. more…
 
-## space (28 stories)
+## space (37 stories)
 - 4.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-18 | NEEDLES: a Sampler for Extremely Multimodal Posteriors with Application to Transit Timing Variations and Beyond | https://arxiv.org/abs/2612.28859
   > Transit timing variations are well known to be difficult to fit due to the extremely multimodal posteriors in high-dimensional parameter space. The challenging geometry of these complex distributions requires a new sampling algorithm capable of identifying widely separated modes. This paper aims to develop an effective sampling algorithm that can easily handle the fitting of spiky multimodal…
 - 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-18 | Wrong Period Detections in Gaia DR4 Astrometric Time Series: Anticipating Scanning-Law Aliases in Periodogram Searches for Astrometric Companions | https://arxiv.org/abs/2612.27324
@@ -229,7 +228,7 @@
 - 4.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-18 | Complete audio-to-lead-sheet transcription using modular and end-to-end approaches on the new SheetSage-A2LS dataset | https://arxiv.org/abs/2612.28192
   > Lead sheets compactly represent a song's melody, chords, and lyrics, yet no existing systems transcribe them completely. We introduce Audio-to-Lead-Sheet (A2LS) transcription, the task of transcribing melody notation, chords, and syllable-aligned lyrics from audio in a single pipeline. We also present SheetSage-A2LS, a dataset containing 5,919 popular music clips (37.5 hours) with real recordings…
 
-## music (117 stories)
+## music (100 stories)
 - 6.0 | news | 1 sources: KVR Audio effects news | 2026-12-18 | Digital Brain Instruments Christmas Sale - Up to 70% | https://www.kvraudio.com/news/digital-brain-instruments-christmas-sale---up-to-70-70684?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70684
   > Digital Brain Instruments has announced an XMas Sale. Until January 4th you can get all their audio tools at reduced prices up to 75% off: Spacelab | User Interface Sounds Designer $49.50 $99 Voxpat Pro | Creature, Monster & Robotic Sounds Designer $74.50 $149 Transformer | Creative Audio Morphing & Processing $59.50 $119 Multiplex Vocoder 3 | Your favourite VST synths as vocoders $34.50 $69…
 - 6.0 | news | 1 sources: Rekkerd | 2026-12-18 | Analog Noise and Polaris by Samples From Mars | https://rekkerd.org/analog-noise-and-polaris-by-samples-from-mars/
@@ -257,40 +256,42 @@
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-18 | Blush Audio Bloom Verb | https://www.kvraudio.com/product/bloom-verb-by-blush-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42586
   > A reverb plugin modelled on a classic '80s hardware unit. Includes 2x 'Bloom' presets and 8x 'Reverse' presets. Read More
 
-## culture (79 stories)
+## culture (89 stories)
 - 5.0 | news | 1 sources: Mashable | 2026-12-18 | U.S. AI chips could get mandatory location tracking, says Lutnick | https://mashable.com/tech/howard-lutnick-nvidia-hearing-congress-testimony
   > U.S. Secretary of Commerce Howard Lutnick testified to Congress about his handling of Nvidia AI chip export restrictions.
-- 3.0 | news | 1 sources: Rolling Stone | 2026-12-17 | ‘Smuggling Happens’: Lutnick Throws Up Hands as Senators Grill Him on Nvidia Fiasco | https://www.rollingstone.com/politics/politics-news/howard-lutnick-senate-hearing-nvidia-scandal-1235678462/
-  > At one point, the executor of Donald Trump’s sketchy trade policy complained that his investigators were “not nice"
-- 3.0 | news | 1 sources: Mashable | 2026-12-17 | Anthropic asks scientists to put Claudes biology ideas to the test | https://mashable.com/tech/anthropic-claude-conjectures-biology-grants
-  > Anthropic launched Claude Conjectures with 270 biology research leads and is offering up to $100 million in grants for scientists to test them.
+- 3.0 | news | 1 sources: Mashable | 2026-12-18 | Nvidias quarterly report arrived late, and it came with big warnings for investors | https://mashable.com/tech/nvidia-q3-2026-quaterly-report-warnings-for-investors
+  > In its Q3 quarterly report, Nvidia warned investors about some notable risks that could impact the company's performance in the year to come.
 - 3.0 | news | 1 sources: Rolling Stone | 2026-12-17 | Watch Elton John Bring Out Lola Young for Surprise ‘Don’t Go Breaking My Heart’ Duet in London | https://www.rollingstone.com/music/music-news/elton-john-lola-young-perform-dont-go-breaking-my-heart-1235678715/
   > The Rocket Man, an early champion of the “Messy” singer, welcomed Young onstage during his Spotify Billion Club concert
 - 3.0 | news | 1 sources: Mashable | 2026-12-18 | All life runs on this molecule. NASAs asteroid sample holds its pieces. | https://mashable.com/science/osiris-rex-bennu-asteroid-reveals-atp-phosphorus-chemistry
   > Rocks NASA brought back from asteroid Bennu hold phosphate chains like the ones cells use for energy, a first for any space material.
 - 3.0 | news | 1 sources: Mashable | 2026-12-18 | OpenAIs Dots are now available on the Apple Watch | https://mashable.com/tech/openai-dots-apple-watch
   > OpenAI has launched its first app for the Apple Watch, allowing you to talk to your Dot agent directly from the watch.
+- 2.5 | news | 2 sources: Polygon; The Verge | 2026-12-18 | The first live-action Zelda movie footage is coming next week | https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date
+  > Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will…
+  also: https://www.polygon.com/the-legend-of-zelda-movie-nintendo-direct-date-time-2027-release/
 
-## film (61 stories)
-- 4.5 | news | 2 sources: The Hollywood Reporter; IndieWire | 2026-12-18 | ‘Frisco King’ Review: Taylor Sheridan Unleashes (Samuel L. Jackson) on the Suburbs | https://www.indiewire.com/criticism/shows/frisco-king-review-samuel-l-jackson-taylor-sheridan-series-1235237380/
+## film (60 stories)
+- 6.0 | news | 3 sources: Rolling Stone; The Hollywood Reporter; IndieWire | 2026-12-18 | ‘Frisco King’ Review: Taylor Sheridan Unleashes (Samuel L. Jackson) on the Suburbs | https://www.indiewire.com/criticism/shows/frisco-king-review-samuel-l-jackson-taylor-sheridan-series-1235237380/
   > In an official spinoff of "Tulsa King" and an unofficial continuation of "Taylor Sheridan Complains About City Folk," Samuel L. Jackson plays an aging gangster looking to start a new hustle in the highly fleeceable fringes of Dallas, Texas.
-  also: https://www.hollywoodreporter.com/tv/tv-news/where-to-watch-frisco-king-season-1-tulsa-king-spinoff-free-1236779736/
-- 4.0 | news | 3 sources: Rolling Stone; Variety; The Hollywood Reporter | 2026-12-18 | Justin Timberlake Reveals He Was Sexually Abused as a Child: ‘I Didn’t Know How to Process What Had Happened to Me’ | https://variety.com/2026/music/news/justin-timberlake-child-abuse-documentary-1236978217/
-  > SPOILER ALERT: The following story contains details from Episode 3 of “Timberlake,” now streaming on Apple TV. Justin Timberlake has opened up about being abused when he was a child, recounting his experience in an emotional moment during the third episode of Apple TV’s “Timberlake.” The four-part documentary series, directed by Fisher Stevens, explores the […]
-  also: https://www.rollingstone.com/music/music-news/justin-timberlake-child-abuse-victim-allegations-1235676772/ https://www.hollywoodreporter.com/music/film-tv-music-news/justin-timberlake-childhood-sexual-abuse-docuseries-1236776583/
+  also: https://www.rollingstone.com/product-recommendations/lifestyle/where-to-watch-frisco-king-paramount-plus-1235679429/ https://www.hollywoodreporter.com/tv/tv-news/where-to-watch-frisco-king-season-1-tulsa-king-spinoff-free-1236779736/
 - 4.0 | news | 3 sources: Rolling Stone; Variety; The Hollywood Reporter | 2026-12-18 | Justin Timberlake Was ‘Hurt’ by Britney Spears Writing About Her Abortion: ‘We Both Agreed We’d Never Talk About It’ and Then It Got ‘Weaponized Against Me’ | https://variety.com/2026/music/news/justin-timberlake-hurt-britney-spears-abortion-memoir-1236976371/
   > SPOILER ALERT: The following story contains details from Episode 3 of “Timberlake,” now streaming on Apple TV. Justin Timberlake was caught off guard when he learned that Britney Spears had written about her abortion in her 2023 memoir “The Woman in Me.” In the third epsiode of the Apple TV docuseries about his life, “Timberlake,” […]
   also: https://www.rollingstone.com/music/music-news/justin-timberlake-britney-spears-abortion-memoir-hurt-him-1235676764/ https://www.hollywoodreporter.com/music/film-tv-music-news/justin-timberlake-responds-britney-spears-abortion-1236775969/
+- 3.0 | news | 1 sources: The Hollywood Reporter | 2026-12-18 | Here’s What Meta Unveiled at the 2026 Connect Conference: VR Glasses, New AI Glasses Styles and Personal AI Agent “Muse” | https://www.hollywoodreporter.com/lifestyle/shopping/meta-connect-2026-news-vr-glasses-personal-ai-agent-muse-1236780401/
+  > Meta’s annual two-day event recently concluded its 13th iteration.
 - 3.0 | news | 1 sources: The Hollywood Reporter | 2026-12-18 | No ‘Dunesday,’ No Problem: 2027 Box Office Forecast to Hit $35B | https://www.hollywoodreporter.com/movies/movie-news/2027-box-office-forecast-to-hit-35-billion-1236779967/
   > Gower Street Analytics predicts the second-biggest year for the global box office since the pandemic, with 'Frozen 3' and a 'Lord of the Rings'-'Avengers' holiday showdown leading the charge.
-- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-17 | Eddie Murphy Drama Series ‘The Chairman’ Ordered at Peacock; Guy Ritchie to Direct, John-Henry Butterworth & Georgia Lee Board as Showrunners | https://variety.com/2026/tv/news/eddie-murphy-the-chairman-peacock-guy-ritchie-butterworth-1236978377/
-  > Peacock has officially greenlit the drama series “The Chairman” starring Eddie Murphy, Variety has learned. The show was first reported to be in the works at the streamer in October. Guy Ritchie has also come onboard to direct and executive produce, with John-Henry Butterworth and Georgia Lee set to write, showrun, and executive produce. Butterworth […]
-  also: https://www.hollywoodreporter.com/tv/tv-news/eddie-murphy-the-chairman-peacock-series-order-1236779679/
+- 2.5 | news | 2 sources: Variety; Rolling Stone | 2026-12-18 | Here’s How to Watch 2026-2027 NCAA College Football Playoff Live Online | https://variety.com/2026/shopping/news/how-to-watch-2026-2027-ncaa-college-football-playoff-live-online-1236976266/
+  > The post-season is finally here! The 2026-2027 NCAA College Football Playoff officially kicks off with its first big weekend of games. Starting on Friday, Dec. 18, the first game of the CFP is No. 9-ranked Indiana Hoosiers (11-2) vs. No. 8-ranked BYU Cougars (10-2) at LaVell Edwards Stadium in Provo, Utah, with a start time […]
+  also: https://variety.com/2026/shopping/news/how-to-watch-cfp-2026-indiana-vs-byu-live-online-free-1236977075/ https://www.rollingstone.com/tv-movies/tv-movie-news/stream-college-football-playoff-games-online-free-2026-2027-1235676616/
 
-## other (3 stories)
-- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-17 | Pearl S. Buck National Historic Landmark in Perkasie, Pennsylvania | https://www.atlasobscura.com/places/pearl-s-buck-national-historic-landmark
-  > Purchased by Pearl S. Buck in 1934, this 1825 stone farmhouse became a radical experiment in cultural synthesis, serving as a sanctuary where she brought her deep love for China to the rolling hills of Bucks County. Inside its walls, she famously wrote The Good Earth and housed a sprawling collection of Asian art alongside traditional American antiques, reflecting the duality of her identity.…
-- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-17 | Typewriter Muse in Riverside, California | https://www.atlasobscura.com/places/typewriter-muse
-  > Typewriter Muse is a place with a single devotion: reconditioning manual typewriters. Visitors are greeted by the smell of fresh coffee, the symphony of tinkering from the line of workbenches in the back, and a showroom featuring row upon row of fully functional, ready to take home, vintage writing machines. Muse was founded by Bob Marshall after the death of his father. The last words his father…
-- 1.0 | news | 1 sources: Aeon essays | 2026-12-18 | Doulas at the threshold | https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness
-  > The war over childbirth pits safety against sovereignty. I’m a doula, and I’ve learned that each side sees only half the risk - by Sunni Hart Read on Aeon
+## other (5 stories)
+- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-18 | The Top 10 Foods of 2026 | https://www.atlasobscura.com/articles/the-top-10-foods-of-2026
+  > At Gastro Obscura, we’ve been seeking out and sharing the world’s most wondrous food for almost ten years now. In that time, we’ve amassed a collection of nearly 1,400 drinks, dishes, condiments, and produce from around the globe — many of which get shared in our weekly Gastro newsletter ( subscribe here ). In 2026, our community loved reading about pricey melons, decadent sandwiches, wasp-based…
+- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-18 | Fort de Chartres in Prairie Du Rocher, Illinois | https://www.atlasobscura.com/places/fort-de-chartres
+  > Long before Illinois became a state, French soldiers guarded the Mississippi River from a massive stone fortress known as Fort de Chartres. Established in 1720 as the seat of French government in the Illinois Country, the fort was eventually rebuilt in limestone in the 1750s after earlier wooden fortifications proved vulnerable to flooding. But even its imposing 18-foot walls couldn't withstand…
+- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-18 | The Old Brick in Ste. Genevieve, Missouri | https://www.atlasobscura.com/places/the-old-brick
+  > In the heart of Sainte Geneviève, Missouri, a building rumored to be the oldest brick house west of the Mississippi River serves an unlikely regional delicacy: liver dumplings. The Old Brick House stands at the corner of Third and Market Streets, where its handmade bricks, laid in Flemish bond, have witnessed more than two centuries of the town's changing history. Traditionally dated to around…
+- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-18 | Brunnslockspoesi in Gothenburg, Sweden | https://www.atlasobscura.com/places/brunnslockspoesi
+  > “Manhole Cover Poetry” was started in Gothenburg in 2019 for the city’s 400th anniversary, based on the idea of ​​doing something with the manhole covers that are cast and installed across the city regularly. The aim of the project is to draw attention to the relationship between people, rain, the city, and the vital underground infrastructure that sustains society. At least 12 cities across…

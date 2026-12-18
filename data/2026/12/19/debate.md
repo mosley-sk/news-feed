@@ -1,0 +1,65 @@
+# debate — 2026-12-19 (Tokyo) — 62 items
+# kind | source | published | title | link
+
+- news | City Journal | 2026-12-18 | The “Great Feminization” Comes to Los Angeles | https://www.city-journal.org/article/great-feminization-los-angeles-nithya-raman
+- news | City Journal | 2026-12-18 | College Football’s Out-of-Control Arms Race | https://www.city-journal.org/article/college-football-coach-contracts-buyouts
+- news | City Journal | 2026-12-18 | Was Derek Chauvin Innocent? | https://www.city-journal.org/article/derek-chauvin-george-floyd-tj-harker-american-scapegoat
+- news | Dissent | 2026-12-18 | The Myth of the Gig Economy | https://dissentmagazine.org/article/gig-economy-franchise-economy-disposable-workers-book-review/
+- blog | FIRE | 2026-12-18 | Did AI-generated attack ads backfire on candidates using them in the 2026 midterms? | https://www.fire.org/news/did-ai-generated-attack-ads-backfire-candidates-using-them-2026-midterms
+- news | Jacobin | 2026-12-18 | The Pentagon Made Pete Hegseth | https://jacobin.com/2026/12/beardos-weirdos-and-wimps
+- news | Jacobin | 2026-12-18 | Fascism Is Growing Inside of Neoliberalism | https://jacobin.com/2026/12/review-said-filho-fascism-neoliberalism
+- news | Jacobin | 2026-12-18 | Netanyahu Is Out. The Occupation Isn’t. | https://jacobin.com/2026/12/eisenkot-netanyahu-settlers-zionism-palestine
+- news | Jacobin | 2026-12-18 | Marxism Made a Vital Contribution to South Asian Cinema | https://jacobin.com/2026/12/india-bengal-bangladesh-marxism-cinema
+- news | Jacobin | 2026-12-18 | The Farce Against Nicolás Maduro Has Entered the Courtroom | https://jacobin.com/2026/12/maduro-flores-trial-trump-imperialism
+- news | Reason | 2026-12-18 | When People Disappear | https://reason.com/2026/12/18/when-people-disappear/
+- news | Reason | 2026-12-18 | Avengers: Doomsday Is Pure Superhero Slop | https://reason.com/2026/12/18/avengers-doomsday-is-pure-superhero-slop/
+- news | Reason | 2026-12-18 | Think California's Property Insurance Is a Mess? Wait Until the State Runs It. | https://reason.com/2026/12/18/think-californias-property-insurance-is-a-mess-wait-until-the-state-runs-it/
+- news | Reason | 2026-12-18 | Cops Wrecked An Innocent Woman's Home. The City Said She Wasn't a Victim—and Refused To Reimburse Her. | https://reason.com/video/2026/12/18/cops-wrecked-an-innocent-womans-home-and-refused-to-pay/
+- news | Reason | 2026-12-18 | Doctor Immune from Liability for Requiring Patient to Wear Face-Mask During COVID Pandemic | https://reason.com/volokh/2026/12/18/doctor-immune-from-liability-for-requiring-patient-to-wear-face-mask-during-covid-pandemic/
+- news | Reason | 2026-12-18 | Mamdani's Education Plan for NYC Is Out, and It's Actually Not Terrible | https://reason.com/2026/12/18/mamdanis-education-plan-for-nyc-is-out-and-its-actually-not-terrible/
+- news | Reason | 2026-12-18 | Louisiana County President's Restraining Order Against Labor Activist Largely Upheld | https://reason.com/volokh/2026/12/18/louisiana-county-presidents-restraining-order-against-labor-activist-largely-upheld/
+- news | Reason | 2026-12-18 | Cards Against Humanity Finally Got Its Money Back. Many Others Are Still Waiting. | https://reason.com/2026/12/18/cards-against-humanity-finally-got-its-money-back-many-others-are-still-waiting/
+- news | Reason | 2026-12-18 | The E.U. Fines TikTok $2 Billion for Being Too Addictive | https://reason.com/2026/12/18/the-e-u-fines-tiktok-2-billion-for-being-too-addictive/
+- news | Reason | 2026-12-18 | Vibrators | https://reason.com/volokh/2026/12/18/vibrators/
+- news | Reason | 2026-12-18 | Thomas and Alito: The Most Independent Justices of the Modern Era | https://reason.com/volokh/2026/12/18/thomas-and-alito-the-most-independent-justices-of-the-modern-era/
+- news | Reason | 2026-12-18 | Congress Votes To Ban Chinese Cars for 15 Years, or Longer | https://reason.com/2026/12/18/congress-votes-to-ban-chinese-cars-for-15-years-or-longer/
+- news | Reason | 2026-12-18 | Short Circuit: An inexhaustive weekly compendium of rulings from the federal courts of appeal | https://reason.com/volokh/2026/12/18/short-circuit-an-inexhaustive-weekly-compendium-of-rulings-from-the-federal-courts-of-appeal-89/
+- news | Reason | 2026-12-18 | Despite a Series of Deadly Car Chases, CBP Has Failed To Adopt Widely Accepted Safeguards | https://reason.com/2026/12/18/despite-a-series-of-deadly-car-chases-the-cbp-has-failed-to-adopt-widely-accepted-safeguards/
+- news | Reason | 2026-12-18 | A Second Epstein Disclosure Law Is on the Books; Can It Be Enforced? | https://reason.com/volokh/2026/12/18/a-second-epstein-disclosure-law-is-on-the-books-can-it-be-enforced/
+- news | Reason | 2026-12-18 | Texas Lawmakers Propose Sweeping Ban on Landlords' Use of 'Algorithmic Devices' | https://reason.com/2026/12/18/texas-lawmakers-propose-sweeping-ban-on-landlords-use-of-algorithmic-devices/
+- news | Reason | 2026-12-18 | Federal Judge Says Hawaii Can't Get Around Citizens United by Rewriting Corporate Law | https://reason.com/2026/12/18/federal-judge-says-hawaii-cant-get-around-citizens-united-by-rewriting-corporate-law/
+- news | Reason | 2026-12-18 | School Districts Sue To Stop a Federal Tax Credit That Could Cost Them Students | https://reason.com/2026/12/18/school-districts-sue-to-stop-a-federal-tax-credit-that-could-cost-them-students/
+- blog | Sex Matters | 2026-12-18 | Sex Matters welcomes new trustees | https://sex-matters.org/latest/sex-matters-appoints-new-trustees-2/
+- blog | Sex Matters | 2026-12-18 | Why the “three tests” are no test at all | https://sex-matters.org/latest/why-the-three-tests-are-no-test-at-all/
+- news | Spiked | 2026-12-18 | Why we should be Team Andy in his spat with King Charles | https://www.spiked-online.com/2026/12/18/fraser-king-charles-and-andy/
+- news | Spiked | 2026-12-18 | How the BBC helped to endanger Jews | https://www.spiked-online.com/2026/12/18/how-the-bbc-helped-to-endanger-jews/
+- news | The Advocate | 2026-12-18 | Anti-trans Alabama governor-elect Tommy Tuberville was the lone senator to vote against releasing more Epstein files | https://www.advocate.com/politics/tommy-tuberville-epstein-files
+- news | The Advocate | 2026-12-18 | Ted Cruz blocked a resolution honoring the WNBA champions because it celebrated the team’s Asian American coach | https://www.advocate.com/politics/ted-cruz-golden-state-valkyries
+- news | The Advocate | 2026-12-18 | Opinion: Mike Johnson exits as the worst House speaker in history | https://www.advocate.com/opinion/mike-johnson-house-speaker-legacy
+- news | The Advocate | 2026-12-18 | Pete Hegseth orders military officials to invoke God during oaths | https://www.advocate.com/politics/national/pete-hegseth-god-military-oaths
+- news | The Advocate | 2026-12-18 | Georgia man sentenced to life in prison for murder of trans woman | https://www.advocate.com/news/crime/georgia-man-sentenced-trans-woman-murder
+- news | The Dispatch | 2026-12-18 | On Nvidia, Howard Lutnick Defends Inaction | https://thedispatch.com/article/howard-lutnick-senate-hearing-nvidia-china-export-control/
+- news | The Dispatch | 2026-12-18 | Let’s Not Give Turkey Our Most Advanced Fighter Jets | https://thedispatch.com/newsletter/dispatch-national-security/turkey-erdogan-g20-f35-fighter-jets-nato/
+- news | The Dispatch | 2026-12-18 | There’s Virtue in Doing Difficult Things | https://thedispatch.com/newsletter/gfile/dune-technology-culture-ai/
+- news | The Free Press | 2026-12-18 | Inside Mamdani’s ‘Office of Mass Indoctrination’ | https://www.thefp.com/p/inside-mamdanis-office-of-mass-indoctrination-mamdani-new-york-city
+- news | The Free Press | 2026-12-18 | The Making of the Epstein-Mossad Conspiracy Theory | https://www.thefp.com/p/epstein-mossad-antisemitism-israel-david-reaboi
+- news | The Free Press | 2026-12-18 | The Making of the Epstein-Mossad Conspiracy Theory. Plus . . . | https://www.thefp.com/p/epstein-mossad-united-nations-ai-ross-douthat
+- news | The Free Press | 2026-12-18 | The Printed Word Is My Daughter’s Inheritance | https://www.thefp.com/p/the-printed-word-is-my-daughters-parenting-family-books-reading
+- news | The Free Press | 2026-12-18 | Ancient Wisdom: Where Has the Christmas Letter Gone? | https://www.thefp.com/p/ancient-wisdom-where-has-the-christmas
+- news | The Nation | 2026-12-18 | Same Hate, Different Costume | https://www.thenation.com/article/politics/same-hate-different-costume/
+- news | The Nation | 2026-12-18 | No, Opposition to Data Centers Is Not a Dastardly Communist Plot | https://www.thenation.com/article/society/data-center-communism-conspiracy-red-scare/
+- news | The Nation | 2026-12-18 | How “the Man Banks Love to Hate” Became “Wall Street Chuck” | https://www.thenation.com/article/politics/chuck-schumer-wall-street-legacy/
+- news | The Nation | 2026-12-18 | Treason's Greetings | https://www.thenation.com/article/politics/treasons-greetings/
+- news | The Nation | 2026-12-18 | Protect E. Jean Carroll, Not College Sports | https://www.thenation.com/article/politics/newsletter-e-jean-carroll-supreme-court/
+- news | The Nation | 2026-12-18 | Trump’s Retributive Impulses Remain Intact Post-Midterms | https://www.thenation.com/article/politics/trump-impulses-after-midterms/
+- news | The New Republic | 2026-12-18 | Trump’s Own Agency Undercuts His Excuse for Revenge on Minnesota | https://newrepublic.com/post/219221/donald-trump-agency-blows-up-reason-revenge-minnesota
+- news | The New Republic | 2026-12-18 | Natalie Harp’s Frantic Attempt to Save Trump From Epstein Law Exposed | https://newrepublic.com/post/219224/natalie-harp-save-donald-trump-epstein-law
+- news | The New Republic | 2026-12-18 | Congress’s Override Vote Just Might Be the Dawn of a New Era | https://newrepublic.com/post/219227/congress-override-veto-trump-new-era
+- news | The New Republic | 2026-12-18 | Trump Sued for Trying to Sneak in Renovations Under Cover of Night | https://newrepublic.com/post/219228/donald-trump-sued-sneak-renovations
+- news | The New Republic | 2026-12-18 | Kristi Noem’s Self-Deportation Scheme Was Just One Big Scam | https://newrepublic.com/post/219230/donald-trump-kristi-noem-self-deportation-scam
+- news | The New Republic | 2026-12-18 | Nine Republican Senators Vote Against Farm Bill | https://newrepublic.com/post/219236/senate-farm-bill-nine-republicans-vote-against
+- news | The New Republic | 2026-12-18 | Don Jr.’s Ugly, Crazed Tirade at MAGA Event Undercuts a Dumb MAGA Myth | https://newrepublic.com/article/219239/don-jr-immigration-reform-maga
+- news | The New Republic | 2026-12-18 | House Ethics Committee Criminally Refers MAGA Rep. for Shady Cash | https://newrepublic.com/post/219233/ethics-committee-criminal-referral-maga-representative-cory-mills
+- news | The New Republic | 2026-12-18 | Hegseth Give Bonkers Speech on “Bibles, Babies, Borders, and Bullets” | https://newrepublic.com/post/219248/pete-hegseth-bonkers-speech-turning-point-usa
+- news | The New Republic | 2026-12-18 | Trump Could Soon Be Talking About This Man’s Butt Again | https://newrepublic.com/post/219251/donald-trump-jon-husted-run-senate-again
+- news | The New Republic | 2026-12-18 | Stephen Miller Hires January 6 Organizer as Trump’s Newest Aide | https://newrepublic.com/post/219256/stephen-miller-hires-january-6-organizer-donald-trump-adviser

@@ -1,0 +1,33 @@
+# video — 2026-12-19 (Tokyo) — 30 items
+# kind | source | published | title | link
+
+- news | CineD | 2026-12-18 | From Course to Daily Practice: Philip Bloom’s Filmmaking Masterclass App Launches | https://www.cined.com/from-course-to-daily-practice-philip-blooms-filmmaking-masterclass-app-launches/
+- news | DPReview | 2026-12-18 | Camp Snap 110D review: A retro-styled point-and-shoot that’s all about the experience | https://www.dpreview.com/reviews/camp-snap-110d-review-a-retro-styled-point-and-shoot-thats-all-about-the-experience/
+- news | DPReview | 2026-12-18 | Saint Laurent and Polaroid quietly released a $1000 Polaroid SX-70 | https://www.dpreview.com/news/saint-laurent-wraps-a-polaroid-sx-70-in-suede-for-a-luxury-collaboration/
+- news | DPReview | 2026-12-18 | Polaroid to start building the Polaroid Go in its own Polish factory in January 2027 | https://www.dpreview.com/news/polaroid-opens-its-first-camera-factory-and-its-in-poland/
+- news | Digital Camera World | 2026-12-18 | Tracy Marander, the Nirvana photographer who captured one of the most iconic album covers of the '80s and '90s, dies aged 61 | https://www.digitalcameraworld.com/photography/photography-styles/tracy-marander-nirvana-photographer-who-captured-one-of-the-most-iconic-album-covers-of-the-80s-and-90s-dies-aged-61
+- news | Digital Camera World | 2026-12-18 | Just launched, the Fujifilm X-T6 is already one of the most popular cameras of 2026 – but that may make getting one a challenge | https://www.digitalcameraworld.com/cameras/mirrorless-cameras/just-launched-the-fujifilm-x-t6-is-already-one-of-the-most-popular-cameras-of-2026-but-that-may-make-getting-one-a-challenge
+- news | Digital Camera World | 2026-12-18 | Inspired by 1959, Yashica's new tiny retro compact camera is barely larger than a deck of cards | https://www.digitalcameraworld.com/cameras/compact-cameras/inspired-by-1959-yashicas-new-tiny-retro-compact-camera-is-barely-larger-than-a-deck-of-cards
+- news | No Film School | 2026-12-18 | Those Canon Firmware Updates Are Here for These Popular Cinema EOS Cameras | https://nofilmschool.com/canon-firmware-updates-download
+- news | No Film School | 2026-12-18 | 100 Ideophones Every Writer Should Keep in Their Back Pocket | https://nofilmschool.com/ideophones-for-writers
+- news | No Film School | 2026-12-18 | The Strategy Behind Entering a Scene Late and Leaving Early | https://nofilmschool.com/arrive-late-leave-early
+- news | No Film School | 2026-12-18 | No Stands? No Problem, You Can Still Light a Film | https://nofilmschool.com/overhead-zone-lighting-rig
+- news | No Film School | 2026-12-18 | The 5 Best Steven Spielberg and John Williams Collaborations | https://nofilmschool.com/best-steven-spielberg-john-williams
+- news | No Film School | 2026-12-18 | Umm, So is the Sony FX5 Actually Ready to Ship for the Holidays or Not? | https://nofilmschool.com/is-the-sony-fx5-ready-to-ship
+- news | No Film School | 2026-12-18 | More AI Agent Pipelines are Emerging as Beeble Introduces New AI-Native Environment | https://nofilmschool.com/beeble-agent-introduced
+- news | No Film School | 2026-12-18 | Unlock Some Helpful Holiday Savings With These Delkin Devices Memory Cards | https://nofilmschool.com/delkin-devices-memory-cards
+- news | No Film School | 2026-12-18 | What Lifetime's Holiday Thrillers Can Teach You About Plot Logic | https://nofilmschool.com/lifetime-christmas-thriller-screenwriting-lessons
+- news | PetaPixel | 2026-12-18 | Polaroid Will Open a Brand New Manufacturing Plant Next Month | https://petapixel.com/2026/12/18/polaroid-will-open-a-brand-new-manufacturing-plant-next-month/
+- news | PetaPixel | 2026-12-18 | One of Kubrick’s Ultra-Rare Zeiss 50mm f/0.7 Lenses Could Fetch Nearly $200K at Auction | https://petapixel.com/2026/12/18/one-of-kubricks-ultra-rare-zeiss-50mm-f-0-7-lenses-could-fetch-nearly-200k-at-auction/
+- news | PetaPixel | 2026-12-18 | Hubble Captures Supernova Lighting Up Distant Spiral Galaxy | https://petapixel.com/2026/12/18/hubble-captures-supernova-lighting-up-distant-spiral-galaxy/
+- news | PetaPixel | 2026-12-18 | How Photographer Steven Madow Captured a Year of Rocket Launches in One Photo | https://petapixel.com/2026/12/18/how-photographer-steven-madow-captured-a-year-of-rocket-launches-in-one-photo/
+- news | PetaPixel | 2026-12-18 | Faster and Lighter: The Engineering Inside Hasselblad’s XCD 1,7/65E | https://petapixel.com/2026/12/18/faster-and-lighter-the-engineering-inside-hasselblads-xcd-17-65e/
+- news | PetaPixel | 2026-12-18 | PetaPixel’s Bold Camera Predictions for 2027 | https://petapixel.com/2026/12/18/petapixels-bold-camera-predictions-for-2027/
+- news | PetaPixel | 2026-12-18 | 25 Last-Minute Photography Gifts for Every Budget | https://petapixel.com/2026/12/18/25-last-minute-photography-gifts-for-every-budget/
+- news | PetaPixel | 2026-12-18 | If You Haven’t Tried Ilford HP5 Plus, You Should: It’s as Simple as That | https://petapixel.com/2026/12/18/if-you-havent-tried-ilford-hp5-plus-you-should-its-as-simple-as-that/
+- news | PetaPixel | 2026-12-18 | A Student Engineer Designed a Matching Grip for Nikon’s Beloved F3 Film Camera | https://petapixel.com/2026/12/18/a-student-engineer-designed-a-matching-grip-for-nikons-beloved-f3-film-camera/
+- news | PetaPixel | 2026-12-18 | SmallRig Says Its New 2-in-1 Camera Strap Holds 198 Pounds | https://petapixel.com/2026/12/18/smallrig-says-its-new-2-in-1-camera-strap-holds-198-pounds/
+- news | ProVideo Coalition | 2026-12-18 | Digital Heaven Launches CaptionMaster Mac App for Open and Closed Captions | https://www.provideocoalition.com/digital-heaven-captionmaster-mac-captioning-app/
+- news | ProVideo Coalition | 2026-12-18 | Halide 3.5 for iPhone: new release built without any AI | https://www.provideocoalition.com/halide-3-5-for-iphone-new-release-built-without-any-ai/
+- news | Videomaker | 2026-12-18 | How AI and Online Video Tools Are Changing the Way We Create Content | https://www.videomaker.com/sponsored/how-ai-and-online-video-tools-are-changing-the-way-we-create-content/
+- news | デジカメ Watch | 2026-12-18 | 岡嶋和幸の「あとで買う」 2,059点目：吸湿発熱素材で耳まで温かいキャップ - デジカメ Watch | https://dc.watch.impress.co.jp/docs/column/okajima/2166262.html
