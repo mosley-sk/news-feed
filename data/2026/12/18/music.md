@@ -1,4 +1,4 @@
-# music — 2026-12-18 (Tokyo) — 215 items
+# music — 2026-12-18 (Tokyo) — 219 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-17 | Play Kraftwerk-style robot vocals with STIMMVERK, a FREE synth for Windows | https://bedroomproducersblog.com/2026/12/17/stimmverk-vocal-synth/
@@ -165,6 +165,7 @@
 - news | MusicRadar | 2026-12-18 | “Masters of their craft”: Jam and Lewis to be honoured by Recording Academy during Grammys week | https://www.musicradar.com/artists/producers-engineers/masters-of-their-craft-jimmy-jam-and-terry-lewis-to-be-honoured-by-recording-academy-during-grammys-week
 - news | MusicRadar | 2026-12-18 | My Bloody Valentine engineer Guy Fixsen reflects on 35 years of Loveless | https://www.musicradar.com/artists/i-had-this-sense-that-it-was-like-working-with-the-beatles-my-bloody-valentine-engineer-guy-fixsen-reflects-on-35-years-of-loveless
 - news | MusicRadar | 2026-12-18 | "He could release four albums now": Noel Gallagher has written over 50 new songs. But not for Oasis | https://www.musicradar.com/artists/guitarists/noel-gallagher-has-written-over-50-new-songs-but-not-for-oasis
+- news | MusicRadar | 2026-12-18 | Merry Quizmas Everybody! It's MusicRadar's Quiz of the Week #35! | https://www.musicradar.com/artists/merry-quizmas-everybody-its-musicradars-quiz-of-the-week-35
 - news | MusicTech | 2026-12-18 | Save up to 33% on Avid Pro Tools in the End of Year savings, giving you everything you need to make serious music | https://musictech.com/news/gear/avid-pro-tools-2026-sale/
 - news | MusicTech | 2026-12-18 | Aphex Twin is releasing his first ever biography in 2027 | https://musictech.com/news/music/aphex-twin-biography/
 - news | Pitchfork album reviews | 2026-12-18 | MACHIKO | https://pitchfork.com/reviews/albums/joyce-wrice-machiko/
@@ -206,11 +207,14 @@
 - news | Rekkerd | 2026-12-18 | Current State Audio releases CSA-424 4-track cassette recorder | https://rekkerd.org/current-state-audio-releases-csa-424-4-track-cassette-recorder/
 - news | Rekkerd | 2026-12-18 | Salone Beats releases SLB Key Pro key and tempo detection plugin | https://rekkerd.org/salone-beats-releases-slb-key-pro-key-and-tempo-detection-plugin/
 - news | Rekkerd | 2026-12-18 | FREE: MS Widener 2.0 mid/side stereo widener plugin by ModulTone | https://rekkerd.org/free-ms-widener-2-0-mid-side-stereo-widener-plugin-by-modultone/
+- news | Rekkerd | 2026-12-18 | Dropshot Audio updates Smackbox V2 drum synthesizer and beat machine to v2.0 | https://rekkerd.org/dropshot-audio-updates-smackbox-v2-drum-synthesizer-and-beat-machine-to-v2-0/
 - news | Rekkerd | 2026-12-18 | Spitfire Audio announces Winter Sale with up to 80% OFF | https://rekkerd.org/spitfire-audio-winter-sale-libraries-bundles/
 - news | Rekkerd | 2026-12-18 | 2026-51 Round-Up: Free vocal chains, hybrid synths, amp sims & more | https://rekkerd.org/2026-51-round-up-free-vocal-chains-hybrid-synths-amp-sims-more/
 - news | Rekkerd | 2026-12-18 | VST Alarm Xmas Deal: 45-in-1 Mega Bundle 2026 by Red Sounds | https://rekkerd.org/red-sounds-mega-bundle-2026-on-sale/
 - news | Rekkerd | 2026-12-18 | BLEASS Arpeggiator creative MIDI arp plugin on sale for $29 USD | https://rekkerd.org/bleass-arpeggiator-creative-midi-arp-plugin-sale/
 - news | Rekkerd | 2026-12-18 | Flash Sale: Spellbound cinematic magic sound effects library on sale for $19 USD | https://rekkerd.org/brin-sound-spellbound-cinematic-magic-sound-effects-library-on-sale-at-soundmorph/
+- news | Rekkerd | 2026-12-18 | DyVision Works releases Video Tape Emulator 2 VHS audio plugin for Windows | https://rekkerd.org/dyvision-works-releases-video-tape-emulator-2-vhs-audio-plugin-for-windows/
+- news | Rekkerd | 2026-12-18 | Sonora Cinematic releases The Bass for Soundbox + Winter Sale launched | https://rekkerd.org/sonora-cinematic-releases-the-bass-for-soundbox-winter-sale-launched/
 - news | Synth Anatomy | 2026-12-17 | Waldorf Lector 2: the synth and vocoder plugin gets a major overhaul | https://synthanatomy.com/2026/12/waldorf-lector-2-the-synth-and-vocoder-plugin-gets-a-major-overhaul.html
 - news | Synth Anatomy | 2026-12-17 | Native Instruments Massive XL: update 2.1 adds MPE support and more | https://synthanatomy.com/2026/12/native-instruments-massive-xl-review-flagship-wavetable-synth.html
 - news | Synth Anatomy | 2026-12-17 | GS-Music bree6: the Four Octaves Edition of the analog polysynth is available now | https://synthanatomy.com/2026/12/gs-music-bree6-the-analog-polysynth-gets-a-four-octaves-edition.html

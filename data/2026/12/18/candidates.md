@@ -1,10 +1,10 @@
 # Candidates — 2026-12-18 (Tokyo) — last 24h
-# 2052 items collected, 2031 after mutes, 1841 distinct stories; top stories per section below.
+# 2081 items collected, 2059 after mutes, 1868 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (282 stories)
+## world (296 stories)
 - 7.0 | news | 5 sources: New York Times World; France 24; Japan Today; The Japan Times +1 | 2026-12-18 | Can British Prime Minister Andy Burnham bring growth if he can't spell it? | https://www.france24.com/en/tv-shows/press-review/20261218-can-british-prime-minister-andy-burnham-bring-growth-if-he-can-t-spell-it
   > PRESS REVIEW – Friday, December 18: Britain's front pages dissect Prime Minister Andy Burnham's ten-year plan, from free bus fares to replacing the House of Lords. Also, The Economist has chosen its most improved country of the year. Plus, an unusual Christmas card campaign from police in Bedfordshire has seen results.
   also: https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html https://www.france24.com/en/europe/20261217-uk-pm-burnham-presents-plan-to-scrap-700-year-old-house-of-lords
@@ -62,7 +62,7 @@
 - 4.0 | news | 1 sources: Japan Today | 2026-12-18 | Two men flee with gold worth ¥40 mil from Tokyo coffee shop | https://japantoday.com/category/crime/two-men-flee-with-gold-worth-%C2%A540-mil-from-tokyo-coffee-shop
   > Two men stole gold worth 40 million yen during a business transaction at a cafe in Tokyo on Thursday. According to police, the incident occurred at around 6…
 
-## markets (132 stories)
+## markets (136 stories)
 - 6.5 | news | 2 sources: CNBC Top News; Mashable | 2026-12-17 | 'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel | https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html
   > Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.
   also: https://mashable.com/tech/howard-lutnick-nvidia-hearing-congress-testimony
@@ -88,7 +88,7 @@
 - 4.0 | official | 1 sources: Federal Reserve press releases | 2026-12-17 | Federal Reserve Board issues enforcement action with former employee of Heritage State Bank | https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm
   also: https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm
 
-## tech (280 stories)
+## tech (285 stories)
 - 6.5 | news | 2 sources: TechCrunch; Japan Today | 2026-12-17 | Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’ | https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/
   > Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.
   also: https://japantoday.com/category/world/commerce-secretary-lutnick-is-testifying-to-a-hostile-senate-seeking-answers-on-nvidia
@@ -238,7 +238,7 @@
 - 4.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-18 | Complete audio-to-lead-sheet transcription using modular and end-to-end approaches on the new SheetSage-A2LS dataset | https://arxiv.org/abs/2612.28192
   > Lead sheets compactly represent a song's melody, chords, and lyrics, yet no existing systems transcribe them completely. We introduce Audio-to-Lead-Sheet (A2LS) transcription, the task of transcribing melody notation, chords, and syllable-aligned lyrics from audio in a single pipeline. We also present SheetSage-A2LS, a dataset containing 5,919 popular music clips (37.5 hours) with real recordings…
 
-## music (182 stories)
+## music (186 stories)
 - 7.5 | news | 2 sources: KVR Audio top stories; Rekkerd | 2026-12-17 | Native Instruments releases Maschine+ OS 2.4 | https://www.kvraudio.com/news/native-instruments-releases-maschine-and-os-2-4-70649?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70649
   > Native Instruments has released Maschine+ OS 2.4 , an update for the standalone groovebox that adds an official MCP server. AI agents such as Claude can use it to build clips, templates and song starts on the device from plain-language requests. The MCP server can create clips, load instruments and control the transport and mixer, and an agent can demonstrate a feature live on the device. Native…
   also: https://rekkerd.org/native-instruments-launches-maschine-2-4-0-a-new-playground-for-creators-and-developers/

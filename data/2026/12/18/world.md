@@ -1,4 +1,4 @@
-# world — 2026-12-18 (Tokyo) — 336 items
+# world — 2026-12-18 (Tokyo) — 350 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-17 | Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia | https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss
@@ -114,6 +114,11 @@
 - news | Al Jazeera | 2026-12-18 | Why Iran is demanding compensation from five Arab countries over Iran war | https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss
 - news | Al Jazeera | 2026-12-18 | Israel strike on peacekeepers in Syria: What the investigation shows so far | https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss
 - news | Al Jazeera | 2026-12-18 | Baby’s death in Gaza highlights Israel’s restrictions on essential supplies | https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Liverpool vs Tottenham Hotspur: Premier League – Predictions, teams, form | https://www.aljazeera.com/sports/2026/12/18/liverpool-vs-tottenham-hotspur-premier-league-predictions-teams-form?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | IPL vs PSL: The battle for cricket’s biggest stars | https://www.aljazeera.com/video/newsfeed/2026/12/18/ipl-vs-psl-the-battle-for-crickets-biggest-stars?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Garbage piles up in Beirut amid Hezbollah protests | https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Al Jazeera tracks growth of Israeli weapons factories overseas | https://www.aljazeera.com/video/newsfeed/2026/12/18/al-jazeera-tracks-growth-of-israeli-weapons-factories-overseas?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Marseille ordered to play European games in empty stadium over fan violence | https://www.aljazeera.com/sports/2026/12/18/marseille-ordered-to-play-european-games-in-empty-stadium-over-fan-violence?traffic_source=rss
 - news | BBC Asia | 2026-12-17 | Philippines' Sara Duterte has been impeached - what happens next? | https://www.bbc.co.uk/news/videos/cr20vvnp85nzo?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-17 | US lawmakers vote to ban Chinese vehicle sales until 2042 | https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-18 | Japan lifts interest rate again, ending the year with most hikes since 1989 | https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss
@@ -146,10 +151,13 @@
 - news | BBC World | 2026-12-18 | Sara Duterte says she accepts verdict ousting her as Philippines Vice President | https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-18 | Anthropic unveils hundreds of potential biological AI discoveries | https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-18 | Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed | https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-18 | Kanye West settles lawsuit over house music sample on Donda 2 | https://www.bbc.co.uk/news/articles/ck62ppp9w4evo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-18 | At least 14 migrants dead as dinghy hits rocks off Italian island | https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-18 | Eight people die as floods hit Tanzania's main city | https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-18 | Justin Timberlake tells documentary he was abused as a toddler | https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-18 | German states back commission to assess possible AfD ban | https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-18 | Ukraine strikes Russian bridge to Crimea, Moscow-installed official says | https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-18 | US fans enjoy 'Dunesday' as blockbuster films released on same day | https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-16 | Could Trump push for military intervention in Cuba? | https://www.dw.com/en/could-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-17 | South African refugees in US live between hope and regret | https://www.dw.com/en/south-african-refugees-in-us-live-between-hope-and-regret/a-80247126?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-17 | Is China's AI boom starting to show signs of being a bubble? | https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-world-4025-rdf
@@ -231,6 +239,9 @@
 - news | France 24 | 2026-12-18 | FRANCE 24 speaks to Prajakta Koli on the end of 'Emily in Paris' | https://www.france24.com/en/video/20261218-france-24-speaks-to-prajakta-koli-on-the-end-of-emily-in-paris
 - news | France 24 | 2026-12-18 | UN races to replace Guterres as deadline to appoint new leader looms | https://www.france24.com/en/americas/20261218-un-races-to-replace-guterres-as-deadline-to-appoint-new-leader-looms
 - news | France 24 | 2026-12-18 | 'Shared success': Ukraine, Moldova reach milestone in EU accession bids | https://www.france24.com/en/europe/20261218-shared-success-ukraine-moldova-reach-milestone-in-eu-accession-bids
+- news | France 24 | 2026-12-18 | "Music heals, explosions kill": Raving in a warzone | https://www.france24.com/en/video/20261218-music-heals-explosions-kill-raving-in-a-warzone
+- news | France 24 | 2026-12-18 | Click smart, stay safe! How the EU is protecting consumers | https://www.france24.com/en/tv-shows/talking-europe/20261218-click-smart-stay-safe-how-the-eu-is-protecting-consumers
+- news | France 24 | 2026-12-18 | 'We need a shield for our operations in the EU': International Criminal Court judge Guillou | https://www.france24.com/en/tv-shows/talking-europe/20261218-we-need-a-shield-for-our-operations-in-the-eu-international-criminal-court-judge-guillou
 - news | NPR World | 2026-12-17 | Amid U.S. pressure, Cuba agrees to release over 700 prisoners | https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners
 - news | NPR World | 2026-12-17 | Is Cuba next? Trump ramps up pressure on Havana | https://www.npr.org/2026/12/17/nx-s1-6081561/cuba-us-venezuela-castro-trump-rubio
 - news | NPR World | 2026-12-17 | Four states are suing AI giants. New Mexico's attorney general explains why | https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez
@@ -333,6 +344,9 @@
 - news | The Guardian World | 2026-12-18 | Cornwall pub that inspired Daphne du Maurier novel at threat of closure after customer complaint | https://www.theguardian.com/uk-news/2026/dec/18/cornwall-pub-jamaica-inn-daphne-du-maurier-closure-threat-customer-complaint
 - news | The Guardian World | 2026-12-18 | Britain can’t be a ‘museum state’, says PM as he denies rift with king over Lords reform – UK politics live | https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates
 - news | The Guardian World | 2026-12-18 | Attempt to widen eligibility of Australia’s PBS subsidy for weight loss drug Wegovy rejected | https://www.theguardian.com/science/2026/dec/19/glp-1-drugs-obesity-weight-loss-wegovy-rejected
+- news | The Guardian World | 2026-12-18 | Recent bans over lobbying rules puts behaviour of peers at heart of Lords debate | https://www.theguardian.com/politics/2026/dec/18/bans-lobbying-rules-behaviour-peers-heart-of-lords-debate
+- news | The Guardian World | 2026-12-18 | Union accuses ministers of going back on plan to give BBC staff place on the board | https://www.theguardian.com/media/2026/dec/18/union-accuses-ministers-of-going-back-on-plan-to-give-bbc-staff-place-on-the-board
+- news | The Guardian World | 2026-12-18 | German states appoint working group to examine banning the AfD | https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd
 - official | UN News | 2026-12-17 | Security Council LIVE: From Golan to Gaza, Middle East remains on edge | https://news.un.org/feed/view/en/story/2026/12/1169019
 - official | UN News | 2026-12-17 | UN rights chief warns of humanitarian catastrophe in besieged Taiz | https://news.un.org/feed/view/en/story/2026/12/1169020
 - official | UN News | 2026-12-17 | Security Council LIVE: Bringing peacekeepers’ killers to justice | https://news.un.org/feed/view/en/story/2026/12/1169024

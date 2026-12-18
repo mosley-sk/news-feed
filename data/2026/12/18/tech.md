@@ -1,4 +1,4 @@
-# tech — 2026-12-18 (Tokyo) — 306 items
+# tech — 2026-12-18 (Tokyo) — 313 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-17 | Give the Gift of Independent Tech Journalism | https://www.404media.co/give-the-gift-of-independent-tech-journalism/
@@ -7,6 +7,7 @@
 - news | 404 Media | 2026-12-17 | Gift Subscription Discount and a Very Sloppy Doomsday | https://www.404media.co/gift-subscription-discount-and-a-very-sloppy-doomsday/
 - news | 404 Media | 2026-12-17 | Podcast: Meta’s Secret Plan to Destroy Millions of Books to Train AI | https://www.404media.co/podcast-metas-secret-plan-to-destroy-millions-of-books-to-train-ai/
 - news | 404 Media | 2026-12-17 | A Physicist Investigated the Christmas Story by Simulating Millions of Astronomical Objects. This Is What He Found. | https://www.404media.co/christmas-story-astronomical-objects-study/
+- news | 404 Media | 2026-12-18 | South Carolina County Bypasses Moratorium, Approves 3 New Data Centers | https://www.404media.co/south-carolina-county-bypasses-moratorium-approves-3-new-data-centers/
 - news | Ars Technica | 2026-12-17 | Open models had a moment this year: Here's what you need to know about them. | https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/
 - news | Ars Technica | 2026-12-17 | ESA member states approve 1% of funding required for human spaceflight program | https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/
 - news | Ars Technica | 2026-12-17 | Science Corp. is making a "living" brain implant | https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/
@@ -160,6 +161,7 @@
 - news | Techmeme | 2026-12-18 | Documents: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream (CNBC) | https://www.techmeme.com/261218/p12#a261218p12
 - news | Techmeme | 2026-12-18 | TP-Link Systems changes its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers (Jess Weatherbed/The Verge) | https://www.techmeme.com/261218/p13#a261218p13
 - news | Techmeme | 2026-12-18 | Sources: a wave of AI-linked cyber attacks has affected ~40 state unemployment offices, forcing states to suspend unemployment checks to tens of thousands (Wall Street Journal) | https://www.techmeme.com/261218/p14#a261218p14
+- news | Techmeme | 2026-12-18 | Filing: Anthropic's UK workers earned ~£1.2M on average in 2025, over double the 2024 figure, mostly from stock-based payments; UK headcount grew from 43 to 103 (Neil Callanan/Bloomberg) | https://www.techmeme.com/261218/p15#a261218p15
 - news | The Register | 2026-12-16 | AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit | https://www.theregister.com/legal/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165
 - news | The Register | 2026-12-17 | Kids' card details caught up in HyperJar payment processor breach | https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049
 - news | The Register | 2026-12-17 | Windows kept orphaned notification icons hanging around to shame badly behaved apps | https://www.theregister.com/offbeat/2026/12/17/windows-kept-orphaned-notification-icons-hanging-around-to-shame-badly-behaved-apps/5317074
@@ -195,6 +197,7 @@
 - news | The Register | 2026-12-18 | Three UK councils suffer disruption amid suspected NemesIIS fallout | https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639
 - news | The Register | 2026-12-18 | 'Techflation' will swallow much of next year's IT budget increases | https://www.theregister.com/on-prem/2026/12/18/techflation-will-swallow-much-of-next-years-it-budget-increases/5317619
 - news | The Register | 2026-12-18 | Qualcomm puts Alphawave jobs on the chopping block a year after $2.4B takeover | https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696
+- news | The Register | 2026-12-18 | 1Password to ditch corporate Linux devices after bogus job interview led to breach | https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662
 - news | The Verge | 2026-12-17 | Google is limiting Search results for users who aren’t signed in | https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in
 - news | The Verge | 2026-12-17 | Tesla spent 2026 quietly quitting the car business | https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab
 - news | The Verge | 2026-12-17 | Your Govee smart Christmas lights could have given a hacker your home address | https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks
@@ -222,6 +225,9 @@
 - news | The Verge | 2026-12-18 | Rivian thinks it can shrink Tesla’s self-driving lead — here’s how | https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day
 - news | The Verge | 2026-12-18 | Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’ | https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses
 - news | The Verge | 2026-12-18 | Silksong’s first expansion feels like a grand pirate adventure | https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review
+- news | The Verge | 2026-12-18 | Leaked specs reveal a better processor and battery life for the Google Pixel 11a | https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak
+- news | The Verge | 2026-12-18 | The first live-action Zelda movie footage is coming next week | https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date
+- news | The Verge | 2026-12-18 | The Snap Specs are a disaster | https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses
 - news | Wired | 2026-12-17 | These Couples Therapists Think AI Can Help Solve Your Relationship Crisis | https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/
 - news | Wired | 2026-12-17 | ‘Dune: Part Three’ Is Fan Fiction. And That’s a Good Thing | https://www.wired.com/story/dune-part-three-is-fan-fiction-and-thats-a-good-thing/
 - news | Wired | 2026-12-17 | Dell XPS 13 vs. MacBook Air: More Similar Than You Might Think | https://www.wired.com/story/dell-xps-13-vs-macbook-air/
@@ -247,6 +253,7 @@
 - news | Wired | 2026-12-18 | The Best Internet and Cell Phone Bundles (2026) | https://www.wired.com/story/best-internet-and-cell-phone-bundles/
 - news | Wired | 2026-12-18 | The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert | https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis/
 - news | Wired | 2026-12-18 | Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting | https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/
+- news | Wired | 2026-12-18 | My Favorite Stick Vac, the Levoit VortexIQ Pro, Is 50% Off | https://www.wired.com/story/levoit-vortexiq-pro-cordless-vacuum-deal/
 - preprint | arXiv cs.RO (robotics) | 2026-12-18 | Offline Abstract World Model for Autonomous Racing from LiDAR | https://arxiv.org/abs/2612.27239
 - preprint | arXiv cs.RO (robotics) | 2026-12-18 | Online Predictive Coding for Adaptive Shape Control of Soft Robots | https://arxiv.org/abs/2612.27250
 - preprint | arXiv cs.RO (robotics) | 2026-12-18 | AnchorNav: Long-Horizon 3D Game Navigation with Persistent Memory and Waypoint-Conditioned Control | https://arxiv.org/abs/2612.27251

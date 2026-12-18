@@ -1,4 +1,4 @@
-# markets — 2026-12-18 (Tokyo) — 141 items
+# markets — 2026-12-18 (Tokyo) — 145 items
 # kind | source | published | title | link
 
 - news | CNBC Finance | 2026-12-17 | Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why | https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html
@@ -74,6 +74,10 @@
 - news | CNBC Top News | 2026-12-18 | Stocks making the biggest moves premarket: Nike, Micron, Progress Software & more | https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html
 - news | CNBC Top News | 2026-12-18 | Our top 10 things to watch in the stock market Friday | https://www.cnbc.com/investingclub/2026/12/18/our-top-10-things-to-watch-in-the-stock-market-friday.html
 - news | CNBC Top News | 2026-12-18 | Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz | https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html
+- news | CNBC Top News | 2026-12-18 | Inside Wealth: Family offices butt heads as they try to boost headcount | https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html
+- news | CNBC Top News | 2026-12-18 | Copper price forecast for 2027: Can the metals market's fading AI trade rally? | https://www.cnbc.com/2026/12/18/copper-price-forecast.html
+- news | CNBC Top News | 2026-12-18 | CNBC Sport: Inside the intensive training NFL players endure — for second careers in broadcasting | https://www.cnbc.com/2026/12/18/inside-the-training-nfl-players-endure-for-careers-in-broadcasting.html
+- news | CNBC Top News | 2026-12-18 | New York Fed President Williams says AI-driven inflation likely will require higher interest rates | https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html
 - official | ECB press | 2026-12-17 | Monetary policy decisions | https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html
 - official | ECB press | 2026-12-17 | Christine Lagarde, Boris Vujčić: Monetary policy statement | https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html
 - official | ECB press | 2026-12-18 | ECB wage tracker at 2.7% in 2027 | https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html
