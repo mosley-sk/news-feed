@@ -1,4 +1,4 @@
-# markets — 2026-12-19 (Tokyo) — 36 items
+# markets — 2026-12-19 (Tokyo) — 37 items
 # kind | source | published | title | link
 
 - news | CNBC Finance | 2026-12-18 | Prediction market odds of Lutnick leaving Commerce fall after Senate hearing | https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html
@@ -22,6 +22,7 @@
 - news | CNBC Top News | 2026-12-18 | Anthropic soars 12% to close above $2 trillion market cap for the first time | https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html
 - news | CNBC Top News | 2026-12-18 | Jim Cramer’s guide to investing: two lessons every investor should learn | https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html
 - news | CNBC Top News | 2026-12-18 | U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid | https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html
+- news | CNBC Top News | 2026-12-19 | Countries are racing to build small nuclear reactors. They disagree on who should pay | https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html
 - news | MarketWatch Top Stories | 2026-12-18 | Here’s the setup for tech stocks to rally through the end of the year | https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-18 | Why the classic 60/40 portfolio is still doing its job, even when the market gets messy | https://www.marketwatch.com/story/why-the-classic-60-40-portfolio-is-still-doing-its-job-even-when-the-market-gets-messy-56fd1517?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-18 | This app gives strangers a veto over your impulse buys. More than 1 million users have signed up. | https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories

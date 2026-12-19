@@ -1,4 +1,4 @@
-# music — 2026-12-19 (Tokyo) — 51 items
+# music — 2026-12-19 (Tokyo) — 53 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-18 | IK Multimedia’s $99.99 LO-FI Punch plugin is FREE with a newsletter signup | https://bedroomproducersblog.com/2026/12/18/ik-multimedias-lofi-punch/
@@ -33,6 +33,7 @@
 - news | KVR new plugins & apps | 2026-12-18 | Superlover Music Labs SUPERFREAK | https://www.kvraudio.com/product/superfreak-by-superlover-music-labs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42596
 - news | KVR new plugins & apps | 2026-12-19 | Queen Sighs YM RAVELINE | https://www.kvraudio.com/product/ym-raveline-by-queen-sighs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42597
 - news | KVR new plugins & apps | 2026-12-19 | marcel s. r. o. the kluc | https://www.kvraudio.com/product/the-kluc-by-marcel-s-r-o?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42598
+- news | KVR new plugins & apps | 2026-12-19 | Black Track Audio EXO PROXY | https://www.kvraudio.com/product/exo-proxy-by-black-track-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42599
 - news | Music Business Worldwide | 2026-12-18 | EMPIRE sues Create Music Group over Lucki recordings, alleging willful copyright infringement | https://www.musicbusinessworldwide.com/empire-sues-create-music-group-over-lucki-recordings-alleging-willful-copyright-infringement/
 - news | Music Business Worldwide | 2026-12-18 | The MBW Podcast: Sir Lucian Grainge, Reservoir, Frank Sinatra, Moneyballing | https://www.musicbusinessworldwide.com/the-mbw-podcast-sir-lucian-grainge-reservoir-frank-sinatra-and-moneyballing/
 - news | Music Business Worldwide | 2026-12-18 | Universal sues mushroom coffee brand Ryze over ‘hundreds’ of unlicensed uses of its music in social media ads | https://www.musicbusinessworldwide.com/universal-music-sues-mushroom-coffee-brand-ryze-over-hundreds-of-unlicensed-uses-of-its-music-in-social-media-ads/
@@ -40,6 +41,7 @@
 - news | MusicRadar | 2026-12-18 | Kanye West and Marshall Jefferson settle lawsuit over uncleared Move Your Body sample | https://www.musicradar.com/artists/producers-engineers/kanye-west-settles-lawsuit-over-uncleared-move-your-body-sample
 - news | MusicRadar | 2026-12-18 | “Heartbroken”: Sex Pistols cancel final dates of their (final?) tour | https://www.musicradar.com/artists/shows-festivals/heartbroken-sex-pistols-cancel-final-dates-of-their-final-tour
 - news | MusicTech | 2026-12-18 | Work remotely with collaborators in Ableton in realtime with new tool, SameSet | https://musictech.com/news/gear/sameset-ableton-live/
+- news | Pitchfork album reviews | 2026-12-19 | Wildflower | https://pitchfork.com/reviews/albums/joanne-robertson-wildflower/
 - news | Rekkerd | 2026-12-18 | BLEASS Granulizer granular texture effect plugin on sale for $29 USD | https://rekkerd.org/bleass-granulizer-granular-texture-effect-plugin-sale/
 - news | Rekkerd | 2026-12-18 | KV331 Audio releases SynthMaster 3.5 with a brand new customizable UI/UX | https://rekkerd.org/kv331-audio-releases-synthmaster-3-5-with-a-brand-new-customizable-ui-ux/
 - news | Rekkerd | 2026-12-18 | Cableguys Winter Sale: Save on ShaperBox 3, Cableguys Bundle & more | https://rekkerd.org/snapback-shaperbox-3-cableguys-bundle-winter-sale/

@@ -1,12 +1,22 @@
-# proaudio — 2026-12-19 (Tokyo) — 9 items
+# proaudio — 2026-12-19 (Tokyo) — 19 items
 # kind | source | published | title | link
 
+- news | DTMステーション | 2026-12-19 | Addictive Drumsがv2.10へ。新Coreキットと250以上のプリセットを収録し、DB-30譲りのMaster Busを新搭載 | https://www.dtmstation.com/archives/82886.html
 - news | FOH | 2026-12-18 | DirectOut PRODIGY.MP Anchors Drive Rack for Rick Astley’s Swinging Christmas at Royal Albert Hall | https://fohonline.com/newsroom/international-news/directout-prodigy-mp-anchors-drive-rack-for-rick-astleys-swinging-christmas-at-royal-albert-hall/
 - news | FOH | 2026-12-18 | Solotech and L-Acoustics Support a Premier League First | https://fohonline.com/featured/solotech-and-l-acoustics-support-a-premier-league-first/
 - news | FOH | 2026-12-18 | Theatr Clwyd Upgrades with EM Acoustics | https://fohonline.com/featured/theatr-clwyd-upgrades-with-em-acoustics/
 - news | FOH | 2026-12-18 | Big Thief’s Engineers Get Big Assist from DiGiCo Quantum326 Pulse | https://fohonline.com/featured/big-thiefs-engineers-get-big-assist-from-digico-quantum326-pulse/
 - news | FOH | 2026-12-18 | Ear-Goes Earplugs | https://fohonline.com/blogs/new-gear/ear-goes-earplugs/
+- news | FOH | 2026-12-19 | DAD Enhances Thunder | Core, Penta and AX32 Product Lines | https://fohonline.com/blogs/new-gear/dad-enhances-thunder-core-penta-and-ax32-product-lines/
+- news | FOH | 2026-12-19 | Tunisia’s Fabrika Festival Featured KV2 Audio Systems | https://fohonline.com/featured/tunisias-fabrika-festival-featured-kv2-audio-systems/
+- news | Mix via Google News | 2026-09-21 | dBTechnologies Launches Opera Nona 210, 212 Loudspeakers - Mixonline | https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUzV0dUhma1J5RmJsbDZXSW5fZ3QtbUJ5eWUtNVR2NmRLaTBfOVJSNkItN1dsMDVVaHNiWkJyLThVR0k1QUlXNkIxNHNnSkl2V0duc2x1ckF1cnVkS1g1eE5nQkpXOHpEbmg2OEYwQVZPX3NmXzF3dzRqdV9JRHRJLS0yZVhSSTZ3SGl4MENieGFjWW5QMG1PZmQtQ0RkWGpBaDk4NnNrYkQ1QQ?oc=5
+- news | Mix via Google News | 2026-12-18 | Protected: HEADLINE TO BE REPLACED - Mixonline | https://news.google.com/rss/articles/CBMikgFBVV95cUxOMjlFUXQxd3Nobk5fMFJwRWJMU01SSkJvMTY3NUJmVjBzMmQ4bmQtM2kzZERZMWxEUG1xYjdRa1dlVDZWa3lOeXF0OGZ3Q2xfSk91RFlXdDZmZFpRR2NCV3NHbEVLOVJGRXpwUi1BVmNMbHhyaGtENi1hUm0xS3NMWmJyOFd3Q0xiYzNlaW5McFVwQQ?oc=5
+- news | Mix via Google News | 2026-12-18 | Verdant Sound cultivates a facility-wide creative environment with Genelec monitoring - Mixonline | https://news.google.com/rss/articles/CBMivAFBVV95cUxQZnhIV1hVR0kyZ2txWFZueVFockkzTG1wa2pDRmpfaHl1YjhfUmdjV25jRUZCSWpfQjVlRF9iV3lSV2hnS0VmMjI0dHpWaUlyQ0xZNDlLVjNldUlMVFVxVGQzbEJoVlVpeENqS2hVTnFPUXBaZml1VE5wend5N1FnNG8xUEFXUWhJbHFZclBFaThTSTY4VVcwQjAzTzBhNTV1Mm9PUE13UF9QLXd1QUNnbUxwbURlaDkzX3lwUw?oc=5
+- news | Mix via Google News | 2026-12-18 | Classic Tracks: Weather Report’s “Birdland” - Mixonline | https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1EzSURPN2lyajVUYnhWY20yQmxaXy10NUFiUXFoX1VxQUIwY3NqVHdkeWloUHFmSkRtVVBlbHNZMTZCN0NYS3ZrSW9XaFNnVkJubHpHLXNGdXdwS1FmMnhKNlpMcHdpTVRoWjFNQVdtRGd1Q0tLUlpuZXBLal90Yg?oc=5
 - blog | REAPER Tips | 2026-12-18 | The Best Way to Explore NAM Is Here | https://reapertips.com/post/namstage-best-way-to-explore-nam
 - news | Synthtopia | 2026-12-18 | Slate Digital Introduces Sirocco Rack Creative Effects Plug-In | https://www.synthtopia.com/content/2026/12/18/slate-digital-introduces-sirocco-rack-creative-effects-plug-in/
 - news | Synthtopia | 2026-12-18 | Red Mirror Audio COVEN Combines Seven Synthesis Engines In A Modular Software Synth | https://www.synthtopia.com/content/2026/12/18/red-mirror-audio-coven-combines-seven-synthesis-engines-in-a-modular-software-synth/
 - news | Synthtopia | 2026-12-18 | Slooply Sample ID Finds Where Your Samples & Loops Appear in Released Music | https://www.synthtopia.com/content/2026/12/18/slooply-sample-id-finds-where-your-samples-loops-appear-in-released-music/
+- news | Synthtopia | 2026-12-19 | JamesOS 1.0 Turns The M-VAVE FM-1 Into A Plaits-Powered Groovebox | https://www.synthtopia.com/content/2026/12/18/jamesos-1-0-turns-the-m-vave-fm-1-into-a-plaits-powered-groovebox/
+- news | Synthtopia | 2026-12-19 | Mewlure Is A Free One-Knob Ambient Reverb Plug-In | https://www.synthtopia.com/content/2026/12/18/mewlure-is-a-free-one-knob-ambient-reverb-plug-in/
+- news | Synthtopia | 2026-12-19 | It’s mono, yo! Converts Sample Packs To Mono For Hardware Samplers | https://www.synthtopia.com/content/2026/12/18/its-mono-yo-converts-sample-packs-to-mono-for-hardware-samplers/

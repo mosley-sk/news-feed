@@ -1,4 +1,4 @@
-# japan — 2026-12-19 (Tokyo) — 53 items
+# japan — 2026-12-19 (Tokyo) — 57 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-18 | Strong rebuke of Trump's Epstein veto is a preview how his influence may wane as a lame duck | https://japantoday.com/category/features/opinions/a-strong-rebuke-of-trump%27s-epstein-veto-is-a-preview-how-his-influence-may-wane-as-a-lame-duck
@@ -42,6 +42,7 @@
 - news | Nikkei Asia |  | Japan weather agency warns snow in Tokyo area to cause disruptions | https://asia.nikkei.com/business/travel-leisure/japan-weather-agency-warns-snow-in-tokyo-area-to-cause-disruptions2
 - news | Nikkei Asia |  | Trump hints at possible meeting with North Korea's Kim next year | https://asia.nikkei.com/politics/international-relations/trump-hints-at-possible-meeting-with-north-korea-s-kim-next-year
 - news | Nikkei Asia |  | Myanmar's mushrooming private schools face tighter regulations | https://asia.nikkei.com/business/education/myanmar-s-mushrooming-private-schools-face-tighter-regulations
+- news | Nikkei Asia |  | Japan's Aeon to install perovskite solar cells on shopping centers | https://asia.nikkei.com/business/energy/japan-s-aeon-to-install-perovskite-solar-cells-on-shopping-centers
 - news | The Japan Times | 2026-12-18 | Chiikawa and ‘Hormuz shock’ top 2026’s sumo-style consumer rankings | https://www.japantimes.co.jp/life/2026/12/19/lifestyle/hit-products-2026-chiikawa-hormuz-banzuke-nikkei/
 - news | The Japan Times | 2026-12-18 | Strong Hokkaido quake prompts rare advisory for subsequent temblor | https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/
 - news | The Japan Times | 2026-12-19 | Yen slips as BOJ’s Ueda struggles to ‘out-hawk’ Fed | https://www.japantimes.co.jp/business/2026/12/19/markets/yen-slips-boj-ueda-fed/
@@ -54,3 +55,6 @@
 - news | The Japan Times | 2026-12-19 | Trump’s grip on Republicans weakened by Epstein veto | https://www.japantimes.co.jp/news/2026/12/19/world/politics/trump-republicans-weakened-epstein-veto/
 - news | The Japan Times | 2026-12-19 | Bernie? Ro? U.S. progressives scour for presidential candidate after AOC chooses Senate. | https://www.japantimes.co.jp/news/2026/12/19/world/politics/us-progressives-presidential-candidate/
 - news | The Japan Times | 2026-12-19 | Trump threatens to pull U.S. troops from South Korea over trade deficit | https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/
+- news | The Japan Times | 2026-12-19 | Trump says to meet North Korea’s Kim ‘sometime next year’ | https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-north-korea-kim-next-year/
+- news | The Japan Times | 2026-12-19 | BYU knocks off defending champion Indiana to open College Football Playoff | https://www.japantimes.co.jp/sports/2026/12/19/more-sports/byu-beats-indiana-cfp/
+- news | The Japan Times | 2026-12-19 | Whitecaps capture first MLS Cup title amid uncertainty about team’s future | https://www.japantimes.co.jp/sports/2026/12/19/soccer/whitecaps-win-mls-cup/

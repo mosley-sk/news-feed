@@ -1,4 +1,4 @@
-# film — 2026-12-19 (Tokyo) — 27 items
+# film — 2026-12-19 (Tokyo) — 38 items
 # kind | source | published | title | link
 
 - news | IndieWire | 2026-12-18 | Emmanuel Lubezki Braved Freezing Cold and Remote Locations to Shoot ‘The Revenant’ — but ‘Digger’ Was Even Harder | https://www.indiewire.com/features/craft/emmanuel-lubezki-digger-inarritu-interview-1235235467/
@@ -18,6 +18,12 @@
 - news | The Hollywood Reporter | 2026-12-18 | SAG-AFTRA Communications Chief Transitions to Advisory Role | https://www.hollywoodreporter.com/business/business-news/head-sag-aftra-communications-transitions-advisory-role-1236780442/
 - news | The Hollywood Reporter | 2026-12-18 | ‘Timberlake’: Where Was JC Chasez? Was Britney Spears Ever Contacted? Docuseries Director Responds to Burning Questions | https://www.hollywoodreporter.com/music/film-tv-music-news/justin-timberlake-doc-questions-jc-chasez-britney-spears-1236780370/
 - news | The Hollywood Reporter | 2026-12-18 | Kanye West Asked a Giant Robot Bianca Censori to Name His Next Album — and It Had Notes | https://www.hollywoodreporter.com/music/music-news/bianca-censori-robot-kanye-west-ye-next-album-title-1236780493/
+- news | The Hollywood Reporter | 2026-12-18 | ‘Survivor’ Season 51 Finalist Explains Method Behind “Weaponized Honesty” After Finale | https://www.hollywoodreporter.com/tv/tv-features/survivor-season-51-devin-way-finalist-interview-1236779619/
+- news | The Hollywood Reporter | 2026-12-18 | Why One ‘Survivor’ Season 51 Finalist Never Wanted to Be Taken Too Seriously | https://www.hollywoodreporter.com/tv/tv-features/survivor-season-51-finale-eric-macksoud-interview-1236779836/
+- news | The Hollywood Reporter | 2026-12-18 | Ahmanson Theatre Hosts Opening Night of ‘Christmas Carol Goes Wrong’: “Embrace the Chaos” | https://www.hollywoodreporter.com/lifestyle/arts/ahmanson-theatre-christmas-carol-goes-wrong-tickets-mischief-1236780490/
+- news | The Hollywood Reporter | 2026-12-18 | Three Questions With Burke Williams’ Chief of Treatments About Popular ULTRAfusion Facial | https://www.hollywoodreporter.com/lifestyle/lifestyle-news/burke-williams-treatments-massages-ultrafusion-facial-cost-1236780348/
+- news | The Hollywood Reporter | 2026-12-19 | Matt Damon Jokes He’s a Better Actor Than Ben Affleck, According to Netflix Analytics | https://www.hollywoodreporter.com/movies/movie-news/matt-damon-better-actor-ben-affleck-netflix-analytics-1236780553/
+- news | The Hollywood Reporter | 2026-12-19 | Skydance to Make ‘Halo’ Movie, ‘Warcraft’ TV Series | https://www.hollywoodreporter.com/movies/movie-news/skydance-halo-movie-warcraft-tv-series-1236780621/
 - news | Variety | 2026-12-18 | Here’s How to Watch 2026-2027 NCAA College Football Playoff Live Online | https://variety.com/2026/shopping/news/how-to-watch-2026-2027-ncaa-college-football-playoff-live-online-1236976266/
 - news | Variety | 2026-12-18 | Kate O’Flynn on the Terror of Getting a Mike Leigh Phone Call, ‘Tender Loving Care’ and Why She’s Game to Play a Bond Villain: ‘Put a Wig on Me. I’ll Do It All’ | https://variety.com/2026/film/awards/kate-oflynn-tender-loving-care-mike-leigh-bond-villain-1236978966/
 - news | Variety | 2026-12-18 | Kendrick Lamar, Dave Free Drop Out as Producers of New Movie From ‘South Park’ Creators Trey Parker and Matt Stone | https://variety.com/2026/film/news/kendrick-lamar-dave-free-exit-movie-south-park-trey-parker-matt-stone-1236979241/
@@ -28,3 +34,8 @@
 - news | Variety | 2026-12-18 | ‘Kingdom Hearts 4,’ ‘The Simpsons: Hit & Run’ Remake and More Big News From 2026 Game Awards | https://variety.com/2026/gaming/news/kingdom-hearts-4-simpsons-game-awards-announcements-roundup-1236976889/
 - news | Variety | 2026-12-18 | ‘Hawaii Five-O’ Star Chi McBride’s Cause of Death Revealed | https://variety.com/2026/tv/news/chi-mcbride-cause-of-death-hawaii-five-o-1236963939/
 - news | Variety | 2026-12-18 | ‘Beef’ Season 3 Is Currently Being Cast, Says Creator Lee Sung Jin | https://variety.com/2026/tv/columns/beef-season-3-lee-sun-jin-x-men-script-1236978925/
+- news | Variety | 2026-12-18 | SAG-AFTRA’s Top Spokesperson to Step Aside in February | https://variety.com/2026/film/news/sag-aftra-pam-greenwalt-spokesperson-step-aside-1236979394/
+- news | Variety | 2026-12-18 | Samuel L. Jackson Grills Marvel After Nick Fury Misses Out on ‘Avengers: Doomsday,’ ‘Endgame’ and More: ‘How the F— Did I Miss That?’ | https://variety.com/2026/film/news/samuel-l-jackson-marvel-avengers-doomsday-endgame-missing-nick-fury-1236979425/
+- news | Variety | 2026-12-19 | ‘The Watch: America’s Nuclear Mission’ Review: A Bracing Documentary Looks Behind the Curtain of America’s Nuclear Deterrence | https://variety.com/2026/film/reviews/the-watch-americas-nuclear-mission-review-1236979339/
+- news | Variety | 2026-12-19 | Skydance Expands Partnership With Xbox to Develop ‘Halo’ Movie and ‘Warcraft’ TV Show | https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656/
+- news | Variety | 2026-12-19 | Miike Takashi, Sato Sakichi’s Amnesia Crime-Comedy ‘The Chain of Roses’ Boarded by Low Light Films, Clip Unveiled (EXCLUSIVE) | https://variety.com/2026/film/news/miike-takashi-sato-sakichi-chain-of-roses-sales-clip-1236977982/

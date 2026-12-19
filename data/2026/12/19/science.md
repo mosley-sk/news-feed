@@ -1,4 +1,4 @@
-# science — 2026-12-19 (Tokyo) — 68 items
+# science — 2026-12-19 (Tokyo) — 87 items
 # kind | source | published | title | link
 
 - institute | MIT News (research) | 2026-12-18 | Quantum magnetic sensor enables navigation in GPS-denied environments | https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigation-in-gps-denied-environments-1218
@@ -11,8 +11,17 @@
 - journal | Nature | 2026-12-18 | European research funding under threat as ‘runner up’ schemes face budget cuts | https://www.nature.com/articles/d41586-026-03912-4
 - journal | Nature | 2026-12-18 | The super El Niño is spurring an ‘unprecedented’ surge of CO 2 in Earth’s atmosphere | https://www.nature.com/articles/d41586-026-04094-9
 - journal | Nature Communications | 2026-12-18 | Photocatalyzed tail-to-tail olefin cross-coupling | https://www.nature.com/articles/s41467-026-80605-6
+- journal | Nature Communications | 2026-12-19 | Disulfonated stilbene promotes exciton dissociation in cobalt single-atom COFs for photo-fenton-like water decontamination | https://www.nature.com/articles/s41467-026-80998-4
+- journal | Nature Communications | 2026-12-19 | Polarizable atomic multipoles for learning long-range electrostatics | https://www.nature.com/articles/s41467-026-79891-x
+- journal | Nature Communications | 2026-12-19 | Genome-wide dual mapping unveils novel self-cleaving ribozymes in the human genome | https://www.nature.com/articles/s41467-026-81245-6
+- journal | Nature Communications | 2026-12-19 | Scalable nanoengineering of large-area polyethylene films with uniformly high in-plane thermal conductivity via a homogeneous nanocrystalline skeleton | https://www.nature.com/articles/s41467-026-81291-0
+- journal | Nature Communications | 2026-12-19 | Dynamics of ribosomal RNA transcription and abundance in normal and leukemic hematopoiesis | https://www.nature.com/articles/s41467-026-81105-3
+- journal | Nature Communications | 2026-12-19 | Cu 2+ -mediated Pt 1 Cu nanocluster alloy for anaerobic photoconversion of propane | https://www.nature.com/articles/s41467-026-81157-5
+- journal | Nature Communications | 2026-12-19 | Multimodal modelling of the brain age gap reveals geographical disparities in healthy aging and cognitive decline | https://www.nature.com/articles/s41467-026-81131-1
+- journal | Nature Communications | 2026-12-19 | Synergistic electrolyte–negative electrode co-design for dendrite-free all-solid-state lithium metal batteries under low stack pressure | https://www.nature.com/articles/s41467-026-81238-5
 - news | New Scientist | 2026-12-18 | Fungus-infused wood glows in the dark | https://www.newscientist.com/article/2605303-fungus-infused-wood-glows-in-the-dark/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-18 | Claude conjectures have nothing to do with the big problems in biology | https://www.newscientist.com/article/2605591-claude-conjectures-have-nothing-to-do-with-the-big-problems-in-biology/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-19 | The latest mathpocalypse drop is a new low for responsible scientific disclosure | https://www.newscientist.com/article/2605378-the-latest-mathpocalypse-drop-is-a-new-low-for-responsible-scientific-disclosure/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | Phys.org | 2026-12-18 | Move over, 'Dune 3': Space worms splash down to support future moon missions | https://phys.org/news/2026-12-dune-space-worms-splash-future.html
 - news | Phys.org | 2026-12-18 | Bunny-shaped water droplets: 3D frameworks open up new insights into gas-liquid interfaces | https://phys.org/news/2026-12-bunny-droplets-3d-frameworks-insights.html
 - news | Phys.org | 2026-12-18 | Rocks found by Japan's lunar lander help to reveal the moon's mantle-crust evolution | https://phys.org/news/2026-12-japan-lunar-lander-reveal-moon.html
@@ -43,12 +52,20 @@
 - news | Phys.org | 2026-12-18 | Forget 'The Odyssey'—follow the true story of 10,000 Greek mercenaries fighting for their lives across ancient Persia | https://phys.org/news/2026-12-odyssey-true-story-greek-mercenaries.html
 - news | Phys.org | 2026-12-18 | From auroras to ice: A possible pathway toward life's chemical beginnings | https://phys.org/news/2026-12-auroras-ice-pathway-life-chemical.html
 - news | Phys.org | 2026-12-18 | Kerr effect in interfacial water estimated to be several times as strong as in bulk water | https://phys.org/news/2026-12-kerr-effect-interfacial-strong-bulk.html
+- news | Phys.org | 2026-12-18 | What is fluctuation engineering? How light in the dark can reshape materials | https://phys.org/news/2026-12-fluctuation-dark-reshape-materials.html
+- news | Phys.org | 2026-12-18 | El Niño flooding submerges Paraguayan village, displaces thousands nationwide | https://phys.org/news/2026-12-el-nio-submerges-paraguayan-village.html
+- news | Phys.org | 2026-12-18 | Bat wings do double duty in flight, generating lift and regulating heat loss | https://phys.org/news/2026-12-wings-duty-flight-generating-loss.html
+- news | Phys.org | 2026-12-19 | East Asia sees more heat waves followed by heavy rainfall | https://phys.org/news/2026-12-east-asia-heavy-rainfall.html
+- news | Phys.org | 2026-12-19 | How a bacterial motor captures proteins during membrane translocation | https://phys.org/news/2026-12-bacterial-motor-captures-proteins-membrane.html
+- news | Phys.org | 2026-12-19 | IRS Direct File helped taxpayers but ended due to industry opposition, shifting political priorities | https://phys.org/news/2026-12-irs-taxpayers-due-industry-opposition.html
+- news | Phys.org | 2026-12-19 | Most small near-Earth asteroids are spinning wildly fast | https://phys.org/news/2026-12-small-earth-asteroids-wildly-fast.html
 - news | Quanta Magazine | 2026-12-18 | Why Does Nature Rhyme? | https://www.quantamagazine.org/why-does-nature-rhyme-20261218/
 - news | Science (news) | 2026-12-18 | PET scans can detect ‘zombie’ cells linked to aging and cancer | https://www.science.org/content/article/pet-scans-can-detect-zombie-cells-linked-aging-and-cancer
 - news | Science (news) | 2026-12-18 | Researchers gave this AI a fifth grade education. Could it learn to pass eighth grade tests? | https://www.science.org/content/article/researchers-gave-ai-fifth-grade-education-could-it-learn-pass-eighth-grade-tests
 - news | Science (news) | 2026-12-18 | ‘Giant experiment’ will give endangered fish new migration route through massive sea wall | https://www.science.org/content/article/giant-experiment-will-give-endangered-fish-new-migration-route-through-massive-sea-wall
 - news | Science (news) | 2026-12-18 | Scientists discover entire family of weird particles called tetraquarks | https://www.science.org/content/article/scientists-discover-entire-family-weird-particles-called-tetraquarks
 - news | Science (news) | 2026-12-18 | A mischievous mathematician creates physical objects that defy intuition | https://www.science.org/content/article/mischievous-mathematician-creates-physical-objects-defy-intuition
+- news | Science (news) | 2026-12-18 | UV light reveals a hidden glowing world in fossil leaves | https://www.science.org/content/article/uv-light-reveals-hidden-glowing-world-fossil-leaves
 - journal | Science Advances | 2026-12-18 | Distinct phenotype and effector function of CD4 coreceptor-disparate iNKT cell subsets | https://www.science.org/doi/abs/10.1126/sciadv.aea4857?af=R
 - journal | Science Advances | 2026-12-18 | SPTP1 exhibits substrate-selective activity toward C20 aliphatic precursors and promotes polarized suberin deposition in roots | https://www.science.org/doi/abs/10.1126/sciadv.aeb4157?af=R
 - journal | Science Advances | 2026-12-18 | Photochemistry of singly levitated benzene ice crystals and implications to Titan’s atmospheric hydrocarbon cycle | https://www.science.org/doi/abs/10.1126/sciadv.aec6421?af=R
@@ -69,3 +86,5 @@
 - journal | Science Advances | 2026-12-18 | Integrated quantum-secured cryptographic memory in customizable single nanodiamonds | https://www.science.org/doi/abs/10.1126/sciadv.aeh7164?af=R
 - journal | Science Advances | 2026-12-18 | D-LSNAR: A deep learning framework for automated whole-brain single-neuron reconstruction and multiscale morphological analysis | https://www.science.org/doi/abs/10.1126/sciadv.aeh9050?af=R
 - journal | Science Advances | 2026-12-18 | Ultrafast single-photon emission through mid-infrared gating | https://www.science.org/doi/abs/10.1126/sciadv.aei0188?af=R
+- news | ScienceDaily top science | 2026-12-19 | How powerful forces near Japan helped rip Baja California away from Mexico | https://www.sciencedaily.com/releases/2026/12/261214215233.htm
+- news | ScienceDaily top science | 2026-12-19 | Honeybee semen contains a secret weapon against a deadly parasite | https://www.sciencedaily.com/releases/2026/12/261217005639.htm

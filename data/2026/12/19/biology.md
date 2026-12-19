@@ -1,4 +1,4 @@
-# biology — 2026-12-19 (Tokyo) — 40 items
+# biology — 2026-12-19 (Tokyo) — 44 items
 # kind | source | published | title | link
 
 - preprint | bioRxiv bioengineering | 2026-12-18 | PEGylated Extracellular Vesicle Liposome Hybrids for siRNA Delivery and Enhanced Cellular Uptake in Schwann Cells | https://www.biorxiv.org/content/10.64898/2026.12.18.775100v1?rss=1
@@ -11,6 +11,9 @@
 - preprint | bioRxiv bioengineering | 2026-12-18 | Ultrasound-to-CT Skull Registration for Transcranial Focused Ultrasound Using a Low-Frequency Imaging Probe | https://www.biorxiv.org/content/10.64898/2026.12.17.774889v1?rss=1
 - preprint | bioRxiv bioengineering | 2026-12-18 | Machine Learning-Assisted Lateral Flow Immunoassays for Semi-Quantitative Assessment of Indoor Allergens in Residential Dust | https://www.biorxiv.org/content/10.64898/2026.12.16.774579v1?rss=1
 - preprint | bioRxiv bioengineering | 2026-12-18 | Ion-specific interfacial organisation and conformational dynamics of fibrinogen: insights from full-length atomistic modelling and experiments | https://www.biorxiv.org/content/10.64898/2026.12.17.774773v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-18 | SaltEnPep: Sandwich Strategy-based Expression and Systems Biology-guided Evaluation of Saltiness-Enhancing Peptides | https://www.biorxiv.org/content/10.64898/2026.12.17.774123v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-18 | Temperature-switchable synthetic transcription factors for tunable gene expression in yeast | https://www.biorxiv.org/content/10.64898/2026.12.17.774552v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-18 | Robust assembly of plant plastomes in yeast for synthetic biology | https://www.biorxiv.org/content/10.64898/2026.12.16.774653v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-18 | Exogenous attention modulates vergence eye movements without orienting in depth | https://www.biorxiv.org/content/10.64898/2026.12.18.773851v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-18 | Psychedelics flatten the brain's energy landscape | https://www.biorxiv.org/content/10.64898/2026.12.11.773331v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-18 | Free choice modulates the neural dynamics of reward-based learning in humans | https://www.biorxiv.org/content/10.64898/2026.12.17.775046v1?rss=1
@@ -41,3 +44,4 @@
 - preprint | bioRxiv neuroscience | 2026-12-18 | Changes in leg kinematics follow rather than initiate sharp turns in freely walking Drosophila | https://www.biorxiv.org/content/10.64898/2026.12.17.774919v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-18 | Early Neurogenesis Disruption in the Human Hippocampus as a Putative Driver of Depression Risk | https://www.biorxiv.org/content/10.64898/2026.12.16.774462v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-18 | Duodenal α-synuclein fibrils induce brainstem pathology in parkin-null and wildtype mice | https://www.biorxiv.org/content/10.64898/2026.12.17.774976v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-18 | Mechanistic Interpretability for Recurrent Computation: Time-Resolved Circuit Discovery in RNNs | https://www.biorxiv.org/content/10.64898/2026.12.11.773303v1?rss=1

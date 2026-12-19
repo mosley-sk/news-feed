@@ -1,4 +1,4 @@
-# tech — 2026-12-19 (Tokyo) — 106 items
+# tech — 2026-12-19 (Tokyo) — 113 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-18 | Behind the Blog: Internet Road Rage | https://www.404media.co/behind-the-blog-internet-road-rage/
@@ -38,6 +38,7 @@
 - news | Hacker News (200+ points) | 2026-12-18 | GTA VI Now Playable at 30 FPS on Linux | https://portwatch-vi.xyz/
 - news | Hacker News (200+ points) | 2026-12-18 | Immich v4.0 | https://immich.app/blog/v4.0.0-release
 - news | Hacker News (200+ points) | 2026-12-18 | Three bugs in Anthropic's verified Rattle parser | https://modulovalue.com/blog/bugs-in-a-verified-parser/
+- news | Hacker News (200+ points) | 2026-12-19 | Expanding our safeguards on AI research | https://www.anthropic.com/news/expanding-safeguards-ai-research
 - news | IEEE Spectrum | 2026-12-18 | Powering Progress With Renewable Energy | https://spectrum.ieee.org/wei-jen-lee-renewable-energy
 - blog | OpenAI news | 2026-12-18 | Market beyond your means | https://openai.com/index/market-beyond-your-means
 - blog | OpenAI news | 2026-12-18 | From better models to faster inference with Etched | https://openai.com/index/faster-inference-with-etched
@@ -93,6 +94,10 @@
 - news | Techmeme | 2026-12-19 | Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be "unpopular" but "the right thing to do for safety" (Sam McCandlish/Anthropic) | https://www.techmeme.com/261218/p46#a261218p46
 - news | Techmeme | 2026-12-19 | OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time (OpenAI) | https://www.techmeme.com/261218/p47#a261218p47
 - news | Techmeme | 2026-12-19 | Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft (New York Times) | https://www.techmeme.com/261218/p48#a261218p48
+- news | Techmeme | 2026-12-19 | World's biggest insurance broker Marsh received 141 US cyber insurance claims last week, 10x+ its 2025 weekly average of 13, amid a surge in AI-driven attacks (Lee Harris/Financial Times) | https://www.techmeme.com/261219/p1#a261219p1
+- news | Techmeme | 2026-12-19 | Some CEOs are hiring negotiators and printing crucial records on paper amid rising hacks; CrowdStrike says AI-assisted hacks surged 91x from July to November (Wall Street Journal) | https://www.techmeme.com/261219/p2#a261219p2
+- news | Techmeme | 2026-12-19 | Research: AI-related stocks make up 34% of the average US retail investor's portfolio, raising fears an AI slowdown could hurt consumers and the wider economy (Harriet Clarfelt/Financial Times) | https://www.techmeme.com/261219/p3#a261219p3
+- news | Techmeme | 2026-12-19 | Report: Alibaba's AI annualized recurring revenue surpassed ~$4.47B, hitting its FY target three months early, driven by revenue from its HappyWan video model (Ann Cao/South China Morning Post) | https://www.techmeme.com/261219/p4#a261219p4
 - news | The Register | 2026-12-18 | Anthropic offers scientists $100 million to find out whether its AI is talking nonsense | https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779
 - news | The Register | 2026-12-18 | If Google can turn off AI Overviews for school kids, what about the rest of us? | https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788
 - news | The Register | 2026-12-18 | Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop | https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773
@@ -107,3 +112,5 @@
 - news | Wired | 2026-12-18 | A Kill Switch for AI Chips Is a Security Nightmare | https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/
 - news | Wired | 2026-12-18 | Verizon Is Offering Bundles on Our Favorite Android Phones | https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/
 - news | Wired | 2026-12-18 | Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case | https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/
+- news | Wired | 2026-12-19 | Vevor Coupon Codes & Discounts for January 2027 | https://www.wired.com/story/vevor-promo-code/
+- news | Wired | 2026-12-19 | DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027 | https://www.wired.com/story/dazn-promo-code/

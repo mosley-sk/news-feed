@@ -1,4 +1,4 @@
-# culture — 2026-12-19 (Tokyo) — 36 items
+# culture — 2026-12-19 (Tokyo) — 57 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-18 | Samsungs ViewFinity S5 gaming monitor is down to record-low price — save $140 at Amazon | https://mashable.com/tech/dec-18-samsung-34-inch-viewfinity-s5-monitor-deal
@@ -17,6 +17,13 @@
 - news | Mashable | 2026-12-18 | Bad news for Android users: Snapdragon mobile chips could get even more expensive in 2027 | https://mashable.com/tech/android-qualcomm-snapdragon-chips-more-expensive-2027
 - news | Mashable | 2026-12-18 | AI companion company to host event to lose your virginity to AI | https://mashable.com/life/joi-ai-event-to-lose-virginity-to-ai
 - news | Mashable | 2026-12-18 | Is Grok down? Users report outage with X AI bot | https://mashable.com/tech/is-grok-down-december-2026
+- news | Mashable | 2026-12-18 | Put Microsoft Office Home 2024 on your computer for a one-time $114.97 | https://mashable.com/tech/dec-18-microsoft-office-2024-home-for-mac-or-pc-one-time-purchase
+- news | Mashable | 2026-12-19 | Whistleblower blasts FAAs AI rollout: People could die | https://mashable.com/travel/faa-ai-whistleblower-complaint
+- news | Mashable | 2026-12-19 | NYT Connections hints today: Meanings for each word for Dec. 19, 2026 | https://mashable.com/entertainment/nyt-connections-hints-meanings-december-19-2026
+- news | Mashable | 2026-12-19 | NYT Connections hints today: Clues, answers for December 19, 2026 | https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-19-2026
+- news | Mashable | 2026-12-19 | NYT Strands hints, answers for December 19, 2026 | https://mashable.com/entertainment/strands-nyt-hint-december-19-2026
+- news | Mashable | 2026-12-19 | How to watch Manchester City vs. Hull City online for free | https://mashable.com/entertainment/manchester-city-hull-city-premier-league-2026-live-stream-for-free
+- news | Mashable | 2026-12-19 | Hurdle hints and answers for December 19, 2026 | https://mashable.com/entertainment/hurdle-hints-answers-december-19-2026
 - news | Polygon | 2026-12-18 | Sonic the Hedgehog was the secret ingredient behind 2026’s wildest arcade game | https://www.polygon.com/denshattack-concept-art/
 - news | Polygon | 2026-12-18 | Avengers: Doomsday Officially Breaks an All-Time Box Office Record | https://www.polygon.com/avengers-doomsday-all-time-box-office-preview-record-marvel/
 - news | Polygon | 2026-12-18 | Everything We Know About the PS6, Sony’s Next-Gen Console | https://www.polygon.com/ps6-playstation-6-release-date-price/
@@ -27,6 +34,13 @@
 - news | Polygon | 2026-12-18 | Anya Taylor-Joy’s Bizarre 'Dune 3' Performance Makes More Sense in the Sci-Fi Book | https://www.polygon.com/dune-3-alia-anya-taylor-joy-explainer/
 - news | Polygon | 2026-12-18 | 8 New TV Shows to Watch this Weekend on Netflix, Prime Video, and Paramount Plus (December 18 – 20) | https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-december-18-20/
 - news | Polygon | 2026-12-18 | Every Free Game on Steam, Epic, and Xbox Right Now (Dec. 18-24) | https://www.polygon.com/free-games-right-now-steam-epic-xbox-dec-18-24/
+- news | Polygon | 2026-12-18 | 10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (December 18 – 20) | https://www.polygon.com/new-movies-streaming-this-weekend-netflix-december-18-20/
+- news | Polygon | 2026-12-19 | Steam Players Can Officially Claim a Cozy Sim for Free Before 2027 | https://www.polygon.com/steam-holiday-express-train-simulator-free-december-2026/
+- news | Polygon | 2026-12-19 | 26 Marvel Heroes ‘Avengers: Doomsday’ Left on the Sidelines | https://www.polygon.com/avengers-doomsday-missing-marvel-characters/
+- news | Polygon | 2026-12-19 | Every Officially Confirmed Marvel Movie and TV Show Coming Through 2029 | https://www.polygon.com/marvel-mcu-movies-tv-releases-2026-upcoming-releases/
+- news | Polygon | 2026-12-19 | Every Marvel Character Doctor Doom Captures in 'Avengers: Doomsday' | https://www.polygon.com/avengers-doomsday-doom-trophy-room-explained-secret-wars/
+- news | Polygon | 2026-12-19 | 5 Perfect PS Vita Games That Slipped Out of Everyone’s Memory | https://www.polygon.com/forgotten-ps-vita-games/
+- news | Polygon | 2026-12-19 | 9 Returning X-Men Movie Characters in 'Avengers: Doomsday,' Ranked From Wasted to Worth the Wait | https://www.polygon.com/avengers-doomsday-best-x-men-cameos-ranked/
 - news | Rolling Stone | 2026-12-18 | Lou Reed Posthumously Named Songwriters Hall of Fame Inductee | https://www.rollingstone.com/music/music-news/lou-reed-songwriters-hall-of-fame-posthumous-inductee-1235679322/
 - news | Rolling Stone | 2026-12-18 | How Gary Gulman Turned a Childhood Trauma Into a Comic Masterpiece | https://www.rollingstone.com/tv-movies/tv-movie-features/gary-gulman-comedian-hbo-special-grandiloquent-1235675941/
 - news | Rolling Stone | 2026-12-18 | Elizabeth Holmes Files Motion Seeking Release From Prison, Claims ‘Critical Data’ Withheld From Trial | https://www.rollingstone.com/culture/culture-news/elizabeth-holmes-motion-prison-release-critical-data-1235679495/
@@ -37,3 +51,10 @@
 - news | Rolling Stone | 2026-12-18 | Nancy Mace Is Burning It Down On Her Way Out: ‘F–k You, People Need to Go to Jail’ | https://www.rollingstone.com/politics/politics-features/nancy-mace-livid-trump-epstein-files-veto-1235678639/
 - news | Rolling Stone | 2026-12-18 | This BeyHive Devotee Bought an Empty Wooden Box From Beyoncé and Got a Vinyl Gold Mine Instead | https://www.rollingstone.com/music/music-features/beyonce-fan-reacts-948-collectors-box-vinyl-interview-1235679645/
 - news | Rolling Stone | 2026-12-18 | The 35+ Best Gifts for Dads, According to My Father’s Favorite (and Only) Daughter | https://www.rollingstone.com/product-recommendations/gift-guide/best-christmas-gifts-for-dads-2026-1235659378/
+- news | Rolling Stone | 2026-12-19 | Getting a Head Start on New Year’s Resolutions? Our Favorite Gym Headphones Are $100 Off | https://www.rollingstone.com/product-recommendations/tech/beats-360-workout-headphones-deal-1235679939/
+- news | Rolling Stone | 2026-12-19 | Lily Collins Backed Out of an ‘Emily in Paris’ Event After Learning JD Vance Would be There | https://www.rollingstone.com/tv-movies/tv-movie-news/lily-collins-emily-in-paris-jd-vance-1235679946/
+- news | Rolling Stone | 2026-12-19 | These Digital Gifts Can Be Ordered Online and Delivered Instantly for Christmas | https://www.rollingstone.com/product-recommendations/lifestyle/best-digital-gifts-1235190800/
+- news | Rolling Stone | 2026-12-19 | Inside the Courtroom When Luigi Mangione Was Sentenced to 35 Years in Prison | https://www.rollingstone.com/culture/culture-news/luigi-mangione-sentenced-35-years-prison-brian-thompson-1235679263/
+- news | Rolling Stone | 2026-12-19 | Niall Horan Cancels Shows in Denver, Houston, Phoenix, New Orleans, and Hartford | https://www.rollingstone.com/music/music-news/niall-horan-cancels-shows-denver-houston-phoenix-hartford-1235680055/
+- news | Rolling Stone | 2026-12-19 | Rolling Stones Celebrate Keith Richards’ Birthday and His Enduring Friendship With Mick Jagger in New Video | https://www.rollingstone.com/music/music-news/rolling-stones-celebrate-keith-richards-birthday-mick-jagger-1235680081/
+- news | Rolling Stone | 2026-12-19 | Kendrick Lamar and Dave Free Will No Longer Produce Long-Awaited Movie With ‘South Park’ Creators | https://www.rollingstone.com/tv-movies/tv-movie-news/kendrick-lamar-dave-free-movie-south-park-creators-1235680092/

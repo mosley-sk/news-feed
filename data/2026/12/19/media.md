@@ -1,4 +1,4 @@
-# media — 2026-12-19 (Tokyo) — 68 items
+# media — 2026-12-19 (Tokyo) — 95 items
 # kind | source | published | title | link
 
 - news | Adweek | 2026-12-18 | AI Is the New Holiday Tastemaker | https://www.adweek.com/brand-marketing/ai-is-the-new-holiday-tastemaker/
@@ -18,6 +18,15 @@
 - news | Billboard | 2026-12-18 | Kendrick Lamar & Dave Free Exit as Producers of Movie With ‘South Park’ Creators After Years of Delays | https://www.billboard.com/culture/tv-film/kendrick-lamar-dave-free-exit-movie-south-park-creators-1236410533/
 - news | Billboard | 2026-12-18 | Mexico’s President Announces Tribute to Los Tigres del Norte: ‘We Haven’t Recognized Them as They Deserve’ | https://www.billboard.com/music/latin/mexicos-president-announces-tribute-to-los-tigres-del-norte-1236410503/
 - news | Billboard | 2026-12-18 | Criterion Collection Picks: Here’s How to Shop the Best December 2026 Titles Online | https://www.billboard.com/culture/product-recommendations/criterion-collection-picks-december-2026-buy-shop-online-1236409222/
+- news | Billboard | 2026-12-18 | Nick Cannon Calls Mariah Carey Divorce ‘The Greatest Sense of Failure I Had Ever Felt’ & Blames His Ego for Split | https://www.billboard.com/music/rb-hip-hop/nick-cannon-mariah-carey-divorce-ego-split-raising-cannons-1236410521/
+- news | Billboard | 2026-12-18 | BTS Pilgrimage: ARMY Visits Iconic BTS Spots in Korea | Billboard News Special | https://www.billboard.com/video/bts-pilgrimage-army-visits-iconic-bts-spots-in-korea/
+- news | Billboard | 2026-12-19 | Snoop Dogg Gets in the Holiday Spirit With ‘Oh Christmas Trees!’ EP: Stream It Now | https://www.billboard.com/music/rb-hip-hop/snoop-dogg-oh-christmas-trees-ep-1236410588/
+- news | Billboard | 2026-12-19 | Ex-Spotify Music Head Jeremy Erlich Talks ALTA Music Group, Launching JENNIE to Solo Stardom & More | https://www.billboard.com/pro/ex-spotify-music-head-jeremy-erlich-alta-jennie/
+- news | Billboard | 2026-12-19 | Lizzo Sued by Big Freedia Over Interpolation on ‘My Face Hurts From Smiling’ Mixtape | https://www.billboard.com/pro/lizzo-lawsuit-big-freedia-interpolation-rap-mixtape/
+- news | Billboard | 2026-12-19 | From Stray Kids to Jeezy & Metro Boomin to Vybz Kartel, Which New Music Release Is Your Favorite This Week? Vote! | https://www.billboard.com/music/music-news/stray-kids-jeezy-metro-boomin-vybz-kartel-new-music-poll-1236410579/
+- news | Billboard | 2026-12-19 | Sia Revives Her Personal ‘Survivor’ Cash Prize to Reward Castaway Whose Family Story ‘Moved’ Her | https://www.billboard.com/culture/tv-film/sia-survivor-prize-winner-ori-jean-charles-1236410625/
+- news | Billboard | 2026-12-19 | In Canada: Taylor Swift, Bad Bunny, Drake Top Canada’s Most-Searched Songs on Google in 2026 | https://www.billboard.com/pro/taylor-swift-canada-google-2026-song-searches-news/
+- news | Billboard | 2026-12-19 | Ring the Alarm! Beyoncé Surprises Fans With Rare Vinyls Inside Those $948 Collector’s Boxes | https://www.billboard.com/music/pop/beyonce-surprises-fans-rare-vinyls-collectors-boxes-1236410619/
 - news | Deadline | 2026-12-18 | Kendrick Lamar & Dave Free’s pgLang, Park County Part Ways On Matt Stone And Trey Parker Film As Project Continues To Move Forward At Paramount | https://deadline.com/2026/12/pglang-park-county-untitled-matt-stone-and-trey-parker-film-1237254368/
 - news | Deadline | 2026-12-18 | Guilty!: ‘Scrubs’ Producer Eric Weinberg Faces Life Behind Bars After Jury Returns With Verdict | https://deadline.com/2026/12/scrubs-producer-rape-trial-verdict-1237248641/
 - news | Deadline | 2026-12-18 | ‘Matlock’ Trailer Reveals New Beginnings For Matty & Olympia In Season 3 | https://deadline.com/2026/12/matlock-trailer-season-3-1237254542/
@@ -29,6 +38,13 @@
 - news | Deadline | 2026-12-18 | ‘Buddy’ Gets Exclusive Shudder Release On New Year’s Day | https://deadline.com/2026/12/buddy-exclusive-shudder-release-new-years-day-1237254723/
 - news | Deadline | 2026-12-18 | Samuel L. Jackson Questions Nick Fury’s Absence From ‘Avengers’: “How The F*** Did I Miss That?” | https://deadline.com/2026/12/samuel-l-jackson-nick-fury-absence-avengers-1237254739/
 - news | Deadline | 2026-12-18 | ‘Hawaii Five-O’ Star Chi McBride’s Cause Of Death Revealed | https://deadline.com/2026/12/chi-mcbride-cause-of-death-hawaii-five-o-1237254744/
+- news | Deadline | 2026-12-18 | Andrew Garfield Says Making ‘Artificial’ Without AI “Re-Upped My Passion For Life” | https://deadline.com/2026/12/andrew-garfield-making-artificial-without-ai-passion-life-1237254755/
+- news | Deadline | 2026-12-19 | Longtime SAG-AFTRA Comms Chief Pam Greenwalt Makes A Change For 2027; Exec Praised By Union CEO As “Creative Force” | https://deadline.com/2026/12/pam-greenwalt-exits-sag-aftra-1237254774/
+- news | Deadline | 2026-12-19 | Gerardo Celasco & Natalia Castellanos Launch Mentorship Initiative Supporting Latinos In Entertainment | https://deadline.com/2026/12/el-nido-mentorship-initiative-latinos-entertainment-1237254779/
+- news | Deadline | 2026-12-19 | Skydance Sets ‘Halo’ Feature & ‘Warcraft’ Series In Deal With Xbox; Kilter Films To Produce TV Show | https://deadline.com/2026/12/halo-feature-warcraft-series-skydance-xbox-kilter-films-1237254839/
+- news | Deadline | 2026-12-19 | Justin Timberlake Doc Director Notes Star “Didn’t Have Final Cut” But “Definitely” Wanted Parts Cut: “That Was Our Deal” | https://deadline.com/2026/12/justin-timberlake-didnt-have-final-cut-doc-wanted-parts-cut-1237254880/
+- news | Deadline | 2026-12-19 | ‘The Circle’ Season 8 Crowns Winner On Hulu | https://deadline.com/2026/12/the-circle-season-8-winner-hulu-1237254770/
+- news | Deadline | 2026-12-19 | Nikki Glaser Sends Flowers To Celebs She Roasts At Golden Globes: “It Was The Right Thing To Do” | https://deadline.com/2026/12/nikki-glaser-sends-flowers-celebs-she-roasts-golden-globes-1237254915/
 - news | Nieman Lab | 2026-12-18 | The people everyone already knows will make room for new voices | https://www.niemanlab.org/2026/12/the-people-everyone-already-knows-will-make-room-for-new-voices/
 - news | Nieman Lab | 2026-12-18 | Archives will become a living asset to journalism and the world | https://www.niemanlab.org/2026/12/archives-will-become-a-living-asset-to-journalism-and-the-world/
 - news | Nieman Lab | 2026-12-18 | We can’t automate emotional support | https://www.niemanlab.org/2026/12/we-cant-automate-emotional-support/
@@ -66,6 +82,17 @@
 - news | TheWrap | 2026-12-18 | Megyn Kelly Jokes Meryl Streep ‘Sounds Ill’ Voicing Aslan in ‘Narnia’ Trailer | https://www.thewrap.com/creative-content/movies/megyn-kelly-meryl-streep-aslan-voice-narnia/
 - news | TheWrap | 2026-12-18 | Samuel L. Jackson Doesn’t Understand Why Nick Fury Keeps Getting Left Out of ‘Avengers’ Movies | https://www.thewrap.com/creative-content/movies/samuel-l-jackson-nick-fury-missing-from-avengers-doomsday/
 - news | TheWrap | 2026-12-18 | Anya Taylor-Joy Pitched a Famous ‘Dune’ Scene to Denis Villeneuve — and He Kept It | https://www.thewrap.com/creative-content/movies/anya-taylor-joy-pitched-dune-scene-denis-villeneuve/
+- news | TheWrap | 2026-12-18 | What the Heck Was That ‘Avengers: Doomsday’ Post-Credits Scene? Let Us Explain | https://www.thewrap.com/creative-content/movies/what-the-heck-was-that-avengers-doomsday-post-credits-scene-let-us-explain/
+- news | TheWrap | 2026-12-19 | ‘Avengers: Doomsday’ Ending Explained – And What It Means for ‘Secret Wars’ | https://www.thewrap.com/creative-content/movies/avengers-doomsday-ending-explained-secret-wars/
+- news | TheWrap | 2026-12-19 | Pamela Greenwalt to Exit SAG-AFTRA Executive Role for Senior Adviser Post | https://www.thewrap.com/culture-lifestyle/culture/pamela-greenwalt-exits-sag-aftra-chief-communications-marketing-officer-role/
+- news | TheWrap | 2026-12-19 | Shudder Acquires ‘Buddy’ in Exclusive Streaming Deal | https://www.thewrap.com/creative-content/movies/shudder-acquires-buddy-exclusive-streaming-deal/
+- news | TheWrap | 2026-12-19 | ‘Boston Public’ and ‘Hawaii Five-0’ Actor Chi McBride’s Cause of Death Revealed | https://www.thewrap.com/culture-lifestyle/culture/chi-mcbride-cause-of-death-revealed/
+- news | TheWrap | 2026-12-19 | Donald Trump Insists ‘Numerous’ Republican Lawmakers Thanked Him for Vetoing the Epstein Bill | https://www.thewrap.com/media-platforms/politics/donald-trump-republican-lawmakers-thanked-him-for-epstein-bill-veto/
+- news | TheWrap | 2026-12-19 | Skydance, Xbox Expand Partnership for Halo Movie, Warcraft TV Series | https://www.thewrap.com/media-platforms/tv/skydance-xbox-partnership-halo-film-warcraft-tv/
+- news | TheWrap | 2026-12-19 | Jordan Firstman Pushes Gen Z to Fight ‘Flop Mentality’ and Look Beyond a Movie’s Box Office | https://www.thewrap.com/creative-content/movies/jordan-firstman-pushes-gen-z-to-fight-flop-mentality-look-beyond-box-office/
+- news | TheWrap | 2026-12-19 | Tom Cruise Cheerfully Promotes ‘Dunesday’ Despite No Formal Ties to Either Film | https://www.thewrap.com/creative-content/movies/tom-cruise-cheerfully-promotes-dunesday-despite-no-connection-to-either-film/
 - news | Tubefilter | 2026-12-18 | Nathan for burritos: ‘You Can See Everything’ star is helping Chipotle make it in this competitive world | https://www.tubefilter.com/2026/12/18/nathan-fielder-chipotle-you-can-see-everything-gift-card/
 - news | Tubefilter | 2026-12-18 | TikTok wants you to spend the holidays in its DMs | https://www.tubefilter.com/2026/12/18/tiktok-holiday-guide-dms-autocut/
 - news | Tubefilter | 2026-12-18 | The “Creator Universe” shows the biggest YouTube channels of 2026 in every country | https://www.tubefilter.com/2026/12/18/air-media-tech-creator-universe-2026-recap/
+- news | Tubefilter | 2026-12-19 | Have you heard? iShowSpeed gets his kicks, Twitch chat gets into ‘GTA VI’, and BeReal gets a new CEO | https://www.tubefilter.com/2026/12/18/have-you-heard-ishowspeed-balun-twitch-chat-gta-vi-bereal/
+- news | Tubefilter | 2026-12-19 | TikTok’s next original microdrama is a festive fright | https://www.tubefilter.com/2026/12/18/tiktok-made-by-us-the-knock-christmas-horror-movie/

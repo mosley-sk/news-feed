@@ -1,4 +1,4 @@
-# computing — 2026-12-19 (Tokyo) — 23 items
+# computing — 2026-12-19 (Tokyo) — 35 items
 # kind | source | published | title | link
 
 - news | MacRumors | 2026-12-18 | AirPods Max 2 Hits Black Friday Low: $399 Holiday Deal Returns | https://www.macrumors.com/2026/12/18/airpods-max-2-holiday-deal-returns/
@@ -8,9 +8,18 @@
 - news | MacRumors | 2026-12-18 | The MacRumors Show: 2026 Year-in-Review | https://www.macrumors.com/2026/12/18/the-macrumors-show-2026-year-in-review/
 - news | MacRumors | 2026-12-18 | Apple Ordered to Pay $2 in Legal Dispute | https://www.macrumors.com/2026/12/18/apple-ordered-to-pay-2-dollars-in-legal-dispute/
 - news | MacRumors | 2026-12-18 | Petlibro Luma Review: Three Kittens vs. an Automatic Litter Box With an AI Camera | https://www.macrumors.com/review/petlibro-luma/
+- news | MacRumors | 2026-12-18 | ChatGPT Voice Gets Live Video With New GPT-Live-1.2 Model | https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video/
+- news | MacRumors | 2026-12-19 | Govee Security Flaws Exposed 37 Million Smart Home Devices | https://www.macrumors.com/2026/12/18/govee-security-flaws/
+- news | MacRumors | 2026-12-19 | Meta to Use Muse AI Chats for Facebook and Instagram Ads | https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/
 - news | PC Watch | 2026-12-18 | ノートPCの電池劣化を抑える100W充電器、Ankerから登場 | https://pc.watch.impress.co.jp/docs/news/2166067.html
 - news | PC Watch | 2026-12-18 | 明日から雪降る寒さ(>_ | https://pc.watch.impress.co.jp/docs/topic/feature/2166083.html
 - news | PC Watch | 2026-12-18 | レトロゲーム機を彷彿とさせるAYANEOのAndroidゲーム機 | https://pc.watch.impress.co.jp/docs/news/2166090.html
+- news | PC Watch | 2026-12-19 | 【本日みつけたお買い得品】Jackeryのポタ電が5万316円引き！UPS機能付きの1,000Whクラス | https://pc.watch.impress.co.jp/docs/news/todays_sales/2166250.html
+- news | PC Watch | 2026-12-19 | 【本日みつけたお買い得品】1万3,500円引き！Philipsの72枚刃シェーバーがAmazonでセール | https://pc.watch.impress.co.jp/docs/news/todays_sales/2166282.html
+- news | PC Watch | 2026-12-19 | 【本日みつけたお買い得品】5万5千円値下がり。ASUSの16型Arm版Windowsノートが10万4,800円 | https://pc.watch.impress.co.jp/docs/news/todays_sales/2166283.html
+- news | PC Watch | 2026-12-19 | 【本日みつけたお買い得品】ノートPCにもう1画面！アイリスオーヤマの15.6型モニターが5千円引き | https://pc.watch.impress.co.jp/docs/news/todays_sales/2166285.html
+- news | PC Watch | 2026-12-19 | 【本日みつけたお買い得品】アイリスオーヤマの27型4Kモニターが5千円引き。USB Type-Cで65W給電 | https://pc.watch.impress.co.jp/docs/news/todays_sales/2166287.html
+- news | PC Watch | 2026-12-19 | 【本日みつけたお買い得品】120Hz表示の27型モニターが約6千円引きで1万円ちょっと。アイリスオーヤマ製 | https://pc.watch.impress.co.jp/docs/news/todays_sales/2166290.html
 - news | Tom's Hardware | 2026-12-18 | Acer Predator Atlas 8 Review: The best-priced Arc G3 Extreme handheld yet, but still pricey | https://www.tomshardware.com/video-games/handheld-gaming/acer-predator-atlas-8-review-the-best-priced-arc-g3-extreme-handheld-yet-but-still-pricey
 - news | Tom's Hardware | 2026-12-18 | Strix Halo and Gorgon Halo are still scoring new design wins, but extra RAM can’t fix AMD’s compute gap | https://www.tomshardware.com/desktops/mini-pcs/strix-halo-and-gorgon-halo-are-still-scoring-new-design-wins-but-extra-ram-cant-fix-amds-compute-gap-nvidias-gb10-and-apple-silicon-squeeze-amds-uma-socs-on-performance-despite-early-start
 - news | Tom's Hardware | 2026-12-18 | Texas researchers show closed-loop AI data center cooling reduces water consumption to nearly zero with digital 3D model | https://www.tomshardware.com/tech-industry/data-centers/texas-researchers-show-closed-loop-ai-data-center-cooling-reduces-water-consumption-to-nearly-zero-with-digital-3d-model-off-site-usage-still-offsets-much-of-the-benefit-of-the-cooling-system
@@ -24,3 +33,6 @@
 - news | Tom's Hardware | 2026-12-18 | Micron hits an eye-watering 86.7% gross margin after a 621% jump driven by increased memory pricing | https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028
 - news | Tom's Hardware | 2026-12-18 | 15-year-old AMD GPUs get a Vulkan update thanks to a lone Valve developer | https://www.tomshardware.com/pc-components/gpu-drivers/15-year-old-amd-gpus-get-a-vulkan-update-thanks-to-a-lone-valve-developer-select-radeon-hd-7000-and-rx-200-gpus-make-better-use-of-limited-vram-and-get-a-cache-sync-bug-fix
 - news | 窓の杜 | 2026-12-18 | 「Hydrogen」からわずか5週間、Googleが後継「Gemini Helium」を投入 ～料金据え置きで速く・賢く／「Gemini エージェント」では既定モデルに | https://forest.watch.impress.co.jp/docs/news/2166278.html
+- news | 窓の杜 | 2026-12-19 | 【本日限定】『ヴィンランド・サガ』『生徒会にも穴はある！』など50％還元！Amazon「マンガ年末7DAYS祭」／『火の鳥』『スキップとローファー』『ダンジョン飯』『ワンダンス』など1,000冊以上が実質半額【Book Watch/セール情報】 | https://forest.watch.impress.co.jp/docs/bookwatch/sale/2166284.html
+- news | 窓の杜 | 2026-12-19 | 「ChatGPT」がスマホのカメラ越しに周りを見て助言 ～「GPT-Live-1.2」が登場／“聞く・話す”だけでなく“見る”まで同時にこなす全二重の音声モデル | https://forest.watch.impress.co.jp/docs/news/2166279.html
+- news | 窓の杜 | 2026-12-19 | 「ChatGPT」がスマホのカメラ越しに周りを見て助言 ～「GPT-Live-1.2」が登場／“聞く・話す”だけでなく“見る”まで同時にこなす全二重の音声モデル | https://forest.watch.impress.co.jp/docs/news/2166299.html

@@ -1,4 +1,4 @@
-# debate — 2026-12-19 (Tokyo) — 62 items
+# debate — 2026-12-19 (Tokyo) — 96 items
 # kind | source | published | title | link
 
 - news | City Journal | 2026-12-18 | The “Great Feminization” Comes to Los Angeles | https://www.city-journal.org/article/great-feminization-los-angeles-nithya-raman
@@ -11,6 +11,22 @@
 - news | Jacobin | 2026-12-18 | Netanyahu Is Out. The Occupation Isn’t. | https://jacobin.com/2026/12/eisenkot-netanyahu-settlers-zionism-palestine
 - news | Jacobin | 2026-12-18 | Marxism Made a Vital Contribution to South Asian Cinema | https://jacobin.com/2026/12/india-bengal-bangladesh-marxism-cinema
 - news | Jacobin | 2026-12-18 | The Farce Against Nicolás Maduro Has Entered the Courtroom | https://jacobin.com/2026/12/maduro-flores-trial-trump-imperialism
+- news | Mother Jones via Google News | 2025-04-01 | Meet Andy Ogles: The sad, scandalous GOP congressman no one talks about - Mother Jones | https://news.google.com/rss/articles/CBMipgFBVV95cUxOSVpneHhEYzM3WHpZQ1BEZXJOVjI4TEZvRU8wSFZNem04czUwR3FRNGI1M1RXYkhnQkZEQkljMmozU3VIcExYUFFoeWh2enlueGdXOGJpc3Y2X1dCVFlPZXdrQkxmRVYzN2xyMUlsQjVoNG8wemxqbl9laXNIbDgyUnlfYlNIajYyOWhVVUZFMU9rTGdlWkZrYmo2b0MzeklpMVVUM0N3?oc=5
+- news | Mother Jones via Google News | 2026-12-18 | ICE’s “Shadow Surge” Hits Missouri - Mother Jones | https://news.google.com/rss/articles/CBMivAFBVV95cUxNTEhZeE82NVpEa1FtdC0yblNZb2VSU2V3a2syZTVjUHN3Y0g3cVFIT00tVHFkWnVOaDVIQnhfaUg5RlE5MEZKX0pWaGZGcDRRMkZCcjBPckpaSVo5MUQ2czdSNl9ZNXF3SjQ2eno5NmxjRmluV2k3LVJDTUxJenJ3bEVGb3FQa19wUnFXWFNCWUphVUUtYUVacnB1Mlk4TEpmRVRlU1lTeTlLSWROLU1vN3lJaEZ2VDJzdTY0WA?oc=5
+- news | Mother Jones via Google News | 2026-12-18 | Civilians Can Now Pack Heat in National Park Visitor Centers, Agency Announces - Mother Jones | https://news.google.com/rss/articles/CBMitAFBVV95cUxNUnZBYmx0Z2NlaFRRUkxiYnl1enlMRE9hbVdRb2lsR1FFS0pWMVFvM2JvU09TQmZGbU1oOWpzSUlzSVhDMGtldGdlVXpfU1FtdHozRXZaMXREcFJRdTdMMmdjcEdwNGNiXzdyYTVuSU9BRzNuaU1VYUQzRlFrbExQbFRvcEpwV1NZZUJKeHhMaGZtUGJrMHpTSnBqTklCVWNlQUhXT1VORVZGd1dCUl9adFpxaUM?oc=5
+- news | Mother Jones via Google News | 2026-12-18 | Trump sent military lawyers to immigration courts. They’ve ordered more than 10,000 deportations. - Mother Jones | https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUWItdllYSTBucHliYjNjYVFBRjFCamRkZG5jbTNsWm5LWGJaVTlnVGhzVmVTRlhzMUF5M2JCVEhHVW51X0g3WWZ2andYNnNLUlgzRWRNYmxXNEdpWGVFU2hZX0MwYVhQUUJ5LU1FTWVsbXotRWZUakl5RHB4ejdpUzBPNC1yVERlZGlMS3ZGbnNydUJHaWZpeTZiZHlxNWoxWDFQZVNBMEJidldwc1l5di1XaHY3QUJuV2h0VzZsZzkya0t0OWxlMDJOTXFSakdoSVcxODhR?oc=5
+- news | Mother Jones via Google News | 2026-12-18 | Whistleblower Alleges Cozy Ties Between Top Trump Officials and a Deportation Firm - Mother Jones | https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTXJvTlJvZkdsZHJwUnpSOVVnYTg0MG15ZXBqYlBfQnFRUkUtaFRFbXdYcnpRZ3hLcGZJaHNCb2EtcVFRYUhtOTZuX3Z4VHhjZnV4OHVycGh5Ui1wZ0E4QTljZEhXNTNoLWJUUzFyWXNFZWhNb0kzcVJUb0FjQXBtQldCaC1ud0Vx?oc=5
+- news | National Review via Google News | 2026-12-14 | Our AI Policy - National Review | https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkeXNVcEhRWnpOckxpNXExM05pNUV3NHRDMDIwNWdicUI0WkJXcFFHRi1kcXFoVXJ0WllTSnpLeU5oZk9vZ0M1b3hyWDRvbVNDaUltQ2pndzJxWFNWb1c5VA?oc=5
+- news | National Review via Google News | 2026-12-17 | Conservative Civics Centers Must Aim to Reform Higher Education - National Review | https://news.google.com/rss/articles/CBMiekFVX3lxTE5zY1VYTHNpdU9kU2JKVEhILXExbHR6a3EyUDBhQmFpdlVLMjhKaTFmTVVkazAzbDhHQWZxWDdzM1l1VVp6T1ZJcnhoWTZ6bXFOQ3VYemptU01ZSDV0VEJzYzlzUThhS0FUNVFBTThSWFY1QzRUd3J1ZXNn?oc=5
+- news | National Review via Google News | 2026-12-18 | Nonsense About Mitch McConnell - National Review | https://news.google.com/rss/articles/CBMid0FVX3lxTFAtOUNKazh0bUJMWDREUDFHNTE1SG5ZODA4UFlDVlFZTTZ2MU5tSG9CZTRxZDlXVlc4bm5VUnBFQmJJR0xIVlZJUTNFZFk5WTA4SFFHLW8xdkJiQ3ZNMHo3NlJnRUY2cWVmbzNtT0JTelR1eEFqcnU0?oc=5
+- news | National Review via Google News | 2026-12-18 | Review: ‘Avengers: Doomsday’ Exposes Marvel’s Creative Bankruptcy - National Review | https://news.google.com/rss/articles/CBMihwFBVV95cUxOa19BVl9ua0t3QVRzcHpKaklGY1ZIcC1OUDBvNmh2ZXp5YU1FTVV3SHl1V0lMYzR2T0NCc0NEem15NDN2OWZYeVVDd3luM21TNmczSUxjbzJuc2V1WVItS3RXUHkwSVdXcTRpaWF3V3RRdWVUNjMwc1U5OEJmVVVFZnA3VlQwWk0?oc=5
+- news | National Review via Google News | 2026-12-18 | Rand Paul Sees a 2028 Opportunity in the Trump Administration’s Unpopular War and Costly Trade Policies - National Review | https://news.google.com/rss/articles/CBMizAFBVV95cUxPT2ZIa0ZObDhYbm16VU5LaUNIc3ZacWczdHZ2dmpYUldwcmlYQnBHTXhZa2Q2OTgwWGtYOUxyeGw2bjYyNU9DZ2FiNllzaUZqQVM1MU5uTks2Q3lzTmFYYTQ3bWNFWXdlYTBPc01FN2RLeDREZGJqMzV4dHBqSk1qLUQta2VPWjFoU2NuaG5oQkhhbXd3U01Jb3JyZjlldE1XZmEyQUpsUWd0d3FpOUFBNTFjWTBrN1FWSXppQ1B3SjYwWHI0WDlFWWRHaXQ?oc=5
+- news | National Review via Google News | 2026-12-18 | New York’s Attack on Amazon Wasn’t About Affordability - National Review | https://news.google.com/rss/articles/CBMingFBVV95cUxNU0ppcHh1RkFWUE51N082SG4zbFRJT2lKRzB3M2lIQmZYZHRvbF9PWHUxeUN2TWw5S1FtNFItRUE1WmlpMGpTbXI3bzRXeU9lRXBqVmRrUHk2WDdRdmhwRTZWZEw4QnlKUDJRaGlhcHJSUEhJcTVONmtCeDl1UmZCN0JoVUFPTExvVHJtMUVBQ0ZXQVNZYmVxQ3dvUkhWdw?oc=5
+- news | National Review via Google News | 2026-12-18 | Why Howard Lutnick Has No Defenders When He Needs Them - National Review | https://news.google.com/rss/articles/CBMipAFBVV95cUxNNGkzdjFWZHdxVF84VEdhWnpxYnd6X1RnV0lsZ2dFQi0tb3lVc2ZWRXBWcFRDWU5VN0hPb1dPbXlnNlBNYjRKNjdfQmVDbF9vR3d6X3pVS0kzeF82VEd4MHVfc1VNb1FBckloVVM2eHhvNmJLZ1AzeUtPUmhVNldkOFY2T0FHbGFmdzNwaFlzMk45RHoxWUQ0Y2cxUlNKWkxrRjRmVw?oc=5
+- news | National Review via Google News | 2026-12-18 | The Crushing Banality of the Epstein Veto Override - National Review | https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ2lvcFBFd3g4U1hkSlNzbUVMUDFIQ3Vael85VXlLbDg5RVNDY29Md1ZrMC1sRkl3VVRFajNYdUNlT1VPdHpkU1Jjb3dOX09Fbm1Xbng4OHdtZXp5REpybl9WS2x3ZUE0bjFudHNQT21vMkstNjhEdVRuS3E1Rzc2N25pQ2lNSUJIYlBqX0ZQRkhIWDg?oc=5
+- news | National Review via Google News | 2026-12-18 | Luigi Mangione’s Sentencing and His Supporters’ Shame - National Review | https://news.google.com/rss/articles/CBMilAFBVV95cUxPMmdJNUtMSU5EeVNHNjIzYm4wamRyTnEtTzFpWHZ2ZnFhQ2VIZmRlZXdxcDdxWHRKWXVHZUlBTG56VnhyZEtmRlh3aW9BQi1hYVFXTkZPeEVsNnJRUk81MXdMZVZENTdDUWFidXFrMzRUajZXcjBlMnB2X3NCSFhwdUhYYktVa2M4VUxRTFRKYnVjYTAy?oc=5
+- news | National Review via Google News | 2026-12-18 | Do People Care About Inequality? - National Review | https://news.google.com/rss/articles/CBMieEFVX3lxTE9nTDd6MlhVMlNIVnNINC1fR3F5Q2FvQjR0OWN3al9fNmlqemVvaDgzRFdPVFNZN2VZczhYY2d1VGxfbFlnZnczVXMxLUl3XzlNS2VCZVpUdmdONjROdTMwcElDdTFrVWloZEVLX1BHR2JrZFpCT1N6Sw?oc=5
+- news | Quillette | 2026-12-19 | When the War Ends | https://quillette.com/2026/12/19/when-the-war-ends-ww2-southeast-asia-indonesia-philippines/
 - news | Reason | 2026-12-18 | When People Disappear | https://reason.com/2026/12/18/when-people-disappear/
 - news | Reason | 2026-12-18 | Avengers: Doomsday Is Pure Superhero Slop | https://reason.com/2026/12/18/avengers-doomsday-is-pure-superhero-slop/
 - news | Reason | 2026-12-18 | Think California's Property Insurance Is a Mess? Wait Until the State Runs It. | https://reason.com/2026/12/18/think-californias-property-insurance-is-a-mess-wait-until-the-state-runs-it/
@@ -29,6 +45,8 @@
 - news | Reason | 2026-12-18 | Texas Lawmakers Propose Sweeping Ban on Landlords' Use of 'Algorithmic Devices' | https://reason.com/2026/12/18/texas-lawmakers-propose-sweeping-ban-on-landlords-use-of-algorithmic-devices/
 - news | Reason | 2026-12-18 | Federal Judge Says Hawaii Can't Get Around Citizens United by Rewriting Corporate Law | https://reason.com/2026/12/18/federal-judge-says-hawaii-cant-get-around-citizens-united-by-rewriting-corporate-law/
 - news | Reason | 2026-12-18 | School Districts Sue To Stop a Federal Tax Credit That Could Cost Them Students | https://reason.com/2026/12/18/school-districts-sue-to-stop-a-federal-tax-credit-that-could-cost-them-students/
+- news | Reason | 2026-12-18 | No Qualified Immunity as to Exclusion of Students for Justice in Palestine from U Missouri Homecoming Parade | https://reason.com/volokh/2026/12/18/no-qualified-immunity-as-to-exclusion-of-students-for-justice-in-palestine-from-u-missouri-homecoming-parade/
+- news | Reason | 2026-12-19 | If There Are Two Roberts Courts, Where Is the Dividing Line? | https://reason.com/volokh/2026/12/18/if-there-are-two-roberts-courts-where-is-the-dividing-line/
 - blog | Sex Matters | 2026-12-18 | Sex Matters welcomes new trustees | https://sex-matters.org/latest/sex-matters-appoints-new-trustees-2/
 - blog | Sex Matters | 2026-12-18 | Why the “three tests” are no test at all | https://sex-matters.org/latest/why-the-three-tests-are-no-test-at-all/
 - news | Spiked | 2026-12-18 | Why we should be Team Andy in his spat with King Charles | https://www.spiked-online.com/2026/12/18/fraser-king-charles-and-andy/
@@ -37,15 +55,25 @@
 - news | The Advocate | 2026-12-18 | Ted Cruz blocked a resolution honoring the WNBA champions because it celebrated the team’s Asian American coach | https://www.advocate.com/politics/ted-cruz-golden-state-valkyries
 - news | The Advocate | 2026-12-18 | Opinion: Mike Johnson exits as the worst House speaker in history | https://www.advocate.com/opinion/mike-johnson-house-speaker-legacy
 - news | The Advocate | 2026-12-18 | Pete Hegseth orders military officials to invoke God during oaths | https://www.advocate.com/politics/national/pete-hegseth-god-military-oaths
+- news | The Advocate | 2026-12-18 | After ‘12 12 12,’ Kali Reis is ready to make people laugh | https://www.advocate.com/news/people/kali-reis-121212-interview
+- news | The Advocate | 2026-12-18 | Ian McKellen leads queer cast in stealing the show in 'Avengers: Doomsday' | https://www.advocate.com/film/ian-mckellen-avengers-doomsday
 - news | The Advocate | 2026-12-18 | Georgia man sentenced to life in prison for murder of trans woman | https://www.advocate.com/news/crime/georgia-man-sentenced-trans-woman-murder
+- news | The Advocate | 2026-12-18 | Advocate NL 12/18/26 | https://www.advocate.com/newsletter/advocate-nl-12-18-26
+- news | The Advocate | 2026-12-18 | Seattle sweeps gayborhood park, displacing 'trans refugees' | https://www.advocate.com/transgender/seattle-homeless-sweeps
+- news | The Advocate | 2026-12-18 | Elizabeth Holmes seeks release, citing unearthed Theranos data | https://www.advocate.com/news/elizabeth-holmes-fights-fraud-conviction
 - news | The Dispatch | 2026-12-18 | On Nvidia, Howard Lutnick Defends Inaction | https://thedispatch.com/article/howard-lutnick-senate-hearing-nvidia-china-export-control/
 - news | The Dispatch | 2026-12-18 | Let’s Not Give Turkey Our Most Advanced Fighter Jets | https://thedispatch.com/newsletter/dispatch-national-security/turkey-erdogan-g20-f35-fighter-jets-nato/
 - news | The Dispatch | 2026-12-18 | There’s Virtue in Doing Difficult Things | https://thedispatch.com/newsletter/gfile/dune-technology-culture-ai/
+- news | The Dispatch | 2026-12-19 | How Troutdale, Virginia, Takes Care of Its Own | https://thedispatch.com/article/troutdale-virginia-hurricane-helene/
+- news | The Dispatch | 2026-12-19 | Does Marvel Not See That Its New Stuff Sucks? | https://thedispatch.com/article/avengers-doomsday-marvel-movie/
+- news | The Dispatch | 2026-12-19 | All I Want For Christmas Is Space Jihad | https://thedispatch.com/article/dune-space-holy-war-timothee-chalamet/
 - news | The Free Press | 2026-12-18 | Inside Mamdani’s ‘Office of Mass Indoctrination’ | https://www.thefp.com/p/inside-mamdanis-office-of-mass-indoctrination-mamdani-new-york-city
 - news | The Free Press | 2026-12-18 | The Making of the Epstein-Mossad Conspiracy Theory | https://www.thefp.com/p/epstein-mossad-antisemitism-israel-david-reaboi
 - news | The Free Press | 2026-12-18 | The Making of the Epstein-Mossad Conspiracy Theory. Plus . . . | https://www.thefp.com/p/epstein-mossad-united-nations-ai-ross-douthat
 - news | The Free Press | 2026-12-18 | The Printed Word Is My Daughter’s Inheritance | https://www.thefp.com/p/the-printed-word-is-my-daughters-parenting-family-books-reading
 - news | The Free Press | 2026-12-18 | Ancient Wisdom: Where Has the Christmas Letter Gone? | https://www.thefp.com/p/ancient-wisdom-where-has-the-christmas
+- news | The Free Press | 2026-12-18 | NASA Just Gave Us a Reason to Believe in Christmas | https://www.thefp.com/p/nasa-just-gave-us-a-reason-to-believe
+- news | The Free Press | 2026-12-19 | Two Drinks with . . . the Forgotten Co-Founder of SoulCycle | https://www.thefp.com/p/flywheel-soulcycle-ruth-zuckerman-joe-nocera
 - news | The Nation | 2026-12-18 | Same Hate, Different Costume | https://www.thenation.com/article/politics/same-hate-different-costume/
 - news | The Nation | 2026-12-18 | No, Opposition to Data Centers Is Not a Dastardly Communist Plot | https://www.thenation.com/article/society/data-center-communism-conspiracy-red-scare/
 - news | The Nation | 2026-12-18 | How “the Man Banks Love to Hate” Became “Wall Street Chuck” | https://www.thenation.com/article/politics/chuck-schumer-wall-street-legacy/
@@ -63,3 +91,9 @@
 - news | The New Republic | 2026-12-18 | Hegseth Give Bonkers Speech on “Bibles, Babies, Borders, and Bullets” | https://newrepublic.com/post/219248/pete-hegseth-bonkers-speech-turning-point-usa
 - news | The New Republic | 2026-12-18 | Trump Could Soon Be Talking About This Man’s Butt Again | https://newrepublic.com/post/219251/donald-trump-jon-husted-run-senate-again
 - news | The New Republic | 2026-12-18 | Stephen Miller Hires January 6 Organizer as Trump’s Newest Aide | https://newrepublic.com/post/219256/stephen-miller-hires-january-6-organizer-donald-trump-adviser
+- news | UnHerd | 2026-12-19 | Why charity isn’t virtuous | https://unherd.com/2026/12/why-charity-isnt-virtuous/?edition=us
+- news | UnHerd | 2026-12-19 | In defense of Pax Americana | https://unherd.com/2026/12/in-defense-of-pax-americana/?edition=us
+- news | UnHerd | 2026-12-19 | Robert Macfarlane’s superiority complex | https://unherd.com/2026/12/robert-macfarlanes-superiority-complex/?edition=us
+- news | UnHerd | 2026-12-19 | Bring back the cavalry | https://unherd.com/2026/12/bring-back-the-cavalry/?edition=us
+- news | Vox | 2026-12-18 | Does Marco Rubio want to be president of the US — or Cuba? | https://www.vox.com/today-explained-newsletter/514927/marco-rubio-2028-campaign-cuba-ambitions
+- news | Vox | 2026-12-19 | Why Trump is racing to approve his DC projects | https://www.vox.com/the-logoff-newsletter-trump/515136/trump-dc-projects-national-capital-planning-commission

@@ -1,6 +1,7 @@
-# space — 2026-12-19 (Tokyo) — 12 items
+# space — 2026-12-19 (Tokyo) — 13 items
 # kind | source | published | title | link
 
+- institute | ESA top news | 2026-12-18 | Evidence stacks up: Webb details some of first stars to form | https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form
 - news | Space.com | 2026-12-18 | Super Heavy rolls through KSC ahead of 1st Starship Florida launch | Space photo of the day for Dec. 18, 2026 | https://www.space.com/space-exploration/launches-spacecraft/super-heavy-rolls-through-ksc-ahead-of-1st-starship-florida-launch-space-photo-of-the-day-for-dec-18-2026
 - news | Space.com | 2026-12-18 | Our favorite last-minute Christmas gifts for space fans 2026 | https://www.space.com/entertainment/space-movies-shows/our-favorite-last-minute-christmas-gifts-for-space-fans-2026
 - news | Space.com | 2026-12-18 | Want to see more of the night sky? Try this counterintuitive stargazing trick | https://www.space.com/stargazing/want-to-see-more-of-the-night-sky-try-this-counterintuitive-stargazing-trick

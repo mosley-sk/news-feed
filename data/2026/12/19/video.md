@@ -1,13 +1,27 @@
-# video — 2026-12-19 (Tokyo) — 30 items
+# video — 2026-12-19 (Tokyo) — 54 items
 # kind | source | published | title | link
 
 - news | CineD | 2026-12-18 | From Course to Daily Practice: Philip Bloom’s Filmmaking Masterclass App Launches | https://www.cined.com/from-course-to-daily-practice-philip-blooms-filmmaking-masterclass-app-launches/
 - news | DPReview | 2026-12-18 | Camp Snap 110D review: A retro-styled point-and-shoot that’s all about the experience | https://www.dpreview.com/reviews/camp-snap-110d-review-a-retro-styled-point-and-shoot-thats-all-about-the-experience/
 - news | DPReview | 2026-12-18 | Saint Laurent and Polaroid quietly released a $1000 Polaroid SX-70 | https://www.dpreview.com/news/saint-laurent-wraps-a-polaroid-sx-70-in-suede-for-a-luxury-collaboration/
 - news | DPReview | 2026-12-18 | Polaroid to start building the Polaroid Go in its own Polish factory in January 2027 | https://www.dpreview.com/news/polaroid-opens-its-first-camera-factory-and-its-in-poland/
+- news | DPReview | 2026-12-19 | Peak Design wants your opinions on dual camera straps | https://www.dpreview.com/news/peak-design-wants-your-opinions-on-dual-camera-straps/
+- news | DPReview | 2026-12-19 | ACR gets film processing tools, better reflection removal, improved masks and more | https://www.dpreview.com/news/acr-gets-film-processing-tools-better-reflection-removal-improved-masks-and-more/
+- news | DaVinci Resolve coverage via Google News | 2026-12-16 | Video Editing Certification: Your 2027 Guide - Coursera | https://news.google.com/rss/articles/CBMibkFVX3lxTE02aWlLdEl3N2twWDNrWlptWHBwSnJGTGtVSW0tdS16TGVjXzI1MTc1Ykh2MnBIZU1XV0hTVS10bGdRZDVxMng5VDd2NTM2OHEzOXc0V0syNGVHRWxrZzZuY3pjcDVjcDdjbFpfaEZR?oc=5
+- news | DaVinci Resolve coverage via Google News | 2026-12-16 | The 2 Best Laptops for Video and Photo Editing of 2026 | Reviews by Wirecutter - The New York Times | https://news.google.com/rss/articles/CBMilwFBVV95cUxQWmZBTHFTdjlxZ0U1eFBDeXBySDNzWnBxcGtseVBPc0MxNmkwS3pqQ0NDV3JPbDE5QV9jRDBucFN1UzBnQlhfeWhBamduYUxTZEV0SnNxSWw2ODhsUm5rbWJOZmpKTWY1cDVYb3Uwc1ZJSGdnRWN3bUl5MVM1UWlnb0swZ3hCNE9BYlVWbHdHaHdIWlFsYjU0?oc=5
+- news | DaVinci Resolve coverage via Google News | 2026-12-17 | What has become of AutoCut in 2026? - Foro3D | https://news.google.com/rss/articles/CBMigAFBVV95cUxQWi0yQkVLdEs0NzNTUzBqbDdteTdTMXBLYjdLSFBXUENRWXZCUlpJXzhHLVhCa05KTGNWVVg3NzFjUzk1NVltT0hMODFYVlk4RzBNaHBYT0VpVEZZeS1NUUJGal8tZmlqaDA3Tkh6WmZOT0d4QUd5c0J4Yy1EbnVpZA?oc=5
+- news | DaVinci Resolve coverage via Google News | 2026-12-17 | What has become of Beauty Box in 2026? - Foro3D | https://news.google.com/rss/articles/CBMihAFBVV95cUxQS2lnUTlNQUZ4VE8wMzNuWmo2eXNpWS1uQjZ5b1dBWlVOV2NMNnRJc0lRcm4yQ1o5ZUpKRmVCcUxOb0NjclVER25UVE1DbWIyc2wtdThjT1FBQ2U0a1d4NXBUWTNVOFBOcHJKZkVpWmYtZDY5T0gxTnNyV2NuSjVWYnFGdEw?oc=5
+- news | DaVinci Resolve coverage via Google News | 2026-12-18 | What has become of Hawaiki Keyer in 2026? - Foro3D | https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT1RsYmtmeFQyMVI5bDBxREw1dlFIbVJ0YklERno2S054cTlIeWtiZy1yaUt0R0sxaExpNTBHcEYtbkhoUHJHNHp4Y3pCdjYyODAxelJFdm50bGhsenpkampGdTdkLU42bzNWUndERjBsVmhHRE9VeUZOM0NFQzdKY25XdlprU1NX?oc=5
+- news | DaVinci Resolve coverage via Google News | 2026-12-18 | DaVinci Resolve 21.0.3 Released – Keyframe Ease Actions, Interlaced Fixes, and Sony BURANO X-OCN Decode Fix - CineD | https://news.google.com/rss/articles/CBMixAFBVV95cUxQdlZIQi1RdzhFY2MzbEJmVFh1a3RmcUgtREMwZEdYRVJxQTRmUFlUY0JfOF80V1AtY2RQYUhQRjhla2N4NVg5c2Q0QjNLc2pSMGtjbHp1VDJKY1paWjVScV9PNzdEX2FfUHEzMEZkenZCdk1KejB1bW84Z25SYkV5VUlrbThEUG9vcUluNlBtTmtkRXlPYjFab193RTR2cFBZNUZSdEI4NkxxYVVodHYzY25yUWJ4cmFhTFA1aXdBcnB5ZmJ5?oc=5
 - news | Digital Camera World | 2026-12-18 | Tracy Marander, the Nirvana photographer who captured one of the most iconic album covers of the '80s and '90s, dies aged 61 | https://www.digitalcameraworld.com/photography/photography-styles/tracy-marander-nirvana-photographer-who-captured-one-of-the-most-iconic-album-covers-of-the-80s-and-90s-dies-aged-61
 - news | Digital Camera World | 2026-12-18 | Just launched, the Fujifilm X-T6 is already one of the most popular cameras of 2026 – but that may make getting one a challenge | https://www.digitalcameraworld.com/cameras/mirrorless-cameras/just-launched-the-fujifilm-x-t6-is-already-one-of-the-most-popular-cameras-of-2026-but-that-may-make-getting-one-a-challenge
 - news | Digital Camera World | 2026-12-18 | Inspired by 1959, Yashica's new tiny retro compact camera is barely larger than a deck of cards | https://www.digitalcameraworld.com/cameras/compact-cameras/inspired-by-1959-yashicas-new-tiny-retro-compact-camera-is-barely-larger-than-a-deck-of-cards
+- news | Newsshooter | 2026-12-18 | Tilta Hydra x Dan Ming Speed Pan System Cine Rigging Kit | https://www.newsshooter.com/2026/12/18/tilta-hydra-x-dan-ming-speed-pan-system-cine-rigging-kit/
+- news | Newsshooter | 2026-12-18 | FXLion BP-7S500 26V / 489Wh high-power V-Mount battery | https://www.newsshooter.com/2026/12/18/fxlion-bp-7s500-26v-489wh-high-power-v-mount-battery/
+- news | Newsshooter | 2026-12-18 | STC Laser Shielding Sony APS-C V.2 | https://www.newsshooter.com/2026/12/18/stc-laser-shielding-sony-aps-c-v-2/
+- news | Newsshooter | 2026-12-18 | Knuckle Puck Ergonomic Camera Handle | https://www.newsshooter.com/2026/12/18/knuckle-puck-ergonomic-camera-handle/
+- news | Newsshooter | 2026-12-19 | Beeble Agent | https://www.newsshooter.com/2026/12/18/beeble-agent/
+- news | Newsshooter | 2026-12-19 | Save $1,000 USD on the Apple 16″ MacBook Pro (M5 Max, Space Black) | https://www.newsshooter.com/2026/12/18/save-1000-usd-on-the-apple-16-macbook-pro-m5-max-space-black/
 - news | No Film School | 2026-12-18 | Those Canon Firmware Updates Are Here for These Popular Cinema EOS Cameras | https://nofilmschool.com/canon-firmware-updates-download
 - news | No Film School | 2026-12-18 | 100 Ideophones Every Writer Should Keep in Their Back Pocket | https://nofilmschool.com/ideophones-for-writers
 - news | No Film School | 2026-12-18 | The Strategy Behind Entering a Scene Late and Leaving Early | https://nofilmschool.com/arrive-late-leave-early
@@ -17,6 +31,12 @@
 - news | No Film School | 2026-12-18 | More AI Agent Pipelines are Emerging as Beeble Introduces New AI-Native Environment | https://nofilmschool.com/beeble-agent-introduced
 - news | No Film School | 2026-12-18 | Unlock Some Helpful Holiday Savings With These Delkin Devices Memory Cards | https://nofilmschool.com/delkin-devices-memory-cards
 - news | No Film School | 2026-12-18 | What Lifetime's Holiday Thrillers Can Teach You About Plot Logic | https://nofilmschool.com/lifetime-christmas-thriller-screenwriting-lessons
+- news | No Film School | 2026-12-18 | The Art of the Poster: How an Indie Illustrator Turns Films Like ‘Licorice Pizza’ Into Key Art | https://nofilmschool.com/how-an-indie-illustrator-turns-films-like-licorice-pizza-into-key-art
+- news | PRONEWS | 2026-12-19 | Final Cut Pro 13.0.1、マルチカム関連など4件を修正 | https://jp.pronews.com/news/202612191144810325.html
+- news | PRONEWS | 2026-12-19 | 平和精機工業 / Libec、瞬時展開できるビデオ三脚「Quick Deploy」シリーズのPV公開。報道現場での使用感を紹介 | https://jp.pronews.com/news/202612191206810397.html
+- news | PRONEWS | 2026-12-19 | キヤノン、CINEMA EOS SYSTEM 4機種の最新ファーム公開。EOS C50など3機種に「Multi Matrix」追加 | https://jp.pronews.com/news/202612191225810372.html
+- news | PRONEWS | 2026-12-19 | Sekans、無音や発話の繰り返しを自動カットする無料動画編集ソフト [APP SPOT] | https://jp.pronews.com/news/202612191332810132.html
+- news | PRONEWS | 2026-12-19 | KLab、経産省「IP360」採択のAI VTuber制作・配信基盤を発表。2027年初めの一般提供へ | https://jp.pronews.com/news/202612191447810390.html
 - news | PetaPixel | 2026-12-18 | Polaroid Will Open a Brand New Manufacturing Plant Next Month | https://petapixel.com/2026/12/18/polaroid-will-open-a-brand-new-manufacturing-plant-next-month/
 - news | PetaPixel | 2026-12-18 | One of Kubrick’s Ultra-Rare Zeiss 50mm f/0.7 Lenses Could Fetch Nearly $200K at Auction | https://petapixel.com/2026/12/18/one-of-kubricks-ultra-rare-zeiss-50mm-f-0-7-lenses-could-fetch-nearly-200k-at-auction/
 - news | PetaPixel | 2026-12-18 | Hubble Captures Supernova Lighting Up Distant Spiral Galaxy | https://petapixel.com/2026/12/18/hubble-captures-supernova-lighting-up-distant-spiral-galaxy/
@@ -27,7 +47,11 @@
 - news | PetaPixel | 2026-12-18 | If You Haven’t Tried Ilford HP5 Plus, You Should: It’s as Simple as That | https://petapixel.com/2026/12/18/if-you-havent-tried-ilford-hp5-plus-you-should-its-as-simple-as-that/
 - news | PetaPixel | 2026-12-18 | A Student Engineer Designed a Matching Grip for Nikon’s Beloved F3 Film Camera | https://petapixel.com/2026/12/18/a-student-engineer-designed-a-matching-grip-for-nikons-beloved-f3-film-camera/
 - news | PetaPixel | 2026-12-18 | SmallRig Says Its New 2-in-1 Camera Strap Holds 198 Pounds | https://petapixel.com/2026/12/18/smallrig-says-its-new-2-in-1-camera-strap-holds-198-pounds/
+- news | PetaPixel | 2026-12-18 | Webb Offers a Possible First Look at the Universe’s Oldest, Most Massive Stars | https://petapixel.com/2026/12/18/webb-offers-a-possible-first-look-at-the-universes-oldest-most-massive-stars/
 - news | ProVideo Coalition | 2026-12-18 | Digital Heaven Launches CaptionMaster Mac App for Open and Closed Captions | https://www.provideocoalition.com/digital-heaven-captionmaster-mac-captioning-app/
 - news | ProVideo Coalition | 2026-12-18 | Halide 3.5 for iPhone: new release built without any AI | https://www.provideocoalition.com/halide-3-5-for-iphone-new-release-built-without-any-ai/
+- news | ProVideo Coalition | 2026-12-19 | Sony Plans 4K 240p X-OCN for the FX5 in August 2027 or Later | https://www.provideocoalition.com/sony-fx5-stock-availability/
+- news | VIDEO SALON via Google News | 2026-07-30 | 是枝裕和の映画の作り方《最新版》 - VIDEO SALON | https://news.google.com/rss/articles/CBMiTkFVX3lxTE1PRDRnZkh2b1ZmUzZmVXdRVGlBMlNvaWNzc0dINWpaN0hjVnBvZnlDR1ZpeF82dHRvUFlJTkVxamlDQTA4TGk0MFBlemNVQQ?oc=5
 - news | Videomaker | 2026-12-18 | How AI and Online Video Tools Are Changing the Way We Create Content | https://www.videomaker.com/sponsored/how-ai-and-online-video-tools-are-changing-the-way-we-create-content/
 - news | デジカメ Watch | 2026-12-18 | 岡嶋和幸の「あとで買う」 2,059点目：吸湿発熱素材で耳まで温かいキャップ - デジカメ Watch | https://dc.watch.impress.co.jp/docs/column/okajima/2166262.html
+- news | デジカメ Watch | 2026-12-19 | 忘れられない1台～私の愛したデジタルカメラ～富士フイルム FinePix F700/F710 | https://dc.watch.impress.co.jp/docs/reader/memory/2166167.html

@@ -1,4 +1,4 @@
-# world — 2026-12-19 (Tokyo) — 109 items
+# world — 2026-12-19 (Tokyo) — 119 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-18 | Boat sinks off Italy’s Lampedusa killing at least 15 migrants | https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss
@@ -45,6 +45,11 @@
 - news | Al Jazeera | 2026-12-19 | UN to appoint caretaker leader after failing to pick new secretary-general | https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss
 - news | Al Jazeera | 2026-12-19 | Hezbollah supporters launch fireworks toward govt headquarters | https://www.aljazeera.com/video/newsfeed/2026/12/19/hezbollah-supporters-launch-fireworks-toward-govt-headquarters?traffic_source=rss
 - news | Al Jazeera | 2026-12-19 | US judge bars use of Guantanamo to hold immigrants awaiting deportation | https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Rubio clears way to deport Somali refugees without permanent residence | https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Hegseth casts himself apart from ‘boring’ conservatives | https://www.aljazeera.com/video/newsfeed/2026/12/19/hegseth-casts-himself-apart-from-boring-conservatives?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | ‘Shielding families from collapse’: Yemeni women take on low-paid jobs | https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | MLS Cup: Vancouver Whitecaps beat New England 1-0 to win first title | https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Who is David Lisnard, the Cannes mayor shaking up French presidential race? | https://www.aljazeera.com/news/2026/12/19/who-is-david-lisnard-the-cannes-mayor-shaking-up-french-presidential-race?traffic_source=rss
 - news | BBC World | 2026-12-18 | US man who faced nine execution dates told by judge he can walk free from court | https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-18 | Black man stopped by police nearly a dozen times wins landmark Canada court case | https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-18 | Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial | https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss
@@ -82,6 +87,7 @@
 - news | France 24 | 2026-12-18 | The World This Year. 2026 Wrapped. 2027 Foretold. | https://www.france24.com/en/tv-shows/the-world-this-week/20261218-the-world-this-year-2026-wrapped-2027-foretold
 - news | France 24 | 2026-12-18 | Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing | https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing
 - news | France 24 | 2026-12-18 | UK PM wants to replace the unelected chamber with an elected Senate | https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate
+- news | France 24 | 2026-12-19 | Several dead and many missing after floods in Ecuador | https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador
 - news | NPR World | 2026-12-18 | After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait' | https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account
 - news | NPR World | 2026-12-18 | In Italy, a new generation of peace activists pushes back as European countries rearm | https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm
 - news | New York Times World | 2026-12-18 | Sex Is Not a ‘Marital Duty,’ New French Law Makes Clear | https://www.nytimes.com/2026/12/18/world/europe/france-sex-marital-duty-law.html
@@ -91,6 +97,8 @@
 - news | New York Times World | 2026-12-18 | Mexican Journalist Gets Justice Against the Man Convicted of Ordering Her Torture | https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html
 - news | New York Times World | 2026-12-18 | 3 Are Injured on a Ride at Irn-Bru Carnival in Scotland | https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html
 - news | New York Times World | 2026-12-18 | U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes | https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html
+- news | New York Times World | 2026-12-19 | France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget | https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html
+- news | New York Times World | 2026-12-19 | Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time | https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html
 - news | The Guardian World | 2026-12-18 | Ranulph Fiennes’s wife has lasting power of attorney suspended | https://www.theguardian.com/uk-news/2026/dec/18/ranulph-fiennes-wife-power-of-attorney-suspended
 - news | The Guardian World | 2026-12-18 | Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians | https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians
 - news | The Guardian World | 2026-12-18 | ‘Get on with’ delivering £5bn Leeds tram, Rachel Reeves tells ministers | https://www.theguardian.com/uk-news/2026/dec/18/leeds-tram-delivery-rachel-reeves
@@ -106,6 +114,8 @@
 - news | The Guardian World | 2026-12-18 | Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84 | https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead
 - news | The Guardian World | 2026-12-18 | Australian of the Year Katherine Bennell-Pegg knocked back for mission to International Space Station | https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station
 - news | The Guardian World | 2026-12-19 | Trump tells South Korean president US troops will be pulled unless trade deficit reduced | https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced
+- news | The Guardian World | 2026-12-19 | Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next | https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato
+- news | The Guardian World | 2026-12-19 | British man deported from Sweden ended up sleeping rough in UK | https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk
 - official | UN News | 2026-12-18 | Afghanistan: ‘More and more children are going to die’ as clinics close | https://news.un.org/feed/view/en/story/2026/12/1169027
 - official | UN News | 2026-12-18 | Anti-migrant sentiment growing worldwide: IOM chief | https://news.un.org/feed/view/en/story/2026/12/1169025
 - official | UN News | 2026-12-18 | Internet Governance Forum closes with call for inclusive, accountable AI | https://news.un.org/feed/view/en/story/2026/12/1169032
