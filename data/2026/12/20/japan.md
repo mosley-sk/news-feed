@@ -1,4 +1,4 @@
-# japan — 2026-12-20 (Tokyo) — 24 items
+# japan — 2026-12-20 (Tokyo) — 25 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-19 | Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire | https://japantoday.com/category/world/hamas-accuses-eisenkot-of-%27blatant-disregard%27-for-gaza-ceasefire
@@ -25,3 +25,4 @@
 - news | Nikkei Asia |  | Japanese companies issue record $160bn in foreign-currency bonds | https://asia.nikkei.com/business/finance/japanese-companies-issue-record-160bn-in-foreign-currency-bonds
 - news | Nikkei Asia |  | Number of emerging firms on Tokyo bourse to fall for 1st time in JPX era | https://asia.nikkei.com/business/markets/ipo/number-of-emerging-firms-on-tokyo-bourse-to-fall-for-1st-time-in-jpx-era
 - news | Nikkei Asia |  | Bali must put limits on its tourism boom | https://asia.nikkei.com/opinion/bali-must-put-limits-on-its-tourism-boom
+- news | The Japan Times | 2026-12-19 | Erling Haaland strikes twice to lift Manchester City to win over Hull City | https://www.japantimes.co.jp/sports/2026/12/20/soccer/erling-haaland-man-city-win/

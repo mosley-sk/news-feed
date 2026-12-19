@@ -1,4 +1,4 @@
-# music — 2026-12-20 (Tokyo) — 50 items
+# music — 2026-12-20 (Tokyo) — 52 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-19 | Mad Filter 2 adds a step sequencer and goes FREE for Christmas | https://bedroomproducersblog.com/2026/12/19/mad-filter-2-free/
@@ -49,5 +49,7 @@
 - news | KVR new plugins & apps | 2026-12-19 | B2K Vekt Audio Hub | https://www.kvraudio.com/product/vekt-audio-hub-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42648
 - news | KVR new plugins & apps | 2026-12-19 | Biltroy Audio Biltroy Scope | https://www.kvraudio.com/product/biltroy-scope-by-biltroy-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42649
 - news | KVR new plugins & apps | 2026-12-19 | DiBase Spin4Evar | https://www.kvraudio.com/product/spin4evar-by-dibase?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42650
+- news | KVR new plugins & apps | 2026-12-19 | Darwin's Cat Power Amp | https://www.kvraudio.com/product/power-amp-by-darwins-cat?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42651
+- news | KVR new plugins & apps | 2026-12-19 | Darwin's Cat Shimmer | https://www.kvraudio.com/product/shimmer-by-darwins-cat?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42652
 - news | MusicRadar | 2026-12-19 | “The versatility of the EAD is extremely impressive, with applications across the board”: Yamaha EAD20 review | https://www.musicradar.com/drums/drum-gear/yamaha-ead20-review
 - news | Synth Anatomy | 2026-12-19 | Daisy Audio Seed3 Dev Kits: build hardware synths & effects as easily as patching a software modular | https://synthanatomy.com/2026/12/daisy-audio-seed3-dev-kits-three-open-hardware-platforms-for-your-custom-synths-modules-and-pedals.html
