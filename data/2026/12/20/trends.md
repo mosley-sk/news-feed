@@ -1,0 +1,42 @@
+# trends — 2026-12-20 (Tokyo) — 39 items
+# kind | source | published | title | link
+
+- news | Boing Boing | 2026-12-19 | Find out what that unlabeled houseplant is with Plantum for $13.99 | https://boingboing.net/2026/12/19/find-out-what-that-unlabeled-houseplant-is-with-plantum-for-13-99.html
+- news | GIGAZINE | 2026-12-19 | SANDISKのNAS用2.5インチSSD「NAS 600」の速度を測定してみた | https://gigazine.net/news/20261220-sandisk-ssd-nas-600/
+- news | GIGAZINE | 2026-12-19 | 14.0型ノートPCで世界最軽量な「FMV Note U(UX-L3B)」のバッテリー駆動時間やベンチマークを計測してみた | https://gigazine.net/news/20261220-fmv-note-u-benchmark/
+- news | Google Trends Japan | 2026-12-19 | ドゥームズデイ 考察 | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%89%E3%82%A5%E3%83%BC%E3%83%A0%E3%82%BA%E3%83%87%E3%82%A4+%E8%80%83%E5%AF%9F&date=2026-12-20+2026-12-20
+- news | Google Trends Japan | 2026-12-19 | 三浦春馬 | https://trends.google.com/trends/explore?geo=JP&q=%E4%B8%89%E6%B5%A6%E6%98%A5%E9%A6%AC&date=2026-12-20+2026-12-20
+- news | Google Trends Japan | 2026-12-19 | siri | https://trends.google.com/trends/explore?geo=JP&q=siri&date=2026-12-20+2026-12-20
+- news | Google Trends Japan | 2026-12-19 | ロックアウトとは | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%AD%E3%83%83%E3%82%AF%E3%82%A2%E3%82%A6%E3%83%88%E3%81%A8%E3%81%AF&date=2026-12-20+2026-12-20
+- news | Google Trends Japan | 2026-12-19 | ミラン 対 コモ | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%9F%E3%83%A9%E3%83%B3+%E5%AF%BE+%E3%82%B3%E3%83%A2&date=2026-12-20+2026-12-20
+- news | Google Trends Japan | 2026-12-19 | リヴァプール 対 トッテナム | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%AA%E3%83%B4%E3%82%A1%E3%83%97%E3%83%BC%E3%83%AB+%E5%AF%BE+%E3%83%88%E3%83%83%E3%83%86%E3%83%8A%E3%83%A0&date=2026-12-20+2026-12-20
+- news | Google Trends Japan | 2026-12-19 | fod | https://trends.google.com/trends/explore?geo=JP&q=fod&date=2026-12-20+2026-12-20
+- news | Google Trends Japan | 2026-12-19 | スポティファイ | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%B9%E3%83%9D%E3%83%86%E3%82%A3%E3%83%95%E3%82%A1%E3%82%A4&date=2026-12-20+2026-12-20
+- news | Google Trends Japan | 2026-12-19 | アーリング・ブラウト・ハーランド | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%A2%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%BB%E3%83%96%E3%83%A9%E3%82%A6%E3%83%88%E3%83%BB%E3%83%8F%E3%83%BC%E3%83%A9%E3%83%B3%E3%83%89&date=2026-12-20+2026-12-20
+- news | Google Trends Japan | 2026-12-19 | 藤田ニコル | https://trends.google.com/trends/explore?geo=JP&q=%E8%97%A4%E7%94%B0%E3%83%8B%E3%82%B3%E3%83%AB&date=2026-12-20+2026-12-20
+- news | Google Trends US | 2026-12-19 | posiciones de manchester city contra hull city | https://trends.google.com/trends/explore?geo=US&q=posiciones+de+manchester+city+contra+hull+city&date=2026-12-20+2026-12-20
+- news | Google Trends US | 2026-12-19 | ac milan | https://trends.google.com/trends/explore?geo=US&q=ac+milan&date=2026-12-20+2026-12-20
+- news | Google Trends US | 2026-12-19 | lj phillips jr | https://trends.google.com/trends/explore?geo=US&q=lj+phillips+jr&date=2026-12-20+2026-12-20
+- news | Google Trends US | 2026-12-19 | iowa football roster | https://trends.google.com/trends/explore?geo=US&q=iowa+football+roster&date=2026-12-20+2026-12-20
+- news | Google Trends US | 2026-12-19 | costco tariff refunds lower prices | https://trends.google.com/trends/explore?geo=US&q=costco+tariff+refunds+lower+prices&date=2026-12-20+2026-12-20
+- news | Google Trends US | 2026-12-19 | jim knowles | https://trends.google.com/trends/explore?geo=US&q=jim+knowles&date=2026-12-20+2026-12-20
+- news | Google Trends US | 2026-12-19 | iowa dolly parton | https://trends.google.com/trends/explore?geo=US&q=iowa+dolly+parton&date=2026-12-20+2026-12-20
+- news | Google Trends US | 2026-12-19 | very high covid wastewater states | https://trends.google.com/trends/explore?geo=US&q=very+high+covid+wastewater+states&date=2026-12-20+2026-12-20
+- news | Google Trends US | 2026-12-19 | faizon brandon | https://trends.google.com/trends/explore?geo=US&q=faizon+brandon&date=2026-12-20+2026-12-20
+- news | Google Trends US | 2026-12-19 | cortland football | https://trends.google.com/trends/explore?geo=US&q=cortland+football&date=2026-12-20+2026-12-20
+- news | Hypebeast | 2026-12-19 | The Air Force 1 That Doesn’t Wait for Clear Skies | https://hypebeast.com/2026/12/the-air-force-1-that-doesnt-wait-for-clear-skies
+- news | Hypebeast | 2026-12-19 | Jacques Marie Mage Turns Stanley Kubrick’s ‘A Clockwork Orange’ Into Eyewear | https://hypebeast.com/2026/12/jacques-marie-mage-stanley-kubrick-a-clockwork-orange-eyewear-release-info
+- news | Hypebeast | 2026-12-19 | New Arrivals From HBX: Human Made | https://hypebeast.com/2026/12/new-arrivals-from-hbx-human-made-12
+- news | Memebase | 2026-12-19 | ‘You’re doing the best you can, Mom and Dad!': A family gathering of parenting laughs for witty mothers and fathers (December 19, 2026) | https://cheezburger.com/47727109/youre-doing-the-best-you-can-mom-and-dad-a-family-gathering-of-parenting-laughs-for-witty-mothers
+- news | Memebase | 2026-12-19 | The Most Entertaining Takes From TikTok This Week (December 19, 2026) | https://cheezburger.com/47715589/the-most-entertaining-takes-from-tiktok-this-week-december-19-2026
+- news | Memebase | 2026-12-19 | 25+ Grandma Memes Baking Cookies and Knitting Sweaters | https://cheezburger.com/47716613/25-grandma-memes-baking-cookies-and-knitting-sweaters
+- news | Memebase | 2026-12-19 | 25 Snow Memes to Enjoy From the Warm Side of the Window | https://cheezburger.com/47708677/25-snow-memes-to-enjoy-from-the-warm-side-of-the-window
+- news | Real Sound | 2026-12-20 | 板野友美「みんなは何枚目が好き？」 LA旅行でセレブなおしゃれコーデ「見惚れてます」「顔が小さい」 | https://realsound.jp/2026/12/post-2621457.html
+- news | The Daily Dot | 2026-12-19 | TikToker’s Test Results Nearly Ended Her Relationship During Pregnancy: ‘Is that his character?’ | https://dailydot.com/pregnant-woman-false-positive-test-36-weeks/
+- news | Togetter | 2026-12-19 | 「何だその無礼な乳は！許す！」切捨御免を描いた一枚のイラスト、切り捨てられそうなお姉さんがとても色気を感じる | https://togetter.com/li/2786238
+- news | Togetter | 2026-12-19 | 【閲覧注意】「入隊の儀式をやる」陸自の「私的訓練」事件が大きな議論となる中、自衛隊内、男性同士の性暴力が壮絶だった | https://togetter.com/li/2786258
+- news | Togetter | 2026-12-19 | スーパーで買った魚を頭ごと鍋にして食ってたら、噛めない硬いものが→吐き出したら恐ろしい物が混入していた | https://togetter.com/li/2786266
+- news | Togetter | 2026-12-19 | 「浮世絵の二の舞」将来の印税にも評価額で税金が発生するなど、漫画にかかる相続税の深刻さに非難の声 | https://togetter.com/li/2786275
+- news | Togetter | 2026-12-19 | 新築の際、軽い気持ちで庭に『ゴールドクレスト』を植えるのはやめておいた方が良い→その理由とは？「素人が軽いノリで植樹するのは絶対にやめた方がいい」 | https://togetter.com/li/2786289
+- news | Togetter | 2026-12-19 | 「すっげー時代」資産のあった古代ローマには飯に香草を山ほど使った→結果、一部が絶滅になり、最後の一本は皇帝ネロに献上された | https://togetter.com/li/2786300
+- news | オモコロ | 2026-12-19 | ニュース！オモコロウォッチ！200「お前のサムネなあ、青くなってきている」 | https://omocoro.jp/radio/602498/

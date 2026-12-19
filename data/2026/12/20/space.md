@@ -1,0 +1,6 @@
+# space — 2026-12-20 (Tokyo) — 3 items
+# kind | source | published | title | link
+
+- news | Space.com | 2026-12-19 | Will we ever be able to accurately predict the northern lights? | https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights
+- news | Space.com | 2026-12-19 | SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos) | https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch
+- news | Space.com | 2026-12-19 | SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try | https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-19-2026-starship-launch-double-landing-attempt

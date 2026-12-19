@@ -1,10 +1,10 @@
 # Candidates — 2026-12-20 (Tokyo) — last 24h
-# 967 items collected, 953 after mutes, 862 distinct stories; top stories per section below.
+# 1044 items collected, 1028 after mutes, 925 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (171 stories)
+## world (185 stories)
 - 16.0 | news | 9 sources: France 24; BBC World; Al Jazeera; WSJ Markets +5 | 2026-12-19 | Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO | https://www.france24.com/en/video/20261219-luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo
   > Luigi Mangione was sentenced to more than 35 years in prison Friday for stalking and killing UnitedHealthcare CEO Brian Thompson, whose shooting rattled corporate America and tapped into the public’s anger over the U.S. health insurance industry.
   also: https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss
@@ -21,6 +21,9 @@
   also: https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/
 - 4.0 | news | 1 sources: The Guardian World | 2026-12-19 | Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they’re stuck in immigration limbo | https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration
   > As Australia works to cut migration, young British travellers face personal and career turmoil amid delays on working holiday visas Hundreds of British working…
+- 4.0 | news | 3 sources: France 24; Al Jazeera; BBC World | 2026-12-19 | US says Somali refugees without permanent residence can be deported | https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported
+  > The US State Department said Friday that Somali refugees living in the United States who lack permanent resident status could be deported because they "present…
+  also: https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss
 - 4.0 | news | 3 sources: BBC World; Al Jazeera; France 24 | 2026-12-19 | United Nations Security Council backs phased UNIFIL exit from Lebanon | https://www.france24.com/en/un-security-council-backs-phased-unifil-exit-from-lebanon
   > The UN Security Council adopted a resolution setting out how UNIFIL peacekeepers will withdraw from Lebanon during 2027 after nearly five decades, with the…
   also: https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss
@@ -32,8 +35,6 @@
   > His pledges to slash public spending and tighten immigration rules are drawing voters from France’s traditional right.
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-18 | Belgian forgery investigators seize thousands of artworks | https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss
   > Investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet and Salvador Dali, among others.
-- 3.0 | news | 1 sources: Al Jazeera | 2026-12-18 | WHO chief urges end to conflict complicating Congo’s bid to beat Ebola | https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss
-  > Attacks on health centres and displacement hinder efforts to contain outbreak, which has killed more than 6,600 people.
 
 ## japan (55 stories)
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-19 | Yen slips as BOJ’s Ueda struggles to ‘out-hawk’ Fed | https://www.japantimes.co.jp/business/2026/12/19/markets/yen-slips-boj-ueda-fed/
@@ -80,7 +81,7 @@
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-18 | Google launches Gemini Helium AI model that can cut coding costs | https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html
   > Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.
 
-## tech (128 stories)
+## tech (130 stories)
 - 4.5 | blog,news | 2 sources: Techmeme; OpenAI news | 2026-12-18 | OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API (OpenAI) | https://www.techmeme.com/261218/p19#a261218p19
   > OpenAI : OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API — A new voice model that can listen, speak, and see—all at the same time — We're introducing GPT-Live-1.2, our smartest …
   also: https://openai.com/index/introducing-gpt-live-1-2
@@ -95,6 +96,11 @@
 - 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-19 | Gitlab.com now supports post-quantum SSH keys | https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/
   > Article URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/ Comments URL: https://news.ycombinator.com/item?id=50961089 Points: 202 #…
   also: https://portwatch-vi.xyz/
+- 3.0 | news | 1 sources: Techmeme | 2026-12-19 | Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is (Nathan Lambert/Interconnects AI) | https://www.techmeme.com/261219/p12#a261219p12
+  > Nathan Lambert / Interconnects AI : Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is…
+- 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-19 | Former employees say OpenAI and Anthropic prioritized winning over safety | https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety
+  > Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety Comments URL:…
+  also: https://github.com/the-shop/mitnc https://twitter.com/mark_k/status/2134189805395120497
 - 3.0 | news | 1 sources: Ars Technica | 2026-12-18 | Anthropic wants to solve biology. It needs scientists’ help. | https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/
   > A new program offers up to $100 million to pursue biology conjectures generated by Claude.
 - 3.0 | news | 1 sources: Ars Technica | 2026-12-18 | Edible "battery noodles" used to power implants | https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/
@@ -107,12 +113,8 @@
   > The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.
 - 3.0 | news | 1 sources: The Register | 2026-12-18 | Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop | https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773
   > Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon
-- 3.0 | news | 1 sources: The Register | 2026-12-18 | Anthropic offers scientists $100 million to find out whether its AI is talking nonsense | https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779
-  > AI biz enlists scientists to test hundreds of unproven theories about the natural world
-- 3.0 | news | 1 sources: Techmeme | 2026-12-18 | OpenAI details its Intelligent UI, which combines Markdown, JSX, and JavaScript with a server-side compiler and has served all ChatGPT responses since October (Paul Sawers/The New Stack) | https://www.techmeme.com/261218/p26#a261218p26
-  > Paul Sawers / The New Stack : OpenAI details its Intelligent UI, which combines Markdown, JSX, and JavaScript with a server-side compiler and has served all…
 
-## science (92 stories)
+## science (105 stories)
 - 5.5 | journal | 1 sources: Nature Communications | 2026-12-18 | Photocatalyzed tail-to-tail olefin cross-coupling | https://www.nature.com/articles/s41467-026-80605-6
   > Nature Communications, Published online: 18 December 2026; doi:10.1038/s41467-026-80605-6 Olefin cross-coupling offers a versatile route to C(sp³)–C(sp³) bond formation, but controlling tail-to-tail regioselectivity remains challenging. Here, the authors report a modular photoredox strategy that harnesses in situ hydroboration and radical addition to enable regioselective coupling of abundant…
 - 4.5 | journal | 1 sources: Science Advances | 2026-12-18 | D-LSNAR: A deep learning framework for automated whole-brain single-neuron reconstruction and multiscale morphological analysis | https://www.science.org/doi/abs/10.1126/sciadv.aeh9050?af=R
@@ -126,14 +128,14 @@
   > Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-81238-5 Solid-state lithium-metal batteries can fail as lithium dendrites grow within the electrolyte and at interfaces. In this work, iodine-coated electrolyte particles are combined with an iodine–indium-modified lithium electrode to suppress dendrite growth, enabling stable cycling under low pressure.
 - 4.0 | news | 1 sources: Phys.org | 2026-12-19 | East Asia sees more heat waves followed by heavy rainfall | https://phys.org/news/2026-12-east-asia-heavy-rainfall.html
   > What if a climate disaster expected once every 223 years began striking about once a decade? A new study finds that compound climate extremes, in which a heat…
+- 3.0 | news | 1 sources: Phys.org | 2026-12-19 | AI is helping solve famous 'Millennium' math problems—but what are these problems and why do they matter? | https://phys.org/news/2026-12-ai-famous-millennium-math-problems.html
+  > A researcher at the AI company Anthropic made a splash in the field of mathematics on Nov. 20, 2026, when he announced he'd used an AI model to solve a famous…
 - 3.0 | news | 1 sources: Science (news) | 2026-12-18 | PET scans can detect ‘zombie’ cells linked to aging and cancer | https://www.science.org/content/article/pet-scans-can-detect-zombie-cells-linked-aging-and-cancer
   > For the first time, researchers use imaging technology to visualize senescent cells in humans
 - 3.0 | news | 1 sources: Phys.org | 2026-12-18 | UV laser pulses open a cobalt cage and let water in | https://phys.org/news/2026-12-uv-laser-pulses-cobalt-cage.html
   > To prevent heavy metals from reacting further, chemists can expose them to chelating agents, which surround heavy metals like a cage. This strategy can be…
 - 3.0 | news | 1 sources: Phys.org | 2026-12-18 | Experimental vaccine offers a new approach to preventing drug-resistant bacterial infections | https://phys.org/news/2026-12-experimental-vaccine-approach-drug-resistant.html
   > Dozens of different bacteria, fungi and viruses can cause pneumonia, making therapeutic decisions difficult. Treating an infection caused by a particular…
-- 3.0 | news | 1 sources: Phys.org | 2026-12-18 | Artificial cells learn to release their own products as droplets without rupturing | https://phys.org/news/2026-12-artificial-cells-products-droplets-rupturing.html
-  > Living cells continuously manufacture, package and release molecules such as proteins and nucleic acids. To accomplish this, they rely on highly complex…
 
 ## physics (11 stories)
 - 2.5 | journal | 1 sources: Physical Review Letters | 2026-12-18 | Locality of Quantum Theory Does Not Require Complex Numbers | http://link.aps.org/doi/10.1103/s5z8-5v7x
@@ -161,7 +163,7 @@
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-18 | Remote Mild Traumatic Brain Injury and Preliminary Findings of Neurodegenerative Biomarkers and Proteomics in MCI | https://www.biorxiv.org/content/10.64898/2026.12.17.774912v1?rss=1
   > Whether mild traumatic brain injury (mTBI) increases risk for cognitive decline remains unresolved. Here we explore if cerebrospinal fluid-derived markers of…
 
-## health (92 stories)
+## health (94 stories)
 - 5.5 | preprint | 1 sources: medRxiv (all) | 2026-12-18 | Tonsillectomy and Adenoidectomy in the Brazilian Public Health System, 2015-2025: Pandemic Collapse, Record Recovery, and Persistent Regional Inequality | https://www.medrxiv.org/content/10.64898/2026.12.17.26370759v1?rss=1
   > Introduction: Nationwide data on tonsillectomy and adenoidectomy in the Brazilian Unified Health System (SUS) after the COVID-19 pandemic are lacking. Methods: Ecological time-series study of all SUS admissions for adenoidectomy, tonsillectomy, or both, from 2015 to 2025 (Hospital Information System). Rates per 100,000 inhabitants were analyzed by Prais-Winsten regression adjusted for 2020-2021;…
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-18 | The Mindfulness and Self-Compassion Program for Caregivers of People with Dementia: Outcomes and Reflections from an Open Pilot | https://www.medrxiv.org/content/10.64898/2026.12.16.26370676v1?rss=1
@@ -179,19 +181,19 @@
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-18 | Predictive performance and anatomical concordance of deep learning for obstructive sleep apnea screening using lateral cephalograms | https://www.medrxiv.org/content/10.64898/2026.12.16.26370713v1?rss=1
   > Obstructive sleep apnea (OSA) is a common sleep disorder but is largely undiagnosed. In East Asian populations, craniofacial anatomy is a major contributor to…
 
-## energy (12 stories)
+## energy (14 stories)
 - 3.0 | news | 1 sources: Electrek | 2026-12-18 | Rivian says R2 is coming to Canada in mid-2027, still without a price | https://electrek.co/2026/12/18/rivian-r2-canada-mid-2027-price-tariff/
   > Rivian has put a rough date on the R2’s Canadian launch: mid-2027. Chief Software Officer Wassym Bensaid shared the timing on X today. What he didn’t share is a price. And with Canada charging a 25% tariff on US-built cars, that’s the number that matters most. more…
+- 1.0 | news | 1 sources: Electrek | 2026-12-19 | Oxa NexSys physical AI becomes first to receive TÜV SÜD safety certification | https://electrek.co/2026/12/19/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification/
+  > Physical AI experts Oxa made a bit of history this week, by becoming the first company in the world to have a Physical AI certified to perform a safety function under the EU’s new TÜV SÜD Machinery Regulation. more…
+- 1.0 | news | 1 sources: Electrek | 2026-12-19 | I turned a shipping container into an off-grid solar-powered shed. Here’s how easy it was | https://electrek.co/2026/12/19/i-turned-a-shipping-container-into-an-off-grid-solar-powered-shed-heres-how-easy-it-was/
+  > Shipping containers are one of the most useful pieces of international standardization of the last century, going far beyond their original intended purpose of global cargo. The rugged, watertight boxes are perfect for cheap, simple storage sheds and workshops, and the internet is full of creative examples. But what if you want to run electricity to a shipping container in a remote location to…
 - 1.0 | news | 1 sources: Electrek | 2026-12-18 | EVs could cost $2,900 less than gas cars – without tax credits | https://electrek.co/2026/12/18/evs-could-cost-2900-less-than-gas-cars-without-tax-credits/
   > EVs could cost up to $2,900 less to buy than comparable gas-powered cars in a decade – and that’s without tax credits or rebates, according to a new study. That’s even before you factor in what you’d save on gas and maintenance. more…
 - 1.0 | news | 1 sources: Electrek | 2026-12-18 | Santa gets a new Benz, big trucks get funded, and HD charging with Greenlane | https://electrek.co/2026/12/18/santa-gets-a-new-benz-big-trucks-get-funded-and-hd-charging-with-greenlane/
   > On today’s snow-capped episode of Quick Charge , we check out Santa’s new, 800 hp Mercedes-Benz, ZET Scale’s plans to put 2,500 new Tesla electric semi trucks on the road, and talk about how to charge them with Greenlane CEO Patrick MacDonald-King. more…
-- 1.0 | news | 1 sources: Electrek | 2026-12-18 | BMW drops another gas car as its Neue Klasse EVs roll out | https://electrek.co/2026/12/18/bmw-drops-another-gas-car-neue-klasse-evs-roll-out/
-  > BMW is making more changes to its lineup as it prepares for a new generation of vehicles, with another gas-powered model now being phased out. more…
-- 1.0 | news | 1 sources: Electrek | 2026-12-18 | Connecticut just turned its lampposts into EV chargers | https://electrek.co/2026/12/18/connecticut-just-turned-its-lampposts-into-ev-chargers/
-  > Lampposts in nine Connecticut communities are now doing double duty as EV chargers. more…
 
-## space (15 stories)
+## space (17 stories)
 - 4.5 | news | 2 sources: Space.com; Mashable | 2026-12-18 | The James Webb Space Telescope is finally leading astronomers to the universe's first stars | https://www.space.com/astronomy/james-webb-space-telescope/the-james-webb-space-telescope-is-finally-leading-astronomers-to-the-universes-first-stars
   > The James Webb Space Telescope has observed a "pristine" galaxy unspoiled by heavy elements, leading scientists closer to the first stars born just 100 million years after the Big Bang.
   also: https://mashable.com/science/nasa-james-webb-space-telescope-first-stars
@@ -204,7 +206,7 @@
 - 3.0 | news | 1 sources: The Planetary Society | 2026-12-18 | Destinations galore | https://www.planetary.org/the-downlink/destinations-galore
   > BepiColombo successfully separates around Mercury, and the Hera mission team shares what they’ve found around the asteroid Dimorphos.
 
-## music (65 stories)
+## music (69 stories)
 - 6.0 | news | 1 sources: KVR Audio instruments news | 2026-12-18 | Its Hello Audio releases free Emotional Bansi (AU & VST3) | https://www.kvraudio.com/news/its-hello-audio-releases-free-emotional-bansi-au-and-vst3-70685?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70685
   > Its Hello Audio , an audio software and music production studio based in Lampung, Indonesia, has released Emotional Bansi , a free virtual instrument plugin for Windows and macOS. Emotional Bansi is built from recordings of the bansi, a traditional end-blown bamboo flute from Minangkabau, West Sumatra, and made for film scoring, folk arrangements and contemporary production. It has two modes:…
 - 5.5 | news | 2 sources: KVR Audio top stories; KVR new plugins & apps | 2026-12-18 | W. A. Production Monstrum | https://www.kvraudio.com/product/monstrum-by-w-a-production?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42592
@@ -223,16 +225,24 @@
   > Mullret has updated Polyfray , its 8-voice textural synthesizer, to version 1.1.1. Polyfray is now available for Windows as a VST3 instrument plug-in,…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-19 | 24 Karat Recordings CHRYSOS | https://www.kvraudio.com/product/chrysos-by-24-karat-recordings?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42616
   > CHRYSOS is a sampler built for chopping breaks, from 24 Karat, a jungle label running since 1994. Drop in a break and the drum splitter pulls out the kick, the…
+- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-19 | JAWS SOUND Punch The Monkey — 申拳 — | https://www.kvraudio.com/product/punch-the-monkey-by-jaws-sound?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42618
+  > Introductory sale: US$10 (regular US$149) through January 12, 2027 at 08:59 JST. Punch The Monkey is a saturation plug-in that lets you process the full signal…
+- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-19 | Kreuzberg Audio SCHLEIFE | https://www.kvraudio.com/product/schleife-by-kreuzberg-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42617
+  > SCHLEIFE is a feedback distortion tuned to the note you play, with five resonators, a morph filter and a limiter inside the loop . Patching distortion and…
+- 4.0 | news | 1 sources: Bedroom Producers Blog | 2026-12-19 | Mad Filter 2 adds a step sequencer and goes FREE for Christmas | https://bedroomproducersblog.com/2026/12/19/mad-filter-2-free/
+  > The new step sequencer in Mad Filter 2 lets you turn a sustained chord into a rhythmic pattern with different types of filter modulation. Rast Sound is giving…
 - 4.0 | news | 1 sources: Synth Anatomy | 2026-12-18 | Chromaphon X: a 32-track performance groovebox with synthesis and sampling | https://synthanatomy.com/2026/12/chromaphon-x-a-32-track-performance-groovebox-with-synthesis-and-sampling.html
   > Chromaphon X is an upcoming new 32-track performance groovebox with built-in synthesis, sampling, and deep sequencing. Christmas is just around the corner, and…
-- 4.0 | news | 1 sources: Synth Anatomy | 2026-12-18 | Melatonin Sine Machine, an additive Synthesizer that is easy to use and fun: now for iPadOS | https://synthanatomy.com/2026/12/melatonin-sine-machine-an-additive-synthesizer.html
-  > Melatonin Sine Machine is a new additive Synthesizer plugin for macOS, Linux and Windows that promises to be easy to use and fun—now for iPadOS This summer,…
-- 4.0 | news | 1 sources: Synth Anatomy | 2026-12-18 | Elta Music POLYVOX 8, a Polivoks-inspired MPE analog polyphonic Synthesizer: new demos | https://synthanatomy.com/2026/12/elta-music-polyvox-8-an-mpe-analog-polyphonic-synthesizer-inspired-by-the-polivoks-synths.html
-  > Elta Music POLYVOX 8 is an upcoming MPE analog polyphonic Synthesizer inspired by the Polivoks synths of the past: new demos A little over a year ago, the…
-- 4.0 | news | 1 sources: Gearnews | 2026-12-18 | Best Software Synths of 2026 | https://www.gearnews.com/best-software-synths-of-2026-synth/
-  > Vibe coding hasn’t killed the plugin industry yet. These are the best software synths of 2026 - and boy do they sound amazing. The post Best Software Synths of…
 
-## culture (79 stories)
+## culture (96 stories)
+- 4.5 | news | 2 sources: Mashable; Techmeme | 2026-12-18 | Neel Nanda, a lead on Google DeepMind's interpretability team, resigns to join METR, calls for pacing AI development and warns of an "AI Chernobyl" (Nick Robins-Early/The Guardian) | https://www.techmeme.com/261218/p39#a261218p39
+  > Nick Robins-Early / The Guardian : Neel Nanda, a lead on Google DeepMind's interpretability team, resigns to join METR, calls for pacing AI development and warns of an “AI Chernobyl” — Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate
+  also: https://mashable.com/tech/google-ai-researcher-resigns-chernobyl
+- 4.0 | news | 3 sources: Rolling Stone; The Guardian World; Variety | 2026-12-18 | First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment | https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment
+  > Film’s costume designer had said an outfit worn by Timothée Chalamet had been inspired by one belonging to a previous Tibetan leader Early screenings in China of Dune: Part Three have reportedly been cancelled after the film’s costume designer cited the Dalai Lama as an inspiration. China’s Film Bureau, the regulatory body overseeing its film industry, notified local cinemas on Friday to call off…
+  also: https://www.rollingstone.com/tv-movies/tv-movie-news/china-cancels-dune-part-three-premiere-designer-dalai-lama-1235680111/ https://variety.com/2026/film/news/dune-part-three-china-previews-canceled-dalai-lama-row-1236978753/
+- 3.0 | news | 1 sources: Rolling Stone | 2026-12-19 | ‘Scrubs’ Producer Eric Weinberg Convicted of 11 Felony Counts of Rape and Sexual Assault | https://www.rollingstone.com/tv-movies/tv-movie-news/scrubs-producer-eric-weinberg-convicted-rape-sexual-assault-1235680099/
+  > 66-year-old writer and producer faces life in prison after being found guilty of forcible rape, sexual battery and sexual penetration by force
 - 3.0 | news | 1 sources: Mashable | 2026-12-18 | Nvidias quarterly report arrived late, and it came with big warnings for investors | https://mashable.com/tech/nvidia-q3-2026-quaterly-report-warnings-for-investors
   > In its Q3 quarterly report, Nvidia warned investors about some notable risks that could impact the company's performance in the year to come.
 - 3.0 | news | 1 sources: Polygon | 2026-12-19 | 26 Marvel Heroes ‘Avengers: Doomsday’ Left on the Sidelines | https://www.polygon.com/avengers-doomsday-missing-marvel-characters/
@@ -240,26 +250,20 @@
 - 3.0 | news | 1 sources: Mashable | 2026-12-19 | Get GPT, Claude, and Gemini in one $27.99 lifetime plan through Dec. 20 | https://mashable.com/tech/dec-19-askanymodel-ai-pro-plan-lifetime-subscription
   > Get lifetime access to AskAnyModel AI Pro for $27.99 (reg. $499) with code GIFT30 through Dec. 20 and compare up to six AI responses side by side.
   also: https://mashable.com/tech/dec-19-1minai-advanced-business-plan-lifetime-subscription
-- 1.0 | news | 1 sources: Polygon | 2026-12-18 | Every Free Game on Steam, Epic, and Xbox Right Now (Dec. 18-24) | https://www.polygon.com/free-games-right-now-steam-epic-xbox-dec-18-24/
-  > Check out the free games you can try out this week across all digital platforms.
-- 1.0 | news | 1 sources: Polygon | 2026-12-18 | 8 New TV Shows to Watch this Weekend on Netflix, Prime Video, and Paramount Plus (December 18 – 20) | https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-december-18-20/
-  > In this week's TV streaming column, there's the release of an animated show set in a well-established world, a Taylor Sheridan spinoff, and more.
-  also: https://www.polygon.com/new-movies-streaming-this-weekend-netflix-december-18-20/
-- 1.0 | news | 1 sources: Polygon | 2026-12-18 | Anya Taylor-Joy’s Bizarre 'Dune 3' Performance Makes More Sense in the Sci-Fi Book | https://www.polygon.com/dune-3-alia-anya-taylor-joy-explainer/
-  > Don’t drink the Water of Life while pregnant
 
-## film (39 stories)
+## film (46 stories)
 - 3.0 | news | 1 sources: The Hollywood Reporter | 2026-12-18 | Here’s What Meta Unveiled at the 2026 Connect Conference: VR Glasses, New AI Glasses Styles and Personal AI Agent “Muse” | https://www.hollywoodreporter.com/lifestyle/shopping/meta-connect-2026-news-vr-glasses-personal-ai-agent-muse-1236780401/
   > Meta’s annual two-day event recently concluded its 13th iteration.
+- 2.5 | news | 2 sources: Variety; Polygon | 2026-12-19 | Box Office: ‘Avengers: Doomsday’ Breaks Opening Day Record with $180 Million on Friday, Unseating ‘Spider-Man: Brand New Day’ | https://variety.com/2026/film/box-office/box-office-avengers-doomsday-breaks-opening-day-record-1236979886/
+  > The Avengers have assembled once again, and the result was a record-breaking opening day. “Avengers: Doomsday,” Marvel and Disney’s long-awaited blockbuster, took the top spot on Friday with $180 million from 4,020 North American locations, shattering the previous domestic opening-day record that “Spider-Man: Brand New Day” set with $168 million. The superhero extravaganza should bring […]
+  also: https://www.polygon.com/avengers-doomsday-all-time-box-office-preview-record-marvel/
 - 2.5 | news | 2 sources: Variety; Rolling Stone | 2026-12-18 | Kendrick Lamar, Dave Free Drop Out as Producers of New Movie From ‘South Park’ Creators Trey Parker and Matt Stone | https://variety.com/2026/film/news/kendrick-lamar-dave-free-exit-movie-south-park-trey-parker-matt-stone-1236979241/
   > Kendrick Lamar and Dave Free have exited their roles as producers of a much-anticipated movie from “South Park” creators Trey Parker and Matt Stone. The project was first announced in 2022, with Lamar and Free‘s pgLang teaming with Stone and Parker‘s Park County banner to produce a new feature film for Paramount. Production was set […]
   also: https://www.rollingstone.com/tv-movies/tv-movie-news/kendrick-lamar-dave-free-movie-south-park-creators-1235680092/
-- 1.0 | news | 1 sources: Variety | 2026-12-18 | ‘Beef’ Season 3 Is Currently Being Cast, Says Creator Lee Sung Jin | https://variety.com/2026/tv/columns/beef-season-3-lee-sun-jin-x-men-script-1236978925/
-  > “Beef” creator Lee Sung Jin says plans for Season 3 are underway. While Season 2 of the Netflix series heads into the Golden Globes with five nominations — the most of any TV show — expect news regarding a third season sooner rather than later. “There are some rumblings about Season 3 casting that will […]
-- 1.0 | news | 1 sources: Variety | 2026-12-18 | ‘Hawaii Five-O’ Star Chi McBride’s Cause of Death Revealed | https://variety.com/2026/tv/news/chi-mcbride-cause-of-death-hawaii-five-o-1236963939/
-  > “Hawaii Five-O” star Kenneth “Chi” McBride’s cause of death was arteriosclerotic cardiovascular disease, according to his death certificate that was obtained by People. Chronic kidney disease and class I obesity were significant conditions contributing to his death, but didn’t result in the underlying cause. McBride’s son, Courtney, announced the actor’s death on Dec. 2, per […]
-- 1.0 | news | 1 sources: Variety | 2026-12-18 | ‘Kingdom Hearts 4,’ ‘The Simpsons: Hit & Run’ Remake and More Big News From 2026 Game Awards | https://variety.com/2026/gaming/news/kingdom-hearts-4-simpsons-game-awards-announcements-roundup-1236976889/
-  > A week out from the 2026 Game Awards, and the internet is still buzzing from all the big titles announced and trailers unveiled in between the presentations of the night’s top honors. Among the slew of splashy pieces of news were Lady Gaga joining “The Witcher 4″; Amazon’s “Secret Level” Season 2 trailer; Post Malone’s […]
+- 1.0 | news | 1 sources: Variety | 2026-12-19 | Curry Barker and Chris Rock on What Comedy and Horror Have in Common and Why ‘Movies Are Like Sex’ | https://variety.com/2026/film/features/curry-barker-chris-rock-obsession-movies-sex-1236976868/
+  > Not many people can understand the whirlwind success that 27-year-old “Obsession” filmmaker Curry Barker is experiencing right now. But Chris Rock does — he was around the same age when he shot to stardom on “Saturday Night Live” in the early 1990s. “Holy cow, you look so young!” Barker says to Rock, 61, when the […]
+- 1.0 | news | 1 sources: IndieWire | 2026-12-19 | Do You Really Need to See ‘Dune: Part Three’ in IMAX 70mm? | https://www.indiewire.com/features/craft/dune-part-three-formats-compared-imax-70-mm-1235238282/
+  > Without Infinity Vision to guide us, we were left to test the formats ourselves.
 
 ## other (4 stories)
 - 1.0 | news | 1 sources: Atlas Obscura | 2026-12-18 | The Top 10 Foods of 2026 | https://www.atlasobscura.com/articles/the-top-10-foods-of-2026

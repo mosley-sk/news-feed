@@ -1,6 +1,8 @@
-# music — 2026-12-20 (Tokyo) — 14 items
+# music — 2026-12-20 (Tokyo) — 18 items
 # kind | source | published | title | link
 
+- news | Bedroom Producers Blog | 2026-12-19 | Mad Filter 2 adds a step sequencer and goes FREE for Christmas | https://bedroomproducersblog.com/2026/12/19/mad-filter-2-free/
+- news | Gearnews | 2026-12-19 | What is the Future of Guitar? | https://www.gearnews.com/what-is-the-future-of-guitar/
 - news | KVR Audio effects news | 2026-12-18 | Smart Audio Plugins updates Box Of Color to v3 with a new GUI | https://www.kvraudio.com/news/smart-audio-plugins-updates-box-of-color-to-v3-with-a-new-gui-70688?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70688
 - news | KVR Audio effects news | 2026-12-18 | Vitric Audio makes Bevel EQ free (AU, AAX & VST3) | https://www.kvraudio.com/news/vitric-audio-makes-bevel-eq-free-au-aax-and-vst3-70693?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70693
 - news | KVR Audio effects news | 2026-12-18 | Blush Audio releases Bloom Verb - Free Reverb Plug-in (AU & VST3) | https://www.kvraudio.com/news/blush-audio-releases-bloom-verb---free-reverb-plug-in-au-and-vst3-70695?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70695
@@ -14,4 +16,6 @@
 - news | KVR Audio top stories | 2026-12-19 | W. A. Production releases Monstrum Bass Growler Plug-in | https://www.kvraudio.com/news/w-a-production-releases-monstrum-bass-growler-plug-in-70694?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70694
 - news | KVR Audio top stories | 2026-12-19 | HoRNet Releases Natural Piano - Physically Modelled Piano Instrument | https://www.kvraudio.com/news/hornet-releases-natural-piano---physically-modelled-piano-instrument-70699?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70699
 - news | KVR new plugins & apps | 2026-12-19 | 24 Karat Recordings CHRYSOS | https://www.kvraudio.com/product/chrysos-by-24-karat-recordings?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42616
+- news | KVR new plugins & apps | 2026-12-19 | Kreuzberg Audio SCHLEIFE | https://www.kvraudio.com/product/schleife-by-kreuzberg-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42617
+- news | KVR new plugins & apps | 2026-12-19 | JAWS SOUND Punch The Monkey — 申拳 — | https://www.kvraudio.com/product/punch-the-monkey-by-jaws-sound?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42618
 - news | Synth Anatomy | 2026-12-19 | Daisy Audio Seed3 Dev Kits: build hardware synths & effects as easily as patching a software modular | https://synthanatomy.com/2026/12/daisy-audio-seed3-dev-kits-three-open-hardware-platforms-for-your-custom-synths-modules-and-pedals.html
