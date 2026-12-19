@@ -1,8 +1,9 @@
-# tech — 2026-12-19 (Tokyo) — 126 items
+# tech — 2026-12-19 (Tokyo) — 136 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-18 | Behind the Blog: Internet Road Rage | https://www.404media.co/behind-the-blog-internet-road-rage/
 - news | 404 Media | 2026-12-18 | Flock To Delete Records That Show What Cops Use Flock For | https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/
+- news | 404 Media | 2026-12-19 | Dog and Human Behavior Come From the Same Genes, Scientists Discover | https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/
 - news | Ars Technica | 2026-12-18 | Smartphones have been two-handed devices for years—wide foldables make it official | https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/
 - news | Ars Technica | 2026-12-18 | Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen | https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/
 - news | Ars Technica | 2026-12-18 | Edible "battery noodles" used to power implants | https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/
@@ -17,6 +18,7 @@
 - news | Ars Technica | 2026-12-18 | Mom sues Google, says Gemini urged teen daughter to run away | https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/
 - news | Ars Technica | 2026-12-18 | PBS station learned “important lessons” after losing access to 50TB of data | https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/
 - news | Ars Technica | 2026-12-18 | Chemists turn carbon dioxide from the air into recyclable plastic | https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/
+- news | Ars Technica | 2026-12-19 | Trump aims to cement lax methane rules for oil and gas | https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/
 - blog | Google DeepMind blog | 2026-12-08 | Introducing Gemini Helium | https://deepmind.google/blog/introducing-gemini-helium/
 - news | Hacker News (200+ points) | 2026-12-18 | My first hardware project in Shenzhen | https://livingmechanisms.com/blog/piaf-in-shenzhen/
 - news | Hacker News (200+ points) | 2026-12-18 | Open-source ~30 MB Go alternative to OpenAI Skydive | https://github.com/web-casa/divemakeup
@@ -43,6 +45,7 @@
 - news | Hacker News (200+ points) | 2026-12-19 | Expanding our safeguards on AI research | https://www.anthropic.com/news/expanding-safeguards-ai-research
 - news | Hacker News (200+ points) | 2026-12-19 | Ask HN: How can one help improve open models? | https://news.ycombinator.com/item?id=50960937
 - news | Hacker News (200+ points) | 2026-12-19 | “Reject all” didn’t stop tracking on popular websites where the click worked | https://opendingo.com/research/2026-11-popular-websites
+- news | Hacker News (200+ points) | 2026-12-19 | Wix refunded my com domain transfer, locked my account, and now claims ownership | https://news.ycombinator.com/item?id=50962809
 - news | IEEE Spectrum | 2026-12-18 | Powering Progress With Renewable Energy | https://spectrum.ieee.org/wei-jen-lee-renewable-energy
 - blog | OpenAI news | 2026-12-18 | Market beyond your means | https://openai.com/index/market-beyond-your-means
 - blog | OpenAI news | 2026-12-18 | From better models to faster inference with Etched | https://openai.com/index/faster-inference-with-etched
@@ -120,6 +123,7 @@
 - news | The Verge | 2026-12-18 | FTC and DOJ say that reverse acquihires need to go through antitrust review | https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust
 - news | The Verge | 2026-12-18 | ChatGPT’s Skydive voice control is now on Windows | https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control
 - news | The Verge | 2026-12-18 | Linux app support fixes one of the Googlebooks’ biggest problems | https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab
+- news | The Verge | 2026-12-19 | Our favorite Installer things of 2026 | https://www.theverge.com/tech/1059462/best-things-installer-2026
 - news | Wired | 2026-12-18 | A Kill Switch for AI Chips Is a Security Nightmare | https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/
 - news | Wired | 2026-12-18 | Verizon Is Offering Bundles on Our Favorite Android Phones | https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/
 - news | Wired | 2026-12-18 | Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case | https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/
@@ -127,3 +131,9 @@
 - news | Wired | 2026-12-19 | DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027 | https://www.wired.com/story/dazn-promo-code/
 - news | Wired | 2026-12-19 | The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing | https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing/
 - news | Wired | 2026-12-19 | I Spent Months in Strutt’s Smart Wheelchair. Here’s What It’s Actually Like | https://www.wired.com/story/i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually-like/
+- news | Wired | 2026-12-19 | The Best Sonos Deals (2026): 30% Off Soundbars and Speakers | https://www.wired.com/story/best-sonos-deals-december-2026/
+- news | Wired | 2026-12-19 | The ‘Dune’ Universe Hates AI Weapons. We All Should | https://www.wired.com/story/dune-ai-weapons-warfare/
+- news | Wired | 2026-12-19 | Best AT&T Plan (2026): From Value to Elite | https://www.wired.com/story/best-atandt-plan/
+- news | Wired | 2026-12-19 | Your Phone Now Comes With a Feature to Cure Your Motion Sickness | https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/
+- news | Wired | 2026-12-19 | ‘Dune: Part Three’ Review: Stunning Spectacle, Shallow Story | https://www.wired.com/story/dune-part-three-review-plenty-of-vibes-and-not-much-else/
+- news | Wired | 2026-12-19 | Celebrities Aren’t the Worst Part of the Border Control Data Exposures | https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/

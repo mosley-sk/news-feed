@@ -1,4 +1,4 @@
-# space — 2026-12-19 (Tokyo) — 13 items
+# space — 2026-12-19 (Tokyo) — 15 items
 # kind | source | published | title | link
 
 - institute | ESA top news | 2026-12-18 | Evidence stacks up: Webb details some of first stars to form | https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form
@@ -12,5 +12,7 @@
 - news | Space.com | 2026-12-18 | NASA tests SkyFall Mars helicopters in wind tunnel ahead of daring midair deployment (video) | https://www.space.com/technology/aerospace/nasa-tests-skyfall-mars-helicopters-in-wind-tunnel-ahead-of-daring-midair-deployment-video
 - news | Space.com | 2026-12-18 | On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space | https://www.space.com/space-exploration/on-this-day-in-space-december-18-2026
 - news | Space.com | 2026-12-18 | 'Dune: Part Three' vs 'Dune: Messiah': The 5 biggest changes between the movie and the book | https://www.space.com/entertainment/space-movies-shows/dune-part-three-vs-dune-messiah-the-5-biggest-changes-between-the-movie-and-the-book
+- news | Space.com | 2026-12-19 | Doomsday is here! 5 sci-fi movies where the world actually does end | https://www.space.com/entertainment/space-movies-shows/doomsday-is-here-5-sci-fi-movies-where-the-world-actually-does-end
+- news | Space.com | 2026-12-19 | SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live | https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live
 - news | The Planetary Society | 2026-12-18 | Jim Bridenstine on Artemis, commercial space and the politics of NASA | https://www.planetary.org/articles/jim-bridenstine-on-artemis-commercial-space-and-the-politics-of-nasa
 - news | The Planetary Society | 2026-12-18 | Destinations galore | https://www.planetary.org/the-downlink/destinations-galore

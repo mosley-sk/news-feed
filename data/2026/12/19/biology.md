@@ -1,4 +1,4 @@
-# biology — 2026-12-19 (Tokyo) — 44 items
+# biology — 2026-12-19 (Tokyo) — 45 items
 # kind | source | published | title | link
 
 - preprint | bioRxiv bioengineering | 2026-12-18 | PEGylated Extracellular Vesicle Liposome Hybrids for siRNA Delivery and Enhanced Cellular Uptake in Schwann Cells | https://www.biorxiv.org/content/10.64898/2026.12.18.775100v1?rss=1
@@ -45,3 +45,4 @@
 - preprint | bioRxiv neuroscience | 2026-12-18 | Early Neurogenesis Disruption in the Human Hippocampus as a Putative Driver of Depression Risk | https://www.biorxiv.org/content/10.64898/2026.12.16.774462v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-18 | Duodenal α-synuclein fibrils induce brainstem pathology in parkin-null and wildtype mice | https://www.biorxiv.org/content/10.64898/2026.12.17.774976v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-18 | Mechanistic Interpretability for Recurrent Computation: Time-Resolved Circuit Discovery in RNNs | https://www.biorxiv.org/content/10.64898/2026.12.11.773303v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-18 | Higher-order information in brain functional connectivity and its association with cognitive state and adolescent development. | https://www.biorxiv.org/content/10.64898/2026.12.15.774242v1?rss=1

@@ -1,4 +1,4 @@
-# security — 2026-12-19 (Tokyo) — 16 items
+# security — 2026-12-19 (Tokyo) — 18 items
 # kind | source | published | title | link
 
 - news | BleepingComputer | 2026-12-18 | Chatbots Are Your Frontline and Your Biggest Risk | https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/
@@ -14,6 +14,8 @@
 - blog | Malwarebytes | 2026-12-18 | A not-so-secret key exposed every Govee smart device on the planet | https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet
 - news | SecurityWeek | 2026-12-18 | Fake Job Interview Led to 1Password Data Breach | https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/
 - news | SecurityWeek | 2026-12-18 | In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft | https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/
+- news | SecurityWeek | 2026-12-19 | Russian Jailed in US for Role in ICS Hacking Spree | https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/
+- news | SecurityWeek | 2026-12-19 | Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks | https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/
 - news | The Record | 2026-12-18 | FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks | https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front
 - news | The Record | 2026-12-18 | Polish energy giants report cyberattacks, warn of service disruptions, possible data theft | https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions
 - news | The Record | 2026-12-18 | Italy passes social media bill for young teens, joining wave of countries banning access | https://therecord.media/italy-social-media-ban-children

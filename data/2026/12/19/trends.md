@@ -1,4 +1,4 @@
-# trends — 2026-12-19 (Tokyo) — 141 items
+# trends — 2026-12-19 (Tokyo) — 199 items
 # kind | source | published | title | link
 
 - news | Boing Boing | 2026-12-18 | Become a polyglot (or just more interesting at parties) for $28 | https://boingboing.net/2026/12/18/become-a-polyglot-or-just-more-interesting-at-parties-for-28.html
@@ -13,6 +13,9 @@
 - news | GIGAZINE | 2026-12-19 | ティム・オライリー「シリコンバレーに何が起こったのか？価値創造から価値抽出へ」 | https://gigazine.net/news/20261219-what-happened-to-silicon-valley/
 - news | GIGAZINE | 2026-12-19 | Appleは特許紛争で2ドル支払うことに | https://gigazine.net/news/20261219-apple-us-judge-cut-patent-verdict-2/
 - news | GIGAZINE | 2026-12-19 | アニメ『カグラバチ』PV第1弾＆キービジュアル公開、「復讐」の物語と美麗な剣戟描写のネオジャパニーズ刀アクション開幕 | https://gigazine.net/news/20261219-kagurabachi-anime-pv/
+- news | GIGAZINE | 2026-12-19 | ニコラ・テスラが100年以上前に発明した「テスラバルブ」で電子の流れを制御することに成功、逆方向の電気抵抗は最大40倍に | https://gigazine.net/news/20261219-electron-tesla-valve/
+- news | GIGAZINE | 2026-12-19 | 独身の人は「恋愛にはお金がかかる」と考えているせいで独身のままでいるのかもしれない | https://gigazine.net/news/20261219-single-think-relationships-cost-money/
+- news | GIGAZINE | 2026-12-19 | 無料でやることリストを管理できる「OpenTodo」、iOS・AndroidアプリやWindows・macOS・LinuxのPWAに対応しオフライン起動・複数ユーザー同期・セルフホスト可能 | https://gigazine.net/news/20261219-opentodo/
 - news | Garbage Day | 2026-12-18 | The internet isn't free anymore | https://www.garbageday.email/p/the-internet-isn-t-free-anymore
 - news | Google Trends Japan | 2026-12-18 | ファミリーマート | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%83%BC%E3%83%9E%E3%83%BC%E3%83%88&date=2026-12-19+2026-12-19
 - news | Google Trends Japan | 2026-12-18 | 海上自衛隊 | https://trends.google.com/trends/explore?geo=JP&q=%E6%B5%B7%E4%B8%8A%E8%87%AA%E8%A1%9B%E9%9A%8A&date=2026-12-19+2026-12-19
@@ -34,6 +37,16 @@
 - news | Google Trends Japan | 2026-12-19 | ジャパネット | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%B8%E3%83%A3%E3%83%91%E3%83%8D%E3%83%83%E3%83%88&date=2026-12-19+2026-12-19
 - news | Google Trends Japan | 2026-12-19 | 元砂晏翔仁ウデンバ | https://trends.google.com/trends/explore?geo=JP&q=%E5%85%83%E7%A0%82%E6%99%8F%E7%BF%94%E4%BB%81%E3%82%A6%E3%83%87%E3%83%B3%E3%83%90&date=2026-12-19+2026-12-19
 - news | Google Trends Japan | 2026-12-19 | yahoo!ファイナンス | https://trends.google.com/trends/explore?geo=JP&q=yahoo%21%E3%83%95%E3%82%A1%E3%82%A4%E3%83%8A%E3%83%B3%E3%82%B9&date=2026-12-19+2026-12-19
+- news | Google Trends Japan | 2026-12-19 | tko | https://trends.google.com/trends/explore?geo=JP&q=tko&date=2026-12-19+2026-12-19
+- news | Google Trends Japan | 2026-12-19 | アベイル 夏目友人帳 | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%A2%E3%83%99%E3%82%A4%E3%83%AB+%E5%A4%8F%E7%9B%AE%E5%8F%8B%E4%BA%BA%E5%B8%B3&date=2026-12-19+2026-12-19
+- news | Google Trends Japan | 2026-12-19 | 阿佐ヶ谷 火事 | https://trends.google.com/trends/explore?geo=JP&q=%E9%98%BF%E4%BD%90%E3%83%B6%E8%B0%B7+%E7%81%AB%E4%BA%8B&date=2026-12-19+2026-12-19
+- news | Google Trends Japan | 2026-12-19 | ドウェインジョンソン | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%89%E3%82%A6%E3%82%A7%E3%82%A4%E3%83%B3%E3%82%B8%E3%83%A7%E3%83%B3%E3%82%BD%E3%83%B3&date=2026-12-19+2026-12-19
+- news | Google Trends Japan | 2026-12-19 | ちゃんみな 紅白 | https://trends.google.com/trends/explore?geo=JP&q=%E3%81%A1%E3%82%83%E3%82%93%E3%81%BF%E3%81%AA+%E7%B4%85%E7%99%BD&date=2026-12-19+2026-12-19
+- news | Google Trends Japan | 2026-12-19 | ディアマミー | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%87%E3%82%A3%E3%82%A2%E3%83%9E%E3%83%9F%E3%83%BC&date=2026-12-19+2026-12-19
+- news | Google Trends Japan | 2026-12-19 | 内閣不信任決議 | https://trends.google.com/trends/explore?geo=JP&q=%E5%86%85%E9%96%A3%E4%B8%8D%E4%BF%A1%E4%BB%BB%E6%B1%BA%E8%AD%B0&date=2026-12-19+2026-12-19
+- news | Google Trends Japan | 2026-12-19 | hulu | https://trends.google.com/trends/explore?geo=JP&q=hulu&date=2026-12-19+2026-12-19
+- news | Google Trends Japan | 2026-12-19 | フールー | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%95%E3%83%BC%E3%83%AB%E3%83%BC&date=2026-12-19+2026-12-19
+- news | Google Trends Japan | 2026-12-19 | ヤーレンズ | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%A4%E3%83%BC%E3%83%AC%E3%83%B3%E3%82%BA&date=2026-12-19+2026-12-19
 - news | Google Trends US | 2026-12-18 | chi mcbride hawaii five-0 actor | https://trends.google.com/trends/explore?geo=US&q=chi+mcbride+hawaii+five-0+actor&date=2026-12-19+2026-12-19
 - news | Google Trends US | 2026-12-18 | derek carr | https://trends.google.com/trends/explore?geo=US&q=derek+carr&date=2026-12-19+2026-12-19
 - news | Google Trends US | 2026-12-18 | natalee holloway | https://trends.google.com/trends/explore?geo=US&q=natalee+holloway&date=2026-12-19+2026-12-19
@@ -54,6 +67,16 @@
 - news | Google Trends US | 2026-12-19 | latveria | https://trends.google.com/trends/explore?geo=US&q=latveria&date=2026-12-19+2026-12-19
 - news | Google Trends US | 2026-12-19 | christian bale | https://trends.google.com/trends/explore?geo=US&q=christian+bale&date=2026-12-19+2026-12-19
 - news | Google Trends US | 2026-12-19 | upcoming marvel movies | https://trends.google.com/trends/explore?geo=US&q=upcoming+marvel+movies&date=2026-12-19+2026-12-19
+- news | Google Trends US | 2026-12-19 | phillies player development staff changes | https://trends.google.com/trends/explore?geo=US&q=phillies+player+development+staff+changes&date=2026-12-19+2026-12-19
+- news | Google Trends US | 2026-12-19 | texas tech red raiders softball | https://trends.google.com/trends/explore?geo=US&q=texas+tech+red+raiders+softball&date=2026-12-19+2026-12-19
+- news | Google Trends US | 2026-12-19 | frente frío | https://trends.google.com/trends/explore?geo=US&q=frente+fr%C3%ADo&date=2026-12-19+2026-12-19
+- news | Google Trends US | 2026-12-19 | pittsburgh steelers will howard reps | https://trends.google.com/trends/explore?geo=US&q=pittsburgh+steelers+will+howard+reps&date=2026-12-19+2026-12-19
+- news | Google Trends US | 2026-12-19 | christina haack | https://trends.google.com/trends/explore?geo=US&q=christina+haack&date=2026-12-19+2026-12-19
+- news | Google Trends US | 2026-12-19 | jim caviezel | https://trends.google.com/trends/explore?geo=US&q=jim+caviezel&date=2026-12-19+2026-12-19
+- news | Google Trends US | 2026-12-19 | caoimhin kelleher | https://trends.google.com/trends/explore?geo=US&q=caoimhin+kelleher&date=2026-12-19+2026-12-19
+- news | Google Trends US | 2026-12-19 | will there be a season 5 of tulsa king? | https://trends.google.com/trends/explore?geo=US&q=will+there+be+a+season+5+of+tulsa+king%3F&date=2026-12-19+2026-12-19
+- news | Google Trends US | 2026-12-19 | new york mets | https://trends.google.com/trends/explore?geo=US&q=new+york+mets&date=2026-12-19+2026-12-19
+- news | Google Trends US | 2026-12-19 | glassboro shooting | https://trends.google.com/trends/explore?geo=US&q=glassboro+shooting&date=2026-12-19+2026-12-19
 - news | Hypebeast | 2026-12-18 | Nike Gives the Air Max 95 a Heart Transplant | https://hypebeast.com/2026/12/nike-trades-the-air-max-95s-signature-waves-for-rows-of-hearts
 - news | Hypebeast | 2026-12-18 | Pudgy Penguins Take Over the Trading Cards Space with ‘VIBES TCG’ | https://hypebeast.com/2026/12/pudgy-penguins-pax-and-polly-star-in-vibes-tcgs-table-for-two
 - news | Hypebeast | 2026-12-18 | New Arrivals From HBX: Paly | https://hypebeast.com/2026/12/new-arrivals-from-hbx-paly-3
@@ -63,6 +86,15 @@
 - news | Hypebeast | 2026-12-19 | Elijah Wood Returns to Middle-earth for Kith's 'The Lord of the Rings' Collection | https://hypebeast.com/2026/12/kith-lord-of-the-rings-elijah-wood-collection-release-info
 - news | Hypebeast | 2026-12-19 | Xbox Is Bringing 'Halo' to the Big Screen and 'Warcraft' to TV | https://hypebeast.com/2026/12/halo-film-warcraft-series-xbox-skydance-announcement
 - news | Hypebeast | 2026-12-19 | The Nike Air Force 1 Low "Black/Hyper Pink" Takes a Night Drive Through Vice City | https://hypebeast.com/2026/12/nike-air-force-1-low-black-hyper-pink-ja3791-010-official-images
+- news | Hypebeast | 2026-12-19 | FTP Makes Vans’ Signature Sidestripe Removable | https://hypebeast.com/2026/12/ftp-otw-by-vans-crosspath-xc-silver-black-vn000v47y43-release-info
+- news | Hypebeast | 2026-12-19 | Kendrick Lamar and Dave Free Walk Away From the 'South Park' Creators’ Movie | https://hypebeast.com/2026/12/kendrick-lamar-dave-free-exit-south-park-creators-film-pglang
+- news | Hypebeast | 2026-12-19 | STABILO Gives the Everyday Highlighter a Jeweled Swarovski® Zirconia-Embellished Glow-Up | https://hypebeast.com/2026/12/stabilo-swarovski-zirconia-embellished-boss-jewel-highlighter-release-info
+- news | Hypebeast | 2026-12-19 | 'Jujutsu Kaisen' Season 4 Sets an October 2027 Premiere With Its First Trailer | https://hypebeast.com/2026/12/jujutsu-kaisen-season-4-culling-game-part-2-october-2027-trailer
+- news | Hypebeast | 2026-12-19 | MASSES Looks to a Rare 1930s Grizzly Jacket for Its New Year Drop | https://hypebeast.com/2026/12/masses-grizzly-jacket-vanson-leathers-new-year-2027-release-info
+- news | Hypebeast | 2026-12-19 | 'Kagurabachi' Reveals Its First Full Trailer and the Voice of Genichi Sojo | https://hypebeast.com/2026/12/kagurabachi-first-anime-trailer-genichi-sojo-junichi-suwabe-april-2027
+- news | Hypebeast | 2026-12-19 | An Unaired Children's TV Show Goes Dark in the Official Trailer for 'Play House' | https://hypebeast.com/2026/12/focus-features-blumhouse-play-house-horror-official-trailer-release-info
+- news | Hypebeast | 2026-12-19 | Inside Arc’teryx’s Snow Hub in Niseko, Japan | https://hypebeast.com/2026/12/arcteryx-snow-hub-niseko-japan-rebird-customization-pop-up
+- news | Hypebeast | 2026-12-19 | Masashi Kishimoto Is Bringing 'Naruto' Back to 'Weekly Shonen Jump' in 2027 | https://hypebeast.com/2026/12/masashi-kishimoto-naruto-shadow-rising-weekly-shonen-jump-2027-manga-trailer
 - news | Know Your Meme — editorials | 2026-12-18 | Meme Of The Year: The Top 20 Memes Of 2026 | https://knowyourmeme.com/editorials/meme-review/meme-of-the-year-the-top-20-memes-of-2026
 - news | Kotaku | 2026-12-18 | 007 First Light Is Officially Getting A Sequel As Amazon And IO Interactive Reveal The James Bond Game Has Sold 5 Million Copies | https://kotaku.com/007-first-light-2-is-officially-in-development-as-amazon-and-io-interactive-reveal-james-bond-sequel-2001010721
 - news | Kotaku | 2026-12-18 | Nintendo’s Holding A Zelda Movie Direct Next Week So There’s A Good Chance We’re Finally Getting A Trailer | https://kotaku.com/theres-a-good-chance-we-get-a-trailer-for-the-legend-of-zelda-movie-next-week-2001010726
@@ -82,6 +114,7 @@
 - news | Kotaku | 2026-12-18 | Warhammer 40,000: Dawn of War 4 Is The Best At Forcing You Out Of Your Strategy Comfort Zone | https://kotaku.com/warhammer-40000-dawn-of-war-4-is-the-best-at-forcing-you-out-of-your-strategy-comfort-zone-2001010829
 - news | Kotaku | 2026-12-18 | GTA 6′s Rubber-Banding Problem Has Ruined Racing For Me | https://kotaku.com/gta-6s-rubber-banding-problem-has-ruined-racing-for-me-2001010852
 - news | Kotaku | 2026-12-19 | Xbox Reveals A Halo Movie And Warcraft TV Show Are Officially On The Way | https://kotaku.com/xbox-reveals-a-halo-movie-and-warcraft-tv-show-are-officially-on-the-way-2001010879
+- news | Kotaku | 2026-12-19 | Cinema Protests Avengers: Doomsday’s Infinity Vision DLC Post-Credits Scene By Producing Cardboard Cut-Out Recreation | https://kotaku.com/cinema-protests-avengers-doomsdays-infinity-vision-dlc-post-credits-scene-mcu-disney-2001011097
 - news | Memebase | 2026-12-18 | 23 Christmas Shopping Memes for Last-Minute Shoppers Trusting Express Shipping to Save Christmas | https://cheezburger.com/47701765/23-christmas-shopping-memes-for-last-minute-shoppers-trusting-express-shipping-to-save-christmas
 - news | Memebase | 2026-12-18 | 'Okay': A Level Head of Memes to Laugh at Instead of Arguing with Your Family This Christmas | https://cheezburger.com/47703045/okay-a-level-head-of-memes-to-laugh-at-instead-of-arguing-with-your-family-this-christmas
 - news | Memebase | 2026-12-18 | 20+ Teacher Memes for Educators That Are Thrilled The Fall Semester is Finally Over (December 18, 2026) | https://cheezburger.com/47705093/20-teacher-memes-for-educators-that-are-thrilled-the-fall-semester-is-finally-over-december-18-2026
@@ -92,14 +125,20 @@
 - news | Memebase | 2026-12-18 | A Mouthful of Hilarious Cooking Memes for Amateur Chefs (December 18, 2026) | https://cheezburger.com/47715077/a-mouthful-of-hilarious-cooking-memes-for-amateur-chefs-december-18-2026
 - news | Memebase | 2026-12-18 | 25 Baffling Design Choices Found in the Wild (December 18, 2026) | https://cheezburger.com/47716101/25-baffling-design-choices-found-in-the-wild-december-18-2026
 - news | Memebase | 2026-12-18 | 22 Breathtaking Pictures of Abandoned Places Reclaimed by Nature (December 18, 2026) | https://cheezburger.com/47712517/22-breathtaking-pictures-of-abandoned-places-reclaimed-by-nature-december-18-2026
+- news | Memebase | 2026-12-19 | A Vaguely Festive Wreath of Memes for Those Who Appreciate the Sardonic Side of Life | https://cheezburger.com/47700997/a-vaguely-festive-wreath-of-memes-for-those-who-appreciate-the-sardonic-side-of-life
+- news | Memebase | 2026-12-19 | 22 Funny Coffee Shop Signs That Earn Baristas a Tip Before They Even Serve the Coffee | https://cheezburger.com/47711749/22-funny-coffee-shop-signs-that-earn-baristas-a-tip-before-they-even-serve-the-coffee
 - news | Real Sound | 2026-12-19 | eastern youth、バンド名冠したセルフタイトルアルバムリリース リード曲は「感受性応答セヨ」 | https://realsound.jp/2026/12/post-2620116.html
 - news | Real Sound | 2026-12-19 | 布袋寅泰と渡辺美里の初セッションも実現 ミュージシャン48人が大集結した3時間半26曲！『奥野真哉還暦祭』全アクト完全レポ | https://realsound.jp/2026/12/post-2616443.html
 - news | Real Sound | 2026-12-19 | Hearts2Hearts、デビューから2年足らずで遂げた飛躍 ジャンルを横断する音楽性と日韓での快進撃 | https://realsound.jp/2026/12/post-2603537.html
 - news | Real Sound | 2026-12-19 | なぜアーティストが“選べる”オーディションを作ったのか？ 柳井貢、マネジメント経験から提案する“新しい出会い方”の重要性 | https://realsound.jp/2026/12/post-2615295.html
+- news | Real Sound | 2026-12-19 | WANIMA、“一夜入魂”の忘年会ライブ『BAMBOOM NIGHT』 この先を生きるための爆音の祭り | https://realsound.jp/2026/12/post-2621299.html
+- news | Real Sound | 2026-12-19 | jo0ji、自身初の日本武道館ワンマンライブを来年12月に開催 2ndアルバムリリースも | https://realsound.jp/2026/12/post-2620727.html
+- news | Real Sound | 2026-12-19 | 神はサイコロを振らない、新曲「99」MV公開 陶器作家 SHIINE SHIRAUOとコラボした2時間の映像に | https://realsound.jp/2026/12/post-2620643.html
 - news | SoraNews24 | 2026-12-18 | Starbucks Japan unveils new extra-rich matcha and hojicha Frappuccinos for winter | https://soranews24.com/2026/12/19/starbucks-japan-unveils-new-extra-rich-matcha-and-hojicha-frappuccinos-for-winter/
 - news | SoraNews24 | 2026-12-18 | After the death of Punch, dueling petitions each condemn and defend Ichikawa zoo | https://soranews24.com/2026/12/19/after-the-death-of-punch-dueling-petitions-each-condemn-and-defend-ichikawa-zoo/
 - news | SoraNews24 | 2026-12-19 | Design revealed for reconstruction of Tokyo’s Harajuku Station, opens this spring | https://soranews24.com/2026/12/19/design-revealed-for-reconstruction-of-tokyos-harajuku-station-opens-this-spring/
 - news | SoraNews24 | 2026-12-19 | This Tokyo shrine near Akihabara asked for people’s shopping receipts, and we obliged [Photos] | https://soranews24.com/2026/12/19/this-tokyo-shrine-near-akihabara-asked-for-peoples-shopping-receipts-and-we-obliged-photos/
+- news | SoraNews24 | 2026-12-19 | Casio Watch store opens in Harajuku, the only one of its kind in Japan | https://soranews24.com/2026/12/19/casio-watch-store-opens-in-harajuku-the-only-one-of-its-kind-in-japan/
 - news | The Daily Dot | 2026-12-18 | Woman’s Decision to Skip Her Family’s Christmas Tradition Sparks Agreement From Reddit: ‘You Can’t Wrap Up an IOU’ | https://dailydot.com/redditor-says-shes-opting-out-of-her-familys-xmas-tradition-because-her-sister-never-follows-through-on-her-gift-exchange/
 - news | The Daily Dot | 2026-12-18 | Woman Says Her Mother-in-Law Banned Her Kids From Christmas for Not Being ‘Real’ Grandchildren, and Now Plans to Crash Theirs | https://dailydot.com/woman-says-her-mother-in-law-banned-her-kids-from-christmas-for-not-being-real-grandchildren-and-now-plans-to-crash-theirs/
 - news | The Daily Dot | 2026-12-18 | Sisters Argue Over Pink And Purple Christmas Gifts. Then One Makes A Hilarious Confession | https://dailydot.com/sisters-argue-over-pink-and-purple-christmas-gifts-then-one-makes-a-hilarious-confession/
@@ -113,6 +152,10 @@
 - news | The Daily Dot | 2026-12-18 | ‘I Don’t Know if He Wanted the Red Carpet’: TikToker Recalls How She Handled a Celebrity Who Arrived at Her Restaurant With an Entourage | https://dailydot.com/i-dont-know-if-he-wanted-the-red-carpet-tiktoker-recalls-how-she-handled-a-celebrity-who-arrived-at-her-restaurant-with-an-entourage/
 - news | The Daily Dot | 2026-12-19 | Woman Refuses to Move Her Luggage From Another Passenger’s Reserved London Train Seat: ‘That’s Not How It Works’ | https://dailydot.com/woman-refuses-to-move-her-luggage-from-another-passengers-reserved-london-train-seat-thats-not-how-it-works/
 - news | The Daily Dot | 2026-12-19 | Man Says He Accidentally Walked Into the Wrong Job Interview, but the Unexpected Mix-Up Eventually Led to a Much Better Offer | https://dailydot.com/man-says-he-accidentally-walked-into-the-wrong-job-interview-but-the-unexpected-mix-up-eventually-led-to-a-much-better-offer/
+- news | The Daily Dot | 2026-12-19 | ‘Selfish’ Boyfriend Wants Her to Play His Favorite Card Game to Make Him Happy, but His Argument Doesn’t Sit Right With Her | https://dailydot.com/boyfriend-pressures-girlfriend-play-favorite-card-game/
+- news | The Daily Dot | 2026-12-19 | Bride’s Child-Free Wedding Becomes a Family Dispute After Sister Announces Pregnancy | https://dailydot.com/bride-child-free-wedding-sister-baby-reddit-debate/
+- news | The Daily Dot | 2026-12-19 | Woman Suspects Babysitter Has Feelings for Her Husband, Then She Uncovers His Alleged Plan | https://dailydot.com/babysitter-warns-mom-husband-alleged-plan-anniversary-trip/
+- news | The Daily Dot | 2026-12-19 | Teenager Says Her Online Boyfriend Died in a Car Crash, but One Detail Doesn’t Add Up | https://dailydot.com/teen-online-boyfriend-fake-car-crash-death-paramedic/
 - news | Togetter | 2026-12-18 | 「動かないAさんに向かって"中指立て”」全裸で頭に布を被せ、体中にロープ……陸自「私的訓練」事件、犯人のスマホには「拷問」の様子がバッチリ残されていた | https://togetter.com/li/2785785
 - news | Togetter | 2026-12-18 | 緒方恵美が台湾関連の政治発言で炎上した結果、アカウント管理がスタッフによるものに…「これは言論統制」「当然のリスク管理」と賛否 | https://togetter.com/li/2785788
 - news | Togetter | 2026-12-18 | 学童に行かず帰宅した娘に理由を聞いたら「用もないのに絡んでくる男の先生」が原因だった「これはあかんやつだ」 | https://togetter.com/li/2785793
@@ -132,8 +175,20 @@
 - news | Togetter | 2026-12-19 | 蕎麦屋で隣に座ったおっさん「親子丼にカツ乗せて！」店員のおばちゃん「カツ丼じゃダメなんですか」おっさん「カツ…丼…そんなのあるの？たまごでとじてるのそれ？」 | https://togetter.com/li/2785999
 - news | Togetter | 2026-12-19 | 裏でバチクソに私の悪口を言っているスタッフが、私の前では機知に富んだユーモアや家族のほっこりエピソードを笑顔で楽しそうに話し、純粋に話が面白いので逆に好感度高い | https://togetter.com/li/2786004
 - news | Togetter | 2026-12-19 | 数年前にスマホを排水溝に落としてマジックハンドで助けてもらった…その経験から弟の車にマジックハンドを積んでいたところ、出番が到来「あの時の奇跡が受け継がれていた」 | https://togetter.com/li/2786036
+- news | Togetter | 2026-12-19 | 『うる星やつら』諸星あたるや『シティーハンター』冴羽獠などの「女好きでお調子者」「三枚目だが芯が一本通っている」という系譜、バブル崩壊以降このタイプの主人公は消えてしまった？ | https://togetter.com/li/2785069
+- news | Togetter | 2026-12-19 | 全従業員遅刻という交通機関の混乱があったが『早期に自宅を出る努力義務を怠った』という方向になるらしい「唯一遅刻しなかった例外の人がいて…」 | https://togetter.com/li/2786115
+- news | Togetter | 2026-12-19 | ホットヨガを退会しようとしたら、普段はゆるふわな女性店員しかいないのにドウェイン・ジョンソンみたいな男性店員しかいなくて「どうしたら辞めない？」って激詰めされた | https://togetter.com/li/2786125
+- news | Togetter | 2026-12-19 | 「かけそば、素ラーメンがあるのなら、素パスタもあるのではないか」と試しに作ったら大失敗←イタリアにはそれに近い料理がちゃんといくつもある | https://togetter.com/li/2786110
+- news | Togetter | 2026-12-19 | 親の看取りで食事を自分で摂れなくなると医者から二者択一…このまま自然に亡くなるのを待つか？栄養を入れるか？後者はやめた方が良いと思う「事前に身内と人生会議を」 | https://togetter.com/li/2786133
+- news | Togetter | 2026-12-19 | 『置き配盗難は原則補償の対象外』国土交通省が明確化→「置き配なしで再配達地獄くる」「置き配のリスクは客が了承してるだろ」「不在だから置き配にするのに」多方面からの声 | https://togetter.com/li/2786142
+- news | Togetter | 2026-12-19 | オンラインで外国人の採用面接をしたら、職務経歴書は流暢な日本語なのに会話すると具体性ゼロ…履歴書にはAIのプロンプトインジェクションが仕込まれていた | https://togetter.com/li/2786138
+- news | Togetter | 2026-12-19 | たくさんジャガイモ使うから、値引きジャガイモ買っちゃお！なんか黒いけど皮に土ついてるのかなー北海道産やからまあええや！で、剥いてこれ | https://togetter.com/li/2786149
+- news | Togetter | 2026-12-19 | 「捜査にまったく影響しないと言い切れるでしょうか」陸自「私的訓練」事件、メディアが捜査に与えた影響に様々な意見が集まるが、佐々木成三さん本人がXで意見を述べる | https://togetter.com/li/2786174
+- news | Togetter | 2026-12-19 | 「メーカー嬉しかっただろうな」ホテルの歯ブラシが良すぎて調べたら専用の業者だった→「自宅で使いたい」と手紙を出したら300本送ってくれた | https://togetter.com/li/2786207
 - news | オモコロ | 2026-12-18 | 【343】ラジオ・モンゴルナイトフィーバー 「今年の森羅万象ベストを話そうや」 | https://omocoro.jp/radio/602473/
 - news | オモコロ | 2026-12-19 | 12月第3週のオモコロまとめ | https://omocoro.jp/rensai/602548/
+- news | オモコロ | 2026-12-19 | 【4コマ漫画】悲熊「ラーメン」 | https://omocoro.jp/comic/591624/
+- news | オモコロ | 2026-12-19 | ジグソーパズルの1ピースだけ引いて「何の絵」か当てる推理バトル！ | https://omocoro.jp/video/602420/
 - news | ロケットニュース24 | 2026-12-18 | 口は災いの元！ うっかりバラしてしまった隣りの女子！ 隣りの席の子の様子がおかしい第87回「誕生日プレゼント」 | https://rocketnews24.com/2026/12/19/2874062/
 - news | ロケットニュース24 | 2026-12-19 | 【考察】『アベンジャーズ / ドゥームズデイ』はなぜ海外批評で賛否割れたのか？ 初日鑑賞で見えた「過去作の意味」を変える危うさ | https://rocketnews24.com/2026/12/19/2882534/
 - news | ロケットニュース24 | 2026-12-19 | 【まだ買えるかも】『東京みやげ福福セット』はお得なのか？ 定価計算をして、感じたちょびっとの切なさ / 福袋2027 | https://rocketnews24.com/2026/12/19/2882464/
@@ -142,3 +197,6 @@
 - news | ロケットニュース24 | 2026-12-19 | 「マッケンチーズブレッド」って何だ？ シャトレーゼから今年登場した聞き慣れない名前のパンを食べてみた | https://rocketnews24.com/2026/12/19/2879804/
 - news | ロケットニュース24 | 2026-12-19 | 岩手県の道の駅を全制覇したのでオススメ10選を紹介する / 1000駅巡ったマニアのまとめ「スナックが併設されている道の駅」など | https://rocketnews24.com/2026/12/19/2882166/
 - news | ロケットニュース24 | 2026-12-19 | ケニアの日曜日、白い服の人たちが旗を掲げて歌いながら歩いていく。どこへ行くのかと思ったら…【カンバ通信：第563回】 | https://rocketnews24.com/2026/12/19/2879442/
+- news | ロケットニュース24 | 2026-12-19 | 【限定30名】あなたもロケットニュースの本に載ってみないか？ 公式ファンBOOKが発売決定！ 予約受付スタート!! | https://rocketnews24.com/2026/12/19/2881512/
+- news | ロケットニュース24 | 2026-12-19 | いよいよM-1決勝！ ロケニュー編集部が選ぶ「歴代で一番印象に残っているネタ」 | https://rocketnews24.com/2026/12/19/2880762/
+- news | ロケットニュース24 | 2026-12-19 | 【4コマ】魔王軍はホワイト企業 2208話目「年末の城下町⑧」 | https://rocketnews24.com/2026/12/19/2882762/

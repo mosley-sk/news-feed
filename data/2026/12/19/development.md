@@ -1,4 +1,4 @@
-# development — 2026-12-19 (Tokyo) — 23 items
+# development — 2026-12-19 (Tokyo) — 24 items
 # kind | source | published | title | link
 
 - blog | GitHub Blog | 2026-12-18 | Adding custom CodeQL queries to Code Scanning | https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/
@@ -7,6 +7,7 @@
 - official | GitHub Changelog | 2026-12-18 | GitHub Copilot models deprecated on December 18, 2026 | https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/
 - news | InfoQ | 2026-12-18 | LinkedIn Uses Database PIN to Preserve Consistency During Live Database Migrations | https://www.infoq.com/news/2026/12/linkedin-database-pin-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
 - news | InfoQ | 2026-12-18 | QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production | https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+- news | InfoQ | 2026-12-19 | Cloudflare Introduces Spending Limits for Workers and Durable Objects | https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
 - blog | JetBrains | 2026-12-18 | That App Idea You’ve Been Putting Off? | https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/
 - blog | JetBrains | 2026-12-18 | From Build Queue to Production: Monitoring TeamCity With SquaredUp | https://blog.jetbrains.com/teamcity/2026/12/teamcity-squaredup/
 - blog | Stack Overflow | 2026-12-18 | Understanding evals, Part 1: Machine learning evaluation | https://stackoverflow.blog/2026/12/18/understanding-evals-part-1-machine-learning-evaluation/

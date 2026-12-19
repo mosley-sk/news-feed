@@ -1,4 +1,4 @@
-# culture — 2026-12-19 (Tokyo) — 57 items
+# culture — 2026-12-19 (Tokyo) — 98 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-18 | Samsungs ViewFinity S5 gaming monitor is down to record-low price — save $140 at Amazon | https://mashable.com/tech/dec-18-samsung-34-inch-viewfinity-s5-monitor-deal
@@ -24,6 +24,40 @@
 - news | Mashable | 2026-12-19 | NYT Strands hints, answers for December 19, 2026 | https://mashable.com/entertainment/strands-nyt-hint-december-19-2026
 - news | Mashable | 2026-12-19 | How to watch Manchester City vs. Hull City online for free | https://mashable.com/entertainment/manchester-city-hull-city-premier-league-2026-live-stream-for-free
 - news | Mashable | 2026-12-19 | Hurdle hints and answers for December 19, 2026 | https://mashable.com/entertainment/hurdle-hints-answers-december-19-2026
+- news | Mashable | 2026-12-19 | How to watch Texas Tech vs. Miami FL online for free | https://mashable.com/entertainment/texas-tech-miami-fl-college-football-playoffs-2026-live-stream-for-free
+- news | Mashable | 2026-12-19 | How to watch Barcelona vs. Real Sociedad online for free | https://mashable.com/entertainment/barcelona-real-sociedad-la-liga-2026-live-stream-for-free
+- news | Mashable | 2026-12-19 | Get GPT, Claude, and Gemini in one $27.99 lifetime plan through Dec. 20 | https://mashable.com/tech/dec-19-askanymodel-ai-pro-plan-lifetime-subscription
+- news | Mashable | 2026-12-19 | Krillion answers today: One in a Krillion questions, answers for Dec. 19, 2026 | https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-19-2026
+- news | Mashable | 2026-12-19 | Everything to know about CES 2027 | https://mashable.com/tech/ces-2027-everything-to-know-before-the-show
+- news | Mashable | 2026-12-19 | Webb may have caught the universes first stars, and theyre monsters | https://mashable.com/science/nasa-james-webb-space-telescope-first-stars
+- news | Mashable | 2026-12-19 | A procrastinators guide to holiday shipping deadlines: Amazon, UPS, FedEx, Walmart, etc. | https://mashable.com/tech/holiday-shipping-deadlines-fedex-usps-ups-amazon-etc
+- news | Mashable | 2026-12-19 | Chani wouldnt do this | https://mashable.com/entertainment/dune-part-three-chani
+- news | Mashable | 2026-12-19 | T-Mobile is giving away the iPhone 18 Pro for free this weekend: How to claim | https://mashable.com/tech/dec-19-free-apple-iphone-deal
+- news | Mashable | 2026-12-19 | Prime members can get a free KFC 3-piece Tenders Combo with this Uber Eats deal: How to claim | https://mashable.com/life/amazon-prime-uber-eats-free-kfc-tenders-combo-how-to-claim
+- news | Mashable | 2026-12-19 | 3 critical solutions for stopping Child Sexual Abuse Material | https://mashable.com/tech/csam-solutions-for-reducing-preventing
+- news | Mashable | 2026-12-19 | Can we please retire the word kidult? | https://mashable.com/life/kidult-trend-adults-play-toys
+- news | Mashable | 2026-12-19 | Avengers: Doomsday: Every MCU hero we spotted in Doctor Dooms prison | https://mashable.com/entertainment/avengers-doomsday-doctor-doom-prison-spider-man-doctor-strange-captain
+- news | Mashable | 2026-12-19 | Theres no better present than free Christmas movies. Heres where to find them. | https://mashable.com/entertainment/free-christmas-movies-streaming
+- news | Mashable | 2026-12-19 | The full Office Suite with no monthly fee — Microsoft Office 2024 Pro Plus is $39.97 | https://mashable.com/tech/dec-19-microsoft-office-2024-professional-plus
+- news | Mashable | 2026-12-19 | Get a lifetime of ChatGPT, Claude, and Gemini in 1 app for $69.99 | https://mashable.com/tech/dec-19-1minai-advanced-business-plan-lifetime-subscription
+- news | Mashable | 2026-12-19 | The best Hulu deals and bundles in December 2026 | https://mashable.com/entertainment/best-hulu-deals-december-2026
+- news | Mashable | 2026-12-19 | How to watch Iowa vs. Tennessee online for free | https://mashable.com/entertainment/iowa-tennessee-college-football-playoffs-2026-live-stream-for-free
+- news | Mashable | 2026-12-19 | How to watch Boise State vs. Texas online for free | https://mashable.com/entertainment/boise-state-texas-college-football-playoffs-2026-live-stream-for-free
+- news | Mashable | 2026-12-19 | The Sony WH-1000XM6 headphones are $112 off in Amazons Super Saturday sale | https://mashable.com/tech/dec-19-best-last-minute-christmas-sony-wh-1000xm6-deal
+- news | Mashable | 2026-12-19 | Kodak Charmera review: This retro keychain camera is affordable, cute, and oh-so-giftable | https://mashable.com/tech/kodak-charmera-review
+- news | Mashable | 2026-12-19 | The Daisy One headphones are the best looking headphones Ive ever tried. I wish their sound quality matched. | https://mashable.com/tech/daisy-one-headphones-review
+- news | Mashable | 2026-12-19 | 50+ last-minute Amazon Super Saturday deals on Apple, Kindles, streaming, and more | https://mashable.com/tech/best-last-minute-christmas-amazon-super-saturday-deals-2026
+- news | Mashable | 2026-12-19 | The best Apple deals in Amazons Super Saturday sale: AirPods, Apple Watches, and more with fast delivery | https://mashable.com/tech/best-last-minute-christmas-amazon-super-saturday-apple-deals-2026
+- news | Mashable | 2026-12-19 | The 19 best last-minute tech deals in Amazons Super Saturday sale that will arrive in time for Christmas | https://mashable.com/tech/best-last-minute-christmas-amazon-super-saturday-tech-deals-2026
+- news | Mashable | 2026-12-19 | The best last-minute home improvement deals in Amazons Super Saturday sale: Cordless tools, power stations, and more | https://mashable.com/life/best-last-minute-amazon-super-saturday-home-improvement-deals-2026
+- news | Mashable | 2026-12-19 | The best gift card deals in Amazons Super Saturday sale: Uber, Grubhub, Sephora, and more | https://mashable.com/life/best-last-minute-christmas-amazon-super-saturday-gift-card-deals-2026
+- news | Mashable | 2026-12-19 | The best last-minute deals on digital subscriptions, streaming, and gift cards in Amazons Super Saturday sale | https://mashable.com/tech/best-last-minute-christmas-amazon-super-saturday-digital-gifts-deals-2026
+- news | Mashable | 2026-12-19 | 24 of the best collectible gifts in Amazons Super Saturday sale: Deals on Pokémon, Magic: The Gathering, Lego, and more | https://mashable.com/life/best-last-minute-christmas-amazon-super-saturday-collectible-deals-2026
+- news | Mashable | 2026-12-19 | The best last-minute Pokémon deals: 30th Celebration, Mega Forces Tins, Ascended Heroes, Lego, and more | https://mashable.com/life/best-last-minute-christmas-amazon-super-saturday-pokemon-deals-2026
+- news | Mashable | 2026-12-19 | Last-minute Christmas deals on creator tools: Save on mics, drones, and cameras | https://mashable.com/tech/best-last-minute-christmas-amazon-super-saturday-creator-tools-deals-2026
+- news | Mashable | 2026-12-19 | Over 50 last-minute home and kitchen deals you can still shop in Amazons Super Saturday sale | https://mashable.com/life/best-last-minute-christmas-amazon-super-saturday-home-kitchen-deals-2026
+- news | Mashable | 2026-12-19 | Amazon has dropped last-minute audio deals before Christmas: Save on Bose, Apple, and Sony | https://mashable.com/tech/best-last-minute-christmas-amazon-super-saturday-audio-deals-2026
+- news | Mashable | 2026-12-19 | Last-minute Kindle deals in Amazons Super Saturday sale: Save up to $120 on Colorsoft, Paperwhite, and more | https://mashable.com/tech/best-last-minute-christmas-amazon-super-saturday-kindle-deals-2026
 - news | Polygon | 2026-12-18 | Sonic the Hedgehog was the secret ingredient behind 2026’s wildest arcade game | https://www.polygon.com/denshattack-concept-art/
 - news | Polygon | 2026-12-18 | Avengers: Doomsday Officially Breaks an All-Time Box Office Record | https://www.polygon.com/avengers-doomsday-all-time-box-office-preview-record-marvel/
 - news | Polygon | 2026-12-18 | Everything We Know About the PS6, Sony’s Next-Gen Console | https://www.polygon.com/ps6-playstation-6-release-date-price/
@@ -41,6 +75,13 @@
 - news | Polygon | 2026-12-19 | Every Marvel Character Doctor Doom Captures in 'Avengers: Doomsday' | https://www.polygon.com/avengers-doomsday-doom-trophy-room-explained-secret-wars/
 - news | Polygon | 2026-12-19 | 5 Perfect PS Vita Games That Slipped Out of Everyone’s Memory | https://www.polygon.com/forgotten-ps-vita-games/
 - news | Polygon | 2026-12-19 | 9 Returning X-Men Movie Characters in 'Avengers: Doomsday,' Ranked From Wasted to Worth the Wait | https://www.polygon.com/avengers-doomsday-best-x-men-cameos-ranked/
+- news | Polygon | 2026-12-19 | When Will 'Avengers: Doomsday' Come to Disney Plus Streaming, Blu-ray, and DVD? | https://www.polygon.com/avengers-doomsday-movie-streaming-release-date-vod-disney-plus/
+- news | Polygon | 2026-12-19 | Deep Impact is better than Armageddon, and it's streaming for free on Tubi | https://www.polygon.com/deep-impact-free-streaming-tubi/
+- news | Polygon | 2026-12-19 | 'Avengers: Doomsday’s Stark Solutions Easter Egg Goes Back to ’90s Marvel Comics | https://www.polygon.com/avengers-doomsday-stark-solutions-ending-explained-marvel-comics-history/
+- news | Polygon | 2026-12-19 | 26 Years Later, Charlie Brown's Final Quote Is Still a Comic Strip Classic | https://www.polygon.com/charlie-brown-final-peanuts-line-explained/
+- news | Polygon | 2026-12-19 | Nintendo Finally Cracks Down on Slop as Professor Layton Embraces It | https://www.polygon.com/switchboard-nintendo-eshop-ai-slop-professor-layton/
+- news | Polygon | 2026-12-19 | 'Pluribus' Season 2 Will 'Reward Everybody's Patience,' Creator Says | https://www.polygon.com/pluribus-season-2-update-vince-gilligan-apple-tv/
+- news | Polygon | 2026-12-19 | The Star Wars Sequel Trilogy Officially Returns in 2027, but There’s a Catch | https://www.polygon.com/star-wars-sequel-trilogy-returns-2027-the-legacy-of-skywalker/
 - news | Rolling Stone | 2026-12-18 | Lou Reed Posthumously Named Songwriters Hall of Fame Inductee | https://www.rollingstone.com/music/music-news/lou-reed-songwriters-hall-of-fame-posthumous-inductee-1235679322/
 - news | Rolling Stone | 2026-12-18 | How Gary Gulman Turned a Childhood Trauma Into a Comic Masterpiece | https://www.rollingstone.com/tv-movies/tv-movie-features/gary-gulman-comedian-hbo-special-grandiloquent-1235675941/
 - news | Rolling Stone | 2026-12-18 | Elizabeth Holmes Files Motion Seeking Release From Prison, Claims ‘Critical Data’ Withheld From Trial | https://www.rollingstone.com/culture/culture-news/elizabeth-holmes-motion-prison-release-critical-data-1235679495/

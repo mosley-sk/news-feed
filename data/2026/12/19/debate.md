@@ -1,4 +1,4 @@
-# debate — 2026-12-19 (Tokyo) — 96 items
+# debate — 2026-12-19 (Tokyo) — 109 items
 # kind | source | published | title | link
 
 - news | City Journal | 2026-12-18 | The “Great Feminization” Comes to Los Angeles | https://www.city-journal.org/article/great-feminization-los-angeles-nithya-raman
@@ -12,6 +12,7 @@
 - news | Jacobin | 2026-12-18 | Marxism Made a Vital Contribution to South Asian Cinema | https://jacobin.com/2026/12/india-bengal-bangladesh-marxism-cinema
 - news | Jacobin | 2026-12-18 | The Farce Against Nicolás Maduro Has Entered the Courtroom | https://jacobin.com/2026/12/maduro-flores-trial-trump-imperialism
 - news | Mother Jones via Google News | 2025-04-01 | Meet Andy Ogles: The sad, scandalous GOP congressman no one talks about - Mother Jones | https://news.google.com/rss/articles/CBMipgFBVV95cUxOSVpneHhEYzM3WHpZQ1BEZXJOVjI4TEZvRU8wSFZNem04czUwR3FRNGI1M1RXYkhnQkZEQkljMmozU3VIcExYUFFoeWh2enlueGdXOGJpc3Y2X1dCVFlPZXdrQkxmRVYzN2xyMUlsQjVoNG8wemxqbl9laXNIbDgyUnlfYlNIajYyOWhVVUZFMU9rTGdlWkZrYmo2b0MzeklpMVVUM0N3?oc=5
+- news | Mother Jones via Google News | 2026-11-20 | Google Workers Tell Their Employer Not to Punish Schools That Don’t Want AI - Mother Jones | https://news.google.com/rss/articles/CBMirgFBVV95cUxQanBkaXRFeUJWd1B1RlFtcW5SVXk0NVdYalRxd1lDRFRBMTJuUFlWNGxJMHozdF9hNk5ZZUhmQnZjb0xpN01YcXVTZTgtZFZQUC1kc3pSektOclNVcXVDWm8weDdsd0ZoTjRSMHdYZWdNdWlQRDZPY1pKQS14UE9YT2lDaUhhemNGRFpUNmMwaml6VmRSSzl1MWlLSXNxV3R5M3RXZ2RKMUQ3cW94M0E?oc=5
 - news | Mother Jones via Google News | 2026-12-18 | ICE’s “Shadow Surge” Hits Missouri - Mother Jones | https://news.google.com/rss/articles/CBMivAFBVV95cUxNTEhZeE82NVpEa1FtdC0yblNZb2VSU2V3a2syZTVjUHN3Y0g3cVFIT00tVHFkWnVOaDVIQnhfaUg5RlE5MEZKX0pWaGZGcDRRMkZCcjBPckpaSVo5MUQ2czdSNl9ZNXF3SjQ2eno5NmxjRmluV2k3LVJDTUxJenJ3bEVGb3FQa19wUnFXWFNCWUphVUUtYUVacnB1Mlk4TEpmRVRlU1lTeTlLSWROLU1vN3lJaEZ2VDJzdTY0WA?oc=5
 - news | Mother Jones via Google News | 2026-12-18 | Civilians Can Now Pack Heat in National Park Visitor Centers, Agency Announces - Mother Jones | https://news.google.com/rss/articles/CBMitAFBVV95cUxNUnZBYmx0Z2NlaFRRUkxiYnl1enlMRE9hbVdRb2lsR1FFS0pWMVFvM2JvU09TQmZGbU1oOWpzSUlzSVhDMGtldGdlVXpfU1FtdHozRXZaMXREcFJRdTdMMmdjcEdwNGNiXzdyYTVuSU9BRzNuaU1VYUQzRlFrbExQbFRvcEpwV1NZZUJKeHhMaGZtUGJrMHpTSnBqTklCVWNlQUhXT1VORVZGd1dCUl9adFpxaUM?oc=5
 - news | Mother Jones via Google News | 2026-12-18 | Trump sent military lawyers to immigration courts. They’ve ordered more than 10,000 deportations. - Mother Jones | https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUWItdllYSTBucHliYjNjYVFBRjFCamRkZG5jbTNsWm5LWGJaVTlnVGhzVmVTRlhzMUF5M2JCVEhHVW51X0g3WWZ2andYNnNLUlgzRWRNYmxXNEdpWGVFU2hZX0MwYVhQUUJ5LU1FTWVsbXotRWZUakl5RHB4ejdpUzBPNC1yVERlZGlMS3ZGbnNydUJHaWZpeTZiZHlxNWoxWDFQZVNBMEJidldwc1l5di1XaHY3QUJuV2h0VzZsZzkya0t0OWxlMDJOTXFSakdoSVcxODhR?oc=5
@@ -47,10 +48,15 @@
 - news | Reason | 2026-12-18 | School Districts Sue To Stop a Federal Tax Credit That Could Cost Them Students | https://reason.com/2026/12/18/school-districts-sue-to-stop-a-federal-tax-credit-that-could-cost-them-students/
 - news | Reason | 2026-12-18 | No Qualified Immunity as to Exclusion of Students for Justice in Palestine from U Missouri Homecoming Parade | https://reason.com/volokh/2026/12/18/no-qualified-immunity-as-to-exclusion-of-students-for-justice-in-palestine-from-u-missouri-homecoming-parade/
 - news | Reason | 2026-12-19 | If There Are Two Roberts Courts, Where Is the Dividing Line? | https://reason.com/volokh/2026/12/18/if-there-are-two-roberts-courts-where-is-the-dividing-line/
+- news | Reason | 2026-12-19 | Open Thread | https://reason.com/volokh/2026/12/19/open-thread-423/
+- news | Reason | 2026-12-19 | Drug Laws Make It Harder To Fill a Prescription—and Easier To Break the Law | https://reason.com/2026/12/19/drug-laws-make-it-harder-to-fill-a-prescription-and-easier-to-break-the-law/
+- news | Reason | 2026-12-19 | Today in Supreme Court History: December 19, 1940 | https://reason.com/volokh/2026/12/19/today-in-supreme-court-history-december-19-1940-8/
+- news | Reason | 2026-12-19 | Atlanta's Government Grocery Store Isn't the Success Story It Seems | https://reason.com/2026/12/19/atlantas-government-grocery-store-isnt-the-success-story-it-seems/
 - blog | Sex Matters | 2026-12-18 | Sex Matters welcomes new trustees | https://sex-matters.org/latest/sex-matters-appoints-new-trustees-2/
 - blog | Sex Matters | 2026-12-18 | Why the “three tests” are no test at all | https://sex-matters.org/latest/why-the-three-tests-are-no-test-at-all/
 - news | Spiked | 2026-12-18 | Why we should be Team Andy in his spat with King Charles | https://www.spiked-online.com/2026/12/18/fraser-king-charles-and-andy/
 - news | Spiked | 2026-12-18 | How the BBC helped to endanger Jews | https://www.spiked-online.com/2026/12/18/how-the-bbc-helped-to-endanger-jews/
+- news | Spiked | 2026-12-19 | How Islamist terror came to Germany’s Christmas markets | https://www.spiked-online.com/2026/12/19/abine-beppler-spahl-on-the-2016-berlin-christmas-market-attack/
 - news | The Advocate | 2026-12-18 | Anti-trans Alabama governor-elect Tommy Tuberville was the lone senator to vote against releasing more Epstein files | https://www.advocate.com/politics/tommy-tuberville-epstein-files
 - news | The Advocate | 2026-12-18 | Ted Cruz blocked a resolution honoring the WNBA champions because it celebrated the team’s Asian American coach | https://www.advocate.com/politics/ted-cruz-golden-state-valkyries
 - news | The Advocate | 2026-12-18 | Opinion: Mike Johnson exits as the worst House speaker in history | https://www.advocate.com/opinion/mike-johnson-house-speaker-legacy
@@ -67,6 +73,8 @@
 - news | The Dispatch | 2026-12-19 | How Troutdale, Virginia, Takes Care of Its Own | https://thedispatch.com/article/troutdale-virginia-hurricane-helene/
 - news | The Dispatch | 2026-12-19 | Does Marvel Not See That Its New Stuff Sucks? | https://thedispatch.com/article/avengers-doomsday-marvel-movie/
 - news | The Dispatch | 2026-12-19 | All I Want For Christmas Is Space Jihad | https://thedispatch.com/article/dune-space-holy-war-timothee-chalamet/
+- news | The Dispatch | 2026-12-19 | The Goldbergian Jihad | Ruminant | https://thedispatch.com/podcast/remnant/the-goldbergian-jihad-ruminant/
+- news | The Dispatch | 2026-12-19 | Spider-Man, Sportsbooks, and GTA VI: The Business of Culture in 2026 | https://thedispatch.com/newsletter/morning/spider-man-sportsbooks-and-gta-vi-the-business-of-culture-in-2026/
 - news | The Free Press | 2026-12-18 | Inside Mamdani’s ‘Office of Mass Indoctrination’ | https://www.thefp.com/p/inside-mamdanis-office-of-mass-indoctrination-mamdani-new-york-city
 - news | The Free Press | 2026-12-18 | The Making of the Epstein-Mossad Conspiracy Theory | https://www.thefp.com/p/epstein-mossad-antisemitism-israel-david-reaboi
 - news | The Free Press | 2026-12-18 | The Making of the Epstein-Mossad Conspiracy Theory. Plus . . . | https://www.thefp.com/p/epstein-mossad-united-nations-ai-ross-douthat
@@ -74,6 +82,7 @@
 - news | The Free Press | 2026-12-18 | Ancient Wisdom: Where Has the Christmas Letter Gone? | https://www.thefp.com/p/ancient-wisdom-where-has-the-christmas
 - news | The Free Press | 2026-12-18 | NASA Just Gave Us a Reason to Believe in Christmas | https://www.thefp.com/p/nasa-just-gave-us-a-reason-to-believe
 - news | The Free Press | 2026-12-19 | Two Drinks with . . . the Forgotten Co-Founder of SoulCycle | https://www.thefp.com/p/flywheel-soulcycle-ruth-zuckerman-joe-nocera
+- news | The Free Press | 2026-12-19 | Why You Should Read to Your Children. Plus . . . | https://www.thefp.com/p/why-i-read-to-my-daughter-plus
 - news | The Nation | 2026-12-18 | Same Hate, Different Costume | https://www.thenation.com/article/politics/same-hate-different-costume/
 - news | The Nation | 2026-12-18 | No, Opposition to Data Centers Is Not a Dastardly Communist Plot | https://www.thenation.com/article/society/data-center-communism-conspiracy-red-scare/
 - news | The Nation | 2026-12-18 | How “the Man Banks Love to Hate” Became “Wall Street Chuck” | https://www.thenation.com/article/politics/chuck-schumer-wall-street-legacy/
@@ -91,9 +100,13 @@
 - news | The New Republic | 2026-12-18 | Hegseth Give Bonkers Speech on “Bibles, Babies, Borders, and Bullets” | https://newrepublic.com/post/219248/pete-hegseth-bonkers-speech-turning-point-usa
 - news | The New Republic | 2026-12-18 | Trump Could Soon Be Talking About This Man’s Butt Again | https://newrepublic.com/post/219251/donald-trump-jon-husted-run-senate-again
 - news | The New Republic | 2026-12-18 | Stephen Miller Hires January 6 Organizer as Trump’s Newest Aide | https://newrepublic.com/post/219256/stephen-miller-hires-january-6-organizer-donald-trump-adviser
+- news | The New Republic | 2026-12-19 | Sports Gambling Is Destroying America | https://newrepublic.com/post/219179/sports-gambling-destroying-america-report
 - news | UnHerd | 2026-12-19 | Why charity isn’t virtuous | https://unherd.com/2026/12/why-charity-isnt-virtuous/?edition=us
 - news | UnHerd | 2026-12-19 | In defense of Pax Americana | https://unherd.com/2026/12/in-defense-of-pax-americana/?edition=us
 - news | UnHerd | 2026-12-19 | Robert Macfarlane’s superiority complex | https://unherd.com/2026/12/robert-macfarlanes-superiority-complex/?edition=us
 - news | UnHerd | 2026-12-19 | Bring back the cavalry | https://unherd.com/2026/12/bring-back-the-cavalry/?edition=us
 - news | Vox | 2026-12-18 | Does Marco Rubio want to be president of the US — or Cuba? | https://www.vox.com/today-explained-newsletter/514927/marco-rubio-2028-campaign-cuba-ambitions
 - news | Vox | 2026-12-19 | Why Trump is racing to approve his DC projects | https://www.vox.com/the-logoff-newsletter-trump/515136/trump-dc-projects-national-capital-planning-commission
+- news | Vox | 2026-12-19 | The unanswered questions in Nolan Wells’s tragic death | https://www.vox.com/podcasts/514559/nolan-wells-mississippi-death-media-coverage
+- news | Vox | 2026-12-19 | Why are people smuggling eels? | https://www.vox.com/podcasts/515004/eel-smuggling-endangered-japanese-european-freshwater
+- news | Vox | 2026-12-19 | A surprisingly simple way to stop the AI race | https://www.vox.com/future-perfect/515025/ai-hardwired-pause-chips-compute-nvidia

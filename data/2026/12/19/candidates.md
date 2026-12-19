@@ -1,10 +1,10 @@
 # Candidates — 2026-12-19 (Tokyo) — last 24h
-# 1192 items collected, 1180 after mutes, 1078 distinct stories; top stories per section below.
+# 1316 items collected, 1302 after mutes, 1176 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (206 stories)
+## world (227 stories)
 - 16.0 | news | 9 sources: BBC World; Al Jazeera; France 24; WSJ Markets +5 | 2026-12-19 | Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO | https://japantoday.com/category/world/luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo2
   > Luigi Mangione was sentenced to more than 35 years in federal prison on Friday for stalking and fatally shooting insurance executive Brian Thompson on a Manhattan sidewalk, a killing…
   also: https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss
@@ -19,6 +19,9 @@
 - 4.5 | news | 2 sources: The Guardian World; The Japan Times | 2026-12-19 | Trump tells South Korean president US troops will be pulled unless trade deficit reduced | https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced
   > In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un.…
   also: https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/
+- 4.0 | news | 3 sources: BBC World; Al Jazeera; France 24 | 2026-12-19 | United Nations Security Council backs phased UNIFIL exit from Lebanon | https://www.france24.com/en/un-security-council-backs-phased-unifil-exit-from-lebanon
+  > The UN Security Council adopted a resolution setting out how UNIFIL peacekeepers will withdraw from Lebanon during 2027 after nearly five decades, with the…
+  also: https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss
 - 4.0 | news | 1 sources: Al Jazeera | 2026-12-19 | US judge bars use of Guantanamo to hold immigrants awaiting deportation | https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss
   > Federal law does not permit Homeland Security to use overseas sites as immigration detention centres, judge rules.
 - 4.0 | news | 1 sources: Al Jazeera | 2026-12-18 | Drones hit three ships off Romania, leaving one captain missing | https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss
@@ -31,8 +34,6 @@
   > Investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet and Salvador Dali, among others.
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-18 | WHO chief urges end to conflict complicating Congo’s bid to beat Ebola | https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss
   > Attacks on health centres and displacement hinder efforts to contain outbreak, which has killed more than 6,600 people.
-- 3.0 | news | 1 sources: DW World | 2026-12-18 | China warns Japan to 'stop crossing the line' on Taiwan | https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-world-4025-rdf
-  > China and Japan have been trading barbs since November 2025, when Japanese PM Sanae Takaichi warned of the dangers a Chinese attack on Taiwan would pose. A new…
 
 ## japan (61 stories)
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-19 | Yen slips as BOJ’s Ueda struggles to ‘out-hawk’ Fed | https://www.japantimes.co.jp/business/2026/12/19/markets/yen-slips-boj-ueda-fed/
@@ -56,7 +57,7 @@
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-19 | Trump labels Taiwan-made chips as ‘made in China’ | https://www.japantimes.co.jp/business/2026/12/19/tech/trump-labels-taiwan-chips-china/
   > While U.S. policy acknowledges Beijing's position that Taiwan is a part of China, it does not endorse this stance.
 
-## markets (71 stories)
+## markets (81 stories)
 - 5.0 | news | 1 sources: CNBC Top News | 2026-12-18 | Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing | https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html
   > The Commerce Department has faced criticism over diversion of Nvidia advance chips to China.
 - 5.0 | news | 1 sources: CNBC Finance | 2026-12-18 | Prediction market odds of Lutnick leaving Commerce fall after Senate hearing | https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html
@@ -78,7 +79,7 @@
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-18 | Nvidia is making AI cloud providers police their customers’ customers, documents show | https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html
   > Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.
 
-## tech (153 stories)
+## tech (161 stories)
 - 5.0 | news | 1 sources: Techmeme | 2026-12-18 | Documents: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream (CNBC) | https://www.techmeme.com/261218/p12#a261218p12
   > CNBC : Documents: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream — In a Senate Banking Committee hearing on Dec. 3, Nvidia CEO Jensen Huang said that it was “nearly impossible” …
 - 4.5 | news | 2 sources: Ars Technica; The Verge | 2026-12-18 | Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’ | https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses
@@ -91,6 +92,9 @@
   > Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.
 - 4.0 | blog | 1 sources: Simon Willison | 2026-12-18 | datasette-unsafe-root-for-all 0.1a0 | https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/
   > Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { "id" : "root" } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all…
+- 4.0 | news | 3 sources: Wired; Variety; Mashable | 2026-12-19 | ‘Dune: Part Three’ China Premiere With Denis Villeneuve Canceled | https://variety.com/2026/film/news/dune-part-three-china-premiere-denis-villeneuve-canceled-1236979734/
+  > The China premiere of “Dune: Part Three,” which director Denis Villeneuve had been set to attend in Beijing on Dec. 21–22, has been canceled, a day after…
+  also: https://www.wired.com/story/dune-part-three-review-plenty-of-vibes-and-not-much-else/ https://mashable.com/entertainment/dune-part-three-review
 - 3.0 | news | 1 sources: Ars Technica | 2026-12-18 | Edible "battery noodles" used to power implants | https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/
   > A biodegradable battery noodle can link up with devices in the digestive tract.
 - 3.0 | news | 1 sources: Ars Technica | 2026-12-18 | Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen | https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/
@@ -107,13 +111,10 @@
   > Paul Sawers / The New Stack : OpenAI details its Intelligent UI, which combines Markdown, JSX, and JavaScript with a server-side compiler and has served all…
 - 3.0 | news | 1 sources: Techmeme | 2026-12-18 | Artificial Analysis says Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at ~32% of Opus's Cost per Task, scoring 5 points ahead of Hydrogen (Artificial Analysis) | https://www.techmeme.com/261218/p24#a261218p24
   > Artificial Analysis : Artificial Analysis says Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at ~32% of Opus's Cost per Task, scoring 5…
-- 3.0 | news | 1 sources: Techmeme | 2026-12-18 | Letter to Sen. Booker: Nvidia board says it first spoke with Trump officials a day after Huang resigned, and reinstated him as it had no obvious replacement (New York Times) | https://www.techmeme.com/261218/p23#a261218p23
-  > New York Times : Letter to Sen. Booker: Nvidia board says it first spoke with Trump officials a day after Huang resigned, and reinstated him as it had no…
 
-## science (126 stories)
-- 5.5 | journal | 1 sources: Nature Communications | 2026-12-18 | Targeted delivery of selective BET inhibitors | https://www.nature.com/articles/s41467-026-80474-z
-  > Nature Communications, Published online: 18 December 2026; doi:10.1038/s41467-026-80474-z Cancer treatments targeting BET proteins can be effective but are often limited by toxicity on healthy tissues. Here, the authors develop a prostate-specific membrane antigen-targeted BET inhibitor conjugate that selectively delivers and re-leases the drug in prostate cancer tumours, suppressing tumour…
-  also: https://www.nature.com/articles/s41467-026-80605-6
+## science (135 stories)
+- 5.5 | journal | 1 sources: Nature Communications | 2026-12-18 | Photocatalyzed tail-to-tail olefin cross-coupling | https://www.nature.com/articles/s41467-026-80605-6
+  > Nature Communications, Published online: 18 December 2026; doi:10.1038/s41467-026-80605-6 Olefin cross-coupling offers a versatile route to C(sp³)–C(sp³) bond formation, but controlling tail-to-tail regioselectivity remains challenging. Here, the authors report a modular photoredox strategy that harnesses in situ hydroboration and radical addition to enable regioselective coupling of abundant…
 - 4.5 | journal | 1 sources: Science Advances | 2026-12-18 | D-LSNAR: A deep learning framework for automated whole-brain single-neuron reconstruction and multiscale morphological analysis | https://www.science.org/doi/abs/10.1126/sciadv.aeh9050?af=R
   > Science Advances, Volume 12, Issue 51, December 2026.
 - 4.5 | news | 2 sources: New Scientist; STAT News | 2026-12-18 | Claude conjectures have nothing to do with the big problems in biology | https://www.newscientist.com/article/2605591-claude-conjectures-have-nothing-to-do-with-the-big-problems-in-biology/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
@@ -135,17 +136,17 @@
 - 4.0 | news | 1 sources: Phys.org | 2026-12-18 | How a Pacific Ocean oscillation drives mangrove forest diebacks | https://phys.org/news/2026-12-pacific-ocean-oscillation-mangrove-forest.html
   > Mangrove forests along the Pacific Ocean rim are an important mitigating factor for, among other things, coastal erosion. Living in the immediate waters…
 
-## physics (10 stories)
-- 2.5 | journal | 1 sources: Physical Review Letters | 2026-12-17 | Loss-Tolerant Quantum Correlations between Atomic and Photonic Qubits | http://link.aps.org/doi/10.1103/h874-cszl
-  > Author(s): Leonardo Ruscio, Love A. Pettersson, Philip Thomas, Stefano Paesani, Olivier Morin, Anders S. Sørensen, and Gerhard Rempe Quantum physics forbids cloning of a qubit. Therefore, a qubit is irreversibly lost upon loss of the information carrier. To mitigate this physical loss, it has been proposed to distribute the logical information across an entangled set of physical qubits, some of…
-- 2.5 | journal | 1 sources: Physical Review Letters | 2026-12-17 | Observation of Pair Production of Longitudinally Polarized $Z$ Bosons in Four-Lepton Final State with the ATLAS Detector | http://link.aps.org/doi/10.1103/sbzy-wrhr
-  > Author(s): G. Aad et al. (ATLAS Collaboration) New results from the ATLAS experiment test the theory of electroweak symmetry breaking. [Phys. Rev. Lett. 137, 251802] Published Thu Dec 17, 2026
-- 2.5 | journal | 1 sources: Physical Review Letters | 2026-12-17 | Anomalous Evolution of Binding Energies Revealed and Explained by Direct Mass Measurements at the $N=126$ Shell Closure below $^{208}\mathrm{Pb}$ | http://link.aps.org/doi/10.1103/nfpy-9zjc
-  > Author(s): Daler Amanbayev et al. New mass measurements of heavy, neutron-rich nuclei uncover surprising anomalies in binding energies. [Phys. Rev. Lett. 137, 252501] Published Thu Dec 17, 2026
-- 2.5 | journal | 1 sources: Physical Review Letters | 2026-12-17 | Simultaneous $αβ$ Decay: A New Mode of Nuclear Instability | http://link.aps.org/doi/10.1103/76pc-tspc
-  > Author(s): W. Q. Zhang and C. Qi We propose simultaneous $αβ$ decay as a novel mode of nuclear instability that involves the strong and weak interactions in a single quantum transition. We develop a theoretical framework to predict its branching ratios and $α$-energy spectra, establishing exclusive and inclusive criteria based on w… [Phys. Rev. Lett. 137, 252502] Published Thu Dec 17, 2026
-- 2.5 | journal | 1 sources: Physical Review Letters | 2026-12-17 | AI-Accelerated Metallized $σ$-Bonding Screening for Discovering Phonon-Mediated Superconductors | http://link.aps.org/doi/10.1103/3ks4-64cq
-  > Author(s): Zechen Tang, Wen-Han Dong, Baochun Wu, Jian-Feng Zhang, Yuxiang Wang, Yang Li, Honggeng Tao, Qiyu Zeng, Chong Wang, Chen Si, Zhong-Yi Lu, Wenhui Duan, Tao Xiang, and Yong Xu The σ -bonding density of states serves as a new electronic-structure descriptor, making AI-driven screening for high-temperature superconductors more reliable. [Phys. Rev. Lett. 137, 256403] Published Thu Dec 17,…
+## physics (21 stories)
+- 2.5 | journal | 1 sources: Physical Review Letters | 2026-12-18 | Locality of Quantum Theory Does Not Require Complex Numbers | http://link.aps.org/doi/10.1103/s5z8-5v7x
+  > Author(s): Timothée Hoffreumon and Mischa P. Woods Complex numbers are central to the standard formulation of quantum theory, but whether they are fundamentally necessary remains unsettled. Familiar real formulations reproduce quantum predictions but fail to be representation-local: local physical operations need not correspond to local entities in … [Phys. Rev. Lett. 137, 250201] Published Fri…
+- 2.5 | journal | 1 sources: Physical Review Letters | 2026-12-18 | Quantum Metrology of Mixed States via Purification | http://link.aps.org/doi/10.1103/cwjg-wvd6
+  > Author(s): Sisi Zhou Multiparameter quantum metrology is ubiquitous in physics, yet it remains fundamentally challenging. As reflected by the uncertainty principle, distinct unknown parameters generally cannot be estimated simultaneously at their individual ultimate precision limits. The quantum Cramér-Rao bound (QCRB) … [Phys. Rev. Lett. 137, 250801] Published Fri Dec 18, 2026
+- 2.5 | journal | 1 sources: Physical Review Letters | 2026-12-18 | Generalizable Equivariant Diffusion Models for Non-Abelian Lattice Gauge Theory | http://link.aps.org/doi/10.1103/lhpb-v7q7
+  > Author(s): Gert Aarts, Diaa E. Habibi, Andreas Ipp, David I. Müller, Thomas R. Ranner, Lingxiao Wang, Wei Wang, and Qianteng Zhu We demonstrate that gauge equivariant diffusion models can accurately model the physics of non-Abelian lattice gauge theory using the Metropolis-adjusted annealed Langevin algorithm, as exemplified by computations in two-dimensional U(2) and SU(2) gauge theories. Our…
+- 2.5 | journal | 1 sources: Physical Review Letters | 2026-12-18 | Nuclear Charge Radius of $^{9}\mathrm{Be}$ from Muonic Atom Spectroscopy Using a Microcalorimeter | http://link.aps.org/doi/10.1103/l26q-678g
+  > Author(s): Ofir Eizenberg et al. Researchers have made the most precise measurement to date of the size of a nucleus in a difficult-to-measure region of the periodic table. [Phys. Rev. Lett. 137, 253001] Published Fri Dec 18, 2026
+- 2.5 | journal | 1 sources: Physical Review Letters | 2026-12-18 | Fundamental Limits of Large Momentum Transfer in Optical Lattices | http://link.aps.org/doi/10.1103/rffp-b82t
+  > Author(s): Ashkan Alibabaei, Patrik Mönkeberg, Florian Fitzek, Michael Werner, Alexandre Gauguet, Baptiste Allard, Klemens Hammerer, and Naceur Gaaloul Large-momentum-transfer techniques are instrumental for the next generation of atom interferometers as they significantly improve their sensitivity. State-of-the-art implementations rely on elastic scattering processes from optical lattices such…
 
 ## materials (3 stories)
 - 2.5 | journal | 1 sources: Nature Materials | 2026-12-18 | Ultrastrong light–matter coupling in materials | https://www.nature.com/articles/s41563-026-02811-3
@@ -155,7 +156,7 @@
 - 2.5 | journal | 1 sources: Nature Materials | 2026-12-18 | Supercurrent confined to edges in bulk-conducting SnTe(111) films | https://www.nature.com/articles/s41563-026-02824-y
   > Nature Materials, Published online: 18 December 2026; doi:10.1038/s41563-026-02824-y An edge-dominated supercurrent is observed in SnTe(111)-based Josephson junctions through measurements of the critical supercurrent under applied magnetic fields. The critical supercurrent exhibits a clear sinusoidal dependence, in sharp contrast to conventional Fraunhofer patterns. A Josephson diode effect, in…
 
-## biology (48 stories)
+## biology (49 stories)
 - 4.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-18 | Differential associations between DNA methylation and longitudinal cortical structure in children and adolescents with and without ADHD | https://www.biorxiv.org/content/10.64898/2026.12.15.773731v1?rss=1
   > Background: Neuroimaging studies demonstrate cortical differences in children with ADHD, but the molecular mechanisms remain unclear. Extending prior work identifying 12 CpGs with varying longitudinal DNA methylation (DNAm) across ADHD outcomes, we examined whether associations between DNAm and regional cortical change differ by ADHD status. Methods: Seventy-nine youth (9.5-11.9 years, 43% ADHD)…
 - 4.5 | journal | 1 sources: eLife | 2026-12-18 | Limitations of pupil diameter as a proxy for modes of locus coeruleus activity | https://elifesciences.org/articles/112525
@@ -169,7 +170,7 @@
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-18 | Sleep in a premature aging mouse model | https://www.biorxiv.org/content/10.64898/2026.12.11.773243v1?rss=1
   > The quality of circadian rhythms and sleep deteriorate in the course of aging, inducing alterations in the overall behavior and physiology of an organism. In…
 
-## health (109 stories)
+## health (112 stories)
 - 5.5 | preprint | 1 sources: medRxiv (all) | 2026-12-18 | Tonsillectomy and Adenoidectomy in the Brazilian Public Health System, 2015-2025: Pandemic Collapse, Record Recovery, and Persistent Regional Inequality | https://www.medrxiv.org/content/10.64898/2026.12.17.26370759v1?rss=1
   > Introduction: Nationwide data on tonsillectomy and adenoidectomy in the Brazilian Unified Health System (SUS) after the COVID-19 pandemic are lacking. Methods: Ecological time-series study of all SUS admissions for adenoidectomy, tonsillectomy, or both, from 2015 to 2025 (Hospital Information System). Rates per 100,000 inhabitants were analyzed by Prais-Winsten regression adjusted for 2020-2021;…
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-18 | The Mindfulness and Self-Compassion Program for Caregivers of People with Dementia: Outcomes and Reflections from an Open Pilot | https://www.medrxiv.org/content/10.64898/2026.12.16.26370676v1?rss=1
@@ -199,19 +200,20 @@
 - 1.0 | news | 1 sources: Electrek | 2026-12-18 | BMW drops another gas car as its Neue Klasse EVs roll out | https://electrek.co/2026/12/18/bmw-drops-another-gas-car-neue-klasse-evs-roll-out/
   > BMW is making more changes to its lineup as it prepares for a new generation of vehicles, with another gas-powered model now being phased out. more…
 
-## space (16 stories)
+## space (18 stories)
+- 4.5 | news | 2 sources: Space.com; Mashable | 2026-12-18 | The James Webb Space Telescope is finally leading astronomers to the universe's first stars | https://www.space.com/astronomy/james-webb-space-telescope/the-james-webb-space-telescope-is-finally-leading-astronomers-to-the-universes-first-stars
+  > The James Webb Space Telescope has observed a "pristine" galaxy unspoiled by heavy elements, leading scientists closer to the first stars born just 100 million years after the Big Bang.
+  also: https://mashable.com/science/nasa-james-webb-space-telescope-first-stars
 - 4.0 | institute | 1 sources: ESA top news | 2026-12-18 | Evidence stacks up: Webb details some of first stars to form | https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form
   > Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that…
 - 3.0 | news | 1 sources: Space.com | 2026-12-18 | NASA tests SkyFall Mars helicopters in wind tunnel ahead of daring midair deployment (video) | https://www.space.com/technology/aerospace/nasa-tests-skyfall-mars-helicopters-in-wind-tunnel-ahead-of-daring-midair-deployment-video
   > SkyFall aims to take the Ingenuity helicopter's design to soar further on Mars, with three helicopters soaring in Red Planet skies.
-- 3.0 | news | 1 sources: Space.com | 2026-12-18 | The James Webb Space Telescope is finally leading astronomers to the universe's first stars | https://www.space.com/astronomy/james-webb-space-telescope/the-james-webb-space-telescope-is-finally-leading-astronomers-to-the-universes-first-stars
-  > The James Webb Space Telescope has observed a "pristine" galaxy unspoiled by heavy elements, leading scientists closer to the first stars born just 100 million years after the Big Bang.
 - 3.0 | news | 1 sources: Space.com | 2026-12-18 | A precursor to the building blocks of life has turned up in the atmosphere of Saturn's moon Titan | https://www.space.com/astronomy/saturn/a-precursor-to-the-building-blocks-of-life-has-turned-up-in-the-atmosphere-of-saturns-moon-titan
   > Saturn's largest moon Titan is the only moon in the solar system known to have an atmosphere, and ALMA has found some chemistry essential to life going on there.
 - 3.0 | news | 1 sources: The Planetary Society | 2026-12-18 | Destinations galore | https://www.planetary.org/the-downlink/destinations-galore
   > BepiColombo successfully separates around Mercury, and the Hera mission team shares what they’ve found around the asteroid Dimorphos.
 
-## music (107 stories)
+## music (112 stories)
 - 6.0 | news | 1 sources: KVR Audio effects news | 2026-12-18 | Digital Brain Instruments Christmas Sale - Up to 70% | https://www.kvraudio.com/news/digital-brain-instruments-christmas-sale---up-to-70-70684?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70684
   > Digital Brain Instruments has announced an XMas Sale. Until January 4th you can get all their audio tools at reduced prices up to 75% off: Spacelab | User Interface Sounds Designer $49.50 $99 Voxpat Pro | Creature, Monster & Robotic Sounds Designer $74.50 $149 Transformer | Creative Audio Morphing & Processing $59.50 $119 Multiplex Vocoder 3 | Your favourite VST synths as vocoders $34.50 $69…
 - 6.0 | news | 1 sources: Rekkerd | 2026-12-18 | Analog Noise and Polaris by Samples From Mars | https://rekkerd.org/analog-noise-and-polaris-by-samples-from-mars/
@@ -240,7 +242,7 @@
   > ZAL Delay is a stereo delay plug-in that lets you give successive echoes different effects. With REPEAT FX, the first echo can jump an octave, the second can…
   also: https://www.kvraudio.com/product/zal-saturator-by-zonatek-audio-labs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42589 https://www.kvraudio.com/product/zal-limiter-by-zonatek-audio-labs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42587
 
-## culture (93 stories)
+## culture (118 stories)
 - 5.0 | news | 1 sources: Mashable | 2026-12-18 | U.S. AI chips could get mandatory location tracking, says Lutnick | https://mashable.com/tech/howard-lutnick-nvidia-hearing-congress-testimony
   > U.S. Secretary of Commerce Howard Lutnick testified to Congress about his handling of Nvidia AI chip export restrictions.
 - 4.5 | news | 2 sources: Rolling Stone; IndieWire | 2026-12-18 | ‘Frisco King’ Review: Taylor Sheridan Unleashes (Samuel L. Jackson) on the Suburbs | https://www.indiewire.com/criticism/shows/frisco-king-review-samuel-l-jackson-taylor-sheridan-series-1235237380/
@@ -250,12 +252,13 @@
   > In its Q3 quarterly report, Nvidia warned investors about some notable risks that could impact the company's performance in the year to come.
 - 3.0 | news | 1 sources: Polygon | 2026-12-19 | 26 Marvel Heroes ‘Avengers: Doomsday’ Left on the Sidelines | https://www.polygon.com/avengers-doomsday-missing-marvel-characters/
   > From Hawkeye and Moon Knight to Vision and the Eternals, here is every major Marvel hero missing from Avengers: Doomsday and why they sat it out.
+- 3.0 | news | 1 sources: Mashable | 2026-12-19 | Get GPT, Claude, and Gemini in one $27.99 lifetime plan through Dec. 20 | https://mashable.com/tech/dec-19-askanymodel-ai-pro-plan-lifetime-subscription
+  > Get lifetime access to AskAnyModel AI Pro for $27.99 (reg. $499) with code GIFT30 through Dec. 20 and compare up to six AI responses side by side.
+  also: https://mashable.com/tech/dec-19-1minai-advanced-business-plan-lifetime-subscription
 - 3.0 | news | 1 sources: Mashable | 2026-12-18 | All life runs on this molecule. NASAs asteroid sample holds its pieces. | https://mashable.com/science/osiris-rex-bennu-asteroid-reveals-atp-phosphorus-chemistry
   > Rocks NASA brought back from asteroid Bennu hold phosphate chains like the ones cells use for energy, a first for any space material.
-- 3.0 | news | 1 sources: Mashable | 2026-12-18 | OpenAIs Dots are now available on the Apple Watch | https://mashable.com/tech/openai-dots-apple-watch
-  > OpenAI has launched its first app for the Apple Watch, allowing you to talk to your Dot agent directly from the watch.
 
-## film (54 stories)
+## film (57 stories)
 - 3.0 | news | 1 sources: The Hollywood Reporter | 2026-12-18 | Here’s What Meta Unveiled at the 2026 Connect Conference: VR Glasses, New AI Glasses Styles and Personal AI Agent “Muse” | https://www.hollywoodreporter.com/lifestyle/shopping/meta-connect-2026-news-vr-glasses-personal-ai-agent-muse-1236780401/
   > Meta’s annual two-day event recently concluded its 13th iteration.
 - 3.0 | news | 1 sources: The Hollywood Reporter | 2026-12-18 | No ‘Dunesday,’ No Problem: 2027 Box Office Forecast to Hit $35B | https://www.hollywoodreporter.com/movies/movie-news/2027-box-office-forecast-to-hit-35-billion-1236779967/

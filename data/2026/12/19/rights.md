@@ -1,4 +1,4 @@
-# rights — 2026-12-19 (Tokyo) — 17 items
+# rights — 2026-12-19 (Tokyo) — 19 items
 # kind | source | published | title | link
 
 - institute | Citizen Lab | 2026-12-18 | The Citizen Lab at 25: Impact Report | https://citizenlab.ca/cl-25-impact-report/
@@ -17,4 +17,6 @@
 - blog | Freedom of the Press Foundation | 2026-12-18 | Wes Moore’s office emulates Trump to mess with local media | http://freedom.press/issues/wes-moores-office-emulates-trump-to-mess-with-local-media/
 - institute | OONI | 2026-12-18 | Why supporting OONI matters more than ever | https://ooni.org/post/2026-fundraising-campaign/
 - news | ProPublica | 2026-12-18 | Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs | https://www.propublica.org/article/massachusetts-gaming-commission-reform-proposal-sports-betting
+- news | ProPublica | 2026-12-19 | “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman | https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago
 - blog | Schneier on Security | 2026-12-18 | Friday Squid Blogging: Two Hours of Squid | https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html
+- news | netzpolitik.org (German) | 2026-12-19 | KW 51: Die Woche, in der uns rund 220.000 Euro fehlen | https://netzpolitik.org/2026/kw-51-die-woche-in-der-uns-rund-220-000-euro-fehlen/

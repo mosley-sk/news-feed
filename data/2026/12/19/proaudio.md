@@ -1,4 +1,4 @@
-# proaudio — 2026-12-19 (Tokyo) — 19 items
+# proaudio — 2026-12-19 (Tokyo) — 22 items
 # kind | source | published | title | link
 
 - news | DTMステーション | 2026-12-19 | Addictive Drumsがv2.10へ。新Coreキットと250以上のプリセットを収録し、DB-30譲りのMaster Busを新搭載 | https://www.dtmstation.com/archives/82886.html
@@ -10,10 +10,13 @@
 - news | FOH | 2026-12-19 | DAD Enhances Thunder | Core, Penta and AX32 Product Lines | https://fohonline.com/blogs/new-gear/dad-enhances-thunder-core-penta-and-ax32-product-lines/
 - news | FOH | 2026-12-19 | Tunisia’s Fabrika Festival Featured KV2 Audio Systems | https://fohonline.com/featured/tunisias-fabrika-festival-featured-kv2-audio-systems/
 - news | Mix via Google News | 2026-09-21 | dBTechnologies Launches Opera Nona 210, 212 Loudspeakers - Mixonline | https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUzV0dUhma1J5RmJsbDZXSW5fZ3QtbUJ5eWUtNVR2NmRLaTBfOVJSNkItN1dsMDVVaHNiWkJyLThVR0k1QUlXNkIxNHNnSkl2V0duc2x1ckF1cnVkS1g1eE5nQkpXOHpEbmg2OEYwQVZPX3NmXzF3dzRqdV9JRHRJLS0yZVhSSTZ3SGl4MENieGFjWW5QMG1PZmQtQ0RkWGpBaDk4NnNrYkQ1QQ?oc=5
+- news | Mix via Google News | 2026-12-04 | Eastman School of Music Launches Music Creation & Technology Major - Mixonline | https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTnhKZU1NelU4SzdSVnR5dy1UYkRWTlhXbDRQakZUYVQ5OUhOYVdld1d2LWF3TzVUX1NQU0FjOE5OWHBBNXhZYVItUjNiQ1UtaGtfRE1mRng0VklyM0FzWGpzdW1iNG9VSy1rYmJZWFV5NzdJOXBSWWQwUS1pLWJrVlpNQlVKY0FGcV9SOHhEV0F2bnBIZjU1d0k2WEpETmp1LW1MYVFxeGgwQQ?oc=5
 - news | Mix via Google News | 2026-12-18 | Protected: HEADLINE TO BE REPLACED - Mixonline | https://news.google.com/rss/articles/CBMikgFBVV95cUxOMjlFUXQxd3Nobk5fMFJwRWJMU01SSkJvMTY3NUJmVjBzMmQ4bmQtM2kzZERZMWxEUG1xYjdRa1dlVDZWa3lOeXF0OGZ3Q2xfSk91RFlXdDZmZFpRR2NCV3NHbEVLOVJGRXpwUi1BVmNMbHhyaGtENi1hUm0xS3NMWmJyOFd3Q0xiYzNlaW5McFVwQQ?oc=5
 - news | Mix via Google News | 2026-12-18 | Verdant Sound cultivates a facility-wide creative environment with Genelec monitoring - Mixonline | https://news.google.com/rss/articles/CBMivAFBVV95cUxQZnhIV1hVR0kyZ2txWFZueVFockkzTG1wa2pDRmpfaHl1YjhfUmdjV25jRUZCSWpfQjVlRF9iV3lSV2hnS0VmMjI0dHpWaUlyQ0xZNDlLVjNldUlMVFVxVGQzbEJoVlVpeENqS2hVTnFPUXBaZml1VE5wend5N1FnNG8xUEFXUWhJbHFZclBFaThTSTY4VVcwQjAzTzBhNTV1Mm9PUE13UF9QLXd1QUNnbUxwbURlaDkzX3lwUw?oc=5
 - news | Mix via Google News | 2026-12-18 | Classic Tracks: Weather Report’s “Birdland” - Mixonline | https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1EzSURPN2lyajVUYnhWY20yQmxaXy10NUFiUXFoX1VxQUIwY3NqVHdkeWloUHFmSkRtVVBlbHNZMTZCN0NYS3ZrSW9XaFNnVkJubHpHLXNGdXdwS1FmMnhKNlpMcHdpTVRoWjFNQVdtRGd1Q0tLUlpuZXBLal90Yg?oc=5
+- news | Production Expert | 2026-12-19 | 6 Free PSP Plugins for 2026: EQ, Reverb, Delay, Metering | https://www.production-expert.com/production-expert-1/6-free-psp-plugins-for-2026-eq-reverb-delay-metering
 - blog | REAPER Tips | 2026-12-18 | The Best Way to Explore NAM Is Here | https://reapertips.com/post/namstage-best-way-to-explore-nam
+- news | Sound On Sound | 2026-12-19 | Studiomood introduce VolumeKeys | https://www.soundonsound.com/news/studiomood-introduce-volumekeys
 - news | Synthtopia | 2026-12-18 | Slate Digital Introduces Sirocco Rack Creative Effects Plug-In | https://www.synthtopia.com/content/2026/12/18/slate-digital-introduces-sirocco-rack-creative-effects-plug-in/
 - news | Synthtopia | 2026-12-18 | Red Mirror Audio COVEN Combines Seven Synthesis Engines In A Modular Software Synth | https://www.synthtopia.com/content/2026/12/18/red-mirror-audio-coven-combines-seven-synthesis-engines-in-a-modular-software-synth/
 - news | Synthtopia | 2026-12-18 | Slooply Sample ID Finds Where Your Samples & Loops Appear in Released Music | https://www.synthtopia.com/content/2026/12/18/slooply-sample-id-finds-where-your-samples-loops-appear-in-released-music/

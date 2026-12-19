@@ -1,4 +1,4 @@
-# film — 2026-12-19 (Tokyo) — 38 items
+# film — 2026-12-19 (Tokyo) — 43 items
 # kind | source | published | title | link
 
 - news | IndieWire | 2026-12-18 | Emmanuel Lubezki Braved Freezing Cold and Remote Locations to Shoot ‘The Revenant’ — but ‘Digger’ Was Even Harder | https://www.indiewire.com/features/craft/emmanuel-lubezki-digger-inarritu-interview-1235235467/
@@ -24,6 +24,7 @@
 - news | The Hollywood Reporter | 2026-12-18 | Three Questions With Burke Williams’ Chief of Treatments About Popular ULTRAfusion Facial | https://www.hollywoodreporter.com/lifestyle/lifestyle-news/burke-williams-treatments-massages-ultrafusion-facial-cost-1236780348/
 - news | The Hollywood Reporter | 2026-12-19 | Matt Damon Jokes He’s a Better Actor Than Ben Affleck, According to Netflix Analytics | https://www.hollywoodreporter.com/movies/movie-news/matt-damon-better-actor-ben-affleck-netflix-analytics-1236780553/
 - news | The Hollywood Reporter | 2026-12-19 | Skydance to Make ‘Halo’ Movie, ‘Warcraft’ TV Series | https://www.hollywoodreporter.com/movies/movie-news/skydance-halo-movie-warcraft-tv-series-1236780621/
+- news | The Hollywood Reporter | 2026-12-19 | ‘Dune: Part Three’ China Release Plunged Into Deeper Doubt as Beijing Premiere Is Canceled | https://www.hollywoodreporter.com/movies/movie-news/dune-part-three-china-release-deeper-doubt-beijing-premiere-canceled-1236780674/
 - news | Variety | 2026-12-18 | Here’s How to Watch 2026-2027 NCAA College Football Playoff Live Online | https://variety.com/2026/shopping/news/how-to-watch-2026-2027-ncaa-college-football-playoff-live-online-1236976266/
 - news | Variety | 2026-12-18 | Kate O’Flynn on the Terror of Getting a Mike Leigh Phone Call, ‘Tender Loving Care’ and Why She’s Game to Play a Bond Villain: ‘Put a Wig on Me. I’ll Do It All’ | https://variety.com/2026/film/awards/kate-oflynn-tender-loving-care-mike-leigh-bond-villain-1236978966/
 - news | Variety | 2026-12-18 | Kendrick Lamar, Dave Free Drop Out as Producers of New Movie From ‘South Park’ Creators Trey Parker and Matt Stone | https://variety.com/2026/film/news/kendrick-lamar-dave-free-exit-movie-south-park-trey-parker-matt-stone-1236979241/
@@ -39,3 +40,7 @@
 - news | Variety | 2026-12-19 | ‘The Watch: America’s Nuclear Mission’ Review: A Bracing Documentary Looks Behind the Curtain of America’s Nuclear Deterrence | https://variety.com/2026/film/reviews/the-watch-americas-nuclear-mission-review-1236979339/
 - news | Variety | 2026-12-19 | Skydance Expands Partnership With Xbox to Develop ‘Halo’ Movie and ‘Warcraft’ TV Show | https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656/
 - news | Variety | 2026-12-19 | Miike Takashi, Sato Sakichi’s Amnesia Crime-Comedy ‘The Chain of Roses’ Boarded by Low Light Films, Clip Unveiled (EXCLUSIVE) | https://variety.com/2026/film/news/miike-takashi-sato-sakichi-chain-of-roses-sales-clip-1236977982/
+- news | Variety | 2026-12-19 | ‘Dune: Part Three’ China Advance Screenings Canceled Amid Dalai Lama Controversy | https://variety.com/2026/film/news/dune-part-three-china-previews-canceled-dalai-lama-row-1236978753/
+- news | Variety | 2026-12-19 | ‘Dune: Part Three’ China Premiere With Denis Villeneuve Canceled | https://variety.com/2026/film/news/dune-part-three-china-premiere-denis-villeneuve-canceled-1236979734/
+- news | Variety | 2026-12-19 | ‘My Hero Academia’ Sets New Post-Finale Movie With Creator Horikoshi Kohei as Chief Executive Producer | https://variety.com/2026/film/news/my-hero-academia-post-finale-film-creator-horikoshi-kohei-1236979746/
+- news | Variety | 2026-12-19 | ‘Jujutsu Kaisen’ Season 4 Trailer Leads Toho’s Jump Festa Slate With Madhouse’s ‘Ultimate Exorcist Kiyoshi,’ ‘Phantom Busters’ | https://variety.com/2026/tv/news/jujutsu-kaisen-season-4-trailer-toho-jump-festa-anime-slate-1236979750/

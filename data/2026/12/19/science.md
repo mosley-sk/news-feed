@@ -1,4 +1,4 @@
-# science — 2026-12-19 (Tokyo) — 87 items
+# science — 2026-12-19 (Tokyo) — 96 items
 # kind | source | published | title | link
 
 - institute | MIT News (research) | 2026-12-18 | Quantum magnetic sensor enables navigation in GPS-denied environments | https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigation-in-gps-denied-environments-1218
@@ -19,6 +19,13 @@
 - journal | Nature Communications | 2026-12-19 | Cu 2+ -mediated Pt 1 Cu nanocluster alloy for anaerobic photoconversion of propane | https://www.nature.com/articles/s41467-026-81157-5
 - journal | Nature Communications | 2026-12-19 | Multimodal modelling of the brain age gap reveals geographical disparities in healthy aging and cognitive decline | https://www.nature.com/articles/s41467-026-81131-1
 - journal | Nature Communications | 2026-12-19 | Synergistic electrolyte–negative electrode co-design for dendrite-free all-solid-state lithium metal batteries under low stack pressure | https://www.nature.com/articles/s41467-026-81238-5
+- journal | Nature Communications | 2026-12-19 | Ecodesigned soft pressure sensors for closed-loop recyclable and digitally traceable electronic-skin platforms | https://www.nature.com/articles/s41467-026-80566-w
+- journal | Nature Communications | 2026-12-19 | Cnidarian HOX-DNA binding preferences reveal the shared logic of eumetazoan axial patterning | https://www.nature.com/articles/s41467-026-81005-6
+- journal | Nature Communications | 2026-12-19 | Exposure to untrustworthy and AI-generated untrustworthy websites in the 2024 U.S. election | https://www.nature.com/articles/s41467-026-80223-2
+- journal | Nature Communications | 2026-12-19 | Massively parallel reporter assays for CYP3A4 enhancer variants alongside their native promoter | https://www.nature.com/articles/s41467-026-80459-y
+- journal | Nature Communications | 2026-12-19 | Selective small molecule Kv1.3 inhibitors stabilize the channel in a C-type inactive conformation | https://www.nature.com/articles/s41467-026-80466-z
+- journal | Nature Communications | 2026-12-19 | DNAzyme chimera-catalyzed interpeptides’ dityrosine bonding for customized DNA/Peptide assembly | https://www.nature.com/articles/s41467-026-80068-9
+- journal | Nature Communications | 2026-12-19 | Hydrothermal mobilization of marine dissolved black carbon from deep subsurface sediments | https://www.nature.com/articles/s41467-026-80858-1
 - news | New Scientist | 2026-12-18 | Fungus-infused wood glows in the dark | https://www.newscientist.com/article/2605303-fungus-infused-wood-glows-in-the-dark/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-18 | Claude conjectures have nothing to do with the big problems in biology | https://www.newscientist.com/article/2605591-claude-conjectures-have-nothing-to-do-with-the-big-problems-in-biology/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-19 | The latest mathpocalypse drop is a new low for responsible scientific disclosure | https://www.newscientist.com/article/2605378-the-latest-mathpocalypse-drop-is-a-new-low-for-responsible-scientific-disclosure/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
@@ -59,6 +66,8 @@
 - news | Phys.org | 2026-12-19 | How a bacterial motor captures proteins during membrane translocation | https://phys.org/news/2026-12-bacterial-motor-captures-proteins-membrane.html
 - news | Phys.org | 2026-12-19 | IRS Direct File helped taxpayers but ended due to industry opposition, shifting political priorities | https://phys.org/news/2026-12-irs-taxpayers-due-industry-opposition.html
 - news | Phys.org | 2026-12-19 | Most small near-Earth asteroids are spinning wildly fast | https://phys.org/news/2026-12-small-earth-asteroids-wildly-fast.html
+- news | Phys.org | 2026-12-19 | A woman buried in France 23,000 years ago carried Siberian DNA, revealing long-distance contacts during the ice age | https://phys.org/news/2026-12-woman-france-years-siberian-dna.html
+- news | Phys.org | 2026-12-19 | New chemistry strategy opens access to hard-to-make chiral 3D molecules for drug discovery | https://phys.org/news/2026-12-chemistry-strategy-access-hard-chiral.html
 - news | Quanta Magazine | 2026-12-18 | Why Does Nature Rhyme? | https://www.quantamagazine.org/why-does-nature-rhyme-20261218/
 - news | Science (news) | 2026-12-18 | PET scans can detect ‘zombie’ cells linked to aging and cancer | https://www.science.org/content/article/pet-scans-can-detect-zombie-cells-linked-aging-and-cancer
 - news | Science (news) | 2026-12-18 | Researchers gave this AI a fifth grade education. Could it learn to pass eighth grade tests? | https://www.science.org/content/article/researchers-gave-ai-fifth-grade-education-could-it-learn-pass-eighth-grade-tests

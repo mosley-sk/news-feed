@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-19T10:42:10.473825+00:00",
- "newItems": 58,
- "collectionMode": "core",
- "lastFullCollection": "2026-12-19T06:41:00.548273+00:00",
- "checkedFeeds": 56,
+ "updated": "2026-12-19T13:28:19.501441+00:00",
+ "newItems": 239,
+ "collectionMode": "full",
+ "lastFullCollection": "2026-12-19T13:28:19.501441+00:00",
+ "checkedFeeds": 340,
  "feeds": 340,
- "failing": 10,
+ "failing": 17,
  "results": [
   {
    "id": "bbc-world",
@@ -17,7 +17,7 @@
    "kept": 22,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "bbc-asia",
@@ -29,7 +29,7 @@
    "kept": 18,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "guardian-world",
@@ -41,7 +41,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "nyt-world",
@@ -53,7 +53,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "npr-world",
@@ -65,7 +65,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "aljazeera",
@@ -77,7 +77,7 @@
    "kept": 25,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "dw-world",
@@ -85,11 +85,11 @@
    "section": "world",
    "url": "https://rss.dw.com/rdf/rss-en-world",
    "ok": true,
-   "entries": 11,
-   "kept": 11,
+   "entries": 12,
+   "kept": 12,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "france24",
@@ -101,7 +101,7 @@
    "kept": 24,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "un-news",
@@ -113,7 +113,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "economist-week",
@@ -125,7 +125,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "japantimes",
@@ -137,7 +137,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "japantoday",
@@ -149,7 +149,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "nikkei-asia",
@@ -161,7 +161,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "nhk-main",
@@ -173,7 +173,7 @@
    "kept": 7,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "nhk-science",
@@ -185,7 +185,7 @@
    "kept": 12,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "nhk-economy",
@@ -197,7 +197,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "nhk-intl",
@@ -209,7 +209,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "boj",
@@ -221,7 +221,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "cnbc-top",
@@ -233,7 +233,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "cnbc-economy",
@@ -245,7 +245,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "cnbc-finance",
@@ -257,7 +257,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "mw-top",
@@ -269,7 +269,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "mw-pulse",
@@ -281,7 +281,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "wsj-markets",
@@ -293,7 +293,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "fed-press",
@@ -305,7 +305,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "ecb-press",
@@ -317,7 +317,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "ars",
@@ -329,7 +329,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "verge",
@@ -341,7 +341,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "techcrunch",
@@ -353,7 +353,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "wired",
@@ -365,7 +365,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "register",
@@ -377,7 +377,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "mit-tr",
@@ -389,7 +389,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "404media",
@@ -401,7 +401,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "techmeme",
@@ -413,7 +413,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "hn-front",
@@ -421,11 +421,11 @@
    "section": "tech",
    "url": "https://hnrss.org/frontpage?points=200",
    "ok": true,
-   "entries": 18,
-   "kept": 18,
+   "entries": 19,
+   "kept": 19,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "ieee-spectrum",
@@ -437,7 +437,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "openai",
@@ -449,7 +449,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "deepmind",
@@ -461,7 +461,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "huggingface",
@@ -473,7 +473,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "simonw",
@@ -485,7 +485,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "arxiv-cs-ro",
@@ -497,7 +497,7 @@
    "kept": 0,
    "error": "no entries",
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "nature",
@@ -509,7 +509,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "nature-comms",
@@ -521,7 +521,7 @@
    "kept": 8,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "sci-adv",
@@ -533,7 +533,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "pnas",
@@ -545,7 +545,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "science-news",
@@ -557,7 +557,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "quanta",
@@ -569,7 +569,7 @@
    "kept": 5,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "newscientist",
@@ -581,7 +581,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "sciencedaily",
@@ -593,7 +593,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "physorg",
@@ -605,7 +605,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "sciencedaily-tech",
@@ -617,7 +617,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "nist",
@@ -629,7 +629,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "mit-research",
@@ -641,7 +641,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "riken",
@@ -653,7 +653,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "prl",
@@ -665,7 +665,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "arxiv-app-ph",
@@ -677,7 +677,7 @@
    "kept": 0,
    "error": "no entries",
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "arxiv-quant-ph",
@@ -689,7 +689,7 @@
    "kept": 0,
    "error": "no entries",
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "nature-materials",
@@ -701,7 +701,7 @@
    "kept": 8,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "arxiv-mtrl",
@@ -713,7 +713,7 @@
    "kept": 0,
    "error": "no entries",
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "elife",
@@ -725,7 +725,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "cell-reports",
@@ -737,7 +737,7 @@
    "kept": 4,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "biorxiv-neuro",
@@ -749,7 +749,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "biorxiv-bioeng",
@@ -761,7 +761,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "stat",
@@ -773,7 +773,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "medxpress",
@@ -785,7 +785,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "who-news",
@@ -797,7 +797,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "nejm",
@@ -809,7 +809,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "lancet",
@@ -821,7 +821,7 @@
    "kept": 29,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "nature-medicine",
@@ -833,7 +833,7 @@
    "kept": 8,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "sciencedaily-health",
@@ -845,7 +845,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "medrxiv",
@@ -857,7 +857,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "joule",
@@ -869,7 +869,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "nature-energy",
@@ -881,7 +881,7 @@
    "kept": 8,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "electrek",
@@ -893,7 +893,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "canary",
@@ -905,7 +905,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "esa-top",
@@ -917,7 +917,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "spacenews",
@@ -929,7 +929,7 @@
    "kept": 11,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "spacecom",
@@ -941,7 +941,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "planetary",
@@ -953,7 +953,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "arxiv-astro-ep",
@@ -965,7 +965,7 @@
    "kept": 0,
    "error": "no entries",
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "arxiv-eess-as",
@@ -977,7 +977,7 @@
    "kept": 0,
    "error": "no entries",
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "arxiv-cs-sd",
@@ -989,7 +989,7 @@
    "kept": 0,
    "error": "no entries",
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "musicradar",
@@ -1001,19 +1001,18 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "synthanatomy",
    "name": "Synth Anatomy",
    "section": "music",
    "url": "https://synthanatomy.com/feed",
-   "ok": true,
-   "entries": 10,
-   "kept": 10,
-   "error": null,
-   "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "cdm",
@@ -1025,7 +1024,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "gearnews",
@@ -1037,7 +1036,7 @@
    "kept": 9,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "kvr-top",
@@ -1049,7 +1048,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "kvr-effects",
@@ -1061,7 +1060,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "kvr-instruments",
@@ -1073,7 +1072,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "kvr-newindb",
@@ -1085,7 +1084,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "rekkerd",
@@ -1097,7 +1096,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "bpb",
@@ -1109,7 +1108,7 @@
    "kept": 16,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "musictech",
@@ -1121,7 +1120,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "mbw",
@@ -1133,7 +1132,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "pitchfork-albums",
@@ -1145,7 +1144,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T10:42:10.473825+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "kym-news",
@@ -1157,7 +1156,7 @@
    "kept": 4,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "polygon",
@@ -1169,7 +1168,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "rollingstone",
@@ -1181,7 +1180,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "mashable",
@@ -1193,7 +1192,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "variety",
@@ -1205,7 +1204,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "indiewire",
@@ -1217,7 +1216,7 @@
    "kept": 12,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "thr",
@@ -1229,7 +1228,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "ebert",
@@ -1241,7 +1240,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "atlas-obscura",
@@ -1253,7 +1252,7 @@
    "kept": 27,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "aeon",
@@ -1265,7 +1264,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "accessnow",
@@ -1277,7 +1276,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "aclu",
@@ -1289,7 +1288,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "amnesty",
@@ -1301,19 +1300,19 @@
    "kept": 12,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "bbw",
    "name": "Big Brother Watch",
    "section": "rights",
    "url": "https://bigbrotherwatch.org.uk/feed/",
-   "ok": true,
-   "entries": 60,
-   "kept": 40,
-   "error": null,
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "error": "no entries (<unknown>:94:2: mismatched tag)",
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "bellingcat",
@@ -1325,7 +1324,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "citizenlab",
@@ -1337,7 +1336,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "cpj",
@@ -1349,7 +1348,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "edri",
@@ -1361,7 +1360,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "eff",
@@ -1373,7 +1372,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "epic",
@@ -1385,7 +1384,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "fpf",
@@ -1397,7 +1396,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "netz",
@@ -1409,7 +1408,7 @@
    "kept": 25,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "ooni",
@@ -1421,7 +1420,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "openrights",
@@ -1433,7 +1432,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "pi",
@@ -1445,7 +1444,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "propublica",
@@ -1457,7 +1456,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "article19",
@@ -1469,7 +1468,7 @@
    "kept": 9,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "schneier",
@@ -1481,7 +1480,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "brave",
@@ -1493,7 +1492,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "ente",
@@ -1505,7 +1504,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "fdroid",
@@ -1517,7 +1516,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "graphene",
@@ -1529,7 +1528,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "mozilla",
@@ -1541,7 +1540,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "privacyguides",
@@ -1553,7 +1552,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "proton",
@@ -1565,7 +1564,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "signal",
@@ -1577,7 +1576,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "tails",
@@ -1589,7 +1588,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "tor",
@@ -1601,7 +1600,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "tuta",
@@ -1613,31 +1612,31 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "biogerontology",
    "name": "Biogerontology",
    "section": "longevity",
    "url": "https://link.springer.com/search.rss?facet-journal-id=10522&sortOrder=newestFirst",
-   "ok": true,
-   "entries": 20,
-   "kept": 20,
-   "error": null,
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "error": "no entries",
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "agingresearch",
    "name": "Alliance for Aging Research",
    "section": "longevity",
    "url": "https://www.agingresearch.org/feed/",
-   "ok": true,
-   "entries": 10,
-   "kept": 10,
-   "error": null,
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "error": "no entries (<unknown>:94:2: mismatched tag)",
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "buck",
@@ -1649,19 +1648,19 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "euraging",
    "name": "European Journal of Ageing",
    "section": "longevity",
    "url": "https://link.springer.com/search.rss?facet-journal-id=10433&sortOrder=newestFirst",
-   "ok": true,
-   "entries": 20,
-   "kept": 20,
-   "error": null,
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "error": "no entries",
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "fightaging",
@@ -1673,19 +1672,19 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "gerosci",
    "name": "GeroScience",
    "section": "longevity",
    "url": "https://link.springer.com/search.rss?facet-journal-id=11357&sortOrder=newestFirst",
-   "ok": true,
-   "entries": 20,
-   "kept": 19,
-   "error": null,
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "error": "no entries",
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "lifespan",
@@ -1697,7 +1696,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "nataging",
@@ -1709,7 +1708,7 @@
    "kept": 8,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "scidailyage",
@@ -1721,7 +1720,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "attia",
@@ -1733,19 +1732,19 @@
    "kept": 24,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "barbell",
    "name": "Barbell Medicine",
    "section": "wellness",
    "url": "https://www.barbellmedicine.com/feed/",
-   "ok": true,
-   "entries": 10,
-   "kept": 10,
-   "error": null,
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "error": "no entries (<unknown>:94:2: mismatched tag)",
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "blueprint",
@@ -1757,7 +1756,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "foundmyfitness",
@@ -1769,7 +1768,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "huberman",
@@ -1781,7 +1780,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "nutritionfacts",
@@ -1793,7 +1792,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "painscience",
@@ -1805,7 +1804,7 @@
    "kept": 31,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "precision",
@@ -1817,7 +1816,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "cochrane",
@@ -1829,7 +1828,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "jama",
@@ -1841,7 +1840,7 @@
    "kept": 39,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "retract",
@@ -1853,7 +1852,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "sbm",
@@ -1865,7 +1864,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "scidailyfit",
@@ -1877,7 +1876,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "scidailynut",
@@ -1889,7 +1888,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "scidailysleep",
@@ -1901,7 +1900,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "9to5linux",
@@ -1913,7 +1912,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "arch",
@@ -1925,7 +1924,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "debian",
@@ -1937,7 +1936,7 @@
    "kept": 7,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "fedora",
@@ -1949,7 +1948,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "foss",
@@ -1961,7 +1960,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "fsf",
@@ -1973,7 +1972,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "gnome",
@@ -1985,7 +1984,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "kde",
@@ -1997,7 +1996,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "kernel",
@@ -2009,7 +2008,7 @@
    "kept": 9,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "linuxmag",
@@ -2021,7 +2020,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "lwn",
@@ -2033,7 +2032,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "omgubuntu",
@@ -2045,7 +2044,7 @@
    "kept": 18,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "osi",
@@ -2057,7 +2056,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "phoronix",
@@ -2069,7 +2068,7 @@
    "kept": 32,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "sfc",
@@ -2081,7 +2080,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "apnic",
@@ -2093,7 +2092,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "cloudflare",
@@ -2105,7 +2104,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "docker",
@@ -2117,7 +2116,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "isoc",
@@ -2129,7 +2128,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "jellyfin",
@@ -2141,7 +2140,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "omv",
@@ -2153,7 +2152,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "ripe",
@@ -2165,7 +2164,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "selfhost",
@@ -2177,7 +2176,7 @@
    "kept": 25,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "sth",
@@ -2189,7 +2188,7 @@
    "kept": 6,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "storage",
@@ -2201,7 +2200,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "syncthing",
@@ -2213,7 +2212,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "tailscale",
@@ -2225,7 +2224,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "truenas",
@@ -2237,7 +2236,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "ghlog",
@@ -2249,7 +2248,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "github",
@@ -2261,7 +2260,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "infoq",
@@ -2273,7 +2272,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "jetbrains",
@@ -2285,7 +2284,7 @@
    "kept": 12,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "newstack",
@@ -2297,7 +2296,7 @@
    "kept": 26,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "nodejs",
@@ -2309,7 +2308,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "pyinsider",
@@ -2321,7 +2320,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "stack",
@@ -2333,7 +2332,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "webkit",
@@ -2345,7 +2344,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "eclectic",
@@ -2357,7 +2356,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "ghacks",
@@ -2369,7 +2368,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "iwatch",
@@ -2381,7 +2380,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "macrumors",
@@ -2393,7 +2392,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "mado",
@@ -2405,7 +2404,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "mrmac",
@@ -2417,7 +2416,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "pcwatch",
@@ -2429,18 +2428,19 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "tomshardware",
    "name": "Tom's Hardware",
    "section": "computing",
    "url": "https://www.tomshardware.com/feeds/all",
-   "ok": false,
-   "entries": 0,
-   "kept": 0,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.tomshardware.com', port=443): Read timed out. (read timeout=30)",
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "ok": true,
+   "entries": 50,
+   "kept": 40,
+   "error": null,
+   "http": 200,
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "bleeping",
@@ -2452,7 +2452,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "cert",
@@ -2464,7 +2464,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "darkreading",
@@ -2476,7 +2476,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "ipa",
@@ -2488,7 +2488,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "jpcert",
@@ -2500,7 +2500,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "jvn",
@@ -2512,7 +2512,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "krebs",
@@ -2524,7 +2524,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "malwarebytes",
@@ -2536,7 +2536,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "record",
@@ -2548,7 +2548,7 @@
    "kept": 5,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "sans",
@@ -2560,7 +2560,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "securityweek",
@@ -2572,7 +2572,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "talos",
@@ -2584,7 +2584,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "advocate",
@@ -2596,7 +2596,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "cityjournal",
@@ -2608,7 +2608,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "compact",
@@ -2620,7 +2620,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "critic",
@@ -2632,7 +2632,7 @@
    "kept": 0,
    "error": "HTTP 403",
    "http": 403,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "dispatch",
@@ -2644,7 +2644,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "dissent",
@@ -2656,19 +2656,18 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "fire-main",
    "name": "FIRE",
    "section": "debate",
    "url": "https://www.thefire.org/feed",
-   "ok": true,
-   "entries": 25,
-   "kept": 25,
-   "error": null,
-   "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "fire-podcast",
@@ -2680,7 +2679,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "freepress",
@@ -2692,7 +2691,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "heterodox-alt",
@@ -2704,7 +2703,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "jacobin",
@@ -2716,7 +2715,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "mojo-gn",
@@ -2728,7 +2727,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "nat-review-gn",
@@ -2740,7 +2739,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "nation",
@@ -2752,7 +2751,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "newrepublic",
@@ -2764,7 +2763,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "quillette",
@@ -2776,7 +2775,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "reason",
@@ -2788,7 +2787,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "sexmatters",
@@ -2800,7 +2799,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "spiked",
@@ -2812,7 +2811,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "unherd",
@@ -2824,7 +2823,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "vox",
@@ -2836,7 +2835,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "gallup-gn",
@@ -2848,7 +2847,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "ipsos",
@@ -2860,7 +2859,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "morepoll",
@@ -2868,11 +2867,11 @@
    "section": "opinion",
    "url": "https://news.google.com/rss/search?q=%22More%20in%20Common%22%20polling%20when%3A14d&hl=en-GB&gl=GB&ceid=GB%3Aen",
    "ok": true,
-   "entries": 20,
-   "kept": 20,
+   "entries": 18,
+   "kept": 18,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "pew",
@@ -2884,7 +2883,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "yougov",
@@ -2896,7 +2895,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "boing",
@@ -2908,7 +2907,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "creativeboom",
@@ -2920,7 +2919,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "daily-dot",
@@ -2932,7 +2931,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "garbage",
@@ -2944,7 +2943,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "gigazine",
@@ -2956,7 +2955,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "gtrendjp",
@@ -2968,7 +2967,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "gtrendus",
@@ -2980,7 +2979,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "hypebeast",
@@ -2992,7 +2991,7 @@
    "kept": 19,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "itsnicethat",
@@ -3004,7 +3003,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "kotaku",
@@ -3016,7 +3015,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "kym-editorial",
@@ -3028,7 +3027,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "kym-entries",
@@ -3040,7 +3039,7 @@
    "kept": 16,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "memebase",
@@ -3052,7 +3051,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "omocoro",
@@ -3064,7 +3063,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "realsound",
@@ -3076,7 +3075,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "rocket",
@@ -3088,7 +3087,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "soranews",
@@ -3100,7 +3099,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "taylor",
@@ -3112,7 +3111,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "togetter",
@@ -3124,7 +3123,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "adweek",
@@ -3136,7 +3135,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "ankler",
@@ -3148,7 +3147,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "billboard",
@@ -3160,7 +3159,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "deadline",
@@ -3172,7 +3171,7 @@
    "kept": 12,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "digiday",
@@ -3184,7 +3183,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "musically",
@@ -3196,7 +3195,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "nieman",
@@ -3208,7 +3207,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "podnews",
@@ -3220,7 +3219,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "socialtoday",
@@ -3232,7 +3231,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "thewrap",
@@ -3244,7 +3243,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "tubefilter",
@@ -3256,7 +3255,7 @@
    "kept": 12,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "youtube",
@@ -3268,7 +3267,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "ableton",
@@ -3280,7 +3279,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "aes",
@@ -3292,7 +3291,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "asoundeffect",
@@ -3304,7 +3303,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "attack",
@@ -3316,7 +3315,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "avwatch",
@@ -3328,7 +3327,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "dtm",
@@ -3340,7 +3339,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "foh",
@@ -3352,7 +3351,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "mix-gn",
@@ -3364,7 +3363,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "productionexpert",
@@ -3376,7 +3375,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "rave",
@@ -3388,7 +3387,7 @@
    "kept": 0,
    "error": "HTTP 403",
    "http": 403,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "reaperblog",
@@ -3400,7 +3399,7 @@
    "kept": 25,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "reapertips",
@@ -3412,7 +3411,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "sos",
@@ -3424,7 +3423,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "soundgirls",
@@ -3436,7 +3435,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "soundrec",
@@ -3448,7 +3447,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "synthtopia",
@@ -3460,7 +3459,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "tapeop",
@@ -3472,7 +3471,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "cine-d",
@@ -3484,7 +3483,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "dcwatch",
@@ -3496,7 +3495,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "digitalcamera",
@@ -3508,7 +3507,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "dpreview",
@@ -3520,7 +3519,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "filmmaker",
@@ -3532,7 +3531,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "filmtools",
@@ -3544,7 +3543,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "jonny",
@@ -3556,7 +3555,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "newsshooter",
@@ -3568,7 +3567,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "nfs",
@@ -3580,7 +3579,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "obs",
@@ -3592,7 +3591,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "petapixel",
@@ -3604,7 +3603,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "postperspective",
@@ -3616,7 +3615,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "pronews",
@@ -3628,7 +3627,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "provideo",
@@ -3640,7 +3639,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "redshark",
@@ -3652,7 +3651,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "resolve",
@@ -3664,7 +3663,7 @@
    "kept": 33,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "videomaker",
@@ -3676,7 +3675,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "videosalon-gn",
@@ -3688,7 +3687,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "ymcinema",
@@ -3700,7 +3699,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "awn",
@@ -3712,7 +3711,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "blender",
@@ -3724,7 +3723,7 @@
    "kept": 9,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "blenderdev",
@@ -3736,7 +3735,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "blendernation",
@@ -3748,7 +3747,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "bts",
@@ -3760,7 +3759,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "cartoonbrew",
@@ -3772,7 +3771,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "cgworld",
@@ -3784,7 +3783,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "fxguide",
@@ -3796,7 +3795,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "motionographer",
@@ -3808,7 +3807,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "stash",
@@ -3820,7 +3819,7 @@
    "kept": 6,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "reaper-stable",
@@ -3832,7 +3831,7 @@
    "kept": 3,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "reaper-pre",
@@ -3844,7 +3843,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "reaper-dev",
@@ -3856,7 +3855,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "reaper-general",
@@ -3868,7 +3867,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "reaper-compatibility",
@@ -3876,11 +3875,11 @@
    "section": "reaper",
    "url": "https://forum.cockos.com/external.php?type=RSS2&forumids=25",
    "ok": true,
-   "entries": 5,
-   "kept": 5,
+   "entries": 4,
+   "kept": 4,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "reaper-themes",
@@ -3888,11 +3887,11 @@
    "section": "reaper",
    "url": "https://forum.cockos.com/external.php?type=RSS2&forumids=26",
    "ok": true,
-   "entries": 13,
-   "kept": 13,
+   "entries": 12,
+   "kept": 12,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "reaper-reapack",
@@ -3904,7 +3903,7 @@
    "kept": 3,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "reaper-reapack-activity",
@@ -3916,7 +3915,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "reaper-directory",
@@ -3928,7 +3927,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "reaper-imgui",
@@ -3940,7 +3939,7 @@
    "kept": 3,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "reaper-imgui-activity",
@@ -3952,7 +3951,7 @@
    "kept": 19,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "reaper-sws",
@@ -3964,7 +3963,7 @@
    "kept": 3,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "reaper-sws-commits",
@@ -3976,7 +3975,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "reaper-scripts",
@@ -3988,7 +3987,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "reaper-jsfx",
@@ -4000,7 +3999,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "reaper-extensions",
@@ -4012,7 +4011,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "reaper-saike",
@@ -4024,7 +4023,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "reaper-tukan",
@@ -4036,7 +4035,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "reaper-geraint",
@@ -4048,7 +4047,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "reaper-cfillion",
@@ -4060,7 +4059,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "reaper-mpl",
@@ -4072,7 +4071,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   },
   {
    "id": "reaper-xraym",
@@ -4084,7 +4083,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-19T06:41:00.548273+00:00"
+   "checkedAt": "2026-12-19T13:28:19.501441+00:00"
   }
  ]
 }

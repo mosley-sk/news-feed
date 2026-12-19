@@ -1,4 +1,4 @@
-# health — 2026-12-19 (Tokyo) — 91 items
+# health — 2026-12-19 (Tokyo) — 94 items
 # kind | source | published | title | link
 
 - news | Medical Xpress | 2026-12-18 | Pilot studies explore how total-body PET scans could advance disease research | https://medicalxpress.com/news/2026-12-explore-total-body-pet-scans.html
@@ -37,6 +37,8 @@
 - news | Medical Xpress | 2026-12-19 | Opening champagne this Christmas? Beware the risk of serious eye injuries | https://medicalxpress.com/news/2026-12-champagne-christmas-beware-eye-injuries.html
 - news | Medical Xpress | 2026-12-19 | Psychedelic medicine—from trip to treatment | https://medicalxpress.com/news/2026-12-psychedelic-medicine-treatment.html
 - news | Medical Xpress | 2026-12-19 | When finding a hospital takes 4 or more calls | https://medicalxpress.com/news/2026-12-hospital.html
+- news | Medical Xpress | 2026-12-19 | COVID vaccine protects against new heart-related conditions, lingering symptoms, study finds | https://medicalxpress.com/news/2026-12-covid-vaccine-heart-conditions-lingering.html
+- news | Medical Xpress | 2026-12-19 | New research could help tailor iron deficiency treatment to women's individual needs | https://medicalxpress.com/news/2026-12-tailor-iron-deficiency-treatment-women.html
 - news | STAT News | 2026-12-18 | STAT+: Pharmalittle: We’re reading about Novo’s new obesity pill, 340B program changes, and more | https://www.statnews.com/pharmalot/2026/12/18/novo-new-obesity-pill-approved-340b-program-changes/?utm_campaign=rss
 - news | STAT News | 2026-12-18 | What to expect in biotech in 2027 | https://www.statnews.com/2026/12/18/readout-loud-podcast-biotech-2027-mrna-cancer-vaccine-grail-blood-test/?utm_campaign=rss
 - news | STAT News | 2026-12-18 | STAT+: Up and down the ladder: The latest comings and goings | https://www.statnews.com/pharmalot/2026/12/18/pharma-biotech-jobs-up-down-ladder/?utm_campaign=rss
@@ -44,6 +46,7 @@
 - news | STAT News | 2026-12-18 | STAT+: Claude ‘conjectures’ some very weird biology | https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss
 - news | STAT News | 2026-12-18 | STAT+: FDA proposes rule to speed up clinical trials, names participants in pilot program | https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/?utm_campaign=rss
 - news | STAT News | 2026-12-18 | STAT+: Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare’s Brian Thompson | https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/?utm_campaign=rss
+- news | STAT News | 2026-12-19 | Opinion: What do students gain from the first two years of medical school? | https://www.statnews.com/2026/12/19/stat-letters-to-editor-medical-school-step-1-deramiocel-china-biotech/?utm_campaign=rss
 - preprint | medRxiv (all) | 2026-12-18 | Disparities in Oropharyngeal Squamous Cell Carcinoma Incidence and Mortality Trends by Sex and Appalachian Status | https://www.medrxiv.org/content/10.64898/2026.12.16.26370682v1?rss=1
 - preprint | medRxiv (all) | 2026-12-18 | Consumer perspectives and behaviours towards restrictions on volume-type price promotions on less healthy foods in Englands supermarkets: Inductive thematic analysis of one-to-one interviews | https://www.medrxiv.org/content/10.64898/2026.12.16.26370667v1?rss=1
 - preprint | medRxiv (all) | 2026-12-18 | Synthetic Longitudinal Cohorts From Aggregate PACIFIC Data: Nonidentifiability and Conditional Uncertainty | https://www.medrxiv.org/content/10.64898/2026.12.16.26370659v1?rss=1

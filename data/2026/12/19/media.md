@@ -1,4 +1,4 @@
-# media — 2026-12-19 (Tokyo) — 95 items
+# media — 2026-12-19 (Tokyo) — 98 items
 # kind | source | published | title | link
 
 - news | Adweek | 2026-12-18 | AI Is the New Holiday Tastemaker | https://www.adweek.com/brand-marketing/ai-is-the-new-holiday-tastemaker/
@@ -27,6 +27,8 @@
 - news | Billboard | 2026-12-19 | Sia Revives Her Personal ‘Survivor’ Cash Prize to Reward Castaway Whose Family Story ‘Moved’ Her | https://www.billboard.com/culture/tv-film/sia-survivor-prize-winner-ori-jean-charles-1236410625/
 - news | Billboard | 2026-12-19 | In Canada: Taylor Swift, Bad Bunny, Drake Top Canada’s Most-Searched Songs on Google in 2026 | https://www.billboard.com/pro/taylor-swift-canada-google-2026-song-searches-news/
 - news | Billboard | 2026-12-19 | Ring the Alarm! Beyoncé Surprises Fans With Rare Vinyls Inside Those $948 Collector’s Boxes | https://www.billboard.com/music/pop/beyonce-surprises-fans-rare-vinyls-collectors-boxes-1236410619/
+- news | Billboard | 2026-12-19 | Axl Rose’s Rep Speaks Out Following Alleged Altercation With Fan in Sydney | https://www.billboard.com/music/rock/axl-rose-fan-altercation-sydney-statement-1236410655/
+- news | Billboard | 2026-12-19 | Niall Horan Cancels Five Dates on 2027 ‘Dinner Party’ North American Tour | https://www.billboard.com/music/pop/niall-horan-cancels-dinner-party-tour-dates-2027-1236410657/
 - news | Deadline | 2026-12-18 | Kendrick Lamar & Dave Free’s pgLang, Park County Part Ways On Matt Stone And Trey Parker Film As Project Continues To Move Forward At Paramount | https://deadline.com/2026/12/pglang-park-county-untitled-matt-stone-and-trey-parker-film-1237254368/
 - news | Deadline | 2026-12-18 | Guilty!: ‘Scrubs’ Producer Eric Weinberg Faces Life Behind Bars After Jury Returns With Verdict | https://deadline.com/2026/12/scrubs-producer-rape-trial-verdict-1237248641/
 - news | Deadline | 2026-12-18 | ‘Matlock’ Trailer Reveals New Beginnings For Matty & Olympia In Season 3 | https://deadline.com/2026/12/matlock-trailer-season-3-1237254542/
@@ -45,6 +47,7 @@
 - news | Deadline | 2026-12-19 | Justin Timberlake Doc Director Notes Star “Didn’t Have Final Cut” But “Definitely” Wanted Parts Cut: “That Was Our Deal” | https://deadline.com/2026/12/justin-timberlake-didnt-have-final-cut-doc-wanted-parts-cut-1237254880/
 - news | Deadline | 2026-12-19 | ‘The Circle’ Season 8 Crowns Winner On Hulu | https://deadline.com/2026/12/the-circle-season-8-winner-hulu-1237254770/
 - news | Deadline | 2026-12-19 | Nikki Glaser Sends Flowers To Celebs She Roasts At Golden Globes: “It Was The Right Thing To Do” | https://deadline.com/2026/12/nikki-glaser-sends-flowers-celebs-she-roasts-golden-globes-1237254915/
+- news | Deadline | 2026-12-19 | King Charles III Recalls Meeting The Spice Girls In New Netflix Film | https://deadline.com/2026/12/king-charles-meeting-spice-girls-netflix-doc-1237254280/
 - news | Nieman Lab | 2026-12-18 | The people everyone already knows will make room for new voices | https://www.niemanlab.org/2026/12/the-people-everyone-already-knows-will-make-room-for-new-voices/
 - news | Nieman Lab | 2026-12-18 | Archives will become a living asset to journalism and the world | https://www.niemanlab.org/2026/12/archives-will-become-a-living-asset-to-journalism-and-the-world/
 - news | Nieman Lab | 2026-12-18 | We can’t automate emotional support | https://www.niemanlab.org/2026/12/we-cant-automate-emotional-support/
