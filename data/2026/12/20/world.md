@@ -1,4 +1,4 @@
-# world — 2026-12-20 (Tokyo) — 45 items
+# world — 2026-12-20 (Tokyo) — 56 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-19 | Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia | https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss
@@ -16,9 +16,15 @@
 - news | Al Jazeera | 2026-12-19 | Saudi-led strikes hit Sanaa as Houthis target Saudi power stations | https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss
 - news | Al Jazeera | 2026-12-19 | Gaza family mourns mother and daughter killed in Israeli strike | https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss
 - news | Al Jazeera | 2026-12-19 | Gas station explosion injures several and destroys cars in Nigeria | https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | As the US slashes food aid, charities in its capital struggle to keep up | https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy | https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Jerusalem’s Latin Patriarch visits Gaza City | https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Why Nigeria’s battleground state is split ahead of January elections | https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss
 - news | BBC World | 2026-12-19 | Sydney to host William's environmental Earthshot Prize in 2027 | https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-19 | Romania accuses Russia of attacking three cargo ships in Nato country's waters | https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-19 | Ukraine says it has identified suspect in Kyiv car bomb that killed senior general | https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-19 | Anglo American copper mine in Chile ordered to suspend operations after spill | https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-19 | Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel | https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-19 | Sudan war still world's largest humanitarian crisis | https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-19 | Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire | https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire
 - news | France 24 | 2026-12-19 | EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters | https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters
@@ -31,6 +37,7 @@
 - news | France 24 | 2026-12-19 | US says Somali refugees without permanent residence can be deported | https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported
 - news | France 24 | 2026-12-19 | France deploys 70,000 police and imposes restrictions on cost of living | https://www.france24.com/en/france-deploys-70-000-police-and-imposes-restrictions-on-cost-of-living
 - news | France 24 | 2026-12-19 | Ukrainian journalists risk conscription as tensions with government mount | https://www.france24.com/en/tv-shows/spotlight/20261219-ukrainian-journalists-risk-conscription-as-tensions-with-government-mount
+- news | France 24 | 2026-12-19 | Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers | https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers
 - news | New York Times World | 2026-12-19 | U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions | https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html
 - news | New York Times World | 2026-12-19 | Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti | https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html
 - news | The Guardian World | 2026-12-19 | Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they’re stuck in immigration limbo | https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration
@@ -43,6 +50,10 @@
 - news | The Guardian World | 2026-12-19 | Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll | https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador
 - news | The Guardian World | 2026-12-19 | Trump administration reportedly moves to send Israel $7bn in offensive weapons | https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons
 - news | The Guardian World | 2026-12-19 | ‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’ | https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out
+- news | The Guardian World | 2026-12-19 | At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño | https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino
+- news | The Guardian World | 2026-12-19 | Ukraine charges man over Kyiv car bomb that killed military commander | https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander
+- news | The Guardian World | 2026-12-19 | Tasmania’s ancient pines reveal 2,000 years of summer temperatures – and a dramatic recent rise | https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise
+- news | The Guardian World | 2026-12-19 | Police and courts crack down on France’s pre-Christmas protests | https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests
 - official | UN News | 2026-12-18 | Newborn dies from extreme cold as storms batter displacement sites in Gaza | https://news.un.org/feed/view/en/story/2026/12/1169035
 - official | UN News | 2026-12-18 | Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave | https://news.un.org/feed/view/en/story/2026/12/1169034
 - official | UN News | 2026-12-19 | Deepfakes: When proving the truth becomes harder than creating a lie | https://news.un.org/feed/view/en/story/2026/12/1169022

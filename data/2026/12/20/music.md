@@ -1,7 +1,8 @@
-# music — 2026-12-20 (Tokyo) — 18 items
+# music — 2026-12-20 (Tokyo) — 46 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-19 | Mad Filter 2 adds a step sequencer and goes FREE for Christmas | https://bedroomproducersblog.com/2026/12/19/mad-filter-2-free/
+- news | Bedroom Producers Blog | 2026-12-19 | The 8 best FREE reverb plugins of 2026 | https://bedroomproducersblog.com/2026/12/19/free-reverbs-2026/
 - news | Gearnews | 2026-12-19 | What is the Future of Guitar? | https://www.gearnews.com/what-is-the-future-of-guitar/
 - news | KVR Audio effects news | 2026-12-18 | Smart Audio Plugins updates Box Of Color to v3 with a new GUI | https://www.kvraudio.com/news/smart-audio-plugins-updates-box-of-color-to-v3-with-a-new-gui-70688?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70688
 - news | KVR Audio effects news | 2026-12-18 | Vitric Audio makes Bevel EQ free (AU, AAX & VST3) | https://www.kvraudio.com/news/vitric-audio-makes-bevel-eq-free-au-aax-and-vst3-70693?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70693
@@ -18,4 +19,31 @@
 - news | KVR new plugins & apps | 2026-12-19 | 24 Karat Recordings CHRYSOS | https://www.kvraudio.com/product/chrysos-by-24-karat-recordings?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42616
 - news | KVR new plugins & apps | 2026-12-19 | Kreuzberg Audio SCHLEIFE | https://www.kvraudio.com/product/schleife-by-kreuzberg-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42617
 - news | KVR new plugins & apps | 2026-12-19 | JAWS SOUND Punch The Monkey — 申拳 — | https://www.kvraudio.com/product/punch-the-monkey-by-jaws-sound?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42618
+- news | KVR new plugins & apps | 2026-12-19 | Airshow Audio MACH | https://www.kvraudio.com/product/mach-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42623
+- news | KVR new plugins & apps | 2026-12-19 | Airshow Audio TURBOJET | https://www.kvraudio.com/product/turbojet-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42624
+- news | KVR new plugins & apps | 2026-12-19 | Airshow Audio AILERON | https://www.kvraudio.com/product/aileron-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42625
+- news | KVR new plugins & apps | 2026-12-19 | Airshow Audio CONTRAIL | https://www.kvraudio.com/product/contrail-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42626
+- news | KVR new plugins & apps | 2026-12-19 | Airshow Audio HANGAR | https://www.kvraudio.com/product/hangar-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42627
+- news | KVR new plugins & apps | 2026-12-19 | Airshow Audio THRUST | https://www.kvraudio.com/product/thrust-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42628
+- news | KVR new plugins & apps | 2026-12-19 | Airshow Audio WINGSPAN | https://www.kvraudio.com/product/wingspan-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42629
+- news | KVR new plugins & apps | 2026-12-19 | Airshow Audio AUTOPILOT | https://www.kvraudio.com/product/autopilot-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42630
+- news | KVR new plugins & apps | 2026-12-19 | Airshow Audio RADAR | https://www.kvraudio.com/product/radar-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42631
+- news | KVR new plugins & apps | 2026-12-19 | Airshow Audio FLAPS | https://www.kvraudio.com/product/flaps-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42632
+- news | KVR new plugins & apps | 2026-12-19 | Airshow Audio TELEMETRY | https://www.kvraudio.com/product/telemetry-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42633
+- news | KVR new plugins & apps | 2026-12-19 | Airshow Audio CENTERLINE | https://www.kvraudio.com/product/centerline-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42634
+- news | KVR new plugins & apps | 2026-12-19 | Airshow Audio AFTERBURNER | https://www.kvraudio.com/product/afterburner-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42635
+- news | KVR new plugins & apps | 2026-12-19 | Airshow Audio SCRAMBLE | https://www.kvraudio.com/product/scramble-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42636
+- news | KVR new plugins & apps | 2026-12-19 | Airshow Audio BEACON | https://www.kvraudio.com/product/beacon-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42637
+- news | KVR new plugins & apps | 2026-12-19 | Airshow Audio CROSSWIND | https://www.kvraudio.com/product/crosswind-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42638
+- news | KVR new plugins & apps | 2026-12-19 | Airshow Audio OVERSPEED | https://www.kvraudio.com/product/overspeed-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42639
+- news | KVR new plugins & apps | 2026-12-19 | Airshow Audio CALLSIGN | https://www.kvraudio.com/product/callsign-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42640
+- news | KVR new plugins & apps | 2026-12-19 | Airshow Audio CHECKPOINT | https://www.kvraudio.com/product/checkpoint-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42641
+- news | KVR new plugins & apps | 2026-12-19 | Airshow Audio ECHELON | https://www.kvraudio.com/product/echelon-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42642
+- news | KVR new plugins & apps | 2026-12-19 | Airshow Audio DEFOG | https://www.kvraudio.com/product/defog-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42643
+- news | KVR new plugins & apps | 2026-12-19 | Airshow Audio TAILWIND | https://www.kvraudio.com/product/tailwind-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42644
+- news | KVR new plugins & apps | 2026-12-19 | Airshow Audio STALL | https://www.kvraudio.com/product/stall-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42645
+- news | KVR new plugins & apps | 2026-12-19 | Airshow Audio SLIPSTREAM SUITE | https://www.kvraudio.com/product/slipstream-suite-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42646
+- news | KVR new plugins & apps | 2026-12-19 | TripperMusic WavePolyChrome – The 1978 Farfisa Polychrome Choir Machine, Reborn as a Plugin | https://www.kvraudio.com/product/wavepolychrome-the-1978-farfisa-polychrome-choir-machine-reborn-as-a-plugin-by-trippermusic?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42647
+- news | KVR new plugins & apps | 2026-12-19 | B2K Vekt Audio Hub | https://www.kvraudio.com/product/vekt-audio-hub-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42648
+- news | KVR new plugins & apps | 2026-12-19 | Biltroy Audio Biltroy Scope | https://www.kvraudio.com/product/biltroy-scope-by-biltroy-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42649
 - news | Synth Anatomy | 2026-12-19 | Daisy Audio Seed3 Dev Kits: build hardware synths & effects as easily as patching a software modular | https://synthanatomy.com/2026/12/daisy-audio-seed3-dev-kits-three-open-hardware-platforms-for-your-custom-synths-modules-and-pedals.html

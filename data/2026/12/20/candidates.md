@@ -1,28 +1,23 @@
 # Candidates — 2026-12-20 (Tokyo) — last 24h
-# 1044 items collected, 1028 after mutes, 925 distinct stories; top stories per section below.
+# 929 items collected, 914 after mutes, 827 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (185 stories)
+## world (156 stories)
 - 16.0 | news | 9 sources: France 24; BBC World; Al Jazeera; WSJ Markets +5 | 2026-12-19 | Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO | https://www.france24.com/en/video/20261219-luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo
   > Luigi Mangione was sentenced to more than 35 years in prison Friday for stalking and killing UnitedHealthcare CEO Brian Thompson, whose shooting rattled corporate America and tapped into the public’s anger over the U.S. health insurance industry.
   also: https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss
 - 6.0 | news | 3 sources: France 24; Al Jazeera; Japan Today | 2026-12-19 | Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire | https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire
   > A senior Hamas official said Saturday that Israel had violated its ceasefire commitments, after Prime Minister Gadi Eisenkot said Friday that Israeli troops would be deployed in the Gaza Strip for "a very long time". The ceasefire agreement, reached in October 2025, calls for the disarmament of Hamas to go hand in hand with a gradual withdrawal of the Israeli army from Palestinian territory.
   also: https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss
-- 5.0 | news | 1 sources: The Guardian World | 2026-12-18 | Guardian publishes US government records on RFK Jr’s trip to Samoa | https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip
-  > Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the world’s leading anti-vaccine groups, Children’s Health Defense. Months later, a…
-- 4.5 | news | 2 sources: The Guardian World; France 24 | 2026-12-19 | Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords | https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords
-  > Yvette Cooper says prime minister has talked about need to debate ‘reasonable points’ raised by palace and build consensus • Can the House of Lords be abolished? Andy Burnham “welcomes” Buckingham Palace’s comments about his plans to abolish the House of Lords, Yvette Cooper has said, adding that the king’s remarks were part of normal debate on the issue. The prime minister has defended his plan…
-  also: https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate
 - 4.5 | news | 2 sources: The Guardian World; The Japan Times | 2026-12-19 | Trump tells South Korean president US troops will be pulled unless trade deficit reduced | https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced
   > In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un.…
   also: https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/
 - 4.0 | news | 1 sources: The Guardian World | 2026-12-19 | Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they’re stuck in immigration limbo | https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration
-  > As Australia works to cut migration, young British travellers face personal and career turmoil amid delays on working holiday visas Hundreds of British working…
+  > As Australia works to cut migration, young British travellers face personal and career turmoil amid delays on working holiday visas Hundreds of British working holidaymakers and young professionals have been waiting months to come to Australia, with a go-slow on visa approvals put in place by the Albanese government causing many personal and career turmoil. Nearly 90,000 UK backpackers came to…
 - 4.0 | news | 3 sources: France 24; Al Jazeera; BBC World | 2026-12-19 | US says Somali refugees without permanent residence can be deported | https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported
-  > The US State Department said Friday that Somali refugees living in the United States who lack permanent resident status could be deported because they "present…
+  > The US State Department said Friday that Somali refugees living in the United States who lack permanent resident status could be deported because they "present serious adverse foreign policy consequences."
   also: https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss
 - 4.0 | news | 3 sources: BBC World; Al Jazeera; France 24 | 2026-12-19 | United Nations Security Council backs phased UNIFIL exit from Lebanon | https://www.france24.com/en/un-security-council-backs-phased-unifil-exit-from-lebanon
   > The UN Security Council adopted a resolution setting out how UNIFIL peacekeepers will withdraw from Lebanon during 2027 after nearly five decades, with the…
@@ -33,10 +28,14 @@
   > Attacks take place in two waves near the Romanian port of Sulina, close to the Ukrainian border.
 - 4.0 | news | 1 sources: Al Jazeera | 2026-12-19 | Who is David Lisnard, the Cannes mayor shaking up French presidential race? | https://www.aljazeera.com/news/2026/12/19/who-is-david-lisnard-the-cannes-mayor-shaking-up-french-presidential-race?traffic_source=rss
   > His pledges to slash public spending and tighten immigration rules are drawing voters from France’s traditional right.
-- 3.0 | news | 1 sources: Al Jazeera | 2026-12-18 | Belgian forgery investigators seize thousands of artworks | https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss
-  > Investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet and Salvador Dali, among others.
+- 3.0 | news | 1 sources: Al Jazeera | 2026-12-18 | US government to extend Trump tariff refunds to small importers | https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss
+  > Small importers previously excluded from the government's electronic tariff refund system will now be given access.
+- 3.0 | news | 1 sources: Al Jazeera | 2026-12-18 | Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal | https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss
+  > PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.
+- 3.0 | news | 1 sources: Al Jazeera | 2026-12-18 | Cuba’s GDP collapses, US imposes new sanctions: What we know | https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss
+  > The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.
 
-## japan (55 stories)
+## japan (51 stories)
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-19 | Yen slips as BOJ’s Ueda struggles to ‘out-hawk’ Fed | https://www.japantimes.co.jp/business/2026/12/19/markets/yen-slips-boj-ueda-fed/
   > Japan's currency slipped to ¥161.67 per dollar in early New York trading, after earlier gaining as much as 0.5%.
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-19 | BOJ faces tough road ahead navigating hawkish Fed and weak yen | https://www.japantimes.co.jp/business/2026/12/19/economy/boj-ueda-japanese-economy-focus/
@@ -59,11 +58,7 @@
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-19 | Nvidia’s Madison Huang turns on charm to rebuild father’s status | https://www.japantimes.co.jp/business/2026/12/19/tech/nvidia-madison-huang/
   > Since she joined Nvidia six years ago, Madison has become a power player at the semiconductor company,
 
-## markets (54 stories)
-- 5.0 | news | 1 sources: CNBC Top News | 2026-12-18 | Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing | https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html
-  > The Commerce Department has faced criticism over diversion of Nvidia advance chips to China.
-- 5.0 | news | 1 sources: CNBC Finance | 2026-12-18 | Prediction market odds of Lutnick leaving Commerce fall after Senate hearing | https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html
-  > Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.
+## markets (36 stories)
 - 5.0 | news | 1 sources: CNBC Top News | 2026-12-18 | Anthropic soars 12% to close above $2 trillion market cap for the first time | https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html
   > Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.
 - 4.0 | news | 1 sources: CNBC Top News | 2026-12-19 | Countries are racing to build small nuclear reactors. They disagree on who should pay | https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html
@@ -74,19 +69,18 @@
   > High inflation, rising interest rates and AI anxiety pose obstacles to growth
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-19 | Why this bond-market indicator suggests the stock market’s selloff has further to go | https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories
   > Credit spreads aren’t nearly as tight as they need to be — and that’s bad news for the S&P 500
-- 3.0 | news | 1 sources: CNBC Top News | 2026-12-18 | The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’? | https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html
-  > The central bank's famous "dot plot" faces an uncertain future.
-- 3.0 | news | 1 sources: CNBC Top News | 2026-12-18 | Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade | https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html
-  > Financials have gone nowhere for a year. Pollyanna would see that glass as half full.
-- 3.0 | news | 1 sources: CNBC Top News | 2026-12-18 | Google launches Gemini Helium AI model that can cut coding costs | https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html
-  > Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.
+- 3.0 | news | 1 sources: CNBC Top News | 2026-12-18 | Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning | https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html
+  > The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.
+- 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-18 | How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards | https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories
+  > Nvidia’s stock performance ranks second-to-last in a major chip index for the year.
+- 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-18 | Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion | https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories
+  > Just seven other U.S. companies have ever cleared that market-cap threshold.
+- 3.0 | news | 1 sources: CNBC Top News | 2026-12-19 | Trump says he wants Fed's Cook out, as Hassett prepares report | https://www.cnbc.com/2026/12/18/trump-says-he-wants-feds-lisa-cook-out-as-hassett-prepares-report.html
+  > The president will "sometime soon" will receive a report with a recommendation on whether to remove the Federal Reserve Governor Lisa Cook.
+- 3.0 | news | 1 sources: CNBC Top News | 2026-12-19 | Senate will probe how Trump took U.S. to war in Iran, senior lawmaker says | https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html
+  > Coons said he expected a hearing on the war's origins, citing the conflict as one example of the Trump administration's failure to work with long-term partners.
 
-## tech (130 stories)
-- 4.5 | blog,news | 2 sources: Techmeme; OpenAI news | 2026-12-18 | OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API (OpenAI) | https://www.techmeme.com/261218/p19#a261218p19
-  > OpenAI : OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API — A new voice model that can listen, speak, and see—all at the same time — We're introducing GPT-Live-1.2, our smartest …
-  also: https://openai.com/index/introducing-gpt-live-1-2
-- 4.0 | blog | 1 sources: OpenAI news | 2026-12-18 | Market beyond your means | https://openai.com/index/market-beyond-your-means
-  > Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.
+## tech (94 stories)
 - 4.0 | blog | 1 sources: Simon Willison | 2026-12-18 | datasette-unsafe-root-for-all 0.1a0 | https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/
   > Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { "id" : "root" } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all…
 - 3.0 | news | 1 sources: The Verge | 2026-12-19 | The year AI got better, and the backlash got worse | https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review
@@ -94,25 +88,29 @@
 - 3.0 | news | 1 sources: Techmeme | 2026-12-19 | Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up ~3x YoY; North Korea-linked attackers are suspected of stealing ~$8B (Chainalysis) | https://www.techmeme.com/261219/p10#a261219p10
   > Chainalysis : Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up ~3x YoY; North Korea-linked attackers are suspected of stealing ~$8B — Summary — Crypto theft hit a record $10 billion in 2026. Losses more than doubled year over year, fueled by major attacks, including the record-breaking Binance hack.
 - 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-19 | Gitlab.com now supports post-quantum SSH keys | https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/
-  > Article URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/ Comments URL: https://news.ycombinator.com/item?id=50961089 Points: 202 #…
+  > Article URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/ Comments URL: https://news.ycombinator.com/item?id=50961089 Points: 202 # Comments: 32
   also: https://portwatch-vi.xyz/
 - 3.0 | news | 1 sources: Techmeme | 2026-12-19 | Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is (Nathan Lambert/Interconnects AI) | https://www.techmeme.com/261219/p12#a261219p12
-  > Nathan Lambert / Interconnects AI : Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is…
+  > Nathan Lambert / Interconnects AI : Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is — Yesterday, Anthropic Co-Founder and Responsible Scaling Officer Sam McCandlish posted an update, expanding on their safeguards on AI research.
 - 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-19 | Former employees say OpenAI and Anthropic prioritized winning over safety | https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety
   > Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety Comments URL:…
   also: https://github.com/the-shop/mitnc https://twitter.com/mark_k/status/2134189805395120497
-- 3.0 | news | 1 sources: Ars Technica | 2026-12-18 | Anthropic wants to solve biology. It needs scientists’ help. | https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/
-  > A new program offers up to $100 million to pursue biology conjectures generated by Claude.
-- 3.0 | news | 1 sources: Ars Technica | 2026-12-18 | Edible "battery noodles" used to power implants | https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/
-  > A biodegradable battery noodle can link up with devices in the digestive tract.
-- 3.0 | news | 1 sources: Ars Technica | 2026-12-18 | Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen | https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/
-  > Gemini Helium outclasses Hydrogen while using fewer tokens.
-- 3.0 | news | 1 sources: TechCrunch | 2026-12-18 | OpenAI adds live video chat to ChatGPT | https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/
-  > This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.
-- 3.0 | news | 1 sources: Wired | 2026-12-18 | A Kill Switch for AI Chips Is a Security Nightmare | https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/
-  > The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.
-- 3.0 | news | 1 sources: The Register | 2026-12-18 | Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop | https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773
-  > Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon
+- 3.0 | news | 1 sources: Techmeme | 2026-12-19 | Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack) | https://www.techmeme.com/261219/p13#a261219p13
+  > Amanda Caswell / The New Stack : Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited…
+- 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-19 | Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code | https://news.ycombinator.com/item?id=50968353
+  > I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on…
+- 3.0 | news | 1 sources: Ars Technica | 2026-12-18 | Mom sues Google, says Gemini urged teen daughter to run away | https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/
+  > Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”
+- 3.0 | news | 1 sources: TechCrunch | 2026-12-18 | Anthropic wants to pace AI development. Wall Street is betting on acceleration. | https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/
+  > Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of…
+- 3.0 | news | 1 sources: Techmeme | 2026-12-18 | Anthropic stock closes up 12.78%, lifting the company's market cap above $2T for the first time, as investors' confidence in the AI trade appears to rebound (Ashley Capoot/CNBC) | https://www.techmeme.com/261218/p37#a261218p37
+  > Ashley Capoot / CNBC : Anthropic stock closes up 12.78%, lifting the company's market cap above $2T for the first time, as investors' confidence in the AI…
+- 3.0 | news | 1 sources: Techmeme | 2026-12-18 | OpenAI says its chief research officer Mark Chen is reassuming direct oversight of the company's safety teams, reversing a decision made earlier in the summer (Wall Street Journal) | https://www.techmeme.com/261218/p36#a261218p36
+  > Wall Street Journal : OpenAI says its chief research officer Mark Chen is reassuming direct oversight of the company's safety teams, reversing a decision made…
+- 3.0 | news | 1 sources: Techmeme | 2026-12-18 | Meta unveils Muse Glimmer 1.5, a dense 30B open-weight model that it says is competitive with Haiku 5.5, and releases muse-inference, a local inference engine (Frederic Lardinois/The New Stack) | https://www.techmeme.com/261218/p35#a261218p35
+  > Frederic Lardinois / The New Stack : Meta unveils Muse Glimmer 1.5, a dense 30B open-weight model that it says is competitive with Haiku 5.5, and releases…
+- 3.0 | news | 1 sources: Techmeme | 2026-12-18 | Microsoft moves up its timeline to transition critical products and services to post-quantum cryptography and hybrid cryptography from 2029 to the end of 2027 (Greg Otto/CyberScoop) | https://www.techmeme.com/261218/p33#a261218p33
+  > Greg Otto / CyberScoop : Microsoft moves up its timeline to transition critical products and services to post-quantum cryptography and hybrid cryptography from…
 
 ## science (105 stories)
 - 5.5 | journal | 1 sources: Nature Communications | 2026-12-18 | Photocatalyzed tail-to-tail olefin cross-coupling | https://www.nature.com/articles/s41467-026-80605-6
@@ -206,21 +204,17 @@
 - 3.0 | news | 1 sources: The Planetary Society | 2026-12-18 | Destinations galore | https://www.planetary.org/the-downlink/destinations-galore
   > BepiColombo successfully separates around Mercury, and the Hera mission team shares what they’ve found around the asteroid Dimorphos.
 
-## music (69 stories)
+## music (57 stories)
 - 6.0 | news | 1 sources: KVR Audio instruments news | 2026-12-18 | Its Hello Audio releases free Emotional Bansi (AU & VST3) | https://www.kvraudio.com/news/its-hello-audio-releases-free-emotional-bansi-au-and-vst3-70685?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70685
   > Its Hello Audio , an audio software and music production studio based in Lampung, Indonesia, has released Emotional Bansi , a free virtual instrument plugin for Windows and macOS. Emotional Bansi is built from recordings of the bansi, a traditional end-blown bamboo flute from Minangkabau, West Sumatra, and made for film scoring, folk arrangements and contemporary production. It has two modes:…
-- 5.5 | news | 2 sources: KVR Audio top stories; KVR new plugins & apps | 2026-12-18 | W. A. Production Monstrum | https://www.kvraudio.com/product/monstrum-by-w-a-production?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42592
-  > Bass Growler. The growl is the sound that defined early brostep - and one of the hardest to build from scratch. A convincing growl usually calls for FM synthesis, band-pass filtering, resonant formants and heavy multiband compression, all carefully balanced in a long and fiddly effect chain. Meet MONSTRUM - a growl processor that packs that entire chain into one easy-to-use plugin. Feed it a…
-  also: https://www.kvraudio.com/news/w-a-production-releases-monstrum-bass-growler-plug-in-70694?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70694
-- 5.5 | news | 2 sources: KVR Audio effects news; KVR new plugins & apps | 2026-12-18 | Blush Audio releases Bloom Verb - Free Reverb Plug-in (AU & VST3) | https://www.kvraudio.com/news/blush-audio-releases-bloom-verb---free-reverb-plug-in-au-and-vst3-70695?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70695
-  > Blush Audio has released Bloom Verb , a free reverb plug-in for macOS, Windows and Linux. It has two Bloom and eight Reverse reverbs from a late-80s rack unit, rebuilt from the original programs. The source code is on GitHub under the GPL-3.0 licence. Pricing & Availability Bloom Verb is free for macOS, Windows and Linux, in VST3 and AU formats. Read More
-  also: https://www.kvraudio.com/product/bloom-verb-by-blush-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42586
 - 4.0 | news | 1 sources: Synth Anatomy | 2026-12-19 | Daisy Audio Seed3 Dev Kits: build hardware synths & effects as easily as patching a software modular | https://synthanatomy.com/2026/12/daisy-audio-seed3-dev-kits-three-open-hardware-platforms-for-your-custom-synths-modules-and-pedals.html
   > Daisy Audio Seed3 Dev Kits let you build your own synths and effects like patching a software modular synthesizer. In October, I wrote about the new Daisy Audio Seed3 Dev Kits (full details below), which [...] The post Daisy Audio Seed3 Dev Kits: build hardware synths & effects as easily as patching a software modular appeared first on SYNTH ANATOMY .
 - 4.0 | news | 1 sources: KVR Audio top stories | 2026-12-19 | Algoriffix updates Transkr to v4.3 with MIDI CC output | https://www.kvraudio.com/news/algoriffix-updates-transkr-to-v4-3-with-midi-cc-output-70697?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70697
   > Algoriffix has released Transkr 4.3, an update to its audio-to-MIDI plug-in and standalone app. Transkr can now send the tempo, key and chord it detects as MIDI CC messages. Software or hardware that reads these messages can follow the performance, for example a backing track that changes chords, an arpeggiator that stays in key, or a generative accompaniment system. Other changes in version 4.3:…
+- 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-18 | Blush Audio releases Bloom Verb - Free Reverb Plug-in (AU & VST3) | https://www.kvraudio.com/news/blush-audio-releases-bloom-verb---free-reverb-plug-in-au-and-vst3-70695?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70695
+  > Blush Audio has released Bloom Verb , a free reverb plug-in for macOS, Windows and Linux. It has two Bloom and eight Reverse reverbs from a late-80s rack unit, rebuilt from the original programs. The source code is on GitHub under the GPL-3.0 licence. Pricing & Availability Bloom Verb is free for macOS, Windows and Linux, in VST3 and AU formats. Read More
 - 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-18 | Vitric Audio makes Bevel EQ free (AU, AAX & VST3) | https://www.kvraudio.com/news/vitric-audio-makes-bevel-eq-free-au-aax-and-vst3-70693?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70693
-  > Vitric Audio has made Bevel EQ , its 24-band dynamic EQ plug-in for mixing, free. Features Bell, shelf, notch, high-pass and low-pass bands, the last two with…
+  > Vitric Audio has made Bevel EQ , its 24-band dynamic EQ plug-in for mixing, free. Features Bell, shelf, notch, high-pass and low-pass bands, the last two with slopes from 12 to 96 dB/oct; Each band can work on the stereo signal, left, right, mid or side, e.g. a high shelf on the sides only; Dynamic bell and shelf bands that cut or lift a frequency region only when it gets loud, for resonances…
 - 4.0 | news | 1 sources: KVR Audio instruments news | 2026-12-18 | Mullret updates Polyfray to v1.1.1 - now available for Windows (VST3) | https://www.kvraudio.com/news/mullret-updates-polyfray-to-v1-1-1---now-available-for-windows-vst3-70689?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70689
   > Mullret has updated Polyfray , its 8-voice textural synthesizer, to version 1.1.1. Polyfray is now available for Windows as a VST3 instrument plug-in,…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-19 | 24 Karat Recordings CHRYSOS | https://www.kvraudio.com/product/chrysos-by-24-karat-recordings?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42616
@@ -231,16 +225,15 @@
   > SCHLEIFE is a feedback distortion tuned to the note you play, with five resonators, a morph filter and a limiter inside the loop . Patching distortion and…
 - 4.0 | news | 1 sources: Bedroom Producers Blog | 2026-12-19 | Mad Filter 2 adds a step sequencer and goes FREE for Christmas | https://bedroomproducersblog.com/2026/12/19/mad-filter-2-free/
   > The new step sequencer in Mad Filter 2 lets you turn a sustained chord into a rhythmic pattern with different types of filter modulation. Rast Sound is giving…
-- 4.0 | news | 1 sources: Synth Anatomy | 2026-12-18 | Chromaphon X: a 32-track performance groovebox with synthesis and sampling | https://synthanatomy.com/2026/12/chromaphon-x-a-32-track-performance-groovebox-with-synthesis-and-sampling.html
-  > Chromaphon X is an upcoming new 32-track performance groovebox with built-in synthesis, sampling, and deep sequencing. Christmas is just around the corner, and…
+- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-19 | Biltroy Audio Biltroy Scope | https://www.kvraudio.com/product/biltroy-scope-by-biltroy-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42649
+  > Biltroy Scope measures what a plugin or an entire plugin chain does to your sound and explains it in plain language. Place one instance of Scope before the…
+- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-19 | B2K Vekt Audio Hub | https://www.kvraudio.com/product/vekt-audio-hub-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42648
+  > Download, install and update every Vekt Audio plugin from one free app. Log in once; every update after that is one click. Read More
 
-## culture (96 stories)
+## culture (97 stories)
 - 4.5 | news | 2 sources: Mashable; Techmeme | 2026-12-18 | Neel Nanda, a lead on Google DeepMind's interpretability team, resigns to join METR, calls for pacing AI development and warns of an "AI Chernobyl" (Nick Robins-Early/The Guardian) | https://www.techmeme.com/261218/p39#a261218p39
   > Nick Robins-Early / The Guardian : Neel Nanda, a lead on Google DeepMind's interpretability team, resigns to join METR, calls for pacing AI development and warns of an “AI Chernobyl” — Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate
   also: https://mashable.com/tech/google-ai-researcher-resigns-chernobyl
-- 4.0 | news | 3 sources: Rolling Stone; The Guardian World; Variety | 2026-12-18 | First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment | https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment
-  > Film’s costume designer had said an outfit worn by Timothée Chalamet had been inspired by one belonging to a previous Tibetan leader Early screenings in China of Dune: Part Three have reportedly been cancelled after the film’s costume designer cited the Dalai Lama as an inspiration. China’s Film Bureau, the regulatory body overseeing its film industry, notified local cinemas on Friday to call off…
-  also: https://www.rollingstone.com/tv-movies/tv-movie-news/china-cancels-dune-part-three-premiere-designer-dalai-lama-1235680111/ https://variety.com/2026/film/news/dune-part-three-china-previews-canceled-dalai-lama-row-1236978753/
 - 3.0 | news | 1 sources: Rolling Stone | 2026-12-19 | ‘Scrubs’ Producer Eric Weinberg Convicted of 11 Felony Counts of Rape and Sexual Assault | https://www.rollingstone.com/tv-movies/tv-movie-news/scrubs-producer-eric-weinberg-convicted-rape-sexual-assault-1235680099/
   > 66-year-old writer and producer faces life in prison after being found guilty of forcible rape, sexual battery and sexual penetration by force
 - 3.0 | news | 1 sources: Mashable | 2026-12-18 | Nvidias quarterly report arrived late, and it came with big warnings for investors | https://mashable.com/tech/nvidia-q3-2026-quaterly-report-warnings-for-investors
@@ -250,6 +243,9 @@
 - 3.0 | news | 1 sources: Mashable | 2026-12-19 | Get GPT, Claude, and Gemini in one $27.99 lifetime plan through Dec. 20 | https://mashable.com/tech/dec-19-askanymodel-ai-pro-plan-lifetime-subscription
   > Get lifetime access to AskAnyModel AI Pro for $27.99 (reg. $499) with code GIFT30 through Dec. 20 and compare up to six AI responses side by side.
   also: https://mashable.com/tech/dec-19-1minai-advanced-business-plan-lifetime-subscription
+- 2.5 | news | 2 sources: Polygon; Variety | 2026-12-19 | Skydance Expands Partnership With Xbox to Develop ‘Halo’ Movie and ‘Warcraft’ TV Show | https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656/
+  > Skydance has expanded its partnership with Xbox to develop a movie based on the massively popular sci-fi shooter “Halo” and a TV series based on the sprawling…
+  also: https://www.polygon.com/halo-movie-warcraft-show/
 
 ## film (46 stories)
 - 3.0 | news | 1 sources: The Hollywood Reporter | 2026-12-18 | Here’s What Meta Unveiled at the 2026 Connect Conference: VR Glasses, New AI Glasses Styles and Personal AI Agent “Muse” | https://www.hollywoodreporter.com/lifestyle/shopping/meta-connect-2026-news-vr-glasses-personal-ai-agent-muse-1236780401/
