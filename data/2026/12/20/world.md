@@ -1,0 +1,31 @@
+# world — 2026-12-20 (Tokyo) — 28 items
+# kind | source | published | title | link
+
+- news | Al Jazeera | 2026-12-19 | Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia | https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | France deploys police nationwide ahead of cost-of-living protests | https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Iran targets ship-to-ship transfers – can it drive down Hormuz shipping? | https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Is Israel funding five Palestinian armed groups accused of Gaza war crimes? | https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Nepal, Syria press Israel for accountability over peacekeepers’ deaths | https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Russian strike kills a child in Ukraine’s Zaporizhzhia | https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Mahjong revival: Why young Americans are trading phones for tiles | https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Liverpool vs Tottenham Hotspur LIVE: Premier League | https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others | https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Jerusalem Daily: Israel tightens grip on occupied West Bank | https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss
+- news | BBC World | 2026-12-19 | Sydney to host William's environmental Earthshot Prize in 2027 | https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-19 | Romania accuses Russia of attacking three cargo ships in Nato country's waters | https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss
+- news | France 24 | 2026-12-19 | Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire | https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire
+- news | France 24 | 2026-12-19 | EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters | https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters
+- news | France 24 | 2026-12-19 | Fresh nationwide protests in France, thousands of police officers deployed | https://www.france24.com/en/fresh-nationwide-protests-in-france-thousands-of-police-officers-deployed
+- news | France 24 | 2026-12-19 | Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO | https://www.france24.com/en/video/20261219-luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo
+- news | France 24 | 2026-12-19 | War in Gaza: Displaced families face flooding and risk of disease | https://www.france24.com/en/displaced-families-face-flooding-and-risk-of-disease-in-gaza
+- news | France 24 | 2026-12-19 | France deploys police and imposes restrictions ahead of cost of living protests | https://www.france24.com/en/france-deploys-police-and-imposes-restrictions-ahead-of-cost-of-living-protests
+- news | France 24 | 2026-12-19 | Eisenkot says Israel won't leave Gaza for 'foreseeable future' | https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future
+- news | France 24 | 2026-12-19 | In Cuba, solar power drive accelerates in face of US oil blockade | https://www.france24.com/en/in-cuba-solar-power-drive-accelerates-in-face-of-us-oil-blockade
+- news | The Guardian World | 2026-12-19 | Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they’re stuck in immigration limbo | https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration
+- news | The Guardian World | 2026-12-19 | Modelling agencies urge fashion brands to disclose use of AI-generated models | https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models
+- news | The Guardian World | 2026-12-19 | Refugee in Hull filmed being kicked in face launches legal challenge after police shut case | https://www.theguardian.com/uk-news/2026/dec/19/sudanese-refugee-hull-legal-challenge-police-shut-assault-case
+- news | The Guardian World | 2026-12-19 | Three die in Derry house fire | https://www.theguardian.com/uk-news/2026/dec/19/three-die-in-derry-house-fire
+- news | The Guardian World | 2026-12-19 | ‘Catastrophe’: why the BBC funding row gripped the UK | https://www.theguardian.com/media/2026/dec/19/why-the-bbc-funding-row-gripped-the-uk-burnham
+- news | The Guardian World | 2026-12-19 | NHS to trial ‘game-changing’ treatment for alcohol dependence | https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence
+- news | The Guardian World | 2026-12-19 | Shoplifter jailed for using homemade flame-thrower on supermarket staff | https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham
+- news | The Guardian World | 2026-12-19 | Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll | https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador
