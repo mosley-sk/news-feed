@@ -1,4 +1,4 @@
-# music — 2026-12-19 (Tokyo) — 53 items
+# music — 2026-12-19 (Tokyo) — 62 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-18 | IK Multimedia’s $99.99 LO-FI Punch plugin is FREE with a newsletter signup | https://bedroomproducersblog.com/2026/12/18/ik-multimedias-lofi-punch/
@@ -7,6 +7,7 @@
 - news | Gearnews | 2026-12-18 | Best Christmas Guitar Songs: 5 Riffs to Jingle Your Bells | https://www.gearnews.com/best-christmas-guitar-songs-5-riffs/
 - news | Gearnews | 2026-12-18 | Best Software Synths of 2026 | https://www.gearnews.com/best-software-synths-of-2026-synth/
 - news | Gearnews | 2026-12-18 | Native Instruments Massive XL Update Brings MPE to the Bass Monster – And Now Half Price! | https://www.gearnews.com/native-instruments-massive-xl-synth/
+- news | Gearnews | 2026-12-19 | Kemper Profiler Player, Universal Audio Mic, and Valeton GP-5: 3 Deals of the Week with up to 17% off! | https://www.gearnews.com/kemper-profiler-player-deals-of-the-week/
 - news | KVR Audio effects news | 2026-12-19 | 112dB End of Year Sale - Up to 50% Off | https://www.kvraudio.com/news/112db-end-of-year-sale---up-to-50-off-70686?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70686
 - news | KVR Audio top stories | 2026-12-17 | KeySolutions Sounds adds MPE to Traveler 1.3 and releases KeyView metering plug-in | https://www.kvraudio.com/news/keysolutions-sounds-adds-mpe-to-traveler-1-3-and-releases-keyview-metering-plug-in-70668?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70668
 - news | KVR new plugins & apps | 2026-12-18 | Gumdrop Audio Gumdrop Blip | https://www.kvraudio.com/product/gumdrop-blip-by-gumdrop-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42573
@@ -34,6 +35,14 @@
 - news | KVR new plugins & apps | 2026-12-19 | Queen Sighs YM RAVELINE | https://www.kvraudio.com/product/ym-raveline-by-queen-sighs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42597
 - news | KVR new plugins & apps | 2026-12-19 | marcel s. r. o. the kluc | https://www.kvraudio.com/product/the-kluc-by-marcel-s-r-o?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42598
 - news | KVR new plugins & apps | 2026-12-19 | Black Track Audio EXO PROXY | https://www.kvraudio.com/product/exo-proxy-by-black-track-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42599
+- news | KVR new plugins & apps | 2026-12-19 | SubverseLab JOGGERNOISE | https://www.kvraudio.com/product/joggernoise-by-subverselab?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42600
+- news | KVR new plugins & apps | 2026-12-19 | Pinzu SORYNO MOD Free | https://www.kvraudio.com/product/soryno-mod-free-by-pinzu?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42601
+- news | KVR new plugins & apps | 2026-12-19 | Pinzu SORYNO MOD Pro | https://www.kvraudio.com/product/soryno-mod-pro-by-pinzu?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42602
+- news | KVR new plugins & apps | 2026-12-19 | HoRNet HoRNet NaturalPiano | https://www.kvraudio.com/product/hornet-naturalpiano-by-hornet?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42603
+- news | KVR new plugins & apps | 2026-12-19 | Funky RecordZ SP12 BASIC | https://www.kvraudio.com/product/sp12-basic-by-funky-recordz?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42604
+- news | KVR new plugins & apps | 2026-12-19 | Funky RecordZ SP12 ULTRA | https://www.kvraudio.com/product/sp12-ultra-by-funky-recordz?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42605
+- news | KVR new plugins & apps | 2026-12-19 | ivoschi ArrangementBro | https://www.kvraudio.com/product/arrangementbro-by-ivoschi?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42606
+- news | KVR new plugins & apps | 2026-12-19 | Funky RecordZ SP12 CORE | https://www.kvraudio.com/product/sp12-core-by-funky-recordz?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42607
 - news | Music Business Worldwide | 2026-12-18 | EMPIRE sues Create Music Group over Lucki recordings, alleging willful copyright infringement | https://www.musicbusinessworldwide.com/empire-sues-create-music-group-over-lucki-recordings-alleging-willful-copyright-infringement/
 - news | Music Business Worldwide | 2026-12-18 | The MBW Podcast: Sir Lucian Grainge, Reservoir, Frank Sinatra, Moneyballing | https://www.musicbusinessworldwide.com/the-mbw-podcast-sir-lucian-grainge-reservoir-frank-sinatra-and-moneyballing/
 - news | Music Business Worldwide | 2026-12-18 | Universal sues mushroom coffee brand Ryze over ‘hundreds’ of unlicensed uses of its music in social media ads | https://www.musicbusinessworldwide.com/universal-music-sues-mushroom-coffee-brand-ryze-over-hundreds-of-unlicensed-uses-of-its-music-in-social-media-ads/

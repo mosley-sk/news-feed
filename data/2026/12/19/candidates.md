@@ -1,27 +1,24 @@
 # Candidates — 2026-12-19 (Tokyo) — last 24h
-# 1698 items collected, 1686 after mutes, 1549 distinct stories; top stories per section below.
+# 1192 items collected, 1180 after mutes, 1078 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (243 stories)
+## world (206 stories)
 - 16.0 | news | 9 sources: BBC World; Al Jazeera; France 24; WSJ Markets +5 | 2026-12-19 | Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO | https://japantoday.com/category/world/luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo2
   > Luigi Mangione was sentenced to more than 35 years in federal prison on Friday for stalking and fatally shooting insurance executive Brian Thompson on a Manhattan sidewalk, a killing…
   also: https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss
-- 5.5 | news | 2 sources: BBC World; France 24 | 2026-12-18 | Mangione faces sentencing over killing of US health care boss | https://www.france24.com/en/video/20261218-mangione-faces-sentencing-over-killing-of-us-health-care-boss
+- 5.5 | news | 2 sources: France 24; CNBC Top News | 2026-12-18 | Mangione faces sentencing over killing of US health care boss | https://www.france24.com/en/video/20261218-mangione-faces-sentencing-over-killing-of-us-health-care-boss
   > Luigi Mangione will be sentenced Friday on federal stalking charges related to his deadly shooting of a US health insurance executive in New York, with prosecutors seeking life in prison for what they called a "targeted assassination." The 28-year-old pleaded guilty in August to two stalking counts leading to the death of UnitedHealthcare CEO Brian Thompson in 2024. In a crime that shook the…
-  also: https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss
+  also: https://www.cnbc.com/2026/12/18/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case.html
 - 5.0 | news | 1 sources: The Guardian World | 2026-12-18 | Guardian publishes US government records on RFK Jr’s trip to Samoa | https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip
   > Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the world’s leading anti-vaccine groups, Children’s Health Defense. Months later, a…
-- 4.5 | news | 2 sources: The Guardian World; France 24 | 2026-12-18 | Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention | https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention
-  > Prime minister says Britain cannot become a ‘museum state’ after Buckingham Palace expresses concern about his proposals The UK cannot become “a museum state”, Andy Burnham has said, as government officials and constitutional experts rounded on King Charles for publicly intervening in plans to abolish the House of Lords . Sources in Whitehall said they were taken aback at the royal intervention,…
-  also: https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate
+- 4.5 | news | 2 sources: The Guardian World; France 24 | 2026-12-19 | Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords | https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords
+  > Yvette Cooper says prime minister has talked about need to debate ‘reasonable points’ raised by palace and build consensus • Can the House of Lords be abolished? Andy Burnham “welcomes” Buckingham Palace’s comments about his plans to abolish the House of Lords, Yvette Cooper has said, adding that the king’s remarks were part of normal debate on the issue. The prime minister has defended his plan…
+  also: https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate
 - 4.5 | news | 2 sources: The Guardian World; The Japan Times | 2026-12-19 | Trump tells South Korean president US troops will be pulled unless trade deficit reduced | https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced
   > In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un.…
   also: https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/
-- 4.0 | news | 3 sources: France 24; Japan Today; DW World | 2026-12-18 | US Congress overrides Trump's Epstein veto in humiliating rebuke | https://www.france24.com/en/video/20261218-us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke
-  > US lawmakers voted overwhelmingly Thursday to override Donald Trump's veto of a bill to force the release of more files on Jeffrey Epstein, with Republicans…
-  also: https://www.france24.com/en/epstein-files-trump-says-he-has-nothing-to-hide-as-congress-overrides-veto https://www.france24.com/en/americas/20261218-congress-overrides-trump-s-veto-of-the-epstein-bill-what-happens-now
 - 4.0 | news | 1 sources: Al Jazeera | 2026-12-19 | US judge bars use of Guantanamo to hold immigrants awaiting deportation | https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss
   > Federal law does not permit Homeland Security to use overseas sites as immigration detention centres, judge rules.
 - 4.0 | news | 1 sources: Al Jazeera | 2026-12-18 | Drones hit three ships off Romania, leaving one captain missing | https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss
@@ -34,40 +31,36 @@
   > Investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet and Salvador Dali, among others.
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-18 | WHO chief urges end to conflict complicating Congo’s bid to beat Ebola | https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss
   > Attacks on health centres and displacement hinder efforts to contain outbreak, which has killed more than 6,600 people.
+- 3.0 | news | 1 sources: DW World | 2026-12-18 | China warns Japan to 'stop crossing the line' on Taiwan | https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-world-4025-rdf
+  > China and Japan have been trading barbs since November 2025, when Japanese PM Sanae Takaichi warned of the dangers a Chinese attack on Taiwan would pose. A new…
 
-## japan (102 stories)
-- 7.5 | news | 2 sources: Nikkei Asia; BBC Asia | 2026-12-18 | Japan lifts interest rate again, ending the year with most hikes since 1989 | https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss
-  > The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.
-  also: https://asia.nikkei.com/economy/bank-of-japan/boj-raises-rates-to-1.5-most-hikes-in-a-single-year-since-1989
+## japan (61 stories)
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-19 | Yen slips as BOJ’s Ueda struggles to ‘out-hawk’ Fed | https://www.japantimes.co.jp/business/2026/12/19/markets/yen-slips-boj-ueda-fed/
   > Japan's currency slipped to ¥161.67 per dollar in early New York trading, after earlier gaining as much as 0.5%.
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-19 | BOJ faces tough road ahead navigating hawkish Fed and weak yen | https://www.japantimes.co.jp/business/2026/12/19/economy/boj-ueda-japanese-economy-focus/
   > Central bank Gov. Kazuo Ueda must now figure out when to slow the current cadence of boosting borrowing costs every three months.
-- 6.0 | news | 3 sources: The Guardian World; The Japan Times; Japan Today | 2026-12-18 | US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan | https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate
-  > Chinese foreign ministry claimed Trump told Xi the US ‘does not support the views and actions’ of Taiwan’s leader The US has described China’s description of a conversation between Xi Jinping and Donald Trump as “inaccurate” in comments that are likely to irritate Beijing. After a dinner between the US and Chinese presidents in Miami on Tuesday, China’s ministry of foreign affairs described Trump…
-  also: https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/us-china-trump-taiwan-lai/ https://japantoday.com/category/world/us-says-china-inaccurately-quoted-trump-on-taiwan
-- 6.0 | news | 1 sources: The Japan Times | 2026-12-18 | Bank of Japan takes rates to a 31-year high | https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/
-  > The move to 1.5% was widely expected as inflation remains high and the economic recovery continues.
-- 6.0 | news | 1 sources: Japan Today | 2026-12-18 | BOJ raises rates to 31-year-high to counter inflation | https://japantoday.com/category/business/bank-of-japan-raises-rates-to-31-year-high-to-counter-inflation
-  > The Bank of Japan hiked interest rates to a 31-year high on Friday, in a widely expected move to battle surging inflation driven by soaring energy prices and…
 - 4.5 | news | 2 sources: Japan Today; The Japan Times | 2026-12-19 | Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea | https://japantoday.com/category/world/trump-says-a-meeting-will-be-scheduled-%E2%80%98sometime-next-year%E2%80%99-with-north-korea%E2%80%99s-kim-jong-un
   > President Donald Trump said Friday he plans to meet next year with North Korea's leader while also warning South Korea that he could pull U.S. troops from that…
   also: https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-north-korea-kim-next-year/
-- 4.0 | news | 3 sources: Japan Today; Rolling Stone; The Hollywood Reporter | 2026-12-18 | Justin Timberlake Reveals He Was Sexually Abused as a Toddler | https://www.hollywoodreporter.com/music/film-tv-music-news/justin-timberlake-childhood-sexual-abuse-docuseries-1236776583/
-  > In his Apple TV docuseries, 'Timberlake,' his mother and his father revisit the church daycare case that, as he puts it, "sent a shock wave through our family."
-  also: https://japantoday.com/category/entertainment/justin-timberlake-reveals-he-was-sexually-abused-at-age-3 https://www.rollingstone.com/music/music-news/justin-timberlake-child-abuse-victim-allegations-1235676772/
-- 4.0 | news | 3 sources: Japan Today; The Japan Times; France 24 | 2026-12-18 | Can British Prime Minister Andy Burnham bring growth if he can't spell it? | https://www.france24.com/en/tv-shows/press-review/20261218-can-british-prime-minister-andy-burnham-bring-growth-if-he-can-t-spell-it
-  > PRESS REVIEW – Friday, December 18: Britain's front pages dissect Prime Minister Andy Burnham's ten-year plan, from free bus fares to replacing the House of…
-  also: https://japantoday.com/category/world/burnham-denies-rift-with-king-charles-iii-over-uk-leader%27s-plan-to-replace-house-of-lords https://www.japantimes.co.jp/news/2026/12/18/world/politics/uk-house-of-lords/
-- 4.0 | news | 1 sources: The Japan Times | 2026-12-18 | SMBC Nikko set to regain top yen bond ranking after six years | https://www.japantimes.co.jp/business/2026/12/18/companies/smbc-nikko-yen-bond-ranking/
-  > SMBC Nikko made particularly strong gains in Samurai bonds, yen-denominated debt issued in Japan by overseas borrowers.
+- 4.0 | news | 1 sources: Japan Today | 2026-12-19 | 20-year-old man arrested for allegedly swindling ¥2 million via ‘son took money from company’ scam | https://japantoday.com/category/crime/20-year-old-man-arrested-for-allegedly-swindling-%C2%A52-million-via-%E2%80%98son-took-money-from-company%E2%80%99-scam
+  > Police in Akishima City, Tokyo, have arrested a 20-year-old man, believed to be a recruiter for a fraud ring, for allegedly swindling 2 million yen from a man…
+- 4.0 | news | 1 sources: Nikkei Asia |  | BOJ chief Ueda puts wage talks, consumption tax cut in focus for 2027 | https://asia.nikkei.com/economy/bank-of-japan/boj-chief-ueda-puts-wage-talks-consumption-tax-cut-in-focus-for-2027
+- 3.0 | news | 1 sources: Japan Today | 2026-12-18 | Zelenskyy says he'll keep pressing U.S. for more support | https://japantoday.com/category/world/ukraine%27s-zelenskiy-says-he%27ll-keep-pressing-us-for-more-support
+  > President Volodymyr Zelenskyy said on Friday he would continue to press the U.S. for further defense support and increased ‌sanctions on Russia, even if U.S.…
+- 3.0 | news | 1 sources: Japan Today | 2026-12-18 | Japan warns of possible major earthquake after M7.2 quake off Hokkaido | https://japantoday.com/category/national/a-quake-recording-magnitude-7.2-shakes-eastern-hokkaido-but-there-is-no-danger-of-a-tsunami-japan%E2%80%99s-weather-agency
+  > A powerful offshore quake registering a preliminary magnitude of 7.2 struck near Japan’s northern main island of Hokkaido, but there was no danger of a…
+- 3.0 | news | 1 sources: Japan Today | 2026-12-18 | North Korea says Japan readying to become 'war state' with nuclear-powered subs | https://japantoday.com/category/politics/north-korea-says-japan-readying-to-become-%27war-state%27-with-nuclear-powered-subs
+  > Japan is beefing up its military posture to ‌acquire preemptive attack capabilities in its move to a new "war state", North Korea's state media ‌said on…
+- 3.0 | news | 1 sources: The Japan Times | 2026-12-18 | Strong Hokkaido quake prompts rare advisory for subsequent temblor | https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/
+  > An advisory for a potential subsequent huge earthquake striking off Hokkaido or the Sanriku coastal area was issued.
+- 3.0 | news | 1 sources: The Japan Times | 2026-12-19 | Trump labels Taiwan-made chips as ‘made in China’ | https://www.japantimes.co.jp/business/2026/12/19/tech/trump-labels-taiwan-chips-china/
+  > While U.S. policy acknowledges Beijing's position that Taiwan is a part of China, it does not endorse this stance.
 
-## markets (85 stories)
-- 6.5 | news | 2 sources: CNBC Finance; The Japan Times | 2026-12-18 | Lutnick shifts blame for chip control gaps in combative defense | https://www.japantimes.co.jp/news/2026/12/18/world/politics/lutnick-chip-control-gaps/
-  > Commerce Secretary Howard Lutnick's attempt to shift responsibility threatens to widen a rift among U.S. President Donald Trump's closest advisers.
-  also: https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html
+## markets (71 stories)
 - 5.0 | news | 1 sources: CNBC Top News | 2026-12-18 | Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing | https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html
   > The Commerce Department has faced criticism over diversion of Nvidia advance chips to China.
+- 5.0 | news | 1 sources: CNBC Finance | 2026-12-18 | Prediction market odds of Lutnick leaving Commerce fall after Senate hearing | https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html
+  > Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.
 - 5.0 | news | 1 sources: CNBC Top News | 2026-12-18 | Anthropic soars 12% to close above $2 trillion market cap for the first time | https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html
   > Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.
 - 5.0 | news | 1 sources: CNBC Top News | 2026-12-18 | Here are Friday's biggest analyst calls: Anthropic, Nvidia, Tesla, Meta, SpaceX, American, Wayfair & more | https://www.cnbc.com/2026/12/18/fridays-biggest-wall-street-calls-like-anthropic.html
@@ -76,21 +69,16 @@
   > Shares could pop despite expiring lock-ups and hedge fund dumping.
 - 4.0 | news | 1 sources: CNBC Top News | 2026-12-19 | Countries are racing to build small nuclear reactors. They disagree on who should pay | https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html
   > Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.
-- 4.0 | news | 1 sources: WSJ Markets | 2026-12-18 | Yen’s Gains Vs. Dollar After BOJ Decision Seem to Lack Conviction | https://www.wsj.com/finance/currencies/yen-consolidates-ahead-of-bojs-rate-decision-5fe5dadf?mod=rss_markets_main
-  > The yen’s gains against the dollar after the BOJ’s rate decision seem to lack conviction, according to StoneX.
-- 4.0 | news | 1 sources: WSJ Markets | 2026-12-18 | JGBs Fall Ahead of BOJ Meeting Outcome | https://www.wsj.com/finance/jgbs-fall-ahead-of-boj-meeting-outcome-dff7ba24?mod=rss_markets_main
-  > JGBs fell in price terms in morning Tokyo trade, before the outcome of the Bank of Japan’s meeting due out today.
-- 4.0 | news | 1 sources: CNBC Top News | 2026-12-18 | Luigi Mangione due for sentencing in health insurance CEO killing case | https://www.cnbc.com/2026/12/18/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case.html
-  > Prosecutors have recommended a life sentence, and Mangione's lawyers have asked for no more than 25 years in prison.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-18 | The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’? | https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html
   > The central bank's famous "dot plot" faces an uncertain future.
+- 3.0 | news | 1 sources: CNBC Top News | 2026-12-18 | Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade | https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html
+  > Financials have gone nowhere for a year. Pollyanna would see that glass as half full.
+- 3.0 | news | 1 sources: CNBC Top News | 2026-12-18 | Google launches Gemini Helium AI model that can cut coding costs | https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html
+  > Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.
+- 3.0 | news | 1 sources: CNBC Top News | 2026-12-18 | Nvidia is making AI cloud providers police their customers’ customers, documents show | https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html
+  > Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.
 
-## tech (223 stories)
-- 6.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-18 | IMA-XR: A Modular Architecture for Lifelong-Learning Motion Agents in XR | https://arxiv.org/abs/2612.28180
-  > Virtual agents in Extended Reality (XR) increasingly need to interpret human movement, respond to language and scene context, and produce embodied actions under real-time and computational constraints. This paper presents IMA-XR, a conceptual architecture and research agenda for interactive motion agents based on Small Foundation Models (SFMs) and continual personalization. Building on an initial…
-- 6.0 | blog | 1 sources: Simon Willison | 2026-12-18 | llm-openai-via-codex 0.1a1 | https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/
-  > Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm
-  also: https://simonwillison.net/2026/Dec/18/datasette-import-from-url/
+## tech (153 stories)
 - 5.0 | news | 1 sources: Techmeme | 2026-12-18 | Documents: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream (CNBC) | https://www.techmeme.com/261218/p12#a261218p12
   > CNBC : Documents: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream — In a Senate Banking Committee hearing on Dec. 3, Nvidia CEO Jensen Huang said that it was “nearly impossible” …
 - 4.5 | news | 2 sources: Ars Technica; The Verge | 2026-12-18 | Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’ | https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses
@@ -102,23 +90,27 @@
 - 4.0 | blog | 1 sources: OpenAI news | 2026-12-18 | Market beyond your means | https://openai.com/index/market-beyond-your-means
   > Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.
 - 4.0 | blog | 1 sources: Simon Willison | 2026-12-18 | datasette-unsafe-root-for-all 0.1a0 | https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/
-  > Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-18 | AnchorNav: Long-Horizon 3D Game Navigation with Persistent Memory and Waypoint-Conditioned Control | https://arxiv.org/abs/2612.27251
-  > Recent advances in multimodal agents have steadily improved autonomous game-playing, yet reliable long-range navigation in photorealistic 3D games remains…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-18 | Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation | https://arxiv.org/abs/2612.27440
-  > Indoor robots typically rely on predefined, region-based navigation, which limits their capability of interpreting natural language commands. This paper…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-18 | Scaling Unattended Evolution of Robot-Use Agents in the Real World | https://arxiv.org/abs/2612.27471
-  > Robot-use agents (RUAs) control robots by building and refining programmatic tools and distilling skills from experience, offering a path to continual…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-18 | End-to-End Test-Time Training for Object Navigation | https://arxiv.org/abs/2612.27496
-  > We study object navigation from the perspective of continual learning at test time, where a robot operates in a single unseen environment revealed upon…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-18 | Touch to Trust: Checking Vision-Language Claims by Touch Before Acting in Glovebox Waste Sorting | https://arxiv.org/abs/2612.27750
-  > A vision-language model (VLM) can name a container from a photo. It cannot see how heavy the container is, and behind an opaque or metal wall it cannot see…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-18 | Reading the Up Axis in the Gripper Plane: What Should a Vision-Language Model Report? | https://arxiv.org/abs/2612.27774
-  > A robot setting a grasped object down upright needs its up axis. When the object's symmetry plane lies near the plane midway between the finger pads,…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-18 | Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents | https://arxiv.org/abs/2612.27860
-  > Adapting robotic policies to unfamiliar tasks through fine tuning requires additional training and task-specific robot data collection. Agentic robot policies…
+  > Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { "id" : "root" } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all…
+- 3.0 | news | 1 sources: Ars Technica | 2026-12-18 | Edible "battery noodles" used to power implants | https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/
+  > A biodegradable battery noodle can link up with devices in the digestive tract.
+- 3.0 | news | 1 sources: Ars Technica | 2026-12-18 | Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen | https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/
+  > Gemini Helium outclasses Hydrogen while using fewer tokens.
+- 3.0 | news | 1 sources: TechCrunch | 2026-12-18 | OpenAI adds live video chat to ChatGPT | https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/
+  > This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.
+- 3.0 | news | 1 sources: Wired | 2026-12-18 | A Kill Switch for AI Chips Is a Security Nightmare | https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/
+  > The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.
+- 3.0 | news | 1 sources: The Register | 2026-12-18 | Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop | https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773
+  > Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon
+- 3.0 | news | 1 sources: The Register | 2026-12-18 | Anthropic offers scientists $100 million to find out whether its AI is talking nonsense | https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779
+  > AI biz enlists scientists to test hundreds of unproven theories about the natural world
+- 3.0 | news | 1 sources: Techmeme | 2026-12-18 | OpenAI details its Intelligent UI, which combines Markdown, JSX, and JavaScript with a server-side compiler and has served all ChatGPT responses since October (Paul Sawers/The New Stack) | https://www.techmeme.com/261218/p26#a261218p26
+  > Paul Sawers / The New Stack : OpenAI details its Intelligent UI, which combines Markdown, JSX, and JavaScript with a server-side compiler and has served all…
+- 3.0 | news | 1 sources: Techmeme | 2026-12-18 | Artificial Analysis says Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at ~32% of Opus's Cost per Task, scoring 5 points ahead of Hydrogen (Artificial Analysis) | https://www.techmeme.com/261218/p24#a261218p24
+  > Artificial Analysis : Artificial Analysis says Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at ~32% of Opus's Cost per Task, scoring 5…
+- 3.0 | news | 1 sources: Techmeme | 2026-12-18 | Letter to Sen. Booker: Nvidia board says it first spoke with Trump officials a day after Huang resigned, and reinstated him as it had no obvious replacement (New York Times) | https://www.techmeme.com/261218/p23#a261218p23
+  > New York Times : Letter to Sen. Booker: Nvidia board says it first spoke with Trump officials a day after Huang resigned, and reinstated him as it had no…
 
-## science (159 stories)
+## science (126 stories)
 - 5.5 | journal | 1 sources: Nature Communications | 2026-12-18 | Targeted delivery of selective BET inhibitors | https://www.nature.com/articles/s41467-026-80474-z
   > Nature Communications, Published online: 18 December 2026; doi:10.1038/s41467-026-80474-z Cancer treatments targeting BET proteins can be effective but are often limited by toxicity on healthy tissues. Here, the authors develop a prostate-specific membrane antigen-targeted BET inhibitor conjugate that selectively delivers and re-leases the drug in prostate cancer tumours, suppressing tumour…
   also: https://www.nature.com/articles/s41467-026-80605-6
@@ -143,33 +135,29 @@
 - 4.0 | news | 1 sources: Phys.org | 2026-12-18 | How a Pacific Ocean oscillation drives mangrove forest diebacks | https://phys.org/news/2026-12-pacific-ocean-oscillation-mangrove-forest.html
   > Mangrove forests along the Pacific Ocean rim are an important mitigating factor for, among other things, coastal erosion. Living in the immediate waters…
 
-## physics (73 stories)
-- 4.5 | preprint | 1 sources: arXiv physics.app-ph | 2026-12-18 | Parametric Amplification in Time-Varying Split-Ring Resonators via Exceptional Points of Degeneracy | https://arxiv.org/abs/2612.29197
-  > Time-varying metamaterials and metasurfaces have been proposed as a powerful platform for controlling electromagnetic wave-matter interactions. Their unique properties include strong nonlinear behavior, nonreciprocal wave propagation, energy exchange between electromagnetic fields and modulation sources, low-loss frequency conversion, and parametric gain which are not found in stationary media.…
-- 3.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-18 | EquaCert: Verifying Completeness Results for Quantum Circuits in Agda | https://arxiv.org/abs/2612.27300
-  > A set of circuit equations is complete if every equation between circuits with the same semantics follows from it, and minimal if no equation can be derived from the others. Proofs of these properties involve long case analyses that can span hundreds of pages, making the details hard to check by hand. To address this, we extend an existing Agda library into EquaCert, a framework that divides the…
-- 3.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-18 | A unified algebraic framework for quantum reference frames | https://arxiv.org/abs/2612.27338
-  > We present a simple unified algebraic framework that reproduces all current approaches to ideal quantum reference frames (QRFs) for $N$ particles on a line. The framework rests on three conceptual elements: (I) the degree of belief in an external structure, (II) the choice of quantum reference systems and the observables defined relative to them, as described from the perspective of a…
-- 3.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-18 | Spectral mechanisms of charging in a two-giant-atom waveguide quantum battery | https://arxiv.org/abs/2612.27833
-  > We investigate charging in a quantum battery of two giant atoms coupled to a finite-band coupled-resonator waveguide (CRW) in the single-excitation regime. Projecting the resolvent onto the atomic subspace decomposes the charger-to-battery transfer amplitude into bound-state poles, resonance poles, and a branch-cut contribution. The off-diagonal residues quantify each pole's contribution to…
+## physics (10 stories)
 - 2.5 | journal | 1 sources: Physical Review Letters | 2026-12-17 | Loss-Tolerant Quantum Correlations between Atomic and Photonic Qubits | http://link.aps.org/doi/10.1103/h874-cszl
   > Author(s): Leonardo Ruscio, Love A. Pettersson, Philip Thomas, Stefano Paesani, Olivier Morin, Anders S. Sørensen, and Gerhard Rempe Quantum physics forbids cloning of a qubit. Therefore, a qubit is irreversibly lost upon loss of the information carrier. To mitigate this physical loss, it has been proposed to distribute the logical information across an entangled set of physical qubits, some of…
+- 2.5 | journal | 1 sources: Physical Review Letters | 2026-12-17 | Observation of Pair Production of Longitudinally Polarized $Z$ Bosons in Four-Lepton Final State with the ATLAS Detector | http://link.aps.org/doi/10.1103/sbzy-wrhr
+  > Author(s): G. Aad et al. (ATLAS Collaboration) New results from the ATLAS experiment test the theory of electroweak symmetry breaking. [Phys. Rev. Lett. 137, 251802] Published Thu Dec 17, 2026
+- 2.5 | journal | 1 sources: Physical Review Letters | 2026-12-17 | Anomalous Evolution of Binding Energies Revealed and Explained by Direct Mass Measurements at the $N=126$ Shell Closure below $^{208}\mathrm{Pb}$ | http://link.aps.org/doi/10.1103/nfpy-9zjc
+  > Author(s): Daler Amanbayev et al. New mass measurements of heavy, neutron-rich nuclei uncover surprising anomalies in binding energies. [Phys. Rev. Lett. 137, 252501] Published Thu Dec 17, 2026
+- 2.5 | journal | 1 sources: Physical Review Letters | 2026-12-17 | Simultaneous $αβ$ Decay: A New Mode of Nuclear Instability | http://link.aps.org/doi/10.1103/76pc-tspc
+  > Author(s): W. Q. Zhang and C. Qi We propose simultaneous $αβ$ decay as a novel mode of nuclear instability that involves the strong and weak interactions in a single quantum transition. We develop a theoretical framework to predict its branching ratios and $α$-energy spectra, establishing exclusive and inclusive criteria based on w… [Phys. Rev. Lett. 137, 252502] Published Thu Dec 17, 2026
+- 2.5 | journal | 1 sources: Physical Review Letters | 2026-12-17 | AI-Accelerated Metallized $σ$-Bonding Screening for Discovering Phonon-Mediated Superconductors | http://link.aps.org/doi/10.1103/3ks4-64cq
+  > Author(s): Zechen Tang, Wen-Han Dong, Baochun Wu, Jian-Feng Zhang, Yuxiang Wang, Yang Li, Honggeng Tao, Qiyu Zeng, Chong Wang, Chen Si, Zhong-Yi Lu, Wenhui Duan, Tao Xiang, and Yong Xu The σ -bonding density of states serves as a new electronic-structure descriptor, making AI-driven screening for high-temperature superconductors more reliable. [Phys. Rev. Lett. 137, 256403] Published Thu Dec 17,…
 
-## materials (53 stories)
-- 4.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-18 | An Automated Multi-Source Framework for Constructing Domain-Specific Literature Corpora for AI-Driven Knowledge Extraction | https://arxiv.org/abs/2612.27564
-  > Literature-grounded AI systems, from retrieval-augmented generation to automated curation, depend on their acquisition stage, yet this stage is rarely specified or measured. We present an open, modular pipeline that builds a domain-specific full-text corpus and reports measurable metrics at every stage. Anchored queries from ten template families are issued to Crossref, arXiv, PubMed, and…
-- 4.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-18 | Micromorphic Theory for Wave Propagation in One-Dimensional Chiral Beams Incorporating Higher-Order Inertial Terms | https://arxiv.org/abs/2612.29094
-  > Chiral mechanical systems offer opportunities to control elastic waves in architected materials, yet the mechanisms linking microscale interactions to macroscopic chirality and dynamics remain insufficiently understood. Here, a higher-order micromorphic continuum framework is developed for wave propagation in one-dimensional chiral beams with granular microstructure. A granular micromechanics…
-- 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-18 | Comprehensive Characterization and Optoelectronic Significance of Ho3+ and Cr3+ Co-doped ZnAl2O4 Spinels | https://arxiv.org/abs/2612.27310
-  > The spinels ZnAl1.99-xHoxCr0.01O4 (with x=0, 0.001) were synthesized using a solid-state method, and various techniques were employed for their characterization. X-ray diffraction (XRD) analysis confirmed a cubic spinel structure with the Fd-3m space group for both spinels. The morphology and homogeneity of the chemical composition were identified through Scanning Electron Microscopy (SEM) and…
-- 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-18 | Experimental constraints on the thermodynamic response of quartz at multi-terapascal pressures | https://arxiv.org/abs/2612.27431
-  > Accurate equation-of-state measurements at multi-terapascal (TPa) pressures are essential for understanding matter under the extreme conditions relevant to giant-planet interiors, planetary formation and inertial-confinement fusion. Quartz (SiO2) is widely used as an impedance-matching standard, yet its shock and release response at multi-TPa pressures remains experimentally under-constrained.…
+## materials (3 stories)
+- 2.5 | journal | 1 sources: Nature Materials | 2026-12-18 | Ultrastrong light–matter coupling in materials | https://www.nature.com/articles/s41563-026-02811-3
+  > Nature Materials, Published online: 18 December 2026; doi:10.1038/s41563-026-02811-3 This Perspective reframes ultrastrong light–matter coupling as an intrinsic property of bulk solids, revealing how light–matter hybridization shapes excited and ground states and can enable the design of material phases and photonic functionalities.
+- 2.5 | journal | 1 sources: Nature Materials | 2026-12-18 | Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biosensor | https://www.nature.com/articles/s41563-026-02833-x
+  > Nature Materials, Published online: 18 December 2026; doi:10.1038/s41563-026-02833-x Detecting biomarkers at ultralow concentrations remains challenging with conventional biosensing approaches. A biosensor integrating spray-coated MXene nanosheets with a non-Hermitian platform detects exosomes derived from human gastric carcinoma and gastric epithelial cells at concentrations as low as 103…
+- 2.5 | journal | 1 sources: Nature Materials | 2026-12-18 | Supercurrent confined to edges in bulk-conducting SnTe(111) films | https://www.nature.com/articles/s41563-026-02824-y
+  > Nature Materials, Published online: 18 December 2026; doi:10.1038/s41563-026-02824-y An edge-dominated supercurrent is observed in SnTe(111)-based Josephson junctions through measurements of the critical supercurrent under applied magnetic fields. The critical supercurrent exhibits a clear sinusoidal dependence, in sharp contrast to conventional Fraunhofer patterns. A Josephson diode effect, in…
 
-## biology (71 stories)
+## biology (48 stories)
 - 4.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-18 | Differential associations between DNA methylation and longitudinal cortical structure in children and adolescents with and without ADHD | https://www.biorxiv.org/content/10.64898/2026.12.15.773731v1?rss=1
   > Background: Neuroimaging studies demonstrate cortical differences in children with ADHD, but the molecular mechanisms remain unclear. Extending prior work identifying 12 CpGs with varying longitudinal DNA methylation (DNAm) across ADHD outcomes, we examined whether associations between DNAm and regional cortical change differ by ADHD status. Methods: Seventy-nine youth (9.5-11.9 years, 43% ADHD)…
-- 4.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-17 | Electrotonic structure and synapse arrangement across Drosophila visual neurons | https://www.biorxiv.org/content/10.64898/2026.12.16.774666v1?rss=1
-  > Circuit models built from connectomes usually treat a neuron as one unit. Whether this is justified depends on how far a locally elicited voltage spreads through the neuron, and on how far its output synapses lie from its input synapses. We measure the first by the compartmentalization of a passive cable model, a value between 0 (compact) and 1. We measure the second by a mixing length, the…
 - 4.5 | journal | 1 sources: eLife | 2026-12-18 | Limitations of pupil diameter as a proxy for modes of locus coeruleus activity | https://elifesciences.org/articles/112525
   > The locus coeruleus-norepinephrine (LC-NE) system plays multiple roles in higher brain function that are thought to depend on its mode of activation, which reflects relationships between baseline and evoked activation levels. These relationships are evident in both single-unit LC activity and proposed physiological proxies of LC-NE activity, such as pupil size. Here, we used measurements in awake…
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-18 | Psychedelics flatten the brain's energy landscape | https://www.biorxiv.org/content/10.64898/2026.12.11.773331v1?rss=1
@@ -177,28 +165,29 @@
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-18 | Free choice modulates the neural dynamics of reward-based learning in humans | https://www.biorxiv.org/content/10.64898/2026.12.17.775046v1?rss=1
   > A sense of control over one's actions contributes to well-being, yet the neural dynamics underlying the interaction between choice and reward processing remain unclear. Previous computational and behavioural studies have suggested that free choice enhances positive reward prediction errors (RPEs), generating a "free-choice premium" for freely selected options. Here, using magnetoencephalography…
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-18 | Effects of distraction and interruption on auditory working memory across the adult lifespan | https://www.biorxiv.org/content/10.64898/2026.12.18.775091v1?rss=1
-  > Everyday listening often requires some information to be held in mind while being exposed to other sounds. Some of these sounds must be ignored (distraction),…
+  > Everyday listening often requires some information to be held in mind while being exposed to other sounds. Some of these sounds must be ignored (distraction), whereas others require a response (interruption). Older adults are thought to be particularly vulnerable to such external interference, but whether this vulnerability extends to auditory working memory remains unclear. Here we examined how…
+- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-18 | Sleep in a premature aging mouse model | https://www.biorxiv.org/content/10.64898/2026.12.11.773243v1?rss=1
+  > The quality of circadian rhythms and sleep deteriorate in the course of aging, inducing alterations in the overall behavior and physiology of an organism. In…
 
-## health (179 stories)
+## health (109 stories)
 - 5.5 | preprint | 1 sources: medRxiv (all) | 2026-12-18 | Tonsillectomy and Adenoidectomy in the Brazilian Public Health System, 2015-2025: Pandemic Collapse, Record Recovery, and Persistent Regional Inequality | https://www.medrxiv.org/content/10.64898/2026.12.17.26370759v1?rss=1
   > Introduction: Nationwide data on tonsillectomy and adenoidectomy in the Brazilian Unified Health System (SUS) after the COVID-19 pandemic are lacking. Methods: Ecological time-series study of all SUS admissions for adenoidectomy, tonsillectomy, or both, from 2015 to 2025 (Hospital Information System). Rates per 100,000 inhabitants were analyzed by Prais-Winsten regression adjusted for 2020-2021;…
-- 5.5 | preprint | 1 sources: medRxiv (all) | 2026-12-17 | Acquaintance Referral Can Reduce Time Required for Vaccine Efficacy Trials | https://www.medrxiv.org/content/10.64898/2026.12.15.26370257v1?rss=1
-  > The Coalition for Epidemic Preparedness Innovation (CEPI) aims to have new vaccines available within 100 days of the next pandemic pathogen. However, the Phase III trials for COVID-19 vaccines took 75 days or more. Therefore, novel methods are needed to reduce the time required for vaccine efficacy (VE) trials. Here, we propose trial participant recruitment methods that exploit the friendship…
-- 5.5 | preprint | 1 sources: medRxiv (all) | 2026-12-17 | A Community-Based Dyadic Tai Chi with Music Program for People Living with Dementia and Their Family Caregivers: A Mixed-Methods Feasibility and Acceptability Study | https://www.medrxiv.org/content/10.64898/2026.12.14.26370432v1?rss=1
-  > Background: Community-based dyadic interventions that simultaneously support people living with dementia (PLWD) and their family caregivers remain limited. This pilot study evaluated the feasibility, acceptability, participant responsiveness to the intervention in terms of health outcomes, and implementation-related factors of an 8-week Community-Based Dyadic Tai Chi with Music (CDTCM) program…
-- 4.5 | journal | 1 sources: The Lancet | 2026-09-24 | [Comment] Healthy donor faecal microbiota transplantation in irritable bowel syndrome: interpreting negative findings | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01815-5/fulltext?rss=yes
-  > Irritable bowel syndrome (IBS) is a chronic disorder characterised by abdominal pain or discomfort and altered bowel habits, arising from multiple pathophysiological mechanisms involving dysregulation of the gut–brain axis. Despite advances in understanding IBS pathogenesis, treatment remains largely empirical and symptom-directed, and there are few disease-modifying therapies.1,2
-  also: https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01424-8/fulltext?rss=yes
-- 4.5 | journal | 1 sources: The Lancet | 2026-12-09 | [Comment] Ending violence against women: focusing on early intervention and prevention with boys and men | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02405-0/fulltext?rss=yes
-  > The 16 Days of Activism Against Gender-Based Violence highlights the global burden of men's violence against women and girls.2 Despite decades of investment in victim support, criminal justice responses, and public awareness campaigns, violence against women remains widespread,18 with major effects on the health of women and girls.1,19 Victim-survivors bear much of the burden of seeking safety…
-- 4.5 | journal | 1 sources: The Lancet | 2026-12-19 | [Correspondence] Results of the COAST and ShORe trials of sozinibercept (OPT-302) | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02444-X/fulltext?rss=yes
-  > Clinical trial results are scientifically valuable, even when trials fail to show efficacy. The phase 3 COAST (NCT04757636) and ShORe (NCT04757610) trials…
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-18 | The Mindfulness and Self-Compassion Program for Caregivers of People with Dementia: Outcomes and Reflections from an Open Pilot | https://www.medrxiv.org/content/10.64898/2026.12.16.26370676v1?rss=1
-  > Background/Objectives: Caregivers of people living with dementia face numerous challenges navigating the neuropsychiatric symptoms of their care recipient's…
+  > Background/Objectives: Caregivers of people living with dementia face numerous challenges navigating the neuropsychiatric symptoms of their care recipient's dementia. Few proven behavioral interventions focus on helping caregivers manage stress associated with neuropsychiatric symptoms. Methods: We developed the Mindful and Self-Compassionate Care Program (MASC) and conducted a NIH stage 1A mixed…
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-18 | Developmental and hormonal moderation of phenotypic associations with autism polygenic risk scores in an ancestrally diverse adolescent cohort: a phenome-wide association study | https://www.medrxiv.org/content/10.64898/2026.12.16.26370419v1?rss=1
-  > Background Autism is diagnosed more often in boys, but autism-associated traits may become more prominent in females during adolescence. Whether this reflects…
+  > Background Autism is diagnosed more often in boys, but autism-associated traits may become more prominent in females during adolescence. Whether this reflects genetic predisposition, pubertal change, or both is unclear. We examined how sex, pubertal stage and sex hormones shape the phenotypic expression of polygenic predisposition to autism (common genetic variation) during adolescence. Methods…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-18 | Impact of Botswana's 2-dose HPV vaccination program on HPV prevalence among women with HIV, 2023-2024 | https://www.medrxiv.org/content/10.64898/2026.12.16.26370145v1?rss=1
+  > In 2015, Botswana introduced 2-dose quadrivalent (4vHPV) human papillomavirus (HPV) vaccination for girls aged 9-13 years. We assessed HPV vaccine impact among sexually experienced women living with HIV (WLHIV) aged 18-22 years using repeat cross-sectional studies conducted in 2019-2020 and 2023-2024 (first vaccinated cohort). Participants self-reported demographic, vaccination, and behavioral…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-18 | CueCut: Non-Generative Event-Based Retrieval for Efficient Clinical Information Extraction from Longitudinal Health Records | https://www.medrxiv.org/content/10.64898/2026.12.16.26369860v1?rss=1
+  > Background. Extracting information from longitudinal electronic health records (EHRs) remains challenging. Conventional retrieval relies on fixed-size text chunks, while large language models (LLMs) repeatedly reprocess extensive documentation at substantial cost. We developed CueCut, a non-generative retriever that converts clinical narratives into structured, dated events for repeated retrieval…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-18 | Club-like epithelial enrichment of a ferro-aging gene signature in prostate adenocarcinoma, with FRG-relative prognostic gain comparable to senescence | https://www.medrxiv.org/content/10.64898/2026.12.17.26370636v1?rss=1
+  > Ferroptosis-aging ("ferro-aging") gene programs have been proposed as shared transcriptional states across tissues. Their cell-type context and prognostic…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-18 | Groundworkers: a composable architecture for vocabulary reasoning in OMOP | https://www.medrxiv.org/content/10.64898/2026.12.17.26370732v1?rss=1
+  > Objectives: Working with standardised clinical data requires specialist expertise in clinical terminology, data representation and research methodology. We…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-18 | Predictive performance and anatomical concordance of deep learning for obstructive sleep apnea screening using lateral cephalograms | https://www.medrxiv.org/content/10.64898/2026.12.16.26370713v1?rss=1
+  > Obstructive sleep apnea (OSA) is a common sleep disorder but is largely undiagnosed. In East Asian populations, craniofacial anatomy is a major contributor to…
 
-## energy (18 stories)
+## energy (16 stories)
 - 3.0 | news | 1 sources: Electrek | 2026-12-18 | Rivian says R2 is coming to Canada in mid-2027, still without a price | https://electrek.co/2026/12/18/rivian-r2-canada-mid-2027-price-tariff/
   > Rivian has put a rough date on the R2’s Canadian launch: mid-2027. Chief Software Officer Wassym Bensaid shared the timing on X today. What he didn’t share is a price. And with Canada charging a 25% tariff on US-built cars, that’s the number that matters most. more…
 - 3.0 | news | 1 sources: Electrek | 2026-12-18 | Janus battery-swap system for electric semi trucks gets government funding | https://electrek.co/2026/12/18/janus-battery-swap-system-for-electric-semi-trucks-gets-government-funding/
@@ -210,29 +199,19 @@
 - 1.0 | news | 1 sources: Electrek | 2026-12-18 | BMW drops another gas car as its Neue Klasse EVs roll out | https://electrek.co/2026/12/18/bmw-drops-another-gas-car-neue-klasse-evs-roll-out/
   > BMW is making more changes to its lineup as it prepares for a new generation of vehicles, with another gas-powered model now being phased out. more…
 
-## space (38 stories)
-- 4.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-18 | NEEDLES: a Sampler for Extremely Multimodal Posteriors with Application to Transit Timing Variations and Beyond | https://arxiv.org/abs/2612.28859
-  > Transit timing variations are well known to be difficult to fit due to the extremely multimodal posteriors in high-dimensional parameter space. The challenging geometry of these complex distributions requires a new sampling algorithm capable of identifying widely separated modes. This paper aims to develop an effective sampling algorithm that can easily handle the fitting of spiky multimodal…
+## space (16 stories)
 - 4.0 | institute | 1 sources: ESA top news | 2026-12-18 | Evidence stacks up: Webb details some of first stars to form | https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form
   > Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that…
-- 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-18 | Wrong Period Detections in Gaia DR4 Astrometric Time Series: Anticipating Scanning-Law Aliases in Periodogram Searches for Astrometric Companions | https://arxiv.org/abs/2612.27324
-  > \textit{Gaia} DR4 epoch astrometry enables the discovery of unseen companions from planets to stellar-mass black holes, and has already yielded thousands of exoplanet candidates. Given the data volume, inspecting each time series individually is mostly unfeasible, meaning we must rely on period-search pipelines normally consisting of a periodogram. However, wrong period detections could bias…
-- 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-18 | Coupled Formation and Evolution of Debris Disks Around an Oblate Moon: Viscous Fronts, Tilt Damping, and the Iapetus Ridge | https://arxiv.org/abs/2612.28103
-  > We model a debris ring that forms inclined around an oblate moon, spreads under its own viscosity, and has its tilt wound and damped by the nodal precession of the moon's $J_2$, and we apply it to the equatorial ridge of Iapetus. Surface density, velocity dispersion, and tilt are evolved together, and the outcome is set by the ratio of the time the debris takes to reach the moon to the time the…
-- 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-18 | Building Artificial Neural Networks to determine family membership of dark inner Main Belt families | https://arxiv.org/abs/2612.28291
-  > Identification of Main Belt asteroid families is challenged by the increasing volume and diversity of available data that traditional clustering algorithms such as the Hierarchical Clustering Method (HCM) are not optimised to exploit. We introduce a set of Multi-Layer Perceptron Artificial Neural networks (ANNs) as alternatives to the HCM in tackling the asteroid classification problem. We…
+- 3.0 | news | 1 sources: Space.com | 2026-12-18 | NASA tests SkyFall Mars helicopters in wind tunnel ahead of daring midair deployment (video) | https://www.space.com/technology/aerospace/nasa-tests-skyfall-mars-helicopters-in-wind-tunnel-ahead-of-daring-midair-deployment-video
+  > SkyFall aims to take the Ingenuity helicopter's design to soar further on Mars, with three helicopters soaring in Red Planet skies.
+- 3.0 | news | 1 sources: Space.com | 2026-12-18 | The James Webb Space Telescope is finally leading astronomers to the universe's first stars | https://www.space.com/astronomy/james-webb-space-telescope/the-james-webb-space-telescope-is-finally-leading-astronomers-to-the-universes-first-stars
+  > The James Webb Space Telescope has observed a "pristine" galaxy unspoiled by heavy elements, leading scientists closer to the first stars born just 100 million years after the Big Bang.
+- 3.0 | news | 1 sources: Space.com | 2026-12-18 | A precursor to the building blocks of life has turned up in the atmosphere of Saturn's moon Titan | https://www.space.com/astronomy/saturn/a-precursor-to-the-building-blocks-of-life-has-turned-up-in-the-atmosphere-of-saturns-moon-titan
+  > Saturn's largest moon Titan is the only moon in the solar system known to have an atmosphere, and ALMA has found some chemistry essential to life going on there.
+- 3.0 | news | 1 sources: The Planetary Society | 2026-12-18 | Destinations galore | https://www.planetary.org/the-downlink/destinations-galore
+  > BepiColombo successfully separates around Mercury, and the Hera mission team shares what they’ve found around the asteroid Dimorphos.
 
-## audio (20 stories)
-- 6.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-18 | MMAX-ja: A Japanese Audio Benchmark that Localizes, Extends, and Audits Its Source Benchmarks | https://arxiv.org/abs/2612.28201
-  > Standard benchmarks broadly evaluate large audio-language models (LALMs). However, regional audio understanding falls outside their scope. This paper proposes MMAX-ja, a Japanese audio understanding benchmark suite that extends MMAU, MMAU-Pro, and MMAR with regional sounds. MMAX-ja localizes the three benchmarks into Japanese (7305 items) to test universal audio understanding, and extends them…
-- 6.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-18 | Music Emotion Recognition Using Interpretable MIDI Features: An Empirical Study of 6,000 XMIDI Files | https://arxiv.org/abs/2612.28653
-  > Background: Music conveys emotions such as joy, sadness and fear, and machine learning can help recognise them for music recommendation, film scoring and music generation. However, many models work on audio, where the musical cues behind a prediction are hard to identify. MIDI files record notes, timing, loudness and instruments directly, making interpretable analysis possible. This study…
-- 6.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-18 | Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech | https://arxiv.org/abs/2612.28911
-  > Full-duplex voice agents need sub-second interruption handling alongside multi-second reasoning and tool use. Project Alicization implements ALICE, a modular voice runtime that drafts speech speculatively, holds external writes until the user yields the floor, and delegates longer jobs to Claude Code or Codex over the Agent Client Protocol (ACP). On Full-Duplex-Bench (FDB v1-v3), ALICE-Live…
-- 4.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-18 | Complete audio-to-lead-sheet transcription using modular and end-to-end approaches on the new SheetSage-A2LS dataset | https://arxiv.org/abs/2612.28192
-  > Lead sheets compactly represent a song's melody, chords, and lyrics, yet no existing systems transcribe them completely. We introduce Audio-to-Lead-Sheet (A2LS) transcription, the task of transcribing melody notation, chords, and syllable-aligned lyrics from audio in a single pipeline. We also present SheetSage-A2LS, a dataset containing 5,919 popular music clips (37.5 hours) with real recordings…
-
-## music (108 stories)
+## music (107 stories)
 - 6.0 | news | 1 sources: KVR Audio effects news | 2026-12-18 | Digital Brain Instruments Christmas Sale - Up to 70% | https://www.kvraudio.com/news/digital-brain-instruments-christmas-sale---up-to-70-70684?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70684
   > Digital Brain Instruments has announced an XMas Sale. Until January 4th you can get all their audio tools at reduced prices up to 75% off: Spacelab | User Interface Sounds Designer $49.50 $99 Voxpat Pro | Creature, Monster & Robotic Sounds Designer $74.50 $149 Transformer | Creative Audio Morphing & Processing $59.50 $119 Multiplex Vocoder 3 | Your favourite VST synths as vocoders $34.50 $69…
 - 6.0 | news | 1 sources: Rekkerd | 2026-12-18 | Analog Noise and Polaris by Samples From Mars | https://rekkerd.org/analog-noise-and-polaris-by-samples-from-mars/
@@ -261,27 +240,22 @@
   > ZAL Delay is a stereo delay plug-in that lets you give successive echoes different effects. With REPEAT FX, the first echo can jump an octave, the second can…
   also: https://www.kvraudio.com/product/zal-saturator-by-zonatek-audio-labs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42589 https://www.kvraudio.com/product/zal-limiter-by-zonatek-audio-labs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42587
 
-## culture (102 stories)
+## culture (93 stories)
 - 5.0 | news | 1 sources: Mashable | 2026-12-18 | U.S. AI chips could get mandatory location tracking, says Lutnick | https://mashable.com/tech/howard-lutnick-nvidia-hearing-congress-testimony
   > U.S. Secretary of Commerce Howard Lutnick testified to Congress about his handling of Nvidia AI chip export restrictions.
+- 4.5 | news | 2 sources: Rolling Stone; IndieWire | 2026-12-18 | ‘Frisco King’ Review: Taylor Sheridan Unleashes (Samuel L. Jackson) on the Suburbs | https://www.indiewire.com/criticism/shows/frisco-king-review-samuel-l-jackson-taylor-sheridan-series-1235237380/
+  > In an official spinoff of "Tulsa King" and an unofficial continuation of "Taylor Sheridan Complains About City Folk," Samuel L. Jackson plays an aging gangster looking to start a new hustle in the highly fleeceable fringes of Dallas, Texas.
+  also: https://www.rollingstone.com/product-recommendations/lifestyle/where-to-watch-frisco-king-paramount-plus-1235679429/
 - 3.0 | news | 1 sources: Mashable | 2026-12-18 | Nvidias quarterly report arrived late, and it came with big warnings for investors | https://mashable.com/tech/nvidia-q3-2026-quaterly-report-warnings-for-investors
   > In its Q3 quarterly report, Nvidia warned investors about some notable risks that could impact the company's performance in the year to come.
 - 3.0 | news | 1 sources: Polygon | 2026-12-19 | 26 Marvel Heroes ‘Avengers: Doomsday’ Left on the Sidelines | https://www.polygon.com/avengers-doomsday-missing-marvel-characters/
   > From Hawkeye and Moon Knight to Vision and the Eternals, here is every major Marvel hero missing from Avengers: Doomsday and why they sat it out.
-- 3.0 | news | 1 sources: Rolling Stone | 2026-12-17 | Watch Elton John Bring Out Lola Young for Surprise ‘Don’t Go Breaking My Heart’ Duet in London | https://www.rollingstone.com/music/music-news/elton-john-lola-young-perform-dont-go-breaking-my-heart-1235678715/
-  > The Rocket Man, an early champion of the “Messy” singer, welcomed Young onstage during his Spotify Billion Club concert
 - 3.0 | news | 1 sources: Mashable | 2026-12-18 | All life runs on this molecule. NASAs asteroid sample holds its pieces. | https://mashable.com/science/osiris-rex-bennu-asteroid-reveals-atp-phosphorus-chemistry
   > Rocks NASA brought back from asteroid Bennu hold phosphate chains like the ones cells use for energy, a first for any space material.
 - 3.0 | news | 1 sources: Mashable | 2026-12-18 | OpenAIs Dots are now available on the Apple Watch | https://mashable.com/tech/openai-dots-apple-watch
   > OpenAI has launched its first app for the Apple Watch, allowing you to talk to your Dot agent directly from the watch.
 
-## film (70 stories)
-- 6.0 | news | 3 sources: Rolling Stone; The Hollywood Reporter; IndieWire | 2026-12-18 | ‘Frisco King’ Review: Taylor Sheridan Unleashes (Samuel L. Jackson) on the Suburbs | https://www.indiewire.com/criticism/shows/frisco-king-review-samuel-l-jackson-taylor-sheridan-series-1235237380/
-  > In an official spinoff of "Tulsa King" and an unofficial continuation of "Taylor Sheridan Complains About City Folk," Samuel L. Jackson plays an aging gangster looking to start a new hustle in the highly fleeceable fringes of Dallas, Texas.
-  also: https://www.rollingstone.com/product-recommendations/lifestyle/where-to-watch-frisco-king-paramount-plus-1235679429/ https://www.hollywoodreporter.com/tv/tv-news/where-to-watch-frisco-king-season-1-tulsa-king-spinoff-free-1236779736/
-- 4.0 | news | 3 sources: Rolling Stone; Variety; The Hollywood Reporter | 2026-12-18 | Justin Timberlake Was ‘Hurt’ by Britney Spears Writing About Her Abortion: ‘We Both Agreed We’d Never Talk About It’ and Then It Got ‘Weaponized Against Me’ | https://variety.com/2026/music/news/justin-timberlake-hurt-britney-spears-abortion-memoir-1236976371/
-  > SPOILER ALERT: The following story contains details from Episode 3 of “Timberlake,” now streaming on Apple TV. Justin Timberlake was caught off guard when he learned that Britney Spears had written about her abortion in her 2023 memoir “The Woman in Me.” In the third epsiode of the Apple TV docuseries about his life, “Timberlake,” […]
-  also: https://www.rollingstone.com/music/music-news/justin-timberlake-britney-spears-abortion-memoir-hurt-him-1235676764/ https://www.hollywoodreporter.com/music/film-tv-music-news/justin-timberlake-responds-britney-spears-abortion-1236775969/
+## film (54 stories)
 - 3.0 | news | 1 sources: The Hollywood Reporter | 2026-12-18 | Here’s What Meta Unveiled at the 2026 Connect Conference: VR Glasses, New AI Glasses Styles and Personal AI Agent “Muse” | https://www.hollywoodreporter.com/lifestyle/shopping/meta-connect-2026-news-vr-glasses-personal-ai-agent-muse-1236780401/
   > Meta’s annual two-day event recently concluded its 13th iteration.
 - 3.0 | news | 1 sources: The Hollywood Reporter | 2026-12-18 | No ‘Dunesday,’ No Problem: 2027 Box Office Forecast to Hit $35B | https://www.hollywoodreporter.com/movies/movie-news/2027-box-office-forecast-to-hit-35-billion-1236779967/
@@ -289,6 +263,12 @@
 - 2.5 | news | 2 sources: Variety; Rolling Stone | 2026-12-18 | Here’s How to Watch 2026-2027 NCAA College Football Playoff Live Online | https://variety.com/2026/shopping/news/how-to-watch-2026-2027-ncaa-college-football-playoff-live-online-1236976266/
   > The post-season is finally here! The 2026-2027 NCAA College Football Playoff officially kicks off with its first big weekend of games. Starting on Friday, Dec. 18, the first game of the CFP is No. 9-ranked Indiana Hoosiers (11-2) vs. No. 8-ranked BYU Cougars (10-2) at LaVell Edwards Stadium in Provo, Utah, with a start time […]
   also: https://variety.com/2026/shopping/news/how-to-watch-cfp-2026-indiana-vs-byu-live-online-free-1236977075/ https://www.rollingstone.com/tv-movies/tv-movie-news/stream-college-football-playoff-games-online-free-2026-2027-1235676616/
+- 2.5 | news | 2 sources: Variety; Rolling Stone | 2026-12-18 | Kendrick Lamar, Dave Free Drop Out as Producers of New Movie From ‘South Park’ Creators Trey Parker and Matt Stone | https://variety.com/2026/film/news/kendrick-lamar-dave-free-exit-movie-south-park-trey-parker-matt-stone-1236979241/
+  > Kendrick Lamar and Dave Free have exited their roles as producers of a much-anticipated movie from “South Park” creators Trey Parker and Matt Stone. The project was first announced in 2022, with Lamar and Free‘s pgLang teaming with Stone and Parker‘s Park County banner to produce a new feature film for Paramount. Production was set […]
+  also: https://www.rollingstone.com/tv-movies/tv-movie-news/kendrick-lamar-dave-free-movie-south-park-creators-1235680092/
+- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-18 | ‘The Odyssey,’ ‘Michael’ and ‘The Devil Wears Prada 2’ Land Costume Designers Guild Nominations | https://variety.com/2026/artisans/awards/costume-designers-guild-nominations-full-list-2027-1236978572/
+  > The Costume Designers Guild has announced nominations for the 29th Costume Designers Guild Awards. “The Odyssey,” “Michael,” “The Devil Wears Prada 2″ and “La Bola Negra” are among the titles landing noms. Ellen Mirojnick landed her 11th nomination for her work on “The Odyssey.” Mirojnick, whose credits include “Oppenheimer,” “Basic Instinct” and “Fatal Attraction,” has […]
+  also: https://www.hollywoodreporter.com/movies/movie-news/costume-designers-guild-awards-nominations-digger-avengers-1236779878/
 
 ## other (5 stories)
 - 1.0 | news | 1 sources: Atlas Obscura | 2026-12-18 | The Top 10 Foods of 2026 | https://www.atlasobscura.com/articles/the-top-10-foods-of-2026

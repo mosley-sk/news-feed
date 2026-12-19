@@ -1,4 +1,4 @@
-# tech — 2026-12-19 (Tokyo) — 113 items
+# tech — 2026-12-19 (Tokyo) — 126 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-18 | Behind the Blog: Internet Road Rage | https://www.404media.co/behind-the-blog-internet-road-rage/
@@ -24,6 +24,7 @@
 - news | Hacker News (200+ points) | 2026-12-18 | Long Live Anna's Archive | https://murugappan.com/long-live-annas-archive/
 - news | Hacker News (200+ points) | 2026-12-18 | Contabo got pwned. How bad is it? They'd like to know too | https://chalmovsky.com/posts/contabo
 - news | Hacker News (200+ points) | 2026-12-18 | The Future of Libjpeg-Turbo | https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959
+- news | Hacker News (200+ points) | 2026-12-18 | Run Gemma 4 faster on desktop with new LiteRT accelerators | https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/
 - news | Hacker News (200+ points) | 2026-12-18 | GPT‑Live‑1.2 with full-duplex video | https://openai.com/index/introducing-gpt-live-1-2/
 - news | Hacker News (200+ points) | 2026-12-18 | Anthropic's Rattle Language | https://github.com/anthropics/rattle
 - news | Hacker News (200+ points) | 2026-12-18 | Gemini Helium | https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
@@ -38,7 +39,10 @@
 - news | Hacker News (200+ points) | 2026-12-18 | GTA VI Now Playable at 30 FPS on Linux | https://portwatch-vi.xyz/
 - news | Hacker News (200+ points) | 2026-12-18 | Immich v4.0 | https://immich.app/blog/v4.0.0-release
 - news | Hacker News (200+ points) | 2026-12-18 | Three bugs in Anthropic's verified Rattle parser | https://modulovalue.com/blog/bugs-in-a-verified-parser/
+- news | Hacker News (200+ points) | 2026-12-19 | Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook | https://weirdware.io/aurora/cyberpunk-performance.html
 - news | Hacker News (200+ points) | 2026-12-19 | Expanding our safeguards on AI research | https://www.anthropic.com/news/expanding-safeguards-ai-research
+- news | Hacker News (200+ points) | 2026-12-19 | Ask HN: How can one help improve open models? | https://news.ycombinator.com/item?id=50960937
+- news | Hacker News (200+ points) | 2026-12-19 | “Reject all” didn’t stop tracking on popular websites where the click worked | https://opendingo.com/research/2026-11-popular-websites
 - news | IEEE Spectrum | 2026-12-18 | Powering Progress With Renewable Energy | https://spectrum.ieee.org/wei-jen-lee-renewable-energy
 - blog | OpenAI news | 2026-12-18 | Market beyond your means | https://openai.com/index/market-beyond-your-means
 - blog | OpenAI news | 2026-12-18 | From better models to faster inference with Etched | https://openai.com/index/faster-inference-with-etched
@@ -98,11 +102,18 @@
 - news | Techmeme | 2026-12-19 | Some CEOs are hiring negotiators and printing crucial records on paper amid rising hacks; CrowdStrike says AI-assisted hacks surged 91x from July to November (Wall Street Journal) | https://www.techmeme.com/261219/p2#a261219p2
 - news | Techmeme | 2026-12-19 | Research: AI-related stocks make up 34% of the average US retail investor's portfolio, raising fears an AI slowdown could hurt consumers and the wider economy (Harriet Clarfelt/Financial Times) | https://www.techmeme.com/261219/p3#a261219p3
 - news | Techmeme | 2026-12-19 | Report: Alibaba's AI annualized recurring revenue surpassed ~$4.47B, hitting its FY target three months early, driven by revenue from its HappyWan video model (Ann Cao/South China Morning Post) | https://www.techmeme.com/261219/p4#a261219p4
+- news | Techmeme | 2026-12-19 | Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature (Cristina Criddle/Financial Times) | https://www.techmeme.com/261219/p5#a261219p5
+- news | Techmeme | 2026-12-19 | PE firm Haveli Investments agrees to acquire and take private Montreal-based Tecsys, which sells healthcare and distribution supply chain software, for ~$621M (Josh Scott/BetaKit) | https://www.techmeme.com/261219/p6#a261219p6
+- news | Techmeme | 2026-12-19 | Indeed: US and UK software jobs mentioning agentic AI rose from ~5% in January to ~12.5% in November; such roles often offer higher salaries across industries (Clara Murray/Financial Times) | https://www.techmeme.com/261219/p7#a261219p7
+- news | Techmeme | 2026-12-19 | A profile of CoreWeave, which pays ~$850M in quarterly interest, lost $709M in Q3, and plans to spend up to $39B this fiscal year, 3x its expected revenue (Rob Copeland/New York Times) | https://www.techmeme.com/261219/p8#a261219p8
+- news | Techmeme | 2026-12-19 | A look at Micron's planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment (CNBC) | https://www.techmeme.com/261219/p9#a261219p9
 - news | The Register | 2026-12-18 | Anthropic offers scientists $100 million to find out whether its AI is talking nonsense | https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779
 - news | The Register | 2026-12-18 | If Google can turn off AI Overviews for school kids, what about the rest of us? | https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788
 - news | The Register | 2026-12-18 | Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop | https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773
 - news | The Register | 2026-12-18 | Open-weight models as good as frontier LLMs for diagnosing outages | https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820
 - news | The Register | 2026-12-18 | Perplexity's new agent collaborates with a medley of models | https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816
+- news | The Register | 2026-12-19 | British space worms splash down to help long-term space missions | https://www.theregister.com/science/2026/12/19/british-space-worms-splash-down-to-help-long-term-space-missions/5317706
+- news | The Register | 2026-12-19 | Never-before-seen cyberweapon used in US water system attacks | https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848
 - news | The Verge | 2026-12-18 | 007 First Light is getting a sequel | https://www.theverge.com/entertainment/1059072/007-first-light-sequel
 - news | The Verge | 2026-12-18 | Amazon’s latest streaming sticks are over 50 percent off right now | https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale
 - news | The Verge | 2026-12-18 | Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday | https://www.theverge.com/games/1059335/vampire-survivors-party-poncle
@@ -114,3 +125,5 @@
 - news | Wired | 2026-12-18 | Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case | https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/
 - news | Wired | 2026-12-19 | Vevor Coupon Codes & Discounts for January 2027 | https://www.wired.com/story/vevor-promo-code/
 - news | Wired | 2026-12-19 | DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027 | https://www.wired.com/story/dazn-promo-code/
+- news | Wired | 2026-12-19 | The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing | https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing/
+- news | Wired | 2026-12-19 | I Spent Months in Strutt’s Smart Wheelchair. Here’s What It’s Actually Like | https://www.wired.com/story/i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually-like/

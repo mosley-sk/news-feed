@@ -1,4 +1,4 @@
-# world — 2026-12-19 (Tokyo) — 119 items
+# world — 2026-12-19 (Tokyo) — 149 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-18 | Boat sinks off Italy’s Lampedusa killing at least 15 migrants | https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss
@@ -50,6 +50,22 @@
 - news | Al Jazeera | 2026-12-19 | ‘Shielding families from collapse’: Yemeni women take on low-paid jobs | https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss
 - news | Al Jazeera | 2026-12-19 | MLS Cup: Vancouver Whitecaps beat New England 1-0 to win first title | https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer?traffic_source=rss
 - news | Al Jazeera | 2026-12-19 | Who is David Lisnard, the Cannes mayor shaking up French presidential race? | https://www.aljazeera.com/news/2026/12/19/who-is-david-lisnard-the-cannes-mayor-shaking-up-french-presidential-race?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Hull City under investigation by regulator over stadium security disclosure | https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | ‘My son struggles to breathe’: Sudan’s displaced face medicine shortages | https://www.aljazeera.com/features/2026/12/19/my-son-struggles-to-breathe-sudans-displaced-face-medicine-shortages?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | ‘I just want my son’: Families of Indian miners reject compensation offer | https://www.aljazeera.com/video/newsfeed/2026/12/19/i-just-want-my-son-families-of-indian-miners-reject-compensation-offer?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Thousands of Arab nomads expelled from Niger seek refuge in Nigeria | https://www.aljazeera.com/video/newsfeed/2026/12/19/thousands-of-arab-nomads-expelled-from-niger-seek-refuge-in-nigeria?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | UN extends peacekeeping mission in DR Congo for a year | https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Diaz scores to put Bayern back on the winning trail against Bremen | https://www.aljazeera.com/sports/2026/12/19/bayern-munich-werder-bremen-bundesliga-luis-diaz-dalot-upamecano?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | White House accused of ‘bypassing Congress’ in $6bn arms sale to Israel | https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Amid the rubble, Gaza’s ‘red gold’ strawberries grow again | https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Somali refugees in the US face deportation under new plans | https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Israeli army shuts roads, tightens restrictions across occupied West Bank | https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Israel launches large-scale ‘military operation’ in occupied West Bank | https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | ‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria | https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Trump threatens to pull US troops from South Korea over trade deficit | https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Powerful floods leave 11 dead and more missing in Ecuador | https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Israeli air attack on central Gaza kills mother and her teenage daughter | https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss
+- news | BBC Asia | 2026-12-19 | I make unsettling, spiky outfits out of the tools I used as a child labourer | https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-18 | US man who faced nine execution dates told by judge he can walk free from court | https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-18 | Black man stopped by police nearly a dozen times wins landmark Canada court case | https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-18 | Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial | https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss
@@ -66,10 +82,13 @@
 - news | BBC World | 2026-12-19 | Japan approves major defence spending boost in response to 'strong sense of crisis' | https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-19 | Release of new Epstein files face uncertain path even with new law, legal experts say | https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-19 | Fiji extends state of disaster as El Niño fuels severe drought | https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-19 | US says thousands of Somali refugees could be deported | https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-19 | Chinese premiere of Dune: Part Three cancelled | https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-18 | China warns Japan to 'stop crossing the line' on Taiwan | https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-18 | Germany calls for 'safe sea routes' amid Ukraine, Iran wars | https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-18 | What'll happen with Epstein files after Congress overrides Trump veto? | https://www.dw.com/en/what-ll-happen-with-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-18 | What will happen to Epstein files after Congress overrides Trump veto? | https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-19 | Viktor Orban weaved a repressive web of state surveillance in Hungary | https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-18 | At least 16 women and children drown in migrant shipwreck off Lampedusa | https://www.france24.com/en/italy/20261218-at-least-15-women-and-children-drown-in-migrant-shipwreck-off-lampedusa
 - news | France 24 | 2026-12-18 | Congress overrides Trump's veto of the Epstein bill - what happens now? | https://www.france24.com/en/americas/20261218-congress-overrides-trump-s-veto-of-the-epstein-bill-what-happens-now
 - news | France 24 | 2026-12-18 | The news stories we loved in 2026 | https://www.france24.com/en/tv-shows/scoop/20261218-the-news-stories-we-loved-in-2026
@@ -88,6 +107,14 @@
 - news | France 24 | 2026-12-18 | Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing | https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing
 - news | France 24 | 2026-12-18 | UK PM wants to replace the unelected chamber with an elected Senate | https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate
 - news | France 24 | 2026-12-19 | Several dead and many missing after floods in Ecuador | https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador
+- news | France 24 | 2026-12-19 | Live: France deploys 70,000 police officers amid fears of repeat of October 17 unrest | https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students
+- news | France 24 | 2026-12-19 | 'Music can bring joy to the struggle': The Paris orchestra powering France’s student protests | https://www.france24.com/en/france/20261219-music-can-bring-joy-to-the-struggle-the-paris-orchestra-powering-france-s-student-protests
+- news | France 24 | 2026-12-19 | 'You have to keep dancing': In Ukraine, raving in the face of war | https://www.france24.com/en/europe/20261219-ukraine-raves-techno-music-coping-war
+- news | France 24 | 2026-12-19 | France pull off stunning upset by eliminating Norway in the Euro semi-finals | https://www.france24.com/en/tv-shows/sports/20261219-france-pull-off-stunning-upset-by-eliminating-norway-in-the-euro-semi-finals
+- news | France 24 | 2026-12-19 | 'Yes, we Cannes': French right finds a new free market star | https://www.france24.com/en/live-news/20261219-yes-we-cannes-french-right-finds-a-new-free-market-star
+- news | France 24 | 2026-12-19 | US soldier who helped capture Maduro convicted for betting on ex-Venezuelan leader’s ouster | https://www.france24.com/en/americas/20261219-us-soldier-who-helped-capture-maduro-convicted-for-betting-on-ex-venezuelan-leader-s-ouster
+- news | France 24 | 2026-12-19 | France faces a new day of protests amid Christmas shopping rush | https://www.france24.com/en/france-faces-a-new-day-of-protests-amid-christmas-shopping-rush
+- news | France 24 | 2026-12-19 | French cities ramp up as students urge better school conditions | https://www.france24.com/en/french-cities-ramp-up-as-students-urge-better-school-conditions
 - news | NPR World | 2026-12-18 | After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait' | https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account
 - news | NPR World | 2026-12-18 | In Italy, a new generation of peace activists pushes back as European countries rearm | https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm
 - news | New York Times World | 2026-12-18 | Sex Is Not a ‘Marital Duty,’ New French Law Makes Clear | https://www.nytimes.com/2026/12/18/world/europe/france-sex-marital-duty-law.html
@@ -99,6 +126,7 @@
 - news | New York Times World | 2026-12-18 | U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes | https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html
 - news | New York Times World | 2026-12-19 | France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget | https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html
 - news | New York Times World | 2026-12-19 | Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time | https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html
+- news | The Economist: The world this week | 2026-12-19 | Cover Story newsletter: How we made our Christmas issue | https://www.economist.com/the-world-this-week/2026/12/19/cover-story-newsletter-how-we-made-our-christmas-issue
 - news | The Guardian World | 2026-12-18 | Ranulph Fiennes’s wife has lasting power of attorney suspended | https://www.theguardian.com/uk-news/2026/dec/18/ranulph-fiennes-wife-power-of-attorney-suspended
 - news | The Guardian World | 2026-12-18 | Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians | https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians
 - news | The Guardian World | 2026-12-18 | ‘Get on with’ delivering £5bn Leeds tram, Rachel Reeves tells ministers | https://www.theguardian.com/uk-news/2026/dec/18/leeds-tram-delivery-rachel-reeves
@@ -116,6 +144,8 @@
 - news | The Guardian World | 2026-12-19 | Trump tells South Korean president US troops will be pulled unless trade deficit reduced | https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced
 - news | The Guardian World | 2026-12-19 | Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next | https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato
 - news | The Guardian World | 2026-12-19 | British man deported from Sweden ended up sleeping rough in UK | https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk
+- news | The Guardian World | 2026-12-19 | Home Office accused of ‘intimidation’ over Palestine Action film screening | https://www.theguardian.com/uk-news/2026/dec/19/home-office-accused-of-intimidation-over-palestine-action-film-screening
+- news | The Guardian World | 2026-12-19 | Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords | https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords
 - official | UN News | 2026-12-18 | Afghanistan: ‘More and more children are going to die’ as clinics close | https://news.un.org/feed/view/en/story/2026/12/1169027
 - official | UN News | 2026-12-18 | Anti-migrant sentiment growing worldwide: IOM chief | https://news.un.org/feed/view/en/story/2026/12/1169025
 - official | UN News | 2026-12-18 | Internet Governance Forum closes with call for inclusive, accountable AI | https://news.un.org/feed/view/en/story/2026/12/1169032

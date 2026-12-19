@@ -1,4 +1,4 @@
-# japan — 2026-12-19 (Tokyo) — 57 items
+# japan — 2026-12-19 (Tokyo) — 62 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-18 | Strong rebuke of Trump's Epstein veto is a preview how his influence may wane as a lame duck | https://japantoday.com/category/features/opinions/a-strong-rebuke-of-trump%27s-epstein-veto-is-a-preview-how-his-influence-may-wane-as-a-lame-duck
@@ -28,6 +28,10 @@
 - news | Japan Today | 2026-12-19 | 'Dunesday': Fans throng theaters for biggest movie day of the year | https://japantoday.com/category/entertainment/%27dunesday%27-fans-throng-theaters-for-biggest-movie-day-of-the-year
 - news | Japan Today | 2026-12-19 | Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea | https://japantoday.com/category/world/trump-says-a-meeting-will-be-scheduled-%E2%80%98sometime-next-year%E2%80%99-with-north-korea%E2%80%99s-kim-jong-un
 - news | Japan Today | 2026-12-19 | Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO | https://japantoday.com/category/world/luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo2
+- news | Japan Today | 2026-12-19 | Rising nuclear risks spur Japan tilt to enhance deterrence | https://japantoday.com/category/politics/focus-rising-nuclear-risks-spur-japan-tilt-to-enhance-deterrence
+- news | Japan Today | 2026-12-19 | 20-year-old man arrested for allegedly swindling ¥2 million via ‘son took money from company’ scam | https://japantoday.com/category/crime/20-year-old-man-arrested-for-allegedly-swindling-%C2%A52-million-via-%E2%80%98son-took-money-from-company%E2%80%99-scam
+- news | Japan Today | 2026-12-19 | 4 weeks since 12-year-old boy disappeared, father says he believes he will return home safely | https://japantoday.com/category/national/4-weeks-since-12-year-old-boy-disappeared-father-says-he-believes-his-son-will-return-home-safely
+- news | Japan Today | 2026-12-19 | China calls Japan's updated security documents threat to regional peace | https://japantoday.com/category/politics/China-calls-Japan%27s-updated-security-documents-threat-to-regional-peace
 - news | Nikkei Asia |  | Toyota workers union sets 1st group-wide pay raise target in 7 years | https://asia.nikkei.com/spotlight/work/toyota-workers-union-sets-1st-group-wide-pay-raise-target-in-7-years
 - news | Nikkei Asia |  | Japan developer lures price-shy condo buyers with robot vacuums, smart blinds | https://asia.nikkei.com/business/markets/property/japan-developer-lures-price-shy-condo-buyers-with-robot-vacuums-smart-blinds
 - news | Nikkei Asia |  | Kansai Electric buys Rihga Royal Hotel Osaka from property investor BGO | https://asia.nikkei.com/business/markets/property/kansai-electric-buys-rihga-royal-hotel-osaka-from-property-investor-bgo
@@ -43,6 +47,7 @@
 - news | Nikkei Asia |  | Trump hints at possible meeting with North Korea's Kim next year | https://asia.nikkei.com/politics/international-relations/trump-hints-at-possible-meeting-with-north-korea-s-kim-next-year
 - news | Nikkei Asia |  | Myanmar's mushrooming private schools face tighter regulations | https://asia.nikkei.com/business/education/myanmar-s-mushrooming-private-schools-face-tighter-regulations
 - news | Nikkei Asia |  | Japan's Aeon to install perovskite solar cells on shopping centers | https://asia.nikkei.com/business/energy/japan-s-aeon-to-install-perovskite-solar-cells-on-shopping-centers
+- news | Nikkei Asia |  | Kashmir's iconic chinar trees threatened by development boom | https://asia.nikkei.com/spotlight/environment/kashmir-s-iconic-chinar-trees-threatened-by-development-boom
 - news | The Japan Times | 2026-12-18 | Chiikawa and ‘Hormuz shock’ top 2026’s sumo-style consumer rankings | https://www.japantimes.co.jp/life/2026/12/19/lifestyle/hit-products-2026-chiikawa-hormuz-banzuke-nikkei/
 - news | The Japan Times | 2026-12-18 | Strong Hokkaido quake prompts rare advisory for subsequent temblor | https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/
 - news | The Japan Times | 2026-12-19 | Yen slips as BOJ’s Ueda struggles to ‘out-hawk’ Fed | https://www.japantimes.co.jp/business/2026/12/19/markets/yen-slips-boj-ueda-fed/
