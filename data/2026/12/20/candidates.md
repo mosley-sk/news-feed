@@ -1,16 +1,16 @@
 # Candidates — 2026-12-20 (Tokyo) — last 24h
-# 929 items collected, 914 after mutes, 827 distinct stories; top stories per section below.
+# 1011 items collected, 996 after mutes, 898 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (156 stories)
+## world (171 stories)
 - 16.0 | news | 9 sources: France 24; BBC World; Al Jazeera; WSJ Markets +5 | 2026-12-19 | Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO | https://www.france24.com/en/video/20261219-luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo
   > Luigi Mangione was sentenced to more than 35 years in prison Friday for stalking and killing UnitedHealthcare CEO Brian Thompson, whose shooting rattled corporate America and tapped into the public’s anger over the U.S. health insurance industry.
   also: https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss
-- 6.0 | news | 3 sources: France 24; Al Jazeera; Japan Today | 2026-12-19 | Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire | https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire
+- 6.0 | news | 3 sources: France 24; Japan Today; Al Jazeera | 2026-12-19 | Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire | https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire
   > A senior Hamas official said Saturday that Israel had violated its ceasefire commitments, after Prime Minister Gadi Eisenkot said Friday that Israeli troops would be deployed in the Gaza Strip for "a very long time". The ceasefire agreement, reached in October 2025, calls for the disarmament of Hamas to go hand in hand with a gradual withdrawal of the Israeli army from Palestinian territory.
-  also: https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss
+  also: https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future https://japantoday.com/category/world/hamas-accuses-eisenkot-of-%27blatant-disregard%27-for-gaza-ceasefire
 - 4.5 | news | 2 sources: The Guardian World; The Japan Times | 2026-12-19 | Trump tells South Korean president US troops will be pulled unless trade deficit reduced | https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced
   > In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un.…
   also: https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/
@@ -28,14 +28,14 @@
   > Attacks take place in two waves near the Romanian port of Sulina, close to the Ukrainian border.
 - 4.0 | news | 1 sources: Al Jazeera | 2026-12-19 | Who is David Lisnard, the Cannes mayor shaking up French presidential race? | https://www.aljazeera.com/news/2026/12/19/who-is-david-lisnard-the-cannes-mayor-shaking-up-french-presidential-race?traffic_source=rss
   > His pledges to slash public spending and tighten immigration rules are drawing voters from France’s traditional right.
+- 3.0 | news | 1 sources: The Guardian World | 2026-12-19 | Burnham demands anonymous briefings against King Charles ‘stop immediately’ | https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately
+  > PM resists call for ‘leak inquiry’ after government sources quoted criticising king’s intervention over proposals for Lords reform Andy Burnham has said…
+- 3.0 | news | 1 sources: Al Jazeera | 2026-12-19 | Spotify Wrapped: How much does it know about you? | https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss
+  > How Spotify Wrapped turned personal listening data into a global marketing phenomenon.
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-18 | US government to extend Trump tariff refunds to small importers | https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss
   > Small importers previously excluded from the government's electronic tariff refund system will now be given access.
-- 3.0 | news | 1 sources: Al Jazeera | 2026-12-18 | Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal | https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss
-  > PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.
-- 3.0 | news | 1 sources: Al Jazeera | 2026-12-18 | Cuba’s GDP collapses, US imposes new sanctions: What we know | https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss
-  > The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.
 
-## japan (51 stories)
+## japan (69 stories)
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-19 | Yen slips as BOJ’s Ueda struggles to ‘out-hawk’ Fed | https://www.japantimes.co.jp/business/2026/12/19/markets/yen-slips-boj-ueda-fed/
   > Japan's currency slipped to ¥161.67 per dollar in early New York trading, after earlier gaining as much as 0.5%.
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-19 | BOJ faces tough road ahead navigating hawkish Fed and weak yen | https://www.japantimes.co.jp/business/2026/12/19/economy/boj-ueda-japanese-economy-focus/
@@ -43,22 +43,23 @@
 - 4.5 | news | 2 sources: Japan Today; The Japan Times | 2026-12-19 | Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea | https://japantoday.com/category/world/trump-says-a-meeting-will-be-scheduled-%E2%80%98sometime-next-year%E2%80%99-with-north-korea%E2%80%99s-kim-jong-un
   > President Donald Trump said Friday he plans to meet next year with North Korea's leader while also warning South Korea that he could pull U.S. troops from that…
   also: https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-north-korea-kim-next-year/
+- 4.0 | news | 3 sources: Japan Today; The Guardian World; Rolling Stone | 2026-12-18 | Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84 | https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead
+  > Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma, died on Friday in Los Angeles at the age of 84. “With heavy hearts, we say goodbye to our beloved mother, Geneviève Bujold, who passed…
+  also: https://japantoday.com/category/entertainment/genevieve-bujold-oscar-nominated-star-of-%27anne-of-the-thousand-days-%27-dies-at-84 https://www.rollingstone.com/tv-movies/tv-movie-news/genevieve-bujold-dead-ringers-actress-dead-obituary-1235679715/
 - 4.0 | news | 1 sources: Japan Today | 2026-12-19 | 20-year-old man arrested for allegedly swindling ¥2 million via ‘son took money from company’ scam | https://japantoday.com/category/crime/20-year-old-man-arrested-for-allegedly-swindling-%C2%A52-million-via-%E2%80%98son-took-money-from-company%E2%80%99-scam
   > Police in Akishima City, Tokyo, have arrested a 20-year-old man, believed to be a recruiter for a fraud ring, for allegedly swindling 2 million yen from a man…
+- 3.0 | news | 1 sources: Japan Today | 2026-12-19 | Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the U.S. economy | https://japantoday.com/category/business/why-does-nvidia-matter-it%27s-a-pillar-of-the-ai-industry-wall-street-and-the-us-economy
+  > Long before CEO Jensen Huang 's extramarital affair with a suspected Chinese spy put him in the spotlight on both Capitol Hill and “Saturday Night Live,” his…
 - 3.0 | news | 1 sources: Japan Today | 2026-12-18 | Zelenskyy says he'll keep pressing U.S. for more support | https://japantoday.com/category/world/ukraine%27s-zelenskiy-says-he%27ll-keep-pressing-us-for-more-support
-  > President Volodymyr Zelenskyy said on Friday he would continue to press the U.S. for further defense support and increased ‌sanctions on Russia, even if U.S. officials sometimes got…
+  > President Volodymyr Zelenskyy said on Friday he would continue to press the U.S. for further defense support and increased ‌sanctions on Russia, even if U.S.…
 - 3.0 | news | 1 sources: Japan Today | 2026-12-18 | Japan warns of possible major earthquake after M7.2 quake off Hokkaido | https://japantoday.com/category/national/a-quake-recording-magnitude-7.2-shakes-eastern-hokkaido-but-there-is-no-danger-of-a-tsunami-japan%E2%80%99s-weather-agency
   > A powerful offshore quake registering a preliminary magnitude of 7.2 struck near Japan’s northern main island of Hokkaido, but there was no danger of a…
 - 3.0 | news | 1 sources: Japan Today | 2026-12-18 | North Korea says Japan readying to become 'war state' with nuclear-powered subs | https://japantoday.com/category/politics/north-korea-says-japan-readying-to-become-%27war-state%27-with-nuclear-powered-subs
   > Japan is beefing up its military posture to ‌acquire preemptive attack capabilities in its move to a new "war state", North Korea's state media ‌said on…
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-18 | Strong Hokkaido quake prompts rare advisory for subsequent temblor | https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/
   > An advisory for a potential subsequent huge earthquake striking off Hokkaido or the Sanriku coastal area was issued.
-- 3.0 | news | 1 sources: The Japan Times | 2026-12-19 | Trump labels Taiwan-made chips as ‘made in China’ | https://www.japantimes.co.jp/business/2026/12/19/tech/trump-labels-taiwan-chips-china/
-  > While U.S. policy acknowledges Beijing's position that Taiwan is a part of China, it does not endorse this stance.
-- 3.0 | news | 1 sources: The Japan Times | 2026-12-19 | Nvidia’s Madison Huang turns on charm to rebuild father’s status | https://www.japantimes.co.jp/business/2026/12/19/tech/nvidia-madison-huang/
-  > Since she joined Nvidia six years ago, Madison has become a power player at the semiconductor company,
 
-## markets (36 stories)
+## markets (37 stories)
 - 5.0 | news | 1 sources: CNBC Top News | 2026-12-18 | Anthropic soars 12% to close above $2 trillion market cap for the first time | https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html
   > Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.
 - 4.0 | news | 1 sources: CNBC Top News | 2026-12-19 | Countries are racing to build small nuclear reactors. They disagree on who should pay | https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html
@@ -80,7 +81,7 @@
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-19 | Senate will probe how Trump took U.S. to war in Iran, senior lawmaker says | https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html
   > Coons said he expected a hearing on the war's origins, citing the conflict as one example of the Trump administration's failure to work with long-term partners.
 
-## tech (94 stories)
+## tech (102 stories)
 - 4.0 | blog | 1 sources: Simon Willison | 2026-12-18 | datasette-unsafe-root-for-all 0.1a0 | https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/
   > Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { "id" : "root" } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all…
 - 3.0 | news | 1 sources: The Verge | 2026-12-19 | The year AI got better, and the backlash got worse | https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review
@@ -99,6 +100,8 @@
   > Amanda Caswell / The New Stack : Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited…
 - 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-19 | Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code | https://news.ycombinator.com/item?id=50968353
   > I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on…
+- 3.0 | news | 1 sources: TechCrunch | 2026-12-19 | Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? | https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/
+  > Anthropic said, "We expect this approach to be unpopular."
 - 3.0 | news | 1 sources: Ars Technica | 2026-12-18 | Mom sues Google, says Gemini urged teen daughter to run away | https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/
   > Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”
 - 3.0 | news | 1 sources: TechCrunch | 2026-12-18 | Anthropic wants to pace AI development. Wall Street is betting on acceleration. | https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/
@@ -109,10 +112,8 @@
   > Wall Street Journal : OpenAI says its chief research officer Mark Chen is reassuming direct oversight of the company's safety teams, reversing a decision made…
 - 3.0 | news | 1 sources: Techmeme | 2026-12-18 | Meta unveils Muse Glimmer 1.5, a dense 30B open-weight model that it says is competitive with Haiku 5.5, and releases muse-inference, a local inference engine (Frederic Lardinois/The New Stack) | https://www.techmeme.com/261218/p35#a261218p35
   > Frederic Lardinois / The New Stack : Meta unveils Muse Glimmer 1.5, a dense 30B open-weight model that it says is competitive with Haiku 5.5, and releases…
-- 3.0 | news | 1 sources: Techmeme | 2026-12-18 | Microsoft moves up its timeline to transition critical products and services to post-quantum cryptography and hybrid cryptography from 2029 to the end of 2027 (Greg Otto/CyberScoop) | https://www.techmeme.com/261218/p33#a261218p33
-  > Greg Otto / CyberScoop : Microsoft moves up its timeline to transition critical products and services to post-quantum cryptography and hybrid cryptography from…
 
-## science (105 stories)
+## science (113 stories)
 - 5.5 | journal | 1 sources: Nature Communications | 2026-12-18 | Photocatalyzed tail-to-tail olefin cross-coupling | https://www.nature.com/articles/s41467-026-80605-6
   > Nature Communications, Published online: 18 December 2026; doi:10.1038/s41467-026-80605-6 Olefin cross-coupling offers a versatile route to C(sp³)–C(sp³) bond formation, but controlling tail-to-tail regioselectivity remains challenging. Here, the authors report a modular photoredox strategy that harnesses in situ hydroboration and radical addition to enable regioselective coupling of abundant…
 - 4.5 | journal | 1 sources: Science Advances | 2026-12-18 | D-LSNAR: A deep learning framework for automated whole-brain single-neuron reconstruction and multiscale morphological analysis | https://www.science.org/doi/abs/10.1126/sciadv.aeh9050?af=R
@@ -128,12 +129,12 @@
   > What if a climate disaster expected once every 223 years began striking about once a decade? A new study finds that compound climate extremes, in which a heat…
 - 3.0 | news | 1 sources: Phys.org | 2026-12-19 | AI is helping solve famous 'Millennium' math problems—but what are these problems and why do they matter? | https://phys.org/news/2026-12-ai-famous-millennium-math-problems.html
   > A researcher at the AI company Anthropic made a splash in the field of mathematics on Nov. 20, 2026, when he announced he'd used an AI model to solve a famous…
+- 3.0 | news | 1 sources: Phys.org | 2026-12-19 | First images from Roman telescope foretell bright future | https://phys.org/news/2026-12-images-roman-telescope-bright-future.html
+  > The first images from NASA's new flagship observatory, the Nancy Grace Roman Space Telescope, demonstrate how productive the telescope is going to be,…
+- 3.0 | news | 1 sources: Phys.org | 2026-12-19 | New optics sharpen a ground-based telescope's view by countering atmospheric blur | https://phys.org/news/2026-12-optics-sharpen-ground-based-telescope.html
+  > Observing the night sky from the ground is like looking at an object at the bottom of a swimming pool: its image becomes blurred due to the turbulence of the…
 - 3.0 | news | 1 sources: Science (news) | 2026-12-18 | PET scans can detect ‘zombie’ cells linked to aging and cancer | https://www.science.org/content/article/pet-scans-can-detect-zombie-cells-linked-aging-and-cancer
   > For the first time, researchers use imaging technology to visualize senescent cells in humans
-- 3.0 | news | 1 sources: Phys.org | 2026-12-18 | UV laser pulses open a cobalt cage and let water in | https://phys.org/news/2026-12-uv-laser-pulses-cobalt-cage.html
-  > To prevent heavy metals from reacting further, chemists can expose them to chelating agents, which surround heavy metals like a cage. This strategy can be…
-- 3.0 | news | 1 sources: Phys.org | 2026-12-18 | Experimental vaccine offers a new approach to preventing drug-resistant bacterial infections | https://phys.org/news/2026-12-experimental-vaccine-approach-drug-resistant.html
-  > Dozens of different bacteria, fungi and viruses can cause pneumonia, making therapeutic decisions difficult. Treating an infection caused by a particular…
 
 ## physics (11 stories)
 - 2.5 | journal | 1 sources: Physical Review Letters | 2026-12-18 | Locality of Quantum Theory Does Not Require Complex Numbers | http://link.aps.org/doi/10.1103/s5z8-5v7x
@@ -161,7 +162,7 @@
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-18 | Remote Mild Traumatic Brain Injury and Preliminary Findings of Neurodegenerative Biomarkers and Proteomics in MCI | https://www.biorxiv.org/content/10.64898/2026.12.17.774912v1?rss=1
   > Whether mild traumatic brain injury (mTBI) increases risk for cognitive decline remains unresolved. Here we explore if cerebrospinal fluid-derived markers of…
 
-## health (94 stories)
+## health (98 stories)
 - 5.5 | preprint | 1 sources: medRxiv (all) | 2026-12-18 | Tonsillectomy and Adenoidectomy in the Brazilian Public Health System, 2015-2025: Pandemic Collapse, Record Recovery, and Persistent Regional Inequality | https://www.medrxiv.org/content/10.64898/2026.12.17.26370759v1?rss=1
   > Introduction: Nationwide data on tonsillectomy and adenoidectomy in the Brazilian Unified Health System (SUS) after the COVID-19 pandemic are lacking. Methods: Ecological time-series study of all SUS admissions for adenoidectomy, tonsillectomy, or both, from 2015 to 2025 (Hospital Information System). Rates per 100,000 inhabitants were analyzed by Prais-Winsten regression adjusted for 2020-2021;…
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-18 | The Mindfulness and Self-Compassion Program for Caregivers of People with Dementia: Outcomes and Reflections from an Open Pilot | https://www.medrxiv.org/content/10.64898/2026.12.16.26370676v1?rss=1
@@ -179,7 +180,9 @@
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-18 | Predictive performance and anatomical concordance of deep learning for obstructive sleep apnea screening using lateral cephalograms | https://www.medrxiv.org/content/10.64898/2026.12.16.26370713v1?rss=1
   > Obstructive sleep apnea (OSA) is a common sleep disorder but is largely undiagnosed. In East Asian populations, craniofacial anatomy is a major contributor to…
 
-## energy (14 stories)
+## energy (15 stories)
+- 3.0 | news | 1 sources: Electrek | 2026-12-19 | Cincinnati, Ohio deploys its first ever battery electric transit bus | https://electrek.co/2026/12/19/cincinnati-ohio-deploys-its-first-ever-battery-electric-transit-bus/
+  > The Cincinnati Metro area is entering a new era of public transportation with the deployment of its first battery-electric transit bus. The new buses will be bringing quieter, cleaner transit options to a bus network that serves up millions of passenger trips each year. more…
 - 3.0 | news | 1 sources: Electrek | 2026-12-18 | Rivian says R2 is coming to Canada in mid-2027, still without a price | https://electrek.co/2026/12/18/rivian-r2-canada-mid-2027-price-tariff/
   > Rivian has put a rough date on the R2’s Canadian launch: mid-2027. Chief Software Officer Wassym Bensaid shared the timing on X today. What he didn’t share is a price. And with Canada charging a 25% tariff on US-built cars, that’s the number that matters most. more…
 - 1.0 | news | 1 sources: Electrek | 2026-12-19 | Oxa NexSys physical AI becomes first to receive TÜV SÜD safety certification | https://electrek.co/2026/12/19/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification/
@@ -188,10 +191,8 @@
   > Shipping containers are one of the most useful pieces of international standardization of the last century, going far beyond their original intended purpose of global cargo. The rugged, watertight boxes are perfect for cheap, simple storage sheds and workshops, and the internet is full of creative examples. But what if you want to run electricity to a shipping container in a remote location to…
 - 1.0 | news | 1 sources: Electrek | 2026-12-18 | EVs could cost $2,900 less than gas cars – without tax credits | https://electrek.co/2026/12/18/evs-could-cost-2900-less-than-gas-cars-without-tax-credits/
   > EVs could cost up to $2,900 less to buy than comparable gas-powered cars in a decade – and that’s without tax credits or rebates, according to a new study. That’s even before you factor in what you’d save on gas and maintenance. more…
-- 1.0 | news | 1 sources: Electrek | 2026-12-18 | Santa gets a new Benz, big trucks get funded, and HD charging with Greenlane | https://electrek.co/2026/12/18/santa-gets-a-new-benz-big-trucks-get-funded-and-hd-charging-with-greenlane/
-  > On today’s snow-capped episode of Quick Charge , we check out Santa’s new, 800 hp Mercedes-Benz, ZET Scale’s plans to put 2,500 new Tesla electric semi trucks on the road, and talk about how to charge them with Greenlane CEO Patrick MacDonald-King. more…
 
-## space (17 stories)
+## space (18 stories)
 - 4.5 | news | 2 sources: Space.com; Mashable | 2026-12-18 | The James Webb Space Telescope is finally leading astronomers to the universe's first stars | https://www.space.com/astronomy/james-webb-space-telescope/the-james-webb-space-telescope-is-finally-leading-astronomers-to-the-universes-first-stars
   > The James Webb Space Telescope has observed a "pristine" galaxy unspoiled by heavy elements, leading scientists closer to the first stars born just 100 million years after the Big Bang.
   also: https://mashable.com/science/nasa-james-webb-space-telescope-first-stars
@@ -204,7 +205,7 @@
 - 3.0 | news | 1 sources: The Planetary Society | 2026-12-18 | Destinations galore | https://www.planetary.org/the-downlink/destinations-galore
   > BepiColombo successfully separates around Mercury, and the Hera mission team shares what they’ve found around the asteroid Dimorphos.
 
-## music (57 stories)
+## music (61 stories)
 - 6.0 | news | 1 sources: KVR Audio instruments news | 2026-12-18 | Its Hello Audio releases free Emotional Bansi (AU & VST3) | https://www.kvraudio.com/news/its-hello-audio-releases-free-emotional-bansi-au-and-vst3-70685?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70685
   > Its Hello Audio , an audio software and music production studio based in Lampung, Indonesia, has released Emotional Bansi , a free virtual instrument plugin for Windows and macOS. Emotional Bansi is built from recordings of the bansi, a traditional end-blown bamboo flute from Minangkabau, West Sumatra, and made for film scoring, folk arrangements and contemporary production. It has two modes:…
 - 4.0 | news | 1 sources: Synth Anatomy | 2026-12-19 | Daisy Audio Seed3 Dev Kits: build hardware synths & effects as easily as patching a software modular | https://synthanatomy.com/2026/12/daisy-audio-seed3-dev-kits-three-open-hardware-platforms-for-your-custom-synths-modules-and-pedals.html
@@ -230,10 +231,13 @@
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-19 | B2K Vekt Audio Hub | https://www.kvraudio.com/product/vekt-audio-hub-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42648
   > Download, install and update every Vekt Audio plugin from one free app. Log in once; every update after that is one click. Read More
 
-## culture (97 stories)
+## culture (101 stories)
 - 4.5 | news | 2 sources: Mashable; Techmeme | 2026-12-18 | Neel Nanda, a lead on Google DeepMind's interpretability team, resigns to join METR, calls for pacing AI development and warns of an "AI Chernobyl" (Nick Robins-Early/The Guardian) | https://www.techmeme.com/261218/p39#a261218p39
   > Nick Robins-Early / The Guardian : Neel Nanda, a lead on Google DeepMind's interpretability team, resigns to join METR, calls for pacing AI development and warns of an “AI Chernobyl” — Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate
   also: https://mashable.com/tech/google-ai-researcher-resigns-chernobyl
+- 4.0 | news | 3 sources: Rolling Stone; Japan Today; Variety | 2026-12-19 | ‘Dune: Part Three’ China Advance Screenings Canceled Amid Dalai Lama Controversy | https://variety.com/2026/film/news/dune-part-three-china-previews-canceled-dalai-lama-row-1236978753/
+  > China’s film regulator has halted all promotion for “Dune: Part Three,” according to an industry source, after weekend advance screenings were canceled amid online speculation linking the move to costume designer Jacqueline West’s remarks that star Timothee Chalamet’s look in the film drew on the Dalai Lama. The first round of previews had been scheduled […]
+  also: https://www.rollingstone.com/tv-movies/tv-movie-news/china-cancels-dune-part-three-premiere-designer-dalai-lama-1235680111/ https://japantoday.com/category/entertainment/china-cancels-%27dune-part-three%27-premiere-and-some-screenings
 - 3.0 | news | 1 sources: Rolling Stone | 2026-12-19 | ‘Scrubs’ Producer Eric Weinberg Convicted of 11 Felony Counts of Rape and Sexual Assault | https://www.rollingstone.com/tv-movies/tv-movie-news/scrubs-producer-eric-weinberg-convicted-rape-sexual-assault-1235680099/
   > 66-year-old writer and producer faces life in prison after being found guilty of forcible rape, sexual battery and sexual penetration by force
 - 3.0 | news | 1 sources: Mashable | 2026-12-18 | Nvidias quarterly report arrived late, and it came with big warnings for investors | https://mashable.com/tech/nvidia-q3-2026-quaterly-report-warnings-for-investors
@@ -243,23 +247,20 @@
 - 3.0 | news | 1 sources: Mashable | 2026-12-19 | Get GPT, Claude, and Gemini in one $27.99 lifetime plan through Dec. 20 | https://mashable.com/tech/dec-19-askanymodel-ai-pro-plan-lifetime-subscription
   > Get lifetime access to AskAnyModel AI Pro for $27.99 (reg. $499) with code GIFT30 through Dec. 20 and compare up to six AI responses side by side.
   also: https://mashable.com/tech/dec-19-1minai-advanced-business-plan-lifetime-subscription
-- 2.5 | news | 2 sources: Polygon; Variety | 2026-12-19 | Skydance Expands Partnership With Xbox to Develop ‘Halo’ Movie and ‘Warcraft’ TV Show | https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656/
-  > Skydance has expanded its partnership with Xbox to develop a movie based on the massively popular sci-fi shooter “Halo” and a TV series based on the sprawling…
-  also: https://www.polygon.com/halo-movie-warcraft-show/
 
-## film (46 stories)
+## film (53 stories)
+- 4.0 | news | 1 sources: Variety | 2026-12-19 | Justin Timberlake ‘Didn’t Have Final Cut’ of His Documentary and Wasn’t ‘Happy’ When He First Watched It, Says Director: ‘He Definitely Wanted Some Things Out’ | https://variety.com/2026/music/news/justin-timberlake-final-cut-documentary-wasnt-happy-1236979910/
+  > From confessions about Britney Spears’ abortion to retreading his Super Bowl incident with Janet Jackson, Justin Timberlake’s buzzy new Apple TV docuseries, “Timberlake,” has been making waves since its release earlier this month. But according to the doc’s director, Fisher Stevens, the former NSYNC member might not be thrilled with everything that made it into […]
+- 3.0 | news | 1 sources: The Hollywood Reporter | 2026-12-19 | 25 Years Before Nvidia, Enron Enthralled Us With Corporate Scandal | https://www.hollywoodreporter.com/business/business-news/nvidia-enron-corporate-scandal-1236777388/
+  > The collapse of Kenneth Lay’s energy company spawned an Alex Gibney doc, a CBS movie and a Broadway show — and cost Elizabeth Holmes’ dad his job.
 - 3.0 | news | 1 sources: The Hollywood Reporter | 2026-12-18 | Here’s What Meta Unveiled at the 2026 Connect Conference: VR Glasses, New AI Glasses Styles and Personal AI Agent “Muse” | https://www.hollywoodreporter.com/lifestyle/shopping/meta-connect-2026-news-vr-glasses-personal-ai-agent-muse-1236780401/
   > Meta’s annual two-day event recently concluded its 13th iteration.
 - 2.5 | news | 2 sources: Variety; Polygon | 2026-12-19 | Box Office: ‘Avengers: Doomsday’ Breaks Opening Day Record with $180 Million on Friday, Unseating ‘Spider-Man: Brand New Day’ | https://variety.com/2026/film/box-office/box-office-avengers-doomsday-breaks-opening-day-record-1236979886/
   > The Avengers have assembled once again, and the result was a record-breaking opening day. “Avengers: Doomsday,” Marvel and Disney’s long-awaited blockbuster, took the top spot on Friday with $180 million from 4,020 North American locations, shattering the previous domestic opening-day record that “Spider-Man: Brand New Day” set with $168 million. The superhero extravaganza should bring […]
   also: https://www.polygon.com/avengers-doomsday-all-time-box-office-preview-record-marvel/
-- 2.5 | news | 2 sources: Variety; Rolling Stone | 2026-12-18 | Kendrick Lamar, Dave Free Drop Out as Producers of New Movie From ‘South Park’ Creators Trey Parker and Matt Stone | https://variety.com/2026/film/news/kendrick-lamar-dave-free-exit-movie-south-park-trey-parker-matt-stone-1236979241/
-  > Kendrick Lamar and Dave Free have exited their roles as producers of a much-anticipated movie from “South Park” creators Trey Parker and Matt Stone. The project was first announced in 2022, with Lamar and Free‘s pgLang teaming with Stone and Parker‘s Park County banner to produce a new feature film for Paramount. Production was set […]
-  also: https://www.rollingstone.com/tv-movies/tv-movie-news/kendrick-lamar-dave-free-movie-south-park-creators-1235680092/
-- 1.0 | news | 1 sources: Variety | 2026-12-19 | Curry Barker and Chris Rock on What Comedy and Horror Have in Common and Why ‘Movies Are Like Sex’ | https://variety.com/2026/film/features/curry-barker-chris-rock-obsession-movies-sex-1236976868/
-  > Not many people can understand the whirlwind success that 27-year-old “Obsession” filmmaker Curry Barker is experiencing right now. But Chris Rock does — he was around the same age when he shot to stardom on “Saturday Night Live” in the early 1990s. “Holy cow, you look so young!” Barker says to Rock, 61, when the […]
-- 1.0 | news | 1 sources: IndieWire | 2026-12-19 | Do You Really Need to See ‘Dune: Part Three’ in IMAX 70mm? | https://www.indiewire.com/features/craft/dune-part-three-formats-compared-imax-70-mm-1235238282/
-  > Without Infinity Vision to guide us, we were left to test the formats ourselves.
+- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-19 | Scarlett Johansson Signed on for ‘Batman 2’ Because She’d ‘Been Trying’ to Work With Robert Pattinson ‘For a Long Time’ and Said: ‘Maybe This Is Our Moment’ | https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917/
+  > While Scarlett Johansson has been tight-lipped about her involvement in “The Batman Part II” thus far, she recently explained that part of the reason she wanted to join the film was because of Robert Pattinson. Speaking with Vanity Fair alongside Adam Driver, with whom she co-stars in “Paper Tiger,” the “Lost in Translation” actress explained […]
+  also: https://www.hollywoodreporter.com/movies/movie-news/why-scarlett-johansson-joined-the-batman-2-robert-pattinson-1236780739/
 
 ## other (4 stories)
 - 1.0 | news | 1 sources: Atlas Obscura | 2026-12-18 | The Top 10 Foods of 2026 | https://www.atlasobscura.com/articles/the-top-10-foods-of-2026

@@ -1,4 +1,4 @@
-# markets — 2026-12-20 (Tokyo) — 11 items
+# markets — 2026-12-20 (Tokyo) — 12 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-19 | Gen Zers nearing 30 feel ready to grow up. Will the world let them? | https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html
@@ -7,6 +7,7 @@
 - news | CNBC Top News | 2026-12-19 | Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table | https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html
 - news | CNBC Top News | 2026-12-19 | You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it | https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html
 - news | CNBC Top News | 2026-12-19 | From market rout to rally: How we navigated Wall Street's wild week in stocks | https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html
+- news | CNBC Top News | 2026-12-19 | Vance pitches populist message to divided young conservatives as 2028 race heats up | https://www.cnbc.com/2026/12/19/vance-young-conservatives.html
 - news | MarketWatch Top Stories | 2026-12-19 | Why this bond-market indicator suggests the stock market’s selloff has further to go | https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-19 | The economy is beset by high inflation and an AI backlash. Will the new year be better? | https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-19 | Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money | https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories

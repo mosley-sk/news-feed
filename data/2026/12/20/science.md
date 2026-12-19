@@ -1,4 +1,4 @@
-# science — 2026-12-20 (Tokyo) — 13 items
+# science — 2026-12-20 (Tokyo) — 21 items
 # kind | source | published | title | link
 
 - journal | Nature | 2026-12-19 | 100 Years of Attenborough: a festive song by Nature | https://www.nature.com/articles/d41586-026-04164-y
@@ -14,3 +14,11 @@
 - news | Phys.org | 2026-12-19 | Should you save the best for last? Not always, according to psychology | https://phys.org/news/2026-12-psychology.html
 - news | Phys.org | 2026-12-19 | Genomes reveal the unique history of Norway's ancient brewing yeast | https://phys.org/news/2026-12-genomes-reveal-unique-history-norway.html
 - news | Phys.org | 2026-12-19 | AI amplifies injustice already embedded in policing, study argues | https://phys.org/news/2026-12-ai-amplifies-injustice-embedded-policing.html
+- news | Phys.org | 2026-12-19 | Cleaner shipping fuels could be warming the planet more than previously thought | https://phys.org/news/2026-12-cleaner-shipping-fuels-planet-previously.html
+- news | Phys.org | 2026-12-19 | Two-tesla field shifts exciton energies by a record amount in a layered semiconductor | https://phys.org/news/2026-12-tesla-field-shifts-exciton-energies.html
+- news | Phys.org | 2026-12-19 | New optics sharpen a ground-based telescope's view by countering atmospheric blur | https://phys.org/news/2026-12-optics-sharpen-ground-based-telescope.html
+- news | Phys.org | 2026-12-19 | First images from Roman telescope foretell bright future | https://phys.org/news/2026-12-images-roman-telescope-bright-future.html
+- news | Phys.org | 2026-12-19 | New shrew found hiding out in the Rockies | https://phys.org/news/2026-12-shrew-rockies.html
+- news | Phys.org | 2026-12-19 | Gravitational wave discoveries reveal black hole mysteries | https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html
+- news | Phys.org | 2026-12-19 | Protein self-assembly offers clues to how neurons build their synapses | https://phys.org/news/2026-12-protein-clues-neurons-synapses.html
+- journal | Science Advances | 2026-12-18 | Subwavelength coherent scaling of high-order nonlinear light generation in bulk monolayer MoS2 thin films | https://www.science.org/doi/abs/10.1126/sciadv.aei0898?af=R

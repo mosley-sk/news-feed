@@ -1,4 +1,4 @@
-# world — 2026-12-20 (Tokyo) — 56 items
+# world — 2026-12-20 (Tokyo) — 73 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-19 | Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia | https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss
@@ -20,12 +20,25 @@
 - news | Al Jazeera | 2026-12-19 | China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy | https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss
 - news | Al Jazeera | 2026-12-19 | Jerusalem’s Latin Patriarch visits Gaza City | https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss
 - news | Al Jazeera | 2026-12-19 | Why Nigeria’s battleground state is split ahead of January elections | https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Why does London say Wallahi? | https://www.aljazeera.com/video/newsfeed/2026/12/19/why-does-london-say-wallahi?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace | https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Spotify Wrapped: How much does it know about you? | https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Houthis claim strikes on Saudi power stations, urge port evacuations | https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Spain’s rail operator hit by cyberattack, compromising personal data | https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Israel imposes sweeping movement restrictions across West Bank | https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise | https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Three survivors rescued after US boat strike in Pacific | https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Police fire tear gas as anti-government protests sweep France | https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests | https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | CHK_Arsenalvs ManchesterUnited: Premier League – teams, prediction, lineups | https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss
 - news | BBC World | 2026-12-19 | Sydney to host William's environmental Earthshot Prize in 2027 | https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-19 | Romania accuses Russia of attacking three cargo ships in Nato country's waters | https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-19 | Ukraine says it has identified suspect in Kyiv car bomb that killed senior general | https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-19 | Anglo American copper mine in Chile ordered to suspend operations after spill | https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-19 | Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel | https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-19 | First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies' | https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-19 | Sudan war still world's largest humanitarian crisis | https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-19 | Christmas in Ukraine: Bombarded by Russia and hoping for a miracle | https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-19 | Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire | https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire
 - news | France 24 | 2026-12-19 | EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters | https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters
 - news | France 24 | 2026-12-19 | Fresh nationwide protests in France, thousands of police officers deployed | https://www.france24.com/en/fresh-nationwide-protests-in-france-thousands-of-police-officers-deployed
@@ -34,10 +47,13 @@
 - news | France 24 | 2026-12-19 | France deploys police and imposes restrictions ahead of cost of living protests | https://www.france24.com/en/france-deploys-police-and-imposes-restrictions-ahead-of-cost-of-living-protests
 - news | France 24 | 2026-12-19 | Eisenkot says Israel won't leave Gaza for 'foreseeable future' | https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future
 - news | France 24 | 2026-12-19 | In Cuba, solar power drive accelerates in face of US oil blockade | https://www.france24.com/en/in-cuba-solar-power-drive-accelerates-in-face-of-us-oil-blockade
+- news | France 24 | 2026-12-19 | Small crowds in France defy bans on cost of living protests amid high police presence | https://www.france24.com/en/france/20261219-small-crowds-in-france-defy-bans-on-cost-of-living-protests-amid-high-police-presence
 - news | France 24 | 2026-12-19 | US says Somali refugees without permanent residence can be deported | https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported
 - news | France 24 | 2026-12-19 | France deploys 70,000 police and imposes restrictions on cost of living | https://www.france24.com/en/france-deploys-70-000-police-and-imposes-restrictions-on-cost-of-living
 - news | France 24 | 2026-12-19 | Ukrainian journalists risk conscription as tensions with government mount | https://www.france24.com/en/tv-shows/spotlight/20261219-ukrainian-journalists-risk-conscription-as-tensions-with-government-mount
 - news | France 24 | 2026-12-19 | Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers | https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers
+- news | France 24 | 2026-12-19 | Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere' | https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere
+- news | France 24 | 2026-12-19 | Nigeria faces widespread electricity outage | https://www.france24.com/en/nigeria-faces-widespread-electricity-outage
 - news | New York Times World | 2026-12-19 | U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions | https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html
 - news | New York Times World | 2026-12-19 | Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti | https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html
 - news | The Guardian World | 2026-12-19 | Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they’re stuck in immigration limbo | https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration
@@ -54,6 +70,7 @@
 - news | The Guardian World | 2026-12-19 | Ukraine charges man over Kyiv car bomb that killed military commander | https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander
 - news | The Guardian World | 2026-12-19 | Tasmania’s ancient pines reveal 2,000 years of summer temperatures – and a dramatic recent rise | https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise
 - news | The Guardian World | 2026-12-19 | Police and courts crack down on France’s pre-Christmas protests | https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests
+- news | The Guardian World | 2026-12-19 | Burnham demands anonymous briefings against King Charles ‘stop immediately’ | https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately
 - official | UN News | 2026-12-18 | Newborn dies from extreme cold as storms batter displacement sites in Gaza | https://news.un.org/feed/view/en/story/2026/12/1169035
 - official | UN News | 2026-12-18 | Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave | https://news.un.org/feed/view/en/story/2026/12/1169034
 - official | UN News | 2026-12-19 | Deepfakes: When proving the truth becomes harder than creating a lie | https://news.un.org/feed/view/en/story/2026/12/1169022

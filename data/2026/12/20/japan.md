@@ -1,4 +1,27 @@
-# japan — 2026-12-20 (Tokyo) — 1 items
+# japan — 2026-12-20 (Tokyo) — 24 items
 # kind | source | published | title | link
 
+- news | Japan Today | 2026-12-19 | Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire | https://japantoday.com/category/world/hamas-accuses-eisenkot-of-%27blatant-disregard%27-for-gaza-ceasefire
+- news | Japan Today | 2026-12-19 | Romania accuses Russia over Black Sea drone attacks on ships | https://japantoday.com/category/world/romania-accuses-russia-over-black-sea-drone-attacks-on-ships
+- news | Japan Today | 2026-12-19 | Vance faces difficult reception at Turning Point as he tries to rally crowd after midterm defeats | https://japantoday.com/category/world/vance-is-taking-center-stage-at-the-turning-point-conference-as-he-considers-a-run-for-president
+- news | Japan Today | 2026-12-19 | Trump administration moves to send Israel nearly $7 billion in arms, officials say | https://japantoday.com/category/world/trump-administration-moves-to-send-israel-nearly-7-billion-in-arms-officials-say
+- news | Japan Today | 2026-12-19 | Police arrest hundreds as anti-government protests erupt across France | https://japantoday.com/category/world/police-arrest-hundreds-as-anti-government-protests-erupt-across-france-amid-christmas-rush
+- news | Japan Today | 2026-12-19 | German chancellor vows to protect Christmas markets on attack anniversary | https://japantoday.com/category/world/german-chancellor-marks-attack-anniversary-with-vow-to-protect-christmas-markets
+- news | Japan Today | 2026-12-19 | Serbia seeks international help to investigate blasts at an explosives factory | https://japantoday.com/category/world/serbia-to-seek-international-help-for-probe-into-blasts-at-an-explosives-factory
+- news | Japan Today | 2026-12-19 | 5 killed, scores hurt after Bangladesh security forces clash with supporters of ex-leader Hasina | https://japantoday.com/category/world/5-killed-scores-hurt-after-bangladesh-security-forces-clash-with-supporters-of-ex-leader-hasina
+- news | Japan Today | 2026-12-19 | Haaland double and Donnarumma error in Man City win in Premier League. Liverpool beats Tottenham | https://japantoday.com/category/sports/premier-league%27s-highest-scoring-fixture-delivers-again-as-newcastle-powers-past-10-man-brentford
+- news | Japan Today | 2026-12-19 | Wawrinka bids farewell to tennis with one last backhand | https://japantoday.com/category/sports/wawrinka-bids-farewell-to-tennis-with-one-last-backhand
+- news | Japan Today | 2026-12-19 | MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed | https://japantoday.com/category/sports/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed
+- news | Japan Today | 2026-12-19 | Honors even in 2nd cricket test between Australia and New Zealand after century by Travis Head | https://japantoday.com/category/sports/travis-head-scores-5th-straight-century-at-his-home-adelaide-oval-in-2nd-test-vs-new-zealand
+- news | Japan Today | 2026-12-19 | U.S. mulls AI role in air traffic control: NYT | https://japantoday.com/category/tech/us-mulls-ai-role-in-air-traffic-control-nyt
+- news | Japan Today | 2026-12-19 | Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the U.S. economy | https://japantoday.com/category/business/why-does-nvidia-matter-it%27s-a-pillar-of-the-ai-industry-wall-street-and-the-us-economy
+- news | Japan Today | 2026-12-19 | Why NeeDoh squishies have made 'every month like Christmas' for small toy stores | https://japantoday.com/category/business/why-needoh-squishies-have-made-%27every-month-like-christmas%27-for-small-toy-stores
+- news | Japan Today | 2026-12-19 | Claim that Tokyo is ATM for other regions tests push for decentralization | https://japantoday.com/category/politics/focus-claim-tokyo-is-atm-for-other-regions-tests-push-for-decentralization
+- news | Japan Today | 2026-12-19 | China cancels ‘Dune: Part Three’ screenings after comments by costume designer on the Dalai Lama | https://japantoday.com/category/entertainment/china-cancels-%27dune-part-three%27-premiere-and-some-screenings
+- news | Japan Today | 2026-12-19 | Geneviève Bujold, Oscar-nominated star of 'Anne of the Thousand Days,' dies at 84 | https://japantoday.com/category/entertainment/genevieve-bujold-oscar-nominated-star-of-%27anne-of-the-thousand-days-%27-dies-at-84
+- news | Japan Today | 2026-12-19 | After the death of Punch, dueling petitions each condemn and defend Ichikawa zoo | https://japantoday.com/category/national/after-the-death-of-punch-dueling-petitions-each-condemn-and-defend-ichikawa-zoo
+- news | Japan Today | 2026-12-19 | U.S. serviceman in Okinawa arrested for drunken driving in possible curfew violation | https://japantoday.com/category/crime/update1-u.s.-serviceman-arrested-for-drunken-driving-in-possible-curfew-violation
+- news | Japan Today | 2026-12-19 | Man arrested for allegedly groping woman’s buttocks on train in Hyogo Prefecture | https://japantoday.com/category/crime/man-arrested-for-allegedly-groping-woman%E2%80%99s-buttocks-on-train-in-hyogo-prefecture
 - news | Nikkei Asia |  | Japanese companies issue record $160bn in foreign-currency bonds | https://asia.nikkei.com/business/finance/japanese-companies-issue-record-160bn-in-foreign-currency-bonds
+- news | Nikkei Asia |  | Number of emerging firms on Tokyo bourse to fall for 1st time in JPX era | https://asia.nikkei.com/business/markets/ipo/number-of-emerging-firms-on-tokyo-bourse-to-fall-for-1st-time-in-jpx-era
+- news | Nikkei Asia |  | Bali must put limits on its tourism boom | https://asia.nikkei.com/opinion/bali-must-put-limits-on-its-tourism-boom

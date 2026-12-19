@@ -1,7 +1,8 @@
-# trends — 2026-12-20 (Tokyo) — 39 items
+# trends — 2026-12-20 (Tokyo) — 70 items
 # kind | source | published | title | link
 
 - news | Boing Boing | 2026-12-19 | Find out what that unlabeled houseplant is with Plantum for $13.99 | https://boingboing.net/2026/12/19/find-out-what-that-unlabeled-houseplant-is-with-plantum-for-13-99.html
+- news | Boing Boing | 2026-12-19 | Get a lifetime PDF editor for Mac or Windows for $20.99 | https://boingboing.net/2026/12/19/get-a-lifetime-pdf-editor-for-mac-or-windows-for-20-99.html
 - news | GIGAZINE | 2026-12-19 | SANDISKのNAS用2.5インチSSD「NAS 600」の速度を測定してみた | https://gigazine.net/news/20261220-sandisk-ssd-nas-600/
 - news | GIGAZINE | 2026-12-19 | 14.0型ノートPCで世界最軽量な「FMV Note U(UX-L3B)」のバッテリー駆動時間やベンチマークを計測してみた | https://gigazine.net/news/20261220-fmv-note-u-benchmark/
 - news | Google Trends Japan | 2026-12-19 | ドゥームズデイ 考察 | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%89%E3%82%A5%E3%83%BC%E3%83%A0%E3%82%BA%E3%83%87%E3%82%A4+%E8%80%83%E5%AF%9F&date=2026-12-20+2026-12-20
@@ -14,6 +15,16 @@
 - news | Google Trends Japan | 2026-12-19 | スポティファイ | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%B9%E3%83%9D%E3%83%86%E3%82%A3%E3%83%95%E3%82%A1%E3%82%A4&date=2026-12-20+2026-12-20
 - news | Google Trends Japan | 2026-12-19 | アーリング・ブラウト・ハーランド | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%A2%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%BB%E3%83%96%E3%83%A9%E3%82%A6%E3%83%88%E3%83%BB%E3%83%8F%E3%83%BC%E3%83%A9%E3%83%B3%E3%83%89&date=2026-12-20+2026-12-20
 - news | Google Trends Japan | 2026-12-19 | 藤田ニコル | https://trends.google.com/trends/explore?geo=JP&q=%E8%97%A4%E7%94%B0%E3%83%8B%E3%82%B3%E3%83%AB&date=2026-12-20+2026-12-20
+- news | Google Trends Japan | 2026-12-19 | thời tiết | https://trends.google.com/trends/explore?geo=JP&q=th%E1%BB%9Di+ti%E1%BA%BFt&date=2026-12-20+2026-12-20
+- news | Google Trends Japan | 2026-12-19 | ジェラール・マルティン | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%B8%E3%82%A7%E3%83%A9%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%9E%E3%83%AB%E3%83%86%E3%82%A3%E3%83%B3&date=2026-12-20+2026-12-20
+- news | Google Trends Japan | 2026-12-19 | 生活費 | https://trends.google.com/trends/explore?geo=JP&q=%E7%94%9F%E6%B4%BB%E8%B2%BB&date=2026-12-20+2026-12-20
+- news | Google Trends Japan | 2026-12-19 | 날씨 | https://trends.google.com/trends/explore?geo=JP&q=%EB%82%A0%EC%94%A8&date=2026-12-20+2026-12-20
+- news | Google Trends Japan | 2026-12-19 | clima | https://trends.google.com/trends/explore?geo=JP&q=clima&date=2026-12-20+2026-12-20
+- news | Google Trends Japan | 2026-12-19 | サッカー | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC&date=2026-12-20+2026-12-20
+- news | Google Trends Japan | 2026-12-19 | 天氣 | https://trends.google.com/trends/explore?geo=JP&q=%E5%A4%A9%E6%B0%A3&date=2026-12-20+2026-12-20
+- news | Google Trends Japan | 2026-12-19 | 今井春花 | https://trends.google.com/trends/explore?geo=JP&q=%E4%BB%8A%E4%BA%95%E6%98%A5%E8%8A%B1&date=2026-12-20+2026-12-20
+- news | Google Trends Japan | 2026-12-19 | しんみ | https://trends.google.com/trends/explore?geo=JP&q=%E3%81%97%E3%82%93%E3%81%BF&date=2026-12-20+2026-12-20
+- news | Google Trends Japan | 2026-12-19 | 高速道路 渋滞 | https://trends.google.com/trends/explore?geo=JP&q=%E9%AB%98%E9%80%9F%E9%81%93%E8%B7%AF+%E6%B8%8B%E6%BB%9E&date=2026-12-20+2026-12-20
 - news | Google Trends US | 2026-12-19 | posiciones de manchester city contra hull city | https://trends.google.com/trends/explore?geo=US&q=posiciones+de+manchester+city+contra+hull+city&date=2026-12-20+2026-12-20
 - news | Google Trends US | 2026-12-19 | ac milan | https://trends.google.com/trends/explore?geo=US&q=ac+milan&date=2026-12-20+2026-12-20
 - news | Google Trends US | 2026-12-19 | lj phillips jr | https://trends.google.com/trends/explore?geo=US&q=lj+phillips+jr&date=2026-12-20+2026-12-20
@@ -24,14 +35,32 @@
 - news | Google Trends US | 2026-12-19 | very high covid wastewater states | https://trends.google.com/trends/explore?geo=US&q=very+high+covid+wastewater+states&date=2026-12-20+2026-12-20
 - news | Google Trends US | 2026-12-19 | faizon brandon | https://trends.google.com/trends/explore?geo=US&q=faizon+brandon&date=2026-12-20+2026-12-20
 - news | Google Trends US | 2026-12-19 | cortland football | https://trends.google.com/trends/explore?geo=US&q=cortland+football&date=2026-12-20+2026-12-20
+- news | Google Trends US | 2026-12-19 | winter storm | https://trends.google.com/trends/explore?geo=US&q=winter+storm&date=2026-12-20+2026-12-20
+- news | Google Trends US | 2026-12-19 | tro | https://trends.google.com/trends/explore?geo=US&q=tro&date=2026-12-20+2026-12-20
+- news | Google Trends US | 2026-12-19 | fox one | https://trends.google.com/trends/explore?geo=US&q=fox+one&date=2026-12-20+2026-12-20
+- news | Google Trends US | 2026-12-19 | eli stowers | https://trends.google.com/trends/explore?geo=US&q=eli+stowers&date=2026-12-20+2026-12-20
+- news | Google Trends US | 2026-12-19 | why is there nfl games today | https://trends.google.com/trends/explore?geo=US&q=why+is+there+nfl+games+today&date=2026-12-20+2026-12-20
+- news | Google Trends US | 2026-12-19 | erin andrews | https://trends.google.com/trends/explore?geo=US&q=erin+andrews&date=2026-12-20+2026-12-20
+- news | Google Trends US | 2026-12-19 | eagles qb | https://trends.google.com/trends/explore?geo=US&q=eagles+qb&date=2026-12-20+2026-12-20
+- news | Google Trends US | 2026-12-19 | aew worlds end 2026 | https://trends.google.com/trends/explore?geo=US&q=aew+worlds+end+2026&date=2026-12-20+2026-12-20
+- news | Google Trends US | 2026-12-19 | trail blazers vs hornets | https://trends.google.com/trends/explore?geo=US&q=trail+blazers+vs+hornets&date=2026-12-20+2026-12-20
+- news | Google Trends US | 2026-12-19 | fc barcelona vs real sociedad standings | https://trends.google.com/trends/explore?geo=US&q=fc+barcelona+vs+real+sociedad+standings&date=2026-12-20+2026-12-20
 - news | Hypebeast | 2026-12-19 | The Air Force 1 That Doesn’t Wait for Clear Skies | https://hypebeast.com/2026/12/the-air-force-1-that-doesnt-wait-for-clear-skies
 - news | Hypebeast | 2026-12-19 | Jacques Marie Mage Turns Stanley Kubrick’s ‘A Clockwork Orange’ Into Eyewear | https://hypebeast.com/2026/12/jacques-marie-mage-stanley-kubrick-a-clockwork-orange-eyewear-release-info
 - news | Hypebeast | 2026-12-19 | New Arrivals From HBX: Human Made | https://hypebeast.com/2026/12/new-arrivals-from-hbx-human-made-12
+- news | Kotaku | 2026-12-19 | New Trailer And Plot Details For Naruto: Shadow Rising Released, Live-Action Naruto Movie Credited For Its Existence | https://kotaku.com/new-trailer-and-plot-details-for-naruto-shadow-rising-released-live-action-naruto-movie-credited-for-its-existence-2001011107
+- news | Kotaku | 2026-12-19 | Long-Rumored, Extra-Violent Assembly Cut Of Gremlins Leaks Online | https://kotaku.com/long-rumored-extra-violent-assembly-cut-of-gremlins-leaks-online-2001011117
+- news | Kotaku | 2026-12-19 | Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank | https://kotaku.com/newly-discovered-gta-6-glitch-lets-you-keep-and-customize-the-tank-2001011124
+- news | Kotaku | 2026-12-19 | Avengers: Doomsday Stars Describe Film’s Production As Expensive, Confusing Mess In New Report | https://kotaku.com/avengers-doomsday-stars-describe-films-production-as-expensive-confusing-mess-in-new-report-2001011128
 - news | Memebase | 2026-12-19 | ‘You’re doing the best you can, Mom and Dad!': A family gathering of parenting laughs for witty mothers and fathers (December 19, 2026) | https://cheezburger.com/47727109/youre-doing-the-best-you-can-mom-and-dad-a-family-gathering-of-parenting-laughs-for-witty-mothers
 - news | Memebase | 2026-12-19 | The Most Entertaining Takes From TikTok This Week (December 19, 2026) | https://cheezburger.com/47715589/the-most-entertaining-takes-from-tiktok-this-week-december-19-2026
 - news | Memebase | 2026-12-19 | 25+ Grandma Memes Baking Cookies and Knitting Sweaters | https://cheezburger.com/47716613/25-grandma-memes-baking-cookies-and-knitting-sweaters
 - news | Memebase | 2026-12-19 | 25 Snow Memes to Enjoy From the Warm Side of the Window | https://cheezburger.com/47708677/25-snow-memes-to-enjoy-from-the-warm-side-of-the-window
+- news | Memebase | 2026-12-19 | Missing Your Childhood in The 90s?: 20 Millennial Nostalgia Memes | https://cheezburger.com/47706117/missing-your-childhood-in-the-90s-20-millennial-nostalgia-memes
+- news | Memebase | 2026-12-19 | Relatable Memes for Moms Keeping Everything Together and Needing a Break from Parenting | https://cheezburger.com/47723269/relatable-memes-for-moms-keeping-everything-together-and-needing-a-break-from-parenting
+- news | Memebase | 2026-12-19 | Funny Shirts to Model on the Runway of Laughter (December 19, 2026) | https://cheezburger.com/47724549/funny-shirts-to-model-on-the-runway-of-laughter-december-19-2026
 - news | Real Sound | 2026-12-20 | 板野友美「みんなは何枚目が好き？」 LA旅行でセレブなおしゃれコーデ「見惚れてます」「顔が小さい」 | https://realsound.jp/2026/12/post-2621457.html
+- news | Real Sound | 2026-12-20 | Fujii Kaze（藤井 風）、300席の会場から東京ドームへ デビュー前から規格外の飛躍を遂げてきたライブの軌跡 | https://realsound.jp/2026/12/post-2620490.html
 - news | The Daily Dot | 2026-12-19 | TikToker’s Test Results Nearly Ended Her Relationship During Pregnancy: ‘Is that his character?’ | https://dailydot.com/pregnant-woman-false-positive-test-36-weeks/
 - news | Togetter | 2026-12-19 | 「何だその無礼な乳は！許す！」切捨御免を描いた一枚のイラスト、切り捨てられそうなお姉さんがとても色気を感じる | https://togetter.com/li/2786238
 - news | Togetter | 2026-12-19 | 【閲覧注意】「入隊の儀式をやる」陸自の「私的訓練」事件が大きな議論となる中、自衛隊内、男性同士の性暴力が壮絶だった | https://togetter.com/li/2786258
@@ -39,4 +68,6 @@
 - news | Togetter | 2026-12-19 | 「浮世絵の二の舞」将来の印税にも評価額で税金が発生するなど、漫画にかかる相続税の深刻さに非難の声 | https://togetter.com/li/2786275
 - news | Togetter | 2026-12-19 | 新築の際、軽い気持ちで庭に『ゴールドクレスト』を植えるのはやめておいた方が良い→その理由とは？「素人が軽いノリで植樹するのは絶対にやめた方がいい」 | https://togetter.com/li/2786289
 - news | Togetter | 2026-12-19 | 「すっげー時代」資産のあった古代ローマには飯に香草を山ほど使った→結果、一部が絶滅になり、最後の一本は皇帝ネロに献上された | https://togetter.com/li/2786300
+- news | Togetter | 2026-12-19 | 年末年始にマンガをガッツリ読みたいです！面白すぎて止まらない良作多数「1日外出録ハンチョウ」「天国大魔境」「妹は知っている」「異世界サムライ」全巻購入不可避っ | https://togetter.com/li/2786304
+- news | Togetter | 2026-12-19 | 「コミケに求めている同人誌とはこういうもの」しゃぶ葉を愛した通が執筆した『しゃぶ葉攻略読本』がガチ過ぎてスゴい | https://togetter.com/li/2786332
 - news | オモコロ | 2026-12-19 | ニュース！オモコロウォッチ！200「お前のサムネなあ、青くなってきている」 | https://omocoro.jp/radio/602498/

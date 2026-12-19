@@ -1,4 +1,4 @@
-# film — 2026-12-20 (Tokyo) — 8 items
+# film — 2026-12-20 (Tokyo) — 17 items
 # kind | source | published | title | link
 
 - news | IndieWire | 2026-12-19 | Do You Really Need to See ‘Dune: Part Three’ in IMAX 70mm? | https://www.indiewire.com/features/craft/dune-part-three-formats-compared-imax-70-mm-1235238282/
@@ -7,5 +7,14 @@
 - news | The Hollywood Reporter | 2026-12-19 | The Question Marvel Must Ask Itself Now | https://www.hollywoodreporter.com/movies/movie-features/the-question-marvel-must-ask-itself-now-1236780385/
 - news | The Hollywood Reporter | 2026-12-19 | ‘Avengers: Doomsday’ Flies to Record $180M Opening Day, Topping ‘Spider-Man: Brand New Day’ | https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-opening-day-record-spider-man-1236780686/
 - news | The Hollywood Reporter | 2026-12-19 | I Used to Work On Reality TV Sets. Now Jobs Are All In Branded Content | https://www.hollywoodreporter.com/business/business-news/reality-tv-branded-content-producer-1236778274/
+- news | The Hollywood Reporter | 2026-12-19 | ‘Hawaii Five-0’ Star Chi McBride’s Cause of Death Revealed | https://www.hollywoodreporter.com/news/general-news/hawaii-five-0-star-chi-mcbride-cause-of-death-1236780645/
+- news | The Hollywood Reporter | 2026-12-19 | The Invented Scene That Clinched the ‘Elsinore’ Script | https://www.hollywoodreporter.com/movies/movie-features/scene-elsinore-script-1236777610/
+- news | The Hollywood Reporter | 2026-12-19 | 25 Years Before Nvidia, Enron Enthralled Us With Corporate Scandal | https://www.hollywoodreporter.com/business/business-news/nvidia-enron-corporate-scandal-1236777388/
+- news | The Hollywood Reporter | 2026-12-19 | Scarlett Johansson Says She Wanted to Work With Robert Pattinson for Years Before Joining ‘The Batman Part II’: “Maybe This Is Our Moment” | https://www.hollywoodreporter.com/movies/movie-news/why-scarlett-johansson-joined-the-batman-2-robert-pattinson-1236780739/
 - news | Variety | 2026-12-19 | Box Office: ‘Avengers: Doomsday’ Breaks Opening Day Record with $180 Million on Friday, Unseating ‘Spider-Man: Brand New Day’ | https://variety.com/2026/film/box-office/box-office-avengers-doomsday-breaks-opening-day-record-1236979886/
 - news | Variety | 2026-12-19 | Curry Barker and Chris Rock on What Comedy and Horror Have in Common and Why ‘Movies Are Like Sex’ | https://variety.com/2026/film/features/curry-barker-chris-rock-obsession-movies-sex-1236976868/
+- news | Variety | 2026-12-19 | ‘Avengers: Doomsday’ Gets ‘B’ CinemaScore, Tying ‘The Marvels’ and ‘Ant-Man and the Wasp: Quantumania’ | https://variety.com/2026/film/news/avengers-doomsday-b-cinemascore-marvel-eternals-ant-man-1236979899/
+- news | Variety | 2026-12-19 | How ‘Dune 3’ Used a Pig’s Head to Make Robert Pattinson’s Gross, Shape-Shifting Sounds as Scytale | https://variety.com/2026/artisans/news/dune-3-robert-pattinson-scytale-shape-shifting-pig-head-1236975917/
+- news | Variety | 2026-12-19 | Justin Timberlake ‘Didn’t Have Final Cut’ of His Documentary and Wasn’t ‘Happy’ When He First Watched It, Says Director: ‘He Definitely Wanted Some Things Out’ | https://variety.com/2026/music/news/justin-timberlake-final-cut-documentary-wasnt-happy-1236979910/
+- news | Variety | 2026-12-19 | Scarlett Johansson Signed on for ‘Batman 2’ Because She’d ‘Been Trying’ to Work With Robert Pattinson ‘For a Long Time’ and Said: ‘Maybe This Is Our Moment’ | https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917/
+- news | Variety | 2026-12-19 | Here’s Where to Watch Devin Haney vs. Liam Paro Welterweight Unification Title Boxing Match Live Online | https://variety.com/2026/shopping/news/how-to-watch-haney-vs-paro-dazn-boxing-live-online-1236976083/

@@ -1,4 +1,4 @@
-# music — 2026-12-20 (Tokyo) — 46 items
+# music — 2026-12-20 (Tokyo) — 50 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-19 | Mad Filter 2 adds a step sequencer and goes FREE for Christmas | https://bedroomproducersblog.com/2026/12/19/mad-filter-2-free/
@@ -16,6 +16,8 @@
 - news | KVR Audio top stories | 2026-12-19 | Algoriffix updates Transkr to v4.3 with MIDI CC output | https://www.kvraudio.com/news/algoriffix-updates-transkr-to-v4-3-with-midi-cc-output-70697?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70697
 - news | KVR Audio top stories | 2026-12-19 | W. A. Production releases Monstrum Bass Growler Plug-in | https://www.kvraudio.com/news/w-a-production-releases-monstrum-bass-growler-plug-in-70694?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70694
 - news | KVR Audio top stories | 2026-12-19 | HoRNet Releases Natural Piano - Physically Modelled Piano Instrument | https://www.kvraudio.com/news/hornet-releases-natural-piano---physically-modelled-piano-instrument-70699?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70699
+- news | KVR Audio top stories | 2026-12-19 | rncbc.org updates Qtractor to v1.7.1 and Vee One Suite to v1.5.3 for Linux | https://www.kvraudio.com/news/rncbc-org-updates-qtractor-to-v1-7-1-and-vee-one-suite-to-v1-5-3-for-linux-70700?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70700
+- news | KVR new plugins & apps | 2026-12-19 | tokyomeltdown Level Mirror | https://www.kvraudio.com/product/level-mirror-by-tokyomeltdown?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42610
 - news | KVR new plugins & apps | 2026-12-19 | 24 Karat Recordings CHRYSOS | https://www.kvraudio.com/product/chrysos-by-24-karat-recordings?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42616
 - news | KVR new plugins & apps | 2026-12-19 | Kreuzberg Audio SCHLEIFE | https://www.kvraudio.com/product/schleife-by-kreuzberg-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42617
 - news | KVR new plugins & apps | 2026-12-19 | JAWS SOUND Punch The Monkey — 申拳 — | https://www.kvraudio.com/product/punch-the-monkey-by-jaws-sound?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42618
@@ -46,4 +48,6 @@
 - news | KVR new plugins & apps | 2026-12-19 | TripperMusic WavePolyChrome – The 1978 Farfisa Polychrome Choir Machine, Reborn as a Plugin | https://www.kvraudio.com/product/wavepolychrome-the-1978-farfisa-polychrome-choir-machine-reborn-as-a-plugin-by-trippermusic?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42647
 - news | KVR new plugins & apps | 2026-12-19 | B2K Vekt Audio Hub | https://www.kvraudio.com/product/vekt-audio-hub-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42648
 - news | KVR new plugins & apps | 2026-12-19 | Biltroy Audio Biltroy Scope | https://www.kvraudio.com/product/biltroy-scope-by-biltroy-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42649
+- news | KVR new plugins & apps | 2026-12-19 | DiBase Spin4Evar | https://www.kvraudio.com/product/spin4evar-by-dibase?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42650
+- news | MusicRadar | 2026-12-19 | “The versatility of the EAD is extremely impressive, with applications across the board”: Yamaha EAD20 review | https://www.musicradar.com/drums/drum-gear/yamaha-ead20-review
 - news | Synth Anatomy | 2026-12-19 | Daisy Audio Seed3 Dev Kits: build hardware synths & effects as easily as patching a software modular | https://synthanatomy.com/2026/12/daisy-audio-seed3-dev-kits-three-open-hardware-platforms-for-your-custom-synths-modules-and-pedals.html
