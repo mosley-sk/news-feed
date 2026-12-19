@@ -1,4 +1,4 @@
-# japan — 2026-12-19 (Tokyo) — 35 items
+# japan — 2026-12-19 (Tokyo) — 53 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-18 | Strong rebuke of Trump's Epstein veto is a preview how his influence may wane as a lame duck | https://japantoday.com/category/features/opinions/a-strong-rebuke-of-trump%27s-epstein-veto-is-a-preview-how-his-influence-may-wane-as-a-lame-duck
@@ -23,6 +23,11 @@
 - news | Japan Today | 2026-12-18 | Justin Timberlake reveals he was sexually abused at age 3 | https://japantoday.com/category/entertainment/justin-timberlake-reveals-he-was-sexually-abused-at-age-3
 - news | Japan Today | 2026-12-18 | James Bond game '007 First Light' to get sequel | https://japantoday.com/category/entertainment/james-bond-game-%27007-first-light%27-to-get-sequel
 - news | Japan Today | 2026-12-18 | 'your name.' director Makoto Shinkai reveals new anime movie, 'Window Between Us' | https://japantoday.com/category/entertainment/your-name-director-makoto-shinkai-reveals-new-anime-movie-window-between-us
+- news | Japan Today | 2026-12-19 | U.N. Security Council agrees to a senior U.N. official as caretaker after failing to pick a new leader | https://japantoday.com/category/world/un-security-council-agrees-to-a-senior-un-official-as-caretaker-after-failing-to-pick-a-new-leader
+- news | Japan Today | 2026-12-19 | Eisenkot says Israel won't leave Gaza for 'foreseeable future' | https://japantoday.com/category/world/eisenkot-says-israel-won%27t-leave-gaza-for-%27foreseeable-future%27
+- news | Japan Today | 2026-12-19 | 'Dunesday': Fans throng theaters for biggest movie day of the year | https://japantoday.com/category/entertainment/%27dunesday%27-fans-throng-theaters-for-biggest-movie-day-of-the-year
+- news | Japan Today | 2026-12-19 | Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea | https://japantoday.com/category/world/trump-says-a-meeting-will-be-scheduled-%E2%80%98sometime-next-year%E2%80%99-with-north-korea%E2%80%99s-kim-jong-un
+- news | Japan Today | 2026-12-19 | Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO | https://japantoday.com/category/world/luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo2
 - news | Nikkei Asia |  | Toyota workers union sets 1st group-wide pay raise target in 7 years | https://asia.nikkei.com/spotlight/work/toyota-workers-union-sets-1st-group-wide-pay-raise-target-in-7-years
 - news | Nikkei Asia |  | Japan developer lures price-shy condo buyers with robot vacuums, smart blinds | https://asia.nikkei.com/business/markets/property/japan-developer-lures-price-shy-condo-buyers-with-robot-vacuums-smart-blinds
 - news | Nikkei Asia |  | Kansai Electric buys Rihga Royal Hotel Osaka from property investor BGO | https://asia.nikkei.com/business/markets/property/kansai-electric-buys-rihga-royal-hotel-osaka-from-property-investor-bgo
@@ -34,5 +39,18 @@
 - news | Nikkei Asia |  | EU at impasse on excluding Japan, South Korea from EV parts incentives | https://asia.nikkei.com/business/automobiles/eu-at-impasse-on-excluding-japan-south-korea-from-ev-parts-incentives
 - news | Nikkei Asia |  | Japan's defense strategy overhaul a 'step in right direction': Pentagon official | https://asia.nikkei.com/politics/international-relations/japan-s-defense-strategy-overhaul-a-step-in-right-direction-pentagon-official
 - news | Nikkei Asia |  | Vietnam's Mekong Delta rice crop threatened by El Nino and energy crisis | https://asia.nikkei.com/spotlight/big-in-asia/vietnam-s-mekong-delta-rice-crop-threatened-by-el-nino-and-energy-crisis
+- news | Nikkei Asia |  | Japan weather agency warns snow in Tokyo area to cause disruptions | https://asia.nikkei.com/business/travel-leisure/japan-weather-agency-warns-snow-in-tokyo-area-to-cause-disruptions2
+- news | Nikkei Asia |  | Trump hints at possible meeting with North Korea's Kim next year | https://asia.nikkei.com/politics/international-relations/trump-hints-at-possible-meeting-with-north-korea-s-kim-next-year
+- news | Nikkei Asia |  | Myanmar's mushrooming private schools face tighter regulations | https://asia.nikkei.com/business/education/myanmar-s-mushrooming-private-schools-face-tighter-regulations
 - news | The Japan Times | 2026-12-18 | Chiikawa and ‘Hormuz shock’ top 2026’s sumo-style consumer rankings | https://www.japantimes.co.jp/life/2026/12/19/lifestyle/hit-products-2026-chiikawa-hormuz-banzuke-nikkei/
 - news | The Japan Times | 2026-12-18 | Strong Hokkaido quake prompts rare advisory for subsequent temblor | https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/
+- news | The Japan Times | 2026-12-19 | Yen slips as BOJ’s Ueda struggles to ‘out-hawk’ Fed | https://www.japantimes.co.jp/business/2026/12/19/markets/yen-slips-boj-ueda-fed/
+- news | The Japan Times | 2026-12-19 | BOJ faces tough road ahead navigating hawkish Fed and weak yen | https://www.japantimes.co.jp/business/2026/12/19/economy/boj-ueda-japanese-economy-focus/
+- news | The Japan Times | 2026-12-19 | Japan considering four income threshold options for elderly medical costs | https://www.japantimes.co.jp/news/2026/12/19/japan/science-health/income-threshold-elderly-medical-costs/
+- news | The Japan Times | 2026-12-19 | LDP drops plan to start Upper House debates on seat cut bill Monday | https://www.japantimes.co.jp/news/2026/12/19/japan/politics/upper-house-debates-seat-cut-bill/
+- news | The Japan Times | 2026-12-19 | Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO | https://www.japantimes.co.jp/news/2026/12/19/world/crime-legal/luigi-mangione-sentenced-35-years/
+- news | The Japan Times | 2026-12-19 | Nvidia’s Madison Huang turns on charm to rebuild father’s status | https://www.japantimes.co.jp/business/2026/12/19/tech/nvidia-madison-huang/
+- news | The Japan Times | 2026-12-19 | Trump labels Taiwan-made chips as ‘made in China’ | https://www.japantimes.co.jp/business/2026/12/19/tech/trump-labels-taiwan-chips-china/
+- news | The Japan Times | 2026-12-19 | Trump’s grip on Republicans weakened by Epstein veto | https://www.japantimes.co.jp/news/2026/12/19/world/politics/trump-republicans-weakened-epstein-veto/
+- news | The Japan Times | 2026-12-19 | Bernie? Ro? U.S. progressives scour for presidential candidate after AOC chooses Senate. | https://www.japantimes.co.jp/news/2026/12/19/world/politics/us-progressives-presidential-candidate/
+- news | The Japan Times | 2026-12-19 | Trump threatens to pull U.S. troops from South Korea over trade deficit | https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/

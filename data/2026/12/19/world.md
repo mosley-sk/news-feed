@@ -1,4 +1,4 @@
-# world — 2026-12-19 (Tokyo) — 84 items
+# world — 2026-12-19 (Tokyo) — 109 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-18 | Boat sinks off Italy’s Lampedusa killing at least 15 migrants | https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss
@@ -30,6 +30,21 @@
 - news | Al Jazeera | 2026-12-18 | How UNESCO’s intangible heritage list became a political flashpoint | https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss
 - news | Al Jazeera | 2026-12-18 | Cuba’s GDP collapses, US imposes new sanctions: What we know | https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss
 - news | Al Jazeera | 2026-12-18 | Mourners honour Brooklyn subway station assault victim “Jacky” | https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Drones hit three ships off Romania, leaving one captain missing | https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Sara Duterte’s impeachment is no victory for Philippine democracy | https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss
+- news | Al Jazeera | 2026-12-18 | Canada’s commitment to international law stops at Palestine | https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Iran war live: Tehran accuses US of arming dissidents, seizes weapons | https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Mangione sentenced to 35 years in killing of UnitedHealthcare CEO | https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Chile firefighters, forestry workers get long jail terms for fatal arson | https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Trump threatens to pull US troops in meeting with South Korean leader | https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Death toll from mudslide in Peruvian Andes rises to 21 | https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Belgian inmates stage prison break worthy of cinema | https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Philippines’ ex-VP Duterte accepts removal, asks followers not to protest | https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Secret burial sites found in Mexico amid outcry over missing | https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Bolivian teachers clash with police at rally against education reforms | https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | UN to appoint caretaker leader after failing to pick new secretary-general | https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Hezbollah supporters launch fireworks toward govt headquarters | https://www.aljazeera.com/video/newsfeed/2026/12/19/hezbollah-supporters-launch-fireworks-toward-govt-headquarters?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | US judge bars use of Guantanamo to hold immigrants awaiting deportation | https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss
 - news | BBC World | 2026-12-18 | US man who faced nine execution dates told by judge he can walk free from court | https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-18 | Black man stopped by police nearly a dozen times wins landmark Canada court case | https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-18 | Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial | https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss
@@ -39,6 +54,13 @@
 - news | BBC World | 2026-12-18 | Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO | https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-18 | Our activist friend got 10 more years in jail and now he's scared we'll forget him | https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-18 | US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster | https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-19 | A little boy's thank you letter takes this Indian film to Oscars | https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-19 | Emotional testimony and an apology: Inside Luigi Mangione’s sentencing | https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-19 | 'I feel like a beggar' - the financial burden cancer patients face in Kenya | https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-19 | How Tulum's 'barefoot-luxury' tourism boom went bust | https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-19 | Japan approves major defence spending boost in response to 'strong sense of crisis' | https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-19 | Release of new Epstein files face uncertain path even with new law, legal experts say | https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-19 | Fiji extends state of disaster as El Niño fuels severe drought | https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-18 | China warns Japan to 'stop crossing the line' on Taiwan | https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-18 | Germany calls for 'safe sea routes' amid Ukraine, Iran wars | https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-18 | What'll happen with Epstein files after Congress overrides Trump veto? | https://www.dw.com/en/what-ll-happen-with-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf
@@ -59,7 +81,9 @@
 - news | France 24 | 2026-12-18 | French government passes 2027 budget after surviving all no-confidence votes | https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes
 - news | France 24 | 2026-12-18 | The World This Year. 2026 Wrapped. 2027 Foretold. | https://www.france24.com/en/tv-shows/the-world-this-week/20261218-the-world-this-year-2026-wrapped-2027-foretold
 - news | France 24 | 2026-12-18 | Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing | https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing
+- news | France 24 | 2026-12-18 | UK PM wants to replace the unelected chamber with an elected Senate | https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate
 - news | NPR World | 2026-12-18 | After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait' | https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account
+- news | NPR World | 2026-12-18 | In Italy, a new generation of peace activists pushes back as European countries rearm | https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm
 - news | New York Times World | 2026-12-18 | Sex Is Not a ‘Marital Duty,’ New French Law Makes Clear | https://www.nytimes.com/2026/12/18/world/europe/france-sex-marital-duty-law.html
 - news | New York Times World | 2026-12-18 | The UK’s House of Lords Survived Centuries. Is This How It Ends? | https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html
 - news | New York Times World | 2026-12-18 | 2026 in Pictures | https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html
@@ -81,6 +105,7 @@
 - news | The Guardian World | 2026-12-18 | Equatorial Guinea could send man deported by US back to Eritrea, UN warns | https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation
 - news | The Guardian World | 2026-12-18 | Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84 | https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead
 - news | The Guardian World | 2026-12-18 | Australian of the Year Katherine Bennell-Pegg knocked back for mission to International Space Station | https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station
+- news | The Guardian World | 2026-12-19 | Trump tells South Korean president US troops will be pulled unless trade deficit reduced | https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced
 - official | UN News | 2026-12-18 | Afghanistan: ‘More and more children are going to die’ as clinics close | https://news.un.org/feed/view/en/story/2026/12/1169027
 - official | UN News | 2026-12-18 | Anti-migrant sentiment growing worldwide: IOM chief | https://news.un.org/feed/view/en/story/2026/12/1169025
 - official | UN News | 2026-12-18 | Internet Governance Forum closes with call for inclusive, accountable AI | https://news.un.org/feed/view/en/story/2026/12/1169032

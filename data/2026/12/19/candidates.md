@@ -1,42 +1,48 @@
 # Candidates — 2026-12-19 (Tokyo) — last 24h
-# 1539 items collected, 1528 after mutes, 1410 distinct stories; top stories per section below.
+# 1582 items collected, 1571 after mutes, 1445 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (220 stories)
-- 8.5 | news | 6 sources: BBC World; Al Jazeera; France 24; WSJ Markets +2 | 2026-12-18 | Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO | https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss
-  > The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.
-  also: https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing
+## world (233 stories)
+- 14.5 | news | 8 sources: BBC World; Al Jazeera; France 24; WSJ Markets +4 | 2026-12-19 | Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO | https://japantoday.com/category/world/luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo2
+  > Luigi Mangione was sentenced to more than 35 years in federal prison on Friday for stalking and fatally shooting insurance executive Brian Thompson on a Manhattan sidewalk, a killing…
+  also: https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss
 - 5.5 | news | 2 sources: BBC World; France 24 | 2026-12-18 | Mangione faces sentencing over killing of US health care boss | https://www.france24.com/en/video/20261218-mangione-faces-sentencing-over-killing-of-us-health-care-boss
   > Luigi Mangione will be sentenced Friday on federal stalking charges related to his deadly shooting of a US health insurance executive in New York, with prosecutors seeking life in prison for what they called a "targeted assassination." The 28-year-old pleaded guilty in August to two stalking counts leading to the death of UnitedHealthcare CEO Brian Thompson in 2024. In a crime that shook the…
   also: https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss
 - 5.0 | news | 1 sources: The Guardian World | 2026-12-18 | Guardian publishes US government records on RFK Jr’s trip to Samoa | https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip
   > Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the world’s leading anti-vaccine groups, Children’s Health Defense. Months later, a…
+- 4.5 | news | 2 sources: The Guardian World; France 24 | 2026-12-18 | Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention | https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention
+  > Prime minister says Britain cannot become a ‘museum state’ after Buckingham Palace expresses concern about his proposals The UK cannot become “a museum state”, Andy Burnham has said, as government officials and constitutional experts rounded on King Charles for publicly intervening in plans to abolish the House of Lords . Sources in Whitehall said they were taken aback at the royal intervention,…
+  also: https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate
+- 4.5 | news | 2 sources: The Guardian World; The Japan Times | 2026-12-19 | Trump tells South Korean president US troops will be pulled unless trade deficit reduced | https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced
+  > In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un.…
+  also: https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/
 - 4.0 | news | 3 sources: France 24; Japan Today; DW World | 2026-12-18 | US Congress overrides Trump's Epstein veto in humiliating rebuke | https://www.france24.com/en/video/20261218-us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke
-  > US lawmakers voted overwhelmingly Thursday to override Donald Trump's veto of a bill to force the release of more files on Jeffrey Epstein, with Republicans joining Democrats to hand a stunning rebuke to the weakened president. Trump, whose second presidency has been dogged by the scandal over the late sex offender, had vetoed the Epstein Files Transparency Act II minutes before it was set to…
+  > US lawmakers voted overwhelmingly Thursday to override Donald Trump's veto of a bill to force the release of more files on Jeffrey Epstein, with Republicans…
   also: https://www.france24.com/en/epstein-files-trump-says-he-has-nothing-to-hide-as-congress-overrides-veto https://www.france24.com/en/americas/20261218-congress-overrides-trump-s-veto-of-the-epstein-bill-what-happens-now
+- 4.0 | news | 1 sources: Al Jazeera | 2026-12-19 | US judge bars use of Guantanamo to hold immigrants awaiting deportation | https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss
+  > Federal law does not permit Homeland Security to use overseas sites as immigration detention centres, judge rules.
+- 4.0 | news | 1 sources: Al Jazeera | 2026-12-18 | Drones hit three ships off Romania, leaving one captain missing | https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss
+  > Attacks take place in two waves near the Romanian port of Sulina, close to the Ukrainian border.
 - 4.0 | news | 1 sources: Al Jazeera | 2026-12-18 | Japan hikes interest rates to highest level since 1995 | https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss
   > Bank of Japan lifts key rate to 1.5 percent amid AI boom and higher energy costs.
-- 3.0 | news | 1 sources: The Guardian World | 2026-12-18 | Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention | https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention
-  > Prime minister says Britain cannot become a ‘museum state’ after Buckingham Palace expresses concern about his proposals The UK cannot become “a museum state”,…
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-18 | Belgian forgery investigators seize thousands of artworks | https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss
   > Investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet and Salvador Dali, among others.
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-18 | WHO chief urges end to conflict complicating Congo’s bid to beat Ebola | https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss
   > Attacks on health centres and displacement hinder efforts to contain outbreak, which has killed more than 6,600 people.
 - 3.0 | news | 1 sources: DW World | 2026-12-18 | China warns Japan to 'stop crossing the line' on Taiwan | https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-world-4025-rdf
   > China and Japan have been trading barbs since November 2025, when Japanese PM Sanae Takaichi warned of the dangers a Chinese attack on Taiwan would pose. A new…
-- 3.0 | news | 1 sources: Al Jazeera | 2026-12-18 | US government to extend Trump tariff refunds to small importers | https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss
-  > Small importers previously excluded from the government's electronic tariff refund system will now be given access.
-- 3.0 | news | 1 sources: Al Jazeera | 2026-12-18 | Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal | https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss
-  > PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.
-- 3.0 | news | 1 sources: Al Jazeera | 2026-12-18 | Cuba’s GDP collapses, US imposes new sanctions: What we know | https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss
-  > The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.
 
-## japan (86 stories)
+## japan (99 stories)
 - 7.5 | news | 2 sources: Nikkei Asia; BBC Asia | 2026-12-18 | Japan lifts interest rate again, ending the year with most hikes since 1989 | https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss
   > The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.
   also: https://asia.nikkei.com/economy/bank-of-japan/boj-raises-rates-to-1.5-most-hikes-in-a-single-year-since-1989
+- 6.0 | news | 1 sources: The Japan Times | 2026-12-19 | Yen slips as BOJ’s Ueda struggles to ‘out-hawk’ Fed | https://www.japantimes.co.jp/business/2026/12/19/markets/yen-slips-boj-ueda-fed/
+  > Japan's currency slipped to ¥161.67 per dollar in early New York trading, after earlier gaining as much as 0.5%.
+- 6.0 | news | 1 sources: The Japan Times | 2026-12-19 | BOJ faces tough road ahead navigating hawkish Fed and weak yen | https://www.japantimes.co.jp/business/2026/12/19/economy/boj-ueda-japanese-economy-focus/
+  > Central bank Gov. Kazuo Ueda must now figure out when to slow the current cadence of boosting borrowing costs every three months.
 - 6.0 | news | 3 sources: The Guardian World; The Japan Times; Japan Today | 2026-12-18 | US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan | https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate
   > Chinese foreign ministry claimed Trump told Xi the US ‘does not support the views and actions’ of Taiwan’s leader The US has described China’s description of a conversation between Xi Jinping and Donald Trump as “inaccurate” in comments that are likely to irritate Beijing. After a dinner between the US and Chinese presidents in Miami on Tuesday, China’s ministry of foreign affairs described Trump…
   also: https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/us-china-trump-taiwan-lai/ https://japantoday.com/category/world/us-says-china-inaccurately-quoted-trump-on-taiwan
@@ -49,21 +55,16 @@
   also: https://japantoday.com/category/entertainment/justin-timberlake-reveals-he-was-sexually-abused-at-age-3 https://www.rollingstone.com/music/music-news/justin-timberlake-child-abuse-victim-allegations-1235676772/
 - 4.0 | news | 3 sources: Japan Today; The Japan Times; France 24 | 2026-12-18 | Can British Prime Minister Andy Burnham bring growth if he can't spell it? | https://www.france24.com/en/tv-shows/press-review/20261218-can-british-prime-minister-andy-burnham-bring-growth-if-he-can-t-spell-it
   > PRESS REVIEW – Friday, December 18: Britain's front pages dissect Prime Minister Andy Burnham's ten-year plan, from free bus fares to replacing the House of…
-  also: https://japantoday.com/category/world/burnham-denies-rift-with-king-charles-iii-over-uk-leader%27s-plan-to-replace-house-of-lords https://www.japantimes.co.jp/news/2026/12/18/world/politics/burnham-house-of-lords/
+  also: https://japantoday.com/category/world/burnham-denies-rift-with-king-charles-iii-over-uk-leader%27s-plan-to-replace-house-of-lords https://www.japantimes.co.jp/news/2026/12/18/world/politics/uk-house-of-lords/
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-18 | SMBC Nikko set to regain top yen bond ranking after six years | https://www.japantimes.co.jp/business/2026/12/18/companies/smbc-nikko-yen-bond-ranking/
   > SMBC Nikko made particularly strong gains in Samurai bonds, yen-denominated debt issued in Japan by overseas borrowers.
 - 4.0 | news | 1 sources: Japan Today | 2026-12-18 | Two men flee with gold worth ¥40 mil from Tokyo coffee shop | https://japantoday.com/category/crime/two-men-flee-with-gold-worth-%C2%A540-mil-from-tokyo-coffee-shop
   > Two men stole gold worth 40 million yen during a business transaction at a cafe in Tokyo on Thursday. According to police, the incident occurred at around 6…
-- 4.0 | news | 1 sources: Nikkei Asia |  | BOJ chief Ueda puts wage talks, consumption tax cut in focus for 2027 | https://asia.nikkei.com/economy/bank-of-japan/boj-chief-ueda-puts-wage-talks-consumption-tax-cut-in-focus-for-2027
-- 3.0 | news | 1 sources: Japan Today | 2026-12-18 | Zelenskyy says he'll keep pressing U.S. for more support | https://japantoday.com/category/world/ukraine%27s-zelenskiy-says-he%27ll-keep-pressing-us-for-more-support
-  > President Volodymyr Zelenskyy said on Friday he would continue to press the U.S. for further defense support and increased ‌sanctions on Russia, even if U.S.…
 
-## markets (90 stories)
+## markets (84 stories)
 - 6.5 | news | 2 sources: CNBC Finance; The Japan Times | 2026-12-18 | Lutnick shifts blame for chip control gaps in combative defense | https://www.japantimes.co.jp/news/2026/12/18/world/politics/lutnick-chip-control-gaps/
   > Commerce Secretary Howard Lutnick's attempt to shift responsibility threatens to widen a rift among U.S. President Donald Trump's closest advisers.
   also: https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html
-- 6.0 | news | 1 sources: CNBC Top News | 2026-12-18 | Japan core inflation surges to highest in a year as markets brace for BOJ decision | https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html
-  > Headline inflation climbed to 2.5% from 2.3%, while the so called "core-core" inflation metric — which excludes fresh food and energy — held steady at 2.2%.
 - 5.0 | news | 1 sources: CNBC Top News | 2026-12-18 | Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing | https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html
   > The Commerce Department has faced criticism over diversion of Nvidia advance chips to China.
 - 5.0 | news | 1 sources: CNBC Top News | 2026-12-18 | Anthropic soars 12% to close above $2 trillion market cap for the first time | https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html
@@ -80,8 +81,10 @@
   > Prosecutors have recommended a life sentence, and Mangione's lawyers have asked for no more than 25 years in prison.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-18 | The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’? | https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html
   > The central bank's famous "dot plot" faces an uncertain future.
+- 3.0 | news | 1 sources: CNBC Top News | 2026-12-18 | Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade | https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html
+  > Financials have gone nowhere for a year. Pollyanna would see that glass as half full.
 
-## tech (208 stories)
+## tech (218 stories)
 - 6.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-18 | IMA-XR: A Modular Architecture for Lifelong-Learning Motion Agents in XR | https://arxiv.org/abs/2612.28180
   > Virtual agents in Extended Reality (XR) increasingly need to interpret human movement, respond to language and scene context, and produce embodied actions under real-time and computational constraints. This paper presents IMA-XR, a conceptual architecture and research agenda for interactive motion agents based on Small Foundation Models (SFMs) and continual personalization. Building on an initial…
 - 6.0 | blog | 1 sources: Simon Willison | 2026-12-18 | llm-openai-via-codex 0.1a1 | https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/
@@ -99,9 +102,6 @@
   > Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.
 - 4.0 | blog | 1 sources: Simon Willison | 2026-12-18 | datasette-unsafe-root-for-all 0.1a0 | https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/
   > Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def…
-- 4.0 | news | 3 sources: The Verge; Al Jazeera; Japan Today | 2026-12-17 | Netflix will stream the World Cup in 2030 and 2034 | https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034
-  > Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in…
-  also: https://www.aljazeera.com/sports/2026/12/18/fifa-world-cup-2030-2034-netflix-broadcasting-rights-united-states-fox?traffic_source=rss https://japantoday.com/category/sports/fifa-announces-netflix-wins-us-broadcast-rights-to-the-2030-and-2034-men%27s-world-cups
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-18 | AnchorNav: Long-Horizon 3D Game Navigation with Persistent Memory and Waypoint-Conditioned Control | https://arxiv.org/abs/2612.27251
   > Recent advances in multimodal agents have steadily improved autonomous game-playing, yet reliable long-range navigation in photorealistic 3D games remains…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-18 | Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation | https://arxiv.org/abs/2612.27440
@@ -114,6 +114,8 @@
   > A vision-language model (VLM) can name a container from a photo. It cannot see how heavy the container is, and behind an opaque or metal wall it cannot see…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-18 | Reading the Up Axis in the Gripper Plane: What Should a Vision-Language Model Report? | https://arxiv.org/abs/2612.27774
   > A robot setting a grasped object down upright needs its up axis. When the object's symmetry plane lies near the plane midway between the finger pads,…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-18 | Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents | https://arxiv.org/abs/2612.27860
+  > Adapting robotic policies to unfamiliar tasks through fine tuning requires additional training and task-specific robot data collection. Agentic robot policies…
 
 ## science (140 stories)
 - 5.5 | journal | 1 sources: Nature Communications | 2026-12-18 | Targeted delivery of selective BET inhibitors | https://www.nature.com/articles/s41467-026-80474-z
@@ -229,7 +231,7 @@
 - 4.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-18 | Complete audio-to-lead-sheet transcription using modular and end-to-end approaches on the new SheetSage-A2LS dataset | https://arxiv.org/abs/2612.28192
   > Lead sheets compactly represent a song's melody, chords, and lyrics, yet no existing systems transcribe them completely. We introduce Audio-to-Lead-Sheet (A2LS) transcription, the task of transcribing melody notation, chords, and syllable-aligned lyrics from audio in a single pipeline. We also present SheetSage-A2LS, a dataset containing 5,919 popular music clips (37.5 hours) with real recordings…
 
-## music (101 stories)
+## music (106 stories)
 - 6.0 | news | 1 sources: KVR Audio effects news | 2026-12-18 | Digital Brain Instruments Christmas Sale - Up to 70% | https://www.kvraudio.com/news/digital-brain-instruments-christmas-sale---up-to-70-70684?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70684
   > Digital Brain Instruments has announced an XMas Sale. Until January 4th you can get all their audio tools at reduced prices up to 75% off: Spacelab | User Interface Sounds Designer $49.50 $99 Voxpat Pro | Creature, Monster & Robotic Sounds Designer $74.50 $149 Transformer | Creative Audio Morphing & Processing $59.50 $119 Multiplex Vocoder 3 | Your favourite VST synths as vocoders $34.50 $69…
 - 6.0 | news | 1 sources: Rekkerd | 2026-12-18 | Analog Noise and Polaris by Samples From Mars | https://rekkerd.org/analog-noise-and-polaris-by-samples-from-mars/

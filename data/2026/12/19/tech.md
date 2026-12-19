@@ -1,4 +1,4 @@
-# tech — 2026-12-19 (Tokyo) — 80 items
+# tech — 2026-12-19 (Tokyo) — 106 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-18 | Behind the Blog: Internet Road Rage | https://www.404media.co/behind-the-blog-internet-road-rage/
@@ -27,11 +27,22 @@
 - news | Hacker News (200+ points) | 2026-12-18 | GPT‑Live‑1.2 with full-duplex video | https://openai.com/index/introducing-gpt-live-1-2/
 - news | Hacker News (200+ points) | 2026-12-18 | Anthropic's Rattle Language | https://github.com/anthropics/rattle
 - news | Hacker News (200+ points) | 2026-12-18 | Gemini Helium | https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+- news | Hacker News (200+ points) | 2026-12-18 | Swarmholler: Search Anna's Archive and other book and paper catalogs offline | https://github.com/emberian/swarmholler
 - news | Hacker News (200+ points) | 2026-12-18 | Anna's Archive Torrent Swarm Triage | https://project-elyx.github.io/ATor/
 - news | Hacker News (200+ points) | 2026-12-18 | British tax agency was hacked and never told 8.5M people their data was stolen | https://therecord.media/british-tax-agency-hacked-and-never-told-victims
+- news | Hacker News (200+ points) | 2026-12-18 | Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) | https://github.com/V3sr/chonk.cpp
+- news | Hacker News (200+ points) | 2026-12-18 | Bongo Cat | https://bongo.cat/
+- news | Hacker News (200+ points) | 2026-12-18 | New versions of CockroachDB are going to be closed source | https://www.cockroachlabs.com/blog/source-code-protection/
+- news | Hacker News (200+ points) | 2026-12-18 | Redis confirms GitHub breach: Hijacked accounts hit signing key | https://knoxcall.com/blog/article/redis-github-breach-package-signing-key
+- news | Hacker News (200+ points) | 2026-12-18 | Muse Glimmer 1.5 | https://dev.meta.ai/models/muse-glimmer
+- news | Hacker News (200+ points) | 2026-12-18 | GTA VI Now Playable at 30 FPS on Linux | https://portwatch-vi.xyz/
+- news | Hacker News (200+ points) | 2026-12-18 | Immich v4.0 | https://immich.app/blog/v4.0.0-release
+- news | Hacker News (200+ points) | 2026-12-18 | Three bugs in Anthropic's verified Rattle parser | https://modulovalue.com/blog/bugs-in-a-verified-parser/
 - news | IEEE Spectrum | 2026-12-18 | Powering Progress With Renewable Energy | https://spectrum.ieee.org/wei-jen-lee-renewable-energy
 - blog | OpenAI news | 2026-12-18 | Market beyond your means | https://openai.com/index/market-beyond-your-means
 - blog | OpenAI news | 2026-12-18 | From better models to faster inference with Etched | https://openai.com/index/faster-inference-with-etched
+- blog | OpenAI news | 2026-12-18 | How a small wealth firm puts ChatGPT, Codex, and dots to work | https://openai.com/business/customer-stories/abundance-wealth-counselors
+- blog | OpenAI news | 2026-12-18 | Qodo reviews code 1.5x as fast with 50% fewer tokens | https://openai.com/business/customer-stories/qodo
 - blog | OpenAI news | 2026-12-18 | How we built Intelligent UI in ChatGPT | https://openai.com/index/how-we-built-intelligent-ui
 - blog | OpenAI news | 2026-12-18 | Introducing GPT-Live-1.2 with full-duplex video | https://openai.com/index/introducing-gpt-live-1-2
 - blog | OpenAI news | 2026-12-18 | Staying in the loop: Measuring human oversight of agent-mediated AI research | https://openai.com/index/human-oversight-of-ai-research
@@ -46,6 +57,9 @@
 - news | TechCrunch | 2026-12-18 | Anthropic wants to pace AI development. Wall Street is betting on acceleration. | https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/
 - news | TechCrunch | 2026-12-18 | EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension | https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/
 - news | TechCrunch | 2026-12-18 | Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates | https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/
+- news | TechCrunch | 2026-12-18 | a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse | https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/
+- news | TechCrunch | 2026-12-19 | What Colossal didn’t say about its dire wolves | https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/
+- news | TechCrunch | 2026-12-19 | Cybersecurity leaders are not alright | https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/
 - news | Techmeme | 2026-12-18 | Filing: Deloitte says a September breach of its US payroll records affected ~390K people; exposed data includes Social Security numbers and bank account numbers (Sergiu Gatlan/BleepingComputer) | https://www.techmeme.com/261218/p16#a261218p16
 - news | Techmeme | 2026-12-18 | A US judge approves Disney's $20M deal to license Character.AI's tech and to shield ex-staff hired by Disney from lawsuits claiming its chatbots harmed kids (Steven Church/Bloomberg) | https://www.techmeme.com/261218/p17#a261218p17
 - news | Techmeme | 2026-12-18 | Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewer output tokens (MacKenzie Sigalos/CNBC) | https://www.techmeme.com/261218/p18#a261218p18
@@ -71,13 +85,25 @@
 - news | Techmeme | 2026-12-18 | AI capabilities will keep growing exponentially in 2027 as adoption stays linear; agent swarms become default and open models will still lag by 2-3 quarters (Elad Gil/Elad Blog) | https://www.techmeme.com/261218/p38#a261218p38
 - news | Techmeme | 2026-12-18 | Neel Nanda, a lead on Google DeepMind's interpretability team, resigns to join METR, calls for pacing AI development and warns of an "AI Chernobyl" (Nick Robins-Early/The Guardian) | https://www.techmeme.com/261218/p39#a261218p39
 - news | Techmeme | 2026-12-18 | Letter: Nvidia's board told Sen. Booker that Scott Bessent and DNI Jay Clayton spoke to it about national security while Nvidia weighed Jensen Huang's return (Emily Birnbaum/Bloomberg) | https://www.techmeme.com/261218/p40#a261218p40
+- news | Techmeme | 2026-12-18 | OpenAI expands Skydive to Windows and says users on Plus and Business Standard plans can try Skydive for free for one hour per week until January 2 (Jay Peters/The Verge) | https://www.techmeme.com/261218/p41#a261218p41
+- news | Techmeme | 2026-12-19 | Sources: Jensen Huang aggressively pushed back against the Biden administration's AI diffusion rule in a Jan. 2025 call; Tim Teter called the plan malpractice (New York Times) | https://www.techmeme.com/261218/p42#a261218p42
+- news | Techmeme | 2026-12-19 | Meta adds a feature called Interests letting Muse share users' interests and shopping preferences with Facebook and Instagram; it is on by default for new users (Ina Fried/Axios) | https://www.techmeme.com/261218/p43#a261218p43
+- news | Techmeme | 2026-12-19 | OpenAI says its models can write inference software for unfamiliar chips, building a Kimi K3 kernel for Etched in 28 hours that neared its performance ceiling (OpenAI) | https://www.techmeme.com/261218/p44#a261218p44
+- news | Techmeme | 2026-12-19 | A US jury convicts a soldier of wire fraud for using classified info on Polymarket bets on Maduro's ouster, but clears him of commodities fraud (Kate Knibbs/Wired) | https://www.techmeme.com/261218/p45#a261218p45
+- news | Techmeme | 2026-12-19 | Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be "unpopular" but "the right thing to do for safety" (Sam McCandlish/Anthropic) | https://www.techmeme.com/261218/p46#a261218p46
+- news | Techmeme | 2026-12-19 | OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time (OpenAI) | https://www.techmeme.com/261218/p47#a261218p47
+- news | Techmeme | 2026-12-19 | Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft (New York Times) | https://www.techmeme.com/261218/p48#a261218p48
 - news | The Register | 2026-12-18 | Anthropic offers scientists $100 million to find out whether its AI is talking nonsense | https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779
 - news | The Register | 2026-12-18 | If Google can turn off AI Overviews for school kids, what about the rest of us? | https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788
 - news | The Register | 2026-12-18 | Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop | https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773
+- news | The Register | 2026-12-18 | Open-weight models as good as frontier LLMs for diagnosing outages | https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820
+- news | The Register | 2026-12-18 | Perplexity's new agent collaborates with a medley of models | https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816
 - news | The Verge | 2026-12-18 | 007 First Light is getting a sequel | https://www.theverge.com/entertainment/1059072/007-first-light-sequel
 - news | The Verge | 2026-12-18 | Amazon’s latest streaming sticks are over 50 percent off right now | https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale
 - news | The Verge | 2026-12-18 | Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday | https://www.theverge.com/games/1059335/vampire-survivors-party-poncle
 - news | The Verge | 2026-12-18 | FTC and DOJ say that reverse acquihires need to go through antitrust review | https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust
 - news | The Verge | 2026-12-18 | ChatGPT’s Skydive voice control is now on Windows | https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control
+- news | The Verge | 2026-12-18 | Linux app support fixes one of the Googlebooks’ biggest problems | https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab
 - news | Wired | 2026-12-18 | A Kill Switch for AI Chips Is a Security Nightmare | https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/
 - news | Wired | 2026-12-18 | Verizon Is Offering Bundles on Our Favorite Android Phones | https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/
+- news | Wired | 2026-12-18 | Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case | https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/

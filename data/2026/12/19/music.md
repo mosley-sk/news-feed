@@ -1,4 +1,4 @@
-# music — 2026-12-19 (Tokyo) — 45 items
+# music — 2026-12-19 (Tokyo) — 51 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-18 | IK Multimedia’s $99.99 LO-FI Punch plugin is FREE with a newsletter signup | https://bedroomproducersblog.com/2026/12/18/ik-multimedias-lofi-punch/
@@ -7,6 +7,7 @@
 - news | Gearnews | 2026-12-18 | Best Christmas Guitar Songs: 5 Riffs to Jingle Your Bells | https://www.gearnews.com/best-christmas-guitar-songs-5-riffs/
 - news | Gearnews | 2026-12-18 | Best Software Synths of 2026 | https://www.gearnews.com/best-software-synths-of-2026-synth/
 - news | Gearnews | 2026-12-18 | Native Instruments Massive XL Update Brings MPE to the Bass Monster – And Now Half Price! | https://www.gearnews.com/native-instruments-massive-xl-synth/
+- news | KVR Audio effects news | 2026-12-19 | 112dB End of Year Sale - Up to 50% Off | https://www.kvraudio.com/news/112db-end-of-year-sale---up-to-50-off-70686?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70686
 - news | KVR Audio top stories | 2026-12-17 | KeySolutions Sounds adds MPE to Traveler 1.3 and releases KeyView metering plug-in | https://www.kvraudio.com/news/keysolutions-sounds-adds-mpe-to-traveler-1-3-and-releases-keyview-metering-plug-in-70668?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70668
 - news | KVR new plugins & apps | 2026-12-18 | Gumdrop Audio Gumdrop Blip | https://www.kvraudio.com/product/gumdrop-blip-by-gumdrop-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42573
 - news | KVR new plugins & apps | 2026-12-18 | Gumdrop Audio Gumdrop Rack | https://www.kvraudio.com/product/gumdrop-rack-by-gumdrop-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42574
@@ -30,6 +31,8 @@
 - news | KVR new plugins & apps | 2026-12-18 | NUSofting Scrigno Synth | https://www.kvraudio.com/product/scrigno-synth-by-nusofting?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42593
 - news | KVR new plugins & apps | 2026-12-18 | ToneOilDSP Oil Finish | https://www.kvraudio.com/product/oil-finish-by-toneoildsp?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42595
 - news | KVR new plugins & apps | 2026-12-18 | Superlover Music Labs SUPERFREAK | https://www.kvraudio.com/product/superfreak-by-superlover-music-labs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42596
+- news | KVR new plugins & apps | 2026-12-19 | Queen Sighs YM RAVELINE | https://www.kvraudio.com/product/ym-raveline-by-queen-sighs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42597
+- news | KVR new plugins & apps | 2026-12-19 | marcel s. r. o. the kluc | https://www.kvraudio.com/product/the-kluc-by-marcel-s-r-o?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42598
 - news | Music Business Worldwide | 2026-12-18 | EMPIRE sues Create Music Group over Lucki recordings, alleging willful copyright infringement | https://www.musicbusinessworldwide.com/empire-sues-create-music-group-over-lucki-recordings-alleging-willful-copyright-infringement/
 - news | Music Business Worldwide | 2026-12-18 | The MBW Podcast: Sir Lucian Grainge, Reservoir, Frank Sinatra, Moneyballing | https://www.musicbusinessworldwide.com/the-mbw-podcast-sir-lucian-grainge-reservoir-frank-sinatra-and-moneyballing/
 - news | Music Business Worldwide | 2026-12-18 | Universal sues mushroom coffee brand Ryze over ‘hundreds’ of unlicensed uses of its music in social media ads | https://www.musicbusinessworldwide.com/universal-music-sues-mushroom-coffee-brand-ryze-over-hundreds-of-unlicensed-uses-of-its-music-in-social-media-ads/
@@ -46,3 +49,6 @@
 - news | Synth Anatomy | 2026-12-18 | Elta Music POLYVOX 8, a Polivoks-inspired MPE analog polyphonic Synthesizer: new demos | https://synthanatomy.com/2026/12/elta-music-polyvox-8-an-mpe-analog-polyphonic-synthesizer-inspired-by-the-polivoks-synths.html
 - news | Synth Anatomy | 2026-12-18 | Melatonin Sine Machine, an additive Synthesizer that is easy to use and fun: now for iPadOS | https://synthanatomy.com/2026/12/melatonin-sine-machine-an-additive-synthesizer.html
 - news | Synth Anatomy | 2026-12-18 | Chromaphon X: a 32-track performance groovebox with synthesis and sampling | https://synthanatomy.com/2026/12/chromaphon-x-a-32-track-performance-groovebox-with-synthesis-and-sampling.html
+- news | Synth Anatomy | 2026-12-19 | Numerical Audio DAWless: a clip launcher groovebox for iPadOS | https://synthanatomy.com/2026/12/numerical-audio-dawless-a-clip-launcher-groovebox-for-ipados.html
+- news | Synth Anatomy | 2026-12-19 | Unfiltered Audio Haze: a creative FX plugin for multimodal sonic explorations – now for iOS | https://synthanatomy.com/2026/12/unfiltered-audio-haze-a-creative-fx-plugin-for-multimodal-sonic-explorations.html
+- news | Synth Anatomy | 2026-12-19 | Klevgrand OneShot2: drum sampler plugin taken to the next level with motion – now for iPadOS | https://synthanatomy.com/2026/12/klevgrand-oneshot2-drum-sampler-plugin.html

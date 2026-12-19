@@ -1,4 +1,4 @@
-# markets — 2026-12-19 (Tokyo) — 35 items
+# markets — 2026-12-19 (Tokyo) — 36 items
 # kind | source | published | title | link
 
 - news | CNBC Finance | 2026-12-18 | Prediction market odds of Lutnick leaving Commerce fall after Senate hearing | https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html
@@ -36,3 +36,4 @@
 - news | WSJ Markets | 2026-12-18 | How Two Citigroup Employees Pushed the Bank Into a $1 Billion Russian Scheme | https://www.wsj.com/finance/banking/how-two-citigroup-employees-pushed-the-bank-into-a-1-billion-russian-scheme-46e0bb5b?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-18 | U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment | https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-18 | Luigi Mangione Sentenced in CEO Killing | https://www.wsj.com/us-news/luigi-mangione-sentenced-in-ceo-killing-6966a479?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-19 | The Risk-Loving Lehman Alums Taking London Finance by Storm | https://www.wsj.com/finance/investing/the-risk-loving-lehman-alums-taking-london-finance-by-storm-3aa6df21?mod=rss_markets_main
