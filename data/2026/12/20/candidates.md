@@ -1,10 +1,10 @@
 # Candidates — 2026-12-20 (Tokyo) — last 24h
-# 611 items collected, 598 after mutes, 529 distinct stories; top stories per section below.
+# 625 items collected, 611 after mutes, 542 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (156 stories)
+## world (163 stories)
 - 4.5 | news | 2 sources: France 24; Japan Today | 2026-12-19 | Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire | https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire
   > A senior Hamas official said Saturday that Israel had violated its ceasefire commitments, after Prime Minister Gadi Eisenkot said Friday that Israeli troops would be deployed in the Gaza Strip for "a very long time". The ceasefire agreement, reached in October 2025, calls for the disarmament of Hamas to go hand in hand with a gradual withdrawal of the Israeli army from Palestinian territory.
   also: https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future https://japantoday.com/category/world/hamas-accuses-eisenkot-of-%27blatant-disregard%27-for-gaza-ceasefire
@@ -36,7 +36,7 @@
   > The US State Department said Friday that Somali refugees living in the United States who lack permanent resident status could be deported because they "present…
   also: https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss
 
-## japan (57 stories)
+## japan (58 stories)
 - 4.5 | news | 2 sources: The Japan Times; CNBC Top News | 2026-12-19 | Senate will probe how Trump took U.S. to war in Iran, senior lawmaker says | https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html
   > Coons said he expected a hearing on the war's origins, citing the conflict as one example of the Trump administration's failure to work with long-term partners.
   also: https://www.japantimes.co.jp/news/2026/12/20/world/politics/us-senate-probe-trump-iran-war/
@@ -85,7 +85,7 @@
 - 1.0 | news | 1 sources: CNBC Top News | 2026-12-19 | You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it | https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html
   > Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes.
 
-## tech (61 stories)
+## tech (63 stories)
 - 4.0 | news | 1 sources: Techmeme | 2026-12-20 | Japanese NAND maker Kioxia agrees to acquire TIP, Toshiba's Philippine SSD assembly plant, for $186M+ to strengthen its supply capacity amid AI-driven demand (Nikkei Asia) | https://www.techmeme.com/261220/p4#a261220p4
   > Nikkei Asia : Japanese NAND maker Kioxia agrees to acquire TIP, Toshiba's Philippine SSD assembly plant, for $186M+ to strengthen its supply capacity amid AI-driven demand — TOKYO — Japan's Kioxia Holdings will acquire Toshiba's semiconductor assembly operations in the Philippines for an estimated 30 billion yen …
 - 3.0 | news | 1 sources: The Verge | 2026-12-19 | The year AI got better, and the backlash got worse | https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review
@@ -202,7 +202,7 @@
 - 1.0 | news | 1 sources: Space.com | 2026-12-19 | SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live | https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live
   > SpaceX plans to launch the 16th test flight of its Starship megarocket on Sunday afternoon (Dec. 20), and you can watch the action live.
 
-## music (59 stories)
+## music (62 stories)
 - 6.0 | news | 1 sources: KVR Audio instruments news | 2026-12-18 | Its Hello Audio releases free Emotional Bansi (AU & VST3) | https://www.kvraudio.com/news/its-hello-audio-releases-free-emotional-bansi-au-and-vst3-70685?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70685
   > Its Hello Audio , an audio software and music production studio based in Lampung, Indonesia, has released Emotional Bansi , a free virtual instrument plugin for Windows and macOS. Emotional Bansi is built from recordings of the bansi, a traditional end-blown bamboo flute from Minangkabau, West Sumatra, and made for film scoring, folk arrangements and contemporary production. It has two modes:…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | Darwin's Cat Loudness Maximizer | https://www.kvraudio.com/product/loudness-maximizer-by-darwins-cat?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42659

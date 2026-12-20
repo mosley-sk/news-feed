@@ -1,4 +1,4 @@
-# japan — 2026-12-20 (Tokyo) — 60 items
+# japan — 2026-12-20 (Tokyo) — 61 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-19 | Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire | https://japantoday.com/category/world/hamas-accuses-eisenkot-of-%27blatant-disregard%27-for-gaza-ceasefire
@@ -61,3 +61,4 @@
 - news | The Japan Times | 2026-12-20 | U.S. Marine arrested in Hiroshima over alleged robbery resulting in injury | https://www.japantimes.co.jp/news/2026/12/20/japan/crime-legal/us-marine-arrest-robbery/
 - news | The Japan Times | 2026-12-20 | ‘Purrfect’ politics: Mayor in western Japan appoints rescued cat as ‘secretary’ | https://www.japantimes.co.jp/news/2026/12/20/japan/rescued-kitten-mayors-secretary/
 - news | The Japan Times | 2026-12-20 | As rice feels the heat, forgotten grains get a second look in Japan | https://www.japantimes.co.jp/environment/2026/12/20/sustainability/millet-climate-change-resilience/
+- news | The Japan Times | 2026-12-20 | Iceland ready to take on world in cricket with ambition and humor | https://www.japantimes.co.jp/sports/2026/12/20/more-sports/iceland-cricket-global-ambitions/

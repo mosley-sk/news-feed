@@ -1,9 +1,10 @@
-# music — 2026-12-20 (Tokyo) — 66 items
+# music — 2026-12-20 (Tokyo) — 69 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-19 | Mad Filter 2 adds a step sequencer and goes FREE for Christmas | https://bedroomproducersblog.com/2026/12/19/mad-filter-2-free/
 - news | Bedroom Producers Blog | 2026-12-19 | The 8 best FREE reverb plugins of 2026 | https://bedroomproducersblog.com/2026/12/19/free-reverbs-2026/
 - news | Gearnews | 2026-12-19 | What is the Future of Guitar? | https://www.gearnews.com/what-is-the-future-of-guitar/
+- news | Gearnews | 2026-12-20 | STIMMVERK, VORLAN, loadNgo: Free Plugins of the Week | https://www.gearnews.com/stimmverk-free-plugins/
 - news | KVR Audio effects news | 2026-12-18 | Smart Audio Plugins updates Box Of Color to v3 with a new GUI | https://www.kvraudio.com/news/smart-audio-plugins-updates-box-of-color-to-v3-with-a-new-gui-70688?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70688
 - news | KVR Audio effects news | 2026-12-18 | Vitric Audio makes Bevel EQ free (AU, AAX & VST3) | https://www.kvraudio.com/news/vitric-audio-makes-bevel-eq-free-au-aax-and-vst3-70693?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70693
 - news | KVR Audio effects news | 2026-12-18 | Blush Audio releases Bloom Verb - Free Reverb Plug-in (AU & VST3) | https://www.kvraudio.com/news/blush-audio-releases-bloom-verb---free-reverb-plug-in-au-and-vst3-70695?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70695
@@ -64,6 +65,8 @@
 - news | KVR new plugins & apps | 2026-12-20 | Darwin's Cat Red Paw Amp | https://www.kvraudio.com/product/red-paw-amp-by-darwins-cat?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42660
 - news | KVR new plugins & apps | 2026-12-20 | Carbonated Audio Still Pro | https://www.kvraudio.com/product/still-pro-by-carbonated-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42661
 - news | KVR new plugins & apps | 2026-12-20 | BACKBAND BACKBAND BLUES | https://www.kvraudio.com/product/backband-blues-by-backband?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42662
+- news | KVR new plugins & apps | 2026-12-20 | Soulful Keys Soulful Chord Machine X | https://www.kvraudio.com/product/soulful-chord-machine-x-by-soulful-keys?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42663
+- news | KVR new plugins & apps | 2026-12-20 | Its Hello Audio Emotional Suling Lembang | https://www.kvraudio.com/product/emotional-suling-lembang-by-its-hello-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42665
 - news | MusicRadar | 2026-12-19 | “The versatility of the EAD is extremely impressive, with applications across the board”: Yamaha EAD20 review | https://www.musicradar.com/drums/drum-gear/yamaha-ead20-review
 - news | Pitchfork album reviews | 2026-12-20 | Veedon Fleece | https://pitchfork.com/reviews/albums/van-morrison-veedon-fleece/
 - news | Synth Anatomy | 2026-12-19 | Daisy Audio Seed3 Dev Kits: build hardware synths & effects as easily as patching a software modular | https://synthanatomy.com/2026/12/daisy-audio-seed3-dev-kits-three-open-hardware-platforms-for-your-custom-synths-modules-and-pedals.html

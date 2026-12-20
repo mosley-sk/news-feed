@@ -1,4 +1,4 @@
-# tech — 2026-12-20 (Tokyo) — 46 items
+# tech — 2026-12-20 (Tokyo) — 48 items
 # kind | source | published | title | link
 
 - news | Ars Technica | 2026-12-19 | Review: With Dune Part III, we have a sci-fi trilogy for the ages | https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/
@@ -17,6 +17,7 @@
 - news | Hacker News (200+ points) | 2026-12-19 | Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code | https://news.ycombinator.com/item?id=50968353
 - news | Hacker News (200+ points) | 2026-12-19 | Tell HN: LinkedIn is resorting to fraud to sell premium | https://news.ycombinator.com/item?id=50968901
 - news | Hacker News (200+ points) | 2026-12-19 | Don't pay Claude API rates | https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html
+- news | Hacker News (200+ points) | 2026-12-20 | The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q | https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture
 - news | Hacker News (200+ points) | 2026-12-20 | Claudnt: A chatbot that refuses every request | https://www.daniellitt.com/research-preview/
 - news | Hacker News (200+ points) | 2026-12-20 | Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s | https://compute.cheap/models/deepseek-v4-1-flash
 - news | IEEE Spectrum | 2026-12-19 | California Compels Big Tech to Label Media to Reveal Deepfakes | https://spectrum.ieee.org/california-deepfake-law
@@ -43,6 +44,7 @@
 - news | Techmeme | 2026-12-20 | Japanese sovereign AI consortium Noetra, led by SoftBank, Sony, Honda, and others, releases two physical AI foundation models, and says they outperform Qwen3 (Nikkei Asia) | https://www.techmeme.com/261220/p6#a261220p6
 - news | Techmeme | 2026-12-20 | Germany-based energy and environmental commodities marketplace Enmacc raised €75M led by Sixth Street; Enmacc lets users deploy AI agents to arrange trades (Charles Gorrivan/Bloomberg) | https://www.techmeme.com/261220/p7#a261220p7
 - news | Techmeme | 2026-12-20 | Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia (Michael Gibney/Fierce Biotech) | https://www.techmeme.com/261220/p8#a261220p8
+- news | Techmeme | 2026-12-20 | S&P Global: 60% to 80% of data centers in India, Asia's second-largest data center market, could face high water stress this decade, as public backlash grows (Financial Times) | https://www.techmeme.com/261220/p9#a261220p9
 - news | The Verge | 2026-12-19 | Of course AI can’t make GTA VI | https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games
 - news | The Verge | 2026-12-19 | It sure looks like LG tried to cheat on TV benchmarks earlier this year | https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware
 - news | The Verge | 2026-12-19 | The Verge’s 2026 holiday gift guide for kids | https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026

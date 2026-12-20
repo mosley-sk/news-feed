@@ -1,4 +1,4 @@
-# world — 2026-12-20 (Tokyo) — 122 items
+# world — 2026-12-20 (Tokyo) — 130 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-19 | Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia | https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss
@@ -53,6 +53,10 @@
 - news | Al Jazeera | 2026-12-20 | ‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg | https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss
 - news | Al Jazeera | 2026-12-20 | Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka | https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket?traffic_source=rss
 - news | Al Jazeera | 2026-12-20 | Heavy rain triggers powerful mudslide in Ecuador | https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Mexico’s Zapatistas join march for the country’s disappeared | https://www.aljazeera.com/news/2026/12/20/mexicos-zapatistas-join-march-for-the-countrys-disappeared?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Africa is not poor, but much of its wealth goes uncounted | https://www.aljazeera.com/opinions/2026/12/20/africa-is-not-poor-but-much-of-its-wealth-goes-uncounted?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Raphinha brace helps 10-man Barcelona beat Sociedad and go 11 points clear | https://www.aljazeera.com/sports/2026/12/20/raphinha-goals-barcelona-real-sociedad-la-liga-gerard-martin-red-card?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Travis Head offered record $15m deal by PSL’s Multan Sultans – reports | https://www.aljazeera.com/sports/2026/12/20/travis-head-record-15-million-deal-pakistan-super-league-psl-multan-sultans?traffic_source=rss
 - news | BBC World | 2026-12-19 | Sydney to host William's environmental Earthshot Prize in 2027 | https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-19 | Romania accuses Russia of attacking three cargo ships in Nato country's waters | https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-19 | Ukraine says it has identified suspect in Kyiv car bomb that killed senior general | https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss
@@ -88,6 +92,7 @@
 - news | France 24 | 2026-12-19 | Why do footballers "fall down to stay ahead"? A new study tries to find out... | https://www.france24.com/en/video/20261219-why-do-footballers-fall-down-to-stay-ahead-a-new-study-tries-to-find-out
 - news | France 24 | 2026-12-20 | US suspects Russia was behind deadly Serbia factory explosion, NYT reports | https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports
 - news | France 24 | 2026-12-20 | In Kharkiv, Some People collective keeps culture alive despite war | https://www.france24.com/en/europe/20261220-kharkiv-some-people-collective-raving-culture-war-ukraine
+- news | France 24 | 2026-12-20 | Live: Ukraine launches new attack on key bridge to Crimea, Russia says | https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says
 - news | NPR World | 2026-12-19 | Rare reporting from inside Sudan's Darfur region amid civil war | https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war
 - news | NPR World | 2026-12-20 | Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office | https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot
 - news | New York Times World | 2026-12-19 | U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions | https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html
@@ -120,6 +125,9 @@
 - news | The Guardian World | 2026-12-20 | Christmas flights cancelled as regional pilots battle Qantas over pay and conditions | https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute
 - news | The Guardian World | 2026-12-20 | Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants | https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research
 - news | The Guardian World | 2026-12-20 | Spanish activists urge outgoing government to clear backlog of migration applications | https://www.theguardian.com/world/2026/dec/20/spanish-activists-urge-outgoing-government-to-clear-backlog-of-migration-applications
+- news | The Guardian World | 2026-12-20 | Counter-terror arrests in UK six times higher than all EU states combined last year | https://www.theguardian.com/uk-news/2026/dec/20/counter-terror-arrests-uk-six-times-higher-all-eu-states-combined-last-year-palestine-action
+- news | The Guardian World | 2026-12-20 | Sellafield nuclear waste dump cleanup cost jumps £40bn in a year | https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year
+- news | The Guardian World | 2026-12-20 | ‘I find it bizarre’: rail passengers frustrated by delay repay inconsistencies | https://www.theguardian.com/uk-news/2026/dec/20/rail-passengers-delay-repay-inconsistencies
 - official | UN News | 2026-12-18 | Newborn dies from extreme cold as storms batter displacement sites in Gaza | https://news.un.org/feed/view/en/story/2026/12/1169035
 - official | UN News | 2026-12-18 | Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave | https://news.un.org/feed/view/en/story/2026/12/1169034
 - official | UN News | 2026-12-19 | Deepfakes: When proving the truth becomes harder than creating a lie | https://news.un.org/feed/view/en/story/2026/12/1169022
