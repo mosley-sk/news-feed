@@ -1,4 +1,4 @@
-# japan — 2026-12-20 (Tokyo) — 25 items
+# japan — 2026-12-20 (Tokyo) — 38 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-19 | Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire | https://japantoday.com/category/world/hamas-accuses-eisenkot-of-%27blatant-disregard%27-for-gaza-ceasefire
@@ -25,4 +25,17 @@
 - news | Nikkei Asia |  | Japanese companies issue record $160bn in foreign-currency bonds | https://asia.nikkei.com/business/finance/japanese-companies-issue-record-160bn-in-foreign-currency-bonds
 - news | Nikkei Asia |  | Number of emerging firms on Tokyo bourse to fall for 1st time in JPX era | https://asia.nikkei.com/business/markets/ipo/number-of-emerging-firms-on-tokyo-bourse-to-fall-for-1st-time-in-jpx-era
 - news | Nikkei Asia |  | Bali must put limits on its tourism boom | https://asia.nikkei.com/opinion/bali-must-put-limits-on-its-tourism-boom
+- news | Nikkei Asia |  | Through the Lens: BTS-mania sweeps Bangkok and Kuala Lumpur | https://asia.nikkei.com/photos/through-the-lens-bts-mania-sweeps-bangkok-and-kuala-lumpur
+- news | Nikkei Asia |  | Sri Lanka's Colombo is turning into Asia's newest Chinatown | https://asia.nikkei.com/spotlight/society/sri-lanka-s-colombo-is-turning-into-asia-s-newest-chinatown
+- news | Nikkei Asia |  | A slow cruise up the Mekong through Laos | https://asia.nikkei.com/life-arts/life/destinations/a-slow-cruise-up-the-mekong-through-laos
 - news | The Japan Times | 2026-12-19 | Erling Haaland strikes twice to lift Manchester City to win over Hull City | https://www.japantimes.co.jp/sports/2026/12/20/soccer/erling-haaland-man-city-win/
+- news | The Japan Times | 2026-12-19 | How the adzuki bean saved Christmas | https://www.japantimes.co.jp/life/2026/12/20/food-drink/red-bean-velvet-cake-recipe/
+- news | The Japan Times | 2026-12-19 | China pulls ‘Dune’ screenings in reported Dalai Lama furor | https://www.japantimes.co.jp/news/2026/12/20/asia-pacific/china-dune-dalai-lama/
+- news | The Japan Times | 2026-12-19 | Top pizza chef Pier Daniele Seu brings a slice of Rome to Tokyo | https://www.japantimes.co.jp/life/2026/12/20/food-drink/bulgari-hotel-tokyo-pier-daniele-seu-pizza/
+- news | The Japan Times | 2026-12-19 | Japanese craft beer is in a ‘golden age’ | https://www.japantimes.co.jp/life/2026/12/20/food-drink/japan-craft-beer-industry-progress/
+- news | The Japan Times | 2026-12-19 | Amarone finds new home through ARK | https://www.japantimes.co.jp/community/2026/12/20/amarone-new-home-ark/
+- news | The Japan Times | 2026-12-19 | MLB teams no longer allowed to wear special Pride Night uniforms | https://www.japantimes.co.jp/sports/2026/12/20/baseball/mlb/mlb-pride-night-uniforms/
+- news | The Japan Times | 2026-12-20 | Three-time Grand Slam champion Stan Wawrinka says final farewell to tennis | https://www.japantimes.co.jp/sports/2026/12/20/tennis/wawrinka-final-farewell-tennis-backhand/
+- news | The Japan Times | 2026-12-20 | Why your Japanese friends never invite you over | https://www.japantimes.co.jp/life/2026/12/20/language/japanese-guest-home-visit/
+- news | The Japan Times | 2026-12-20 | Japan’s new security documents well-received in U.S. | https://www.japantimes.co.jp/news/2026/12/20/japan/politics/us-views-japan-security-documents-positively/
+- news | The Japan Times | 2026-12-20 | Japan to give Ukraine $3.5 billion in budget aid, Zelenskyy says | https://www.japantimes.co.jp/news/2026/12/20/japan/politics/japan-ukraine-budget-aid/

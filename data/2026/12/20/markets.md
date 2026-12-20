@@ -1,4 +1,4 @@
-# markets — 2026-12-20 (Tokyo) — 12 items
+# markets — 2026-12-20 (Tokyo) — 14 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-19 | Gen Zers nearing 30 feel ready to grow up. Will the world let them? | https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html
@@ -8,8 +8,10 @@
 - news | CNBC Top News | 2026-12-19 | You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it | https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html
 - news | CNBC Top News | 2026-12-19 | From market rout to rally: How we navigated Wall Street's wild week in stocks | https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html
 - news | CNBC Top News | 2026-12-19 | Vance pitches populist message to divided young conservatives as 2028 race heats up | https://www.cnbc.com/2026/12/19/vance-young-conservatives.html
+- news | CNBC Top News | 2026-12-19 | Police arrest hundreds as anti-government protests erupt across France amid Christmas rush | https://www.cnbc.com/2026/12/19/france-anti-government-protests.html
 - news | MarketWatch Top Stories | 2026-12-19 | Why this bond-market indicator suggests the stock market’s selloff has further to go | https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-19 | The economy is beset by high inflation and an AI backlash. Will the new year be better? | https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-19 | Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money | https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-19 | Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning. | https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-19 | My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object? | https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories
+- news | WSJ Markets | 2026-12-20 | I Let AI Agents Manage My Portfolio. Here’s How They Did. | https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=rss_markets_main

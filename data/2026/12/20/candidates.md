@@ -1,10 +1,10 @@
 # Candidates — 2026-12-20 (Tokyo) — last 24h
-# 662 items collected, 648 after mutes, 579 distinct stories; top stories per section below.
+# 691 items collected, 676 after mutes, 602 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (153 stories)
+## world (165 stories)
 - 10.0 | news | 5 sources: France 24; Al Jazeera; The Japan Times; Japan Today +1 | 2026-12-19 | Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO | https://www.france24.com/en/video/20261219-luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo
   > Luigi Mangione was sentenced to more than 35 years in prison Friday for stalking and killing UnitedHealthcare CEO Brian Thompson, whose shooting rattled corporate America and tapped into the public’s anger over the U.S. health insurance industry.
   also: https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss https://www.japantimes.co.jp/news/2026/12/19/world/crime-legal/luigi-mangione-sentenced-35-years/
@@ -29,12 +29,12 @@
   > PM resists call for ‘leak inquiry’ after government sources quoted criticising king’s intervention over proposals for Lords reform Andy Burnham has said…
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-19 | Spotify Wrapped: How much does it know about you? | https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss
   > How Spotify Wrapped turned personal listening data into a global marketing phenomenon.
-- 3.0 | news | 1 sources: Al Jazeera | 2026-12-18 | Cuba’s GDP collapses, US imposes new sanctions: What we know | https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss
-  > The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.
 - 3.0 | news | 1 sources: The Guardian World | 2026-12-19 | Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next | https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato
   > As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries For the first time since the…
+- 3.0 | news | 1 sources: The Guardian World | 2026-12-19 | Home Office accused of ‘intimidation’ over Palestine Action film screening | https://www.theguardian.com/uk-news/2026/dec/19/home-office-accused-of-intimidation-over-palestine-action-film-screening
+  > Showing of Operation Recomply, which follows families of pro-Palestine prisoners, in Derby was cancelled after department intervened The Home Office has been…
 
-## japan (45 stories)
+## japan (54 stories)
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-19 | Yen slips as BOJ’s Ueda struggles to ‘out-hawk’ Fed | https://www.japantimes.co.jp/business/2026/12/19/markets/yen-slips-boj-ueda-fed/
   > Japan's currency slipped to ¥161.67 per dollar in early New York trading, after earlier gaining as much as 0.5%.
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-19 | BOJ faces tough road ahead navigating hawkish Fed and weak yen | https://www.japantimes.co.jp/business/2026/12/19/economy/boj-ueda-japanese-economy-focus/
@@ -46,14 +46,15 @@
   > Police in Akishima City, Tokyo, have arrested a 20-year-old man, believed to be a recruiter for a fraud ring, for allegedly swindling 2 million yen from a man…
 - 3.0 | news | 1 sources: Japan Today | 2026-12-19 | Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the U.S. economy | https://japantoday.com/category/business/why-does-nvidia-matter-it%27s-a-pillar-of-the-ai-industry-wall-street-and-the-us-economy
   > Long before CEO Jensen Huang 's extramarital affair with a suspected Chinese spy put him in the spotlight on both Capitol Hill and “Saturday Night Live,” his tech…
-- 3.0 | news | 1 sources: The Japan Times | 2026-12-18 | Strong Hokkaido quake prompts rare advisory for subsequent temblor | https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/
-  > An advisory for a potential subsequent huge earthquake striking off Hokkaido or the Sanriku coastal area was issued.
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-19 | Trump labels Taiwan-made chips as ‘made in China’ | https://www.japantimes.co.jp/business/2026/12/19/tech/trump-labels-taiwan-chips-china/
   > While U.S. policy acknowledges Beijing's position that Taiwan is a part of China, it does not endorse this stance.
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-19 | Nvidia’s Madison Huang turns on charm to rebuild father’s status | https://www.japantimes.co.jp/business/2026/12/19/tech/nvidia-madison-huang/
   > Since she joined Nvidia six years ago, Madison has become a power player at the semiconductor company,
 - 3.0 | news | 1 sources: Nikkei Asia |  | Trump hints at possible meeting with North Korea's Kim next year | https://asia.nikkei.com/politics/international-relations/trump-hints-at-possible-meeting-with-north-korea-s-kim-next-year
 - 3.0 | news | 1 sources: Nikkei Asia |  | Japan's Aeon to install perovskite solar cells on shopping centers | https://asia.nikkei.com/business/energy/japan-s-aeon-to-install-perovskite-solar-cells-on-shopping-centers
+- 2.5 | news | 2 sources: Japan Today; The Japan Times | 2026-12-19 | Wawrinka bids farewell to tennis with one last backhand | https://japantoday.com/category/sports/wawrinka-bids-farewell-to-tennis-with-one-last-backhand
+  > Stan Wawrinka was joined by old sparring partners Roger Federer, Andy Murray and Gaël Monfils on Saturday as the Swiss three-time Grand Slam winner bade a…
+  also: https://www.japantimes.co.jp/sports/2026/12/20/tennis/wawrinka-final-farewell-tennis-backhand/
 
 ## markets (27 stories)
 - 4.0 | news | 1 sources: CNBC Top News | 2026-12-19 | Countries are racing to build small nuclear reactors. They disagree on who should pay | https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html
@@ -64,8 +65,8 @@
   > High inflation, rising interest rates and AI anxiety pose obstacles to growth
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-19 | Why this bond-market indicator suggests the stock market’s selloff has further to go | https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories
   > Credit spreads aren’t nearly as tight as they need to be — and that’s bad news for the S&P 500
-- 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-18 | Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion | https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories
-  > Just seven other U.S. companies have ever cleared that market-cap threshold.
+- 3.0 | news | 1 sources: WSJ Markets | 2026-12-20 | I Let AI Agents Manage My Portfolio. Here’s How They Did. | https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=rss_markets_main
+  > An artificial-intelligence team managed my portfolio for weeks. Many of the trades were busts.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-19 | Trump says he wants Fed's Cook out, as Hassett prepares report | https://www.cnbc.com/2026/12/18/trump-says-he-wants-feds-lisa-cook-out-as-hassett-prepares-report.html
   > The president will "sometime soon" will receive a report with a recommendation on whether to remove the Federal Reserve Governor Lisa Cook.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-19 | Senate will probe how Trump took U.S. to war in Iran, senior lawmaker says | https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html
@@ -77,9 +78,7 @@
 - 1.0 | news | 1 sources: CNBC Top News | 2026-12-19 | Gen Zers nearing 30 feel ready to grow up. Will the world let them? | https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html
   > CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether “adulthood” looks anything like they thought it would.
 
-## tech (79 stories)
-- 4.0 | blog | 1 sources: Simon Willison | 2026-12-18 | datasette-unsafe-root-for-all 0.1a0 | https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/
-  > Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { "id" : "root" } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all…
+## tech (76 stories)
 - 3.0 | news | 1 sources: The Verge | 2026-12-19 | The year AI got better, and the backlash got worse | https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review
   > Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]
 - 3.0 | news | 1 sources: Techmeme | 2026-12-19 | Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up ~3x YoY; North Korea-linked attackers are suspected of stealing ~$8B (Chainalysis) | https://www.techmeme.com/261219/p10#a261219p10
@@ -90,7 +89,7 @@
 - 3.0 | news | 1 sources: Techmeme | 2026-12-19 | Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is (Nathan Lambert/Interconnects AI) | https://www.techmeme.com/261219/p12#a261219p12
   > Nathan Lambert / Interconnects AI : Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is — Yesterday, Anthropic Co-Founder and Responsible Scaling Officer Sam McCandlish posted an update, expanding on their safeguards on AI research.
 - 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-19 | Former employees say OpenAI and Anthropic prioritized winning over safety | https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety
-  > Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety Comments URL:…
+  > Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety Comments URL: https://news.ycombinator.com/item?id=50964854 Points: 230 # Comments: 141
   also: https://github.com/the-shop/mitnc https://twitter.com/mark_k/status/2134189805395120497
 - 3.0 | news | 1 sources: Techmeme | 2026-12-19 | Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack) | https://www.techmeme.com/261219/p13#a261219p13
   > Amanda Caswell / The New Stack : Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited…
@@ -98,16 +97,19 @@
   > I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on…
 - 3.0 | news | 1 sources: TechCrunch | 2026-12-19 | Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? | https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/
   > Anthropic said, "We expect this approach to be unpopular."
-- 3.0 | news | 1 sources: The Verge | 2026-12-18 | ChatGPT’s Skydive voice control is now on Windows | https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control
-  > OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows,…
-- 3.0 | news | 1 sources: Techmeme | 2026-12-18 | Letter: Nvidia's board told Sen. Booker that Scott Bessent and DNI Jay Clayton spoke to it about national security while Nvidia weighed Jensen Huang's return (Emily Birnbaum/Bloomberg) | https://www.techmeme.com/261218/p40#a261218p40
-  > Emily Birnbaum / Bloomberg : Letter: Nvidia's board told Sen. Booker that Scott Bessent and DNI Jay Clayton spoke to it about national security while Nvidia…
+- 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-19 | Expanding our safeguards on AI research | https://www.anthropic.com/news/expanding-safeguards-ai-research
+  > Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 365 #…
+  also: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html https://immich.app/blog/v4.0.0-release
+- 3.0 | blog | 1 sources: Simon Willison | 2026-12-19 | How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) | https://simonwillison.net/2026/Dec/19/datasette-io/
+  > How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) I behind-the-scenes look at how datasette.io runs on top of…
 - 3.0 | news | 1 sources: The Register | 2026-12-18 | Open-weight models as good as frontier LLMs for diagnosing outages | https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820
   > Turns out LLMs are far better at pinning down problems when the clues are already in context
 - 3.0 | news | 1 sources: Techmeme | 2026-12-19 | OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time (OpenAI) | https://www.techmeme.com/261218/p47#a261218p47
   > OpenAI : OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of…
 - 3.0 | news | 1 sources: Techmeme | 2026-12-19 | Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be "unpopular" but "the right thing to do for safety" (Sam McCandlish/Anthropic) | https://www.techmeme.com/261218/p46#a261218p46
   > Sam McCandlish / Anthropic : Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be “unpopular” but “the…
+- 3.0 | news | 1 sources: Techmeme | 2026-12-19 | OpenAI says its models can write inference software for unfamiliar chips, building a Kimi K3 kernel for Etched in 28 hours that neared its performance ceiling (OpenAI) | https://www.techmeme.com/261218/p44#a261218p44
+  > OpenAI : OpenAI says its models can write inference software for unfamiliar chips, building a Kimi K3 kernel for Etched in 28 hours that neared its performance…
 
 ## science (49 stories)
 - 4.5 | journal | 1 sources: Nature Communications | 2026-12-19 | Multimodal modelling of the brain age gap reveals geographical disparities in healthy aging and cognitive decline | https://www.nature.com/articles/s41467-026-81131-1
@@ -193,9 +195,11 @@
 - 1.0 | news | 1 sources: Space.com | 2026-12-19 | SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live | https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live
   > SpaceX plans to launch the 16th test flight of its Starship megarocket on Sunday afternoon (Dec. 20), and you can watch the action live.
 
-## music (55 stories)
+## music (60 stories)
 - 6.0 | news | 1 sources: KVR Audio instruments news | 2026-12-18 | Its Hello Audio releases free Emotional Bansi (AU & VST3) | https://www.kvraudio.com/news/its-hello-audio-releases-free-emotional-bansi-au-and-vst3-70685?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70685
   > Its Hello Audio , an audio software and music production studio based in Lampung, Indonesia, has released Emotional Bansi , a free virtual instrument plugin for Windows and macOS. Emotional Bansi is built from recordings of the bansi, a traditional end-blown bamboo flute from Minangkabau, West Sumatra, and made for film scoring, folk arrangements and contemporary production. It has two modes:…
+- 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | Darwin's Cat Loudness Maximizer | https://www.kvraudio.com/product/loudness-maximizer-by-darwins-cat?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42659
+  > A program for mastering a finished mix for release. It raises the track to any loudness between −20 and −6 LUFS under a ceiling of choice, or to ready targets for the streaming platforms, vinyl, CD and club, and renders every chosen target in one run. The A/B is what it is built around. The original and every version play level-matched, so a version cannot win just by being louder, and a click…
 - 4.0 | news | 1 sources: Synth Anatomy | 2026-12-19 | Daisy Audio Seed3 Dev Kits: build hardware synths & effects as easily as patching a software modular | https://synthanatomy.com/2026/12/daisy-audio-seed3-dev-kits-three-open-hardware-platforms-for-your-custom-synths-modules-and-pedals.html
   > Daisy Audio Seed3 Dev Kits let you build your own synths and effects like patching a software modular synthesizer. In October, I wrote about the new Daisy Audio Seed3 Dev Kits (full details below), which [...] The post Daisy Audio Seed3 Dev Kits: build hardware synths & effects as easily as patching a software modular appeared first on SYNTH ANATOMY .
 - 4.0 | news | 1 sources: KVR Audio top stories | 2026-12-19 | Algoriffix updates Transkr to v4.3 with MIDI CC output | https://www.kvraudio.com/news/algoriffix-updates-transkr-to-v4-3-with-midi-cc-output-70697?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70697
@@ -203,7 +207,7 @@
 - 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-18 | Blush Audio releases Bloom Verb - Free Reverb Plug-in (AU & VST3) | https://www.kvraudio.com/news/blush-audio-releases-bloom-verb---free-reverb-plug-in-au-and-vst3-70695?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70695
   > Blush Audio has released Bloom Verb , a free reverb plug-in for macOS, Windows and Linux. It has two Bloom and eight Reverse reverbs from a late-80s rack unit, rebuilt from the original programs. The source code is on GitHub under the GPL-3.0 licence. Pricing & Availability Bloom Verb is free for macOS, Windows and Linux, in VST3 and AU formats. Read More
 - 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-18 | Vitric Audio makes Bevel EQ free (AU, AAX & VST3) | https://www.kvraudio.com/news/vitric-audio-makes-bevel-eq-free-au-aax-and-vst3-70693?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70693
-  > Vitric Audio has made Bevel EQ , its 24-band dynamic EQ plug-in for mixing, free. Features Bell, shelf, notch, high-pass and low-pass bands, the last two with slopes from 12 to 96 dB/oct; Each band can work on the stereo signal, left, right, mid or side, e.g. a high shelf on the sides only; Dynamic bell and shelf bands that cut or lift a frequency region only when it gets loud, for resonances…
+  > Vitric Audio has made Bevel EQ , its 24-band dynamic EQ plug-in for mixing, free. Features Bell, shelf, notch, high-pass and low-pass bands, the last two with…
 - 4.0 | news | 1 sources: KVR Audio instruments news | 2026-12-18 | Mullret updates Polyfray to v1.1.1 - now available for Windows (VST3) | https://www.kvraudio.com/news/mullret-updates-polyfray-to-v1-1-1---now-available-for-windows-vst3-70689?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70689
   > Mullret has updated Polyfray , its 8-voice textural synthesizer, to version 1.1.1. Polyfray is now available for Windows as a VST3 instrument plug-in,…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-19 | 24 Karat Recordings CHRYSOS | https://www.kvraudio.com/product/chrysos-by-24-karat-recordings?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42616
@@ -216,8 +220,6 @@
   > The new step sequencer in Mad Filter 2 lets you turn a sustained chord into a rhythmic pattern with different types of filter modulation. Rast Sound is giving…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-19 | Biltroy Audio Biltroy Scope | https://www.kvraudio.com/product/biltroy-scope-by-biltroy-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42649
   > Biltroy Scope measures what a plugin or an entire plugin chain does to your sound and explains it in plain language. Place one instance of Scope before the…
-- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-19 | B2K Vekt Audio Hub | https://www.kvraudio.com/product/vekt-audio-hub-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42648
-  > Download, install and update every Vekt Audio plugin from one free app. Log in once; every update after that is one click. Read More
 
 ## culture (72 stories)
 - 4.0 | news | 3 sources: Rolling Stone; Japan Today; Variety | 2026-12-19 | ‘Dune: Part Three’ China Advance Screenings Canceled Amid Dalai Lama Controversy | https://variety.com/2026/film/news/dune-part-three-china-previews-canceled-dalai-lama-row-1236978753/

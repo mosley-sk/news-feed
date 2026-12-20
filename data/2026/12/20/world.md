@@ -1,4 +1,4 @@
-# world — 2026-12-20 (Tokyo) — 75 items
+# world — 2026-12-20 (Tokyo) — 96 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-19 | Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia | https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss
@@ -31,12 +31,25 @@
 - news | Al Jazeera | 2026-12-19 | Police fire tear gas as anti-government protests sweep France | https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss
 - news | Al Jazeera | 2026-12-19 | Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests | https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss
 - news | Al Jazeera | 2026-12-19 | CHK_Arsenalvs ManchesterUnited: Premier League – teams, prediction, lineups | https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | UN set for caretaker leader: Here’s what we know | https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Iran claims the US is arming dissidents. Is it true? | https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Seven killed as Hasina’s supporters clash with Bangladeshi security forces | https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss
+- news | Al Jazeera | 2026-12-19 | Why has Nigeria’s national power grid crashed again? | https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes | https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Anti-govt protests erupt in Israel | https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Cuban president warns of ‘Hell on Earth’ if US invades | https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Jordan to execute three men for deadly church attack, state media say | https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Iraqi militias protest government disarmament order | https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Why are US servicemen leaving the military? | https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss
 - news | BBC World | 2026-12-19 | Sydney to host William's environmental Earthshot Prize in 2027 | https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-19 | Romania accuses Russia of attacking three cargo ships in Nato country's waters | https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-19 | Ukraine says it has identified suspect in Kyiv car bomb that killed senior general | https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-19 | Anglo American copper mine in Chile ordered to suspend operations after spill | https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-19 | Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel | https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-19 | First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies' | https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-19 | His stunning exam results sparked suspicions of AI cheating - then he was found dead | https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-20 | This family share a home with young offenders - and say it's tougher than regular prison | https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-20 | Hiking boom draws more Kenyans to the mountains despite safety concerns | https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-19 | Sudan war still world's largest humanitarian crisis | https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-19 | Christmas in Ukraine: Bombarded by Russia and hoping for a miracle | https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-19 | Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire | https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire
@@ -54,9 +67,14 @@
 - news | France 24 | 2026-12-19 | Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers | https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers
 - news | France 24 | 2026-12-19 | Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere' | https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere
 - news | France 24 | 2026-12-19 | Nigeria faces widespread electricity outage | https://www.france24.com/en/nigeria-faces-widespread-electricity-outage
+- news | France 24 | 2026-12-19 | Raving in the face of war: Inside Ukraine’s wartime techno scene | https://www.france24.com/en/video/20261219-raving-in-the-face-of-war-inside-ukraine-s-wartime-techno-scene
+- news | France 24 | 2026-12-19 | Why do footballers "fall down to stay ahead"? A new study tries to find out... | https://www.france24.com/en/video/20261219-why-do-footballers-fall-down-to-stay-ahead-a-new-study-tries-to-find-out
 - news | NPR World | 2026-12-19 | Rare reporting from inside Sudan's Darfur region amid civil war | https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war
 - news | New York Times World | 2026-12-19 | U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions | https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html
 - news | New York Times World | 2026-12-19 | Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti | https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html
+- news | New York Times World | 2026-12-19 | Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84 | https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html
+- news | New York Times World | 2026-12-20 | Thousands Demonstrate Against Eisenkot’s Government in Israel | https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html
+- news | New York Times World | 2026-12-20 | Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination | https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html
 - news | The Guardian World | 2026-12-19 | Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they’re stuck in immigration limbo | https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration
 - news | The Guardian World | 2026-12-19 | Modelling agencies urge fashion brands to disclose use of AI-generated models | https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models
 - news | The Guardian World | 2026-12-19 | Refugee in Hull filmed being kicked in face launches legal challenge after police shut case | https://www.theguardian.com/uk-news/2026/dec/19/sudanese-refugee-hull-legal-challenge-police-shut-assault-case
@@ -73,6 +91,9 @@
 - news | The Guardian World | 2026-12-19 | Police and courts crack down on France’s pre-Christmas protests | https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests
 - news | The Guardian World | 2026-12-19 | Burnham demands anonymous briefings against King Charles ‘stop immediately’ | https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately
 - news | The Guardian World | 2026-12-19 | Six police injured during Tel Aviv protests against new Israeli government | https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government
+- news | The Guardian World | 2026-12-19 | King Charles to give Christmas message from Highgrove home for first time | https://www.theguardian.com/uk-news/2026/dec/19/king-charles-to-give-christmas-message-from-highgrove-home-for-first-time
+- news | The Guardian World | 2026-12-19 | Prince William names Sydney as host of 2027 Earthshot prize with region ‘rising to meet’ challenges facing planet | https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation
+- news | The Guardian World | 2026-12-20 | Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more | https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more
 - official | UN News | 2026-12-18 | Newborn dies from extreme cold as storms batter displacement sites in Gaza | https://news.un.org/feed/view/en/story/2026/12/1169035
 - official | UN News | 2026-12-18 | Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave | https://news.un.org/feed/view/en/story/2026/12/1169034
 - official | UN News | 2026-12-19 | Deepfakes: When proving the truth becomes harder than creating a lie | https://news.un.org/feed/view/en/story/2026/12/1169022

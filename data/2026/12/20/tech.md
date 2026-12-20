@@ -1,4 +1,4 @@
-# tech — 2026-12-20 (Tokyo) — 26 items
+# tech — 2026-12-20 (Tokyo) — 31 items
 # kind | source | published | title | link
 
 - news | Ars Technica | 2026-12-19 | Review: With Dune Part III, we have a sci-fi trilogy for the ages | https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/
@@ -7,12 +7,15 @@
 - news | Hacker News (200+ points) | 2026-12-19 | The Wastefulness of Tech | https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/
 - news | Hacker News (200+ points) | 2026-12-19 | Former employees say OpenAI and Anthropic prioritized winning over safety | https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety
 - news | Hacker News (200+ points) | 2026-12-19 | Anthropic is becoming one of the greatest threats to scientific freedom | https://twitter.com/mark_k/status/2134189805395120497
+- news | Hacker News (200+ points) | 2026-12-19 | What code looks like when you're blind | https://quin.fyi/posts/what-code-looks-like.html
 - news | Hacker News (200+ points) | 2026-12-19 | Self-hosting your own media considered harmful according to YouTube (2025) | https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/
 - news | Hacker News (200+ points) | 2026-12-19 | Mitnc – MIT for everyone except Anthropic license | https://github.com/the-shop/mitnc
 - news | Hacker News (200+ points) | 2026-12-19 | Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code | https://news.ycombinator.com/item?id=50968353
 - news | Hacker News (200+ points) | 2026-12-19 | Tell HN: LinkedIn is resorting to fraud to sell premium | https://news.ycombinator.com/item?id=50968901
+- news | Hacker News (200+ points) | 2026-12-19 | Don't pay Claude API rates | https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html
 - news | IEEE Spectrum | 2026-12-19 | California Compels Big Tech to Label Media to Reveal Deepfakes | https://spectrum.ieee.org/california-deepfake-law
 - blog | Simon Willison | 2026-12-19 | Quoting Maciej Cegłowski | https://simonwillison.net/2026/Dec/19/maciej-ceglowski/
+- blog | Simon Willison | 2026-12-19 | How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) | https://simonwillison.net/2026/Dec/19/datasette-io/
 - news | TechCrunch | 2026-12-19 | The best gadgets to make traveling easier this holiday season | https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/
 - news | TechCrunch | 2026-12-19 | The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free | https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/
 - news | TechCrunch | 2026-12-19 | Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? | https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/
@@ -23,6 +26,8 @@
 - news | Techmeme | 2026-12-19 | Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is (Nathan Lambert/Interconnects AI) | https://www.techmeme.com/261219/p12#a261219p12
 - news | Techmeme | 2026-12-19 | Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack) | https://www.techmeme.com/261219/p13#a261219p13
 - news | Techmeme | 2026-12-19 | Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 (Esther Fung/Wall Street Journal) | https://www.techmeme.com/261219/p14#a261219p14
+- news | Techmeme | 2026-12-20 | A look at Shenzhen's AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China (Gill Plimmer/Financial Times) | https://www.techmeme.com/261219/p15#a261219p15
+- news | Techmeme | 2026-12-20 | A Russian national gets 8+ years in US prison for helping a Russian government-backed group hack oil and gas systems in the US and Europe (Ionut Arghire/SecurityWeek) | https://www.techmeme.com/261219/p16#a261219p16
 - news | The Verge | 2026-12-19 | Of course AI can’t make GTA VI | https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games
 - news | The Verge | 2026-12-19 | It sure looks like LG tried to cheat on TV benchmarks earlier this year | https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware
 - news | The Verge | 2026-12-19 | The Verge’s 2026 holiday gift guide for kids | https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026
