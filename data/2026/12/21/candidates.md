@@ -1,13 +1,16 @@
 # Candidates — 2026-12-21 (Tokyo) — last 24h
-# 562 items collected, 556 after mutes, 484 distinct stories; top stories per section below.
+# 565 items collected, 557 after mutes, 495 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (163 stories)
-- 4.0 | news | 3 sources: BBC World; New York Times World; NPR World | 2026-12-20 | Hezbollah supporters stream into Beirut for anti-government protest | https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest
+## world (153 stories)
+- 5.5 | news | 4 sources: BBC World; Japan Today; New York Times World; NPR World | 2026-12-20 | Hezbollah supporters stream into Beirut for anti-government protest | https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest
   > Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.
   also: https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss
+- 5.5 | news | 4 sources: Japan Today; NPR World; The Guardian World; France 24 | 2026-12-20 | Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured | https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured
+  > Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ Israel protests - latest updates The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturday night against him and his government, vowing not to give in. “We will not surrender to violence,” Eisenkot said on…
+  also: https://japantoday.com/category/world/israel%27s-prime-minister-condemns-tel-aviv-protest-that-turned-violent https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot
 - 4.0 | news | 3 sources: Al Jazeera; The Guardian World; The Japan Times | 2026-12-19 | Six police injured during Tel Aviv protests against new Israeli government | https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government
   > Gadi Eisenkot calls for calm as police Netanyahu supporters throw rocks at officers and fire pyrotechnic devices Six Israeli police officers were wounded on Saturday, the force said, as supporters of the former prime minister Benjamin Netanyahu rallied in Tel Aviv against his newly elected replacement, Gadi Eisenkot. Earlier, Netanyahu had told his supporters he would fight against his rival’s…
   also: https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss https://www.japantimes.co.jp/news/2026/12/20/world/politics/protests-new-israeli-government/
@@ -24,24 +27,26 @@
   > The WHO chief calls for a ceasefire during his visit to an Ebola-hit district in eastern DRC.
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-20 | Cuba warns against US invasion: Will Trump topple its communist government? | https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss
   > Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.
-- 3.0 | news | 1 sources: The Guardian World | 2026-12-19 | Burnham demands anonymous briefings against King Charles ‘stop immediately’ | https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately
-  > PM resists call for ‘leak inquiry’ after government sources quoted criticising king’s intervention over proposals for Lords reform Andy Burnham has said…
-- 3.0 | news | 1 sources: Al Jazeera | 2026-12-19 | Spotify Wrapped: How much does it know about you? | https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss
-  > How Spotify Wrapped turned personal listening data into a global marketing phenomenon.
+- 3.0 | news | 1 sources: The Guardian World | 2026-12-20 | Labor’s $800m research funding cuts are ‘economic self-harm’, postgraduate groups say | https://www.theguardian.com/australia-news/2026/dec/21/labor-research-funding-cuts-indexation-freeze-phd-stipends
+  > Critics warn cuts across key research funding programs will undermine Australia’s capacity to innovate, create jobs and build new industries Get our breaking…
+- 3.0 | news | 1 sources: Al Jazeera | 2026-12-20 | Who is Iran’s new oil minister, Hamid Bovard? | https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss
+  > Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-20 | 5.7 magnitude earthquake hits eastern Turkiye | https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss
   > Surveillance footage captured the moment a 5.7 magnitude earthquake struck Turkiye's Van province Sunday morning.
-- 3.0 | news | 1 sources: NPR World | 2026-12-20 | Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine | https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine
-  > Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end…
 
-## japan (63 stories)
-- 4.0 | news | 3 sources: Japan Today; The Japan Times; Al Jazeera | 2026-12-19 | Wawrinka bids farewell to tennis with one last backhand | https://japantoday.com/category/sports/wawrinka-bids-farewell-to-tennis-with-one-last-backhand
-  > Stan Wawrinka was joined by old sparring partners Roger Federer, Andy Murray and Gaël Monfils on Saturday as the Swiss three-time Grand Slam winner bade a final farewell…
-  also: https://www.japantimes.co.jp/sports/2026/12/20/tennis/wawrinka-final-farewell-tennis-backhand/ https://www.aljazeera.com/sports/2026/12/20/wawrinka-bids-farewell-to-tennis-in-doubles-exhibition-with-federer?traffic_source=rss
+## japan (65 stories)
+- 6.0 | news | 1 sources: Nikkei Asia |  | Japan's yen intervention makes 'Mrs. Watanabe' an unlikely winner | https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-intervention-makes-mrs.-watanabe-an-unlikely-winner
+- 4.5 | news | 2 sources: Japan Today; NPR World | 2026-12-20 | Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine | https://japantoday.com/category/world/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-russia-ceasefire-in-ukraine
+  > Pope Leo XIV on Sunday welcomed Cuba’s decision to release hundreds of prisoners in a Christmas pardon and expressed hope that the announced Russian ceasefires in Ukraine over…
+  also: https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine
+- 4.0 | news | 3 sources: Japan Today; Al Jazeera; CNBC Top News | 2026-12-20 | Yemen's Houthis hit Saudi gas company with drone | https://japantoday.com/category/world/yemen%27s-houthis-hit-saudi-gas-company-with-drone
+  > Yemen's Houthis struck Khazeen Gas Co in Saudi Arabia's Red Sea city of Jeddah with a drone on Sunday, ‌as hostilities escalate between the kingdom and the Iran-aligned…
+  also: https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html
+- 4.0 | news | 1 sources: Japan Today | 2026-12-20 | Man in his 90s swindled out of ¥18.8 mil by bogus police officer and prosecutor | https://japantoday.com/category/crime/man-in-his-90s-swindled-out-of-%C2%A518.8-mil-by-bogus-police-officer-and-prosecutor
+  > A man in his 90s who lives in Hirosaki, Aomori Prefecture, fell victim to a scam, losing 18.8 million million yen to two men who claimed to be…
 - 4.0 | news | 1 sources: Nikkei Asia |  | Japan's parliament wraps up, BOJ governor speech, Thai rate decision | https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision
-- 3.0 | news | 1 sources: Japan Today | 2026-12-19 | Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire | https://japantoday.com/category/world/hamas-accuses-eisenkot-of-%27blatant-disregard%27-for-gaza-ceasefire
-  > A senior Hamas official on Saturday accused new Israeli Prime Minister Gadi Eisenkot of disregarding the ceasefire in Gaza after he said Israeli forces would remain deployed there…
-- 3.0 | news | 1 sources: Japan Today | 2026-12-19 | Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the U.S. economy | https://japantoday.com/category/business/why-does-nvidia-matter-it%27s-a-pillar-of-the-ai-industry-wall-street-and-the-us-economy
-  > Long before CEO Jensen Huang 's extramarital affair with a suspected Chinese spy put him in the spotlight on both Capitol Hill and “Saturday Night Live,” his tech…
+- 3.0 | news | 1 sources: Japan Today | 2026-12-20 | Congress rushes to tighten AI export controls in aftermath of Nvidia investigations | https://japantoday.com/category/world/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations
+  > Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China, with the Senate unanimously…
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-20 | Japan’s tariff-free steel quota for EU to rise 10% | https://www.japantimes.co.jp/business/2026/12/20/japan-eu-tariff-free-quota-agreement/
   > Under the agreement, Japan's tariff-free quota will rise to about 891,000 tons annually from the current 798,000 tons.
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-20 | Statue of ex-Japanese Prime Minister Abe unveiled in southern Taiwan city | https://www.japantimes.co.jp/news/2026/12/20/japan/citing-profound-relations-between-taiwan-and-abe-the-mayor-said-that-the-friendship-between-taiwan-and-japan-will-continue-into-the-next-generation/
@@ -49,14 +54,8 @@
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-20 | Power struggle: Germany’s aging grid feels the strain | https://www.japantimes.co.jp/news/2026/12/20/world/germany-power-grid-strain/
   > Germany's grids are fragmented and outdated, often lacking capacity to offer new connections to major projects quickly.
 - 3.0 | news | 1 sources: Nikkei Asia |  | Taiwan's diplomatic scene bustles despite international exclusion | https://asia.nikkei.com/politics/international-relations/taiwan-s-diplomatic-scene-bustles-despite-international-exclusion
-- 2.5 | news | 2 sources: Japan Today; BBC World | 2026-12-19 | Serbia seeks international help to investigate blasts at an explosives factory | https://japantoday.com/category/world/serbia-to-seek-international-help-for-probe-into-blasts-at-an-explosives-factory
-  > Serbia is seeking international help with the investigation into a series of blasts at an explosives factory that killed 16 people, injured more than 1,700 and…
-  also: https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss
-- 2.5 | news | 2 sources: Japan Today; France 24 | 2026-12-20 | Romanian president blames Russia for drone attacks on 3 ships in Black Sea | https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea
-  > Romanian President Nicusor Dan said Saturday that Russia was responsible for drone attacks on three commercial vessels in the Black Sea, as concerns grow that…
-  also: https://japantoday.com/category/world/romania-accuses-russia-over-black-sea-drone-attacks-on-ships
 
-## markets (27 stories)
+## markets (26 stories)
 - 5.0 | news | 1 sources: CNBC Top News | 2026-12-20 | Senate approves AI chip export control bills amid Nvidia scandal, sends to House | https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html
   > The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-20 | Anthropic to block Claude from being used to pretrain new AI models | https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html
@@ -65,22 +64,27 @@
   > The Fed's preferred inflation gauge is due out. Plus, we'll get updates on the housing and labor markets.
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-20 | How Micron morphed into one of America’s biggest moneymakers — in three charts | https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories
   > Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.
+- 3.0 | news | 1 sources: WSJ Markets | 2026-12-20 | Opinion | A Federal Reserve for Main Street | https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d?mod=rss_markets_main
+  > Kevin Warsh is unmoved by Wall Street’s pleas for a ‘Fed put.’ Good.
 - 3.0 | news | 1 sources: WSJ Markets | 2026-12-20 | I Let AI Agents Manage My Portfolio. Here’s How They Did. | https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=rss_markets_main
   > An artificial-intelligence team managed my portfolio for weeks. Many of the trades were busts.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-20 | Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027 | https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html
   > Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.
 - 3.0 | news | 1 sources: WSJ Markets | 2026-12-20 | Trump’s Peace Gambit Raises Fears of a New Russian Sphere of Influence | https://www.wsj.com/finance/investing/trumps-peace-gambit-raises-fears-of-a-new-russian-sphere-of-influence-c97bc4e4?mod=rss_markets_main
   > Plus, our reporter let AI agents manage her investment portfolio, and see why meatpackers are missing out on America’s protein boom.
-- 1.0 | news | 1 sources: CNBC Top News | 2026-12-20 | 'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations | https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html
+- 2.5 | news | 2 sources: CNBC Top News; IndieWire | 2026-12-20 | 'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations | https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html
   > Disney and Marvel's "Avengers: Doomsday" and Warner Bros.' "Dune: Part Three" boosted the weekend box office to an estimated record of $460.2 million.
-- 1.0 | news | 1 sources: CNBC Top News | 2026-12-20 | New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says | https://www.cnbc.com/2026/12/20/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv.html
+  also: https://www.indiewire.com/news/box-office/dunesday-smashes-records-1-billion-global-box-office-dune-3-avengers-doomsday-1235238340/
+- 2.5 | news | 2 sources: CNBC Top News; DW World | 2026-12-20 | New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says | https://www.cnbc.com/2026/12/20/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv.html
   > Kyiv said a multi-stage operation resulted in more than 20 strikes on the railway portion, which damaged an arch, support pillar, structural joint and tracks.
-- 1.0 | news | 1 sources: CNBC Top News | 2026-12-20 | Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it | https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html
-  > Federal student loan borrowers have until Dec. 31 to sign up for autopay and benefit from a temporary 1 percentage point discount on their interest rate.
+  also: https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf
 
-## tech (54 stories)
+## tech (48 stories)
 - 5.0 | news | 1 sources: Techmeme | 2026-12-20 | Sources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals (Financial Times) | https://www.techmeme.com/261220/p13#a261220p13
   > Financial Times : Sources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals — ChatGPT maker is being offered stricter terms because of ballooning losses and spending
+- 4.0 | news | 3 sources: TechCrunch; Rolling Stone; The Hollywood Reporter | 2026-12-20 | Timothée Chalamet Drops F-Bomb on ‘SNL’ While Asking for AI Guardrails | https://www.rollingstone.com/tv-movies/tv-movie-news/timothee-chalamet-drops-f-bomb-snl-ai-guardrails-1235680235/
+  > “Please put some guardrails on, if that’s what the experts are saying, because we don’t all want to fucking die,” actor said in episode’s closing moments
+  also: https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/ https://www.hollywoodreporter.com/tv/tv-news/watch-timothee-chalamet-snl-christmas-episode-dec-2026-free-1236780502/
 - 4.0 | news | 1 sources: Techmeme | 2026-12-20 | Japanese NAND maker Kioxia agrees to acquire TIP, Toshiba's Philippine SSD assembly plant, for $186M+ to strengthen its supply capacity amid AI-driven demand (Nikkei Asia) | https://www.techmeme.com/261220/p4#a261220p4
   > Nikkei Asia : Japanese NAND maker Kioxia agrees to acquire TIP, Toshiba's Philippine SSD assembly plant, for $186M+ to strengthen its supply capacity amid AI-driven demand — TOKYO — Japan's Kioxia Holdings will acquire Toshiba's semiconductor assembly operations in the Philippines for an estimated 30 billion yen …
 - 3.0 | news | 1 sources: Techmeme | 2026-12-20 | Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 40% each (Paul Sawers/The New Stack) | https://www.techmeme.com/261220/p16#a261220p16
@@ -88,16 +92,14 @@
 - 3.0 | news | 1 sources: Techmeme | 2026-12-20 | Jellyfish: Grok's usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November as users chose Claude (Aaron Tilley/The Information) | https://www.techmeme.com/261220/p15#a261220p15
   > Aaron Tilley / The Information : Jellyfish: Grok's usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November as users chose Claude — After SpaceX announced its purchase of Cursor for $60 billion in June, the startup began frequently switching to SpaceX's AI model …
 - 3.0 | news | 1 sources: Techmeme | 2026-12-20 | The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance) | https://www.techmeme.com/261220/p14#a261220p14
-  > Jake Conley / Yahoo Finance : The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday — The US Senate early Sunday voted through a package of export control bills in a fast-track process, sending the legislation …
+  > Jake Conley / Yahoo Finance : The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a…
 - 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-16 | ADHD Simulator | https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html
   > Article URL: https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html Comments URL: https://news.ycombinator.com/item?id=50918178…
   also: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html https://www.dcaulfield.com/memorisation-chatgpt
-- 3.0 | news | 1 sources: Techmeme | 2026-12-19 | Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack) | https://www.techmeme.com/261219/p13#a261219p13
-  > Amanda Caswell / The New Stack : Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited…
-- 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-19 | Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code | https://news.ycombinator.com/item?id=50968353
-  > I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on…
-- 3.0 | news | 1 sources: TechCrunch | 2026-12-19 | Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? | https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/
-  > Anthropic said, "We expect this approach to be unpopular."
+- 3.0 | news | 1 sources: TechCrunch | 2026-12-20 | US Senate passes new chip export controls | https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/
+  > The House could take up the bill on Monday.
+- 3.0 | news | 1 sources: Techmeme | 2026-12-20 | Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more (Tejas Kumar/Tejas's Blog) | https://www.techmeme.com/261220/p18#a261220p18
+  > Tejas Kumar / Tejas's Blog : Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes…
 - 3.0 | blog | 1 sources: Simon Willison | 2026-12-19 | How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) | https://simonwillison.net/2026/Dec/19/datasette-io/
   > How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) I behind-the-scenes look at how datasette.io runs on top of…
 - 3.0 | news | 1 sources: Techmeme | 2026-12-20 | Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia (Michael Gibney/Fierce Biotech) | https://www.techmeme.com/261220/p8#a261220p8
@@ -109,27 +111,27 @@
 - 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-20 | The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q | https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture
   > https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 218 # Comments: 175
 
-## science (26 stories)
+## science (33 stories)
 - 4.5 | journal | 1 sources: Nature Communications | 2026-12-20 | EIF4A1-dependent translation mediates APOE2-driven synaptic regulation and attenuates Alzheimer’s disease–associated pathways in human neurons | https://www.nature.com/articles/s41467-026-80275-4
   > Nature Communications, Published online: 20 December 2026; doi:10.1038/s41467-026-80275-4 The APOE2 gene variant protects against Alzheimer’s disease, but how is unclear. Here, the authors show that APOE2 human neurons make more of the translation factor EIF4A1, which curbs excess synapse formation and dampens Alzheimer’s linked pathways
-- 3.0 | news | 1 sources: Phys.org | 2026-12-19 | First images from Roman telescope foretell bright future | https://phys.org/news/2026-12-images-roman-telescope-bright-future.html
-  > The first images from NASA's new flagship observatory, the Nancy Grace Roman Space Telescope, demonstrate how productive the telescope is going to be, according to a Cornell researcher who is leading part of the project.
-- 3.0 | news | 1 sources: Phys.org | 2026-12-19 | New optics sharpen a ground-based telescope's view by countering atmospheric blur | https://phys.org/news/2026-12-optics-sharpen-ground-based-telescope.html
-  > Observing the night sky from the ground is like looking at an object at the bottom of a swimming pool: its image becomes blurred due to the turbulence of the water. In the same way, images of celestial bodies lose their sharpness when their light passes through Earth's atmosphere, due to variations in temperature, humidity and pressure.
+- 4.0 | news | 1 sources: Phys.org | 2026-12-20 | New and long-lost sea slug species discovered beneath the waters of a busy Sicilian port | https://phys.org/news/2026-12-lost-sea-slug-species-beneath.html
+  > Syracuse is a busy port on the southeastern coast of Sicily with commercial ships, pleasure yachts and fishing boats all passing through its waters. There is plenty going on beneath the waves too, as a recent survey of the port's sea slugs revealed.
+- 3.0 | news | 1 sources: Phys.org | 2026-12-20 | Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope | https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html
+  > Every year, astronomers use observatories in space to discover hundreds of exoplanets—planets outside our solar system. But on Dec. 2, 2026, something special happened.
+- 3.0 | news | 1 sources: Phys.org | 2026-12-20 | Marine invertebrates offer clues to fertility and aging | https://phys.org/news/2026-12-marine-invertebrates-clues-fertility-aging.html
+  > At first glance, you might be surprised—maybe even offended—to learn that you share close to 75% of your genes with a marine invertebrate called Botryllus. After all, it is a spineless creature that forms colonies on the seafloor, reproduces both asexually and sexually, and cycles rapidly through generations. But tunicates, the group to which Botryllus belongs, are our closest living invertebrate…
 - 3.0 | news | 1 sources: Phys.org | 2026-12-20 | Researchers develop new ways to understand binding in complex proteins | https://phys.org/news/2026-12-ways-complex-proteins.html
   > Amyloids, long chains of misfolded proteins associated with diseases like Alzheimer's, clump together to form plaques. These plaques can bind sugars, metals and proteins naturally found in the body, creating amyloid coronas. Rice University's Angel Martí recently published a paper in Biophysical Journal describing an important component of this binding process.
-- 2.5 | journal | 1 sources: Science Advances | 2026-12-18 | Subwavelength coherent scaling of high-order nonlinear light generation in bulk monolayer MoS2 thin films | https://www.science.org/doi/abs/10.1126/sciadv.aei0898?af=R
-  > Science Advances, Volume 12, Issue 51, December 2026.
+- 2.5 | journal | 1 sources: Nature Communications | 2026-12-20 | AllerMap enables allergen-independent, epitope-resolved IgE profiling and candidate allergen nomination at population scale | https://www.nature.com/articles/s41467-026-80748-6
+  > Nature Communications, Published online: 20 December 2026; doi:10.1038/s41467-026-80748-6 Systems for screening allergic persons help to define allergen…
+- 2.5 | journal | 1 sources: Nature Communications | 2026-12-20 | RBD loop 2 plasticity is a key determinant for HKU5 coronavirus emergence in mink | https://www.nature.com/articles/s41467-026-80697-0
+  > Nature Communications, Published online: 20 December 2026; doi:10.1038/s41467-026-80697-0 Using AI-based protein structure modeling and experiments,…
 - 2.5 | journal | 1 sources: Nature Communications | 2026-12-20 | Cryo-EM structure of native heterotetrameric vitellogenin from Bombyx mori reveals a glycosylated, cargo-loaded nanocage | https://www.nature.com/articles/s41467-026-79585-4
   > Nature Communications, Published online: 20 December 2026; doi:10.1038/s41467-026-79585-4 The cryo-EM structure of silkworm vitellogenin reveals a sugar-coated…
 - 2.5 | journal | 1 sources: Nature Communications | 2026-12-20 | Directed evolution of multimeric proteins is enabled by dual-compensatory gene duplication | https://www.nature.com/articles/s41467-026-80874-1
   > Nature Communications, Published online: 20 December 2026; doi:10.1038/s41467-026-80874-1 While gene duplication has played a critical role in how proteins…
 - 2.5 | journal | 1 sources: Nature Communications | 2026-12-20 | Deep learning framework for predicting fumarate hydratase deficient renal cell carcinoma from whole slide images | https://www.nature.com/articles/s41467-026-80959-x
   > Nature Communications, Published online: 20 December 2026; doi:10.1038/s41467-026-80959-x Fumarate hydratase-deficient renal cell carcinoma (FH-dRCC) is a rare…
-- 2.5 | journal | 1 sources: Nature Communications | 2026-12-20 | Contrasting effects of maternal natural killer cell receptor genotypes on preeclampsia risk in Ugandan women | https://www.nature.com/articles/s41467-026-80490-z
-  > Nature Communications, Published online: 20 December 2026; doi:10.1038/s41467-026-80490-z Natural killer cell receptor polymorphisms associate to different…
-- 2.5 | journal | 1 sources: Nature Communications | 2026-12-20 | Nitrogen trifluoride as an effective and broadly applicable reaction gas for in situ beta-decay geochronology | https://www.nature.com/articles/s41467-026-81268-z
-  > Nature Communications, Published online: 20 December 2026; doi:10.1038/s41467-026-81268-z In situ beta-decay dating is hindered by isobaric interferences, and…
 
 ## biology (16 stories)
 - 6.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-19 | One rule to wire them all: head direction rings and grid tori | https://www.biorxiv.org/content/10.64898/2026.12.18.775151v1?rss=1
@@ -145,21 +147,23 @@
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-19 | The trans-synaptic transfer of pathological tau in the mouse retinocollicular pathway is SNAP25-dependent | https://www.biorxiv.org/content/10.64898/2026.12.18.775174v1?rss=1
   > The prion-like propagation of pathological tau along synaptically connected brain regions is a hallmark of Alzheimer's disease and related tauopathies, with…
 
-## health (5 stories)
+## health (6 stories)
+- 3.0 | news | 1 sources: Medical Xpress | 2026-12-20 | Could an anticancer drug serve as a new Alzheimer's treatment? Researchers identify missing link | https://medicalxpress.com/news/2026-12-anticancer-drug-alzheimer-treatment-link.html
+  > With Alzheimer's disease affecting roughly 1 in 9 South Carolinians age 65 and older, researchers at MUSC are tackling the challenge by exploring a new approach to treatment. In a study published in EMBO Reports, the team identified a mechanism that may help to explain why aging brain cells struggle to remove damaged mitochondria, a process that appears to be disrupted in the disease.
 - 3.0 | news | 1 sources: Medical Xpress | 2026-12-20 | Turning physical activity into power for wearable health monitoring | https://medicalxpress.com/news/2026-12-physical-power-wearable-health.html
   > What if exercising could not only improve your health but also generate the electricity needed to monitor it? Researchers led by Distinguished Professor Zong-Hong Lin at National Taiwan University's Department of Biomedical Engineering have developed a wearable sensing system that brings this idea a step closer to reality. The findings are published in Advanced Science.
-- 1.0 | news | 1 sources: Medical Xpress | 2026-12-19 | Natural antibiotic tackles tuberculosis bacteria by hitting a newfound target | https://medicalxpress.com/news/2026-12-natural-antibiotic-tackles-tuberculosis-bacteria.html
-  > Tuberculosis is the deadliest bacterial infectious disease worldwide, and it is caused by mycobacteria. An international research team has discovered a promising natural antibiotic against this disease and deciphered its mechanism of action. The compound could provide a basis for the development of new drugs.
-- 1.0 | news | 1 sources: Medical Xpress | 2026-12-19 | Barriers to health care after liver transplantation may lead to more emergency room visits and hospitalizations | https://medicalxpress.com/news/2026-12-barriers-health-liver-transplantation-emergency.html
-  > Organ transplantation often is a lifesaving and increasingly long-lasting treatment. Ensuring the best possible outcome, however, requires lifelong vigilance in the form of routine checkups and testing for signs of rejection or other potential complications.
-- 1.0 | news | 1 sources: Medical Xpress | 2026-12-19 | Global patient data helps AI spot rare genetic disorders more accurately | https://medicalxpress.com/news/2026-12-global-patient-ai-rare-genetic.html
-  > Artificial intelligence can assist doctors in diagnosing rare genetic diseases. However, many of the AI systems used for this purpose have so far been developed primarily using data from European or Western populations. An international research team including researchers from the University Hospital Bonn (UKB), the University of Bonn, and the University Hospital Cologne has now shown that this…
-- 1.0 | news | 1 sources: Medical Xpress | 2026-12-19 | Three-state pilot study tracks in-person care after people order abortion pills online | https://medicalxpress.com/news/2026-12-state-tracks-person-people-abortion.html
-  > Today, the Guttmacher Institute released findings from a pilot study that is part of a major new research initiative, the Online Medication Abortion Study (OMAS). Published as a research letter in JAMA Network Open, the study provides insights into the in-person care-seeking behavior of 2,508 people in Florida, Indiana and Louisiana who ordered medication abortion pills online in 2023 and 2024.
+- 1.0 | news | 1 sources: STAT News | 2026-12-20 | STAT+: Congress passes major health package, confirms surgeon general and HHS appointees | https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss
+  > The U.S. Senate passed a large package of health care policies and confirmed several of President Trump’s health nominees early Sunday morning
+- 1.0 | news | 1 sources: Medical Xpress | 2026-12-20 | Phase 3 trial shows unrelated donor transplants outperform standard care in children | https://medicalxpress.com/news/2026-12-phase-trial-unrelated-donor-transplants.html
+  > Failure-free survival was markedly better for children and young adults with newly diagnosed severe aplastic anemia who received a bone marrow transplant from highly matched unrelated donors than for those who received immunosuppressive therapy, the standard of care for patients without a matched related donor. Immunosuppressive therapy has been the standard of care for four decades for this…
+- 1.0 | news | 1 sources: Medical Xpress | 2026-12-20 | 'Shouldn't you be resting?' Why pregnant women struggle to stay active | https://medicalxpress.com/news/2026-12-shouldnt-resting-pregnant-women-struggle.html
+  > Most pregnant women know that physical activity is good for them, yet few get enough of it. Research in Québec suggests motivation isn't the main hurdle. Beliefs, support from those around them and whether they feel they can fit exercise into their daily lives matter just as much.
+- 1.0 | news | 1 sources: Medical Xpress | 2026-12-20 | Heavy smartphone use linked to severe back pain and headaches | https://medicalxpress.com/news/2026-12-heavy-smartphone-linked-severe-pain.html
+  > Hours of scrolling may be taking a toll on your back, according to a new study.
 
 ## energy (4 stories)
-- 3.0 | news | 1 sources: Electrek | 2026-12-19 | Cincinnati, Ohio deploys its first ever battery electric transit bus | https://electrek.co/2026/12/19/cincinnati-ohio-deploys-its-first-ever-battery-electric-transit-bus/
-  > The Cincinnati Metro area is entering a new era of public transportation with the deployment of its first battery-electric transit bus. The new buses will be bringing quieter, cleaner transit options to a bus network that serves up millions of passenger trips each year. more…
+- 1.0 | news | 1 sources: Electrek | 2026-12-20 | Rumor: Peugeot plans to make its 805 hp reborn rally racer a reality | https://electrek.co/2026/12/20/rumor-peugeot-plans-to-make-its-805-hp-reborn-rally-racer-a-reality/
+  > Rumors are swirling that Peugeot is making plans to put its wild, 805 hp all-wheel-drive e-T16 hyper hatch into production as the French car brand begins developing a viable business case for reborn rally racer. more…
 - 1.0 | news | 1 sources: Electrek | 2026-12-20 | France’s new 100-mph electric sleeper trains don’t quit when the cables end | https://electrek.co/2026/12/19/frances-new-100-mph-electric-sleeper-trains-dont-quit-when-the-cables-end/
   > With massively powerful electric drive motors designed to run on overhead catenary power and switch seamlessly to diesel generators on non-electrified lines, 27 new dual-mode hybrid Stadler Eurodual locomotives ordered through Alpha Trains will be challenging short-haul flights out of Paris by 2030. more…
 - 1.0 | news | 1 sources: Electrek | 2026-12-20 | Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival | https://electrek.co/2026/12/19/volvo-cars-offloads-factories-in-chengdu-and-ghent-in-struggle-for-survival/
@@ -167,15 +171,19 @@
 - 1.0 | news | 1 sources: Electrek | 2026-12-20 | Million pound monster: Cat’s new 2,682 hp mining machine can move mountains | https://electrek.co/2026/12/20/million-pound-monster-cats-new-2682-hp-mining-machine-can-move-mountains/
   > Fighting out of Irving, Texas and weighing in at nearly 1.3 million lbs. with 2,682 hp and nearly half a million pounds of crowd force, the new Caterpillar 6060 Electric mining shovel is the zero-emission metal suit Ellen Ripley would pick – to fight Godzilla ! more…
 
-## space (3 stories)
-- 1.0 | news | 1 sources: Space.com | 2026-12-19 | SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos) | https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos
-  > SpaceX has stacked its Starship megarocket ahead of a test flight tomorrow (Dec. 20) that will attempt to recover both of the vehicle's stages.
+## space (5 stories)
+- 1.0 | news | 1 sources: Space.com | 2026-12-20 | Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video) | https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video
+  > SpaceX wanted to launch the 16th test flight of its Starship megarocket on Sunday afternoon (Dec. 20), but a leak in the propellant-loading system nixed that plan.
+- 1.0 | news | 1 sources: Space.com | 2026-12-20 | On this day in space! Dec. 20, 1904: Mount Wilson Observatory is founded in to observe the stars from Southern California | https://www.space.com/space-exploration/on-this-day-in-space-december-20-2026
+  > On Dec. 20, 1904, the Mount Wilson Observatory was founded in the mountains of Southern California. Here's why it mattered.
+- 1.0 | news | 1 sources: Space.com | 2026-12-20 | After 'Avengers: Doomsday', Dr Doom is right — It really is time for Marvel's multiverse to die | https://www.space.com/entertainment/space-movies-shows/after-avengers-doomsday-dr-doom-is-right-it-really-is-time-for-marvels-multiverse-to-die
+  > Overlapping dimensions had been creating problems for the MCU long before "Avengers: Doomsday" made worlds collide.
 - 1.0 | news | 1 sources: Space.com | 2026-12-20 | SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos) | https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch
   > SpaceX fueled up a Super Heavy booster at NASA's Kennedy Space Center on Friday (Dec. 18), part of the prep work for the first-ever Starship launch from Florida.
 - 1.0 | news | 1 sources: Space.com | 2026-12-20 | Don't miss the Ursid meteor shower peak overnight on Dec. 21-22! Here's what to expect | https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect
   > The Ursid meteor shower peaks overnight on Dec. 21-22 as Earth plunges through the debris stream from Comet 8P/Tuttle. Here's what you need to know.
 
-## music (65 stories)
+## music (54 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | Airshow Audio Arrestor | https://www.kvraudio.com/product/arrestor-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42692
   > Mastering limiter, the first plugin of the Airshow Audio Pro range. Arrestor runs with 32x oversampling in real time and switches automatically to 64x when the session is bounced offline, for a reliable true peak ceiling without harshness. It offers three limiting styles (Transparent, Punch and Dense), loudness targets for Spotify, Apple Music, YouTube, Deezer, CD/Club, EBU R128 and podcasts with…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | Darwin's Cat Loudness Maximizer | https://www.kvraudio.com/product/loudness-maximizer-by-darwins-cat?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42659
@@ -198,35 +206,39 @@
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | Darwin's Cat Red Groove Bass | https://www.kvraudio.com/product/red-groove-bass-by-darwins-cat?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42680
   > Two voices of the classic tube bass rigs in one plugin, and a panel that is the cabin of a walker crossing a glowing mushroom forest on a planet of a red…
   also: https://www.kvraudio.com/product/ir-loader-by-darwins-cat?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42654
-- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-19 | Biltroy Audio Biltroy Scope | https://www.kvraudio.com/product/biltroy-scope-by-biltroy-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42649
-  > Biltroy Scope measures what a plugin or an entire plugin chain does to your sound and explains it in plain language. Place one instance of Scope before the…
-- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-19 | B2K Vekt Audio Hub | https://www.kvraudio.com/product/vekt-audio-hub-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42648
-  > Download, install and update every Vekt Audio plugin from one free app. Log in once; every update after that is one click. Read More
+- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | B2K Vekt Echo | https://www.kvraudio.com/product/vekt-echo-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42699
+  > A delay that syncs to your song: clean, tape, analog or ping-pong. Duck keeps your vocal clear, Hold loops the echoes for transitions. Read More
+  also: https://www.kvraudio.com/product/vekt-pulse-2-0-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42673 https://www.kvraudio.com/product/vekt-verse-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42672
+- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | Choke Software High Tune V1 | https://www.kvraudio.com/product/high-tune-v1-by-choke-software?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42698
+  > High Tune V1 is a free real-time vocal pitch correction plugin developed by Choke Software. Designed for modern music production, it offers natural pitch…
 
-## culture (37 stories)
+## culture (54 stories)
 - 3.0 | news | 1 sources: Rolling Stone | 2026-12-20 | ‘SNL’ Cold Open: Howard Lutnick Appears Before Senate to Find Out What His Job Is | https://www.rollingstone.com/tv-movies/tv-movie-news/snl-cold-open-howard-lutnick-appears-senate-commerce-secretary-1235680123/
   > Pete Davidson plays the Commerce secretary under fire for the Nvidia scandal
 - 3.0 | news | 1 sources: Polygon | 2026-12-20 | 35 Years Later, Jean-Claude Van Damme’s Wildest Double Act Is Free to Watch on Pluto TV | https://www.polygon.com/double-impact-jean-claude-van-damme-streaming-free-december-2026/
   > Streaming free on Pluto TV, Double Impact features one of Jean-Claude Van Damme's best acting performances and plenty of unintentional comedy.
-- 1.0 | news | 1 sources: Polygon | 2026-12-19 | Dear CD Projekt Red: Put Chappell Roan in the Cyberpunk 2077 Sequel | https://www.polygon.com/cd-projekt-red-cyberpunk-2077-sequel-chappell-roan/
-  > Now that we know we can have even more pop stars in our CDPR games, it's time to get Chappell Roan on the phone for the Cyberpunk 2077 sequel.
-- 1.0 | news | 1 sources: Polygon | 2026-12-19 | Megabonk Creator Finally Reveals Their Secret Identity | https://www.polygon.com/megabonk-vedinad-creator-dani-revealed/
-  > Vedinad, the creator of 2025's viral roguelike game, Megabonk, has stepped out of the shadows and revealed themselves to be the popular YouTuber Dani.
-- 1.0 | news | 1 sources: Polygon | 2026-12-19 | This is why he sounds so familiar... | https://www.polygon.com/video/this-is-why-he-sounds-so-familiar/
-  > Jimmie Yamaguchi from Fire Emblem: Fortune's Weave discusses how he got into the character of Fabio.
-- 1.0 | news | 1 sources: Rolling Stone | 2026-12-19 | Watch Gracie Abrams Perform Surprise Songs ‘Brush Fire,’ ‘Feels Like’ in Los Angeles | https://www.rollingstone.com/music/music-news/gracie-abrams-performs-surprise-brush-fire-feels-like-l-a-1235680114/
-  > The singer-songwriter played the second of her four-night hometown stint at Kia Forum on Friday
+- 2.5 | news | 2 sources: Polygon; Variety | 2026-12-20 | ‘Avengers: Doomsday’ Box Office: All the Records Smashed in Opening Weekend | https://variety.com/2026/film/box-office/avengers-doomsday-box-office-records-opening-weekend-1236980576/
+  > Marvel is once again flexing its box office dominance. “Avengers: Doomsday” has climbed to $975 million globally over opening weekend, including a historic $365 million in North America and $610 million overseas. Those are truly dizzying ticket sales. Demand for “Avengers: Doomsday,” the 39th installment in the Marvel Cinematic Universe, hit the stratosphere because most […]
+  also: https://www.polygon.com/avengers-doomsday-opening-weekend-box-office/
+- 2.5 | news | 2 sources: Mashable; The Hollywood Reporter | 2026-12-20 | Timothée Chalamet Calls for “Guardrails” on AI During ‘SNL’ Goodnights | https://www.hollywoodreporter.com/tv/tv-news/timothee-chalamet-guardrails-ai-snl-1236780876/
+  > "Those that are actually in power with this thing, please put some guardrails on, if those are what the experts are saying, because we don't all want to f***ing die," the Oscar nominee said.
+  also: https://mashable.com/tech/timothee-chalamet-snl-goodnights-ai-guardrails
+- 1.0 | news | 1 sources: Polygon | 2026-12-20 | 8 Perfect Games You Can Beat in One Night for People With Real-Life Schedules | https://www.polygon.com/short-story-games-real-life-schedules/
+  > From Florence to Oxenfree, these eight short story games deliver a full emotional arc in a single evening, no 60-hour commitment required
+- 1.0 | news | 1 sources: Polygon | 2026-12-20 | 63 Years Later, the Best 'Peanuts' Sally Line Is Still an Iconic Comic Strip Quote | https://www.polygon.com/peanuts-sally-brown-best-quotes-charlie-brown/
+  > In Peanuts, it's Sally Brown vs. school
 
-## film (21 stories)
+## film (31 stories)
 - 5.0 | news | 1 sources: Variety | 2026-12-20 | Pete Davidson Returns to ‘SNL’ as Howard Lutnick, Mocks Trump: ‘Once the Epstein Files Are Released, His Privates Will Be Public’ | https://variety.com/2026/tv/news/pete-davidson-snl-howard-lutnick-mocks-trump-1236980437/
   > Pete Davidson has returned to Studio 8H. During the cold open of the Dec. 19 episode of “Saturday Night Live,” Davidson portrayed United States Secretary of Commerce Howard Lutnick discussing Jensen Huang and Nvidia during Dec. 17’s Senate Banking Committee hearing. “I am Howard Lutnick, secretary of commerce, former CEO of Cantor Fitzgerald and the […]
-- 4.0 | news | 1 sources: Variety | 2026-12-19 | Justin Timberlake ‘Didn’t Have Final Cut’ of His Documentary and Wasn’t ‘Happy’ When He First Watched It, Says Director: ‘He Definitely Wanted Some Things Out’ | https://variety.com/2026/music/news/justin-timberlake-final-cut-documentary-wasnt-happy-1236979910/
-  > From confessions about Britney Spears’ abortion to retreading his Super Bowl incident with Janet Jackson, Justin Timberlake’s buzzy new Apple TV docuseries, “Timberlake,” has been making waves since its release earlier this month. But according to the doc’s director, Fisher Stevens, the former NSYNC member might not be thrilled with everything that made it into […]
-- 3.0 | news | 1 sources: The Hollywood Reporter | 2026-12-19 | 25 Years Before Nvidia, Enron Enthralled Us With Corporate Scandal | https://www.hollywoodreporter.com/business/business-news/nvidia-enron-corporate-scandal-1236777388/
-  > The collapse of Kenneth Lay’s energy company spawned an Alex Gibney doc, a CBS movie and a Broadway show — and cost Elizabeth Holmes’ dad his job.
-- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-19 | Scarlett Johansson Signed on for ‘Batman 2’ Because She’d ‘Been Trying’ to Work With Robert Pattinson ‘For a Long Time’ and Said: ‘Maybe This Is Our Moment’ | https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917/
-  > While Scarlett Johansson has been tight-lipped about her involvement in “The Batman Part II” thus far, she recently explained that part of the reason she wanted to join the film was because of Robert Pattinson. Speaking with Vanity Fair alongside Adam Driver, with whom she co-stars in “Paper Tiger,” the “Lost in Translation” actress explained […]
-  also: https://www.hollywoodreporter.com/movies/movie-news/why-scarlett-johansson-joined-the-batman-2-robert-pattinson-1236780739/
+- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-20 | Kat Dennings Says a Studio Exec Oversaw Her ‘Nick & Norah’s Infinite Playlist’ Costume Fitting to ‘Make Sure I Didn’t Look Too Fat’: ‘They Didn’t Want’ My ‘Upper Arms’ On Screen | https://variety.com/2026/film/news/kat-dennings-nick-norahs-infinite-playlist-costume-fat-1236980610/
+  > “2 Broke Girls” star Kat Dennings recently revealed that while filming the 2008 rom-com “Nick & Norah’s Infinite Playlist,” a studio executive was “instructed” to oversee her wardrobe fitting to “make sure” the actresses “didn’t look too fat.” In the film, Dennings starred opposite Michael Cera as two music-obsessed teens who spend the night searching […]
+  also: https://www.hollywoodreporter.com/movies/movie-news/kat-dennings-nick-norahs-infinite-playlist-studio-upper-arms-1236780815/
 - 2.5 | news | 2 sources: Variety; IndieWire | 2026-12-20 | Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F—ing Die’ | https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/
   > Timothée Chalamet closed out his latest “Saturday Night Live” hosting gig with a surprise rally against artificial intelligence and demand for guardrails on the technology. “Hey, I want to say one thing,” Chalamet said while surrounded by the “SNL” cast, musical guest Charli XCX, and his “Dune: Part Three” co-stars Anya Taylor-Joy and Jason Momoa. […]
   also: https://www.indiewire.com/news/general-news/timothee-chalamet-guardrails-ai-snl-1235238315/
+- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-20 | Timothée Chalamet’s ‘SNL’ Monologue Crashed by Michael B. Jordan, Tina Fey and Jason Momoa; ‘Dune’ Star Recaps Getting ‘Feelings Hurt at The Oscars’ | https://variety.com/2026/tv/news/timothee-chalamets-snl-monologue-michael-b-jordan-tina-fey-1236980439/
+  > Timothée Chalamet opened the last “Saturday Night Live” of 2026 by reliving his highs and lows of the year amid cameos from Michael B. Jordan, Tina Fey and Jason Momoa. “This is my fourth time hosting ‘SNL,’ and man, so much has happened since the last time I was here,” Chalamet said from the Studio […]
+  also: https://www.hollywoodreporter.com/tv/tv-news/timothee-chalamet-snl-ballet-opera-michael-b-jordan-tina-fey-1236780797/
+- 1.0 | news | 1 sources: Variety | 2026-12-20 | ‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Listen to Him’ | https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-direction-onset-1236980745/
+  > “Avengers: Doomsday” co-directors Joe and Anthony Russo may have helmed the film responsible for delivering the biggest domestic debut of all time, but according to some of the Marvel superhero epic’s stars, the two aren’t above behaving like any other non-famous siblings. In a recent interview with BBC Radio 1, Sebastian Stan, who plays the […]

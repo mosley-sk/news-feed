@@ -1,7 +1,32 @@
-# japan — 2026-12-21 (Tokyo) — 4 items
+# japan — 2026-12-21 (Tokyo) — 29 items
 # kind | source | published | title | link
 
+- news | Japan Today | 2026-12-20 | Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles | https://japantoday.com/category/world/russia-kills-4-in-ukraine-as-kyiv-attacks-crimea%27s-kerch-bridge-with-200-drones-and-missiles
+- news | Japan Today | 2026-12-20 | Israel's prime minister condemns violent anti-government protest | https://japantoday.com/category/world/israel%27s-prime-minister-condemns-tel-aviv-protest-that-turned-violent
+- news | Japan Today | 2026-12-20 | Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks | https://japantoday.com/category/world/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks
+- news | Japan Today | 2026-12-20 | Congress rushes to tighten AI export controls in aftermath of Nvidia investigations | https://japantoday.com/category/world/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations
+- news | Japan Today | 2026-12-20 | Upstate New York governments sue Trump over renaming Lake Ontario | https://japantoday.com/category/world/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario
+- news | Japan Today | 2026-12-20 | Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine | https://japantoday.com/category/world/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-russia-ceasefire-in-ukraine
+- news | Japan Today | 2026-12-20 | Yemen's Houthis hit Saudi gas company with drone | https://japantoday.com/category/world/yemen%27s-houthis-hit-saudi-gas-company-with-drone
+- news | Japan Today | 2026-12-20 | Iraqi, Kurdish authorities strike international borders deal after tensions | https://japantoday.com/category/world/iraqi-kurdish-authorities-strike-international-borders-deal-after-tensions
+- news | Japan Today | 2026-12-20 | WHO chief visits eastern Congo as fighting disrupts efforts to contain Ebola | https://japantoday.com/category/world/who-chief-visits-eastern-congo-as-fighting-disrupts-efforts-to-contain-ebola
+- news | Japan Today | 2026-12-20 | Pakistan and India in diplomatic spat over border killing | https://japantoday.com/category/world/pakistan-and-india-in-diplomatic-spat-over-border-killing
+- news | Japan Today | 2026-12-20 | Manchester United in last place in Premier League after losing 3-2 to leader Arsenal | https://japantoday.com/category/sports/palace-draws-with-sunderland-sending-man-united-bottom-of-the-standings-before-arsenal-clash
+- news | Japan Today | 2026-12-20 | Pochettino confident of saving Man Utd from relegation 'disaster' | https://japantoday.com/category/sports/pochettino-confident-of-saving-man-utd-from-relegation-%27disaster%27
+- news | Japan Today | 2026-12-20 | French skier relinquishes 2nd-place finish at Val d’Isere slalom race for straddling gate | https://japantoday.com/category/sports/french-skier-relinquishes-2nd-place-finish-at-val-d%E2%80%99isere-slalom-race-for-straddling-gate
+- news | Japan Today | 2026-12-20 | New Zealand sets injury-hit Australia a record 351 chase at Adelaide Oval in 2nd test | https://japantoday.com/category/sports/new-zealand-builds-a-144-run-lead-as-australia-hit-by-carey-and-starc-injuries-in-2nd-test
+- news | Japan Today | 2026-12-20 | England thumps South Africa by 218 runs inside four days in first cricket test | https://japantoday.com/category/sports/england-back-in-control-of-first-test-against-south-africa-after-dangerous-ackerman-falls-for-124
+- news | Japan Today | 2026-12-20 | Takaichi cabinet approval rate flat; views split on nuclear submarine plan | https://japantoday.com/category/politics/update2-takaichi-cabinet-approval-rate-flat-views-split-on-nuclear-submarine-plan
+- news | Japan Today | 2026-12-20 | Japan has 6 firms in world's top 100 arms producers by revenue, up from 5 | https://japantoday.com/category/business/japan-has-6-firms-in-world%27s-top-100-arms-producers-by-revenue-up-from-5
+- news | Japan Today | 2026-12-20 | Man in his 90s swindled out of ¥18.8 mil by bogus police officer and prosecutor | https://japantoday.com/category/crime/man-in-his-90s-swindled-out-of-%C2%A518.8-mil-by-bogus-police-officer-and-prosecutor
+- news | Japan Today | 2026-12-20 | Japan Post shortens New Year's card mailing period as demand fades | https://japantoday.com/category/national/japan-post-shortens-new-year-card-mailing-period-as-demand-fades
+- news | Japan Today | 2026-12-20 | 'Doomsday' leads North America box office bonanza despite bad reviews | https://japantoday.com/category/entertainment/%27doomsday%27-leads-a-box-office-bonanza-despite-bad-reviews-as-%27dune%27-scores-with-audiences
+- news | Japan Today | 2026-12-20 | What to know about the ‘Dune: Part Three’ cancellations and China’s political ‘red lines’ | https://japantoday.com/category/entertainment/what-to-know-about-the-%E2%80%98dune-part-three%E2%80%99-cancellations-and-china%E2%80%99s-political-%E2%80%98red-lines%E2%80%99
 - news | Nikkei Asia |  | Takaichi cabinet approval rating falls 2 points to 58%: Nikkei poll | https://asia.nikkei.com/politics/takaichi-cabinet-approval-rating-falls-2-points-to-58-nikkei-poll
+- news | Nikkei Asia |  | Japan's yen intervention makes 'Mrs. Watanabe' an unlikely winner | https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-intervention-makes-mrs.-watanabe-an-unlikely-winner
+- news | Nikkei Asia |  | The kingmaker, the upstart and Japan's first female leader | https://asia.nikkei.com/opinion/the-kingmaker-the-upstart-and-japan-s-first-female-leader
+- news | Nikkei Asia |  | 2 Hotel Keihan properties in Japan join Hyatt's network | https://asia.nikkei.com/business/travel-leisure/2-hotel-keihan-properties-in-japan-join-hyatt-s-network
 - news | The Japan Times | 2026-12-20 | Why China’s stock market can’t keep up with India’s | https://www.japantimes.co.jp/commentary/2026/12/20/world/chinas-stock-market-behind-india/
 - news | The Japan Times | 2026-12-20 | Japan’s drone wingmen can’t wait until 2035 | https://www.japantimes.co.jp/commentary/2026/12/20/world/japans-drones-cant-wait/
 - news | The Japan Times | 2026-12-20 | Japan needs a stronger voice in a fractured world | https://www.japantimes.co.jp/commentary/2026/12/20/world/japan-needs-stronger-voice/
+- news | The Japan Times | 2026-12-20 | A different kind of Christmas classic for the holidays | https://www.japantimes.co.jp/culture/2026/12/21/film/christmas-film-japan-taniguchi-oshima-mifune-sakamoto-bowie/

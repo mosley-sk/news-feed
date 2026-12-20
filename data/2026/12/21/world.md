@@ -1,4 +1,4 @@
-# world — 2026-12-21 (Tokyo) — 37 items
+# world — 2026-12-21 (Tokyo) — 52 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-20 | Nine Months of Lies | https://www.aljazeera.com/video/people-power/2026/12/20/nine-months-of-lies?traffic_source=rss
@@ -22,19 +22,34 @@
 - news | Al Jazeera | 2026-12-20 | Jerusalem Daily: Israeli protests against Eisenkot government intensify | https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss
 - news | Al Jazeera | 2026-12-20 | Manchester United go bottom of Premier League table after defeat to Arsenal | https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss
 - news | Al Jazeera | 2026-12-20 | More than 60 Palestinians arrested in Israeli raids on occupied West Bank | https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Beirut shooting leaves one person dead after Hezbollah rally | https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | US Senate fails to pass defence policy budget maybe breaking 65-year streak | https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Who is Iran’s new oil minister, Hamid Bovard? | https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Local New York governments sue Trump over Lake Ontario name change | https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war | https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | What will the end of the UN mission in Lebanon mean? | https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss
 - news | BBC World | 2026-12-20 | Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says | https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-20 | Hezbollah supporters protest in Beirut amid stand-off with Lebanese government | https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-20 | Tens of thousands of Hezbollah supporters stage mass protest in central Beirut | https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss
+- news | DW World | 2026-12-20 | Ukraine says fresh strikes on Crimean Bridge have fully cut transport | https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-20 | Ukrainian Holodomor survivor, 102, remembers losing family to famine | https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-20 | Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires | https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge
 - news | France 24 | 2026-12-20 | US Senate confirms more than 100 Trump nominees before GOP loses majority | https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats
 - news | France 24 | 2026-12-20 | Tops and flops: Which AI predictions came true in 2026? | https://www.france24.com/en/tops-and-flops-which-ai-predictions-came-true-in-2026
 - news | France 24 | 2026-12-20 | France holds teens on terror charges over suspected plot against hard-left | https://www.france24.com/en/france-holds-teens-on-terror-charges-over-suspected-plot-against-hard-left
 - news | France 24 | 2026-12-20 | Shots fired at Hezbollah supporters in Beirut, at least 1 killed | https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed
 - news | France 24 | 2026-12-20 | Drone strikes kill dozens in Sudan displacement camp, UN says | https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says
+- news | France 24 | 2026-12-20 | Macron expected to visit French UN peacekeepers in Lebanon on Monday | https://www.france24.com/en/middle-east/20261220-macron-expected-to-visit-french-un-peacekeepers-in-lebanon-on-monday
+- news | NPR World | 2026-12-20 | Hunger and child malnutrition worsening in Haiti, aid worker warns | https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns
 - news | New York Times World | 2026-12-20 | Ukraine Launches Fresh Strikes on Key Crimean Bridge | https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html
+- news | New York Times World | 2026-12-20 | A Deadly Virus Nears a Megacity | https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html
+- news | The Guardian World | 2026-12-20 | Labor’s $800m research funding cuts are ‘economic self-harm’, postgraduate groups say | https://www.theguardian.com/australia-news/2026/dec/21/labor-research-funding-cuts-indexation-freeze-phd-stipends
 - news | The Guardian World | 2026-12-20 | Christmas Day temperatures in UK could hit 15C, says Met Office | https://www.theguardian.com/uk-news/2026/dec/20/christmas-day-weather-temperature-met-office
 - news | The Guardian World | 2026-12-20 | Thousands of Jaguar owners face EV charging limit over battery fire fears | https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk
 - news | The Guardian World | 2026-12-20 | Ranulph Fiennes’ stepson calls for overhaul of power of attorney system | https://www.theguardian.com/uk-news/2026/dec/20/ranulph-fiennes-stepson-power-of-attorney-overhaul
 - news | The Guardian World | 2026-12-20 | Kylie Minogue: festive No 1 with new version of last year’s hit would be ‘Christmas miracle’ | https://www.theguardian.com/music/2026/dec/20/kylie-minogue-christmas-no-1-new-version-xmas-miracle
 - news | The Guardian World | 2026-12-20 | Labour peers push back on Burnham plan to scrap House of Lords | https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords
+- news | The Guardian World | 2026-12-20 | Can Andy Burnham’s House of Lords reforms succeed where others have failed? | https://www.theguardian.com/politics/2026/dec/20/can-andy-burnhams-house-of-lords-reforms-succeed-where-others-have-failed
+- news | The Guardian World | 2026-12-20 | Fears England’s ‘world-first’ plan to force retailers to sell healthier food could be scrapped | https://www.theguardian.com/society/2026/dec/20/fears-plan-force-retailers-sell-healthier-food-england-faces-axe
+- news | The Guardian World | 2026-12-20 | Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C | https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c
 - official | UN News | 2026-12-20 | The courage to speak out and defend human rights | https://news.un.org/feed/view/en/story/2026/12/1169026

@@ -1,4 +1,4 @@
-# markets — 2026-12-21 (Tokyo) — 8 items
+# markets — 2026-12-21 (Tokyo) — 10 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-20 | Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it | https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html
@@ -8,4 +8,6 @@
 - news | CNBC Top News | 2026-12-20 | 3 big things we're watching in the holiday-shortened trading week ahead | https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html
 - news | CNBC Top News | 2026-12-20 | Anthropic to block Claude from being used to pretrain new AI models | https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html
 - news | CNBC Top News | 2026-12-20 | Senate approves AI chip export control bills amid Nvidia scandal, sends to House | https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html
+- news | CNBC Top News | 2026-12-20 | SpaceX aborts test flight of Starship, largest rocket ever flown | https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html
 - news | MarketWatch Top Stories | 2026-12-20 | How Micron morphed into one of America’s biggest moneymakers — in three charts | https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories
+- news | WSJ Markets | 2026-12-20 | Opinion | A Federal Reserve for Main Street | https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d?mod=rss_markets_main

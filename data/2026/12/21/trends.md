@@ -1,0 +1,57 @@
+# trends — 2026-12-21 (Tokyo) — 54 items
+# kind | source | published | title | link
+
+- news | Boing Boing | 2026-12-20 | Merge statements from every bank into one budget with Spendify for $13.99 | https://boingboing.net/2026/12/20/merge-statements-from-every-bank-into-one-budget-with-spendify-for-13-99.html
+- news | Boing Boing | 2026-12-20 | $16.97 puts Office 2019 on the family PC, no Microsoft account required | https://boingboing.net/2026/12/20/16-97-puts-office-2019-on-the-family-pc-no-microsoft-account-required.html
+- news | GIGAZINE | 2026-12-20 | 富士通の23.8型ワイド液晶ディスプレイ「FMV Display V」レビュー、横45度や縦型にできる「スタンドスタイル」＆机の端に固定してデスクスペースを確保できる「フラッグスタイル」 | https://gigazine.net/news/20261220-fmv-display-v/
+- news | GIGAZINE | 2026-12-20 | 富士通が快適で機能的なワークスペース作りにこだわったキーボード「FMV Keyboard X」とマウス「FMV Mouse X」実機レビュー | https://gigazine.net/news/20261220-fmv-keyboard-x-mouse-x/
+- news | GIGAZINE | 2026-12-20 | Matrixにおける暗号化の仕組み | https://gigazine.net/news/20261221-encryption-in-matrix/
+- news | Google Trends Japan | 2026-12-20 | 織田翔希 父親は | https://trends.google.com/trends/explore?geo=JP&q=%E7%B9%94%E7%94%B0%E7%BF%94%E5%B8%8C+%E7%88%B6%E8%A6%AA%E3%81%AF&date=2026-12-21+2026-12-21
+- news | Google Trends Japan | 2026-12-20 | 真瀬拓海 | https://trends.google.com/trends/explore?geo=JP&q=%E7%9C%9F%E7%80%AC%E6%8B%93%E6%B5%B7&date=2026-12-21+2026-12-21
+- news | Google Trends Japan | 2026-12-20 | 銀行 | https://trends.google.com/trends/explore?geo=JP&q=%E9%8A%80%E8%A1%8C&date=2026-12-21+2026-12-21
+- news | Google Trends Japan | 2026-12-20 | klasemen deportivo vs real madrid | https://trends.google.com/trends/explore?geo=JP&q=klasemen+deportivo+vs+real+madrid&date=2026-12-21+2026-12-21
+- news | Google Trends Japan | 2026-12-20 | 松嶋菜々子 | https://trends.google.com/trends/explore?geo=JP&q=%E6%9D%BE%E5%B6%8B%E8%8F%9C%E3%80%85%E5%AD%90&date=2026-12-21+2026-12-21
+- news | Google Trends Japan | 2026-12-20 | deportivo de la coruna vs real madrid standings | https://trends.google.com/trends/explore?geo=JP&q=deportivo+de+la+coruna+vs+real+madrid+standings&date=2026-12-21+2026-12-21
+- news | Google Trends Japan | 2026-12-20 | ラプターズ 対 ロケッツ | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%A9%E3%83%97%E3%82%BF%E3%83%BC%E3%82%BA+%E5%AF%BE+%E3%83%AD%E3%82%B1%E3%83%83%E3%83%84&date=2026-12-21+2026-12-21
+- news | Google Trends Japan | 2026-12-20 | 方面隊 | https://trends.google.com/trends/explore?geo=JP&q=%E6%96%B9%E9%9D%A2%E9%9A%8A&date=2026-12-21+2026-12-21
+- news | Google Trends Japan | 2026-12-20 | 佐々木朗希 | https://trends.google.com/trends/explore?geo=JP&q=%E4%BD%90%E3%80%85%E6%9C%A8%E6%9C%97%E5%B8%8C&date=2026-12-21+2026-12-21
+- news | Google Trends Japan | 2026-12-20 | 2026 | https://trends.google.com/trends/explore?geo=JP&q=2026&date=2026-12-21+2026-12-21
+- news | Google Trends US | 2026-12-20 | kings vs heat | https://trends.google.com/trends/explore?geo=US&q=kings+vs+heat&date=2026-12-21+2026-12-21
+- news | Google Trends US | 2026-12-20 | kings vs sabres | https://trends.google.com/trends/explore?geo=US&q=kings+vs+sabres&date=2026-12-21+2026-12-21
+- news | Google Trends US | 2026-12-20 | jets score | https://trends.google.com/trends/explore?geo=US&q=jets+score&date=2026-12-21+2026-12-21
+- news | Google Trends US | 2026-12-20 | jaylen waddle | https://trends.google.com/trends/explore?geo=US&q=jaylen+waddle&date=2026-12-21+2026-12-21
+- news | Google Trends US | 2026-12-20 | texas vs ucla | https://trends.google.com/trends/explore?geo=US&q=texas+vs+ucla&date=2026-12-21+2026-12-21
+- news | Google Trends US | 2026-12-20 | afc standings | https://trends.google.com/trends/explore?geo=US&q=afc+standings&date=2026-12-21+2026-12-21
+- news | Google Trends US | 2026-12-20 | vinícius júnior | https://trends.google.com/trends/explore?geo=US&q=vin%C3%ADcius+j%C3%BAnior&date=2026-12-21+2026-12-21
+- news | Google Trends US | 2026-12-20 | referee asks panthers fans stop booing | https://trends.google.com/trends/explore?geo=US&q=referee+asks+panthers+fans+stop+booing&date=2026-12-21+2026-12-21
+- news | Google Trends US | 2026-12-20 | aaron donald | https://trends.google.com/trends/explore?geo=US&q=aaron+donald&date=2026-12-21+2026-12-21
+- news | Google Trends US | 2026-12-20 | tyler higbee | https://trends.google.com/trends/explore?geo=US&q=tyler+higbee&date=2026-12-21+2026-12-21
+- news | Hypebeast | 2026-12-20 | ‘One Piece Film God Valley’ Gets a Teaser and an August 2027 Release Date | https://hypebeast.com/2026/12/one-piece-film-god-valley-teaser-trailer-japan-release-date-eiichiro-oda
+- news | Hypebeast | 2026-12-20 | POP MART Turns Sonic and Shadow Into Plush Bag Charms | https://hypebeast.com/2026/12/pop-mart-sonic-the-hedgehog-plush-doll-pendants-blind-box-release-info
+- news | Hypebeast | 2026-12-20 | Nike’s Shox Monsterfly Pairs a Slim Forefoot With a Sculpted Silver Heel | https://hypebeast.com/2026/12/nike-shox-monsterfly-black-grey-iq7384-001-iq7384-002-release-info
+- news | Hypebeast | 2026-12-20 | IShowSpeed Turns Japan’s Hayabusa Bullet Train Into a Sneaker | https://hypebeast.com/2026/12/ishowspeed-balun-jr-east-spd-01-hayabusa-japan-release-info
+- news | Hypebeast | 2026-12-20 | Eiichiro Oda Brings 30 ‘One Piece’ Fan Favorites Together in One Giant Poster | https://hypebeast.com/2026/12/one-piece-eiichiro-oda-world-top-30-poster-weekly-shonen-jump-30th-anniversary
+- news | Hypebeast | 2026-12-20 | Palace and Oakley Are Heading Back to the Slopes | https://hypebeast.com/2026/12/palace-skateboards-oakley-snow-camo-puffer-winter-2026-teaser
+- news | Kotaku | 2026-12-20 | Dune Star Timothée Chalamet Ends SNL With Plea To Regulate AI: ‘Because We Don’t All Want To Fucking Die’ | https://kotaku.com/dune-star-timothee-chalamet-ends-snl-with-plea-to-regulate-ai-because-we-dont-all-want-to-fucking-die-2001011409
+- news | Kotaku | 2026-12-20 | Former Destiny Designer Advises Other Developers To Ignore Reddit: ‘We Were All Looking At That At Least A Few Times A Week’ | https://kotaku.com/former-destiny-designer-advises-other-developers-to-ignore-reddit-we-were-all-looking-at-that-at-least-a-few-times-a-week-2001011419
+- news | Kotaku | 2026-12-20 | The 10 Most Exciting Anime Trailers And Announcements From Jump Festa 2027 | https://kotaku.com/the-10-most-exciting-anime-trailers-and-announcements-from-jump-festa-2027-2001011415
+- news | Kotaku | 2026-12-20 | Physical Disc Sales Are Surging All Over… Except For Gaming | https://kotaku.com/physical-disc-sales-are-surging-all-over-except-for-gaming-2001011422
+- news | Memebase | 2026-12-20 | 25 Work Memes to Scroll While You're Back Home Working from Your Childhood Bedroom | https://cheezburger.com/47725829/25-work-memes-to-scroll-while-youre-back-home-working-from-your-childhood-bedroom
+- news | Memebase | 2026-12-20 | ‘Sleep talking’: Girlfriends Share Some of the Funniest and Most Ridiculous Things They've Heard Their Boyfriends Say In Their Sleep | https://cheezburger.com/47712773/sleep-talking-girlfriends-share-some-of-the-funniest-and-most-ridiculous-things-theyve-heard-their
+- news | Memebase | 2026-12-20 | 'A Charlie Brown Christmas' Memes for Everyone Who Watches The Beloved Special With Their Family Every Year | https://cheezburger.com/47718405/a-charlie-brown-christmas-memes-for-everyone-who-watches-the-beloved-special-with-their-family-every
+- news | Memebase | 2026-12-20 | 25+ Memes Hoping Their Packages Arrive in Time for Christmas (December 20, 2026) | https://cheezburger.com/47717637/25-memes-hoping-their-packages-arrive-in-time-for-christmas-december-20-2026
+- news | Memebase | 2026-12-20 | 20+ Daycare Memes for Daycare Teachers and Parents Alike: (December 20, 2026) | https://cheezburger.com/47729157/20-daycare-memes-for-daycare-teachers-and-parents-alike-december-20-2026
+- news | Memebase | 2026-12-20 | 22 Friendship Memes to Send the People Who Made 2026 a Little More Bearable | https://cheezburger.com/47722757/22-friendship-memes-to-send-the-people-who-made-2026-a-little-more-bearable
+- news | Memebase | 2026-12-20 | 22 Relaxing Memes for the Well-Deserved Break We All Need Before the Year Ends | https://cheezburger.com/47709189/22-relaxing-memes-for-the-well-deserved-break-we-all-need-before-the-year-ends
+- news | Memebase | 2026-12-20 | Trip-planner uninvites nephew from $6000 Galapagos trip since he constantly cancels, siblings are outraged: 'He's so unreliable' | https://cheezburger.com/47727365/trip-planner-uninvites-nephew-from-6000-galapagos-trip-since-he-constantly-cancels-siblings-are
+- news | Real Sound | 2026-12-20 | 工藤静香、元うしろ髪ひかれ隊・斉藤満喜子と仲睦まじいツーショット ちいかわマスクで熱田神社を散策する姿も | https://realsound.jp/2026/12/post-2621938.html
+- news | Real Sound | 2026-12-21 | 我々は“香取慎吾”を知っているのだろうか？ パブリックイメージが与える深み 表現者としての自身を更新し続けた2026年 | https://realsound.jp/2026/12/post-2621476.html
+- news | Real Sound | 2026-12-21 | 平野紫耀、変幻自在の表情で魅了した2026年 スターのカリスマ性と“好き”を語る親近感 好奇心とともにさらなる高みへ | https://realsound.jp/2026/12/post-2621471.html
+- news | Togetter | 2026-12-20 | 会社の忘年会で「嫌われている2人は呼んでない」と聞いて衝撃。私もその2人は好きではないが、社会人になってまでそんなんする？→けっこうこんな職場があるみたい | https://togetter.com/li/2786775
+- news | Togetter | 2026-12-20 | すみません！フォロワー達の地域では正月にこれを食わないのでしょうか？ローカルなのが判明して動揺しています→「初めて見た」「何だコレ？何故合わせた？」 | https://togetter.com/li/2786785
+- news | Togetter | 2026-12-20 | 無印で買い物したあとに外で待ってた妻と合流したら、めっちゃ泣いててめちゃくちゃ焦った→理由を聞いたら、やべぇ女だった | https://togetter.com/li/2786792
+- news | Togetter | 2026-12-20 | 「趣旨とズレるけど理想の一人部屋過ぎる」押入れに一人部屋を作るも2時間後に娘二人に乗っ取られた父親、7年間の画像付き時系列がほっこりする | https://togetter.com/li/2786807
+- news | Togetter | 2026-12-20 | 『Wake Up, Girls!』アイドルの下着が見える描写が「ノイズ」に感じられるが、一方、「直視できないパンツ」という解釈もあり賛否両論に | https://togetter.com/li/2786818
+- news | Togetter | 2026-12-20 | 就活の面接で嘘をつけずに「不合格」をもらう人や、ガクチカで勉強を話した人が「主体性がない」と評価される→作り話ができないタイプにとって就活は辛い | https://togetter.com/li/2786834
+- news | Togetter | 2026-12-20 | 「『人を殺す行為』に変わりはない」死刑が決まっているなら、早く執行した方がいいのでは？→実は執行する側の負担も重い上に、死刑囚にとっても恐怖だった | https://togetter.com/li/2786848
+- news | ロケットニュース24 | 2026-12-20 | どうしようもない部分はあった！ 冷静にジャッジする女子！ 四コマサボタージュFB第156回「ちゃんと事情を考慮した上で評価を下す女の子」 | https://rocketnews24.com/2026/12/21/2876878/
