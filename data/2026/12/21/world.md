@@ -1,0 +1,40 @@
+# world — 2026-12-21 (Tokyo) — 37 items
+# kind | source | published | title | link
+
+- news | Al Jazeera | 2026-12-20 | Nine Months of Lies | https://www.aljazeera.com/video/people-power/2026/12/20/nine-months-of-lies?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Explosion near Tehran kills two in suspected assassination | https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Rohingya ‘held for ransom’ on uninhabited Thai island | https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Trump’s Iran dilemma: Is ‘no war, no peace’ working? | https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Cuba warns against US invasion: Will Trump topple its communist government? | https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | England beat South Africa by 218 runs in first Test to take 1-0 series lead | https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination | https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more | https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals | https://www.aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Hidden In Plain Sight | True Crime Reports | https://www.aljazeera.com/video/true-crime-reports/2026/12/20/hidden-in-plain-sight-true-crime-reports?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Fourth baby dies from severe cold in Gaza | https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies | https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Jordan executes nine convicted of ‘terrorist’ crimes | https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea | https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC | https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Cuba ‘ready for dialogue’, ambassador to UN says | https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk | https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Chile suspends Anglo American copper mine after toxic river spill | https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Jerusalem Daily: Israeli protests against Eisenkot government intensify | https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Manchester United go bottom of Premier League table after defeat to Arsenal | https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | More than 60 Palestinians arrested in Israeli raids on occupied West Bank | https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss
+- news | BBC World | 2026-12-20 | Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says | https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-20 | Hezbollah supporters protest in Beirut amid stand-off with Lebanese government | https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-20 | Tens of thousands of Hezbollah supporters stage mass protest in central Beirut | https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss
+- news | France 24 | 2026-12-20 | Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires | https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge
+- news | France 24 | 2026-12-20 | US Senate confirms more than 100 Trump nominees before GOP loses majority | https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats
+- news | France 24 | 2026-12-20 | Tops and flops: Which AI predictions came true in 2026? | https://www.france24.com/en/tops-and-flops-which-ai-predictions-came-true-in-2026
+- news | France 24 | 2026-12-20 | France holds teens on terror charges over suspected plot against hard-left | https://www.france24.com/en/france-holds-teens-on-terror-charges-over-suspected-plot-against-hard-left
+- news | France 24 | 2026-12-20 | Shots fired at Hezbollah supporters in Beirut, at least 1 killed | https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed
+- news | France 24 | 2026-12-20 | Drone strikes kill dozens in Sudan displacement camp, UN says | https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says
+- news | New York Times World | 2026-12-20 | Ukraine Launches Fresh Strikes on Key Crimean Bridge | https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html
+- news | The Guardian World | 2026-12-20 | Christmas Day temperatures in UK could hit 15C, says Met Office | https://www.theguardian.com/uk-news/2026/dec/20/christmas-day-weather-temperature-met-office
+- news | The Guardian World | 2026-12-20 | Thousands of Jaguar owners face EV charging limit over battery fire fears | https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk
+- news | The Guardian World | 2026-12-20 | Ranulph Fiennes’ stepson calls for overhaul of power of attorney system | https://www.theguardian.com/uk-news/2026/dec/20/ranulph-fiennes-stepson-power-of-attorney-overhaul
+- news | The Guardian World | 2026-12-20 | Kylie Minogue: festive No 1 with new version of last year’s hit would be ‘Christmas miracle’ | https://www.theguardian.com/music/2026/dec/20/kylie-minogue-christmas-no-1-new-version-xmas-miracle
+- news | The Guardian World | 2026-12-20 | Labour peers push back on Burnham plan to scrap House of Lords | https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords
+- official | UN News | 2026-12-20 | The courage to speak out and defend human rights | https://news.un.org/feed/view/en/story/2026/12/1169026
