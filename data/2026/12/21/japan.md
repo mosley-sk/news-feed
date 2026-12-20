@@ -1,4 +1,4 @@
-# japan — 2026-12-21 (Tokyo) — 29 items
+# japan — 2026-12-21 (Tokyo) — 30 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-20 | Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles | https://japantoday.com/category/world/russia-kills-4-in-ukraine-as-kyiv-attacks-crimea%27s-kerch-bridge-with-200-drones-and-missiles
@@ -22,6 +22,7 @@
 - news | Japan Today | 2026-12-20 | Japan Post shortens New Year's card mailing period as demand fades | https://japantoday.com/category/national/japan-post-shortens-new-year-card-mailing-period-as-demand-fades
 - news | Japan Today | 2026-12-20 | 'Doomsday' leads North America box office bonanza despite bad reviews | https://japantoday.com/category/entertainment/%27doomsday%27-leads-a-box-office-bonanza-despite-bad-reviews-as-%27dune%27-scores-with-audiences
 - news | Japan Today | 2026-12-20 | What to know about the ‘Dune: Part Three’ cancellations and China’s political ‘red lines’ | https://japantoday.com/category/entertainment/what-to-know-about-the-%E2%80%98dune-part-three%E2%80%99-cancellations-and-china%E2%80%99s-political-%E2%80%98red-lines%E2%80%99
+- news | Japan Today | 2026-12-20 | Jaguars and Panthers clinch NFL playoff berths with wins | https://japantoday.com/category/sports/jaguars-and-panthers-clinch-nfl-playoff-berths-with-wins
 - news | Nikkei Asia |  | Takaichi cabinet approval rating falls 2 points to 58%: Nikkei poll | https://asia.nikkei.com/politics/takaichi-cabinet-approval-rating-falls-2-points-to-58-nikkei-poll
 - news | Nikkei Asia |  | Japan's yen intervention makes 'Mrs. Watanabe' an unlikely winner | https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-intervention-makes-mrs.-watanabe-an-unlikely-winner
 - news | Nikkei Asia |  | The kingmaker, the upstart and Japan's first female leader | https://asia.nikkei.com/opinion/the-kingmaker-the-upstart-and-japan-s-first-female-leader

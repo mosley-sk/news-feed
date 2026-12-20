@@ -1,13 +1,16 @@
-# tech — 2026-12-21 (Tokyo) — 22 items
+# tech — 2026-12-21 (Tokyo) — 26 items
 # kind | source | published | title | link
 
 - news | Hacker News (200+ points) | 2026-12-18 | We Still Need to Memorise | https://www.dcaulfield.com/memorisation-chatgpt
 - news | Hacker News (200+ points) | 2026-12-18 | Mistral 5 Architecture Notes | https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html
 - news | Hacker News (200+ points) | 2026-12-20 | Show HN: A web browser for going down rabbit holes | https://news.ycombinator.com/item?id=50975131
+- news | Hacker News (200+ points) | 2026-12-20 | 40C3 – Schedule Calendar | https://fahrplan.events.ccc.de/congress/2026/fahrplan/
 - news | Hacker News (200+ points) | 2026-12-20 | Cloudflare blocks users who try to avoid being fingerprinted | https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg
 - news | Hacker News (200+ points) | 2026-12-20 | Ask HN: What are your predictions for 2027? | https://news.ycombinator.com/item?id=50977627
 - news | Hacker News (200+ points) | 2026-12-20 | It's already too late | https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html
 - news | Hacker News (200+ points) | 2026-12-20 | 3FS: High Performance Distributed Filesystem | https://github.com/deepseek-ai/3fs
+- news | Hacker News (200+ points) | 2026-12-20 | I got a live feed of everyone's Gemini chat titles | https://paul.koeck.dev/writeups/gemini-chat-titles
+- blog | Simon Willison | 2026-12-20 | The Web Component (Datasette Advent Day 20) | https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/
 - news | TechCrunch | 2026-12-20 | a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld | https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/
 - news | TechCrunch | 2026-12-20 | TechCrunch Mobility: From a beer run to a driverless truck business | https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/
 - news | TechCrunch | 2026-12-20 | Timothée Chalamet closes SNL with a plea for AI guardrails | https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/
@@ -23,3 +26,4 @@
 - news | Techmeme | 2026-12-20 | Analysis: China's Inner Mongolia has ~34GW of committed data center capacity but only ~4GW delivered, as tight grid connections and land quotas slow buildouts (SemiAnalysis) | https://www.techmeme.com/261220/p17#a261220p17
 - news | Techmeme | 2026-12-20 | Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more (Tejas Kumar/Tejas's Blog) | https://www.techmeme.com/261220/p18#a261220p18
 - news | Techmeme | 2026-12-20 | AI's "new physics of cyber" favors attackers; frontier labs should put more effort into defenses than exploits, and defenders need early, at-cost model access (Satya Nadella/sn scratchpad) | https://www.techmeme.com/261220/p19#a261220p19
+- news | Techmeme | 2026-12-20 | How Artex, which Chinese security researcher Puhua Li built to help companies spot network flaws, became hackers' favorite AI tool before he could take it down (Wall Street Journal) | https://www.techmeme.com/261220/p20#a261220p20

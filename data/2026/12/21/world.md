@@ -1,4 +1,4 @@
-# world — 2026-12-21 (Tokyo) — 52 items
+# world — 2026-12-21 (Tokyo) — 54 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-20 | Nine Months of Lies | https://www.aljazeera.com/video/people-power/2026/12/20/nine-months-of-lies?traffic_source=rss
@@ -28,6 +28,7 @@
 - news | Al Jazeera | 2026-12-20 | Local New York governments sue Trump over Lake Ontario name change | https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss
 - news | Al Jazeera | 2026-12-20 | Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war | https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss
 - news | Al Jazeera | 2026-12-20 | What will the end of the UN mission in Lebanon mean? | https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Indian mine blast death toll rises to 50 as rescue enters final phase | https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss
 - news | BBC World | 2026-12-20 | Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says | https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-20 | Hezbollah supporters protest in Beirut amid stand-off with Lebanese government | https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-20 | Tens of thousands of Hezbollah supporters stage mass protest in central Beirut | https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss
@@ -52,4 +53,5 @@
 - news | The Guardian World | 2026-12-20 | Can Andy Burnham’s House of Lords reforms succeed where others have failed? | https://www.theguardian.com/politics/2026/dec/20/can-andy-burnhams-house-of-lords-reforms-succeed-where-others-have-failed
 - news | The Guardian World | 2026-12-20 | Fears England’s ‘world-first’ plan to force retailers to sell healthier food could be scrapped | https://www.theguardian.com/society/2026/dec/20/fears-plan-force-retailers-sell-healthier-food-england-faces-axe
 - news | The Guardian World | 2026-12-20 | Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C | https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c
+- news | The Guardian World | 2026-12-20 | Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique | https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order
 - official | UN News | 2026-12-20 | The courage to speak out and defend human rights | https://news.un.org/feed/view/en/story/2026/12/1169026

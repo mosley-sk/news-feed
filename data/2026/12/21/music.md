@@ -1,4 +1,4 @@
-# music — 2026-12-21 (Tokyo) — 23 items
+# music — 2026-12-21 (Tokyo) — 28 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-20 | Another chance to get Mastering The Mix’s £59 BASSROOM EQ for FREE | https://bedroomproducersblog.com/2026/12/20/mastering-the-mix-bassroom-free-2/
@@ -21,6 +21,11 @@
 - news | KVR new plugins & apps | 2026-12-20 | James H Ball osci-motion | https://www.kvraudio.com/product/osci-motion-by-james-h-ball?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42695
 - news | KVR new plugins & apps | 2026-12-20 | Voraudio VELOUR | https://www.kvraudio.com/product/velour-by-voraudio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42696
 - news | KVR new plugins & apps | 2026-12-20 | Digital Digger Digital Digger | https://www.kvraudio.com/product/digital-digger-by-digital-digger?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42697
+- news | KVR new plugins & apps | 2026-12-20 | TBread Digital Digger | https://www.kvraudio.com/product/digital-digger-by-tbread?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42697
 - news | KVR new plugins & apps | 2026-12-20 | Choke Software High Tune V1 | https://www.kvraudio.com/product/high-tune-v1-by-choke-software?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42698
 - news | KVR new plugins & apps | 2026-12-20 | B2K Vekt Echo | https://www.kvraudio.com/product/vekt-echo-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42699
+- news | KVR new plugins & apps | 2026-12-20 | EYEHEAR EYEHEAR AutoMix | https://www.kvraudio.com/product/eyehear-automix-by-eyehear?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42700
+- news | KVR new plugins & apps | 2026-12-20 | EYEHEAR EYEHEAR FreqDuck | https://www.kvraudio.com/product/eyehear-freqduck-by-eyehear?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42702
+- news | KVR new plugins & apps | 2026-12-20 | Dantex Media WaveForge | https://www.kvraudio.com/product/waveforge-by-dantex-media?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42703
 - news | MusicTech | 2026-12-20 | AlphaTheta’s HDJ-F9 headphones are decent if you have SonicLink — but you probably don’t | https://musictech.com/reviews/dj/alphatheta-hdj-f9-headphones/
+- news | Synth Anatomy | 2026-12-20 | Templo Devices 4 Track: a modern take on the vintage Portastudio multitrack recorders | https://synthanatomy.com/2026/12/templo-devices-4-track-a-modern-take-on-the-vintage-portastudio-multitrack-recorders.html

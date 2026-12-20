@@ -1,19 +1,16 @@
 # Candidates — 2026-12-21 (Tokyo) — last 24h
-# 565 items collected, 557 after mutes, 495 distinct stories; top stories per section below.
+# 573 items collected, 564 after mutes, 503 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (153 stories)
+## world (154 stories)
 - 5.5 | news | 4 sources: BBC World; Japan Today; New York Times World; NPR World | 2026-12-20 | Hezbollah supporters stream into Beirut for anti-government protest | https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest
   > Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.
   also: https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss
 - 5.5 | news | 4 sources: Japan Today; NPR World; The Guardian World; France 24 | 2026-12-20 | Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured | https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured
   > Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ Israel protests - latest updates The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturday night against him and his government, vowing not to give in. “We will not surrender to violence,” Eisenkot said on…
   also: https://japantoday.com/category/world/israel%27s-prime-minister-condemns-tel-aviv-protest-that-turned-violent https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot
-- 4.0 | news | 3 sources: Al Jazeera; The Guardian World; The Japan Times | 2026-12-19 | Six police injured during Tel Aviv protests against new Israeli government | https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government
-  > Gadi Eisenkot calls for calm as police Netanyahu supporters throw rocks at officers and fire pyrotechnic devices Six Israeli police officers were wounded on Saturday, the force said, as supporters of the former prime minister Benjamin Netanyahu rallied in Tel Aviv against his newly elected replacement, Gadi Eisenkot. Earlier, Netanyahu had told his supporters he would fight against his rival’s…
-  also: https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss https://www.japantimes.co.jp/news/2026/12/20/world/politics/protests-new-israeli-government/
 - 4.0 | news | 3 sources: Al Jazeera; BBC World; Japan Today | 2026-12-20 | Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent | https://japantoday.com/category/world/netanyahu-calls-for-toppling-of-eisenkot%27s-government-as-tel-aviv-protests-again-turn-violent2
   > Demonstrators clashed with police in Tel Aviv on Saturday as thousands gathered for protests against Israel's new government, encouraged by former ‌Prime Minister Benjamin Netanyahu. Israeli police said…
   also: https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss
@@ -33,6 +30,9 @@
   > Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-20 | 5.7 magnitude earthquake hits eastern Turkiye | https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss
   > Surveillance footage captured the moment a 5.7 magnitude earthquake struck Turkiye's Van province Sunday morning.
+- 2.5 | news | 2 sources: BBC World; New York Times World | 2026-12-20 | Ukraine Launches Fresh Strikes on Key Crimean Bridge | https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html
+  > Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives.
+  also: https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss
 
 ## japan (65 stories)
 - 6.0 | news | 1 sources: Nikkei Asia |  | Japan's yen intervention makes 'Mrs. Watanabe' an unlikely winner | https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-intervention-makes-mrs.-watanabe-an-unlikely-winner
@@ -79,7 +79,7 @@
   > Kyiv said a multi-stage operation resulted in more than 20 strikes on the railway portion, which damaged an arch, support pillar, structural joint and tracks.
   also: https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf
 
-## tech (48 stories)
+## tech (51 stories)
 - 5.0 | news | 1 sources: Techmeme | 2026-12-20 | Sources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals (Financial Times) | https://www.techmeme.com/261220/p13#a261220p13
   > Financial Times : Sources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals — ChatGPT maker is being offered stricter terms because of ballooning losses and spending
 - 4.0 | news | 3 sources: TechCrunch; Rolling Stone; The Hollywood Reporter | 2026-12-20 | Timothée Chalamet Drops F-Bomb on ‘SNL’ While Asking for AI Guardrails | https://www.rollingstone.com/tv-movies/tv-movie-news/timothee-chalamet-drops-f-bomb-snl-ai-guardrails-1235680235/
@@ -100,6 +100,8 @@
   > The House could take up the bill on Monday.
 - 3.0 | news | 1 sources: Techmeme | 2026-12-20 | Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more (Tejas Kumar/Tejas's Blog) | https://www.techmeme.com/261220/p18#a261220p18
   > Tejas Kumar / Tejas's Blog : Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes…
+- 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-20 | I got a live feed of everyone's Gemini chat titles | https://paul.koeck.dev/writeups/gemini-chat-titles
+  > Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 263 # Comments: 76
 - 3.0 | blog | 1 sources: Simon Willison | 2026-12-19 | How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) | https://simonwillison.net/2026/Dec/19/datasette-io/
   > How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) I behind-the-scenes look at how datasette.io runs on top of…
 - 3.0 | news | 1 sources: Techmeme | 2026-12-20 | Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia (Michael Gibney/Fierce Biotech) | https://www.techmeme.com/261220/p8#a261220p8
@@ -108,8 +110,6 @@
   > Charles Gorrivan / Bloomberg : Germany-based energy and environmental commodities marketplace Enmacc raised €75M led by Sixth Street; Enmacc lets users deploy…
 - 3.0 | news | 1 sources: Techmeme | 2026-12-20 | Palo Alto Networks agrees to acquire Israeli startup Clutch Security, which develops tech for mapping and securing AI agents' credentials, reportedly for ~$500M (Meir Orbach/CTech) | https://www.techmeme.com/261220/p3#a261220p3
   > Meir Orbach / CTech : Palo Alto Networks agrees to acquire Israeli startup Clutch Security, which develops tech for mapping and securing AI agents'…
-- 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-20 | The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q | https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture
-  > https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 218 # Comments: 175
 
 ## science (33 stories)
 - 4.5 | journal | 1 sources: Nature Communications | 2026-12-20 | EIF4A1-dependent translation mediates APOE2-driven synaptic regulation and attenuates Alzheimer’s disease–associated pathways in human neurons | https://www.nature.com/articles/s41467-026-80275-4
@@ -183,9 +183,11 @@
 - 1.0 | news | 1 sources: Space.com | 2026-12-20 | Don't miss the Ursid meteor shower peak overnight on Dec. 21-22! Here's what to expect | https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect
   > The Ursid meteor shower peaks overnight on Dec. 21-22 as Earth plunges through the debris stream from Comet 8P/Tuttle. Here's what you need to know.
 
-## music (54 stories)
+## music (58 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | Airshow Audio Arrestor | https://www.kvraudio.com/product/arrestor-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42692
   > Mastering limiter, the first plugin of the Airshow Audio Pro range. Arrestor runs with 32x oversampling in real time and switches automatically to 64x when the session is bounced offline, for a reliable true peak ceiling without harshness. It offers three limiting styles (Transparent, Punch and Dense), loudness targets for Spotify, Apple Music, YouTube, Deezer, CD/Club, EBU R128 and podcasts with…
+- 6.0 | news | 1 sources: Synth Anatomy | 2026-12-20 | Templo Devices 4 Track: a modern take on the vintage Portastudio multitrack recorders | https://synthanatomy.com/2026/12/templo-devices-4-track-a-modern-take-on-the-vintage-portastudio-multitrack-recorders.html
+  > Templo Devices 4 Track is a new battery-powered multitrack recorder and looper inspired by the legendary vintage Portastudio devices. Even though we have all sorts of modern, high-resolution recording options available today, vintage recording equipment [...] The post Templo Devices 4 Track: a modern take on the vintage Portastudio multitrack recorders appeared first on SYNTH ANATOMY .
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | Darwin's Cat Loudness Maximizer | https://www.kvraudio.com/product/loudness-maximizer-by-darwins-cat?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42659
   > A program for mastering a finished mix for release. It raises the track to any loudness between −20 and −6 LUFS under a ceiling of choice, or to ready targets for the streaming platforms, vinyl, CD and club, and renders every chosen target in one run. The A/B is what it is built around. The original and every version play level-matched, so a version cannot win just by being louder, and a click…
 - 4.0 | news | 1 sources: KVR Audio instruments news | 2026-12-20 | Synauro releases GigaSynth for Windows, macOS and Linux (VST3, AU & CLAP) | https://www.kvraudio.com/news/synauro-releases-gigasynth-for-windows-macos-and-linux-vst3-au-and-clap-70716?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70716
@@ -193,7 +195,7 @@
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | Dyning Audio Svall | https://www.kvraudio.com/product/svall-by-dyning-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42690
   > Svall is a VST3 plugin for Windows that makes reverse reverb and stutter swells for vocals. Capture a vocal phrase, pick Swell, Stutter or Both, set the length in bars and shape it with Build, Tone, Width and Level. Lengths follow your project's tempo. Extra effects include Tape stop, Filter rise, Pan, Shimmer, Sidechain, Roll, Reverse, Pitch rise, Phone and Echo before word. When it sounds…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | Voxavira VOXAVIRA Bundle | https://www.kvraudio.com/product/voxavira-bundle-by-voxavira?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42688
-  > The VOXAVIRA Bundle is a collection of 24 audio effect plugins for vocals, mixing and mastering, for macOS (Intel and Apple Silicon) in AU and VST3 formats. Every plugin looks and reacts like real studio hardware – moving needles, LED meters, live displays – with modern engines: true-peak limiting, BS.1770 loudness metering, dynamic EQ and oversampling. All plugins work on mono and stereo tracks…
+  > The VOXAVIRA Bundle is a collection of 24 audio effect plugins for vocals, mixing and mastering, for macOS (Intel and Apple Silicon) in AU and VST3 formats.…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | AeryFX BatFX | https://www.kvraudio.com/product/batfx-by-aeryfx?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42686
   > Stereo delay & ducking plug-in Place stereo echoes around a vocal, build a rhythmic tap pattern, or animate repeats with modulation. Shape the delay, filters,…
   also: https://www.kvraudio.com/product/flamingofx-by-aeryfx?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42687
@@ -209,8 +211,6 @@
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | B2K Vekt Echo | https://www.kvraudio.com/product/vekt-echo-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42699
   > A delay that syncs to your song: clean, tape, analog or ping-pong. Duck keeps your vocal clear, Hold loops the echoes for transitions. Read More
   also: https://www.kvraudio.com/product/vekt-pulse-2-0-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42673 https://www.kvraudio.com/product/vekt-verse-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42672
-- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | Choke Software High Tune V1 | https://www.kvraudio.com/product/high-tune-v1-by-choke-software?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42698
-  > High Tune V1 is a free real-time vocal pitch correction plugin developed by Choke Software. Designed for modern music production, it offers natural pitch…
 
 ## culture (54 stories)
 - 3.0 | news | 1 sources: Rolling Stone | 2026-12-20 | ‘SNL’ Cold Open: Howard Lutnick Appears Before Senate to Find Out What His Job Is | https://www.rollingstone.com/tv-movies/tv-movie-news/snl-cold-open-howard-lutnick-appears-senate-commerce-secretary-1235680123/
