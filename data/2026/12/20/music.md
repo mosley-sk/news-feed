@@ -1,4 +1,4 @@
-# music — 2026-12-20 (Tokyo) — 69 items
+# music — 2026-12-20 (Tokyo) — 84 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-19 | Mad Filter 2 adds a step sequencer and goes FREE for Christmas | https://bedroomproducersblog.com/2026/12/19/mad-filter-2-free/
@@ -9,6 +9,10 @@
 - news | KVR Audio effects news | 2026-12-18 | Vitric Audio makes Bevel EQ free (AU, AAX & VST3) | https://www.kvraudio.com/news/vitric-audio-makes-bevel-eq-free-au-aax-and-vst3-70693?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70693
 - news | KVR Audio effects news | 2026-12-18 | Blush Audio releases Bloom Verb - Free Reverb Plug-in (AU & VST3) | https://www.kvraudio.com/news/blush-audio-releases-bloom-verb---free-reverb-plug-in-au-and-vst3-70695?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70695
 - news | KVR Audio effects news | 2026-12-19 | NovoNotes Updates SnapClip with Gain Link, 64-bit Processing and a Redesigned GUI | https://www.kvraudio.com/news/novonotes-updates-snapclip-with-gain-link-64-bit-processing-and-a-redesigned-gui-70705?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70705
+- news | KVR Audio effects news | 2026-12-19 | Biltroy Audio Mixalyze Introductory Sale - $99 (Regular $149) | https://www.kvraudio.com/news/biltroy-audio-mixalyze-introductory-sale---99-regular-149-70707?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70707
+- news | KVR Audio effects news | 2026-12-20 | Catfxnk Creative releases FxnkyCat plug-ins in AAX format for Pro Tools | https://www.kvraudio.com/news/catfxnk-creative-releases-fxnkycat-plug-ins-in-aax-format-for-pro-tools-70710?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70710
+- news | KVR Audio effects news | 2026-12-20 | Fuse Audio Labs Analog Glow-Up Winter Sale | https://www.kvraudio.com/news/fuse-audio-labs-analog-glow-up-winter-sale-70717?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70717
+- news | KVR Audio effects news | 2026-12-20 | Jaws Sound releases macOS versions of eight plug-ins | https://www.kvraudio.com/news/jaws-sound-releases-macos-versions-of-eight-plug-ins-70718?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70718
 - news | KVR Audio instruments news | 2026-12-18 | Its Hello Audio releases free Emotional Bansi (AU & VST3) | https://www.kvraudio.com/news/its-hello-audio-releases-free-emotional-bansi-au-and-vst3-70685?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70685
 - news | KVR Audio instruments news | 2026-12-18 | Mullret updates Polyfray to v1.1.1 - now available for Windows (VST3) | https://www.kvraudio.com/news/mullret-updates-polyfray-to-v1-1-1---now-available-for-windows-vst3-70689?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70689
 - news | KVR Audio instruments news | 2026-12-18 | Audiolounge Soft Love The 80s Christmas Bundle Sale - 70% Off | https://www.kvraudio.com/news/audiolounge-soft-love-the-80s-christmas-bundle-sale---70-off-70691?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70691
@@ -67,6 +71,17 @@
 - news | KVR new plugins & apps | 2026-12-20 | BACKBAND BACKBAND BLUES | https://www.kvraudio.com/product/backband-blues-by-backband?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42662
 - news | KVR new plugins & apps | 2026-12-20 | Soulful Keys Soulful Chord Machine X | https://www.kvraudio.com/product/soulful-chord-machine-x-by-soulful-keys?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42663
 - news | KVR new plugins & apps | 2026-12-20 | Its Hello Audio Emotional Suling Lembang | https://www.kvraudio.com/product/emotional-suling-lembang-by-its-hello-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42665
+- news | KVR new plugins & apps | 2026-12-20 | Kojima Audio WeaveGate | https://www.kvraudio.com/product/weavegate-by-kojima-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42666
+- news | KVR new plugins & apps | 2026-12-20 | Kojima Audio TextureMatch | https://www.kvraudio.com/product/texturematch-by-kojima-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42667
+- news | KVR new plugins & apps | 2026-12-20 | NEN AUDIO Video Float | https://www.kvraudio.com/product/video-float-by-nen-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42668
+- news | KVR new plugins & apps | 2026-12-20 | TheForest CEREZA | https://www.kvraudio.com/product/cereza-by-theforest?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42669
+- news | KVR new plugins & apps | 2026-12-20 | Lemus ya-drums-30 | https://www.kvraudio.com/product/ya-drums-30-by-lemus?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42670
+- news | KVR new plugins & apps | 2026-12-20 | SpaceKidLabs PHASER | https://www.kvraudio.com/product/phaser-by-spacekidlabs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42671
+- news | KVR new plugins & apps | 2026-12-20 | B2K Vekt Verse | https://www.kvraudio.com/product/vekt-verse-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42672
+- news | KVR new plugins & apps | 2026-12-20 | B2K Vekt Pulse 2.0 | https://www.kvraudio.com/product/vekt-pulse-2-0-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42673
+- news | KVR new plugins & apps | 2026-12-20 | Darwin's Cat Catpit Amp | https://www.kvraudio.com/product/catpit-amp-by-darwins-cat?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42674
+- news | KVR new plugins & apps | 2026-12-20 | TheForest Frambuesa PRO | https://www.kvraudio.com/product/frambuesa-pro-by-theforest?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42675
 - news | MusicRadar | 2026-12-19 | “The versatility of the EAD is extremely impressive, with applications across the board”: Yamaha EAD20 review | https://www.musicradar.com/drums/drum-gear/yamaha-ead20-review
+- news | MusicRadar | 2026-12-20 | 10 moments that rocked guitar in 2026 | https://www.musicradar.com/guitars/10-moments-that-rocked-guitar-in-2026-joe-bonamassa-fell-in-love-with-a-digital-amp-fender-fell-out-with-everyone-and-the-bluegrass-x-death-metal-collab-officially-became-a-thing
 - news | Pitchfork album reviews | 2026-12-20 | Veedon Fleece | https://pitchfork.com/reviews/albums/van-morrison-veedon-fleece/
 - news | Synth Anatomy | 2026-12-19 | Daisy Audio Seed3 Dev Kits: build hardware synths & effects as easily as patching a software modular | https://synthanatomy.com/2026/12/daisy-audio-seed3-dev-kits-three-open-hardware-platforms-for-your-custom-synths-modules-and-pedals.html

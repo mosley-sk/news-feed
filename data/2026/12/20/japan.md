@@ -1,4 +1,4 @@
-# japan — 2026-12-20 (Tokyo) — 61 items
+# japan — 2026-12-20 (Tokyo) — 68 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-19 | Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire | https://japantoday.com/category/world/hamas-accuses-eisenkot-of-%27blatant-disregard%27-for-gaza-ceasefire
@@ -35,6 +35,7 @@
 - news | Nikkei Asia |  | Japan's parliament wraps up, BOJ governor speech, Thai rate decision | https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision
 - news | Nikkei Asia |  | Japanese ramen chain puts chicken bone broth on menu in hopes of halal debut | https://asia.nikkei.com/business/companies/japanese-ramen-chain-puts-chicken-bone-broth-on-menu-in-hopes-of-halal-debut
 - news | Nikkei Asia |  | LG pivots to physical AI as Chinese rivals surge in appliances | https://asia.nikkei.com/business/electronics/lg-pivots-to-physical-ai-as-chinese-rivals-surge-in-appliances
+- news | Nikkei Asia |  | Taiwan's diplomatic scene bustles despite international exclusion | https://asia.nikkei.com/politics/international-relations/taiwan-s-diplomatic-scene-bustles-despite-international-exclusion
 - news | The Japan Times | 2026-12-19 | Erling Haaland strikes twice to lift Manchester City to win over Hull City | https://www.japantimes.co.jp/sports/2026/12/20/soccer/erling-haaland-man-city-win/
 - news | The Japan Times | 2026-12-19 | Twenty-nine police officers wounded as protests against new Israeli government turns violent | https://www.japantimes.co.jp/news/2026/12/20/world/politics/protests-new-israeli-government/
 - news | The Japan Times | 2026-12-19 | Trump administration moves to send Israel nearly $7 billion in arms | https://www.japantimes.co.jp/news/2026/12/20/world/politics/trump-israel-us-arms-deal/
@@ -60,5 +61,11 @@
 - news | The Japan Times | 2026-12-20 | Japan’s tariff-free steel quota for EU to rise 10% | https://www.japantimes.co.jp/business/2026/12/20/japan-eu-tariff-free-quota-agreement/
 - news | The Japan Times | 2026-12-20 | U.S. Marine arrested in Hiroshima over alleged robbery resulting in injury | https://www.japantimes.co.jp/news/2026/12/20/japan/crime-legal/us-marine-arrest-robbery/
 - news | The Japan Times | 2026-12-20 | ‘Purrfect’ politics: Mayor in western Japan appoints rescued cat as ‘secretary’ | https://www.japantimes.co.jp/news/2026/12/20/japan/rescued-kitten-mayors-secretary/
+- news | The Japan Times | 2026-12-20 | Crisis management questioned over GSDF member’s death | https://www.japantimes.co.jp/news/2026/12/20/japan/crime-legal/gsdf-member-death-crisis-management/
 - news | The Japan Times | 2026-12-20 | As rice feels the heat, forgotten grains get a second look in Japan | https://www.japantimes.co.jp/environment/2026/12/20/sustainability/millet-climate-change-resilience/
 - news | The Japan Times | 2026-12-20 | Iceland ready to take on world in cricket with ambition and humor | https://www.japantimes.co.jp/sports/2026/12/20/more-sports/iceland-cricket-global-ambitions/
+- news | The Japan Times | 2026-12-20 | Power struggle: Germany’s aging grid feels the strain | https://www.japantimes.co.jp/news/2026/12/20/world/germany-power-grid-strain/
+- news | The Japan Times | 2026-12-20 | U.S. believes Russia was behind Serbia explosives factory blast: NYT | https://www.japantimes.co.jp/news/2026/12/20/world/us-russia-serbia-factory-blast/
+- news | The Japan Times | 2026-12-20 | Statue of ex-Japanese Prime Minister Abe unveiled in southern Taiwan city | https://www.japantimes.co.jp/news/2026/12/20/japan/citing-profound-relations-between-taiwan-and-abe-the-mayor-said-that-the-friendship-between-taiwan-and-japan-will-continue-into-the-next-generation/
+- news | The Japan Times | 2026-12-20 | Central Tokyo observes first snow of season | https://www.japantimes.co.jp/news/2026/12/20/japan/tokyo-first-snow/
+- news | The Japan Times | 2026-12-20 | Japan, China, South Korea agree to enhance climate cooperation | https://www.japantimes.co.jp/sports/2026/12/20/asian-games/japan-china-south-korea-climate-cooperation/

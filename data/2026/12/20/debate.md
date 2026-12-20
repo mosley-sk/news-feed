@@ -1,4 +1,4 @@
-# debate — 2026-12-20 (Tokyo) — 18 items
+# debate — 2026-12-20 (Tokyo) — 28 items
 # kind | source | published | title | link
 
 - news | Jacobin | 2026-12-19 | France Is Sacrificing Free Speech to Shield Israel | https://jacobin.com/2026/12/malm-hassan-palestine-speech-repression
@@ -6,6 +6,8 @@
 - news | Jacobin | 2026-12-19 | The Britain That Made Oasis Is Gone | https://jacobin.com/2026/12/the-brothers-gallagher
 - news | Jacobin | 2026-12-19 | Israel’s New Government Is Based on an Illusory Agenda | https://jacobin.com/2026/12/israel-eisenkot-government-gaza-lebanon
 - news | National Review via Google News | 2026-09-24 | Russia Is Going to Do Something Really Stupid and Dangerous - National Review | https://news.google.com/rss/articles/CBMingFBVV95cUxQdjBZQTJHWXVCbFc1M1NSSl9OdjRuemRDRjRrek9faEJvTmRWZHllTk1hNnk1WnpwNVY5RW12VjVpNHVmMnVEcHB5VE5NTW1hUTYzX0plOEUtVlRsa053Y0k1dEFGcTZjWlFnUVFra2JfZWtwZ054Mml0SmJoaGZ3UDlJZC1pd2pCYkhqNFhIVk1uVnZIRkRkSUNhdEh3dw?oc=5
+- news | National Review via Google News | 2026-12-18 | Artificial Intelligence and the Foundations of Human Dignity - National Review | https://news.google.com/rss/articles/CBMieEFVX3lxTE83VGVxcDZTX05zNUhCU2ZXcUxJQ0VNUHdzTXlQTWhWYVNBZWVaV0tsMU5uM2ZMSkpRaTVMNURjeWdRVnA4ZmYwZ2cwSGc1eXhhYnZWLURiTUNIbDVhZmR0dGF6ZFAwWFpiSHQ5SGFrWEdXektrelU4Zg?oc=5
+- news | National Review via Google News | 2026-12-18 | Calvin Coolidge, Christmas, and the Roots of American Liberty - National Review | https://news.google.com/rss/articles/CBMidEFVX3lxTFAyNGE4d0dyX3R2cExFS3VnazFOeTZfcHlaV25MNERqU2x0VFFtZHVxSGllaXU5VkZuSlF5TTFjaFN0ZUF5UTZuZE9QbkNudWFodHNvU3g2ZTNsUk85Q2kxUlBERnR1eFRYSlJLdkp3S1RseXNY?oc=5
 - news | National Review via Google News | 2026-12-18 | The Epstein Override - National Review | https://news.google.com/rss/articles/CBMiakFVX3lxTE5RREg5c0k0NU1fNVFMamdLcmtvNDI3dVlwRWlMUlJZdThqT3JfZ3psZEFEcHV4dGg5ZGFxVDdERlc5WExteS1OUXlLa3NBckpkekxNcV9XMTZMaWNaX1lmcWRUQTJfcTFKUmc?oc=5
 - news | National Review via Google News | 2026-12-19 | Why the Supreme Court Took Up Trump’s E. Jean Carroll Case - National Review | https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN3ZucUJ5WEpCQ0JmU3JESmxtSEloa2ozYl91UGZCa1RBZmgwdk4wQVRBZUpTMkhLdDVUX3k4UkRxSU9feG5iM01mbUhiMGZBaEJHRl9jNEUzSlJBclQyOTBGa2hDZUpXVzZ4YTNzWWFuVVFIc1VlMzM5cDdPczdVQ3dtekFNbGk2RlBHX0FLREhyOVNXRThtSzdKY05mTG0tQi1IWnZUeHNZdw?oc=5
 - news | National Review via Google News | 2026-12-19 | Medicare for All’s Trans-Surgery Mandate Shows the Left’s True Colors - National Review | https://news.google.com/rss/articles/CBMirAFBVV95cUxOMHp4ODBnQlJ2YlRJUVA1ZUpFU2lnbVBaOHNxVkt4NWdpVVFNeGVKbWpPOVRhS1lCb0RvSU9VdVAtaHI0b05rRTdkbndueTZ1N3B2ajRySEZPUk0tbEQ1dGZwUEttbVo0SnBGa29Od3JwRWJ2cWNQeDlTenNCeVctT2dScy1jaG5KQlg4dm1NLVJvNU9SRThyU0U2bk5IWTQ3MEtKRDVNeEJkT2xN?oc=5
@@ -14,8 +16,16 @@
 - news | Quillette | 2026-12-20 | Against Immortality | https://quillette.com/2026/12/20/against-immortality-john-martin-fischer-brian-williams-bryan-johnson-larry-ellison/
 - news | Reason | 2026-12-19 | Judge Admonishes Prosecutors for Failing to Promptly Report to Court Grand Jury's Refusal to Indict Ex-FBI-Director James Comey | https://reason.com/volokh/2026/12/19/judge-admonishes-prosecutors-for-failing-to-promptly-report-to-court-grand-jurys-refusal-to-indict-ex-fbi-director-james-comey/
 - news | Reason | 2026-12-19 | 'Tis the Season for IEEPA Tariff Refunds | https://reason.com/volokh/2026/12/19/tis-the-season-for-ieepa-tariff-refunds/
+- news | Reason | 2026-12-20 | Open Thread | https://reason.com/volokh/2026/12/20/open-thread-424/
+- news | Reason | 2026-12-20 | These Rooster Statues Help Comfort This Family's Autistic Daughter. The City Wants Them Gone. | https://reason.com/2026/12/20/these-rooster-statues-help-comfort-this-familys-autistic-daughter-the-city-wants-them-gone/
+- news | Reason | 2026-12-20 | Today in Supreme Court History: December 20, 1976 | https://reason.com/volokh/2026/12/20/today-in-supreme-court-history-december-20-1976-8/
 - news | Spiked | 2026-12-20 | How Sartre got inside the mind of the anti-Semite | https://www.spiked-online.com/2026/12/20/how-sartre-got-inside-the-mind-of-the-anti-semite/
+- news | Spiked | 2026-12-20 | The British pub’s last Christmas? | https://www.spiked-online.com/2026/12/20/the-british-pubs-last-christmas/
 - news | The Advocate | 2026-12-19 | Epstein files fallout: How Trump's veto spells survivors' victory | https://www.advocate.com/politics/national/epstein-files-trump-veto
+- news | The Dispatch | 2026-12-20 | Advent Lessons From Life With Down Syndrome | https://thedispatch.com/newsletter/dispatch-faith/magnificat-down-syndrome-pride/
 - news | The Free Press | 2026-12-20 | Luigi Goes to Prison—But His Movement Lives On | https://www.thefp.com/p/luigi-mangione-sentencing-political-violence
 - news | The Nation | 2026-12-19 | How Corporate Ads Are Keeping College Newspapers Afloat | https://www.thenation.com/article/society/corporate-ads-college-newspaper-ai-gemini/
 - news | The Nation | 2026-12-19 | The Hidden Violence of Prison Healthcare | https://www.thenation.com/article/society/the-hidden-violence-of-prison-healthcare/
+- news | The New Republic | 2026-12-20 | Vivek Ramaswamy Showed Us His True, Monstrous Colors This Year | https://newrepublic.com/article/219006/vivek-ramaswamy-monster-year-2026-true-colors
+- news | Vox | 2026-12-20 | The AI panic over passwords | https://www.vox.com/explain-it-to-me/514772/ai-passwords-encryption-post-quantum
+- news | Vox | 2026-12-20 | Should some topics be off-limits to keep a relationship happy? | https://www.vox.com/advice/514954/how-to-argue-better-politics-marriage-relationships

@@ -1,4 +1,4 @@
-# proaudio — 2026-12-20 (Tokyo) — 20 items
+# proaudio — 2026-12-20 (Tokyo) — 22 items
 # kind | source | published | title | link
 
 - news | DTMステーション | 2026-12-20 | ブラウザだけで「歌ってみた」が完成!? 録音、ピッチ補正、自動MIXからMV制作までできるWeb DAW「Kawaii REC」の実力 | https://www.dtmstation.com/archives/82713.html
@@ -10,7 +10,9 @@
 - news | Mix via Google News | 2024-07-03 | FL Studio 2024 Adds FL Cloud Plug-Ins, AI, More - Mixonline | https://news.google.com/rss/articles/CBMiigFBVV95cUxPbW96dXBrXzE2WlhwU0wwMm12aE40QVVHOEk3S0QydDRNQ1J0T05ENEgxdVVaMm9ydTNyMFdjQmhGcS1mWG5vMXFod0R1WC1fTi0tVE9mclltTlF4WFlzYTFqMm5WbFNUeEJ6cHFrT09XS2NveXZycTl6NjRlT1M3OGtMcjljeEQ5ZXc?oc=5
 - news | Mix via Google News | 2025-10-28 | Biamp Acquires ClearOne IP, Designs - Mixonline | https://news.google.com/rss/articles/CBMieEFVX3lxTE00VDNmSjlLYkgtZlVzeFhnN1RwSUYtR1lna19oN1BScmpJNUFDZ3h2SHo1YUhhRkdueW1WVlkzNUhISUdaUjh3cS1pREZhS1NCMUotRGZhaV9MZmdVOUJDaFQ4UGFnU3E5VWkwZzZZYjYxOFVxUFFIdg?oc=5
 - news | Mix via Google News | 2026-09-28 | Audio Education - Mixonline | https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ENDB1blIyQWVYN19EOUpmRkFzMDVkUy1ERnVybUJyWUVwaXI2NUpLZ0d4UUdRVjd5X2VFVDJBeEl2ckF1aW1fMEdUVVVlUkxEY0Qw?oc=5
+- news | Mix via Google News | 2026-12-02 | Riedel Americas Names New President - Mixonline | https://news.google.com/rss/articles/CBMiekFVX3lxTFB2OVNUell5TzFPVlVlejN6c2NtQ2xzcnU3ZkMyc3dtR3hvRmMzcDJqNXpXcmIyRG52aFJuSkJhMjJ1NXhnUFhZVGh6RVpFNkEyRmktdUZvaHlONG5VTTU2SkZEbldUOW9GYktneUZZSV9WR1lGNDJkTW5R?oc=5
 - news | Mix via Google News | 2026-12-04 | DaVinci Resolve 21 Update Extends Audio Features - Mixonline | https://news.google.com/rss/articles/CBMioAFBVV95cUxNdjJRS3JGSGlpaHA0QjlKTnBBbzgtc2RWLUZwREhWQzVnY21HUGxPemNLcXlxeERseHJPdDZHZFEyLUhJMXQtS3BwN3dJT0pJenl4YjJUX0hhM2c2ZlcwWE5CTGpwRWlOVm1uUEJHcV9wRkNKbTljdWlOSkpLNFEzS1pZSU5YOXRjeW14V01idjZoRGJrUTNUajN5UHJHandS?oc=5
+- news | Sound On Sound | 2026-12-20 | Sonuscore update Lux Orchestral Strings | https://www.soundonsound.com/news/sonuscore-update-lux-orchestral-strings
 - news | Synthtopia | 2026-12-19 | Native Instruments Massive XL 2.1 Adds MPE And Per-Note Expression | https://www.synthtopia.com/content/2026/12/19/native-instruments-massive-xl-2-1-mpe-support/
 - news | Synthtopia | 2026-12-19 | Daisy Seed3 Desktop Dev Kit Makes It Easier To Build Custom Synths, Effects And Samplers | https://www.synthtopia.com/content/2026/12/19/daisy-seed3-desktop-dev-kit-makes-it-easier-to-build-custom-synths-effects-and-samplers/
 - news | Synthtopia | 2026-12-19 | Steinberg Cubasis 3.9 Adds Six-Part Stem Separation To Mobile DAW | https://www.synthtopia.com/content/2026/12/19/steinberg-cubasis-3-9-six-part-stem-separation/

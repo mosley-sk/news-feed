@@ -1,18 +1,17 @@
 # Candidates — 2026-12-20 (Tokyo) — last 24h
-# 625 items collected, 611 after mutes, 542 distinct stories; top stories per section below.
+# 605 items collected, 592 after mutes, 525 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (163 stories)
-- 4.5 | news | 2 sources: France 24; Japan Today | 2026-12-19 | Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire | https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire
-  > A senior Hamas official said Saturday that Israel had violated its ceasefire commitments, after Prime Minister Gadi Eisenkot said Friday that Israeli troops would be deployed in the Gaza Strip for "a very long time". The ceasefire agreement, reached in October 2025, calls for the disarmament of Hamas to go hand in hand with a gradual withdrawal of the Israeli army from Palestinian territory.
-  also: https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future https://japantoday.com/category/world/hamas-accuses-eisenkot-of-%27blatant-disregard%27-for-gaza-ceasefire
+## world (166 stories)
+- 6.0 | news | 3 sources: France 24; Japan Today; The Guardian World | 2026-12-20 | Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured | https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured
+  > Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ Israel protests - latest updates The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturday night against him and his government, vowing not to give in. “We will not surrender to violence,” Eisenkot said on…
+  also: https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire
 - 4.0 | news | 1 sources: The Guardian World | 2026-12-19 | Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they’re stuck in immigration limbo | https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration
   > As Australia works to cut migration, young British travellers face personal and career turmoil amid delays on working holiday visas Hundreds of British working holidaymakers and young professionals have been waiting months to come to Australia, with a go-slow on visa approvals put in place by the Albanese government causing many personal and career turmoil. Nearly 90,000 UK backpackers came to…
 - 4.0 | news | 1 sources: France 24 | 2026-12-19 | Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO | https://www.france24.com/en/video/20261219-luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo
   > Luigi Mangione was sentenced to more than 35 years in prison Friday for stalking and killing UnitedHealthcare CEO Brian Thompson, whose shooting rattled corporate America and tapped into the public’s anger over the U.S. health insurance industry.
-  also: https://www.france24.com/en/luigi-mangione-sentenced-to-35-years-for-the-killing-of-brian-thompson
 - 4.0 | news | 3 sources: France 24; The Guardian World; BBC World | 2026-12-19 | Six police injured during Tel Aviv protests against new Israeli government | https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government
   > Gadi Eisenkot calls for calm as police Netanyahu supporters throw rocks at officers and fire pyrotechnic devices Six Israeli police officers were wounded on Saturday, the force said, as supporters of the former prime minister Benjamin Netanyahu rallied in Tel Aviv against his newly elected replacement, Gadi Eisenkot. Earlier, Netanyahu had told his supporters he would fight against his rival’s…
   also: https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss
@@ -21,49 +20,47 @@
   also: https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss
 - 4.0 | news | 1 sources: New York Times World | 2026-12-20 | A Model Immigrant in South Africa or Evidence of Fraud in a Broken System? | https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html
   > A Nigerian-born man’s struggle to stay in South Africa casts light on what some call an arcane, inefficient system that is fueling a backlash against…
+- 4.0 | news | 3 sources: New York Times World; France 24; CNBC Top News | 2026-12-20 | Eisenkot Vows No ‘Surrender’ as Israeli Protests Turn Violent Again | https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html
+  > Right-wing activists against the new government of Gadi Eisenkot clashed with the police. Since losing power, Benjamin Netanyahu has urged supporters onto the…
+  also: https://www.france24.com/en/israel-pm-vows-no-surrender-after-violent-anti-government-protests https://www.cnbc.com/2026/12/20/netanyahu-calls-for-toppling-of-eisenkots-government-amid-protests.html
 - 3.0 | news | 1 sources: The Guardian World | 2026-12-19 | Burnham demands anonymous briefings against King Charles ‘stop immediately’ | https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately
   > PM resists call for ‘leak inquiry’ after government sources quoted criticising king’s intervention over proposals for Lords reform Andy Burnham has said…
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-19 | Spotify Wrapped: How much does it know about you? | https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss
   > How Spotify Wrapped turned personal listening data into a global marketing phenomenon.
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-20 | 5.7 magnitude earthquake hits eastern Turkiye | https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss
   > Surveillance footage captured the moment a 5.7 magnitude earthquake struck Turkiye's Van province Sunday morning.
-- 3.0 | news | 1 sources: The Guardian World | 2026-12-19 | Home Office accused of ‘intimidation’ over Palestine Action film screening | https://www.theguardian.com/uk-news/2026/dec/19/home-office-accused-of-intimidation-over-palestine-action-film-screening
-  > Showing of Operation Recomply, which follows families of pro-Palestine prisoners, in Derby was cancelled after department intervened The Home Office has been…
 - 2.5 | news | 2 sources: BBC World; The Guardian World | 2026-12-19 | Ukraine charges man over Kyiv car bomb that killed military commander | https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander
   > Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia Ukraine’s security service has charged a…
   also: https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss
-- 2.5 | news | 2 sources: France 24; BBC World | 2026-12-19 | US says Somali refugees without permanent residence can be deported | https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported
-  > The US State Department said Friday that Somali refugees living in the United States who lack permanent resident status could be deported because they "present…
-  also: https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss
+- 2.5 | news | 2 sources: Al Jazeera; Japan Today | 2026-12-19 | 5 killed, scores hurt after Bangladesh security forces clash with supporters of ex-leader Hasina | https://japantoday.com/category/world/5-killed-scores-hurt-after-bangladesh-security-forces-clash-with-supporters-of-ex-leader-hasina
+  > Security forces clashed with supporters of ousted Bangladeshi leader Sheikh Hasina on Saturday, leaving at least five people dead and more than 60 injured,…
+  also: https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss
 
-## japan (58 stories)
-- 4.5 | news | 2 sources: The Japan Times; CNBC Top News | 2026-12-19 | Senate will probe how Trump took U.S. to war in Iran, senior lawmaker says | https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html
-  > Coons said he expected a hearing on the war's origins, citing the conflict as one example of the Trump administration's failure to work with long-term partners.
-  also: https://www.japantimes.co.jp/news/2026/12/20/world/politics/us-senate-probe-trump-iran-war/
+## japan (59 stories)
+- 4.0 | news | 3 sources: Japan Today; The Japan Times; Al Jazeera | 2026-12-19 | Wawrinka bids farewell to tennis with one last backhand | https://japantoday.com/category/sports/wawrinka-bids-farewell-to-tennis-with-one-last-backhand
+  > Stan Wawrinka was joined by old sparring partners Roger Federer, Andy Murray and Gaël Monfils on Saturday as the Swiss three-time Grand Slam winner bade a final farewell…
+  also: https://www.japantimes.co.jp/sports/2026/12/20/tennis/wawrinka-final-farewell-tennis-backhand/ https://www.aljazeera.com/sports/2026/12/20/wawrinka-bids-farewell-to-tennis-in-doubles-exhibition-with-federer?traffic_source=rss
 - 4.0 | news | 1 sources: Nikkei Asia |  | Japan's parliament wraps up, BOJ governor speech, Thai rate decision | https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision
-- 4.0 | news | 1 sources: Japan Today | 2026-12-19 | 20-year-old man arrested for allegedly swindling ¥2 million via ‘son took money from company’ scam | https://japantoday.com/category/crime/20-year-old-man-arrested-for-allegedly-swindling-%C2%A52-million-via-%E2%80%98son-took-money-from-company%E2%80%99-scam
-  > Police in Akishima City, Tokyo, have arrested a 20-year-old man, believed to be a recruiter for a fraud ring, for allegedly swindling 2 million yen from a man…
 - 3.0 | news | 1 sources: Japan Today | 2026-12-19 | Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the U.S. economy | https://japantoday.com/category/business/why-does-nvidia-matter-it%27s-a-pillar-of-the-ai-industry-wall-street-and-the-us-economy
   > Long before CEO Jensen Huang 's extramarital affair with a suspected Chinese spy put him in the spotlight on both Capitol Hill and “Saturday Night Live,” his tech…
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-20 | Japan’s tariff-free steel quota for EU to rise 10% | https://www.japantimes.co.jp/business/2026/12/20/japan-eu-tariff-free-quota-agreement/
   > Under the agreement, Japan's tariff-free quota will rise to about 891,000 tons annually from the current 798,000 tons.
+- 3.0 | news | 1 sources: The Japan Times | 2026-12-20 | Statue of ex-Japanese Prime Minister Abe unveiled in southern Taiwan city | https://www.japantimes.co.jp/news/2026/12/20/japan/citing-profound-relations-between-taiwan-and-abe-the-mayor-said-that-the-friendship-between-taiwan-and-japan-will-continue-into-the-next-generation/
+  > The construction cost totaled about 1 million Taiwan dollars (¥4.9 million), with the expense covered by local donations.
+- 3.0 | news | 1 sources: The Japan Times | 2026-12-20 | Power struggle: Germany’s aging grid feels the strain | https://www.japantimes.co.jp/news/2026/12/20/world/germany-power-grid-strain/
+  > Germany's grids are fragmented and outdated, often lacking capacity to offer new connections to major projects quickly.
+- 3.0 | news | 1 sources: Nikkei Asia |  | Taiwan's diplomatic scene bustles despite international exclusion | https://asia.nikkei.com/politics/international-relations/taiwan-s-diplomatic-scene-bustles-despite-international-exclusion
 - 2.5 | news | 2 sources: Japan Today; BBC World | 2026-12-19 | Serbia seeks international help to investigate blasts at an explosives factory | https://japantoday.com/category/world/serbia-to-seek-international-help-for-probe-into-blasts-at-an-explosives-factory
   > Serbia is seeking international help with the investigation into a series of blasts at an explosives factory that killed 16 people, injured more than 1,700 and…
   also: https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss
-- 2.5 | news | 2 sources: Japan Today; The Japan Times | 2026-12-19 | Wawrinka bids farewell to tennis with one last backhand | https://japantoday.com/category/sports/wawrinka-bids-farewell-to-tennis-with-one-last-backhand
-  > Stan Wawrinka was joined by old sparring partners Roger Federer, Andy Murray and Gaël Monfils on Saturday as the Swiss three-time Grand Slam winner bade a…
-  also: https://www.japantimes.co.jp/sports/2026/12/20/tennis/wawrinka-final-farewell-tennis-backhand/
+- 2.5 | news | 2 sources: Japan Today; France 24 | 2026-12-20 | Romanian president blames Russia for drone attacks on 3 ships in Black Sea | https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea
+  > Romanian President Nicusor Dan said Saturday that Russia was responsible for drone attacks on three commercial vessels in the Black Sea, as concerns grow that…
+  also: https://japantoday.com/category/world/romania-accuses-russia-over-black-sea-drone-attacks-on-ships
 - 2.5 | news | 2 sources: Japan Today; The Japan Times | 2026-12-19 | Trump administration moves to send Israel nearly $7 billion in arms, officials say | https://japantoday.com/category/world/trump-administration-moves-to-send-israel-nearly-7-billion-in-arms-officials-say
   > The Trump administration moved to advance nearly $7 billion in weapons, mostly offensive arms, to Israel despite opposition from some senior congressional…
   also: https://www.japantimes.co.jp/news/2026/12/20/world/politics/trump-israel-us-arms-deal/
-- 2.5 | news | 2 sources: Japan Today; TechCrunch | 2026-12-19 | U.S. mulls AI role in air traffic control: NYT | https://japantoday.com/category/tech/us-mulls-ai-role-in-air-traffic-control-nyt
-  > U.S. Federal Aviation Administration (FAA) officials are pushing for artificial intelligence to take over some duties performed by human air traffic…
-  also: https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/
-- 2.5 | news | 2 sources: Japan Today; The Japan Times | 2026-12-19 | MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed | https://japantoday.com/category/sports/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed
-  > Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco…
-  also: https://www.japantimes.co.jp/sports/2026/12/20/baseball/mlb/mlb-pride-night-uniforms/
 
-## markets (24 stories)
+## markets (25 stories)
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-19 | The resilient S&P 500 is about to pull off a feat this year that it's never done before | https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html
   > "Stabilization in an a abnormal and resilient market" is the takeaway from the market this week, said Joe Terranova.
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-19 | The economy is beset by high inflation and an AI backlash. Will the new year be better? | https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories
@@ -72,10 +69,10 @@
   > Credit spreads aren’t nearly as tight as they need to be — and that’s bad news for the S&P 500
 - 3.0 | news | 1 sources: WSJ Markets | 2026-12-20 | I Let AI Agents Manage My Portfolio. Here’s How They Did. | https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=rss_markets_main
   > An artificial-intelligence team managed my portfolio for weeks. Many of the trades were busts.
-- 3.0 | news | 1 sources: CNBC Top News | 2026-12-19 | Trump says he wants Fed's Cook out, as Hassett prepares report | https://www.cnbc.com/2026/12/18/trump-says-he-wants-feds-lisa-cook-out-as-hassett-prepares-report.html
-  > The president will "sometime soon" will receive a report with a recommendation on whether to remove the Federal Reserve Governor Lisa Cook.
-- 3.0 | news | 1 sources: CNBC Top News | 2026-12-19 | Anthropic expands Claude safeguards on AI research | https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-research.html
-  > Under the company's new policy, Claude will refuse requests related to pretraining, the first stage of building large language models.
+- 3.0 | news | 1 sources: CNBC Top News | 2026-12-20 | Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027 | https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html
+  > Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.
+- 3.0 | news | 1 sources: WSJ Markets | 2026-12-20 | Trump’s Peace Gambit Raises Fears of a New Russian Sphere of Influence | https://www.wsj.com/finance/investing/trumps-peace-gambit-raises-fears-of-a-new-russian-sphere-of-influence-c97bc4e4?mod=rss_markets_main
+  > Plus, our reporter let AI agents manage her investment portfolio, and see why meatpackers are missing out on America’s protein boom.
 - 1.0 | news | 1 sources: CNBC Top News | 2026-12-19 | Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table | https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html
   > Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.
 - 1.0 | news | 1 sources: CNBC Top News | 2026-12-19 | Gen Zers nearing 30 feel ready to grow up. Will the world let them? | https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html
@@ -85,7 +82,7 @@
 - 1.0 | news | 1 sources: CNBC Top News | 2026-12-19 | You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it | https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html
   > Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes.
 
-## tech (63 stories)
+## tech (51 stories)
 - 4.0 | news | 1 sources: Techmeme | 2026-12-20 | Japanese NAND maker Kioxia agrees to acquire TIP, Toshiba's Philippine SSD assembly plant, for $186M+ to strengthen its supply capacity amid AI-driven demand (Nikkei Asia) | https://www.techmeme.com/261220/p4#a261220p4
   > Nikkei Asia : Japanese NAND maker Kioxia agrees to acquire TIP, Toshiba's Philippine SSD assembly plant, for $186M+ to strengthen its supply capacity amid AI-driven demand — TOKYO — Japan's Kioxia Holdings will acquire Toshiba's semiconductor assembly operations in the Philippines for an estimated 30 billion yen …
 - 3.0 | news | 1 sources: The Verge | 2026-12-19 | The year AI got better, and the backlash got worse | https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review
@@ -107,6 +104,7 @@
   > Anthropic said, "We expect this approach to be unpopular."
 - 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-19 | Don't pay Claude API rates | https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html
   > Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 386 # Comments:…
+  also: https://colinhacks.com/essays/typescript-content-mappers
 - 3.0 | blog | 1 sources: Simon Willison | 2026-12-19 | How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) | https://simonwillison.net/2026/Dec/19/datasette-io/
   > How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) I behind-the-scenes look at how datasette.io runs on top of…
 - 3.0 | news | 1 sources: Techmeme | 2026-12-20 | Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia (Michael Gibney/Fierce Biotech) | https://www.techmeme.com/261220/p8#a261220p8
@@ -116,7 +114,9 @@
 - 3.0 | news | 1 sources: Techmeme | 2026-12-20 | Palo Alto Networks agrees to acquire Israeli startup Clutch Security, which develops tech for mapping and securing AI agents' credentials, reportedly for ~$500M (Meir Orbach/CTech) | https://www.techmeme.com/261220/p3#a261220p3
   > Meir Orbach / CTech : Palo Alto Networks agrees to acquire Israeli startup Clutch Security, which develops tech for mapping and securing AI agents'…
 
-## science (38 stories)
+## science (39 stories)
+- 4.5 | journal | 1 sources: Nature Communications | 2026-12-20 | EIF4A1-dependent translation mediates APOE2-driven synaptic regulation and attenuates Alzheimer’s disease–associated pathways in human neurons | https://www.nature.com/articles/s41467-026-80275-4
+  > Nature Communications, Published online: 20 December 2026; doi:10.1038/s41467-026-80275-4 The APOE2 gene variant protects against Alzheimer’s disease, but how is unclear. Here, the authors show that APOE2 human neurons make more of the translation factor EIF4A1, which curbs excess synapse formation and dampens Alzheimer’s linked pathways
 - 3.0 | news | 1 sources: Phys.org | 2026-12-19 | AI is helping solve famous 'Millennium' math problems—but what are these problems and why do they matter? | https://phys.org/news/2026-12-ai-famous-millennium-math-problems.html
   > A researcher at the AI company Anthropic made a splash in the field of mathematics on Nov. 20, 2026, when he announced he'd used an AI model to solve a famous math problem called the Riemann hypothesis. Similarly, a month earlier, researchers at OpenAI claimed they had used AI to solve the famous Navier-Stokes problem, though mathematicians are still debating whether they've actually solved the…
 - 3.0 | news | 1 sources: Phys.org | 2026-12-19 | First images from Roman telescope foretell bright future | https://phys.org/news/2026-12-images-roman-telescope-bright-future.html
@@ -126,7 +126,7 @@
 - 3.0 | news | 1 sources: Phys.org | 2026-12-20 | Researchers develop new ways to understand binding in complex proteins | https://phys.org/news/2026-12-ways-complex-proteins.html
   > Amyloids, long chains of misfolded proteins associated with diseases like Alzheimer's, clump together to form plaques. These plaques can bind sugars, metals and proteins naturally found in the body, creating amyloid coronas. Rice University's Angel Martí recently published a paper in Biophysical Journal describing an important component of this binding process.
 - 2.5 | journal | 1 sources: Nature | 2026-12-19 | 100 Years of Attenborough: a festive song by Nature | https://www.nature.com/articles/d41586-026-04164-y
-  > Nature, Published online: 19 December 2026; doi:10.1038/d41586-026-04164-y To celebrate the 100th birthday of David Attenborough, this science song showcases the many things that have been named after the naturalist.
+  > Nature, Published online: 19 December 2026; doi:10.1038/d41586-026-04164-y To celebrate the 100th birthday of David Attenborough, this science song showcases…
 - 2.5 | journal | 1 sources: Nature Communications | 2026-12-19 | Physiological viscosity enhances cell metabolism and migration via LAT1/mTORC1 | https://www.nature.com/articles/s41467-026-80752-w
   > Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-80752-w Cell migration is an energy-intensive process regulated by physical…
 - 2.5 | journal | 1 sources: Nature Communications | 2026-12-19 | Hidden mononuclear catalysis within dirhodium(II)/phosphine systems revealing mechanism, active species, and stereoselectivity | https://www.nature.com/articles/s41467-026-80536-2
@@ -135,50 +135,38 @@
   > Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-79419-3 This report describes successful rapid phage therapy guided by…
 - 2.5 | journal | 1 sources: Nature Communications | 2026-12-19 | Selective methanol amination to monomethylamine over cage-based small-pore zeolites | https://www.nature.com/articles/s41467-026-80989-5
   > Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-80989-5 Selective monomethylamine synthesis is challenging in methanol…
-- 2.5 | journal | 1 sources: Science Advances | 2026-12-18 | Subwavelength coherent scaling of high-order nonlinear light generation in bulk monolayer MoS2 thin films | https://www.science.org/doi/abs/10.1126/sciadv.aei0898?af=R
-  > Science Advances, Volume 12, Issue 51, December 2026.
 
-## physics (11 stories)
-- 2.5 | journal | 1 sources: Physical Review Letters | 2026-12-18 | Locality of Quantum Theory Does Not Require Complex Numbers | http://link.aps.org/doi/10.1103/s5z8-5v7x
-  > Author(s): Timothée Hoffreumon and Mischa P. Woods Complex numbers are central to the standard formulation of quantum theory, but whether they are fundamentally necessary remains unsettled. Familiar real formulations reproduce quantum predictions but fail to be representation-local: local physical operations need not correspond to local entities in … [Phys. Rev. Lett. 137, 250201] Published Fri…
-- 2.5 | journal | 1 sources: Physical Review Letters | 2026-12-18 | Quantum Metrology of Mixed States via Purification | http://link.aps.org/doi/10.1103/cwjg-wvd6
-  > Author(s): Sisi Zhou Multiparameter quantum metrology is ubiquitous in physics, yet it remains fundamentally challenging. As reflected by the uncertainty principle, distinct unknown parameters generally cannot be estimated simultaneously at their individual ultimate precision limits. The quantum Cramér-Rao bound (QCRB) … [Phys. Rev. Lett. 137, 250801] Published Fri Dec 18, 2026
-- 2.5 | journal | 1 sources: Physical Review Letters | 2026-12-18 | Generalizable Equivariant Diffusion Models for Non-Abelian Lattice Gauge Theory | http://link.aps.org/doi/10.1103/lhpb-v7q7
-  > Author(s): Gert Aarts, Diaa E. Habibi, Andreas Ipp, David I. Müller, Thomas R. Ranner, Lingxiao Wang, Wei Wang, and Qianteng Zhu We demonstrate that gauge equivariant diffusion models can accurately model the physics of non-Abelian lattice gauge theory using the Metropolis-adjusted annealed Langevin algorithm, as exemplified by computations in two-dimensional U(2) and SU(2) gauge theories. Our…
-- 2.5 | journal | 1 sources: Physical Review Letters | 2026-12-18 | Nuclear Charge Radius of $^{9}\mathrm{Be}$ from Muonic Atom Spectroscopy Using a Microcalorimeter | http://link.aps.org/doi/10.1103/l26q-678g
-  > Author(s): Ofir Eizenberg et al. Researchers have made the most precise measurement to date of the size of a nucleus in a difficult-to-measure region of the periodic table. [Phys. Rev. Lett. 137, 253001] Published Fri Dec 18, 2026
-- 2.5 | journal | 1 sources: Physical Review Letters | 2026-12-18 | Fundamental Limits of Large Momentum Transfer in Optical Lattices | http://link.aps.org/doi/10.1103/rffp-b82t
-  > Author(s): Ashkan Alibabaei, Patrik Mönkeberg, Florian Fitzek, Michael Werner, Alexandre Gauguet, Baptiste Allard, Klemens Hammerer, and Naceur Gaaloul Large-momentum-transfer techniques are instrumental for the next generation of atom interferometers as they significantly improve their sensitivity. State-of-the-art implementations rely on elastic scattering processes from optical lattices such…
-
-## biology (4 stories)
+## biology (16 stories)
+- 6.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-19 | One rule to wire them all: head direction rings and grid tori | https://www.biorxiv.org/content/10.64898/2026.12.18.775151v1?rss=1
+  > Head direction cells and grid cells are held to be the clearest examples of continuous attractors in the mammalian brain, a ring and a torus of population activity. Hallmarks of these attractors appear in young animals before they explore, suggesting that both are established during development rather than learned from the environment. Yet the developmental rules that configure these attractors…
 - 3.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-19 | CRISPR editing efficiency in RHO-associated retinitis pigmentosa depends on dual-AAV architecture and retinal degeneration | https://www.biorxiv.org/content/10.64898/2026.12.18.774786v1?rss=1
   > PURPOSE. RHO-associated autosomal dominant retinitis pigmentosa (adRP) causes progressive photoreceptor degeneration leading to blindness. CRISPR/Cas9-mediated inactivation of the mutant RHO allele is a promising therapeutic approach, but the diversity of RHO mutations makes allele-specific editing impractical at scale. Mutation-independent strategies, combining ablation of both alleles with…
-- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-18 | Higher-order information in brain functional connectivity and its association with cognitive state and adolescent development. | https://www.biorxiv.org/content/10.64898/2026.12.15.774242v1?rss=1
-  > Understanding how the structure of brain activity changes during adolescence promises to provide key insights into the emergence of complex cognition. While considerable work in computational and cognitive neuroscience has gone into modeling these changes, existing approaches based on functional connectivity networks and manifold learning fail to capture the structure of higher-order,…
-- 1.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-19 | De novo designed protein binders for programmable control of biomolecular condensates | https://www.biorxiv.org/content/10.64898/2026.12.18.775121v1?rss=1
-  > Controlling the molecular interactions that drive biomolecular condensation offers opportunities to manipulate cellular organization. Here, we demonstrate how de novo designed protein binders can regulate the assembly and composition of synthetic biomolecular condensates in mammalian cells. Using AI-guided protein design and in silico affinity maturation, we generated binders targeting the…
-- 1.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-19 | Water based hypotonic lysis as a detergent-free alternative to freeze thaw lysis for recombinant adeno-associated virus recovery | https://www.biorxiv.org/content/10.64898/2026.12.18.775361v1?rss=1
-  > Recombinant adeno-associated virus (rAAV) vectors are widely used for gene delivery, yet the complexity of vector production and downstream processing continues to limit their accessibility. Conventional freeze thaw (FT) lysis is commonly used for intracellular vector recovery but requires repeated temperature cycling. Here, we evaluated water-based hypotonic lysis (WH) as a detergent-free…
+- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-20 | EEG Microstate Development in Early Childhood Tracks the Spatial Reorganization of a Maturing Brain Rhythm | https://www.biorxiv.org/content/10.64898/2026.12.18.775182v1?rss=1
+  > EEG microstates, brief periods of quasi-stable scalp topography, are increasingly used to study brain development, but whether their development reflects maturing brain states or the maturing EEG spectrum is unknown. We examined microstates in 1,875 children from the YOUth Cohort Study, recorded during social and nonsocial passive viewing at three visits (mean ages 5.4 months, 10.3 months and 3.6…
+- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-20 | Aging Reshapes Brain Variability Gradients and Their Cognitive-Health Implications in 36,861 Adults | https://www.biorxiv.org/content/10.64898/2026.12.18.775136v1?rss=1
+  > The brain's capacity to flexibly adapt to environmental demands is critical for survival but is highly susceptible to aging. Here, we analyzed resting-state fMRI data from 36,861 participants aged 44-82 years from the UK Biobank to characterize age-related changes in brain connectivity variability using time-varying functional connectivity analysis. We identified two distinct aging-related…
+- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-19 | MEG interference rejection with surface harmonics | https://www.biorxiv.org/content/10.64898/2026.12.18.775153v1?rss=1
+  > Magnetoencephalography (MEG) data are typically preprocessed using model-based interference-rejection techniques such as the signal-space separation (SSS) method. Traditionally, SSS has utilized vector spherical harmonics to construct the internal basis functions that represent the magnetic fields due to neural activity. However, this approach does not necessarily work for MEG sensor arrays based…
+- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-19 | The trans-synaptic transfer of pathological tau in the mouse retinocollicular pathway is SNAP25-dependent | https://www.biorxiv.org/content/10.64898/2026.12.18.775174v1?rss=1
+  > The prion-like propagation of pathological tau along synaptically connected brain regions is a hallmark of Alzheimer's disease and related tauopathies, with…
 
-## health (10 stories)
+## health (7 stories)
 - 3.0 | news | 1 sources: Medical Xpress | 2026-12-19 | Seven small changes that can lead to more restful sleep | https://medicalxpress.com/news/2026-12-small-restful.html
   > Clocking enough hours in bed doesn't guarantee you'll wake up refreshed. How well you sleep matters, too.
 - 3.0 | news | 1 sources: Medical Xpress | 2026-12-20 | Turning physical activity into power for wearable health monitoring | https://medicalxpress.com/news/2026-12-physical-power-wearable-health.html
   > What if exercising could not only improve your health but also generate the electricity needed to monitor it? Researchers led by Distinguished Professor Zong-Hong Lin at National Taiwan University's Department of Biomedical Engineering have developed a wearable sensing system that brings this idea a step closer to reality. The findings are published in Advanced Science.
-- 3.0 | news | 1 sources: Medical Xpress | 2026-12-19 | COVID vaccine protects against new heart-related conditions, lingering symptoms, study finds | https://medicalxpress.com/news/2026-12-covid-vaccine-heart-conditions-lingering.html
-  > A new multinational study published in Global Heart finds that people vaccinated against COVID-19 are less likely to experience severe illness, cardiovascular complications and long COVID.
 - 1.0 | news | 1 sources: Medical Xpress | 2026-12-19 | Scientists engineer ready-to-use T cells that recognize solid tumors in 3 distinct ways | https://medicalxpress.com/news/2026-12-scientists-ready-cells-solid-tumors.html
   > Scientists at the UCLA Broad Stem Cell Research Center have developed an experimental, off-the-shelf T-cell therapy that can recognize cancer in three distinct ways. The approach aims to address a major challenge in treating solid tumors: Cancer cells within a single tumor can display different molecular markers, allowing some to evade targeted therapies. The study was published in the…
 - 1.0 | news | 1 sources: Medical Xpress | 2026-12-19 | Natural antibiotic tackles tuberculosis bacteria by hitting a newfound target | https://medicalxpress.com/news/2026-12-natural-antibiotic-tackles-tuberculosis-bacteria.html
   > Tuberculosis is the deadliest bacterial infectious disease worldwide, and it is caused by mycobacteria. An international research team has discovered a promising natural antibiotic against this disease and deciphered its mechanism of action. The compound could provide a basis for the development of new drugs.
 - 1.0 | news | 1 sources: Medical Xpress | 2026-12-19 | Barriers to health care after liver transplantation may lead to more emergency room visits and hospitalizations | https://medicalxpress.com/news/2026-12-barriers-health-liver-transplantation-emergency.html
-  > Organ transplantation often is a lifesaving and increasingly long-lasting treatment. Ensuring the best possible outcome, however, requires lifelong vigilance…
+  > Organ transplantation often is a lifesaving and increasingly long-lasting treatment. Ensuring the best possible outcome, however, requires lifelong vigilance in the form of routine checkups and testing for signs of rejection or other potential complications.
 - 1.0 | news | 1 sources: Medical Xpress | 2026-12-19 | Global patient data helps AI spot rare genetic disorders more accurately | https://medicalxpress.com/news/2026-12-global-patient-ai-rare-genetic.html
   > Artificial intelligence can assist doctors in diagnosing rare genetic diseases. However, many of the AI systems used for this purpose have so far been…
 - 1.0 | news | 1 sources: Medical Xpress | 2026-12-19 | Three-state pilot study tracks in-person care after people order abortion pills online | https://medicalxpress.com/news/2026-12-state-tracks-person-people-abortion.html
   > Today, the Guttmacher Institute released findings from a pilot study that is part of a major new research initiative, the Online Medication Abortion Study…
 
-## energy (5 stories)
+## energy (6 stories)
 - 3.0 | news | 1 sources: Electrek | 2026-12-19 | Cincinnati, Ohio deploys its first ever battery electric transit bus | https://electrek.co/2026/12/19/cincinnati-ohio-deploys-its-first-ever-battery-electric-transit-bus/
   > The Cincinnati Metro area is entering a new era of public transportation with the deployment of its first battery-electric transit bus. The new buses will be bringing quieter, cleaner transit options to a bus network that serves up millions of passenger trips each year. more…
 - 1.0 | news | 1 sources: Electrek | 2026-12-19 | Oxa NexSys physical AI becomes first to receive TÜV SÜD safety certification | https://electrek.co/2026/12/19/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification/
@@ -190,7 +178,7 @@
 - 1.0 | news | 1 sources: Electrek | 2026-12-20 | Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival | https://electrek.co/2026/12/19/volvo-cars-offloads-factories-in-chengdu-and-ghent-in-struggle-for-survival/
   > Facing down a “critical” existential crisis, Volvo Cars is buying time by transferring control of two major manufacturing facilities to its Chinese partner, Geely, in a pair of restructuring deals valued at a combined $580 million. more…
 
-## space (6 stories)
+## space (5 stories)
 - 1.0 | news | 1 sources: Space.com | 2026-12-19 | SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos) | https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch
   > SpaceX gave one of its competitors a lift today (Dec. 19), launching 24 of Amazon's internet satellites to orbit on a Falcon 9 rocket.
 - 1.0 | news | 1 sources: Space.com | 2026-12-19 | Will we ever be able to accurately predict the northern lights? | https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights
@@ -199,10 +187,10 @@
   > SpaceX has stacked its Starship megarocket ahead of a test flight tomorrow (Dec. 20) that will attempt to recover both of the vehicle's stages.
 - 1.0 | news | 1 sources: Space.com | 2026-12-20 | SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos) | https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch
   > SpaceX fueled up a Super Heavy booster at NASA's Kennedy Space Center on Friday (Dec. 18), part of the prep work for the first-ever Starship launch from Florida.
-- 1.0 | news | 1 sources: Space.com | 2026-12-19 | SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live | https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live
-  > SpaceX plans to launch the 16th test flight of its Starship megarocket on Sunday afternoon (Dec. 20), and you can watch the action live.
+- 1.0 | news | 1 sources: Space.com | 2026-12-20 | Don't miss the Ursid meteor shower peak overnight on Dec. 21-22! Here's what to expect | https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect
+  > The Ursid meteor shower peaks overnight on Dec. 21-22 as Earth plunges through the debris stream from Comet 8P/Tuttle. Here's what you need to know.
 
-## music (62 stories)
+## music (63 stories)
 - 6.0 | news | 1 sources: KVR Audio instruments news | 2026-12-18 | Its Hello Audio releases free Emotional Bansi (AU & VST3) | https://www.kvraudio.com/news/its-hello-audio-releases-free-emotional-bansi-au-and-vst3-70685?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70685
   > Its Hello Audio , an audio software and music production studio based in Lampung, Indonesia, has released Emotional Bansi , a free virtual instrument plugin for Windows and macOS. Emotional Bansi is built from recordings of the bansi, a traditional end-blown bamboo flute from Minangkabau, West Sumatra, and made for film scoring, folk arrangements and contemporary production. It has two modes:…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | Darwin's Cat Loudness Maximizer | https://www.kvraudio.com/product/loudness-maximizer-by-darwins-cat?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42659
@@ -228,23 +216,22 @@
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-19 | Biltroy Audio Biltroy Scope | https://www.kvraudio.com/product/biltroy-scope-by-biltroy-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42649
   > Biltroy Scope measures what a plugin or an entire plugin chain does to your sound and explains it in plain language. Place one instance of Scope before the…
 
-## culture (65 stories)
-- 4.0 | news | 3 sources: Rolling Stone; Japan Today; Variety | 2026-12-19 | ‘Dune: Part Three’ China Advance Screenings Canceled Amid Dalai Lama Controversy | https://variety.com/2026/film/news/dune-part-three-china-previews-canceled-dalai-lama-row-1236978753/
-  > China’s film regulator has halted all promotion for “Dune: Part Three,” according to an industry source, after weekend advance screenings were canceled amid online speculation linking the move to costume designer Jacqueline West’s remarks that star Timothee Chalamet’s look in the film drew on the Dalai Lama. The first round of previews had been scheduled […]
-  also: https://www.rollingstone.com/tv-movies/tv-movie-news/china-cancels-dune-part-three-premiere-designer-dalai-lama-1235680111/ https://japantoday.com/category/entertainment/china-cancels-%27dune-part-three%27-premiere-and-some-screenings
+## culture (58 stories)
 - 3.0 | news | 1 sources: Rolling Stone | 2026-12-19 | ‘Scrubs’ Producer Eric Weinberg Convicted of 11 Felony Counts of Rape and Sexual Assault | https://www.rollingstone.com/tv-movies/tv-movie-news/scrubs-producer-eric-weinberg-convicted-rape-sexual-assault-1235680099/
   > 66-year-old writer and producer faces life in prison after being found guilty of forcible rape, sexual battery and sexual penetration by force
 - 3.0 | news | 1 sources: Mashable | 2026-12-19 | Google AI lead resigns, calls for development slowdown to stop AI Chernobyl | https://mashable.com/tech/google-ai-researcher-resigns-chernobyl
   > Google DeepMind researcher Neel Nanda resigned on the grounds that AI research is proceeding at a dangerous pace.
 - 3.0 | news | 1 sources: Rolling Stone | 2026-12-20 | ‘SNL’ Cold Open: Howard Lutnick Appears Before Senate to Find Out What His Job Is | https://www.rollingstone.com/tv-movies/tv-movie-news/snl-cold-open-howard-lutnick-appears-senate-commerce-secretary-1235680123/
   > Pete Davidson plays the Commerce secretary under fire for the Nvidia scandal
-- 3.0 | news | 1 sources: Mashable | 2026-12-19 | Webb may have caught the universes first stars, and theyre monsters | https://mashable.com/science/nasa-james-webb-space-telescope-first-stars
-  > NASA's James Webb Space Telescope shows the original stars, built from pure Big Bang gas, may fill galaxy Hebe near GN-z11.
-- 3.0 | news | 1 sources: Mashable | 2026-12-19 | Get GPT, Claude, and Gemini in one $27.99 lifetime plan through Dec. 20 | https://mashable.com/tech/dec-19-askanymodel-ai-pro-plan-lifetime-subscription
-  > Get lifetime access to AskAnyModel AI Pro for $27.99 (reg. $499) with code GIFT30 through Dec. 20 and compare up to six AI responses side by side.
-  also: https://mashable.com/tech/dec-19-1minai-advanced-business-plan-lifetime-subscription
+- 3.0 | news | 1 sources: Polygon | 2026-12-20 | 35 Years Later, Jean-Claude Van Damme’s Wildest Double Act Is Free to Watch on Pluto TV | https://www.polygon.com/double-impact-jean-claude-van-damme-streaming-free-december-2026/
+  > Streaming free on Pluto TV, Double Impact features one of Jean-Claude Van Damme's best acting performances and plenty of unintentional comedy.
+- 2.5 | news | 2 sources: Rolling Stone; Japan Today | 2026-12-19 | China cancels ‘Dune: Part Three’ screenings after comments by costume designer on the Dalai Lama | https://japantoday.com/category/entertainment/china-cancels-%27dune-part-three%27-premiere-and-some-screenings
+  > China has canceled some screenings of “Dune: Part Three,” apparently following comments by the film’s costume designer on the Dalai Lama that stirred up controversy. The official account…
+  also: https://www.rollingstone.com/tv-movies/tv-movie-news/china-cancels-dune-part-three-premiere-designer-dalai-lama-1235680111/
+- 1.0 | news | 1 sources: Polygon | 2026-12-19 | My Hero Academia's Next Movie Is Doing Something Very Unexpected | https://www.polygon.com/my-hero-academia-new-movie-original-story/
+  > Kohei Horikoshi is writing an original story for the next My Hero Academia movie
 
-## film (33 stories)
+## film (30 stories)
 - 5.0 | news | 1 sources: Variety | 2026-12-20 | Pete Davidson Returns to ‘SNL’ as Howard Lutnick, Mocks Trump: ‘Once the Epstein Files Are Released, His Privates Will Be Public’ | https://variety.com/2026/tv/news/pete-davidson-snl-howard-lutnick-mocks-trump-1236980437/
   > Pete Davidson has returned to Studio 8H. During the cold open of the Dec. 19 episode of “Saturday Night Live,” Davidson portrayed United States Secretary of Commerce Howard Lutnick discussing Jensen Huang and Nvidia during Dec. 17’s Senate Banking Committee hearing. “I am Howard Lutnick, secretary of commerce, former CEO of Cantor Fitzgerald and the […]
 - 4.0 | news | 1 sources: Variety | 2026-12-19 | Justin Timberlake ‘Didn’t Have Final Cut’ of His Documentary and Wasn’t ‘Happy’ When He First Watched It, Says Director: ‘He Definitely Wanted Some Things Out’ | https://variety.com/2026/music/news/justin-timberlake-final-cut-documentary-wasnt-happy-1236979910/
@@ -254,6 +241,6 @@
 - 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-19 | Scarlett Johansson Signed on for ‘Batman 2’ Because She’d ‘Been Trying’ to Work With Robert Pattinson ‘For a Long Time’ and Said: ‘Maybe This Is Our Moment’ | https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917/
   > While Scarlett Johansson has been tight-lipped about her involvement in “The Batman Part II” thus far, she recently explained that part of the reason she wanted to join the film was because of Robert Pattinson. Speaking with Vanity Fair alongside Adam Driver, with whom she co-stars in “Paper Tiger,” the “Lost in Translation” actress explained […]
   also: https://www.hollywoodreporter.com/movies/movie-news/why-scarlett-johansson-joined-the-batman-2-robert-pattinson-1236780739/
-- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-20 | Timothée Chalamet’s ‘SNL’ Monologue Crashed by Michael B. Jordan, Tina Fey and Jason Momoa; ‘Dune’ Star Recaps Getting ‘Feelings Hurt at The Oscars’ | https://variety.com/2026/tv/news/timothee-chalamets-snl-monologue-michael-b-jordan-tina-fey-1236980439/
-  > Timothée Chalamet opened the last “Saturday Night Live” of 2026 by reliving his highs and lows of the year amid cameos from Michael B. Jordan, Tina Fey and Jason Momoa. “This is my fourth time hosting ‘SNL,’ and man, so much has happened since the last time I was here,” Chalamet said from the Studio […]
-  also: https://www.hollywoodreporter.com/tv/tv-news/timothee-chalamet-snl-ballet-opera-michael-b-jordan-tina-fey-1236780797/
+- 2.5 | news | 2 sources: Variety; IndieWire | 2026-12-20 | Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F—ing Die’ | https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/
+  > Timothée Chalamet closed out his latest “Saturday Night Live” hosting gig with a surprise rally against artificial intelligence and demand for guardrails on the technology. “Hey, I want to say one thing,” Chalamet said while surrounded by the “SNL” cast, musical guest Charli XCX, and his “Dune: Part Three” co-stars Anya Taylor-Joy and Jason Momoa. […]
+  also: https://www.indiewire.com/news/general-news/timothee-chalamet-guardrails-ai-snl-1235238315/

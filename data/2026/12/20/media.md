@@ -1,4 +1,4 @@
-# media — 2026-12-20 (Tokyo) — 35 items
+# media — 2026-12-20 (Tokyo) — 36 items
 # kind | source | published | title | link
 
 - news | Billboard | 2026-12-19 | Goyo Nurtures the Next Generation of Colombian Musicians & More Uplifting Moments in Latin Music | https://www.billboard.com/music/latin/goyo-nurtures-next-gen-colombian-musicians-uplifting-moments-1236410183/
@@ -6,6 +6,7 @@
 - news | Billboard | 2026-12-19 | Alex Isley Talks Family Legacy & Singing Mariah Carey’s ‘Vision of Love’ at Age 3 Before Forging ‘My Own Path’ | https://www.billboard.com/music/rb-hip-hop/alex-isley-family-legacy-grammy-nomination-interview-1236410845/
 - news | Billboard | 2026-12-20 | Timothée Chalamet & Charli xcx on ‘SNL’: How to Watch ‘Saturday Night Live’s’ Christmas Episode Online Free | https://www.billboard.com/culture/product-recommendations/watch-snl-2026-timothee-chalamet-charli-xcx-live-online-free-1236410215/
 - news | Billboard | 2026-12-20 | Yelawolf on ‘45,’ Creative Freedom and the Art of Not Saying Too Much | https://www.billboard.com/music/rb-hip-hop/yelawolf-45-album-interview-1236410759/
+- news | Billboard | 2026-12-20 | Charli xcx Performs ‘Camera,’ ‘Wall of Sound’ & ‘House’ on ‘SNL’ | https://www.billboard.com/music/pop/charli-xcx-snl-performance-timothee-chalamet-december-2026-1236410883/
 - news | Deadline | 2026-12-19 | Channing Wilroy Dies: John Waters ‘Dreamlander’ Who Appeared In ‘Pink Flamingos’, ‘Female Trouble’ & Others Was 86 | https://deadline.com/2026/12/channing-wilroy-dead-1237254944/
 - news | Deadline | 2026-12-19 | Sandra Bullock Rules: ‘While You Were Sleeping’ Is A Christmas Movie | https://deadline.com/2026/12/sandra-bullock-while-you-were-sleeping-christmas-movie-1237254957/
 - news | Deadline | 2026-12-19 | ‘Dune 3’ China Controversy: Denis Villeneuve No Longer Traveling As Beijing Premiere & Press Are Canceled | https://deadline.com/2026/12/dune-3-china-ban-1237254423/

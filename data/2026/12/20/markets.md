@@ -1,4 +1,4 @@
-# markets — 2026-12-20 (Tokyo) — 14 items
+# markets — 2026-12-20 (Tokyo) — 27 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-19 | Gen Zers nearing 30 feel ready to grow up. Will the world let them? | https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html
@@ -9,9 +9,22 @@
 - news | CNBC Top News | 2026-12-19 | From market rout to rally: How we navigated Wall Street's wild week in stocks | https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html
 - news | CNBC Top News | 2026-12-19 | Vance pitches populist message to divided young conservatives as 2028 race heats up | https://www.cnbc.com/2026/12/19/vance-young-conservatives.html
 - news | CNBC Top News | 2026-12-19 | Police arrest hundreds as anti-government protests erupt across France amid Christmas rush | https://www.cnbc.com/2026/12/19/france-anti-government-protests.html
+- news | CNBC Top News | 2026-12-20 | Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent | https://www.cnbc.com/2026/12/20/netanyahu-calls-for-toppling-of-eisenkots-government-amid-protests.html
+- news | CNBC Top News | 2026-12-20 | Senate blocks defense policy bill; approves FISA renewal | https://www.cnbc.com/2026/12/20/senate-blocks-defense-policy-bill-approves-fisa-renewal.html
+- news | CNBC Top News | 2026-12-20 | Congress approves sweeping overhaul of college sports, sending it to Trump | https://www.cnbc.com/2026/12/20/congress-approves-sweeping-overhaul-of-college-sports.html
+- news | CNBC Top News | 2026-12-20 | New Berkshire buys push its Delta stake above 10% | https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html
+- news | CNBC Top News | 2026-12-20 | Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027 | https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html
+- news | CNBC Top News | 2026-12-20 | Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027 | https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html
+- news | CNBC Top News | 2026-12-20 | Running shoes are booming. Wall Street isn't sold | https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html
+- news | CNBC Top News | 2026-12-20 | Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say | https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html
+- news | CNBC Top News | 2026-12-20 | I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most neglect | https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html
+- news | CNBC Top News | 2026-12-20 | Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says | https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html
 - news | MarketWatch Top Stories | 2026-12-19 | Why this bond-market indicator suggests the stock market’s selloff has further to go | https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-19 | The economy is beset by high inflation and an AI backlash. Will the new year be better? | https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-19 | Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money | https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-19 | Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning. | https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-19 | My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object? | https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-20 | Stocks just surged out of correction territory — why that’s actually bad news for the bulls | https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-20 | I Let AI Agents Manage My Portfolio. Here’s How They Did. | https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-20 | Nike’s Comeback Remains a Shot in the Dark | https://www.wsj.com/business/retail/nikes-comeback-remains-a-shot-in-the-dark-a8204beb?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-20 | Trump’s Peace Gambit Raises Fears of a New Russian Sphere of Influence | https://www.wsj.com/finance/investing/trumps-peace-gambit-raises-fears-of-a-new-russian-sphere-of-influence-c97bc4e4?mod=rss_markets_main

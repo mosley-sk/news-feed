@@ -1,9 +1,11 @@
-# tech — 2026-12-20 (Tokyo) — 48 items
+# tech — 2026-12-20 (Tokyo) — 61 items
 # kind | source | published | title | link
 
 - news | Ars Technica | 2026-12-19 | Review: With Dune Part III, we have a sci-fi trilogy for the ages | https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/
+- news | Ars Technica | 2026-12-20 | What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer. | https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/
 - news | Hacker News (200+ points) | 2026-12-16 | ADHD Simulator | https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html
 - news | Hacker News (200+ points) | 2026-12-17 | UWS woman still lives with 2 turtles she saved from soup in 1975 | https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her
+- news | Hacker News (200+ points) | 2026-12-18 | FLAME: Modified LAME MP3 encoder | https://github.com/marcoarment/flame
 - news | Hacker News (200+ points) | 2026-12-18 | Notes from atop the A.I. summit | https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm
 - news | Hacker News (200+ points) | 2026-12-18 | City Wikis could make the internet kinda fun again | https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again
 - news | Hacker News (200+ points) | 2026-12-19 | Gitlab.com now supports post-quantum SSH keys | https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/
@@ -20,6 +22,7 @@
 - news | Hacker News (200+ points) | 2026-12-20 | The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q | https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture
 - news | Hacker News (200+ points) | 2026-12-20 | Claudnt: A chatbot that refuses every request | https://www.daniellitt.com/research-preview/
 - news | Hacker News (200+ points) | 2026-12-20 | Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s | https://compute.cheap/models/deepseek-v4-1-flash
+- news | Hacker News (200+ points) | 2026-12-20 | TypeScript's new Content Mapper API is a big deal | https://colinhacks.com/essays/typescript-content-mappers
 - news | IEEE Spectrum | 2026-12-19 | California Compels Big Tech to Label Media to Reveal Deepfakes | https://spectrum.ieee.org/california-deepfake-law
 - blog | Simon Willison | 2026-12-19 | Quoting Maciej Cegłowski | https://simonwillison.net/2026/Dec/19/maciej-ceglowski/
 - blog | Simon Willison | 2026-12-19 | How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) | https://simonwillison.net/2026/Dec/19/datasette-io/
@@ -45,7 +48,17 @@
 - news | Techmeme | 2026-12-20 | Germany-based energy and environmental commodities marketplace Enmacc raised €75M led by Sixth Street; Enmacc lets users deploy AI agents to arrange trades (Charles Gorrivan/Bloomberg) | https://www.techmeme.com/261220/p7#a261220p7
 - news | Techmeme | 2026-12-20 | Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia (Michael Gibney/Fierce Biotech) | https://www.techmeme.com/261220/p8#a261220p8
 - news | Techmeme | 2026-12-20 | S&P Global: 60% to 80% of data centers in India, Asia's second-largest data center market, could face high water stress this decade, as public backlash grows (Financial Times) | https://www.techmeme.com/261220/p9#a261220p9
+- news | Techmeme | 2026-12-20 | A look at the Chan Zuckerberg Initiative's Biohub, which released an open-source "world model of protein biology" in May to advance AI-driven medical research (Harry McCracken/Fast Company) | https://www.techmeme.com/261220/p10#a261220p10
+- news | The Register | 2026-12-20 | Go vs. Rust: PlanetScale programmer helps you pick your poison | https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840
 - news | The Verge | 2026-12-19 | Of course AI can’t make GTA VI | https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games
 - news | The Verge | 2026-12-19 | It sure looks like LG tried to cheat on TV benchmarks earlier this year | https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware
 - news | The Verge | 2026-12-19 | The Verge’s 2026 holiday gift guide for kids | https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026
 - news | The Verge | 2026-12-19 | The year AI got better, and the backlash got worse | https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review
+- news | The Verge | 2026-12-20 | OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics | https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem
+- news | The Verge | 2026-12-20 | The US is supercharging car dependency | https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit
+- news | Wired | 2026-12-20 | I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up | https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/
+- news | Wired | 2026-12-20 | 10 Best Coffee Subscriptions (2026), Tested by Caffeine Hounds | https://www.wired.com/story/best-coffee-subscription/
+- news | Wired | 2026-12-20 | The Best Aer Deals (2026): 15% Off Travel Backpacks, Slings, and More | https://www.wired.com/story/best-aer-deals-december-2026/
+- news | Wired | 2026-12-20 | The US Has a Poop Problem, and Congress Just Made It Worse | https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/
+- news | Wired | 2026-12-20 | This Screen-Free Digital Camera Makes It Painless to Print Photos | https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/
+- news | Wired | 2026-12-20 | The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models | https://www.wired.com/story/best-atandt-iphone-deal/

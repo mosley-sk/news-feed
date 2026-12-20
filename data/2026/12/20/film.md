@@ -1,7 +1,8 @@
-# film — 2026-12-20 (Tokyo) — 32 items
+# film — 2026-12-20 (Tokyo) — 33 items
 # kind | source | published | title | link
 
 - news | IndieWire | 2026-12-19 | Do You Really Need to See ‘Dune: Part Three’ in IMAX 70mm? | https://www.indiewire.com/features/craft/dune-part-three-formats-compared-imax-70-mm-1235238282/
+- news | IndieWire | 2026-12-20 | Timothée Chalamet Calls for ‘Guardrails’ on AI During Fiery ‘SNL’ Speech: ‘We All Don’t Want to F***ing Die’ | https://www.indiewire.com/news/general-news/timothee-chalamet-guardrails-ai-snl-1235238315/
 - news | The Hollywood Reporter | 2026-12-19 | Clive Owen Unpacks the Ending of ‘The Murder of JonBenét Ramsey’ Netflix Series: “We Don’t Know What Happened” | https://www.hollywoodreporter.com/tv/tv-features/the-murder-of-jonbenet-ramsey-netflix-clive-owen-interview-1236780590/
 - news | The Hollywood Reporter | 2026-12-19 | How a Two-Line Audition Led Jamie Roy to His Leading Man Turn in ‘Outlander: Blood of My Blood’ | https://www.hollywoodreporter.com/tv/tv-features/jamie-roy-outlander-blood-of-my-blood-interview-1236780141/
 - news | The Hollywood Reporter | 2026-12-19 | The Question Marvel Must Ask Itself Now | https://www.hollywoodreporter.com/movies/movie-features/the-question-marvel-must-ask-itself-now-1236780385/

@@ -1,4 +1,4 @@
-# science — 2026-12-20 (Tokyo) — 29 items
+# science — 2026-12-20 (Tokyo) — 39 items
 # kind | source | published | title | link
 
 - journal | Nature | 2026-12-19 | 100 Years of Attenborough: a festive song by Nature | https://www.nature.com/articles/d41586-026-04164-y
@@ -11,6 +11,15 @@
 - journal | Nature Communications | 2026-12-20 | Deep learning framework for predicting fumarate hydratase deficient renal cell carcinoma from whole slide images | https://www.nature.com/articles/s41467-026-80959-x
 - journal | Nature Communications | 2026-12-20 | Contrasting effects of maternal natural killer cell receptor genotypes on preeclampsia risk in Ugandan women | https://www.nature.com/articles/s41467-026-80490-z
 - journal | Nature Communications | 2026-12-20 | Nitrogen trifluoride as an effective and broadly applicable reaction gas for in situ beta-decay geochronology | https://www.nature.com/articles/s41467-026-81268-z
+- journal | Nature Communications | 2026-12-20 | MACE-MDP: a general dipole and polarizability model for organic molecules and materials | https://www.nature.com/articles/s41467-026-80460-5
+- journal | Nature Communications | 2026-12-20 | Catalytic Z -Selective Alkyne Semi-Hydrogenation Enabled by Scandium/Phosphorus Cooperation | https://www.nature.com/articles/s41467-026-80847-4
+- journal | Nature Communications | 2026-12-20 | Polymeric electron donor-acceptor complex-catalysis | https://www.nature.com/articles/s41467-026-80604-7
+- journal | Nature Communications | 2026-12-20 | Caloric restriction extends reproductive lifespan through DUB-associated proteome remodeling in oocytes | https://www.nature.com/articles/s41467-026-80807-y
+- journal | Nature Communications | 2026-12-20 | Human EXO1 facilitates APE2-mediated processing of single-strand breaks at genome-embedded ribonucleotides | https://www.nature.com/articles/s41467-026-80546-0
+- journal | Nature Communications | 2026-12-20 | EIF4A1-dependent translation mediates APOE2-driven synaptic regulation and attenuates Alzheimer’s disease–associated pathways in human neurons | https://www.nature.com/articles/s41467-026-80275-4
+- journal | Nature Communications | 2026-12-20 | Nuclear pH sensing by TFEB condensate interfaces governs autophagy-lysosome flux | https://www.nature.com/articles/s41467-026-80808-x
+- news | New Scientist | 2026-12-20 | The 5 best sci-fi films of 2026 – including an unexpectedly child-friendly entrant | https://www.newscientist.com/article/2604586-the-5-best-sci-fi-films-of-2026-including-an-unexpectedly-child-friendly-entrant/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- journal | PNAS | 2026-12-08 | G proteins of the G12 family function as key regulators of the activity of mouse AgRP neurons | https://www.pnas.org/doi/abs/10.1073/pnas.2625707123?af=R
 - news | Phys.org | 2026-12-19 | Targeted litter fell after Canada's plastic ban, but researchers say bigger problems remain | https://phys.org/news/2026-12-litter-fell-canada-plastic-bigger.html
 - news | Phys.org | 2026-12-19 | Accidental discovery leads to a flu test that uses an airborne signal | https://phys.org/news/2026-12-accidental-discovery-flu-airborne.html
 - news | Phys.org | 2026-12-19 | AI is helping solve famous 'Millennium' math problems—but what are these problems and why do they matter? | https://phys.org/news/2026-12-ai-famous-millennium-math-problems.html
@@ -29,4 +38,5 @@
 - news | Phys.org | 2026-12-19 | Surviving is not thriving: A perspective on Earth's oxygenation | https://phys.org/news/2026-12-surviving-perspective-earth-oxygenation.html
 - news | Phys.org | 2026-12-20 | Researchers develop new ways to understand binding in complex proteins | https://phys.org/news/2026-12-ways-complex-proteins.html
 - news | Phys.org | 2026-12-20 | Digital transformation together with eco-innovation improves company productivity | https://phys.org/news/2026-12-digital-eco-company-productivity.html
+- news | Phys.org | 2026-12-20 | New research uncovers hidden steps in breaking down 'forever chemicals' | https://phys.org/news/2026-12-uncovers-hidden-chemicals.html
 - journal | Science Advances | 2026-12-18 | Subwavelength coherent scaling of high-order nonlinear light generation in bulk monolayer MoS2 thin films | https://www.science.org/doi/abs/10.1126/sciadv.aei0898?af=R

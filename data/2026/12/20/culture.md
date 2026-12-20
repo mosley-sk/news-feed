@@ -1,4 +1,4 @@
-# culture — 2026-12-20 (Tokyo) — 40 items
+# culture — 2026-12-20 (Tokyo) — 68 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-19 | 10 Dreo space heater deals to shop in Amazons Super Saturday sale | https://mashable.com/life/best-amazon-super-saturday-dreo-heater-deals-2026
@@ -17,6 +17,23 @@
 - news | Mashable | 2026-12-20 | Wordle today: Answer, hints for December 20, 2026 | https://mashable.com/entertainment/wordle-today-answer-december-20-2026
 - news | Mashable | 2026-12-20 | Today’s the last day to own MS Office 2021 Pro for just $29.97 | https://mashable.com/tech/dec-20-microsoft-office-professional-2021-for-windows-lifetime-license
 - news | Mashable | 2026-12-20 | Hurdle hints and answers for December 20, 2026 | https://mashable.com/entertainment/hurdle-hints-answers-december-20-2026
+- news | Mashable | 2026-12-20 | Krillion answers today: One in a Krillion questions, answers for Dec. 20, 2026 | https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-20-2026
+- news | Mashable | 2026-12-20 | How to watch Ravens vs. Steelers in the NFL for free online | https://mashable.com/entertainment/ravens-steelers-nfl-2026-live-stream-for-free
+- news | Mashable | 2026-12-20 | How to watch Broncos vs. Raiders in the NFL online for free | https://mashable.com/entertainment/broncos-raiders-2026-nfl-live-stream-for-free
+- news | Mashable | 2026-12-20 | How to watch Deportivo vs. Real Madrid online for free | https://mashable.com/entertainment/deportivo-real-madrid-la-liga-2026-live-stream-for-free
+- news | Mashable | 2026-12-20 | How to watch Jaguars vs. Texans in the NFL online for free | https://mashable.com/entertainment/jaguars-texans-nfl-2026-live-stream-for-free
+- news | Mashable | 2026-12-20 | How to watch Cowboys vs. Rams in the NFL online for free | https://mashable.com/entertainment/cowboys-rams-nfl-2026-live-stream-for-free
+- news | Mashable | 2026-12-20 | How to watch Browns vs. Giants in the NFL online for free | https://mashable.com/entertainment/browns-giants-2026-nfl-live-stream-for-free
+- news | Mashable | 2026-12-20 | 50+ last-minute Amazon Super Sunday deals on Apple, Kindles, streaming, and more | https://mashable.com/tech/best-last-minute-christmas-amazon-super-sundayy-deals-2026-clone
+- news | Mashable | 2026-12-20 | The best Apple deals in Amazons Super Sunday sale: AirPods, Apple Watches, and more with fast delivery | https://mashable.com/tech/best-last-minute-christmas-amazon-super-sunday-apple-deals-2026
+- news | Mashable | 2026-12-20 | The 19 best last-minute tech deals in Amazons Super Sunday sale that will arrive in time for Christmas | https://mashable.com/tech/best-last-minute-christmas-amazon-super-sunday-tech-deals-2026
+- news | Mashable | 2026-12-20 | The best last-minute deals on Pokémon: 30th Celebration, Mega Forces Tins, Ascended Heroes, Lego, and more | https://mashable.com/life/best-last-minute-christmas-amazon-super-sunday-pokemon-deals-2026-clone
+- news | Mashable | 2026-12-20 | Robert Pattinson has out-freaked himself | https://mashable.com/entertainment/dune-part-three-robert-pattinson-scytale-freak
+- news | Mashable | 2026-12-20 | $104.99 keeps your documentary watchlist streaming for life | https://mashable.com/tech/dec-20-curiosity-stream-standard-plan-lifetime-subscription
+- news | Mashable | 2026-12-20 | The best HBO Max deals and bundles in December 2026 | https://mashable.com/entertainment/best-hbo-max-deals-december-2026
+- news | Mashable | 2026-12-20 | Does Pedro Pascal die in this? Well tell you! | https://mashable.com/article/does-pedro-pascal-die
+- news | Mashable | 2026-12-20 | All the Marvel Cinematic Universe movies, ranked worst to best | https://mashable.com/article/marvel-cinematic-universe-movies-ranked-worst-best
+- news | Mashable | 2026-12-20 | The best Kindles of 2026: We tested Amazon’s new e-readers to find the winners | https://mashable.com/tech/best-kindles-tested-2026
 - news | Polygon | 2026-12-19 | Quentin Tarantino’s Most Iconic Movie Is About to Disappear From Streaming | https://www.polygon.com/pulp-fiction-leaving-paramount-plus-december-2026/
 - news | Polygon | 2026-12-19 | 5 Best Team-Ups in 'Avengers: Doomsday,' Ranked | https://www.polygon.com/5-best-team-ups-in-avengers-doomsday/
 - news | Polygon | 2026-12-19 | Amber Glenn is serious about Magic: The Gathering | Shelf Quest | https://www.polygon.com/video/amber-glenn-is-serious-about-magic-the-gathering-shelf-quest/
@@ -34,6 +51,15 @@
 - news | Polygon | 2026-12-20 | Pokémon Free-To-Play Game Officially Shutting Down in 2027 | https://www.polygon.com/pokemon-unite-shutting-down-2027/
 - news | Polygon | 2026-12-20 | 10 Greatest Biographies That Read Like Page-Turning Novels | https://www.polygon.com/best-biographies-page-turners/
 - news | Polygon | 2026-12-20 | 8 Near-Perfect Fantasy Miniseries That Hook You in the First Episode | https://www.polygon.com/fantasy-miniseries-that-hook-you-in-the-first-episode/
+- news | Polygon | 2026-12-20 | Review: Brandon Sanderson’s New Epic Fantasy Novel Ditches LOTR for ACOTAR | https://www.polygon.com/fires-of-december-brandon-sanderson-review/
+- news | Polygon | 2026-12-20 | Jason Statham's 10/10 Action Thriller Officially Scores New Streaming Home Ahead of Sequel | https://www.polygon.com/the-beekeeper-jason-statham-perfect-action-movie-free-on-tubi/
+- news | Polygon | 2026-12-20 | 'Avengers: Doomsday' Hides a Dark Marvel Comics Clue About the Fantastic Four | https://www.polygon.com/avengers-doomsday-fantastic-four-malice-explained/
+- news | Polygon | 2026-12-20 | 6 Elite Fantasy Books that Defined the 2000s | https://www.polygon.com/fantasy-books-defined-the-2000s/
+- news | Polygon | 2026-12-20 | 35 Years Later, Jean-Claude Van Damme’s Wildest Double Act Is Free to Watch on Pluto TV | https://www.polygon.com/double-impact-jean-claude-van-damme-streaming-free-december-2026/
+- news | Polygon | 2026-12-20 | 5 Biggest Changes the Denis Villeneuve Sci-Fi Sequel Makes to Dune Messiah | https://www.polygon.com/dune-part-three-changes-dune-messiah/
+- news | Polygon | 2026-12-20 | When EVERYTHING about your game is a secret | https://www.polygon.com/video/when-everything-about-your-game-is-a-secret/
+- news | Polygon | 2026-12-20 | Rush Of Ikorr Is Kicking Off 2027 With A Closed Beta For Its All-New Digital Experience | https://www.polygon.com/rush-of-ikorr-dxp-beta-january-1-2027/
+- news | Polygon | 2026-12-20 | Sony Just Gave Us the Best Christmas Present: No PS6 | https://www.polygon.com/patch-notes-ps6-sony-delay-holiday-2026/
 - news | Rolling Stone | 2026-12-19 | Best Documentaries of 2026 | https://www.rollingstone.com/tv-movies/tv-movie-lists/best-documentaries-2026-1235663910/
 - news | Rolling Stone | 2026-12-19 | Iowa vs. Tennessee Livestream: How to Watch the CFP Game Online Free | https://www.rollingstone.com/tv-movies/tv-movie-news/stream-iowa-tennessee-cfp-game-online-free-2026-1235677443/
 - news | Rolling Stone | 2026-12-19 | ‘Scrubs’ Producer Eric Weinberg Convicted of 11 Felony Counts of Rape and Sexual Assault | https://www.rollingstone.com/tv-movies/tv-movie-news/scrubs-producer-eric-weinberg-convicted-rape-sexual-assault-1235680099/
@@ -41,3 +67,5 @@
 - news | Rolling Stone | 2026-12-19 | Watch Gracie Abrams Perform Surprise Songs ‘Brush Fire,’ ‘Feels Like’ in Los Angeles | https://www.rollingstone.com/music/music-news/gracie-abrams-performs-surprise-brush-fire-feels-like-l-a-1235680114/
 - news | Rolling Stone | 2026-12-20 | ‘SNL’ Cold Open: Howard Lutnick Appears Before Senate to Find Out What His Job Is | https://www.rollingstone.com/tv-movies/tv-movie-news/snl-cold-open-howard-lutnick-appears-senate-commerce-secretary-1235680123/
 - news | Rolling Stone | 2026-12-20 | SNL’s Tucker Carlson Rages at ‘Anti-Capitalist Person of Color’: The Grinch | https://www.rollingstone.com/tv-movies/tv-movie-news/snl-weekend-update-tucker-carlson-rages-christmas-grinch-1235680121/
+- news | Rolling Stone | 2026-12-20 | ‘SNL’: Timothée Chalamet’s SoundCloud Rapper’s Acting Career Takes Off Disturbingly Quickly | https://www.rollingstone.com/tv-movies/tv-movie-news/snl-timothee-chalamet-soundcloud-rapper-acting-pete-davidson-colman-domingo-1235680125/
+- news | Rolling Stone | 2026-12-20 | ‘SNL’: Watch Charli XCX Perform ‘Camera,’ Medley from ‘Wuthering Heights’ | https://www.rollingstone.com/music/music-news/snl-watch-charli-xcx-perform-camera-medley-wuthering-heights-1235680102/
