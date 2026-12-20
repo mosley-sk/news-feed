@@ -1,4 +1,4 @@
-# music — 2026-12-20 (Tokyo) — 84 items
+# music — 2026-12-20 (Tokyo) — 88 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-19 | Mad Filter 2 adds a step sequencer and goes FREE for Christmas | https://bedroomproducersblog.com/2026/12/19/mad-filter-2-free/
@@ -81,6 +81,10 @@
 - news | KVR new plugins & apps | 2026-12-20 | B2K Vekt Pulse 2.0 | https://www.kvraudio.com/product/vekt-pulse-2-0-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42673
 - news | KVR new plugins & apps | 2026-12-20 | Darwin's Cat Catpit Amp | https://www.kvraudio.com/product/catpit-amp-by-darwins-cat?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42674
 - news | KVR new plugins & apps | 2026-12-20 | TheForest Frambuesa PRO | https://www.kvraudio.com/product/frambuesa-pro-by-theforest?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42675
+- news | KVR new plugins & apps | 2026-12-20 | TripperMusic TripperWarper – Bend Time with a Granular Warp Effect ! | https://www.kvraudio.com/product/tripperwarper-bend-time-with-a-granular-warp-effect-by-trippermusic?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42676
+- news | KVR new plugins & apps | 2026-12-20 | FMR-Labs Bulb Mourner | https://www.kvraudio.com/product/bulb-mourner-by-fmr-labs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42677
+- news | KVR new plugins & apps | 2026-12-20 | TheForest Pino AB | https://www.kvraudio.com/product/pino-ab-by-theforest?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42678
+- news | KVR new plugins & apps | 2026-12-20 | TheForest Romero | https://www.kvraudio.com/product/romero-by-theforest?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42679
 - news | MusicRadar | 2026-12-19 | “The versatility of the EAD is extremely impressive, with applications across the board”: Yamaha EAD20 review | https://www.musicradar.com/drums/drum-gear/yamaha-ead20-review
 - news | MusicRadar | 2026-12-20 | 10 moments that rocked guitar in 2026 | https://www.musicradar.com/guitars/10-moments-that-rocked-guitar-in-2026-joe-bonamassa-fell-in-love-with-a-digital-amp-fender-fell-out-with-everyone-and-the-bluegrass-x-death-metal-collab-officially-became-a-thing
 - news | Pitchfork album reviews | 2026-12-20 | Veedon Fleece | https://pitchfork.com/reviews/albums/van-morrison-veedon-fleece/

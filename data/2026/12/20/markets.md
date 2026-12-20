@@ -1,4 +1,4 @@
-# markets — 2026-12-20 (Tokyo) — 27 items
+# markets — 2026-12-20 (Tokyo) — 30 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-19 | Gen Zers nearing 30 feel ready to grow up. Will the world let them? | https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html
@@ -19,12 +19,15 @@
 - news | CNBC Top News | 2026-12-20 | Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say | https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html
 - news | CNBC Top News | 2026-12-20 | I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most neglect | https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html
 - news | CNBC Top News | 2026-12-20 | Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says | https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html
+- news | CNBC Top News | 2026-12-20 | Nearly half of U.S. workers couldn’t cover 3 months of bills if they lost their job—but you may have to save less than you think, says expert | https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html
 - news | MarketWatch Top Stories | 2026-12-19 | Why this bond-market indicator suggests the stock market’s selloff has further to go | https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-19 | The economy is beset by high inflation and an AI backlash. Will the new year be better? | https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-19 | Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money | https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-19 | Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning. | https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-19 | My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object? | https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-20 | Stocks just surged out of correction territory — why that’s actually bad news for the bulls | https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-20 | Can stocks pull off a Christmas miracle like we haven’t seen in 18 years? | https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-20 | I Let AI Agents Manage My Portfolio. Here’s How They Did. | https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-20 | Nike’s Comeback Remains a Shot in the Dark | https://www.wsj.com/business/retail/nikes-comeback-remains-a-shot-in-the-dark-a8204beb?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-20 | Trump’s Peace Gambit Raises Fears of a New Russian Sphere of Influence | https://www.wsj.com/finance/investing/trumps-peace-gambit-raises-fears-of-a-new-russian-sphere-of-influence-c97bc4e4?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-20 | A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo | https://www.wsj.com/finance/a-crypto-billionaires-sudden-death-has-left-his-fortune-and-company-in-limbo-76f97229?mod=rss_markets_main

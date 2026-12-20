@@ -1,10 +1,10 @@
 # Candidates — 2026-12-20 (Tokyo) — last 24h
-# 605 items collected, 592 after mutes, 525 distinct stories; top stories per section below.
+# 620 items collected, 607 after mutes, 538 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (166 stories)
+## world (171 stories)
 - 6.0 | news | 3 sources: France 24; Japan Today; The Guardian World | 2026-12-20 | Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured | https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured
   > Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ Israel protests - latest updates The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturday night against him and his government, vowing not to give in. “We will not surrender to violence,” Eisenkot said on…
   also: https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire
@@ -23,18 +23,16 @@
 - 4.0 | news | 3 sources: New York Times World; France 24; CNBC Top News | 2026-12-20 | Eisenkot Vows No ‘Surrender’ as Israeli Protests Turn Violent Again | https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html
   > Right-wing activists against the new government of Gadi Eisenkot clashed with the police. Since losing power, Benjamin Netanyahu has urged supporters onto the…
   also: https://www.france24.com/en/israel-pm-vows-no-surrender-after-violent-anti-government-protests https://www.cnbc.com/2026/12/20/netanyahu-calls-for-toppling-of-eisenkots-government-amid-protests.html
+- 4.0 | news | 1 sources: Al Jazeera | 2026-12-20 | US border security chief vows to ramp up ICE arrests next year | https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss
+  > US ‘border czar’ Tom Homan has vowed to intensify the ICE-led immigration crackdown in the new year.
 - 3.0 | news | 1 sources: The Guardian World | 2026-12-19 | Burnham demands anonymous briefings against King Charles ‘stop immediately’ | https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately
   > PM resists call for ‘leak inquiry’ after government sources quoted criticising king’s intervention over proposals for Lords reform Andy Burnham has said…
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-19 | Spotify Wrapped: How much does it know about you? | https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss
   > How Spotify Wrapped turned personal listening data into a global marketing phenomenon.
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-20 | 5.7 magnitude earthquake hits eastern Turkiye | https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss
   > Surveillance footage captured the moment a 5.7 magnitude earthquake struck Turkiye's Van province Sunday morning.
-- 2.5 | news | 2 sources: BBC World; The Guardian World | 2026-12-19 | Ukraine charges man over Kyiv car bomb that killed military commander | https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander
-  > Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia Ukraine’s security service has charged a…
-  also: https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss
-- 2.5 | news | 2 sources: Al Jazeera; Japan Today | 2026-12-19 | 5 killed, scores hurt after Bangladesh security forces clash with supporters of ex-leader Hasina | https://japantoday.com/category/world/5-killed-scores-hurt-after-bangladesh-security-forces-clash-with-supporters-of-ex-leader-hasina
-  > Security forces clashed with supporters of ousted Bangladeshi leader Sheikh Hasina on Saturday, leaving at least five people dead and more than 60 injured,…
-  also: https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss
+- 3.0 | news | 1 sources: NPR World | 2026-12-20 | Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine | https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine
+  > Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end…
 
 ## japan (59 stories)
 - 4.0 | news | 3 sources: Japan Today; The Japan Times; Al Jazeera | 2026-12-19 | Wawrinka bids farewell to tennis with one last backhand | https://japantoday.com/category/sports/wawrinka-bids-farewell-to-tennis-with-one-last-backhand
@@ -60,7 +58,7 @@
   > The Trump administration moved to advance nearly $7 billion in weapons, mostly offensive arms, to Israel despite opposition from some senior congressional…
   also: https://www.japantimes.co.jp/news/2026/12/20/world/politics/trump-israel-us-arms-deal/
 
-## markets (25 stories)
+## markets (28 stories)
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-19 | The resilient S&P 500 is about to pull off a feat this year that it's never done before | https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html
   > "Stabilization in an a abnormal and resilient market" is the takeaway from the market this week, said Joe Terranova.
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-19 | The economy is beset by high inflation and an AI backlash. Will the new year be better? | https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories
@@ -82,7 +80,7 @@
 - 1.0 | news | 1 sources: CNBC Top News | 2026-12-19 | You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it | https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html
   > Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes.
 
-## tech (51 stories)
+## tech (52 stories)
 - 4.0 | news | 1 sources: Techmeme | 2026-12-20 | Japanese NAND maker Kioxia agrees to acquire TIP, Toshiba's Philippine SSD assembly plant, for $186M+ to strengthen its supply capacity amid AI-driven demand (Nikkei Asia) | https://www.techmeme.com/261220/p4#a261220p4
   > Nikkei Asia : Japanese NAND maker Kioxia agrees to acquire TIP, Toshiba's Philippine SSD assembly plant, for $186M+ to strengthen its supply capacity amid AI-driven demand — TOKYO — Japan's Kioxia Holdings will acquire Toshiba's semiconductor assembly operations in the Philippines for an estimated 30 billion yen …
 - 3.0 | news | 1 sources: The Verge | 2026-12-19 | The year AI got better, and the backlash got worse | https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review
@@ -190,7 +188,7 @@
 - 1.0 | news | 1 sources: Space.com | 2026-12-20 | Don't miss the Ursid meteor shower peak overnight on Dec. 21-22! Here's what to expect | https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect
   > The Ursid meteor shower peaks overnight on Dec. 21-22 as Earth plunges through the debris stream from Comet 8P/Tuttle. Here's what you need to know.
 
-## music (63 stories)
+## music (67 stories)
 - 6.0 | news | 1 sources: KVR Audio instruments news | 2026-12-18 | Its Hello Audio releases free Emotional Bansi (AU & VST3) | https://www.kvraudio.com/news/its-hello-audio-releases-free-emotional-bansi-au-and-vst3-70685?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70685
   > Its Hello Audio , an audio software and music production studio based in Lampung, Indonesia, has released Emotional Bansi , a free virtual instrument plugin for Windows and macOS. Emotional Bansi is built from recordings of the bansi, a traditional end-blown bamboo flute from Minangkabau, West Sumatra, and made for film scoring, folk arrangements and contemporary production. It has two modes:…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | Darwin's Cat Loudness Maximizer | https://www.kvraudio.com/product/loudness-maximizer-by-darwins-cat?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42659

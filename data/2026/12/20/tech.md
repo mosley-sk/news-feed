@@ -1,4 +1,4 @@
-# tech — 2026-12-20 (Tokyo) — 61 items
+# tech — 2026-12-20 (Tokyo) — 63 items
 # kind | source | published | title | link
 
 - news | Ars Technica | 2026-12-19 | Review: With Dune Part III, we have a sci-fi trilogy for the ages | https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/
@@ -23,6 +23,7 @@
 - news | Hacker News (200+ points) | 2026-12-20 | Claudnt: A chatbot that refuses every request | https://www.daniellitt.com/research-preview/
 - news | Hacker News (200+ points) | 2026-12-20 | Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s | https://compute.cheap/models/deepseek-v4-1-flash
 - news | Hacker News (200+ points) | 2026-12-20 | TypeScript's new Content Mapper API is a big deal | https://colinhacks.com/essays/typescript-content-mappers
+- news | Hacker News (200+ points) | 2026-12-20 | Block Anthropic traffic from your websites | https://github.com/LEXUGE/robotic
 - news | IEEE Spectrum | 2026-12-19 | California Compels Big Tech to Label Media to Reveal Deepfakes | https://spectrum.ieee.org/california-deepfake-law
 - blog | Simon Willison | 2026-12-19 | Quoting Maciej Cegłowski | https://simonwillison.net/2026/Dec/19/maciej-ceglowski/
 - blog | Simon Willison | 2026-12-19 | How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) | https://simonwillison.net/2026/Dec/19/datasette-io/
@@ -56,6 +57,7 @@
 - news | The Verge | 2026-12-19 | The year AI got better, and the backlash got worse | https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review
 - news | The Verge | 2026-12-20 | OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics | https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem
 - news | The Verge | 2026-12-20 | The US is supercharging car dependency | https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit
+- news | The Verge | 2026-12-20 | Sonos’ original Ace headphones are a great buy at $120 off | https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale
 - news | Wired | 2026-12-20 | I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up | https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/
 - news | Wired | 2026-12-20 | 10 Best Coffee Subscriptions (2026), Tested by Caffeine Hounds | https://www.wired.com/story/best-coffee-subscription/
 - news | Wired | 2026-12-20 | The Best Aer Deals (2026): 15% Off Travel Backpacks, Slings, and More | https://www.wired.com/story/best-aer-deals-december-2026/

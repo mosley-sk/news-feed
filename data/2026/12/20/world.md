@@ -1,4 +1,4 @@
-# world — 2026-12-20 (Tokyo) — 190 items
+# world — 2026-12-20 (Tokyo) — 196 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-19 | Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia | https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss
@@ -79,6 +79,8 @@
 - news | Al Jazeera | 2026-12-20 | Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again | https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss
 - news | Al Jazeera | 2026-12-20 | Trump admin moves to deport Somali refugees: Why has it raised alarm? | https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss
 - news | Al Jazeera | 2026-12-20 | Arsenal vs Manchester United LIVE: Premier League | https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | US border security chief vows to ramp up ICE arrests next year | https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Fire kills furniture factory workers in India | https://www.aljazeera.com/video/newsfeed/2026/12/20/fire-kills-furniture-factory-workers-in-india?traffic_source=rss
 - news | BBC World | 2026-12-19 | Sydney to host William's environmental Earthshot Prize in 2027 | https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-19 | Romania accuses Russia of attacking three cargo ships in Nato country's waters | https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-19 | Ukraine says it has identified suspect in Kyiv car bomb that killed senior general | https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss
@@ -142,6 +144,8 @@
 - news | France 24 | 2026-12-20 | Christmas cheer in Indonesia masks fears for religious freedom | https://www.france24.com/en/christmas-cheer-in-indonesia-masks-fears-for-religious-freedom
 - news | NPR World | 2026-12-19 | Rare reporting from inside Sudan's Darfur region amid civil war | https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war
 - news | NPR World | 2026-12-20 | Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office | https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot
+- news | NPR World | 2026-12-20 | Hezbollah supporters stream into Beirut for anti-government protest | https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest
+- news | NPR World | 2026-12-20 | Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine | https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine
 - news | New York Times World | 2026-12-19 | U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions | https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html
 - news | New York Times World | 2026-12-19 | Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti | https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html
 - news | New York Times World | 2026-12-19 | Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84 | https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html
@@ -188,6 +192,8 @@
 - news | The Guardian World | 2026-12-20 | How did a doctor banned from practicing medicine in Canada get board certified in Florida? | https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida
 - news | The Guardian World | 2026-12-20 | Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates | https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates
 - news | The Guardian World | 2026-12-20 | Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise | https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions
+- news | The Guardian World | 2026-12-20 | Guardian Essential poll: how Labor lost its mojo in 2026 in four charts | https://www.theguardian.com/australia-news/2026/dec/21/guardian-essential-poll-how-labor-lost-its-mojo-in-2026-in-four-charts
+- news | The Guardian World | 2026-12-20 | Romantic partners offer only modest boost to life satisfaction, study finds | https://www.theguardian.com/lifeandstyle/2026/dec/20/romantic-partners-life-satisfaction-study
 - official | UN News | 2026-12-18 | Newborn dies from extreme cold as storms batter displacement sites in Gaza | https://news.un.org/feed/view/en/story/2026/12/1169035
 - official | UN News | 2026-12-18 | Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave | https://news.un.org/feed/view/en/story/2026/12/1169034
 - official | UN News | 2026-12-19 | Deepfakes: When proving the truth becomes harder than creating a lie | https://news.un.org/feed/view/en/story/2026/12/1169022
