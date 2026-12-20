@@ -1,9 +1,13 @@
-# tech — 2026-12-20 (Tokyo) — 31 items
+# tech — 2026-12-20 (Tokyo) — 46 items
 # kind | source | published | title | link
 
 - news | Ars Technica | 2026-12-19 | Review: With Dune Part III, we have a sci-fi trilogy for the ages | https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/
+- news | Hacker News (200+ points) | 2026-12-16 | ADHD Simulator | https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html
 - news | Hacker News (200+ points) | 2026-12-17 | UWS woman still lives with 2 turtles she saved from soup in 1975 | https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her
+- news | Hacker News (200+ points) | 2026-12-18 | Notes from atop the A.I. summit | https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm
+- news | Hacker News (200+ points) | 2026-12-18 | City Wikis could make the internet kinda fun again | https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again
 - news | Hacker News (200+ points) | 2026-12-19 | Gitlab.com now supports post-quantum SSH keys | https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/
+- news | Hacker News (200+ points) | 2026-12-19 | Woman experienced 'hibernation-like' state in winter for more than 30 years | https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter
 - news | Hacker News (200+ points) | 2026-12-19 | The Wastefulness of Tech | https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/
 - news | Hacker News (200+ points) | 2026-12-19 | Former employees say OpenAI and Anthropic prioritized winning over safety | https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety
 - news | Hacker News (200+ points) | 2026-12-19 | Anthropic is becoming one of the greatest threats to scientific freedom | https://twitter.com/mark_k/status/2134189805395120497
@@ -13,6 +17,8 @@
 - news | Hacker News (200+ points) | 2026-12-19 | Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code | https://news.ycombinator.com/item?id=50968353
 - news | Hacker News (200+ points) | 2026-12-19 | Tell HN: LinkedIn is resorting to fraud to sell premium | https://news.ycombinator.com/item?id=50968901
 - news | Hacker News (200+ points) | 2026-12-19 | Don't pay Claude API rates | https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html
+- news | Hacker News (200+ points) | 2026-12-20 | Claudnt: A chatbot that refuses every request | https://www.daniellitt.com/research-preview/
+- news | Hacker News (200+ points) | 2026-12-20 | Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s | https://compute.cheap/models/deepseek-v4-1-flash
 - news | IEEE Spectrum | 2026-12-19 | California Compels Big Tech to Label Media to Reveal Deepfakes | https://spectrum.ieee.org/california-deepfake-law
 - blog | Simon Willison | 2026-12-19 | Quoting Maciej Cegłowski | https://simonwillison.net/2026/Dec/19/maciej-ceglowski/
 - blog | Simon Willison | 2026-12-19 | How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) | https://simonwillison.net/2026/Dec/19/datasette-io/
@@ -28,6 +34,15 @@
 - news | Techmeme | 2026-12-19 | Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 (Esther Fung/Wall Street Journal) | https://www.techmeme.com/261219/p14#a261219p14
 - news | Techmeme | 2026-12-20 | A look at Shenzhen's AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China (Gill Plimmer/Financial Times) | https://www.techmeme.com/261219/p15#a261219p15
 - news | Techmeme | 2026-12-20 | A Russian national gets 8+ years in US prison for helping a Russian government-backed group hack oil and gas systems in the US and Europe (Ionut Arghire/SecurityWeek) | https://www.techmeme.com/261219/p16#a261219p16
+- news | Techmeme | 2026-12-20 | At six universities in India, IT hiring of graduates has dropped sharply in 2026's recruitment cycle, by an estimated ~15% at three and as high as 50% at one (Reuters) | https://www.techmeme.com/261219/p17#a261219p17
+- news | Techmeme | 2026-12-20 | NY Governor Kathy Hochul vetoes a bill to ban surveillance pricing; tech companies fought to kill or weaken the bill, which the State Legislature passed in June (New York Times) | https://www.techmeme.com/261220/p1#a261220p1
+- news | Techmeme | 2026-12-20 | The UK Ministry of Defence partners with London-based AI startup Valarian to build a secure system for storing and sharing sensitive military information (Sylvia Pfeifer/Financial Times) | https://www.techmeme.com/261220/p2#a261220p2
+- news | Techmeme | 2026-12-20 | Palo Alto Networks agrees to acquire Israeli startup Clutch Security, which develops tech for mapping and securing AI agents' credentials, reportedly for ~$500M (Meir Orbach/CTech) | https://www.techmeme.com/261220/p3#a261220p3
+- news | Techmeme | 2026-12-20 | Japanese NAND maker Kioxia agrees to acquire TIP, Toshiba's Philippine SSD assembly plant, for $186M+ to strengthen its supply capacity amid AI-driven demand (Nikkei Asia) | https://www.techmeme.com/261220/p4#a261220p4
+- news | Techmeme | 2026-12-20 | Sterling, which offers $30-per-month AI stock research subscriptions for retail investors, raised a $30M seed at a $125M valuation led by Lightspeed and Ribbit (Natalie Breymeyer/Axios) | https://www.techmeme.com/261220/p5#a261220p5
+- news | Techmeme | 2026-12-20 | Japanese sovereign AI consortium Noetra, led by SoftBank, Sony, Honda, and others, releases two physical AI foundation models, and says they outperform Qwen3 (Nikkei Asia) | https://www.techmeme.com/261220/p6#a261220p6
+- news | Techmeme | 2026-12-20 | Germany-based energy and environmental commodities marketplace Enmacc raised €75M led by Sixth Street; Enmacc lets users deploy AI agents to arrange trades (Charles Gorrivan/Bloomberg) | https://www.techmeme.com/261220/p7#a261220p7
+- news | Techmeme | 2026-12-20 | Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia (Michael Gibney/Fierce Biotech) | https://www.techmeme.com/261220/p8#a261220p8
 - news | The Verge | 2026-12-19 | Of course AI can’t make GTA VI | https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games
 - news | The Verge | 2026-12-19 | It sure looks like LG tried to cheat on TV benchmarks earlier this year | https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware
 - news | The Verge | 2026-12-19 | The Verge’s 2026 holiday gift guide for kids | https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026

@@ -1,4 +1,4 @@
-# world — 2026-12-20 (Tokyo) — 96 items
+# world — 2026-12-20 (Tokyo) — 122 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-19 | Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia | https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss
@@ -41,6 +41,18 @@
 - news | Al Jazeera | 2026-12-20 | Jordan to execute three men for deadly church attack, state media say | https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss
 - news | Al Jazeera | 2026-12-20 | Iraqi militias protest government disarmament order | https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss
 - news | Al Jazeera | 2026-12-20 | Why are US servicemen leaving the military? | https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | 13 year old Iranian girl invades pitch to hug favourite player | https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Thousands join Israel’s biggest protest yet against new government | https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Can a US military aircraft sale to Libya unite its rival forces? | https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters | https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | 5.7 magnitude earthquake hits eastern Turkiye | https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Thief robs Brazilian reporter live on air | https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | US Vice President JD Vance jeered at conservative convention | https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Australia’s Department of Home Affairs hit by cyberattack | https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | US strike on alleged drug boat in Caribbean kills four | https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | ‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg | https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka | https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Heavy rain triggers powerful mudslide in Ecuador | https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss
 - news | BBC World | 2026-12-19 | Sydney to host William's environmental Earthshot Prize in 2027 | https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-19 | Romania accuses Russia of attacking three cargo ships in Nato country's waters | https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-19 | Ukraine says it has identified suspect in Kyiv car bomb that killed senior general | https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss
@@ -48,8 +60,13 @@
 - news | BBC World | 2026-12-19 | Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel | https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-19 | First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies' | https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-19 | His stunning exam results sparked suspicions of AI cheating - then he was found dead | https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-20 | Watch: Why thousands of protesters have taken to streets of Tel Aviv | https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-20 | This family share a home with young offenders - and say it's tougher than regular prison | https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-20 | Hiking boom draws more Kenyans to the mountains despite safety concerns | https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-20 | Serbia seeks international help to investigate factory explosion | https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-20 | Vance calls out hecklers as he's booed at conservative conference | https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-20 | Australia's Home Affairs department hit in latest wave of cyber-attacks | https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-20 | Dozens injured as Israel anti-government protests turn violent | https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-19 | Sudan war still world's largest humanitarian crisis | https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-19 | Christmas in Ukraine: Bombarded by Russia and hoping for a miracle | https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-19 | Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire | https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire
@@ -69,12 +86,17 @@
 - news | France 24 | 2026-12-19 | Nigeria faces widespread electricity outage | https://www.france24.com/en/nigeria-faces-widespread-electricity-outage
 - news | France 24 | 2026-12-19 | Raving in the face of war: Inside Ukraine’s wartime techno scene | https://www.france24.com/en/video/20261219-raving-in-the-face-of-war-inside-ukraine-s-wartime-techno-scene
 - news | France 24 | 2026-12-19 | Why do footballers "fall down to stay ahead"? A new study tries to find out... | https://www.france24.com/en/video/20261219-why-do-footballers-fall-down-to-stay-ahead-a-new-study-tries-to-find-out
+- news | France 24 | 2026-12-20 | US suspects Russia was behind deadly Serbia factory explosion, NYT reports | https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports
+- news | France 24 | 2026-12-20 | In Kharkiv, Some People collective keeps culture alive despite war | https://www.france24.com/en/europe/20261220-kharkiv-some-people-collective-raving-culture-war-ukraine
 - news | NPR World | 2026-12-19 | Rare reporting from inside Sudan's Darfur region amid civil war | https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war
+- news | NPR World | 2026-12-20 | Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office | https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot
 - news | New York Times World | 2026-12-19 | U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions | https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html
 - news | New York Times World | 2026-12-19 | Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti | https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html
 - news | New York Times World | 2026-12-19 | Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84 | https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html
 - news | New York Times World | 2026-12-20 | Thousands Demonstrate Against Eisenkot’s Government in Israel | https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html
 - news | New York Times World | 2026-12-20 | Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination | https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html
+- news | New York Times World | 2026-12-20 | A Model Immigrant in South Africa or Evidence of Fraud in a Broken System? | https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html
+- news | New York Times World | 2026-12-20 | India’s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers | https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html
 - news | The Guardian World | 2026-12-19 | Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they’re stuck in immigration limbo | https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration
 - news | The Guardian World | 2026-12-19 | Modelling agencies urge fashion brands to disclose use of AI-generated models | https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models
 - news | The Guardian World | 2026-12-19 | Refugee in Hull filmed being kicked in face launches legal challenge after police shut case | https://www.theguardian.com/uk-news/2026/dec/19/sudanese-refugee-hull-legal-challenge-police-shut-assault-case
@@ -94,6 +116,10 @@
 - news | The Guardian World | 2026-12-19 | King Charles to give Christmas message from Highgrove home for first time | https://www.theguardian.com/uk-news/2026/dec/19/king-charles-to-give-christmas-message-from-highgrove-home-for-first-time
 - news | The Guardian World | 2026-12-19 | Prince William names Sydney as host of 2027 Earthshot prize with region ‘rising to meet’ challenges facing planet | https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation
 - news | The Guardian World | 2026-12-20 | Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more | https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more
+- news | The Guardian World | 2026-12-20 | Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor | https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse
+- news | The Guardian World | 2026-12-20 | Christmas flights cancelled as regional pilots battle Qantas over pay and conditions | https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute
+- news | The Guardian World | 2026-12-20 | Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants | https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research
+- news | The Guardian World | 2026-12-20 | Spanish activists urge outgoing government to clear backlog of migration applications | https://www.theguardian.com/world/2026/dec/20/spanish-activists-urge-outgoing-government-to-clear-backlog-of-migration-applications
 - official | UN News | 2026-12-18 | Newborn dies from extreme cold as storms batter displacement sites in Gaza | https://news.un.org/feed/view/en/story/2026/12/1169035
 - official | UN News | 2026-12-18 | Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave | https://news.un.org/feed/view/en/story/2026/12/1169034
 - official | UN News | 2026-12-19 | Deepfakes: When proving the truth becomes harder than creating a lie | https://news.un.org/feed/view/en/story/2026/12/1169022

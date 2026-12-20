@@ -1,4 +1,4 @@
-# japan — 2026-12-20 (Tokyo) — 38 items
+# japan — 2026-12-20 (Tokyo) — 60 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-19 | Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire | https://japantoday.com/category/world/hamas-accuses-eisenkot-of-%27blatant-disregard%27-for-gaza-ceasefire
@@ -22,15 +22,27 @@
 - news | Japan Today | 2026-12-19 | After the death of Punch, dueling petitions each condemn and defend Ichikawa zoo | https://japantoday.com/category/national/after-the-death-of-punch-dueling-petitions-each-condemn-and-defend-ichikawa-zoo
 - news | Japan Today | 2026-12-19 | U.S. serviceman in Okinawa arrested for drunken driving in possible curfew violation | https://japantoday.com/category/crime/update1-u.s.-serviceman-arrested-for-drunken-driving-in-possible-curfew-violation
 - news | Japan Today | 2026-12-19 | Man arrested for allegedly groping woman’s buttocks on train in Hyogo Prefecture | https://japantoday.com/category/crime/man-arrested-for-allegedly-groping-woman%E2%80%99s-buttocks-on-train-in-hyogo-prefecture
+- news | Japan Today | 2026-12-20 | Bucks fined $15 mil, lose 2 first-round picks and GM Horst is suspended for salary cap circumvention | https://japantoday.com/category/sports/bucks-fined-15m-lose-2-first-round-picks-and-gm-horst-is-suspended-for-salary-cap-circumvention
+- news | Japan Today | 2026-12-20 | Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent | https://japantoday.com/category/world/netanyahu-calls-for-toppling-of-eisenkot%27s-government-as-tel-aviv-protests-again-turn-violent2
+- news | Japan Today | 2026-12-20 | MSDF to set up new unit for drone operation in FY2027 | https://japantoday.com/category/national/update2-japan-msdf-to-set-up-new-unit-for-drone-operation-in-fy-2027
+- news | Japan Today | 2026-12-20 | 78-year-old woman found dead with knife in her abdomen; grandson arrested for stealing van | https://japantoday.com/category/crime/78-year-old-woman-found-dead-with-knife-in-her-abdomen-grandson-arrested-for-stealing-van
 - news | Nikkei Asia |  | Japanese companies issue record $160bn in foreign-currency bonds | https://asia.nikkei.com/business/finance/japanese-companies-issue-record-160bn-in-foreign-currency-bonds
 - news | Nikkei Asia |  | Number of emerging firms on Tokyo bourse to fall for 1st time in JPX era | https://asia.nikkei.com/business/markets/ipo/number-of-emerging-firms-on-tokyo-bourse-to-fall-for-1st-time-in-jpx-era
 - news | Nikkei Asia |  | Bali must put limits on its tourism boom | https://asia.nikkei.com/opinion/bali-must-put-limits-on-its-tourism-boom
 - news | Nikkei Asia |  | Through the Lens: BTS-mania sweeps Bangkok and Kuala Lumpur | https://asia.nikkei.com/photos/through-the-lens-bts-mania-sweeps-bangkok-and-kuala-lumpur
 - news | Nikkei Asia |  | Sri Lanka's Colombo is turning into Asia's newest Chinatown | https://asia.nikkei.com/spotlight/society/sri-lanka-s-colombo-is-turning-into-asia-s-newest-chinatown
 - news | Nikkei Asia |  | A slow cruise up the Mekong through Laos | https://asia.nikkei.com/life-arts/life/destinations/a-slow-cruise-up-the-mekong-through-laos
+- news | Nikkei Asia |  | Japan's parliament wraps up, BOJ governor speech, Thai rate decision | https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision
+- news | Nikkei Asia |  | Japanese ramen chain puts chicken bone broth on menu in hopes of halal debut | https://asia.nikkei.com/business/companies/japanese-ramen-chain-puts-chicken-bone-broth-on-menu-in-hopes-of-halal-debut
+- news | Nikkei Asia |  | LG pivots to physical AI as Chinese rivals surge in appliances | https://asia.nikkei.com/business/electronics/lg-pivots-to-physical-ai-as-chinese-rivals-surge-in-appliances
 - news | The Japan Times | 2026-12-19 | Erling Haaland strikes twice to lift Manchester City to win over Hull City | https://www.japantimes.co.jp/sports/2026/12/20/soccer/erling-haaland-man-city-win/
+- news | The Japan Times | 2026-12-19 | Twenty-nine police officers wounded as protests against new Israeli government turns violent | https://www.japantimes.co.jp/news/2026/12/20/world/politics/protests-new-israeli-government/
+- news | The Japan Times | 2026-12-19 | Trump administration moves to send Israel nearly $7 billion in arms | https://www.japantimes.co.jp/news/2026/12/20/world/politics/trump-israel-us-arms-deal/
 - news | The Japan Times | 2026-12-19 | How the adzuki bean saved Christmas | https://www.japantimes.co.jp/life/2026/12/20/food-drink/red-bean-velvet-cake-recipe/
 - news | The Japan Times | 2026-12-19 | China pulls ‘Dune’ screenings in reported Dalai Lama furor | https://www.japantimes.co.jp/news/2026/12/20/asia-pacific/china-dune-dalai-lama/
+- news | The Japan Times | 2026-12-19 | U.S. Senate will probe how Trump took Washington to war in Iran | https://www.japantimes.co.jp/news/2026/12/20/world/politics/us-senate-probe-trump-iran-war/
+- news | The Japan Times | 2026-12-19 | Young people fear AI is taking their jobs. Mounting evidence suggests they’re right. | https://www.japantimes.co.jp/business/2026/12/20/tech/young-ai-jobs/
+- news | The Japan Times | 2026-12-19 | Zelenskyy rival quits with eye on Ukrainian presidential run | https://www.japantimes.co.jp/news/2026/12/20/world/politics/ukrainian-presidential-run-valerii-zaluzhnyi/
 - news | The Japan Times | 2026-12-19 | Top pizza chef Pier Daniele Seu brings a slice of Rome to Tokyo | https://www.japantimes.co.jp/life/2026/12/20/food-drink/bulgari-hotel-tokyo-pier-daniele-seu-pizza/
 - news | The Japan Times | 2026-12-19 | Japanese craft beer is in a ‘golden age’ | https://www.japantimes.co.jp/life/2026/12/20/food-drink/japan-craft-beer-industry-progress/
 - news | The Japan Times | 2026-12-19 | Amarone finds new home through ARK | https://www.japantimes.co.jp/community/2026/12/20/amarone-new-home-ark/
@@ -38,4 +50,14 @@
 - news | The Japan Times | 2026-12-20 | Three-time Grand Slam champion Stan Wawrinka says final farewell to tennis | https://www.japantimes.co.jp/sports/2026/12/20/tennis/wawrinka-final-farewell-tennis-backhand/
 - news | The Japan Times | 2026-12-20 | Why your Japanese friends never invite you over | https://www.japantimes.co.jp/life/2026/12/20/language/japanese-guest-home-visit/
 - news | The Japan Times | 2026-12-20 | Japan’s new security documents well-received in U.S. | https://www.japantimes.co.jp/news/2026/12/20/japan/politics/us-views-japan-security-documents-positively/
+- news | The Japan Times | 2026-12-20 | China protests Japan’s new security documents | https://www.japantimes.co.jp/news/2026/12/20/japan/politics/china-protests-japans-new-security-documents/
 - news | The Japan Times | 2026-12-20 | Japan to give Ukraine $3.5 billion in budget aid, Zelenskyy says | https://www.japantimes.co.jp/news/2026/12/20/japan/politics/japan-ukraine-budget-aid/
+- news | The Japan Times | 2026-12-20 | U.S. adds three Japanese companies to export control list | https://www.japantimes.co.jp/business/2026/12/20/companies/japanese-firms-us-export-control-list/
+- news | The Japan Times | 2026-12-20 | Video of assault on GSDF member who died found on smartphone | https://www.japantimes.co.jp/news/2026/12/20/japan/assault-video-on-gsdf-member-found/
+- news | The Japan Times | 2026-12-20 | Christmas cheer in Indonesia masks fears for religious freedom | https://www.japantimes.co.jp/news/2026/12/20/asia-pacific/society/christmas-cheer-indonesia/
+- news | The Japan Times | 2026-12-20 | Hong Kong’s IPO boom loses steam with 600 deals in waiting | https://www.japantimes.co.jp/business/2026/12/20/markets/hong-kong-ipo-boom-fade/
+- news | The Japan Times | 2026-12-20 | No. 11 Iowa stuns No. 6 Tennessee in first round of College Football Playoff | https://www.japantimes.co.jp/sports/2026/12/20/more-sports/iowa-edges-tennessee-cfp/
+- news | The Japan Times | 2026-12-20 | Japan’s tariff-free steel quota for EU to rise 10% | https://www.japantimes.co.jp/business/2026/12/20/japan-eu-tariff-free-quota-agreement/
+- news | The Japan Times | 2026-12-20 | U.S. Marine arrested in Hiroshima over alleged robbery resulting in injury | https://www.japantimes.co.jp/news/2026/12/20/japan/crime-legal/us-marine-arrest-robbery/
+- news | The Japan Times | 2026-12-20 | ‘Purrfect’ politics: Mayor in western Japan appoints rescued cat as ‘secretary’ | https://www.japantimes.co.jp/news/2026/12/20/japan/rescued-kitten-mayors-secretary/
+- news | The Japan Times | 2026-12-20 | As rice feels the heat, forgotten grains get a second look in Japan | https://www.japantimes.co.jp/environment/2026/12/20/sustainability/millet-climate-change-resilience/

@@ -1,4 +1,4 @@
-# computing — 2026-12-20 (Tokyo) — 14 items
+# computing — 2026-12-20 (Tokyo) — 23 items
 # kind | source | published | title | link
 
 - news | MacRumors | 2026-12-19 | Top Stories: iOS 27.3 Released, iOS 27.4 Beta, Apple Watch Redesigns, and More | https://www.macrumors.com/2026/12/19/top-stories-ios-27-3-released/
@@ -15,3 +15,12 @@
 - news | Tom's Hardware | 2026-12-19 | Raspberry Pi confirms it will close its flagship store in Cambridge | https://www.tomshardware.com/raspberry-pi/raspberry-pi-confirms-it-will-close-its-flagship-store-in-cambridge-firm-gives-no-reason-for-dec-31-shutdown-hasnt-ruled-out-future-pop-up-stores
 - news | gHacks | 2026-12-19 | Windows 11 KB5135566 Error 0x800f081f: Microsoft Now Repairs Failed Installs Automatically | https://www.ghacks.net/2026/12/19/kb5135566-error-0x800f081f-fix/
 - news | gHacks | 2026-12-19 | Mistral 5 Nano and Flash Arrive as Open-Weight Previews, and Nano Runs on a Single Hopper GPU | https://www.ghacks.net/2026/12/19/mistral-5-nano-and-flash-open-weight/
+- news | gHacks | 2026-12-20 | Steam Offline Mode Can Now Be Turned On Without an Internet Connection | https://www.ghacks.net/2026/12/20/steam-offline-mode-without-internet-client-update/
+- news | gHacks | 2026-12-20 | Google Search Now Asks Signed-Out Users to Sign In After Three Pages of Results | https://www.ghacks.net/2026/12/20/google-search-signed-out-limit-three-pages/
+- news | gHacks | 2026-12-20 | 1Password Browser Extension Can Still Reveal Saved Emails to Websites on Default Settings | https://www.ghacks.net/2026/12/20/1password-browser-extension-autofill-email-leak/
+- news | gHacks | 2026-12-20 | LG AIbyME Sends Screen Images to ChatGPT or Gemini on New UltraGear Monitors | https://www.ghacks.net/2026/12/20/lg-aibyme-ultragear-monitor-screen-chatgpt-gemini/
+- news | gHacks | 2026-12-20 | Ace Combat 8 Demo Arrives on PS5, Xbox and Steam, and Progress Carries Over | https://www.ghacks.net/2026/12/20/ace-combat-8-demo-ps5-xbox-steam/
+- news | gHacks | 2026-12-20 | AI Chatbot Toys Pulled by Amazon, Walmart and Macy's After Safety Tests Find Explicit Answers | https://www.ghacks.net/2026/12/20/ai-chatbot-toys-amazon-walmart-macys-pirg/
+- news | 窓の杜 | 2026-12-19 | 「1Password」の情報流出、発端は開発者が応募した偽の採用面接。AIが用いられた形跡も／不正コードは稼働開始から24分でサービスをロールバック、保管庫は無事【やじうまの杜】 | https://forest.watch.impress.co.jp/docs/serial/yajiuma/2166281.html
+- news | 窓の杜 | 2026-12-19 | 【50％還元は本日最終日】『ちいかわ』『あしたのジョー』『魔女と傭兵』などが実質半額！Amazon「マンガ年末7DAYS祭」／『みいちゃんと山田さん』『ドリフターズ』『図書館の大魔術師』など3,000冊以上【Book Watch/セール情報】 | https://forest.watch.impress.co.jp/docs/bookwatch/sale/2166335.html
+- news | 窓の杜 | 2026-12-20 | Google、ローカルAI向け推論ランタイムを強化、NPUによる大幅な省電力化、GPUによる1.6倍の高速化など／「Gemma 4」で利用可能、NVIDIAのGPU、Apple/Intelの内蔵NPUに対応 | https://forest.watch.impress.co.jp/docs/news/2166280.html

@@ -1,9 +1,11 @@
-# media — 2026-12-20 (Tokyo) — 19 items
+# media — 2026-12-20 (Tokyo) — 35 items
 # kind | source | published | title | link
 
 - news | Billboard | 2026-12-19 | Goyo Nurtures the Next Generation of Colombian Musicians & More Uplifting Moments in Latin Music | https://www.billboard.com/music/latin/goyo-nurtures-next-gen-colombian-musicians-uplifting-moments-1236410183/
 - news | Billboard | 2026-12-19 | Grand Ole Opry No Longer for Sale, Ryman Hospitality Says | https://www.billboard.com/pro/grand-ole-opry-not-for-sale/
 - news | Billboard | 2026-12-19 | Alex Isley Talks Family Legacy & Singing Mariah Carey’s ‘Vision of Love’ at Age 3 Before Forging ‘My Own Path’ | https://www.billboard.com/music/rb-hip-hop/alex-isley-family-legacy-grammy-nomination-interview-1236410845/
+- news | Billboard | 2026-12-20 | Timothée Chalamet & Charli xcx on ‘SNL’: How to Watch ‘Saturday Night Live’s’ Christmas Episode Online Free | https://www.billboard.com/culture/product-recommendations/watch-snl-2026-timothee-chalamet-charli-xcx-live-online-free-1236410215/
+- news | Billboard | 2026-12-20 | Yelawolf on ‘45,’ Creative Freedom and the Art of Not Saying Too Much | https://www.billboard.com/music/rb-hip-hop/yelawolf-45-album-interview-1236410759/
 - news | Deadline | 2026-12-19 | Channing Wilroy Dies: John Waters ‘Dreamlander’ Who Appeared In ‘Pink Flamingos’, ‘Female Trouble’ & Others Was 86 | https://deadline.com/2026/12/channing-wilroy-dead-1237254944/
 - news | Deadline | 2026-12-19 | Sandra Bullock Rules: ‘While You Were Sleeping’ Is A Christmas Movie | https://deadline.com/2026/12/sandra-bullock-while-you-were-sleeping-christmas-movie-1237254957/
 - news | Deadline | 2026-12-19 | ‘Dune 3’ China Controversy: Denis Villeneuve No Longer Traveling As Beijing Premiere & Press Are Canceled | https://deadline.com/2026/12/dune-3-china-ban-1237254423/
@@ -11,7 +13,16 @@
 - news | Deadline | 2026-12-19 | Broadway Shows Closing After The Holidays: Last Chance To See These Six Productions | https://deadline.com/2026/12/broadway-shows-closing-after-holidays-1237254971/
 - news | Deadline | 2026-12-19 | ‘Boston Blue’ Creator Explains Casting Change As Amaury Nolasco Takes Role | https://deadline.com/2026/12/boston-blue-amaury-nolasco-recast-1237255052/
 - news | Deadline | 2026-12-19 | Willie Geist Says Goodbye To Joe & Mika In Final ‘Morning Joe’ Segment: “Twenty Years Is Not A Job, It’s A Life” | https://deadline.com/2026/12/willie-geist-morning-joe-final-appearance-1237255070/
+- news | Deadline | 2026-12-19 | Zendaya Felt “Inherently Protective” Playing Mother Of Teens In ‘Dune: Part Three’: “It Wasn’t Hard At All” | https://deadline.com/2026/12/zendaya-inherently-protective-mother-teens-dune-part-three-1237255102/
+- news | Deadline | 2026-12-20 | ‘Donnie Darko’ Writer/Director Says Sequel Book Has “Three Movies’ Worth Of Material,” Would Bring Back “Entire Original Cast” | https://deadline.com/2026/12/donnie-darko-sequel-book-three-movies-worth-material-1237255107/
+- news | Deadline | 2026-12-20 | Danny Boyle Explains Sony Wants “A Little Bit Of A Gap” Before ’28 Years Later III’ After Releasing ‘Bone Temple’ “Too Quickly” | https://deadline.com/2026/12/danny-boyle-sony-wants-gap-before-28-years-later-iii-1237255113/
+- news | Deadline | 2026-12-20 | Caleb Hearon Wants Actors To Stop Getting “Psychotic Paychecks,” Urges Studios To Be “More Generous” With Crew “Or It Will All Die” | https://deadline.com/2026/12/caleb-hearon-actors-stop-getting-psychotic-paychecks-1237255127/
+- news | Deadline | 2026-12-20 | Pete Davidson Returns To ‘Saturday Night Live’ To Play Howard Lutnick As He Absurdly Shifts Blame For Nvidia Scandal | https://deadline.com/2026/12/saturday-night-live-open-pete-davidson-howard-lutnick-1237255137/
+- news | Deadline | 2026-12-20 | Timothée Chalamet’s ‘SNL’ Monologue Gets Crashed By Tina Fey, Jason Momoa & Michael B. Jordan | https://deadline.com/2026/12/timothee-chalamet-snl-monologue-tina-fey-jason-momoa-michael-b-jordan-1237255148/
+- news | Deadline | 2026-12-20 | Michael Che Tricks Colin Jost Into Taking Shot On ‘SNL’s Final Weekend Update Of 2026: “Don’t Tell The FCC” | https://deadline.com/2026/12/michael-che-tricks-colin-jost-taking-shot-snl-weekend-update-1237255172/
+- news | Deadline | 2026-12-20 | Timothée Chalamet Uses ‘SNL’ Curtain To Urge Govt To “Put Some Guardrails” On AI “Because We Don’t All Wanna F*cking Die” | https://deadline.com/2026/12/timothee-chalamet-snl-curtain-guardrails-ai-1237255132/
 - news | The Ankler | 2026-12-19 | L.A. Real Estate Hits Deep Freeze. Thanks, Hollywood! | https://theankler.com/la-real-estate-slump-layoffs/
+- news | The Ankler | 2026-12-20 | Warners Severance Reveal; Rich People Bet on Free Agents; L.A. Real Estate Hell | https://theankler.com/warner-bros-severance-skydance-family-offices/
 - news | TheWrap | 2026-12-19 | ‘Avengers: Doomsday’ Earns First Ever $100 Million-Plus Friday at U.S. Box Office | https://www.thewrap.com/creative-content/movies/avengers-doomsday-first-100-million-plus-box-office-friday/
 - news | TheWrap | 2026-12-19 | Who Actually Died in ‘Avengers: Doomsday’? Let’s Discuss | https://www.thewrap.com/creative-content/movies/avengers-doomsday-who-dies-and-who-lives-doom-collection/
 - news | TheWrap | 2026-12-19 | The 15 Most Scene-Stealing MCU Performances With the Least Screen Time, Ranked | https://www.thewrap.com/creative-content/movies/best-mcu-performances-small-roles-cameos/
@@ -20,3 +31,8 @@
 - news | TheWrap | 2026-12-19 | Melania Trump Fires Back at Thomas Massie Over Epstein Files Speculation: ‘Learn to Tell the Truth’ | https://www.thewrap.com/media-platforms/politics/melania-trump-thomas-massie-epstein-files-response/
 - news | TheWrap | 2026-12-19 | Chevy Chase Misses ‘Christmas Vacation’ Screening After Last-Minute Health Issue | https://www.thewrap.com/creative-content/movies/chevy-chase-christmas-vacation-screening-health-issue/
 - news | TheWrap | 2026-12-19 | BTS Members Share Message of Condolence for Jacky Liang | https://www.thewrap.com/creative-content/music/bts-members-pay-tribute-chef-jacky-liang/
+- news | TheWrap | 2026-12-19 | JD Vance Faces Boos and Hecklers at Turning Point USA’s AmericaFest | https://www.thewrap.com/media-platforms/politics/jd-vance-booed-heckled-turning-point-americafest/
+- news | TheWrap | 2026-12-20 | Justin Timberlake Was Unhappy With Parts of His Doc, But Had No Final Cut | https://www.thewrap.com/creative-content/tv-shows/justin-timberlake-was-unhappy-with-parts-of-his-doc-but-had-no-final-cut/
+- news | TheWrap | 2026-12-20 | ‘SNL’: Pete Davidson Returns to Roast Howard Lutnick’s Senate Hearing in Cold Open | https://www.thewrap.com/creative-content/tv-shows/snl-pete-davidson-returns-roast-howard-lutnick-senate-hearing-cold-open/
+- news | TheWrap | 2026-12-20 | ‘SNL’: Michael B. Jordan Crashes Monologue to Joke About Winning Oscar Over Timothée Chalamet | https://www.thewrap.com/creative-content/tv-shows/snl-michael-b-jordan-crashes-timothee-chalamet-monologue-oscar/
+- news | TheWrap | 2026-12-20 | Timothée Chalamet Drops F-Bomb on ‘SNL’ With Impassioned Plea for Guardrails on AI: ‘We Don’t All Want To F–king Die’ | https://www.thewrap.com/creative-content/tv-shows/timothee-chalamet-f-bomb-snl-impassioned-plea-guardrails-ai/

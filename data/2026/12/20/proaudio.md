@@ -1,9 +1,14 @@
-# proaudio — 2026-12-20 (Tokyo) — 13 items
+# proaudio — 2026-12-20 (Tokyo) — 20 items
 # kind | source | published | title | link
 
+- news | DTMステーション | 2026-12-20 | ブラウザだけで「歌ってみた」が完成!? 録音、ピッチ補正、自動MIXからMV制作までできるWeb DAW「Kawaii REC」の実力 | https://www.dtmstation.com/archives/82713.html
 - news | FOH | 2026-12-19 | Shure Axient Digital PSM Powers IEMs at the Latin Grammy Awards | https://fohonline.com/featured/shure-axient-digital-psm-powers-iems-at-the-latin-grammy-awards/
 - news | FOH | 2026-12-19 | 60th CMA Awards’ Lead Vocalists Perform with Shure Axient | https://fohonline.com/featured/60th-cma-awards-lead-vocalists-perform-with-shure-axient/
+- news | Mix via Google News | 2017-11-17 | Facilities - Mixonline | https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wUFRCUEEtYjV4d0wyLXUzblNhNkk3SzRyZkxPUXhKZEh5bVlvNmtFNk1JWlViOHpiWnZKS1d5ZWpReHdldi1xYlB0bUZ6TkIxaUJqUHhYZjJGZw?oc=5
+- news | Mix via Google News | 2017-11-17 | Monitors - Mixonline | https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTWUYwZWI5SXRMcEJ1YU5aLWFLSGJJd05yY2xodXYxR2ZNNlBRNTZaUFdPQ2pxQW5RR0NNcndfYnl3cVprT2hfaWRRblowcGNYVWNSOU5mc1UxZnpQRHJlM0hoWQ?oc=5
 - news | Mix via Google News | 2021-02-24 | Pro Sound News - Mixonline | https://news.google.com/rss/articles/CBMiV0FVX3lxTE5kRG96WmVWVmthZFpqbmFBUVFDcXR2SkstdGZNQlhGWDdFN1oxNlNoTjBuVzh2QmZtNG9aOFR3bmRrS2gyblk1ZTF4ZEVGTC1xREQ5Qzlmbw?oc=5
+- news | Mix via Google News | 2024-07-03 | FL Studio 2024 Adds FL Cloud Plug-Ins, AI, More - Mixonline | https://news.google.com/rss/articles/CBMiigFBVV95cUxPbW96dXBrXzE2WlhwU0wwMm12aE40QVVHOEk3S0QydDRNQ1J0T05ENEgxdVVaMm9ydTNyMFdjQmhGcS1mWG5vMXFod0R1WC1fTi0tVE9mclltTlF4WFlzYTFqMm5WbFNUeEJ6cHFrT09XS2NveXZycTl6NjRlT1M3OGtMcjljeEQ5ZXc?oc=5
+- news | Mix via Google News | 2025-10-28 | Biamp Acquires ClearOne IP, Designs - Mixonline | https://news.google.com/rss/articles/CBMieEFVX3lxTE00VDNmSjlLYkgtZlVzeFhnN1RwSUYtR1lna19oN1BScmpJNUFDZ3h2SHo1YUhhRkdueW1WVlkzNUhISUdaUjh3cS1pREZhS1NCMUotRGZhaV9MZmdVOUJDaFQ4UGFnU3E5VWkwZzZZYjYxOFVxUFFIdg?oc=5
 - news | Mix via Google News | 2026-09-28 | Audio Education - Mixonline | https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ENDB1blIyQWVYN19EOUpmRkFzMDVkUy1ERnVybUJyWUVwaXI2NUpLZ0d4UUdRVjd5X2VFVDJBeEl2ckF1aW1fMEdUVVVlUkxEY0Qw?oc=5
 - news | Mix via Google News | 2026-12-04 | DaVinci Resolve 21 Update Extends Audio Features - Mixonline | https://news.google.com/rss/articles/CBMioAFBVV95cUxNdjJRS3JGSGlpaHA0QjlKTnBBbzgtc2RWLUZwREhWQzVnY21HUGxPemNLcXlxeERseHJPdDZHZFEyLUhJMXQtS3BwN3dJT0pJenl4YjJUX0hhM2c2ZlcwWE5CTGpwRWlOVm1uUEJHcV9wRkNKbTljdWlOSkpLNFEzS1pZSU5YOXRjeW14V01idjZoRGJrUTNUajN5UHJHandS?oc=5
 - news | Synthtopia | 2026-12-19 | Native Instruments Massive XL 2.1 Adds MPE And Per-Note Expression | https://www.synthtopia.com/content/2026/12/19/native-instruments-massive-xl-2-1-mpe-support/
@@ -14,3 +19,5 @@
 - news | Synthtopia | 2026-12-19 | Sunbleach Is A Free Tape Effect That Ages Tracks As They Play | https://www.synthtopia.com/content/2026/12/19/sunbleach-is-a-free-tape-effect-that-ages-tracks-as-they-play/
 - news | Synthtopia | 2026-12-19 | SoundForce SFC-5 V3 Brings Hands-On Control To Prophet-5 Software Synths | https://www.synthtopia.com/content/2026/12/19/soundforce-sfc-5-v3-brings-hands-on-control-to-prophet-5-software-synths/
 - news | Synthtopia | 2026-12-19 | Steinberg Cubasis 3.9 Adds Stem Separation, Tape Saturation And A New Arpeggiator | https://www.synthtopia.com/content/2026/12/19/steinberg-cubasis-3-9-adds-stem-separation-tape-saturation-and-a-new-arpeggiator/
+- news | Synthtopia | 2026-12-19 | Chroma Audio Announces Free Chroma Pocket Groovebox And Plugin Collection | https://www.synthtopia.com/content/2026/12/19/chroma-audio-announces-free-chroma-pocket-groovebox-and-plugin-collection/
+- news | Synthtopia | 2026-12-19 | MICROWAVE//SAMPLER Brings Beatmaking And Scratching To iPhone And iPad | https://www.synthtopia.com/content/2026/12/19/microwave-sampler-brings-beatmaking-and-scratching-to-iphone-and-ipad/

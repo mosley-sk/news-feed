@@ -1,4 +1,4 @@
-# science — 2026-12-20 (Tokyo) — 21 items
+# science — 2026-12-20 (Tokyo) — 29 items
 # kind | source | published | title | link
 
 - journal | Nature | 2026-12-19 | 100 Years of Attenborough: a festive song by Nature | https://www.nature.com/articles/d41586-026-04164-y
@@ -6,6 +6,11 @@
 - journal | Nature Communications | 2026-12-19 | Hidden mononuclear catalysis within dirhodium(II)/phosphine systems revealing mechanism, active species, and stereoselectivity | https://www.nature.com/articles/s41467-026-80536-2
 - journal | Nature Communications | 2026-12-19 | Rapid Clearance of Carbapenem-Resistant Acinetobacter baumannii Guided by Epidemiology-Based Virtual PhageBank Susceptibility Testing in a Bronchopleural Fistula Patient | https://www.nature.com/articles/s41467-026-79419-3
 - journal | Nature Communications | 2026-12-19 | Selective methanol amination to monomethylamine over cage-based small-pore zeolites | https://www.nature.com/articles/s41467-026-80989-5
+- journal | Nature Communications | 2026-12-20 | Cryo-EM structure of native heterotetrameric vitellogenin from Bombyx mori reveals a glycosylated, cargo-loaded nanocage | https://www.nature.com/articles/s41467-026-79585-4
+- journal | Nature Communications | 2026-12-20 | Directed evolution of multimeric proteins is enabled by dual-compensatory gene duplication | https://www.nature.com/articles/s41467-026-80874-1
+- journal | Nature Communications | 2026-12-20 | Deep learning framework for predicting fumarate hydratase deficient renal cell carcinoma from whole slide images | https://www.nature.com/articles/s41467-026-80959-x
+- journal | Nature Communications | 2026-12-20 | Contrasting effects of maternal natural killer cell receptor genotypes on preeclampsia risk in Ugandan women | https://www.nature.com/articles/s41467-026-80490-z
+- journal | Nature Communications | 2026-12-20 | Nitrogen trifluoride as an effective and broadly applicable reaction gas for in situ beta-decay geochronology | https://www.nature.com/articles/s41467-026-81268-z
 - news | Phys.org | 2026-12-19 | Targeted litter fell after Canada's plastic ban, but researchers say bigger problems remain | https://phys.org/news/2026-12-litter-fell-canada-plastic-bigger.html
 - news | Phys.org | 2026-12-19 | Accidental discovery leads to a flu test that uses an airborne signal | https://phys.org/news/2026-12-accidental-discovery-flu-airborne.html
 - news | Phys.org | 2026-12-19 | AI is helping solve famous 'Millennium' math problems—but what are these problems and why do they matter? | https://phys.org/news/2026-12-ai-famous-millennium-math-problems.html
@@ -21,4 +26,7 @@
 - news | Phys.org | 2026-12-19 | New shrew found hiding out in the Rockies | https://phys.org/news/2026-12-shrew-rockies.html
 - news | Phys.org | 2026-12-19 | Gravitational wave discoveries reveal black hole mysteries | https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html
 - news | Phys.org | 2026-12-19 | Protein self-assembly offers clues to how neurons build their synapses | https://phys.org/news/2026-12-protein-clues-neurons-synapses.html
+- news | Phys.org | 2026-12-19 | Surviving is not thriving: A perspective on Earth's oxygenation | https://phys.org/news/2026-12-surviving-perspective-earth-oxygenation.html
+- news | Phys.org | 2026-12-20 | Researchers develop new ways to understand binding in complex proteins | https://phys.org/news/2026-12-ways-complex-proteins.html
+- news | Phys.org | 2026-12-20 | Digital transformation together with eco-innovation improves company productivity | https://phys.org/news/2026-12-digital-eco-company-productivity.html
 - journal | Science Advances | 2026-12-18 | Subwavelength coherent scaling of high-order nonlinear light generation in bulk monolayer MoS2 thin films | https://www.science.org/doi/abs/10.1126/sciadv.aei0898?af=R

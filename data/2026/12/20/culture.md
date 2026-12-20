@@ -1,4 +1,4 @@
-# culture — 2026-12-20 (Tokyo) — 27 items
+# culture — 2026-12-20 (Tokyo) — 40 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-19 | 10 Dreo space heater deals to shop in Amazons Super Saturday sale | https://mashable.com/life/best-amazon-super-saturday-dreo-heater-deals-2026
@@ -11,6 +11,12 @@
 - news | Mashable | 2026-12-19 | The 100+ best Christmas gifts of 2026: Gift ideas for everyone on your list | https://mashable.com/tech/101-best-christmas-gifts-2026
 - news | Mashable | 2026-12-19 | Buy Magic: The Gatherings The Hobbit Scene Box at its lowest price ever in Amazons holiday sale — save $5 in time for Christmas | https://mashable.com/life/dec-19-best-amazon-super-saturday-magic-the-gathering-the-hobbit-scene
 - news | Mashable | 2026-12-19 | Two Sony patents potentially hint at how the next PlayStation could handle lighting | https://mashable.com/tech/sony-playstation-patent-ai-ray-tracing
+- news | Mashable | 2026-12-20 | NYT Connections hints today: Meanings for each word for Dec. 20, 2026 | https://mashable.com/entertainment/nyt-connections-hints-meanings-december-20-2026
+- news | Mashable | 2026-12-20 | NYT Connections hints today: Clues, answers for December 20, 2026 | https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-20-2026
+- news | Mashable | 2026-12-20 | NYT Strands hints, answers for December 20, 2026 | https://mashable.com/entertainment/strands-nyt-hint-december-20-2026
+- news | Mashable | 2026-12-20 | Wordle today: Answer, hints for December 20, 2026 | https://mashable.com/entertainment/wordle-today-answer-december-20-2026
+- news | Mashable | 2026-12-20 | Today’s the last day to own MS Office 2021 Pro for just $29.97 | https://mashable.com/tech/dec-20-microsoft-office-professional-2021-for-windows-lifetime-license
+- news | Mashable | 2026-12-20 | Hurdle hints and answers for December 20, 2026 | https://mashable.com/entertainment/hurdle-hints-answers-december-20-2026
 - news | Polygon | 2026-12-19 | Quentin Tarantino’s Most Iconic Movie Is About to Disappear From Streaming | https://www.polygon.com/pulp-fiction-leaving-paramount-plus-december-2026/
 - news | Polygon | 2026-12-19 | 5 Best Team-Ups in 'Avengers: Doomsday,' Ranked | https://www.polygon.com/5-best-team-ups-in-avengers-doomsday/
 - news | Polygon | 2026-12-19 | Amber Glenn is serious about Magic: The Gathering | Shelf Quest | https://www.polygon.com/video/amber-glenn-is-serious-about-magic-the-gathering-shelf-quest/
@@ -23,8 +29,15 @@
 - news | Polygon | 2026-12-19 | This is why he sounds so familiar... | https://www.polygon.com/video/this-is-why-he-sounds-so-familiar/
 - news | Polygon | 2026-12-19 | Megabonk Creator Finally Reveals Their Secret Identity | https://www.polygon.com/megabonk-vedinad-creator-dani-revealed/
 - news | Polygon | 2026-12-19 | Dear CD Projekt Red: Put Chappell Roan in the Cyberpunk 2077 Sequel | https://www.polygon.com/cd-projekt-red-cyberpunk-2077-sequel-chappell-roan/
+- news | Polygon | 2026-12-19 | 'Avengers: Doomsday's 3 Best Fights Are Masterpieces, but the 3 Worst Are a Letdown | https://www.polygon.com/avengers-doomsday-best-worst-fights/
+- news | Polygon | 2026-12-19 | Phantom Blade Zero Officially Getting Physical Release on PS5 in 2027 | https://www.polygon.com/phantom-blade-zero-physical-release-ps5-2027/
+- news | Polygon | 2026-12-20 | Pokémon Free-To-Play Game Officially Shutting Down in 2027 | https://www.polygon.com/pokemon-unite-shutting-down-2027/
+- news | Polygon | 2026-12-20 | 10 Greatest Biographies That Read Like Page-Turning Novels | https://www.polygon.com/best-biographies-page-turners/
+- news | Polygon | 2026-12-20 | 8 Near-Perfect Fantasy Miniseries That Hook You in the First Episode | https://www.polygon.com/fantasy-miniseries-that-hook-you-in-the-first-episode/
 - news | Rolling Stone | 2026-12-19 | Best Documentaries of 2026 | https://www.rollingstone.com/tv-movies/tv-movie-lists/best-documentaries-2026-1235663910/
 - news | Rolling Stone | 2026-12-19 | Iowa vs. Tennessee Livestream: How to Watch the CFP Game Online Free | https://www.rollingstone.com/tv-movies/tv-movie-news/stream-iowa-tennessee-cfp-game-online-free-2026-1235677443/
 - news | Rolling Stone | 2026-12-19 | ‘Scrubs’ Producer Eric Weinberg Convicted of 11 Felony Counts of Rape and Sexual Assault | https://www.rollingstone.com/tv-movies/tv-movie-news/scrubs-producer-eric-weinberg-convicted-rape-sexual-assault-1235680099/
 - news | Rolling Stone | 2026-12-19 | China Cancels ‘Dune: Part Three’ Premiere Over Costume Designer’s Dalai Lama Comment | https://www.rollingstone.com/tv-movies/tv-movie-news/china-cancels-dune-part-three-premiere-designer-dalai-lama-1235680111/
 - news | Rolling Stone | 2026-12-19 | Watch Gracie Abrams Perform Surprise Songs ‘Brush Fire,’ ‘Feels Like’ in Los Angeles | https://www.rollingstone.com/music/music-news/gracie-abrams-performs-surprise-brush-fire-feels-like-l-a-1235680114/
+- news | Rolling Stone | 2026-12-20 | ‘SNL’ Cold Open: Howard Lutnick Appears Before Senate to Find Out What His Job Is | https://www.rollingstone.com/tv-movies/tv-movie-news/snl-cold-open-howard-lutnick-appears-senate-commerce-secretary-1235680123/
+- news | Rolling Stone | 2026-12-20 | SNL’s Tucker Carlson Rages at ‘Anti-Capitalist Person of Color’: The Grinch | https://www.rollingstone.com/tv-movies/tv-movie-news/snl-weekend-update-tucker-carlson-rages-christmas-grinch-1235680121/

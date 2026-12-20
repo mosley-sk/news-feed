@@ -1,4 +1,4 @@
-# video — 2026-12-20 (Tokyo) — 14 items
+# video — 2026-12-20 (Tokyo) — 27 items
 # kind | source | published | title | link
 
 - news | DPReview | 2026-12-19 | Abby’s 2026 Photo of the Year: The shot that showed me what I want to make | https://www.dpreview.com/opinion/abbys-photo-of-the-year-the-shot-that-showed-me-what-i-want-to-make/
@@ -6,12 +6,25 @@
 - news | DaVinci Resolve coverage via Google News | 2026-12-18 | What has become of DE:Noise in 2026? - Foro3D | https://news.google.com/rss/articles/CBMigAFBVV95cUxPNlg2eURtM08xOThid1hSdi1vZEdqRXQ0WE9rdXpQQTg2M3VEaHRjWi05VEczUjhXa0pUaTFqcXBnMHBaOFBHRlMyY2RBdHlkbUh2S1lCYm1UQUNDY21QQnY3NDhTdVc5UkpKY1RTeE9zNHFDR1JxMDFjWjNPdmROQQ?oc=5
 - news | DaVinci Resolve coverage via Google News | 2026-12-18 | What has become of Mt. Mograph Motion in 2026? - Foro3D | https://news.google.com/rss/articles/CBMijgFBVV95cUxQeXNiOWlrRktGdzVQNk1fTUpYZk5sYWZSbnV2VjhCLVU3YmZRXzU0bTVGLVVyN050SnFDLXdGRVRFaW1COEpmX2YwVTRKOHIzM2tQVm9CQkxzWGdmVm41cElfWWFTMGpPZkVRQXE3Y1RMQ1MtbTlrc2NUUjd3bG9vSUgyZi1BdF8tOWw3N1lB?oc=5
 - news | DaVinci Resolve coverage via Google News | 2026-12-19 | DaVinci Resolve 21.2.2 Adds Nikon Camera Control - TechnoSports Media Group | https://news.google.com/rss/articles/CBMie0FVX3lxTE1LbnVDUnlRTU9uZzhqTkNibDdLS1MtaHQ2bnRYWFdDaVcyVE1UVVYyZ2xLLS0yWE8tcXN2X2sxUjRrbjlLV1F6cE5DNTJmam5VTFFJaUxMbUhuSUp0RC1TM2gxWGJoODhTaFZIYi1qcFVrVGJEanAzX2NMQQ?oc=5
+- news | DaVinci Resolve coverage via Google News | 2026-12-20 | Mac Video Editing Software: Free or Paid Editors - NeoTeo | https://news.google.com/rss/articles/CBMihwFBVV95cUxNd2YyaW81U2FmMnZ6Z1Q2SXY0cDRJM293TnNUeVpnUVhZOGFmTFVpVmhXRkdMb0Q1V1FmY2pFZW00SnJNcnUxNE4zQUw5aG93NHhkaFJjRm9ZdGZUZi1GUDJBWnhJSUV2N3V6ZzhuaDV0MUxBc21ZLUlESGYyaTQtMEtjdExDelU?oc=5
+- news | DaVinci Resolve coverage via Google News | 2026-12-20 | EMUL8 V4 film emulation plugin for DaVinci Resolve & Final Cut Pro - Newsshooter | https://news.google.com/rss/articles/CBMipwFBVV95cUxPR2xua2tMczlIenotMHZ6c0JKU29yN0VEWnA4eWt3UkU5ZUhlUVVMN2l4REFocmc0TWlyelFoR2lwN19wcTdDdXdqZi1sRlZ3UnNrckg1TE9lUExQUDBQTkEwdl9tbEY1ZGhnSEQyMnVGcVgtQ0J3YVJFLXJOZzk0dm4zZkVXWm5ZenJ0NTVfN0dRa0dqM0hFcG9ORDRHdThqR2pmTnFnRQ?oc=5
 - news | Digital Camera World | 2026-12-19 | This award-winning wildlife photo looks incredible, yet was shot by a student with a standard zoom and flash | https://www.digitalcameraworld.com/photography/awards-and-competitions/this-award-winning-wildlife-photo-looks-incredible-yet-was-shot-by-a-student-with-a-standard-zoom-and-flash
 - news | Digital Camera World | 2026-12-19 | From Earth to the far reaches of the cosmos and back: These are the 6 best astrophotography images of the week | https://www.digitalcameraworld.com/photography/astrophotography/a-journey-from-earth-to-the-far-reaches-of-the-cosmos-and-back-these-are-the-best-astrophotography-images-i-saw-this-week
 - news | Digital Camera World | 2026-12-19 | 16-year-old wildlife photographer captures "Tree of Life" and wins major international nature award | https://www.digitalcameraworld.com/photography/awards-and-competitions/16-year-old-wildlife-photographer-captures-tree-of-life-and-wins-major-international-nature-award
 - news | Digital Camera World | 2026-12-19 | Miss Instagram's viral "Top Nine" trend? It's back! These apps gather your top photos (and videos) of 2026 | https://www.digitalcameraworld.com/tech/social-media/miss-instagrams-viral-top-nine-trend-its-back-these-apps-gather-your-top-photos-and-videos-of-2026
+- news | Digital Camera World | 2026-12-20 | DJI Power Auro 2000 Elite review: Power your camera gear on the go –or just be ready for the apocalypse | https://www.digitalcameraworld.com/tech/chargers-power-banks-and-batteries/dji-power-auro-2000-elite-review
+- news | Digital Camera World | 2026-12-20 | Nomatic McKinnon Camera Pack 35L V2 review: A new and improved backpack for photographic travelers and explorers | https://www.digitalcameraworld.com/cameras/bags-and-backpacks/nomatic-mckinnon-camera-pack-35l-v2-review
+- news | Newsshooter | 2026-12-20 | DigitalFoto × Photoolex VB79 V-Mount Battery | https://www.newsshooter.com/2026/12/19/digitalfoto-x-photoolex-vb79-v-mount-battery/
+- news | Newsshooter | 2026-12-20 | NANLUX Matrix 2500 Quick Release Truss Clamp Adapter | https://www.newsshooter.com/2026/12/19/nanlux-matrix-2500-quick-release-truss-clamp-adapter/
+- news | Newsshooter | 2026-12-20 | FOOKUS POOKUS LazyCart | https://www.newsshooter.com/2026/12/19/fookus-pookus-lazycart/
+- news | Newsshooter | 2026-12-20 | GripFilm 16mm (5/8″) Super Mini Gobo Clamp | https://www.newsshooter.com/2026/12/19/gripfilm-16mm-5-8-super-mini-gobo-clamp/
+- news | Newsshooter | 2026-12-20 | EMUL8 V4 film emulation plugin for DaVinci Resolve & Final Cut Pro | https://www.newsshooter.com/2026/12/19/emul8-v4-film-emulation-plugin-for-davinci-resolve-final-cut-pro/
+- news | PRONEWS | 2026-12-20 | 「試聴のしおり」、複数のWAVから試聴メドレーと曲目表を作成 [APP SPOT] | https://jp.pronews.com/news/202612201126810404.html
+- news | PRONEWS | 2026-12-20 | 「Phosphene」、Macで音声付きAI動画・楽曲・画像を生成 [APP SPOT] | https://jp.pronews.com/news/202612201250810340.html
+- news | PRONEWS | 2026-12-20 | 「図解クリップ」、グラフアニメーション作成ツールを無料先行公開 [APP SPOT] | https://jp.pronews.com/news/202612201436810332.html
 - news | PetaPixel | 2026-12-19 | The Three-Year Journey to Digitize a 19th-Century Astrophotography Glass Plate Collection | https://petapixel.com/2026/12/19/a-three-year-journey-to-digitize-a-19th-century-astrophotography-glass-plate-collection/
 - news | PetaPixel | 2026-12-19 | We Retested the Fujifilm X-T6 Autofocus Performance with Boost Mode On and Off | https://petapixel.com/2026/12/19/we-retested-the-fujifilm-x-t6-autofocus-performance-with-boost-mode-on-and-off/
 - news | ProVideo Coalition | 2026-12-19 | My “Best of PVC Post Production” for 2026 | https://www.provideocoalition.com/my-best-of-pvc-post-production-for-2026/
 - news | デジカメ Watch | 2026-12-19 | 岡嶋和幸の「あとで買う」 2,060点目：ディフューズ＆バウンス対応のソフトボックス - デジカメ Watch | https://dc.watch.impress.co.jp/docs/column/okajima/2166328.html
 - news | デジカメ Watch | 2026-12-19 | 赤城耕一の「アカギカメラ」 第155回：“ヘリテージ”を超えた本質的なカメラの魅力。撮って良し、いじくり回して良しの「OM SYSTEM PEN」 | https://dc.watch.impress.co.jp/docs/column/akagi/2166223.html
+- news | デジカメ Watch | 2026-12-20 | 喜多規子 写真展：FLOW －奥日光－ | https://dc.watch.impress.co.jp/docs/news/exhibition/2166330.html
