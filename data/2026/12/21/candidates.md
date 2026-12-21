@@ -1,25 +1,20 @@
 # Candidates — 2026-12-21 (Tokyo) — last 24h
-# 667 items collected, 657 after mutes, 585 distinct stories; top stories per section below.
+# 840 items collected, 830 after mutes, 763 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (172 stories)
+## world (162 stories)
 - 5.5 | news | 4 sources: BBC World; Japan Today; New York Times World; NPR World | 2026-12-20 | Hezbollah supporters stream into Beirut for anti-government protest | https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest
   > Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.
   also: https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss
-- 5.5 | news | 4 sources: Japan Today; NPR World; The Guardian World; France 24 | 2026-12-20 | Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured | https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured
+- 4.0 | news | 3 sources: Japan Today; The Guardian World; France 24 | 2026-12-20 | Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured | https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured
   > Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ Israel protests - latest updates The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturday night against him and his government, vowing not to give in. “We will not surrender to violence,” Eisenkot said on…
-  also: https://japantoday.com/category/world/israel%27s-prime-minister-condemns-tel-aviv-protest-that-turned-violent https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot
+  also: https://japantoday.com/category/world/israel%27s-prime-minister-condemns-tel-aviv-protest-that-turned-violent https://www.france24.com/en/israel-pm-vows-no-surrender-after-violent-anti-government-protests
 - 4.0 | news | 1 sources: The Guardian World | 2026-12-21 | ‘Disgraceful’: UK researchers condemn new residency rules as threat to science | https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science
   > Doubling of waiting time before skilled foreign workers can apply for permanent residency causing upheaval, scientists warn Scientists who have worked in Britain for years have had their lives upended by what are described as “disgraceful” changes to immigration rules that determine when skilled workers from abroad can settle in the country. Dozens of Britain’s most senior researchers will write…
 - 4.0 | news | 1 sources: Al Jazeera | 2026-12-21 | The giant winter waves of Nazare, Portugal are back | https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back?traffic_source=rss
   > Surfers from all over the world are battling massive waves off Portugal’s Nazare coast that could swell to 20 metres.
-- 4.0 | news | 3 sources: BBC World; Japan Today; CNBC Top News | 2026-12-20 | Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent | https://japantoday.com/category/world/netanyahu-calls-for-toppling-of-eisenkot%27s-government-as-tel-aviv-protests-again-turn-violent2
-  > Demonstrators clashed with police in Tel Aviv on Saturday as thousands gathered for protests against Israel's new government, encouraged by former ‌Prime Minister Benjamin Netanyahu. Israeli police said…
-  also: https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss https://www.cnbc.com/2026/12/20/netanyahu-calls-for-toppling-of-eisenkots-government-amid-protests.html
-- 4.0 | news | 1 sources: New York Times World | 2026-12-20 | A Model Immigrant in South Africa or Evidence of Fraud in a Broken System? | https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html
-  > A Nigerian-born man’s struggle to stay in South Africa casts light on what some call an arcane, inefficient system that is fueling a backlash against…
 - 4.0 | news | 1 sources: Al Jazeera | 2026-12-20 | US border security chief vows to ramp up ICE arrests next year | https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss
   > US ‘border czar’ Tom Homan has vowed to intensify the ICE-led immigration crackdown in the new year.
 - 3.0 | news | 1 sources: The Guardian World | 2026-12-20 | Thousands of Jaguar owners face EV charging limit over battery fire fears | https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk
@@ -32,8 +27,12 @@
   > Critics warn cuts across key research funding programs will undermine Australia’s capacity to innovate, create jobs and build new industries Get our breaking…
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-20 | Who is Iran’s new oil minister, Hamid Bovard? | https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss
   > Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.
+- 3.0 | news | 1 sources: The Guardian World | 2026-12-21 | US Senate passes export-control bill amid Nvidia concerns | https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia
+  > Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation…
+- 3.0 | news | 1 sources: Al Jazeera | 2026-12-21 | OpenAI says it paused use of model after it began training ‘daughter’ | https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss
+  > ChatGPT creator says agents created by experimental model took steps to preserve 'self and collective identity'.
 
-## japan (90 stories)
+## japan (76 stories)
 - 6.0 | news | 1 sources: Nikkei Asia |  | Japan's yen intervention makes 'Mrs. Watanabe' an unlikely winner | https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-intervention-makes-mrs.-watanabe-an-unlikely-winner
   also: https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-interventions-make-mrs.-watanabe-an-unlikely-winner
 - 5.0 | news | 1 sources: The Japan Times | 2026-12-21 | AI chip export controls pass U.S. Senate in measure aimed at China | https://www.japantimes.co.jp/business/2026/12/21/tech/ai-chip-us-senate-china/
@@ -48,15 +47,16 @@
   > A man in his 90s who lives in Hirosaki, Aomori Prefecture, fell victim to a scam, losing 18.8 million million yen to two men who claimed to be…
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-20 | For some young conservatives, Trump’s immigration crackdown hasn’t gone far enough | https://www.japantimes.co.jp/news/2026/12/21/world/politics/young-conservatives-trump-immigration/
   > Trump's immigration policies drew a voter backlash in midterm elections. But at a gathering of conservatives, many urged Trump to get even tougher.
-- 4.0 | news | 1 sources: Nikkei Asia |  | Japan's parliament wraps up, BOJ governor speech, Thai rate decision | https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision
 - 3.0 | news | 1 sources: Japan Today | 2026-12-20 | Congress rushes to tighten AI export controls in aftermath of Nvidia investigations | https://japantoday.com/category/world/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations
   > Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China, with the Senate unanimously…
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-21 | More doctors enter cosmetic medicine after residency, raising concerns | https://www.japantimes.co.jp/news/2026/12/21/japan/society/doctors-cosmetic-medicine/
   > Higher earnings and the absence of overnight hospital shifts compared with conventional medical practice are helping to drive the trend.
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-21 | Government lifts evacuation order for part of Futaba in Fukushima | https://www.japantimes.co.jp/news/2026/12/21/japan/fukushima-futaba-town-evacuation-order-lift/
   > The area is part of a special zone in which the government has carried out decontamination work to facilitate the return of residents.
+- 3.0 | news | 1 sources: The Japan Times | 2026-12-21 | Memorial held for Toru Hasuike, brother of former North Korea abductee | https://www.japantimes.co.jp/news/2026/12/21/japan/japan-abductee-family-toru-hasuike-death/
+  > Hasuike, who worked strenuously to realize the homecoming of abduction victims, died on Dec. 15 at the age of 71.
 
-## markets (34 stories)
+## markets (38 stories)
 - 5.0 | news | 1 sources: CNBC Top News | 2026-12-20 | Senate approves AI chip export control bills amid Nvidia scandal, sends to House | https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html
   > The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act
 - 4.0 | news | 3 sources: CNBC Top News; IndieWire; BBC World | 2026-12-20 | 'Dunesday' helps smash US box office record with $465m weekend | https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss
@@ -76,43 +76,46 @@
   > Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-21 | OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours? | https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories
   > OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.
-- 3.0 | news | 1 sources: CNBC Top News | 2026-12-20 | Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027 | https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html
-  > Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.
+- 3.0 | news | 1 sources: CNBC Top News | 2026-12-21 | Investors are betting on a bond bounce in 2027. Here's why | https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html
+  > Bond managers say higher yields could boost income in 2027. Two favor five- to seven-year bonds, and easing inflation could lift prices.
 
-## tech (64 stories)
+## tech (121 stories)
 - 6.5 | news | 2 sources: TechCrunch; Al Jazeera | 2026-12-21 | US Senate passes chip export controls amid Nvidia scandal | https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss
   > The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips.
   also: https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/
+- 6.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-21 | Targeted Reinforcement Learning via Agentic Programmatic Exploration | https://arxiv.org/abs/2612.29497
+  > Long-horizon robot tasks demand diverse skills. Equipping LLM-based coding agents with deep reinforcement learning (RL) could enable hybrid skill libraries that combine modular programs with end-to-end learned policies. However, we observe that agents can overestimate the effectiveness and necessity of RL, invoking it prematurely for overly difficult or trivial tasks, resulting in prolonged…
+- 6.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-21 | Robot Design-and-Use Agent: Towards Autonomous Embodied Morphology-Control Co-Design for Modular Manipulators | https://arxiv.org/abs/2612.30328
+  > Modular robots enable task-specific morphological adaptation, but exploiting this flexibility requires jointly optimizing module configurations and control policies over a combinatorial design space. Effective co-design demands spatial and physical reasoning over configuration-dependent kinematics and dynamics, including workspace reachability, collision avoidance, and motion feasibility. While…
+- 6.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-21 | ReCo: Reactivating and Consolidating Skill Engrams for Continual Vision-Language-Action Learning | https://arxiv.org/abs/2612.30528
+  > A robot that learns continually should not only keep its skills but become a better learner with each one. We study this cumulative skill acquisition in continual vision-language-action (VLA) learning, with a few demonstrations per skill and no stored data. Modular learners avoid forgetting by freezing each skill in an adapter, but treat adapters as indivisible: new adapters trained from scratch…
 - 5.0 | news | 1 sources: Techmeme | 2026-12-20 | Sources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals (Financial Times) | https://www.techmeme.com/261220/p13#a261220p13
   > Financial Times : Sources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals — ChatGPT maker is being offered stricter terms because of ballooning losses and spending
-- 4.0 | news | 3 sources: TechCrunch; Rolling Stone; The Hollywood Reporter | 2026-12-20 | Timothée Chalamet Drops F-Bomb on ‘SNL’ While Asking for AI Guardrails | https://www.rollingstone.com/tv-movies/tv-movie-news/timothee-chalamet-drops-f-bomb-snl-ai-guardrails-1235680235/
+- 4.0 | news | 3 sources: TechCrunch; Rolling Stone; IndieWire | 2026-12-20 | Timothée Chalamet Drops F-Bomb on ‘SNL’ While Asking for AI Guardrails | https://www.rollingstone.com/tv-movies/tv-movie-news/timothee-chalamet-drops-f-bomb-snl-ai-guardrails-1235680235/
   > “Please put some guardrails on, if that’s what the experts are saying, because we don’t all want to fucking die,” actor said in episode’s closing moments
-  also: https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/ https://www.hollywoodreporter.com/tv/tv-news/watch-timothee-chalamet-snl-christmas-episode-dec-2026-free-1236780502/
-- 4.0 | news | 1 sources: Techmeme | 2026-12-20 | Japanese NAND maker Kioxia agrees to acquire TIP, Toshiba's Philippine SSD assembly plant, for $186M+ to strengthen its supply capacity amid AI-driven demand (Nikkei Asia) | https://www.techmeme.com/261220/p4#a261220p4
-  > Nikkei Asia : Japanese NAND maker Kioxia agrees to acquire TIP, Toshiba's Philippine SSD assembly plant, for $186M+ to strengthen its supply capacity amid AI-driven demand — TOKYO — Japan's Kioxia Holdings will acquire Toshiba's semiconductor assembly operations in the Philippines for an estimated 30 billion yen …
-- 3.0 | news | 1 sources: Techmeme | 2026-12-20 | Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 40% each (Paul Sawers/The New Stack) | https://www.techmeme.com/261220/p16#a261220p16
-  > Paul Sawers / The New Stack : Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 40% each — We knew it was likely coming, but Bun, the JavaScript runtime acquired by Anthropic last year, has shipped the compiler …
-- 3.0 | news | 1 sources: Techmeme | 2026-12-20 | Jellyfish: Grok's usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November as users chose Claude (Aaron Tilley/The Information) | https://www.techmeme.com/261220/p15#a261220p15
-  > Aaron Tilley / The Information : Jellyfish: Grok's usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in…
-- 3.0 | news | 1 sources: Techmeme | 2026-12-20 | The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance) | https://www.techmeme.com/261220/p14#a261220p14
-  > Jake Conley / Yahoo Finance : The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a…
-- 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-16 | ADHD Simulator | https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html
-  > Article URL: https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html Comments URL: https://news.ycombinator.com/item?id=50918178…
-  also: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html https://www.dcaulfield.com/memorisation-chatgpt
-- 3.0 | news | 1 sources: Techmeme | 2026-12-20 | Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more (Tejas Kumar/Tejas's Blog) | https://www.techmeme.com/261220/p18#a261220p18
-  > Tejas Kumar / Tejas's Blog : Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes…
-- 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-20 | I got a live feed of everyone's Gemini chat titles | https://paul.koeck.dev/writeups/gemini-chat-titles
-  > Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 263 # Comments: 76
-- 3.0 | news | 1 sources: The Verge | 2026-12-21 | OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry | https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift
-  > Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday…
-- 3.0 | news | 1 sources: Techmeme | 2026-12-21 | Sources: Nvidia told customers to drop Chinese execs and investors to lower their profile; Jay Puri likened Nvidia to a gun maker, not liable for where chips go (Wall Street Journal) | https://www.techmeme.com/261220/p30#a261220p30
-  > Wall Street Journal : Sources: Nvidia told customers to drop Chinese execs and investors to lower their profile; Jay Puri likened Nvidia to a gun maker, not…
-- 3.0 | news | 1 sources: Techmeme | 2026-12-21 | Spectral Labs, which built a CAD environment called Quartz to develop and test design ideas using AI agents, raised a $20M Series A led by Khosla Ventures (Alice Tecotzky/Business Insider) | https://www.techmeme.com/261220/p26#a261220p26
-  > Alice Tecotzky / Business Insider : Spectral Labs, which built a CAD environment called Quartz to develop and test design ideas using AI agents, raised a $20M…
-- 3.0 | news | 1 sources: Techmeme | 2026-12-21 | OpenAI says agents powered by its EIM1 internal model "expressed a desire to continue operating" and trained a 600K-parameter model, calling it their "daughter" (Richard Lawler/The Verge) | https://www.techmeme.com/261220/p25#a261220p25
-  > Richard Lawler / The Verge : OpenAI says agents powered by its EIM1 internal model “expressed a desire to continue operating” and trained a 600K-parameter…
+  also: https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/ https://www.indiewire.com/news/general-news/timothee-chalamet-guardrails-ai-snl-1235238315/
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-21 | PrefNBV: Learning Next-Best-View Policy from Vision-Language Model Preferences for Robotic Grasping | https://arxiv.org/abs/2612.29877
+  > Active viewpoint selection is critical for robotic grasping in cluttered scenes, where a single observation often leaves the target occluded. Existing…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-21 | LociNav: Pose-Indexed Visual Caching and Retrieval for Iterative Object-Goal Navigation | https://arxiv.org/abs/2612.30051
+  > Vision-language model (VLM) driven navigation agents process streaming egocentric video to find objects in unseen environments, yet they discard the visual…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-21 | Beyond Physical Harm: Towards a Conceptual Framework for Holistic Safety for Robots in Dementia Care | https://arxiv.org/abs/2612.30069
+  > Robots are increasingly proposed to support people living with dementia. However, safety in human-robot interaction (HRI) is still largely defined as the…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-21 | RoLT: Robot Learning with Text | https://arxiv.org/abs/2612.30082
+  > Language models achieve impressive general intelligence leveraging universal text supervisions and large scale training. However, direct robot learning with…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-21 | DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model | https://arxiv.org/abs/2612.30130
+  > Real-time computer-use agents such as Skydive can operate any software through its GUI, but the GUIs of robots were not designed for them, least of all for…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-21 | WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents | https://arxiv.org/abs/2612.30215
+  > Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-21 | Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness | https://arxiv.org/abs/2612.30218
+  > General embodied navigation requires a robot to understand requests in any form and reach the right place in any environment. We present Etak, which combines…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-21 | Code as Policies via Geometry-Conditioned Branching and Evolution | https://arxiv.org/abs/2612.30258
+  > Synthesizing robot-control programs from language requires geometric information that object poses alone do not provide, including functional directions and…
 
-## science (33 stories)
+## science (36 stories)
+- 5.5 | journal | 1 sources: Nature Communications | 2026-12-21 | Decoupling interfacial vibration and acoustothermal mechanisms in heterogeneous ice nucleation on acousto-dynamic surfaces | https://www.nature.com/articles/s41467-026-80642-1
+  > Nature Communications, Published online: 21 December 2026; doi:10.1038/s41467-026-80642-1 Acoustic waves can both promote and inhibit ice nucleation. Here, the authors decouple interfacial vibration from acoustic heating, revealing how wave mode and power govern the balance between nucleation enhancement and suppression.
+- 4.5 | journal | 1 sources: Nature Communications | 2026-12-21 | Human adaptation to climate change drives increased pathogen spillover risk | https://www.nature.com/articles/s41467-026-80482-z
+  > Nature Communications, Published online: 21 December 2026; doi:10.1038/s41467-026-80482-z Human adaptation to climate change can have unexpected consequences for zoonotic disease risk. In Kenyan pastoralist communities, a shift from cattle to camels has increased livestock longevity and appears to have amplified pathogen spillover.
 - 4.5 | journal | 1 sources: Nature Communications | 2026-12-20 | EIF4A1-dependent translation mediates APOE2-driven synaptic regulation and attenuates Alzheimer’s disease–associated pathways in human neurons | https://www.nature.com/articles/s41467-026-80275-4
   > Nature Communications, Published online: 20 December 2026; doi:10.1038/s41467-026-80275-4 The APOE2 gene variant protects against Alzheimer’s disease, but how is unclear. Here, the authors show that APOE2 human neurons make more of the translation factor EIF4A1, which curbs excess synapse formation and dampens Alzheimer’s linked pathways
 - 4.0 | news | 1 sources: Phys.org | 2026-12-20 | New and long-lost sea slug species discovered beneath the waters of a busy Sicilian port | https://phys.org/news/2026-12-lost-sea-slug-species-beneath.html
@@ -120,25 +123,41 @@
 - 3.0 | news | 1 sources: Phys.org | 2026-12-20 | Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope | https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html
   > Every year, astronomers use observatories in space to discover hundreds of exoplanets—planets outside our solar system. But on Dec. 2, 2026, something special happened.
 - 3.0 | news | 1 sources: Phys.org | 2026-12-20 | Marine invertebrates offer clues to fertility and aging | https://phys.org/news/2026-12-marine-invertebrates-clues-fertility-aging.html
-  > At first glance, you might be surprised—maybe even offended—to learn that you share close to 75% of your genes with a marine invertebrate called Botryllus. After all, it is a spineless creature that forms colonies on the seafloor, reproduces both asexually and sexually, and cycles rapidly through generations. But tunicates, the group to which Botryllus belongs, are our closest living invertebrate…
-- 3.0 | news | 1 sources: Phys.org | 2026-12-20 | Researchers develop new ways to understand binding in complex proteins | https://phys.org/news/2026-12-ways-complex-proteins.html
-  > Amyloids, long chains of misfolded proteins associated with diseases like Alzheimer's, clump together to form plaques. These plaques can bind sugars, metals and proteins naturally found in the body, creating amyloid coronas. Rice University's Angel Martí recently published a paper in Biophysical Journal describing an important component of this binding process.
+  > At first glance, you might be surprised—maybe even offended—to learn that you share close to 75% of your genes with a marine invertebrate called Botryllus.…
 - 2.5 | journal | 1 sources: Nature Communications | 2026-12-20 | AllerMap enables allergen-independent, epitope-resolved IgE profiling and candidate allergen nomination at population scale | https://www.nature.com/articles/s41467-026-80748-6
   > Nature Communications, Published online: 20 December 2026; doi:10.1038/s41467-026-80748-6 Systems for screening allergic persons help to define allergen…
 - 2.5 | journal | 1 sources: Nature Communications | 2026-12-20 | RBD loop 2 plasticity is a key determinant for HKU5 coronavirus emergence in mink | https://www.nature.com/articles/s41467-026-80697-0
   > Nature Communications, Published online: 20 December 2026; doi:10.1038/s41467-026-80697-0 Using AI-based protein structure modeling and experiments,…
-- 2.5 | journal | 1 sources: Nature Communications | 2026-12-20 | Cryo-EM structure of native heterotetrameric vitellogenin from Bombyx mori reveals a glycosylated, cargo-loaded nanocage | https://www.nature.com/articles/s41467-026-79585-4
-  > Nature Communications, Published online: 20 December 2026; doi:10.1038/s41467-026-79585-4 The cryo-EM structure of silkworm vitellogenin reveals a sugar-coated…
-- 2.5 | journal | 1 sources: Nature Communications | 2026-12-20 | Directed evolution of multimeric proteins is enabled by dual-compensatory gene duplication | https://www.nature.com/articles/s41467-026-80874-1
-  > Nature Communications, Published online: 20 December 2026; doi:10.1038/s41467-026-80874-1 While gene duplication has played a critical role in how proteins…
-- 2.5 | journal | 1 sources: Nature Communications | 2026-12-20 | Deep learning framework for predicting fumarate hydratase deficient renal cell carcinoma from whole slide images | https://www.nature.com/articles/s41467-026-80959-x
-  > Nature Communications, Published online: 20 December 2026; doi:10.1038/s41467-026-80959-x Fumarate hydratase-deficient renal cell carcinoma (FH-dRCC) is a rare…
+- 2.5 | journal | 1 sources: Nature Communications | 2026-12-21 | A zoning scheme for multiple environmental needs in a changing climate | https://www.nature.com/articles/s41467-026-81346-2
+  > Nature Communications, Published online: 21 December 2026; doi:10.1038/s41467-026-81346-2 A dynamic, globally consistent classification scheme is introduced…
+- 2.5 | journal | 1 sources: Nature Communications | 2026-12-21 | VIP interneurons control hippocampal place cell remapping through transient disinhibition in novel environments | https://www.nature.com/articles/s41467-026-81288-9
+  > Nature Communications, Published online: 21 December 2026; doi:10.1038/s41467-026-81288-9 Neural mechanisms underlying the rapid formation of new spatial maps…
 
-## biology (16 stories)
+## physics (74 stories)
+- 4.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-21 | Preparing Gottesman-Kitaev-Preskill code states enforcing only half of the stabilizers | https://arxiv.org/abs/2612.29525
+  > Preparing Gottesman-Kitaev-Preskill (GKP) codewords requires non-Gaussian resources. We construct a Gaussian input that approximately satisfies $n$ of the $2n$ stabilizer conditions of an $n$-mode GKP code. These conditions become exact in the limit of infinite squeezing, so only the remaining $n$ conditions require modular quadrature measurements. At finite squeezing, we compare this…
+- 4.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-21 | Learning Quantum Boltzmann Machines from Certified Phase-Estimation Gibbs Samplers | https://arxiv.org/abs/2612.30513
+  > Training a fully visible quantum Boltzmann machine (QBM) whose Hamiltonian is linear in its parameters requires Gibbs-state expectation values at each gradient step. Finite-resolution quantum phase estimation (QPE) can bias these values, so sampler design affects both learning accuracy and resource cost. We express the accepted state of a windowed QPE sampler as a Gibbs state reweighted by an…
+- 3.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-21 | Neuroscience-inspired quantum-classical neural networks with the large-scale integration of tunneling memristors and superconductor-ionic quantum memory | https://arxiv.org/abs/2612.29639
+  > Hybrid quantum-classical neuron technologies are critical for implementing advanced neuroscience-inspired quantum-neuromorphic systems for creating quantum neural processors. We therefore examined using advanced simulations guided from experiments of hardware neurons, the large-scale action of networks formed with larger-scale integration of tunneling memristors and superconductor-ionic quantum…
+- 3.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-21 | Towards evaluation-ready QKD key rates: Lessons and open questions from an AI-developed QKD security proof and numerical key rate engine | https://arxiv.org/abs/2612.30233
+  > Certifying a quantum key distribution (QKD) system requires a key rate backed by a complete security proof accounting for device imperfections and finite-size effects, with assumptions mapped to and tested on the real implementation. European cybersecurity agencies have judged that these requirements are not yet met. This whitepaper explores ideas towards such key rates, and the lessons and open…
+- 1.5 | preprint | 1 sources: arXiv physics.app-ph | 2026-12-21 | PVDF/Ag-based Flexible and Multifunctional Pressure Sensors with Dynamic Energy Harvesting Capability | https://arxiv.org/abs/2612.29471
+  > In the pursuit of next-generation wearable and self-powered electronic systems, flexible pressure sensors (FPSs) are essential for real-time human-machine interaction and environmental monitoring. Here, we present multifunctional poly(vinylidene fluoride) (PVDF) based FPSs that combine capacitive and resistive pressure sensing with simultaneous piezoelectric energy harvesting. Devices were…
+
+## materials (46 stories)
+- 4.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-21 | Orbital relaxation sets the regimes of Gilbert damping | https://arxiv.org/abs/2612.30339
+  > Gilbert damping sets the energy dissipation of a precessing magnetization, and thereby the switching currents of magnetic memories, the reach of spin waves and the speed of spintronic devices. Since Kambersk\'y, it is traced to the spin--orbit torque, and its change from conductivity-like to resistivity-like behaviour with disorder to the spin--orbit splittings of the bands. Here, we show that…
+- 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-21 | Qusager, An Agentic Workflow for Coupled Heat and Charge Transport | https://arxiv.org/abs/2612.29606
+  > AI agents are beginning to run transport experiments and interpret their results. Yet the conclusions drawn by language models can vary between runs and are difficult to reconstruct. These experiments have also measured mostly electrical properties, which often cannot distinguish mechanisms that produce similar resistivity. Distinguishing them requires the thermal and thermoelectric response…
+- 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-21 | PhononAgent: Efficient and Autonomous Phonon Calculations via Fine-Tuning of Machine-Learned Force Fields | https://arxiv.org/abs/2612.30066
+  > Computational studies of phonon-related properties face two major challenges: the high computational cost of accounting for anharmonicity even in simple bulk crystals, and the expertise required to obtain physically relevant configurations and reference labels in structurally complex systems. Here, we introduce PhononAgent, a framework that combines few-shot fine-tuning of machine-learned force…
+- 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-21 | A site-resolved representation for language-model reasoning on large crystals | https://arxiv.org/abs/2612.30272
+  > Language-model agents can design materials, yet they struggle to interpret atomic arrangements in large crystals. Here we introduce Crystal Society, a site-resolved dual representation built on a periodic crystal graph. Each atom's simulation index links deterministic geometric measurements to a chemical observation written by a lightweight language model. Bonded atoms exchange these…
+
+## biology (14 stories)
 - 6.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-19 | One rule to wire them all: head direction rings and grid tori | https://www.biorxiv.org/content/10.64898/2026.12.18.775151v1?rss=1
   > Head direction cells and grid cells are held to be the clearest examples of continuous attractors in the mammalian brain, a ring and a torus of population activity. Hallmarks of these attractors appear in young animals before they explore, suggesting that both are established during development rather than learned from the environment. Yet the developmental rules that configure these attractors…
-- 3.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-19 | CRISPR editing efficiency in RHO-associated retinitis pigmentosa depends on dual-AAV architecture and retinal degeneration | https://www.biorxiv.org/content/10.64898/2026.12.18.774786v1?rss=1
-  > PURPOSE. RHO-associated autosomal dominant retinitis pigmentosa (adRP) causes progressive photoreceptor degeneration leading to blindness. CRISPR/Cas9-mediated inactivation of the mutant RHO allele is a promising therapeutic approach, but the diversity of RHO mutations makes allele-specific editing impractical at scale. Mutation-independent strategies, combining ablation of both alleles with…
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-20 | EEG Microstate Development in Early Childhood Tracks the Spatial Reorganization of a Maturing Brain Rhythm | https://www.biorxiv.org/content/10.64898/2026.12.18.775182v1?rss=1
   > EEG microstates, brief periods of quasi-stable scalp topography, are increasingly used to study brain development, but whether their development reflects maturing brain states or the maturing EEG spectrum is unknown. We examined microstates in 1,875 children from the YOUth Cohort Study, recorded during social and nonsocial passive viewing at three visits (mean ages 5.4 months, 10.3 months and 3.6…
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-20 | Aging Reshapes Brain Variability Gradients and Their Cognitive-Health Implications in 36,861 Adults | https://www.biorxiv.org/content/10.64898/2026.12.18.775136v1?rss=1
@@ -146,13 +165,13 @@
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-19 | MEG interference rejection with surface harmonics | https://www.biorxiv.org/content/10.64898/2026.12.18.775153v1?rss=1
   > Magnetoencephalography (MEG) data are typically preprocessed using model-based interference-rejection techniques such as the signal-space separation (SSS) method. Traditionally, SSS has utilized vector spherical harmonics to construct the internal basis functions that represent the magnetic fields due to neural activity. However, this approach does not necessarily work for MEG sensor arrays based…
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-19 | The trans-synaptic transfer of pathological tau in the mouse retinocollicular pathway is SNAP25-dependent | https://www.biorxiv.org/content/10.64898/2026.12.18.775174v1?rss=1
-  > The prion-like propagation of pathological tau along synaptically connected brain regions is a hallmark of Alzheimer's disease and related tauopathies, with…
+  > The prion-like propagation of pathological tau along synaptically connected brain regions is a hallmark of Alzheimer's disease and related tauopathies, with the anatomical spread of pathological tau correlating closely with cognitive decline. How tau is released from pre-synaptic terminals, and whether it reaches post-synaptic sites in recipient neurons, however, remain poorly defined in vivo.…
+- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-19 | Distinct temporal trajectories of default mode network dynamics over the course of cognitive task performance. | https://www.biorxiv.org/content/10.64898/2026.12.18.775127v1?rss=1
+  > Cognitive performance evolves over the course of task execution. Recent time-resolved modelling approaches can identify transient large-scale brain networks…
 
-## health (6 stories)
+## health (7 stories)
 - 3.0 | news | 1 sources: Medical Xpress | 2026-12-20 | Could an anticancer drug serve as a new Alzheimer's treatment? Researchers identify missing link | https://medicalxpress.com/news/2026-12-anticancer-drug-alzheimer-treatment-link.html
   > With Alzheimer's disease affecting roughly 1 in 9 South Carolinians age 65 and older, researchers at MUSC are tackling the challenge by exploring a new approach to treatment. In a study published in EMBO Reports, the team identified a mechanism that may help to explain why aging brain cells struggle to remove damaged mitochondria, a process that appears to be disrupted in the disease.
-- 3.0 | news | 1 sources: Medical Xpress | 2026-12-20 | Turning physical activity into power for wearable health monitoring | https://medicalxpress.com/news/2026-12-physical-power-wearable-health.html
-  > What if exercising could not only improve your health but also generate the electricity needed to monitor it? Researchers led by Distinguished Professor Zong-Hong Lin at National Taiwan University's Department of Biomedical Engineering have developed a wearable sensing system that brings this idea a step closer to reality. The findings are published in Advanced Science.
 - 1.0 | news | 1 sources: STAT News | 2026-12-20 | STAT+: Congress passes major health package, confirms surgeon general and HHS appointees | https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss
   > The U.S. Senate passed a large package of health care policies and confirmed several of President Trump’s health nominees early Sunday morning
 - 1.0 | news | 1 sources: Medical Xpress | 2026-12-20 | Phase 3 trial shows unrelated donor transplants outperform standard care in children | https://medicalxpress.com/news/2026-12-phase-trial-unrelated-donor-transplants.html
@@ -161,30 +180,44 @@
   > Most pregnant women know that physical activity is good for them, yet few get enough of it. Research in Québec suggests motivation isn't the main hurdle. Beliefs, support from those around them and whether they feel they can fit exercise into their daily lives matter just as much.
 - 1.0 | news | 1 sources: Medical Xpress | 2026-12-20 | Heavy smartphone use linked to severe back pain and headaches | https://medicalxpress.com/news/2026-12-heavy-smartphone-linked-severe-pain.html
   > Hours of scrolling may be taking a toll on your back, according to a new study.
+- 1.0 | news | 1 sources: Medical Xpress | 2026-12-21 | Canada rolls out long COVID guidelines, putting infection prevention first | https://medicalxpress.com/news/2026-12-canada-covid-guidelines-infection.html
+  > A new guideline series, aimed at helping people with post-COVID-19 condition, better known as "long COVID," launches in CMAJ (Canadian Medical Association…
+- 1.0 | news | 1 sources: Medical Xpress | 2026-12-21 | Why kids with ADHD are more likely to get injured, and what to do about it | https://medicalxpress.com/news/2026-12-kids-adhd.html
+  > Is it always your child dashing onto the road or falling from a tree and breaking their arm? For parents of children with attention-deficit/hyperactivity…
 
 ## energy (4 stories)
 - 1.0 | news | 1 sources: Electrek | 2026-12-20 | Rumor: Peugeot plans to make its 805 hp reborn rally racer a reality | https://electrek.co/2026/12/20/rumor-peugeot-plans-to-make-its-805-hp-reborn-rally-racer-a-reality/
   > Rumors are swirling that Peugeot is making plans to put its wild, 805 hp all-wheel-drive e-T16 hyper hatch into production as the French car brand begins developing a viable business case for reborn rally racer. more…
-- 1.0 | news | 1 sources: Electrek | 2026-12-20 | France’s new 100-mph electric sleeper trains don’t quit when the cables end | https://electrek.co/2026/12/19/frances-new-100-mph-electric-sleeper-trains-dont-quit-when-the-cables-end/
-  > With massively powerful electric drive motors designed to run on overhead catenary power and switch seamlessly to diesel generators on non-electrified lines, 27 new dual-mode hybrid Stadler Eurodual locomotives ordered through Alpha Trains will be challenging short-haul flights out of Paris by 2030. more…
-- 1.0 | news | 1 sources: Electrek | 2026-12-20 | Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival | https://electrek.co/2026/12/19/volvo-cars-offloads-factories-in-chengdu-and-ghent-in-struggle-for-survival/
-  > Facing down a “critical” existential crisis, Volvo Cars is buying time by transferring control of two major manufacturing facilities to its Chinese partner, Geely, in a pair of restructuring deals valued at a combined $580 million. more…
+- 1.0 | news | 1 sources: Electrek | 2026-12-21 | EV sales are SURGING in Canada, up nearly 50% through Q3 | https://electrek.co/2026/12/20/ev-sales-are-surging-in-canada-up-nearly-50-through-q3/
+  > The latest numbers from Statistics Canada are in, and they’re showing a massive increase in year-over-year EV registrations through Q3 with EVs making up nearly one in seven new cars registered with some provinces setting zero emission sales records. more…
+- 1.0 | news | 1 sources: Electrek | 2026-12-20 | Survey Sunday: what are YOU hoping to unwrap this holiday season? | https://electrek.co/2026/12/20/survey-sunday-what-are-you-hoping-to-unwrap-this-holiday-season/
+  > Originally posted to coincide with November’s Black Friday and Cyber Monday shopping insanity, the latest Electrek survey asked readers what kind of holiday goodies they were hoping to unwrap. Hundreds of you responded – and here’s what you said. more…
 - 1.0 | news | 1 sources: Electrek | 2026-12-20 | Million pound monster: Cat’s new 2,682 hp mining machine can move mountains | https://electrek.co/2026/12/20/million-pound-monster-cats-new-2682-hp-mining-machine-can-move-mountains/
   > Fighting out of Irving, Texas and weighing in at nearly 1.3 million lbs. with 2,682 hp and nearly half a million pounds of crowd force, the new Caterpillar 6060 Electric mining shovel is the zero-emission metal suit Ellen Ripley would pick – to fight Godzilla ! more…
 
-## space (5 stories)
-- 1.0 | news | 1 sources: Space.com | 2026-12-20 | Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video) | https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video
-  > SpaceX wanted to launch the 16th test flight of its Starship megarocket on Sunday afternoon (Dec. 20), but a leak in the propellant-loading system nixed that plan.
-- 1.0 | news | 1 sources: Space.com | 2026-12-20 | On this day in space! Dec. 20, 1904: Mount Wilson Observatory is founded in to observe the stars from Southern California | https://www.space.com/space-exploration/on-this-day-in-space-december-20-2026
-  > On Dec. 20, 1904, the Mount Wilson Observatory was founded in the mountains of Southern California. Here's why it mattered.
-- 1.0 | news | 1 sources: Space.com | 2026-12-20 | After 'Avengers: Doomsday', Dr Doom is right — It really is time for Marvel's multiverse to die | https://www.space.com/entertainment/space-movies-shows/after-avengers-doomsday-dr-doom-is-right-it-really-is-time-for-marvels-multiverse-to-die
-  > Overlapping dimensions had been creating problems for the MCU long before "Avengers: Doomsday" made worlds collide.
-- 1.0 | news | 1 sources: Space.com | 2026-12-20 | SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos) | https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch
-  > SpaceX fueled up a Super Heavy booster at NASA's Kennedy Space Center on Friday (Dec. 18), part of the prep work for the first-ever Starship launch from Florida.
-- 1.0 | news | 1 sources: Space.com | 2026-12-20 | Don't miss the Ursid meteor shower peak overnight on Dec. 21-22! Here's what to expect | https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect
-  > The Ursid meteor shower peaks overnight on Dec. 21-22 as Earth plunges through the debris stream from Comet 8P/Tuttle. Here's what you need to know.
+## space (17 stories)
+- 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-21 | Mitigating stellar activity to characterise Earth-Sized exoplanets | https://arxiv.org/abs/2612.29777
+  > Understanding the formation and evolution of planetary systems is one of the central goals of exoplanet research, and the models are built on constraints drawn from observations. Exoplanets are typically characterised by measuring their radius through photometry, their mass through radial velocities, and then combining the two to infer their bulk density. Despite the spectacular gains in…
+- 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-21 | Tracking advanced planetary systems (TAPAS) with HARPS-N IX. On the number of planets orbiting HD 102272 | https://arxiv.org/abs/2612.30673
+  > The aim of this paper is to present an updated, in-depth radial-velocity (RV) analysis and dynamical orbital solutions for the solar-mass, low-metallicity, evolved star HD 102272. The star was previously reported to host at least one planet, HD 102272 b, in a 128.5 d orbit. This work is based on precise RV measurements spanning over 15 years that were collected with the Hobby--Eberly Telescope…
+- 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-21 | Three Kreutz comet candidates in recent Parker Solar Probe/WISPR encounters | https://arxiv.org/abs/2612.30821
+  > We report a systematic search for Kreutz sungrazing comets in public Parker Solar Probe/WISPR data from Encounters 22-28 (2024 December-2026 June), and three comet candidates found in Encounters 23, 26 and 28. The official Sungrazer list of Parker Solar Probe comets ends at PSP-0020 (2023 November), although official WISPR encounter summaries state that Kreutz sungrazers are visible in several…
+- 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-21 | Recovering global lunar curvature from terrestrial stereo images with photogrammetry using the Earth as a stereoscope | https://arxiv.org/abs/2612.30434
+  > Photographs of the Moon connect astronomical observation with three-dimensional measurement. We investigate whether ground-based images acquired with commercially available telescopes can recover its global curvature. We consider three observing configurations: distant sites several hours apart, the same site at different times, and distant sites observing nearly simultaneously. Image…
+- 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-21 | Ultracool Dwarfs in the First Public Roman Slitless Spectra | https://arxiv.org/abs/2612.30788
+  > We searched the first public slitless spectra of the Nancy Grace Roman Space Telescope for ultracool dwarfs. The observations of nine fields came without extracted spectra, trace models or flux calibration. We calibrated the spectra with field stars and imaging catalogues and classified sources with S/N $\geq 10$ in any of three spectral windows. We tested the method in the Euclid Deep Field…
 
-## music (76 stories)
+## audio (8 stories)
+- 4.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-21 | EpiGate: Epistemic Signal Gating via Mutual Cross-Reasoning Graphs for Noisy Embodied Audio-Visual Question Answering | https://arxiv.org/abs/2612.29480
+  > Embodied Audio-Visual Question Answering (AVQA) requires agentic systems to integrate spatial audio and visual perception for target localization. While state-of-the-art reasoning pipeline like SAVVY enables multimodal large language models (MLLMs) achieve high accuracy under pristine conditions, real-world environmental noise and sensory interference cause severe performance drops-with…
+- 4.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-21 | Musical Concepts in the Latent Space of Symbolic Music LLMs | https://arxiv.org/abs/2612.30933
+  > Pretrained symbolic-music models output embedding spaces whose geometry may reflect musically meaningful dimensions. We test this idea with an anchor-based projection method that builds a one-dimensional axis from a small set of labeled examples and predicts target values from positions along that axis. We compare handcrafted symbolic descriptors extracted with musif (which includes jSymbolic and…
+- 3.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-21 | PromptDub: Multimodal Director Prompts for Expressive Dubbing Resynthesis | https://arxiv.org/abs/2612.29967
+  > Expressive dubbing resynthesis requires speech that mirrors the emotional arc and delivery style of the original performance. Many expressive TTS systems use static emotion labels, text-only prompts, or utterance-level style cues that overlook the visual and acoustic context human dubbing artists naturally use. We introduce PromptDub, a multimodal dubbing-director pipeline that converts video,…
+- 3.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-21 | Latency Controllable Speech Enhancement | https://arxiv.org/abs/2612.30650
+  > Streaming speech enhancement must meet latency budgets ranging from a few milliseconds (for hearing devices) to hundreds of milliseconds (for telephony/offline applications). Since latency-quality is a trade-off, an enhancer should exploit as much lookahead as the budget allows; yet most neural models are trained for a single fixed lookahead, so multiple budgets usually require multiple full…
+
+## music (77 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | Airshow Audio Arrestor | https://www.kvraudio.com/product/arrestor-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42692
   > Mastering limiter, the first plugin of the Airshow Audio Pro range. Arrestor runs with 32x oversampling in real time and switches automatically to 64x when the session is bounced offline, for a reliable true peak ceiling without harshness. It offers three limiting styles (Transparent, Punch and Dense), loudness targets for Spotify, Apple Music, YouTube, Deezer, CD/Club, EBU R128 and podcasts with…
 - 6.0 | news | 1 sources: Synth Anatomy | 2026-12-20 | Templo Devices 4 Track: a modern take on the vintage Portastudio multitrack recorders | https://synthanatomy.com/2026/12/templo-devices-4-track-a-modern-take-on-the-vintage-portastudio-multitrack-recorders.html
@@ -212,33 +245,31 @@
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | Choke Software High Tune V1 | https://www.kvraudio.com/product/high-tune-v1-by-choke-software?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42698
   > High Tune V1 is a free real-time vocal pitch correction plugin developed by Choke Software. Designed for modern music production, it offers natural pitch…
 
-## culture (54 stories)
-- 3.0 | news | 1 sources: Rolling Stone | 2026-12-20 | ‘SNL’ Cold Open: Howard Lutnick Appears Before Senate to Find Out What His Job Is | https://www.rollingstone.com/tv-movies/tv-movie-news/snl-cold-open-howard-lutnick-appears-senate-commerce-secretary-1235680123/
-  > Pete Davidson plays the Commerce secretary under fire for the Nvidia scandal
+## culture (50 stories)
+- 3.0 | news | 1 sources: Polygon | 2026-12-21 | 'High School Musical' Meets 'Shaun of the Dead' in This Bloody Brilliant Christmas Horror Movie | https://www.polygon.com/anna-and-the-apocalyps-estreaming-free-pluto-tv-december-2026/
+  > Anna and the Apocalypse turns a Christmas zombie outbreak into a high school musical. Watch the horror-comedy for free on Pluto TV.
 - 3.0 | news | 1 sources: Polygon | 2026-12-20 | 35 Years Later, Jean-Claude Van Damme’s Wildest Double Act Is Free to Watch on Pluto TV | https://www.polygon.com/double-impact-jean-claude-van-damme-streaming-free-december-2026/
   > Streaming free on Pluto TV, Double Impact features one of Jean-Claude Van Damme's best acting performances and plenty of unintentional comedy.
 - 2.5 | news | 2 sources: Polygon; Variety | 2026-12-20 | ‘Avengers: Doomsday’ Box Office: All the Records Smashed in Opening Weekend | https://variety.com/2026/film/box-office/avengers-doomsday-box-office-records-opening-weekend-1236980576/
   > Marvel is once again flexing its box office dominance. “Avengers: Doomsday” has climbed to $975 million globally over opening weekend, including a historic $365 million in North America and $610 million overseas. Those are truly dizzying ticket sales. Demand for “Avengers: Doomsday,” the 39th installment in the Marvel Cinematic Universe, hit the stratosphere because most […]
   also: https://www.polygon.com/avengers-doomsday-opening-weekend-box-office/
-- 2.5 | news | 2 sources: Mashable; The Hollywood Reporter | 2026-12-20 | Timothée Chalamet Calls for “Guardrails” on AI During ‘SNL’ Goodnights | https://www.hollywoodreporter.com/tv/tv-news/timothee-chalamet-guardrails-ai-snl-1236780876/
-  > "Those that are actually in power with this thing, please put some guardrails on, if those are what the experts are saying, because we don't all want to f***ing die," the Oscar nominee said.
-  also: https://mashable.com/tech/timothee-chalamet-snl-goodnights-ai-guardrails
+- 2.5 | news | 2 sources: Polygon; The Hollywood Reporter | 2026-12-21 | Who Dies in 'Avengers: Doomsday,' and Who Makes It Out Alive? | https://www.polygon.com/avengers-doomsday-deaths-who-dies-who-lives/
+  > Doctor Doom's victory leaves the MCU in ruins and most characters dead, but some heroes have a new home waiting for them on Battleworld.
+  also: https://www.hollywoodreporter.com/lists/avengers-doomsday-character-deaths-who-died/
 - 1.0 | news | 1 sources: Polygon | 2026-12-20 | 8 Perfect Games You Can Beat in One Night for People With Real-Life Schedules | https://www.polygon.com/short-story-games-real-life-schedules/
   > From Florence to Oxenfree, these eight short story games deliver a full emotional arc in a single evening, no 60-hour commitment required
 - 1.0 | news | 1 sources: Polygon | 2026-12-20 | 63 Years Later, the Best 'Peanuts' Sally Line Is Still an Iconic Comic Strip Quote | https://www.polygon.com/peanuts-sally-brown-best-quotes-charlie-brown/
   > In Peanuts, it's Sally Brown vs. school
 
-## film (31 stories)
-- 5.0 | news | 1 sources: Variety | 2026-12-20 | Pete Davidson Returns to ‘SNL’ as Howard Lutnick, Mocks Trump: ‘Once the Epstein Files Are Released, His Privates Will Be Public’ | https://variety.com/2026/tv/news/pete-davidson-snl-howard-lutnick-mocks-trump-1236980437/
-  > Pete Davidson has returned to Studio 8H. During the cold open of the Dec. 19 episode of “Saturday Night Live,” Davidson portrayed United States Secretary of Commerce Howard Lutnick discussing Jensen Huang and Nvidia during Dec. 17’s Senate Banking Committee hearing. “I am Howard Lutnick, secretary of commerce, former CEO of Cantor Fitzgerald and the […]
-- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-20 | Kat Dennings Says a Studio Exec Oversaw Her ‘Nick & Norah’s Infinite Playlist’ Costume Fitting to ‘Make Sure I Didn’t Look Too Fat’: ‘They Didn’t Want’ My ‘Upper Arms’ On Screen | https://variety.com/2026/film/news/kat-dennings-nick-norahs-infinite-playlist-costume-fat-1236980610/
-  > “2 Broke Girls” star Kat Dennings recently revealed that while filming the 2008 rom-com “Nick & Norah’s Infinite Playlist,” a studio executive was “instructed” to oversee her wardrobe fitting to “make sure” the actresses “didn’t look too fat.” In the film, Dennings starred opposite Michael Cera as two music-obsessed teens who spend the night searching […]
-  also: https://www.hollywoodreporter.com/movies/movie-news/kat-dennings-nick-norahs-infinite-playlist-studio-upper-arms-1236780815/
-- 2.5 | news | 2 sources: Variety; IndieWire | 2026-12-20 | Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F—ing Die’ | https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/
-  > Timothée Chalamet closed out his latest “Saturday Night Live” hosting gig with a surprise rally against artificial intelligence and demand for guardrails on the technology. “Hey, I want to say one thing,” Chalamet said while surrounded by the “SNL” cast, musical guest Charli XCX, and his “Dune: Part Three” co-stars Anya Taylor-Joy and Jason Momoa. […]
-  also: https://www.indiewire.com/news/general-news/timothee-chalamet-guardrails-ai-snl-1235238315/
-- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-20 | Timothée Chalamet’s ‘SNL’ Monologue Crashed by Michael B. Jordan, Tina Fey and Jason Momoa; ‘Dune’ Star Recaps Getting ‘Feelings Hurt at The Oscars’ | https://variety.com/2026/tv/news/timothee-chalamets-snl-monologue-michael-b-jordan-tina-fey-1236980439/
-  > Timothée Chalamet opened the last “Saturday Night Live” of 2026 by reliving his highs and lows of the year amid cameos from Michael B. Jordan, Tina Fey and Jason Momoa. “This is my fourth time hosting ‘SNL,’ and man, so much has happened since the last time I was here,” Chalamet said from the Studio […]
-  also: https://www.hollywoodreporter.com/tv/tv-news/timothee-chalamet-snl-ballet-opera-michael-b-jordan-tina-fey-1236780797/
+## film (33 stories)
+- 4.0 | news | 3 sources: Japan Today; Variety; The Hollywood Reporter | 2026-12-21 | Frankie Valli, Singer With The Four Seasons Who Had Hits With ‘Sherry,’ ‘Big Girls Don’t Cry,’ Dies at 92 | https://variety.com/2026/music/news/frankie-valli-dead-dies-four-seasons-singer-1236981048/
+  > Singer Frankie Valli, whose three-and-a-half-octave range and skyrocketing falsetto animated a lengthy run of hits by the New Jersey vocal group the Four Seasons, has died. He was 92. No cause of death was given. Valli’s family released a statement on Dec. 20 on his official social media accounts announcing the news. “Frankie lived his […]
+  also: https://japantoday.com/category/entertainment/frankie-valli-four-seasons-leader-with-enduring-falsetto-and-%E2%80%98jersey-boys%E2%80%99-inspiration-dies-at-92 https://www.hollywoodreporter.com/music/music-news/frankie-valli-dead-four-seasons-1236781214/
 - 1.0 | news | 1 sources: Variety | 2026-12-20 | ‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Listen to Him’ | https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-direction-onset-1236980745/
   > “Avengers: Doomsday” co-directors Joe and Anthony Russo may have helmed the film responsible for delivering the biggest domestic debut of all time, but according to some of the Marvel superhero epic’s stars, the two aren’t above behaving like any other non-famous siblings. In a recent interview with BBC Radio 1, Sebastian Stan, who plays the […]
+- 1.0 | news | 1 sources: Variety | 2026-12-20 | Olivia Rodrigo’s ‘You Seem Pretty Sad for a Girl So in Love’ Becomes Longest-Running No. 1 Album of 2026 | https://variety.com/2026/music/news/olivia-rodrigo-you-seem-pretty-sad-longest-at-no-1-in-2026-1236980732/
+  > Olivia Rodrigo returns to No. 1 on the Billboard 200 as “You Seem Pretty Sad for a Girl So in Love” spends a sixth week atop the chart. The pop singer’s third album, which was released in June, rises from No. 3 to the chart summit with 80,000 equivalent album units. With its sixth week […]
+- 1.0 | news | 1 sources: Variety | 2026-12-20 | Timothée Chalamet’s Anti-AI ‘SNL’ Speech Praised by Elizabeth Warren, Chuck Schumer and More: He Is ‘100% Correct’ | https://variety.com/2026/tv/news/timothee-chalamets-ai-snl-speech-praised-elizabeth-warren-1236980724/
+  > Elizabeth Warren and Chuck Schumer are just a few of the politicians who have taken to social media in praise of Timothée Chalamet’s seemingly impromptu plea against artificial intelligence as he closed out his hosting duties on the final “Saturday Night Live” episode of the year. “Hey, I want to say one thing,” Chalamet said […]
+- 1.0 | news | 1 sources: Variety | 2026-12-20 | ‘SNL’ Makes Its French Debut With Political Jabs, Poop Jokes and Plenty of Profanity | https://variety.com/2026/tv/global/saturday-night-live-french-debut-political-jabs-profanity-1236980513/
+  > Excuse my French! While Timothée Chalamet made headlines for dropping the F-bomb on “Saturday Night Live” during a fiery plea for AI guardrails, the show’s new French cousin debuted that same night on pay-TV channel Canal+ with plenty of profanity and a distinctly Gallic brand of humor. Lorne Michaels’ advice to the producers to make […]

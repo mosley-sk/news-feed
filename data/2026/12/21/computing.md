@@ -1,13 +1,31 @@
-# computing — 2026-12-21 (Tokyo) — 24 items
+# computing — 2026-12-21 (Tokyo) — 53 items
 # kind | source | published | title | link
 
 - news | INTERNET Watch | 2026-12-20 | 従業員100人以上の企業で10G回線利用が拡大～ソニービズネットワークス調査 | https://internet.watch.impress.co.jp/docs/news/2166087.html
 - news | INTERNET Watch | 2026-12-20 | ネットギア、屋外対応Wi-Fi 7アクセスポイント「WBE700Y」とProAV向けモデル「WBE708Y」発売 | https://internet.watch.impress.co.jp/docs/news/2165950.html
 - news | INTERNET Watch | 2026-12-20 | NTT、波長帯域の拡張により既設光ファイバー網の伝送容量を約5倍に拡大する技術を実証 | https://internet.watch.impress.co.jp/docs/news/2166211.html
 - news | INTERNET Watch | 2026-12-20 | ノートPCのバッテリー劣化を抑制する「保護モード」つきUSB急速充電器「Anker Laptop Charger Pro」、Ankerが発売 | https://internet.watch.impress.co.jp/docs/news/2166120.html
+- news | INTERNET Watch | 2026-12-20 | USB Type-CからHDMI/DisplayPortどちらにも出力できる変換アダプター「AD-ALCHDDP」、サンワサプライが発売 | https://internet.watch.impress.co.jp/docs/news/2165444.html
+- news | INTERNET Watch | 2026-12-21 | 有線イヤホンからワイヤレス充電パッドまで！ Amazonベーシックの周辺機器が安い DIYや自動車の整備などに使える「プライヤーセット」は2346円 | https://internet.watch.impress.co.jp/docs/shopping/2166372.html
+- news | INTERNET Watch | 2026-12-21 | シリコンパワーの内蔵SSDがAmazonでセール中 NVMe 1.4対応のM.2 2280内蔵SSDで容量1TB版が2万5582円 | https://internet.watch.impress.co.jp/docs/shopping/2166376.html
+- news | INTERNET Watch | 2026-12-21 | MacBookで打鍵時の振動からキー入力内容を推定する手法が開発される【やじうまWatch】 | https://internet.watch.impress.co.jp/docs/yajiuma/2166430.html
+- news | INTERNET Watch | 2026-12-21 | 不良セクターからの読み出し音まで再現。ハードディスクの動作音を完全再現したサイト【やじうまWatch】 | https://internet.watch.impress.co.jp/docs/yajiuma/2166438.html
+- news | INTERNET Watch | 2026-12-21 | マウスコンピューター、「MousePro」15周年モデルとして11.6型の2in1PC、14型PCと外部ディスプレイのセットを発売 | https://internet.watch.impress.co.jp/docs/news/2166448.html
 - news | PC Watch | 2026-12-20 | 難局の折りたたみスマホ、iPhone Duo参入でも比率は3%台の予測。関心が高まらない理由 | https://pc.watch.impress.co.jp/docs/topic/feature/2166348.html
 - news | PC Watch | 2026-12-20 | 【やじうまミニレビュー】HDMIもDisplayPortも同じポートに挿せる！出先で便利なサンワのドックを試す | https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2166346.html
 - news | PC Watch | 2026-12-20 | 【ギア推し】手汗を気にせずゲームに熱中！あのNoctua製ファン内蔵マウスが超クールだった | https://pc.watch.impress.co.jp/docs/column/gamingdevice/2164246.html
+- news | PC Watch | 2026-12-21 | 【本日みつけたお買い得品】M.2が3基もあるCore UltraミニPCが2万8千円オフ | https://pc.watch.impress.co.jp/docs/news/todays_sales/2166365.html
+- news | PC Watch | 2026-12-21 | 【本日みつけたお買い得品】約5万円オフ！990gのスナドラX2搭載ノートが特大セール | https://pc.watch.impress.co.jp/docs/news/todays_sales/2166368.html
+- news | PC Watch | 2026-12-21 | 【本日みつけたお買い得品】RAID対応の4ベイHDDケースがAmazonで6,603円引きに | https://pc.watch.impress.co.jp/docs/news/todays_sales/2166374.html
+- news | PC Watch | 2026-12-21 | Meta「Muse Glimmer 1.5」無償公開、多くの項目でQwen4-35B-A3B超え | https://pc.watch.impress.co.jp/docs/news/2166375.html
+- news | PC Watch | 2026-12-21 | 【本日みつけたお買い得品】Type-C/A搭載のバッファロー製USBメモリがセール中 | https://pc.watch.impress.co.jp/docs/news/todays_sales/2166379.html
+- news | PC Watch | 2026-12-21 | メモリ8GBでもタブは閉じなくていい。Edgeを1時間放置したら性能ほぼ元通り ～パソコン工房「STYLE-15FH127-C7-UCEX」で検証[Sponsored] | https://pc.watch.impress.co.jp/docs/topic/pckoubou_review/2166051.html
+- news | PC Watch | 2026-12-21 | 【本日みつけたお買い得品】リンツのチョコがAmazonで最大1,574円引き！ロッテ「ラミー」もお買い得 | https://pc.watch.impress.co.jp/docs/news/todays_sales/2166388.html
+- news | PC Watch | 2026-12-21 | 知能爆発と中国の追い上げを警戒、次期Claude OpusがLLM事前学習を拒否 | https://pc.watch.impress.co.jp/docs/news/2166436.html
+- news | PC Watch | 2026-12-21 | ChatGPTの「Skydive」がWindows対応、Plusも1月2日まで無料 | https://pc.watch.impress.co.jp/docs/news/2166456.html
+- news | PC Watch | 2026-12-21 | 低遅延/低コストの「Gemini Helium」登場。性能はHydrogen並み | https://pc.watch.impress.co.jp/docs/news/2166510.html
+- news | PC Watch | 2026-12-21 | マウス、MousePro 15周年フェアに2in1や液晶セット3モデル | https://pc.watch.impress.co.jp/docs/news/2166552.html
+- blog | The Eclectic Light Company | 2026-12-21 | Checking malware scans is very different in XProCheck version 2.0 | https://eclecticlight.co/2026/12/21/checking-malware-scans-is-very-different-in-xprocheck-version-2-0/
 - news | Tom's Hardware | 2026-12-20 | Drones achieved 12-hour flight time using ground-based 225W laser power | https://www.tomshardware.com/tech-industry/drones/drones-achieved-12-hour-flight-time-using-ground-based-225w-laser-power-japanese-startup-solanika-demonstrated-world-record-flight-endurance-feat-earlier-this-month
 - news | Tom's Hardware | 2026-12-20 | Redditor says a stranger keeps remotely hijacking their 3D printer, starting rogue Christmas prints | https://www.tomshardware.com/3d-printing/redditor-says-a-stranger-keeps-hijacking-their-3d-printer-creality-k2-combo-factory-reset-fails-to-stop-rogue-christmas-prints-blocking-alibaba-cloud-buys-eight-quiet-hours
 - news | Tom's Hardware | 2026-12-20 | Open-source Stuttometer pinpoints PC game stutter causes in real time | https://www.tomshardware.com/video-games/pc-gaming/open-source-stuttometer-pinpoints-pc-game-stutter-causes-in-real-time-runs-on-24mb-of-ram-with-no-dll-injection-or-kernel-drivers
@@ -25,3 +43,14 @@
 - news | 窓の杜 | 2026-12-20 | 「OneNote」のデザインが刷新、既定フォントは「Aptos」に ～「Copilot」も強化／まずはInsider向けに展開 | https://forest.watch.impress.co.jp/docs/news/2165609.html
 - news | 窓の杜 | 2026-12-20 | 売上目標は決まったけど、どうすれば達成できる？ ExcelとCopilotで行動計画を立てる【残業を減らす！Officeテクニック】 | https://forest.watch.impress.co.jp/docs/serial/offitech/2166225.html
 - news | 窓の杜 | 2026-12-20 | 【アップデート情報】窓の杜収録ソフト 12月21日 ～「Google Chrome」「WizTree」「scrcpy」など | https://forest.watch.impress.co.jp/docs/update/library/2166230.html
+- news | 窓の杜 | 2026-12-20 | 「Snipping Tool」に文字入れ機能が追加、共有もより手軽に／Experimental/Beta/Release Previewチャネルでテスト展開中 | https://forest.watch.impress.co.jp/docs/news/2166361.html
+- news | 窓の杜 | 2026-12-21 | こだわり打鍵感のコンパクトキーボード「HHKB Classic Type-S」がAmazonでセール中【本日みつけたお買い得情報】 | https://forest.watch.impress.co.jp/docs/serial/goodbuy/2166362.html
+- news | 窓の杜 | 2026-12-21 | 2.5/3.5インチのHDD/SSDをPCなどの外付けドライブにできるスタンドケースがAmazonでセール中【本日みつけたお買い得情報】 | https://forest.watch.impress.co.jp/docs/serial/goodbuy/2166367.html
+- news | 窓の杜 | 2026-12-21 | Meta、ローカルAIモデル「Muse Glimmer 1.5」を公開 ～GPU1枚のPCでも驚きの性能／パラメーターは300億、コンテキスト長は100万トークンに | https://forest.watch.impress.co.jp/docs/news/2166366.html
+- news | 窓の杜 | 2026-12-21 | 国産リモートデスクトップ「Brynhildr 4」が正式公開、2年ぶりのメジャーアップデート／「Twofish」で暗号化、新コアエンジン「RIKUGOU」を搭載 | https://forest.watch.impress.co.jp/docs/news/2166401.html
+- news | 窓の杜 | 2026-12-21 | Microsoft 365の「勝手にサインアウト」やPHPの再度の脆弱性が話題に ～窓の杜アクセスランキング［2026/12/14～2026/12/20]【記事アクセスランキング】 | https://forest.watch.impress.co.jp/docs/serial/accessranking/2166405.html
+- news | 窓の杜 | 2026-12-21 | 【私の推しツール】【私の推しツール】AI日本語入力Mozkeyを推す理由 | https://forest.watch.impress.co.jp/docs/serial/30threctool/2164504.html
+- news | 窓の杜 | 2026-12-21 | Windowsの不要機能を一括除去する「WinScript」v3.0.0が公開、AI機能の削除を強化／全129の調整項目を独立したPowerShellスクリプトに再構成 | https://forest.watch.impress.co.jp/docs/news/2166414.html
+- news | 窓の杜 | 2026-12-21 | どのアプリにも「Claude」で音声入力 ～デスクトップ版に［クイック入力］がベータ提供／言い淀みは自動で整えてくれる。言葉で依頼して下書きや編集を代行してもらうことも | https://forest.watch.impress.co.jp/docs/news/2166474.html
+- news | 窓の杜 | 2026-12-21 | 「PostgreSQL」の定例マイナー更新は2カ月ごとに、脆弱性報告の急増を受け2027年2月から／過去6カ月で修正した脆弱性はそれ以前の10年分を上回る | https://forest.watch.impress.co.jp/docs/news/2166488.html
+- news | 窓の杜 | 2026-12-21 | JetBrainsが統合開発環境（IDE）戦略を大転換 ～新製品「JetBrains Focus」を来年提供へ／人とAIエージェントが協働する環境へ。IDEをヘッドレスで動かす「IDE CLI」も開発中 | https://forest.watch.impress.co.jp/docs/news/2166511.html

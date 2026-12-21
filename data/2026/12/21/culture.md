@@ -1,4 +1,4 @@
-# culture — 2026-12-21 (Tokyo) — 25 items
+# culture — 2026-12-21 (Tokyo) — 34 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-20 | Amazon Super Sunday sale is loaded with deals on chargers from Anker, Ugreen, Baseus, and more | https://mashable.com/tech/best-last-minute-christmas-charger-deals-2026
@@ -9,6 +9,11 @@
 - news | Mashable | 2026-12-20 | First-time discount: Get the Fitbit Edge for under $150 with delivery before Christmas | https://mashable.com/life/dec-20-best-last-minute-christmas-fitbit-edge-deal
 - news | Mashable | 2026-12-20 | Amazons Super Sunday sale dropped Sonys XM4C headphones down to only $168 for Prime members | https://mashable.com/tech/dec-20-best-amazon-super-sunday-sony-xm4c-headphones-deal
 - news | Mashable | 2026-12-20 | Hey, audiobook lovers: Gifting Audible to others earns you money back for more books | https://mashable.com/entertainment/dec-20-best-amazon-super-sunday-audible-gift-deal
+- news | Mashable | 2026-12-21 | NYT Connections hints today: Meanings for each word for Dec. 21, 2026 | https://mashable.com/entertainment/nyt-connections-hints-meanings-december-21-2026
+- news | Mashable | 2026-12-21 | NYT Connections hints today: Clues, answers for December 21, 2026 | https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-21-2026
+- news | Mashable | 2026-12-21 | NYT Strands hints, answers for December 21, 2026 | https://mashable.com/entertainment/strands-nyt-hint-december-21-2026
+- news | Mashable | 2026-12-21 | Wordle today: Answer, hints for December 21, 2026 | https://mashable.com/entertainment/wordle-today-answer-december-21-2026
+- news | Mashable | 2026-12-21 | Hurdle hints and answers for December 21, 2026 | https://mashable.com/entertainment/hurdle-hints-answers-december-21-2026
 - news | Polygon | 2026-12-20 | Control Resonant’s Creators on Why Trans Fans See Themselves in Dylan | https://www.polygon.com/control-resonant-dylan-trans-theories/
 - news | Polygon | 2026-12-20 | Chainsaw Man Anime Returns For The Thrilling Assassins Arc Next Summer | https://www.polygon.com/chainsaw-man-assassins-arc-release-window/
 - news | Polygon | 2026-12-20 | What free games are on Epic Games Store today (Dec. 20)? | https://www.polygon.com/epic-games-store-free-games-december-2026-download/
@@ -19,6 +24,9 @@
 - news | Polygon | 2026-12-20 | Epic Games Set to Ban AI Training on Its Products in Ironic Twist | https://www.polygon.com/epic-games-terms-of-service-update-ai-training/
 - news | Polygon | 2026-12-20 | 63 Years Later, the Best 'Peanuts' Sally Line Is Still an Iconic Comic Strip Quote | https://www.polygon.com/peanuts-sally-brown-best-quotes-charlie-brown/
 - news | Polygon | 2026-12-20 | 8 Perfect Games You Can Beat in One Night for People With Real-Life Schedules | https://www.polygon.com/short-story-games-real-life-schedules/
+- news | Polygon | 2026-12-21 | 'High School Musical' Meets 'Shaun of the Dead' in This Bloody Brilliant Christmas Horror Movie | https://www.polygon.com/anna-and-the-apocalyps-estreaming-free-pluto-tv-december-2026/
+- news | Polygon | 2026-12-21 | 5 Best Detective TV Shows to Binge This Winter | https://www.polygon.com/best-detective-shows-binge-winter/
+- news | Polygon | 2026-12-21 | Who Dies in 'Avengers: Doomsday,' and Who Makes It Out Alive? | https://www.polygon.com/avengers-doomsday-deaths-who-dies-who-lives/
 - news | Rolling Stone | 2026-12-20 | Inside the Hunt for Luigi Mangione | https://www.rollingstone.com/culture/culture-features/luigi-mangione-manhunt-1235677264/
 - news | Rolling Stone | 2026-12-20 | Timothée Chalamet Drops F-Bomb on ‘SNL’ While Asking for AI Guardrails | https://www.rollingstone.com/tv-movies/tv-movie-news/timothee-chalamet-drops-f-bomb-snl-ai-guardrails-1235680235/
 - news | Rolling Stone | 2026-12-20 | Trump Says He’s More Popular Than Ever. New Polling Says the Opposite | https://www.rollingstone.com/politics/politics-news/trump-polling-numbers-cratering-midterms-1235679915/
@@ -26,3 +34,4 @@
 - news | Rolling Stone | 2026-12-20 | Rob Sheffield’s 20 Top Albums of 2026 | https://www.rollingstone.com/music/music-lists/rob-sheffields-top-albums-of-2026-1235677475/
 - news | Rolling Stone | 2026-12-20 | Rob Sheffield’s 25 Top Songs of 2026 | https://www.rollingstone.com/music/music-lists/rob-sheffield-best-songs-of-2026-1235678003/
 - news | Rolling Stone | 2026-12-20 | Al Jardine Tells Fans He’s Just ‘Taking Some Time Off’ After ‘Busy 2026’ | https://www.rollingstone.com/music/music-news/al-jardine-taking-some-time-off-busy-2026-1235680315/
+- news | Rolling Stone | 2026-12-21 | Frankie Valli, Four Seasons Singer and Doo-Wop Pioneer, Dead at 92 | https://www.rollingstone.com/music/music-news/frankie-valli-four-seasons-dead-obituary-1234810061/

@@ -1,4 +1,4 @@
-# world — 2026-12-21 (Tokyo) — 97 items
+# world — 2026-12-21 (Tokyo) — 111 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-20 | Nine Months of Lies | https://www.aljazeera.com/video/people-power/2026/12/20/nine-months-of-lies?traffic_source=rss
@@ -45,6 +45,13 @@
 - news | Al Jazeera | 2026-12-21 | Iraq, Kurdish authorities reach border deal amid tensions | https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss
 - news | Al Jazeera | 2026-12-21 | Key political coalition pulls support for Malaysia PM Anwar Ibrahim | https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss
 - news | Al Jazeera | 2026-12-21 | Israel suspected in Iranian scientist assassination | https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss
+- news | Al Jazeera | 2026-12-21 | Death toll rises to 19 in Ecuador floods linked to El Nino | https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss
+- news | Al Jazeera | 2026-12-21 | Judge gets emotional freeing man wrongly jailed for 16 years | https://www.aljazeera.com/video/newsfeed/2026/12/21/judge-gets-emotional-freeing-man-wrongly-jailed-for-16-years?traffic_source=rss
+- news | Al Jazeera | 2026-12-21 | Chat GPT-6.3 Astra: Has AI killed privacy forever? | https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever?traffic_source=rss
+- news | Al Jazeera | 2026-12-21 | Kashmir’s papier-mache Christmas craft caught in crossfire of distant wars | https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars?traffic_source=rss
+- news | Al Jazeera | 2026-12-21 | Malaysia’s PM under pressure after coalition partner quits | https://www.aljazeera.com/video/newsfeed/2026/12/21/malaysias-pm-under-pressure-after-coalition-partner-quits?traffic_source=rss
+- news | BBC Asia | 2026-12-21 | Thousands protest state's plan to scrap Australia's only treaty with Aboriginal people | https://www.bbc.co.uk/news/articles/c3ewwln090q5o?at_medium=RSS&at_campaign=rss
+- news | BBC Asia | 2026-12-21 | China detains 60 people in diseased pork scandal | https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-20 | Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says | https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-20 | Hezbollah supporters protest in Beirut amid stand-off with Lebanese government | https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-20 | Tens of thousands of Hezbollah supporters stage mass protest in central Beirut | https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss
@@ -58,6 +65,7 @@
 - news | BBC World | 2026-12-21 | Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules | https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-21 | Stanford student charged with rape is back in class - many on campus want to know why | https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-21 | Thai police launch trafficking probe as 240 foreigners found on islands | https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-21 | 'The young are dying': Drones carrying heroin plague skies of India's Punjab | https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-20 | Ukraine says fresh strikes on Crimean Bridge have fully cut transport | https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-20 | Ukrainian Holodomor survivor, 102, remembers losing family to famine | https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-20 | Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires | https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge
@@ -70,6 +78,7 @@
 - news | France 24 | 2026-12-20 | Investigation reveals French students sent to help Israeli army | https://www.france24.com/en/investigation-reveals-french-students-sent-to-help-israeli-army
 - news | France 24 | 2026-12-21 | Live: Macron to visit French peacekeepers in Lebanon as tensions rise | https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise
 - news | France 24 | 2026-12-21 | Ecuador's El Niño-related flood death toll more than doubles to 19 | https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19
+- news | France 24 | 2026-12-21 | 'Here, you live in the moment': Oleh, wounded soldier, on raving in Kyiv | https://www.france24.com/en/europe/20261221-here-you-live-in-the-moment-oleh-wounded-soldier-on-raving-in-kyiv
 - news | NPR World | 2026-12-20 | Hunger and child malnutrition worsening in Haiti, aid worker warns | https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns
 - news | New York Times World | 2026-12-20 | Ukraine Launches Fresh Strikes on Key Crimean Bridge | https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html
 - news | New York Times World | 2026-12-20 | A Deadly Virus Nears a Megacity | https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html
@@ -97,4 +106,9 @@
 - news | The Guardian World | 2026-12-21 | ‘Disgraceful’: UK researchers condemn new residency rules as threat to science | https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science
 - news | The Guardian World | 2026-12-21 | What’s the latest on the Woolworths cyber-attack and how is Coles coping with pre-Christmas demand? | https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest
 - news | The Guardian World | 2026-12-21 | Medicine supply crisis putting patients at risk in England, pharmacists warn | https://www.theguardian.com/society/2026/dec/21/medicine-supply-shortages-patients-risk-pharmacists-england
+- news | The Guardian World | 2026-12-21 | China confirms first Mers virus cases since 2015, including one death | https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death
+- news | The Guardian World | 2026-12-21 | In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve | https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength
+- news | The Guardian World | 2026-12-21 | Drivers in Great Britain given right to challenge ‘rip-off’ private parking fines | https://www.theguardian.com/money/2026/dec/21/drivers-great-britain-right-to-challenge-private-car-park-fines-charges
+- news | The Guardian World | 2026-12-21 | Frontline staff cast doubt on viability of Andy Burnham’s rough sleeper pledge | https://www.theguardian.com/society/2026/dec/21/homelessness-burnham-rough-sleeper-pledge-frontline-staff-doubt
+- news | The Guardian World | 2026-12-21 | Blaring YouTube shorts and conversations on loudspeaker: Australians are fed up with poor public transport etiquette | https://www.theguardian.com/australia-news/2026/dec/21/blaring-youtube-shorts-and-conversations-on-loudspeaker-australians-are-fed-up-with-poor-public-transport-etiquette
 - official | UN News | 2026-12-20 | The courage to speak out and defend human rights | https://news.un.org/feed/view/en/story/2026/12/1169026

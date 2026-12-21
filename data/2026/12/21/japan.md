@@ -1,4 +1,4 @@
-# japan — 2026-12-21 (Tokyo) — 71 items
+# japan — 2026-12-21 (Tokyo) — 79 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-12-21 | (Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria | http://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm
@@ -39,6 +39,10 @@
 - news | Nikkei Asia |  | Schools become senior homes as Taiwan, Singapore adapt to low birth rates | https://asia.nikkei.com/economy/demography/schools-become-senior-homes-as-taiwan-singapore-adapt-to-low-birth-rates
 - news | Nikkei Asia |  | Japan's yen interventions make 'Mrs. Watanabe' an unlikely winner | https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-interventions-make-mrs.-watanabe-an-unlikely-winner
 - news | Nikkei Asia |  | Japan overhauls its defense strategy: 5 things to know | https://asia.nikkei.com/politics/defense/japan-overhauls-its-defense-strategy-5-things-to-know3
+- news | Nikkei Asia |  | Canadian miner Barrick declares force majeure at Reko Diq mine in Pakistan | https://asia.nikkei.com/business/materials/canadian-miner-barrick-declares-force-majeure-at-reko-diq-mine-in-pakistan
+- news | Nikkei Asia |  | Chinese chip players seek Japan expansion despite risks on both sides | https://asia.nikkei.com/politics/international-relations/japan-china-tensions/chinese-chip-players-seek-japan-expansion-despite-risks-on-both-sides
+- news | Nikkei Asia |  | Vietnam's Kim Long taps BYD technology in new battery plant | https://asia.nikkei.com/business/automobiles/electric-vehicles/vietnam-s-kim-long-taps-byd-technology-in-new-battery-plant
+- news | Nikkei Asia |  | Philippines' Marcos picks Sotto as vice president after Duterte ouster | https://asia.nikkei.com/politics/philippines-marcos-picks-sotto-as-vice-president-after-duterte-ouster
 - news | The Japan Times | 2026-12-20 | Why China’s stock market can’t keep up with India’s | https://www.japantimes.co.jp/commentary/2026/12/20/world/chinas-stock-market-behind-india/
 - news | The Japan Times | 2026-12-20 | Japan’s drone wingmen can’t wait until 2035 | https://www.japantimes.co.jp/commentary/2026/12/20/world/japans-drones-cant-wait/
 - news | The Japan Times | 2026-12-20 | Japan needs a stronger voice in a fractured world | https://www.japantimes.co.jp/commentary/2026/12/20/world/japan-needs-stronger-voice/
@@ -72,3 +76,7 @@
 - news | The Japan Times | 2026-12-21 | Mexican waterways choked with waste from booming tequila industry | https://www.japantimes.co.jp/environment/2026/12/21/sustainability/mexican-water-waste-tequila-industry/
 - news | The Japan Times | 2026-12-21 | Mounjaro use for weight loss poses life-threatening risks, health ministry warns | https://www.japantimes.co.jp/news/2026/12/21/japan/society/mounjaro-weight-loss-health-risks/
 - news | The Japan Times | 2026-12-21 | The James Bond plot twist that has U.S. allies shaken — and stirred | https://www.japantimes.co.jp/commentary/2026/12/21/world/james-bond-plot-twist/
+- news | The Japan Times | 2026-12-21 | Bryce Young leads Panthers over Bengals and into playoffs | https://www.japantimes.co.jp/sports/2026/12/21/more-sports/panthers-jaguars-playoff-berths/
+- news | The Japan Times | 2026-12-21 | Cholesterol guidelines get a welcome overhaul | https://www.japantimes.co.jp/commentary/2026/12/21/world/cholesterol-guidelines-overhaul/
+- news | The Japan Times | 2026-12-21 | Support for Takaichi holds steady amid scrutiny over GSDF officer’s death, polls show | https://www.japantimes.co.jp/news/2026/12/21/japan/politics/cabinet-support-rate-december/
+- news | The Japan Times | 2026-12-21 | Demolition begins at Roppongi’s Roi Building, symbol of a bygone era | https://www.japantimes.co.jp/news/2026/12/21/japan/history/roi-building-demolition/

@@ -1,14 +1,34 @@
-# video — 2026-12-21 (Tokyo) — 11 items
+# video — 2026-12-21 (Tokyo) — 31 items
 # kind | source | published | title | link
 
 - news | CineD | 2026-12-20 | AaronFilm iPhone App Simulates Film Physics Down to the Silver Halide Crystal | https://www.cined.com/aaronfilm-iphone-app-simulates-film-physics-down-to-the-silver-halide-crystal/
 - news | CineD | 2026-12-20 | Oscars 2027 Shortlists – The Cameras Behind 20 Cinematography Contenders | https://www.cined.com/oscars-2027-shortlists-the-cameras-behind-20-cinematography-contenders/
 - news | DPReview | 2026-12-20 | My photo of the year: Richard Butler | https://www.dpreview.com/opinion/my-photo-of-the-year-richard-butler/
+- news | DaVinci Resolve coverage via Google News | 2026-12-20 | Stargate Studios Colombia Uses DaVinci Resolve Studio for Vertical Microdramas - FilmInk | https://news.google.com/rss/articles/CBMivAFBVV95cUxOUlVSMnNaeWNwcXlYRUNpd3YtYnY3Q2l5WVVvOVNrVHZSWlE1QmViclh1YTJYTjd2eHJmd0lCRnlPZ3l3Vl9kdk5rcFpLZHhucUY3TENJeDVsX1FCNmFXcjZOVmV2SGpvOHQtR05NSVlrcGptakEzYzFzcHNDYjZOSW85MWhmWnJWN1FJajVobjRKY1dtd1Z4QmRFb2RCdmw0TnhWT0phbVNaS0l5czhjUXF4SnA2LTRrUzFQcQ?oc=5
 - news | Digital Camera World | 2026-12-20 | These 5 award-winning black-and-white street photographs are a masterclass in their genre | https://www.digitalcameraworld.com/photography/awards-and-competitions/these-5-award-winning-black-and-white-street-photographs-are-a-masterclass-in-their-genre
 - news | Digital Camera World | 2026-12-20 | This photographer’s book charts a planet in crisis – but not like you might expect | https://www.digitalcameraworld.com/photography/books/this-photographers-book-charts-a-planet-in-crisis-but-not-like-you-might-expect
 - news | Digital Camera World | 2026-12-20 | I looked back at the year’s best landscape photos – and here are the 5 I couldn’t stop thinking about | https://www.digitalcameraworld.com/photography/awards-and-competitions/i-looked-back-at-the-years-best-landscape-photos-and-here-are-the-5-i-couldnt-stop-thinking-about
+- news | Digital Camera World | 2026-12-21 | Best video heads for tripods in 2026: Solid support with fluid movement | https://www.digitalcameraworld.com/cameras/tripods/best-video-heads-for-tripods
+- news | Digital Camera World | 2026-12-21 | Christmas isn't all about shopping and drinking – it's an ideal time for photography as well | https://www.digitalcameraworld.com/photography/photo-technique/christmas-isnt-all-about-shopping-and-drinking-its-an-ideal-time-for-photography-as-well
+- news | Digital Camera World | 2026-12-21 | Best Buy has slashed the price of Lexar memory cards – save up to $150 on professional-grade storage! | https://www.digitalcameraworld.com/cameras/memory-cards/best-buy-has-slashed-the-price-of-lexar-memory-cards-save-up-to-usd150-on-professional-grade-storage
+- news | Newsshooter | 2026-12-21 | Samsung 2TB P7 USB4 Portable SSD Review | https://www.newsshooter.com/2026/12/20/samsung-2tb-p7-usb4-portable-ssd-review/
+- news | Newsshooter | 2026-12-21 | DJI Osmo Pocket 4P 1.7× Teleconverter | https://www.newsshooter.com/2026/12/20/dji-osmo-pocket-4p-1-7x-teleconverter/
+- news | PRONEWS | 2026-12-21 | FrameBridge、CubaseとNuendoで外部字幕を表示 [APP SPOT] | https://jp.pronews.com/news/202612211011808949.html
+- news | PRONEWS | 2026-12-21 | ANDENT、大友啓史・柿本ケンサク・二宮健の3監督とパートナーシップを締結。AIを活用した実写映画制作を推進 | https://jp.pronews.com/news/202612211124810540.html
+- news | PRONEWS | 2026-12-21 | 「iPhone 18 Pro Max」動画実写レビュー。可変絞りで描写はどう変わるか [OnGoingReView] | https://jp.pronews.com/column/202612211613810570.html
 - news | PetaPixel | 2026-12-20 | Hasselblad In 2026: Quality Without Quantity | https://petapixel.com/2026/12/20/hasselblad-in-2026-quality-without-quantity/
 - news | PetaPixel | 2026-12-20 | We Built a Six-Camera 3D Christmas Photo Booth for Dogs | https://petapixel.com/2026/12/20/we-built-a-six-camera-3d-christmas-photo-booth-for-dogs/
 - news | ProVideo Coalition | 2026-12-20 | Canon Firmware Updates Are Available Now for the C400, C80, C50 and R5 C | https://www.provideocoalition.com/canon-cinema-eos-firmware-updates-c400-c80-c50-r5-c/
+- news | RedShark News | 2026-12-21 | DJI FCC ban: decision promised by end of February | https://www.redsharknews.com/dji-fcc-covered-list-february-decision
 - news | VIDEO SALON via Google News | 2022-11-28 | VSW146「映像伝送とネットワーク技術完全理解〜NDIとPTZカメラで効率アップ！」 - VIDEO SALON.web | https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fcndNbEE1TFF2X2g0QUF1eUZaekdfeHdGWFFGQjFrMDI1eTYtRTNQY2FPNlY5eE4yMEdXRXZtdGd1NnpwX1I3M1NIR21NX09D?oc=5
 - news | デジカメ Watch | 2026-12-20 | 岡嶋和幸の「あとで買う」 2,061点目：世界を変えたWindowsの40年の歴史を知る本 - デジカメ Watch | https://dc.watch.impress.co.jp/docs/column/okajima/2166337.html
+- news | デジカメ Watch | 2026-12-21 | ヴィブラムとコロンビア、ウィンターブーツ新モデルのアウトソールを共同開発 シリーズ史上最多12個のAGATスライスや新ラグ採用で冬の路面に対応 | https://dc.watch.impress.co.jp/docs/news/2166363.html
+- news | デジカメ Watch | 2026-12-21 | 富士スピードウェイで歴代「スープラ」の試乗会 | https://dc.watch.impress.co.jp/docs/news/event/2165848.html
+- news | デジカメ Watch | 2026-12-21 | 週刊アンケート：【質問】新製品、予約して買う？ | https://dc.watch.impress.co.jp/docs/enquete/2166417.html
+- news | デジカメ Watch | 2026-12-21 | 背面モニターのない「スケルトンデジカメ」が先行販売 Makuakeで1万4,454円から | https://dc.watch.impress.co.jp/docs/news/2166447.html
+- news | デジカメ Watch | 2026-12-21 | キャンペーン：交換レンズが対象の年末限定「Viltrox 撮り福袋 2026」 対応マウントと広角／標準／望遠を選択 | https://dc.watch.impress.co.jp/docs/news/campaign/2166459.html
+- news | デジカメ Watch | 2026-12-21 | 沖縄撮影旅の拠点に…「KOKO HOTEL 那覇」が2027年4月1日にオープン | https://dc.watch.impress.co.jp/docs/news/2166471.html
+- news | デジカメ Watch | 2026-12-21 | 東京ドイツ村に“7色の桜イルミネーション”登場 高さ8mの巨大シンボルツリーも点灯 | https://dc.watch.impress.co.jp/docs/news/event/2166493.html
+- news | デジカメ Watch | 2026-12-21 | 写真で眺める「野生ネコ」「野生イヌ」たち ユキヒョウもスナネコも “もふもふ” “ちっちゃい”など見た目別で紹介 | https://dc.watch.impress.co.jp/docs/news/2166519.html
+- news | デジカメ Watch | 2026-12-21 | 「羊」「魚」にちなんだ水族館の2027年干支展 色鮮やかな魚たち6種を展示・解説 | https://dc.watch.impress.co.jp/docs/news/event/2166529.html
+- news | デジカメ Watch | 2026-12-21 | ねこ愛あふれる写真＆名言集の書籍「ねこいちゃ ねことひとの、愛のかたち。」 | https://dc.watch.impress.co.jp/docs/news/2166548.html

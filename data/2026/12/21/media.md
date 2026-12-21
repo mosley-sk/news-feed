@@ -1,10 +1,11 @@
-# media — 2026-12-21 (Tokyo) — 24 items
+# media — 2026-12-21 (Tokyo) — 50 items
 # kind | source | published | title | link
 
 - news | Billboard | 2026-12-20 | Timothée Chalamet & Pete Davidson’s ‘SNL’ Rap Duo Returns | https://www.billboard.com/culture/tv-film/timothee-chalamet-snl-rapper-smokecheddathaassgetta-returns-1236410892/
 - news | Billboard | 2026-12-20 | Olivia Rodrigo Sets New Career Best With Sixth Week Atop Billboard 200 for ‘you seem pretty sad for a girl so in love’ | https://www.billboard.com/music/chart-beat/olivia-rodrigo-6th-wk-no1-billboard200-you-seem-pretty-sad-1236410914/
 - news | Billboard | 2026-12-20 | Fans Choose Stray Kids’ ‘Irreplaceable’ as This Week’s Favorite New Music | https://www.billboard.com/music/music-news/stray-kids-irreplaceable-best-new-music-poll-results-1236410864/
 - news | Billboard | 2026-12-20 | HBCU Honors 2026: Here’s Where to Watch the Awards Celebration Online Free | https://www.billboard.com/culture/product-recommendations/hbcu-honors-2026-december-how-to-watch-live-online-free-1236410060/
+- news | Billboard | 2026-12-21 | Frankie Valli, Four Seasons Leader and ‘Can’t Take My Eyes Off You’ Singer, Dies at 92 | https://www.billboard.com/music/pop/frankie-valli-death-four-seasons-leader-1236406870/
 - news | Deadline | 2026-12-20 | Denis Villeneuve Used “No AI” In Making ‘Dune: Part Three’ But Says “I Don’t Judge Filmmakers” Who Do | https://deadline.com/2026/12/denis-villeneuve-used-no-ai-making-dune-part-three-1237255242/
 - news | Deadline | 2026-12-20 | Colman Domingo Praises Kenan Thompson’s ‘SNL’ Impression Of Him: “Beyond Honored & Tickled” | https://deadline.com/2026/12/colman-domingo-praises-kenan-thompson-snl-impression-1237255251/
 - news | Deadline | 2026-12-20 | ‘The Debut’ Tops $1 Million On Second Weekend In Limited Release — Specialty Box Office | https://deadline.com/2026/12/indie-film-box-office-the-debut-tops-one-million-dollars-1237255235/
@@ -16,6 +17,25 @@
 - news | Deadline | 2026-12-20 | ‘Avengers: Doomsday’: All The Box Office Records Broken & Milestones | https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/
 - news | Deadline | 2026-12-20 | ‘RHOBH’s Bozoma Saint John Suffers “Devastating & Severe Injuries” In 3-Story Fall On Honeymoon | https://deadline.com/2026/12/rhobh-bozoma-saint-john-injuries-3-story-fall-honeymoon-1237255350/
 - news | Deadline | 2026-12-20 | ‘Doomsday’ Success: Marvel Boss Gives Shoutout To Theater Workers As “Heroes Behind The Scenes,” Congrats ‘Dune 3’; Russo Brothers Thank Fans | https://deadline.com/2026/12/doomsday-kevin-feige-russo-brothers-theater-workers-1237255355/
+- news | Deadline | 2026-12-20 | Tom Cruise Supports ‘Dunesday’ With Cinema Double Feature: “I Am All In” | https://deadline.com/2026/12/tom-cruise-supports-dunesday-cinema-double-feature-1237255364/
+- news | Deadline | 2026-12-21 | Kat Dennings Recalls Studio Executive Sat In On Her Fitting “To Make Sure I Didn’t Look Too Fat” | https://deadline.com/2026/12/kat-dennings-studio-executive-too-fat-1237255381/
+- news | Deadline | 2026-12-21 | Peter Gallagher Joins ‘The Gilded Age’ Cast For Season 5, Talks Surprise Season 4 Finale Cameo & Reuniting With Christine Baranski & Cynthia Nixon | https://deadline.com/2026/12/peter-gallagher-the-gilded-age-cast-season-5-interview-1237254730/
+- news | Deadline | 2026-12-21 | ‘The Gilded Age’ Co-Showrunners Break Down Season 4 Finale Episode From Couples’ Joy & Heartbreak To Season 5’s European Implications | https://deadline.com/2026/12/the-gilded-age-season-4-ending-explained-interview-season-5-1237255097/
+- news | Deadline | 2026-12-21 | Blake Ritson Talks ‘The Gilded Age’ Season 4 Surprise Ending For Oscar, Finding Love In Lavender Marriage & His Character’s Possible Bisexuality | https://deadline.com/2026/12/blake-ritson-the-gilded-age-season-4-finale-interview-1237255372/
+- news | Deadline | 2026-12-21 | Lance Henriksen Dies: ‘Millennium,’ ‘Aliens’ & ‘Right Stuff’ Actor Was 86 | https://deadline.com/2026/12/lance-henriksen-dead-millennium-actor-1237255414/
+- news | Deadline | 2026-12-21 | ‘The Gilded Age’ Star Cynthia Nixon Talks Ada’s Forbidden Love Story In Season 4; Sonja Warfield On Picking Ada For Interracial Storyline | https://deadline.com/2026/12/the-gilded-age-cynthia-nixon-interracial-love-interview-1237255407/
+- news | Deadline | 2026-12-21 | Frankie Valli Dies: The Four Seasons Lead Singer, Solo Star & ‘Jersey Boys’ Subject Was 92 | https://deadline.com/2026/12/frankie-valli-dead-1237255472/
+- news | Deadline | 2026-12-21 | Kelley Curran Talks Enid’s ‘The Gilded Age’ Glow-Up Across 4 Seasons, Her Character’s Baby Fever & Going Toe-To-Toe With Carrie Coon | https://deadline.com/2026/12/kelley-curran-the-gilded-age-seasons-4-finale-interview-1237255452/
+- news | Digiday | 2026-12-21 | Nike finds a win in ‘Grand Theft Auto’ merch, even as it reports revenue miss | https://digiday.com/marketing/nike-finds-a-win-in-grand-theft-auto-merch-even-as-it-reports-revenue-miss/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-21 | Media Buying Briefing: Agency leaders predict what to expect in 2027 | https://digiday.com/media-buying/media-buying-briefing-agency-leaders-predict-what-to-expect-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-21 | The YouTube view count change is yet another reminder to ditch vanity metrics | https://digiday.com/media/the-youtube-view-count-change-is-yet-another-reminder-to-ditch-vanity-metrics/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-21 | Digiday Programmatic Marketing Summit December 2026 recap: As AI reshapes programmatic, the buy side wants control | https://digiday.com/media-buying/digiday-programmatic-marketing-summit-december-2026-recap-as-ai-reshapes-programmatic-the-buy-side-wants-control/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Social Media Today | 2026-12-20 | Threads wants to improve the reach of link posts | https://www.socialmediatoday.com/news/threads-wants-to-improve-the-reach-of-link-posts/886390/
+- news | Social Media Today | 2026-12-20 | TikTok launches third season of In the Mix | https://www.socialmediatoday.com/news/tiktok-launches-third-season-of-in-the-mix/886391/
+- news | Social Media Today | 2026-12-20 | LinkedIn shares new CTV ad stats | https://www.socialmediatoday.com/news/linkedin-shares-new-ctv-ad-stats/886392/
+- news | Social Media Today | 2026-12-20 | Instagram chief says adding ‘link in bio’ won’t impact reach | https://www.socialmediatoday.com/news/instagram-chief-says-adding-link-in-bio-wont-impact-reach/886394/
+- news | Social Media Today | 2026-12-20 | YouTube adds AI-assisted effects creation for Shorts | https://www.socialmediatoday.com/news/youtube-adds-ai-assisted-effects-creation-for-shorts/886395/
+- news | The Ankler | 2026-12-20 | ☀️ #Dunesday 💰 Records: Dudes and Demos | https://theankler.com/box-office-dunesday-dudes-power-record/
 - news | TheWrap | 2026-12-20 | ‘Avengers: Doomsday’ Leads Biggest Box Office Weekend Ever With $975 Million Global Opening | https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-975-million-global-opening/
 - news | TheWrap | 2026-12-20 | The 3 Best Movies to Watch on HBO Max This Week | https://www.thewrap.com/creative-content/what-to-watch/best-movies-hbo-max-dec-21-27/
 - news | TheWrap | 2026-12-20 | Andrew Garfield Curses Out Tech Billionaire’s ‘Arrogance’ for Pursuing Immortality: ‘Don’t F— With God’ | https://www.thewrap.com/media-platforms/journalism/andrew-garfield-mother-death-grief-immortality-tech-billionaires/
@@ -25,3 +45,9 @@
 - news | TheWrap | 2026-12-20 | Bozoma Saint John Suffers ‘Devastating and Severe Injuries’ in Three-Story Honeymoon Fall | https://www.thewrap.com/culture-lifestyle/culture/bozoma-saint-john-three-story-honeymoon-fall-icu/
 - news | TheWrap | 2026-12-20 | The 13 Best TV Episodes of 2026 | https://www.thewrap.com/creative-content/tv-shows/best-tv-episodes-of-2026/
 - news | TheWrap | 2026-12-20 | ‘Avengers: Doomsday’ Premium Format Box Office Share Matches ‘Endgame’ Thanks to Infinity Vision | https://www.thewrap.com/creative-content/movies/avengers-doomsday-infinity-vision-box-office/
+- news | TheWrap | 2026-12-20 | Colman Domingo Praises Kenan Thompson’s ‘SNL’ Impression of Him | https://www.thewrap.com/creative-content/tv-shows/colman-domingo-reacts-kenan-thompson-snl-impression-actors-on-actors/
+- news | TheWrap | 2026-12-21 | Sebastian Stan, Letitia Wright Say Russo Brothers Gave Them Conflicting Directions | https://www.thewrap.com/creative-content/movies/russo-brothers-opposing-directions-sebastian-stan-letitia-wright/
+- news | TheWrap | 2026-12-21 | Hollywood’s Production Exodus Is Leaving Crew Members Behind, Annie Potts Says | https://www.thewrap.com/culture-lifestyle/culture/hollywood-production-exodus-annie-potts-crew-jobs/
+- news | TheWrap | 2026-12-21 | ‘The Gilded Age’ Bosses Explain Season 4’s Happy Ending, That Firing and Why One of Them Is Stepping Back | https://www.thewrap.com/creative-content/tv-shows/the-gilded-age-season-4-episode-8-ending-explained-showrunners-interview/
+- news | TheWrap | 2026-12-21 | Lance Henriksen, Star of ‘Aliens’ and ‘Millennium,’ Dies at 86 | https://www.thewrap.com/culture-lifestyle/culture/lance-henriksen-dead-aliens-millennium-actor/
+- news | TheWrap | 2026-12-21 | Frankie Valli, The Four Seasons Frontman, Dies at 92 | https://www.thewrap.com/creative-content/music/frankie-valli-dead-the-four-seasons-lead-singer/

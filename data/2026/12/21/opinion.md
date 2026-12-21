@@ -1,5 +1,7 @@
-# opinion — 2026-12-21 (Tokyo) — 2 items
+# opinion — 2026-12-21 (Tokyo) — 4 items
 # kind | source | published | title | link
 
+- news | Gallup via Google News | 2026-12-16 | U.S. Mental Health Continues Post-COVID Slump - Gallup News | https://news.google.com/rss/articles/CBMihwFBVV95cUxPUnlvSmVZemtJNTdDekg1RERJWW1KRWNLS3pfWWFOc3Q5RmNiS2huU1NaRFZRelY0cWdHMWR3QWMxd2kxaFAwbUlFWndtbnFZeTh3LThnMi01Y0gyMGszaTlhTGN0LXJGSnA4ZFJWUXlwWWhaekRXN0loS1NOVkx2NDNIalY5ME0?oc=5
+- news | Gallup via Google News | 2026-12-21 | Managers Communicate Less Than They Think - Gallup.com | https://news.google.com/rss/articles/CBMidkFVX3lxTE93SWJPMXYzYmtjeURKN1F0ejBIdEdBQ25CVW1JNHMtaWlselRFREc2SVp6SHR5TEVOb290ZVFuWDhweTJLTllBNTVZN3VLSms4RnNyYWxMdnA5YTFYaDJpWVJ3M1lZZE5pNzJOS2FkZzdQVzlOSVE?oc=5
 - news | More in Common polling coverage via Google News | 2026-12-20 | How Andy Burnham has just handed a boost to Nigel Farage - The i Paper | https://news.google.com/rss/articles/CBMikgFBVV95cUxOWmk3SUd6UGV5NlRiNWJOV2xVY0xaTjdQQWdEckNrem9CSTI0RnM4XzlBc28zVHFoU252TFJkd01uTnhCdU9vVW4zX0E4d20wQVRRVHBvX3lBTm5ZZVRjdDJwaWpuZ2Z4MGJ2MkRZWmxyek1fMklTaHZ0Uko1RjFZcVJXYXRhSWduYURqZ3U4b1h4UQ?oc=5
 - news | More in Common polling coverage via Google News | 2026-12-20 | Has there been a Keminaissance? - The Week in Polls | https://news.google.com/rss/articles/CBMid0FVX3lxTFAzRFBCX3VlQ0tESHNyT2pjSW1lSmw4TzZMX0VJSlRwVVdEQUxFUVVQanpIN21qZ25UekIzcFZMQnJkaGtqR2lES3JyYU9pcGRZSzB0VFcxTzJPOUNVNzRSLWVlQnpBeGx1Y0MtbFpjWGlzd3JScjRr?oc=5

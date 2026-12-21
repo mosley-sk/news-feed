@@ -1,0 +1,49 @@
+# materials — 2026-12-21 (Tokyo) — 46 items
+# kind | source | published | title | link
+
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | On the effect of kinetic undercooling and interface anisotropy on the occurrence of banding in rapid solidification of alloys | https://arxiv.org/abs/2612.29457
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Deep machine learning interatomic potential for vanadium oxide | https://arxiv.org/abs/2612.29459
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Hydride Cycle Synthesis and SHS Hydrogenation of Ti-Zr-Hf-Sc Alloys: Effect of Sc Addition on Phase Formation | https://arxiv.org/abs/2612.29584
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Cryogenic subthreshold spectroscopy of defect states in monolayer MoS2 transistors | https://arxiv.org/abs/2612.29599
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Qusager, An Agentic Workflow for Coupled Heat and Charge Transport | https://arxiv.org/abs/2612.29606
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Chiral Altermagnetism in V1/3NbS2 | https://arxiv.org/abs/2612.29710
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Dynamics of topological spin textures in disordered FeGe thin films | https://arxiv.org/abs/2612.29713
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Imperfections by Design: The DMX Database of Defect Physics & Chemistry in Monolayer 2D Materials | https://arxiv.org/abs/2612.29738
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Evolution of anisotropy fields and Curie temperature in ultra-thin self-intercalated Fe5GeTe2 epitaxial films probed by multimode X-ray magnetic circular dichroism | https://arxiv.org/abs/2612.29772
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Bond-resolved lattice dynamics across the $\alpha\rightarrow\omega\rightarrow\beta$ structural transitions of zirconium probed by EXAFS | https://arxiv.org/abs/2612.29825
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | A machine-learned potential for charged defects in chalcogenide semiconductors | https://arxiv.org/abs/2612.29862
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Scalable Wannier Hamiltonian learning with long-range electrostatics for dynamically disordered materials | https://arxiv.org/abs/2612.30008
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | PhononAgent: Efficient and Autonomous Phonon Calculations via Fine-Tuning of Machine-Learned Force Fields | https://arxiv.org/abs/2612.30066
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Orbital-Order-Driven Altermagnetism with Tunable Spin Transport and Floquet-Engineered Odd-Parity Symmetries | https://arxiv.org/abs/2612.30081
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Transient Loop Currents Drive Ultrafast Angular Momentum Transfer in Solids | https://arxiv.org/abs/2612.30174
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Addendum: Theory of tunnel magnetoresistance in magnetic tunnel junctions with hexagonal boron nitride barriers: mechanism and application to ferromagnetic alloy electrodes | https://arxiv.org/abs/2612.30177
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Nonvolatile Ferroelectric Switching of the Anomalous Spin Hall Effect in MnBi$_{2}$Te$_{4}$/In$_{2}$Se$_{3}$ Heterostructures | https://arxiv.org/abs/2612.30205
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Analyzing the influence of morphology and connectivity of grain boundaries on their velocity during abnormal grain growth in an aluminum alloy | https://arxiv.org/abs/2612.30268
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | A site-resolved representation for language-model reasoning on large crystals | https://arxiv.org/abs/2612.30272
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | ReFract: Projection-aware diffusion model with Radon-domain attention for noise-robust electron backscatter diffraction pattern restoration and crystallographic indexing | https://arxiv.org/abs/2612.30273
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Chlorine- and bromine-vacancy color centers in diamond | https://arxiv.org/abs/2612.30303
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Orbital relaxation sets the regimes of Gilbert damping | https://arxiv.org/abs/2612.30339
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Data-Efficient Inverse Design of Fatigue-Resistant Spinodoid Metamaterials | https://arxiv.org/abs/2612.30420
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Thickness-Dependent Oxidation of 1T-TaS2 | https://arxiv.org/abs/2612.30477
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Leveraging kinetic limitations to enhance the thermal and mechanical stability of metastable V0.25Al0.25N0.50 via oxygen addition | https://arxiv.org/abs/2612.30623
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Density functional perturbation theory for meta-GGA functionals: commensurate and incommensurate perturbations | https://arxiv.org/abs/2612.30634
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Controlling magnetization compensation in Co/Tb ferrimagnetic multilayers by Au buffer thickness | https://arxiv.org/abs/2612.30643
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Developing a Super Intelligence (SI) agent system for NCNR tools and data | https://arxiv.org/abs/2612.29481
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Influence of AlN Buffer Layer Texture on NbN and NbTiN Thin Films | https://arxiv.org/abs/2612.29588
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Critical behavior of two-dimensional Heisenberg magnets with easy-axis and easy-plane single-ion anisotropy | https://arxiv.org/abs/2612.29760
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Self-Organization in Binary Mixtures of Ferromagnetic and Antiferromagnetic Skyrmions | https://arxiv.org/abs/2612.29897
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Hall Effects by Parametric Driving | https://arxiv.org/abs/2612.29923
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Coexistence of long- and short-range orders in the spin-5/2 triangular-lattice antiferromagnet Ba3MnTa2O9 | https://arxiv.org/abs/2612.29931
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Twisted Bilayer Graphene Hot-Electron Dynamics Near the Magic Angle | https://arxiv.org/abs/2612.30127
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Bistable Memory Effect in Noncoplanar Antiferromagnet MnTe$_2$ | https://arxiv.org/abs/2612.30200
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Geometrical, transport and mechanical tortuosities of digital porous rocks: correlations and their limits | https://arxiv.org/abs/2612.30346
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration | https://arxiv.org/abs/2612.30432
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Open-Circuit Voltage Profiles of the Organic Cathode Material Poly(1,4-anthraquinone) Induced by Na, Mg, and Ca Binding | https://arxiv.org/abs/2612.30459
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Intersite Spin-Orbit Coupling as a Topological Band Mechanism | https://arxiv.org/abs/2612.30493
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice | https://arxiv.org/abs/2612.30567
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Quantum kinetic theory for the ultrafast dynamics of superconductors | https://arxiv.org/abs/2612.30705
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Chemical Control of Competing Electronic Orders through Dilute Chain Substitution in ZrTe$_3$ | https://arxiv.org/abs/2612.30730
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | A population-balance model for bubble breakup in Tessari-type foaming of shear-thinning liquids | https://arxiv.org/abs/2612.31085
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Explainable ML-Driven Co-Optimization of Fractional Viscoelastic Properties and Metamaterial Geometry for Broadband Underwater Sound Absorption | https://arxiv.org/abs/2612.31263
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Anisotropic Terahertz Lattice Modes of $\alpha$-Benzophenone | https://arxiv.org/abs/2612.31291
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-21 | Investigation of single graphene quantum dots - hexagonal boron nitride heterostructures | https://arxiv.org/abs/2612.31332

@@ -1,4 +1,4 @@
-# music — 2026-12-21 (Tokyo) — 58 items
+# music — 2026-12-21 (Tokyo) — 67 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-20 | Another chance to get Mastering The Mix’s £59 BASSROOM EQ for FREE | https://bedroomproducersblog.com/2026/12/20/mastering-the-mix-bassroom-free-2/
@@ -56,6 +56,15 @@
 - news | KVR new plugins & apps | 2026-12-21 | Fig Pro Audio FigTECH EQ | https://www.kvraudio.com/product/figtech-eq-by-fig-pro-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42735
 - news | KVR new plugins & apps | 2026-12-21 | Fig Pro Audio FigSplitEQ | https://www.kvraudio.com/product/figspliteq-by-fig-pro-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42736
 - news | KVR new plugins & apps | 2026-12-21 | Fig Pro Audio FigMeridian | https://www.kvraudio.com/product/figmeridian-by-fig-pro-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42737
+- news | KVR new plugins & apps | 2026-12-21 | Bovo Music Bovo Mold | https://www.kvraudio.com/product/bovo-mold-by-bovo-music?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42738
+- news | KVR new plugins & apps | 2026-12-21 | ACAS Tools BAILE | https://www.kvraudio.com/product/baile-by-acas-tools?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42739
+- news | KVR new plugins & apps | 2026-12-21 | ACAS Tools FERRO | https://www.kvraudio.com/product/ferro-by-acas-tools?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42740
+- news | KVR new plugins & apps | 2026-12-21 | ACAS Tools PAREDÃO | https://www.kvraudio.com/product/paredao-by-acas-tools?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42741
+- news | KVR new plugins & apps | 2026-12-21 | Sinuslabs TQ4 | https://www.kvraudio.com/product/tq4-by-sinuslabs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42742
+- news | KVR new plugins & apps | 2026-12-21 | Safari Audio Tiger Bus Compressor | https://www.kvraudio.com/product/tiger-bus-compressor-by-safari-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42743
+- news | KVR new plugins & apps | 2026-12-21 | Onkai Onkai Web | https://www.kvraudio.com/product/onkai-web-by-onkai?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42744
+- news | MusicRadar | 2026-12-21 | Frankie Valli, voice of The Four Seasons has died, aged 92 | https://www.musicradar.com/artists/singers-songwriters/frankie-valli-voice-of-the-four-seasons-has-died-aged-92
 - news | MusicTech | 2026-12-20 | AlphaTheta’s HDJ-F9 headphones are decent if you have SonicLink — but you probably don’t | https://musictech.com/reviews/dj/alphatheta-hdj-f9-headphones/
 - news | Pitchfork album reviews | 2026-12-21 | Mo Control aka Moken Trol EP | https://pitchfork.com/reviews/albums/xaviersobased-mo-control-aka-moken-trol-ep/
 - news | Synth Anatomy | 2026-12-20 | Templo Devices 4 Track: a modern take on the vintage Portastudio multitrack recorders | https://synthanatomy.com/2026/12/templo-devices-4-track-a-modern-take-on-the-vintage-portastudio-multitrack-recorders.html
+- news | Synth Anatomy | 2026-12-21 | AudioThingies MicroMonsta 2 digital synth: firmware 3.1 brings more wavetables, two delays and more | https://synthanatomy.com/2026/12/audiothingies-micromonsta-2-desktop-dual-poly-digital-synthesizer.html
