@@ -1,4 +1,4 @@
-# japan — 2026-12-21 (Tokyo) — 79 items
+# japan — 2026-12-21 (Tokyo) — 92 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-12-21 | (Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria | http://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm
@@ -26,6 +26,9 @@
 - news | Japan Today | 2026-12-20 | What to know about the ‘Dune: Part Three’ cancellations and China’s political ‘red lines’ | https://japantoday.com/category/entertainment/what-to-know-about-the-%E2%80%98dune-part-three%E2%80%99-cancellations-and-china%E2%80%99s-political-%E2%80%98red-lines%E2%80%99
 - news | Japan Today | 2026-12-20 | Jaguars and Panthers clinch NFL playoff berths with wins | https://japantoday.com/category/sports/jaguars-and-panthers-clinch-nfl-playoff-berths-with-wins
 - news | Japan Today | 2026-12-21 | Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92 | https://japantoday.com/category/entertainment/frankie-valli-four-seasons-leader-with-enduring-falsetto-and-%E2%80%98jersey-boys%E2%80%99-inspiration-dies-at-92
+- news | Japan Today | 2026-12-21 | GSDF officer forced to pay money to 'training' organizer before death | https://japantoday.com/category/crime/sdf-officer-forced-to-pay-money-to-training-organizer-before-death
+- news | Japan Today | 2026-12-21 | 'Monster' Inoue to challenge for world title in fifth weight class | https://japantoday.com/category/sports/%27monster%27-inoue-to-challenge-for-world-title-in-fifth-weight-class
+- news | Japan Today | 2026-12-21 | Man, 11-year-old son swept out to sea while fishing; son dies | https://japantoday.com/category/national/man-11-year-old-son-swept-out-to-sea-while-fishing-son-dies
 - news | Nikkei Asia |  | Takaichi cabinet approval rating falls 2 points to 58%: Nikkei poll | https://asia.nikkei.com/politics/takaichi-cabinet-approval-rating-falls-2-points-to-58-nikkei-poll
 - news | Nikkei Asia |  | Japan's yen intervention makes 'Mrs. Watanabe' an unlikely winner | https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-intervention-makes-mrs.-watanabe-an-unlikely-winner
 - news | Nikkei Asia |  | The kingmaker, the upstart and Japan's first female leader | https://asia.nikkei.com/opinion/the-kingmaker-the-upstart-and-japan-s-first-female-leader
@@ -43,6 +46,9 @@
 - news | Nikkei Asia |  | Chinese chip players seek Japan expansion despite risks on both sides | https://asia.nikkei.com/politics/international-relations/japan-china-tensions/chinese-chip-players-seek-japan-expansion-despite-risks-on-both-sides
 - news | Nikkei Asia |  | Vietnam's Kim Long taps BYD technology in new battery plant | https://asia.nikkei.com/business/automobiles/electric-vehicles/vietnam-s-kim-long-taps-byd-technology-in-new-battery-plant
 - news | Nikkei Asia |  | Philippines' Marcos picks Sotto as vice president after Duterte ouster | https://asia.nikkei.com/politics/philippines-marcos-picks-sotto-as-vice-president-after-duterte-ouster
+- news | Nikkei Asia |  | SB Energy offers Ohio neighbors payments for silence on giant data center | https://asia.nikkei.com/business/softbank/sb-energy-offers-ohio-neighbors-payments-for-silence-on-giant-data-center
+- news | Nikkei Asia |  | Shanghai ride-hailing clampdown puts gig economy in spotlight | https://asia.nikkei.com/business/transportation/shanghai-ride-hailing-clampdown-puts-gig-economy-in-spotlight
+- news | Nikkei Asia |  | Vietnam's $16bn airport's opening faces delay until October 2027 | https://asia.nikkei.com/business/transportation/vietnam-s-16bn-airport-s-opening-faces-delay-until-october-2027
 - news | The Japan Times | 2026-12-20 | Why China’s stock market can’t keep up with India’s | https://www.japantimes.co.jp/commentary/2026/12/20/world/chinas-stock-market-behind-india/
 - news | The Japan Times | 2026-12-20 | Japan’s drone wingmen can’t wait until 2035 | https://www.japantimes.co.jp/commentary/2026/12/20/world/japans-drones-cant-wait/
 - news | The Japan Times | 2026-12-20 | Japan needs a stronger voice in a fractured world | https://www.japantimes.co.jp/commentary/2026/12/20/world/japan-needs-stronger-voice/
@@ -80,3 +86,10 @@
 - news | The Japan Times | 2026-12-21 | Cholesterol guidelines get a welcome overhaul | https://www.japantimes.co.jp/commentary/2026/12/21/world/cholesterol-guidelines-overhaul/
 - news | The Japan Times | 2026-12-21 | Support for Takaichi holds steady amid scrutiny over GSDF officer’s death, polls show | https://www.japantimes.co.jp/news/2026/12/21/japan/politics/cabinet-support-rate-december/
 - news | The Japan Times | 2026-12-21 | Demolition begins at Roppongi’s Roi Building, symbol of a bygone era | https://www.japantimes.co.jp/news/2026/12/21/japan/history/roi-building-demolition/
+- news | The Japan Times | 2026-12-21 | Cases of teacher sexual misconduct involving students rise over 25% in Japan | https://www.japantimes.co.jp/news/2026/12/21/japan/educators-misconduct-survey/
+- news | The Japan Times | 2026-12-21 | Is there really a right-wing wave? | https://www.japantimes.co.jp/commentary/2026/12/21/world/no-right-wing-wave/
+- news | The Japan Times | 2026-12-21 | Japan’s Supreme Court dismisses appeal by former inmate seeking voting rights | https://www.japantimes.co.jp/news/2026/12/21/japan/crime-legal/supreme-court-overturn-voting-ban-ruling/
+- news | The Japan Times | 2026-12-21 | Hawk vs. hawk is the defense fight Japan needs | https://www.japantimes.co.jp/commentary/2026/12/21/japan/defense-fight-japan-needs/
+- news | The Japan Times | 2026-12-21 | Kelp harvester in Hokkaido works to keep the industry running | https://www.japantimes.co.jp/news/2026/12/21/japan/society/hokkaido-kelp-fishing-tradition/
+- news | The Japan Times | 2026-12-21 | GSDF member arrested for allegedly assaulting hotel worker | https://www.japantimes.co.jp/news/2026/12/21/japan/gsdf-member-arrest-hotel-assault/
+- news | The Japan Times | 2026-12-21 | Japan chip-gear stocks fall on worries over U.S. export curbs | https://www.japantimes.co.jp/business/2026/12/21/japan-chip-gear-stocks-us-curbs/

@@ -1,22 +1,35 @@
-# tech — 2026-12-21 (Tokyo) — 112 items
+# tech — 2026-12-21 (Tokyo) — 164 items
 # kind | source | published | title | link
 
+- news | Ars Technica | 2026-12-21 | “The answer is no”: What comes next after Americans voted against data centers? | https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/
+- news | Ars Technica | 2026-12-21 | New heart disease guidelines change how doctors calculate risk—and how you can lower it | https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/
 - news | Hacker News (200+ points) | 2026-12-17 | Rome: Rise and Fall – A new C64 strategy game | https://windigoproductions.itch.io/rome-rise-and-fall
 - news | Hacker News (200+ points) | 2026-12-18 | We Still Need to Memorise | https://www.dcaulfield.com/memorisation-chatgpt
 - news | Hacker News (200+ points) | 2026-12-18 | Mistral 5 Architecture Notes | https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html
+- news | Hacker News (200+ points) | 2026-12-18 | Formal Methods Theater | https://buttondown.com/hillelwayne/archive/formal-methods-theater/
 - news | Hacker News (200+ points) | 2026-12-20 | Show HN: A web browser for going down rabbit holes | https://news.ycombinator.com/item?id=50975131
 - news | Hacker News (200+ points) | 2026-12-20 | 40C3 – Schedule Calendar | https://fahrplan.events.ccc.de/congress/2026/fahrplan/
 - news | Hacker News (200+ points) | 2026-12-20 | Cloudflare blocks users who try to avoid being fingerprinted | https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg
 - news | Hacker News (200+ points) | 2026-12-20 | Ask HN: What are your predictions for 2027? | https://news.ycombinator.com/item?id=50977627
 - news | Hacker News (200+ points) | 2026-12-20 | It's already too late | https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html
+- news | Hacker News (200+ points) | 2026-12-20 | A 17 year old macOS bug | https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug
 - news | Hacker News (200+ points) | 2026-12-20 | 3FS: High Performance Distributed Filesystem | https://github.com/deepseek-ai/3fs
 - news | Hacker News (200+ points) | 2026-12-20 | I got a live feed of everyone's Gemini chat titles | https://paul.koeck.dev/writeups/gemini-chat-titles
 - news | Hacker News (200+ points) | 2026-12-20 | Unexpected goal drift during use of an internal model | https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
 - news | Hacker News (200+ points) | 2026-12-20 | Goodbye, Anthropic | https://verne.sh/goodbye-anthropic/
+- news | Hacker News (200+ points) | 2026-12-21 | Japan's smartphone act at one year: app fees fall, 4% switched browser or search | https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens
 - news | Hacker News (200+ points) | 2026-12-21 | Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography | https://danclark.org/blog/anthropic-verified-ai-guardrails
 - news | Hacker News (200+ points) | 2026-12-21 | Anthropic's developer backlash has officially broken a GitHub record | https://twitter.com/hanoverr56/status/2134663585133412667
 - news | Hacker News (200+ points) | 2026-12-21 | EY study: 58% employees say checking the output of AI agents takes more effort | https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned
 - news | Hacker News (200+ points) | 2026-12-21 | Anthropic designed Rattle to prevent ML research | https://twitter.com/macintogdev/status/2134722652149358923
+- news | Hacker News (200+ points) | 2026-12-21 | To Anthropic: "Not a great way for paying back what you learned from others" | https://twitter.com/arthurmensch/status/2134902728568774739
+- news | Hacker News (200+ points) | 2026-12-21 | Working on Servo and improving the web platform for everyone | https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/
+- news | IEEE Spectrum | 2026-12-21 | Companies Race to Make Their Cochlear Implants Invisible | https://spectrum.ieee.org/fully-implantable-cochlear-implant-device
+- news | MIT Technology Review | 2026-12-21 | The six worst technologies of 2026 | https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/
+- news | MIT Technology Review | 2026-12-21 | The Download: AI’s hidden methane problem and our hunt for young innovators | https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/
+- blog | OpenAI news | 2026-12-21 | The next generation of game development | https://openai.com/index/next-generation-game-development
+- blog | OpenAI news | 2026-12-21 | GPT-Ada helps physicists make progress on decades-old problems | https://openai.com/index/gpt-ada-physics
+- blog | OpenAI news | 2026-12-21 | Introducing OpenAI Voyager | https://openai.com/index/voyager
 - blog | Simon Willison | 2026-12-20 | The Web Component (Datasette Advent Day 20) | https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/
 - news | TechCrunch | 2026-12-20 | a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld | https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/
 - news | TechCrunch | 2026-12-20 | TechCrunch Mobility: From a beer run to a driverless truck business | https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/
@@ -25,6 +38,9 @@
 - news | TechCrunch | 2026-12-20 | US Senate passes new chip export controls | https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/
 - news | TechCrunch | 2026-12-20 | ‘Dune’ director says ‘there’s no AI in the film’ | https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/
 - news | TechCrunch | 2026-12-21 | In India, astrology apps have overtaken dating apps, with a boost from AI | https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/
+- news | TechCrunch | 2026-12-21 | OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots | https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/
+- news | TechCrunch | 2026-12-21 | AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out | https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/
+- news | TechCrunch | 2026-12-21 | US states secure $59M from AT&T after dual breaches exposed millions of customers’ data | https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/
 - news | Techmeme | 2026-12-20 | Policy experts say governments in Europe, whose AI sector is modest in scale, should begin studying ways to replace labor tax revenue if more jobs are automated (Financial Times) | https://www.techmeme.com/261220/p11#a261220p11
 - news | Techmeme | 2026-12-20 | Quest Diagnostics says a breach found in October exposed ~2.45M people's data, which may include SSNs, diagnosis codes, lab test results, and insurance IDs (Lawrence Abrams/BleepingComputer) | https://www.techmeme.com/261220/p12#a261220p12
 - news | Techmeme | 2026-12-20 | Sources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals (Financial Times) | https://www.techmeme.com/261220/p13#a261220p13
@@ -52,7 +68,43 @@
 - news | Techmeme | 2026-12-21 | London-based ORCA Computing, which develops full-stack photonic quantum computers, raised a £32M Series B, bringing its total funding to £56.3M (Rahul Raj/EU-Startups) | https://www.techmeme.com/261221/p5#a261221p5
 - news | Techmeme | 2026-12-21 | Kira, which builds agentic learning management and other systems for schools, raised a $35M Series B led by NEA and Solari, bringing its total funding to $57.5M (Nick Lichtenberg/Fortune) | https://www.techmeme.com/261221/p6#a261221p6
 - news | Techmeme | 2026-12-21 | A profile of Tinder co-founder Justin Mateen, who docs show is worth $1B+ after mostly seed investments in 130+ startups, including Kalshi, Deel, and Whop (Alicia Park/Forbes) | https://www.techmeme.com/261221/p7#a261221p7
+- news | Techmeme | 2026-12-21 | Freight Company, whose AI-native platform lets shippers contract directly with trucking companies, emerges from stealth with a $20M seed led by Eclipse (Thomas Wasson/FreightWaves) | https://www.techmeme.com/261221/p9#a261221p9
+- news | Techmeme | 2026-12-21 | AI is advancing rapidly, yet the world remains largely unchanged, as most problems are held back by laws, bureaucracy, and politics, not a lack of intelligence (Ezra Klein/New York Times) | https://www.techmeme.com/261221/p10#a261221p10
+- news | Techmeme | 2026-12-21 | A recap of DC's past week of AI regulation advancements, including Hakeem Jeffries' roadmap, Sam Altman's visit, and Trump signaling the need for regulation (Tim Higgins/Wall Street Journal) | https://www.techmeme.com/261221/p11#a261221p11
+- news | Techmeme | 2026-12-21 | Gloom grips China's AI industry as the model performance gap widens after US chip and distillation curbs; Z.ai and MiniMax shares fell ~80% from their peaks (Eleanor Olcott/Financial Times) | https://www.techmeme.com/261221/p12#a261221p12
+- news | Techmeme | 2026-12-21 | Sensor Tower: astrology app downloads rose 100%+ YoY to 190M+ in India in 2026 to November, above dating apps for the first time, as AI-powered apps fuel growth (Jagmeet Singh/TechCrunch) | https://www.techmeme.com/261221/p13#a261221p13
+- news | Techmeme | 2026-12-21 | Sources and drone footage: Nscale suffered a structural collapse at its West Virginia data center, days before it paused the site's construction over financing (Rafe Rosner-Uddin/Financial Times) | https://www.techmeme.com/261221/p14#a261221p14
+- news | Techmeme | 2026-12-21 | Epic is updating its ToS across all titles, including Fortnite, to ban using its code and content in AI training effective January 21; Epic is "all in on AI" (Jibin Joseph/PCMag) | https://www.techmeme.com/261221/p15#a261221p15
+- news | Techmeme | 2026-12-21 | Timothée Chalamet uses his SNL close to urge lawmakers to add AI "guardrails"; Chuck Schumer, Elizabeth Warren, and other Democrats endorse the idea on X (Raquel Coronell Uribe/NBC News) | https://www.techmeme.com/261221/p16#a261221p16
+- news | Techmeme | 2026-12-21 | After the US Senate passed new chip curbs, Chinese Foreign Minister Wang Yi warns of a "silicon curtain" over AI, among the most senior officials to do so (Grady McGregor/Bloomberg) | https://www.techmeme.com/261221/p17#a261221p17
+- news | Techmeme | 2026-12-21 | Texas data center developers are pushing ahead despite Governor-elect Gina Hinojosa's moratorium pledge; Cleanview says Texas hosts ~25% of planned US capacity (New York Times) | https://www.techmeme.com/261221/p18#a261221p18
+- news | Techmeme | 2026-12-21 | Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon, and Microsoft are hiring energy traders, negotiators, and engineers to power the AI infrastructure boom (Bloomberg) | https://www.techmeme.com/261221/p19#a261221p19
+- news | Techmeme | 2026-12-21 | OpenAI launches Voyager, an initiative to give select corporate and research partners like AMD and Epic early access to unreleased AI models like GPT-Ada (Bloomberg) | https://www.techmeme.com/261221/p20#a261221p20
+- news | Techmeme | 2026-12-21 | Sources: OpenAI and Anthropic are pitching access to unreleased, frontier AI models to some corporate and research partners; some deals are in the nine figures (Madison Mills/Axios) | https://www.techmeme.com/261221/p21#a261221p21
+- news | Techmeme | 2026-12-21 | Amazon partners with AI assistant Instinct to roll out agentic shopping recommendations to Instinct users across the US via iMessage and RCS messaging (About Amazon) | https://www.techmeme.com/261221/p22#a261221p22
+- news | Techmeme | 2026-12-21 | Capital One agrees to acquire Cars.com for ~$993M in cash, paying $17 per share, set to close in Q1 2027; Cars.com serves 24M+ car buyers and sellers per month (Catriona Marangi/CNBC) | https://www.techmeme.com/261221/p23#a261221p23
+- news | The Register | 2026-12-21 | Tech support chap built The Great Wall of Floppy Disks to hide his boss | https://www.theregister.com/storage/2026/12/21/tech-support-chap-built-the-great-wall-of-floppy-disks-to-hide-his-boss/5317193
+- news | The Register | 2026-12-21 | Hey, AI labs. We have something you need and this time you can't steal it | https://www.theregister.com/columnists/2026/12/21/hey-ai-labs-we-have-something-you-need-and-this-time-you-cant-steal-it/5317615
+- news | The Register | 2026-12-21 | Santa has a database... But how does it work? | https://www.theregister.com/databases/2026/12/21/santa-has-a-database-but-how-does-it-work/5317407
+- news | The Register | 2026-12-21 | It's not the end of the world as we know it, and we don't feel fine | https://www.theregister.com/ai-and-ml/2026/12/21/its-not-the-end-of-the-world-as-we-know-it-and-we-dont-feel-fine/5317810
+- news | The Register | 2026-12-21 | Eurostar passengers taken for a ride in pre-Christmas data breach | https://www.theregister.com/cyber-crime/2026/12/21/eurostar-passengers-taken-for-a-ride-in-pre-christmas-data-breach/5317895
+- news | The Register | 2026-12-21 | ESA BepiColombo suffers sunshield attachment issues | https://www.theregister.com/science/2026/12/21/esa-bepicolombo-suffers-sunshield-attachment-issues/5317887
+- news | The Register | 2026-12-21 | Royal College of Surgeons scrubs IT systems after cyberattack | https://www.theregister.com/cyber-crime/2026/12/21/royal-college-of-surgeons-scrubs-it-systems-after-cyberattack/5317923
 - news | The Verge | 2026-12-21 | OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry | https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift
+- news | The Verge | 2026-12-21 | We’re getting a Halo movie and Warcraft TV series | https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series
+- news | The Verge | 2026-12-21 | When we look at AI all we see is ourselves | https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know
+- news | The Verge | 2026-12-21 | Instinct is the first AI agent given access to Amazon listings | https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration
+- news | Wired | 2026-12-21 | How to Get the Best AT&T Trade-In Deal | https://www.wired.com/story/best-att-trade-in-deals/
+- news | Wired | 2026-12-21 | I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work | https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/
+- news | Wired | 2026-12-21 | ‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare | https://www.wired.com/story/expired-tired-wired-smartglasses-ethics/
+- news | Wired | 2026-12-21 | Why People Hate Data Centers This Time Around | https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/
+- news | Wired | 2026-12-21 | 2026 Was the Year of ‘Too Big to Fire’ | https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/
+- news | Wired | 2026-12-21 | Rich People Can’t Buy Elections Like They Used To | https://www.wired.com/story/expired-tired-wired-elon-musk-political-donations/
+- news | Wired | 2026-12-21 | Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way | https://www.wired.com/story/credit-card-skimmer-attacks-on-e-commerce-are-back-in-a-big-way/
+- news | Wired | 2026-12-21 | Klipsch Flexus Core 300 Soundbar Review: Great Bass, Clear Dialog | https://www.wired.com/review/klipsch-flexus-core-300/
+- news | Wired | 2026-12-21 | What’s the Winter Solstice? Celebrations, Science, Livestream | https://www.wired.com/story/winter-solstice/
+- news | Wired | 2026-12-21 | Best Smart Chess Boards (2026): Chessnut, Millennium, and More | https://www.wired.com/story/best-smart-chess-boards/
+- news | Wired | 2026-12-21 | ‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers | https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/
 - preprint | arXiv cs.RO (robotics) | 2026-12-21 | Targeted Reinforcement Learning via Agentic Programmatic Exploration | https://arxiv.org/abs/2612.29497
 - preprint | arXiv cs.RO (robotics) | 2026-12-21 | Hyper-Dynamic Robot Manipulation | https://arxiv.org/abs/2612.29536
 - preprint | arXiv cs.RO (robotics) | 2026-12-21 | STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models | https://arxiv.org/abs/2612.29539

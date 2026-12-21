@@ -1,22 +1,25 @@
 # Candidates — 2026-12-21 (Tokyo) — last 24h
-# 840 items collected, 830 after mutes, 763 distinct stories; top stories per section below.
+# 915 items collected, 905 after mutes, 824 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (162 stories)
-- 5.5 | news | 4 sources: BBC World; Japan Today; New York Times World; NPR World | 2026-12-20 | Hezbollah supporters stream into Beirut for anti-government protest | https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest
-  > Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.
-  also: https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss
-- 4.0 | news | 3 sources: Japan Today; The Guardian World; France 24 | 2026-12-20 | Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured | https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured
-  > Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ Israel protests - latest updates The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturday night against him and his government, vowing not to give in. “We will not surrender to violence,” Eisenkot said on…
-  also: https://japantoday.com/category/world/israel%27s-prime-minister-condemns-tel-aviv-protest-that-turned-violent https://www.france24.com/en/israel-pm-vows-no-surrender-after-violent-anti-government-protests
+## world (175 stories)
+- 6.5 | news | 2 sources: The Guardian World; France 24 | 2026-12-21 | US Senate passes export-control bill amid Nvidia concerns | https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia
+  > Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO. The Senate-passed bill – which is expected to be considered by the US…
+  also: https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal
+- 6.0 | news | 3 sources: The Japan Times; Al Jazeera; France 24 | 2026-12-21 | Ukraine strikes Crimea bridge again | https://www.france24.com/en/ukraine-strikes-crimea-bridge-again
+  > Train services on the symbolic bridge linking annexed Crimea to Russia remain suspended, a day after what Moscow describes as a Ukrainian attack, amid preparations for a possible Christmas ceasefire between the two countries. Russia says Ukraine launched more than 200 drones and missiles in the latest assault on the already-damaged bridge. Road traffic has been suspended for weeks following…
+  also: https://www.japantimes.co.jp/news/2026/12/21/world/ukraine-attacks-crimean-bridge/ https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss
 - 4.0 | news | 1 sources: The Guardian World | 2026-12-21 | ‘Disgraceful’: UK researchers condemn new residency rules as threat to science | https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science
   > Doubling of waiting time before skilled foreign workers can apply for permanent residency causing upheaval, scientists warn Scientists who have worked in Britain for years have had their lives upended by what are described as “disgraceful” changes to immigration rules that determine when skilled workers from abroad can settle in the country. Dozens of Britain’s most senior researchers will write…
 - 4.0 | news | 1 sources: Al Jazeera | 2026-12-21 | The giant winter waves of Nazare, Portugal are back | https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back?traffic_source=rss
   > Surfers from all over the world are battling massive waves off Portugal’s Nazare coast that could swell to 20 metres.
-- 4.0 | news | 1 sources: Al Jazeera | 2026-12-20 | US border security chief vows to ramp up ICE arrests next year | https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss
-  > US ‘border czar’ Tom Homan has vowed to intensify the ICE-led immigration crackdown in the new year.
+- 4.0 | news | 3 sources: Rolling Stone; BBC World; France 24 | 2026-12-21 | Lead singer Frankie Valli of The Four Seasons passes away aged 92 | https://www.france24.com/en/lead-singer-frankie-valli-of-the-four-seasons-passes-away-aged-92
+  > He was the voice behind hits such as Oh, What a Night, Can’t Take My Eyes Off You and Grease. Now, Frankie Valli, lead singer of The Four Seasons, has died at the age of 92. The group blended pop and rock with their distinctive, intricate harmonies, bringing an Italian-American flavour to popular music. His family says his voice became part of the soundtrack of generations. Bryan Quinn reports.
+  also: https://www.rollingstone.com/music/music-news/frankie-valli-four-seasons-dead-obituary-1234810061/ https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss
+- 4.0 | news | 1 sources: The Guardian World | 2026-12-21 | Storm Diane batters Spain with 20-metre waves | https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods
+  > Galicia records 100mph winds, as elsewhere Tanzania is hit by deluge and large parts of US brace for freezing conditions Much of the western coastline of Spain…
 - 3.0 | news | 1 sources: The Guardian World | 2026-12-20 | Thousands of Jaguar owners face EV charging limit over battery fire fears | https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk
   > Carmaker says some I-Pace models now require software update cutting maximum capacity to 90% due to ‘thermal overload’ risk Thousands of Jaguar owners are…
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-20 | WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC | https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss
@@ -27,36 +30,31 @@
   > Critics warn cuts across key research funding programs will undermine Australia’s capacity to innovate, create jobs and build new industries Get our breaking…
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-20 | Who is Iran’s new oil minister, Hamid Bovard? | https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss
   > Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.
-- 3.0 | news | 1 sources: The Guardian World | 2026-12-21 | US Senate passes export-control bill amid Nvidia concerns | https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia
-  > Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation…
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-21 | OpenAI says it paused use of model after it began training ‘daughter’ | https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss
   > ChatGPT creator says agents created by experimental model took steps to preserve 'self and collective identity'.
 
-## japan (76 stories)
+## japan (83 stories)
 - 6.0 | news | 1 sources: Nikkei Asia |  | Japan's yen intervention makes 'Mrs. Watanabe' an unlikely winner | https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-intervention-makes-mrs.-watanabe-an-unlikely-winner
   also: https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-interventions-make-mrs.-watanabe-an-unlikely-winner
 - 5.0 | news | 1 sources: The Japan Times | 2026-12-21 | AI chip export controls pass U.S. Senate in measure aimed at China | https://www.japantimes.co.jp/business/2026/12/21/tech/ai-chip-us-senate-china/
   > Bipartisan appetite for stronger curbs on advanced AI technology grew after Nvidia CEO Jensen Huang's testimony before the Senate Banking Committee.
-- 4.5 | news | 2 sources: Japan Today; NPR World | 2026-12-20 | Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine | https://japantoday.com/category/world/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-russia-ceasefire-in-ukraine
-  > Pope Leo XIV on Sunday welcomed Cuba’s decision to release hundreds of prisoners in a Christmas pardon and expressed hope that the announced Russian ceasefires in Ukraine over…
-  also: https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine
-- 4.0 | news | 3 sources: Japan Today; Al Jazeera; CNBC Top News | 2026-12-20 | Yemen's Houthis hit Saudi gas company with drone | https://japantoday.com/category/world/yemen%27s-houthis-hit-saudi-gas-company-with-drone
-  > Yemen's Houthis struck Khazeen Gas Co in Saudi Arabia's Red Sea city of Jeddah with a drone on Sunday, ‌as hostilities escalate between the kingdom and the Iran-aligned…
-  also: https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html
 - 4.0 | news | 1 sources: Japan Today | 2026-12-20 | Man in his 90s swindled out of ¥18.8 mil by bogus police officer and prosecutor | https://japantoday.com/category/crime/man-in-his-90s-swindled-out-of-%C2%A518.8-mil-by-bogus-police-officer-and-prosecutor
   > A man in his 90s who lives in Hirosaki, Aomori Prefecture, fell victim to a scam, losing 18.8 million million yen to two men who claimed to be…
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-20 | For some young conservatives, Trump’s immigration crackdown hasn’t gone far enough | https://www.japantimes.co.jp/news/2026/12/21/world/politics/young-conservatives-trump-immigration/
   > Trump's immigration policies drew a voter backlash in midterm elections. But at a gathering of conservatives, many urged Trump to get even tougher.
 - 3.0 | news | 1 sources: Japan Today | 2026-12-20 | Congress rushes to tighten AI export controls in aftermath of Nvidia investigations | https://japantoday.com/category/world/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations
-  > Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China, with the Senate unanimously…
+  > Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China, with the Senate unanimously approving export control…
+- 3.0 | news | 1 sources: Japan Today | 2026-12-20 | Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine | https://japantoday.com/category/world/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-russia-ceasefire-in-ukraine
+  > Pope Leo XIV on Sunday welcomed Cuba’s decision to release hundreds of prisoners in a Christmas pardon and expressed hope that the announced Russian ceasefires…
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-21 | More doctors enter cosmetic medicine after residency, raising concerns | https://www.japantimes.co.jp/news/2026/12/21/japan/society/doctors-cosmetic-medicine/
   > Higher earnings and the absence of overnight hospital shifts compared with conventional medical practice are helping to drive the trend.
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-21 | Government lifts evacuation order for part of Futaba in Fukushima | https://www.japantimes.co.jp/news/2026/12/21/japan/fukushima-futaba-town-evacuation-order-lift/
   > The area is part of a special zone in which the government has carried out decontamination work to facilitate the return of residents.
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-21 | Memorial held for Toru Hasuike, brother of former North Korea abductee | https://www.japantimes.co.jp/news/2026/12/21/japan/japan-abductee-family-toru-hasuike-death/
   > Hasuike, who worked strenuously to realize the homecoming of abduction victims, died on Dec. 15 at the age of 71.
+- 3.0 | news | 1 sources: Nikkei Asia |  | Schools become senior homes as Taiwan, Singapore adapt to low birth rates | https://asia.nikkei.com/economy/demography/schools-become-senior-homes-as-taiwan-singapore-adapt-to-low-birth-rates
 
-## markets (38 stories)
+## markets (54 stories)
 - 5.0 | news | 1 sources: CNBC Top News | 2026-12-20 | Senate approves AI chip export control bills amid Nvidia scandal, sends to House | https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html
   > The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act
 - 4.0 | news | 3 sources: CNBC Top News; IndieWire; BBC World | 2026-12-20 | 'Dunesday' helps smash US box office record with $465m weekend | https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss
@@ -79,7 +77,7 @@
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-21 | Investors are betting on a bond bounce in 2027. Here's why | https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html
   > Bond managers say higher yields could boost income in 2027. Two favor five- to seven-year bonds, and easing inflation could lift prices.
 
-## tech (121 stories)
+## tech (156 stories)
 - 6.5 | news | 2 sources: TechCrunch; Al Jazeera | 2026-12-21 | US Senate passes chip export controls amid Nvidia scandal | https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss
   > The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips.
   also: https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/
@@ -91,9 +89,8 @@
   > A robot that learns continually should not only keep its skills but become a better learner with each one. We study this cumulative skill acquisition in continual vision-language-action (VLA) learning, with a few demonstrations per skill and no stored data. Modular learners avoid forgetting by freezing each skill in an adapter, but treat adapters as indivisible: new adapters trained from scratch…
 - 5.0 | news | 1 sources: Techmeme | 2026-12-20 | Sources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals (Financial Times) | https://www.techmeme.com/261220/p13#a261220p13
   > Financial Times : Sources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals — ChatGPT maker is being offered stricter terms because of ballooning losses and spending
-- 4.0 | news | 3 sources: TechCrunch; Rolling Stone; IndieWire | 2026-12-20 | Timothée Chalamet Drops F-Bomb on ‘SNL’ While Asking for AI Guardrails | https://www.rollingstone.com/tv-movies/tv-movie-news/timothee-chalamet-drops-f-bomb-snl-ai-guardrails-1235680235/
-  > “Please put some guardrails on, if that’s what the experts are saying, because we don’t all want to fucking die,” actor said in episode’s closing moments
-  also: https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/ https://www.indiewire.com/news/general-news/timothee-chalamet-guardrails-ai-snl-1235238315/
+- 5.0 | news | 1 sources: Techmeme | 2026-12-21 | Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon, and Microsoft are hiring energy traders, negotiators, and engineers to power the AI infrastructure boom (Bloomberg) | https://www.techmeme.com/261221/p19#a261221p19
+  > Bloomberg : Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon, and Microsoft are hiring energy traders, negotiators, and engineers to power the AI…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-21 | PrefNBV: Learning Next-Best-View Policy from Vision-Language Model Preferences for Robotic Grasping | https://arxiv.org/abs/2612.29877
   > Active viewpoint selection is critical for robotic grasping in cluttered scenes, where a single observation often leaves the target occluded. Existing…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-21 | LociNav: Pose-Indexed Visual Caching and Retrieval for Iterative Object-Goal Navigation | https://arxiv.org/abs/2612.30051
@@ -111,19 +108,17 @@
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-21 | Code as Policies via Geometry-Conditioned Branching and Evolution | https://arxiv.org/abs/2612.30258
   > Synthesizing robot-control programs from language requires geometric information that object poses alone do not provide, including functional directions and…
 
-## science (36 stories)
+## science (26 stories)
 - 5.5 | journal | 1 sources: Nature Communications | 2026-12-21 | Decoupling interfacial vibration and acoustothermal mechanisms in heterogeneous ice nucleation on acousto-dynamic surfaces | https://www.nature.com/articles/s41467-026-80642-1
   > Nature Communications, Published online: 21 December 2026; doi:10.1038/s41467-026-80642-1 Acoustic waves can both promote and inhibit ice nucleation. Here, the authors decouple interfacial vibration from acoustic heating, revealing how wave mode and power govern the balance between nucleation enhancement and suppression.
 - 4.5 | journal | 1 sources: Nature Communications | 2026-12-21 | Human adaptation to climate change drives increased pathogen spillover risk | https://www.nature.com/articles/s41467-026-80482-z
   > Nature Communications, Published online: 21 December 2026; doi:10.1038/s41467-026-80482-z Human adaptation to climate change can have unexpected consequences for zoonotic disease risk. In Kenyan pastoralist communities, a shift from cattle to camels has increased livestock longevity and appears to have amplified pathogen spillover.
-- 4.5 | journal | 1 sources: Nature Communications | 2026-12-20 | EIF4A1-dependent translation mediates APOE2-driven synaptic regulation and attenuates Alzheimer’s disease–associated pathways in human neurons | https://www.nature.com/articles/s41467-026-80275-4
-  > Nature Communications, Published online: 20 December 2026; doi:10.1038/s41467-026-80275-4 The APOE2 gene variant protects against Alzheimer’s disease, but how is unclear. Here, the authors show that APOE2 human neurons make more of the translation factor EIF4A1, which curbs excess synapse formation and dampens Alzheimer’s linked pathways
 - 4.0 | news | 1 sources: Phys.org | 2026-12-20 | New and long-lost sea slug species discovered beneath the waters of a busy Sicilian port | https://phys.org/news/2026-12-lost-sea-slug-species-beneath.html
   > Syracuse is a busy port on the southeastern coast of Sicily with commercial ships, pleasure yachts and fishing boats all passing through its waters. There is plenty going on beneath the waves too, as a recent survey of the port's sea slugs revealed.
 - 3.0 | news | 1 sources: Phys.org | 2026-12-20 | Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope | https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html
   > Every year, astronomers use observatories in space to discover hundreds of exoplanets—planets outside our solar system. But on Dec. 2, 2026, something special happened.
 - 3.0 | news | 1 sources: Phys.org | 2026-12-20 | Marine invertebrates offer clues to fertility and aging | https://phys.org/news/2026-12-marine-invertebrates-clues-fertility-aging.html
-  > At first glance, you might be surprised—maybe even offended—to learn that you share close to 75% of your genes with a marine invertebrate called Botryllus.…
+  > At first glance, you might be surprised—maybe even offended—to learn that you share close to 75% of your genes with a marine invertebrate called Botryllus. After all, it is a spineless creature that forms colonies on the seafloor, reproduces both asexually and sexually, and cycles rapidly through generations. But tunicates, the group to which Botryllus belongs, are our closest living invertebrate…
 - 2.5 | journal | 1 sources: Nature Communications | 2026-12-20 | AllerMap enables allergen-independent, epitope-resolved IgE profiling and candidate allergen nomination at population scale | https://www.nature.com/articles/s41467-026-80748-6
   > Nature Communications, Published online: 20 December 2026; doi:10.1038/s41467-026-80748-6 Systems for screening allergic persons help to define allergen…
 - 2.5 | journal | 1 sources: Nature Communications | 2026-12-20 | RBD loop 2 plasticity is a key determinant for HKU5 coronavirus emergence in mink | https://www.nature.com/articles/s41467-026-80697-0
@@ -132,6 +127,8 @@
   > Nature Communications, Published online: 21 December 2026; doi:10.1038/s41467-026-81346-2 A dynamic, globally consistent classification scheme is introduced…
 - 2.5 | journal | 1 sources: Nature Communications | 2026-12-21 | VIP interneurons control hippocampal place cell remapping through transient disinhibition in novel environments | https://www.nature.com/articles/s41467-026-81288-9
   > Nature Communications, Published online: 21 December 2026; doi:10.1038/s41467-026-81288-9 Neural mechanisms underlying the rapid formation of new spatial maps…
+- 2.5 | journal | 1 sources: Nature Communications | 2026-12-21 | Gelated macrophage-nanoparticle conjugate enables cytosolic miRNA delivery and microenvironment remodeling in myocardial ischemia-reperfusion injury | https://www.nature.com/articles/s41467-026-81310-0
+  > Nature Communications, Published online: 21 December 2026; doi:10.1038/s41467-026-81310-0 Strategies for targeted delivery of therapeutics are desirable for…
 
 ## physics (74 stories)
 - 4.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-21 | Preparing Gottesman-Kitaev-Preskill code states enforcing only half of the stabilizers | https://arxiv.org/abs/2612.29525
@@ -155,19 +152,9 @@
 - 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-21 | A site-resolved representation for language-model reasoning on large crystals | https://arxiv.org/abs/2612.30272
   > Language-model agents can design materials, yet they struggle to interpret atomic arrangements in large crystals. Here we introduce Crystal Society, a site-resolved dual representation built on a periodic crystal graph. Each atom's simulation index links deterministic geometric measurements to a chemical observation written by a lightweight language model. Bonded atoms exchange these…
 
-## biology (14 stories)
-- 6.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-19 | One rule to wire them all: head direction rings and grid tori | https://www.biorxiv.org/content/10.64898/2026.12.18.775151v1?rss=1
-  > Head direction cells and grid cells are held to be the clearest examples of continuous attractors in the mammalian brain, a ring and a torus of population activity. Hallmarks of these attractors appear in young animals before they explore, suggesting that both are established during development rather than learned from the environment. Yet the developmental rules that configure these attractors…
-- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-20 | EEG Microstate Development in Early Childhood Tracks the Spatial Reorganization of a Maturing Brain Rhythm | https://www.biorxiv.org/content/10.64898/2026.12.18.775182v1?rss=1
-  > EEG microstates, brief periods of quasi-stable scalp topography, are increasingly used to study brain development, but whether their development reflects maturing brain states or the maturing EEG spectrum is unknown. We examined microstates in 1,875 children from the YOUth Cohort Study, recorded during social and nonsocial passive viewing at three visits (mean ages 5.4 months, 10.3 months and 3.6…
-- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-20 | Aging Reshapes Brain Variability Gradients and Their Cognitive-Health Implications in 36,861 Adults | https://www.biorxiv.org/content/10.64898/2026.12.18.775136v1?rss=1
-  > The brain's capacity to flexibly adapt to environmental demands is critical for survival but is highly susceptible to aging. Here, we analyzed resting-state fMRI data from 36,861 participants aged 44-82 years from the UK Biobank to characterize age-related changes in brain connectivity variability using time-varying functional connectivity analysis. We identified two distinct aging-related…
-- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-19 | MEG interference rejection with surface harmonics | https://www.biorxiv.org/content/10.64898/2026.12.18.775153v1?rss=1
-  > Magnetoencephalography (MEG) data are typically preprocessed using model-based interference-rejection techniques such as the signal-space separation (SSS) method. Traditionally, SSS has utilized vector spherical harmonics to construct the internal basis functions that represent the magnetic fields due to neural activity. However, this approach does not necessarily work for MEG sensor arrays based…
-- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-19 | The trans-synaptic transfer of pathological tau in the mouse retinocollicular pathway is SNAP25-dependent | https://www.biorxiv.org/content/10.64898/2026.12.18.775174v1?rss=1
-  > The prion-like propagation of pathological tau along synaptically connected brain regions is a hallmark of Alzheimer's disease and related tauopathies, with the anatomical spread of pathological tau correlating closely with cognitive decline. How tau is released from pre-synaptic terminals, and whether it reaches post-synaptic sites in recipient neurons, however, remain poorly defined in vivo.…
-- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-19 | Distinct temporal trajectories of default mode network dynamics over the course of cognitive task performance. | https://www.biorxiv.org/content/10.64898/2026.12.18.775127v1?rss=1
-  > Cognitive performance evolves over the course of task execution. Recent time-resolved modelling approaches can identify transient large-scale brain networks…
+## biology (1 stories)
+- 1.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-20 | Replacing the Native Chitin-Binding Domain of Metarhizium anisopliae Chi2 Chitinase with a Bombyx mori-Derived Domain Enhances Insect Cuticle Binding of the Chimeric Enzyme cChi2 In Vitro | https://www.biorxiv.org/content/10.64898/2026.12.14.772528v1?rss=1
+  > Metarhizium anisopliae is an effective entomopathogenic fungus for biological control of insect pests, but its slow killing speed limits practical use. Because the insect cuticle is rich in chitin, the ability of the chitinase Chi2 to bind insoluble chitin is likely an important determinant of its performance during infection. Chitin-binding domains (ChBDs) mediate chitinase binding to insoluble…
 
 ## health (7 stories)
 - 3.0 | news | 1 sources: Medical Xpress | 2026-12-20 | Could an anticancer drug serve as a new Alzheimer's treatment? Researchers identify missing link | https://medicalxpress.com/news/2026-12-anticancer-drug-alzheimer-treatment-link.html
@@ -185,17 +172,15 @@
 - 1.0 | news | 1 sources: Medical Xpress | 2026-12-21 | Why kids with ADHD are more likely to get injured, and what to do about it | https://medicalxpress.com/news/2026-12-kids-adhd.html
   > Is it always your child dashing onto the road or falling from a tree and breaking their arm? For parents of children with attention-deficit/hyperactivity…
 
-## energy (4 stories)
+## energy (3 stories)
 - 1.0 | news | 1 sources: Electrek | 2026-12-20 | Rumor: Peugeot plans to make its 805 hp reborn rally racer a reality | https://electrek.co/2026/12/20/rumor-peugeot-plans-to-make-its-805-hp-reborn-rally-racer-a-reality/
   > Rumors are swirling that Peugeot is making plans to put its wild, 805 hp all-wheel-drive e-T16 hyper hatch into production as the French car brand begins developing a viable business case for reborn rally racer. more…
 - 1.0 | news | 1 sources: Electrek | 2026-12-21 | EV sales are SURGING in Canada, up nearly 50% through Q3 | https://electrek.co/2026/12/20/ev-sales-are-surging-in-canada-up-nearly-50-through-q3/
   > The latest numbers from Statistics Canada are in, and they’re showing a massive increase in year-over-year EV registrations through Q3 with EVs making up nearly one in seven new cars registered with some provinces setting zero emission sales records. more…
 - 1.0 | news | 1 sources: Electrek | 2026-12-20 | Survey Sunday: what are YOU hoping to unwrap this holiday season? | https://electrek.co/2026/12/20/survey-sunday-what-are-you-hoping-to-unwrap-this-holiday-season/
   > Originally posted to coincide with November’s Black Friday and Cyber Monday shopping insanity, the latest Electrek survey asked readers what kind of holiday goodies they were hoping to unwrap. Hundreds of you responded – and here’s what you said. more…
-- 1.0 | news | 1 sources: Electrek | 2026-12-20 | Million pound monster: Cat’s new 2,682 hp mining machine can move mountains | https://electrek.co/2026/12/20/million-pound-monster-cats-new-2682-hp-mining-machine-can-move-mountains/
-  > Fighting out of Irving, Texas and weighing in at nearly 1.3 million lbs. with 2,682 hp and nearly half a million pounds of crowd force, the new Caterpillar 6060 Electric mining shovel is the zero-emission metal suit Ellen Ripley would pick – to fight Godzilla ! more…
 
-## space (17 stories)
+## space (16 stories)
 - 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-21 | Mitigating stellar activity to characterise Earth-Sized exoplanets | https://arxiv.org/abs/2612.29777
   > Understanding the formation and evolution of planetary systems is one of the central goals of exoplanet research, and the models are built on constraints drawn from observations. Exoplanets are typically characterised by measuring their radius through photometry, their mass through radial velocities, and then combining the two to infer their bulk density. Despite the spectacular gains in…
 - 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-21 | Tracking advanced planetary systems (TAPAS) with HARPS-N IX. On the number of planets orbiting HD 102272 | https://arxiv.org/abs/2612.30673
@@ -217,17 +202,29 @@
 - 3.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-21 | Latency Controllable Speech Enhancement | https://arxiv.org/abs/2612.30650
   > Streaming speech enhancement must meet latency budgets ranging from a few milliseconds (for hearing devices) to hundreds of milliseconds (for telephony/offline applications). Since latency-quality is a trade-off, an enhancer should exploit as much lookahead as the budget allows; yet most neural models are trained for a single fixed lookahead, so multiple budgets usually require multiple full…
 
-## music (77 stories)
+## music (115 stories)
+- 7.5 | news | 2 sources: Synth Anatomy; Gearnews | 2026-12-20 | Templo Devices 4 Track: a modern take on the vintage Portastudio multitrack recorders | https://synthanatomy.com/2026/12/templo-devices-4-track-a-modern-take-on-the-vintage-portastudio-multitrack-recorders.html
+  > Templo Devices 4 Track is a new battery-powered multitrack recorder and looper inspired by the legendary vintage Portastudio devices. Even though we have all sorts of modern, high-resolution recording options available today, vintage recording equipment [...] The post Templo Devices 4 Track: a modern take on the vintage Portastudio multitrack recorders appeared first on SYNTH ANATOMY .
+  also: https://www.gearnews.com/templo-devices-4-track-studio/
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | Airshow Audio Arrestor | https://www.kvraudio.com/product/arrestor-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42692
   > Mastering limiter, the first plugin of the Airshow Audio Pro range. Arrestor runs with 32x oversampling in real time and switches automatically to 64x when the session is bounced offline, for a reliable true peak ceiling without harshness. It offers three limiting styles (Transparent, Punch and Dense), loudness targets for Spotify, Apple Music, YouTube, Deezer, CD/Club, EBU R128 and podcasts with…
-- 6.0 | news | 1 sources: Synth Anatomy | 2026-12-20 | Templo Devices 4 Track: a modern take on the vintage Portastudio multitrack recorders | https://synthanatomy.com/2026/12/templo-devices-4-track-a-modern-take-on-the-vintage-portastudio-multitrack-recorders.html
-  > Templo Devices 4 Track is a new battery-powered multitrack recorder and looper inspired by the legendary vintage Portastudio devices. Even though we have all sorts of modern, high-resolution recording options available today, vintage recording equipment [...] The post Templo Devices 4 Track: a modern take on the vintage Portastudio multitrack recorders appeared first on SYNTH ANATOMY .
+- 6.0 | news | 1 sources: KVR Audio effects news | 2026-12-21 | WhiteFox releases Void Eater - Experimental Effect Plug-in (AU & VST3) | https://www.kvraudio.com/news/whitefox-releases-void-eater---experimental-effect-plug-in-au-and-vst3-70709?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70709
+  > WhiteFox has released Void Eater , an experimental audio effect for Windows and macOS, presented as a hand-drawn graphic score that reacts to the incoming audio. Void Eater is aimed at producers and sound designers who want to transform drums, loops and other material in unpredictable but repeatable ways. Strong transients are captured by a central "blot" and turned into new events: slowed down…
+- 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-21 | Focão Plugins Focão Analog | https://www.kvraudio.com/product/focao-analog-by-focao-plugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42807
+  > Focão Analog é um sintetizador analógico subharmônico com 3 osciladores, um filtro ladder, um gerador MIDI integrado e mais de 200 presets. Disponível para macOS (AU, VST3) e Windows (VST3). Contribuição de IA para o código DSP/áudio e para o marketing/conteúdo escrito. Read More
+  also: https://www.kvraudio.com/product/focao-beat-repeat-by-focao-plugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42806 https://www.kvraudio.com/product/focao-midi-by-focao-plugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42805
+- 5.5 | news | 2 sources: KVR Audio top stories; Rekkerd | 2026-12-21 | Decomposer Releases Sitala Drum Sampler v3.0 for macOS, Windows and Linux | https://www.kvraudio.com/news/decomposer-releases-sitala-drum-sampler-v3-0-for-macos-windows-and-linux-70730?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70730
+  > Decomposer has released Sitala 3.0 , the biggest update to its 16-pad drum sampler to date. Sitala has been popular for electronic drums - version 3.0 adds velocity layers and round robins for more realistic acoustic drum performances. Sitala Drum Sampler v3.0 Velocity layers and round robins . Each pad supports up to four velocity layers for different hit strengths, with up to four takes per…
+  also: https://rekkerd.org/decomposer-updates-sitala-drum-sampler-to-v3-0-incl-realistic-acoustic-drums/
+- 5.5 | news | 2 sources: KVR Audio top stories; Bedroom Producers Blog | 2026-12-21 | BLEASS releases Spectral Gate - Free Spectral Gate Plug-in | https://www.kvraudio.com/news/bleass-releases-spectral-gate---free-spectral-gate-plug-in-70652?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70652
+  > BLEASS has released BLEASS Spectral Gate , a free spectral gate plug-in that splits the sound into thousands of thin frequency bands and decides which of them…
+  also: https://bedroomproducersblog.com/2026/12/21/bleass-spectral-gate/
 - 4.0 | news | 1 sources: KVR Audio instruments news | 2026-12-20 | Synauro releases GigaSynth for Windows, macOS and Linux (VST3, AU & CLAP) | https://www.kvraudio.com/news/synauro-releases-gigasynth-for-windows-macos-and-linux-vst3-au-and-clap-70716?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70716
-  > Synauro has released GigaSynth , a virtual analog synthesizer for Windows, macOS and Linux. Its core idea: from exact to alive. A single control, Alive on the Analog card, decides how analog a patch sounds. At 0 % every voice is exact. Turned up, each voice gets its own small differences in tuning, filter and envelope times, each note settles briefly in pitch and a soft saturation joins in. Every…
+  > Synauro has released GigaSynth , a virtual analog synthesizer for Windows, macOS and Linux. Its core idea: from exact to alive. A single control, Alive on the…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | Dyning Audio Svall | https://www.kvraudio.com/product/svall-by-dyning-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42690
-  > Svall is a VST3 plugin for Windows that makes reverse reverb and stutter swells for vocals. Capture a vocal phrase, pick Swell, Stutter or Both, set the length in bars and shape it with Build, Tone, Width and Level. Lengths follow your project's tempo. Extra effects include Tape stop, Filter rise, Pan, Shimmer, Sidechain, Roll, Reverse, Pitch rise, Phone and Echo before word. When it sounds…
+  > Svall is a VST3 plugin for Windows that makes reverse reverb and stutter swells for vocals. Capture a vocal phrase, pick Swell, Stutter or Both, set the length…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | Voxavira VOXAVIRA Bundle | https://www.kvraudio.com/product/voxavira-bundle-by-voxavira?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42688
-  > The VOXAVIRA Bundle is a collection of 24 audio effect plugins for vocals, mixing and mastering, for macOS (Intel and Apple Silicon) in AU and VST3 formats. Every plugin looks and reacts like real studio hardware – moving needles, LED meters, live displays – with modern engines: true-peak limiting, BS.1770 loudness metering, dynamic EQ and oversampling. All plugins work on mono and stereo tracks…
+  > The VOXAVIRA Bundle is a collection of 24 audio effect plugins for vocals, mixing and mastering, for macOS (Intel and Apple Silicon) in AU and VST3 formats.…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | AeryFX BatFX | https://www.kvraudio.com/product/batfx-by-aeryfx?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42686
   > Stereo delay & ducking plug-in Place stereo echoes around a vocal, build a rhythmic tap pattern, or animate repeats with modulation. Shape the delay, filters,…
   also: https://www.kvraudio.com/product/flamingofx-by-aeryfx?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42687
@@ -235,21 +232,10 @@
   > FMate is a free editor and librarian for the Yamaha TX81Z, the classic 4-operator FM sound module. It shows every parameter of a voice on one screen, so you no…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | Defuse Audio SUBJEKT | https://www.kvraudio.com/product/subjekt-by-defuse-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42682
   > The ultimate bass synth for house, UK garage and drum and bass, from clean subs and FM plucks to acid lines, reese and 808s. Every sound comes from the synth…
-- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | G-Plugs THE HEAT | https://www.kvraudio.com/product/the-heat-by-g-plugs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42681
-  > THE HEAT is a saturation and distortion effect for drums, samples and stereo mixes. Push a drum break through Rough Crunch, then blend the dry signal back in…
-- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | Darwin's Cat Red Groove Bass | https://www.kvraudio.com/product/red-groove-bass-by-darwins-cat?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42680
-  > Two voices of the classic tube bass rigs in one plugin, and a panel that is the cabin of a walker crossing a glowing mushroom forest on a planet of a red…
-- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | B2K Vekt Echo | https://www.kvraudio.com/product/vekt-echo-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42699
-  > A delay that syncs to your song: clean, tape, analog or ping-pong. Duck keeps your vocal clear, Hold loops the echoes for transitions. Read More
-  also: https://www.kvraudio.com/product/vekt-pulse-2-0-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42673 https://www.kvraudio.com/product/vekt-verse-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42672
-- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | Choke Software High Tune V1 | https://www.kvraudio.com/product/high-tune-v1-by-choke-software?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42698
-  > High Tune V1 is a free real-time vocal pitch correction plugin developed by Choke Software. Designed for modern music production, it offers natural pitch…
 
-## culture (50 stories)
+## culture (27 stories)
 - 3.0 | news | 1 sources: Polygon | 2026-12-21 | 'High School Musical' Meets 'Shaun of the Dead' in This Bloody Brilliant Christmas Horror Movie | https://www.polygon.com/anna-and-the-apocalyps-estreaming-free-pluto-tv-december-2026/
   > Anna and the Apocalypse turns a Christmas zombie outbreak into a high school musical. Watch the horror-comedy for free on Pluto TV.
-- 3.0 | news | 1 sources: Polygon | 2026-12-20 | 35 Years Later, Jean-Claude Van Damme’s Wildest Double Act Is Free to Watch on Pluto TV | https://www.polygon.com/double-impact-jean-claude-van-damme-streaming-free-december-2026/
-  > Streaming free on Pluto TV, Double Impact features one of Jean-Claude Van Damme's best acting performances and plenty of unintentional comedy.
 - 2.5 | news | 2 sources: Polygon; Variety | 2026-12-20 | ‘Avengers: Doomsday’ Box Office: All the Records Smashed in Opening Weekend | https://variety.com/2026/film/box-office/avengers-doomsday-box-office-records-opening-weekend-1236980576/
   > Marvel is once again flexing its box office dominance. “Avengers: Doomsday” has climbed to $975 million globally over opening weekend, including a historic $365 million in North America and $610 million overseas. Those are truly dizzying ticket sales. Demand for “Avengers: Doomsday,” the 39th installment in the Marvel Cinematic Universe, hit the stratosphere because most […]
   also: https://www.polygon.com/avengers-doomsday-opening-weekend-box-office/
@@ -260,6 +246,8 @@
   > From Florence to Oxenfree, these eight short story games deliver a full emotional arc in a single evening, no 60-hour commitment required
 - 1.0 | news | 1 sources: Polygon | 2026-12-20 | 63 Years Later, the Best 'Peanuts' Sally Line Is Still an Iconic Comic Strip Quote | https://www.polygon.com/peanuts-sally-brown-best-quotes-charlie-brown/
   > In Peanuts, it's Sally Brown vs. school
+- 1.0 | news | 1 sources: Polygon | 2026-12-20 | Epic Games Set to Ban AI Training on Its Products in Ironic Twist | https://www.polygon.com/epic-games-terms-of-service-update-ai-training/
+  > Epic Games has adopted an AI-focused model but doesn't want its products to be used to help train the technology.
 
 ## film (33 stories)
 - 4.0 | news | 3 sources: Japan Today; Variety; The Hollywood Reporter | 2026-12-21 | Frankie Valli, Singer With The Four Seasons Who Had Hits With ‘Sherry,’ ‘Big Girls Don’t Cry,’ Dies at 92 | https://variety.com/2026/music/news/frankie-valli-dead-dies-four-seasons-singer-1236981048/
