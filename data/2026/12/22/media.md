@@ -1,0 +1,49 @@
+# media — 2026-12-22 (Tokyo) — 46 items
+# kind | source | published | title | link
+
+- news | Adweek | 2026-12-21 | Citi Taps Ex-JPMorgan Chase Exec Kristin Faucher to Push Its Cards Deeper Into Culture | https://www.adweek.com/brand-marketing/citi-taps-ex-jpmorgan-chase-exec-kristin-faucher-to-push-its-cards-deeper-into-culture/
+- news | Adweek | 2026-12-21 | Read All of ADWEEK’s Coverage on The Trade Desk This Year | https://www.adweek.com/programmatic/read-all-of-adweeks-coverage-on-the-trade-desk-this-year/
+- news | Adweek | 2026-12-21 | Stagwell Sells Brands Ads Only Bots Will Read | https://www.adweek.com/media/stagwell-agent-ads-brands-advertise-ai-mobian/
+- news | Adweek | 2026-12-21 | Amazon Brings Alexa for Shopping to Instinct | https://www.adweek.com/commerce/amazon-brings-alexa-for-shopping-to-instinct/
+- news | Adweek | 2026-12-21 | Dentsu Lays Off More Than 200 Employees in the Americas | https://www.adweek.com/agencies/dentsu-lays-off-more-than-200-employees-in-the-americas/
+- news | Adweek | 2026-12-21 | Roku Predicts a Surge in Sports Costs, Interactive Ads and Local Spending in 2027 | https://www.adweek.com/convergent-tv/roku-predicts-a-surge-in-sports-costsinteractive-ads-and-local-spending-in-2027/
+- news | Adweek | 2026-12-21 | CNN Underscored Receives Early Present During Holiday Season | https://www.adweek.com/commerce/cnn-underscored-receives-early-present-during-holiday-season/
+- news | Adweek | 2026-12-21 | Wednesday, Dec. 16 Daily Cable News Ratings: The Five Back on Top | https://www.adweek.com/tvnewser/wednesday-dec-16-2026-daily-cable-news-ratings/
+- news | Adweek | 2026-12-21 | FIFA World Cup 2026 Helps Telemundo Become No.1 Spanish-Language Network | https://www.adweek.com/convergent-tv/fifa-world-cup-2026-helps-telemundo-become-no1-spanish-language-network/
+- news | Adweek | 2026-12-21 | Virtual Vanguard: Beyond the North Star with Michael Ventura | https://www.adweek.com/brand-marketing/virtual-vanguard-beyond-the-north-star-with-michael-ventura/
+- news | Billboard | 2026-12-21 | The Longest-Leading Billboard Hot 100 No. 1s: ‘Choosin’ Texas’ & More | https://www.billboard.com/lists/hot-100-number-1-songs-on-top-longest/
+- news | Billboard | 2026-12-21 | Ricardo Arjona Closes 2026 in Mexico City With Mijares, Los Ángeles Azules & Gaby Moreno as Special Guests | https://www.billboard.com/music/latin/ricardo-arjona-mexico-city-performances-2026-recap-1236411396/
+- news | Billboard | 2026-12-21 | Wham!’s ‘Last Christmas’ Leads Flurry of Holiday Hits on Global Charts | https://www.billboard.com/music/chart-beat/wham-last-christmas-global-charts-six-weeks-1236411343/
+- news | Billboard | 2026-12-21 | 12 Celeb-Loved Last-Minute Gifts That Will Deliver Instantly – No Shipping Deadlines Required | https://www.billboard.com/culture/product-recommendations/last-minute-gifts-for-the-holidays-1235188539/
+- news | Billboard | 2026-12-21 | 7 Notable Revelations From Nick Cannon’s ‘Raising the Cannons’ Series | https://www.billboard.com/lists/nick-cannon-raising-the-cannons-show-revelations/
+- news | Billboard | 2026-12-21 | 12 Kids & Counting: A Full List of Nick Cannon’s Children | https://www.billboard.com/lists/nick-cannon-kids-names-moms/
+- news | Billboard | 2026-12-21 | The Best Home Saunas To Turn Your Home Into a Relaxing Spa | https://www.billboard.com/culture/product-recommendations/best-home-saunas-to-buy-1235610169/
+- news | Billboard | 2026-12-21 | Every Woman Nick Cannon Has Had Kids With, From Mariah Carey to Alyssa Scott | https://www.billboard.com/lists/nick-cannon-baby-mamas-women-he-has-kids-with/
+- news | Billboard | 2026-12-21 | Paulo Londra & Martina Quetglas Marry in an Intimate Ceremony in Argentina | https://www.billboard.com/music/latin/paulo-londra-martina-quetglas-married-1236411502/
+- news | Billboard | 2026-12-21 | Frankie Valli’s Cause of Death Revealed | https://www.billboard.com/music/music-news/frankie-valli-cause-of-death-revealed-1236411545/
+- news | Deadline | 2026-12-21 | ‘The Bible Revealed’ Event Series Gets Release Date At History Channel | https://deadline.com/2026/12/the-bible-revealed-release-date-history-channel-1237255809/
+- news | Deadline | 2026-12-21 | Pluto Film Boards Sales On Naima Mohamud’s Groundbreaking Sundance-Bound ‘Halima’ | https://deadline.com/2026/12/pluto-film-sales-sundance-halima-1237255821/
+- news | Deadline | 2026-12-21 | Robert Pattinson’s ‘Primetime’ Gets HBO Max Streaming Release Date | https://deadline.com/2026/12/primetime-robert-pattinson-hbo-max-streaming-release-date-1237255830/
+- news | Deadline | 2026-12-21 | ‘Titanique’: Universal, Bleecker Street & LD Entertainment Acquire Screen Rights To Celine Dion-Soundtracked Musical Starring Melissa Barrera | https://deadline.com/2026/12/titanique-universal-deal-celine-dion-melissa-barrera-1237255849/
+- news | Deadline | 2026-12-21 | Jackie Tohn To Host 2027 Writers Guild Awards West Coast Ceremony | https://deadline.com/2026/12/jackie-tohn-host-writers-guild-awards-los-angeles-ceremony-1237255865/
+- news | Deadline | 2026-12-21 | ‘Dungeon Crawler Carl’ To Become Franchise As NBCUniversal Sets Theatrical Movie Directed By Taika Waititi & Plans TV Universe Expansion | https://deadline.com/2026/12/dungeon-crawler-carl-franchise-movie-taika-waititi-tv-shows-1237255842/
+- news | Deadline | 2026-12-21 | Fox Sets New Season Winter Premiere Dates For ‘Family Guy’, Bob’s Burgers’, ‘American Dad!’ | https://deadline.com/2026/12/fox-winter-release-dates-family-guy-bobs-burgers-1237255885/
+- news | Deadline | 2026-12-21 | Skydance Legal Chief Makan Delrahim Unveils Senior Leadership Team | https://deadline.com/2026/12/skydance-legal-chief-makan-delrahim-unveils-senior-leadership-team-1237255893/
+- news | Deadline | 2026-12-21 | Frankie Valli’s Cause Of Death Revealed | https://deadline.com/2026/12/frankie-valli-cause-of-death-1237255942/
+- news | Deadline | 2026-12-21 | ‘Project Hail Mary’: Read The Screenplay That Turned A Mission To Save Humanity Into An Intergalactic Buddy Comedy, And A Blockbuster | https://deadline.com/2026/12/project-hail-mary-script-read-the-screenplay-1237255646/
+- news | Deadline | 2026-12-21 | ‘Until Dawn 2’ Stars Neil Newbon, Janina Gavankar & Tanner Buchanan Talk Love Triangles & Motion Capture; Creative Director Teases New Evil | https://deadline.com/2026/12/until-dawn-2-interview-cast-1237255969/
+- news | Deadline | 2026-12-21 | Alan Tudyk, ‘Yellowjackets’ Star Sarah Desjardins Wrap On Horror Thriller ‘Taste’ | https://deadline.com/2026/12/alan-tudyk-sarah-desjardins-wrap-taste-horror-thriller-1237253474/
+- news | Digiday | 2026-12-21 | Advertisers are shifting from what consumers did to what households are likely to do next | https://digiday.com/sponsored/advertisers-are-shifting-from-what-consumers-did-to-what-households-are-likely-to-do-next/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | The Ankler | 2026-12-21 | Boomer Execs Were ‘Rock Stars.’ They’re Not Ready to Let Go | https://theankler.com/boomers-hollywood-job-prospects-retiring/
+- news | The Ankler | 2026-12-21 | Brad Bird Made ‘Incredibles.’ But His Dream Film Took 30 Years | https://theankler.com/brad-bird-made-incredibles-but-his-dream-film-took-30-years/
+- news | TheWrap | 2026-12-21 | ‘Dungeon Crawler Carl’ Film in the Works From Taika Waititi at Universal | https://www.thewrap.com/creative-content/movies/dungeon-crawler-carl-film-taika-waititi-to-direct-universal/
+- news | TheWrap | 2026-12-21 | Frankie Valli Remembered: Steven Van Zandt, Nancy Sinatra and More Mourn Singer’s Death | https://www.thewrap.com/creative-content/music/frankie-valli-dead-four-seasons-singer-tributes/
+- news | TheWrap | 2026-12-21 | Christina Ricci Says Other Actresses Give Her ‘Really Dirty Looks’ When She Points Out Performative Fame | https://www.thewrap.com/culture-lifestyle/culture/christina-ricci-actresses-performative-fame-criticisms/
+- news | TheWrap | 2026-12-21 | Skydance Restructures Legal Team, Sets Plan to Incorporate AI Into Workflow | https://www.thewrap.com/industry-news/business/skydance-restructures-legal-team-plan-to-incorporate-ai/
+- news | TheWrap | 2026-12-21 | Frankie Valli’s Cause of Death Revealed | https://www.thewrap.com/creative-content/music/frankie-valli-cause-of-death-revealed/
+- news | TheWrap | 2026-12-21 | Fox Winter Schedule: ‘Family Guy,’ ‘American Dad,’ ‘Bob’s Burgers’ Return as ‘The Interrogator’ Premieres | https://www.thewrap.com/media-platforms/tv/fox-winter-tv-schedule-family-guy-american-dad-bobs-burgers-premieres/
+- news | TheWrap | 2026-12-21 | Tiger Woods and Rory McIlroy’s TMRW Sports Hits $1.2 Billion Valuation | https://www.thewrap.com/culture-lifestyle/sports/tiger-woods-rory-mcilroy-tmrw-sports-valuation/
+- news | TheWrap | 2026-12-21 | Glenn Leopold, ‘The Smurfs’ and ‘Scooby-Doo’ Writer, Dies at 78 | https://www.thewrap.com/media-platforms/tv/glenn-leopold-dead-the-smurfs-scooby-doo-writer/
+- news | TheWrap | 2026-12-21 | Elon Musk and SpaceX Begin $20 Billion Stock Giveaway to Kids | https://www.thewrap.com/industry-news/tech/elon-musk-spacex-20-billion-stock-giveaway-trump-accounts/
+- news | TheWrap | 2026-12-21 | Ryan Clark Strikes Multiyear NBA Content Deal 5 Months After ESPN Exit | https://www.thewrap.com/culture-lifestyle/sports/ryan-clark-multiyear-nba-content-deal-after-espn-exit/
+- news | Tubefilter | 2026-12-21 | YouTube is making collaborations more visible on channels that don’t belong to the video owner | https://www.tubefilter.com/2026/12/21/youtube-collaboration-visibility-default-setting/

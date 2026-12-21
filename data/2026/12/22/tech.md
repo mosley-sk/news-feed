@@ -1,0 +1,72 @@
+# tech — 2026-12-22 (Tokyo) — 69 items
+# kind | source | published | title | link
+
+- news | 404 Media | 2026-12-21 | Years of Flock data is slated for deletion | https://www.404media.co/years-of-flock-data-is-slated-for-deletion/
+- news | Ars Technica | 2026-12-21 | This off-road Aston Martin is Fernando Alonso’s new race car | https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/
+- news | Ars Technica | 2026-12-21 | Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe | https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/
+- news | Ars Technica | 2026-12-21 | We may have spotted a cluster of the Universe's first stars | https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/
+- news | Ars Technica | 2026-12-21 | Democrats want to expose terms of shady Trump deals buying stakes in tech firms | https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/
+- news | Ars Technica | 2026-12-21 | Private companies will land astronauts on the Moon. But who's calling the shots? | https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/
+- news | Ars Technica | 2026-12-21 | Robots build solar farms as US solar power growth faces labor shortage | https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/
+- news | Ars Technica | 2026-12-21 | When AI can outthink us, what still makes humans special? | https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/
+- news | Ars Technica | 2026-12-21 | Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie | https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/
+- news | Hacker News (200+ points) | 2026-12-21 | Brain adapts to robotic 'Third Thumb' almost instantly, study finds | https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds
+- news | Hacker News (200+ points) | 2026-12-21 | GPT‑Ada helps physicists make progress on decades-old problems | https://openai.com/index/gpt-ada-physics/
+- news | Hacker News (200+ points) | 2026-12-21 | OpenAI Voyager | https://openai.com/index/voyager/
+- news | Hacker News (200+ points) | 2026-12-21 | Darktable 5.8.0 | https://www.darktable.org/2026/12/darktable-5.8.0-released/
+- news | Hacker News (200+ points) | 2026-12-21 | 4k malicious agent skills on skills.sh deliver a Windows infostealer | https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/
+- news | Hacker News (200+ points) | 2026-12-21 | Pi Roam | https://pi.dev/roam
+- news | Hacker News (200+ points) | 2026-12-21 | Google Antigravity on Android and iOS | https://antigravity.google/blog/antigravity-mobile/
+- news | Hacker News (200+ points) | 2026-12-21 | There's currently no reason to use Fable 5.2 or Opus 5.5 | https://micjm.com/blog/fable-5-2-and-opus-5-5/
+- news | Hacker News (200+ points) | 2026-12-21 | Opus 5.6 and Sonnet 5.6 | https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+- blog | Hugging Face blog | 2026-12-21 | From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano | https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck
+- blog | Hugging Face blog | 2026-12-21 | Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters | https://huggingface.co/blog/LiquidAI/lfm3-dflash2
+- news | IEEE Spectrum | 2026-12-21 | China’s Memory-Chip Makers Will Take on the World in 2027 | https://spectrum.ieee.org/chinese-memory-industry
+- news | IEEE Spectrum | 2026-12-21 | IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs | https://spectrum.ieee.org/career
+- news | MIT Technology Review | 2026-12-21 | Why biologists sense an AI reckoning ahead | https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/
+- blog | OpenAI news | 2026-12-10 | Firmware Vulnerability Research With Codex | https://openai.com/business/learn/firmware-vulnerability-research-with-codex
+- blog | OpenAI news | 2026-12-21 | Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak | https://openai.com/index/introducing-gpt-6-2-cyber
+- blog | Simon Willison | 2026-12-21 | Datasette Files (Datasette Advent Day 21) | https://simonwillison.net/2026/Dec/21/datasette-files/
+- news | TechCrunch | 2026-12-21 | OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence | https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/
+- news | TechCrunch | 2026-12-21 | Earendil releases Pi Roam, an open source agentic operating system | https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/
+- news | TechCrunch | 2026-12-21 | Proton takes on Google Translate with a privacy-focused translation service | https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/
+- news | TechCrunch | 2026-12-21 | OpenAI wants partners for GPT-Ada, a powerful unreleased AI model | https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/
+- news | TechCrunch | 2026-12-21 | Another AI employee leaves Google over frontier pacing concerns | https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/
+- news | TechCrunch | 2026-12-21 | Anthropic releases new Sonnet and Opus models with enhanced 3D skills | https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/
+- news | TechCrunch | 2026-12-21 | Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines | https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/
+- news | TechCrunch | 2026-12-21 | Slate Auto starts production of its low-cost analog EV pickup truck | https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/
+- news | TechCrunch | 2026-12-21 | OpenAI is loosening restrictions on its models for cybersecurity pros | https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/
+- news | TechCrunch | 2026-12-21 | Less diligence, smaller stakes — how VC has changed in the last decade | https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/
+- news | TechCrunch | 2026-12-21 | This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory | https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/
+- news | Techmeme | 2026-12-21 | Breaking: Amazon strikes AI shopping deal with Instinct (Jason Del Rey/The Aisle) | https://www.techmeme.com/261221/p27#a261221p27
+- news | Techmeme | 2026-12-21 | OpenAI says GPT-Ada scored 37.1 on GDPx's chip design tests vs. 15.6 for Claude Fable 5.2 and topped Higgsfield's new code-to-video benchmark (OpenAI) | https://www.techmeme.com/261221/p28#a261221p28
+- news | Techmeme | 2026-12-21 | The FCC says AT&T has agreed to invest $75M in new cybersecurity enhancements and pay $15M to US Treasury to resolve a probe into its 2024 data breach (David Shepardson/Reuters) | https://www.techmeme.com/261221/p29#a261221p29
+- news | Techmeme | 2026-12-21 | Prozo, which provides fulfillment and supply chain services to consumer brands in India, raised a ~$35.8M Series C led by L Catterton (Harsh Upadhyay/Entrackr) | https://www.techmeme.com/261221/p30#a261221p30
+- news | Techmeme | 2026-12-21 | Earendil, developer of the open-source AI model harness Pi, raised a $25M seed and releases Pi Roam, a shared space for users to build, share, and run AI agents (Tim Fernholz/TechCrunch) | https://www.techmeme.com/261221/p31#a261221p31
+- news | Techmeme | 2026-12-21 | Anthropic details Claude's alignment training and evals, including filtering AI misalignment examples from pretraining data and rewarding safe behavior in RL (Anthropic) | https://www.techmeme.com/261221/p32#a261221p32
+- news | Techmeme | 2026-12-21 | AI training data startup Micro1 agrees to acquire AI coding startup OpenHands for $100M+, paid mostly in stock that values Micro1 at $8B (Business Insider) | https://www.techmeme.com/261221/p33#a261221p33
+- news | Techmeme | 2026-12-21 | In an end-of-the-year note to employees, Jensen Huang promises stricter oversight and says "we will work with policymakers to keep AI both open and safe" (Tripp Mickle/New York Times) | https://www.techmeme.com/261221/p34#a261221p34
+- news | Techmeme | 2026-12-21 | Anthropic updates Claude's constitution to add safeguards against misuse, including discouraging it from exposing wrongdoing outside approved channels (Anhata Rooprai/Reuters) | https://www.techmeme.com/261221/p35#a261221p35
+- news | Techmeme | 2026-12-21 | Anthropic releases Claude Opus 5.6 and Sonnet 5.6, calling them "much more intelligent" for coding, analysis, and design, priced the same as their predecessors (Anthropic) | https://www.techmeme.com/261221/p36#a261221p36
+- news | Techmeme | 2026-12-21 | Anthropic doubles Claude usage for Pro, Max, Ultra, Team, and seat-based Enterprise plans until January 3, and gives existing subscribers a usage limit reset (Claude) | https://www.techmeme.com/261221/p37#a261221p37
+- news | Techmeme | 2026-12-21 | Claude Opus 5.6 and Sonnet 5.6 come with artifacts called 3D Builds, which let users edit and share 3D models that can be exported to standalone CAD software (Russell Brandom/TechCrunch) | https://www.techmeme.com/261221/p38#a261221p38
+- news | Techmeme | 2026-12-21 | Meta launches Muse Network, letting users' Muse agents work with those of family, friends, and colleagues to compare calendars, coordinate plans, and more (Meta Newsroom) | https://www.techmeme.com/261221/p39#a261221p39
+- news | Techmeme | 2026-12-21 | Anthropic says it delayed Opus 5.6 to strengthen biology safeguards; it will reroute some bio, cyber, cryptography, and LLM pretraining requests to older models (Radhika Rajkumar/ZDNET) | https://www.techmeme.com/261221/p40#a261221p40
+- news | Techmeme | 2026-12-21 | OpenAI releases GPT-6.2 Cyber to select Daybreak customers, calling it its strongest model for finding exploits and patching bugs, even without source code (OpenAI) | https://www.techmeme.com/261221/p41#a261221p41
+- news | The Register | 2026-12-21 | Failed December update install? Microsoft suggests the nuclear option: reinstall Windows | https://www.theregister.com/os-platforms/2026/12/21/failed-december-update-install-microsoft-suggests-the-nuclear-option-reinstall-windows/5317933
+- news | The Register | 2026-12-21 | Why longer lifecycles, not bigger budgets, are the answer to rising infrastructure hardware costs | https://www.theregister.com/storage/2026/12/21/sponsored-why-longer-lifecycles-not-bigger-budgets-are-the-answer-to-rising-infrastructure-hardware-costs/5317236
+- news | The Register | 2026-12-21 | Chip industry raking in cash ... for now, thanks to AI. But the future looks uncertain | https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945
+- news | The Register | 2026-12-21 | In sometimes-you-just-want-a-toaster-to-make-toast news, Microsoft adds calculator actions to Windows Search | https://www.theregister.com/os-platforms/2026/12/21/in-sometimes-you-just-want-a-toaster-to-make-toast-news-microsoft-adds-calculator-actions-to-windows-search/5317968
+- news | The Register | 2026-12-21 | OpenAI dangles experimental models in front of ROI-thirsty enterprises | https://www.theregister.com/ai-and-ml/2026/12/21/openai-dangles-experimental-models-in-front-of-roi-thirsty-enterprises/5318017
+- news | The Register | 2026-12-21 | GPT-6.2 Cyber is really good at make-me-root exploit chains | https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047
+- news | The Verge | 2026-12-21 | Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI | https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic
+- news | The Verge | 2026-12-21 | The AirPods Max 2 are still down to their lowest price | https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale
+- news | The Verge | 2026-12-21 | More Xbox Elite 3 controller leaks reveal customizable faceplates | https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate
+- news | The Verge | 2026-12-21 | Coinbase customers’ identity verification data was exposed in a data breach | https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix
+- news | The Verge | 2026-12-21 | The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas | https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale
+- news | The Verge | 2026-12-21 | Anthropic debuts new models with controversial restrictions on AI research | https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions
+- news | The Verge | 2026-12-21 | The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored | https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended
+- news | The Verge | 2026-12-21 | Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards | https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1
+- news | Wired | 2026-12-21 | Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed | https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/
+- news | Wired | 2026-12-21 | A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance | https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/
+- news | Wired | 2026-12-21 | The 13 Best Gifts for the Techie in Your Life (2026) | https://www.wired.com/story/best-tech-gifts-2026/

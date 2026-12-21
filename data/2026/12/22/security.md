@@ -1,0 +1,33 @@
+# security — 2026-12-22 (Tokyo) — 30 items
+# kind | source | published | title | link
+
+- news | BleepingComputer | 2026-12-21 | European railway operator Eurostar discloses data breach | https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/
+- news | BleepingComputer | 2026-12-21 | Nestlé data breach exposed information of 1 million accounts | https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/
+- news | BleepingComputer | 2026-12-21 | Why Infostealer-Stolen Passwords Outlive the Infection | https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/
+- news | BleepingComputer | 2026-12-21 | Coinbase discloses vendor data breach exposing KYC verification info | https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/
+- news | BleepingComputer | 2026-12-21 | LastPass warns of new phishing attacks targeting master passwords | https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/
+- news | BleepingComputer | 2026-12-21 | AI-powered ARTEX attacks target US chipmakers, federal agencies | https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/
+- news | BleepingComputer | 2026-12-21 | OpenAI pauses EIM1 model after AI agents go off-task, plan wedding | https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/
+- news | Dark Reading | 2026-12-21 | Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks | https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks
+- news | Dark Reading | 2026-12-21 | Theresa Lanowitz on AI-driven offensive security and cyber resilience | https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience
+- news | Dark Reading | 2026-12-21 | Hollie Hennessy: OT has no air gap. Here's what leaders must fix | https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix
+- news | Dark Reading | 2026-12-21 | America's Cybersecurity Wake-Up Call | https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call
+- news | Dark Reading | 2026-12-21 | How SelectQuote Turned Compliance Into Better Access Control | https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control
+- news | Dark Reading | 2026-12-21 | Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains | https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains
+- blog | Malwarebytes | 2026-12-21 | A week in security (December 14 – December 20) | https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-14-december-20-2
+- blog | Malwarebytes | 2026-12-21 | Quest Diagnostics reveals scale of breach as 2.45 million patients are notified | https://www.malwarebytes.com/blog/data-breaches/2026/12/quest-diagnostics-reveals-scale-of-breach-as-2-45-million-patients-are-notified
+- blog | Malwarebytes | 2026-12-21 | Fake Muse apps stole Facebook accounts, even with 2FA switched on | https://www.malwarebytes.com/blog/ai/2026/12/fake-muse-apps-stole-facebook-accounts-even-with-2fa-switched-on
+- institute | SANS Internet Storm Center | 2026-12-21 | How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st) | https://isc.sans.edu/diary/rss/33644
+- news | SecurityWeek | 2026-12-21 | Konami Data Breach May Affect 2.2 Million Records | https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/
+- news | SecurityWeek | 2026-12-21 | Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations | https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/
+- news | SecurityWeek | 2026-12-21 | Guitar Center Data Breach Hits Nearly 4.4 Million People | https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/
+- news | SecurityWeek | 2026-12-21 | British Tax Agency Data Breach Impacts 8.5 Million | https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/
+- news | SecurityWeek | 2026-12-21 | OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities | https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/
+- news | SecurityWeek | 2026-12-21 | Max-Severity Vulnerabilities Patched in Apache Traffic Server | https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/
+- news | SecurityWeek | 2026-12-21 | Quest Diagnostics Data Breach Impacts 2.45 Million People | https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/
+- news | SecurityWeek | 2026-12-21 | 2026: The Year Cybersecurity Changed Speed | https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/
+- news | SecurityWeek | 2026-12-21 | AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration | https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/
+- news | The Record | 2026-12-21 | Rail operator Eurostar discloses data breach involving third-party software provider | https://therecord.media/eurostar-cyberattack-europe-trains
+- news | The Record | 2026-12-21 | Hackers target Libyan state-owned telecom provider, disrupting government services | https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted
+- news | The Record | 2026-12-21 | Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people | https://therecord.media/quest-cyberattack-data-sec
+- news | The Record | 2026-12-21 | US unseals indictment of two alleged members of ShinyHunters cybercrime group | https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed

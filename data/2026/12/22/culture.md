@@ -1,0 +1,63 @@
+# culture — 2026-12-22 (Tokyo) — 60 items
+# kind | source | published | title | link
+
+- news | Mashable | 2026-12-21 | New year, new PC setup — get 2 Microsoft licenses for $45 | https://mashable.com/tech/dec-21-the-microsoft-office-professional-plus-2024-for-windows-lifetime
+- news | Mashable | 2026-12-21 | OpenAI stops experiment after AIs start planning a wedding and writing poetry | https://mashable.com/tech/openai-ai-agent-wedding-poetry
+- news | Mashable | 2026-12-21 | Dune fans, you can own a piece of the sandworm from the movie. Heres how. | https://mashable.com/entertainment/the-art-and-soul-of-dune-part-three-book-legacy-edition
+- news | Mashable | 2026-12-21 | Proton VPN Plus has you covered with 70% off a 2-year plan — save $168 this Christmas | https://mashable.com/tech/dec-21-proton-vpn-plus-two-year-plan-deal
+- news | Mashable | 2026-12-21 | Latest iPhone 20 rumors: Apple has big plans for its anniversary iPhone | https://mashable.com/tech/apple-iphone-20-redesign-rumors-leaks
+- news | Mashable | 2026-12-21 | Every MCU movie villain ranked, from the worst to the worst of the worst | https://mashable.com/article/marvel-villains-ranked
+- news | Mashable | 2026-12-21 | The 5 best smartwatches of 2026: Comparing the latest models from Apple, Google, and Samsung | https://mashable.com/article/best-smartwatches-2026-tested-reviewed
+- news | Mashable | 2026-12-21 | Timothée Chalamet tries to keep it together in SNL hand-bell sketch | https://mashable.com/entertainment/snl-timothee-chalamet-bells
+- news | Mashable | 2026-12-21 | Timothée Chalamet is the ultimate plane seat buddy in SNL sketch | https://mashable.com/entertainment/snl-timothee-chalamet-seat-buddy
+- news | Mashable | 2026-12-21 | Timothée Chalamet is a furious nepo reindeer in Christmas SNL sketch | https://mashable.com/entertainment/timothee-chalamet-snl-reindeer
+- news | Mashable | 2026-12-21 | Timothée Chalamets SNL home shopping creation is ballsy work | https://mashable.com/entertainment/timothee-chalamet-snl-shop-tv
+- news | Mashable | 2026-12-21 | Timothée Chalamet gets Oscar-roasted by Michael B. Jordan in SNL monologue | https://mashable.com/entertainment/timothee-chalamet-snl-monologue-oscars-michael-b-jordan
+- news | Mashable | 2026-12-21 | Timothée Chalamet and Pete Davidsons rap duo returns to SNL | https://mashable.com/entertainment/timothee-chalamet-snl-pete-davidson-rap-duo-kenan-thompson
+- news | Mashable | 2026-12-21 | SNL sees Pete Davidson as Howard Lutnick in Senate hearing over Nvidia scandal | https://mashable.com/entertainment/snl-nvidia-senate-hearing-pete-davidson-howard-lutnick
+- news | Mashable | 2026-12-21 | SNL sees Jeremy Culhanes Tucker Carlson return to Weekend Update with holiday misery | https://mashable.com/entertainment/snl-weekend-update-tucker-carlson-jeremy-culhane
+- news | Mashable | 2026-12-21 | Jason Momoa is a boozy, chaotic Santa Claus in SNL Christmas song | https://mashable.com/entertainment/snl-santa-jason-momoa-song
+- news | Mashable | 2026-12-21 | Dune: Part Three House Atreides medallion lets you tap to pay — heres where to buy | https://mashable.com/life/dune-part-three-medallion-tag-cash-app-where-to-buy
+- news | Mashable | 2026-12-21 | SNLs Colin Jost and Michael Che try to keep it together on Weekend Update | https://mashable.com/entertainment/snl-weekend-update-colin-jost-michael-che-shots
+- news | Mashable | 2026-12-21 | Miller Lite is giving away a mistletoe made of mini beer cans — and today is your last chance to enter | https://mashable.com/life/miller-lite-millertoe-sweepstakes-last-chance
+- news | Mashable | 2026-12-21 | This 831-piece Lego Pokémon Umbreon vs. Garchomp set is 20% off at Amazon — just bring your own SMART Brick | https://mashable.com/life/dec-21-lego-pokemon-umbreon-garchomp-deal
+- news | Mashable | 2026-12-21 | Amazon just dropped the Magic: The Gathering Marvel Super Heroes Draft Night box to its lowest price ever | https://mashable.com/life/dec-21-magic-the-gathering-marvel-super-heroes-draft-night-deal
+- news | Mashable | 2026-12-21 | Nvidia stock was once the tech worlds darling. Now it might do something it has never done. | https://mashable.com/tech/nvidia-stock-2026
+- news | Mashable | 2026-12-21 | Looking for travel-friendly ANC headphones? Sonys revamped WH-1000XM4C are 41% off. | https://mashable.com/tech/dec-21-sony-wh-1000xm4c-headphones-deal
+- news | Mashable | 2026-12-21 | Where to buy the Kodak Charmera without overpaying | https://mashable.com/life/dec-21-kodak-charmera-where-to-buy-restock-tracker-live
+- news | Mashable | 2026-12-21 | We found the best last-minute deals still live that arrive in time for Christmas: Sony headphones, Apple AirTags, Kindles, and more | https://mashable.com/tech/dec-21-last-minute-christmas-deals-still-live
+- news | Mashable | 2026-12-21 | Everything we know about Dune: Part Three | https://mashable.com/entertainment/dune-part-three-explained
+- news | Mashable | 2026-12-21 | Prime Video has our favorite holiday movies on sale for up to 50% off to rent or buy | https://mashable.com/life/dec-21-prime-video-holiday-movies-deal
+- news | Mashable | 2026-12-21 | Last-minute Amazon stocking stuffers thatll arrive before Christmas: Brick, Canon, and more | https://mashable.com/life/last-minute-amazon-stocking-stuffers-2026
+- news | Mashable | 2026-12-21 | How to watch all 3 NFL games on Christmas Day 2026: Schedule, streaming details, and deals | https://mashable.com/entertainment/how-to-watch-nfl-christmas-day-2026
+- news | Mashable | 2026-12-21 | Last-minute shoppers, dont despair: Heres how to take advantage of Amazons same-day shipping up through Christmas Eve | https://mashable.com/life/amazon-christmas-eve-same-day-shipping
+- news | Mashable | 2026-12-21 | Huss huss huss is the internets latest way of locking in | https://mashable.com/life/huss-huss-huss-meaning-roblox-meme-explained
+- news | Mashable | 2026-12-21 | The Shark ChillPill is on sale at Amazon for $30 off, and itll show up before Christmas | https://mashable.com/tech/dec-21-shark-chillpilll-deal
+- news | Mashable | 2026-12-21 | GTA 6 has snow, but theres a catch | https://mashable.com/entertainment/gta-6-snow-will-it-happen
+- news | Mashable | 2026-12-21 | The Pitt Season 3: Dr. Robby is back! (And were with Dana) | https://mashable.com/entertainment/the-pitt-season-3-trailer
+- news | Mashable | 2026-12-21 | My favorite item in my kitchen is my (plastic-free) Breville Smart Oven Air Fryer Pro. Its $100 off and will still arrive before Christmas. | https://mashable.com/life/dec-21-breville-smart-oven-air-fryer-pro-deal
+- news | Mashable | 2026-12-21 | Say Now is the internets latest girl group obsession | https://mashable.com/life/say-now-hot-and-talking-tiktok-viral
+- news | Mashable | 2026-12-21 | The internet has fallen in love with a $12 bucket. But why? | https://mashable.com/life/multipail-bucket-viral-bluesky
+- news | Mashable | 2026-12-21 | This is the last chance to file a claim in Apples $250 million Siri settlement | https://mashable.com/tech/file-claim-apple-250-million-siri-settlement
+- news | Mashable | 2026-12-21 | Why Apple won’t release an iPhone 19 next year | https://mashable.com/tech/why-apple-wont-release-an-iphone-19-next-year
+- news | Mashable | 2026-12-21 | Anime is Netflixs $5 billion not-so-secret weapon | https://mashable.com/entertainment/anime-on-netflix-5-billion-dollar-secret-weapon
+- news | Polygon | 2026-12-21 | Scarlett Johansson's Horror Revival Looks Like a Supernatural Spin on Hannibal | https://www.polygon.com/the-exorcist-martyrs-2027-new-trailer-mike-flanagan-scarlett-johansson/
+- news | Polygon | 2026-12-21 | 'The Pitt' Season 3's Official Trailer Addresses The Show's Biggest Cliffhanger | https://www.polygon.com/the-pitt-season-3-trailer-when-does-it-come-out-noah-wyle-cast-hbo/
+- news | Polygon | 2026-12-21 | Doom Developer Officially Reveals It Almost Took Over an Iconic Franchise | https://www.polygon.com/doom-id-software-perfect-dark-reboot/
+- news | Polygon | 2026-12-21 | 'Avengers: Doomsday' Has a Surprising Link to One of the MCU’s Most Overlooked Series | https://www.polygon.com/avengers-doomday-latverian-witches-hazaareth-ironheart-mephisto-connection/
+- news | Polygon | 2026-12-21 | Ahsoka Season 2 Officially Gets New Extended Clip With Uncut Saber Battle | https://www.polygon.com/ahsoka-season-2-first-look-lightsaber-battle/
+- news | Polygon | 2026-12-21 | Nintendo’s Holiday Sale Is Now Live and Full of Must-Play Hits | https://www.polygon.com/nintendo-switch-eshop-holiday-sale-2026/
+- news | Polygon | 2026-12-21 | Kevin Feige Officially Admits the MCU’s Biggest Curse After Avengers: Doomsday’s Rough Release | https://www.polygon.com/avengers-doomsday-kevin-feige-mcu-homework-curse-reset/
+- news | Polygon | 2026-12-21 | Dungeon Crawler Carl Officially Gets a Movie From Director Taika Waititi | https://www.polygon.com/dungeon-crawler-carl-movie-taika-waititi/
+- news | Polygon | 2026-12-21 | 'Pokémon Legends Z-A' Just Hit Its Lowest Price Ever On Nintendo Switch | https://www.polygon.com/pokemon-legends-za-target-price-sale-rpg-switch/
+- news | Polygon | 2026-12-21 | All Lombank Ocean Beach safe code locations in GTA 6 | https://www.polygon.com/gta-6-lombank-ocean-beach-safe-code-location-all/
+- news | Rolling Stone | 2026-12-21 | Frankie Valli’s Four Seasons Bandmate Bob Gaudio Pays Tribute: ‘There Was No Voice Like His’ | https://www.rollingstone.com/music/music-news/frankie-valli-four-seasons-bob-gaudio-tribute-1235680436/
+- news | Rolling Stone | 2026-12-21 | The Best TV Episodes of 2026 | https://www.rollingstone.com/tv-movies/tv-movie-lists/best-tv-episodes-of-2026-1235675518/
+- news | Rolling Stone | 2026-12-21 | The Democrats Need a Straight-A Agenda | https://www.rollingstone.com/politics/political-commentary/the-democrats-straight-a-agenda-1235680488/
+- news | Rolling Stone | 2026-12-21 | ‘The Pitt’ Season 3 Trailer Promises Blood, Sweat, and Many, Many Tears | https://www.rollingstone.com/tv-movies/tv-movie-news/the-pitt-season-3-trailer-1235680592/
+- news | Rolling Stone | 2026-12-21 | Clavicular Pleads Not Guilty to Raping 17-Year-Old Girl | https://www.rollingstone.com/culture/culture-news/clavicular-pleads-not-guilty-two-counts-rape-1235680707/
+- news | Rolling Stone | 2026-12-21 | Chef Tini Younger Wants to Create a New Generation of Home Cooks | https://www.rollingstone.com/culture/culture-features/chef-tini-tiktok-mac-and-cheese-cooking-1235680735/
+- news | Rolling Stone | 2026-12-21 | Frankie Valli’s Cause of Death Revealed | https://www.rollingstone.com/music/music-news/frankie-valli-cause-of-death-revealed-1235681073/
+- news | Rolling Stone | 2026-12-21 | Os Mutantes Co-Founder Sérgio Dias Retires From Music Following Atypical Parkinsonism Diagnosis | https://www.rollingstone.com/music/music-news/os-mutantes-sergio-dias-retirement-atypical-parkinsonism-1235680797/
+- news | Rolling Stone | 2026-12-21 | The 20+ Best Gifts for Girlfriends, According to a Former Girlfriend (Now Wife) | https://www.rollingstone.com/product-recommendations/gift-guide/best-christmas-gifts-for-girlfriends-2026-1235665815/
+- news | Rolling Stone | 2026-12-21 | ‘Can’t Take My Eyes Off You’: 10 Great Covers | https://www.rollingstone.com/music/music-lists/frankie-valli-cant-take-my-eyes-off-you-best-covers-1235680696/

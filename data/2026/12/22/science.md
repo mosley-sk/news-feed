@@ -1,0 +1,78 @@
+# science — 2026-12-22 (Tokyo) — 75 items
+# kind | source | published | title | link
+
+- institute | MIT News (research) | 2026-12-21 | Study opens a route toward more sustainable ammonia production | https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221
+- institute | MIT News (research) | 2026-12-21 | Study finds the brain knows when its sensory perceptions may be off | https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221
+- institute | MIT News (research) | 2026-12-21 | MIT engineers’ new nanoparticles could be used to treat muscular dystrophy | https://news.mit.edu/2026/new-nanoparticles-could-be-used-to-treat-muscular-dystrophy-1221
+- journal | Nature | 2026-12-21 | Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes | https://www.nature.com/articles/s41586-026-11555-8
+- journal | Nature | 2026-12-21 | Rest Ye Merry, Scientists: a song for this year's science news | https://www.nature.com/articles/d41586-026-04166-w
+- journal | Nature | 2026-12-21 | US NSF pushes for fast-track PhDs for science students | https://www.nature.com/articles/d41586-026-04133-5
+- journal | Nature | 2026-12-21 | How to spot the career wins sitting in your inbox | https://www.nature.com/articles/d41586-026-03968-2
+- journal | Nature | 2026-12-21 | Author Correction: Towards autonomous medical artificial intelligence agents | https://www.nature.com/articles/s41586-026-11551-y
+- journal | Nature | 2026-12-21 | Artifical general intelligence is coming: taming it will require democratic reforms | https://www.nature.com/articles/d41586-026-04045-4
+- journal | Nature | 2026-12-21 | Microbe mug shots: what drawing cartoons taught me about communicating science | https://www.nature.com/articles/d41586-026-03477-2
+- journal | Nature | 2026-12-21 | Tragic gene-editing deaths in children expose weaknesses in China’s ethics governance | https://www.nature.com/articles/d41586-026-04135-3
+- journal | Nature Communications | 2026-12-21 | Spatiotemporal programming for sustainable urea electrosynthesis via electrochemical carbon capture | https://www.nature.com/articles/s41467-026-80780-6
+- journal | Nature Communications | 2026-12-21 | Author Correction: Inhibition of cytoplasmic EZH2 induces antitumor activity through stabilization of the DLC1 tumor suppressor protein | https://www.nature.com/articles/s41467-026-78750-z
+- journal | Nature Communications | 2026-12-21 | Author Correction: Spectral decoupling regulation through targeted ion migration in electro-optical resonators | https://www.nature.com/articles/s41467-026-80584-8
+- journal | Nature Communications | 2026-12-21 | Author Correction: Towards efficient perturbation for the noncoding genome | https://www.nature.com/articles/s41467-026-81061-y
+- journal | Nature Communications | 2026-12-21 | OnSight Pathology as a real time platform agnostic computational pathology companion for histopathology | https://www.nature.com/articles/s41467-026-80658-7
+- journal | Nature Communications | 2026-12-21 | Differentially evolved sesquiterpene synthases contribute to natural variation of dendrobine accumulation in Dendrobium plants | https://www.nature.com/articles/s41467-026-80578-6
+- journal | Nature Communications | 2026-12-21 | Super-lubrication suppresses interfacial friction-induced Piezo1-mediated cell apoptosis to promote cartilage repair | https://www.nature.com/articles/s41467-026-80458-z
+- journal | Nature Communications | 2026-12-21 | Human gaze-based attention during natural reading enhances language model-brain alignment of sentence-level semantic representations | https://www.nature.com/articles/s41467-026-80672-9
+- news | New Scientist | 2026-12-21 | A mysterious octopus explosion is taking the UK coast by storm – will it last? | https://www.newscientist.com/article/2604787-uks-unprecedented-octopus-explosion-set-to-continue-as-seas-heat-up/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-21 | A 70-year-old idea may make cold fusion possible within the next decade | https://www.newscientist.com/article/2600642-a-70-year-old-idea-may-make-cold-fusion-possible-within-the-next-decade/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-21 | Adrian Tchaikovsky chooses his favourite science-fiction novel | https://www.newscientist.com/article/2604733-adrian-tchaikovsky-chooses-his-favourite-science-fiction-novel/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-21 | The US was premature in approving a cancer-detecting blood test | https://www.newscientist.com/article/2605582-the-us-was-premature-in-approving-a-cancer-detecting-blood-test/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-21 | Intense breathwork causes similar brain changes to psychedelics | https://www.newscientist.com/article/2605731-intense-breathwork-causes-similar-brain-changes-to-psychedelics/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-21 | Mystery MERS cases in China prompt concern over how it is spreading | https://www.newscientist.com/article/2605768-mystery-mers-cases-in-china-prompt-concern-over-how-it-is-spreading/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-21 | Darkness shouldn’t be something we have to journey to find | https://www.newscientist.com/article/2605819-darkness-shouldnt-be-something-we-have-to-journey-to-find/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | Phys.org | 2026-12-21 | One AI dreams up next-generation quantum materials, while another screens them | https://phys.org/news/2026-12-ai-generation-quantum-materials-screens.html
+- news | Phys.org | 2026-12-21 | Light offers a new way to control how semiconductors deform | https://phys.org/news/2026-12-semiconductors-deform.html
+- news | Phys.org | 2026-12-21 | Horseshoe crab with both male and female traits carried eggs and embryos in various stages of development | https://phys.org/news/2026-12-horseshoe-crab-male-female-traits.html
+- news | Phys.org | 2026-12-21 | Air pollution linked to faster biological aging in women | https://phys.org/news/2026-12-air-pollution-linked-faster-biological.html
+- news | Phys.org | 2026-12-21 | When an RNA-building enzyme works in reverse, it can skew experiments | https://phys.org/news/2026-12-rna-enzyme-reverse-skew.html
+- news | Phys.org | 2026-12-21 | New radio survey reveals distant parts of the universe never seen before | https://phys.org/news/2026-12-radio-survey-reveals-distant-universe.html
+- news | Phys.org | 2026-12-21 | Benin's 12 native palms have 246 uses. First‑ever inventory shows some face threat of extinction | https://phys.org/news/2026-12-benin-native-palms-firstever-threat.html
+- news | Phys.org | 2026-12-21 | Tiny laser system on a chip delivers extreme precision with potential for broad tuning | https://phys.org/news/2026-12-tiny-laser-chip-extreme-precision.html
+- news | Phys.org | 2026-12-21 | Beyond space: Equation-solving metamaterials enter the time domain | https://phys.org/news/2026-12-space-equation-metamaterials-domain.html
+- news | Phys.org | 2026-12-21 | Exploring the way methane sinks in Kyoto forests | https://phys.org/news/2026-12-exploring-methane-kyoto-forests.html
+- news | Phys.org | 2026-12-21 | Scientists develop machine-learning technique to align the mirrors of future large telescopes | https://phys.org/news/2026-12-scientists-machine-technique-align-mirrors.html
+- news | Phys.org | 2026-12-21 | Children keep exploring, even when their curiosity costs them | https://phys.org/news/2026-12-children-exploring-curiosity.html
+- news | Phys.org | 2026-12-21 | AI-based multispectral imaging method improves apple defect classification | https://phys.org/news/2026-12-ai-based-multispectral-imaging-method.html
+- news | Phys.org | 2026-12-21 | RNA delivery by specialized nanoparticles could be used to treat muscular dystrophy | https://phys.org/news/2026-12-rna-delivery-specialized-nanoparticles-muscular.html
+- news | Phys.org | 2026-12-21 | Mysterious group of dinosaur-era birds more widespread than thought | https://phys.org/news/2026-12-mysterious-group-dinosaur-era-birds.html
+- news | Phys.org | 2026-12-21 | Streaming platforms like Tidal have implemented AI music bans, even as some listeners embrace AI‑generated tracks | https://phys.org/news/2026-12-streaming-platforms-tidal-ai-music.html
+- news | Phys.org | 2026-12-21 | Extinct human relative Homo naledi offers a new clue to the evolution of upright walking | https://phys.org/news/2026-12-extinct-human-homo-naledi-clue.html
+- news | Phys.org | 2026-12-21 | Reprogrammable signal generators will let Galileo satellites create new navigation signals in orbit | https://phys.org/news/2026-12-reprogrammable-generators-galileo-satellites-orbit.html
+- news | Phys.org | 2026-12-21 | Hera asteroid mission versus boulders: What next? | https://phys.org/news/2026-12-hera-asteroid-mission-boulders.html
+- news | Phys.org | 2026-12-21 | Seeing inside cells in 3D with nanometer precision | https://phys.org/news/2026-12-cells-3d-nanometer-precision.html
+- news | Phys.org | 2026-12-21 | New method nearly halves the time it takes to calculate fuel-saving routes between orbits | https://phys.org/news/2026-12-method-halves-fuel-routes-orbits.html
+- news | Phys.org | 2026-12-21 | How a zebrafish egg forms its first two cells without splitting the yolk | https://phys.org/news/2026-12-zebrafish-egg-cells-yolk.html
+- news | Phys.org | 2026-12-21 | Making space for child‑led play is a gift both parents and children can enjoy | https://phys.org/news/2026-12-space-childled-play-gift-parents.html
+- news | Phys.org | 2026-12-21 | Biochar is a surprise standout in lab tests to cut wetland methane emissions | https://phys.org/news/2026-12-biochar-standout-lab-wetland-methane.html
+- news | Phys.org | 2026-12-21 | Protein-driven heat response in plants could bolster crop production | https://phys.org/news/2026-12-protein-driven-response-bolster-crop.html
+- news | Phys.org | 2026-12-21 | Researchers to the rescue: 3 ways to help kids manage big feelings and avoid holiday meltdowns | https://phys.org/news/2026-12-ways-kids-big-holiday-meltdowns.html
+- news | Phys.org | 2026-12-21 | First 100 hours of operation help AI predict long-term wear in electrolyzers | https://phys.org/news/2026-12-hours-ai-term-electrolyzers.html
+- news | Phys.org | 2026-12-21 | The early universe may have created its own time machines, according to a new theoretical model | https://phys.org/news/2026-12-early-universe-machines-theoretical.html
+- news | Phys.org | 2026-12-21 | 5 science‑backed ways for parents to use positive psychology to help raise happy, resilient kids | https://phys.org/news/2026-12-sciencebacked-ways-parents-positive-psychology.html
+- news | Phys.org | 2026-12-21 | Rising sea levels changed how the Mediterranean's last hunter-gatherers sourced their food | https://phys.org/news/2026-12-sea-mediterranean-hunter-sourced-food.html
+- news | Quanta Magazine | 2026-12-21 | Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling | https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/
+- news | Science (news) | 2026-12-21 | Sjögren’s disease, a poorly understood autoimmune condition, gets its first treatment | https://www.science.org/content/article/sjögren-s-disease-poorly-understood-autoimmune-condition-gets-its-first-treatment
+- news | Science (news) | 2026-12-21 | Move over, oysters: Nautiluses can make pearls, too | https://www.science.org/content/article/move-over-oysters-nautiluses-can-make-pearls-too
+- news | Science (news) | 2026-12-21 | Judge restores energy grants to University of California after finding termination was politically motivated | https://www.science.org/content/article/judge-restores-energy-grants-university-california-after-finding-termination-was
+- news | ScienceDaily top science | 2026-12-17 | Scientists discover the secret behind the tiny sparks that may have started life on Earth | https://www.sciencedaily.com/releases/2026/12/261217005712.htm
+- news | ScienceDaily top science | 2026-12-19 | A single volcanic eruption could plunge Earth into centuries of cold | https://www.sciencedaily.com/releases/2026/12/261212075405.htm
+- news | ScienceDaily top science | 2026-12-19 | Mars may still be capable of supporting life today, scientists say | https://www.sciencedaily.com/releases/2026/12/261215225728.htm
+- news | ScienceDaily top science | 2026-12-19 | South Pole Telescope reveals the clearest map yet of the invisible universe | https://www.sciencedaily.com/releases/2026/12/261215010432.htm
+- news | ScienceDaily top science | 2026-12-20 | Scientists discover a hidden weakness in “forever chemicals” | https://www.sciencedaily.com/releases/2026/12/261218015830.htm
+- news | ScienceDaily top science | 2026-12-20 | A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice | https://www.sciencedaily.com/releases/2026/12/261219011221.htm
+- news | ScienceDaily top science | 2026-12-21 | Scientists discover a better way to make materials glow in the dark | https://www.sciencedaily.com/releases/2026/12/261218015834.htm
+- news | ScienceDaily top science | 2026-12-21 | Scientists found the missing nutrients bees need, boosting colonies up to 15-fold | https://www.sciencedaily.com/releases/2026/12/261220203223.htm
+- news | ScienceDaily top science | 2026-12-21 | One of the biggest ozone holes in nearly 50 years has formed over Antarctica | https://www.sciencedaily.com/releases/2026/12/261220024128.htm
+- news | ScienceDaily top science | 2026-12-21 | James Webb’s mysterious Little Red Dots may not be what we thought | https://www.sciencedaily.com/releases/2026/12/261219225145.htm
+- news | ScienceDaily top science | 2026-12-21 | Scientists discover a bizarre worm that deletes 61% of its own DNA | https://www.sciencedaily.com/releases/2026/12/261218015837.htm
+- news | ScienceDaily top technology | 2026-12-19 | A 72-year-old invention could unlock more powerful quantum computers | https://www.sciencedaily.com/releases/2026/12/261215010444.htm
+- news | ScienceDaily top technology | 2026-12-19 | AI can predict your risk of death from just one photo of your face | https://www.sciencedaily.com/releases/2026/12/261217201312.htm
+- news | ScienceDaily top technology | 2026-12-19 | Just three simple food swaps could make your meals healthier and up to 34% cheaper | https://www.sciencedaily.com/releases/2026/12/261217201321.htm
+- news | ScienceDaily top technology | 2026-12-20 | A stunning breakthrough could transform video calls into lifelike 3D holograms | https://www.sciencedaily.com/releases/2026/12/261211205619.htm
