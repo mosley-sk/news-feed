@@ -1,4 +1,4 @@
-# world — 2026-12-21 (Tokyo) — 54 items
+# world — 2026-12-21 (Tokyo) — 97 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-20 | Nine Months of Lies | https://www.aljazeera.com/video/people-power/2026/12/20/nine-months-of-lies?traffic_source=rss
@@ -29,9 +29,35 @@
 - news | Al Jazeera | 2026-12-20 | Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war | https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss
 - news | Al Jazeera | 2026-12-20 | What will the end of the UN mission in Lebanon mean? | https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss
 - news | Al Jazeera | 2026-12-20 | Indian mine blast death toll rises to 50 as rescue enters final phase | https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Lula names close adviser Audo Faleiro as Brazil’s next foreign minister | https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Lebanon’s PM reacts after shooting death at Hezbollah protest | https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss
+- news | Al Jazeera | 2026-12-20 | Students narrowly escape university fire in Hama, Syria | https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss
+- news | Al Jazeera | 2026-12-21 | Iran war live: Araghchi says Iranians will not kneel despite US sanctions | https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss
+- news | Al Jazeera | 2026-12-21 | Why Mahamid Arabs are fleeing Niger for Nigeria | https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss
+- news | Al Jazeera | 2026-12-21 | Cyberattack targets Libya’s government websites, disrupts services | https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss
+- news | Al Jazeera | 2026-12-21 | Hezbollah chief Naim Qassem says 10,000 killed by Israel | https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss
+- news | Al Jazeera | 2026-12-21 | US Senate confirms more than 100 Trump nominees before GOP loses majority | https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss
+- news | Al Jazeera | 2026-12-21 | US Senate passes chip export controls amid Nvidia scandal | https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss
+- news | Al Jazeera | 2026-12-21 | Saudi-led coalition releases video of Houthi missile interceptions | https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss
+- news | Al Jazeera | 2026-12-21 | OpenAI says it paused use of model after it began training ‘daughter’ | https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss
+- news | Al Jazeera | 2026-12-21 | Copper mine in Chile still spilling contaminated water into river | https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss
+- news | Al Jazeera | 2026-12-21 | The giant winter waves of Nazare, Portugal are back | https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back?traffic_source=rss
+- news | Al Jazeera | 2026-12-21 | Iraq, Kurdish authorities reach border deal amid tensions | https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss
+- news | Al Jazeera | 2026-12-21 | Key political coalition pulls support for Malaysia PM Anwar Ibrahim | https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss
+- news | Al Jazeera | 2026-12-21 | Israel suspected in Iranian scientist assassination | https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss
 - news | BBC World | 2026-12-20 | Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says | https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-20 | Hezbollah supporters protest in Beirut amid stand-off with Lebanese government | https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-20 | Tens of thousands of Hezbollah supporters stage mass protest in central Beirut | https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-20 | Storm to cause 'problems with Christmas travel' in the US | https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-20 | 'Dunesday' helps smash US box office record with $465m weekend | https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-20 | UK warns Saudi Arabia that diplomats must obey law after report two fled country | https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-21 | Drug-carrying drones leave India's Punjab gripped by fear and addiction | https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-21 | We're optimistic about the new Spanish government | https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-21 | Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC | https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-21 | US braces for storm that could bring Christmas travel disruption | https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-21 | Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules | https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-21 | Stanford student charged with rape is back in class - many on campus want to know why | https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-21 | Thai police launch trafficking probe as 240 foreigners found on islands | https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-20 | Ukraine says fresh strikes on Crimean Bridge have fully cut transport | https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-20 | Ukrainian Holodomor survivor, 102, remembers losing family to famine | https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-20 | Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires | https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge
@@ -41,9 +67,16 @@
 - news | France 24 | 2026-12-20 | Shots fired at Hezbollah supporters in Beirut, at least 1 killed | https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed
 - news | France 24 | 2026-12-20 | Drone strikes kill dozens in Sudan displacement camp, UN says | https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says
 - news | France 24 | 2026-12-20 | Macron expected to visit French UN peacekeepers in Lebanon on Monday | https://www.france24.com/en/middle-east/20261220-macron-expected-to-visit-french-un-peacekeepers-in-lebanon-on-monday
+- news | France 24 | 2026-12-20 | Investigation reveals French students sent to help Israeli army | https://www.france24.com/en/investigation-reveals-french-students-sent-to-help-israeli-army
+- news | France 24 | 2026-12-21 | Live: Macron to visit French peacekeepers in Lebanon as tensions rise | https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise
+- news | France 24 | 2026-12-21 | Ecuador's El Niño-related flood death toll more than doubles to 19 | https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19
 - news | NPR World | 2026-12-20 | Hunger and child malnutrition worsening in Haiti, aid worker warns | https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns
 - news | New York Times World | 2026-12-20 | Ukraine Launches Fresh Strikes on Key Crimean Bridge | https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html
 - news | New York Times World | 2026-12-20 | A Deadly Virus Nears a Megacity | https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html
+- news | New York Times World | 2026-12-20 | Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes | https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html
+- news | New York Times World | 2026-12-21 | India’s New Rules Led Meta to Remove 5.4 Million Social Media Posts | https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html
+- news | New York Times World | 2026-12-21 | U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks | https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html
+- news | New York Times World | 2026-12-21 | Trump Administration Pressures E.U. on Migration With Questionnaire | https://www.nytimes.com/2026/12/21/world/europe/with-a-questionnaire-trump-administration-pressures-eu-on-migration.html
 - news | The Guardian World | 2026-12-20 | Labor’s $800m research funding cuts are ‘economic self-harm’, postgraduate groups say | https://www.theguardian.com/australia-news/2026/dec/21/labor-research-funding-cuts-indexation-freeze-phd-stipends
 - news | The Guardian World | 2026-12-20 | Christmas Day temperatures in UK could hit 15C, says Met Office | https://www.theguardian.com/uk-news/2026/dec/20/christmas-day-weather-temperature-met-office
 - news | The Guardian World | 2026-12-20 | Thousands of Jaguar owners face EV charging limit over battery fire fears | https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk
@@ -54,4 +87,14 @@
 - news | The Guardian World | 2026-12-20 | Fears England’s ‘world-first’ plan to force retailers to sell healthier food could be scrapped | https://www.theguardian.com/society/2026/dec/20/fears-plan-force-retailers-sell-healthier-food-england-faces-axe
 - news | The Guardian World | 2026-12-20 | Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C | https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c
 - news | The Guardian World | 2026-12-20 | Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique | https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order
+- news | The Guardian World | 2026-12-20 | William Tyrrell inquest: coroner delivers open finding over three-year-old’s 2014 disappearance | https://www.theguardian.com/australia-news/2026/dec/21/william-tyrrell-inquest-coroner-open-finding-ntwnfb
+- news | The Guardian World | 2026-12-21 | Christmas pudding rises to the occasion as lighter options get their just deserts | https://www.theguardian.com/lifeandstyle/2026/dec/21/christmas-pudding-rises-to-the-occasion-waitrose
+- news | The Guardian World | 2026-12-21 | US Senate passes export-control bill amid Nvidia concerns | https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia
+- news | The Guardian World | 2026-12-21 | Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut | https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon
+- news | The Guardian World | 2026-12-21 | Mick Gatto charged with fraud and weapons offences | https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb
+- news | The Guardian World | 2026-12-21 | Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people | https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb
+- news | The Guardian World | 2026-12-21 | ‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says | https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile
+- news | The Guardian World | 2026-12-21 | ‘Disgraceful’: UK researchers condemn new residency rules as threat to science | https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science
+- news | The Guardian World | 2026-12-21 | What’s the latest on the Woolworths cyber-attack and how is Coles coping with pre-Christmas demand? | https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest
+- news | The Guardian World | 2026-12-21 | Medicine supply crisis putting patients at risk in England, pharmacists warn | https://www.theguardian.com/society/2026/dec/21/medicine-supply-shortages-patients-risk-pharmacists-england
 - official | UN News | 2026-12-20 | The courage to speak out and defend human rights | https://news.un.org/feed/view/en/story/2026/12/1169026

@@ -1,21 +1,25 @@
 # Candidates — 2026-12-21 (Tokyo) — last 24h
-# 573 items collected, 564 after mutes, 503 distinct stories; top stories per section below.
+# 667 items collected, 657 after mutes, 585 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (154 stories)
+## world (172 stories)
 - 5.5 | news | 4 sources: BBC World; Japan Today; New York Times World; NPR World | 2026-12-20 | Hezbollah supporters stream into Beirut for anti-government protest | https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest
   > Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.
   also: https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss
 - 5.5 | news | 4 sources: Japan Today; NPR World; The Guardian World; France 24 | 2026-12-20 | Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured | https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured
   > Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ Israel protests - latest updates The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturday night against him and his government, vowing not to give in. “We will not surrender to violence,” Eisenkot said on…
   also: https://japantoday.com/category/world/israel%27s-prime-minister-condemns-tel-aviv-protest-that-turned-violent https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot
-- 4.0 | news | 3 sources: Al Jazeera; BBC World; Japan Today | 2026-12-20 | Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent | https://japantoday.com/category/world/netanyahu-calls-for-toppling-of-eisenkot%27s-government-as-tel-aviv-protests-again-turn-violent2
+- 4.0 | news | 1 sources: The Guardian World | 2026-12-21 | ‘Disgraceful’: UK researchers condemn new residency rules as threat to science | https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science
+  > Doubling of waiting time before skilled foreign workers can apply for permanent residency causing upheaval, scientists warn Scientists who have worked in Britain for years have had their lives upended by what are described as “disgraceful” changes to immigration rules that determine when skilled workers from abroad can settle in the country. Dozens of Britain’s most senior researchers will write…
+- 4.0 | news | 1 sources: Al Jazeera | 2026-12-21 | The giant winter waves of Nazare, Portugal are back | https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back?traffic_source=rss
+  > Surfers from all over the world are battling massive waves off Portugal’s Nazare coast that could swell to 20 metres.
+- 4.0 | news | 3 sources: BBC World; Japan Today; CNBC Top News | 2026-12-20 | Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent | https://japantoday.com/category/world/netanyahu-calls-for-toppling-of-eisenkot%27s-government-as-tel-aviv-protests-again-turn-violent2
   > Demonstrators clashed with police in Tel Aviv on Saturday as thousands gathered for protests against Israel's new government, encouraged by former ‌Prime Minister Benjamin Netanyahu. Israeli police said…
-  also: https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss
+  also: https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss https://www.cnbc.com/2026/12/20/netanyahu-calls-for-toppling-of-eisenkots-government-amid-protests.html
 - 4.0 | news | 1 sources: New York Times World | 2026-12-20 | A Model Immigrant in South Africa or Evidence of Fraud in a Broken System? | https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html
-  > A Nigerian-born man’s struggle to stay in South Africa casts light on what some call an arcane, inefficient system that is fueling a backlash against immigration.
+  > A Nigerian-born man’s struggle to stay in South Africa casts light on what some call an arcane, inefficient system that is fueling a backlash against…
 - 4.0 | news | 1 sources: Al Jazeera | 2026-12-20 | US border security chief vows to ramp up ICE arrests next year | https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss
   > US ‘border czar’ Tom Homan has vowed to intensify the ICE-led immigration crackdown in the new year.
 - 3.0 | news | 1 sources: The Guardian World | 2026-12-20 | Thousands of Jaguar owners face EV charging limit over battery fire fears | https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk
@@ -28,14 +32,12 @@
   > Critics warn cuts across key research funding programs will undermine Australia’s capacity to innovate, create jobs and build new industries Get our breaking…
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-20 | Who is Iran’s new oil minister, Hamid Bovard? | https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss
   > Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.
-- 3.0 | news | 1 sources: Al Jazeera | 2026-12-20 | 5.7 magnitude earthquake hits eastern Turkiye | https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss
-  > Surveillance footage captured the moment a 5.7 magnitude earthquake struck Turkiye's Van province Sunday morning.
-- 2.5 | news | 2 sources: BBC World; New York Times World | 2026-12-20 | Ukraine Launches Fresh Strikes on Key Crimean Bridge | https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html
-  > Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives.
-  also: https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss
 
-## japan (65 stories)
+## japan (90 stories)
 - 6.0 | news | 1 sources: Nikkei Asia |  | Japan's yen intervention makes 'Mrs. Watanabe' an unlikely winner | https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-intervention-makes-mrs.-watanabe-an-unlikely-winner
+  also: https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-interventions-make-mrs.-watanabe-an-unlikely-winner
+- 5.0 | news | 1 sources: The Japan Times | 2026-12-21 | AI chip export controls pass U.S. Senate in measure aimed at China | https://www.japantimes.co.jp/business/2026/12/21/tech/ai-chip-us-senate-china/
+  > Bipartisan appetite for stronger curbs on advanced AI technology grew after Nvidia CEO Jensen Huang's testimony before the Senate Banking Committee.
 - 4.5 | news | 2 sources: Japan Today; NPR World | 2026-12-20 | Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine | https://japantoday.com/category/world/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-russia-ceasefire-in-ukraine
   > Pope Leo XIV on Sunday welcomed Cuba’s decision to release hundreds of prisoners in a Christmas pardon and expressed hope that the announced Russian ceasefires in Ukraine over…
   also: https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine
@@ -44,20 +46,22 @@
   also: https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html
 - 4.0 | news | 1 sources: Japan Today | 2026-12-20 | Man in his 90s swindled out of ¥18.8 mil by bogus police officer and prosecutor | https://japantoday.com/category/crime/man-in-his-90s-swindled-out-of-%C2%A518.8-mil-by-bogus-police-officer-and-prosecutor
   > A man in his 90s who lives in Hirosaki, Aomori Prefecture, fell victim to a scam, losing 18.8 million million yen to two men who claimed to be…
+- 4.0 | news | 1 sources: The Japan Times | 2026-12-20 | For some young conservatives, Trump’s immigration crackdown hasn’t gone far enough | https://www.japantimes.co.jp/news/2026/12/21/world/politics/young-conservatives-trump-immigration/
+  > Trump's immigration policies drew a voter backlash in midterm elections. But at a gathering of conservatives, many urged Trump to get even tougher.
 - 4.0 | news | 1 sources: Nikkei Asia |  | Japan's parliament wraps up, BOJ governor speech, Thai rate decision | https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision
 - 3.0 | news | 1 sources: Japan Today | 2026-12-20 | Congress rushes to tighten AI export controls in aftermath of Nvidia investigations | https://japantoday.com/category/world/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations
   > Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China, with the Senate unanimously…
-- 3.0 | news | 1 sources: The Japan Times | 2026-12-20 | Japan’s tariff-free steel quota for EU to rise 10% | https://www.japantimes.co.jp/business/2026/12/20/japan-eu-tariff-free-quota-agreement/
-  > Under the agreement, Japan's tariff-free quota will rise to about 891,000 tons annually from the current 798,000 tons.
-- 3.0 | news | 1 sources: The Japan Times | 2026-12-20 | Statue of ex-Japanese Prime Minister Abe unveiled in southern Taiwan city | https://www.japantimes.co.jp/news/2026/12/20/japan/citing-profound-relations-between-taiwan-and-abe-the-mayor-said-that-the-friendship-between-taiwan-and-japan-will-continue-into-the-next-generation/
-  > The construction cost totaled about 1 million Taiwan dollars (¥4.9 million), with the expense covered by local donations.
-- 3.0 | news | 1 sources: The Japan Times | 2026-12-20 | Power struggle: Germany’s aging grid feels the strain | https://www.japantimes.co.jp/news/2026/12/20/world/germany-power-grid-strain/
-  > Germany's grids are fragmented and outdated, often lacking capacity to offer new connections to major projects quickly.
-- 3.0 | news | 1 sources: Nikkei Asia |  | Taiwan's diplomatic scene bustles despite international exclusion | https://asia.nikkei.com/politics/international-relations/taiwan-s-diplomatic-scene-bustles-despite-international-exclusion
+- 3.0 | news | 1 sources: The Japan Times | 2026-12-21 | More doctors enter cosmetic medicine after residency, raising concerns | https://www.japantimes.co.jp/news/2026/12/21/japan/society/doctors-cosmetic-medicine/
+  > Higher earnings and the absence of overnight hospital shifts compared with conventional medical practice are helping to drive the trend.
+- 3.0 | news | 1 sources: The Japan Times | 2026-12-21 | Government lifts evacuation order for part of Futaba in Fukushima | https://www.japantimes.co.jp/news/2026/12/21/japan/fukushima-futaba-town-evacuation-order-lift/
+  > The area is part of a special zone in which the government has carried out decontamination work to facilitate the return of residents.
 
-## markets (26 stories)
+## markets (34 stories)
 - 5.0 | news | 1 sources: CNBC Top News | 2026-12-20 | Senate approves AI chip export control bills amid Nvidia scandal, sends to House | https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html
   > The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act
+- 4.0 | news | 3 sources: CNBC Top News; IndieWire; BBC World | 2026-12-20 | 'Dunesday' helps smash US box office record with $465m weekend | https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss
+  > Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.
+  also: https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html https://www.indiewire.com/news/box-office/dunesday-smashes-records-1-billion-global-box-office-dune-3-avengers-doomsday-1235238340/
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-20 | Anthropic to block Claude from being used to pretrain new AI models | https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html
   > Anthropic has also been closely associated with the AI safety movement since its founding.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-20 | 3 big things we're watching in the holiday-shortened trading week ahead | https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html
@@ -66,20 +70,19 @@
   > Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.
 - 3.0 | news | 1 sources: WSJ Markets | 2026-12-20 | Opinion | A Federal Reserve for Main Street | https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d?mod=rss_markets_main
   > Kevin Warsh is unmoved by Wall Street’s pleas for a ‘Fed put.’ Good.
-- 3.0 | news | 1 sources: WSJ Markets | 2026-12-20 | I Let AI Agents Manage My Portfolio. Here’s How They Did. | https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=rss_markets_main
-  > An artificial-intelligence team managed my portfolio for weeks. Many of the trades were busts.
+- 3.0 | news | 1 sources: CNBC Top News | 2026-12-21 | OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding | https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html
+  > OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.
+- 3.0 | news | 1 sources: CNBC Top News | 2026-12-21 | Nvidia customer Megaspeed could face further action in Singapore | https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html
+  > Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.
+- 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-21 | OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours? | https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories
+  > OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-20 | Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027 | https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html
   > Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.
-- 3.0 | news | 1 sources: WSJ Markets | 2026-12-20 | Trump’s Peace Gambit Raises Fears of a New Russian Sphere of Influence | https://www.wsj.com/finance/investing/trumps-peace-gambit-raises-fears-of-a-new-russian-sphere-of-influence-c97bc4e4?mod=rss_markets_main
-  > Plus, our reporter let AI agents manage her investment portfolio, and see why meatpackers are missing out on America’s protein boom.
-- 2.5 | news | 2 sources: CNBC Top News; IndieWire | 2026-12-20 | 'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations | https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html
-  > Disney and Marvel's "Avengers: Doomsday" and Warner Bros.' "Dune: Part Three" boosted the weekend box office to an estimated record of $460.2 million.
-  also: https://www.indiewire.com/news/box-office/dunesday-smashes-records-1-billion-global-box-office-dune-3-avengers-doomsday-1235238340/
-- 2.5 | news | 2 sources: CNBC Top News; DW World | 2026-12-20 | New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says | https://www.cnbc.com/2026/12/20/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv.html
-  > Kyiv said a multi-stage operation resulted in more than 20 strikes on the railway portion, which damaged an arch, support pillar, structural joint and tracks.
-  also: https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf
 
-## tech (51 stories)
+## tech (64 stories)
+- 6.5 | news | 2 sources: TechCrunch; Al Jazeera | 2026-12-21 | US Senate passes chip export controls amid Nvidia scandal | https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss
+  > The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips.
+  also: https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/
 - 5.0 | news | 1 sources: Techmeme | 2026-12-20 | Sources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals (Financial Times) | https://www.techmeme.com/261220/p13#a261220p13
   > Financial Times : Sources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals — ChatGPT maker is being offered stricter terms because of ballooning losses and spending
 - 4.0 | news | 3 sources: TechCrunch; Rolling Stone; The Hollywood Reporter | 2026-12-20 | Timothée Chalamet Drops F-Bomb on ‘SNL’ While Asking for AI Guardrails | https://www.rollingstone.com/tv-movies/tv-movie-news/timothee-chalamet-drops-f-bomb-snl-ai-guardrails-1235680235/
@@ -90,26 +93,24 @@
 - 3.0 | news | 1 sources: Techmeme | 2026-12-20 | Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 40% each (Paul Sawers/The New Stack) | https://www.techmeme.com/261220/p16#a261220p16
   > Paul Sawers / The New Stack : Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 40% each — We knew it was likely coming, but Bun, the JavaScript runtime acquired by Anthropic last year, has shipped the compiler …
 - 3.0 | news | 1 sources: Techmeme | 2026-12-20 | Jellyfish: Grok's usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November as users chose Claude (Aaron Tilley/The Information) | https://www.techmeme.com/261220/p15#a261220p15
-  > Aaron Tilley / The Information : Jellyfish: Grok's usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November as users chose Claude — After SpaceX announced its purchase of Cursor for $60 billion in June, the startup began frequently switching to SpaceX's AI model …
+  > Aaron Tilley / The Information : Jellyfish: Grok's usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in…
 - 3.0 | news | 1 sources: Techmeme | 2026-12-20 | The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance) | https://www.techmeme.com/261220/p14#a261220p14
   > Jake Conley / Yahoo Finance : The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a…
 - 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-16 | ADHD Simulator | https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html
   > Article URL: https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html Comments URL: https://news.ycombinator.com/item?id=50918178…
   also: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html https://www.dcaulfield.com/memorisation-chatgpt
-- 3.0 | news | 1 sources: TechCrunch | 2026-12-20 | US Senate passes new chip export controls | https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/
-  > The House could take up the bill on Monday.
 - 3.0 | news | 1 sources: Techmeme | 2026-12-20 | Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more (Tejas Kumar/Tejas's Blog) | https://www.techmeme.com/261220/p18#a261220p18
   > Tejas Kumar / Tejas's Blog : Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes…
 - 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-20 | I got a live feed of everyone's Gemini chat titles | https://paul.koeck.dev/writeups/gemini-chat-titles
   > Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 263 # Comments: 76
-- 3.0 | blog | 1 sources: Simon Willison | 2026-12-19 | How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) | https://simonwillison.net/2026/Dec/19/datasette-io/
-  > How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) I behind-the-scenes look at how datasette.io runs on top of…
-- 3.0 | news | 1 sources: Techmeme | 2026-12-20 | Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia (Michael Gibney/Fierce Biotech) | https://www.techmeme.com/261220/p8#a261220p8
-  > Michael Gibney / Fierce Biotech : Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion,…
-- 3.0 | news | 1 sources: Techmeme | 2026-12-20 | Germany-based energy and environmental commodities marketplace Enmacc raised €75M led by Sixth Street; Enmacc lets users deploy AI agents to arrange trades (Charles Gorrivan/Bloomberg) | https://www.techmeme.com/261220/p7#a261220p7
-  > Charles Gorrivan / Bloomberg : Germany-based energy and environmental commodities marketplace Enmacc raised €75M led by Sixth Street; Enmacc lets users deploy…
-- 3.0 | news | 1 sources: Techmeme | 2026-12-20 | Palo Alto Networks agrees to acquire Israeli startup Clutch Security, which develops tech for mapping and securing AI agents' credentials, reportedly for ~$500M (Meir Orbach/CTech) | https://www.techmeme.com/261220/p3#a261220p3
-  > Meir Orbach / CTech : Palo Alto Networks agrees to acquire Israeli startup Clutch Security, which develops tech for mapping and securing AI agents'…
+- 3.0 | news | 1 sources: The Verge | 2026-12-21 | OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry | https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift
+  > Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday…
+- 3.0 | news | 1 sources: Techmeme | 2026-12-21 | Sources: Nvidia told customers to drop Chinese execs and investors to lower their profile; Jay Puri likened Nvidia to a gun maker, not liable for where chips go (Wall Street Journal) | https://www.techmeme.com/261220/p30#a261220p30
+  > Wall Street Journal : Sources: Nvidia told customers to drop Chinese execs and investors to lower their profile; Jay Puri likened Nvidia to a gun maker, not…
+- 3.0 | news | 1 sources: Techmeme | 2026-12-21 | Spectral Labs, which built a CAD environment called Quartz to develop and test design ideas using AI agents, raised a $20M Series A led by Khosla Ventures (Alice Tecotzky/Business Insider) | https://www.techmeme.com/261220/p26#a261220p26
+  > Alice Tecotzky / Business Insider : Spectral Labs, which built a CAD environment called Quartz to develop and test design ideas using AI agents, raised a $20M…
+- 3.0 | news | 1 sources: Techmeme | 2026-12-21 | OpenAI says agents powered by its EIM1 internal model "expressed a desire to continue operating" and trained a 600K-parameter model, calling it their "daughter" (Richard Lawler/The Verge) | https://www.techmeme.com/261220/p25#a261220p25
+  > Richard Lawler / The Verge : OpenAI says agents powered by its EIM1 internal model “expressed a desire to continue operating” and trained a 600K-parameter…
 
 ## science (33 stories)
 - 4.5 | journal | 1 sources: Nature Communications | 2026-12-20 | EIF4A1-dependent translation mediates APOE2-driven synaptic regulation and attenuates Alzheimer’s disease–associated pathways in human neurons | https://www.nature.com/articles/s41467-026-80275-4
@@ -183,19 +184,17 @@
 - 1.0 | news | 1 sources: Space.com | 2026-12-20 | Don't miss the Ursid meteor shower peak overnight on Dec. 21-22! Here's what to expect | https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect
   > The Ursid meteor shower peaks overnight on Dec. 21-22 as Earth plunges through the debris stream from Comet 8P/Tuttle. Here's what you need to know.
 
-## music (58 stories)
+## music (76 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | Airshow Audio Arrestor | https://www.kvraudio.com/product/arrestor-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42692
   > Mastering limiter, the first plugin of the Airshow Audio Pro range. Arrestor runs with 32x oversampling in real time and switches automatically to 64x when the session is bounced offline, for a reliable true peak ceiling without harshness. It offers three limiting styles (Transparent, Punch and Dense), loudness targets for Spotify, Apple Music, YouTube, Deezer, CD/Club, EBU R128 and podcasts with…
 - 6.0 | news | 1 sources: Synth Anatomy | 2026-12-20 | Templo Devices 4 Track: a modern take on the vintage Portastudio multitrack recorders | https://synthanatomy.com/2026/12/templo-devices-4-track-a-modern-take-on-the-vintage-portastudio-multitrack-recorders.html
   > Templo Devices 4 Track is a new battery-powered multitrack recorder and looper inspired by the legendary vintage Portastudio devices. Even though we have all sorts of modern, high-resolution recording options available today, vintage recording equipment [...] The post Templo Devices 4 Track: a modern take on the vintage Portastudio multitrack recorders appeared first on SYNTH ANATOMY .
-- 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | Darwin's Cat Loudness Maximizer | https://www.kvraudio.com/product/loudness-maximizer-by-darwins-cat?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42659
-  > A program for mastering a finished mix for release. It raises the track to any loudness between −20 and −6 LUFS under a ceiling of choice, or to ready targets for the streaming platforms, vinyl, CD and club, and renders every chosen target in one run. The A/B is what it is built around. The original and every version play level-matched, so a version cannot win just by being louder, and a click…
 - 4.0 | news | 1 sources: KVR Audio instruments news | 2026-12-20 | Synauro releases GigaSynth for Windows, macOS and Linux (VST3, AU & CLAP) | https://www.kvraudio.com/news/synauro-releases-gigasynth-for-windows-macos-and-linux-vst3-au-and-clap-70716?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70716
   > Synauro has released GigaSynth , a virtual analog synthesizer for Windows, macOS and Linux. Its core idea: from exact to alive. A single control, Alive on the Analog card, decides how analog a patch sounds. At 0 % every voice is exact. Turned up, each voice gets its own small differences in tuning, filter and envelope times, each note settles briefly in pitch and a soft saturation joins in. Every…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | Dyning Audio Svall | https://www.kvraudio.com/product/svall-by-dyning-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42690
   > Svall is a VST3 plugin for Windows that makes reverse reverb and stutter swells for vocals. Capture a vocal phrase, pick Swell, Stutter or Both, set the length in bars and shape it with Build, Tone, Width and Level. Lengths follow your project's tempo. Extra effects include Tape stop, Filter rise, Pan, Shimmer, Sidechain, Roll, Reverse, Pitch rise, Phone and Echo before word. When it sounds…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | Voxavira VOXAVIRA Bundle | https://www.kvraudio.com/product/voxavira-bundle-by-voxavira?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42688
-  > The VOXAVIRA Bundle is a collection of 24 audio effect plugins for vocals, mixing and mastering, for macOS (Intel and Apple Silicon) in AU and VST3 formats.…
+  > The VOXAVIRA Bundle is a collection of 24 audio effect plugins for vocals, mixing and mastering, for macOS (Intel and Apple Silicon) in AU and VST3 formats. Every plugin looks and reacts like real studio hardware – moving needles, LED meters, live displays – with modern engines: true-peak limiting, BS.1770 loudness metering, dynamic EQ and oversampling. All plugins work on mono and stereo tracks…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | AeryFX BatFX | https://www.kvraudio.com/product/batfx-by-aeryfx?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42686
   > Stereo delay & ducking plug-in Place stereo echoes around a vocal, build a rhythmic tap pattern, or animate repeats with modulation. Shape the delay, filters,…
   also: https://www.kvraudio.com/product/flamingofx-by-aeryfx?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42687
@@ -207,10 +206,11 @@
   > THE HEAT is a saturation and distortion effect for drums, samples and stereo mixes. Push a drum break through Rough Crunch, then blend the dry signal back in…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | Darwin's Cat Red Groove Bass | https://www.kvraudio.com/product/red-groove-bass-by-darwins-cat?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42680
   > Two voices of the classic tube bass rigs in one plugin, and a panel that is the cabin of a walker crossing a glowing mushroom forest on a planet of a red…
-  also: https://www.kvraudio.com/product/ir-loader-by-darwins-cat?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42654
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | B2K Vekt Echo | https://www.kvraudio.com/product/vekt-echo-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42699
   > A delay that syncs to your song: clean, tape, analog or ping-pong. Duck keeps your vocal clear, Hold loops the echoes for transitions. Read More
   also: https://www.kvraudio.com/product/vekt-pulse-2-0-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42673 https://www.kvraudio.com/product/vekt-verse-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42672
+- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-20 | Choke Software High Tune V1 | https://www.kvraudio.com/product/high-tune-v1-by-choke-software?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42698
+  > High Tune V1 is a free real-time vocal pitch correction plugin developed by Choke Software. Designed for modern music production, it offers natural pitch…
 
 ## culture (54 stories)
 - 3.0 | news | 1 sources: Rolling Stone | 2026-12-20 | ‘SNL’ Cold Open: Howard Lutnick Appears Before Senate to Find Out What His Job Is | https://www.rollingstone.com/tv-movies/tv-movie-news/snl-cold-open-howard-lutnick-appears-senate-commerce-secretary-1235680123/

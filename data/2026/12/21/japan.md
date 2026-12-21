@@ -1,6 +1,8 @@
-# japan — 2026-12-21 (Tokyo) — 30 items
+# japan — 2026-12-21 (Tokyo) — 71 items
 # kind | source | published | title | link
 
+- official | Bank of Japan | 2026-12-21 | (Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria | http://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm
+- official | Bank of Japan | 2026-12-21 | (Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality | http://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm
 - news | Japan Today | 2026-12-20 | Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles | https://japantoday.com/category/world/russia-kills-4-in-ukraine-as-kyiv-attacks-crimea%27s-kerch-bridge-with-200-drones-and-missiles
 - news | Japan Today | 2026-12-20 | Israel's prime minister condemns violent anti-government protest | https://japantoday.com/category/world/israel%27s-prime-minister-condemns-tel-aviv-protest-that-turned-violent
 - news | Japan Today | 2026-12-20 | Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks | https://japantoday.com/category/world/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks
@@ -23,11 +25,50 @@
 - news | Japan Today | 2026-12-20 | 'Doomsday' leads North America box office bonanza despite bad reviews | https://japantoday.com/category/entertainment/%27doomsday%27-leads-a-box-office-bonanza-despite-bad-reviews-as-%27dune%27-scores-with-audiences
 - news | Japan Today | 2026-12-20 | What to know about the ‘Dune: Part Three’ cancellations and China’s political ‘red lines’ | https://japantoday.com/category/entertainment/what-to-know-about-the-%E2%80%98dune-part-three%E2%80%99-cancellations-and-china%E2%80%99s-political-%E2%80%98red-lines%E2%80%99
 - news | Japan Today | 2026-12-20 | Jaguars and Panthers clinch NFL playoff berths with wins | https://japantoday.com/category/sports/jaguars-and-panthers-clinch-nfl-playoff-berths-with-wins
+- news | Japan Today | 2026-12-21 | Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92 | https://japantoday.com/category/entertainment/frankie-valli-four-seasons-leader-with-enduring-falsetto-and-%E2%80%98jersey-boys%E2%80%99-inspiration-dies-at-92
 - news | Nikkei Asia |  | Takaichi cabinet approval rating falls 2 points to 58%: Nikkei poll | https://asia.nikkei.com/politics/takaichi-cabinet-approval-rating-falls-2-points-to-58-nikkei-poll
 - news | Nikkei Asia |  | Japan's yen intervention makes 'Mrs. Watanabe' an unlikely winner | https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-intervention-makes-mrs.-watanabe-an-unlikely-winner
 - news | Nikkei Asia |  | The kingmaker, the upstart and Japan's first female leader | https://asia.nikkei.com/opinion/the-kingmaker-the-upstart-and-japan-s-first-female-leader
 - news | Nikkei Asia |  | 2 Hotel Keihan properties in Japan join Hyatt's network | https://asia.nikkei.com/business/travel-leisure/2-hotel-keihan-properties-in-japan-join-hyatt-s-network
+- news | Nikkei Asia |  | Philippines' Marcos nominates Sotto as new vice president | https://asia.nikkei.com/politics/philippines-marcos-nominates-sotto-as-new-vice-president
+- news | Nikkei Asia |  | Japan state-funded body seeks civil rehabilitation of biotech firm Chitose | https://asia.nikkei.com/business/biotechnology/japan-state-funded-body-seeks-civil-rehabilitation-of-biotech-firm-chitose2
+- news | Nikkei Asia |  | Japan's Marubeni to launch real estate fund in India | https://asia.nikkei.com/business/markets/property/japan-s-marubeni-to-launch-real-estate-fund-in-india
+- news | Nikkei Asia |  | China's Innovent Biologics to acquire Bayer-linked domestic biotech firm | https://asia.nikkei.com/business/business-deals/china-s-innovent-biologics-to-acquire-bayer-linked-domestic-biotech-firm
+- news | Nikkei Asia |  | Anwar's key ally BN pulls out of Malaysia's ruling coalition | https://asia.nikkei.com/politics/anwar-s-key-ally-bn-pulls-out-of-malaysia-s-ruling-coalition
+- news | Nikkei Asia |  | India's healthcare investment boom faces profitability test | https://asia.nikkei.com/business/health-care/india-s-healthcare-investment-boom-faces-profitability-test
+- news | Nikkei Asia |  | Schools become senior homes as Taiwan, Singapore adapt to low birth rates | https://asia.nikkei.com/economy/demography/schools-become-senior-homes-as-taiwan-singapore-adapt-to-low-birth-rates
+- news | Nikkei Asia |  | Japan's yen interventions make 'Mrs. Watanabe' an unlikely winner | https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-interventions-make-mrs.-watanabe-an-unlikely-winner
+- news | Nikkei Asia |  | Japan overhauls its defense strategy: 5 things to know | https://asia.nikkei.com/politics/defense/japan-overhauls-its-defense-strategy-5-things-to-know3
 - news | The Japan Times | 2026-12-20 | Why China’s stock market can’t keep up with India’s | https://www.japantimes.co.jp/commentary/2026/12/20/world/chinas-stock-market-behind-india/
 - news | The Japan Times | 2026-12-20 | Japan’s drone wingmen can’t wait until 2035 | https://www.japantimes.co.jp/commentary/2026/12/20/world/japans-drones-cant-wait/
 - news | The Japan Times | 2026-12-20 | Japan needs a stronger voice in a fractured world | https://www.japantimes.co.jp/commentary/2026/12/20/world/japan-needs-stronger-voice/
 - news | The Japan Times | 2026-12-20 | A different kind of Christmas classic for the holidays | https://www.japantimes.co.jp/culture/2026/12/21/film/christmas-film-japan-taniguchi-oshima-mifune-sakamoto-bowie/
+- news | The Japan Times | 2026-12-20 | For some young conservatives, Trump’s immigration crackdown hasn’t gone far enough | https://www.japantimes.co.jp/news/2026/12/21/world/politics/young-conservatives-trump-immigration/
+- news | The Japan Times | 2026-12-20 | Nike faces uphill battle in China to regain appeal in shifting sportswear market | https://www.japantimes.co.jp/business/2026/12/21/companies/nike-china-sportswear-market/
+- news | The Japan Times | 2026-12-20 | How LiSA became the voice of anime music — and a Grammy nominee | https://www.japantimes.co.jp/culture/2026/12/21/music/lisa-anime-singer-anison/
+- news | The Japan Times | 2026-12-21 | U.S. Senate passes sweeping Protect College Sports Act | https://www.japantimes.co.jp/sports/2026/12/21/more-sports/congress-college-sports-bill/
+- news | The Japan Times | 2026-12-21 | Ukraine attacks key Crimean bridge for second time in days | https://www.japantimes.co.jp/news/2026/12/21/world/ukraine-attacks-crimean-bridge/
+- news | The Japan Times | 2026-12-21 | Manchester United drops into last place after falling against Arsenal | https://www.japantimes.co.jp/sports/2026/12/21/soccer/manchester-united-last-place/
+- news | The Japan Times | 2026-12-21 | Japan marks 10 years since decision to decommission Monju prototype reactor | https://www.japantimes.co.jp/news/2026/12/21/japan/society/monju-reactor-decommissioning-10-years/
+- news | The Japan Times | 2026-12-21 | AI chip export controls pass U.S. Senate in measure aimed at China | https://www.japantimes.co.jp/business/2026/12/21/tech/ai-chip-us-senate-china/
+- news | The Japan Times | 2026-12-21 | Memorial held for Toru Hasuike, brother of former North Korea abductee | https://www.japantimes.co.jp/news/2026/12/21/japan/japan-abductee-family-toru-hasuike-death/
+- news | The Japan Times | 2026-12-21 | China is winning from a green trade boom that Trump rejected | https://www.japantimes.co.jp/business/2026/12/21/economy/china-green-trade-boom-trump/
+- news | The Japan Times | 2026-12-21 | One killed after Hezbollah stages largest anti-government rally yet in Beirut | https://www.japantimes.co.jp/news/2026/12/21/world/hezbollah-rally-beirut/
+- news | The Japan Times | 2026-12-21 | U.S. Sen. Fetterman’s drift from party has Democrats eyeing primary ouster | https://www.japantimes.co.jp/news/2026/12/21/world/politics/fetterman-democrats-primary-ouster/
+- news | The Japan Times | 2026-12-21 | Ukrainian sports minister slams IOC’s stance on Russia as ‘not on side of justice’ | https://www.japantimes.co.jp/sports/2026/12/21/more-sports/ukraine-russia-ioc-stance/
+- news | The Japan Times | 2026-12-21 | Five takeaways from Japan’s new defense documents | https://www.japantimes.co.jp/news/2026/12/21/japan/politics/defense-documents-five-takeaways/
+- news | The Japan Times | 2026-12-21 | India plans drone manufacturing hub to reduce China reliance | https://www.japantimes.co.jp/business/2026/12/21/tech/india-drone-manufacturing-hub/
+- news | The Japan Times | 2026-12-21 | Government lifts evacuation order for part of Futaba in Fukushima | https://www.japantimes.co.jp/news/2026/12/21/japan/fukushima-futaba-town-evacuation-order-lift/
+- news | The Japan Times | 2026-12-21 | Okinawa’s restored Shuri Castle returns closer to original red color | https://www.japantimes.co.jp/news/2026/12/21/japan/society/okinawa-shuri-castle-restoration-painting/
+- news | The Japan Times | 2026-12-21 | AI-powered hacking kits supercharge cybercriminals | https://www.japantimes.co.jp/news/2026/12/21/world/crime-legal/ai-powered-hacking-kits/
+- news | The Japan Times | 2026-12-21 | Mizuho considers expanding advisory for collateralized fund deals | https://www.japantimes.co.jp/business/2026/12/21/companies/mizuho-private-capital-advisory-new-business/
+- news | The Japan Times | 2026-12-21 | Bruno Fernandes confident struggling Manchester United will avoid relegation | https://www.japantimes.co.jp/sports/2026/12/21/soccer/bruno-fernandes-manchester-united-confidence/
+- news | The Japan Times | 2026-12-21 | EU floats access to Japan, South Korea for car parts if aligned on China | https://www.japantimes.co.jp/business/2026/12/21/economy/eu-japan-car-parts-access/
+- news | The Japan Times | 2026-12-21 | Tokyo condo price cuts hit record, surpassing Lehman-era levels | https://www.japantimes.co.jp/business/2026/12/21/tokyo-condo-price-cuts-record-margin/
+- news | The Japan Times | 2026-12-21 | GSDF officer faced concentrated assault in ‘private training,’ sources say | https://www.japantimes.co.jp/news/2026/12/21/japan/crime-legal/gsdf-officer-assault-penalty/
+- news | The Japan Times | 2026-12-21 | More doctors enter cosmetic medicine after residency, raising concerns | https://www.japantimes.co.jp/news/2026/12/21/japan/society/doctors-cosmetic-medicine/
+- news | The Japan Times | 2026-12-21 | Tokyo sees first snow of the season | https://www.japantimes.co.jp/news/2026/12/21/japan/tokyo-first-snow/
+- news | The Japan Times | 2026-12-21 | Vast Philippine graft scandal may get overtaken by campaign politics | https://www.japantimes.co.jp/news/2026/12/21/asia-pacific/politics/philippine-graft-scandal-politics/
+- news | The Japan Times | 2026-12-21 | Mexican waterways choked with waste from booming tequila industry | https://www.japantimes.co.jp/environment/2026/12/21/sustainability/mexican-water-waste-tequila-industry/
+- news | The Japan Times | 2026-12-21 | Mounjaro use for weight loss poses life-threatening risks, health ministry warns | https://www.japantimes.co.jp/news/2026/12/21/japan/society/mounjaro-weight-loss-health-risks/
+- news | The Japan Times | 2026-12-21 | The James Bond plot twist that has U.S. allies shaken — and stirred | https://www.japantimes.co.jp/commentary/2026/12/21/world/james-bond-plot-twist/

@@ -1,7 +1,8 @@
-# music — 2026-12-21 (Tokyo) — 28 items
+# music — 2026-12-21 (Tokyo) — 58 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-20 | Another chance to get Mastering The Mix’s £59 BASSROOM EQ for FREE | https://bedroomproducersblog.com/2026/12/20/mastering-the-mix-bassroom-free-2/
+- news | CDM (Create Digital Music) | 2026-12-20 | Watch an exploration of Push 3’s hidden sensing — and tech overwhelm | https://cdm.link/push-3-the-truth-is-out-there/
 - news | Gearnews | 2026-12-20 | The Black Hole Sun Guitar Tone: How to Sound like Chris Cornell | https://www.gearnews.com/the-black-hole-sun-guitar-tone-1/
 - news | KVR Audio effects news | 2026-12-20 | ToneCraft updated to v2.0 with upgraded Audio-to-Tone models | https://www.kvraudio.com/news/tonecraft-updated-to-v2-0-with-upgraded-audio-to-tone-models-70706?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70706
 - news | KVR Audio instruments news | 2026-12-20 | Synauro releases GigaSynth for Windows, macOS and Linux (VST3, AU & CLAP) | https://www.kvraudio.com/news/synauro-releases-gigasynth-for-windows-macos-and-linux-vst3-au-and-clap-70716?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70716
@@ -25,7 +26,36 @@
 - news | KVR new plugins & apps | 2026-12-20 | Choke Software High Tune V1 | https://www.kvraudio.com/product/high-tune-v1-by-choke-software?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42698
 - news | KVR new plugins & apps | 2026-12-20 | B2K Vekt Echo | https://www.kvraudio.com/product/vekt-echo-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42699
 - news | KVR new plugins & apps | 2026-12-20 | EYEHEAR EYEHEAR AutoMix | https://www.kvraudio.com/product/eyehear-automix-by-eyehear?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42700
+- news | KVR new plugins & apps | 2026-12-20 | Sebastian Macan Orbit | https://www.kvraudio.com/product/orbit-by-sebastian-macan?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42701
 - news | KVR new plugins & apps | 2026-12-20 | EYEHEAR EYEHEAR FreqDuck | https://www.kvraudio.com/product/eyehear-freqduck-by-eyehear?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42702
 - news | KVR new plugins & apps | 2026-12-20 | Dantex Media WaveForge | https://www.kvraudio.com/product/waveforge-by-dantex-media?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42703
+- news | KVR new plugins & apps | 2026-12-20 | Sebastian Macan Stutter | https://www.kvraudio.com/product/stutter-by-sebastian-macan?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42704
+- news | KVR new plugins & apps | 2026-12-20 | Sebastian Macan Twitch | https://www.kvraudio.com/product/twitch-by-sebastian-macan?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42705
+- news | KVR new plugins & apps | 2026-12-20 | Sebastian Macan Chop | https://www.kvraudio.com/product/chop-by-sebastian-macan?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42706
+- news | KVR new plugins & apps | 2026-12-20 | Sebastian Macan Scrap | https://www.kvraudio.com/product/scrap-by-sebastian-macan?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42707
+- news | KVR new plugins & apps | 2026-12-20 | Sebastian Macan Smear | https://www.kvraudio.com/product/smear-by-sebastian-macan?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42708
+- news | KVR new plugins & apps | 2026-12-20 | Sebastian Macan Jelly | https://www.kvraudio.com/product/jelly-by-sebastian-macan?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42709
+- news | KVR new plugins & apps | 2026-12-20 | Sebastian Macan Warble | https://www.kvraudio.com/product/warble-by-sebastian-macan?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42710
+- news | KVR new plugins & apps | 2026-12-20 | Sebastian Macan Biome | https://www.kvraudio.com/product/biome-by-sebastian-macan?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42711
+- news | KVR new plugins & apps | 2026-12-20 | Sebastian Macan Chordsmith | https://www.kvraudio.com/product/chordsmith-by-sebastian-macan?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42712
+- news | KVR new plugins & apps | 2026-12-20 | Sebastian Macan Honey | https://www.kvraudio.com/product/honey-by-sebastian-macan?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42713
+- news | KVR new plugins & apps | 2026-12-20 | Sebastian Macan Fireplace | https://www.kvraudio.com/product/fireplace-by-sebastian-macan?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42714
+- news | KVR new plugins & apps | 2026-12-20 | Sebastian Macan Pocket | https://www.kvraudio.com/product/pocket-by-sebastian-macan?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42715
+- news | KVR new plugins & apps | 2026-12-20 | Sebastian Macan Ghost | https://www.kvraudio.com/product/ghost-by-sebastian-macan?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42716
+- news | KVR new plugins & apps | 2026-12-20 | Sebastian Macan Hitmaker Chords | https://www.kvraudio.com/product/hitmaker-chords-by-sebastian-macan?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42717
+- news | KVR new plugins & apps | 2026-12-20 | Sebastian Macan Tears | https://www.kvraudio.com/product/tears-by-sebastian-macan?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42718
+- news | KVR new plugins & apps | 2026-12-20 | Sebastian Macan Club Chords 240 | https://www.kvraudio.com/product/club-chords-240-by-sebastian-macan?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42719
+- news | KVR new plugins & apps | 2026-12-20 | Sebastian Macan Soul Chords 240 | https://www.kvraudio.com/product/soul-chords-240-by-sebastian-macan?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42720
+- news | KVR new plugins & apps | 2026-12-20 | Dantex Media SpaceForge | https://www.kvraudio.com/product/spaceforge-by-dantex-media?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42721
+- news | KVR new plugins & apps | 2026-12-20 | A.D.J. Labs Utilitea Lite | https://www.kvraudio.com/product/utilitea-lite-by-a-d-j-labs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42729
+- news | KVR new plugins & apps | 2026-12-20 | A.D.J. Labs Utilitea | https://www.kvraudio.com/product/utilitea-by-a-d-j-labs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42730
+- news | KVR new plugins & apps | 2026-12-20 | Sebastian Macan All 7 Modes 336 | https://www.kvraudio.com/product/all-7-modes-336-by-sebastian-macan?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42731
+- news | KVR new plugins & apps | 2026-12-21 | Lihuel Sosa ACOPLE Lite | https://www.kvraudio.com/product/acople-lite-by-lihuel-sosa?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42732
+- news | KVR new plugins & apps | 2026-12-21 | Lihuel Sosa ACOPLE | https://www.kvraudio.com/product/acople-by-lihuel-sosa?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42733
+- news | KVR new plugins & apps | 2026-12-21 | Voraudio Slicer Monster | https://www.kvraudio.com/product/slicer-monster-by-voraudio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42734
+- news | KVR new plugins & apps | 2026-12-21 | Fig Pro Audio FigTECH EQ | https://www.kvraudio.com/product/figtech-eq-by-fig-pro-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42735
+- news | KVR new plugins & apps | 2026-12-21 | Fig Pro Audio FigSplitEQ | https://www.kvraudio.com/product/figspliteq-by-fig-pro-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42736
+- news | KVR new plugins & apps | 2026-12-21 | Fig Pro Audio FigMeridian | https://www.kvraudio.com/product/figmeridian-by-fig-pro-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42737
 - news | MusicTech | 2026-12-20 | AlphaTheta’s HDJ-F9 headphones are decent if you have SonicLink — but you probably don’t | https://musictech.com/reviews/dj/alphatheta-hdj-f9-headphones/
+- news | Pitchfork album reviews | 2026-12-21 | Mo Control aka Moken Trol EP | https://pitchfork.com/reviews/albums/xaviersobased-mo-control-aka-moken-trol-ep/
 - news | Synth Anatomy | 2026-12-20 | Templo Devices 4 Track: a modern take on the vintage Portastudio multitrack recorders | https://synthanatomy.com/2026/12/templo-devices-4-track-a-modern-take-on-the-vintage-portastudio-multitrack-recorders.html

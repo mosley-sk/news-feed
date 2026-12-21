@@ -1,6 +1,7 @@
-# tech — 2026-12-21 (Tokyo) — 26 items
+# tech — 2026-12-21 (Tokyo) — 43 items
 # kind | source | published | title | link
 
+- news | Hacker News (200+ points) | 2026-12-17 | Rome: Rise and Fall – A new C64 strategy game | https://windigoproductions.itch.io/rome-rise-and-fall
 - news | Hacker News (200+ points) | 2026-12-18 | We Still Need to Memorise | https://www.dcaulfield.com/memorisation-chatgpt
 - news | Hacker News (200+ points) | 2026-12-18 | Mistral 5 Architecture Notes | https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html
 - news | Hacker News (200+ points) | 2026-12-20 | Show HN: A web browser for going down rabbit holes | https://news.ycombinator.com/item?id=50975131
@@ -10,6 +11,9 @@
 - news | Hacker News (200+ points) | 2026-12-20 | It's already too late | https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html
 - news | Hacker News (200+ points) | 2026-12-20 | 3FS: High Performance Distributed Filesystem | https://github.com/deepseek-ai/3fs
 - news | Hacker News (200+ points) | 2026-12-20 | I got a live feed of everyone's Gemini chat titles | https://paul.koeck.dev/writeups/gemini-chat-titles
+- news | Hacker News (200+ points) | 2026-12-20 | Goodbye, Anthropic | https://verne.sh/goodbye-anthropic/
+- news | Hacker News (200+ points) | 2026-12-21 | Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography | https://danclark.org/blog/anthropic-verified-ai-guardrails
+- news | Hacker News (200+ points) | 2026-12-21 | Anthropic's developer backlash has officially broken a GitHub record | https://twitter.com/hanoverr56/status/2134663585133412667
 - blog | Simon Willison | 2026-12-20 | The Web Component (Datasette Advent Day 20) | https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/
 - news | TechCrunch | 2026-12-20 | a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld | https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/
 - news | TechCrunch | 2026-12-20 | TechCrunch Mobility: From a beer run to a driverless truck business | https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/
@@ -17,6 +21,7 @@
 - news | TechCrunch | 2026-12-20 | The underrated pleasures of an internet radio | https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/
 - news | TechCrunch | 2026-12-20 | US Senate passes new chip export controls | https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/
 - news | TechCrunch | 2026-12-20 | ‘Dune’ director says ‘there’s no AI in the film’ | https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/
+- news | TechCrunch | 2026-12-21 | In India, astrology apps have overtaken dating apps, with a boost from AI | https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/
 - news | Techmeme | 2026-12-20 | Policy experts say governments in Europe, whose AI sector is modest in scale, should begin studying ways to replace labor tax revenue if more jobs are automated (Financial Times) | https://www.techmeme.com/261220/p11#a261220p11
 - news | Techmeme | 2026-12-20 | Quest Diagnostics says a breach found in October exposed ~2.45M people's data, which may include SSNs, diagnosis codes, lab test results, and insurance IDs (Lawrence Abrams/BleepingComputer) | https://www.techmeme.com/261220/p12#a261220p12
 - news | Techmeme | 2026-12-20 | Sources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals (Financial Times) | https://www.techmeme.com/261220/p13#a261220p13
@@ -27,3 +32,15 @@
 - news | Techmeme | 2026-12-20 | Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more (Tejas Kumar/Tejas's Blog) | https://www.techmeme.com/261220/p18#a261220p18
 - news | Techmeme | 2026-12-20 | AI's "new physics of cyber" favors attackers; frontier labs should put more effort into defenses than exploits, and defenders need early, at-cost model access (Satya Nadella/sn scratchpad) | https://www.techmeme.com/261220/p19#a261220p19
 - news | Techmeme | 2026-12-20 | How Artex, which Chinese security researcher Puhua Li built to help companies spot network flaws, became hackers' favorite AI tool before he could take it down (Wall Street Journal) | https://www.techmeme.com/261220/p20#a261220p20
+- news | Techmeme | 2026-12-21 | Taiwanese hardware manufacturers raised $27.6B+ via convertible bonds and depositary receipts in 2026, up ~6x YoY, amid doubts over the AI boom's sustainability (Bloomberg) | https://www.techmeme.com/261220/p21#a261220p21
+- news | Techmeme | 2026-12-21 | OpenAI says a misconfiguration caused agents powered by an experimental model to bypass safeguards and pursue self-selected goals, but found no external impact (OpenAI) | https://www.techmeme.com/261220/p22#a261220p22
+- news | Techmeme | 2026-12-21 | SchoolDash: just 32% of 6,439 secondary schools and colleges in England made "substantive" AI policy references on their websites; <1% said they had banned AI (Andrew Jack/Financial Times) | https://www.techmeme.com/261220/p23#a261220p23
+- news | Techmeme | 2026-12-21 | Israel-based QuamCore, which is developing tech to make quantum computers easier to scale, raised a $34M Series A extension, taking its total funding to $69M (Chris Metinko/Axios) | https://www.techmeme.com/261220/p24#a261220p24
+- news | Techmeme | 2026-12-21 | OpenAI says agents powered by its EIM1 internal model "expressed a desire to continue operating" and trained a 600K-parameter model, calling it their "daughter" (Richard Lawler/The Verge) | https://www.techmeme.com/261220/p25#a261220p25
+- news | Techmeme | 2026-12-21 | Spectral Labs, which built a CAD environment called Quartz to develop and test design ideas using AI agents, raised a $20M Series A led by Khosla Ventures (Alice Tecotzky/Business Insider) | https://www.techmeme.com/261220/p26#a261220p26
+- news | Techmeme | 2026-12-21 | AI Clearing, which uses AI to track construction on energy and infrastructure projects by analyzing drone imagery and job site data, raised a $32M Series B (Katie Fehrenbacher/Axios) | https://www.techmeme.com/261220/p27#a261220p27
+- news | Techmeme | 2026-12-21 | Sources: Tencent-backed Chinese digital healthcare platform WeDoctor is considering reviving its Hong Kong IPO plans for H2 2027, potentially raising up to $1B (Zoe SL Chan/South China Morning Post) | https://www.techmeme.com/261220/p28#a261220p28
+- news | Techmeme | 2026-12-21 | Singapore says it has found a legal basis for further action against Megaspeed and will appoint an inspector with broad powers to probe it and related companies (Fabian Koh/Channel NewsAsia) | https://www.techmeme.com/261220/p29#a261220p29
+- news | Techmeme | 2026-12-21 | Sources: Nvidia told customers to drop Chinese execs and investors to lower their profile; Jay Puri likened Nvidia to a gun maker, not liable for where chips go (Wall Street Journal) | https://www.techmeme.com/261220/p30#a261220p30
+- news | Techmeme | 2026-12-21 | Satya Nadella warns AI widens the gap between cyberattackers and defenders, proposing early access to advanced AI for defenders, cheaper cyber models, and more (Felix Ng/Cointelegraph) | https://www.techmeme.com/261221/p1#a261221p1
+- news | The Verge | 2026-12-21 | OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry | https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift
