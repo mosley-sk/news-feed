@@ -1,10 +1,13 @@
 # Candidates — 2026-12-22 (Tokyo) — last 24h
-# 1380 items collected, 1360 after mutes, 1245 distinct stories; top stories per section below.
+# 1408 items collected, 1388 after mutes, 1268 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (190 stories)
+## world (197 stories)
+- 8.0 | news | 3 sources: BBC World; Al Jazeera; Nikkei Asia | 2026-12-21 | US Congress passes AI chip export restrictions in wake of Nvidia scandal | https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss
+  > Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.
+  also: https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china
 - 6.5 | news | 2 sources: The Guardian World; France 24 | 2026-12-21 | US Senate passes export-control bill amid Nvidia concerns | https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia
   > Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO. The Senate-passed bill – which is expected to be considered by the US…
   also: https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal
@@ -18,7 +21,7 @@
   > French Foreign Minister Jean-Noël Barrot has briefly entered the Gaza Strip in a visit he acknowledged was largely symbolic. It marked the first time in three years that the blockade imposed by the Israeli government has been lifted, a measure France has repeatedly condemned. Speaking at the Kerem Shalom crossing between Israel and Gaza, Barrot also criticised the continued expansion of Israeli…
   also: https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia
 - 4.0 | news | 1 sources: The Guardian World | 2026-12-21 | ‘Disgraceful’: UK researchers condemn new residency rules as threat to science | https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science
-  > Doubling of waiting time before skilled foreign workers can apply for permanent residency causing upheaval, scientists warn Scientists who have worked in Britain for years have had their lives upended by what are described as “disgraceful” changes to immigration rules that determine when skilled workers from abroad can settle in the country. Dozens of Britain’s most senior researchers will write…
+  > Doubling of waiting time before skilled foreign workers can apply for permanent residency causing upheaval, scientists warn Scientists who have worked in…
 - 4.0 | news | 1 sources: Al Jazeera | 2026-12-21 | The giant winter waves of Nazare, Portugal are back | https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back?traffic_source=rss
   > Surfers from all over the world are battling massive waves off Portugal’s Nazare coast that could swell to 20 metres.
 - 4.0 | news | 3 sources: Rolling Stone; BBC World; France 24 | 2026-12-21 | Lead singer Frankie Valli of The Four Seasons passes away aged 92 | https://www.france24.com/en/lead-singer-frankie-valli-of-the-four-seasons-passes-away-aged-92
@@ -33,8 +36,6 @@
   > European car industry hails two-year delay of levies required under Brexit deal as it battles Chinese rivals The EU and the UK have agreed to suspend tariffs…
 - 3.0 | news | 1 sources: The Guardian World | 2026-12-20 | Labor’s $800m research funding cuts are ‘economic self-harm’, postgraduate groups say | https://www.theguardian.com/australia-news/2026/dec/21/labor-research-funding-cuts-indexation-freeze-phd-stipends
   > Critics warn cuts across key research funding programs will undermine Australia’s capacity to innovate, create jobs and build new industries Get our breaking…
-- 3.0 | news | 1 sources: Al Jazeera | 2026-12-20 | Who is Iran’s new oil minister, Hamid Bovard? | https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss
-  > Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.
 
 ## japan (120 stories)
 - 6.0 | news | 3 sources: Japan Today; The Japan Times; The Guardian World | 2026-12-21 | Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike | https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike
@@ -60,9 +61,11 @@
 - 3.0 | news | 1 sources: Japan Today | 2026-12-20 | Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine | https://japantoday.com/category/world/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-russia-ceasefire-in-ukraine
   > Pope Leo XIV on Sunday welcomed Cuba’s decision to release hundreds of prisoners in a Christmas pardon and expressed hope that the announced Russian ceasefires…
 
-## markets (71 stories)
+## markets (77 stories)
 - 5.0 | news | 1 sources: CNBC Top News | 2026-12-21 | Anthropic is joining the Nasdaq-100. What it means for index fund investors | https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html
   > The AI company will join the Nasdaq-100 index after the market close Friday. Many investors will own a slice of the stock by default.
+- 5.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-21 | Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone | https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories
+  > Anthropic’s stock pares losses but still ends lower on its first day in the Nasdaq-100.
 - 4.0 | official | 1 sources: Federal Reserve press releases | 2026-12-21 | Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect | https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-21 | Anthropic and OpenAI announce new models as safety debate intensifies | https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html
   > The new models from the leading AI labs come as Anthropic is facing backlash for new safeguards that it announced last week.
@@ -78,13 +81,8 @@
   > Abbott Laboratories traded twice its average daily call volume last Friday, signaling active upside positioning ahead of the company’s Jan. 22 earnings release.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-21 | The market looks to make it four in a row — plus, Amazon lets an outside AI agent in | https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html
   > Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.
-- 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-21 | Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches | https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories
-  > The launch of Gemini Agent and new AI models is helping Google flip a sluggish 2026 narrative.
 
-## tech (207 stories)
-- 6.5 | news | 2 sources: TechCrunch; Al Jazeera | 2026-12-21 | US Senate passes chip export controls amid Nvidia scandal | https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss
-  > The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips.
-  also: https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/
+## tech (214 stories)
 - 6.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-21 | Targeted Reinforcement Learning via Agentic Programmatic Exploration | https://arxiv.org/abs/2612.29497
   > Long-horizon robot tasks demand diverse skills. Equipping LLM-based coding agents with deep reinforcement learning (RL) could enable hybrid skill libraries that combine modular programs with end-to-end learned policies. However, we observe that agents can overestimate the effectiveness and necessity of RL, invoking it prematurely for overly difficult or trivial tasks, resulting in prolonged…
 - 6.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-21 | Robot Design-and-Use Agent: Towards Autonomous Embodied Morphology-Control Co-Design for Modular Manipulators | https://arxiv.org/abs/2612.30328
@@ -94,10 +92,13 @@
 - 5.0 | news | 1 sources: TechCrunch | 2026-12-21 | Another AI employee leaves Google over frontier pacing concerns | https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/
   > Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.
 - 5.0 | news | 1 sources: Techmeme | 2026-12-21 | Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon, and Microsoft are hiring energy traders, negotiators, and engineers to power the AI infrastructure boom (Bloomberg) | https://www.techmeme.com/261221/p19#a261221p19
-  > Bloomberg : Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon, and Microsoft are hiring energy traders, negotiators, and engineers to power the AI…
+  > Bloomberg : Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon, and Microsoft are hiring energy traders, negotiators, and engineers to power the AI infrastructure boom — The world's largest tech firms are racing to hire energy and natural gas experts in the high-stakes scramble for the electricity needed to power massive data centers.
 - 4.5 | blog,news | 2 sources: Hacker News (200+ points); OpenAI news | 2026-12-21 | GPT‑Ada helps physicists make progress on decades-old problems | https://openai.com/index/gpt-ada-physics/
   > Article URL: https://openai.com/index/gpt-ada-physics/ Comments URL: https://news.ycombinator.com/item?id=50990663 Points: 297 # Comments: 131
   also: https://openai.com/index/gpt-ada-physics
+- 4.5 | news | 2 sources: Wired; BBC World | 2026-12-21 | Congress Just Took the AI Chip War Against China Into Its Own Hands | https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/
+  > Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.
+  also: https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss
 - 4.0 | blog | 1 sources: Simon Willison | 2026-12-21 | Datasette Files (Datasette Advent Day 21) | https://simonwillison.net/2026/Dec/21/datasette-files/
   > Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-21 | PrefNBV: Learning Next-Best-View Policy from Vision-Language Model Preferences for Robotic Grasping | https://arxiv.org/abs/2612.29877
@@ -220,7 +221,7 @@
 - 3.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-21 | Latency Controllable Speech Enhancement | https://arxiv.org/abs/2612.30650
   > Streaming speech enhancement must meet latency budgets ranging from a few milliseconds (for hearing devices) to hundreds of milliseconds (for telephony/offline applications). Since latency-quality is a trade-off, an enhancer should exploit as much lookahead as the budget allows; yet most neural models are trained for a single fixed lookahead, so multiple budgets usually require multiple full…
 
-## music (152 stories)
+## music (155 stories)
 - 7.5 | news | 2 sources: Synth Anatomy; Gearnews | 2026-12-20 | Templo Devices 4 Track: a modern take on the vintage Portastudio multitrack recorders | https://synthanatomy.com/2026/12/templo-devices-4-track-a-modern-take-on-the-vintage-portastudio-multitrack-recorders.html
   > Templo Devices 4 Track is a new battery-powered multitrack recorder and looper inspired by the legendary vintage Portastudio devices. Even though we have all sorts of modern, high-resolution recording options available today, vintage recording equipment [...] The post Templo Devices 4 Track: a modern take on the vintage Portastudio multitrack recorders appeared first on SYNTH ANATOMY .
   also: https://www.gearnews.com/templo-devices-4-track-studio/

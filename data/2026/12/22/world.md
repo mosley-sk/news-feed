@@ -1,4 +1,4 @@
-# world — 2026-12-22 (Tokyo) — 55 items
+# world — 2026-12-22 (Tokyo) — 64 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-21 | Russia rejects links to Serbia blast as EU investigators launch probe | https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss
@@ -25,12 +25,17 @@
 - news | Al Jazeera | 2026-12-21 | Manchester United go rock bottom of the Premier League | https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-go-rock-bottom-of-the-premier-league?traffic_source=rss
 - news | Al Jazeera | 2026-12-21 | Venezuela’s jailed dissidents absent from Christmas celebrations | https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss
 - news | Al Jazeera | 2026-12-21 | Famine threatens South Sudan as millions face worsening hunger | https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss
+- news | Al Jazeera | 2026-12-21 | US House votes to tighten AI chip exports to China amid Nvidia scandal | https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss
+- news | Al Jazeera | 2026-12-21 | Boat carrying ‘over a dozen migrants’ reaches San Diego beach | https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss
 - news | BBC World | 2026-12-21 | Greenland's PM says plan made in case he was seized by US | https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-21 | Large mosaic unearthed at school where Aristotle taught Alexander the Great | https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-21 | Ukrainians in 'tormented city' see life upended by Russian strikes | https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-21 | Two polar bears killed in Iceland after rare sighting in country | https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-21 | Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace | https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-21 | US Congress passes AI chip export restrictions in wake of Nvidia scandal | https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss
 - news | France 24 | 2026-12-21 | UK man who raped wife in Pelicot-like case given life sentence | https://www.france24.com/en/europe/20261221-uk-man-who-raped-wife-in-pelicot-like-case-given-life-sentence
 - news | France 24 | 2026-12-21 | French explorer braves -40°C, crossing Siberia by bike | https://www.france24.com/en/video/20261221-french-explorer-braves-40%C2%B0c-crossing-siberia-by-bike
+- news | France 24 | 2026-12-21 | Macron calls for new force, Israeli withdrawal from Lebanon during UN peacekeeper visit | https://www.france24.com/en/middle-east/20261221-macron-in-lebanon-calls-for-new-international-force-for-southern-lebanon
 - news | France 24 | 2026-12-21 | Benin footballers duck for cover as bees swarm pitch | https://www.france24.com/en/africa/20261221-benin-footballers-duck-for-cover-as-bees-swarm-pitch
 - news | France 24 | 2026-12-21 | Thailand finds 240 migrants on uninhabited islands after discovery of traffickers' camp | https://www.france24.com/en/asia-pacific/20261221-thailand-finds-240-migrants-on-uninhabited-islands-after-discovery-of-traffickers-camp
 - news | France 24 | 2026-12-21 | Beyond Jane Austen: Rediscovering the forgotten women writers of the 19th century | https://www.france24.com/en/beyond-jane-austen-rediscovering-the-forgotten-women-writers-of-the-19th-century
@@ -38,9 +43,11 @@
 - news | France 24 | 2026-12-21 | ECB warns people to keep emergency cash at home as cyberattacks surge | https://www.france24.com/en/business/20261221-ecb-warns-people-to-keep-emergency-cash-at-home-as-cyberattacks-surge
 - news | France 24 | 2026-12-21 | 🔴 Security Council picks Guyana's Catherine Pollard as interim UN secretary-general | https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief
 - news | France 24 | 2026-12-21 | South Africa border plans take shape | https://www.france24.com/en/south-africa-border-plans-take-shape
+- news | France 24 | 2026-12-21 | French hard left, far right protest at being kept in the dark about alleged terror plot | https://www.france24.com/en/france/20261221-french-hard-left-far-right-protest-at-being-kept-in-the-dark-about-alleged-terror-plot
 - news | New York Times World | 2026-12-21 | Israel Boosts Security Around Minister Amid Right-Wing Protests | https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html
 - news | New York Times World | 2026-12-21 | United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms | https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html
 - news | New York Times World | 2026-12-21 | America’s New Grip on Cuba | https://www.nytimes.com/2026/12/21/world/cuba-us-fuel-openai.html
+- news | New York Times World | 2026-12-21 | Sture Bergwall Confessed to 39 Murders. But Did He Commit Them? | https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html
 - news | The Guardian World | 2026-12-21 | EU and UK agree to suspend tariffs on each other’s EV exports | https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit
 - news | The Guardian World | 2026-12-21 | Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’ | https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests
 - news | The Guardian World | 2026-12-21 | Imperial Brands can afford to tell bidders to cough up a proper price or go away | Nils Pratley | https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/21/imperial-brands-can-afford-to-tell-bidders-to-cough-up-a-proper-price-or-go-away
@@ -50,9 +57,11 @@
 - news | The Guardian World | 2026-12-21 | Cambridge University asks chancellor Chris Smith to ‘step back from all official duties’ | https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties
 - news | The Guardian World | 2026-12-21 | Sydney woman charged with domestic violence murder over death of one-year-old | https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb
 - news | The Guardian World | 2026-12-21 | Swans players foreshadow defamation against lawyers of women accusing them of sexual assault | https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb
+- news | The Guardian World | 2026-12-21 | Inspectors had already shut two rides at Glasgow funfair where woman was badly injured | https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival
 - official | UN News | 2026-12-20 | ‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo | https://news.un.org/feed/view/en/story/2026/12/1169037
 - official | UN News | 2026-12-21 | Security Council recommends Catherine Pollard as Caretaker UN Secretary-General | https://news.un.org/feed/view/en/story/2026/12/1169042
 - official | UN News | 2026-12-21 | ‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon | https://news.un.org/feed/view/en/story/2026/12/1169041
 - official | UN News | 2026-12-21 | Famine projected in three areas of South Sudan by March | https://news.un.org/feed/view/en/story/2026/12/1169040
 - official | UN News | 2026-12-21 | Security Council LIVE: Drones, displacement and a widening war in Sudan | https://news.un.org/feed/view/en/story/2026/12/1169038
 - official | UN News | 2026-12-21 | More than a game: How basketball is helping young people find hope, belonging and a future | https://news.un.org/feed/view/en/story/2026/12/1169036
+- official | UN News | 2026-12-21 | World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China | https://news.un.org/feed/view/en/story/2026/12/1169043

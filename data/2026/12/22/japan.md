@@ -1,4 +1,4 @@
-# japan — 2026-12-22 (Tokyo) — 39 items
+# japan — 2026-12-22 (Tokyo) — 41 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-21 | New Israeli PM seeks to show Trump he's the right kind of ally | https://japantoday.com/category/world/new-israeli-pm-seeks-to-show-trump-he%27s-the-right-kind-of-ally
@@ -29,6 +29,7 @@
 - news | Japan Today | 2026-12-21 | Japan lifts evacuation orders for 2 more districts in Fukushima town | https://japantoday.com/category/national/japan-lifts-evacuation-orders-for-2-more-districts-in-fukushima-town
 - news | Japan Today | 2026-12-21 | Record 321 teachers in Japan punished in FY2025 for sexual misconduct | https://japantoday.com/category/national/record-321-teachers-in-japan-punished-in-fy-2025-for-sexual-misconduct
 - news | Japan Today | 2026-12-21 | High school employee gets 18 months over hamster killing | https://japantoday.com/category/crime/japanese-high-school-employee-gets-18-months-over-hamster-killing
+- news | Japan Today | 2026-12-21 | 2 alleged members of ShinyHunters hacking group charged with ransom plot against companies | https://japantoday.com/category/world/2-alleged-members-of-shinyhunters-hacking-group-charged-with-ransom-plot-against-companies
 - news | Nikkei Asia |  | BYD brings Shark hybrid pickup to China to rekindle domestic sales | https://asia.nikkei.com/spotlight/electric-cars-in-china/byd-brings-shark-hybrid-pickup-to-china-to-rekindle-domestic-sales
 - news | Nikkei Asia |  | Vietnam's rise and food heritage fuel surge in fine dining | https://asia.nikkei.com/spotlight/asean-money/vietnam-s-rise-and-food-heritage-fuel-surge-in-fine-dining
 - news | Nikkei Asia |  | Japan's defense billions buy less than you might think | https://asia.nikkei.com/opinion/japan-s-defense-billions-buy-less-than-you-might-think
@@ -40,3 +41,4 @@
 - news | Nikkei Asia |  | JCB and Google team on AI-powered shopping in Japan | https://asia.nikkei.com/business/technology/artificial-intelligence/jcb-and-google-team-on-ai-powered-shopping-in-japan
 - news | Nikkei Asia |  | Copper prices caught in tug of war between AI jitters and tight supply | https://asia.nikkei.com/business/markets/commodities/copper-prices-caught-in-tug-of-war-between-ai-jitters-and-tight-supply
 - news | Nikkei Asia |  | Sony abandons offer for lens maker Tamron in strategy rethink | https://asia.nikkei.com/business/business-deals/sony-abandons-offer-for-lens-maker-tamron-in-strategy-rethink
+- news | Nikkei Asia |  | US Congress passes sweeping controls on chip exports to China | https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china

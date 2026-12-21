@@ -1,4 +1,4 @@
-# tech — 2026-12-22 (Tokyo) — 69 items
+# tech — 2026-12-22 (Tokyo) — 77 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-21 | Years of Flock data is slated for deletion | https://www.404media.co/years-of-flock-data-is-slated-for-deletion/
@@ -10,15 +10,19 @@
 - news | Ars Technica | 2026-12-21 | Robots build solar farms as US solar power growth faces labor shortage | https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/
 - news | Ars Technica | 2026-12-21 | When AI can outthink us, what still makes humans special? | https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/
 - news | Ars Technica | 2026-12-21 | Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie | https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/
+- news | Ars Technica | 2026-12-21 | Vibe coders take on Strava's $80 "Year in Sport" paywall | https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/
+- news | Ars Technica | 2026-12-21 | EFF's new browser extension strips Google and Bing down to Just the Links | https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/
 - news | Hacker News (200+ points) | 2026-12-21 | Brain adapts to robotic 'Third Thumb' almost instantly, study finds | https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds
 - news | Hacker News (200+ points) | 2026-12-21 | GPT‑Ada helps physicists make progress on decades-old problems | https://openai.com/index/gpt-ada-physics/
 - news | Hacker News (200+ points) | 2026-12-21 | OpenAI Voyager | https://openai.com/index/voyager/
 - news | Hacker News (200+ points) | 2026-12-21 | Darktable 5.8.0 | https://www.darktable.org/2026/12/darktable-5.8.0-released/
+- news | Hacker News (200+ points) | 2026-12-21 | The Anti-Singularity | https://www.math.columbia.edu/~woit/wordpress/?p=16057
 - news | Hacker News (200+ points) | 2026-12-21 | 4k malicious agent skills on skills.sh deliver a Windows infostealer | https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/
 - news | Hacker News (200+ points) | 2026-12-21 | Pi Roam | https://pi.dev/roam
 - news | Hacker News (200+ points) | 2026-12-21 | Google Antigravity on Android and iOS | https://antigravity.google/blog/antigravity-mobile/
 - news | Hacker News (200+ points) | 2026-12-21 | There's currently no reason to use Fable 5.2 or Opus 5.5 | https://micjm.com/blog/fable-5-2-and-opus-5-5/
 - news | Hacker News (200+ points) | 2026-12-21 | Opus 5.6 and Sonnet 5.6 | https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+- news | Hacker News (200+ points) | 2026-12-21 | Don't cancel your subscriptions, open-source your traces | https://www.jonat.li/writing/share-your-traces
 - blog | Hugging Face blog | 2026-12-21 | From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano | https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck
 - blog | Hugging Face blog | 2026-12-21 | Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters | https://huggingface.co/blog/LiquidAI/lfm3-dflash2
 - news | IEEE Spectrum | 2026-12-21 | China’s Memory-Chip Makers Will Take on the World in 2027 | https://spectrum.ieee.org/chinese-memory-industry
@@ -38,6 +42,7 @@
 - news | TechCrunch | 2026-12-21 | OpenAI is loosening restrictions on its models for cybersecurity pros | https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/
 - news | TechCrunch | 2026-12-21 | Less diligence, smaller stakes — how VC has changed in the last decade | https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/
 - news | TechCrunch | 2026-12-21 | This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory | https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/
+- news | TechCrunch | 2026-12-21 | Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it | https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/
 - news | Techmeme | 2026-12-21 | Breaking: Amazon strikes AI shopping deal with Instinct (Jason Del Rey/The Aisle) | https://www.techmeme.com/261221/p27#a261221p27
 - news | Techmeme | 2026-12-21 | OpenAI says GPT-Ada scored 37.1 on GDPx's chip design tests vs. 15.6 for Claude Fable 5.2 and topped Higgsfield's new code-to-video benchmark (OpenAI) | https://www.techmeme.com/261221/p28#a261221p28
 - news | Techmeme | 2026-12-21 | The FCC says AT&T has agreed to invest $75M in new cybersecurity enhancements and pay $15M to US Treasury to resolve a probe into its 2024 data breach (David Shepardson/Reuters) | https://www.techmeme.com/261221/p29#a261221p29
@@ -53,6 +58,8 @@
 - news | Techmeme | 2026-12-21 | Meta launches Muse Network, letting users' Muse agents work with those of family, friends, and colleagues to compare calendars, coordinate plans, and more (Meta Newsroom) | https://www.techmeme.com/261221/p39#a261221p39
 - news | Techmeme | 2026-12-21 | Anthropic says it delayed Opus 5.6 to strengthen biology safeguards; it will reroute some bio, cyber, cryptography, and LLM pretraining requests to older models (Radhika Rajkumar/ZDNET) | https://www.techmeme.com/261221/p40#a261221p40
 - news | Techmeme | 2026-12-21 | OpenAI releases GPT-6.2 Cyber to select Daybreak customers, calling it its strongest model for finding exploits and patching bugs, even without source code (OpenAI) | https://www.techmeme.com/261221/p41#a261221p41
+- news | Techmeme | 2026-12-21 | House votes 331-0 to pass a chip export control package with AI Overwatch, MATCH, and Chip Security acts, sending it to Trump after unanimous Senate approval (Justin Papp/CNBC) | https://www.techmeme.com/261221/p42#a261221p42
+- news | Techmeme | 2026-12-21 | Elon Musk confirms that X removed view counts from posts in its main feed and plans to remove "all engagement metrics" from the feed to reduce "pixel noise" (Kevin Dolak/The Hollywood Reporter) | https://www.techmeme.com/261221/p43#a261221p43
 - news | The Register | 2026-12-21 | Failed December update install? Microsoft suggests the nuclear option: reinstall Windows | https://www.theregister.com/os-platforms/2026/12/21/failed-december-update-install-microsoft-suggests-the-nuclear-option-reinstall-windows/5317933
 - news | The Register | 2026-12-21 | Why longer lifecycles, not bigger budgets, are the answer to rising infrastructure hardware costs | https://www.theregister.com/storage/2026/12/21/sponsored-why-longer-lifecycles-not-bigger-budgets-are-the-answer-to-rising-infrastructure-hardware-costs/5317236
 - news | The Register | 2026-12-21 | Chip industry raking in cash ... for now, thanks to AI. But the future looks uncertain | https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945
@@ -70,3 +77,4 @@
 - news | Wired | 2026-12-21 | Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed | https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/
 - news | Wired | 2026-12-21 | A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance | https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/
 - news | Wired | 2026-12-21 | The 13 Best Gifts for the Techie in Your Life (2026) | https://www.wired.com/story/best-tech-gifts-2026/
+- news | Wired | 2026-12-21 | Congress Just Took the AI Chip War Against China Into Its Own Hands | https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/

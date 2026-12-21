@@ -1,4 +1,4 @@
-# music — 2026-12-22 (Tokyo) — 73 items
+# music — 2026-12-22 (Tokyo) — 76 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-21 | Hookpad 3 brings Hooktheory’s chord and melody editor to your DAW | https://bedroomproducersblog.com/2026/12/21/hookpad-3-hooktheory/
@@ -52,6 +52,9 @@
 - news | KVR new plugins & apps | 2026-12-21 | Neptune Atlantic Audio PLIMSOLL | https://www.kvraudio.com/product/plimsoll-by-neptune-atlantic-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42870
 - news | KVR new plugins & apps | 2026-12-21 | MaGeSY DSP ENGiNEER Sony PCM-7030 DAT Digital Tape Recorder | https://www.kvraudio.com/product/sony-pcm-7030-dat-digital-tape-recorder-by-magesy-dsp-engineer?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42871
 - news | KVR new plugins & apps | 2026-12-21 | Lemus ka-drums-100 | https://www.kvraudio.com/product/ka-drums-100-by-lemus?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42872
+- news | KVR new plugins & apps | 2026-12-21 | Red Mirror Audio COVEN | https://www.kvraudio.com/product/coven-by-red-mirror-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42873
+- news | KVR new plugins & apps | 2026-12-21 | JAS-I Insectal | https://www.kvraudio.com/product/insectal-by-jas-i?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42874
+- news | KVR new plugins & apps | 2026-12-21 | SOUNDSLANKA MIDIHIT | https://www.kvraudio.com/product/midihit-by-soundslanka?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42875
 - news | MusicRadar | 2026-12-21 | “Not sure how that happened!": King Gizzard on their encounter with singles chart success | https://www.musicradar.com/artists/singles-albums/its-interesting-to-do-something-that-is-so-straight-up-mainstream-king-gizzard-and-the-lizard-wizard-on-their-encounter-with-singles-chart-success
 - news | MusicRadar | 2026-12-21 | We speak to The Smiths’ producer Stephen Street and learn how their most beloved song came to be | https://www.musicradar.com/artists/best-of-2026-i-find-it-amazing-that-people-are-singing-along-in-such-a-celebratory-way-about-being-involved-in-a-car-crash-we-speak-to-the-smiths-producer-stephen-street-and-learn-how-their-most-beloved-song-came-to-be-clone
 - news | MusicRadar | 2026-12-21 | The 20 best Christmas songs ever | https://www.musicradar.com/music-industry/the-20-best-christmas-songs-ever
