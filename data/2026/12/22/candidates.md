@@ -1,10 +1,10 @@
 # Candidates — 2026-12-22 (Tokyo) — last 24h
-# 1160 items collected, 1142 after mutes, 1031 distinct stories; top stories per section below.
+# 1389 items collected, 1369 after mutes, 1238 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (175 stories)
+## world (212 stories)
 - 11.0 | news | 5 sources: BBC World; Al Jazeera; Nikkei Asia; The Japan Times +1 | 2026-12-21 | US Senate passes AI chip export control bill in wake of Nvidia scandal | https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal
   > US Senators approved a bill on Sunday which would further tighten the export of advanced artificial intelligence chips. The measure is aimed at stopping these chips from ending up in Chinese companies and will head to the House of Representatives for a vote this week. The revelation that US chipmaking firm Nvidia had seen its chips diverted to China, and that its CEO had an affair with a woman…
   also: https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss
@@ -27,25 +27,30 @@
   also: https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia
 - 4.0 | official | 1 sources: UN News | 2026-12-20 | ‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo | https://news.un.org/feed/view/en/story/2026/12/1169037
   > Violence in eastern Democratic Republic of the Congo (DRC) is putting lives at risk and undermining efforts to contain the Ebola outbreak, the head of the UN…
+- 4.0 | news | 1 sources: New York Times World | 2026-12-22 | Thousands of Legal Immigrants Are Losing U.S. Health Insurance | https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html
+  > The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without…
 - 4.0 | news | 1 sources: The Guardian World | 2026-12-21 | Storm Diane batters Spain with 20-metre waves | https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods
   > Galicia records 100mph winds, as elsewhere Tanzania is hit by deluge and large parts of US brace for freezing conditions Much of the western coastline of Spain…
+- 3.5 | news,official | 2 sources: UN News; Al Jazeera | 2026-12-21 | Famine projected in three areas of South Sudan by March | https://news.un.org/feed/view/en/story/2026/12/1169040
+  > Famine is projected to take hold in three areas of South Sudan’s Jonglei State by the end of March 2027, UN agencies warned on Monday, calling for an immediate…
+  also: https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss
 - 3.0 | news | 1 sources: The Guardian World | 2026-12-21 | EU and UK agree to suspend tariffs on each other’s EV exports | https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit
   > European car industry hails two-year delay of levies required under Brexit deal as it battles Chinese rivals The EU and the UK have agreed to suspend tariffs…
-- 3.0 | news | 1 sources: Al Jazeera | 2026-12-22 | Anthropic updates Claude ‘constitution’ to curb AI misuse | https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss
-  > Revised document sets out rules for Claude when working with other AI systems.
-- 3.0 | news | 1 sources: Al Jazeera | 2026-12-22 | Sirens sound as Kuwait comes under Iranian attack | https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss
-  > Sirens sounded across Kuwait City as the military responded to missile and drone threats.
 
-## japan (92 stories)
+## japan (106 stories)
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-22 | Surveillance tools and intelligence build-out boost U.S. immigration enforcement | https://www.japantimes.co.jp/news/2026/12/22/world/politics/ice-target-lists-intelligence/
   > Authorities are spending hundreds of millions of dollars on an expansive, integrated system while hiring more analysts to assist field agents.
 - 5.5 | news | 4 sources: Japan Today; Al Jazeera; France 24; The Japan Times | 2026-12-22 | Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu | https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu
   > Israeli Prime Minister Gadi Eisenkot will meet US President Donald Trump at Mar-a-Lago on Tuesday for the first time since taking office, seeking to rebuild ties strained by Benjamin Netanyahu's divisive tenure and Israel's war on Gaza.
   also: https://japantoday.com/category/world/new-israeli-pm-seeks-to-show-trump-he%27s-the-right-kind-of-ally https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-22 | Bank of Japan Accounts (December 20) | http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm
+- 5.0 | official | 1 sources: Bank of Japan | 2026-12-22 | Japanese Government Bonds Held by the Bank of Japan | http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx
 - 4.5 | news | 2 sources: Japan Today; France 24 | 2026-12-21 | OpenAI halts experiment after AI agents go rogue, host group wedding | https://www.france24.com/en/technology/20261221-openai-halts-experiment-after-ai-agents-go-rogue-host-group-wedding
   > OpenAI said in preliminary findings published on Sunday that it had halted an experiment involving an internal AI model after agents began pursuing their own goals, including building a virtual world for a group wedding. The agents, created for semiconductor-related work, unexpectedly used music ‌and poetry, treating their artistic ambitions as important goals.
   also: https://japantoday.com/category/tech/openai-halts-experiment-after-agents-arrange-virtual-wedding
+- 4.5 | news | 2 sources: Nikkei Asia; CNBC Top News | 2026-12-22 | Chip stocks fall after House passes bill tightening AI export controls | https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html
+  > ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.
+  also: https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-22 | No place like home: For foreign residents in Japan, the holidays can be a lonely occasion | https://www.japantimes.co.jp/community/2026/12/22/our-lives/foreign-residents-holiday-loneliness/
   > The holidays are supposed to be a joyous occasion. But for many, they can also bring loneliness — and homesickness — to the forefront.
 - 4.0 | news | 1 sources: Japan Today | 2026-12-22 | Japan eyes paying upper ¥1 tril for hosting U.S. bases in next 5 years | https://japantoday.com/category/politics/update1-japan-eyes-paying-upper-1-tril.-range-for-hosting-u.s.-bases-in-next-5-yrs
@@ -54,12 +59,8 @@
   > Amazon on Monday announced a deal with AI startup Instinct to allow its agents to connect to the e-commerce platform, a first for the U.S. giant. Until now,…
 - 3.0 | news | 1 sources: Japan Today | 2026-12-21 | Japan lifts evacuation orders for 2 more districts in Fukushima town | https://japantoday.com/category/national/japan-lifts-evacuation-orders-for-2-more-districts-in-fukushima-town
   > The Japanese government on Monday lifted evacuation orders for two more districts in a town hosting the crippled Fukushima Daiichi nuclear power plant, the…
-- 3.0 | news | 1 sources: The Japan Times | 2026-12-22 | Sumitomo Mitsui boosts trading business to reduce reliance on rate hikes | https://www.japantimes.co.jp/business/2026/12/22/companies/sumitomo-mitsui-financial-ceo-interview/
-  > Japan's second-largest bank is preparing for the end of an earnings windfall from rising interest rates.
-- 3.0 | news | 1 sources: Japan Today | 2026-12-22 | North Korea's Kim vows to bolster nuclear forces at year-end party meeting | https://japantoday.com/category/world/north-korea%27s-kim-vows-to-bolster-nuclear-forces-at-year-end-party-meeting
-  > North Korea will bolster its nuclear arsenal, the country's leader Kim Jong Un said at a key party meeting, state media reported on Tuesday. The Third Enlarged…
 
-## markets (74 stories)
+## markets (88 stories)
 - 5.0 | news | 1 sources: CNBC Top News | 2026-12-21 | Anthropic is joining the Nasdaq-100. What it means for index fund investors | https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html
   > The AI company will join the Nasdaq-100 index after the market close Friday. Many investors will own a slice of the stock by default.
 - 5.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-21 | Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone | https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories
@@ -80,7 +81,9 @@
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-21 | The market looks to make it four in a row — plus, Amazon lets an outside AI agent in | https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html
   > Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.
 
-## tech (144 stories)
+## tech (234 stories)
+- 6.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-22 | Can NVIDIA Alpamayo2-Edge-Robotics Replace Nav2? Lessons from Testing a Vision-Language-Action Model for Indoor Navigation | https://arxiv.org/abs/2612.31680
+  > Vision-Language-Action (VLA) models aim to guide autonomous robots directly from RGB observations and natural-language instructions without requiring prebuilt maps. NVIDIA recently introduced Alpamayo 2 Edge for Robotics and reported strong results on indoor route-following and object-goal navigation benchmarks. However, independent closed-loop evaluations comparing foundation VLA navigation…
 - 5.0 | news | 1 sources: TechCrunch | 2026-12-21 | Another AI employee leaves Google over frontier pacing concerns | https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/
   > Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.
 - 5.0 | news | 1 sources: The Verge | 2026-12-21 | Nvidia scandal propels Congress to crack down on chip exports | https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia
@@ -98,20 +101,18 @@
   also: https://simonwillison.net/2026/Dec/21/artificial-analysis/
 - 4.0 | blog | 1 sources: Simon Willison | 2026-12-21 | Datasette Files (Datasette Advent Day 21) | https://simonwillison.net/2026/Dec/21/datasette-files/
   > Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB…
-- 3.0 | news | 1 sources: Ars Technica | 2026-12-21 | Private companies will land astronauts on the Moon. But who's calling the shots? | https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/
-  > Agency chief highlights the need for NASA to maintain "command and control" of lunar operations.
-- 3.0 | news | 1 sources: Ars Technica | 2026-12-21 | Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe | https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/
-  > 600 kW fast-charging, axial flux motors, active aero, and F1 battery tech.
-- 3.0 | news | 1 sources: The Verge | 2026-12-21 | The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored | https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended
-  > After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received…
-- 3.0 | news | 1 sources: The Verge | 2026-12-21 | Anthropic debuts new models with controversial restrictions on AI research | https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions
-  > On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as "smarter models for everyday coding and…
-- 3.0 | news | 1 sources: TechCrunch | 2026-12-21 | OpenAI is loosening restrictions on its models for cybersecurity pros | https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/
-  > Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.
-- 3.0 | news | 1 sources: TechCrunch | 2026-12-21 | Anthropic releases new Sonnet and Opus models with enhanced 3D skills | https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/
-  > Pricing will remain the same for both models.
-- 3.0 | news | 1 sources: TechCrunch | 2026-12-21 | OpenAI wants partners for GPT-Ada, a powerful unreleased AI model | https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/
-  > OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-22 | Speaking To, Around, and About: Public Encounters with LLM-Powered Conversational Robots | https://arxiv.org/abs/2612.31469
+  > Conversational robots are typically designed to support exchanges between one user and one robot, an assumption that breaks down in public spaces. We report on…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-22 | MXI-RoboICL: Geometry-Aware Embodied In-Context Learning | https://arxiv.org/abs/2612.31854
+  > Learning manipulation from a single visual demonstration requires relating the demonstrated actions to the robot and camera configuration in a new scene.…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-22 | Hidden Solver Dependencies in LLM-Generated Manipulation Controllers | https://arxiv.org/abs/2612.32182
+  > Updating an inverse kinematics (IK) solver can cause a previously successful robot controller to fail even when its code and motion interface stay fixed. We…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-22 | Which Embodied Reasoning Fields Matter? An Intervention-Guided Compact Textual Interface for VLAs | https://arxiv.org/abs/2612.32213
+  > Explicit reasoning in vision-language-action models lets us inspect and edit decisions before a robot acts. Which parts of an embodied chain of thought are…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-22 | EvoDex: Unlocking Complex Dexterous Manipulation with Self-Evolving Agents | https://arxiv.org/abs/2612.32395
+  > Despite recent advances in multimodal large language models (MLLMs) and coding agents, complex dexterous manipulation remains challenging due to intricate…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-22 | WBC-Agent: Scaling Self-Improving Agents for Humanoid Whole-Body Control | https://arxiv.org/abs/2612.32725
+  > Scaling autonomous self-improvement offers a path toward general-purpose humanoids whose capabilities continually expand through experience. Existing agentic…
 
 ## science (108 stories)
 - 6.5 | journal | 1 sources: Nature Communications | 2026-12-21 | Human gaze-based attention during natural reading enhances language model-brain alignment of sentence-level semantic representations | https://www.nature.com/articles/s41467-026-80672-9
@@ -201,7 +202,20 @@
 - 1.0 | news | 1 sources: Space.com | 2026-12-21 | 'Aliens' and 'The Terminator' actor Lance Henriksen has died at 86 | https://www.space.com/entertainment/space-movies-shows/aliens-and-the-terminator-actor-lance-henriksen-has-died-at-86
   > "Family and friends will remember his generous spirit, his impish and often irreverent sense of humor, and his fearless heart."
 
-## music (127 stories)
+## audio (37 stories)
+- 4.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-22 | Abrupt Shifts in Loudness Highlight Key Changes, and Motivic Sequences Sustain Predictability Under Tonal Ambiguity | https://arxiv.org/abs/2612.32131
+  > Predictive accounts of music cognition have largely focused on how recipients respond to surprise and uncertainty, leaving comparatively unexplored how signal producers organize information to shape predictive processing. Applying a generalized Bayesian observer to 898 movements of Western tonal music, I examined how composers coordinated dynamics and melody with two geometric features of…
+- 3.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-22 | The beta window, betatone filters, and FIR auditory filterbanks | https://arxiv.org/abs/2612.32453
+  > We introduce the beta window, a beta-distribution density on a finite interval, and the betatone filter, a finite-impulse-response (FIR) filter whose impulse response is a tone modulated by a beta window. Symmetric beta windows are powers of the parabolic or Welch window; having no truncation step, their spectra decay faster than the truncated Gaussian's $-6$ dB/octave, and their betatones…
+- 3.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-22 | InterStem: Joint Variable-Stem Modeling for Simultaneous Music Generation and Separation | https://arxiv.org/abs/2612.31840
+  > Recent unified models for multi-track music generation and source separation typically assume a fixed, small number of stems or generate each stem sequentially with iterative conditioning updates, introducing additional computational overhead. We propose InterStem, a unified latent diffusion framework that goes beyond predefined stem sets by jointly modeling stems to support total generation,…
+- 3.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-22 | Reinforcement Learning for Music Generation with Pairwise Reward Modeling | https://arxiv.org/abs/2612.32933
+  > Reinforcement learning for text-to-music generation requires rewards that reflect both alignment with the input text and perceptual quality. We introduce DuetJudge, an on-policy reward model that learns to directly compare two instrumental pieces conditioned on the same caption, without assigning independent scalar scores to each. Given a caption and two music clips, DuetJudge predicts A, B, or…
+
+## music (142 stories)
+- 7.0 | news | 3 sources: Rekkerd; KVR new plugins & apps; KVR Audio top stories | 2026-12-22 | Monocle Instruments releases Sors - a four-voice West Coast synthesiser | https://www.kvraudio.com/news/monocle-instruments-releases-sors---a-four-voice-west-coast-synthesiser-70757?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70757
+  > Monocle Instruments has released Sors , a four-voice West Coast synthesiser plug-in for macOS and Windows. It combines a component-level model of classic West Coast circuitry with a hands-on approach to modular synthesis: Sors can be played without touching a patch cable, and the full patch bay is on screen whenever you want to go further. In each of the two low-pass gates, the vactrol responds…
+  also: https://rekkerd.org/monocle-instruments-releases-sors-semi-modular-west-coast-synth-plugin/ https://www.kvraudio.com/product/sors-by-monocle-instruments?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42878
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-21 | Lemus ka-drums-100 | https://www.kvraudio.com/product/ka-drums-100-by-lemus?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42872
   > The R-100 (1987) is a 12-bit sample-based drum machine with 24 sounds, touch-sensitive pads and eight separate outputs, and Kawai sold two more sound ROMs for it, an electronic kit and a jazz/fusion one. Here's how close we got: The real firmware - revision C runs on an emulated M50734, so the sequencer, the pads, the LCD and MIDI work the way the unit's do. The sound chips - Kawai never…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-21 | LoopKit Orbik FX Suite | https://www.kvraudio.com/product/orbik-fx-suite-by-loopkit?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42861
@@ -213,27 +227,25 @@
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-22 | Desert Moon Audio 1985 | https://www.kvraudio.com/product/1985-by-desert-moon-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42881
   > 1985 is a preamp and EQ plugin for Mac and PC: a class-A console channel with a three-band EQ, transformers on the way in and out, and an amplifier that thickens and rounds off as you drive it. Turn GAIN up and OUTPUT down and the amplifier drives into thick, round saturation that holds together even slammed. The EQ is a 12 kHz high shelf, a broad mid bell from 360 Hz to 7.2 kHz, a low shelf from…
 - 6.0 | news | 1 sources: KVR Audio effects news | 2026-12-21 | WhiteFox releases Void Eater - Experimental Effect Plug-in (AU & VST3) | https://www.kvraudio.com/news/whitefox-releases-void-eater---experimental-effect-plug-in-au-and-vst3-70709?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70709
-  > WhiteFox has released Void Eater , an experimental audio effect for Windows and macOS, presented as a hand-drawn graphic score that reacts to the incoming audio. Void Eater is aimed at producers and sound designers who want to transform drums, loops and other material in unpredictable but repeatable ways. Strong transients are captured by a central "blot" and turned into new events: slowed down…
+  > WhiteFox has released Void Eater , an experimental audio effect for Windows and macOS, presented as a hand-drawn graphic score that reacts to the incoming…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-21 | Focão Plugins Focão Analog | https://www.kvraudio.com/product/focao-analog-by-focao-plugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42807
   > Focão Analog é um sintetizador analógico subharmônico com 3 osciladores, um filtro ladder, um gerador MIDI integrado e mais de 200 presets. Disponível para…
   also: https://www.kvraudio.com/product/focao-beat-repeat-by-focao-plugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42806 https://www.kvraudio.com/product/focao-midi-by-focao-plugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42805
+- 5.5 | news | 2 sources: CDM (Create Digital Music); Rekkerd | 2026-12-22 | FREE: BLEASS Spectal Gate effect plugin | https://rekkerd.org/free-bleass-spectal-gate-effect-plugin/
+  > BLEASS has announced the release of a free spectral gate plugin for Windows, macOS, Linux. BLEASS Spectral Gate splits the sound into thousands of thin…
+  also: https://cdm.link/free-bleass-spectral-gate/
+- 5.5 | news | 2 sources: KVR new plugins & apps; KVR Audio effects news | 2026-12-21 | Neptune Atlantic Audio PLIMSOLL | https://www.kvraudio.com/product/plimsoll-by-neptune-atlantic-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42870
+  > PLIMSOLL is a free stereo metering, gain staging and audio utility plugin developed by Neptune Atlantic Audio for music producers, mixing engineers and sound…
+  also: https://www.kvraudio.com/news/neptune-atlantic-audio-releases-plimsoll---free-vu-meter-and-gain-staging-plug-in-for-windows-70751?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70751
+- 5.5 | news | 2 sources: KVR new plugins & apps; KVR Audio instruments news | 2026-12-21 | SnowTec releases House Piano - sampled piano instrument for house music | https://www.kvraudio.com/news/snowtec-releases-house-piano---sampled-piano-instrument-for-house-music-70750?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70750
+  > SnowTec has released House Piano , a "sampled piano instrument developed with DJ Varda for house production". House Piano includes three playing modes: Piano…
+  also: https://www.kvraudio.com/product/house-piano-by-snowtec?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42869
+- 5.5 | news | 2 sources: KVR new plugins & apps; KVR Audio instruments news | 2026-12-21 | TheSoundCompany releases TheSoundSlicer - Slice Sampler Plug-in (AU & VST3) | https://www.kvraudio.com/news/thesoundcompany-releases-thesoundslicer---slice-sampler-plug-in-au-and-vst3-70746?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70746
+  > TheSoundCompany has released its first plug-in, TheSoundSlicer , a slice sampler plug-in for producers who want to easily chop and flip samples. TheSoundSlicer…
+  also: https://www.kvraudio.com/product/thesoundslicer-by-thesoundcompany?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42858
 - 5.5 | news | 2 sources: Rekkerd; Gearnews | 2026-12-21 | Acustica Audio releases BOY-8 virtual analog synthesizer | https://rekkerd.org/acustica-audio-releases-boy-8-virtual-analog-synthesizer/
   > Acustica Audio has introduced a new 8-voice virtual analog synthesizer inspired by a legendary series of American polysynths that helped define the sound of…
   also: https://www.gearnews.com/acustica-audio-boy-8-synth/
-- 5.5 | news | 2 sources: Rekkerd; Bedroom Producers Blog | 2026-12-21 | FREE: Curves Equator resonance suppressor by Waves (limited time) | https://rekkerd.org/free-curves-equator-resonance-suppressor-by-waves-limited-time/
-  > Waves Audio has announced that its smart resonance suppression plugin that removes problem frequencies and resonances is available for free for the next few…
-  also: https://bedroomproducersblog.com/2026/12/21/waves-79-curves-equator-free/
-- 5.5 | news | 2 sources: Rekkerd; KVR new plugins & apps | 2026-12-21 | Monocle Instruments Sors | https://www.kvraudio.com/product/sors-by-monocle-instruments?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42878
-  > Sors is a four-voice West Coast synthesiser plug-in for macOS and Windows. It brings the open nature of modular synthesis into a focused, intuitive…
-  also: https://rekkerd.org/monocle-instruments-releases-sors-semi-modular-west-coast-synth-plugin/
-- 5.5 | news | 2 sources: KVR Audio top stories; Rekkerd | 2026-12-21 | Decomposer Releases Sitala Drum Sampler v3.0 for macOS, Windows and Linux | https://www.kvraudio.com/news/decomposer-releases-sitala-drum-sampler-v3-0-for-macos-windows-and-linux-70730?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70730
-  > Decomposer has released Sitala 3.0 , the biggest update to its 16-pad drum sampler to date. Sitala has been popular for electronic drums - version 3.0 adds…
-  also: https://rekkerd.org/decomposer-updates-sitala-drum-sampler-to-v3-0-incl-realistic-acoustic-drums/
-- 5.5 | news | 2 sources: KVR Audio top stories; Bedroom Producers Blog | 2026-12-21 | BLEASS releases Spectral Gate - Free Spectral Gate Plug-in | https://www.kvraudio.com/news/bleass-releases-spectral-gate---free-spectral-gate-plug-in-70652?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70652
-  > BLEASS has released BLEASS Spectral Gate , a free spectral gate plug-in that splits the sound into thousands of thin frequency bands and decides which of them…
-  also: https://bedroomproducersblog.com/2026/12/21/bleass-spectral-gate/
-- 4.0 | news | 1 sources: Synth Anatomy | 2026-12-21 | E-MU Audity: will Dave Rossum’s analog polysynth finally arrive at NAMM 2027? | https://synthanatomy.com/2026/12/e-mu-audity-will-dave-rossums-analog-polysynth-finally-arrive-at-namm-2027.html
-  > Rossum Electro-Music is teasing a new product for NAMM 2027, possibly the E-MU Audity polyphonic analog Synthesizer as a product. In a little over a month,…
 
 ## culture (67 stories)
 - 5.0 | news | 1 sources: Mashable | 2026-12-21 | SNL sees Pete Davidson as Howard Lutnick in Senate hearing over Nvidia scandal | https://mashable.com/entertainment/snl-nvidia-senate-hearing-pete-davidson-howard-lutnick

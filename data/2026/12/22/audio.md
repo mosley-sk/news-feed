@@ -1,0 +1,40 @@
+# audio — 2026-12-22 (Tokyo) — 37 items
+# kind | source | published | title | link
+
+- preprint | arXiv cs.SD (sound) | 2026-12-22 | Abrupt Shifts in Loudness Highlight Key Changes, and Motivic Sequences Sustain Predictability Under Tonal Ambiguity | https://arxiv.org/abs/2612.32131
+- preprint | arXiv cs.SD (sound) | 2026-12-22 | Inverse Estimation of Speed of Sound using Physics-Informed Neural Networks and Linearized Euler Equations | https://arxiv.org/abs/2612.32367
+- preprint | arXiv cs.SD (sound) | 2026-12-22 | Measurement-Driven Acoustic Holography via Virtual-Plane Transmission Mapping | https://arxiv.org/abs/2612.32400
+- preprint | arXiv cs.SD (sound) | 2026-12-22 | MUUNE: Towards Fine-Grained Full-Song Music Retrieval with Multimodal Large Language Models | https://arxiv.org/abs/2612.33049
+- preprint | arXiv cs.SD (sound) | 2026-12-22 | PATHOS-TTS: Path-Specific Causal Emotion Editing Through Instruction Planning and Native Acoustic Conditioning | https://arxiv.org/abs/2612.33294
+- preprint | arXiv cs.SD (sound) | 2026-12-22 | TS-Encoder: Target-Speaker-Aware Speech Encoding for Speech LLMs in Overlapping Speech | https://arxiv.org/abs/2612.33382
+- preprint | arXiv cs.SD (sound) | 2026-12-22 | The ICASSP 2027 Audio Editing Challenge: An Overview | https://arxiv.org/abs/2612.33900
+- preprint | arXiv cs.SD (sound) | 2026-12-22 | File Invariance: A False-Positive Audit of AI-Music Detectors | https://arxiv.org/abs/2612.33975
+- preprint | arXiv cs.SD (sound) | 2026-12-22 | MuseGran: Multi-Granularity Conditioning with Music-Aware Position Encoding for Long-Form Music Generation | https://arxiv.org/abs/2612.34273
+- preprint | arXiv cs.SD (sound) | 2026-12-22 | Repulsive Guidance for Memorization Mitigation in Text-to-Music Diffusion Models | https://arxiv.org/abs/2612.34278
+- preprint | arXiv cs.SD (sound) | 2026-12-22 | AnchorFV: Training-free anchor consistency for face-voice association across languages and gender | https://arxiv.org/abs/2612.34493
+- preprint | arXiv cs.SD (sound) | 2026-12-22 | Pretraining-free End-to-End Blind Guitar Effect Cloning via Hyper-Networks | https://arxiv.org/abs/2612.34637
+- preprint | arXiv cs.SD (sound) | 2026-12-22 | Which Partials Move: A 12-TET Pull Above the Band Edge of a Neural Codec Decoder | https://arxiv.org/abs/2612.34640
+- preprint | arXiv cs.SD (sound) | 2026-12-22 | Dance Like Nobody's Listening: Wrong-Music Controls for the Beat Alignment Score | https://arxiv.org/abs/2612.35127
+- preprint | arXiv cs.SD (sound) | 2026-12-22 | MultiEmoTalk: Disentangling Articulation and Emotion for Multilingual Emotional 3D Talking Head Generation | https://arxiv.org/abs/2612.31699
+- preprint | arXiv cs.SD (sound) | 2026-12-22 | Optical Music Recognition of Lead Sheets Using the New SheetSage-OMR Dataset | https://arxiv.org/abs/2612.32153
+- preprint | arXiv cs.SD (sound) | 2026-12-22 | Emergence and Amplification of Motivic Recurrence in Self-Supervised Full-Length Music Generation | https://arxiv.org/abs/2612.32652
+- preprint | arXiv cs.SD (sound) | 2026-12-22 | ConvSeqBoost: A CNN-LSTM-AdaBoost Framework for Binary Respiratory Diagnosis-Label Prediction and Shortcut Auditing on ICBHI 2017 | https://arxiv.org/abs/2612.33288
+- preprint | arXiv cs.SD (sound) | 2026-12-22 | Pre-Bottleneck Speaker Features with Face-Supervised LoRA for Face-Voice Association | https://arxiv.org/abs/2612.33316
+- preprint | arXiv cs.SD (sound) | 2026-12-22 | GeneralMark: Residual-Guided Temporal Representation Learning for Generalized Audio Watermark Attribution | https://arxiv.org/abs/2612.33448
+- preprint | arXiv cs.SD (sound) | 2026-12-22 | Estimating detection spaces using reciprocity for passive acoustic monitoring of birds in mountainous terrains | https://arxiv.org/abs/2612.33693
+- preprint | arXiv cs.SD (sound) | 2026-12-22 | Barycentric Prototype Learning for Multilingual EEG Speech Decoding | https://arxiv.org/abs/2612.33839
+- preprint | arXiv cs.SD (sound) | 2026-12-22 | DragAV: Motion-Controllable Joint Audio-Video Generation | https://arxiv.org/abs/2612.34078
+- preprint | arXiv cs.SD (sound) | 2026-12-22 | The Cost of Sounding Different: Accent Bias in Audio Language Models | https://arxiv.org/abs/2612.35377
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-22 | Predicting Perceived Voice Attributes from 8.5 Million Crowd Ratings: Label Reliability, What Limits the Model, and Transfer to Public Speech | https://arxiv.org/abs/2612.32027
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-22 | The beta window, betatone filters, and FIR auditory filterbanks | https://arxiv.org/abs/2612.32453
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-22 | RAFT-Edit: Relative-Attribute Rectified Flow for Static Speaker Trait Editing | https://arxiv.org/abs/2612.33701
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-22 | FlowVQ: A Flow-based Speech Quantification and Reconstruction Method for Neural Codec in Speech Communication | https://arxiv.org/abs/2612.34177
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-22 | SLS: Structured Local Supervision for Fine-Grained Speech-Text Alignment | https://arxiv.org/abs/2612.34272
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-22 | Vibration-Based Recognition of Fingertip Contact Combinations on a Laptop Using a Single Exciter | https://arxiv.org/abs/2612.31703
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-22 | InterStem: Joint Variable-Stem Modeling for Simultaneous Music Generation and Separation | https://arxiv.org/abs/2612.31840
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-22 | Robustness After Specialization: Installing Adversarial Robustness in Speech Foundation Model Descendants | https://arxiv.org/abs/2612.32518
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-22 | Reinforcement Learning for Music Generation with Pairwise Reward Modeling | https://arxiv.org/abs/2612.32933
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-22 | Wren: A 22k-Parameter Intelligibility Gate for Always-On Wearable Audio on a Microcontroller | https://arxiv.org/abs/2612.33478
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-22 | Encode, Mix, then Read: An Adapted Token-Pruning Strategy for Encoder-Free Omnimodal LLMs | https://arxiv.org/abs/2612.33695
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-22 | FocusMe: Bone-Conduction-Guided Speech Enhancement in Challenging Acoustic Scenarios | https://arxiv.org/abs/2612.34137
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-22 | SPAR: Selective and Proactive RAG for Low-Latency Streaming SpeechLLMs | https://arxiv.org/abs/2612.35317

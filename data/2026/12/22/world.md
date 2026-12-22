@@ -1,4 +1,4 @@
-# world — 2026-12-22 (Tokyo) — 117 items
+# world — 2026-12-22 (Tokyo) — 162 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-21 | Russia rejects links to Serbia blast as EU investigators launch probe | https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss
@@ -52,16 +52,35 @@
 - news | Al Jazeera | 2026-12-22 | Why cleaning human waste in Pakistan is a question of caste | https://www.aljazeera.com/video/newsfeed/2026/12/22/why-cleaning-human-waste-in-pakistan-is-a-question-of-caste?traffic_source=rss
 - news | Al Jazeera | 2026-12-22 | Are Israel’s far-right media outlets and Nation State Law under attack? | https://www.aljazeera.com/news/2026/12/22/are-israels-far-right-media-outlets-and-nation-state-law-under-attack?traffic_source=rss
 - news | Al Jazeera | 2026-12-22 | As the AfD enters power, some in eastern Germany organise to resist | https://www.aljazeera.com/news/2026/12/22/as-the-afd-enters-power-some-in-eastern-germany-organise-to-resist?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Famine to hit several areas of South Sudan imminently, experts warn | https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | MERS cases confirmed in China: Here’s what you need to know | https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site | https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | The German government risks losing the public on foreign policy | https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine | https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Who is Catherine Pollard, the interim UN chief, and what happens next? | https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US | https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Canadian firm declares force majeure at Pakistan mine after deadly attack | https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Argentina court to announce verdict in trial over Maradona’s 2020 death | https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Iran to refer UAE to UN Security Council over official’s claim on strikes | https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Is Japan’s $410bn defence overhaul aimed at countering China? | https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Iran blames US for Iraq strike that killed three Iranians and an Iraqi | https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss
 - news | BBC Asia | 2026-12-22 | Man sentenced to jail in Japan after killing hamsters for 'crush videos' | https://www.bbc.co.uk/news/articles/c6kggmmjzrkdo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-21 | Greenland's PM says plan made in case he was seized by US | https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-21 | Beirut port blast judge issues new arrest warrants for former senior officials | https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-21 | Large mosaic unearthed at school where Aristotle taught Alexander the Great | https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-21 | Ukrainians in 'tormented city' see life upended by Russian strikes | https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-21 | Two polar bears killed in Iceland after rare sighting in country | https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-21 | Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace | https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-21 | SpaceX successfully catches booster after Starship rocket launch | https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-21 | US Congress passes AI chip export restrictions in wake of Nvidia scandal | https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-21 | Why Canada is asking citizens to keep cash on hand | https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-21 | Hydropower project threatens one of India's richest biodiversity hotspots | https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-22 | 'I outgrew Canada': Some Africans are moving back home - but it's not always easy | https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-22 | US passes bill to ban prediction market bets on death and war | https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-22 | 'They want to traumatise a generation': Iranians tell of escalating torture and executions | https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-22 | India bans foreigners from joining anti-government protests | https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-22 | Singapore jails man who punched passenger for reclining seat on flight | https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-22 | Nigeria shuts border crossings after influx of Arabs expelled from Niger | https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss
 - news | France 24 | 2026-12-21 | UK man who raped wife in Pelicot-like case given life sentence | https://www.france24.com/en/europe/20261221-uk-man-who-raped-wife-in-pelicot-like-case-given-life-sentence
 - news | France 24 | 2026-12-21 | French explorer braves -40°C, crossing Siberia by bike | https://www.france24.com/en/video/20261221-french-explorer-braves-40%C2%B0c-crossing-siberia-by-bike
 - news | France 24 | 2026-12-21 | Macron calls for new force, Israeli withdrawal from Lebanon during UN peacekeeper visit | https://www.france24.com/en/middle-east/20261221-macron-in-lebanon-calls-for-new-international-force-for-southern-lebanon
@@ -78,9 +97,20 @@
 - news | France 24 | 2026-12-22 | Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu | https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu
 - news | France 24 | 2026-12-22 | SpaceX launches Starship rocket, attempts first double catch of booster and spacecraft | https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft
 - news | France 24 | 2026-12-22 | Australia warns of growing cyberattack threat and increasingly sophisticated tactics | https://www.france24.com/en/australia/20261222-australia-warns-of-growing-cyberattack-threat-and-increasingly-sophisticated-tactics
+- news | France 24 | 2026-12-22 | 'Like a bad film': Latin Americans deported by Trump to the CAR rage at plight | https://www.france24.com/en/africa/20261222-like-a-bad-film-latin-americans-deported-by-trump-to-the-car-rage-at-plight
 - news | France 24 | 2026-12-22 | Live: Macron to meet with Lebanese president in Beirut | https://www.france24.com/en/europe/20261222-live-macron-to-meet-with-lebanese-president-in-beirut
 - news | France 24 | 2026-12-22 | ‘We joke about dying while dancing’: How Kyiv’s techno scene helps Daryna live with war | https://www.france24.com/en/europe/20261222-kyiv-techno-scene-dancing-war-daryna
 - news | France 24 | 2026-12-22 | Argentine court to rule if Maradona killed by negligent doctors | https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors
+- news | France 24 | 2026-12-22 | Emmanuel Macron visits French troops in Lebanon | https://www.france24.com/en/emmanuel-macron-visits-french-troops-in-lebanon
+- news | France 24 | 2026-12-22 | Prominent arrests over 2020 Beirut blast | https://www.france24.com/en/prominent-arrests-over-2020-beirut-blast
+- news | France 24 | 2026-12-22 | Gadi Eisenkot to meet with Trump in Florida | https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida
+- news | France 24 | 2026-12-22 | EU 'regrets' adoption of new US chip export restrictions as China vows 'countermeasures' | https://www.france24.com/en/tv-shows/business/20261222-eu-regrets-adoption-of-new-us-chip-export-restrictions-while-china-vows-countermeasures
+- news | France 24 | 2026-12-22 | UN Security Council picks interim chief | https://www.france24.com/en/un-security-council-picks-interim-chief
+- news | France 24 | 2026-12-22 | Ex-husband of Joanne Young guilty of drugging, raping wife | https://www.france24.com/en/ex-husband-of-joanne-young-guilty-of-drugging-raping-wife
+- news | France 24 | 2026-12-22 | New archeological discovery in Egypt | https://www.france24.com/en/new-archeological-discovery-in-egypt
+- news | France 24 | 2026-12-22 | China: 'Dune: Part Three' cancellations over Dalai Lama mention | https://www.france24.com/en/video/20261222-china-dune-part-three-cancellations-over-dalai-lama-mention
+- news | France 24 | 2026-12-22 | Archaeologists in Egypt unearth new burial shaft linked to King Ramses II’s son | https://www.france24.com/en/archaeologists-in-egypt-unearth-new-burial-shaft-linked-to-king-ramses-ii-s-son
+- news | France 24 | 2026-12-22 | The EU or Moscow? How Armenia's proposed referendums could reshape its geopolitical ties | https://www.france24.com/en/asia-pacific/20261222-the-eu-or-moscow-how-armenia-proposed-referendums-could-reshape-its-geopolitical-ties
 - news | NPR World | 2026-12-22 | UN Security Council backs interim secretary-general | https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general
 - news | New York Times World | 2026-12-21 | Israel Boosts Security Around Minister Amid Right-Wing Protests | https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html
 - news | New York Times World | 2026-12-21 | United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms | https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html
@@ -90,6 +120,12 @@
 - news | New York Times World | 2026-12-22 | War and Drought Escalate India’s Farmer Suicide Crisis | https://www.nytimes.com/video/world/asia/100000011295555/india-farmer-suicide-drought-el-nino.html
 - news | New York Times World | 2026-12-22 | Iran Will License Female Motorcyclists. They Already Had Their Motors Running. | https://www.nytimes.com/2026/12/22/world/middleeast/iran-ban-female-motorcyclists.html
 - news | New York Times World | 2026-12-22 | America’s New Grip on Cuba | https://www.nytimes.com/2026/12/21/world/americas/cuba-us-fuel-openai.html
+- news | New York Times World | 2026-12-22 | Latin America’s Oldest Democracy is Facing a Stress Test | https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html
+- news | New York Times World | 2026-12-22 | Thousands of Legal Immigrants Are Losing U.S. Health Insurance | https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html
+- news | New York Times World | 2026-12-22 | Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing? | https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html
+- news | New York Times World | 2026-12-22 | Colombia May be Closing ‘Fragmentos,’ a Peace Monument Made of 9,000 Melted Guns | https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html
+- news | New York Times World | 2026-12-22 | Russian Attacks Bring Cold and Layoffs to Ukraine’s ‘Heart of Steel’ | https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html
+- news | New York Times World | 2026-12-22 | In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned | https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html
 - news | The Guardian World | 2026-12-21 | EU and UK agree to suspend tariffs on each other’s EV exports | https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit
 - news | The Guardian World | 2026-12-21 | Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’ | https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests
 - news | The Guardian World | 2026-12-21 | Imperial Brands can afford to tell bidders to cough up a proper price or go away | Nils Pratley | https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/21/imperial-brands-can-afford-to-tell-bidders-to-cough-up-a-proper-price-or-go-away
@@ -110,7 +146,16 @@
 - news | The Guardian World | 2026-12-22 | UK will no longer have ‘meaningful’ stock market if exodus continues, analysts warn | https://www.theguardian.com/business/2026/dec/22/uk-stock-market-exodus-analysts-takeovers
 - news | The Guardian World | 2026-12-22 | Sweden has highest rate of post-Brexit residency rejections in EU, data shows | https://www.theguardian.com/world/2026/dec/22/sweden-highest-rate-post-brexit-residency-rejections-eu-data
 - news | The Guardian World | 2026-12-22 | ‘We know the Russian threats’: how plans for a military drone factory divided an English village | https://www.theguardian.com/business/2026/dec/22/semley-wiltshire-village-drone-factory-rotron
+- news | The Guardian World | 2026-12-22 | Hack involving Queensland Health affects 30,000 people as cyber-attacks in Australia surge 70% in a year | https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns
 - news | The Guardian World | 2026-12-22 | UK borrows less than expected in November as debt interest rates fall | https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons
+- news | The Guardian World | 2026-12-22 | Deal to unify Libya after 15 years of east-west division falters over incendiary report | https://www.theguardian.com/world/2026/dec/22/deal-unify-libya-after-15-years-east-west-division-falters-incendiary-report
+- news | The Guardian World | 2026-12-22 | Nitrogen dioxide pollution from vehicles has halved across western Europe, study shows | https://www.theguardian.com/environment/2026/dec/22/nitrogen-dioxide-pollution-vehicles-halved-across-western-europe
+- news | The Guardian World | 2026-12-22 | MPs call in Royal Mail bosses to address ‘national scandal’ of very late deliveries | https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries
+- news | The Guardian World | 2026-12-22 | MPs say poorest households should get up to £250 extra winter fuel bill help to offset ‘grossly unfair’ flaws in government’s scheme – UK politics live | https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news
+- news | The Guardian World | 2026-12-22 | Irish Olympian ‘heartbroken’ after medals stolen from her car in Cambridge | https://www.theguardian.com/sport/2026/dec/22/alice-sharpe-irish-olympian-medals-stolen-cambridge
+- news | The Guardian World | 2026-12-22 | ‘Our mission was to hold on as long as we could’: 320 days in a bunker on Ukraine’s frontline | https://www.theguardian.com/world/2026/dec/22/320-days-in-bunker-ukraine-frontline
+- news | The Guardian World | 2026-12-22 | Sixth man jailed for abusing Joanne Young after she was drugged by ex-husband | https://www.theguardian.com/society/2026/dec/22/man-mohammed-hassan-jailed-sexual-assault-joanne-young
+- news | The Guardian World | 2026-12-22 | Mohammed Hassan jailed for eight years after sexually assaulting Joanne Young – latest updates | https://www.theguardian.com/uk-news/live/2026/dec/22/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates
 - official | UN News | 2026-12-20 | ‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo | https://news.un.org/feed/view/en/story/2026/12/1169037
 - official | UN News | 2026-12-21 | Security Council recommends Catherine Pollard as Caretaker UN Secretary-General | https://news.un.org/feed/view/en/story/2026/12/1169042
 - official | UN News | 2026-12-21 | ‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon | https://news.un.org/feed/view/en/story/2026/12/1169041

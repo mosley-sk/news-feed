@@ -1,7 +1,8 @@
-# japan — 2026-12-22 (Tokyo) — 86 items
+# japan — 2026-12-22 (Tokyo) — 100 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-12-22 | Bank of Japan Accounts (December 20) | http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm
+- official | Bank of Japan | 2026-12-22 | Japanese Government Bonds Held by the Bank of Japan | http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx
 - news | Japan Today | 2026-12-21 | New Israeli PM seeks to show Trump he's the right kind of ally | https://japantoday.com/category/world/new-israeli-pm-seeks-to-show-trump-he%27s-the-right-kind-of-ally
 - news | Japan Today | 2026-12-21 | NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount | https://japantoday.com/category/world/nato-allies-deploy-anti-drone-assets-to-romania-as-black-sea-attacks-mount
 - news | Japan Today | 2026-12-21 | UK man who raped, drugged wife in Pelicot-like case jailed for at least 24 years | https://japantoday.com/category/world/uk-man-who-raped-wife-in-pelicot-like-case-to-be-sentenced1
@@ -59,6 +60,9 @@
 - news | Nikkei Asia |  | Vietnam's Volvo distributor acquires Google search rival Coc Coc | https://asia.nikkei.com/business/business-deals/vietnam-s-volvo-distributor-acquires-google-search-rival-coc-coc
 - news | Nikkei Asia |  | Beijing and Hong Kong turn to pivotal 2027 as Xi gives Lee passing grade | https://asia.nikkei.com/politics/beijing-and-hong-kong-turn-to-pivotal-2027-as-xi-gives-lee-passing-grade
 - news | Nikkei Asia |  | Malaysia's Anwar faces tougher path to 2nd term after ally's exit | https://asia.nikkei.com/politics/malaysia-s-anwar-faces-tougher-path-to-2nd-term-after-ally-s-exit
+- news | Nikkei Asia |  | Japan to launch satellite to monitor Chinese, Russian 'killer satellites' | https://asia.nikkei.com/politics/defense/japan-to-launch-satellite-to-monitor-chinese-russian-killer-satellites
+- news | Nikkei Asia |  | Toyota Tsusho joins China's Lizhong in Thai aluminum recycling venture | https://asia.nikkei.com/business/markets/commodities/toyota-tsusho-joins-china-s-lizhong-in-thai-aluminum-recycling-venture2
+- news | Nikkei Asia |  | Tower for trade deal: Vietnam takes advantage of Trump's private business | https://asia.nikkei.com/opinion/tower-for-trade-deal-vietnam-takes-advantage-of-trump-s-private-business
 - news | The Japan Times | 2026-12-22 | No place like home: For foreign residents in Japan, the holidays can be a lonely occasion | https://www.japantimes.co.jp/community/2026/12/22/our-lives/foreign-residents-holiday-loneliness/
 - news | The Japan Times | 2026-12-22 | Israel’s Eisenkot seeks to show Trump he’s the right kind of ally | https://www.japantimes.co.jp/news/2026/12/22/world/politics/israeli-pm-trump-ally/
 - news | The Japan Times | 2026-12-22 | Vance’s quest to emerge from Trump’s shadow meets skepticism on the young right | https://www.japantimes.co.jp/news/2026/12/22/world/vance-trump-young-right/
@@ -82,8 +86,18 @@
 - news | The Japan Times | 2026-12-22 | Allowances for imperial family to rise for first time in 30 years | https://www.japantimes.co.jp/news/2026/12/22/japan/imperial-family-allowance-raise/
 - news | The Japan Times | 2026-12-22 | India finds trade allies in West to counter China’s dominance | https://www.japantimes.co.jp/news/2026/12/22/asia-pacific/politics/india-trade-west-china/
 - news | The Japan Times | 2026-12-22 | Chinese buyers behind almost half of foreign property acquisitions in sensitive areas | https://www.japantimes.co.jp/news/2026/12/22/japan/politics/important-land-acquisition-survey/
+- news | The Japan Times | 2026-12-22 | Japan takes step to curb spying with proposed agent registration system | https://www.japantimes.co.jp/news/2026/12/22/japan/japan-agents-foreign-country/
 - news | The Japan Times | 2026-12-22 | Japan to launch first satellite to keep watchful eye on rivals in space | https://www.japantimes.co.jp/news/2026/12/22/japan/japan-defense-satellite-first/
 - news | The Japan Times | 2026-12-22 | In battle for limited funds, Takaichi’s security agenda may be losing out | https://www.japantimes.co.jp/news/2026/12/22/japan/politics/takaichi-security-economics-analysis/
 - news | The Japan Times | 2026-12-22 | Former Fukuoka assembly chief again denies involvement in money scandal | https://www.japantimes.co.jp/news/2026/12/22/japan/local-assembly-chief-money-scandal/
 - news | The Japan Times | 2026-12-22 | DeVito snatches crucial late win for Patriots at Chiefs | https://www.japantimes.co.jp/sports/2026/12/22/more-sports/patriots-chiefs-devito/
 - news | The Japan Times | 2026-12-22 | Hikone Castle in Shiga Prefecture to be nominated as World Cultural Heritage site | https://www.japantimes.co.jp/news/2026/12/22/japan/hikone-castle-unesco-proposal/
+- news | The Japan Times | 2026-12-22 | Japan’s New Year’s gift budget up for first time in three years | https://www.japantimes.co.jp/news/2026/12/22/japan/japan-new-year-money-gift-budget/
+- news | The Japan Times | 2026-12-22 | Japan says U.S. chip curbs could hurt other nations’ sovereignty | https://www.japantimes.co.jp/business/2026/12/22/japan-trade-minister-remark-us-chip-curbs/
+- news | The Japan Times | 2026-12-22 | Palau leader praises Takaichi on Taiwan as Tokyo offers Pacific island nation military aid | https://www.japantimes.co.jp/news/2026/12/22/japan/politics/palau-president-interview/
+- news | The Japan Times | 2026-12-22 | Bill to reduce Lower House seats nears passage after Senate debate | https://www.japantimes.co.jp/news/2026/12/22/japan/politics/seat-reduction-debate-start-senate/
+- news | The Japan Times | 2026-12-22 | Germany’s GCAP ambitions test Japan’s fighter deadline | https://www.japantimes.co.jp/commentary/2026/12/22/japan/germany-gcap-ambitions-test-japan/
+- news | The Japan Times | 2026-12-22 | More Japanese students are getting no exercise outside class | https://www.japantimes.co.jp/news/2026/12/22/japan/japan-schoolchildren-no-exercise-outside-classes/
+- news | The Japan Times | 2026-12-22 | Focus turns to three emails Koizumi received about death of GSDF officer | https://www.japantimes.co.jp/news/2026/12/22/japan/politics/koizumi-gsdf-death-email/
+- news | The Japan Times | 2026-12-22 | Yamanashi to collect fees for off-season Mount Fuji helicopter rescues | https://www.japantimes.co.jp/news/2026/12/22/japan/yamanashi-fees-off-season-helicopter-rescues/
+- news | The Japan Times | 2026-12-22 | Health ministry to revoke approval of vasculitis drug Tavneos | https://www.japantimes.co.jp/news/2026/12/22/japan/science-health/japan-health-ministry-revoke-drug-tavneos/
