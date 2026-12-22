@@ -1,4 +1,4 @@
-# world — 2026-12-22 (Tokyo) — 64 items
+# world — 2026-12-22 (Tokyo) — 88 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-21 | Russia rejects links to Serbia blast as EU investigators launch probe | https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss
@@ -27,12 +27,30 @@
 - news | Al Jazeera | 2026-12-21 | Famine threatens South Sudan as millions face worsening hunger | https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss
 - news | Al Jazeera | 2026-12-21 | US House votes to tighten AI chip exports to China amid Nvidia scandal | https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss
 - news | Al Jazeera | 2026-12-21 | Boat carrying ‘over a dozen migrants’ reaches San Diego beach | https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss
+- news | Al Jazeera | 2026-12-21 | Iraq orders probe after ‘flagrant violation’ drone strike kills four | https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss
+- news | Al Jazeera | 2026-12-21 | Iraq condemns drone strike amid suspicion of assassination | https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss
+- news | Al Jazeera | 2026-12-21 | Who is Saddam Haftar, eastern Libya’s new military commander? | https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss
+- news | Al Jazeera | 2026-12-21 | North Korea adopts new measures to strengthen nuclear arsenal | https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike | https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Sirens sound as Kuwait comes under Iranian attack | https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Poland detains four suspected of Russia-linked arson plots | https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Six-storey building collapses in Konya, Turkiye | https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Jailed Azerbaijani journalist dies in custody; prosecutors launch probe | https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Kabila-led rebels reportedly seize key DR Congo town near Uvira | https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Eisenkot leaves for first meeting with President Trump | https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | SpaceX catches Starship booster, part one of double catch | https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | UN Security Council recommends Catherine Pollard as interim chief | https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Anthropic updates Claude ‘constitution’ to curb AI misuse | https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | New York mass shooter convicted of hate crimes, may face death penalty | https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss
+- news | BBC Asia | 2026-12-22 | Man sentenced to jail in Japan after killing hamsters for 'crush videos' | https://www.bbc.co.uk/news/articles/c6kggmmjzrkdo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-21 | Greenland's PM says plan made in case he was seized by US | https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-21 | Large mosaic unearthed at school where Aristotle taught Alexander the Great | https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-21 | Ukrainians in 'tormented city' see life upended by Russian strikes | https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-21 | Two polar bears killed in Iceland after rare sighting in country | https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-21 | Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace | https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-21 | US Congress passes AI chip export restrictions in wake of Nvidia scandal | https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-21 | Why Canada is asking citizens to keep cash on hand | https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-21 | Hydropower project threatens one of India's richest biodiversity hotspots | https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss
 - news | France 24 | 2026-12-21 | UK man who raped wife in Pelicot-like case given life sentence | https://www.france24.com/en/europe/20261221-uk-man-who-raped-wife-in-pelicot-like-case-given-life-sentence
 - news | France 24 | 2026-12-21 | French explorer braves -40°C, crossing Siberia by bike | https://www.france24.com/en/video/20261221-french-explorer-braves-40%C2%B0c-crossing-siberia-by-bike
 - news | France 24 | 2026-12-21 | Macron calls for new force, Israeli withdrawal from Lebanon during UN peacekeeper visit | https://www.france24.com/en/middle-east/20261221-macron-in-lebanon-calls-for-new-international-force-for-southern-lebanon
@@ -44,10 +62,16 @@
 - news | France 24 | 2026-12-21 | 🔴 Security Council picks Guyana's Catherine Pollard as interim UN secretary-general | https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief
 - news | France 24 | 2026-12-21 | South Africa border plans take shape | https://www.france24.com/en/south-africa-border-plans-take-shape
 - news | France 24 | 2026-12-21 | French hard left, far right protest at being kept in the dark about alleged terror plot | https://www.france24.com/en/france/20261221-french-hard-left-far-right-protest-at-being-kept-in-the-dark-about-alleged-terror-plot
+- news | France 24 | 2026-12-21 | Security Council picks top official Pollard as interim UN chief | https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief
+- news | France 24 | 2026-12-22 | US lawmakers pass bill tightening AI chip exports to China | https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china
+- news | France 24 | 2026-12-22 | Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu | https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu
+- news | France 24 | 2026-12-22 | SpaceX launches Starship rocket, attempts first double catch of booster and spacecraft | https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft
+- news | France 24 | 2026-12-22 | Australia warns of growing cyberattack threat and increasingly sophisticated tactics | https://www.france24.com/en/australia/20261222-australia-warns-of-growing-cyberattack-threat-and-increasingly-sophisticated-tactics
 - news | New York Times World | 2026-12-21 | Israel Boosts Security Around Minister Amid Right-Wing Protests | https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html
 - news | New York Times World | 2026-12-21 | United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms | https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html
 - news | New York Times World | 2026-12-21 | America’s New Grip on Cuba | https://www.nytimes.com/2026/12/21/world/cuba-us-fuel-openai.html
 - news | New York Times World | 2026-12-21 | Sture Bergwall Confessed to 39 Murders. But Did He Commit Them? | https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html
+- news | New York Times World | 2026-12-22 | Drone Strike in Iraq Kills Several Iranians | https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html
 - news | The Guardian World | 2026-12-21 | EU and UK agree to suspend tariffs on each other’s EV exports | https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit
 - news | The Guardian World | 2026-12-21 | Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’ | https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests
 - news | The Guardian World | 2026-12-21 | Imperial Brands can afford to tell bidders to cough up a proper price or go away | Nils Pratley | https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/21/imperial-brands-can-afford-to-tell-bidders-to-cough-up-a-proper-price-or-go-away

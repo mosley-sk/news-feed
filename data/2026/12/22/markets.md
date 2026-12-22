@@ -1,4 +1,4 @@
-# markets — 2026-12-22 (Tokyo) — 31 items
+# markets — 2026-12-22 (Tokyo) — 45 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-21 | Anthropic is joining the Nasdaq-100. What it means for index fund investors | https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html
@@ -20,6 +20,13 @@
 - news | CNBC Top News | 2026-12-21 | Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations | https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html
 - news | CNBC Top News | 2026-12-21 | House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout | https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html
 - news | CNBC Top News | 2026-12-21 | Nike ends lifetime deal with Kevin Durant | https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html
+- news | CNBC Top News | 2026-12-21 | SpaceX launches Starship in bid for first full rocket recovery | https://www.cnbc.com/2026/12/21/spacex-launches-starship-in-bid-for-first-full-rocket-recovery.html
+- news | CNBC Top News | 2026-12-21 | Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround | https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html
+- news | CNBC Top News | 2026-12-21 | Tuesday's big stock stories: What’s likely to move the market in the next trading session | https://www.cnbc.com/2026/12/21/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html
+- news | CNBC Top News | 2026-12-22 | The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño | https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html
+- news | CNBC Top News | 2026-12-22 | China's record-low bond yields are stoking worries of a Japan-style stagnation | https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html
+- news | CNBC Top News | 2026-12-22 | Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote | https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html
+- news | CNBC Top News | 2026-12-22 | Stock futures tick higher as investors assess the tech rally's staying power: Live updates | https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html
 - official | Federal Reserve press releases | 2026-12-21 | Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect | https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm
 - news | MarketWatch Top Stories | 2026-12-21 | Is it fair to ask a family member for a loan right before Christmas? | https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-21 | More Epstein files may be released in days. Here’s how it could hit stocks. | https://www.marketwatch.com/story/more-epstein-files-may-be-released-in-days-heres-how-it-could-hit-stocks-2599b0ea?mod=mw_rss_topstories
@@ -29,6 +36,13 @@
 - news | MarketWatch Top Stories | 2026-12-21 | AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers | https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-21 | Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone | https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-21 | Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce. | https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-21 | SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment. | https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-21 | Stocks Climb but Tech Is Mixed | https://www.wsj.com/finance/stocks/stocks-climb-but-tech-is-mixed-5c69f012?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-21 | Opinion | SPLC Gets a Taste of Its Own Medicine | https://www.wsj.com/opinion/splc-gets-a-taste-of-its-own-medicine-334e5a9d?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-21 | U.S. Stocks Up as AI Rebound Resumes | https://www.wsj.com/finance/stocks/u-s-stocks-up-as-ai-rebound-resumes-74a41b7a?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-22 | Nikkei Falls 0.3%, Dragged by Chip-Related Stocks | https://www.wsj.com/finance/stocks/nikkei-falls-0-3-dragged-by-chip-related-stocks-66c1c548?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-22 | Gold Drops; Fed Rate Hike Expectations Continue to Weigh | https://www.wsj.com/finance/commodities-futures/gold-drops-fed-rate-hike-expectations-continue-to-weigh-7fdaf409?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-22 | Oil Futures Mixed as Markets Face Escalating Geopolitical Risks | https://www.wsj.com/finance/commodities-futures/oil-futures-mixed-as-markets-face-escalating-geopolitical-risks-6703af7f?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-22 | Venture-Capital Firms Are Betting That More Startups Will Be Worth $1 Trillion | https://www.wsj.com/tech/venture-capital-firms-are-betting-that-more-startups-will-be-worth-1-trillion-0f9bf93c?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-22 | Asian Equities Mixed as Investors Weigh Sustainability of AI Rally | https://www.wsj.com/finance/stocks/asian-equities-mixed-as-investors-weigh-sustainability-of-ai-rally-bc5668c8?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-22 | Singapore Dollar Consolidates Ahead of Key U.S. Data | https://www.wsj.com/finance/currencies/yen-may-weaken-vs-some-currencies-amid-risk-appetite-43112eea?mod=rss_markets_main

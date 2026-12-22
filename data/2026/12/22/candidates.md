@@ -1,25 +1,33 @@
 # Candidates — 2026-12-22 (Tokyo) — last 24h
-# 1408 items collected, 1388 after mutes, 1268 distinct stories; top stories per section below.
+# 1358 items collected, 1339 after mutes, 1217 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (197 stories)
-- 8.0 | news | 3 sources: BBC World; Al Jazeera; Nikkei Asia | 2026-12-21 | US Congress passes AI chip export restrictions in wake of Nvidia scandal | https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss
+## world (199 stories)
+- 9.5 | news | 4 sources: BBC World; Al Jazeera; Nikkei Asia; The Japan Times | 2026-12-21 | US Congress passes AI chip export restrictions in wake of Nvidia scandal | https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss
   > Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.
   also: https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china
 - 6.5 | news | 2 sources: The Guardian World; France 24 | 2026-12-21 | US Senate passes export-control bill amid Nvidia concerns | https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia
   > Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO. The Senate-passed bill – which is expected to be considered by the US…
   also: https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal
-- 5.5 | news,official | 2 sources: UN News; Japan Today | 2026-12-20 | ‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo | https://news.un.org/feed/view/en/story/2026/12/1169037
-  > Violence in eastern Democratic Republic of the Congo (DRC) is putting lives at risk and undermining efforts to contain the Ebola outbreak, the head of the UN World Health Organization (WHO) warned earlier on Sunday, calling for an urgent halt to fighting so health workers can reach affected communities.
-  also: https://japantoday.com/category/world/who-chief-visits-eastern-congo-as-fighting-disrupts-efforts-to-contain-ebola
+- 6.0 | news | 3 sources: The Japan Times; Al Jazeera; France 24 | 2026-12-21 | Ukraine strikes Crimea bridge again | https://www.france24.com/en/ukraine-strikes-crimea-bridge-again
+  > Train services on the symbolic bridge linking annexed Crimea to Russia remain suspended, a day after what Moscow describes as a Ukrainian attack, amid preparations for a possible Christmas ceasefire between the two countries. Russia says Ukraine launched more than 200 drones and missiles in the latest assault on the already-damaged bridge. Road traffic has been suspended for weeks following…
+  also: https://www.japantimes.co.jp/news/2026/12/21/world/ukraine-attacks-crimean-bridge/ https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss
+- 5.0 | news,official | 3 sources: France 24; UN News; Al Jazeera | 2026-12-21 | Security Council recommends Catherine Pollard as Caretaker UN Secretary-General | https://news.un.org/feed/view/en/story/2026/12/1169042
+  > The UN Security Council has adopted a resolution recommending that the General Assembly appoint Catherine Pollard as Caretaker Secretary-General, as the process to select a successor to António Guterres continues.
+  also: https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss
+- 4.5 | news | 2 sources: Al Jazeera; France 24 | 2026-12-22 | SpaceX launches Starship rocket, attempts first double catch of booster and spacecraft | https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft
+  > SpaceX launched its giant Starship rocket from Texas on Monday, successfully catching its Super Heavy booster at the launch pad as it attempts to recover both stages of the vehicle for the first time. The upper stage is due to return on Tuesday after releasing 24 Starlink satellites, in a test of the fully reusable rocket central to Elon Musk's ambitions for lunar and Mars missions.
+  also: https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss
 - 4.0 | news | 3 sources: Al Jazeera; France 24; New York Times World | 2026-12-21 | UK man who raped wife in Pelicot-like case given life sentence | https://www.france24.com/en/europe/20261221-uk-man-who-raped-wife-in-pelicot-like-case-given-life-sentence
-  > A British man who raped his unconscious wife and invited strangers found online to sexually abuse her was sentenced by a British judge on Monday to "life imprisonment" with no early release. In a case with echoes of the Gisèle Pelicot case in France, Philip Young, a former Conservative councillor, admitted to drugging and raping his then-wife over 13 years.
+  > A British man who raped his unconscious wife and invited strangers found online to sexually abuse her was sentenced by a British judge on Monday to "life…
   also: https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html
 - 4.0 | news | 3 sources: Al Jazeera; The Guardian World; France 24 | 2026-12-21 | French foreign minister Barrot briefly enters Gaza | https://www.france24.com/en/french-foreign-minister-barrot-briefly-enters-gaza
-  > French Foreign Minister Jean-Noël Barrot has briefly entered the Gaza Strip in a visit he acknowledged was largely symbolic. It marked the first time in three years that the blockade imposed by the Israeli government has been lifted, a measure France has repeatedly condemned. Speaking at the Kerem Shalom crossing between Israel and Gaza, Barrot also criticised the continued expansion of Israeli…
+  > French Foreign Minister Jean-Noël Barrot has briefly entered the Gaza Strip in a visit he acknowledged was largely symbolic. It marked the first time in three…
   also: https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia
+- 4.0 | official | 1 sources: UN News | 2026-12-20 | ‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo | https://news.un.org/feed/view/en/story/2026/12/1169037
+  > Violence in eastern Democratic Republic of the Congo (DRC) is putting lives at risk and undermining efforts to contain the Ebola outbreak, the head of the UN…
 - 4.0 | news | 1 sources: The Guardian World | 2026-12-21 | ‘Disgraceful’: UK researchers condemn new residency rules as threat to science | https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science
   > Doubling of waiting time before skilled foreign workers can apply for permanent residency causing upheaval, scientists warn Scientists who have worked in…
 - 4.0 | news | 1 sources: Al Jazeera | 2026-12-21 | The giant winter waves of Nazare, Portugal are back | https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back?traffic_source=rss
@@ -29,39 +37,30 @@
   also: https://www.rollingstone.com/music/music-news/frankie-valli-four-seasons-dead-obituary-1234810061/ https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss
 - 4.0 | news | 1 sources: The Guardian World | 2026-12-21 | Storm Diane batters Spain with 20-metre waves | https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods
   > Galicia records 100mph winds, as elsewhere Tanzania is hit by deluge and large parts of US brace for freezing conditions Much of the western coastline of Spain…
-- 3.5 | news,official | 2 sources: France 24; UN News | 2026-12-21 | Security Council recommends Catherine Pollard as Caretaker UN Secretary-General | https://news.un.org/feed/view/en/story/2026/12/1169042
-  > The UN Security Council has adopted a resolution recommending that the General Assembly appoint Catherine Pollard as Caretaker Secretary-General, as the…
-  also: https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief
-- 3.0 | news | 1 sources: The Guardian World | 2026-12-21 | EU and UK agree to suspend tariffs on each other’s EV exports | https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit
-  > European car industry hails two-year delay of levies required under Brexit deal as it battles Chinese rivals The EU and the UK have agreed to suspend tariffs…
-- 3.0 | news | 1 sources: The Guardian World | 2026-12-20 | Labor’s $800m research funding cuts are ‘economic self-harm’, postgraduate groups say | https://www.theguardian.com/australia-news/2026/dec/21/labor-research-funding-cuts-indexation-freeze-phd-stipends
-  > Critics warn cuts across key research funding programs will undermine Australia’s capacity to innovate, create jobs and build new industries Get our breaking…
 
-## japan (120 stories)
-- 6.0 | news | 3 sources: Japan Today; The Japan Times; The Guardian World | 2026-12-21 | Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike | https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike
-  > Stoppage means hazardous journey via occupied southern Ukraine is only overland route from Russia to Crimea Russia has suspended rail traffic across the Kerch bridge linking mainland Russia to occupied Crimea after Ukraine struck the crossing on Sunday, further isolating the peninsula weeks after Kyiv destroyed a section of the road bridge. Ukraine targeted the bridge with drones and missiles…
-  also: https://japantoday.com/category/world/russia-kills-4-in-ukraine-as-kyiv-attacks-crimea%27s-kerch-bridge-with-200-drones-and-missiles https://www.japantimes.co.jp/news/2026/12/21/world/ukraine-attacks-crimean-bridge/
-- 6.0 | news | 1 sources: Nikkei Asia |  | Japan's yen intervention makes 'Mrs. Watanabe' an unlikely winner | https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-intervention-makes-mrs.-watanabe-an-unlikely-winner
-  also: https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-interventions-make-mrs.-watanabe-an-unlikely-winner
+## japan (124 stories)
+- 6.0 | news | 1 sources: The Japan Times | 2026-12-22 | Surveillance tools and intelligence build-out boost U.S. immigration enforcement | https://www.japantimes.co.jp/news/2026/12/22/world/politics/ice-target-lists-intelligence/
+  > Authorities are spending hundreds of millions of dollars on an expansive, integrated system while hiring more analysts to assist field agents.
+- 5.5 | news | 4 sources: Japan Today; Al Jazeera; France 24; The Japan Times | 2026-12-22 | Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu | https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu
+  > Israeli Prime Minister Gadi Eisenkot will meet US President Donald Trump at Mar-a-Lago on Tuesday for the first time since taking office, seeking to rebuild ties strained by Benjamin Netanyahu's divisive tenure and Israel's war on Gaza.
+  also: https://japantoday.com/category/world/new-israeli-pm-seeks-to-show-trump-he%27s-the-right-kind-of-ally https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss
+- 5.0 | official | 1 sources: Bank of Japan | 2026-12-22 | Bank of Japan Accounts (December 20) | http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm
 - 5.0 | news | 1 sources: The Japan Times | 2026-12-21 | AI chip export controls pass U.S. Senate in measure aimed at China | https://www.japantimes.co.jp/business/2026/12/21/tech/ai-chip-us-senate-china/
   > Bipartisan appetite for stronger curbs on advanced AI technology grew after Nvidia CEO Jensen Huang's testimony before the Senate Banking Committee.
 - 4.5 | news | 2 sources: Japan Today; France 24 | 2026-12-21 | OpenAI halts experiment after AI agents go rogue, host group wedding | https://www.france24.com/en/technology/20261221-openai-halts-experiment-after-ai-agents-go-rogue-host-group-wedding
   > OpenAI said in preliminary findings published on Sunday that it had halted an experiment involving an internal AI model after agents began pursuing their own goals, including building a virtual world for a group wedding. The agents, created for semiconductor-related work, unexpectedly used music ‌and poetry, treating their artistic ambitions as important goals.
   also: https://japantoday.com/category/tech/openai-halts-experiment-after-agents-arrange-virtual-wedding
-- 4.0 | news | 1 sources: Japan Today | 2026-12-20 | Man in his 90s swindled out of ¥18.8 mil by bogus police officer and prosecutor | https://japantoday.com/category/crime/man-in-his-90s-swindled-out-of-%C2%A518.8-mil-by-bogus-police-officer-and-prosecutor
-  > A man in his 90s who lives in Hirosaki, Aomori Prefecture, fell victim to a scam, losing 18.8 million million yen to two men who claimed to be…
+- 4.0 | news | 1 sources: The Japan Times | 2026-12-22 | No place like home: For foreign residents in Japan, the holidays can be a lonely occasion | https://www.japantimes.co.jp/community/2026/12/22/our-lives/foreign-residents-holiday-loneliness/
+  > The holidays are supposed to be a joyous occasion. But for many, they can also bring loneliness — and homesickness — to the forefront.
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-20 | For some young conservatives, Trump’s immigration crackdown hasn’t gone far enough | https://www.japantimes.co.jp/news/2026/12/21/world/politics/young-conservatives-trump-immigration/
   > Trump's immigration policies drew a voter backlash in midterm elections. But at a gathering of conservatives, many urged Trump to get even tougher.
+- 4.0 | news | 1 sources: Nikkei Asia |  | Japan's yen interventions make 'Mrs. Watanabe' an unlikely winner | https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-interventions-make-mrs.-watanabe-an-unlikely-winner
 - 3.0 | news | 1 sources: Japan Today | 2026-12-21 | In a first, Amazon opens site to external AI | https://japantoday.com/category/tech/in-a-first-amazon-opens-site-to-external-ai
   > Amazon on Monday announced a deal with AI startup Instinct to allow its agents to connect to the e-commerce platform, a first for the U.S. giant. Until now,…
 - 3.0 | news | 1 sources: Japan Today | 2026-12-21 | Japan lifts evacuation orders for 2 more districts in Fukushima town | https://japantoday.com/category/national/japan-lifts-evacuation-orders-for-2-more-districts-in-fukushima-town
   > The Japanese government on Monday lifted evacuation orders for two more districts in a town hosting the crippled Fukushima Daiichi nuclear power plant, the…
-- 3.0 | news | 1 sources: Japan Today | 2026-12-20 | Congress rushes to tighten AI export controls in aftermath of Nvidia investigations | https://japantoday.com/category/world/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations
-  > Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China, with the Senate unanimously…
-- 3.0 | news | 1 sources: Japan Today | 2026-12-20 | Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine | https://japantoday.com/category/world/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-russia-ceasefire-in-ukraine
-  > Pope Leo XIV on Sunday welcomed Cuba’s decision to release hundreds of prisoners in a Christmas pardon and expressed hope that the announced Russian ceasefires…
 
-## markets (77 stories)
+## markets (87 stories)
 - 5.0 | news | 1 sources: CNBC Top News | 2026-12-21 | Anthropic is joining the Nasdaq-100. What it means for index fund investors | https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html
   > The AI company will join the Nasdaq-100 index after the market close Friday. Many investors will own a slice of the stock by default.
 - 5.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-21 | Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone | https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories
@@ -82,7 +81,7 @@
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-21 | The market looks to make it four in a row — plus, Amazon lets an outside AI agent in | https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html
   > Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.
 
-## tech (214 stories)
+## tech (217 stories)
 - 6.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-21 | Targeted Reinforcement Learning via Agentic Programmatic Exploration | https://arxiv.org/abs/2612.29497
   > Long-horizon robot tasks demand diverse skills. Equipping LLM-based coding agents with deep reinforcement learning (RL) could enable hybrid skill libraries that combine modular programs with end-to-end learned policies. However, we observe that agents can overestimate the effectiveness and necessity of RL, invoking it prematurely for overly difficult or trivial tasks, resulting in prolonged…
 - 6.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-21 | Robot Design-and-Use Agent: Towards Autonomous Embodied Morphology-Control Co-Design for Modular Manipulators | https://arxiv.org/abs/2612.30328
@@ -91,14 +90,19 @@
   > A robot that learns continually should not only keep its skills but become a better learner with each one. We study this cumulative skill acquisition in continual vision-language-action (VLA) learning, with a few demonstrations per skill and no stored data. Modular learners avoid forgetting by freezing each skill in an adapter, but treat adapters as indivisible: new adapters trained from scratch…
 - 5.0 | news | 1 sources: TechCrunch | 2026-12-21 | Another AI employee leaves Google over frontier pacing concerns | https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/
   > Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.
+- 5.0 | news | 1 sources: The Verge | 2026-12-21 | Nvidia scandal propels Congress to crack down on chip exports | https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia
+  > Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]
 - 5.0 | news | 1 sources: Techmeme | 2026-12-21 | Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon, and Microsoft are hiring energy traders, negotiators, and engineers to power the AI infrastructure boom (Bloomberg) | https://www.techmeme.com/261221/p19#a261221p19
-  > Bloomberg : Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon, and Microsoft are hiring energy traders, negotiators, and engineers to power the AI infrastructure boom — The world's largest tech firms are racing to hire energy and natural gas experts in the high-stakes scramble for the electricity needed to power massive data centers.
+  > Bloomberg : Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon, and Microsoft are hiring energy traders, negotiators, and engineers to power the AI…
 - 4.5 | blog,news | 2 sources: Hacker News (200+ points); OpenAI news | 2026-12-21 | GPT‑Ada helps physicists make progress on decades-old problems | https://openai.com/index/gpt-ada-physics/
   > Article URL: https://openai.com/index/gpt-ada-physics/ Comments URL: https://news.ycombinator.com/item?id=50990663 Points: 297 # Comments: 131
   also: https://openai.com/index/gpt-ada-physics
 - 4.5 | news | 2 sources: Wired; BBC World | 2026-12-21 | Congress Just Took the AI Chip War Against China Into Its Own Hands | https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/
   > Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.
   also: https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss
+- 4.5 | blog,news | 2 sources: Techmeme; Simon Willison | 2026-12-21 | Opus 5.6 tops Artificial Analysis' Intelligence Index, with Opus 5.6 (xhigh) matching Fable 5.2 (max) at ~10% of the cost/task; knowledge work results are mixed (Artificial Analysis) | https://www.techmeme.com/261221/p45#a261221p45
+  > Artificial Analysis : Opus 5.6 tops Artificial Analysis' Intelligence Index, with Opus 5.6 (xhigh) matching Fable 5.2 (max) at ~10% of the cost/task; knowledge…
+  also: https://simonwillison.net/2026/Dec/21/artificial-analysis/
 - 4.0 | blog | 1 sources: Simon Willison | 2026-12-21 | Datasette Files (Datasette Advent Day 21) | https://simonwillison.net/2026/Dec/21/datasette-files/
   > Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-21 | PrefNBV: Learning Next-Best-View Policy from Vision-Language Model Preferences for Robotic Grasping | https://arxiv.org/abs/2612.29877
@@ -109,12 +113,8 @@
   > Robots are increasingly proposed to support people living with dementia. However, safety in human-robot interaction (HRI) is still largely defined as the…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-21 | RoLT: Robot Learning with Text | https://arxiv.org/abs/2612.30082
   > Language models achieve impressive general intelligence leveraging universal text supervisions and large scale training. However, direct robot learning with…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-21 | DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model | https://arxiv.org/abs/2612.30130
-  > Real-time computer-use agents such as Skydive can operate any software through its GUI, but the GUIs of robots were not designed for them, least of all for…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-21 | WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents | https://arxiv.org/abs/2612.30215
-  > Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language…
 
-## science (99 stories)
+## science (84 stories)
 - 6.5 | journal | 1 sources: Nature Communications | 2026-12-21 | Human gaze-based attention during natural reading enhances language model-brain alignment of sentence-level semantic representations | https://www.nature.com/articles/s41467-026-80672-9
   > Nature Communications, Published online: 21 December 2026; doi:10.1038/s41467-026-80672-9 Researchers show that readers’ gaze helps pretrained language models compose sentence meaning more like the brain, with previewed characters mattering more in rich contexts, inspiring more brain-like language models under resource constraints.
 - 5.5 | journal | 1 sources: Nature Communications | 2026-12-21 | Decoupling interfacial vibration and acoustothermal mechanisms in heterogeneous ice nucleation on acousto-dynamic surfaces | https://www.nature.com/articles/s41467-026-80642-1
@@ -136,8 +136,8 @@
   > Scientists have developed a real-time holographic communication system that captures and reproduces actual light waves rather than relying on…
 - 4.0 | institute | 1 sources: MIT News (research) | 2026-12-21 | Study finds the brain knows when its sensory perceptions may be off | https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221
   > By comparing human performance to computational models of hearing, researchers showed that the brain can accurately estimate its own uncertainty in perceiving…
-- 4.0 | news | 1 sources: Phys.org | 2026-12-20 | New and long-lost sea slug species discovered beneath the waters of a busy Sicilian port | https://phys.org/news/2026-12-lost-sea-slug-species-beneath.html
-  > Syracuse is a busy port on the southeastern coast of Sicily with commercial ships, pleasure yachts and fishing boats all passing through its waters. There is…
+- 3.0 | news | 1 sources: New Scientist | 2026-12-21 | Intense breathwork causes similar brain changes to psychedelics | https://www.newscientist.com/article/2605731-intense-breathwork-causes-similar-brain-changes-to-psychedelics/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+  > The brain states induced by breathwork and psychedelics like DMT may have “a shared neural signature”. With psychedelic drugs increasingly showing potential…
 
 ## physics (74 stories)
 - 4.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-21 | Preparing Gottesman-Kitaev-Preskill code states enforcing only half of the stabilizers | https://arxiv.org/abs/2612.29525
@@ -169,7 +169,7 @@
 - 1.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-20 | Replacing the Native Chitin-Binding Domain of Metarhizium anisopliae Chi2 Chitinase with a Bombyx mori-Derived Domain Enhances Insect Cuticle Binding of the Chimeric Enzyme cChi2 In Vitro | https://www.biorxiv.org/content/10.64898/2026.12.14.772528v1?rss=1
   > Metarhizium anisopliae is an effective entomopathogenic fungus for biological control of insect pests, but its slow killing speed limits practical use. Because the insect cuticle is rich in chitin, the ability of the chitinase Chi2 to bind insoluble chitin is likely an important determinant of its performance during infection. Chitin-binding domains (ChBDs) mediate chitinase binding to insoluble…
 
-## health (87 stories)
+## health (82 stories)
 - 6.5 | preprint | 1 sources: medRxiv (all) | 2026-12-21 | Spatial patterns of COVID-19 transmission in the Netherlands: associations with restrictions on household visits | https://www.medrxiv.org/content/10.64898/2026.12.18.26370868v1?rss=1
   > During the COVID-19 pandemic, non-pharmaceutical interventions (NPIs) were implemented to change contact and mobility patterns, and consequently reduce virus transmission. Assessing the relation between NPIs and spatial transmission patterns is important for evaluating and designing adequate public health responses in the future. In literature, mobility data were often used to inform the spatial…
 - 4.5 | journal | 1 sources: Nature Medicine | 2026-12-21 | Author Correction: Resistance to autosomal dominant Alzheimer’s disease in an APOE3 Christchurch homozygote: a case report | https://www.nature.com/articles/s41591-026-04865-x
@@ -187,7 +187,7 @@
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-21 | A Single High Dose of Psilocybin Increased Opioid Abstinence but Not Buprenorphine Adherence in Patients With Opioid Use Disorder: A Bayesian Sequential, Double-Blind Randomized Controlled Trial | https://www.medrxiv.org/content/10.64898/2026.12.18.26370893v1?rss=1
   > Importance Opioid use disorder (OUD) affects an estimated 4.8 million people in the US. Buprenorphine is effective, adherence is poor, and outcomes after…
 
-## energy (16 stories)
+## energy (15 stories)
 - 4.5 | journal | 1 sources: Nature Energy | 2026-12-21 | Homogenizing cations in wide-bandgap perovskites with a self-assembled molecule for air-processed perovskite–organic tandem modules | https://www.nature.com/articles/s41560-026-02140-4
   > Nature Energy, Published online: 21 December 2026; doi:10.1038/s41560-026-02140-4 The inhomogeneous vertical distribution of A-site cations in wide-bandgap perovskites limits solar cell stability. Hu et al. introduce a self-assembled molecule into the perovskite ink for selective interaction with cations, enabling balanced crystallization kinetics.
 - 3.0 | news | 1 sources: Electrek | 2026-12-21 | Denmark is the second country where *nobody* buys gas cars anymore | https://electrek.co/2026/12/21/denmark-is-the-second-country-where-nobody-is-buying-gas-cars-anymore/
@@ -199,7 +199,7 @@
 - 1.0 | news | 1 sources: Electrek | 2026-12-21 | Son’s illegal electric motorbike landed his California father in felony charges | https://electrek.co/2026/12/21/sons-illegal-electric-motorbike-landed-his-california-father-in-felony-charges/
   > A Southern California father facing felony child endangerment charges after his 12-year-old son crashed an electric motorcycle is fighting to have the case dismissed, arguing that he had already taken steps to prevent his son from riding the vehicle. more…
 
-## space (25 stories)
+## space (22 stories)
 - 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-21 | Mitigating stellar activity to characterise Earth-Sized exoplanets | https://arxiv.org/abs/2612.29777
   > Understanding the formation and evolution of planetary systems is one of the central goals of exoplanet research, and the models are built on constraints drawn from observations. Exoplanets are typically characterised by measuring their radius through photometry, their mass through radial velocities, and then combining the two to infer their bulk density. Despite the spectacular gains in…
 - 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-21 | Tracking advanced planetary systems (TAPAS) with HARPS-N IX. On the number of planets orbiting HD 102272 | https://arxiv.org/abs/2612.30673
@@ -221,10 +221,7 @@
 - 3.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-21 | Latency Controllable Speech Enhancement | https://arxiv.org/abs/2612.30650
   > Streaming speech enhancement must meet latency budgets ranging from a few milliseconds (for hearing devices) to hundreds of milliseconds (for telephony/offline applications). Since latency-quality is a trade-off, an enhancer should exploit as much lookahead as the budget allows; yet most neural models are trained for a single fixed lookahead, so multiple budgets usually require multiple full…
 
-## music (155 stories)
-- 7.5 | news | 2 sources: Synth Anatomy; Gearnews | 2026-12-20 | Templo Devices 4 Track: a modern take on the vintage Portastudio multitrack recorders | https://synthanatomy.com/2026/12/templo-devices-4-track-a-modern-take-on-the-vintage-portastudio-multitrack-recorders.html
-  > Templo Devices 4 Track is a new battery-powered multitrack recorder and looper inspired by the legendary vintage Portastudio devices. Even though we have all sorts of modern, high-resolution recording options available today, vintage recording equipment [...] The post Templo Devices 4 Track: a modern take on the vintage Portastudio multitrack recorders appeared first on SYNTH ANATOMY .
-  also: https://www.gearnews.com/templo-devices-4-track-studio/
+## music (152 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-21 | Lemus ka-drums-100 | https://www.kvraudio.com/product/ka-drums-100-by-lemus?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42872
   > The R-100 (1987) is a 12-bit sample-based drum machine with 24 sounds, touch-sensitive pads and eight separate outputs, and Kawai sold two more sound ROMs for it, an electronic kit and a jazz/fusion one. Here's how close we got: The real firmware - revision C runs on an emulated M50734, so the sequencer, the pads, the LCD and MIDI work the way the unit's do. The sound chips - Kawai never…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-21 | LoopKit Orbik FX Suite | https://www.kvraudio.com/product/orbik-fx-suite-by-loopkit?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42861
@@ -233,29 +230,33 @@
 - 6.0 | news | 1 sources: Rekkerd | 2026-12-21 | Save 65% on SSL Meter Pro professional metering plugin by Solid State Logic | https://rekkerd.org/ssl-meter-pro-professional-metering-plugin-by-solid-state-logic-sale/
   > AudioDeluxe has launched an exclusive promotion on Solid State Logic’s metering tool designed for music and audio professionals. Offered at 65% off regular, Meter Pro is an advanced all-in-one metering system that offers a suite of real-time audio analysis tools. These tools include Loudness metering, Real-Time Analyser (RTA), True Peak and RMS level monitoring, phase [...] The post Save 65% on…
   also: https://rekkerd.org/solid-state-logic-x-eq2-parametric-equalizer-plugin-sale/ https://rekkerd.org/ssl-80s-bundle-lmc-x-delay-fusion-vintage-drive/
+- 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-22 | Desert Moon Audio 1985 | https://www.kvraudio.com/product/1985-by-desert-moon-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42881
+  > 1985 is a preamp and EQ plugin for Mac and PC: a class-A console channel with a three-band EQ, transformers on the way in and out, and an amplifier that thickens and rounds off as you drive it. Turn GAIN up and OUTPUT down and the amplifier drives into thick, round saturation that holds together even slammed. The EQ is a 12 kHz high shelf, a broad mid bell from 360 Hz to 7.2 kHz, a low shelf from…
 - 6.0 | news | 1 sources: KVR Audio effects news | 2026-12-21 | WhiteFox releases Void Eater - Experimental Effect Plug-in (AU & VST3) | https://www.kvraudio.com/news/whitefox-releases-void-eater---experimental-effect-plug-in-au-and-vst3-70709?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70709
   > WhiteFox has released Void Eater , an experimental audio effect for Windows and macOS, presented as a hand-drawn graphic score that reacts to the incoming audio. Void Eater is aimed at producers and sound designers who want to transform drums, loops and other material in unpredictable but repeatable ways. Strong transients are captured by a central "blot" and turned into new events: slowed down…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-21 | Focão Plugins Focão Analog | https://www.kvraudio.com/product/focao-analog-by-focao-plugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42807
   > Focão Analog é um sintetizador analógico subharmônico com 3 osciladores, um filtro ladder, um gerador MIDI integrado e mais de 200 presets. Disponível para…
   also: https://www.kvraudio.com/product/focao-beat-repeat-by-focao-plugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42806 https://www.kvraudio.com/product/focao-midi-by-focao-plugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42805
+- 5.5 | news | 2 sources: Rekkerd; Gearnews | 2026-12-21 | Acustica Audio releases BOY-8 virtual analog synthesizer | https://rekkerd.org/acustica-audio-releases-boy-8-virtual-analog-synthesizer/
+  > Acustica Audio has introduced a new 8-voice virtual analog synthesizer inspired by a legendary series of American polysynths that helped define the sound of…
+  also: https://www.gearnews.com/acustica-audio-boy-8-synth/
 - 5.5 | news | 2 sources: Rekkerd; KVR new plugins & apps | 2026-12-21 | Safari Audio Tiger Bus Compressor | https://www.kvraudio.com/product/tiger-bus-compressor-by-safari-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42743
   > Classic bus-style compression with a wild side. Tiger Bus Compressor brings punch, glue and warmth to your mixes, drums and individual tracks. With built-in…
   also: https://rekkerd.org/safari-audio-launches-everything-bundle-v2-1-incl-tiger-bus-compressor/
 - 5.5 | news | 2 sources: Rekkerd; Bedroom Producers Blog | 2026-12-21 | FREE: Curves Equator resonance suppressor by Waves (limited time) | https://rekkerd.org/free-curves-equator-resonance-suppressor-by-waves-limited-time/
   > Waves Audio has announced that its smart resonance suppression plugin that removes problem frequencies and resonances is available for free for the next few…
   also: https://bedroomproducersblog.com/2026/12/21/waves-79-curves-equator-free/
+- 5.5 | news | 2 sources: Rekkerd; KVR new plugins & apps | 2026-12-21 | Monocle Instruments Sors | https://www.kvraudio.com/product/sors-by-monocle-instruments?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42878
+  > Sors is a four-voice West Coast synthesiser plug-in for macOS and Windows. It brings the open nature of modular synthesis into a focused, intuitive…
+  also: https://rekkerd.org/monocle-instruments-releases-sors-semi-modular-west-coast-synth-plugin/
 - 5.5 | news | 2 sources: KVR Audio top stories; Rekkerd | 2026-12-21 | Decomposer Releases Sitala Drum Sampler v3.0 for macOS, Windows and Linux | https://www.kvraudio.com/news/decomposer-releases-sitala-drum-sampler-v3-0-for-macos-windows-and-linux-70730?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70730
   > Decomposer has released Sitala 3.0 , the biggest update to its 16-pad drum sampler to date. Sitala has been popular for electronic drums - version 3.0 adds…
   also: https://rekkerd.org/decomposer-updates-sitala-drum-sampler-to-v3-0-incl-realistic-acoustic-drums/
 - 5.5 | news | 2 sources: KVR Audio top stories; Bedroom Producers Blog | 2026-12-21 | BLEASS releases Spectral Gate - Free Spectral Gate Plug-in | https://www.kvraudio.com/news/bleass-releases-spectral-gate---free-spectral-gate-plug-in-70652?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70652
   > BLEASS has released BLEASS Spectral Gate , a free spectral gate plug-in that splits the sound into thousands of thin frequency bands and decides which of them…
   also: https://bedroomproducersblog.com/2026/12/21/bleass-spectral-gate/
-- 4.0 | news | 1 sources: Synth Anatomy | 2026-12-21 | E-MU Audity: will Dave Rossum’s analog polysynth finally arrive at NAMM 2027? | https://synthanatomy.com/2026/12/e-mu-audity-will-dave-rossums-analog-polysynth-finally-arrive-at-namm-2027.html
-  > Rossum Electro-Music is teasing a new product for NAMM 2027, possibly the E-MU Audity polyphonic analog Synthesizer as a product. In a little over a month,…
-- 4.0 | news | 1 sources: CDM (Create Digital Music) | 2026-12-21 | Free BLEASS Spectral Gate on Mac, Windows, Linux, and iOS | https://cdm.link/free-bleass-spectral-gate/
-  > The beautifully designed lineup from BLEASS, across desktop and mobile, continues to blossom. Today, you can grab a free spectral gate -- band-by-band…
 
-## culture (80 stories)
+## culture (58 stories)
 - 5.0 | news | 1 sources: Mashable | 2026-12-21 | SNL sees Pete Davidson as Howard Lutnick in Senate hearing over Nvidia scandal | https://mashable.com/entertainment/snl-nvidia-senate-hearing-pete-davidson-howard-lutnick
   > Pete Davidson made a few appearances on "SNL," including as Commerce Secretary Howard Lutnick, testifying before the Senate on the Nvidia scandal.
 - 4.0 | news | 1 sources: Polygon | 2026-12-21 | 'Pokémon Legends Z-A' Just Hit Its Lowest Price Ever On Nintendo Switch | https://www.polygon.com/pokemon-legends-za-target-price-sale-rpg-switch/
@@ -270,7 +271,7 @@
   > Singer Frankie Valli died Sunday of pneumonia due to respiratory failure, a representative confirmed to People on Monday. Valli was 92. Valli’s death was…
   also: https://www.rollingstone.com/music/music-news/frankie-valli-cause-of-death-revealed-1235681073/
 
-## film (59 stories)
+## film (38 stories)
 - 4.0 | news | 3 sources: Polygon; Variety; The Hollywood Reporter | 2026-12-21 | ‘Dungeon Crawler Carl’ Movie in the Works With Director Taika Waititi, Joining Peacock’s TV Series as Franchise Expands (EXCLUSIVE) | https://variety.com/2026/tv/news/dungeon-crawler-carl-movie-taika-waititi-tv-series-peacock-1236981378/
   > The dungeon is adding a few more levels: NBCUniversal is expanding its “Dungeon Crawler Carl” TV series adaptation into a franchise that spans TV and movies. In addition to the currently planned Peacock TV series from Seth MacFarlane’s Fuzzy Door, NBCU is developing a Universal theatrical film directed by Taika Waititi based on author Matt […]
   also: https://www.polygon.com/dungeon-crawler-carl-movie-taika-waititi/ https://www.hollywoodreporter.com/movies/movie-news/dungeon-crawler-carl-movie-taika-waititi-universal-series-1236781440/
@@ -280,11 +281,10 @@
 - 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-21 | ‘Family Guy,’ ‘Bob’s Burgers’ and ‘American Dad’ Set 2027 Release Dates on Fox After Skipping Fall | https://variety.com/2026/tv/news/family-guy-bobs-burgers-american-dad-2027-release-dates-1236981624/
   > Fox’s “Animation Domination” lineup of “Family Guy,” “Bob’s Burgers” and “American Dad,” which took the fall off, is back with new seasons starting Sunday, Feb. 21. Fox announced the return of all three shows as it revealed more of its Winter 2027 plans on Monday. Per the network, “Family Guy” is back with Season 25 […]
   also: https://www.hollywoodreporter.com/tv/tv-news/family-guy-bobs-burgers-american-dad-2027-premiere-dates-1236781500/
-- 2.5 | news | 2 sources: IndieWire; BBC World | 2026-12-20 | 'Dunesday' helps smash US box office record with $465m weekend | https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss
-  > Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.
-  also: https://www.indiewire.com/news/box-office/dunesday-smashes-records-1-billion-global-box-office-dune-3-avengers-doomsday-1235238340/
 - 1.0 | news | 1 sources: Variety | 2026-12-21 | Tom Holland Bashes ‘Spider-Man: Brand New Day’ Test Screenings for Threatening to Make the Movie ‘Horrendous’ | https://variety.com/2026/film/news/tom-holland-spider-man-brand-new-day-test-screenings-horrendous-1236981388/
   > Tom Holland learned to trust his instincts during the making of “Spider-Man: Brand New Day,” a critical and commercial triumph that nearly got derailed by audience test screenings. Speaking to his younger brother Sam on the “Grill Your Guest,” podcast, Holland went into greater detail on the process. “When we watched [director Destin Daniel Cretton’s] […]
+- 1.0 | news | 1 sources: Variety | 2026-12-21 | ‘Ebenezer’ Prosthetics, Hair and Makeup Designers Break Down Johnny Depp and the Ghosts’ Looks | https://variety.com/2026/artisans/news/ebenezer-prosthetics-hair-makeup-johnny-depp-ghosts-1236978937/
+  > “Ebenezer” isn’t like any adaptation of Charles Dickens’ “A Christmas Carol” you’ve seen before. The PG-13 take on the holiday classic is genuinely terrifying at times, with a cast of ghostly and ghastly figures led by Johnny Depp in a prosthetic-enhanced Scrooge visage. Director Ti West brought on a prosthetics, hair and makeup team to […]
 
 ## other (6 stories)
 - 4.0 | news | 1 sources: Atlas Obscura | 2026-12-21 | Ky Co Beach in Quy Nhon Dong, Vietnam | https://www.atlasobscura.com/places/ky-co-beach

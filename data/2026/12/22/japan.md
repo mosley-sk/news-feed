@@ -1,6 +1,7 @@
-# japan — 2026-12-22 (Tokyo) — 41 items
+# japan — 2026-12-22 (Tokyo) — 71 items
 # kind | source | published | title | link
 
+- official | Bank of Japan | 2026-12-22 | Bank of Japan Accounts (December 20) | http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm
 - news | Japan Today | 2026-12-21 | New Israeli PM seeks to show Trump he's the right kind of ally | https://japantoday.com/category/world/new-israeli-pm-seeks-to-show-trump-he%27s-the-right-kind-of-ally
 - news | Japan Today | 2026-12-21 | NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount | https://japantoday.com/category/world/nato-allies-deploy-anti-drone-assets-to-romania-as-black-sea-attacks-mount
 - news | Japan Today | 2026-12-21 | UK man who raped, drugged wife in Pelicot-like case jailed for at least 24 years | https://japantoday.com/category/world/uk-man-who-raped-wife-in-pelicot-like-case-to-be-sentenced1
@@ -30,6 +31,8 @@
 - news | Japan Today | 2026-12-21 | Record 321 teachers in Japan punished in FY2025 for sexual misconduct | https://japantoday.com/category/national/record-321-teachers-in-japan-punished-in-fy-2025-for-sexual-misconduct
 - news | Japan Today | 2026-12-21 | High school employee gets 18 months over hamster killing | https://japantoday.com/category/crime/japanese-high-school-employee-gets-18-months-over-hamster-killing
 - news | Japan Today | 2026-12-21 | 2 alleged members of ShinyHunters hacking group charged with ransom plot against companies | https://japantoday.com/category/world/2-alleged-members-of-shinyhunters-hacking-group-charged-with-ransom-plot-against-companies
+- news | Japan Today | 2026-12-22 | Ten-man Villa hold firm as Alysson double sinks Chelsea | https://japantoday.com/category/sports/ten-man-villa-hold-firm-as-alysson-double-sinks-chelsea
+- news | Japan Today | 2026-12-22 | North Korea's Kim vows to bolster nuclear forces at year-end party meeting | https://japantoday.com/category/world/north-korea%27s-kim-vows-to-bolster-nuclear-forces-at-year-end-party-meeting
 - news | Nikkei Asia |  | BYD brings Shark hybrid pickup to China to rekindle domestic sales | https://asia.nikkei.com/spotlight/electric-cars-in-china/byd-brings-shark-hybrid-pickup-to-china-to-rekindle-domestic-sales
 - news | Nikkei Asia |  | Vietnam's rise and food heritage fuel surge in fine dining | https://asia.nikkei.com/spotlight/asean-money/vietnam-s-rise-and-food-heritage-fuel-surge-in-fine-dining
 - news | Nikkei Asia |  | Japan's defense billions buy less than you might think | https://asia.nikkei.com/opinion/japan-s-defense-billions-buy-less-than-you-might-think
@@ -42,3 +45,30 @@
 - news | Nikkei Asia |  | Copper prices caught in tug of war between AI jitters and tight supply | https://asia.nikkei.com/business/markets/commodities/copper-prices-caught-in-tug-of-war-between-ai-jitters-and-tight-supply
 - news | Nikkei Asia |  | Sony abandons offer for lens maker Tamron in strategy rethink | https://asia.nikkei.com/business/business-deals/sony-abandons-offer-for-lens-maker-tamron-in-strategy-rethink
 - news | Nikkei Asia |  | US Congress passes sweeping controls on chip exports to China | https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china
+- news | Nikkei Asia |  | Asian tech stocks slump as US passes AI chip export control bill | https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill
+- news | Nikkei Asia |  | Bank of Korea staff cry foul over proposed move out of Seoul | https://asia.nikkei.com/economy/central-banks/bank-of-korea-staff-cry-foul-over-proposed-move-out-of-seoul
+- news | Nikkei Asia |  | Thailand energy major Banpu aims to meet solar demand from industrial parks | https://asia.nikkei.com/business/energy/thailand-energy-major-banpu-aims-to-meet-solar-demand-from-industrial-parks
+- news | Nikkei Asia |  | Japan defense chief told of suspected foul play in SDF death, emails show | https://asia.nikkei.com/politics/defense/japan-defense-chief-told-of-suspected-foul-play-in-sdf-death-emails-show
+- news | Nikkei Asia |  | Advanced drugs, AI tools shrink Japan's medical sales force | https://asia.nikkei.com/business/pharmaceuticals/advanced-drugs-ai-tools-shrink-japan-s-medical-sales-force
+- news | The Japan Times | 2026-12-22 | No place like home: For foreign residents in Japan, the holidays can be a lonely occasion | https://www.japantimes.co.jp/community/2026/12/22/our-lives/foreign-residents-holiday-loneliness/
+- news | The Japan Times | 2026-12-22 | Israel’s Eisenkot seeks to show Trump he’s the right kind of ally | https://www.japantimes.co.jp/news/2026/12/22/world/politics/israeli-pm-trump-ally/
+- news | The Japan Times | 2026-12-22 | Vance’s quest to emerge from Trump’s shadow meets skepticism on the young right | https://www.japantimes.co.jp/news/2026/12/22/world/vance-trump-young-right/
+- news | The Japan Times | 2026-12-22 | AI chip curbs passed by U.S. Congress in wake of Nvidia scandal | https://www.japantimes.co.jp/business/2026/12/22/tech/ai-chip-curbs-congress-nvidia/
+- news | The Japan Times | 2026-12-22 | Bodyguards and burner phones: European defense firms step up security over Russia threat | https://www.japantimes.co.jp/news/2026/12/22/world/politics/europe-defense-firms-russia/
+- news | The Japan Times | 2026-12-22 | Carney faces climate backlash as he tries to protect Canada’s economy | https://www.japantimes.co.jp/environment/2026/12/22/climate-change/carney-climate-canada-economy/
+- news | The Japan Times | 2026-12-22 | Sumitomo Mitsui boosts trading business to reduce reliance on rate hikes | https://www.japantimes.co.jp/business/2026/12/22/companies/sumitomo-mitsui-financial-ceo-interview/
+- news | The Japan Times | 2026-12-22 | Myanmar sentences 18 Thais to 27 years in prison over scams | https://www.japantimes.co.jp/news/2026/12/22/asia-pacific/crime-legal/myanmar-18-thai-prison-scams/
+- news | The Japan Times | 2026-12-22 | Poland works to secure NATO’s border with Russian exclave | https://www.japantimes.co.jp/news/2026/12/22/world/politics/poland-nato-border-russia/
+- news | The Japan Times | 2026-12-22 | Sony scuttles takeover of lens-maker Tamron in volatile market | https://www.japantimes.co.jp/business/2026/12/22/companies/sony-tamron-takeover-abandon/
+- news | The Japan Times | 2026-12-22 | Idled Nomura crypto team plays padel as bank puts trades on hold | https://www.japantimes.co.jp/business/2026/12/22/companies/nomura-crypto-business-mistakes/
+- news | The Japan Times | 2026-12-22 | Takaichi calls for wage hikes at levels similar to recent years | https://www.japantimes.co.jp/business/2026/12/22/economy/japan-takaichi-wage-hike-call/
+- news | The Japan Times | 2026-12-22 | Surveillance tools and intelligence build-out boost U.S. immigration enforcement | https://www.japantimes.co.jp/news/2026/12/22/world/politics/ice-target-lists-intelligence/
+- news | The Japan Times | 2026-12-22 | Kim stresses nuclear red line after Trump’s overture | https://www.japantimes.co.jp/news/2026/12/22/asia-pacific/politics/kim-jong-un-nuclear-trump/
+- news | The Japan Times | 2026-12-22 | NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount | https://www.japantimes.co.jp/news/2026/12/22/world/politics/nato-drone-romania-black-sea/
+- news | The Japan Times | 2026-12-22 | Imperial Brands rejects latest bid by Altria Group and Japan Tobacco | https://www.japantimes.co.jp/business/2026/12/22/companies/imperial-rejects-jt-fourth-takeover-offer/
+- news | The Japan Times | 2026-12-22 | Sam Merrill leads team effort as Cavaliers top Knicks | https://www.japantimes.co.jp/sports/2026/12/22/basketball/cavs-knicks-nike-durant/
+- news | The Japan Times | 2026-12-22 | WHO probes unexplained spread of deadly MERS virus in northwest China | https://www.japantimes.co.jp/news/2026/12/22/asia-pacific/science-health/who-mers-virus-china/
+- news | The Japan Times | 2026-12-22 | Alysson brace gives Emery’s 10-man Villa early Christmas present at Chelsea | https://www.japantimes.co.jp/sports/2026/12/22/soccer/villa-chelsea-alysson/
+- news | The Japan Times | 2026-12-22 | Nadal to face Shelton as MGM Slam announces 2027 field | https://www.japantimes.co.jp/sports/2026/12/22/tennis/nadal-return-mgm-slam/
+- news | The Japan Times | 2026-12-22 | Allowances for imperial family to rise for first time in 30 years | https://www.japantimes.co.jp/news/2026/12/22/japan/imperial-family-allowance-raise/
+- news | The Japan Times | 2026-12-22 | India finds trade allies in West to counter China’s dominance | https://www.japantimes.co.jp/news/2026/12/22/asia-pacific/politics/india-trade-west-china/

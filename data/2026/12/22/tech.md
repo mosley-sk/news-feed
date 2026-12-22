@@ -1,4 +1,4 @@
-# tech — 2026-12-22 (Tokyo) — 77 items
+# tech — 2026-12-22 (Tokyo) — 92 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-21 | Years of Flock data is slated for deletion | https://www.404media.co/years-of-flock-data-is-slated-for-deletion/
@@ -22,7 +22,10 @@
 - news | Hacker News (200+ points) | 2026-12-21 | Google Antigravity on Android and iOS | https://antigravity.google/blog/antigravity-mobile/
 - news | Hacker News (200+ points) | 2026-12-21 | There's currently no reason to use Fable 5.2 or Opus 5.5 | https://micjm.com/blog/fable-5-2-and-opus-5-5/
 - news | Hacker News (200+ points) | 2026-12-21 | Opus 5.6 and Sonnet 5.6 | https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+- news | Hacker News (200+ points) | 2026-12-21 | Upload your agent logs to accelerate open-source LLM research | https://commontraces.org/
 - news | Hacker News (200+ points) | 2026-12-21 | Don't cancel your subscriptions, open-source your traces | https://www.jonat.li/writing/share-your-traces
+- news | Hacker News (200+ points) | 2026-12-21 | Opus 5.6 can't write a tokenizer | https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1
+- news | Hacker News (200+ points) | 2026-12-21 | Opus 5.6 blocks any research in number theory and algebraic geometry | https://twitter.com/littmath/status/2135122318204526837
 - blog | Hugging Face blog | 2026-12-21 | From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano | https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck
 - blog | Hugging Face blog | 2026-12-21 | Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters | https://huggingface.co/blog/LiquidAI/lfm3-dflash2
 - news | IEEE Spectrum | 2026-12-21 | China’s Memory-Chip Makers Will Take on the World in 2027 | https://spectrum.ieee.org/chinese-memory-industry
@@ -30,7 +33,10 @@
 - news | MIT Technology Review | 2026-12-21 | Why biologists sense an AI reckoning ahead | https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/
 - blog | OpenAI news | 2026-12-10 | Firmware Vulnerability Research With Codex | https://openai.com/business/learn/firmware-vulnerability-research-with-codex
 - blog | OpenAI news | 2026-12-21 | Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak | https://openai.com/index/introducing-gpt-6-2-cyber
+- blog | OpenAI news | 2026-12-21 | Hebbia gets the right answer in 40% fewer steps with GPT-6.3 | https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra
 - blog | Simon Willison | 2026-12-21 | Datasette Files (Datasette Advent Day 21) | https://simonwillison.net/2026/Dec/21/datasette-files/
+- blog | Simon Willison | 2026-12-21 | Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you | https://simonwillison.net/2026/Dec/21/claude-5-6/
+- blog | Simon Willison | 2026-12-21 | Quoting Artificial Analysis | https://simonwillison.net/2026/Dec/21/artificial-analysis/
 - news | TechCrunch | 2026-12-21 | OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence | https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/
 - news | TechCrunch | 2026-12-21 | Earendil releases Pi Roam, an open source agentic operating system | https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/
 - news | TechCrunch | 2026-12-21 | Proton takes on Google Translate with a privacy-focused translation service | https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/
@@ -60,6 +66,13 @@
 - news | Techmeme | 2026-12-21 | OpenAI releases GPT-6.2 Cyber to select Daybreak customers, calling it its strongest model for finding exploits and patching bugs, even without source code (OpenAI) | https://www.techmeme.com/261221/p41#a261221p41
 - news | Techmeme | 2026-12-21 | House votes 331-0 to pass a chip export control package with AI Overwatch, MATCH, and Chip Security acts, sending it to Trump after unanimous Senate approval (Justin Papp/CNBC) | https://www.techmeme.com/261221/p42#a261221p42
 - news | Techmeme | 2026-12-21 | Elon Musk confirms that X removed view counts from posts in its main feed and plans to remove "all engagement metrics" from the feed to reduce "pixel noise" (Kevin Dolak/The Hollywood Reporter) | https://www.techmeme.com/261221/p43#a261221p43
+- news | Techmeme | 2026-12-21 | Elon Musk and SpaceX begin donating SpaceX shares to Trump Accounts, fulfilling a pledge that could top $20B; SpaceX says 9.2M accounts received two shares each (Theodore Schleifer/New York Times) | https://www.techmeme.com/261221/p44#a261221p44
+- news | Techmeme | 2026-12-21 | Opus 5.6 tops Artificial Analysis' Intelligence Index, with Opus 5.6 (xhigh) matching Fable 5.2 (max) at ~10% of the cost/task; knowledge work results are mixed (Artificial Analysis) | https://www.techmeme.com/261221/p45#a261221p45
+- news | Techmeme | 2026-12-21 | Baltimore-based Apkudo, which uses AI to grade used phones and other devices for trade-in programs, announces $105M in funding, after last raising ~$38M in 2023 (Ana-Maria Stanciuc/The Next Web) | https://www.techmeme.com/261221/p46#a261221p46
+- news | Techmeme | 2026-12-21 | Google launches Antigravity apps for Android and iOS; they're not currently available in the European Economic Area, the UK, or Switzerland (Ana Maria Constantin/The Next Web) | https://www.techmeme.com/261221/p47#a261221p47
+- news | Techmeme | 2026-12-22 | An investigation that lured operatives to a GPS-tracked HDD in London finds hackers, likely China-backed, hijacked The Intercept's Signal tip line for months (Hewa) | https://www.techmeme.com/261221/p48#a261221p48
+- news | Techmeme | 2026-12-22 | The US Congress passes the Death Bets Act, banning prediction markets from offering bets that depend on someone's death, like war, sending it to Trump's desk (Osmond Chia/BBC) | https://www.techmeme.com/261221/p49#a261221p49
+- news | Techmeme | 2026-12-22 | The US FTC sues Roblox and its CEO for allegedly deceiving parents about the safety of its platform, especially its text and voice chat features (Jody Godoy/Reuters) | https://www.techmeme.com/261221/p50#a261221p50
 - news | The Register | 2026-12-21 | Failed December update install? Microsoft suggests the nuclear option: reinstall Windows | https://www.theregister.com/os-platforms/2026/12/21/failed-december-update-install-microsoft-suggests-the-nuclear-option-reinstall-windows/5317933
 - news | The Register | 2026-12-21 | Why longer lifecycles, not bigger budgets, are the answer to rising infrastructure hardware costs | https://www.theregister.com/storage/2026/12/21/sponsored-why-longer-lifecycles-not-bigger-budgets-are-the-answer-to-rising-infrastructure-hardware-costs/5317236
 - news | The Register | 2026-12-21 | Chip industry raking in cash ... for now, thanks to AI. But the future looks uncertain | https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945
@@ -74,6 +87,8 @@
 - news | The Verge | 2026-12-21 | Anthropic debuts new models with controversial restrictions on AI research | https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions
 - news | The Verge | 2026-12-21 | The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored | https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended
 - news | The Verge | 2026-12-21 | Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards | https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1
+- news | The Verge | 2026-12-21 | Congress approves warrantless surveillance — but swears change is coming | https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed
+- news | The Verge | 2026-12-21 | Nvidia scandal propels Congress to crack down on chip exports | https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia
 - news | Wired | 2026-12-21 | Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed | https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/
 - news | Wired | 2026-12-21 | A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance | https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/
 - news | Wired | 2026-12-21 | The 13 Best Gifts for the Techie in Your Life (2026) | https://www.wired.com/story/best-tech-gifts-2026/
