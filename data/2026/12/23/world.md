@@ -1,4 +1,4 @@
-# world — 2026-12-23 (Tokyo) — 88 items
+# world — 2026-12-23 (Tokyo) — 93 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-22 | Death toll in Serbia blasts rises to 20 as Russia denies involvement | https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss
@@ -26,6 +26,9 @@
 - news | Al Jazeera | 2026-12-22 | US Red Cross decries $25m sale of historic headquarters to Trump family org | https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss
 - news | Al Jazeera | 2026-12-22 | Serbian ex-PM arrested for alleged corruption: Could Vucic be next? | https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next?traffic_source=rss
 - news | Al Jazeera | 2026-12-22 | Sixth man jailed for sexual abuse of British woman in Pelicot-like case | https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Top ICC official says states must act ‘now’ to protect against US sanctions | https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | US FCC appeals a court ruling in Disney licence renewal dispute | https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Israeli student says he’d rather be a Nazi than an Arab in school debate | https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss
 - news | BBC World | 2026-12-22 | Inside the fight to stop Ebola spreading in DR Congo | https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-22 | US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims | https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-22 | Iran blames US for deadly drone strike in Iraq | https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss
@@ -55,6 +58,7 @@
 - news | France 24 | 2026-12-22 | Knesset to probe claims of Iran strike | https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike
 - news | France 24 | 2026-12-22 | Macron pledges support for Lebanese reconstruction | https://www.france24.com/en/video/20261222-macron-pledges-support-for-lebanese-reconstruction
 - news | France 24 | 2026-12-22 | Lebanon: French president has vowed to support government | https://www.france24.com/en/lebanon-french-president-has-vowed-to-support-government
+- news | France 24 | 2026-12-22 | How the Nvidia scandal rattled the US in the AI race with China | https://www.france24.com/en/business/20261222-how-the-nvidia-scandal-rattled-the-us-in-the-ai-race-with-china
 - news | NPR World | 2026-12-22 | 119th Congress comes to a close. And, Trump aims to expand federal childcare program | https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents
 - news | NPR World | 2026-12-22 | Australia says criminal groups, not state actors, are behind a wave of cyberattacks | https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks
 - news | NPR World | 2026-12-22 | North Korean leader Kim calls for further expansion of nuclear forces in 2027 | https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027
@@ -87,5 +91,6 @@
 - news | The Guardian World | 2026-12-22 | Rape support hotlines ‘inundated’ with calls after Joanne Young case | https://www.theguardian.com/society/2026/dec/22/support-lines-inundated-sexual-abuse-cases
 - news | The Guardian World | 2026-12-22 | Former military officer loses challenge against Afghanistan killings inquiry | https://www.theguardian.com/uk-news/2026/dec/22/former-military-officer-loses-challenge-against-afghanistan-killings-inquiry
 - news | The Guardian World | 2026-12-22 | Met launches murder inquiry after 17-year-old found with stab wounds after car crash | https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry
+- news | The Guardian World | 2026-12-22 | UK grid operator says it may need more cash as balancing costs rise | https://www.theguardian.com/environment/2026/dec/22/uk-grid-operator-says-it-may-need-more-cash-as-balancing-costs-rise
 - official | UN News | 2026-12-22 | Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN | https://news.un.org/feed/view/en/story/2026/12/1169046
 - official | UN News | 2026-12-22 | As super El Niño peaks, impact will last through 2027 | https://news.un.org/feed/view/en/story/2026/12/1169045

@@ -1,0 +1,45 @@
+# clinical — 2026-12-23 (Tokyo) — 42 items
+# kind | source | published | title | link
+
+- institute | Cochrane | 2026-12-21 | Brazil recommends skin-to-skin contact after birth following Cochrane review | https://www.cochrane.org/about-us/news/brazil-recommends-skin-skin-contact-after-birth-following-cochrane-review
+- journal | JAMA | 2026-12-22 | JAMA | https://jamanetwork.com/journals/jama/fullarticle/2858257
+- journal | JAMA | 2026-12-22 | JAMA Editors' Summary Podcast November 25, 2026 | https://jamanetwork.com/journals/jama/fullarticle/2857414
+- journal | JAMA | 2026-12-22 | Teen Social Media Use and Potential Impact of Platform-Based Safety Restrictions | https://jamanetwork.com/journals/jama/fullarticle/2857212
+- journal | JAMA | 2026-12-22 | Dapagliflozin and Acute Kidney Injury After Cardiac Surgery | https://jamanetwork.com/journals/jama/fullarticle/2857211
+- journal | JAMA | 2026-12-22 | Dapagliflozin and Acute Kidney Injury After Cardiac Surgery | https://jamanetwork.com/journals/jama/fullarticle/2857210
+- journal | JAMA | 2026-12-22 | Review of Postural Orthostatic Tachycardia Syndrome | https://jamanetwork.com/journals/jama/fullarticle/2857209
+- journal | JAMA | 2026-12-22 | Dapagliflozin and Acute Kidney Injury After Cardiac Surgery—Reply | https://jamanetwork.com/journals/jama/fullarticle/2857208
+- journal | JAMA | 2026-12-22 | Review of Postural Orthostatic Tachycardia Syndrome—Reply | https://jamanetwork.com/journals/jama/fullarticle/2857207
+- journal | JAMA | 2026-12-22 | Complaint | https://jamanetwork.com/journals/jama/fullarticle/2857205
+- journal | JAMA | 2026-12-22 | Two Complaints: The Patient’s and the Physician’s | https://jamanetwork.com/journals/jama/fullarticle/2857204
+- journal | JAMA | 2026-12-22 | FDA Approves Weekly Insulin for Pediatric Type 2 Diabetes | https://jamanetwork.com/journals/jama/fullarticle/2857201
+- journal | JAMA | 2026-12-22 | CDC Imposes New Ebola-Related Air Travel Regulations | https://jamanetwork.com/journals/jama/fullarticle/2857200
+- journal | JAMA | 2026-12-22 | Delirium During Hospitalization Linked to Long-Term Cognitive Decline | https://jamanetwork.com/journals/jama/fullarticle/2857199
+- journal | JAMA | 2026-12-22 | Global Burden of Anorexia and Bulimia Continues to Rise | https://jamanetwork.com/journals/jama/fullarticle/2857198
+- journal | JAMA | 2026-12-22 | Symptom Misrepresentation May Contribute to Antibiotic Overuse | https://jamanetwork.com/journals/jama/fullarticle/2857197
+- journal | JAMA | 2026-12-22 | NASEM Report Calls for New Funding Model to Strengthen Primary Care Access | https://jamanetwork.com/journals/jama/fullarticle/2857196
+- journal | JAMA | 2026-12-22 | A New Framework for Female Cardiovascular Health | https://jamanetwork.com/journals/jama/fullarticle/2857194
+- journal | JAMA | 2026-12-22 | Postherpetic Neuralgia | https://jamanetwork.com/journals/jama/fullarticle/2857072
+- journal | JAMA | 2026-12-22 | Some Lessons of War-Time Undernutrition | https://jamanetwork.com/journals/jama/fullarticle/2857071
+- journal | JAMA | 2026-12-22 | Total Intravenous vs Volatile Inhalational Anesthesia and Recovery From Major Noncardiac Surgery | https://jamanetwork.com/journals/jama/fullarticle/2857070
+- journal | JAMA | 2026-12-22 | Total Intravenous vs Volatile Inhalational Anesthesia and Recovery From Major Noncardiac Surgery | https://jamanetwork.com/journals/jama/fullarticle/2857069
+- journal | JAMA | 2026-12-22 | Total Intravenous vs Volatile Inhalational Anesthesia and Recovery From Major Noncardiac Surgery | https://jamanetwork.com/journals/jama/fullarticle/2857068
+- journal | JAMA | 2026-12-22 | Total Intravenous vs Volatile Inhalational Anesthesia and Recovery From Major Noncardiac Surgery | https://jamanetwork.com/journals/jama/fullarticle/2857067
+- journal | JAMA | 2026-12-22 | Total Intravenous vs Volatile Inhalational Anesthesia and Recovery From Major Noncardiac Surgery—Reply | https://jamanetwork.com/journals/jama/fullarticle/2857066
+- journal | JAMA | 2026-12-22 | Hypertrophic Cardiomyopathy: A Review | https://jamanetwork.com/journals/jama/fullarticle/2857064
+- journal | JAMA | 2026-12-22 | Trends in Menopause Hormone Therapy | https://jamanetwork.com/journals/jama/fullarticle/2857044
+- journal | JAMA | 2026-12-22 | Make It Beautiful | https://jamanetwork.com/journals/jama/fullarticle/2857038
+- journal | JAMA | 2026-12-22 | Patient Information: Postural Orthostatic Tachycardia Syndrome | https://jamanetwork.com/journals/jama/fullarticle/2856709
+- journal | JAMA | 2026-12-22 | Medical Countermeasures for Radionuclide Internal Contamination | https://jamanetwork.com/journals/jama/fullarticle/2856702
+- journal | JAMA | 2026-12-22 | HOPO 14-1, an Oral Actinide Chelator | https://jamanetwork.com/journals/jama/fullarticle/2856697
+- journal | JAMA | 2026-12-22 | The ISCHEMIA Trial a Decade Later | https://jamanetwork.com/journals/jama/fullarticle/2856397
+- journal | JAMA | 2026-12-22 | Long-Term Survival After Initial Invasive or Conservative Management of Stable Coronary Disease | https://jamanetwork.com/journals/jama/fullarticle/2856396
+- journal | JAMA | 2026-12-22 | Long-Term Survival After Initial Invasive or Conservative Management of Stable Coronary Disease in ISCHEMIA-EXTEND Research Summary | https://jamanetwork.com/journals/jama/fullarticle/2856395
+- journal | JAMA | 2026-12-22 | Navigational Health in Health Care | https://jamanetwork.com/journals/jama/fullarticle/2856291
+- journal | JAMA | 2026-12-22 | Erasing Federal Sexual Orientation and Gender Identity Data | https://jamanetwork.com/journals/jama/fullarticle/2856281
+- journal | JAMA | 2026-12-22 | Payment Reform and Heart Failure | https://jamanetwork.com/journals/jama/fullarticle/2856167
+- journal | JAMA | 2026-12-22 | Wagering on Unfinished Experiments—Prediction Markets and Clinical Trial Integrity | https://jamanetwork.com/journals/jama/fullarticle/2855990
+- journal | JAMA | 2026-12-22 | Incorrect Affiliation | https://jamanetwork.com/journals/jama/fullarticle/2855714
+- journal | JAMA | 2026-12-22 | Individualized Cardiac Index–Guided Hemodynamic Therapy in High-Risk Patients | https://jamanetwork.com/journals/jama/fullarticle/2855713
+- journal | JAMA | 2026-12-22 | Individualized Cardiac Index–Guided Hemodynamic Therapy in High-Risk Patients Undergoing Elective Major Abdominal Surgery Research Summary | https://jamanetwork.com/journals/jama/fullarticle/2855712
+- blog | Science-Based Medicine | 2026-12-22 | The MAHA Amnesia Project: Dr. Marty Makary and Vaping | https://sciencebasedmedicine.org/the-maha-amnesia-project-dr-marty-makary-and-vaping/?utm_source=rss&utm_medium=rss&utm_campaign=the-maha-amnesia-project-dr-marty-makary-and-vaping

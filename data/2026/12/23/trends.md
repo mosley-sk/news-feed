@@ -1,0 +1,117 @@
+# trends — 2026-12-23 (Tokyo) — 114 items
+# kind | source | published | title | link
+
+- news | Boing Boing | 2026-12-22 | Save your slides and make them social-media ready with the Kodak Slide N Scan for $164.97 | https://boingboing.net/2026/12/22/save-your-slides-and-make-them-social-media-ready-with-the-kodak-slide-n-scan-for-164-97.html
+- news | Boing Boing | 2026-12-22 | Legend of Zelda trailer out | https://boingboing.net/2026/12/22/legend-of-zelda-trailer-out.html
+- news | Boing Boing | 2026-12-22 | Surprisingly, steak boiled in citric acid isn't great | https://boingboing.net/2026/12/22/surprisingly-steak-boiled-in-citric-acid-isnt-great.html
+- news | Boing Boing | 2026-12-22 | PlayStation deletes Christmas nostalgia tweet after fans revolt | https://boingboing.net/2026/12/22/playstation-deletes-christmas-nostalgia-tweet-after-fans-revolt.html
+- news | GIGAZINE | 2026-12-22 | ブラウザでローカル動作する文字起こしAI「chibi-asr」が登場、読み上げモデルと組み合わせてローカル動作する音声会話AIキャラをウェブサイトに実装可能 | https://gigazine.net/news/20261222-chibi-asr-llm/
+- news | GIGAZINE | 2026-12-22 | AIエージェントのログを提供しオープンモデルの開発を加速させる「commontraces」 | https://gigazine.net/news/20261222-commontraces/
+- news | GIGAZINE | 2026-12-22 | 2026年12月22日のヘッドラインニュース | https://gigazine.net/news/20261222-headline/
+- news | GIGAZINE | 2026-12-22 | AIに自動販売機を1年間経営させるベンチマーク「Vending-Bench 3」でGPT-6.3 Astraが2位のClaude Fable 5.2に5倍以上の差をつけて圧勝 | https://gigazine.net/news/20261222-vending-bench-3/
+- news | GIGAZINE | 2026-12-22 | 全ユーザーのGeminiチャットタイトルをリアルタイムで取得する方法が発見される | https://gigazine.net/news/20261222-gemini-chat-title-leak/
+- news | GIGAZINE | 2026-12-22 | 砂糖＋強炭酸で後味まで爽やかな「三ツ矢冬の贅沢スイート」試飲レビュー | https://gigazine.net/news/20261222-mitsuya-winter-sweet/
+- news | GIGAZINE | 2026-12-22 | 中国は内モンゴル自治区に34GW規模のデータセンターを展開予定 | https://gigazine.net/news/20261222-inner-monglia-data-center/
+- news | GIGAZINE | 2026-12-22 | 実写映画版「ゼルダの伝説」の最初のトレーラーがついに公開、新キャストも続々発表＆公開日は2027年4月29日に決定 | https://gigazine.net/news/20261222-zelda-movie-direct/
+- news | Google Trends Japan | 2026-12-22 | 神野大地 | https://trends.google.com/trends/explore?geo=JP&q=%E7%A5%9E%E9%87%8E%E5%A4%A7%E5%9C%B0&date=2026-12-22+2026-12-22
+- news | Google Trends Japan | 2026-12-22 | ブラッククローバー | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%90%E3%83%BC&date=2026-12-23+2026-12-23
+- news | Google Trends Japan | 2026-12-22 | ヒカル | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%92%E3%82%AB%E3%83%AB&date=2026-12-23+2026-12-23
+- news | Google Trends Japan | 2026-12-22 | 小川彩佳 | https://trends.google.com/trends/explore?geo=JP&q=%E5%B0%8F%E5%B7%9D%E5%BD%A9%E4%BD%B3&date=2026-12-23+2026-12-23
+- news | Google Trends Japan | 2026-12-22 | 中間淳太 | https://trends.google.com/trends/explore?geo=JP&q=%E4%B8%AD%E9%96%93%E6%B7%B3%E5%A4%AA&date=2026-12-23+2026-12-23
+- news | Google Trends Japan | 2026-12-22 | クリスヘムズワース | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%98%E3%83%A0%E3%82%BA%E3%83%AF%E3%83%BC%E3%82%B9&date=2026-12-23+2026-12-23
+- news | Google Trends Japan | 2026-12-22 | ちゃん みな 離婚 | https://trends.google.com/trends/explore?geo=JP&q=%E3%81%A1%E3%82%83%E3%82%93+%E3%81%BF%E3%81%AA+%E9%9B%A2%E5%A9%9A&date=2026-12-23+2026-12-23
+- news | Google Trends Japan | 2026-12-22 | 長崎ランタンフェスティバル | https://trends.google.com/trends/explore?geo=JP&q=%E9%95%B7%E5%B4%8E%E3%83%A9%E3%83%B3%E3%82%BF%E3%83%B3%E3%83%95%E3%82%A7%E3%82%B9%E3%83%86%E3%82%A3%E3%83%90%E3%83%AB&date=2026-12-23+2026-12-23
+- news | Google Trends Japan | 2026-12-22 | ジュウリョクピエロ | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%B8%E3%83%A5%E3%82%A6%E3%83%AA%E3%83%A7%E3%82%AF%E3%83%94%E3%82%A8%E3%83%AD&date=2026-12-23+2026-12-23
+- news | Google Trends Japan | 2026-12-22 | facebook | https://trends.google.com/trends/explore?geo=JP&q=facebook&date=2026-12-23+2026-12-23
+- news | Google Trends US | 2026-12-22 | andy dalton passes joe montana | https://trends.google.com/trends/explore?geo=US&q=andy+dalton+passes+joe+montana&date=2026-12-23+2026-12-23
+- news | Google Trends US | 2026-12-22 | avengers doomsday audience scores drop | https://trends.google.com/trends/explore?geo=US&q=avengers+doomsday+audience+scores+drop&date=2026-12-23+2026-12-23
+- news | Google Trends US | 2026-12-22 | princess charlotte pink manicure | https://trends.google.com/trends/explore?geo=US&q=princess+charlotte+pink+manicure&date=2026-12-23+2026-12-23
+- news | Google Trends US | 2026-12-22 | stock market | https://trends.google.com/trends/explore?geo=US&q=stock+market&date=2026-12-23+2026-12-23
+- news | Google Trends US | 2026-12-22 | davidson basketball | https://trends.google.com/trends/explore?geo=US&q=davidson+basketball&date=2026-12-23+2026-12-23
+- news | Google Trends US | 2026-12-22 | inter - lazio | https://trends.google.com/trends/explore?geo=US&q=inter+-+lazio&date=2026-12-23+2026-12-23
+- news | Google Trends US | 2026-12-22 | jarrod agen | https://trends.google.com/trends/explore?geo=US&q=jarrod+agen&date=2026-12-23+2026-12-23
+- news | Google Trends US | 2026-12-22 | lubbock weather | https://trends.google.com/trends/explore?geo=US&q=lubbock+weather&date=2026-12-23+2026-12-23
+- news | Google Trends US | 2026-12-22 | brian wright football | https://trends.google.com/trends/explore?geo=US&q=brian+wright+football&date=2026-12-23+2026-12-23
+- news | Google Trends US | 2026-12-22 | connor mcdavid | https://trends.google.com/trends/explore?geo=US&q=connor+mcdavid&date=2026-12-23+2026-12-23
+- news | Hypebeast | 2026-12-22 | HOKA Doubles Down on Maximalist Cushioning With the Bondi 10 | https://hypebeast.com/2026/12/hoka-bondi-10-1181350-release-info
+- news | Hypebeast | 2026-12-22 | Davido Announces a Joint Album With Lil Baby for 2027 | https://hypebeast.com/2026/12/davido-lil-baby-joint-album-2027-lagos-announcement
+- news | Hypebeast | 2026-12-22 | Hiroki Nakamura Wants Every Day to Feel Like Sunday for visvim SS27 | https://hypebeast.com/2026/12/visvim-wmv-spring-summer-2027-everyday-is-sunday-collection-release-date
+- news | Hypebeast | 2026-12-22 | After Selling Out Las Vegas in 10 Minutes, LISA Is Bringing “VIVA LA LISA” to Macau | https://hypebeast.com/2026/12/lisa-macau-mini-residency-concert-show-dates-announcement-info
+- news | Hypebeast | 2026-12-22 | JFK's Go-To Hermès Briefcase Could Sell for Over $2 Million USD at Christie’s | https://hypebeast.com/2026/12/john-f-kennedy-jfk-hermes-briefcase-christies-auction-announcement-sale-info
+- news | Hypebeast | 2026-12-22 | Wrangler Announces 80th Anniversary "HERITAGE⁺" Collection | https://hypebeast.com/2026/12/wrangler-80th-anniversary-heritage-plus-collection-archive-denim-jacket-jeans-releas-info
+- news | Hypebeast | 2026-12-22 | Nike Adds a “Baroque Brown/Seal Brown” Variant to its 24.7 Recovery Boot Lineup | https://hypebeast.com/2026/12/nike-24-7-boot-baroque-brown-seal-brown-baroque-brown-seal-brown-ironstone-ir0450-201-official-images-release-info
+- news | Hypebeast | 2026-12-22 | The BTS x Fujifilm instax SQUARE 2 Maps All Seven Members in the Stars | https://hypebeast.com/2026/12/bts-instax-square-2-collaboration-release-info
+- news | Hypebeast | 2026-12-22 | You Can Finally See the ‘Avengers: Doomsday’ Post-Credit Scene in Any Theater | https://hypebeast.com/2026/12/marvel-studios-avengers-doomsday-post-credit-scene-now-added-all-showings
+- news | Hypebeast | 2026-12-22 | A Designer Rebuilt the Winamp 2.0 Interface With 1,856 LEGO Bricks | https://hypebeast.com/2026/12/a-1856-piece-lego-winamp-2-0-build-hits-lego-ideas
+- news | Hypebeast | 2026-12-22 | JAY-Z Lets 9-Year-Old Rumi Carter Tell His Story in His New Super Bowl Halftime Trailer | https://hypebeast.com/2026/12/rumi-carter-narrates-new-jay-z-super-bowl-halftime-show-apple-music-ad
+- news | Hypebeast | 2026-12-22 | The Best (and Most Controversial) Watch Collaborations of 2026 | https://hypebeast.com/2026/12/the-best-and-most-controversial-watch-collaborations-of-2026
+- news | Hypebeast | 2026-12-22 | S.Pellegrino and Ferrari Turn the Everyday Bottle Into a Geometric Centerpiece | https://hypebeast.com/2026/12/s-pellegrino-ferrari-glass-bottle-unveiling-recap
+- news | Hypebeast | 2026-12-22 | AGNI Packs ‘Kill Bill’ and ‘Perfect Blue’ Incense in VHS-Style Boxes | https://hypebeast.com/2026/12/agni-kill-bill-perfect-blue-movie-incense-shibuya-parco-pop-up
+- news | Hypebeast | 2026-12-22 | Drake’s NOCTA x Nike Air Modmax Surfaces in “Volt” and “Black/Light Racer Blue” | https://hypebeast.com/2026/12/nocta-nike-air-modmax-volt-light-racer-blue-iq6711-700-iq6711-001-first-look
+- news | Hypebeast | 2026-12-22 | ‘The Legend of Zelda’ Reveals Ganondorf in Its First Live-Action Trailer | https://hypebeast.com/2026/12/the-legend-of-zelda-live-action-movie-first-trailer-ganondorf-cast-release-date
+- news | Hypebeast | 2026-12-22 | New Era Makes Holiday Gifting Effortless With League-Wide Headwear & Apparel | https://hypebeast.com/2026/12/new-era-makes-holiday-gifting-effortless-with-league-wide-headwear-apparel
+- news | Hypebeast | 2026-12-22 | The Randall Park-Approved Travel Guide | https://hypebeast.com/2026/12/randall-park-travel-guide-priceline
+- news | Hypebeast | 2026-12-22 | Andrés Valencia Brings 'Knockout in Color' to Museo Jumex | https://hypebeast.com/2026/12/andres-valencia-brings-knockout-in-color-to-museo-jumex
+- news | Know Your Meme — entries | 2026-11-30 | One Day Little Viking | https://knowyourmeme.com/memes/one-day-little-viking
+- news | Kotaku | 2026-12-22 | Japanese Industry Figures Choose Ocarina Of Time Over GTA 6 As Game Of The Year | https://kotaku.com/japanese-industry-award-zelda-ocarina-of-time-gta6-game-of-the-year-2001011830
+- news | Kotaku | 2026-12-22 | Twitch Streamer xQc Accused Of Vibe-Coding Rip-Off Of Unreleased Indie Game After Playing Its Steam Demo | https://kotaku.com/twitch-streamer-xqc-accused-of-vibe-coding-rip-off-indie-game-steam-demo-2001012132
+- news | Kotaku | 2026-12-22 | The Origin Story Of Halo Is Being Made Into A ‘Satirical Comedy’ Movie | https://kotaku.com/halo-bungie-movie-satirical-comedy-halod-olafsson-microsoft-343-2001012135
+- news | Kotaku | 2026-12-22 | Xbox Live Is Down Right Now, With Players Locked Out Of Their Accounts (Update: It’s Working Again) | https://kotaku.com/xbox-live-is-down-along-with-most-of-microsoft-services-360-2001012157
+- news | Kotaku | 2026-12-22 | The Legend Of Zelda Movie Gets Its First Trailer And It Sure Is Leaning On Breath Of The Wild And Tears Of The Kingdom | https://kotaku.com/the-legend-of-zelda-movie-trailer-sure-is-leaning-on-breath-of-the-wild-2001012171
+- news | Kotaku | 2026-12-22 | Marathon Boss Says In-Game Metrics Show Players Are Happier Than Ever Following Addition Of PVE Update | https://kotaku.com/marathon-boss-says-in-game-metrics-show-players-are-happier-than-ever-following-addition-of-pve-update-2001012190
+- news | Kotaku | 2026-12-22 | The Internet Has Fallen In Love With The Legend Of Zelda Trailer: ‘Ganondorf Hot’ | https://kotaku.com/the-internet-has-fallen-in-love-with-the-legend-of-zelda-trailer-and-its-actors-gannondorf-hot-2001012170
+- news | Kotaku | 2026-12-22 | 16 Things We Noticed In The Legend Of Zelda Movie Trailer | https://kotaku.com/16-things-we-noticed-in-the-legend-of-zelda-movie-trailer-2001012177
+- news | Kotaku | 2026-12-22 | Judge Lets Sony Off The Hook In PS5 Tariff Refund Lawsuit | https://kotaku.com/judge-lets-sony-off-the-hook-in-ps5-tariff-refund-lawsuit-2001012253
+- news | Kotaku | 2026-12-22 | The Best Games To Play After Finishing GTA 6 | https://kotaku.com/the-best-games-to-play-after-finishing-gta-6-2001012273
+- news | Kotaku | 2026-12-22 | Everyone’s Favorite Part Of The Zelda Movie Trailer Is Howard From The Big Bang Theory | https://kotaku.com/everyones-favorite-part-of-the-zelda-movie-trailer-is-howard-from-the-big-bang-theory-2001012182
+- news | Kotaku | 2026-12-22 | The Best Video Game Characters Of 2026 | https://kotaku.com/the-best-video-game-characters-of-2026-2001011732
+- news | Kotaku | 2026-12-22 | Let’s All Jam Out To The 10 Best Needle-Drop Moments In GTA 6 | https://kotaku.com/lets-all-jam-out-to-the-10-best-needle-drop-moments-in-gta-6-2001012296
+- news | Memebase | 2026-12-22 | Reindeer Memes to Get in The Mood for Christmas | https://cheezburger.com/47750149/reindeer-memes-to-get-in-the-mood-for-christmas
+- news | Memebase | 2026-12-22 | 31 Affordable Memes to Add Into Your Weekly Budget (December 22, 2026) | https://cheezburger.com/47705605/31-affordable-memes-to-add-into-your-weekly-budget-december-22-2026
+- news | Memebase | 2026-12-22 | Funny Fridge Magnets That Hold Years of Family Memories Between the Vacation Souvenirs and the Grocery List | https://cheezburger.com/47730949/funny-fridge-magnets-that-hold-years-of-family-memories-between-the-vacation-souvenirs-and-the
+- news | Memebase | 2026-12-22 | Winter Break Memes for All Students and Teachers Escaping From the Classroom | https://cheezburger.com/47744005/winter-break-memes-for-all-students-and-teachers-escaping-from-the-classroom
+- news | Memebase | 2026-12-22 | 25 Last-Minute Christmas Memes for Those Trying to Get Everything Done Before Santa Arrives | https://cheezburger.com/47742213/25-last-minute-christmas-memes-for-those-trying-to-get-everything-done-before-santa-arrives
+- news | Memebase | 2026-12-22 | 'I Can't Work Under These Festive Conditions': 21 Hopecore Memes to Kick Off Christmas Week With a Pure Heart | https://cheezburger.com/47753733/i-cant-work-under-these-festive-conditions-21-hopecore-memes-to-kick-off-christmas-week-with-a-pure
+- news | Memebase | 2026-12-22 | 25+ of the Funniest Parenting Tweets of the Week (December 22, 2026) | https://cheezburger.com/47749125/25-of-the-funniest-parenting-tweets-of-the-week-december-22-2026
+- news | Memebase | 2026-12-22 | Tolkien Tuesday: The Best Lord of the Rings Memes This Week (December 22, 2026) | https://cheezburger.com/47757061/tolkien-tuesday-the-best-lord-of-the-rings-memes-this-week-december-22-2026
+- news | Real Sound | 2026-12-22 | grating hunny「バンドに対する覚悟だけはあった」 結成の原点と3人で築く新たな関係性、そして“愛されるバンド”へ | https://realsound.jp/2026/12/post-2623580.html
+- news | Real Sound | 2026-12-22 | UVERworld、来年4月に東京ドーム＆初のヤンマースタジアム長居公演開催 TAKUYA∞生誕祭の放送＆配信も | https://realsound.jp/2026/12/post-2623994.html
+- news | Real Sound | 2026-12-22 | Fujii Kaze（藤井 風）、鋭い視線のキメ顔からおふざけカットまで 東京ドーム公演オフショに「チャーミングな人」「風ロスです」 | https://realsound.jp/2026/12/post-2624420.html
+- news | Real Sound | 2026-12-22 | chilldspot、新曲「ニーナ」が高梨臨主演ドラマ『DYS CASCADE -連鎖する猟奇殺人-』主題歌に起用 | https://realsound.jp/2026/12/post-2624015.html
+- news | Real Sound | 2026-12-22 | Faulieu. “ビター”なライブで迎え撃つさらなる躍動 恒例年末ワンマン『Merci 2026』を振り返る | https://realsound.jp/2026/12/post-2623718.html
+- news | Real Sound | 2026-12-22 | ROIROM、『2027別府大分毎日マラソン』大会テーマソング担当 当日の大会中継番組出演も | https://realsound.jp/2026/12/post-2624174.html
+- news | Real Sound | 2026-12-22 | なきごと、メジャー1stアルバムリード曲「ミッドナイトシンドローム」先行配信 FM802にて初OAも | https://realsound.jp/2026/12/post-2624231.html
+- news | Real Sound | 2026-12-22 | 日野皓正、3年ぶりのビルボードライブ大阪公演開催 高橋佑成、石若駿ら迎えたクインテットで登場 | https://realsound.jp/2026/12/post-2624279.html
+- news | Real Sound | 2026-12-22 | AND2BLEの果敢な挑戦に裏打ちされる情熱と愛 5人を輝かせる純粋な想いの結実、ファンコン『W!nter inside』を観て | https://realsound.jp/2026/12/post-2623897.html
+- news | Real Sound | 2026-12-22 | YU’S、ショートドラマ『結婚しましょう、恋する前に』主題歌「僕じゃダメですか？」配信リリース | https://realsound.jp/2026/12/post-2624462.html
+- news | Real Sound | 2026-12-22 | 北山宏光、全国ツアー『ULTRActi:on』ファイナル公演を映像作品化 舞台裏に密着した特典映像も | https://realsound.jp/2026/12/post-2624490.html
+- news | Real Sound | 2026-12-22 | XG、マカロニえんぴつ、M!LK、アイナ・ジ・エンド、STUTSが集結 Spotify10周年記念『Spotify On Stage Tokyo 2026』レポ | https://realsound.jp/2026/12/post-2624539.html
+- news | Real Sound | 2026-12-22 | 藤田麻衣子、20周年記念ミニアルバム『そのままで』リリース 限定盤にはアニバーサリーコンサート映像＆音源も | https://realsound.jp/2026/12/post-2624538.html
+- news | Real Sound | 2026-12-22 | BRAHMAN＆ELLEGARDEN、ツーマンライブ『ONE WEEK WONDER』を12/29にZepp Hanedaで急遽開催 | https://realsound.jp/2026/12/post-2624084.html
+- news | Real Sound | 2026-12-22 | Mr.ふぉるて、『モヤモヤさまぁ～ず2』1月クールEDテーマに新曲「雨の中だろうと踊ろうよ」が起用 | https://realsound.jp/2026/12/post-2624303.html
+- news | SoraNews24 | 2026-12-22 | Why did capybaras across Japan just take baths with fruit (aside from it being adorable)? [Videos] | https://soranews24.com/2026/12/22/why-did-capybaras-across-japan-just-take-baths-with-fruit-aside-from-it-being-adorable-videos/
+- news | SoraNews24 | 2026-12-22 | Japanese man who married Hatsune Miku receives Medal of Honor from Emperor of Japan | https://soranews24.com/2026/12/23/japanese-man-who-married-hatsune-miku-receives-medal-of-honor-from-emperor-of-japan/
+- news | SoraNews24 | 2026-12-22 | The Legend of Zelda live-action movie’s first trailer is finally here! [Video] | https://soranews24.com/2026/12/23/the-legend-of-zelda-live-action-movies-first-trailer-is-finally-here-video/
+- news | The Daily Dot | 2026-12-22 | Woman Asks if She’d Be Wrong Not to Feed Her Brother-in-Law’s Family of Six if They Show Up to Christmas Without RSVPing | https://dailydot.com/woman-asks-if-shed-be-wrong-not-to-feed-her-brother-in-laws-family-of-six-if-they-show-up-to-christmas-without-rsvping/
+- news | The Daily Dot | 2026-12-22 | Woman Refuses To Call Aunt’s Rent Half The Mortgage After Aunt Asks To Be Added To Deed | https://dailydot.com/woman-refuses-to-call-aunts-rent-half-the-mortgage-after-aunt-asks-to-be-added-to-deed/
+- news | The Daily Dot | 2026-12-22 | Woman Says Her Brother Ignored Her Christmas Eve Invite for Two Weeks, Then Said He’d ‘Pop In for a Half Hour’ on Christmas Day Instead | https://dailydot.com/woman-says-her-brother-ignored-her-christmas-eve-invite-for-two-weeks-then-said-hed-pop-in-for-a-half-hour-on-christmas-day-instead/
+- news | The Daily Dot | 2026-12-22 | Neighbor Kept Parking in Man’s Assigned Spot, Then Tried to Have His Car Towed From It | https://dailydot.com/neighbor-kept-parking-in-mans-assigned-spot-then-tried-to-have-his-car-towed-from-it/
+- news | The Daily Dot | 2026-12-22 | Man Says He Walked Out of a First Date After She Kept Roasting His Eastern European Heritage, Then Asked if He Was Crying | https://dailydot.com/man-says-he-walked-out-of-a-first-date-after-she-kept-roasting-his-eastern-european-heritage-then-asked-if-he-was-crying/
+- news | The Daily Dot | 2026-12-22 | TikToker Says Man Who Argued Women Don’t Handle Pain Better in a Chair Passed Out 20 Minutes Into Tattoo | https://dailydot.com/tiktoker-says-man-who-argued-women-dont-handle-pain-better-in-a-chair-passed-out-20-minutes-into-tattoo/
+- news | The Daily Dot | 2026-12-22 | Is Wanting a Tall Christian Gentleman Too Much? TikTok Debates This Woman’s Relationship Non-Negotiables | https://dailydot.com/is-wanting-a-tall-christian-gentleman-too-much-tiktok-debates-this-womans-relationship-non-negotiables/
+- news | The Daily Dot | 2026-12-22 | ‘What Do You Think Women Do All Day?’ TikToker Says Her Boyfriend Was Spooked by Her Unusual Collection and Unconventional Interests | https://dailydot.com/what-do-you-think-women-do-all-day-tiktoker-says-her-boyfriend-was-spooked-by-her-unusual-collection-and-unconventional-interests/
+- news | The Daily Dot | 2026-12-22 | Woman Who Grew Up With 8 Siblings Shares the Things She Thought Were Normal; Viewers Say They’re Jealous | https://dailydot.com/woman-who-grew-up-with-8-siblings-shares-the-things-she-thought-were-normal-viewers-say-theyre-jealous/
+- news | The Daily Dot | 2026-12-22 | Woman Says She Called Her Sister to Announce Her Engagement, Then Her Boyfriend of 4 Years Told Her It Was a Promise Ring | https://dailydot.com/woman-says-she-called-her-sister-to-announce-her-engagement-then-her-boyfriend-of-4-years-told-her-it-was-a-promise-ring/
+- news | Togetter | 2026-12-22 | 日中韓はどれだけ喧嘩しても内心では「こいつら腹立つし憎たらしいけど、一応我々と同じ東洋人だから賢いし会話は成立するんだよな…」と思っている→連帯感が再認識される | https://togetter.com/li/2787683
+- news | Togetter | 2026-12-22 | なんか寒いな…と思いながら暮らしていたら部屋の中に15cm大の蛾が出現、おかしいと思い数年ぶりにカーテンを開けたら窓ガラスが割られていて空き巣が入っていたことが発覚 | https://togetter.com/li/2787690
+- news | Togetter | 2026-12-22 | 急に当日中にプロポーズ用に赤バラ108本なんて普通の花屋にあるわけないだろ！一本700円しますよって伝えたら「え、300円くらいじゃないの？」ってべらんめぇ！ | https://togetter.com/li/2787706
+- news | Togetter | 2026-12-22 | 「権利元様との協議の上」くら寿司がちいかわオリジナルショートエプロンをくら寿司お食事券5,000円分へと変更…永遠にちいかわコラボ出禁になったのかな | https://togetter.com/li/2787710
+- news | Togetter | 2026-12-22 | マックポーク販売終了のお知らせから思ったが、材料高騰や品薄での終売や値上げを「お客様に魅力的なメニューをお楽しみいただけるよう、見直しを」というのは悪手では？ | https://togetter.com/li/2787707
+- news | Togetter | 2026-12-22 | 来年海自に入隊するってのにずっっっっっっっっっっと！！！！！！嫌な呟きが流れて来て悲しい→シビアな指摘から心配まで様々な反応 | https://togetter.com/li/2787716
+- news | Togetter | 2026-12-22 | 「雪まみれになっちゃってもう全てがヤダックス」雪遊びでモコモコになっちゃったワンちゃんがかわいそかわいい | https://togetter.com/li/2787725
+- news | Togetter | 2026-12-22 | 卒論俺一人だけ一発OKだった。教授が「4年生の98％がAIを使ってる」という統計を出してきて、AI判定出た人は全部消してやり直しに→教授の判断もかなり危ういのでは？ | https://togetter.com/li/2787735
+- news | オモコロ | 2026-12-22 | 【4コマ漫画】実験失敗失敗！ | https://omocoro.jp/comic/603337/
+- news | オモコロ | 2026-12-22 | ARuFaが船舶免許を取ったので海釣りだ！ | https://omocoro.jp/video/603443/
+- news | ロケットニュース24 | 2026-12-22 | 【注意喚起】コープでよく買うブルボン「豆乳のウエハース」がうますぎる。毎回5パック買うのに1週間もたない | https://rocketnews24.com/2026/12/22/2883917/
+- news | ロケットニュース24 | 2026-12-22 | ケニアの「ポークシティ」で豚肉とポテトを頼んだら「豚肉はつけられない」。そして出てきたポテトは、少し黒かった【カンバ通信：第566回】 | https://rocketnews24.com/2026/12/22/2881016/
+- news | ロケットニュース24 | 2026-12-22 | 【4コマ】魔王軍はホワイト企業 2211話目「年末の城下町⑪」 | https://rocketnews24.com/2026/12/22/2884322/

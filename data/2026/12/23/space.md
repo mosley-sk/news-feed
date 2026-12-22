@@ -1,0 +1,38 @@
+# space — 2026-12-23 (Tokyo) — 35 items
+# kind | source | published | title | link
+
+- institute | ESA top news | 2026-12-22 | Artemis solar wing controller tested in Europe | https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe
+- institute | ESA top news | 2026-12-22 | Extended Hera mission will go to unknown asteroid | https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid
+- news | Space.com | 2026-12-19 | SpaceX Starship Flight 16 live updates: TOWER CATCH! Starship landing nails 'holy grail of rocketry' | https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt
+- news | Space.com | 2026-12-22 | SpaceX will try to recover Starship upper stage today, wrapping up epic double-catch Flight 16: Watch it live | https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-upper-stage-chopsticks-catch-starbase
+- news | Space.com | 2026-12-22 | This newly discovered ancient star is a mysterious Christmas present for astronomers | https://www.space.com/astronomy/stars/this-newly-discovered-ancient-star-is-a-mysterious-christmas-present-for-astronomers
+- news | Space.com | 2026-12-22 | Astronauts move SpaceX Crew Dragon capsule at ISS to make room for Boeing's Starliner (video) | https://www.space.com/space-exploration/international-space-station/astronauts-move-spacex-crew-dragon-capsule-at-iss-to-make-room-for-boeings-starliner-video
+- news | Space.com | 2026-12-22 | Goodbye, Terra! NASA satellite takes final look at Earth before powering off forever | Space photo of the day for Dec. 22, 2026 | https://www.space.com/astronomy/earth/goodbye-terra-nasa-satellite-takes-final-look-at-earth-before-powering-off-forever-space-photo-of-the-day-for-dec-22-2026
+- news | Space.com | 2026-12-22 | Let's take a 'marvel-ous' journey across multiverse science for 'Avengers: Doomsday' | https://www.space.com/astronomy/dark-universe/lets-take-a-marvel-ous-journey-across-multiverse-science-for-avengers-doomsday
+- news | Space.com | 2026-12-22 | 'Spaceballs: The New One' mocks 'Avengers: Doomsday' and Infinity Vision with latest trailer (video) | https://www.space.com/entertainment/space-movies-shows/spaceballs-the-new-one-mocks-avengers-doomsday-and-infinity-vision-with-latest-trailer-video
+- news | Space.com | 2026-12-22 | On this day in space! Dec. 22, 1966: The experimental HL-10 Lifting Body aircaft takes flight for the 1st time to test reentry vehicle concepts | https://www.space.com/space-exploration/on-this-day-in-space-december-22-2026
+- news | Space.com | 2026-12-22 | NASA looks to legendary Apollo director Gene Kranz for advice on Moon Base command and control | https://www.space.com/space-exploration/artemis/nasa-looks-to-legendary-apollo-director-gene-kranz-for-advice-on-moon-base-command-and-control
+- news | SpaceNews | 2026-12-22 | Sparkwing is ready for GEO: First geostationary flight wing completed for SWISSto12’s HummingSat | https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/
+- news | SpaceNews | 2026-12-22 | Italian startup Space Industries maps growth plans for new factory | https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/
+- news | The Planetary Society | 2026-12-22 | The Planetary Society’s 2026 book club review | https://www.planetary.org/articles/2026-book-club-review
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-22 | How is the Neptune Desert Populated? Insights from 20 Newly Validated Planets | https://arxiv.org/abs/2612.31483
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-22 | The Land of Confusion: A Missing Record of Asteroid Breakups | https://arxiv.org/abs/2612.31543
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-22 | Gaia time-series astrometry of the Beta Pictoris system | https://arxiv.org/abs/2612.31651
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-22 | The SOPHIE search for northern extrasolar planets XX. 70 companions characterised around 65 stars: new giant planets, brown-dwarfs and binaries, four stellar triples and a two-planet system | https://arxiv.org/abs/2612.31727
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-22 | Competition between slantwise convection and baroclinic eddies in icy moon oceans: the role of ice shell thickness gradients | https://arxiv.org/abs/2612.31828
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-22 | Gaia DR4 Hints at Giant Planet Mass Dependence on Stellar Mass | https://arxiv.org/abs/2612.33023
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-22 | Edge-on Disk Tomography as a Test Bed for Protoplanetary Disk Chemistry: The Flying Saucer Revealed | https://arxiv.org/abs/2612.33124
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-22 | An Independent, Open, and Offline-reproducible Archival Reanalysis of Two JWST MIRI/LRS Transits of the Disintegrating Planet BD+05 4868 Ab: A Repeatable Mid-infrared Dust Spectrum and a Later Red Centroid | https://arxiv.org/abs/2612.33327
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-22 | Orbital and Spectroscopic Signatures of the MOND External Field Effect in Planetary and Binary Systems | https://arxiv.org/abs/2612.33473
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-22 | The scattering dynamics of distant giant planets and brown dwarfs | https://arxiv.org/abs/2612.33535
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-22 | First scattered-light imaging of HD 170773: HST/STIS observations and disk morphology | https://arxiv.org/abs/2612.33803
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-22 | Long-Period Giant Planet are Preferentially Orbit-Aligned with Wide Stellar Companions, but Brown Dwarfs are Not | https://arxiv.org/abs/2612.34337
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-22 | Atmospheric Escape and Replenishment in Planetary Systems: The State of the Art in Theory and Observations | https://arxiv.org/abs/2612.34943
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-22 | JWST COMPASS: NIRSpec/G395H Observations of super-Earth HD 15337 b | https://arxiv.org/abs/2612.35361
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-22 | Birth radius trends of giant planets reflect the Galactic metallicity gradient | https://arxiv.org/abs/2612.35518
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-22 | Comparing the Standards of Evidence for Recent Life Detection Claims | https://arxiv.org/abs/2612.31440
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-22 | Constraints on the Radial Distribution of Dark Matter from Gaia DR4 Asteroid Orbits | https://arxiv.org/abs/2612.31722
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-22 | Ionospheric response to the February 2026 X8.1/X8.3 solar flare: Multi-instrument observations from ground-based ionosondes, GNSS dTEC, and assessment of operational D-RAP 2.0 | https://arxiv.org/abs/2612.31844
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-22 | Edge-on outer orbits of Gaia DR4 eclipsing binaries, confirmed as tertiaries by ZTF and TESS eclipse timing | https://arxiv.org/abs/2612.32025
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-22 | How to Be Seen: Polluting Your Own Star as a Beacon to the Galaxy | https://arxiv.org/abs/2612.32630
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-22 | From Inheritance to Reprocessing: Chemical Evolution of Protostellar Ices from Class 0 to Class I Revealed by JWST/MIRI | https://arxiv.org/abs/2612.33951

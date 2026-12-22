@@ -1,0 +1,61 @@
+# science — 2026-12-23 (Tokyo) — 58 items
+# kind | source | published | title | link
+
+- institute | MIT News (research) | 2026-12-22 | MIT engineers use AI to reduce wear and tear in green hydrogen production | https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222
+- journal | Nature | 2026-12-22 | Job satisfaction trends need a closer look | https://www.nature.com/articles/d41586-026-04182-w
+- journal | Nature | 2026-12-22 | What is the function of consciousness? The answer could shape AI | https://www.nature.com/articles/d41586-026-04185-7
+- journal | Nature | 2026-12-22 | Scientific responsibility does not end at publication | https://www.nature.com/articles/d41586-026-04183-9
+- journal | Nature | 2026-12-22 | Spider bites in the spotlight | https://www.nature.com/articles/d41586-026-03729-1
+- journal | Nature | 2026-12-22 | Journals mustn’t penalize authors who use AI for language support | https://www.nature.com/articles/d41586-026-04184-8
+- journal | Nature | 2026-12-22 | ‘Mathocalypse’ 2026: frontier AI labs must follow the norms of science | https://www.nature.com/articles/d41586-026-03980-6
+- journal | Nature | 2026-12-22 | Fixing a hole in vertebrate evolution | https://www.nature.com/articles/d41586-026-04097-6
+- journal | Nature Communications | 2026-12-22 | Posterior cingulate cortex-centered default mode network dynamics encode shared affective appraisal during narrative comprehension | https://www.nature.com/articles/s41467-026-80539-z
+- journal | Nature Communications | 2026-12-22 | Beyond methodological gaps, financial and societal barriers to aquatic eDNA deployment need to be addressed | https://www.nature.com/articles/s41467-026-80379-x
+- journal | Nature Communications | 2026-12-22 | SimMOF: AI agent for automated MOF simulations | https://www.nature.com/articles/s41467-026-80768-2
+- journal | Nature Communications | 2026-12-22 | Effective strategies to control a large chikungunya fever outbreak in China | https://www.nature.com/articles/s41467-026-80681-8
+- journal | Nature Communications | 2026-12-22 | A mobile ULF magnetoelectric antenna array with record-long-distance communication in cross-medium mine environment | https://www.nature.com/articles/s41467-026-80526-4
+- journal | Nature Communications | 2026-12-22 | Aqueous-operable organic neuromorphic devices for biointerfaced sensing and computing | https://www.nature.com/articles/s41467-026-80856-3
+- journal | Nature Communications | 2026-12-22 | Mechanism of human NTCP inhibition by high-affinity inhibitor | https://www.nature.com/articles/s41467-026-80910-0
+- journal | Nature Communications | 2026-12-22 | Replication initiation by the origin-binding protein UL9 in herpes simplex | https://www.nature.com/articles/s41467-026-80597-3
+- news | New Scientist | 2026-12-22 | Antibody treatments are about to take a huge leap forward | https://www.newscientist.com/article/2605662-antibody-treatments-are-about-to-take-a-huge-leap-forward/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-22 | Can we boost our own GLP-1 as an alternative to drugs like Ozempic? | https://www.newscientist.com/article/2602270-can-we-boost-our-own-glp-1-as-an-alternative-to-drugs-like-ozempic/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-22 | Organisms found in ancient charcoal appear to be like no other kind of life | https://www.newscientist.com/article/2605436-organisms-found-in-ancient-charcoal-appear-to-be-like-no-other-kind-of-life/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-22 | Early South Americans camped at an oasis in the desert 12,300 years ago | https://www.newscientist.com/article/2605938-earlier-south-americans-camped-at-an-oasis-in-the-desert-12300-years-ago/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-22 | Biological clocks can give very different results at different times of the day | https://www.newscientist.com/article/2605960-biological-clocks-can-give-very-different-reults-at-different-times-of-the-day/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | Phys.org | 2026-12-22 | 300,000-year-old DNA expands evolutionary history of four mammal lineages | https://phys.org/news/2026-12-year-dna-evolutionary-history-mammal.html
+- news | Phys.org | 2026-12-22 | Simulations identify how drones could help during typhoons | https://phys.org/news/2026-12-simulations-drones-typhoons.html
+- news | Phys.org | 2026-12-22 | Fluorescent dye turns fish cells into biocompatible lasers | https://phys.org/news/2026-12-fluorescent-dye-fish-cells-biocompatible.html
+- news | Phys.org | 2026-12-22 | The seismic story behind the thousands of earthquakes that shook Santorini in 2025 | https://phys.org/news/2026-12-seismic-story-thousands-earthquakes-shook.html
+- news | Phys.org | 2026-12-22 | Simple trick can fool the AI cameras guiding farm robots | https://phys.org/news/2026-12-simple-ai-cameras-farm-robots.html
+- news | Phys.org | 2026-12-22 | Study reveals how synonymous mutations shape thermal adaptation in oysters | https://phys.org/news/2026-12-reveals-synonymous-mutations-thermal-oysters.html
+- news | Phys.org | 2026-12-22 | Solving the mystery of slow beta decays: The curious case of potassium-54 | https://phys.org/news/2026-12-mystery-beta-decays-curious-case.html
+- news | Phys.org | 2026-12-22 | The dinosaur body plan began evolving before dinosaurs walked the Earth | https://phys.org/news/2026-12-dinosaur-body-began-evolving-dinosaurs.html
+- news | Phys.org | 2026-12-22 | Brain imprint offers clues to how Cretaceous flying reptiles sensed their wings during flight | https://phys.org/news/2026-12-brain-imprint-clues-cretaceous-flying.html
+- news | Phys.org | 2026-12-22 | Why parasitic space aliens could be the real Grinches | https://phys.org/news/2026-12-parasitic-space-aliens-real-grinches.html
+- news | Phys.org | 2026-12-22 | Reverse shocks may explain soft X-rays from a supernova | https://phys.org/news/2026-12-reverse-soft-rays-supernova.html
+- news | Phys.org | 2026-12-22 | Noctilucent clouds possibly already observed in 1884 | https://phys.org/news/2026-12-noctilucent-clouds-possibly.html
+- news | Phys.org | 2026-12-22 | How early word learning differs across languages | https://phys.org/news/2026-12-early-word-differs-languages.html
+- news | Phys.org | 2026-12-22 | Scientists turn ordinary gut bacteria into longevity boosters for fruit flies | https://phys.org/news/2026-12-scientists-ordinary-gut-bacteria-longevity.html
+- news | Phys.org | 2026-12-22 | New map of Lagoon Nebula solves decades-old cosmic mystery | https://phys.org/news/2026-12-lagoon-nebula-decades-cosmic-mystery.html
+- news | Phys.org | 2026-12-22 | Researchers develop DANCE, an AI tool for filtering out 'false signals' in the brain | https://phys.org/news/2026-12-ai-tool-filtering-false-brain.html
+- news | Phys.org | 2026-12-22 | Chemists use a ball mill to make amide synthesis faster and more sustainable | https://phys.org/news/2026-12-chemists-ball-mill-amide-synthesis.html
+- news | Phys.org | 2026-12-22 | Hundreds of radio-loud supermassive black hole candidates discovered in the early universe | https://phys.org/news/2026-12-hundreds-radio-loud-supermassive-black.html
+- news | Phys.org | 2026-12-22 | Synthetic molecule recruits proteins to help restore gene expression in Friedreich's ataxia | https://phys.org/news/2026-12-synthetic-molecule-proteins-gene-friedreich.html
+- news | Phys.org | 2026-12-22 | Can global sustainable finance initiatives turn private capital into climate action? | https://phys.org/news/2026-12-global-sustainable-private-capital-climate.html
+- news | Phys.org | 2026-12-22 | How did the ancestor of all complex organisms feed? A modern protist sheds light on our cellular 'great-grandfather' | https://phys.org/news/2026-12-ancestor-complex-modern-protist-cellular.html
+- news | Phys.org | 2026-12-22 | Scientists identify a protein that keeps blood stem cells' neighbors healthy | https://phys.org/news/2026-12-scientists-protein-blood-stem-cells.html
+- news | Phys.org | 2026-12-22 | The magnetic navigation of turtle hatchlings shifts over time, study finds | https://phys.org/news/2026-12-magnetic-turtle-hatchlings-shifts.html
+- news | Phys.org | 2026-12-22 | Disease risk in horses changes with the seasons, scientists discover | https://phys.org/news/2026-12-disease-horses-seasons-scientists.html
+- news | Phys.org | 2026-12-22 | Well-being gap between employees could be bad for business, study finds | https://phys.org/news/2026-12-gap-employees-bad-business.html
+- news | Phys.org | 2026-12-22 | Field experiment pinpoints when pesticide exposure takes a heavier toll on bumblebee colonies | https://phys.org/news/2026-12-field-pesticide-exposure-heavier-toll.html
+- news | Phys.org | 2026-12-22 | How sociality shapes genetic structure among hyena clans | https://phys.org/news/2026-12-sociality-genetic-hyena-clans.html
+- news | Phys.org | 2026-12-22 | Using deep learning to determine substrate types in the Gulf of Alaska | https://phys.org/news/2026-12-deep-substrate-gulf-alaska.html
+- news | Phys.org | 2026-12-22 | Powering probes in Saturn's deep interior: How one crystal could break two decades-old barriers | https://phys.org/news/2026-12-powering-probes-saturn-deep-interior.html
+- news | Phys.org | 2026-12-22 | A simple neural ring model could explain why ants zigzag and monkeys make sudden turns | https://phys.org/news/2026-12-simple-neural-ants-zigzag-monkeys.html
+- news | Science (news) | 2026-12-22 | At world’s biggest AI conference, all eyes were on automated research | https://www.science.org/content/article/world-s-biggest-ai-conference-all-eyes-were-automated-research
+- news | Science (news) | 2026-12-22 | Series of failures caused measles epidemic that killed more than 1400 children in Bangladesh | https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh
+- news | ScienceDaily top science | 2026-12-21 | Boosting one protein helps the brain clear its own Alzheimer’s plaques | https://www.sciencedaily.com/releases/2026/12/261221073127.htm
+- news | ScienceDaily top science | 2026-12-22 | This bacteria-powered computer gets more powerful as it grows | https://www.sciencedaily.com/releases/2026/12/261218221246.htm
+- news | ScienceDaily top science | 2026-12-22 | Supermassive black holes may be hurtling through galaxies at millions of miles an hour | https://www.sciencedaily.com/releases/2026/12/261213035426.htm
+- news | ScienceDaily top science | 2026-12-22 | Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth | https://www.sciencedaily.com/releases/2026/12/261222065140.htm
+- news | ScienceDaily top science | 2026-12-22 | Stanford scientists discover a surprising seafood that may reverse signs of aging | https://www.sciencedaily.com/releases/2026/12/261221061308.htm

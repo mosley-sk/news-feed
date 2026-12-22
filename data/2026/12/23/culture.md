@@ -1,0 +1,57 @@
+# culture — 2026-12-23 (Tokyo) — 54 items
+# kind | source | published | title | link
+
+- news | Mashable | 2026-12-22 | U.S. judge denies PlayStation 5 customers refunds for illegal tariffs | https://mashable.com/tech/sony-playstation-tariff-refund-class-action-lawsuit-dismissed
+- news | Mashable | 2026-12-22 | Krillion answers today: One in a Krillion questions, answers for Dec. 22, 2026 | https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-22-2026
+- news | Mashable | 2026-12-22 | Anthropic launches Claude Opus 5.6 with new, stricter safeguards | https://mashable.com/tech/anthropic-claude-opus-5-6
+- news | Mashable | 2026-12-22 | The solar systems weirdest dwarf planet may have once hidden an ocean | https://mashable.com/science/hubble-haumea-dwarf-planet-hidden-ocean-potential
+- news | Mashable | 2026-12-22 | CES 2027: The 6 biggest tech trends to watch | https://mashable.com/tech/tech-trends-to-expect-ces-2027
+- news | Mashable | 2026-12-22 | Start the year with a $34.97 Microsoft tool for untangling workflows | https://mashable.com/tech/dec-22-microsoft-visio-professional-2024-lifetime-license-for-windows
+- news | Mashable | 2026-12-22 | Find out what’s inside this tech mystery box for $120 | https://mashable.com/tech/dec-22-dropcrate-tech-mystery-box-5-items-1-in-500-chance-for-grand-prize
+- news | Mashable | 2026-12-22 | Want to get better at AI in 2027? Start with this $15 masterclass. | https://mashable.com/life/dec-22-all-in-one-ai-masterclass-e-degree
+- news | Mashable | 2026-12-22 | The best iPads to buy in 2026: We tested every tablet in Apple’s lineup | https://mashable.com/tech/best-ipads-tested-2026
+- news | Mashable | 2026-12-22 | Cant see your Kodak Charmera pictures on an iPhone? Dont panic: Heres what to do. | https://mashable.com/tech/how-to-transfer-kodak-charmera-photos-to-iphone
+- news | Mashable | 2026-12-22 | Wired earbuds have been back for years. Audio brands are finally starting to capitalize on the opportunity. | https://mashable.com/tech/wired-earbuds-bose-sony-trend
+- news | Mashable | 2026-12-22 | Want the dressier Apple Watch Series 12? The Radiant Gold Titanium model is $90 off at Amazon | https://mashable.com/tech/dec-22-apple-watch-series-12-deal
+- news | Mashable | 2026-12-22 | Apples AirPods 5 with active noise cancellation just hit a record-low $89 at Amazon | https://mashable.com/tech/dec-22-apple-airpods-5-deal
+- news | Mashable | 2026-12-22 | Moon phase today: What the Moon will look like on December 22, 2026 | https://mashable.com/science/moon-phase-today-dec-22-2026
+- news | Mashable | 2026-12-22 | Starbucks most viral drinks of 2026 (and how to order them) | https://mashable.com/life/dec-22-starbucks-most-viral-drinks-2026
+- news | Mashable | 2026-12-22 | Take command of Jean-Luc Picards ship with the Magic: The Gathering Star Trek deck — now 23% off at Amazon | https://mashable.com/life/dec-22-magic-the-gathering-star-trek-commander-deck-federation-fleet-deal
+- news | Mashable | 2026-12-22 | Xbox Live and Xbox Cloud Gaming are down | https://mashable.com/tech/xbox-live-down-dec-2026
+- news | Mashable | 2026-12-22 | Is GTA 6 down? Heres why these popular games arent working right now | https://mashable.com/entertainment/is-gta-6-down-outage-dec-2026
+- news | Mashable | 2026-12-22 | Need last-minute Christmas decor? Grab this mini pre-lit Christmas tree for 56% off | https://mashable.com/life/dec-22-national-tree-company-pre-lit-mini-christmas-tree-deal
+- news | Mashable | 2026-12-22 | Lowes will add an extra 20% to eGift cards of $100 or more for the next 2 days | https://mashable.com/life/dec-22-lowes-gift-card-deal
+- news | Mashable | 2026-12-22 | The first Legend of Zelda trailer is breathtakingly beautiful | https://mashable.com/entertainment/the-legend-of-zelda-movie-trailer-live-action
+- news | Mashable | 2026-12-22 | Amazon is loaded with card games, puzzles, and board games that are on sale and will arrive in time for holiday gatherings | https://mashable.com/life/dec-22-amazon-games-deals
+- news | Mashable | 2026-12-22 | Score Amazons newest Echo Show 8 with Alexa+ for under $100 right now | https://mashable.com/tech/dec-22-amazon-echo-show-8-deal
+- news | Mashable | 2026-12-22 | Xbox Live outage update: When it will end, what Microsoft is saying | https://mashable.com/tech/xbox-live-down-outage-december-22-2026
+- news | Mashable | 2026-12-22 | December Full Moon 2026: See the Cold Moon | https://mashable.com/science/december-full-moon-2026-cold-moon-supermoon
+- news | Mashable | 2026-12-22 | The Ninja Slushi is on sale for $199, and itll arrive in time for frozen mimosas on Christmas morning | https://mashable.com/life/dec-22-ninja-slushi-deal
+- news | Mashable | 2026-12-22 | Oh, now Disney will show Avengers: Doomsday post-credit scene in all screenings | https://mashable.com/entertainment/avengers-doomsday-end-credit-scene-returns
+- news | Mashable | 2026-12-22 | Home Depot is the place to buy last-minute Christmas decor: Save up to 50% on artificial trees, giant animatronics, and more | https://mashable.com/life/dec-22-home-depot-holiday-decor-sale
+- news | Mashable | 2026-12-22 | Traveling for the holidays? Grab a discounted Twelve South AirFly device for a better trip | https://mashable.com/tech/dec-22-twelve-south-airfly-deals
+- news | Mashable | 2026-12-22 | Theres still time to get the Aura Carver Digital Photo Frame for $40 off with delivery before Christmas | https://mashable.com/life/dec-22-aura-carver-digital-frame-deal
+- news | Mashable | 2026-12-22 | Gear up for a great year of gaming with 47% off the 27-inch LG UltraGear gaming monitor | https://mashable.com/tech/dec-22-lg-ultragear-gaming-monitor-deal
+- news | Mashable | 2026-12-22 | Ditch the power cord: The Dyson V8 cordless vacuum is $110 off at Amazon | https://mashable.com/life/dec-22-dyson-v8-cordless-vacuum-deal
+- news | Mashable | 2026-12-22 | The FTC is suing Roblox and its CEO | https://mashable.com/tech/ftc-lawsuit-against-roblox-and-ceo
+- news | Mashable | 2026-12-22 | Jensen Huang will attend CES 2027 following Nvidia scandal | https://mashable.com/tech/nvidia-jensen-huang-ces-2027-appearance
+- news | Mashable | 2026-12-22 | IShowSpeed makes surprise appearance at BTS concert | https://mashable.com/life/ishowspeed-bts-concert-singapore-video
+- news | Polygon | 2026-12-22 | Pokémon Go 'Winter Holiday' 2026 event guide | https://www.polygon.com/pokemon-go-winter-holiday-2026-festive-costume-rolycoly-shiny/
+- news | Polygon | 2026-12-22 | 10 Hilarious 'Peanuts' Comics About Snowball Fights | https://www.polygon.com/10-funniest-peanuts-snowball-fights/
+- news | Polygon | 2026-12-22 | Zelda Movie Trailer Breakdown Reveals It Really Is Just Breath of the Wild | https://www.polygon.com/the-legend-of-zelda-movie-trailer-breakdown/
+- news | Polygon | 2026-12-22 | The 'Zelda' Movie Officially Makes A Major Change To The Series' Villain | https://www.polygon.com/the-legend-of-zelda-movie-ganondorf-origin-uli-lakutefu/
+- news | Polygon | 2026-12-22 | Jason Statham's The Beekeeper 2 Is Officially Expanding Its Universe Before Release | https://www.polygon.com/beekeeper-2-arg-cipher-1/
+- news | Polygon | 2026-12-22 | Is There an ‘Avengers: Doomsday’ Extended Cut? Here’s What We Actually Know | https://www.polygon.com/avengers-doomsday-extended-cut-deleted-scenes/
+- news | Polygon | 2026-12-22 | Avengers: Doomsday Officially Hits $1B at Box Office, Trailing Behind Another Avengers Movie | https://www.polygon.com/avengers-doosmday-1-billion-box-office/
+- news | Polygon | 2026-12-22 | Tom Cruise’s 2026 Box Office Bomb Officially Comes to Streaming This Week | https://www.polygon.com/digger-tom-cruise-streaming-release-date-home-video/
+- news | Polygon | 2026-12-22 | Grand Theft Auto 6 Officially Expands With a Surprise New Release | https://www.polygon.com/gta-6-rockstar-action-figures-announced-sideshow-collectibles/
+- news | Polygon | 2026-12-22 | Zelda's Movie Trailer Teases Something 'Breath of the Wild' Players Dread | https://www.polygon.com/legend-of-zelda-trailer-blood-moon-ganondorf-malice-revive/
+- news | Rolling Stone | 2026-12-22 | Watch Taylor Swift Cheer on Travis Kelce at Monday Night Chiefs Game | https://www.rollingstone.com/music/music-news/taylor-swift-travis-kelce-monday-night-chiefs-game-nfl-1235681544/
+- news | Rolling Stone | 2026-12-22 | Cara Delevingne Shares the Songs That Shaped Her Life: ‘I Hate Boxes, It’s Not My Shape’ | https://www.rollingstone.com/music/music-news/cara-delevingne-life-in-top-songs-video-1235681405/
+- news | Rolling Stone | 2026-12-22 | Jonas Brothers Honor Frankie Valli With ‘Can’t Take My Eyes Off You’ Cover in New Jersey | https://www.rollingstone.com/music/music-news/jonas-brothers-cover-frankie-valli-in-new-jersey-1235681626/
+- news | Rolling Stone | 2026-12-22 | The 26 Best Hip-Hop Songs of 2026 | https://www.rollingstone.com/music/music-lists/best-hip-hop-songs-2026-1235671802/
+- news | Rolling Stone | 2026-12-22 | ‘This Is Effectively Theft’: Democrats Vow to Block Trump’s Attempt to Sell Himself Red Cross Headquarters | https://www.rollingstone.com/politics/politics-news/trump-red-cross-headquarters-1235681660/
+- news | Rolling Stone | 2026-12-22 | Solange Launches Artistic ‘A Seat at the Table’ 10th Anniversary Site Featuring Reissues for Charity | https://www.rollingstone.com/music/music-news/solange-a-seat-at-the-table-10-anniversary-reissues-charity-1235681688/
+- news | Rolling Stone | 2026-12-22 | Hot Country Knights, Nashville’s A-List Parody Band, Are Ready to Stuff Your Stocking | https://www.rollingstone.com/music/music-country/hot-country-knights-christmas-songs-dierks-bentley-video-1235681706/
+- news | Rolling Stone | 2026-12-22 | Here’s How to Choose the Right DIRECTV Plan For Your Household | https://www.rollingstone.com/product-recommendations/lifestyle/directv-streaming-packages-explained-1235314464/
+- news | Rolling Stone | 2026-12-22 | 50 Cent’s Drug Possession Conviction Pardoned by New York Governor | https://www.rollingstone.com/music/music-news/50-cent-pardoned-drug-charges-new-york-governor-1235681807/

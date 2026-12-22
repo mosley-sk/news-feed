@@ -1,4 +1,4 @@
-# music — 2026-12-23 (Tokyo) — 76 items
+# music — 2026-12-23 (Tokyo) — 79 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-22 | Turn an eight-bar loop into a full track with riffle’s FREE browser studio | https://bedroomproducersblog.com/2026/12/22/riffle-music-studio/
@@ -47,6 +47,8 @@
 - news | KVR new plugins & apps | 2026-12-22 | Left Hand Labs Music Meatgrinder | https://www.kvraudio.com/product/meatgrinder-by-left-hand-labs-music?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42925
 - news | KVR new plugins & apps | 2026-12-22 | Left Hand Labs Music Fractal Cathedral | https://www.kvraudio.com/product/fractal-cathedral-by-left-hand-labs-music?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42926
 - news | KVR new plugins & apps | 2026-12-22 | Saint Mike DSP YULIT | https://www.kvraudio.com/product/yulit-by-saint-mike-dsp?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42927
+- news | KVR new plugins & apps | 2026-12-22 | Cozy Audio Time Room | https://www.kvraudio.com/product/time-room-by-cozy-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42928
+- news | KVR new plugins & apps | 2026-12-22 | Cozy Audio Time Room Lite | https://www.kvraudio.com/product/time-room-lite-by-cozy-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42929
 - news | MusicRadar | 2026-12-22 | “Is that worth going to court for $100,000 in legal fees?”: Christmas Wrapping writer has the hump | https://www.musicradar.com/artists/singers-songwriters/christmas-wrapping-writer-has-the-hump-with-gwen-stefani-over-shake-the-snow-globe
 - news | MusicRadar | 2026-12-22 | How Neil Young created his biggest hit – with love in his heart and an ache in his back | https://www.musicradar.com/artists/best-of-2026-neil-sat-in-the-control-room-and-played-it-we-looked-at-each-other-and-we-both-knew-it-was-a-number-one-record-it-was-incredible-how-neil-young-created-his-biggest-hit-with-love-in-his-heart-and-an-ache-in-his-back-clone
 - news | MusicRadar | 2026-12-22 | “We changed a bunch of the keys”: Linkin Park explain the adjustments that had to be made for Emily Armstrong | https://www.musicradar.com/artists/singers-songwriters/best-of-2026-we-changed-a-bunch-of-the-keys-a-bunch-of-times-to-try-to-find-what-was-comfortable-for-her-to-sing-it-linkin-park-explain-the-adjustments-that-had-to-be-made-for-new-vocalist-emily-armstrong-clone
@@ -55,6 +57,7 @@
 - news | MusicRadar | 2026-12-22 | Sienna Spiro’s record company boss says she’s the internet’s choice to sing the next James Bond theme | https://www.musicradar.com/artists/sienna-spiros-record-company-boss-says-shes-the-internets-choice-to-sing-the-next-james-bond-theme-if-you-look-online-thats-what-people-want
 - news | MusicRadar | 2026-12-22 | “There’s not any great bands with an ok drummer”: Chad Smith on the most important element in a band | https://www.musicradar.com/artists/drummers/everybody-knows-a-band-is-only-as-good-as-their-drummer-i-mean-theres-not-any-great-bands-with-an-ok-drummer-chad-smith-on-why-its-the-most-important-element-in-a-band
 - news | MusicRadar | 2026-12-22 | Rock stars pick their favourite Christmas songs of all time | https://www.musicradar.com/artists/singles-albums/rock-stars-pick-their-favourite-christmas-songs-of-all-time
+- news | MusicRadar | 2026-12-22 | Science: Contrary to Spinal Tap, it's not the drummers who die at a higher rate than bandmates | https://www.musicradar.com/artists/bands/revealed-by-science-contrary-to-spinal-tap-its-not-the-drummers-who-die-at-a-higher-rate-than-bandmates
 - news | MusicTech | 2026-12-22 | Should you buy Native Instruments Massive XL? | https://musictech.com/reviews/plug-ins/native-instruments-massive-xl/
 - news | MusicTech | 2026-12-22 | The ID hunt just became far easier for Berghain attendees | https://musictech.com/news/music/the-id-hunt-just-became-far-easier-for-berghain-attendees/
 - news | Rekkerd | 2026-12-22 | Save 75% on One Man Tribe Complete Library + Kumbengo Afro percussion plugin | https://rekkerd.org/save-75-on-one-man-tribe-complete-library-kumbengo-afro-percussion-plugin/

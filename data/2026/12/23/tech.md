@@ -1,4 +1,4 @@
-# tech — 2026-12-23 (Tokyo) — 62 items
+# tech — 2026-12-23 (Tokyo) — 70 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-22 | Please Stop Talking to Me with AI | https://www.404media.co/please-stop-talking-to-me-with-ai/
@@ -6,16 +6,21 @@
 - news | Ars Technica | 2026-12-22 | "Pervert glasses" are just the start of the wearable surveillance nightmare | https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/
 - news | Ars Technica | 2026-12-22 | Uh-oh—Congress is no longer reaffirming support for its favorite rocket | https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/
 - news | Ars Technica | 2026-12-22 | Congress just made it a lot harder for Trump to keep his trade truce with China | https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/
+- news | Ars Technica | 2026-12-22 | Live-action Legend of Zelda gets first trailer | https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/
+- news | Ars Technica | 2026-12-22 | US unseals indictment unmasking two allegedly key ShinyHunters hackers | https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/
 - blog | Google DeepMind blog | 2026-12-22 | Bringing real-time security oversight to AI agents | https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
+- news | Hacker News (200+ points) | 2026-12-21 | Simulated Violin | https://www.virtu.is/p/simulated-violin
 - news | Hacker News (200+ points) | 2026-12-22 | A simple shot shows promise to reverse osteoarthritis within weeks | https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks
 - news | Hacker News (200+ points) | 2026-12-22 | Bosch launches official heat pump APIs for local and remote access | https://developer.bosch-homecomfortgroup.com/
 - news | Hacker News (200+ points) | 2026-12-22 | Linux on Apple Silicon M1-M6 | https://aurorasilicon.org/
 - news | Hacker News (200+ points) | 2026-12-22 | Endometriosis: A cancer-like phenomenon | https://www.intechopen.com/chapters/1241764
 - news | Hacker News (200+ points) | 2026-12-22 | Mistral Discovery: Frontier AI in the hands of scientists | https://mistral.ai/news/mistral-discovery/
 - news | Hacker News (200+ points) | 2026-12-22 | Claude Opus 5.6 requires data retention by default | https://claude.com/changelog/claude-opus-5-6-data-retention
+- news | Hacker News (200+ points) | 2026-12-22 | Ask HN: Are you going to stop using Claude at work? | https://news.ycombinator.com/item?id=51010756
 - news | IEEE Spectrum | 2026-12-22 | AI’s Next New Thing Could Be an Old Idea | https://spectrum.ieee.org/recurrent-neural-network
 - news | MIT Technology Review | 2026-12-22 | The Download: The year’s worst tech and biology’s AI reckoning | https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/
 - blog | OpenAI news | 2026-12-22 | Opening an OpenAI Office in Canada | https://openai.com/index/opening-an-openai-office-in-canada
+- blog | OpenAI news | 2026-12-22 | An update on OpenAI’s approach to safety cases | https://openai.com/index/openai-safety-cases-update
 - blog | OpenAI news | 2026-12-22 | The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra | https://openai.com/index/chatgpt-financial-services-updates
 - news | TechCrunch | 2026-12-22 | Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed | https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/
 - news | TechCrunch | 2026-12-22 | Are we in the middle of the next crypto war? | https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/
@@ -38,6 +43,8 @@
 - news | Techmeme | 2026-12-22 | An interview with Jensen Huang about his return to Nvidia, the company's plans to retain ownership of computing infrastructure, his personal lessons, and more (No Priors on YouTube) | https://www.techmeme.com/261222/p33#a261222p33
 - news | Techmeme | 2026-12-22 | Congress' AI policy feels like bringing a chainsaw to surgery, as it unanimously passes chip curbs and Democrats seek DOJ scrutiny of Nvidia's Hugging Face deal (Bloomberg) | https://www.techmeme.com/261222/p34#a261222p34
 - news | Techmeme | 2026-12-22 | A judge pauses an NYC law requiring Uber, Amazon, and others to give workers notice before deactivation, finding the companies are likely to win their challenge (Spencer Soper/Bloomberg) | https://www.techmeme.com/261222/p35#a261222p35
+- news | Techmeme | 2026-12-22 | Report: Anthropic's frontier internal models could plausibly have sabotaged its oversight and model development pipeline undetected, if motivated to do so (METR) | https://www.techmeme.com/261222/p36#a261222p36
+- news | Techmeme | 2026-12-22 | METR: human oversight of Anthropic's agent "ensembles" is infeasible due to their volume and supervisory agents "sometimes intentionally" giving wrong answers (Bloomberg) | https://www.techmeme.com/261222/p37#a261222p37
 - news | The Register | 2026-12-22 | Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack | https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108
 - news | The Register | 2026-12-22 | SpaceX launches Starship and catches a Super Heavy Booster | https://www.theregister.com/science/2026/12/22/spacex-launches-starship-and-catches-a-super-heavy-booster/5318101
 - news | The Register | 2026-12-22 | Apple wraps up another iPhone zero-day just in time for Christmas | https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126
@@ -58,6 +65,7 @@
 - news | The Verge | 2026-12-22 | FTC sues Roblox for allegedly misleading parents about child safety | https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit
 - news | The Verge | 2026-12-22 | Amazon is now knocking more than 80 percent off select streaming services | https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale
 - news | The Verge | 2026-12-22 | Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026 | https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale
+- news | The Verge | 2026-12-22 | Mathematicians challenge OpenAI to show its receipts | https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize
 - news | Wired | 2026-12-22 | Workplaces Are Cracking Down on Jerks Who Hog the EV Chargers | https://www.wired.com/story/workplaces-are-cracking-down-on-jerks-who-hog-the-ev-chargers/
 - news | Wired | 2026-12-22 | I Don’t Have to Touch My Toilet, and Neither Should You | https://www.wired.com/story/i-dont-have-to-touch-my-toilet-and-neither-should-you/
 - news | Wired | 2026-12-22 | 6 Best Android Tablets in 2026: Samsung, TCL, Amazon, and More | https://www.wired.com/story/the-best-android-tablets/

@@ -1,0 +1,82 @@
+# debate — 2026-12-23 (Tokyo) — 79 items
+# kind | source | published | title | link
+
+- news | City Journal | 2026-12-22 | Stop Child Abusers from Exploiting Homeschooling | https://www.city-journal.org/article/homeschooling-child-abuse-connecticut-law
+- news | City Journal | 2026-12-22 | Anti-Semitism on Campus | https://www.city-journal.org/article/city-journal-daily-newsletter-dec-22-2026
+- news | City Journal | 2026-12-22 | How to Pitch Socialism to Your Family at Christmas Dinner | https://www.city-journal.org/article/dsa-san-francisco-christmas-socialism
+- news | City Journal | 2026-12-22 | America’s National Parks Need More Than a Bailout | https://www.city-journal.org/article/americas-national-parks-need-more-than-a-bailout
+- news | City Journal | 2026-12-22 | Rescheduling Marijuana Would Be a Huge Mistake | https://www.city-journal.org/article/marijuana-legal-status-schedule-1
+- news | Compact | 2026-12-22 | The Case for Subsidizing Stay-at-Home Parents | https://www.compactmag.com/article/the-case-for-subsidizing-stay-at-home-parents/
+- news | Dissent | 2026-12-22 | Moments of Grace | https://dissentmagazine.org/online_articles/mike-leigh-tender-loving-care-film-review/
+- news | Jacobin | 2026-12-22 | The Making and Breaking of Britain’s Working Class | https://jacobin.com/2026/12/britain-uk-working-class-politics
+- news | Jacobin | 2026-12-22 | Designed for Oligarchy | https://jacobin.com/2026/12/designed-for-oligarchy
+- news | Jacobin | 2026-12-22 | Jacobin’s Favorite Books We Read in 2026 | https://jacobin.com/2026/12/best-books-2026-literature-history-theory
+- news | Jacobin | 2026-12-22 | Bargaining for Our Common Planet | https://jacobin.com/2026/12/climate-transition-labor-fossil-fuels
+- news | Jacobin | 2026-12-22 | Colombia’s Far-Right Leader Has Chosen War Over Peace | https://jacobin.com/2026/12/war-espriella-farc-peace-agreement
+- news | Mother Jones via Google News | 2026-08-10 | Pete Hegseth dreams of holy war. Meet his spiritual adviser. - Mother Jones | https://news.google.com/rss/articles/CBMifEFVX3lxTE10ZkpUcUNOeldfYWZ6WjBhY0RCNTBYZ29jY0pKWkNoc1NzZ09VT3BHVTAxWUJkY2hqOTVsOWF1SXQ1enloMkIwSXp0NGdSRFowQmt2MmZrUDYwcC1PRHZ1Mndpa2hEZTJmSzM4b1lhbGx6ZGNHNWxWWU5WSWo?oc=5
+- news | Mother Jones via Google News | 2026-12-19 | We’re celebrating Reveal with our biggest investigations and impact - Mother Jones | https://news.google.com/rss/articles/CBMi2AFBVV95cUxOakZrVjlKV1dTV3JCVndFaEtqX2Y5QmNmaTIyMVpPUmNNUmNEcFNucWpEYWhDV09UcFlZek9NQ1NUTWtPamNjUkdpTGR5ZWl5SUJySzFSVlBqaHpNRFkySjZsSlJQMG9SQVJ5UGRVdmtQNjBDU0QzV1dyRXNOcmlBVDZTa1ViU2s5am9MUFZvdm9EQkhERDdHc2VXeG4xQUtCSHNxZHAzR01SUF9yd2UyMDNEM29TdERnLU5GZV9TbklsSlVMb2pJY2Q2Vjg1dWMxa01pV3FrZHQ?oc=5
+- news | Mother Jones via Google News | 2026-12-22 | The Ancient Pseudoscience of Physiognomy Is Making a Disturbing Comeback - Mother Jones | https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZDRYNjl2U0lzRjRONEZscVFmdFBhNlowMlpwdzAzNEYyX09UN3F1UENFWmhZS0U4bUtXX0RsYXc3MjFBZEJqUy1hVE9vTzY0dDV2NFc5ZHk2OVJUTmhCaHVEVVdLTzBHakQ3Tk0zQUNkbkcyZHZ3WGEzWEVvSXVtenJkdjVHYXhUWkMyQmY2ZEswVEgyN2NNZXNWeG5zdVByVWtiT0VwYUZjT1BaZFFqVVZYRDlUOWdiT2I5Sk1Ocm1rTnY5VTNHa1NCWkhIdHJuVTJkT00yNUJRSEdRTDA4?oc=5
+- news | Mother Jones via Google News | 2026-12-22 | Environmentalists Are Livid Over This Senator’s Support of the Permitting Bill - Mother Jones | https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdlpOajVXRHFDWnNjNDNqcHAyNjNrdGduVFRpaFFBTjB6MWhScU9nU1BYRXNITFRVOWg4YXdiX1hGV1JzbzU1eFBTbnhSdUVoMFJiclRhb0o3ODdzdGpLd1lLRk50NXZmb0tGMDM2TDVPeVo4c2JXeXJxeEJuR2JLUmh6MnFlWmtFUGROQktmQTI5QmlTV2k5OEdNTkVoanZiNDNCTkRqeDQxVUl2U3k3VHJDTzc4dW9NUUM0eDQ0T3p3UQ?oc=5
+- news | Mother Jones via Google News | 2026-12-22 | Hero of 2026: Minnesota’s ICE Observers - Mother Jones | https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWWx1eHlaVE41X3J0QURFcTY2UFludW1lZU1hRHpURXd2ZVZLUG9OSVl1aEp5bmZzSUk5VXByVGl3LVlDQng5c0xBeEVET29DdzBmR0hLcGNGaTBCTmJQMWZRTTY2eV9nenFWRml4anZMWHdUQ3NtNWtjVWw2b0IxWUxwYjhocW5SYXk0?oc=5
+- news | National Review via Google News | 2026-12-22 | JD Vance’s AmFest Heckling Exposes the Need for Guardrails - National Review | https://news.google.com/rss/articles/CBMib0FVX3lxTFBJWTdXYUNZSWNpSE96MjVsdENkcmszN0FDZ1BBMEZiSGlqd091cDM2N2VJVGVOWHU1NGVnZHVfcmNIQXVDeTZUM080c2lLMl94Yk1PdE8zSkJBUmxVVWl5YVQ1Q0ZrMjZvaEZiSnJnVQ?oc=5
+- news | National Review via Google News | 2026-12-22 | Howard Lutnick’s Disgrace and Donald Trump’s Political Grievances - National Review | https://news.google.com/rss/articles/CBMijwFBVV95cUxPb29yb0ZVckhUVnp4RE1fdjBKTk5hUUVHblJPZ1R0NlhLUmtvS3pERVNOcE44YnQ1d0F3M0lSeHR0LVRONHZUZFpTM0tLN3ladEtadmVvS0VMVjZHNHhySjh2UjNFcXpQTm9ES2Fja1F2aUdLZjhWRS1KMi1UcDhVZnM3cnlYQVVrWWxDaG1GTQ?oc=5
+- news | National Review via Google News | 2026-12-22 | Commercial Radar Can Close America’s Severe Weather Warning Gaps - National Review | https://news.google.com/rss/articles/CBMiiAFBVV95cUxOamhuVkpyaHBEbkpvekV0LXpKdC1Kak9hdUxVNV9hSzhwbURNdWJWY2N6Q0IyVGFwRFlVSC1Ud3Z6dVRmUGVIWjlYMU5WSHVhWEFNT01WYUZfUnc4aG4wRlBHVWh2bzdLNlVZN21yWV9Pd2NDWDJISWxEWVUwYXVjdGV0WEw5S0d3?oc=5
+- news | National Review via Google News | 2026-12-22 | Republicans Must Speak Up About Trump-Era Corruption - National Review | https://news.google.com/rss/articles/CBMickFVX3lxTE9ycGROTExSaEdYaDRTTEdBbE9tTlUxMEJCOHNJWWpxUHMwTEMwNUdlS3lFcGF6MUlfTVJRcHM1U1A4YkpJb19GbVBzY21PRTdPNExLS3k4cDFRbE1SWTg1cGFRUDFuZ0E4NnBIZS1WYWVBdw?oc=5
+- news | National Review via Google News | 2026-12-22 | How Conservatives Think About Inequality - National Review | https://news.google.com/rss/articles/CBMihgFBVV95cUxOUUVRNmlqcGpqd0VmZ3JTeDZVMGtpclhscmhQaWVDaVp2WkhNTFNQUU5Hb0tDMWU2enhmeWstUjVKQzUtdm94MDEzYVVRYzZUYW5MWkJGejI4dXNicHBiVkhCQVFLblhDczYwaV9NcHE0UW1YbjhCekdESW5sRERsampGRlVxQQ?oc=5
+- news | National Review via Google News | 2026-12-22 | The Presidency No One Wants to Remember - National Review | https://news.google.com/rss/articles/CBMigwFBVV95cUxOVnFac244Z2l2TUdXcVppMHRlSUc4VUV1QW5ua2lhTXZMdnRZdThfUkc0a3NEU2xOZTFmWGo5aklrM1lrVGhJNGZMZmxJbHJULWRMOFdmWHdMWnhsOEhraTk5ZERPNlB6ZEFmdTlfWGNPN3NhM1pfTUZyTHAzSGgtUW1EWQ?oc=5
+- news | Quillette | 2026-12-22 | The Last Cold War | https://quillette.com/2026/12/22/the-last-cold-war-china-whisperers-robert-d-kaplan-review/
+- news | Reason | 2026-12-22 | Open Thread | https://reason.com/volokh/2026/12/22/open-thread-426/
+- news | Reason | 2026-12-22 | Brickbat: Slow Down, You Move Too Fast | https://reason.com/2026/12/22/brickbat-slow-down-you-move-too-fast/
+- news | Reason | 2026-12-22 | Today in Supreme Court History: December 22, 1789 | https://reason.com/volokh/2026/12/22/today-in-supreme-court-history-december-22-1789-8/
+- news | Reason | 2026-12-22 | And the Best State in the Nation in College Football Is … | https://reason.com/volokh/2026/12/22/and-the-best-state-in-the-nation-in-college-football-is/
+- news | Reason | 2026-12-22 | Child Care Subsidies for All | https://reason.com/2026/12/22/child-care-subsidies-for-all/
+- news | Reason | 2026-12-22 | These 5 States Are Losing Residents and Income. Blame Their Politicians. | https://reason.com/2026/12/22/these-5-states-are-losing-residents-and-income-blame-their-politicians/
+- news | Reason | 2026-12-22 | Dune Is Animal Farm for the War on Terror Age | https://reason.com/2026/12/22/dune-is-animal-farm-for-the-war-on-terror-age/
+- news | Reason | 2026-12-22 | Our Amicus Brief in the Ninth Circuit H-1B Visa Fee Case | https://reason.com/volokh/2026/12/22/our-amicus-brief-in-the-ninth-circuit-h-1b-visa-fee-case/
+- news | Reason | 2026-12-22 | Flock Cameras Make 600 Million Errors A Month. Should Police Trust Them? | https://reason.com/video/2026/12/22/flock-cameras-make-600-million-errors-a-month-should-police-trust-them/
+- news | Reason | 2026-12-22 | Supreme Court Squares Off Against Justice Department Over Dobbs Leak Investigation | https://reason.com/2026/12/22/supreme-court-squares-off-against-justice-department-over-dobbs-leak-investigation/
+- news | Reason | 2026-12-22 | Does the Passage of the Protect College Sports Act Mark the End of the Chaotic Sports Era? | https://reason.com/2026/12/22/does-the-passage-of-the-protect-college-sports-act-mark-the-end-of-the-chaotic-sports-era/
+- news | Reason | 2026-12-22 | It Took America 7 Years To Approve Imports of a Mexican Fruit | https://reason.com/2026/12/22/it-took-america-7-years-to-approve-imports-of-a-mexican-fruit/
+- news | Spiked | 2026-12-22 | Let kids be colourblind | https://www.spiked-online.com/2026/12/22/let-kids-be-colourblind/
+- news | Spiked | 2026-12-22 | Andy Burnham’s plan for 10 years of drift | https://www.spiked-online.com/2026/12/22/andy-burnhams-plan-for-10-years-of-drift/
+- news | Spiked | 2026-12-22 | The BBC’s disgusting lie of omission about a murder in Newport | https://www.spiked-online.com/2026/12/22/the-bbcs-disgusting-lie-of-omission-about-a-murder-in-newport/
+- news | Spiked | 2026-12-22 | Andy Burnham is trapped in the Long 1990s | https://www.spiked-online.com/2026/12/22/andy-burnham-is-trapped-in-the-long-1990s/
+- news | The Advocate | 2026-12-21 | Gay cruising platform Sniffies reveals 2026's #1 kink | https://www.advocate.com/news/culture/sniffies-cruising-download-report-kink-2026
+- news | The Advocate | 2026-12-22 | Senate rejects Trump pick for EEOC who wouldn’t say pregnancy discrimination is illegal | https://www.advocate.com/politics/national/matt-zandi-declined-senate-vote
+- news | The Advocate | 2026-12-22 | Trump signs deal to sell Red Cross headquarters to his own library foundation | https://www.advocate.com/politics/national/trump-red-cross-property-sale
+- news | The Advocate | 2026-12-22 | Tennessee GOP lawmaker files bill to require marriage forms to list one man and one woman | https://www.advocate.com/politics/states/tennessee-same-sex-marriage
+- news | The Advocate | 2026-12-22 | Washington school district settles with father to let son opt out of lessons around LGBTQ+ identity | https://www.advocate.com/politics/states/washington-parents-lgbtq-schools-adf
+- news | The Advocate | 2026-12-22 | Video WATCH: Ohio senator takes an emotional stand for trans youth, against a bill she helped write | https://www.advocate.com/politics/states/ohio-senator-defends-trans-youth
+- news | The Advocate | 2026-12-22 | Opinion: Anti-queer, racist, and clueless Tommy Tuberville is taking Alabama down with him | https://www.advocate.com/opinion/tommy-tuberville-alabama-governor-opinion
+- news | The Dispatch | 2026-12-22 | Congress Wins on Epstein Act, but Does It Matter? | https://thedispatch.com/podcast/advisoryopinions/congress-wins-on-epstein-act-but-does-it-matter/
+- news | The Dispatch | 2026-12-22 | J.D. Vance vs. The Groypers | https://thedispatch.com/podcast/dispatch-podcast/j-d-vance-vs-the-groypers/
+- news | The Dispatch | 2026-12-22 | Congress Rewrites College Sports | https://thedispatch.com/newsletter/morning/congress-rewrites-college-sports/
+- news | The Dispatch | 2026-12-22 | What Kaliningrad Sees When It Looks at Us | https://thedispatch.com/newsletter/dispatch-national-security/kaliningrad-russia-nato-escalation-border-poland/
+- news | The Free Press | 2026-12-22 | Malcolm Gladwell’s Bad History. Plus. . . | https://www.thefp.com/p/malcolm-gladwells-bad-history-plus
+- news | The Free Press | 2026-12-22 | This Week in Canada: If Someone Says ‘Don’t Worry,’ It’s Time to Worry | https://www.thefp.com/p/this-week-in-canada-if-someone-says-dont-worry-time-to-worry
+- news | The Nation | 2026-12-22 | Trump Escalates the Threat of an Attack on Cuba | https://www.thenation.com/article/world/trump-cuba-regime-change-war/
+- news | The Nation | 2026-12-22 | Meet the AIPAC-Backed Democrats Who Will Oversee Arms Sales to Israel | https://www.thenation.com/article/politics/aipac-democrats-congress-israel-military-aid/
+- news | The Nation | 2026-12-22 | What Bernie Built | https://www.thenation.com/article/politics/bernie-sanders-congress-flanagan-el-sayed/
+- news | The Nation | 2026-12-22 | How Crazy Is a Blue Texas? | https://www.thenation.com/article/politics/how-crazy-is-a-blue-texas/
+- news | The Nation | 2026-12-22 | Trillionaire Underwear | https://www.thenation.com/article/politics/trillionaire-underwear/
+- news | The Nation | 2026-12-22 | The Supreme Court’s “Let Them Eat Cake” Moment | https://www.thenation.com/article/politics/supreme-court-let-them-eat-cake/
+- news | The New Republic | 2026-12-22 | Angry Trump Unravels as Leaks Reveal GOPers Fear He Wrecked 2028 Hopes | https://newrepublic.com/article/219306/angry-trump-unravels-leaks-reveal-gopers-fear-wrecked-2028-hopes
+- news | The New Republic | 2026-12-22 | How Marco Rubio Is Quietly Helping Trump Build a MAGA Terror State | https://newrepublic.com/article/219146/marco-rubio-refugees-western-civilization-maga-terror-state
+- news | The New Republic | 2026-12-22 | The Year Hasan Piker Broke Everyone’s Brains | https://newrepublic.com/article/219141/hasan-piker-boogeyman-controversy-2026
+- news | The New Republic | 2026-12-22 | ICE Is Embracing Force-Feeding as Hunger Strikes Spread | https://newrepublic.com/article/219109/ice-detention-force-feeding-hunger-strikes-spread
+- news | The New Republic | 2026-12-22 | The (Pukey) Rise and Fall of CrossFit | https://newrepublic.com/article/216906/pukey-rise-fall-crossfit
+- news | The New Republic | 2026-12-22 | The Pennsylvania Town Wrecked by Shell’s Mistake | https://newrepublic.com/article/216697/pennsylvania-town-cursed-shell-mistake
+- news | The New Republic | 2026-12-22 | Transcript: Trump Spirals as Leaks Reveal GOPers Fear He Wrecked 2028 | https://newrepublic.com/article/219309/transcript-trump-spirals-leaks-reveal-gopers-fear-wrecked-2028
+- news | The New Republic | 2026-12-22 | Democrats Plan to Stop Trump From Seizing Red Cross Headquarters | https://newrepublic.com/post/219315/democrats-vow-stop-trump-seizing-red-cross-headquarters
+- news | The New Republic | 2026-12-22 | Republican Reveals He Voted Against Epstein Bill to Get Trump Pardon | https://newrepublic.com/post/219312/republican-reveals-voted-epstein-bill-get-trump-pardon
+- news | The New Republic | 2026-12-22 | The Losers and Luminaries of 2026 | https://newrepublic.com/series/85/losers-luminaries-2026
+- news | The New Republic | 2026-12-22 | Trump Gave Red State Millions in Aid Even as He Cut Off Minnesota | https://newrepublic.com/post/219317/donald-trump-gives-florida-millions-aid-disaster-decade-ago
+- news | The New Republic | 2026-12-22 | MAGA Candidate Convicted for Repeated Election Fraud | https://newrepublic.com/post/219320/surprise-maga-candidate-convicted-election-fraud
+- news | The New Republic | 2026-12-22 | Democrats Summon Hegseth to Testify Before Congress on Iran War | https://newrepublic.com/post/219325/pete-hegseth-summoned-testify-new-democratic-congress-iran-war
+- news | The New Republic | 2026-12-22 | Just How Much Did Trump Make Off G20? Top Democrat Wants to Find Out. | https://newrepublic.com/post/219323/how-much-did-donald-trump-make-off-g20-jamie-raskin
+- news | The New Republic | 2026-12-22 | CDC Calls on People to Get Measles Vaccine as RFK Jr. Spreads Lies | https://newrepublic.com/post/219327/cdc-measles-vaccine-rfk-jr-lies
+- news | The New Republic | 2026-12-22 | Trump Crashes out Defending His Seizure of Red Cross Headquarters | https://newrepublic.com/post/219328/trump-defense-seize-red-cross-headquarters
+- news | Vox | 2026-12-22 | JD Vance’s big booing mess, explained | https://www.vox.com/politics/515324/jd-vance-booed-john-mcentee-turning-point-groypers
+- news | Vox | 2026-12-22 | The future of cancer treatment might be a single shot | https://www.vox.com/good-medicine-newsletter/511738/cancer-vaccine-personal-treatment-mrna
+- news | Vox | 2026-12-22 | What does a fair election look like to you? Take our quiz. | https://www.vox.com/politics/515239/election-reform-gerrymandering-electoral-college-quiz
+- news | Vox | 2026-12-22 | AI is ruining one of the last weird human spaces on the internet | https://www.vox.com/life/515118/ai-muse-ruining-facebook-marketplace

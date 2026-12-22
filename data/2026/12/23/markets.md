@@ -1,4 +1,4 @@
-# markets — 2026-12-23 (Tokyo) — 36 items
+# markets — 2026-12-23 (Tokyo) — 37 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-22 | OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027 | https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html
@@ -20,6 +20,7 @@
 - news | CNBC Top News | 2026-12-22 | Josh Brown buys IBM, says buyers are ‘in control’ here | https://www.cnbc.com/2026/12/22/josh-brown-buys-ibm-says-buyers-are-in-control-here.html
 - news | CNBC Top News | 2026-12-22 | Op-ed: AI chip export bill: Why, when, and how China may choose to retaliate | https://www.cnbc.com/2026/12/22/chip-export-controls-china.html
 - news | CNBC Top News | 2026-12-22 | Stocks making the biggest moves Tuesday: Nvidia, Marvell, Cadence Design, ExxonMobil, FMC & more | https://www.cnbc.com/2026/12/22/stocks-making-the-biggest-moves-premarket-tuesday-nvidia-amd-qualcomm-fmc-amrize.html
+- news | CNBC Top News | 2026-12-22 | Another setback for Nvidia — plus, what to make of Meta's latest move in AI | https://www.cnbc.com/investingclub/2026/12/22/another-setback-for-nvidia-plus-what-to-make-of-metas-latest-move-in-ai.html
 - news | MarketWatch Top Stories | 2026-12-22 | I’m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio? | https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-22 | What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession. | https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-22 | Cybersecurity is turning into the next big AI trade after an ‘unprecedented’ wave of attacks | https://www.marketwatch.com/story/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks-529e807c?mod=mw_rss_topstories

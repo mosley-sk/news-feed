@@ -1,0 +1,31 @@
+# proaudio — 2026-12-23 (Tokyo) — 28 items
+# kind | source | published | title | link
+
+- blog | A Sound Effect | 2026-12-22 | How Star Wars Galactic Racer’s intense game audio was made – huge audio team interview | https://www.asoundeffect.com/star-wars-galactic-racer-game-audio/
+- news | AV Watch | 2026-12-22 | 水月雨、初のスピーカー「MM3A」。USB、Bluetoothなど5つの入力に対応 | https://av.watch.impress.co.jp/docs/news/2166952.html
+- news | AV Watch | 2026-12-22 | カマートン、平面磁界ドライバの振動板が6分の1に薄くなった「Binom-ER III」。音質レビュー付き | https://av.watch.impress.co.jp/docs/news/2166982.html
+- news | AV Watch | 2026-12-22 | 「ゴジラ-0.0」の瓦礫はミニチュアをソニー“XYN”でキャプチャして活用。制作の舞台裏を公開 | https://av.watch.impress.co.jp/docs/news/2167043.html
+- news | AV Watch | 2026-12-22 | 「映画ちいかわ」に3面スクリーンやDolby Cinema版。1月1日から | https://av.watch.impress.co.jp/docs/news/2167054.html
+- news | AV Watch | 2026-12-22 | MetaのAIグラス、Amazonでセール。最大35%ポイント還元も【今日みつけたお買い得品】 | https://av.watch.impress.co.jp/docs/news/todayssales/2167029.html
+- news | FOH | 2026-12-22 | The Lyric in Baltimore Upgrades with L-Acoustics L2 System | https://fohonline.com/featured/the-lyric-in-baltimore-upgrades-with-l-acoustics-l2-system/
+- news | FOH | 2026-12-22 | Sound Devices Names Franc Le Moignan as Technical Sales Manager | https://fohonline.com/newsroom/on-the-move/sound-devices-names-franc-le-moignan-as-technical-sales-manager/
+- news | FOH | 2026-12-22 | FletcherMachine | Episode 1 | Getting Started | https://fohonline.com/fohtv/fletchermachine-episode-1-getting-started/
+- news | FOH | 2026-12-22 | Meyer Sound Marks 2026 with Innovation and Enduring Partnerships | https://fohonline.com/featured/meyer-sound-marks-2026-with-innovation-and-enduring-partnerships/
+- news | FOH | 2026-12-22 | JH Audio Partners with Gearlounge in South Korea | https://fohonline.com/newsroom/international-news/jh-audio-partners-with-gearlounge-in-south-korea/
+- news | Mix via Google News | 2026-12-22 | SSL Announces First Certification - Mixonline | https://news.google.com/rss/articles/CBMigAFBVV95cUxOOVRReFlMZTQ4MGVTUEhMV1l4aC1RRzdNc25VbzRDWjJqT1B4enRtUXdDU29IZGFtRGpwVG9JYjhkWG1BT2xwRHByV2VKOVFMVXlRcUNWQTJNc25ERUZJN2habjJDS1h2Mk9qSzluZ2xWXzVuNFZjSFFJOEtIZHRTVg?oc=5
+- news | Mix via Google News | 2026-12-22 | Music Mix Mobile Rocks the Hall of Fame - Mixonline | https://news.google.com/rss/articles/CBMijAFBVV95cUxQVV9UdkU4Ynpmay1manMzMmtRUTA5eEVwc18tOXBlYmMzUnVEUXdDZTVpVTRNMmJFODFRR1ljZTVTWDZESm1VNFZsOVczZVA5TzFfNmV3Z1lLVnBialRXMVJlUFJpQkpVVnlOa2VqeUhvcUFZN3RQY1YxWXRrWGR1VVk3cmZnWm84bzMzbQ?oc=5
+- news | Production Expert | 2026-12-22 | Audio Pros' Products Of 2026: Monitors, Reverb, Immersive FX | https://www.production-expert.com/production-expert-1/audio-pros-products-of-2026-monitors-reverb-immersive-fx
+- news | Sound On Sound | 2026-12-22 | Panorama Labs release Panomatrix | https://www.soundonsound.com/news/panorama-labs-release-panomatrix
+- news | Sound On Sound | 2026-12-22 | VST | The Technology That Changed Music | https://www.soundonsound.com/news/vst-technology-changed-music
+- news | Synthtopia | 2026-12-22 | Mutiny Turns M-VAVE FM-1 Firmware Into A Modular Software Instrument | https://www.synthtopia.com/content/2026/12/22/mutiny-turns-m-vave-fm-1-firmware-into-a-modular-software-instrument/
+- news | Synthtopia | 2026-12-22 | Hans Zimmer Breaks Down The Music Of Dune: Part Three | https://www.synthtopia.com/content/2026/12/22/hans-zimmer-dune-part-three-score/
+- news | Synthtopia | 2026-12-22 | Synth Weekly Update for December 14–20, 2026 | https://www.synthtopia.com/content/2026/12/22/synth-weekly-update-for-december-14-20-2026/
+- news | Synthtopia | 2026-12-22 | Expressive E Creates 300 MPE Presets For u-he Zebra 3 | https://www.synthtopia.com/content/2026/12/22/expressive-e-creates-300-mpe-presets-for-u-he-zebra-3/
+- news | Synthtopia | 2026-12-22 | Waveboard Modular Synth Now Plays On iPhone | https://www.synthtopia.com/content/2026/12/22/waveboard-modular-synth-now-plays-on-iphone/
+- news | Synthtopia | 2026-12-22 | SUPER-80 Recreates the Roland MKS-80 Super Jupiter In A Plugin | https://www.synthtopia.com/content/2026/12/22/super-80-recreates-the-roland-mks-80-super-jupiter-in-a-plugin/
+- news | Synthtopia | 2026-12-22 | GS Music Expands The Bree6 With A Four-Octave Keyboard Edition | https://www.synthtopia.com/content/2026/12/22/gs-music-bree6-four-octaves-keyboard/
+- news | Synthtopia | 2026-12-22 | Matrix 6000 Adds Oberheim Matrix-Style Synthesis To The M-VAVE FM-1 | https://www.synthtopia.com/content/2026/12/22/matrix-6000-adds-oberheim-matrix-style-synthesis-to-the-m-vave-fm-1/
+- news | Synthtopia | 2026-12-22 | osci-motion Lets You ‘Animate Anything’ On Your Oscilloscope | https://www.synthtopia.com/content/2026/12/22/osci-motion-lets-you-animate-anything-on-your-oscilloscope/
+- news | Synthtopia | 2026-12-22 | Thephonoloop Fades No. 01 Explores Three Layers Of Sample-Based Sound | https://www.synthtopia.com/content/2026/12/22/thephonoloop-fades-no-01-sample-based-instrument/
+- news | Synthtopia | 2026-12-22 | Lost ‘Turn On’ TV Show From 1969 Featured A Cool Moog Soundtrack, But Got Cancelled During Its Debut | https://www.synthtopia.com/content/2026/12/22/lost-turn-on-tv-show-from-1969-featured-a-cool-moog-soundtrack-but-got-cancelled-during-its-debut/
+- news | Synthtopia | 2026-12-22 | Fingerlab Phynth Combines Four-Operator FM Synthesis With Physics-Based Modulation | https://www.synthtopia.com/content/2026/12/22/fingerlab-phynth-four-operator-fm-physics-modulation/
