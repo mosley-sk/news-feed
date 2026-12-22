@@ -1,6 +1,7 @@
-# rights — 2026-12-22 (Tokyo) — 11 items
+# rights — 2026-12-22 (Tokyo) — 12 items
 # kind | source | published | title | link
 
+- blog | ACLU | 2026-12-21 | Trump Administration Threatens to Dismantle Safeguards for Trans Incarcerated Women | https://www.aclu.org/news/lgbtq-rights/trump-administration-threatens-to-dismantle-safeguards-for-trans-incarcerated-women
 - news | Committee to Protect Journalists | 2026-12-21 | Algeria jails a record number of journalist in 2026 | https://cpj.org/2026/12/algeria-jails-a-record-number-of-journalist-in-2026/
 - news | Committee to Protect Journalists | 2026-12-21 | Iranian authorities arrest journalist Yashar Soltani | https://cpj.org/2026/12/iranian-authorities-arrest-journalist-yashar-soltani/
 - news | Committee to Protect Journalists | 2026-12-21 | A letter from our CEO | https://cpj.org/2026/12/a-letter-from-our-ceo/

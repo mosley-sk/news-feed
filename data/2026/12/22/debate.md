@@ -1,10 +1,11 @@
-# debate — 2026-12-22 (Tokyo) — 92 items
+# debate — 2026-12-22 (Tokyo) — 123 items
 # kind | source | published | title | link
 
 - news | City Journal | 2026-12-21 | New York Charter Students Deserve More Funding | https://www.city-journal.org/article/new-york-charter-schools-funding
 - news | City Journal | 2026-12-21 | Derek Chauvin: Guilty or Innocent? | https://www.city-journal.org/article/city-journal-daily-newsletter-dec-21-2026
 - news | City Journal | 2026-12-21 | New York City Should Reject the CURB Act | https://www.city-journal.org/article/new-york-city-should-reject-the-curb-act
 - news | City Journal | 2026-12-21 | Cops Can Solve More Nonfatal Shootings | https://www.city-journal.org/article/cops-can-solve-more-nonfatal-shootings
+- news | City Journal | 2026-12-21 | Universities Need to Face Consequences for Anti-Semitism | https://www.city-journal.org/article/anti-semitism-universities-jewish-students-campus
 - news | Compact | 2026-12-21 | The Real Hero of ‘It’s a Wonderful Life’ | https://www.compactmag.com/article/the-real-hero-of-its-a-wonderful-life/
 - blog | FIRE |  | Political satire and the right to ridicule w/ Clayton Weimers, Matt Wuerker, and Roslyn Mazer | https://www.fire.org/news/podcasts/so-speak-free-speech-podcast/political-satire-and-right-ridicule-w-clayton-weimers
 - blog | FIRE | 2026-12-21 | My generation is afraid to be wrong. Blame the internet. | https://www.fire.org/news/my-generation-afraid-be-wrong-blame-internet
@@ -14,7 +15,11 @@
 - news | Jacobin | 2026-12-21 | US Companies Are Behind the Technologies of Death in Gaza | https://jacobin.com/2026/12/tech-workers-protest-gaza-microsoft
 - news | Jacobin | 2026-12-21 | It’s Too Easy to Paint Serbia as Eternally Nationalist | https://jacobin.com/2026/12/student-list-foreign-policy-nationalist
 - news | Mother Jones via Google News | 2026-12-21 | Georgia Regulators Are Beginning to Push Back on the Data Center Boom - Mother Jones | https://news.google.com/rss/articles/CBMi1gFBVV95cUxNc1pxaVVuV1k3TDdQREZzLWRFVl9IMzhKaWdrc3N1QXdrVEpKNEg3WDFPQlo2Z3N4eE1ZUkJDcnNXWEU5SmlSeDh4QXUwN2F1SkQ5M19IbkdGYkVyY2t2TXBpUHhmLW1reFlrNVU3ZGRyZzZFS3JyRXlOSFpLUUN1SjVXTnRGdGJweTFTVkVkVTdGdVFJeGVUMXhnb29QYlRwNGQ1YlhfdkRjakd4Y2E0NWpualJ4dkI5ZXV4dGVFLW5tTUY1R1FiTVpSYm5hTmxOQ0FGVDRR?oc=5
+- news | Mother Jones via Google News | 2026-12-21 | A New Crop of Novels Tackles the Legacy of #MeToo - Mother Jones | https://news.google.com/rss/articles/CBMimgFBVV95cUxOQXotZjcxbWtDeHF5X0UtdnZqTGp1ajdRc29DSFJYMzV4aHVmV2pNYVhOWVlTSUw4cXR3QXgwSDVfRVBBWlZ2N3RxTFNWVWFRcThDWkZzSFdnYXlIbkRJaG1xc2sxTGlHQkljdFY0M0YzdEhscGE2bUJIUjlMVVFKVEctUFZtNGstZkRIaEFKcFdoc0U3dXA4eWhn?oc=5
 - news | Mother Jones via Google News | 2026-12-21 | How Should Congress Regulate AI? - Mother Jones | https://news.google.com/rss/articles/CBMikwFBVV95cUxPd3JjMlJPaXBYMUhvT1ZTd2FhRzd5akFlLXVsR1NKTHotSmhGTzYwMjVRQTl1dy1fNkFHS1pVR2F2VWhNWXdvT2Zlb1dWZFJNU0RpX3ctNGg1M2ZzRmxYWFRUVmJ1aTEwc2wtOUQtZ2x6WE0zbTYtSTZiaDNHY2ZZZ3A3VTJSV3lXNE5WVldzRVdBeEU?oc=5
+- news | Mother Jones via Google News | 2026-12-21 | ICE Is Imposing a Deportation Dragnet on San Francisco Bay Area Streets - Mother Jones | https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZzM5ajdNRGFrY1JRUDYyRHVXRzE3RWxxRHZZMkJnVlgzV0NQNWNYazlPclVPdEJPTXZvb0diX0hmR0RqcjVVak1KeWNXR0o3MTdvWmNvNDEwU0R3UnBhZFpGcUM1WERSblBMc0w4NUY3WnJtRkM4dkhneUFYSmFtTFJmbXFYMlRiT3J4UmhnUmM5ai1PQlhrLTBZako3ZVI3aTRCcWhfci04S0tzZlFpNUZVVTV4Wk9VeDhmNktaaU1oYmRLaU1BR25MdDNZa0VSUkE?oc=5
+- news | Mother Jones via Google News | 2026-12-21 | RFK Jr. Pushes to Redirect Childcare Funds to “Traditional” Families - Mother Jones | https://news.google.com/rss/articles/CBMisAFBVV95cUxObjlHNGozMU9UNEMzMWhxN19EWEp4cExjRjhUZnBQc2ZBUmMzMF9kZGp0ZHNtdEpJNERSTlFvNWg5UmRpVDFqWVljNmJEMFJPY0tmTl9jQXE5SFdWeGdYMFNuNi00QlJTbHZKLUxfZE5ER2c2Sk5EU196a2pxRzRxellMQkdCbFFKNEpncl9MZUduZEduX3dJdktLVGhXelNWUUdWTTc0aThkbDBHNGYybw?oc=5
+- news | National Review via Google News | 2026-12-17 | Trump’s G20 Diplomacy Risks Undermining American Credibility - National Review | https://news.google.com/rss/articles/CBMihAFBVV95cUxPaXJPZnNwTUdzVEphWnR1VjJmb192cHBEMDlvUHpUdzdlejBJLUdHbDQyNVZvSy12UEVNOFNRdUphWThkOFM3QTlGUjFVUnFLcVQ5eGEyNWIzY01fR2ljRHhLQVJvN3h6VUhDMnBta3dXejBMLURrOGw0ZnB2RHZvb1c1RU8?oc=5
 - news | National Review via Google News | 2026-12-17 | An Immigration System for Americans - National Review | https://news.google.com/rss/articles/CBMikwFBVV95cUxQM1M3VFJEUkFIUzUxQlViQjZuWm9VMng4Z09sd2hfd1dXTUVBM09HQ2gxSTVETk5DcExYMWRLaWF1QjViRVFPSXpYX0ViVEhhdW9qVzV6LUUzUjRaYldjeENlRE1kNjNwM0ljSHlUdUlDQlJkdUtGU09Zb09iYjA5c0E4QmZOVXRBMDd4d3ZoOGJNRG8?oc=5
 - news | National Review via Google News | 2026-12-18 | David Mamet Reflects on Power, Prestige, and Kennedy Center Honors - National Review | https://news.google.com/rss/articles/CBMidkFVX3lxTE9ncUl4MmNxQS1GamlTZV9vWUVZMWxIcS1wTS1MSUFEeXI0VTd2aDNhSWF3YTlrRUplc2FCOEZnYTFWcVk2VGtHQW5GNlE2N0Vhal9IXzEtRmN0R3RZYkZqazJjR2ZETURkbVJLNFJUN0gxQTVKZlE?oc=5
 - news | National Review via Google News | 2026-12-18 | Can the U.K. Reach Net Zero and Keep Its Industrial Base? - National Review | https://news.google.com/rss/articles/CBMihgFBVV95cUxOM3d0YW5RU3pyYVpIc3RsWWJMMjFfVEotbVpZdkN4YXNKbEJZbmhLcThkUVlsTklmclVqNGE0dVNweHhCZ0g3UzJuZzVad2pqZzJ0Ym9aMVllQU04QVp1eWxDOVlLa3l0RHVIdUNxLVozTkR0WU9vMVdxVFlfQTAxUjBwQkhaZw?oc=5
@@ -22,8 +27,11 @@
 - news | National Review via Google News | 2026-12-21 | Trump Was Right on Epstein Veto - National Review | https://news.google.com/rss/articles/CBMiekFVX3lxTFBrb0M4NFZpS3V2V3BDNFZUd2hhcmJtVTFSUnpCb3NJZ3pyYWVUWUJFalhDcG9rdm5vSzZnZi1ZZEFySXk4N0hhcmlOZVc0dW56eXFtc0k3QkItU1ZfVTJ6cG8wSmptWXJzWUg5d1MtYmM1YUdlZ0pTOXVR?oc=5
 - news | National Review via Google News | 2026-12-21 | California’s Abortion-Pill Reversal Ruling and a Mother’s Story - National Review | https://news.google.com/rss/articles/CBMidkFVX3lxTE9QaVk4OXp4WVJjUWJmVTV6ZlNTRmtuOFZuSWRVc1VXWE15UUUwWFdLZ3BjN0REZGw1OGl5c054ZjVMdjVhaC1CWTFyVEw4NkVqTnk4eUpXVG1RR0d2emw4N0Z6WFBGd0k0T3hlUUk4MWp3dTBkT3c?oc=5
 - news | National Review via Google News | 2026-12-21 | AmericaFest: The Chaos in Phoenix - National Review | https://news.google.com/rss/articles/CBMia0FVX3lxTE1oakVGQzYwM3dzaWFvbE5HdFp2QzY2b2diWFNwaE1laGk4VHEzd0pVT3dkMmg5Zl9IRVc2VEpIVkRrRW1jTGZxdkx5ZGtwcGktanBLRW94aFNPaGFzQzZ1U2tHWkpHV2VEa21Z?oc=5
+- news | National Review via Google News | 2026-12-21 | JD Vance’s Shrinking Base: What AmFest Revealed - National Review | https://news.google.com/rss/articles/CBMif0FVX3lxTFB3TnFCcmpXU05leWp0dWg2X0thVlF2UzhlSkhZV1Bha0lsd3Nsb1BFbkVScFM5UmZwVU9aUGUxd2VULUtpUU43MG9UaHNtSGEzUW5YVjJrNXZQMTd4Z3dCWUlOQXNCR2FkMG16Sm9BZGxCLU4wSDd3MkdtUXZTajg?oc=5
+- news | National Review via Google News | 2026-12-21 | Gatekeeping Returns to the American Right - National Review | https://news.google.com/rss/articles/CBMihwFBVV95cUxPdklma0x4N0c0dlVaZlY5bm5nZFBnMDRZZS1uRnJITS1XY3FIakxuWUdIWTUzWU9TbWlxWU54dV9yMDFaYURnc0J4T1FwMEdnU0Vvb3ZaY0hSVTlqdG9QLWxtUXdFQkVEamNPSVRVQ2s3eUtpeEpmSzQtZmVrR3h4R29kbjZpcEE?oc=5
 - news | Quillette | 2026-12-20 | The Comprehension Collapse | https://quillette.com/2026/12/20/the-comprehension-collapse-reading-education/
 - news | Quillette | 2026-12-21 | The Patriarchy Has Deep Roots | https://quillette.com/2026/12/21/the-patriarchy-has-deep-roots-david-geary-gabrielle-sorensen/
+- news | Quillette | 2026-12-21 | Scenes from an Antiochene Christmas | https://quillette.com/2026/12/21/scenes-from-an-antiochene-christmas/
 - news | Reason | 2026-12-21 | Open Thread | https://reason.com/volokh/2026/12/21/open-thread-425/
 - news | Reason | 2026-12-21 | Brickbat: Don't Go There | https://reason.com/2026/12/21/brickbat-dont-go-there-2/
 - news | Reason | 2026-12-21 | Trump Is Paying Farmers $8 Billion for a Diesel Spike His War Helped Cause | https://reason.com/2026/12/21/an-8-billion-bailout-for-farmers/
@@ -40,6 +48,9 @@
 - news | Reason | 2026-12-21 | California Court Upholds Harassment Restraining Order Based Partly on Allegedly Defamatory Accusations About Actor & TV Host Mario Lopez | https://reason.com/volokh/2026/12/21/california-court-upholds-harassment-restraining-order-based-partly-on-allegedly-defamatory-accusations-about-actor-tv-host-mario-lopez/
 - news | Reason | 2026-12-21 | San Jose's Flock Cameras Don't Violate the Fourth Amendment, a Federal Judge Rules | https://reason.com/2026/12/21/san-joses-flock-cameras-dont-violate-the-fourth-amendment-a-federal-judge-rules/
 - news | Reason | 2026-12-21 | A Tennessee Censorship Story With a Happy Ending | https://reason.com/2026/12/21/a-tennessee-censorship-story-with-a-happy-ending/
+- news | Reason | 2026-12-21 | J.D. Vance's Hecklers Are a Warning Sign | https://reason.com/podcast/2026/12/21/j-d-vances-hecklers-are-a-warning-sign/
+- news | Reason | 2026-12-22 | L.A. City Council Slur Ban Struck Down on First Amendment Grounds | https://reason.com/volokh/2026/12/21/l-a-city-council-slur-ban-struck-down-on-first-amendment-grounds/
+- news | Reason | 2026-12-22 | Second Amendment Roundup: Khaya Argument Raises Questions on the Stifling of Firearm Technology | https://reason.com/volokh/2026/12/21/second-amendment-roundup-khaya-argument-raises-questions-on-the-stifling-of-firearm-technology/
 - blog | Sex Matters | 2026-12-21 | Waiting for evidence | https://sex-matters.org/latest/waiting-for-evidence/
 - news | Spiked | 2026-12-21 | Meet the Algerian crook who can’t be deported because he has a fat wife | https://www.spiked-online.com/2026/12/21/meet-the-algerian-crook-who-cant-be-deported-because-he-has-a-fat-wife/
 - news | Spiked | 2026-12-21 | It’s official: it’s illegal to joke about Muhammad | https://www.spiked-online.com/2026/12/21/its-official-its-illegal-to-joke-about-muhammad/
@@ -47,17 +58,29 @@
 - news | Spiked | 2026-12-21 | Britain’s suicidal indulgence of Islam | https://www.spiked-online.com/2026/12/21/britains-suicidal-indulgence-of-islam/
 - news | The Advocate | 2026-12-21 | Major League Baseball has banned teams from wearing Pride-themed uniforms | https://www.advocate.com/news/mlb-pride-hats
 - news | The Advocate | 2026-12-21 | Amy Klobuchar appoints LGBTQ+ ally Kelly Morrison to fill her Senate seat | https://www.advocate.com/politics/national/amy-klobuchar-kelly-morrison-senate
+- news | The Advocate | 2026-12-21 | 'Harry Potter' actress Janet McTeer says she is 'deeply supportive' of trans people | https://www.advocate.com/news/people/harry-potter-janet-mcteer-trans-people
 - news | The Advocate | 2026-12-21 | U.S. formally abstains from U.N. vote condemning extrajudicial killings of LGBTQ+ people | https://www.advocate.com/politics/united-nations-extrajudicial-killings-us
 - news | The Advocate | 2026-12-21 | Ohio Supreme Court upholds state ban on gender-affirming care for trans youth, reversing lower court ruling | https://www.advocate.com/ohio/ohio-supreme-court-trans-youth
+- news | The Advocate | 2026-12-21 | New Hampshire public library fights demands to move picture books with trans characters to adult section | https://www.advocate.com/news/new-hampshire-library-trans
+- news | The Advocate | 2026-12-21 | Advocate NL 12/21/26 | https://www.advocate.com/newsletter/advocate-nl-12-21-26
 - news | The Dispatch | 2026-12-21 | MAGA and the Common Good | https://thedispatch.com/podcast/remnant/maga-and-the-common-good/
 - news | The Dispatch | 2026-12-21 | 2026: The Year of Rapid AI Progress | https://thedispatch.com/newsletter/morning/2026-the-year-of-rapid-ai-progress/
 - news | The Dispatch | 2026-12-21 | Jeffrey Epstein Is Trump’s Perfect (and Perfectly Inevitable) Nemesis | https://thedispatch.com/newsletter/wanderland/trump-epstein-qanon-nemesis/
+- news | The Dispatch | 2026-12-21 | The ‘Never Vance’ Coalition | https://thedispatch.com/newsletter/boilingfrogs/jd-vance-never-vance-coalition/
+- news | The Dispatch | 2026-12-22 | To Fix Gen Z’s Patriotism Problem, Teach the Founding | https://thedispatch.com/article/gen-z-patriotism-civic-education/
+- news | The Dispatch | 2026-12-22 | Will the Blue Wave Imperil the Electoral College? | https://thedispatch.com/article/electoral-college-national-popular-vote-compact-blue-states/
+- news | The Dispatch | 2026-12-22 | What We Lose When We Ask Chatbots for Advice | https://thedispatch.com/article/ai-chatbots-oracles-wisdom/
+- news | The Dispatch | 2026-12-22 | Can Democrats Shed Their ‘Weak on Crime’ Image? | https://thedispatch.com/article/democrats-policing-crime-law/
 - news | The Free Press | 2026-12-21 | Mike Waltz on Trump’s New World Order | https://www.thefp.com/p/mike-waltz-on-trumps-new-world-order
 - news | The Free Press | 2026-12-21 | Is This the End of American Cinema? with Wesley Morris | https://www.thefp.com/p/is-this-the-end-of-american-cinema
 - news | The Free Press | 2026-12-21 | Will Mike Waltz Be the Most Powerful Press Secretary in History? | https://www.thefp.com/p/will-mike-waltz-be-the-most-powerful-press-secretary-trump-admin
 - news | The Free Press | 2026-12-21 | Is Donald Trump Planning a Holiday Surprise? Plus. . . | https://www.thefp.com/p/is-donald-trump-planning-a-holiday
 - news | The Free Press | 2026-12-21 | A Parent’s Guide to Not Ruining Christmas | https://www.thefp.com/p/parent-guide-christmas-giving-children
 - news | The Free Press | 2026-12-21 | Coleman Hughes: Malcolm Gladwell’s Bad History | https://www.thefp.com/p/coleman-hughes-malcolm-gladwell-second-amendment-slavery
+- news | The Free Press | 2026-12-22 | Our Fear of Stigma Is Hurting the Mentally Ill | https://www.thefp.com/p/mental-illness-stigma-violence-treatment
+- news | The Free Press | 2026-12-22 | The New Right Has Crowned Its Next Prince | https://www.thefp.com/p/john-mcentee-republican-party-influencer-conservatism
+- news | The Free Press | 2026-12-22 | Nick Cannon Has 12 Kids, Three Girlfriends, and No Fun | https://www.thefp.com/p/nick-cannon-reality-tv-show-harem-children
+- news | The Free Press | 2026-12-22 | The Right to Refuse to Fight Is Worth Protecting | https://www.thefp.com/p/conscientious-objector-iran-war-honorable-discharge
 - news | The Nation | 2026-12-21 | The Novel Legal Strategy That Could End Plantation Prisons | https://www.thenation.com/article/society/angola-farm-line-eighth-amendment/
 - news | The Nation | 2026-12-21 | Wake Me Up When It’s 2028 | https://www.thenation.com/article/politics/democrats-left-2028-presidential-election/
 - news | The Nation | 2026-12-21 | What Eisenkot Should Tell Trump | https://www.thenation.com/article/world/what-eisenkot-should-tell-trump/
@@ -67,6 +90,7 @@
 - news | The Nation | 2026-12-21 | Netanyahu’s Corrupt History | https://www.thenation.com/article/politics/netanyahus-corrupt-history/
 - news | The Nation | 2026-12-21 | Inside North Carolina’s Democratic Landslide | https://www.thenation.com/article/politics/north-carolina-democratic-blue-wave-rural-organizing/
 - news | The Nation | 2026-12-21 | Stopping Asian Hate Shouldn’t Cost Black Lives | https://www.thenation.com/article/society/stop-asian-hate-accountability/
+- news | The Nation | 2026-12-21 | The Protect College Sports Act Is Disastrous For Athletes | https://www.thenation.com/article/society/protect-college-sports-act/
 - news | The New Republic | 2026-12-21 | Trump ICE Detentions Take Horrific Turn as a Dark MAGA Plot Is Exposed | https://newrepublic.com/article/219258/trump-ice-detentions-take-horrific-turn-dark-maga-plot-exposed
 - news | The New Republic | 2026-12-21 | Who Was the Biggest Scoundrel of 2026? | https://newrepublic.com/article/219195/reader-poll-biggest-scoundrel-2026
 - news | The New Republic | 2026-12-21 | Artificial Is a Horror Movie | https://newrepublic.com/article/219090/artificial-ai-movie-horror-review
@@ -88,8 +112,15 @@
 - news | The New Republic | 2026-12-21 | Trump Deletes Post Exposing His Real Plan for Triumphal Arch | https://newrepublic.com/post/219291/trump-deletes-post-mock-up-triumphal-arch
 - news | The New Republic | 2026-12-21 | Trump Repeatedly Falls Asleep During Event Dedicated Entirely to Him | https://newrepublic.com/post/219297/donald-trump-repeatedly-falls-asleep-event-dedicated-him
 - news | The New Republic | 2026-12-21 | Ted Cruz Declares Trump a Great Civil Rights Leader as He Falls Asleep | https://newrepublic.com/post/219300/ted-cruz-declares-trump-great-civil-rights-leader
+- news | The New Republic | 2026-12-21 | Trump Team Unveils “Shady, Mismanaged” Plan for National Parks Service | https://newrepublic.com/post/219303/donald-trump-team-reorganization-plan-national-parks-service
+- news | UnHerd | 2026-12-22 | Sydney Sweeney: Jewish sex goddess | https://unherd.com/2026/12/sydney-sweeney-jewish-sex-goddess/?edition=us
+- news | UnHerd | 2026-12-22 | The fate of Japan’s Hidden Christians | https://unherd.com/2026/12/the-fate-of-japans-hidden-christians/?edition=us
+- news | UnHerd | 2026-12-22 | How Elvis saved Christmas | https://unherd.com/2026/12/how-elvis-saved-christmas/?edition=us
+- news | UnHerd | 2026-12-22 | The university wars are just beginning | https://unherd.com/2026/12/the-university-wars-are-just-beginning/?edition=us
 - news | Vox | 2026-12-21 | Republican gerrymanders were more successful than the election results suggest | https://www.vox.com/politics/515005/republican-gerrymander-redistricting-dummymander-success-2028-2030-election-reform-democratic
 - news | Vox | 2026-12-21 | I tried to figure out why soy milk is so expensive. It nearly broke me. | https://www.vox.com/future-perfect/514943/soy-milk-dairy-prices-netherlands
 - news | Vox | 2026-12-21 | Why you should lightly spam your friends with links | https://www.vox.com/life/514744/send-your-friends-links
 - news | Vox | 2026-12-21 | Why Trump’s failed prosecutions could haunt the Justice Department for years | https://www.vox.com/policy/515266/donald-trump-james-comey-contempt-justice-department
 - news | Vox | 2026-12-21 | Why the US military tracks Santa | https://www.vox.com/videos/514854/us-military-santa-tracker-norad
+- news | Vox | 2026-12-21 | AI guardrails, please | https://www.vox.com/today-explained-newsletter/515222/ai-guardrails-timothee-chalamet-snl
+- news | Vox | 2026-12-22 | What does refugee status mean anymore? | https://www.vox.com/the-logoff-newsletter-trump/515355/trump-rubio-somali-refugees-deportation

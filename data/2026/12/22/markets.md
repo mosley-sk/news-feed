@@ -1,4 +1,4 @@
-# markets — 2026-12-22 (Tokyo) — 45 items
+# markets — 2026-12-22 (Tokyo) — 46 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-21 | Anthropic is joining the Nasdaq-100. What it means for index fund investors | https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html
@@ -27,6 +27,7 @@
 - news | CNBC Top News | 2026-12-22 | China's record-low bond yields are stoking worries of a Japan-style stagnation | https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html
 - news | CNBC Top News | 2026-12-22 | Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote | https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html
 - news | CNBC Top News | 2026-12-22 | Stock futures tick higher as investors assess the tech rally's staying power: Live updates | https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html
+- news | CNBC Top News | 2026-12-22 | Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice | https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html
 - official | Federal Reserve press releases | 2026-12-21 | Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect | https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm
 - news | MarketWatch Top Stories | 2026-12-21 | Is it fair to ask a family member for a loan right before Christmas? | https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-21 | More Epstein files may be released in days. Here’s how it could hit stocks. | https://www.marketwatch.com/story/more-epstein-files-may-be-released-in-days-heres-how-it-could-hit-stocks-2599b0ea?mod=mw_rss_topstories

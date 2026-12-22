@@ -1,4 +1,4 @@
-# video — 2026-12-22 (Tokyo) — 60 items
+# video — 2026-12-22 (Tokyo) — 93 items
 # kind | source | published | title | link
 
 - news | CineD | 2026-12-21 | Frame.io Upload Links Introduced – Freelancers and Clients Send Files Without an Account | https://www.cined.com/frame-io-upload-links-introduced-freelancers-and-clients-send-files-without-an-account/
@@ -9,6 +9,7 @@
 - news | DPReview | 2026-12-21 | BTS fans get a blacked-out Instax Square 2 and Big Dipper-themed film in Fujifilm’s latest collab | https://www.dpreview.com/news/fujifilms-instax-square-2-bts-edition-is-an-all-black-camera-built-around-the-bi/
 - news | DPReview | 2026-12-21 | The New York Times is letting photographers use Photoshop again, thanks to its AI switch | https://www.dpreview.com/news/adobe-photoshop-2027-new-york-times-policy-reversal-generative-ai/
 - news | DPReview | 2026-12-21 | Sony withdraws its offer to acquire Tamron | https://www.dpreview.com/news/sony-withdraws-its-offer-to-acquire-tamron/
+- news | DPReview | 2026-12-22 | Dale’s 2026 photo of the year: Polar bears killing time | https://www.dpreview.com/articles/dales-2026-photo-of-the-year-polar-bears-killing-time/
 - news | DaVinci Resolve coverage via Google News | 2026-12-19 | You can now literally edit video by describing what you what. Connect @OpenAI ChatGPT to DaVinci Resolve and use 6.3 Astra. This is not sponsored in anyway but it might be the craziest filmmaking/editing/videography advancement... - NewsBreak: Local News & Alerts | https://news.google.com/rss/articles/CBMimANBVV95cUxNeXBJSV9jdmE2T3NXY3RoMW9xanBzdlNZcGd5OG5PYXd6UndUZ0lBVzdJNWdWc1ZwOWdLaF9hXzVqdWxHVHRlZzMweC16eGVSTjAzMkgtNi1ESDhYczN5QXJtZm5rS2phZnlaTjJlNEVHSU02SWpyeDl1T18wcDlBcGQ5dXlKLTlIb3AyVE5RWUVVMHlvYkxuY3VxWkw3RzZlTGpzdlg4czlhdXR0NXJ5d0xsakpJX3NHWVNHNGxzR3BaUGlYd1JQMXBzdGlaRVQxVVVmbDBLUFpSN21YaGNuOWRLQXlqZi1vV05JSTVEcndnUk5vejNmcmtxcWFrVDVfdnItWU1QejB5VWZZM0dVWkpuQ0J5QlpVYTNwU2JnMkVXT29hTG9BbnF0TzRLNHNicEg3ZTNsaHRiV2F3MkNGVkhNSEFWbUtYVmhaN1U4ODNDWWJaWXRBUXFMR2dCckQ3bzcwSFkzdE4zcVNTSzZ3cndJY3FsR2k3UnV1d3JuaW9LS1FSV1VaWnZDSzc0UllrSGtTR2gxVXg?oc=5
 - news | DaVinci Resolve coverage via Google News | 2026-12-21 | I Hate AI Slop, But These 6 AI Video Editing Tools Are Too Good to Ignore - PCMag Australia | https://news.google.com/rss/articles/CBMitAFBVV95cUxQSGF0VndVNHdGVl9GUDBQQ2RwRkNMSTRJRUVrSkpybzRGdFlidTVHWnJFc0N1clZmR2NtT0xqVEJVUWhRUGJtMjJTMkpVczN5eHNmMTJGSWhTRXZyRHpJWThEdFNCeGczMU1kd1J2UWQ3dnlwWnpoN2pPdUJpLVlUZFpEQWdrcDFjTENUMGRSMDBSazRWUVQweUxScEZxeEt3Sk9pdFQzc0J6WTJhb0gtYUQwTVA?oc=5
 - news | Digital Camera World | 2026-12-21 | Vaonis Vespera Pro 2 review: a pricey smart telescope with a square Sony sensor aimed at astrophotographers searching for something unique | https://www.digitalcameraworld.com/optics/telescopes/vaonis-vespera-pro-2-review
@@ -18,10 +19,18 @@
 - news | Digital Camera World | 2026-12-21 | "This is probably the best photography accessory I've ever bought" –what I'd personally get for Christmas (and no, it's not a flagship camera) | https://www.digitalcameraworld.com/photography/this-is-probably-the-best-photography-accessory-ive-ever-bought-what-id-personally-get-for-christmas-and-no-its-not-a-flagship-camera
 - news | Digital Camera World | 2026-12-21 | Trying to make digital look like film is “wasted effort.” Fujifilm leader shares how its cameras' Film Simulations should really be used – and which one is “most iconic” | https://www.digitalcameraworld.com/cameras/trying-to-make-digital-look-like-film-is-wasted-effort-fujifilm-leader-shares-how-film-simulations-should-really-be-used-and-which-one-is-most-iconic
 - news | Digital Camera World | 2026-12-21 | A 24-year-old intern captured a viral photograph of President Trump’s eye. It’s now one of the best 100 photos of 2026 | https://www.digitalcameraworld.com/photography/photojournalism/a-24-year-old-intern-captured-a-viral-photograph-of-president-trumps-eye-its-now-one-of-the-best-100-photos-of-2026
+- news | Digital Camera World | 2026-12-22 | Godox LiteWafer UP150R review: a portable powerhouse of a light panel that takes on a lot of tasks | https://www.digitalcameraworld.com/cameras/godox-litewafer-up150r-review
 - news | Newsshooter | 2026-12-21 | Save $1,900 USD on the Canon R5 C | https://www.newsshooter.com/2026/12/20/save-1900-usd-on-the-canon-r5-c/
 - news | Newsshooter | 2026-12-21 | Bose QuietComfort Ultra Wireless Noise Canceling Over-Ear Headphones (2nd Gen, Black) on sale for $299 USD | https://www.newsshooter.com/2026/12/21/bose-quietcomfort-ultra-wireless-noise-canceling-over-ear-headphones-2nd-gen-black-on-sale-for-299-usd/
 - news | Newsshooter | 2026-12-21 | NANLITE mr-1: A Compact Rear-Camera Selfie Light with Integrated Wide-Angle Mirror | https://www.newsshooter.com/2026/12/21/nanlite-mr-1-a-compact-rear-camera-selfie-light-with-integrated-wide-angle-mirror/
 - news | Newsshooter | 2026-12-21 | Tilta Year-End Sale. Save Up to 39% | https://www.newsshooter.com/2026/12/21/tilta-year-end-sale-save-up-to-39/
+- news | Newsshooter | 2026-12-21 | Osmo Film Set MCP | https://www.newsshooter.com/2026/12/21/osmo-film-set-mcp/
+- news | Newsshooter | 2026-12-22 | SmallRig 12L Shoulder Storage Camera Bag | https://www.newsshooter.com/2026/12/21/smallrig-12l-shoulder-storage-camera-bag/
+- news | Newsshooter | 2026-12-22 | Japan Advertising Production Association releases guidelines on the use of generative AI for production companies | https://www.newsshooter.com/2026/12/21/japan-advertising-production-association-releases-guidelines-on-the-use-of-generative-ai-for-production-companies/
+- news | Newsshooter | 2026-12-22 | Sony pulls out of acquiring Tamron | https://www.newsshooter.com/2026/12/21/sony-pulls-out-of-acquiring-tamron/
+- news | Newsshooter | 2026-12-22 | Panasonic LUMIX Flow & LUMIX Lab App Updates | https://www.newsshooter.com/2026/12/21/panasonic-lumix-flow-lumix-lab-app-updates/
+- news | Newsshooter | 2026-12-22 | Godox KNOWLED BF12 Bowens Mount Fresnel | https://www.newsshooter.com/2026/12/21/godox-knowled-bf12-bowens-mount-fresnel/
+- news | Newsshooter | 2026-12-22 | GoPro MAX 360 Action Camera on sale for $179.99 USD | https://www.newsshooter.com/2026/12/21/gopro-max-360-action-camera-on-sale-for-179-99-usd/
 - news | No Film School | 2026-12-21 | Act Fast! The Canon R5 C is Currently On Sale for $1,999, Which is Nearly Half Off | https://nofilmschool.com/canon-eos-r5-c-holiday-savings-deal
 - news | No Film School | 2026-12-21 | This Sleek and Fast Voigtländer SEPTON 40mm F2 is Now Here for Leica M Shooters | https://nofilmschool.com/voigtlander-septon-40mm-f2-for-leica-m
 - news | No Film School | 2026-12-21 | NANLITE’s Got a New Rear-Camera Selfie Light for Your Smartphone Content | https://nofilmschool.com/nanlite-mr-1
@@ -31,7 +40,13 @@
 - news | No Film School | 2026-12-21 | Lance Henriksen Movies to Watch Beyond 'Aliens' | https://nofilmschool.com/lance-henriksen-movies-beyond-aliens
 - news | No Film School | 2026-12-21 | When a Scene Works, Recut It: Editing Lessons from 'La Bola Negra' | https://nofilmschool.com/when-a-scene-works-recut-it-editing-lessons-from-la-bola-negra
 - news | No Film School | 2026-12-21 | Pelican 1510 Protector Carry-On Case with Foam Interior (Black) | https://nofilmschool.com/pelican-1510-protector-carry-on-case-with-foam-interior-black
+- news | PRONEWS | 2026-12-21 | 「iPhone 18 Pro Max」動画実写レビュー。可変絞りで描写はどう変わるか [OnGoingReView] | https://jp.pronews.com/review/202612211613810570.html
 - news | PRONEWS | 2026-12-21 | 静止画と動画の境界を越える進化を問うカメラ部門 Vol.01 [PRONEWS AWARD 2026] | https://jp.pronews.com/special/202612211846808310.html
+- news | PRONEWS | 2026-12-22 | FALCAM、F38セーフティロックなどカメラアクセサリー7製品を展開 | https://jp.pronews.com/news/202612220926810792.html
+- news | PRONEWS | 2026-12-22 | OBSBOT、AI搭載4K PTZRカメラ「Tail 2 ADV」発売。光学21倍ズーム・可変絞りを装備 | https://jp.pronews.com/news/202612221010810283.html
+- news | PRONEWS | 2026-12-22 | OpenTracks、MCP対応で約1.9万曲のBGMをAI検索可能に | https://jp.pronews.com/news/202612221046810951.html
+- news | PRONEWS | 2026-12-22 | SRT字幕チェックの「ととのじ」、納品チェック表を新たに追加 [APP SPOT] | https://jp.pronews.com/news/202612221153810831.html
+- news | PRONEWS | 2026-12-22 | ポストプロダクション部門発表。AIと新しいワークフローが広がった1年 Vol.02 [PRONEWS AWARD 2026] | https://jp.pronews.com/special/202612221231808337.html
 - news | PetaPixel | 2026-12-21 | Researchers Measure How People React to Different War Photographs | https://petapixel.com/2026/12/21/researchers-measure-how-people-react-to-different-war-photographs/
 - news | PetaPixel | 2026-12-21 | How ‘Einstein’s Incredible Universe’ Brings Astrophotography to IMAX | https://petapixel.com/2026/12/21/how-einsteins-incredible-universe-brings-astrophotography-to-imax/
 - news | PetaPixel | 2026-12-21 | MrBeast Set a World Record For Most Cameras Filming Simultaneously and Needed Adobe’s Help to Edit the Footage | https://petapixel.com/2026/12/21/mrbeast-set-a-world-record-for-most-cameras-filming-simultaneously-and-needed-adobes-help-to-edit-the-footage/
@@ -53,6 +68,7 @@
 - news | ProVideo Coalition | 2026-12-21 | AyM Sports Uses 60 Blackmagic URSA Broadcast G2 Cameras for Mexican League Coverage | https://www.provideocoalition.com/aym-sports-blackmagic-cameras/
 - news | RedShark News | 2026-12-21 | Beeble Agent: AI VFX workflow tool now in beta | https://www.redsharknews.com/beeble-agent-ai-vfx-beta
 - news | RedShark News | 2026-12-21 | Halide 3.5: ONYX look, star ratings, and faster capture | https://www.redsharknews.com/halide-3-5-onyx-look-star-ratings-faster-capture
+- news | RedShark News | 2026-12-22 | Sony withdraws Tamron takeover bid | https://www.redsharknews.com/sony-withdraws-tamron-takeover-bid
 - news | VIDEO SALON via Google News | 2026-03-18 | VIDEO SALON2026年4月号の特集は『PRODUCERSーあの作品の裏側でプロデューサーはどう動いていたのか？』 - VIDEO SALON | https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jM1A3SDMyYVRLeURsMW9VRzlqVnBpWUwwTDk1UzRTcHIxdjZiakplbHhFcl94MnJFcEI2SGpjMC02aU5ZMUo5OWRaVklrQ2V3VzFudnFKTlI?oc=5
 - news | Videomaker | 2026-12-21 | Building a Flexible Monitoring Workflow with the Pyro Ecosystem | https://www.videomaker.com/sponsored/building-a-flexible-monitoring-workflow-with-the-pyro-ecosystem/
 - news | Y.M.Cinema | 2026-12-21 | Canon Patents a New Multi-Axis LCD Design for Future EOS Cameras | https://ymcinema.com/2026/12/21/canon-multi-axis-lcd-patent-future-eos-cameras/
@@ -61,3 +77,20 @@
 - news | デジカメ Watch | 2026-12-21 | 大阪市中央公会堂でプロジェクションマッピングが開催中 歴史的建築を彩る「大阪、光の祝夜祭」 | https://dc.watch.impress.co.jp/docs/news/event/2166623.html
 - news | デジカメ Watch | 2026-12-21 | 中野耕志氏が「Z70」の使用感を語るトークイベント 野鳥撮影のおすすめ設定も紹介 ニコンプラザ東京で今週末に | https://dc.watch.impress.co.jp/docs/news/event/2166615.html
 - news | デジカメ Watch | 2026-12-21 | AI生成された字幕をもとに動画をカット編集する「Bandicut」 フィラーワードや無音部分も自動で削除 | https://dc.watch.impress.co.jp/docs/news/2166652.html
+- news | デジカメ Watch | 2026-12-21 | 岡嶋和幸の「あとで買う」 2,062点目：ハニカムグリップで防寒と操作性を両立した撮影用手袋 - デジカメ Watch | https://dc.watch.impress.co.jp/docs/column/okajima/2166683.html
+- news | デジカメ Watch | 2026-12-21 | 私はこれを買いました！：6年使ったiMacから乗り換えて、現像もサムネイル生成も高速に Mac mini（M6）（豊田慶記） | https://dc.watch.impress.co.jp/docs/review/buy/2166654.html
+- news | デジカメ Watch | 2026-12-21 | いつものスマホを、カメラの上へ。動画撮影はこんなにカンタンに始められる！[Sponsored] | https://dc.watch.impress.co.jp/docs/topic/special/2161411.html
+- news | デジカメ Watch | 2026-12-22 | スマホのメインカメラで自撮りができる2.2型モニター 顔を明るくするLEDも PGYTECHからリリース | https://dc.watch.impress.co.jp/docs/news/2166682.html
+- news | デジカメ Watch | 2026-12-22 | モータースポーツ撮影のノウハウを熱田護氏が語るトークイベント ヨドバシAkibaで 2027年カレンダーのサイン会も | https://dc.watch.impress.co.jp/docs/news/event/2166432.html
+- news | デジカメ Watch | 2026-12-22 | 私はこれを買いました！：星景写真で撮りたいシーンのほとんどをこの1本で NIKKOR Z 17-28mm f/2.8（茂手木秀行） | https://dc.watch.impress.co.jp/docs/review/buy/2166170.html
+- news | デジカメ Watch | 2026-12-22 | 伸縮・撥水が特徴の「BUFF」アウトドア向けグローブ | https://dc.watch.impress.co.jp/docs/news/2166277.html
+- news | デジカメ Watch | 2026-12-22 | 富士フイルム、20-800mm相当・光学40倍ズームの遠望カメラをリニューアル Xシリーズの技術も利用 炎・霞の軽減も | https://dc.watch.impress.co.jp/docs/news/2166802.html
+- news | デジカメ Watch | 2026-12-22 | Brightin Star「APO 35mm F1.7 ASPH.」が一般販売 画質重視の単焦点レンズ ライブビューで0.3mまで近接可 | https://dc.watch.impress.co.jp/docs/news/2166266.html
+- news | デジカメ Watch | 2026-12-22 | Brightin Starから39mm径のUVレンズフィルター 28層の反射防止コーティング | https://dc.watch.impress.co.jp/docs/news/2166129.html
+- news | デジカメ Watch | 2026-12-22 | 国内5台限定、「馬頭星雲」をまとった天体望遠鏡 Celestron「NexStar 8SE」の特別モデル 接眼レンズ3本などが付属 | https://dc.watch.impress.co.jp/docs/news/2166857.html
+- news | デジカメ Watch | 2026-12-22 | 6つのAI機能を新搭載した画像編集ソフト「Paintgraphic 6 Pro AI」 買い切り型・7,980円 電線消去や逆光補正をAIで | https://dc.watch.impress.co.jp/docs/news/2166880.html
+- news | デジカメ Watch | 2026-12-22 | iPhone1台でサッカーやバスケの試合を自動撮影 AIが選手とボールを切り出して映像化 | https://dc.watch.impress.co.jp/docs/news/2166890.html
+- news | デジカメ Watch | 2026-12-22 | キャンプや車中泊に…厚さ約8cmの「腰ふわマット」 | https://dc.watch.impress.co.jp/docs/news/2166904.html
+- news | デジカメ Watch | 2026-12-22 | 京都・二条城の石垣約600mに映像投影…夜桜と光の競演 約50品種300本の桜が咲く「二条城桜まつり2027」 | https://dc.watch.impress.co.jp/docs/news/event/2166927.html
+- news | デジカメ Watch | 2026-12-22 | キャンペーン：ビックカメラの2027年初売りに「新春豪華セット」など ミラーレスカメラやコンパクトデジカメをピックアップ | https://dc.watch.impress.co.jp/docs/news/campaign/2166934.html
+- news | デジカメ Watch | 2026-12-22 | 旧車やクラシックカーの展示・販売イベントが横浜で開催 関連の部品や書籍、アクセサリーも集う「Nostalgic 2days」 | https://dc.watch.impress.co.jp/docs/news/event/2166937.html

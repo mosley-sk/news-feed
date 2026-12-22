@@ -1,4 +1,4 @@
-# media — 2026-12-22 (Tokyo) — 46 items
+# media — 2026-12-22 (Tokyo) — 88 items
 # kind | source | published | title | link
 
 - news | Adweek | 2026-12-21 | Citi Taps Ex-JPMorgan Chase Exec Kristin Faucher to Push Its Cards Deeper Into Culture | https://www.adweek.com/brand-marketing/citi-taps-ex-jpmorgan-chase-exec-kristin-faucher-to-push-its-cards-deeper-into-culture/
@@ -21,6 +21,12 @@
 - news | Billboard | 2026-12-21 | Every Woman Nick Cannon Has Had Kids With, From Mariah Carey to Alyssa Scott | https://www.billboard.com/lists/nick-cannon-baby-mamas-women-he-has-kids-with/
 - news | Billboard | 2026-12-21 | Paulo Londra & Martina Quetglas Marry in an Intimate Ceremony in Argentina | https://www.billboard.com/music/latin/paulo-londra-martina-quetglas-married-1236411502/
 - news | Billboard | 2026-12-21 | Frankie Valli’s Cause of Death Revealed | https://www.billboard.com/music/music-news/frankie-valli-cause-of-death-revealed-1236411545/
+- news | Billboard | 2026-12-21 | The Womack Sisters Added to ‘Dick Clark’s New Year’s Rockin’ Eve’ Lineup: Here’s What They Will Sing | https://www.billboard.com/music/music-news/womack-sisters-dick-clarks-new-years-rockin-eve-2026-lineup-1236411630/
+- news | Billboard | 2026-12-22 | Sergio Dias of Os Mutantes Announces Retirement After Atypical Parkinsonism Diagnosis: ‘Music Has Given Me a Beautiful Life’ | https://www.billboard.com/music/latin/sergio-dias-os-mutantes-retires-atypical-parkinsonism-1236411664/
+- news | Billboard | 2026-12-22 | Britney Spears Defends Justin Timberlake & Calls Out Anyone ‘Trying to Make Us Go Head-to-Head’ After His Docuseries | https://www.billboard.com/music/pop/britney-spears-defends-justin-timberlake-memoir-regrets-1236411685/
+- news | Billboard | 2026-12-22 | The 40 Best Last-Minute Christmas Gifts for Parents to Shop Online | https://www.billboard.com/culture/product-recommendations/best-christmas-gifts-for-parents-2026-buy-shop-online-1236374289/
+- news | Billboard | 2026-12-22 | TINI & Rodrigo De Paul Wedding Photos Shared by Guests Including Lele Pons, Greeicy & More | https://www.billboard.com/music/latin/tini-rodrigo-de-paul-wedding-photos-lele-pons-greeicy-1236411708/
+- news | Billboard | 2026-12-22 | Jay-Z’s Super Bowl Halftime Trailer Stars Daughter Rumi Carter | https://www.billboard.com/music/rb-hip-hop/jay-z-super-bowl-halftime-trailer-rumi-carter-1236411773/
 - news | Deadline | 2026-12-21 | ‘The Bible Revealed’ Event Series Gets Release Date At History Channel | https://deadline.com/2026/12/the-bible-revealed-release-date-history-channel-1237255809/
 - news | Deadline | 2026-12-21 | Pluto Film Boards Sales On Naima Mohamud’s Groundbreaking Sundance-Bound ‘Halima’ | https://deadline.com/2026/12/pluto-film-sales-sundance-halima-1237255821/
 - news | Deadline | 2026-12-21 | Robert Pattinson’s ‘Primetime’ Gets HBO Max Streaming Release Date | https://deadline.com/2026/12/primetime-robert-pattinson-hbo-max-streaming-release-date-1237255830/
@@ -33,9 +39,32 @@
 - news | Deadline | 2026-12-21 | ‘Project Hail Mary’: Read The Screenplay That Turned A Mission To Save Humanity Into An Intergalactic Buddy Comedy, And A Blockbuster | https://deadline.com/2026/12/project-hail-mary-script-read-the-screenplay-1237255646/
 - news | Deadline | 2026-12-21 | ‘Until Dawn 2’ Stars Neil Newbon, Janina Gavankar & Tanner Buchanan Talk Love Triangles & Motion Capture; Creative Director Teases New Evil | https://deadline.com/2026/12/until-dawn-2-interview-cast-1237255969/
 - news | Deadline | 2026-12-21 | Alan Tudyk, ‘Yellowjackets’ Star Sarah Desjardins Wrap On Horror Thriller ‘Taste’ | https://deadline.com/2026/12/alan-tudyk-sarah-desjardins-wrap-taste-horror-thriller-1237253474/
+- news | Deadline | 2026-12-21 | NYT’s Sprawling David Ellison Profile: 5 Takeaways + Comcast Getting Screwed Over By The Saudis | https://deadline.com/2026/12/david-ellison-profile-takeaways-1237255898/
+- news | Deadline | 2026-12-21 | ‘Ray Gunn’s Brad Bird On Supporting Original Films, The Price Of Fame & Creating Utopia | https://deadline.com/2026/12/ray-gunn-brad-bird-interview-1237256119/
+- news | Deadline | 2026-12-21 | Peter Sorel Dies: Set Photographer For ‘Cuckoo’s Next,’ ‘Close Encounters,’ ‘Die Hard,’ ‘Easy Rider’ & 100-Plus Other Pics Was 88 | https://deadline.com/2026/12/peter-sorel-dead-set-photographer-1237256101/
+- news | Deadline | 2026-12-22 | Tinx Reflects On Hosting ‘The Circle’ After Finale: “Cannot Believe It’s Over” | https://deadline.com/2026/12/tinx-reflects-hosting-the-circle-finale-hulu-1237256179/
+- news | Deadline | 2026-12-22 | TV Show Book Adaptations Arriving In 2027 So Far | https://deadline.com/feature/tv-show-based-on-books-this-year-1236035246/
+- news | Deadline | 2026-12-22 | Richard Portnow Dies: ‘The Sopranos’ Actor Was 79 | https://deadline.com/2026/12/richard-portnow-dead-the-sopranos-actor-1237256196/
+- news | Deadline | 2026-12-22 | Great North Scribes Deal: Writers Guild Canada Reach Extension Pact With Film & TV Producers | https://deadline.com/2026/12/writers-guild-canada-tentative-agreement-1237256149/
+- news | Deadline | 2026-12-22 | Gene Jankowski Dies: Former CBS President Was 92 | https://deadline.com/2026/12/gene-jankowski-dead-cbs-president-1237256258/
+- news | Deadline | 2026-12-22 | Tom Holland Recalls “Horrendous” ‘Spider-Man: Brand New Day’ Edit After First Audience Test Screening | https://deadline.com/2026/12/tom-holland-spider-man-brand-new-day-edit-screening-1237256288/
+- news | Deadline | 2026-12-22 | David Corenswet On Why He Thinks ‘Superman’ Sequel Is Better & How ‘Man Of Tomorrow’ Will Explore “Deeper” Relationship With Lex Luthor | https://deadline.com/2026/12/david-corenswet-superman-sequel-man-of-tomorrow-lex-luthor-1237256313/
+- news | Deadline | 2026-12-22 | Liam Neeson On Future Of ‘Taken’ Franchise As He Finds Storyline Is “Exhausted” | https://deadline.com/2026/12/liam-neeson-future-taken-franchise-exhausted-1237256318/
+- news | Deadline | 2026-12-22 | Apple Music Teases Jay-Z’s Super Bowl LXI Halftime Show | https://deadline.com/2026/12/apple-music-jay-z-super-bowl-lxi-halftime-show-teaser-1237256322/
 - news | Digiday | 2026-12-21 | Advertisers are shifting from what consumers did to what households are likely to do next | https://digiday.com/sponsored/advertisers-are-shifting-from-what-consumers-did-to-what-households-are-likely-to-do-next/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-22 | WTF is Global Privacy Control, and why did Apple just build it into Safari | https://digiday.com/marketing/wtf-is-global-privacy-control-and-why-did-apple-just-build-it-into-safari/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-22 | Ad Tech Briefing: As AppLovin prepares to buy Criteo, will it want to sell off some of its assets? | https://digiday.com/media-buying/ad-tech-briefing-as-applovin-prepares-to-buy-criteo-will-it-want-to-sell-off-some-of-its-assets/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-22 | How Von Dutch’s new owners took the brand from $25 million to $350 million in 2 years | https://digiday.com/marketing/how-von-dutchs-new-owners-took-the-brand-from-25-million-to-350-million-in-2-years/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-22 | The 3 biggest AI decisions marketers made in 2026 | https://digiday.com/podcasts/the-3-biggest-ai-decisions-marketers-made-in-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Podnews | 2026-12-21 | Grab a new fiction podcast app for Christmas | https://podnews.net/update/the-end-app
+- news | Social Media Today | 2026-12-21 | X offers variable profile images for light and dark modes | https://www.socialmediatoday.com/news/x-offers-variable-profile-images-for-light-and-dark-modes/886514/
+- news | Social Media Today | 2026-12-21 | Pinterest improves ad serving efficiency | https://www.socialmediatoday.com/news/pinterest-improves-ad-serving-efficiency/886520/
+- news | Social Media Today | 2026-12-21 | Snap Inc. patents AI ads featuring users’ likenesses | https://www.socialmediatoday.com/news/snap-inc-patents-ai-ads-featuring-users-likenesses/886522/
+- news | Social Media Today | 2026-12-22 | Google Analytics gets expanded search trend data | https://www.socialmediatoday.com/news/google-analytics-gets-expanded-search-trend-data/886531/
+- news | Social Media Today | 2026-12-22 | Including links in LinkedIn posts limits reach | https://www.socialmediatoday.com/news/including-links-in-linkedin-posts-limits-reach/886532/
 - news | The Ankler | 2026-12-21 | Boomer Execs Were ‘Rock Stars.’ They’re Not Ready to Let Go | https://theankler.com/boomers-hollywood-job-prospects-retiring/
 - news | The Ankler | 2026-12-21 | Brad Bird Made ‘Incredibles.’ But His Dream Film Took 30 Years | https://theankler.com/brad-bird-made-incredibles-but-his-dream-film-took-30-years/
+- news | The Ankler | 2026-12-21 | Disney’s ‘Doomsday’ Record Was Also a Dirty Trick in the War on IMAX | https://theankler.com/disneys-doomsday-record-was-also-a-dirty-trick-in-the-war-on-imax/
 - news | TheWrap | 2026-12-21 | ‘Dungeon Crawler Carl’ Film in the Works From Taika Waititi at Universal | https://www.thewrap.com/creative-content/movies/dungeon-crawler-carl-film-taika-waititi-to-direct-universal/
 - news | TheWrap | 2026-12-21 | Frankie Valli Remembered: Steven Van Zandt, Nancy Sinatra and More Mourn Singer’s Death | https://www.thewrap.com/creative-content/music/frankie-valli-dead-four-seasons-singer-tributes/
 - news | TheWrap | 2026-12-21 | Christina Ricci Says Other Actresses Give Her ‘Really Dirty Looks’ When She Points Out Performative Fame | https://www.thewrap.com/culture-lifestyle/culture/christina-ricci-actresses-performative-fame-criticisms/
@@ -46,4 +75,17 @@
 - news | TheWrap | 2026-12-21 | Glenn Leopold, ‘The Smurfs’ and ‘Scooby-Doo’ Writer, Dies at 78 | https://www.thewrap.com/media-platforms/tv/glenn-leopold-dead-the-smurfs-scooby-doo-writer/
 - news | TheWrap | 2026-12-21 | Elon Musk and SpaceX Begin $20 Billion Stock Giveaway to Kids | https://www.thewrap.com/industry-news/tech/elon-musk-spacex-20-billion-stock-giveaway-trump-accounts/
 - news | TheWrap | 2026-12-21 | Ryan Clark Strikes Multiyear NBA Content Deal 5 Months After ESPN Exit | https://www.thewrap.com/culture-lifestyle/sports/ryan-clark-multiyear-nba-content-deal-after-espn-exit/
+- news | TheWrap | 2026-12-21 | Lance Henriksen Remembered: Robert Patrick, Ben Stiller and More Pay Tribute | https://www.thewrap.com/culture-lifestyle/culture/lance-henriksen-dead-celebrity-tributes/
+- news | TheWrap | 2026-12-21 | Congress Unanimously Passes AI Chip Restrictions Amid Nvidia Scandal | https://www.thewrap.com/industry-news/tech/g-congress-ai-chip-restrictions-nvidia-scandal-trump/
+- news | TheWrap | 2026-12-21 | Joyce Carol Oates ‘Won Over’ by ‘The Gilded Age’ After Refusing to Watch | https://www.thewrap.com/creative-content/tv-shows/joyce-carol-oates-won-over-by-the-gilded-age/
+- news | TheWrap | 2026-12-21 | Richard Portnow, ‘The Sopranos’ and ‘Boston Legal’ Actor, Dies at 79 | https://www.thewrap.com/media-platforms/tv/richard-portnow-dead-the-sopranos-boston-legal-actor/
+- news | TheWrap | 2026-12-21 | Disney Used Legal Loophole to Avoid Disclosing ‘Avengers: Doomsday’ Cost | https://www.thewrap.com/creative-content/movies/avengers-doomsday-legal-loophole-budget/
+- news | TheWrap | 2026-12-22 | The 7 Best Sci-Fi & Fantasy Shows of 2026 | https://www.thewrap.com/creative-content/tv-shows/best-2026-sci-fi-fantasy-tv-shows/
+- news | TheWrap | 2026-12-22 | ‘Avengers: Doomsday’ Post-Credits Scene Will Now Be a Part of Every Showing | https://www.thewrap.com/creative-content/movies/avengers-doomsday-post-credits-scene-on-every-showing/
+- news | TheWrap | 2026-12-22 | Britney Spears Defends Justin Timberlake, Says She Regrets Writing Memoir | https://www.thewrap.com/culture-lifestyle/culture/britney-spears-defends-justin-timberlake-regrets-memoir/
+- news | TheWrap | 2026-12-22 | ‘Dunesday’ Was Everything Theaters Hoped For | https://www.thewrap.com/commentary-analysis/columns/reel-to-real-dunesday-movie-theaters-analysis/
+- news | TheWrap | 2026-12-22 | Gene Jankowski, Former CBS Broadcast Group President, Dies at 92 | https://www.thewrap.com/culture-lifestyle/culture/gene-jankowski-dead-former-cbs-broadcast-group-president/
 - news | Tubefilter | 2026-12-21 | YouTube is making collaborations more visible on channels that don’t belong to the video owner | https://www.tubefilter.com/2026/12/21/youtube-collaboration-visibility-default-setting/
+- news | Tubefilter | 2026-12-21 | Top 50 Most Viewed YouTube Channels Worldwide • Week Of 12/20/2026 | https://www.tubefilter.com/2026/12/21/top-50-most-viewed-youtube-channels-worldwide-week-of-12-20-2026/
+- news | Tubefilter | 2026-12-21 | Top 5 Branded Videos of the Week: MrBeast haters, hooligans, and homicide | https://www.tubefilter.com/2026/12/21/top-five-branded-mrbeast-gta-mrballen/
+- news | Tubefilter | 2026-12-22 | Top 50 Most Subscribed YouTube Channels Worldwide • Week Of 12/20/2026 | https://www.tubefilter.com/2026/12/21/top-50-most-subscribed-youtube-channels-worldwide-week-of-12-20-2026/

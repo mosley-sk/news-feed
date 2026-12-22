@@ -1,9 +1,10 @@
-# science — 2026-12-22 (Tokyo) — 75 items
+# science — 2026-12-22 (Tokyo) — 110 items
 # kind | source | published | title | link
 
 - institute | MIT News (research) | 2026-12-21 | Study opens a route toward more sustainable ammonia production | https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221
 - institute | MIT News (research) | 2026-12-21 | Study finds the brain knows when its sensory perceptions may be off | https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221
 - institute | MIT News (research) | 2026-12-21 | MIT engineers’ new nanoparticles could be used to treat muscular dystrophy | https://news.mit.edu/2026/new-nanoparticles-could-be-used-to-treat-muscular-dystrophy-1221
+- institute | MIT News (research) | 2026-12-22 | Study: Raising flood insurance subsidies for homeowners would save the government money | https://news.mit.edu/2026/raising-flood-insurance-subsidies-homeowners-would-save-government-money-1222
 - journal | Nature | 2026-12-21 | Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes | https://www.nature.com/articles/s41586-026-11555-8
 - journal | Nature | 2026-12-21 | Rest Ye Merry, Scientists: a song for this year's science news | https://www.nature.com/articles/d41586-026-04166-w
 - journal | Nature | 2026-12-21 | US NSF pushes for fast-track PhDs for science students | https://www.nature.com/articles/d41586-026-04133-5
@@ -12,6 +13,7 @@
 - journal | Nature | 2026-12-21 | Artifical general intelligence is coming: taming it will require democratic reforms | https://www.nature.com/articles/d41586-026-04045-4
 - journal | Nature | 2026-12-21 | Microbe mug shots: what drawing cartoons taught me about communicating science | https://www.nature.com/articles/d41586-026-03477-2
 - journal | Nature | 2026-12-21 | Tragic gene-editing deaths in children expose weaknesses in China’s ethics governance | https://www.nature.com/articles/d41586-026-04135-3
+- journal | Nature | 2026-12-21 | Anthropic’s call for biological ‘conjecture’ collaborations comes under scrutiny | https://www.nature.com/articles/d41586-026-04177-7
 - journal | Nature Communications | 2026-12-21 | Spatiotemporal programming for sustainable urea electrosynthesis via electrochemical carbon capture | https://www.nature.com/articles/s41467-026-80780-6
 - journal | Nature Communications | 2026-12-21 | Author Correction: Inhibition of cytoplasmic EZH2 induces antitumor activity through stabilization of the DLC1 tumor suppressor protein | https://www.nature.com/articles/s41467-026-78750-z
 - journal | Nature Communications | 2026-12-21 | Author Correction: Spectral decoupling regulation through targeted ion migration in electro-optical resonators | https://www.nature.com/articles/s41467-026-80584-8
@@ -20,6 +22,12 @@
 - journal | Nature Communications | 2026-12-21 | Differentially evolved sesquiterpene synthases contribute to natural variation of dendrobine accumulation in Dendrobium plants | https://www.nature.com/articles/s41467-026-80578-6
 - journal | Nature Communications | 2026-12-21 | Super-lubrication suppresses interfacial friction-induced Piezo1-mediated cell apoptosis to promote cartilage repair | https://www.nature.com/articles/s41467-026-80458-z
 - journal | Nature Communications | 2026-12-21 | Human gaze-based attention during natural reading enhances language model-brain alignment of sentence-level semantic representations | https://www.nature.com/articles/s41467-026-80672-9
+- journal | Nature Communications | 2026-12-22 | The super elongation complex drives collective cell migration through a self-reinforcing transcriptional circuit | https://www.nature.com/articles/s41467-026-80334-w
+- journal | Nature Communications | 2026-12-22 | Flexible sensitive PtSe 2 photodetector array with GHz bandwidth and wide operational temperature range | https://www.nature.com/articles/s41467-026-80742-y
+- journal | Nature Communications | 2026-12-22 | Genomic and biochemical analyses identify BAHD acyltransferases involved in alkylamide biosynthesis in Echinacea purpurea | https://www.nature.com/articles/s41467-026-81227-8
+- journal | Nature Communications | 2026-12-22 | Robust pinning of liquid metal on textile fibrous yarns for on-demand wearable electronic applications | https://www.nature.com/articles/s41467-026-81201-4
+- journal | Nature Communications | 2026-12-22 | Nuclear basket GBPL3 is essential for meiotic nuclear envelope reformation and chromosome condensation/decondensation in Arabidopsis | https://www.nature.com/articles/s41467-026-81371-1
+- journal | Nature Communications | 2026-12-22 | Molecular architecture and activation mechanism of the Vpb4Ea1 insecticidal protein from Bacillus thuringiensis | https://www.nature.com/articles/s41467-026-81372-0
 - news | New Scientist | 2026-12-21 | A mysterious octopus explosion is taking the UK coast by storm – will it last? | https://www.newscientist.com/article/2604787-uks-unprecedented-octopus-explosion-set-to-continue-as-seas-heat-up/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-21 | A 70-year-old idea may make cold fusion possible within the next decade | https://www.newscientist.com/article/2600642-a-70-year-old-idea-may-make-cold-fusion-possible-within-the-next-decade/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-21 | Adrian Tchaikovsky chooses his favourite science-fiction novel | https://www.newscientist.com/article/2604733-adrian-tchaikovsky-chooses-his-favourite-science-fiction-novel/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
@@ -27,6 +35,8 @@
 - news | New Scientist | 2026-12-21 | Intense breathwork causes similar brain changes to psychedelics | https://www.newscientist.com/article/2605731-intense-breathwork-causes-similar-brain-changes-to-psychedelics/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-21 | Mystery MERS cases in China prompt concern over how it is spreading | https://www.newscientist.com/article/2605768-mystery-mers-cases-in-china-prompt-concern-over-how-it-is-spreading/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-21 | Darkness shouldn’t be something we have to journey to find | https://www.newscientist.com/article/2605819-darkness-shouldnt-be-something-we-have-to-journey-to-find/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-22 | A flurry of new quantum computer designs has entered the race to usefulness | https://www.newscientist.com/article/2605112-could-a-flurry-of-new-quantum-computer-designs-change-the-race-to-quantum-usefulness/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-22 | Data centre regulations fail to capture the most annoying hum | https://www.newscientist.com/article/2603726-regulations-around-data-centre-noise-may-be-failing-to-capture-the-wider-impact/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | Phys.org | 2026-12-21 | One AI dreams up next-generation quantum materials, while another screens them | https://phys.org/news/2026-12-ai-generation-quantum-materials-screens.html
 - news | Phys.org | 2026-12-21 | Light offers a new way to control how semiconductors deform | https://phys.org/news/2026-12-semiconductors-deform.html
 - news | Phys.org | 2026-12-21 | Horseshoe crab with both male and female traits carried eggs and embryos in various stages of development | https://phys.org/news/2026-12-horseshoe-crab-male-female-traits.html
@@ -57,8 +67,33 @@
 - news | Phys.org | 2026-12-21 | The early universe may have created its own time machines, according to a new theoretical model | https://phys.org/news/2026-12-early-universe-machines-theoretical.html
 - news | Phys.org | 2026-12-21 | 5 science‑backed ways for parents to use positive psychology to help raise happy, resilient kids | https://phys.org/news/2026-12-sciencebacked-ways-parents-positive-psychology.html
 - news | Phys.org | 2026-12-21 | Rising sea levels changed how the Mediterranean's last hunter-gatherers sourced their food | https://phys.org/news/2026-12-sea-mediterranean-hunter-sourced-food.html
+- news | Phys.org | 2026-12-21 | Did the megalodon swim as far north as the Arctic? A fossil tooth from more than 100 years ago may hold the key | https://phys.org/news/2026-12-megalodon-north-arctic-fossil-tooth.html
+- news | Phys.org | 2026-12-21 | Snow crystals owe some of their intricate patterns to structures hidden beneath smooth surfaces | https://phys.org/news/2026-12-crystals-owe-intricate-patterns-hidden.html
+- news | Phys.org | 2026-12-21 | Chicken limb cells sort themselves into cartilage and soft tissue | https://phys.org/news/2026-12-chicken-limb-cells-cartilage-soft.html
+- news | Phys.org | 2026-12-21 | Early pottery patterns draw more attention than many later designs in eye-tracking tests | https://phys.org/news/2026-12-early-pottery-patterns-attention-eye.html
+- news | Phys.org | 2026-12-21 | New insights into why the smallest plastic particles can be most harmful to health | https://phys.org/news/2026-12-insights-smallest-plastic-particles-health.html
+- news | Phys.org | 2026-12-21 | Noise is the hidden ingredient that makes living crystals ripple | https://phys.org/news/2026-12-noise-hidden-ingredient-crystals-ripple.html
+- news | Phys.org | 2026-12-21 | Shark immune genes offer new tools for conservation research | https://phys.org/news/2026-12-shark-immune-genes-tools.html
+- news | Phys.org | 2026-12-21 | California mystery fish chorus heard farther north during marine heat wave | https://phys.org/news/2026-12-california-mystery-fish-chorus-heard.html
+- news | Phys.org | 2026-12-21 | Giant Triceratops skeleton reveals why a healthy adult could be dangerous prey for T. rex | https://phys.org/news/2026-12-giant-triceratops-skeleton-reveals-healthy.html
+- news | Phys.org | 2026-12-21 | NASA's new sun-watching quartet just nailed a solar storm arrival time to within 30 minutes | https://phys.org/news/2026-12-nasa-sun-quartet-solar-storm.html
+- news | Phys.org | 2026-12-21 | The anatomy of color: Researchers decode the responses of individual retinal cells | https://phys.org/news/2026-12-anatomy-decode-responses-individual-retinal.html
+- news | Phys.org | 2026-12-21 | NASA Odyssey's final images of Mars show cratered landscape | https://phys.org/news/2026-12-nasa-odyssey-images-mars-cratered.html
+- news | Phys.org | 2026-12-21 | Silicone oil may influence how reliably disposable sensors detect antibiotics | https://phys.org/news/2026-12-silicone-oil-reliably-disposable-sensors.html
+- news | Phys.org | 2026-12-21 | An advance in electric ammonia production could help cut fertilizer emissions | https://phys.org/news/2026-12-advance-electric-ammonia-production-fertilizer.html
+- news | Phys.org | 2026-12-22 | A glass capillary as a mini lab: Detecting biomarkers without complex specialized equipment | https://phys.org/news/2026-12-glass-capillary-mini-lab-biomarkers.html
+- news | Phys.org | 2026-12-22 | Oman's wild olives reveal valuable genetic resources beyond the Mediterranean | https://phys.org/news/2026-12-oman-wild-olives-reveal-valuable.html
+- news | Phys.org | 2026-12-22 | Mixing two elements activates the idle surface of an atomically thin catalyst | https://phys.org/news/2026-12-elements-idle-surface-atomically-thin.html
+- news | Phys.org | 2026-12-22 | Titanium catalyst breaks down polyester in bottles and clothing into reusable chemicals | https://phys.org/news/2026-12-titanium-catalyst-polyester-bottles-reusable.html
+- news | Phys.org | 2026-12-22 | New tissue culture method sheds light on how trees make wood | https://phys.org/news/2026-12-tissue-culture-method-trees-wood.html
+- news | Phys.org | 2026-12-22 | 'Dumping carcasses of raw meat onto our table': What happened to mathematics in 2026 | https://phys.org/news/2026-12-dumping-carcasses-raw-meat-table.html
+- news | Phys.org | 2026-12-22 | Mykonos celebrates the enduring legacy of Petros the Pelican, its most famous resident | https://phys.org/news/2026-12-mykonos-celebrates-legacy-petros-pelican.html
+- news | Phys.org | 2026-12-22 | SpaceX Starship blasts off on a test flight redo, booster returns to pad this time | https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html
+- news | Phys.org | 2026-12-22 | El Niño watch: The impacts around the world this week | https://phys.org/news/2026-12-el-nio-impacts-world-week.html
 - news | Quanta Magazine | 2026-12-21 | Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling | https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/
 - news | Science (news) | 2026-12-21 | Sjögren’s disease, a poorly understood autoimmune condition, gets its first treatment | https://www.science.org/content/article/sjögren-s-disease-poorly-understood-autoimmune-condition-gets-its-first-treatment
+- news | Science (news) | 2026-12-21 | Brain scans predict toddlers’ likelihood of ‘profound’ autism | https://www.science.org/content/article/brain-scans-predict-toddlers-likelihood-profound-autism
+- news | Science (news) | 2026-12-21 | Security camera captures quake splitting the earth | https://www.science.org/content/article/security-camera-captures-quake-splitting-earth
 - news | Science (news) | 2026-12-21 | Move over, oysters: Nautiluses can make pearls, too | https://www.science.org/content/article/move-over-oysters-nautiluses-can-make-pearls-too
 - news | Science (news) | 2026-12-21 | Judge restores energy grants to University of California after finding termination was politically motivated | https://www.science.org/content/article/judge-restores-energy-grants-university-california-after-finding-termination-was
 - news | ScienceDaily top science | 2026-12-17 | Scientists discover the secret behind the tiny sparks that may have started life on Earth | https://www.sciencedaily.com/releases/2026/12/261217005712.htm

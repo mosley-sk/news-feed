@@ -1,4 +1,4 @@
-# vfx — 2026-12-22 (Tokyo) — 20 items
+# vfx — 2026-12-22 (Tokyo) — 28 items
 # kind | source | published | title | link
 
 - news | Animation World Network | 2026-12-21 | AWN Studio Jobs Roundup, December 21: 29 Animation and VFX Openings Worldwide | https://www.awn.com/news/awn-studio-jobs-roundup-december-21-29-animation-and-vfx-openings-worldwide
@@ -7,10 +7,16 @@
 - news | Animation World Network | 2026-12-21 | Parrot Analytics: Anime Brought Netflix $5.04 Billion in 2025 | https://www.awn.com/news/parrot-analytics-anime-brought-netflix-504-billion-2025
 - news | Animation World Network | 2026-12-21 | Lux Aeterna Rebuilds Prague's Charles Bridge for Brian Cox's 'Emergence' | https://www.awn.com/news/lux-aeterna-rebuilds-pragues-charles-bridge-brian-coxs-emergence
 - news | Animation World Network | 2026-12-21 | How Framestore Built Brad Pitt's CG Dog for 'Heart of the Beast' | https://www.awn.com/news/how-framestore-built-brad-pitts-cg-dog-heart-beast
+- news | Animation World Network | 2026-12-21 | 'Family Guy,' 'Bob's Burgers,' 'American Dad!' Return to Fox February 21 | https://www.awn.com/news/family-guy-bobs-burgers-american-dad-return-fox-february-21
+- news | Animation World Network | 2026-12-21 | Wētā FX Goes Behind the Scenes of LAIKA's 'Wildwood' | https://www.awn.com/news/w-t-fx-goes-behind-scenes-laikas-wildwood
 - news | BlenderNation | 2026-12-21 | Clayvoyant: Open-Source Blender Pipeline for Procedural SDF Clay Stop-Motion from YAML | https://www.blendernation.com/2026/12/21/clayvoyant-open-source-blender-pipeline-for-procedural-sdf-clay-stop-motion-from-yaml/
 - news | BlenderNation | 2026-12-21 | Abstract eyes that build themselves out of a single curve in Blender | https://www.blendernation.com/2026/12/21/abstract-eyes-that-build-themselves-out-of-a-single-curve-in-blender/
 - news | BlenderNation | 2026-12-21 | Theo’s Garden: turning Grease Pencil art into a 3D-printed shadow box | https://www.blendernation.com/2026/12/21/theos-garden-turning-grease-pencil-art-into-a-3d-printed-shadow-box/
 - news | CGWORLD | 2026-12-21 | スキャンから自律生成、ドローン×XR、空間シミュレーションまで――現実空間を取り込み動かすUnity最前線「Unity Industry Meetup Tokyo #2」レポート - スペシャルコンテンツ | https://cgworld.jp/special-feature/2612-unity-meetup-2.html
+- news | CGWORLD | 2026-12-22 | ジェットスタジオ、Maya用カメラリグの紹介記事を公開 画ブレの調整からカット管理、ベイクまでを一体化 - ニュース | https://cgworld.jp/flashnews/01-202612-JetStudio-MayaCamRig.html
+- news | CGWORLD | 2026-12-22 | 【全5回・第2回】『ドロヘドロ Season2』異形の身体から部屋の装飾まで。混沌の世界を支えるモデル・色彩・原図整理 - 特集 | https://cgworld.jp/article/202612-dorohedoro-2.html
+- news | CGWORLD | 2026-12-22 | 『ガールズ＆パンツァー 最終章』第5話、広大な埠頭を舞台にさらにリアルで迫力のある戦車戦を展開！ ～No.1／カット制作篇 - 特集 | https://cgworld.jp/article/cgw340-animecg-gupf01.html
+- news | CGWORLD | 2026-12-22 | 『アイカツ！』CGディレクターが解説！「ライブシーン演出」をロジックで紐解くオンライン講座が1/28に開催 - ニュース | https://cgworld.jp/flashnews/cg128.html
 - news | Cartoon Brew | 2026-12-21 | Science Saru’s ‘Dan Da Dan’ Is Getting Its First Feature In 2028 | https://www.cartoonbrew.com/anime/dan-da-dan-movie-2028-season-3-science-saru-270891.html
 - news | Cartoon Brew | 2026-12-21 | Toho Announces New ‘My Hero Academia’ Film, ‘Jujutsu Kaisen’ Season Four Trailer, And More At Jump Festa | https://www.cartoonbrew.com/anime/toho-jump-festa-2027-my-hero-academia-jujutsu-kaisen-270898.html
 - news | Cartoon Brew | 2026-12-21 | Illumination Drops Final ‘Not Alone’ Trailer, Leaning Into Its Sci-Fi Rom-Com Premise | https://www.cartoonbrew.com/feature-film/illumination-final-not-alone-trailer-270910.html
@@ -19,5 +25,7 @@
 - news | Cartoon Brew | 2026-12-21 | Oscar Shortlist Interviews: Director Oscar Jacobson’s Favorite Shot From ‘The Undying Pain Of Existence’ (EXCLUSIVE) | https://www.cartoonbrew.com/awards/oscar-jacobson-favorite-shot-the-undying-pain-of-existence-270919.html
 - news | Motionographer | 2026-12-21 | We Built You a Time Machine | https://motionographer.com/2026/12/21/we-built-you-a-time-machine/
 - news | Stash | 2026-12-21 | Best of Stash 2026: 3D Style! | https://www.stashmedia.tv/best-of-stash-2026-3d-style/
+- news | Stash | 2026-12-22 | Black Math Promotes Alexandra Williams to MD, Stephanie Rabins to Director of Partnerships | https://www.stashmedia.tv/black-math-promotes-alexandra-williams-to-md-stephanie-rabins-to-director-of-partnerships/
 - news | befores & afters | 2026-12-21 | Here’s how actual footage from ‘Rocky’ was used in ‘I Play Rocky’ | https://beforesandafters.com/2026/12/21/heres-how-actual-footage-from-rocky-was-used-in-i-play-rocky/
+- news | befores & afters | 2026-12-22 | Looking back at the art and tech of ‘The Lord of the Rings’ | https://beforesandafters.com/2026/12/22/looking-back-at-the-art-and-tech-of-the-lord-of-the-rings/
 - news | fxguide | 2026-12-21 | Inside the VFX of Being Heumann with The Artery | https://www.fxguide.com/fxpodcasts/inside-the-vfx-of-being-heumann-with-the-artery/

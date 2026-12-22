@@ -1,4 +1,4 @@
-# music — 2026-12-22 (Tokyo) — 86 items
+# music — 2026-12-22 (Tokyo) — 93 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-21 | Hookpad 3 brings Hooktheory’s chord and melody editor to your DAW | https://bedroomproducersblog.com/2026/12/21/hookpad-3-hooktheory/
@@ -61,12 +61,18 @@
 - news | KVR new plugins & apps | 2026-12-21 | Nolvra FJORD | https://www.kvraudio.com/product/fjord-by-nolvra?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42879
 - news | KVR new plugins & apps | 2026-12-21 | Darwin's Cat Cab IR Capture | https://www.kvraudio.com/product/cab-ir-capture-by-darwins-cat?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42880
 - news | KVR new plugins & apps | 2026-12-22 | Desert Moon Audio 1985 | https://www.kvraudio.com/product/1985-by-desert-moon-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42881
+- news | KVR new plugins & apps | 2026-12-22 | Ultimate Patches 300 BEHRINGER WAVE ULTIMATE PATCHES (Volumes 1-3) | https://www.kvraudio.com/product/300-behringer-wave-ultimate-patches-volumes-1-3-by-ultimate-patches?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42882
+- news | KVR new plugins & apps | 2026-12-22 | Octav0asis First Circuit Pro | https://www.kvraudio.com/product/first-circuit-pro-by-octav0asis?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42883
+- news | KVR new plugins & apps | 2026-12-22 | MSDplugins Clean Laundry | https://www.kvraudio.com/product/clean-laundry-by-msdplugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42884
+- news | KVR new plugins & apps | 2026-12-22 | MSDplugins Lead Stack | https://www.kvraudio.com/product/lead-stack-by-msdplugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42885
+- news | KVR new plugins & apps | 2026-12-22 | MSDplugins Chime Box | https://www.kvraudio.com/product/chime-box-by-msdplugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42886
 - news | MusicRadar | 2026-12-21 | “Not sure how that happened!": King Gizzard on their encounter with singles chart success | https://www.musicradar.com/artists/singles-albums/its-interesting-to-do-something-that-is-so-straight-up-mainstream-king-gizzard-and-the-lizard-wizard-on-their-encounter-with-singles-chart-success
 - news | MusicRadar | 2026-12-21 | We speak to The Smiths’ producer Stephen Street and learn how their most beloved song came to be | https://www.musicradar.com/artists/best-of-2026-i-find-it-amazing-that-people-are-singing-along-in-such-a-celebratory-way-about-being-involved-in-a-car-crash-we-speak-to-the-smiths-producer-stephen-street-and-learn-how-their-most-beloved-song-came-to-be-clone
 - news | MusicRadar | 2026-12-21 | The 20 best Christmas songs ever | https://www.musicradar.com/music-industry/the-20-best-christmas-songs-ever
 - news | MusicRadar | 2026-12-21 | “They will build on everything the brand stands for”: Natal Drums has been bought by Auden | https://www.musicradar.com/drums/drummers-care-deeply-about-natal-and-im-confident-auden-will-build-on-everything-the-brand-stands-for-natal-drums-has-been-bought-by-the-auden-musical-instrument-company
 - news | MusicRadar | 2026-12-22 | Universal Audio is giving away a $99 pitch correction plugin completely free until New Year’s Eve - no strings attached | https://www.musicradar.com/music-tech/plugins/universal-audio-free-pitch-correction-plugin-deal
 - news | MusicTech | 2026-12-21 | Native Instruments suffers “data incident”, urges customers to to treat unexpected messages about their account “with care” | https://musictech.com/news/gear/native-instruments-data-incident-december-2026/
+- news | Pitchfork album reviews | 2026-12-22 | RRRomeo | https://pitchfork.com/reviews/albums/girl-ultra-rrromeo/
 - news | Rekkerd | 2026-12-21 | Monocle Instruments releases Sors semi-modular West Coast synth plugin | https://rekkerd.org/monocle-instruments-releases-sors-semi-modular-west-coast-synth-plugin/
 - news | Rekkerd | 2026-12-21 | Lit Factory NYC launches Prime, HappyRoad ADT & Magic Slap (incl. FREE) | https://rekkerd.org/lit-factory-nyc-launches-prime-happyroad-adt-magic-slap-incl-free/
 - news | Rekkerd | 2026-12-21 | FREE: Curves Equator resonance suppressor by Waves (limited time) | https://rekkerd.org/free-curves-equator-resonance-suppressor-by-waves-limited-time/
@@ -86,4 +92,5 @@
 - news | Rekkerd | 2026-12-21 | FREE: Finnish Forest Percussion for Decent Sampler | https://rekkerd.org/free-finnish-forest-percussion-for-decent-sampler/
 - news | Rekkerd | 2026-12-21 | Waldorf releases Lector 2 vocoder plugin (VST3, AU & AAX) | https://rekkerd.org/waldorf-releases-lector-2-vocoder-plugin-vst3-au-aax/
 - news | Rekkerd | 2026-12-21 | Imaginando releases Refraction expansion pack for VS 2 | https://rekkerd.org/imaginando-releases-refraction-expansion-pack-for-vs-2/
+- news | Rekkerd | 2026-12-22 | ERB N DUB releases Drum Matrix drum sampler, break slicer & sequencer | https://rekkerd.org/erb-n-dub-releases-drum-matrix-drum-sampler-break-slicer-sequencer/
 - news | Synth Anatomy | 2026-12-21 | E-MU Audity: will Dave Rossum’s analog polysynth finally arrive at NAMM 2027? | https://synthanatomy.com/2026/12/e-mu-audity-will-dave-rossums-analog-polysynth-finally-arrive-at-namm-2027.html

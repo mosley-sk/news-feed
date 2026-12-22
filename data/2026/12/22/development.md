@@ -1,4 +1,4 @@
-# development — 2026-12-22 (Tokyo) — 28 items
+# development — 2026-12-22 (Tokyo) — 32 items
 # kind | source | published | title | link
 
 - blog | GitHub Blog | 2026-12-21 | These are the Copilot skills GitHub employees use every day | https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/
@@ -6,6 +6,8 @@
 - official | GitHub Changelog | 2026-12-21 | Code scanning webhook for completed SARIF uploads | https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/
 - official | GitHub Changelog | 2026-12-21 | GPT-Ada is now in private preview for GitHub Copilot | https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/
 - official | GitHub Changelog | 2026-12-21 | Issue timeline preview on by default and draft issue status | https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/
+- official | GitHub Changelog | 2026-12-21 | Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot | https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/
+- official | GitHub Changelog | 2026-12-21 | Email notification fixes on github.com | https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/
 - news | InfoQ | 2026-12-21 | Kiro Crew Keeps a Software Factory Stable at 1,000 PRs a Week | https://www.infoq.com/news/2026/12/kiro-crew-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
 - news | InfoQ | 2026-12-21 | Podcast: System Design in AI Native: Evolving Architectures, Avoiding Drift & Iterating | https://www.infoq.com/podcasts/evolving-architectures-avoiding-drift-iterating/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
 - news | InfoQ | 2026-12-21 | What Can We Do to Stay Human in the Age of AI | https://www.infoq.com/news/2026/12/human-age-AI-leaders/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
@@ -13,11 +15,13 @@
 - news | InfoQ | 2026-12-21 | Pinterest Rebuilds Guardian Abuse Platform, Reducing Indexed Data Scale from 20K to 1K Columns | https://www.infoq.com/news/2026/12/pinterest-guardian-v2-abuse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
 - news | InfoQ | 2026-12-21 | Storybook Releases Version 11 with Agent Skills, CSF 4 Factories and a Headless CLI | https://www.infoq.com/news/2026/12/storybook-11-agent-skills/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
 - news | InfoQ | 2026-12-21 | Java News Roundup: Oracle CSPUs, jitNN, JNoSQL, Grails, LangChain4j CDI, Eclipse Conatia | https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+- news | InfoQ | 2026-12-21 | groundcover Launches Investigations for On-Call Engineers and AI Agents | https://www.infoq.com/news/2026/12/groundcover-investigations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
 - blog | JetBrains | 2026-12-21 | JetBrains Focus: What Changes for IntelliJ Platform Plugin Developers | https://blog.jetbrains.com/platform/2026/12/jetbrains-focus-what-changes-for-intellij-platform-plugin-developers/
 - blog | JetBrains | 2026-12-21 | Bridging the Frontier With Efficiency: Self-Hosting Junie Lite | https://blog.jetbrains.com/ai/2026/12/bridging-the-frontier-with-efficiency-self-hosting-junie-lite/
 - blog | JetBrains | 2026-12-21 | DCEVM: Change the Class, Keep the Process | https://blog.jetbrains.com/idea/2026/12/dcevm-change-the-class-keep-the-process/
 - blog | Stack Overflow | 2026-12-21 | Getting ready for 2026 results: A look back on Developer Survey findings | https://stackoverflow.blog/2026/12/21/getting-ready-for-2026-results-a-look-back-on-developer-survey-findings/
 - blog | Stack Overflow | 2026-12-21 | So Your Agent Is Testing Its Own Assumptions | https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/
+- blog | Stack Overflow | 2026-12-22 | Can physics fix your LLM's hallucinations? | https://stackoverflow.blog/2026/12/22/can-physics-fix-your-llm-s-hallucinations/
 - news | The New Stack | 2026-12-21 | AI agents can write the query. They still don’t know what “revenue” means. | https://thenewstack.io/agentic-analytics-business-ontology/
 - news | The New Stack | 2026-12-21 | Store and query sensor data in Python without running a database | https://thenewstack.io/python-sensor-data-influxdb/
 - news | The New Stack | 2026-12-21 | Scanning more won’t save security teams from the AI vulnerability surge | https://thenewstack.io/beyond-scanning-ai-vulnerabilities/

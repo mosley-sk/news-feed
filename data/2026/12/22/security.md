@@ -1,4 +1,4 @@
-# security — 2026-12-22 (Tokyo) — 30 items
+# security — 2026-12-22 (Tokyo) — 40 items
 # kind | source | published | title | link
 
 - news | BleepingComputer | 2026-12-21 | European railway operator Eurostar discloses data breach | https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/
@@ -8,16 +8,25 @@
 - news | BleepingComputer | 2026-12-21 | LastPass warns of new phishing attacks targeting master passwords | https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/
 - news | BleepingComputer | 2026-12-21 | AI-powered ARTEX attacks target US chipmakers, federal agencies | https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/
 - news | BleepingComputer | 2026-12-21 | OpenAI pauses EIM1 model after AI agents go off-task, plan wedding | https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/
+- news | BleepingComputer | 2026-12-21 | Yazio data breach exposes personal data of 26.5 million users | https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/
 - news | Dark Reading | 2026-12-21 | Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks | https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks
 - news | Dark Reading | 2026-12-21 | Theresa Lanowitz on AI-driven offensive security and cyber resilience | https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience
 - news | Dark Reading | 2026-12-21 | Hollie Hennessy: OT has no air gap. Here's what leaders must fix | https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix
 - news | Dark Reading | 2026-12-21 | America's Cybersecurity Wake-Up Call | https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call
 - news | Dark Reading | 2026-12-21 | How SelectQuote Turned Compliance Into Better Access Control | https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control
 - news | Dark Reading | 2026-12-21 | Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains | https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains
+- news | Dark Reading | 2026-12-21 | 1Password Breach Illustrates the Dangers of Fake Interviews | https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews
+- official | IPA Japan | 2026-12-21 | 「Movable Type」における複数の脆弱性について（JVN#87281170） | https://www.ipa.go.jp/security/security-alert/2026/20261222-jvn.html
+- official | JPCERT/CC | 2026-12-22 | 注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起 (公開) | https://www.jpcert.or.jp/at/2026/at260042.html
+- official | Japan Vulnerability Notes | 2026-12-22 | WordPress用プラグインYoast SEO Freeにおける権限チェック欠如の脆弱性 | https://jvn.jp/jp/JVN76673568/
+- official | Japan Vulnerability Notes | 2026-12-22 | Movable Typeにおける複数の脆弱性 | https://jvn.jp/jp/JVN87281170/
+- news | Krebs on Security | 2026-12-21 | Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge | https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/
 - blog | Malwarebytes | 2026-12-21 | A week in security (December 14 – December 20) | https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-14-december-20-2
 - blog | Malwarebytes | 2026-12-21 | Quest Diagnostics reveals scale of breach as 2.45 million patients are notified | https://www.malwarebytes.com/blog/data-breaches/2026/12/quest-diagnostics-reveals-scale-of-breach-as-2-45-million-patients-are-notified
 - blog | Malwarebytes | 2026-12-21 | Fake Muse apps stole Facebook accounts, even with 2FA switched on | https://www.malwarebytes.com/blog/ai/2026/12/fake-muse-apps-stole-facebook-accounts-even-with-2fa-switched-on
 - institute | SANS Internet Storm Center | 2026-12-21 | How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st) | https://isc.sans.edu/diary/rss/33644
+- institute | SANS Internet Storm Center | 2026-12-22 | ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd) | https://isc.sans.edu/diary/rss/33646
+- institute | SANS Internet Storm Center | 2026-12-22 | 1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd) | https://isc.sans.edu/diary/rss/33648
 - news | SecurityWeek | 2026-12-21 | Konami Data Breach May Affect 2.2 Million Records | https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/
 - news | SecurityWeek | 2026-12-21 | Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations | https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/
 - news | SecurityWeek | 2026-12-21 | Guitar Center Data Breach Hits Nearly 4.4 Million People | https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/
@@ -27,6 +36,7 @@
 - news | SecurityWeek | 2026-12-21 | Quest Diagnostics Data Breach Impacts 2.45 Million People | https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/
 - news | SecurityWeek | 2026-12-21 | 2026: The Year Cybersecurity Changed Speed | https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/
 - news | SecurityWeek | 2026-12-21 | AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration | https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/
+- news | SecurityWeek | 2026-12-22 | Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack | https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/
 - news | The Record | 2026-12-21 | Rail operator Eurostar discloses data breach involving third-party software provider | https://therecord.media/eurostar-cyberattack-europe-trains
 - news | The Record | 2026-12-21 | Hackers target Libyan state-owned telecom provider, disrupting government services | https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted
 - news | The Record | 2026-12-21 | Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people | https://therecord.media/quest-cyberattack-data-sec

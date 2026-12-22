@@ -1,4 +1,4 @@
-# japan — 2026-12-22 (Tokyo) — 71 items
+# japan — 2026-12-22 (Tokyo) — 86 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-12-22 | Bank of Japan Accounts (December 20) | http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm
@@ -33,6 +33,11 @@
 - news | Japan Today | 2026-12-21 | 2 alleged members of ShinyHunters hacking group charged with ransom plot against companies | https://japantoday.com/category/world/2-alleged-members-of-shinyhunters-hacking-group-charged-with-ransom-plot-against-companies
 - news | Japan Today | 2026-12-22 | Ten-man Villa hold firm as Alysson double sinks Chelsea | https://japantoday.com/category/sports/ten-man-villa-hold-firm-as-alysson-double-sinks-chelsea
 - news | Japan Today | 2026-12-22 | North Korea's Kim vows to bolster nuclear forces at year-end party meeting | https://japantoday.com/category/world/north-korea%27s-kim-vows-to-bolster-nuclear-forces-at-year-end-party-meeting
+- news | Japan Today | 2026-12-22 | North Korean leader Kim calls for further expansion of nuclear forces in 2027 | https://japantoday.com/category/world/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027
+- news | Japan Today | 2026-12-22 | Red Cross says it will meet with White House following report its HQ will be sold | https://japantoday.com/category/world/red-cross-says-it-will-meet-with-white-house-following-report-its-headquarters-will-be-sold
+- news | Japan Today | 2026-12-22 | Australia says criminal groups are behind a wave of cyberattacks | https://japantoday.com/category/world/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks
+- news | Japan Today | 2026-12-22 | Japan eyes paying upper ¥1 tril for hosting U.S. bases in next 5 years | https://japantoday.com/category/politics/update1-japan-eyes-paying-upper-1-tril.-range-for-hosting-u.s.-bases-in-next-5-yrs
+- news | Japan Today | 2026-12-22 | 18-year-old girl arrested in Nagoya for attacking male acquaintance with knife | https://japantoday.com/category/crime/18-year-old-girl-arrested-in-nagoya-for-attacking-male-acquaintance-with-knife
 - news | Nikkei Asia |  | BYD brings Shark hybrid pickup to China to rekindle domestic sales | https://asia.nikkei.com/spotlight/electric-cars-in-china/byd-brings-shark-hybrid-pickup-to-china-to-rekindle-domestic-sales
 - news | Nikkei Asia |  | Vietnam's rise and food heritage fuel surge in fine dining | https://asia.nikkei.com/spotlight/asean-money/vietnam-s-rise-and-food-heritage-fuel-surge-in-fine-dining
 - news | Nikkei Asia |  | Japan's defense billions buy less than you might think | https://asia.nikkei.com/opinion/japan-s-defense-billions-buy-less-than-you-might-think
@@ -50,6 +55,10 @@
 - news | Nikkei Asia |  | Thailand energy major Banpu aims to meet solar demand from industrial parks | https://asia.nikkei.com/business/energy/thailand-energy-major-banpu-aims-to-meet-solar-demand-from-industrial-parks
 - news | Nikkei Asia |  | Japan defense chief told of suspected foul play in SDF death, emails show | https://asia.nikkei.com/politics/defense/japan-defense-chief-told-of-suspected-foul-play-in-sdf-death-emails-show
 - news | Nikkei Asia |  | Advanced drugs, AI tools shrink Japan's medical sales force | https://asia.nikkei.com/business/pharmaceuticals/advanced-drugs-ai-tools-shrink-japan-s-medical-sales-force
+- news | Nikkei Asia |  | US chip crackdown tests China trade truce ahead of Jan. 10 deadline | https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-chip-crackdown-tests-china-trade-truce-ahead-of-jan.-10-deadline
+- news | Nikkei Asia |  | Vietnam's Volvo distributor acquires Google search rival Coc Coc | https://asia.nikkei.com/business/business-deals/vietnam-s-volvo-distributor-acquires-google-search-rival-coc-coc
+- news | Nikkei Asia |  | Beijing and Hong Kong turn to pivotal 2027 as Xi gives Lee passing grade | https://asia.nikkei.com/politics/beijing-and-hong-kong-turn-to-pivotal-2027-as-xi-gives-lee-passing-grade
+- news | Nikkei Asia |  | Malaysia's Anwar faces tougher path to 2nd term after ally's exit | https://asia.nikkei.com/politics/malaysia-s-anwar-faces-tougher-path-to-2nd-term-after-ally-s-exit
 - news | The Japan Times | 2026-12-22 | No place like home: For foreign residents in Japan, the holidays can be a lonely occasion | https://www.japantimes.co.jp/community/2026/12/22/our-lives/foreign-residents-holiday-loneliness/
 - news | The Japan Times | 2026-12-22 | Israel’s Eisenkot seeks to show Trump he’s the right kind of ally | https://www.japantimes.co.jp/news/2026/12/22/world/politics/israeli-pm-trump-ally/
 - news | The Japan Times | 2026-12-22 | Vance’s quest to emerge from Trump’s shadow meets skepticism on the young right | https://www.japantimes.co.jp/news/2026/12/22/world/vance-trump-young-right/
@@ -72,3 +81,9 @@
 - news | The Japan Times | 2026-12-22 | Nadal to face Shelton as MGM Slam announces 2027 field | https://www.japantimes.co.jp/sports/2026/12/22/tennis/nadal-return-mgm-slam/
 - news | The Japan Times | 2026-12-22 | Allowances for imperial family to rise for first time in 30 years | https://www.japantimes.co.jp/news/2026/12/22/japan/imperial-family-allowance-raise/
 - news | The Japan Times | 2026-12-22 | India finds trade allies in West to counter China’s dominance | https://www.japantimes.co.jp/news/2026/12/22/asia-pacific/politics/india-trade-west-china/
+- news | The Japan Times | 2026-12-22 | Chinese buyers behind almost half of foreign property acquisitions in sensitive areas | https://www.japantimes.co.jp/news/2026/12/22/japan/politics/important-land-acquisition-survey/
+- news | The Japan Times | 2026-12-22 | Japan to launch first satellite to keep watchful eye on rivals in space | https://www.japantimes.co.jp/news/2026/12/22/japan/japan-defense-satellite-first/
+- news | The Japan Times | 2026-12-22 | In battle for limited funds, Takaichi’s security agenda may be losing out | https://www.japantimes.co.jp/news/2026/12/22/japan/politics/takaichi-security-economics-analysis/
+- news | The Japan Times | 2026-12-22 | Former Fukuoka assembly chief again denies involvement in money scandal | https://www.japantimes.co.jp/news/2026/12/22/japan/local-assembly-chief-money-scandal/
+- news | The Japan Times | 2026-12-22 | DeVito snatches crucial late win for Patriots at Chiefs | https://www.japantimes.co.jp/sports/2026/12/22/more-sports/patriots-chiefs-devito/
+- news | The Japan Times | 2026-12-22 | Hikone Castle in Shiga Prefecture to be nominated as World Cultural Heritage site | https://www.japantimes.co.jp/news/2026/12/22/japan/hikone-castle-unesco-proposal/

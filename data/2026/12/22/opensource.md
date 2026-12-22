@@ -1,4 +1,4 @@
-# opensource — 2026-12-22 (Tokyo) — 26 items
+# opensource — 2026-12-22 (Tokyo) — 33 items
 # kind | source | published | title | link
 
 - news | 9to5Linux | 2026-12-21 | Slackware-Based PorteuX 3.0 Is Out with Its Own Xfce Wayland Compositor, Linux 7.4 | https://9to5linux.com/slackware-based-porteux-3-0-is-out-with-its-own-xfce-wayland-compositor-linux-7-4
@@ -9,11 +9,13 @@
 - news | 9to5Linux | 2026-12-21 | Juno Tab 4 Wi-Fi Linux Tablet Is Now Officially Available for Purchase | https://9to5linux.com/juno-tab-4-wi-fi-linux-tablet-is-now-officially-available-for-purchase
 - blog | Fedora Magazine | 2026-12-21 | Announcing Flock to Fedora 2027 | https://fedoramagazine.org/announcing-flock-to-fedora-2027/
 - news | It's FOSS | 2026-12-21 | Could This be the Future of KDE Plasma Desktop? | https://feed.itsfoss.com/link/24361/17574372/kde-oxygen-labs-experiments
+- news | It's FOSS | 2026-12-22 | LibreOffice Says It's Still Open Source After "Free of Charge" Wording Sparks Freeware Fears | https://feed.itsfoss.com/link/24361/17574827/document-foundation-statutes-update
 - news | LWN.net | 2026-12-21 | Security updates for Monday | https://lwn.net/Articles/1115619/
 - news | LWN.net | 2026-12-21 | Darktable 5.8.0 released | https://lwn.net/Articles/1115620/
 - news | LWN.net | 2026-12-21 | [$] Some 7.4 kernel development statistics | https://lwn.net/Articles/1114209/
 - news | LWN.net | 2026-12-21 | Git 2.98.0 released | https://lwn.net/Articles/1115628/
 - news | LWN.net | 2026-12-21 | OpenWrt 25.12.7 fixes critical vulnerability | https://lwn.net/Articles/1115634/
+- news | OMG! Ubuntu! | 2026-12-21 | Linux 7.4 is out with HDMI 2.1 for AMD, Apple M4 support + more | https://www.omgubuntu.co.uk/2026/12/linux-7-4-kernel-features
 - news | Phoronix | 2026-12-21 | Intel oneDNN 3.15 Promotes RISC-V From Experimental To Production | https://www.phoronix.com/news/Intel-oneDNN-3.15
 - news | Phoronix | 2026-12-21 | Linux 7.5 Merges Optimization Yielding 18x Time Reduction For Landlock Operation | https://www.phoronix.com/news/Linux-7.5-Landlock-18x
 - news | Phoronix | 2026-12-21 | Darktable 5.8 Released With Wayland Wide Gamut & HDR Support, MCP Server | https://www.phoronix.com/news/Darktable-5.8-Released
@@ -26,4 +28,9 @@
 - news | Phoronix | 2026-12-21 | Git 2.98 Released In Closing In On Git 3.0 | https://www.phoronix.com/news/Git-2.98-Released
 - news | Phoronix | 2026-12-21 | Linux 7.5 Gets Rid Of The Long Obsolete OMFS File-System | https://www.phoronix.com/news/Linux-7.5-Drops-OMFS
 - news | Phoronix | 2026-12-21 | Linux Now 2~3x Faster For Writing To Cheap USB Flash Drives With FAT32 | https://www.phoronix.com/news/Linux-Faster-Writes-Cheap-Flash
+- news | Phoronix | 2026-12-21 | Linux 7.5 Merges Change To Confirm AMD Zen 6 CPUs Not Affected By VMScape | https://www.phoronix.com/news/Linux-7.5-No-Zen-6-VMScape
+- news | Phoronix | 2026-12-22 | Intel's Open-Source Mesa Graphics Driver Code Enables FP8 For Nova Lake P / Xe35 | https://www.phoronix.com/news/Intel-Mesa-Xe35-FP8
+- news | Phoronix | 2026-12-22 | Linux 7.5 KCSAN To Help Detect Data Races In The Rust Kernel Code | https://www.phoronix.com/news/Linux-7.5-KCSAN-Rust
+- news | Phoronix | 2026-12-22 | Linux 7.5 Prepares Attestation Subsystem | https://www.phoronix.com/news/Linux-7.5-Attestation-Subsystem
 - blog | Planet GNOME | 2026-12-14 | Thibault Martin: TIL that Monica CRM is back | https://ergaster.org/til/monica-crm-is-back/
+- blog | Planet GNOME | 2026-12-14 | Matthias Klumpp: GCVE support in AppStream | https://blog.tenstral.net/2026/12/gcve-support-in-appstream.html

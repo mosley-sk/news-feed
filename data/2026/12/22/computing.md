@@ -1,8 +1,18 @@
-# computing — 2026-12-22 (Tokyo) — 52 items
+# computing — 2026-12-22 (Tokyo) — 91 items
 # kind | source | published | title | link
 
 - news | INTERNET Watch | 2026-12-21 | NTTグループが耐量子計算機暗号（PQC）への移行支援策を発表、暗号の安全性重視と柔軟な切り替えを提言 | https://internet.watch.impress.co.jp/docs/news/2166661.html
 - news | INTERNET Watch | 2026-12-21 | トビラシステムズ、2026年の国内の詐欺動向をまとめた「詐欺トレンドレポート2026」公開 | https://internet.watch.impress.co.jp/docs/news/2166485.html
+- news | INTERNET Watch | 2026-12-21 | JR東日本「えきねっと」へ不正アクセス、1万3336人分のJRE ID漏えいの記事に注目が集まる【アクセスランキング】 | https://internet.watch.impress.co.jp/docs/news/ranking/2166450.html
+- news | INTERNET Watch | 2026-12-21 | iPadをノートPCのように使えるタッチパッド付きケース一体型キーボード「SKB-IP9BK」、サンワサプライが発売 | https://internet.watch.impress.co.jp/docs/news/2166567.html
+- news | INTERNET Watch | 2026-12-21 | G7、中小企業のサイバーセキュリティ強化へ共同声明、政府や大企業などに連携を呼びかけ | https://internet.watch.impress.co.jp/docs/news/2166663.html
+- news | INTERNET Watch | 2026-12-22 | 大掃除であわてない！ エコバックス製のロボット掃除機がAmazonでセール中 窓拭きロボット「WINBOT MINI」は2万4800円 | https://internet.watch.impress.co.jp/docs/shopping/2166737.html
+- news | INTERNET Watch | 2026-12-22 | 複数の銀行が古いバージョンのiOSや不正プログラムに注意喚起、アプリ・OSの最新版へのアップデートを | https://internet.watch.impress.co.jp/docs/news/2166766.html
+- news | INTERNET Watch | 2026-12-22 | マキタ製のインパクトドライバやタッカー（釘打ち機）がセール中！ インパクトドライバは2.0Ahバッテリー×2、充電器、収納ケースが付属 | https://internet.watch.impress.co.jp/docs/shopping/2166741.html
+- news | INTERNET Watch | 2026-12-22 | 公共の場で突如として音楽が？ 一部のGalaxyスマホでランダムに音楽が再生される怪現象【やじうまWatch】 | https://internet.watch.impress.co.jp/docs/yajiuma/2166783.html
+- news | INTERNET Watch | 2026-12-22 | 「AI検索の普及で、情報元のサイトへアクセスする人は減少している」とのブログ記事をGoogleが掲載するも即削除【やじうまWatch】 | https://internet.watch.impress.co.jp/docs/yajiuma/2166795.html
+- news | INTERNET Watch | 2026-12-22 | マイナポータルが不正アクセスを受け、自治体への電子申請などを停止中 急ぐ場合は窓口の利用を | https://internet.watch.impress.co.jp/docs/news/2166841.html
+- news | INTERNET Watch | 2026-12-22 | 経産省とIPA、情報処理技術者試験などの2027年度以降の新制度発表 | https://internet.watch.impress.co.jp/docs/news/2166911.html
 - news | MacRumors | 2026-12-21 | Apple Released the Original AirPods Over 10 Years Ago | https://www.macrumors.com/2026/12/21/apple-released-the-original-airpods-10-years-ago/
 - news | MacRumors | 2026-12-21 | Today Is the Last Day to Claim Your Share of Apple's Siri AI Settlement | https://www.macrumors.com/2026/12/21/siri-ai-settlement-claims-end-today/
 - news | MacRumors | 2026-12-21 | You Can Still Get the M5 MacBook Air In Time for Christmas at $300 Off | https://www.macrumors.com/2026/12/21/m5-macbook-air-at-300-off/
@@ -14,15 +24,31 @@
 - news | MacRumors | 2026-12-21 | Update Now: iOS 27.3.1 Fixes Flaw Possibly Used in Attacks | https://www.macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/
 - news | MacRumors | 2026-12-21 | Anthropic's New Claude Models Can Design 3D Objects | https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6/
 - news | MacRumors | 2026-12-21 | Apple's 2026 Product of the Year | https://www.macrumors.com/2026/12/21/apple-2026-product-of-the-year/
+- news | MacRumors | 2026-12-22 | Your Meta Muse Can Now Make Plans With Your Friend's Muse | https://www.macrumors.com/2026/12/21/meta-muse-network/
 - blog | Mr. Macintosh | 2026-12-21 | macOS Golden Gate 27.3.1 Update! Everything you need to know. | https://mrmacintosh.com/macos-golden-gate-27-3-1-update-everything-you-need-to-know/
 - news | PC Watch | 2026-12-21 | アイオー、120Hz対応で縦/横どちらでも設置できる16型モバイルモニター | https://pc.watch.impress.co.jp/docs/news/2166597.html
 - news | PC Watch | 2026-12-21 | 【買い物山脈】引き戸玄関はスマート化できないと思ってた。SESAME 6 Pro 引き戸で一変 | https://pc.watch.impress.co.jp/docs/column/kaimono/2166058.html
 - news | PC Watch | 2026-12-21 | 【AIこんな感じで使ってます】コードは100% AI、毎月33ドル課金、ハードは山盛りのAI生活 | https://pc.watch.impress.co.jp/docs/column/ai-relay/2166542.html
 - news | PC Watch | 2026-12-21 | 1時間超の配信を約5分で字幕化！切り抜きほぼ未経験でもFilmoraなら爆速で作れた [Sponsored] | https://pc.watch.impress.co.jp/docs/topic/special/2165055.html
 - news | PC Watch | 2026-12-21 | 【簡単なのにすごい! Photoshop 1分講座】一気にきれいに！「ダスト&スクラッチ」で大量のホコリを素早く消去！ | https://pc.watch.impress.co.jp/docs/column/1minute_photoshop/2166578.html
+- news | PC Watch | 2026-12-22 | AI開発に関する能力はあえて制限、Claude Opus 5.6が価格据え置きで登場 | https://pc.watch.impress.co.jp/docs/news/2166729.html
+- news | PC Watch | 2026-12-22 | 【本日みつけたお買い得品】3万1千円引き! Dellの27型液晶一体型PCがオトク! Amazon クリスマスSale | https://pc.watch.impress.co.jp/docs/news/todays_sales/2166743.html
+- news | PC Watch | 2026-12-22 | 【本日みつけたお買い得品】7万5千円引き! XPPenの26.9型4K液タブがAmazonクリスマスSaleでオトク | https://pc.watch.impress.co.jp/docs/news/todays_sales/2166746.html
+- news | PC Watch | 2026-12-22 | 【本日みつけたお買い得品】Wi-Fi 7ルーターが5,660円引き！AmazonクリスマスSale | https://pc.watch.impress.co.jp/docs/news/todays_sales/2166759.html
+- news | PC Watch | 2026-12-22 | Museのポップアップイベントが六本木で開催。入場無料で12月23日から | https://pc.watch.impress.co.jp/docs/news/2166762.html
+- news | PC Watch | 2026-12-22 | PREDUCTS、1つのアームでモバイルモニターを増設するパーツ | https://pc.watch.impress.co.jp/docs/news/2166769.html
+- news | PC Watch | 2026-12-22 | 【本日みつけたお買い得品】UGREENのUSB PD 100W対応USB充電器が約4千円引きでオトク！AmazonクリスマスSale | https://pc.watch.impress.co.jp/docs/news/todays_sales/2166768.html
+- news | PC Watch | 2026-12-22 | SO-DIMM形状のLPDDR5Xメモリ「LPDIMM」 | https://pc.watch.impress.co.jp/docs/news/2166764.html
+- news | PC Watch | 2026-12-22 | PCを音声やテキストで操作できるオープンソースAIエージェント「Opensky」 | https://pc.watch.impress.co.jp/docs/news/2166780.html
+- news | PC Watch | 2026-12-22 | 【本日みつけたお買い得品】松屋の全部盛り30食セットが約7千円引きの半額以下でオトク！AmazonクリスマスSale | https://pc.watch.impress.co.jp/docs/news/todays_sales/2166796.html
+- news | PC Watch | 2026-12-22 | SSD生産を東芝が手放す。キオクシアに譲渡しニアラインHDDを強化 | https://pc.watch.impress.co.jp/docs/news/2166799.html
+- news | PC Watch | 2026-12-22 | Muse同士がつながる「Muse Network」登場。日程調整なども自動で | https://pc.watch.impress.co.jp/docs/news/2166842.html
+- news | PC Watch | 2026-12-22 | HHKB 30周年記念の「木製キートップセット」。価格は約5万円から | https://pc.watch.impress.co.jp/docs/news/2166902.html
+- news | PC Watch | 2026-12-22 | LiberNovoの電動ワークチェアが量販店でも取扱開始。一部店舗では展示も | https://pc.watch.impress.co.jp/docs/news/2166963.html
 - blog | The Eclectic Light Company | 2026-12-21 | Solutions to Saturday Mac riddles 391 | https://eclecticlight.co/2026/12/21/solutions-to-saturday-mac-riddles-391/
 - blog | The Eclectic Light Company | 2026-12-21 | Hero or hooligan: Alexander the Great 2 | https://eclecticlight.co/2026/12/21/hero-or-hooligan-alexander-the-great-2/
 - blog | The Eclectic Light Company | 2026-12-21 | Apple has just released security updates to macOS 27.3.1, 26.7.5, 15.8.5 and 14.8.10 | https://eclecticlight.co/2026/12/21/apple-has-just-released-security-updates-to-macos-27-3-1-26-7-5-15-8-5-and-14-8-10/
+- blog | The Eclectic Light Company | 2026-12-22 | How much will you pay for Siri AI? | https://eclecticlight.co/2026/12/22/how-much-will-you-pay-for-siri-ai/
 - news | Tom's Hardware | 2026-12-21 | Modder gets Windows XP and Longhorn running on an emulated 40 MHz Intel 386 | https://www.tomshardware.com/software/windows/modder-gets-windows-xp-and-longhorn-running-on-an-emulated-40-mhz-intel-386-install-took-12-hours-and-the-os-still-detects-the-1985-cpu
 - news | Tom's Hardware | 2026-12-21 | OpenAI hits kill switch on experimental AI model after agents trained a 'daughter' AI, threw a virtual wedding, and reached the internet | https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-hits-kill-switch-on-experimental-ai-model-after-agents-trained-a-daughter-ai-threw-a-virtual-wedding-and-reached-the-internet-the-safety-monitor-spotted-a-privilege-escalation-but-let-it-through
 - news | Tom's Hardware | 2026-12-21 | U.S. Senate passes overnight chip export control package targeting China | https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking
@@ -53,3 +79,16 @@
 - news | 窓の杜 | 2026-12-21 | AIが従来の暗号を解いてしまうかも…… Microsoft、ポスト量子暗号への移行を2年前倒し／目標を2029年から2027年末へ | https://forest.watch.impress.co.jp/docs/news/2166541.html
 - news | 窓の杜 | 2026-12-21 | Epic Games/Steam/Amazonなどの無料キャンペーンゲームを自動登録「Free Game Claimer」／Webブラウザー拡張機能でEpic Games Storeの年末年始無料キャンペーンを漏らさず獲得！【レビュー】 | https://forest.watch.impress.co.jp/docs/review/2166239.html
 - news | 窓の杜 | 2026-12-21 | 数百GBのファイルも開ける無料のバイナリエディター「Hex Editor」v0.1.0 ほか【ダイジェストニュース】 | https://forest.watch.impress.co.jp/docs/digest/2166671.html
+- news | 窓の杜 | 2026-12-21 | OpenAI、最先端モデル「GPT-Ada」を発表、JavaScriptエンジンを2日で構築、RISC-VのCPUコアもゼロから設計／ロボット制御やカーネル最適化でも大きな飛躍、「OpenAI Voyager」プログラムで限定提供 | https://forest.watch.impress.co.jp/docs/news/2166712.html
+- news | 窓の杜 | 2026-12-21 | Anthropic、「Claude Opus 5.6」「Claude Sonnet 5.6」を発表 ～視覚・空間認識が大きく向上／年末年始は有料プランの利用上限が最大2倍 | https://forest.watch.impress.co.jp/docs/news/2166715.html
+- news | 窓の杜 | 2026-12-22 | 「Google Antigravity」にスマホアプリ登場、エージェントを指揮、開発可能／PCを閉じてもクラウドでタスクを実行、PC上のエージェントにも遠隔で指示 | https://forest.watch.impress.co.jp/docs/news/2166713.html
+- news | 窓の杜 | 2026-12-22 | Apple、「iOS 27.3.1」「iPadOS 27.3.1」～標的型攻撃に悪用されたとみられる脆弱性3件を修正／「macOS」や「watchOS」、「Safari」などにも一斉セキュリティアップデート | https://forest.watch.impress.co.jp/docs/news/2166739.html
+- news | 窓の杜 | 2026-12-22 | 「Apple Watch SE3」が6,400円OFF！Amazonでセール中【本日みつけたお買い得情報】 | https://forest.watch.impress.co.jp/docs/serial/goodbuy/2166798.html
+- news | 窓の杜 | 2026-12-22 | Windowsドライバーの署名ルールが厳格化、2027年後半から「WHCP」認定が必須に／ウイルス対策ソフトやファイルシステムなどのドライバーも対象 | https://forest.watch.impress.co.jp/docs/news/2166714.html
+- news | 窓の杜 | 2026-12-22 | Anker完全ワイヤレスイヤホンの定番が過去最安値！「Soundcore P42i」が7,490円！Aamazonでセール中【本日みつけたお買い得情報】 | https://forest.watch.impress.co.jp/docs/serial/goodbuy/2166801.html
+- news | 窓の杜 | 2026-12-22 | 【私の推しツール】【私の推しツール】個人のニュース配信でn8nを使い続ける理由 | https://forest.watch.impress.co.jp/docs/serial/30threctool/2164514.html
+- news | 窓の杜 | 2026-12-22 | 「Firefox 162.0.2」が公開 ～クラッシュや意図しない空白ページの表示を修正／「Fetch API」のストリーミングアップロードが一時的に無効化 | https://forest.watch.impress.co.jp/docs/news/2166716.html
+- news | 窓の杜 | 2026-12-22 | 「LibreOffice」に2件の脆弱性、文書の署名者を偽装されるおそれ／深刻度は最大で「High」、修正済みの「LibreOffice 26.8.3」へ更新を | https://forest.watch.impress.co.jp/docs/news/2166717.html
+- news | 窓の杜 | 2026-12-22 | 「Movable Type」に“緊急”を含む4件の脆弱性、一部はすでに攻撃を観測／認証なしで「Perl」コードが実行されるおそれも。サポート終了版にも影響 | https://forest.watch.impress.co.jp/docs/news/2166885.html
+- news | 窓の杜 | 2026-12-22 | 無料のAI翻訳サービス「Proton Translate」が登場。ログなし、AI学習なしのプライバシー重視／日本語を含む75言語対応で画像の翻訳も利用可能。開発者向けのAPIも | https://forest.watch.impress.co.jp/docs/news/2166719.html
+- news | 窓の杜 | 2026-12-22 | OpenAI、セキュリティ特化モデル「GPT-6.2 Cyber」を発表 ～バイナリからも脆弱性を発見・修正／「Daybreak Red」の一部顧客に限定提供 | https://forest.watch.impress.co.jp/docs/news/2166724.html

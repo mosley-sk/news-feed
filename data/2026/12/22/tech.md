@@ -1,4 +1,4 @@
-# tech — 2026-12-22 (Tokyo) — 92 items
+# tech — 2026-12-22 (Tokyo) — 104 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-21 | Years of Flock data is slated for deletion | https://www.404media.co/years-of-flock-data-is-slated-for-deletion/
@@ -12,6 +12,7 @@
 - news | Ars Technica | 2026-12-21 | Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie | https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/
 - news | Ars Technica | 2026-12-21 | Vibe coders take on Strava's $80 "Year in Sport" paywall | https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/
 - news | Ars Technica | 2026-12-21 | EFF's new browser extension strips Google and Bing down to Just the Links | https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/
+- news | Ars Technica | 2026-12-22 | Is SpaceX's Starship finally "operational"? Yes, with a few caveats. | https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/
 - news | Hacker News (200+ points) | 2026-12-21 | Brain adapts to robotic 'Third Thumb' almost instantly, study finds | https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds
 - news | Hacker News (200+ points) | 2026-12-21 | GPT‑Ada helps physicists make progress on decades-old problems | https://openai.com/index/gpt-ada-physics/
 - news | Hacker News (200+ points) | 2026-12-21 | OpenAI Voyager | https://openai.com/index/voyager/
@@ -26,6 +27,10 @@
 - news | Hacker News (200+ points) | 2026-12-21 | Don't cancel your subscriptions, open-source your traces | https://www.jonat.li/writing/share-your-traces
 - news | Hacker News (200+ points) | 2026-12-21 | Opus 5.6 can't write a tokenizer | https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1
 - news | Hacker News (200+ points) | 2026-12-21 | Opus 5.6 blocks any research in number theory and algebraic geometry | https://twitter.com/littmath/status/2135122318204526837
+- news | Hacker News (200+ points) | 2026-12-22 | Kimi K3.2 Flash | https://www.kimi.ai/blog/kimi-k3-2-flash
+- news | Hacker News (200+ points) | 2026-12-22 | DeepSeek prices may be causing Anthropic to influence government regulations | https://mutable.cc/blog/deepseek-is-crushing-anthropic/
+- news | Hacker News (200+ points) | 2026-12-22 | Anthropic and Opus 5.6 safeguards block researching your own family tree | https://news.ycombinator.com/item?id=51000903
+- news | Hacker News (200+ points) | 2026-12-22 | Claude won't finish an XSS audit on my own website without "Defense Access" | https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27
 - blog | Hugging Face blog | 2026-12-21 | From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano | https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck
 - blog | Hugging Face blog | 2026-12-21 | Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters | https://huggingface.co/blog/LiquidAI/lfm3-dflash2
 - news | IEEE Spectrum | 2026-12-21 | China’s Memory-Chip Makers Will Take on the World in 2027 | https://spectrum.ieee.org/chinese-memory-industry
@@ -73,6 +78,13 @@
 - news | Techmeme | 2026-12-22 | An investigation that lured operatives to a GPS-tracked HDD in London finds hackers, likely China-backed, hijacked The Intercept's Signal tip line for months (Hewa) | https://www.techmeme.com/261221/p48#a261221p48
 - news | Techmeme | 2026-12-22 | The US Congress passes the Death Bets Act, banning prediction markets from offering bets that depend on someone's death, like war, sending it to Trump's desk (Osmond Chia/BBC) | https://www.techmeme.com/261221/p49#a261221p49
 - news | Techmeme | 2026-12-22 | The US FTC sues Roblox and its CEO for allegedly deceiving parents about the safety of its platform, especially its text and voice chat features (Jody Godoy/Reuters) | https://www.techmeme.com/261221/p50#a261221p50
+- news | Techmeme | 2026-12-22 | Moonshot AI unveils Kimi K3.2 Flash, its first Flash model, touting greater speed, lower costs, and improved document processing, research, and video editing (Debby Wu/Bloomberg) | https://www.techmeme.com/261221/p51#a261221p51
+- news | Techmeme | 2026-12-22 | Sources: Anthropic expects meaningful RSI as early as mid-2027, when RSI could technically produce models capable of doing the most economically valuable work (Financial Times) | https://www.techmeme.com/261222/p1#a261222p1
+- news | Techmeme | 2026-12-22 | Reflection releases Beam 2.0 Base, an 839B-parameter MoE model, making its weights available only through its Trusted Access Program, citing safety risks (Carl Franzen/VentureBeat) | https://www.techmeme.com/261222/p2#a261222p2
+- news | Techmeme | 2026-12-22 | Artificial Analysis: Kimi K3.2 Flash improves on K3.1 Pro in physics and coding, matching MiniMax-M4 in intelligence and GPT-6.3 Astra in agentic knowledge work (@artificialanlys) | https://www.techmeme.com/261222/p3#a261222p3
+- news | Techmeme | 2026-12-22 | Sources: China's state planner summoned CXMT and YMTC last week to assess their stocks of DUV lithography equipment and spare parts amid new US export controls (Cheng Leng/Financial Times) | https://www.techmeme.com/261222/p4#a261222p4
+- news | Techmeme | 2026-12-22 | Analysis: UK financial firms reported 241 material cyber incidents in the first 11 months of 2026, including a record 89 in November, as AI-powered attacks rose (Financial Times) | https://www.techmeme.com/261222/p5#a261222p5
+- news | Techmeme | 2026-12-22 | Data shows a slowdown in US entry-level hiring in fields with major AI exposure, like software development; overall workforce numbers remain strong (New York Times) | https://www.techmeme.com/261222/p6#a261222p6
 - news | The Register | 2026-12-21 | Failed December update install? Microsoft suggests the nuclear option: reinstall Windows | https://www.theregister.com/os-platforms/2026/12/21/failed-december-update-install-microsoft-suggests-the-nuclear-option-reinstall-windows/5317933
 - news | The Register | 2026-12-21 | Why longer lifecycles, not bigger budgets, are the answer to rising infrastructure hardware costs | https://www.theregister.com/storage/2026/12/21/sponsored-why-longer-lifecycles-not-bigger-budgets-are-the-answer-to-rising-infrastructure-hardware-costs/5317236
 - news | The Register | 2026-12-21 | Chip industry raking in cash ... for now, thanks to AI. But the future looks uncertain | https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945

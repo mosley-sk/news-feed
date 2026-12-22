@@ -1,12 +1,24 @@
-# proaudio — 2026-12-22 (Tokyo) — 26 items
+# proaudio — 2026-12-22 (Tokyo) — 47 items
 # kind | source | published | title | link
 
 - news | AV Watch | 2026-12-21 | DAC交換して音の違いが楽しめる単体DACに、フィリップス向けに回路追求した新モデル | https://av.watch.impress.co.jp/docs/news/2166589.html
 - news | AV Watch | 2026-12-21 | ゼンハイザー「IE 200」が9800円、RayNeoのスマートグラスも低価格。AmazonクリスマスSale | https://av.watch.impress.co.jp/docs/news/2166633.html
 - news | AV Watch | 2026-12-21 | 【AV Watchアクセスランキング】ステイサム「ビーキーパー2」、サンワの映像アダプタ、仮想アース入門キット('26年12月14日～20日) | https://av.watch.impress.co.jp/docs/rank/best/2166638.html
+- news | AV Watch | 2026-12-21 | AIが作曲で人間を超えた!? 混乱する音楽制作の現場 | https://av.watch.impress.co.jp/docs/topic/pb2026/2166081.html
+- news | AV Watch | 2026-12-21 | 新Apple TV 4KにSilentPowerのLAN/HDMIアクセサリーを組み合わせ、画質・音質グレードアップに挑戦してみた[Sponsored] | https://av.watch.impress.co.jp/docs/topic/special/2164770.html
+- news | AV Watch | 2026-12-21 | 【レビュー】TVの買い替えは“進化を体験したくなったら！”有機ELビエラ「Z95B」展示処分品と運命の出会い | https://av.watch.impress.co.jp/docs/review/review/2162268.html
+- news | AV Watch | 2026-12-21 | 引きこもりオーディオインフルエンサー、富士山へ挑む by たにみく | https://av.watch.impress.co.jp/docs/topic/pb2026/2165098.html
+- news | AV Watch | 2026-12-22 | モバイルバッテリでも動作する約12万円の静電型ヘッドフォン/ヘッドフォンアンプセット。Hongshu Audioから | https://av.watch.impress.co.jp/docs/news/2166738.html
+- news | AV Watch | 2026-12-22 | final×周防パトラ第5弾。専用アプリ×研究用ダミーヘッドの収録ボイスでパワーアップ | https://av.watch.impress.co.jp/docs/topic/2166667.html
+- news | AV Watch | 2026-12-22 | 水曜どうでしょう最新作、2027年3月24日放送開始。Netflix配信も | https://av.watch.impress.co.jp/docs/news/2166773.html
+- news | AV Watch | 2026-12-22 | ソニー、タムロン子会社化の提案撤回。タムロン公表 | https://av.watch.impress.co.jp/docs/news/2166815.html
+- news | AV Watch | 2026-12-22 | 光城精工、 BOX型仮想アースの最上位「Crystal E-B」。新技術やリバイスで広大な面積確保 | https://av.watch.impress.co.jp/docs/news/2166748.html
+- news | AV Watch | 2026-12-22 | 中島みゆきが紅白出場。ドラマ「やすらぎの郷」主題歌を披露 | https://av.watch.impress.co.jp/docs/news/2166908.html
 - official | Ableton | 2026-12-11 | Input / Output: gi | https://www.ableton.com/en/blog/input-output-gi/
 - news | FOH | 2026-12-21 | ‘Jesus Christ Superstar’ Staged in UK with transform.engine | https://fohonline.com/featured/jesus-christ-superstar-staged-in-uk-with-transform-engine/
 - news | FOH | 2026-12-21 | ‘Celestia’ Opens at St. John’s Cathedral in Denver with FLUX:: SPAT Revolution | https://fohonline.com/featured/celestia-opens-at-st-johns-cathedral-in-denver-with-flux-spat-revolution/
+- news | FOH | 2026-12-22 | Legendary FOH Engineer Buford Jones Publishes Autobiography | https://fohonline.com/blogs/new-gear/legendary-foh-engineer-buford-jones-publishes-biography/
+- news | FOH | 2026-12-22 | Dante Multicast Explained | https://fohonline.com/blogs/tip-of-the-week/dante-multicast-explained-2/
 - news | Mix via Google News | 2026-12-21 | The Indomitable Linda Perry, Part 1 - Mixonline | https://news.google.com/rss/articles/CBMikAFBVV95cUxQSWdRRndaZXIzQXBUNmVORGVIZDZHTUozMGthTGVTQUM1OFBaaERhMGVMSWctZVlSZERxRHhia0hlMU43d18td19pa0lBMkRJTTFibkt6YTFRWDRpaXIyTEkwVXljX2xFNTFRYnktanUzR1ZSbzFCX2kyVldUMmEyLUsxM0ZsZVRkYnNKb3FaU0M?oc=5
 - news | Mix via Google News | 2026-12-21 | Oscar Shortlists for Music and Sound Announced - Mixonline | https://news.google.com/rss/articles/CBMigwFBVV95cUxNOU1JOGhveE03ODJYeThqekdwYW5xb09hMU1wQTNZeU1GZ2twQm1NQ0FuOC0zaV9aVURpYTdDM0EtX0c5dkpTM1RXdThxMEpBbHZES1dfVXNKRFlIUEpHWld3aDM1N2RyUXJDUUdtelE2N1FpTFVRUFZDcWZTRm5RTlhmZw?oc=5
 - news | Mix via Google News | 2026-12-21 | Producer/Musician C.J. Vanston Passes - Mixonline | https://news.google.com/rss/articles/CBMifEFVX3lxTE5ESjY4Y25jYWRlelY1WDI5UGxMczBTd01zU2JoRnpOUTRBMXQwUzAxNnE0Y2dFUXF1SWZ3U3pxOTY4Z3ZIMW5Wc2xlYzVacENFdlJVOFN6T3FzZGphbE9zQUNpUWNfeC1RVnVqbWppZ0QxRDViaWViMzE5OWc?oc=5
@@ -23,7 +35,16 @@
 - news | Synthtopia | 2026-12-21 | Kosko FX BIP555 Is A Lo-Fi Analog Synth Built Around The NE555 Timer | https://www.synthtopia.com/content/2026/12/21/kosko-fx-bip555-is-a-lo-fi-analog-synth-built-around-the-ne555-timer/
 - news | Synthtopia | 2026-12-21 | CSA-424 Puts A Four-Track Cassette Recorder Into Your DAW | https://www.synthtopia.com/content/2026/12/21/csa-424-puts-a-four-track-cassette-recorder-into-your-daw/
 - news | Synthtopia | 2026-12-21 | Behringer Polivoks Demo Explores Its Analog Sound And Eurorack Features | https://www.synthtopia.com/content/2026/12/21/behringer-polivoks-demo-explores-its-analog-sound-and-eurorack-features/
+- news | Synthtopia | 2026-12-21 | TronixSynth Introduces Pokari POKEY-Inspired Touch Synth | https://www.synthtopia.com/content/2026/12/21/tronixsynth-introduces-pokari-pokey-inspired-touch-synth/
+- news | Synthtopia | 2026-12-22 | Tasty Chips GR-2 And GR-MEGA Get Gesture Recording In Firmware 1.9 | https://www.synthtopia.com/content/2026/12/21/tasty-chips-gr-2-gr-mega-firmware-1-9-gesture-recording/
+- news | Synthtopia | 2026-12-22 | Kymatica AUM 1.5 Adds MIDI Clock Receive For Hardware Synchronization | https://www.synthtopia.com/content/2026/12/21/kymatica-aum-1-5-midi-clock-receive-hardware-sync/
+- news | Synthtopia | 2026-12-22 | Pedal Lets AI Agents Rebuild Audio Plugin Signal Paths Inside Your DAW | https://www.synthtopia.com/content/2026/12/21/pedal-lets-ai-agents-rebuild-audio-plugin-signal-paths-inside-your-daw/
+- news | Synthtopia | 2026-12-22 | Fovea Acoustics Releases Free LensVox Vocal Effects Plugin | https://www.synthtopia.com/content/2026/12/21/fovea-acoustics-releases-free-lensvox-vocal-effects-plugin/
+- news | Synthtopia | 2026-12-22 | CLOCKstep:MULTI 2.0 Adds Assisted Beat Matching For MIDI And Eurorack | https://www.synthtopia.com/content/2026/12/21/clockstepmulti-2-0-adds-assisted-beat-matching-for-midi-and-eurorack/
 - news | Tape Op | 2026-12-21 | Claire George and Winter Hymns Vol. 1 w/ Suzanne Ciani | https://tapeop.com/blog/2026/12/21/claire-george-and-winter-hymns-vol-1-w-suzanne-ciani
 - news | Tape Op | 2026-12-21 | New Single and Video, “Warning Sound” by mercury, Produced by Alex Farrar | https://tapeop.com/blog/2026/12/21/new-single-and-video-warning-sound-by-mercury-produced-by-alex-farrar
 - news | サウンド＆レコーディング・マガジン | 2026-12-21 | 海外のレビューサイトにヒントあり？ 音響マニアVTuberが案内するアナログ機材入門｜インタビュー連載「ミラン・ケストレルの音質向上委員会」第1回 | https://www.snrec.jp/entry/ex/interview/milan-kestrel_1
 - news | サウンド＆レコーディング・マガジン | 2026-12-21 | ミラン・ケストレル（にじさんじ）がサンレコに登場！ VTuber界きっての音響機材マニアが語る配信音響の世界。インタビュー連載「ミラン・ケストレルの音質向上委員会」 | https://www.snrec.jp/entry/interview/milan-kestrel
+- news | サウンド＆レコーディング・マガジン | 2026-12-22 | WAVETICK「Velvet Hip-Hop & Soul」レビュー：音のザラつきや質感を維持した、BPMは69〜95のナイト・ムードなサンプル・パック | https://www.snrec.jp/entry/product/wavetick_velvet-hip-hop-and-soul
+- news | サウンド＆レコーディング・マガジン | 2026-12-22 | 「12インチのポイントソース・スピーカー」を一気に聴き比べられるイベントが1/19(火)に開催決定 | https://www.snrec.jp/entry/2026/12/22/123000
+- news | サウンド＆レコーディング・マガジン | 2026-12-22 | 【動画】Digital Performer 12の新機能、アレンジメントストリップやタグ検索の使用方法を解説｜影虎。が使うDigital Performer 第1回 | https://www.snrec.jp/entry/daw/motudp/kagetora_1

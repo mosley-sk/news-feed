@@ -1,4 +1,4 @@
-# culture — 2026-12-22 (Tokyo) — 60 items
+# culture — 2026-12-22 (Tokyo) — 79 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-21 | New year, new PC setup — get 2 Microsoft licenses for $45 | https://mashable.com/tech/dec-21-the-microsoft-office-professional-plus-2024-for-windows-lifetime
@@ -41,6 +41,14 @@
 - news | Mashable | 2026-12-21 | This is the last chance to file a claim in Apples $250 million Siri settlement | https://mashable.com/tech/file-claim-apple-250-million-siri-settlement
 - news | Mashable | 2026-12-21 | Why Apple won’t release an iPhone 19 next year | https://mashable.com/tech/why-apple-wont-release-an-iphone-19-next-year
 - news | Mashable | 2026-12-21 | Anime is Netflixs $5 billion not-so-secret weapon | https://mashable.com/entertainment/anime-on-netflix-5-billion-dollar-secret-weapon
+- news | Mashable | 2026-12-21 | The duo behind TikToks viral Bridgerton musical is taking on microdramas | https://mashable.com/life/tiktok-to-die-for-love-musical-barlow-bear
+- news | Mashable | 2026-12-21 | What will the Marvel multiverse look like after Avengers: Doomsday? | https://mashable.com/entertainment/avengers-doomsday-secret-wars
+- news | Mashable | 2026-12-21 | TikTok is bringing back a 2002 Avril Lavigne hit in dramatic fashion | https://mashable.com/life/avril-lavigne-im-with-you-tiktok-trend
+- news | Mashable | 2026-12-22 | NYT Connections hints today: Meanings for each word for Dec. 22, 2026 | https://mashable.com/entertainment/nyt-connections-hints-meanings-december-22-2026
+- news | Mashable | 2026-12-22 | NYT Connections hints today: Clues, answers for December 22, 2026 | https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-22-2026
+- news | Mashable | 2026-12-22 | NYT Strands hints, answers for December 22, 2026 | https://mashable.com/entertainment/strands-nyt-hint-december-22-2026
+- news | Mashable | 2026-12-22 | Wordle today: Answer, hints for December 22, 2026 | https://mashable.com/entertainment/wordle-today-answer-december-22-2026-clone
+- news | Mashable | 2026-12-22 | Hurdle hints and answers for December 22, 2026 | https://mashable.com/entertainment/hurdle-hints-answers-december-22-2026
 - news | Polygon | 2026-12-21 | Scarlett Johansson's Horror Revival Looks Like a Supernatural Spin on Hannibal | https://www.polygon.com/the-exorcist-martyrs-2027-new-trailer-mike-flanagan-scarlett-johansson/
 - news | Polygon | 2026-12-21 | 'The Pitt' Season 3's Official Trailer Addresses The Show's Biggest Cliffhanger | https://www.polygon.com/the-pitt-season-3-trailer-when-does-it-come-out-noah-wyle-cast-hbo/
 - news | Polygon | 2026-12-21 | Doom Developer Officially Reveals It Almost Took Over an Iconic Franchise | https://www.polygon.com/doom-id-software-perfect-dark-reboot/
@@ -51,6 +59,12 @@
 - news | Polygon | 2026-12-21 | Dungeon Crawler Carl Officially Gets a Movie From Director Taika Waititi | https://www.polygon.com/dungeon-crawler-carl-movie-taika-waititi/
 - news | Polygon | 2026-12-21 | 'Pokémon Legends Z-A' Just Hit Its Lowest Price Ever On Nintendo Switch | https://www.polygon.com/pokemon-legends-za-target-price-sale-rpg-switch/
 - news | Polygon | 2026-12-21 | All Lombank Ocean Beach safe code locations in GTA 6 | https://www.polygon.com/gta-6-lombank-ocean-beach-safe-code-location-all/
+- news | Polygon | 2026-12-21 | What We Know about Every Witcher and Cyberpunk Game in Active Development | https://www.polygon.com/witcher-cyberpunk-cd-projekt-red-games-all-updates-release-dates/
+- news | Polygon | 2026-12-21 | La Cascara Motel safe code location in GTA 6 | https://www.polygon.com/gta-6-la-cascara-safe-code-standout-vehicle-weapon-location/
+- news | Polygon | 2026-12-21 | Avengers: Doomsday and Dune 3 Break Hollywood Record for Biggest Combined Death Toll | https://www.polygon.com/avengers-doomsday-dune-3-dunesday-body-count-billions-dead/
+- news | Polygon | 2026-12-22 | 'Avengers: Doomsday’s 5 Most Heartbreaking Deaths, Ranked | https://www.polygon.com/avengers-doomsday-who-dies-most-heartbreaking-deaths/
+- news | Polygon | 2026-12-22 | 18 Years Later, One Sci-Fi Mystery Episode Is Still TV's Most Unexpected Christmas Masterpiece | https://www.polygon.com/lost-the-constant-christmas-episode/
+- news | Polygon | 2026-12-22 | Arknights: Endfield’s major new update is the right amount of bonkers | https://www.polygon.com/arknights-endfields-major-new-update-bonkers/
 - news | Rolling Stone | 2026-12-21 | Frankie Valli’s Four Seasons Bandmate Bob Gaudio Pays Tribute: ‘There Was No Voice Like His’ | https://www.rollingstone.com/music/music-news/frankie-valli-four-seasons-bob-gaudio-tribute-1235680436/
 - news | Rolling Stone | 2026-12-21 | The Best TV Episodes of 2026 | https://www.rollingstone.com/tv-movies/tv-movie-lists/best-tv-episodes-of-2026-1235675518/
 - news | Rolling Stone | 2026-12-21 | The Democrats Need a Straight-A Agenda | https://www.rollingstone.com/politics/political-commentary/the-democrats-straight-a-agenda-1235680488/
@@ -61,3 +75,8 @@
 - news | Rolling Stone | 2026-12-21 | Os Mutantes Co-Founder Sérgio Dias Retires From Music Following Atypical Parkinsonism Diagnosis | https://www.rollingstone.com/music/music-news/os-mutantes-sergio-dias-retirement-atypical-parkinsonism-1235680797/
 - news | Rolling Stone | 2026-12-21 | The 20+ Best Gifts for Girlfriends, According to a Former Girlfriend (Now Wife) | https://www.rollingstone.com/product-recommendations/gift-guide/best-christmas-gifts-for-girlfriends-2026-1235665815/
 - news | Rolling Stone | 2026-12-21 | ‘Can’t Take My Eyes Off You’: 10 Great Covers | https://www.rollingstone.com/music/music-lists/frankie-valli-cant-take-my-eyes-off-you-best-covers-1235680696/
+- news | Rolling Stone | 2026-12-21 | The Waitresses’ Chris Butler Reveals Christmas Song Copyright Dispute With Gwen Stefani | https://www.rollingstone.com/music/music-news/the-waitresses-gwen-stefani-settling-christmas-copyright-1235681145/
+- news | Rolling Stone | 2026-12-21 | Low Cut Connie’s Adam Weiner Remembers Frankie Valli: ‘His Voice Will Live Forever’ | https://www.rollingstone.com/music/music-features/franklie-valli-four-seasons-low-cut-connie-tribute-1235681239/
+- news | Rolling Stone | 2026-12-21 | Nancy Sinatra, Barry Gibb, and More Remember Frankie Valli: ‘One of the Greatest Singers of All Time’ | https://www.rollingstone.com/music/music-news/frankie-valli-tributes-nancy-sinatra-barry-gibb-1235681143/
+- news | Rolling Stone | 2026-12-22 | Britney Spears Urges People to ‘Leave Justin Alone’ Over ‘Timberlake’ Docuseries | https://www.rollingstone.com/music/music-news/britney-spears-justin-timberlake-docuseries-defense-1235681413/
+- news | Rolling Stone | 2026-12-22 | Jay-Z and Beyoncé’s Daughter Rumi Carter Narrates Trailer for Super Bowl LXI Halftime Show | https://www.rollingstone.com/music/music-news/jay-z-beyonce-daughter-rumi-carter-super-bowl-trailer-1235681520/
