@@ -1,4 +1,4 @@
-# music — 2026-12-23 (Tokyo) — 79 items
+# music — 2026-12-23 (Tokyo) — 95 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-22 | Turn an eight-bar loop into a full track with riffle’s FREE browser studio | https://bedroomproducersblog.com/2026/12/22/riffle-music-studio/
@@ -10,13 +10,21 @@
 - news | CDM (Create Digital Music) | 2026-12-22 | Vision is a free, one-stop shop for tracking and gesture recognition in Max | https://cdm.link/vision-for-max/
 - news | Gearnews | 2026-12-22 | EastWest Ancient Bundle, Zynaptiq Balance, Cableguys Snackback: Up to 77% off these 3 plugin deals! | https://www.gearnews.com/eastwest-ancient-bundle-deals/
 - news | Gearnews | 2026-12-22 | Guitar Journal: Dookie 4×12 Cab & More! | https://www.gearnews.com/guitar-journal-dookie-4x12-cab-more/
+- news | Gearnews | 2026-12-22 | Acon Digital Mix and Mastering Suite 2: New Core Technology and 2 New Plugins | https://www.gearnews.com/acon-digital-mix-and-mastering-suite-studio/
+- news | Gearnews | 2026-12-22 | Schmidt Vi: On Sale With Free Gifts! | https://www.gearnews.com/schmidt-vi-synth/
+- news | Gearnews | 2026-12-23 | Low Hiss Systems eSPI Mini: A Portable SP-1200 for Less Than $1000?! | https://www.gearnews.com/low-hiss-systems-espi-mini-synth/
+- news | KVR Audio effects news | 2026-12-21 | Neptune Atlantic Audio releases Plimsoll - free VU meter and gain staging plug-in for Windows (CLAP & VST3) | https://www.kvraudio.com/news/neptune-atlantic-audio-releases-plimsoll---free-vu-meter-and-gain-staging-plug-in-for-windows-clap-and-vst3-70751?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70751
 - news | KVR Audio effects news | 2026-12-22 | Kuusoutoshi Audio Holiday Sale: 30% off DrumUnveil, Reverveil and Zushin | https://www.kvraudio.com/news/kuusoutoshi-audio-holiday-sale-30-off-drumunveil-reverveil-and-zushin-70761?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70761
 - news | KVR Audio effects news | 2026-12-22 | Cableguys Winter Sale – Save Up To 78% | https://www.kvraudio.com/news/cableguys-winter-sale-save-up-to-78-70764?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70764
 - news | KVR Audio effects news | 2026-12-22 | BorealSound releases Larfert Granular Reverb & Freeze Plugin (AU & VST3) | https://www.kvraudio.com/news/borealsound-releases-larfert-granular-reverb-and-freeze-plugin-au-and-vst3-70765?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70765
 - news | KVR Audio effects news | 2026-12-22 | Snorkel Audio Christmas Sale: up to 75% off Additive, Snorkel, Disto Disco, Wave Collider and Little Arp Monster | https://www.kvraudio.com/news/snorkel-audio-christmas-sale-up-to-75-off-additive-snorkel-disto-disco-wave-collider-and-little-arp-monster-70767?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70767
+- news | KVR Audio effects news | 2026-12-22 | Mercuriall Audio Christmas & New Year Sale - 50% Off All Plugins | https://www.kvraudio.com/news/mercuriall-audio-christmas-and-new-year-sale---50-off-all-plugins-70779?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70779
 - news | KVR Audio instruments news | 2026-12-22 | UVI Holiday Synth Market Now Live | https://www.kvraudio.com/news/uvi-holiday-synth-market-now-live-70768?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70768
 - news | KVR Audio instruments news | 2026-12-22 | VGTrumpet Christmas Sale: 35% Off Six Bundles | https://www.kvraudio.com/news/vgtrumpet-christmas-sale-35-off-six-bundles-70766?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70766
+- news | KVR Audio top stories | 2026-12-22 | Monocle Instruments releases Sors - Four-Voice West Coast Synthesiser (AU, CLAP & VST3) | https://www.kvraudio.com/news/monocle-instruments-releases-sors---four-voice-west-coast-synthesiser-au-clap-and-vst3-70757?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70757
 - news | KVR Audio top stories | 2026-12-22 | Cableguys release PDC AutoFix for Ableton Live and launches Winter Sale | https://www.kvraudio.com/news/cableguys-release-pdc-autofix-for-ableton-live-and-launches-winter-sale-70763?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70763
+- news | KVR Audio top stories | 2026-12-22 | Intelligent Sounds & Music updates BazzISM to v2.5.6 | https://www.kvraudio.com/news/intelligent-sounds-and-music-updates-bazzism-to-v2-5-6-70773?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70773
+- news | KVR Audio top stories | 2026-12-22 | Full Bucket Music releases Full Bucket Subverb for Windows and macOS (Free VST2, VST3, CLAP, AU & AAX) | https://www.kvraudio.com/news/full-bucket-music-releases-full-bucket-subverb-for-windows-and-macos-free-vst2-vst3-clap-au-and-aax-70774?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70774
 - news | KVR new plugins & apps | 2026-12-22 | BorealSound Larfert | https://www.kvraudio.com/product/larfert-by-borealsound?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42893
 - news | KVR new plugins & apps | 2026-12-22 | BorealSound Velvet | https://www.kvraudio.com/product/velvet-by-borealsound?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42894
 - news | KVR new plugins & apps | 2026-12-22 | BorealSound SLOAM | https://www.kvraudio.com/product/sloam-by-borealsound?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42895
@@ -36,6 +44,7 @@
 - news | KVR new plugins & apps | 2026-12-22 | BrosiV BV-3 | https://www.kvraudio.com/product/bv-3-by-brosiv?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42912
 - news | KVR new plugins & apps | 2026-12-22 | Nolvra VITRINE | https://www.kvraudio.com/product/vitrine-by-nolvra?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42913
 - news | KVR new plugins & apps | 2026-12-22 | Arbust Audio AMATISTA | https://www.kvraudio.com/product/amatista-by-arbust-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42914
+- news | KVR new plugins & apps | 2026-12-22 | Arbust Audio LAUREL | https://www.kvraudio.com/product/laurel-by-arbust-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42915
 - news | KVR new plugins & apps | 2026-12-22 | Left Hand Labs Music Smokestack | https://www.kvraudio.com/product/smokestack-by-left-hand-labs-music?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42916
 - news | KVR new plugins & apps | 2026-12-22 | Full Bucket Music Full Bucket Subverb | https://www.kvraudio.com/product/full-bucket-subverb-by-full-bucket-music?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42917
 - news | KVR new plugins & apps | 2026-12-22 | Left Hand Labs Music Leviathan Drag | https://www.kvraudio.com/product/leviathan-drag-by-left-hand-labs-music?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42918
@@ -49,6 +58,11 @@
 - news | KVR new plugins & apps | 2026-12-22 | Saint Mike DSP YULIT | https://www.kvraudio.com/product/yulit-by-saint-mike-dsp?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42927
 - news | KVR new plugins & apps | 2026-12-22 | Cozy Audio Time Room | https://www.kvraudio.com/product/time-room-by-cozy-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42928
 - news | KVR new plugins & apps | 2026-12-22 | Cozy Audio Time Room Lite | https://www.kvraudio.com/product/time-room-lite-by-cozy-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42929
+- news | KVR new plugins & apps | 2026-12-22 | B2K Vekt Muse | https://www.kvraudio.com/product/vekt-muse-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42930
+- news | KVR new plugins & apps | 2026-12-22 | PSOrvia PSOrvia Pitch | https://www.kvraudio.com/product/psorvia-pitch-by-psorvia?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42932
+- news | KVR new plugins & apps | 2026-12-22 | EtchWorks Audio UNIT 58 | https://www.kvraudio.com/product/unit-58-by-etchworks-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42933
+- news | KVR new plugins & apps | 2026-12-22 | Darwin's Cat Frost Paw Amp | https://www.kvraudio.com/product/frost-paw-amp-by-darwins-cat?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42934
+- news | KVR new plugins & apps | 2026-12-22 | OnxAudio OnxPlayer | https://www.kvraudio.com/product/onxplayer-by-onxaudio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42942
 - news | MusicRadar | 2026-12-22 | “Is that worth going to court for $100,000 in legal fees?”: Christmas Wrapping writer has the hump | https://www.musicradar.com/artists/singers-songwriters/christmas-wrapping-writer-has-the-hump-with-gwen-stefani-over-shake-the-snow-globe
 - news | MusicRadar | 2026-12-22 | How Neil Young created his biggest hit – with love in his heart and an ache in his back | https://www.musicradar.com/artists/best-of-2026-neil-sat-in-the-control-room-and-played-it-we-looked-at-each-other-and-we-both-knew-it-was-a-number-one-record-it-was-incredible-how-neil-young-created-his-biggest-hit-with-love-in-his-heart-and-an-ache-in-his-back-clone
 - news | MusicRadar | 2026-12-22 | “We changed a bunch of the keys”: Linkin Park explain the adjustments that had to be made for Emily Armstrong | https://www.musicradar.com/artists/singers-songwriters/best-of-2026-we-changed-a-bunch-of-the-keys-a-bunch-of-times-to-try-to-find-what-was-comfortable-for-her-to-sing-it-linkin-park-explain-the-adjustments-that-had-to-be-made-for-new-vocalist-emily-armstrong-clone
@@ -78,5 +92,7 @@
 - news | Rekkerd | 2026-12-22 | VATRA effect plugin by Flame Sound on sale for $39 USD | https://rekkerd.org/vatra-effect-mastering-mixing-plugin-by-flame-sound-on-sale/
 - news | Rekkerd | 2026-12-22 | Space Battle Fighters sound library on sale for $29 USD | https://rekkerd.org/red-libraries-space-battle-fighters-sound-library-on-sale/
 - news | Rekkerd | 2026-12-22 | Rob Papen End of Year Sale: Save 30% on synths & effects | https://rekkerd.org/rob-papen-end-of-year-sale-save-on-synths-effects/
+- news | Rekkerd | 2026-12-22 | Save 72% on Weiss Deess mastering de-esser plugin by Softube | https://rekkerd.org/softube-weiss-deess-deesser-plugin-sale/
 - news | Synth Anatomy | 2026-12-22 | Low Hiss Systems eSPi Mini: an open SP-1200 clone for under $1000 | https://synthanatomy.com/2026/12/low-hiss-systems-espi-mini-an-open-sp-1200-clone-for-under-1000.html
 - news | Synth Anatomy | 2026-12-22 | Acustica Audio BOY-8: an emulation of Oberheim’s iconic 8-voice OB synths | https://synthanatomy.com/2026/12/acustica-audio-boy-8-an-emulation-of-oberheim-s-iconic-8-voice-ob-synths.html
+- news | Synth Anatomy | 2026-12-22 | Behringer Mutator: the Mutronics stereo analog filter clone is finished | https://synthanatomy.com/2026/12/behringer-mutator.html

@@ -1,4 +1,4 @@
-# world — 2026-12-23 (Tokyo) — 93 items
+# world — 2026-12-23 (Tokyo) — 132 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-22 | Death toll in Serbia blasts rises to 20 as Russia denies involvement | https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss
@@ -29,6 +29,26 @@
 - news | Al Jazeera | 2026-12-22 | Top ICC official says states must act ‘now’ to protect against US sanctions | https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss
 - news | Al Jazeera | 2026-12-22 | US FCC appeals a court ruling in Disney licence renewal dispute | https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss
 - news | Al Jazeera | 2026-12-22 | Israeli student says he’d rather be a Nazi than an Arab in school debate | https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Jerusalem Daily: French FM visits Gaza crossing | https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Can the war in Sudan widen into a regional conflict? | https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | At least 23 killed after a landslide in Peru sweeps vehicles into a river | https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Live: Israel’s Eisenkot meets Trump, marking first foreign trip as PM | https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Eisenkot lands in Florida as Netanyahu takes to Fox News | https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Trump picks energy official Jarrod Agen as new White House comms director | https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Hegseth summoned to answer for Iran war when Democrats take Senate control | https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | UN raises Palestinian aid appeal as Israeli barriers hike costs | https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Ethiopia seeks $22.5bn compensation from Egypt over Nile projects | https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Blackouts and high prices dim Christmas in Cuba | https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Are Hezbollah protests an existential fight? | https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Father tries to build a life in Spain after Israel killed his wife and son | https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Maradona’s medical team sentenced over football legend’s death | https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | More than 70 quarantined in Swiss border city after measles outbreak | https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Mexico’s president condemns death of another Mexican in US ICE custody | https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Crane falls onto six-storey apartment building in Istanbul | https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | US approves $12bn ballistic warning system for Saudi Arabia: What we know | https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss
+- news | Al Jazeera | 2026-12-22 | Eisenkot arrives at Mar-a-Lago for first meeting with Trump | https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Iran war live: IRGC says four Iranians killed in Iraq attack, vows response | https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss
+- news | BBC Asia | 2026-12-22 | Source of Mers virus cases in China remains unexplained | https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-22 | Inside the fight to stop Ebola spreading in DR Congo | https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-22 | US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims | https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-22 | Iran blames US for deadly drone strike in Iraq | https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss
@@ -40,11 +60,15 @@
 - news | BBC World | 2026-12-22 | Six members of Maradona's medical team guilty of contributing to his death | https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-22 | Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill | https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-22 | Trump confirms deal to sell historic building near White House to his library foundation | https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-22 | What we know about Ukraine's new ballistic missile | https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-22 | SpaceX makes historic double catch of Starship rocket | https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-22 | Gaza's Board of Peace ceasefire process stalls amid political deadlock | https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-22 | Can West fend off North Korea's cryptocurrency hackers? | https://www.dw.com/en/can-west-fend-off-north-korea-s-cryptocurrency-hackers/a-80277793?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-22 | Iran-US conflict: Will tensions escalate again in 2027? | https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-22 | Sudan and Ethiopia: Is a broader war looming at the Horn of Africa? | https://www.dw.com/en/sudan-and-ethiopia-is-a-broader-war-looming-at-the-horn-of-africa/a-80270800?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-22 | Hezbollah's protests grow as Lebanon, Israel push disarmament | https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-22 | Christmas comes early for Spain's El Gordo lottery winners | https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-22 | Could Russia-Ukraine Christmas truce lead to a longer ceasefire? | https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-22 | US House approves chip export controls | https://www.france24.com/en/us-house-approves-chip-export-controls
 - news | France 24 | 2026-12-22 | The world's weirdest race: Run until only one remains | https://www.france24.com/en/the-world-s-weirdest-race-run-until-only-one-remains
 - news | France 24 | 2026-12-22 | Ecuador: Town buried in mud after flash flood | https://www.france24.com/en/video/20261222-ecuador-town-buried-in-mud-after-flash-flood
@@ -59,6 +83,9 @@
 - news | France 24 | 2026-12-22 | Macron pledges support for Lebanese reconstruction | https://www.france24.com/en/video/20261222-macron-pledges-support-for-lebanese-reconstruction
 - news | France 24 | 2026-12-22 | Lebanon: French president has vowed to support government | https://www.france24.com/en/lebanon-french-president-has-vowed-to-support-government
 - news | France 24 | 2026-12-22 | How the Nvidia scandal rattled the US in the AI race with China | https://www.france24.com/en/business/20261222-how-the-nvidia-scandal-rattled-the-us-in-the-ai-race-with-china
+- news | France 24 | 2026-12-22 | 🔴 SpaceX completes historic Starship double-catch in major breakthrough | https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch
+- news | France 24 | 2026-12-22 | France faces drug 'crisis' amid record cocaine seizures | https://www.france24.com/en/france/20261222-france-faces-drug-crisis-amid-record-cocaine-seizures
+- news | France 24 | 2026-12-22 | Nigeria partially shuts Niger border over refugee influx | https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx
 - news | NPR World | 2026-12-22 | 119th Congress comes to a close. And, Trump aims to expand federal childcare program | https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents
 - news | NPR World | 2026-12-22 | Australia says criminal groups, not state actors, are behind a wave of cyberattacks | https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks
 - news | NPR World | 2026-12-22 | North Korean leader Kim calls for further expansion of nuclear forces in 2027 | https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027
@@ -70,10 +97,14 @@
 - news | New York Times World | 2026-12-22 | Icelandic Police Kill Polar Bears That Came Ashore | https://www.nytimes.com/2026/12/22/world/europe/iceland-polar-bears.html
 - news | New York Times World | 2026-12-22 | Cambridge Asks Chancellor to Step Back Amid Misconduct Investigation | https://www.nytimes.com/2026/12/22/world/europe/cambridge-chancellor.html
 - news | New York Times World | 2026-12-22 | Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85 | https://www.nytimes.com/2026/12/22/world/europe/franco-freda-neo-fascist-behind-1969-milan-bank-bombing-dies-at-85.html
+- news | New York Times World | 2026-12-22 | Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85 | https://www.nytimes.com/2026/12/22/world/europe/franco-freda-dead.html
 - news | New York Times World | 2026-12-22 | Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders | https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html
 - news | New York Times World | 2026-12-22 | Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author. | https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html
 - news | New York Times World | 2026-12-22 | Small Solar Hits a Big Roadblock | https://www.nytimes.com/2026/12/22/climate/plug-in-solar-new-york.html
 - news | New York Times World | 2026-12-22 | What to Know About the Anti-Government Protests in Israel | https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html
+- news | New York Times World | 2026-12-22 | A.I. vs. a Killer Disease | https://www.nytimes.com/2026/12/22/world/ai-tb-nigeria-cuba.html
+- news | New York Times World | 2026-12-22 | U.S. Chips Powered Iranian Drones That Attacked American Forces | https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html
+- news | New York Times World | 2026-12-22 | On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government | https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html
 - news | The Guardian World | 2026-12-22 | Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great | https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece
 - news | The Guardian World | 2026-12-22 | Tribunal overturns order for Mark Latham to pay Sydney MP Alex Greenwich $100,000 | https://www.theguardian.com/australia-news/2026/dec/22/mark-latham-not-pay-sydney-mp-alex-greenwich-100000-tribunal-ntwnfb
 - news | The Guardian World | 2026-12-22 | Nearly one in 10 recently-bought properties selling at a loss as house price downturn hits | https://www.theguardian.com/australia-news/2026/dec/23/one-in-10-recently-bought-properties-selling-at-a-loss-as-housing-downturn-squeezes-new-owners
@@ -92,5 +123,13 @@
 - news | The Guardian World | 2026-12-22 | Former military officer loses challenge against Afghanistan killings inquiry | https://www.theguardian.com/uk-news/2026/dec/22/former-military-officer-loses-challenge-against-afghanistan-killings-inquiry
 - news | The Guardian World | 2026-12-22 | Met launches murder inquiry after 17-year-old found with stab wounds after car crash | https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry
 - news | The Guardian World | 2026-12-22 | UK grid operator says it may need more cash as balancing costs rise | https://www.theguardian.com/environment/2026/dec/22/uk-grid-operator-says-it-may-need-more-cash-as-balancing-costs-rise
+- news | The Guardian World | 2026-12-22 | At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit | https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit
+- news | The Guardian World | 2026-12-22 | Cool change brings relief to firefighters as Australia’s Christmas Day weather forecast comes into focus | https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather
+- news | The Guardian World | 2026-12-22 | Donald Trump greets Israeli prime minister Gadi Eisenkot with warm words | https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago
+- news | The Guardian World | 2026-12-22 | ‘A win for patients’: pregnancy loss medication could soon be listed on PBS, helping thousands of women | https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised
+- news | The Guardian World | 2026-12-23 | Burnham may temper plan to cut number of police forces in England and Wales, senior chiefs fear | https://www.theguardian.com/uk-news/2026/dec/23/burnham-may-limit-cut-number-police-forces-england-and-wales-chiefs-fear
 - official | UN News | 2026-12-22 | Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN | https://news.un.org/feed/view/en/story/2026/12/1169046
 - official | UN News | 2026-12-22 | As super El Niño peaks, impact will last through 2027 | https://news.un.org/feed/view/en/story/2026/12/1169045
+- official | UN News | 2026-12-22 | World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted | https://news.un.org/feed/view/en/story/2026/12/1169058
+- official | UN News | 2026-12-22 | Catherine Pollard: A career behind the scenes at the United Nations | https://news.un.org/feed/view/en/story/2026/12/1169057
+- official | UN News | 2026-12-22 | Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears | https://news.un.org/feed/view/en/story/2026/12/1169054

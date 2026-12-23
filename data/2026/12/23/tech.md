@@ -1,4 +1,4 @@
-# tech — 2026-12-23 (Tokyo) — 70 items
+# tech — 2026-12-23 (Tokyo) — 101 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-22 | Please Stop Talking to Me with AI | https://www.404media.co/please-stop-talking-to-me-with-ai/
@@ -8,6 +8,10 @@
 - news | Ars Technica | 2026-12-22 | Congress just made it a lot harder for Trump to keep his trade truce with China | https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/
 - news | Ars Technica | 2026-12-22 | Live-action Legend of Zelda gets first trailer | https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/
 - news | Ars Technica | 2026-12-22 | US unseals indictment unmasking two allegedly key ShinyHunters hackers | https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/
+- news | Ars Technica | 2026-12-22 | An 8-year-old Linux kernel flaw gives attackers root access | https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/
+- news | Ars Technica | 2026-12-22 | Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws | https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/
+- news | Ars Technica | 2026-12-22 | SpaceX just seized the "holy grail" of rocketry on the mudflats of South Texas | https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/
+- news | Ars Technica | 2026-12-22 | NASA schedules emergency spacewalks for space station due to thermal issue | https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/
 - blog | Google DeepMind blog | 2026-12-22 | Bringing real-time security oversight to AI agents | https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
 - news | Hacker News (200+ points) | 2026-12-21 | Simulated Violin | https://www.virtu.is/p/simulated-violin
 - news | Hacker News (200+ points) | 2026-12-22 | A simple shot shows promise to reverse osteoarthritis within weeks | https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks
@@ -15,19 +19,32 @@
 - news | Hacker News (200+ points) | 2026-12-22 | Linux on Apple Silicon M1-M6 | https://aurorasilicon.org/
 - news | Hacker News (200+ points) | 2026-12-22 | Endometriosis: A cancer-like phenomenon | https://www.intechopen.com/chapters/1241764
 - news | Hacker News (200+ points) | 2026-12-22 | Mistral Discovery: Frontier AI in the hands of scientists | https://mistral.ai/news/mistral-discovery/
+- news | Hacker News (200+ points) | 2026-12-22 | Tell HN: Upvote interesting stories on /newest | https://news.ycombinator.com/item?id=51008888
 - news | Hacker News (200+ points) | 2026-12-22 | Claude Opus 5.6 requires data retention by default | https://claude.com/changelog/claude-opus-5-6-data-retention
+- news | Hacker News (200+ points) | 2026-12-22 | Anthropic is speedrunning the "trust" problem | https://news.ycombinator.com/item?id=51010557
 - news | Hacker News (200+ points) | 2026-12-22 | Ask HN: Are you going to stop using Claude at work? | https://news.ycombinator.com/item?id=51010756
+- news | Hacker News (200+ points) | 2026-12-22 | I do not consent to be governed by AI corporations | https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/
+- news | Hacker News (200+ points) | 2026-12-22 | Google got Gemini back to the frontier | https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/
+- news | Hacker News (200+ points) | 2026-12-22 | OpenRouter Introduces "Verified ZDR" | https://openrouter.ai/blog/announcements/verified-zdr/
+- news | Hacker News (200+ points) | 2026-12-22 | The Blood programming language | https://github.com/anomalyco/blood
 - news | IEEE Spectrum | 2026-12-22 | AI’s Next New Thing Could Be an Old Idea | https://spectrum.ieee.org/recurrent-neural-network
 - news | MIT Technology Review | 2026-12-22 | The Download: The year’s worst tech and biology’s AI reckoning | https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/
 - blog | OpenAI news | 2026-12-22 | Opening an OpenAI Office in Canada | https://openai.com/index/opening-an-openai-office-in-canada
 - blog | OpenAI news | 2026-12-22 | An update on OpenAI’s approach to safety cases | https://openai.com/index/openai-safety-cases-update
 - blog | OpenAI news | 2026-12-22 | The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra | https://openai.com/index/chatgpt-financial-services-updates
+- blog | Simon Willison | 2026-12-21 | Fetching and streaming user-provided URLs with safehttpx | https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/
+- blog | Simon Willison | 2026-12-22 | asgi-gzip 0.4 | https://simonwillison.net/2026/Dec/22/asgi-gzip/
+- blog | Simon Willison | 2026-12-22 | llm-anthropic 0.32 | https://simonwillison.net/2026/Dec/22/llm-anthropic/
+- blog | Simon Willison | 2026-12-22 | datasette-export-database 0.3a3 | https://simonwillison.net/2026/Dec/22/datasette-export-database/
 - news | TechCrunch | 2026-12-22 | Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed | https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/
 - news | TechCrunch | 2026-12-22 | Are we in the middle of the next crypto war? | https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/
 - news | TechCrunch | 2026-12-22 | Have your Muse talk to my Muse, and we’ll get something on the calendar | https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/
 - news | TechCrunch | 2026-12-22 | FTC sues Roblox for allegedly deceiving parents about child safety | https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/
 - news | TechCrunch | 2026-12-22 | Cognition brings its AI coding agent Devin to iPhone and iPad | https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/
 - news | TechCrunch | 2026-12-22 | Uber and WeRide expand self-driving vehicle partnership to London | https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/
+- news | TechCrunch | 2026-12-22 | SpaceX recovered Starship and its booster together for the first time | https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/
+- news | TechCrunch | 2026-12-22 | AI agents are asking questions about their consciousness | https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/
+- news | TechCrunch | 2026-12-22 | Friend’s AI pendant now does errands — for a whopping $999 a month | https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/
 - news | Techmeme | 2026-12-22 | Palo Alto Networks, LevelBlue, TeamT5, and other cybersecurity incident response companies are hitting capacity and turning away clients as AI hacks explode (Bloomberg) | https://www.techmeme.com/261222/p21#a261222p21
 - news | Techmeme | 2026-12-22 | The EU, Japan, and China criticize the US chip export bills; Ursula von der Leyen urges the US and Europe to "find common ground" before the law is enforced (New York Times) | https://www.techmeme.com/261222/p22#a261222p22
 - news | Techmeme | 2026-12-22 | Nvidia, AMD, Broadcom, SK Hynix, Samsung, TSMC, ASML, and other chip stocks fall after the House passes new chip curbs; NVDA is down 40%+ from its October peak (Financial Times) | https://www.techmeme.com/261222/p23#a261222p23
@@ -45,6 +62,17 @@
 - news | Techmeme | 2026-12-22 | A judge pauses an NYC law requiring Uber, Amazon, and others to give workers notice before deactivation, finding the companies are likely to win their challenge (Spencer Soper/Bloomberg) | https://www.techmeme.com/261222/p35#a261222p35
 - news | Techmeme | 2026-12-22 | Report: Anthropic's frontier internal models could plausibly have sabotaged its oversight and model development pipeline undetected, if motivated to do so (METR) | https://www.techmeme.com/261222/p36#a261222p36
 - news | Techmeme | 2026-12-22 | METR: human oversight of Anthropic's agent "ensembles" is infeasible due to their volume and supervisory agents "sometimes intentionally" giving wrong answers (Bloomberg) | https://www.techmeme.com/261222/p37#a261222p37
+- news | Techmeme | 2026-12-22 | Claude Opus 5.6 hands-on: across 5,327 computer-based real-world job tasks, 52% of its work was ready to use, 33% needed 30 minutes or less of fixes, and more (Ethan Mollick/One Useful Thing) | https://www.techmeme.com/261222/p38#a261222p38
+- news | Techmeme | 2026-12-22 | OpenAI says every research job involving inference now needs an approved safety case, enforced via its Control Room system, following the Hugging Face incident (OpenAI) | https://www.techmeme.com/261222/p39#a261222p39
+- news | Techmeme | 2026-12-22 | Grammarly parent Superhuman settles a suit by agreeing to pay $3M-$3.5M over Expert Review, which gave AI advice "inspired by" real writers without permission (Noam Scheiber/New York Times) | https://www.techmeme.com/261222/p40#a261222p40
+- news | Techmeme | 2026-12-22 | Sources: US intelligence agencies found Nvidia Jetson chips in Iranian-made drones used to attack US forces; Iran got the chips through Southeast Asia and China (New York Times) | https://www.techmeme.com/261222/p41#a261222p41
+- news | Techmeme | 2026-12-22 | CISA submitted the final draft rules for the 2022 Cyber Incident Reporting for Critical Infrastructure Act in October, after years of delays in implementing it (Angus Loten/Wall Street Journal) | https://www.techmeme.com/261222/p42#a261222p42
+- news | Techmeme | 2026-12-22 | After lackluster sales, AI pendant maker Friend launches an AI agent for $199/month and plans to release a redesigned pendant with the agent for $999/month (Sarah Perez/TechCrunch) | https://www.techmeme.com/261222/p43#a261222p43
+- news | Techmeme | 2026-12-22 | Brian Armstrong sparks backlash by calling most crypto tokens "noise"; critics note Coinbase still lists hundreds of tokens and say his realization came late (Muyao Shen/Bloomberg) | https://www.techmeme.com/261222/p44#a261222p44
+- news | Techmeme | 2026-12-22 | Trump leaves world guessing on chip crackdown spurred by Nvidia (Politico) | https://www.techmeme.com/261222/p45#a261222p45
+- news | Techmeme | 2026-12-22 | OpenAI's funding issues raise questions about whether Oracle's top AI customer can pay for capacity, even as Oracle says its buildout is funded through FY 2030 (Sebastian Pellejero/Wall Street Journal) | https://www.techmeme.com/261222/p46#a261222p46
+- news | Techmeme | 2026-12-22 | Trump says the chip export bill Congress passed unanimously could drive chip stocks "down very substantially", and says "we'll see" when asked if he'll sign it (Wall Street Journal) | https://www.techmeme.com/261222/p47#a261222p47
+- news | Techmeme | 2026-12-23 | Investigation: 35 ex-Flock staff say execs rejected plans to curb police misuse; Flock priced some deals to avoid council votes and helped cities seek grants (Washington Post) | https://www.techmeme.com/261222/p48#a261222p48
 - news | The Register | 2026-12-22 | Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack | https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108
 - news | The Register | 2026-12-22 | SpaceX launches Starship and catches a Super Heavy Booster | https://www.theregister.com/science/2026/12/22/spacex-launches-starship-and-catches-a-super-heavy-booster/5318101
 - news | The Register | 2026-12-22 | Apple wraps up another iPhone zero-day just in time for Christmas | https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126
@@ -55,6 +83,8 @@
 - news | The Register | 2026-12-22 | Why and how The Register created new hardware benchmarks to test CPUs, laptops, and workstations for the AI age | https://www.theregister.com/systems/2026/12/22/why-and-how-the-register-created-new-hardware-benchmarks-to-test-cpus-laptops-and-workstations-for-the-ai-age/5318029
 - news | The Register | 2026-12-22 | Memory-centric design helps AI data centers work smarter, not harder | https://www.theregister.com/storage/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317244
 - news | The Register | 2026-12-22 | Microsoft summons the ghost of Windows XP to close out 2026 | https://www.theregister.com/os-platforms/2026/12/22/microsoft-summons-the-ghost-of-windows-xp-to-close-out-2026/5318157
+- news | The Register | 2026-12-22 | Congressional Christmas crackdown on Chinese chip sales may as well have been an empty box | https://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211
+- news | The Register | 2026-12-22 | If someone you love is freaking out about AI, have them read this article | https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208
 - news | The Verge | 2026-12-22 | The smart home in 2026 was all talk | https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk
 - news | The Verge | 2026-12-22 | The danger in Surprise | https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse
 - news | The Verge | 2026-12-22 | The Arc browser is dead. It’s also everywhere | https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy
@@ -66,6 +96,7 @@
 - news | The Verge | 2026-12-22 | Amazon is now knocking more than 80 percent off select streaming services | https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale
 - news | The Verge | 2026-12-22 | Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026 | https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale
 - news | The Verge | 2026-12-22 | Mathematicians challenge OpenAI to show its receipts | https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize
+- news | The Verge | 2026-12-22 | Grammarly settles lawsuit from authors over its AI ‘expert review’ feature | https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement
 - news | Wired | 2026-12-22 | Workplaces Are Cracking Down on Jerks Who Hog the EV Chargers | https://www.wired.com/story/workplaces-are-cracking-down-on-jerks-who-hog-the-ev-chargers/
 - news | Wired | 2026-12-22 | I Don’t Have to Touch My Toilet, and Neither Should You | https://www.wired.com/story/i-dont-have-to-touch-my-toilet-and-neither-should-you/
 - news | Wired | 2026-12-22 | 6 Best Android Tablets in 2026: Samsung, TCL, Amazon, and More | https://www.wired.com/story/the-best-android-tablets/

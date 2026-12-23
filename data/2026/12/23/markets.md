@@ -1,4 +1,4 @@
-# markets — 2026-12-23 (Tokyo) — 37 items
+# markets — 2026-12-23 (Tokyo) — 57 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-22 | OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027 | https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html
@@ -21,6 +21,18 @@
 - news | CNBC Top News | 2026-12-22 | Op-ed: AI chip export bill: Why, when, and how China may choose to retaliate | https://www.cnbc.com/2026/12/22/chip-export-controls-china.html
 - news | CNBC Top News | 2026-12-22 | Stocks making the biggest moves Tuesday: Nvidia, Marvell, Cadence Design, ExxonMobil, FMC & more | https://www.cnbc.com/2026/12/22/stocks-making-the-biggest-moves-premarket-tuesday-nvidia-amd-qualcomm-fmc-amrize.html
 - news | CNBC Top News | 2026-12-22 | Another setback for Nvidia — plus, what to make of Meta's latest move in AI | https://www.cnbc.com/investingclub/2026/12/22/another-setback-for-nvidia-plus-what-to-make-of-metas-latest-move-in-ai.html
+- news | CNBC Top News | 2026-12-22 | Starbucks is once again betting on its social media buzz to draw consumers in | https://www.cnbc.com/investingclub/2026/12/22/starbucks-viral-drinks-app-turnaround.html
+- news | CNBC Top News | 2026-12-22 | The S&P 500's biggest winner this year isn't an AI name. How to trade it from here | https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html
+- news | CNBC Top News | 2026-12-22 | SpaceX recovers Starship’s booster and spacecraft for the first time in test flight | https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html
+- news | CNBC Top News | 2026-12-22 | US CDC sets out plan to regain measles elimination status | https://www.cnbc.com/2026/12/22/us-cdc-sets-out-plan-to-regain-measles-elimination-status.html
+- news | CNBC Top News | 2026-12-22 | Trump leaves open whether he’ll sign AI chip export control bill | https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html
+- news | CNBC Top News | 2026-12-22 | Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid | https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html
+- news | CNBC Top News | 2026-12-22 | This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in | https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html
+- news | CNBC Top News | 2026-12-22 | Why wealthy Asian buyers are spending millions on homes in the Swiss Alps | https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html
+- news | CNBC Top News | 2026-12-22 | Cramer's lightning round: Buy IBM | https://www.cnbc.com/2026/12/22/cramers-lightning-round-buy-ibm.html
+- news | CNBC Top News | 2026-12-22 | Jim Cramer says these 5 stocks would make great Christmas gifts for your kids | https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html
+- news | CNBC Top News | 2026-12-23 | Wednesday's big stock stories: What’s likely to move the market in the next trading session | https://www.cnbc.com/2026/12/22/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html
+- news | CNBC Top News | 2026-12-23 | Stock futures tick higher as release of Fed’s preferred inflation gauge looms: Live updates | https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html
 - news | MarketWatch Top Stories | 2026-12-22 | I’m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio? | https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-22 | What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession. | https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-22 | Cybersecurity is turning into the next big AI trade after an ‘unprecedented’ wave of attacks | https://www.marketwatch.com/story/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks-529e807c?mod=mw_rss_topstories
@@ -29,6 +41,9 @@
 - news | MarketWatch Top Stories | 2026-12-22 | What ‘Trump accounts’ can teach children about investing | https://www.marketwatch.com/story/what-trump-accounts-can-teach-children-about-investing-095cbbce?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-22 | 3 undervalued dividend stocks where mergers or spinoffs could pay off for investors | https://www.marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-22 | Social Security could run out of money sooner than expected. Here’s how much your monthly check could get cut. | https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-22 | Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine. | https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-22 | SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention | https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-23 | My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up? | https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-22 | Analysts Expect a 2027 Oil Glut. Not So Fast. | https://www.wsj.com/finance/stocks/analysts-expect-a-2027-oil-glut-not-so-fast-1c57381e?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-22 | Access Industries to Buy Brian Roberts’s Stake in Versant Media | https://www.wsj.com/business/deals/access-industries-to-buy-brian-robertss-stake-in-versant-media-0e7d7353?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-22 | U.S. Natural Gas Futures Recover Some Ground | https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-recover-some-ground-c9ff47c8?mod=rss_markets_main
@@ -38,3 +53,8 @@
 - news | WSJ Markets | 2026-12-22 | Basic Materials Roundup: Market Talk | https://www.wsj.com/business/basic-materials-roundup-market-talk-adf7ee09?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-22 | Auto & Transport Roundup: Market Talk | https://www.wsj.com/business/auto-transport-roundup-market-talk-ccb0514d?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-22 | Tech, Media & Telecom Roundup: Market Talk | https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-79f9972d?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-22 | Opinion | Event Contracts and the Authority to Regulate | https://www.wsj.com/opinion/event-contracts-and-the-authority-to-regulate-455522c7?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-22 | Opinion | Musk Sets an Example for the Buffetts | https://www.wsj.com/opinion/musk-sets-an-example-for-the-buffetts-011d387b?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-22 | U.S. Stocks Fall as AI, War Worries Return | https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-ai-war-worries-return-fe9a0384?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-22 | Wall Street’s Greatest Fear for 2027? AI-Powered Cyberattacks | https://www.wsj.com/finance/stocks/wall-streets-greatest-fear-for-2027-ai-powered-cyberattacks-3c1c2cf8?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-23 | Nikkei Slips 0.3%, Dragged by Chip-Related Stocks | https://www.wsj.com/finance/stocks/nikkei-slips-0-3-dragged-by-chip-related-stocks-e70dffcf?mod=rss_markets_main

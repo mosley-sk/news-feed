@@ -1,6 +1,34 @@
-# japan — 2026-12-23 (Tokyo) — 11 items
+# japan — 2026-12-23 (Tokyo) — 43 items
 # kind | source | published | title | link
 
+- official | Bank of Japan | 2026-12-22 | Minutes of the Monetary Policy Meeting on October 29 and 30, 2026 | http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf
+- official | Bank of Japan | 2026-12-22 | Results of BIS International Locational Banking Statistics and International Consolidated Banking Statistics in Japan | http://www.boj.or.jp/en/statistics/bis/ibs/index.htm
+- news | Japan Today | 2026-12-22 | Salvation Army | https://japantoday.com/category/picture-of-the-day/salvation-army-3
+- news | Japan Today | 2026-12-22 | Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans | https://japantoday.com/category/world/under-pressure-on-ai-trump-task-force-says-in-new-memo-it-already-has-tools-to-protect-americans
+- news | Japan Today | 2026-12-22 | Attack in Sanaa kills 17; Houthis and Saudi-backed Yemeni government trade blame | https://japantoday.com/category/world/attack-in-sanaa-kills-17-houthis-and-saudi-backed-yemeni-government-trade-blame1
+- news | Japan Today | 2026-12-22 | Trump says Doral charged 'peanuts a day' for the G20 summit. A top Democrat wants the receipts | https://japantoday.com/category/world/trump-says-doral-charged-%27peanuts-a-day%27-for-the-g20-summit.-a-top-democrat-wants-the-receipts
+- news | Japan Today | 2026-12-22 | France faces drug 'crisis' amid record cocaine seizures | https://japantoday.com/category/world/france-faces-drug-%27crisis%27-amid-record-cocaine-seizures
+- news | Japan Today | 2026-12-22 | Gunmen kill at least 24 and abduct dozens more in northwestern Nigeria | https://japantoday.com/category/world/gunmen-kill-at-least-24-and-abduct-dozens-more-in-northwestern-nigeria
+- news | Japan Today | 2026-12-22 | Landslide kills at least 23 in Peru as El Niño brings heavy rains | https://japantoday.com/category/world/landslide-kills-at-least-23-in-peru-as-el-nino-brings-heavy-rains
+- news | Japan Today | 2026-12-22 | Archaeologists in Greece uncover ancient mosaic at site where Aristotle taught Alexander the Great | https://japantoday.com/category/world/archaeologists-in-greece-uncover-ancient-mosaic-at-site-where-aristotle-taught-alexander-the-great
+- news | Japan Today | 2026-12-22 | IMF approves $1.6 billion for Ukraine as Russian attacks strain economy | https://japantoday.com/category/world/imf-approves-1.6-billion-for-ukraine-as-russian-attacks-strain-economy
+- news | Japan Today | 2026-12-22 | Beirut blast indictment accuses former PM Diab, over 50 officials of murder | https://japantoday.com/category/world/beirut-blast-indictment-accuses-former-pm-diab-over-50-officials-of-murder
+- news | Japan Today | 2026-12-22 | Annika Sorenstam stunned by golf having to prove its worth as Olympic sport | https://japantoday.com/category/sports/annika-sorenstam-is-stunned-by-golf-having-to-prove-its-worth-as-an-olympic-sport
+- news | Japan Today | 2026-12-22 | Fencing World Cup in Paris canceled over Russian athletes' participation | https://japantoday.com/category/sports/fencing-world-cup-in-paris-canceled-over-russian-athletes%27-participation
+- news | Japan Today | 2026-12-22 | Diego Maradona’s doctors and caregivers receive 3-10 years in prison for soccer icon's death | https://japantoday.com/category/sports/six-healthcare-professionals-sentenced-to-three-to-10-years-in-prison-for-the-death-of-diego-maradona
+- news | Japan Today | 2026-12-22 | OpenAI offers some partners advanced AI models unavailable to public | https://japantoday.com/category/tech/openai-offers-some-partners-advanced-ai-models-unavailable-to-public
+- news | Japan Today | 2026-12-22 | Japan's navy is set to shrink. Can drones fill the gap? | https://japantoday.com/category/national/analysis-japan%27s-navy-is-set-to-shrink.-can-drones-fill-the-gap
+- news | Japan Today | 2026-12-22 | Japan defense minister faces scrutiny over death of soldier in suspected beating | https://japantoday.com/category/politics/japan-defence-minister-faces-scrutiny-over-death-of-soldier-in-suspected-beating1
+- news | Japan Today | 2026-12-22 | Foreigners made 3% of property deals in Japan's security-sensitive areas | https://japantoday.com/category/national/foreigners-made-3-of-property-deals-in-japan%27s-security-sensitive-areas
+- news | Japan Today | 2026-12-22 | 34-year-old woman arrested for allegedly assaulting young daughter | https://japantoday.com/category/crime/34-year-old-woman-arrested-for-allegedly-assaulting-young-daughter
+- news | Japan Today | 2026-12-22 | For 'Artificial' star Andrew Garfield, Open AI's Sam Altman is enigma | https://japantoday.com/category/entertainment/for-%27artificial%27-star-andrew-garfield-open-ai%27s-sam-altman-is-enigma
+- news | Japan Today | 2026-12-22 | Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go | https://japantoday.com/category/business/jensen-huang-promises-changes-at-nvidia-will-help-it-keep-better-track-of-where-its-chips-go
+- news | Japan Today | 2026-12-22 | Japan chip equipment makers wary of U.S. export control legislation | https://japantoday.com/category/tech/japan-chip-equipment-makers-wary-of-u.s.-export-control-legislation
+- news | Japan Today | 2026-12-22 | Democrats are calling Hegseth and other Pentagon officials to testify about Iran war | https://japantoday.com/category/world/democrats-are-calling-hegseth-and-other-pentagon-officials-to-testify-about-the-iran-war
+- news | Japan Today | 2026-12-22 | Yamanashi to charge ¥13,000 per 5 minutes for Mount Fuji helicopter rescues | https://japantoday.com/category/national/amanashi-to-charge-%C2%A513-000-per-5-minutes-for-Mount-Fuji-helicopter-rescues
+- news | Japan Today | 2026-12-22 | SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability | https://japantoday.com/category/world/spacex-scores-its-first-double-catch-of-starship-in-elon-musk%27s-drive-for-full-rocket-reusability
+- news | Japan Today | 2026-12-22 | Trump says his foundation buying Red Cross HQ for White House annex | https://japantoday.com/category/world/trump-says-his-foundation-buying-red-cross-hq-for-white-house-annex
+- news | Japan Today | 2026-12-22 | What does NBA expansion look like, including what are the team names, when and where they will play | https://japantoday.com/category/sports/what-does-nba-expansion-look-like-including-what-are-the-team-names-when-and-where-they-will-play
 - news | Nikkei Asia |  | Japan weighs easing firewall regulations on bank, securities operations | https://asia.nikkei.com/business/finance/japan-weighs-easing-firewall-regulations-on-bank-securities-operations
 - news | Nikkei Asia |  | Bank of Israel governor urges new PM to mend ties with trade partners | https://asia.nikkei.com/editor-s-picks/interview/bank-of-israel-governor-urges-new-pm-to-mend-ties-with-trade-partners
 - news | Nikkei Asia |  | South Korean shipbuilders HD Hyundai, Hanwha chase US military deals | https://asia.nikkei.com/business/aerospace-defense-industries/south-korean-shipbuilders-hd-hyundai-hanwha-chase-us-military-deals
@@ -8,6 +36,10 @@
 - news | Nikkei Asia |  | Palau president supports Japan defense buildup as 'peace through strength' | https://asia.nikkei.com/editor-s-picks/interview/palau-president-supports-japan-defense-buildup-as-peace-through-strength
 - news | Nikkei Asia |  | Japan's Aeon Mall to bulk up Cambodia warehouse amid supply chain shift | https://asia.nikkei.com/spotlight/supply-chain/japan-s-aeon-mall-to-bulk-up-cambodia-warehouse-amid-supply-chain-shift
 - news | Nikkei Asia |  | Hong Kong activist investor Oasis makes simultaneous bids for 3 Japan REITs | https://asia.nikkei.com/business/markets/property/hong-kong-activist-investor-oasis-makes-simultaneous-bids-for-3-japan-reits
+- news | Nikkei Asia |  | LG, SK vie to lead South Korea's homegrown AI effort | https://asia.nikkei.com/business/technology/artificial-intelligence/lg-sk-vie-to-lead-south-korea-s-homegrown-ai-effort
+- news | Nikkei Asia |  | Pokemon's battle in India: 'Gotta catch' more than just superfans | https://asia.nikkei.com/business/business-asia/pokemon-s-battle-in-india-gotta-catch-more-than-just-superfans
+- news | Nikkei Asia |  | 7-Eleven's Japanese owner bets big on North American turnaround | https://asia.nikkei.com/business/retail/7-eleven-s-japanese-owner-bets-big-on-north-american-turnaround
+- news | Nikkei Asia |  | Japan's new security policy aims to sustain society through long crisis | https://asia.nikkei.com/opinion/japan-s-new-security-policy-aims-to-sustain-society-through-long-crisis
 - news | The Japan Times | 2026-12-22 | ‘Like a bad film’: Latin Americans deported by Trump to the Central African Republic rage at plight | https://www.japantimes.co.jp/news/2026/12/22/world/politics/latin-americans-trump-central-african-republic/
 - news | The Japan Times | 2026-12-22 | Burnham is absolutely right about Russia’s ‘strategic defeat’ | https://www.japantimes.co.jp/commentary/2026/12/22/world/burnham-russias-strategic-defeat/
 - news | The Japan Times | 2026-12-22 | Iran turns to Caspian trade route as U.S. tries to expand blockade | https://www.japantimes.co.jp/news/2026/12/22/world/politics/iran-caspian-trade-us-blockade/
