@@ -1,0 +1,60 @@
+# tech — 2026-12-24 (Tokyo) — 57 items
+# kind | source | published | title | link
+
+- news | 404 Media | 2026-12-23 | This Is Where Elon Musk Wants To Put the Next SpaceX Data Center | https://www.404media.co/willcox-playa-arizona-sandhill-cranes-spacex-data-center-colossus-3/
+- news | 404 Media | 2026-12-23 | Beautiful bird photos inside | https://www.404media.co/beautiful-bird-photos-inside/
+- news | Ars Technica | 2026-12-23 | Ars Technica's top video games of 2026 | https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/
+- news | Ars Technica | 2026-12-23 | Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit | https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/
+- news | Ars Technica | 2026-12-23 | Slate starts truck production, says deliveries will start in 2026 | https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/
+- news | Ars Technica | 2026-12-23 | We found the crypto wallets used to funnel hundreds of millions to Trump and his sons | https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/
+- news | Ars Technica | 2026-12-23 | Starship’s triumph in Texas this week is a victory for NASA, too | https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/
+- news | Ars Technica | 2026-12-23 | US AI regulations, from principles to (a lack of) actions | https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/
+- news | Hacker News (200+ points) | 2026-12-23 | UTM 5 brings snapshots and disposable VMs to Apple Virtualization | https://github.com/utmapp/UTM/releases/tag/v5.0.8
+- news | Hacker News (200+ points) | 2026-12-23 | Moonshot Kimi 3.2 Flash | https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart
+- news | Hacker News (200+ points) | 2026-12-23 | Baldur's Gate II | https://www.filfre.net/2026/12/baldurs-gate-ii/
+- news | Hacker News (200+ points) | 2026-12-23 | Tell HN: Claude Is Stopping My Everything | https://news.ycombinator.com/item?id=51019938
+- news | Hacker News (200+ points) | 2026-12-23 | Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia? | https://news.ycombinator.com/item?id=51020354
+- news | Hacker News (200+ points) | 2026-12-23 | Undocumented Hacker News Features | https://github.com/minimaxir/hacker-news-undocumented
+- news | Hacker News (200+ points) | 2026-12-23 | Claude 5.6 kills guaranteed JSON outputs and bills you when it fails | https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html
+- news | IEEE Spectrum | 2026-12-23 | Can Microfluidics Solve the Biggest Data Center Cooling Challenges? | https://spectrum.ieee.org/ai-data-center-microfluidics-cooling
+- news | IEEE Spectrum | 2026-12-23 | Guarding the Planet from Solar Storms | https://spectrum.ieee.org/guarding-from-solar-storms
+- blog | Simon Willison | 2026-12-23 | Quoting Boris Cherny | https://simonwillison.net/2026/Dec/23/boris-cherny/
+- news | TechCrunch | 2026-12-23 | Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side | https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/
+- news | Techmeme | 2026-12-23 | Dealroom: Nvidia's 2026 investments hit $70B+ across 148 funding rounds, up from 97 in 2025; in the first nine months, Nvidia bought $58B of equity securities (Kai Nicol-Schwarz/CNBC) | https://www.techmeme.com/261223/p9#a261223p9
+- news | Techmeme | 2026-12-23 | Sources: Nvidia gave SpaceX discounts, expedited delivery, and rebates that eclipsed all other customers combined; SpaceX is set to buy ~$250B of chips in 2027 (New York Times) | https://www.techmeme.com/261223/p10#a261223p10
+- news | Techmeme | 2026-12-23 | Sources: McKinsey is moving to curb consultants' "mindless" AI spending, including via a "token optimizer", after its usage jumped 30x from January to September (Financial Times) | https://www.techmeme.com/261223/p11#a261223p11
+- news | Techmeme | 2026-12-23 | The US ODNI declassifies a March court ruling showing that the FBI had violated rules governing the contentious Section 702 surveillance program (Raphael Satter/Reuters) | https://www.techmeme.com/261223/p12#a261223p12
+- news | Techmeme | 2026-12-23 | Investigation: Pornhub owner Aylo is in default and facing huge potential damages; Aylo creditor and former owner Bernd Bergmair could take it back in 2027 (Will Yakowicz/Forbes) | https://www.techmeme.com/261223/p13#a261223p13
+- news | Techmeme | 2026-12-23 | Tech Transparency Project: a16z has invested hundreds of millions of dollars into AI companion and "nudify" platforms, including Character.AI, xAI, and Ex-Human (Financial Times) | https://www.techmeme.com/261223/p14#a261223p14
+- news | Techmeme | 2026-12-23 | A look at Palantir's challenges in NATO: France and Germany reject Maven over data sovereignty, growing European rivals like Thales seek contracts, and more (Katrina Manson/Bloomberg) | https://www.techmeme.com/261223/p15#a261223p15
+- news | Techmeme | 2026-12-23 | Sources: major security leaders are quietly preparing for the possibility that they have under six months to move from modern encryption after AI breakthroughs (Sam Sabin/Axios) | https://www.techmeme.com/261223/p16#a261223p16
+- news | Techmeme | 2026-12-23 | Some Silicon Valley technologists and AI executives are turning to occult and metaphysical practitioners like witches, psychics, and astrologers for guidance (Arielle Pardes/Business Insider) | https://www.techmeme.com/261223/p17#a261223p17
+- news | Techmeme | 2026-12-23 | An Emirati royal gives a 49% stake in Trump's World Liberty to a US trust, ending a $500M deal ahead of Democratic probes; the UAE says it "encouraged" the move (Wall Street Journal) | https://www.techmeme.com/261223/p18#a261223p18
+- news | Techmeme | 2026-12-23 | Sources: PwC US CEO Paul Griggs downed a bottle of whiskey on stage with Jensen Huang at a PwC event, weeks before Nvidia's disclosure delays; PwC audits Nvidia (Financial Times) | https://www.techmeme.com/261223/p19#a261223p19
+- news | Techmeme | 2026-12-23 | Investigation: of 100+ businesses listed on Kalshi's promotional map, many never used the platform for commercial hedging; Kalshi cut the list from 325 to 27 (Bloomberg) | https://www.techmeme.com/261223/p20#a261223p20
+- news | Techmeme | 2026-12-23 | Congress is sleepwalking into an AI war with China after passing the biggest export control package ever, despite a strong US lead in chips, models, and data (SemiAnalysis) | https://www.techmeme.com/261223/p21#a261223p21
+- news | Techmeme | 2026-12-23 | Streamer xQc faces intense social media criticism for using AI on a Kick livestream to clone a physics-based rocket-building indie game after playing its demo (Sherif Saed/Eurogamer.net) | https://www.techmeme.com/261223/p22#a261223p22
+- news | Techmeme | 2026-12-23 | Hugging Face CEO Clément Delangue, Mozilla, and other open-source AI advocates are organizing to educate Congress and counter frontier AI labs' lobbying efforts (J.D. Capelouto/Semafor) | https://www.techmeme.com/261223/p23#a261223p23
+- news | The Register | 2026-12-23 | The UK's National Physical Laboratory talks sovereignty in timekeeping | https://www.theregister.com/offbeat/2026/12/23/the-uks-national-physical-laboratory-talks-sovereignty-in-timekeeping/5317382
+- news | The Register | 2026-12-23 | Naughty-or-nice ACID compliance: How nobody on the Xmas list gets double-checked twice | https://www.theregister.com/databases/2026/12/23/naughty-or-nice-acid-compliance-how-nobody-on-the-xmas-list-gets-double-checked-twice/5317666
+- news | The Register | 2026-12-23 | Former Acorn bigwig on taking the BBC Micro to market | https://www.theregister.com/offbeat/2026/12/23/former-acorn-bigwig-on-taking-the-bbc-micro-to-market/5311224
+- news | The Register | 2026-12-23 | SpaceX ticks full recovery off its Starship list | https://www.theregister.com/offbeat/2026/12/23/spacex-ticks-full-recovery-off-its-starship-list/5318272
+- news | The Verge | 2026-12-23 | No human in the loop | https://www.theverge.com/features/1055139/no-human-in-the-loop
+- news | The Verge | 2026-12-23 | Meta is glasslighting me on smart glasses privacy | https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses
+- news | The Verge | 2026-12-23 | The year wearables got creepy | https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap
+- news | The Verge | 2026-12-23 | I tested five of the latest MacBook Neo competitors — they’re surprisingly good | https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review
+- news | The Verge | 2026-12-23 | Friend’s AI pendant is now $999 per month | https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999
+- news | The Verge | 2026-12-23 | Werwulf is Robert Eggers’ nastiest nightmare yet | https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers
+- news | The Verge | 2026-12-23 | Claude is refusing to do a ton of math now | https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now
+- news | The Verge | 2026-12-23 | Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off today | https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale
+- news | The Verge | 2026-12-23 | 2026, shipped | https://www.theverge.com/verge-product-updates/1060629/2026-shipped
+- news | The Verge | 2026-12-23 | Anthropic’s AI models could get better at evading oversight, safety researchers warn | https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards
+- news | Wired | 2026-12-23 | I Put Both Meta’s and Google’s AI Agents on My Face | https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/
+- news | Wired | 2026-12-23 | A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point | https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/
+- news | Wired | 2026-12-23 | Best Dell Laptops and Monitors (2026) | https://www.wired.com/story/best-dell-laptops-and-monitors/
+- news | Wired | 2026-12-23 | Bose Lifestyle Ultra Speaker Review: Modern Makeover | https://www.wired.com/review/bose-lifestyle-ultra-speaker/
+- news | Wired | 2026-12-23 | The Internet Is Barreling Toward Cyber-Conflict ‘Hell’ | https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/
+- news | Wired | 2026-12-23 | The Waymo Wars Are Just Beginning | https://www.wired.com/story/expired-tired-wired-uber-robotaxi/
+- news | Wired | 2026-12-23 | Best Unlimited Phone Plan: T-Mobile, AT&T, Verizon Compared | https://www.wired.com/story/best-unlimited-phone-plans/
+- news | Wired | 2026-12-23 | Stratospheric Airships Might Finally Be Ready for Prime Time | https://www.wired.com/story/stratospheric-airships-might-finally-be-ready/
+- news | Wired | 2026-12-23 | Craighill’s Swingtop Lighter Is Pure Mechanical Joy | https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy/
