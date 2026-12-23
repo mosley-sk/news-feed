@@ -1,4 +1,4 @@
-# tech — 2026-12-24 (Tokyo) — 82 items
+# tech — 2026-12-24 (Tokyo) — 93 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-23 | This Is Where Elon Musk Wants To Put the Next SpaceX Data Center | https://www.404media.co/willcox-playa-arizona-sandhill-cranes-spacex-data-center-colossus-3/
@@ -14,6 +14,7 @@
 - news | Ars Technica | 2026-12-23 | Hundreds of papers include randomly generated data | https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/
 - news | Ars Technica | 2026-12-23 | "Avoid Americanisms": Drowning in AI complaints, UK judge suggests better prompts | https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/
 - news | Ars Technica | 2026-12-23 | One of the most intricate planetary missions ever stung by its own complexity | https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/
+- news | Ars Technica | 2026-12-23 | Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine | https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/
 - news | Hacker News (200+ points) | 2026-12-23 | UTM 5 brings snapshots and disposable VMs to Apple Virtualization | https://github.com/utmapp/UTM/releases/tag/v5.0.8
 - news | Hacker News (200+ points) | 2026-12-23 | Moonshot Kimi 3.2 Flash | https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart
 - news | Hacker News (200+ points) | 2026-12-23 | Baldur's Gate II | https://www.filfre.net/2026/12/baldurs-gate-ii/
@@ -22,7 +23,10 @@
 - news | Hacker News (200+ points) | 2026-12-23 | Undocumented Hacker News Features | https://github.com/minimaxir/hacker-news-undocumented
 - news | Hacker News (200+ points) | 2026-12-23 | Claude 5.6 kills guaranteed JSON outputs and bills you when it fails | https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html
 - news | Hacker News (200+ points) | 2026-12-23 | Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB | https://github.com/erfanzar/inferrex
+- news | Hacker News (200+ points) | 2026-12-23 | Air Force shoots down probable drone suspected of violating Finnish airspace | https://yle.fi/a/74-20263893
+- news | Hacker News (200+ points) | 2026-12-23 | Beating optimized CUDA with ordinary Rust | https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/
 - news | Hacker News (200+ points) | 2026-12-23 | Shellvetica | https://eieio.games/shellvetica/
+- news | Hacker News (200+ points) | 2026-12-23 | Show HN: Tracking HN sentiment on AI labs and their models | https://www.adriankrebs.ch/hn-lab-sentiment/
 - news | IEEE Spectrum | 2026-12-23 | Can Microfluidics Solve the Biggest Data Center Cooling Challenges? | https://spectrum.ieee.org/ai-data-center-microfluidics-cooling
 - news | IEEE Spectrum | 2026-12-23 | Guarding the Planet from Solar Storms | https://spectrum.ieee.org/guarding-from-solar-storms
 - news | MIT Technology Review | 2026-12-23 | This astrophysicist’s techniques could reveal the very first stars | https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/
@@ -58,10 +62,15 @@
 - news | Techmeme | 2026-12-23 | SpaceX says it found extensive unauthorized drone use on Starlink in Ukraine, much of it via retail units rather than military terminals allowed by its contract (Akash Sriram/Reuters) | https://www.techmeme.com/261223/p27#a261223p27
 - news | Techmeme | 2026-12-23 | Sources: DAZN, valued at £16B in August, is exploring options including a sale, a merger, or an IPO; source: DAZN and Disney are in commercial partnership talks (Reuters) | https://www.techmeme.com/261223/p28#a261223p28
 - news | Techmeme | 2026-12-23 | Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M (Meir Orbach/CTech) | https://www.techmeme.com/261223/p29#a261223p29
+- news | Techmeme | 2026-12-23 | Cloudflare says calls to its cyberattack response team have jumped 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out attacks (Sarah Perez/TechCrunch) | https://www.techmeme.com/261223/p30#a261223p30
+- news | Techmeme | 2026-12-23 | Sam Altman outlines principles for a federal AI agency, including focusing on a "handful of companies" and limiting "how smart AI can be relative to people" (Sam Altman/@sama) | https://www.techmeme.com/261223/p31#a261223p31
 - news | The Register | 2026-12-23 | The UK's National Physical Laboratory talks sovereignty in timekeeping | https://www.theregister.com/offbeat/2026/12/23/the-uks-national-physical-laboratory-talks-sovereignty-in-timekeeping/5317382
+- news | The Register | 2026-12-23 | A visit to the hidden London lab that built the world's first accurate cesium clock and weighed the Concorde | https://www.theregister.com/offbeat/2026/12/23/a-visit-to-the-hidden-london-lab-that-built-the-worlds-first-accurate-cesium-clock-and-weighed-the-concorde/5317382
 - news | The Register | 2026-12-23 | Naughty-or-nice ACID compliance: How nobody on the Xmas list gets double-checked twice | https://www.theregister.com/databases/2026/12/23/naughty-or-nice-acid-compliance-how-nobody-on-the-xmas-list-gets-double-checked-twice/5317666
 - news | The Register | 2026-12-23 | Former Acorn bigwig on taking the BBC Micro to market | https://www.theregister.com/offbeat/2026/12/23/former-acorn-bigwig-on-taking-the-bbc-micro-to-market/5311224
 - news | The Register | 2026-12-23 | SpaceX ticks full recovery off its Starship list | https://www.theregister.com/offbeat/2026/12/23/spacex-ticks-full-recovery-off-its-starship-list/5318272
+- news | The Register | 2026-12-23 | Train schedule board derails to demand an update | https://www.theregister.com/offbeat/2026/12/23/train-schedule-board-derails-to-demand-an-update/5318288
+- news | The Register | 2026-12-23 | Nvidia appoints interim crisis team for the next time something goes Huang | https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310
 - news | The Verge | 2026-12-23 | No human in the loop | https://www.theverge.com/features/1055139/no-human-in-the-loop
 - news | The Verge | 2026-12-23 | Meta is glasslighting me on smart glasses privacy | https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses
 - news | The Verge | 2026-12-23 | The year wearables got creepy | https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap
@@ -74,6 +83,8 @@
 - news | The Verge | 2026-12-23 | Anthropic’s AI models could get better at evading oversight, safety researchers warn | https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards
 - news | The Verge | 2026-12-23 | Samsung’s new stove will watch your pot so it doesn’t boil over | https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration
 - news | The Verge | 2026-12-23 | The Kobo Libra Colour is a great Kindle alternative that’s $30 off today | https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale
+- news | The Verge | 2026-12-23 | Tesla delivers first steering-wheel-less Cybercab to private buyer | https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet
+- news | The Verge | 2026-12-23 | SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’ | https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown
 - news | Wired | 2026-12-23 | I Put Both Meta’s and Google’s AI Agents on My Face | https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/
 - news | Wired | 2026-12-23 | A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point | https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/
 - news | Wired | 2026-12-23 | Best Dell Laptops and Monitors (2026) | https://www.wired.com/story/best-dell-laptops-and-monitors/

@@ -1,6 +1,32 @@
-# japan — 2026-12-24 (Tokyo) — 13 items
+# japan — 2026-12-24 (Tokyo) — 41 items
 # kind | source | published | title | link
 
+- news | Japan Today | 2026-12-23 | Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire | https://japantoday.com/category/world/russian-missile-attacks-on-ukraine-kill-at-least-19-people-hours-before-christmas-ceasefire
+- news | Japan Today | 2026-12-23 | Federal judge halts Trump administration's plan to deport thousands of Somali refugees | https://japantoday.com/category/world/federal-judge-halts-trump-administration%27s-plan-to-deport-thousands-of-somali-refugees
+- news | Japan Today | 2026-12-23 | Israeli strikes kill five people in Gaza, health ministry says | https://japantoday.com/category/world/israeli-strikes-kill-five-people-in-gaza-health-ministry-says1
+- news | Japan Today | 2026-12-23 | U.N. appoints caretaker chief after deadlock | https://japantoday.com/category/world/un-appoints-senior-insider-as-caretaker-chief-after-deadlock
+- news | Japan Today | 2026-12-23 | Finland shoots down flying object in latest security scare | https://japantoday.com/category/world/finland-shoots-down-flying-object-in-latest-security-scare1
+- news | Japan Today | 2026-12-23 | Department of Homeland Security fires ICE officer who fatally shot a man in Maine | https://japantoday.com/category/world/the-department-of-homeland-security-has-fired-an-ice-officer-who-fatally-shot-a-man-in-maine
+- news | Japan Today | 2026-12-23 | UAE investors are pulling stake in Trump family-linked crypto firm | https://japantoday.com/category/world/uae-investors-are-pulling-stake-in-trump-family-linked-crypto-firm-as-democrats-prepare-for-more-oversight-of-president
+- news | Japan Today | 2026-12-23 | Serbian central bank ex-governor Soskic named prime minister-designate after student election win | https://japantoday.com/category/world/serbian-students-nominate-ex-central-bank-governor-soskic-to-become-new-pm
+- news | Japan Today | 2026-12-23 | Myanmar’s military-backed leader announces 36-hour unilateral ceasefire for Christmas | https://japantoday.com/category/world/myanmar%E2%80%99s-military-backed-leader-announces-36-hour-unilateral-ceasefire-for-christmas
+- news | Japan Today | 2026-12-23 | Snow and heavy rains making a mess of U.S. Christmas holiday travel | https://japantoday.com/category/world/blizzard-conditions-snarl-midwest-holiday-travel-while-a-texas-tornado-leaves-1-person-dead
+- news | Japan Today | 2026-12-23 | MLB says it has lost money 7 straight seasons in letter to Congress defending salary cap push | https://japantoday.com/category/sports/mlb-says-it-has-lost-money-7-straight-seasons-in-letter-to-congress-defending-salary-cap-push
+- news | Japan Today | 2026-12-23 | Stars, title-contenders filling the NBA's Christmas slate of games this year | https://japantoday.com/category/sports/stars-title-contenders-filling-the-nba%27s-christmas-slate-of-games-this-year
+- news | Japan Today | 2026-12-23 | 4 divisions decided and 14 teams eliminated with 3 weeks to play in NFL season | https://japantoday.com/category/sports/4-divisions-decided-and-14-teams-eliminated-with-3-weeks-to-play-in-nfl-season
+- news | Japan Today | 2026-12-23 | Cole Palmer hit by a home burglary during Chelsea’s match against Aston Villa | https://japantoday.com/category/sports/cole-palmer-hit-by-a-home-burglary-during-chelsea%E2%80%99s-match-against-aston-villa
+- news | Japan Today | 2026-12-23 | Russian biathlon federation fails in CAS challenge over ban during war on Ukraine | https://japantoday.com/category/sports/russian-biathlon-federation-fails-in-cas-challenge-over-ban-during-war-on-ukraine
+- news | Japan Today | 2026-12-23 | Misbehavior by Anthropic AI agents becoming harder to detect: report | https://japantoday.com/category/tech/misbehavior-by-anthropic-ai-agents-becoming-harder-to-detect-report
+- news | Japan Today | 2026-12-23 | Tiny Japanese island grapples with oversized role in possible future Taiwan conflict | https://japantoday.com/category/national/tiny-japan-island-grapples-with-oversized-role-in-future-taiwan-conflict
+- news | Japan Today | 2026-12-23 | Japan enacts law for largest postwar cut in lower house seats | https://japantoday.com/category/politics/update2-japan-enacts-law-for-largest-postwar-cut-in-lower-house-seats-as-diet-ends
+- news | Japan Today | 2026-12-23 | China fines Japanese companies over exports of critical mineral for military technology | https://japantoday.com/category/politics/china-fines-japanese-companies-over-exports-of-critical-mineral-for-military-technology
+- news | Japan Today | 2026-12-23 | Toyota, Nissan to begin talks on engine supply, possible capital tie-up | https://japantoday.com/category/business/update3-toyota-nissan-to-begin-talks-on-engine-supply-possible-capital-tie-up
+- news | Japan Today | 2026-12-23 | Will cyberattacks make cash king once again? | https://japantoday.com/category/business/will-cyberattacks-make-cash-king-once-again
+- news | Japan Today | 2026-12-23 | JR West plans first across-the-board fare hike in 2028 | https://japantoday.com/category/national/jr-west-plans-first-across-the-board-fare-hike-in-2028
+- news | Japan Today | 2026-12-23 | Clint Eastwood rode alone in American movies: An appreciation | https://japantoday.com/category/entertainment/clint-eastwood-rode-alone-in-american-movies-an-appreciation
+- news | Japan Today | 2026-12-23 | 6 major revelations from Apple TV's Justin Timberlake docuseries | https://japantoday.com/category/entertainment/6-major-revelations-from-apple-tv%27s-justin-timberlake-docuseries
+- news | Japan Today | 2026-12-23 | Man robbed of bag containing ¥120 mil on Nagoya street | https://japantoday.com/category/crime/man-robbed-of-bag-containing-120-mil.-yen-on-nagoya-street
+- news | Japan Today | 2026-12-23 | Squeezed by inflation, welfare recipients in Japan turning to crime | https://japantoday.com/category/features/kuchikomi/Squeezed-by-inflation-welfare-recipients-in-Japan-turning-to-crime
 - news | Nikkei Asia |  | Japan Tobacco, Altria sweeten Imperial bid to $38bn in final offer | https://asia.nikkei.com/business/business-deals/japan-tobacco-altria-sweeten-imperial-bid-to-38bn-in-final-offer
 - news | Nikkei Asia |  | Japan eyes more retail government bond buyers with $6 minimum, higher rates | https://asia.nikkei.com/business/markets/bonds/japan-eyes-more-retail-government-bond-buyers-with-6-minimum-higher-rates
 - news | Nikkei Asia |  | Mizuho targets $18.6bn leveraged buyout fund, among Japan's largest | https://asia.nikkei.com/business/finance/mizuho-targets-18.6bn-leveraged-buyout-fund-among-japan-s-largest
@@ -9,6 +35,8 @@
 - news | Nikkei Asia |  | Analysis: Xi-Trump honeymoon tests Taiwan's diplomatic resolve | https://asia.nikkei.com/editor-s-picks/china-up-close/analysis-xi-trump-honeymoon-tests-taiwan-s-diplomatic-resolve
 - news | Nikkei Asia |  | From Trump to Takaichi, populist politics take toll on national strength | https://asia.nikkei.com/spotlight/comment/from-trump-to-takaichi-populist-politics-take-toll-on-national-strength
 - news | Nikkei Asia |  | Japan underwear brand Wacoal taps Bollywood star, lower prices for India market | https://asia.nikkei.com/business/retail/japan-underwear-brand-wacoal-taps-bollywood-star-lower-prices-for-india-market
+- news | Nikkei Asia |  | CrowdStrike sees Japan as key market amid AI cyberattacks surge: CEO | https://asia.nikkei.com/editor-s-picks/interview/crowdstrike-sees-japan-as-key-market-amid-ai-cyberattacks-surge-ceo
+- news | Nikkei Asia |  | Foreign buying of Japan stocks hits 13-year high as focus shifts from AI | https://asia.nikkei.com/business/markets/equities/foreign-buying-of-japan-stocks-hits-13-year-high-as-focus-shifts-from-ai
 - news | The Japan Times | 2026-12-23 | Commuting returns to prepandemic levels, but outdoor activity declines, survey finds | https://www.japantimes.co.jp/news/2026/12/23/japan/commuting-outing-survey/
 - news | The Japan Times | 2026-12-23 | Thailand’s Gen Z led a protest wave. Then the streets went quiet. | https://www.japantimes.co.jp/news/2026/12/23/asia-pacific/politics/thailand-gen-z-protest/
 - news | The Japan Times | 2026-12-23 | Japanese Red Cross marks 100 years of lifesaving training | https://www.japantimes.co.jp/news/2026/12/23/japan/japanese-red-cross-100-years/

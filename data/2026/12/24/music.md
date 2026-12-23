@@ -1,4 +1,4 @@
-# music — 2026-12-24 (Tokyo) — 79 items
+# music — 2026-12-24 (Tokyo) — 92 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-23 | The best gifts for Music Producers under $100 | https://bedroomproducersblog.com/2026/12/23/the-best-gifts-for-music-producers-under-100/
@@ -45,6 +45,13 @@
 - news | KVR new plugins & apps | 2026-12-23 | Sinai Audio Orthrus | https://www.kvraudio.com/product/orthrus-by-sinai-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42977
 - news | KVR new plugins & apps | 2026-12-23 | Adrestia Audio Enyo Compressor | https://www.kvraudio.com/product/enyo-compressor-by-adrestia-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42978
 - news | KVR new plugins & apps | 2026-12-23 | Choke Software CHOKE CRUSH | https://www.kvraudio.com/product/choke-crush-by-choke-software?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42980
+- news | KVR new plugins & apps | 2026-12-23 | Alaudra Featherbreath | https://www.kvraudio.com/product/featherbreath-by-alaudra?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42981
+- news | KVR new plugins & apps | 2026-12-23 | Ashen ScaleLights | https://www.kvraudio.com/product/scalelights-by-ashen?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42982
+- news | KVR new plugins & apps | 2026-12-23 | B2K Vekt Ember | https://www.kvraudio.com/product/vekt-ember-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42983
+- news | KVR new plugins & apps | 2026-12-23 | Airshow Audio AVIONICS | https://www.kvraudio.com/product/avionics-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42985
+- news | KVR new plugins & apps | 2026-12-23 | Airshow Audio SUPERCRUISE | https://www.kvraudio.com/product/supercruise-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42986
+- news | KVR new plugins & apps | 2026-12-23 | Airshow Audio SCRAMJET | https://www.kvraudio.com/product/scramjet-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42987
+- news | KVR new plugins & apps | 2026-12-23 | Airshow Audio PRO SUITE | https://www.kvraudio.com/product/pro-suite-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42988
 - news | Music Business Worldwide | 2026-12-23 | Suno launches Spin, letting users reshape AI-generated songs with sliders instead of prompts | https://www.musicbusinessworldwide.com/suno-launches-spin-letting-users-reshape-ai-generated-songs-with-sliders-instead-of-prompts/
 - news | Music Business Worldwide | 2026-12-23 | Kanye West settles Trax Records lawsuit over house music sample on ‘Donda 2’ | https://www.musicbusinessworldwide.com/kanye-west-settles-trax-records-lawsuit-over-house-music-sample-on-donda-2/
 - news | Music Business Worldwide | 2026-12-23 | Chuck Schumer warns StubHub he’ll call in the FTC unless it drops new arbitration terms | https://www.musicbusinessworldwide.com/chuck-schumer-warns-stubhub-hell-call-in-the-ftc-unless-it-drops-new-arbitration-terms/
@@ -80,3 +87,9 @@
 - news | Rekkerd | 2026-12-23 | Loot Audio releases Exo-Tape infinite ambient tape & planetary radio receiver | https://rekkerd.org/loot-audio-releases-exo-tape-infinite-ambient-tape-planetary-radio-receiver/
 - news | Rekkerd | 2026-12-23 | XLN Audio Holiday Sale: Save up to 40% on plugins & expansions | https://rekkerd.org/xln-audio-creative-effects-instruments-plugins-bundles-expansions-sale/
 - news | Rekkerd | 2026-12-23 | Flash Sale: SoundMorph Hyper Thunder on sale for $29 USD | https://rekkerd.org/soundmorph-hyper-thunder-sound-library-on-sale/
+- news | Rekkerd | 2026-12-23 | KORG releases Pa5X Operating System 1.5.1 | https://rekkerd.org/korg-releases-pa5x-operating-system-1-5-1/
+- news | Rekkerd | 2026-12-23 | Zerodebug rebuilds touchAble Pro for Live 12, out now on iOS & Android | https://rekkerd.org/zerodebug-rebuilds-touchable-pro-for-live-12-out-now-on-ios-android/
+- news | Rekkerd | 2026-12-23 | Save up to 67% on UVI’s effect plugins | https://rekkerd.org/uvi-effects-sale-plugins-on-sale/
+- news | Rekkerd | 2026-12-23 | Proxima synthesizer by Synapse Audio on sale for $99 USD | https://rekkerd.org/proxima-synthesizer-by-synapse-audio-on-sale/
+- news | Rekkerd | 2026-12-23 | FREE: DustGlass digital delay plugin by Pointless Audio | https://rekkerd.org/free-dustglass-digital-delay-plugin-by-pointless-audio/
+- news | Synth Anatomy | 2026-12-23 | Surge XT 1.4.0: free flagship synth plugin gets a major feature update | https://synthanatomy.com/2026/12/surge-xt-1-4-0-free-flagship-synth-plugin-gets-a-major-feature-update.html

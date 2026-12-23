@@ -1,4 +1,4 @@
-# world — 2026-12-24 (Tokyo) — 112 items
+# world — 2026-12-24 (Tokyo) — 135 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-23 | First commercial flight departs from Rene Mouawad airport in Lebanon | https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss
@@ -36,6 +36,22 @@
 - news | Al Jazeera | 2026-12-23 | World’s richest man Elon Musk increases his wealth by $203bn in 2026 | https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026?traffic_source=rss
 - news | Al Jazeera | 2026-12-23 | England’s Ollie Robinson named cricket’s world number one Test bowler | https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler?traffic_source=rss
 - news | Al Jazeera | 2026-12-23 | The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests | https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Six killed in South Africa by lightning strike during football match | https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Cristiano Ronaldo goal helps Al-Nassr beat Al-Ahli to win Saudi Super Cup | https://www.aljazeera.com/sports/2026/12/23/cristiano-ronaldo-goal-helps-al-nassr-beat-al-ahli-to-win-saudi-super-cup?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Q&A: Cuba’s top diplomat in Washington discusses US threats | https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | US confirms death of Mahmood Habibi after more than four years missing | https://www.aljazeera.com/news/2026/12/23/us-confirms-death-of-mahmood-habibi-after-more-than-four-years-missing?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Dozens dead in second landslide to hit Peru in a week | https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Drone attacks target three oil tankers near Basra, Iraq halts oil exports | https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | ‘Toyflation’ hits Christmas gift prices in US | https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Is Iran’s influence in the Middle East waning? | https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire | https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Russia refuses to compromise ahead of Ukraine Christmas ceasefire | https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Record El Nino unleashes deadly South American floods ahead of holidays | https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Is Trump planning to invade Cuba? What we know | https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Beirut port blast: Are victims’ families closer to justice? | https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Borrowing to eat: How Yemeni families are surviving on credit | https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | International force to deploy to Gaza by February: Board of Peace official | https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | South Korean students protest ousting of Supreme Court chief justice | https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss
 - news | BBC World | 2026-12-23 | Dozens killed in second deadly mudslide in Peru in a week | https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-23 | Kenya declares itself free of Ebola after 42 days with no new cases | https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-23 | Anthropic's internal AI agents could cheat safety controls, report says | https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss
@@ -68,6 +84,8 @@
 - news | France 24 | 2026-12-23 | ‘He drew a machete’: Rising tensions in Bangladesh more than 2 years after revolution | https://www.france24.com/en/asia-pacific/20261223-he-drew-a-machete-rising-tensions-in-bangladesh-more-than-2-years-after-revolution
 - news | France 24 | 2026-12-23 | You have heard of Paris, but what about France's new third most populous city Toulouse? | https://www.france24.com/en/france/20261223-you-have-heard-of-paris-but-what-about-france-new-third-most-popular-city-toulouse
 - news | France 24 | 2026-12-23 | Spain's conservatives take control of new parliament with support from far right | https://www.france24.com/en/europe/20261223-spain-conservatives-take-control-of-new-parliament-with-support-from-far-right
+- news | France 24 | 2026-12-23 | UN gives final approval to Catherine Pollard as caretaker secretary-general | https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general
+- news | NPR World | 2026-12-23 | Did your holiday flight get delayed or canceled? Here's what to do first | https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips
 - news | NPR World | 2026-12-23 | Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump | https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump
 - news | NPR World | 2026-12-23 | Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel | https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel
 - news | New York Times World | 2026-12-23 | Syria’s Rich Diversity: A Source of Strength or Strife? | https://www.nytimes.com/2026/12/23/world/middleeast/syria-population-ethnic-religious-groups.html
@@ -83,6 +101,7 @@
 - news | New York Times World | 2026-12-23 | How Clint Eastwood’s ‘The Good, the Bad and the Ugly’ Put This Spanish Village on the Map | https://www.nytimes.com/2026/12/23/world/europe/spain-village-clint-eastwood.html
 - news | New York Times World | 2026-12-23 | As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward | https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html
 - news | New York Times World | 2026-12-23 | Prosecutors Drop Charges Against Author Whose Vampire Novel They Say Inspired a Murder | https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html
+- news | New York Times World | 2026-12-23 | 10 Historic Days | https://www.nytimes.com/2026/12/23/world/days-change-uae-crypto-clint-eastwood.html
 - news | The Guardian World | 2026-12-23 | China reportedly considering rare earth export ban after US curbs on AI chips | https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips
 - news | The Guardian World | 2026-12-23 | Eisenkot meeting shows Trump ready to move on from Netanyahu | https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel
 - news | The Guardian World | 2026-12-23 | Outcry as Mexican vampire author charged with inciting real-life murder | https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico
@@ -109,7 +128,11 @@
 - news | The Guardian World | 2026-12-23 | Former Labour aide sentenced for expenses fraud | https://www.theguardian.com/politics/2026/dec/23/former-labour-aide-sentenced-for-expenses
 - news | The Guardian World | 2026-12-23 | Labour MP Al Carns says thieves stole all his army medals in Dorset burglary | https://www.theguardian.com/uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset
 - news | The Guardian World | 2026-12-23 | SpaceX says it slowed Starlink in Ukraine over unauthorized drone use | https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use
+- news | The Guardian World | 2026-12-23 | Farage says tax authorities are ‘all over’ him, prompting fresh speculation of HMRC investigation | https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation
+- news | The Guardian World | 2026-12-23 | Trump administration blocked from deporting Somali immigrants admitted as refugees | https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump
+- official | UN News | 2026-12-22 | UN80: What’s changed, what’s next and why UN reform matters | https://news.un.org/feed/view/en/story/2026/12/1169052
 - official | UN News | 2026-12-23 | UN chief: ‘Choose peace’ as millions face war this holiday season | https://news.un.org/feed/view/en/story/2026/12/1169064
 - official | UN News | 2026-12-23 | Iran: Repression intensifies a year after protest crackdown | https://news.un.org/feed/view/en/story/2026/12/1169062
 - official | UN News | 2026-12-23 | Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs | https://news.un.org/feed/view/en/story/2026/12/1169061
 - official | UN News | 2026-12-23 | WHO congratulates Kenya on ending Ebola, but upholds need for vigilance | https://news.un.org/feed/view/en/story/2026/12/1169060
+- official | UN News | 2026-12-23 | UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General | https://news.un.org/feed/view/en/story/2026/12/1169065
