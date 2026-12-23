@@ -1,4 +1,4 @@
-# music — 2026-12-23 (Tokyo) — 102 items
+# music — 2026-12-23 (Tokyo) — 108 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-22 | Turn an eight-bar loop into a full track with riffle’s FREE browser studio | https://bedroomproducersblog.com/2026/12/22/riffle-music-studio/
@@ -14,6 +14,7 @@
 - news | Gearnews | 2026-12-22 | Schmidt Vi: On Sale With Free Gifts! | https://www.gearnews.com/schmidt-vi-synth/
 - news | Gearnews | 2026-12-23 | Low Hiss Systems eSPI Mini: A Portable SP-1200 for Less Than $1000?! | https://www.gearnews.com/low-hiss-systems-espi-mini-synth/
 - news | Gearnews | 2026-12-23 | The Best Synths for Beginners 2027: Buying Your First Synth | https://www.gearnews.com/the-best-synths-for-beginners-1/
+- news | Gearnews | 2026-12-23 | Stam Audio SA-414: A Clone of the Classic Studio Workhorse | https://www.gearnews.com/stam-audio-sa-414-studio/
 - news | KVR Audio effects news | 2026-12-21 | Neptune Atlantic Audio releases Plimsoll - free VU meter and gain staging plug-in for Windows (CLAP & VST3) | https://www.kvraudio.com/news/neptune-atlantic-audio-releases-plimsoll---free-vu-meter-and-gain-staging-plug-in-for-windows-clap-and-vst3-70751?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70751
 - news | KVR Audio effects news | 2026-12-22 | Kuusoutoshi Audio Holiday Sale: 30% off DrumUnveil, Reverveil and Zushin | https://www.kvraudio.com/news/kuusoutoshi-audio-holiday-sale-30-off-drumunveil-reverveil-and-zushin-70761?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70761
 - news | KVR Audio effects news | 2026-12-22 | Cableguys Winter Sale – Save Up To 78% | https://www.kvraudio.com/news/cableguys-winter-sale-save-up-to-78-70764?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70764
@@ -67,6 +68,11 @@
 - news | KVR new plugins & apps | 2026-12-22 | OnxAudio OnxPlayer | https://www.kvraudio.com/product/onxplayer-by-onxaudio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42942
 - news | KVR new plugins & apps | 2026-12-23 | Queen Sighs YM NIXIE VOX | https://www.kvraudio.com/product/ym-nixie-vox-by-queen-sighs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42952
 - news | KVR new plugins & apps | 2026-12-23 | EasyAudio EasyAudio Lite | https://www.kvraudio.com/product/easyaudio-lite-by-easyaudio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42953
+- news | KVR new plugins & apps | 2026-12-23 | Studio9 Plugins Grgrrich | https://www.kvraudio.com/product/grgrrich-by-studio9-plugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42954
+- news | KVR new plugins & apps | 2026-12-23 | Sacred Audio Stomp | https://www.kvraudio.com/product/stomp-by-sacred-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42955
+- news | KVR new plugins & apps | 2026-12-23 | Sacred Audio Snarium | https://www.kvraudio.com/product/snarium-by-sacred-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42956
+- news | KVR new plugins & apps | 2026-12-23 | Sacred Audio Sundial | https://www.kvraudio.com/product/sundial-by-sacred-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42957
+- news | KVR new plugins & apps | 2026-12-23 | Sacred Audio Forest | https://www.kvraudio.com/product/forest-by-sacred-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42958
 - news | MusicRadar | 2026-12-22 | “Is that worth going to court for $100,000 in legal fees?”: Christmas Wrapping writer has the hump | https://www.musicradar.com/artists/singers-songwriters/christmas-wrapping-writer-has-the-hump-with-gwen-stefani-over-shake-the-snow-globe
 - news | MusicRadar | 2026-12-22 | How Neil Young created his biggest hit – with love in his heart and an ache in his back | https://www.musicradar.com/artists/best-of-2026-neil-sat-in-the-control-room-and-played-it-we-looked-at-each-other-and-we-both-knew-it-was-a-number-one-record-it-was-incredible-how-neil-young-created-his-biggest-hit-with-love-in-his-heart-and-an-ache-in-his-back-clone
 - news | MusicRadar | 2026-12-22 | “We changed a bunch of the keys”: Linkin Park explain the adjustments that had to be made for Emily Armstrong | https://www.musicradar.com/artists/singers-songwriters/best-of-2026-we-changed-a-bunch-of-the-keys-a-bunch-of-times-to-try-to-find-what-was-comfortable-for-her-to-sing-it-linkin-park-explain-the-adjustments-that-had-to-be-made-for-new-vocalist-emily-armstrong-clone

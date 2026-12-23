@@ -1,4 +1,4 @@
-# world — 2026-12-23 (Tokyo) — 182 items
+# world — 2026-12-23 (Tokyo) — 192 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-22 | Death toll in Serbia blasts rises to 20 as Russia denies involvement | https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss
@@ -69,6 +69,9 @@
 - news | Al Jazeera | 2026-12-23 | Mexican fisherman says SpaceX is hurting his catch | https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch?traffic_source=rss
 - news | Al Jazeera | 2026-12-23 | US military kills two people in strike on alleged drug boat in Caribbean | https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss
 - news | Al Jazeera | 2026-12-23 | Afghan Taliban says 12 killed in Pakistani air strike | https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Qatar’s hedge against Hormuz, and the opportunity beyond it | https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Did Trump and Eisenkot strike a chord on Iran war in first meeting? | https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Christmas tree in Beirut’s Martyrs’ Square set ablaze | https://www.aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss
 - news | BBC Asia | 2026-12-22 | Source of Mers virus cases in China remains unexplained | https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-23 | UK renews calls for release of Jimmy Lai following reports of hospitalisation | https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-22 | Inside the fight to stop Ebola spreading in DR Congo | https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss
@@ -92,6 +95,7 @@
 - news | BBC World | 2026-12-23 | 'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic | https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-23 | No immediate plan for further military action in Iran, says Trump after Eisenkot meeting | https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-23 | Russian air strikes kill at least 10 in Ukraine on eve of Christmas ceasefire | https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-23 | Serbia's student movement finally agrees choice for PM two months after ousting Vučić | https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-22 | Gaza's Board of Peace ceasefire process stalls amid political deadlock | https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-22 | Can West fend off North Korea's cryptocurrency hackers? | https://www.dw.com/en/can-west-fend-off-north-korea-s-cryptocurrency-hackers/a-80277793?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-22 | Iran-US conflict: Will tensions escalate again in 2027? | https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-world-4025-rdf
@@ -100,6 +104,7 @@
 - news | DW World | 2026-12-22 | Christmas comes early for Spain's El Gordo lottery winners | https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-22 | Could Russia-Ukraine Christmas truce lead to a longer ceasefire? | https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-23 | Clint Eastwood, Oscar-winning director and actor, dies at 96 | https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-23 | Hollywood monument Clint Eastwood has died | https://www.dw.com/en/hollywood-monument-clint-eastwood-has-died/a-80283173?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-22 | US House approves chip export controls | https://www.france24.com/en/us-house-approves-chip-export-controls
 - news | France 24 | 2026-12-22 | The world's weirdest race: Run until only one remains | https://www.france24.com/en/the-world-s-weirdest-race-run-until-only-one-remains
 - news | France 24 | 2026-12-22 | Ecuador: Town buried in mud after flash flood | https://www.france24.com/en/video/20261222-ecuador-town-buried-in-mud-after-flash-flood
@@ -125,6 +130,7 @@
 - news | France 24 | 2026-12-23 | Clint Eastwood, a compassionate conservative who ditched Trump | https://www.france24.com/en/culture/20261223-eastwood-compassionate-conservative-who-ditched-trump
 - news | France 24 | 2026-12-23 | Argentina: Heavy sentences handed down in Diego Maradona death trial | https://www.france24.com/en/tv-shows/sports/20261223-argentina-heavy-sentences-handed-down-in-diego-maradona-death-trial
 - news | France 24 | 2026-12-23 | ‘Music heals; explosions kill’: Ukrainian soldier swaps front line for bartending at Kyiv raves | https://www.france24.com/en/europe/20261223-music-explosions-kill-ukrainian-soldier-front-line-bartending-kyiv-raves
+- news | France 24 | 2026-12-23 | Hezbollah supporters block roads in escalated anti-government protests in Beirut | https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut
 - news | NPR World | 2026-12-22 | 119th Congress comes to a close. And, Trump aims to expand federal childcare program | https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents
 - news | NPR World | 2026-12-22 | Australia says criminal groups, not state actors, are behind a wave of cyberattacks | https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks
 - news | NPR World | 2026-12-22 | North Korean leader Kim calls for further expansion of nuclear forces in 2027 | https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027
@@ -178,6 +184,10 @@
 - news | The Guardian World | 2026-12-23 | Survivors of England’s forced adoption scandal launch charity to ensure it is not forgotten | https://www.theguardian.com/society/2026/dec/23/survivors-of-englands-forced-adoption-scandal-launch-charity-to-ensure-it-is-not-forgotten
 - news | The Guardian World | 2026-12-23 | A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics | https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics
 - news | The Guardian World | 2026-12-23 | Demand for medical cannabis is soaring – could it soon be available on NHS? | https://www.theguardian.com/society/2026/dec/23/gps-prescribe-medical-cannabis-oils-gummies-nhs
+- news | The Guardian World | 2026-12-23 | UK’s north-south house price divide ‘narrowest for 15 years’, data shows | https://www.theguardian.com/business/2026/dec/23/uk-north-south-house-price-divide-data
+- news | The Guardian World | 2026-12-23 | Samaritans angers volunteers with plan to close music festival service | https://www.theguardian.com/society/2026/dec/23/samaritans-angers-volunteers-with-plan-to-close-music-festival-service
+- news | The Guardian World | 2026-12-23 | ‘Feisty little things’: chiffchaffs adapt to warmer winters – by moving to Scotland | https://www.theguardian.com/environment/2026/dec/23/chiffchaffs-scotland-warmer-winters-climate-crisis
+- news | The Guardian World | 2026-12-23 | New Zealand mayor vows to stop drinking at events after threatening journalist | https://www.theguardian.com/world/2026/dec/23/new-zealand-mayor-auckland-wayne-brown-stop-drinking-threatening-journalist
 - official | UN News | 2026-12-22 | Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN | https://news.un.org/feed/view/en/story/2026/12/1169046
 - official | UN News | 2026-12-22 | As super El Niño peaks, impact will last through 2027 | https://news.un.org/feed/view/en/story/2026/12/1169045
 - official | UN News | 2026-12-22 | World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted | https://news.un.org/feed/view/en/story/2026/12/1169058

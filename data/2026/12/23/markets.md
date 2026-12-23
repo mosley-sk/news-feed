@@ -1,4 +1,4 @@
-# markets — 2026-12-23 (Tokyo) — 69 items
+# markets — 2026-12-23 (Tokyo) — 70 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-22 | OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027 | https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html
@@ -70,3 +70,4 @@
 - news | WSJ Markets | 2026-12-23 | Singapore Dollar Consolidates Amid Pre-Holiday-Thinned Trading | https://www.wsj.com/finance/currencies/asian-currencies-consolidate-ahead-of-major-u-s-data-bb279c9a?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-23 | Wall Street Is Making More Money Than Ever on an Asian Stock Boom | https://www.wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-23 | Asian Stocks Mixed as Trump Expresses Skepticism on Chip Restrictions | https://www.wsj.com/finance/stocks/asian-stocks-mixed-as-trump-expresses-skepticism-on-chip-restrictions-2bdadd9d?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-23 | Treasurys Steady, European Bond Yields Mostly Higher Ahead of U.S. Data | https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a?mod=rss_markets_main

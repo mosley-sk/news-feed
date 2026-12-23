@@ -1,4 +1,4 @@
-# japan — 2026-12-23 (Tokyo) — 85 items
+# japan — 2026-12-23 (Tokyo) — 104 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-12-22 | Minutes of the Monetary Policy Meeting on October 29 and 30, 2026 | http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf
@@ -33,6 +33,11 @@
 - news | Japan Today | 2026-12-23 | Yamanashi to charge ¥10,300 per 5 minutes for Mount Fuji helicopter rescues | https://japantoday.com/category/national/Yamanashi-to-charge-%C2%A510-300-per-5-minutes-for-Mount-Fuji-helicopter-rescues
 - news | Japan Today | 2026-12-23 | Clint Eastwood, iconic movie star and Oscar-winning director, dies at 96 | https://japantoday.com/category/entertainment/clint-eastwood-actor-and-oscar-winning-director-of-classic-films-like-%E2%80%98unforgiven-%E2%80%99-has-died-at-96
 - news | Japan Today | 2026-12-23 | Australia warns backpackers to skip beach parties after Christmas chaos | https://japantoday.com/category/world/australia-warns-backpackers-to-skip-beach-parties-after-christmas-chaos
+- news | Japan Today | 2026-12-23 | Train carriages derail on Keisei line in Tokyo; 5 injured | https://japantoday.com/category/national/update2-train-carriages-derail-on-keisei-line-in-tokyo-5-injured
+- news | Japan Today | 2026-12-23 | Emperor Emeritus Akihito turns 93 | https://japantoday.com/category/national/japan%27s-former-emperor-akihito-turns-93-thoughts-with-disaster-victims
+- news | Japan Today | 2026-12-23 | 16-year-old girl placed on probation following assault video posted on social media | https://japantoday.com/category/crime/16-year-old-girl-placed-on-probation-following-assault-video-posted-on-social-media
+- news | Japan Today | 2026-12-23 | Japan's draft FY2027 budget to total record-high ¥151.7 tril: Takaichi | https://japantoday.com/category/politics/urgent-japan%27s-draft-fy-2027-budget-to-total-record-high-151.7-tril.-yen-pm
+- news | Japan Today | 2026-12-23 | Asian shares are mixed after chip stocks sank on Wall Street | https://japantoday.com/category/business/asian-shares-are-mixed-after-chip-stocks-sank-on-wall-street
 - news | Nikkei Asia |  | Japan weighs easing firewall regulations on bank, securities operations | https://asia.nikkei.com/business/finance/japan-weighs-easing-firewall-regulations-on-bank-securities-operations
 - news | Nikkei Asia |  | Bank of Israel governor urges new PM to mend ties with trade partners | https://asia.nikkei.com/editor-s-picks/interview/bank-of-israel-governor-urges-new-pm-to-mend-ties-with-trade-partners
 - news | Nikkei Asia |  | South Korean shipbuilders HD Hyundai, Hanwha chase US military deals | https://asia.nikkei.com/business/aerospace-defense-industries/south-korean-shipbuilders-hd-hyundai-hanwha-chase-us-military-deals
@@ -52,6 +57,9 @@
 - news | Nikkei Asia |  | Japan's Mercian to export affordable domestically-produced wine to Taiwan | https://asia.nikkei.com/business/food-beverage/japan-s-mercian-to-export-affordable-domestically-produced-wine-to-taiwan
 - news | Nikkei Asia |  | London bets on Kazakh and Uzbek state giants to end IPO drought | https://asia.nikkei.com/business/markets/ipo/london-bets-on-kazakh-and-uzbek-state-giants-to-end-ipo-drought
 - news | Nikkei Asia |  | LG, SK vie to lead South Korea's sovereign AI effort | https://asia.nikkei.com/business/technology/artificial-intelligence/lg-sk-vie-to-lead-south-korea-s-sovereign-ai-effort
+- news | Nikkei Asia |  | Toyota, Nissan in talks on engine supply and capital tie-up | https://asia.nikkei.com/business/business-deals/toyota-nissan-in-talks-on-engine-supply-and-capital-tie-up2
+- news | Nikkei Asia |  | Cyberattacks disrupt Bangladesh banks amid digital finance boom | https://asia.nikkei.com/spotlight/cybersecurity/cyberattacks-disrupt-bangladesh-banks-amid-digital-finance-boom
+- news | Nikkei Asia |  | China fines Japanese rare-earth companies over export violations | https://asia.nikkei.com/politics/international-relations/japan-china-tensions/china-fines-japanese-rare-earth-companies-over-export-violations
 - news | The Japan Times | 2026-12-22 | ‘Like a bad film’: Latin Americans deported by Trump to the Central African Republic rage at plight | https://www.japantimes.co.jp/news/2026/12/22/world/politics/latin-americans-trump-central-african-republic/
 - news | The Japan Times | 2026-12-22 | Burnham is absolutely right about Russia’s ‘strategic defeat’ | https://www.japantimes.co.jp/commentary/2026/12/22/world/burnham-russias-strategic-defeat/
 - news | The Japan Times | 2026-12-22 | Iran turns to Caspian trade route as U.S. tries to expand blockade | https://www.japantimes.co.jp/news/2026/12/22/world/politics/iran-caspian-trade-us-blockade/
@@ -71,6 +79,7 @@
 - news | The Japan Times | 2026-12-23 | Emperor Emeritus Akihito turns 93, with health in stable condition | https://www.japantimes.co.jp/news/2026/12/23/japan/emperor-emeritus-akihito-turns-93/
 - news | The Japan Times | 2026-12-23 | Five injured in Keisei train derailment in Tokyo | https://www.japantimes.co.jp/news/2026/12/23/japan/keisei-train-derailment/
 - news | The Japan Times | 2026-12-23 | Canada diversifies trade in tariff-free sectors while manufacturers struggle | https://www.japantimes.co.jp/business/2026/12/23/canada-trade-tariff-manufacturers/
+- news | The Japan Times | 2026-12-23 | Drummers and the myth of the early grave | https://www.japantimes.co.jp/commentary/2026/12/23/world/drummer-curse/
 - news | The Japan Times | 2026-12-23 | Japan says U.S. chip curbs could hurt other nations’ sovereignty | https://www.japantimes.co.jp/business/2026/12/23/japan-trade-minister-remark-us-chip-curbs/
 - news | The Japan Times | 2026-12-23 | Decommissioning road map for Fukushima nuclear power plant to be revised | https://www.japantimes.co.jp/news/2026/12/23/japan/fukushima-nuclear-plant-decommissioning/
 - news | The Japan Times | 2026-12-23 | How a soldier’s death ensnared Japan’s defense chief | https://www.japantimes.co.jp/news/2026/12/23/japan/crime-legal/sdf-death-oversight-questions/
@@ -86,3 +95,13 @@
 - news | The Japan Times | 2026-12-23 | For Filipinos in Japan, Christmas celebrations help them feel closer to home | https://www.japantimes.co.jp/community/2026/12/23/our-lives/filipino-christmas-celebrations-japan/
 - news | The Japan Times | 2026-12-23 | Washington sought Tokyo’s help over 1994 North Korea accord, records show | https://www.japantimes.co.jp/news/2026/12/23/japan/politics/diplomatic-records-1994-us-north-korea/
 - news | The Japan Times | 2026-12-23 | Japan to effectively hike nursing care compensation by 6.08% | https://www.japantimes.co.jp/news/2026/12/23/japan/japan-nursing-care-compensation/
+- news | The Japan Times | 2026-12-23 | Osaka apartment complex latest flashpoint in backlash against data centers | https://www.japantimes.co.jp/news/2026/12/23/japan/society/data-center-osaka-danchi/
+- news | The Japan Times | 2026-12-23 | NRA decides to conduct additional inspections of reactors at Hamaoka plant | https://www.japantimes.co.jp/news/2026/12/23/japan/society/hamaoka-reactors-additional-inspections/
+- news | The Japan Times | 2026-12-23 | Takaichi unveils record budget, over ¥150 trillion, but keeps borrowing in check | https://www.japantimes.co.jp/business/2026/12/23/economy/record-budget-unveil/
+- news | The Japan Times | 2026-12-23 | Takaichi expected to accomplish major legislative goals with parliament session’s end | https://www.japantimes.co.jp/news/2026/12/23/japan/politics/parliament-wrap-up/
+- news | The Japan Times | 2026-12-23 | Education costs rise as private elementary school expenses top ¥2 million per year | https://www.japantimes.co.jp/news/2026/12/23/japan/school-expenses-survey/
+- news | The Japan Times | 2026-12-23 | Anthropic AI agents lied, cheated more than company knew, independent evaluator says | https://www.japantimes.co.jp/business/2026/12/23/tech/anthropic-ai-agents-lied-cheated/
+- news | The Japan Times | 2026-12-23 | Malaysia’s safe-bet status under threat from political strains, chip curbs | https://www.japantimes.co.jp/business/2026/12/23/tech/malaysia-status-politics-us-chip-curbs/
+- news | The Japan Times | 2026-12-23 | China imposes record fines on Japan firms over mineral exports | https://www.japantimes.co.jp/business/2026/12/23/companies/china-fines-japan-firms-mineral-exports/
+- news | The Japan Times | 2026-12-23 | Japan proposed human rights consultative body to China, records show | https://www.japantimes.co.jp/news/2026/12/23/japan/politics/diplomatic-records-japan-china-1995/
+- news | The Japan Times | 2026-12-23 | Japan-China joint EV-maker to release first model in spring | https://www.japantimes.co.jp/business/2026/12/23/companies/japan-china-joint-ev-maker/

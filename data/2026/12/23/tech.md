@@ -1,4 +1,4 @@
-# tech — 2026-12-23 (Tokyo) — 177 items
+# tech — 2026-12-23 (Tokyo) — 178 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-22 | Please Stop Talking to Me with AI | https://www.404media.co/please-stop-talking-to-me-with-ai/
@@ -88,6 +88,7 @@
 - news | Techmeme | 2026-12-23 | Anthropic says its OSS Scanner initiative has enrolled 594 open-source projects and sent 85,077 vulnerability reports, with maintainers patching 21,337 issues (Anthropic) | https://www.techmeme.com/261223/p1#a261223p1
 - news | Techmeme | 2026-12-23 | Researchers detail a campaign using 8,000+ malicious AI coding skills to deliver a Windows infostealer, with some pushed to the top of skills.sh's "Hot" list (JFrog Security Research) | https://www.techmeme.com/261223/p2#a261223p2
 - news | Techmeme | 2026-12-23 | Analysis: 115 global life sciences equipment makers gained ~$270B in market value from early April to mid-December as investors bet on an AI drug discovery boom (Financial Times) | https://www.techmeme.com/261223/p3#a261223p3
+- news | Techmeme | 2026-12-23 | Q&A with Physical Intelligence co-founder Sergey Levine on robots learning from real-world outcomes and not just from simulations, continual learning, and more (Dwarkesh Patel/Dwarkesh Podcast) | https://www.techmeme.com/261223/p4#a261223p4
 - news | The Register | 2026-12-22 | Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack | https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108
 - news | The Register | 2026-12-22 | SpaceX launches Starship and catches a Super Heavy Booster | https://www.theregister.com/science/2026/12/22/spacex-launches-starship-and-catches-a-super-heavy-booster/5318101
 - news | The Register | 2026-12-22 | Apple wraps up another iPhone zero-day just in time for Christmas | https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126
