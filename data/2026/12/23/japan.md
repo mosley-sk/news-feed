@@ -1,4 +1,4 @@
-# japan — 2026-12-23 (Tokyo) — 43 items
+# japan — 2026-12-23 (Tokyo) — 85 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-12-22 | Minutes of the Monetary Policy Meeting on October 29 and 30, 2026 | http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf
@@ -29,6 +29,10 @@
 - news | Japan Today | 2026-12-22 | SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability | https://japantoday.com/category/world/spacex-scores-its-first-double-catch-of-starship-in-elon-musk%27s-drive-for-full-rocket-reusability
 - news | Japan Today | 2026-12-22 | Trump says his foundation buying Red Cross HQ for White House annex | https://japantoday.com/category/world/trump-says-his-foundation-buying-red-cross-hq-for-white-house-annex
 - news | Japan Today | 2026-12-22 | What does NBA expansion look like, including what are the team names, when and where they will play | https://japantoday.com/category/sports/what-does-nba-expansion-look-like-including-what-are-the-team-names-when-and-where-they-will-play
+- news | Japan Today | 2026-12-23 | Trump backs Israel against Hamas; expects Israeli pullback from Syria | https://japantoday.com/category/world/trump-backs-israel-against-hamas-expects-israeli-pullback-from-syria
+- news | Japan Today | 2026-12-23 | Yamanashi to charge ¥10,300 per 5 minutes for Mount Fuji helicopter rescues | https://japantoday.com/category/national/Yamanashi-to-charge-%C2%A510-300-per-5-minutes-for-Mount-Fuji-helicopter-rescues
+- news | Japan Today | 2026-12-23 | Clint Eastwood, iconic movie star and Oscar-winning director, dies at 96 | https://japantoday.com/category/entertainment/clint-eastwood-actor-and-oscar-winning-director-of-classic-films-like-%E2%80%98unforgiven-%E2%80%99-has-died-at-96
+- news | Japan Today | 2026-12-23 | Australia warns backpackers to skip beach parties after Christmas chaos | https://japantoday.com/category/world/australia-warns-backpackers-to-skip-beach-parties-after-christmas-chaos
 - news | Nikkei Asia |  | Japan weighs easing firewall regulations on bank, securities operations | https://asia.nikkei.com/business/finance/japan-weighs-easing-firewall-regulations-on-bank-securities-operations
 - news | Nikkei Asia |  | Bank of Israel governor urges new PM to mend ties with trade partners | https://asia.nikkei.com/editor-s-picks/interview/bank-of-israel-governor-urges-new-pm-to-mend-ties-with-trade-partners
 - news | Nikkei Asia |  | South Korean shipbuilders HD Hyundai, Hanwha chase US military deals | https://asia.nikkei.com/business/aerospace-defense-industries/south-korean-shipbuilders-hd-hyundai-hanwha-chase-us-military-deals
@@ -40,7 +44,45 @@
 - news | Nikkei Asia |  | Pokemon's battle in India: 'Gotta catch' more than just superfans | https://asia.nikkei.com/business/business-asia/pokemon-s-battle-in-india-gotta-catch-more-than-just-superfans
 - news | Nikkei Asia |  | 7-Eleven's Japanese owner bets big on North American turnaround | https://asia.nikkei.com/business/retail/7-eleven-s-japanese-owner-bets-big-on-north-american-turnaround
 - news | Nikkei Asia |  | Japan's new security policy aims to sustain society through long crisis | https://asia.nikkei.com/opinion/japan-s-new-security-policy-aims-to-sustain-society-through-long-crisis
+- news | Nikkei Asia |  | China to fine Japanese rare-earth companies over export violations | https://asia.nikkei.com/politics/international-relations/japan-china-tensions/china-to-fine-japanese-rare-earth-companies-over-export-violations
+- news | Nikkei Asia |  | Japan's fiscal 2027 budget to jump a quarter to record $938bn | https://asia.nikkei.com/economy/japan-s-fiscal-2027-budget-to-jump-a-quarter-to-record-938bn
+- news | Nikkei Asia |  | Jimmy Lai hospitalization reports put jailed Hong Kong mogul back in focus | https://asia.nikkei.com/spotlight/hong-kong-security-law/jimmy-lai-hospitalization-reports-put-jailed-hong-kong-mogul-back-in-focus
+- news | Nikkei Asia |  | Singapore's DBS targets China, Philippines in wealth management push | https://asia.nikkei.com/business/markets/wealth-management/singapore-s-dbs-targets-china-philippines-in-wealth-management-push
+- news | Nikkei Asia |  | South Korean government says central bank to leave Seoul | https://asia.nikkei.com/economy/central-banks/south-korean-government-says-central-bank-to-leave-seoul
+- news | Nikkei Asia |  | Japan's Mercian to export affordable domestically-produced wine to Taiwan | https://asia.nikkei.com/business/food-beverage/japan-s-mercian-to-export-affordable-domestically-produced-wine-to-taiwan
+- news | Nikkei Asia |  | London bets on Kazakh and Uzbek state giants to end IPO drought | https://asia.nikkei.com/business/markets/ipo/london-bets-on-kazakh-and-uzbek-state-giants-to-end-ipo-drought
+- news | Nikkei Asia |  | LG, SK vie to lead South Korea's sovereign AI effort | https://asia.nikkei.com/business/technology/artificial-intelligence/lg-sk-vie-to-lead-south-korea-s-sovereign-ai-effort
 - news | The Japan Times | 2026-12-22 | ‘Like a bad film’: Latin Americans deported by Trump to the Central African Republic rage at plight | https://www.japantimes.co.jp/news/2026/12/22/world/politics/latin-americans-trump-central-african-republic/
 - news | The Japan Times | 2026-12-22 | Burnham is absolutely right about Russia’s ‘strategic defeat’ | https://www.japantimes.co.jp/commentary/2026/12/22/world/burnham-russias-strategic-defeat/
 - news | The Japan Times | 2026-12-22 | Iran turns to Caspian trade route as U.S. tries to expand blockade | https://www.japantimes.co.jp/news/2026/12/22/world/politics/iran-caspian-trade-us-blockade/
 - news | The Japan Times | 2026-12-22 | Trump’s ‘energy dominance’ doctrine clashes with reality | https://www.japantimes.co.jp/commentary/2026/12/22/world/trumps-energy-dominance-doctrine/
+- news | The Japan Times | 2026-12-23 | Trump and Israel’s new leader begin talks, opening new chapter in ties | https://www.japantimes.co.jp/news/2026/12/23/world/trump-eisenkot-israel-leader-talks/
+- news | The Japan Times | 2026-12-23 | Trump cornered over chip curbs that risk global blowback | https://www.japantimes.co.jp/business/2026/12/23/tech/trump-chip-curbs-global-blowback/
+- news | The Japan Times | 2026-12-23 | California towns face an unthinkable move away from the wave-battered coast | https://www.japantimes.co.jp/environment/2026/12/23/california-towns-move-waves-coast/
+- news | The Japan Times | 2026-12-23 | NBA arrival seals Las Vegas as new sports capital | https://www.japantimes.co.jp/sports/2026/12/23/basketball/nba/nba-approves-las-vegas-team/
+- news | The Japan Times | 2026-12-23 | China’s scrappy AI industry rewires for a world without Nvidia chips | https://www.japantimes.co.jp/business/2026/12/23/tech/china-ai-industry-without-nvidia/
+- news | The Japan Times | 2026-12-23 | Bereaved families work to pass on history of school struck by 2011 tsunami | https://www.japantimes.co.jp/news/2026/12/23/japan/society/miyagi-elementary-school-disaster/
+- news | The Japan Times | 2026-12-23 | Mexican and Venezuelan leagues to allow MLB players in 2027 | https://www.japantimes.co.jp/sports/2026/12/23/baseball/mlb/mexico-venezuela-mlb-lockout/
+- news | The Japan Times | 2026-12-23 | South Korea to unveil financial institutions for relocation from Seoul | https://www.japantimes.co.jp/news/2026/12/23/asia-pacific/politics/korea-financial-relocation-seoul/
+- news | The Japan Times | 2026-12-23 | Cycling Japan’s 47 prefectures, one record shop at a time | https://www.japantimes.co.jp/culture/2026/12/23/books/ian-martin-music-book/
+- news | The Japan Times | 2026-12-23 | Chinese satellite weapon test marks ‘Sputnik moment’ in new space race | https://www.japantimes.co.jp/news/2026/12/23/asia-pacific/chinese-satellite-weapon-sputnik/
+- news | The Japan Times | 2026-12-23 | Trump plans to use Red Cross site for White House offices | https://www.japantimes.co.jp/news/2026/12/23/world/politics/trump-red-cross-white-house/
+- news | The Japan Times | 2026-12-23 | Clint Eastwood, film actor and Oscar-winning director, dies at 96 | https://www.japantimes.co.jp/culture/2026/12/23/film/clint-eastwood-death/
+- news | The Japan Times | 2026-12-23 | Emperor Emeritus Akihito turns 93, with health in stable condition | https://www.japantimes.co.jp/news/2026/12/23/japan/emperor-emeritus-akihito-turns-93/
+- news | The Japan Times | 2026-12-23 | Five injured in Keisei train derailment in Tokyo | https://www.japantimes.co.jp/news/2026/12/23/japan/keisei-train-derailment/
+- news | The Japan Times | 2026-12-23 | Canada diversifies trade in tariff-free sectors while manufacturers struggle | https://www.japantimes.co.jp/business/2026/12/23/canada-trade-tariff-manufacturers/
+- news | The Japan Times | 2026-12-23 | Japan says U.S. chip curbs could hurt other nations’ sovereignty | https://www.japantimes.co.jp/business/2026/12/23/japan-trade-minister-remark-us-chip-curbs/
+- news | The Japan Times | 2026-12-23 | Decommissioning road map for Fukushima nuclear power plant to be revised | https://www.japantimes.co.jp/news/2026/12/23/japan/fukushima-nuclear-plant-decommissioning/
+- news | The Japan Times | 2026-12-23 | How a soldier’s death ensnared Japan’s defense chief | https://www.japantimes.co.jp/news/2026/12/23/japan/crime-legal/sdf-death-oversight-questions/
+- news | The Japan Times | 2026-12-23 | Honda says it will end existing joint projects with GM | https://www.japantimes.co.jp/business/2026/12/23/companies/honda-gm-partnership-ends/
+- news | The Japan Times | 2026-12-23 | ICC names Japan and 10 other countries to new group for contacting nonmembers | https://www.japantimes.co.jp/news/2026/12/23/japan/politics/icc-dialogue-group/
+- news | The Japan Times | 2026-12-23 | Mizuho to form Japan buyout loan fund as deal boom persists | https://www.japantimes.co.jp/business/2026/12/23/companies/mizuho-buyout-loan-fund/
+- news | The Japan Times | 2026-12-23 | Businesses urged to take cybersecurity precautions ahead of long New Year’s holiday | https://www.japantimes.co.jp/news/2026/12/23/japan/japan-new-years-cyberattacks-businesses/
+- news | The Japan Times | 2026-12-23 | Saitama Sakae’s sumo talent pipeline shows no signs of slowing | https://www.japantimes.co.jp/sports/2026/12/23/sumo/saitama-sakae-pro-sumo-prospects/
+- news | The Japan Times | 2026-12-23 | Japan’s Santillan banned for seven years for taking banned substance | https://www.japantimes.co.jp/sports/2026/12/23/tennis/akira-santillan-ban-itia/
+- news | The Japan Times | 2026-12-23 | Mexico aims to keep Taiwan servers from inflating its U.S. trade surplus | https://www.japantimes.co.jp/news/2026/12/23/world/politics/mexico-taiwan-servers-us-trade/
+- news | The Japan Times | 2026-12-23 | Europe bets on factory know-how in AI robot race against U.S. and China | https://www.japantimes.co.jp/business/2026/12/23/tech/europe-factory-ai-robot-us-china/
+- news | The Japan Times | 2026-12-23 | Toyota sets 2027 global production target at 10 million cars | https://www.japantimes.co.jp/business/2026/12/23/companies/toyota-global-production-target/
+- news | The Japan Times | 2026-12-23 | For Filipinos in Japan, Christmas celebrations help them feel closer to home | https://www.japantimes.co.jp/community/2026/12/23/our-lives/filipino-christmas-celebrations-japan/
+- news | The Japan Times | 2026-12-23 | Washington sought Tokyo’s help over 1994 North Korea accord, records show | https://www.japantimes.co.jp/news/2026/12/23/japan/politics/diplomatic-records-1994-us-north-korea/
+- news | The Japan Times | 2026-12-23 | Japan to effectively hike nursing care compensation by 6.08% | https://www.japantimes.co.jp/news/2026/12/23/japan/japan-nursing-care-compensation/

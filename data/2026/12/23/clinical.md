@@ -1,4 +1,4 @@
-# clinical — 2026-12-23 (Tokyo) — 42 items
+# clinical — 2026-12-23 (Tokyo) — 43 items
 # kind | source | published | title | link
 
 - institute | Cochrane | 2026-12-21 | Brazil recommends skin-to-skin contact after birth following Cochrane review | https://www.cochrane.org/about-us/news/brazil-recommends-skin-skin-contact-after-birth-following-cochrane-review
@@ -42,4 +42,5 @@
 - journal | JAMA | 2026-12-22 | Incorrect Affiliation | https://jamanetwork.com/journals/jama/fullarticle/2855714
 - journal | JAMA | 2026-12-22 | Individualized Cardiac Index–Guided Hemodynamic Therapy in High-Risk Patients | https://jamanetwork.com/journals/jama/fullarticle/2855713
 - journal | JAMA | 2026-12-22 | Individualized Cardiac Index–Guided Hemodynamic Therapy in High-Risk Patients Undergoing Elective Major Abdominal Surgery Research Summary | https://jamanetwork.com/journals/jama/fullarticle/2855712
+- news | Retraction Watch | 2026-12-22 | How did 11 authors of a study become 11 different people? | https://retractionwatch.com/2026/12/22/environmental-research-elsevier-authorship-changes/
 - blog | Science-Based Medicine | 2026-12-22 | The MAHA Amnesia Project: Dr. Marty Makary and Vaping | https://sciencebasedmedicine.org/the-maha-amnesia-project-dr-marty-makary-and-vaping/?utm_source=rss&utm_medium=rss&utm_campaign=the-maha-amnesia-project-dr-marty-makary-and-vaping

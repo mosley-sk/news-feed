@@ -1,4 +1,4 @@
-# film — 2026-12-23 (Tokyo) — 31 items
+# film — 2026-12-23 (Tokyo) — 56 items
 # kind | source | published | title | link
 
 - news | IndieWire | 2026-12-22 | ‘Jumanji: Open World’ Review: It’s Game Over for This Creatively Uninspired Action-Comedy Series | https://www.indiewire.com/criticism/movies/jumanji-open-world-movie-review-1235238570/
@@ -10,8 +10,13 @@
 - news | IndieWire | 2026-12-22 | Box Office: ‘Avengers: Doomsday’ Ties ‘Spider-Man: Brand New Day’ as Second-Fastest Film to Cross $1 Billion | https://www.indiewire.com/news/box-office/box-office-avengers-doomsday-second-fastest-film-to-cross-1-billion-1235238675/
 - news | IndieWire | 2026-12-22 | Georgia Built Its Film Industry on Tax Credits. Can Those Same Incentives Keep AI From Taking It Apart? | https://www.indiewire.com/features/interviews/georgia-film-tax-credit-protect-workers-from-ai-1235238526/
 - news | IndieWire | 2026-12-22 | Is ‘Harry Potter’ Arriving Just as TV Is Getting Over Its Big-Screen Identity Crisis? | https://www.indiewire.com/features/commentary/harry-potter-premiere-tv-movie-crisis-mcu-rings-of-power-1235238063/
+- news | IndieWire | 2026-12-22 | ‘Artificial’ Screenwriter Simon Rich on AI: ‘We Can’t Stop the Storm. The Storm’s Already Here’ | https://www.indiewire.com/awards/consider-this/artificial-screenwriter-simon-rich-compares-oppenheimer-1235238745/
+- news | IndieWire | 2026-12-23 | Movies Are Back: Domestic Box Office Tops $10 Billion for First Time Since COVID | https://www.indiewire.com/news/box-office/domestic-box-office-surpasses-10-billion-since-2019-1235236396/
+- news | IndieWire | 2026-12-23 | Clint Eastwood, Acting Icon and Oscar-Winning Director, Dead at 96 | https://www.indiewire.com/features/general/clint-eastwood-dead-1202230895/
+- news | IndieWire | 2026-12-23 | Clint Eastwood Dies: Steven Spielberg, Arnold Schwarzenegger, James Gunn, and Viola Davis Honor Screen Legend | https://www.indiewire.com/news/breaking-news/clint-eastwood-dies-steven-spielberg-arnold-schwarzenegger-viola-davis-reactions-1235238790/
 - news | RogerEbert.com reviews | 2026-12-22 | The Power of the Coach Is An Illusion: Michael Shannon on “Mr. Irrelevant” | https://www.rogerebert.com/interviews/mr-irrelevant-michael-shannon-interview
 - news | RogerEbert.com reviews | 2026-12-22 | The Great Craft of 2026, Part One | https://www.rogerebert.com/features/the-great-craft-of-2026-part-one
+- news | RogerEbert.com reviews | 2026-12-23 | A Man’s Gotta Know His Limitations: Clint Eastwood (1930-2026) | https://www.rogerebert.com/tributes/clint-eastwood-tribute
 - news | The Hollywood Reporter | 2026-12-22 | The 42 Most Powerful People in Podcasting | https://www.hollywoodreporter.com/lists/most-powerful-people-podcasting-2026/
 - news | The Hollywood Reporter | 2026-12-22 | How Soccer Legend Gary Lineker Scored a Podcasting Empire | https://www.hollywoodreporter.com/business/digital/the-rest-is-history-goalhanger-podcast-gary-lineker-uk-show-1236757075/
 - news | The Hollywood Reporter | 2026-12-22 | The Black Film Critics Circle Names ‘The Odyssey’ Best Film of 2026 | https://www.hollywoodreporter.com/movies/movie-news/2026-black-film-critics-circle-awards-winners-1236781766/
@@ -22,6 +27,16 @@
 - news | The Hollywood Reporter | 2026-12-22 | ‘Nobody Wants This’ Star Tovah Feldshuh Says Hollywood Pro-Israel Supporters Are on “Right Side of History” | https://www.hollywoodreporter.com/news/general-news/nobody-wants-this-tovah-feldshuh-pro-israel-hollywood-1236782267/
 - news | The Hollywood Reporter | 2026-12-22 | Hoon Lee Didn’t Have an Agent or Manager. Then He Got an Audition for ‘East of Eden’ | https://www.hollywoodreporter.com/tv/tv-features/hoon-lee-east-of-eden-golden-globes-interview-1236782243/
 - news | The Hollywood Reporter | 2026-12-22 | Taylor Sheridan Refuses to Attend His Own L.A. Premieres Over City’s “Corrupting” Nature | https://www.hollywoodreporter.com/tv/tv-news/taylor-sheridan-interview-premieres-scripts-1236782419/
+- news | The Hollywood Reporter | 2026-12-22 | With ‘You Can See Everything,’ ‘Dune 3,’ ‘Tony’ and More, Canadian Directors Had a Busy 2026 | https://www.hollywoodreporter.com/movies/movie-features/best-canadian-directed-films-2026-1236780023/
+- news | The Hollywood Reporter | 2026-12-22 | ‘The Gilded Age’ Star Kelley Curran Plays Taylor Swift to Prep for Carrie Coon Scenes | https://www.hollywoodreporter.com/tv/tv-news/gilded-age-kelley-curran-taylor-swift-scenes-carrie-coon-1236782522/
+- news | The Hollywood Reporter | 2026-12-22 | Prime Video’s Digital Deals Week Drops Prices on Dozens of Streaming Subscriptions | https://www.hollywoodreporter.com/lifestyle/shopping/prime-video-digital-deals-week-2026-27-streaming-discounts-1236782596/
+- news | The Hollywood Reporter | 2026-12-23 | Domestic Box Office Crosses $10B in First Since 2019 | https://www.hollywoodreporter.com/movies/movie-news/domestic-2026-box-office-10-billion-spider-man-doomsday-1236782584/
+- news | The Hollywood Reporter | 2026-12-23 | Clint Eastwood, Rugged and Revered Hero of Hollywood, Dies at 96 | https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-dead-unforgiven-dirty-harry-1236782665/
+- news | The Hollywood Reporter | 2026-12-23 | Justin Timberlake Says He Felt “Like a Piece of S***” After DWI Arrest: “I Need Help” | https://www.hollywoodreporter.com/music/film-tv-music-news/justin-timberlake-palmer-bar-photos-dwi-arrest-docuseries-1236777945/
+- news | The Hollywood Reporter | 2026-12-23 | Clint Eastwood’s 15 Most Memorable Films | https://www.hollywoodreporter.com/lists/clint-eastwood-most-memorable-films/
+- news | The Hollywood Reporter | 2026-12-23 | Steven Spielberg Pays Tribute to “My Pal” Clint Eastwood: “He Made Some of the Best Movies of the Past 55 Years” | https://www.hollywoodreporter.com/movies/movie-news/steven-spielberg-remembers-clint-eastwood-tribute-1236782792/
+- news | The Hollywood Reporter | 2026-12-23 | Charli XCX on Sky Ferreira Songwriting Claims: “Hurtful and Destructive” | https://www.hollywoodreporter.com/music/music-industry-news/charli-xcx-sky-fereirra-claims-wuthering-heights-1236782803/
+- news | The Hollywood Reporter | 2026-12-23 | Clint Eastwood Remembered by Hollywood Following His Death at 96: “One of the Greatest Filmmakers and Stars of All Time” | https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-dead-tributes-hollywood-reactions-1236782675/
 - news | Variety | 2026-12-22 | Bringing Rosalía’s ‘Lux’ to the World: Inside the Elaborate Campaign That Helped Make a Complex Orchestral Album a Top Grammy Contender | https://variety.com/2026/music/news/rosalia-lux-inside-the-campaign-1236982819/
 - news | Variety | 2026-12-22 | ‘Godfather of AI’ Geoffrey Hinton on ‘Artificial,’ Sam Altman, Elon Musk and Why AI Must Stop Being a ‘Competition Between Sociopaths’ | https://variety.com/2026/film/features/geoffrey-hinton-godfather-of-ai-artificial-sam-altman-elon-musk-1236982315/
 - news | Variety | 2026-12-22 | Chris Hemsworth Speaks Out After Thor’s [SPOILER] in ‘Avengers Doomsday’: ‘So Full of Gratitude and Love for All of You’ | https://variety.com/2026/film/news/thor-death-chris-hemsworth-avengers-doomsday-1236982834/
@@ -32,3 +47,13 @@
 - news | Variety | 2026-12-22 | Sundance-Bound ‘Memorial,’ Starring ‘Sirat’s’ Sergi López, Picked Up by Films Boutique (EXCLUSIVE) | https://variety.com/2026/film/global/sergi-perez-memorial-sergi-lopez-films-boutique-sundance-1236982914/
 - news | Variety | 2026-12-22 | CNN Renews ‘Have I Got News For You’ With Expanded Sixth Season | https://variety.com/2026/tv/news/cnn-have-i-got-news-for-you-renews-expanded-sixth-season-1236982432/
 - news | Variety | 2026-12-22 | The Best Concerts of 2026 | https://variety.com/lists/best-concerts-of-2026/
+- news | Variety | 2026-12-23 | Clint Eastwood, ‘Dirty Harry’ Star and Oscar-Winning Director, Dies at 96 | https://variety.com/2026/film/news/clint-eastwood-dead-dirty-harry-oscar-winning-director-1236983344/
+- news | Variety | 2026-12-23 | Sweating It Out: The Best Home Saunas to Try Out The Latest Wellness Craze | https://variety.com/2026/shopping/news/best-home-saunas-buy-online-1235955729/
+- news | Variety | 2026-12-23 | Justin Timberlake Opens Up About How His Struggles With Alcohol Led to Cheating Allegations and DUI Arrest: ‘There Were Some Demons Coming Up’ | https://variety.com/2026/music/news/justin-timberlake-struggles-alcohol-cheating-dui-arrest-1236983290/
+- news | Variety | 2026-12-23 | Starz, MGM+, AMC+ and More Streamers Down to $1.99/Month With This Prime Video Deal | https://variety.com/2026/shopping/news/prime-video-digital-deals-week-starz-mgm-amc-deals-1236983356/
+- news | Variety | 2026-12-23 | Clint Eastwood’s Career in Photos: From ‘Fistful of Dollars,‘ ’Dirty Harry’ and More | https://variety.com/lists/clint-eastwood-career-photos-fistful-of-dollars-dirty-harry/
+- news | Variety | 2026-12-23 | Clint Eastwood Dies: Tributes From Spielberg, Schwarzenegger, Hilary Swank and More Praise ‘One of the Greatest Stars of All Time’ | https://variety.com/2026/film/news/clint-eastwood-dies-tributes-spielberg-schwarzenegger-1236983371/
+- news | Variety | 2026-12-23 | Inside ‘Timberlake’: How Fisher Stevens Convinced Justin Timberlake to Open Up About Britney Spears, Janet Jackson and His Most Private Experiences | https://variety.com/2026/music/news/timberlake-director-justin-trust-sexual-abuse-dui-1236983147/
+- news | Variety | 2026-12-23 | Charli xcx Denies Sky Ferreira’s Claims Over ‘Chains of Love’ Song Origins: ‘It’s Hurtful and Destructive’ | https://variety.com/2026/music/news/charli-xcx-denies-sky-ferreira-claims-chains-of-love-origin-1236983367/
+- news | Variety | 2026-12-23 | Clint Eastwood Was the Last of the Hollywood Demigods | https://variety.com/2026/film/columns/clint-eastwood-dead-tribute-director-hollywood-demigods-1236983446/
+- news | Variety | 2026-12-23 | Donald Trump Pays Tribute to Clint Eastwood By Resharing His Infamous Empty Chair Speech | https://variety.com/2026/film/news/donald-trump-clint-eastwood-death-1236983393/

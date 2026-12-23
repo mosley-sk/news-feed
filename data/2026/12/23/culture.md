@@ -1,4 +1,4 @@
-# culture — 2026-12-23 (Tokyo) — 54 items
+# culture — 2026-12-23 (Tokyo) — 80 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-22 | U.S. judge denies PlayStation 5 customers refunds for illegal tariffs | https://mashable.com/tech/sony-playstation-tariff-refund-class-action-lawsuit-dismissed
@@ -36,6 +36,13 @@
 - news | Mashable | 2026-12-22 | The FTC is suing Roblox and its CEO | https://mashable.com/tech/ftc-lawsuit-against-roblox-and-ceo
 - news | Mashable | 2026-12-22 | Jensen Huang will attend CES 2027 following Nvidia scandal | https://mashable.com/tech/nvidia-jensen-huang-ces-2027-appearance
 - news | Mashable | 2026-12-22 | IShowSpeed makes surprise appearance at BTS concert | https://mashable.com/life/ishowspeed-bts-concert-singapore-video
+- news | Mashable | 2026-12-22 | Tens of thousands of nurses strike over AI implementation in hospitals | https://mashable.com/tech/california-kaiser-nurses-strike-over-ai
+- news | Mashable | 2026-12-23 | NYT Connections hints today: Meanings for each word for Dec. 23, 2026 | https://mashable.com/entertainment/nyt-connections-hints-meanings-december-23-2026
+- news | Mashable | 2026-12-23 | NYT Connections hints today: Clues, answers for December 23, 2026 | https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-23-2026
+- news | Mashable | 2026-12-23 | NYT Strands hints, answers for December 23, 2026 | https://mashable.com/entertainment/strands-nyt-hint-december-23-2026
+- news | Mashable | 2026-12-23 | Wordle today: Answer, hints for December 23, 2026 | https://mashable.com/entertainment/wordle-today-answer-december-23-2026
+- news | Mashable | 2026-12-23 | Hurdle hints and answers for December 23, 2026 | https://mashable.com/entertainment/hurdle-hints-answers-december-23-2026
+- news | Mashable | 2026-12-23 | Moon phase today: What the Moon will look like on December 23, 2026 | https://mashable.com/science/moon-phase-today-dec-23-2026
 - news | Polygon | 2026-12-22 | Pokémon Go 'Winter Holiday' 2026 event guide | https://www.polygon.com/pokemon-go-winter-holiday-2026-festive-costume-rolycoly-shiny/
 - news | Polygon | 2026-12-22 | 10 Hilarious 'Peanuts' Comics About Snowball Fights | https://www.polygon.com/10-funniest-peanuts-snowball-fights/
 - news | Polygon | 2026-12-22 | Zelda Movie Trailer Breakdown Reveals It Really Is Just Breath of the Wild | https://www.polygon.com/the-legend-of-zelda-movie-trailer-breakdown/
@@ -46,6 +53,15 @@
 - news | Polygon | 2026-12-22 | Tom Cruise’s 2026 Box Office Bomb Officially Comes to Streaming This Week | https://www.polygon.com/digger-tom-cruise-streaming-release-date-home-video/
 - news | Polygon | 2026-12-22 | Grand Theft Auto 6 Officially Expands With a Surprise New Release | https://www.polygon.com/gta-6-rockstar-action-figures-announced-sideshow-collectibles/
 - news | Polygon | 2026-12-22 | Zelda's Movie Trailer Teases Something 'Breath of the Wild' Players Dread | https://www.polygon.com/legend-of-zelda-trailer-blood-moon-ganondorf-malice-revive/
+- news | Polygon | 2026-12-22 | 7 of 2026's best RPGs prove there's no one way to master the genre | https://www.polygon.com/what-makes-a-great-rpg-in-2026-even-the-experts-disagree/
+- news | Polygon | 2026-12-22 | 58 Years Later, Captain Kirk's Best Star Trek Quote Is the Greatest Line in Sci-Fi History | https://www.polygon.com/star-trek-best-captain-kirk-quote-original-series/
+- news | Polygon | 2026-12-22 | The US Government Is Officially Suing Roblox | https://www.polygon.com/roblox-lawsuit-ftc-child-safety-predators/
+- news | Polygon | 2026-12-22 | Crusader Kings 3 Fans in Open Revolt as Studio Embraces AI | https://www.polygon.com/crusader-kings-3-ai-use-dlc-fan-outcry/
+- news | Polygon | 2026-12-22 | The 11 Best Video Game Hidden Gems of 2026 | https://www.polygon.com/best-gaming-hidden-gems-2026/
+- news | Polygon | 2026-12-22 | Avengers: Doomsday Officially Spearheads the MCU’s Biggest Gaming Push Ever | https://www.polygon.com/avengers-doomsday-mcu-gaming-collabs-fortnite-snap-rivals-monopoly-go/
+- news | Polygon | 2026-12-22 | Where to find the ghost cats and pet cemetary in GTA 6 | https://www.polygon.com/gta-6-ghost-cat-pet-sematery-cemetary-easter-egg/
+- news | Polygon | 2026-12-22 | 6 Game Awards Reveals We’re Still Obsessed With 2 Weeks Later | https://www.polygon.com/wishlister-dec-22/
+- news | Polygon | 2026-12-23 | 5 Most Pointless Marvel Character Deaths in ‘Avengers: Doomsday,’ Ranked From Bad to Worst | https://www.polygon.com/avengers-doomsday-who-dies-most-pointless-marvel-deaths/
 - news | Rolling Stone | 2026-12-22 | Watch Taylor Swift Cheer on Travis Kelce at Monday Night Chiefs Game | https://www.rollingstone.com/music/music-news/taylor-swift-travis-kelce-monday-night-chiefs-game-nfl-1235681544/
 - news | Rolling Stone | 2026-12-22 | Cara Delevingne Shares the Songs That Shaped Her Life: ‘I Hate Boxes, It’s Not My Shape’ | https://www.rollingstone.com/music/music-news/cara-delevingne-life-in-top-songs-video-1235681405/
 - news | Rolling Stone | 2026-12-22 | Jonas Brothers Honor Frankie Valli With ‘Can’t Take My Eyes Off You’ Cover in New Jersey | https://www.rollingstone.com/music/music-news/jonas-brothers-cover-frankie-valli-in-new-jersey-1235681626/
@@ -55,3 +71,13 @@
 - news | Rolling Stone | 2026-12-22 | Hot Country Knights, Nashville’s A-List Parody Band, Are Ready to Stuff Your Stocking | https://www.rollingstone.com/music/music-country/hot-country-knights-christmas-songs-dierks-bentley-video-1235681706/
 - news | Rolling Stone | 2026-12-22 | Here’s How to Choose the Right DIRECTV Plan For Your Household | https://www.rollingstone.com/product-recommendations/lifestyle/directv-streaming-packages-explained-1235314464/
 - news | Rolling Stone | 2026-12-22 | 50 Cent’s Drug Possession Conviction Pardoned by New York Governor | https://www.rollingstone.com/music/music-news/50-cent-pardoned-drug-charges-new-york-governor-1235681807/
+- news | Rolling Stone | 2026-12-22 | Ruby Franke Denied Parole After Arguing Against Her Own Release | https://www.rollingstone.com/culture/culture-news/ruby-franke-denied-parole-child-abuse-conviction-1235682309/
+- news | Rolling Stone | 2026-12-23 | Moses ‘Shyne’ Barrow Pardoned by New York Governor Kathy Hochul: ‘I Am Deeply Grateful’ | https://www.rollingstone.com/music/music-news/moses-shyne-barrow-pardoned-governor-kathy-hochul-1235682451/
+- news | Rolling Stone | 2026-12-23 | From Cute AI Devices to VR Glasses, Here are Four of the Best Things Unveiled at Meta Connect 2026 | https://www.rollingstone.com/product-recommendations/tech/meta-connect-2026-products-muse-vr-glasses-ray-bans-1235682513/
+- news | Rolling Stone | 2026-12-23 | This Metro by T-Mobile Holiday Deal Gets You a Free 5G Phone — Here’s How | https://www.rollingstone.com/product-recommendations/lifestyle/best-metro-by-t-mobile-deals-get-free-devices-1235682216/
+- news | Rolling Stone | 2026-12-23 | Clint Eastwood: 25 Essential Movies | https://www.rollingstone.com/tv-movies/tv-movie-lists/clint-eastwood-25-essential-movies-197838/
+- news | Rolling Stone | 2026-12-23 | Clint Eastwood, Oscar-Winning Actor and Director, Dead at 96 | https://www.rollingstone.com/tv-movies/tv-movie-news/clint-eastwood-dead-obituary-1234810421/
+- news | Rolling Stone | 2026-12-23 | Justin Timberlake Says He ‘Felt Like a Piece of Sh-t’ After DWI Arrest | https://www.rollingstone.com/music/music-news/justin-timberlake-talks-dwi-arrest-new-documentary-1235676793/
+- news | Rolling Stone | 2026-12-23 | Charli XCX Responds to Sky Ferreira’s ‘Chains’ Missing Credits Claim: ‘It’s Hurtful and Destructive’ | https://www.rollingstone.com/music/music-news/charli-xcx-responds-sky-ferreira-chains-of-love-1235682581/
+- news | Rolling Stone | 2026-12-23 | Clint Eastwood Remembered by Steven Spielberg, Morgan Freeman, and More: ‘An Extraordinary Legacy’ | https://www.rollingstone.com/tv-movies/tv-movie-news/clint-eastwood-morgan-freeman-steven-spielberg-tributes-1235682628/
+- news | Rolling Stone | 2026-12-23 | Hilary Swank Honors Clint Eastwood in Heartfelt Letter: ‘You’re Nothing Short of Magic’ | https://www.rollingstone.com/tv-movies/tv-movie-news/clint-eastwood-hilary-swank-million-dollar-baby-tribute-1235682661/

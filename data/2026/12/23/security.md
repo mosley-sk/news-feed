@@ -1,4 +1,4 @@
-# security — 2026-12-23 (Tokyo) — 25 items
+# security — 2026-12-23 (Tokyo) — 59 items
 # kind | source | published | title | link
 
 - news | BleepingComputer | 2026-12-22 | US charges ShinyHunters members with operating BreachForums hacker forum | https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/
@@ -8,10 +8,43 @@
 - news | BleepingComputer | 2026-12-22 | USPS confirms cyberattack after 'The Cabal' claims data theft | https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/
 - news | BleepingComputer | 2026-12-22 | Vercel removes 9,100 malicious AI skills stealing Windows credentials | https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/
 - news | BleepingComputer | 2026-12-22 | German police investigate teen behind AI-built Prime Market drug platform | https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/
+- news | BleepingComputer | 2026-12-22 | Hackers breach Microsoft Cloud Partner environments at Dicker Data | https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/
+- news | BleepingComputer | 2026-12-22 | Insurance giant Sompo warns of breach exposing 27.6 million records | https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/
 - news | Dark Reading | 2026-12-21 | AI Auditors Are Training Up to Find Proof of Governance in Action | https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement
+- news | Dark Reading | 2026-12-22 | Zero-Click RCE Chain Opens Devices to Takeover via Google Messages | https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages
+- news | Dark Reading | 2026-12-22 | Alleged ShinyHunters Members, BreachForums Founders Indicted | https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted
+- official | JPCERT/CC | 2026-12-23 | Weekly Report: Google Chromeに複数の脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261223.html#1
+- official | JPCERT/CC | 2026-12-23 | Weekly Report: 複数のSonicWall製品に脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261223.html#2
+- official | JPCERT/CC | 2026-12-23 | Weekly Report: ServiceNow AI Platformに複数の脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261223.html#3
+- official | JPCERT/CC | 2026-12-23 | Weekly Report: WordPress用プラグインMeta Box AIOなどに不適切な権限管理の脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261223.html#4
+- official | JPCERT/CC | 2026-12-23 | Weekly Report: ヤマハ製無線LANアクセスポイントに複数の脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261223.html#5
+- official | JPCERT/CC | 2026-12-23 | Weekly Report: GroupSessionに複数の脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261223.html#6
+- official | JPCERT/CC | 2026-12-23 | Weekly Report: Hinemosに認証不備の脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261223.html#7
+- official | JPCERT/CC | 2026-12-23 | Weekly Report: Barracuda Email Security Gatewayに重要な機能に対する認証の欠如の脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261223.html#8
+- official | JPCERT/CC | 2026-12-23 | Weekly Report: Drupal coreに不適切な権限チェックの脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261223.html#9
+- official | JPCERT/CC | 2026-12-23 | Weekly Report: NECパーソナルコンピュータ製タブレットのAndroid Verified Boot機能に既知のテスト用鍵がそのまま使用されている問題 | https://www.jpcert.or.jp/wr/2026/wr261223.html#10
+- official | JPCERT/CC | 2026-12-23 | Weekly Report: Apache Tomcatに複数の脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261223.html#11
+- official | JPCERT/CC | 2026-12-23 | Weekly Report: MozillaのFirefoxにメモリ解放用関数の正しくない使用の脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261223.html#12
+- official | JPCERT/CC | 2026-12-23 | Weekly Report: 複数のOracle製品に脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261223.html#13
+- official | JPCERT/CC | 2026-12-23 | Weekly Report: GitLabにEvalインジェクションの脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261223.html#14
+- official | JPCERT/CC | 2026-12-23 | Weekly Report: 複数のApple製品に脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261223.html#15
+- official | JPCERT/CC | 2026-12-23 | Weekly Report: サイボウズ リモートサービスに重要な機能に対する認証の欠如の脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261223.html#16
+- official | JPCERT/CC | 2026-12-23 | Weekly Report: 決済ナビEC-CUBE決済モジュールに複数の脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261223.html#17
+- official | JPCERT/CC | 2026-12-23 | Weekly Report: Viteに出力に対する不適切なエンコード処理もしくはエスケープ処理の脆弱性 | https://www.jpcert.or.jp/wr/2026/wr261223.html#18
+- official | JPCERT/CC | 2026-12-23 | Weekly Report: JPRSがサーバー証明書の失効および入れ替えに関する対応を呼びかけ | https://www.jpcert.or.jp/wr/2026/wr261223.html#19
+- official | JPCERT/CC | 2026-12-23 | Weekly Report: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起 | https://www.jpcert.or.jp/wr/2026/wr261223.html#20
+- official | JPCERT/CC | 2026-12-23 | Weekly Report: PHPにおける複数の脆弱性（CVE-2026-151113など）について | https://www.jpcert.or.jp/wr/2026/wr261223.html#21
+- official | JPCERT/CC | 2026-12-23 | Weekly Report: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起 | https://www.jpcert.or.jp/wr/2026/wr261223.html#22
+- official | JPCERT/CC | 2026-12-23 | Weekly Report: JPCERT/CCが「AIエージェントを用いた .NET Frameworkの脆弱性（CVE-2026-142748）の悪用事例」を公開 | https://www.jpcert.or.jp/wr/2026/wr261223.html#23
+- official | Japan Vulnerability Notes | 2026-12-23 | OpenSSLの脆弱性に関するアップデート（2026年12月22日） | https://jvn.jp/vu/JVNVU99579794/
+- official | Japan Vulnerability Notes | 2026-12-23 | WordPress用プラグインNinja Formsにおける複数の脆弱性 | https://jvn.jp/jp/JVN15964389/
+- official | Japan Vulnerability Notes | 2026-12-23 | EC-CUBE 3系における代替パスまたはチャネルを使用した認証回避の脆弱性 | https://jvn.jp/jp/JVN03446866/
+- official | Japan Vulnerability Notes | 2026-12-23 | キーエンス製Safety Device ConfiguratorにおけるXML外部エンティティ参照（XXE）の不適切な制限の脆弱性 | https://jvn.jp/vu/JVNVU92853521/
+- official | Japan Vulnerability Notes | 2026-12-23 | GROWIにおける情報漏えいの脆弱性 | https://jvn.jp/jp/JVN29322985/
 - blog | Malwarebytes | 2026-12-22 | How we learned to ship Android updates every two weeks | https://www.malwarebytes.com/blog/inside-malwarebytes/2026/12/how-we-learned-to-ship-android-updates-every-two-weeks
 - blog | Malwarebytes | 2026-12-22 | Yazio breach exposes deeply personal data of millions of users | https://www.malwarebytes.com/blog/data-breaches/2026/12/yazio-breach-exposes-deeply-personal-data-of-millions-of-users
 - blog | Malwarebytes | 2026-12-22 | Coinbase customers’ stolen ID details could fuel identity fraud | https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud
+- institute | SANS Internet Storm Center | 2026-12-23 | ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd) | https://isc.sans.edu/diary/rss/33652
 - news | SecurityWeek | 2026-12-22 | Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack | https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/
 - news | SecurityWeek | 2026-12-22 | Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense | https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/
 - news | SecurityWeek | 2026-12-22 | US Charges Two Suspected ShinyHunters Hackers Held in France | https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/
@@ -21,6 +54,7 @@
 - news | SecurityWeek | 2026-12-22 | OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code | https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/
 - news | SecurityWeek | 2026-12-22 | Game Over: Continue? | https://www.securityweek.com/game-over-continue/
 - news | SecurityWeek | 2026-12-22 | Hackers Accessed Data of 26.5 Million Yazio Users | https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/
+- news | SecurityWeek | 2026-12-23 | Critical Trellix Vulnerabilities Linked to Zero-Day Attacks | https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/
 - news | The Record | 2026-12-22 | USPS says it contained cyberattack after finding suspicious activity on servers | https://therecord.media/usps-contained-cyberattack-after-suspicious-activity
 - news | The Record | 2026-12-22 | UK PM tells ministers to move faster on cyber defense as AI risk accelerates | https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development
 - news | The Record | 2026-12-22 | UK Labour Party confirms member data ‘accessed’ in cyber incident | https://therecord.media/uk-labor-party-data-breach

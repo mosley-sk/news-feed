@@ -1,4 +1,4 @@
-# music — 2026-12-23 (Tokyo) — 95 items
+# music — 2026-12-23 (Tokyo) — 102 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-22 | Turn an eight-bar loop into a full track with riffle’s FREE browser studio | https://bedroomproducersblog.com/2026/12/22/riffle-music-studio/
@@ -13,6 +13,7 @@
 - news | Gearnews | 2026-12-22 | Acon Digital Mix and Mastering Suite 2: New Core Technology and 2 New Plugins | https://www.gearnews.com/acon-digital-mix-and-mastering-suite-studio/
 - news | Gearnews | 2026-12-22 | Schmidt Vi: On Sale With Free Gifts! | https://www.gearnews.com/schmidt-vi-synth/
 - news | Gearnews | 2026-12-23 | Low Hiss Systems eSPI Mini: A Portable SP-1200 for Less Than $1000?! | https://www.gearnews.com/low-hiss-systems-espi-mini-synth/
+- news | Gearnews | 2026-12-23 | The Best Synths for Beginners 2027: Buying Your First Synth | https://www.gearnews.com/the-best-synths-for-beginners-1/
 - news | KVR Audio effects news | 2026-12-21 | Neptune Atlantic Audio releases Plimsoll - free VU meter and gain staging plug-in for Windows (CLAP & VST3) | https://www.kvraudio.com/news/neptune-atlantic-audio-releases-plimsoll---free-vu-meter-and-gain-staging-plug-in-for-windows-clap-and-vst3-70751?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70751
 - news | KVR Audio effects news | 2026-12-22 | Kuusoutoshi Audio Holiday Sale: 30% off DrumUnveil, Reverveil and Zushin | https://www.kvraudio.com/news/kuusoutoshi-audio-holiday-sale-30-off-drumunveil-reverveil-and-zushin-70761?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70761
 - news | KVR Audio effects news | 2026-12-22 | Cableguys Winter Sale – Save Up To 78% | https://www.kvraudio.com/news/cableguys-winter-sale-save-up-to-78-70764?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70764
@@ -59,10 +60,13 @@
 - news | KVR new plugins & apps | 2026-12-22 | Cozy Audio Time Room | https://www.kvraudio.com/product/time-room-by-cozy-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42928
 - news | KVR new plugins & apps | 2026-12-22 | Cozy Audio Time Room Lite | https://www.kvraudio.com/product/time-room-lite-by-cozy-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42929
 - news | KVR new plugins & apps | 2026-12-22 | B2K Vekt Muse | https://www.kvraudio.com/product/vekt-muse-by-b2k?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42930
+- news | KVR new plugins & apps | 2026-12-22 | Heartrot Sinscale | https://www.kvraudio.com/product/sinscale-by-heartrot?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42931
 - news | KVR new plugins & apps | 2026-12-22 | PSOrvia PSOrvia Pitch | https://www.kvraudio.com/product/psorvia-pitch-by-psorvia?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42932
 - news | KVR new plugins & apps | 2026-12-22 | EtchWorks Audio UNIT 58 | https://www.kvraudio.com/product/unit-58-by-etchworks-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42933
 - news | KVR new plugins & apps | 2026-12-22 | Darwin's Cat Frost Paw Amp | https://www.kvraudio.com/product/frost-paw-amp-by-darwins-cat?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42934
 - news | KVR new plugins & apps | 2026-12-22 | OnxAudio OnxPlayer | https://www.kvraudio.com/product/onxplayer-by-onxaudio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42942
+- news | KVR new plugins & apps | 2026-12-23 | Queen Sighs YM NIXIE VOX | https://www.kvraudio.com/product/ym-nixie-vox-by-queen-sighs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42952
+- news | KVR new plugins & apps | 2026-12-23 | EasyAudio EasyAudio Lite | https://www.kvraudio.com/product/easyaudio-lite-by-easyaudio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42953
 - news | MusicRadar | 2026-12-22 | “Is that worth going to court for $100,000 in legal fees?”: Christmas Wrapping writer has the hump | https://www.musicradar.com/artists/singers-songwriters/christmas-wrapping-writer-has-the-hump-with-gwen-stefani-over-shake-the-snow-globe
 - news | MusicRadar | 2026-12-22 | How Neil Young created his biggest hit – with love in his heart and an ache in his back | https://www.musicradar.com/artists/best-of-2026-neil-sat-in-the-control-room-and-played-it-we-looked-at-each-other-and-we-both-knew-it-was-a-number-one-record-it-was-incredible-how-neil-young-created-his-biggest-hit-with-love-in-his-heart-and-an-ache-in-his-back-clone
 - news | MusicRadar | 2026-12-22 | “We changed a bunch of the keys”: Linkin Park explain the adjustments that had to be made for Emily Armstrong | https://www.musicradar.com/artists/singers-songwriters/best-of-2026-we-changed-a-bunch-of-the-keys-a-bunch-of-times-to-try-to-find-what-was-comfortable-for-her-to-sing-it-linkin-park-explain-the-adjustments-that-had-to-be-made-for-new-vocalist-emily-armstrong-clone
@@ -74,6 +78,7 @@
 - news | MusicRadar | 2026-12-22 | Science: Contrary to Spinal Tap, it's not the drummers who die at a higher rate than bandmates | https://www.musicradar.com/artists/bands/revealed-by-science-contrary-to-spinal-tap-its-not-the-drummers-who-die-at-a-higher-rate-than-bandmates
 - news | MusicTech | 2026-12-22 | Should you buy Native Instruments Massive XL? | https://musictech.com/reviews/plug-ins/native-instruments-massive-xl/
 - news | MusicTech | 2026-12-22 | The ID hunt just became far easier for Berghain attendees | https://musictech.com/news/music/the-id-hunt-just-became-far-easier-for-berghain-attendees/
+- news | Pitchfork album reviews | 2026-12-23 | Shelf Life | https://pitchfork.com/reviews/albums/matilda-tjader-shelf-life/
 - news | Rekkerd | 2026-12-22 | Save 75% on One Man Tribe Complete Library + Kumbengo Afro percussion plugin | https://rekkerd.org/save-75-on-one-man-tribe-complete-library-kumbengo-afro-percussion-plugin/
 - news | Rekkerd | 2026-12-22 | Save 50% on Mix Bundle One for Virtual Mix Rack by Slate Digital | https://rekkerd.org/mix-bundle-one-for-virtual-mix-rack-by-slate-digital-sale/
 - news | Rekkerd | 2026-12-22 | Audiofile Engineering launches SoundEdit 1.5.0, including AUv3 plugin | https://rekkerd.org/audiofile-engineering-launches-soundedit-1-5-0-including-auv3-plugin/
@@ -96,3 +101,5 @@
 - news | Synth Anatomy | 2026-12-22 | Low Hiss Systems eSPi Mini: an open SP-1200 clone for under $1000 | https://synthanatomy.com/2026/12/low-hiss-systems-espi-mini-an-open-sp-1200-clone-for-under-1000.html
 - news | Synth Anatomy | 2026-12-22 | Acustica Audio BOY-8: an emulation of Oberheim’s iconic 8-voice OB synths | https://synthanatomy.com/2026/12/acustica-audio-boy-8-an-emulation-of-oberheim-s-iconic-8-voice-ob-synths.html
 - news | Synth Anatomy | 2026-12-22 | Behringer Mutator: the Mutronics stereo analog filter clone is finished | https://synthanatomy.com/2026/12/behringer-mutator.html
+- news | Synth Anatomy | 2026-12-23 | ixox preenFM3 firmware 2.0: from an FM synth to a multi-layer, multi-engine open powerhouse | https://synthanatomy.com/2026/12/ixox-preenfm3-firmware-2-0-from-an-fm-synth-to-a-multi-layer-multi-engine-open-powerhouse.html
+- news | Synth Anatomy | 2026-12-23 | Studiologic SuperSledge: the yellow Sledge Synthesizer lives on in software | https://synthanatomy.com/2026/12/studiologic-supersledge-the-yellow-sledge-synthesizer-lives-on-in-software.html

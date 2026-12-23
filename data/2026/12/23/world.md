@@ -1,4 +1,4 @@
-# world — 2026-12-23 (Tokyo) — 132 items
+# world — 2026-12-23 (Tokyo) — 182 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-22 | Death toll in Serbia blasts rises to 20 as Russia denies involvement | https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss
@@ -48,7 +48,29 @@
 - news | Al Jazeera | 2026-12-22 | US approves $12bn ballistic warning system for Saudi Arabia: What we know | https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss
 - news | Al Jazeera | 2026-12-22 | Eisenkot arrives at Mar-a-Lago for first meeting with Trump | https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss
 - news | Al Jazeera | 2026-12-23 | Iran war live: IRGC says four Iranians killed in Iraq attack, vows response | https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire | https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | IMF approves $2bn loan for Senegal as Olympic workers await pay | https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | SpaceX completes historic double-catch of orbital rocket | https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast | https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Eisenkot thanks ‘best friend of Israel’ Trump | https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Anti-Eisenkot government protests in Israel | https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran | https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Anthropic’s safety controls cannot stop rogue AI, report finds | https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | UN says ‘exceptional’ El Nino will peak in January, then remain strong | https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Plane’s dicey landing in Las Vegas | https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Clint Eastwood dead at 96 | https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | UK man filmed threatening to ‘go to mosque and kill’ | https://www.aljazeera.com/video/newsfeed/2026/12/23/uk-man-filmed-threatening-to-go-to-mosque-and?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | US says all Somali refugees must leave by February 15 or face deportation | https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Germany arrests 2 Latvians over alleged arson plot against drone parts firm | https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Clint Eastwood, Oscar-winning Hollywood director, dies aged 96 | https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Hezbollah supporters block many roads in Lebanon’s Beirut | https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Why ancient Greece and Rome still matter to the European far right | https://www.aljazeera.com/features/2026/12/23/why-ancient-greece-and-rome-still-matter-to-the-european-far-right?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Syria wants Assad regime to face justice, but returns from Russia unlikely | https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Mexican fisherman says SpaceX is hurting his catch | https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | US military kills two people in strike on alleged drug boat in Caribbean | https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Afghan Taliban says 12 killed in Pakistani air strike | https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss
 - news | BBC Asia | 2026-12-22 | Source of Mers virus cases in China remains unexplained | https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss
+- news | BBC Asia | 2026-12-23 | UK renews calls for release of Jimmy Lai following reports of hospitalisation | https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-22 | Inside the fight to stop Ebola spreading in DR Congo | https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-22 | US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims | https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-22 | Iran blames US for deadly drone strike in Iraq | https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss
@@ -62,6 +84,14 @@
 - news | BBC World | 2026-12-22 | Trump confirms deal to sell historic building near White House to his library foundation | https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-22 | What we know about Ukraine's new ballistic missile | https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-22 | SpaceX makes historic double catch of Starship rocket | https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-22 | Inside Trump's $25m deal to buy American Red Cross building | https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-23 | Somalia's national airline is back, but for how long can it stay airborne? | https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-23 | Surrogacy ban in Georgia leaves couples racing to save their embryos | https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-23 | An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now? | https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-23 | India-Bangladesh tensions simmer as Hasina signals bid to return | https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-23 | 'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic | https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-23 | No immediate plan for further military action in Iran, says Trump after Eisenkot meeting | https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-23 | Russian air strikes kill at least 10 in Ukraine on eve of Christmas ceasefire | https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-22 | Gaza's Board of Peace ceasefire process stalls amid political deadlock | https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-22 | Can West fend off North Korea's cryptocurrency hackers? | https://www.dw.com/en/can-west-fend-off-north-korea-s-cryptocurrency-hackers/a-80277793?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-22 | Iran-US conflict: Will tensions escalate again in 2027? | https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-world-4025-rdf
@@ -69,6 +99,7 @@
 - news | DW World | 2026-12-22 | Hezbollah's protests grow as Lebanon, Israel push disarmament | https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-22 | Christmas comes early for Spain's El Gordo lottery winners | https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-22 | Could Russia-Ukraine Christmas truce lead to a longer ceasefire? | https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-23 | Clint Eastwood, Oscar-winning director and actor, dies at 96 | https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-22 | US House approves chip export controls | https://www.france24.com/en/us-house-approves-chip-export-controls
 - news | France 24 | 2026-12-22 | The world's weirdest race: Run until only one remains | https://www.france24.com/en/the-world-s-weirdest-race-run-until-only-one-remains
 - news | France 24 | 2026-12-22 | Ecuador: Town buried in mud after flash flood | https://www.france24.com/en/video/20261222-ecuador-town-buried-in-mud-after-flash-flood
@@ -86,11 +117,20 @@
 - news | France 24 | 2026-12-22 | 🔴 SpaceX completes historic Starship double-catch in major breakthrough | https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch
 - news | France 24 | 2026-12-22 | France faces drug 'crisis' amid record cocaine seizures | https://www.france24.com/en/france/20261222-france-faces-drug-crisis-amid-record-cocaine-seizures
 - news | France 24 | 2026-12-22 | Nigeria partially shuts Niger border over refugee influx | https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx
+- news | France 24 | 2026-12-23 | Trump has 'no immediate plan' for new strikes on Iran after meeting Eisenkot | https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot
+- news | France 24 | 2026-12-23 | Live: Russian ballistic missiles strike Kyiv and Zaporizhzhia ahead of holiday ceasefires | https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires
+- news | France 24 | 2026-12-23 | Senegal secures $2 billion IMF loan as debt restructuring looms | https://www.france24.com/en/africa/20261223-senegal-secures-2-billion-imf-loan-as-debt-restructuring-looms
+- news | France 24 | 2026-12-23 | Hollywood star and Oscar-winning director Clint Eastwood dies at 96 | https://www.france24.com/en/culture/20261223-hollywood-star-and-oscar-winning-director-clint-eastwood-dies-at-96
+- news | France 24 | 2026-12-23 | US forces conduct military exercises near Cuba as pressure mounts on Havana | https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana
+- news | France 24 | 2026-12-23 | Clint Eastwood, a compassionate conservative who ditched Trump | https://www.france24.com/en/culture/20261223-eastwood-compassionate-conservative-who-ditched-trump
+- news | France 24 | 2026-12-23 | Argentina: Heavy sentences handed down in Diego Maradona death trial | https://www.france24.com/en/tv-shows/sports/20261223-argentina-heavy-sentences-handed-down-in-diego-maradona-death-trial
+- news | France 24 | 2026-12-23 | ‘Music heals; explosions kill’: Ukrainian soldier swaps front line for bartending at Kyiv raves | https://www.france24.com/en/europe/20261223-music-explosions-kill-ukrainian-soldier-front-line-bartending-kyiv-raves
 - news | NPR World | 2026-12-22 | 119th Congress comes to a close. And, Trump aims to expand federal childcare program | https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents
 - news | NPR World | 2026-12-22 | Australia says criminal groups, not state actors, are behind a wave of cyberattacks | https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks
 - news | NPR World | 2026-12-22 | North Korean leader Kim calls for further expansion of nuclear forces in 2027 | https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027
 - news | NPR World | 2026-12-22 | China warns of countermeasures if U.S. enacts Congress' AI export controls | https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls
 - news | NPR World | 2026-12-22 | As famine looms, the people of the world's youngest nation are losing hope | https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan
+- news | NPR World | 2026-12-23 | Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran | https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot
 - news | New York Times World | 2026-12-22 | Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion | https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html
 - news | New York Times World | 2026-12-22 | What to Know About the Mysterious New MERS Cases in China | https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html
 - news | New York Times World | 2026-12-22 | India Bars Foreigners From Protests Deemed Against ‘Interests of the State’ | https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html
@@ -105,6 +145,8 @@
 - news | New York Times World | 2026-12-22 | A.I. vs. a Killer Disease | https://www.nytimes.com/2026/12/22/world/ai-tb-nigeria-cuba.html
 - news | New York Times World | 2026-12-22 | U.S. Chips Powered Iranian Drones That Attacked American Forces | https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html
 - news | New York Times World | 2026-12-22 | On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government | https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html
+- news | New York Times World | 2026-12-23 | For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him. | https://www.nytimes.com/2026/12/23/world/americas/for-decades-he-unclogged-mexico-citys-sewers-no-one-wants-to-replace-him.html
+- news | New York Times World | 2026-12-23 | The Japanese Women on a Patriotic Mission to Have More Babies | https://www.nytimes.com/2026/12/23/world/asia/japan-fertility-population.html
 - news | The Guardian World | 2026-12-22 | Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great | https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece
 - news | The Guardian World | 2026-12-22 | Tribunal overturns order for Mark Latham to pay Sydney MP Alex Greenwich $100,000 | https://www.theguardian.com/australia-news/2026/dec/22/mark-latham-not-pay-sydney-mp-alex-greenwich-100000-tribunal-ntwnfb
 - news | The Guardian World | 2026-12-22 | Nearly one in 10 recently-bought properties selling at a loss as house price downturn hits | https://www.theguardian.com/australia-news/2026/dec/23/one-in-10-recently-bought-properties-selling-at-a-loss-as-housing-downturn-squeezes-new-owners
@@ -128,6 +170,14 @@
 - news | The Guardian World | 2026-12-22 | Donald Trump greets Israeli prime minister Gadi Eisenkot with warm words | https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago
 - news | The Guardian World | 2026-12-22 | ‘A win for patients’: pregnancy loss medication could soon be listed on PBS, helping thousands of women | https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised
 - news | The Guardian World | 2026-12-23 | Burnham may temper plan to cut number of police forces in England and Wales, senior chiefs fear | https://www.theguardian.com/uk-news/2026/dec/23/burnham-may-limit-cut-number-police-forces-england-and-wales-chiefs-fear
+- news | The Guardian World | 2026-12-23 | Chile charges Anglo American executives over copper mine river spill | https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill
+- news | The Guardian World | 2026-12-23 | US homeland security orders Somali refugees to leave country or be deported | https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported
+- news | The Guardian World | 2026-12-23 | Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces | https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb
+- news | The Guardian World | 2026-12-23 | Australian government bodies shut down online services over Christmas break amid cyber-attack crisis | https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis
+- news | The Guardian World | 2026-12-23 | North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup | https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy
+- news | The Guardian World | 2026-12-23 | Survivors of England’s forced adoption scandal launch charity to ensure it is not forgotten | https://www.theguardian.com/society/2026/dec/23/survivors-of-englands-forced-adoption-scandal-launch-charity-to-ensure-it-is-not-forgotten
+- news | The Guardian World | 2026-12-23 | A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics | https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics
+- news | The Guardian World | 2026-12-23 | Demand for medical cannabis is soaring – could it soon be available on NHS? | https://www.theguardian.com/society/2026/dec/23/gps-prescribe-medical-cannabis-oils-gummies-nhs
 - official | UN News | 2026-12-22 | Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN | https://news.un.org/feed/view/en/story/2026/12/1169046
 - official | UN News | 2026-12-22 | As super El Niño peaks, impact will last through 2027 | https://news.un.org/feed/view/en/story/2026/12/1169045
 - official | UN News | 2026-12-22 | World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted | https://news.un.org/feed/view/en/story/2026/12/1169058

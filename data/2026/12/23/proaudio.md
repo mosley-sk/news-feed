@@ -1,4 +1,4 @@
-# proaudio — 2026-12-23 (Tokyo) — 28 items
+# proaudio — 2026-12-23 (Tokyo) — 49 items
 # kind | source | published | title | link
 
 - blog | A Sound Effect | 2026-12-22 | How Star Wars Galactic Racer’s intense game audio was made – huge audio team interview | https://www.asoundeffect.com/star-wars-galactic-racer-game-audio/
@@ -7,13 +7,28 @@
 - news | AV Watch | 2026-12-22 | 「ゴジラ-0.0」の瓦礫はミニチュアをソニー“XYN”でキャプチャして活用。制作の舞台裏を公開 | https://av.watch.impress.co.jp/docs/news/2167043.html
 - news | AV Watch | 2026-12-22 | 「映画ちいかわ」に3面スクリーンやDolby Cinema版。1月1日から | https://av.watch.impress.co.jp/docs/news/2167054.html
 - news | AV Watch | 2026-12-22 | MetaのAIグラス、Amazonでセール。最大35%ポイント還元も【今日みつけたお買い得品】 | https://av.watch.impress.co.jp/docs/news/todayssales/2167029.html
+- news | AV Watch | 2026-12-22 | 【小寺信良の週刊 Electric Zooma!】Electric Zooma! 2026総集編。新しい潮流が見えた今年のトレンド | https://av.watch.impress.co.jp/docs/series/zooma/2167005.html
+- news | AV Watch | 2026-12-22 | GaN FETやR2R DACなど、新技術を取り入れながら“オーディオの王道”を突き進む、iBasso[Sponsored] | https://av.watch.impress.co.jp/docs/topic/special/2166626.html
+- news | AV Watch | 2026-12-22 | Jフュージョン再評価の年、ロスレス音源で思い出を甘やかす by 鈴木誠 | https://av.watch.impress.co.jp/docs/topic/pb2026/2166228.html
+- news | AV Watch | 2026-12-22 | ダイレクトカップルの原点を聴かずに死ねるか。40年間思い焦がれたカートリッジ、ゲットだぜ！ | https://av.watch.impress.co.jp/docs/topic/pb2026/2166216.html
+- news | AV Watch | 2026-12-23 | Cambridge Audio、約12万円からのUSB-DAC搭載アクティブスピーカー「L/R」。上位機はHDMI eARC付き | https://av.watch.impress.co.jp/docs/news/2166637.html
+- news | AV Watch | 2026-12-23 | ソニー生命、ソニーグループ本社ビル売却へ。譲渡益約2700億円 | https://av.watch.impress.co.jp/docs/news/2167189.html
+- news | AV Watch | 2026-12-23 | 実写映画「ゼルダの伝説」オフィシャルトレーラー。日本公開が1日前倒し | https://av.watch.impress.co.jp/docs/news/2167199.html
+- news | AV Watch | 2026-12-23 | トップウイング、オーディオ専用ルータにSFP対応の上位機「DATA ISO BOX EXT」 | https://av.watch.impress.co.jp/docs/news/2167222.html
+- news | AV Watch | 2026-12-23 | LG Display、世界最大の97型有機ELパネルをCES 2027披露 | https://av.watch.impress.co.jp/docs/news/2167240.html
+- news | AV Watch | 2026-12-23 | Samsung、初の83型QD-OLEDパネル。ピーク輝度16%向上、CESで公開 | https://av.watch.impress.co.jp/docs/news/2167313.html
+- news | Attack Magazine | 2026-12-23 | spktra: “I Like Picking Apart The Things I Love” | https://www.attackmagazine.com/features/introducing/spktra-i-like-picking-apart-the-things-i-love/
 - news | FOH | 2026-12-22 | The Lyric in Baltimore Upgrades with L-Acoustics L2 System | https://fohonline.com/featured/the-lyric-in-baltimore-upgrades-with-l-acoustics-l2-system/
 - news | FOH | 2026-12-22 | Sound Devices Names Franc Le Moignan as Technical Sales Manager | https://fohonline.com/newsroom/on-the-move/sound-devices-names-franc-le-moignan-as-technical-sales-manager/
 - news | FOH | 2026-12-22 | FletcherMachine | Episode 1 | Getting Started | https://fohonline.com/fohtv/fletchermachine-episode-1-getting-started/
 - news | FOH | 2026-12-22 | Meyer Sound Marks 2026 with Innovation and Enduring Partnerships | https://fohonline.com/featured/meyer-sound-marks-2026-with-innovation-and-enduring-partnerships/
 - news | FOH | 2026-12-22 | JH Audio Partners with Gearlounge in South Korea | https://fohonline.com/newsroom/international-news/jh-audio-partners-with-gearlounge-in-south-korea/
+- news | FOH | 2026-12-23 | Ocean AVL Deploys dBTechnologies VIO for The Black Keys in Portland, Maine | https://fohonline.com/featured/ocean-avl-deploys-dbtechnologies-vio-for-the-black-keys-in-portland-maine/
 - news | Mix via Google News | 2026-12-22 | SSL Announces First Certification - Mixonline | https://news.google.com/rss/articles/CBMigAFBVV95cUxOOVRReFlMZTQ4MGVTUEhMV1l4aC1RRzdNc25VbzRDWjJqT1B4enRtUXdDU29IZGFtRGpwVG9JYjhkWG1BT2xwRHByV2VKOVFMVXlRcUNWQTJNc25ERUZJN2habjJDS1h2Mk9qSzluZ2xWXzVuNFZjSFFJOEtIZHRTVg?oc=5
 - news | Mix via Google News | 2026-12-22 | Music Mix Mobile Rocks the Hall of Fame - Mixonline | https://news.google.com/rss/articles/CBMijAFBVV95cUxQVV9UdkU4Ynpmay1manMzMmtRUTA5eEVwc18tOXBlYmMzUnVEUXdDZTVpVTRNMmJFODFRR1ljZTVTWDZESm1VNFZsOVczZVA5TzFfNmV3Z1lLVnBialRXMVJlUFJpQkpVVnlOa2VqeUhvcUFZN3RQY1YxWXRrWGR1VVk3cmZnWm84bzMzbQ?oc=5
+- news | Mix via Google News | 2026-12-22 | The Indomitable Linda Perry, Part 2 - Mixonline | https://news.google.com/rss/articles/CBMikAFBVV95cUxOamdCSTNpNG9yN3JBN1hlek5DZjByMTF1Q3NtY2xCTXhLVmJvV2txSFZCWktoeG01SzExd2tmOFBjRVVtUWJNZmlxU0FkZEZ6WmhTUDJMdmZhWTlfZXVqVlZocDVOUk9XbXNQVmVWajdHX2tncm9TX0tLTUhRMWlIYzI5cTJRd1lWaE5EQURZU0Q?oc=5
+- news | Mix via Google News | 2026-12-22 | Philly’s ‘Lost’ Sigma Sound Studios To Be Rebuilt - Mixonline | https://news.google.com/rss/articles/CBMilAFBVV95cUxPaVd2UVVSRHBWakJWZ2FYaGs5SGhJVlNNSDJEUTBOY1B5aFgtdTRhNkFVX1pONXE0S3A5YnpsOXZGSDUxZ2xVd1dQcG9USzh0RzNaUkVJbGk3T3JkTWdXN1c3Y3B6Um9xeXgxTHFqTFJFRUdzWURjRHVxS1BqSTRZOHpmNW9NdDdaM1FqaGdVZzFYa1Fm?oc=5
+- news | Mix via Google News | 2026-12-22 | Pro-Audio Acquisitions of 2026 - Mixonline | https://news.google.com/rss/articles/CBMic0FVX3lxTE52dWZsNFBPTjN2dzNOcTlwOVJ6bHVFbjhBbFZtR3dUcGlmS0diVUp1UWZhQUhNTkkyUzZEOFFmWmZOcktvelZ5ZXNjdW4yZkIwMkZKLVJmWUotUVFOTWdoWU80VW9OdkdlVnB3dWFRSFRfWFU?oc=5
 - news | Production Expert | 2026-12-22 | Audio Pros' Products Of 2026: Monitors, Reverb, Immersive FX | https://www.production-expert.com/production-expert-1/audio-pros-products-of-2026-monitors-reverb-immersive-fx
 - news | Sound On Sound | 2026-12-22 | Panorama Labs release Panomatrix | https://www.soundonsound.com/news/panorama-labs-release-panomatrix
 - news | Sound On Sound | 2026-12-22 | VST | The Technology That Changed Music | https://www.soundonsound.com/news/vst-technology-changed-music
@@ -29,3 +44,9 @@
 - news | Synthtopia | 2026-12-22 | Thephonoloop Fades No. 01 Explores Three Layers Of Sample-Based Sound | https://www.synthtopia.com/content/2026/12/22/thephonoloop-fades-no-01-sample-based-instrument/
 - news | Synthtopia | 2026-12-22 | Lost ‘Turn On’ TV Show From 1969 Featured A Cool Moog Soundtrack, But Got Cancelled During Its Debut | https://www.synthtopia.com/content/2026/12/22/lost-turn-on-tv-show-from-1969-featured-a-cool-moog-soundtrack-but-got-cancelled-during-its-debut/
 - news | Synthtopia | 2026-12-22 | Fingerlab Phynth Combines Four-Operator FM Synthesis With Physics-Based Modulation | https://www.synthtopia.com/content/2026/12/22/fingerlab-phynth-four-operator-fm-physics-modulation/
+- news | Synthtopia | 2026-12-23 | Genoma Turns DNA Into Music (Sneak Preview) | https://www.synthtopia.com/content/2026/12/22/genoma-turns-dna-into-music-sneak-preview/
+- news | Synthtopia | 2026-12-23 | Level Mirror Plugin Compares Audio Before And After Processing At Matched Levels | https://www.synthtopia.com/content/2026/12/22/level-mirror-plugin-compares-audio-before-and-after-processing-at-matched-levels/
+- news | Tape Op | 2026-12-20 | Overdubbed with SASAMI: EP6 - Ethan Gruska | https://tapeop.com/podcast/ep6-ethan-gruska
+- news | サウンド＆レコーディング・マガジン | 2026-12-23 | sE ElectronicsよりDIボックスFCA1／FCP1が発売。ギターやベースに向けた高インピーダンス入力のアクティブ・タイプと、電源不要のパッシブ・タイプ | https://www.snrec.jp/entry/2026/12/23/110000
+- news | サウンド＆レコーディング・マガジン | 2026-12-23 | 【動画】チル・ハウスに温かみと広がりを！ ノイズのアレンジ＆エモーショナルなメロディ調整術｜Shingo Nakamuraが使うFL Studio 第3回 | https://www.snrec.jp/entry/daw/flstudio/shingo-nakamura_3
+- news | サウンド＆レコーディング・マガジン | 2026-12-23 | マイケル・ジャクソン『スリラー』も支えたコンソールの音質を踏襲のオーディオI/O！ HARRISON AUDIO Flex 10｜Rock oN Monthly Recommend vol.100 | https://www.snrec.jp/entry/PR/report/rmr100

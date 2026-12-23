@@ -1,4 +1,4 @@
-# media — 2026-12-23 (Tokyo) — 48 items
+# media — 2026-12-23 (Tokyo) — 93 items
 # kind | source | published | title | link
 
 - news | Adweek | 2026-12-22 | The 8 Creator Deals That Defined 2026 | https://www.adweek.com/media/creator-deals-defined-2026/
@@ -10,6 +10,7 @@
 - news | Adweek | 2026-12-22 | Hershey’s Serves as Co-Marketing Partner for HBO’s Harry Potter Series | https://www.adweek.com/brand-marketing/hersheys-serves-as-co-marketing-partner-for-hbos-harry-potter-series/
 - news | Adweek | 2026-12-22 | Thursday, Dec. 10 Daily Cable News Ratings: MS NOW Second in Both Categories | https://www.adweek.com/tvnewser/thursday-dec-10-2026-daily-cable-news-ratings-2/
 - news | Adweek | 2026-12-22 | The Commerce Media M&A Deals To Watch in 2027 | https://www.adweek.com/commerce/the-commerce-media-ma-deals-to-watch-in-2027/
+- news | Adweek | 2026-12-22 | Bridging the Healthcare Marketing Divide Through Omnichannel Strategy | https://www.adweek.com/brand-marketing/bridging-the-healthcare-marketing-divide-through-omnichannel-strategy/
 - news | Billboard | 2026-12-22 | Mariah Carey Celebrates 25 Weeks at No. 1 as ‘All I Want for Christmas’ Goes 2x Diamond: ‘Thank You Lambily!’ | https://www.billboard.com/music/music-news/mariah-carey-reacts-all-i-want-for-christmas-hot-100-diamond-1236411946/
 - news | Billboard | 2026-12-22 | Bernie Taupin Tells Anderson Cooper That ‘AI Has No Heart’ and That’s Why It Will Never Replace Humans: ‘Doesn’t Work in Bernie World’ | https://www.billboard.com/music/music-news/bernie-taupin-anderson-cooper-ai-has-no-heart-songwriting-1236411970/
 - news | Billboard | 2026-12-22 | Justin Bieber, Drake, Shania Twain & Every Canadian Artist to Land a Grammy Nod for Best New Artist | https://www.billboard.com/lists/canadian-artists-grammy-nods-best-new-artist-full-list/
@@ -20,6 +21,16 @@
 - news | Billboard | 2026-12-22 | 50 Cent Pardoned by N.Y. Governor for Drug Charges: ‘Mistakes Made More Than 3 Decades Ago Do Not Define the Person I Am Today’ | https://www.billboard.com/music/rb-hip-hop/50-cent-pardoned-new-york-governor-hochul-pardon-reaction-1236412054/
 - news | Billboard | 2026-12-22 | Ye & Bianca Censori Host Star-Studded Vow Renewal Ceremony With Travis Scott, Don Toliver, 2 Chainz & More in Attendance | https://www.billboard.com/music/rb-hip-hop/kanye-west-bianca-censori-vow-renewal-ceremony-star-studded-1236411949/
 - news | Billboard | 2026-12-22 | Independence Bowl 2026: How to Watch Arizona State vs. Washington Online for Free | https://www.billboard.com/culture/product-recommendations/watch-independence-bowl-washington-arizona-state-livestream-free-1236411982/
+- news | Billboard | 2026-12-22 | Rauw Alejandro Is a Dad! See Photos With His Son & Girlfriend: ‘This Love is Forever’ | https://www.billboard.com/music/latin/rauw-alejandro-baby-girlfriend-photos-1236412202/
+- news | Billboard | 2026-12-22 | Rick Ross Blesses Social Worker With New Buick at Christmas in the Gardens Community Event: ‘The Love & Dedication Never Go Unnoticed’ | https://www.billboard.com/music/rb-hip-hop/rick-ross-gives-away-buick-christmas-in-the-gardens-event-1236412152/
+- news | Billboard | 2026-12-23 | TINI & Rodrigo De Paul Share Official Photos from Their Wedding With Simple Message: ‘t&r’ | https://www.billboard.com/music/latin/tini-rodrigo-de-paul-wedding-photos-shared-1236412244/
+- news | Billboard | 2026-12-23 | Shyne Pardoned by New York Governor 25 Years After Prison Sentence for Nightclub Shooting: ‘I Am Deeply Grateful’ | https://www.billboard.com/music/rb-hip-hop/shyne-pardoned-new-york-governor-nightclub-shooting-1236412257/
+- news | Billboard | 2026-12-23 | ‘This Is My Last World Tour’: 6 Biggest Revelations From Final Episode of ‘Timberlake’ | https://www.billboard.com/lists/justin-timberlake-episode-4-recap-documentary-revelations/
+- news | Billboard | 2026-12-23 | Clint Eastwood, Iconic Movie Star & Oscar-Winning Director, Dies at 96 | https://www.billboard.com/culture/tv-film/clint-eastwood-death-1236412278/
+- news | Billboard | 2026-12-23 | Inside Clint Eastwood’s Low-Key, Lifelong Musical Career | https://www.billboard.com/music/music-news/clint-eastwood-dead-music-history-8528875/
+- news | Billboard | 2026-12-23 | Gone But Not Forgotten: Musicians We Lost in 2026 | https://www.billboard.com/photos/musicians-who-died-2026-1236163186/
+- news | Billboard | 2026-12-23 | These Last-Minute Christmas Gifts for Fitness Fanatics Don’t Require Shipping: Shop Here | https://www.billboard.com/culture/product-recommendations/digital-gift-cards-fitness-exercise-shop-online-christmas-1236412251/
+- news | Billboard | 2026-12-23 | Charli XCX Hits Back at Sky Ferreira’s Claims That ‘Wuthering Heights’ Song Lifts From Earlier Demo | https://www.billboard.com/music/music-news/charli-xcx-sky-ferreira-wuthering-heights-allegations-1236412315/
 - news | Deadline | 2026-12-22 | OWN To Premiere ‘The Lorraine’ On MLK Jr. Day Weekend, Documentary About Historic Motel Where Civil Rights Leader Was Slain | https://deadline.com/2026/12/the-lorraine-own-premiere-1237254102/
 - news | Deadline | 2026-12-22 | ‘American Gladiators’ Renewed For Season 2 At Amazon | https://deadline.com/2026/12/american-gladiators-renewed-season-2-amazon-1237256172/
 - news | Deadline | 2026-12-22 | ‘Doomsday’ Ties With ‘Brand New Day’ As 2nd Fastest To Cross $1B WW; Posts Record U.S. $47M+ Monday – Box Office | https://deadline.com/2026/12/box-office-avengers-doomsday-billion-monday-record-1237256529/
@@ -32,12 +43,33 @@
 - news | Deadline | 2026-12-22 | In Oscar-Shortlisted ‘Listen,’ A Sound Recordist Captures The Astonishing Beauty Of Nature | https://deadline.com/2026/12/listen-documentary-interview-taliesin-black-brown-hank-lentfer-1237256214/
 - news | Deadline | 2026-12-22 | ‘Ink’: Read The Screenplay For Danny Boyle’s Film About Rupert Murdoch And The Rise Of The British Tabloid Empire | https://deadline.com/2026/12/ink-script-read-the-screenplay-james-graham-1237255920/
 - news | Deadline | 2026-12-22 | CNN Renews ‘Have I Got News For You’ For Sixth Season | https://deadline.com/2026/12/cnn-renews-have-i-got-news-for-you-1237256776/
+- news | Deadline | 2026-12-22 | Get Pardoned Or Die Tryin’: 50 Cent Granted Christmas Clemency By New York Governor | https://deadline.com/2026/12/50-cent-pardon-new-york-1237256832/
+- news | Deadline | 2026-12-22 | ‘Ray Gunn’: Read The Screenplay For Brad Bird’s Long-In-The-Works Take On Detective Noir And The Future | https://deadline.com/2026/12/ray-gunn-read-the-screenplay-for-brad-birds-long-in-the-works-take-on-detective-noir-and-the-future-1237255934/
+- news | Deadline | 2026-12-22 | Everything We Know About ‘The Pitt’ Season 3 So Far | https://deadline.com/feature/the-pitt-season-3-news-updates-everything-we-know-1236928731/
+- news | Deadline | 2026-12-23 | Doc Talk Podcast At IDFA: Encounters With ‘A Fox Under A Pink Moon’ & Artistic Director Isabel Arrate Fernandez | https://deadline.com/2026/12/doc-talk-podcast-idfa-fox-under-a-pink-moon-1237256955/
+- news | Deadline | 2026-12-23 | Taylor Sheridan Says Hollywood Has A “Corrupting, Superficial Nature” & The Reason He Won’t Attend Premieres In Los Angeles | https://deadline.com/2026/12/taylor-sheridan-hollywood-corrupting-superficial-premieres-los-angeles-1237257028/
+- news | Deadline | 2026-12-23 | Clint Eastwood Dies: Oscar-Winning Hollywood Icon Behind Dirty Harry, Spaghetti Westerns & The Directorial Masterpiece ‘Unforgiven’ Was 96 | https://deadline.com/2026/12/clint-eastwood-dead-age-96-1237257065/
+- news | Deadline | 2026-12-23 | Daniel Radcliffe Shuts Down ‘Harry Potter’ Return In ‘Cursed Child’: “I Just Don’t Have The Desire” | https://deadline.com/2026/12/daniel-radcliffe-harry-potter-return-cursed-child-1237257044/
+- news | Deadline | 2026-12-23 | Hollywood Mourns Clint Eastwood: Tributes From Steven Spielberg, Hilary Swank, Morgan Freeman, Arnold Schwarzenegger & More | https://deadline.com/2026/12/hollywood-reactions-clint-eastwood-dead-tributes-1237257090/
+- news | Deadline | 2026-12-23 | Chris Hemsworth Reflects On Playing Thor Amid ‘Avengers: Doomsday’s Box Office Success: “It Has Been An Absolute Honor And A Privilege” | https://deadline.com/2026/12/chris-hemsworth-thor-avengers-doomsdays-box-office-success-1237257060/
+- news | Deadline | 2026-12-23 | ‘Avengers: Doomsday’ $355M+ Promo Campaign Sets Record, Surpassing ‘Spider-Man: Brand New Day’ | https://deadline.com/2026/12/avengers-doomsday-marketing-campaign-record-1237255848/
+- news | Deadline | 2026-12-23 | Clint Eastwood Appreciation: Why His Final Film Was One Of His Best | https://deadline.com/2026/12/clint-eastwood-appreciation-his-final-film-one-of-his-best-1237257133/
 - news | Digiday | 2026-12-22 | How experiential marketing is creating new engagement opportunities for pharma brands | https://digiday.com/sponsored/how-experiential-marketing-is-creating-new-engagement-opportunities-for-pharma-brands/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-22 | What marketers need to know about messaging as a media channel | https://digiday.com/sponsored/what-marketers-need-to-know-about-messaging-as-a-media-channel/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-23 | Digiday’s holiday menu: If the platforms were cocktails | https://digiday.com/marketing/digidays-holiday-menu-if-the-platforms-were-cocktails/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-23 | Media agency execs’ predictions on what’s going to influence them the most in 2027, part 2 | https://digiday.com/media-buying/media-agency-execs-predictions-on-whats-going-to-influence-them-the-most-in-2027-part-2/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-23 | Fashion’s AI shopping agents need a better brief from brands | https://digiday.com/marketing/fashions-ai-shopping-agents-need-a-better-brief-from-brands/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Social Media Today | 2026-12-22 | Meta will scan Muse interactions for ad targeting data | https://www.socialmediatoday.com/news/meta-will-scan-muse-interactions-for-ad-targeting-data/886651/
+- news | Social Media Today | 2026-12-22 | Meta introduces whitepaper series exploring AI for marketers | https://www.socialmediatoday.com/news/meta-introduces-whitepaper-series-exploring-ai-for-marketers/886654/
+- news | Social Media Today | 2026-12-22 | Snapchat shares insights into its gaming promotions | https://www.socialmediatoday.com/news/snapchat-shares-insights-into-its-gaming-promotions/886660/
+- news | Social Media Today | 2026-12-22 | Meta adds more data to help connect ads to conversions | https://www.socialmediatoday.com/news/meta-adds-more-data-to-help-connect-ads-to-conversions/886665/
+- news | Social Media Today | 2026-12-22 | Google says AI overviews are eating into referral traffic | https://www.socialmediatoday.com/news/google-says-ai-overviews-are-eating-into-referral-traffic/886670/
 - news | The Ankler | 2026-12-22 | Gerry Cardinale Calls David Ellison the New Walt Disney. Wall St. Disagrees | https://theankler.com/gerry-cardinale-david-ellison-walt-disney/
 - news | The Ankler | 2026-12-22 | ☀️ COMCAST’s Roberts Ejects From VERSANT | https://theankler.com/comcast-roberts-ejects-from-versant/
 - news | The Ankler | 2026-12-22 | A24 Won a 17-Way Bidding War for a Hot Book. It Then Fell Apart | https://theankler.com/a24-the-list-adaptation-yomi-adegoke-canceled/
 - news | The Ankler | 2026-12-22 | I’ve Lost Jobs, Too: My Holiday Message for Hollywood | https://theankler.com/ive-lost-jobs-too-my-holiday-message-for-hollywood/
 - news | The Ankler | 2026-12-22 | 🎧 Even Paul Giamatti Has a Hollywood Bucket List | https://theankler.com/paul-giamatti-the-debut-video-interview/
+- news | The Ankler | 2026-12-22 | Exclusive: Private Equity’s $1.2 Billion Creator War Chest — 10 Funds to Know | https://theankler.com/creator-investors-list/
 - news | TheWrap | 2026-12-22 | Netanyahu Warns Israel Is in ‘Mortal Peril’ Ahead of Trump’s Meeting With Eisenkot | https://www.thewrap.com/media-platforms/politics/netanyahu-fox-news-trump-eisenkot-iran-warning-tel-aviv-protests/
 - news | TheWrap | 2026-12-22 | Chris Hemsworth Thanks Fans for Showing Up for ‘Avengers: Doomsday’: ‘Highlight of My Career’ | https://www.thewrap.com/creative-content/movies/chris-hemsworth-avengers-doomsday-thor-fan-thank-you/
 - news | TheWrap | 2026-12-22 | Emma Stone Needs More Time to Get in and Out of Character as She Gets Older: ‘I’m Not Like Method or Anything’ | https://www.thewrap.com/culture-lifestyle/culture/emma-stone-method-acting-age-good-hang-amy-poehler/
@@ -48,4 +80,17 @@
 - news | TheWrap | 2026-12-22 | Soccer Star Diego Maradona’s Medical Team Found Criminally Responsible for His 2020 Death | https://www.thewrap.com/culture-lifestyle/sports/soccer-star-diego-maradona-medical-team-found-criminally-responsible-death/
 - news | TheWrap | 2026-12-22 | Trump Accuses New York Times of Publishing ‘Exact Opposite of the TRUTH’ in New Social Media Rant | https://www.thewrap.com/media-platforms/journalism/trump-attacks-new-york-times-truth-social-iran-war/
 - news | TheWrap | 2026-12-22 | ‘Harry Potter’ Star Paapa Essiedu Believes Alan Rickman’s Snape and His Can ‘Exist Alongside’ One Another | https://www.thewrap.com/creative-content/tv-shows/harry-potter-paapa-essiedu-alan-rickman-snape-performances/
+- news | TheWrap | 2026-12-22 | The 10 Best Sci-Fi Movies of 2026 | https://www.thewrap.com/creative-content/movies/the-10-best-sci-fi-movies-of-2026/
+- news | TheWrap | 2026-12-22 | Kevin Feige Promises MCU Will ‘Simplify Down to a Singular Universe’ Following Release of ‘Avengers: Secret Wars’ | https://www.thewrap.com/creative-content/movies/kevin-feige-says-mcu-simplify-down-avengers-secret-wars/
+- news | TheWrap | 2026-12-22 | William Kennedy, Pulitzer Prize-Winning Novelist, Dies at 98 | https://www.thewrap.com/culture-lifestyle/culture/william-kennedy-dead-pulitzer-prize-winning-ironweed-novelist/
+- news | TheWrap | 2026-12-23 | Luca Guadagnino Won’t Fault Amazon MGM Film Chief After Studio Dropped ‘Artificial’: ‘A Corporate Decision’ | https://www.thewrap.com/creative-content/movies/luca-guadagnino-defends-amazon-mgm-film-chief-after-artificial-drama/
+- news | TheWrap | 2026-12-23 | As Box Office Crosses $10 Billion, Cinema United Touts Strength of Theater Industry in Annual Report | https://www.thewrap.com/industry-news/box-office/box-office-crosses-10-billion-since-covid-pandemic-cinema-united-theater-industry-report/
+- news | TheWrap | 2026-12-23 | Clint Eastwood, Hollywood Legend and Oscar-Winning Director, Dies at 96 | https://www.thewrap.com/creative-content/movies/clint-eastwood-hollywood-legend-and-oscar-winning-director-dies-at-96/
+- news | TheWrap | 2026-12-23 | Clint Eastwood Remembered by Hollywood as a ‘Maverick’ and an ‘American Icon’ | https://www.thewrap.com/creative-content/movies/clint-eastwood-dead-hollywood-tributes/
+- news | TheWrap | 2026-12-23 | Clint Eastwood’s Life in Photos: From Western Star to Oscar-Winning Director | Gallery | https://www.thewrap.com/culture-lifestyle/culture/clint-eastwood-dead-life-in-photos-actor-director/
+- news | TheWrap | 2026-12-23 | The Best Blu-Rays of 2026 | https://www.thewrap.com/creative-content/movies/best-new-blurays-dvds-2026/
+- news | TheWrap | 2026-12-23 | Clint Eastwood Deconstructed Heroic Male Archetypes | Appreciation | https://www.thewrap.com/creative-content/movies/clint-eastwood-hollywood-legacy-unpacked-appreciation/
 - news | Tubefilter | 2026-12-22 | “Misinfo-Wrapped” reveals the misleading and deceptive YouTube videos you watched this year | https://www.tubefilter.com/2026/12/22/misinfo-wrapped-youtube-misinformation-recap-mit-media-lab/
+- news | Tubefilter | 2026-12-22 | Netflix gets physical by adding bodybuilder Jesse James West to its creator lineup | https://www.tubefilter.com/2026/12/22/jesse-james-west-fitness-creator-netflix-deal/
+- news | Tubefilter | 2026-12-22 | Gen Z visits to movie theaters are up 35% since 2022, and TikTok is a big reason why | https://www.tubefilter.com/2026/12/22/gen-z-movie-habits-tiktok-cinema-united/
+- news | Tubefilter | 2026-12-23 | Roblox is facing 200+ lawsuits. The FTC just filed another one. | https://www.tubefilter.com/2026/12/22/roblox-ftc-lawsuit-child-safety/

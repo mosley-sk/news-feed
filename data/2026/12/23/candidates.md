@@ -1,71 +1,71 @@
 # Candidates — 2026-12-23 (Tokyo) — last 24h
-# 1417 items collected, 1398 after mutes, 1289 distinct stories; top stories per section below.
+# 1878 items collected, 1859 after mutes, 1688 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (199 stories)
-- 9.0 | news | 5 sources: The Register; Al Jazeera; France 24; Space.com +1 | 2026-12-22 | SpaceX launches Starship rocket, attempts first double catch of booster and spacecraft | https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft
-  > SpaceX launched its giant Starship rocket from Texas on Monday, successfully catching its Super Heavy booster at the launch pad as it attempts to recover both stages of the vehicle for the first time. The upper stage is due to return on Tuesday after releasing 24 Starlink satellites, in a test of the fully reusable rocket central to Elon Musk's ambitions for lunar and Mars missions.
-  also: https://www.theregister.com/science/2026/12/22/spacex-launches-starship-and-catches-a-super-heavy-booster/5318101 https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss
-- 8.0 | news | 3 sources: France 24; The Japan Times; CNBC Top News | 2026-12-22 | US House approves chip export controls | https://www.france24.com/en/us-house-approves-chip-export-controls
+## world (220 stories)
+- 11.5 | news | 8 sources: Al Jazeera; DW World; France 24; The Japan Times +4 | 2026-12-23 | Clint Eastwood, ‘Dirty Harry’ Star and Oscar-Winning Director, Dies at 96 | https://variety.com/2026/film/news/clint-eastwood-dead-dirty-harry-oscar-winning-director-1236983344/
+  > Clint Eastwood, the legendary actor and director whose iconic performances in films of the 1960s and 1970s such as “Dirty Harry” were matched by his work behind the camera such as the Oscar-winning “Unforgiven” and “Million Dollar Baby,” died Tuesday in Carmel, Calif. He was 96. Eastwood was in a category of his own as […]
+  also: https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss
+- 6.5 | news | 2 sources: France 24; CNBC Top News | 2026-12-22 | US House approves chip export controls | https://www.france24.com/en/us-house-approves-chip-export-controls
   > Beijing is threatening to take “resolute measures” if a bill unanimously passed by US lawmakers to tighten export controls on semiconductors crucial to artificial intelligence becomes law. The proposed restrictions come amid controversy surrounding Nvidia, after its CEO, Jensen Huang, was reportedly linked to a woman accused of spying for China and circumventing existing export bans. US lawmakers…
-  also: https://www.france24.com/en/video/20261222-nvidia-scandal-us-congress-passes-bill-tightening-chip-export-controls https://www.japantimes.co.jp/business/2026/12/22/tech/ai-chip-curbs-congress-nvidia/
-- 6.5 | news | 2 sources: France 24; The Verge | 2026-12-22 | How the Nvidia scandal rattled the US in the AI race with China | https://www.france24.com/en/business/20261222-how-the-nvidia-scandal-rattled-the-us-in-the-ai-race-with-china
-  > A romantic affair, an alleged spy and microchips smuggled to China… The Jensen Huang scandal took an explosive turn when the Nvidia CEO was summoned to testify before Congress, accused of jeopardizing US national security, and President Donald Trump personally intervened in the case. Behind the scandal lies a more significant issue: the future of America's AI dominance. Is the US at risk of…
-  also: https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia
-- 5.5 | news | 4 sources: BBC World; The Guardian World; New York Times World; Al Jazeera | 2026-12-22 | Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq | https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq
-  > An Iraqi militant also died in the attack, which Iraq’s prime minister called a ‘blatant violation of international law’ Iran has vowed “a painful revenge” and accused the US of terrorism and violating Iraqi sovereignty after America’s assassination on Monday of three Iranians and one Iraqi militant driving along the Basra-Baghdad highway. Iran also struck Ali Al Salem, a US airbase in Kuwait, on…
-  also: https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html
+  also: https://www.france24.com/en/video/20261222-nvidia-scandal-us-congress-passes-bill-tightening-chip-export-controls https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html
+- 6.0 | news | 3 sources: BBC World; DW World; Al Jazeera | 2026-12-22 | Could Russia-Ukraine Christmas truce lead to a longer ceasefire? | https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf
+  > A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.
+  also: https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss
 - 5.0 | news | 1 sources: France 24 | 2026-12-22 | Argentine court to rule if Maradona killed by negligent doctors | https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors
   > The high-intensity six-month trial of Diego Maradona's medical team will come to a climax in Buenos Aires Tuesday as judges rule whether the three doctors, two nurses, and a psychologist caring for the football legend after a minor brain surgery will be liable for his death. Maradona's passing at age 60 plunged the country into mourning in the middle of the Covid-19 pandemic.
-- 4.5 | news | 2 sources: BBC World; DW World | 2026-12-22 | Could Russia-Ukraine Christmas truce lead to a longer ceasefire? | https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf
-  > A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about…
-  also: https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss
 - 4.5 | news | 2 sources: BBC World; The Guardian World | 2026-12-22 | Six members of Diego Maradona’s medical team convicted over footballer’s death | https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death
-  > Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina has convicted six members of Diego…
+  > Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina has convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that judges concluded led to the football legend’s death in 2020. Three defendants were convicted of homicide with conditional intent by omission, including the lead…
   also: https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss
 - 4.5 | news | 2 sources: BBC World; Japan Today | 2026-12-22 | Attack in Sanaa kills 17; Houthis and Saudi-backed Yemeni government trade blame | https://japantoday.com/category/world/attack-in-sanaa-kills-17-houthis-and-saudi-backed-yemeni-government-trade-blame1
   > At least 17 people were killed and 30 wounded in an attack on a camp housing impoverished families on the outskirts of Yemen's Houthi-controlled capital Sanaa,…
   also: https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss
+- 4.5 | news | 2 sources: New York Times World; Science (news) | 2026-12-22 | What to Know About the Mysterious New MERS Cases in China | https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html
+  > Officials are investigating how three cases of the Middle East Respiratory Syndrome emerged in the country’s northwest, killing one person and sickening two…
+  also: https://www.science.org/content/article/mysterious-mers-cases-china-are-no-cause-alarm-scientists-say
 - 4.5 | news | 2 sources: NPR World; Japan Today | 2026-12-22 | North Korean leader Kim calls for further expansion of nuclear forces in 2027 | https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027
   > The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm…
   also: https://japantoday.com/category/world/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027
-- 4.5 | news | 2 sources: BBC Asia; The Japan Times | 2026-12-22 | Source of Mers virus cases in China remains unexplained | https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss
-  > No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully.
-  also: https://www.japantimes.co.jp/news/2026/12/22/asia-pacific/science-health/who-mers-virus-china/
 - 4.0 | news | 3 sources: BBC World; Al Jazeera; France 24 | 2026-12-22 | Gadi Eisenkot to meet with Trump in Florida | https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida
   > Gadi Eisenkot is heading to Florida for his first overseas visit as Israel's new prime minister, where he is due to meet US President Donald Trump on Tuesday…
   also: https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss
+- 4.0 | news | 3 sources: BBC World; The Guardian World; Al Jazeera | 2026-12-22 | Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq | https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq
+  > An Iraqi militant also died in the attack, which Iraq’s prime minister called a ‘blatant violation of international law’ Iran has vowed “a painful revenge” and…
+  also: https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss
 - 4.0 | news | 3 sources: BBC World; CNBC Top News; Japan Today | 2026-12-22 | Trump says his foundation buying Red Cross HQ for White House annex | https://japantoday.com/category/world/trump-says-his-foundation-buying-red-cross-hq-for-white-house-annex
   > U.S. President Donald Trump said Tuesday that his administration will sell the American Red Cross headquarters to his own presidential library foundation for…
   also: https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss https://www.cnbc.com/2026/12/22/trump-red-cross-washington-dc-headquarters.html
+- 4.0 | news | 3 sources: France 24; CNBC Top News; The Guardian World | 2026-12-22 | Donald Trump greets Israeli prime minister Gadi Eisenkot with warm words | https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago
+  > US president welcomes new leader to Mar-a-Lago, with private discussions likely to include ensuring Iran does not acquire nuclear weapon US politics: live…
+  also: https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html
 
-## japan (90 stories)
-- 6.0 | news | 1 sources: The Japan Times | 2026-12-22 | Surveillance tools and intelligence build-out boost U.S. immigration enforcement | https://www.japantimes.co.jp/news/2026/12/22/world/politics/ice-target-lists-intelligence/
-  > Authorities are spending hundreds of millions of dollars on an expansive, integrated system while hiring more analysts to assist field agents.
+## japan (100 stories)
 - 5.5 | news | 2 sources: Japan Today; The Japan Times | 2026-12-22 | Yamanashi to charge ¥13,000 per 5 minutes for Mount Fuji helicopter rescues | https://japantoday.com/category/national/amanashi-to-charge-%C2%A513-000-per-5-minutes-for-Mount-Fuji-helicopter-rescues
   > Off-season Mount Fuji climbers who wind up needing a helicopter rescue were warned Tuesday they face fees of 13,000 yen per five minutes of flight. The increase is…
-  also: https://www.japantimes.co.jp/news/2026/12/22/japan/yamanashi-fees-off-season-helicopter-rescues/
-- 5.0 | official | 1 sources: Bank of Japan | 2026-12-22 | Bank of Japan Accounts (December 20) | http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm
+  also: https://japantoday.com/category/national/Yamanashi-to-charge-%C2%A510-300-per-5-minutes-for-Mount-Fuji-helicopter-rescues https://www.japantimes.co.jp/news/2026/12/22/japan/yamanashi-fees-off-season-helicopter-rescues/
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-22 | Japanese Government Bonds Held by the Bank of Japan | http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx
-- 4.0 | news | 1 sources: The Japan Times | 2026-12-22 | No place like home: For foreign residents in Japan, the holidays can be a lonely occasion | https://www.japantimes.co.jp/community/2026/12/22/our-lives/foreign-residents-holiday-loneliness/
-  > The holidays are supposed to be a joyous occasion. But for many, they can also bring loneliness — and homesickness — to the forefront.
 - 4.0 | news | 1 sources: Japan Today | 2026-12-22 | Japan eyes paying upper ¥1 tril for hosting U.S. bases in next 5 years | https://japantoday.com/category/politics/update1-japan-eyes-paying-upper-1-tril.-range-for-hosting-u.s.-bases-in-next-5-yrs
   > The Japanese government is seeking to raise its contribution toward the cost of stationing U.S. forces in Japan to the upper 1 trillion yen range for the next…
 - 3.0 | news | 1 sources: Japan Today | 2026-12-22 | Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go | https://japantoday.com/category/business/jensen-huang-promises-changes-at-nvidia-will-help-it-keep-better-track-of-where-its-chips-go
-  > As Nvidia navigates a scandal surrounding China's access to its technology, CEO Jensen Huang is vowing that changes at the company will help it keep better…
+  > As Nvidia navigates a scandal surrounding China's access to its technology, CEO Jensen Huang is vowing that changes at the company will help it keep better track of…
 - 3.0 | news | 1 sources: Japan Today | 2026-12-22 | Fencing World Cup in Paris canceled over Russian athletes' participation | https://japantoday.com/category/sports/fencing-world-cup-in-paris-canceled-over-russian-athletes%27-participation
-  > A fencing World Cup in France was canceled on Tuesday after the sport’s governing body allowed Russian athletes to compete, a move incompatible with the latest…
+  > A fencing World Cup in France was canceled on Tuesday after the sport’s governing body allowed Russian athletes to compete, a move incompatible with the latest EU sanctions…
 - 3.0 | news | 1 sources: Japan Today | 2026-12-22 | For 'Artificial' star Andrew Garfield, Open AI's Sam Altman is enigma | https://japantoday.com/category/entertainment/for-%27artificial%27-star-andrew-garfield-open-ai%27s-sam-altman-is-enigma
   > Andrew Garfield really tried to inhabit Sam Altman when he took on the role for "Artificial," but he admits that even after months of work, the OpenAI…
 - 3.0 | news | 1 sources: Japan Today | 2026-12-22 | OpenAI offers some partners advanced AI models unavailable to public | https://japantoday.com/category/tech/openai-offers-some-partners-advanced-ai-models-unavailable-to-public
   > OpenAI has announced a new program called Voyager that gives select partners access to artificial intelligence (AI) models that are more advanced than what it…
+- 3.0 | news | 1 sources: The Japan Times | 2026-12-23 | Washington sought Tokyo’s help over 1994 North Korea accord, records show | https://www.japantimes.co.jp/news/2026/12/23/japan/politics/diplomatic-records-1994-us-north-korea/
+  > The Agreed Framework envisioned North Korea would be given light-water reactors and heavy oil in exchange for dismantling graphite-moderated reactors.
+- 3.0 | news | 1 sources: The Japan Times | 2026-12-23 | Mexico aims to keep Taiwan servers from inflating its U.S. trade surplus | https://www.japantimes.co.jp/news/2026/12/23/world/politics/mexico-taiwan-servers-us-trade/
+  > Soaring demand for servers to power AI data centers has exacerbated the trade imbalance between the Mexico and the U.S.
+- 3.0 | news | 1 sources: The Japan Times | 2026-12-23 | ICC names Japan and 10 other countries to new group for contacting nonmembers | https://www.japantimes.co.jp/news/2026/12/23/japan/politics/icc-dialogue-group/
+  > The Japanese government hopes to draw on its alliance with the U.S. to play an active role in efforts to have U.S. sanctions against the court lifted.
 
-## markets (78 stories)
+## markets (77 stories)
 - 5.0 | news | 1 sources: CNBC Top News | 2026-12-23 | Wednesday's big stock stories: What’s likely to move the market in the next trading session | https://www.cnbc.com/2026/12/22/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html
   > The S&P 500 snapped a four-day rally on Tuesday as chip stocks sold off after Congress passed an AI chip export control measure.
-  also: https://www.cnbc.com/2026/12/21/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html
 - 5.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-22 | Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine. | https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories
   > U.S. regulators are expected to decide whether to approve the experimental cancer vaccine by June of next year.
 - 4.0 | news | 3 sources: CNBC Top News; TechCrunch; Phys.org | 2026-12-22 | SpaceX Starship blasts off on a test flight redo, booster returns to pad this time | https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html
@@ -86,7 +86,7 @@
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-22 | Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX | https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html
   > Jim finds SpaceX increasingly compelling because some of its once-speculative growth opportunities are becoming tangible businesses with earnings potential.
 
-## tech (203 stories)
+## tech (264 stories)
 - 6.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-22 | Can NVIDIA Alpamayo2-Edge-Robotics Replace Nav2? Lessons from Testing a Vision-Language-Action Model for Indoor Navigation | https://arxiv.org/abs/2612.31680
   > Vision-Language-Action (VLA) models aim to guide autonomous robots directly from RGB observations and natural-language instructions without requiring prebuilt maps. NVIDIA recently introduced Alpamayo 2 Edge for Robotics and reported strong results on indoor route-following and object-goal navigation benchmarks. However, independent closed-loop evaluations comparing foundation VLA navigation…
 - 6.0 | blog | 1 sources: Simon Willison | 2026-12-22 | datasette-export-database 0.3a3 | https://simonwillison.net/2026/Dec/22/datasette-export-database/
@@ -95,29 +95,32 @@
   > Financial Times : Nvidia, AMD, Broadcom, SK Hynix, Samsung, TSMC, ASML, and other chip stocks fall after the House passes new chip curbs; NVDA is down 40%+ from its October peak — Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing
 - 5.0 | news | 1 sources: Techmeme | 2026-12-22 | Trump leaves world guessing on chip crackdown spurred by Nvidia (Politico) | https://www.techmeme.com/261222/p45#a261222p45
   > Politico : Trump leaves world guessing on chip crackdown spurred by Nvidia — President Donald Trump has given little indication whether he'll sign a sweeping chip export control package, leaving the tech industry and foreign leaders uncertain whether new limits on the sale of advanced semiconductors will become law.
-- 4.5 | blog,news | 2 sources: Techmeme; Simon Willison | 2026-12-21 | Opus 5.6 tops Artificial Analysis' Intelligence Index, with Opus 5.6 (xhigh) matching Fable 5.2 (max) at ~10% of the cost/task; knowledge work results are mixed (Artificial Analysis) | https://www.techmeme.com/261221/p45#a261221p45
-  > Artificial Analysis : Opus 5.6 tops Artificial Analysis' Intelligence Index, with Opus 5.6 (xhigh) matching Fable 5.2 (max) at ~10% of the cost/task; knowledge work results are mixed — Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index …
-  also: https://simonwillison.net/2026/Dec/21/artificial-analysis/
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-22 | Speaking To, Around, and About: Public Encounters with LLM-Powered Conversational Robots | https://arxiv.org/abs/2612.31469
-  > Conversational robots are typically designed to support exchanges between one user and one robot, an assumption that breaks down in public spaces. We report on…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-22 | MXI-RoboICL: Geometry-Aware Embodied In-Context Learning | https://arxiv.org/abs/2612.31854
-  > Learning manipulation from a single visual demonstration requires relating the demonstrated actions to the robot and camera configuration in a new scene.…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-22 | Hidden Solver Dependencies in LLM-Generated Manipulation Controllers | https://arxiv.org/abs/2612.32182
-  > Updating an inverse kinematics (IK) solver can cause a previously successful robot controller to fail even when its code and motion interface stay fixed. We…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-22 | Which Embodied Reasoning Fields Matter? An Intervention-Guided Compact Textual Interface for VLAs | https://arxiv.org/abs/2612.32213
-  > Explicit reasoning in vision-language-action models lets us inspect and edit decisions before a robot acts. Which parts of an embodied chain of thought are…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-22 | EvoDex: Unlocking Complex Dexterous Manipulation with Self-Evolving Agents | https://arxiv.org/abs/2612.32395
-  > Despite recent advances in multimodal large language models (MLLMs) and coding agents, complex dexterous manipulation remains challenging due to intricate…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-22 | WBC-Agent: Scaling Self-Improving Agents for Humanoid Whole-Body Control | https://arxiv.org/abs/2612.32725
-  > Scaling autonomous self-improvement offers a path toward general-purpose humanoids whose capabilities continually expand through experience. Existing agentic…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-22 | Density-Aware Policy Adaptation for Reference-Guided Whole-Body Loco-Manipulation | https://arxiv.org/abs/2612.32859
-  > Whole-body loco-manipulation represents a core capability of embodied agents, particularly for humanoid robots across diverse real-world applications. Existing…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-22 | Think Slow, Act Fast: Distilling Slow Frontier Agents for Dynamic Manipulation | https://arxiv.org/abs/2612.32909
-  > Frontier agents can solve manipulation tasks without task-specific training, but their inference latency prevents them from handling moving objects. We…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-22 | Collaborative embodied question answering via scene-graph augmented memory probing | https://arxiv.org/abs/2612.33028
-  > Embodied question answering (EQA) suffers from limited onboard reasoning capacity, leading to degraded answer ac?curacy. Collaborative EQA (CoEQA) is a…
+- 4.0 | news | 3 sources: The Register; Space.com; BBC World | 2026-12-21 | SpaceX launches Starship Flight 16 megarocket, catches giant booster in double landing attempt (video) | https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites
+  > For the first time in nearly two years, SpaceX has recovered the first stage of its Starship megarocket —and it has a chance to complete a historic double-catch tomorrow (Dec. 22).
+  also: https://www.theregister.com/science/2026/12/22/spacex-launches-starship-and-catches-a-super-heavy-booster/5318101 https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-23 | Scaling Reinforcement Learning in World Models for Generalist Embodied Agents | https://arxiv.org/abs/2612.35592
+  > We investigate whether scaling reinforcement learning (RL) in a world model improves robot policy generalization to unseen real-world tasks. We begin by…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-23 | Reactive Control for Discrete Action Vision-Language Navigation: Bridging CoT-VLN Planners and Safe Execution | https://arxiv.org/abs/2612.35640
+  > Discrete vision-language navigation systems face a critical planning-execution gap as planners predict action chunks while agents execute commands…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-23 | Exploration of a New Inter-Limb Coordination Training Paradigm using Socially Assistive Aerial Robots and Humanoid Synthetic Agents | https://arxiv.org/abs/2612.35882
+  > Infant contingency learning environments typically use tangible interactive tools that offer a single reward. Aerial robots, capable of dynamic…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-23 | LongRua-Mech: Agency Above, Accountability Below for Compositional Robot-Use Agents | https://arxiv.org/abs/2612.36158
+  > We present LongRua-Mech, a training-free, contract-governed robot-use agent runtime built on an explicit architectural separation: policy agency above,…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-23 | HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own | https://arxiv.org/abs/2612.36163
+  > We introduce HomeBody, a platform that enables humanoids to perform open-ended tasks in unfamiliar environments. Our method combines off-the-shelf frontier…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-23 | ForceDuplex: Full-Duplex Force-Aware Robot Agents that Listen, Feel and Revise While Acting | https://arxiv.org/abs/2612.36391
+  > Many robot agents process new instructions only after the current action or inference step ends. We introduce ForceDuplex, a full-duplex robot-use agent that…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-23 | TempoPlan: Programmatic Task Planning with Online Scene Adaptation for Laboratory Robotics | https://arxiv.org/abs/2612.36513
+  > Robotic manipulation in biomedical laboratories must accommodate changes in object and equipment layouts while completing tasks within platform-defined…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-23 | Multi-Domain Scenario Specification and Simulation | https://arxiv.org/abs/2612.36544
+  > Multi-domain autonomous systems, in which heterogeneous agents, such as unmanned aerial vehicles, ground vehicles, and ships operate together, are becoming…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-23 | Grounding Visual Evidence for Long-Range Language-Conditioned Navigation | https://arxiv.org/abs/2612.36646
+  > Long-range language-conditioned visual navigation (LCVN) requires embodied agents to follow natural-language instructions across environments spanning hundreds…
 
-## science (92 stories)
+## science (134 stories)
+- 7.5 | journal | 1 sources: PNAS | 2026-12-14 | Personalized advice from whole-farm optimization helps smallholders improve profitability and raise income | https://www.pnas.org/doi/abs/10.1073/pnas.2616111123?af=R
+  > Proceedings of the National Academy of Sciences, Volume 123, Issue 51, December 2026. SignificanceAgricultural policy and extension often rely on blanket and piecemeal recommendations, leaving farm-specific mismatches and trade-offs in resource allocation that can limit household benefits. To help address this issue, the study brings whole-...
+  also: https://www.pnas.org/doi/abs/10.1073/iti5126123?af=R https://www.pnas.org/doi/abs/10.1073/pnas.2637488123?af=R
 - 6.0 | news | 1 sources: Phys.org | 2026-12-22 | Hundreds of radio-loud supermassive black hole candidates discovered in the early universe | https://phys.org/news/2026-12-hundreds-radio-loud-supermassive-black.html
   > A total of 352 supermassive black hole candidates emitting strong radio waves have been identified in the early universe, just 800 million to 1.6 billion years after the Big Bang. By combining deep, wide-field optical images from the Subaru Telescope with observations from the U.S. radio telescope known as the Very Large Array (VLA), the research team identified distant objects that have been…
 - 5.0 | news | 1 sources: Phys.org | 2026-12-22 | Scientists turn ordinary gut bacteria into longevity boosters for fruit flies | https://phys.org/news/2026-12-scientists-ordinary-gut-bacteria-longevity.html
@@ -127,7 +130,7 @@
 - 4.5 | journal | 1 sources: Nature Communications | 2026-12-22 | SimMOF: AI agent for automated MOF simulations | https://www.nature.com/articles/s41467-026-80768-2
   > Nature Communications, Published online: 22 December 2026; doi:10.1038/s41467-026-80768-2 This study introduces SimMOF, a large language model (LLM)-based multi-agent framework that automates simulations of metal-organic frameworks, making computational materials research more accessible and efficient.
 - 4.5 | journal | 1 sources: Nature Communications | 2026-12-22 | Effective strategies to control a large chikungunya fever outbreak in China | https://www.nature.com/articles/s41467-026-80681-8
-  > Nature Communications, Published online: 22 December 2026; doi:10.1038/s41467-026-80681-8 This is a modeling study of China’s 2025 chikungunya outbreak, which found that early and combined interventions, particularly vector control plus bite reduction, were most effective at limiting the scale of the epidemic.
+  > Nature Communications, Published online: 22 December 2026; doi:10.1038/s41467-026-80681-8 This is a modeling study of China’s 2025 chikungunya outbreak, which…
 - 4.5 | journal | 1 sources: Nature | 2026-12-21 | Anthropic’s call for biological ‘conjecture’ collaborations comes under scrutiny | https://www.nature.com/articles/d41586-026-04177-7
   > Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04177-7 The company has already filed patent applications related to some of its early…
 - 4.0 | news | 1 sources: ScienceDaily top science | 2026-12-22 | Supermassive black holes may be hurtling through galaxies at millions of miles an hour | https://www.sciencedaily.com/releases/2026/12/261213035426.htm
@@ -136,30 +139,28 @@
   > Recent advances in machine learning have helped improve the analysis of large ecological datasets. A new study published in Limnology and Oceanography: Methods…
 - 4.0 | news | 1 sources: Phys.org | 2026-12-22 | Why parasitic space aliens could be the real Grinches | https://phys.org/news/2026-12-parasitic-space-aliens-real-grinches.html
   > Unlike the Grinch, who stole Christmas yet had a Dickensian change of heart, predatory species of the sort that attacked Earth in Roland Emmerich's 1996 movie…
-- 4.0 | news | 1 sources: Phys.org | 2026-12-22 | Mixing two elements activates the idle surface of an atomically thin catalyst | https://phys.org/news/2026-12-elements-idle-surface-atomically-thin.html
-  > Hydrogen is often described as a clean fuel of the future, but making it efficiently depends on catalysts that speed up the step where hydrogen ions combine…
 
-## physics (98 stories)
+## physics (176 stories)
 - 4.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-22 | Inverse design of optical neural networks with gate-based quantum computers | https://arxiv.org/abs/2612.31518
   > Designing optical neural networks requires computationally intensive optimisation, while exploring alternative architectures can demand costly experimental modifications. Here, we introduce a modular, programmable quantum circuit platform for the inverse design of optical neural networks, enabling both the emulation of existing architectures and the discovery of new ones. By mapping optical…
+- 4.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-23 | Signalling across a black-hole horizon with entangled pilot waves beyond the Born rule | https://arxiv.org/abs/2612.36622
+  > In standard quantum theory on a curved spacetime, no signal can propagate from inside a black-hole event horizon to the exterior because local interior operations leave the exterior reduced state unchanged. In de Broglie-Bohm pilot-wave mechanics, individual entangled trajectories respond across the horizon on a preferred foliation, and operational no-signalling holds only as a statistical…
 - 3.5 | preprint | 1 sources: arXiv physics.app-ph | 2026-12-22 | Comparing Performance and Stability of Polyaniline-based Composites with Ti3C2Tx, MoS2 and WO3 for Ammonia Sensing | https://arxiv.org/abs/2612.31410
   > Room-temperature gas sensing is essential for the development of portable and low-consumption devices. For this, chemiresistive transducers relying on conductive polymers such as polyaniline (PANI) are widely regarded as promising candidates. However, their practical implementation remains hindered by limited reproducibility, poor stability, and aging effects. Moreover, the lack of comparative…
 - 3.5 | preprint | 1 sources: arXiv physics.app-ph | 2026-12-22 | SAGE: Synthetic Aging for a Grid Environment | https://arxiv.org/abs/2612.32848
   > Long operating records for grid-scale batteries rarely include publicly available, validated measurements of health and performance. This shortage limits the data available to evaluate financial forecasts and train diagnostic models. We present SAGE, Synthetic Aging for a Grid Environment, which runs on a standard laptop and supplies synthetic records by simulating hourly operation over the…
 - 3.5 | preprint | 1 sources: arXiv physics.app-ph | 2026-12-22 | Sensitivity Analysis of Grid-Battery Service Life and Revenue: A Demonstration with SAGE | https://arxiv.org/abs/2612.32869
   > We demonstrate a strategy for sensitivity analysis of grid-battery service life and revenue, using the SAGE simulator as a worked example. The strategy simulates fleets across declared ranges of uncertain aging and operating parameters, fits Gaussian-process models to the results, ranks the parameters for each outcome, and checks selected predictions with further simulations. In the example, ten…
-- 3.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-22 | Amortized Quantum Layer Training for Language Models | https://arxiv.org/abs/2612.31419
-  > The integration of quantum computing with large language models has been gaining significant research interest. Recent studies have shown that replacing linear projection layers in LLM components with parameterized quantum circuits results in similar accuracy to classical LLMs while reducing the number of parameters. Yet existing work focuses on accuracy, and there is insufficient work on…
 
-## materials (55 stories)
+## materials (108 stories)
 - 4.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-22 | Orbital-Mixing Stabilization and Segment-Length Selection of Staggered Magnetic States in Bulk FeSe | https://arxiv.org/abs/2612.33251
   > First-principles calculations of bulk FeSe repeatedly find staggered collinear magnetic segments---notably dimers (22) and trimers (33)---lying below the stripe antiferromagnetic (SAFM) phase within a few meV/Fe. To distinguish short-segment stabilization from length selection, we apply site- and orbital-resolved local moment and off-diagonal occupation constraints in VASP's projector…
+- 4.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-23 | pyKMC: A modular framework for adaptive kinetic Monte Carlo | https://arxiv.org/abs/2612.36047
+  > Atomistic simulations of thermally activated processes, such as the annealing of radiation damage, must reach time scales far beyond those accessible to molecular dynamics (MD). We present pyKMC, an open-source Python framework for adaptive off-lattice kinetic Monte Carlo (KMC) that builds its event catalog on the fly, without assuming a lattice or a predefined set of mechanisms. Local atomic…
 - 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-22 | auto-MLWFs: an agent skill for automated construction of maximally localized Wannier functions from VASP calculations | https://arxiv.org/abs/2612.32965
   > Maximally localized Wannier functions (MLWFs) are the standard route from density functional theory (DFT) to compact tight-binding Hamiltonians. For entangled bands, however, their construction still hinges on expert choices of trial orbitals and energy windows and on visual inspection of interpolated bands. This makes Wannierization time-consuming for newcomers, laborious even for experienced…
 - 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-22 | Optoelectronic and photovoltaic properties of lead-free Ca$_{3}$BiBr$_{3}$ halide perovskite under strain: a DFT and SCAPS-1D study | https://arxiv.org/abs/2612.33718
   > Lead-free inorganic halide perovskites are attracting growing interest as solar absorbers. Here, first-principles density functional theory was used to examine how compressive and tensile strain from -4 % to +4 % alters the structural, electronic, optical and mechanical properties of the cubic lead-free halide perovskite Ca$_{3}$BiBr$_{3}$. Unstrained Ca$_{3}$BiBr$_{3}$ has a direct PBE band gap…
-- 1.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-22 | A symmetry-breaking defect in diamond as a stringent test for machine-learned potentials | https://arxiv.org/abs/2612.31586
-  > Defects govern the functionality of many materials, yet their subtle structural distortions and complex energy landscapes pose challenges for machine-learned interatomic potentials (MLIPs). Here, we construct a dataset of nitrogen-related defects in diamond and compare the performance of MLIPs trained from scratch with that of foundation models used both with and without fine-tuning. Going beyond…
 
 ## biology (56 stories)
 - 6.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-21 | Multi-second cortical waves maintain hierarchical alignment across species and consciousness states with speed scaling allometrically | https://www.biorxiv.org/content/10.64898/2026.12.18.775145v1?rss=1
@@ -175,9 +176,11 @@
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-22 | Return to Childhood Memories? Hippocampal-vmPFC Reorganization Accompanies the Loss of Autobiographical Memory Recency in Alzheimer's Disease | https://www.biorxiv.org/content/10.64898/2026.12.19.775480v1?rss=1
   > INTRODUCTION. Autobiographical memory (AM) impairment is a hallmark of Alzheimer's disease (AD); however, it remains unclear whether impairments are uniform…
 
-## health (117 stories)
+## health (164 stories)
 - 6.5 | preprint | 1 sources: medRxiv (all) | 2026-12-22 | Uneven progress in survival across high-income Asia: a comparative analysis of age, cause, and geographic inequalities | https://www.medrxiv.org/content/10.64898/2026.12.21.26371090v1?rss=1
   > Background: Taiwan has near-universal health insurance, yet its life expectancy has risen more slowly than in neighbouring high-income Asian countries. We aimed to identify the age groups and causes of death underlying this slower progress and to compare geographic inequalities with neighbouring countries. Methods: We analysed cause-specific mortality for 2000-2019 from World Health Organization…
+- 5.5 | preprint | 1 sources: medRxiv (all) | 2026-12-22 | Durability and Cross-Neutralising Antibody Responses to Bundibugyo Virus following Zaire Ebolavirus-specific Prime and Boost Vaccinations | https://www.medrxiv.org/content/10.64898/2026.12.22.26371164v1?rss=1
+  > Background. In the absence of a Bundibugyo virus (BDBV)-specific vaccine, the 2026 BDBV outbreak in the Democratic Republic of the Congo underlines the need for better understanding of the cross-reactive antibody responses elicited by existing vaccines designed against Zaire ebolavirus (EBOV), particularly the durability of these responses, and their capacity to be recalled by booster…
 - 5.0 | news | 1 sources: Medical Xpress | 2026-12-22 | Could a grocery prescription help lower blood pressure? A pilot program shows early promise | https://medicalxpress.com/news/2026-12-grocery-prescription-blood-pressure-early.html
   > Food insecurity is a major issue across the globe, with 1 in 7 U.S. households (13.7%) experiencing food insecurity, or a lack of access to an affordable, nutritious diet, in 2024. A small-scale clinical trial called THRIVE investigated whether a "food-is-medicine" program with a culturally tailored intervention is feasible and can help Black and Hispanic adults with high blood pressure who live…
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-22 | Frequent, asymptomatic sampling and sensitive sequencing assays required to infer infection dynamics from P. falciparum genetic data | https://www.medrxiv.org/content/10.64898/2026.12.20.26371067v1?rss=1
@@ -185,15 +188,13 @@
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-22 | Burden of enteric and non-enteric adenovirus-associated pediatric diarrhea in low-and middle-income countries | https://www.medrxiv.org/content/10.64898/2026.12.21.26371102v1?rss=1
   > Species F enteric adenovirus types 40 and 41 have long been recognized as important etiologic agents of severe childhood diarrhea, but the role of the myriad non-enteric adenovirus types in pediatric diarrhea burden remains unclear. To address this, we employed an amplicon-based sequencing approach to identify all infecting adenovirus types detected in the stool of diarrheal cases and matched…
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-22 | Social and Behavioral Drivers of Intention to Vaccinate among Caregivers of Children 12-23 months of Age in Uganda, August to September 2024 | https://www.medrxiv.org/content/10.64898/2026.12.19.26370966v1?rss=1
-  > Introduction: Although basic vaccine coverage among children aged 12-23 months in Uganda increased from 55% to 63% between 2016 and 2022, there is still vaccine-specific hesitancy and regional disparities in vaccination coverage. We estimated the proportion of caregivers of children aged 12-23 months who intended to vaccinate their children with all recommended vaccines and determined the factors…
+  > Introduction: Although basic vaccine coverage among children aged 12-23 months in Uganda increased from 55% to 63% between 2016 and 2022, there is still…
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-22 | Network-level brain changes after ECT correlated with clinical outcomes in schizophrenia | https://www.medrxiv.org/content/10.64898/2026.12.21.26371083v1?rss=1
   > Introduction Electroconvulsive therapy (ECT) induces changes in grey matter volume, but studies in schizophrenia differ on whether, and in which regions, these…
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-22 | The health crisis beyond Ebola: mortality and health survey in conflict-affected Mweso and Walikale, eastern Democratic Republic of the Congo | https://www.medrxiv.org/content/10.64898/2026.12.19.26370973v1?rss=1
   > Introduction The current 2026 17th Ebola Virus Disease (EVD) outbreak in the eastern Democratic Republic of the Congo (DRC), has arisen in a region plagued by…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-22 | Protocol for the development of sex specific population attributable risks for all-cause dementia | https://www.medrxiv.org/content/10.64898/2026.12.20.26371073v1?rss=1
-  > Introduction The prevalence of all-cause dementia is over 40% higher in women than men, and women have higher incidence of Alzheimer's disease possibly due to…
 
-## energy (15 stories)
+## energy (19 stories)
 - 3.0 | news | 1 sources: Electrek | 2026-12-22 | Toyota says its all-solid-state EV batteries are coming in 2027 or 2028 | https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/
   > Toyota has been talking about its game-changing solid-state batteries for years, but the company says development is now on track as it aims to bring the new battery tech to market as soon as next year, which could deliver up to 745 miles of range. more…
 - 3.0 | news | 1 sources: Electrek | 2026-12-22 | Powerful bike review: The 60 MPH Valtinsu EM-5 Ultra Storm e-moto packs serious punch | https://electrek.co/2026/12/22/powerful-bike-review-the-60-mph-valtinsu-em-5-ultra-storm-e-moto-packs-serious-power/
@@ -202,10 +203,10 @@
   > The US gave up on electric cars in 2026. Battery-electric vehicles made up 6.4% of new US sales in the third quarter, the best quarter of the year. They were 7.8% in 2025. Everyone else kept going. EVs are at 24.2% of the market in the EU and 41% in China this year. And last week, Congress voted to ban Chinese cars for 15 years so Americans can’t buy what the rest of the world is buying. more…
 - 3.0 | news | 1 sources: Electrek | 2026-12-22 | VW is already upgrading its ID.4 replacement, with more range and faster charging | https://electrek.co/2026/12/22/vw-already-upgrading-id-4-replacement-with-more-range-and-faster-charging/
   > Volkswagen is already upgrading the ID. Tiguan, set to replace the ID.4 , with a bigger battery, more range, and faster charging. more…
-- 1.0 | news | 1 sources: Electrek | 2026-12-22 | BMW drops another EV, but you’ll like what’s taking its place even better | https://electrek.co/2026/12/22/bmw-drops-another-ev-but-youll-like-its-replacement-even-more/
-  > BMW is pulling the plug on another electric car, but with more range, faster charging, and an overhauled interior, you might like what’s coming next even more. more…
+- 2.5 | journal | 1 sources: Nature Energy | 2026-12-22 | Publisher Correction: Resilience implications of consumer energy resources control | https://www.nature.com/articles/s41560-026-02193-5
+  > Nature Energy, Published online: 22 December 2026; doi:10.1038/s41560-026-02193-5 Publisher Correction: Resilience implications of consumer energy resources control
 
-## space (35 stories)
+## space (60 stories)
 - 4.0 | institute | 1 sources: ESA top news | 2026-12-22 | Extended Hera mission will go to unknown asteroid | https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid
   > The European Space Agency’s Hera mission for planetary defence will go on to visit a third asteroid once its current exploration of the Didymos and Dimorphos binary system comes to an end next year. After an 11-month trip into the inner Asteroid Belt, the spacecraft will perform a flyby of the 12-km-diameter asteroid Benguella on 8 May 2028, about which almost nothing is known.
 - 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-22 | How is the Neptune Desert Populated? Insights from 20 Newly Validated Planets | https://arxiv.org/abs/2612.31483
@@ -217,22 +218,22 @@
 - 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-22 | Competition between slantwise convection and baroclinic eddies in icy moon oceans: the role of ice shell thickness gradients | https://arxiv.org/abs/2612.31828
   > Observing icy moon oceans is challenging because they are hidden beneath thick ice shells. Previous modeling studies of ocean circulation have focused on two major processes: slantwise convection driven by bottom heating and baroclinic eddies driven by surface buoyancy gradients. These processes can transport heat in opposite meridional directions, affecting ice freezing and melting and hence ice…
 
-## audio (37 stories)
+## audio (60 stories)
+- 4.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-23 | AnyEnhance2: Controlling Generative Freedom for Faithful and Universal Audio Restoration | https://arxiv.org/abs/2612.37562
+  > Universal audio restoration aims to recover speech, singing, and music from diverse and compounded degradations with a single model. Generative models suit this goal because they synthesize clean content rather than simply filtering the degraded input, but this creative freedom can also produce hallucinations: plausible-sounding output unsupported by the original signal, so controlling how far…
+- 4.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-23 | Preference-Optimised Music Mastering under Degradation Chains | https://arxiv.org/abs/2612.37037
+  > Music reaches listeners through production, re-recording and distribution stages, and degradations accumulate along the way, several at once and in order. SonicMaster, the prior model for joint mastering and restoration, is trained mostly on single degradations and never on more than three, so it can succeed by correcting each artifact in isolation. We instead train on degradation chains of one…
 - 4.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-22 | Abrupt Shifts in Loudness Highlight Key Changes, and Motivic Sequences Sustain Predictability Under Tonal Ambiguity | https://arxiv.org/abs/2612.32131
   > Predictive accounts of music cognition have largely focused on how recipients respond to surprise and uncertainty, leaving comparatively unexplored how signal producers organize information to shape predictive processing. Applying a generalized Bayesian observer to 898 movements of Western tonal music, I examined how composers coordinated dynamics and melody with two geometric features of…
-- 3.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-22 | The beta window, betatone filters, and FIR auditory filterbanks | https://arxiv.org/abs/2612.32453
-  > We introduce the beta window, a beta-distribution density on a finite interval, and the betatone filter, a finite-impulse-response (FIR) filter whose impulse response is a tone modulated by a beta window. Symmetric beta windows are powers of the parabolic or Welch window; having no truncation step, their spectra decay faster than the truncated Gaussian's $-6$ dB/octave, and their betatones…
-- 3.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-22 | InterStem: Joint Variable-Stem Modeling for Simultaneous Music Generation and Separation | https://arxiv.org/abs/2612.31840
-  > Recent unified models for multi-track music generation and source separation typically assume a fixed, small number of stems or generate each stem sequentially with iterative conditioning updates, introducing additional computational overhead. We propose InterStem, a unified latent diffusion framework that goes beyond predefined stem sets by jointly modeling stems to support total generation,…
-- 3.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-22 | Reinforcement Learning for Music Generation with Pairwise Reward Modeling | https://arxiv.org/abs/2612.32933
-  > Reinforcement learning for text-to-music generation requires rewards that reflect both alignment with the input text and perceptual quality. We introduce DuetJudge, an on-policy reward model that learns to directly compare two instrumental pieces conditioned on the same caption, without assigning independent scalar scores to each. Given a caption and two music clips, DuetJudge predicts A, B, or…
+- 3.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-23 | RAPID: Relaxed Acceptance for KL-Bounded Speculative Decoding with Target-Trajectory Distillation in Text-to-Speech | https://arxiv.org/abs/2612.36890
+  > Speculative decoding (SD) accelerates autoregressive inference by verifying multiple tokens proposed by a lightweight draft model, but strict verification yields low acceptance rates in LLM-based text-to-speech (TTS), limiting the achievable speedup. Existing SD relaxation methods increase draft-token acceptance but may cause the output distribution to deviate substantially from the target…
 
 ## music (101 stories)
 - 7.5 | news | 2 sources: Synth Anatomy; Gearnews | 2026-12-22 | Low Hiss Systems eSPi Mini: an open SP-1200 clone for under $1000 | https://synthanatomy.com/2026/12/low-hiss-systems-espi-mini-an-open-sp-1200-clone-for-under-1000.html
   > Low Hiss Systems from France is previewing the eSPi Mini, a battery-powered open SP-1200 clone for under $1000. The SP-1200 has returned big to the spotlight in the music tech world this year. Behringer announced [...] The post Low Hiss Systems eSPi Mini: an open SP-1200 clone for under $1000 appeared first on SYNTH ANATOMY .
   also: https://www.gearnews.com/low-hiss-systems-espi-mini-synth/
-- 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-22 | Desert Moon Audio 1985 | https://www.kvraudio.com/product/1985-by-desert-moon-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42881
-  > 1985 is a preamp and EQ plugin for Mac and PC: a class-A console channel with a three-band EQ, transformers on the way in and out, and an amplifier that thickens and rounds off as you drive it. Turn GAIN up and OUTPUT down and the amplifier drives into thick, round saturation that holds together even slammed. The EQ is a 12 kHz high shelf, a broad mid bell from 360 Hz to 7.2 kHz, a low shelf from…
+- 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-23 | EasyAudio EasyAudio Lite | https://www.kvraudio.com/product/easyaudio-lite-by-easyaudio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42953
+  > EasyAudio Lite is EasyAudio with a simpler window: a free, open-source restoration and mastering processor for audio that has been damaged by AI generation (e.g. Suno, Udio) or lossy codecs (low-bitrate MP3 and streams). Same cleaning, restoring, saturation and stereo code, fewer controls on screen: CLEAN : removes the "watery" shimmer, codec birdies, resonances and metallic clicks. Delta…
 - 5.5 | news | 2 sources: KVR Audio effects news; KVR new plugins & apps | 2026-12-22 | BorealSound Velvet | https://www.kvraudio.com/product/velvet-by-borealsound?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42894
   > Velvet by BorealSound is a freeware stereo magnetic tape degradation and vintage atmosphere effect plugin for Windows (64-bit VST3) and macOS (Universal VST3 & Audio Unit), created by Yan Siniauski. Key Features: • WEAR (0% – 100%): Drives asymmetric tanh harmonic saturation while controlling a stochastic Tape Dropout engine (randomized bell-shaped volume dips paired with low-pass filter sweeps).…
   also: https://www.kvraudio.com/news/borealsound-releases-larfert-granular-reverb-and-freeze-plugin-au-and-vst3-70765?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70765 https://www.kvraudio.com/product/sloam-by-borealsound?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42895
@@ -245,12 +246,6 @@
 - 5.5 | news | 2 sources: Rekkerd; Bedroom Producers Blog | 2026-12-22 | FREE: Filtra free tunable filter plugin by Manifest Audio + Sonification Tools updated to v1.2 | https://rekkerd.org/free-filtra-free-tunable-filter-plugin-by-manifest-audio-sonification-tools-updated-to-v1-2/
   > Along with significant website updates, Manifest Audio has announced the release of version 1.2.1 of Data Path, Data Synth and Data FX, plugins that turn…
   also: https://bedroomproducersblog.com/2026/12/22/manifest-audio-filtra/
-- 5.5 | news | 2 sources: KVR Audio top stories; KVR new plugins & apps | 2026-12-22 | Monocle Instruments releases Sors - Four-Voice West Coast Synthesiser (AU, CLAP & VST3) | https://www.kvraudio.com/news/monocle-instruments-releases-sors---four-voice-west-coast-synthesiser-au-clap-and-vst3-70757?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70757
-  > Monocle Instruments has released Sors , a four-voice West Coast synthesiser plug-in for macOS and Windows. It combines a component-level model of classic West…
-  also: https://www.kvraudio.com/product/sors-by-monocle-instruments?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42878 https://www.kvraudio.com/news/monocle-instruments-releases-sors---a-four-voice-west-coast-synthesiser-70757?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70757
-- 5.5 | news | 2 sources: KVR new plugins & apps; KVR Audio effects news | 2026-12-21 | Nolvra FJORD | https://www.kvraudio.com/product/fjord-by-nolvra?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42879
-  > FJORD is a free frequency ducking plugin. Put it on the track that should make room and send the lead to its sidechain. It turns the track down only in the…
-  also: https://www.kvraudio.com/news/nolvra-releases-fjord---free-frequency-ducking-plug-in-for-macos-and-windows-70756?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70756
 - 4.0 | news | 1 sources: Synth Anatomy | 2026-12-22 | Acustica Audio BOY-8: an emulation of Oberheim’s iconic 8-voice OB synths | https://synthanatomy.com/2026/12/acustica-audio-boy-8-an-emulation-of-oberheim-s-iconic-8-voice-ob-synths.html
   > Acustica Audio BOY-8 is a new Synthesizer plugin for macOS and Windows that emulates the big Oberheim polysynths from 1979 on. Two years ago, the Italian…
 - 4.0 | news | 1 sources: CDM (Create Digital Music) | 2026-12-22 | Unsexy, but amazing: evieve library just makes Max sound better, easily | https://cdm.link/evieve-library-for-max/
@@ -259,8 +254,13 @@
   > Cableguys have released PDC AutoFix , a one-click solution for Cableguys plugins that fixes Ableton Live's PDC timing bug. The company have also launched their…
 - 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-22 | Cableguys Winter Sale – Save Up To 78% | https://www.kvraudio.com/news/cableguys-winter-sale-save-up-to-78-70764?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70764
   > Cableguys ' biggest ever Winter Sale is now on, with savings on ShaperBox 3 and Cableguys Bundle (inc. new TimeStop ). Single plugin deals are available on…
+- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-22 | Saint Mike DSP YULIT | https://www.kvraudio.com/product/yulit-by-saint-mike-dsp?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42927
+  > Dynamic spectral resonance suppressor for macOS and Windows YULIT dynamically tames harshness, ringing and low-mid buildup as your music changes . It watches…
+- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-22 | Left Hand Labs Music Ground Zero | https://www.kvraudio.com/product/ground-zero-by-left-hand-labs-music?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42924
+  > Ground Zero is a slam drum kit plugin for Windows (VST3 and standalone). It has a very low, deep kick and a dead, low-tuned snare, short and dry, with the kit…
+  also: https://www.kvraudio.com/product/fractal-cathedral-by-left-hand-labs-music?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42926 https://www.kvraudio.com/product/meatgrinder-by-left-hand-labs-music?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42925
 
-## culture (62 stories)
+## culture (77 stories)
 - 4.0 | news | 1 sources: Mashable | 2026-12-22 | Score Amazons newest Echo Show 8 with Alexa+ for under $100 right now | https://mashable.com/tech/dec-22-amazon-echo-show-8-deal
   > Grab the newest Amazon Echo Show 8 (8.7-inch HD display, spatial audio, Alexa+) for $99.99 at Amazon — $100 off its $199.99 typical price.
 - 3.0 | news | 1 sources: Polygon | 2026-12-22 | Zelda's Movie Trailer Teases Something 'Breath of the Wild' Players Dread | https://www.polygon.com/legend-of-zelda-trailer-blood-moon-ganondorf-malice-revive/
@@ -271,26 +271,28 @@
   > Nvidia CEO Jensen Huang will attend CES 2027 and host a Jan. 5 event for media and analysts, a source confirmed to Mashable.
 - 3.0 | news | 1 sources: Mashable | 2026-12-22 | Moon phase today: What the Moon will look like on December 22, 2026 | https://mashable.com/science/moon-phase-today-dec-22-2026
   > See the Moon phase expected for December 22, 2026 as well as when the next Full Moon is expected.
-  also: https://mashable.com/science/december-full-moon-2026-cold-moon-supermoon
+  also: https://mashable.com/science/december-full-moon-2026-cold-moon-supermoon https://mashable.com/science/moon-phase-today-dec-23-2026
 - 3.0 | news | 1 sources: Mashable | 2026-12-22 | Anthropic launches Claude Opus 5.6 with new, stricter safeguards | https://mashable.com/tech/anthropic-claude-opus-5-6
   > Anthropic has launched new versions of its popular Claude Opus and Sonnet models, together with a new set of rules and safeguards.
 
-## film (46 stories)
+## film (66 stories)
+- 4.5 | news | 2 sources: Variety; BBC World | 2026-12-22 | Box Office: ‘Jumanji: Open World’ to Battle ‘Avengers: Doomsday’ and ‘Dune 3,’ Aims for $50 Million Christmas Debut | https://variety.com/2026/film/box-office/jumanji-open-world-box-office-avengers-doomsday-dune-3-1236981714/
+  > It’s about to be a very merry Christmas at the box office. After the one-two punch of “Avengers: Doomsday” and “Dune: Part Three,” a smattering of holiday releases — including Sony’s action-comedy “Jumanji: Open World” — look to keep multiplexes busy and cap off the best post-pandemic year for moviegoing. “Jumanji: Open World” is aiming […]
+  also: https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss
 - 4.0 | news | 3 sources: Mashable; Variety; The Hollywood Reporter | 2026-12-22 | ‘Avengers: Doomsday’ Post-Credit Scene Added to All Showings After Infinity Vision Exclusivity | https://variety.com/2026/film/news/avengers-doomsday-post-credit-scene-added-all-showings-1236982046/
   > The post-credit scene for “Avengers: Doomsday” has been added to all screenings of the Marvel epic after previously being exclusive to Disney’s PLF format, Infinity Vision. The move comes after some Marvel fans expressed outrage online that they were unable to check out the post-credit scene because there were no Infinity Vision showings in their […]
   also: https://mashable.com/entertainment/avengers-doomsday-end-credit-scene-returns https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-post-credits-scene-added-all-screens-plf-1236781767/
 - 4.0 | news | 3 sources: The Hollywood Reporter; Rolling Stone; Variety | 2026-12-22 | Jay-Z Super Bowl Halftime Performance Teased in New Trailer Narrated by Daughter Rumi Carter | https://variety.com/2026/music/news/jay-z-super-bowl-performance-rumi-carter-1236982223/
   > Jay-Z’s forthcoming Super Bowl Halftime Show has gotten its first trailer, narrated by none other than he and Beyoncé’s 9-year-old daughter Rumi Carter. The black-and-white teaser, shot at the Marcy Projects, the public housing complex in Brooklyn where the rapper grew up, ends on a car with an open trunk filled entirely with CDs of […]
   also: https://www.hollywoodreporter.com/music/music-news/jay-z-super-bowl-show-trailer-daughter-rumi-carter-1236782263/ https://www.rollingstone.com/music/music-news/jay-z-beyonce-daughter-rumi-carter-super-bowl-trailer-1235681520/
+- 4.0 | news | 3 sources: Rolling Stone; Variety; The Hollywood Reporter | 2026-12-23 | Charli xcx Denies Sky Ferreira’s Claims Over ‘Chains of Love’ Song Origins: ‘It’s Hurtful and Destructive’ | https://variety.com/2026/music/news/charli-xcx-denies-sky-ferreira-claims-chains-of-love-origin-1236983367/
+  > Charli xcx and Sky Ferreira engaged in a back-and-forth on Tuesday over original credits for the former’s “Wuthering Heights” soundtrack, with each party laying claim to the song “Chains of Love.” The dispute originated in April 2026 when Ferreira commented on an X post that included a screenshot of a text conversation with an “industry […]
+  also: https://www.rollingstone.com/music/music-news/charli-xcx-responds-sky-ferreira-chains-of-love-1235682581/ https://www.hollywoodreporter.com/music/music-industry-news/charli-xcx-sky-fereirra-claims-wuthering-heights-1236782803/
 - 4.0 | news | 3 sources: Rolling Stone; Variety; The Hollywood Reporter | 2026-12-21 | Britney Spears Defends Justin Timberlake and Says She Wrote Her Memoir for ‘Business Purposes’: ‘I Wish People Would Leave Justin Alone’ | https://variety.com/2026/music/news/britney-spears-defends-justin-timberlake-memoir-business-1236981933/
   > Britney Spears has come out in defense of Justin Timberlake in the wake of the Apple TV documentary series “Timberlake,” stating that “I wish people would leave Justin alone and stop hating on him.” In the docuseries, Timberlake opens up about their past relationship, addressing cheating allegations and Spears’ abortion that she described in her […]
   also: https://www.rollingstone.com/music/music-news/britney-spears-justin-timberlake-docuseries-defense-1235681413/ https://www.hollywoodreporter.com/tv/tv-news/britney-spears-justin-timberlake-doc-response-1236781762/
-- 3.0 | news | 1 sources: Variety | 2026-12-22 | Box Office: ‘Jumanji: Open World’ to Battle ‘Avengers: Doomsday’ and ‘Dune 3,’ Aims for $50 Million Christmas Debut | https://variety.com/2026/film/box-office/jumanji-open-world-box-office-avengers-doomsday-dune-3-1236981714/
-  > It’s about to be a very merry Christmas at the box office. After the one-two punch of “Avengers: Doomsday” and “Dune: Part Three,” a smattering of holiday releases — including Sony’s action-comedy “Jumanji: Open World” — look to keep multiplexes busy and cap off the best post-pandemic year for moviegoing. “Jumanji: Open World” is aiming […]
-- 3.0 | news | 1 sources: The Hollywood Reporter | 2026-12-22 | The 42 Most Powerful People in Podcasting | https://www.hollywoodreporter.com/lists/most-powerful-people-podcasting-2026/
-  > Meet the creators, execs and agents transforming the podcasting landscape and ushering in the next phase of audio (namely: video).
 
-## other (5 stories)
+## other (6 stories)
 - 3.0 | news | 1 sources: Atlas Obscura | 2026-12-22 | Enoura Observatory in Odawara, Japan | https://www.atlasobscura.com/places/enoura-observatory
   > While the Enoura Observatory isn't what one thinks of as an observatory with a telescope on a mountaintop, it is an amazing feat of modern architecture and terraced landscaping — not to mention a relaxing way to spend an afternoon being inspired by the sprawling grounds designed by the artist Hiroshi Sugimoto. The Enoura Observatory is a cultural facility with space for performance and…
 - 3.0 | news | 1 sources: Aeon essays | 2026-12-22 | Mapping our dynamic minds | https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness

@@ -1,4 +1,4 @@
-# energy — 2026-12-23 (Tokyo) — 9 items
+# energy — 2026-12-23 (Tokyo) — 13 items
 # kind | source | published | title | link
 
 - news | Canary Media | 2026-12-22 | Clean power is growing fast in the US. So are local bans on development. | https://www.canarymedia.com/articles/clean-energy/local-solar-wind-development-bans-rural
@@ -10,3 +10,7 @@
 - news | Electrek | 2026-12-22 | Geely is shipping 1,000 E5 electric SUVs to Canada without a price | https://electrek.co/2026/12/22/geely-e5-canada-1000-shipment-price/
 - news | Electrek | 2026-12-22 | EcoFlow expanded 10kWh TITAN Classic power station $1,834 off at new low, Velotric Discover M mid-drive e-bike low, more | https://electrek.co/2026/12/22/ecoflow-10kwh-titan-classic-power-station/
 - news | Electrek | 2026-12-22 | BMW drops another EV, but you’ll like what’s taking its place even better | https://electrek.co/2026/12/22/bmw-drops-another-ev-but-youll-like-its-replacement-even-more/
+- news | Electrek | 2026-12-22 | Genesis GV90 draws 1,500 orders in 20 days, half want the $140K coach door version | https://electrek.co/2026/12/22/genesis-gv90-draws-1500-orders-in-20-days-half-want-140k-coach-door-version/
+- news | Electrek | 2026-12-22 | GM starts bringing its new AI assistant to Cadillac Lyriq drivers | https://electrek.co/2026/12/22/gm-starts-bringing-new-ai-assistant-to-cadillac-lyriq-drivers/
+- news | Electrek | 2026-12-23 | US clean energy investment plans blew past 2025’s total in just 9 months | https://electrek.co/2026/12/22/us-clean-energy-investment-plans-blew-past-2025s-total-in-just-9-months/
+- journal | Nature Energy | 2026-12-22 | Publisher Correction: Resilience implications of consumer energy resources control | https://www.nature.com/articles/s41560-026-02193-5

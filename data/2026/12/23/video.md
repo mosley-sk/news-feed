@@ -1,4 +1,4 @@
-# video — 2026-12-23 (Tokyo) — 42 items
+# video — 2026-12-23 (Tokyo) — 85 items
 # kind | source | published | title | link
 
 - news | CineD | 2026-12-22 | SplitRig 1.1.13 Released – Better Bluetooth Mic Sound for the Free iPhone Dual Camera App | https://www.cined.com/splitrig-1-1-13-released-better-bluetooth-mic-sound-for-the-free-iphone-dual-camera-app/
@@ -15,9 +15,22 @@
 - news | Digital Camera World | 2026-12-22 | "Tradition is not a business model – at best, it is a very solid foundation." says Leica CEO Andreas Voll, who shares his vision for the future of the photography giant | https://www.digitalcameraworld.com/cameras/tradition-is-not-a-business-model-at-best-it-is-a-very-solid-foundation-says-leica-ceo-on-the-future-of-the-photography-giant
 - news | Digital Camera World | 2026-12-22 | 3 Legged Thing Punks 3 Billy review: Punks 3 is a suitably ‘new wave’ band of tripods, with Billy as its frontman | https://www.digitalcameraworld.com/cameras/tripods/3-legged-thing-punks-3-billy-review
 - news | Digital Camera World | 2026-12-22 | Leica could have changed the history of mirrorless photography 25 years ago, and I'm fascinated by what might have been | https://www.digitalcameraworld.com/cameras/mirrorless-cameras/leica-could-have-changed-the-history-of-mirrorless-photography-25-years-ago-and-im-fascinated-by-what-might-have-been
+- news | Digital Camera World | 2026-12-22 | I write about camera tech for a living – and I predict 2027 will be a big year for crop-sensor mirrorless | https://www.digitalcameraworld.com/cameras/mirrorless-cameras/i-write-about-camera-tech-for-a-living-and-i-predict-2027-will-be-a-big-year-for-crop-sensor-mirrorless
+- news | Digital Camera World | 2026-12-22 | "Storytelling always wins" – how to get shortlisted in the Sony World Photography Awards, which closes for entries soon | https://www.digitalcameraworld.com/photography/awards-and-competitions/storytelling-always-wins-how-to-get-shortlisted-in-the-sony-world-photography-awards-which-closes-for-entries-soon
+- news | Digital Camera World | 2026-12-22 | Motorola's AI Pin is back, round and has an automatic camera cover –will that make it socially acceptable? | https://www.digitalcameraworld.com/tech/artificial-intelligence/motorolas-ai-pin-is-back-round-and-has-an-automatic-camera-cover-will-that-make-it-socially-acceptable
+- news | Digital Camera World | 2026-12-22 | Ever wanted to be Santa? Antigravity's festive firmware gives you all the tools you need to practice (beard remains optional) | https://www.digitalcameraworld.com/tech/firmware/ever-wanted-to-be-santa-antigravitys-festive-firmware-gives-you-all-the-tools-you-need-to-practice-beard-remains-optional
+- news | Digital Camera World | 2026-12-23 | Refurbished Pentax 35mm film cameras hit B&H shelves in time for Christmas | https://www.digitalcameraworld.com/cameras/film-cameras/refurbished-pentax-35mm-film-cameras-hit-b-and-h-shelves-in-time-for-christmas
 - news | Newsshooter | 2026-12-22 | Blackmagic Design Blackmagic Camera 10.4 update | https://www.newsshooter.com/2026/12/21/blackmagic-design-blackmagic-camera-10-4-update/
 - news | Newsshooter | 2026-12-22 | Lexar 1TB Professional GOLD CFexpress 4.0 Type B Memory Card (2-Pack) on sale for $949.99 USD | https://www.newsshooter.com/2026/12/22/lexar-1tb-professional-gold-cfexpress-4-0-type-b-memory-card-2-pack-on-sale-for-949-99-usd/
 - news | Newsshooter | 2026-12-22 | Canon EOS R5 C Drops to $2,699: PLUS The Best Cinema Camera Deals at B&H | https://www.newsshooter.com/2026/12/22/canon-eos-r5-c-drops-to-2699-plus-the-best-cinema-camera-deals-at-bh/
+- news | Newsshooter | 2026-12-22 | NANLITE vela 150b & 150c Firmware Update | https://www.newsshooter.com/2026/12/22/nanlite-vela-150b-150c-firmware-update/
+- news | Newsshooter | 2026-12-22 | NANLITE Updates the pico LED Mini Pocket Light | https://www.newsshooter.com/2026/12/22/nanlite-updates-the-pico-led-mini-pocket-light/
+- news | Newsshooter | 2026-12-23 | KONDOR BLUE MiniRail | https://www.newsshooter.com/2026/12/22/kondor-blue-minirail/
+- news | Newsshooter | 2026-12-23 | Blackmagic Design ATEM Macro Editor | https://www.newsshooter.com/2026/12/22/blackmagic-design-atem-macro-editor/
+- news | Newsshooter | 2026-12-23 | Atomos AtomOS 12.9.0 | https://www.newsshooter.com/2026/12/22/atomos-atomos-12-9-0/
+- news | Newsshooter | 2026-12-23 | PGYTECH Roller Air Camera Case 21 | https://www.newsshooter.com/2026/12/22/pgytech-roller-air-camera-case-21/
+- news | Newsshooter | 2026-12-23 | Save $1,200 USD on the SmallHD Cine 7 RED RCP2 Monitor Kit for KOMODO/DSMC3 | https://www.newsshooter.com/2026/12/22/save-1200-usd-on-the-smallhd-cine-7-red-rcp2-monitor-kit-for-komodo-dsmc3-2/
+- news | Newsshooter | 2026-12-23 | Save $180 USD on the Think Tank Photo Urban Access 13 Backpack | https://www.newsshooter.com/2026/12/22/save-180-usd-on-the-think-tank-photo-urban-access-13-backpack/
 - news | No Film School | 2026-12-22 | 4 Ways Freelance Producers Land Work | https://nofilmschool.com/how-producers-find-work
 - news | No Film School | 2026-12-22 | The 10 Best Hans Zimmer Scores That Changed Modern Cinema | https://nofilmschool.com/best-hans-zimmer-scores
 - news | No Film School | 2026-12-22 | Inside the Invisible Art of Documentary Music Editing on Capturing Bigfoot | https://nofilmschool.com/jesse-pynigar-capturing-bigfoot
@@ -25,7 +38,17 @@
 - news | No Film School | 2026-12-22 | Sony is Withdrawing Its Bid to Acquire Tamron. Is This Good News for Camera Owners? | https://nofilmschool.com/sony-withdraws-proposal-to-acquire-tamron
 - news | No Film School | 2026-12-22 | Panasonic Updates Its LUMIX Flow and LUMIX Lab Apps to Add Support for the LUMIX SH1X | https://nofilmschool.com/lumix-flow-and-lumix-lab-updates
 - news | No Film School | 2026-12-22 | This Oscar-Winner Is Scared of the First Screenplay Line, Too | https://nofilmschool.com/alfonso-cuaron-screenwriting-tips
+- news | No Film School | 2026-12-22 | Why Robert Zemeckis Never Revealed What Was Inside the Package in Cast Away | https://nofilmschool.com/what-was-in-the-package-on-cast-away
+- news | No Film School | 2026-12-22 | All the James Bond Theme Songs Ranked | https://nofilmschool.com/james-bond-theme-songs-ranked
+- news | No Film School | 2026-12-22 | After Effects Has an Assistant, and It Likes Cleaning Up After Other People | https://nofilmschool.com/after-effects-has-an-assistant-and-it-likes-cleaning-up-after-other-people
+- news | No Film School | 2026-12-23 | 15 Best Movies Starring Clint Eastwood, Ranked | https://nofilmschool.com/best-clint-eastwood-movies
+- news | No Film School | 2026-12-23 | The Best Movies Clint Eastwood Directed | https://nofilmschool.com/best-movies-clint-eastwood-directed
 - news | PRONEWS | 2026-12-22 | YES TECH、光和での「2027最新映像機器内覧会」に出展。Xtra P2.9とMGシリーズで多面体ステージを構築 | https://jp.pronews.com/news/202612221659810510.html
+- news | PRONEWS | 2026-12-22 | 朋栄、ライブ制作機能を統合する「FOR-A IMPULSE」出荷開始 | https://jp.pronews.com/news/202612230849811061.html
+- news | PRONEWS | 2026-12-23 | 日本工学院、第1回「U25 AIイマジネーションコンテスト」開催 | https://jp.pronews.com/news/202612230902811034.html
+- news | PRONEWS | 2026-12-23 | Acer、5Kの高精細表示とΔE＜1の色精度を備えた27型5Kプロフェッショナルモニターを発売 | https://jp.pronews.com/news/202612230922811045.html
+- news | PRONEWS | 2026-12-23 | カメラアクセサリー部門発表。次のカットまでの時間を縮めた6製品 Vol.03 [PRONEWS AWARD 2026] | https://jp.pronews.com/special/202612231459808356.html
+- news | PRONEWS | 2026-12-23 | ブラックマジックデザイン、ATEMスイッチャー11.1パブリックベータを公開。「ATEM Macro Editor」搭載 | https://jp.pronews.com/news/202612231526811262.html
 - news | PetaPixel | 2026-12-22 | A Bright Supermoon Will Light Up the Sky on Christmas Eve | https://petapixel.com/2026/12/22/a-bright-supermoon-will-shine-bright-the-night-before-christmas/
 - news | PetaPixel | 2026-12-22 | Set Photographer Peter Sorel Behind ‘Die Hard’ and ‘One Flew Over the Cuckoo’s Nest’ Dies | https://petapixel.com/2026/12/22/set-photographer-peter-sorel-behind-die-hard-and-one-flew-over-the-cuckoos-nest-dies/
 - news | PetaPixel | 2026-12-22 | British Tourist Spends Four Years in Hiding in Sri Lanka Over Videos of Anti-Government Protests | https://petapixel.com/2026/12/22/british-tourist-spends-four-years-in-hiding-in-sri-lanka-over-videos-of-anti-government-protests/
@@ -34,12 +57,32 @@
 - news | PetaPixel | 2026-12-22 | In 2026, Being a Photographer Means Proving You’re Real | https://petapixel.com/2026/12/22/in-2026-being-a-photographer-means-proving-youre-real/
 - news | PetaPixel | 2026-12-22 | Instagram Head Explains Why You Might Get a ‘Made With AI’ Label on Your Posts | https://petapixel.com/2026/12/22/instagram-head-explains-why-you-might-get-a-made-with-ai-label-on-your-posts/
 - news | PetaPixel | 2026-12-22 | Nanlite’s mr-1 Pairs a Selfie Mirror and LED Light for $19 | https://petapixel.com/2026/12/22/nanlites-mr-1-pairs-a-selfie-mirror-and-led-light-for-19/
+- news | PetaPixel | 2026-12-22 | DJI’s 1.7x Teleconverter Pushes Osmo Pocket 4P Reach to 30x | https://petapixel.com/2026/12/22/djis-1-7x-teleconverter-pushes-osmo-pocket-4p-reach-to-30x/
+- news | PetaPixel | 2026-12-22 | Fujifilm in 2026: Fujifilm’s Next Chapter Is Off to a Great Start | https://petapixel.com/2026/12/22/fujifilm-in-2026-fujifilms-next-chapter-is-off-to-a-great-start/
 - news | ProVideo Coalition | 2026-12-22 | Tool Tip Tuesday for Adobe Premiere: Gang Source and Program Monitors | https://www.provideocoalition.com/tool-tip-tuesday-for-adobe-premiere-gang-source-and-program/
+- news | ProVideo Coalition | 2026-12-22 | The Week in Review: Canon updates four Cinema EOS cameras as Sony lays out 4K 240p plans for the FX5 | https://www.provideocoalition.com/canon-updates-cinema-eos-cameras/
+- news | ProVideo Coalition | 2026-12-23 | Kondor Blue Introduces MiniRail Mounting Standard for Camera Cages | https://www.provideocoalition.com/kondor-blue-minirail-camera-mounting-standard/
 - news | RedShark News | 2026-12-22 | After Effects for editors: let the AI Assistant handle the scary parts | https://www.redsharknews.com/after-effects-for-editors-let-the-ai-assistant-handle-the-scary-parts
 - news | RedShark News | 2026-12-22 | Best new cameras of 2026: 17 that mattered | https://www.redsharknews.com/best-new-cameras-2026
 - news | VIDEO SALON via Google News | 2016-12-15 | ケンコープロフェショナルイメージング、Veydraのミラーレス用シネマレンズ「Mini Primeシリーズ」6本を発売 - VIDEO SALON | https://news.google.com/rss/articles/CBMixgJBVV95cUxQU0YwVTRCM2E0UW1LOEwwYjliclI0V253X1Uwam13S0lSeDVTNFE4NGRQWXJtUXJVRFRua3ZLRndoRGJyTWRwTFJzVU55T2FHME5VamJIV1BGaHpHeWZLWm1URDdiTDEzbm0taHFjdW8wb0ExOHdXeXBQMUVqYU1YR1R6UFh2TEloajFPUElOaVVxZktvNzI3ZHg2QldYTHcyNTBBVmJzTElLRk44bEMtRmxIYUhncUgxUHBxdFE3V01VdHR0TUZ3cTdiT1hKWWczSDdsZFB6MGhfMVROdFJsVUVJeVEya3RrOVc4SWVDZGUyaGFiQ3JBY0daYVdUdTdEVXk3cjc2REMteXFLa0U0dm14WUFSbXU4cFpFNUY0cjh6Ty1Sa2gxa3ppUkloekJrVk9ZSG1KNy1KQTQycThHR3dzaFNmdw?oc=5
 - news | Videomaker | 2026-12-22 | New Lv shoots 8K in black and white | https://www.videomaker.com/news/new-lv-shoots-8k-in-black-and-white/
 - news | Videomaker | 2026-12-22 | New Fujifilm 50-140mm f/2.8 zoom sheds 38% of its weight | https://www.videomaker.com/news/new-fujifilm-50-140mm-f-2-8-zoom-sheds-38-of-its-weight/
 - news | Videomaker | 2026-12-22 | Two new Billingham bags give Leica shooters waterproof storage | https://www.videomaker.com/news/two-new-billingham-bags-give-leica-shooters-waterproof-storage/
+- news | Videomaker | 2026-12-22 | Using color bars to calibrate a monitor | https://www.videomaker.com/article/c10/17816-how-to-calibrate-a-monitor/
+- news | Videomaker | 2026-12-22 | How to use Adobe Color to perfect your design | https://www.videomaker.com/how-to/editing/color-correction/adobe-color/
 - news | Y.M.Cinema | 2026-12-22 | Canon EOS R5 C Drops Below $2,000: A 365-Day Low on Amazon | https://ymcinema.com/2026/12/22/canon-eos-r5-c-365-day-low-amazon/
 - news | デジカメ Watch | 2026-12-22 | 本日のお買い得商品 8K30fpsの360°動画が撮れる「Insta360 X5」が6万円台でセール中 | https://dc.watch.impress.co.jp/docs/news/saleitem/2166900.html
+- news | デジカメ Watch | 2026-12-22 | 岡嶋和幸の「あとで買う」 2,063点目：反射光と入射光に対応する多才な単体露出計 - デジカメ Watch | https://dc.watch.impress.co.jp/docs/column/okajima/2167038.html
+- news | デジカメ Watch | 2026-12-22 | 私はこれを買いました！：撮りやすさに背中を押されて動画が身近に Luna Ultra（小山安博） | https://dc.watch.impress.co.jp/docs/review/buy/2166665.html
+- news | デジカメ Watch | 2026-12-22 | 写真を巡る、今日の読書 第126回：長い時間が写真に新しい関係と問いを生む――年の終わりに開きたい巨匠の3冊 - デジカメ Watch | https://dc.watch.impress.co.jp/docs/column/Shashinwomeguru/2166254.html
+- news | デジカメ Watch | 2026-12-22 | 新製品レビュー：FUJIFILM X-T6 進化したトラッキングAFと心地良いアナログ操作 新しいフィルムシミュレーションも実写チェック | https://dc.watch.impress.co.jp/docs/review/newproduct/2166246.html
+- news | デジカメ Watch | 2026-12-23 | 私はこれを買いました！：カメラが変われば世界の見え方も変わる GR IV Monochrome（大和田良） | https://dc.watch.impress.co.jp/docs/review/buy/2166181.html
+- news | デジカメ Watch | 2026-12-23 | DxO Creators 新しい写真表現を切り開く 第4回：南雲るい＝PureRAW 6[Sponsored] | https://dc.watch.impress.co.jp/docs/topic/dxo_creators/2164002.html
+- news | デジカメ Watch | 2026-12-23 | TTArtisanからフルサイズ対応のティルトシフトレンズ 8万5,000円でレボルビング機構も | https://dc.watch.impress.co.jp/docs/news/2167182.html
+- news | デジカメ Watch | 2026-12-23 | 写真家・西澤丞氏が「中央自動車道・下原山橋架替工事」の密着記事を公開 | https://dc.watch.impress.co.jp/docs/news/2167254.html
+- news | デジカメ Watch | 2026-12-23 | クリエイター向けノートPC「DAIV Z4」にRTX 5060 Laptop GPU搭載モデル | https://dc.watch.impress.co.jp/docs/news/2167239.html
+- news | デジカメ Watch | 2026-12-23 | H&Y「つけっぱなし」PLフィルターに86mm・95mmが追加 露出低下を抑えて保護フィルター代わりにも | https://dc.watch.impress.co.jp/docs/news/2166696.html
+- news | デジカメ Watch | 2026-12-23 | FALCAMの折りたたみ式汎用カメラケージが復活 EOS R6V用やF38クイックリリースキットも | https://dc.watch.impress.co.jp/docs/news/2166711.html
+- news | デジカメ Watch | 2026-12-23 | アイオーデータのポータブルHDDが1月に値上げ 最大45.9%の価格改定 家庭向けNASなども対象に | https://dc.watch.impress.co.jp/docs/news/2167309.html
+- news | デジカメ Watch | 2026-12-23 | 年末年始の高速渋滞、最長は1月2日の東北道上りで約55km ナビタイムジャパンが予測 下りは12月30日の東名高速 | https://dc.watch.impress.co.jp/docs/news/2167312.html
+- news | デジカメ Watch | 2026-12-23 | Insta360 Luna Ultraに「Leicaポートレートモード」が追加 | https://dc.watch.impress.co.jp/docs/news/2167316.html

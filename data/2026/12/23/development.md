@@ -1,4 +1,4 @@
-# development — 2026-12-23 (Tokyo) — 18 items
+# development — 2026-12-23 (Tokyo) — 19 items
 # kind | source | published | title | link
 
 - blog | GitHub Blog | 2026-12-22 | What if your data analytics agent can learn in between requests? | https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/
@@ -9,6 +9,7 @@
 - news | InfoQ | 2026-12-22 | Inside Honeycomb's Move From Lambda Functions to Managed Instances | https://www.infoq.com/news/2026/12/honeycomb-lambda-functions/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
 - news | InfoQ | 2026-12-22 | Strands Evals Harness Optimization Improves Agent Success Rates While Reducing Token Usage | https://www.infoq.com/news/2026/12/strands-harness-optimizer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
 - news | InfoQ | 2026-12-22 | Anthropic Scales Code Review with Outcome-Driven Policies, Cutting Reverts by Two-Thirds | https://www.infoq.com/news/2026/12/ai-code-review/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+- news | InfoQ | 2026-12-23 | Node.js 27 Alpha: First Release Under New Annual Cadence with V8 15.6 and New ECMAScript Features | https://www.infoq.com/news/2026/12/node-27-alpha/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
 - blog | JetBrains | 2026-12-22 | Datalore 2026.5: Agentic AI Chats, Data Apps, SharePoint and OneDrive Integration, and More | https://blog.jetbrains.com/datalore/2026/12/22/datalore-2026-5/
 - blog | JetBrains | 2026-12-22 | What’s Fixed and Improved in PyCharm 2026.3.1 | https://blog.jetbrains.com/pycharm/2026/12/what-s-fixed-and-improved-in-pycharm-2026-3-1/
 - blog | Stack Overflow | 2026-12-22 | Coding agents are giving everyone decision fatigue | https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/

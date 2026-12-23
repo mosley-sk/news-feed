@@ -1,4 +1,4 @@
-# materials — 2026-12-23 (Tokyo) — 56 items
+# materials — 2026-12-23 (Tokyo) — 109 items
 # kind | source | published | title | link
 
 - preprint | arXiv cond-mat.mtrl-sci | 2026-12-22 | A symmetry-breaking defect in diamond as a stringent test for machine-learned potentials | https://arxiv.org/abs/2612.31586
@@ -57,3 +57,56 @@
 - preprint | arXiv cond-mat.mtrl-sci | 2026-12-22 | Atomistic Origins of Band-Gap Evolution in GeSn Alloys from Many-Body Calculations | https://arxiv.org/abs/2612.35400
 - preprint | arXiv cond-mat.mtrl-sci | 2026-12-22 | SEM-FASTGym: Dataset and Reinforcement Learning Agent for Focus and Astigmatism Correction in Scanning Electron Microscopy | https://arxiv.org/abs/2612.35441
 - preprint | arXiv cond-mat.mtrl-sci | 2026-12-22 | Complete Fick diffusion matrices of multicomponent liquid alloys from equilibrium molecular dynamics | https://arxiv.org/abs/2612.35458
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Electron-tomography-informed super-resolved X-ray nanotomography of hierarchical porous materials | https://arxiv.org/abs/2612.35677
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Intrinsic exchange bias from incoherent intercalant registry in a non-coplanar antiferromagnet | https://arxiv.org/abs/2612.35834
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Surface structures on Te(0001) observed by STM | https://arxiv.org/abs/2612.35842
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Monolithic Photonic Integration of BaTiO$_3$-on-Insulator by Hybrid Molecular-Beam Epitaxy | https://arxiv.org/abs/2612.35976
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Role of Size and Shape in Reversal of Single Permanent Magnetic Particles | https://arxiv.org/abs/2612.35991
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Thermomechanical Anisotropy in Megluminium-Silicate Hybrid Bragg Stacks | https://arxiv.org/abs/2612.36021
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Properties of Ultradilute Li$^{+}$ in Glassy Quartz from beta-detected NMR | https://arxiv.org/abs/2612.36026
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | pyKMC: A modular framework for adaptive kinetic Monte Carlo | https://arxiv.org/abs/2612.36047
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | FEM simulations of large-strain viscoplastic flow and strain-induced phase transformation under high pressure in a dynamic rotational diamond anvil cell | https://arxiv.org/abs/2612.36130
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Stacking- and component-dependent origins of optical spin currents in a nickel telluride heterostructure | https://arxiv.org/abs/2612.36144
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Strong spin decoherence caused by high spin and tetrahedral symmetry of the excited neutral vacancy in diamond | https://arxiv.org/abs/2612.36242
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Phase-field modeling with a neural-network Landau functional links domain-wall diversity to heterogeneous switching in hafnia | https://arxiv.org/abs/2612.36276
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Ge-I to Ge-II phase transition under large plastic deformation at high pressures : an in situ study | https://arxiv.org/abs/2612.36449
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Substrate Miscut-Induced Reduction of Polytype Diversity and Activation of Near-Band-Edge Emission in Epitaxial Two-Dimensional InSe Films | https://arxiv.org/abs/2612.36496
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Convergence and utilitarian properties of analytical series for neutron Thermal Scattering Law | https://arxiv.org/abs/2612.36517
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Revisiting the Proposed Monoclinic Symmetry of alfa-Fe2O3 (hematite): Assessment of Its Magnetic Structures and Implications for Altermagnetism | https://arxiv.org/abs/2612.36519
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Surface defect-driven nucleation of dislocations in coherent Ge films on Si(001): A classical molecular dynamics study | https://arxiv.org/abs/2612.36583
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Spatially Resolved Electroluminescence of Localized Excitonic States in a MoSe2/WSe2 Moir\'e Heterostructure | https://arxiv.org/abs/2612.36637
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Two-Dimensional Altermagnetism and Intertwined Orders in the Layered V2Se2O Family | https://arxiv.org/abs/2612.36694
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Determination of the Phase Boundary between Hexagonal and Cubic Diamond | https://arxiv.org/abs/2612.36768
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Material and chamber transferability of an unsupervised neural azimuth estimation framework calibrated with a single labeled RHEED video | https://arxiv.org/abs/2612.36811
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Magnetoelectric Control of Antiferromagnetic Domains in a PT-Symmetric Cairo Lattice | https://arxiv.org/abs/2612.36813
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Tailoring Dislocations at the Atomic Scale by in situ Electron Beam Irradiation | https://arxiv.org/abs/2612.36897
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Magnetic structure and switching in amorphous Sm$_{0.17}$Co$_{0.83}$/Tb$_{x}$Co$_{1-x}$ bilayer films | https://arxiv.org/abs/2612.36932
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | The electric toroidal monopole as an order parameter for chirality; from model clusters to crystalline tellurium | https://arxiv.org/abs/2612.36941
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Effect of Bi-rich inclusions on electrical transport properties in Bi-flux grown half-Heusler RPtBi (R=Sc and Gd) | https://arxiv.org/abs/2612.36974
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Magnetic Field-Dependent Ultrafast Control of an Antiferromagnet | https://arxiv.org/abs/2612.37046
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | From Octahedra to Tetrahedra: Navigating the Phase Space of ABI$_4$ Iodides Toward an Ultrathin CuBiI$_4$ Absorber | https://arxiv.org/abs/2612.37058
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Deterministic multiferroics via Higgs-like trilinear coupling | https://arxiv.org/abs/2612.37180
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Model-Free Stability Rules in Intermetallics from Simple Geometrical Packing | https://arxiv.org/abs/2612.37287
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Handedness-odd photoinjection from coherent phonon rotation in BaTiO$_3$ | https://arxiv.org/abs/2612.37475
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Ferroelectric hysteresis measurements: the good, the bad, the ugly | https://arxiv.org/abs/2612.37576
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Multimodal Autonomous Exploration of the Time-Temperature Parameter Space for Thin-Film Solid-State Metal Dealloying | https://arxiv.org/abs/2612.37614
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Bias-field and nitrogen-isotope dependence of nitrogen-vacancy ensemble coherence: a semiclassical spin-bath analysis for diamond magnetometry | https://arxiv.org/abs/2609.37596
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Low-field dephasing time of an optically polarized NV$^-$ spin bath beyond the P1 limit in diamond: a cluster-correlation-expansion and exact spin-bath study | https://arxiv.org/abs/2610.29279
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Dynamical-mean-field cluster-correlation expansion of NV$^-$ spin-echo decoherence in a flip-flopping nitrogen spin bath | https://arxiv.org/abs/2611.02528
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Dimensional crossover to a slow disordered spin bath below the mean spin spacing | https://arxiv.org/abs/2611.33699
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Language-model agents trained on expert analyses reconstruct coherent X-ray diffraction data | https://arxiv.org/abs/2612.35577
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Effect of Salts on Phase Transition in Native Tendon Collagen - an NMR Study | https://arxiv.org/abs/2612.35586
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Quantum-metric-driven search for bright excitons in two-dimensional semiconductors | https://arxiv.org/abs/2612.35763
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Spin Shift Currents in Correlated Rhombohedral Graphene | https://arxiv.org/abs/2612.35852
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | All-optical probing of topological charge in Weyl and multi-Weyl semimetals | https://arxiv.org/abs/2612.36038
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Enhancement of anomalous Hall effect in electron-doped kagome antiferromagnet Mn$_{3}$Sn | https://arxiv.org/abs/2612.36487
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Distributed coupling of two-level systems to phonons governs glassy low-temperature behavior | https://arxiv.org/abs/2612.36565
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Harmonic signatures of altermagnetic bond order in the planar Hall effect at a topological insulator--altermagnet interface | https://arxiv.org/abs/2612.36703
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Giant zero-field spin splitting and parallel-field magnetoresistance in (001)- and (111)-oriented Al2O3/SrTiO3 heterostructures with high electron concentration | https://arxiv.org/abs/2612.36874
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Explicit Long-Range Electrostatics in GRACE via Learned Born Effective Charges | https://arxiv.org/abs/2612.36891
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | What is the best density functional for adsorption? Assessment on CADS36 | https://arxiv.org/abs/2612.37047
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Single-particle energy renormalization limits coupled-cluster theory for metals | https://arxiv.org/abs/2612.37226
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Competing Double-Q Orders in a Frustrated Tetragonal Antiferromagnet EuGa$_2$Al$_2$ | https://arxiv.org/abs/2612.37230
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Reusing Stochastic Models: Path Experts, Their Interaction, and Competing Instantons | https://arxiv.org/abs/2612.37301
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | Shape Matters: Effects of Molecular Weight Distribution on Phase Selection in Disperse Diblock Copolymers | https://arxiv.org/abs/2612.37498
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-23 | The Non-Abelian Quantum Geometry of the Intrinsic Spin Hall Effect | https://arxiv.org/abs/2612.37747

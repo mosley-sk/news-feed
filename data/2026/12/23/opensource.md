@@ -1,4 +1,4 @@
-# opensource — 2026-12-23 (Tokyo) — 24 items
+# opensource — 2026-12-23 (Tokyo) — 35 items
 # kind | source | published | title | link
 
 - news | 9to5Linux | 2026-12-22 | Shelly 3.4.4 Graphical Package Manager for Arch Linux Brings a New Look and Feel | https://9to5linux.com/shelly-3-4-4-graphical-package-manager-for-arch-linux-brings-a-new-look-and-feel
@@ -7,11 +7,16 @@
 - news | 9to5Linux | 2026-12-22 | It’s Official: Linux Kernel 7.3 Will Be LTS, Supported Until October 2028 | https://9to5linux.com/its-official-linux-kernel-7-3-will-be-lts-supported-until-october-2028
 - news | 9to5Linux | 2026-12-22 | Debian-Based Finnix 252 Linux Distro for Sysadmins Is Out with Linux 7.3 LTS | https://9to5linux.com/debian-based-finnix-252-linux-distro-for-sysadmins-is-out-with-linux-7-3-lts
 - news | It's FOSS | 2026-12-22 | KDE Joins the "Own Your Phone" Movement in the EU | https://feed.itsfoss.com/link/24361/17575049/own-your-phone-initiative
+- blog | KDE Blogs | 2026-12-22 | Kwi v0.3.0 is out! | https://blogs.kde.org/2026/12/22/kwi-0.3.0/
 - news | LWN.net | 2026-12-22 | Security updates for Tuesday | https://lwn.net/Articles/1115782/
 - news | LWN.net | 2026-12-22 | Stenberg: curl 2026 unwrapped with graphs | https://lwn.net/Articles/1115783/
 - news | LWN.net | 2026-12-22 | openSUSE governance referendum 2026 results | https://lwn.net/Articles/1115784/
 - news | LWN.net | 2026-12-22 | [$] Finding human contributors in the age of LLMs | https://lwn.net/Articles/1114205/
 - news | LWN.net | 2026-12-22 | Zotero 11 released | https://lwn.net/Articles/1115788/
+- news | LWN.net | 2026-12-22 | Unpatched vulnerability affecting Forgejo instances | https://lwn.net/Articles/1115798/
+- news | OMG! Ubuntu! | 2026-12-22 | Geary mail client is back from the dead – no AI involved | https://www.omgubuntu.co.uk/2026/12/geary-51-update-back-from-the-dead
+- news | OMG! Ubuntu! | 2026-12-23 | Eolie web browser is back from the dead – thanks to AI | https://www.omgubuntu.co.uk/2026/12/eolie-web-browser-is-back-from-the-dead-thanks-to-ai
+- blog | Open Source Initiative | 2026-12-22 | The TRACE Act Would Chill Open Source Development, Stifle Competition | https://opensource.org/blog/the-trace-act-would-chill-open-source-development-stifle-competition
 - news | Phoronix | 2026-12-22 | Linux 7.5 Ready For New AMD CPUs With More EILVT Registers | https://www.phoronix.com/news/Linux-7.5-More-AMD-EILVT
 - news | Phoronix | 2026-12-22 | CachyOS Squeezing More Performance Out Of Its Linux 7.4 Kernel | https://www.phoronix.com/news/CachyOS-More-LInux-7.4-Perf
 - news | Phoronix | 2026-12-22 | Linux 7.5 Kernel Will Be Compiling Faster With Latest Kbuild Optimizations | https://www.phoronix.com/news/Linux-7.5-Kbuild-Perf
@@ -23,5 +28,11 @@
 - news | Phoronix | 2026-12-22 | Linux 7.3 Confirmed As This Year's LTS Kernel | https://www.phoronix.com/news/Linux-7.3-LTS-Confirmed
 - news | Phoronix | 2026-12-22 | Apple M4 Linux Performance vs. AMD Ryzen AI vs. NVIDIA GB10 Benchmarks | https://www.phoronix.com/review/apple-m4-amd-nvidia-linux
 - news | Phoronix | 2026-12-22 | Platform Profile Handling Overhauled In Linux 7.5 | https://www.phoronix.com/news/Linux-7.5-Platform-Profile
+- news | Phoronix | 2026-12-22 | New Media Driver In Linux 7.5 Provides Two More Options For USB HD Video Capturing | https://www.phoronix.com/news/Linux-7.5-Media
+- news | Phoronix | 2026-12-22 | Linux 7.5 Makes Dynamic Debug Many Times Faster | https://www.phoronix.com/news/Linux-7.5-Dynamic-Debug
+- news | Phoronix | 2026-12-22 | Microsoft Releases New LiteBox For Its Security-Focused, Open-Source Library OS | https://www.phoronix.com/news/Microsoft-LiteBox-0.2
+- news | Phoronix | 2026-12-23 | AMD EPYC Squeezing More Performance With Linux 7.5 Scheduler Update | https://www.phoronix.com/news/Linux-7.5-Scheduler-Win
 - blog | Planet GNOME | 2026-12-15 | Hylke Bons: Icon for Enter TeX | https://planetpeanut.studio/post/2026/12/15/enter_tex
 - blog | Planet GNOME | 2026-12-15 | GNOME Foundation News: Meet The Fellowship: How Sophie is Building a Better GNOME Desktop | https://blogs.gnome.org/foundation/2026/12/15/meet-the-fellowship-how-sophie-is-building-a-better-gnome-desktop/
+- blog | Planet GNOME | 2026-12-16 | Asman Malika: GNOME Kenya: Wrapping Up the Year with Our Second Meetup | https://blogs.gnome.org/malika/2026/12/16/gnome-kenya-wrapping-up-the-year-with-our-second-meetup/
+- blog | Planet GNOME | 2026-12-16 | Michael Meeks: 2026-12-16 Wednesday | https://meeksfamily.uk/~michael/blog/2026-12-16.html

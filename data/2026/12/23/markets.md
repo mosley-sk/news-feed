@@ -1,4 +1,4 @@
-# markets — 2026-12-23 (Tokyo) — 57 items
+# markets — 2026-12-23 (Tokyo) — 69 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-22 | OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027 | https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html
@@ -33,6 +33,13 @@
 - news | CNBC Top News | 2026-12-22 | Jim Cramer says these 5 stocks would make great Christmas gifts for your kids | https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html
 - news | CNBC Top News | 2026-12-23 | Wednesday's big stock stories: What’s likely to move the market in the next trading session | https://www.cnbc.com/2026/12/22/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html
 - news | CNBC Top News | 2026-12-23 | Stock futures tick higher as release of Fed’s preferred inflation gauge looms: Live updates | https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html
+- news | CNBC Top News | 2026-12-23 | Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96 | https://www.cnbc.com/2026/12/23/clint-eastwood-dies-at-96-hollywood-actor.html
+- news | CNBC Top News | 2026-12-23 | Trump says 'no immediate plan' for new military action against Iran | https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html
+- news | CNBC Top News | 2026-12-23 | OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say | https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html
+- news | CNBC Top News | 2026-12-23 | Japan’s megabanks are betting billions on India’s credit boom | https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html
+- news | CNBC Top News | 2026-12-23 | Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker | https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html
+- news | CNBC Top News | 2026-12-23 | U.S. court finds FBI violated domestic surveillance rules | https://www.cnbc.com/2026/12/23/us-court-finds-fbi-violated-domestic-surveillance-rules.html
+- news | CNBC Top News | 2026-12-23 | America's relationships and global order will be tested in 2027's electoral supercycle | https://www.cnbc.com/2026/12/23/2027-elections-france-nato-ukraine.html
 - news | MarketWatch Top Stories | 2026-12-22 | I’m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio? | https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-22 | What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession. | https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-22 | Cybersecurity is turning into the next big AI trade after an ‘unprecedented’ wave of attacks | https://www.marketwatch.com/story/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks-529e807c?mod=mw_rss_topstories
@@ -58,3 +65,8 @@
 - news | WSJ Markets | 2026-12-22 | U.S. Stocks Fall as AI, War Worries Return | https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-ai-war-worries-return-fe9a0384?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-22 | Wall Street’s Greatest Fear for 2027? AI-Powered Cyberattacks | https://www.wsj.com/finance/stocks/wall-streets-greatest-fear-for-2027-ai-powered-cyberattacks-3c1c2cf8?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-23 | Nikkei Slips 0.3%, Dragged by Chip-Related Stocks | https://www.wsj.com/finance/stocks/nikkei-slips-0-3-dragged-by-chip-related-stocks-e70dffcf?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-23 | Gold Ticks Higher as Key U.S. Data Loom | https://www.wsj.com/finance/commodities-futures/gold-ticks-higher-as-key-u-s-data-loom-bcade0ae?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-23 | Oil Prices Mixed; Supply Surplus Likely to Limit Gains in 2027 | https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-supply-surplus-likely-to-limit-gains-in-2027-d4f9f77a?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-23 | Singapore Dollar Consolidates Amid Pre-Holiday-Thinned Trading | https://www.wsj.com/finance/currencies/asian-currencies-consolidate-ahead-of-major-u-s-data-bb279c9a?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-23 | Wall Street Is Making More Money Than Ever on an Asian Stock Boom | https://www.wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-23 | Asian Stocks Mixed as Trump Expresses Skepticism on Chip Restrictions | https://www.wsj.com/finance/stocks/asian-stocks-mixed-as-trump-expresses-skepticism-on-chip-restrictions-2bdadd9d?mod=rss_markets_main

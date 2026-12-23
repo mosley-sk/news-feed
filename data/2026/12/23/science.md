@@ -1,7 +1,8 @@
-# science — 2026-12-23 (Tokyo) — 58 items
+# science — 2026-12-23 (Tokyo) — 141 items
 # kind | source | published | title | link
 
 - institute | MIT News (research) | 2026-12-22 | MIT engineers use AI to reduce wear and tear in green hydrogen production | https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222
+- institute | MIT News (research) | 2026-12-22 | The top 10 MIT discoveries of 2026 | https://news.mit.edu/2026/mit-top-research-stories-1222
 - journal | Nature | 2026-12-22 | Job satisfaction trends need a closer look | https://www.nature.com/articles/d41586-026-04182-w
 - journal | Nature | 2026-12-22 | What is the function of consciousness? The answer could shape AI | https://www.nature.com/articles/d41586-026-04185-7
 - journal | Nature | 2026-12-22 | Scientific responsibility does not end at publication | https://www.nature.com/articles/d41586-026-04183-9
@@ -17,11 +18,62 @@
 - journal | Nature Communications | 2026-12-22 | Aqueous-operable organic neuromorphic devices for biointerfaced sensing and computing | https://www.nature.com/articles/s41467-026-80856-3
 - journal | Nature Communications | 2026-12-22 | Mechanism of human NTCP inhibition by high-affinity inhibitor | https://www.nature.com/articles/s41467-026-80910-0
 - journal | Nature Communications | 2026-12-22 | Replication initiation by the origin-binding protein UL9 in herpes simplex | https://www.nature.com/articles/s41467-026-80597-3
+- journal | Nature Communications | 2026-12-23 | Realization of the ruby lattice antiferromagnet in layered transition-metal fluorides | https://www.nature.com/articles/s41467-026-79771-4
+- journal | Nature Communications | 2026-12-23 | Gap-free Lotus japonicus genomes refine symbiosis gene space and reveal regulators of nodulation | https://www.nature.com/articles/s41467-026-80448-1
+- journal | Nature Communications | 2026-12-23 | NyuWa Global 10 K enables comprehensive exploration of human genetic variation with the T2T genome | https://www.nature.com/articles/s41467-026-80721-3
+- journal | Nature Communications | 2026-12-23 | Isotopic evidence for modification of column water vapor by cities | https://www.nature.com/articles/s41467-026-81229-6
+- journal | Nature Communications | 2026-12-23 | An untethered miniature piezo robot enabling cross-scale micromanipulation via spatiotemporal regulation of micro vibration trajectories | https://www.nature.com/articles/s41467-026-81338-2
+- journal | Nature Communications | 2026-12-23 | IRE1 and PERK form multiple distinct complexes that interact with OST component RPN1 to regulate IRE1 RNase activity | https://www.nature.com/articles/s41467-026-81251-8
+- journal | Nature Communications | 2026-12-23 | A nanographene-like hydrogen-bonded organic framework for direct atomic visualization of molecular adsorption | https://www.nature.com/articles/s41467-026-81315-9
+- journal | Nature Communications | 2026-12-23 | A clinically translatable Tet-On-controlled dimerizable Caspase9 safety switch enables rapid termination of CAR-T cell activity | https://www.nature.com/articles/s41467-026-81306-w
 - news | New Scientist | 2026-12-22 | Antibody treatments are about to take a huge leap forward | https://www.newscientist.com/article/2605662-antibody-treatments-are-about-to-take-a-huge-leap-forward/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-22 | Can we boost our own GLP-1 as an alternative to drugs like Ozempic? | https://www.newscientist.com/article/2602270-can-we-boost-our-own-glp-1-as-an-alternative-to-drugs-like-ozempic/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-22 | Organisms found in ancient charcoal appear to be like no other kind of life | https://www.newscientist.com/article/2605436-organisms-found-in-ancient-charcoal-appear-to-be-like-no-other-kind-of-life/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-22 | Early South Americans camped at an oasis in the desert 12,300 years ago | https://www.newscientist.com/article/2605938-earlier-south-americans-camped-at-an-oasis-in-the-desert-12300-years-ago/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-22 | Biological clocks can give very different results at different times of the day | https://www.newscientist.com/article/2605960-biological-clocks-can-give-very-different-reults-at-different-times-of-the-day/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-22 | AI claims another Millennium Prize Problem – the third this year | https://www.newscientist.com/article/2606029-ai-claims-another-millennium-prize-problem-the-third-this-year/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-23 | How koalas are forcing us to rethink why some animals have cat-like pupils | https://www.newscientist.com/article/2605923-vertical-pupils-arent-a-special-adaptation-for-predators-after-all/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-23 | The inside of the human womb may be as bright as moonlight | https://www.newscientist.com/article/2605827-the-inside-of-the-human-womb-may-be-as-bright-as-moonlight/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- journal | PNAS | 2026-12-07 | Strong yet hidden changes in riverine floods across the globe | https://www.pnas.org/doi/abs/10.1073/pnas.2627100123?af=R
+- journal | PNAS | 2026-12-07 | Metabolic profiling identifies earliest known incense use in a monumental Neolithic stone structure in Arabia | https://www.pnas.org/doi/abs/10.1073/pnas.2620708123?af=R
+- journal | PNAS | 2026-12-07 | Cryptic species in the dinosaur fossil record | https://www.pnas.org/doi/abs/10.1073/pnas.2614968123?af=R
+- journal | PNAS | 2026-12-09 | Weaving Indigenous sciences and social–ecological governance through adaptive interscientific networks | https://www.pnas.org/doi/abs/10.1073/pnas.2620391123?af=R
+- journal | PNAS | 2026-12-11 | Combinatorial small matrix path integral: Exciton–vibration dynamics with thousands of coupled molecular units | https://www.pnas.org/doi/abs/10.1073/pnas.2637488123?af=R
+- journal | PNAS | 2026-12-11 | Peripheral viral infections ameliorate amyloid-beta pathology in an Alzheimer’s disease mouse model | https://www.pnas.org/doi/abs/10.1073/pnas.2626088123?af=R
+- journal | PNAS | 2026-12-14 | Personalized advice from whole-farm optimization helps smallholders improve profitability and raise income | https://www.pnas.org/doi/abs/10.1073/pnas.2616111123?af=R
+- journal | PNAS | 2026-12-14 | A conserved helical filament architecture of DMC1 underlies meiotic recombination | https://www.pnas.org/doi/abs/10.1073/pnas.2625530123?af=R
+- journal | PNAS | 2026-12-14 | Confinement-induced transition of cellular aggregates into living capillary bridges | https://www.pnas.org/doi/abs/10.1073/pnas.2528039123?af=R
+- journal | PNAS | 2026-12-14 | Torque generation mechanism of the proton-motive flagellar motor emerging from molecular dynamics simulation | https://www.pnas.org/doi/abs/10.1073/pnas.2618403123?af=R
+- journal | PNAS | 2026-12-14 | Pareto fronts reveal constraints on the evolution of ecological niches | https://www.pnas.org/doi/abs/10.1073/pnas.2607212123?af=R
+- journal | PNAS | 2026-12-14 | Task goals configure the neural encoding of action selection in the caudal prefrontal cortex | https://www.pnas.org/doi/abs/10.1073/pnas.2622878123?af=R
+- journal | PNAS | 2026-12-14 | Field-induced first-order transitions and phase coexistence in the Kitaev quantum spin liquid candidate BaCo2(AsO4)2 | https://www.pnas.org/doi/abs/10.1073/pnas.2624244123?af=R
+- journal | PNAS | 2026-12-14 | Evolutionary emergence and turnover of the sex-determining locus | https://www.pnas.org/doi/abs/10.1073/pnas.2635232123?af=R
+- journal | PNAS | 2026-12-14 | North American forest dieback simulated in response to mid-Holocene spring and summer drying | https://www.pnas.org/doi/abs/10.1073/pnas.2616010123?af=R
+- journal | PNAS | 2026-12-14 | Seasonal patterns in Synechococcus pigment diversity at two temperate sites with contrasting oceanic regimes | https://www.pnas.org/doi/abs/10.1073/pnas.2624314123?af=R
+- journal | PNAS | 2026-12-14 | Coupled atmospheric and abyssal ocean oxygenation during the Phanerozoic | https://www.pnas.org/doi/abs/10.1073/pnas.2622012123?af=R
+- journal | PNAS | 2026-12-14 | Private and public food assistance use dynamics in upstate New York | https://www.pnas.org/doi/abs/10.1073/pnas.2633662123?af=R
+- journal | PNAS | 2026-12-14 | New short-armed troodontid sheds light on the mosaic assembly of the diverse theropod body plan | https://www.pnas.org/doi/abs/10.1073/pnas.2614965123?af=R
+- journal | PNAS | 2026-12-14 | The March 2026 North American heat wave was magnified by an unusual early-season atmospheric resonance event | https://www.pnas.org/doi/abs/10.1073/pnas.2629360123?af=R
+- journal | PNAS | 2026-12-14 | Conditional deletion of all neurexins defines diversity of essential synaptic organizer functions for neurexins | https://www.pnas.org/doi/abs/10.1073/pnas.2635782123?af=R
+- journal | PNAS | 2026-12-15 | Group-based reputation dynamics generate tipping points and hysteresis in multiplayer indirect reciprocity | https://www.pnas.org/doi/abs/10.1073/pnas.2627183123?af=R
+- journal | PNAS | 2026-12-15 | Enhancing stability of double emulsion–templated lipid vesicles by selective extraction of good solvent-rich residues | https://www.pnas.org/doi/abs/10.1073/pnas.2602635123?af=R
+- journal | PNAS | 2026-12-15 | Origin of velocity-dependent friction in confined granular flows: Microscale evidence and possible role of collision-generated acoustic waves | https://www.pnas.org/doi/abs/10.1073/pnas.2624447123?af=R
+- journal | PNAS | 2026-12-15 | Device-measured sleep duration, regularity, and efficiency and cardiometabolic health: Findings from the ProPASS consortium | https://www.pnas.org/doi/abs/10.1073/pnas.2535644123?af=R
+- journal | PNAS | 2026-12-15 | Chemical control of fatty acylation unsaturation to modulate membrane association dynamics and permeabilization | https://www.pnas.org/doi/abs/10.1073/pnas.2611242123?af=R
+- journal | PNAS | 2026-12-15 | Electrochemistry in air enabled by electric-field spillover at three-phase interfaces | https://www.pnas.org/doi/abs/10.1073/pnas.2629743123?af=R
+- journal | PNAS | 2026-12-15 | Extreme event precursor detection in dynamical systems using a recurrence-based deep learning framework | https://www.pnas.org/doi/abs/10.1073/pnas.2625506123?af=R
+- journal | PNAS | 2026-12-15 | Vagal regulation of adrenergic tone impacts effective antiviral immunity in the central nervous system | https://www.pnas.org/doi/abs/10.1073/pnas.2622280123?af=R
+- journal | PNAS | 2026-12-15 | Perturbing blood flow in a small fraction of capillaries is sufficient to disrupt cortical neuronal activity | https://www.pnas.org/doi/abs/10.1073/pnas.2623699123?af=R
+- journal | PNAS | 2026-12-15 | The dilated cardiomyopathy E525K mutation stabilizes the cardiac myosin interacting-heads motif while activating the isolated motor domain | https://www.pnas.org/doi/abs/10.1073/pnas.2634537123?af=R
+- journal | PNAS | 2026-12-15 | Exceptionally low mutation rate of a giant virus | https://www.pnas.org/doi/abs/10.1073/pnas.2626109123?af=R
+- journal | PNAS | 2026-12-15 | Mitotic nuclear remodeling enables ENDOG-dependent degradation of hepatitis B virus minichromosome | https://www.pnas.org/doi/abs/10.1073/pnas.2617364123?af=R
+- journal | PNAS | 2026-12-15 | Targeting Pdia4 reveals a therapeutic axis for alleviating nerve injury–induced neuropathic pain behaviors | https://www.pnas.org/doi/abs/10.1073/pnas.2629485123?af=R
+- journal | PNAS | 2026-12-15 | A fungal pathogen effector that shapes host plant microbiota kills bacteria through lipoteichoic acid binding and membrane disruption | https://www.pnas.org/doi/abs/10.1073/pnas.2619152123?af=R
+- journal | PNAS | 2026-12-16 | Cooperate-stay, defect-tolerate: Evolutionary robustness in repeated games on networks | https://www.pnas.org/doi/abs/10.1073/pnas.2621837123?af=R
+- journal | PNAS | 2026-12-16 | Innate immune components as key determinants of parasite resistance in honey bees (Apis mellifera) | https://www.pnas.org/doi/abs/10.1073/pnas.2637573123?af=R
+- journal | PNAS | 2026-12-16 | AI makes persuasion easier. Researchers must acknowledge and confront the risks | https://www.pnas.org/doi/abs/10.1073/pnas.2633062123?af=R
+- journal | PNAS | 2026-12-16 | A catalyst for 50 y of research on clathrin-coated vesicles | https://www.pnas.org/doi/abs/10.1073/pnas.2633880123?af=R
+- journal | PNAS | 2026-12-22 | In This Issue | https://www.pnas.org/doi/abs/10.1073/iti5126123?af=R
 - news | Phys.org | 2026-12-22 | 300,000-year-old DNA expands evolutionary history of four mammal lineages | https://phys.org/news/2026-12-year-dna-evolutionary-history-mammal.html
 - news | Phys.org | 2026-12-22 | Simulations identify how drones could help during typhoons | https://phys.org/news/2026-12-simulations-drones-typhoons.html
 - news | Phys.org | 2026-12-22 | Fluorescent dye turns fish cells into biocompatible lasers | https://phys.org/news/2026-12-fluorescent-dye-fish-cells-biocompatible.html
@@ -52,7 +104,38 @@
 - news | Phys.org | 2026-12-22 | Using deep learning to determine substrate types in the Gulf of Alaska | https://phys.org/news/2026-12-deep-substrate-gulf-alaska.html
 - news | Phys.org | 2026-12-22 | Powering probes in Saturn's deep interior: How one crystal could break two decades-old barriers | https://phys.org/news/2026-12-powering-probes-saturn-deep-interior.html
 - news | Phys.org | 2026-12-22 | A simple neural ring model could explain why ants zigzag and monkeys make sudden turns | https://phys.org/news/2026-12-simple-neural-ants-zigzag-monkeys.html
+- news | Phys.org | 2026-12-22 | 'Contrail predictor' could help reduce global warming from flights | https://phys.org/news/2026-12-contrail-predictor-global-flights.html
+- news | Phys.org | 2026-12-22 | A metal-free organic phosphor's blue glow fades on a microsecond scale | https://phys.org/news/2026-12-metal-free-phosphor-blue-microsecond.html
+- news | Phys.org | 2026-12-22 | AI personas give counselors-in-training a low-stakes empathy practice space | https://phys.org/news/2026-12-ai-personas-counselors-stakes-empathy.html
+- news | Phys.org | 2026-12-22 | Study: Raising flood insurance subsidies for homeowners would save the government money | https://phys.org/news/2026-12-subsidies-homeowners-money.html
+- news | Phys.org | 2026-12-22 | Language and toolmaking may share a common evolutionary origin in the brain | https://phys.org/news/2026-12-language-toolmaking-common-evolutionary-brain.html
+- news | Phys.org | 2026-12-22 | Giant Carboniferous arthropods may have arisen from a lack of predators, not an excess of oxygen | https://phys.org/news/2026-12-giant-carboniferous-arthropods-arisen-lack.html
+- news | Phys.org | 2026-12-22 | What neurodivergent children want us to understand about school attendance and inclusion | https://phys.org/news/2026-12-neurodivergent-children-school-inclusion.html
+- news | Phys.org | 2026-12-22 | Gravitational wave simulations can now start with chosen energy and angular momentum | https://phys.org/news/2026-12-gravitational-simulations-chosen-energy-angular.html
+- news | Phys.org | 2026-12-22 | Three time crystals on a chip lock into a shared rhythm | https://phys.org/news/2026-12-crystals-chip-rhythm.html
+- news | Phys.org | 2026-12-22 | Researchers propose new route to key nuclear parameters behind thorium-229 optical clocks | https://phys.org/news/2026-12-route-key-nuclear-parameters-thorium.html
+- news | Phys.org | 2026-12-22 | Giant galaxies may grow in popcorn-like bursts, radio images suggest | https://phys.org/news/2026-12-giant-galaxies-popcorn-radio-images.html
+- news | Phys.org | 2026-12-23 | Falling for the bundle: Holiday gift sets may anchor shoppers' willingness to pay | https://phys.org/news/2026-12-falling-bundle-holiday-gift-anchor.html
+- news | Phys.org | 2026-12-23 | To make cognition tractable, the brain compresses what it considers, study suggests | https://phys.org/news/2026-12-cognition-tractable-brain-compresses.html
+- news | Phys.org | 2026-12-23 | Fossils help explain why cave bear bones piled up in Iberian caves | https://phys.org/news/2026-12-fossils-cave-bones-piled-iberian.html
+- news | Phys.org | 2026-12-23 | U.S. tornadoes could become 30% more frequent by midcentury under high emissions | https://phys.org/news/2026-12-tornadoes-frequent-midcentury-high-emissions.html
+- news | Phys.org | 2026-12-23 | Nanoparticles assemble inside tumor cells in new cancer immunotherapy approach | https://phys.org/news/2026-12-nanoparticles-tumor-cells-cancer-immunotherapy.html
+- news | Phys.org | 2026-12-23 | Sales training with AI creates efficient but introverted workplace | https://phys.org/news/2026-12-sales-ai-efficient-introverted-workplace.html
+- news | Phys.org | 2026-12-23 | Law can be a strategic resource for business | https://phys.org/news/2026-12-law-strategic-resource-business.html
+- news | Phys.org | 2026-12-23 | New method patterns water-loving and water-repelling zones on 3D objects | https://phys.org/news/2026-12-method-patterns-repelling-zones-3d.html
+- news | Phys.org | 2026-12-23 | Revisits signal serious interest, but motives shape who buys online | https://phys.org/news/2026-12-revisits-buys-online.html
+- news | Phys.org | 2026-12-23 | Sodium superoxide: A new window into quantum magnetism | https://phys.org/news/2026-12-sodium-superoxide-window-quantum-magnetism.html
+- news | Phys.org | 2026-12-23 | Cosmic dust's journey from near the sun to interstellar space | https://phys.org/news/2026-12-cosmic-journey-sun-interstellar-space.html
+- news | Phys.org | 2026-12-23 | Asgard archaea move lipids between membranes, hinting that this ability predates complex cells | https://phys.org/news/2026-12-asgard-archaea-lipids-membranes-hinting.html
+- news | Phys.org | 2026-12-23 | Beyond the metal: Molecularly programmed catalyst turns nitrate into ammonia | https://phys.org/news/2026-12-metal-molecularly-catalyst-nitrate-ammonia.html
+- news | Phys.org | 2026-12-23 | Aluminum catalyst builds unusually long chains in recyclable sulfur-containing plastics | https://phys.org/news/2026-12-aluminum-catalyst-unusually-chains-recyclable.html
+- news | Phys.org | 2026-12-23 | Testing a net-zero energy greenhouse concept for more sustainable agriculture | https://phys.org/news/2026-12-net-energy-greenhouse-concept-sustainable.html
+- news | Phys.org | 2026-12-23 | Room-temperature process converts surplus sulfur into polymers without a catalyst | https://phys.org/news/2026-12-room-temperature-surplus-sulfur-polymers.html
+- news | Phys.org | 2026-12-23 | SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability | https://phys.org/news/2026-12-spacex-scores-starship-elon-musk.html
+- news | Phys.org | 2026-12-23 | At least 31 dead in new Peru mudslide linked to El Niño | https://phys.org/news/2026-12-dead-peru-mudslide-linked-el.html
+- news | Phys.org | 2026-12-23 | El Niño–linked drought robbing Mozambican farmers of livelihoods | https://phys.org/news/2026-12-el-niolinked-drought-mozambican-farmers.html
 - news | Science (news) | 2026-12-22 | At world’s biggest AI conference, all eyes were on automated research | https://www.science.org/content/article/world-s-biggest-ai-conference-all-eyes-were-automated-research
+- news | Science (news) | 2026-12-22 | Mysterious MERS cases in China are no cause for alarm, scientists say | https://www.science.org/content/article/mysterious-mers-cases-china-are-no-cause-alarm-scientists-say
 - news | Science (news) | 2026-12-22 | Series of failures caused measles epidemic that killed more than 1400 children in Bangladesh | https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh
 - news | ScienceDaily top science | 2026-12-21 | Boosting one protein helps the brain clear its own Alzheimer’s plaques | https://www.sciencedaily.com/releases/2026/12/261221073127.htm
 - news | ScienceDaily top science | 2026-12-22 | This bacteria-powered computer gets more powerful as it grows | https://www.sciencedaily.com/releases/2026/12/261218221246.htm

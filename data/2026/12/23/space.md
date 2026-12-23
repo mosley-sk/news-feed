@@ -1,10 +1,11 @@
-# space — 2026-12-23 (Tokyo) — 35 items
+# space — 2026-12-23 (Tokyo) — 60 items
 # kind | source | published | title | link
 
 - institute | ESA top news | 2026-12-22 | Artemis solar wing controller tested in Europe | https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe
 - institute | ESA top news | 2026-12-22 | Extended Hera mission will go to unknown asteroid | https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid
 - news | Space.com | 2026-12-19 | SpaceX Starship Flight 16 live updates: TOWER CATCH! Starship landing nails 'holy grail of rocketry' | https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt
 - news | Space.com | 2026-12-22 | SpaceX will try to recover Starship upper stage today, wrapping up epic double-catch Flight 16: Watch it live | https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-upper-stage-chopsticks-catch-starbase
+- news | Space.com | 2026-12-22 | SpaceX achieves 'holy grail of rocketry' with back-to-back Starship landings, the 1st-ever full recovery of an orbital rocket (video) | https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success
 - news | Space.com | 2026-12-22 | This newly discovered ancient star is a mysterious Christmas present for astronomers | https://www.space.com/astronomy/stars/this-newly-discovered-ancient-star-is-a-mysterious-christmas-present-for-astronomers
 - news | Space.com | 2026-12-22 | Astronauts move SpaceX Crew Dragon capsule at ISS to make room for Boeing's Starliner (video) | https://www.space.com/space-exploration/international-space-station/astronauts-move-spacex-crew-dragon-capsule-at-iss-to-make-room-for-boeings-starliner-video
 - news | Space.com | 2026-12-22 | Goodbye, Terra! NASA satellite takes final look at Earth before powering off forever | Space photo of the day for Dec. 22, 2026 | https://www.space.com/astronomy/earth/goodbye-terra-nasa-satellite-takes-final-look-at-earth-before-powering-off-forever-space-photo-of-the-day-for-dec-22-2026
@@ -12,6 +13,7 @@
 - news | Space.com | 2026-12-22 | 'Spaceballs: The New One' mocks 'Avengers: Doomsday' and Infinity Vision with latest trailer (video) | https://www.space.com/entertainment/space-movies-shows/spaceballs-the-new-one-mocks-avengers-doomsday-and-infinity-vision-with-latest-trailer-video
 - news | Space.com | 2026-12-22 | On this day in space! Dec. 22, 1966: The experimental HL-10 Lifting Body aircaft takes flight for the 1st time to test reentry vehicle concepts | https://www.space.com/space-exploration/on-this-day-in-space-december-22-2026
 - news | Space.com | 2026-12-22 | NASA looks to legendary Apollo director Gene Kranz for advice on Moon Base command and control | https://www.space.com/space-exploration/artemis/nasa-looks-to-legendary-apollo-director-gene-kranz-for-advice-on-moon-base-command-and-control
+- news | Space.com | 2026-12-22 | 'Dune: Part Three' confirms it: Denis Villeneuve's trilogy really is the 'Star Wars' of our times | https://www.space.com/entertainment/space-movies-shows/dune-part-three-seals-it-denis-villeneuves-trilogy-really-is-the-star-wars-of-our-times
 - news | SpaceNews | 2026-12-22 | Sparkwing is ready for GEO: First geostationary flight wing completed for SWISSto12’s HummingSat | https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/
 - news | SpaceNews | 2026-12-22 | Italian startup Space Industries maps growth plans for new factory | https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/
 - news | The Planetary Society | 2026-12-22 | The Planetary Society’s 2026 book club review | https://www.planetary.org/articles/2026-book-club-review
@@ -36,3 +38,26 @@
 - preprint | arXiv astro-ph.EP (planets) | 2026-12-22 | Edge-on outer orbits of Gaia DR4 eclipsing binaries, confirmed as tertiaries by ZTF and TESS eclipse timing | https://arxiv.org/abs/2612.32025
 - preprint | arXiv astro-ph.EP (planets) | 2026-12-22 | How to Be Seen: Polluting Your Own Star as a Beacon to the Galaxy | https://arxiv.org/abs/2612.32630
 - preprint | arXiv astro-ph.EP (planets) | 2026-12-22 | From Inheritance to Reprocessing: Chemical Evolution of Protostellar Ices from Class 0 to Class I Revealed by JWST/MIRI | https://arxiv.org/abs/2612.33951
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-23 | A Search of Rubin Observatory Data for Ultrafast Rotators That Violate the Loeb Barrier | https://arxiv.org/abs/2612.35576
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-23 | Leaky Dust Traps in Planet-Embedded Protoplanetary Disks: Robust Leakage across Codes and Dust-Diffusion Closures | https://arxiv.org/abs/2612.35594
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-23 | Unifying the Compositions and Dynamics of Directly Imaged Planets and Brown Dwarfs: Evidence for Two Underlying Populations | https://arxiv.org/abs/2612.35665
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-23 | The Electromagnetic Life and Death of Ultra-Short-Period Planets | https://arxiv.org/abs/2612.35672
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-23 | Discovery and Space-Based Gaia DR4 Statistical Validation of TIC 271693722 b: An Ultra-Short-Period Earth-Sized Planet Orbiting a Young Active M3V Dwarf | https://arxiv.org/abs/2612.35736
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-23 | Molecular escape from sub-Neptune atmospheres constrained by JWST and He I 10830 A | https://arxiv.org/abs/2612.35886
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-23 | Orbital Alignment of Cold Jupiters from Hipparcos-Gaia DR4 Astrometry | https://arxiv.org/abs/2612.36627
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-23 | How Precisely Must We Observe to Use Haze as an Atmospheric Diagnostic | https://arxiv.org/abs/2612.36800
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-23 | A 3.96-Day Transiting Planet Candidate Around the Apparently Young M4 Dwarf TIC 375035131 | https://arxiv.org/abs/2612.36910
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-23 | Order-Dependent LSF Widths and Detector-Interval Sensitivity in iSHELL Near-Infrared Spectra | https://arxiv.org/abs/2612.37078
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-23 | Magnetic star-planet interaction in the young exoplanet system DS Tucanae Ab | https://arxiv.org/abs/2612.37208
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-23 | Procedural Small-Body Generation and Camera-Driven Image Modeling | https://arxiv.org/abs/2612.37317
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-23 | Prospects for Exoplanet Atmospheric Characterization with the Proposed 13.7 m National Large Optical-Infrared Telescope (NLOT) | https://arxiv.org/abs/2612.37523
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-23 | Eccentricities of the Gaia DR4 Gold Sample: Evidence for Distinct Giant and Super-Giant Planet Populations | https://arxiv.org/abs/2612.37650
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-23 | Exoplanet atmospheric characterization with ELT/MICADO through simulated long-slit spectroscopy of AF Lep b | https://arxiv.org/abs/2612.37662
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-23 | Validating Gaia's Cold Jupiters around Hot Stars with Pulsation Timing | https://arxiv.org/abs/2612.37695
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-23 | $\textit{Roman Space Telescope}$ Characterization of Distant Activity in Comet C/2024 R4 (PANSTARRS) at 5.3 au | https://arxiv.org/abs/2612.37733
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-23 | Two Space Telescopes, Three Detection Methods, and a Pair of Transiting Brown Dwarfs on Eccentric 100-Day Orbits | https://arxiv.org/abs/2612.37751
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-23 | Direct classification of stellar evolutionary stages from fundamental stellar parameters | https://arxiv.org/abs/2612.35668
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-23 | On the Onset of a Magnetic Field in a Primordial Interstellar Cloud | https://arxiv.org/abs/2612.35906
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-23 | FAUST - XXXIII. A novel method to derive N$_2$ abundance in cold molecular environments | https://arxiv.org/abs/2612.36022
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-23 | Observations of Asymmetric Electron-only Magnetic Reconnection in an Isolated Deformation of the Dawn-flank Magnetopause | https://arxiv.org/abs/2612.37148
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-23 | Linear and KAM stability of spatial three-body orbits, and their continuation to unequal masses | https://arxiv.org/abs/2612.37210
