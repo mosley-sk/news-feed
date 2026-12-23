@@ -1,0 +1,45 @@
+# media — 2026-12-24 (Tokyo) — 42 items
+# kind | source | published | title | link
+
+- news | Adweek | 2026-12-23 | 7 Moves That Shaped Agentic Shopping in 2026 | https://www.adweek.com/commerce/7-moves-that-shaped-agentic-shopping-in-2026/
+- news | Adweek | 2026-12-23 | Bought or Earned? How Brands Got Into AI Answers in 2026 | https://www.adweek.com/media/how-brands-bought-their-way-into-ai-answers-in-2026/
+- news | Adweek | 2026-12-23 | 2026 in Review: 5 Lessons From the World’s Leading CMOs | https://www.adweek.com/brand-marketing/2026-in-review-5-lessons-from-the-worlds-leading-cmos/
+- news | Billboard | 2026-12-23 | Bobby Helms’ ‘Jingle Bell Rock’ Tops Streaming Songs Chart for the First Time | https://www.billboard.com/pro/bobby-helms-jingle-bell-rock-number-1-streaming-songs/
+- news | Billboard | 2026-12-23 | ‘Maybe We’re Next’ Artist Chxrry Celebrates Beauty and the Power of Possibility | https://www.billboard.com/culture/brand-studio/chxrry-maybe-were-next-makeup-essentials-1236412517/
+- news | Billboard | 2026-12-23 | Stella Lefty Reveals She’s Been Drawing Influence From ‘Traditional Country Music’ for Her Next Album | https://www.billboard.com/music/country/stella-lefty-new-album-traditional-country-music-influence-1236412560/
+- news | Billboard | 2026-12-23 | Ye Clarifies That Ceremony With Bianca Censori Was ‘Our Wedding … Not a Vow Renewal’ | https://www.billboard.com/music/rb-hip-hop/kanye-west-bianca-censori-wedding-not-vow-renewal-ceremony-1236412463/
+- news | Billboard | 2026-12-23 | Cloudy With a Chance of Finneas As Singer Drops in On Weather Adam to Help With Forecast: ‘My Moon, My Man, My Meteorologist’ | https://www.billboard.com/music/pop/finneas-weather-adam-forecast-my-moon-my-man-watch-1236412528/
+- news | Billboard | 2026-12-23 | Latin Christmas Songs & Albums for Your 2026 Playlist: Thalia, Chino Pacas, Ryan Castro & More | https://www.billboard.com/lists/latin-christmas-songs-albums-2026-chino-pacas-ryan-castro/
+- news | Billboard | 2026-12-23 | 7 Latin Artists Who Made their Billboard Hot 100 Debut in 2026 | https://www.billboard.com/lists/latin-artists-hot-100-debut-2026/
+- news | Billboard | 2026-12-23 | 10 Best R&B Songs of 2026: Staff Picks | https://www.billboard.com/lists/best-rb-songs-2026/
+- news | Billboard | 2026-12-23 | Billboard Hot Latin Songs Top 10 Countdown for Dec. 26, 2026 | Billboard Latin | https://www.billboard.com/video/billboard-hot-latin-songs-top-10-countdown-december-26-2026/
+- news | Billboard | 2026-12-23 | These Limited-Edition Madonna Candles From Boy Smells Are Selling Out: Here’s What’s Left | https://www.billboard.com/culture/product-recommendations/madonna-boy-smells-limited-edition-candles-2026-shop-online-1236412635/
+- news | Deadline | 2026-12-23 | Aura Entertainment Acquires U.S. Rights To Sci-Fi ‘UAP’ With Joel Courtney, Celeste O’Connor, Josh Macqueen, Charlie Evans & Amelie Zilber | https://deadline.com/2026/12/joel-courtney-sci-fi-uap-us-release-aura-entertainment-1237257219/
+- news | Deadline | 2026-12-23 | Deadline’s Top 10 Broadway Shows Of 2026, Along With Some Misfires & A Look Ahead | https://deadline.com/2026/12/best-broadway-shows-2026-1237244584/
+- news | Deadline | 2026-12-23 | Clint Eastwood Remembered: TV’s ‘Rawhide’ Star On The Directors Who Made Him A Hollywood Legend | https://deadline.com/2026/12/clint-eastwood-remembered-sergio-leone-don-siegel-1237257124/
+- news | Deadline | 2026-12-23 | ‘Nemesis’: Four Cast Members Leaving Ahead Of Season 2 Of Netflix Series Amid Budget Cuts | https://deadline.com/2026/12/nemesis-cast-leaving-season-2-budget-cuts-gabrielle-dennis-1237256774/
+- news | Deadline | 2026-12-23 | Zac Efron-Will Ferrell Comedy ‘Judgment Day’ Gets Spring Prime Video Release Date | https://deadline.com/2026/12/will-ferrell-zac-efron-judgment-day-prime-video-1237257412/
+- news | Deadline | 2026-12-23 | Goodfellas To Launch Suzanne Lindon’s ‘L’Équipe’ & French Far-Right Doc At Unifrance Paris RDV | https://deadline.com/2026/12/goodfellas-suzanne-lindon-equipe-far-right-paris-rdv-1237257206/
+- news | Deadline | 2026-12-23 | Harold Perrineau Celebrates ‘From’ Getting Billions Of Views On Netflix; Teases “A Lot Of People Will Die” In Final Season | https://deadline.com/2026/12/harold-perrineau-from-series-netflix-interview-1237246192/
+- news | Deadline | 2026-12-23 | Francis Ford Coppola Brings ‘Megalopolis’ Back To Theaters For Alamo Drafthouse New Year’s Encore | https://deadline.com/2026/12/francis-ford-coppola-megalopolis-alamo-drafthouse-new-years-1237257450/
+- news | Deadline | 2026-12-23 | For ‘Club Kid’s Jordan Firstman, Writing From The Heart Hurts “Like A Bad Ayahuasca Trip” | https://deadline.com/2026/12/club-kid-jordan-firstman-interview-1237234877/
+- news | Deadline | 2026-12-23 | Leonardo DiCaprio Remembers His ‘J. Edgar’ Director Clint Eastwood: “A Legend And An Absolute Original” | https://deadline.com/2026/12/leonardo-dicaprio-clint-eastwood-tribute-1237257479/
+- news | Deadline | 2026-12-23 | ‘Clarissa’: Read The Screenplay That Found A Sublime Home For Mrs. Dalloway In Nigeria | https://deadline.com/2026/12/clarissa-script-read-the-screenplay-chuko-esiri-1237256012/
+- news | Deadline | 2026-12-23 | Skydance CEOs Say “More Change Ahead” At Company, Thank Staffers In Year-End Letter | https://deadline.com/2026/12/skydance-ceos-say-more-change-ahead-at-company-thank-staffers-in-year-end-letter-1237257534/
+- news | Digiday | 2026-12-23 | How Wendy’s and Asics drove full-funnel outcomes with Sponsored Snaps | https://digiday.com/sponsored/how-wendys-and-asics-drove-full-funnel-outcomes-with-sponsored-snaps/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Podnews | 2026-12-22 | Are you telling your listener the truth? | https://podnews.net/update/pay-to-play-truth
+- news | Podnews | 2026-12-23 | The most powerful people in podcasting? | https://podnews.net/update/powerful-people-2026
+- news | The Ankler | 2026-12-23 | 2026 Box Office: 17 Hits, Misses & Hard Lessons | https://theankler.com/biggest-box-office-hits-misses-2026-lessons-learned/
+- news | The Ankler | 2026-12-23 | ☀️ SKYDANCE-NETFLIX ‘Ray Gunn’ Flops, 8-Yr-Old ‘The Grinch’ Rules | https://theankler.com/skydance-netflix-ray-gunn-flops/
+- news | The Ankler | 2026-12-23 | 40 Top TV Execs Reveal What They Binge — Besides Their Own Shows | https://theankler.com/best-tv-shows-to-binge-watch-over-holidays-hollywood-recommendations/
+- news | TheWrap | 2026-12-23 | Florence Pugh and Zoe Kazan on Their Version of ‘East of Eden’: ‘Challenging the Limits of Empathy’ | https://www.thewrap.com/creative-content/tv-shows/florence-pugh-zoe-kazan-east-of-eden-interview/
+- news | TheWrap | 2026-12-23 | The 25 Best Scenes in the MCU, Ranked | https://www.thewrap.com/creative-content/movies/best-mcu-scenes-ranked/
+- news | TheWrap | 2026-12-23 | ‘Avengers’ Will Rule the Xmas Box Office, But There’s Plenty of Room for New Releases | https://www.thewrap.com/creative-content/movies/avengers-will-rule-the-xmas-box-office/
+- news | TheWrap | 2026-12-23 | Hillary Clinton Calls Trump’s Lack of AI Regulation ‘Maddening,’ Says US Should Work With China | https://www.thewrap.com/industry-news/tech/hillary-clinton-ai-regulation-trump-maddening-kara-swisher/
+- news | TheWrap | 2026-12-23 | Joe and Anthony Russo Unpack ‘Avengers: Doomsday’ Questions Ahead of ‘Secret Wars’ | https://www.thewrap.com/creative-content/movies/avengers-doomsday-russo-brothers-answer-questions/
+- news | TheWrap | 2026-12-23 | Rachel Maddow Says Ellisons’ Media Consolidation Could Never Be ‘Healthy,’ ‘Even If They Were Saints’ | https://www.thewrap.com/media-platforms/journalism/rachel-maddow-ellisons-media-consolidation-skydance-ms-now/
+- news | TheWrap | 2026-12-23 | All the Songs in ‘The Further Mis-Adventures of Cliff Booth’ | https://www.thewrap.com/creative-content/what-to-watch/the-further-mis-adventures-of-cliff-booth-soundtrack-songs-list/
+- news | TheWrap | 2026-12-23 | Hillary Clinton Recalls Real-Life ‘Home Alone’ Moment Leaving Her Daughter at the Kremlin | https://www.thewrap.com/culture-lifestyle/culture/hillary-clinton-home-alone-left-daughter-at-kremlin/
+- news | TheWrap | 2026-12-23 | How TikTok Awards Nominees Utilize Social Media to Get Into Film and TV | https://www.thewrap.com/culture-lifestyle/culture/tiktok-awards-nominees-my-show-is-on-tv-film-interviews/
+- news | TheWrap | 2026-12-23 | Morgan Freeman Remembers Clint Eastwood’s ‘Quiet Wisdom’ and ‘Generosity of Spirit’ | https://www.thewrap.com/creative-content/movies/morgan-freeman-tribute-clint-eastwood-dead/
+- official | YouTube Blog | 2026-12-23 | Emily D. Baker on the power of live streaming and memberships | https://blog.youtube/creator-and-artist-stories/youtube-live-features-monetization-emily-d-baker/

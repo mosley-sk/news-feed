@@ -1,0 +1,50 @@
+# culture — 2026-12-24 (Tokyo) — 47 items
+# kind | source | published | title | link
+
+- news | Mashable | 2026-12-23 | Trump hesitates to sign AI chip export bill: Well see. | https://mashable.com/tech/trump-ai-chip-export-restriction-bill-sign-law
+- news | Mashable | 2026-12-23 | Nocturnes twisty ending, explained | https://mashable.com/entertainment/nocturne-ending-explained
+- news | Mashable | 2026-12-23 | Krillion answers today: One in a Krillion questions, answers for Dec. 23, 2026 | https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-23-2026
+- news | Mashable | 2026-12-23 | I wore Google’s Intelligent Eyewear for a month. It makes a compelling case for putting AI on your face. | https://mashable.com/tech/google-intelligent-eyewear-review-smart-glasses-warby-parker-gentle-monster
+- news | Mashable | 2026-12-23 | Feeling like unc? Heres your guide to internet slang in 2026. | https://mashable.com/life/internet-slang-defined-2026
+- news | Mashable | 2026-12-23 | 2026: The year of the tech backlash | https://mashable.com/tech/2026-tech-scandals-backlash-flock-google-meta
+- news | Mashable | 2026-12-23 | New year, no subscriptions: Get Microsoft Office for life for only $25 | https://mashable.com/tech/dec-23-microsoft-office-professional-2021-for-windows-lifetime-license
+- news | Mashable | 2026-12-23 | Get a 1-year BJ’s membership with Easy Renewal for $15 | https://mashable.com/life/dec-23-one-year-the-club-card-membership-with-bj-s-easy-renewal
+- news | Mashable | 2026-12-23 | Use this promo code to get a 1TB cloud storage lifetime subscription for $130 | https://mashable.com/tech/dec-23-koofr-cloud-storage-plans-lifetime-subscription-1tb
+- news | Mashable | 2026-12-23 | The 8 definitive best headphones of 2026: We tested the top contenders from Sony, Apple, Bose, and Beats | https://mashable.com/roundup/best-headphones-tested-2026
+- news | Mashable | 2026-12-23 | Claude can now save your passwords and sign in automatically. Be very careful about allowing that. | https://mashable.com/tech/claude-passwords-logins
+- news | Mashable | 2026-12-23 | Come with us on the Jim Henson Creature Shop Tour | https://mashable.com/entertainment/jim-henson-creature-shop-tour
+- news | Mashable | 2026-12-23 | Lamine Yamal is getting a $29.99 Lego set — and it hides a nod to his 304 celebration | https://mashable.com/life/lego-editions-lamine-yamal-football-highlights-set
+- news | Mashable | 2026-12-23 | The Pokémon TCG Charizard ex Special Collection is 27% off at Amazon — and packs five Scarlet & Violet boosters | https://mashable.com/life/dec-23-pokemon-tcg-charizard-ex-special-collection-deal
+- news | Mashable | 2026-12-23 | Amazon just dropped the Magic: The Gathering Marvel Super Heroes Collector Booster Box to under $430 | https://mashable.com/life/dec-23-magic-the-gathering-marvel-super-heroes-collector-booster-box-deal
+- news | Mashable | 2026-12-23 | Block out noisy commutes for less: Sonys best noise-cancelling headphones are $122 off | https://mashable.com/tech/dec-23-sony-wh-1000xm6-headphones-deal
+- news | Mashable | 2026-12-23 | Apples 2026 M5 MacBook Air is down to its Black Friday price — save $300 while you can | https://mashable.com/tech/dec-23-apple-2026-macbook-air-m5-deal
+- news | Mashable | 2026-12-23 | Apples new silver (RED) AirPods Max 2 just dropped to their best price since launch | https://mashable.com/tech/dec-23-apple-airpods-max-2-silver-red-deal
+- news | Mashable | 2026-12-23 | Werwulf review: The feel-bad movie of the year | https://mashable.com/entertainment/werwulf-review
+- news | Mashable | 2026-12-23 | The best last-minute gift card deals at Amazon, Target, and Best Buy | https://mashable.com/life/dec-23-gift-card-deals
+- news | Mashable | 2026-12-23 | Save 23% on Sony 1000X The Collexion headphones for an audophiles dream holiday | https://mashable.com/tech/dec-23-sony-1000x-thecollexion-headphones-deal
+- news | Mashable | 2026-12-23 | Book lovers, dont miss this Kindle+ deal for less than a dollar | https://mashable.com/entertainment/dec-23-kindle-plus-deal
+- news | Mashable | 2026-12-23 | Spend $50 at Amazon on FSA/HSA eligible products to get $10 off | https://mashable.com/life/dec-23-fsa-hsa-amazon-deal
+- news | Mashable | 2026-12-23 | The Dash Mickey Santa mini waffle maker is on sale for under $10, and itll arrive before Christmas morning breakfast | https://mashable.com/life/dec-23-dash-mickey-waffle-maker-deal
+- news | Mashable | 2026-12-23 | 7 trends that defined dating in 2026 | https://mashable.com/life/dating-trends-that-defined-2026
+- news | Mashable | 2026-12-23 | Snag a pair of Bose QuietComfort Earbuds that arrive before Christmas for 34% off | https://mashable.com/tech/dec-23-bose-quietcomfort-earbuds-deal
+- news | Mashable | 2026-12-23 | 13 Kindle book deals to add to your digital library for as low as $1.99 | https://mashable.com/entertainment/dec-23-kindle-book-deals
+- news | Mashable | 2026-12-23 | Grammarly settles lawsuit over its unauthorized AI impersonation of experts | https://mashable.com/tech/grammarly-expert-review-ai-feature-class-action-lawsuit-settlement
+- news | Mashable | 2026-12-23 | Our favorite Kobo e-readers are on sale for up to $30 off, ready for 2027 reading goals | https://mashable.com/tech/dec-23-kobo-ereader-deal
+- news | Mashable | 2026-12-23 | Capture all your favorite holiday memories with this Kodak PixPro digital camera for just $99.99 | https://mashable.com/tech/dec-23-kodak-pixpro-digital-camera-deal
+- news | Mashable | 2026-12-23 | Tracking a flight? FlightAware and other tools for checking flight status, cancellations | https://mashable.com/tech/flightaware-flighty-flight-tracking-status-cancellations-christmas-2026
+- news | Polygon | 2026-12-23 | How to breed flowers in Petit Planet | https://www.polygon.com/petit-planet-flower-layout-crossbreeding-combinations/
+- news | Polygon | 2026-12-23 | Avengers: Doomsday Directors Officially Address Rumors of Director’s Cut | https://www.polygon.com/avengers-doomdsay-directors-cut-russo-brothers-marvel/
+- news | Polygon | 2026-12-23 | 13 Biggest Canceled Live-Service Games in 2026 | https://www.polygon.com/live-service-games-canceled-in-2026/
+- news | Polygon | 2026-12-23 | Which VIP guests should you pick during 'Headliners' in GTA 6? | https://www.polygon.com/gta-6-headliners-vip-club-guests-who-to-pick/
+- news | Polygon | 2026-12-23 | Netflix’s Sci-Fi Blockbuster Officially Returns With Massive Time Skip in Season 2 Trailer | https://www.polygon.com/3-body-problem-season-2-full-trailer/
+- news | Polygon | 2026-12-23 | Cooking recipes list and ingredients in Petit Planet | https://www.polygon.com/petit-planet-cooking-recipe-list-ingredients-unlock-how-to/
+- news | Polygon | 2026-12-23 | The 'Zelda' Movie Could Finally Settle a 20-Year-Old Debate About Twilight Princess | https://www.polygon.com/zelda-movie-trailer-heros-shade-master-sword-fight-twilight-princess/
+- news | Polygon | 2026-12-23 | Avengers: Doomsday Directors Officially Address Worries Secret Wars Could Be Delayed | https://www.polygon.com/avengers-secret-wars-2027-release-date-delay-russo-brothers/
+- news | Polygon | 2026-12-23 | Four horses mystery walkthrough in GTA 6 | https://www.polygon.com/gta-6-four-horses-mystery-monument-leonidan-supremacy/
+- news | Rolling Stone | 2026-12-23 | Remi Wolf Was a ‘Raw Nerve’ While Making ‘Mud.’ Her Honesty Resonated | https://www.rollingstone.com/music/music-features/remi-wolf-mud-grammy-nomination-tour-sobriety-1235681502/
+- news | Rolling Stone | 2026-12-23 | Counting Crows’ Adam Duritz Goes Deep on Making ‘A Long December’ | https://www.rollingstone.com/music/music-features/counting-crows-adam-duritz-making-a-long-december-1235681685/
+- news | Rolling Stone | 2026-12-23 | The Queen of MAGA Merch Is Pivoting | https://www.rollingstone.com/politics/politics-features/usa-trump-store-maga-merch-suny-dash-1235680981/
+- news | Rolling Stone | 2026-12-23 | Brandi Carlile and Emmylou Harris Demolish Myths About Women’s Shelf Life in Music | https://www.rollingstone.com/music/music-country/brandi-carlile-emmylou-harris-interview-podcast-1235682484/
+- news | Rolling Stone | 2026-12-23 | Phil Lesh’s Son Is Finding New Life in the Grateful Dead’s Forgotten Songs | https://www.rollingstone.com/music/music-features/grahame-lesh-interview-grateful-dead-lost-songs-phil-lesh-1235681720/
+- news | Rolling Stone | 2026-12-23 | Clint Eastwood Wasn’t Just a Movie Star. He Was the Movies, Period | https://www.rollingstone.com/tv-movies/tv-movie-features/clint-eastwood-appreciation-1235682676/
+- news | Rolling Stone | 2026-12-23 | Best Horror Movies of 2026 | https://www.rollingstone.com/tv-movies/tv-movie-lists/best-horror-movies-2026-1235594544/

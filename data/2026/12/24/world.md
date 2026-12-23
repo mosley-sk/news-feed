@@ -1,4 +1,4 @@
-# world — 2026-12-24 (Tokyo) — 84 items
+# world — 2026-12-24 (Tokyo) — 112 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-23 | First commercial flight departs from Rene Mouawad airport in Lebanon | https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss
@@ -26,12 +26,23 @@
 - news | Al Jazeera | 2026-12-23 | Iran’s strategy for a wider war and building economic resilience | https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss
 - news | Al Jazeera | 2026-12-23 | Kenya officially Ebola-free after 42 days with no new case: Health Ministry | https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss
 - news | Al Jazeera | 2026-12-23 | Spain withdraws from Eurovision over Gaza for second consecutive year | https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’ | https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | People in Lebanon adapt to protests and road closures | https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Is NATO still fit for purpose? Military chief on a changing threat | https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Argentina approves tax breaks to attract AI data centre investment | https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Did Anglo American bosses hide the cause of Chile’s toxic river spill? | https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | IBU ban on Russian athletes remains in place after CAS ruling | https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | US new home sales hit four-year low amid mortgage rate spike | https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | World’s richest man Elon Musk increases his wealth by $203bn in 2026 | https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | England’s Ollie Robinson named cricket’s world number one Test bowler | https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests | https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss
 - news | BBC World | 2026-12-23 | Dozens killed in second deadly mudslide in Peru in a week | https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-23 | Kenya declares itself free of Ebola after 42 days with no new cases | https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-23 | Anthropic's internal AI agents could cheat safety controls, report says | https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-23 | Hezbollah supporters disrupt Beirut airport access as protests intensify | https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-23 | Deadly Russian strike on Kyiv damages residential buildings and a school | https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-23 | Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96 | https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-23 | Finland says unmanned object shot down after crossing eastern border with Russia | https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-23 | Clint Eastwood, Hollywood star and director, dies at 96 | https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-23 | Can the US and China preserve their brittle truce in 2027? | https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-23 | DR Congo: Fighting threatens efforts to contain Ebola | https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-world-4025-rdf
@@ -52,6 +63,11 @@
 - news | France 24 | 2026-12-23 | Deadly factory blast in Serbia puts spotlight on complex relations with Russia | https://www.france24.com/en/europe/20261223-deadly-factory-blast-in-serbia-puts-spotlight-on-complex-relations-with-russia
 - news | France 24 | 2026-12-23 | "Carol of the bells" returns to Kyiv | https://www.france24.com/en/carol-of-the-bells-returns-to-kyiv
 - news | France 24 | 2026-12-23 | 🔴 France's 2027 presidential election brought forward to April 11-25, avoiding post-May Day vote | https://www.france24.com/en/france/20261223-france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote
+- news | France 24 | 2026-12-23 | France's 2027 presidential election brought forward to avoid post-May Day vote | https://www.france24.com/en/france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote
+- news | France 24 | 2026-12-23 | Bad weather threatens havoc on US holiday travel | https://www.france24.com/en/americas/20261223-bad-weather-threatens-havoc-on-us-holiday-travel
+- news | France 24 | 2026-12-23 | ‘He drew a machete’: Rising tensions in Bangladesh more than 2 years after revolution | https://www.france24.com/en/asia-pacific/20261223-he-drew-a-machete-rising-tensions-in-bangladesh-more-than-2-years-after-revolution
+- news | France 24 | 2026-12-23 | You have heard of Paris, but what about France's new third most populous city Toulouse? | https://www.france24.com/en/france/20261223-you-have-heard-of-paris-but-what-about-france-new-third-most-popular-city-toulouse
+- news | France 24 | 2026-12-23 | Spain's conservatives take control of new parliament with support from far right | https://www.france24.com/en/europe/20261223-spain-conservatives-take-control-of-new-parliament-with-support-from-far-right
 - news | NPR World | 2026-12-23 | Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump | https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump
 - news | NPR World | 2026-12-23 | Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel | https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel
 - news | New York Times World | 2026-12-23 | Syria’s Rich Diversity: A Source of Strength or Strife? | https://www.nytimes.com/2026/12/23/world/middleeast/syria-population-ethnic-religious-groups.html
@@ -63,6 +79,10 @@
 - news | New York Times World | 2026-12-23 | That Name-Brand Jewelry Under the Christmas Tree Might Be Pawnshop Gold | https://www.nytimes.com/2026/12/23/world/europe/illicit-gold-jewelry-supply-chains.html
 - news | New York Times World | 2026-12-23 | For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him. | https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html
 - news | New York Times World | 2026-12-23 | Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S. | https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html
+- news | New York Times World | 2026-12-23 | Kazuo Odachi, Kamikaze Pilot Who Survived World War II, Dies at 99 | https://www.nytimes.com/2026/12/23/world/asia/kazuo-odachi-dead.html
+- news | New York Times World | 2026-12-23 | How Clint Eastwood’s ‘The Good, the Bad and the Ugly’ Put This Spanish Village on the Map | https://www.nytimes.com/2026/12/23/world/europe/spain-village-clint-eastwood.html
+- news | New York Times World | 2026-12-23 | As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward | https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html
+- news | New York Times World | 2026-12-23 | Prosecutors Drop Charges Against Author Whose Vampire Novel They Say Inspired a Murder | https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html
 - news | The Guardian World | 2026-12-23 | China reportedly considering rare earth export ban after US curbs on AI chips | https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips
 - news | The Guardian World | 2026-12-23 | Eisenkot meeting shows Trump ready to move on from Netanyahu | https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel
 - news | The Guardian World | 2026-12-23 | Outcry as Mexican vampire author charged with inciting real-life murder | https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico
@@ -81,6 +101,14 @@
 - news | The Guardian World | 2026-12-23 | Train prison officers in England and Wales to tag offenders on release, watchdog says | https://www.theguardian.com/society/2026/dec/23/train-prison-officers-tag-offenders-on-release-watchdog-advises
 - news | The Guardian World | 2026-12-23 | World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza | https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza
 - news | The Guardian World | 2026-12-23 | Is Burnham ‘wasting politcal capital’ on Lords reform? Has the Farage bubble burst? Andrew Sparrow answers your questions – UK politics live | https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update
+- news | The Guardian World | 2026-12-23 | Lawyers for wealthy US activist ask Irish court to rule raid on Dublin home illegal | https://www.theguardian.com/world/2026/dec/23/james-fergie-chambers-dublin-raid-extradition
+- news | The Guardian World | 2026-12-23 | Greek court orders detention of PM’s former aide over wiretapping scandal | https://www.theguardian.com/world/2026/dec/23/greece-pm-wiretapping-scandal-grigoris-dimitriadis-court-order-detention
+- news | The Guardian World | 2026-12-23 | More than 80 peers attended fewer than 10% of Lords sittings this year and eight none at all | https://www.theguardian.com/politics/2026/dec/23/house-of-lords-peers-sittings-attendance-burnham-elected-senate
+- news | The Guardian World | 2026-12-23 | More than 100 MPs earn total of £8m from second jobs and freelance work | https://www.theguardian.com/politics/2026/dec/23/mps-second-jobs-freelance-work-earnings-8m
+- news | The Guardian World | 2026-12-23 | Six people arrested in Panama over deaths of two American women | https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama
+- news | The Guardian World | 2026-12-23 | Former Labour aide sentenced for expenses fraud | https://www.theguardian.com/politics/2026/dec/23/former-labour-aide-sentenced-for-expenses
+- news | The Guardian World | 2026-12-23 | Labour MP Al Carns says thieves stole all his army medals in Dorset burglary | https://www.theguardian.com/uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset
+- news | The Guardian World | 2026-12-23 | SpaceX says it slowed Starlink in Ukraine over unauthorized drone use | https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use
 - official | UN News | 2026-12-23 | UN chief: ‘Choose peace’ as millions face war this holiday season | https://news.un.org/feed/view/en/story/2026/12/1169064
 - official | UN News | 2026-12-23 | Iran: Repression intensifies a year after protest crackdown | https://news.un.org/feed/view/en/story/2026/12/1169062
 - official | UN News | 2026-12-23 | Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs | https://news.un.org/feed/view/en/story/2026/12/1169061

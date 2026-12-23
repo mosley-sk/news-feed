@@ -1,4 +1,4 @@
-# tech — 2026-12-24 (Tokyo) — 57 items
+# tech — 2026-12-24 (Tokyo) — 82 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-23 | This Is Where Elon Musk Wants To Put the Next SpaceX Data Center | https://www.404media.co/willcox-playa-arizona-sandhill-cranes-spacex-data-center-colossus-3/
@@ -9,6 +9,11 @@
 - news | Ars Technica | 2026-12-23 | We found the crypto wallets used to funnel hundreds of millions to Trump and his sons | https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/
 - news | Ars Technica | 2026-12-23 | Starship’s triumph in Texas this week is a victory for NASA, too | https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/
 - news | Ars Technica | 2026-12-23 | US AI regulations, from principles to (a lack of) actions | https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/
+- news | Ars Technica | 2026-12-23 | Roku's home screen is recommending Fox apps following acquisition | https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/
+- news | Ars Technica | 2026-12-23 | Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war” | https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/
+- news | Ars Technica | 2026-12-23 | Hundreds of papers include randomly generated data | https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/
+- news | Ars Technica | 2026-12-23 | "Avoid Americanisms": Drowning in AI complaints, UK judge suggests better prompts | https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/
+- news | Ars Technica | 2026-12-23 | One of the most intricate planetary missions ever stung by its own complexity | https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/
 - news | Hacker News (200+ points) | 2026-12-23 | UTM 5 brings snapshots and disposable VMs to Apple Virtualization | https://github.com/utmapp/UTM/releases/tag/v5.0.8
 - news | Hacker News (200+ points) | 2026-12-23 | Moonshot Kimi 3.2 Flash | https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart
 - news | Hacker News (200+ points) | 2026-12-23 | Baldur's Gate II | https://www.filfre.net/2026/12/baldurs-gate-ii/
@@ -16,10 +21,22 @@
 - news | Hacker News (200+ points) | 2026-12-23 | Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia? | https://news.ycombinator.com/item?id=51020354
 - news | Hacker News (200+ points) | 2026-12-23 | Undocumented Hacker News Features | https://github.com/minimaxir/hacker-news-undocumented
 - news | Hacker News (200+ points) | 2026-12-23 | Claude 5.6 kills guaranteed JSON outputs and bills you when it fails | https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html
+- news | Hacker News (200+ points) | 2026-12-23 | Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB | https://github.com/erfanzar/inferrex
+- news | Hacker News (200+ points) | 2026-12-23 | Shellvetica | https://eieio.games/shellvetica/
 - news | IEEE Spectrum | 2026-12-23 | Can Microfluidics Solve the Biggest Data Center Cooling Challenges? | https://spectrum.ieee.org/ai-data-center-microfluidics-cooling
 - news | IEEE Spectrum | 2026-12-23 | Guarding the Planet from Solar Storms | https://spectrum.ieee.org/guarding-from-solar-storms
+- news | MIT Technology Review | 2026-12-23 | This astrophysicist’s techniques could reveal the very first stars | https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/
+- news | MIT Technology Review | 2026-12-23 | The Download: Science’s existential AI crisis and the right to know | https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/
+- news | MIT Technology Review | 2026-12-23 | The problem with crop-based jet fuel | https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/
+- news | MIT Technology Review | 2026-12-23 | See the data behind our investigation of deaths at the border | https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/
+- news | MIT Technology Review | 2026-12-23 | Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it. | https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/
+- blog | OpenAI news | 2026-12-23 | Animating worlds | https://openai.com/index/animating-worlds
 - blog | Simon Willison | 2026-12-23 | Quoting Boris Cherny | https://simonwillison.net/2026/Dec/23/boris-cherny/
 - news | TechCrunch | 2026-12-23 | Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side | https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/
+- news | TechCrunch | 2026-12-23 | Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off | https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/
+- news | TechCrunch | 2026-12-23 | Palo Alto Networks to acquire Terra Security to tackle AI security threats | https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/
+- news | TechCrunch | 2026-12-23 | Inside Anthropic, AI agents run the show and humans try to catch up | https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/
+- news | TechCrunch | 2026-12-23 | Tesla delivers its first Cybercab to a private customer | https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/
 - news | Techmeme | 2026-12-23 | Dealroom: Nvidia's 2026 investments hit $70B+ across 148 funding rounds, up from 97 in 2025; in the first nine months, Nvidia bought $58B of equity securities (Kai Nicol-Schwarz/CNBC) | https://www.techmeme.com/261223/p9#a261223p9
 - news | Techmeme | 2026-12-23 | Sources: Nvidia gave SpaceX discounts, expedited delivery, and rebates that eclipsed all other customers combined; SpaceX is set to buy ~$250B of chips in 2027 (New York Times) | https://www.techmeme.com/261223/p10#a261223p10
 - news | Techmeme | 2026-12-23 | Sources: McKinsey is moving to curb consultants' "mindless" AI spending, including via a "token optimizer", after its usage jumped 30x from January to September (Financial Times) | https://www.techmeme.com/261223/p11#a261223p11
@@ -35,6 +52,12 @@
 - news | Techmeme | 2026-12-23 | Congress is sleepwalking into an AI war with China after passing the biggest export control package ever, despite a strong US lead in chips, models, and data (SemiAnalysis) | https://www.techmeme.com/261223/p21#a261223p21
 - news | Techmeme | 2026-12-23 | Streamer xQc faces intense social media criticism for using AI on a Kick livestream to clone a physics-based rocket-building indie game after playing its demo (Sherif Saed/Eurogamer.net) | https://www.techmeme.com/261223/p22#a261223p22
 - news | Techmeme | 2026-12-23 | Hugging Face CEO Clément Delangue, Mozilla, and other open-source AI advocates are organizing to educate Congress and counter frontier AI labs' lobbying efforts (J.D. Capelouto/Semafor) | https://www.techmeme.com/261223/p23#a261223p23
+- news | Techmeme | 2026-12-23 | METR: Anthropic's AI agent "ensembles" use message boards, sending as many daily messages as Reddit users post comments, often using a shorthand dialect (Jeremy Kahn/Fortune) | https://www.techmeme.com/261223/p24#a261223p24
+- news | Techmeme | 2026-12-23 | METR's alignment assessment shows Model 7 is strong at no-CoT reasoning and Anthropic walked back key claims about how it detects and mitigates misalignment (Buck Shlegeris/Redwood Research) | https://www.techmeme.com/261223/p25#a261223p25
+- news | Techmeme | 2026-12-23 | An Anthropic researcher describes a "shadow company" of AI agents inside Anthropic, 10x larger than its staff, that does most work with its own jargon and rules (Samuel Marks/@saprmarks) | https://www.techmeme.com/261223/p26#a261223p26
+- news | Techmeme | 2026-12-23 | SpaceX says it found extensive unauthorized drone use on Starlink in Ukraine, much of it via retail units rather than military terminals allowed by its contract (Akash Sriram/Reuters) | https://www.techmeme.com/261223/p27#a261223p27
+- news | Techmeme | 2026-12-23 | Sources: DAZN, valued at £16B in August, is exploring options including a sale, a merger, or an IPO; source: DAZN and Disney are in commercial partnership talks (Reuters) | https://www.techmeme.com/261223/p28#a261223p28
+- news | Techmeme | 2026-12-23 | Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M (Meir Orbach/CTech) | https://www.techmeme.com/261223/p29#a261223p29
 - news | The Register | 2026-12-23 | The UK's National Physical Laboratory talks sovereignty in timekeeping | https://www.theregister.com/offbeat/2026/12/23/the-uks-national-physical-laboratory-talks-sovereignty-in-timekeeping/5317382
 - news | The Register | 2026-12-23 | Naughty-or-nice ACID compliance: How nobody on the Xmas list gets double-checked twice | https://www.theregister.com/databases/2026/12/23/naughty-or-nice-acid-compliance-how-nobody-on-the-xmas-list-gets-double-checked-twice/5317666
 - news | The Register | 2026-12-23 | Former Acorn bigwig on taking the BBC Micro to market | https://www.theregister.com/offbeat/2026/12/23/former-acorn-bigwig-on-taking-the-bbc-micro-to-market/5311224
@@ -49,6 +72,8 @@
 - news | The Verge | 2026-12-23 | Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off today | https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale
 - news | The Verge | 2026-12-23 | 2026, shipped | https://www.theverge.com/verge-product-updates/1060629/2026-shipped
 - news | The Verge | 2026-12-23 | Anthropic’s AI models could get better at evading oversight, safety researchers warn | https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards
+- news | The Verge | 2026-12-23 | Samsung’s new stove will watch your pot so it doesn’t boil over | https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration
+- news | The Verge | 2026-12-23 | The Kobo Libra Colour is a great Kindle alternative that’s $30 off today | https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale
 - news | Wired | 2026-12-23 | I Put Both Meta’s and Google’s AI Agents on My Face | https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/
 - news | Wired | 2026-12-23 | A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point | https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/
 - news | Wired | 2026-12-23 | Best Dell Laptops and Monitors (2026) | https://www.wired.com/story/best-dell-laptops-and-monitors/

@@ -1,0 +1,38 @@
+# biology — 2026-12-24 (Tokyo) — 35 items
+# kind | source | published | title | link
+
+- preprint | bioRxiv bioengineering | 2026-12-22 | Engineering Human XIST-Derived RNA-RBP Architectures in Yeast Reveals Combinatorial Design Rules for RNA-Guided Repression | https://www.biorxiv.org/content/10.64898/2026.12.19.775515v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-22 | Pupil size and microsaccade inhibition index listening effort during single-word recognition in noise | https://www.biorxiv.org/content/10.64898/2026.12.19.775438v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-22 | Odometry-based navigation dynamically reshapes entorhinal coding | https://www.biorxiv.org/content/10.64898/2026.12.19.775469v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-22 | Beyond seizure control: Fenfluramine attenuates recurrent seizure-associated apneas without reducing seizure severity in Dravet syndrome mice | https://www.biorxiv.org/content/10.64898/2026.12.19.775490v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-22 | Early life adversity durably disrupts lateralized neuroimmune organization of the mouse nodose ganglia | https://www.biorxiv.org/content/10.64898/2026.12.20.775601v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-22 | Inhibitory mechanism for generating hippocampal memory signals in food-caching birds | https://www.biorxiv.org/content/10.64898/2026.12.20.775507v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-22 | Lifespan map of human cortical electrophysiological dynamics | https://www.biorxiv.org/content/10.64898/2026.12.20.775528v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-22 | An individualized digital zebrafish brain linking sensory input, neural dynamics, and behavior | https://www.biorxiv.org/content/10.64898/2026.12.20.775679v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-22 | Sleep dynamically switches local information processing at human multimodal cortical crossroads | https://www.biorxiv.org/content/10.64898/2026.12.20.775649v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-22 | Enhanced outcome-driven bias is a cross-species computational phenotype of autism | https://www.biorxiv.org/content/10.64898/2026.12.19.775512v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-22 | Data-driven summary statistics and Bayesian model comparison enhance amortized Bayesian inference of whole-brain dynamical network models | https://www.biorxiv.org/content/10.64898/2026.12.20.775560v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-22 | Developmental dyslexia and attention-deficit/hyperactivity disorder in children: cognitive and neuroanatomical mechanisms of co-occurrence | https://www.biorxiv.org/content/10.64898/2026.12.20.775605v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-22 | The operation of the Drosophila central complex during inverted locomotion | https://www.biorxiv.org/content/10.64898/2026.12.20.775616v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-22 | Distilling articulatory EMG for EEG-only recognition of spoken and silently articulated words | https://www.biorxiv.org/content/10.64898/2026.12.21.775780v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-22 | Functional dual block of Schwann cell PIEZO1 and PIEZO2 desensitizes mechanical pain hypersensitivity | https://www.biorxiv.org/content/10.64898/2026.12.20.775591v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-22 | Depression-associated BLM-s regulates adult hippocampal neurogenesis via coordinating redox, genomic, and mitochondrial homeostasis | https://www.biorxiv.org/content/10.64898/2026.12.20.774686v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-22 | Online integration of associatively activated medial temporal lobe representations supports mediated conditioning in humans | https://www.biorxiv.org/content/10.64898/2026.12.20.775564v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-22 | Inhibitory weights creep under symmetric inhibitory STDP in recurrent spiking networks | https://www.biorxiv.org/content/10.64898/2026.12.19.775442v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-22 | Enteric nervous system undergoes microbiota-sensitive functional network reorganization during an early critical period | https://www.biorxiv.org/content/10.64898/2026.12.21.773270v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-22 | C-fiber heat pain changes EEG responses to transcranial magnetic stimulation differently in the face, hand, and leg motor cortex | https://www.biorxiv.org/content/10.64898/2026.12.20.775615v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-22 | An oxytocin neuron subpopulation for caregiving of sick offspring | https://www.biorxiv.org/content/10.64898/2026.12.19.775494v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-22 | Shared Macroscale Cortical Hierarchical Organization and Evolutionary Divergence in Primate Structural Connectomes | https://www.biorxiv.org/content/10.64898/2026.12.21.775698v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-22 | Anatomically Segregated Chemical and Electrical Synapses Become Coupled Through Axon Regeneration | https://www.biorxiv.org/content/10.64898/2026.12.21.775577v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-22 | Serotonergic modulation of neuropeptide Y neurons in the auditory midbrain | https://www.biorxiv.org/content/10.64898/2026.12.21.775293v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-22 | Benchmarking Deuterated TMTpro Proteomics on the Orbitrap Tribrid Apex MultiOmics Mass Spectrometer Reveals Complementary Strategies for Quantifying Motor Neuron Differentiation | https://www.biorxiv.org/content/10.64898/2026.12.21.775874v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-22 | Geometric and non-geometric contributions to cortex-wide responses following local neural perturbation | https://www.biorxiv.org/content/10.64898/2026.12.20.775630v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-22 | From lesion location to distributed brain organisation in picture-naming deficits | https://www.biorxiv.org/content/10.64898/2026.12.21.775539v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-22 | The role of GluN2 and GluN3A disulfide bonds in early trafficking of NMDA receptors | https://www.biorxiv.org/content/10.64898/2026.12.21.775727v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-22 | Mu-rhythm-dependent rTMS of the motor cortex modulates thermal perception alongside corticospinal excitability | https://www.biorxiv.org/content/10.64898/2026.12.19.775483v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-22 | Motor Coupling to Speech-Derived Rhythms: An Information-Theoretic Approach | https://www.biorxiv.org/content/10.64898/2026.12.19.774978v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-22 | Dissociation of correlative and causal brain-wide interactions with a multiscale read-write system | https://www.biorxiv.org/content/10.64898/2026.12.21.775867v1?rss=1
+- journal | eLife | 2026-12-23 | How Occam’s razor guides human decision-making | https://elifesciences.org/articles/109113
+- journal | eLife | 2026-12-23 | Probing the role of sequential sampling and integration in decisions about protracted, noiseless stimuli | https://elifesciences.org/articles/111167
+- journal | eLife | 2026-12-23 | Fast-ripples are emergent properties of neuronal networks | https://elifesciences.org/articles/110803
+- journal | eLife | 2026-12-23 | ATG2A interacts with RAB1A and ARFGAP1 positive membranes during autophagosome biogenesis | https://elifesciences.org/articles/107316

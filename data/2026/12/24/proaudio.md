@@ -1,0 +1,18 @@
+# proaudio — 2026-12-24 (Tokyo) — 15 items
+# kind | source | published | title | link
+
+- news | AV Watch | 2026-12-23 | ASUS、「初めての有機ELモニター」にも最適な次世代モニター5種 | https://av.watch.impress.co.jp/docs/news/2167388.html
+- news | FOH | 2026-12-23 | Violet Audio dMix 128 V3 Firmware | https://fohonline.com/blogs/new-gear/violet-audio-dmix-128-v3-firmware/
+- news | Mix via Google News | 2026-12-23 | Violet Audio dMix 128 V3 Firmware Released - Mixonline | https://news.google.com/rss/articles/CBMijAFBVV95cUxPOEw0cGtoQWdJQWlhQWotS2c3QlFVVEpIdjhPZzB2MzNOUnVYTVZGS3JEbjZwM3ZzSy10NmhBWUVlcmJSaGhwdUVScWZwMlFKaXRueDNnMTh5bzNWbTJ2cjdrVVE5SGtPaXgzYUQ3Q3lPT0ttU0FNM0c1SnQxUFhRai1sWFc2U1pYMWxOMw?oc=5
+- news | Mix via Google News | 2026-12-23 | Allen & Heath Expands Everything I/O Ecosystem…with Expanders - Mixonline | https://news.google.com/rss/articles/CBMirwFBVV95cUxNeFliVENkcW9sbjhIUjdWTDJPLUdSeU9aRklXMF8xN3ZMVlZVWHdDUTVNeUl5bWp2YVNRbG8xSk15dWM2Y1A3WjZwNTA0YkdDM3FvMG5ZWUVlMlMxNThDV2E3UnJ0MXhjdTA0bHc4SFJzNnU2ZktGem9NU3locExsYjl1TFdsT25tZUJxY2dvNUdKVjhmckpUOUZpd3FnamsyU1gtMUVUeDZnWHQ1MEVN?oc=5
+- news | Mix via Google News | 2026-12-23 | The Indomitable Linda Perry, Part 3 - Mixonline | https://news.google.com/rss/articles/CBMikAFBVV95cUxOdFBYT0cxLUV3R1gtY0MwUE9aVmFtckw0M2NYOWtlenIzQUhJQVk3QlFPSndDLTNyaG5SZkNhUVhfeWRJVU1wSHBfZXlvaG81VkJPaklBTEpaejU1cWFWN1piY1dFSnhPdzNMZXh6NnlQaXZhbFBjNjN1RU1XT1ZFTGN3R0RyOF8wQWhibm9SblA?oc=5
+- news | Mix via Google News | 2026-12-23 | Pro Audio In Memoriam 2026 - Mixonline | https://news.google.com/rss/articles/CBMiaEFVX3lxTE81SUVkcnJzUVRmOWZ3TjdMVjR3aEQtTnF6ZjRobnVvSkJzSnZYeUtrZ09yN1JsbXc1TC1Ca1Vab09LUWtuTHo2Q3NxYlM4NzN5aUxiZFdMeGdMX0RHSUNvQjgyNkhXOUpq?oc=5
+- news | Mix via Google News | 2026-12-23 | The Black Keys Dive into Portland with Ocean AVL - Mixonline | https://news.google.com/rss/articles/CBMilgFBVV95cUxPNFpXOUkwVmlPTWNuMTlhNDdlWGRSR0dheEhCYW5Kc29LamhZX1dRMkVrUC1JeHRaQTdEUWZ5X0YxeFFCNF96THFFa1ZXMWdCYXpWQ0NhcVh6RXM0MnBMSU5ISFpKMVpXLTdnVGpSSHhIak40aDV1NHE2LVFaUllkUWpKclo1WDQ4dzhDcS1aQ3kyMkJhLUE?oc=5
+- news | Sound On Sound | 2026-12-23 | Rapid Flow introduce omniFX | https://www.soundonsound.com/news/rapid-flow-introduce-omnifx
+- news | Synthtopia | 2026-12-23 | Free KNS Synth-E Inspired By Classic EMS Synthesizers | https://www.synthtopia.com/content/2026/12/23/free-kns-synth-e-inspired-by-classic-ems-synthesizers/
+- news | Synthtopia | 2026-12-23 | Acustica Audio Introduces BOY-8 Virtual Analog Synthesizer | https://www.synthtopia.com/content/2026/12/23/acustica-audio-boy-8-virtual-analog-synthesizer/
+- news | Synthtopia | 2026-12-23 | Unfiltered Audio Haze Brings Experimental Audio Processing To iOS | https://www.synthtopia.com/content/2026/12/23/unfiltered-audio-haze-brings-experimental-audio-processing-to-ios/
+- news | Synthtopia | 2026-12-23 | Z1 Is An Open-Source Korg M1 Emulator That Runs Original Firmware | https://www.synthtopia.com/content/2026/12/23/z1-is-an-open-source-korg-m1-emulator-that-runs-original-firmware/
+- news | Synthtopia | 2026-12-23 | Wavy Industries beacon Brings Ultra-Low-Latency Wireless MIDI To Compact Hardware | https://www.synthtopia.com/content/2026/12/23/wavy-industries-beacon-wireless-midi/
+- news | Synthtopia | 2026-12-23 | Phantom Sun Semi-Modular Synth For iPad Adds Generative Patch Tools & More | https://www.synthtopia.com/content/2026/12/23/phantom-sun-semi-modular-synth-for-ipad-adds-generative-patch-tools-more/
+- news | Synthtopia | 2026-12-23 | Templo Devices Introduces 4 Track Portable Multitrack Recorder | https://www.synthtopia.com/content/2026/12/23/templo-devices-introduces-4-track-portable-multitrack-recorder/

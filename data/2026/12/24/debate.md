@@ -1,0 +1,79 @@
+# debate — 2026-12-24 (Tokyo) — 76 items
+# kind | source | published | title | link
+
+- news | City Journal | 2026-12-23 | NYC-DSA’s Blueprint for a Police-Free New York | https://www.city-journal.org/article/new-york-city-dsa-police
+- news | City Journal | 2026-12-23 | These Bills Could Sabotage AI Nationwide | https://www.city-journal.org/article/city-journal-daily-newsletter-dec-23-2026
+- news | City Journal | 2026-12-23 | Donald Trump’s Suicide Vest | https://www.city-journal.org/article/trump-successor-republican-primary-2028
+- news | City Journal | 2026-12-23 | Mamdani’s Rent Freeze Deserves a Second Look | https://www.city-journal.org/article/mamdanis-rent-freeze-deserves-a-second-look
+- news | Compact | 2026-12-23 | My University Surrendered to AI | https://www.compactmag.com/article/my-university-surrendered-to-ai/
+- news | Dissent | 2026-12-23 | Dissent in 2026 | https://dissentmagazine.org/online_articles/dissent-in-2026/
+- blog | FIRE | 2026-12-23 | Democrats won Congress. Will they use its oversight powers to punish political opponents? | https://www.fire.org/news/democrats-won-congress-will-they-use-its-oversight-powers-punish-political-opponents
+- news | Jacobin | 2026-12-23 | Europe’s Border Regime Is Persecuting Sea Rescuers | https://jacobin.com/2026/12/mediterranean-migrant-rescue-surveillance-repression
+- news | Jacobin | 2026-12-23 | Five Books on Democracy | https://jacobin.com/2026/12/five-books-on-democracy-by-anand-gopal
+- news | Jacobin | 2026-12-23 | The Second Congress of Soviets and the Making of a Myth | https://jacobin.com/2026/12/dustbin-history-trotsky-congress-soviet
+- news | Jacobin | 2026-12-23 | NYC Taxi Drivers Have a New Plan for the Affordability Crisis | https://jacobin.com/2026/12/nyc-taxi-driver-cooperative-insurance
+- news | Jacobin | 2026-12-23 | Health Care Will Define the 2028 Election | https://jacobin.com/2026/12/health-care-costs-presidency-democrats
+- news | Mother Jones via Google News | 2026-11-23 | Inside a Christian nationalist conference looking for victory in MAGA’s defeat - Mother Jones | https://news.google.com/rss/articles/CBMiqAFBVV95cUxQT2tISGRuSWZpQW5xN3dPUWZfTEE0WThQWXJFQS1nSzM5SjV3V0RUU3ZqUUZWd01ieHRkYnVkanIyYUxwLWxqWG9PYlNoTDE5TWJVWXZTRTFXM3FwRjFQMGNBaElfeTA1RGpwTGt4aEhSSjVqNi1QZHlGbzktblZjNW5zQTBnWDhuT1R4MVJBZmZKVi00cVoxYi04U3pLYWVyNVNVSnZ0TW0?oc=5
+- news | Mother Jones via Google News | 2026-12-23 | Loyalists Only, Please. Why Trump Surrounds Himself With True Believers - Mother Jones | https://news.google.com/rss/articles/CBMioAFBVV95cUxNR1N5Z1dpamd5WVREZXpfb3ZvSlhoSXRzdmZEUGR5WndXV2NQejNVLTdQMjdHZXBsM01NRmxpVEdyWkRIa215SHBVTFhiT3lYeUozRzRtWmczUDVweGVNeHJoTlFmNENEVnZLLTJZd3k4MlJHQ0NFZ1dIbWNXVDMxUHh4LVhZMGdiRzFwWklJQ2JacmF3aFRwT0RlV3pzU3FV?oc=5
+- news | Mother Jones via Google News | 2026-12-23 | Amazon Still Too Pricey? Consider Doing Some Last-Minute “Thriftmas” Shopping. - Mother Jones | https://news.google.com/rss/articles/CBMizwFBVV95cUxOdnV6VV9wS0RnSVNGNVZIVjYzVlUxM1llQkx1NTRsTzFRUnRaaXZILU4zTThXV3k0YkVaeWNjbmIzbU41SFRzSVlsdHJlOFdOdFozV2kwMFVqVnJVZkJFcXFtOHhjQU85UjNObWFOUmdscTJoREdEcnZWYXJjNFIwMF9vZmREdUdhdjZoTkFzYlhGRDBvMU1EdDY1MVpqTm82bVpQNjhmV1c4MGlBNjVlem1ycjhnVExWaG45MHRMQ0phZldhREpRU0hTV0NiSm8?oc=5
+- news | Mother Jones via Google News | 2026-12-23 | Monster of 2026: News Outlets Partnering With Prediction Markets - Mother Jones | https://news.google.com/rss/articles/CBMirgFBVV95cUxPYlJ3eGF2elVEUHBGekdaSGdYWUJnVHNMSkl4c0RaUzR4Z3RJbmFsckV6TEVJcjZWV09LeHBhQ2xBTldSMG9aemllVVZQMExDeHB6QzFuLVliUzVpVVpYYjlaYW1ReWxDRzMycjdMWkZEUThoMjhpTmNHUXN6Mk94Y2dwNmkxcnlwb1FGOTZTYmg0QTNNRWd2bVFueU9lTV80UUxOS3RiOGlOMFU5MlE?oc=5
+- news | National Review via Google News | 2026-12-20 | Movies Are Stuck in a Rut. Is Hollywood in Decline? - National Review | https://news.google.com/rss/articles/CBMickFVX3lxTE1MSHRnWUZaZ2FhcDFXOGdYN0ZNSXhBRkJoUDkza2NJaFFvZ1BVQU1IZm8xT0VJcFRoS3dpUnAtT2NBSTZYUloyTFZhNXhSNW0wYTF5LUJpemlYTEFhVzNEa3JzM285Q09rYU9YbXJhSXNJZw?oc=5
+- news | National Review via Google News | 2026-12-21 | Judicial Appointments in 2026: The Year in Review - National Review | https://news.google.com/rss/articles/CBMilgFBVV95cUxPSG1YYVhSYW1pRVBvTFE4YW5sWGctYkthRGhBaTA0TmhEeVBQZ2JMbUtlMmk4Qm5lVWtRejBmNklsSkluallkN1RtVUJxMWJDd3pJUUFiRXRLQ1hIT2Z5VXR1U0hMbGJYd2xsT3VxV1NneWxJNDVMSVlHWllKUkd6MzFWNGZpbXJMVW02d3BEVVlodFhPSXc?oc=5
+- news | National Review via Google News | 2026-12-22 | Beyond Young King’s Christmas Adoption Story - National Review | https://news.google.com/rss/articles/CBMijwFBVV95cUxNSUZNTUtLYWNGTEd1RnY1UFprbU55cTVQYk9jQ2NJTmE2NlB1V28tY3ZiYnY1ZUd1UXlaVEZKeG9leGp3S2daS1NJT0JIMGxiVWl5WDRtc0pmQ3owVHFaeWFzYU1sOWhuUUU0MFVxUzl2anNlNGV3Vi1tRS15YXJnM0JVTWw3eDFKR01Da3hzYw?oc=5
+- news | National Review via Google News | 2026-12-22 | Dog Days: How Dogs Can Improve Your Health - National Review | https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Oc0dkaENJR1o3NG5FcXEwUU1pXzRuWC1OMFA5QnctVU9Ia2JRQTNEMVdoS2tDaU9WS051ZWY1RFJIRmZ5ZFdQLXN5R3dDMnZNTTRNU3VzbkdZR2JaV1hF?oc=5
+- news | National Review via Google News | 2026-12-22 | What We Owe the Innocents: A Reflection on Abortion - National Review | https://news.google.com/rss/articles/CBMib0FVX3lxTE5TVnlJWlNHcGpzTE8xaDJ0WVlsUEUxTzA1R3lBZnpOV0sxYm10Y09HbG1xTkdCQ0tEU00xNlFEaVJEWjdTalY4LVc1SFQ1SjRnLTAyN0diQnpEMmUtcTZzbEhNVTBySGduQkdMcGZBQQ?oc=5
+- news | National Review via Google News | 2026-12-23 | Josh Shapiro’s School Choice Decision Defies Teachers’ Unions - National Review | https://news.google.com/rss/articles/CBMiswFBVV95cUxOclFFdU04SU13Z3VxLVFsT2xTeFNxRVpxeVRXRXBvVlZ5UjhvYUcyTWVaSmt3amVWc2l0SVRpa2RYNnRWR2NOTmVtUGQzTG1wQWRNY2tBbkFPSjRNQnpBazlfdE1zc1pGaXNJaDE4VTNmcFUxRkxmT3R6V1FCVFJjaWlKZjVIbC1FRkE4bVVBMVd4cUNHX0t3a0dsaVd1S2RPTFZqZ2hIUUViQ1cweW1HeFA3OA?oc=5
+- news | Reason | 2026-12-22 | Trump's Republican Socialism Continues | https://reason.com/2026/12/22/trumps-republican-socialism-continues/
+- news | Reason | 2026-12-23 | Open Thread | https://reason.com/volokh/2026/12/23/open-thread-427/
+- news | Reason | 2026-12-23 | Brickbat: Check, Double Check, Still Mess Up | https://reason.com/2026/12/23/brickbat-check-double-check-still-mess-up/
+- news | Reason | 2026-12-23 | Today in Supreme Court History: December 23, 1745 | https://reason.com/volokh/2026/12/23/today-in-supreme-court-history-december-23-1745-8/
+- news | Reason | 2026-12-23 | An Economists' Festivus Against Tariffs | https://reason.com/2026/12/23/an-economists-festivus-against-tariffs/
+- news | Reason | 2026-12-23 | Tehran Must Behave | https://reason.com/2026/12/23/tehran-must-behave/
+- news | Reason | 2026-12-23 | Has the American Constitution Society "Failed"? | https://reason.com/volokh/2026/12/23/has-the-american-constitution-society-failed/
+- news | Reason | 2026-12-23 | Is America Taking Free Speech for Granted? | https://reason.com/podcast/2026/12/23/is-america-taking-free-speech-for-granted/
+- news | Reason | 2026-12-23 | Politicians Play Santa All Year. Their Gifts Keep People Poor. | https://reason.com/2026/12/23/politicians-play-santa-all-year-their-gifts-keep-people-poor/
+- news | Reason | 2026-12-23 | Conviction (+ 25-Year Sentence) for Indecent Liberties with Child Reversed on Appeal, Because Kansas AG Failed to File a Brief | https://reason.com/volokh/2026/12/23/conviction-25-year-sentence-for-indecent-liberties-with-child-reversed-on-appeal-because-kansas-ag-failed-to-file-a-brief/
+- news | Reason | 2026-12-23 | Internet and Telecommunications Casebook Hot off the Virtual Press | https://reason.com/volokh/2026/12/23/internet-and-telecommunications-casebook-hot-off-the-virtual-press/
+- news | Reason | 2026-12-23 | Clint Eastwood's Peaceful Vision | https://reason.com/2026/12/23/clint-eastwoods-peaceful-vision/
+- blog | Sex Matters | 2026-12-23 | Still no guidance for charities | https://sex-matters.org/latest/still-no-guidance-for-charities/
+- news | Spiked | 2026-12-23 | Christmas in Tehran | https://www.spiked-online.com/2026/12/23/christmas-in-tehran/
+- news | Spiked | 2026-12-23 | How trans and neurodiversity have killed online dating | https://www.spiked-online.com/2026/12/23/how-trans-and-neurodiversity-have-killed-online-dating/
+- news | Spiked | 2026-12-23 | The tyranny of soft compassion | https://www.spiked-online.com/2026/12/23/the-tyranny-of-soft-compassion/
+- news | Spiked | 2026-12-23 | The silent suffering of Nigeria’s Christians | https://www.spiked-online.com/2026/12/23/the-silent-suffering-of-nigerias-christians/
+- news | The Advocate | 2026-12-22 | Led by Santa, Pittsburgh protesters put hospital on ‘naughty list’ for cutting trans youth care | https://www.advocate.com/news/upmc-trans-youth-care-protest
+- news | The Advocate | 2026-12-23 | Feds charge alleged anti-gay subway attacker with hate crime | https://www.advocate.com/news/crime/subway-nyc-hate-crime-charges
+- news | The Advocate | 2026-12-23 | Amid spending scandal scrutiny, Ron DeSantis replaces suspended state attorney with LGBTQ+ Democrat | https://www.advocate.com/politics/states/ron-desantis-worrell-lauryn-day
+- news | The Advocate | 2026-12-23 | Clint Eastwood dies at 96, leaving behind a nuanced political legacy | https://www.advocate.com/news/people/clint-eastwood-gay-marriage-politics
+- news | The Advocate | 2026-12-23 | Conversion therapy in disguise? Inside Rainbow Revival and the new ex-gay movement | https://www.advocate.com/news/religion/rainbow-revival-christian-conversion-therapy
+- news | The Advocate | 2026-12-23 | Trans girl sings stunning national anthem at Minnesota Timberwolves game | https://www.advocate.com/news/culture/hildie-edwards-pride-night-game
+- news | The Dispatch | 2026-12-23 | ‘LFG’ | Interview: Sarah Isgur | https://thedispatch.com/podcast/remnant/lfg-interview-sarah-isgur/
+- news | The Dispatch | 2026-12-23 | A Dispatch Christmas | https://thedispatch.com/newsletter/morning/a-dispatch-christmas/
+- news | The Dispatch | 2026-12-23 | The VP Gets Boos in Phoenix, Cheers in the Vanceguard Media | https://thedispatch.com/newsletter/next-right/vance-media-ecosystem-turning-point-usa/
+- news | The Dispatch | 2026-12-23 | Vance Dances the Populist Two-Step | https://thedispatch.com/newsletter/dispatch-markets/vance-populism-blame-capitalism-globalism/
+- news | The Free Press | 2026-12-23 | Who’s Afraid of J.K. Rowling? Plus. . . | https://www.thefp.com/p/whos-afraid-of-jk-rowling-plus
+- news | The Free Press | 2026-12-23 | The Latest Puberty Panic Is Based on Bad Science | https://www.thefp.com/p/the-latest-puberty-panic-is-based-health-well-being
+- news | The Nation | 2026-12-23 | An Astonishing Year for Student Journalism | https://www.thenation.com/article/society/best-student-nation-journalism-2026/
+- news | The Nation | 2026-12-23 | Democrats Should Put a $25 Minimum Wage on Trump’s Desk | https://www.thenation.com/article/politics/democrats-minimum-wage-affordability-crisis/
+- news | The Nation | 2026-12-23 | Todd Blanche’s Endless Conflicts of Interest | https://www.thenation.com/article/politics/todd-blanches-endless-conflicts-of-interest/
+- news | The New Republic | 2026-12-23 | Trump Aides Leak Humiliating Truth as New Losses Hit: He’s in a Bubble | https://newrepublic.com/article/219343/trump-aides-leak-humiliating-truth-new-losses-hit-he-bubble
+- news | The New Republic | 2026-12-23 | The Lack of Female 2028 Candidates Is a Tragedy. We Can Fix It. | https://newrepublic.com/article/219332/lack-female-2028-candidates-tragedy
+- news | The New Republic | 2026-12-23 | Zombie of the Year: Mitch McConnell | https://newrepublic.com/article/219250/mitch-mcconnell-age-gerontocracy-zombie-year
+- news | The New Republic | 2026-12-23 | East of Eden and Carrie Showcase the Highs and Lows of Adaptation | https://newrepublic.com/article/219027/east-eden-carrie-book-tv-adaptations
+- news | The New Republic | 2026-12-23 | The Progressive, Working-Class Woman Who Should Run for President | https://newrepublic.com/article/219001/sara-nelson-president-2028-progressive-working-class-woman
+- news | The New Republic | 2026-12-23 | How Three Incoming House Members Defended Labor With More Than Words | https://newrepublic.com/article/219000/forstag-brooks-valdez-house-members-defended-labor
+- news | The New Republic | 2026-12-23 | Do Progressives Really Need Their Own 2028 Candidate? | https://newrepublic.com/article/219336/progressives-really-need-2028-candidate
+- news | The New Republic | 2026-12-23 | Transcript: Do Progressives Really Need Their Own 2028 Candidate? | https://newrepublic.com/article/219299/transcript-progressives-really-need-2028-candidate
+- news | The New Republic | 2026-12-23 | Transcript: Trump Aides Leak Damning Details about His Angry Delusions | https://newrepublic.com/article/219347/transcript-trump-aides-leak-damning-details-angry-delusions
+- news | The New Republic | 2026-12-23 | Pete Hegseth Erupts as Tucker Carlson Tears Into Him and His Wife | https://newrepublic.com/post/219351/pete-hegseth-erupts-tucker-carlson-attack-wife-iran-war
+- news | The New Republic | 2026-12-23 | UAE’s “Spy Sheikh” Flees Trump Crypto Firm Before Democrats Take Over | https://newrepublic.com/post/219348/emirati-royal-flees-trump-crypto-firm-democrats-investigate
+- news | The New Republic | 2026-12-23 | Jamie Raskin Tells Six Trump Allies to Preserve Their Records | https://newrepublic.com/post/219356/jamie-raskin-tells-six-trump-allies-preserve-records
+- news | The New Republic | 2026-12-23 | Trump Sends 2 A.M. Text Ranting About Congress’s China Chips Bill | https://newrepublic.com/post/219353/trump-sends-2-am-text-ranting-congress-china-chips-bill
+- news | The New Republic | 2026-12-23 | DHS Desperate to Retrieve Badge From Kristi Noem’s Alleged Boyfriend | https://newrepublic.com/post/219357/dhs-desperate-retrieve-badge-kristi-noem-alleged-boyfriend-kristi-noem
+- news | The New Republic | 2026-12-23 | ICE Spouts Straight-Up Nazi Rhetoric Ahead of Christmas | https://newrepublic.com/post/219359/ice-nazi-rhetoric-somalis-immigration-christmas
+- news | The New Republic | 2026-12-23 | Lawsuit Over Somali Deportation Quotes Lesson From Japanese Internment | https://newrepublic.com/post/219365/lawsuit-somali-deportation-quotes-lesson-japanese-internment
+- news | The New Republic | 2026-12-23 | Former Trump Aide Courts White Nationalists in 2028 Bid | https://newrepublic.com/post/219362/former-trump-aide-mcentee-white-nationalists-fuentes-2028-bid
+- news | UnHerd | 2026-12-23 | The monstering of Olivia Rodrigo | https://unherd.com/2026/12/the-monstering-of-olivia-rodrigo/?edition=us
+- news | Vox | 2026-12-23 | The big hole in JD Vance’s vision for the AI future | https://www.vox.com/politics/515516/jd-vance-ai-worker-ownership-socialism
+- news | Vox | 2026-12-23 | Americans love trains. Imagine if we had good ones. | https://www.vox.com/future-perfect/511810/amtrak-intercity-high-speed-rail-improvement
+- news | Vox | 2026-12-23 | 17 small ways to have a better 2027 | https://www.vox.com/advice/515385/17-small-ways-better-2027-advice-tips
+- news | Vox | 2026-12-23 | 6 ways medicine changed for the better this year | https://www.vox.com/future-perfect/515427/medical-breakthroughs-year-2026

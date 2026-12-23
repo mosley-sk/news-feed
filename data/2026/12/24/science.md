@@ -1,0 +1,81 @@
+# science — 2026-12-24 (Tokyo) — 78 items
+# kind | source | published | title | link
+
+- institute | MIT News (research) | 2026-12-23 | Study may explain how the adult brain can learn new information quickly | https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223
+- institute | MIT News (research) | 2026-12-23 | Physicists use light to “see” an atom, without actually illuminating it | https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223
+- journal | Nature | 2026-12-23 | Squeaky sneakers and a big Schrödinger’s cat — the Nature Podcast highlights of 2026 | https://www.nature.com/articles/d41586-026-03924-0
+- journal | Nature | 2026-12-23 | Stabilizing low work function by basic phenoxides for organic photovoltaics | https://www.nature.com/articles/s41586-026-11569-2
+- journal | Nature | 2026-12-23 | Defective human somitogenesis in the absence of HOX genes | https://www.nature.com/articles/s41586-026-11564-7
+- journal | Nature | 2026-12-23 | Ancient teeth in southern China are from an unresolved hominin lineage | https://www.nature.com/articles/d41586-026-03609-8
+- journal | Nature | 2026-12-23 | Robotic telesurgery brings surgical expertise across continents | https://www.nature.com/articles/d41586-026-03946-8
+- journal | Nature | 2026-12-23 | Improving our historical record | https://www.nature.com/articles/d41586-026-04093-w
+- journal | Nature | 2026-12-23 | Climate change is causing more clouds to form at night — amplifying global warming | https://www.nature.com/articles/d41586-026-04180-y
+- journal | Nature | 2026-12-23 | ‘Everybody could become a PI’: Google research chief on how AI is changing science | https://www.nature.com/articles/d41586-026-04157-x
+- journal | Nature | 2026-12-23 | AI can use smartwatch signals to detect high blood pressure | https://www.nature.com/articles/d41586-026-03871-w
+- journal | Nature | 2026-12-23 | PubPeer to pay moderators as numbers of comments climb | https://www.nature.com/articles/d41586-026-04105-9
+- journal | Nature | 2026-12-23 | ‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme | https://www.nature.com/articles/d41586-026-04096-7
+- journal | Nature | 2026-12-23 | An increasing number of papers are citing articles that don’t exist — and AI is to blame | https://www.nature.com/articles/d41586-026-03957-5
+- journal | Nature | 2026-12-23 | Toxic TDP-43 protein rewrites the Alzheimer’s script | https://www.nature.com/articles/d41586-026-03858-7
+- journal | Nature | 2026-12-23 | Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics | https://www.nature.com/articles/s41586-026-11573-6
+- journal | Nature | 2026-12-23 | Lost in the machine: what AI still can’t translate | https://www.nature.com/articles/d41586-026-04021-y
+- journal | Nature | 2026-12-23 | Brain cells that insulate nerves can switch into a damaging state — and back again | https://www.nature.com/articles/d41586-026-03943-x
+- journal | Nature | 2026-12-23 | Poor outcomes in colon cancer when tissue and cell state change together | https://www.nature.com/articles/d41586-026-03863-w
+- journal | Nature | 2026-12-23 | Scientists keep using the wrong antibodies: three ways to fix the problem | https://www.nature.com/articles/d41586-026-03321-7
+- journal | Nature | 2026-12-23 | Rapid neocortical network changes via dendritic plateau-induced plasticity | https://www.nature.com/articles/s41586-026-11435-1
+- journal | Nature | 2026-12-23 | Versatile photonic integration of modulation-free stabilized lasers | https://www.nature.com/articles/s41586-026-11487-3
+- journal | Nature | 2026-12-23 | Structure of active methyl-CoM reductase, Earth’s main methane producer | https://www.nature.com/articles/s41586-026-11442-2
+- journal | Nature | 2026-12-23 | Dendritic plateau potentials drive rapid plasticity and learning in the neocortex | https://www.nature.com/articles/s41586-026-11327-4
+- journal | Nature | 2026-12-23 | A neural clock underlying an auditory memory | https://www.nature.com/articles/s41586-026-11469-5
+- journal | Nature | 2026-12-23 | Large language model use distorts the scientific record with hallucinated citations | https://www.nature.com/articles/s41586-026-11457-9
+- journal | Nature | 2026-12-23 | Bottromycin inhibits translation by trapping EF-Tu–Gly-tRNA on the ribosome | https://www.nature.com/articles/s41586-026-11429-z
+- journal | Nature | 2026-12-23 | T cell responses distinguish oral dysplasia cases that progressed to cancer | https://www.nature.com/articles/s41586-026-11460-0
+- journal | Nature | 2026-12-23 | Creating spin-squeezed states of molecules trapped in optical tweezers | https://www.nature.com/articles/s41586-026-11481-9
+- journal | Nature | 2026-12-23 | ZIP-3 links endosomal recycling to ATFS-1-driven extracellular proteostasis | https://www.nature.com/articles/s41586-026-11451-1
+- journal | Nature | 2026-12-23 | SARS-CoV-2 maturation driven by a mechano-active nucleocapsid–RNA condensate | https://www.nature.com/articles/s41586-026-11420-8
+- journal | Nature | 2026-12-23 | On-chip training and planning with cognitive maps on a memristive chip | https://www.nature.com/articles/s41586-026-11456-w
+- journal | Nature Communications | 2026-12-23 | Dynamic hybridity in the ultrafast lattice dynamics of a Peierls-distorted solid | https://www.nature.com/articles/s41467-026-80248-7
+- journal | Nature Communications | 2026-12-23 | Structure-free generation of transition state conformations with Bayesian flow networks | https://www.nature.com/articles/s41467-026-80613-6
+- journal | Nature Communications | 2026-12-23 | The nail organ creates a regeneration-enriched ligand environment that orchestrates mammalian regeneration versus wound healing | https://www.nature.com/articles/s41467-026-80632-3
+- journal | Nature Communications | 2026-12-23 | Metamorphous adaptability in robotic systems through intelligent structural evolvement | https://www.nature.com/articles/s41467-026-80844-7
+- journal | Nature Communications | 2026-12-23 | Momentum structure of superconductivity and sublattice effects from quasiparticle interference in CsV 3 Sb 5 | https://www.nature.com/articles/s41467-026-79934-3
+- journal | Nature Communications | 2026-12-23 | Real-time measurement of mean systemic filling pressure and cardiac efficiency in the intensive care unit | https://www.nature.com/articles/s41467-026-80717-z
+- journal | Nature Communications | 2026-12-23 | Reassessing the energy performance of ventilation air filters with ultrafine aerosol aging | https://www.nature.com/articles/s41467-026-80708-0
+- news | New Scientist | 2026-12-23 | Batteries will soon be providing much of the power you use at home | https://www.newscientist.com/article/2601148-2027-will-be-the-year-batteries-start-providing-much-of-your-power/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-23 | Tade Thompson chooses his favourite science-fiction novel | https://www.newscientist.com/article/2604752-tade-thompson-chooses-his-favourite-science-fiction-novel/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-23 | A long-standing myth about giant planets may finally be proved wrong | https://www.newscientist.com/article/2605657-a-long-standing-myth-about-giant-planets-may-finally-be-proved-wrong/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-23 | Some genes have memories – and we are learning how to manipulate them | https://www.newscientist.com/article/2606011-some-genes-have-memories-and-were-learning-how-to-manipulate-them/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | Phys.org | 2026-12-23 | Smart plant combinations could make farming more resilient to climate change | https://phys.org/news/2026-12-smart-combinations-farming-resilient-climate.html
+- news | Phys.org | 2026-12-23 | Electron beam generates luminescent letters on a fiber 100 times thinner than a human hair | https://phys.org/news/2026-12-electron-generates-luminescent-letters-fiber.html
+- news | Phys.org | 2026-12-23 | Let it grow, let it grow, let it grow: Mistletoe genome claims Guinness World Records title | https://phys.org/news/2026-12-festive-mistletoe-largest-genome.html
+- news | Phys.org | 2026-12-23 | Near-record tides predicted for Dec. 23–26 on the U.S. Pacific Coast | https://phys.org/news/2026-12-tides-dec-pacific-coast.html
+- news | Phys.org | 2026-12-23 | Artificial hedges can help bees pollinate flowers | https://phys.org/news/2026-12-artificial-hedges-bees-pollinate.html
+- news | Phys.org | 2026-12-23 | Tracing how vanished oceans left their mark in Earth's mantle | https://phys.org/news/2026-12-oceans-left-earth-mantle.html
+- news | Phys.org | 2026-12-23 | NASA's Roman Coronagraph achieves key goal, suppressing stellar glare more than 10 millionfold | https://phys.org/news/2026-12-nasa-roman-coronagraph-key-goal.html
+- news | Phys.org | 2026-12-23 | Schoolgirl's fossil tooth likely came from a steppe mammoth, scientists say | https://phys.org/news/2026-12-schoolgirl-fossil-tooth-steppe-mammoth.html
+- news | Phys.org | 2026-12-23 | A crystal with handedness could enable low-power brain-inspired computing | https://phys.org/news/2026-12-crystal-handedness-enable-power-brain.html
+- news | Phys.org | 2026-12-23 | Detector that misses almost half its photons is all it takes to prove quantum spookiness | https://phys.org/news/2026-12-detector-photons-quantum-spookiness.html
+- news | Phys.org | 2026-12-23 | AI sometimes gives credit where it's not due in research citations | https://phys.org/news/2026-12-ai-credit-due-citations.html
+- news | Phys.org | 2026-12-23 | Predictable schedules and trust shape middle school teacher burnout | https://phys.org/news/2026-12-middle-school-teacher-burnout.html
+- news | Phys.org | 2026-12-23 | Eco-friendly light-responsive dyes change hair color within minutes | https://phys.org/news/2026-12-eco-friendly-responsive-dyes-hair.html
+- news | Phys.org | 2026-12-23 | New insight into fungal tolerance points to better crop disease control | https://phys.org/news/2026-12-insight-fungal-tolerance-crop-disease.html
+- news | Phys.org | 2026-12-23 | Tiny quantum device turns hidden shifts in light into visible images | https://phys.org/news/2026-12-tiny-quantum-device-hidden-shifts.html
+- news | Phys.org | 2026-12-23 | Drought-tolerant variants discovered in Amazonian cacao trees | https://phys.org/news/2026-12-drought-tolerant-variants-amazonian-cacao.html
+- news | Phys.org | 2026-12-23 | How to watch the last supermoon of the year | https://phys.org/news/2026-12-supermoon-year.html
+- news | Phys.org | 2026-12-23 | Ancient Moche pottery shows ritual figure shifting from male warrior to female priestess | https://phys.org/news/2026-12-ancient-moche-pottery-ritual-figure.html
+- news | Phys.org | 2026-12-23 | AI shows promise in diagnosing lymphoma in dogs | https://phys.org/news/2026-12-ai-lymphoma-dogs.html
+- news | Phys.org | 2026-12-23 | Microplastics transfer from sea turtles to their eggs, scientists find | https://phys.org/news/2026-12-microplastics-sea-turtles-eggs-scientists.html
+- news | Phys.org | 2026-12-23 | A dual-atom electrode enables stable hydrogen production at high current densities | https://phys.org/news/2026-12-dual-atom-electrode-enables-stable.html
+- news | Phys.org | 2026-12-23 | How AI and Lean helped us develop a conditional proof of the Yang–Mills mass gap | https://phys.org/news/2026-12-ai-conditional-proof-yangmills-mass.html
+- news | Phys.org | 2026-12-23 | Personal and political context incites young people to become activists, according to study | https://phys.org/news/2026-12-personal-political-context-incites-young.html
+- news | Phys.org | 2026-12-23 | Trawling has complex consequences for the carbon cycle | https://phys.org/news/2026-12-trawling-complex-consequences-carbon.html
+- news | Phys.org | 2026-12-23 | Uncovering how routine sonication preferentially fragments disordered proteins in proteomics | https://phys.org/news/2026-12-uncovering-routine-sonication-preferentially-fragments.html
+- news | Phys.org | 2026-12-23 | Tough, self-healing hydrogels that mimic hagfish slime could help limit flood damage | https://phys.org/news/2026-12-tough-hydrogels-mimic-hagfish-slime.html
+- news | Phys.org | 2026-12-23 | NASA's Curiosity Mars rover sets record for longest-operating surface mission | https://phys.org/news/2026-12-nasa-curiosity-mars-rover-longest.html
+- news | Phys.org | 2026-12-23 | A simpler route to polymers that change color under mechanical force | https://phys.org/news/2026-12-simpler-route-polymers-mechanical.html
+- news | Phys.org | 2026-12-23 | Quantum interface links more than 100 atoms to one optical fiber while keeping each accessible | https://phys.org/news/2026-12-quantum-interface-links-atoms-optical.html
+- news | Phys.org | 2026-12-23 | Camp dels Ninots reveals how European ecosystems changed during a period of global warming 4.5 million years ago | https://phys.org/news/2026-12-dels-ninots-reveals-european-ecosystems.html
+- news | Quanta Magazine | 2026-12-23 | The Year Mathematics Changed Forever | https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/
+- news | ScienceDaily top science | 2026-12-22 | A bizarre contagious cancer is spreading from fish to fish | https://www.sciencedaily.com/releases/2026/12/261222065129.htm
+- news | ScienceDaily top science | 2026-12-22 | A star hurtling around a black hole could reveal where Einstein’s theory breaks down | https://www.sciencedaily.com/releases/2026/12/261216074042.htm
+- news | ScienceDaily top science | 2026-12-23 | James Webb spots a tiny red dot that could solve a giant black hole mystery | https://www.sciencedaily.com/releases/2026/12/261214013820.htm
+- news | ScienceDaily top science | 2026-12-23 | Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum | https://www.sciencedaily.com/releases/2026/12/261219011211.htm
