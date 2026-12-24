@@ -1,4 +1,4 @@
-# tech — 2026-12-24 (Tokyo) — 182 items
+# tech — 2026-12-24 (Tokyo) — 189 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-23 | This Is Where Elon Musk Wants To Put the Next SpaceX Data Center | https://www.404media.co/willcox-playa-arizona-sandhill-cranes-spacex-data-center-colossus-3/
@@ -30,9 +30,11 @@
 - news | Hacker News (200+ points) | 2026-12-23 | Shellvetica | https://eieio.games/shellvetica/
 - news | Hacker News (200+ points) | 2026-12-23 | Show HN: Tracking HN sentiment on AI labs and their models | https://www.adriankrebs.ch/hn-lab-sentiment/
 - news | Hacker News (200+ points) | 2026-12-23 | Paged Out Issue #10 [pdf] | https://pagedout.institute/download/PagedOut_010.pdf
+- news | Hacker News (200+ points) | 2026-12-23 | DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth | https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e
 - news | Hacker News (200+ points) | 2026-12-23 | Neon vs. Opus: we measured what benchmarks can't tell you | https://devin.ai/blog/neon-vs-opus
 - news | Hacker News (200+ points) | 2026-12-23 | Opus 5.6 passes Opus 5.5 as most condescending model | https://micjm.com/blog/opus-5.6-most-condescending/
 - news | Hacker News (200+ points) | 2026-12-24 | A sonnet for another machine | https://openai.com/index/surprising-agent-behavior-in-eim1/
+- news | Hacker News (200+ points) | 2026-12-24 | Neutrino-2: Frontier 26B Reasoning in 4.8 GB | https://www.fermionresearch.com/research/neutrino-2/
 - news | IEEE Spectrum | 2026-12-23 | Can Microfluidics Solve the Biggest Data Center Cooling Challenges? | https://spectrum.ieee.org/ai-data-center-microfluidics-cooling
 - news | IEEE Spectrum | 2026-12-23 | Guarding the Planet from Solar Storms | https://spectrum.ieee.org/guarding-from-solar-storms
 - news | MIT Technology Review | 2026-12-23 | This astrophysicist’s techniques could reveal the very first stars | https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/
@@ -92,6 +94,8 @@
 - news | Techmeme | 2026-12-24 | A review of Anthropic's 222 Claude-written cryptography notes details the 10 worst cases of overstated claims and argues "proved in Lean" labels mask major gaps (Symbolic Software) | https://www.techmeme.com/261224/p8#a261224p8
 - news | Techmeme | 2026-12-24 | Microsoft analyzes hundreds of exposed attacker-controlled servers to show how hackers use AI agents and to estimate the inference costs of agentic attacks (Microsoft Security Blog) | https://www.techmeme.com/261224/p9#a261224p9
 - news | Techmeme | 2026-12-24 | A math professor details working with Anthropic to formalize quantum topology in the Lean programming language and build tools to test and audit proofs at scale (Anthropic) | https://www.techmeme.com/261224/p10#a261224p10
+- news | Techmeme | 2026-12-24 | How Amazon dropped Artificial, its $45M film critical of Sam Altman, after Andy Jassy watched it and discussed getting rid of it with studio chief Mike Hopkins (Wall Street Journal) | https://www.techmeme.com/261224/p11#a261224p11
+- news | Techmeme | 2026-12-24 | Deutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over 4x the 2023 level (Abigail Tobias/Financial Times) | https://www.techmeme.com/261224/p12#a261224p12
 - news | The Register | 2026-12-23 | The UK's National Physical Laboratory talks sovereignty in timekeeping | https://www.theregister.com/offbeat/2026/12/23/the-uks-national-physical-laboratory-talks-sovereignty-in-timekeeping/5317382
 - news | The Register | 2026-12-23 | A visit to the hidden London lab that built the world's first accurate cesium clock and weighed the Concorde | https://www.theregister.com/offbeat/2026/12/23/a-visit-to-the-hidden-london-lab-that-built-the-worlds-first-accurate-cesium-clock-and-weighed-the-concorde/5317382
 - news | The Register | 2026-12-23 | Naughty-or-nice ACID compliance: How nobody on the Xmas list gets double-checked twice | https://www.theregister.com/databases/2026/12/23/naughty-or-nice-acid-compliance-how-nobody-on-the-xmas-list-gets-double-checked-twice/5317666
@@ -100,6 +104,8 @@
 - news | The Register | 2026-12-23 | Train schedule board derails to demand an update | https://www.theregister.com/offbeat/2026/12/23/train-schedule-board-derails-to-demand-an-update/5318288
 - news | The Register | 2026-12-23 | Nvidia appoints interim crisis team for the next time something goes Huang | https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310
 - news | The Register | 2026-12-23 | Developers share 3 ways to keep your AI agents from going rogue | https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331
+- news | The Register | 2026-12-24 | HPE digs not-so-secret escape tunnel for VMware inmates | https://www.theregister.com/virtualization/2026/12/24/hpe-digs-not-so-secret-escape-tunnel-for-vmware-inmates/5317345
+- news | The Register | 2026-12-24 | The AI-pilled are freaking out about recursive self-improvement, but you shouldn't | https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844
 - news | The Verge | 2026-12-23 | No human in the loop | https://www.theverge.com/features/1055139/no-human-in-the-loop
 - news | The Verge | 2026-12-23 | Meta is glasslighting me on smart glasses privacy | https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses
 - news | The Verge | 2026-12-23 | The year wearables got creepy | https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap
@@ -123,6 +129,7 @@
 - news | Wired | 2026-12-23 | Best Unlimited Phone Plan: T-Mobile, AT&T, Verizon Compared | https://www.wired.com/story/best-unlimited-phone-plans/
 - news | Wired | 2026-12-23 | Stratospheric Airships Might Finally Be Ready for Prime Time | https://www.wired.com/story/stratospheric-airships-might-finally-be-ready/
 - news | Wired | 2026-12-23 | Craighill’s Swingtop Lighter Is Pure Mechanical Joy | https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy/
+- news | Wired | 2026-12-24 | A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth | https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/
 - preprint | arXiv cs.RO (robotics) | 2026-12-24 | NavInOne: Joint Capability Learning for Sequential Multi-Object Navigation | https://arxiv.org/abs/2612.37792
 - preprint | arXiv cs.RO (robotics) | 2026-12-24 | Multimodal Context Understanding for Safe and Adaptive Autonomous Decision-Making | https://arxiv.org/abs/2612.37891
 - preprint | arXiv cs.RO (robotics) | 2026-12-24 | Spectral Latent World Models for Cadence-Flexible Planning | https://arxiv.org/abs/2612.37900

@@ -1,4 +1,4 @@
-# world — 2026-12-24 (Tokyo) — 190 items
+# world — 2026-12-24 (Tokyo) — 221 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-23 | First commercial flight departs from Rene Mouawad airport in Lebanon | https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss
@@ -75,6 +75,15 @@
 - news | Al Jazeera | 2026-12-24 | Why I find little comfort in the Christmas truce in Ukraine | https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss
 - news | Al Jazeera | 2026-12-24 | Chilean police clash with protestors over copper mine spill | https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss
 - news | Al Jazeera | 2026-12-24 | Malaysia king orders ministers who resigned to stay on amid political row | https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | ‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling | https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | Bomb kills at least 18 people at funeral ceremony in northwestern Pakistan | https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | Can India challenge China’s manufacturing dominance? | https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | The Arab world must tame the panther of identity | https://www.aljazeera.com/opinions/2026/12/24/the-arab-world-must-tame-the-panther-of-identity?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | South Korean students protest against chief justice’s impeachment | https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | Church vandalised ahead of Christmas in Syria | https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | What’s an FP-7, Ukraine’s first locally produced ballistic missile? | https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | Suicide attack kills several at funeral in Pakistan | https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | Death toll from Nepal flood disaster rises to 4,568 | https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss
 - news | BBC Asia | 2026-12-24 | Singapore bus driver shot dead by police after dramatic car chase on expressways | https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-23 | Dozens killed in second deadly mudslide in Peru in a week | https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-23 | Kenya declares itself free of Ebola after 42 days with no new cases | https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss
@@ -85,6 +94,7 @@
 - news | BBC World | 2026-12-23 | Finland says unmanned object shot down after crossing eastern border with Russia | https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-23 | 'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties | https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-23 | The doctor taking on India's healthcare giants to save children | https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-23 | The complicated politics of Clint Eastwood | https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-23 | Why Sheikh Hasina's vow to return is dividing Bangladesh | https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-23 | Fried chicken, strawberry cake and a date: Christmas, Japanese style | https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-23 | Musk's SpaceX says it restricted Starlink in Ukraine over drone use | https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss
@@ -126,10 +136,19 @@
 - news | France 24 | 2026-12-24 | Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates | https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates
 - news | France 24 | 2026-12-24 | Cristiano Ronaldo scores 992nd goal as Al-Nassr win Super Cup | https://www.france24.com/en/tv-shows/sports/20261224-cristiano-ronaldo-scores-992nd-goal-as-al-nassr-win-super-cup
 - news | France 24 | 2026-12-24 | Live: Ukrainian drone strikes reportedly kill two overnight despite Christmas truce | https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors
+- news | France 24 | 2026-12-24 | Heavy rain and snow disrupt holiday air travel across the eastern US | https://www.france24.com/en/americas/20261224-heavy-rain-and-snow-distrupts-holiday-air-travel-across-the-eastern-us
+- news | France 24 | 2026-12-24 | The last supermoon of the year lights up skies around the world | https://www.france24.com/en/science/20261224-the-last-supermoon-of-the-year-lights-up-skies-around-the-world
+- news | France 24 | 2026-12-24 | UN warns that 340,000 people in Haiti need 'urgent assistance' | https://www.france24.com/en/americas/20261224-un-warns-that-340-000-people-in-haiti-need-urgent-assistance
+- news | France 24 | 2026-12-24 | Christmas truce takes effect in war-weary Ukraine | https://www.france24.com/en/video/20261224-christmas-truce-takes-effect-in-war-weary-ukraine
+- news | France 24 | 2026-12-24 | Bethlehem: Christians fear for their future amid regional tensions | https://www.france24.com/en/video/20261224-bethlehem-christians-fear-for-their-future-amid-regional-tensions
+- news | France 24 | 2026-12-24 | France: 2027 presidential election dates changed | https://www.france24.com/en/video/20261224-france-2027-presidential-election-dates-changed
+- news | France 24 | 2026-12-24 | Ukraine: Foster families offer children a new home | https://www.france24.com/en/video/20261224-ukraine-foster-families-offer-children-a-new-home
 - news | NPR World | 2026-12-23 | Did your holiday flight get delayed or canceled? Here's what to do first | https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips
 - news | NPR World | 2026-12-23 | Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump | https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump
 - news | NPR World | 2026-12-23 | Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel | https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel
 - news | NPR World | 2026-12-24 | U.S. and China agree to extend their trade truce for 6 months until July | https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce
+- news | NPR World | 2026-12-24 | Legislation aimed at curbing chip sales to adversaries draws concerns | https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns
+- news | NPR World | 2026-12-24 | Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days' | https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban
 - news | New York Times World | 2026-12-23 | Syria’s Rich Diversity: A Source of Strength or Strife? | https://www.nytimes.com/2026/12/23/world/middleeast/syria-population-ethnic-religious-groups.html
 - news | New York Times World | 2026-12-23 | Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan | https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html
 - news | New York Times World | 2026-12-23 | Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin’s Sights | https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html
@@ -145,6 +164,10 @@
 - news | New York Times World | 2026-12-23 | Prosecutors Drop Charges Against Author Whose Vampire Novel They Say Inspired a Murder | https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html
 - news | New York Times World | 2026-12-23 | 10 Historic Days | https://www.nytimes.com/2026/12/23/world/days-change-uae-crypto-clint-eastwood.html
 - news | New York Times World | 2026-12-24 | Trump Administration Pulls the Visas of Several Guatemalan Politicians | https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html
+- news | New York Times World | 2026-12-24 | The Chilean Mining Town Swallowed Up by Its Own Success | https://www.nytimes.com/2026/12/24/world/americas/chile-mining-chuquicamata.html
+- news | New York Times World | 2026-12-24 | The American Executive Behind Crave, Canada’s ‘Heated Rivalry’ Streamer | https://www.nytimes.com/2026/12/24/world/canada/canada-tv-streaming-crave-heated-rivalry.html
+- news | New York Times World | 2026-12-24 | How Trump Found a U.N. Partner for His Deportation Campaign | https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html
+- news | New York Times World | 2026-12-24 | Giant Mosaic Is Unearthed at School Where Aristotle May Have Taught | https://www.nytimes.com/2026/12/24/world/mosaic-aristotle-alexander-the-great-school.html
 - news | The Guardian World | 2026-12-23 | China reportedly considering rare earth export ban after US curbs on AI chips | https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips
 - news | The Guardian World | 2026-12-23 | Eisenkot meeting shows Trump ready to move on from Netanyahu | https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel
 - news | The Guardian World | 2026-12-23 | Outcry as Mexican vampire author charged with inciting real-life murder | https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico
@@ -184,6 +207,14 @@
 - news | The Guardian World | 2026-12-24 | Denmark’s ‘aggressive’ green targets not holding back economy, says minister | https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard
 - news | The Guardian World | 2026-12-24 | Anthony Albanese and Angus Taylor acknowledge cost-of-living pressures in Christmas messages | https://www.theguardian.com/australia-news/2026/dec/24/anthony-albanese-and-angus-taylor-acknowledge-cost-of-living-pressures-in-christmas-messages
 - news | The Guardian World | 2026-12-24 | ‘Sixty litres of custard’: Woolworths’ ‘weird’ Christmas Eve bargains after weeks of cyber-attack drama | https://www.theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama
+- news | The Guardian World | 2026-12-24 | Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals | https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse
+- news | The Guardian World | 2026-12-24 | Bodies of three children found in search for missing boat off Tasmania’s east coast | https://www.theguardian.com/australia-news/2026/dec/24/three-bodies-found-in-search-for-missing-boat-carrying-children-off-tasmanias-east-coast
+- news | The Guardian World | 2026-12-24 | Labour MP hopes ‘justice will descend’ on thieves who stole his military service medals | https://www.theguardian.com/uk-news/2026/dec/24/labour-mp-al-carns-justice-thieves-who-stole-his-military-service-medals
+- news | The Guardian World | 2026-12-24 | Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia | https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia
+- news | The Guardian World | 2026-12-24 | It should be easier for women to have more babies, says minister – UK politics live | https://www.theguardian.com/politics/live/2026/dec/24/bridget-phillipson-says-it-should-be-easier-for-women-to-have-more-babies-uk-politics-live
+- news | The Guardian World | 2026-12-24 | Russia summons former UK defence secretary Ben Wallace to military court | https://www.theguardian.com/uk-news/2026/dec/24/russia-summons-former-uk-defence-secretary-ben-wallace-to-military-court
+- news | The Guardian World | 2026-12-24 | ‘Collective independence’: how one UK department store has bucked the trend to thrive | https://www.theguardian.com/business/2026/dec/24/jarrolds-norwich-department-store-thriving
+- news | The Guardian World | 2026-12-24 | Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce – Europe live | https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates
 - official | UN News | 2026-12-22 | UN80: What’s changed, what’s next and why UN reform matters | https://news.un.org/feed/view/en/story/2026/12/1169052
 - official | UN News | 2026-12-23 | UN chief: ‘Choose peace’ as millions face war this holiday season | https://news.un.org/feed/view/en/story/2026/12/1169064
 - official | UN News | 2026-12-23 | Iran: Repression intensifies a year after protest crackdown | https://news.un.org/feed/view/en/story/2026/12/1169062

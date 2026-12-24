@@ -1,9 +1,20 @@
-# japan — 2026-12-24 (Tokyo) — 92 items
+# japan — 2026-12-24 (Tokyo) — 108 items
 # kind | source | published | title | link
 
+- official | Bank of Japan | 2026-12-16 | Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures) | https://www.boj.or.jp/en/statistics/sj/sj.htm
+- official | Bank of Japan | 2026-12-18 | (Reference) Change in the Guideline for Money Market Operations (December 2026 MPM) | https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf
+- official | Bank of Japan | 2026-12-21 | (Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria | https://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm
+- official | Bank of Japan | 2026-12-21 | (Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality | https://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm
+- official | Bank of Japan | 2026-12-22 | Bank of Japan Accounts (December 20) | https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm
+- official | Bank of Japan | 2026-12-22 | Japanese Government Bonds Held by the Bank of Japan | https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx
+- official | Bank of Japan | 2026-12-22 | Minutes of the Monetary Policy Meeting on October 29 and 30, 2026 | https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf
+- official | Bank of Japan | 2026-12-22 | Results of BIS International Locational Banking Statistics and International Consolidated Banking Statistics in Japan | https://www.boj.or.jp/en/statistics/bis/ibs/index.htm
 - official | Bank of Japan | 2026-12-23 | Services Producer Price Index (Nov.) | http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf
+- official | Bank of Japan | 2026-12-23 | Services Producer Price Index (Nov.) | https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf
 - official | Bank of Japan | 2026-12-24 | Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy) | http://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm
+- official | Bank of Japan | 2026-12-24 | Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy) | https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm
 - official | Bank of Japan | 2026-12-24 | Minutes of the Twenty-fifth Round of the "Bond Market Group" Meetings (December 7-8, 2026) | http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf
+- official | Bank of Japan | 2026-12-24 | Minutes of the Twenty-fifth Round of the "Bond Market Group" Meetings (December 7-8, 2026) | https://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf
 - news | Japan Today | 2026-12-23 | Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire | https://japantoday.com/category/world/russian-missile-attacks-on-ukraine-kill-at-least-19-people-hours-before-christmas-ceasefire
 - news | Japan Today | 2026-12-23 | Federal judge halts Trump administration's plan to deport thousands of Somali refugees | https://japantoday.com/category/world/federal-judge-halts-trump-administration%27s-plan-to-deport-thousands-of-somali-refugees
 - news | Japan Today | 2026-12-23 | Israeli strikes kill five people in Gaza, health ministry says | https://japantoday.com/category/world/israeli-strikes-kill-five-people-in-gaza-health-ministry-says1
@@ -56,6 +67,9 @@
 - news | Nikkei Asia |  | Telecom giant Veon targets rural Pakistan with loss-making Apna bank buyout | https://asia.nikkei.com/business/telecommunication/telecom-giant-veon-targets-rural-pakistan-with-loss-making-apna-bank-buyout
 - news | Nikkei Asia |  | Nissan shares jump 14% on report of engine tie-up talks with Toyota | https://asia.nikkei.com/business/markets/nissan-shares-jump-14-on-report-of-engine-tie-up-talks-with-toyota
 - news | Nikkei Asia |  | Nvidia in crisis, AI fears outweigh fervor: Top tech stories of 2026 | https://asia.nikkei.com/spotlight/most-read-in-2026/nvidia-in-crisis-ai-fears-outweigh-fervor-top-tech-stories-of-2026
+- news | Nikkei Asia |  | Imperial Brands' board backs $38bn takeover bid from Japan Tobacco, Altria | https://asia.nikkei.com/business/business-deals/imperial-brands-board-backs-38bn-takeover-bid-from-japan-tobacco-altria
+- news | Nikkei Asia |  | Thai delivery riders demand minimum pay rate as fuel costs soar | https://asia.nikkei.com/business/transportation/thai-delivery-riders-demand-minimum-pay-rate-as-fuel-costs-soar
+- news | Nikkei Asia |  | Introducing The Nikkei Asia Podcast | https://asia.nikkei.com/spotlight/podcasts/the-nikkei-asia-podcast/introducing-the-nikkei-asia-podcast
 - news | The Japan Times | 2026-12-23 | Commuting returns to prepandemic levels, but outdoor activity declines, survey finds | https://www.japantimes.co.jp/news/2026/12/23/japan/commuting-outing-survey/
 - news | The Japan Times | 2026-12-23 | Thailand’s Gen Z led a protest wave. Then the streets went quiet. | https://www.japantimes.co.jp/news/2026/12/23/asia-pacific/politics/thailand-gen-z-protest/
 - news | The Japan Times | 2026-12-23 | Japanese Red Cross marks 100 years of lifesaving training | https://www.japantimes.co.jp/news/2026/12/23/japan/japanese-red-cross-100-years/
@@ -93,3 +107,5 @@
 - news | The Japan Times | 2026-12-24 | 1.8 million in Okinawa likely affected by PFAS-polluted water, report finds | https://www.japantimes.co.jp/news/2026/12/24/japan/us-pfas-polluted-water-okinawa/
 - news | The Japan Times | 2026-12-24 | Ex-GSDF officer gets 18-month suspended sentence over Chinese Embassy incident | https://www.japantimes.co.jp/news/2026/12/24/japan/crime-legal/chinese-embassy-ruling/
 - news | The Japan Times | 2026-12-24 | 2027: The year of unfinished wars? | https://www.japantimes.co.jp/news/2026/12/24/world/2027-year-unfinished-wars/
+- news | The Japan Times | 2026-12-24 | Japan to launch sex offense check system for people working with children | https://www.japantimes.co.jp/news/2026/12/24/japan/crime-legal/japan-dbs-launch/
+- news | The Japan Times | 2026-12-24 | Japan’s labor productivity ranked at record low, below South Korea and Poland | https://www.japantimes.co.jp/business/2026/12/24/economy/japan-labor-productivity/

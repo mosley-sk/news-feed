@@ -1,10 +1,10 @@
 # Candidates — 2026-12-24 (Tokyo) — last 24h
-# 1282 items collected, 1270 after mutes, 1184 distinct stories; top stories per section below.
+# 1305 items collected, 1293 after mutes, 1203 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (176 stories)
+## world (194 stories)
 - 15.5 | news | 8 sources: CNBC Top News; BBC World; Al Jazeera; The Japan Times +4 | 2026-12-24 | U.S. and China agree to extend their trade truce for 6 months until July | https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce
   > The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.
   also: https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss
@@ -21,6 +21,9 @@
 - 4.5 | news | 2 sources: Al Jazeera; Japan Today | 2026-12-23 | Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire | https://japantoday.com/category/world/russian-missile-attacks-on-ukraine-kill-at-least-19-people-hours-before-christmas-ceasefire
   > Russia launched missiles and drones at Ukraine's capital Kyiv and other major cities on Wednesday just hours before a Christmas ceasefire was due to begin,…
   also: https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss
+- 4.5 | news | 2 sources: Al Jazeera; The Guardian World | 2026-12-24 | Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia | https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia
+  > President proposes extension of 48-hour truces and says ‘it would be even better not to return to war’ Ukraine-Russia ceasefire – latest updates The Ukrainian…
+  also: https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss
 - 4.5 | news | 2 sources: Al Jazeera; France 24 | 2026-12-23 | Fragile Christmas truce begins in Ukraine after deadly Russian strikes | https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes
   > A 48-hour Christmas ceasefire between Russia and Ukraine took effect late Wednesday, following a wave of Russian missile and drone attacks that killed at least…
   also: https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss
@@ -34,32 +37,28 @@
   also: https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general
 - 3.0 | news | 1 sources: BBC World | 2026-12-23 | Anthropic's internal AI agents could cheat safety controls, report says | https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss
   > Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future "catastrophic" AI risks.
-- 3.0 | news | 1 sources: BBC World | 2026-12-23 | Deadly Russian strike on Kyiv damages residential buildings and a school | https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss
-  > The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.
 
-## japan (94 stories)
+## japan (89 stories)
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-24 | The Bank of Japan is now among the ranks of the normies | https://www.japantimes.co.jp/commentary/2026/12/24/japan/boj-joins-normies/
   > Corporate confidence is at its highest level since the 1980s bubble era, even as households struggle with higher inflation driven by a weak yen.
+- 5.0 | official | 1 sources: Bank of Japan | 2026-12-22 | Japanese Government Bonds Held by the Bank of Japan | https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx
+- 5.0 | official | 1 sources: Bank of Japan | 2026-12-22 | Bank of Japan Accounts (December 20) | https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm
 - 4.5 | news | 2 sources: Japan Today; Al Jazeera | 2026-12-23 | Finland shoots down flying object in latest security scare | https://japantoday.com/category/world/finland-shoots-down-flying-object-in-latest-security-scare1
   > A Finnish air force fighter jet shot down a suspected missile or drone ‌over central Finland on Wednesday, the NATO member state's military said, in the latest security…
   also: https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss
 - 4.0 | news | 1 sources: Japan Today | 2026-12-23 | Department of Homeland Security fires ICE officer who fatally shot a man in Maine | https://japantoday.com/category/world/the-department-of-homeland-security-has-fired-an-ice-officer-who-fatally-shot-a-man-in-maine
   > The Department of Homeland Security has fired the Immigration and Customs Enforcement officer who fatally shot a Colombian man in Maine in July, according to a senior department…
-- 4.0 | news | 3 sources: Japan Today; The Japan Times; Nikkei Asia | 2026-12-23 | Toyota, Nissan to begin talks on engine supply, possible capital tie-up | https://japantoday.com/category/business/update3-toyota-nissan-to-begin-talks-on-engine-supply-possible-capital-tie-up
-  > Toyota Motor Corp and Nissan Motor Co are set to begin talks on an engine supply tie-up and Toyota may take a stake in Nissan in the future,…
-  also: https://www.japantimes.co.jp/business/2026/12/24/companies/toyota-nissan-tieup-talks/ https://asia.nikkei.com/business/business-deals/toyota-nissan-in-talks-on-engine-supply-and-capital-tie-up2
 - 4.0 | news | 1 sources: Japan Today | 2026-12-23 | Man robbed of bag containing ¥120 mil on Nagoya street | https://japantoday.com/category/crime/man-robbed-of-bag-containing-120-mil.-yen-on-nagoya-street
   > A man was robbed of a bag containing about 120 million yen in cash on a street in Nagoya on Wednesday after being struck on the head with…
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-24 | Yen watchers split on prospect for currency rebound in 2027 | https://www.japantimes.co.jp/business/2026/12/24/economy/yen-watchers-2027-prospect-split/
   > Polling shows a lack of consensus on whether higher Japanese interest rates will outweigh U.S. capital outflows and tighter monetary policy.
 - 4.0 | official | 1 sources: Bank of Japan | 2026-12-24 | Minutes of the Twenty-fifth Round of the "Bond Market Group" Meetings (December 7-8, 2026) | http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf
-- 4.0 | news | 1 sources: The Japan Times | 2026-12-23 | Takaichi expected to accomplish major legislative goals with parliament session’s end | https://www.japantimes.co.jp/news/2026/12/23/japan/politics/parliament-wrap-up/
-  > The anticipated passage of a bill to cut Lower House seats and the passage of the consumption tax cut bill mark key victories for the prime minister.
-- 4.0 | news | 1 sources: Japan Today | 2026-12-23 | Japan's draft FY2027 budget to total record-high ¥151.7 tril: Takaichi | https://japantoday.com/category/politics/urgent-japan%27s-draft-fy-2027-budget-to-total-record-high-151.7-tril.-yen-pm
-  > The Japanese government's draft initial budget for fiscal 2027 starting in April will total about 151.7 trillion yen, a record high, Prime Minister Sanae…
+  also: https://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf
 - 3.0 | news | 1 sources: Nikkei Asia |  | Analysis: Xi-Trump honeymoon tests Taiwan's diplomatic resolve | https://asia.nikkei.com/editor-s-picks/china-up-close/analysis-xi-trump-honeymoon-tests-taiwan-s-diplomatic-resolve
+- 3.0 | news | 1 sources: Japan Today | 2026-12-23 | MLB says it has lost money 7 straight seasons in letter to Congress defending salary cap push | https://japantoday.com/category/sports/mlb-says-it-has-lost-money-7-straight-seasons-in-letter-to-congress-defending-salary-cap-push
+  > Major League Baseball told Congress on Wednesday that the sport has lost money in seven consecutive seasons since the onset of the coronavirus pandemic while…
 
-## markets (70 stories)
+## markets (72 stories)
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-23 | Core inflation accelerated to a three-year high, Fed’s preferred measure shows | https://www.cnbc.com/2026/12/23/pce-inflation-november.html
   > Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-23 | Stocks making the biggest moves Wednesday: Rare earth miners, AI chipmakers, Anthropic & more | https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html
@@ -82,7 +81,7 @@
   > Stocks rose slightly after the November PCE price index, the Fed’s preferred measure of inflation, came in slightly hotter than expected.
   also: https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main
 
-## tech (172 stories)
+## tech (177 stories)
 - 6.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-24 | RoboWeave: A Probabilistic Neural Skill Graph for Continual Decoupled Manipulation | https://arxiv.org/abs/2612.38929
   > End-to-end visuomotor policies provide strong reactive control, yet fine-tuning one policy sequentially across tasks causes catastrophic forgetting. Conversely, cloud language-model agents can compose modular tools, but their decoding latency and token cost make closed-loop physical interaction slow and brittle. We present RoboWeave, a skill-graph composition framework that connects an offline…
 - 5.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-24 | Towards End-to-End Aerial Robotic Litter Collection | https://arxiv.org/abs/2612.38032
@@ -130,10 +129,11 @@
   > Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11457-9 An analysis of 5.5 million scientific papers reveals a sharp rise in AI-hallucinated…
 - 4.5 | journal | 1 sources: Nature Communications | 2026-12-23 | Reassessing the energy performance of ventilation air filters with ultrafine aerosol aging | https://www.nature.com/articles/s41467-026-80708-0
   > Nature Communications, Published online: 23 December 2026; doi:10.1038/s41467-026-80708-0 In this study, authors age 24 ventilation filters with a…
+- 4.5 | news | 2 sources: Phys.org; France 24 | 2026-12-24 | The last supermoon of the year lights up skies around the world | https://www.france24.com/en/science/20261224-the-last-supermoon-of-the-year-lights-up-skies-around-the-world
+  > The last supermoon of the year peaked Wednesday night, and will be visible on Thursday night as well. The moon’s path around the Earth isn’t a perfect circle,…
+  also: https://phys.org/news/2026-12-supermoon-year.html
 - 4.5 | journal | 1 sources: Nature Communications | 2026-12-24 | Prioritizing healthcare workers for Lassa fever vaccination in Nigeria | https://www.nature.com/articles/s41467-026-80922-w
   > Nature Communications, Published online: 24 December 2026; doi:10.1038/s41467-026-80922-w This work estimates the burden of Lassa fever in Nigerian healthcare…
-- 4.5 | journal | 1 sources: Nature Communications | 2026-12-24 | Cross-sectional study of highly pathogenic avian influenza H5 virus exposure among goats and sheep in Pakistan | https://www.nature.com/articles/s41467-026-80927-5
-  > Nature Communications, Published online: 24 December 2026; doi:10.1038/s41467-026-80927-5 Authors show serological evidence of exposure in goats and sheep to…
 
 ## physics (105 stories)
 - 5.5 | journal | 1 sources: Physical Review Letters | 2026-12-23 | Direct Waves are Not a Meaningful Test of Horizon Properties | http://link.aps.org/doi/10.1103/hnwk-v3m1
@@ -225,7 +225,7 @@
 - 3.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-24 | NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents | https://arxiv.org/abs/2612.39541
   > Telephone customer-service agents operate over narrowband channels with background bystander speech, mid-utterance pauses, overlapping turns, and strict real-time latency budgets. Isolated module tests miss real-time cross-module interactions, while adaptive multi-turn simulations diverge once two agents respond differently, preventing matched turn-level comparisons. We present NextDuplex, a…
 
-## music (103 stories)
+## music (102 stories)
 - 7.0 | news | 3 sources: Rekkerd; Bedroom Producers Blog; Synth Anatomy | 2026-12-23 | FREE: Subverb reverb effect plugin by Full Bucket Music | https://rekkerd.org/free-subverb-reverb-effect-plugin-by-full-bucket-music/
   > Full Bucket Music has introduced a new reverb effect plugin for Windows and macOS (VST/VST3, AU, AAX and CLAP). An offspring of the tiny reverb unit within the ModulAir plugin, Subverb is a crude algorithmic reverb. Subverb features Trashy lo-fi reverb sounds. 5 designated reverberation parameters. Stereo and Mono operation. Resizable user interface (not “N” [...] The post FREE: Subverb reverb…
   also: https://bedroomproducersblog.com/2026/12/23/full-bucket-subverb/ https://synthanatomy.com/2026/12/full-bucket-music-subverb-a-free-lo-fi-reverb-for-macos-and-windows.html

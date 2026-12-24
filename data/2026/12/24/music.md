@@ -1,4 +1,4 @@
-# music — 2026-12-24 (Tokyo) — 110 items
+# music — 2026-12-24 (Tokyo) — 113 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-23 | The best gifts for Music Producers under $100 | https://bedroomproducersblog.com/2026/12/23/the-best-gifts-for-music-producers-under-100/
@@ -61,6 +61,7 @@
 - news | KVR new plugins & apps | 2026-12-24 | FlowStudiosApp FlowChords | https://www.kvraudio.com/product/flowchords-by-flowstudiosapp?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42994
 - news | KVR new plugins & apps | 2026-12-24 | Soneam Soneam | https://www.kvraudio.com/product/soneam-by-soneam?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42995
 - news | KVR new plugins & apps | 2026-12-24 | Revealed Recordings Revealed Serum 2 Hard Bass Fallout | https://www.kvraudio.com/product/revealed-serum-2-hard-bass-fallout-by-revealed-recordings?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42996
+- news | KVR new plugins & apps | 2026-12-24 | Odd Prime TAKEDECK | https://www.kvraudio.com/product/takedeck-by-odd-prime?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42997
 - news | Music Business Worldwide | 2026-12-23 | Suno launches Spin, letting users reshape AI-generated songs with sliders instead of prompts | https://www.musicbusinessworldwide.com/suno-launches-spin-letting-users-reshape-ai-generated-songs-with-sliders-instead-of-prompts/
 - news | Music Business Worldwide | 2026-12-23 | Kanye West settles Trax Records lawsuit over house music sample on ‘Donda 2’ | https://www.musicbusinessworldwide.com/kanye-west-settles-trax-records-lawsuit-over-house-music-sample-on-donda-2/
 - news | Music Business Worldwide | 2026-12-23 | Chuck Schumer warns StubHub he’ll call in the FTC unless it drops new arbitration terms | https://www.musicbusinessworldwide.com/chuck-schumer-warns-stubhub-hell-call-in-the-ftc-unless-it-drops-new-arbitration-terms/
@@ -75,6 +76,8 @@
 - news | MusicRadar | 2026-12-23 | "We play it at three times the speed or in a reggae or funk style": Bluetones on their biggest hit | https://www.musicradar.com/artists/singles-albums/best-of-2026-we-got-so-bored-with-it-we-didnt-even-play-it-which-was-a-mistake-its-the-song-everyone-wants-to-hear-the-bluetones-on-their-sideways-tribute-to-jimi-hendrix-clone
 - news | MusicRadar | 2026-12-23 | From the Purdie shuffle to its extended jazz chords - analysing Steely Dan's Babylon Sisters | https://www.musicradar.com/artists/best-of-2026-he-would-often-arrive-at-sessions-with-two-banners-which-he-placed-either-side-of-his-kit-while-recording-reading-you-done-hired-the-hit-maker-from-the-purdie-shuffle-to-its-extended-jazz-chords-analysing-steely-dans-babylon-sisters-clone
 - news | MusicRadar | 2026-12-23 | How to play 9 great Christmas songs | https://www.musicradar.com/tutorials/guitar-lessons-techniques/how-to-play-9-great-christmas-songs
+- news | MusicRadar | 2026-12-24 | Making the Christmas Classics: The story of The Human League's Don't You Want Me | https://www.musicradar.com/artists/singles-albums/making-the-christmas-classics-the-story-of-the-human-leagues-dont-you-want-me
+- news | MusicRadar | 2026-12-24 | “I still think it’s a great lyric. Probably the best I’ve ever written”: The classic ’80s rock anthem and the ’70s hit that inspired it | https://www.musicradar.com/artists/best-of-2026-i-still-think-its-a-great-lyric-probably-the-best-ive-ever-written-those-first-four-lines-are-the-most-memorable-in-my-entire-catalogue-the-classic-80s-rock-anthem-and-the-70s-hit-that-inspired-it
 - news | Rekkerd | 2026-12-23 | Save 84% on Empyreal Atmosphere Designer by Sample Logic | https://rekkerd.org/sample-logic-empyreal-atmosphere-designer-kontakt-sale/
 - news | Rekkerd | 2026-12-23 | FREE: Subverb reverb effect plugin by Full Bucket Music | https://rekkerd.org/free-subverb-reverb-effect-plugin-by-full-bucket-music/
 - news | Rekkerd | 2026-12-23 | The Crow Hill Company releases Dot Allison Dulcet Choir | https://rekkerd.org/the-crow-hill-company-releases-dot-allison-dulcet-choir/

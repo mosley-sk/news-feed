@@ -1,4 +1,4 @@
-# markets — 2026-12-24 (Tokyo) — 78 items
+# markets — 2026-12-24 (Tokyo) — 81 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-16 | Why perfume is holding up better than fashion in the luxury slowdown | https://www.cnbc.com/video/2026/12/16/why-perfume-is-holding-up-better-than-fashion-in-the-luxury-slowdown.html
@@ -58,6 +58,8 @@
 - news | MarketWatch Top Stories | 2026-12-23 | Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day? | https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-23 | U.S. and China extend trade truce by six months as tensions mount over chip-export bill | https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-24 | AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails | https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-24 | Kourtney Kardashian and Travis Barker’s $43 million property portfolio | https://www.marketwatch.com/story/kourtney-kardashian-and-travis-barkers-43-million-property-portfolio-2f63f125?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-24 | Hockey star Artemi Panarin sells $6.8 million mansion in Connecticut | https://www.marketwatch.com/story/hockey-star-artemi-panarin-sells-6-8-million-mansion-in-connecticut-83310604?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-23 | Stock Market Today: Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill | https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-23 | Emirati Royal Exits Trump Crypto Venture Ahead of Looming Democratic Probes | https://www.wsj.com/politics/policy/emirati-royal-exits-trump-crypto-venture-ahead-of-looming-democratic-probes-c8add0be?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-23 | European Defense Stocks Regain Momentum as Russia Threats Escalate | https://www.wsj.com/finance/european-defense-stocks-regain-momentum-as-russia-threats-escalate-38b76019?mod=rss_markets_main
@@ -79,3 +81,4 @@
 - news | WSJ Markets | 2026-12-24 | Oil Mixed as U.S. Signals No Immediate Action on Iran | https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-24 | Gold Falls; Prices May Remain Weighed by Elevated Yields | https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-24 | Imperial Brands Signals Support for Altria, Japan Tobacco’s $38.5 Billion Bid Proposal | https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-24 | Stock Futures Edge Higher After U.S., China Extend Trade Truce | https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main
