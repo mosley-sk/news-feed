@@ -1,4 +1,4 @@
-# world — 2026-12-25 (Tokyo) — 94 items
+# world — 2026-12-25 (Tokyo) — 113 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-24 | International Stabilisation Force to deploy in Gaza by February | https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss
@@ -32,6 +32,14 @@
 - news | Al Jazeera | 2026-12-24 | Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters | https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss
 - news | Al Jazeera | 2026-12-24 | Astronauts spacewalk to fix International Space Station cooling equipment | https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss
 - news | Al Jazeera | 2026-12-24 | UFO transparency or political distraction? Critics doubt Trump’s disclosure | https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | Three killed, several injured in Damascus taxi explosion | https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | Explosions rock former Kataib Hezbollah stronghold in Iraq | https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem | https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | Could temporary ceasefires lead to lasting peace in Ukraine? | https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | Raging storm leaves more than 250,000 US homes powerless before Christmas | https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | Jerusalem Daily: Palestinians mark a muted Christmas Eve | https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | The UN’s blue helmets: Who risks their lives to keep the peace? | https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | What’s behind the record $1 trillion US holiday shopping spree? | https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss
 - news | BBC World | 2026-12-24 | Watch: Santa's many faces and festivities around the world | https://www.bbc.co.uk/news/videos/ck0jj8g2wd86o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-24 | Australian mainland set for first white Christmas in 20 years | https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-24 | 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire | https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss
@@ -45,8 +53,14 @@
 - news | BBC World | 2026-12-24 | Zelensky and Putin say truce largely holding as Ukraine and allies call for extension | https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-24 | 'Absolutely dumping': Australians revel in rare Christmas snowfall | https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-24 | Where's Santa? Follow his sleigh with US military's annual tracker | https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-24 | Canadian banks seek to ease cash shortage concerns after cyber-attack warning | https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-24 | 'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians | https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-24 | Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station | https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-24 | 'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins | https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-24 | Christmas Eve storms bring flight chaos and flood warnings to US | https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-24 | Why Japan's LGBTQ+ campaigners see resistance as progress | https://www.dw.com/en/why-japan-s-lgbtq-campaigners-see-resistance-as-progress/a-80292315?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-24 | India and Pakistan close 2026 with old rows, new accusations | https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-24 | Storms spark US holiday travel chaos | https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-24 | At least 27 killed in suicide bombing in northwest Pakistan | https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan
 - news | France 24 | 2026-12-24 | Ukraine: Christmas ceasefire begins after deadly Russian attacks | https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks
 - news | France 24 | 2026-12-24 | SpaceX says it slowed Starlink in Ukraine over unauthorized drone use | https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use
@@ -55,6 +69,7 @@
 - news | France 24 | 2026-12-24 | Violence in Nigeria’s Plateau state: 'The refugees are traumatised' | https://www.france24.com/en/tv-shows/the-observers/20261224-violence-nigeria-plateau-state-refugees-traumatised
 - news | France 24 | 2026-12-24 | Peru: Death toll rises to 61 in mudslide linked to El Nino | https://www.france24.com/en/video/20261224-peru-death-toll-rises-to-61-in-mudslide-linked-to-el-nino
 - news | France 24 | 2026-12-24 | France prepares for the traditional Christmas Eve feast | https://www.france24.com/en/europe/20261224-french-celebrants-prepare-for-the-traditional-christmas-eve-feast
+- news | France 24 | 2026-12-24 | Foie gras, oysters and bûche de Noël: A look at France’s traditional Christmas feast | https://www.france24.com/en/france/20261224-foie-gras-oysters-and-b%C3%BBche-de-no%C3%ABl-a-look-at-france-s-traditional-christmas-feast
 - news | France 24 | 2026-12-24 | Bethlehem celebrates Christmas with hopes for better future in occupied West Bank | https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank
 - news | France 24 | 2026-12-24 | Macron condemns Tehran's 'hostile actions' against France in call with Iranian president | https://www.france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian
 - news | France 24 | 2026-12-24 | Ukraine: The Christmas truce takes effect after days of intense strikes | https://www.france24.com/en/video/20261224-ukraine-the-christmas-truce-takes-effect-after-days-of-intense-strikes
@@ -67,10 +82,13 @@
 - news | France 24 | 2026-12-24 | USA-made 'Brie'?: European producers slam US law targeting flagship food names | https://www.france24.com/en/europe/20261224-usa-made-brie-european-producers-slam-us-law-targeting-flagship-food-names
 - news | France 24 | 2026-12-24 | Christmas: What do Ukrainians and Russians think about the truce? | https://www.france24.com/en/video/20261224-christmas-what-do-ukrainians-and-russians-think-about-the-truce
 - news | France 24 | 2026-12-24 | France to get accelerated access to pancreatic cancer treatment Rasonque | https://www.france24.com/en/health/20261224-france-accelerated-access-to-pancreatic-cancer-treatment-rasonque
+- news | France 24 | 2026-12-24 | Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides | https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides
+- news | France 24 | 2026-12-24 | Trump says weighing whether Cuba military action necessary | https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary
 - news | NPR World | 2026-12-24 | Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war | https://www.npr.org/2026/12/24/nx-s1-6089999/nobel-peace-prize-laureate-discusses-christmas-in-ukraine-amid-ongoing-war
 - news | NPR World | 2026-12-24 | Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan | https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan
 - news | NPR World | 2026-12-24 | Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia | https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires
 - news | NPR World | 2026-12-24 | Russia and Ukraine accuse each other of violating Christmas ceasefire | https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire
+- news | NPR World | 2026-12-24 | Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel | https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel
 - news | New York Times World | 2026-12-24 | Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return | https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html
 - news | New York Times World | 2026-12-24 | In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding | https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html
 - news | New York Times World | 2026-12-24 | Suicide Bombing Kills at Least 21 at Funeral in Pakistan | https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html
@@ -90,6 +108,7 @@
 - news | The Guardian World | 2026-12-24 | Planned strike by tube workers on New Year’s Eve called off | https://www.theguardian.com/uk-news/2026/dec/24/planned-strike-tube-workers-new-years-eve-called-off
 - news | The Guardian World | 2026-12-24 | Several UK festive swims cancelled over new water safety guidelines | https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines
 - news | The Guardian World | 2026-12-24 | Man arrested over fatal stabbing of 17-year-old boy in south-east London | https://www.theguardian.com/uk-news/2026/dec/24/man-arrested-in-connection-with-fatal-stabbing-17-year-old-boy-in-south-east-london
+- news | The Guardian World | 2026-12-24 | Pedestrian, 18, dies after being hit by marked police car in south London | https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london
 - official | UN News | 2026-12-24 | WHO supports national emergency medical teams in conflict-ravaged Yemen | https://news.un.org/feed/view/en/story/2026/12/1169071
 - official | UN News | 2026-12-24 | War-torn Sudan launches polio vaccine drive in 12 states | https://news.un.org/feed/view/en/story/2026/12/1169070
 - official | UN News | 2026-12-24 | UN urges ratification of cybercrime treaty as threat grows | https://news.un.org/feed/view/en/story/2026/12/1169069

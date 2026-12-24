@@ -1,6 +1,32 @@
-# japan — 2026-12-25 (Tokyo) — 9 items
+# japan — 2026-12-25 (Tokyo) — 40 items
 # kind | source | published | title | link
 
+- news | Japan Today | 2026-12-24 | Yuki no Oykot: Experience hometown nostalgia aboard this winter train journey | https://japantoday.com/category/features/travel/yuki-no-oykot-experience-hometown-nostalgia-aboard-this-winter-train-journey
+- news | Japan Today | 2026-12-24 | Ukraine and Russia trade blame over violations as Christmas truce begins | https://japantoday.com/category/world/ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins1
+- news | Japan Today | 2026-12-24 | Thousands gather for Christmas in Bethlehem with cautious hope | https://japantoday.com/category/world/thousands-gather-for-christmas-in-bethlehem-with-cautious-hope
+- news | Japan Today | 2026-12-24 | Incoming Democrats — Muslims, Sikhs, Jains and more — raise religious diversity in U.S. politics | https://japantoday.com/category/world/incoming-democrats-%E2%80%94-muslims-sikhs-jains-and-more-%E2%80%94-raise-religious-diversity-in-us-politics
+- news | Japan Today | 2026-12-24 | Suicide bomber kills 27 people, injures about 20 at funeral in northwestern Pakistan | https://japantoday.com/category/world/bomb-kills-10-people-at-a-funeral-gathering-in-northwestern-pakistan
+- news | Japan Today | 2026-12-24 | Trump says he will not veto U.S. chip export control bill: NBC | https://japantoday.com/category/world/trump-says-will-not-veto-us-chip-export-control-bill-nbc-news
+- news | Japan Today | 2026-12-24 | Cuba on edge as rumors of potential U.S. military action rattle island | https://japantoday.com/category/world/cuba-on-edge-as-rumors-of-potential-us-military-action-rattle-island
+- news | Japan Today | 2026-12-24 | Lightning strike kills 6 and injures 11 at soccer tournament in South Africa | https://japantoday.com/category/world/a-lightning-strike-kills-6-and-injures-11-at-a-soccer-tournament-in-south-africa
+- news | Japan Today | 2026-12-24 | Paris suburb in shock after man throws twin babies from third-floor apartment | https://japantoday.com/category/world/paris-suburb-in-shock-after-man-throws-twin-babies-from-third-floor-apartment
+- news | Japan Today | 2026-12-24 | Serbia's new leaders face challenge of resolving Kosovo dispute | https://japantoday.com/category/world/serbia%27s-new-leaders-face-the-challenge-of-resolving-kosovo-dispute
+- news | Japan Today | 2026-12-24 | At least 115 people killed in Congo during days of flooding in the capital Kinshasa | https://japantoday.com/category/world/authorities-in-congo-say-at-least-115-people-have-been-killed-after-days-of-flooding-in-the-capital-kinshasa
+- news | Japan Today | 2026-12-24 | Seoul court orders 28 months' jail for Unification Church leader | https://japantoday.com/category/world/seoul-court-orders-28-months%27-jail-for-unification-church-leader1
+- news | Japan Today | 2026-12-24 | No gifts: First-place Arsenal visits scrappy Palace, last-place Man United hosts rising Forest | https://japantoday.com/category/sports/no-gifts-first-place-arsenal-visits-scrappy-palace-last-place-man-united-hosts-rising-forest
+- news | Japan Today | 2026-12-24 | Pochettino says Man Utd need 'warriors' in transfer window | https://japantoday.com/category/sports/pochettino-says-man-utd-need-%27warriors%27-in-transfer-window
+- news | Japan Today | 2026-12-24 | Eat too much during the holidays? In the NFL, it will get you fined | https://japantoday.com/category/sports/eat-too-much-during-the-holidays-in-the-nfl-it-will-get-you-fined
+- news | Japan Today | 2026-12-24 | India celebrates 2,000th cricket international with T20 series-clinching win over Sri Lanka | https://japantoday.com/category/sports/india-celebrates-2-000th-cricket-international-with-t20-series-clinching-win-over-sri-lanka
+- news | Japan Today | 2026-12-24 | OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight | https://japantoday.com/category/tech/openai%27s-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight
+- news | Japan Today | 2026-12-24 | David Corenswet tackles new football drama 'Mr. Irrelevant' | https://japantoday.com/category/entertainment/david-corenswet-tackles-new-football-drama-%27mr.-irrelevant%27
+- news | Japan Today | 2026-12-24 | Suspended sentence for Japanese 'patriot' who stormed China embassy | https://japantoday.com/category/crime/suspended-sentence-for-japanese-%27patriot%27-who-stormed-china-embassy
+- news | Japan Today | 2026-12-24 | Japan protests to S Korea over military drill near disputed islets | https://japantoday.com/category/politics/update1-japan-protests-to-s.-korea-over-military-drill-near-disputed-islets
+- news | Japan Today | 2026-12-24 | Some retailers in U.S. cut costs to avoid holiday price hikes that might turn off US shoppers | https://japantoday.com/category/business/some-retailers-cut-costs-to-avoid-holiday-price-hikes-that-might-turn-off-us-shoppers
+- news | Japan Today | 2026-12-24 | Time's up for 7-Eleven in Cambodia | https://japantoday.com/category/business/time%27s-up-for-7-eleven-in-cambodia
+- news | Japan Today | 2026-12-24 | 32 of Japan's 65 women's universities plan to remain female-only | https://japantoday.com/category/national/32-of-japan%27s-65-women%27s-universities-plan-to-remain-female-only
+- news | Japan Today | 2026-12-24 | Police in 33 Japan prefectures misused expired driver's licenses | https://japantoday.com/category/crime/update1-police-in-33-japan-prefectures-misused-expired-driver%27s-licenses
+- news | Japan Today | 2026-12-24 | 90-year-old man arrested for alleged murder of stepson | https://japantoday.com/category/crime/90-year-old-man-arrested-for-alleged-murder-of-stepson
+- news | Japan Today | 2026-12-24 | Japan weather agency warns of heavy snow in coming days | https://japantoday.com/category/national/japan-weather-agency-warns-of-heavy-snow-in-coming-days
 - news | Nikkei Asia |  | Nissan seeks Toyota, Honda investment as Japan auto industry faces shake-up | https://asia.nikkei.com/business/automobiles/nissan-seeks-toyota-honda-investment-as-japan-auto-industry-faces-shake-up
 - news | Nikkei Asia |  | Mizuho Securities to expand access for US-listed stocks in Japan | https://asia.nikkei.com/business/finance/mizuho-securities-to-expand-access-for-us-listed-stocks-in-japan
 - news | Nikkei Asia |  | Tokyo startup Atom teams with chipmaker Renesas on robots made in Japan, not China | https://asia.nikkei.com/business/technology/tokyo-startup-atom-teams-with-chipmaker-renesas-on-robots-made-in-japan-not-china
@@ -8,5 +34,10 @@
 - news | Nikkei Asia |  | Vietnam's VNPT debuts smartphone service developed with Japan's KDDI | https://asia.nikkei.com/business/telecommunication/vietnam-s-vnpt-debuts-smartphone-service-developed-with-japan-s-kddi
 - news | Nikkei Asia |  | AI anxiety adds edge to South Korea's student protest against judge impeachment | https://asia.nikkei.com/spotlight/society/ai-anxiety-adds-edge-to-south-korea-s-student-protest-against-judge-impeachment
 - news | Nikkei Asia |  | Chinese, Western firms eye East Timor gas field, oil minister says | https://asia.nikkei.com/business/energy/chinese-western-firms-eye-east-timor-gas-field-oil-minister-says
+- news | Nikkei Asia |  | China robot vacuum maker Dreame catches lifeline from JD.com after EV U-turn | https://asia.nikkei.com/business/electronics/china-robot-vacuum-maker-dreame-catches-lifeline-from-jd.com-after-ev-u-turn
+- news | Nikkei Asia |  | Japan stock buybacks surpass dividends as Toyota leads surge | https://asia.nikkei.com/business/markets/equities/japan-stock-buybacks-surpass-dividends-as-toyota-leads-surge
+- news | Nikkei Asia |  | More workers, fewer good jobs: Prabowo's Indonesian prosperity eclipse | https://asia.nikkei.com/spotlight/policy-asia/more-workers-fewer-good-jobs-prabowo-s-indonesian-prosperity-eclipse
+- news | Nikkei Asia |  | Japan's oil stockpiling deals are a building block for Asia energy security | https://asia.nikkei.com/opinion/japan-s-oil-stockpiling-deals-are-a-building-block-for-asia-energy-security
+- news | Nikkei Asia |  | Japan's car part imports jump 70% in 5 years as automakers turn to China | https://asia.nikkei.com/business/automobiles/japan-s-car-part-imports-jump-70-in-5-years-as-automakers-turn-to-china
 - news | The Japan Times | 2026-12-24 | Recovery work continues after train derailment in Tokyo | https://www.japantimes.co.jp/news/2026/12/24/japan/recovery-work-train-derailment-tokyo/
 - news | The Japan Times | 2026-12-24 | Toyota car sales fall for tenth month as China slump worsens | https://www.japantimes.co.jp/business/2026/12/24/toyota-sales-fall-tenth-month/

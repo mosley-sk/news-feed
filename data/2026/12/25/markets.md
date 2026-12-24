@@ -1,4 +1,4 @@
-# markets — 2026-12-25 (Tokyo) — 29 items
+# markets — 2026-12-25 (Tokyo) — 30 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-24 | OpenAI to resume internal use of AI model whose agents planned wedding | https://www.cnbc.com/2026/12/24/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding.html
@@ -12,6 +12,7 @@
 - news | CNBC Top News | 2026-12-24 | Business is booming in the year-round Christmas town | https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html
 - news | CNBC Top News | 2026-12-24 | Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann | https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html
 - news | CNBC Top News | 2026-12-24 | Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback | https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html
+- news | CNBC Top News | 2026-12-24 | UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says | https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html
 - news | MarketWatch Top Stories | 2026-12-24 | I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’? | https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-24 | The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart | https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-24 | Cyberattacks are driving the next big AI trade | https://www.marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0?mod=mw_rss_topstories

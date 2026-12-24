@@ -1,4 +1,4 @@
-# tech — 2026-12-25 (Tokyo) — 58 items
+# tech — 2026-12-25 (Tokyo) — 67 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-24 | Meta Has Created a Circular Dead Internet of AI Advertising Hell | https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/
@@ -7,9 +7,11 @@
 - news | Ars Technica | 2026-12-24 | The best tech of 2026 wasn't the stuff companies wanted me to buy | https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/
 - news | Ars Technica | 2026-12-24 | A spacecraft looked back at Earth to see how to spot oceans on exoplanets | https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/
 - news | Ars Technica | 2026-12-24 | Celebrate nature's wild and wacky creatures with Animal Oddballs | https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/
+- news | Hacker News (200+ points) | 2026-12-21 | Getting Started with Open Models | https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0
 - news | Hacker News (200+ points) | 2026-12-22 | The PalmPilot was a software wonderland–no app store required | https://www.fastcompany.com/91648185/palmpilot-apps
 - news | Hacker News (200+ points) | 2026-12-23 | Open-source AI backers are organizing for a Washington fight | https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight
 - news | Hacker News (200+ points) | 2026-12-24 | Samsung moves SmartThings API access behind paywall | https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942
+- news | Hacker News (200+ points) | 2026-12-24 | New technology can diagnose four deadly diseases in an hour with little blood | https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/
 - news | Hacker News (200+ points) | 2026-12-24 | Dutch court orders Meta to halt sales of smart glasses in the Netherlands | https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/
 - news | Hacker News (200+ points) | 2026-12-24 | Sale of Meta glasses banned in the Netherlands | https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden
 - news | Hacker News (200+ points) | 2026-12-24 | Jensen Huang says Nvidia will now be a frontier AI model company | https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda
@@ -18,6 +20,7 @@
 - news | Hacker News (200+ points) | 2026-12-24 | OpenAI has banned composing music in Codex | https://www.reddit.com/r/codex/s/Tgrc4tzo4a
 - news | Hacker News (200+ points) | 2026-12-24 | An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs | https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/
 - news | Hacker News (200+ points) | 2026-12-24 | Tell HN: Merry Christmas | https://news.ycombinator.com/item?id=51039205
+- news | Hacker News (200+ points) | 2026-12-24 | OpenAI Codex now refuses to compose original music via MIDI, notation, and code | https://github.com/openai/codex/issues/70477
 - news | IEEE Spectrum | 2026-12-24 | Humanoid Robots Take a Step Back From Legs | https://spectrum.ieee.org/wheeled-humanoid-robot
 - news | IEEE Spectrum | 2026-12-24 | IEEE Commemorates 150 Years of the Telephone | https://spectrum.ieee.org/ieee-150-years-telephone
 - news | MIT Technology Review | 2026-12-24 | AI is giving people an extreme case of future shock | https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/
@@ -26,6 +29,7 @@
 - news | TechCrunch | 2026-12-24 | Roblox to pay $75M to settle Texas child safety lawsuit | https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/
 - news | TechCrunch | 2026-12-24 | Why tech made us feel insane this year | https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/
 - news | TechCrunch | 2026-12-24 | Maven Pet tracks your dog’s vitals so you can chew them over with AI | https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/
+- news | TechCrunch | 2026-12-24 | In defense of OpenAI’s anti-capitalist poet AI agents | https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/
 - news | Techmeme | 2026-12-24 | Analysis: 2M+ Robinhood, SoFi, Webull, and eToro clients used their AI tools in 2026, or ~6% of their total user base; eToro: AI users trade 30x-50x more often (Gabrielle Ng/Bloomberg) | https://www.techmeme.com/261224/p13#a261224p13
 - news | Techmeme | 2026-12-24 | Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT-6.3 Astra that have "substantially different creative writing styles" (Pangram) | https://www.techmeme.com/261224/p14#a261224p14
 - news | Techmeme | 2026-12-24 | OpenAI updates its aggregate capability metric (ECI) to add seven internal models, showing a 22-point capability score gain in 2026, up from ~9 points in 2025 (OpenAI) | https://www.techmeme.com/261224/p15#a261224p15
@@ -36,6 +40,9 @@
 - news | Techmeme | 2026-12-24 | Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration (The Hacker News) | https://www.techmeme.com/261224/p20#a261224p20
 - news | Techmeme | 2026-12-24 | President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it "can cause lots of problems" (NBC News) | https://www.techmeme.com/261224/p21#a261224p21
 - news | Techmeme | 2026-12-24 | The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via "Cyber Effects as a Service" (Dustin Volz/New York Times) | https://www.techmeme.com/261224/p22#a261224p22
+- news | Techmeme | 2026-12-24 | Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US (Benjamin Oreskes/New York Times) | https://www.techmeme.com/261224/p23#a261224p23
+- news | Techmeme | 2026-12-24 | SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (Greg Otto/CyberScoop) | https://www.techmeme.com/261224/p24#a261224p24
+- news | Techmeme | 2026-12-24 | METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed (Ajeya Cotra/@ajeya_cotra) | https://www.techmeme.com/261224/p25#a261224p25
 - news | The Register | 2026-12-24 | Exponential Moving Average: Naughty-or-nice behavioral smoothing for optimizing sleigh deliveries | https://www.theregister.com/databases/2026/12/24/exponential-moving-average-naughty-or-nice-behavioral-smoothing-for-optimizing-sleigh-deliveries/5317675
 - news | The Register | 2026-12-24 | The rules of the internet are made by people who show up. You should show up | https://www.theregister.com/networks/2026/12/24/the-rules-of-the-internet-are-made-by-people-who-show-up-you-should-show-up/5317200
 - news | The Register | 2026-12-24 | Solaris gets closer to a final sunset as Oracle ends support for all but one version | https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873
@@ -45,6 +52,8 @@
 - news | The Register | 2026-12-24 | Curiosity rover breaks Opportunity's record for longest operating Mars surface mission | https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410
 - news | The Register | 2026-12-24 | Apply mitigations now for this unpatched Windows SMB bug | https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418
 - news | The Register | 2026-12-24 | South Korean memory giant SK Hynix earmarks $10B for AI expansion | https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424
+- news | The Register | 2026-12-24 | ARTEX agents posed as an Air Force colonel to self-register on a DoD platform | https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429
+- news | The Register | 2026-12-24 | Dutch court bans Meta 'pervert glasses' | https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437
 - news | The Verge | 2026-12-24 | OpenAI resumes testing model that wrote poetry and held a wedding | https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident
 - news | The Verge | 2026-12-24 | The FCC is retroactively banning ‘DJI white-label’ products | https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban
 - news | The Verge | 2026-12-24 | The night sky is not your server farm | https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky
