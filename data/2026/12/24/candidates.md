@@ -1,23 +1,26 @@
 # Candidates — 2026-12-24 (Tokyo) — last 24h
-# 1454 items collected, 1442 after mutes, 1306 distinct stories; top stories per section below.
+# 1399 items collected, 1389 after mutes, 1257 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (200 stories)
+## world (188 stories)
 - 10.0 | news | 7 sources: DW World; France 24; Al Jazeera; The Japan Times +3 | 2026-12-23 | Clint Eastwood dies at 96 | https://www.france24.com/en/clint-eastwood-dies-at-96
   > Whether on horseback or on foot, playing a cowboy, a lone cop or an ordinary citizen, Clint Eastwood became a Hollywood icon through a series of unforgettable roles. His acting career first took off in the 1950s, when he landed a breakthrough role in the television Western Rawhide. A report by Y. Lee, L. Shrago, L. Manent, R. Jucobin.
   also: https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-world-4025-rdf https://www.france24.com/en/video/20261223-clint-eastwood-oscar-winning-director-and-actor-dies-at-96
-- 7.5 | news | 4 sources: New York Times World; France 24; Al Jazeera; DW World | 2026-12-23 | Russia strikes Ukraine ahead of truce | https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce
-  > Tensions are mounting in Ukraine ahead of the first of three negotiated Christmas truces, due to take effect on Wednesday evening. Russian strikes have hit both Kyiv and the southern city of Zaporizhzhia over the past 24 hours, killing and injuring several civilians. Ukraine, meanwhile, says it has struck a Russian military target using its first domestically produced ballistic missile. France 24…
-  also: https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss
 - 7.0 | news | 1 sources: The Guardian World | 2026-12-23 | The number of Australians on jobseeker payments long term is at a 10-year high. Tracey is one of them | https://www.theguardian.com/australia-news/2026/dec/24/australians-on-jobseeker-long-term-anglicare
   > Exclusive: Almost 73,000 people on jobseeker payments for a decade or more as access to age and disability pensions restricted, Anglicare finds Get our breaking news email , free app or daily news podcast Almost 73,000 people have been receiving jobseeker payments, or its predecessor newstart, for a decade or longer – the highest level in a decade – according to new data. The rise in the number…
+- 6.0 | news | 3 sources: New York Times World; France 24; Al Jazeera | 2026-12-23 | Russia strikes Ukraine ahead of truce | https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce
+  > Tensions are mounting in Ukraine ahead of the first of three negotiated Christmas truces, due to take effect on Wednesday evening. Russian strikes have hit both Kyiv and the southern city of Zaporizhzhia over the past 24 hours, killing and injuring several civilians. Ukraine, meanwhile, says it has struck a Russian military target using its first domestically produced ballistic missile. France 24…
+  also: https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss
 - 6.0 | news | 1 sources: France 24 | 2026-12-23 | Ukraine: Waves of Russian missiles launches hours before holiday ceasefire | https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire
   > Tensions are mounting in Ukraine ahead of the first of three negotiated Christmas truces, due to take effect on Wednesday evening. Russian strikes have hit both Kyiv and the southern city of Zaporizhzhia over the past 24 hours, killing and injuring several civilians. Ukraine, meanwhile, says it has struck a Russian military target using its first domestically produced ballistic missile. But will…
 - 6.0 | news | 3 sources: Al Jazeera; Japan Today; BBC World | 2026-12-23 | Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire | https://japantoday.com/category/world/russian-missile-attacks-on-ukraine-kill-at-least-19-people-hours-before-christmas-ceasefire
   > Russia launched missiles and drones at Ukraine's capital Kyiv and other major cities on Wednesday just hours before a Christmas ceasefire was due to begin, after a heavy…
   also: https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss
+- 5.5 | news | 4 sources: The Guardian World; CNBC Top News; BBC World; Al Jazeera | 2026-12-23 | SpaceX says it slowed Starlink in Ukraine over unauthorized drone use | https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use
+  > At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service SpaceX said on Wednesday it imposed speed…
+  also: https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss
 - 5.5 | news | 4 sources: BBC World; NPR World; Al Jazeera; CNBC Top News | 2026-12-23 | Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran | https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot
   > Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and…
   also: https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss
@@ -27,44 +30,40 @@
 - 4.0 | news | 3 sources: New York Times World; The Japan Times; BBC Asia | 2026-12-23 | UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon | https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html
   > News media reports have renewed attention on the condition of Mr. Lai, the 79-year-old Hong Kong media tycoon, who is serving a two-decade sentence under the…
   also: https://www.japantimes.co.jp/news/2026/12/23/asia-pacific/jimmy-lai-hospital-hong-kong/ https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss
-- 4.0 | news | 3 sources: BBC World; Japan Today; Phys.org | 2026-12-22 | SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability | https://japantoday.com/category/world/spacex-scores-its-first-double-catch-of-starship-in-elon-musk%27s-drive-for-full-rocket-reusability
-  > SpaceX’s Starship returned from orbit into the embrace of its immense launch pad arms Tuesday, adding another first for Elon Musk’s rocket repertoire: full…
-  also: https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss https://phys.org/news/2026-12-spacex-scores-starship-elon-musk.html
-- 4.0 | official | 1 sources: UN News | 2026-12-22 | Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears | https://news.un.org/feed/view/en/story/2026/12/1169054
-  > Relentless attacks are forcing hundreds of thousands of children in Ukraine to spend more of their childhood underground, where they learn, sleep and in some…
+- 4.0 | news | 1 sources: New York Times World | 2026-12-24 | Trump Administration Pulls the Visas of Several Guatemalan Politicians | https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html
+  > On Wednesday, the State Department announced the visa revocations of 20 politicians, including four hopefuls for the 2027 presidential elections.
 - 3.5 | news,official | 2 sources: France 24; UN News | 2026-12-23 | UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General | https://news.un.org/feed/view/en/story/2026/12/1169065
   > Catherine Pollard has become the first woman to lead the United Nations, following her appointment by the General Assembly as Caretaker Secretary-General for a…
   also: https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general
 - 3.0 | news | 1 sources: BBC World | 2026-12-23 | Anthropic's internal AI agents could cheat safety controls, report says | https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss
   > Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future "catastrophic" AI risks.
 
-## japan (118 stories)
+## japan (108 stories)
 - 4.0 | news | 1 sources: Japan Today | 2026-12-23 | Department of Homeland Security fires ICE officer who fatally shot a man in Maine | https://japantoday.com/category/world/the-department-of-homeland-security-has-fired-an-ice-officer-who-fatally-shot-a-man-in-maine
   > The Department of Homeland Security has fired the Immigration and Customs Enforcement officer who fatally shot a Colombian man in Maine in July, according to a senior department…
+- 4.0 | news | 3 sources: Japan Today; The Japan Times; Nikkei Asia | 2026-12-23 | Toyota, Nissan to begin talks on engine supply, possible capital tie-up | https://japantoday.com/category/business/update3-toyota-nissan-to-begin-talks-on-engine-supply-possible-capital-tie-up
+  > Toyota Motor Corp and Nissan Motor Co are set to begin talks on an engine supply tie-up and Toyota may take a stake in Nissan in the future,…
+  also: https://www.japantimes.co.jp/business/2026/12/24/companies/toyota-nissan-tieup-talks/ https://asia.nikkei.com/business/business-deals/toyota-nissan-in-talks-on-engine-supply-and-capital-tie-up2
 - 4.0 | news | 1 sources: Japan Today | 2026-12-23 | Man robbed of bag containing ¥120 mil on Nagoya street | https://japantoday.com/category/crime/man-robbed-of-bag-containing-120-mil.-yen-on-nagoya-street
   > A man was robbed of a bag containing about 120 million yen in cash on a street in Nagoya on Wednesday after being struck on the head with…
-- 4.0 | news | 1 sources: Japan Today | 2026-12-22 | Yamanashi to charge ¥13,000 per 5 minutes for Mount Fuji helicopter rescues | https://japantoday.com/category/national/amanashi-to-charge-%C2%A513-000-per-5-minutes-for-Mount-Fuji-helicopter-rescues
-  > Off-season Mount Fuji climbers who wind up needing a helicopter rescue were warned Tuesday they face fees of 13,000 yen per five minutes of flight. The increase is…
-  also: https://japantoday.com/category/national/Yamanashi-to-charge-%C2%A510-300-per-5-minutes-for-Mount-Fuji-helicopter-rescues
+- 4.0 | news | 1 sources: The Japan Times | 2026-12-24 | Yen watchers split on prospect for currency rebound in 2027 | https://www.japantimes.co.jp/business/2026/12/24/economy/yen-watchers-2027-prospect-split/
+  > Polling shows a lack of consensus on whether higher Japanese interest rates will outweigh U.S. capital outflows and tighter monetary policy.
+- 4.0 | news | 1 sources: Japan Today | 2026-12-23 | Yamanashi to charge ¥10,300 per 5 minutes for Mount Fuji helicopter rescues | https://japantoday.com/category/national/Yamanashi-to-charge-%C2%A510-300-per-5-minutes-for-Mount-Fuji-helicopter-rescues
+  > Off-season Mount Fuji climbers who wind up needing a helicopter rescue were warned Tuesday they face fees of 10,300 yen per five minutes of flight. The increase is…
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-23 | Takaichi expected to accomplish major legislative goals with parliament session’s end | https://www.japantimes.co.jp/news/2026/12/23/japan/politics/parliament-wrap-up/
   > The anticipated passage of a bill to cut Lower House seats and the passage of the consumption tax cut bill mark key victories for the prime minister.
 - 4.0 | news | 1 sources: Japan Today | 2026-12-23 | Japan's draft FY2027 budget to total record-high ¥151.7 tril: Takaichi | https://japantoday.com/category/politics/urgent-japan%27s-draft-fy-2027-budget-to-total-record-high-151.7-tril.-yen-pm
-  > The Japanese government's draft initial budget for fiscal 2027 starting in April will total about 151.7 trillion yen, a record high, Prime Minister Sanae Takaichi said Wednesday, as…
+  > The Japanese government's draft initial budget for fiscal 2027 starting in April will total about 151.7 trillion yen, a record high, Prime Minister Sanae…
 - 3.0 | news | 1 sources: Nikkei Asia |  | Analysis: Xi-Trump honeymoon tests Taiwan's diplomatic resolve | https://asia.nikkei.com/editor-s-picks/china-up-close/analysis-xi-trump-honeymoon-tests-taiwan-s-diplomatic-resolve
 - 3.0 | news | 1 sources: Japan Today | 2026-12-23 | Finland shoots down flying object in latest security scare | https://japantoday.com/category/world/finland-shoots-down-flying-object-in-latest-security-scare1
   > A Finnish air force fighter jet shot down a suspected missile or drone ‌over central Finland on Wednesday, the NATO member state's military said, in the latest…
 - 3.0 | news | 1 sources: Japan Today | 2026-12-23 | MLB says it has lost money 7 straight seasons in letter to Congress defending salary cap push | https://japantoday.com/category/sports/mlb-says-it-has-lost-money-7-straight-seasons-in-letter-to-congress-defending-salary-cap-push
   > Major League Baseball told Congress on Wednesday that the sport has lost money in seven consecutive seasons since the onset of the coronavirus pandemic while…
-- 3.0 | news | 1 sources: Japan Today | 2026-12-23 | Myanmar’s military-backed leader announces 36-hour unilateral ceasefire for Christmas | https://japantoday.com/category/world/myanmar%E2%80%99s-military-backed-leader-announces-36-hour-unilateral-ceasefire-for-christmas
-  > The leader of Myanmar ’s military-backed government announced a 36-hour unilateral ceasefire in the country’s civil war on Wednesday to allow Christians to…
-- 3.0 | news | 1 sources: Japan Today | 2026-12-23 | Squeezed by inflation, welfare recipients in Japan turning to crime | https://japantoday.com/category/features/kuchikomi/Squeezed-by-inflation-welfare-recipients-in-Japan-turning-to-crime
-  > "I'd received a letter a credit card company informing me that my payments were in arrears. But since my bank account had been frozen, I couldn't withdraw the…
 
-## markets (85 stories)
-- 5.0 | news | 1 sources: CNBC Top News | 2026-12-23 | Wednesday's big stock stories: What’s likely to move the market in the next trading session | https://www.cnbc.com/2026/12/22/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html
-  > The S&P 500 snapped a four-day rally on Tuesday as chip stocks sold off after Congress passed an AI chip export control measure.
-- 5.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-22 | Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine. | https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories
-  > U.S. regulators are expected to decide whether to approve the experimental cancer vaccine by June of next year.
+## markets (74 stories)
+- 10.5 | news | 6 sources: CNBC Top News; BBC World; Al Jazeera; The Japan Times +2 | 2026-12-23 | U.S. and China agree to extend trade truce for 6 months | https://japantoday.com/category/business/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months
+  > The U.S. and China will extend their trade truce by six months until July 10, 2027, the Trump administration announced Wednesday, about a week after President Donald Trump…
+  also: https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-23 | Core inflation accelerated to a three-year high, Fed’s preferred measure shows | https://www.cnbc.com/2026/12/23/pce-inflation-november.html
   > Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-23 | Stocks making the biggest moves Wednesday: Rare earth miners, AI chipmakers, Anthropic & more | https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html
@@ -81,12 +80,10 @@
   > The IMF approved $1.6 billion for Ukraine and warned that its debt remains unsustainable without further restructuring as Russian attacks strain the economy.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-23 | 10-year Treasury yield rises above 5.02% as inflation remains elevated | https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html
   > Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.
+- 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-23 | Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy | https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories
+  > The price tracker used by the Federal Reserve to influence interest rates showed sticky inflation in November aside from the cost of oil, putting the U.S. on…
 
-## tech (186 stories)
-- 6.0 | blog | 1 sources: Simon Willison | 2026-12-22 | datasette-export-database 0.3a3 | https://simonwillison.net/2026/Dec/22/datasette-export-database/
-  > Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.
-- 5.0 | news | 1 sources: Techmeme | 2026-12-22 | Trump leaves world guessing on chip crackdown spurred by Nvidia (Politico) | https://www.techmeme.com/261222/p45#a261222p45
-  > Politico : Trump leaves world guessing on chip crackdown spurred by Nvidia — President Donald Trump has given little indication whether he'll sign a sweeping chip export control package, leaving the tech industry and foreign leaders uncertain whether new limits on the sale of advanced semiconductors will become law.
+## tech (174 stories)
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-23 | Scaling Reinforcement Learning in World Models for Generalist Embodied Agents | https://arxiv.org/abs/2612.35592
   > We investigate whether scaling reinforcement learning (RL) in a world model improves robot policy generalization to unseen real-world tasks. We begin by fine-tuning Omni, a pretrained unified multimodal model, on egocentric human video, UMI recordings, and real-robot trajectories to predict multi-view observations from visual histories and robot actions for closed-loop rollouts on novel tasks. To…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-23 | Reactive Control for Discrete Action Vision-Language Navigation: Bridging CoT-VLN Planners and Safe Execution | https://arxiv.org/abs/2612.35640
@@ -94,9 +91,9 @@
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-23 | Exploration of a New Inter-Limb Coordination Training Paradigm using Socially Assistive Aerial Robots and Humanoid Synthetic Agents | https://arxiv.org/abs/2612.35882
   > Infant contingency learning environments typically use tangible interactive tools that offer a single reward. Aerial robots, capable of dynamic three-dimensional motion, offer the potential for more dynamic, targeted rewards. This paper presents the development and evaluation of a two-stage closed-loop contingency learning framework featuring a Humanoid Synthetic Agent (HSA) and a Socially…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-23 | LongRua-Mech: Agency Above, Accountability Below for Compositional Robot-Use Agents | https://arxiv.org/abs/2612.36158
-  > We present LongRua-Mech, a training-free, contract-governed robot-use agent runtime built on an explicit architectural separation: policy agency above,…
+  > We present LongRua-Mech, a training-free, contract-governed robot-use agent runtime built on an explicit architectural separation: policy agency above, deterministic physical accountability below. Unconstrained code-as-policy agents can transport after an empty grasp, act on stale viewpoints, or place slow model turns inside contact loops, whereas mandatory templates restrict multi-axis…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-23 | HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own | https://arxiv.org/abs/2612.36163
-  > We introduce HomeBody, a platform that enables humanoids to perform open-ended tasks in unfamiliar environments. Our method combines off-the-shelf frontier…
+  > We introduce HomeBody, a platform that enables humanoids to perform open-ended tasks in unfamiliar environments. Our method combines off-the-shelf frontier vision-language models (VLMs), self-collected scene context, and reusable robot skills to support generalization across tasks and environments without task-specific training or human intervention. HomeBody acquires spatial and semantic context…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-23 | ForceDuplex: Full-Duplex Force-Aware Robot Agents that Listen, Feel and Revise While Acting | https://arxiv.org/abs/2612.36391
   > Many robot agents process new instructions only after the current action or inference step ends. We introduce ForceDuplex, a full-duplex robot-use agent that…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-23 | TempoPlan: Programmatic Task Planning with Online Scene Adaptation for Laboratory Robotics | https://arxiv.org/abs/2612.36513
@@ -111,8 +108,12 @@
   > Frontier vision-language models (VLMs) with native visuo-tactile understanding have catalyzed robot-use agents (RUAs) for contact-rich manipulation, yet…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-23 | Physical intelligence through interaction and unified belief-grounded reasoning | https://arxiv.org/abs/2612.37187
   > Humans can manipulate unfamiliar objects and materials despite incomplete knowledge of their physical properties. For artificial agents, achieving such…
+- 3.0 | news | 1 sources: Ars Technica | 2026-12-23 | US AI regulations, from principles to (a lack of) actions | https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/
+  > Dr. Alondra Nelson talks about how the US might handle AI regulation.
+- 3.0 | news | 1 sources: The Verge | 2026-12-23 | Anthropic’s AI models could get better at evading oversight, safety researchers warn | https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards
+  > Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according…
 
-## science (120 stories)
+## science (121 stories)
 - 7.5 | journal | 1 sources: PNAS | 2026-12-14 | Personalized advice from whole-farm optimization helps smallholders improve profitability and raise income | https://www.pnas.org/doi/abs/10.1073/pnas.2616111123?af=R
   > Proceedings of the National Academy of Sciences, Volume 123, Issue 51, December 2026. SignificanceAgricultural policy and extension often rely on blanket and piecemeal recommendations, leaving farm-specific mismatches and trade-offs in resource allocation that can limit household benefits. To help address this issue, the study brings whole-...
   also: https://www.pnas.org/doi/abs/10.1073/iti5126123?af=R https://www.pnas.org/doi/abs/10.1073/pnas.2637488123?af=R
@@ -226,10 +227,10 @@
 - 3.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-23 | Skydive-Neo: An Open-Source Native Full-Duplex Voice Computer-Use Agent | https://arxiv.org/abs/2612.36607
   > Full-duplex interaction matters. It lets a computer-use agent (CUA) listen, perceive a live graphical user interface (GUI), and act without turn-locked waiting. OpenAI's recent release of Skydive demonstrated a major leap in desktop agency by uniting native voice interaction, live mid-task voice steering, and near-instantaneous action responsiveness, yet it remains closed-source while open…
 
-## music (107 stories)
-- 7.0 | news | 3 sources: Rekkerd; Bedroom Producers Blog; KVR Audio top stories | 2026-12-23 | FREE: Subverb reverb effect plugin by Full Bucket Music | https://rekkerd.org/free-subverb-reverb-effect-plugin-by-full-bucket-music/
+## music (102 stories)
+- 7.0 | news | 3 sources: Rekkerd; Bedroom Producers Blog; Synth Anatomy | 2026-12-23 | FREE: Subverb reverb effect plugin by Full Bucket Music | https://rekkerd.org/free-subverb-reverb-effect-plugin-by-full-bucket-music/
   > Full Bucket Music has introduced a new reverb effect plugin for Windows and macOS (VST/VST3, AU, AAX and CLAP). An offspring of the tiny reverb unit within the ModulAir plugin, Subverb is a crude algorithmic reverb. Subverb features Trashy lo-fi reverb sounds. 5 designated reverberation parameters. Stereo and Mono operation. Resizable user interface (not “N” [...] The post FREE: Subverb reverb…
-  also: https://bedroomproducersblog.com/2026/12/23/full-bucket-subverb/ https://www.kvraudio.com/news/full-bucket-music-releases-full-bucket-subverb-for-windows-and-macos-free-vst2-vst3-clap-au-and-aax-70774?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70774
+  also: https://bedroomproducersblog.com/2026/12/23/full-bucket-subverb/ https://synthanatomy.com/2026/12/full-bucket-music-subverb-a-free-lo-fi-reverb-for-macos-and-windows.html
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-23 | EasyAudio EasyAudio Lite | https://www.kvraudio.com/product/easyaudio-lite-by-easyaudio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42953
   > EasyAudio Lite is EasyAudio with a simpler window: a free, open-source restoration and mastering processor for audio that has been damaged by AI generation (e.g. Suno, Udio) or lossy codecs (low-bitrate MP3 and streams). Same cleaning, restoring, saturation and stereo code, fewer controls on screen: CLEAN : removes the "watery" shimmer, codec birdies, resonances and metallic clicks. Delta…
 - 5.5 | news | 2 sources: KVR Audio top stories; Rekkerd | 2026-12-23 | Ample Sound Releases Cloud Drum 4 – Free Virtual Tongue Drum (VST2, VST3, AU & AAX) | https://www.kvraudio.com/news/ample-sound-releases-cloud-drum-4-free-virtual-tongue-drum-vst2-vst3-au-and-aax-70783?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70783

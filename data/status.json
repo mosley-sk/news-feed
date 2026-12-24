@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T21:55:12.245040+00:00",
- "newItems": 85,
+ "updated": "2026-12-24T02:30:54.103686+00:00",
+ "newItems": 83,
  "collectionMode": "core",
  "lastFullCollection": "2026-12-23T19:40:11.998170+00:00",
  "checkedFeeds": 56,
  "feeds": 340,
- "failing": 9,
+ "failing": 11,
  "results": [
   {
    "id": "bbc-world",
@@ -13,11 +13,11 @@
    "section": "world",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "entries": 27,
-   "kept": 27,
+   "entries": 28,
+   "kept": 28,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "bbc-asia",
@@ -29,7 +29,7 @@
    "kept": 17,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "guardian-world",
@@ -41,7 +41,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "nyt-world",
@@ -49,11 +49,11 @@
    "section": "world",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
    "ok": true,
-   "entries": 55,
+   "entries": 56,
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "npr-world",
@@ -65,7 +65,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "aljazeera",
@@ -77,7 +77,7 @@
    "kept": 25,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "dw-world",
@@ -89,19 +89,19 @@
    "kept": 12,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "france24",
    "name": "France 24",
    "section": "world",
    "url": "https://www.france24.com/en/rss",
-   "ok": true,
-   "entries": 24,
-   "kept": 24,
-   "error": null,
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "error": "no entries (<unknown>:11:92: not well-formed (invalid token))",
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "un-news",
@@ -113,7 +113,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "economist-week",
@@ -125,7 +125,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "japantimes",
@@ -137,7 +137,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "japantoday",
@@ -149,7 +149,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "nikkei-asia",
@@ -161,7 +161,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "nhk-main",
@@ -173,7 +173,7 @@
    "kept": 7,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "nhk-science",
@@ -185,7 +185,7 @@
    "kept": 12,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "nhk-economy",
@@ -197,7 +197,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "nhk-intl",
@@ -209,7 +209,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "boj",
@@ -217,11 +217,11 @@
    "section": "japan",
    "url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
    "ok": true,
-   "entries": 47,
+   "entries": 48,
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "cnbc-top",
@@ -233,7 +233,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "cnbc-economy",
@@ -245,7 +245,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "cnbc-finance",
@@ -257,7 +257,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "mw-top",
@@ -269,7 +269,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "mw-pulse",
@@ -281,7 +281,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "wsj-markets",
@@ -293,7 +293,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "fed-press",
@@ -305,7 +305,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "ecb-press",
@@ -317,7 +317,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "ars",
@@ -329,7 +329,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "verge",
@@ -341,7 +341,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "techcrunch",
@@ -353,7 +353,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "wired",
@@ -365,7 +365,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "register",
@@ -377,7 +377,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "mit-tr",
@@ -389,7 +389,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "404media",
@@ -401,7 +401,7 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "techmeme",
@@ -413,19 +413,18 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "hn-front",
    "name": "Hacker News (200+ points)",
    "section": "tech",
    "url": "https://hnrss.org/frontpage?points=200",
-   "ok": true,
-   "entries": 8,
-   "kept": 8,
-   "error": null,
-   "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage?points=200 (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7",
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "ieee-spectrum",
@@ -437,7 +436,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "openai",
@@ -445,11 +444,11 @@
    "section": "tech",
    "url": "https://openai.com/news/rss.xml",
    "ok": true,
-   "entries": 1491,
+   "entries": 1492,
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "deepmind",
@@ -461,7 +460,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "huggingface",
@@ -473,7 +472,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "simonw",
@@ -485,7 +484,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "arxiv-cs-ro",
@@ -497,7 +496,7 @@
    "kept": 60,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "nature",
@@ -977,7 +976,7 @@
    "kept": 6,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "arxiv-cs-sd",
@@ -989,7 +988,7 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "musicradar",
@@ -1001,7 +1000,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "synthanatomy",
@@ -1013,7 +1012,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "cdm",
@@ -1025,7 +1024,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "gearnews",
@@ -1037,7 +1036,7 @@
    "kept": 9,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "kvr-top",
@@ -1049,7 +1048,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "kvr-effects",
@@ -1061,7 +1060,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "kvr-instruments",
@@ -1073,7 +1072,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "kvr-newindb",
@@ -1085,7 +1084,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "rekkerd",
@@ -1097,7 +1096,7 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "bpb",
@@ -1109,7 +1108,7 @@
    "kept": 16,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "musictech",
@@ -1121,7 +1120,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "mbw",
@@ -1133,7 +1132,7 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "pitchfork-albums",
@@ -1145,7 +1144,7 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "checkedAt": "2026-12-23T21:55:12.245040+00:00"
+   "checkedAt": "2026-12-24T02:30:54.103686+00:00"
   },
   {
    "id": "kym-news",

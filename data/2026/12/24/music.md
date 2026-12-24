@@ -1,4 +1,4 @@
-# music — 2026-12-24 (Tokyo) — 92 items
+# music — 2026-12-24 (Tokyo) — 102 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-23 | The best gifts for Music Producers under $100 | https://bedroomproducersblog.com/2026/12/23/the-best-gifts-for-music-producers-under-100/
@@ -9,6 +9,7 @@
 - news | CDM (Create Digital Music) | 2026-12-23 | The enchanting world of the Muro Box MIDI-controlled music box | https://cdm.link/muro-box-midi-controlled-music-box/
 - news | Gearnews | 2026-12-23 | A Dazzle of Zebra Sounds and Presets | https://www.gearnews.com/dazzle-zebra-sounds-presets-synths/
 - news | Gearnews | 2026-12-23 | 1980s Rack Gear: Does It Sound Better Than Today’s Plugins? | https://www.gearnews.com/1980s-rack-gear-studio/
+- news | Gearnews | 2026-12-24 | Behringer Mutator: Relive the ‘90s With the Rebirth of a Legendary Stereo Filter Unit | https://www.gearnews.com/behringer-mutator-studio/
 - news | KVR Audio effects news | 2026-12-22 | Takt Audio Labs releases VT-7 Vintage Delay - free delay plug-in for macOS AU & VST3 | https://www.kvraudio.com/news/takt-audio-labs-releases-vt-7-vintage-delay---free-delay-plug-in-for-macos-au-and-vst3-70769?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70769
 - news | KVR Audio effects news | 2026-12-22 | Cavatus Audio Christmas Sale - 50% Off Cavatus SSD Spectral Sidechain Ducker | https://www.kvraudio.com/news/cavatus-audio-christmas-sale---50-off-cavatus-ssd-spectral-sidechain-ducker-70770?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70770
 - news | KVR Audio effects news | 2026-12-22 | Neovyk releases Pattern1, Grid1 and Hype1 for macOS and Windows (AU & VST3) | https://www.kvraudio.com/news/neovyk-releases-pattern1-grid1-and-hype1-for-macos-and-windows-au-and-vst3-70780?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70780
@@ -52,6 +53,10 @@
 - news | KVR new plugins & apps | 2026-12-23 | Airshow Audio SUPERCRUISE | https://www.kvraudio.com/product/supercruise-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42986
 - news | KVR new plugins & apps | 2026-12-23 | Airshow Audio SCRAMJET | https://www.kvraudio.com/product/scramjet-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42987
 - news | KVR new plugins & apps | 2026-12-23 | Airshow Audio PRO SUITE | https://www.kvraudio.com/product/pro-suite-by-airshow-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42988
+- news | KVR new plugins & apps | 2026-12-23 | Darwin's Cat Reverb Calculator | https://www.kvraudio.com/product/reverb-calculator-by-darwins-cat?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42989
+- news | KVR new plugins & apps | 2026-12-24 | ThePooley KB Voice engine | https://www.kvraudio.com/product/kb-voice-engine-by-thepooley?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42990
+- news | KVR new plugins & apps | 2026-12-24 | Routling Routling | https://www.kvraudio.com/product/routling-by-routling?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42991
+- news | KVR new plugins & apps | 2026-12-24 | Voraudio Bass Monster | https://www.kvraudio.com/product/bass-monster-by-voraudio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42992
 - news | Music Business Worldwide | 2026-12-23 | Suno launches Spin, letting users reshape AI-generated songs with sliders instead of prompts | https://www.musicbusinessworldwide.com/suno-launches-spin-letting-users-reshape-ai-generated-songs-with-sliders-instead-of-prompts/
 - news | Music Business Worldwide | 2026-12-23 | Kanye West settles Trax Records lawsuit over house music sample on ‘Donda 2’ | https://www.musicbusinessworldwide.com/kanye-west-settles-trax-records-lawsuit-over-house-music-sample-on-donda-2/
 - news | Music Business Worldwide | 2026-12-23 | Chuck Schumer warns StubHub he’ll call in the FTC unless it drops new arbitration terms | https://www.musicbusinessworldwide.com/chuck-schumer-warns-stubhub-hell-call-in-the-ftc-unless-it-drops-new-arbitration-terms/
@@ -92,4 +97,9 @@
 - news | Rekkerd | 2026-12-23 | Save up to 67% on UVI’s effect plugins | https://rekkerd.org/uvi-effects-sale-plugins-on-sale/
 - news | Rekkerd | 2026-12-23 | Proxima synthesizer by Synapse Audio on sale for $99 USD | https://rekkerd.org/proxima-synthesizer-by-synapse-audio-on-sale/
 - news | Rekkerd | 2026-12-23 | FREE: DustGlass digital delay plugin by Pointless Audio | https://rekkerd.org/free-dustglass-digital-delay-plugin-by-pointless-audio/
+- news | Rekkerd | 2026-12-23 | Acon Digital launches Mix & Mastering Suite 2 with Analogue Precision and Acoustica 8.1 | https://rekkerd.org/acon-digital-launches-mix-mastering-suite-2-with-analogue-precision-and-acoustica-8-1/
+- news | Rekkerd | 2026-12-23 | Save 77% on InstaComposer 4 MIDI plugin by W.A. Production | https://rekkerd.org/instacomposer-4-midi-plugin-by-w-a-production-on-sale/
 - news | Synth Anatomy | 2026-12-23 | Surge XT 1.4.0: free flagship synth plugin gets a major feature update | https://synthanatomy.com/2026/12/surge-xt-1-4-0-free-flagship-synth-plugin-gets-a-major-feature-update.html
+- news | Synth Anatomy | 2026-12-23 | Full Bucket Music Subverb: a free Lo-Fi reverb for macOS and Windows | https://synthanatomy.com/2026/12/full-bucket-music-subverb-a-free-lo-fi-reverb-for-macos-and-windows.html
+- news | Synth Anatomy | 2026-12-24 | Sinevibes Rerun v3: the self-randomizing repeater plugin completely overhauled | https://synthanatomy.com/2026/12/sinevibes-rerun-v3-the-self-randomizing-repeater-plugin-completely-overhauled.html
+- news | Synth Anatomy | 2026-12-24 | Reveal Sound Spire 1.5.5 is out now: the free wavetable upgrade | https://synthanatomy.com/2026/12/reveal-sound-spire-1-5-5-free-update-brings-wavetables-and-more-to-the-synth-plugin.html

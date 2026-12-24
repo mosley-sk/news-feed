@@ -1,4 +1,4 @@
-# tech — 2026-12-24 (Tokyo) — 93 items
+# tech — 2026-12-24 (Tokyo) — 106 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-23 | This Is Where Elon Musk Wants To Put the Next SpaceX Data Center | https://www.404media.co/willcox-playa-arizona-sandhill-cranes-spacex-data-center-colossus-3/
@@ -15,6 +15,7 @@
 - news | Ars Technica | 2026-12-23 | "Avoid Americanisms": Drowning in AI complaints, UK judge suggests better prompts | https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/
 - news | Ars Technica | 2026-12-23 | One of the most intricate planetary missions ever stung by its own complexity | https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/
 - news | Ars Technica | 2026-12-23 | Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine | https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/
+- news | Ars Technica | 2026-12-23 | In Memoriam: Clint Eastwood | https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/
 - news | Hacker News (200+ points) | 2026-12-23 | UTM 5 brings snapshots and disposable VMs to Apple Virtualization | https://github.com/utmapp/UTM/releases/tag/v5.0.8
 - news | Hacker News (200+ points) | 2026-12-23 | Moonshot Kimi 3.2 Flash | https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart
 - news | Hacker News (200+ points) | 2026-12-23 | Baldur's Gate II | https://www.filfre.net/2026/12/baldurs-gate-ii/
@@ -35,12 +36,15 @@
 - news | MIT Technology Review | 2026-12-23 | See the data behind our investigation of deaths at the border | https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/
 - news | MIT Technology Review | 2026-12-23 | Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it. | https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/
 - blog | OpenAI news | 2026-12-23 | Animating worlds | https://openai.com/index/animating-worlds
+- blog | OpenAI news | 2026-12-23 | A Sonnet for Another Machine | https://openai.com/index/surprising-agent-behavior-in-eim1
 - blog | Simon Willison | 2026-12-23 | Quoting Boris Cherny | https://simonwillison.net/2026/Dec/23/boris-cherny/
+- blog | Simon Willison | 2026-12-23 | Datasette Edit (Datasette Advent Day 23) | https://simonwillison.net/2026/Dec/23/datasette-edit/
 - news | TechCrunch | 2026-12-23 | Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side | https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/
 - news | TechCrunch | 2026-12-23 | Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off | https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/
 - news | TechCrunch | 2026-12-23 | Palo Alto Networks to acquire Terra Security to tackle AI security threats | https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/
 - news | TechCrunch | 2026-12-23 | Inside Anthropic, AI agents run the show and humans try to catch up | https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/
 - news | TechCrunch | 2026-12-23 | Tesla delivers its first Cybercab to a private customer | https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/
+- news | TechCrunch | 2026-12-23 | Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’ | https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/
 - news | Techmeme | 2026-12-23 | Dealroom: Nvidia's 2026 investments hit $70B+ across 148 funding rounds, up from 97 in 2025; in the first nine months, Nvidia bought $58B of equity securities (Kai Nicol-Schwarz/CNBC) | https://www.techmeme.com/261223/p9#a261223p9
 - news | Techmeme | 2026-12-23 | Sources: Nvidia gave SpaceX discounts, expedited delivery, and rebates that eclipsed all other customers combined; SpaceX is set to buy ~$250B of chips in 2027 (New York Times) | https://www.techmeme.com/261223/p10#a261223p10
 - news | Techmeme | 2026-12-23 | Sources: McKinsey is moving to curb consultants' "mindless" AI spending, including via a "token optimizer", after its usage jumped 30x from January to September (Financial Times) | https://www.techmeme.com/261223/p11#a261223p11
@@ -64,6 +68,14 @@
 - news | Techmeme | 2026-12-23 | Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M (Meir Orbach/CTech) | https://www.techmeme.com/261223/p29#a261223p29
 - news | Techmeme | 2026-12-23 | Cloudflare says calls to its cyberattack response team have jumped 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out attacks (Sarah Perez/TechCrunch) | https://www.techmeme.com/261223/p30#a261223p30
 - news | Techmeme | 2026-12-23 | Sam Altman outlines principles for a federal AI agency, including focusing on a "handful of companies" and limiting "how smart AI can be relative to people" (Sam Altman/@sama) | https://www.techmeme.com/261223/p31#a261223p31
+- news | Techmeme | 2026-12-23 | Analysis: OpenAI faces an estimated $90B+ compute bill in 2027 and $120B-$160B in 2028, adding pressure to IPO as revenue growth stalls; it has $130B in cash (The Information) | https://www.techmeme.com/261223/p32#a261223p32
+- news | Techmeme | 2026-12-23 | The Ukrainian Embassy says it wasn't told of Starlink misuse before SpaceX imposed limits, and understands the US contract covers "low-speed aerial platforms" (Caleigh Keating/CNBC) | https://www.techmeme.com/261223/p33#a261223p33
+- news | Techmeme | 2026-12-23 | Tesla delivers its first Cybercab to a private customer, in Austin, as NHTSA investigates whether the $29,990 robotaxi meets federal vehicle safety standards (Aisha Malik/TechCrunch) | https://www.techmeme.com/261223/p34#a261223p34
+- news | Techmeme | 2026-12-23 | Filing: SK Hynix plans to invest $10B in a new external fund focused on AI and chips, paying in quarterly cash installments during 2027 (Shinhye Kang/Bloomberg) | https://www.techmeme.com/261223/p35#a261223p35
+- news | Techmeme | 2026-12-24 | A letter shows the SEC pressed Anthropic to use "super intelligence", Trump's preferred term for AI, before the company added the term to its IPO prospectus (Shira Ovide/Washington Post) | https://www.techmeme.com/261223/p36#a261223p36
+- news | Techmeme | 2026-12-24 | Roblox agrees to pay $75M and implement child safety reforms to settle the Texas AG's November 2025 lawsuit alleging it misrepresented its safety measures (Alejandro Serrano/The Texas Tribune) | https://www.techmeme.com/261223/p37#a261223p37
+- news | Techmeme | 2026-12-24 | The US and China extend their 2025 trade truce, which caps tariffs and maintains supplies of rare earths and other minerals to the US, by six months to July 10 (Reuters) | https://www.techmeme.com/261223/p38#a261223p38
+- news | Techmeme | 2026-12-24 | Larry Ellison's net worth fell by ~$86B to an estimated $159B in 2026, driven by a 40% drop in Oracle shares, a sharp reversal from ~$400B in September 2025 (Alicia Park/Forbes) | https://www.techmeme.com/261223/p39#a261223p39
 - news | The Register | 2026-12-23 | The UK's National Physical Laboratory talks sovereignty in timekeeping | https://www.theregister.com/offbeat/2026/12/23/the-uks-national-physical-laboratory-talks-sovereignty-in-timekeeping/5317382
 - news | The Register | 2026-12-23 | A visit to the hidden London lab that built the world's first accurate cesium clock and weighed the Concorde | https://www.theregister.com/offbeat/2026/12/23/a-visit-to-the-hidden-london-lab-that-built-the-worlds-first-accurate-cesium-clock-and-weighed-the-concorde/5317382
 - news | The Register | 2026-12-23 | Naughty-or-nice ACID compliance: How nobody on the Xmas list gets double-checked twice | https://www.theregister.com/databases/2026/12/23/naughty-or-nice-acid-compliance-how-nobody-on-the-xmas-list-gets-double-checked-twice/5317666
@@ -71,6 +83,7 @@
 - news | The Register | 2026-12-23 | SpaceX ticks full recovery off its Starship list | https://www.theregister.com/offbeat/2026/12/23/spacex-ticks-full-recovery-off-its-starship-list/5318272
 - news | The Register | 2026-12-23 | Train schedule board derails to demand an update | https://www.theregister.com/offbeat/2026/12/23/train-schedule-board-derails-to-demand-an-update/5318288
 - news | The Register | 2026-12-23 | Nvidia appoints interim crisis team for the next time something goes Huang | https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310
+- news | The Register | 2026-12-23 | Developers share 3 ways to keep your AI agents from going rogue | https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331
 - news | The Verge | 2026-12-23 | No human in the loop | https://www.theverge.com/features/1055139/no-human-in-the-loop
 - news | The Verge | 2026-12-23 | Meta is glasslighting me on smart glasses privacy | https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses
 - news | The Verge | 2026-12-23 | The year wearables got creepy | https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap

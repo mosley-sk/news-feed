@@ -1,4 +1,4 @@
-# world — 2026-12-24 (Tokyo) — 135 items
+# world — 2026-12-24 (Tokyo) — 162 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-23 | First commercial flight departs from Rene Mouawad airport in Lebanon | https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss
@@ -52,6 +52,19 @@
 - news | Al Jazeera | 2026-12-23 | Borrowing to eat: How Yemeni families are surviving on credit | https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss
 - news | Al Jazeera | 2026-12-23 | International force to deploy to Gaza by February: Board of Peace official | https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss
 - news | Al Jazeera | 2026-12-23 | South Korean students protest ousting of Supreme Court chief justice | https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Why are Democrats calling out Trump’s $25m Red Cross building deal? | https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Chile shuts down major copper mine amid environmental contamination crisis | https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Baby Jesus painted in a keffiyeh on Bethlehem separation wall | https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Zelenskyy condemns Russian strikes ahead of Christmas ceasefire | https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Catherine Pollard sworn in as interim UN chief amid leadership deadlock | https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss
+- news | Al Jazeera | 2026-12-23 | Myanmar to pause offensives over Christmas as air strikes continue | https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz | https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead | https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | US and China extend trade truce by 6 months, Trump administration says | https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | Catherine Pollard becomes first woman to lead UN on interim basis | https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | US judge halts Trump administration’s bid to expel Somali refugees | https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’ | https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss
+- news | BBC Asia | 2026-12-24 | Singapore bus driver shot dead by police after dramatic car chase on expressways | https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-23 | Dozens killed in second deadly mudslide in Peru in a week | https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-23 | Kenya declares itself free of Ebola after 42 days with no new cases | https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-23 | Anthropic's internal AI agents could cheat safety controls, report says | https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss
@@ -59,6 +72,13 @@
 - news | BBC World | 2026-12-23 | Deadly Russian strike on Kyiv damages residential buildings and a school | https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-23 | Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96 | https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-23 | Finland says unmanned object shot down after crossing eastern border with Russia | https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-23 | 'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties | https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-23 | The doctor taking on India's healthcare giants to save children | https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-23 | Why Sheikh Hasina's vow to return is dividing Bangladesh | https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-23 | Fried chicken, strawberry cake and a date: Christmas, Japanese style | https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-23 | Musk's SpaceX says it restricted Starlink in Ukraine over drone use | https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-24 | US and China agree to extend trade truce by six months | https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-24 | Severe weather sweeps across US on busiest travel day before Christmas | https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-23 | Clint Eastwood, Hollywood star and director, dies at 96 | https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-23 | Can the US and China preserve their brittle truce in 2027? | https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-23 | DR Congo: Fighting threatens efforts to contain Ebola | https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-world-4025-rdf
@@ -102,6 +122,7 @@
 - news | New York Times World | 2026-12-23 | As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward | https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html
 - news | New York Times World | 2026-12-23 | Prosecutors Drop Charges Against Author Whose Vampire Novel They Say Inspired a Murder | https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html
 - news | New York Times World | 2026-12-23 | 10 Historic Days | https://www.nytimes.com/2026/12/23/world/days-change-uae-crypto-clint-eastwood.html
+- news | New York Times World | 2026-12-24 | Trump Administration Pulls the Visas of Several Guatemalan Politicians | https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html
 - news | The Guardian World | 2026-12-23 | China reportedly considering rare earth export ban after US curbs on AI chips | https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips
 - news | The Guardian World | 2026-12-23 | Eisenkot meeting shows Trump ready to move on from Netanyahu | https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel
 - news | The Guardian World | 2026-12-23 | Outcry as Mexican vampire author charged with inciting real-life murder | https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico
@@ -130,9 +151,15 @@
 - news | The Guardian World | 2026-12-23 | SpaceX says it slowed Starlink in Ukraine over unauthorized drone use | https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use
 - news | The Guardian World | 2026-12-23 | Farage says tax authorities are ‘all over’ him, prompting fresh speculation of HMRC investigation | https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation
 - news | The Guardian World | 2026-12-23 | Trump administration blocked from deporting Somali immigrants admitted as refugees | https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump
+- news | The Guardian World | 2026-12-23 | Sydney on track for coolest Christmas in more than a decade as heatwave gives way to severe storms | https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire
+- news | The Guardian World | 2026-12-24 | Burnham puts homelessness pledge at heart of first Christmas message | https://www.theguardian.com/society/2026/dec/24/burnham-homelessness-pledge-first-christmas-message
+- news | The Guardian World | 2026-12-24 | Isla Bell’s former accused killer admits hiding Melbourne teen’s remains and lying to police about death | https://www.theguardian.com/australia-news/2026/dec/24/isla-bell-former-accused-killer-admits-hiding-remains-ntwnfb
+- news | The Guardian World | 2026-12-24 | Victoria’s Coalition is ditching the ban on gas appliances. But that won’t fix the state’s looming energy problem | https://www.theguardian.com/australia-news/2026/dec/24/victoria-coalition-ditch-gas-appliance-ban-politics-analysis
+- news | The Guardian World | 2026-12-24 | Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says | https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home
 - official | UN News | 2026-12-22 | UN80: What’s changed, what’s next and why UN reform matters | https://news.un.org/feed/view/en/story/2026/12/1169052
 - official | UN News | 2026-12-23 | UN chief: ‘Choose peace’ as millions face war this holiday season | https://news.un.org/feed/view/en/story/2026/12/1169064
 - official | UN News | 2026-12-23 | Iran: Repression intensifies a year after protest crackdown | https://news.un.org/feed/view/en/story/2026/12/1169062
 - official | UN News | 2026-12-23 | Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs | https://news.un.org/feed/view/en/story/2026/12/1169061
 - official | UN News | 2026-12-23 | WHO congratulates Kenya on ending Ebola, but upholds need for vigilance | https://news.un.org/feed/view/en/story/2026/12/1169060
 - official | UN News | 2026-12-23 | UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General | https://news.un.org/feed/view/en/story/2026/12/1169065
+- official | UN News | 2026-12-23 | World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks | https://news.un.org/feed/view/en/story/2026/12/1169066

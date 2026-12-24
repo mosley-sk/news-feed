@@ -1,4 +1,4 @@
-# markets — 2026-12-24 (Tokyo) — 60 items
+# markets — 2026-12-24 (Tokyo) — 70 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-23 | Bitcoin rallies after Anthropic research appears to temper quantum jitters | https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html
@@ -31,6 +31,11 @@
 - news | CNBC Top News | 2026-12-23 | Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027 | https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html
 - news | CNBC Top News | 2026-12-23 | Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation | https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html
 - news | CNBC Top News | 2026-12-23 | U.S., China extend trade truce by six months as Trump weighs AI chip export bill | https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html
+- news | CNBC Top News | 2026-12-23 | Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children | https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html
+- news | CNBC Top News | 2026-12-24 | Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates | https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html
+- news | CNBC Top News | 2026-12-24 | Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses | https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html
+- news | CNBC Top News | 2026-12-24 | Japan to keep annual government bond sales steady at $1 trillion in next fiscal year, document shows | https://www.cnbc.com/2026/12/24/japan-to-keep-annual-government-bond-sales-steady-at-1-trillion-in-next-fiscal-year-document-shows.html
+- news | CNBC Top News | 2026-12-24 | SK Hynix says it will invest $10 billion in AI, semiconductors | https://www.cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html
 - news | MarketWatch Top Stories | 2026-12-23 | Xerox and Kodak shares are suddenly hot as cyberattacks fuel interest in paper and microfilm | https://www.marketwatch.com/story/xerox-and-kodak-shares-are-suddenly-hot-as-cyberattacks-fuel-interest-in-paper-and-microfilm-835322d7?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-23 | Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy | https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-23 | Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way | https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories
@@ -46,6 +51,7 @@
 - news | MarketWatch Top Stories | 2026-12-23 | It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack | https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-23 | I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it? | https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-23 | Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day? | https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-23 | U.S. and China extend trade truce by six months as tensions mount over chip-export bill | https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-23 | Stock Market Today: Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill | https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-23 | Emirati Royal Exits Trump Crypto Venture Ahead of Looming Democratic Probes | https://www.wsj.com/politics/policy/emirati-royal-exits-trump-crypto-venture-ahead-of-looming-democratic-probes-c8add0be?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-23 | European Defense Stocks Regain Momentum as Russia Threats Escalate | https://www.wsj.com/finance/european-defense-stocks-regain-momentum-as-russia-threats-escalate-38b76019?mod=rss_markets_main
@@ -61,3 +67,7 @@
 - news | WSJ Markets | 2026-12-23 | U.S. Crude Oil Supplies Post Weekly Increase | https://www.wsj.com/business/energy-oil/u-s-crude-oil-supplies-post-weekly-increase-c4ad62f8?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-23 | U.S. Stocks Rise as AI Optimism Returns | https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-23 | Chip Stocks Swing On Trump Question | https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-24 | Nikkei Rises 1.1%, Led by Chip-Related Stocks | https://www.wsj.com/finance/stocks/nikkei-rises-1-1-led-by-chip-related-stocks-d43a1f8a?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-24 | Asian Currencies Consolidate, But Fed-Rate Hike Prospects May Weigh | https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-24 | Asian Equities Rise on Hopes for Trump Veto of U.S. Chip-Export Bill | https://www.wsj.com/finance/stocks/asian-equities-rise-on-hopes-for-trump-veto-of-u-s-chip-export-bill-e4089fc7?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-24 | Oil Mixed as U.S. Signals No Immediate Action on Iran | https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main

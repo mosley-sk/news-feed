@@ -1,6 +1,7 @@
-# japan — 2026-12-24 (Tokyo) — 41 items
+# japan — 2026-12-24 (Tokyo) — 64 items
 # kind | source | published | title | link
 
+- official | Bank of Japan | 2026-12-23 | Services Producer Price Index (Nov.) | http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf
 - news | Japan Today | 2026-12-23 | Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire | https://japantoday.com/category/world/russian-missile-attacks-on-ukraine-kill-at-least-19-people-hours-before-christmas-ceasefire
 - news | Japan Today | 2026-12-23 | Federal judge halts Trump administration's plan to deport thousands of Somali refugees | https://japantoday.com/category/world/federal-judge-halts-trump-administration%27s-plan-to-deport-thousands-of-somali-refugees
 - news | Japan Today | 2026-12-23 | Israeli strikes kill five people in Gaza, health ministry says | https://japantoday.com/category/world/israeli-strikes-kill-five-people-in-gaza-health-ministry-says1
@@ -27,6 +28,7 @@
 - news | Japan Today | 2026-12-23 | 6 major revelations from Apple TV's Justin Timberlake docuseries | https://japantoday.com/category/entertainment/6-major-revelations-from-apple-tv%27s-justin-timberlake-docuseries
 - news | Japan Today | 2026-12-23 | Man robbed of bag containing ¥120 mil on Nagoya street | https://japantoday.com/category/crime/man-robbed-of-bag-containing-120-mil.-yen-on-nagoya-street
 - news | Japan Today | 2026-12-23 | Squeezed by inflation, welfare recipients in Japan turning to crime | https://japantoday.com/category/features/kuchikomi/Squeezed-by-inflation-welfare-recipients-in-Japan-turning-to-crime
+- news | Japan Today | 2026-12-23 | U.S. and China agree to extend trade truce for 6 months | https://japantoday.com/category/business/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months
 - news | Nikkei Asia |  | Japan Tobacco, Altria sweeten Imperial bid to $38bn in final offer | https://asia.nikkei.com/business/business-deals/japan-tobacco-altria-sweeten-imperial-bid-to-38bn-in-final-offer
 - news | Nikkei Asia |  | Japan eyes more retail government bond buyers with $6 minimum, higher rates | https://asia.nikkei.com/business/markets/bonds/japan-eyes-more-retail-government-bond-buyers-with-6-minimum-higher-rates
 - news | Nikkei Asia |  | Mizuho targets $18.6bn leveraged buyout fund, among Japan's largest | https://asia.nikkei.com/business/finance/mizuho-targets-18.6bn-leveraged-buyout-fund-among-japan-s-largest
@@ -37,8 +39,29 @@
 - news | Nikkei Asia |  | Japan underwear brand Wacoal taps Bollywood star, lower prices for India market | https://asia.nikkei.com/business/retail/japan-underwear-brand-wacoal-taps-bollywood-star-lower-prices-for-india-market
 - news | Nikkei Asia |  | CrowdStrike sees Japan as key market amid AI cyberattacks surge: CEO | https://asia.nikkei.com/editor-s-picks/interview/crowdstrike-sees-japan-as-key-market-amid-ai-cyberattacks-surge-ceo
 - news | Nikkei Asia |  | Foreign buying of Japan stocks hits 13-year high as focus shifts from AI | https://asia.nikkei.com/business/markets/equities/foreign-buying-of-japan-stocks-hits-13-year-high-as-focus-shifts-from-ai
+- news | Nikkei Asia |  | HD Hyundai targets 30 ships a year in $100mn Vietnamese expansion | https://asia.nikkei.com/spotlight/supply-chain/hd-hyundai-targets-30-ships-a-year-in-100mn-vietnamese-expansion
+- news | Nikkei Asia |  | Hong Kong airport lounge operator eyes demand beyond just flights in Asia | https://asia.nikkei.com/business/travel-leisure/hong-kong-airport-lounge-operator-eyes-demand-beyond-just-flights-in-asia
+- news | Nikkei Asia |  | China's local state-owned enterprises scrap $18bn in bond sales | https://asia.nikkei.com/business/markets/china-debt-crunch/china-s-local-state-owned-enterprises-scrap-18bn-in-bond-sales
+- news | Nikkei Asia |  | China's EV threat pushes Toyota and Nissan to look past 70-year rivalry | https://asia.nikkei.com/business/automobiles/china-s-ev-threat-pushes-toyota-and-nissan-to-look-past-70-year-rivalry
+- news | Nikkei Asia |  | US-China trade truce extended 6 months to July 10, Bessent says | https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-trade-truce-extended-6-months-to-july-10-bessent-says
 - news | The Japan Times | 2026-12-23 | Commuting returns to prepandemic levels, but outdoor activity declines, survey finds | https://www.japantimes.co.jp/news/2026/12/23/japan/commuting-outing-survey/
 - news | The Japan Times | 2026-12-23 | Thailand’s Gen Z led a protest wave. Then the streets went quiet. | https://www.japantimes.co.jp/news/2026/12/23/asia-pacific/politics/thailand-gen-z-protest/
 - news | The Japan Times | 2026-12-23 | Japanese Red Cross marks 100 years of lifesaving training | https://www.japantimes.co.jp/news/2026/12/23/japan/japanese-red-cross-100-years/
 - news | The Japan Times | 2026-12-23 | Japan’s Antarctic research vessel berths off Showa Station | https://www.japantimes.co.jp/news/2026/12/23/japan/showa-station-antarctic-research-vessel/
 - news | The Japan Times | 2026-12-23 | Hong Kong democracy activist Jimmy Lai hospitalized, FT says | https://www.japantimes.co.jp/news/2026/12/23/asia-pacific/jimmy-lai-hospital-hong-kong/
+- news | The Japan Times | 2026-12-23 | China weighs broader rare earth export curbs in showdown over U.S. chip bill, sources say | https://www.japantimes.co.jp/business/2026/12/24/tech/china-rare-earth-us-chip-bill/
+- news | The Japan Times | 2026-12-24 | Rob Manfred tells Congress tells MLB has operated at loss for past 7 seasons | https://www.japantimes.co.jp/sports/2026/12/24/baseball/manfred-mlb-operating-loss/
+- news | The Japan Times | 2026-12-24 | Tiger Woods to use money list exemption to play more events on PGA Tour in 2027 | https://www.japantimes.co.jp/sports/2026/12/24/more-sports/tiger-woods-money-list-exemption/
+- news | The Japan Times | 2026-12-24 | SpaceX acknowledges throttling Starlink over Ukrainian drone use | https://www.japantimes.co.jp/business/2026/12/24/tech/spacex-starlink-ukraine-drone/
+- news | The Japan Times | 2026-12-24 | What 2026 revealed about Japanese cinema | https://www.japantimes.co.jp/cartoons/2026/12/24/2026-film-anime-tv-franchise-chiikawa-godzilla-indie-festivals/
+- news | The Japan Times | 2026-12-24 | Finland shoots down suspect drone or missile in its airspace | https://www.japantimes.co.jp/news/2026/12/24/world/finland-drone-missile-airspace/
+- news | The Japan Times | 2026-12-24 | Israel agrees to Syria dialogue, Eisenkot says after meeting Trump | https://www.japantimes.co.jp/news/2026/12/24/world/politics/israel-syria-dialogue-eisenkot-trump/
+- news | The Japan Times | 2026-12-24 | Yen watchers split on prospect for currency rebound in 2027 | https://www.japantimes.co.jp/business/2026/12/24/economy/yen-watchers-2027-prospect-split/
+- news | The Japan Times | 2026-12-24 | Is Democratic socialism ‘un-American’? Not by a long shot. | https://www.japantimes.co.jp/commentary/2026/12/24/world/american-democratic-socialism/
+- news | The Japan Times | 2026-12-24 | The future of the AI race is far from written | https://www.japantimes.co.jp/commentary/2026/12/24/world/ai-race-future/
+- news | The Japan Times | 2026-12-24 | U.S. and China agree to extend trade truce by another six months | https://www.japantimes.co.jp/business/2026/12/24/us-china-trade-truce-six-months/
+- news | The Japan Times | 2026-12-24 | Takaichi’s record budget allays bond fears while risks remain | https://www.japantimes.co.jp/business/2026/12/24/takaichi-fiscal-health-investors/
+- news | The Japan Times | 2026-12-24 | Toyota and Nissan set to begin hybrid system supply talks | https://www.japantimes.co.jp/business/2026/12/24/companies/toyota-nissan-tieup-talks/
+- news | The Japan Times | 2026-12-24 | Challenging road lies ahead for Japan’s new ambassador to Russia | https://www.japantimes.co.jp/news/2026/12/24/japan/politics/new-japan-ambassador-russia/
+- news | The Japan Times | 2026-12-24 | Meta smart glasses may face Dutch ban amid privacy backlash | https://www.japantimes.co.jp/business/2026/12/24/tech/meta-glasses-dutch-ban-privacy/
+- news | The Japan Times | 2026-12-24 | China expels former Chongqing mayor, citing corruption and ‘political’ books | https://www.japantimes.co.jp/news/2026/12/24/asia-pacific/politics/china-chongqing-mayor-corruption/
