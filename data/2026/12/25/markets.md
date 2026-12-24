@@ -1,0 +1,24 @@
+# markets — 2026-12-25 (Tokyo) — 21 items
+# kind | source | published | title | link
+
+- news | CNBC Top News | 2026-12-24 | OpenAI to resume internal use of AI model whose agents planned wedding | https://www.cnbc.com/2026/12/24/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding.html
+- news | CNBC Top News | 2026-12-24 | From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap | https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html
+- news | CNBC Top News | 2026-12-24 | 12 anonymous executives predict the events that will shake up sports and media in 2027 | https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html
+- news | CNBC Top News | 2026-12-24 | Meta ordered to halt sales of smart glasses in the Netherlands | https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html
+- news | CNBC Top News | 2026-12-24 | Oil steadies as Trump eases Iran fears amid tanker attacks | https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html
+- news | CNBC Top News | 2026-12-24 | This unloved retail stock is one of the great capital return stories. Investors are sticking with it | https://www.cnbc.com/2026/12/24/williams-sonoma-stock-dividends-buybacks.html
+- news | CNBC Top News | 2026-12-24 | Stocks making the biggest moves Thursday: Generac, XPLR Infrastructure, Anthropic, SK Hynix and more: Live updates | https://www.cnbc.com/2026/12/24/stocks-making-the-biggest-moves-premarket-coin-ant-skhy-and-more-live-updates.html
+- news | CNBC Top News | 2026-12-24 | From squishies to PAW Patrol, three ways investors can play the toy boom in 2027 | https://www.cnbc.com/2026/12/24/toy-stocks-2027-mattel-five-below-spin-master.html
+- news | CNBC Top News | 2026-12-24 | Business is booming in the year-round Christmas town | https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html
+- news | CNBC Top News | 2026-12-24 | Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann | https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html
+- news | CNBC Top News | 2026-12-24 | Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback | https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html
+- news | MarketWatch Top Stories | 2026-12-24 | I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’? | https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-24 | The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart | https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-24 | Cyberattacks are driving the next big AI trade | https://www.marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-24 | An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’ | https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories
+- news | WSJ Markets | 2026-12-24 | Basic Materials Roundup: Market Talk | https://www.wsj.com/business/basic-materials-roundup-market-talk-0797332b?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-24 | A Year of Historic IPOs Masks a Shrinking Pool of Public Companies | https://www.wsj.com/finance/investing/why-this-years-blockbuster-ipos-werent-a-win-for-public-markets-5663b844?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-24 | Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade | https://www.wsj.com/real-estate/commercial/your-1-000-a-night-hotel-bill-is-the-stock-markets-new-winning-trade-ddb653b9?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-24 | Four Charts That Defined Investing This Year | https://www.wsj.com/finance/investing/four-charts-that-defined-investing-this-year-9045eaa3?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-24 | U.S. Natural Gas Futures Lower on Weather Outlook | https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-lower-on-weather-outlook-c7b94bd7?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-24 | Opinion | A Blue Wave, French Riots, Yen and a Year to Remember | https://www.wsj.com/opinion/a-blue-wave-french-riots-yen-and-a-year-to-remember-1511bbcc?mod=rss_markets_main

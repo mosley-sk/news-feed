@@ -1,0 +1,51 @@
+# tech — 2026-12-25 (Tokyo) — 48 items
+# kind | source | published | title | link
+
+- news | 404 Media | 2026-12-24 | Meta Has Created a Circular Dead Internet of AI Advertising Hell | https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/
+- news | 404 Media | 2026-12-24 | The Dead Internet Is Worse Than We Could Have Ever Imagined | https://www.404media.co/the-dead-internet-is-worse-than-we-could-have-ever-imagined/
+- news | Ars Technica | 2026-12-24 | We made some big predictions for 2026 in spaceflight. How did we do? | https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/
+- news | Ars Technica | 2026-12-24 | The best tech of 2026 wasn't the stuff companies wanted me to buy | https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/
+- news | Ars Technica | 2026-12-24 | A spacecraft looked back at Earth to see how to spot oceans on exoplanets | https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/
+- news | Hacker News (200+ points) | 2026-12-22 | The PalmPilot was a software wonderland–no app store required | https://www.fastcompany.com/91648185/palmpilot-apps
+- news | Hacker News (200+ points) | 2026-12-24 | Samsung moves SmartThings API access behind paywall | https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942
+- news | Hacker News (200+ points) | 2026-12-24 | Dutch court orders Meta to halt sales of smart glasses in the Netherlands | https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/
+- news | Hacker News (200+ points) | 2026-12-24 | Sale of Meta glasses banned in the Netherlands | https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden
+- news | Hacker News (200+ points) | 2026-12-24 | Jensen Huang says Nvidia will now be a frontier AI model company | https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda
+- news | Hacker News (200+ points) | 2026-12-24 | Judge bans Meta glasses in the Netherlands | https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct
+- news | Hacker News (200+ points) | 2026-12-24 | Meta Glasses Banned in the Netherlands | https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602
+- news | Hacker News (200+ points) | 2026-12-24 | OpenAI has banned composing music in Codex | https://www.reddit.com/r/codex/s/Tgrc4tzo4a
+- news | IEEE Spectrum | 2026-12-24 | Humanoid Robots Take a Step Back From Legs | https://spectrum.ieee.org/wheeled-humanoid-robot
+- news | MIT Technology Review | 2026-12-24 | AI is giving people an extreme case of future shock | https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/
+- news | TechCrunch | 2026-12-24 | Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks | https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/
+- news | TechCrunch | 2026-12-24 | Popular to-do app Things now works with ChatGPT and Claude | https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/
+- news | TechCrunch | 2026-12-24 | Roblox to pay $75M to settle Texas child safety lawsuit | https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/
+- news | TechCrunch | 2026-12-24 | Why tech made us feel insane this year | https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/
+- news | TechCrunch | 2026-12-24 | Maven Pet tracks your dog’s vitals so you can chew them over with AI | https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/
+- news | Techmeme | 2026-12-24 | Analysis: 2M+ Robinhood, SoFi, Webull, and eToro clients used their AI tools in 2026, or ~6% of their total user base; eToro: AI users trade 30x-50x more often (Gabrielle Ng/Bloomberg) | https://www.techmeme.com/261224/p13#a261224p13
+- news | Techmeme | 2026-12-24 | Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT-6.3 Astra that have "substantially different creative writing styles" (Pangram) | https://www.techmeme.com/261224/p14#a261224p14
+- news | Techmeme | 2026-12-24 | OpenAI updates its aggregate capability metric (ECI) to add seven internal models, showing a 22-point capability score gain in 2026, up from ~9 points in 2025 (OpenAI) | https://www.techmeme.com/261224/p15#a261224p15
+- news | Techmeme | 2026-12-24 | A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines (Toby Sterling/Reuters) | https://www.techmeme.com/261224/p16#a261224p16
+- news | Techmeme | 2026-12-24 | Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance's CEO as the head of the AI unit Seed (The Information) | https://www.techmeme.com/261224/p17#a261224p17
+- news | Techmeme | 2026-12-24 | US lawmakers are preparing bipartisan chip bills for 2027 despite Trump's warnings they could cause a trade war and China's threats to cut off rare earths (Ari Hawkins/Politico) | https://www.techmeme.com/261224/p18#a261224p18
+- news | Techmeme | 2026-12-24 | OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist (Times of India) | https://www.techmeme.com/261224/p19#a261224p19
+- news | Techmeme | 2026-12-24 | Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration (The Hacker News) | https://www.techmeme.com/261224/p20#a261224p20
+- news | The Register | 2026-12-24 | Exponential Moving Average: Naughty-or-nice behavioral smoothing for optimizing sleigh deliveries | https://www.theregister.com/databases/2026/12/24/exponential-moving-average-naughty-or-nice-behavioral-smoothing-for-optimizing-sleigh-deliveries/5317675
+- news | The Register | 2026-12-24 | The rules of the internet are made by people who show up. You should show up | https://www.theregister.com/networks/2026/12/24/the-rules-of-the-internet-are-made-by-people-who-show-up-you-should-show-up/5317200
+- news | The Register | 2026-12-24 | Solaris gets closer to a final sunset as Oracle ends support for all but one version | https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873
+- news | The Register | 2026-12-24 | Microsoft gives admins some festive cheer with a long-awaited Office sign-in fix | https://www.theregister.com/os-platforms/2026/12/24/microsoft-gives-admins-some-festive-cheer-with-a-long-awaited-office-sign-in-fix/5318379
+- news | The Register | 2026-12-24 | Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent | https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323
+- news | The Register | 2026-12-24 | BSOD calls timeout on basketball machine | https://www.theregister.com/offbeat/2026/12/24/bsod-calls-timeout-on-basketball-machine/5318389
+- news | The Register | 2026-12-24 | Curiosity rover breaks Opportunity's record for longest operating Mars surface mission | https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410
+- news | The Verge | 2026-12-24 | OpenAI resumes testing model that wrote poetry and held a wedding | https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident
+- news | The Verge | 2026-12-24 | The FCC is retroactively banning ‘DJI white-label’ products | https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban
+- news | The Verge | 2026-12-24 | The night sky is not your server farm | https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky
+- news | The Verge | 2026-12-24 | Meta ordered to stop selling smart glasses in the Netherlands | https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands
+- news | The Verge | 2026-12-24 | Here are 25 thoughtful digital gifts you can still pick up before Christmas | https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026
+- news | The Verge | 2026-12-24 | Meta employees knew AI answers might ‘drive traffic away from publishers’ | https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes
+- news | The Verge | 2026-12-24 | Aqara’s feature-rich smart thermostat is 25 percent off for today only | https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale
+- news | Wired | 2026-12-24 | Pebble Index 01 Review: The Smart Ring for Voice Notes | https://www.wired.com/review/pebble-index-01/
+- news | Wired | 2026-12-24 | KLH Audio Model Four Speakers Review (2026): Crisp, Clear Sound | https://www.wired.com/review/klh-audio-model-four/
+- news | Wired | 2026-12-24 | The Year the Internet Learned to Stop Worrying and Love Fake Content | https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/
+- news | Wired | 2026-12-24 | Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope | https://www.wired.com/story/expired-tired-wired-ai-religion/
+- news | Wired | 2026-12-24 | EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance? | https://www.wired.com/review/ecoflow-titan-5000-plus/
+- news | Wired | 2026-12-24 | 6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More | https://www.wired.com/gallery/best-prepaid-phone-plans/
