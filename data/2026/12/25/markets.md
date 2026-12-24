@@ -1,4 +1,4 @@
-# markets — 2026-12-25 (Tokyo) — 21 items
+# markets — 2026-12-25 (Tokyo) — 29 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-24 | OpenAI to resume internal use of AI model whose agents planned wedding | https://www.cnbc.com/2026/12/24/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding.html
@@ -16,9 +16,17 @@
 - news | MarketWatch Top Stories | 2026-12-24 | The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart | https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-24 | Cyberattacks are driving the next big AI trade | https://www.marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-24 | An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’ | https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-24 | Mortgage rates inch higher above 7%, offering no help for home buyers limping into 2027 | https://www.marketwatch.com/story/mortgage-rates-inch-higher-offering-no-help-for-home-buyers-limping-into-2027-736a25ec?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-24 | Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears | https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-24 | How Nvidia tumbled from its perch as the world’s most valuable company — in one chart | https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-24 | Sound smart at your holiday table with these conversation starters around AI, wealth and more | https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-24 | This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond | https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-24 | SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit | https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-24 | Basic Materials Roundup: Market Talk | https://www.wsj.com/business/basic-materials-roundup-market-talk-0797332b?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-24 | A Year of Historic IPOs Masks a Shrinking Pool of Public Companies | https://www.wsj.com/finance/investing/why-this-years-blockbuster-ipos-werent-a-win-for-public-markets-5663b844?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-24 | Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade | https://www.wsj.com/real-estate/commercial/your-1-000-a-night-hotel-bill-is-the-stock-markets-new-winning-trade-ddb653b9?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-24 | Four Charts That Defined Investing This Year | https://www.wsj.com/finance/investing/four-charts-that-defined-investing-this-year-9045eaa3?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-24 | U.S. Natural Gas Futures Lower on Weather Outlook | https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-lower-on-weather-outlook-c7b94bd7?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-24 | Opinion | A Blue Wave, French Riots, Yen and a Year to Remember | https://www.wsj.com/opinion/a-blue-wave-french-riots-yen-and-a-year-to-remember-1511bbcc?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-24 | Trade Truce Helps Extend Stock Rally | https://www.wsj.com/finance/stocks/trade-truce-helps-extend-stock-rally-7bc092bb?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-24 | U.S. Stocks Climb as Santa Rally Window Opens | https://www.wsj.com/finance/stocks/u-s-stocks-climb-as-santa-rally-window-opens-1151efde?mod=rss_markets_main

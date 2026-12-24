@@ -1,11 +1,13 @@
-# music — 2026-12-25 (Tokyo) — 61 items
+# music — 2026-12-25 (Tokyo) — 75 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-24 | Karanyi Sounds is giving away its Polyscape Analogue MK2 synth for FREE | https://bedroomproducersblog.com/2026/12/24/karanyi-sounds-polyscape-analogue-mk2/
 - news | Bedroom Producers Blog | 2026-12-24 | Fracture Sounds releases Blueprint: Angelic Choir: a FREE vocal ensemble for Kontakt 8 Player | https://bedroomproducersblog.com/2026/12/24/fracture-sounds-blueprint-angelic-choir/
 - news | Bedroom Producers Blog | 2026-12-24 | Noah-Benedikt Hahn turned his 1894 Blüthner grand piano into a FREE plugin | https://bedroomproducersblog.com/2026/12/24/1894-salon-grand-piano/
 - news | Bedroom Producers Blog | 2026-12-24 | The 11 best FREE plugins for Linux released in 2026 | https://bedroomproducersblog.com/2026/12/24/linux-plugins-2026/
+- news | CDM (Create Digital Music) | 2026-12-24 | Vintage 60s computer holidays: caroling with a Honeywell 800, PDP-1 | https://cdm.link/vintage-60s-computer-holidays-caroling-with-a-honeywell-800-pdp-1/
 - news | Gearnews | 2026-12-24 | Chromaphon X, Kaleidoscope, and a Digital Vinyl System for your Eurorack: Synth Journal | https://www.gearnews.com/chromaphon-x-kaleidoscope-synth-journal/
+- news | Gearnews | 2026-12-24 | Unique Audio Plugins that Sound Like Nothing Else | https://www.gearnews.com/unique-audio-plugins-studio/
 - news | KVR Audio effects news | 2026-12-23 | Pointless Audio releases DustGlass - Free Granular Delay Plugin (VST3, AU, CLAP & AAX) | https://www.kvraudio.com/news/pointless-audio-releases-dustglass---free-granular-delay-plugin-vst3-au-clap-and-aax-70796?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70796
 - news | KVR Audio effects news | 2026-12-23 | Alaudra Featherbreath - 50% Off Until January 3 | https://www.kvraudio.com/news/alaudra-featherbreath---50-off-until-january-3-70807?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70807
 - news | KVR Audio effects news | 2026-12-23 | Comet Sound Christmas Sale - 40% Off Plug-ins and Orbit Suite Bundle | https://www.kvraudio.com/news/comet-sound-christmas-sale---40-off-plug-ins-and-orbit-suite-bundle-70805?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70805
@@ -50,6 +52,17 @@
 - news | KVR new plugins & apps | 2026-12-24 | BangerLoops BangerLoops Christmas Vault — Afrobeats (8-Pack Bundle) | https://www.kvraudio.com/product/bangerloops-christmas-vault-afrobeats-8-pack-bundle-by-bangerloops?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43020
 - news | KVR new plugins & apps | 2026-12-24 | VAEMI Synterra Control (Max for Live) | https://www.kvraudio.com/product/synterra-control-max-for-live-by-vaemi?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43021
 - news | KVR new plugins & apps | 2026-12-24 | VAEMI OctaPhase LFO | https://www.kvraudio.com/product/octaphase-lfo-by-vaemi?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43022
+- news | KVR new plugins & apps | 2026-12-24 | VAEMI R2R Ladder (VCV Rack) | https://www.kvraudio.com/product/r2r-ladder-vcv-rack-by-vaemi?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43023
+- news | KVR new plugins & apps | 2026-12-24 | TripperMusic WaveAurora- Cinematic Synthesizer | https://www.kvraudio.com/product/waveaurora--cinematic-synthesizer-by-trippermusic?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43024
+- news | KVR new plugins & apps | 2026-12-24 | Hypnaut Audio PROSPERITY | https://www.kvraudio.com/product/prosperity-by-hypnaut-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43025
+- news | KVR new plugins & apps | 2026-12-24 | TripperMusic TripperStutter – Stutter & Multi-FX Plugin | https://www.kvraudio.com/product/tripperstutter-stutter-and-multi-fx-plugin-by-trippermusic?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43026
+- news | KVR new plugins & apps | 2026-12-24 | Hypnaut Audio SISYPHUS | https://www.kvraudio.com/product/sisyphus-by-hypnaut-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43028
+- news | KVR new plugins & apps | 2026-12-24 | Hypnaut Audio Prosperity Fx | https://www.kvraudio.com/product/prosperity-fx-by-hypnaut-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43029
+- news | KVR new plugins & apps | 2026-12-24 | LBP Audio Plugins LBP Phone Vox | https://www.kvraudio.com/product/lbp-phone-vox-by-lbp-audio-plugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43030
+- news | KVR new plugins & apps | 2026-12-24 | Hypnaut Audio INSTINCT 2 | https://www.kvraudio.com/product/instinct-2-by-hypnaut-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43031
+- news | KVR new plugins & apps | 2026-12-24 | LBP Audio Plugins LBP ADV Channel Strip | https://www.kvraudio.com/product/lbp-adv-channel-strip-by-lbp-audio-plugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43032
+- news | KVR new plugins & apps | 2026-12-24 | Hachysu Iriscope | https://www.kvraudio.com/product/iriscope-by-hachysu?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43033
+- news | KVR new plugins & apps | 2026-12-24 | LBP Audio Plugins LBP Pro Strip | https://www.kvraudio.com/product/lbp-pro-strip-by-lbp-audio-plugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43034
 - news | MusicRadar | 2026-12-24 | “Lou fixated on her and his vocal was done in one take”: How Foreigner and producer Mutt Lange created a classic hit | https://www.musicradar.com/artists/best-of-2026-lou-sang-his-vocal-to-a-girl-that-just-walked-into-the-studio-everybody-thought-she-was-with-our-group-and-she-wasnt-but-lou-fixated-on-her-and-the-vocal-was-done-in-one-take-how-foreigner-and-super-producer-mutt-lange-created-a-classic-rock-ballad-clone
 - news | MusicRadar | 2026-12-24 | Why Ryuichi Sakamoto’s spellbinding theme from Merry Christmas, Mr. Lawrence remains so captivating | https://www.musicradar.com/artists/best-of-2026-we-never-wanted-david-bowie-to-write-the-score-it-would-have-been-a-cliche-why-ryuichi-sakamotos-spellbinding-theme-from-merry-christmas-mr-lawrence-remains-so-captivating-clone
 - news | MusicRadar | 2026-12-24 | 14 alternative Christmas songs that you may not have heard | https://www.musicradar.com/artists/singles-albums/14-alternative-christmas-songs-that-you-might-not-have-heard-before
@@ -61,4 +74,5 @@
 - news | Rekkerd | 2026-12-24 | Reveal Sound updates Spire synthesizer to v1.5.50 incl. wavetable oscillator | https://rekkerd.org/reveal-sound-updates-spire-synthesizer-to-v1-5-50-incl-wavetable-oscillator/
 - news | Rekkerd | 2026-12-24 | Save up to 80% on Excite Audio’s effect plugins & virtual instruments | https://rekkerd.org/excite-audio-effect-plugins-virtual-instruments-sale/
 - news | Rekkerd | 2026-12-24 | Last chance for 12 Christmas Deals at ADSR Sounds + Up to 70% OFF sounds | https://rekkerd.org/last-chance-for-12-christmas-deals-at-adsr-sounds-up-to-70-off-sounds/
+- news | Rekkerd | 2026-12-24 | Save 80% on SSL X-Essentials Bundle by Solid State Logic | https://rekkerd.org/ssl-x-essentials-bundle-by-solid-state-logic-on-sale/
 - news | Synth Anatomy | 2026-12-24 | Xfer Records Shrub: little Serum is back as a free plugin for mac, Linux, Windows and soon for iOS | https://synthanatomy.com/2026/12/xfer-record-shrub-little-serum-as-a-free-plugin-for-mac-linux-and-windows.html

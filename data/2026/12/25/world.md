@@ -1,4 +1,4 @@
-# world — 2026-12-25 (Tokyo) — 75 items
+# world — 2026-12-25 (Tokyo) — 94 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-24 | International Stabilisation Force to deploy in Gaza by February | https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss
@@ -25,6 +25,13 @@
 - news | Al Jazeera | 2026-12-24 | 26 miners rescued from flooded gold mine in northern Bolivia | https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss
 - news | Al Jazeera | 2026-12-24 | Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects? | https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects?traffic_source=rss
 - news | Al Jazeera | 2026-12-24 | Dutch court orders Meta to halt sales of smart glasses over privacy fears | https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | Manchester United need ‘warriors’ in January transfer window: Pochettino | https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | Yemen’s children take on the burden of feeding families as war rages | https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0 | https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border | https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters | https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | Astronauts spacewalk to fix International Space Station cooling equipment | https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | UFO transparency or political distraction? Critics doubt Trump’s disclosure | https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss
 - news | BBC World | 2026-12-24 | Watch: Santa's many faces and festivities around the world | https://www.bbc.co.uk/news/videos/ck0jj8g2wd86o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-24 | Australian mainland set for first white Christmas in 20 years | https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-24 | 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire | https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss
@@ -36,6 +43,8 @@
 - news | BBC World | 2026-12-24 | Sale of Meta smart glasses banned in Netherlands | https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-24 | Belgium's king uses Christmas message to call for end to political crisis | https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-24 | Zelensky and Putin say truce largely holding as Ukraine and allies call for extension | https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-24 | 'Absolutely dumping': Australians revel in rare Christmas snowfall | https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-24 | Where's Santa? Follow his sleigh with US military's annual tracker | https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-24 | Why Japan's LGBTQ+ campaigners see resistance as progress | https://www.dw.com/en/why-japan-s-lgbtq-campaigners-see-resistance-as-progress/a-80292315?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-24 | India and Pakistan close 2026 with old rows, new accusations | https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-24 | At least 27 killed in suicide bombing in northwest Pakistan | https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan
@@ -50,11 +59,14 @@
 - news | France 24 | 2026-12-24 | Macron condemns Tehran's 'hostile actions' against France in call with Iranian president | https://www.france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian
 - news | France 24 | 2026-12-24 | Ukraine: The Christmas truce takes effect after days of intense strikes | https://www.france24.com/en/video/20261224-ukraine-the-christmas-truce-takes-effect-after-days-of-intense-strikes
 - news | France 24 | 2026-12-24 | ISS astronauts make Christmas Eve spacewalk to replace cooling pump | https://www.france24.com/en/technology/20261224-astronauts-make-christmas-eve-spacewalk-to-replace-iss-cooling-pump
+- news | France 24 | 2026-12-24 | ISS astronauts make Christmas Eve spacewalk to replace failed pump | https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump
 - news | France 24 | 2026-12-24 | France's presidential election: Shorter campaigns "favour better-known candidates" | https://www.france24.com/en/video/20261224-france-s-presidential-election-shorter-campaigns-favour-better-known-candidates
 - news | France 24 | 2026-12-24 | How to navigate hot-button debates during the Christmas holidays | https://www.france24.com/en/video/20261224-how-to-navigate-hot-button-debates-during-the-christmas-holidays
 - news | France 24 | 2026-12-24 | Ukraine and Russia trade blame over violations as Christmas truce begins | https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins
 - news | France 24 | 2026-12-24 | Ukraine: Is there any chance of an extension to the ceasefire? | https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire
+- news | France 24 | 2026-12-24 | USA-made 'Brie'?: European producers slam US law targeting flagship food names | https://www.france24.com/en/europe/20261224-usa-made-brie-european-producers-slam-us-law-targeting-flagship-food-names
 - news | France 24 | 2026-12-24 | Christmas: What do Ukrainians and Russians think about the truce? | https://www.france24.com/en/video/20261224-christmas-what-do-ukrainians-and-russians-think-about-the-truce
+- news | France 24 | 2026-12-24 | France to get accelerated access to pancreatic cancer treatment Rasonque | https://www.france24.com/en/health/20261224-france-accelerated-access-to-pancreatic-cancer-treatment-rasonque
 - news | NPR World | 2026-12-24 | Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war | https://www.npr.org/2026/12/24/nx-s1-6089999/nobel-peace-prize-laureate-discusses-christmas-in-ukraine-amid-ongoing-war
 - news | NPR World | 2026-12-24 | Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan | https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan
 - news | NPR World | 2026-12-24 | Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia | https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires
@@ -63,6 +75,8 @@
 - news | New York Times World | 2026-12-24 | In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding | https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html
 - news | New York Times World | 2026-12-24 | Suicide Bombing Kills at Least 21 at Funeral in Pakistan | https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html
 - news | New York Times World | 2026-12-24 | The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On | https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html
+- news | New York Times World | 2026-12-24 | The Big Climate Stories You May Have Missed | https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html
+- news | New York Times World | 2026-12-24 | Christmas Truce in Ukraine Mostly Holds, So Far | https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html
 - news | The Economist: The world this week | 2026-12-24 | Cartoon: Silent night? | https://www.economist.com/the-world-this-week/2026/12/24/cartoon-silent-night
 - news | The Guardian World | 2026-12-24 | Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow? | https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow
 - news | The Guardian World | 2026-12-24 | When will house prices stop falling in Australia? Your burning property questions, answered | https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin
@@ -73,6 +87,11 @@
 - news | The Guardian World | 2026-12-24 | 26 Bolivian miners trapped by El Niño floods rescued after two days underground | https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground
 - news | The Guardian World | 2026-12-24 | Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist | https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist
 - news | The Guardian World | 2026-12-24 | Public warning needed as vulnerable people turn to AI chatbots, says Mind | https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind
+- news | The Guardian World | 2026-12-24 | Planned strike by tube workers on New Year’s Eve called off | https://www.theguardian.com/uk-news/2026/dec/24/planned-strike-tube-workers-new-years-eve-called-off
+- news | The Guardian World | 2026-12-24 | Several UK festive swims cancelled over new water safety guidelines | https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines
+- news | The Guardian World | 2026-12-24 | Man arrested over fatal stabbing of 17-year-old boy in south-east London | https://www.theguardian.com/uk-news/2026/dec/24/man-arrested-in-connection-with-fatal-stabbing-17-year-old-boy-in-south-east-london
 - official | UN News | 2026-12-24 | WHO supports national emergency medical teams in conflict-ravaged Yemen | https://news.un.org/feed/view/en/story/2026/12/1169071
 - official | UN News | 2026-12-24 | War-torn Sudan launches polio vaccine drive in 12 states | https://news.un.org/feed/view/en/story/2026/12/1169070
 - official | UN News | 2026-12-24 | UN urges ratification of cybercrime treaty as threat grows | https://news.un.org/feed/view/en/story/2026/12/1169069
+- official | UN News | 2026-12-24 | UN rights chief ‘appalled’ by US plan to deport Somali refugees | https://news.un.org/feed/view/en/story/2026/12/1169073
+- official | UN News | 2026-12-24 | Making Christmas miracles possible in Ukraine’s frontline communities | https://news.un.org/feed/view/en/story/2026/12/1169063

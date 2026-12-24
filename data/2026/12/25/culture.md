@@ -1,0 +1,34 @@
+# culture — 2026-12-25 (Tokyo) — 31 items
+# kind | source | published | title | link
+
+- news | Mashable | 2026-12-24 | Krillion answers today: One in a Krillion questions, answers for Dec. 24, 2026 | https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-24-2026
+- news | Mashable | 2026-12-24 | 12 creator Patreon and newsletter subscriptions worth gifting this holiday season | https://mashable.com/life/creator-subscriptions-patreon-substack-to-gift-for-holidays
+- news | Mashable | 2026-12-24 | Save 76% on AcePDF, a lifetime PDF editor for Windows and Mac | https://mashable.com/tech/dec-24-acepdf-converter-pro-lifetime-license
+- news | Mashable | 2026-12-24 | Whats new to streaming this week? (Dec. 25, 2026) | https://mashable.com/entertainment/new-to-streaming-dec-25
+- news | Mashable | 2026-12-24 | Best theater of 2026, and how you can see these shows | https://mashable.com/entertainment/best-theater-2026-broadway
+- news | Mashable | 2026-12-24 | I spent weeks testing the Solix S5000, and its awesome for whole-home power backup | https://mashable.com/tech/anker-solix-s5000-portable-power-station-review
+- news | Mashable | 2026-12-24 | The 10 best e-readers weve ever tested from Kindle, Kobo, and Boox | https://mashable.com/roundup/best-e-readers-tested-2026
+- news | Mashable | 2026-12-24 | How to watch Verity for free: Now streaming on Prime Video | https://mashable.com/entertainment/how-to-watch-verity
+- news | Mashable | 2026-12-24 | Threads tool lets you rank your top books, movies, and TV shows of 2026 | https://mashable.com/tech/threads-2026-recap-ranked-year-review-wrapped
+- news | Mashable | 2026-12-24 | Give your New Year’s plans a place to grow with Microsoft Office 2024 Home for just $109.97 | https://mashable.com/tech/dec-24-microsoft-office-2024-home-for-mac-or-pc-one-time-purchase
+- news | Mashable | 2026-12-24 | This piano app listens while you play and won’t move on until you get it right — 5 years for $55 | https://mashable.com/life/dec-24-flowkey-classic-plan-5-year-subscription
+- news | Mashable | 2026-12-24 | The Legend of Vox Machina Season 5 announces date with epic first look images | https://mashable.com/entertainment/the-legend-of-vox-machina-season-5-date-images
+- news | Mashable | 2026-12-24 | Threads is freaking out over Ocean Spray posting…cranberry Santa smut? | https://mashable.com/life/ocean-spray-threads-santa-spicy-post
+- news | Mashable | 2026-12-24 | Spotify sees users reporting issues, offers fix | https://mashable.com/tech/spotify-down-issue-outage-fix
+- news | Mashable | 2026-12-24 | Report: Texas man becomes first private individual to buy a driverless car | https://mashable.com/tech/texas-man-buys-driverless-cybercab
+- news | Polygon | 2026-12-24 | Jumanji 3 star Alex Wolff is taking one of the oldest games of all time very seriously | https://www.polygon.com/i-challenged-jumanjis-alex-wolff-to-chess/
+- news | Polygon | 2026-12-24 | This is why Saros matters | https://www.polygon.com/video/this-is-why-saros-matters/
+- news | Polygon | 2026-12-24 | Where to find the Sotoyama Ski Resort in Forza Horizon 6 | https://www.polygon.com/forza-horizon-6-fh6-sotoyama-ski-resort-location-where-to-find/
+- news | Polygon | 2026-12-24 | 26 Years Later, ‘Avengers: Doomsday’ Finally Does James Marsden’s Cyclops Justice | https://www.polygon.com/avengers-doomsday-james-marsden-cyclops/
+- news | Polygon | 2026-12-24 | The 25 Best PS5 Games in 2026 | https://www.polygon.com/best-ps5-playstation-5-games-dec-2026/
+- news | Polygon | 2026-12-24 | The Best Video Game Vampires of 2026, Ranked | https://www.polygon.com/best-video-game-vampires-2026/
+- news | Polygon | 2026-12-24 | When HBO's New Harry Potter Series Officially Arrives on Christmas Day | https://www.polygon.com/harry-potter-tv-series-hbo-release-date-time/
+- news | Polygon | 2026-12-24 | Overwatch Had Its Boldest Year in 2026 — Its Creators Explain How | https://www.polygon.com/overwatch-2026-blizzard-interview-aaron-keller-alec-dawson/
+- news | Polygon | 2026-12-24 | Is Die Hard a Christmas Movie? Streaming News | https://www.polygon.com/bruce-willis-action-film-die-hard-leaving-hulu/
+- news | Polygon | 2026-12-24 | What time are the Infinite Hours in Fortnite Infinite Season 1? | https://www.polygon.com/fortnite-infinite-season-1-hours-start-time/
+- news | Rolling Stone | 2026-12-24 | The Top ‘Rolling Stone’ Reads of 2026 | https://www.rollingstone.com/culture/culture-lists/most-read-popular-stories-2026-1235679094/
+- news | Rolling Stone | 2026-12-24 | Hudson Westbrook Wants Country Fans to ‘Believe They Can Do Anything’ | https://www.rollingstone.com/music/music-features/hudson-westbrook-made-you-look-album-texas-1235680546/
+- news | Rolling Stone | 2026-12-24 | Justin Timberlake’s Doc Wasn’t a Redemption Arc — But Maybe That Was the Point | https://www.rollingstone.com/music/music-features/justin-timberlake-documentary-wasnt-meant-to-redeem-1235681222/
+- news | Rolling Stone | 2026-12-24 | Robert Eggers’ ‘Werwulf’ Is Not Here to Make Friends | https://www.rollingstone.com/tv-movies/tv-movie-reviews/werwulf-review-robert-eggers-1235659062/
+- news | Rolling Stone | 2026-12-24 | Bruce Willis Unable to Say Famed ‘Die Hard’ Line Amid Dementia Battle, Wife Reveals | https://www.rollingstone.com/tv-movies/tv-movie-news/bruce-willis-unable-say-die-hard-line-dementia-battle-1235683407/
+- news | Rolling Stone | 2026-12-24 | Jake Paul vs. Cedric Doumbe: Where to Stream the Boxing Fight Online | https://www.rollingstone.com/tv-movies/tv-movie-news/live-stream-jake-paul-vs-cedric-doumbe-boxing-fight-online-1235683023/

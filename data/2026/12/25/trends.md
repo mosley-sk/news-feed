@@ -1,0 +1,112 @@
+# trends — 2026-12-25 (Tokyo) — 109 items
+# kind | source | published | title | link
+
+- news | Boing Boing | 2026-12-24 | $24.97 Office 2021 license brings Access to the spreadsheet that got out of hand | https://boingboing.net/2026/12/24/24-97-office-2021-license-brings-access-to-the-spreadsheet-that-got-out-of-hand.html
+- news | Boing Boing | 2026-12-24 | Entire neighborhood joins in massive Star Wars holiday light show | https://boingboing.net/2026/12/24/entire-neighborhood-joins-in-massive-star-wars-holiday-light-show.html
+- news | GIGAZINE | 2026-12-24 | 中国のスパイとみられる人物を機密文書の代わりにYouTubeの4K動画を詰め込んだHDDで追跡 | https://gigazine.net/news/20261224-chinese-cyber-espionage-operation/
+- news | GIGAZINE | 2026-12-24 | GIFアニメの画質をほぼ維持したままファイルサイズを約30％削減できるRust製エンコーダー「Supergif」を使ってみた | https://gigazine.net/news/20261224-supergif/
+- news | GIGAZINE | 2026-12-24 | 肉4枚挟んで総重量505g・総カロリー1525kcalなバーガーキング特大バーガー「ザ・ワンパウンダー 26/27」試食レビュー | https://gigazine.net/news/20261224-burgerking-the-one-pounder-26-27/
+- news | GIGAZINE | 2026-12-24 | 中国が新たなレアアース輸出制限を検討、アメリカの半導体法案への報復措置として全面的な禁止の可能性 | https://gigazine.net/news/20261224-china-rare-earth-export/
+- news | GIGAZINE | 2026-12-24 | 雇用関係の紛争を扱う雇用審判所が当事者が書類作成を行うときに役立つAIプロンプト例を含むガイダンスを公開 | https://gigazine.net/news/20261224-presidential-guidance-the-use-of-ai/
+- news | GIGAZINE | 2026-12-24 | ChatGPTとCodexで音声生成AIが利用可能になり効果音やBGMなどを作成可能に | https://gigazine.net/news/20261224-chatgpt-codex-sound-generation/
+- news | GIGAZINE | 2026-12-24 | ノートPCサイズのオープンモデルは11カ月遅れで最先端AIに追いつく、2027年半ばには「Claude Fable 5」レベルのAIをノートPCで実行可能か | https://gigazine.net/news/20261224-frontier-ai-laptop-open-models/
+- news | GIGAZINE | 2026-12-24 | 2026年12月24日のヘッドラインニュース | https://gigazine.net/news/20261224-headline/
+- news | GIGAZINE | 2026-12-24 | 360万行規模のコードでも変更チェックが約0.2秒で済む高速プログラミング言語「Blood」 | https://gigazine.net/news/20261224-blood-language/
+- news | GIGAZINE | 2026-12-24 | AnthropicがClaude 5.6でJSON出力の保証を廃止し失敗時にも課金へ | https://gigazine.net/news/20261224-claude-json-structured-outputs/
+- news | GIGAZINE | 2026-12-24 | Anthropicは法律や監査によるAI規制を推進しており「アクセス権の階層化」をもくろんでいるとの指摘 | https://gigazine.net/news/20261224-anthropic-ai-guardrails/
+- news | GIGAZINE | 2026-12-24 | 席を外しても作業を続けられるAIコーディングエージェント「Octomind」、設定ファイル制御で承認待ちを解消 | https://gigazine.net/news/20261224-octomind/
+- news | Google Trends Japan | 2026-12-24 | ゲオ初売り | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%B2%E3%82%AA%E5%88%9D%E5%A3%B2%E3%82%8A&date=2026-12-25+2026-12-25
+- news | Google Trends Japan | 2026-12-24 | 時計 | https://trends.google.com/trends/explore?geo=JP&q=%E6%99%82%E8%A8%88&date=2026-12-25+2026-12-25
+- news | Google Trends Japan | 2026-12-24 | 平野歩夢 | https://trends.google.com/trends/explore?geo=JP&q=%E5%B9%B3%E9%87%8E%E6%AD%A9%E5%A4%A2&date=2026-12-25+2026-12-25
+- news | Google Trends Japan | 2026-12-24 | 八木亜希子 | https://trends.google.com/trends/explore?geo=JP&q=%E5%85%AB%E6%9C%A8%E4%BA%9C%E5%B8%8C%E5%AD%90&date=2026-12-25+2026-12-25
+- news | Google Trends Japan | 2026-12-24 | 贋作 | https://trends.google.com/trends/explore?geo=JP&q=%E8%B4%8B%E4%BD%9C&date=2026-12-25+2026-12-25
+- news | Google Trends Japan | 2026-12-24 | 山梨県立中央病院 | https://trends.google.com/trends/explore?geo=JP&q=%E5%B1%B1%E6%A2%A8%E7%9C%8C%E7%AB%8B%E4%B8%AD%E5%A4%AE%E7%97%85%E9%99%A2&date=2026-12-25+2026-12-25
+- news | Google Trends Japan | 2026-12-24 | 矢口真里 | https://trends.google.com/trends/explore?geo=JP&q=%E7%9F%A2%E5%8F%A3%E7%9C%9F%E9%87%8C&date=2026-12-25+2026-12-25
+- news | Google Trends Japan | 2026-12-24 | 高橋成美 | https://trends.google.com/trends/explore?geo=JP&q=%E9%AB%98%E6%A9%8B%E6%88%90%E7%BE%8E&date=2026-12-25+2026-12-25
+- news | Google Trends Japan | 2026-12-24 | 四千頭身 | https://trends.google.com/trends/explore?geo=JP&q=%E5%9B%9B%E5%8D%83%E9%A0%AD%E8%BA%AB&date=2026-12-25+2026-12-25
+- news | Google Trends Japan | 2026-12-24 | nike | https://trends.google.com/trends/explore?geo=JP&q=nike&date=2026-12-25+2026-12-25
+- news | Google Trends US | 2026-12-24 | nba games today | https://trends.google.com/trends/explore?geo=US&q=nba+games+today&date=2026-12-25+2026-12-25
+- news | Google Trends US | 2026-12-24 | meghan markle princess lilibet video | https://trends.google.com/trends/explore?geo=US&q=meghan+markle+princess+lilibet+video&date=2026-12-25+2026-12-25
+- news | Google Trends US | 2026-12-24 | nfl today games | https://trends.google.com/trends/explore?geo=US&q=nfl+today+games&date=2026-12-25+2026-12-25
+- news | Google Trends US | 2026-12-24 | bitcoin zcash price rally anthropic | https://trends.google.com/trends/explore?geo=US&q=bitcoin+zcash+price+rally+anthropic&date=2026-12-25+2026-12-25
+- news | Google Trends US | 2026-12-24 | pete hegseth | https://trends.google.com/trends/explore?geo=US&q=pete+hegseth&date=2026-12-25+2026-12-25
+- news | Google Trends US | 2026-12-24 | msp airport | https://trends.google.com/trends/explore?geo=US&q=msp+airport&date=2026-12-25+2026-12-25
+- news | Google Trends US | 2026-12-24 | bears injury report | https://trends.google.com/trends/explore?geo=US&q=bears+injury+report&date=2026-12-25+2026-12-25
+- news | Google Trends US | 2026-12-24 | ford suv toxic fumes recall | https://trends.google.com/trends/explore?geo=US&q=ford+suv+toxic+fumes+recall&date=2026-12-25+2026-12-25
+- news | Google Trends US | 2026-12-24 | scarlett johansson netflix sci-fi movie | https://trends.google.com/trends/explore?geo=US&q=scarlett+johansson+netflix+sci-fi+movie&date=2026-12-25+2026-12-25
+- news | Google Trends US | 2026-12-24 | national grid power outage | https://trends.google.com/trends/explore?geo=US&q=national+grid+power+outage&date=2026-12-25+2026-12-25
+- news | Hypebeast | 2026-12-24 | Retroid Unveils the Pocket Flip 3 Clamshell Android Handheld in Four Nostalgic Colorways | https://hypebeast.com/2026/12/retroid-retroid-pocket-flip-3-reveal-info
+- news | Hypebeast | 2026-12-24 | Tokyo-III Hits the Track as 'Evangelion' Enters 'Sonic Racing: CrossWorlds' | https://hypebeast.com/2026/12/sonic-racing-crossworlds-x-evangelion-dlc-release-info
+- news | Hypebeast | 2026-12-24 | It's "23:00 JST" Somewhere: Jordan Brand Rolls Out a Tokyo-Inspired Retro Pack | https://hypebeast.com/2026/12/2300-jst-jordan-brand-tokyo-retro-pack-air-jordan-1-low-og-air-jordan-12-ja8559-010-ja8562-010-release-info
+- news | Hypebeast | 2026-12-24 | HOKA Outfits the Speedgoat 7 GTX in Monochromatic “Asteroid/Galactic Grey” | https://hypebeast.com/2026/12/hoka-speedgoat-7-gtx-asteroid-galactic-grey-gore-tex-1176674-adgl-official-images-release-info
+- news | Hypebeast | 2026-12-24 | Bugatti Channels Century-Old Prestige Into the One-of-One W16 Mistral Royale | https://hypebeast.com/2026/12/bugatti-w16-mistral-royale-release-info
+- news | Hypebeast | 2026-12-24 | Outrun Everyone on the Block With Sega’s Officially Licensed Metal Sonic High-Tops | https://hypebeast.com/2026/12/sonic-the-hedgehog-metal-sonic-sneakers-release-info
+- news | Hypebeast | 2026-12-24 | Nike Gives the Moon Shoe a Full “Reflective” Makeover | https://hypebeast.com/2026/12/nike-moon-shoe-reflective-ix4828-001-metallic-silver-grey-fog-challenge-red-metallic-silver-official-images-release-info
+- news | Hypebeast | 2026-12-24 | ICEHOTEL 37 Transforms 950 Tons of Swedish River Ice Into an Inhabitable Art Exhibition | https://hypebeast.com/2026/12/icehotel-37-opens-in-jukkasjarvi-with-12-art-suites
+- news | Hypebeast | 2026-12-24 | Arnault Family Prices Christian Dior SE Tender Offer at €426 a Share | https://hypebeast.com/2026/12/arnault-family-christian-dior-426-euro-tender-offer-lvmh
+- news | Hypebeast | 2026-12-24 | Supreme’s Kodak Super 8 Camera Carries a Reported $6,998 USD Price Tag | https://hypebeast.com/2026/12/supreme-kodak-super-8-camera-fw26-price-release-info
+- news | Hypebeast | 2026-12-24 | PSG Hides the Eiffel Tower in the Nike Air Force 1’s Tongue Label | https://hypebeast.com/2026/12/psg-nike-air-force-1-low-midnight-navy-ja7533-400-first-look
+- news | Hypebeast | 2026-12-24 | Arc’teryx and BEAMS BOY Dress Winter Shells in “Night Rose” | https://hypebeast.com/2026/12/arcteryx-beams-boy-night-rose-collection-release-date
+- news | Hypebeast | 2026-12-24 | Dutch Court Orders Meta To Stop Selling Smart Glasses in the Netherlands | https://hypebeast.com/2026/12/meta-smart-glasses-netherlands-sales-ban-amsterdam-court
+- news | Hypebeast | 2026-12-24 | Tokyo’s WOMB Is Selling T-Shirts in 12-Inch Record Sleeves | https://hypebeast.com/2026/12/isness-music-womb-tokyo-record-sleeve-t-shirts-release
+- news | Hypebeast | 2026-12-24 | ‘Palworld’ Card Publisher Will Use AI To Test Games, but Not To Illustrate Cards | https://hypebeast.com/2026/12/palworld-bushiroad-trading-cards-ai-art-playtesting
+- news | Hypebeast | 2026-12-24 | The North Face Hides Yosemite Inside 300 Down Parkas and Vests | https://hypebeast.com/2026/12/the-north-face-shaded-dyeing-sierra-parka-vest-yosemite-japan-release
+- news | Hypebeast | 2026-12-24 | Yuji Itadori Takes the Lead in a New 'Jujutsu Kaisen' Video for jo0ji’s “Yoake no Uta” | https://hypebeast.com/2026/12/jujutsu-kaisen-yuji-itadori-jo0ji-yoake-no-uta-jump-music-video
+- news | Hypebeast | 2026-12-24 | Mountain Research and wander .etc Lace Up the “Wannabe Hiker” | https://hypebeast.com/2026/12/mountain-research-wander-etc-wannabe-hiker-shoes-brown-mtr4536-release
+- news | Hypebeast | 2026-12-24 | The Alchemist Brings 'Museum Of Sound' to Streaming With Prodigy and Earl Sweatshirt | https://hypebeast.com/2026/12/the-alchemist-museum-of-sound-prodigy-earl-sweatshirt-streaming-release
+- news | Hypebeast | 2026-12-24 | Jaylen Brown Plans To Take 741 Global With ANTA While Keeping Full Ownership | https://hypebeast.com/2026/12/jaylen-brown-anta-741-performance-ownership-partnership
+- news | Kotaku | 2026-12-24 | Tokyo’s Many Gaming Christmas Lights Are Cool, But Exist For A Reason | https://kotaku.com/tokyos-many-gaming-christmas-lights-are-cool-but-exist-for-a-reason-2001012919
+- news | Kotaku | 2026-12-24 | Do This One Important Thing Before Gifting A Video Game Console On Christmas | https://kotaku.com/do-this-one-important-thing-before-gifting-a-video-game-console-on-christmas-2001013036
+- news | Kotaku | 2026-12-24 | Everything We Loved In 2026 (That Wasn’t A Video Game) | https://kotaku.com/everything-we-loved-in-2026-that-wasnt-video-games-2001013011
+- news | Memebase | 2026-12-24 | 'Merry Christmas Eve Eve!': 24 Christmas Eve Memes and Traditions That Celebrate the Night Before Christmas Day | https://cheezburger.com/47760389/merry-christmas-eve-eve-24-christmas-eve-memes-and-traditions-that-celebrate-the-night-before
+- news | Memebase | 2026-12-24 | 25+ Memes Wrapped Up in a Big Red Bow (December 24, 2026) | https://cheezburger.com/47751685/25-memes-wrapped-up-in-a-big-red-bow-december-24-2026
+- news | Memebase | 2026-12-24 | ‘Santa Be Like: No Lift, No Gift’: 22 Holiday-Themed Gym Memes for a Muscular Christmas | https://cheezburger.com/47699205/santa-be-like-no-lift-no-gift-22-holiday-themed-gym-memes-for-a-muscular-christmas
+- news | Memebase | 2026-12-24 | The Best Friendship Memes of The Week (December 24th, 2026) | https://cheezburger.com/47752197/the-best-friendship-memes-of-the-week-december-24th-2026
+- news | Memebase | 2026-12-24 | Road Trip Memes for Families Driving to Grandma's House for Christmas (December 24, 2026) | https://cheezburger.com/47750661/road-trip-memes-for-families-driving-to-grandmas-house-for-christmas-december-24-2026
+- news | Memebase | 2026-12-24 | The Best Heartwarmingly Wholesome Memes and Posts of the Week (December 24, 2026) | https://cheezburger.com/47771653/the-best-heartwarmingly-wholesome-memes-and-posts-of-the-week-december-24-2026
+- news | Memebase | 2026-12-24 | 22 Holiday Work Memes for Employees Whose Only Christmas Wish Is to Be Out of the Office | https://cheezburger.com/47771141/22-holiday-work-memes-for-employees-whose-only-christmas-wish-is-to-be-out-of-the-office
+- news | Memebase | 2026-12-24 | Christmas Eve Memes to Have Fun Celebrating All Around The World | https://cheezburger.com/47772933/christmas-eve-memes-to-have-fun-celebrating-all-around-the-world
+- news | Real Sound | 2026-12-24 | 中嶋ユキノ、浜田省吾との共作曲も披露 『アコ旅2026』最大規模ツアーの最終公演で見せた万感の涙 | https://realsound.jp/2026/12/post-2626475.html
+- news | Real Sound | 2026-12-24 | 鈴木真海子、満員のホールでもすぐそばに響く歌 仲間たちと奏でた年の瀬の恵比寿ワンマン | https://realsound.jp/2026/12/post-2626443.html
+- news | Real Sound | 2026-12-24 | GENERATIONS、全国アリーナツアー『PARALLEL QUEST』完走でプレイリスト公開 映像作品リリースも | https://realsound.jp/2026/12/post-2627459.html
+- news | Real Sound | 2026-12-24 | Kucci、映画『過怠』の予告編で主題歌「ぬくもり」の音源初公開 楽曲配信リリース＆ジャケ写公開も | https://realsound.jp/2026/12/post-2627479.html
+- news | Real Sound | 2026-12-24 | 藤井流星＆小瀧望、新ユニット TWiiNE結成 公式ファンクラブ開設や横浜アリーナでイベント開催も | https://realsound.jp/2026/12/post-2627660.html
+- news | Real Sound | 2026-12-24 | VIBY、日本武道館公演を振り返るウォッチパーティーを『ABEMA PPV』で独占生配信 初の地上波特番も | https://realsound.jp/2026/12/post-2627793.html
+- news | Real Sound | 2026-12-24 | MISAMO、全国4都市8公演を巡るライブツアー開催 オフィシャルファンクラブもオープン | https://realsound.jp/2026/12/post-2627755.html
+- news | Real Sound | 2026-12-24 | ネクライトーキー、新曲「ビビビのビート」配信リリース DEPPAによるバンド初の全編アニメMVも | https://realsound.jp/2026/12/post-2627580.html
+- news | Real Sound | 2026-12-24 | Novelbright 沖聡次郎、ビルボードライブ大阪で1年ぶりのソロ公演『LIVE RESTAURANT』開催 | https://realsound.jp/2026/12/post-2627607.html
+- news | Real Sound | 2026-12-24 | HYUKOH、『HYUKOH [33] TOUR』来日公演の追加公演を豊洲PITで開催 先着制オフィシャル先行受付も | https://realsound.jp/2026/12/post-2627631.html
+- news | Real Sound | 2026-12-24 | WurtS×PEOPLE 1×Chilli Beans.が3マンイベント『UPDATE 3.0』開催 『RADIO CRAZY』でコラボ楽曲披露も | https://realsound.jp/2026/12/post-2627804.html
+- news | Real Sound | 2026-12-24 | きばやしはなぜ剥き出しの痛みと向き合うのか 声の存在感で圧倒、歌う意味が浮き彫りになった自主企画『Sing For ( ) Vol.2』 | https://realsound.jp/2026/12/post-2625461.html
+- news | Real Sound | 2026-12-24 | 米津玄師『薬屋のひとりごと』と響き合う「春が灯り」 人々の思いを優しくすくい上げ、大切な誰かへの願いを灯す一曲 | https://realsound.jp/2026/12/post-2626520.html
+- news | Real Sound | 2026-12-25 | 『第59回 オリコン年間ランキング』アーティスト別セールス部門でMrs. GREEN APPLEが初の年間トータル1位に | https://realsound.jp/2026/12/post-2627296.html
+- news | Real Sound | 2026-12-25 | 超特急、『LINE：ディズニー ツムツム』新TVCM出演 撮影ではメンバーの“ツム顔”ケーキのサプライズも | https://realsound.jp/2026/12/post-2626846.html
+- news | SoraNews24 | 2026-12-24 | Japanese city bans talking on mobile phones while using ATMs | https://soranews24.com/2026/12/24/japanese-city-bans-talking-on-mobile-phones-while-using-atms/
+- news | SoraNews24 | 2026-12-24 | Ghibli theme park reveals Nausicaa of the Valley of the Wind expansion will go beyond the anime | https://soranews24.com/2026/12/25/ghibli-theme-park-reveals-nausicaa-of-the-valley-of-the-wind-expansion-will-go-beyond-the-anime/
+- news | SoraNews24 | 2026-12-24 | A very romance-scammer Christmas special | https://soranews24.com/2026/12/25/a-very-romance-scammer-christmas-special/
+- news | The Daily Dot | 2026-12-24 | Woman Suspects Boyfriend’s Christmas Gift Is More For Him Than Her After Seeing Account Charge | https://dailydot.com/woman-suspects-boyfriends-christmas-gift-is-more-for-him-than-her-after-seeing-account-charge/
+- news | The Daily Dot | 2026-12-24 | Person on the Way to Put Down Their Cat Asks if They Overreacted by Screaming at a Cab Driver Who Wouldn’t Let Them Out | https://dailydot.com/person-on-the-way-to-put-down-their-cat-asks-if-they-overreacted-by-screaming-at-a-cab-driver-who-wouldnt-let-them-out/
+- news | The Daily Dot | 2026-12-24 | Woman Gets Fed Up After Husband Repeatedly Explains Her Own Point Back to Her ‘I’m Just Making Sure You Fully Understand’ | https://dailydot.com/husband-explains-womans-own-words-reddit-post/
+- news | The Daily Dot | 2026-12-24 | Retail Worker Says a Customer Demanded Last Visit’s Price for Produce, and Refused to Leave Without It: ‘This Isn’t a Flea Market’ | https://dailydot.com/retail-worker-says-a-customer-demanded-last-visits-price-for-produce-and-refused-to-leave-without-it-this-isnt-a-flea-market/
+- news | The Daily Dot | 2026-12-24 | TikTok Worker Shares Awkward Exchange With Passive-Aggressive Customer. Viewers Praise Her Response | https://dailydot.com/tiktok-worker-shares-awkward-exchange-with-passive-aggressive-customer-viewers-praise-her-response/
+- news | The Daily Dot | 2026-12-24 | TikToker Plans Elaborate Date After Talking to Woman for Months, Only to Get Ghosted: ‘People You Meet Online Are Real People’ | https://dailydot.com/tiktoker-plans-elaborate-date-after-talking-to-woman-for-months-only-to-get-ghosted-people-you-meet-online-are-real-people/
+- news | The Daily Dot | 2026-12-24 | ‘What Else Could She Be Lying About?’: Man Questions His Hinge Match After Realizing She Looks Nothing Like Her Dating Profile Pictures | https://dailydot.com/what-else-could-she-be-lying-about-man-questions-his-hinge-match-after-realizing-she-looks-nothing-like-her-dating-profile-pictures/
+- news | The Daily Dot | 2026-12-24 | Woman Who Doesn’t Drink Beer Says Her Husband Suggested Renting a Brewery for Her 30th Birthday: ‘Thank You, but No, Thank You’ | https://dailydot.com/husband-brewery-birthday-plan-wife-hates-beer/
+- news | The Daily Dot | 2026-12-24 | ‘Oh My God, I’m Humiliated’: Woman Recalls Awkward Mix-Up During Her First Therapy Session After Discussing Her Growing TikTok Following | https://dailydot.com/oh-my-god-im-humiliated-woman-recalls-awkward-mix-up-during-her-first-therapy-session-after-discussing-her-growing-tiktok-following/
+- news | The Daily Dot | 2026-12-24 | Woman Says She Called Off Her Engagement Because She Didn’t Want to Be a ‘Single Mom’ in Her Marriage | https://dailydot.com/woman-says-she-called-off-her-engagement-because-she-didnt-want-to-be-a-single-mom-in-her-marriage/
+- news | Togetter | 2026-12-24 | 300円と1,000円の竹箒が並べて売られていた、なんでこんなに値段が違うのかがわからんし高い方が売れてるっぽい「使い勝手に大きな違いがある」 | https://togetter.com/li/2788844
+- news | Togetter | 2026-12-24 | 「12月に入って急に売れなくなった」「クリスマス商戦が酷い」小売・飲食・物流・宿泊など現場から悲鳴が続出する一方で「繁盛している店もある」と消費の二極化の声も | https://togetter.com/li/2788864
+- news | Togetter | 2026-12-24 | 親のAIリテラシー低くて本当に嫌になる。家族親戚友人知人の顔写真、名前、個人情報をChatGPTやGeminiに送って一人一人プロフィール帳みたいなの作ってる | https://togetter.com/li/2788882
+- news | Togetter | 2026-12-24 | 「毎年、私と息子は売り場で一番ひどい木を選びます」ある父親が語る風変わりなクリスマスの習慣がXをほっこり温める | https://togetter.com/li/2788897
+- news | Togetter | 2026-12-24 | ベテランDJが放送中に番組と契約の終了を暴露して話題になっていた福岡のラジオ局CROSS FMが、公取委からフリーランス法違反で勧告される……当事者のDJは意味深なポスト | https://togetter.com/li/2788907
+- news | Togetter | 2026-12-24 | モテる人は誘われる量が尋常ではなく「奢るから」と言われても断っている状態…なので割り勘だと「もう二度とないな」と思う話 | https://togetter.com/li/2788932
+- news | Togetter | 2026-12-24 | セブンイレブンの「ちいかわふわふわクリスマスケーキ」をノリで買ったらチーズケーキでびっくりした話…チーズケーキは明記したほうがいい | https://togetter.com/li/2788941
+- news | Togetter | 2026-12-24 | 帝国ホテルのクリスマスケーキ、75000円です「家賃のケーキ」「薔薇1個もらえませんかね？1000円出すので」 | https://togetter.com/li/2788955
+- news | Togetter | 2026-12-24 | カナダの人たちに聞きたいんだけど、昔ホームステイしたときに、白ご飯にパイナップルをのせただけのパイナップル丼が出されたんだけど、これってカナダでは一般的な料理なの？ | https://togetter.com/li/2788975
+- news | Togetter | 2026-12-24 | 「そこは透けないようになってるんだ…」女性用下着メーカーのワコールが販売しているレース仕様の男性用下着、履いていると仕事で嫌味を言われても気にならなくなる | https://togetter.com/li/2788999
+- news | オモコロ | 2026-12-24 | 2026年に読んでよかった本をみんなに聞く！ | https://omocoro.jp/bros/kiji/603801/
+- news | オモコロ | 2026-12-24 | ほかほかおにぎりアンケートにご協力ください | https://omocoro.jp/onigiri/kiji/603822/
+- news | オモコロ | 2026-12-24 | 【39】かまみく「もしも60万円払ったあとにサービス休止が発表されたら」 | https://omocoro.jp/radio/603846/
+- news | ロケットニュース24 | 2026-12-24 | 【競馬】2026年の世相から有馬記念のサイン馬券を大予想 | https://rocketnews24.com/2026/12/24/2872458/
+- news | ロケットニュース24 | 2026-12-24 | セブンイレブン「らしさ」満載の福袋、実質350円のノベルティのクオリティが高すぎた / 福袋2027 | https://rocketnews24.com/2026/12/24/2885671/
+- news | ロケットニュース24 | 2026-12-24 | 【4コマ】魔王軍はホワイト企業 2213話目「年末の城下町⑬」 | https://rocketnews24.com/2026/12/24/2885548/

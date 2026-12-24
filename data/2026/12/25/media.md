@@ -1,0 +1,36 @@
+# media — 2026-12-25 (Tokyo) — 33 items
+# kind | source | published | title | link
+
+- news | Billboard | 2026-12-24 | Did Our Own Reactions to the ‘Timberlake’ Apple Docuseries Match the Public Conversation About It? (Greatest Pop Stars Podcast) | https://www.billboard.com/music/pop/justin-timberlake-apple-series-greatest-pop-stars-podcast-1236413301/
+- news | Billboard | 2026-12-24 | Forever No. 1: The Four Seasons’ ‘Rag Doll’ | https://www.billboard.com/music/chart-beat/the-four-seasons-rag-doll-frankie-valli-forever-number-one-1236413311/
+- news | Billboard | 2026-12-24 | Powderfinger Shares First Rehearsal Photo For 2027 Reunion Tour | https://www.billboard.com/music/rock/powderfinger-first-rehearsal-photo-2027-reunion-tour-1236413307/
+- news | Billboard | 2026-12-24 | The Sonic Secrets to Mariah Carey’s Chart Success With ‘All I Want for Christmas Is You’ | https://www.billboard.com/pro/mariah-carey-all-i-want-for-christmas-is-you-hit-songs-deconstructed-analysis/
+- news | Billboard | 2026-12-24 | Jake Paul vs. Cedric Doumbe Livestream: How to Watch the Pay-Per-View Boxing Event Online | https://www.billboard.com/culture/product-recommendations/paul-vs-doumbe-how-to-watch-dazn-live-boxing-ppv-online-1236411129/
+- news | Billboard | 2026-12-24 | ‘One-Punch Man’ Vol. 38 Tops Billboard Japan Book Hot 100 | https://www.billboard.com/music/chart-beat/one-punch-man-vol-38-japan-book-hot-100-1236413338/
+- news | Billboard | 2026-12-24 | Forever No. 1: Frankie Valli’s ‘My Eyes Adored You’ | https://www.billboard.com/music/chart-beat/frankie-valli-my-eyes-adored-you-forever-number-one-1236413082/
+- news | Billboard | 2026-12-24 | Tragedy Khadafi, New York Rap Architect, Dies at 55 | https://www.billboard.com/music/rb-hip-hop/tragedy-khadafi-death-new-york-rapper-dies-obituary-1236413117/
+- news | Billboard | 2026-12-24 | 2 Chainz Teases Two New Albums for 2027: ‘They’re Done’ | https://www.billboard.com/music/rb-hip-hop/2-chainz-new-music-2027-1236413344/
+- news | Billboard | 2026-12-24 | Brooks & Dunn Share Details About New Album: ‘It’s a Real Challenge to Figure Out What That Music’s Going to Be’ | https://www.billboard.com/music/country/brooks-dunn-new-album-details-interview-new-years-eve-1236413359/
+- news | Deadline | 2026-12-24 | HBO Max Picks Up David Gleeson’s ‘Once Upon A Time In A Cinema’ For UK & Ireland | https://deadline.com/2026/12/hbo-max-david-gleeson-once-upon-a-time-in-a-cinema-uk-ire-1237258060/
+- news | Deadline | 2026-12-24 | Russell Brand’s Production Company On Verge Of Being Shut Down | https://deadline.com/2026/12/russell-brand-production-outfit-strike-off-companies-house-1237258081/
+- news | Deadline | 2026-12-24 | James Graham Explains How His Intimate Stage Play ‘Ink’ Became A “Punky And Loud” Danny Boyle Movie | https://deadline.com/2026/12/ink-writer-james-graham-interview-1237235054/
+- news | Deadline | 2026-12-24 | L.A. Lakers Sued By Charter Communications In Fight Over TV Network Spectrum SportsNet | https://deadline.com/2026/12/los-angeles-lakers-charter-spectrum-sportsnet-lawsuit-bob-iger-1237258086/
+- news | Deadline | 2026-12-24 | NFL Holiday TV Schedule: Where To Watch All The Christmas Day Games | https://deadline.com/2026/12/nfl-christmas-games-tv-schedule-1237257019/
+- news | Deadline | 2026-12-24 | ‘Doomsday’ Tying With ‘Brand New Day’ As Fastest To Half Billion At Domestic Box Office | https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127/
+- news | Deadline | 2026-12-24 | Christina Ochoa Signs With Atlas Artists | https://deadline.com/2026/12/christina-ochoa-atlas-artists-1237253174/
+- news | Deadline | 2026-12-24 | ‘The Gilded Age’ Courts Another Series Viewership High For Season 4 Finale | https://deadline.com/2026/12/the-gilded-age-season-4-finale-viewership-hbo-1237258147/
+- news | Deadline | 2026-12-24 | ‘The Traitors’ Season 5 Premiere & Ariana Grande ‘Eternal Sunshine’ Concert Film Get NBC Airings; ‘Reggie Dinkins’ Dates Season 2 Finale | https://deadline.com/2026/12/the-traitors-s5-ariana-grande-concert-film-nbc-peacock-1237258135/
+- news | Deadline | 2026-12-24 | Felicia Day’s ‘The Guild: Ren Faire’d’ Feature Film Brings Web Series Original Cast Back Together | https://deadline.com/2026/12/felicia-day-the-guild-movie-1237258156/
+- news | Digiday | 2026-12-24 | TikTok Shop looks back on 2026 and sees creators everywhere | https://digiday.com/marketing/tiktok-shop-looks-back-on-2026-and-sees-creators-everywhere/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Podnews | 2026-12-24 | The 95 independents who built podcasting | https://podnews.net/update/95-independents-podcasting
+- news | The Ankler | 2026-12-24 | 🎧 Harry Potter TV: The New HBO Faces Its Biggest Test | https://theankler.com/harry-potter-tv-the-new-hbo-faces-its-biggest-test/
+- news | TheWrap | 2026-12-24 | The 12 Best Deaths in the MCU, Ranked | https://www.thewrap.com/creative-content/movies/mcu-best-deaths-ranked/
+- news | TheWrap | 2026-12-24 | ‘The Gilded Age’ Season 4 Finale Hits Another Series High With 5.4 Million Viewers | https://www.thewrap.com/media-platforms/tv/the-gilded-age-season-4-episode-8-ratings-series-high-viewership/
+- news | TheWrap | 2026-12-24 | 17 Award Contenders You Can Stream During the Holiday Break | https://www.thewrap.com/industry-news/awards/2027-oscar-awards-contenders-streaming-now/
+- news | TheWrap | 2026-12-24 | ‘Friday the 13th’ Rights Holder Sues Paramount Over $77 Million in Alleged Withheld Revenue | https://www.thewrap.com/industry-news/public-policy-legal/friday-the-13th-paramount-profits-lawsuit/
+- news | TheWrap | 2026-12-24 | Here Are All the Songs in ‘Emily in Paris’ Season 6 | https://www.thewrap.com/creative-content/tv-shows/emily-in-paris-season-6-soundtrack-songs-list/
+- news | TheWrap | 2026-12-24 | ‘Harry Potter’ Release Schedule: When Do New Episodes of the HBO Show Come Out? | https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-episode-release-schedule/
+- news | TheWrap | 2026-12-24 | Abdul El-Sayed Slams Wall Street Journal Over ‘Libel’ Op-Ed, Demands Retraction | https://www.thewrap.com/culture-lifestyle/culture/abdul-el-sayed-slams-wall-street-journal-over-op-ed-demands-retraction/
+- news | TheWrap | 2026-12-24 | All of Netflix’s 2026 Christmas Movies, Ranked | https://www.thewrap.com/creative-content/movies/netflix-christmas-movies-2026-ranked/
+- news | TheWrap | 2026-12-24 | ‘Emily in Paris’ Creator Darren Star Unpacks That Series Finale, Possibility for a Movie | https://www.thewrap.com/creative-content/tv-shows/emily-in-paris-season-6-netflix-series-finale-darren-star-interview/
+- news | TheWrap | 2026-12-24 | Charter Sues LA Lakers, Seeks ‘No Liability’ Ruling Over $200 Million Spectrum SportsNet Deal | https://www.thewrap.com/media-platforms/tv/spectrum-sportsnet-charter-sues-la-lakers-tv-rights-deal/

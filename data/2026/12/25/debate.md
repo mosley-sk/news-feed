@@ -1,0 +1,37 @@
+# debate — 2026-12-25 (Tokyo) — 34 items
+# kind | source | published | title | link
+
+- news | City Journal | 2026-12-24 | Senator Blumenthal Blunders His Way on Gun Control | https://www.city-journal.org/article/supreme-court-gun-case-khaya-v-cook-county
+- news | City Journal | 2026-12-24 | Christmas Is the Meaning of Your Life | https://www.city-journal.org/article/christmas-jesus-life-meaning
+- news | Compact | 2026-12-24 | How Sherlock Holmes Saved Christmas | https://www.compactmag.com/article/how-sherlock-holmes-saved-christmas/
+- news | Jacobin | 2026-12-24 | When Christmas Carols Were Class War | https://jacobin.com/2026/12/christmas-carols-wassailing-peasants-wealth
+- news | Jacobin | 2026-12-24 | The Specter Haunting Scrooge | https://jacobin.com/2026/12/scrooge-christmas-dickens-engels-labor
+- news | Mother Jones via Google News | 2026-12-24 | Ford’s CEO Loved His Chinese EV. You Can’t Have One. - Mother Jones | https://news.google.com/rss/articles/CBMimgFBVV95cUxPOHNJVkZfdk0tRVBPWnY2TEdiWkdJVjFrd1FWNFAtM2k4X0hoS3czZUF2VzRBZ1J3RU5TMkFnUTRWQVBxSk5hbXl3czlzSFhsOUhpVHdNZEE5ZnFkMDk4QUR0SDFud2ZLNmhhaU5qS1l0bnhCY2VMN3pESUlQNUJYdU0wWWNzT2c4azc4dUlGVTA5RW9NdklBNUV3?oc=5
+- news | Mother Jones via Google News | 2026-12-24 | Hero of 2026: Libby the Library App - Mother Jones | https://news.google.com/rss/articles/CBMihwFBVV95cUxNd1ZnS0hSQXNseFdPeWlNRUVMaUdqVHNELVBnZHRlTkZPZ1J1VkI1MkpKXzkxV1hib3BMSTBZc2pCWDJ2dW1YdXhpeERrVlhlRFZ0S3lQU3JWUHc1dHZNblpfc0daa01Kc1ZWRE5aRUlxWEo3YTFpZF83endyaGRobEFZaGRaMzA?oc=5
+- news | Mother Jones via Google News | 2026-12-24 | - Mother Jones | https://news.google.com/rss/articles/CBMiiAFBVV95cUxONHZWczE0TDMzU0NDSE9ldC1lR2JkTHJQamExRzhEcFpTb1RJZjFib2lwdVRENEo0NEx5TmVqLTVUc0NhemtwRFFoR09ORng3RklLYjlQSFhPc3ZabnJLMU0xekZVSjg0NVpGR3dOU1puM0VsLTl6Yi1zSmlydDNaZG8zOW1XNlM5?oc=5
+- news | National Review via Google News | 2026-12-23 | Trump Is the Reason the Administration Got on the Wrong Side of the China Trade Issue - National Review | https://news.google.com/rss/articles/CBMiwAFBVV95cUxQam9KQVEzMUVhRlJnOC1GOWZoZ1FzSUk0cWFlQjFNZDlrTkdtdmhEUWh0UzBPZGlPdjdteTdPcUdZZUo5RWZwaGptZkJPT3hpQldra21LRVlPLXRuMkpSNkNTdENxUnpzMlhZV3NsMXVRaEMzd3VRcUNuYW5JQUpTTGxlWEc0SHlYR0J1ZDNTbjFQeXJEUkRnTnplNkRMbDF4OHRBNkhpd0U2Nkt4YzN6ZFhxWFBlY3JNYjlhekE5bUU?oc=5
+- news | National Review via Google News | 2026-12-24 | The Risks of Trump Pursuing Military Regime Change in Cuba - National Review | https://news.google.com/rss/articles/CBMib0FVX3lxTE1tNVdsaE9SWlBIMXRyZldDUlJRZllIVHJxdnBXeEdLb2lIZVdZeUo1VzREakh5NEM4Y190eElFNUxFR2lBMjRmeEk1cnY4Tk1vOG5nMGVWNmozN0lfQzVraDRXUmduWDYwcXdUWUJFOA?oc=5
+- news | National Review via Google News | 2026-12-24 | NASA’s Budget Should Prioritize Moon and Mars Exploration - National Review | https://news.google.com/rss/articles/CBMijwFBVV95cUxOdmZjUFQzUEd5Z1dpTllXaFkyMmlmR1Vpc2RLSlBPN3V5bXNTc0VaYkRuRXg5ME5aRzFvSUJWZDN6WDVCX3pDZnRvdzBRUTN1bU5RWk1VM3o1S1cyazkxYnBRV2xhMW4yWUdrNnBpRm9VVlJ2LU5lWDlMQk9hOE1mcXVhMDNMUlVraUFOb0laQQ?oc=5
+- news | National Review via Google News | 2026-12-24 | Europe’s Regulators Threaten American Capital Markets - National Review | https://news.google.com/rss/articles/CBMilwFBVV95cUxPS1RwMnpud2FsYVkzOURFdGRQdlB0THBHSVZVTEJ1Wkk4dmVYdkJhdWcwSEphT3kxcElYOVdRY0FUSzlkMXMyQW5lNC1zcW9fbWdKVnkzLVBSdzlld2NBb1BIdDNTSWtZTDQtd3VYWVZCajJGbEpWeUsyZ1VWclVjMGptUjNZN2poR0dTcWw1R04tOWNSOUxB?oc=5
+- news | Reason | 2026-12-24 | Open Thread | https://reason.com/volokh/2026/12/24/open-thread-428/
+- news | Reason | 2026-12-24 | Brickbat: Professional Perks | https://reason.com/2026/12/24/brickbat-professional-perks/
+- news | Reason | 2026-12-24 | Today in Supreme Court History: December 24, 1798 | https://reason.com/volokh/2026/12/24/today-in-supreme-court-history-december-24-1798-8/
+- news | Reason | 2026-12-24 | 88 Senators Just Voted To Worsen America's Debt Crisis | https://reason.com/2026/12/24/88-senators-just-voted-to-worsen-americas-debt-crisis/
+- news | Reason | 2026-12-24 | More Americans Will Be Able To Use Plug-In Solar Panels in 2027 | https://reason.com/2026/12/24/more-americans-will-be-able-to-use-plug-in-solar-panels-in-2027/
+- news | Reason | 2026-12-24 | Mass. High Court Discusses Restrictions on Citizen Speech at Town Board Meetings | https://reason.com/volokh/2026/12/24/mass-high-court-discusses-restrictions-on-citizen-speech-at-town-board-meetings/
+- news | Reason | 2026-12-24 | AmFest Showed the Conservative Movement Is a Flailing Franchise | https://reason.com/2026/12/24/amfest-showed-the-conservative-movement-is-a-flailing-franchise/
+- news | Reason | 2026-12-24 | The Environmental Benefits of Electrification -- Brazil Edition | https://reason.com/volokh/2026/12/24/the-environmental-benefits-of-electrification-brazil-edition/
+- news | The Advocate | 2026-12-24 | Federal judge lets lawsuit over Maryland school district’s gender identity policies proceed | https://www.advocate.com/maryland-anne-arundel-school-transgender
+- news | The Advocate | 2026-12-24 | Trans women are facing estrogen access issues. Enter… Mark Cuban? | https://www.advocate.com/news/mark-cuban-estradiol-shortage
+- news | The Advocate | 2026-12-24 | Nancy Mace compliments trans journalist's makeup, misgenders her in same tirade | https://www.advocate.com/politics/national/nancy-mace-compliment-makeup-trans
+- news | The Dispatch | 2026-12-24 | Live From Houston: Football, Originalism, and Expanding the Supreme Court | https://thedispatch.com/podcast/advisoryopinions/live-from-houston-football-originalism-and-expanding-the-supreme-court/
+- news | The Dispatch | 2026-12-24 | The GOP Can’t Win by Pandering to the Far Right | https://thedispatch.com/newsletter/gfile/tucker-carlson-tpusa-vance-republicans/
+- news | The Free Press | 2026-12-24 | Matt Taibbi on J.D. Vance vs. the Groypers. Why Christmas Is the Most American Holiday. Plus. . . | https://www.thefp.com/p/matt-taibbi-on-jd-vance-vs-the-groypers
+- news | The Free Press | 2026-12-24 | Tough Love: My Stepmom Did Something Online I Can’t Forgive | https://www.thefp.com/p/tough-love-my-stepmom-did-something
+- news | The Nation | 2026-12-24 | A Carol for the Working Class | https://www.thenation.com/article/society/scrooge-unions-billionaires/
+- news | The Nation | 2026-12-24 | The Drinker | https://www.thenation.com/article/politics/the-drinker/
+- news | The New Republic | 2026-12-24 | The Democrats’ Biggest, Sorest Loser of 2026 | https://newrepublic.com/article/219246/haley-stevens-loser-year-2026
+- news | The New Republic | 2026-12-24 | Kathy Hochul Is a Surprising Model for Democratic Governance | https://newrepublic.com/article/219242/kathy-hochul-governor-year-coalition-politics
+- news | Vox | 2026-12-24 | 10 things America actually got right this year | https://www.vox.com/future-perfect/515589/good-news-2026-america-infrastructure-wildlife-crossing-clean-energy
+- news | Vox | 2026-12-24 | What comes after the Impossible Burger? | https://www.vox.com/future-perfect/512108/plant-based-protein-futures
+- news | Vox | 2026-12-24 | Advent, explained | https://www.vox.com/culture/21805198/advent-explained-wreath-calendar-season-nazi-christmas-catholic

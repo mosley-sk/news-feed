@@ -1,0 +1,40 @@
+# science — 2026-12-25 (Tokyo) — 37 items
+# kind | source | published | title | link
+
+- institute | MIT News (research) | 2026-12-24 | MIT engineers turn plastic waste into food ingredients | https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224
+- institute | MIT News (research) | 2026-12-24 | Surfacing the hidden architecture of synapses | https://news.mit.edu/2026/surfacing-hidden-architecture-synapses-1224
+- news | New Scientist | 2026-12-24 | We’ll soon find out if banning social media boosts children’s mental health | https://www.newscientist.com/article/2602885-well-soon-find-out-if-banning-social-media-boosts-childrens-mental-health/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-24 | We finally know which neurons trigger the release of breast milk | https://www.newscientist.com/article/2606104-we-finally-know-which-neurons-trigger-the-release-of-breast-milk/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | Phys.org | 2026-12-24 | An unlikely transformation: Turning plastic waste into food ingredients | https://phys.org/news/2026-12-plastic-food-ingredients.html
+- news | Phys.org | 2026-12-24 | Manufactured sponge traps microplastics and uses sunlight to clean them for recycling | https://phys.org/news/2026-12-sponge-microplastics-sunlight-recycling.html
+- news | Phys.org | 2026-12-24 | A new way to read risk signals when energy markets are in turmoil | https://phys.org/news/2026-12-energy-turmoil.html
+- news | Phys.org | 2026-12-24 | New annealing method enables low-loss scaling of perovskite solar modules | https://phys.org/news/2026-12-annealing-method-enables-loss-scaling.html
+- news | Phys.org | 2026-12-24 | Gallium oxide detector achieves improved energy resolution | https://phys.org/news/2026-12-gallium-oxide-detector-energy-resolution.html
+- news | Phys.org | 2026-12-24 | Age beats rank as a predictor of mating success in Guinea baboons | https://phys.org/news/2026-12-age-predictor-success-guinea-baboons.html
+- news | Phys.org | 2026-12-24 | Looking to the stars, researchers use AI to decipher ancient Babylonian Astronomical Diaries | https://phys.org/news/2026-12-stars-ai-decipher-ancient-babylonian.html
+- news | Phys.org | 2026-12-24 | X-rays capture first atomic snapshot of key methane-making enzyme in its active state | https://phys.org/news/2026-12-rays-capture-atomic-snapshot-key.html
+- news | Phys.org | 2026-12-24 | Experts call for proactive action on aging levees | https://phys.org/news/2026-12-experts-proactive-action-aging-levees.html
+- news | Phys.org | 2026-12-24 | What makes human brain plasticity and maturation unique? | https://phys.org/news/2026-12-human-brain-plasticity-maturation-unique.html
+- news | Phys.org | 2026-12-24 | Robotic swimming model reveals strengths and limitations of fluid flow simulations | https://phys.org/news/2026-12-robotic-reveals-strengths-limitations-fluid.html
+- news | Phys.org | 2026-12-24 | China's delayed uncrewed moon mission scheduled for 2027 | https://phys.org/news/2026-12-china-delayed-uncrewed-moon-mission.html
+- news | Phys.org | 2026-12-24 | Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter study suggests | https://phys.org/news/2026-12-baryon-piece-cosmic-antihelium-puzzle.html
+- news | Phys.org | 2026-12-24 | Researchers calculate how flying-focus laser pulses can increase gamma-ray yield | https://phys.org/news/2026-12-flying-focus-laser-pulses-gamma.html
+- news | Phys.org | 2026-12-24 | Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere | https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html
+- news | Phys.org | 2026-12-24 | Mosquitoes that don't bite humans reveal a smaller hearing gap between males and females | https://phys.org/news/2026-12-mosquitoes-dont-humans-reveal-smaller.html
+- news | Phys.org | 2026-12-24 | Bacteria can share defenses against viruses, a potential hurdle for phage therapy | https://phys.org/news/2026-12-bacteria-defenses-viruses-potential-hurdle.html
+- news | Phys.org | 2026-12-24 | Model screens CO₂ storage scenarios faster than full-physics simulations | https://phys.org/news/2026-12-screens-storage-scenarios-faster-full.html
+- news | Phys.org | 2026-12-24 | Ultrastrong fields reveal a fractional magnetization plateau in a kagome quantum magnet | https://phys.org/news/2026-12-ultrastrong-fields-reveal-fractional-magnetization.html
+- news | Phys.org | 2026-12-24 | Wider pay gaps within unions can weaken their ability to collectively bargain | https://phys.org/news/2026-12-wider-pay-gaps-unions-weaken.html
+- news | Phys.org | 2026-12-24 | Molecular shape helps sensor tell similar gas molecules apart | https://phys.org/news/2026-12-molecular-sensor-similar-gas-molecules.html
+- news | Phys.org | 2026-12-24 | Astronauts make Christmas Eve spacewalk to replace ISS cooling pump | https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html
+- news | Phys.org | 2026-12-24 | Changing laser color redirects electrons from a single molecule without moving the beam | https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html
+- news | Phys.org | 2026-12-24 | Why do some mammals have vertical pupils? A study of over 700 species challenges old explanations | https://phys.org/news/2026-12-mammals-vertical-pupils-species-explanations.html
+- news | Phys.org | 2026-12-24 | How a parasite rewrites the rules of protein production | https://phys.org/news/2026-12-parasite-rewrites-protein-production.html
+- news | Phys.org | 2026-12-24 | Europe's love‑hate relationship with foie gras and why it's still on the Christmas menu | https://phys.org/news/2026-12-europe-lovehate-relationship-foie-gras.html
+- news | Phys.org | 2026-12-24 | Custom protein scaffolds guide crystal growth with atomic precision | https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html
+- news | Science (news) | 2026-12-24 | The closest known relative of dinosaurs was a fierce nighttime hunter | https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter
+- news | ScienceDaily top science | 2026-12-24 | Stanford scientists discover a surprising way to reverse memory loss through the gut | https://www.sciencedaily.com/releases/2026/12/261218221310.htm
+- news | ScienceDaily top science | 2026-12-24 | Scientists discover a surprisingly human trait in baboons | https://www.sciencedaily.com/releases/2026/12/261222065115.htm
+- news | ScienceDaily top science | 2026-12-24 | Just 5 minutes with AI changed nearly 1 in 3 people’s minds | https://www.sciencedaily.com/releases/2026/12/261223070758.htm
+- news | ScienceDaily top science | 2026-12-24 | UNESCO warns that a Mediterranean tsunami is inevitable | https://www.sciencedaily.com/releases/2026/12/261221073211.htm
+- news | ScienceDaily top technology | 2026-12-24 | Tiny laser-powered whirlpools could revolutionize how we see cells | https://www.sciencedaily.com/releases/2026/12/261211205707.htm

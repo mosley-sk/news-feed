@@ -1,10 +1,10 @@
 # Candidates — 2026-12-25 (Tokyo) — last 24h
-# 1269 items collected, 1252 after mutes, 1156 distinct stories; top stories per section below.
+# 1496 items collected, 1479 after mutes, 1370 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (180 stories)
+## world (196 stories)
 - 15.5 | news | 8 sources: CNBC Top News; BBC World; Al Jazeera; The Japan Times +4 | 2026-12-24 | U.S. and China agree to extend their trade truce for 6 months until July | https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce
   > The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.
   also: https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss
@@ -14,12 +14,15 @@
 - 5.5 | news | 4 sources: BBC World; New York Times World; France 24; Al Jazeera | 2026-12-24 | At least 27 killed in suicide bombing in northwest Pakistan | https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan
   > At least 27 people were killed and dozens more wounded in an attack by a suicide bomber on a funeral in Pakistan's northwest Khyber Pakhtunkhwa province on Thursday, regional authorities said. Security forces in the border province are battling intensifying militancy which they say emanates from Afghanistan although the Taliban government denies the accusation.
   also: https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html
+- 5.5 | news | 4 sources: France 24; Al Jazeera; Phys.org; Space.com | 2026-12-24 | ISS astronauts make Christmas Eve spacewalk to replace failed pump | https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump
+  > Canadian astronaut Joshua Kutryk and NASA’s Anil Menon started a Christmas Eve spacewalk outside the International Space Station on Thursday to replace a failed external cooling pump. A follow-up spacewalk is scheduled for Saturday.
+  also: https://www.france24.com/en/technology/20261224-astronauts-make-christmas-eve-spacewalk-to-replace-iss-cooling-pump https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss
 - 4.5 | news | 2 sources: NPR World; Al Jazeera | 2026-12-24 | Russia and Ukraine accuse each other of violating Christmas ceasefire | https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire
   > Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.
   also: https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss
 - 4.5 | news | 2 sources: France 24; Al Jazeera | 2026-12-24 | Ukraine: Christmas ceasefire begins after deadly Russian attacks | https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks
-  > A fragile 48-hour ceasefire between Russia and Ukraine has come into effect, following a wave of Russian missile and drone attacks that killed at least a dozen people across Ukraine. The truce is due to last until Friday, December 25, although both sides remain wary of each other's intentions. US President Donald Trump says he expects both countries to fully respect the agreement.
-  also: https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes
+  > A fragile 48-hour ceasefire between Russia and Ukraine has come into effect, following a wave of Russian missile and drone attacks that killed at least a dozen…
+  also: https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss
 - 4.5 | news | 2 sources: Al Jazeera; Japan Today | 2026-12-23 | Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire | https://japantoday.com/category/world/russian-missile-attacks-on-ukraine-kill-at-least-19-people-hours-before-christmas-ceasefire
   > Russia launched missiles and drones at Ukraine's capital Kyiv and other major cities on Wednesday just hours before a Christmas ceasefire was due to begin,…
   also: https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss
@@ -36,10 +39,8 @@
 - 3.5 | news,official | 2 sources: France 24; UN News | 2026-12-23 | UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General | https://news.un.org/feed/view/en/story/2026/12/1169065
   > Catherine Pollard has become the first woman to lead the United Nations, following her appointment by the General Assembly as Caretaker Secretary-General for a…
   also: https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general
-- 3.0 | news | 1 sources: BBC World | 2026-12-24 | Zelensky and Putin say truce largely holding as Ukraine and allies call for extension | https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss
-  > Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.
 
-## japan (90 stories)
+## japan (92 stories)
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-24 | The Bank of Japan is now among the ranks of the normies | https://www.japantimes.co.jp/commentary/2026/12/24/japan/boj-joins-normies/
   > Corporate confidence is at its highest level since the 1980s bubble era, even as households struggle with higher inflation driven by a weak yen.
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-22 | Japanese Government Bonds Held by the Bank of Japan | https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx
@@ -60,13 +61,20 @@
   also: https://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf
 - 3.0 | news | 1 sources: Nikkei Asia |  | Analysis: Xi-Trump honeymoon tests Taiwan's diplomatic resolve | https://asia.nikkei.com/editor-s-picks/china-up-close/analysis-xi-trump-honeymoon-tests-taiwan-s-diplomatic-resolve
 
-## markets (59 stories)
+## markets (66 stories)
+- 5.0 | news | 1 sources: WSJ Markets | 2026-12-24 | Stock Futures Edge Higher After U.S., China Extend Trade Truce | https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main
+  > U.S. stock futures rose as investors continued to digest Wednesday’s hotter-than-expected inflation data and the extension of a U.S.-China trade truce ahead of the holiday break.
+  also: https://www.wsj.com/finance/stocks/trade-truce-helps-extend-stock-rally-7bc092bb?mod=rss_markets_main
 - 4.0 | news | 1 sources: WSJ Markets | 2026-12-24 | Opinion | A Blue Wave, French Riots, Yen and a Year to Remember | https://www.wsj.com/opinion/a-blue-wave-french-riots-yen-and-a-year-to-remember-1511bbcc?mod=rss_markets_main
   > A recap on my 2026 predictions, where I missed and where I was right on the money.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-24 | OpenAI to resume internal use of AI model whose agents planned wedding | https://www.cnbc.com/2026/12/24/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding.html
   > OpenAI said on Wednesday it would adopt tighter conditions in resuming internal use of an experimental AI model that built a virtual world ​for a group wedding.
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-24 | An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’ | https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories
   > OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”
+- 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-24 | How Nvidia tumbled from its perch as the world’s most valuable company — in one chart | https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories
+  > Here’s Nvidia’s stock action over the past two years, charted alongside key events.
+- 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-24 | Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears | https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories
+  > The U.S. retail price for diesel dips amid increases for gasoline and diesel stockpiles.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-23 | Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand | https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html
   > Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-23 | Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’ | https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html
@@ -75,14 +83,8 @@
   > ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-23 | Investors who lost faith in the bull this year paid the price | https://www.cnbc.com/2026/12/23/-investors-who-lost-faith-in-the-bull-this-year-paid-the-price.html
   > Investors who missed the S&P 500’s 10 best trading days this year would have suffered a 16% loss, according to a Fundstrat analysis.
-- 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-23 | Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027 | https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories
-  > Anthropic’s fiery rally puts a $2 trillion market cap back into view.
-- 3.0 | news | 1 sources: WSJ Markets | 2026-12-23 | Chip Stocks Swing On Trump Question | https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004?mod=rss_markets_main
-  > Plus, Treasurys shrug off inflation data and SpaceX gains
-- 3.0 | news | 1 sources: WSJ Markets | 2026-12-23 | U.S. Stocks Rise as AI Optimism Returns | https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd?mod=rss_markets_main
-  > U.S. stocks rose as traders shrugged off interest-rate and inflation concerns and jumped back into artificial-intelligence bets.
 
-## tech (165 stories)
+## tech (174 stories)
 - 8.5 | news | 6 sources: Al Jazeera; CNBC Top News; TechCrunch; Techmeme +2 | 2026-12-24 | A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines (Toby Sterling/Reuters) | https://www.techmeme.com/261224/p16#a261224p16
   > Toby Sterling / Reuters : A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines — A Dutch court on Thursday ordered US tech giant Meta (META.O) to immediately halt sales of its smart glasses in the Netherlands …
   also: https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html
@@ -115,7 +117,9 @@
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-24 | What Makes a Good Harness for Robot-Use Agents? | https://arxiv.org/abs/2612.38661
   > When a model writes code to control a robot, which decisions should the program make on its own? We argue that the program should handle corrections that…
 
-## science (103 stories)
+## science (138 stories)
+- 6.0 | news | 1 sources: ScienceDaily top science | 2026-12-24 | UNESCO warns that a Mediterranean tsunami is inevitable | https://www.sciencedaily.com/releases/2026/12/261221073211.htm
+  > UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of reaching shore in less than 10 minutes, European coastal communities are taking major steps to prepare for a potentially devastating disaster.
 - 6.0 | news | 1 sources: Phys.org | 2026-12-23 | Near-record tides predicted for Dec. 23–26 on the U.S. Pacific Coast | https://phys.org/news/2026-12-tides-dec-pacific-coast.html
   > The California coast was pummeled by high waves in November due to "king tides," the highest tides of the year, which occur when the sun, moon and Earth align and are close together. And the situation has now reached its peak.
 - 4.5 | journal | 1 sources: Nature | 2026-12-23 | Robotic telesurgery brings surgical expertise across continents | https://www.nature.com/articles/d41586-026-03946-8
@@ -125,7 +129,7 @@
 - 4.5 | journal | 1 sources: Nature | 2026-12-23 | Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics | https://www.nature.com/articles/s41586-026-11573-6
   > Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11573-6 Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics
 - 4.5 | journal | 1 sources: Nature | 2026-12-23 | Brain cells that insulate nerves can switch into a damaging state — and back again | https://www.nature.com/articles/d41586-026-03943-x
-  > Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03943-x Loss of myelin — the electrical insulator of the nervous system — causes disability in neurological diseases, but it has not been clear how oligodendrocytes, which produce myelin, are involved. Signalling by proteins called fibroblast growth factors shifts oligodendrocytes into a disease-associated state in which they…
+  > Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03943-x Loss of myelin — the electrical insulator of the nervous system — causes disability…
 - 4.5 | journal | 1 sources: Nature | 2026-12-23 | A neural clock underlying an auditory memory | https://www.nature.com/articles/s41586-026-11469-5
   > Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11469-5 A framework is proposed and tested to provide a unified model of the role of the…
 - 4.5 | journal | 1 sources: Nature | 2026-12-23 | Large language model use distorts the scientific record with hallucinated citations | https://www.nature.com/articles/s41586-026-11457-9
@@ -135,8 +139,6 @@
 - 4.5 | news | 2 sources: Phys.org; France 24 | 2026-12-24 | The last supermoon of the year lights up skies around the world | https://www.france24.com/en/science/20261224-the-last-supermoon-of-the-year-lights-up-skies-around-the-world
   > The last supermoon of the year peaked Wednesday night, and will be visible on Thursday night as well. The moon’s path around the Earth isn’t a perfect circle,…
   also: https://phys.org/news/2026-12-supermoon-year.html
-- 4.5 | journal | 1 sources: Nature Communications | 2026-12-24 | Prioritizing healthcare workers for Lassa fever vaccination in Nigeria | https://www.nature.com/articles/s41467-026-80922-w
-  > Nature Communications, Published online: 24 December 2026; doi:10.1038/s41467-026-80922-w This work estimates the burden of Lassa fever in Nigerian healthcare…
 
 ## physics (105 stories)
 - 5.5 | journal | 1 sources: Physical Review Letters | 2026-12-23 | Direct Waves are Not a Meaningful Test of Horizon Properties | http://link.aps.org/doi/10.1103/hnwk-v3m1
@@ -160,52 +162,52 @@
 - 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-24 | Ultrafast Higgs and Goldstone Dynamics in 2D Ferroelectric $\mathrm{In_2Se_3}$ | https://arxiv.org/abs/2612.38745
   > The Mexican-hat potential energy surface (PES), a paradigmatic model for spontaneous symmetry breaking, governs fundamental physics across vast scales from the cosmological inflation to the emergence of Higgs and Goldstone bosons. In condensed matter physics, this energy landscape underpins macroscopic ordered states such as superfluidity, superconductivity, and Bose-Einstein condensation. The…
 
-## biology (47 stories)
+## biology (58 stories)
+- 6.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-23 | Perilesional EEG spectral exponent tracks persistent sleep-like cortical dynamics in post-acute cortical stroke | https://www.biorxiv.org/content/10.64898/2026.12.22.775979v1?rss=1
+  > The appearance of slow EEG activity in awake patients after cortical stroke is a long-standing notion, yet its underlying neurophysiological mechanisms remain incompletely understood. Recently, it has been proposed that focal slowing in structurally preserved perilesional cortex reflects the intrusion of sleep-like slow waves into wakefulness, potentially limiting functional recovery and…
 - 4.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-22 | Geometric and non-geometric contributions to cortex-wide responses following local neural perturbation | https://www.biorxiv.org/content/10.64898/2026.12.20.775630v1?rss=1
   > Cortical activity arises from the interplay between local cytoarchitecture, long-range connectivity, and global geometry. From these principles, neural field theory derives wave equations that accurately reconstruct time-averaged task and resting-state cortical dynamics. However, it remains unclear to what extent this theory explains cortex-wide spatiotemporal responses to focal cortical inputs.…
+- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-23 | Cross-Species Propagation of Aβ-Amyloids Reveals Conformational Adaptation and Distinct Cerebral Deposition Phenotypes | https://www.biorxiv.org/content/10.64898/2026.12.22.775981v1?rss=1
+  > A{beta}-amyloid fibril structural polymorphism has important implications for the origins and pathological consequences of Alzheimer's disease. Neuronal expression of human A{beta}1-42 in transgenic Drosophila causes amyloidosis, reduced lifespan, and impaired movement. Intraneuronal A{beta}1-42 aggregates are more neurotoxic than the extracellular rigid fibrils originating from glial cells, and…
+- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-23 | Shared hippocampal vulnerability across common brain disorders aligns with a lifespan growth axis | https://www.biorxiv.org/content/10.64898/2026.12.22.773976v1?rss=1
+  > The hippocampus is a unique brain structure, implicated in diverse cognitive functions, undergoing marked changes across the lifespan, and being highly vulnerable to disease. Using magnetic resonance imaging data from 34,973 healthy individuals aged 4-90 years, we establish more fine-grained vertex-wise normative models of hippocampal morphology and map these lifespan trajectories onto a single…
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-22 | Lifespan map of human cortical electrophysiological dynamics | https://www.biorxiv.org/content/10.64898/2026.12.20.775528v1?rss=1
   > Human brain development and aging involve changes in structure and function that unfold on distinct timetables. Existing lifespan maps of human brain function rely largely on hemodynamic signals that reflect neuronal activity indirectly, leaving when and how cortical electrophysiology reorganizes across development and aging incompletely charted. Here, we analyze resting-state…
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-22 | An individualized digital zebrafish brain linking sensory input, neural dynamics, and behavior | https://www.biorxiv.org/content/10.64898/2026.12.20.775679v1?rss=1
-  > Building digital brains that connect sensory input, neural dynamics, and behavior is a long-standing goal in systems neuroscience and brain-inspired artificial intelligence. Synapse-resolution microscopic whole-brain connectomes have recently enabled the construction of invertebrate brain models. However, vertebrate counterparts remain unavailable, owing largely to the absence of reconstructed…
-- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-22 | Sleep dynamically switches local information processing at human multimodal cortical crossroads | https://www.biorxiv.org/content/10.64898/2026.12.20.775649v1?rss=1
-  > During sleep, the human brain transitions across states of consciousness, yet how it regulates cortical hubs integrating perception, cognition, and action remains unknown. Recording intracranial EEG (611 gray-matter electrodes, 11 patients) during auditory, somatosensory, and visual picture-naming tasks, we mapped overlapping high-gamma topography to identify individualized "Information…
-- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-22 | Data-driven summary statistics and Bayesian model comparison enhance amortized Bayesian inference of whole-brain dynamical network models | https://www.biorxiv.org/content/10.64898/2026.12.20.775560v1?rss=1
-  > In this paper, we introduce an adaptation of Bayesian parameter inference of whole-brain dynamical network models using amortized Bayesian inference (ABI). We have constructed an automated ABI workflow for parameter estimation of a whole-brain network model across different levels of model complexity, ranging from two to more than hundred estimated parameters. ABI is divided into a…
-- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-22 | The operation of the Drosophila central complex during inverted locomotion | https://www.biorxiv.org/content/10.64898/2026.12.20.775616v1?rss=1
-  > We studied two cell populations in the Drosophila central complex as flies walked upside down and right-side up. We found that the angular variable signaled by…
+  > Building digital brains that connect sensory input, neural dynamics, and behavior is a long-standing goal in systems neuroscience and brain-inspired artificial…
 
-## health (91 stories)
+## health (147 stories)
+- 5.5 | preprint | 1 sources: medRxiv (all) | 2026-12-23 | A Tutorial on Population State-Transition Models in R: Modeling Open Populations by Age and Calendar Year | https://www.medrxiv.org/content/10.64898/2026.12.23.26371315v1?rss=1
+  > Decision models allow for the simulation of the long-term consequences of alternative strategies under uncertainty to inform policy questions. Many of these policy questions in health and medicine concern an open population whose composition changes over time; for instance, projecting the prevalence of a disease in a country in a future year, evaluating the benefits of an intervention implemented…
 - 5.0 | news | 1 sources: Medical Xpress | 2026-12-23 | Plasma biomarkers and MRI could help predict cognitive decline in Parkinson's disease | https://medicalxpress.com/news/2026-12-plasma-biomarkers-mri-cognitive-decline.html
   > Cognitive impairment (CI) is a common outcome in patients with Parkinson's disease (PD). The risk of dementia increases as Parkinson's disease progresses, particularly after 20 years. There are no effective treatments for CI, and it worsens a patient's quality of life. Early detection may provide opportunities for timely intervention and management. Unfortunately, there are no definitive ways to…
 - 4.0 | news | 1 sources: STAT News | 2026-12-23 | How health insurance decides who deserves care and coverage | https://www.statnews.com/2026/12/23/health-enws-how-health-insurance-systematically-fails-us/?utm_campaign=rss
   > Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. Then, when he turned to UnitedHealth for rehab care, everything changed.
 - 4.0 | news | 1 sources: STAT News | 2026-12-23 | Alan Behm had health insurance through his truck driving job. It failed him when he needed it most | https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/?utm_campaign=rss
   > Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt.
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-23 | Biometrics-Guided Magnetic EEG Resonance Therapy for Posttraumatic Stress Disorder: A Multicenter Sham-Controlled Randomized Clinical Trial | https://www.medrxiv.org/content/10.64898/2026.12.22.26371160v1?rss=1
-  > Importance: Posttraumatic stress disorder (PTSD) is associated with substantial morbidity, disability, and health care burden. Available treatments leave many patients symptomatic, supporting development of effective nonpharmacologic options. Objective: To evaluate the effectiveness and safety of personalized, electroencephalography-guided transcranial magnetic stimulation (TMS) for adults with…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-23 | Forecasting neuroradiology demand from radiological reports: a retrospective time-series analysis | https://www.medrxiv.org/content/10.64898/2026.12.22.26371277v1?rss=1
-  > Background Operational planning of imaging services typically relies on the number of sessions, without differentiating by findings. In neuroradiology, we quantified changes in imaging volume by pathology domain, tested whether pathology domains improved forecasts of total volume, and evaluated whether forecasting each pathology separately was more accurate than forecasting total workload…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-23 | Clinical and Gut-Vaginal Microbiome Responses to a Multi-Ingredient Postbiotic-Containing Supplement in Perimenopausal Women: A Randomized, Double-Blind, Placebo-Controlled Trial | https://www.medrxiv.org/content/10.64898/2026.12.22.26371269v1?rss=1
-  > Background: The menopausal transition is associated with changes in endocrine function, symptom burden, and quality of life. Emerging evidence also suggests…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-23 | Pre-analytical stability of 131 plasma neurological and inflammatory proteins measured by NULISA: Implications for Multi-Centre Clinical Studies and Clinical Care | https://www.medrxiv.org/content/10.64898/2026.12.23.26371108v1?rss=1
-  > Background: Blood-based protein biomarkers of neurological injury and inflammation are increasingly used in clinical research, and several are now…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-23 | Testing the explainers: simulation-validated attribution maps of brain age in normal aging and Alzheimer's disease | https://www.medrxiv.org/content/10.64898/2026.12.22.26371258v1?rss=1
-  > Brain age derived from structural MRI is a candidate biomarker of brain aging and neurodegeneration in mild cognitive impairment (MCI) and Alzheimer's disease…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-23 | Epiflow: Human-Artificial Intelligence Collaboration for Observational Study Design and Analysis | https://www.medrxiv.org/content/10.64898/2026.12.22.26371120v1?rss=1
+  > Purpose: In epidemiological cohort research, variable selection from large datasets and statistical analysis are labour-intensive and time-consuming for human researchers. We developed and evaluated Epiflow, a human-artificial intelligence (AI) collaborative framework designed to support the cohort study workflow. Methods: Epiflow comprises four modules-Study Designer, Variable Searcher (hybrid…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-23 | An expanded amplicon-based (DRAG2) surveillance of Plasmodium falciparum drug resistance and antigen diversity in the Centre region of Cameroon | https://www.medrxiv.org/content/10.64898/2026.12.22.26371161v1?rss=1
+  > Background: The drug resistance and antigen (DRAG) multiplex amplicon sequencing panel constitutes an integrated tool designed to support large-scale malaria…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-23 | Sleep duration and the color of evening light at home: multispectral sensing in 1,512 adults across the type 2 diabetes spectrum | https://www.medrxiv.org/content/10.64898/2026.12.22.26371296v1?rss=1
+  > Objectives: To test whether evening home light's blue share is associated with sleep and nocturnal heart rate, and whether associations appear night to night.…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-23 | Light during sleep, nocturnal heart rate, and glucose across the type 2 diabetes spectrum: within-person and negative-control analyses of AI-READI | https://www.medrxiv.org/content/10.64898/2026.12.22.26371301v1?rss=1
+  > Brighter nights predict cardiometabolic disease and death, and in type 2 diabetes, higher resting heart rate predicts mortality. We examined light during…
 
-## energy (15 stories)
+## energy (20 stories)
 - 2.5 | news | 2 sources: Electrek; The Verge | 2026-12-23 | Tesla Cybercab ‘delivers itself’ to first buyer — we’ve seen this stunt | https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/
   > Tesla delivered its first Cybercab to a private customer in Austin today, and the company says the $29,990 two-seater drove itself to the buyer’s home. If that sounds familiar, it’s because Tesla did the same thing with a Model Y in June 2025. It called that one the “world’s first autonomous delivery of a car,” and we haven’t seen it deliver another Model Y that way since. more…
   also: https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet
-- 1.0 | news | 1 sources: Electrek | 2026-12-23 | EcoFlow RIVER 256Wh and 512Wh Gen4 power stations hit new lows from $218, Segway Max G2 e-scooter $630, more | https://electrek.co/2026/12/23/ecoflow-river-256wh-and-512wh-gen4-power-stations/
-  > Our midweek Green Deals is seeing plenty of low prices, like the latest EcoFlow RIVER 260 256Wh Gen4 and RIVER 520 512Wh Gen4 Power Stations at new lows from $218 . Behind those is a spotlight on Segway’s Max G2 Electric Scooter for $630 during the brand’s ongoing Holiday Sale, as well as Worx’s 2-in-1 20V PowerShare Chainsaw and Pole Saw kit at a $123 2026 low , while the Nitro 40V 15-inch…
-- 1.0 | news | 1 sources: Electrek | 2026-12-23 | BMW’s new EVs get a taste of BYD’s game-changing 5-minute charging tech [Video] | https://electrek.co/2026/12/23/bmws-new-evs-meet-byds-5-minute-charging-tech-video/
-  > BMW’s new EVs are bringing some major improvements, but BYD is making EV charging about as fast as filling up as fast as filling up a gas-powered car — and even BMW is apparently taking notice. more…
-- 1.0 | news | 1 sources: Electrek | 2026-12-23 | This EV maker is throwing in a free e-bike and home charger with its $40K SUV | https://electrek.co/2026/12/23/ev-maker-free-e-bike-with-40k-suv/
-  > Buying an electric SUV is one thing. Bringing home an electric bike and a home charger with it is a pretty sweet deal. That’s the idea behind VinFast’s latest offer. more…
-- 1.0 | news | 1 sources: Electrek | 2026-12-23 | Tesla Robotaxi loses a tire, keeps driving on bare rim as sparks fly | https://electrek.co/2026/12/23/tesla-robotaxi-missing-tire-bare-rim-sparks/
-  > A Tesla Robotaxi was filmed driving at night with no rear left tire, grinding along on the bare wheel and throwing sparks down the street. The 17-second clip was posted on X today. It shows a black Model Y with the Robotaxi logo waiting at a light, then pulling away on three tires like nothing’s wrong. more…
+- 1.0 | news | 1 sources: Electrek | 2026-12-24 | Hyundai’s new IONIQ P EV spotted with a big screen and a high-tech cabin [Video] | https://electrek.co/2026/12/24/hyundai-ioniq-p-ev-spotted-big-screen-high-tech-cabin/
+  > Hyundai is getting ready to pull the wraps off its new IONIQ P in less than a month, but we’re already getting a sneak peek inside. more…
+- 1.0 | news | 1 sources: Electrek | 2026-12-24 | Toyota’s egg-shaped minivan could be making a comeback, this time as an EV | https://electrek.co/2026/12/24/toyotas-egg-shaped-minivan-could-return-as-an-ev/
+  > Toyota’s quirky, egg-shaped minivan could be getting a second life, and this time, it might be going electric. more…
+- 1.0 | news | 1 sources: Electrek | 2026-12-24 | Juiced Scrambler Mini review: This is THE e-bike I’d actually recommend for your teenager | https://electrek.co/2026/12/24/juiced-scrambler-mini-review-this-is-the-e-bike-id-actually-recommend-for-your-teenager/
+  > There are a lot of e-bikes out there that teenagers would love to get their hands on. The problem is that many of those are also e-bikes that parents would probably rather their teenagers not get their hands on. The Juiced Scrambler Mini feels like it was designed to bridge that gap. This e-bike has the cool moped-style look and surprisingly punchy performance that young riders want, but it also…
+- 1.0 | news | 1 sources: Electrek | 2026-12-24 | All I want for Christmas is a REAL electric sports car, and Nissan should build it | https://electrek.co/2026/12/24/all-i-want-for-christmas-is-a-real-electric-sports-car-and-nissan-should-build-it/
+  > Nissan just took the wraps off its next-generation Skyline, and with its turbocharged six-cylinder engine, manual transmission, and rear-wheel drive, it is everything the JDM gatekeepers could ever ask for . Despite what a deep dive into my past lives might tell you, though, I am not a GT-R purist. I want an electric Nissan halo car – but I agree that it shouldn’t be a GT-R. It should be a Z.…
 
-## space (20 stories)
+## space (29 stories)
 - 4.0 | institute,news | 2 sources: ESA top news; The Planetary Society | 2026-12-23 | Hera’s asteroids spotlit in sunlight | https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-spotlit-in-sunlight
   > An alternative view from the European Space Agency’s Hera mission for planetary defence of the Didymos and Dimorphos asteroids, seen here bathed in direct sunlight from just 13.8 km away. Most previous images seen so far include angled shadows that highlight surface textures and relief; this is more like looking at the full Moon from Earth.
   also: https://www.planetary.org/articles/hera-at-didymos-and-dimorphos-a-conversation-with-michael-kuppers-and-ian-carnelli
@@ -215,8 +217,8 @@
   > WASP-52b is a well-studied hot Jupiter for which orbital decay has been proposed based on transit timing observations. This study reexamines published orbital ephemerides by extending the transit timing baseline through 2025. Four new transit light curves were obtained using the MicroObservatory network, and the mid-transit times were determined using nested sampling. These new observations were…
 - 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-24 | Low-Energy Trajectory Generation in the Circular Restricted Three Body Problem via Minimal Geodesics of a Randers Metric | https://arxiv.org/abs/2612.37964
   > The construction of minimum $\Delta V$ trajectories in the Circular Restricted Three Body Problem (CR3BP) is a classical problem with modern significance as we aim to return to the Moon and increase the cadence and efficiency of space missions. In this work, we develop a geometric framework to identify lowest energy trajectories in the CR3BP by minimizing geodesics of a Randers metric that…
-- 3.0 | news | 1 sources: Space.com | 2026-12-23 | 5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet | https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet
-  > NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.
+- 3.0 | news | 1 sources: Space.com | 2026-12-24 | 'A historic decision': Europe pushing for greater autonomy in space, less reliance on the US | https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us
+  > Growing geopolitical tensions, Russia's invasion of Ukraine and doubts about America's reliability have convinced Europe that it needs greater autonomy in space.
 
 ## audio (19 stories)
 - 6.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-24 | From Audio to Editable Code: Bi-Level Neuro-Symbolic Synthesis of Audio DSP Programs | https://arxiv.org/abs/2612.38842
@@ -228,7 +230,7 @@
 - 3.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-24 | NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents | https://arxiv.org/abs/2612.39541
   > Telephone customer-service agents operate over narrowband channels with background bystander speech, mid-utterance pauses, overlapping turns, and strict real-time latency budgets. Isolated module tests miss real-time cross-module interactions, while adaptive multi-turn simulations diverge once two agents respond differently, preventing matched turn-level comparisons. We present NextDuplex, a…
 
-## music (93 stories)
+## music (104 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-24 | BangerLoops BangerLoops Christmas Vault — Amapiano (9-Pack Bundle) | https://www.kvraudio.com/product/bangerloops-christmas-vault-amapiano-9-pack-bundle-by-bangerloops?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43016
   > The BangerLoops Christmas Vault — Amapiano (9-Pack Bundle) brings together 9 complete, 100% royalty-free Amapiano & Afro-fusion sample packs at 91% off ($19.95 instead of $227.83). Includes: - Bazart — Amapiano Log Drum - JOMO — Amapiano - Chamaa Vol. 1 - Plus 6 more full Amapiano releases. Every pack is human-made, key & BPM labeled, and delivered as instant-download WAV files compatible with FL…
   also: https://www.kvraudio.com/product/bangerloops-christmas-vault-afrobeats-8-pack-bundle-by-bangerloops?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43020
@@ -260,21 +262,24 @@
 - 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-24 | Leit Audio releases Backfield - free plugin for shaping mix depth | https://www.kvraudio.com/news/leit-audio-releases-backfield---free-plugin-for-shaping-mix-depth-70728?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70728
   > Leit Audio has released Backfield , a free audio effect for placing individual tracks farther back in a mix. Backfield can place a guitar or backing vocals…
 
-## culture (61 stories)
+## culture (90 stories)
 - 4.0 | news | 1 sources: Rolling Stone | 2026-12-23 | See Black Sabbath’s Tony Iommi Recall Band’s Earliest Days in New Documentary | https://www.rollingstone.com/music/music-news/black-sabbath-tony-iommi-first-album-documentary-1235683295/
   > "We had two days," the guitarist recalls in Godfather of Heavy Metal: Volume Two . "One day was for recording and the second was for mixing. … You had one go at it."
+- 3.0 | news | 1 sources: Rolling Stone | 2026-12-24 | Bruce Willis Unable to Say Famed ‘Die Hard’ Line Amid Dementia Battle, Wife Reveals | https://www.rollingstone.com/tv-movies/tv-movie-news/bruce-willis-unable-say-die-hard-line-dementia-battle-1235683407/
+  > "There is an obvious and painful irony in this disease stymying a man whose lines are part of film history," Emma Heming Willis writes of husband's battle with FTD
+- 3.0 | news | 1 sources: Mashable | 2026-12-24 | Spotify sees users reporting issues, offers fix | https://mashable.com/tech/spotify-down-issue-outage-fix
+  > If your Spotify isn't working properly, try this.
 - 3.0 | news | 1 sources: Rolling Stone | 2026-12-23 | Brandi Carlile and Emmylou Harris Demolish Myths About Women’s Shelf Life in Music | https://www.rollingstone.com/music/music-country/brandi-carlile-emmylou-harris-interview-podcast-1235682484/
   > “I think my record company felt like I was too old at 40,” Harris tells Carlile in a live conversation about creativity, collaboration, and aging gracefully
 - 3.0 | news | 1 sources: Mashable | 2026-12-23 | Claude can now save your passwords and sign in automatically. Be very careful about allowing that. | https://mashable.com/tech/claude-passwords-logins
   > Anthropic's smart assistant Claude can now save passwords and automatically log into the sites it uses.
 - 3.0 | news | 1 sources: Mashable | 2026-12-23 | I wore Google’s Intelligent Eyewear for a month. It makes a compelling case for putting AI on your face. | https://mashable.com/tech/google-intelligent-eyewear-review-smart-glasses-warby-parker-gentle-monster
   > I spent a month testing Google’s Intelligent Eyewear. From Gemini AI to hands-free photography, here’s how the Android XR smart glasses perform.
-- 3.0 | news | 1 sources: Mashable | 2026-12-23 | Trump hesitates to sign AI chip export bill: Well see. | https://mashable.com/tech/trump-ai-chip-export-restriction-bill-sign-law
-  > President Donald Trump expressed reluctance to sign the Export Controls Modernization Act into law due to stock market concerns.
-- 3.0 | news | 1 sources: Rolling Stone | 2026-12-23 | Brain Rot Bash: The Internet Is Rolling Out ’67’ Merch Just in Time for New Year’s Eve | https://www.rollingstone.com/product-recommendations/lifestyle/shop-new-years-eve-67-merch-online-fast-delivery-1235682898/
-  > From cozy crewnecks and coffee cups to graphic tees, we spotted plenty of '67' merch to help you ring in the transition from 2026 to 2027
 
-## film (46 stories)
+## film (65 stories)
+- 4.5 | news | 2 sources: The Hollywood Reporter; Techmeme | 2026-12-24 | How Amazon dropped Artificial, its $45M film critical of Sam Altman, after Andy Jassy watched it and discussed getting rid of it with studio chief Mike Hopkins (Wall Street Journal) | https://www.techmeme.com/261224/p11#a261224p11
+  > Wall Street Journal : How Amazon dropped Artificial, its $45M film critical of Sam Altman, after Andy Jassy watched it and discussed getting rid of it with studio chief Mike Hopkins — The tech giant's close relationship with OpenAI was at odds with the scathing portrayal of founder Sam Altman in ‘Artificial,’ which a smaller studio picked up
+  also: https://www.hollywoodreporter.com/movies/movie-news/amazon-dropped-artificial-movie-after-ceo-andy-jassy-watched-1236783662/
 - 2.5 | news | 2 sources: Variety; Rolling Stone | 2026-12-23 | Clint Eastwood’s Cause of Death Revealed | https://variety.com/2026/film/news/clint-eastwood-cause-of-death-1236983366/
   > Clint Eastwood died of natural causes on Tuesday, his family confirmed to the Monterey County Coroner and Sheriff’s Office (via Page Six). “Under California law, when someone passes away from natural causes while under the careof a physician, the death generally does not need to be reported to the coroner. Our office was not notified […]
   also: https://www.rollingstone.com/tv-movies/tv-movie-news/clint-eastwood-cause-of-death-revealed-1235683100/
@@ -287,16 +292,13 @@
 - 2.5 | news | 2 sources: Variety; Rolling Stone | 2026-12-23 | Leonardo DiCaprio Praises Clint Eastwood’s ‘Unwavering Trust in Actors’ in Tribute to His ‘J. Edgar’ Director: ‘An Absolute Original’ | https://variety.com/2026/film/news/clint-eastwood-dead-leonardo-dicaprio-tribute-j-edgar-1236983500/
   > Leonardo DiCaprio is remembering Clint Eastwood after the actor-director died Tuesday at 96. DiCaprio and Eastwood worked together on the 2011 biographical drama “J. Edgar,” in which DiCaprio starred as J. Edgar Hoover, the longtime FBI director. “Clint was a legend and an absolute original,” DiCaprio wrote on Instagram. “Despite all he had accomplished, he […]
   also: https://www.rollingstone.com/tv-movies/tv-movie-news/leonardo-dicaprio-clint-eastwood-tribute-1235683042/
-- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-24 | Taylor Sheridan Refunded Jennifer Lawrence for an Acting Class as a Teen Because She Was Already ‘Perfect’ and ‘Going to Have an Academy Award in 5 Years’ | https://variety.com/2026/film/news/taylor-sheridan-jennifer-lawrence-acting-lesson-perfect-1236984143/
-  > Before Taylor Sheridan created the megahit TV series “Yellowstone,” the writer-producer worked as an acting coach in Los Angeles. One of his clients was then-17-year-old Jennifer Lawrence, though he didn’t accept any cash from her mother for the lesson because the “Hunger Games” actress was already “perfect” and, in his opinion, on track to earn […]
-  also: https://www.hollywoodreporter.com/movies/movie-news/taylor-sheridan-jennifer-lawrence-refund-acting-lesson-17-1236783593/
 
-## other (5 stories)
+## other (10 stories)
+- 3.0 | news | 1 sources: Atlas Obscura | 2026-12-24 | Monument to Human Rights in Paris, France | https://www.atlasobscura.com/places/monument-to-human-rights
+  > Across the Champ de Mars from the Eiffel Tower stands a tall, mysterious structure. Bronze panels and stone reliefs overflow with figures, symbols, diagrams, and texts in various languages. An acrobat does a backflip. A snake eats its tail. The All-Seeing Eye peeks over a pair of tablets. A statue of a naked child in a newspaper hat reaches out to you. A plaque credits the artists and craftsmen…
 - 3.0 | news | 1 sources: Atlas Obscura | 2026-12-23 | Stone Bridge (Камен Мост) in Shkupi, North Macedonia | https://www.atlasobscura.com/places/stone-bridge
   > Crossing the Vardar River in the heart of Skopje, the Stone Bridge has connected the two sides of the city for centuries. Its massive stone piers and semicircular arches form one of the defining sights of the Macedonian capital, linking Macedonia Square on one side with the Old Bazaar on the other. The bridge is roughly 220 metres long and is built from finely worked stone blocks. Over its long…
-- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-23 | Salzburg Witch Tower Memorial in Salzburg, Austria | https://www.atlasobscura.com/places/salzburg-witch-tower-memorial
-  > On the corner of Paris-Lodron-Straße and Wolf-Dietrich-Straße, a plain postwar building carries a dark memory: a burning pyre in mosaic, signed "KW 1964." The Hexenturm, or Witch Tower, once stood here. Built in the 15th century as a corner tower of the city fortifications, it became a prison in 1678, when 14 cells were installed to hold the overflow of suspects from the Zaubererjackl trials.…
-- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-23 | Heaven Skate Park in Hartford, Connecticut | https://www.atlasobscura.com/places/heaven-skate-park
-  > At least as early as the 1860s it has been said, to paraphrase slightly, one person’s trash is another person’s treasure. This proved true for New Ross, County Wexford Park, built on a platform over Interstate-84/U.S. 6 and dedicated on February 27, 1995 to Hartford’s sister city in the Republic of Ireland. Ten years and three weeks later (to be precise), the Hartford Courant published an…
-- 1.0 | news | 1 sources: Aeon essays | 2026-12-23 | Penny, here | https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny
-  > On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano - by Aeon Video Watch on Aeon
+- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-24 | The Cordero Coat of Arms in Madrid, Spain | https://www.atlasobscura.com/places/the-cordero-coat-of-arms
+  > Look up above the fast-food signs at the corner of Calle Mayor and Calle de Esparteros, and you might spot a curious stone coat of arms. Some visitors mistake it for Madrid’s official emblem, perhaps encouraged by the bears among its heraldic decorations. In fact, it belongs to a rather less familiar character: Santiago Alonso Cordero, a 19th-century businessman from León. Cordero supposedly…
+- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-24 | Revolution in Tbilisi, Georgia | https://www.atlasobscura.com/places/revolution-tbilisi
+  > Inside Tbilisi’s Nikoloz Baratashvili Bridge, Revolution is a spacious music and art venue with a psychedelic, almost boudoir-like intimacy. Coloured light and soft seating bring listeners close to performers, while the city crosses the river overhead. A night here might mean a crowded punk gig, experimental electronics heard up close, or a photography exhibition beside an installation of old…
