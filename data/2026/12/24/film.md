@@ -1,4 +1,4 @@
-# film — 2026-12-24 (Tokyo) — 28 items
+# film — 2026-12-24 (Tokyo) — 50 items
 # kind | source | published | title | link
 
 - news | IndieWire | 2026-12-23 | ‘Nocturne’ Bosses and Stephen Graham Break Down the Season 1 Finale: From Jurek’s Ultimate Fate to Jonah’s Touching Reunion | https://www.indiewire.com/news/general-news/nocturne-finale-stephen-graham-ending-did-jurek-die-1235238577/
@@ -8,6 +8,9 @@
 - news | IndieWire | 2026-12-23 | ‘Werwulf’ Review: Robert Eggers’ Outrageously Powerful, Repulsive, Merciless, and Brilliant Horror Folk Tale Is the Darkest Studio Movie in Years | https://www.indiewire.com/criticism/movies/werwulf-review-robert-eggers-1235238320/
 - news | IndieWire | 2026-12-23 | ‘Chronovisor’ Comes Home for Christmas: One of the Year’s Best Movies Is Releasing on VOD for One Week Only | https://www.indiewire.com/news/general-news/chronovisor-vod-streaming-release-date-1235238763/
 - news | IndieWire | 2026-12-23 | The Most Important Details in ‘Cliff Booth’ Are the Ones You Can’t See | https://www.indiewire.com/features/craft/cliff-booth-set-decorator-jan-pascale-interview-1235236811/
+- news | IndieWire | 2026-12-23 | ‘Bouffons,’ Short Film From Shy Ranje and Arun Jaxon George, Begins Production | https://www.indiewire.com/news/general-news/bouffons-short-film-shy-ranje-arun-jaxon-george-1235239088/
+- news | IndieWire | 2026-12-23 | ‘Tender Loving Care’ Star Kate O’Flynn Is Having the Best Year Ever, but She Hasn’t Kicked Her Imposter Syndrome Just Yet | https://www.indiewire.com/awards/consider-this/tender-loving-care-kate-oflynn-best-year-ever-1235234245/
+- news | IndieWire | 2026-12-23 | Not Sold on HBO’s ‘Harry Potter’ Reboot? ‘Percy Jackson and the Olympians’ Is the Wizarding Alternative You’re Looking for | https://www.indiewire.com/features/commentary/percy-jackson-olympians-harry-potter-alternative-1235235655/
 - news | RogerEbert.com reviews | 2026-12-23 | The Great Craft of 2026, Part Two | https://www.rogerebert.com/features/the-great-craft-of-2026-part-two
 - news | RogerEbert.com reviews | 2026-12-23 | Each Character is a New Universe: Luca Guadagnino and Yura Borisov on “Artificial” | https://www.rogerebert.com/interviews/artificial-luca-guadagnino-yura-borisov-interview
 - news | The Hollywood Reporter | 2026-12-23 | ‘Cliff Booth’ Star JB Tadena Breaks Down the Fiery Ending and The Meaningful Moment That Was Cut | https://www.hollywoodreporter.com/movies/movie-features/cliff-booth-star-jb-tadena-ending-1236780445/
@@ -19,6 +22,15 @@
 - news | The Hollywood Reporter | 2026-12-23 | ‘The Gilded Age’ Stars Weigh In on Season 4 Finale’s Biggest Moments | https://www.hollywoodreporter.com/tv/tv-features/the-gilded-age-season-4-finale-biggest-moments-interview-1236783217/
 - news | The Hollywood Reporter | 2026-12-23 | The 10 Most Over-the-Top Red Carpets of 2026 | https://www.hollywoodreporter.com/lists/10-most-over-the-top-red-carpets-of-2026/
 - news | The Hollywood Reporter | 2026-12-23 | President Trump Marks Clint Eastwood’s Death With Clips From Infamous 2012 RNC Speech | https://www.hollywoodreporter.com/news/politics-news/president-trump-clint-eastwood-death-2012-rnc-speech-1236783291/
+- news | The Hollywood Reporter | 2026-12-23 | Lamorne Morris Recalls Jon Hamm Gag During ‘Fargo’ Finale Scene: “He Took So Much Pressure Off” | https://www.hollywoodreporter.com/tv/tv-news/lamorne-morris-jon-hamm-gag-fargo-finale-scene-1236783441/
+- news | The Hollywood Reporter | 2026-12-23 | Happy Holidays, We’ve Got a Lot to Do. Signed, Skydance Bosses | https://www.hollywoodreporter.com/business/business-news/skydance-ceos-end-of-year-note-1236783492/
+- news | The Hollywood Reporter | 2026-12-23 | Netflix’s World Cup Deal Enters the Political Arena | https://www.hollywoodreporter.com/business/business-news/netflixs-world-cup-deal-enters-political-arena-1236783549/
+- news | The Hollywood Reporter | 2026-12-23 | Clint Eastwood: Embraced by Hollywood Even as He Rewrote Its Rules | https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-critics-appreciation-actor-director-1236783528/
+- news | The Hollywood Reporter | 2026-12-24 | ‘Werwulf’ Gets Mixed Reviews: Here’s What the Critics Are Saying | https://www.hollywoodreporter.com/movies/movie-news/werwulf-reviews-roundup-critics-aaron-taylor-johnson-horror-1236782996/
+- news | The Hollywood Reporter | 2026-12-24 | Clint Eastwood Was Hollywood’s Most Economical Director | https://www.hollywoodreporter.com/movies/movie-features/clint-eastwood-was-hollywood-most-economical-director-1236783573/
+- news | The Hollywood Reporter | 2026-12-24 | Jake Paul vs. Cédric Doumbé Livestream: Where to Watch the Christmas Eve Boxing Match Online | https://www.hollywoodreporter.com/tv/tv-news/watch-jake-paul-doumbe-dazn-ppv-boxing-dec-24-fight-streams-1236783399/
+- news | The Hollywood Reporter | 2026-12-24 | Taylor Sheridan Refunded Jennifer Lawrence After One Acting Lesson When She Was 17-Years-Old | https://www.hollywoodreporter.com/movies/movie-news/taylor-sheridan-jennifer-lawrence-refund-acting-lesson-17-1236783593/
+- news | The Hollywood Reporter | 2026-12-24 | ‘Heated Rivalry’ Boss Promises the “Same Smutty Show” for Highly Anticipated Season 2 | https://www.hollywoodreporter.com/tv/tv-news/heated-rivalry-season-two-first-look-same-smutty-show-1236783627/
 - news | Variety | 2026-12-23 | Leonardo DiCaprio Praises Clint Eastwood’s ‘Unwavering Trust in Actors’ in Tribute to His ‘J. Edgar’ Director: ‘An Absolute Original’ | https://variety.com/2026/film/news/clint-eastwood-dead-leonardo-dicaprio-tribute-j-edgar-1236983500/
 - news | Variety | 2026-12-23 | Spain Will Not Participate in Eurovision Song Contest 2027 | https://variety.com/2026/music/global/spain-eurovision-song-contest-2027-1236983764/
 - news | Variety | 2026-12-23 | ‘Heated Rivalry’ Season 2 Will Be the ‘Same Smutty Show’ With ‘A Lot of Sex,’ Promises Creator | https://variety.com/2026/tv/news/heated-rivalry-season-2-smutty-sex-1236983842/
@@ -29,3 +41,13 @@
 - news | Variety | 2026-12-23 | If I Had an Oscar Ballot 2027: A Child’s Courage, a Master’s Goodbye and the Year Mothers Ruled the Movies | https://variety.com/2026/film/awards/if-i-had-an-oscar-ballot-2027-josephine-andrew-garfield-1236983888/
 - news | Variety | 2026-12-23 | Live Streamer Frndly TV Sets ‘Buy One, Get One Free’ Subscription Offer for the Holidays | https://variety.com/2026/shopping/news/frndly-tv-streaming-deal-december-2026-subscription-offer-1236983046/
 - news | Variety | 2026-12-23 | Clint Eastwood’s Cause of Death Revealed | https://variety.com/2026/film/news/clint-eastwood-cause-of-death-1236983366/
+- news | Variety | 2026-12-23 | Jonathan Majors ‘Can’t Wait to Support’ and Watch ‘Avengers: Doomsday’ Despite Marvel Firing Him as Kang: ‘I’d Like to See How They Put It All Together’ | https://variety.com/2026/film/news/jonathan-majors-supports-avengers-doomsday-marvel-firing-1236983987/
+- news | Variety | 2026-12-23 | Robert Carradine’s Family Reaches Settlement in Wrongful Death Lawsuit | https://variety.com/2026/film/news/robert-carradine-family-settlement-wrongful-death-lawsuit-1236984068/
+- news | Variety | 2026-12-23 | ‘Avengers: Doomsday’ Directors Confront Those Deaths and Bad Reviews: ‘People Forget These Are Kids’ Movies’ and Must Appeal to the ‘10-Year-Old in Us’ | https://variety.com/2026/film/news/avengers-doomsday-directors-bad-reviews-deaths-kids-movie-1236984067/
+- news | Variety | 2026-12-23 | Why ‘Timberlake’ Didn’t Rescue Justin Timberlake’s Problematic Reputation | https://variety.com/2026/music/columns/timberlake-finale-review-justin-timberlake-apple-tv-1236984074/
+- news | Variety | 2026-12-23 | Matthew Mercer on ‘Critical Role’ Live-Action Movie Script, Unique ‘Warframe’ Role and What Disney IP He Wants in ‘Kingdom Hearts 4’ | https://variety.com/2026/gaming/news/matthew-mercer-critical-role-movie-kingdom-hearts-4-warframe-1236983721/
+- news | Variety | 2026-12-23 | ‘Frisco King’ Scores No. 4 Biggest Paramount+ Launch Ever With 4.8 Million Viewers in Three Days (EXCLUSIVE) | https://variety.com/2026/tv/news/frisco-king-ratings-paramount-plus-1236984096/
+- news | Variety | 2026-12-24 | ‘Heated Rivalry’ Movie ‘A Kingfisher Christmas’ Wraps Production | https://variety.com/2026/film/news/heated-rivalry-movie-kingfisher-christmas-wraps-production-1236984119/
+- news | Variety | 2026-12-24 | Hillary Clinton Had Her Own ‘Home Alone’ Moment When She and Bill ‘Forgot’ Chelsea in Moscow: ‘We Were Saying Goodbye’ and ‘Left Her’ at the Kremlin | https://variety.com/2026/film/news/hillary-clinton-home-alone-forgot-chelsea-1236984127/
+- news | Variety | 2026-12-24 | Taylor Sheridan Refunded Jennifer Lawrence for an Acting Class as a Teen Because She Was Already ‘Perfect’ and ‘Going to Have an Academy Award in 5 Years’ | https://variety.com/2026/film/news/taylor-sheridan-jennifer-lawrence-acting-lesson-perfect-1236984143/
+- news | Variety | 2026-12-24 | ‘Emily in Paris’ Star Ashley Park Says Season 6 ‘Doesn’t Feel Like the End’: ‘There’s Always Potential for More’ | https://variety.com/2026/tv/news/emily-in-paris-ashley-park-lily-collins-season-6-1236984156/

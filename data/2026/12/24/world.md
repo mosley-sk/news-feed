@@ -1,4 +1,4 @@
-# world — 2026-12-24 (Tokyo) — 162 items
+# world — 2026-12-24 (Tokyo) — 190 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-23 | First commercial flight departs from Rene Mouawad airport in Lebanon | https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss
@@ -64,6 +64,17 @@
 - news | Al Jazeera | 2026-12-24 | Catherine Pollard becomes first woman to lead UN on interim basis | https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss
 - news | Al Jazeera | 2026-12-24 | US judge halts Trump administration’s bid to expel Somali refugees | https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss
 - news | Al Jazeera | 2026-12-24 | SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’ | https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | Can West Africa stay economically united after the Sahel split? | https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | Bolivia floods destroy homes as El Nino brings heavy rains | https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | Trump signs $1.4 trillion farm bill into law | https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | Finland shoots down flying object, probes suspected airspace violation | https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | Saudi forces down missile, drones as Houthis claim hits on energy sites | https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | Serbia’s ex-central bank chief Dejan Soskic asked to form next government | https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes | https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | ‘He wants to tell stories again’: How reading sessions help Gaza children | https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | Why I find little comfort in the Christmas truce in Ukraine | https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | Chilean police clash with protestors over copper mine spill | https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | Malaysia king orders ministers who resigned to stay on amid political row | https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss
 - news | BBC Asia | 2026-12-24 | Singapore bus driver shot dead by police after dramatic car chase on expressways | https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-23 | Dozens killed in second deadly mudslide in Peru in a week | https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-23 | Kenya declares itself free of Ebola after 42 days with no new cases | https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss
@@ -79,6 +90,9 @@
 - news | BBC World | 2026-12-23 | Musk's SpaceX says it restricted Starlink in Ukraine over drone use | https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-24 | US and China agree to extend trade truce by six months | https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-24 | Severe weather sweeps across US on busiest travel day before Christmas | https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-24 | South Korea's 'divorce of the century' closes as court confirms $700m settlement | https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-24 | Peru landslide death toll jumps as rescue efforts continue | https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-24 | Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment | https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-23 | Clint Eastwood, Hollywood star and director, dies at 96 | https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-23 | Can the US and China preserve their brittle truce in 2027? | https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-23 | DR Congo: Fighting threatens efforts to contain Ebola | https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-world-4025-rdf
@@ -105,9 +119,17 @@
 - news | France 24 | 2026-12-23 | You have heard of Paris, but what about France's new third most populous city Toulouse? | https://www.france24.com/en/france/20261223-you-have-heard-of-paris-but-what-about-france-new-third-most-popular-city-toulouse
 - news | France 24 | 2026-12-23 | Spain's conservatives take control of new parliament with support from far right | https://www.france24.com/en/europe/20261223-spain-conservatives-take-control-of-new-parliament-with-support-from-far-right
 - news | France 24 | 2026-12-23 | UN gives final approval to Catherine Pollard as caretaker secretary-general | https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general
+- news | France 24 | 2026-12-23 | Death toll from Peru mudslide linked to El Nino rises to 61 | https://www.france24.com/en/americas/20261223-death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino
+- news | France 24 | 2026-12-23 | Fragile Christmas truce begins in Ukraine after deadly Russian strikes | https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes
+- news | France 24 | 2026-12-24 | US and China extend trade truce by six months, freezing tariffs until July | https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july
+- news | France 24 | 2026-12-24 | Dozens killed by El Niño-fueled heavy rain in Peru | https://www.france24.com/en/americas/20261224-dozens-killed-by-el-ni%C3%B1o-fueled-heavy-rain-in-peru
+- news | France 24 | 2026-12-24 | Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates | https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates
+- news | France 24 | 2026-12-24 | Cristiano Ronaldo scores 992nd goal as Al-Nassr win Super Cup | https://www.france24.com/en/tv-shows/sports/20261224-cristiano-ronaldo-scores-992nd-goal-as-al-nassr-win-super-cup
+- news | France 24 | 2026-12-24 | Live: Ukrainian drone strikes reportedly kill two overnight despite Christmas truce | https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors
 - news | NPR World | 2026-12-23 | Did your holiday flight get delayed or canceled? Here's what to do first | https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips
 - news | NPR World | 2026-12-23 | Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump | https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump
 - news | NPR World | 2026-12-23 | Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel | https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel
+- news | NPR World | 2026-12-24 | U.S. and China agree to extend their trade truce for 6 months until July | https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce
 - news | New York Times World | 2026-12-23 | Syria’s Rich Diversity: A Source of Strength or Strife? | https://www.nytimes.com/2026/12/23/world/middleeast/syria-population-ethnic-religious-groups.html
 - news | New York Times World | 2026-12-23 | Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan | https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html
 - news | New York Times World | 2026-12-23 | Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin’s Sights | https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html
@@ -156,6 +178,12 @@
 - news | The Guardian World | 2026-12-24 | Isla Bell’s former accused killer admits hiding Melbourne teen’s remains and lying to police about death | https://www.theguardian.com/australia-news/2026/dec/24/isla-bell-former-accused-killer-admits-hiding-remains-ntwnfb
 - news | The Guardian World | 2026-12-24 | Victoria’s Coalition is ditching the ban on gas appliances. But that won’t fix the state’s looming energy problem | https://www.theguardian.com/australia-news/2026/dec/24/victoria-coalition-ditch-gas-appliance-ban-politics-analysis
 - news | The Guardian World | 2026-12-24 | Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says | https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home
+- news | The Guardian World | 2026-12-24 | Cyber breach of Australian employment services provider includes jobseekers’ medical data | https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked
+- news | The Guardian World | 2026-12-24 | Singapore police fatally shoot bus driver after expressway rampage injures 21 people | https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage
+- news | The Guardian World | 2026-12-24 | Covid cases surge in lead-up to Christmas as new variant spreads in Australia | https://www.theguardian.com/australia-news/2026/dec/24/covid-christmas-new-variant-pj21-australia-ntwnfb
+- news | The Guardian World | 2026-12-24 | Denmark’s ‘aggressive’ green targets not holding back economy, says minister | https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard
+- news | The Guardian World | 2026-12-24 | Anthony Albanese and Angus Taylor acknowledge cost-of-living pressures in Christmas messages | https://www.theguardian.com/australia-news/2026/dec/24/anthony-albanese-and-angus-taylor-acknowledge-cost-of-living-pressures-in-christmas-messages
+- news | The Guardian World | 2026-12-24 | ‘Sixty litres of custard’: Woolworths’ ‘weird’ Christmas Eve bargains after weeks of cyber-attack drama | https://www.theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama
 - official | UN News | 2026-12-22 | UN80: What’s changed, what’s next and why UN reform matters | https://news.un.org/feed/view/en/story/2026/12/1169052
 - official | UN News | 2026-12-23 | UN chief: ‘Choose peace’ as millions face war this holiday season | https://news.un.org/feed/view/en/story/2026/12/1169064
 - official | UN News | 2026-12-23 | Iran: Repression intensifies a year after protest crackdown | https://news.un.org/feed/view/en/story/2026/12/1169062

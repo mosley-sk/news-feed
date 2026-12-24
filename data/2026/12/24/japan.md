@@ -1,7 +1,9 @@
-# japan — 2026-12-24 (Tokyo) — 64 items
+# japan — 2026-12-24 (Tokyo) — 92 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-12-23 | Services Producer Price Index (Nov.) | http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf
+- official | Bank of Japan | 2026-12-24 | Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy) | http://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm
+- official | Bank of Japan | 2026-12-24 | Minutes of the Twenty-fifth Round of the "Bond Market Group" Meetings (December 7-8, 2026) | http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf
 - news | Japan Today | 2026-12-23 | Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire | https://japantoday.com/category/world/russian-missile-attacks-on-ukraine-kill-at-least-19-people-hours-before-christmas-ceasefire
 - news | Japan Today | 2026-12-23 | Federal judge halts Trump administration's plan to deport thousands of Somali refugees | https://japantoday.com/category/world/federal-judge-halts-trump-administration%27s-plan-to-deport-thousands-of-somali-refugees
 - news | Japan Today | 2026-12-23 | Israeli strikes kill five people in Gaza, health ministry says | https://japantoday.com/category/world/israeli-strikes-kill-five-people-in-gaza-health-ministry-says1
@@ -29,6 +31,9 @@
 - news | Japan Today | 2026-12-23 | Man robbed of bag containing ¥120 mil on Nagoya street | https://japantoday.com/category/crime/man-robbed-of-bag-containing-120-mil.-yen-on-nagoya-street
 - news | Japan Today | 2026-12-23 | Squeezed by inflation, welfare recipients in Japan turning to crime | https://japantoday.com/category/features/kuchikomi/Squeezed-by-inflation-welfare-recipients-in-Japan-turning-to-crime
 - news | Japan Today | 2026-12-23 | U.S. and China agree to extend trade truce for 6 months | https://japantoday.com/category/business/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months
+- news | Japan Today | 2026-12-24 | Singapore police fatally shoot bus driver after highway rampage | https://japantoday.com/category/world/singapore-police-fatally-shoot-bus-driver-after-highway-rampage
+- news | Japan Today | 2026-12-24 | Japan defends 'bold' pivot to drones as navy shrinks | https://japantoday.com/category/politics/japan-defends-%27bold%27-pivot-to-drones-as-navy-shrinks
+- news | Japan Today | 2026-12-24 | Man arrested for allegedly attempting to murder ex-girlfriend by setting her on fire | https://japantoday.com/category/crime/man-arrested-for-allegedly-attempting-to-murder-his-ex-girlfriend-by-setting-her-on-fire
 - news | Nikkei Asia |  | Japan Tobacco, Altria sweeten Imperial bid to $38bn in final offer | https://asia.nikkei.com/business/business-deals/japan-tobacco-altria-sweeten-imperial-bid-to-38bn-in-final-offer
 - news | Nikkei Asia |  | Japan eyes more retail government bond buyers with $6 minimum, higher rates | https://asia.nikkei.com/business/markets/bonds/japan-eyes-more-retail-government-bond-buyers-with-6-minimum-higher-rates
 - news | Nikkei Asia |  | Mizuho targets $18.6bn leveraged buyout fund, among Japan's largest | https://asia.nikkei.com/business/finance/mizuho-targets-18.6bn-leveraged-buyout-fund-among-japan-s-largest
@@ -44,6 +49,13 @@
 - news | Nikkei Asia |  | China's local state-owned enterprises scrap $18bn in bond sales | https://asia.nikkei.com/business/markets/china-debt-crunch/china-s-local-state-owned-enterprises-scrap-18bn-in-bond-sales
 - news | Nikkei Asia |  | China's EV threat pushes Toyota and Nissan to look past 70-year rivalry | https://asia.nikkei.com/business/automobiles/china-s-ev-threat-pushes-toyota-and-nissan-to-look-past-70-year-rivalry
 - news | Nikkei Asia |  | US-China trade truce extended 6 months to July 10, Bessent says | https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-trade-truce-extended-6-months-to-july-10-bessent-says
+- news | Nikkei Asia |  | Japan Post Insurance to raise Daiwa asset manager stake to 35% | https://asia.nikkei.com/business/business-deals/japan-post-insurance-to-raise-daiwa-asset-manager-stake-to-35
+- news | Nikkei Asia |  | India scores 3 trade deals with US, EU and Canada, but what's in store now? | https://asia.nikkei.com/economy/trade/india-scores-3-trade-deals-with-us-eu-and-canada-but-what-s-in-store-now
+- news | Nikkei Asia |  | China steps up offshore tax drive with public pressure on SOHO tycoon | https://asia.nikkei.com/business/markets/wealth-management/china-steps-up-offshore-tax-drive-with-public-pressure-on-soho-tycoon
+- news | Nikkei Asia |  | US and China extend trade truce by 6 months to July 10 | https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-and-china-extend-trade-truce-by-6-months-to-july-10
+- news | Nikkei Asia |  | Telecom giant Veon targets rural Pakistan with loss-making Apna bank buyout | https://asia.nikkei.com/business/telecommunication/telecom-giant-veon-targets-rural-pakistan-with-loss-making-apna-bank-buyout
+- news | Nikkei Asia |  | Nissan shares jump 14% on report of engine tie-up talks with Toyota | https://asia.nikkei.com/business/markets/nissan-shares-jump-14-on-report-of-engine-tie-up-talks-with-toyota
+- news | Nikkei Asia |  | Nvidia in crisis, AI fears outweigh fervor: Top tech stories of 2026 | https://asia.nikkei.com/spotlight/most-read-in-2026/nvidia-in-crisis-ai-fears-outweigh-fervor-top-tech-stories-of-2026
 - news | The Japan Times | 2026-12-23 | Commuting returns to prepandemic levels, but outdoor activity declines, survey finds | https://www.japantimes.co.jp/news/2026/12/23/japan/commuting-outing-survey/
 - news | The Japan Times | 2026-12-23 | Thailand’s Gen Z led a protest wave. Then the streets went quiet. | https://www.japantimes.co.jp/news/2026/12/23/asia-pacific/politics/thailand-gen-z-protest/
 - news | The Japan Times | 2026-12-23 | Japanese Red Cross marks 100 years of lifesaving training | https://www.japantimes.co.jp/news/2026/12/23/japan/japanese-red-cross-100-years/
@@ -54,6 +66,7 @@
 - news | The Japan Times | 2026-12-24 | Tiger Woods to use money list exemption to play more events on PGA Tour in 2027 | https://www.japantimes.co.jp/sports/2026/12/24/more-sports/tiger-woods-money-list-exemption/
 - news | The Japan Times | 2026-12-24 | SpaceX acknowledges throttling Starlink over Ukrainian drone use | https://www.japantimes.co.jp/business/2026/12/24/tech/spacex-starlink-ukraine-drone/
 - news | The Japan Times | 2026-12-24 | What 2026 revealed about Japanese cinema | https://www.japantimes.co.jp/cartoons/2026/12/24/2026-film-anime-tv-franchise-chiikawa-godzilla-indie-festivals/
+- news | The Japan Times | 2026-12-24 | What 2026 revealed about Japanese cinema | https://www.japantimes.co.jp/culture/2026/12/24/film/2026-film-anime-tv-franchise-chiikawa-godzilla-indie-festivals/
 - news | The Japan Times | 2026-12-24 | Finland shoots down suspect drone or missile in its airspace | https://www.japantimes.co.jp/news/2026/12/24/world/finland-drone-missile-airspace/
 - news | The Japan Times | 2026-12-24 | Israel agrees to Syria dialogue, Eisenkot says after meeting Trump | https://www.japantimes.co.jp/news/2026/12/24/world/politics/israel-syria-dialogue-eisenkot-trump/
 - news | The Japan Times | 2026-12-24 | Yen watchers split on prospect for currency rebound in 2027 | https://www.japantimes.co.jp/business/2026/12/24/economy/yen-watchers-2027-prospect-split/
@@ -64,4 +77,19 @@
 - news | The Japan Times | 2026-12-24 | Toyota and Nissan set to begin hybrid system supply talks | https://www.japantimes.co.jp/business/2026/12/24/companies/toyota-nissan-tieup-talks/
 - news | The Japan Times | 2026-12-24 | Challenging road lies ahead for Japan’s new ambassador to Russia | https://www.japantimes.co.jp/news/2026/12/24/japan/politics/new-japan-ambassador-russia/
 - news | The Japan Times | 2026-12-24 | Meta smart glasses may face Dutch ban amid privacy backlash | https://www.japantimes.co.jp/business/2026/12/24/tech/meta-glasses-dutch-ban-privacy/
+- news | The Japan Times | 2026-12-24 | What are you doing for New Year’s? We have a few ideas. | https://www.japantimes.co.jp/culture/2026/12/24/new-years-eve-events-tokyo-the-filter/
+- news | The Japan Times | 2026-12-24 | Rams and Seahawks eye playoffs in crucial Christmas Day showdown | https://www.japantimes.co.jp/sports/2026/12/24/more-sports/seahawks-rams-christmas-day/
 - news | The Japan Times | 2026-12-24 | China expels former Chongqing mayor, citing corruption and ‘political’ books | https://www.japantimes.co.jp/news/2026/12/24/asia-pacific/politics/china-chongqing-mayor-corruption/
+- news | The Japan Times | 2026-12-24 | Seven & I scoping out multiple U.S. acquisition targets, CEO says | https://www.japantimes.co.jp/business/2026/12/24/companies/seven-i-ceo-us-acquisition/
+- news | The Japan Times | 2026-12-24 | Deadly blast in Serbia casts light on suspected Russian sabotage efforts | https://www.japantimes.co.jp/news/2026/12/24/world/politics/deadly-blast-serbia-russia/
+- news | The Japan Times | 2026-12-24 | Hong Kong democracy activists get top court approval to appeal convictions | https://www.japantimes.co.jp/news/2026/12/24/asia-pacific/politics/hong-kong-democracy-activists-appeal/
+- news | The Japan Times | 2026-12-24 | Rushed bid and power struggles hinder France’s preparation for 2030 Winter Games | https://www.japantimes.co.jp/olympics/2026/12/24/2030-olympics-bid-issues/
+- news | The Japan Times | 2026-12-24 | Cuba’s limited military still likely to resist in the event of a U.S. invasion | https://www.japantimes.co.jp/news/2026/12/24/world/society/trump-invade-cuba-military/
+- news | The Japan Times | 2026-12-24 | Japan moves to curb shareholder rights amid activist concerns | https://www.japantimes.co.jp/business/2026/12/24/japan-shareholder-rights-curb/
+- news | The Japan Times | 2026-12-24 | Improper police use of expired driver’s licenses found in 33 prefectures | https://www.japantimes.co.jp/news/2026/12/24/japan/society/japan-police-improper-drivers-license-use/
+- news | The Japan Times | 2026-12-24 | Takaichi critical of delay in defense ministry report of GSDF officer’s death | https://www.japantimes.co.jp/news/2026/12/24/japan/politics/takaichi-raps-late-gsdf-death-report/
+- news | The Japan Times | 2026-12-24 | The Bank of Japan is now among the ranks of the normies | https://www.japantimes.co.jp/commentary/2026/12/24/japan/boj-joins-normies/
+- news | The Japan Times | 2026-12-24 | Kim’s arms pipeline to Putin dries up as Ukraine war shifts | https://www.japantimes.co.jp/news/2026/12/24/asia-pacific/politics/kim-arms-pipeline-putin/
+- news | The Japan Times | 2026-12-24 | 1.8 million in Okinawa likely affected by PFAS-polluted water, report finds | https://www.japantimes.co.jp/news/2026/12/24/japan/us-pfas-polluted-water-okinawa/
+- news | The Japan Times | 2026-12-24 | Ex-GSDF officer gets 18-month suspended sentence over Chinese Embassy incident | https://www.japantimes.co.jp/news/2026/12/24/japan/crime-legal/chinese-embassy-ruling/
+- news | The Japan Times | 2026-12-24 | 2027: The year of unfinished wars? | https://www.japantimes.co.jp/news/2026/12/24/world/2027-year-unfinished-wars/

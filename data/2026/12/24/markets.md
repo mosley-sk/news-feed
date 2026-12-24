@@ -1,6 +1,7 @@
-# markets — 2026-12-24 (Tokyo) — 70 items
+# markets — 2026-12-24 (Tokyo) — 78 items
 # kind | source | published | title | link
 
+- news | CNBC Top News | 2026-12-16 | Why perfume is holding up better than fashion in the luxury slowdown | https://www.cnbc.com/video/2026/12/16/why-perfume-is-holding-up-better-than-fashion-in-the-luxury-slowdown.html
 - news | CNBC Top News | 2026-12-23 | Bitcoin rallies after Anthropic research appears to temper quantum jitters | https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html
 - news | CNBC Top News | 2026-12-23 | Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia | https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html
 - news | CNBC Top News | 2026-12-23 | Judge blocks New York City delivery driver protection law in win for Amazon, Uber | https://www.cnbc.com/2026/12/22/judge-blocks-nyc-delivery-driver-protection-law-amazon-uber.html
@@ -36,6 +37,10 @@
 - news | CNBC Top News | 2026-12-24 | Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses | https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html
 - news | CNBC Top News | 2026-12-24 | Japan to keep annual government bond sales steady at $1 trillion in next fiscal year, document shows | https://www.cnbc.com/2026/12/24/japan-to-keep-annual-government-bond-sales-steady-at-1-trillion-in-next-fiscal-year-document-shows.html
 - news | CNBC Top News | 2026-12-24 | SK Hynix says it will invest $10 billion in AI, semiconductors | https://www.cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html
+- news | CNBC Top News | 2026-12-24 | AI is accelerating cyberattacks — experts warn of even more damage in 2027 | https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html
+- news | CNBC Top News | 2026-12-24 | The controversial Rosebank oil field in Britain highlights a global energy tension | https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html
+- news | CNBC Top News | 2026-12-24 | From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026 | https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html
+- official | ECB press | 2026-12-24 | Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung | https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html
 - news | MarketWatch Top Stories | 2026-12-23 | Xerox and Kodak shares are suddenly hot as cyberattacks fuel interest in paper and microfilm | https://www.marketwatch.com/story/xerox-and-kodak-shares-are-suddenly-hot-as-cyberattacks-fuel-interest-in-paper-and-microfilm-835322d7?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-23 | Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy | https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-23 | Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way | https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories
@@ -52,6 +57,7 @@
 - news | MarketWatch Top Stories | 2026-12-23 | I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it? | https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-23 | Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day? | https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-23 | U.S. and China extend trade truce by six months as tensions mount over chip-export bill | https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-24 | AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails | https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-23 | Stock Market Today: Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill | https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-23 | Emirati Royal Exits Trump Crypto Venture Ahead of Looming Democratic Probes | https://www.wsj.com/politics/policy/emirati-royal-exits-trump-crypto-venture-ahead-of-looming-democratic-probes-c8add0be?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-23 | European Defense Stocks Regain Momentum as Russia Threats Escalate | https://www.wsj.com/finance/european-defense-stocks-regain-momentum-as-russia-threats-escalate-38b76019?mod=rss_markets_main
@@ -71,3 +77,5 @@
 - news | WSJ Markets | 2026-12-24 | Asian Currencies Consolidate, But Fed-Rate Hike Prospects May Weigh | https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-24 | Asian Equities Rise on Hopes for Trump Veto of U.S. Chip-Export Bill | https://www.wsj.com/finance/stocks/asian-equities-rise-on-hopes-for-trump-veto-of-u-s-chip-export-bill-e4089fc7?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-24 | Oil Mixed as U.S. Signals No Immediate Action on Iran | https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-24 | Gold Falls; Prices May Remain Weighed by Elevated Yields | https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-24 | Imperial Brands Signals Support for Altria, Japan Tobacco’s $38.5 Billion Bid Proposal | https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main

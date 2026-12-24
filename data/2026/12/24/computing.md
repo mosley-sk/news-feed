@@ -1,7 +1,20 @@
-# computing — 2026-12-24 (Tokyo) — 38 items
+# computing — 2026-12-24 (Tokyo) — 84 items
 # kind | source | published | title | link
 
 - news | INTERNET Watch | 2026-12-23 | インプレス、不正アクセスに関して続報。「Watch+」「インプレスID」にも影響 | https://internet.watch.impress.co.jp/docs/news/2167414.html
+- news | INTERNET Watch | 2026-12-23 | 「eo光」評判の理由は？ 関西で顧客満足度No.1を獲得した光回線の通信品質・料金・サポートの裏側を現場担当者に聞く！[Sponsored] | https://internet.watch.impress.co.jp/docs/topic/special/2157670.html
+- news | INTERNET Watch | 2026-12-23 | AI駆動型セキュリティ人材拠点「WISH」、IPAが立ち上げ。“攻撃者視点での対策”を実施 | https://internet.watch.impress.co.jp/docs/news/2167434.html
+- news | INTERNET Watch | 2026-12-23 | Synology、Microsoft Exchange Serverからの移行ツール「MailPlus Migration Assistant」発表 | https://internet.watch.impress.co.jp/docs/news/2167476.html
+- news | INTERNET Watch | 2026-12-23 | プラグが180°回転する小型電源タップ「700-TAP084」シリーズ、サンワサプライが発売 | https://internet.watch.impress.co.jp/docs/news/2167480.html
+- news | INTERNET Watch | 2026-12-23 | 忙しい日も温かい料理を簡単に、ニトリがボタン1つで調理できる「スリム調理ポット」のラインアップ拡大 ライフスタイルに合わせて3サイズを展開 | https://internet.watch.impress.co.jp/docs/news/2167380.html
+- news | INTERNET Watch | 2026-12-23 | 100インチ、100kgまで対応の電動ディスプレイスタンド「100-PL044BK」、サンワサプライが発売 | https://internet.watch.impress.co.jp/docs/news/2167436.html
+- news | INTERNET Watch | 2026-12-23 | 「BINDから卒業すれば安全という時代は完全に終わった」――かつてない脆弱性数の増加にどう立ち向かうべきか【Internet Week 2026】 | https://internet.watch.impress.co.jp/docs/event/2167450.html
+- news | INTERNET Watch | 2026-12-24 | AmazonでInsta360のホリデーギフト特集、ジンバルカメラ・360°カメラなどお得！ 「Insta360 Ace Pro 2」が5万4000円など | https://internet.watch.impress.co.jp/docs/shopping/2167511.html
+- news | INTERNET Watch | 2026-12-24 | サードウェーブ「ドスパラ」、不正アクセスにより約728万件の個人情報流出の可能性 | https://internet.watch.impress.co.jp/docs/news/2167534.html
+- news | INTERNET Watch | 2026-12-24 | MIL-STD-810H規格に対応した筐体の14型ノートが人気。顔認証機能を搭載、Ryzen 5＆メモリ16GBで186,780円【MousePro 売れ筋ビジネスPCランキング ノート編 2026/12/24版】 | https://internet.watch.impress.co.jp/docs/ranking/mousepro/2167010.html
+- news | INTERNET Watch | 2026-12-24 | 国立国会図書館、地図上でクリックした地点の地図資料を串刺し検索できる新機能を公開【やじうまWatch】 | https://internet.watch.impress.co.jp/docs/yajiuma/2167588.html
+- news | INTERNET Watch | 2026-12-24 | 英警察、現場で好評だったAIによる供述書作成ツールの採用を見送り。その理由とは【やじうまWatch】 | https://internet.watch.impress.co.jp/docs/yajiuma/2167590.html
+- news | INTERNET Watch | 2026-12-24 | 「お名前.com レンタルサーバー」不正アクセスによりサービス一時停止。20日に復旧した直後 | https://internet.watch.impress.co.jp/docs/news/2167606.html
 - news | MacRumors | 2026-12-23 | Apple Reportedly Rejects BOE's Plan to Split iPad Air OLED Production | https://www.macrumors.com/2026/12/23/apple-rejects-boe-ipad-air-plan/
 - news | MacRumors | 2026-12-23 | Apple Asks Judge to Dismiss OpenAI's Trade Secrets Countersuit | https://www.macrumors.com/2026/12/23/apple-asks-to-dismiss-trade-secrets-countersuit/
 - news | MacRumors | 2026-12-23 | Apple's First Touchscreen MacBook Pro Reportedly Off to a Slow Start | https://www.macrumors.com/2026/12/23/touchscreen-macbook-pro-off-to-slow-start/
@@ -14,7 +27,27 @@
 - news | MacRumors | 2026-12-23 | Apple's TikTok Account Apparently Hacked [Update: Fixed] | https://www.macrumors.com/2026/12/23/apples-tiktok-account-apparently-hacked/
 - news | MacRumors | 2026-12-23 | Friend's Updated AI Necklace Will Cost You $12,000 a Year | https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase/
 - news | MacRumors | 2026-12-23 | Apple TV Show 'Severance' Now Has Playing Cards | https://www.macrumors.com/2026/12/23/severance-playing-cards/
+- news | MacRumors | 2026-12-23 | New Apple Account Rules for California Teens Start January 1 | https://www.macrumors.com/2026/12/23/apple-account-rules-california/
+- news | MacRumors | 2026-12-23 | Should You Upgrade to the 2026 Apple TV 4K? | https://www.macrumors.com/2026/12/23/apple-tv-4k-upgrade-video/
+- news | MacRumors | 2026-12-24 | Apple Offering Free Two-Hour Delivery Until Noon Tomorrow | https://www.macrumors.com/2026/12/23/apple-free-two-hour-delivery-2026/
+- news | PC Watch | 2026-12-23 | ガチくんに! 第445回切り抜き「全キャラ調整実施！持ちキャラの変更を確かめ合うガチくんとぷげら」 | https://pc.watch.impress.co.jp/docs/news/2167501.html
+- news | PC Watch | 2026-12-23 | 【AIこんな感じで使ってます】AIデータ基盤エンジニアはAIをこう使っている | https://pc.watch.impress.co.jp/docs/column/ai-relay/2167383.html
+- news | PC Watch | 2026-12-23 | 【福田昭のセミコン業界最前線】ムーアの法則は引退か、再発明か？2027年6月に京都のVLSIシンポジウムで討論 | https://pc.watch.impress.co.jp/docs/column/semicon/2167396.html
+- news | PC Watch | 2026-12-23 | 自分のローカルAIエージェントにiPhoneからアクセス。「Bionic for iOS」公開 | https://pc.watch.impress.co.jp/docs/news/2167500.html
+- news | PC Watch | 2026-12-23 | Strataが「Muse-Glimmer 1.5 30B」対応。最適化した量子化版も | https://pc.watch.impress.co.jp/docs/news/2167475.html
+- news | PC Watch | 2026-12-24 | 【本日みつけたお買い得品】32GBメモリ/1TB SSDのCore i9搭載ミニPCが約1万5千円オフ | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167507.html
+- news | PC Watch | 2026-12-24 | 【本日みつけたお買い得品】RTX 5070/Ryzen AI搭載のクリエイターノートが3万円オフ | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167510.html
+- news | PC Watch | 2026-12-24 | 【本日みつけたお買い得品】M.2 SSDを搭載できる8in1 Type-Cドックが5,689円で販売中 | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167516.html
+- news | PC Watch | 2026-12-24 | ループで2T～3T級並みをうたう744Bモデル「GLM-5.4」無償公開 | https://pc.watch.impress.co.jp/docs/news/2167519.html
+- news | PC Watch | 2026-12-24 | 【本日みつけたお買い得品】ASUSのRTX 5060 Ti搭載ビデオカードが約1万5千円引き | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167522.html
+- news | PC Watch | 2026-12-24 | 【本日みつけたお買い得品】ビッグサイズのカルビー「ピザポテト」×12袋が473円引き。ポリンキーもお買い得！ | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167535.html
+- news | PC Watch | 2026-12-24 | マウス、240Hz表示対応の27型フルHD湾曲ゲーミングモニター | https://pc.watch.impress.co.jp/docs/news/2167537.html
+- news | PC Watch | 2026-12-24 | パソコン工房からStrata向けPC。デュアルRTX 5070 Tiで、ローカルAIはどう変わる？ [Sponsored] | https://pc.watch.impress.co.jp/docs/topic/special/2166215.html
+- news | PC Watch | 2026-12-24 | DDR5値引きでも売れず、スポット価格が12月に16%下落。NANDは底打ちか | https://pc.watch.impress.co.jp/docs/news/2167542.html
+- news | PC Watch | 2026-12-24 | Windows 11の軽量化は続く。性能/メモリの次の改善は2027年1月に | https://pc.watch.impress.co.jp/docs/news/2167654.html
+- news | PC Watch | 2026-12-24 | Thunderbolt 5対応で4Kよりも横に広い！39.7型湾曲ウルトラワイドモニター | https://pc.watch.impress.co.jp/docs/news/2167752.html
 - blog | The Eclectic Light Company | 2026-12-23 | Paintings of 1926 – figurative | https://eclecticlight.co/2026/12/23/paintings-of-1926-figurative/
+- blog | The Eclectic Light Company | 2026-12-24 | Yule log: XProtect updates and MACLs | https://eclecticlight.co/2026/12/24/yule-log-xprotect-updates-and-macls/
 - news | Tom's Hardware | 2026-12-23 | ChatGPT Astra decodes handwriting from audio recording of a person writing | https://www.tomshardware.com/tech-industry/artificial-intelligence/chatgpt-astra-decodes-handwriting-from-audio-recording-of-a-person-writing-model-builds-its-own-audio-decoder-and-nails-an-unfamiliar-writers-sentence
 - news | Tom's Hardware | 2026-12-23 | Rogue dev sells unlicensed AI-slop remake of PS1 classic game that's 'buggy as hell' | https://www.tomshardware.com/video-games/retro-gaming/rogue-dev-sells-unlicensed-ai-slop-remake-of-ps1-classic-game-thats-buggy-as-hell-dubious-dev-omits-ai-disclosure-ships-32-of-40-advertised-levels-and-bans-critic
 - news | Tom's Hardware | 2026-12-23 | Open-source DisplayLink driver dev challenges Synaptics' patents after $25,000/week legal threat | https://www.tomshardware.com/peripherals/docking-stations-hubs/open-source-displaylink-driver-dev-challenges-synaptics-patents-after-usd25-000-week-legal-threat-spends-own-money-to-challenge-two-displaylink-patents-at-the-uk-ipo
@@ -32,6 +65,8 @@
 - news | Tom's Hardware | 2026-12-23 | Chinese firms signed deals for over $512 million of restricted Nvidia chips from 2023 to 2026 | https://www.tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls
 - news | Tom's Hardware | 2026-12-23 | Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot — Windows logged nearly 7 terabytes of overlay writes in seven weeks | https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks
 - news | Tom's Hardware | 2026-12-23 | Acer ProDesigner PE270X 27-inch 5K professional monitor review: Tremendous pixel density and perfect color | https://www.tomshardware.com/monitors/acer-prodesigner-pe270x-27-inch-5k-professional-monitor-review
+- news | Tom's Hardware | 2026-12-23 | YouTuber plays GTA 6 on a pregnancy test before Rockstar announces the PC version — custom software sends Xbox gameplay to a 160 x 80 screen | https://www.tomshardware.com/video-games/pc-gaming/youtuber-plays-gta-6-on-a-pregnancy-test-before-rockstar-announces-the-pc-version-custom-software-sends-xbox-gameplay-to-a-160-x-80-screen
+- news | Tom's Hardware | 2026-12-23 | Keychron's G6 HE Ultralight wireless gaming mouse is now available for pre-order — just 49 grams with 8K polling and 40K DPI | https://www.tomshardware.com/peripherals/gaming-mice/keychrons-g6-he-ultralight-wireless-gaming-mouse-is-now-available-for-pre-order-just-49-grams-with-8k-polling-and-40k-dpi
 - news | gHacks | 2026-12-23 | Roblox Sued by FTC, Pennsylvania and Utah Over Child Safety Claims and Children's Privacy | https://www.ghacks.net/2026/12/23/roblox-ftc-lawsuit-child-safety-coppa/
 - news | gHacks | 2026-12-23 | Just the Links, a Free EFF Extension, Removes AI Overviews From Google and Bing Search Results | https://www.ghacks.net/2026/12/23/just-the-links-eff-ai-overviews-google-bing/
 - news | gHacks | 2026-12-23 | Microsoft Edge Passwords and History Can Sync to Copilot From January After an Opt-In Prompt | https://www.ghacks.net/2026/12/23/microsoft-edge-passwords-sync-copilot-january/
@@ -39,3 +74,14 @@
 - news | 窓の杜 | 2026-12-23 | 「winapp」v0.9.0が公開、「Reactor」アプリも「WinUI DevTools」で調査可能に／モダンなWindowsアプリの開発を支援するMicrosoft公式コマンドラインツール | https://forest.watch.impress.co.jp/docs/news/2167330.html
 - news | 窓の杜 | 2026-12-23 | 「Microsoft Edge」のタブが眠るまでの時間、2時間から15分への短縮でメモリを節約／「Edge 152」以降でこっそり適用済み | https://forest.watch.impress.co.jp/docs/news/2167444.html
 - news | 窓の杜 | 2026-12-23 | ゴミファイルやレジストリなどを削除できるアンインストーラー「Purge」v1.6.0 ほか【ダイジェストニュース】 | https://forest.watch.impress.co.jp/docs/digest/2167460.html
+- news | 窓の杜 | 2026-12-23 | 物理モデルを用いてリアルなピアノの音色を再現した無料の音源「FinalEncore」／離鍵時やペダル音、ハンマー・ダンパーの動きなども再現。単体版のほかVST3版も【レビュー】 | https://forest.watch.impress.co.jp/docs/review/2163841.html
+- news | 窓の杜 | 2026-12-24 | 「Excel」の「3D マップ」が廃止へ、「Microsoft 365」アプリでは2027年3月中旬から／2026年12月のセキュリティ更新で既定無効に | https://forest.watch.impress.co.jp/docs/news/2167506.html
+- news | 窓の杜 | 2026-12-24 | 老舗・無償の定番PDF加工ソフト「pdf_as」がメジャー更新、Rust/Tauri 2で全面刷新／OCR、MCPサーバー機能も拡充、デザインもモダンに | https://forest.watch.impress.co.jp/docs/news/2167512.html
+- news | 窓の杜 | 2026-12-24 | 寒い季節のスマホ操作に便利！エレコムのタッチペンがAmazonでセール中【本日みつけたお買い得情報】 | https://forest.watch.impress.co.jp/docs/serial/goodbuy/2167538.html
+- news | 窓の杜 | 2026-12-24 | ソニーのゲーミングイヤホン＆ヘッドセット「INZONE」が安い！Amazonでセール中【本日みつけたお買い得情報】 | https://forest.watch.impress.co.jp/docs/serial/goodbuy/2167557.html
+- news | 窓の杜 | 2026-12-24 | Ryzen 5 5500GT搭載でメモリ16GBのミニタワーPCが1位。N150搭載の10.1型2in1タブレットも4位にラインクイン【マウスコンピューター売れ筋PCランキング［デスクトップ/ノート総合編 2026/12/24版］】 | https://forest.watch.impress.co.jp/docs/serial/moupcran/2166892.html
+- news | 窓の杜 | 2026-12-24 | 【私の推しツール】【私の推しツール】1枚のイラストを、声で話せるキャラクターへ変換！ | https://forest.watch.impress.co.jp/docs/serial/30threctool/2164521.html
+- news | 窓の杜 | 2026-12-24 | ハードウェアモニター「HWiNFO64 8.70」、データを配信するローカルWebサーバーを搭載／他のデバイスからもセンサーを監視。コマンドやAIエージェント連携にも期待 | https://forest.watch.impress.co.jp/docs/news/2167528.html
+- news | 窓の杜 | 2026-12-24 | ファイル暗号化アプリ「アタッシェケース」に姉妹作、暗号化仮想ドライブを作るアプリが登場／その名も「アタッシェケースドライブ」、Windows/macOSで相互利用が可能 | https://forest.watch.impress.co.jp/docs/news/2167572.html
+- news | 窓の杜 | 2026-12-24 | 自薦もできた「Chrome ウェブストア」の［おすすめ］バッジ廃止、編集チームが選ぶ方式に／ユーザーデータの申告もより明確化。旧API「v1」は2027年6月30日で終了 | https://forest.watch.impress.co.jp/docs/news/2167640.html
+- news | 窓の杜 | 2026-12-24 | あなたの『Amazon Kindle Paperwhite』は最新モデルへの買い替え時？ 歴代モデル徹底比較【山口真弘のおすすめ読書タブレット比較】 | https://forest.watch.impress.co.jp/docs/bookwatch/tabletrecom/2166698.html

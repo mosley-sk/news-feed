@@ -1,9 +1,12 @@
-# media — 2026-12-24 (Tokyo) — 42 items
+# media — 2026-12-24 (Tokyo) — 83 items
 # kind | source | published | title | link
 
 - news | Adweek | 2026-12-23 | 7 Moves That Shaped Agentic Shopping in 2026 | https://www.adweek.com/commerce/7-moves-that-shaped-agentic-shopping-in-2026/
 - news | Adweek | 2026-12-23 | Bought or Earned? How Brands Got Into AI Answers in 2026 | https://www.adweek.com/media/how-brands-bought-their-way-into-ai-answers-in-2026/
 - news | Adweek | 2026-12-23 | 2026 in Review: 5 Lessons From the World’s Leading CMOs | https://www.adweek.com/brand-marketing/2026-in-review-5-lessons-from-the-worlds-leading-cmos/
+- news | Adweek | 2026-12-23 | Friday, Dec. 18 Daily Cable News Ratings: Gutfeld! Wins Primetime | https://www.adweek.com/tvnewser/friday-dec-18-2026-daily-cable-news-ratings/
+- news | Adweek | 2026-12-23 | Dec. 19-20 Daily Cable News Ratings: The Big Weekend Show Owns the Weekend | https://www.adweek.com/tvnewser/dec-19-20-2026-daily-cable-news-ratings/
+- news | Adweek | 2026-12-23 | #AskNewser: What Is It Like for Journalists to Work During the Holidays? | https://www.adweek.com/tvnewser/asknewser-what-is-it-like-for-journalists-to-work-during-the-holidays/
 - news | Billboard | 2026-12-23 | Bobby Helms’ ‘Jingle Bell Rock’ Tops Streaming Songs Chart for the First Time | https://www.billboard.com/pro/bobby-helms-jingle-bell-rock-number-1-streaming-songs/
 - news | Billboard | 2026-12-23 | ‘Maybe We’re Next’ Artist Chxrry Celebrates Beauty and the Power of Possibility | https://www.billboard.com/culture/brand-studio/chxrry-maybe-were-next-makeup-essentials-1236412517/
 - news | Billboard | 2026-12-23 | Stella Lefty Reveals She’s Been Drawing Influence From ‘Traditional Country Music’ for Her Next Album | https://www.billboard.com/music/country/stella-lefty-new-album-traditional-country-music-influence-1236412560/
@@ -14,6 +17,15 @@
 - news | Billboard | 2026-12-23 | 10 Best R&B Songs of 2026: Staff Picks | https://www.billboard.com/lists/best-rb-songs-2026/
 - news | Billboard | 2026-12-23 | Billboard Hot Latin Songs Top 10 Countdown for Dec. 26, 2026 | Billboard Latin | https://www.billboard.com/video/billboard-hot-latin-songs-top-10-countdown-december-26-2026/
 - news | Billboard | 2026-12-23 | These Limited-Edition Madonna Candles From Boy Smells Are Selling Out: Here’s What’s Left | https://www.billboard.com/culture/product-recommendations/madonna-boy-smells-limited-edition-candles-2026-shop-online-1236412635/
+- news | Billboard | 2026-12-23 | Justin Timberlake Previews an Unreleased Song in the Final Episode of ‘Timberlake’ Docuseries | https://www.billboard.com/music/pop/justin-timberlake-wheels-new-song-preview-docuseries-timbaland-1236412902/
+- news | Billboard | 2026-12-23 | Jenni Rivera’s History-Making L.A. Concert Is Coming to Streaming This Christmas: Here’s How to Watch It | https://www.billboard.com/music/latin/jenni-rivera-2011-los-angeles-concert-how-to-watch-1236412936/
+- news | Billboard | 2026-12-23 | Matt Rife, Kevin Bridges & More Make the Monthly Comedy Boxscore Recap: By the Numbers | https://www.billboard.com/lists/matt-rife-tops-november-2026-comedy-boxscore-recap/
+- news | Billboard | 2026-12-23 | Panteón Rococó Temporarily Bids Farewell to the Stage: ‘It’s Time to Enjoy What We’ve Harvested & Embrace What’s to Come’ | https://www.billboard.com/music/latin/panteon-rococo-temporarily-bids-farewell-interview-1236413019/
+- news | Billboard | 2026-12-23 | Inside Kid Cudi’s Dance Pivot With ‘Visions in the Night’: ‘I Follow the Bowie Path’ | https://www.billboard.com/music/rb-hip-hop/kid-cudi-visions-in-the-night-dance-album-ye-movies-1236409845/
+- news | Billboard | 2026-12-23 | Solange Celebrates 10 Years of ‘A Seat at the Table’ With Digital Archive & Merch: ‘This Was the Album I Was Destined to Make’ | https://www.billboard.com/music/rb-hip-hop/solange-a-seat-at-the-table-10th-anniversary-archive-merch-1236413028/
+- news | Billboard | 2026-12-23 | How to Watch Lifetime Christmas Movies for Free Online, Including Titles Starring Dolly Parton, Brandy & Kelly Rowland | https://www.billboard.com/culture/product-recommendations/how-to-watch-lifetime-christmas-movies-free-online-1236412998/
+- news | Billboard | 2026-12-24 | Watch Travis Scott & ‘Grand Theft Auto VI’ Star Manni L. Perez Take Over Vice City for the Heist of a Lifetime in ‘Burn This Sh– Down’ Video | https://www.billboard.com/music/rb-hip-hop/travis-scott-grand-theft-auto-vi-manni-l-perez-lucia-burn-this-shit-down-video-1236412661/
+- news | Billboard | 2026-12-24 | Lizzo Reveals She Underwent Hair Transplant After Struggling With Traction Alopecia: ‘We’re Gonna Fill These Edges In, Honey’ | https://www.billboard.com/music/rb-hip-hop/lizzo-hair-transplant-traction-alopecia-1236413111/
 - news | Deadline | 2026-12-23 | Aura Entertainment Acquires U.S. Rights To Sci-Fi ‘UAP’ With Joel Courtney, Celeste O’Connor, Josh Macqueen, Charlie Evans & Amelie Zilber | https://deadline.com/2026/12/joel-courtney-sci-fi-uap-us-release-aura-entertainment-1237257219/
 - news | Deadline | 2026-12-23 | Deadline’s Top 10 Broadway Shows Of 2026, Along With Some Misfires & A Look Ahead | https://deadline.com/2026/12/best-broadway-shows-2026-1237244584/
 - news | Deadline | 2026-12-23 | Clint Eastwood Remembered: TV’s ‘Rawhide’ Star On The Directors Who Made Him A Hollywood Legend | https://deadline.com/2026/12/clint-eastwood-remembered-sergio-leone-don-siegel-1237257124/
@@ -26,12 +38,27 @@
 - news | Deadline | 2026-12-23 | Leonardo DiCaprio Remembers His ‘J. Edgar’ Director Clint Eastwood: “A Legend And An Absolute Original” | https://deadline.com/2026/12/leonardo-dicaprio-clint-eastwood-tribute-1237257479/
 - news | Deadline | 2026-12-23 | ‘Clarissa’: Read The Screenplay That Found A Sublime Home For Mrs. Dalloway In Nigeria | https://deadline.com/2026/12/clarissa-script-read-the-screenplay-chuko-esiri-1237256012/
 - news | Deadline | 2026-12-23 | Skydance CEOs Say “More Change Ahead” At Company, Thank Staffers In Year-End Letter | https://deadline.com/2026/12/skydance-ceos-say-more-change-ahead-at-company-thank-staffers-in-year-end-letter-1237257534/
+- news | Deadline | 2026-12-23 | New M. Night Shyamalan Movie Coming In 2028, ‘Animal Friends’ Unscheduled In Warner Bros Release-Date Shuffle | https://deadline.com/2026/12/new-m-night-shyamalan-release-date-animal-friends-news-1237257537/
+- news | Deadline | 2026-12-23 | Clint Eastwood’s Cause Of Death Confirmed | https://deadline.com/2026/12/clint-eastwood-cause-of-death-1237257541/
+- news | Deadline | 2026-12-23 | The Night Clint Eastwood Saved The Oscars From Charlton Heston (Video) | https://deadline.com/2026/12/clint-eastwood-saved-oscars-charlton-heston-video-1973-1237257553/
+- news | Deadline | 2026-12-23 | ‘Cupertino’ Creators Michelle & Robert King Accuse Real-Life Tech Bros Of Stealing Plot Points From Their CBS Drama: “Find Your Own” | https://deadline.com/2026/12/cupertino-creators-tech-bros-inteview-1237252754/
+- news | Deadline | 2026-12-23 | Meryl Streep Remembers Her ‘Bridges Of Madison County’ Co-Star & Director Clint Eastwood As “Singularly American Giant” | https://deadline.com/2026/12/meryl-streep-clint-eastwood-tribute-bridges-of-madison-county-1237257618/
+- news | Deadline | 2026-12-24 | ‘Frisco King’ Launches As Best Paramount+ Original Since ‘Dutton Ranch’ | https://deadline.com/2026/12/frisco-king-premiere-viewership-paramount-record-1237257735/
+- news | Deadline | 2026-12-24 | ‘Heated Rivalry’ Wraps ‘A Kingfisher Christmas’ Special Starring François Arnaud & Robbie G.K. | https://deadline.com/2026/12/heated-rivalry-wraps-a-kingfisher-christmas-special-1237257716/
+- news | Deadline | 2026-12-24 | Everything We Know About The Hulu Adaptation of ‘Count My Lies’ So Far | https://deadline.com/feature/count-my-lies-adaptation-news-updates-1236783186/
+- news | Deadline | 2026-12-24 | Kevin Feige Reveals ‘Avengers: Secret Wars’ Is “The End Of Our Multiverse Saga” | https://deadline.com/2026/12/kevin-feige-avengers-secret-wars-end-multiverse-saga-1237257054/
+- news | Deadline | 2026-12-24 | All Five ‘Twilight Saga’ Films Starring New Bond Robert Pattinson Set For China Release; ‘Dune 3’ Tickets Still On Sale | https://deadline.com/2026/12/twilight-saga-dune-3-robert-pattinson-china-film-group-1237257810/
+- news | Deadline | 2026-12-24 | ‘Emily in Paris’ Stars Tease There’s “Always The Potential For More” After Final Season: “We’re Open To It” | https://deadline.com/2026/12/emily-in-paris-stars-tease-always-potential-more-1237257817/
 - news | Digiday | 2026-12-23 | How Wendy’s and Asics drove full-funnel outcomes with Sponsored Snaps | https://digiday.com/sponsored/how-wendys-and-asics-drove-full-funnel-outcomes-with-sponsored-snaps/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-24 | Digiday’s guide to what’s in and out for publishers in 2027 | https://digiday.com/media/digidays-guide-to-whats-in-and-out-for-publishers-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-24 | Digiday+ Research: How content formats shape creator campaign performance | https://digiday.com/marketing/digiday-research-how-content-formats-shape-creator-campaign-performance/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-24 | The creator economy’s winners and losers of 2026 | https://digiday.com/media/the-creator-economys-winners-and-losers-of-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
 - news | Podnews | 2026-12-22 | Are you telling your listener the truth? | https://podnews.net/update/pay-to-play-truth
 - news | Podnews | 2026-12-23 | The most powerful people in podcasting? | https://podnews.net/update/powerful-people-2026
 - news | The Ankler | 2026-12-23 | 2026 Box Office: 17 Hits, Misses & Hard Lessons | https://theankler.com/biggest-box-office-hits-misses-2026-lessons-learned/
 - news | The Ankler | 2026-12-23 | ☀️ SKYDANCE-NETFLIX ‘Ray Gunn’ Flops, 8-Yr-Old ‘The Grinch’ Rules | https://theankler.com/skydance-netflix-ray-gunn-flops/
 - news | The Ankler | 2026-12-23 | 40 Top TV Execs Reveal What They Binge — Besides Their Own Shows | https://theankler.com/best-tv-shows-to-binge-watch-over-holidays-hollywood-recommendations/
+- news | The Ankler | 2026-12-23 | BTS Had a Blockbuster Year. K-Pop Stocks Had a Bloodbath | https://theankler.com/bts-hybe-k-pop-stocks/
 - news | TheWrap | 2026-12-23 | Florence Pugh and Zoe Kazan on Their Version of ‘East of Eden’: ‘Challenging the Limits of Empathy’ | https://www.thewrap.com/creative-content/tv-shows/florence-pugh-zoe-kazan-east-of-eden-interview/
 - news | TheWrap | 2026-12-23 | The 25 Best Scenes in the MCU, Ranked | https://www.thewrap.com/creative-content/movies/best-mcu-scenes-ranked/
 - news | TheWrap | 2026-12-23 | ‘Avengers’ Will Rule the Xmas Box Office, But There’s Plenty of Room for New Releases | https://www.thewrap.com/creative-content/movies/avengers-will-rule-the-xmas-box-office/
@@ -42,4 +69,18 @@
 - news | TheWrap | 2026-12-23 | Hillary Clinton Recalls Real-Life ‘Home Alone’ Moment Leaving Her Daughter at the Kremlin | https://www.thewrap.com/culture-lifestyle/culture/hillary-clinton-home-alone-left-daughter-at-kremlin/
 - news | TheWrap | 2026-12-23 | How TikTok Awards Nominees Utilize Social Media to Get Into Film and TV | https://www.thewrap.com/culture-lifestyle/culture/tiktok-awards-nominees-my-show-is-on-tv-film-interviews/
 - news | TheWrap | 2026-12-23 | Morgan Freeman Remembers Clint Eastwood’s ‘Quiet Wisdom’ and ‘Generosity of Spirit’ | https://www.thewrap.com/creative-content/movies/morgan-freeman-tribute-clint-eastwood-dead/
+- news | TheWrap | 2026-12-23 | Skydance’s David Ellison and Ynon Kreiz Acknowledge ‘Challenging’ Year, Warn Employees of ‘More Change’ Ahead | https://www.thewrap.com/industry-news/business/skydance-david-ellison-ynon-kreiz-warn-employees-of-more-change-ahead/
+- news | TheWrap | 2026-12-23 | Channing Tatum Dedicates Record-Breaking ‘Avengers: Doomsday’ Release to 8-Year-Old Self | https://www.thewrap.com/creative-content/movies/channing-tatum-avengers-doomsday-gambit-dedication-celebration/
+- news | TheWrap | 2026-12-23 | ‘Ray Gunn’ Arrives: How Brad Bird’s Passion Project Came to Life | https://www.thewrap.com/creative-content/movies/ray-gunn-making-of-brad-bird-scarlett-johansson-tom-waits/
+- news | TheWrap | 2026-12-23 | Scarlett Johansson Calls Ari Aster’s ‘Scapegoat’ Production ‘Intense’: ‘Don’t Know How I’m Gonna Finish This’ | https://www.thewrap.com/creative-content/movies/scarlett-johansson-ari-aster-scapegoat-production-comments/
+- news | TheWrap | 2026-12-23 | ‘Avengers: Doomsday’ Director Faces Fan Backlash After Saying Marvel Movies Are for Kids | https://www.thewrap.com/creative-content/movies/avengers-doomsday-joe-russo-slammed-marvel-fans-audience-comments/
+- news | TheWrap | 2026-12-23 | Robert Carradine’s Family Reaches Settlement in Wrongful Death Suit Over Actor’s Psychiatric Care | https://www.thewrap.com/industry-news/public-policy-legal/robert-carradine-family-settlement-lawsuit/
+- news | TheWrap | 2026-12-23 | How Frankie Valli Created the American ‘Jersey Guy’ | Guest Column | https://www.thewrap.com/creative-content/music/frankie-valli-american-jersey-guy-legacy-guest-column/
+- news | TheWrap | 2026-12-24 | Meryl Streep Calls Clint Eastwood a ‘Singularly American Giant’ in Heartfelt Tribute | https://www.thewrap.com/creative-content/movies/meryl-streep-clint-eastwood-tribute/
+- news | TheWrap | 2026-12-24 | Every Marvel Movie and Show of 2026, Ranked | https://www.thewrap.com/creative-content/what-to-watch/every-marvel-movie-and-show-of-2026-ranked/
+- news | TheWrap | 2026-12-24 | Sam Altman Calls for Federal Oversight as AI Models ‘Are Now Smarter Than People in Some Important Ways’ | https://www.thewrap.com/industry-news/tech/sam-altman-calls-for-ai-federal-oversight/
+- news | Tubefilter | 2026-12-23 | The new 1%: A small proportion of TikTok Live viewers deliver more than 90% of gift value | https://www.tubefilter.com/2026/12/23/tiktok-live-gift-percentage-tik-monitor/
+- news | Tubefilter | 2026-12-23 | Walmart is putting creators to work for major retail brands | https://www.tubefilter.com/2026/12/23/walmart-creator-for-advertisers-retail-network/
+- news | Tubefilter | 2026-12-24 | Have you heard? LaurenZside’s gender gap, Jesser’s award, and Asmongold’s deep clean. | https://www.tubefilter.com/2026/12/23/have-you-heard-laurenzside-jesser-asmongold/
+- news | Tubefilter | 2026-12-24 | The creator economy is still wrestling with the fallout of YouTube’s redefined “view” | https://www.tubefilter.com/2026/12/23/public-views-inflation-youtube-marketing/
 - official | YouTube Blog | 2026-12-23 | Emily D. Baker on the power of live streaming and memberships | https://blog.youtube/creator-and-artist-stories/youtube-live-features-monetization-emily-d-baker/

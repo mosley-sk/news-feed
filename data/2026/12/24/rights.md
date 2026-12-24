@@ -1,4 +1,4 @@
-# rights — 2026-12-24 (Tokyo) — 22 items
+# rights — 2026-12-24 (Tokyo) — 23 items
 # kind | source | published | title | link
 
 - blog | ACLU | 2026-12-23 | The NSA Wants to Regulate Mathematical Research That Could Reveal Encryption Weaknesses | https://www.aclu.org/news/privacy-technology/nsa-regulation-of-ai
@@ -23,3 +23,4 @@
 - news | netzpolitik.org (German) | 2026-12-23 | Massiver Beschwerdeanstieg: Wie Datenschutzbehörden mit der KI-Flut umgehen | https://netzpolitik.org/2026/massiver-beschwerdeanstieg-wie-datenschutzbehoerden-mit-der-ki-flut-umgehen/
 - news | netzpolitik.org (German) | 2026-12-23 | Elektronische Fußfessel: „Die Annahme, mein Mandant sei gefährlich, hat keine Grundlage“ | https://netzpolitik.org/2026/elektronische-fussfessel-die-annahme-mein-mandant-sei-gefaehrlich-hat-keine-grundlage/
 - news | netzpolitik.org (German) | 2026-12-23 | 2026: Das Jahr in Zahlen | https://netzpolitik.org/2026/2026-das-jahr-in-zahlen/
+- news | netzpolitik.org (German) | 2026-12-24 | „Grenzpartnerschaft“: Innenminister Dobrindt verhandelt mit den USA über Zugriff auf deutsche Polizeidaten | https://netzpolitik.org/2026/grenzpartnerschaft-innenminister-dobrindt-verhandelt-mit-den-usa-ueber-zugriff-auf-deutsche-polizeidaten/

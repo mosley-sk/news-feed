@@ -1,4 +1,4 @@
-# health — 2026-12-24 (Tokyo) — 74 items
+# health — 2026-12-24 (Tokyo) — 92 items
 # kind | source | published | title | link
 
 - news | Medical Xpress | 2026-12-23 | Gut enzyme leakage may help explain how aging affects organs | https://medicalxpress.com/news/2026-12-gut-enzyme-leakage-aging-affects.html
@@ -31,6 +31,24 @@
 - news | Medical Xpress | 2026-12-23 | How the skin's immune system finds its balance after stem cell transplantation | https://medicalxpress.com/news/2026-12-skin-immune-stem-cell-transplantation.html
 - news | Medical Xpress | 2026-12-23 | Exercise does not cause atrial fibrillation in men, study shows | https://medicalxpress.com/news/2026-12-atrial-fibrillation-men.html
 - news | Medical Xpress | 2026-12-23 | Molecular switch helps explain how lung arteries narrow in a form of pulmonary hypertension | https://medicalxpress.com/news/2026-12-molecular-lung-arteries-narrow-pulmonary.html
+- news | Medical Xpress | 2026-12-23 | Can't sleep? What to know before you reach for melatonin | https://medicalxpress.com/news/2026-12-melatonin.html
+- news | Medical Xpress | 2026-12-23 | Beyond counting pills: New score could help target medication reviews | https://medicalxpress.com/news/2026-12-pills-score-medication.html
+- news | Medical Xpress | 2026-12-23 | WHO says COVID vaccines still effective | https://medicalxpress.com/news/2026-12-covid-vaccines-effective.html
+- news | Medical Xpress | 2026-12-23 | 'Molecular sponge' can reduce heart inflammation and preserve cardiac function | https://medicalxpress.com/news/2026-12-molecular-sponge-heart-inflammation-cardiac.html
+- news | Medical Xpress | 2026-12-23 | For cancer patients 65+, this tool may help treatment decisions | https://medicalxpress.com/news/2026-12-cancer-patients-tool-treatment-decisions.html
+- news | Medical Xpress | 2026-12-23 | Turning the body into its own drug factory: The rise of in vivo cell therapy | https://medicalxpress.com/news/2026-12-body-drug-factory-vivo-cell.html
+- news | Medical Xpress | 2026-12-23 | National trial finds free mobile app improves teen recovery after spine surgery | https://medicalxpress.com/news/2026-12-national-trial-free-mobile-app.html
+- news | Medical Xpress | 2026-12-23 | GLP-1 use linked to lower cardiovascular risk among adults with liver disease | https://medicalxpress.com/news/2026-12-glp-linked-cardiovascular-adults-liver.html
+- news | Medical Xpress | 2026-12-23 | Higher levels of inflammation marker associated with faster cognitive decline | https://medicalxpress.com/news/2026-12-higher-inflammation-marker-faster-cognitive.html
+- news | Medical Xpress | 2026-12-23 | Smoking doesn't just cause lung cancer—it shapes which mutations help tumors grow | https://medicalxpress.com/news/2026-12-doesnt-lung-cancer-mutations-tumors.html
+- news | Medical Xpress | 2026-12-23 | Astrocytes—rising stars in the fight against brain metastases | https://medicalxpress.com/news/2026-12-astrocytes-stars-brain-metastases.html
+- news | Medical Xpress | 2026-12-23 | One protein's buildup is associated with three neurodegenerative diseases | https://medicalxpress.com/news/2026-12-protein-buildup-neurodegenerative-diseases.html
+- news | Medical Xpress | 2026-12-23 | Novel sonographic enthesitis score can support diagnosis of psoriatic arthritis | https://medicalxpress.com/news/2026-12-sonographic-enthesitis-score-diagnosis-psoriatic.html
+- news | Medical Xpress | 2026-12-23 | Childhood appendectomy linked to higher risk for subsequent inflammatory bowel disease | https://medicalxpress.com/news/2026-12-childhood-appendectomy-linked-higher-subsequent.html
+- news | Medical Xpress | 2026-12-23 | Atomic-scale images map a brain receptor that could guide the search for addiction treatments | https://medicalxpress.com/news/2026-12-atomic-scale-images-brain-receptor.html
+- news | Medical Xpress | 2026-12-23 | Experimental vaccine shows promise in protecting against stomach cancer | https://medicalxpress.com/news/2026-12-experimental-vaccine-stomach-cancer.html
+- news | Medical Xpress | 2026-12-23 | Pediatric gastroparesis negatively impacts quality of life | https://medicalxpress.com/news/2026-12-pediatric-gastroparesis-negatively-impacts-quality.html
+- news | Medical Xpress | 2026-12-23 | Looking for a family doctor? Here are some tips from the trenches | https://medicalxpress.com/news/2026-12-family-doctor-trenches.html
 - news | STAT News | 2026-12-23 | Opinion: STAT+: Japan’s risky experiment in regenerative medicine oversight is no model for the U.S. | https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/?utm_campaign=rss
 - news | STAT News | 2026-12-23 | Opinion: Your AI remembers your health history. Can you take it with you? | https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/?utm_campaign=rss
 - news | STAT News | 2026-12-23 | Alan Behm had health insurance through his truck driving job. It failed him when he needed it most | https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/?utm_campaign=rss

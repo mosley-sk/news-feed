@@ -1,4 +1,4 @@
-# video — 2026-12-24 (Tokyo) — 57 items
+# video — 2026-12-24 (Tokyo) — 88 items
 # kind | source | published | title | link
 
 - news | CineD | 2026-12-23 | LUMIX Flow 1.8 and Lab 3.2 Add SHX1 Support and Frame Preview | https://www.cined.com/lumix-flow-1-8-and-lab-3-2-add-shx1-support-and-frame-preview/
@@ -11,6 +11,7 @@
 - news | DPReview | 2026-12-23 | The 2026 photography gear DPReview readers want most | https://www.dpreview.com/articles/the-2026-photography-gear-dpreview-readers-want-most/
 - news | DaVinci Resolve coverage via Google News | 2026-12-21 | I Hate AI Slop, But These 6 AI Video Editing Tools Are Too Good to Ignore - PCMag | https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS2NXajhlN2Znd2dpSVhLRDdKRFdwaGVpVWJselhOcTRyTnN4eWZQVnVZWW1kWFNYVHRfRjM2dTltN3liU0ZmNjVEU1hIUE9XbkQwaUU5LVR1aGJkQWpyR0xKQVM2QWcta3Noc1QzNjR5RjQ4amtSTjlXSU1IRVlFNHVOLV9idTdScFE0YTYwT0NlY2x4dnBNVVdCWWFoQkNxb2tYYlpUcUo?oc=5
 - news | DaVinci Resolve coverage via Google News | 2026-12-22 | Deerstalker Pictures’ The Exorcism of Nixie Shot with Blackmagic Cameras - FilmInk | https://news.google.com/rss/articles/CBMiswFBVV95cUxNdHdhZGxIQWlrSGpEVzlBMThjRVZTVXdCN3gwR0hmUkZ1V0tvZm1xMnlNcENFQzhyTmVwVDh6M2lvbENHZGxhaUQ1NGZIYVhIY3RGTVNJaWZtRUlTWU1Jb2RLWF9fTkpYVURwbVdjenQwNTIxLWlLSHJ1YXkwTzFicGFNR1FoY24yVmFSeGlrVU00VVdWemUyU0stXzM5YmlBbHZfRWJJZXozMUNQek15OGhvcw?oc=5
+- news | DaVinci Resolve coverage via Google News | 2026-12-23 | The Boys Season Five Graded with DaVinci Resolve Studio - FilmInk | https://news.google.com/rss/articles/CBMingFBVV95cUxPUDlybjlxWEJUOTRRV0xibzIxWnlNRndMNU5aOWtRcDlNTkxUdE0zTW5yNVZxSkNmRXU4TERVVkhWbDJsYVlxSnR4ZzdVYmQ1RDZKMVQzQlplTEFUUzhwQXZJRmk0VFJ2OVNralJsZDd2a2RuSGZ6cnZVVFRYaU9GQklGTG5LcjdUZ2xSNkQxS1ZYRVVJaUxyWTdHMkhsZw?oc=5
 - news | DaVinci Resolve coverage via Google News | 2026-12-23 | RØDE Brings a New Switching Workflow and USB-C 4K ISO Recording to RØDECASTER VIDEO - No Film School | https://news.google.com/rss/articles/CBMiaEFVX3lxTE15aU9kY0hoeWd2Tzdtb2ZaNDZQTzJGbUEyVkpIWm1yOFVIalJEbDQ3VGhsS0JwbDAyNE84VE85WkxaWnVBVTNGOExGQ2hoZm01WDVYMkFZOFNpU1ZKSXNsNk1JaDAzMWt1?oc=5
 - news | Digital Camera World | 2026-12-23 | Viltrox AF 75mm f/1.2 Pro review: ready for your close-up? This stunning APS-C portrait lens is ideal for tight head shots | https://www.digitalcameraworld.com/cameras/lenses/viltrox-af-75mm-f-1-2-pro-review
 - news | Digital Camera World | 2026-12-23 | Panasonic Lumix SHX1 review: The next big step up for Lumix filmmakers | https://www.digitalcameraworld.com/cameras/cinema-cameras/panasonic-lumix-shx1-review
@@ -21,6 +22,12 @@
 - news | Digital Camera World | 2026-12-23 | These 4 new space photos are like Christmas picture puzzles. But look closer: one photo hides more than one Christmas icon | https://www.digitalcameraworld.com/photography/astrophotography/these-4-new-space-photos-are-like-christmas-picture-puzzles-but-look-closer-one-photo-hides-more-than-one-christmas-icon
 - news | Digital Camera World | 2026-12-23 | Aura Ink 10" review: this downsized frame has an uprated E Ink panel, for photos that look like proper prints | https://www.digitalcameraworld.com/tech/digital-photo-frames/aura-ink-10-review
 - news | Digital Camera World | 2026-12-23 | Sorry, trendy compact cameras, but for under $900, I’d choose the “unapologetically retro” Nikon Zf c mirrorless | https://www.digitalcameraworld.com/cameras/mirrorless-cameras/sorry-trendy-compact-cameras-but-for-under-usd900-id-choose-the-unapologetically-retro-nikon-zf-c-mirrorless
+- news | Digital Camera World | 2026-12-23 | The vibe coding trend feels like a camera wishlist. The latest wish? Autofocus improvements on older Fujifilm cameras | https://www.digitalcameraworld.com/cameras/the-vibe-coding-trend-feels-like-a-camera-wish-list-the-latest-wish-autofocus-improvements-on-older-fujifilm-cameras
+- news | Digital Camera World | 2026-12-23 | From abstract art to a 1.8-billion-pixel panorama, these 8 photographs celebrate the art of science as Curiosity rover sets a record 5,112 days on Mars | https://www.digitalcameraworld.com/photography/astrophotography/from-abstract-art-to-a-1-8-billion-pixel-panorama-these-8-photographs-celebrate-the-art-of-science-as-curiosity-rover-sets-a-record-5-112-days-on-mars
+- news | Digital Camera World | 2026-12-24 | 8 viral photography news stories of 2026 – from on top of the Rockefeller Center to the icy depths of the Antarctic Ocean | https://www.digitalcameraworld.com/photography/8-viral-photography-news-stories-of-2026-from-on-top-of-the-rockefeller-center-to-the-icy-depths-of-the-antarctic-ocean
+- news | Newsshooter | 2026-12-23 | Tilta Camera Cage for Osmo 360 II with Horizontal Mounting Kit | https://www.newsshooter.com/2026/12/23/tilta-camera-cage-for-osmo-360-ii-with-horizontal-mounting-kit/
+- news | Newsshooter | 2026-12-24 | OWC USB4 Portable Dock Review | https://www.newsshooter.com/2026/12/23/owc-usb4-portable-dock-review/
+- news | Newsshooter | 2026-12-24 | AltCineCam NIKODA– a retro-styled Prototype Digital Cinema Camera | https://www.newsshooter.com/2026/12/23/altcinecam-nikoda-a-retro-styled-prototype-digital-cinema-camera/
 - news | No Film School | 2026-12-23 | Nanlite Pico LED Mini Pocket Light | https://nofilmschool.com/nanlite-pico-led-mini-pocket-light
 - news | No Film School | 2026-12-23 | Clint Eastwood Movie Lines That Became Part of Everyday Language | https://nofilmschool.com/clint-eastwood-everyday-lines
 - news | No Film School | 2026-12-23 | How 'The Bear' Cinematographer Andrew Wehde Reinvented the Show’s Look for Season 5 | https://nofilmschool.com/andrew-wehde-the-bear-cinematography
@@ -31,8 +38,14 @@
 - news | No Film School | 2026-12-23 | Atomos Drops a Pretty Major Firmware Update That Boosts a Range of Its Top Monitor-Recorders | https://nofilmschool.com/atomos-firmware-update-12-9-0
 - news | No Film School | 2026-12-23 | How Editor Julia Grove, ACE, Turned 'Paradise' Into a Tighter 60-Minute "Graceland" Premiere | https://nofilmschool.com/jullia-grove-paradise-editor
 - news | No Film School | 2026-12-23 | Kofi Yeboah on Shooting Vertiscope, the Lumix SHX1, and Making Your Own Opportunities | https://nofilmschool.com/kofi-yeboah-on-shooting-vertiscope-the-lumix-shx1-and-making-your-own-opportunities
+- news | No Film School | 2026-12-24 | From Capture to Final Cut: A Smarter Post-Production Workflow with LUMIX | https://nofilmschool.com/lumix-production-workflow
 - news | PRONEWS | 2026-12-23 | Progl+Gerlach、PTZカメラ用マウント関連5製品発売 | https://jp.pronews.com/news/202612231757811261.html
 - news | PRONEWS | 2026-12-23 | AIクリエイター認定機構、生成AI利用確認書とチェックシート公開 | https://jp.pronews.com/news/202612231908811166.html
+- news | PRONEWS | 2026-12-23 | TTArtisan、24mm F5.6ティルトシフトレンズ発売 | https://jp.pronews.com/news/202612240843811338.html
+- news | PRONEWS | 2026-12-24 | H&Y、「REVORING Mark II」に46-62mm追加 | https://jp.pronews.com/news/202612240916811327.html
+- news | PRONEWS | 2026-12-24 | TTArtisan、GFX用24mm F5.6シフトレンズ発売 | https://jp.pronews.com/news/202612240929811144.html
+- news | PRONEWS | 2026-12-24 | ハイライトの振る舞いに自由を。Thypoch 「Ksana 35mm f/2 ASPH.」レビュー [OnGoingReView] | https://jp.pronews.com/review/202612231146811177.html
+- news | PRONEWS | 2026-12-24 | 映像伝送部門発表。現場の映像をつなぎ、確かめる新製品 Vol.04 [PRONEWS AWARD 2026] | https://jp.pronews.com/news/202612241301808372.html
 - news | PetaPixel | 2026-12-23 | MyFlickrYear Lets Photographers Recap Their 2026 | https://petapixel.com/2026/12/23/myflickryear-lets-photographers-recap-their-2026/
 - news | PetaPixel | 2026-12-23 | Trail Camera Captures Wild Lynx Playing with a Ball | https://petapixel.com/2026/12/23/trail-camera-captures-wild-lynx-playing-with-a-ball/
 - news | PetaPixel | 2026-12-23 | Macro Photographer Reveals the Secret World of the Insects of China’s Wetlands | https://petapixel.com/2026/12/23/macro-photographer-reveals-the-secret-world-of-the-insects-of-chinas-wetlands/
@@ -47,6 +60,7 @@
 - news | PetaPixel | 2026-12-23 | Cinematographer Set Record for Highest Drone Flight Ever While Filming Above Mount Everest | https://petapixel.com/2026/12/23/cinematographer-set-record-for-highest-drone-flight-ever-while-filming-above-mount-everest/
 - news | PetaPixel | 2026-12-23 | Darkroom Update Adds AVIF and JPEG XL Export, Video Editing Tools, and More | https://petapixel.com/2026/12/23/darkroom-update-adds-avif-and-jpeg-xl-export-video-editing-tools-and-more/
 - news | PetaPixel | 2026-12-23 | Photographers Gain Some Clarity After Sony Pulls Bid to Buy Tamron | https://petapixel.com/2026/12/23/photographers-gain-some-clarity-after-sony-pulls-bid-to-buy-tamron/
+- news | PetaPixel | 2026-12-23 | Nikon in 2026: A Strong Year Headlined by the Z70 | https://petapixel.com/2026/12/23/nikon-in-2026-a-strong-year-headlined-by-the-z70/
 - news | ProVideo Coalition | 2026-12-23 | TECNO reveals a 260mm telephoto adapter for smartphones | https://www.provideocoalition.com/tecno-reveals-a-260mm-telephoto-adapter-for-smartphones/
 - news | ProVideo Coalition | 2026-12-23 | Tamron Ends Review After Sony Withdraws Acquisition Proposal | https://www.provideocoalition.com/sony-withdraws-tamron-acquisition-proposal/
 - news | ProVideo Coalition | 2026-12-23 | Panasonic Updates LUMIX Flow and LUMIX Lab With SHX1 Support | https://www.provideocoalition.com/panasonic-lumix-flow-lab-app-updates/
@@ -54,7 +68,24 @@
 - news | ProVideo Coalition | 2026-12-23 | Omnicom’s Adobe Practice Releases Adobe MAX 2026 Wrap-Up Report | https://www.provideocoalition.com/omnicom-adobe-max-2026-report/
 - news | ProVideo Coalition | 2026-12-23 | Fujifilm RAW FILE CONVERTER EX 3.0 Adds X-T30 III Support | https://www.provideocoalition.com/fujifilm-raw-file-converter-ex-3-x-t30-iii-compatibility/
 - news | ProVideo Coalition | 2026-12-23 | Art of the Frame Podcast: Editors on Editing with “Behemoth” Editor John Gilroy | https://www.provideocoalition.com/art-of-the-frame-podcast-editors-on-editing-with-behemoth-editor-john-gilroy/
+- news | ProVideo Coalition | 2026-12-23 | Art of the Frame Podcast: The Alan Smithee Round Table – CtrlMovie | https://www.provideocoalition.com/art-of-the-frame-podcast-the-alan-smithee-round-table-ctrlmovie/
 - news | RedShark News | 2026-12-23 | Fujifilm Plus Kit, Petzval cine, Blackmagic Camera 10.4: news roundup | https://www.redsharknews.com/news-roundup-fujifilm-lomography-matthews-blackmagic
 - news | RedShark News | 2026-12-23 | Camera Raw 19.1: film negatives and Lighting masks | https://www.redsharknews.com/adobe-camera-raw-19-1-analog-film-lighting-masks
+- news | RedShark News | 2026-12-24 | DJI takes 73% of action, 360, and gimbal cameras | https://www.redsharknews.com/dji-action-360-gimbal-camera-market-share-q3-2026
+- news | Y.M.Cinema | 2026-12-23 | Dune: Part Three: Three Film Formats, Three Cinematic Languages | https://ymcinema.com/2026/12/23/dune-part-three-film-formats/
 - news | デジカメ Watch | 2026-12-23 | フィルターブランドKANIから、風景撮影に役立つiOSアプリ 太陽・月・潮位の情報やNDフィルター装着時の露出計算など | https://dc.watch.impress.co.jp/docs/news/2167378.html
 - news | デジカメ Watch | 2026-12-23 | 本日のお買い得商品 筒型のPhillips充電式カイロが43%OFF | https://dc.watch.impress.co.jp/docs/news/saleitem/2167445.html
+- news | デジカメ Watch | 2026-12-23 | 岡嶋和幸の「あとで買う」 2,064点目：魔法瓶のような保温効果が得られる靴下 - デジカメ Watch | https://dc.watch.impress.co.jp/docs/column/okajima/2167337.html
+- news | デジカメ Watch | 2026-12-23 | 私はこれを買いました！：スペックだけではない地道な進化を実感 α7 V（曽根原昇） | https://dc.watch.impress.co.jp/docs/review/buy/2167132.html
+- news | デジカメ Watch | 2026-12-23 | キャンペーン：現在開催中のメーカーキャンペーン一覧 | https://dc.watch.impress.co.jp/docs/news/campaign/2163849.html
+- news | デジカメ Watch | 2026-12-24 | 週刊アンケート：【結果発表】コンパクトデジタルカメラを使っている？ | https://dc.watch.impress.co.jp/docs/enquete/2167458.html
+- news | デジカメ Watch | 2026-12-24 | 星野リゾート限定の「写ルンです」雪旅パッケージが登場 Instagramで「雪旅フォトコンテスト」も初開催 | https://dc.watch.impress.co.jp/docs/news/2167536.html
+- news | デジカメ Watch | 2026-12-24 | DJIの“ドローン無料飛行体験会”が姫路市で開催 Avata 360やMavic 4 Proなど3機種の操縦体験 | https://dc.watch.impress.co.jp/docs/news/event/2167571.html
+- news | デジカメ Watch | 2026-12-24 | シグマ、「FUJIFILM X-T6」と「17-40mm F1.8 DC｜Art」の組み合わせで不具合を確認 | https://dc.watch.impress.co.jp/docs/news/2167592.html
+- news | デジカメ Watch | 2026-12-24 | 私はこれを買いました！：AF対応マウントアダプターで意外な発見 LA-FE2（武石修） | https://dc.watch.impress.co.jp/docs/review/buy/2166684.html
+- news | デジカメ Watch | 2026-12-24 | 京都・奈良観光の拠点にも…「東横INN JR宇治駅南口」が12月25日（金）オープン | https://dc.watch.impress.co.jp/docs/news/2167620.html
+- news | デジカメ Watch | 2026-12-24 | 明日だけ、パガーニのハイパーカーが一般公開 世界限定10台「ウアイラ・コーダルンガ・スピードスター」 | https://dc.watch.impress.co.jp/docs/news/event/2167016.html
+- news | デジカメ Watch | 2026-12-24 | 鈴鹿サーキットをマイカーで走行…JAFが申し込みを受付中 フルコースを2周 記念撮影も | https://dc.watch.impress.co.jp/docs/news/2167093.html
+- news | デジカメ Watch | 2026-12-24 | キヤノン「エクステンダーRF1.4x／RF2x」の一部が無償修理 レンズに固定できない事象が発生 | https://dc.watch.impress.co.jp/docs/news/2167696.html
+- news | デジカメ Watch | 2026-12-24 | 角型・丸型フィルターが収納できるショルダーバッグ H&Y Filtersとのコラボモデル | https://dc.watch.impress.co.jp/docs/news/2167726.html
+- news | デジカメ Watch | 2026-12-24 | 本日のお買い得商品 コンパクトに折りたためるライトスタンドがタイムセール中 | https://dc.watch.impress.co.jp/docs/news/saleitem/2167722.html

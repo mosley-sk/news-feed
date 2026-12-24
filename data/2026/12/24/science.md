@@ -1,8 +1,9 @@
-# science — 2026-12-24 (Tokyo) — 78 items
+# science — 2026-12-24 (Tokyo) — 106 items
 # kind | source | published | title | link
 
 - institute | MIT News (research) | 2026-12-23 | Study may explain how the adult brain can learn new information quickly | https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223
 - institute | MIT News (research) | 2026-12-23 | Physicists use light to “see” an atom, without actually illuminating it | https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223
+- institute | MIT News (research) | 2026-12-24 | Wage inequality among members hinders unions | https://news.mit.edu/2026/wage-inequality-among-members-hinders-unions-1224
 - journal | Nature | 2026-12-23 | Squeaky sneakers and a big Schrödinger’s cat — the Nature Podcast highlights of 2026 | https://www.nature.com/articles/d41586-026-03924-0
 - journal | Nature | 2026-12-23 | Stabilizing low work function by basic phenoxides for organic photovoltaics | https://www.nature.com/articles/s41586-026-11569-2
 - journal | Nature | 2026-12-23 | Defective human somitogenesis in the absence of HOX genes | https://www.nature.com/articles/s41586-026-11564-7
@@ -40,6 +41,14 @@
 - journal | Nature Communications | 2026-12-23 | Momentum structure of superconductivity and sublattice effects from quasiparticle interference in CsV 3 Sb 5 | https://www.nature.com/articles/s41467-026-79934-3
 - journal | Nature Communications | 2026-12-23 | Real-time measurement of mean systemic filling pressure and cardiac efficiency in the intensive care unit | https://www.nature.com/articles/s41467-026-80717-z
 - journal | Nature Communications | 2026-12-23 | Reassessing the energy performance of ventilation air filters with ultrafine aerosol aging | https://www.nature.com/articles/s41467-026-80708-0
+- journal | Nature Communications | 2026-12-24 | Mcm10 and RecQL4 activate the eukaryotic replicative helicase CMG in metazoa | https://www.nature.com/articles/s41467-026-80804-1
+- journal | Nature Communications | 2026-12-24 | Prioritizing healthcare workers for Lassa fever vaccination in Nigeria | https://www.nature.com/articles/s41467-026-80922-w
+- journal | Nature Communications | 2026-12-24 | Cross-sectional study of highly pathogenic avian influenza H5 virus exposure among goats and sheep in Pakistan | https://www.nature.com/articles/s41467-026-80927-5
+- journal | Nature Communications | 2026-12-24 | Hydrogen-spillover-mediated electrochemical reductive extraction of uranium from seawater at low voltage | https://www.nature.com/articles/s41467-026-80595-5
+- journal | Nature Communications | 2026-12-24 | Feeding-mode-defined microbial communities modulate prebiotic responses and alter colonic motility in early life | https://www.nature.com/articles/s41467-026-80857-2
+- journal | Nature Communications | 2026-12-24 | Thresholds modulate the global-scale coupling between spring phenology and drought | https://www.nature.com/articles/s41467-026-80812-1
+- journal | Nature Communications | 2026-12-24 | Activation-free gas sensing via physisorption-engineered van der Waals nanoarchitectures | https://www.nature.com/articles/s41467-026-80704-4
+- journal | Nature Communications | 2026-12-24 | Structural insights into molecular mechanisms underlying the functional activity of protease-activated receptor 4 | https://www.nature.com/articles/s41467-026-80076-9
 - news | New Scientist | 2026-12-23 | Batteries will soon be providing much of the power you use at home | https://www.newscientist.com/article/2601148-2027-will-be-the-year-batteries-start-providing-much-of-your-power/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-23 | Tade Thompson chooses his favourite science-fiction novel | https://www.newscientist.com/article/2604752-tade-thompson-chooses-his-favourite-science-fiction-novel/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-23 | A long-standing myth about giant planets may finally be proved wrong | https://www.newscientist.com/article/2605657-a-long-standing-myth-about-giant-planets-may-finally-be-proved-wrong/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
@@ -74,7 +83,26 @@
 - news | Phys.org | 2026-12-23 | A simpler route to polymers that change color under mechanical force | https://phys.org/news/2026-12-simpler-route-polymers-mechanical.html
 - news | Phys.org | 2026-12-23 | Quantum interface links more than 100 atoms to one optical fiber while keeping each accessible | https://phys.org/news/2026-12-quantum-interface-links-atoms-optical.html
 - news | Phys.org | 2026-12-23 | Camp dels Ninots reveals how European ecosystems changed during a period of global warming 4.5 million years ago | https://phys.org/news/2026-12-dels-ninots-reveals-european-ecosystems.html
+- news | Phys.org | 2026-12-23 | Tuning tin film thickness helps convert electron spin into electrical signals | https://phys.org/news/2026-12-tuning-tin-thickness-electron-electrical.html
+- news | Phys.org | 2026-12-23 | How citizen science keeps the memory of Fukushima alive | https://phys.org/news/2026-12-citizen-science-memory-fukushima-alive.html
+- news | Phys.org | 2026-12-23 | Cooling locks CO₂ already captured by amines into ice-like crystals | https://phys.org/news/2026-12-cooling-captured-amines-ice-crystals.html
+- news | Phys.org | 2026-12-23 | Stacked graphene hosts unusual magnetic and superconducting states at its surfaces | https://phys.org/news/2026-12-stacked-graphene-hosts-unusual-magnetic.html
+- news | Phys.org | 2026-12-23 | MoonFall drones take shape ahead of a 2028 mission to scout the lunar south pole | https://phys.org/news/2026-12-moonfall-drones-mission-scout-lunar.html
+- news | Phys.org | 2026-12-23 | Younger and older bilingual adults detect word boundaries equally well, Basque study suggests | https://phys.org/news/2026-12-younger-older-bilingual-adults-word.html
+- news | Phys.org | 2026-12-23 | How ancient Mesopotamians built the world's first trade networks | https://phys.org/news/2026-12-ancient-mesopotamians-built-world-networks.html
+- news | Phys.org | 2026-12-23 | The hidden language barrier of math word problems | https://phys.org/news/2026-12-hidden-language-barrier-math-word.html
+- news | Phys.org | 2026-12-23 | 'Bat-friendly' amber lighting may not be so bat-friendly after all | https://phys.org/news/2026-12-friendly-amber.html
+- news | Phys.org | 2026-12-23 | Zebra finches use the same brain clock to remember songs and sing them | https://phys.org/news/2026-12-zebra-finches-brain-clock-songs.html
+- news | Phys.org | 2026-12-23 | Physicists use light to 'see' an atom, without actually illuminating it | https://phys.org/news/2026-12-physicists-atom-illuminating.html
+- news | Phys.org | 2026-12-23 | Ice Age remains reveal life at La Garma, from butchering animals to keeping house | https://phys.org/news/2026-12-ice-age-reveal-life-la.html
+- news | Phys.org | 2026-12-23 | Satellite images illustrate Arctic river patterns amid melting sea ice | https://phys.org/news/2026-12-satellite-images-arctic-river-patterns.html
+- news | Phys.org | 2026-12-23 | 'Bobwhite!' Male quail put an individual twist on their namesake call | https://phys.org/news/2026-12-bobwhite-male-quail-individual-namesake.html
+- news | Phys.org | 2026-12-23 | How the tiger got its stripes: Putting Turing's theory to the test in a gel | https://phys.org/news/2026-12-tiger-stripes-turing-theory-gel.html
+- news | Phys.org | 2026-12-23 | Rock added to farm fields can remove CO₂ from atmosphere without becoming a source | https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html
+- news | Phys.org | 2026-12-24 | Arizona to host a rapid-response sterile fly facility to fight flesh-eating screwworm | https://phys.org/news/2026-12-arizona-host-rapid-response-sterile.html
 - news | Quanta Magazine | 2026-12-23 | The Year Mathematics Changed Forever | https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/
+- news | Science (news) | 2026-12-23 | Outspoken virologist who defended pandemic measures says university fired her | https://www.science.org/content/article/outspoken-virologist-who-defended-pandemic-measures-says-university-fired-her
+- journal | Science Advances | 2026-12-18 | NSUN2-dependent 5-methylcytosine modification regulates influenza A virus gene expression and genomic packaging | https://www.science.org/doi/abs/10.1126/sciadv.aei1020?af=R
 - news | ScienceDaily top science | 2026-12-22 | A bizarre contagious cancer is spreading from fish to fish | https://www.sciencedaily.com/releases/2026/12/261222065129.htm
 - news | ScienceDaily top science | 2026-12-22 | A star hurtling around a black hole could reveal where Einstein’s theory breaks down | https://www.sciencedaily.com/releases/2026/12/261216074042.htm
 - news | ScienceDaily top science | 2026-12-23 | James Webb spots a tiny red dot that could solve a giant black hole mystery | https://www.sciencedaily.com/releases/2026/12/261214013820.htm

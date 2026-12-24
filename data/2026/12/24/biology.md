@@ -1,7 +1,19 @@
-# biology — 2026-12-24 (Tokyo) — 35 items
+# biology — 2026-12-24 (Tokyo) — 47 items
 # kind | source | published | title | link
 
 - preprint | bioRxiv bioengineering | 2026-12-22 | Engineering Human XIST-Derived RNA-RBP Architectures in Yeast Reveals Combinatorial Design Rules for RNA-Guided Repression | https://www.biorxiv.org/content/10.64898/2026.12.19.775515v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-22 | De novo design of target-activated fluorogenic proteins with an expanded amino acid alphabet | https://www.biorxiv.org/content/10.64898/2026.12.19.775462v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-22 | Latent-Aligned Multiview Geometry for Postural and Dynamic Gait Analysis | https://www.biorxiv.org/content/10.64898/2026.12.19.775464v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-22 | In-line Oblique-plane Microscopy Enabled by Refractive Beam Steering | https://www.biorxiv.org/content/10.64898/2026.12.20.775437v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-22 | Diatom Frustules as Natural 3D Templates for Bioengineering Luminescent Porous Silicon Replicas for Medical Applications | https://www.biorxiv.org/content/10.64898/2026.12.21.775759v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-22 | Single in vivo treatment with an RBM20 binder for nuclear localization rescues dilated cardiomyopathy | https://www.biorxiv.org/content/10.64898/2026.12.20.775570v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-22 | Event-based multifocal structured illumination microscopy for accelerated low-power fluorescence imaging | https://www.biorxiv.org/content/10.64898/2026.12.19.775496v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-22 | Intra- and Cross-species Chimeras with Integrated Neural Networks | https://www.biorxiv.org/content/10.64898/2026.12.20.775607v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-22 | INSIHGT+: a chemical toolbox for deep volumetric histochemistry with physics-driven design | https://www.biorxiv.org/content/10.64898/2026.12.20.775584v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-22 | Tonic signaling in CAR T cells drives NF-κB-dependent downregulation of cytokine receptors | https://www.biorxiv.org/content/10.64898/2026.12.21.775828v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-22 | Engineering N-lactoyl-phenylalanine secreting gut bacteria to combat diet-induced obesity | https://www.biorxiv.org/content/10.64898/2026.12.20.775654v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-22 | Ethyl cellulose ethanol as a biomaterial platform for neoadjuvant immunomodulation | https://www.biorxiv.org/content/10.64898/2026.12.21.774641v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-22 | Quantitative particle agglutination immunoassay using microimaging and artificial intelligence-assisted image analysis for point-of-care biomarker testing | https://www.biorxiv.org/content/10.64898/2026.12.21.775695v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-22 | Pupil size and microsaccade inhibition index listening effort during single-word recognition in noise | https://www.biorxiv.org/content/10.64898/2026.12.19.775438v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-22 | Odometry-based navigation dynamically reshapes entorhinal coding | https://www.biorxiv.org/content/10.64898/2026.12.19.775469v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-22 | Beyond seizure control: Fenfluramine attenuates recurrent seizure-associated apneas without reducing seizure severity in Dravet syndrome mice | https://www.biorxiv.org/content/10.64898/2026.12.19.775490v1?rss=1

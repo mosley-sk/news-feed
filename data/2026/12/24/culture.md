@@ -1,4 +1,4 @@
-# culture — 2026-12-24 (Tokyo) — 47 items
+# culture — 2026-12-24 (Tokyo) — 74 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-23 | Trump hesitates to sign AI chip export bill: Well see. | https://mashable.com/tech/trump-ai-chip-export-restriction-bill-sign-law
@@ -32,6 +32,16 @@
 - news | Mashable | 2026-12-23 | Our favorite Kobo e-readers are on sale for up to $30 off, ready for 2027 reading goals | https://mashable.com/tech/dec-23-kobo-ereader-deal
 - news | Mashable | 2026-12-23 | Capture all your favorite holiday memories with this Kodak PixPro digital camera for just $99.99 | https://mashable.com/tech/dec-23-kodak-pixpro-digital-camera-deal
 - news | Mashable | 2026-12-23 | Tracking a flight? FlightAware and other tools for checking flight status, cancellations | https://mashable.com/tech/flightaware-flighty-flight-tracking-status-cancellations-christmas-2026
+- news | Mashable | 2026-12-23 | CES 2027: 3 TV trends to expect | https://mashable.com/tech/ces-2027-tv-trends
+- news | Mashable | 2026-12-23 | Rachel Zoes ChatGPT partnership isnt going over well with the fashion industry | https://mashable.com/life/rachel-zoe-chatgpt-ai-styling-backlash
+- news | Mashable | 2026-12-23 | What is TikToks airport theory? Please dont try it this holiday season. | https://mashable.com/life/airport-theory-tiktok-travel-trend-explained
+- news | Mashable | 2026-12-23 | Will tech prices fall in 2027? What experts forecast. | https://mashable.com/tech/tech-prices-2027-ai-shortages-expert-forecasts
+- news | Mashable | 2026-12-24 | Altman says AI models now smarter than people in important ways, calls for regulation | https://mashable.com/tech/altman-ai-models-smarter-than-people-calls-regulation
+- news | Mashable | 2026-12-24 | NYT Connections hints today: Meanings for each word for Dec. 24, 2026 | https://mashable.com/entertainment/nyt-connections-hints-meanings-december-24-2026
+- news | Mashable | 2026-12-24 | NYT Connections hints today: Clues, answers for December 24, 2026 | https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-24-2026
+- news | Mashable | 2026-12-24 | NYT Strands hints, answers for December 24, 2026 | https://mashable.com/entertainment/strands-nyt-hint-december-24-2026-clone
+- news | Mashable | 2026-12-24 | Wordle today: Answer, hints for December 24, 2026 | https://mashable.com/entertainment/wordle-today-answer-december-24-2026
+- news | Mashable | 2026-12-24 | Hurdle hints and answers for December 24, 2026 | https://mashable.com/entertainment/hurdle-hints-answers-december-24-2026
 - news | Polygon | 2026-12-23 | How to breed flowers in Petit Planet | https://www.polygon.com/petit-planet-flower-layout-crossbreeding-combinations/
 - news | Polygon | 2026-12-23 | Avengers: Doomsday Directors Officially Address Rumors of Director’s Cut | https://www.polygon.com/avengers-doomdsay-directors-cut-russo-brothers-marvel/
 - news | Polygon | 2026-12-23 | 13 Biggest Canceled Live-Service Games in 2026 | https://www.polygon.com/live-service-games-canceled-in-2026/
@@ -41,6 +51,15 @@
 - news | Polygon | 2026-12-23 | The 'Zelda' Movie Could Finally Settle a 20-Year-Old Debate About Twilight Princess | https://www.polygon.com/zelda-movie-trailer-heros-shade-master-sword-fight-twilight-princess/
 - news | Polygon | 2026-12-23 | Avengers: Doomsday Directors Officially Address Worries Secret Wars Could Be Delayed | https://www.polygon.com/avengers-secret-wars-2027-release-date-delay-russo-brothers/
 - news | Polygon | 2026-12-23 | Four horses mystery walkthrough in GTA 6 | https://www.polygon.com/gta-6-four-horses-mystery-monument-leonidan-supremacy/
+- news | Polygon | 2026-12-23 | One of 2026's Best Video Games Succeeded by Ignoring What Everyone Thought It Needed | https://www.polygon.com/cairn-original-prototype/
+- news | Polygon | 2026-12-23 | The Lord of the Rings Officially Heads to Fortnite in New Year's Event | https://www.polygon.com/fortnite-lord-of-the-rings-lotr-release-date-leak/
+- news | Polygon | 2026-12-23 | GTA 6's Lucia and Travis Scott Just Gave Fans a Taste of a GTA Movie | https://www.polygon.com/gta-6-travis-scott-burn-this-shit-down-full-music-video-mv-manni-perez-lucia/
+- news | Polygon | 2026-12-23 | 5 Huge Marvel Moments ‘Avengers: Doomsday’ Never Bothered to Show Us | https://www.polygon.com/avengers-doomsday-offscreen-moments/
+- news | Polygon | 2026-12-23 | 5 Beloved Pop Culture Characters Who Wouldn’t Exist Without Clint Eastwood | https://www.polygon.com/clint-eastwood-inspired-pop-culture-characters/
+- news | Polygon | 2026-12-24 | GTA 6’s most unlikely rival didn’t even exist when it challenged Rockstar | https://www.polygon.com/volvys-adventure-reslimed-gta-6-gag-devolver-digital/
+- news | Polygon | 2026-12-24 | ‘Avengers: Doomsday’ Ends With an Overlooked Mystery About Steve Rogers | https://www.polygon.com/avengers-doomsday-ending-steve-rogers-mjolnir-worthy/
+- news | Polygon | 2026-12-24 | Sonic the Hedgehog Is Officially Being Cut from Streaming in December | https://www.polygon.com/sonic-the-hedgehog-streaming-paramount-plus-december-2026/
+- news | Polygon | 2026-12-24 | Dwayne Johnson’s Jumanji Movies Are Better Than Robin Williams’ — and It’s Not Even Close | https://www.polygon.com/best-jumanji-movies-dwayne-johnson-the-rock-vs-robin-williams/
 - news | Rolling Stone | 2026-12-23 | Remi Wolf Was a ‘Raw Nerve’ While Making ‘Mud.’ Her Honesty Resonated | https://www.rollingstone.com/music/music-features/remi-wolf-mud-grammy-nomination-tour-sobriety-1235681502/
 - news | Rolling Stone | 2026-12-23 | Counting Crows’ Adam Duritz Goes Deep on Making ‘A Long December’ | https://www.rollingstone.com/music/music-features/counting-crows-adam-duritz-making-a-long-december-1235681685/
 - news | Rolling Stone | 2026-12-23 | The Queen of MAGA Merch Is Pivoting | https://www.rollingstone.com/politics/politics-features/usa-trump-store-maga-merch-suny-dash-1235680981/
@@ -48,3 +67,11 @@
 - news | Rolling Stone | 2026-12-23 | Phil Lesh’s Son Is Finding New Life in the Grateful Dead’s Forgotten Songs | https://www.rollingstone.com/music/music-features/grahame-lesh-interview-grateful-dead-lost-songs-phil-lesh-1235681720/
 - news | Rolling Stone | 2026-12-23 | Clint Eastwood Wasn’t Just a Movie Star. He Was the Movies, Period | https://www.rollingstone.com/tv-movies/tv-movie-features/clint-eastwood-appreciation-1235682676/
 - news | Rolling Stone | 2026-12-23 | Best Horror Movies of 2026 | https://www.rollingstone.com/tv-movies/tv-movie-lists/best-horror-movies-2026-1235594544/
+- news | Rolling Stone | 2026-12-23 | Clint Eastwood’s Cause of Death Revealed | https://www.rollingstone.com/tv-movies/tv-movie-news/clint-eastwood-cause-of-death-revealed-1235683100/
+- news | Rolling Stone | 2026-12-23 | Leonardo DiCaprio Remembers Clint Eastwood: ‘A Legend and an Absolute Original’ | https://www.rollingstone.com/tv-movies/tv-movie-news/leonardo-dicaprio-clint-eastwood-tribute-1235683042/
+- news | Rolling Stone | 2026-12-23 | Feeling Lucky: Clint Eastwood’s Life in 15 Movie Quotes | https://www.rollingstone.com/tv-movies/tv-movie-lists/clint-eastwood-movie-quotes-1235682744/
+- news | Rolling Stone | 2026-12-23 | Need a Last-Minute Present? Here’s How to Gift Concert Tickets | https://www.rollingstone.com/product-recommendations/tickets/how-to-gift-concert-tickets-last-minute-promo-codes-1235683106/
+- news | Rolling Stone | 2026-12-23 | Brain Rot Bash: The Internet Is Rolling Out ’67’ Merch Just in Time for New Year’s Eve | https://www.rollingstone.com/product-recommendations/lifestyle/shop-new-years-eve-67-merch-online-fast-delivery-1235682898/
+- news | Rolling Stone | 2026-12-23 | Here’s How You Can Get 50% Off a MasterClass Plan Ahead of Christmas | https://www.rollingstone.com/product-recommendations/lifestyle/best-masterclass-deal-sale-promo-1090815/
+- news | Rolling Stone | 2026-12-23 | See Black Sabbath’s Tony Iommi Recall Band’s Earliest Days in New Documentary | https://www.rollingstone.com/music/music-news/black-sabbath-tony-iommi-first-album-documentary-1235683295/
+- news | Rolling Stone | 2026-12-24 | Travis Scott Teams Up With ‘GTA VI’ Star Manni L. Perez for ‘Burn This Shit Down’ Video | https://www.rollingstone.com/music/music-news/travis-scott-manni-l-perez-burn-this-shit-down-video-gta-vi-1235683365/

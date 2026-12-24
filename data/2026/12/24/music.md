@@ -1,4 +1,4 @@
-# music — 2026-12-24 (Tokyo) — 102 items
+# music — 2026-12-24 (Tokyo) — 110 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-23 | The best gifts for Music Producers under $100 | https://bedroomproducersblog.com/2026/12/23/the-best-gifts-for-music-producers-under-100/
@@ -57,6 +57,10 @@
 - news | KVR new plugins & apps | 2026-12-24 | ThePooley KB Voice engine | https://www.kvraudio.com/product/kb-voice-engine-by-thepooley?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42990
 - news | KVR new plugins & apps | 2026-12-24 | Routling Routling | https://www.kvraudio.com/product/routling-by-routling?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42991
 - news | KVR new plugins & apps | 2026-12-24 | Voraudio Bass Monster | https://www.kvraudio.com/product/bass-monster-by-voraudio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42992
+- news | KVR new plugins & apps | 2026-12-24 | Gooey Delay | https://www.kvraudio.com/product/delay-by-gooey?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42993
+- news | KVR new plugins & apps | 2026-12-24 | FlowStudiosApp FlowChords | https://www.kvraudio.com/product/flowchords-by-flowstudiosapp?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42994
+- news | KVR new plugins & apps | 2026-12-24 | Soneam Soneam | https://www.kvraudio.com/product/soneam-by-soneam?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42995
+- news | KVR new plugins & apps | 2026-12-24 | Revealed Recordings Revealed Serum 2 Hard Bass Fallout | https://www.kvraudio.com/product/revealed-serum-2-hard-bass-fallout-by-revealed-recordings?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42996
 - news | Music Business Worldwide | 2026-12-23 | Suno launches Spin, letting users reshape AI-generated songs with sliders instead of prompts | https://www.musicbusinessworldwide.com/suno-launches-spin-letting-users-reshape-ai-generated-songs-with-sliders-instead-of-prompts/
 - news | Music Business Worldwide | 2026-12-23 | Kanye West settles Trax Records lawsuit over house music sample on ‘Donda 2’ | https://www.musicbusinessworldwide.com/kanye-west-settles-trax-records-lawsuit-over-house-music-sample-on-donda-2/
 - news | Music Business Worldwide | 2026-12-23 | Chuck Schumer warns StubHub he’ll call in the FTC unless it drops new arbitration terms | https://www.musicbusinessworldwide.com/chuck-schumer-warns-stubhub-hell-call-in-the-ftc-unless-it-drops-new-arbitration-terms/
@@ -99,7 +103,11 @@
 - news | Rekkerd | 2026-12-23 | FREE: DustGlass digital delay plugin by Pointless Audio | https://rekkerd.org/free-dustglass-digital-delay-plugin-by-pointless-audio/
 - news | Rekkerd | 2026-12-23 | Acon Digital launches Mix & Mastering Suite 2 with Analogue Precision and Acoustica 8.1 | https://rekkerd.org/acon-digital-launches-mix-mastering-suite-2-with-analogue-precision-and-acoustica-8-1/
 - news | Rekkerd | 2026-12-23 | Save 77% on InstaComposer 4 MIDI plugin by W.A. Production | https://rekkerd.org/instacomposer-4-midi-plugin-by-w-a-production-on-sale/
+- news | Rekkerd | 2026-12-24 | Cozy Audio releases Time Room multi-effect plugin | https://rekkerd.org/cozy-audio-releases-time-room-multi-effect-plugin/
+- news | Rekkerd | 2026-12-24 | Save 66% on Icons: The Compressor Collection by Softube | https://rekkerd.org/softube-icons-the-compressor-collection-on-sale/
 - news | Synth Anatomy | 2026-12-23 | Surge XT 1.4.0: free flagship synth plugin gets a major feature update | https://synthanatomy.com/2026/12/surge-xt-1-4-0-free-flagship-synth-plugin-gets-a-major-feature-update.html
 - news | Synth Anatomy | 2026-12-23 | Full Bucket Music Subverb: a free Lo-Fi reverb for macOS and Windows | https://synthanatomy.com/2026/12/full-bucket-music-subverb-a-free-lo-fi-reverb-for-macos-and-windows.html
 - news | Synth Anatomy | 2026-12-24 | Sinevibes Rerun v3: the self-randomizing repeater plugin completely overhauled | https://synthanatomy.com/2026/12/sinevibes-rerun-v3-the-self-randomizing-repeater-plugin-completely-overhauled.html
 - news | Synth Anatomy | 2026-12-24 | Reveal Sound Spire 1.5.5 is out now: the free wavetable upgrade | https://synthanatomy.com/2026/12/reveal-sound-spire-1-5-5-free-update-brings-wavetables-and-more-to-the-synth-plugin.html
+- news | Synth Anatomy | 2026-12-24 | KV331 Audio Synthmaster 3: update 3.5 brings an all-new customizable UI and more – out now | https://synthanatomy.com/2026/12/kv331-audio-synthmaster-3-major-update-with-more-features-and-modularity.html
+- news | Synth Anatomy | 2026-12-24 | Applied Acoustics Bundle: get AAS Session Bundle, Objeq Delay & 15 sound packs for $25 | https://synthanatomy.com/2026/12/applied-acoustics-bundle-get-aas-session-bundle-objeq-delay-15-sound-packs-for-25.html

@@ -1,13 +1,27 @@
-# proaudio — 2026-12-24 (Tokyo) — 15 items
+# proaudio — 2026-12-24 (Tokyo) — 38 items
 # kind | source | published | title | link
 
 - news | AV Watch | 2026-12-23 | ASUS、「初めての有機ELモニター」にも最適な次世代モニター5種 | https://av.watch.impress.co.jp/docs/news/2167388.html
+- news | AV Watch | 2026-12-23 | 「なぜ“SQD”スーパー量子ドットはキレイなのか？」TCL技術者がレクチャー。まさかの有機ELテレビも計画中!? | https://av.watch.impress.co.jp/docs/topic/2167127.html
+- news | AV Watch | 2026-12-23 | 音の移動がよりスムーズ！音質もコスパも抜群なデノン「AVR-X3900H」のチャンネルエキスパンダーを試す[Sponsored] | https://av.watch.impress.co.jp/docs/topic/special/2166384.html
+- news | AV Watch | 2026-12-23 | 数百円でも音は変わる!? カンタン手軽な「LANアクセサリー」作ってみた | https://av.watch.impress.co.jp/docs/topic/2166347.html
+- news | AV Watch | 2026-12-23 | 新調したα7C IIで、動画にも積極的にチャレンジしてみようかしら by 日沼諭史 | https://av.watch.impress.co.jp/docs/topic/pb2026/2165655.html
+- news | AV Watch | 2026-12-23 | AIグラスブームで「メガネ」に振り回された1年 by小寺信良 | https://av.watch.impress.co.jp/docs/topic/pb2026/2166568.html
+- news | AV Watch | 2026-12-24 | 密かにすごい「HMDでの3D映画」。今年はついにMetaでも本格展開 | https://av.watch.impress.co.jp/docs/topic/pb2026/2167147.html
+- news | AV Watch | 2026-12-24 | 「ヱヴァンゲリヲン新劇場版：序」TBS系列で地上波放送決定 | https://av.watch.impress.co.jp/docs/news/2167579.html
+- news | AV Watch | 2026-12-24 | BSテレ東、クリント・イーストウッド追悼で「荒野の用心棒」。31日朝 | https://av.watch.impress.co.jp/docs/news/2167591.html
+- news | AV Watch | 2026-12-24 | ゼンハイザー年末年始セール。イヤフォン・ヘッドフォン・サウンドバーが最大46% OFF | https://av.watch.impress.co.jp/docs/news/2167656.html
+- news | AV Watch | 2026-12-24 | 電源別筐体ユニバーサルトランスポートMAGNETAR「ULTIMA」発売前に体験、全国5会場 | https://av.watch.impress.co.jp/docs/news/2167570.html
+- news | DTMステーション | 2026-12-24 | 10万円台の手のひらサイズPCでソフトシンセ200基が同時に鳴る！Core Ultra 9搭載のGEEKOM IT13 MaxをCubaseで検証 | https://www.dtmstation.com/archives/82923.html
 - news | FOH | 2026-12-23 | Violet Audio dMix 128 V3 Firmware | https://fohonline.com/blogs/new-gear/violet-audio-dmix-128-v3-firmware/
+- news | FOH | 2026-12-23 | Beach Resort in Thailand Installs JBL Audio System | https://fohonline.com/newsroom/international-news/beach-resort-in-thailand-installs-jbl-audio-system/
+- news | FOH | 2026-12-23 | Jakarta’s Monas Grand Concert 2026 Heard via KV2 Audio | https://fohonline.com/featured/jakartas-monas-grand-concert-2026-heard-via-kv2-audio/
 - news | Mix via Google News | 2026-12-23 | Violet Audio dMix 128 V3 Firmware Released - Mixonline | https://news.google.com/rss/articles/CBMijAFBVV95cUxPOEw0cGtoQWdJQWlhQWotS2c3QlFVVEpIdjhPZzB2MzNOUnVYTVZGS3JEbjZwM3ZzSy10NmhBWUVlcmJSaGhwdUVScWZwMlFKaXRueDNnMTh5bzNWbTJ2cjdrVVE5SGtPaXgzYUQ3Q3lPT0ttU0FNM0c1SnQxUFhRai1sWFc2U1pYMWxOMw?oc=5
 - news | Mix via Google News | 2026-12-23 | Allen & Heath Expands Everything I/O Ecosystem…with Expanders - Mixonline | https://news.google.com/rss/articles/CBMirwFBVV95cUxNeFliVENkcW9sbjhIUjdWTDJPLUdSeU9aRklXMF8xN3ZMVlZVWHdDUTVNeUl5bWp2YVNRbG8xSk15dWM2Y1A3WjZwNTA0YkdDM3FvMG5ZWUVlMlMxNThDV2E3UnJ0MXhjdTA0bHc4SFJzNnU2ZktGem9NU3locExsYjl1TFdsT25tZUJxY2dvNUdKVjhmckpUOUZpd3FnamsyU1gtMUVUeDZnWHQ1MEVN?oc=5
 - news | Mix via Google News | 2026-12-23 | The Indomitable Linda Perry, Part 3 - Mixonline | https://news.google.com/rss/articles/CBMikAFBVV95cUxOdFBYT0cxLUV3R1gtY0MwUE9aVmFtckw0M2NYOWtlenIzQUhJQVk3QlFPSndDLTNyaG5SZkNhUVhfeWRJVU1wSHBfZXlvaG81VkJPaklBTEpaejU1cWFWN1piY1dFSnhPdzNMZXh6NnlQaXZhbFBjNjN1RU1XT1ZFTGN3R0RyOF8wQWhibm9SblA?oc=5
 - news | Mix via Google News | 2026-12-23 | Pro Audio In Memoriam 2026 - Mixonline | https://news.google.com/rss/articles/CBMiaEFVX3lxTE81SUVkcnJzUVRmOWZ3TjdMVjR3aEQtTnF6ZjRobnVvSkJzSnZYeUtrZ09yN1JsbXc1TC1Ca1Vab09LUWtuTHo2Q3NxYlM4NzN5aUxiZFdMeGdMX0RHSUNvQjgyNkhXOUpq?oc=5
 - news | Mix via Google News | 2026-12-23 | The Black Keys Dive into Portland with Ocean AVL - Mixonline | https://news.google.com/rss/articles/CBMilgFBVV95cUxPNFpXOUkwVmlPTWNuMTlhNDdlWGRSR0dheEhCYW5Kc29LamhZX1dRMkVrUC1JeHRaQTdEUWZ5X0YxeFFCNF96THFFa1ZXMWdCYXpWQ0NhcVh6RXM0MnBMSU5ISFpKMVpXLTdnVGpSSHhIak40aDV1NHE2LVFaUllkUWpKclo1WDQ4dzhDcS1aQ3kyMkJhLUE?oc=5
+- news | Mix via Google News | 2026-12-24 | Sound Devices Welcomes Franc Le Moignan as Technical Sales Manager - Mixonline | https://news.google.com/rss/articles/CBMiowFBVV95cUxNUTlKMHdEV3ZFeWRiMkxmbkdORVc2X1ZERndTZEZnaFM3T2wzOGNaWXhtOThfNmUxYVEzdWM3ZzVnZV9ZdXVfS3h2el9oVVl4ci1zaTZqYVVaR3BETXhKc0VHZE1ScjlyZ2lpNFVweS1yVHZ2dnV3YU9wRjRCNzd2WUhId1ZWSW1nQmVlSm1QaDZCY3BwTGFULXc1NW84VlNWZXk0?oc=5
 - news | Sound On Sound | 2026-12-23 | Rapid Flow introduce omniFX | https://www.soundonsound.com/news/rapid-flow-introduce-omnifx
 - news | Synthtopia | 2026-12-23 | Free KNS Synth-E Inspired By Classic EMS Synthesizers | https://www.synthtopia.com/content/2026/12/23/free-kns-synth-e-inspired-by-classic-ems-synthesizers/
 - news | Synthtopia | 2026-12-23 | Acustica Audio Introduces BOY-8 Virtual Analog Synthesizer | https://www.synthtopia.com/content/2026/12/23/acustica-audio-boy-8-virtual-analog-synthesizer/
@@ -16,3 +30,12 @@
 - news | Synthtopia | 2026-12-23 | Wavy Industries beacon Brings Ultra-Low-Latency Wireless MIDI To Compact Hardware | https://www.synthtopia.com/content/2026/12/23/wavy-industries-beacon-wireless-midi/
 - news | Synthtopia | 2026-12-23 | Phantom Sun Semi-Modular Synth For iPad Adds Generative Patch Tools & More | https://www.synthtopia.com/content/2026/12/23/phantom-sun-semi-modular-synth-for-ipad-adds-generative-patch-tools-more/
 - news | Synthtopia | 2026-12-23 | Templo Devices Introduces 4 Track Portable Multitrack Recorder | https://www.synthtopia.com/content/2026/12/23/templo-devices-introduces-4-track-portable-multitrack-recorder/
+- news | Synthtopia | 2026-12-23 | Zynthian Makes Big Bet On ‘Vibe Coding’, Opening Platform To AI-Assisted Development | https://www.synthtopia.com/content/2026/12/23/zynthian-makes-big-bet-on-vibe-coding-opening-platform-to-ai-assisted-development/
+- news | Synthtopia | 2026-12-23 | First Look: Pittsburgh Modular Lifeforms SV-1v Software Synthesizer | https://www.synthtopia.com/content/2026/12/23/first-look-pittsburgh-modular-lifeforms-sv-1v-software-synthesizer/
+- news | Synthtopia | 2026-12-23 | Nonlinear Labs C25 Synthesizer First Look | https://www.synthtopia.com/content/2026/12/23/nonlinear-labs-c25-synthesizer-first-look/
+- news | Synthtopia | 2026-12-23 | Schmidt Vi Software Recreation Of The Schmidt Eightvoice Now Available | https://www.synthtopia.com/content/2026/12/23/schmidt-vi-software-recreation-of-the-schmidt-eightvoice-now-available/
+- news | Synthtopia | 2026-12-23 | Studiologic Revives The Sledge Synthesizer As SuperSledge Software Instrument | https://www.synthtopia.com/content/2026/12/23/studiologic-revives-the-sledge-synthesizer-as-supersledge-software-instrument/
+- news | Synthtopia | 2026-12-23 | Digital Digger Is A Free Sampling App With AI Stem Separation & More | https://www.synthtopia.com/content/2026/12/23/digital-digger-is-a-free-sampling-app-with-ai-stem-separation-more/
+- news | Synthtopia | 2026-12-23 | ADDAC System Introduces ADDAC322 Wireless Controller Module For Eurorack | https://www.synthtopia.com/content/2026/12/23/addac-system-introduces-addac322-wireless-controller-module-for-eurorack/
+- news | Synthtopia | 2026-12-24 | VirtualRobot Adds Chime To Its Free Open-Source VST3 Plugins For Windows | https://www.synthtopia.com/content/2026/12/23/virtualrobot-adds-chime-to-its-free-open-source-vst3-plugins-for-windows/
+- news | サウンド＆レコーディング・マガジン | 2026-12-24 | ULTRASONEのヘッドホン・Signatureシリーズに新モデル登場。プロ向けリファレンス・モデル「MASTER PRO」など4機種、USB-DACのNAOS MICROも | https://www.snrec.jp/entry/2026/12/24/130000
