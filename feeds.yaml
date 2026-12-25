@@ -29,10 +29,20 @@ feeds:
   - {id: japantimes,      name: The Japan Times,      section: japan, kind: news, url: "https://www.japantimes.co.jp/feed/"}
   - {id: japantoday,      name: Japan Today,          section: japan, kind: news, url: "https://japantoday.com/feed"}
   - {id: nikkei-asia,     name: Nikkei Asia,          section: japan, kind: news, url: "https://asia.nikkei.com/rss/feed/nar"}
-  - {id: nhk-main,        name: "NHK ニュース 主要",     section: japan, kind: news, lang: ja, url: "https://www3.nhk.or.jp/rss/news/cat0.xml"}
-  - {id: nhk-science,     name: "NHK ニュース 科学・医療", section: japan, kind: news, lang: ja, url: "https://www3.nhk.or.jp/rss/news/cat3.xml"}
-  - {id: nhk-economy,     name: "NHK ニュース 経済",     section: japan, kind: news, lang: ja, url: "https://www3.nhk.or.jp/rss/news/cat5.xml"}
-  - {id: nhk-intl,        name: "NHK ニュース 国際",     section: japan, kind: news, lang: ja, url: "https://www3.nhk.or.jp/rss/news/cat6.xml"}
+  - {id: nhk-main,        name: "NHK ニュース 主要",     section: japan, kind: news, lang: ja, max: 120, url: "https://news.web.nhk/n-data/conf/na/rss/cat0.xml"}
+  - {id: nhk-science,     name: "NHK ニュース 科学・文化", section: japan, kind: news, lang: ja, max: 120, url: "https://news.web.nhk/n-data/conf/na/rss/cat3.xml"}
+  - {id: nhk-politics,    name: "NHK ニュース 政治",     section: japan, kind: news, lang: ja, max: 120, url: "https://news.web.nhk/n-data/conf/na/rss/cat4.xml"}
+  - {id: nhk-economy,     name: "NHK ニュース 経済",     section: japan, kind: news, lang: ja, max: 120, url: "https://news.web.nhk/n-data/conf/na/rss/cat5.xml"}
+  - {id: nhk-intl,        name: "NHK ニュース 国際",     section: japan, kind: news, lang: ja, max: 120, url: "https://news.web.nhk/n-data/conf/na/rss/cat6.xml"}
+  - {id: kyodo-ja,        name: "共同通信",              section: japan, kind: news, lang: ja, max: 100, url: "https://nordot.app/-/units/39166665832988672/feed/atom"}
+  # Aggregator fallbacks: verify original links; prefer direct feeds when available.
+  - {id: jiji-gn,         name: "時事通信 via Google News", section: japan, kind: news, lang: ja, max: 100, url: "https://news.google.com/rss/search?q=site%3Ajiji.com%2Fjc+when%3A1d&hl=ja&gl=JP&ceid=JP%3Aja"}
+  - {id: isa-gn,          name: "出入国在留管理庁 via Google News", section: japan, kind: official, lang: ja, url: "https://news.google.com/rss/search?q=site%3Amoj.go.jp%2Fisa%20when%3A30d&hl=ja&gl=JP&ceid=JP%3Aja"}
+  # Direct Ministry of Justice RSS directory: https://www.moj.go.jp/content/rss.html
+  # Pending validation (HTTP 403 on 2026-12-25; do not activate until RSS is retrievable):
+  # https://www.moj.go.jp/info.xml — お知らせ
+  # https://www.moj.go.jp/test.xml — 試験関係のお知らせ
+  # https://www.moj.go.jp/news.xml — 新着・更新情報
   - {id: boj,             name: Bank of Japan,        section: japan, kind: official, url: "https://www.boj.or.jp/en/rss/whatsnew.xml"}
 
   # ── Markets & economy ────────────────────────────────────────────────────
