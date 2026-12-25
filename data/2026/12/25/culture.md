@@ -1,4 +1,4 @@
-# culture — 2026-12-25 (Tokyo) — 50 items
+# culture — 2026-12-25 (Tokyo) — 52 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-24 | Krillion answers today: One in a Krillion questions, answers for Dec. 24, 2026 | https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-24-2026
@@ -23,6 +23,8 @@
 - news | Mashable | 2026-12-25 | NYT Strands hints, answers for December 25, 2026 | https://mashable.com/entertainment/strands-nyt-hint-december-25-2026
 - news | Mashable | 2026-12-25 | Wordle today: Answer, hints for December 25, 2026 | https://mashable.com/entertainment/wordle-today-answer-december-25-2026
 - news | Mashable | 2026-12-25 | Hurdle hints and answers for December 25, 2026 | https://mashable.com/entertainment/hurdle-hints-answers-december-25-2026
+- news | Mashable | 2026-12-25 | Pick up Windows 11 Pro for $9.97 while you can | https://mashable.com/tech/dec-25-microsoft-windows-11-pro-deal
+- news | Mashable | 2026-12-25 | Lean into the New Year with this $49.97 five-tool AI bundle for work tasks and after-hours projects | https://mashable.com/life/dec-25-the-lifetime-ai-software-stack-bundle
 - news | Polygon | 2026-12-24 | Jumanji 3 star Alex Wolff is taking one of the oldest games of all time very seriously | https://www.polygon.com/i-challenged-jumanjis-alex-wolff-to-chess/
 - news | Polygon | 2026-12-24 | This is why Saros matters | https://www.polygon.com/video/this-is-why-saros-matters/
 - news | Polygon | 2026-12-24 | Where to find the Sotoyama Ski Resort in Forza Horizon 6 | https://www.polygon.com/forza-horizon-6-fh6-sotoyama-ski-resort-location-where-to-find/

@@ -1,4 +1,4 @@
-# trends — 2026-12-25 (Tokyo) — 262 items
+# trends — 2026-12-25 (Tokyo) — 269 items
 # kind | source | published | title | link
 
 - news | Boing Boing | 2026-12-24 | $24.97 Office 2021 license brings Access to the spreadsheet that got out of hand | https://boingboing.net/2026/12/24/24-97-office-2021-license-brings-access-to-the-spreadsheet-that-got-out-of-hand.html
@@ -72,6 +72,12 @@
 - news | Google Trends Japan | 2026-12-25 | 免職 | https://trends.google.com/trends/explore?geo=JP&q=%E5%85%8D%E8%81%B7&date=2026-12-25+2026-12-25
 - news | Google Trends Japan | 2026-12-25 | evモーターズ・ジャパン | https://trends.google.com/trends/explore?geo=JP&q=ev%E3%83%A2%E3%83%BC%E3%82%BF%E3%83%BC%E3%82%BA%E3%83%BB%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3&date=2026-12-25+2026-12-25
 - news | Google Trends Japan | 2026-12-25 | 稽古 | https://trends.google.com/trends/explore?geo=JP&q=%E7%A8%BD%E5%8F%A4&date=2026-12-25+2026-12-25
+- news | Google Trends Japan | 2026-12-25 | 不動テトラ | https://trends.google.com/trends/explore?geo=JP&q=%E4%B8%8D%E5%8B%95%E3%83%86%E3%83%88%E3%83%A9&date=2026-12-25+2026-12-25
+- news | Google Trends Japan | 2026-12-25 | hulu | https://trends.google.com/trends/explore?geo=JP&q=hulu&date=2026-12-25+2026-12-25
+- news | Google Trends Japan | 2026-12-25 | 福田和子 | https://trends.google.com/trends/explore?geo=JP&q=%E7%A6%8F%E7%94%B0%E5%92%8C%E5%AD%90&date=2026-12-25+2026-12-25
+- news | Google Trends Japan | 2026-12-25 | sbs 歌謡大典 2026 | https://trends.google.com/trends/explore?geo=JP&q=sbs+%E6%AD%8C%E8%AC%A1%E5%A4%A7%E5%85%B8+2026&date=2026-12-25+2026-12-25
+- news | Google Trends Japan | 2026-12-25 | オカダ カズチカ | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%AA%E3%82%AB%E3%83%80+%E3%82%AB%E3%82%BA%E3%83%81%E3%82%AB&date=2026-12-25+2026-12-25
+- news | Google Trends Japan | 2026-12-25 | 土屋太鳳 | https://trends.google.com/trends/explore?geo=JP&q=%E5%9C%9F%E5%B1%8B%E5%A4%AA%E9%B3%B3&date=2026-12-25+2026-12-25
 - news | Google Trends US | 2026-12-24 | nba games today | https://trends.google.com/trends/explore?geo=US&q=nba+games+today&date=2026-12-25+2026-12-25
 - news | Google Trends US | 2026-12-24 | meghan markle princess lilibet video | https://trends.google.com/trends/explore?geo=US&q=meghan+markle+princess+lilibet+video&date=2026-12-25+2026-12-25
 - news | Google Trends US | 2026-12-24 | nfl today games | https://trends.google.com/trends/explore?geo=US&q=nfl+today+games&date=2026-12-25+2026-12-25
@@ -196,6 +202,7 @@
 - news | Real Sound | 2026-12-25 | 佐野元春、1995年に蒔いた実験と対話の種から生まれたもの 音楽家としての美学が詰まった『FRUITS』を読み解く | https://realsound.jp/2026/12/post-2625007.html
 - news | Real Sound | 2026-12-25 | 中島健人、3rdアルバム『THE KENTY』来年3月リリース 4月から全国7都市まわるツアー開催も | https://realsound.jp/2026/12/post-2628519.html
 - news | Real Sound | 2026-12-25 | ついに明かされた素顔、これから世に放たれる秘密 Girls Archives.「ZendaiMimon」で到達した新たな景色 | https://realsound.jp/2026/12/post-2627856.html
+- news | Real Sound | 2026-12-25 | ビッケブランカ、来年4月にビルボードライブ大阪＆東京公演開催 恒例のFC公演＆バンドセットで4DAYS | https://realsound.jp/2026/12/post-2628861.html
 - news | SoraNews24 | 2026-12-24 | Japanese city bans talking on mobile phones while using ATMs | https://soranews24.com/2026/12/24/japanese-city-bans-talking-on-mobile-phones-while-using-atms/
 - news | SoraNews24 | 2026-12-24 | Ghibli theme park reveals Nausicaa of the Valley of the Wind expansion will go beyond the anime | https://soranews24.com/2026/12/25/ghibli-theme-park-reveals-nausicaa-of-the-valley-of-the-wind-expansion-will-go-beyond-the-anime/
 - news | SoraNews24 | 2026-12-24 | A very romance-scammer Christmas special | https://soranews24.com/2026/12/25/a-very-romance-scammer-christmas-special/

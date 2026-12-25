@@ -1,4 +1,4 @@
-# japan — 2026-12-25 (Tokyo) — 816 items
+# japan — 2026-12-25 (Tokyo) — 820 items
 # kind | source | published | title | link
 
 - official | Bank of Japan | 2026-12-25 | Liquidity Indicators in the JGB Markets (November) | http://www.boj.or.jp/en/paym/bond/ryudo.pdf
@@ -355,6 +355,7 @@
 - news | NHK ニュース 経済 | 2026-12-25 | 国土交通省 メールシステムに不正アクセス 個人情報漏えいか | https://news.web.nhk/newsweb/na/nd-20261225de97520
 - news | NHK ニュース 経済 | 2026-12-25 | 来年度の整備新幹線の事業費は3900億円余に 国負担分は803億円 | https://news.web.nhk/newsweb/na/nd-20261225de97538
 - news | NHK ニュース 経済 | 2026-12-25 | 株価 クリスマス休暇の外国人投資家多く 小幅な値動き | https://news.web.nhk/newsweb/na/nd-20261225de97415
+- news | NHK ニュース 経済 | 2026-12-25 | 1月使用分の電気料金 大手10社すべてで値下がり | https://news.web.nhk/newsweb/na/nd-20261225de97648
 - news | Nikkei Asia |  | Nissan seeks Toyota, Honda investment as Japan auto industry faces shake-up | https://asia.nikkei.com/business/automobiles/nissan-seeks-toyota-honda-investment-as-japan-auto-industry-faces-shake-up
 - news | Nikkei Asia |  | Mizuho Securities to expand access for US-listed stocks in Japan | https://asia.nikkei.com/business/finance/mizuho-securities-to-expand-access-for-us-listed-stocks-in-japan
 - news | Nikkei Asia |  | Tokyo startup Atom teams with chipmaker Renesas on robots made in Japan, not China | https://asia.nikkei.com/business/technology/tokyo-startup-atom-teams-with-chipmaker-renesas-on-robots-made-in-japan-not-china
@@ -606,6 +607,7 @@
 - news | 共同通信 | 2026-12-25 | 麻生グループ商社で従業員が3億円着服か | https://news.jp/i/1509108805812110330
 - news | 共同通信 | 2026-12-25 | 中井亜美SP首位、島田麻央4位 全日本フィギュア開幕 | https://news.jp/i/1509109052437938446
 - news | 共同通信 | 2026-12-25 | コメ5キロ2727円、2週ぶり値下がり | https://news.jp/i/1509109057163968879
+- news | 共同通信 | 2026-12-25 | 「細胞培養食品」製品ごとに審査 消費者庁有識者会議、取りまとめ | https://news.jp/i/1509109694681891592
 - official | 出入国在留管理庁 via Google News | 2021-08-19 | 幹部一覧 | 出入国在留管理庁 - 法務省 | https://news.google.com/rss/articles/CBMia0FVX3lxTE5sUXVzMjJMdXV2N2dqSjZ3UlBoX0hrcGE2QmFia3FZLWhEbjltUUhMLW5ISVVMZ0RYUTNueWxxd1loU3I4eWRQX2ZlTVNCOVpjLWYwaGtVMDkyZm1uQWhkMkNQbjY1LTNQbEZZ?oc=5
 - official | 出入国在留管理庁 via Google News | 2022-02-04 | 東京(とうきょう)出入国(しゅつにゅうこく)在留(ざいりゅう)管理局(かんりきょく) - 法務省 | https://news.google.com/rss/articles/CBMickFVX3lxTE93a2RjOUhqckstY1g5UDJtYjZwUUNuNmZPeElJRnFLYkUxMFZkVmFYZkljUEtPTzdpM0FXZ3JlS25VRTliNzFtMHh1Y2dXNl92WmtRSFhBeFJ1cGhxcG5OcTRVU0VseWJ3OFBiQnZVZEs5dw?oc=5
 - official | 出入国在留管理庁 via Google News | 2024-03-03 | 登録支援機関(Registered Support Organization) | 出入国在留管理庁 - 法務省 | https://news.google.com/rss/articles/CBMieEFVX3lxTFAzbjZEbExVWVR6YUs4WDVyYzN5MWhkNWJDYmVOdWpHOFkxbS1JempYbnZRcy1vazBlOTRKbUFGWU11MVEwVzR4VVlBeDNXeGx6bHYtNmdKWHhKenlCbzRjQkJsMnB5TWFsd1FValF6NE53Snp3SXBTaw?oc=5
@@ -783,6 +785,7 @@
 - news | 時事通信 via Google News | 2026-12-25 | 画像・写真：記者会見する人権議連のメンバー：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE41LTNyQXdnSzd0S2FyN1FrM3VYUmh4dGhJM2tlSkQ5WVN5d3Nya2JTZHJkMl9xY1pRNDBUajYxenFSRkpMSXJRYmNlNzlRTFNZVXNVYkVoMktlN1BiOGpJTHJrdnY?oc=5
 - news | 時事通信 via Google News | 2026-12-25 | 画像・写真：３０万人分の情報流出か：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RYTVrMW92Mi0tYW1QMlVySXdvUlVGSGNDZTN2VTRnVkg1WmNTenBjSzdfTWEzVEJBdTVXZmVheDA4WEFjUXh6WlF6UDFfS1YxbnFkRlkxRC00aUZ5eTVWcmdUNU8?oc=5
 - news | 時事通信 via Google News | 2026-12-25 | 高市首相、関文科相進退に言及 「心身疲れれば判断も」 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTFAyOXNEWkxHeGFvWW9SbW9rMWtjNTlvYXdGaVU4VHRtWWZMUG5kU1ZKWG8wcmxtblpRTUhPWDJuYjhPQlh0dW12akhJUEp2S1hWOUVQQmVzQ0R0TkY5d2t2aFRPZw?oc=5
+- news | 時事通信 via Google News | 2026-12-25 | 高市首相、耐量子暗号へ移行指示 政府システム、３１年までに - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NUE1jZ3c1LUlTVEJ2bnF5Mlh3OTUtVnRxLUlRWHhPT0Y5THNwX3FxN1hwZzMxNmNoOFBFdVlHbW1zb3laRFJBS0N0Ynp3Y1VqMUI2QjY0SVpMWnYybmtCTFd0OA?oc=5
 - news | 時事通信 via Google News | 2026-12-25 | 画像・写真：イラク首相、来月７日来日：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE91eGd3Z0RhU0pwNVJDMzVEV3NuTDBTYnU4d2lXNWN3M0VWNXY1NjJZLWhSdGR1Tll3RVloandjdTh6YUVhUGRjcVNfSHBZaS1WclBYZ2hjTzd6OWlUVF9lSWRZS3A?oc=5
 - news | 時事通信 via Google News | 2026-12-25 | 画像・写真：通天閣で干支（えと）の引き継ぎ式：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DY2s0eklXbVZhUkVvQVJJU1pDal9YXzJYdTlEQV9vVGJyNFhuRkVRQk1CczkzVEZiRkhpaWRrOGs0TE5BWHl3b1lSdDJNZFpHT3hoTzRRQU12LXR6b0dtd0xHUVU?oc=5
 - news | 時事通信 via Google News | 2026-12-25 | 画像・写真：防衛費、過去最大１３兆円：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wQjNacTBCVUE4V0dDYlFRUEJvZG1hSlBFNUtIOTQtM2thNHNKQ1ZhbXduRFFOZzlwQU9CRnBQRW1Vek95aGJiaFpBWks3R25BVHpaSE1wVTRmVmM2VWNIaDdjZTM?oc=5
@@ -791,6 +794,7 @@
 - news | 時事通信 via Google News | 2026-12-25 | 上皇ご夫妻、新年一般参賀見合わせ 年齢、体調踏まえ―宮内庁 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE8td0FIcGZseUhpMUszOFNLQy1hWWtWNzFIT3BZdDJkQ3d0VklkWGFyb2h4TmhMZERsay1YdlRBX0plRFFEWGdramtBMldyWW9SS280QXlDR2tYQzdWTEpxc0U5SQ?oc=5
 - news | 時事通信 via Google News | 2026-12-25 | マルクスの神髄は「人間の自由」にあり 共産党・志位議長が語る綱領改定の狙い【政界Ｗｅｂ】：ニュース動画：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiUEFVX3lxTE01ZnlCNTVQWHdjU0E5Vy1SYlJMeDJxcHpkZEhPZVA4SWxSSG9FOFpNa0JXYWZKcmNLQlItV1BmYVA1MkxDOXVaVkpZSmJ6azlX?oc=5
 - news | 時事通信 via Google News | 2026-12-25 | 【速報】中道改革連合の渡辺代表は来年分の政党交付金を受け取らず、２月までに解党すると表明した - 時事ドットコム | https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wNFFBa21NQW5fa2Fhd2ZXT1dCcXZaamRwYjBvZ20zQkFEcThYeVk3WmxVOHFMcDBQR3hnUXF1YkM4LWVXRERmTWRlTG5Cb01helpvamcyd2FKaGhxeHJmSzluSkxXQQ?oc=5
+- news | 時事通信 via Google News | 2026-12-25 | 中井亜美が首位発進 島田麻央４位、千葉百音は７位―全日本フィギュア - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fV1NHYVVJaW1sS3gxRmw0cmRuNHhId3N2U19VRm1uVEhwWjh1ZGJLS1FJbjd3WUg3U2Jka25jWEZ3N0RuLV9sWTRhVDFod2EwbkswcE5Xdld3TXNjTkd1cHRabw?oc=5
 - official | 法務省 お知らせ | 2026-12-21 | 第７６回“社会を明るくする運動”作文コンテスト入賞作品等の決定について | http://www.moj.go.jp/hogo1/kouseihogoshinkou/hogo03_00193.html
 - official | 法務省 お知らせ | 2026-12-21 | 山下貴司法務大臣が、鷗友学園女子高等学校での法教育の出前授業で講演を行いました。 | https://www.moj.go.jp/hisho/kouhou/hisho06_01535.html
 - official | 法務省 お知らせ | 2026-12-21 | 日本国法務省とトルクメニスタン法務省との間で協力覚書が署名されました。 | https://www.moj.go.jp/hisho/kouhou/hisho06_01537.html

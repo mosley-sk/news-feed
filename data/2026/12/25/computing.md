@@ -1,4 +1,4 @@
-# computing — 2026-12-25 (Tokyo) — 100 items
+# computing — 2026-12-25 (Tokyo) — 101 items
 # kind | source | published | title | link
 
 - news | INTERNET Watch | 2026-12-24 | GMO、不正アクセス受けた「お名前.com デスクトップクラウド」を終了、希望者には代替サービス提供 | https://internet.watch.impress.co.jp/docs/news/2167862.html
@@ -57,6 +57,7 @@
 - news | PC Watch | 2026-12-25 | “ホログラムファン”搭載のROG 20周年ゲーミングPCは重さ40kgで220万円 | https://pc.watch.impress.co.jp/docs/news/2167976.html
 - news | PC Watch | 2026-12-25 | ドスパラ運営のサードウェーブ、727万人分の個人情報漏洩の可能性。不正アクセスで | https://pc.watch.impress.co.jp/docs/news/2167992.html
 - news | PC Watch | 2026-12-25 | パソコン工房、2027年元日から初売り。自作PC向け組立キット福袋の抽選販売も | https://pc.watch.impress.co.jp/docs/news/2168048.html
+- news | PC Watch | 2026-12-25 | マウスが初売り開催、1月2日から。ゲーミングPCやデバイスなどが特価 | https://pc.watch.impress.co.jp/docs/news/2168109.html
 - blog | The Eclectic Light Company | 2026-12-24 | Christmas Paintings: The Annunciation | https://eclecticlight.co/2026/12/24/christmas-paintings-the-annunciation/
 - blog | The Eclectic Light Company | 2026-12-25 | Safeguard your code using wenyan | https://eclecticlight.co/2026/12/25/safeguard-your-code-using-wenyan/
 - news | Tom's Hardware | 2026-12-24 | 'Twas The Night Before Tom's Christmas 2026 | https://www.tomshardware.com/tech-industry/twas-the-night-before-toms-christmas-2026

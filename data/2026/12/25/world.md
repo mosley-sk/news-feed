@@ -1,4 +1,4 @@
-# world — 2026-12-25 (Tokyo) — 168 items
+# world — 2026-12-25 (Tokyo) — 170 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-24 | International Stabilisation Force to deploy in Gaza by February | https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss
@@ -70,6 +70,7 @@
 - news | Al Jazeera | 2026-12-25 | Russia launches blitz on Ukraine before ceasefire, insists it is winning | https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss
 - news | Al Jazeera | 2026-12-25 | Japan boosts five-year spending on US troops to record $10.25bn | https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss
 - news | Al Jazeera | 2026-12-25 | Christmas is becoming a luxury for too many Africans | https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | In Argentina and beyond, IMF surcharges are undermining democracy | https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss
 - news | BBC World | 2026-12-24 | Watch: Santa's many faces and festivities around the world | https://www.bbc.co.uk/news/videos/ck0jj8g2wd86o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-24 | Australian mainland set for first white Christmas in 20 years | https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-24 | 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire | https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss
@@ -119,6 +120,7 @@
 - news | France 24 | 2026-12-25 | Pope Leo prays for peace as world celebrates Christmas | https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas
 - news | France 24 | 2026-12-25 | In pictures: Santa Claus pops up in unexpected places around the world this Christmas | https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas
 - news | France 24 | 2026-12-25 | Ukraine war live: four injured in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce | https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce
+- news | France 24 | 2026-12-25 | China urges US to 'cease threats of force' against Cuba as Trump weighs military action | https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action
 - news | NPR World | 2026-12-24 | Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war | https://www.npr.org/2026/12/24/nx-s1-6089999/nobel-peace-prize-laureate-discusses-christmas-in-ukraine-amid-ongoing-war
 - news | NPR World | 2026-12-24 | Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan | https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan
 - news | NPR World | 2026-12-24 | Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia | https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires

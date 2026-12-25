@@ -1,4 +1,4 @@
-# media — 2026-12-25 (Tokyo) — 57 items
+# media — 2026-12-25 (Tokyo) — 58 items
 # kind | source | published | title | link
 
 - news | Billboard | 2026-12-24 | Did Our Own Reactions to the ‘Timberlake’ Apple Docuseries Match the Public Conversation About It? (Greatest Pop Stars Podcast) | https://www.billboard.com/music/pop/justin-timberlake-apple-series-greatest-pop-stars-podcast-1236413301/
@@ -40,6 +40,7 @@
 - news | Digiday | 2026-12-25 | As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027 | https://digiday.com/marketing/as-amazon-towers-over-retail-media-walmart-is-closing-in-with-a-bigger-ad-tech-arsenal-for-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
 - news | Digiday | 2026-12-25 | The creator economy’s 2027 hot takes: less engagement, more creativity and longer-form storytelling | https://digiday.com/media/the-creator-economys-2027-hot-takes-less-engagement-more-creativity-and-longer-form-storytelling/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
 - news | Podnews | 2026-12-24 | The 95 independents who built podcasting | https://podnews.net/update/95-independents-podcasting
+- news | Podnews | 2026-12-25 | Be at Podfest this January | https://podnews.net/update/podcast-january-code
 - news | The Ankler | 2026-12-24 | 🎧 Harry Potter TV: The New HBO Faces Its Biggest Test | https://theankler.com/harry-potter-tv-the-new-hbo-faces-its-biggest-test/
 - news | TheWrap | 2026-12-24 | The 12 Best Deaths in the MCU, Ranked | https://www.thewrap.com/creative-content/movies/mcu-best-deaths-ranked/
 - news | TheWrap | 2026-12-24 | ‘The Gilded Age’ Season 4 Finale Hits Another Series High With 5.4 Million Viewers | https://www.thewrap.com/media-platforms/tv/the-gilded-age-season-4-episode-8-ratings-series-high-viewership/

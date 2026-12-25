@@ -1,9 +1,10 @@
-# video — 2026-12-25 (Tokyo) — 69 items
+# video — 2026-12-25 (Tokyo) — 71 items
 # kind | source | published | title | link
 
 - news | CineD | 2026-12-24 | AtomOS 12.9 Released – On-Device Calibration and LUMIX SHX1 ProRes RAW | https://www.cined.com/atomos-12-9-released-on-device-calibration-lumix-shx1-prores-raw/
 - news | CineD | 2026-12-24 | How Do You Film a Flying House? Inside Michelle Khare’s ‘Up’ House – Focus Check ep148 | https://www.cined.com/how-do-you-film-a-flying-house-inside-michelle-khares-up-house-focus-check-ep148/
 - news | DPReview | 2026-12-24 | New Year’s resolutions report card: how the DPReview team did in 2026 | https://www.dpreview.com/opinion/new-years-resolutions-report-card-how-the-dpreview-team-did-in-2026/
+- news | DaVinci Resolve coverage via Google News | 2026-12-19 | What Is the Best Higgsfield Alternative? - Big News Network.com | https://news.google.com/rss/articles/CBMijgFBVV95cUxONDBDY1FiZnk1NDFhVEZfN3loaFhTalRXeDVNOEZIZldSLW01RG40TjA4amZwN3U1VlJvTnBqQm9PZW9BakJLVGliQWgwNUx2ZlJ5OVBXRS13WmhFS2JNX0NFbWtZQlRGeHNFUU1uaXJMN0pmNkxmRTlxWU4wLVZLX2V0Zm0wQmEyM3ZEQ19B?oc=5
 - news | DaVinci Resolve coverage via Google News | 2026-12-23 | Alex Zarfati’s Fail Safe Shot with Blackmagic PYXIS 12K - FilmInk | https://news.google.com/rss/articles/CBMinAFBVV95cUxOY3VEcldhZFkxbjdmdU5PNV9ZdzdLQXdLeVdyTm5Wek1GVFFNYUZrdThOWlhET1BRVWppa1Nra3Z4RXJkU2tTWVJqNDlsZ3RBdUJoMnpKcGFYZ295X2kxdFgzMFg2Q0VpMDNZTE9BVkJoa3RKV3ZwOHhlbE5meWlyUFFKTjVKNWZfX2p2V09DQUpTZUxRczgydlZ3Rlc?oc=5
 - news | DaVinci Resolve coverage via Google News | 2026-12-24 | Oscar® Nominated “Two People Exchanging Saliva” Posted with DaVinci Resolve Studio - FilmInk | https://news.google.com/rss/articles/CBMivgFBVV95cUxQV2VKRlJHbUp1MTctUi14QTFMTEE0LUVicGVIYkd2dTJibmgzUkczMmtrT1lRMXI5aVZFUmhFZnVTSktHRmJMVUwxdWE4WWRxSWtNcjlyWUo3REh3aldRbXd5bDNuVUc2NEg2LU5CNTBZVFdMT1lYckdQbHFlZWR3N29ZVTNRTjdNenNOeFdLeERjZGZUT29feFJ5b05lV2FwNHFUWUplaXJBMWNRYndJcHBLNDJRdmhaZHZZczZB?oc=5
 - news | DaVinci Resolve coverage via Google News | 2026-12-24 | Who Owns DaVinci Resolve? Blackmagic Design and Its Founders - GadgetStripe | https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HMU1rZWlld1ZDckpGbDExQ3kxWjd1SU1hMVJidWdycGRSRFlld3dPZFM4YkIxLUZiS3JGVFc3LVJueFEwRW9zbU52X2JnalRxeFdpc1ZBVkxNbVY0S2pB?oc=5
@@ -70,3 +71,4 @@
 - news | デジカメ Watch | 2026-12-25 | 車内を整理しつつ保冷・保温もできる収納バッグ | https://dc.watch.impress.co.jp/docs/news/2168102.html
 - news | デジカメ Watch | 2026-12-25 | 17型ノートPC「LG gram Pro」に新モデル 重さ1,199gの16型も DCI-P3を99%カバー | https://dc.watch.impress.co.jp/docs/news/2168127.html
 - news | デジカメ Watch | 2026-12-25 | 本日のお買い得商品 GOODYEARのスタッドレスタイヤが11%OFF | https://dc.watch.impress.co.jp/docs/news/saleitem/2168057.html
+- news | デジカメ Watch | 2026-12-25 | キヤノン「EOS学園」がオンデマンドで受講可能に 飛行機、鉄道、野鳥など6講座 購入後60日間は何度でも視聴 | https://dc.watch.impress.co.jp/docs/news/2168186.html

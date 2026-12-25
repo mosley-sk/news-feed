@@ -1,10 +1,10 @@
 # Candidates — 2026-12-25 (Tokyo) — last 24h
-# 1499 eligible items, 1489 after mutes, 1324 distinct stories; top stories per section below.
+# 1515 eligible items, 1505 after mutes, 1339 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (177 stories)
+## world (178 stories)
 - 6.0 | news | 3 sources: France 24; Japan Today; The Japan Times | 2026-12-24 | Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides | https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides
   > A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned around the holidays, but negotiations to end the war remain deadlocked.
   also: https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins https://japantoday.com/category/world/ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins1
@@ -32,12 +32,12 @@
   > Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.
 - 3.0 | news | 1 sources: BBC World | 2026-12-24 | Prominent Zimbabwean anti-sanctions activist shot dead in South Africa | https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss
   > The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.
-- 3.0 | news | 1 sources: BBC World | 2026-12-24 | Kremlin dismisses calls to extend 48-hour Ukraine truce | https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss
-  > It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in…
-- 3.0 | news | 1 sources: BBC World | 2026-12-24 | 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire | https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss
-  > Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.
+- 3.0 | news | 1 sources: The Guardian World | 2026-12-24 | When will house prices stop falling in Australia? Your burning property questions, answered | https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin
+  > As property prices in Australia’s capital cities and elsewhere dropping, there are key questions prospective home buyers, current owners and renters alike want…
+- 3.0 | news | 1 sources: NPR World | 2026-12-24 | Russia and Ukraine accuse each other of violating Christmas ceasefire | https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire
+  > Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set…
 
-## japan (542 stories)
+## japan (545 stories)
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-25 | Tokyo inflation exceeds 3%, keeping BOJ on track for hikes | https://www.japantimes.co.jp/business/2026/12/25/economy/tokyo-area-december-inflation/
   > The figures add to evidence of persistent inflationary pressures as the BOJ seeks to prevent underlying inflation from overshooting its target.
 - 5.5 | news | 2 sources: 共同通信; 時事通信 via Google News | 2026-12-25 | 社会受容範囲で外国人受け入れを 政府の有識者会議が意見書 | https://news.jp/i/1509009180089664041
@@ -80,10 +80,8 @@
   > Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.
 - 1.0 | news | 1 sources: CNBC Top News | 2026-12-24 | 12 anonymous executives predict the events that will shake up sports and media in 2027 | https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html
   > 12 anonymous media and sports executives each make one bold industry prediction for the new year.
-- 1.0 | news | 1 sources: CNBC Top News | 2026-12-24 | Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann | https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html
-  > FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.
-- 1.0 | news | 1 sources: CNBC Top News | 2026-12-24 | From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap | https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html
-  > Characters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage.
+- 1.0 | news | 1 sources: WSJ Markets | 2026-12-24 | Four Charts That Defined Investing This Year | https://www.wsj.com/finance/investing/four-charts-that-defined-investing-this-year-9045eaa3?mod=rss_markets_main
+  > Plus, trade truce with China gets extended
 
 ## tech (136 stories)
 - 7.0 | news | 5 sources: Al Jazeera; CNBC Top News; TechCrunch; Techmeme +1 | 2026-12-24 | A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines (Toby Sterling/Reuters) | https://www.techmeme.com/261224/p16#a261224p16
@@ -101,22 +99,23 @@
   > Research on general-purpose robots often focuses on policies that generalize across tasks, environments, and embodiments. Meanwhile, general-purpose AI agents can increasingly solve unfamiliar problems, and open-source communities give them access to algorithms, models, and software across disciplines. Together, these advances offer another path toward general-purpose robotics. This paper…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-25 | SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements | https://arxiv.org/abs/2612.40507
   > A laboratory robot can leave a tube in its rack because a screen agent missed a button or because the agent tried to grasp the tube too soon. A task score…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-25 | LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1 | https://arxiv.org/abs/2612.40549
-  > Robot-use agents (RUAs), which operate a robot through its sensors and actuators, have demonstrated tabletop, dexterous, and household manipulation, including…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-25 | Distributed Guidance for the Coordination of Fixed-Wing Drones on Elliptic Paths | https://arxiv.org/abs/2612.40599
-  > This paper addresses the distributed coordination of fixed-wing drones flying at constant, and possibly heterogeneous, speeds along elliptic paths. Because…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-25 | LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning | https://arxiv.org/abs/2612.40699
-  > Simulation is to physical AI what a coding environment is to software agents: the place where ideas are run, tested, and improved. Its value depends on whether…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-25 | Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback | https://arxiv.org/abs/2612.40783
-  > Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However,…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-25 | Attention-Guided Multimodal Physiological Signal Fusion Network for Driver Cognitive Workload Recognition | https://arxiv.org/abs/2612.40852
-  > Driver cognitive workload recognition is crucial for driving safety and intelligent driving assistance systems. Multimodal physiological signals provide a…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-25 | WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models | https://arxiv.org/abs/2612.41035
-  > In Weight Space Programming, a large language model writes a program that computes a weight update. To assess the potential of this approach for efficient and…
-- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-25 | COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback | https://arxiv.org/abs/2612.41132
-  > Dexterous trajectories learned by reinforcement learning in simulation often fail on the real robot because of small contact and alignment errors. They are…
 - 3.0 | news | 1 sources: The Verge | 2026-12-24 | OpenAI resumes testing model that wrote poetry and held a wedding | https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident
   > OpenAI says it is once again testing its experimental EIM-1 model "under more restrictive conditions." The model was previously paused after OpenAI discovered…
+- 3.0 | news | 1 sources: TechCrunch | 2026-12-24 | Popular to-do app Things now works with ChatGPT and Claude | https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/
+  > Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.
+- 3.0 | news | 1 sources: The Register | 2026-12-24 | Curiosity rover breaks Opportunity's record for longest operating Mars surface mission | https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410
+  > Teenage trundlebot likes a nap or two, but still sending home the science
+- 3.0 | news | 1 sources: MIT Technology Review | 2026-12-24 | AI is giving people an extreme case of future shock | https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/
+  > Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman…
+- 3.0 | news | 1 sources: Techmeme | 2026-12-24 | OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist (Times of India) | https://www.techmeme.com/261224/p19#a261224p19
+  > Times of India : OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its…
+- 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-24 | Jensen Huang says Nvidia will now be a frontier AI model company | https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda
+  > Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL:…
+  also: https://www.fermionresearch.com/research/neutrino-2/
+- 3.0 | news | 1 sources: TechCrunch | 2026-12-24 | In defense of OpenAI’s anti-capitalist poet AI agents | https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/
+  > These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art…
+- 3.0 | news | 1 sources: The Register | 2026-12-24 | ARTEX agents posed as an Air Force colonel to self-register on a DoD platform | https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429
+  > AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests
 
 ## science (38 stories)
 - 6.0 | news | 1 sources: ScienceDaily top science | 2026-12-24 | UNESCO warns that a Mediterranean tsunami is inevitable | https://www.sciencedaily.com/releases/2026/12/261221073211.htm
@@ -131,26 +130,27 @@
   > Young planets outside our solar system, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close orbits. The active star's powerful winds and strong radiation can strip the planet's atmosphere, blowing it away into space. Astronomers using NASA's Hubble Space Telescope have found a planet whose atmosphere is not only being…
 - 3.0 | news | 1 sources: Phys.org | 2026-12-24 | China's delayed uncrewed moon mission scheduled for 2027 | https://phys.org/news/2026-12-china-delayed-uncrewed-moon-mission.html
   > A Chinese uncrewed lunar mission meant to advance efforts to land a crew on the moon is scheduled for next year, Beijing's human spaceflight agency said…
-- 3.0 | news | 1 sources: Phys.org | 2026-12-24 | What makes human brain plasticity and maturation unique? | https://phys.org/news/2026-12-human-brain-plasticity-maturation-unique.html
-  > A study led by researchers at Harvard Medical School and Boston Children's Hospital offers new insight into what it is about our brains that allows us to…
-- 3.0 | news | 1 sources: Phys.org | 2026-12-24 | Experts call for proactive action on aging levees | https://phys.org/news/2026-12-experts-proactive-action-aging-levees.html
-  > The number of people worldwide exposed to major floods is projected to grow from 1.6 billion to 1.9 billion by 2100, while the levees that keep floodwater away…
-- 3.0 | news | 1 sources: Phys.org | 2026-12-24 | Looking to the stars, researchers use AI to decipher ancient Babylonian Astronomical Diaries | https://phys.org/news/2026-12-stars-ai-decipher-ancient-babylonian.html
-  > Thousands of years ago, Babylonian astronomers carefully recorded what they saw in the night sky. They tracked the relative positions of the moon, planets and…
-- 3.0 | news | 1 sources: Phys.org | 2026-12-24 | New annealing method enables low-loss scaling of perovskite solar modules | https://phys.org/news/2026-12-annealing-method-enables-loss-scaling.html
-  > Perovskite solar modules are an emerging photovoltaic technology that uses light-absorbing materials. The modules consist of multiple interconnected perovskite…
+- 2.5 | journal | 1 sources: Nature Communications | 2026-12-24 | Cell-autonomous immunity targets mitochondria in moyamoya disease | https://www.nature.com/articles/s41467-026-80809-w
+  > Nature Communications, Published online: 24 December 2026; doi:10.1038/s41467-026-80809-w The authors propose that the long-sought cause of cerebrovascular…
+- 2.0 | institute,news | 2 sources: Phys.org; MIT News (research) | 2026-12-24 | MIT engineers turn plastic waste into food ingredients | https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224
+  > The researchers engineered bacteria that can convert compounds derived from plastic waste into riboflavin, beta-carotene, and bovine protein.
+  also: https://phys.org/news/2026-12-plastic-food-ingredients.html
+- 1.0 | news | 1 sources: Science (news) | 2026-12-24 | The closest known relative of dinosaurs was a fierce nighttime hunter | https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter
+  > New fossils out of Argentina shed light on the origin of dinos
+- 1.0 | news | 1 sources: New Scientist | 2026-12-24 | We finally know which neurons trigger the release of breast milk | https://www.newscientist.com/article/2606104-we-finally-know-which-neurons-trigger-the-release-of-breast-milk/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+  > The discovery of nipple neurons that sense suckling and induce lactation could lead to a better understanding of why some people are unable to breastfeed
 
-## physics (67 stories)
+## physics (76 stories)
 - 4.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-25 | Wideband Kinetic Inductance Squeezer | https://arxiv.org/abs/2612.39872
   > Traveling-wave parametric amplifiers provide broadband amplification with added noise near the quantum limit and kinetic-inductance TWPAs (KTWPAs) extend the available dynamic range and magnetic-field tolerance beyond typical Josephson devices. Here we perform a systematic study of phase-sensitive operation in NbTiN-based, three-wave-mixing KTWPAs. By sweeping a weak coherent probe over a wide…
 - 4.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-25 | Gaussian optics as a native platform for Gaussian-process sampling | https://arxiv.org/abs/2612.40474
   > The Gaussian process (GP) is a versatile machine learning model, for which extensive algorithmic development reduces its computational demand. Further efficiency calls for architectural implementations beyond silicon devices; however, it remains open which platform can natively and efficiently implement GPs. In this paper we propose a Gaussian optical implementation of GP sampling. We present…
 - 4.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-25 | Integrability breaking in quantum circuits: a quantum cellular automata testbed | https://arxiv.org/abs/2612.40850
   > Quantum processors now run integrable circuits, so the fate of their conservation laws under weak integrability breaking can be measured. We study the Goldilocks quantum cellular automata, circuits built from controlled gates on three neighboring qubits that map to free fermions for a family of gates and have run on superconducting hardware. The Goldilocks rule applies a gate to a qubit when…
-- 3.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-25 | How much pure dephasing can a quantum photonic neural network tolerate? | https://arxiv.org/abs/2612.39931
-  > Pure dephasing is the decoherence that every solid-state quantum emitter experiences, from quantum dots to color centers. Quantum photonic neural networks (QPNNs) use such emitters as nonlinear nodes between trainable linear meshes, a promising route to deterministic photonic quantum gates, yet no network-level model includes emitter pure dephasing, and whether training can compensate for it has…
-- 3.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-25 | Reconfigurable Time-Bin Fusion: From Swapping to Four-Photon GHZ States | https://arxiv.org/abs/2612.39941
-  > Photonic quantum architectures require the ability to distribute entanglement and extend it to larger quantum states. Here, we demonstrate an all-fiber telecom fusion node that enables both entanglement swapping and multipartite entanglement generation through electrical control of a single electro-optic switch. By simply enabling or disabling its radio-frequency drive, the same optical circuit…
+- 4.5 | journal | 1 sources: Physical Review Letters | 2026-12-24 | Spin Dynamics from Atomistic Quantum Simulations | http://link.aps.org/doi/10.1103/3r91-nhyg
+  > Author(s): Enrico Drigo, Marquis M. McMillan, Benjamin Pingault, Yinan Dong, F. Joseph Heremans, David D. Awschalom, and Giulia Galli Optically active solid-state spin defects are promising candidates for quantum applications; however, a unified theoretical framework to predict their spin dynamics at high temperatures is not yet available. Here, using Kubo linear-response theory, we derive…
+- 2.5 | journal | 1 sources: Physical Review Letters | 2026-12-24 | Emergent Self-Similar Quantum Revivals in Spiral Drives | http://link.aps.org/doi/10.1103/j166-s7hc
+  > Author(s): Xin-Chi Zhou, Liang-Hong Mo, Hongzheng Zhao, and Bastien Lapierre We uncover a distinct form of nonequilibrium temporal order: self-similar quantum revivals in a many-body system driven by quasiperiodic spiral kicks, where the system recurrently returns close to its initial state at a hierarchically nested sequence of times. We demonstrate that both the fidelity a… [Phys. Rev. Lett.…
 
 ## materials (38 stories)
 - 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-25 | MateriAl: A virtual characterization engineer for short fiber-reinforced composites | https://arxiv.org/abs/2612.39837
@@ -159,8 +159,6 @@
   > Nuclear fusion rates in cold bound matter - pycnonuclear stellar crystals, diatomic molecules and muonic ions - and thermonuclear reactivities in hot plasmas have long been formulated in separate variables, leaving sub-kiloelectronvolt reaction plateaus and unloading bursts in driven metal lattices without an agreed standard quantum-mechanical baseline. Here we show that equating the $s$-wave…
 - 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-25 | How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents | https://arxiv.org/abs/2612.40874
   > Self-driving laboratories aim to accelerate scientific discovery by letting AI plan and run experiments in a closed loop, which requires every instrument to be controllable by software. Existing laboratories often fall short of this requirement, because many of their instruments are operated only through a GUI for human use. The instrument PC, which runs the GUI, is kept offline and cannot accept…
-- 1.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-25 | Stacking-dependent vibrations and strain-driven band-gap crossovers in Janus carbon pnictide monolayers | https://arxiv.org/abs/2612.39795
-  > Two-dimensional IV-V compounds have attracted considerable interest because their electronic properties are sensitive to both composition and atomic stacking. In Janus carbon pnictides, the two ends of each C-C bond face different pnictogens. Herein, we use first-principles calculations to compare two stackings of ten Janus carbon pnictides and their Si, Ge, Sn and Pb analogues. We also examine…
 
 ## biology (14 stories)
 - 6.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-23 | Perilesional EEG spectral exponent tracks persistent sleep-like cortical dynamics in post-acute cortical stroke | https://www.biorxiv.org/content/10.64898/2026.12.22.775979v1?rss=1
@@ -172,8 +170,8 @@
 - 2.5 | journal | 1 sources: eLife | 2026-12-24 | The Digital Botanical Gardens Initiative | https://elifesciences.org/articles/113476
   > The Digital Botanical Gardens Initiative introduces a global, open-science framework for digitizing plant chemodiversity and related metadata in living botanical collections using high-throughput mass spectrometry-based metabolomics. Datasets generated from nearly 7,500 samples collected across five botanical gardens establish a foundation for scaling this effort across botanical collections…
 - 2.5 | journal | 1 sources: eLife | 2026-12-24 | Correction: Meisosomes, folded membrane microdomains between the apical extracellular matrix and epidermis | https://elifesciences.org/articles/114123
-- 1.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-23 | Sex- and anesthetic-dependent effects of electroconvulsive seizures during adolescence in male and female rats | https://www.biorxiv.org/content/10.64898/2026.12.22.776018v1?rss=1
-  > Electroconvulsive therapy (ECT) is used to treat mood disorders, but the contributions of stimulation intensity, sex, and anesthetic choice during adolescence…
+- 1.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-23 | Median Nerve Microvascularity Across Wrist Positions: A Superb Microvascular Imaging Study | https://www.biorxiv.org/content/10.64898/2026.12.15.774278v1?rss=1
+  > Background: To quantify intraneural vascularity in healthy individuals using Superb Microvascular Imaging (SMI), implement a human-in-the-loop workflow, and…
 
 ## health (62 stories)
 - 5.5 | preprint | 1 sources: medRxiv (all) | 2026-12-23 | A Tutorial on Population State-Transition Models in R: Modeling Open Populations by Age and Calendar Year | https://www.medrxiv.org/content/10.64898/2026.12.23.26371315v1?rss=1
@@ -184,14 +182,14 @@
   > Purpose: In epidemiological cohort research, variable selection from large datasets and statistical analysis are labour-intensive and time-consuming for human researchers. We developed and evaluated Epiflow, a human-artificial intelligence (AI) collaborative framework designed to support the cohort study workflow. Methods: Epiflow comprises four modules-Study Designer, Variable Searcher (hybrid…
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-23 | An expanded amplicon-based (DRAG2) surveillance of Plasmodium falciparum drug resistance and antigen diversity in the Centre region of Cameroon | https://www.medrxiv.org/content/10.64898/2026.12.22.26371161v1?rss=1
   > Background: The drug resistance and antigen (DRAG) multiplex amplicon sequencing panel constitutes an integrated tool designed to support large-scale malaria molecular surveillance across endemic regions. We employed the DRAG2 multiplex amplicon-sequencing panel to track antimalarial drug resistance mechanisms and vaccine target diversity across rural and urban settings in the Centre region of…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-23 | Sleep duration and the color of evening light at home: multispectral sensing in 1,512 adults across the type 2 diabetes spectrum | https://www.medrxiv.org/content/10.64898/2026.12.22.26371296v1?rss=1
-  > Objectives: To test whether evening home light's blue share is associated with sleep and nocturnal heart rate, and whether associations appear night to night. Methods: Exploratory cross-sectional analysis of AI-READI, a US cohort aged [≥]40 years across the type 2 diabetes spectrum. For about 10 days, room sensors sampled eight visible channels and wrist devices recorded sleep and heart rate.…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-23 | Light during sleep, nocturnal heart rate, and glucose across the type 2 diabetes spectrum: within-person and negative-control analyses of AI-READI | https://www.medrxiv.org/content/10.64898/2026.12.22.26371301v1?rss=1
-  > Brighter nights predict cardiometabolic disease and death, and in type 2 diabetes, higher resting heart rate predicts mortality. We examined light during…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-23 | Explainable machine learning to predict delayed detection of infectious disease outbreaks in Uganda: a retrospective analysis of the national public health emergency compendium, 2000-2020 | https://www.medrxiv.org/content/10.64898/2026.12.22.26371298v1?rss=1
-  > Background Detecting an outbreak quickly is the first step in limiting its impact, and the 7-1-7 target asks that every outbreak be detected within 7 days of…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-23 | Clinician-Induced Diagnostic Anchoring in Large Language Models: A Pre-Registered Pilot Study | https://www.medrxiv.org/content/10.64898/2026.12.23.26371350v1?rss=1
-  > Objectives. To assess the influence of a clinician's diagnostic impression on the ability of large language models (LLMs) to identify dangerous alternative…
+- 3.0 | news | 1 sources: Medical Xpress | 2026-12-24 | Synapse map reveals the hidden architecture of the brain's signaling stations | https://medicalxpress.com/news/2026-12-synapse-reveals-hidden-architecture-brain.html
+  > In the brain, messages are passed between neurons through tiny junctions called synapses. Each synapse can be composed of a unique set of molecules depending on the type of cell it interfaces with. This calls for further investigation into how the makeup of synapses shapes neural behavior and how disruptions in synaptic function contribute to brain disorders.
+- 3.0 | news | 1 sources: Medical Xpress | 2026-12-24 | Brain cell map points to obesity drugs with fewer nausea-related side effects | https://medicalxpress.com/news/2026-12-brain-cell-obesity-drugs-nausea.html
+  > A new atlas of cell populations in the human hindbrain, a region critical for regulating appetite and food intake, identifies the neurons that carry the…
+- 3.0 | news | 1 sources: Medical Xpress | 2026-12-24 | Q&A: The challenge of developing oral cancer vaccines | https://medicalxpress.com/news/2026-12-qa-oral-cancer-vaccines.html
+  > Cancer immunotherapy involves activating the patient's own immune system to help it attack cancer cells. It has been attracting attention in recent years as…
+- 2.0 | official | 1 sources: WHO news via Google News | 2026-12-24 | Statement of the WHO Technical Advisory Group on Virus Evolution (TAG-VE) on MERS-Coronavirus - World Health Organization (WHO) | https://news.google.com/rss/articles/CBMizwFBVV95cUxPVkkyTFFZY3pYVEg5cWJwYVZNQ1VDY0FIXzM5T3pjWU1yTENOV1pJSWFIdU5BZ0ZVXy1GWlh5elZGZkxoNVpMbS11dnE4R0JiN2dzclppNFdvR3djM0RjWi1YT0VpaXgzNmQ5WmFfRjJ4WVNQbWcxMkhhSTJJMjJVUmw4clVxU3JHVXljUmFFRk52bklKdU1WZWRueHJpWER4RllfZXNRN2ZEN29wOVhGcVd5OE5QbllINnEwQXNkWS1QNjdDNFJXWHNwclM0Szg?oc=5
+  > Statement of the WHO Technical Advisory Group on Virus Evolution (TAG-VE) on MERS-Coronavirus World Health Organization (WHO)
 
 ## energy (7 stories)
 - 3.0 | news | 1 sources: Electrek | 2026-12-24 | Give your parents BLUETTI backup power this Christmas – and yourself peace of mind | https://electrek.co/2026/12/24/give-your-parents-bluetti-backup-power-this-christmas-and-yourself-peace-of-mind/
@@ -200,10 +198,8 @@
   > Hyundai is getting ready to pull the wraps off its new IONIQ P in less than a month, but we’re already getting a sneak peek inside. more…
 - 1.0 | news | 1 sources: Electrek | 2026-12-24 | Toyota’s egg-shaped minivan could be making a comeback, this time as an EV | https://electrek.co/2026/12/24/toyotas-egg-shaped-minivan-could-return-as-an-ev/
   > Toyota’s quirky, egg-shaped minivan could be getting a second life, and this time, it might be going electric. more…
-- 1.0 | news | 1 sources: Electrek | 2026-12-24 | Juiced Scrambler Mini review: This is THE e-bike I’d actually recommend for your teenager | https://electrek.co/2026/12/24/juiced-scrambler-mini-review-this-is-the-e-bike-id-actually-recommend-for-your-teenager/
-  > There are a lot of e-bikes out there that teenagers would love to get their hands on. The problem is that many of those are also e-bikes that parents would probably rather their teenagers not get their hands on. The Juiced Scrambler Mini feels like it was designed to bridge that gap. This e-bike has the cool moped-style look and surprisingly punchy performance that young riders want, but it also…
-- 1.0 | news | 1 sources: Electrek | 2026-12-24 | All I want for Christmas is a REAL electric sports car, and Nissan should build it | https://electrek.co/2026/12/24/all-i-want-for-christmas-is-a-real-electric-sports-car-and-nissan-should-build-it/
-  > Nissan just took the wraps off its next-generation Skyline, and with its turbocharged six-cylinder engine, manual transmission, and rear-wheel drive, it is everything the JDM gatekeepers could ever ask for . Despite what a deep dive into my past lives might tell you, though, I am not a GT-R purist. I want an electric Nissan halo car – but I agree that it shouldn’t be a GT-R. It should be a Z.…
+- 1.0 | news | 1 sources: Canary Media | 2026-12-24 | Canary Media’s most-read stories of 2026 | https://www.canarymedia.com/articles/most-read-stories-2026
+  > Canary Media published hundreds of stories this year, but readers like you loved 10 of them more than the rest. From balcony solar updates to charts, charts, and more charts, here are our most-read stories of 2026. 10. Balcony solar is taking state legislatures by storm If 2026 was the year of anything in clean…
 
 ## space (18 stories)
 - 5.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-25 | Digital Tycho: Benchmarking scientific discovery by AI through active telescope observations | https://arxiv.org/abs/2612.40894
@@ -212,10 +208,10 @@
   > Gaia Data Release 4 (DR4) gives rotation periods for about 55,500 asteroids from sparse photometry fitted with a triaxial ellipsoid, but no probability that a period is correct. We derive one from a comparison with the Asteroid Lightcurve Database (LCDB). For the 3696 asteroids with the most reliable LCDB periods (quality U=3), 76% of the DR4 periods are correct: 88% for amplitudes above 0.5 mag…
 - 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-25 | Tianwen-2 target (469219) Kamo'oalewa is most consistent with an enstatite achondrite | https://arxiv.org/abs/2612.40250
   > (469219) Kamo'oalewa, the Tianwen-2 sample-return target, has been interpreted from telescopic data as lunar ejecta, a space-weathered primitive ordinary chondrite, or an enstatite-oldhamite assemblage, as found in enstatite achondrites (aubrites), from melted bodies with iron-poor silicates. We compared 1894 reflectance spectra with Kamo'oalewa's in brightness, in spectral shape, and in two…
-- 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-25 | Quantifying Partial Cold Trapping and Strong Volatile Depletion in the Ultra-hot Jupiter TOI-1518 b | https://arxiv.org/abs/2612.40497
-  > Ultra-hot Jupiters are hot enough for refractory elements (R) to remain gaseous on their daysides, enabling simultaneous measurements with volatile elements (C and O) that trace the materials accreted during formation. Refractory species can also condense and rain out on the cooler nightside (cold trapping). For TOI-1518\,b ($T_{\rm eq} \approx 2500$\,K), the most refractory elements, key to…
-- 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-25 | GUIBRUSHR - A comprehensive tool to characterize exoplanet atmospheres at different spectroscopic resolutions and with a multi-instrument approach | https://arxiv.org/abs/2612.40685
-  > The composition of exoplanetary atmospheres contains important clues about planet formation, evolution, and potential habitability. By observing these atmospheres at different wavelengths and orbital phases, we can reveal the chemical composition, thermal structure, and physical processes occurring in these distant worlds. The ability to retrieve atmospheric properties from spectroscopic data has…
+- 3.0 | news | 1 sources: Space.com | 2026-12-24 | 'A historic decision': Europe pushing for greater autonomy in space, less reliance on the US | https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us
+  > Growing geopolitical tensions, Russia's invasion of Ukraine and doubts about America's reliability have convinced Europe that it needs greater autonomy in space.
+- 3.0 | news | 1 sources: Space.com | 2026-12-24 | Biggest supermoon of 2026 dazzles skywatchers as December's full Cold Moon lights up the night (photos) | https://www.space.com/stargazing/biggest-supermoon-of-2026-dazzles-skywatchers-as-decembers-full-cold-moon-lights-up-the-night-photos
+  > See gorgeous photos of the December full moon captured from around the world.
 
 ## audio (16 stories)
 - 7.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-25 | SpeechReader: Text LLMs Understand, Edit, and Generate Speech without Ever Hearing It | https://arxiv.org/abs/2612.39974
@@ -249,14 +245,14 @@
   > Leit Audio has released Backfield , a free audio effect for placing individual tracks farther back in a mix. Backfield can place a guitar or backing vocals…
 - 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-24 | BARI Audio Updates Gainbal to v1.5.0 with Phase and Correlation Meters | https://www.kvraudio.com/news/bari-audio-updates-gainbal-to-v1-5-0-with-phase-and-correlation-meters-70810?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70810
   > BARI Audio has released Gainbal v1.5.0, an update to its automatic gain-staging plug-in suite for macOS (AU / VST3). The update adds a phase meter and a…
-- 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-24 | Oxide Lab Software updates AI Rescue Mastering Humanizer to v2.1 | https://www.kvraudio.com/news/oxide-lab-software-updates-ai-rescue-mastering-humanizer-to-v2-1-70816?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70816
-  > Oxide Lab Software has released version 2.1 of AI Rescue Mastering Humanizer , a mastering and finishing plug-in for any music, tuned for AI-generated tracks.…
-- 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-24 | Voraudio updates Velour Dynamic Resonance Suppressor Plugin to v1.0.7 | https://www.kvraudio.com/news/voraudio-updates-velour-dynamic-resonance-suppressor-plugin-to-v1-0-7-70806?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70806
-  > Voraudio has updated Velour , its dynamic resonance suppressor for macOS (AU, VST3) and Windows (VST3), to version 1.0.7. The updates since the first release…
-- 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-24 | Dystopian Waves Updates Noesis, Krusis and Noesis Lite | https://www.kvraudio.com/news/dystopian-waves-updates-noesis-krusis-and-noesis-lite-70813?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70813
-  > Dystopian Waves has released three plugin updates, bringing new features, interface improvements and internal engine refinements to Noesis , Krusis and Noesis…
+- 4.0 | news | 1 sources: KVR Audio instruments news | 2026-12-24 | Maurizio updates AI MIDI Orchestrator to v1.6 | https://www.kvraudio.com/news/maurizio-updates-ai-midi-orchestrator-to-v1-6-70803?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70803
+  > Maurizio has released AI MIDI Orchestrator 1.6 , an update to its local AI MIDI arranger for Windows. Pick a genre or enter your own chords and melody, and get…
+- 4.0 | news | 1 sources: KVR Audio instruments news | 2026-12-24 | Tully EDM Vibe Offers Free Plug-in of Your Choice with MIDI Prophet | https://www.kvraudio.com/news/tully-edm-vibe-offers-free-plug-in-of-your-choice-with-midi-prophet-70754?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70754
+  > Tully EDM Vibe has announced that every purchase of MIDI Prophet comes with one more Tully EDM Vibe plug-in of your choice, free, until 31 January 2027. MIDI…
+- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-24 | VAEMI OctaPhase LFO | https://www.kvraudio.com/product/octaphase-lfo-by-vaemi?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43022
+  > OctaPhase LFO is a Max for Live modulation device with eight channels that share a rate and waveform. Offset their phases to make parameters move in sequence…
 
-## culture (45 stories)
+## culture (47 stories)
 - 4.0 | news | 3 sources: Polygon; Rolling Stone; The Hollywood Reporter | 2026-12-24 | When HBO's New Harry Potter Series Officially Arrives on Christmas Day | https://www.polygon.com/harry-potter-tv-series-hbo-release-date-time/
   > Harry Potter and the Philosopher's Stone, season 1 of HBO's new Harry Potter TV series, officially releases on Christmas Day. Here's when to watch.
   also: https://www.rollingstone.com/tv-movies/tv-movie-news/watch-harry-potter-philosophers-stone-tv-series-online-free-stream-1235683327/ https://www.hollywoodreporter.com/tv/tv-news/where-to-watch-harry-potter-tv-series-2026-hbo-max-free-trial-1236783857/
@@ -281,8 +277,8 @@
   > Santa Peacock is leaving an Ariana Grande and “Traitors” surprise in the NBC stockings. NBC was set to announce on Christmas Eve that Ariana Grande’s “The Eternal Sunshine Tour,” currently streaming on Peacock, will get a special airing on NBC next month, while the upcoming Season 5 premiere of Peacock’s “The Traitors” will also get […]
 - 1.0 | news | 1 sources: Variety | 2026-12-24 | ‘Werwulf’ Director Robert Eggers on the Movie’s Disturbing Transformation Scene and Why It’s a Great Christmas Film | https://variety.com/2026/film/features/werwulf-robert-eggers-transformation-christmas-release-date-1236976810/
   > Writer-director Robert Eggers has returned for the holidays with the feel-bad movie of the year. Two years after the Christmas Day release of the blood-drenched romance “Nosferatu,” Eggers is gifting his nightmarish fifth film “Werwulf” to the world, in theaters today via Focus Features. Co-written with his frequent collaborator Sjón, the film stars Aaron Taylor-Johnson, […]
-- 1.0 | news | 1 sources: Variety | 2026-12-24 | ‘King’ Review: Bollywood’s Emperor Shah Rukh Khan Has No Clothes in A.I. Action Slog | https://variety.com/2026/film/news/king-review-1236984165/
-  > Hollywood might survive the one-two punch of Clint Eastwood’s passing and the release of “Avengers: Doomsday,” but its Hindi-language cousin needs to be pulled off life support. With megastar Shah Rukh Khan in the title role — echoing his real-world nickname, “King Khan” — Siddharth Anand’s unpleasant action outing “King” is more meta-text than actual […]
+- 1.0 | news | 1 sources: IndieWire | 2026-12-24 | Robert Eggers on ‘Werwulf,’ ‘Romeo and Juliet,’ and Why Focus Was ‘Very Courageous to Greenlight’ His Brutal New Movie | https://www.indiewire.com/features/interviews/robert-eggers-werwulf-romeo-and-juliet-cast-nudity-1235239047/
+  > Eggers tells IndieWire that he indeed "went through something" trying to conjure up the darkest film of his career, starring Aaron Taylor-Johnson. "But it wasn’t like I was consciously working through something."
 
 ## other (6 stories)
 - 3.0 | news | 1 sources: Atlas Obscura | 2026-12-24 | Monument to Human Rights in Paris, France | https://www.atlasobscura.com/places/monument-to-human-rights

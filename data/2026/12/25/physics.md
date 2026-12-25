@@ -1,6 +1,15 @@
-# physics — 2026-12-25 (Tokyo) — 69 items
+# physics — 2026-12-25 (Tokyo) — 78 items
 # kind | source | published | title | link
 
+- journal | Physical Review Letters | 2026-12-24 | Emergent Self-Similar Quantum Revivals in Spiral Drives | http://link.aps.org/doi/10.1103/j166-s7hc
+- journal | Physical Review Letters | 2026-12-24 | Robustness-Run-Time Trade-Off for Quantum State Transfer | http://link.aps.org/doi/10.1103/15lg-dl56
+- journal | Physical Review Letters | 2026-12-24 | Coherent Control of Domain-Wall Transport in an Ultracold Bose Gas | http://link.aps.org/doi/10.1103/54z6-2brt
+- journal | Physical Review Letters | 2026-12-24 | Disorder-Governed Superconductivity and Uemura Scaling in ${\mathrm{Sn}}_{1−δ}\mathrm{Te}$ | http://link.aps.org/doi/10.1103/f4k3-gjrv
+- journal | Physical Review Letters | 2026-12-24 | Stripe-Tuned Superconductivity in Single-Flavor Metals with Nontrivial Quantum Geometry | http://link.aps.org/doi/10.1103/ybwy-f53n
+- journal | Physical Review Letters | 2026-12-24 | Spin Dynamics from Atomistic Quantum Simulations | http://link.aps.org/doi/10.1103/3r91-nhyg
+- journal | Physical Review Letters | 2026-12-24 | Magnetic Order, Magnons, and Crystal Fields in van der Waals CeSiI | http://link.aps.org/doi/10.1103/tq6k-wy73
+- journal | Physical Review Letters | 2026-12-24 | Sorting by Resetting | http://link.aps.org/doi/10.1103/v9s9-4jmn
+- journal | Physical Review Letters | 2026-12-24 | Erratum: Programmable Branched Flow of Light [Phys. Rev. Lett. 137 , 113802 (2026)] | http://link.aps.org/doi/10.1103/8ldh-xrxg
 - preprint | arXiv physics.app-ph | 2026-12-25 | Optimizing the design of food packaging containing phase-change material using experimental and numerical approaches | https://arxiv.org/abs/2612.39848
 - preprint | arXiv physics.app-ph | 2026-12-25 | Harnessing Friction and Tailored Matrix Confinement for Energy Absorption and Dissipation in Re-entrant Auxetic Lattices | https://arxiv.org/abs/2612.39854
 - preprint | arXiv physics.app-ph | 2026-12-25 | Reciprocity in space- and time-variant materials | https://arxiv.org/abs/2612.40725
