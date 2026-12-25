@@ -1,4 +1,4 @@
-# music — 2026-12-25 (Tokyo) — 116 items
+# music — 2026-12-25 (Tokyo) — 120 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-24 | Karanyi Sounds is giving away its Polyscape Analogue MK2 synth for FREE | https://bedroomproducersblog.com/2026/12/24/karanyi-sounds-polyscape-analogue-mk2/
@@ -102,9 +102,13 @@
 - news | KVR new plugins & apps | 2026-12-25 | hirokutsu PDGlide | https://www.kvraudio.com/product/pdglide-by-hirokutsu?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43065
 - news | KVR new plugins & apps | 2026-12-25 | Ontiqo Sonalize | https://www.kvraudio.com/product/sonalize-by-ontiqo?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43066
 - news | KVR new plugins & apps | 2026-12-25 | Devil VST DEVIL G1 MODULAR | https://www.kvraudio.com/product/devil-g1-modular-by-devil-vst?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43067
+- news | KVR new plugins & apps | 2026-12-25 | OCTO8R Oberhausen Starter | https://www.kvraudio.com/product/oberhausen-starter-by-octo8r?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43068
+- news | KVR new plugins & apps | 2026-12-25 | OCTO8R Knifonium Starter | https://www.kvraudio.com/product/knifonium-starter-by-octo8r?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43069
 - news | MusicRadar | 2026-12-24 | “Lou fixated on her and his vocal was done in one take”: How Foreigner and producer Mutt Lange created a classic hit | https://www.musicradar.com/artists/best-of-2026-lou-sang-his-vocal-to-a-girl-that-just-walked-into-the-studio-everybody-thought-she-was-with-our-group-and-she-wasnt-but-lou-fixated-on-her-and-the-vocal-was-done-in-one-take-how-foreigner-and-super-producer-mutt-lange-created-a-classic-rock-ballad-clone
 - news | MusicRadar | 2026-12-24 | Why Ryuichi Sakamoto’s spellbinding theme from Merry Christmas, Mr. Lawrence remains so captivating | https://www.musicradar.com/artists/best-of-2026-we-never-wanted-david-bowie-to-write-the-score-it-would-have-been-a-cliche-why-ryuichi-sakamotos-spellbinding-theme-from-merry-christmas-mr-lawrence-remains-so-captivating-clone
 - news | MusicRadar | 2026-12-24 | 14 alternative Christmas songs that you may not have heard | https://www.musicradar.com/artists/singles-albums/14-alternative-christmas-songs-that-you-might-not-have-heard-before
+- news | MusicRadar | 2026-12-25 | Making the Christmas Classics: The story of Wham's Last Christmas | https://www.musicradar.com/artists/singles-albums/making-the-christmas-classics-the-story-of-whams-last-christmas
+- news | MusicRadar | 2026-12-25 | Neil Diamond on his classic hits and the art of songwriting | https://www.musicradar.com/artists/best-of-2026-there-was-a-native-american-reservation-where-single-men-would-find-comfort-in-a-bottle-of-very-cheap-wine-called-cracklin-rose-that-wine-became-their-woman-i-had-to-write-a-song-about-that-neil-diamond
 - news | Rekkerd | 2026-12-24 | 2026-52 Round-Up: Granular synth, spectral delay, virtual erhu & more | https://rekkerd.org/2026-52-round-up-granular-synth-spectral-delay-virtual-erhu-more/
 - news | Rekkerd | 2026-12-24 | Current State Audio releases CSA-S550 sampler instrument | https://rekkerd.org/current-state-audio-releases-csa-s550-sampler-instrument/
 - news | Rekkerd | 2026-12-24 | FREE: Speldosa Music Box instrument by Klevgrand (limited time) | https://rekkerd.org/free-speldosa-music-box-instrument-by-klevgrand-limited-time/

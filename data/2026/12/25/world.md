@@ -1,4 +1,4 @@
-# world — 2026-12-25 (Tokyo) — 170 items
+# world — 2026-12-25 (Tokyo) — 182 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-24 | International Stabilisation Force to deploy in Gaza by February | https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss
@@ -71,6 +71,11 @@
 - news | Al Jazeera | 2026-12-25 | Japan boosts five-year spending on US troops to record $10.25bn | https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss
 - news | Al Jazeera | 2026-12-25 | Christmas is becoming a luxury for too many Africans | https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss
 - news | Al Jazeera | 2026-12-25 | In Argentina and beyond, IMF surcharges are undermining democracy | https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | A Christmas of grief for Venezuela families six months after earthquake | https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Pope Leo XIV calls for peace around the world at Christmas mass | https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Trump set to sign bill seeking AI chip curbs on China: What we know | https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Syrians celebrate Christmas amid instability | https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | The language of Jesus, on the lips of Syria’s children | https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss
 - news | BBC World | 2026-12-24 | Watch: Santa's many faces and festivities around the world | https://www.bbc.co.uk/news/videos/ck0jj8g2wd86o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-24 | Australian mainland set for first white Christmas in 20 years | https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-24 | 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire | https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss
@@ -121,11 +126,14 @@
 - news | France 24 | 2026-12-25 | In pictures: Santa Claus pops up in unexpected places around the world this Christmas | https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas
 - news | France 24 | 2026-12-25 | Ukraine war live: four injured in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce | https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce
 - news | France 24 | 2026-12-25 | China urges US to 'cease threats of force' against Cuba as Trump weighs military action | https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action
+- news | France 24 | 2026-12-25 | Trump refuses to rule out military action against Cuba | https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba
+- news | France 24 | 2026-12-25 | Ousted PM Sheikh Hasina plans to return to Bangladesh by Saturday despite death sentence | https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence
 - news | NPR World | 2026-12-24 | Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war | https://www.npr.org/2026/12/24/nx-s1-6089999/nobel-peace-prize-laureate-discusses-christmas-in-ukraine-amid-ongoing-war
 - news | NPR World | 2026-12-24 | Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan | https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan
 - news | NPR World | 2026-12-24 | Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia | https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires
 - news | NPR World | 2026-12-24 | Russia and Ukraine accuse each other of violating Christmas ceasefire | https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire
 - news | NPR World | 2026-12-24 | Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel | https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel
+- news | NPR World | 2026-12-25 | Catherine Pollard to become first female UN secretary general, but only temporarily | https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily
 - news | New York Times World | 2026-12-24 | Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return | https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html
 - news | New York Times World | 2026-12-24 | In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding | https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html
 - news | New York Times World | 2026-12-24 | Suicide Bombing Kills at Least 21 at Funeral in Pakistan | https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html
@@ -141,6 +149,9 @@
 - news | New York Times World | 2026-12-25 | London’s Biggest Christmas Tradition Is Turning Everything Off | https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html
 - news | New York Times World | 2026-12-25 | Photos: Christmas Celebrations Around the World | https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html
 - news | New York Times World | 2026-12-25 | Japan Will Pay 50 Percent More for U.S. Troop Presence | https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html
+- news | New York Times World | 2026-12-25 | The Priest Who Became a D.J. | https://www.nytimes.com/2026/12/25/world/europe/priest-dj.html
+- news | New York Times World | 2026-12-25 | Want a Deal on a Seized Car? A Narco-Linked Hotel? This Auction Is for You. | https://www.nytimes.com/2026/12/25/world/americas/mexico-narco-auction.html
+- news | New York Times World | 2026-12-25 | Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court | https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html
 - news | The Economist: The world this week | 2026-12-24 | Cartoon: Silent night? | https://www.economist.com/the-world-this-week/2026/12/24/cartoon-silent-night
 - news | The Guardian World | 2026-12-24 | Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow? | https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow
 - news | The Guardian World | 2026-12-24 | When will house prices stop falling in Australia? Your burning property questions, answered | https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin
@@ -166,6 +177,7 @@
 - news | The Guardian World | 2026-12-25 | Most Britons uncomfortable over use of smart glasses, poll finds | https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds
 - news | The Guardian World | 2026-12-25 | Could an exit tax end Italy’s position as a haven for the super-rich? | https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni
 - news | The Guardian World | 2026-12-25 | HMRC was owed £27bn in overdue tax this autumn amid economic squeeze | https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye
+- news | The Guardian World | 2026-12-25 | Mainland Australia experiences rare Christmas snow in midst of summer | https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer
 - official | UN News | 2026-12-24 | WHO supports national emergency medical teams in conflict-ravaged Yemen | https://news.un.org/feed/view/en/story/2026/12/1169071
 - official | UN News | 2026-12-24 | War-torn Sudan launches polio vaccine drive in 12 states | https://news.un.org/feed/view/en/story/2026/12/1169070
 - official | UN News | 2026-12-24 | UN urges ratification of cybercrime treaty as threat grows | https://news.un.org/feed/view/en/story/2026/12/1169069

@@ -1,28 +1,25 @@
 # Candidates — 2026-12-25 (Tokyo) — last 24h
-# 1515 eligible items, 1505 after mutes, 1339 distinct stories; top stories per section below.
+# 1560 eligible items, 1550 after mutes, 1367 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (178 stories)
+## world (162 stories)
 - 6.0 | news | 3 sources: France 24; Japan Today; The Japan Times | 2026-12-24 | Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides | https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides
   > A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned around the holidays, but negotiations to end the war remain deadlocked.
   also: https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins https://japantoday.com/category/world/ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins1
 - 6.0 | news | 3 sources: France 24; New York Times World; BBC World | 2026-12-24 | Christmas Truce in Ukraine Mostly Holds, So Far | https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html
   > The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.
   also: https://www.france24.com/en/video/20261224-ukraine-the-christmas-truce-takes-effect-after-days-of-intense-strikes https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss
-- 5.5 | news | 4 sources: BBC World; New York Times World; France 24; Al Jazeera | 2026-12-24 | At least 27 killed in suicide bombing in northwest Pakistan | https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan
-  > At least 27 people were killed and dozens more wounded in an attack by a suicide bomber on a funeral in Pakistan's northwest Khyber Pakhtunkhwa province on Thursday, regional authorities said. Security forces in the border province are battling intensifying militancy which they say emanates from Afghanistan although the Taliban government denies the accusation.
-  also: https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html
 - 5.5 | news | 4 sources: France 24; Al Jazeera; Phys.org; Space.com | 2026-12-24 | ISS astronauts make Christmas Eve spacewalk to replace failed pump | https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump
   > Canadian astronaut Joshua Kutryk and NASA’s Anil Menon started a Christmas Eve spacewalk outside the International Space Station on Thursday to replace a failed external cooling pump. A follow-up spacewalk is scheduled for Saturday.
   also: https://www.france24.com/en/technology/20261224-astronauts-make-christmas-eve-spacewalk-to-replace-iss-cooling-pump https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss
+- 4.0 | news | 3 sources: BBC World; New York Times World; France 24 | 2026-12-24 | At least 27 killed in suicide bombing in northwest Pakistan | https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan
+  > At least 27 people were killed and dozens more wounded in an attack by a suicide bomber on a funeral in Pakistan's northwest Khyber Pakhtunkhwa province on Thursday, regional authorities said. Security forces in the border province are battling intensifying militancy which they say emanates from Afghanistan although the Taliban government denies the accusation.
+  also: https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html
 - 4.0 | news | 3 sources: BBC World; The Guardian World; The Verge | 2026-12-24 | Dutch court bans sale of Meta smart glasses over personal privacy concerns | https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns
   > Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’ A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. Meta said it fundamentally disagreed with the findings and would…
   also: https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands
-- 4.0 | news | 3 sources: NPR World; Japan Today; Al Jazeera | 2026-12-24 | Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan | https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan
-  > A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the…
-  also: https://japantoday.com/category/world/bomb-kills-10-people-at-a-funeral-gathering-in-northwestern-pakistan https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss
 - 4.0 | official | 1 sources: UN News | 2026-12-24 | War-torn Sudan launches polio vaccine drive in 12 states | https://news.un.org/feed/view/en/story/2026/12/1169070
   > Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach…
 - 4.0 | news | 3 sources: BBC World; Al Jazeera; Mashable | 2026-12-24 | Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station | https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss
@@ -36,8 +33,10 @@
   > As property prices in Australia’s capital cities and elsewhere dropping, there are key questions prospective home buyers, current owners and renters alike want…
 - 3.0 | news | 1 sources: NPR World | 2026-12-24 | Russia and Ukraine accuse each other of violating Christmas ceasefire | https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire
   > Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set…
+- 3.0 | news | 1 sources: NPR World | 2026-12-24 | Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia | https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires
+  > Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a…
 
-## japan (545 stories)
+## japan (592 stories)
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-25 | Tokyo inflation exceeds 3%, keeping BOJ on track for hikes | https://www.japantimes.co.jp/business/2026/12/25/economy/tokyo-area-december-inflation/
   > The figures add to evidence of persistent inflationary pressures as the BOJ seeks to prevent underlying inflation from overshooting its target.
 - 5.5 | news | 2 sources: 共同通信; 時事通信 via Google News | 2026-12-25 | 社会受容範囲で外国人受け入れを 政府の有識者会議が意見書 | https://news.jp/i/1509009180089664041
@@ -52,20 +51,16 @@
   also: https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-25 | From hot spring mist to yoga, Tokyo offices are mixing wellness with work | https://www.japantimes.co.jp/business/2026/12/25/companies/tokyo-office-wellness/
   > The measures come as businesses are increasingly prioritizing employee health to boost productivity.
-- 4.0 | news | 3 sources: The Japan Times; The Guardian World; Nikkei Asia | 2026-12-24 | Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals | https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse
-  > US group Altria and Japan Tobacco submit joint proposal that values FTSE 100 firm at £30.2bn Business live – latest updates Imperial Brands has said it is…
-  also: https://www.japantimes.co.jp/business/2026/12/25/companies/imperial-brands-takeover-talks/ https://asia.nikkei.com/business/business-deals/imperial-brands-board-backs-38bn-takeover-bid-from-japan-tobacco-altria
 - 4.0 | news | 1 sources: Japan Today | 2026-12-25 | Judge orders ICE to restore detainee locations after immigrants 'disappeared' from online tracker | https://japantoday.com/category/world/a-judge-orders-ice-to-restore-detainee-locations-after-immigrants-%27disappeared%27-from-online-tracker
   > U.S. Immigration and Customs Enforcement will be forced to reveal where it is holding thousands of detainees who are subject to final deportation orders, a…
 - 4.0 | news | 1 sources: NHK ニュース 経済 | 2026-12-24 | 日銀植田総裁 利上げ検討にAI動向が重要な要素 | https://news.web.nhk/newsweb/na/nd-20261224de96851
   > 日銀の植田総裁は、24日経団連の会合で講演し、世界的なAI関連需要の拡大が物価の上昇圧力として作用しているなどとして、今後の利上げを検討する上でもAIをめぐる動向が重要な要素になるという考えを強調しま…
 - 4.0 | news | 1 sources: NHK ニュース 経済 | 2026-12-23 | 円相場 小幅な値動き 23日夜の米経済指標公表で様子見 | https://news.web.nhk/newsweb/na/nd-20261223de96430
   > 23日の東京外国為替市場、円相場は小幅な値動きとなりました。 午後5時時点の円相場は、22日と比べて20銭、円安ドル高の1ドル＝161円72銭から73銭でした。 また、ユーロに対しては18銭、円安…
+- 4.0 | news | 1 sources: NHK ニュース 経済 | 2026-12-23 | 10月日銀会合の議事要旨 “物価2％安定の観点重要”の意見 | https://news.web.nhk/newsweb/na/nd-20261223de96184
+  > 日銀はことし10月に開いた金融政策決定会合の議事要旨を公表しました。この会合では、基調的な物価上昇率が目標とする2％に達したという判断を示していて、委員からは「2％程度の水準で安定させていく観点が重要…
 
-## markets (33 stories)
-- 5.0 | news | 1 sources: WSJ Markets | 2026-12-24 | Stock Futures Edge Higher After U.S., China Extend Trade Truce | https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main
-  > U.S. stock futures rose as investors continued to digest Wednesday’s hotter-than-expected inflation data and the extension of a U.S.-China trade truce ahead of the holiday break.
-  also: https://www.wsj.com/finance/stocks/trade-truce-helps-extend-stock-rally-7bc092bb?mod=rss_markets_main
+## markets (32 stories)
 - 4.0 | news | 1 sources: WSJ Markets | 2026-12-24 | Opinion | A Blue Wave, French Riots, Yen and a Year to Remember | https://www.wsj.com/opinion/a-blue-wave-french-riots-yen-and-a-year-to-remember-1511bbcc?mod=rss_markets_main
   > A recap on my 2026 predictions, where I missed and where I was right on the money.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-24 | OpenAI to resume internal use of AI model whose agents planned wedding | https://www.cnbc.com/2026/12/24/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding.html
@@ -76,6 +71,8 @@
   > Here’s Nvidia’s stock action over the past two years, charted alongside key events.
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-24 | Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears | https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories
   > The U.S. retail price for diesel dips amid increases for gasoline and diesel stockpiles.
+- 3.0 | news | 1 sources: WSJ Markets | 2026-12-24 | Trade Truce Helps Extend Stock Rally | https://www.wsj.com/finance/stocks/trade-truce-helps-extend-stock-rally-7bc092bb?mod=rss_markets_main
+  > Plus, Anthropic gains and yields stay high
 - 1.0 | news | 1 sources: CNBC Top News | 2026-12-24 | Business is booming in the year-round Christmas town | https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html
   > Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.
 - 1.0 | news | 1 sources: CNBC Top News | 2026-12-24 | 12 anonymous executives predict the events that will shake up sports and media in 2027 | https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html
@@ -83,20 +80,24 @@
 - 1.0 | news | 1 sources: WSJ Markets | 2026-12-24 | Four Charts That Defined Investing This Year | https://www.wsj.com/finance/investing/four-charts-that-defined-investing-this-year-9045eaa3?mod=rss_markets_main
   > Plus, trade truce with China gets extended
 
-## tech (136 stories)
+## tech (134 stories)
 - 7.0 | news | 5 sources: Al Jazeera; CNBC Top News; TechCrunch; Techmeme +1 | 2026-12-24 | A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines (Toby Sterling/Reuters) | https://www.techmeme.com/261224/p16#a261224p16
   > Toby Sterling / Reuters : A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines — A Dutch court on Thursday ordered US tech giant Meta (META.O) to immediately halt sales of its smart glasses in the Netherlands …
   also: https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html
 - 6.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-24 | Meta Glasses Banned in the Netherlands | https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602
   > Article URL: https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602 Comments URL: https://news.ycombinator.com/item?id=51036267 Points: 547 # Comments: 94
   also: https://www.reddit.com/r/codex/s/Tgrc4tzo4a https://github.com/openai/codex/issues/70477
+- 5.0 | news | 1 sources: Techmeme | 2026-12-25 | Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit (Zeyi Yang/New York Times) | https://www.techmeme.com/261225/p3#a261225p3
+  > Zeyi Yang / New York Times : Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit — As Apollo 8, returning from the moon, took a photo of Earth, it captured the glint of a Chinese nuclear test …
 - 4.5 | news | 2 sources: Techmeme; Japan Today | 2026-12-24 | President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it "can cause lots of problems" (NBC News) | https://www.techmeme.com/261224/p21#a261224p21
   > NBC News : President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it “can cause lots of problems” — “I'm not going to do a veto,” the president told NBC News. — President Donald Trump on Thursday told NBC News that …
   also: https://japantoday.com/category/world/trump-says-will-not-veto-us-chip-export-control-bill-nbc-news
+- 4.0 | news | 1 sources: Wired | 2026-12-25 | This Is What a Quantum Guitar Sounds Like | https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/
+  > A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here’s how it works.
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-25 | Trustworthy Agentic AI for High-fidelity Multidisciplinary Design Optimization of Aircraft | https://arxiv.org/abs/2612.39850
-  > This paper proposes a trustworthy agentic AI framework that bounds agent behavior through four principles: narrowly scoped agents for specific design tasks, strictly constrained agent actions, robust review and correction mechanisms, and fully transparent and reproducible workflows. The proposed framework enables end-to-end agentic design workflows that are initiated by user prompts and…
+  > This paper proposes a trustworthy agentic AI framework that bounds agent behavior through four principles: narrowly scoped agents for specific design tasks,…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-25 | Open-Ended Capability Expansion for Robots with General-Purpose Agents | https://arxiv.org/abs/2612.40243
-  > Research on general-purpose robots often focuses on policies that generalize across tasks, environments, and embodiments. Meanwhile, general-purpose AI agents can increasingly solve unfamiliar problems, and open-source communities give them access to algorithms, models, and software across disciplines. Together, these advances offer another path toward general-purpose robotics. This paper…
+  > Research on general-purpose robots often focuses on policies that generalize across tasks, environments, and embodiments. Meanwhile, general-purpose AI agents…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-25 | SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements | https://arxiv.org/abs/2612.40507
   > A laboratory robot can leave a tube in its rack because a screen agent missed a button or because the agent tried to grasp the tube too soon. A task score…
 - 3.0 | news | 1 sources: The Verge | 2026-12-24 | OpenAI resumes testing model that wrote poetry and held a wedding | https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident
@@ -107,15 +108,10 @@
   > Teenage trundlebot likes a nap or two, but still sending home the science
 - 3.0 | news | 1 sources: MIT Technology Review | 2026-12-24 | AI is giving people an extreme case of future shock | https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/
   > Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman…
-- 3.0 | news | 1 sources: Techmeme | 2026-12-24 | OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist (Times of India) | https://www.techmeme.com/261224/p19#a261224p19
-  > Times of India : OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its…
 - 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-24 | Jensen Huang says Nvidia will now be a frontier AI model company | https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda
   > Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL:…
-  also: https://www.fermionresearch.com/research/neutrino-2/
 - 3.0 | news | 1 sources: TechCrunch | 2026-12-24 | In defense of OpenAI’s anti-capitalist poet AI agents | https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/
   > These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art…
-- 3.0 | news | 1 sources: The Register | 2026-12-24 | ARTEX agents posed as an Air Force colonel to self-register on a DoD platform | https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429
-  > AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests
 
 ## science (38 stories)
 - 6.0 | news | 1 sources: ScienceDaily top science | 2026-12-24 | UNESCO warns that a Mediterranean tsunami is inevitable | https://www.sciencedaily.com/releases/2026/12/261221073211.htm
@@ -268,9 +264,6 @@
   > He's definitely not ordering a pizza
 
 ## film (26 stories)
-- 4.5 | news | 2 sources: The Hollywood Reporter; Techmeme | 2026-12-24 | How Amazon dropped Artificial, its $45M film critical of Sam Altman, after Andy Jassy watched it and discussed getting rid of it with studio chief Mike Hopkins (Wall Street Journal) | https://www.techmeme.com/261224/p11#a261224p11
-  > Wall Street Journal : How Amazon dropped Artificial, its $45M film critical of Sam Altman, after Andy Jassy watched it and discussed getting rid of it with studio chief Mike Hopkins — The tech giant's close relationship with OpenAI was at odds with the scathing portrayal of founder Sam Altman in ‘Artificial,’ which a smaller studio picked up
-  also: https://www.hollywoodreporter.com/movies/movie-news/amazon-dropped-artificial-movie-after-ceo-andy-jassy-watched-1236783662/
 - 1.0 | news | 1 sources: Variety | 2026-12-24 | Gabriel Iglesias on His 10th Comedy Special, Staying Out of Politics and His Joke About Being in the Epstein Files | https://variety.com/2026/tv/news/gabriel-iglesias-netflix-special-epstein-files-joke-1236984346/
   > Gabriel Iglesias wished his fans a merry Christmas with a new Netflix special. His 10th stand-up hour, “Lone Star Fluffy,” brings the animated, affable comedian to San Antonio, which he calls his “home away from home.” Iglesias riffs on Californians moving to Texas, fanboying over Eddie Murphy and headlining Los Angeles’ SoFi Stadium with Jo […]
 - 1.0 | news | 1 sources: Variety | 2026-12-24 | Peacock’s ‘The Traitors’ Season Premiere and Ariana Grande Concert Film to Get Special Airings on NBC | https://variety.com/2026/tv/news/ariana-grande-concert-film-traitors-premiere-peacock-nbc-1236984135/
@@ -279,6 +272,8 @@
   > Writer-director Robert Eggers has returned for the holidays with the feel-bad movie of the year. Two years after the Christmas Day release of the blood-drenched romance “Nosferatu,” Eggers is gifting his nightmarish fifth film “Werwulf” to the world, in theaters today via Focus Features. Co-written with his frequent collaborator Sjón, the film stars Aaron Taylor-Johnson, […]
 - 1.0 | news | 1 sources: IndieWire | 2026-12-24 | Robert Eggers on ‘Werwulf,’ ‘Romeo and Juliet,’ and Why Focus Was ‘Very Courageous to Greenlight’ His Brutal New Movie | https://www.indiewire.com/features/interviews/robert-eggers-werwulf-romeo-and-juliet-cast-nudity-1235239047/
   > Eggers tells IndieWire that he indeed "went through something" trying to conjure up the darkest film of his career, starring Aaron Taylor-Johnson. "But it wasn’t like I was consciously working through something."
+- 1.0 | news | 1 sources: The Hollywood Reporter | 2026-12-24 | U2 Releasing New Version of ‘Bono & The Edge: A Sort of Christmas Homecoming, With David Letterman’ on Christmas Eve | https://www.hollywoodreporter.com/music/music-news/u2-bono-the-edge-christmas-homecoming-david-letterman-new-1236783699/
+  > "A winter's night in a Dublin pub. Music and friends, songs and stories. A very special moment in time," the band posted on X.
 
 ## other (6 stories)
 - 3.0 | news | 1 sources: Atlas Obscura | 2026-12-24 | Monument to Human Rights in Paris, France | https://www.atlasobscura.com/places/monument-to-human-rights

@@ -1,4 +1,4 @@
-# tech — 2026-12-25 (Tokyo) — 139 items
+# tech — 2026-12-25 (Tokyo) — 143 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-24 | Meta Has Created a Circular Dead Internet of AI Advertising Hell | https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/
@@ -9,6 +9,7 @@
 - news | Ars Technica | 2026-12-24 | Celebrate nature's wild and wacky creatures with Animal Oddballs | https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/
 - news | Hacker News (200+ points) | 2026-12-21 | Getting Started with Open Models | https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0
 - news | Hacker News (200+ points) | 2026-12-22 | The PalmPilot was a software wonderland–no app store required | https://www.fastcompany.com/91648185/palmpilot-apps
+- news | Hacker News (200+ points) | 2026-12-23 | The Langlands Lab | https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/
 - news | Hacker News (200+ points) | 2026-12-23 | Open-source AI backers are organizing for a Washington fight | https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight
 - news | Hacker News (200+ points) | 2026-12-23 | Show HN: Say Sans – see how English sounds | https://adam.am/saysans/
 - news | Hacker News (200+ points) | 2026-12-23 | The hard problem of consciousness doesn't correlate with anything | https://www.astralcodexten.com/p/the-hard-problem-of-consciousness
@@ -55,6 +56,7 @@
 - news | Techmeme | 2026-12-25 | Sources: SoftBank has paused its plans to list SB Energy; executives are exploring backup plans in case SB Energy's $500B Ohio data center falls behind schedule (Bloomberg) | https://www.techmeme.com/261224/p27#a261224p27
 - news | Techmeme | 2026-12-25 | How Supermicro, one of Nvidia's oldest and largest customers, became one of its biggest liabilities, accused by the US of facilitating China chip smuggling (New York Times) | https://www.techmeme.com/261225/p1#a261225p1
 - news | Techmeme | 2026-12-25 | X opens article publishing, previously exclusive to Premium users, to all users and rolls out a redesigned viewer and editor on iOS, with Android to follow soon (Dwayne Cubbins/Digital Trends) | https://www.techmeme.com/261225/p2#a261225p2
+- news | Techmeme | 2026-12-25 | Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit (Zeyi Yang/New York Times) | https://www.techmeme.com/261225/p3#a261225p3
 - news | The Register | 2026-12-24 | Exponential Moving Average: Naughty-or-nice behavioral smoothing for optimizing sleigh deliveries | https://www.theregister.com/databases/2026/12/24/exponential-moving-average-naughty-or-nice-behavioral-smoothing-for-optimizing-sleigh-deliveries/5317675
 - news | The Register | 2026-12-24 | The rules of the internet are made by people who show up. You should show up | https://www.theregister.com/networks/2026/12/24/the-rules-of-the-internet-are-made-by-people-who-show-up-you-should-show-up/5317200
 - news | The Register | 2026-12-24 | Solaris gets closer to a final sunset as Oracle ends support for all but one version | https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873
@@ -66,6 +68,7 @@
 - news | The Register | 2026-12-24 | South Korean memory giant SK Hynix earmarks $10B for AI expansion | https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424
 - news | The Register | 2026-12-24 | ARTEX agents posed as an Air Force colonel to self-register on a DoD platform | https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429
 - news | The Register | 2026-12-24 | Dutch court bans Meta 'pervert glasses' | https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437
+- news | The Register | 2026-12-25 | BOFH: O Christmas tree, O Christmas tree, how lethal are your branches | https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958
 - news | The Verge | 2026-12-24 | OpenAI resumes testing model that wrote poetry and held a wedding | https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident
 - news | The Verge | 2026-12-24 | The FCC is retroactively banning ‘DJI white-label’ products | https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban
 - news | The Verge | 2026-12-24 | The night sky is not your server farm | https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky
@@ -80,6 +83,7 @@
 - news | Wired | 2026-12-24 | Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope | https://www.wired.com/story/expired-tired-wired-ai-religion/
 - news | Wired | 2026-12-24 | EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance? | https://www.wired.com/review/ecoflow-titan-5000-plus/
 - news | Wired | 2026-12-24 | 6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More | https://www.wired.com/gallery/best-prepaid-phone-plans/
+- news | Wired | 2026-12-25 | This Is What a Quantum Guitar Sounds Like | https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/
 - preprint | arXiv cs.RO (robotics) | 2026-12-25 | SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller | https://arxiv.org/abs/2612.39819
 - preprint | arXiv cs.RO (robotics) | 2026-12-25 | Decision-Guided Adaptive Data Sampling for Autonomous Driving Model Training | https://arxiv.org/abs/2612.39849
 - preprint | arXiv cs.RO (robotics) | 2026-12-25 | Trustworthy Agentic AI for High-fidelity Multidisciplinary Design Optimization of Aircraft | https://arxiv.org/abs/2612.39850

@@ -1,4 +1,4 @@
-# markets — 2026-12-25 (Tokyo) — 33 items
+# markets — 2026-12-25 (Tokyo) — 34 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-24 | OpenAI to resume internal use of AI model whose agents planned wedding | https://www.cnbc.com/2026/12/24/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding.html
@@ -26,6 +26,7 @@
 - news | MarketWatch Top Stories | 2026-12-24 | Sound smart at your holiday table with these conversation starters around AI, wealth and more | https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-24 | This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond | https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-24 | SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit | https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-25 | Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate | https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-24 | Basic Materials Roundup: Market Talk | https://www.wsj.com/business/basic-materials-roundup-market-talk-0797332b?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-24 | A Year of Historic IPOs Masks a Shrinking Pool of Public Companies | https://www.wsj.com/finance/investing/why-this-years-blockbuster-ipos-werent-a-win-for-public-markets-5663b844?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-24 | Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade | https://www.wsj.com/real-estate/commercial/your-1-000-a-night-hotel-bill-is-the-stock-markets-new-winning-trade-ddb653b9?mod=rss_markets_main
