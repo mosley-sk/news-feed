@@ -1,4 +1,4 @@
-# world — 2026-12-25 (Tokyo) — 164 items
+# world — 2026-12-25 (Tokyo) — 168 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-24 | International Stabilisation Force to deploy in Gaza by February | https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss
@@ -68,6 +68,8 @@
 - news | Al Jazeera | 2026-12-25 | Peru landslide death toll climbs to 64 as rescue operations continue | https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss
 - news | Al Jazeera | 2026-12-25 | Richarlison leaves Tottenham to join Trabzonspor, links up with Salah | https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer?traffic_source=rss
 - news | Al Jazeera | 2026-12-25 | Russia launches blitz on Ukraine before ceasefire, insists it is winning | https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Japan boosts five-year spending on US troops to record $10.25bn | https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Christmas is becoming a luxury for too many Africans | https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss
 - news | BBC World | 2026-12-24 | Watch: Santa's many faces and festivities around the world | https://www.bbc.co.uk/news/videos/ck0jj8g2wd86o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-24 | Australian mainland set for first white Christmas in 20 years | https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-24 | 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire | https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss
@@ -160,6 +162,8 @@
 - news | The Guardian World | 2026-12-25 | Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms | https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb
 - news | The Guardian World | 2026-12-25 | Alarm at US building new Jerusalem embassy on Palestinian land | https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land
 - news | The Guardian World | 2026-12-25 | Most Britons uncomfortable over use of smart glasses, poll finds | https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds
+- news | The Guardian World | 2026-12-25 | Could an exit tax end Italy’s position as a haven for the super-rich? | https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni
+- news | The Guardian World | 2026-12-25 | HMRC was owed £27bn in overdue tax this autumn amid economic squeeze | https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye
 - official | UN News | 2026-12-24 | WHO supports national emergency medical teams in conflict-ravaged Yemen | https://news.un.org/feed/view/en/story/2026/12/1169071
 - official | UN News | 2026-12-24 | War-torn Sudan launches polio vaccine drive in 12 states | https://news.un.org/feed/view/en/story/2026/12/1169070
 - official | UN News | 2026-12-24 | UN urges ratification of cybercrime treaty as threat grows | https://news.un.org/feed/view/en/story/2026/12/1169069

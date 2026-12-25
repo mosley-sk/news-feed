@@ -1,4 +1,4 @@
-# music — 2026-12-25 (Tokyo) — 111 items
+# music — 2026-12-25 (Tokyo) — 116 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-24 | Karanyi Sounds is giving away its Polyscape Analogue MK2 synth for FREE | https://bedroomproducersblog.com/2026/12/24/karanyi-sounds-polyscape-analogue-mk2/
@@ -7,6 +7,9 @@
 - news | Bedroom Producers Blog | 2026-12-24 | The 11 best FREE plugins for Linux released in 2026 | https://bedroomproducersblog.com/2026/12/24/linux-plugins-2026/
 - news | Bedroom Producers Blog | 2026-12-25 | Shrub, Xfer’s FREE alternative to Serum, is back as a VST3 plugin | https://bedroomproducersblog.com/2026/12/25/xfer-shrub-serum-free/
 - news | Bedroom Producers Blog | 2026-12-25 | Surge XT synthesizer updated with 551 patches and two new effects | https://bedroomproducersblog.com/2026/12/25/surge-xt-update-2026/
+- news | Bedroom Producers Blog | 2026-12-25 | BandLab Studio is no longer free, will require a subscription to open your old projects | https://bedroomproducersblog.com/2026/12/25/bandlab-studio-no-longer-free/
+- news | Bedroom Producers Blog | 2026-12-25 | Play string chords with one finger in Filipe Leitão’s FREE Kontakt Player library | https://bedroomproducersblog.com/2026/12/25/evolving-string-chords-free/
+- news | Bedroom Producers Blog | 2026-12-25 | DustGlass is a FREE granular delay built with code from Mutable Instruments’ Beads | https://bedroomproducersblog.com/2026/12/25/dustglass-granular-delay/
 - news | CDM (Create Digital Music) | 2026-12-24 | Vintage 60s computer holidays: caroling with a Honeywell 800, PDP-1 | https://cdm.link/vintage-60s-computer-holidays-caroling-with-a-honeywell-800-pdp-1/
 - news | CDM (Create Digital Music) | 2026-12-24 | The best Christmas music is played on the Yamaha Electone organ | https://cdm.link/a-very-electone-xmas/
 - news | Gearnews | 2026-12-24 | Chromaphon X, Kaleidoscope, and a Digital Vinyl System for your Eurorack: Synth Journal | https://www.gearnews.com/chromaphon-x-kaleidoscope-synth-journal/
@@ -97,6 +100,8 @@
 - news | KVR new plugins & apps | 2026-12-25 | Tsubaki Audio KASUMI Depth Shaper | https://www.kvraudio.com/product/kasumi-depth-shaper-by-tsubaki-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43063
 - news | KVR new plugins & apps | 2026-12-25 | Cycles & Spots Reaktor TapeSpace | https://www.kvraudio.com/product/reaktor-tapespace-by-cycles-and-spots?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43064
 - news | KVR new plugins & apps | 2026-12-25 | hirokutsu PDGlide | https://www.kvraudio.com/product/pdglide-by-hirokutsu?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43065
+- news | KVR new plugins & apps | 2026-12-25 | Ontiqo Sonalize | https://www.kvraudio.com/product/sonalize-by-ontiqo?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43066
+- news | KVR new plugins & apps | 2026-12-25 | Devil VST DEVIL G1 MODULAR | https://www.kvraudio.com/product/devil-g1-modular-by-devil-vst?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43067
 - news | MusicRadar | 2026-12-24 | “Lou fixated on her and his vocal was done in one take”: How Foreigner and producer Mutt Lange created a classic hit | https://www.musicradar.com/artists/best-of-2026-lou-sang-his-vocal-to-a-girl-that-just-walked-into-the-studio-everybody-thought-she-was-with-our-group-and-she-wasnt-but-lou-fixated-on-her-and-the-vocal-was-done-in-one-take-how-foreigner-and-super-producer-mutt-lange-created-a-classic-rock-ballad-clone
 - news | MusicRadar | 2026-12-24 | Why Ryuichi Sakamoto’s spellbinding theme from Merry Christmas, Mr. Lawrence remains so captivating | https://www.musicradar.com/artists/best-of-2026-we-never-wanted-david-bowie-to-write-the-score-it-would-have-been-a-cliche-why-ryuichi-sakamotos-spellbinding-theme-from-merry-christmas-mr-lawrence-remains-so-captivating-clone
 - news | MusicRadar | 2026-12-24 | 14 alternative Christmas songs that you may not have heard | https://www.musicradar.com/artists/singles-albums/14-alternative-christmas-songs-that-you-might-not-have-heard-before

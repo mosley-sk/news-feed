@@ -1,4 +1,4 @@
-# trends — 2026-12-25 (Tokyo) — 243 items
+# trends — 2026-12-25 (Tokyo) — 262 items
 # kind | source | published | title | link
 
 - news | Boing Boing | 2026-12-24 | $24.97 Office 2021 license brings Access to the spreadsheet that got out of hand | https://boingboing.net/2026/12/24/24-97-office-2021-license-brings-access-to-the-spreadsheet-that-got-out-of-hand.html
@@ -62,6 +62,16 @@
 - news | Google Trends Japan | 2026-12-25 | にっぽんの歌 | https://trends.google.com/trends/explore?geo=JP&q=%E3%81%AB%E3%81%A3%E3%81%BD%E3%82%93%E3%81%AE%E6%AD%8C&date=2026-12-25+2026-12-25
 - news | Google Trends Japan | 2026-12-25 | 堺市立総合医療センター | https://trends.google.com/trends/explore?geo=JP&q=%E5%A0%BA%E5%B8%82%E7%AB%8B%E7%B7%8F%E5%90%88%E5%8C%BB%E7%99%82%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC&date=2026-12-25+2026-12-25
 - news | Google Trends Japan | 2026-12-25 | 佳子さま | https://trends.google.com/trends/explore?geo=JP&q=%E4%BD%B3%E5%AD%90%E3%81%95%E3%81%BE&date=2026-12-25+2026-12-25
+- news | Google Trends Japan | 2026-12-25 | ヤマトリノ | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%A4%E3%83%9E%E3%83%88%E3%83%AA%E3%83%8E&date=2026-12-25+2026-12-25
+- news | Google Trends Japan | 2026-12-25 | コルビー ジョーンズ | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%B3%E3%83%AB%E3%83%93%E3%83%BC+%E3%82%B8%E3%83%A7%E3%83%BC%E3%83%B3%E3%82%BA&date=2026-12-25+2026-12-25
+- news | Google Trends Japan | 2026-12-25 | 京セラドーム | https://trends.google.com/trends/explore?geo=JP&q=%E4%BA%AC%E3%82%BB%E3%83%A9%E3%83%89%E3%83%BC%E3%83%A0&date=2026-12-25+2026-12-25
+- news | Google Trends Japan | 2026-12-25 | ピザ | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%94%E3%82%B6&date=2026-12-25+2026-12-25
+- news | Google Trends Japan | 2026-12-25 | hbo | https://trends.google.com/trends/explore?geo=JP&q=hbo&date=2026-12-25+2026-12-25
+- news | Google Trends Japan | 2026-12-25 | 城彰二 | https://trends.google.com/trends/explore?geo=JP&q=%E5%9F%8E%E5%BD%B0%E4%BA%8C&date=2026-12-25+2026-12-25
+- news | Google Trends Japan | 2026-12-25 | ニューバランス カップ | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%90%E3%83%A9%E3%83%B3%E3%82%B9+%E3%82%AB%E3%83%83%E3%83%97&date=2026-12-25+2026-12-25
+- news | Google Trends Japan | 2026-12-25 | 免職 | https://trends.google.com/trends/explore?geo=JP&q=%E5%85%8D%E8%81%B7&date=2026-12-25+2026-12-25
+- news | Google Trends Japan | 2026-12-25 | evモーターズ・ジャパン | https://trends.google.com/trends/explore?geo=JP&q=ev%E3%83%A2%E3%83%BC%E3%82%BF%E3%83%BC%E3%82%BA%E3%83%BB%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3&date=2026-12-25+2026-12-25
+- news | Google Trends Japan | 2026-12-25 | 稽古 | https://trends.google.com/trends/explore?geo=JP&q=%E7%A8%BD%E5%8F%A4&date=2026-12-25+2026-12-25
 - news | Google Trends US | 2026-12-24 | nba games today | https://trends.google.com/trends/explore?geo=US&q=nba+games+today&date=2026-12-25+2026-12-25
 - news | Google Trends US | 2026-12-24 | meghan markle princess lilibet video | https://trends.google.com/trends/explore?geo=US&q=meghan+markle+princess+lilibet+video&date=2026-12-25+2026-12-25
 - news | Google Trends US | 2026-12-24 | nfl today games | https://trends.google.com/trends/explore?geo=US&q=nfl+today+games&date=2026-12-25+2026-12-25
@@ -82,6 +92,10 @@
 - news | Google Trends US | 2026-12-25 | emma watson | https://trends.google.com/trends/explore?geo=US&q=emma+watson&date=2026-12-25+2026-12-25
 - news | Google Trends US | 2026-12-25 | bobbi althoff | https://trends.google.com/trends/explore?geo=US&q=bobbi+althoff&date=2026-12-25+2026-12-25
 - news | Google Trends US | 2026-12-25 | chris henchy arrested | https://trends.google.com/trends/explore?geo=US&q=chris+henchy+arrested&date=2026-12-25+2026-12-25
+- news | Google Trends US | 2026-12-25 | lakers vs 76ers | https://trends.google.com/trends/explore?geo=US&q=lakers+vs+76ers&date=2026-12-25+2026-12-25
+- news | Google Trends US | 2026-12-25 | shakira | https://trends.google.com/trends/explore?geo=US&q=shakira&date=2026-12-25+2026-12-25
+- news | Google Trends US | 2026-12-25 | prison break | https://trends.google.com/trends/explore?geo=US&q=prison+break&date=2026-12-25+2026-12-25
+- news | Google Trends US | 2026-12-25 | meta glasses | https://trends.google.com/trends/explore?geo=US&q=meta+glasses&date=2026-12-25+2026-12-25
 - news | Hypebeast | 2026-12-24 | Retroid Unveils the Pocket Flip 3 Clamshell Android Handheld in Four Nostalgic Colorways | https://hypebeast.com/2026/12/retroid-retroid-pocket-flip-3-reveal-info
 - news | Hypebeast | 2026-12-24 | Tokyo-III Hits the Track as 'Evangelion' Enters 'Sonic Racing: CrossWorlds' | https://hypebeast.com/2026/12/sonic-racing-crossworlds-x-evangelion-dlc-release-info
 - news | Hypebeast | 2026-12-24 | It's "23:00 JST" Somewhere: Jordan Brand Rolls Out a Tokyo-Inspired Retro Pack | https://hypebeast.com/2026/12/2300-jst-jordan-brand-tokyo-retro-pack-air-jordan-1-low-og-air-jordan-12-ja8559-010-ja8562-010-release-info
@@ -181,6 +195,7 @@
 - news | Real Sound | 2026-12-25 | Answer to Remember、新曲2曲連続リリース 毎年恒例の年末ワンマン公演＆ビルボードライブツアーも | https://realsound.jp/2026/12/post-2628345.html
 - news | Real Sound | 2026-12-25 | 佐野元春、1995年に蒔いた実験と対話の種から生まれたもの 音楽家としての美学が詰まった『FRUITS』を読み解く | https://realsound.jp/2026/12/post-2625007.html
 - news | Real Sound | 2026-12-25 | 中島健人、3rdアルバム『THE KENTY』来年3月リリース 4月から全国7都市まわるツアー開催も | https://realsound.jp/2026/12/post-2628519.html
+- news | Real Sound | 2026-12-25 | ついに明かされた素顔、これから世に放たれる秘密 Girls Archives.「ZendaiMimon」で到達した新たな景色 | https://realsound.jp/2026/12/post-2627856.html
 - news | SoraNews24 | 2026-12-24 | Japanese city bans talking on mobile phones while using ATMs | https://soranews24.com/2026/12/24/japanese-city-bans-talking-on-mobile-phones-while-using-atms/
 - news | SoraNews24 | 2026-12-24 | Ghibli theme park reveals Nausicaa of the Valley of the Wind expansion will go beyond the anime | https://soranews24.com/2026/12/25/ghibli-theme-park-reveals-nausicaa-of-the-valley-of-the-wind-expansion-will-go-beyond-the-anime/
 - news | SoraNews24 | 2026-12-24 | A very romance-scammer Christmas special | https://soranews24.com/2026/12/25/a-very-romance-scammer-christmas-special/
@@ -220,17 +235,20 @@
 - news | Togetter | 2026-12-25 | クリスマスイブ、3児の父親に18:00すぎから会議を入れられたことに不満と複雑な思い「家族を優先してほしかった」→クリスマスの前日、平日の仕事、国などの視点から議論に | https://togetter.com/li/2789279
 - news | Togetter | 2026-12-25 | SASUKEはどんどん内輪向け番組化していて、純粋に「身体能力でクリアできるかできないか」にのみ焦点を当てていたあの頃に戻ってほしい→番組の変化に意見さまざま | https://togetter.com/li/2789295
 - news | Togetter | 2026-12-25 | 雪の日のお散歩で『オレはやるぜ！！！！』とキマった目をしているハスキーに「動物のお医者さん」を思い出す人が続出「目がまさにそれ！」 | https://togetter.com/li/2789308
+- news | Togetter | 2026-12-25 | 5歳の娘が「パティシエになりたい！」と言ったら、夫から「パティシエはそんなにお金を稼げない」という話を聞かされて、「もうパティシエはやめる」と寝る前に泣き出した | https://togetter.com/li/2789315
 - news | Togetter | 2026-12-25 | 「この形状のキーホルダーのリング、昔はそこら中にあった記憶だけど最近まったく見なくなった気がする」形状にまつわる微妙に不便な思い出とコストの話 | https://togetter.com/li/2789324
 - news | Togetter | 2026-12-25 | 「後ろでこれ流れてるの面白すぎる」今年の秋に反響を呼んだ、飲酒運転体験をリポートした記者が、再びこの話題を取り上げて番組に登場 | https://togetter.com/li/2789314
 - news | Togetter | 2026-12-25 | 新宿駅の構内に三毛猫がいて「え！？なんで！？迷子？どうしよ…」→近づいてみたらNNNの巧妙な罠だった | https://togetter.com/li/2789344
 - news | Togetter | 2026-12-25 | トイレ中にインターホンが鳴って「運が悪いな」とポストを見たら不在票の書き方に悪意を感じた話…「時間指定したならトイレは我慢すべき」「不快を出すのは違う」など | https://togetter.com/li/2789352
 - news | Togetter | 2026-12-25 | 賃貸住宅に住んでみた後で大家や管理業者に強い不満があり、自分の権利の範囲内で一矢報いたいと思うなら5月か10月頃に退去するといい「エリアによっては効く」 | https://togetter.com/li/2789358
+- news | Togetter | 2026-12-25 | 娘が友達たちに声をかけたクリスマス会に数年前に娘をいじめていた子が混ぜてほしいと言って娘が受け入れたら…娘抜きでプレゼント交換をしはじめた話 | https://togetter.com/li/2789370
 - news | オモコロ | 2026-12-24 | 2026年に読んでよかった本をみんなに聞く！ | https://omocoro.jp/bros/kiji/603801/
 - news | オモコロ | 2026-12-24 | ほかほかおにぎりアンケートにご協力ください | https://omocoro.jp/onigiri/kiji/603822/
 - news | オモコロ | 2026-12-24 | 【39】かまみく「もしも60万円払ったあとにサービス休止が発表されたら」 | https://omocoro.jp/radio/603846/
 - news | オモコロ | 2026-12-25 | カラオケ・ゲーセン・遊園地……アミューズメント施設の思い出を聞く | https://omocoro.jp/info/603816/
 - news | オモコロ | 2026-12-25 | 好評につき第三回開催！「雨穴の変な世界展を一緒に回ろうツアー」 | https://omocoro.jp/onigiri/kiji/603862/
 - news | オモコロ | 2026-12-25 | 2026年のオモコロ記事100本を切り貼りして『桃太郎』を再現する | https://omocoro.jp/kiji/603335/
+- news | オモコロ | 2026-12-25 | 【4コマ漫画】煙突潜り | https://omocoro.jp/comic/604048/
 - news | ロケットニュース24 | 2026-12-24 | 【競馬】2026年の世相から有馬記念のサイン馬券を大予想 | https://rocketnews24.com/2026/12/24/2872458/
 - news | ロケットニュース24 | 2026-12-24 | セブンイレブン「らしさ」満載の福袋、実質350円のノベルティのクオリティが高すぎた / 福袋2027 | https://rocketnews24.com/2026/12/24/2885671/
 - news | ロケットニュース24 | 2026-12-24 | 【4コマ】魔王軍はホワイト企業 2213話目「年末の城下町⑬」 | https://rocketnews24.com/2026/12/24/2885548/
@@ -244,3 +262,4 @@
 - news | ロケットニュース24 | 2026-12-25 | 【半額】adidasの定番スニーカーが7150円 → 3579円（22〜30cm）/ Amazonタイムセール | https://rocketnews24.com/2026/12/25/2886475/
 - news | ロケットニュース24 | 2026-12-25 | 【4コマ】サチコと神ねこ様 第2773回「クリパ2026③」 | https://rocketnews24.com/2026/12/25/2886545/
 - news | ロケットニュース24 | 2026-12-25 | 【福袋2027】エクセルシオールが「ひつじのショーン」と初コラボだぞ！ 3種類の中から一番安い3900円のセットを選んだ理由 | https://rocketnews24.com/2026/12/25/2886304/
+- news | ロケットニュース24 | 2026-12-25 | 【検証】SNSでバズってた3Dペン「ポップコーンペン」は本当にショート動画くらい膨らむのか → みんなが思う100倍膨らまない | https://rocketnews24.com/2026/12/25/2885719/

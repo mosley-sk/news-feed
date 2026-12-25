@@ -1,4 +1,4 @@
-# debate — 2026-12-25 (Tokyo) — 54 items
+# debate — 2026-12-25 (Tokyo) — 56 items
 # kind | source | published | title | link
 
 - news | City Journal | 2026-12-24 | Senator Blumenthal Blunders His Way on Gun Control | https://www.city-journal.org/article/supreme-court-gun-case-khaya-v-cook-county
@@ -34,6 +34,7 @@
 - news | Reason | 2026-12-24 | Free Exercise Rights, Privacy Rights, and Gender-Based Rooming Assignments on School-Sponsored Overnight Trips | https://reason.com/volokh/2026/12/24/free-exercise-rights-privacy-rights-and-gender-based-rooming-assignments-on-school-sponsored-overnight-trips/
 - news | Reason | 2026-12-24 | Not Tortious to Post YouTube Video That Includes Conversation with Homeless Man | https://reason.com/volokh/2026/12/24/not-tortious-to-post-youtube-video-that-includes-conversation-with-homeless-man-2/
 - news | Reason | 2026-12-25 | Today in Supreme Court History: December 25, 2009 | https://reason.com/volokh/2026/12/25/today-in-supreme-court-history-december-25-2009-10/
+- news | Reason | 2026-12-25 | Open Thread | https://reason.com/volokh/2026/12/25/open-thread-429/
 - news | Spiked | 2026-12-25 | Harry Potter and the author they couldn’t cancel | https://www.spiked-online.com/2026/12/25/harry-potter-and-the-author-they-couldnt-cancel/
 - news | The Advocate | 2026-12-24 | Federal judge lets lawsuit over Maryland school district’s gender identity policies proceed | https://www.advocate.com/maryland-anne-arundel-school-transgender
 - news | The Advocate | 2026-12-24 | Trans women are facing estrogen access issues. Enter… Mark Cuban? | https://www.advocate.com/news/mark-cuban-estradiol-shortage
@@ -43,6 +44,7 @@
 - news | The Advocate | 2026-12-25 | Storms blowing across the U.S. threaten to dampen the holiday weekend | https://www.advocate.com/news/christmas-storms-2026
 - news | The Dispatch | 2026-12-24 | Live From Houston: Football, Originalism, and Expanding the Supreme Court | https://thedispatch.com/podcast/advisoryopinions/live-from-houston-football-originalism-and-expanding-the-supreme-court/
 - news | The Dispatch | 2026-12-24 | The GOP Can’t Win by Pandering to the Far Right | https://thedispatch.com/newsletter/gfile/tucker-carlson-tpusa-vance-republicans/
+- news | The Dispatch | 2026-12-25 | The Dispatch Podcast’s Favorites of 2026 | https://thedispatch.com/podcast/dispatch-podcast/the-dispatch-podcasts-favorites-of-2026/
 - news | The Free Press | 2026-12-24 | Matt Taibbi on J.D. Vance vs. the Groypers. Why Christmas Is the Most American Holiday. Plus. . . | https://www.thefp.com/p/matt-taibbi-on-jd-vance-vs-the-groypers
 - news | The Free Press | 2026-12-24 | Tough Love: My Stepmom Did Something Online I Can’t Forgive | https://www.thefp.com/p/tough-love-my-stepmom-did-something
 - news | The Nation | 2026-12-24 | A Carol for the Working Class | https://www.thenation.com/article/society/scrooge-unions-billionaires/

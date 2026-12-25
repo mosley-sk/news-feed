@@ -1,4 +1,4 @@
-# video — 2026-12-25 (Tokyo) — 66 items
+# video — 2026-12-25 (Tokyo) — 69 items
 # kind | source | published | title | link
 
 - news | CineD | 2026-12-24 | AtomOS 12.9 Released – On-Device Calibration and LUMIX SHX1 ProRes RAW | https://www.cined.com/atomos-12-9-released-on-device-calibration-lumix-shx1-prores-raw/
@@ -7,6 +7,7 @@
 - news | DaVinci Resolve coverage via Google News | 2026-12-23 | Alex Zarfati’s Fail Safe Shot with Blackmagic PYXIS 12K - FilmInk | https://news.google.com/rss/articles/CBMinAFBVV95cUxOY3VEcldhZFkxbjdmdU5PNV9ZdzdLQXdLeVdyTm5Wek1GVFFNYUZrdThOWlhET1BRVWppa1Nra3Z4RXJkU2tTWVJqNDlsZ3RBdUJoMnpKcGFYZ295X2kxdFgzMFg2Q0VpMDNZTE9BVkJoa3RKV3ZwOHhlbE5meWlyUFFKTjVKNWZfX2p2V09DQUpTZUxRczgydlZ3Rlc?oc=5
 - news | DaVinci Resolve coverage via Google News | 2026-12-24 | Oscar® Nominated “Two People Exchanging Saliva” Posted with DaVinci Resolve Studio - FilmInk | https://news.google.com/rss/articles/CBMivgFBVV95cUxQV2VKRlJHbUp1MTctUi14QTFMTEE0LUVicGVIYkd2dTJibmgzUkczMmtrT1lRMXI5aVZFUmhFZnVTSktHRmJMVUwxdWE4WWRxSWtNcjlyWUo3REh3aldRbXd5bDNuVUc2NEg2LU5CNTBZVFdMT1lYckdQbHFlZWR3N29ZVTNRTjdNenNOeFdLeERjZGZUT29feFJ5b05lV2FwNHFUWUplaXJBMWNRYndJcHBLNDJRdmhaZHZZczZB?oc=5
 - news | DaVinci Resolve coverage via Google News | 2026-12-24 | Who Owns DaVinci Resolve? Blackmagic Design and Its Founders - GadgetStripe | https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HMU1rZWlld1ZDckpGbDExQ3kxWjd1SU1hMVJidWdycGRSRFlld3dPZFM4YkIxLUZiS3JGVFc3LVJueFEwRW9zbU52X2JnalRxeFdpc1ZBVkxNbVY0S2pB?oc=5
+- news | DaVinci Resolve coverage via Google News | 2026-12-25 | Avatar: Fire and Ash Graded with DaVinci Resolve Studio - FilmInk | https://news.google.com/rss/articles/CBMinAFBVV95cUxONHRRVXZuUXBaN1hjUVR0Q09jWkttQVotN0xjUDRzQmlCR0VMWGtWS3lwelBIMl9KaFF5czQ1NWtOZUltbVRxQlRsd3RNT25BT05yZmhselFZczh0blFibWEzUk1IWnFmR1VDaUNoc3FmMXlqbDFuMWpyN1lCdnNmVndBNjhfNFdnSHl5TXVmcEE4MTZERTF0Uzc4N1Q?oc=5
 - news | Digital Camera World | 2026-12-24 | 3 Legged Thing Punks 3 Brian review: tall and lean, Brian hits heights that most travel tripods can only dream of | https://www.digitalcameraworld.com/cameras/tripods/3-legged-thing-punks-3-brian-review
 - news | Digital Camera World | 2026-12-24 | Could this free software finally break Adobe’s grip on photographers? Meet Greycard | https://www.digitalcameraworld.com/tech/software/could-this-free-software-finally-break-adobes-grip-on-photographers-meet-greycard
 - news | Digital Camera World | 2026-12-24 | Extremely limited-edition Disney Leica looks cool, but you’ll need some of that Disney magic to get hold of one | https://www.digitalcameraworld.com/cameras/instant-cameras/extremely-limited-edition-disney-leica-looks-cool-but-youll-need-some-of-that-disney-magic-to-get-hold-of-one
@@ -34,6 +35,7 @@
 - news | PRONEWS | 2026-12-25 | ソニーと世界水泳連盟、競泳選手と映像作家を追う映像作品を公開 | https://jp.pronews.com/news/202612251517811457.html
 - news | PRONEWS | 2026-12-25 | ソニー「FX5」で九州を撮る。7人のクリエイターと福岡天神で見た創作の熱量 [Report NOW!] | https://jp.pronews.com/news/202612251625810649.html
 - news | PRONEWS | 2026-12-25 | Peak Design、ガジェットの新ライン「CEライン」発売。カード型トラッカーや2-in-1充電スタンドなど4製品 | https://jp.pronews.com/news/202612251639811430.html
+- news | PRONEWS | 2026-12-25 | NHKエンタープライズ、NHKプロモーションと合併へ | https://jp.pronews.com/news/202612251716811878.html
 - news | PetaPixel | 2026-12-24 | Vintage Photographs Document a Century of Hidden Love | https://petapixel.com/2026/12/24/vintage-photographs-document-a-century-of-hidden-love/
 - news | PetaPixel | 2026-12-24 | Asus Unveils Five New Bright and Fast ROG OLED Monitors | https://petapixel.com/2026/12/24/asus-unveils-five-new-bright-and-fast-rog-oled-monitors/
 - news | PetaPixel | 2026-12-24 | Dutch Court Orders Meta to Halt Smart Glasses Sales Over Privacy Fears | https://petapixel.com/2026/12/24/dutch-court-orders-meta-to-halt-smart-glasses-sales-over-privacy-fears/
@@ -67,3 +69,4 @@
 - news | デジカメ Watch | 2026-12-25 | 広角19mm相当のGFX用シフトレンズ TTArtisanから8万5,000円で | https://dc.watch.impress.co.jp/docs/news/2167355.html
 - news | デジカメ Watch | 2026-12-25 | 車内を整理しつつ保冷・保温もできる収納バッグ | https://dc.watch.impress.co.jp/docs/news/2168102.html
 - news | デジカメ Watch | 2026-12-25 | 17型ノートPC「LG gram Pro」に新モデル 重さ1,199gの16型も DCI-P3を99%カバー | https://dc.watch.impress.co.jp/docs/news/2168127.html
+- news | デジカメ Watch | 2026-12-25 | 本日のお買い得商品 GOODYEARのスタッドレスタイヤが11%OFF | https://dc.watch.impress.co.jp/docs/news/saleitem/2168057.html

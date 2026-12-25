@@ -1,4 +1,4 @@
-# computing — 2026-12-25 (Tokyo) — 97 items
+# computing — 2026-12-25 (Tokyo) — 100 items
 # kind | source | published | title | link
 
 - news | INTERNET Watch | 2026-12-24 | GMO、不正アクセス受けた「お名前.com デスクトップクラウド」を終了、希望者には代替サービス提供 | https://internet.watch.impress.co.jp/docs/news/2167862.html
@@ -18,6 +18,7 @@
 - news | INTERNET Watch | 2026-12-25 | BOSEのワイヤレスイヤホンがAmazonでセール中 クリップ式のスポーツ向け「Bose Sport Open Earbuds」は2万2700円 | https://internet.watch.impress.co.jp/docs/shopping/2167914.html
 - news | INTERNET Watch | 2026-12-25 | マイナポータルへの不正アクセスで、約30万人の個人情報が漏えいの可能性 | https://internet.watch.impress.co.jp/docs/news/2168096.html
 - news | INTERNET Watch | 2026-12-25 | 実質月額5000円以下（税込）で我が家を10ギガ回線に!! いざという時にバックアップ回線も使える「auひかりプラス by BIGLOBE」導入レポート[Sponsored] | https://internet.watch.impress.co.jp/docs/topic/teleworkgoods_sp/2164076.html
+- news | INTERNET Watch | 2026-12-25 | 「OCN」が30周年、ユーザー向けに最大3000ポイントのdポイントが当たるキャンペーンも実施 | https://internet.watch.impress.co.jp/docs/news/2168199.html
 - news | MacRumors | 2026-12-24 | How to Keep Christmas Songs Out of Your Apple Music Replay | https://www.macrumors.com/2026/12/24/keep-christmas-songs-out-of-replay/
 - news | MacRumors | 2026-12-24 | iPhone 20 May Be Thinner With Bigger Battery and Redesigned MagSafe | https://www.macrumors.com/2026/12/24/iphone-20-thinner-with-bigger-battery-and-magsafe/
 - news | MacRumors | 2026-12-24 | OpenAI to End ChatGPT and Codex Support for Intel Macs on January 15 | https://www.macrumors.com/2026/12/24/openai-to-end-chatgpt-and-codex-support-for-intel-macs-on-january-15/
@@ -55,7 +56,9 @@
 - news | PC Watch | 2026-12-25 | Windowsのファイル共有に未修正の脆弱性。ファイルの盗み見や削除の恐れ | https://pc.watch.impress.co.jp/docs/news/2167954.html
 - news | PC Watch | 2026-12-25 | “ホログラムファン”搭載のROG 20周年ゲーミングPCは重さ40kgで220万円 | https://pc.watch.impress.co.jp/docs/news/2167976.html
 - news | PC Watch | 2026-12-25 | ドスパラ運営のサードウェーブ、727万人分の個人情報漏洩の可能性。不正アクセスで | https://pc.watch.impress.co.jp/docs/news/2167992.html
+- news | PC Watch | 2026-12-25 | パソコン工房、2027年元日から初売り。自作PC向け組立キット福袋の抽選販売も | https://pc.watch.impress.co.jp/docs/news/2168048.html
 - blog | The Eclectic Light Company | 2026-12-24 | Christmas Paintings: The Annunciation | https://eclecticlight.co/2026/12/24/christmas-paintings-the-annunciation/
+- blog | The Eclectic Light Company | 2026-12-25 | Safeguard your code using wenyan | https://eclecticlight.co/2026/12/25/safeguard-your-code-using-wenyan/
 - news | Tom's Hardware | 2026-12-24 | 'Twas The Night Before Tom's Christmas 2026 | https://www.tomshardware.com/tech-industry/twas-the-night-before-toms-christmas-2026
 - news | Tom's Hardware | 2026-12-24 | Working Nvidia AI servers declared 'destroyed in a fire' smuggled to China as scrap | https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls
 - news | Tom's Hardware | 2026-12-24 | Open-source 'NoModem' turns an $8 Wi-Fi radio into a 4G LTE radio | https://www.tomshardware.com/raspberry-pi/open-source-nomodem-turns-an-usd8-wi-fi-radio-into-a-4g-lte-radio-no-modem-or-sim-card-needed-passes-24-of-24-lab-tests

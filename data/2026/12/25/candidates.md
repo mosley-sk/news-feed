@@ -1,10 +1,10 @@
 # Candidates — 2026-12-25 (Tokyo) — last 24h
-# 1679 items collected, 1669 after mutes, 1468 distinct stories; top stories per section below.
+# 1499 eligible items, 1489 after mutes, 1324 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (173 stories)
+## world (177 stories)
 - 6.0 | news | 3 sources: France 24; Japan Today; The Japan Times | 2026-12-24 | Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides | https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides
   > A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned around the holidays, but negotiations to end the war remain deadlocked.
   also: https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins https://japantoday.com/category/world/ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins1
@@ -37,7 +37,7 @@
 - 3.0 | news | 1 sources: BBC World | 2026-12-24 | 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire | https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss
   > Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.
 
-## japan (665 stories)
+## japan (542 stories)
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-25 | Tokyo inflation exceeds 3%, keeping BOJ on track for hikes | https://www.japantimes.co.jp/business/2026/12/25/economy/tokyo-area-december-inflation/
   > The figures add to evidence of persistent inflationary pressures as the BOJ seeks to prevent underlying inflation from overshooting its target.
 - 5.5 | news | 2 sources: 共同通信; 時事通信 via Google News | 2026-12-25 | 社会受容範囲で外国人受け入れを 政府の有識者会議が意見書 | https://news.jp/i/1509009180089664041
@@ -46,24 +46,21 @@
 - 5.5 | news | 2 sources: NHK ニュース 主要; 共同通信 | 2026-12-25 | 【更新】マイナポータル不正アクセス 約30万人分 情報漏えいか | https://news.web.nhk/newsweb/na/nd-20261225de97443
   > 古川デジタル大臣は、オンライン上で行政手続きができる「マイナポータル」のシステムに不正なアクセスがあった影響で、およそ9000人分のマイナンバーを含む、およそ30万人分の個人情報が漏えいした可能性があ…
   also: https://news.jp/i/1509067263397036071
-- 5.0 | official | 1 sources: 出入国在留管理庁 via Google News | 2026-12-15 | 特定技能の在留資格に係る制度の運用に関する方針及び育成就労に係る制度の運用に関する方針及び特定技能の在留資格に係る制度の運用に関する方針の一部変更について（令和８年１２月１５日閣議決定） | 出入国在留管理庁 - 法務省 | https://news.google.com/rss/articles/CBMigwFBVV95cUxNcXc1c0ZIWEhCeXJaUVBBYmFzLW5XX0VNNkNnWW4zRnVyUWp3ejFhN0xHR2VOZTdBekg0NWlOYmZxbWgybHFCeEZ4Q0FfYW9yeUJwc1pQUmthb1JxU3FWNHVXSHVBQm5sWjZHQ0NMX092TlREZklGYmVvdmZzQ2syOUpLcw?oc=5
-  > 特定技能の在留資格に係る制度の運用に関する方針及び育成就労に係る制度の運用に関する方針及び特定技能の在留資格に係る制度の運用に関する方針の一部変更について（令和８年１２月１５日閣議決定） | 出入国在留管理庁 法務省
-  also: https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QY0h0UlRMaFNPUGJ1ZlJSSDc3aGJkZDc3VVZEV3F4eFlUMDVfNGxuY1JmY1pycVVXSk1UQmE4a1hiY01OdUxORkpSYkczaHkxNndxZzk3eWZSZUE?oc=5
-- 5.0 | official | 1 sources: 出入国在留管理庁 via Google News | 2026-12-21 | 2026年-2027年年末年始における 地方出入国在留管理官署の 開閉庁日は以下のとおりとなります。 - 法務省 | https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwbTd0UWtIalZjZ1VNb3YtSTZqUVpzVGEwZmdhN0VIMzJ2U0RSMEh1NXRYWEo4YVlhNzJFV3hMNVJudXdzcW1Oc0RuUXlPY0owUVZWbFFBOWxxQVU?oc=5
-  > 2026年-2027年年末年始における 地方出入国在留管理官署の 開閉庁日は以下のとおりとなります。 法務省
-  also: https://news.google.com/rss/articles/CBMiigFBVV95cUxQS0tGcHVLWHRuN01GT1M0YXYzZXFBMGk5QXUyZFg4a0ZDX285UXF1V0hnQUFjTDdEQUNDUnVLT25rTkJ4bWd4eUFEcHZDQ2c1Q2pPS3M1NVFuWVB3QzdCMmd5YUFmRnMwQlI5NEUwMmticjlQbEFNVWFnX0lkanJacFdnaXR1bGF3bnc?oc=5
-- 5.0 | official | 1 sources: 出入国在留管理庁 via Google News | 2026-12-19 | 在留手続申請ＡＰＩを活用した在留諸申請について - 法務省 | https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XN1dZa3lXN2hITlRwWE9Wck1nYlRtSE0zR1dHeUVsQnY5dV9taVcyd21QMWVPa2hmTWtNaFFmaFZjRG5HODBUYXF0S1JqaDFD?oc=5
-  > 在留手続申請ＡＰＩを活用した在留諸申請について 法務省
-- 5.0 | official | 1 sources: 出入国在留管理庁 via Google News | 2026-12-18 | 「特定の分野に係る特定技能外国人受入れに関する運用要領-自動車整備分野の基準について- - 法務省 | https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zQUxzVk4zYmhPWW5QZE5sejhpalZsd29mc2pWYmtQeUxZOG1xRTlQN2UyQTlsVmtqV1VNS0ktQ3ZjQlEwR3N2dllndWlhVFljZVN3Mnc2UXAyLXc?oc=5
-  > 「特定の分野に係る特定技能外国人受入れに関する運用要領-自動車整備分野の基準について- 法務省
-- 5.0 | official | 1 sources: 出入国在留管理庁 via Google News | 2026-12-18 | - 1 - 意 見 招 請 に 関 す る 公 示 次 の と お り 調 達 に 関 す る - 法務省 | https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HaXFiRWFseDc3eDZHMHZLVUFEZnRSTlp2WGlVUVcta3hSOG1tVG9GYWRIQWgyclczNHo4dll2dUljYkxmMDE5NXJoRVNjS2hKYmFDMlp4dTFURkk?oc=5
-  > - 1 - 意 見 招 請 に 関 す る 公 示 次 の と お り 調 達 に 関 す る 法務省
-  also: https://news.google.com/rss/articles/CBMihAFBVV95cUxOZTgwUUp2NzdvR0RMT2tKTXFYNXA5d3pURVB2SUdTSXJFdlo1VU1WNHA2SkpMWTF2VG5kUjlFZkJFM0tTdXpONzBxV2dfb0xVd01YMzFvbmRza1BvX1NOYm5ldnJvZHZnUFZ6RzlleXhaODNocUFDMlFvczhaTEthNEx1NU0?oc=5
-- 5.0 | official | 1 sources: 出入国在留管理庁 via Google News | 2026-12-15 | 「医療・福祉施設給食業等」の「飲食料品製造業分野」での受入れに関する経過措置について | 出入国在留管理庁 - 法務省 | https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xM0hZSVNGLV95cVgtMGFkOXQyZU5oa0ZSb2V5aURBb3o3M3BRY1pxX2JrNl9SNm44anYzb29MTENOWU14SUVyQmlILWQzOTRz?oc=5
-  > 「医療・福祉施設給食業等」の「飲食料品製造業分野」での受入れに関する経過措置について | 出入国在留管理庁 法務省
-- 5.0 | official | 1 sources: 出入国在留管理庁 via Google News | 2026-12-15 | 工業製品製造業分野 | 出入国在留管理庁 - 法務省 | https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TR1VmM19MdV9ZSzZwZ21VQ09NWEw1Mm91R19GT3pUTk83b3VRSS1fVVc5SVpCd0NJczAwRHFvVE4zcFp6OE9DT1EyMk1qNm56cUFqbXFGczBqTjJRMXNRNmdqMWNmYTlk?oc=5
-  > 工業製品製造業分野 | 出入国在留管理庁 法務省
-  also: https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aR1hXT1RaMTBBLTZocTFSNDJQVUZqNlJ2SzY2YnJhN2h3Q2pING1md2ZVUEozR2FxYnU2dWgwV094YjYySkl6akhLbjJiNkVJU3NHUFI4WTlWem50RHZTbjYyZm9GQQ?oc=5 https://news.google.com/rss/articles/CBMibkFVX3lxTE1YYVpNQ090MUFuV2tYaXFmbURpN3BBakNTR24tZWpaM3hPN0VZSkdyT3F5SHcwTXRsNU81VHNCbkZtRXlRNG5JeHZUSWRLQ3l4ei1CLURLRUlCWDJUOHFRUUFSQUlmeHl0cVRRTXhB?oc=5
+- 5.0 | official | 1 sources: Bank of Japan | 2026-12-25 | Liquidity Indicators in the JGB Markets (November) | http://www.boj.or.jp/en/paym/bond/ryudo.pdf
+- 4.5 | news | 2 sources: The Japan Times; Al Jazeera | 2026-12-25 | China accuses US of ‘weaponising’ trade as Trump to sign chip export bill | https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss
+  > Beijing's embassy warns of 'resolute countermeasures' as Trump says he will sign a bill curbing AI chip sales to China.
+  also: https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/
+- 4.0 | news | 1 sources: The Japan Times | 2026-12-25 | From hot spring mist to yoga, Tokyo offices are mixing wellness with work | https://www.japantimes.co.jp/business/2026/12/25/companies/tokyo-office-wellness/
+  > The measures come as businesses are increasingly prioritizing employee health to boost productivity.
+- 4.0 | news | 3 sources: The Japan Times; The Guardian World; Nikkei Asia | 2026-12-24 | Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals | https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse
+  > US group Altria and Japan Tobacco submit joint proposal that values FTSE 100 firm at £30.2bn Business live – latest updates Imperial Brands has said it is…
+  also: https://www.japantimes.co.jp/business/2026/12/25/companies/imperial-brands-takeover-talks/ https://asia.nikkei.com/business/business-deals/imperial-brands-board-backs-38bn-takeover-bid-from-japan-tobacco-altria
+- 4.0 | news | 1 sources: Japan Today | 2026-12-25 | Judge orders ICE to restore detainee locations after immigrants 'disappeared' from online tracker | https://japantoday.com/category/world/a-judge-orders-ice-to-restore-detainee-locations-after-immigrants-%27disappeared%27-from-online-tracker
+  > U.S. Immigration and Customs Enforcement will be forced to reveal where it is holding thousands of detainees who are subject to final deportation orders, a…
+- 4.0 | news | 1 sources: NHK ニュース 経済 | 2026-12-24 | 日銀植田総裁 利上げ検討にAI動向が重要な要素 | https://news.web.nhk/newsweb/na/nd-20261224de96851
+  > 日銀の植田総裁は、24日経団連の会合で講演し、世界的なAI関連需要の拡大が物価の上昇圧力として作用しているなどとして、今後の利上げを検討する上でもAIをめぐる動向が重要な要素になるという考えを強調しま…
+- 4.0 | news | 1 sources: NHK ニュース 経済 | 2026-12-23 | 円相場 小幅な値動き 23日夜の米経済指標公表で様子見 | https://news.web.nhk/newsweb/na/nd-20261223de96430
+  > 23日の東京外国為替市場、円相場は小幅な値動きとなりました。 午後5時時点の円相場は、22日と比べて20銭、円安ドル高の1ドル＝161円72銭から73銭でした。 また、ユーロに対しては18銭、円安…
 
 ## markets (33 stories)
 - 5.0 | news | 1 sources: WSJ Markets | 2026-12-24 | Stock Futures Edge Higher After U.S., China Extend Trade Truce | https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main
@@ -88,7 +85,7 @@
 - 1.0 | news | 1 sources: CNBC Top News | 2026-12-24 | From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap | https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html
   > Characters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage.
 
-## tech (137 stories)
+## tech (136 stories)
 - 7.0 | news | 5 sources: Al Jazeera; CNBC Top News; TechCrunch; Techmeme +1 | 2026-12-24 | A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines (Toby Sterling/Reuters) | https://www.techmeme.com/261224/p16#a261224p16
   > Toby Sterling / Reuters : A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines — A Dutch court on Thursday ordered US tech giant Meta (META.O) to immediately halt sales of its smart glasses in the Netherlands …
   also: https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html
@@ -121,7 +118,7 @@
 - 3.0 | news | 1 sources: The Verge | 2026-12-24 | OpenAI resumes testing model that wrote poetry and held a wedding | https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident
   > OpenAI says it is once again testing its experimental EIM-1 model "under more restrictive conditions." The model was previously paused after OpenAI discovered…
 
-## science (37 stories)
+## science (38 stories)
 - 6.0 | news | 1 sources: ScienceDaily top science | 2026-12-24 | UNESCO warns that a Mediterranean tsunami is inevitable | https://www.sciencedaily.com/releases/2026/12/261221073211.htm
   > UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of reaching shore in less than 10 minutes, European coastal communities are taking major steps to prepare for a potentially devastating disaster.
 - 4.0 | institute | 1 sources: MIT News (research) | 2026-12-24 | Surfacing the hidden architecture of synapses | https://news.mit.edu/2026/surfacing-hidden-architecture-synapses-1224
@@ -178,12 +175,11 @@
 - 1.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-23 | Sex- and anesthetic-dependent effects of electroconvulsive seizures during adolescence in male and female rats | https://www.biorxiv.org/content/10.64898/2026.12.22.776018v1?rss=1
   > Electroconvulsive therapy (ECT) is used to treat mood disorders, but the contributions of stimulation intensity, sex, and anesthetic choice during adolescence…
 
-## health (92 stories)
+## health (62 stories)
 - 5.5 | preprint | 1 sources: medRxiv (all) | 2026-12-23 | A Tutorial on Population State-Transition Models in R: Modeling Open Populations by Age and Calendar Year | https://www.medrxiv.org/content/10.64898/2026.12.23.26371315v1?rss=1
   > Decision models allow for the simulation of the long-term consequences of alternative strategies under uncertainty to inform policy questions. Many of these policy questions in health and medicine concern an open population whose composition changes over time; for instance, projecting the prevalence of a disease in a country in a future year, evaluating the benefits of an intervention implemented…
-- 4.0 | official | 1 sources: WHO news via Google News | 2026-12-21 | Statement on the antigen composition of COVID-19 vaccines - World Health Organization (WHO) | https://news.google.com/rss/articles/CBMinwFBVV95cUxPNHZJT05TS3hjUkUwYnQ2dUszcXo0Z3VXUDBvb1pOQUI5ZnJBN2hIWW9SdzQzazVxTTBTVDctNmZvd2ZWQVdhVGtYMUhKb0JyYXdkd1NqVTg4QzEtdzgyZzJPX1pRVHVkeHNQQk5aczBtS09YN0dkUndmRUR0WUJxc18yRXl2d290dnhDTmF3Z09UR2pWTEw3anpSSV9ibjQ?oc=5
-  > Statement on the antigen composition of COVID-19 vaccines World Health Organization (WHO)
-  also: https://news.google.com/rss/articles/CBMihgFBVV95cUxPWDUtdmZ2M25XeGlrbU5OOGRvcC10dHZoVWRBY2hVY1ZRdzVQcXBLM0tkX1dnRlFSR1FxMUxjNl9Ha3FVUU9yZXlHZXpKZmIzbjltOTNaOHZ1M0JUdEg2akd0V3VxZ2ZUWllETnJoeFNrdUxzanJfaWF6MXdyRkNFZ1Zyckpzdw?oc=5
+- 4.0 | official | 1 sources: WHO news via Google News | 2026-12-23 | Update to COVID-19 vaccine composition - World Health Organization (WHO) | https://news.google.com/rss/articles/CBMihgFBVV95cUxPWDUtdmZ2M25XeGlrbU5OOGRvcC10dHZoVWRBY2hVY1ZRdzVQcXBLM0tkX1dnRlFSR1FxMUxjNl9Ha3FVUU9yZXlHZXpKZmIzbjltOTNaOHZ1M0JUdEg2akd0V3VxZ2ZUWllETnJoeFNrdUxzanJfaWF6MXdyRkNFZ1Zyckpzdw?oc=5
+  > Update to COVID-19 vaccine composition World Health Organization (WHO)
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-23 | Epiflow: Human-Artificial Intelligence Collaboration for Observational Study Design and Analysis | https://www.medrxiv.org/content/10.64898/2026.12.22.26371120v1?rss=1
   > Purpose: In epidemiological cohort research, variable selection from large datasets and statistical analysis are labour-intensive and time-consuming for human researchers. We developed and evaluated Epiflow, a human-artificial intelligence (AI) collaborative framework designed to support the cohort study workflow. Methods: Epiflow comprises four modules-Study Designer, Variable Searcher (hybrid…
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-23 | An expanded amplicon-based (DRAG2) surveillance of Plasmodium falciparum drug resistance and antigen diversity in the Centre region of Cameroon | https://www.medrxiv.org/content/10.64898/2026.12.22.26371161v1?rss=1
@@ -209,7 +205,7 @@
 - 1.0 | news | 1 sources: Electrek | 2026-12-24 | All I want for Christmas is a REAL electric sports car, and Nissan should build it | https://electrek.co/2026/12/24/all-i-want-for-christmas-is-a-real-electric-sports-car-and-nissan-should-build-it/
   > Nissan just took the wraps off its next-generation Skyline, and with its turbocharged six-cylinder engine, manual transmission, and rear-wheel drive, it is everything the JDM gatekeepers could ever ask for . Despite what a deep dive into my past lives might tell you, though, I am not a GT-R purist. I want an electric Nissan halo car – but I agree that it shouldn’t be a GT-R. It should be a Z.…
 
-## space (17 stories)
+## space (18 stories)
 - 5.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-25 | Digital Tycho: Benchmarking scientific discovery by AI through active telescope observations | https://arxiv.org/abs/2612.40894
   > A table of planetary trajectories hides much of the work of discovery: deciding what to follow and how to measure its motion. Digital Tycho asks AI agents to observe modified solar systems from a rotating planet. Agents choose the context of each exposure (time, site, pointing and magnification) and infer axial tilt, relative masses and the law of attraction. A human-guided agent improved from 79…
 - 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-25 | A reliability score for Gaia DR4 asteroid rotation periods: period doubling and scanning-law aliases | https://arxiv.org/abs/2612.40184
@@ -231,19 +227,22 @@
 - 3.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-25 | Creating Music as a Go Player: a Process Reward Model of Music Generation | https://arxiv.org/abs/2612.41009
   > Evaluating and aligning music generation systems remains challenged by the gap between static, outcome-level labels and the intrinsically dynamic, process-dependent nature of musical quality. Existing post-training methods rely primarily on coarse global rewards, restricting fine-grained policy optimization and leaving models incapable of localized error correction. Inspired by value function…
 
-## music (95 stories)
+## music (99 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-24 | BangerLoops BangerLoops Christmas Vault — Amapiano (9-Pack Bundle) | https://www.kvraudio.com/product/bangerloops-christmas-vault-amapiano-9-pack-bundle-by-bangerloops?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43016
   > The BangerLoops Christmas Vault — Amapiano (9-Pack Bundle) brings together 9 complete, 100% royalty-free Amapiano & Afro-fusion sample packs at 91% off ($19.95 instead of $227.83). Includes: - Bazart — Amapiano Log Drum - JOMO — Amapiano - Chamaa Vol. 1 - Plus 6 more full Amapiano releases. Every pack is human-made, key & BPM labeled, and delivered as instant-download WAV files compatible with FL…
   also: https://www.kvraudio.com/product/bangerloops-christmas-vault-afrobeats-8-pack-bundle-by-bangerloops?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43020
 - 5.5 | news | 2 sources: Synth Anatomy; Bedroom Producers Blog | 2026-12-24 | Xfer Records Shrub: little Serum is back as a free plugin for mac, Linux, Windows and soon for iOS | https://synthanatomy.com/2026/12/xfer-record-shrub-little-serum-as-a-free-plugin-for-mac-linux-and-windows.html
   > Xfer Records’ Shrub, the mini Serum wavetable Synthesizer, is back as a free plugin for macOS, Linux, Windows, and soon iOS. In mid-November, Steve Duda released the Shrub synthesizer—a scaled-down version of Serum—as free firmware [...] The post Xfer Records Shrub: little Serum is back as a free plugin for mac, Linux, Windows and soon for iOS appeared first on SYNTH ANATOMY .
   also: https://bedroomproducersblog.com/2026/12/25/xfer-shrub-serum-free/
+- 5.5 | news | 2 sources: KVR Audio effects news; Bedroom Producers Blog | 2026-12-23 | Pointless Audio releases DustGlass - Free Granular Delay Plugin (VST3, AU, CLAP & AAX) | https://www.kvraudio.com/news/pointless-audio-releases-dustglass---free-granular-delay-plugin-vst3-au-clap-and-aax-70796?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70796
+  > Pointless Audio has released DustGlass , a free digital delay plug-in for macOS, Windows and Linux whose repeats can come apart into grains. DustGlass is also a tribute to Beads, the granular module by Mutable Instruments: its grain engine and its reverb are a modified version of the Beads code, which Émilie Gillet published under the MIT license. Key Features Dissolve goes from clean delay taps…
+  also: https://bedroomproducersblog.com/2026/12/25/dustglass-granular-delay/
 - 4.0 | news | 1 sources: Gearnews | 2026-12-24 | Chromaphon X, Kaleidoscope, and a Digital Vinyl System for your Eurorack: Synth Journal | https://www.gearnews.com/chromaphon-x-kaleidoscope-synth-journal/
   > This week, we check out the Chromaphon X groovebox coming in 2027, a Digital Vinyl System for Eurorack, and an update for the generative Kaleidoscope groovebox. The post Chromaphon X, Kaleidoscope, and a Digital Vinyl System for your Eurorack: Synth Journal appeared first on gearnews.com .
 - 4.0 | news | 1 sources: KVR Audio top stories | 2026-12-24 | Crave DSP releases Crave EQ 3 | https://www.kvraudio.com/news/crave-dsp-releases-crave-eq-3-70823?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70823
   > Crave DSP has released Crave EQ 3 , a major new version of its 32-band parametric equalizer for mixing and mastering. Version 3 brings continuously variable slopes to all eight filter types, improves the Transparent phase model and introduces a rescalable display. From broad changes in tone to fine adjustments on a single band, you can shape the EQ curve directly on the graph. Listen to a band in…
 - 4.0 | news | 1 sources: KVR Audio top stories | 2026-12-24 | Surge Synth Team updates Surge XT and OB-Xf and re-releases SpectrumWorx | https://www.kvraudio.com/news/surge-synth-team-updates-surge-xt-and-ob-xf-and-re-releases-spectrumworx-70731?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70731
-  > Surge Synth Team has released a slew of updates just in time for Xmas. Surge XT has been updated to version 1.4, OB-Xf has been updated to version 1.1, and SpectrumWorx has been modernized and re-released as version 3.0. Surge XT 1.4 Three years after 1.3.0, Surge XT 1.4.0 is a big one: a new scripting environment for wavetables, new effects and filters, a reworked Wavetable oscillator, a much…
+  > Surge Synth Team has released a slew of updates just in time for Xmas. Surge XT has been updated to version 1.4, OB-Xf has been updated to version 1.1, and…
 - 4.0 | news | 1 sources: KVR Audio top stories | 2026-12-24 | Gooey Audio releases Gooey Delay (AAX, AU & VST3) | https://www.kvraudio.com/news/gooey-audio-releases-gooey-delay-aax-au-and-vst3-70812?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70812
   > Gooey Audio has released Gooey Delay , a delay plug-in with analog-inspired sounds, from Bucket Brigade Delay to Vintage Tape mode, complete with authentic wow…
 - 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-24 | Leit Audio releases Backfield - free plugin for shaping mix depth | https://www.kvraudio.com/news/leit-audio-releases-backfield---free-plugin-for-shaping-mix-depth-70728?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70728
@@ -256,8 +255,6 @@
   > Voraudio has updated Velour , its dynamic resonance suppressor for macOS (AU, VST3) and Windows (VST3), to version 1.0.7. The updates since the first release…
 - 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-24 | Dystopian Waves Updates Noesis, Krusis and Noesis Lite | https://www.kvraudio.com/news/dystopian-waves-updates-noesis-krusis-and-noesis-lite-70813?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70813
   > Dystopian Waves has released three plugin updates, bringing new features, interface improvements and internal engine refinements to Noesis , Krusis and Noesis…
-- 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-24 | Gumdrop Audio Boing - Free Until December 31 (AU & VST3) | https://www.kvraudio.com/news/gumdrop-audio-boing---free-until-december-31-au-and-vst3-70811?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70811
-  > Gumdrop Audio is offering Gumdrop Boing for free until December 31, 2026 (regular price $19). Boing is a delay you throw: every time the ball hits a wall, the…
 
 ## culture (45 stories)
 - 4.0 | news | 3 sources: Polygon; Rolling Stone; The Hollywood Reporter | 2026-12-24 | When HBO's New Harry Potter Series Officially Arrives on Christmas Day | https://www.polygon.com/harry-potter-tv-series-hbo-release-date-time/

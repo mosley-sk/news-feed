@@ -1,8 +1,9 @@
-# science — 2026-12-25 (Tokyo) — 39 items
+# science — 2026-12-25 (Tokyo) — 40 items
 # kind | source | published | title | link
 
 - institute | MIT News (research) | 2026-12-24 | MIT engineers turn plastic waste into food ingredients | https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224
 - institute | MIT News (research) | 2026-12-24 | Surfacing the hidden architecture of synapses | https://news.mit.edu/2026/surfacing-hidden-architecture-synapses-1224
+- journal | Nature Communications | 2026-12-24 | Cell-autonomous immunity targets mitochondria in moyamoya disease | https://www.nature.com/articles/s41467-026-80809-w
 - news | New Scientist | 2026-12-24 | We’ll soon find out if banning social media boosts children’s mental health | https://www.newscientist.com/article/2602885-well-soon-find-out-if-banning-social-media-boosts-childrens-mental-health/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-24 | We finally know which neurons trigger the release of breast milk | https://www.newscientist.com/article/2606104-we-finally-know-which-neurons-trigger-the-release-of-breast-milk/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | Phys.org | 2026-12-24 | An unlikely transformation: Turning plastic waste into food ingredients | https://phys.org/news/2026-12-plastic-food-ingredients.html
