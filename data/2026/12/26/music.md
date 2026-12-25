@@ -1,0 +1,13 @@
+# music — 2026-12-26 (Tokyo) — 10 items
+# kind | source | published | title | link
+
+- news | CDM (Create Digital Music) | 2026-12-25 | Free: add the sounds of Santa’s Music Box to your Ableton Live library | https://cdm.link/free-santa-music-box-ableton-live/
+- news | Gearnews | 2026-12-25 | What to Buy With Your Christmas Money: 5 Additions to Your Holiday Haul | https://www.gearnews.com/what-to-buy-with-your-christmas-money-5-additions/
+- news | KVR new plugins & apps | 2026-12-25 | YBK Audio MultiConsole | https://www.kvraudio.com/product/multiconsole-by-ybk-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43070
+- news | KVR new plugins & apps | 2026-12-25 | Isaac Audio MS-LMT-ERA | https://www.kvraudio.com/product/ms-lmt-era-by-isaac-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43071
+- news | KVR new plugins & apps | 2026-12-25 | VG Trumpet VG Wind Sampler | https://www.kvraudio.com/product/vg-wind-sampler-by-vg-trumpet?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43072
+- news | KVR new plugins & apps | 2026-12-25 | Its Hello Audio Taloria | https://www.kvraudio.com/product/taloria-by-its-hello-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43073
+- news | MusicRadar | 2026-12-25 | How Christine McVie and Lindsey Buckingham combined to create an '80s Fleetwood Mac classic | https://www.musicradar.com/artists/best-of-2026-he-slowed-the-tape-down-really-slowly-and-played-the-parts-slowly-when-it-came-up-to-the-right-speed-it-sounded-amazing-how-christine-mcvies-pop-songcraft-and-lindsey-buckinghams-production-genius-created-one-of-fleetwood-macs-biggest-80s-hits-clone
+- news | MusicRadar | 2026-12-25 | Billy Gibbons on ZZ Top’s blues roots, ’80s mega-hits and their unique “sense of weird” | https://www.musicradar.com/artists/best-of-2026-we-discovered-pretty-early-on-that-we-were-not-going-to-succeed-by-trying-to-emulate-the-likes-of-bob-dylan-there-are-some-very-strange-things-on-zz-top-records-billy-gibbons-on-zzs-blues-roots-80s-mega-hits-and-their-unique-sense-of-weird-clone
+- news | MusicRadar | 2026-12-25 | How Tom Petty created his most famous song – with a little help from Jeff Lynne | https://www.musicradar.com/artists/best-of-2026-jeff-said-thats-a-really-good-riff-but-theres-one-chord-too-many-so-i-cut-it-back-a-chord-and-then-just-to-amuse-jeff-honestly-i-sang-that-first-verse-how-tom-petty-created-his-most-famous-song-with-a-little-help-from-jeff-lynne-clone
+- news | MusicRadar | 2026-12-25 | The 18 best Christmas number 1s of all time | https://www.musicradar.com/artists/the-18-best-christmas-number-1s-of-all-time
