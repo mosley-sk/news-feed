@@ -1,4 +1,4 @@
-# japan — 2026-12-26 (Tokyo) — 164 items
+# japan — 2026-12-26 (Tokyo) — 169 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-25 | King Charles warns AI must not eclipse humanity in Christmas message | https://japantoday.com/category/world/king-charles-warns-ai-must-not-eclipse-humanity-in-christmas-message
@@ -52,6 +52,8 @@
 - news | Nikkei Asia |  | Japan eyes $3.7bn in investment to revive LNG carrier construction | https://asia.nikkei.com/business/transportation/japan-eyes-3.7bn-in-investment-to-revive-lng-carrier-construction
 - news | Nikkei Asia |  | Tokyo, Washington weigh moving U.S. Forces Japan headquarters | https://asia.nikkei.com/politics/defense/tokyo-washington-weigh-moving-u.s.-forces-japan-headquarters
 - news | Nikkei Asia |  | Taiwan's 'family friendly' tech industry holds back working moms | https://asia.nikkei.com/spotlight/big-in-asia/taiwan-s-family-friendly-tech-industry-holds-back-working-moms
+- news | Nikkei Asia |  | Ex-middleweight champ Ryota Murata to lead Japan's storied Teiken Boxing Gym | https://asia.nikkei.com/spotlight/sports/ex-middleweight-champ-ryota-murata-to-lead-japan-s-storied-teiken-boxing-gym
+- news | The Japan Times | 2026-12-25 | Step-by-step rural revival on Ibaraki’s new ‘Long Trail’ | https://www.japantimes.co.jp/life/2026/12/26/travel/mcelhinney-hitachi-no-kuni-long-trail-hiking-ibaraki-route-rural-life/
 - news | 共同通信 | 2026-12-25 | 小泉防衛相「真摯に受け止める」 組織見直しに意欲も | https://news.jp/i/1509140000367559089
 - news | 共同通信 | 2026-12-25 | 東京の抹茶生産後押し 小池知事、27年度予算に計上へ | https://news.jp/i/1509140875274453998
 - news | 共同通信 | 2026-12-25 | 高市首相ら不起訴 規正法違反容疑の告発 | https://news.jp/i/1509141247790465115
@@ -112,6 +114,7 @@
 - news | 共同通信 | 2026-12-25 | 27日の天気（西日本） | https://news.jp/i/1509315427218915699
 - news | 共同通信 | 2026-12-25 | 米中間選挙「不調だった」 大統領、クリスマスも恨み節 | https://news.jp/i/1509317177332630174
 - news | 共同通信 | 2026-12-25 | AI時代にも人間らしさ尊重を 英国王がクリスマスメッセージ | https://news.jp/i/1509325462714401429
+- news | 共同通信 | 2026-12-25 | 韓国フィジカルAI、器用な手先にこだわり スタートアップ企業、人間の繊細作業目指す | https://news.jp/i/1509330498751775284
 - official | 出入国在留管理庁 via Google News | 2026-12-25 | 生活学習カリキュラム・シラバス検討会議（第１回） - 法務省 | https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tZ0xVLXVQQXBjRmxBVUM1eHBPXzE2dU1VSkJEUnFqZXVCQko1T1FJb3pIaFFQdHRUNTdDYWVuMG9kdk1VQUR4akRBcXJXcFRr?oc=5
 - official | 出入国在留管理庁 via Google News | 2026-12-25 | 2026年版「出入国在留管理」日本語版 - 法務省 | https://news.google.com/rss/articles/CBMiaEFVX3lxTE11dEZzYzY4U2hoUHZjRGxLTW8tTTJPTjlTYVFGY0xibzNiTmdxZFFHZ3BtekVnT0JzUms0VV96d3c2ZExVYTdCYlc1bHdxaTZMeVZYRDBjcGVPR244WDBWWnhiLVF4VXRY?oc=5
 - official | 出入国在留管理庁 via Google News | 2026-12-25 | 2026 Immigration Control and Residency Management - 法務省 | https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Pbkt3dzh5aVNnOVcyckFweVpNWUJFOXdFZm5CZjl1QlFDcTA2aGJyU1dHeGJ1bm9XMEd5NlJocm1iWlhtV1ZlaFRNcjBjU3N6RXZWTWgzQzY1LU1kVE1tNkFuTkN5RUh6?oc=5
@@ -157,6 +160,7 @@
 - news | 時事通信 via Google News | 2026-12-25 | 特別な備え、呼び掛け終了 「後発地震注意情報」―気象庁・防災庁 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE93ZVp4aENoQmFmRVJtNFNJeExEUU9RbXNWOUQ0dVRhMnk3Tjhqd3pqcWRMSG4xWGd1MzJVTS1DWVhFaVVIaEJNS2w3Tmg1alFoVnM5a0RsNnZWbU5vbi1FUVpFSQ?oc=5
 - news | 時事通信 via Google News | 2026-12-25 | 楽しみ尽くした三浦佳生 美しきトーループ―全日本フィギュア：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Hc3EtSG1qVTNtUE55UTkybnJZOF9hdVExRGU5eDdLdlF6X3B5TU1mSG5EUXBIT0IxWDk4QS0yLTd1aEVxZEdYQkY1UmhzU2lSd3RSY2RrZ1U3RDFPNGNkZkV5VQ?oc=5
 - news | 時事通信 via Google News | 2026-12-25 | 画像・写真：高市首相、大の里の優勝祝福：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wQTRYSGFBU3dUR19nNldDSDNDUWdSOGduT3RTSkhUV2xHTkJNUTlBYjd6S1NySlhnU1RZaWV4QVFPU0ozVEdxRGR6UkhtdnJhQWpWekdqS3R1cEp4SHdhVmFCUVY?oc=5
+- news | 時事通信 via Google News | 2026-12-25 | ロシア巡航ミサイル撃墜か ＮＡＴＯが連帯表明―フィンランド：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WVmxudHk1aDlpaGJlbUN6UEdCLWJGdmR2MG1QSy1YajVtbDhFcW9LV1VkZnotSElvWFJ1aEd3LVVpN2d0RnFtVWptVTA2cTdxdEE0dUp2VTRvLVl1aVZ3bmtjYw?oc=5
 - news | 時事通信 via Google News | 2026-12-25 | ハシナ氏が２８日帰国へ バングラデシュ前首相、前与党発表 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rVFhrSFFydGJDb1BNTzJ5blZTcTRsTnB4NFV3WXhVNHVaQkxocDdkaU8wYTVkZ3dVV1d1clFSY3dIWElGYS1OWXRVUTAyRHpwZ2dpMFNXaURiNldJVk1XcHhZNA?oc=5
 - news | 時事通信 via Google News | 2026-12-25 | 画像・写真：ベツレヘムでＸマス行事：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LckRYN3lBaUJtT1FlM0FkYkZvZm1lVGI5X0czQVpBRGFfSTE3aXluSFFwemlZc2pRakk5YlEyS1JHS0tvd3E3Y3BfalRaTmxBMXd6M0I0N2hHbG9IZnpUaFl0eGE?oc=5
 - news | 時事通信 via Google News | 2026-12-25 | 画像・写真：タモリさん「Ｍステ」卒業：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GSFNnWnR3NmVmU2I0WW9OVTREelJQbHlXTWFXaGQ4cmh4OFNXQ3FrXzRsc0xuSkFBa0J0MXZlcUFuN3ZOeXNBZDgyeU8tdGR1ZFlCQmpvOGM0UVVubzJRaGVMc3Q?oc=5
@@ -165,3 +169,4 @@
 - news | 時事通信 via Google News | 2026-12-25 | 画像・写真：準決勝で攻める吉元 全日本レスリング：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrck53ODZSZ2NqM2hvNXZqc1kwT2N3YWxfZmJUMktuWk1XZTlwZDdnY3czTlpSdVY1WXpxb25hZm5NTVltUF83dkEtX1dNZElneU5mSEZ1QmZ2Y2Y5VlZjRUhjNXI?oc=5
 - news | 時事通信 via Google News | 2026-12-25 | 【速報】ロシアとウクライナのクリスマス停戦が終了した：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PTHF6OXktY2ZRNzEwUVNOd2llMHN5NHp2M0M5NnR0QWN1TWNicG9LUko0QnFsUGMxNDNtV1ZNYzRsYm9USFVXZGc4RUt0bzBvYURrbVFTb3JGNWVCZkVhMmZNd1FMUQ?oc=5
 - news | 時事通信 via Google News | 2026-12-25 | Ｘマス停戦終了 ウクライナ：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE96RHIwNE9sUEc1d2t6ZGp4b1JJcm01Q2gwRF9TNGgzN1NHdFFmaVlTd2lFeEkyU2lCeTJGaTl6dmg1Y0hDQ294WC1YY0hDVDNaTHExalR5VXJlSDZESGRUSWNldw?oc=5
+- news | 時事通信 via Google News | 2026-12-25 | 小泉氏への批判拡大必至 特別防衛監察が初動問題視―自衛隊私的訓練 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE92cFlDSU9JSDRRbUhmeERyQTA5VFFFaWNUUlRsUjJlaTRzSFRudTZnRzhmWlZfdXpZZmVSN1hCTTlQU1JBRDRUTWdWX3JHQ0NnOTdQcTBWbEE0RnhtNGRaMUtfbw?oc=5

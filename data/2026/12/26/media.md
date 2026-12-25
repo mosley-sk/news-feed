@@ -1,4 +1,4 @@
-# media — 2026-12-26 (Tokyo) — 21 items
+# media — 2026-12-26 (Tokyo) — 25 items
 # kind | source | published | title | link
 
 - news | Adweek | 2026-12-25 | Chase Lets Quinta Brunson Steal Jalen Brunson’s 3-Point Celebration | https://www.adweek.com/creativity/chase-lets-quinta-brunson-steal-jalen-brunsons-3-point-celebration/
@@ -8,6 +8,7 @@
 - news | Billboard | 2026-12-25 | Fuerza Regida Gives Away Over 5,000 Toys in San Bernardino & More Uplifting Moments in Latin Music | https://www.billboard.com/music/latin/fuerza-regida-toy-giveaway-uplifting-moments-1236412632/
 - news | Billboard | 2026-12-25 | ‘Dunk the Halls’ 2026: Here’s Where to Watch Spurs vs. Knicks Disney Animated Broadcast Online Free | https://www.billboard.com/culture/product-recommendations/nba-dunk-the-halls-christmas-spurs-knicks-watch-online-free-1236412423/
 - news | Billboard | 2026-12-25 | Forever No. 1: Frankie Valli, ‘Grease’ | https://www.billboard.com/music/chart-beat/frankie-valli-grease-forever-number-one-1236413446/
+- news | Billboard | 2026-12-25 | Los Angeles Rams vs. Seattle Seahawks: Here’s Where to Watch NFL on Christmas Day Game Live Online Free | https://www.billboard.com/culture/product-recommendations/la-rams-seattle-seahawks-watch-nfl-christmas-live-online-free-1236412972/
 - news | Deadline | 2026-12-25 | ‘Bridgerton’ Season 5 Sets Premiere Date On Netflix | https://deadline.com/2026/12/bridgerton-season-5-release-date-netflix-1237257502/
 - news | Deadline | 2026-12-25 | ‘Wednesday’, ‘One Piece’, ‘Untamed’, ‘The Watcher’, ‘Forever’ Among 19 Netflix Series To Return In 2027 | https://deadline.com/2026/12/wednesday-one-piece-untamed-netflix-series-return-2027-1237258177/
 - news | Deadline | 2026-12-25 | A Christmas Cocktail With Cliff Booth: Mixologist Lonnie Finley On The Tiki Secrets Of David Fincher And Quentin Tarantino’s ’70s-set LA Noir | https://deadline.com/2026/12/cliff-booth-cocktails-brad-pitt-david-fincher-quentin-tarantino-1237258504/
@@ -16,6 +17,9 @@
 - news | Deadline | 2026-12-25 | ‘Harry Potter’: What The Critics Are Saying About HBO’s Big-Budget TV Adaptation Of J. K. Rowling’s Book Series | https://deadline.com/2026/12/harry-potter-reviews-hbo-j-k-rowling-1237257396/
 - news | Deadline | 2026-12-25 | Jeff Headlee Dies: ‘Mountain Monsters’ Cast Member Was 69 | https://deadline.com/2026/12/jeff-headlee-dead-mountain-monsters-1237258611/
 - news | Deadline | 2026-12-25 | ‘Emily In Paris’ Star Lily Collins Breaks Down “More Mature” New Love Interest In Season 6: “They Couldn’t Help Their Feelings” | https://deadline.com/2026/12/emily-in-paris-season-6-new-love-interest-lily-collins-1237258528/
+- news | Deadline | 2026-12-25 | Ted Grossman Dies: Stuntman, Actor In ‘Jaws,’ Indiana Jones Pics & Others Who Worked Often With Spielberg Was 95 | https://deadline.com/2026/12/ted-grossman-dead-stuntman-jaws-spielberg-1237258667/
+- news | Deadline | 2026-12-25 | Robert Downey Jr. Shares Doctor Doom’s Christmas List, Which May Hint At Superheroes Set To Join ‘Secret Wars’ | https://deadline.com/2026/12/robert-downey-jr-list-secret-wars-characters-1237258677/
+- news | Deadline | 2026-12-25 | J.K. Rowling Responds To Comments About HBO’s Harry Potter Series Cast | https://deadline.com/2026/12/j-k-rowling-harry-potter-series-critics-1237258678/
 - news | TheWrap | 2026-12-25 | ‘Harry Potter’ Director Mark Mylod Talks ‘Darker’ Opening Scene, Expanding Gringotts Mystery and How Season 2 Is Going | https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-mark-mylod-episode-1-2-interview/
 - news | TheWrap | 2026-12-25 | ‘Bridgerton’ Season 5 Gets Spring Premiere, Trailer Teases Francesca and Michaela’s Connection | https://www.thewrap.com/creative-content/tv-shows/bridgerton-season-5-premiere-date-netflix-teaser-trailer/
 - news | TheWrap | 2026-12-25 | The 10 Best Christmas Movies to Watch on Netflix This Year | https://www.thewrap.com/creative-content/what-to-watch/best-christmas-movies-on-netflix-2026/

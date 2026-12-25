@@ -1,4 +1,4 @@
-# opensource — 2026-12-26 (Tokyo) — 9 items
+# opensource — 2026-12-26 (Tokyo) — 10 items
 # kind | source | published | title | link
 
 - news | It's FOSS | 2026-12-25 | From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026 | https://feed.itsfoss.com/link/24361/17576791/linux-open-source-stories-2026
@@ -10,3 +10,4 @@
 - news | Phoronix | 2026-12-25 | Ruby 4.1 Released With Faster ZJIT, Lower RAM Use & PQC | https://www.phoronix.com/news/Ruby-4.1-Released
 - news | Phoronix | 2026-12-25 | OpenZFS 2.4 vs. Bcachefs 1.40 vs. Linux 7.4's EXT4 / F2FS / Btrfs / XFS Benchmarks | https://www.phoronix.com/review/bcachefs-openzfs-2026
 - news | Phoronix | 2026-12-25 | AMD Enhanced SMT Protection For Guest VMs Now Present In Linux 7.5 | https://www.phoronix.com/news/AMD-Guest-ESMTP-Linux-7.5
+- news | Phoronix | 2026-12-25 | Google's GFXSTREAM For Vulkan In VMs Removed For Mesa 27.0 To Focus On Venus | https://www.phoronix.com/news/Mesa-27.0-Drops-GFXSTREAM

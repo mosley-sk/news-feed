@@ -1,10 +1,10 @@
 # Candidates — 2026-12-26 (Tokyo) — last 24h
-# 1454 eligible items, 1450 after mutes, 1230 distinct stories; top stories per section below.
+# 1411 eligible items, 1407 after mutes, 1191 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (142 stories)
+## world (128 stories)
 - 8.5 | news | 6 sources: BBC World; The Guardian World; NPR World; Al Jazeera +2 | 2026-12-25 | Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message | https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message
   > Pontiff decries civilian suffering in Ukraine, Sudan and Gaza and ‘grave violations of international humanitarian law’ Pope Leo has lamented the “darkness of wars” while reiterating warnings over the risks associated with artificial intelligence during his traditional Christmas message. Leo addressed an estimated 25,000 people gathered in St Peter’s Square amid a fragile two-day truce in Ukraine…
   also: https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message
@@ -14,30 +14,28 @@
 - 5.0 | news | 1 sources: Al Jazeera | 2026-12-25 | China accuses US of ‘weaponising’ trade as Trump to sign chip export bill | https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss
   > Beijing's embassy warns of 'resolute countermeasures' as Trump says he will sign a bill curbing AI chip sales to China.
   also: https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss
-- 4.5 | news | 2 sources: Al Jazeera; France 24 | 2026-12-24 | Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides | https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides
-  > A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned around the holidays, but negotiations to end the war remain deadlocked.
-  also: https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss
-- 4.5 | news | 2 sources: France 24; Japan Today | 2026-12-25 | Kyiv, Moscow trade blame over ceasefire violations | https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations
-  > A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned around the holidays, but negotiations to end the war remain deadlocked. Jack Pownall reports.
-  also: https://japantoday.com/category/world/ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins1
 - 4.5 | news | 2 sources: France 24; Al Jazeera | 2026-12-25 | Pope Leo prays for peace as world celebrates Christmas | https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas
-  > Pope Leo XIV prayed for the “peace of Christmas” to spread around the world at mass on Thursday, ahead of his Urbi et Orbi blessing on Friday. Bethlehem…
+  > Pope Leo XIV prayed for the “peace of Christmas” to spread around the world at mass on Thursday, ahead of his Urbi et Orbi blessing on Friday. Bethlehem celebrated with hopes for a better future after years of war and a US-brokered ceasefire appeared to be holding in Ukraine.
   also: https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss
+- 4.0 | news | 3 sources: BBC World; France 24; Al Jazeera | 2026-12-25 | At least 115 people killed in DR Congo after days of flooding in Kinshasa | https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa
+  > Days of flooding in Kinshasa have killed at least 115 people, authorities said on Thursday. The floods, which began on Monday and were caused by heavy rain, have affected at least 5,600 households and left 12 people missing, according to a provincial health report.
+  also: https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss
 - 4.0 | news | 1 sources: Al Jazeera | 2026-12-25 | ‘Somali refugees can seek other relief options against deportation,’ says U | https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss
   > US immigration lawyer Afia Yunus told Al Jazeera that Somali refugees can still pursue other forms of legal relief.
 - 4.0 | news | 1 sources: Al Jazeera | 2026-12-25 | Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration | https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss
   > US president touted his administration’s record on crime and deportations while downplaying Republicans’ midterm losses.
-- 4.0 | news | 3 sources: BBC World; Al Jazeera; Mashable | 2026-12-24 | Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station | https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss
-  > Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.
-  also: https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss https://mashable.com/science/iss-spacewalk-stuck-clamp-cooling-pump
 - 3.0 | news | 1 sources: BBC World | 2026-12-25 | Why are tensions high between the US and Cuba right now? | https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss
   > A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.
 - 3.0 | news | 1 sources: The Guardian World | 2026-12-25 | Russian attacks kill two in Ukraine amid claims of Christmas truce violations | https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations
   > Moscow and Kyiv accuse each other of breaches but first of three ceasefires over holiday period largely holding Russian attacks on Ukraine have killed two…
 - 3.0 | news | 1 sources: DW World | 2026-12-25 | Georgia's surrogacy industry is booming, but at what cost? | https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-world-4025-rdf
   > Georgia became a hub for surrogate pregnancies after Russia's full-scale invasion of Ukraine in 2022. DW spoke with parents, and those who wanted to become…
+- 3.0 | news | 1 sources: France 24 | 2026-12-25 | Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace | https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace
+  > Finland's foreign ministry on Friday summoned Russia's ambassador over the "serious and exceptional" violation of the country's airspace earlier this week in…
+- 3.0 | news | 1 sources: BBC World | 2026-12-25 | Christmas truce between Russia and Ukraine ends with no reports of major strikes | https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss
+  > The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.
 
-## japan (684 stories)
+## japan (658 stories)
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-25 | Tokyo inflation exceeds 3%, keeping BOJ on track for hikes | https://www.japantimes.co.jp/business/2026/12/25/economy/tokyo-area-december-inflation/
   > The figures add to evidence of persistent inflationary pressures as the BOJ seeks to prevent underlying inflation from overshooting its target.
 - 5.5 | news | 2 sources: 共同通信; 時事通信 via Google News | 2026-12-25 | 社会受容範囲で外国人受け入れを 政府の有識者会議が意見書 | https://news.jp/i/1509009180089664041
@@ -47,6 +45,9 @@
   > 古川デジタル大臣は、オンライン上で行政手続きができる「マイナポータル」のシステムに不正なアクセスがあった影響で、およそ9000人分のマイナンバーを含む、およそ30万人分の個人情報が漏えいした可能性があ…
   also: https://news.jp/i/1509067263397036071
 - 5.0 | official | 1 sources: Bank of Japan | 2026-12-25 | Liquidity Indicators in the JGB Markets (November) | http://www.boj.or.jp/en/paym/bond/ryudo.pdf
+- 4.5 | news | 2 sources: Japan Today; France 24 | 2026-12-25 | China urges US to 'cease threats of force' against Cuba as Trump weighs military action | https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action
+  > China on Friday urged the US to cease all threats of force against Cuba and said it would "firmly support" the island in safeguarding its national sovereignty. The comments came after US President Donald Trump said he would decide in the "next couple of weeks" whether launching military operations in Cuba was necessary.
+  also: https://japantoday.com/category/world/china-vows-to-retaliate-against-us-chip-export-controls
 - 4.0 | news | 3 sources: NHK ニュース 政治; NHK ニュース 主要; 共同通信 | 2026-12-25 | 【ライブ】来年度予算案 閣議決定 総額151兆6587億円 過去最大 | https://news.web.nhk/newsweb/na/nd-20261225de97287
   > 政府は、25日の閣議で来年度、2027年度の予算案を決定しました。一般会計の総額を過去最大の151兆6587億円とする一方、税収を過去最高の99兆円余りと見込み、新たな国債発行額は39兆5120億円に…
   also: https://news.web.nhk/newsweb/na/nd-20261225de97878 https://news.web.nhk/newsweb/na/nd-20261223de96196
@@ -55,15 +56,14 @@
 - 4.0 | news | 3 sources: 共同通信; 時事通信 via Google News; NHK ニュース 国際 | 2026-12-24 | 「クリスマス停戦」おおむね順守 ロシアとウクライナの首脳 | https://news.web.nhk/newsweb/na/nd-20261225de97250
   > クリスマスにあわせて始まったロシアとウクライナによる一時的な停戦、いわゆる「クリスマス停戦」について両国の首脳は、これまでのところ停戦合意はおおむね守られているとの認識を示しました。このまま停戦が維持…
   also: https://news.jp/i/1509206930183046067 https://news.jp/i/1509305205068792173
+- 4.0 | news | 3 sources: 共同通信; NHK ニュース 国際; 時事通信 via Google News | 2026-12-25 | フィンランド大統領“領空侵入はロシア巡航ミサイルの可能性” | https://news.web.nhk/newsweb/na/nd-20261226de97945
+  > 北欧フィンランドのストゥブ大統領は今週、フィンランドの領空に侵入し軍が撃墜した飛行物体がロシアの巡航ミサイルだった可能性が非常に高いと明らかにし、これを受けてNATO＝北大西洋条約機構は警戒する姿勢を…
+  also: https://news.jp/i/1509166702792736790 https://news.jp/i/1509159402963763455
 - 4.0 | news | 3 sources: 共同通信; NHK ニュース 科学・文化; NHK ニュース 経済 | 2026-12-25 | 国土交通省 メールシステムに不正アクセス 個人情報漏えいか | https://news.web.nhk/newsweb/na/nd-20261225de97520
   > 国土交通省は、今月16日にメールシステムが不正アクセスを受け、個人情報が漏えいしたおそれがあると発表しました。 職員のメールの一部が第三者に閲覧された可能性があるということですが、漏えいした情報の内…
   also: https://news.jp/i/1509153832998634192 https://news.web.nhk/newsweb/na/nd-20261224de97199
-- 4.0 | official | 1 sources: 出入国在留管理庁 via Google News | 2026-12-25 | 2026年版「出入国在留管理」日本語版 - 法務省 | https://news.google.com/rss/articles/CBMiaEFVX3lxTE11dEZzYzY4U2hoUHZjRGxLTW8tTTJPTjlTYVFGY0xibzNiTmdxZFFHZ3BtekVnT0JzUms0VV96d3c2ZExVYTdCYlc1bHdxaTZMeVZYRDBjcGVPR244WDBWWnhiLVF4VXRY?oc=5
-  > 2026年版「出入国在留管理」日本語版 法務省
-- 4.0 | official | 1 sources: 出入国在留管理庁 via Google News | 2026-12-25 | 2026 Immigration Control and Residency Management - 法務省 | https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Pbkt3dzh5aVNnOVcyckFweVpNWUJFOXdFZm5CZjl1QlFDcTA2aGJyU1dHeGJ1bm9XMEd5NlJocm1iWlhtV1ZlaFRNcjBjU3N6RXZWTWgzQzY1LU1kVE1tNkFuTkN5RUh6?oc=5
-  > 2026 Immigration Control and Residency Management 法務省
 
-## markets (9 stories)
+## markets (8 stories)
 - 1.0 | news | 1 sources: CNBC Top News | 2026-12-25 | AI is accelerating cyberattacks. The playbook looks familiar | https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html
   > Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.
 - 1.0 | news | 1 sources: WSJ Markets | 2026-12-25 | The Premium Card War Is Coming With a Steep Price Tag for American Express | https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main
@@ -72,18 +72,16 @@
   > Multimanager funds including Balyasny, Hudson Bay and Walleye were caught off guard in 2026 but tell investors they are responding.
 - 1.0 | news | 1 sources: WSJ Markets | 2026-12-25 | Opinion | The Benefit of High Credit-Card Interest | https://www.wsj.com/opinion/the-benefit-of-high-credit-card-interest-2a5e6c61?mod=rss_markets_main
   > The effective deregulation of the industry in 1978 proved to be a boon for middle-class consumers.
-- 1.0 | news | 1 sources: CNBC Top News | 2026-12-24 | UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says | https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html
-  > The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.
 - 1.0 | news | 1 sources: CNBC Top News | 2026-12-25 | Copper faces a $332 billion mining investment gap even as prices slide | https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html
   > Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.
+- 1.0 | news | 1 sources: CNBC Top News | 2026-12-25 | Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties | https://www.cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html
+  > The top Democrats in the US House of Representatives and the Senate spoke on Thursday to new Israeli Prime Minister Gadi Eisenkot.
 - 1.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-25 | Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate | https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories
   > Johnny Depp is the latest A-lister to invite cameras into his home for a probing documentary. These are some of his properties.
 
-## tech (108 stories)
+## tech (101 stories)
 - 6.0 | blog | 1 sources: Simon Willison | 2026-12-25 | How I build and release Datasette plugins (Datasette Advent Day 25) | https://simonwillison.net/2026/Dec/25/building-datasette-plugins/
   > How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in…
-- 6.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-24 | OpenAI Codex now refuses to compose original music via MIDI, notation, and code | https://github.com/openai/codex/issues/70477
-  > Article URL: https://github.com/openai/codex/issues/70477 Comments URL: https://news.ycombinator.com/item?id=51042083 Points: 353 # Comments: 131
 - 5.0 | news | 1 sources: Techmeme | 2026-12-25 | New US chip export controls could delay Xi Jinping's strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion (Noah Smith/Noahpinion) | https://www.techmeme.com/261225/p13#a261225p13
   > Noah Smith / Noahpinion : New US chip export controls could delay Xi Jinping's strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion — You rarely see Congress pass anything unanimously. But both the House and the Senate passed a new raft of export control measures …
 - 5.0 | news | 1 sources: Techmeme | 2026-12-25 | Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit (Zeyi Yang/New York Times) | https://www.techmeme.com/261225/p3#a261225p3
@@ -105,12 +103,14 @@
   > For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of…
 - 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-25 | Ask HN: Does Anthropic use opted-out Claude traces to build RL environments? | https://news.ycombinator.com/item?id=51050528
   > Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and…
-- 3.0 | news | 1 sources: TechCrunch | 2026-12-24 | In defense of OpenAI’s anti-capitalist poet AI agents | https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/
-  > These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art…
-- 3.0 | news | 1 sources: The Register | 2026-12-24 | ARTEX agents posed as an Air Force colonel to self-register on a DoD platform | https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429
-  > AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests
+- 1.0 | news | 1 sources: Ars Technica | 2026-12-25 | My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to | https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/
+  > This holiday season, give the gift of repairability.
+- 1.0 | news | 1 sources: The Verge | 2026-12-25 | I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good | https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni
+  > I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the…
+- 1.0 | news | 1 sources: The Verge | 2026-12-25 | Volkswagen is the canary in China’s automotive coal mine | https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning
+  > Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money…
 
-## science (11 stories)
+## science (12 stories)
 - 3.0 | news | 1 sources: Phys.org | 2026-12-25 | New mouse brain map offers a clearer picture of how mammalian brains are wired | https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html
   > Scientists have spent decades working to understand how billions of interconnected brain cells produce everything from movement and memory to thought and behavior. Now, an international team that includes George Mason University researchers in a leading role has taken a major step toward that goal.
 - 3.0 | news | 1 sources: Phys.org | 2026-12-25 | Which molecular properties allow us to detect smells? It depends on the smell | https://phys.org/news/2026-12-molecular-properties.html
@@ -203,7 +203,7 @@
 - 3.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-25 | Creating Music as a Go Player: a Process Reward Model of Music Generation | https://arxiv.org/abs/2612.41009
   > Evaluating and aligning music generation systems remains challenged by the gap between static, outcome-level labels and the intrinsically dynamic, process-dependent nature of musical quality. Existing post-training methods rely primarily on coarse global rewards, restricting fine-grained policy optimization and leaving models incapable of localized error correction. Inspired by value function…
 
-## music (52 stories)
+## music (40 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-25 | Its Hello Audio Taloria | https://www.kvraudio.com/product/taloria-by-its-hello-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43073
   > Taloria is a virtual percussion suite built from the traditional percussion ensemble of Lampung, Indonesia. Bringing together nine authentic instruments on a real-time animated 3D stage, Taloria is designed for film and game scoring, traditional and contemporary dance music, music education, and world-fusion productions. Anchored by Lampung's two most iconic melodic percussion instruments—Talo…
 - 4.0 | news | 1 sources: CDM (Create Digital Music) | 2026-12-25 | Free: add the sounds of Santa’s Music Box to your Ableton Live library | https://cdm.link/free-santa-music-box-ableton-live/
@@ -216,8 +216,8 @@
   > This week's music box theme continues: Klevgrand is giving away its exquisite and sophisticated music box instrument, created with Swedish artist Wintergatan from a real instrument. The post Speldosa, music box plugin by Klevgrand and Wintergatan, is free now appeared first on CDM Create Digital Music .
 - 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-25 | touski releases SauceBloom - Effect rack for loops and samples | https://www.kvraudio.com/news/touski-releases-saucebloom---effect-rack-for-loops-and-samples-70841?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70841
   > touski has released SauceBloom , an effect rack built to turn loops and samples into new material. It is the fifth plugin in the Bloom series . The rack starts…
-- 4.0 | news | 1 sources: CDM (Create Digital Music) | 2026-12-24 | The best Christmas music is played on the Yamaha Electone organ | https://cdm.link/a-very-electone-xmas/
-  > Yamaha's storied Electone line comes into its own every Christmas, because no production or prompt can match the spectacle of someone perform orchestral…
+- 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-25 | Jesús Gómez Calero releases "Channel Time Delayer" for Windows | https://www.kvraudio.com/news/jesus-gomez-calero-releases-channel-time-delayer-for-windows-70839?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70839
+  > Jesús Gómez Calero has released Channel Time Delayer , a linear-phase multiband channel delay and stereo imaging VST3 plugin for Windows x64. Key features : 1…
 - 4.0 | news | 1 sources: Synth Anatomy | 2026-12-25 | The Usual Suspects Blue Giant: the Novation Supernova II emulator is now in public beta | https://synthanatomy.com/2026/12/the-usual-suspects-blue-giant-the-novation-supernova-ii-simulator.html
   > The Usual Suspects Blue Giant: the long-awaited Novation Supernova II polyphonic Synthesizer emulator is now in public beta. Update 25/12/2026: Blue Giant is…
   also: https://synthanatomy.com/2026/12/the-usual-suspects-goldfinger-waldorf-q-synthesizer-simulator-now-in-beta.html
@@ -230,7 +230,7 @@
 - 1.0 | news | 1 sources: MusicRadar | 2026-12-25 | The 18 best Christmas number 1s of all time | https://www.musicradar.com/artists/the-18-best-christmas-number-1s-of-all-time
   > Your votes have been cast and counted - now find out who's sitting on top of the tree...
 
-## culture (39 stories)
+## culture (50 stories)
 - 4.5 | news | 2 sources: Mashable; Al Jazeera | 2026-12-25 | Inside the bizarre virtual wedding of 17 OpenAI agents | https://mashable.com/tech/openai-ai-agents-wedding-photos
   > OpenAI is resuming use of its experimental EIM-1 model after 17 AI agents organized a virtual wedding and exchanged love letters.
   also: https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss
@@ -242,21 +242,23 @@
 - 2.5 | news | 2 sources: Mashable; IndieWire | 2026-12-25 | ‘Artificial’ Review: Luca Guadagnino’s Dark and Campy Tech Comedy Shows Just How Stupid the Road to Smarter AI Has Already Been | https://www.indiewire.com/criticism/movies/artificial-movie-review-andrew-garfield-1235220348/
   > Andrew Garfield is a diabolical villain as techno-nihilist Sam Altman in the sequel "The Social Network" deserves.
   also: https://mashable.com/entertainment/artificial-review-andrew-garfield-sam-altman
+- 2.5 | news | 2 sources: Rolling Stone; Mashable | 2026-12-25 | Pope Leo XIV Again Warns of AI in Christmas Day Message | https://www.rollingstone.com/culture/culture-news/pope-leo-xiv-ai-warning-christmas-day-message-1235683489/
+  > "The wars being fought in our world, the injustices that the poor continue to endure, and the violence inflicted on the least among us all have their roots in the failure to recognize the human face"
+  also: https://mashable.com/tech/pope-leo-xiv-ai-warning-christmas-message-2026
 - 2.5 | news | 2 sources: Rolling Stone; The Hollywood Reporter | 2026-12-25 | How to Watch ‘Harry Potter and the Philosopher’s Stone’ TV Show Online for Free | https://www.rollingstone.com/tv-movies/tv-movie-news/watch-harry-potter-philosophers-stone-tv-series-online-free-stream-1235683327/
   > The all-new series premieres on HBO Max on Christmas Day, but if you don't already have a subscription, we found a hack to watch without paying
   also: https://www.hollywoodreporter.com/tv/tv-news/where-to-watch-harry-potter-tv-series-2026-hbo-max-free-trial-1236783857/
-- 1.0 | news | 1 sources: Polygon | 2026-12-25 | Even 2026's Gentlest Video Game Had to Kill Its Darlings | https://www.polygon.com/toem-2-fourth-region/
-  > Toem 2 built on the hit original with a jump button and climbing. But a level dedicated to the mechanic had to go.
 
-## film (21 stories)
+## film (30 stories)
 - 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-25 | Scott Eastwood Thanks Fans for ‘Love and Support’ Following Dad Clint’s Death: ‘Our Family Can Feel It’ | https://variety.com/2026/film/news/clint-eastwood-son-scott-eastwood-tribute-1236983427/
   > Scott Eastwood has spoken out publicly for the first time since his father, legendary actor and director Clint Eastwood, died Tuesday at 96. “Thanks for all the love and support, our family can feel it,” Eastwood wrote in a tribute on Instagram with a photo of him as a toddler perched on his dad’s shoulders. […]
   also: https://www.hollywoodreporter.com/movies/movie-news/scott-eastwood-pays-tribute-father-clint-eastwood-death-1236782815/
 - 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-25 | ‘Bridgerton’ Season 5 First Look: Francesca and Michaela’s Love Story Gets May Release Date, All Episodes Dropping at Once | https://variety.com/2026/tv/news/bridgerton-season-5-first-look-photos-may-release-date-francesca-1236982876/
   > “Bridgerton” Season 5 is set to premiere May 13, 2027. And as a special treat for the ton that has been awaiting the return of Shonda Rhimes’ Netflix romance, the streamer will be dropping all eight episodes at once. Here’s the official description for “Bridgerton” Season 5, which will focus on the love story between […]
   also: https://www.hollywoodreporter.com/tv/tv-news/netflix-bridgerton-first-look-season-five-1236783922/
-- 1.0 | news | 1 sources: Variety | 2026-12-25 | Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews | https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/
-  > “Avengers: Doomsday” dominated at the box office on Christmas Eve, with Disney’s Marvel sequel unwrapping $24.2 million on Thursday from 4,020 North American theaters. “Doomsday” will easily tower over the competition with projections of $115 million to $130 million in its sophomore outing. So far, the comic book epic has grossed $519 million domestically and […]
+- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-25 | Savannah Guthrie Remembers Her Mother in Christmas Eve Message: ‘A Hole in Our Hearts That Will Never Be Filled’ | https://variety.com/2026/tv/news/savannah-guthrie-nancy-christmas-eve-message-hole-hearts-1236984473/
+  > Savannah Guthrie sent a Christmas Eve wish in memory of her mom Nancy. “A hole in our hearts that will never be filled — this day and every day. Bring her home,” she wrote Dec. 24 on Instagram. Guthrie, the longtime anchor of NBC News’ “Today,” anchor has endured nearly a yearlong ordeal that began […]
+  also: https://www.hollywoodreporter.com/news/general-news/savannah-guthrie-christmas-eve-nancy-guthrie-tribute-1236783970/
 - 1.0 | news | 1 sources: IndieWire | 2026-12-25 | Box Office: ‘Jumanji: Open World’ Earns $5.6 Million in Previews, Robert Eggers’ ‘Werwulf’ Grosses $2.3 Million | https://www.indiewire.com/news/box-office/box-office-jumanji-open-world-previews-robert-eggers-werwulf-1235239430/
   > It's shaping up to be a very competitive holiday season, with "Mr Irrelevant" also hitting theaters and "Artificial" opening in limited release.
 - 1.0 | news | 1 sources: IndieWire | 2026-12-25 | ‘Coward’ Review: Lukas Dhont’s Study of the Gay Yearning Between Beautiful WWI Soldiers Is His Best Film Yet | https://www.indiewire.com/criticism/movies/coward-review-lukas-dhont-1235195618/

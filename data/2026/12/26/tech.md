@@ -1,4 +1,4 @@
-# tech — 2026-12-26 (Tokyo) — 34 items
+# tech — 2026-12-26 (Tokyo) — 35 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-25 | Christmas Open Thread: What Is Your Family Using AI For? | https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/
@@ -16,6 +16,7 @@
 - news | MIT Technology Review | 2026-12-25 | Tiny trackers are unlocking the lives of insects | https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/
 - blog | Simon Willison | 2026-12-25 | How I build and release Datasette plugins (Datasette Advent Day 25) | https://simonwillison.net/2026/Dec/25/building-datasette-plugins/
 - blog | Simon Willison | 2026-12-25 | Pelican brass band Christmas carols | https://simonwillison.net/2026/Dec/25/pelican-brass-band/
+- news | TechCrunch | 2026-12-25 | 2026 was the year AI pace-quitting became a thing | https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/
 - news | Techmeme | 2026-12-25 | Pope Leo XIV warns of AI risks in his Christmas sermon, decrying "the tendency to subjugate human life to economic interests and the pursuit of power" (Joshua McElwee/Reuters) | https://www.techmeme.com/261225/p4#a261225p4
 - news | Techmeme | 2026-12-25 | Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people (Reuters) | https://www.techmeme.com/261225/p5#a261225p5
 - news | Techmeme | 2026-12-25 | AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers (Aaron Mok/Inc) | https://www.techmeme.com/261225/p6#a261225p6

@@ -1,4 +1,4 @@
-# culture — 2026-12-26 (Tokyo) — 22 items
+# culture — 2026-12-26 (Tokyo) — 33 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-25 | Werwulfs Willem Dafoe, Robert Eggers, Aaron Taylor-Johnson, and Lily-Rose Depp on finding their inner animal | https://mashable.com/entertainment/werwulf-rob-eggers-willem-dafoe
@@ -8,6 +8,8 @@
 - news | Mashable | 2026-12-25 | The 7 best open earbuds stay put, sound great, and keep us aware of the world | https://mashable.com/roundup/best-open-earbuds-tested-2026
 - news | Mashable | 2026-12-25 | Krillion answers today: One in a Krillion questions, answers for Dec. 25, 2026 | https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-25-2026
 - news | Mashable | 2026-12-25 | Inside the bizarre virtual wedding of 17 OpenAI agents | https://mashable.com/tech/openai-ai-agents-wedding-photos
+- news | Mashable | 2026-12-25 | Pope Leo XIV issues a Christmas Day wake-up call on AI | https://mashable.com/tech/pope-leo-xiv-ai-warning-christmas-message-2026
+- news | Mashable | 2026-12-25 | Get a lifetime of documentary rabbit holes to enjoy for just $109.97 | https://mashable.com/entertainment/dec-25-curiosity-stream-standard-plan-lifetime-subscription
 - news | Polygon | 2026-12-25 | The 11 Best RPGs Under $20 in the Steam Winter Sale | https://www.polygon.com/best-rpgs-under-20-steam-winter-sale/
 - news | Polygon | 2026-12-25 | Say Goodbye to Brad Pitt’s 123-Minute Sci-Fi Masterpiece on Netflix | https://www.polygon.com/brad-pitt-space-sci-fi-movie-leaving-netflix/
 - news | Polygon | 2026-12-25 | 5 Wild ‘Avengers: Doomsday’ Theories Marvel Fans Desperately Want to Believe | https://www.polygon.com/avengers-doomsday-secret-wars-fan-theories-hopium/
@@ -17,9 +19,18 @@
 - news | Polygon | 2026-12-25 | Paramount’s Brutal Survival Thriller Just Delivered One of Its Most Powerful Episodes Yet | https://www.polygon.com/yellowjackets-season-4-episode-6-queer-tai-van/
 - news | Polygon | 2026-12-25 | Stephen Chow's Martial Arts Masterpiece Is About to Disappear From Streaming | https://www.polygon.com/kung-fu-hustle-leaving-tubi-december-2026/
 - news | Polygon | 2026-12-25 | Even 2026's Gentlest Video Game Had to Kill Its Darlings | https://www.polygon.com/toem-2-fourth-region/
+- news | Polygon | 2026-12-25 | The 7 Best James Bond Games of All Time, Ranked Once and For All | https://www.polygon.com/best-james-bond-games-ranked/
+- news | Polygon | 2026-12-25 | Alfred Hitchcock’s Most Perfect Thriller Is Leaving Netflix Soon | https://www.polygon.com/alfred-hitchcock-psycho-leaving-netflix/
+- news | Polygon | 2026-12-25 | Disney Plus just gave Marvel fans the best Christmas present: a break | https://www.polygon.com/disney-plus-marvel-television-break-avengers-secret-wars/
+- news | Polygon | 2026-12-25 | 8 New TV Shows to Watch this Weekend on Netflix, HBO and AMC (December 25 – 27) | https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-december-25-27/
+- news | Polygon | 2026-12-25 | Christopher Nolan's 2014 Modern Sci-Fi Classic Is Getting an Unexpected New Release | https://www.polygon.com/christopher-nolan-interstellar-lego-set-ideas-build/
+- news | Polygon | 2026-12-25 | 10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (December 25 – 27) | https://www.polygon.com/new-movies-streaming-this-weekend-netflix-december-25-27/
+- news | Polygon | 2026-12-25 | 4 Fantasy RPGs Out in 2027 That Are Better Than Waiting For a New Dragon Age | https://www.polygon.com/dragon-age-alternatives-2027-rpgs/
 - news | Rolling Stone | 2026-12-25 | ‘Tis the Season: Where to Stream NBA Christmas Day Games | https://www.rollingstone.com/tv-movies/tv-movie-news/stream-nba-christmas-games-lakers-76ers-knicks-spurs-online-1235682460/
 - news | Rolling Stone | 2026-12-25 | Phish’s Page McConnell Wanted to Make a Chill Solo Album. He Called Iggy Pop’s Drummer | https://www.rollingstone.com/music/music-features/page-mcconnell-phish-solo-album-dirty-keys-interview-1235681868/
 - news | Rolling Stone | 2026-12-25 | This Year, Democrats Won Over Young Male Voters. Here’s How They Can Keep Them | https://www.rollingstone.com/politics/political-commentary/democrats-young-men-midterms-1235682936/
 - news | Rolling Stone | 2026-12-25 | Rolling Stone’s 26 Best Photos of 2026 | https://www.rollingstone.com/music/music-pictures/best-photos-of-2026-1235681173/
 - news | Rolling Stone | 2026-12-25 | Norbert Putnam, Famed Bassist for Muscle Shoals and Elvis Presley, Dead at 84 | https://www.rollingstone.com/music/music-news/norbert-putnam-bassist-muscle-shoals-elvis-presley-dead-obit-1235683457/
 - news | Rolling Stone | 2026-12-25 | ‘NSync Were Planning a Stadium Tour Reunion, But Justin Timberlake ‘Never Committed’ | https://www.rollingstone.com/music/music-features/nsync-reunion-tour-justin-timberlake-never-committed-1235677998/
+- news | Rolling Stone | 2026-12-25 | Pope Leo XIV Again Warns of AI in Christmas Day Message | https://www.rollingstone.com/culture/culture-news/pope-leo-xiv-ai-warning-christmas-day-message-1235683489/
+- news | Rolling Stone | 2026-12-25 | World Junior Hockey Championship Livestream: Where to Watch 2027 IIHF Tournament Streaming Online Free | https://www.rollingstone.com/tv-movies/tv-movie-news/world-junior-hockey-championship-2027-livestream-online-free-1235681154/

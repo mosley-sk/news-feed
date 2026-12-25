@@ -1,4 +1,4 @@
-# world — 2026-12-26 (Tokyo) — 77 items
+# world — 2026-12-26 (Tokyo) — 79 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-25 | Israel finds its military most likely killed captive soldier in Gaza | https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss
@@ -67,6 +67,7 @@
 - news | New York Times World | 2026-12-25 | Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’ | https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html
 - news | New York Times World | 2026-12-25 | Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile | https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html
 - news | New York Times World | 2026-12-25 | King Charles Warns of A.I. Dangers in Christmas Address | https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html
+- news | New York Times World | 2026-12-25 | At Least 19 Killed During Christmas Day Stampede in Nigeria | https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html
 - news | The Guardian World | 2026-12-25 | Queen Camilla to miss Christmas Day church service as she recovers from flu | https://www.theguardian.com/uk-news/2026/dec/25/queen-camilla-miss-christmas-day-church-service-recovers-flu
 - news | The Guardian World | 2026-12-25 | Russian attacks kill two in Ukraine amid claims of Christmas truce violations | https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations
 - news | The Guardian World | 2026-12-25 | ‘I missed out, lots of dads do’: Neil Kinnock joins push for longer paid paternity leave | https://www.theguardian.com/money/2026/dec/25/uk-nordic-model-longer-parental-leave-neil-kinnock
@@ -76,5 +77,6 @@
 - news | The Guardian World | 2026-12-25 | King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’ | https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity
 - news | The Guardian World | 2026-12-25 | Wham!’s Last Christmas becomes UK Christmas No 1 for third time | https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1
 - news | The Guardian World | 2026-12-25 | 100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target | https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target
+- news | The Guardian World | 2026-12-25 | Nato to bolster defences after suspected Russian missile shot down over Finland | https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland
 - official | UN News | 2026-12-25 | Yemen: Women forced into roadside births amid funding cuts | https://news.un.org/feed/view/en/story/2026/12/1169056
 - official | UN News | 2026-12-25 | Christmas in Gaza: Wishes of peace and justice for all | https://news.un.org/feed/view/en/story/2026/12/1169074

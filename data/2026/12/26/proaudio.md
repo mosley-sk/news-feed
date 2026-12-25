@@ -1,4 +1,4 @@
-# proaudio — 2026-12-26 (Tokyo) — 11 items
+# proaudio — 2026-12-26 (Tokyo) — 16 items
 # kind | source | published | title | link
 
 - news | AV Watch | 2026-12-25 | 映画「Michael／マイケル」Prime Video独占配信開始 | https://av.watch.impress.co.jp/docs/news/2168155.html
@@ -9,6 +9,11 @@
 - news | FOH | 2026-12-25 | 1SOUND Launches the Sona Focus | https://fohonline.com/blogs/new-gear/1sound-launches-the-sona-focus/
 - news | Production Expert | 2026-12-25 | Merry Christmas 2026 - A Message From The Team | https://www.production-expert.com/production-expert-1/merry-christmas-2026-a-message-from-the-team
 - news | Sound On Sound | 2026-12-25 | Steinberg Cubasis 3.9 now available | https://www.soundonsound.com/news/steinberg-cubasis-39-now-available
+- news | Synthtopia | 2026-12-25 | Free Reverb Effect, Darwin’s Cat Shimmer | https://www.synthtopia.com/content/2026/12/25/free-reverb-effect-darwins-cat-shimmer/
+- news | Synthtopia | 2026-12-25 | Sinevibes Rerun v3 Adds Seven-Way Randomization To Its Audio Repeater | https://www.synthtopia.com/content/2026/12/25/sinevibes-rerun-v3-adds-seven-way-randomization-to-its-audio-repeater/
+- news | Synthtopia | 2026-12-25 | Audiofile Engineering SoundEdit 1.5 Adds AUv3 Plugin, Denoise & DAW Sync | https://www.synthtopia.com/content/2026/12/25/audiofile-engineering-soundedit-1-5-adds-auv3-plugin-denoise-daw-sync/
+- news | Synthtopia | 2026-12-25 | Stochos Turns The TrimUI Brick Into A Generative Music Instrument | https://www.synthtopia.com/content/2026/12/25/stochos-turns-the-trimui-brick-into-a-generative-music-instrument/
+- news | Synthtopia | 2026-12-25 | Focão Plugins Releases Four Free Audio Effects For Mac & Windows | https://www.synthtopia.com/content/2026/12/25/focao-plugins-releases-four-free-audio-effects-for-mac-windows/
 - news | サウンド＆レコーディング・マガジン | 2026-12-25 | ハンドヘルド・マイクの体験会「歌って、聴いて、比べてみよう！自分の声に合うマイクを見つける体験会」開催。2027年2月9日（火）下北沢で | https://www.snrec.jp/entry/news/PIT_mic-event
 - news | サウンド＆レコーディング・マガジン | 2026-12-25 | 「作曲は本質的に社会的な行為」──心理学で解きほぐすDTMerの孤独｜連載「挫折するDTMer、完成させるDTMer」第5話・前編 | https://www.snrec.jp/entry/ex/column/dtmer-ep5-part1
 - news | サウンド＆レコーディング・マガジン | 2026-12-25 | TASCAMのデジタル・ミキサーSonicviewシリーズに、4UラックマウントのSonicview Rack登場。音声ルーターとして使用可能、N-1マトリクスアプリも | https://www.snrec.jp/entry/2026/12/25/193000

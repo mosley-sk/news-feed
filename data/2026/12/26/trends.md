@@ -1,4 +1,4 @@
-# trends — 2026-12-26 (Tokyo) — 92 items
+# trends — 2026-12-26 (Tokyo) — 126 items
 # kind | source | published | title | link
 
 - news | GIGAZINE | 2026-12-25 | AIとたった5分間会話するだけで参加者の約3割が誤った思い込みを捨てるとの研究結果、人間の専門家を装うとさらに効果的 | https://gigazine.net/news/20261225-artificial-influence/
@@ -15,6 +15,7 @@
 - news | GIGAZINE | 2026-12-25 | ASUSのメモリ64GB搭載14型ビジネス向けノートPC「ASUS ExpertBook Ultra(B9406CAA)」レビュー | https://gigazine.net/news/20261225-asus-expertbook-ultra-b9406/
 - news | GIGAZINE | 2026-12-25 | 一般的な光学ドライブでCDや片面一層のDVD・Blu-rayの記録面に目に見える画像を焼き付けられる「Disc Image Studio」 | https://gigazine.net/news/20261225-disc-image-studio/
 - news | GIGAZINE | 2026-12-25 | 無料でWindowsのタスクバーのトレイにワイヤレスマウス・キーボード・ヘッドセット・コントローラーのバッテリー残量を表示できる「BatteryHub」 | https://gigazine.net/news/20261226-batteryhub/
+- news | GIGAZINE | 2026-12-25 | なぜクリスマスソングは頭から離れなくなるのか | https://gigazine.net/news/20261226-holiday-song-stuck-heads/
 - news | Google Trends Japan | 2026-12-25 | ゲオ 初 売り 2027 | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%B2%E3%82%AA+%E5%88%9D+%E5%A3%B2%E3%82%8A+2027&date=2026-12-26+2026-12-26
 - news | Google Trends Japan | 2026-12-25 | 競馬ラボ | https://trends.google.com/trends/explore?geo=JP&q=%E7%AB%B6%E9%A6%AC%E3%83%A9%E3%83%9C&date=2026-12-26+2026-12-26
 - news | Google Trends Japan | 2026-12-25 | シャドバ 最強 | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%B7%E3%83%A3%E3%83%89%E3%83%90+%E6%9C%80%E5%BC%B7&date=2026-12-26+2026-12-26
@@ -25,6 +26,16 @@
 - news | Google Trends Japan | 2026-12-25 | じゃああんたが作ってみろよ | https://trends.google.com/trends/explore?geo=JP&q=%E3%81%98%E3%82%83%E3%81%82%E3%81%82%E3%82%93%E3%81%9F%E3%81%8C%E4%BD%9C%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%8D%E3%82%88&date=2026-12-26+2026-12-26
 - news | Google Trends Japan | 2026-12-25 | ゆうちょ銀行 不正アクセス | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%86%E3%81%86%E3%81%A1%E3%82%87%E9%8A%80%E8%A1%8C+%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9&date=2026-12-26+2026-12-26
 - news | Google Trends Japan | 2026-12-25 | 細江純子 | https://trends.google.com/trends/explore?geo=JP&q=%E7%B4%B0%E6%B1%9F%E7%B4%94%E5%AD%90&date=2026-12-26+2026-12-26
+- news | Google Trends Japan | 2026-12-25 | 高橋克典 | https://trends.google.com/trends/explore?geo=JP&q=%E9%AB%98%E6%A9%8B%E5%85%8B%E5%85%B8&date=2026-12-26+2026-12-26
+- news | Google Trends Japan | 2026-12-25 | ブルーノ マーズ ライブ | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%96%E3%83%AB%E3%83%BC%E3%83%8E+%E3%83%9E%E3%83%BC%E3%82%BA+%E3%83%A9%E3%82%A4%E3%83%96&date=2026-12-26+2026-12-26
+- news | Google Trends Japan | 2026-12-25 | 停電 | https://trends.google.com/trends/explore?geo=JP&q=%E5%81%9C%E9%9B%BB&date=2026-12-26+2026-12-26
+- news | Google Trends Japan | 2026-12-25 | keirinグランプリ | https://trends.google.com/trends/explore?geo=JP&q=keirin%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%97%E3%83%AA&date=2026-12-26+2026-12-26
+- news | Google Trends Japan | 2026-12-25 | 佐藤龍之介 | https://trends.google.com/trends/explore?geo=JP&q=%E4%BD%90%E8%97%A4%E9%BE%8D%E4%B9%8B%E4%BB%8B&date=2026-12-26+2026-12-26
+- news | Google Trends Japan | 2026-12-25 | 高校ラグビー | https://trends.google.com/trends/explore?geo=JP&q=%E9%AB%98%E6%A0%A1%E3%83%A9%E3%82%B0%E3%83%93%E3%83%BC&date=2026-12-26+2026-12-26
+- news | Google Trends Japan | 2026-12-25 | 錦戸亮 | https://trends.google.com/trends/explore?geo=JP&q=%E9%8C%A6%E6%88%B8%E4%BA%AE&date=2026-12-26+2026-12-26
+- news | Google Trends Japan | 2026-12-25 | 宇野千代 東郷青児 | https://trends.google.com/trends/explore?geo=JP&q=%E5%AE%87%E9%87%8E%E5%8D%83%E4%BB%A3+%E6%9D%B1%E9%83%B7%E9%9D%92%E5%85%90&date=2026-12-26+2026-12-26
+- news | Google Trends Japan | 2026-12-25 | 大東駿介 | https://trends.google.com/trends/explore?geo=JP&q=%E5%A4%A7%E6%9D%B1%E9%A7%BF%E4%BB%8B&date=2026-12-26+2026-12-26
+- news | Google Trends Japan | 2026-12-25 | アーセナルfc | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%A2%E3%83%BC%E3%82%BB%E3%83%8A%E3%83%ABfc&date=2026-12-26+2026-12-26
 - news | Google Trends US | 2026-12-25 | josh jacobs | https://trends.google.com/trends/explore?geo=US&q=josh+jacobs&date=2026-12-26+2026-12-26
 - news | Google Trends US | 2026-12-25 | wemby injury | https://trends.google.com/trends/explore?geo=US&q=wemby+injury&date=2026-12-26+2026-12-26
 - news | Google Trends US | 2026-12-25 | easter 2027 | https://trends.google.com/trends/explore?geo=US&q=easter+2027&date=2026-12-26+2026-12-26
@@ -35,6 +46,16 @@
 - news | Google Trends US | 2026-12-25 | greta gerwig | https://trends.google.com/trends/explore?geo=US&q=greta+gerwig&date=2026-12-26+2026-12-26
 - news | Google Trends US | 2026-12-25 | ben stiller | https://trends.google.com/trends/explore?geo=US&q=ben+stiller&date=2026-12-26+2026-12-26
 - news | Google Trends US | 2026-12-25 | jaylon johnson | https://trends.google.com/trends/explore?geo=US&q=jaylon+johnson&date=2026-12-26+2026-12-26
+- news | Google Trends US | 2026-12-25 | lakers | https://trends.google.com/trends/explore?geo=US&q=lakers&date=2026-12-26+2026-12-26
+- news | Google Trends US | 2026-12-25 | aus vs nz | https://trends.google.com/trends/explore?geo=US&q=aus+vs+nz&date=2026-12-26+2026-12-26
+- news | Google Trends US | 2026-12-25 | reston hospital center | https://trends.google.com/trends/explore?geo=US&q=reston+hospital+center&date=2026-12-26+2026-12-26
+- news | Google Trends US | 2026-12-25 | pokemon winds and waves gameplay | https://trends.google.com/trends/explore?geo=US&q=pokemon+winds+and+waves+gameplay&date=2026-12-26+2026-12-26
+- news | Google Trends US | 2026-12-25 | sixers game | https://trends.google.com/trends/explore?geo=US&q=sixers+game&date=2026-12-26+2026-12-26
+- news | Google Trends US | 2026-12-25 | nba all star voting | https://trends.google.com/trends/explore?geo=US&q=nba+all+star+voting&date=2026-12-26+2026-12-26
+- news | Google Trends US | 2026-12-25 | sixers score | https://trends.google.com/trends/explore?geo=US&q=sixers+score&date=2026-12-26+2026-12-26
+- news | Google Trends US | 2026-12-25 | adem bona | https://trends.google.com/trends/explore?geo=US&q=adem+bona&date=2026-12-26+2026-12-26
+- news | Google Trends US | 2026-12-25 | kevin hart | https://trends.google.com/trends/explore?geo=US&q=kevin+hart&date=2026-12-26+2026-12-26
+- news | Google Trends US | 2026-12-25 | jake laravia | https://trends.google.com/trends/explore?geo=US&q=jake+laravia&date=2026-12-26+2026-12-26
 - news | Hypebeast | 2026-12-25 | Nike Goes Heavy on "Challenge Red" for the Air Max Plus | https://hypebeast.com/2026/12/nike-air-max-plus-challenge-red-black-dm0032-047-official-look-release-info
 - news | Hypebeast | 2026-12-25 | M. Night Shyamalan Sets Next Blockbuster Event Film at Warner Bros. for September 2028 | https://hypebeast.com/2026/12/m-night-shyamalan-sets-next-blockbuster-film-warner-bros-september-2028-release-date-news
 - news | Hypebeast | 2026-12-25 | The Breakup of a Lifetime: What’s Next for Kevin Durant After His Sudden Nike Split? | https://hypebeast.com/2026/12/breakup-of-a-lifetime-whats-next-for-kevin-durant-after-his-sudden-nike-split-feature
@@ -49,7 +70,10 @@
 - news | Hypebeast | 2026-12-25 | Wham! Make UK Chart History With a Third Christmas No. 1 for “Last Christmas” | https://hypebeast.com/2026/12/wham-last-christmas-third-uk-christmas-number-one-record
 - news | Hypebeast | 2026-12-25 | Naoto Fukasawa’s INFOBAR Returns After Eight Years, This Time Without a Browser | https://hypebeast.com/2026/12/naoto-fukasawa-kddi-infobar-zero-japan-release-price
 - news | Hypebeast | 2026-12-25 | Robert Downey Jr. Puts Three Peter Parkers on Doctor Doom’s Christmas List | https://hypebeast.com/2026/12/robert-downey-jr-doctor-doom-christmas-list-three-spider-men
+- news | Hypebeast | 2026-12-25 | Ken Carson and Playboi Carti Reunite for the “deaf note” Video | https://hypebeast.com/2026/12/ken-carson-playboi-carti-deaf-note-music-video-gunner-stahl
+- news | Hypebeast | 2026-12-25 | Gandalf, Aragorn and Legolas Are Coming to ‘Fortnite’ | https://hypebeast.com/2026/12/fortnite-the-lord-of-the-rings-gandalf-aragorn-legolas-outfits-trailer
 - news | Kotaku | 2026-12-25 | Lego Racers Receives Brand New Tracks Nearly 30 Years After Release | https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486
+- news | Kotaku | 2026-12-25 | Robert Eggers’ Werwulf Is An Engaging, Uncompromising Contest Between Grotesqueries | https://kotaku.com/robert-eggers-werwulf-is-an-engaging-uncompromising-contest-between-grotesqueries-2001013492
 - news | Memebase | 2026-12-25 | ‘I smell snow’: Snowy Memes for All People Missing a White Christmas | https://cheezburger.com/47759365/i-smell-snow-snowy-memes-for-all-people-missing-a-white-christmas
 - news | Memebase | 2026-12-25 | 'You want ur present now?': 25+ Gift Memes Waiting to Be Unwrapped on Christmas Morning | https://cheezburger.com/47761925/you-want-ur-present-now-25-gift-memes-waiting-to-be-unwrapped-on-christmas-morning
 - news | Memebase | 2026-12-25 | ‘Nicky Hilton is Saving The Earth by Wearing Vintage Chanel’: 21 Fashion Memes for People Looking to Spend Their Christmas Bonus on Clothing | https://cheezburger.com/47702533/nicky-hilton-is-saving-the-earth-by-wearing-vintage-chanel-21-fashion-memes-for-people-looking-to
@@ -57,6 +81,9 @@
 - news | Memebase | 2026-12-25 | A Leftover Plate of Hilarious Cooking Memes for Amateur Chefs (December 25, 2026) | https://cheezburger.com/47772677/a-leftover-plate-of-hilarious-cooking-memes-for-amateur-chefs-december-25-2026
 - news | Memebase | 2026-12-25 | 25 Last Christmas Memes to Unwrap Before the Holiday Season Comes to an End | https://cheezburger.com/47783685/25-last-christmas-memes-to-unwrap-before-the-holiday-season-comes-to-an-end
 - news | Memebase | 2026-12-25 | 23 Family Memes for Grown Adults Still Sitting at the Kids' Table at Christmas Dinner | https://cheezburger.com/47779333/23-family-memes-for-grown-adults-still-sitting-at-the-kids-table-at-christmas-dinner
+- news | Memebase | 2026-12-25 | The Best Relationship Memes of The Week (December 25, 2026) | https://cheezburger.com/47780357/the-best-relationship-memes-of-the-week-december-25-2026
+- news | Memebase | 2026-12-25 | 22 Breathtaking Pictures of Abandoned Places Reclaimed by Nature (December 25, 2026) | https://cheezburger.com/47789061/22-breathtaking-pictures-of-abandoned-places-reclaimed-by-nature-december-25-2026
+- news | Memebase | 2026-12-25 | Romantically Ridiculous: Internet Shares Some of the Weirdest and Funniest Nicknames Couples Have for Each Other | https://cheezburger.com/47789573/romantically-ridiculous-internet-shares-some-of-the-weirdest-and-funniest-nicknames-couples-have-for
 - news | Real Sound | 2026-12-25 | 『ツタロックフェス2027』第2弾出演アーティストにArakezuri、ねぐせ。、Cloudy、CLAN QUEENら8組 | https://realsound.jp/2026/12/post-2628397.html
 - news | Real Sound | 2026-12-25 | 霜降り明星 せいや、“石川晟也”としても大証明するエンターテイナーとしての矜恃 『イニミニレカピカ』独占レポート | https://realsound.jp/2026/12/post-2627881.html
 - news | Real Sound | 2026-12-25 | MISIA、ビッグバンドオーケストラツアー追加公演として日本武道館公演開催 高校吹奏楽部の出演も | https://realsound.jp/2026/12/post-2629212.html
@@ -87,9 +114,16 @@
 - news | Togetter | 2026-12-25 | 「男の娘デリヘル」女性が呼んだらどうなるの？→女性が利用できない理由に、法の抜け穴があった | https://togetter.com/li/2789564
 - news | Togetter | 2026-12-25 | ガラス作家・岡田多恵先生の作品は中国で投機対象となっており日本橋三越の個展での転売ヤーとスタッフの攻防が熾烈を極めている…もはや転売対策のお手本にしたいレベル | https://togetter.com/li/2789490
 - news | Togetter | 2026-12-25 | 病院で要注意の患者のカルテに『★』をつける習慣があるところあるんだけど、今日星5個ついてる人来てカルテ二度見した「SSRじゃん」 | https://togetter.com/li/2789630
+- news | Togetter | 2026-12-25 | タモリの突然のミュージックステーション卒業発表に「Mステの象徴が」と寂しがる声…後任はテレ朝アナふたりになるが「くさなぎ」と聞いて草彅剛と勘違いするヒトも | https://togetter.com/li/2789638
+- news | Togetter | 2026-12-25 | 弊社、始業5分前からのラジオ体操を労基に密告した奴がいたらしく、10万くらい貰えて草→まだまだ残っている始業前の強制参加業務の話 | https://togetter.com/li/2789653
 - news | Togetter | 2026-12-25 | 客「ソースコードというのは何文字あるんですか？」エンジニア「20万字くらいですかね」客「うちのライター単価は0.5%/文字なので、このシステムの適正価格は10万円ですね」 | https://togetter.com/li/2789654
+- news | Togetter | 2026-12-25 | サンタの存在を疑いはじめた小学4年生の娘が朝を迎えた時に「実はiPadで隠し撮りしててん」と言い出して焦った話…誤魔化しのアドバイスが集まるが映像が不鮮明でバレず | https://togetter.com/li/2789675
+- news | Togetter | 2026-12-25 | スーパーで157グラム表記で売られているトマホークステーキかTボーンステーキかわからない肉がどう見ても大きかった話…詐欺が成立する可能性もあるので注意 | https://togetter.com/li/2789687
+- news | Togetter | 2026-12-25 | 子供が給食で楽しみにしていたクリスマスケーキ、「5分ルール」という勝手なルールのせいで食べられず、それを子供に処分させたのは酷では？→教師の問題？食品ロスでは？ | https://togetter.com/li/2789701
+- news | Togetter | 2026-12-25 | 会社の忘年会の幹事を担当、余ったお金を貰ったら横領扱いで「諭旨退職」という形に…どうやら決め手になったのは勤務時間中のYouTube閲覧だった模様→状況を整理してみた | https://togetter.com/li/2789710
 - news | オモコロ | 2026-12-25 | 【大好物】これなら無限に食えると豪語するやつらが集まった！無限食いダービーーーーーーーーーーーーーーー！！！！！！！！！ | https://omocoro.jp/video/604023/
 - news | オモコロ | 2026-12-25 | 【ほかおに限定】プレゼントキャンペーンのお知らせ【12月分】 | https://omocoro.jp/onigiri/kiji/603952/
 - news | オモコロ | 2026-12-25 | 【344】ラジオ・モンゴルナイトフィーバー 「キャンプ場でコーヒーを飲もうや」 | https://omocoro.jp/radio/604122/
 - news | ロケットニュース24 | 2026-12-25 | ポテトに食用色素を入れるとおいしくなる？ 店員さんに勧められ、僕は「色あり」で頼んでみた【カンバ通信：第569回】 | https://rocketnews24.com/2026/12/25/2882427/
 - news | ロケットニュース24 | 2026-12-25 | 【4コマ】魔王軍はホワイト企業 2214話目「年末の城下町⑭」 | https://rocketnews24.com/2026/12/25/2885554/
+- news | ロケットニュース24 | 2026-12-25 | コレをお納めください！ サプライズで渡す隣りの男子！ 隣りの席の子の様子がおかしい第89回「これから…」 | https://rocketnews24.com/2026/12/26/2878008/

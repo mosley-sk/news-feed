@@ -1,4 +1,4 @@
-# debate — 2026-12-26 (Tokyo) — 24 items
+# debate — 2026-12-26 (Tokyo) — 26 items
 # kind | source | published | title | link
 
 - news | Jacobin | 2026-12-25 | Christmas Is a Rebuke to Capitalism | https://jacobin.com/2026/12/christmas-capitalism-meaning-family-friends
@@ -8,6 +8,7 @@
 - news | Mother Jones via Google News | 2026-12-25 | Hero of 2026: Olivia Rodrigo - Mother Jones | https://news.google.com/rss/articles/CBMifkFVX3lxTE84WE1SUTUwLW5HRl9BVVZtY2c4ZUhUVTJlTi1VdEJpYVJYSGVjMkpUQ0Z2NDZMMC1fNlVyN3R4Wm1kSWFVVzBobTR2WWRreXVIWmNTWS1YanF5SURfdnBxR3hUTjZ5WGt4RFQtY3hBQ1Z5Q1hRYVNmc0cySndKdw?oc=5
 - news | Mother Jones via Google News | 2026-12-25 | Monster of 2026: Spineless Celebs - Mother Jones | https://news.google.com/rss/articles/CBMipwFBVV95cUxOckItMVYyMXZGOWRERU9SQUxHNjJWREdMNzBidXNCbFRrWFlFZ24xaFNMRWw0eWNqZUtIV2lacWtaa0hnRXVDX2Fxd05MQXd2VzFlTU5uemgwN2I3OVlCcnhqTnpQUDJ5NXJLN2ZDdUctOFFaVlVjY1Nkc3BDa2NRdXBpTFAxSTk2OWlJaEtEOU1WYVpIbWVzdTRTbzdUYWVoakdxOVdMYw?oc=5
 - news | Mother Jones via Google News | 2026-12-25 | How This Monster El Niño Is Scrambling the Animal Kingdom - Mother Jones | https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ0poazIweWpxaUpBbXBURktuekRKTEN5cGJuajdHR3BZSVBFMHFpRWgzLUlWYzFMejVFazdvNm9DSHpFa3BIUzZqeGNMSmFkSjhINHFaaVktZ1ZhUWg1cmxYWGdRWU9RaGY1RjNFaDNGdmpESWhwSFROejRqZk1idXdhX1M5WWg2dTIwekczclpBdXpDdnE2OUtDeXozT1huOV9tekdidGlDQQ?oc=5
+- news | National Review via Google News | 2026-12-23 | New Poll Shows Recent Gains in Pro-Life Sentiment - National Review | https://news.google.com/rss/articles/CBMikAFBVV95cUxNSEQ0YUtxN1Y0RUcxUjk3QnBfNkp0d1hxLU1pMmVwdUdTeWE0MGtRcXZhTlNadHZyd21PaEttOGh4cG8wNmszVE93cUZXTU9IYTE5NjhDMElXdWh2YUxnOWJzd09zQWxGU3BlLUUwZDhua0czZVZENG9kRV9oenRmQXhjVGpYVnFkc3NPNERaZTI?oc=5
 - news | National Review via Google News | 2026-12-24 | Scrooge’s Vice Wasn’t Money, It Was the Love of Money - National Review | https://news.google.com/rss/articles/CBMilAFBVV95cUxPMGJmMnlwWXNBMEdGYV9WRHB2cE5vblYwN1FIUTFod2ZwMmg5cUJwbFM3MjZRYXdGdk1fU3BvaEJPOU1vRWZQWEZlZVl6WUNYV2pKREJMdDlTc0swVVhRMC1PdUlDelZzUEduSzFud0o5RVVBUTUxdWhVUVQ3Z3ZGS0h2X2E1allNY09VcHZCRTZKSEo5?oc=5
 - news | National Review via Google News | 2026-12-25 | The True Meaning of Christmas and the Power of the Incarnation - National Review | https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ENllfeEJQakRkMlB2U3FYakJTUjJ0SDdoS012aE52aFhDdlV2WkFPclJXZlh6QnhhVHpxRXVCclRxVVBjTXR4blh5alJtTm5HY1ZraTVtOXYtSnZ3UGJ3?oc=5
 - news | National Review via Google News | 2026-12-25 | The Light Still Shines: Hope in the Christmas Story - National Review | https://news.google.com/rss/articles/CBMinwFBVV95cUxOZVh3dk5yLUF2YWdQMWlUWVFxUFJuZTd6RE9CY0dBVzhhYlEyNm1pUUs2SlNFaFppQkxNSlZLQ09pUjNCY0pCRVdFTXVRT3V2Zk1SbFZTbFQ0U1N6SFZCRzVMYmk3em9uNnNUeWNra09xd2xRcDRtUDg5V3RzSXg4cFIyM2JlMDV4cm1GcjVLcWpTbVFCSE9XTG5mU2tmQjg?oc=5
@@ -18,6 +19,7 @@
 - news | Reason | 2026-12-25 | Ban on Chinese Cars Is Driven by Protectionism, Not National Security | https://reason.com/2026/12/25/ban-on-chinese-cars-is-driven-by-protectionism-not-national-security/
 - news | The Free Press | 2026-12-25 | Ross Douthat: Have Yourself a Very Human Christmas | https://www.thefp.com/p/ross-douthat-have-yourself-a-very
 - news | The Nation | 2026-12-25 | Jesus Was a Refugee | https://www.thenation.com/article/politics/jesus-was-a-refugee-2/
+- news | The Nation | 2026-12-25 | Lives We Lost, 2026 | https://www.thenation.com/article/politics/lives-we-lost-2026/
 - news | The New Republic | 2026-12-25 | How Pope Leo XIV Filled the Vacuum of Moral Authority | https://newrepublic.com/article/219341/pope-leo-xiv-citizen-year
 - news | The New Republic | 2026-12-25 | Middle-Earth is Everywhere | https://newrepublic.com/article/219070/tolkien-politics-middle-earth-everywhere
 - news | The New Republic | 2026-12-25 | Failed Media Mastermind of the Year: Bari Weiss | https://newrepublic.com/article/219045/bari-weiss-cbs-news-failed-media-mastermind

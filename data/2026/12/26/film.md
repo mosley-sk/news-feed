@@ -1,10 +1,13 @@
-# film — 2026-12-26 (Tokyo) — 18 items
+# film — 2026-12-26 (Tokyo) — 29 items
 # kind | source | published | title | link
 
 - news | IndieWire | 2026-12-25 | ‘The Other Bennet Sister’ Christmas Special Review: A True Treat, Just in Time for the Holidays | https://www.indiewire.com/criticism/shows/the-other-bennet-sister-christmas-special-review-3-episodes-1235237834/
 - news | IndieWire | 2026-12-25 | ‘Coward’ Review: Lukas Dhont’s Study of the Gay Yearning Between Beautiful WWI Soldiers Is His Best Film Yet | https://www.indiewire.com/criticism/movies/coward-review-lukas-dhont-1235195618/
 - news | IndieWire | 2026-12-25 | Box Office: ‘Jumanji: Open World’ Earns $5.6 Million in Previews, Robert Eggers’ ‘Werwulf’ Grosses $2.3 Million | https://www.indiewire.com/news/box-office/box-office-jumanji-open-world-previews-robert-eggers-werwulf-1235239430/
 - news | IndieWire | 2026-12-25 | ‘Artificial’ Review: Luca Guadagnino’s Dark and Campy Tech Comedy Shows Just How Stupid the Road to Smarter AI Has Already Been | https://www.indiewire.com/criticism/movies/artificial-movie-review-andrew-garfield-1235220348/
+- news | IndieWire | 2026-12-25 | ‘Harry Potter’ Review: HBO’s Sluggish Adaptation Is the Content Makeover This Worn-Out Franchise Deserves | https://www.indiewire.com/criticism/shows/harry-potter-review-hbo-series-d-rating-1235238722/
+- news | IndieWire | 2026-12-25 | How Far Will ‘Avengers: Doomsday’ Drop at the Christmas Box Office? | https://www.indiewire.com/features/podcast/how-far-will-avengers-doomsday-drop-christmas-box-office-1235239451/
+- news | IndieWire | 2026-12-25 | ‘King’ Review: Siddharth Anand Once Again Delivers on Nonstop Action-Slop | https://www.indiewire.com/criticism/movies/siddharth-anand-king-review-nonstop-action-slop-1235239454/
 - news | RogerEbert.com reviews | 2026-12-24 | The Final Season of Netflix’s “Emily in Paris” is The Fondest of Farewells | https://www.rogerebert.com/streaming/emily-in-paris-season-6-netflix-tv-review-2026
 - news | The Hollywood Reporter | 2026-12-25 | What Happened When Jalen Brunson Met Quinta Brunson | https://www.hollywoodreporter.com/business/business-news/jalen-brunson-quinta-brunson-chase-freedom-ad-debut-1236782416/
 - news | The Hollywood Reporter | 2026-12-25 | NBA on Christmas Day: Celebrities Courtside Throughout the Years | https://www.hollywoodreporter.com/lists/nba-christmas-day-celebrities-courtside/
@@ -12,6 +15,10 @@
 - news | The Hollywood Reporter | 2026-12-25 | Green and Mean 60 Years On: How Dr. Seuss’ Animated Grinch Special Stole a Holiday and Hearts | https://www.hollywoodreporter.com/tv/tv-features/how-the-grinch-stole-christmas-tv-special-60th-anniversary-1236781434/
 - news | The Hollywood Reporter | 2026-12-25 | Scott Eastwood Speaks Out After Father Clint Eastwood’s Death, Says “Family Can Feel” the “Love and Support” | https://www.hollywoodreporter.com/movies/movie-news/scott-eastwood-pays-tribute-father-clint-eastwood-death-1236782815/
 - news | The Hollywood Reporter | 2026-12-25 | Netflix Drops Christmas Day Look at ‘Bridgerton’ Season 5, Announces Premiere Date | https://www.hollywoodreporter.com/tv/tv-news/netflix-bridgerton-first-look-season-five-1236783922/
+- news | The Hollywood Reporter | 2026-12-25 | ‘Doomsday’ Conquers Second-Best Christmas Eve With $24M as ‘Jumanji’ Unboxes $5M in Previews | https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-christmas-jumanji-werwulf-1236783945/
+- news | The Hollywood Reporter | 2026-12-25 | Savannah Guthrie Honors Missing Mom Nancy Guthrie on Christmas Eve: “A Hole in Our Hearts That Will Never Be Filled” | https://www.hollywoodreporter.com/news/general-news/savannah-guthrie-christmas-eve-nancy-guthrie-tribute-1236783970/
+- news | The Hollywood Reporter | 2026-12-25 | Trump Touts ‘Home Alone 2’ Cameo as Macaulay Culkin Reveals What Happened On Set | https://www.hollywoodreporter.com/movies/movie-news/donald-trump-home-alone-2-cameo-macaulay-culkin-on-set-1236783968/
+- news | The Hollywood Reporter | 2026-12-25 | Russell Brand’s Company Could Be Dissolved Within Weeks | https://www.hollywoodreporter.com/news/general-news/russell-brand-company-dissolved-1236783978/
 - news | Variety | 2026-12-25 | ‘One-Punch Man’ Season 3 Part 2 Lands at Crunchyroll, Disney+, Hulu and Netflix as Viz Media Unveils International Streaming Plans (EXCLUSIVE) | https://variety.com/2026/tv/news/one-punch-man-season-3-part-2-streaming-homes-outside-japan-1236984228/
 - news | Variety | 2026-12-25 | ‘Harry Potter’ Premiere Adds Flashback to Voldemort Killing Harry’s Parents, Ron and Hermione’s Home Lives and More New Scenes | https://variety.com/2026/tv/news/harry-potter-premiere-voldemort-flashback-hermione-parents-1236983042/
 - news | Variety | 2026-12-25 | ‘Bridgerton’ Season 5 First Look: Francesca and Michaela’s Love Story Gets May Release Date, All Episodes Dropping at Once | https://variety.com/2026/tv/news/bridgerton-season-5-first-look-photos-may-release-date-francesca-1236982876/
@@ -19,3 +26,7 @@
 - news | Variety | 2026-12-25 | ‘Harry Potter’ Review: HBO Delivers a Whimsical, Magical Reentry Into the Wizarding World | https://variety.com/2026/tv/reviews/harry-potter-review-hbo-1236983071/
 - news | Variety | 2026-12-25 | Trump Tells Troops He Prefers ‘Home Alone 2’ to the Original Because ‘I’m in It’ | https://variety.com/2026/film/news/trump-favorite-christmas-movie-home-alone-2-1236984431/
 - news | Variety | 2026-12-25 | Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews | https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/
+- news | Variety | 2026-12-25 | ‘Harry Potter’ Star Nick Frost on Reimagining Hagrid, His 7’5” Body Double and Finding the Right ‘You’re a Wizard, Harry’ Delivery | https://variety.com/2026/tv/news/nick-frost-harry-potter-hagrid-body-double-youre-a-wizard-1236981679/
+- news | Variety | 2026-12-25 | Rick Du Brow, Longtime TV Columnist for UPI, Los Angeles Herald-Examiner and L.A. Times, Dies at 94 | https://variety.com/2026/tv/news/rick-du-brow-dead-tv-columnist-upi-la-times-herald-examiner-1236984437/
+- news | Variety | 2026-12-25 | J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’ | https://variety.com/2026/tv/news/j-k-rowling-harry-potter-series-this-time-we-did-it-right-1236984474/
+- news | Variety | 2026-12-25 | Savannah Guthrie Remembers Her Mother in Christmas Eve Message: ‘A Hole in Our Hearts That Will Never Be Filled’ | https://variety.com/2026/tv/news/savannah-guthrie-nancy-christmas-eve-message-hole-hearts-1236984473/
