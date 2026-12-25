@@ -1,4 +1,4 @@
-# world — 2026-12-26 (Tokyo) — 64 items
+# world — 2026-12-26 (Tokyo) — 77 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-25 | Israel finds its military most likely killed captive soldier in Gaza | https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss
@@ -25,13 +25,23 @@
 - news | Al Jazeera | 2026-12-25 | Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau | https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss
 - news | Al Jazeera | 2026-12-25 | Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base | https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss
 - news | Al Jazeera | 2026-12-25 | Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration | https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Israeli strikes leave widespread destruction across Gaza | https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Pakistan shuts Al Jazeera bureau in Islamabad | https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | As Trump again threatens Iran, what are the war’s prospects in 2027? | https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Ukrainians fear renewed attacks as Christmas ceasefire ends | https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Christmas gifts bring cheer to children with Ebola in DR Congo | https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | UK homeless remain on streets despite PM’s festive pledge | https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Analyst criticises closure of Al Jazeera in Pakistan | https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Iran threatens US AI infrastructure if war resumes. What is at stake? | https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss
 - news | BBC World | 2026-12-24 | DR Congo floods kill at least 115 in Kinshasa | https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-25 | Why the world's seemingly unshakeable powers may be more fragile than they look | https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-25 | The Nairobi roundabout home to 50 churches | https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-25 | China warns of global economic chaos over US chip law | https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-25 | Why are tensions high between the US and Cuba right now? | https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-25 | Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing | https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-25 | South African influencer Sbahle Mpisane, 33, found dead in Johannesburg | https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-25 | US storms leave over 200,000 without power and travel disrupted on Christmas Day | https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-25 | Christmas truce between Russia and Ukraine ends with no reports of major strikes | https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-25 | Georgia's surrogacy industry is booming, but at what cost? | https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-25 | Iran: Victims without justice one year after protests | https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-25 | Bangladesh braces for possible return of ex-PM Sheikh Hasina | https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-rdf
@@ -49,6 +59,9 @@
 - news | France 24 | 2026-12-25 | Myanmar: Tense Christmas in Karen region | https://www.france24.com/en/myanmar-tense-christmas-in-karen-region
 - news | France 24 | 2026-12-25 | Ex-PM Hasina plans to enter Bangladesh | https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh
 - news | France 24 | 2026-12-25 | King Charles III says technology must not 'eclipse' humanity in annual Christmas message | https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message
+- news | France 24 | 2026-12-25 | Peru's mudslide death toll rises to more than 70, with scores still missing | https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains
+- news | France 24 | 2026-12-25 | French superstar Wembanyama scores 41 to blast Spurs past Knicks in NBA Finals rematch | https://www.france24.com/en/sport/20261225-french-superstar-wembanyama-scores-41-blast-spurs-past-knicks-christmas-nba-finals-rematch
+- news | France 24 | 2026-12-25 | Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban | https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban
 - news | NPR World | 2026-12-25 | Trump says he will sign a bill curbing China's access to advanced U.S. computing chips | https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips
 - news | NPR World | 2026-12-25 | Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message | https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message
 - news | New York Times World | 2026-12-25 | Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’ | https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html

@@ -1,4 +1,4 @@
-# tech — 2026-12-26 (Tokyo) — 29 items
+# tech — 2026-12-26 (Tokyo) — 34 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-25 | Christmas Open Thread: What Is Your Family Using AI For? | https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/
@@ -10,6 +10,9 @@
 - news | Hacker News (200+ points) | 2026-12-25 | The Grug Brained Developer (2022) | https://grugbrain.dev/
 - news | Hacker News (200+ points) | 2026-12-25 | Coinbase Hack – $80M+ Stolen | https://crypto.news/coinbase-confirms-corporate-funds-theft/
 - news | Hacker News (200+ points) | 2026-12-25 | Found a backdoor on my NixOS laptop | https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793
+- news | Hacker News (200+ points) | 2026-12-25 | Ask HN: Does Anthropic use opted-out Claude traces to build RL environments? | https://news.ycombinator.com/item?id=51050528
+- news | Hacker News (200+ points) | 2026-12-25 | Inference Cooperative | https://docs.inference.coop/
+- news | Hacker News (200+ points) | 2026-12-25 | Freenet 1.0 | https://freenet.org/about/news/freenet-1-0/
 - news | MIT Technology Review | 2026-12-25 | Tiny trackers are unlocking the lives of insects | https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/
 - blog | Simon Willison | 2026-12-25 | How I build and release Datasette plugins (Datasette Advent Day 25) | https://simonwillison.net/2026/Dec/25/building-datasette-plugins/
 - blog | Simon Willison | 2026-12-25 | Pelican brass band Christmas carols | https://simonwillison.net/2026/Dec/25/pelican-brass-band/
@@ -22,6 +25,8 @@
 - news | Techmeme | 2026-12-25 | Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (Rafe Rosner-Uddin/Financial Times) | https://www.techmeme.com/261225/p10#a261225p10
 - news | Techmeme | 2026-12-25 | China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years (Financial Times) | https://www.techmeme.com/261225/p11#a261225p11
 - news | Techmeme | 2026-12-25 | Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (Lawrence Abrams/BleepingComputer) | https://www.techmeme.com/261225/p12#a261225p12
+- news | Techmeme | 2026-12-25 | New US chip export controls could delay Xi Jinping's strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion (Noah Smith/Noahpinion) | https://www.techmeme.com/261225/p13#a261225p13
+- news | Techmeme | 2026-12-25 | A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703) | https://www.techmeme.com/261225/p14#a261225p14
 - news | The Verge | 2026-12-25 | Jensen Huang and the dark side of the founder myth | https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth
 - news | The Verge | 2026-12-25 | Volkswagen is the canary in China’s automotive coal mine | https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning
 - news | The Verge | 2026-12-25 | I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good | https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni
