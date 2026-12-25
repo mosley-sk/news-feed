@@ -24,6 +24,7 @@ ROOT = Path(__file__).resolve().parent.parent
 JST = timezone(timedelta(hours=9))
 NOW = datetime.now(timezone.utc)
 HOURS = 24
+PUBLICATION_HOURS = 72
 SUMMARY_LONG = 400   # summary length for the top stories in each section
 SUMMARY_SHORT = 160  # for the rest
 LONG_PER_SECTION = 5
@@ -38,6 +39,35 @@ STOP = set("""a an the and or but of to in on at for from by with as is are was 
 this that these those it its into over after before about than then new says said say will would
 can could may might more most how why what when who which where amid via vs not no up out just
 first year years week day days time report reports study finds""".split())
+
+
+def instant(value, *, allow_naive=False):
+    """Normalize ISO dates; publication date-only values use midnight UTC."""
+    try:
+        dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            return dt.replace(tzinfo=timezone.utc) if allow_naive else None
+        return dt.astimezone(timezone.utc)
+    except (AttributeError, TypeError, ValueError, OverflowError):
+        return None
+
+
+def candidate_eligible(item, now):
+    """Keep the rolling discovery window and reject old newly ingested articles."""
+    if item.get("feed") == "moj-exams":
+        return False
+    observed = instant(item.get("firstSeen"))
+    if observed is None or not now - timedelta(hours=HOURS) <= observed <= now:
+        return False
+    published = instant(item.get("published"), allow_naive=True) or observed
+    return published >= now - timedelta(hours=PUBLICATION_HOURS)
+
+
+def official_bonus(item):
+    """Routine Ministry/ISA notices retain official provenance but no automatic bonus."""
+    feed = item.get("feed") or ""
+    return (item.get("kind") == "official"
+            and feed != "isa-gn" and not feed.startswith("moj-"))
 
 
 def day_dir(d):
@@ -97,10 +127,9 @@ def main() -> int:
     mutes = [m.lower() for m in cfg.get("mute", [])]
 
     today = NOW.astimezone(JST).date()
-    cutoff = (NOW - timedelta(hours=HOURS)).isoformat()
     items = [it for d in (today, today - timedelta(days=1))
              for it in read_jsonl(day_dir(d) / "items.jsonl")
-             if it.get("section") in QUOTA and it.get("firstSeen", "") >= cutoff]
+             if it.get("section") in QUOTA and candidate_eligible(it, NOW)]
     total = len(items)
     items = [it for it in items if not any(m in it["title"].lower() for m in mutes)]
 
@@ -137,7 +166,7 @@ def main() -> int:
         if under_radar:
             score = max(RESEARCH_BASE[it["kind"]] for it in research)
         else:
-            score = 1.0 + 1.5 * (len(news_sources) - 1) + (1.0 if "official" in kinds else 0.0)
+            score = 1.0 + 1.5 * (len(news_sources) - 1) + (1.0 if any(official_bonus(it) for it in its) else 0.0)
             if research:
                 score += 1.0  # a story with a paper behind it
         text = " ".join(it["title"] + " " + (it.get("summary") or "") for it in its)
@@ -155,7 +184,7 @@ def main() -> int:
         by_section[s["section"]].append(s)
 
     out = [f"# Candidates — {today:%Y-%m-%d} (Tokyo) — last {HOURS}h",
-           f"# {total} items collected, {len(items)} after mutes, {len(clusters)} distinct stories; "
+           f"# {total} eligible items, {len(items)} after mutes, {len(clusters)} distinct stories; "
            f"top stories per section below.",
            "# Line: score | kinds | n sources: names | published | title | link",
            "# '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.",

@@ -7,8 +7,10 @@ on:
     paths:
       - feeds.yaml
       - scripts/collect.py
+      - scripts/rank.py
+      - scripts/editorial.py
       - scripts/validate_feeds.py
-      - tests/test_freshness.py
+      - 'tests/**'
       - .github/workflows/validate-feeds.yml
 
 permissions:

@@ -5,29 +5,19 @@ from collections import Counter, defaultdict
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from rank import tokens, read_jsonl, SIM
+from rank import tokens, read_jsonl, SIM, instant, candidate_eligible, official_bonus
 
 ROOT = Path(__file__).resolve().parent.parent
 JST = timezone(timedelta(hours=9))
 QUOTAS = {"world": 18, "japan": 15, "markets": 12, "tech": 16, "music": 10,
           "audio": 6, "science": 5, "health": 3, "energy": 3, "space": 3,
           "culture": 3, "film": 2, "physics": 2, "materials": 2, "biology": 2, "other": 2}
-PRIMARY = {"official", "journal", "institute"}
+PRIMARY = {"journal", "institute"}
 ORDER = {"official": 0, "journal": 1, "institute": 2, "news": 3, "preprint": 4, "blog": 5}
 
 
-def instant(value):
-    try:
-        dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
-        return dt.astimezone(timezone.utc) if dt.tzinfo else None
-    except (AttributeError, TypeError, ValueError):
-        return None
-
-
 def build(items, now, collection_updated):
-    cutoff = now - timedelta(hours=24)
-    valid = [it for it in items if instant(it.get("firstSeen")) is not None
-             and cutoff <= instant(it["firstSeen"]) <= now
+    valid = [it for it in items if candidate_eligible(it, now)
              and it.get("title") and str(it.get("link", "")).startswith(("https://", "http://"))
              and it.get("section") in QUOTAS and it.get("source") and it.get("kind")]
     valid.sort(key=lambda it: (instant(it["firstSeen"]), it["link"]))
@@ -57,7 +47,7 @@ def build(items, now, collection_updated):
         kinds = sorted({it["kind"] for it in rows})
         lead = min(rows, key=lambda it: (ORDER.get(it["kind"], 9), -len(it.get("summary") or ""), it["link"]))
         # Coverage is a weak triage hint, not evidence of truth or importance.
-        score = 1 + min(3, len(sources) - 1) + (2 if PRIMARY.intersection(kinds) else 0)
+        score = 1 + min(3, len(sources) - 1) + (2 if any(it["kind"] in PRIMARY or official_bonus(it) for it in rows) else 0)
         section = lead["section"]
         first = min(instant(it["firstSeen"]) for it in rows)
         last = max(instant(it["firstSeen"]) for it in rows)
